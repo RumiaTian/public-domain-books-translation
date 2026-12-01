@@ -379,7 +379,7 @@ Pol. *Ep. ad Phil.* c. 2. —﻿*Evidences of Christianity* ↩︎
 
 -
 
-坡旅甲，《致腓立比人书》（Pol. *Ep. ad Phil.*），第2章。——《基督教显白据》（*Evidences of Christianity*）。↩︎
+坡旅甲，《致腓立比人书》（Pol. *Ep. ad Phil.*），第2章。——《基督教的证据》（*Evidences of Christianity*）。↩︎
 
 -
 
@@ -419,7 +419,7 @@ I do not know why “the profession of a soldier” is substituted for the simpl
 
 ===Chinese===
 
-此类例证不胜枚举。然而，以上例证已足以确立我们的论点；凡欲获取进一步或更直接信息的读者，可参阅：查士丁，《与特里芬对话录》（Justin Mart. in *Dialog. cum Tryph.*），及其《护教辞》（*Apolog.* 2）——《致芝诺》（*Ad Zenam*）；德尔图良，《论军人花冠》（Tertull. *De Corona Militis*）；《护教辞》（*Apolog.*），第21章、第37章；《论偶像崇拜》（*Lib. de Idol.*），第17、18、19章；《致斯卡普拉》（*Ad Scapulum*），第1章；《驳犹太人》（*Adversus Jud.*），第7、9章；《驳诺斯替派》（*Adv. Gnost.*），第13章；《驳马吉安》（*Adv. Marc.*），第4章；《论忍耐》（*Lib. de Patient.*），第6、10章；俄利根，《驳塞尔苏斯》（Orig. *Cont. Celsum*），第3、5、8卷；《约书亚记讲道集》（In *Josuam*），第12篇，第9章；《马太福音释义》（in *Mat.*），第26章，短论36篇；塞浦良，《书信集》（Cypr. *Epist.*），第56封——《致科内利乌》（*Ad Cornel.*）；拉克坦提乌斯，《神圣正义论》（Lactan. *De Just.*），第5卷第18章，第6卷第20章；安布罗斯，《路加福音释义》（Ambr. in *Luc.* 22）；金口若望，《马太福音讲道集》（Chrysost. in *Matth.* 5），第18篇；《马太福音讲道集》（in *Matth.* 26），第85篇；《论祭司职分》（*De Sacerdotio*），第2卷；《哥林多前书》13；克罗马修斯，《马太福音释义》（Chromat. in *Matt.* 5）；耶柔米，《致大洋》（Hieron. *Ad Ocean.*）——《书信集》（*Epist.*），第3页第1卷第2封；亚他那修，《论神道成肉身》（Athan. *De Inc. Verb. Dei*）；亚历山大的区利罗，《约翰福音释义》（Cyrill. Alex. lib. 11. in *Johan.*），第25、26章。亦见伊拉斯谟，《路加福音释义》（Erasmus, *Luc.*），第3、22章；路易斯·维夫斯，《智慧导论》（Ludov. Vives in *Introd. ad Sap.*）；约瑟夫·费鲁斯，《马太福音注释》（I. Ferus lib. 4 Comment in *Matth.* 7）及《路加福音释义》（*Luc.* 22）。↩︎
+此类例证不胜枚举。然而，以上例证已足以确立我们的论点；凡欲获取进一步或更直接信息的读者，可参阅：查士丁，《与特里芬对话录》（Justin Mart. in *Dialog. cum Tryph.*），及其《护教辞》（*Apolog.* 2）——《致芝诺》（*Ad Zenam*）；德尔图良，《论军人花冠》（Tertull. *De Corona Militis*）；《护教辞》（*Apolog.*），第21章、第37章；《论偶像崇拜》（*Lib. de Idol.*），第17、18、19章；《致斯卡普拉》（*Ad Scapulum*），第1章；《驳犹太人》（*Adversus Jud.*），第7、9章；《驳诺斯替派》（*Adv. Gnost.*），第13章；《驳马吉安》（*Adv. Marc.*），第4章；《论忍耐》（*Lib. de Patient.*），第6、10章；俄利根，《驳塞尔苏斯》（Orig. *Cont. Celsum*），第3、5、8卷；《约书亚记讲道集》（In *Josuam*），第12篇，第9章；《马太福音释义》（in *Mat.*），第26章，短论36篇；塞浦良，《书信集》（Cypr. *Epist.*），第56封——《致科内利乌》（*Ad Cornel.*）；拉克坦提乌斯，《神圣正义论》（Lactan. *De Just.*），第5卷第18章，第6卷第20章；安布罗斯，《路加福音释义》（Ambr. in *Luc.* 22）；金口若望，《马太福音讲道集》（Chrysost. in *Matth.* 5），第18篇；《马太福音讲道集》（in *Matth.* 26），第85篇；《论祭司职分》（*De Sacerdotio*），第2卷；《哥林多前书》13；克罗马修斯，《马太福音释义》（Chromat. in *Matt.* 5）；耶柔米，《致大洋》（Hieron. *Ad Ocean.*）——《书信集》（*Epist.*），第3部分第1卷第2封；亚他那修，《论神道成肉身》（Athan. *De Inc. Verb. Dei*）；亚历山大的区利罗，《约翰福音释义》（Cyrill. Alex. lib. 11. in *Johan.*），第25、26章。亦见伊拉斯谟，《路加福音释义》（Erasmus, *Luc.*），第3、22章；路易斯·维夫斯，《智慧导论》（Ludov. Vives in *Introd. ad Sap.*）；约翰·费鲁斯，《马太福音注释》（I. Ferus lib. 4 Comment in *Matth.* 7）及《路加福音释义》（*Luc.* 22）。↩︎
 
 -
 
@@ -491,7 +491,7 @@ It forms no part of a Christian’s business to inquire why his religion forbids
 
 我必须秉公而言。在发表这些断言之后，作者指出，当那些灌输基督徒品格的法则被应用于为公众利益而必须做的事情时，它们被应用到了不属于它们的情形之中；他补充道：“这种界分是显而易见的”，但在何处显而易见、或究竟如何发现的，他却未告知我们。读者大概会同我一样感到诧异：佩利一方面说基督徒品格与英武品格截然相反，另一方面却认为基督教认可后者是“显而易见的”。
 
-我愿借此注释之机，恳请读者通读《基督教显白据》（*Evidences of Christianity*）第二部分第2章的全文。读者将会发现关于福音书之宽厚品性的诸多观察，必将不虚此番阅读的时间。↩︎
+我愿借此注释之机，恳请读者通读《基督教的证据》（*Evidences of Christianity*）第二部分第2章的全文。读者将会发现关于福音书之宽厚品性的诸多观察，必将不虚此番阅读的时间。↩︎
 
 -
 

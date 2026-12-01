@@ -48,7 +48,7 @@ He looked from one window to the other as though he suspected an eavesdropper ri
 
 “为什么——呃——我当然是巴不得——我是说，我不是。不过那看来是份很好的差事，就算是临时的，也很难得。”他朝她眨眨眼。“我会想您的，我真的会想您的，——呃——玛格丽特小姐。我们已经成了这么好的”——说到这里他咽下了什么——“好朋友，可是那——有桩事情压在我心上——我是说，我心里相当不安。”
 
-他从这扇车窗望到那扇车窗，仿佛疑心有个窃听的扒在车门的踏板上，随后压低了嗓音：
+他从这扇车窗望到那扇车窗，仿佛疑心有个窃听的攀在车门的踏板上，随后压低了嗓音：
 
 ===Original===
 “I have never discussed with you, my dear Miss﻿—um﻿—Margaret, the rather unpleasant details of my trade; but there is, or was, a gentleman named Flack﻿—*F*-*l*-*a*-*c*-*k*,” he spelt it. “You remember?” he asked anxiously, and when she shook her head: “I hoped that you would. One reads about these things in the public press. But five years ago you would have been a child﻿—”
