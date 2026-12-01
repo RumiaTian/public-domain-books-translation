@@ -6,16 +6,16 @@
 
 ---
 
-## 📊 全局四阶段总览（快照：2026-12-01，全库生命周期总控）
+## 📊 全局四阶段总览（快照：2026-12-01，PR合并自动同步）
 
 | 流水线阶段 | 核心指标 / 覆盖书目 | 产物规模 / 推进比率 | 关键结果与存储位置 |
 |:---|:---:|:---:|:---|
 | **阶段一：下载与选品 (Download & Sourcing)** | 全量 **1499** 本已 100% 下载封存 | **647** 本精选入库 / **852** 本已过滤(已有中译本) | 原书底库：1499 本全量封存 |
 | **阶段二：翻译执行 (Translation)** | **647** 完 / **0** 译 / **0** 待（共 647 本） | **18179** / 18179 篇（**305862.2** / 305862.2 KB）· **100.0%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
 | **阶段三：独立审校 (Review & Audit)** | **457** 本已审 / **190** 本待审 | 覆盖精读 **457** 本（**70.6%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
-| **阶段四：出版打包 (EPUB Packaging)** | **639** 本已打包 / **8** 本待打包 | 交付标准双语 EPUB **639** 本（**98.8%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
+| **阶段四：出版打包 (EPUB Packaging)** | **641** 本已打包 / **6** 本待打包 | 交付标准双语 EPUB **641** 本（**99.1%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
 
-> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **647** 本译完，**457** 本完成独立审校，**639** 本完成双语 EPUB 出版打包。
+> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **647** 本译完，**457** 本完成独立审校，**641** 本完成双语 EPUB 出版打包。
 
 ---
 
@@ -460,9 +460,9 @@
 | 435 | `m-e-braddon_aurora-floyd` | ✅ 已入库 | [✅ **100%**](翻译项目/m-e-braddon_aurora-floyd/译文) (39篇) | ⏳ 待审 | [📦 871KB](翻译项目/m-e-braddon_aurora-floyd/奥罗拉·弗洛伊德.epub) | 已译完待审 |
 | 436 | `m-e-braddon_the-cloven-foot` | ✅ 已入库 | [✅ **100%**](翻译项目/m-e-braddon_the-cloven-foot/译文) (46篇) | ⏳ 待审 | [📦 764KB](翻译项目/m-e-braddon_the-cloven-foot/裂蹄.epub) | 已译完待审 |
 | 437 | `m-e-braddon_the-trail-of-the-serpent` | ✅ 已入库 | [✅ **100%**](翻译项目/m-e-braddon_the-trail-of-the-serpent/译文) (54篇) | ⏳ 待审 | [📦 701KB](翻译项目/m-e-braddon_the-trail-of-the-serpent/毒蛇的踪迹.epub) | 已译完待审 |
-| 438 | `m-e-braddon_the-venetians` | ✅ 已入库 | [✅ **100%**](翻译项目/m-e-braddon_the-venetians/译文) (33篇) | ⏳ 待审 | — | 已译完待审 |
+| 438 | `m-e-braddon_the-venetians` | ✅ 已入库 | [✅ **100%**](翻译项目/m-e-braddon_the-venetians/译文) (33篇) | ⏳ 待审 | [📦 797KB](翻译项目/m-e-braddon_the-venetians/威尼斯人.epub) | 已译完待审 |
 | 439 | `m-p-shiel_the-purple-cloud` | ✅ 已入库 | [✅ **100%**](翻译项目/m-p-shiel_the-purple-cloud/译文) (189篇) | ⏳ 待审 | [📦 514KB](翻译项目/m-p-shiel_the-purple-cloud/The Purple Cloud.epub) | 已译完待审 |
-| 440 | `mack-reynolds_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/mack-reynolds_short-fiction/译文) (30篇) | ⏳ 待审 | — | 已译完待审 |
+| 440 | `mack-reynolds_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/mack-reynolds_short-fiction/译文) (30篇) | ⏳ 待审 | [📦 1441KB](翻译项目/mack-reynolds_short-fiction/Short Fiction.epub) | 已译完待审 |
 | 441 | `manly-wade-wellman_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/manly-wade-wellman_short-fiction/译文) (20篇) | [✅ 已审(B)](翻译项目/manly-wade-wellman_short-fiction/审核报告.md) | [📦 497KB](翻译项目/manly-wade-wellman_short-fiction/曼利·韦德·威尔曼短篇小说集.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 442 | `margaret-ayer-barnes_years-of-grace` | ✅ 已入库 | [✅ **100%**](翻译项目/margaret-ayer-barnes_years-of-grace/译文) (24篇) | ⏳ 待审 | [📦 800KB](翻译项目/margaret-ayer-barnes_years-of-grace/Years of Grace.epub) | 已译完待审 |
 | 443 | `margaret-cavendish_the-blazing-world` | ✅ 已入库 | [✅ **100%**](翻译项目/margaret-cavendish_the-blazing-world/译文) (5篇) | [✅ 已审(A)](翻译项目/margaret-cavendish_the-blazing-world/审核报告.md) | [📦 170KB](翻译项目/margaret-cavendish_the-blazing-world/燃烧世界.epub) | A 优秀 | 译文忠实度高、造语与术语前后高度一致、古雅庄重语感把握到位，仅… |
@@ -507,7 +507,7 @@
 | 482 | `nella-larsen_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/nella-larsen_short-fiction/译文) (2篇) | [✅ 已审(B)](翻译项目/nella-larsen_short-fiction/审核报告.md) | [📦 192KB](翻译项目/nella-larsen_short-fiction/内拉·拉森短篇小说集.epub) | B 良好 | 译文文学质感浓厚、语感极佳，南方黑人方言口吻与哈莱姆沙龙心理意… |
 | 483 | `noah-brooks_our-baseball-club-and-how-it-won-the-championship` | ✅ 已入库 | [✅ **100%**](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/译文) (19篇) | [✅ 已审](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/审核报告.md) | [📦 228KB](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/我们的棒球俱乐部.epub) | A 级（优秀 / Excellent） | 全书 19 篇 200 个双语对… |
 | 484 | `noel-coward_the-vortex` | ✅ 已入库 | [✅ **100%**](翻译项目/noel-coward_the-vortex/译文) (5篇) | [✅ 已审(B)](翻译项目/noel-coward_the-vortex/审核报告.md) | [📦 90KB](翻译项目/noel-coward_the-vortex/The Vortex.epub) | B 良好 | 译文整体文风极佳，精准捕捉了诺埃尔·考沃德 1920 年代上流… |
-| 485 | `noel-loomis_short-science-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/noel-loomis_short-science-fiction/译文) (9篇) | [✅ 已审(B)](翻译项目/noel-loomis_short-science-fiction/审核报告.md) | [📦 221KB](翻译项目/noel-loomis_short-science-fiction/Short Science Fiction.epub) | B 良好（接近优秀，无 A 级问题，B 级仅 3 处轻微） | 译文整体质量… |
+| 485 | `noel-loomis_short-science-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/noel-loomis_short-science-fiction/译文) (9篇) | [✅ 已审(B)](翻译项目/noel-loomis_short-science-fiction/审核报告.md) | [📦 221KB](翻译项目/noel-loomis_short-science-fiction/短篇科幻集.epub) | B 良好（接近优秀，无 A 级问题，B 级仅 3 处轻微） | 译文整体质量… |
 | 486 | `norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare` | ✅ 已入库 | [✅ **100%**](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/译文) (22篇) | [✅ 已审(A)](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/审核报告.md) | [📦 401KB](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/赌徒马布斯博士.epub) | A 优秀（出版预备级） | 全书各章节经分卷 100% 逐段逐句对照全景精读… |
 | 487 | `octave-mirbeau_calvary_louis-rich` | ✅ 已入库 | [✅ **100%**](翻译项目/octave-mirbeau_calvary_louis-rich/译文) (12篇) | [✅ 已审(B)](翻译项目/octave-mirbeau_calvary_louis-rich/审核报告.md) | [📦 406KB](翻译项目/octave-mirbeau_calvary_louis-rich/受难.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 488 | `olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano` | ✅ 已入库 | [✅ **100%**](翻译项目/olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano/译文) (16篇) | ⏳ 待审 | [📦 345KB](翻译项目/olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano/奥拉乌达·艾奎亚诺生平自述.epub) | 已译完待审 |
@@ -670,7 +670,7 @@
 | 645 | `zitkala-sa_american-indian-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_american-indian-stories/译文) (13篇) | [✅ 已审(A)](翻译项目/zitkala-sa_american-indian-stories/审核报告.md) | [📦 160KB](翻译项目/zitkala-sa_american-indian-stories/美国印第安故事.epub) | A 优秀 | 全书译文文笔极其优美流畅、文学性与情感充沛，达科他神话色彩与反… |
 | 646 | `zitkala-sa_old-indian-legends` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_old-indian-legends/译文) (15篇) | [✅ 已审(A)](翻译项目/zitkala-sa_old-indian-legends/审核报告.md) | [📦 93KB](翻译项目/zitkala-sa_old-indian-legends/古老印第安传说.epub) | A 优秀 | 全书译笔统一、忠实且富于口头文学韵味，术语表执行到位（达科他语… |
 | 647 | `zofia-nalkowska_women_michael-henry-dziewicki` | ✅ 已入库 | [✅ **100%**](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/译文) (4篇) | [✅ 已审(C)](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/审核报告.md) | [📦 292KB](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/女人们.epub) | C 需关注 | 已译部分语言质量良好，但三篇均有成段漏译（全书约 3,700… |
-| | **合计 (647 本精选)** | **100% 下载** | **18179/18179 篇 (100.0%)** | **457 本完成** | **639 本完成** | 全流程四阶段闭环 |
+| | **合计 (647 本精选)** | **100% 下载** | **18179/18179 篇 (100.0%)** | **457 本完成** | **641 本完成** | 全流程四阶段闭环 |
 
 ---
 
@@ -1578,7 +1578,9 @@
 | 奥罗拉·弗洛伊德 | M E Braddon | `m-e-braddon_aurora-floyd` | 875KB | - | [`奥罗拉·弗洛伊德.epub`](翻译项目/m-e-braddon_aurora-floyd/奥罗拉·弗洛伊德.epub) |
 | 裂蹄 | M E Braddon | `m-e-braddon_the-cloven-foot` | 767KB | - | [`裂蹄.epub`](翻译项目/m-e-braddon_the-cloven-foot/裂蹄.epub) |
 | 毒蛇的踪迹 | M E Braddon | `m-e-braddon_the-trail-of-the-serpent` | 533KB | - | [`毒蛇的踪迹.epub`](翻译项目/m-e-braddon_the-trail-of-the-serpent/毒蛇的踪迹.epub) |
+| 威尼斯人 | M E Braddon | `m-e-braddon_the-venetians` | 797KB | - | [`威尼斯人.epub`](翻译项目/m-e-braddon_the-venetians/威尼斯人.epub) |
 | m-p-shiel_the-purple-cloud | M P Shiel | `m-p-shiel_the-purple-cloud` | 514KB | - | [`The Purple Cloud.epub`](翻译项目/m-p-shiel_the-purple-cloud/The Purple Cloud.epub) |
+| mack-reynolds_short-fiction | Mack Reynolds | `mack-reynolds_short-fiction` | 1441KB | - | [`Short Fiction.epub`](翻译项目/mack-reynolds_short-fiction/Short Fiction.epub) |
 | manly-wade-wellman_short-fiction | Manly Wade Wellman | `manly-wade-wellman_short-fiction` | 496KB | - | [`曼利·韦德·威尔曼短篇小说集.epub`](翻译项目/manly-wade-wellman_short-fiction/曼利·韦德·威尔曼短篇小说集.epub) |
 | margaret-ayer-barnes_years-of-grace | Margaret Ayer Barnes | `margaret-ayer-barnes_years-of-grace` | 800KB | - | [`Years of Grace.epub`](翻译项目/margaret-ayer-barnes_years-of-grace/Years of Grace.epub) |
 | The Blazing World | Margaret Cavendish | `margaret-cavendish_the-blazing-world` | 170KB | - | [`燃烧世界.epub`](翻译项目/margaret-cavendish_the-blazing-world/燃烧世界.epub) |
@@ -1623,7 +1625,7 @@
 | Short Fiction | Nella Larsen | `nella-larsen_short-fiction` | 192KB | - | [`内拉·拉森短篇小说集.epub`](翻译项目/nella-larsen_short-fiction/内拉·拉森短篇小说集.epub) |
 | Our Baseball Club and How It Won the Championship | Noah Brooks | `noah-brooks_our-baseball-club-and-how-it-won-the-championship` | 229KB | - | [`我们的棒球俱乐部.epub`](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/我们的棒球俱乐部.epub) |
 | The Vortex | Noël Coward | `noel-coward_the-vortex` | 90KB | - | [`The Vortex.epub`](翻译项目/noel-coward_the-vortex/The Vortex.epub) |
-| Short Science Fiction | Noel Loomis | `noel-loomis_short-science-fiction` | 19KB | - | [`Short Science Fiction.epub`](翻译项目/noel-loomis_short-science-fiction/Short Science Fiction.epub) |
+| Short Science Fiction | Noel Loomis | `noel-loomis_short-science-fiction` | 19KB | - | [`短篇科幻集.epub`](翻译项目/noel-loomis_short-science-fiction/短篇科幻集.epub) |
 | 赌徒马布斯博士 | Norbert Jacques | `norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare` | 401KB | - | [`赌徒马布斯博士.epub`](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/赌徒马布斯博士.epub) |
 | 受难 | Octave Mirbeau | `octave-mirbeau_calvary_louis-rich` | 406KB | - | [`受难.epub`](翻译项目/octave-mirbeau_calvary_louis-rich/受难.epub) |
 | 奥拉乌达·艾奎亚诺生平自述 | Olaudah Equiano | `olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano` | 345KB | - | [`奥拉乌达·艾奎亚诺生平自述.epub`](翻译项目/olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano/奥拉乌达·艾奎亚诺生平自述.epub) |
