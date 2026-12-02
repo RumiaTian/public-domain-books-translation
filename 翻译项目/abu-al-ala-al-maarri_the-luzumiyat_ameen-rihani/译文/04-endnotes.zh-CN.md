@@ -267,7 +267,7 @@ D. S. 马戈柳思（D. S. Margoliouth）教授也已将《阿布·阿拉书信�
 27. “And hear the others who with cymbals try,” etc., meaning the Christians; in the preceding quatrain he referred to the Mohammedans. ↩︎
 
 ===Chinese===
-27. 「且听其余那些以铙钹相和的人」等等，指基督徒；在前一首四行诗里，他说的是穆斯林。 ↩︎
+27. 「再听听那些敲着铜钹的人」等等，指基督徒；在前一首四行诗里，他说的是穆斯林。 ↩︎
 
 
 ===Original===

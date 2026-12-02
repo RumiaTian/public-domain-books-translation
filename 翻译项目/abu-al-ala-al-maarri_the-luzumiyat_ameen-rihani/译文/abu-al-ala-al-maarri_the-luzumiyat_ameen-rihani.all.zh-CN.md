@@ -586,7 +586,7 @@ The dying rose is bleeding o’er the thorn.
 哀诉不休的鸽子正声声呼唤玫瑰；
 垂死的玫瑰在荆棘上流着血。
 
-## XIII[29] / 十三
+## XIII[29] / 十三[29]
 
 ===Original===
 And he the Messenger, who takes away
@@ -600,7 +600,7 @@ Bring back new robes to-morrow﻿—so they say.
 送往染匠那里；到明天他
 将带回崭新的袍子——人们如此说。
 
-## XIV[30] / 十四
+## XIV[30] / 十四[30]
 
 ===Original===
 But now the funeral is passing by,
@@ -642,7 +642,7 @@ Unto the bosom of their sun or moon.
 诸天的任性女儿们终要回归
 到她们太阳或月亮的怀抱里。
 
-## XVII[31] / 十七
+## XVII[31] / 十七[31]
 
 ===Original===
 And from the last days of Thamud and ʻAd
@@ -656,7 +656,7 @@ What idols and what heroes Death has had!
 他砸碎了自己强盛部族的偶像——
 死亡曾拥有过何等的偶像与英雄啊！
 
-## XVIII[32] / 十八
+## XVIII[32] / 十八[32]
 
 ===Original===
 Tread lightly, for the mighty that have been
@@ -684,7 +684,7 @@ The Fates will always reap the while they sow.
 那爱与恨深不可测；唉！
 命运女神们总是边播种边收割。
 
-## XX[33] / 二十
+## XX[33] / 二十[33]
 
 ===Original===
 The silken fibre of the fell *Zaqqum*,
@@ -726,7 +726,7 @@ Unheeding at the threshold of their Lair.
 转眼它们便向我们扑来，而我们正嬉戏着，
 不曾提防，就在它们兽穴的门槛旁。
 
-## XXIII[34] / 二十三
+## XXIII[34] / 二十三[34]
 
 ===Original===
 Then Jannat or Jahannam? From the height
@@ -1164,7 +1164,7 @@ With better skill he even will remould
 ===Chinese===
 凭着更精的手艺，他甚至会把
 
-新约与旧约的散碎陶片重新塑合；
+新旧器皿的散碎陶片重新塑合；
 
 那时你我便不至于不屑去买，
 
@@ -1770,7 +1770,7 @@ To have spared us both, it were a boon indeed.
 「不可杀人！」——神啊，你的话我们谨守，
 尽管你那两位噬人灵魂的天使，
 正以今生喂养你「另有一生」的应许——
-若肯把我们两个一并宽免，那确是恩典。
+若肯免去我们今生与来世两者，那确是恩典。
 
 ## XCVI[54] / 九十六[54]
 
@@ -1854,7 +1854,7 @@ No son of Eve shall walk with me and thee.
 安拉引路的手，我看得见，
 它就在我的手杖上：那么，那自愿
 做盲人向导的人又有何用？沉默的橡树啊，
-没有一个夏娃（Eve）之子肯与你我同行。
+绝不让任何夏娃（Eve）之子与你我同行。
 
 ## CII / 一百零二
 
@@ -2405,7 +2405,7 @@ D. S. 马戈柳思（D. S. Margoliouth）教授也已将《阿布·阿拉书信�
 27. “And hear the others who with cymbals try,” etc., meaning the Christians; in the preceding quatrain he referred to the Mohammedans. ↩︎
 
 ===Chinese===
-27. 「且听其余那些以铙钹相和的人」等等，指基督徒；在前一首四行诗里，他说的是穆斯林。 ↩︎
+27. 「再听听那些敲着铜钹的人」等等，指基督徒；在前一首四行诗里，他说的是穆斯林。 ↩︎
 
 
 ===Original===

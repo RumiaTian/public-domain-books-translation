@@ -94,7 +94,7 @@ Another section is the cheaper kind of prostitute. The girl, or young woman, who
 ===Chinese===
 可以看出，被抛弃者世界里有一支队伍是得到相当照应的。未婚母亲，无论出身哪个阶层，都不难找到一只善意的手；而且如我所说，难关一过，她多半能在平静的水域寻到安全的泊位。赤贫女性的其余门类，则包括：流动街头小贩、流动办公室清洁工、打零工的钟点女佣。这些都属于浮动人口，无家无舍，挣一口吃一口，能怎么睡、能几时睡、能睡哪儿就怎么睡。
 
-另一支是低档的妓女。那些头上没有片瓦、连做这行买卖都没有一间屋子的姑娘或年轻女人，只得为几个便士，在死巷里、暗处里操持她们的行当。她们——当钱凑得够时——在公共寄宿旅舍找一张床，价钱从十便士到一先令两便士不等。再者，还有路上的女人：贩卖家宅零碎——火柴、发夹和别的小玩意——走固定的路线，每隔几周回伦敦一趟。这些女人大都栖身于临时收容病房或廉价宿夜所（doss house）。她们是非常分明的一类人，体格和精神都结实。把她们逼上这种生活的，是房荒的惨烈，是先令购买力的跌落。
+另一支是低档的妓女。那些头上没有片瓦、连做这行买卖都没有一间屋子的姑娘或年轻女人，只得为几个便士，在死巷里、暗处里操持她们的行当。她们——当钱凑得够时——在公共寄宿旅舍找一张床，价钱从十便士到一先令两便士不等。再者，还有路上的女人：贩卖火柴、发夹和别的小零碎——走固定的路线，每隔几周回伦敦一趟。这些女人大都栖身于临时收容病房或廉价宿夜所（doss house）。她们是非常分明的一类人，体格和精神都结实。把她们逼上这种生活的，是房荒的惨烈，是先令购买力的跌落。
 
 ===Original===
 There is a deplorable lack of proper accommodation for the itinerant London outcast. Be she matchseller or prostitute, she should have the opportunity of getting a decent bed on payment of a fixed sum. Outside the Salvation Army shelters, the standard of cleanliness is variable. Among the public lodging houses, run for individual profit, it is extremely low, and in some of these places the beds are stained, the blankets dirty, the washing accommodation of the most rudimentary kind, and this, it is somewhat disconcerting to find, in houses licensed by the London County Council and under its inspection. Certain religious bodies other than the Salvation Army also run women’s lodging houses; these I shall deal with in turn. I have stayed at nearly all of them and know their slightest variation from type.

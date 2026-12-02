@@ -212,7 +212,7 @@ I followed the bright-faced young woman along a bleak corridor, dressed in the w
 This was a polite way of telling me that should my garments prove to be verminous they would be dealt with. There is always a hot chamber working in the House. Sometimes the clothes suffer as well as the insects, and the unfortunate casual gets back a singed skirt, or a scorched petticoat. I was put wise as to this by a wonderful woman, by name Kitty Grimshaw, one of the finest characters on the road.
 
 ===Chinese===
-我穿着济贫院的睡袍跟在面包鲜亮的年轻女子身后，走过一条阴冷的走廊——那是一件条纹衣裳，背后系扣，袖子又长又裹身。
+我穿着济贫院的睡袍跟在面色鲜亮的年轻女子身后，走过一条阴冷的走廊——那是一件条纹衣裳，背后系扣，袖子又长又裹身。
 
 「把衣服搁在门外地上，」她说，「有人来查验，必要时——烘烤。」
 
@@ -382,7 +382,7 @@ I went to the attendant and asked if I could go. It was then that the jaws of th
 
 「可是——可是我有个工作的机会。要是扣在这儿，兴许就黄了。」我已经能从自己的嗓音里听出那种越拔越高的、说明神经亢奋的调门。我明白，若不保持冷静，必定激起官府的敌意。在一切收容机构的生活里，情绪发作传染得可怕，风声一起，官府的心思便受了惊，朝那倒霉的恳求者当头压下。
 
-「主管人十点钟上下楼，」她说，「这会儿你先干点活儿。」
+「主管人十点钟左右上来，」她说，「这会儿你先干点活儿。」
 
 ===Original===
 She motioned me towards Kitty, and obediently I went and asked what I was to do. Kitty at that moment was cleaning the grate, heaving up great handfuls of ashes—they are not lavish with implements in the House—to a running commentary on life in general and her own adventures in particular.

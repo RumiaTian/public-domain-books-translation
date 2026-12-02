@@ -226,7 +226,7 @@ I could, I am sure, have sat there longer, but if you rest for more than a few m
 ===Chinese===
 我累得没法细看；落魄者之间那种你总能遇到的体谅与礼数，也使我免于攀谈的搅扰。我就坐在炉边，为自己、也为其余一切人难过。（这房子由《基督教先驱报》布道团经办，我发现他们极有基督教精神。这地方我后来重访过，届时自有一番话可说。但我头一夜流落街头的故事，不可中断它的连贯。）不多时，我又上路了。
 
-我确信本可以在那儿多坐一会儿，可你只要歇上几分钟以上，就会发僵——不光身体，连心智也僵，我说过的那套「麻醉」过程，就得从头再走一遍。我把这个区的许多宽街大路都探了一遍，渐渐折回黑修士。已过半夜，斗拳场（the Ring）附近还有一个灯火通明的螺肉摊，几只夜鸟围坐着吃。她们中间一个女人也没有。任何一种摊子都不欢迎女人；说真的，许多咖啡摊主见你独身一个女人，根本不卖给你；即便你劝得动掌柜的让你买杯茶，他的态度也无礼，甚至恶声恶气。男人里最卑贱的标本，只要付得出几便士的茶钱，都大受欢迎。可一到女人身上，就有那条根深蒂固的信条：她们必定不是好货，否则怎么没有家；不是贼就是娼，无论哪一种，哪怕同她们做一笔买卖，都可能招来警察的麻烦。
+我确信本可以在那儿多坐一会儿，可你只要歇上几分钟以上，就会发僵——不光身体，连心智也僵，我说过的那套「麻醉」过程，就得从头再走一遍。我把这个区的许多宽街大路都探了一遍，渐渐折回黑修士。已过半夜，斗拳场（the Ring）附近还有一个灯火通明的螺肉摊，几只夜鸟围坐着吃。他们中间一个女人也没有。任何一种摊子都不欢迎女人；说真的，许多咖啡摊主见你独身一个女人，根本不卖给你；即便你劝得动掌柜的让你买杯茶，他的态度也无礼，甚至恶声恶气。男人里最卑贱的标本，只要付得出几便士的茶钱，都大受欢迎。可一到女人身上，就有那条根深蒂固的信条：她们必定不是好货，否则怎么没有家；不是贼就是娼，无论哪一种，哪怕同她们做一笔买卖，都可能招来警察的麻烦。
 
 ===Original===
 When I hear eloquent and educated women declaim on the platforms as to the wrong done to our sex by some inequality of the law that gives the father priority of control over the child, or makes the husband responsible for his wife’s debts, my mind goes spinning back to those real disabilities which press on woman. Feminism might never have blared its trumpet for all the good it has done the derelict. Women have won the vote, it is true, but they have not won the right to decent lodging house accommodation, they have not won the right to purchase at a coffee stall a cup of tea or coffee or a penny bun. Their only hope of getting such refreshment, with civility, is to accompany a man. Woman qua woman among the derelict bears all the disabilities of her sex—and no one cares a pin about it.
@@ -338,7 +338,7 @@ Throughout my many adventures I never chanced on a brutal or uncivil man. There 
 
 可是习俗与教养，还有那一点连赤贫也扼杀不掉的洁癖，使他的请求无从应允。我很客气地谢了他，说我必须赶路，丢下他满腹狐疑、连声抗议地走了。
 
-在我诸多历险中，我从未撞见一个粗暴或无礼的男人。在那些因穷困、或因职业而深夜行街的人们中间，存在着一种温文的骑士精神。工人也好，流浪汉也好，绝不会把你错当成另一种人；那条「搂腰」的建议，不过是邀你共舞一曲的等价物罢了。唯一的分别是：在无家可归者的世界里，你只管捉住飞逝的当下；今夜你或许在维多利亚堤岸，明天也许就到了斯特里瑟姆山，或肯萨尔绿野。
+在我诸多历险中，我从未撞见一个粗暴或无礼的男人。在那些因穷困、或因职业而深夜行街的人们中间，存在着一种温文的骑士精神。工人也好，流浪汉也好，绝不会把你错当成另一种人；那条「搂腰」的建议，不过是邀你歇舞闲坐的等价物罢了。唯一的分别是：在无家可归者的世界里，你只管捉住飞逝的当下；今夜你或许在维多利亚堤岸，明天也许就到了斯特里瑟姆山，或肯萨尔绿野。
 
 ===Original===
 I have a very precious memory of one particular night. The bitter weather had broken, and it was mild, almost warm. I had come down the Embankment to go to the Metropolitan Asylums’ Board Office under Hungerford Bridge. There, as I have said, you may apply between the hours of 10 p.m. and 2 a.m. for a bed. The lucky ones are sent off to the Salvation Army Shelters, where they are housed free of charge, others are despatched to the Church Army, and the latest comers are sent to Southwark Casual Ward.
@@ -484,7 +484,7 @@ On most evenings the Asylums Board Office contains an assortment of derelicts. T
 ===Chinese===
 这不过是我遇到的许多骑士风度中的一例——不止我，凡在我这种处境的人都会遇到。我不信迪克为他善待的女人的道德品性操过什么心。我不信他问过自己我是娼妇还是贼；他喜欢上了我，因为他没有被外表蒙住眼，在一个落魄女人身上认出了同他自己相近的东西，于是把自己信任的凭证和自己慷慨的大宗财富，一并奉给了她。
 
-大多数晚上，收容事务局办事处里聚集着各式各样的落魄者。最潦倒的街头小贩走投无路时上这儿来。困在伦敦的女人们也摸到这儿来。全伦敦的警察都奉命把两性落魄者中想讨床位的一律送到这里。然而申请人中难得见到妓女。她们中的一位我只遇见过一回。那是个俊俏的小人儿，一件薄外衣穿出一股气派。她照例穿着那双落日色的长袜，漆皮鞋却破得可怜。她怯生生地四下张望，朝我走来，讨一点安心。
+大多数晚上，收容事务局办事处里聚集着各式各样的落魄者。最潦倒的街头小贩走投无路时上这儿来。困在伦敦的女人们也摸到这儿来。全伦敦的警察都奉命把两性落魄者中想讨床位的一律送到这里。然而申请人中难得见到妓女。她们中的一位我只遇见过一回。那是个俊俏的小人儿，一件薄外衣穿出一股气派。她照例穿着那双夕阳色的丝袜，漆皮鞋却破得可怜。她怯生生地四下张望，朝我走来，讨一点安心。
 
 ===Original===
 “There’s no fear of their sending me to gaol, dear, is there? It was a bobby who sent me here, he said they’d give me a bed. I haven’t been in bed for two nights, business has been too bad. I couldn’t raise the price even for a shakedown. But—but—I can’t risk being sent to choky; you don’t think they’ll run me in, dear, do you?”

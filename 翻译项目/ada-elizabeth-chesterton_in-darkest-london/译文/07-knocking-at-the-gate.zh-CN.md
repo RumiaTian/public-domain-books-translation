@@ -97,7 +97,7 @@ But such is not the luck of woman. Too often she is regarded as a perambulatory 
 
 It is not for food alone that the outcast comes to the back door. There is always the lingering hope that a pair of boots may come her way. But since the war, such gifts are very rare and very precious, and indeed as a fellow outcast, some fifteen years upon the road, assured me, it is but seldom nowadays that you get so much as an old skirt.
 ===Chinese===
-女人却没有这样的运气。她太常被当作一只行走的垃圾桶：磨损的面包包、发霉的土豆、干酪硬皮，一股脑塞给她，既清了食品柜，又敷一敷那份偶尔袭扰营养充足者的良心微痛。可是别弄错：那些男人畜生都不要的、残酷骗人的纸包，只会叫人心灰。我想象不出比这更巨大、更残忍的失望了：可怜的女人解开别墅住户体贴备好的牛皮纸和白细绳，却发现里面是食品柜大扫除的出货。
+女人却没有这样的运气。她太常被当作一只行走的垃圾桶：放坏的面包包、发霉的土豆、干酪硬皮，一股脑塞给她，既清了食品柜，又敷一敷那份偶尔袭扰营养充足者的良心微痛。可是别弄错：那些男人畜生都不要的、残酷骗人的纸包，只会叫人心灰。我想象不出比这更巨大、更残忍的失望了：可怜的女人解开别墅住户体贴备好的牛皮纸和白细绳，却发现里面是食品柜大扫除的出货。
 
 落魄者到后门口来，不单是为吃的。她心里总残存着一线希望：兴许能碰上一双靴子。但自大战以来，这类馈赠又稀罕又贵重；诚如一位同道的落魄者——在路上走了约莫十五年——向我担保的，如今连一条旧裙子都难得讨到了。
 

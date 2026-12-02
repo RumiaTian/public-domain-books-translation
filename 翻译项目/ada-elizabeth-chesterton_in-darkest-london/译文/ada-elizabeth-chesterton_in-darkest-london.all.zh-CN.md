@@ -290,7 +290,7 @@ She smiled very sweetly at a dark Jewess with blazing eyes and a tragic face. I 
 
 「两个月后我就要生了，」她说，「你知道，这是我第二个孩子。头一个是男孩，所以我想让快来的这个是个女孩。我本想再在原地方多待一个月，可我家夫人觉得我最好别待。她写信给救世军，今天下午我就去一所母亲之家。她待我很好。」
 
-她朝一个黑发犹太姑娘甜甜一笑。那姑娘目光灼灼，一脸悲剧情。我从没见过这样凄惨可怜的嘴。她答话的嗓音火热而凶狠。
+她朝一个黑发犹太姑娘甜甜一笑。那姑娘目光灼灼，一脸悲戚。我从没见过这样凄惨可怜的嘴。她答话的嗓音火热而凶狠。
 
 「你能得多少好意都得要，姑娘，我也是。这个是我的头一个，我保证没有第二个。天哪！」她捏紧瘦手，痛切声讨，「男人都是坏种，不是吗？我们要为他们的快活付代价，真是天杀的不像话！」
 
@@ -326,7 +326,7 @@ The Jewess had a catch in her throat.
 
 「孩子他爸出钱呗，当然。他起先想赖掉这份责任，因为我像个傻瓜似的烧了他的信——知道他不肯娶我的时候我气疯了。可我妹妹作了证，钱我按期拿得到。第二个孩子的爸不会有什么麻烦；他是个好人。你呢？他娶亲了没有？」
 
-「没有。」悲剧情的那个说。
+「没有。」那位悲戚的姑娘说。
 
 「那你为什么不跟他把婚结了？」
 
@@ -526,7 +526,7 @@ Another section is the cheaper kind of prostitute. The girl, or young woman, who
 ===Chinese===
 可以看出，被抛弃者世界里有一支队伍是得到相当照应的。未婚母亲，无论出身哪个阶层，都不难找到一只善意的手；而且如我所说，难关一过，她多半能在平静的水域寻到安全的泊位。赤贫女性的其余门类，则包括：流动街头小贩、流动办公室清洁工、打零工的钟点女佣。这些都属于浮动人口，无家无舍，挣一口吃一口，能怎么睡、能几时睡、能睡哪儿就怎么睡。
 
-另一支是低档的妓女。那些头上没有片瓦、连做这行买卖都没有一间屋子的姑娘或年轻女人，只得为几个便士，在死巷里、暗处里操持她们的行当。她们——当钱凑得够时——在公共寄宿旅舍找一张床，价钱从十便士到一先令两便士不等。再者，还有路上的女人：贩卖家宅零碎——火柴、发夹和别的小玩意——走固定的路线，每隔几周回伦敦一趟。这些女人大都栖身于临时收容病房或廉价宿夜所（doss house）。她们是非常分明的一类人，体格和精神都结实。把她们逼上这种生活的，是房荒的惨烈，是先令购买力的跌落。
+另一支是低档的妓女。那些头上没有片瓦、连做这行买卖都没有一间屋子的姑娘或年轻女人，只得为几个便士，在死巷里、暗处里操持她们的行当。她们——当钱凑得够时——在公共寄宿旅舍找一张床，价钱从十便士到一先令两便士不等。再者，还有路上的女人：贩卖火柴、发夹和别的小零碎——走固定的路线，每隔几周回伦敦一趟。这些女人大都栖身于临时收容病房或廉价宿夜所（doss house）。她们是非常分明的一类人，体格和精神都结实。把她们逼上这种生活的，是房荒的惨烈，是先令购买力的跌落。
 
 ===Original===
 There is a deplorable lack of proper accommodation for the itinerant London outcast. Be she matchseller or prostitute, she should have the opportunity of getting a decent bed on payment of a fixed sum. Outside the Salvation Army shelters, the standard of cleanliness is variable. Among the public lodging houses, run for individual profit, it is extremely low, and in some of these places the beds are stained, the blankets dirty, the washing accommodation of the most rudimentary kind, and this, it is somewhat disconcerting to find, in houses licensed by the London County Council and under its inspection. Certain religious bodies other than the Salvation Army also run women’s lodging houses; these I shall deal with in turn. I have stayed at nearly all of them and know their slightest variation from type.
@@ -588,7 +588,7 @@ I nodded, and more with the desire to terminate the interview than any hope of a
 “That’s all right,” he said, “I’ll treat you.”
 
 ===Chinese===
-我的哭没有持续多久，也无人理会。但愿我有恰当的言辞，来描画随后发生的事——那阵突然而至、温暖我灵魂的福乐的慰藉。透过泪眼，一个高大而和善的工人身影立在了我面前。
+我没独自哭上多久，便有人来理会了。但愿我有恰当的言辞，来描画随后发生的事——那阵突然而至、温暖我灵魂的福乐的慰藉。透过泪眼，一个高大而和善的工人身影立在了我面前。
 
 「怎么啦？」他说。
 
@@ -642,7 +642,7 @@ There are quite a number of matchsellers who have not thought out their techniqu
 ===Chinese===
 街头卖货的第一次尝试，教了我许多。这一行与其他各行商业原理相通：你必须找到新的切入点。站在阳沟里，伸出的手里托着一摞火柴盒，石头似的脸上挂一副愁苦相——这比无用还糟，只会惹人烦。过路人会盘算：买你一盒，你手里还剩一摞，他这几个便士，对你愁苦的总量减轻不了分毫。不，成功的诀窍是：站到人行道上——只要你安静规矩，警察不会来管——火柴揣在口袋里，眼观六路，物色你的人。然后，一瞧见有可能上钩的对象，带着明朗的笑和一句爽快话直逼过去，十拿九稳能拿下。那天下午我干得不坏：火柴以每盒四便士卖掉，净赚六便士；随后一时忘形，钻进一家食铺，香肠配洋葱大嚼了一顿。
 
-卖火柴的人里，颇有一些全然不动脑筋琢磨技术的，日复一日在同一个老摊位上，挂着同一副无望的愁苦脸。老手们则练出了一种结结实实的快活动儿。我认识一位老太太，她磨出了一套势不可当的浓烈诙谐。她是获准进西区几家酒吧的少数幸运者之一，回回都把货卖出去。她够精明，坚持要买主把火柴留下。哪怕最慷慨的男人，若被一而再、再而三地要求白白掏钱——哪怕只是最小的数目——却得不到对价，心里也会窝火。这份体贴，路边商人里懂得的远非全体。西区有个坏脾气的女人，谁要是拿了火柴抵钱，她就开口大骂，骂得琳琅满目，听来倒也好笑；但总的说来，这个路数无可推荐。
+卖火柴的人里，颇有一些全然不动脑筋琢磨技术的，日复一日在同一个老摊位上，挂着同一副无望的愁苦脸。老手们则练出了一种结结实实的快活劲儿。我认识一位老太太，她磨出了一套势不可当的浓烈诙谐。她是获准进西区几家酒吧的少数幸运者之一，回回都把货卖出去。她够精明，坚持要买主把火柴留下。哪怕最慷慨的男人，若被一而再、再而三地要求白白掏钱——哪怕只是最小的数目——却得不到对价，心里也会窝火。这份体贴，路边商人里懂得的远非全体。西区有个坏脾气的女人，谁要是拿了火柴抵钱，她就开口大骂，骂得琳琅满目，听来倒也好笑；但总的说来，这个路数无可推荐。
 
 ===Original===
 There are a certain number of women who, day after day, sell matches. Others like myself take it up as an odd job to help them over a bad stile. It is astonishing, however, that so many manage to make some sort of a living, though very few achieve even the semblance of a home. For the outcast has no abiding place; and always, in hot or cold weather, when it is wet and when it is dry, there remains the eternal problem—where and how to get a bed.
@@ -950,7 +950,7 @@ Consider for a moment what this means. A woman goes to bed with all the day’s 
 ===Chinese===
 我跟着她穿过院子，进一扇阴森森的门，登上一段石阶，到一个楼梯口，那儿开着一个房间，通着另外两间。我的睡处在一楼。上面几层的格局大同小异。三张床排成一列，床脚横着第四张。我的靠墙，离门最远。地板是干净的——论清洁，能说的也只有这一句。我的床硬得很，疙疙瘩瘩，污渍斑斑。床单显然被睡过许多回，没有枕套，毯子短得你必须二选一：冻脚，还是冰肩膀。我睡的房间里没有任何盥洗设施，隔壁房间尽头有一张洗脸架，看样子要伺候整层楼的人。另一处洗漱的地方在院子外的洗涤房，备着白铁盆，而且只通冷水。
 
-想一想这意味着什么。一个女人带着一整天的污垢与疲惫上床。早晨她若想洗一洗——谁不想呢？——她要么在有限的一点水里沾一沾，要么下楼穿过院子进洗涤房。而这就意味着她必须穿戴齐整才能下楼——你的衣柜是随身背着的——然后在一月寒冬清晨的石板地上再脱下来。男人进公共寄宿旅舍，处境天差地别。他能洗个热水澡，愿意的话，还能把衬衫衬裤洗了，放进热风烘衣柜几分钟烘干。女人——她的身体构造本要求比男人更讲究的清洁——却被挡在肥皂和水之外，除非她准备忍受上述那些不堪的条件。
+想一想这意味着什么。一个女人带着一整天的污垢与疲惫上床。早晨她若想洗一洗——谁不想呢？——她要么在有限的一点水里沾一沾，要么下楼穿过院子进洗涤房。而这就意味着她必须穿戴齐整才能下楼——你的衣柜是随身背着的——然后在寒冬清晨的石板地上再脱下来。男人进公共寄宿旅舍，处境天差地别。他能洗个热水澡，愿意的话，还能把衬衫衬裤洗了，放进热风烘衣柜几分钟烘干。女人——她的身体构造本要求比男人更讲究的清洁——却被挡在肥皂和水之外，除非她准备忍受上述那些不堪的条件。
 
 ===Original===
 This lack of washing accommodation is not confined to Kennedy Court. Women’s public lodging houses are all deficient in this respect, though the establishments run by religious bodies are generally better equipped.
@@ -1020,7 +1020,7 @@ Soon one of the costumes will have to go. It will be necessary to sell it for fo
 
 这就是无家者中间日复一日上演的事。走到身子酸痛、头脑半麻木。落魄的人为了夜里有个遮蔽而干出绝望的事，还奇怪吗？这个女人，我想，并不是妓女——除了自保逼着她不择手段弄钱的时候。我猜她从前做过店员，或者自己开过寄宿旅舍。你几乎能描出她一步步的滑落：从一间屋挪到另一间屋，房租越来越便宜，每次总落下点什么，直到最后，全部家当穿在身上，赤贫迎面而来。
 
-不久，两套衣裳里的一套就得去了。得把它卖掉换饭吃、换住处。然后她的靴子会开始绽线，剩下那套衣裳会越来越脏，内衣换了又换不成，末了，也许她会被发现倒在街头，不省人事。十有八九，她会在警局被起诉「无可见生计来源」。运气好，送济贫院；运气差，进监狱。无论如何，这段间歇不会长；她还会走进天光里，继续那走啊走啊——那没完没了、单调磨人的走啊走啊。
+不久，两套衣裳里的一套就得去了。得把它卖掉换饭吃、换住处。然后她的靴子会开始绽线，剩下那套衣裳会越来越脏，连内衣也无从更换，末了，也许她会被发现倒在街头，不省人事。十有八九，她会在警局被起诉「无可见生计来源」。运气好，送济贫院；运气差，进监狱。无论如何，这段间歇不会长；她还会走进天光里，继续那走啊走啊——那没完没了、单调磨人的走啊走啊。
 
 ## V The Price of a Bed / 五　一张床的价钱
 
@@ -1066,7 +1066,7 @@ I think the only avenue of hope lies in a different direction. In the first plac
 An astonishingly high standard of self-respect is maintained among these girls. Directly they earn a shilling they will spend fourpence of it in a bath. They neglect no opportunity of washing their underwear, and their clothes are carefully brushed, indeed I have often wondered how they manage to appear so spick and span. I have been in the kitchen of a lodging house and seen a girl whom I met a few days before, enter almost dead with exhaustion. She has been two nights without a bed and has staggered into the kitchen for half-an-hour’s rest before she “walks” again. Her feet are swollen and bleeding, the cheap silk stockings all in holes, but she still maintains a meticulous neatness about her small hat and her cheap coat and frock. Powder, rouge and lipstick repair the ravages of fatigue, a borrowed needle and cotton deal with the stockings and she sets forth again looking like a rose refreshed. Their clothes are of the cheapest, generally bought from the little shops in Soho, or in the East End of London. The material is not high class, cotton plays a great part in its composition, but the cut is very good, and not always supplied by the tailor. Very often the girl will alter it herself, with a companion’s help and the aid of a few pins. So much comprehension, such amazing generosity, such swift compassion; all wasted in prostitution for the want of common sense, help and understanding.
 
 ===Chinese===
-这些姑娘维持着一份惊人高涨的自尊。一挣到一先令，她们就肯花四便士洗一个澡。她们不错过任何洗内衣的机会，外衣刷得仔仔细细——我常常纳闷，她们是怎么做到那副干净齐整模样的。我曾在寄宿旅舍的厨房里，看见几天前认识的 一个姑娘走进来，累得几乎半死。她两夜没有床睡，踉跄着进厨房歇半个钟头，好接着再「走」。她双脚肿胀流血，廉价的丝袜全是洞，可她那顶小帽子、那件便宜的外衣和连衣裙，依旧收拾得一丝不苟。粉、胭脂和口红修补着疲惫的痕迹，借来的针线对付了丝袜，她再度出发时，活像一朵重新沐过露的玫瑰。她们的衣裳是最便宜的那种，多从苏活区（Soho）的小铺子或伦敦东区买来。料子不高档，棉布占大头，可剪裁很好，且不全是裁缝的手笔——常常是姑娘自己改的，一个同伴搭把手，再借几枚别针。这么多的善解人意，这般惊人的大方，这般敏捷的同情心——全都因为缺少常识、帮助和理解，而白白耗掷在卖淫里。
+这些姑娘维持着一份惊人高涨的自尊。一挣到一先令，她们就肯花四便士洗一个澡。她们不错过任何洗内衣的机会，外衣刷得仔仔细细——我常常纳闷，她们是怎么做到那副干净齐整模样的。我曾在寄宿旅舍的厨房里，看见几天前认识的一个姑娘走进来，累得几乎半死。她两夜没有床睡，踉跄着进厨房歇半个钟头，好接着再「走」。她双脚肿胀流血，廉价的丝袜全是洞，可她那顶小帽子、那件便宜的外衣和连衣裙，依旧收拾得一丝不苟。粉、胭脂和口红修补着疲惫的痕迹，借来的针线对付了丝袜，她再度出发时，活像一朵重新沐过露的玫瑰。她们的衣裳是最便宜的那种，多从苏活区（Soho）的小铺子或伦敦东区买来。料子不高档，棉布占大头，可剪裁很好，且不全是裁缝的手笔——常常是姑娘自己改的，一个同伴搭把手，再借几枚别针。这么多的善解人意，这般惊人的大方，这般敏捷的同情心——全都因为缺少常识、帮助和理解，而白白耗掷在卖淫里。
 
 ===Original===
 Furthermore, at the risk of repetition, I must state again that there is little or no drinking among this type of prostitute, and that the root cause of their condition is an economic one. It will be argued, very rightly, that a little strength of mind, a small amount of courage, would have saved them from such a plight. The domestic who has outstayed her allotted hour; the girl who has slipped out of her home; the nursery governess who has taken French leave, all these could have retrieved their position had they faced the music. But unless you have been in direct contact with the type of which I am writing, you cannot understand how difficult, if not impossible, it is for them to approach a woman of a different social caste. Embedded in their psychology is the belief that their employer will, and must, not only censure, but punish their lapse from duty, and in the main their belief is right. The average mistress, faced by her domestic after a night’s absence, or even part of a night, would inevitably tell her to go without further notice. It is to avoid this unpleasantness that the defaulting absentee does not return. She prefers to join the ranks of the destitute.
@@ -1249,7 +1249,7 @@ She was obviously a woman of good mentality. Her speech was smooth, and her acce
 
 有些人生来如此——也许是某种遥远吉普赛血统的遗传；另一些人是后天才染上对四壁一顶的恐惧，再多的苦难也驱不散它。我的朋友，我想，属于后一类。我揣想她坐过一阵牢，因为她有个习惯，会突然鬼鬼祟祟地回头张望，仿佛料着法律之手随时会扣上她的胳膊。这份惊惶还有另一个缘故。我后来发现她吸毒，兴许还兼做贩毒的生意贴补收入。那一路走得实在古怪。我对笼罩着她的神秘气氛很敏感；我们虽不交谈，却不觉得沉默的存在。
 
-她显然是个心智健全的女人。谈吐流利，口音里带一点上流的意味。后来我重访旧地时，常在沙夫茨伯里大道一带寻找我这位长毛绒大衣的朋友，却再也没瞥见过她。这也不奇怪。同类聚同类，落魄者引力落魄者；除非我再脱下舒适的家，跨过那条分隔温饱与饥饿的界线，我是再见不着她了。
+她显然是个心智健全的女人。谈吐流利，口音里带一点上流的意味。后来我重访旧地时，常在沙夫茨伯里大道一带寻找我这位长毛绒大衣的朋友，却再也没瞥见过她。这也不奇怪。同类聚同类，落魄者吸引落魄者；除非我再脱下舒适的家，跨过那条分隔温饱与饥饿的界线，我是再见不着她了。
 
 ===Original===
 We crossed Waterloo Bridge and turned towards the New Cut. I always feel a curious spiritual depression when I am on the south side of the river. Progress a little farther and the raucous vulgarity of Brixton, the muffled seriousness of Streatham, make their own atmosphere, but the immediate effect when you cross any of the bridges is as potent as anything you can experience in Bethnal Green or in Haggerston, that place of the distressed.
@@ -1490,7 +1490,7 @@ But such is not the luck of woman. Too often she is regarded as a perambulatory 
 
 It is not for food alone that the outcast comes to the back door. There is always the lingering hope that a pair of boots may come her way. But since the war, such gifts are very rare and very precious, and indeed as a fellow outcast, some fifteen years upon the road, assured me, it is but seldom nowadays that you get so much as an old skirt.
 ===Chinese===
-女人却没有这样的运气。她太常被当作一只行走的垃圾桶：磨损的面包包、发霉的土豆、干酪硬皮，一股脑塞给她，既清了食品柜，又敷一敷那份偶尔袭扰营养充足者的良心微痛。可是别弄错：那些男人畜生都不要的、残酷骗人的纸包，只会叫人心灰。我想象不出比这更巨大、更残忍的失望了：可怜的女人解开别墅住户体贴备好的牛皮纸和白细绳，却发现里面是食品柜大扫除的出货。
+女人却没有这样的运气。她太常被当作一只行走的垃圾桶：放坏的面包包、发霉的土豆、干酪硬皮，一股脑塞给她，既清了食品柜，又敷一敷那份偶尔袭扰营养充足者的良心微痛。可是别弄错：那些男人畜生都不要的、残酷骗人的纸包，只会叫人心灰。我想象不出比这更巨大、更残忍的失望了：可怜的女人解开别墅住户体贴备好的牛皮纸和白细绳，却发现里面是食品柜大扫除的出货。
 
 落魄者到后门口来，不单是为吃的。她心里总残存着一线希望：兴许能碰上一双靴子。但自大战以来，这类馈赠又稀罕又贵重；诚如一位同道的落魄者——在路上走了约莫十五年——向我担保的，如今连一条旧裙子都难得讨到了。
 
@@ -1726,7 +1726,7 @@ I followed the bright-faced young woman along a bleak corridor, dressed in the w
 This was a polite way of telling me that should my garments prove to be verminous they would be dealt with. There is always a hot chamber working in the House. Sometimes the clothes suffer as well as the insects, and the unfortunate casual gets back a singed skirt, or a scorched petticoat. I was put wise as to this by a wonderful woman, by name Kitty Grimshaw, one of the finest characters on the road.
 
 ===Chinese===
-我穿着济贫院的睡袍跟在面包鲜亮的年轻女子身后，走过一条阴冷的走廊——那是一件条纹衣裳，背后系扣，袖子又长又裹身。
+我穿着济贫院的睡袍跟在面色鲜亮的年轻女子身后，走过一条阴冷的走廊——那是一件条纹衣裳，背后系扣，袖子又长又裹身。
 
 「把衣服搁在门外地上，」她说，「有人来查验，必要时——烘烤。」
 
@@ -1896,7 +1896,7 @@ I went to the attendant and asked if I could go. It was then that the jaws of th
 
 「可是——可是我有个工作的机会。要是扣在这儿，兴许就黄了。」我已经能从自己的嗓音里听出那种越拔越高的、说明神经亢奋的调门。我明白，若不保持冷静，必定激起官府的敌意。在一切收容机构的生活里，情绪发作传染得可怕，风声一起，官府的心思便受了惊，朝那倒霉的恳求者当头压下。
 
-「主管人十点钟上下楼，」她说，「这会儿你先干点活儿。」
+「主管人十点钟左右上来，」她说，「这会儿你先干点活儿。」
 
 ===Original===
 She motioned me towards Kitty, and obediently I went and asked what I was to do. Kitty at that moment was cleaning the grate, heaving up great handfuls of ashes—they are not lavish with implements in the House—to a running commentary on life in general and her own adventures in particular.
@@ -2162,7 +2162,7 @@ It was Kitty who put me wise as to the advantages and disadvantages of certain l
 A second argument is that were the casual put to do economic work, it would be in defiance of trade union rules and regulations. I admit the validity of the contention within limits. It would obviously be improper to institute any kind of workshop or factory from which goods could be marketed. The same objection would hold good were the goods simply for local consumption. But there can be nothing to prevent the women being set to do jobs which would materially affect the well being of all casuals. They could wash the nightgowns, etc., used by the inmates or make new ones. They could hem tea cloths and dusters; they could make up garments from the rolls of material sent by the charitable. They could even knit shoes and frocks for the babies born in the Infirmary. Those with an aptitude for cooking, could work in the kitchen. Two or three hours constructive labour would amply pay for their bed, and at the same time conserve that human dignity to which we are all entitled. The imposition of useless, meaningless tasks has a humiliating effect; they are the outcome of deliberate design.
 
 ===Chinese===
-第二种论调说，倘若叫收容者做有经济产出的活，便是违犯工会的规章条令。这主张在限度之内，我承认其成立。开设任何可以把货品推向市场作坊工厂，显然不合适。即便货品仅供本地消费，同样的反对也站得住。但派女人们做些切实关系全体收容者福祉的活计，则无可指摘。她们可以洗收容者们穿的睡袍等等，也可以缝制新的。她们可以给茶巾和抹布缝边；可以用善心人送来的一卷卷布料裁制衣裳。她们甚至可以给医务所里出世的婴儿织鞋织裙。有烹调天分的，可以进厨房。两三个钟头建设性的劳动，足偿床资而有余，同时保全那份我们人人有份的人的尊严。强加无谓、无意义的苦役自有其羞辱之效；那是蓄意设计的产物。
+第二种论调说，倘若叫收容者做有经济产出的活，便是违犯工会的规章条令。这主张在限度之内，我承认其成立。开设任何可以把货品推向市场的作坊或工厂，显然不合适。即便货品仅供本地消费，同样的反对也站得住。但派女人们做些切实关系全体收容者福祉的活计，则无可指摘。她们可以洗收容者们穿的睡袍等等，也可以缝制新的。她们可以给茶巾和抹布缝边；可以用善心人送来的一卷卷布料裁制衣裳。她们甚至可以给医务所里出世的婴儿织鞋织裙。有烹调天分的，可以进厨房。两三个钟头建设性的劳动，足偿床资而有余，同时保全那份我们人人有份的人的尊严。强加无谓、无意义的苦役自有其羞辱之效；那是蓄意设计的产物。
 
 ===Original===
 These and similar reforms could be brought about without any derangement of the civil machinery. If the women who sit as Poor Law Guardians would only rid themselves of the belief that destitution is the outcome of moral delinquency, instead of the result of economic pressure, much could be accomplished. But the majority of women who hold official positions on public bodies are convinced that the casual is an economic, rather than a human problem, and should be dealt with at the cheapest possible rate. It seems to have passed the consciousness of the majority of citizens that any man or woman has the right to claim a bed, inasmuch as they have contributed to the rates. For rights are the last thing that the destitute are held to possess, and the pauper, casual or residential, is only regarded as a source of national trouble and expense.
@@ -2404,7 +2404,7 @@ I could, I am sure, have sat there longer, but if you rest for more than a few m
 ===Chinese===
 我累得没法细看；落魄者之间那种你总能遇到的体谅与礼数，也使我免于攀谈的搅扰。我就坐在炉边，为自己、也为其余一切人难过。（这房子由《基督教先驱报》布道团经办，我发现他们极有基督教精神。这地方我后来重访过，届时自有一番话可说。但我头一夜流落街头的故事，不可中断它的连贯。）不多时，我又上路了。
 
-我确信本可以在那儿多坐一会儿，可你只要歇上几分钟以上，就会发僵——不光身体，连心智也僵，我说过的那套「麻醉」过程，就得从头再走一遍。我把这个区的许多宽街大路都探了一遍，渐渐折回黑修士。已过半夜，斗拳场（the Ring）附近还有一个灯火通明的螺肉摊，几只夜鸟围坐着吃。她们中间一个女人也没有。任何一种摊子都不欢迎女人；说真的，许多咖啡摊主见你独身一个女人，根本不卖给你；即便你劝得动掌柜的让你买杯茶，他的态度也无礼，甚至恶声恶气。男人里最卑贱的标本，只要付得出几便士的茶钱，都大受欢迎。可一到女人身上，就有那条根深蒂固的信条：她们必定不是好货，否则怎么没有家；不是贼就是娼，无论哪一种，哪怕同她们做一笔买卖，都可能招来警察的麻烦。
+我确信本可以在那儿多坐一会儿，可你只要歇上几分钟以上，就会发僵——不光身体，连心智也僵，我说过的那套「麻醉」过程，就得从头再走一遍。我把这个区的许多宽街大路都探了一遍，渐渐折回黑修士。已过半夜，斗拳场（the Ring）附近还有一个灯火通明的螺肉摊，几只夜鸟围坐着吃。他们中间一个女人也没有。任何一种摊子都不欢迎女人；说真的，许多咖啡摊主见你独身一个女人，根本不卖给你；即便你劝得动掌柜的让你买杯茶，他的态度也无礼，甚至恶声恶气。男人里最卑贱的标本，只要付得出几便士的茶钱，都大受欢迎。可一到女人身上，就有那条根深蒂固的信条：她们必定不是好货，否则怎么没有家；不是贼就是娼，无论哪一种，哪怕同她们做一笔买卖，都可能招来警察的麻烦。
 
 ===Original===
 When I hear eloquent and educated women declaim on the platforms as to the wrong done to our sex by some inequality of the law that gives the father priority of control over the child, or makes the husband responsible for his wife’s debts, my mind goes spinning back to those real disabilities which press on woman. Feminism might never have blared its trumpet for all the good it has done the derelict. Women have won the vote, it is true, but they have not won the right to decent lodging house accommodation, they have not won the right to purchase at a coffee stall a cup of tea or coffee or a penny bun. Their only hope of getting such refreshment, with civility, is to accompany a man. Woman qua woman among the derelict bears all the disabilities of her sex—and no one cares a pin about it.
@@ -2516,7 +2516,7 @@ Throughout my many adventures I never chanced on a brutal or uncivil man. There 
 
 可是习俗与教养，还有那一点连赤贫也扼杀不掉的洁癖，使他的请求无从应允。我很客气地谢了他，说我必须赶路，丢下他满腹狐疑、连声抗议地走了。
 
-在我诸多历险中，我从未撞见一个粗暴或无礼的男人。在那些因穷困、或因职业而深夜行街的人们中间，存在着一种温文的骑士精神。工人也好，流浪汉也好，绝不会把你错当成另一种人；那条「搂腰」的建议，不过是邀你共舞一曲的等价物罢了。唯一的分别是：在无家可归者的世界里，你只管捉住飞逝的当下；今夜你或许在维多利亚堤岸，明天也许就到了斯特里瑟姆山，或肯萨尔绿野。
+在我诸多历险中，我从未撞见一个粗暴或无礼的男人。在那些因穷困、或因职业而深夜行街的人们中间，存在着一种温文的骑士精神。工人也好，流浪汉也好，绝不会把你错当成另一种人；那条「搂腰」的建议，不过是邀你歇舞闲坐的等价物罢了。唯一的分别是：在无家可归者的世界里，你只管捉住飞逝的当下；今夜你或许在维多利亚堤岸，明天也许就到了斯特里瑟姆山，或肯萨尔绿野。
 
 ===Original===
 I have a very precious memory of one particular night. The bitter weather had broken, and it was mild, almost warm. I had come down the Embankment to go to the Metropolitan Asylums’ Board Office under Hungerford Bridge. There, as I have said, you may apply between the hours of 10 p.m. and 2 a.m. for a bed. The lucky ones are sent off to the Salvation Army Shelters, where they are housed free of charge, others are despatched to the Church Army, and the latest comers are sent to Southwark Casual Ward.
@@ -2662,7 +2662,7 @@ On most evenings the Asylums Board Office contains an assortment of derelicts. T
 ===Chinese===
 这不过是我遇到的许多骑士风度中的一例——不止我，凡在我这种处境的人都会遇到。我不信迪克为他善待的女人的道德品性操过什么心。我不信他问过自己我是娼妇还是贼；他喜欢上了我，因为他没有被外表蒙住眼，在一个落魄女人身上认出了同他自己相近的东西，于是把自己信任的凭证和自己慷慨的大宗财富，一并奉给了她。
 
-大多数晚上，收容事务局办事处里聚集着各式各样的落魄者。最潦倒的街头小贩走投无路时上这儿来。困在伦敦的女人们也摸到这儿来。全伦敦的警察都奉命把两性落魄者中想讨床位的一律送到这里。然而申请人中难得见到妓女。她们中的一位我只遇见过一回。那是个俊俏的小人儿，一件薄外衣穿出一股气派。她照例穿着那双落日色的长袜，漆皮鞋却破得可怜。她怯生生地四下张望，朝我走来，讨一点安心。
+大多数晚上，收容事务局办事处里聚集着各式各样的落魄者。最潦倒的街头小贩走投无路时上这儿来。困在伦敦的女人们也摸到这儿来。全伦敦的警察都奉命把两性落魄者中想讨床位的一律送到这里。然而申请人中难得见到妓女。她们中的一位我只遇见过一回。那是个俊俏的小人儿，一件薄外衣穿出一股气派。她照例穿着那双夕阳色的丝袜，漆皮鞋却破得可怜。她怯生生地四下张望，朝我走来，讨一点安心。
 
 ===Original===
 “There’s no fear of their sending me to gaol, dear, is there? It was a bobby who sent me here, he said they’d give me a bed. I haven’t been in bed for two nights, business has been too bad. I couldn’t raise the price even for a shakedown. But—but—I can’t risk being sent to choky; you don’t think they’ll run me in, dear, do you?”
@@ -2716,7 +2716,7 @@ I did not get much pleasure from watching the people in the park. Generally spea
 
 ===Chinese===
 
-对街头小贩来说，星期天是清淡的日子。至少在一早，谁也不乐意被人缠着买火柴。人们心里有个笼统的想法：生活里那些不痛快的事，该藏到做完礼拜之后再露面。事实上，做过礼拜并不使人更肯施舍。我朝这个方向做过些试验聊以自娱，却从没从哪位准信徒手里得到过一个便士。等他们出了上帝的殿堂，心肠才会软上一点；若瞅准时机，趁他们离开礼拜、还没回到家吃午饭的当口下手，说不定运气不坏。
+对街头小贩来说，星期天是清淡的日子。至少在一早，谁也不乐意被人缠着买火柴。人们心里有个笼统的想法：生活里那些不痛快的事，该藏到做完礼拜之后再露面。事实上，去做礼拜并不使人更肯施舍。我朝这个方向做过些试验聊以自娱，却从没从哪位准信徒手里得到过一个便士。等他们出了上帝的殿堂，心肠才会软上一点；若瞅准时机，趁他们离开礼拜、还没回到家吃午饭的当口下手，说不定运气不坏。
 
 当然，凡是有点头脑的人，都不会想星期天到公园的人群里去卖火柴、讨铜板。我很想试试看，向那些盛装赴礼拜的华服夫人中的一位讨一夜床钱，可又觉得太冒险。十有八九我会被抓进局子，而至少在这次冒险里，那滋味我还不打算领教。
 
@@ -3024,7 +3024,7 @@ The many indescribable noises broke into definite movement. The woman was upstai
 
 那是个瘆人的夜晚。我渴求的睡眠——我的身体和灵魂都在哀告的睡眠——偏偏不来。这支夜之大军在场，有某种骇人的东西；我感到自己被一股人间荒凉的大潮围住，它随时可能把我压倒、吞没。济贫院的囚室里好歹是独自一人，可这挤满床铺的空旷大病房里，有比孤独更糟的东西。没有一刻安宁；人声像密林中的叶子窸窣不休，底下伴着接连不断的咳嗽。我从不知道咳嗽竟有这么多种、这么多样。一个可怜人一声接一声地咳，咳了几个钟头，手绢都浸透了血。没有人睡得安稳，没有人得到休息。当叶子的窸窣平息下去，又响起风声掠过海面似的呜咽；有一回，一个女人在痛苦中尖叫起来：「我喘不上气——我喘不上气。」
 
-那许多难以名状的声响忽然化作了明确的行动。那女人在楼上回廊里。怀着赤贫者特有的敏捷的善意，人们从大厅四面下了床，朝她围拢过去；一个个好奇又可怜的身影，有的身上还挂着仅剩的最后几缕睡衣碎片——那是她们无尽跋涉中一直随身带着的；有的衣衫半褪，赤着脚，只穿一条裙子和一件男人的毛线衣；还有的索性和衣而卧，也许是羞于露出那身聊胜于无的内衣，也许是太要强，或者太冷，不肯脱去外衣。姑娘还在喊叫，翻来覆去。有人去请所长，所长旋即赶到，身后跟着一串焦急的人。她给病人滴了药水，第二剂下去，疼痛平息了。
+那许多难以名状的声响忽然化作了明确的行动。那女人在楼上回廊里。怀着赤贫者特有的敏捷的善意，人们从大厅四面下了床，朝她围拢过去；一个个奇特又可怜的身影，有的身上还挂着仅剩的最后几缕睡衣碎片——那是她们无尽跋涉中一直随身带着的；有的衣衫半褪，赤着脚，只穿一条裙子和一件男人的毛线衣；还有的索性和衣而卧，也许是羞于露出那身聊胜于无的内衣，也许是太要强，或者太冷，不肯脱去外衣。姑娘还在喊叫，翻来覆去。有人去请所长，所长旋即赶到，身后跟着一串焦急的人。她给病人滴了药水，第二剂下去，疼痛平息了。
 
 ===Original===
 
@@ -3106,7 +3106,7 @@ Trucks of newly-baked bread, rolls and French twists, and delicious little brioc
 
 ===Chinese===
 
-那天早晨，我发觉自己置身于一个出乎意料的世界。它这么早就已苏动，简直像一座欧陆城市。白教堂已经上工了；街上异国的面孔灼灼发亮。人人互道早安——多半用的是外国话；敞开的门口和店面前，不时闪过一抹鲜亮的颜色。这里的人多半是犹太人，小店主尤其如此，有些人至今还保留着东方出身的种种外部印记。
+那天早晨，我发觉自己置身于一个出乎意料的世界。它这么早就已苏醒，简直像一座欧陆城市。白教堂已经上工了；街上异国的面孔灼灼发亮。人人互道早安——多半用的是外国话；敞开的门口和店面前，不时闪过一抹鲜亮的颜色。这里的人多半是犹太人，小店主尤其如此，有些人至今还保留着东方出身的种种外部印记。
 
 我看见一位白须长长的老人，穿着长袍（gaberdine）——一件黑色的长外套——正是东欧犹太区的典型装束；不多时，街上又走出一位七十岁上下、气度雍然的老妇人，裹一条绣工厚重的红披肩。这样的人物，我在华沙的犹太区见过许多回。有象征意味的不只是那条披肩；这位以色列的母亲属于旧秩序，按那一套法度，妇人一成婚就得剃去头发，不管她多么年轻貌美。道理是：身为人妻，便不可再在任何男人眼里显得美丽——虽然丈夫竟不例外，未免苛酷。在华沙，你会不断遇上戴着一顶不合适的假发、遮不严秃顶的犹太老妇人；想不到在白教堂也会碰见这样一位，我着实吃了一惊。
 
@@ -3124,7 +3124,7 @@ This is one of the few points where what is known as the criminal world touches 
 
 白教堂也是各种小百货买卖的地方。金属小杂货的市场就在这儿——我贩的就是这类货——我还寻访到一家小工厂，专做香烟盒和火柴盒，做工不输任何德国货。街头小贩也在这儿按批发价买吊袜带、粉扑、一盒盒巧克力等等——都是那些在酒馆吧台讨生活、在剧院门口伺候排队人群的男男女女的全部家当。想在大路边上脱手这类东西未免太冒险，除非你在警察那边根基很硬。
 
-再者，白教堂还是那种来路神秘的货色不难脱手的地方之一。我知道有那么一家酒馆，在那儿我亲眼见过新款裙子几先令就换了手——同样的东西，邦德街的铺子要卖几英镑。巴黎产的帽子也流到这里，不是批发盗窃的赃物，就是顺手牵羊的好收成。白教堂路上你会见到许多顶带着和平街气息的帽子，戴它们的姑娘明摆着没钱从正牌市场上买。毛皮也在这一带的雅座酒吧里转手；那些价值较低、也不易追查的货色，偶尔由街头小贩买下，再转卖给一群特殊的主顾。
+再者，白教堂还是那种来路神秘的货色不难脱手的地方之一。我知道有那么一家酒馆，在那儿我亲眼见过新款裙子几先令就换了手——同样的东西，邦德街的铺子要卖几英镑。巴黎产的帽子也流到这里，不是大规模盗窃的赃物，就是顺手牵羊的好收成。白教堂路上你会见到许多顶带着和平街气息的帽子，戴它们的姑娘明摆着没钱从正牌市场上买。毛皮也在这一带的雅座酒吧里转手；那些价值较低、也不易追查的货色，偶尔由街头小贩买下，再转卖给一群特殊的主顾。
 
 这是所谓犯罪世界与赤贫者相接的少数几个点之一。总的说来，这两个世界判然有别、互不相涉。那些在罪案里闯荡的不法之徒，可受不了赤贫者耐心忍受的境况。有时候，如我们见过的，妓女越界过去，偶尔偷点什么，被送进监狱。但这通常是例外；这两拨人并不互通。
 
@@ -3140,7 +3140,7 @@ It was a noisome occupation, and I could not face the possibility of practising 
 
 这些每夜进行物物交换与买卖的酒吧，无家可归者中更潦倒的人是不来的。这些人自有他们认可的落脚酒馆——等他们凑得出喝一杯的钱。但这很难得。真的，他们的生活水准低到这个地步：一旦运气来了，喝上一杯啤酒，往往就把他们放倒了。我们常读到这样的新闻：某女子无以为生，醉倒在街头，被人发现。她那身褴褛被描绘一通，十有八九归结到酗酒癖上，说是酒把她拖到了赤贫。我确信事实并非如此。真相是：这可怜人被人请了麦酒、黑啤、甚至一点威士忌，扛不住那点后劲。赤贫者中有相当多的人早已失了对酒的欲望；他们太不惯那味道，根本不想喝。年长的女人喜欢烟草——弄得到的话——她们多半是嚼的；另一些则格外偏爱鼻烟。
 
-我走到黑修士桥时，早晨已长大半，我汇入了每日进城的那一大群老老少少的妇女中间。这番忙碌的景象，又唤起了我对某种正经工作的渴望。我到劳工介绍所报了到，被派到一家小饭馆洗盘子。工钱八便士一小时，我在水池边以折断脊背的角度站了三个钟头，对付那些油糊糊的盘子、盆子和刀叉。
+我走到黑修士桥时，早晨已过去大半，我汇入了每日进城的那一大群老老少少的妇女中间。这番忙碌的景象，又唤起了我对某种正经工作的渴望。我到劳工介绍所报了到，被派到一家小饭馆洗盘子。工钱八便士一小时，我在水池边以折断脊背的角度站了三个钟头，对付那些油糊糊的盘子、盆子和刀叉。
 
 这营生恶心，我实在没法想象天天干它。地方局促，通风又不足。到签退的时候，我人已经吐了。
 
@@ -3190,7 +3190,7 @@ And here I would beg those of my readers, who feel in any sense the desire to he
 
 ===Chinese===
 
-正是在伦敦北边一家破宿夜所里，我看见一个姑娘突然抑制不住地悲恸起来。她不像肯尼迪大院那位妇人——她吃得太寡淡，闹不起那样剧烈的发作。她坐在床上，身上那件被风吹雨打褪了色的灰布衫，早已长得像动物的皮一样贴身，泪水顺着脸往下淌。她连一块擦泪的手绢都没有，不时抬起胳膊，用脏袖子抹一抹脸颊。起初我们没有理会。在这里，表示怜悯或发议论都不礼貌。可等到她瘦削的肩膀抖起来、双手痉挛地一张一握，我们就知道到极限了。她说她的脚疼，我们脱下那两块难以言说的皮革——用绳子绑在一起——和那几条从前是长袜的破布。她的双脚是一片溃烂的疮口，只有超人的勇气才能逼着自己在上面走路。我们绕过管事的老妇人，劝她端出热水，我们中的一个替那双可怜的脚洗净，用一条聊胜于无的毛巾擦干。可我们知道，要不了多久，那皮肉又会像先前一样乌青疼痛。让她再穿上那些带锯齿的碎皮子、那些穿烂发臭的棉布条，是不可想象的。我们不约而同地面面相觑。屋里约有七八个女人，大家凑出便士，合起来大约一先令。跟着，一位房客从包袱里翻出另一双长袜，给了姑娘；再同管事的老妇人一场火热的交涉，劝得她拿出一双旧的男人靴子，靴筒还没破。这双我们付了四便士，另出两便士买一杯茶、一块面包抹人造黄油。
+正是在伦敦北边一家破宿夜所里，我看见一个姑娘突然抑制不住地悲恸起来。她不像肯尼迪大院那位妇人——她吃得太寡淡，闹不起那样剧烈的发作。她坐在床上，身上那件被风吹雨打褪了色的灰布衫，早已长得像动物的皮一样贴身，泪水顺着脸往下淌。她连一块擦泪的手绢都没有，不时抬起胳膊，用脏袖子抹一抹脸颊。起初我们没有理会。在这里，表示怜悯或发议论都不礼貌。可等到她瘦削的肩膀抖起来、双手痉挛地一张一握，我们就知道到极限了。她说她的脚疼，我们脱下那两块难以言说的皮革——用绳子绑在一起——和那几条从前是长袜的破布。她的双脚是一片溃烂的疮口，只有超人的勇气才能逼着自己在上面走路。我们软磨硬泡打动了管事的老妇人，劝她端出热水，我们中的一个替那双可怜的脚洗净，用一条聊胜于无的毛巾擦干。可我们知道，要不了多久，那皮肉又会像先前一样乌青疼痛。让她再穿上那些带锯齿的碎皮子、那些穿烂发臭的棉布条，是不可想象的。我们不约而同地面面相觑。屋里约有七八个女人，大家凑出便士，合起来大约一先令。跟着，一位房客从包袱里翻出另一双长袜，给了姑娘；再同管事的老妇人一场火热的交涉，劝得她拿出一双旧的男人靴子，靴筒还没破。这双我们付了四便士，另出两便士买一杯茶、一块面包抹人造黄油。
 
 姑娘安安静静地收下这些馈赠；她昏昏沉沉，说不出多少话。但至少我们可以满意地知道：她的脚不会那么疼了，她出门开始一天的跋涉时，身上至少有了贴补食宿的一点东西。
 
@@ -3226,7 +3226,7 @@ I suppose it is difficult if you have never been within a mile of destitution to
 
 「碰到你说的这种女人，我总问问她怎么了，」我的一位非常善良的朋友说。「可她们从来什么都不肯告诉我。我给她们钱，买她们的火柴、买她们叫卖的任何东西，总想跟她们聊上几句，可她们不搭腔。我问她们今夜睡哪儿、走了多远的路，她们只嘟哝一句什么就走开了。」
 
-我想，若你从未在方圆一英里之内靠近过赤贫，你就很难明白她们与寻常的交流渠道隔绝得多么彻底。我朋友说的那些可怜女人，多半说不清自己从哪里来；她们自然更不知道今夜睡哪儿。况且，她们把盘问同官府联在一起，那种对收容机构永不缺席的恐惧统治着她们的心。什么都不说，就几乎无法对他们立案。一旦交代了自己的来历，就可能被抓住话柄；在一句假话和一名警察之间，距离短得可怜。你永远别指望靠直接提问问出真相。要弄清实情，唯一的办法是沉到深处，过她们的日子，受她们的匮乏。
+我想，若你从未在方圆一英里之内靠近过赤贫，你就很难明白她们与寻常的交流渠道隔绝得多么彻底。我朋友说的那些可怜女人，多半说不清自己从哪里来；她们自然更不知道今夜睡哪儿。况且，她们把盘问同官府联在一起，那种对收容机构永不缺席的恐惧统治着她们的心。什么都不说，就几乎无法对她们立案。一旦交代了自己的来历，就可能被抓住话柄；在一句假话和一名警察之间，距离短得可怜。你永远别指望靠直接提问问出真相。要弄清实情，唯一的办法是沉到深处，过她们的日子，受她们的匮乏。
 
 ## XIII The Trap of the Institution / 十三 收容机构的陷阱
 
@@ -3288,7 +3288,7 @@ Something of this you will meet in a woman who has served a long term of impriso
 
 ===Chinese===
 
-我指的这类人，并不会遇上普通成员所面对的那些难题。个性——究其极致，就是抵抗力——是很难摧毁的；可是，在半饥半饱与难得安眠的单调长河里泡久了，它的纤维也会松散、渐渐衰弱。苦难的变换是一种刺激；贫穷与宽裕的骤然交替，能激发想象、振作精神。我那位长毛绒大衣夫人就经历过这样的起落，靠这个维持住了斗志。而赤贫者中的绝大多数，踩的是一架没有尽头的踏车：瘦日子接着瘦日子，唯有忽而一夜的安眠，聊作变换。
+我指的这类人，并不会遇上普通成员所面对的那些难题。个性——究其极致，就是抵抗力——是很难摧毁的；可是，在半饥半饱与难得安眠的单调长河里泡久了，它的纤维也会松散、渐渐衰弱。苦难的变换是一种刺激；贫穷与宽裕的骤然交替，能激发想象、振作精神。我那位长毛绒大衣夫人就经历过这样的起落，靠这个维持住了斗志。而赤贫者中的绝大多数，踩的是一架没有尽头的踏车：瘦日子接着瘦日子，唯有断断续续、难得安稳的夜晚聊作变换。
 
 这样的生存抹掉个性，压垮意志，堵塞那股属于人类遗产的战斗本能。于是，我街头的姐妹们已无力去寻新的挣便士的路子。她们对冷遇只有机械的反应，人的同情在她们心里已失去了内在的意义。
 
@@ -3382,11 +3382,11 @@ For the woman who can pay, there are only the public lodging houses, and when th
 
 ===Chinese===
 
-有不少女演说家在讲坛上大谈两性道德平等，口若悬河。可她们一面为自由恋爱争取广阔天地，一面对自己姐妹中那些自由职业者的居住条件漠不关心。显然，「有一点钱过手」这个事实，就足以把那混得差些的妓女关在生活最起码的舒适之外。于是，后巷里一桩皮肉交易的男方，抬脚就能去罗顿旅舍睡上一觉——干净、井然、盥洗设备一应俱全；而他那次道德失足的搭档，出了同样的价钱，却只能将就龌龊的环境。
+有不少女演说家在讲坛上大谈两性同等「不道德」的权利，口若悬河。可她们一面为自由恋爱争取广阔天地，一面对自己姐妹中那些自由职业者的居住条件漠不关心。显然，「有一点钱过手」这个事实，就足以把那混得差些的妓女关在生活最起码的舒适之外。于是，后巷里一桩皮肉交易的男方，抬脚就能去罗顿旅舍睡上一觉——干净、井然、盥洗设备一应俱全；而他那次道德失足的搭档，出了同样的价钱，却只能将就龌龊的环境。
 
 一个不合逻辑、无从辩护的立场。
 
-赤贫者中还有一类：像我当年那样只需暂时栖身的女人——既非流浪汉也非妓女，只是一时倒了运，眼下没有住处，或虽有付床钱的钱却弄不到铺位。前一类人有几处可以白住的地方。其中办得最大、最厚道的是克里斯平街的一家天主教收容所，由邻旁仁爱会修道院的修女主持。这个地方将单辟一章细谈。我前面已经提到过它，此刻再提，是把它列入分文不取的避难所名单：不分教门，不问履历。其余的收容所包括哈克尼的马尔街和萨瑟克联合街的《基督教先驱报》布道所，我也将一一描述。第三所较小，在切尔西的国王路。它主要是收容出狱女犯的之家，也留几张床给无家可归者；即使床住满了，也很少把人拒之门外。再加上萨瑟克济贫院的临时收容病房，伦敦的免费宿夜处就算数尽了——或许还有几所只有少数人知道的小慈善屋，不在此列。
+赤贫者中还有一类：像我当年那样只需暂时栖身的女人——既非流浪汉也非妓女，只是一时倒了运，眼下没有住处，或虽有付床钱的钱却弄不到铺位。前一类人有几处可以白住的地方。其中办得最大、最厚道的是克里斯平街的一家天主教收容所，由邻旁仁爱会修道院的修女主持。这个地方将单辟一章细谈。我前面已经提到过它，此刻再提，是把它列入分文不取的避难所名单：不分教门，不问履历。其余的收容所包括哈克尼的马尔街和萨瑟克联合街的《基督教先驱报》布道所，我也将一一描述。第三所较小，在切尔西的国王路。它主要是收容出狱女犯之家，也留几张床给无家可归者；即使床住满了，也很少把人拒之门外。再加上萨瑟克济贫院的临时收容病房，伦敦的免费宿夜处就算数尽了——或许还有几所只有少数人知道的小慈善屋，不在此列。
 
 至于付得起钱的女人，就只有那些公共寄宿舍；等这些也满了，她要么在街头走夜路，要么去那几所免费收容所讨一角之地。
 
@@ -3516,7 +3516,7 @@ I have mentioned that those women who wish to spend more than five days are aske
 
 职业妇女和姑娘们能有这些便利，我很欣慰；但让我挂心的不是她们。我挂心的是另一些人——若没有圣克里斯平收容所和一两个类似地方伸出的援手，她们除非凑得出那几个便士，便没有睡到床的指望。
 
-我前面提过，想住满五天以上的女人须出示某种保荐。这类保荐许多都简陋得很。有一桩：一个女人被撵出房间，好腾给更有油水的房客，她请求再住一星期。她有工作，自豪地拿出雇主的一封信，信上写道：「玛丽·布朗在我们这里干了一年，到现在没短过我们什么。」这雇工捧着这封荐书，欢喜得放光——看来在伦敦的这一角，至少不老实是无可赦免的罪。这位收容者住满了整个季度；因为所方不反对收容者外出挣钱，而且分文不取。
+我前面提过，想住满五天以上的女人须出示某种保荐。这类保荐许多都简陋得很。有一桩：一个女人被撵出房间，好腾给更有油水的房客，她请求再住一星期。她有工作，自豪地拿出雇主的一封信，信上写道：「玛丽·布朗在我们这里干了一年，到现在没短过我们什么。」这雇工捧着这封荐书，欢喜得放光——看来至少在伦敦的这一角，不老实是无可赦免的罪。这位收容者住满了整个季度；因为所方不反对收容者外出挣钱，而且分文不取。
 
 「这能让她们添双靴子、几件衣裳，」修女说，「自己不添，也是给孩子添。她们得趁冬天多攒些，不然我们一关门，她们就没处可去了。」
 
@@ -3536,7 +3536,7 @@ Most of the women who claim refuge in the shelter are British, the percentage of
 
 「我们这儿来过文学士，」修女说，「有拿过最高理学学位的女人。还来过女医生，和一位颇有声望的画家。」
 
-她们的社会阶梯上这场跌落，说不出具体缘由：似乎谁也没坐过牢，脑子的好更是毋庸置疑。多半是某种打击、一场大的情感重负把她们压断了。她们谁也不设法重回本行；有人提议替她们找活计时，她们就消失了。她们分明不是漫游者——她们没有那份主动。神经或情感的机器里像是有什么断了，而她们已失去把它修好的欲望。
+她们在社会阶梯上的这场跌落，说不出具体缘由：似乎谁也没坐过牢，脑子的好更是毋庸置疑。多半是某种打击、一场大的情感重负把她们压断了。她们谁也不设法重回本行；有人提议替她们找活计时，她们就消失了。她们分明不是漫游者——她们没有那份主动。神经或情感的机器里像是有什么断了，而她们已失去把它修好的欲望。
 
 来所里求庇护的女人以英国人居多，外国人比例很小，犹太女人寥寥。教派上毫无区别。用那位小修女的话说，一个女人若又饿又无家可归，收下她不过是件基督徒的本分：「她信什么教，与我们无干。」
 
@@ -3748,7 +3748,7 @@ It will be seen, therefore, that no very large demand need be made on public gen
 
 当然，这样一桩节俭与慷慨的杰作，全赖两位女管事的奉献，其中一位自旅舍创办以来一直坚守此职。总的说来，只有在这样小规模的机构里，你才募得到这份使事业成功的无穷精力。更大更堂皇的地方，人的兴味与热情分岔到太多的渠道，那股让所触之物皆活的、活生生的好奇心之泉，便靠不住了。
 
-再看联合街收容所的账目——用它的正式名号，是「柳树街慈善布道会法人」（The Incorporated Willow Street Philanthropic Mission）。如我所说，这家之家的床位，一部分由付钱的房客占用，一部分每夜缴九便士到一先令，另一部分免费。房租、税捐、伙食、新铺盖、厨房器皿等等连同工钱，全年合计 799 英镑 8 先令 7 便士。这里同样要算上个人的奉献，虽然固定人手比国王路多：女管事、她的助理和两名女仆。两处的洗衣都送出去洗，是一笔很重的开销。
+再看联合街收容所的账目——用它的正式名号，是「柳树街慈善布道会法人」（The Incorporated Willow Street Philanthropic Mission）。如我所说，这家收容所的床位，一部分由付钱的房客占用，一部分每夜缴九便士到一先令，另一部分免费。房租、税捐、伙食、新铺盖、厨房器皿等等连同工钱，全年合计 799 英镑 8 先令 7 便士。这里同样要算上个人的奉献，虽然固定人手比国王路多：女管事、她的助理和两名女仆。两处的洗衣都送出去洗，是一笔很重的开销。
 
 由此可见，创办一批这样的地方，无需向社会大众索求多少慷慨。百万富翁造一座图书馆、送人民一座公园，算不得多大的社会服务；这样一份礼物动辄数以千镑计，抵得上这两所收容所资产负债表上数百镑的许多倍。而开办一所收容所只需两千镑上下；一旦运转起来，每年一千镑的进项便足以维持。我这人算术坏得出奇，但一番头脑摔跤让我确信：一镑合二百四十便士，两万四千便士即一百镑；倘若两万四千个女人每年捐十二次、每次一便士，我们手里的钱就尽够起步了。
 
@@ -3762,7 +3762,7 @@ The refuge does its work quietly and has but little recognition in the Press; in
 
 ===Chinese===
 
-考虑克里斯平街收容所的开支时，须记住男人的收容所——每夜收容一百四十人——的费用是与妇女所合并计算的。自 1860 年创办以来，恰好提供过两百三十万次免费夜宿，四百六十万顿免费餐食。这样的数字，抽象地听来没有多少意味；可当你见过摆满饮食的长桌长列，摸过女人们睡的床铺，走进她们烫脚的浴室，数字便有了新的分量——你会意识到一支浩浩荡荡的人流，其中每一个都曾被接待、被安慰。
+考虑克里斯平街收容所的开支时，须记住男人的收容所——每夜收容一百四十人——的费用是与妇女所合并计算的。自 1860 年创办以来，将近两百三十万次免费夜宿，四百六十万顿免费餐食。这样的数字，抽象地听来没有多少意味；可当你见过摆满饮食的长桌长列，摸过女人们睡的床铺，走进她们烫脚的浴室，数字便有了新的分量——你会意识到一支浩浩荡荡的人流，其中每一个都曾被接待、被安慰。
 
 收容所的费用同吉尔伯特旅舍、休养之家、仆役训练所及其他事业合在一起计算。事业如此之多、如此之广，总计达九千英镑上下。不过如我所说，这所收容所几乎是独一无二的，再照原样建一所几乎不可能。但即便想到它活动范围之广、需求源源不断，这个数目在我看来也不算大。
 
@@ -3791,7 +3791,7 @@ And it will take much to convince me that among the twenty million women in this
 
 ===Chinese===
 
-我带着一身粗粝的疲惫回到自己的家，带着一分添了的痛感的知觉，也带着对人心无限慈爱更宽更深的领会。弃民们从未辜负我。当我灵魂饥饿的时候，我的双手被那些小小的善行盛得满溢——它们在最黑暗、最荒瘠的土壤上开得最盛。我走过了一扇饱食者极少使用的门。我经受了中产阶级女人可以为之落泪、却无从理解的真实匮乏。我触到了赤贫的底；我尝过了没有搁头之地。我再不能以同样的眼睛看人生；我再不能忘记，整夜整夜，女人们在人行道上走来走去，或在陌生人的床上试着入睡。
+我带着一身粗粝的疲惫回到自己的家，带着更深的悲痛体察，也带着对人心无限慈爱更宽更深的领会。弃民们从未辜负我。当我灵魂饥饿的时候，我的双手被那些小小的善行盛得满溢——它们在最黑暗、最荒瘠的土壤上开得最盛。我走过了一扇饱食者极少使用的门。我经受了中产阶级女人可以为之落泪、却无从理解的真实匮乏。我触到了赤贫的底；我尝过了无处安头的滋味。我再不能以同样的眼睛看人生；我再不能忘记，整夜整夜，女人们在人行道上走来走去，或在陌生人的床上试着入睡。
 
 然而，我所见的一切并没有使我绝望；我反倒庆幸知道：饿坏身子也好，饿坏心智也好，都不能、也确实没有灼伤弃民的灵魂。正因如此，也因为我亲眼见到了给予之美，在唤醒同样的给予之愿以前——那愿望，存在于那些同我一样一直享有家的安稳、家的平静、家的餍足的女人中间——我无法安歇。
 
@@ -3815,7 +3815,7 @@ And it will take much to convince me that among the twenty million women in this
 
 （哈克尼马尔街 259 号）。
 
-女人们为各种缘由而来；其中很大一部分无家可归或一贫如洗，有些已同亲友疏远。常有在伦敦陷入困境的年轻女子和姑娘向收容总站求助，或由警察送来。需要较长期帮助的，转往其他救世军之家。收容总站昼夜开放，接待需要栖身与援助的妇女和儿童。
+女人们为各种缘由而来；其中很大一部分无家可归或一贫如洗，有些已同亲友疏远。常有在伦敦陷入困境的年轻女子和姑娘向收容总站求助，或由警察送来。需要较长期帮助的，转往其他救世军之家。收容总站昼夜开放，接待需要栖身与援助的妇女和姑娘。
 
 收容额——妇女 47 名；儿童 6 名。
 

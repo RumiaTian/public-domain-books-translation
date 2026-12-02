@@ -1,4 +1,4 @@
-## XIII[29] / 十三
+## XIII[29] / 十三[29]
 
 ===Original===
 And he the Messenger, who takes away
@@ -12,7 +12,7 @@ Bring back new robes to-morrow﻿—so they say.
 送往染匠那里；到明天他
 将带回崭新的袍子——人们如此说。
 
-## XIV[30] / 十四
+## XIV[30] / 十四[30]
 
 ===Original===
 But now the funeral is passing by,
@@ -54,7 +54,7 @@ Unto the bosom of their sun or moon.
 诸天的任性女儿们终要回归
 到她们太阳或月亮的怀抱里。
 
-## XVII[31] / 十七
+## XVII[31] / 十七[31]
 
 ===Original===
 And from the last days of Thamud and ʻAd
@@ -68,7 +68,7 @@ What idols and what heroes Death has had!
 他砸碎了自己强盛部族的偶像——
 死亡曾拥有过何等的偶像与英雄啊！
 
-## XVIII[32] / 十八
+## XVIII[32] / 十八[32]
 
 ===Original===
 Tread lightly, for the mighty that have been
@@ -96,7 +96,7 @@ The Fates will always reap the while they sow.
 那爱与恨深不可测；唉！
 命运女神们总是边播种边收割。
 
-## XX[33] / 二十
+## XX[33] / 二十[33]
 
 ===Original===
 The silken fibre of the fell *Zaqqum*,
@@ -138,7 +138,7 @@ Unheeding at the threshold of their Lair.
 转眼它们便向我们扑来，而我们正嬉戏着，
 不曾提防，就在它们兽穴的门槛旁。
 
-## XXIII[34] / 二十三
+## XXIII[34] / 二十三[34]
 
 ===Original===
 Then Jannat or Jahannam? From the height

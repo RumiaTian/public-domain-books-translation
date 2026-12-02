@@ -72,7 +72,7 @@ With better skill he even will remould
 ===Chinese===
 凭着更精的手艺，他甚至会把
 
-新约与旧约的散碎陶片重新塑合；
+新旧器皿的散碎陶片重新塑合；
 
 那时你我便不至于不屑去买，
 

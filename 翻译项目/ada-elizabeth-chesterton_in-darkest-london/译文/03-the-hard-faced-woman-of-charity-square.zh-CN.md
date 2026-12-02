@@ -34,7 +34,7 @@ I nodded, and more with the desire to terminate the interview than any hope of a
 “That’s all right,” he said, “I’ll treat you.”
 
 ===Chinese===
-我的哭没有持续多久，也无人理会。但愿我有恰当的言辞，来描画随后发生的事——那阵突然而至、温暖我灵魂的福乐的慰藉。透过泪眼，一个高大而和善的工人身影立在了我面前。
+我没独自哭上多久，便有人来理会了。但愿我有恰当的言辞，来描画随后发生的事——那阵突然而至、温暖我灵魂的福乐的慰藉。透过泪眼，一个高大而和善的工人身影立在了我面前。
 
 「怎么啦？」他说。
 
@@ -88,7 +88,7 @@ There are quite a number of matchsellers who have not thought out their techniqu
 ===Chinese===
 街头卖货的第一次尝试，教了我许多。这一行与其他各行商业原理相通：你必须找到新的切入点。站在阳沟里，伸出的手里托着一摞火柴盒，石头似的脸上挂一副愁苦相——这比无用还糟，只会惹人烦。过路人会盘算：买你一盒，你手里还剩一摞，他这几个便士，对你愁苦的总量减轻不了分毫。不，成功的诀窍是：站到人行道上——只要你安静规矩，警察不会来管——火柴揣在口袋里，眼观六路，物色你的人。然后，一瞧见有可能上钩的对象，带着明朗的笑和一句爽快话直逼过去，十拿九稳能拿下。那天下午我干得不坏：火柴以每盒四便士卖掉，净赚六便士；随后一时忘形，钻进一家食铺，香肠配洋葱大嚼了一顿。
 
-卖火柴的人里，颇有一些全然不动脑筋琢磨技术的，日复一日在同一个老摊位上，挂着同一副无望的愁苦脸。老手们则练出了一种结结实实的快活动儿。我认识一位老太太，她磨出了一套势不可当的浓烈诙谐。她是获准进西区几家酒吧的少数幸运者之一，回回都把货卖出去。她够精明，坚持要买主把火柴留下。哪怕最慷慨的男人，若被一而再、再而三地要求白白掏钱——哪怕只是最小的数目——却得不到对价，心里也会窝火。这份体贴，路边商人里懂得的远非全体。西区有个坏脾气的女人，谁要是拿了火柴抵钱，她就开口大骂，骂得琳琅满目，听来倒也好笑；但总的说来，这个路数无可推荐。
+卖火柴的人里，颇有一些全然不动脑筋琢磨技术的，日复一日在同一个老摊位上，挂着同一副无望的愁苦脸。老手们则练出了一种结结实实的快活劲儿。我认识一位老太太，她磨出了一套势不可当的浓烈诙谐。她是获准进西区几家酒吧的少数幸运者之一，回回都把货卖出去。她够精明，坚持要买主把火柴留下。哪怕最慷慨的男人，若被一而再、再而三地要求白白掏钱——哪怕只是最小的数目——却得不到对价，心里也会窝火。这份体贴，路边商人里懂得的远非全体。西区有个坏脾气的女人，谁要是拿了火柴抵钱，她就开口大骂，骂得琳琅满目，听来倒也好笑；但总的说来，这个路数无可推荐。
 
 ===Original===
 There are a certain number of women who, day after day, sell matches. Others like myself take it up as an odd job to help them over a bad stile. It is astonishing, however, that so many manage to make some sort of a living, though very few achieve even the semblance of a home. For the outcast has no abiding place; and always, in hot or cold weather, when it is wet and when it is dry, there remains the eternal problem—where and how to get a bed.

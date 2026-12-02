@@ -159,7 +159,7 @@ She was obviously a woman of good mentality. Her speech was smooth, and her acce
 
 有些人生来如此——也许是某种遥远吉普赛血统的遗传；另一些人是后天才染上对四壁一顶的恐惧，再多的苦难也驱不散它。我的朋友，我想，属于后一类。我揣想她坐过一阵牢，因为她有个习惯，会突然鬼鬼祟祟地回头张望，仿佛料着法律之手随时会扣上她的胳膊。这份惊惶还有另一个缘故。我后来发现她吸毒，兴许还兼做贩毒的生意贴补收入。那一路走得实在古怪。我对笼罩着她的神秘气氛很敏感；我们虽不交谈，却不觉得沉默的存在。
 
-她显然是个心智健全的女人。谈吐流利，口音里带一点上流的意味。后来我重访旧地时，常在沙夫茨伯里大道一带寻找我这位长毛绒大衣的朋友，却再也没瞥见过她。这也不奇怪。同类聚同类，落魄者引力落魄者；除非我再脱下舒适的家，跨过那条分隔温饱与饥饿的界线，我是再见不着她了。
+她显然是个心智健全的女人。谈吐流利，口音里带一点上流的意味。后来我重访旧地时，常在沙夫茨伯里大道一带寻找我这位长毛绒大衣的朋友，却再也没瞥见过她。这也不奇怪。同类聚同类，落魄者吸引落魄者；除非我再脱下舒适的家，跨过那条分隔温饱与饥饿的界线，我是再见不着她了。
 
 ===Original===
 We crossed Waterloo Bridge and turned towards the New Cut. I always feel a curious spiritual depression when I am on the south side of the river. Progress a little farther and the raucous vulgarity of Brixton, the muffled seriousness of Streatham, make their own atmosphere, but the immediate effect when you cross any of the bridges is as potent as anything you can experience in Bethnal Green or in Haggerston, that place of the distressed.
