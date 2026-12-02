@@ -6,7 +6,7 @@
 
 ---
 
-## 📊 全局四阶段总览（快照：2026-12-01，PR合并自动同步）
+## 📊 全局四阶段总览（快照：2026-12-02，全库生命周期总控）
 
 | 流水线阶段 | 核心指标 / 覆盖书目 | 产物规模 / 推进比率 | 关键结果与存储位置 |
 |:---|:---:|:---:|:---|
@@ -23,7 +23,7 @@
 
 | # | 项目名 / 书名 | 阶段1: 下载 (原书EPUB) | 阶段2: 翻译 (译文产物) | 阶段3: 审校 (审核报告) | 阶段4: 打包 (双语EPUB) | 阶段摘要与结论 |
 |---|:---|:---:|:---:|:---:|:---:|:---|
-| 1 | `a-p-herbert_the-house-by-the-river` | ✅ 已入库 | [✅ **100%**](翻译项目/a-p-herbert_the-house-by-the-river/译文) (18篇) | [✅ 已审(A)](翻译项目/a-p-herbert_the-house-by-the-river/审核报告.md) | [📦 333KB](翻译项目/a-p-herbert_the-house-by-the-river/河边小屋.epub) | A 优秀 | 全书 18 章 245 个双语块实现 100% 完整同位对照，… |
+| 1 | `a-p-herbert_the-house-by-the-river` | ✅ 已入库 | [✅ **100%**](翻译项目/a-p-herbert_the-house-by-the-river/译文) (18篇) | [✅ 已审(A)](翻译项目/a-p-herbert_the-house-by-the-river/审核报告.md) | [📦 333KB](翻译项目/a-p-herbert_the-house-by-the-river/河边小屋.epub) | A 优秀 | 全书 18 章 245 个双语块 100% 满足结构契约，已彻… |
 | 2 | `abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani` | ✅ 已入库 | [✅ **100%**](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/译文) (15篇) | [✅ 已审(A)](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/审核报告.md) | [📦 72KB](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/勒祖米亚特诗选.epub) | A 优秀 | 全书15篇230组双语块结构严谨工整，术语及关键数据零差错，诗… |
 | 3 | `ada-elizabeth-chesterton_in-darkest-london` | ✅ 已入库 | [✅ **100%**](翻译项目/ada-elizabeth-chesterton_in-darkest-london/译文) (17篇) | [✅ 已审(A)](翻译项目/ada-elizabeth-chesterton_in-darkest-london/审核报告.md) | [📦 276KB](翻译项目/ada-elizabeth-chesterton_in-darkest-london/最黑暗的伦敦.epub) | A 优秀（出版预备级） | > 全书译文笔调克制沉郁、文学性与社会学批判力兼… |
 | 4 | `alan-sullivan_the-jade-god` | ✅ 已入库 | [✅ **100%**](翻译项目/alan-sullivan_the-jade-god/译文) (14篇) | [✅ 已审](翻译项目/alan-sullivan_the-jade-god/审核报告.md) | [📦 362KB](翻译项目/alan-sullivan_the-jade-god/玉神.epub) | A-（优秀·出版预备级） | > 全书译文文笔醇厚典雅、悬疑与神秘意象传达极… |
@@ -507,7 +507,7 @@
 | 482 | `nella-larsen_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/nella-larsen_short-fiction/译文) (2篇) | [✅ 已审(B)](翻译项目/nella-larsen_short-fiction/审核报告.md) | [📦 192KB](翻译项目/nella-larsen_short-fiction/内拉·拉森短篇小说集.epub) | B 良好 | 译文文学质感浓厚、语感极佳，南方黑人方言口吻与哈莱姆沙龙心理意… |
 | 483 | `noah-brooks_our-baseball-club-and-how-it-won-the-championship` | ✅ 已入库 | [✅ **100%**](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/译文) (19篇) | [✅ 已审](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/审核报告.md) | [📦 228KB](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/我们的棒球俱乐部.epub) | A 级（优秀 / Excellent） | 全书 19 篇 200 个双语对… |
 | 484 | `noel-coward_the-vortex` | ✅ 已入库 | [✅ **100%**](翻译项目/noel-coward_the-vortex/译文) (5篇) | [✅ 已审(B)](翻译项目/noel-coward_the-vortex/审核报告.md) | [📦 90KB](翻译项目/noel-coward_the-vortex/The Vortex.epub) | B 良好 | 译文整体文风极佳，精准捕捉了诺埃尔·考沃德 1920 年代上流… |
-| 485 | `noel-loomis_short-science-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/noel-loomis_short-science-fiction/译文) (9篇) | [✅ 已审(B)](翻译项目/noel-loomis_short-science-fiction/审核报告.md) | [📦 221KB](翻译项目/noel-loomis_short-science-fiction/短篇科幻集.epub) | B 良好（接近优秀，无 A 级问题，B 级仅 3 处轻微） | 译文整体质量… |
+| 485 | `noel-loomis_short-science-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/noel-loomis_short-science-fiction/译文) (9篇) | [✅ 已审(B)](翻译项目/noel-loomis_short-science-fiction/审核报告.md) | [📦 221KB](翻译项目/noel-loomis_short-science-fiction/Short Science Fiction.epub) | B 良好（接近优秀，无 A 级问题，B 级仅 3 处轻微） | 译文整体质量… |
 | 486 | `norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare` | ✅ 已入库 | [✅ **100%**](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/译文) (22篇) | [✅ 已审(A)](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/审核报告.md) | [📦 401KB](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/赌徒马布斯博士.epub) | A 优秀（出版预备级） | 全书各章节经分卷 100% 逐段逐句对照全景精读… |
 | 487 | `octave-mirbeau_calvary_louis-rich` | ✅ 已入库 | [✅ **100%**](翻译项目/octave-mirbeau_calvary_louis-rich/译文) (12篇) | [✅ 已审(B)](翻译项目/octave-mirbeau_calvary_louis-rich/审核报告.md) | [📦 406KB](翻译项目/octave-mirbeau_calvary_louis-rich/受难.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 488 | `olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano` | ✅ 已入库 | [✅ **100%**](翻译项目/olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano/译文) (16篇) | ⏳ 待审 | [📦 345KB](翻译项目/olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano/奥拉乌达·艾奎亚诺生平自述.epub) | 已译完待审 |
@@ -951,7 +951,7 @@
 | 269 | `ambrose-bierce_can-such-things-be` | 358.7 | 51 | - | 1 | 已完成 | 2026-09-14 | [`审核报告.md`](翻译项目/ambrose-bierce_can-such-things-be/审核报告.md) | C 需关注 | 译文本身质量良好（冷峻反讽、灵异氛围与长句拆分处理到位，逐块对照未见系统性误译），但原文素材有 7 篇在「II」小节处被截断、全库少约 20% 正文，且译文侧存在 1 处整段漏译、7 处无源「A. B.」署名、1 处英文残留与 19 处英文对照栏讹误，故不得评为 B 以上。 |
 | 270 | `arthur-machen_the-secret-glory` | 358.8 | 9 | - | 1 | 已完成 | 2026-09-14 | [`审核报告.md`](翻译项目/arthur-machen_the-secret-glory/审核报告.md) | B 良好 | 全书语义忠实、段覆盖完整、无截断无漏译，马琴长句与反讽笔调还原出色；但存在跨批次专名异译 3 组、术语表 Touraine 违规 1 处（5 个落点）及英文词残留 2 处，均应修订后方可定稿。 |
 | 271 | `mary-roberts-rinehart_the-man-in-lower-ten` | 359.4 | 32 | - | 1 | 已完成 | 2026-09-14 | [`审核报告.md`](翻译项目/mary-roberts-rinehart_the-man-in-lower-ten/审核报告.md) | B 良好 | 全书 32 篇 653 块译文整体准确流畅、可读性强，但存在 1 处中英双侧漏译（chapter-30 沙利文的关键辩白句）、3 处英文对照块被中译污染，以及人名/称谓同名异译成规模（哈林顿/哈灵顿、锡尔港/海豹港、山姆/萨姆等 10 余组），须修 A、B 项后可达 A 优秀。 |
-| 272 | `a-p-herbert_the-house-by-the-river` | 360.4 | 18 | - | 1 | 已完成 | 2026-09-05 | [`审核报告.md`](翻译项目/a-p-herbert_the-house-by-the-river/审核报告.md) | A 优秀 | 全书 18 章 245 个双语块实现 100% 完整同位对照，情节紧凑、悬念迭起，未见任何整段整句漏译、章末截断或数字错译等 A 级严重缺陷；人物心理与泰晤士河风光描写极具文学韵味，阶级语域生动传神；仅存在个别核心物件跨章异译（第 8 章将「口袋」突变为「麻袋」）、小划艇旧译残留（第 2 章「小舢板」）及一处英式口语第一人称虚拟劝诱语意微偏，瑕不掩瑜，整体达到出版级优质水准。 |
+| 272 | `a-p-herbert_the-house-by-the-river` | 360.4 | 18 | - | 1 | 已完成 | 2026-12-02 | [`审核报告.md`](翻译项目/a-p-herbert_the-house-by-the-river/审核报告.md) | A 优秀 | 全书 18 章 245 个双语块 100% 满足结构契约，已彻底修复旧报告指出的 3 处 B 级与 2 处 C 级问题，并补抓修复第 6 章 4 处「麻袋」旧译残留及第 1/8/14 章多处引号漏闭问题，译文术语高度统一、文笔雅洁克制，达到出版级优质水准。 |
 | 273 | `baroness-orczy_i-will-repay` | 362.0 | 32 | - | 1 | 已完成 | 2026-09-14 | [`审核报告.md`](翻译项目/baroness-orczy_i-will-repay/审核报告.md) | B 良好 | 全书 471 块逐块对照后，仅发现 1 处 A 级文本缺失（第 V 章末句被截断）＋1 处源文素材缺行＋2 处 B 级译文问题，术语、数字、专名高度合规、无整段漏译、无英文残留，整体质量良好、可信可用，但 A 级缺失必须修复。 |
 | 274 | `lord-dunsany_the-king-of-elflands-daughter` | 362.6 | 36 | - | 1 | 已完成 | 2026-08-14 | [`审核报告.md`](翻译项目/lord-dunsany_the-king-of-elflands-daughter/审核报告.md) | B 良好（接近 A） | 译文语体统一、文笔精当，无 A 级错配/漏译/截断问题；主要瑕疵集中在个别篇章对术语表人名/物名的译法偏离（神父/教士、泽龙德尔/齐龙德尔泽尔、金凤花/毛茛、山潭/幽潭）及一处数字错译（score 误作一打）。 |
 | 275 | `rose-macaulay_dangerous-ages` | 363.0 | 19 | - | 1 | 已完成 | 2026-09-14 | [`审核报告.md`](翻译项目/rose-macaulay_dangerous-ages/审核报告.md) | B 良好 | 全本无整段漏译、无章末截断、术语表 39 行硬约束总体遵守良好，译笔流畅可读；但残留 3 处必须修的硬伤（nan 正文内整段英文未译、family-life 英文对照块被中译覆盖、seaweed 患儿人名错配），另有 Marazion 三形并存等 10 处应修项，修完后可升 A。 |
@@ -1625,7 +1625,7 @@
 | Short Fiction | Nella Larsen | `nella-larsen_short-fiction` | 192KB | - | [`内拉·拉森短篇小说集.epub`](翻译项目/nella-larsen_short-fiction/内拉·拉森短篇小说集.epub) |
 | Our Baseball Club and How It Won the Championship | Noah Brooks | `noah-brooks_our-baseball-club-and-how-it-won-the-championship` | 229KB | - | [`我们的棒球俱乐部.epub`](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/我们的棒球俱乐部.epub) |
 | The Vortex | Noël Coward | `noel-coward_the-vortex` | 90KB | - | [`The Vortex.epub`](翻译项目/noel-coward_the-vortex/The Vortex.epub) |
-| Short Science Fiction | Noel Loomis | `noel-loomis_short-science-fiction` | 19KB | - | [`短篇科幻集.epub`](翻译项目/noel-loomis_short-science-fiction/短篇科幻集.epub) |
+| Short Science Fiction | Noel Loomis | `noel-loomis_short-science-fiction` | 19KB | - | [`Short Science Fiction.epub`](翻译项目/noel-loomis_short-science-fiction/Short Science Fiction.epub) |
 | 赌徒马布斯博士 | Norbert Jacques | `norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare` | 401KB | - | [`赌徒马布斯博士.epub`](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/赌徒马布斯博士.epub) |
 | 受难 | Octave Mirbeau | `octave-mirbeau_calvary_louis-rich` | 406KB | - | [`受难.epub`](翻译项目/octave-mirbeau_calvary_louis-rich/受难.epub) |
 | 奥拉乌达·艾奎亚诺生平自述 | Olaudah Equiano | `olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano` | 345KB | - | [`奥拉乌达·艾奎亚诺生平自述.epub`](翻译项目/olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano/奥拉乌达·艾奎亚诺生平自述.epub) |

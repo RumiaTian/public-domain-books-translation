@@ -132,8 +132,6 @@ He searched the water for a long time, and after a little he found the oar, whic
 
 他在水面上搜寻了很久，过了一阵，找到了斯蒂芬失落的那支桨；可别的什么也没有找到。到末了，他确信斯蒂芬死了。他顶着潮水，慢慢把船开回家去；玛杰丽正在花园里候着，朝风里张望。他只是简简单单告诉她，说找不着斯蒂芬；这一回，他说起谎来毫不费力。
 
----
-
 ===Original===
 
 That night she did not show him the paper which she had found in the dining-room. But in the morning she gave it to him, and John tore it carefully into small pieces and threw them on the fire. And this he did without the sense or the circumstance of drama. For John Egerton was no artist. But he was a good man.
