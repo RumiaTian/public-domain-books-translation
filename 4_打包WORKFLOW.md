@@ -41,8 +41,8 @@ python scripts/check_coverage.py 翻译项目/<项目名>/原文/<章节>.md 翻
 ### 4. Pandoc EPUB 编译与校验
 ```bash
 python scripts/bilingual_to_epub.py \
-    翻译项目/<项目名>/译文/<书名>.all.zh-CN.md \
-    翻译项目/<项目名>/<书名>.epub \
+    "翻译项目/<项目名>/译文/<项目名>.all.zh-CN.md" \
+    "翻译项目/<项目名>/原书&翻译后/<项目名>.epub" \
     --title "中文书名" --author "作者名"
 ```
 - **排版规范**：英文原文无背景，中文译文自动注入浅黄色背景容器（`.bilingual-chinese`），字体适配所有标准阅读器。

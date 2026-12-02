@@ -14,6 +14,7 @@ import argparse
 import concurrent.futures
 import csv
 import os
+import posixpath
 import re
 import subprocess
 import sys
@@ -88,11 +89,77 @@ def process_markdown(md_text):
     return "\n".join(out)
 
 
+def get_epub_dir(pdir):
+    new_dir = os.path.join(pdir, "原书&翻译后")
+    if os.path.isdir(new_dir):
+        return new_dir
+    return os.path.join(pdir, "原书")
+
+
+def extract_cover_image(pname, pdir, tmp_dir):
+    """从原书 EPUB 提取封面图片到临时目录，未找到则返回 None"""
+    orig_epub_dir = get_epub_dir(pdir)
+    if not os.path.isdir(orig_epub_dir):
+        return None
+    raw_epubs = [
+        f for f in sorted(os.listdir(orig_epub_dir))
+        if f.endswith(".epub") and f != f"{pname}.epub" and not any("\u4e00" <= c <= "\u9fff" for c in f)
+    ]
+    if not raw_epubs:
+        return None
+    try:
+        with zipfile.ZipFile(os.path.join(orig_epub_dir, raw_epubs[0])) as z:
+            opf_names = [n for n in z.namelist() if n.endswith(".opf")]
+            if not opf_names:
+                return None
+            opf_path = opf_names[0]
+            opf_dir = posixpath.dirname(opf_path)
+            tree = ET.fromstring(z.read(opf_path))
+            manifest = {}
+            cover_href = None
+            for item in tree.iter():
+                if item.tag.endswith("}item") or item.tag == "item":
+                    iid = item.attrib.get("id", "")
+                    href = item.attrib.get("href", "")
+                    mtype = item.attrib.get("media-type", "")
+                    props = item.attrib.get("properties", "")
+                    manifest[iid] = (href, mtype)
+                    if "cover-image" in props.split() and mtype.startswith("image/"):
+                        cover_href = href
+            if not cover_href:
+                for meta in tree.iter():
+                    if (meta.tag.endswith("}meta") or meta.tag == "meta") and meta.attrib.get("name") == "cover":
+                        cid = meta.attrib.get("content", "")
+                        if cid in manifest and manifest[cid][1].startswith("image/"):
+                            cover_href = manifest[cid][0]
+                            break
+            if not cover_href:
+                for iid, (href, mtype) in manifest.items():
+                    if mtype.startswith("image/") and ("cover" in iid.lower() or "cover" in os.path.basename(href).lower()):
+                        cover_href = href
+                        break
+            if not cover_href:
+                return None
+            inner_path = posixpath.normpath(posixpath.join(opf_dir, cover_href)) if opf_dir else cover_href
+            if inner_path not in z.namelist():
+                return None
+            ext = os.path.splitext(cover_href)[1] or ".jpg"
+            out_cover = os.path.join(tmp_dir, f"cover{ext}")
+            with open(out_cover, "wb") as f:
+                f.write(z.read(inner_path))
+            return out_cover
+    except Exception:
+        return None
+
+
 def extract_metadata(pname, pdir):
     """提取书目中文名称与作者"""
-    orig_epub_dir = os.path.join(pdir, "原书")
+    orig_epub_dir = get_epub_dir(pdir)
     raw_epubs = (
-        [f for f in os.listdir(orig_epub_dir) if f.endswith(".epub")]
+        [
+            f for f in sorted(os.listdir(orig_epub_dir))
+            if f.endswith(".epub") and f != f"{pname}.epub" and not any("\u4e00" <= c <= "\u9fff" for c in f)
+        ]
         if os.path.exists(orig_epub_dir)
         else []
     )
@@ -161,9 +228,14 @@ def extract_metadata(pname, pdir):
     if not author:
         author = pname.split("_")[0].replace("-", " ").title()
 
-    clean_filename = re.sub(r'[\\/*?:"<>|]', "", zh_title).strip()
-    if not clean_filename or clean_filename in (".", ".."):
+    if " - " in pname and len(pname.split(" - ")) >= 3:
         clean_filename = pname
+        zh_title = pname.split(" - ")[-1].strip()
+    else:
+        clean_author = re.sub(r'[\\/*?:"<>|]', "", author.replace(":", " -")).strip()
+        clean_en = re.sub(r'[\\/*?:"<>|]', "", (raw_title or pname).replace(":", " -")).strip()
+        clean_zh = re.sub(r'[\\/*?:"<>|]', "", zh_title.replace(":", " -")).strip()
+        clean_filename = f"{clean_author} - {clean_en} - {clean_zh}" if (clean_author and clean_en and clean_zh) else pname
 
     return {
         "title": zh_title,
@@ -234,12 +306,18 @@ def package_project(pname, force=False):
     if not os.path.isdir(pdir):
         return False, pname, "目录不存在"
 
-    # 检查是否已存在 EPUB
-    existing_epubs = [f for f in os.listdir(pdir) if f.endswith(".epub")]
-    if existing_epubs and not force:
-        return True, pname, f"已存在 EPUB: {existing_epubs[0]} (跳过)"
-
     meta = extract_metadata(pname, pdir)
+    out_dir = os.path.join(pdir, "原书&翻译后")
+    old_orig_dir = os.path.join(pdir, "原书")
+    if not os.path.isdir(out_dir) and os.path.isdir(old_orig_dir):
+        os.rename(old_orig_dir, out_dir)
+    os.makedirs(out_dir, exist_ok=True)
+    out_epub = os.path.join(out_dir, meta["filename"])
+
+    # 检查是否已存在译后 EPUB
+    if os.path.isfile(out_epub) and not force:
+        return True, pname, f"已存在 EPUB: 原书&翻译后/{meta['filename']} (跳过)"
+
     all_md, err = assemble_chapters(pname, pdir)
     if err:
         return False, pname, err
@@ -252,13 +330,13 @@ def package_project(pname, force=False):
         f.write(all_md)
 
     processed_md = process_markdown(all_md)
-    out_epub = os.path.join(pdir, meta["filename"])
 
     with tempfile.TemporaryDirectory() as tmp:
         css_path = os.path.join(tmp, "style.css")
         with open(css_path, "w", encoding="utf-8") as f:
             f.write(EPUB_CSS)
 
+        cover_path = extract_cover_image(pname, pdir, tmp)
         cmd = [
             "pandoc",
             "-f",
@@ -275,9 +353,10 @@ def package_project(pname, force=False):
             f"author={meta['author']}",
             "--metadata",
             "lang=zh-CN",
-            "-o",
-            out_epub,
         ]
+        if cover_path:
+            cmd.extend(["--epub-cover-image", cover_path])
+        cmd.extend(["-o", out_epub])
 
         res = subprocess.run(
             cmd, input=processed_md, capture_output=True, text=True
@@ -352,7 +431,10 @@ def main():
         to_build = []
         for pname in finished:
             pdir = os.path.join(PROJECTS_DIR, pname)
-            has_epub = any(f.endswith(".epub") for f in os.listdir(pdir))
+            out_dir = os.path.join(pdir, "原书&翻译后")
+            has_epub = os.path.isfile(os.path.join(out_dir, f"{pname}.epub")) or any(
+                f.endswith(".epub") for f in os.listdir(pdir)
+            )
             if not has_epub or args.force:
                 to_build.append(pname)
 
@@ -364,7 +446,7 @@ def main():
         success_cnt = 0
         fail_cnt = 0
 
-        with concurrent.futures.ProcessPoolExecutor(max_workers=args.workers) as executor:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as executor:
             future_to_proj = {
                 executor.submit(package_project, pname, args.force): pname
                 for pname in to_build

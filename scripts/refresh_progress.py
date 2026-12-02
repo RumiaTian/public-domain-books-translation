@@ -201,7 +201,7 @@ def parse_existing_epubs():
                         path = parts[6] if len(parts) > 6 else parts[5]
                         m = re.search(r"翻译项目/([^/]+)/", path)
                         pname = m.group(1).strip("`") if m else ""
-                    if pname and pname not in epubs:
+                    if pname and pname not in epubs and os.path.isdir(os.path.join(PROJ_DIR, pname)):
                         epubs[pname] = {
                             "title": parts[1],
                             "author": parts[2],
@@ -249,17 +249,37 @@ def extract_project_info(name, proj_path, catalog_map):
     has_spec = os.path.isfile(os.path.join(proj_path, "项目说明.md"))
 
     epub_files = []
+    trans_epub_dir = os.path.join(proj_path, "原书&翻译后")
     try:
-        for f in os.listdir(proj_path):
-            if f.endswith(".epub"):
-                fp = os.path.join(proj_path, f)
-                epub_files.append((f, os.path.getsize(fp) / 1024))
+        if os.path.isdir(trans_epub_dir):
+            expected_epub = f"{name}.epub"
+            expected_fp = os.path.join(trans_epub_dir, expected_epub)
+            if os.path.isfile(expected_fp):
+                epub_files.append((expected_epub, os.path.getsize(expected_fp) / 1024))
+            else:
+                for f in sorted(os.listdir(trans_epub_dir)):
+                    if f.endswith(".epub") and any("\u4e00" <= c <= "\u9fff" for c in f):
+                        fp = os.path.join(trans_epub_dir, f)
+                        epub_files.append((f, os.path.getsize(fp) / 1024))
+        if not epub_files:
+            for f in sorted(os.listdir(proj_path)):
+                if f.endswith(".epub"):
+                    fp = os.path.join(proj_path, f)
+                    epub_files.append((f, os.path.getsize(fp) / 1024))
     except Exception:
         pass
 
     cat_meta = catalog_map.get(name, {})
     title = cat_meta.get("title", "")
     author = cat_meta.get("authors", "")
+    # 若目录名采用 "作者 - 英文书名 - 中文名" 格式，直接解析作者与中文书名
+    if (not title or not author) and " - " in name:
+        parts = name.split(" - ")
+        if len(parts) >= 3:
+            if not author:
+                author = parts[0].strip()
+            if not title:
+                title = parts[-1].strip()
 
     # 如果 catalog 中无数据，从项目说明或审核报告中智能补全
     if not title:
@@ -438,7 +458,7 @@ def generate_plan_markdown(projects, catalog_map, reviews_meta, epubs_meta, snap
         f"| **阶段三：独立审校 (Review & Audit)** | **{len(reviewed_projects)}** 本已审 / **{len(p_100) - len(reviewed_projects)}** 本待审 | 覆盖精读 **{len(reviewed_projects)}** 本（**{len(reviewed_projects)/len(p_100)*100 if p_100 else 0:.1f}%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |"
     )
     lines.append(
-        f"| **阶段四：出版打包 (EPUB Packaging)** | **{len(epub_projects)}** 本已打包 / **{len(p_100) - len(epub_projects)}** 本待打包 | 交付标准双语 EPUB **{len(epub_projects)}** 本（**{len(epub_projects)/len(p_100)*100 if p_100 else 0:.1f}%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |"
+        f"| **阶段四：出版打包 (EPUB Packaging)** | **{len(epub_projects)}** 本已打包 / **{len(p_100) - len(epub_projects)}** 本待打包 | 交付标准双语 EPUB **{len(epub_projects)}** 本（**{len(epub_projects)/len(p_100)*100 if p_100 else 0:.1f}%** 基于已译完） | 最终出版：`翻译项目/<项目>/原书&翻译后/<项目>.epub` |"
     )
     lines.append("")
     lines.append(
@@ -462,7 +482,8 @@ def generate_plan_markdown(projects, catalog_map, reviews_meta, epubs_meta, snap
         dl_st = "✅ 已入库"
 
         # 阶段 2: 翻译
-        trans_dir_link = f"翻译项目/{pname}/译文"
+        pname_url = pname.replace(" ", "%20")
+        trans_dir_link = f"翻译项目/{pname_url}/译文"
         if p["total"] == 0:
             trans_st = "空项目"
         elif p["todo"] == 0 and p["doing"] == 0:
@@ -475,7 +496,7 @@ def generate_plan_markdown(projects, catalog_map, reviews_meta, epubs_meta, snap
 
         # 阶段 3: 审校
         rev_info = reviews_meta.get(pname)
-        rev_file_link = f"翻译项目/{pname}/审核报告.md"
+        rev_file_link = f"翻译项目/{pname_url}/审核报告.md"
         if p["has_review_file"] or (rev_info and rev_info.get("status") == "已完成"):
             grade_m = re.search(r"([A-D])\s*(优秀|良好|需关注|严重)", rev_info["summary"]) if rev_info else None
             grade_txt = f"✅ 已审({grade_m.group(1)})" if grade_m else "✅ 已审"
@@ -491,7 +512,8 @@ def generate_plan_markdown(projects, catalog_map, reviews_meta, epubs_meta, snap
         epub_info = epubs_meta.get(pname)
         if p["epub_files"]:
             ep_name, ep_size = p["epub_files"][0]
-            epub_link = f"翻译项目/{pname}/{ep_name}"
+            ep_name_url = ep_name.replace(" ", "%20")
+            epub_link = f"翻译项目/{pname_url}/原书&翻译后/{ep_name_url}"
             epub_st = f"[📦 {ep_size:.0f}KB]({epub_link})"
         elif epub_info:
             ep_path = epub_info.get("path", "")
@@ -545,7 +567,7 @@ def generate_plan_markdown(projects, catalog_map, reviews_meta, epubs_meta, snap
 
     rev_list.sort(key=lambda x: x[1])
     for i, (pname, rkb, r) in enumerate(rev_list, 1):
-        report_link = f"翻译项目/{pname}/审核报告.md"
+        report_link = f"翻译项目/{pname.replace(' ', '%20')}/审核报告.md"
         lines.append(
             f"| {i} | `{pname}` | {r.get('raw_kb', '-')} | {r.get('chapters', '-')} | {r.get('tokens', '-')} | {r.get('agents', '-')} | {r.get('status', '已完成')} | {r.get('date', '-')} | [`审核报告.md`]({report_link}) | {r.get('summary', '-')} |"
         )
@@ -584,7 +606,7 @@ def generate_plan_markdown(projects, catalog_map, reviews_meta, epubs_meta, snap
 
     for pname, ep in sorted(all_epubs.items()):
         ep_file = ep.get("filename", f"{pname}.epub")
-        epub_rel = f"翻译项目/{pname}/{ep_file}"
+        epub_rel = f"翻译项目/{pname.replace(' ', '%20')}/原书&翻译后/{ep_file.replace(' ', '%20')}"
         lines.append(
             f"| {ep.get('title', '-')} | {ep.get('author', '-')} | `{pname}` | {ep.get('size', '-')} | {ep.get('blocks', '-')} | [`{ep_file}`]({epub_rel}) |"
         )

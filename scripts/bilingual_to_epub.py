@@ -101,7 +101,7 @@ pre, code { font-family: monospace; }
 """
 
 
-def build_epub(processed_md, css_path, out_epub, title, author):
+def build_epub(processed_md, css_path, out_epub, title, author, cover=None):
     cmd = [
         'pandoc',
         # 关闭 yaml_metadata_block：部分文件开头有形似 YAML 的内容会被误判。
@@ -113,8 +113,10 @@ def build_epub(processed_md, css_path, out_epub, title, author):
         '--metadata', f'title={title}',
         '--metadata', f'author={author}',
         '--metadata', 'lang=zh-CN',
-        '-o', out_epub,
     ]
+    if cover:
+        cmd.extend(['--epub-cover-image', cover])
+    cmd.extend(['-o', out_epub])
     result = subprocess.run(cmd, input=processed_md, capture_output=True, text=True)
     if result.returncode != 0:
         print('pandoc 出错:', result.stderr, file=sys.stderr)
@@ -127,6 +129,7 @@ def main():
     ap.add_argument('output', help='输出 epub 文件')
     ap.add_argument('--title', default='双语对照', help='书名')
     ap.add_argument('--author', default='', help='作者')
+    ap.add_argument('--cover', default=None, help='封面图片路径')
     args = ap.parse_args()
 
     md_text = open(args.input, encoding='utf-8').read()
@@ -135,7 +138,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         css_path = os.path.join(tmp, 'style.css')
         open(css_path, 'w', encoding='utf-8').write(EPUB_CSS)
-        build_epub(processed, css_path, args.output, args.title, args.author)
+        build_epub(processed, css_path, args.output, args.title, args.author, args.cover)
 
     print(f'已生成: {args.output}')
 

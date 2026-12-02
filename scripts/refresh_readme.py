@@ -38,12 +38,14 @@ def generate_index_table(projects, reviews):
         pname = p["name"]
 
         # 1. 翻译与审校状态
-        trans_dir_link = f"翻译项目/{pname}/译文"
+        pname_url = pname.replace(" ", "%20")
+        trans_dir_link = f"翻译项目/{pname_url}/译文"
         if p["total"] == 0:
             t_str = "空项目"
         elif p["todo"] == 0 and p["doing"] == 0:
             if p.get("epub_files"):
-                epub_rel = f"翻译项目/{pname}/{p['epub_files'][0][0]}"
+                ep_url = p["epub_files"][0][0].replace(" ", "%20")
+                epub_rel = f"翻译项目/{pname_url}/原书&翻译后/{ep_url}"
                 t_str = f"[✅ 100%]({trans_dir_link}) · [📦 下载]({epub_rel})"
             else:
                 t_str = f"[✅ 100%]({trans_dir_link})"
@@ -54,7 +56,7 @@ def generate_index_table(projects, reviews):
             t_str = f"⚪ 待译 ({p['total']}篇)"
 
         rev_info = reviews.get(pname)
-        rev_file_link = f"翻译项目/{pname}/审核报告.md"
+        rev_file_link = f"翻译项目/{pname_url}/审核报告.md"
         if p["has_review_file"] or (rev_info and rev_info.get("status") == "已完成"):
             grade_m = re.search(r"([A-D])\s*(优秀|良好|需关注|严重)", rev_info["summary"]) if rev_info else None
             grade_txt = f"已审({grade_m.group(1)})" if grade_m else "已审"
@@ -68,9 +70,14 @@ def generate_index_table(projects, reviews):
 
         status_cell = f"{t_str} · {r_str}" if r_str != "—" else t_str
 
-        # 2. EPUB 原文与作者
-        epub_dir = os.path.join(ROOT, "翻译项目", pname, "原书")
-        epubs = [f for f in os.listdir(epub_dir) if f.endswith(".epub")] if os.path.exists(epub_dir) else []
+        # 2. EPUB 原文与作者（优先读 原书&翻译后，排除译后产物）
+        epub_dir = os.path.join(ROOT, "翻译项目", pname, "原书&翻译后")
+        if not os.path.exists(epub_dir):
+            epub_dir = os.path.join(ROOT, "翻译项目", pname, "原书")
+        epubs = [
+            f for f in sorted(os.listdir(epub_dir))
+            if f.endswith(".epub") and f != f"{pname}.epub" and not any("\u4e00" <= c <= "\u9fff" for c in f)
+        ] if os.path.exists(epub_dir) else []
         title, author, orig_desc = "", "", ""
         if epubs:
             try:
@@ -91,6 +98,10 @@ def generate_index_table(projects, reviews):
 
         # 3. 中文标题与描述
         zh_title = manual_zh_titles.get(pname, "")
+        if not zh_title and " - " in pname:
+            parts = pname.split(" - ")
+            if len(parts) >= 3 and any("\u4e00" <= c <= "\u9fff" for c in parts[-1]):
+                zh_title = parts[-1].strip()
         if not zh_title:
             rev_path = os.path.join(ROOT, "翻译项目", pname, "审核报告.md")
             if os.path.exists(rev_path):
@@ -135,7 +146,7 @@ def generate_index_table(projects, reviews):
         if not zh_title:
             zh_title = title or pname
 
-        book_cell = f"[{clean_cell(title or pname, 45)}](翻译项目/{pname}/)"
+        book_cell = f"[{clean_cell(title or pname, 45)}](翻译项目/{pname_url}/)"
         rows.append(
             f"| {book_cell} | {clean_cell(author, 25)} | {clean_cell(zh_title, 25)} | {status_cell} | {clean_cell(zh_desc, 140)} | {clean_cell(orig_desc, 160)} |"
         )
