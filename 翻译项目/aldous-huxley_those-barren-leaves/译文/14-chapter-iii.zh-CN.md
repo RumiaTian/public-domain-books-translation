@@ -94,7 +94,7 @@ Down, down, down! The sensation, though sickening, is really delightful. Most pe
 All my life, I insist; for it is not merely into Gog’s Court that I magically introduce the fun of the fair. I so arrange my private life that I am sliding even out of office hours. My heart, to borrow the poetess’s words, is like a singing bird whose nest is permanently in a water-shoot. Miss Carruthers’s boardinghouse in Chelsea is, I assure you, as suitable a place to slither in as any east of Temple Bar. I have lived there now for four years. I am a pillar of the establishment and every evening, when I sit down to dinner with my fellow guests, I feel as though I were taking my place in a specially capacious family trolley on the switchback railway. All aboard! and away we go. With gathering momentum the trolley plunges down into vacancy.
 
 ===Chinese===
-我说的是一生；因为被我施法引进游乐之趣的，不止戈格大院一处。我的私生活也安排得妙：办公时间之外我照样滑行。借那位女诗人的话来说，我的心像一只鸣啭的鸟，巢永久筑在滑水道里。切尔西卡拉瑟斯小姐的膳宿公寓，我向您保证，是坦普尔酒吧门以东数一数二适宜打滑的去处。我在那里住了四年了。我是这爿产业的一根台柱；每天晚上，同众房客一起在餐桌前落座时，我都觉得自己是在滑行铁道上一辆特大号的家庭小车里有了一席之地。都上车！开车喽。小车攒足了势头，一头扎进空虚。
+我说的是一生；因为被我施法引进游乐之趣的，不止戈格大院一处。我的私生活也安排得妙：办公时间之外我照样滑行。借那位女诗人的话来说，我的心像一只鸣啭的鸟，巢永久筑在滑水道里。切尔西卡拉瑟斯小姐的膳宿公寓，我向您保证，是圣殿关以东数一数二适宜打滑的去处。我在那里住了四年了。我是这爿产业的一根台柱；每天晚上，同众房客一起在餐桌前落座时，我都觉得自己是在滑行铁道上一辆特大号的家庭小车里有了一席之地。都上车！开车喽。小车攒足了势头，一头扎进空虚。
 
 ===Original===
 Let me describe an evening on the Domestic water-shoot. At the head of the table sits Miss Carruthers herself; thirty-seven, plump though unmarried, with a face broadening towards the base and very flabby about the cheeks and chin—bull-doggy, in a word; and the snub nose, staring at you out of its upward-tilted nostrils, the small brown eyes do not belie the comparison. And what activity! never walks, but runs about her establishment like a demoniac, never speaks but shrilly shouts, carves the roast beef with scientific fury, laughs like a giant woodpecker. She belongs to a distinguished family which would never, in its days of glory, have dreamed of allowing one of its daughters to become what Miss Carruthers calls, applying to herself the most humiliating of titles and laughing as she does so, to emphasize the picturesque contrast between what she is by birth and what circumstance has reduced her to becoming, “a common lodging-house keeper.” She is a firm believer in her class, and to her more distinguished guests deplores the necessity under which she labours to admit into her establishment persons not really, really… She is careful not to mix people of different sorts together. Her most genteel guests sit the closest to her at table; it is implied that, in the neighbourhood of Miss Carruthers, they will feel at home. For years I have had the honour of sitting at her left hand; for if less prosperous than Mrs. Cloudesley Shove, the broker’s widow (who sits in glory on the right), I have at least attended in my youth an ancient seat of learning.
@@ -118,7 +118,7 @@ Affably I smile, professionally I rub the hands. “Well, I don’t know that I 
 
 我和气地微笑，行家派头地搓着双手。「呃，我想不出有什么新闻。」
 
-「晚上好，福克斯太太。晚上好，福克斯先生。」两位老人在桌子远端落座。他们算不上、算不上……「晚上好，莫纳德小姐。」莫纳德小姐做的是要紧的秘书工作，坐在福克斯夫妇旁边。「晚上好，奎因先生。晚上好，韦伯小姐。晚上好，克罗奇太太。」可她回应达特先生彬彬有礼的问候时，口气就客气得多了——不，是差得多了。达特先生是印度人——用卡拉瑟斯小姐的话说，是个黑人。她那声「晚上好，达特先生」表明她知道自己的地位，也希望那个劣等种族的人知道他的。仆人端着一盆热气腾腾的青菜进来。*Crambe ripetita*（拉丁语：卷心菜重热一遍）——振奋人心的香气！我心里放声唱了起来。
+「晚上好，福克斯太太。晚上好，福克斯先生。」两位老人在桌子远端落座。他们算不上、算不上……「晚上好，莫纳德小姐。」莫纳德小姐做的是要紧的秘书工作，坐在福克斯夫妇旁边。「晚上好，奎因先生。晚上好，韦伯小姐。晚上好，克罗奇太太。」可她回应达特先生彬彬有礼的问候时，口气就不那么和气了。达特先生是印度人——用卡拉瑟斯小姐的话说，是个黑人。她那声「晚上好，达特先生」表明她知道自己的地位，也希望那个劣等种族的人知道他的。仆人端着一盆热气腾腾的青菜进来。*Crambe ripetita*（拉丁语：卷心菜重热一遍）——振奋人心的香气！我心里放声唱了起来。
 
 ===Original===
 > These like remorse inveterate memories,
@@ -239,7 +239,7 @@ Inimitable Brimstone! He is the life and soul of Miss Carruthers’s establishme
 ===Chinese===
 「喏！」卡拉瑟斯小姐说着，把切肉的刀叉哐啷一放。她响亮而带劲地履行起女主人的职分。「今天下午我去了趟巴扎德，」她宣称，不无得意。我们这些旧日的郡望世家，巧克力向来是到最好的铺子买的。「可它不如从前喽。」她摇摇头；封建盛世的高华年月过去了。「不一样了。打从 A.B.C. 把它盘过去，就不一样了。」
 
-「您知道吗，」布里姆斯通先生问，重新变回他严肃的本色，「皮卡迪利广场新开的那家里昂角屋餐厅，一年能供应一千四百万份餐？」布里姆斯通先生永远是一座趣闻统计的富矿。
+「您知道吗，」布里姆斯通先生问，重新变回他严肃的本色，「皮卡迪利广场新开的那家莱昂斯角屋餐厅，一年能供应一千四百万份餐？」布里姆斯通先生永远是一座趣闻统计的富矿。
 
 「不会吧，真的？」克劳兹利太太骇然。
 
@@ -332,7 +332,7 @@ In one corner of the lawn my mother used to sit at the little harmonium; I sat b
 
 草坪的一角，我母亲惯常坐在那架小簧风琴前；我坐在她身旁替她翻乐谱。对面一角聚着跳舞的人们。我母亲从琴身上方抬起目光，婉转地问：
 
-「下一支跳什么舞，托夫特先生？『特伦奇莫』？还是『大杂烩』？还是『约翰快来吻我』？还是您看『全体翘尾巴』怎么样？还是『拿稻草给她擦身』？还是『老头儿是一床骨头』？真是*琳琅得叫人难挑*（*embarras de richesse*），可不是吗？
+「下一支跳什么舞，托夫特先生？『特伦奇莫』？还是『大杂烩』？还是『约翰快来吻我』？还是您看『全体翘尾巴』怎么样？还是『拿稻草给她擦身』？还是『老头儿是一床骨头』？真是*琳琅得叫人难挑*（*embarras de richesse*），可不是吗？」
 
 ===Original===
 And Mr. Toft would break away from his little company of dancers and come across the lawn wiping his face﻿—for “Hoite-cum-Toite” a moment before had been a most furious affair. It was a grey face with vague indeterminate features and a bright almost clerical smile in the middle of it. When he spoke it was in a very rich voice.
@@ -346,11 +346,11 @@ And then there were the young women from North Oxford. What, for example, of Mis
 And I myself, I too had faded. The Francis Chelifer who, standing by the dissipated harmonium, had turned the pages of his mother’s music, was as wholly extinct as Mr. Toft. Within this Gothic tomb reposed his mummy. My weekend visits were archaeological expeditions.
 
 ===Chinese===
-于是托夫特先生便从他那一小队舞侣中脱出身来，擦着脸横穿草坪走过来——因为方才那一曲『蹦跳撒欢』（Hoite-cum-Toite）实在是场火爆的营生。那是一张灰脸，五官模糊、没个定形，脸盘正中亮着一抹近乎牧师气的微笑。他一开口，嗓音十分浑厚。
+于是托夫特先生便从他那一小队舞侣中脱出身来，擦着脸横穿草坪走过来——因为方才那一曲「蹦跳撒欢」（Hoite-cum-Toite）实在是场火爆的营生。那是一张灰脸，五官模糊、没个定形，脸盘正中亮着一抹近乎牧师气的微笑。他一开口，嗓音十分浑厚。
 
 「咱们试试『淡出』怎么样，切利弗太太？」他建议道。「『淡出是支好舞』——您总记得《燃烧的杵骑士》（*Knight of the Burning Pestle*）里市民太太那句不朽的话吧？哈哈！」说着他发出一小串笑声，以示对自己机智的喝彩。因为对托夫特先生来说，每一处文学典故都是一个笑话，而且典故越冷僻，诙谐越精妙。可惜呀，他难得遇上一个能分享这份快活的人。我母亲是少数人中的一个：每逢托夫特先生自笑，她必定报以微笑。哪怕追踪不出典故的出处，她也照样微笑。有时她甚至肯进一步笑出声来。只是我母亲素来不善笑；她天生是个庄重而温柔的微笑的人。
 
-于是，跳的便该是『淡出』了。我母亲按下琴键，那支又欢又愁的密克索吕底亚调便像一支古怪地放荡了的圣咏，从簧风琴里打着呼噜涌出来。「一、二、三……」托夫特先生用浑厚的嗓音喊着。随后，五个人齐刷刷地——那位导师、两名大学生、两位北牛津来的年轻小姐——跺脚、腾跳、踏步，直跺到绅士们灰色法兰绒裤子上那一圈圈缀着小铃铛的袜带（不知怎的，不言自明，小姐们是不兴戴的）叮当作响，像一匹拉着双轮马车脱缰狂奔的马身上的铃铛。一、二、三。……市民太太（哈哈！）说得不错。淡出确确实实是支好舞。人人都在跳淡出。可怜的托夫特先生已经从牛津淡出，已经彻头彻尾从人生里跳了出去，像利西达斯（嘻嘻！）一样未及盛年。流感把他淡没了。而那些先先后后随托夫特先生在这园子里跳过舞的大学生里——又有多少人在德国人的弹幕底下跳过淡出呢？小弗林特——就是那个老是把导师唤作「托夫特先生——啊，我是说克拉伦斯」的（因为托夫特先生正是那种和蔼可亲、孩子气十足、坚持要人叫教名的导师）——小弗林特是准死无疑了。还有拉姆斯登，我有个印象，拉姆斯登也死了。
+于是，跳的便该是「淡出」了。我母亲按下琴键，那支又欢又愁的密克索吕底亚调便像一支古怪地放荡了的圣咏，从簧风琴里打着呼噜涌出来。「一、二、三……」托夫特先生用浑厚的嗓音喊着。随后，五个人齐刷刷地——那位导师、两名大学生、两位北牛津来的年轻小姐——跺脚、腾跳、踏步，直跺到绅士们灰色法兰绒裤子上那一圈圈缀着小铃铛的袜带（不知怎的，不言自明，小姐们是不兴戴的）叮当作响，像一匹拉着双轮马车脱缰狂奔的马身上的铃铛。一、二、三。……市民太太（哈哈！）说得不错。淡出确确实实是支好舞。人人都在跳淡出。可怜的托夫特先生已经从牛津淡出，已经彻头彻尾从人生里跳了出去，像利西达斯（嘻嘻！）一样未及盛年。流感把他淡没了。而那些先先后后随托夫特先生在这园子里跳过舞的大学生里——又有多少人在德国人的弹幕底下跳过淡出呢？小弗林特——就是那个老是把导师唤作「托夫特先生——啊，我是说克拉伦斯」的（因为托夫特先生正是那种和蔼可亲、孩子气十足、坚持要人叫教名的导师）——小弗林特是准死无疑了。还有拉姆斯登，我有个印象，拉姆斯登也死了。
 
 还有北牛津来的那些年轻女子们呢。比如，迪尤博尔小姐的两颊如今怎样了？那两朵甘蓝玫瑰，可还经得住这些年月的销磨？至于希格利特小姐，不用说，再没有淡出的余地，再没有干缩的余地了。她已经是一株烤干在沙里的风铃草。永不凋萎的希格利特，开得臃肿的迪尤博尔。……
 

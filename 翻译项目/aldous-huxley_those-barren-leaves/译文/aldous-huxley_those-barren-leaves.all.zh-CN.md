@@ -108,7 +108,7 @@ She took the telegram and opened it.
 “It’s from Mr. Calamy,” she explained to the butler. “He says he’s coming by the three-twenty and will walk up. I suppose you had better have his room got ready for him.”
 
 ===Chinese===
-“是卡拉米先生拍来的，”她向管家解释道，“他说他搭三点二十的车来，会自己走上山。我想你们最好把他的房间先收拾好。”
+「是卡拉米先生拍来的，」她向管家解释道，「他说他搭三点二十的车来，会自己走上山。我想你们最好把他的房间先收拾好。」
 
 ===Original===
 The butler retired; but instead of going on with her work, Miss Thriplow leaned back in her chair and pensively lighted a cigarette.
@@ -126,7 +126,7 @@ Miss Thriplow came down at four o’clock, after her siesta, dressed, not in the
 From what Mrs. Aldwinkle had said about him Miss Thriplow flattered herself that she knew just the sort of man he was. Rich, handsome, and what an amorist! Mrs. Aldwinkle had dwelt, of course, very lengthily and admiringly on that last quality. The smartest hostesses pursued him; he was popular in the best and most brilliant sets. But not a mere social butterfly, Mrs. Aldwinkle had insisted. On the contrary, intelligent, fundamentally serious, interested in the arts and so on. Moreover, he had left London at the height of his success and gone travelling round the world to improve his mind. Yes, Calamy was thoroughly serious. Miss Thriplow had taken all this with a grain of salt; she knew Mrs. Aldwinkle’s weakness for being acquainted with great men and her habit, when the admittedly Great were lacking, of promoting her common acquaintances to the rank of greatness. Deducting the usual seventy-five percent rebate from Mrs. Aldwinkle’s encomiums, she pictured to herself a Calamy who was one of Nature’s Guardsmen, touched, as Guardsmen sometimes are, with that awed and simple reverence for the mysteries of art, which makes these aristocratic autodidacts frequent the drawing-rooms where highbrows are to be found, makes them ask poets out to expensive meals, makes them buy cubist drawings, makes them even try, in secret, to write verses and paint themselves. Yes, yes, Miss Thriplow thought, she perfectly knew the type. That was why she had made these preparations—put on that masterpiece of a fashionable black dress, those pearls, those rings; that was why she had donned, at the same time, the dashing manner of one of those brilliant, equivocal-looking, highborn young women at whose expense, according to Mrs. Aldwinkle, he had scored his greatest amorous triumphs. For Miss Thriplow didn’t want to owe any of her success with this young man—and she liked to be successful with everybody—to the fact that she was a female novelist of good repute. She wanted, since he was one of Nature’s Guardsmen with a fortuitous weakness for artists, to present herself to him as one of Nature’s Guardswomen with a talent for writing equally fortuitous and unessential. She wanted to show him that, after all, she was quite up to all this social business, even though she *had* been poor once, and a governess at that (and, knowing her, Miss Thriplow was sure that Mrs. Aldwinkle couldn’t have failed to tell him that). She would meet him on level terms, as Guardswoman to Guardsman. Afterwards, when he had liked her for her Guardish qualities, they could get down to art and he could begin to admire her as a stylist as well as a brilliant young woman of his own sort.
 
 ===Chinese===
-根据奥尔德温克尔太太的介绍，思里普洛小姐自信已把他的底细摸了个透。有钱，漂亮，而且——好一个情场圣手！这最后一条品质，奥尔德温克尔太太当然讲得又长又仰慕。最时髦的女主人个个追他；他在最上等、最风光的圈子里左右逢源。可他并非一只光会社交的花蝴蝶，奥尔德温克尔太太坚持说。恰恰相反：聪明，骨子里严肃，醉心艺术，云云。何况，他还在功成名就的顶点撇下伦敦，环游世界去砥砺心智。是的，卡拉米彻底地严肃。这些话思里普洛小姐只打了折扣听；她深知奥尔德温克尔太太的软处——巴不得结识大人物，一旦公认的大人物告缺，便把她那些平平之交提拔进伟人行列。把奥尔德温克尔太太的颂词照例打个七五折之后，她在心里描出的卡拉米，是造化的一名近卫军，带着——正如近卫军偶尔会染上的那样——一种对艺术奥秘既敬畏又天真的崇敬；正是这份崇敬，引得这些贵族的自学成才者频频光顾文人聚座的客厅，请诗人下馆子吃大餐，买立体派素描，甚至还偷偷自己试着写诗弄画。是啊是啊，思里普洛小姐想，这一类型她清楚得很。所以她才有这一番准备——穿上那件时髦黑裙中的杰作，戴上那些珍珠、那些戒指；所以她才同时又披挂上那副意气扬扬的做派，扮成那种光彩照人、神情暧昧的高门第少女——据奥尔德温克尔太太说，他最得意的情场战绩正是在这类女子身上赢下的。思里普洛小姐喜欢处处讨人喜欢；而对这个年轻人，她不愿自己的任何成功归因于「她是个口碑尚佳的女小说家」这一事实。既然他是造化的近卫军、碰巧偏爱艺术家几分，她便要以造化的近卫军女子自居出现在他面前，那支写作的笔，同样只是碰巧、无足轻重。她要让他看到，尽管她*确实*穷过，甚至还当过家庭女教师（思里普洛小姐了解女主人的为人，断定这一层她不可能不告诉他），可她终究完全拿得下这一套社交的营生。她要以近卫军女子对近卫军汉子的对等身份与他相见。往后等他喜欢上了她这份近卫军的气质，他们再俯下身来谈艺术，他就会开始不仅把她当作自己同类那种光彩照人的年轻女子，而且当作一个文体家来倾慕。
+根据奥尔德温克尔太太的介绍，思里普洛小姐自信已把他的底细摸了个透。有钱，漂亮，而且——好一个情场圣手！这最后一条品质，奥尔德温克尔太太当然讲得又长又仰慕。最时髦的女主人个个追他；他在最上等、最风光的圈子里左右逢源。可他并非一只光会社交的花蝴蝶，奥尔德温克尔太太坚持说。恰恰相反：聪明，骨子里严肃，醉心艺术，云云。何况，他还在功成名就的顶点撇下伦敦，环游世界去砥砺心智。是的，卡拉米彻底地严肃。这些话思里普洛小姐只打了折扣听；她深知奥尔德温克尔太太的软处——巴不得结识大人物，一旦公认的大人物告缺，便把她那些平平之交提拔进伟人行列。把奥尔德温克尔太太的颂词照例扣掉七成五之后，她在心里描出的卡拉米，是造化的一名近卫军，带着——正如近卫军偶尔会染上的那样——一种对艺术奥秘既敬畏又天真的崇敬；正是这份崇敬，引得这些贵族的自学成才者频频光顾文人聚座的客厅，请诗人下馆子吃大餐，买立体派素描，甚至还偷偷自己试着写诗弄画。是啊是啊，思里普洛小姐想，这一类型她清楚得很。所以她才有这一番准备——穿上那件时髦黑裙中的杰作，戴上那些珍珠、那些戒指；所以她才同时又披挂上那副意气扬扬的做派，扮成那种光彩照人、神情暧昧的高门第少女——据奥尔德温克尔太太说，他最得意的情场战绩正是在这类女子身上赢下的。思里普洛小姐喜欢处处讨人喜欢；而对这个年轻人，她不愿自己的任何成功归因于「她是个口碑尚佳的女小说家」这一事实。既然他是造化的近卫军、碰巧偏爱艺术家几分，她便要以造化的近卫军女子自居出现在他面前，那支写作的笔，同样只是碰巧、无足轻重。她要让他看到，尽管她*确实*穷过，甚至还当过家庭女教师（思里普洛小姐了解女主人的为人，断定这一层她不可能不告诉他），可她终究完全拿得下这一套社交的营生。她要以近卫军女子对近卫军汉子的对等身份与他相见。往后等他喜欢上了她这份近卫军的气质，他们再俯下身来谈艺术，他就会开始不仅把她当作自己同类那种光彩照人的年轻女子，而且当作一个文体家来倾慕。
 
 ===Original===
 Her first sight of him confirmed her in her belief that she had been right to put on all her jewellery and her dashing manner. For the butler ushered into the room positively the young man who, on the covers of illustrated magazines, presses his red lips to those of the young woman of his choice. No, that was a little unfair. He was not quite so intolerably handsome and silly as that. He was just one of those awfully nice, well-brought-up, uneducated young creatures who are such a relief, sometimes, after too much highbrow society. Brown, blue-eyed, soldierly and tall. Frightfully upper class and having all the glorious self-confidence that comes of having been born rich and in a secure and privileged position; a little insolent, perhaps, in his consciousness of good looks, in his memory of amorous successes. But lazily insolent; the roasted quails fell into his mouth; it was unnecessary to make an effort. His eyelids drooped in a sleepy arrogance. She knew all about him, at sight; oh, she knew everything.
@@ -154,23 +154,23 @@ That she’d been a governess? Miss Thriplow wondered.
 “And from lots of other people,” he went on. “Not to mention your books.”
 
 ===Chinese===
-“您是卡拉米先生，”她终于向他宣布。
+「您是卡拉米先生，」她终于向他宣布。
 
 他颔首。
 
-“我叫玛丽·思里普洛。旁人都出门了。我会尽力让您玩得高兴。”
+「我叫玛丽·思里普洛。旁人都出门了。我会尽力让您玩得高兴。」
 
-他又鞠一躬，握住她伸来的手。“关于您，莉莲·奥尔德温克尔跟我讲过许多，”他说。
+他又鞠一躬，握住她伸来的手。「关于您，莉莲·奥尔德温克尔跟我讲过许多，」他说。
 
 讲过她当过家庭女教师？思里普洛小姐纳闷。
 
-“还有许许多多别的人也讲过，”他接着说，“更不必说您那些书了。”
+「还有许许多多别的人也讲过，」他接着说，「更不必说您那些书了。」
 
 ===Original===
 “Ah; but don’t let’s talk of those,” she waved them airily away. “They’re irrelevant, one’s old books—irrelevant because they’re written by someone who has ceased to exist. Let the dead bury their dead. The only book that counts is the one one’s writing at the moment. And by the time that it’s published and other people have begun to read it, that too has become irrelevant. So that there never is a book of one’s own that it’s interesting to talk about.” Miss Thriplow spoke languidly, with a little drawl, smiling as she spoke and looking at Calamy with half-closed eyes. “Let’s talk of something more interesting,” she concluded.
 
 ===Chinese===
-“啊，可咱们别谈那些，”她潇洒地一挥手，把它们挥到一边。“都是不相干的东西，一个人旧日的书——不相干，因为写出它们的那个人已经不复存在。让死人去埋葬他们的死人吧。算数的只有眼下正在写的这一本。而等它印出来、旁人开始读它的时候，它也又成了不相干的东西。所以，自己的书从来就没有一本是谈起来有意思的。”思里普洛小姐懒洋洋地说，微微拖着长音，边说边微笑，半阖着眼望卡拉米。“咱们谈点更有意思的吧，”她收了尾。
+「啊，可咱们别谈那些，」她潇洒地一挥手，把它们挥到一边。「都是不相干的东西，一个人旧日的书——不相干，因为写出它们的那个人已经不复存在。让死人去埋葬他们的死人吧。算数的只有眼下正在写的这一本。而等它印出来、旁人开始读它的时候，它也又成了不相干的东西。所以，自己的书从来就没有一本是谈起来有意思的。」思里普洛小姐懒洋洋地说，微微拖着长音，边说边微笑，半阖着眼望卡拉米。「咱们谈点更有意思的吧，」她收了尾。
 
 ===Original===
 “The weather,” he suggested.
@@ -180,47 +180,47 @@ That she’d been a governess? Miss Thriplow wondered.
 “Well, it’s a subject,” said Calamy, “about which, as a matter of fact, I can speak at the moment with interest—I might almost say with warmth.” He pulled out a coloured silk handkerchief and wiped his face. “Such an inferno as those dusty roads in the plain I never walked through before. Sometimes, I confess, in this Italian glare I pine for the glooms of London, the parasol of smoke, the haze that takes the edge off a building at a hundred yards and hangs mosquito netting halfway down every vista.”
 
 ===Chinese===
-“天气，”他提议。
+「天气，」他提议。
 
-“有何不可？”
+「有何不可？」
 
-“唔，天气这个题目嘛，”卡拉米说，“此刻我谈起来倒是真有兴趣——几乎可以说是满怀热望。”他抽出一方彩色丝帕，擦了擦脸。“平原上那些尘土飞扬的路，那样一座地狱，我以前从没穿行过。我承认，有时候，在意大利这片白花花的强光里，我竟渴望起伦敦的昏暗、那把烟的阳伞、那层让百码开外的楼房褪去棱角、又在每一条街景半腰挂上蚊帐的薄雾。”
+「唔，天气这个题目嘛，」卡拉米说，「此刻我谈起来倒是真有兴趣——几乎可以说是满怀热望。」他抽出一方彩色丝帕，擦了擦脸。「平原上那些尘土飞扬的路，那样一座地狱，我以前从没穿行过。我承认，有时候，在意大利这片白花花的强光里，我竟渴望起伦敦的昏暗、那把烟的阳伞、那层让百码开外的楼房褪去棱角、又在每一条街景半腰挂上蚊帐的薄雾。」
 
 ===Original===
 “I remember meeting a Sicilian poet,” said Miss Thriplow, who had invented this successor of Theocritus on the spur of the moment, “who said just the same. Only he preferred Manchester. *Bellissima* Manchester!” She turned up her eyes and brought her hands together with a clap. “He was a specimen in that glorious menagerie one meets at Lady Trunion’s.” That was a good name to drop casually like that. Lady Trunion’s was one of the salons where Nature’s Guardsmen and Guardswomen encountered the funnies and the fuzzy-wuzzies—in a word, the artists. By using the word “menagerie,” Miss Thriplow put herself, with Calamy, on the Guardsmen’s side of the bars.
 
 ===Chinese===
-“我记得结识过一位西西里诗人，”思里普洛小姐说——这位忒奥克里托斯的传人，是她灵机一动现编出来的——“他说过一模一样的话。只是他更偏爱曼彻斯特。*Bellissima*（意语：美极了）曼彻斯特！”她眼珠朝上一翻，两手啪地一合。“他是特鲁尼恩夫人那座辉煌动物园里能碰见的一件展品。”这样随口抛出一个响当当的名字，抛得妙。特鲁尼恩夫人的沙龙，正是造化的近卫军男女与各路活宝、毛茸茸的家伙们碰头的地方之一——一句话，与艺术家们碰头。用了「动物园」这个词，思里普洛小姐便把自己连同卡拉米一起，划到了栏杆近卫军的一侧。
+「我记得结识过一位西西里诗人，」思里普洛小姐说——这位忒奥克里托斯的传人，是她灵机一动现编出来的——「他说过一模一样的话。只是他更偏爱曼彻斯特。*Bellissima*（意语：美极了）曼彻斯特！」她眼珠朝上一翻，两手啪地一合。「他是特鲁尼恩夫人那座辉煌动物园里能碰见的一件展品。」这样随口抛出一个响当当的名字，抛得妙。特鲁尼恩夫人的沙龙，正是造化的近卫军男女与各路活宝、毛茸茸的家伙们碰头的地方之一——一句话，与艺术家们碰头。用了「动物园」这个词，思里普洛小姐便把自己连同卡拉米一起，划到了栏杆近卫军的一侧。
 
 ===Original===
 But the effect of the talismanic name on Calamy was not what she had expected. “And does that frightful woman still continue to function?” he said. “You must remember I’ve been away for a year; I’m not up to date.”
 
 ===Chinese===
-但这个护符般的名字在卡拉米身上唤起的反应，却与她料想的不同。“那个可怕的女人还在照常运转么？”他说，“您得记着，我走开一年了；行情不灵。”
+但这个护符般的名字在卡拉米身上唤起的反应，却与她料想的不同。「那个可怕的女人还在照常运转么？」他说，「您得记着，我走开一年了；行情不灵。」
 
 ===Original===
 Miss Thriplow hastily readjusted the expression of her face, the tone of her voice. Smiling with a knowing contempt, she said: “But she’s nothing to Lady Giblet, is she? For real horrors you must go to her. Why, the house is positively a *mauvais lieu*.” She moved her jewelled hand from side to side with the gesture of a connoisseur in horror.
 
 ===Chinese===
-思里普洛小姐连忙重新调好脸上的表情、嗓音里的调门。她带着心照不宣的轻蔑微笑道：“可她比吉布利特夫人又算得了什么，不是吗？要领略货真价实的恐怖，您得上她那儿去。嘿，那座宅子干脆就是一处 *mauvais lieu*（法语：藏污纳垢之所）。”她那只缀满珠宝的手左右一摆，姿势俨然一位恐怖鉴赏家。
+思里普洛小姐连忙重新调好脸上的表情、嗓音里的调门。她带着心照不宣的轻蔑微笑道：「可她比吉布利特夫人又算得了什么，不是吗？要领略货真价实的恐怖，您得上她那儿去。嘿，那座宅子干脆就是一处 *mauvais lieu*（法语：藏污纳垢之所）。」她那只缀满珠宝的手左右一摆，姿势俨然一位恐怖鉴赏家。
 
 ===Original===
 Calamy did not entirely agree. “Vulgarer, perhaps, at the Giblet’s; but not worse,” he said—and in a tone of voice, with an expression on his face that showed Miss Thriplow that he meant what he said and didn’t at the bottom of his soul secretly adore these social delights. “After having been away, as I have, for a year or so, to come back to civilization and find the same old people doing the same idiotic things—it’s astonishing. One expects everything to be quite different. I don’t know why; perhaps because one’s rather different oneself. But everything is exactly the same. The Giblet, the Trunion and even, let’s be frank, our hostess—though I’m honestly very fond of poor dear Lilian. There’s not the slightest change. Oh, it’s more than astonishing—it’s positively terrifying.”
 
 ===Chinese===
-卡拉米不完全同意。“在吉布利特家，兴许更俗；但并不更糟，”他说——那副腔调、那副神情让思里普洛小姐看明白，他这话是当真的，并不曾在灵魂深处暗暗迷恋这些社交的乐趣。“像我这样出门一年上下，再回到文明社会里，发现还是那同一批老人干着同样那些蠢事——真叫人惊讶。人本指望一切都面目全非才对。我不知道为什么；也许因为人自己先变得有点两样了。可一切分毫未改。吉布利特家、特鲁尼恩家，甚至——恕我们直言——咱们这位女主人，虽说我是真心疼可怜的莉莲。丝毫没有变化。哦，这岂止是惊讶——简直是骇人。”
+卡拉米不完全同意。「在吉布利特家，兴许更俗；但并不更糟，」他说——那副腔调、那副神情让思里普洛小姐看明白，他这话是当真的，并不曾在灵魂深处暗暗迷恋这些社交的乐趣。「像我这样出门一年上下，再回到文明社会里，发现还是那同一批老人干着同样那些蠢事——真叫人惊讶。人本指望一切都面目全非才对。我不知道为什么；也许因为人自己先变得有点两样了。可一切分毫未改。吉布利特家、特鲁尼恩家，甚至——恕我们直言——咱们这位女主人，虽说我是真心疼可怜的莉莲。丝毫没有变化。哦，这岂止是惊讶——简直是骇人。」
 
 ===Original===
 It was at this point in the conversation that Miss Thriplow became aware that she had made a huge mistake, that she was sailing altogether on the wrong tack. Another moment and she would have consummated a hideous error in social judgment, have irreparably made what she called, in her jovial undergraduatish moments, a “floater.” Miss Thriplow was very sensitive about her floaters. Memories of floaters had a way of sticking deep in her spirit, making wounds that never thoroughly healed. Cicatrized, the old scars still hurt from time to time. Suddenly, for no reason, in the middle of the night, or even in the middle of the jolliest party, she would remember an ancient floater—just like that, *à propos de bottes*—would remember and be overcome by a feeling of self-reproach and retrospective shame. And there was no remedy, no spiritual prophylaxis. One might do one’s best to invent triumphantly right and tactful alternatives to the floater—imagine oneself, for example, whispering to sister Fanny the mollifying instead of the bitter, wounding phrase; might walk in fancy with the airiest dignity out of Bardolph’s studio into the dirty little street, past the house with the canary hanging in the window (an exquisite touch the canary), away, away—when in fact (oh Lord, what a fool one had been, and how miserable, afterwards!), in actual fact one had stayed. One could do one’s best; but one could never really persuade oneself that the floater hadn’t happened. Imagination might struggle to annihilate the odious memory; but it never had power to win a decisive victory.
 
 ===Chinese===
-话谈到这一步，思里普洛小姐才省悟自己犯下了大错，航向偏得一塌糊涂。再迟一步，她就要把社交判断上一桩可怖的过错铸成定局，就要不可挽回地犯下她那种快活的大学生腔时刻口中的“floater”（大失着）了。思里普洛小姐对自己的大失着极其敏感。大失着的记性总有一种扎进她心灵深处的本领，留下的创口永难彻底愈合。疤是结了，旧痕仍不时作痛。半夜里，甚至最快活的宴会正中间，她会毫无来由地——就那么一下子，*à propos de bottes*（法语：没来由地）——想起一桩陈年的大失着，一想起来便被自责与事后的羞惭压倒。而这无可救药，没有任何心灵上的预防针。人可以竭力给那大失着编排出风光而得体的另一种说法——比如设想自己当初附在范妮妹妹耳边说的是抚慰的话，而不是那句又毒又伤人的话；可以在幻想里以最轻盈的尊严踱出巴道夫的画室，走进那条肮脏的小街，走过窗前挂着金丝雀的那户人家（金丝雀，神来的一笔），远去，远去——而事实上（主啊，自己那时是个多蠢的傻瓜，事后又多么苦恼！），千真万确，自己是留下没走的。人可以尽力而为；却永远无法真正说服自己那桩大失着不曾发生。想象力可以奋力去歼灭那段可憎的记忆；却永远赢不下一场决定性的胜利。
+话谈到这一步，思里普洛小姐才省悟自己犯下了大错，航向偏得一塌糊涂。再迟一步，她就要把社交判断上一桩可怖的过错铸成定局，就要不可挽回地犯下她那种快活的大学生腔时刻口中的「floater」（大失着）了。思里普洛小姐对自己的大失着极其敏感。大失着的记性总有一种扎进她心灵深处的本领，留下的创口永难彻底愈合。疤是结了，旧痕仍不时作痛。半夜里，甚至最快活的宴会正中间，她会毫无来由地——就那么一下子，*à propos de bottes*（法语：没来由地）——想起一桩陈年的大失着，一想起来便被自责与事后的羞惭压倒。而这无可救药，没有任何心灵上的预防针。人可以竭力给那大失着编排出风光而得体的另一种说法——比如设想自己当初附在范妮妹妹耳边说的是抚慰的话，而不是那句又毒又伤人的话；可以在幻想里以最轻盈的尊严踱出巴道夫的画室，走进那条肮脏的小街，走过窗前挂着金丝雀的那户人家（金丝雀，神来的一笔），远去，远去——而事实上（主啊，自己那时是个多蠢的傻瓜，事后又多么苦恼！），千真万确，自己是留下没走的。人可以尽力而为；却永远无法真正说服自己那桩大失着不曾发生。想象力可以奋力去歼灭那段可憎的记忆；却永远赢不下一场决定性的胜利。
 
 ===Original===
 And now, if she wasn’t careful, she’d have another floater rankling and suppurating in her memory. “How could I have been so stupid?” she thought, “how could I?” For it was obvious now that the dashing manner, the fashionable disguise were entirely inappropriate to the occasion. Calamy, it was clear, didn’t appreciate that sort of thing at all; he might have once, but he didn’t now. If she went on like this she’d have him putting her down as merely frivolous, worldly, a snob; and it would need time and enormous efforts to obliterate the disastrous first impression.
 
 ===Chinese===
-而眼下，稍一不慎，她的记忆里就又要添一桩隐隐作痛、化脓溃烂的大失着。“我怎么会蠢成这样？”她想，“怎么会呢？”因为现在再明白不过：那副神气的做派、那身时髦的伪装，与眼前的场合全然不相称。卡拉米分明对那一套毫无胃口；从前也许有，如今是没有了。她若再这么走下去，他就会把她归到轻浮、世故、势利那一类里去；而这灾难性的第一印象，要费去多少时光和多大力气才能抹平。
+而眼下，稍一不慎，她的记忆里就又要添一桩隐隐作痛、化脓溃烂的大失着。「我怎么会蠢成这样？」她想，「怎么会呢？」因为现在再明白不过：那副神气的做派、那身时髦的伪装，与眼前的场合全然不相称。卡拉米分明对那一套毫无胃口；从前也许有，如今是没有了。她若再这么走下去，他就会把她归到轻浮、世故、势利那一类里去；而这灾难性的第一印象，要费去多少时光和多大力气才能抹平。
 
 ===Original===
 Surreptitiously Miss Thriplow slipped the opal ring from off the little finger of her right hand, held it for a moment, clenched out of sight in her left; then, when Calamy wasn’t looking, pushed it down into the crevice between the padded seat and the back of her chintz-covered armchair.
@@ -232,13 +232,13 @@ Surreptitiously Miss Thriplow slipped the opal ring from off the little finger o
 “Terrifying!” she echoed. “Yes, that’s exactly the word. Those things *are* terrifying. The size of the footmen!” She held up one hand above her head. “The diameter of the strawberries!” She brought both hands (still far too glittering, she regretfully noticed, with their freight of rings) to within a foot of one another in front of her. “The inanity of the lion hunters! The roaring of the lions!” It was unnecessary to do anything with her hands now; she dropped them back into her lap and took the opportunity to rid herself of the scarab and the brilliants. And like the conjuror who makes patter to divert attention from the workings of his trick, she leaned forward and began to talk very rapidly and earnestly. “And seriously,” she went on, putting seriousness into her voice and smoothing the laughter out of her face, so that it was wonderfully round, earnest and ingenuous, “what rot the lions do roar! I suppose it’s awfully innocent of me; but I always imagined that celebrated people must be more interesting than other people. They’re not!” She let herself fall back, rather dramatically, into her chair. In the process, one hand seemed to have got accidentally stuck behind her back. She disengaged it, but not before the scarab and the brilliants had been slipped into the cache. There was nothing left now but the emerald; that could stay. It was very chaste and austere. But she would never be able to take off her pearls without his noticing. Never—even though men are so inconceivably unobservant. Rings were easy enough to get rid of; but a necklace. … And they weren’t even real pearls.
 
 ===Chinese===
-“骇人！”她应声附和，“对，正是这个词。那些东西*就是*骇人。听差的块头！”她把一只手举过头顶。“草莓的直径！”她把两只手（她懊恼地注意到，那满载的戒指依旧亮得扎眼）举到面前，相距不出一英尺。“猎狮人的空虚！狮子们的吼声！”这会儿两只手用不着再比划什么了；她把手放回膝头，顺势又卸掉了圣甲虫戒指和那几粒钻石。像变戏法的耍嘴皮子岔开观众对机关的注意那样，她向前欠身，飞快而恳切地讲起来。“说正经的，”她接着说，往嗓音里注进严肃，把笑意从脸上抹平，使那张脸圆润、诚恳、天真得无以复加，“那些狮子吼出来的全是些什么胡话啊！我猜这一定是我天真得可以；可我一向以为，有名的人物总该比旁人更有意思。其实不然！”她让自己颇为戏剧性地往椅子里一倒。这个动作里，一只手似乎无意间被卡在了背后。她把它抽出来——不过那是等圣甲虫和钻石都滑进藏匿处之后了。如今只剩那枚祖母绿；它可以留着。它十分素净庄重。可她的珍珠再怎么也摘不掉、瞒不过他的眼睛。绝无可能——尽管男人在这上头马虎得不可思议。戒指好打发；项链么……何况那甚至不是真的珍珠。
+「骇人！」她应声附和，「对，正是这个词。那些东西*就是*骇人。听差的块头！」她把一只手举过头顶。「草莓的直径！」她把两只手（她懊恼地注意到，那满载的戒指依旧亮得扎眼）举到面前，相距不出一英尺。「猎狮人的空虚！狮子们的吼声！」这会儿两只手用不着再比划什么了；她把手放回膝头，顺势又卸掉了圣甲虫戒指和那几粒钻石。像变戏法的耍嘴皮子岔开观众对机关的注意那样，她向前欠身，飞快而恳切地讲起来。「说正经的，」她接着说，往嗓音里注进严肃，把笑意从脸上抹平，使那张脸圆润、诚恳、天真得无以复加，「那些狮子吼出来的全是些什么胡话啊！我猜这一定是我天真得可以；可我一向以为，有名的人物总该比旁人更有意思。其实不然！」她让自己颇为戏剧性地往椅子里一倒。这个动作里，一只手似乎无意间被卡在了背后。她把它抽出来——不过那是等圣甲虫和钻石都滑进藏匿处之后了。如今只剩那枚祖母绿；它可以留着。它十分素净庄重。可她的珍珠再怎么也摘不掉、瞒不过他的眼睛。绝无可能——尽管男人在这上头马虎得不可思议。戒指好打发；项链么……何况那甚至不是真的珍珠。
 
 ===Original===
 Calamy, meanwhile, was laughing. “I remember making the same discovery myself,” he said. “It’s rather painful at first. One feels as though one has been somehow swindled and done in. You remember what Beethoven said: ‘that he seldom found in the playing of the most distinguished virtuosi that excellence which he supposed he had a right to expect.’ One has a right to expect celebrated people to live up to their reputations; they *ought* to be interesting.”
 
 ===Chinese===
-卡拉米这边正笑着。“我记得自己也发现过同样的道理，”他说，“起初还挺叫人难受。人只觉得自己像是叫人骗了、坑了。你总记得贝多芬那句话吧：‘在最负盛名的演奏名手的演奏里，他也很少发现他自认为有权期待的那种卓越。’人有权指望名人配得上自己的名声；他们*理应*有意思。”
+卡拉米这边正笑着。「我记得自己也发现过同样的道理，」他说，「起初还挺叫人难受。人只觉得自己像是叫人骗了、坑了。你总记得贝多芬那句话吧：『在最负盛名的演奏名手的演奏里，他也很少发现他自认为有权期待的那种卓越。』人有权指望名人配得上自己的名声；他们*理应*有意思。」
 
 ===Original===
 Miss Thriplow leaned forward again, nodding her assent with a childlike eagerness. “I know lots of obscure little people,” she said, “who are much more interesting and much more genuine, one somehow feels, than the celebrated ones. It’s genuineness that counts, isn’t it?”
@@ -246,7 +246,7 @@ Miss Thriplow leaned forward again, nodding her assent with a childlike eagernes
 Calamy agreed.
 
 ===Chinese===
-思里普洛小姐又朝前凑了凑，孩子般热切地点头称是。“我认识好多无名小卒，”她说，“不知怎么，总觉得他们比那些有名的人物有意思得多、真得多。要紧的是真，对不对？”
+思里普洛小姐又朝前凑了凑，孩子般热切地点头称是。「我认识好多无名小卒，」她说，「不知怎么，总觉得他们比那些有名的人物有意思得多、真得多。要紧的是真，对不对？」
 
 卡拉米同意。
 
@@ -254,19 +254,19 @@ Calamy agreed.
 “I think it’s difficult to be genuine,” Miss Thriplow went on, “if one’s a celebrity or a public figure, or anything of that sort.” She became very confidential indeed. “I get quite frightened when I see my name in the papers and photographers want to take pictures of me and people ask me out to dinner. I’m afraid of losing my obscurity. Genuineness only thrives in the dark. Like celery.” How little and obscure she was! How poor and honest, so to speak. Those roaring lions at Lady Trunion’s, those boring lion huntresses… they had no hope of passing through the needle’s eye.
 
 ===Chinese===
-“我想，一个人一旦成了名人、成了公众人物，或者成了诸如此类的东西，就很难真了，”思里普洛小姐接着说，愈发推心置腹。“看见自己的名字见报、摄影师要给我拍照、人家请我去吃饭，我就怕得很。我怕失掉我的默默无闻。真，只在黑暗里才长得旺。跟芹菜一样。”她多么渺小、多么默默无闻啊！可以说，多么清寒而本分。特鲁尼恩夫人府上那些吼叫的狮子、那些无聊的女猎狮人……她们是休想从针眼里挤过去的。
+「我想，一个人一旦成了名人、成了公众人物，或者成了诸如此类的东西，就很难真了，」思里普洛小姐接着说，愈发推心置腹。「看见自己的名字见报、摄影师要给我拍照、人家请我去吃饭，我就怕得很。我怕失掉我的默默无闻。真，只在黑暗里才长得旺。跟芹菜一样。」她多么渺小、多么默默无闻啊！可以说，多么清寒而本分。特鲁尼恩夫人府上那些吼叫的狮子、那些无聊的女猎狮人……她们是休想从针眼里挤过去的。
 
 ===Original===
 “I’m delighted to hear you saying all this,” said Calamy. “If only all writers felt as you do!”
 
 ===Chinese===
-“听您说这些话，我高兴极了，”卡拉米说，“要是所有的作家都跟您一样想，多好！”
+「听您说这些话，我高兴极了，」卡拉米说，「要是所有的作家都跟您一样想，多好！」
 
 ===Original===
 Miss Thriplow shook her head, modestly declining the implied compliment. “I’m like Jehovah,” she said; “I just am that I am. That’s all. Why should I make believe that I’m somebody else? Though I confess,” she added, with a greatly daring candour, “that I was intimidated by your reputation into pretending that I was more *mondaine* than I really am. I imagined you as being so tremendously worldly and smart. It’s a great relief to find you’re not.”
 
 ===Chinese===
-思里普洛小姐摇摇头，谦逊地谢绝了这句暗含的恭维。“我就像耶和华，”她说，“我就是我所是。仅此而已。我何必假装自己是别个？不过我承认，”她补了一句，坦白得近乎大胆，“我是叫您的名声吓着了，才装出比自己实际更 *mondaine*（法语：爱出入交际场）的样子。我把您想象成一位特别世俗、特别时髦的人物。发现您不是，真是大大的解脱。”
+思里普洛小姐摇摇头，谦逊地谢绝了这句暗含的恭维。「我就像耶和华，」她说，「我就是我所是。仅此而已。我何必假装自己是别个？不过我承认，」她补了一句，坦白得近乎大胆，「我是叫您的名声吓着了，才装出比自己实际更 *mondaine*（法语：爱出入交际场）的样子。我把您想象成一位特别世俗、特别时髦的人物。发现您不是，真是大大的解脱。」
 
 ===Original===
 “Smart?” repeated Calamy, making a grimace.
@@ -274,21 +274,21 @@ Miss Thriplow shook her head, modestly declining the implied compliment. “I’
 “You sounded so dazzlingly social from Mrs. Aldwinkle’s accounts.” And as she spoke the words she felt herself becoming correspondingly obscurer and littler.
 
 ===Chinese===
-“时髦？”卡拉米重复道，做了个怪相。
+「时髦？」卡拉米重复道，做了个怪相。
 
-“从奥尔德温克尔太太那些描述里听来，您社交起来简直光芒万丈。”话一出口，她便觉得自己相应地愈发晦暗、愈发渺小了。
+「从奥尔德温克尔太太那些描述里听来，您社交起来简直光芒万丈。」话一出口，她便觉得自己相应地愈发晦暗、愈发渺小了。
 
 ===Original===
 Calamy laughed. “Perhaps I was that sort of imbecile once,” he said. “But now—well, I hope all that’s over now.”
 
 ===Chinese===
-卡拉米笑了。“也许我一度正是那种白痴，”他说，“不过现在——唉，但愿那一切都过去了。”
+卡拉米笑了。「也许我一度正是那种白痴，」他说，「不过现在——唉，但愿那一切都过去了。」
 
 ===Original===
 “I pictured you,” Miss Thriplow went on, straining, in spite of her obscurity, to be brilliant, “I pictured you as one of those people in the *Sketch*—‘walking in the Park with a friend,’ you know; a friend who would turn out at the least to be a duchess or a distinguished novelist. Can you wonder that I was nervous?” She dropped back into the depths of her chair. Poor little thing! But the pearls, though not marine, were still rather an embarrassment.
 
 ===Chinese===
-“我把您想象成《素描报》上那种人物，”思里普洛小姐接着说——尽管一派晦暗，仍奋力放出光彩——“想象成「在公园里与一位朋友散步」的那路人，您知道；那位朋友起码也得是位公爵夫人，或是位鼎鼎大名的小说家。您还怪我紧张么？”她深深坐回椅子里。可怜的小东西！只是这串珍珠虽然不是海里出的，仍旧叫她颇为尴尬。
+「我把您想象成《素描报》上那种人物，」思里普洛小姐接着说——尽管一派晦暗，仍奋力放出光彩——「想象成「在公园里与一位朋友散步」的那路人，您知道；那位朋友起码也得是位公爵夫人，或是位鼎鼎大名的小说家。您还怪我紧张么？」她深深坐回椅子里。可怜的小东西！只是这串珍珠虽然不是海里出的，仍旧叫她颇为尴尬。
 
 ### II / II
 
@@ -296,7 +296,7 @@ Calamy laughed. “Perhaps I was that sort of imbecile once,” he said. “But 
 Mrs. Aldwinkle, when she returned, found them on the upper terrace, looking at the view. It was almost the hour of sunset. The town of Vezza at their feet was already eclipsed by the shadow of the great bluff which projected, on the further side of the westernmost of the two valleys, into the plain. But, beyond, the plain was still bright. It lay, stretched out beneath them like a map of itself—the roads marked in white, the pinewoods dark green, the streams as threads of silver, ploughland and meadowland in chequers of emerald and brown, the railway a dark brown line ruled along it. And beyond its furthest fringes of pinewoods and sand, darkly, opaquely blue, the sea. Towards this wide picture, framed between the projecting hills, of which the eastern was still rosily flushed with the light, the western profoundly dark, a great flight of steps descended, past a lower terrace, down, between columnar cypresses, to a grand sculptured gateway halfway down the hill.
 
 ===Chinese===
-奥尔德温克尔太太回来时，发现他们在上层平台上观景。已近日落时分。脚下的韦扎城已没入大断崖的影子里，那断崖从两谷中偏西那条谷的对岸探进平原。但远处的平原依然明亮。平原铺展在他们脚下，像一幅它自己的地图——道路勾着白色，松林黛绿，溪流如银线，犁田与草场织成翡翠与褐色的方格，铁路沿线划下一道深棕的线。在它最远的松林与沙滩之外，是深蓝、不透光的 海。朝着这幅开阔的图画——它嵌在两道突出的山峦之间，东面一道还染着玫红的余光，西面一道已深沉黢黑——一道宏伟的阶梯顺坡而下，经过一层较低的台地，在圆柱般的柏树之间，直落到半山处一座雕饰华美的大门。
+奥尔德温克尔太太回来时，发现他们在上层平台上观景。已近日落时分。脚下的韦扎城已没入大断崖的影子里，那断崖从两谷中偏西那条谷的对岸探进平原。但远处的平原依然明亮。平原铺展在他们脚下，像一幅它自己的地图——道路勾着白色，松林黛绿，溪流如银线，犁田与草场织成翡翠与褐色的方格，铁路沿线划下一道深棕的线。在它最远的松林与沙滩之外，是深蓝、不透光的海。朝着这幅开阔的图画——它嵌在两道突出的山峦之间，东面一道还染着玫红的余光，西面一道已深沉黢黑——一道宏伟的阶梯顺坡而下，经过一层较低的台地，在圆柱般的柏树之间，直落到半山处一座雕饰华美的大门。
 
 ===Original===
 They stood there in silence, leaning their elbows on the balustrade. Ever since she had jettisoned the Guardswoman they had got on, Miss Thriplow thought, most awfully well. She could see that he liked her combination of moral ingenuousness and mental sophistication, of cleverness and genuineness. Why she had ever thought of pretending she was anything but simple and natural she couldn’t now imagine. After all, that was what she really was—or at least what she had determined that she ought to be.
@@ -314,27 +314,27 @@ From the entrance court on the west flank of the palace came the hoot of a motor
 ===Chinese===
 从宫殿西侧的前院传来汽车喇叭的鸣声和人语声。
 
-“他们回来了，”思里普洛小姐说。
+「他们回来了，」思里普洛小姐说。
 
-“我倒宁愿他们没回来，”他说着叹了口气，挺直身子转过身去，背朝风景，面向宅子。“这一切喧闹——我是说——就像往一泓静池里扔进一块大石头。”
+「我倒宁愿他们没回来，」他说着叹了口气，挺直身子转过身去，背朝风景，面向宅子。「这一切喧闹——我是说——就像往一泓静池里扔进一块大石头。」
 
 ===Original===
 Mentally cataloguing herself among the tranquil charms of evening, Miss Thriplow took the remark to be complimentary to herself. “What smashings of crystal one has to put up with,” she said. “Every other moment, if one’s at all sensitive.”
 
 ===Chinese===
-思里普洛小姐在心里把自己归入暮色宁静的美景之列，便把这句话当作对自己的恭维。“人得忍受多少回水晶被砸碎啊，”她说，“稍有点敏感的人，隔不了片刻就是一场。”
+思里普洛小姐在心里把自己归入暮色宁静的美景之列，便把这句话当作对自己的恭维。「人得忍受多少回水晶被砸碎啊，」她说，「稍有点敏感的人，隔不了片刻就是一场。」
 
 ===Original===
 Through the huge echoing saloons of the palace the sound of an approaching voice could be heard. “Calamy,” it called, “Calamy!” mounting through the syllables of the name from a low to a much higher note, not, however, through any intervals known to music, but in a succession of uncertain and quite unrelated tones. “Calamy!” It was as vague and tuneless as the call of an articulate wind. There were hurrying footsteps, a rustling of draperies. In the huge pompous doorway at the head of the steps leading down from the house to the terrace appeared the figure of Mrs. Aldwinkle.
 
 ===Chinese===
-穿过宫殿里一间间回声洪大的厅堂，一个渐渐走近的声音传了过来。“卡拉米，”那声音喊道，“卡拉米！”这个名字的几个音节从低音爬向高得多的音——只是并非循着音乐里任何已知的音程，而是一连串游移不定、全不相干的调子。“卡拉米！”它含混无调，宛如一阵口齿清楚的风的呼唤。接着是急促的脚步声、衣裙的窸窣声。在宅邸通往平台的台阶顶端那座高大气派的门洞里，出现了奥尔德温克尔太太的身影。
+穿过宫殿里一间间回声洪大的厅堂，一个渐渐走近的声音传了过来。「卡拉米，」那声音喊道，「卡拉米！」这个名字的几个音节从低音爬向高得多的音——只是并非循着音乐里任何已知的音程，而是一连串游移不定、全不相干的调子。「卡拉米！」它含混无调，宛如一阵口齿清楚的风的呼唤。接着是急促的脚步声、衣裙的窸窣声。在宅邸通往平台的台阶顶端那座高大气派的门洞里，出现了奥尔德温克尔太太的身影。
 
 ===Original===
 “There you are!” she called in a rapture. Calamy walked to meet her.
 
 ===Chinese===
-“你可来了！”她狂喜地喊道。卡拉米迎上前去。
+「你可来了！」她狂喜地喊道。卡拉米迎上前去。
 
 ===Original===
 Mrs. Aldwinkle was one of those large, handsome, old-masterish women who look as though they had been built up from sections of two different people—such broad shoulders they have, so Junonian a form; and growing from between the shoulders such a slender neck, such a small, compact and childish head. They look their best between twenty-eight and, shall we say, five-and-thirty, when the body is in its perfect maturity and the neck, the little head, the unravaged features seem still to belong to a young girl. Their beauty is made the more striking, the more attractive by the curious incongruousness of its components.
@@ -346,7 +346,7 @@ Mrs. Aldwinkle was one of those large, handsome, old-masterish women who look as
 “At thirty-three,” Mr. Cardan used to say of her, “Lilian Aldwinkle appealed to all the instinctive bigamist in one. She was eighteen in the attics and widow Dido on the floors below. One had the impression of being with two women at the same time. It was most stimulating.”
 
 ===Chinese===
-“三十三岁那阵子，”卡登先生（Mr. Cardan）常这样评她，“莉莲·奥尔德温克尔唤起的是人身上全部本能的重婚倾向。阁楼里住着一个十八岁的姑娘，楼下几层住着寡妇狄多。人觉得自己同时和两个女人在一起。那真是刺激无比。”
+「三十三岁那阵子，」卡登先生（Mr. Cardan）常这样评她，「莉莲·奥尔德温克尔唤起的是人身上全部本能的重婚倾向。阁楼里住着一个十八岁的姑娘，楼下几层住着寡妇狄多。人觉得自己同时和两个女人在一起。那真是刺激无比。」
 
 ===Original===
 He spoke, alas, in the past tense; for Mrs. Aldwinkle was no longer thirty-three, nor had been these twelve, these fifteen years or more. The Junonian form—that was still stately and as yet not too massive. And from behind, it is true, the head still looked like a child’s head set on those broad shoulders. But the face, which had once been so much the younger member of the partnership, had outstripped the body in the race through time and was old and worn beyond its years. The eyes were the youngest feature. Large, blue and rather prominent, they stared very glitteringly and intently out of the face. But the setting of them was pouchy and crow’s-footed. There were a couple of horizontal wrinkles across the broad forehead. Two deep folds ran down from the corner of the nose, past the mouth, where they were partially interrupted by another system of folds that moved with the movements of the lips, to the lower edge of the jaw, forming a sharp line of demarcation between the sagging cheeks and the strong, prominent chin. The mouth was wide, with lips of rather vague contour, whose indefiniteness was enhanced by Mrs. Aldwinkle’s very careless reddening of them. For Mrs. Aldwinkle was an impressionist; it was the effect at a distance, the grand theatrical flourish that interested her. She had no patience, even at the dressing-table, for niggling pre-Raphaelite detail.
@@ -364,31 +364,31 @@ She stood there for a moment at the top of the steps, an imposing and majestic f
 “There you are!” she smiled at the approaching Calamy, smiled what had once been a smile of piercing sweetness, of alluring enchantment. Its interest now, alas, was chiefly historical. With a gesture at once theatrically exaggerated and inexpressive, Mrs. Aldwinkle suddenly stretched out both her hands in welcome and ran down the steps to meet him. Mrs. Aldwinkle’s movements were as inharmonious and uncertain as her voice. She moved awkwardly and stiffly. The majesty of her repose was dissipated.
 
 ===Chinese===
-“你可来了！”她朝走近的卡拉米微笑，绽出那曾经何等甜美刺心、何等勾魂摄魄的一笑。可惜它如今的兴味，主要是历史性的了。奥尔德温克尔太太猛然伸出双手表示欢迎，那姿势既夸张得像做戏，又毫无表情；她奔下台阶迎他。奥尔德温克尔太太的动作和她嗓音一样不和谐、不稳当。她动得笨拙而僵硬。静立时的那份威仪顿时散尽。
+「你可来了！」她朝走近的卡拉米微笑，绽出那曾经何等甜美刺心、何等勾魂摄魄的一笑。可惜它如今的兴味，主要是历史性的了。奥尔德温克尔太太猛然伸出双手表示欢迎，那姿势既夸张得像做戏，又毫无表情；她奔下台阶迎他。奥尔德温克尔太太的动作和她嗓音一样不和谐、不稳当。她动得笨拙而僵硬。静立时的那份威仪顿时散尽。
 
 ===Original===
 “Dear Calamy,” she cried, and embraced him. “I must kiss you,” she said. “It’s such ages since I saw you.” Then turning with a look of suspicion to Miss Thriplow. “How long has he been here?” she asked.
 
 ===Chinese===
-“亲爱的卡拉米，”她喊着，抱住他。“我必须亲亲你，”她说，“我们多久没见了。”随后她带着狐疑的神色转向思里普洛小姐。“他来多久了？”她问。
+「亲爱的卡拉米，」她喊着，抱住他。「我必须亲亲你，」她说，「我们多久没见了。」随后她带着狐疑的神色转向思里普洛小姐。「他来多久了？」她问。
 
 ===Original===
 “Since before tea,” said Miss Thriplow.
 
 ===Chinese===
-“茶点之前就到了，”思里普洛小姐说。
+「茶点之前就到了，」思里普洛小姐说。
 
 ===Original===
 “Before tea?” Mrs. Aldwinkle echoed shrilly, as though outraged. “But why didn’t you let me know in time when you were coming?” she went on, turning to Calamy. The thought that he had arrived when she was not there, and that he had, moreover, spent all this time talking with Mary Thriplow, annoyed her. Mrs. Aldwinkle was perpetually haunted by the fear that she was missing something. For a number of years now the universe had always seemed to be conspiring to keep her away from the places where the exciting things were happening and the wonderful words being said. She had been loth enough, this morning, to leave Miss Thriplow behind at the palace; Mrs. Aldwinkle didn’t want her guests to lead independent existences out of her sight. But if she had known, if she had had the slightest suspicion, that Calamy was going to arrive while she was away, that he would spend hours *en tête à tête* with Mary Thriplow—why then she would never have gone down to the sea at all. She’d have stayed at home, however tempting the prospect of a bathe.
 
 ===Chinese===
-“茶点之前？”奥尔德温克尔太太尖声应道，一副受了冒犯的样子。“可你怎么不早点让人告诉我你什么时候到？”她转向卡拉米接着说。他趁她不在时到了，而且这些时间全用来跟玛丽·思里普洛说话——这个念头叫她恼火。奥尔德温克尔太太心里永远盘踞着一种怕错过什么的恐惧。多少年来，宇宙在她看来总在暗中串通，把她支开那些正发生妙事、正说着妙语的地方。今天早上把思里普洛小姐留在宫里，她已经老大不情愿；奥尔德温克尔太太不喜欢客人在她视线之外过独立的生活。可她要是知道，哪怕有一星半点的疑心，知道卡拉米要趁她外出时到、要跟玛丽·思里普洛单独密谈（*en tête à tête*，法语：两人面对面地）几个钟头——那她根本就不会下海边的。她会守在家里，海水浴的前景再诱人也是。
+「茶点之前？」奥尔德温克尔太太尖声应道，一副受了冒犯的样子。「可你怎么不早点让人告诉我你什么时候到？」她转向卡拉米接着说。他趁她不在时到了，而且这些时间全用来跟玛丽·思里普洛说话——这个念头叫她恼火。奥尔德温克尔太太心里永远盘踞着一种怕错过什么的恐惧。多少年来，宇宙在她看来总在暗中串通，把她支开那些正发生妙事、正说着妙语的地方。今天早上把思里普洛小姐留在宫里，她已经老大不情愿；奥尔德温克尔太太不喜欢客人在她视线之外过独立的生活。可她要是知道，哪怕有一星半点的疑心，知道卡拉米要趁她外出时到、要跟玛丽·思里普洛单独密谈（*en tête à tête*，法语：两人面对面地）几个钟头——那她根本就不会下海边的。她会守在家里，海水浴的前景再诱人也是。
 
 ===Original===
 “You seem to have made yourself extremely smart for the occasion,” Mrs. Aldwinkle went on, looking at Miss Thriplow’s pearls and her black silk with the white piping round the flounces.
 
 ===Chinese===
-“你似乎为这个场合把自己拾掇得格外漂亮，”奥尔德温克尔太太接着说，眼睛看着思里普洛小姐的珍珠和她那条荷叶边镶白滚边的黑绸裙。
+「你似乎为这个场合把自己拾掇得格外漂亮，」奥尔德温克尔太太接着说，眼睛看着思里普洛小姐的珍珠和她那条荷叶边镶白滚边的黑绸裙。
 
 ===Original===
 Miss Thriplow looked at the view and pretended not to have heard what her hostess had said. She had no wish to engage in a conversation on this particular subject.
@@ -404,17 +404,17 @@ Miss Thriplow looked at the view and pretended not to have heard what her hostes
 At this piece of information Mrs. Aldwinkle looked extremely annoyed. “But she can’t have shown you everything,” she said, “because she doesn’t know what there is to show. And besides, Mary knows nothing about the history of the place, or the Cybo Malaspinas, or the artists who worked on the palace, or…” she waved her hand with a gesture indicating that, in fine, Mary Thriplow knew nothing whatever and was completely incapable of showing anyone round the house and its gardens.
 
 ===Chinese===
-“那么现在，”奥尔德温克尔太太对新来的客人说，“我一定要带你看看这风景、这宅子，还有那些。”
+「那么现在，」奥尔德温克尔太太对新来的客人说，「我一定要带你看看这风景、这宅子，还有那些。」
 
-“思里普洛小姐已经非常好心地领我看过了，”卡拉米说。
+「思里普洛小姐已经非常好心地领我看过了，」卡拉米说。
 
-听到这个消息，奥尔德温克尔太太显得极不痛快。“可她不可能什么都给你看了，”她说，“因为她根本不知道有什么可看的。再说，玛丽对这地方的历史一无所知，对奇博·马拉克斯皮纳家、对参与建造宫殿的艺术家们，也一无所知，还有……”她把手一挥，那姿势表明：总而言之，玛丽·思里普洛什么都不知道，根本没本事领人参观这宅子和园子。
+听到这个消息，奥尔德温克尔太太显得极不痛快。「可她不可能什么都给你看了，」她说，「因为她根本不知道有什么可看的。再说，玛丽对这地方的历史一无所知，对奇博·马拉克斯皮纳家、对参与建造宫殿的艺术家们，也一无所知，还有……」她把手一挥，那姿势表明：总而言之，玛丽·思里普洛什么都不知道，根本没本事领人参观这宅子和园子。
 
 ===Original===
 “In any case,” said Calamy, doing his best to say the right thing, “I’ve seen enough already to make me think the place perfectly lovely.”
 
 ===Chinese===
-“无论如何，”卡拉米说，尽力把话说得妥帖，“我已经看得够多，足够觉得这地方可爱至极了。”
+「无论如何，」卡拉米说，尽力把话说得妥帖，「我已经看得够多，足够觉得这地方可爱至极了。」
 
 ===Original===
 But Mrs. Aldwinkle was not content with this spontaneous and untutored admiration. She was sure that he had not really seen the beauty of the view, that he had not understood it, not known how to analyse it into its component charms. She began to expound the prospect.
@@ -426,7 +426,7 @@ But Mrs. Aldwinkle was not content with this spontaneous and untutored admiratio
 “The cypresses make such a wonderful contrast with the olives,” she explained, prodding the landscape with the tip of her parasol, as though she were giving a lantern lecture with coloured slides.
 
 ===Chinese===
-“柏树和橄榄树构成了多么妙的对比，”她讲解道，用阳伞尖点戳着风景，仿佛在放彩色幻灯讲演。
+「柏树和橄榄树构成了多么妙的对比，」她讲解道，用阳伞尖点戳着风景，仿佛在放彩色幻灯讲演。
 
 ===Original===
 *She* understood it all, of course; *she* was entirely qualified to appreciate it in every detail. For the view was now her property. It was therefore the finest in the world; but at the same time, she alone had the right to let you know the fact.
@@ -444,7 +444,7 @@ We are all apt to value unduly those things which happen to belong to us. Provin
 With the palace Mrs. Aldwinkle had purchased vast domains unmentioned in the contract. She had bought, to begin with, the Cybo Malaspina and their history. This family, whose only claim to fame is to have produced, a little before its extinction, that Prince of Massa Carrara to whom the Old Woman in *Candide*—when she was young and a Pope’s ravishing daughter—was once engaged to be married, had now become for Mrs. Aldwinkle as splendid as the Gonzaga, the Este, the Medici, or the Visconti. Even the dull Dukes of Modena, the tenants of the palace (except during the brief Napoleonic interlude) between the extinction of the Cybo Malaspina and the foundation of the Kingdom of Italy, even the Dukes of Modena had so far profited by their connection with the place that for Mrs. Aldwinkle they were now patrons of letters and fathers of their people. And Napoleon’s sister, Elisa Bacciochi, who had, while Princess of Lucca, passed more than one hot summer on these heights, had come to be credited by the present owner with an unbounded enthusiasm for the arts and, what in Mrs. Aldwinkle’s eyes was almost more splendid, an unbounded enthusiasm for love. In Elisa Bonaparte-Bacciochi Mrs. Aldwinkle had acquired a sister soul, whom she alone understood.
 
 ===Chinese===
-随着这座宫殿，奥尔德温克尔太太还买下了契约里未曾提及的广袤领地。首先，她买下了奇博·马拉克斯皮纳家族及其历史。这个家族唯一可以夸耀的，是在覆灭前不久出过那么一位马萨-卡拉拉亲王——《老实人》（*Candide*）里那位老妇人当年年轻貌美、还是教皇的绝色千金时，曾一度与他订亲——如今在奥尔德温克尔太太心中，这家族已与贡扎加、埃斯特、美第奇、维斯孔蒂同样显赫。就连摩德纳的那些乏味公爵们——奇博·马拉克斯皮纳绝嗣与意大利王国建立之间这座宫殿的租户（拿破仑那段短短的插曲除外）——就连摩德纳公爵们也沾了与这地方的关系的光，在奥尔德温克尔太太眼里俨然成了文艺的赞助人、万民之父。还有拿破仑的妹妹埃莉莎·巴乔基（Elisa Bacciochi），她做卢卡公主时曾在这高山上消过一个又一个盛夏——如今在这位现任主人笔下，她被赋予了 对艺术无限的热爱，以及对爱情无限的热爱——而在奥尔德温克尔太太眼里，后一点几乎更为辉煌。在埃莉莎·波拿巴-巴乔基身上，奥尔德温克尔太太得到了一个灵魂姊妹，一个唯有她才懂得的姊妹。
+随着这座宫殿，奥尔德温克尔太太还买下了契约里未曾提及的广袤领地。首先，她买下了奇博·马拉克斯皮纳家族及其历史。这个家族唯一可以夸耀的，是在覆灭前不久出过那么一位马萨-卡拉拉亲王——《老实人》（*Candide*）里那位老妇人当年年轻貌美、还是教皇的绝色千金时，曾一度与他订亲——如今在奥尔德温克尔太太心中，这家族已与贡扎加、埃斯特、美第奇、维斯孔蒂同样显赫。就连摩德纳的那些乏味公爵们——奇博·马拉克斯皮纳绝嗣与意大利王国建立之间这座宫殿的租户（拿破仑那段短短的插曲除外）——就连摩德纳公爵们也沾了与这地方的关系的光，在奥尔德温克尔太太眼里俨然成了文艺的赞助人、万民之父。还有拿破仑的妹妹埃莉莎·巴乔基（Elisa Bacciochi），她做卢卡公主时曾在这高山上消过一个又一个盛夏——如今在这位现任主人笔下，她被赋予了对艺术无限的热爱，以及对爱情无限的热爱——而在奥尔德温克尔太太眼里，后一点几乎更为辉煌。在埃莉莎·波拿巴-巴乔基身上，奥尔德温克尔太太得到了一个灵魂姊妹，一个唯有她才懂得的姊妹。
 
 ===Original===
 It was the same with the landscape. It was hers down to the remote horizon, and nobody but she could really give it its due. And then, how she appreciated the Italians! Ever since she had bought a house in Italy, she had become the one foreigner who knew them intimately. The whole peninsula and everything it contained were her property and her secret. She had bought its arts, its music, its melodious language, its literature, its wine and cooking, the beauty of its women and the virility of its Fascists. She had acquired Italian passion: *cuore*, *amore* and *dolore* were hers. Nor had she forgotten to buy the climate—the finest in Europe—the fauna—and how proud she was when she read in her morning paper that a wolf had devoured a Pistoiese sportsman within fifteen miles of home!—the flora—especially the red anemones and the wild tulips—the volcanoes—still so wonderfully active—the earthquakes. …
@@ -456,31 +456,31 @@ It was the same with the landscape. It was hers down to the remote horizon, and 
 “And now,” said Mrs. Aldwinkle, when she had polished off the view, “now we must look at the house.”
 
 ===Chinese===
-“现在，”奥尔德温克尔太太把风景收拾停当后说，“现在我们得看看这宅子了。”
+「现在，」奥尔德温克尔太太把风景收拾停当后说，「现在我们得看看这宅子了。」
 
 ===Original===
 She turned her back on the view. “This part of the palace,” she said, continuing her lecture, “dates from about 1630.” She pointed upwards with her parasol; the coloured slides were now architectural. “A very fine specimen of early baroque. What remains of the old castle, with the tower, constitutes the eastern wing of the present house. …”
 
 ===Chinese===
-她转过身去，背朝风景。“宫殿的这一部分，”她继续讲课说，“建于 1630 年前后。”她用阳伞往上一指；这回的彩色幻灯片换成了建筑。“早期巴洛克的一个绝佳标本。旧城堡连同塔楼的遗存，构成如今宅邸的东翼……”
+她转过身去，背朝风景。「宫殿的这一部分，」她继续讲课说，「建于 1630 年前后。」她用阳伞往上一指；这回的彩色幻灯片换成了建筑。「早期巴洛克的一个绝佳标本。旧城堡连同塔楼的遗存，构成如今宅邸的东翼……」
 
 ===Original===
 Miss Thriplow, who had heard all this before, listened none the less with the rapt expression of interest that one sees on the faces of children at Royal Institution lectures; partly to atone in Mrs. Aldwinkle’s eyes for the offence of having been at home when Calamy arrived, and partly to impress Calamy himself with her capacity for being frankly, totally and uncritically absorbed in the little affairs of the moment.
 
 ===Chinese===
-这些思里普洛小姐早都听过了，却仍带着孩子听皇家研究院讲座时那种入迷的神情听着；一半是为了在奥尔德温克尔太太眼里赎清卡拉米到时她竟在家这桩罪过，一半是要让卡拉米本人见识她这份本事——能够坦率的、全然的、不假评判地沉浸于眼前的小事。
+这些思里普洛小姐早都听过了，却仍带着孩子听皇家研究院讲座时那种入迷的神情听着；一半是为了在奥尔德温克尔太太眼里赎清卡拉米到时她竟在家这桩罪过，一半是要让卡拉米本人见识她这份本事——能够坦率地、全然地、不假评判地沉浸于眼前的小事。
 
 ===Original===
 “Now I’ll show you the inside of the palace,” said Mrs. Aldwinkle, mounting the steps that led from the terrace to the house; her treasures jingled at the end of their chains. Obediently Miss Thriplow and Calamy followed in her wake.
 
 ===Chinese===
-“现在我带你看看宫殿里面，”奥尔德温克尔太太说着，登上从平台通向宅邸的台阶；她的宝贝们在链子头上叮当作响。思里普洛小姐和卡拉米乖乖跟在后面。
+「现在我带你看看宫殿里面，」奥尔德温克尔太太说着，登上从平台通向宅邸的台阶；她的宝贝们在链子头上叮当作响。思里普洛小姐和卡拉米乖乖跟在后面。
 
 ===Original===
 “Most of the paintings,” proclaimed Mrs. Aldwinkle, “are by Pasquale da Montecatini. A great painter—dreadfully underrated.” She shook her head.
 
 ===Chinese===
-“这些画大部分，”奥尔德温克尔太太宣布道，“出自帕斯夸莱·达·蒙特卡蒂尼之手。一位大画家——被可怕地低估了。”她摇了摇头。
+「这些画大部分，」奥尔德温克尔太太宣布道，「出自帕斯夸莱·达·蒙特卡蒂尼之手。一位大画家——被可怕地低估了。」她摇了摇头。
 
 ===Original===
 Miss Thriplow was somewhat embarrassed when, at this remark, her companion turned to her and made a hardly perceptible grimace. Whether to smile confidentially and ironically back, whether to ignore the grimace and preserve the Royal Institution expression—that was the question. In the end she decided to ignore the tacit confidence.
@@ -492,7 +492,7 @@ Miss Thriplow was somewhat embarrassed when, at this remark, her companion turne
 On the threshold of the great saloon they were met by a young girl dressed in a frock of pale pink linen, with a very young round face (otherwise ingenuous than Miss Thriplow’s) looking out of a rectangular window cut in a short smooth bell of copper-coloured hair. A pair of wide-open pale blue eyes looked out from beneath the straight metallic fringe. Her nose was small and delicately snubby. A short upper lip made her look at once pathetic and merry, like a child. It was Mrs. Aldwinkle’s niece, Irene.
 
 ===Chinese===
-在大厅门口，迎着他们的是一位少女，穿一条浅粉色亚麻裙，一张十分年幼的圆脸（其天真与思里普洛小姐的天真相径庭）从一口短而光洁的铜色钟发罩上开出的长方窗里望出来。一双睁得大大的淡蓝色眼睛从平直的、金属光泽的刘海底下望出来。鼻子小巧，微微上翘，翘得精致。短短的上唇使她看上去又惹人怜又快活，像个孩子。这是奥尔德温克尔太太的侄女，艾琳（Irene）。
+在大厅门口，迎着他们的是一位少女，穿一条浅粉色亚麻裙，一张十分年幼的圆脸（其天真与思里普洛小姐的天真大相径庭）从一口短而光洁的铜色钟发罩上开出的长方窗里望出来。一双睁得大大的淡蓝色眼睛从平直的、金属光泽的刘海底下望出来。鼻子小巧，微微上翘，翘得精致。短短的上唇使她看上去又惹人怜又快活，像个孩子。这是奥尔德温克尔太太的侄女，艾琳（Irene）。
 
 ===Original===
 She shook hands with Calamy.
@@ -502,19 +502,19 @@ She shook hands with Calamy.
 ===Chinese===
 她和卡拉米握了手。
 
-“我想，”他说，“我本该对你说，自上次见面你长大了不少。可实情是，我觉得你一点儿也没长大。”
+「我想，」他说，「我本该对你说，自上次见面你长大了不少。可实情是，我觉得你一点儿也没长大。」
 
 ===Original===
 “I can’t help my appearance,” she answered. “But inside…” Inside Irene was older than the rocks on which she sat. It was not for nothing that she had passed the five most impressionable years of her life under her Aunt Lilian’s guardianship.
 
 ===Chinese===
-“我的模样我做不了主，”她答道，“可内里……”内里的艾琳，比她端坐其间的岩石还要古老。她一生中最易受熏染的那五年，是在莉莲姨妈的监护下度过的，这绝非枉然。
+「我的模样我做不了主，」她答道，「可内里……」内里的艾琳，比她端坐其间的岩石还要古老。她一生中最易受熏染的那五年，是在莉莲姨妈的监护下度过的，这绝非枉然。
 
 ===Original===
 Mrs. Aldwinkle impatiently cut short the conversation. “I want you to look at this ceiling,” she said to Calamy. Like hens drinking they stared up at the rape of Europa. Mrs. Aldwinkle lowered her gaze. “And the rustic work with the group of marine deities.” In a pair of large niches, lined with shell-work and sponge-stone, two fishy groups furiously writhed. “So delightfully *seicento*,” said Mrs. Aldwinkle.
 
 ===Chinese===
-奥尔德温克尔太太不耐烦地打断了交谈。“我要你看这个天花板，”她对卡拉米说。他们像母鸡饮水似的仰头盯着那幅《欧罗巴的劫夺》。奥尔德温克尔太太垂下目光。“还有这乡村风格装饰，配着一组海神。”在一对大壁龛里——龛内镶着贝壳和海绵石——两群鳞光闪闪的海中神祇正剧烈地扭动。“多么讨人喜欢的 *seicento*（意语：十七世纪式）风味，”奥尔德温克尔太太说。
+奥尔德温克尔太太不耐烦地打断了交谈。「我要你看这个天花板，」她对卡拉米说。他们像母鸡饮水似的仰头盯着那幅《欧罗巴的劫夺》。奥尔德温克尔太太垂下目光。「还有这乡村风格装饰，配着一组海神。」在一对大壁龛里——龛内镶着贝壳和海绵石——两群鳞光闪闪的海中神祇正剧烈地扭动。「多么讨人喜欢的 *seicento*（意语：十七世纪式）风味，」奥尔德温克尔太太说。
 
 ===Original===
 Irene, meanwhile, feeling herself excused by long familiarity from paying much attention to the marine deities, had noticed that the loose cretonne covers of the armchairs were crumpled. Being naturally tidy—and since she had lived with Aunt Lilian she had had to be tidy for two—she tiptoed across the room to smooth them out. Bending down to the nearest of the chairs, she took hold of the loose cover near the front of the seat and gave it a smart pull down, so as to loosen it completely before she tucked it tidily in again. The stuff came forward like a suddenly bellying sail and with it there was shot out—from nowhere, as though Irene had been doing a conjuring trick—a glittering shower of jewels. They rattled on the floor, they rolled over the tiles. The noise disturbed Miss Thriplow in her rapt and childlike contemplation of the sponge-stone niches. She turned round just in time to see a scarab ring racing towards her, with the limp of an eccentric hoop, across the tiles. Arrived within a few feet of her it lost speed, it staggered, it fell on its side. Miss Thriplow picked it up.
@@ -526,7 +526,7 @@ Irene, meanwhile, feeling herself excused by long familiarity from paying much a
 “Oh, it’s only my rings,” she said airily, as though it were the most natural thing in the world for her rings to come jumping out of the chair when Irene straightened out the cover. “That’s all,” she added reassuringly to Irene, who was standing, as though petrified by surprise, looking down at the scattered jewels.
 
 ===Chinese===
-“哦，不过是我的戒指，”她轻描淡写地说，仿佛艾琳一抹平罩布、她的戒指就从椅子里蹦出来，是世上最自然不过的事。“就这样，”她又向艾琳宽慰地补了一句——艾琳正站在那里，像惊得呆了似的，低头望着散了一地的珠宝。
+「哦，不过是我的戒指，」她轻描淡写地说，仿佛艾琳一抹平罩布、她的戒指就从椅子里蹦出来，是世上最自然不过的事。「就这样，」她又向艾琳宽慰地补了一句——艾琳正站在那里，像惊得呆了似的，低头望着散了一地的珠宝。
 
 ===Original===
 Mrs. Aldwinkle was fortunately absorbed in telling Calamy about Pasquale da Montecatini.
@@ -564,7 +564,7 @@ From circular niches set high in the walls of the huge square room the lords of 
 “You can imagine the splendour of the scene,” said Mrs. Aldwinkle rapturously as she entered the Saloon of the Ancestors on Calamy’s arm. “The innumerable candles, the silks, the jewels. And all the crowd manoeuvring in the most stately manner according to the rules of etiquette.” The last representative, albeit adoptive, of these gorgeous beings, Mrs. Aldwinkle lifted her head still higher and with a still more swelling port sailed across the huge room towards the little table where, in shrunken splendour, the successors of Cybo Malaspina were to dine. The train of her coral-coloured velvet dress rustled after her.
 
 ===Chinese===
-“你可以想象当年的盛况，”奥尔德温克尔太太挽着卡拉米的胳膊走进祖先厅时，心醉神迷地说。数不清的蜡烛，绫罗绸缎，珠光宝气。还有整个人群循着礼法的规矩、以最庄严的姿态周旋往来。作为这些辉煌人物的最后一位代表——虽是收养来的——奥尔德温克尔太太把头扬得更高了些，以更加轩昂的气派，扬帆驶过巨大的厅堂，走向那张小桌；在缩了水的荣光里，奇博·马拉克斯皮纳的继承人们将在此进餐。她那袭珊瑚色天鹅绒长裙的裙裾在身后窸窣作响。
+「你可以想象当年的盛况，」奥尔德温克尔太太挽着卡拉米的胳膊走进祖先厅时，心醉神迷地说。「数不清的蜡烛，绫罗绸缎，珠光宝气。还有整个人群循着礼法的规矩、以最庄严的姿态周旋往来。」作为这些辉煌人物的最后一位代表——虽是收养来的——奥尔德温克尔太太把头扬得更高了些，以更加轩昂的气派，扬帆驶过巨大的厅堂，走向那张小桌；在缩了水的荣光里，奇博·马拉克斯皮纳的继承人们将在此进餐。她那袭珊瑚色天鹅绒长裙的裙裾在身后窸窣作响。
 
 ===Original===
 “It must have been very fine,” Calamy agreed. “Certainly, from the point of view of picturesqueness, we’ve lost by the passing of etiquette. One wonders how much further informality will go. Mr. Gladstone, in his old age, paid a visit to Oxford and was horrified to observe the new fashions in undergraduates’ dress. In his young days every young man who respected himself had at least one pair of trousers in which he never sat down for fear of making them bag at the knees, while the outfit in which he normally walked about the streets was never worth less than seventy or eighty pounds. And yet, in the time of Mr. Gladstone’s visit, the undergraduates still wore stiff collars and bowler hats. What would he have said if he could have seen them now? And what shall we say fifty years hence?”
@@ -572,7 +572,7 @@ From circular niches set high in the walls of the huge square room the lords of 
 The company disposed itself round the table. Calamy, as the new arrival, occupied the place of honour on Mrs. Aldwinkle’s right.
 
 ===Chinese===
-“想必盛极一时，”卡拉米附和道。“当然，就画意的角度而言，礼法的消逝让我们蒙受了损失。真不知道不拘礼节还能走到哪一步。格莱斯顿先生晚年访问牛津，看到大学生衣着的新时尚，大为骇然。他年轻的时候，凡是自重的青年男子至少有一条从来不敢坐下的裤子——生怕膝盖处撑出鼓包——而平日上街的那身行头，价值从不低于七八十英镑。而格莱斯顿先生访牛津那阵，大学生们还戴硬领、穿圆顶礼帽呢。他若能看到如今这副样子，会说什么？再过五十年，我们又该说什么？”
+「想必盛极一时，」卡拉米附和道。「当然，就画意的角度而言，礼法的消逝让我们蒙受了损失。真不知道不拘礼节还能走到哪一步。格莱斯顿先生晚年访问牛津，看到大学生衣着的新时尚，大为骇然。他年轻的时候，凡是自重的青年男子至少有一条从来不敢坐下的裤子——生怕膝盖处撑出鼓包——而平日上街的那身行头，价值从不低于七八十英镑。而格莱斯顿先生访牛津那阵，大学生们还戴硬领、穿圆顶礼帽呢。他若能看到如今这副样子，会说什么？再过五十年，我们又该说什么？」
 
 众人在桌边各就各位。卡拉米作为新客，坐在奥尔德温克尔太太右侧的尊位。
 
@@ -580,19 +580,19 @@ The company disposed itself round the table. Calamy, as the new arrival, occupie
 “You’ve broached a very interesting subject,” said Mr. Cardan, who sat opposite him, on their hostess’s left. “Very interesting,” he repeated, as he unfolded his napkin. Mr. Cardan was a middle-sized, thickly built man. The upper hem of his trousers followed an ample geodesic; his shoulders were very broad, his neck short and powerful. The red face looked tough and knobbly like the head of a cudgel. It was an enigmatic and equivocal face, whose normal expression was at once gross and sensitively refined, serious and sly. The mouth was small and its thin lips fitted tightly together, as though they were the moving parts of a very well made piece of furniture. The line that marked the meeting of the lips was almost straight, but at one end its horizontal gravity was deflected a trifle downwards, so that Mr. Cardan seemed to be forever in process of suppressing a wry smile that was forever importunately troubling his demureness. The hair was smooth, silvery and saintly. The nose was short and straight, like a lion’s—but a lion’s that had become, with time and good living, rather bottled. Looking out from the midst of a web-work of fine wrinkles, the eyes were small, but bright and very blue. As the result, perhaps, of an illness—or perhaps it was merely under the weight of five-and-sixty years—one white eyebrow had settled down permanently lower than the other. From the right side of his face Mr. Cardan looked at you mysteriously and confidentially through the gap in a kind of chronic wink. But from the left the glance was supercilious and aristocratic, as though the western socket had been stretched by an invisible monocle a size or so too large for it. An expression of benevolence mingled with malice shone in his glance while he was talking; and when he laughed, every polished red facet of his cudgel’s face twinkled with mirth, as though suddenly illumined from within. Mr. Cardan was neither a poet nor a philosopher; nor of a remarkably brilliant family; but Mrs. Aldwinkle, who had known him intimately for many years, justified his inclusion among her courtiers on the ground that he was one of the obscure Great: potentially anything he chose to be, but actually, through indolence, unknown.
 
 ===Chinese===
-“您挑起了一个非常有趣的话题，”坐在他对面、女主人左侧的卡登先生说。“非常有趣，”他打开餐巾时又重复了一遍。卡登先生中等身材，敦实粗壮。他裤腰的上缘循着一条宽阔的大地测量线；肩膀极宽，脖子短而有力。红脸膛看上去坚韧而多节，像一根棍棒的棒头。那是一张神秘而暧昧的脸，惯常的表情既粗鄙又敏感细腻，既严肃又狡黠。嘴小，薄薄的嘴唇抿得紧紧的，仿佛是一件做工极精的家具上的活动部件。唇缝的那条线几乎是一条直线，只是一端那水平的重心微微向下偏了分毫，于是卡登先生看上去永远在克制一个歪笑，那笑永远在纠缠他端庄的仪态，赶也赶不走。头发平顺，银白，一副圣徒相。鼻子短而直，像狮子——不过是一头随岁月和优裕的生活变得发了福的狮子。从细皱纹织成的网中央望出来的那双眼睛很小，却明亮，湛蓝。也许是生过一场病的缘故——也许只是六十六个春秋的重压——一边白眉毛永久地垂得比另一边低。从脸的右侧，卡登先生隔着一场慢性眨眼的那道缝，神秘兮兮、推心置腹地看你。而从左边看，目光却是傲慢而贵族的，仿佛西边那只眼窝被一只无形的单片眼镜撑大了，而那镜片足足大了一号。说话时，他的眼波里闪着慈与刁混和的光；他一笑，那张棍棒脸上一块块抛光的红切面全都欢快地亮起来，仿佛忽然从内部被照亮了。卡登先生既非诗人也非哲学家；家世也说不上显赫；但与他相知多年的奥尔德温克尔太太为他进入宫廷辩护的理由是：他属于那些无名的伟人——想要成为什么就具有成为什么的潜质，实际上却因怠惰而默默无闻。
+「您挑起了一个非常有趣的话题，」坐在他对面、女主人左侧的卡登先生说。「非常有趣，」他打开餐巾时又重复了一遍。卡登先生中等身材，敦实粗壮。他裤腰的上缘循着一条宽阔的大地测量线；肩膀极宽，脖子短而有力。红脸膛看上去坚韧而多节，像一根棍棒的棒头。那是一张神秘而暧昧的脸，惯常的表情既粗鄙又敏感细腻，既严肃又狡黠。嘴小，薄薄的嘴唇抿得紧紧的，仿佛是一件做工极精的家具上的活动部件。唇缝的那条线几乎是一条直线，只是一端那水平的重心微微向下偏了分毫，于是卡登先生看上去永远在克制一个歪笑，那笑永远在纠缠他端庄的仪态，赶也赶不走。头发平顺，银白，一副圣徒相。鼻子短而直，像狮子——不过是一头随岁月和优裕的生活变得发了福的狮子。从细皱纹织成的网中央望出来的那双眼睛很小，却明亮，湛蓝。也许是生过一场病的缘故——也许只是六十五个春秋的重压——一边白眉毛永久地垂得比另一边低。从脸的右侧，卡登先生隔着一场慢性眨眼的那道缝，神秘兮兮、推心置腹地看你。而从左边看，目光却是傲慢而贵族的，仿佛西边那只眼窝被一只无形的单片眼镜撑大了，而那镜片足足大了一号。说话时，他的眼波里闪着慈与刁混和的光；他一笑，那张棍棒脸上一块块抛光的红切面全都欢快地亮起来，仿佛忽然从内部被照亮了。卡登先生既非诗人也非哲学家；家世也说不上显赫；但与他相知多年的奥尔德温克尔太太为他进入宫廷辩护的理由是：他属于那些无名的伟人——想要成为什么就具有成为什么的潜质，实际上却因怠惰而默默无闻。
 
 ===Original===
 Mr. Cardan took a couple of spoonfuls of soup before proceeding. “A very interesting subject,” he repeated yet again. He had a melodious voice, ripe, round, fruity and powdered, as it were, with a bloom of huskiness—the faint hoarseness of those who have drunk well, eaten well and copiously made love. “Formality, external pomp, etiquette—their practical disappearance from modern life is really a most extraordinary thing, when you come to think of it. Formality and pomp were one of the essential features of ancient government. Tyranny tempered by transformation scenes—that was the formula of all governments in the seventeenth century, particularly in Italy. Provided you treated your people to a procession or some similarly spectacular function once a month or thereabouts, you could do whatever you pleased. It was the papal method *par excellence*. But it was imitated by every grand seigneur, down to the most piddling little count in the peninsula. Look how all the architecture of the period is conditioned by the need for display. The architect was there to make backgrounds for the incessant amateur theatricals of his employers. Huge vistas of communicating saloons to march down, avenues for processions, vast flights of steps to do the Grand Monarch descent from the skies. No comfort—since comfort is only private—but an immense amount of splendour to impress the spectator from outside. Napoleon was the last ruler to practise it systematically and scientifically on the grand scale. Those reviews, those triumphal entries and exits, those coronations and weddings and christenings, all those carefully prepared stage effects—why, they were half his secret. And now these pomps are no more. Are our rulers so stupid and so regardless of the lessons of history that they neglect these aids to government? Or can it be that tastes have changed, that the public no longer demands these shows and is no longer impressed by them? I put the question to our political friends.” Mr. Cardan leaned forward, and looking past Miss Thriplow, who sat on his left, smiled at the young man who sat beyond her and at the older man occupying the corresponding place on the opposite side of the table, next to Irene Aldwinkle.
 
 ===Chinese===
-卡登先生先舀了两勺汤，然后才继续。“非常有趣的话题，”他又说了一遍。他有一副音乐般的嗓音，成熟、圆润、带果子味，仿佛扑了一层微哑的粉——那是畅饮过、饱食过、大肆恋爱过的人特有的轻微沙哑。“礼法、外表的排场、虚文——它们从现代生活里的实际消亡，细想起来真是一件极其了不得的事。礼法与排场曾是古代统治的一项本质特征。以舞台换景来调剂的暴政——这是一切十七世纪政府的公式，在意大利尤甚。只要每隔一个月光景给臣民办一场仪仗巡行或诸如此类的壮观典礼，你就可以为所欲为。这是教皇们 *par excellence*（法语：头一等）的方法。但它又被每一位大贵人仿效，直到半岛上最不值一提的小伯爵。看看那一时期的全部建筑如何被炫示的需求所规定。建筑师就是给雇主们没完没了的业余演戏做背景的。一间间相通的大厅构成供列队行进的深远视景，一条条林荫道供仪仗行走，一道道宏伟的台阶供大君王从天而降。不讲舒适——因为舒适只是私人的事——却有浩大的排场来镇住外面的看客。拿破仑是最后一位大规模、系统而科学地运用此道的统治者。那些阅兵、那些凯旋式的进进出出、那些加冕、婚礼和洗礼，所有那些精心准备的舞台效果——嘿，那可是他的一半本钱。如今这些排场都没有了。是我们的统治者蠢到不顾历史的教训，冷落了这些统治的辅助手段么？还是说口味变了，公众不再要这些演出、也不再为之所动了？我把问题提给我们的政治朋友们。”卡登先生朝前欠身，越过坐在他左边的思里普洛小姐，朝坐在她那边的年轻人微笑，又朝桌子对面相应位置上、艾琳·奥尔德温克尔旁边那位年长些的男人微笑。
+卡登先生先舀了两勺汤，然后才继续。「非常有趣的话题，」他又说了一遍。他有一副音乐般的嗓音，成熟、圆润、带果子味，仿佛扑了一层微哑的粉——那是畅饮过、饱食过、大肆恋爱过的人特有的轻微沙哑。「礼法、外表的排场、虚文——它们从现代生活里的实际消亡，细想起来真是一件极其了不得的事。礼法与排场曾是古代统治的一项本质特征。以舞台换景来调剂的暴政——这是一切十七世纪政府的公式，在意大利尤甚。只要每隔一个月光景给臣民办一场仪仗巡行或诸如此类的壮观典礼，你就可以为所欲为。这是教皇们 *par excellence*（法语：头一等）的方法。但它又被每一位大贵人仿效，直到半岛上最不值一提的小伯爵。看看那一时期的全部建筑如何被炫示的需求所规定。建筑师就是给雇主们没完没了的业余演戏做背景的。一间间相通的大厅构成供列队行进的深远视景，一条条林荫道供仪仗行走，一道道宏伟的台阶供大君王从天而降。不讲舒适——因为舒适只是私人的事——却有浩大的排场来镇住外面的看客。拿破仑是最后一位大规模、系统而科学地运用此道的统治者。那些阅兵、那些凯旋式的进进出出、那些加冕、婚礼和洗礼，所有那些精心准备的舞台效果——嘿，那可是他的一半本钱。如今这些排场都没有了。是我们的统治者蠢到不顾历史的教训，冷落了这些统治的辅助手段么？还是说口味变了，公众不再要这些演出、也不再为之所动了？我把问题提给我们的政治朋友们。」卡登先生朝前欠身，越过坐在他左边的思里普洛小姐，朝坐在她那边的年轻人微笑，又朝桌子对面相应位置上、艾琳·奥尔德温克尔旁边那位年长些的男人微笑。
 
 ===Original===
 The young man, who looked even younger than he really was—and at best it was only two or three months since Lord Hovenden had attained his majority—smiled amiably at Mr. Cardan and shook his head, then turned hopefully to the person who sat opposite him. “Ask me anover,” he said. Lord Hovenden still found it difficult to pronounce a *th*. “What do you say, Mr. Falx?” An expression of respectful attention appeared on his boyish, freckled face as he waited for Mr. Falx’s answer. Whatever the answer might be, it was obvious that Lord Hovenden would regard it as oracular. He admired, he revered Mr. Falx.
 
 ===Chinese===
-那年轻人看上去比实际年龄还年轻——充其量也就是霍文登勋爵（Lord Hovenden）成年后两三个月的光景——他朝卡登先生友好地笑笑，摇了摇头，然后满怀希望转向对面的人。“问偶点别的吧，”他说。霍文登勋爵至今仍觉得 *th* 这个音难发。“您怎么看，法尔克斯先生？”他那张带雀斑的少年脸上现出恭敬期待的神情，等法尔克斯先生回答。无论答案是什么，霍文登勋爵显然都会把它奉为神谕。他佩服法尔克斯先生，崇敬法尔克斯先生。
+那年轻人看上去比实际年龄还年轻——充其量也就是霍文登勋爵（Lord Hovenden）成年后两三个月的光景——他朝卡登先生友好地笑笑，摇了摇头，然后满怀希望转向对面的人。「问偶点别的吧，」他说。霍文登勋爵至今仍觉得 *th* 这个音难发。「您怎么看，法尔克斯先生？」他那张带雀斑的少年脸上现出恭敬期待的神情，等法尔克斯先生回答。无论答案是什么，霍文登勋爵显然都会把它奉为神谕。他佩服法尔克斯先生，崇敬法尔克斯先生。
 
 ===Original===
 Mr. Falx, indeed, invited admiration and respect. With his white beard, his long and curly white hair, his large dark liquid eyes, his smooth broad forehead and aquiline nose, he had the air of a minor prophet. Nor were appearances deceptive. In another age, in other surroundings, Mr. Falx would in all probability have been a minor prophet: a denouncer, a mouthpiece of the Lord, a caller to salvation, a threatener of wrath to come. Having been born in the middle of the nineteenth century and having passed the years of his early manhood in the profession which, between three and seven, every male child desires to embrace—that of the engine driver—he had become not exactly a prophet, but a Labour leader.
@@ -604,13 +604,13 @@ Mr. Falx, indeed, invited admiration and respect. With his white beard, his long
 Lord Hovenden, whose claim to figure in Mrs. Aldwinkle’s court was the fact that she had known him since he was a baby, that he was descended from Simon de Montfort, and that he was immensely rich, had added a further merit: he had become an ardent Guild Socialist. An earnest young schoolmaster had first apprised him of the fact—hitherto but very imperfectly realized by Lord Hovenden—that there are a great many poor people whose lives are extremely disagreeable and arduous and who, if justice were done, would be better off than they are at present. His generous impulses were stirred. Youthfully, he desired to precipitate an immediate millennium. Perhaps, too, a certain egotistical ambition to distinguish himself above his fellows had something to do with his enthusiasm. Among persons born in privileged positions and in the midst of wealth, snobbery often takes a form rather different from that which it commonly assumes. Not always, indeed; for there are plenty of rich and titled persons who regard wealth and title with the same abject respect as is shown by those whose acquaintance with the nobility and the plutocracy is only in fiction and the pages of the weekly papers. But others, whose ambition it is to climb out of the familiar surroundings into, at any rate intellectually, higher spheres, become infected with a passionate snobbery in regard to the artistic or political world. This snobbery—the snobbery of blood towards brain—had mingled without his being conscious of it with Lord Hovenden’s purely humanitarian ardour, and had given it added strength. Lord Hovenden’s pleasure at being introduced to Mr. Falx had been enormous, and the thought that he alone, of all his friends and relations, enjoyed the privilege of Mr. Falx’s acquaintance, that he alone was free of the exciting political world in which Mr. Falx lived, had made him more than ever enthusiastic in the cause of justice. There had been occasions, however—and they had become more frequent of late—when Lord Hovenden had found that the demands made on him by a strenuous social life left him very little time for Mr. Falx or Guild Socialism. For one who danced as long and often as he did it was difficult to pay much attention to anything else. In lulls between the merrymaking he remembered with shame that he had not done his duty by his principles. It was to make up for arrears in enthusiasm that he had cut short his grouse shooting to accompany Mr. Falx to an International Labour Conference in Rome. The conference was to be held towards the end of September; but Lord Hovenden had sacrificed a month’s more shooting than was necessary by suggesting that, before the conference, Mr. Falx and he should go to stay for a few weeks with Mrs. Aldwinkle. “Come when you like and bring whom you like.” Those were the words of Lilian’s invitation. He telegraphed to Mrs. Aldwinkle to say that Mr. Falx needed a holiday and that he proposed to bring him; Mrs. Aldwinkle replied that she would be delighted to have him. There they were.
 
 ===Chinese===
-霍文登勋爵能在奥尔德温克尔太太的宫廷里占一席之地，凭的是她看着他从襁褓里长大、他是西蒙·德·孟福尔的后裔、而且他富得流油；如今他又添了一桩长处：他成了一名热忱的基尔特社会主义者。一位认真的年轻小学教师最先让他明白——霍文登勋爵此前对此只有极模糊的认识——世上有许许多多穷人，日子过得极其难堪艰辛，倘若正义得到伸张，他们本该过得比现在好。他慷慨的血性被搅动了。凭着少年气，他巴望立刻迎来提前的千年天国。或许，某种想出人头地、胜过同伴的利己野心，也与他的热忱不无关系。生在特权地位和财富中心的人们，势利常常采取与常见形态颇为不同的形态。倒也并非总是如此；因为有的是富贵而有头衔的人，对财富与头衔怀着卑贱的敬意，与那些只在小说和画报上结识贵族豪富的人并无二致。但另一些人，志在爬出熟悉的环境、爬进至少是智识上更高的圈子，便染上一种对艺术界或政界的火热势利。这种势利——门第对头脑的势利——在霍文登勋爵不知不觉间已同他那纯粹人道的热忱混在一起，并给它添了力道。被引见给法尔克斯先生，霍文登勋爵的欢喜无以复加；想到在所有亲友当中唯独自享有结识法尔克斯先生的特权，唯有自己获准自由出入法尔克斯先生生活的那个火热的政治世界，他就比任何时候都更热心于正义的事业了。然而也有这样的时刻——而且近来愈发频繁——霍文登勋爵发现，紧张的社交生活对他的要求，使他几乎没有工夫顾及法尔克斯先生或基尔特社会主义。像他这样跳舞跳得又长又勤的人，再难分心旁骛。狂欢的间隙，他羞愧地记起自己没有对得起自己的原则。正是为了补偿积欠的热忱，他才缩短了猎松鸡的季节，陪法尔克斯先生去罗马出席国际劳工大会。大会九月下旬才开；可霍文登勋爵提议，会前他和法尔克斯先生先去奥尔德温克尔太太家住上几周，于是又多牺牲了一个月本不必要的狩猎。「想来就来，想带谁就带谁。」莉莲的邀请是这么说的。他打电报告诉奥尔德温克尔太太，说法尔克斯先生需要休养，他打算带他同来；奥尔德温克尔回电说乐于接待。他们就这样来了。
+霍文登勋爵能在奥尔德温克尔太太的宫廷里占一席之地，凭的是她看着他从襁褓里长大、他是西蒙·德·孟福尔的后裔、而且他富得流油；如今他又添了一桩长处：他成了一名热忱的基尔特社会主义者。一位认真的年轻小学教师最先让他明白——霍文登勋爵此前对此只有极模糊的认识——世上有许许多多穷人，日子过得极其难堪艰辛，倘若正义得到伸张，他们本该过得比现在好。他慷慨的血性被搅动了。凭着少年气，他巴望立刻迎来提前的千年天国。或许，某种想出人头地、胜过同伴的利己野心，也与他的热忱不无关系。生在特权地位和财富中心的人们，势利常常采取与常见形态颇为不同的形态。倒也并非总是如此；因为有的是富贵而有头衔的人，对财富与头衔怀着卑贱的敬意，与那些只在小说和画报上结识贵族豪富的人并无二致。但另一些人，志在爬出熟悉的环境、爬进至少是智识上更高的圈子，便染上一种对艺术界或政界的火热势利。这种势利——门第对头脑的势利——在霍文登勋爵不知不觉间已同他那纯粹人道的热忱混在一起，并给它添了力道。被引见给法尔克斯先生，霍文登勋爵的欢喜无以复加；想到在所有亲友当中唯独自享有结识法尔克斯先生的特权，唯有自己获准自由出入法尔克斯先生生活的那个火热的政治世界，他就比任何时候都更热心于正义的事业了。然而也有这样的时刻——而且近来愈发频繁——霍文登勋爵发现，紧张的社交生活对他的要求，使他几乎没有工夫顾及法尔克斯先生或基尔特社会主义。像他这样跳舞跳得又长又勤的人，再难分心旁骛。狂欢的间隙，他羞愧地记起自己没有对得起自己的原则。正是为了补偿积欠的热忱，他才缩短了猎松鸡的季节，陪法尔克斯先生去罗马出席国际劳工大会。大会九月下旬才开；可霍文登勋爵提议，会前他和法尔克斯先生先去奥尔德温克尔太太家住上几周，于是又多牺牲了一个月本不必要的狩猎。「想来就来，想带谁就带谁。」莉莲的邀请是这么说的。他打电报告诉奥尔德温克尔太太，说法尔克斯先生需要休养，他打算带他同来；奥尔德温克尔太太回电说乐于接待。他们就这样来了。
 
 ===Original===
 Mr. Falx paused for a moment before answering Mr. Cardan’s question. He turned his bright dark eyes round the table, as though collecting everybody’s attention; then spoke in the penetrating musical voice that had stirred so many audiences to enthusiasm. “Twentieth-century rulers,” he said, “respect the educated democracy too much to try to bamboozle it and keep it falsely contented by mere shows. Democracies demand reason.”
 
 ===Chinese===
-法尔克斯先生回答卡登先生的问题前，顿了一顿。他把明亮的黑眼睛环桌一扫，仿佛在收拢所有人的注意力；然后用那曾鼓动过多少听众的嘹亮而音乐般的嗓音开了口。“二十世纪的统治者们，”他说，“太尊重有教养的民主了，不会试图用单纯的演出哄骗它、让它得到虚假的满足。民主要求理性。”
+法尔克斯先生回答卡登先生的问题前，顿了一顿。他把明亮的黑眼睛环桌一扫，仿佛在收拢所有人的注意力；然后用那曾鼓动过多少听众的嘹亮而音乐般的嗓音开了口。「二十世纪的统治者们，」他说，「太尊重有教养的民主了，不会试图用单纯的演出哄骗它、让它得到虚假的满足。民主要求理性。」
 
 ===Original===
 “Oh, come,” protested Mr. Cardan. “What about Mr. Bryan’s agitation against Evolution?”
@@ -618,15 +618,15 @@ Mr. Falx paused for a moment before answering Mr. Cardan’s question. He turned
 “Moreover,” Mr. Falx went on, ignoring the point, “we in the twentieth century have outgrown that sort of thing.”
 
 ===Chinese===
-“哦，得了，”卡登先生抗议道，“那布莱恩先生反对进化论的运动算什么？”
+「哦，得了，」卡登先生抗议道，「那布莱恩先生反对进化论的运动算什么？」
 
-“况且，”法尔克斯先生不理会这一击，继续说，“我们二十世纪的人已经长过了那个阶段。”
+「况且，」法尔克斯先生不理会这一击，继续说，「我们二十世纪的人已经长过了那个阶段。」
 
 ===Original===
 “Perhaps we have,” said Mr. Cardan. “Though I can’t imagine how we should have. Opinions change, of course, but the love of a show isn’t an opinion. It’s founded on something deeper, something which has no business to change.” Mr. Cardan shook his head. “It reminds me,” he went on after a little pause, “of another, similarly deep-rooted change that I can never account for: the change in our susceptibility to flattery. It’s impossible to read any ancient moralist without finding copious warnings against flatterers. ‘A flattering mouth worketh ruin’—it’s in the Bible. And the reward of the flatterer is also specified there. ‘He that speaketh flattery to his friends, even the eyes of his children shall fail’—though one would have thought that the vicariousness of the threatened punishment rendered it a little less formidable. But at any rate, in ancient days the great and the prosperous seem to have been fairly at the mercy of flatterers. And they laid it on so thick, they did their job, from all accounts, so extremely coarsely! Can it be that the educated plutocracy of those days was really taken in by that sort of thing? It wouldn’t be now. The flattery would have to be a great deal more subtle nowadays to produce the same effect. Moreover, I never find in the works of the modern moralists any warnings against flatterers. There’s been some sort of change; though how it has come about, I really don’t quite know.”
 
 ===Chinese===
-“也许吧，”卡登先生说，“不过我想象不出我们是怎么长过去的。见解当然会变，可爱看热闹并不是一种见解。它扎根在更深的地方，扎根在没有理由改变的东西上。”卡登先生摇了摇头。“这倒让我想起，”他略停了停，接着说，“另一桩同样根深蒂固、我却永远解释不了的改变：我们对阿谀的易感性的改变。随便读哪位古代道德家，都能读到连篇累牍的防谄告诫。「谄媚的口败坏人的事」——圣经里的话。谄媚者的报应那里也写明了。「向朋友说谄媚话的，连他儿女的眼睛也要失明」——虽然照理说，这惩罚是让旁人代受，威慑力未免打了点折扣。但无论如何，古时候的大人物和得势者，在谄媚者手里似乎相当听凭摆布。而且据种种传闻，他们涂得那么厚，干得那么粗！难道那时有教养的富豪，真被那一套骗住了？搁到现在可不行了。如今要产生同样的效果，谄得细致得多才行。再者，我在现代道德家的著作里从来没见过任何防谄的告诫。总归是发生了什么变化；至于怎么发生的，我实在不很清楚。”
+「也许吧，」卡登先生说，「不过我想象不出我们是怎么长过去的。见解当然会变，可爱看热闹并不是一种见解。它扎根在更深的地方，扎根在没有理由改变的东西上。」卡登先生摇了摇头。「这倒让我想起，」他略停了停，接着说，「另一桩同样根深蒂固、我却永远解释不了的改变：我们对阿谀的易感性的改变。随便读哪位古代道德家，都能读到连篇累牍的防谄告诫。「谄媚的口败坏人的事」——圣经里的话。谄媚者的报应那里也写明了。「向朋友说谄媚话的，连他儿女的眼睛也要失明」——虽然照理说，这惩罚是让旁人代受，威慑力未免打了点折扣。但无论如何，古时候的大人物和得势者，在谄媚者手里似乎相当听凭摆布。而且据种种传闻，他们涂得那么厚，干得那么粗！难道那时有教养的富豪，真被那一套骗住了？搁到现在可不行了。如今要产生同样的效果，谄得细致得多才行。再者，我在现代道德家的著作里从来没见过任何防谄的告诫。总归是发生了什么变化；至于怎么发生的，我实在不很清楚。」
 
 ===Original===
 “Perhaps there has been a moral progress,” suggested Mr. Falx.
@@ -636,59 +636,59 @@ Lord Hovenden turned his eyes from Mr. Falx’s face, on which, while he was spe
 “Perhaps,” repeated Mr. Cardan, rather dubiously.
 
 ===Chinese===
-“也许这是一种道德的进步吧，”法尔克斯先生提出道。
+「也许这是一种道德的进步吧，」法尔克斯先生提出道。
 
 霍文登勋爵把目光从法尔克斯先生的脸上挪开——刚才人家说话时，他一直恭恭敬敬地盯着那张脸——朝卡登先生得意而探询地一笑，仿佛在问：这一条您还有什么可答的？
 
-“也许吧，”卡登先生重复道，颇有些将信将疑。
+「也许吧，」卡登先生重复道，颇有些将信将疑。
 
 ===Original===
 Calamy suggested another reason. “It’s surely due,” he said, “to the change in the position of the great and the prosperous. In the past they regarded themselves and were regarded by others as being what they were by divine right. Consequently, the grossest flattery seemed to them only their due. But now the right to be a prince or a millionaire seems a little less divine than it did. Flattery which once seemed only an expression of proper respect now sounds excessive; and what in the past was felt to be almost sincere is now regarded as ironical.”
 
 ===Chinese===
-卡拉米提出了另一个理由。“这想必是由于，”他说，“大人物和得势者的地位变了。过去，他们自己这样看，旁人也这样看：他们所有的一切，皆凭神授之权。因此，最粗鄙的谄媚在他们看来也不过是应得的礼数。可如今，做亲王或百万富翁的权利，似乎不像从前那么神圣了。昔日只显得是敬意之表达的谀词，如今听来过分；往日几乎被当作真心话的，如今听成了反讽。”
+卡拉米提出了另一个理由。「这想必是由于，」他说，「大人物和得势者的地位变了。过去，他们自己这样看，旁人也这样看：他们所有的一切，皆凭神授之权。因此，最粗鄙的谄媚在他们看来也不过是应得的礼数。可如今，做亲王或百万富翁的权利，似乎不像从前那么神圣了。昔日只显得是敬意之表达的谀词，如今听来过分；往日几乎被当作真心话的，如今听成了反讽。」
 
 ===Original===
 “I think you may be right,” said Mr. Cardan. “One result, at any rate, of this slump in flattery has been a great alteration in the technique of the parasite.”
 
 ===Chinese===
-“我想您也许说对了，”卡登先生说。“无论如何，这场谄媚的暴跌，结果之一便是寄生者技艺的大变革。”
+「我想您也许说对了，」卡登先生说。「无论如何，这场谄媚的暴跌，结果之一便是寄生者技艺的大变革。」
 
 ===Original===
 “Has the technique of the parasite ever altered?” asked Mr. Falx. Lord Hovenden passed on his question to Mr. Cardan in an interrogating smile. “Hasn’t he always been the same—living on the labours of society without contributing to the common stock?”
 
 ===Chinese===
-“寄生者的技艺难道变过么？”法尔克斯先生问。霍文登勋爵用一个疑问的微笑把问题转呈给卡登先生。“他难道不是从来一个样——靠社会的劳力过活，对公共的库存却毫无贡献？”
+「寄生者的技艺难道变过么？」法尔克斯先生问。霍文登勋爵用一个疑问的微笑把问题转呈给卡登先生。「他难道不是从来一个样——靠社会的劳力过活，对公共的库存却毫无贡献？」
 
 ===Original===
 “We are speaking of different sorts of parasites,” Mr. Cardan explained, twinkling genially at the minor prophet. “Your parasites are the idle rich; mine are the idle poor who live on the idle rich. Big fleas have little fleas; I was referring to the tapeworms of tapeworms. A most interesting class, I assure you; and one that has never really had its due from the natural historians of humanity. True, there’s Lucian’s great work on the art of being a parasite, and a very fine work too; but a little out of date, particularly where flattery is concerned. Better than Lucian is Diderot. But the *Neveu de Rameau* deals with only a single type of parasite, and that not the most successful or the most worthy of imitation. Mr. Skimpole in *Bleak House* isn’t bad. But he lacks subtlety; he’s not a perfect model for the budding tapeworm. The fact is that no writer, so far as I’m aware, has really gone into the question of parasites. I feel their remissness,” Mr. Cardan added, twinkling first at Mrs. Aldwinkle, then round the table at her guests, “almost as a personal affront. Professing as I do—or perhaps trying to profess would be a more accurate description—the parasitical mystery, I regard this conspiracy of silence as most insulting.”
 
 ===Chinese===
-“我们说的是不同种类的寄生者，”卡登先生解释道，和蔼地朝那位小先知眨眼。“您说的寄生者是游手好闲的富人；我说的是靠游手好闲的富人过活的游手好闲的穷人。大跳蚤身上生小跳蚤；我指的是绦虫身上的绦虫。一类非常有趣的族群，我向您保证；而且是从未真正得到人类自然史家公平对待的一类。诚然，琉善有一部论寄生之术的大作，也是部很好的书；只是有点过时了，尤其论谄媚的部分。比琉善强的是狄德罗。可惜《拉摩的侄儿》（*Neveu de Rameau*）只写了单一一种类型的寄生者，而且不是最成功、最值得效法的那种。《荒凉山庄》里的斯金波尔先生不坏。但他欠细腻；算不得初生绦虫的完美典范。事实是，据我所知，还没有哪个作家真正钻研过寄生者的问题。我觉得他们的疏怠，”卡登先生补了一句，先朝奥尔德温克尔太太眨眨眼，再环桌向她的客人们眨眨眼，“几乎是对我的人身冒犯。我既以寄生之道为业——或者说，试图以此为业是更准确的说法——我便把这场缄默的阴谋视为奇耻大辱。”
+「我们说的是不同种类的寄生者，」卡登先生解释道，和蔼地朝那位小先知眨眼。「您说的寄生者是游手好闲的富人；我说的是靠游手好闲的富人过活的游手好闲的穷人。大跳蚤身上生小跳蚤；我指的是绦虫身上的绦虫。一类非常有趣的族群，我向您保证；而且是从未真正得到人类自然史家公平对待的一类。诚然，琉善有一部论寄生之术的大作，也是部很好的书；只是有点过时了，尤其论谄媚的部分。比琉善强的是狄德罗。可惜《拉摩的侄儿》（*Neveu de Rameau*）只写了单一一种类型的寄生者，而且不是最成功、最值得效法的那种。《荒凉山庄》里的斯金波尔先生不坏。但他欠细腻；算不得初生绦虫的完美典范。事实是，据我所知，还没有哪个作家真正钻研过寄生者的问题。我觉得他们的疏怠，」卡登先生补了一句，先朝奥尔德温克尔太太眨眨眼，再环桌向她的客人们眨眨眼，「几乎是对我的人身冒犯。我既以寄生之道为业——或者说，试图以此为业是更准确的说法——我便把这场缄默的阴谋视为奇耻大辱。」
 
 ===Original===
 “How absurd you are,” said Mrs. Aldwinkle. The complacent references to his own moral defects and weaknesses were frequent in Mr. Cardan’s conversation. To disarm criticism by himself forestalling it, to shock and embarrass those susceptible of embarrassment, to air his own freedom from the common prejudices by lightly owning to defects which others would desire to conceal—it was to achieve these ends that Mr. Cardan so cheerfully gave himself away. “Absurd!” Mrs. Aldwinkle repeated.
 
 ===Chinese===
-“你多荒唐啊，”奥尔德温克尔太太说。卡登先生的谈话里常常得意地提到自己的道德缺陷和弱点。抢先自陈以解除批评，让易窘的人窘迫，通过轻描淡写地承认别人巴不得掩饰的缺陷来炫耀自己不受流俗偏见的束缚——卡登先生如此乐呵呵地自我揭发，为的就是达到这些目的。“荒唐！”奥尔德温克尔太太又重复了一遍。
+「你多荒唐啊，」奥尔德温克尔太太说。卡登先生的谈话里常常得意地提到自己的道德缺陷和弱点。抢先自陈以解除批评，让易窘的人窘迫，通过轻描淡写地承认别人巴不得掩饰的缺陷来炫耀自己不受流俗偏见的束缚——卡登先生如此乐呵呵地自我揭发，为的就是达到这些目的。「荒唐！」奥尔德温克尔太太又重复了一遍。
 
 ===Original===
 Mr. Cardan shook his head. “Not at all absurd,” he said. “I’m only telling the truth. For alas, it is true that I’ve never really been a successful parasite. I could have been a pretty effective flatterer; but unfortunately I happen to live in an age when flattery doesn’t work. I might have made a tolerably good buffoon, if I were a little stupider and a little more high-spirited. But even if I could have been a buffoon, I should certainly have thought twice before taking up that branch of parasitism. It’s dangerous being a court fool, it’s most precarious. You may please for a time; but in the end you either bore or offend your patrons. Diderot’s *Neveu de Rameau* is the greatest literary specimen of the type; you know what a wretched sort of life he led. No, your permanently successful parasite, at any rate in modern times, belongs to an entirely different type—a type, alas, to which by no possible ingenuity could I make myself conform.”
 
 ===Chinese===
-卡登先生摇了摇头。“一点也不荒唐，”他说，“我不过是在说实话。因为可惜啊，我确实从来没有当成一个成功的寄生者。我本可以当一个相当管用的谄媚者；不幸的是，我碰巧活在一个谄媚不灵的时代。我原本能当一个勉强合格的弄臣，只要我再蠢一点、再闹腾一点。但纵然当得上弄臣，要不要干寄生行当里的这一门，我也肯定要三思。做宫廷小丑是危险的差事，朝不保夕。你可以得宠一时；到头来不是让恩主厌倦，就是开罪于他。狄德罗的《拉摩的侄儿》是这一类型最伟大的文学标本；你知道他过的是怎样一塌糊涂的日子。不，长久成功的寄生者——至少在现代——属于一个截然不同的类型；可惜，任凭我如何智巧，也无法把自己捏成那个类型。”
+卡登先生摇了摇头。「一点也不荒唐，」他说，「我不过是在说实话。因为可惜啊，我确实从来没有当成一个成功的寄生者。我本可以当一个相当管用的谄媚者；不幸的是，我碰巧活在一个谄媚不灵的时代。我原本能当一个勉强合格的弄臣，只要我再蠢一点、再闹腾一点。但纵然当得上弄臣，要不要干寄生行当里的这一门，我也肯定要三思。做宫廷小丑是危险的差事，朝不保夕。你可以得宠一时；到头来不是让恩主厌倦，就是开罪于他。狄德罗的《拉摩的侄儿》是这一类型最伟大的文学标本；你知道他过的是怎样一塌糊涂的日子。不，长久成功的寄生者——至少在现代——属于一个截然不同的类型；可惜，任凭我如何智巧，也无法把自己捏成那个类型。」
 
 ===Original===
 “I should hope not,” said Mrs. Aldwinkle, standing up for Mr. Cardan’s Better Self.
 
 ===Chinese===
-“但愿如此，”奥尔德温克尔太太说，维护着卡登先生较好的那个自我。
+「但愿如此，」奥尔德温克尔太太说，维护着卡登先生较好的那个自我。
 
 ===Original===
 Mr. Cardan bowed his acknowledgments and continued. “All the really successful parasites I have come across recently belong to the same species,” he said. “They’re quiet, they’re gentle, they’re rather pathetic. They appeal to the protective maternal instincts. They generally have some charming talent—never appreciated by the gross world, but recognized by the patron, vastly to his credit of course; (that flattery’s most delicate). They never offend, like the buffoon; they don’t obtrude themselves, but gaze with doglike eyes; they can render themselves, when their presence would be tiresome, practically nonexistent. The protection of them satisfies the love of dominion and the altruistic parental instinct that prompts us to befriend the weak. You could write at length about all this,” went on Mr. Cardan, turning to Miss Thriplow. “You could make a big deep book out of it. I should have done it myself, if I had been an author; and but for the grace of God, I might have been. I give you the suggestion.”
 
 ===Chinese===
-卡登先生欠身致谢，继续说下去。“我近来遇到的真正成功的寄生者全属于同一个种，”他说。“他们安静，温顺，还相当惹人怜。他们诉诸保护性的母性本能。他们多半有某种可爱的才艺——从来不被粗俗的世界赏识，却被恩主赏识，这当然大增他的光彩；（那是谄媚中最精微的一种。）他们从不像弄臣那样冒犯人；他们不强出头，只带着狗一样的眼睛凝望；当他们的在场令人厌烦时，他们能让自己实际上不存在。保护他们，既满足了统治欲，又满足了促使我们扶助弱者的利他亲职本能。这一切您都可以大写特写，”卡登先生转向思里普洛小姐，接着说，“您可以从中做出一部厚重深刻的大书。我要是个作家，早自己动手了；若不是托上帝的恩，我本来也可能当上作家的。我把这个点子送给您。”
+卡登先生欠身致谢，继续说下去。「我近来遇到的真正成功的寄生者全属于同一个种，」他说。「他们安静，温顺，还相当惹人怜。他们诉诸保护性的母性本能。他们多半有某种可爱的才艺——从来不被粗俗的世界赏识，却被恩主赏识，这当然大增他的光彩；（那是谄媚中最精微的一种。）他们从不像弄臣那样冒犯人；他们不强出头，只带着狗一样的眼睛凝望；当他们的在场令人厌烦时，他们能让自己实际上不存在。保护他们，既满足了统治欲，又满足了促使我们扶助弱者的利他亲职本能。这一切您都可以大写特写，」卡登先生转向思里普洛小姐，接着说，「您可以从中做出一部厚重深刻的大书。我要是个作家，早自己动手了；若不是托上帝的恩，我本来也可能当上作家的。我把这个点子送给您。」
 
 ===Original===
 In words of one syllable Miss Thriplow thanked him. She had been very mousey all through dinner. After all the risks she had run this afternoon, the floaters she had stood on the brink of, she thought it best to sit quiet and look as simple and genuine as possible. A few slight alterations in her toilet before dinner had made all the difference. She had begun by taking off the pearl necklace and even, in spite of the chastity of its design, the emerald ring. That’s better, she had said to herself as she looked at the obscure little person in the simple black frock—without a jewel, and the hands so white and frail, the face so pale and smooth—who stood opposite her in the looking-glass. “How frankly and innocently she looks at you with those big brown eyes!” She could imagine Calamy saying that to Mr. Cardan; but what Mr. Cardan would answer she couldn’t quite guess; he was such a cynic. Opening a drawer, she had pulled out a black silk shawl—not the Venetian one with the long fringes, but the much less romantic bourgeois, English shawl that had belonged to her mother. She draped it over her shoulders and with her two hands drew it together across her bosom. In the pier glass she seemed almost a nun; or better still, she thought, a little girl in a convent school—one of a hundred black-uniformed couples, with lace-frilled pantalettes coming down over their ankles, walking in a long, long crocodile, graded from five foot eight at the head to four foot nothing at the tail. But if she looped the thing up, hood fashion, over her head, she’d be still more obscure, still poorer and honester—she’d be a factory girl, click-clicking along on her clogs to the cotton mill. But perhaps that would be carrying things a little too far. After all, she wasn’t a Lancashire lass. Awfully cultured, but not spoilt; clever, but simple and genuine. That was what she was. In the end she had come down to dinner with the black shawl drawn very tightly round her shoulders. Very small and mousey. The head girl in the convent school had all the accomplishments; but, for the present, wouldn’t speak unless she were spoken to. Modestly, then, demurely, she thanked him.
@@ -700,19 +700,19 @@ In words of one syllable Miss Thriplow thanked him. She had been very mousey all
 “Meanwhile,” Mr. Cardan continued, “the sad fact remains that I have never succeeded in persuading anybody to become completely responsible for me. True, I’ve eaten quintals of other people’s food, drunk hectolitres of their liquor”—he raised his glass and looking over the top of it at his hostess, emptied it to her health—“for which I’m exceedingly grateful. But I’ve never contrived to live permanently at their expense. Nor have they, for their part, shown the slightest sign of wanting to take me forever to themselves. Mine’s not the right sort of character, alas. I’m not pathetic. I’ve never struck the ladies as being particularly in need of maternal ministrations. Indeed, if I ever had any success with them—I trust I may say so without fatuity—it was due to my strength rather than to my feebleness. At sixty-six, however…” He shook his head sadly. “And yet one doesn’t, by compensation, become any the more pathetic.”
 
 ===Chinese===
-“与此同时，”卡登先生继续说，“伤心的事实依然是我从未成功地说服任何人对我负起全责。诚然，我吃过人家几公担的饭，喝过人家几百升的酒”——他举起酒杯，隔着杯口望了望女主人，为她的健康一饮而尽——“为此我感激不尽。可我从没设法永久寄食在他们门下。他们呢，也从没露出丝毫想把我永远收归己有的意思。我的性格不对路啊，可惜。我不惹人怜。我从来没让太太们觉得特别需要母性的照料。说实话，倘若我在她们那里有过什么成就——请容我这么说而不算自负——那也归功于我的强壮，而非我的孱弱。可是到了六十六岁……”他悲哀地摇摇头。“然而人并不会因此而相应地变得更惹人怜。”
+「与此同时，」卡登先生继续说，「伤心的事实依然是我从未成功地说服任何人对我负起全责。诚然，我吃过人家几公担的饭，喝过人家几百升的酒」——他举起酒杯，隔着杯口望了望女主人，为她的健康一饮而尽——「为此我感激不尽。可我从没设法永久寄食在他们门下。他们呢，也从没露出丝毫想把我永远收归己有的意思。我的性格不对路啊，可惜。我不惹人怜。我从来没让太太们觉得特别需要母性的照料。说实话，倘若我在她们那里有过什么成就——请容我这么说而不算自负——那也归功于我的强壮，而非我的孱弱。可是到了六十六岁……」他悲哀地摇摇头。「然而人并不会因此而相应地变得更惹人怜。」
 
 ===Original===
 Mr. Falx, whose moral ideas were simple and orthodox, shook his head; he didn’t like this sort of thing. Mr. Cardan, moreover, puzzled him. “Well,” he pronounced, “all that I can say is this: when we’ve been in power for a little there won’t be any parasites of Mr. Cardan’s kind for the simple reason that there won’t be any parasites of any kind. They’ll all be doing their bit.”
 
 ===Chinese===
-法尔克斯先生的道德观念简单而正统，摇了摇头；他不喜欢这一套。再说，卡登先生让他困惑。“好吧，”他断言道，“我只能说这么一句：等我们执政一阵之后，就不会再有卡登先生那一类的寄生者，道理很简单——不会再有任何种类的寄生者。人人都要尽自己的一份力。”
+法尔克斯先生的道德观念简单而正统，摇了摇头；他不喜欢这一套。再说，卡登先生让他困惑。「好吧，」他断言道，「我只能说这么一句：等我们执政一阵之后，就不会再有卡登先生那一类的寄生者，道理很简单——不会再有任何种类的寄生者。人人都要尽自己的一份力。」
 
 ===Original===
 “Luckily,” said Mr. Cardan, helping himself again to the mixed fry, “I shall be dead by that time. I couldn’t face the world after Mr. Falx’s friends have dosed it with Keating’s and vermifuge. Ah, all you young people,” he went on, turning to Miss Thriplow, “what a fearful mistake you made, being born when you were!”
 
 ===Chinese===
-“幸亏，”卡登先生说，又给自己添了些什锦炸物，“到那时我已经死了。等法尔克斯先生的朋友们给世界撒上基廷杀虫粉、灌下驱虫药之后，我可没法面对它。啊，你们这些年轻人，”他转向思里普洛小姐继续说，“生在你们生的年月，犯了个多么可怕的错误！”
+「幸亏，」卡登先生说，又给自己添了些什锦炸物，「到那时我已经死了。等法尔克斯先生的朋友们给世界撒上基廷杀虫粉、灌下驱虫药之后，我可没法面对它。啊，你们这些年轻人，」他转向思里普洛小姐继续说，「生在你们生的年月，犯了个多么可怕的错误！」
 
 ===Original===
 “I wouldn’t change,” said Miss Thriplow.
@@ -722,17 +722,17 @@ Mr. Falx, whose moral ideas were simple and orthodox, shook his head; he didn’
 “Nor I,” Mrs. Aldwinkle echoed, ardently associating herself with the party of youth. She felt as young as they did. Younger indeed; for having been young when the world was younger, she had the thoughts and the feelings of a generation that had grown up placidly in sheltered surroundings—or perhaps had not grown up at all. The circumstances which had so violently and unnaturally matured her juniors had left her, stiffened as she already was by time into a definite mould, unchanged. Spiritually, they were older than she.
 
 ===Chinese===
-“我可不想换，”思里普洛小姐说。
+「我可不想换，」思里普洛小姐说。
 
-“我也不想，”卡拉米附和。
+「我也不想，」卡拉米附和。
 
-“我也不，”奥尔德温克尔太太应声道，热切地站到青春这一边。她觉得自己和他们一样年轻。其实更年轻；因为她在世界更年轻时年轻过，怀的是在安稳环境里平静长大——或者压根没长大——的一代人的思想和感情。那些使她的晚辈剧烈而非自然地早熟的环境，落到她身上却毫无触动，她早已被时间浇进了一个定型的模子。在精神上，他们比她老。
+「我也不，」奥尔德温克尔太太应声道，热切地站到青春这一边。她觉得自己和他们一样年轻。其实更年轻；因为她在世界更年轻时年轻过，怀的是在安稳环境里平静长大——或者压根没长大——的一代人的思想和感情。那些使她的晚辈剧烈而非自然地早熟的环境，落到她身上却毫无触动，她早已被时间浇进了一个定型的模子。在精神上，他们比她老。
 
 ===Original===
 “I don’t see that it would be possible to live in a more exciting age,” said Calamy. “The sense that everything’s perfectly provisional and temporary—everything, from social institutions to what we’ve hitherto regarded as the most sacred scientific truths—the feeling that nothing, from the Treaty of Versailles to the rationally explicable universe, is really safe, the intimate conviction that anything may happen, anything may be discovered—another war, the artificial creation of life, the proof of continued existence after death—why, it’s all infinitely exhilarating.”
 
 ===Chinese===
-“我看不出还有可能活在比这更刺激的时代，”卡拉米说。“一切都纯属暂时、纯属权宜的感觉——一切，从社会制度到我们迄今奉为最神圣的科学真理——从凡尔赛和约到理性可解的宇宙，没有什么真正靠得住的感觉，任何事情都可能发生、任何事情都可能被发现的内心确信——再来一场战争，人工制造生命，死后续存的证明——嘿，这一切都令人无限振奋。”
+「我看不出还有可能活在比这更刺激的时代，」卡拉米说。「一切都纯属暂时、纯属权宜的感觉——一切，从社会制度到我们迄今奉为最神圣的科学真理——从凡尔赛和约到理性可解的宇宙，没有什么真正靠得住的感觉，任何事情都可能发生、任何事情都可能被发现的内心确信——再来一场战争，人工制造生命，死后续存的证明——嘿，这一切都令人无限振奋。」
 
 ===Original===
 “And the possibility that everything may be destroyed?” questioned Mr. Cardan.
@@ -740,39 +740,39 @@ Mr. Falx, whose moral ideas were simple and orthodox, shook his head; he didn’
 “That’s exhilarating too,” Calamy answered, smiling.
 
 ===Chinese===
-“那么一切皆有可能被毁灭呢？”卡登先生质问道。
+「那么一切皆有可能被毁灭呢？」卡登先生质问道。
 
-“那也叫人振奋，”卡拉米微笑着回答。
+「那也叫人振奋，」卡拉米微笑着回答。
 
 ===Original===
 Mr. Cardan shook his head. “It may be rather tame of me,” he said, “but I confess, I prefer a more quiet life. I persist that you made a mistake in so timing your entry into the world that the period of your youth coincided with the war and your early maturity with this horribly insecure and unprosperous peace. How incomparably better I managed my existence! I made my entry in the late fifties—almost a twin to *The Origin of Species*. … I was brought up in the simple faith of nineteenth-century materialism; a faith untroubled by doubts and as yet unsophisticated by that disquieting scientific modernism which is now turning the staunchest mathematical physicists into mystics. We were all wonderfully optimistic then; believed in progress and the ultimate explicability of everything in terms of physics and chemistry, believed in Mr. Gladstone and our own moral and intellectual superiority over every other age. And no wonder. For we were growing richer and richer every day. The lower classes, whom it was still permissible to call by that delightful name, were still respectful, and the prospect of revolution was still exceedingly remote. True, we were at the same time becoming faintly but uncomfortably aware that these lower classes led a rather disagreeable life, and that perhaps the economic laws were not quite so unalterable by human agency as Mr. Buckle had so comfortingly supposed. And when our dividends came rolling in—I still had dividends at that time,” said Mr. Cardan parenthetically and sighed—“came rolling in as regular as the solstices, we did, it is true, feel almost a twinge of social conscience. But we triumphantly allayed those twinges by subscribing to Settlements in the slums, or building, with a little of our redundant cash, a quite superfluous number of white-tiled lavatories for our workers. Those lavatories were to us what papal indulgences were to the less enlightened contemporaries of Chaucer. With the bill for those lavatories in our waistcoat pocket we could draw our next quarter’s dividends with a conscience perfectly serene. It justified us, too, even in our little frolics. And what frolics we had! Discreetly, of course. For in those days we couldn’t do things quite as openly as you do now. But it was very good fun, all the same. I seem to remember a quite phenomenal number of bachelor dinner parties at which ravishing young creatures used to come popping out of giant pies and dance *pas seuls* among the crockery on the table.” Mr. Cardan slowly shook his head and was silent in an ecstasy of recollection.
 
 ===Chinese===
-卡登先生摇了摇头。“我或许有点没出息，”他说，“可我承认，我更喜欢安静些的日子。我坚持认为，你们把降临人世的时机安排错了：你们的青春撞上了大战，早熟的盛年又撞上这场要命的不安稳、不景气的和平。我把自己的一生安排得多么无与伦比！我在五十年代末降临人世——几乎和《物种起源》是双胞胎。……我是在十九世纪唯物主义单纯的信仰里长大的；那信仰不受怀疑的搅扰，也还没被如今把最坚定的数学物理学家们变成神秘主义者的那套扰人的科学现代主义搞得世故。我们那时全都乐观得惊人；信进步，信一切最终都能用物理和化学讲清楚，信格莱斯顿先生，也信我们在道德和智识上优越于任何别的时代。这也难怪。因为我们一天比一天富。下等阶级——那时还容许用这个可爱的名称称呼他们——还恭恭敬敬，革命的前景还遥不可及。诚然，与此同时我们也渐渐觉出些微的不适：这些下等阶级的日子过得相当不好过，而经济规律也许并不像巴克尔先生让人宽慰地设想的那样全然非人力所能改变。可当我们的股息滚滚而来——那时我还有股息，”卡登先生插了一句，叹了口气，“像二至点一样准时地滚滚而来——说实话，我们也几乎感到一丝社会良心的刺痛。但我们凯旋般地平息了那些刺痛：办法是给贫民区的会馆捐款，或者拿一点闲钱给工人修上数量绝对过剩的白瓷砖厕所。那些厕所之于我们，就像教皇的赎罪券之于乔叟那些不那么开明的同代人。马甲口袋里揣着厕所的账单，我们便可以问心无愧地领取下一季的股息。它还替我们的一切小小放荡作保。我们有过怎样的放荡啊！当然，都是悄悄的。那些年月里，事情不能像你们现在这样公开地干。但无论如何，那非常有意思。我仿佛记得数不清的单身汉晚宴，妙人儿少女们从巨大的馅饼里蹦出来，在桌上的瓷器之间跳起独舞（*pas seuls*，法语：独舞）。”卡登先生缓缓摇头，在追忆的极乐中沉默了。
+卡登先生摇了摇头。「我或许有点没出息，」他说，「可我承认，我更喜欢安静些的日子。我坚持认为，你们把降临人世的时机安排错了：你们的青春撞上了大战，早熟的盛年又撞上这场要命的不安稳、不景气的和平。我把自己的一生安排得多么无与伦比！我在五十年代末降临人世——几乎和《物种起源》是双胞胎。……我是在十九世纪唯物主义单纯的信仰里长大的；那信仰不受怀疑的搅扰，也还没被如今把最坚定的数学物理学家们变成神秘主义者的那套扰人的科学现代主义搞得世故。我们那时全都乐观得惊人；信进步，信一切最终都能用物理和化学讲清楚，信格莱斯顿先生，也信我们在道德和智识上优越于任何别的时代。这也难怪。因为我们一天比一天富。下等阶级——那时还容许用这个可爱的名称称呼他们——还恭恭敬敬，革命的前景还遥不可及。诚然，与此同时我们也渐渐觉出些微的不适：这些下等阶级的日子过得相当不好过，而经济规律也许并不像巴克尔先生让人宽慰地设想的那样全然非人力所能改变。可当我们的股息滚滚而来——那时我还有股息，」卡登先生插了一句，叹了口气，「像二至点一样准时地滚滚而来——说实话，我们也几乎感到一丝社会良心的刺痛。但我们凯旋般地平息了那些刺痛：办法是给贫民区的会馆捐款，或者拿一点闲钱给工人修上数量绝对过剩的白瓷砖厕所。那些厕所之于我们，就像教皇的赎罪券之于乔叟那些不那么开明的同代人。马甲口袋里揣着厕所的账单，我们便可以问心无愧地领取下一季的股息。它还替我们的一切小小放荡作保。我们有过怎样的放荡啊！当然，都是悄悄的。那些年月里，事情不能像你们现在这样公开地干。但无论如何，那非常有意思。我仿佛记得数不清的单身汉晚宴，妙人儿少女们从巨大的馅饼里蹦出来，在桌上的瓷器之间跳起独舞（*pas seuls*，法语：独舞）。」卡登先生缓缓摇头，在追忆的极乐中沉默了。
 
 ===Original===
 “It sounds quite idyl‑lic,” said Miss Thriplow, drawlingly. She had a way of lovingly lingering over any particularly rare or juicy word that might find its way into her sentences.
 
 ===Chinese===
-“听起来真是田园诗——呐，”思里普洛小姐拖长调子说。任何特别生僻或多汁的词，只要溜进她的句子，她都爱这么恋恋不舍地含一含。
+「听起来真是田园诗——呐，」思里普洛小姐拖长调子说。任何特别生僻或多汁的词，只要溜进她的句子，她都爱这么恋恋不舍地含一含。
 
 ===Original===
 “It was,” Mr. Cardan affirmed. “And the more so, I think, because it was so entirely against the rules of those good old days, and because so much discretion did have to be used. It may be merely that I’m old and that my wits have thickened with my arteries; but it does seem to me that love isn’t quite so exciting now as it used to be in my youth. When skirts touch the ground, the toe of a protruding shoe is an allurement. And there were skirts, in those days, draping everything. There was no frankness, no seen reality; only imagination. We were powder magazines of repression and the smallest hint was a spark. Nowadays, when young women go about in kilts and are as barebacked as wild horses, there’s no excitement. The cards are all on the table, nothing’s left to fancy. All’s aboveboard and consequently boring. Hypocrisy, besides being the tribute vice pays to virtue, is also one of the artifices by which vice renders itself more interesting. And between ourselves,” said Mr. Cardan, taking the whole table into his confidence, “it can’t do without those artifices. There’s a most interesting passage on this subject in Balzac’s *Cousine Bette*. You remember the story?”
 
 ===Chinese===
-“就是，”卡登先生肯定道。“而且我想，正因为它全然触犯那些好日子的规矩，正因为不得不如此小心，才更是如此。也许只是我老了、脑力随着动脉一起变稠了；可我确实觉得，如今的爱情不像我年轻时代那么叫人兴奋了。当裙裾扫地时，一只露出的鞋尖便是一个诱惑。而在那些日子里，处处都有裙裾，把一切都罩住。没有坦白，没有看得见的真实；只有想象。我们是一座座压抑的火药库，最轻微的暗示就是火星。如今，年轻女子们穿着短裙满街走，光着背像野马，毫无兴奋可言。牌全摊在桌面上，没什么留给想象。一切都摆在明处，于是索然无味。伪善不只是恶行献给美德的贡礼，也是恶行借以使自己更有趣的技艺之一。而且咱们关起门说，”卡登先生把全桌都拉进他的知心话里，“离了那些技艺它是活不下去的。这题目在巴尔扎克的《贝姨》（*Cousine Bette*）里有一段极有意思的话。您记得那个故事吧？”
+「就是，」卡登先生肯定道。「而且我想，正因为它全然触犯那些好日子的规矩，正因为不得不如此小心，才更是如此。也许只是我老了、脑力随着动脉一起变稠了；可我确实觉得，如今的爱情不像我年轻时代那么叫人兴奋了。当裙裾扫地时，一只露出的鞋尖便是一个诱惑。而在那些日子里，处处都有裙裾，把一切都罩住。没有坦白，没有看得见的真实；只有想象。我们是一座座压抑的火药库，最轻微的暗示就是火星。如今，年轻女子们穿着短裙满街走，光着背像野马，毫无兴奋可言。牌全摊在桌面上，没什么留给想象。一切都摆在明处，于是索然无味。伪善不只是恶行献给美德的贡礼，也是恶行借以使自己更有趣的技艺之一。而且咱们关起门说，」卡登先生把全桌都拉进他的知心话里，「离了那些技艺它是活不下去的。这题目在巴尔扎克的《贝姨》（*Cousine Bette*）里有一段极有意思的话。您记得那个故事吧？」
 
 ===Original===
 “Such a wonderful…!” exclaimed Mrs. Aldwinkle, with that large and indistinct enthusiasm evoked in her by every masterpiece of art.
 
 ===Chinese===
-“真是妙极了……！”奥尔德温克尔太太赞叹道，每一件艺术杰作都能在她身上唤起这种宏大而含混的热情。
+「真是妙极了……！」奥尔德温克尔太太赞叹道，每一件艺术杰作都能在她身上唤起这种宏大而含混的热情。
 
 ===Original===
 “It’s where Baron Hulot falls under the spell of Madame Marneffe: the old beau of the empire and the young woman brought up on the Romantic Revival and early Victorian virtues. Let me see if I can remember it.” Mr. Cardan thoughtfully frowned, was silent for a moment, then proceeded in an almost flawless French. “‘*Cet homme de l’empire, habitué au genre empire, devait ignorer absolument les façons de l’amour moderne, les nouveaux scrupules, les différentes conversations inventées depuis 1830, et où la “pauvre faible femme” finit par se faire considérer comme la victime des désirs de son amant, comme une sœur de charité qui panse des blessures, comme un ange qui se dévoue. Ce nouvel art d’aimer consomme énormément de paroles évangéliques à l’œuvre du diable. La passion est un martyre. On aspire à l’idéal, à l’infini de part et d’autre; l’on veut devenir meilleur par l’amour. Toutes ces belles phrases sont un prétexte à mettre encore plus d’ardeur dans la pratique, plus de rage dans les chutes* (Mr. Cardan rolled out these words with a particular sonority) *que par le passé. Cette hypocrisie, le caractère de notre temps a gangrené la galanterie.*’ How sharp that is,” said Mr. Cardan, “how wide and how deep! Only I can’t agree with the sentiment expressed in the last sentence. For if, as he says, hypocrisy puts more ardour into the practice of love and more ‘rage in the chutes,’ then it cannot be said to have gangrened gallantry. It has improved it, revivified it, made it interesting. Nineteenth-century hypocrisy was a concomitant of nineteenth-century literary romanticism: an inevitable reaction, like that, against the excessive classicism of the eighteenth century. Classicism in literature is intolerable because there are too many restrictive rules; it is intolerable in love because there are too few. They have this in common, despite their apparent unlikeness, that they are both matter-of-fact and unemotional. It is only by inventing rules about it which can be broken, it is only by investing it with an almost supernatural importance, that love can be made interesting. Angels, philosophers and demons must haunt the alcove; otherwise it is no place for intelligent men and women. No such personages were to be found there in classical times; still less in the neoclassic. The whole process was as straightforward, prosaic, quotidian, and *terre à terre* as it could be. It must really have become very little more interesting than eating dinner—not that I disparage that, mind you, particularly nowadays; but in my youth”—Mr. Cardan sighed—“I set less stock in those days by good food. Still, even now, I have to admit, there’s not much excitement, not much poetry in eating. It is, I suppose, only in countries where powerful taboos about food prevail that the satisfaction of hunger takes on a romantic aspect. I can imagine that a strictly-brought-up Jew in the time of Samuel might sometimes have been seized by almost irresistible temptations to eat a lobster or some similar animal that divides the hoof but does not chew the cud. I can imagine him pretending to his wife that he was going to the synagogue; but in reality he slinks surreptitiously away down a sinister alley to gorge himself illicitly in some house of ill fame on pork and lobster mayonnaise. Quite a drama there. I give you the notion, gratis, as the subject for a story.”
 
 ===Chinese===
-“就是说于洛男爵落入玛奈弗夫人魔咒的那一段：帝国时代的老风流，和吃浪漫主义复兴与维多利亚早期道德长大的年轻女人。让我看看还记不记得。”卡登先生若有所思地皱起眉，沉默片刻，然后用几乎无懈可击的法语讲道。“『*Cet homme de l’empire, habitué au genre empire, devait ignorer absolument les façons de l’amour moderne, les nouveaux scrupules, les différentes conversations inventées depuis 1830, et où la “pauvre faible femme” finit par se faire considérer comme la victime des désirs de son amant, comme une sœur de charité qui panse des blessures, comme un ange qui se dévoue. Ce nouvel art d’aimer consomme énormément de paroles évangéliques à l’œuvre du diable. La passion est un martyre. On aspire à l’idéal, à l’infini de part et d’autre; l’on veut devenir meilleur par l’amour. Toutes ces belles phrases sont un prétexte à mettre encore plus d’ardeur dans la pratique, plus de rage dans les chutes*（卡登先生把这几个词念得格外响亮）*que par le passé. Cette hypocrisie, le caractère de notre temps a gangrené la galanterie.*』（法语大意：「这个帝国时代的人，习惯了帝国式的路数，对现代爱情的做派、对 1830 年以来发明的那许多新的顾忌和对话必定全然无知；在这些对话里，『可怜的弱女子』到头来被看作她情人欲望的牺牲品，看作替人裹伤的仁爱会修女，看作舍身的天使。这门新的爱的艺术，为魔鬼的工程挥霍了大量福音书式的言辞。激情即殉道。双方都渴慕理想、渴慕无限；人人都想借爱情变得更好。所有这些漂亮话，不过是借口，为了在实践中加进更多的热忱，在堕落中加进比往日更多的狂热。这种伪善，我们时代的性格已经使风月之事溃烂了。」）这话说得多锋利，”卡登先生说，“多宽、多深！只是最后一句表达的见解我不能同意。因为倘若如他所说，伪善给爱的实践添了更多热忱、给『堕落』添了更多『狂热』，那就不能说它使风月溃烂了。它改良了风月，使它返老还童，使它有意思。十九世纪的伪善是十九世纪文学浪漫主义的伴生物：一种不可避免的反动，就像那一时期对十八世纪过度古典主义的反动一样。文学上的古典主义让人受不了，因为限制性的规则太多；情爱上的古典主义让人受不了，因为规则太少。它们表面不同，却有这一点相通：都讲究实际、不动感情。只有围绕爱发明出一些可以触犯的规则，只有赋予它一种近乎超自然的重要性，爱才能变得有趣。天使、哲学家和魔鬼必须出没于床笫；否则那便不是聪明男女待的地方。古典时代在那里找不到这等人物；新古典时代更找不到。整个过程直截了当、平淡无奇、家常便饭、脚踏实地到了极点。它一定变得比吃饭有意思不了多少——请注意，我可不是贬低吃饭，尤其如今；不过年轻时候，”卡登先生叹了口气，“我不大把好饭好菜当回事。可即便是现在，我也得承认，吃里头没什么兴奋、没什么诗意。我想，大概只有在食物禁忌强有力的国度，饥饿的满足才带上浪漫的色彩。我能想象，撒母耳时代一位家教森严的犹太人，有时会被几乎难以抗拒的诱惑攫住，想去吃一只龙虾，或某种同样分蹄却不倒嚼的动物。我能想象他跟太太谎称去会堂，实际上却鬼鬼祟祟溜进一条阴险的小巷，在某家声名狼藉的馆子里非法地大嚼猪肉和龙虾蛋黄酱。这里头可有一整出戏。这个点子我免费送给您，做小说题材。”
+「就是说于洛男爵落入玛奈弗夫人魔咒的那一段：帝国时代的老风流，和吃浪漫主义复兴与维多利亚早期道德长大的年轻女人。让我看看还记不记得。」卡登先生若有所思地皱起眉，沉默片刻，然后用几乎无懈可击的法语讲道。「『*Cet homme de l’empire, habitué au genre empire, devait ignorer absolument les façons de l’amour moderne, les nouveaux scrupules, les différentes conversations inventées depuis 1830, et où la 「pauvre faible femme」 finit par se faire considérer comme la victime des désirs de son amant, comme une sœur de charité qui panse des blessures, comme un ange qui se dévoue. Ce nouvel art d’aimer consomme énormément de paroles évangéliques à l’œuvre du diable. La passion est un martyre. On aspire à l’idéal, à l’infini de part et d’autre; l’on veut devenir meilleur par l’amour. Toutes ces belles phrases sont un prétexte à mettre encore plus d’ardeur dans la pratique, plus de rage dans les chutes*（卡登先生把这几个词念得格外响亮）*que par le passé. Cette hypocrisie, le caractère de notre temps a gangrené la galanterie.*』（法语大意：「这个帝国时代的人，习惯了帝国式的路数，对现代爱情的做派、对 1830 年以来发明的那许多新的顾忌和对话必定全然无知；在这些对话里，『可怜的弱女子』到头来被看作她情人欲望的牺牲品，看作替人裹伤的仁爱会修女，看作舍身的天使。这门新的爱的艺术，为魔鬼的工程挥霍了大量福音书式的言辞。激情即殉道。双方都渴慕理想、渴慕无限；人人都想借爱情变得更好。所有这些漂亮话，不过是借口，为了在实践中加进更多的热忱，在堕落中加进比往日更多的狂热。这种伪善，我们时代的性格已经使风月之事溃烂了。」）这话说得多锋利，」卡登先生说，「多宽、多深！只是最后一句表达的见解我不能同意。因为倘若如他所说，伪善给爱的实践添了更多热忱、给『堕落』添了更多『狂热』，那就不能说它使风月溃烂了。它改良了风月，使它返老还童，使它有意思。十九世纪的伪善是十九世纪文学浪漫主义的伴生物：一种不可避免的反动，就像那一时期对十八世纪过度古典主义的反动一样。文学上的古典主义让人受不了，因为限制性的规则太多；情爱上的古典主义让人受不了，因为规则太少。它们表面不同，却有这一点相通：都讲究实际、不动感情。只有围绕爱发明出一些可以触犯的规则，只有赋予它一种近乎超自然的重要性，爱才能变得有趣。天使、哲学家和魔鬼必须出没于床笫；否则那便不是聪明男女待的地方。古典时代在那里找不到这等人物；新古典时代更找不到。整个过程直截了当、平淡无奇、家常便饭、脚踏实地到了极点。它一定变得比吃饭有意思不了多少——请注意，我可不是贬低吃饭，尤其如今；不过年轻时候，」卡登先生叹了口气，「我不大把好饭好菜当回事。可即便是现在，我也得承认，吃里头没什么兴奋、没什么诗意。我想，大概只有在食物禁忌强有力的国度，饥饿的满足才带上浪漫的色彩。我能想象，撒母耳时代一位家教森严的犹太人，有时会被几乎难以抗拒的诱惑攫住，想去吃一只龙虾，或某种同样分蹄却不倒嚼的动物。我能想象他跟太太谎称去会堂，实际上却鬼鬼祟祟溜进一条阴险的小巷，在某家声名狼藉的馆子里非法地大嚼猪肉和龙虾蛋黄酱。这里头可有一整出戏。这个点子我免费送给您，做小说题材。」
 
 ===Original===
 “I’m most grateful,” said Miss Thriplow.
@@ -780,21 +780,21 @@ Mr. Cardan shook his head. “It may be rather tame of me,” he said, “but I 
 “And then, remember, the next morning, after the most portentous dreams all the night through, he’ll wake up tremendously strict, a Pharisee of the Pharisees, and he’ll send a subscription to the society for the Protection of Public Morals and another to the Anti-Lobster League. And he’ll write to the papers saying how disgraceful it is that young novelists should be allowed to publish books containing revolting descriptions of ham being eaten in mixed company, of orgies in oyster shops, with other culinary obscenities too horrible to be mentioned. He’ll do all that, won’t he, Miss Mary?”
 
 ===Chinese===
-“感激不尽，”思里普洛小姐说。
+「感激不尽，」思里普洛小姐说。
 
-“还有呢，记住，第二天早晨，在做了一整夜惊天动地的梦之后，他会带着极度的严正醒来，成为法利赛人中的法利赛人，给保护公共道德协会寄一笔捐款，再给反龙虾联盟寄一笔。他还要投书报纸，说年轻小说家们竟被允许出版那样的书，书里居然有男女当众混杂吃火腿的恶心描写，有牡蛎馆里的纵欲，还有别的种种不堪入目的烹调秽行。他全会干的，是不是，玛丽小姐？”
+「还有呢，记住，第二天早晨，在做了一整夜惊天动地的梦之后，他会带着极度的严正醒来，成为法利赛人中的法利赛人，给保护公共道德协会寄一笔捐款，再给反龙虾联盟寄一笔。他还要投书报纸，说年轻小说家们竟被允许出版那样的书，书里居然有男女当众混杂吃火腿的恶心描写，有牡蛎馆里的纵欲，还有别的种种不堪入目的烹调秽行。他全会干的，是不是，玛丽小姐？」
 
 ===Original===
 “Most certainly. And you forgot to say,” added Miss Thriplow, forgetting that she was the head girl in the convent school, “that he’ll insist more strictly than ever on his daughters being brought up in perfect ignorance of the very existence of sausages.”
 
 ===Chinese===
-“多半会的。您还忘了说，”思里普洛小姐接口道，忘了自己还是修道院学校的女学长，“他会比以往更严格地坚持，让他的女儿们在全然不知香肠为何物的无知中长大。”
+「多半会的。您还忘了说，」思里普洛小姐接口道，忘了自己还是修道院学校的女学长，「他会比以往更严格地坚持，让他的女儿们在全然不知香肠为何物的无知中长大。」
 
 ===Original===
 “Quite right,” said Mr. Cardan. “All of which was merely meant to show how exciting even eating might become if religion were brought into it, if dinner were made a mystery and the imagination thoroughly stirred every time the gong sounded. Conversely, how tedious love becomes when it is taken as matter-of-factly as eating dinner. It was essential for the men and women of 1830, if they didn’t want to die of pure boredom, to invent the *pauvre faible femme*, the martyr, the angel, the sister of charity, to talk like the Bible while they were consummating the devil’s work. The sort of love that their predecessors of the eighteenth century and the empire had made was too prosaic a business. They turned to hypocrisy in mere self-preservation. But the present generation, tired of playing at Madame Marneffe, has reverted to the empire notions of Baron Hulot. … Emancipation is excellent, no doubt, in its way. But in the end it defeats its own object. People ask for freedom; but what they finally get turns out to be boredom. To those for whom love has become as obvious an affair as eating dinner, for whom there are no blushful mysteries, no reticences, no fancy-fostering concealments, but only plain speaking and the facts of nature—how flat and stale the whole business must become! It needs crinolines to excite the imagination and dragonish duennas to inflame desire to passion. Too much light conversation about the Oedipus complex and anal erotism is taking the edge off love. In a few years, I don’t mind prophesying, you young people will be whispering to one another sublime things about angels, sisters of charity and the infinite. You’ll be sheathed in Jaeger and pining behind bars. And love, in consequence, will seem incomparably more romantic, more alluring than it does in these days of emancipation.” Mr. Cardan spat out the pips of his last grape, pushed the fruit plate away from him, leaned back in his chair and looked about him triumphantly.
 
 ===Chinese===
-“一点儿不错，”卡登先生说。“而这一切只是为了说明：只要把宗教掺进来，只要把正餐变成一场奥秘、让锣声一响想象便彻底沸腾，连吃饭都可能变得多么刺激。反过来，当爱情被当作和吃饭一样平常的事，它就变得多么乏味。对 1830 年的男男女女来说，如果不想纯粹无聊而死，就必须发明那可怜的弱女子、殉道者、天使、仁爱会修女，必须在行魔鬼之工时满口圣经。他们的十八世纪和帝国时代的前辈们做的那种爱，是太无诗意的营生。他们转向伪善，纯粹为了自救。可当今这一代，演玛奈弗夫人演腻了，又倒回于洛男爵的帝国观念去了。……解放自然好，就其本身而言。但它最终挫败自己的目的。人们要自由；到头来得到的却是无聊。对那些爱情已变得和吃饭一样明白无误的人，对那些没有红着脸的奥秘、没有讳言、没有豢养想象的遮掩、只有直话直说和赤裸自然的人——这整个营生必定变得多么平、多么陈！要激发想象，需要克里诺林裙撑；要把欲望烧成激情，需要龙一样的陪媪。关于俄狄浦斯情结和肛门欲的轻松谈论太多，正在磨钝爱情的锋刃。我不介意预言：不出几年，你们年轻人就会彼此耳语起关于天使、仁爱会修女和无限的美妙事物。你们将裹在耶格尔卫生绒里，在栅栏后面憔悴。而爱情，相应地，将显得比在这解放的日子里浪漫无比、诱人无比。”卡登先生吐出最后一粒葡萄的籽，把果盘推开，往椅背上一靠，得意地环顾四周。
+「一点儿不错，」卡登先生说。「而这一切只是为了说明：只要把宗教掺进来，只要把正餐变成一场奥秘、让锣声一响想象便彻底沸腾，连吃饭都可能变得多么刺激。反过来，当爱情被当作和吃饭一样平常的事，它就变得多么乏味。对 1830 年的男男女女来说，如果不想纯粹无聊而死，就必须发明那可怜的弱女子、殉道者、天使、仁爱会修女，必须在行魔鬼之工时满口圣经。他们的十八世纪和帝国时代的前辈们做的那种爱，是太无诗意的营生。他们转向伪善，纯粹为了自救。可当今这一代，演玛奈弗夫人演腻了，又倒回于洛男爵的帝国观念去了。……解放自然好，就其本身而言。但它最终挫败自己的目的。人们要自由；到头来得到的却是无聊。对那些爱情已变得和吃饭一样明白无误的人，对那些没有红着脸的奥秘、没有讳言、没有豢养想象的遮掩、只有直话直说和赤裸自然的人——这整个营生必定变得多么平、多么陈！要激发想象，需要克里诺林裙撑；要把欲望烧成激情，需要龙一样的陪媪。关于俄狄浦斯情结和肛门欲的轻松谈论太多，正在磨钝爱情的锋刃。我不介意预言：不出几年，你们年轻人就会彼此耳语起关于天使、仁爱会修女和无限的美妙事物。你们将裹在耶格尔卫生绒里，在栅栏后面憔悴。而爱情，相应地，将显得比在这解放的日子里浪漫无比、诱人无比。」卡登先生吐出最后一粒葡萄的籽，把果盘推开，往椅背上一靠，得意地环顾四周。
 
 ===Original===
 “How little you understand women,” said Mrs. Aldwinkle, shaking her head. “Doesn’t he, Mary?”
@@ -802,15 +802,15 @@ Mr. Cardan shook his head. “It may be rather tame of me,” he said, “but I 
 “Some women, at any rate,” Miss Thriplow agreed. “You seem to forget, Mr. Cardan, that Diana is quite as real a type as Venus.”
 
 ===Chinese===
-“你多么不懂女人啊，”奥尔德温克尔太太摇着头说。“是不是，玛丽？”
+「你多么不懂女人啊，」奥尔德温克尔太太摇着头说。「是不是，玛丽？」
 
-“至少对某些女人是，”思里普洛小姐附和道。“您似乎忘了，卡登先生，狄安娜是和维纳斯同样真实的一种类型。”
+「至少对某些女人是，」思里普洛小姐附和道。「您似乎忘了，卡登先生，狄安娜是和维纳斯同样真实的一种类型。」
 
 ===Original===
 “Exactly,” said Mrs. Aldwinkle. “You couldn’t have put it more succinctly.” Eighteen years ago, she and Mr. Cardan had been lovers. Elzevir, the pianist, had succeeded him—a short reign—to be followed by Lord Trunion—or was it Dr. Lecoing?—or both? At the moment Mrs. Aldwinkle had forgotten these facts. And when she did remember, it was not quite in the way that other people—Mr. Cardan, for example—remembered them. It was all wonderfully romantic, now; and she had been Diana all the time.
 
 ===Chinese===
-“正是，”奥尔德温克尔太太说，“你说得再简洁不过了。”十八年前，她和卡登先生做过情人。继他之后是钢琴家埃尔泽维尔（Elzevir）——在位不长——接着是特鲁尼恩勋爵——要不就是勒宽大夫（Dr. Lecoing）？——要不就是两人一起？此刻奥尔德温克尔太太已把这些忘了。即使想起来，也不是旁人——比如卡登先生——记起它们的那种记法。如今这一切都奇妙地罗曼蒂克；而且她从头到尾都是狄安娜。
+「正是，」奥尔德温克尔太太说，「你说得再简洁不过了。」十八年前，她和卡登先生做过情人。继他之后是钢琴家埃尔泽弗（Elzevir）——在位不长——接着是特鲁尼翁勋爵——要不就是勒宽大夫（Dr. Lecoing）？——要不就是两人一起？此刻奥尔德温克尔太太已把这些忘了。即使想起来，也不是旁人——比如卡登先生——记起它们的那种记法。如今这一切都奇妙地罗曼蒂克；而且她从头到尾都是狄安娜。
 
 ===Original===
 “But I entirely agree with you,” said Mr. Cardan. “I unequivocally admit the existence of Artemis. I could even prove it for you empirically.”
@@ -818,21 +818,21 @@ Mr. Cardan shook his head. “It may be rather tame of me,” he said, “but I 
 “That’s very good of you,” said Mrs. Aldwinkle, trying to be sarcastic.
 
 ===Chinese===
-“不过我完全同意你们，”卡登先生说。“我毫不含糊地承认阿耳忒弥斯的存在。我甚至可以凭经验向您证明。”
+「不过我完全同意你们，」卡登先生说。「我毫不含糊地承认阿耳忒弥斯的存在。我甚至可以凭经验向您证明。」
 
-“那真是难为您了，”奥尔德温克尔太太说，努力做出讥诮的样子。
+「那真是难为您了，」奥尔德温克尔太太说，努力做出讥诮的样子。
 
 ===Original===
 “The only figure on Olympus whom I have always regarded as being purely mythical,” Mr. Cardan went on, “as having no foundation in the facts of life, is Athena. A goddess of wisdom—a *goddess*!” he repeated with emphasis. “Isn’t that a little too thick?”
 
 ===Chinese===
-“奥林匹斯山上我一直认为纯属虚构、在生活的事实里毫无根据的人物，”卡登先生继续说，“只有雅典娜。一位智慧女神——一位*女神*！”他加重语气重复道。“这是不是有点太离谱了？”
+「奥林匹斯山上我一直认为纯属虚构、在生活的事实里毫无根据的人物，」卡登先生继续说，「只有雅典娜。一位智慧女神——一位*女神*！」他加重语气重复道。「这是不是有点太离谱了？」
 
 ===Original===
 Majestically Mrs. Aldwinkle rose from the table. “Let us go out into the garden,” she said.
 
 ===Chinese===
-奥尔德温克尔太太威严地从桌边站起身来。“我们到花园里去吧，”她说。
+奥尔德温克尔太太威严地从桌边站起身来。「我们到花园里去吧，」她说。
 
 ### IV / IV
 
@@ -844,7 +844,7 @@ Mrs. Aldwinkle had even bought the stars.
 ===Chinese===
 连星星，奥尔德温克尔太太都买下了。
 
-“多亮啊！”她领着小小的宾客队伍走上平台时，赞叹道。“多么闪闪发光！多么颤动！仿佛它们是活的。在英国可从来不是这样，对吧，卡拉米？”
+「多亮啊！」她领着小小的宾客队伍走上平台时，赞叹道。「多么闪闪发光！多么颤动！仿佛它们是活的。在英国可从来不是这样，对吧，卡拉米？」
 
 ===Original===
 Calamy agreed. Agreeing, he had found, was a laboursaving device—positively a necessity in this Ideal Home. He always tried to agree with Mrs. Aldwinkle.
@@ -860,9 +860,9 @@ Calamy agreed. Agreeing, he had found, was a laboursaving device—positively a 
 Mrs. Aldwinkle dropped her eyes from the zenith, turned and smiled at him, penetratingly, forgetting that in the profound and moonless darkness her charm would be entirely wasted.
 
 ===Chinese===
-“还有，大熊座看得多清楚啊！”奥尔德温克尔太太继续说，几乎是垂直地朝天顶高处讲上去。大熊和猎户是她仅识的两个星座。“多奇特、多美的形状，是不是？”简直就像马拉克斯皮纳宫的建筑师设计的。
+「还有，大熊座看得多清楚啊！」奥尔德温克尔太太继续说，几乎是垂直地朝天顶高处讲上去。大熊和猎户是她仅识的两个星座。「多奇特、多美的形状，是不是？」简直就像马拉克斯皮纳宫的建筑师设计的。
 
-“非常奇特，”卡拉米说。
+「非常奇特，」卡拉米说。
 
 奥尔德温克尔太太的目光从天顶落下来，转过身，洞穿一切地朝他微笑，忘了在这深沉无月的黑暗里，她的魅力将全然白费。
 
@@ -870,7 +870,7 @@ Mrs. Aldwinkle dropped her eyes from the zenith, turned and smiled at him, penet
 Miss Thriplow’s voice spoke softly, with a kind of childish drawl through the darkness. “They might be Italian tenors,” she said, “tremoloing away like that so passionately in the sky. No wonder, with those stars overhead, no wonder life tends to become a bit operatic in this country at times.”
 
 ===Chinese===
-思里普洛小姐的声音穿过黑暗轻柔地响起，带着一种孩子气的拖腔。“它们像意大利男高音，”她说，“在天上那样热情地颤着唱。头顶有这样的星星，难怪，难怪这个国家的生活有时会变得有点像歌剧。”
+思里普洛小姐的声音穿过黑暗轻柔地响起，带着一种孩子气的拖腔。「它们像意大利男高音，」她说，「在天上那样热情地颤着唱。头顶有这样的星星，难怪，难怪这个国家的生活有时会变得有点像歌剧。」
 
 ===Original===
 Mrs. Aldwinkle was indignant. “How can you blaspheme like that against the stars?” she said. Then, remembering that she had also bought Italian music, not to mention the habits and customs of the whole Italian people, she went on: “Besides, it’s such a cheap joke about the tenors. After all, this is the only country where *bel canto* is still…” She waved her hand. “And you remember how much Wagner admired what’s-his-name.…”
@@ -880,11 +880,11 @@ Mrs. Aldwinkle was indignant. “How can you blaspheme like that against the sta
 “Bellini,” repeated Mrs. Aldwinkle. “Besides, life isn’t operatic in Italy. It’s genuinely passionate.”
 
 ===Chinese===
-奥尔德温克尔太太愤慨了。“你怎么能这样亵渎星星？”她说。随即想起意大利音乐也是她买下的——更不必提全体意大利人的习尚——便接着说：“再说，拿男高音开玩笑多俗气。毕竟，这是 *bel canto*（意语：美声唱法）依然……的唯一国家了。”她把手一挥。“您还记得瓦格纳多么推崇那个叫什么来着……”
+奥尔德温克尔太太愤慨了。「你怎么能这样亵渎星星？」她说。随即想起意大利音乐也是她买下的——更不必提全体意大利人的习尚——便接着说：「再说，拿男高音开玩笑多俗气。毕竟，这是 *bel canto*（意语：美声唱法）依然……的唯一国家了。」她把手一挥。「您还记得瓦格纳多么推崇那个叫什么来着……」
 
-“贝利尼，”小侄女尽量不显山露水地提示道。姨妈夸瓦格纳的推崇，她早听过不止一回了。
+「贝利尼，」小侄女尽量不显山露水地提示道。姨妈夸瓦格纳的推崇，她早听过不止一回了。
 
-“贝利尼，”奥尔德温克尔太太重复道。“再说，意大利的生活并不歌剧化。它是真正充满激情的。”
+「贝利尼，」奥尔德温克尔太太重复道。「再说，意大利的生活并不歌剧化。它是真正充满激情的。」
 
 ===Original===
 Miss Thriplow was, for a moment, rather at a loss for an answer. She had a faculty for making these little jokes; but at the same time she was so very much afraid that people might regard her as merely clever and unfeeling, a hard and glittering young woman. Half a dozen smart repartees were possible, of course; but then she mustn’t forget that she was fundamentally so simple, so Wordsworthian, such a violet by a mossy stone—particularly this evening, in her shawl.
@@ -902,7 +902,7 @@ However much we should like to do so, however highly, in private, we think of ou
 “Yes, Bellini,” she said rapturously, picking up the reference from the middle of Mrs. Aldwinkle’s last sentence. “What a wonderful gift of melody! *Casta diva*—do you remember that?” And in a thin voice she sang the first long phrase. “What a lovely line the melody traces out! Like the line of those hills against the sky.” She pointed.
 
 ===Chinese===
-“是啊，贝利尼，”她狂喜地说，从奥尔德温克尔太太上一句话的半截里把话头接了过去。“多么美妙的旋律天赋！*Casta diva*（意语：「圣洁的女神」，贝利尼歌剧《诺尔玛》咏叹调）——您记得吗？”她用细细的嗓子哼出了第一个长乐句。“旋律描出的线条多美！就像那些山衬着天的轮廓线。”她指了指。
+「是啊，贝利尼，」她狂喜地说，从奥尔德温克尔太太上一句话的半截里把话头接了过去。「多么美妙的旋律天赋！*Casta diva*（意语：「圣洁的女神」，贝利尼歌剧《诺尔玛》咏叹调）——您记得吗？」她用细细的嗓子哼出了第一个长乐句。「旋律描出的线条多美！就像那些山衬着天的轮廓线。」她指了指。
 
 ===Original===
 On the further side of the valley to westward of the promontory of hill on which the palace stood, projected a longer and higher headland. From the terrace one looked up at its huge impending mass. … It was at this that Miss Thriplow now pointed. With her forefinger she followed the scalloped and undulating outline of its silhouette.
@@ -912,13 +912,13 @@ On the further side of the valley to westward of the promontory of hill on which
 ===Chinese===
 在宫殿所在的山嘴以西、山谷的彼岸，探出一道更长更高的海岬。从平台上仰望，只见它黑压压一大块悬在头顶……思里普洛小姐指的正是它。她用食指沿着那剪影荷叶般起伏的轮廓描画。
 
-“在意大利，连自然都像一件艺术品，”她补了一句。
+「在意大利，连自然都像一件艺术品，」她补了一句。
 
 ===Original===
 Mrs. Aldwinkle was mollified. “That’s very true,” she said; and stepping out, she began the evening’s promenading along the terrace. The train of her velvet robe rustled after her over the dusty flagstones. Mrs. Aldwinkle didn’t mind in the least if it got dirty. It was the general effect that mattered; stains, dust, clinging twigs and millepedes—those were mere details. She treated her clothes, in consequence, with a fine aristocratic carelessness. The little troop followed her.
 
 ===Chinese===
-奥尔德温克尔太太消了气。“这话说得很对，”她说；她迈开步子，开始沿平台做晚间散步。天鹅绒长袍的裙裾在积尘的石板上窸窣跟随。裙裾脏了她毫不在意。要紧的是总体效果；污渍、灰尘、粘上的细枝和马陆——那都只是细节。因此她对待自己的衣裳，有一种高雅的贵族式的漫不经心。小小的队伍跟在她后面。
+奥尔德温克尔太太消了气。「这话说得很对，」她说；她迈开步子，开始沿平台做晚间散步。天鹅绒长袍的裙裾在积尘的石板上窸窣跟随。裙裾脏了她毫不在意。要紧的是总体效果；污渍、灰尘、粘上的细枝和马陆——那都只是细节。因此她对待自己的衣裳，有一种高雅的贵族式的漫不经心。小小的队伍跟在她后面。
 
 ===Original===
 There was no moon; only stars in a dark blue firmament. Black and flat against the sky, the Herculeses and the bowed Atlases, the kilted Dianas and the Venuses who concealed their charms with a two-handed gesture of alluring modesty, stood, like as many petrified dancers, on the piers of the balustrade. The stars looked between them. Below, in the blackness of the plain, burned constellations of yellow lights. Unremittingly, the croaking of frogs came up, thin, remote, but very clear, from invisible waters.
@@ -932,7 +932,7 @@ There was no moon; only stars in a dark blue firmament. Black and flat against t
 Like trucks at the tail of a suddenly braked locomotive, Mrs. Aldwinkle’s guests came joltingly to a stop when she stopped.
 
 ===Chinese===
-“这样的夜晚，”奥尔德温克尔太太停下步子，热烈地对着卡拉米说，“让人懂得南方的激情。”她有个吓人的习惯：只要跟谁说得稍稍亲近或正经一点，就把脸凑得离对话者极近，把眼睛睁到最大，像眼科大夫检查病人似的，定定地、洞穿地盯人片刻。
+「这样的夜晚，」奥尔德温克尔太太停下步子，热烈地对着卡拉米说，「让人懂得南方的激情。」她有个吓人的习惯：只要跟谁说得稍稍亲近或正经一点，就把脸凑得离对话者极近，把眼睛睁到最大，像眼科大夫检查病人似的，定定地、洞穿地盯人片刻。
 
 像骤然刹车的机车后面拖着的车厢，奥尔德温克尔太太的客人们颠了一下，跟着停住。
 
@@ -940,19 +940,19 @@ Like trucks at the tail of a suddenly braked locomotive, Mrs. Aldwinkle’s gues
 Calamy nodded. “Quite,” he said, “quite.” Even in this faint starlight, he noticed, Mrs. Aldwinkle’s eyes glittered alarmingly as she approached her face to his.
 
 ===Chinese===
-卡拉米点头。“正是，”他说，“正是。”即便在这微弱的星光下他也注意到，奥尔德温克尔太太把脸凑近来时，眼睛闪得吓人。
+卡拉米点头。「正是，」他说，「正是。」即便在这微弱的星光下他也注意到，奥尔德温克尔太太把脸凑近来时，眼睛闪得吓人。
 
 ===Original===
 “In this horrible bourgeois age”—Mrs. Aldwinkle’s vocabulary (like Mr. Falx’s, though for different reasons) contained no word of bitterer disparagement than “bourgeois”—“it’s only Southern people who still understand or even, I believe, feel passion.” Mrs. Aldwinkle believed in passion, passionately.
 
 ===Chinese===
-“在这个可怕的市侩时代”——奥尔德温克尔太太的词汇表里（和法尔克斯先生的一样，虽然原因不同）再没有比「市侩」更刻毒的贬词了——“唯有南方人还懂得、甚至我相信还感觉得到激情。”奥尔德温克尔太太信仰激情，而且信仰得充满激情。
+「在这个可怕的市侩时代」——奥尔德温克尔太太的词汇表里（和法尔克斯先生的一样，虽然原因不同）再没有比「市侩」更刻毒的贬词了——「唯有南方人还懂得、甚至我相信还感觉得到激情。」奥尔德温克尔太太信仰激情，而且信仰得充满激情。
 
 ===Original===
 From behind the glowing red end of his cigar Mr. Cardan began to speak. In the darkness his voice sounded more than ever ripe and fruity. “You’re quite right,” he assured Mrs. Aldwinkle, “quite right. It’s the climate, of course. The warmth has a double effect on the inhabitants, direct and indirect. The direct effect needs no explaining; warmth calls to warmth. It’s obvious. But the indirect is fully as important. In a hot country one doesn’t care to work too hard. One works enough to keep oneself alive (and it’s tolerably easy to keep alive under these stars), and one cultivates long leisures. Now it’s sufficiently obvious that practically the only thing that anybody who is not a philosopher can do in his leisure is to make love. No serious-minded, hardworking man has the time, the spare energy or the inclination to abandon himself to passion. Passion can only flourish among the well-fed unemployed. Consequently, except among women and men of the leisured class, passion in all its luxuriant intricacy hardly exists in the hardworking North. It is only among those whose desires and whose native idleness are fostered by the cherishing Southern heat that it has flourished and continues to flourish, as you rightly point out, my dear Lilian, even in this burgess age.”
 
 ===Chinese===
-卡登先生从雪茄燃红的烟头后面开了口。黑暗里，他的嗓音听上去比任何时候都更成熟、更有果子味。“您说得完全对，”他向奥尔德温克尔太太保证，“完全对。当然是气候的缘故。暖热对居民有双重作用，直接的和间接的。直接的作用无需解释；暖唤起暖。这是明摆着的。但间接的作用也同样重要。在炎热的国家，人不肯太卖力干活。干到够活命就行（在这样的星空下，活命是相当容易的），余下的工夫便养成长长的闲暇。而显然，一个不是哲学家的人在闲暇里差不多唯一能干的事，就是谈恋爱。任何严肃、勤奋的人都没有时间、没有多余的精力、也没有心思纵情于激情。激情只可能在吃饱的闲人中间繁茂。因此，在勤苦的北方，除了有闲阶级的男女，那种枝繁节复的激情几乎不存在。唯有在欲望和天生的惰性都受南方暖热滋养的人群里，它才繁茂过、并且如你正确指出的，亲爱的莉莲，甚至在这个市民时代还继续繁茂着。”
+卡登先生从雪茄燃红的烟头后面开了口。黑暗里，他的嗓音听上去比任何时候都更成熟、更有果子味。「您说得完全对，」他向奥尔德温克尔太太保证，「完全对。当然是气候的缘故。暖热对居民有双重作用，直接的和间接的。直接的作用无需解释；暖唤起暖。这是明摆着的。但间接的作用也同样重要。在炎热的国家，人不肯太卖力干活。干到够活命就行（在这样的星空下，活命是相当容易的），余下的工夫便养成长长的闲暇。而显然，一个不是哲学家的人在闲暇里差不多唯一能干的事，就是谈恋爱。任何严肃、勤奋的人都没有时间、没有多余的精力、也没有心思纵情于激情。激情只可能在吃饱的闲人中间繁茂。因此，在勤苦的北方，除了有闲阶级的男女，那种枝繁节复的激情几乎不存在。唯有在欲望和天生的惰性都受南方暖热滋养的人群里，它才繁茂过、并且如你正确指出的，亲爱的莉莲，甚至在这个市民时代还继续繁茂着。」
 
 ===Original===
 Mr. Cardan had hardly begun to speak before Mrs. Aldwinkle indignantly moved on again. He outraged all her feelings.
@@ -968,7 +968,7 @@ Mr. Cardan talking all the way, they passed the silhouettes of modest Venus, of 
 “It’s easy to talk like that,” said Mrs. Aldwinkle, when he had finished. “But it doesn’t make any difference to the grandeur of passion, to its purity and beauty and…” She faded out breathlessly.
 
 ===Chinese===
-“说这种话当然容易，”等他讲完，奥尔德温克尔太太说。“可这丝毫改变不了激情的崇高，它的纯洁、它的美和它……”她气喘吁吁地淡了下去。
+「说这种话当然容易，」等他讲完，奥尔德温克尔太太说。「可这丝毫改变不了激情的崇高，它的纯洁、它的美和它……」她气喘吁吁地淡了下去。
 
 ===Original===
 “Wasn’t it Bossuet,” asked Irene timidly, but with determination, for she felt that she owed it to Aunt Lilian to intervene; and besides, Aunt Lilian liked her to take part in the conversation, “wasn’t it Bossuet who said that there was something of the Infinite in passion?”
@@ -976,15 +976,15 @@ Mr. Cardan talking all the way, they passed the silhouettes of modest Venus, of 
 “Splendid, Irene,” Mr. Cardan cried encouragingly.
 
 ===Chinese===
-“是不是博叙埃，”艾琳怯生生却坚决地问，因为她觉得替莉莲姨妈出头是自己的本分；再说，莉莲姨妈也喜欢她加入谈话，“是不是博叙埃说过，激情里有某种无限的东西？”
+「是不是博叙埃，」艾琳怯生生却坚决地问，因为她觉得替莉莲姨妈出头是自己的本分；再说，莉莲姨妈也喜欢她加入谈话，「是不是博叙埃说过，激情里有某种无限的东西？」
 
-“精彩，艾琳，”卡登先生鼓励地喊道。
+「精彩，艾琳，」卡登先生鼓励地喊道。
 
 ===Original===
 Irene blushed in the concealing darkness. “But I think Bossuet’s quite right,” she declared. She could become a lioness, in spite of her blushes, when it was a question of supporting Aunt Lilian. “I think he’s absolutely right,” she confirmed, after a moment of recollection, out of her own experience. She herself had felt most infinitely, more than once—for Irene had run through a surprising number of passions in her time. “I can’t think,” her Aunt Lilian used to say to her, when Irene came in the evenings to brush her hair before she went to bed, “I can’t think how it is that you’re not wildly in love with Peter—or Jacques—or Mario.” (The name might change as Mrs. Aldwinkle and her niece moved in their seasonal wanderings, backwards and forwards across the map of Europe; but, after all, what’s in a name?) “If I were your age I should be quite bowled over by him.” And thinking more seriously now of Peter, or Jacques, or Mario, Irene would discover that Aunt Lilian was quite right; the young man was indeed a very remarkable young man. And for the remainder of their stay at the Continental, the Bristol, the Savoia, she would be in love—passionately. What she had felt on these occasions was decidedly infinite. Bossuet, there was no doubt of it, knew what he was talking about.
 
 ===Chinese===
-艾琳在被遮蔽的黑暗里红了脸。“可我觉得博叙埃说得对极了，”她宣称。涉及声援莉莲姨妈的问题时，她纵然红着脸，也能变成一头母狮子。“我觉得他绝对正确，”片刻追忆之后，她凭自己的经验确认道。她自己就不止一次感得最无限的东西——因为艾琳在她那个年纪已匆匆阅历过数量惊人的激情。“我想不明白，”莉莲姨妈常在她晚间来梳头、预备就寝时对她说，“我想不明白你怎么会没有跟彼得——或者雅克——或者马里奥——爱得昏天黑地。”（姨妈和侄女按季节在欧洲地图上来回迁徙，这名字也随之更换；可说到底，名字又算什么呢？）“我要是你这年纪，早让他迷得七荤八素了。”而此刻把彼得、或雅克、或马里奥认真一想，艾琳便发现莉莲姨妈说得一点不错：那青年确实是位非常了不起的青年。于是在大陆饭店、布里斯托尔饭店、萨沃亚饭店剩下的日子里，她便会恋爱——热烈地恋爱。她在那些场合感到的东西，确凿无疑是无限的。博叙埃无疑懂得自己在说什么。
+艾琳在被遮蔽的黑暗里红了脸。「可我觉得博叙埃说得对极了，」她宣称。涉及声援莉莲姨妈的问题时，她纵然红着脸，也能变成一头母狮子。「我觉得他绝对正确，」片刻追忆之后，她凭自己的经验确认道。她自己就不止一次感得最无限的东西——因为艾琳在她那个年纪已匆匆阅历过数量惊人的激情。「我想不明白，」莉莲姨妈常在她晚间来梳头、预备就寝时对她说，「我想不明白你怎么会没有跟彼得——或者雅克——或者马里奥——爱得昏天黑地。」（姨妈和侄女按季节在欧洲地图上来回迁徙，这名字也随之更换；可说到底，名字又算什么呢？）「我要是你这年纪，早让他迷得七荤八素了。」而此刻把彼得、或雅克、或马里奥认真一想，艾琳便发现莉莲姨妈说得一点不错：那青年确实是位非常了不起的青年。于是在大陆饭店、布里斯托尔饭店、萨沃亚饭店剩下的日子里，她便会恋爱——热烈地恋爱。她在那些场合感到的东西，确凿无疑是无限的。博叙埃无疑懂得自己在说什么。
 
 ===Original===
 “Well, if *you* think he’s right, Irene,” said Mr. Cardan, “why then, there’s nothing for me to do but retire from the argument. I bow before superior authority.” He took the cigar out of his mouth and bowed.
@@ -992,9 +992,9 @@ Irene blushed in the concealing darkness. “But I think Bossuet’s quite right
 Irene felt herself blushing once more. “Now you’re making fun of me,” she said.
 
 ===Chinese===
-“好吧，既然*您*觉得他对，艾琳，”卡登先生说，“那么我就只有从论战中退场一条路了。我在更高的权威面前鞠躬。”他把雪茄从嘴上取下来，鞠了一躬。
+「好吧，既然*您*觉得他对，艾琳，」卡登先生说，「那么我就只有从论战中退场一条路了。我在更高的权威面前鞠躬。」他把雪茄从嘴上取下来，鞠了一躬。
 
-艾琳又觉得自己脸红了。“您这是拿我开心，”她说。
+艾琳又觉得自己脸红了。「您这是拿我开心，」她说。
 
 ===Original===
 Mrs. Aldwinkle put her arm protectively round the young girl’s shoulders. “I won’t let you tease her, Cardan,” she said. “She’s the only one of you all who has a real feeling for what is noble and fine and grand.” She drew Irene closer to her, pressed her in a sidelong and peripatetic embrace. Happily, devotedly, Irene abandoned herself. Aunt Lilian was wonderful!
@@ -1002,9 +1002,9 @@ Mrs. Aldwinkle put her arm protectively round the young girl’s shoulders. “I
 “Oh, I know,” said Mr. Cardan apologetically, “that I’m nothing but an old capripede.”
 
 ===Chinese===
-奥尔德温克尔太太把一条胳膊保护性地环住少女的肩。“我不许你逗她，卡登，”她说。“你们这些人里，只有她对高贵、美好、宏大的东西有真正的感受。”她把艾琳拉近，边走边侧身把她搂紧。艾琳幸福地、全身心地依顺了。莉莲姨妈真了不起！
+奥尔德温克尔太太把一条胳膊保护性地环住少女的肩。「我不许你逗她，卡登，」她说。「你们这些人里，只有她对高贵、美好、宏大的东西有真正的感受。」她把艾琳拉近，边走边侧身把她搂紧。艾琳幸福地、全身心地依顺了。莉莲姨妈真了不起！
 
-“哦，我知道，”卡登先生道歉地说，“我不过是头老山羊蹄子。”
+「哦，我知道，」卡登先生道歉地说，「我不过是头老山羊蹄子。」
 
 ===Original===
 Meanwhile Lord Hovenden, humming loudly and walking a little apart from the rest of the company, was making it clear, he hoped, to everyone that he was occupied with his own thoughts and had not heard anything that had been said for the last five minutes. What had been said disturbed him none the less. How did Irene know so much about passion, he wondered? Had there been, could there still be… other people? Painfully and persistently the question asked itself. With the idea of dissociating himself still more completely from all that had been said, he addressed himself to Mr. Falx.
@@ -1016,7 +1016,7 @@ Mr. Falx told him.
 ===Chinese===
 这边霍文登勋爵大声哼着调子，离众人稍远地走着，希望以此向所有人表明：他正忙于自己的心事，过去五分钟里说的话一句也没听见。可那些话照样搅得他不宁。艾琳怎么会知道这么多激情的事，他纳闷？可曾有过、莫非如今还有……别的人？这个问题执拗而痛切地自问不已。为了把自己和那些话撇得更干净，他向法尔克斯先生搭话。
 
-“给我讲讲，法尔克斯先生，”他用沉思的嗓音说，仿佛开口前已把这问题盘算了好一阵子，“您怎么看意大利的法西斯工会？”
+「给我讲讲，法尔克斯先生，」他用沉思的嗓音说，仿佛开口前已把这问题盘算了好一阵子，「您怎么看意大利的法西斯工会？」
 
 法尔克斯先生给他讲了。
 
@@ -1044,9 +1044,9 @@ Casually, as she passed, she plucked a leaf from one of the overhanging trees. A
 “Bay rum,” said Jim in the gruffest, most grownup voice he could get out of his chest.
 
 ===Chinese===
-“来点亮发油吗，思里普洛先生？头发有点干，您瞧，恐怕是有点干。还是照常来月桂朗姆水？”
+「来点亮发油吗，思里普洛先生？头发有点干，您瞧，恐怕是有点干。还是照常来月桂朗姆水？」
 
-“月桂朗姆水，”吉姆用他能从胸腔里挤出的最粗哑、最成年人气的嗓音说。
+「月桂朗姆水，」吉姆用他能从胸腔里挤出的最粗哑、最成年人气的嗓音说。
 
 ===Original===
 And Mr. Chigwell would pick up a vaporizer and squirt Jim’s hair with clouds made out of a clear brown liquid. And the air in the shop was filled with a fragrance which was the fragrance of this leaf, this leaf from Apollo’s tree, that she held in her hand. It all happened years ago and Jim was dead. They had loved one another childishly, with that profound and delicate passion of which she could not speak—not here, not now.
@@ -1058,7 +1058,7 @@ And Mr. Chigwell would pick up a vaporizer and squirt Jim’s hair with clouds m
 The others went on talking. Miss Thriplow sniffed at her crushed bay leaf and thought of her girlhood, of the cousin who had died. Darling, darling Jim, she said to herself; darling Jim! Again and again. How much she had loved him, how terribly unhappy she had been when he died. And she still suffered; still, after all these years. Miss Thriplow sighed. She was proud of being able to suffer so much; she encouraged her suffering. This sudden recollection of Jim, when he was a little boy, in the barber’s shop, this vivid remembrance conjured up by the smell of a crushed leaf, was a sign of her exquisite sensibility. Mingled with her grief there was a certain sense of satisfaction. After all, this had happened quite by itself, of its own accord, and spontaneously. She had always told people that she was sensitive, had a deep and quivering heart. This was a proof. Nobody knew how much she suffered, underneath. How could people guess what lay behind her gaiety? “The more sensitive one is,” she used to tell herself, “the more timid and spiritually chaste, the more necessary it is for one to wear a mask.” Her laughter, her little railleries were the mask that hid from the outside world what was in her soul; they were her armour against a probing and wounding curiosity. How could they guess, for example, what Jim had meant to her, what he still meant—after all these years? How could they imagine that there was a little holy of holies in her heart where she still held communion with him? Darling Jim, she said to herself, darling, darling Jim. The tears came into her eyes. With a finger that still smelt of crushed bay leaves she brushed them away.
 
 ===Chinese===
-别人继续谈着。思里普洛小姐嗅着揉碎的月桂叶，想起自己的少女时代，想起那位死去的表哥。亲爱的、亲爱的吉姆，她对自己说；亲爱的吉姆！一遍又一遍。她曾多么爱他，他死时她曾多么痛苦。而且她还在痛；这么多年了，还在痛。思里普洛小姐叹了口气。她为能这样痛而自豪；她培育着自己的痛。这阵对吉姆的骤然追忆——他还是个小男孩，在理发店里——这阵由一片碎叶的气味唤起的鲜活记忆，正是她精微敏感的证明。悲愁里掺着某种满足。毕竟，这一切全然是不请自来、自行发生、自发生长的。她一向告诉人家自己敏感，有一颗深沉颤动的心。这就是证明。谁也不知道她在底下受着多少苦。人家怎能猜到她的欢快背后藏着什么？「人越敏感，」她常对自己说，「越怯懦、越在心灵上贞洁，就越有必要戴一副面具。」她的笑、她那些小小的打趣，就是那副面具，把灵魂里的东西与外界隔开；是她抵御刨根问底的伤人好奇的铠甲。比如，他们怎猜得到吉姆对她意味着什么、这么多年后仍然意味着什么？他们怎想象得出，她心里有一间小小的小小至圣所，她仍在那里与他神交？亲爱的吉姆，她对自己说，亲爱的、亲爱的吉姆。泪水涌上她的眼睛。她用那只还带着碎月桂叶气味的手指，把它们抹去了。
+别人继续谈着。思里普洛小姐嗅着揉碎的月桂叶，想起自己的少女时代，想起那位死去的表哥。亲爱的、亲爱的吉姆，她对自己说；亲爱的吉姆！一遍又一遍。她曾多么爱他，他死时她曾多么痛苦。而且她还在痛；这么多年了，还在痛。思里普洛小姐叹了口气。她为能这样痛而自豪；她培育着自己的痛。这阵对吉姆的骤然追忆——他还是个小男孩，在理发店里——这阵由一片碎叶的气味唤起的鲜活记忆，正是她精微敏感的证明。悲愁里掺着某种满足。毕竟，这一切全然是不请自来、自行发生、自发生长的。她一向告诉人家自己敏感，有一颗深沉颤动的心。这就是证明。谁也不知道她在底下受着多少苦。人家怎能猜到她的欢快背后藏着什么？「人越敏感，」她常对自己说，「越怯懦、越在心灵上贞洁，就越有必要戴一副面具。」她的笑、她那些小小的打趣，就是那副面具，把灵魂里的东西与外界隔开；是她抵御刨根问底的伤人好奇的铠甲。比如，他们怎猜得到吉姆对她意味着什么、这么多年后仍然意味着什么？他们怎想象得出，她心里有一间小小的至圣所，她仍在那里与他神交？亲爱的吉姆，她对自己说，亲爱的、亲爱的吉姆。泪水涌上她的眼睛。她用那只还带着碎月桂叶气味的手指，把它们抹去了。
 
 ===Original===
 It suddenly occurred to her that this would make a splendid short story. There would be a young man and a young girl walking like this under the stars—the huge Italian stars, tremoloing away like tenors (she would remember to bring that into the description) overhead in the velvet sky. Their conversation edges nearer and nearer to the theme of love. He’s rather a timid young man. (His name, Miss Thriplow decided, would be Belamy.) One of those charming young men who adore at long range, feel that the girl’s too good for them, daren’t hope that she might stoop from her divinity, and all that. He’s afraid of saying definitely that he loves her for fear of being ignominiously rejected. She, of course, likes him most awfully and her name is Edna. Such a delicate, sensitive creature; his gentleness and diffidence are the qualities in him that particularly charm her.
@@ -1070,13 +1070,13 @@ It suddenly occurred to her that this would make a splendid short story. There w
 The conversation gets nearer and nearer to love; the stars palpitate more and more ecstatically. Edna picks a leaf from the fragrant laurel as she passes. “What must be so wonderful about love,” the young man is just saying (it’s a set speech and he’s been screwing up his courage to get it out for the last half-hour), “about real love, I mean, is the complete understanding, the fusion of spirits, the ceasing to be oneself and the becoming someone else, the…” But sniffing at the crushed leaf, she suddenly cries out, uncontrollably (impulsiveness is one of Edna’s charms), “Why, it’s the barber’s shop at Weltringham! Funny little Mr. Chigwell with the squint! And the rubber band still going round and round over the wheel, wriggling like a snake.” But the poor young man, poor Belamy, is most dreadfully upset. If that’s the way she’s going to respond when he talks about love, he may as well be silent.
 
 ===Chinese===
-谈话越来越贴近爱情；星星越来越狂喜地颤动。埃德娜路过时从芬芳的月桂树上摘下一片叶子。“爱情最美妙的，”青年男子正说着（这是篇准备好的讲词，他鼓了半个钟头的勇气才要把它说出口），“我是说真正的爱情，最美妙的就在于全然的理解，灵魂的交融，不再是自己、变成了另一个人，那……”可她嗅着那片碎叶，突然控制不住地叫出声来（冲动是埃德娜的魅力之一）：“咦，这是韦尔特林厄姆的理发店！斜眼的小个子奇格韦尔先生！还有那根橡皮带，还在轮子上转啊转，像条蛇似的扭。”可怜的青年，可怜的贝拉米，可就恼透了。如果他一谈爱情她就这样回应，那他还是闭嘴的好。
+谈话越来越贴近爱情；星星越来越狂喜地颤动。埃德娜路过时从芬芳的月桂树上摘下一片叶子。「爱情最美妙的，」青年男子正说着（这是篇准备好的讲词，他鼓了半个钟头的勇气才要把它说出口），「我是说真正的爱情，最美妙的就在于全然的理解，灵魂的交融，不再是自己、变成了另一个人，那……」可她嗅着那片碎叶，突然控制不住地叫出声来（冲动是埃德娜的魅力之一）：「咦，这是韦尔特林厄姆的理发店！斜眼的小个子奇格韦尔先生！还有那根橡皮带，还在轮子上转啊转，像条蛇似的扭。」可怜的青年，可怜的贝拉米，可就恼透了。如果他一谈爱情她就这样回应，那他还是闭嘴的好。
 
 ===Original===
 There’s a long pause; then he begins talking about Karl Marx. And of course she somehow can’t explain—it’s a psychological impossibility—that the barber’s shop at Weltringham is a symbol of her childhood and that the smell of the crushed laurel leaf brought back her dead brother—in the story it would be a brother—to her. She simply can’t explain that her apparently heartless interruption was prompted by a sudden anguish of recollection. She longs to, but somehow she can’t bring herself to begin. It’s too difficult and too elusive to be talked about, and when one’s heart is so sensitive, how can one uncover it, how can one probe the wound? And besides, he ought somehow to have guessed, he ought to have loved her enough to understand; she has her pride too. Every second she delays, the explanation becomes more impossible. In a flat, miserable voice he goes on talking about Karl Marx. And suddenly, unrestrainedly, she begins sobbing and laughing at the same time.
 
 ===Chinese===
-长长一段沉默；然后他开始谈卡尔·马克思。而她不知怎么就是无法解释——心理上不可能——韦尔特林厄姆的理发店是她童年的象征，碎月桂叶的气味带回了她死去的哥哥——在小说里写成哥哥。她简直无法解释，她那看似无情的打断，其实是由一阵追忆的剧痛引起的。她渴望解释，可就是不知如何开口。这事太难、太幽微，没法讲出来；一个人的心这么敏感，怎么袒露它，怎么去碰那伤口？再说，他本该如何道一点的，他本该爱她爱到能懂；她也有她的自尊。她每拖一秒，解释就更不可能一分。他用平板而凄惨的声音继续谈卡尔·马克思。而突然间，她无所顾忌地又抽泣又笑起来。
+长长一段沉默；然后他开始谈卡尔·马克思。而她不知怎么就是无法解释——心理上不可能——韦尔特林厄姆的理发店是她童年的象征，碎月桂叶的气味带回了她死去的哥哥——在小说里写成哥哥。她简直无法解释，她那看似无情的打断，其实是由一阵追忆的剧痛引起的。她渴望解释，可就是不知如何开口。这事太难、太幽微，没法讲出来；一个人的心这么敏感，怎么袒露它，怎么去碰那伤口？再说，他本该多少猜到一点的，他本该爱她爱到能懂；她也有她的自尊。她每拖一秒，解释就更不可能一分。他用平板而凄惨的声音继续谈卡尔·马克思。而突然间，她无所顾忌地又抽泣又笑起来。
 
 ### V / V
 
@@ -1090,31 +1090,31 @@ The black silhouette that on the terrace had so perfunctorily symbolized Mr. Car
 “I know Lilian,” he was saying. “She’ll sit out there under the stars, feeling romantic and getting colder and colder, for hours. There’s nothing to be done, I assure you. Tomorrow she’ll have rheumatism. We can only resign ourselves and try to bear her sufferings in patience.” He sat down in an armchair in front of the enormous empty hearth. “That’s better,” he said, sighing. Calamy and Miss Thriplow followed his example.
 
 ===Chinese===
-“我了解莉莲，”他正说着。“她会坐在外面星空底下，体味着浪漫，越坐越冷，一坐几个钟头。毫无办法，我向您保证。明天她就要风湿了。我们只能听天由命，尽力耐心地分担她的痛苦。”他在那巨大的空壁炉前一张扶手椅里坐下。“这样好些，”他叹着气说。卡拉米和思里普洛小姐照他的样子坐下了。
+「我了解莉莲，」他正说着。「她会坐在外面星空底下，体味着浪漫，越坐越冷，一坐几个钟头。毫无办法，我向您保证。明天她就要风湿了。我们只能听天由命，尽力耐心地分担她的痛苦。」他在那巨大的空壁炉前一张扶手椅里坐下。「这样好些，」他叹着气说。卡拉米和思里普洛小姐照他的样子坐下了。
 
 ===Original===
 “But don’t you think I’d better bring her a shawl?” suggested Miss Thriplow after a pause.
 
 ===Chinese===
-“可您不觉得我还是给她拿条披肩去好些吗？”停了片刻，思里普洛小姐提议道。
+「可您不觉得我还是给她拿条披肩去好些吗？」停了片刻，思里普洛小姐提议道。
 
 ===Original===
 “She’d only be annoyed,” Mr. Cardan answered. “If Lilian has said that it’s warm enough to sit out of doors, then it *is* warm enough. We’ve already proved ourselves fools by wanting to go indoors; if we brought her a shawl, we should become something worse than fools: we should be rude and impertinent, we should be giving her the lie. ‘My dear Lilian,’ we’d be as good as saying, ‘it isn’t warm. And when you say that it is, you’re talking nonsense. So we have brought you your shawl.’ No, no, Miss Mary. You must surely see yourself that it wouldn’t do.”
 
 ===Chinese===
-“那只会惹恼她，”卡登先生回答。“莉莲既然说了外面够暖和、坐得住，那它*就是*够暖和。我们想进屋来，已经证明自己是傻瓜了；要是再给她拿披肩，我们就比傻瓜更糟：我们就成了粗鲁无礼，就成了指摘她说谎。『亲爱的莉莲，』我们就等于在说，『外面不暖和。您说它暖和，就是在胡说八道。所以我们给您把披肩拿来了。』不行，不行，玛丽小姐。您一定自己也看得出，那样做行不通。”
+「那只会惹恼她，」卡登先生回答。「莉莲既然说了外面够暖和、坐得住，那它*就是*够暖和。我们想进屋来，已经证明自己是傻瓜了；要是再给她拿披肩，我们就比傻瓜更糟：我们就成了粗鲁无礼，就成了指摘她说谎。『亲爱的莉莲，』我们就等于在说，『外面不暖和。您说它暖和，就是在胡说八道。所以我们给您把披肩拿来了。』不行，不行，玛丽小姐。您一定自己也看得出，那样做行不通。」
 
 ===Original===
 Miss Thriplow nodded. “How diplomatic!” she said. “You’re obviously right. We’re all children compared to you, Mr. Cardan. Only so high,” she added irrelevantly—but it was all in the childish part—reaching down her hand to within a foot or two of the floor. Childishly she smiled at him.
 
 ===Chinese===
-思里普洛小姐点点头。“多么老于世故啊！”她说。“您显然是对的。跟您一比，我们全是孩子，卡登先生。才这么高，”她又没头没脑地补了一句——不过这全属于孩子气的部分——把手往地板上方一两英尺处比下去。她孩子气地朝他微笑。
+思里普洛小姐点点头。「多么老于世故啊！」她说。「您显然是对的。跟您一比，我们全是孩子，卡登先生。才这么高，」她又没头没脑地补了一句——不过这全属于孩子气的部分——把手往地板上方一两英尺处比下去。她孩子气地朝他微笑。
 
 ===Original===
 “Only *so*,” said Mr. Cardan ironically; and lifting his right hand to the level of his eyes, he measured between his thumb and forefinger a space of perhaps half an inch. With his winking eye he peeped at her through the gap. “I’ve seen children,” he went on, “compared to whom Miss Mary Thriplow would be…” He threw up his hands and let them fall with a clap on to his thighs, leaving the sentence to conclude itself in the pregnant silence.
 
 ===Chinese===
-“才*这么*高，”卡登先生讥诮地说；他把右手举到眼前，用拇指和食指量出大约半英寸的一段，用他那只眨缝眼从指缝里窥看她。“我见过一些孩子，”他接着说，“跟他们一比，玛丽·思里普洛小姐就得是……”他把双手往上一扬，又啪地落在大腿上，任那句话在意味深长的沉默里自己收尾。
+「才*这么*高，」卡登先生讥诮地说；他把右手举到眼前，用拇指和食指量出大约半英寸的一段，用他那只眨缝眼从指缝里窥看她。「我见过一些孩子，」他接着说，「跟他们一比，玛丽·思里普洛小姐就得是……」他把双手往上一扬，又啪地落在大腿上，任那句话在意味深长的沉默里自己收尾。
 
 ===Original===
 Miss Thriplow resented this denial of her childlike simplicity. Of such is the Kingdom of Heaven. But circumstances did not permit her to insist on the fact too categorically in Mr. Cardan’s presence. The history of their friendship was a little unfortunate. At their first meeting, Mr. Cardan, summing her up at a glance (wrongly, Miss Thriplow insisted), had taken her into a kind of cynical and diabolic confidence, treating her as though she were a wholly “modern” and unprejudiced young woman, one of those young women who not only *do* what they like (which is nothing; for the demurest and the most “old-fashioned” can and do act), but who also airily and openly talk of their diversions. Inspired by her desire to please, and carried away by her facility for adapting herself to her spiritual environment, Miss Thriplow had gaily entered into the part assigned to her. How brilliant she had been, how charmingly and wickedly daring! until finally, twinkling benevolently all the time, Mr. Cardan had led the conversation along such strange and such outrageous paths that Miss Thriplow began to fear that she had put herself in a false position. Goodness only knew what mightn’t, with such a man, happen next. By imperceptible degrees Miss Thriplow transformed herself from a salamander, sporting gaily among the flames, into a primrose by the river’s brim. Henceforward, whenever she talked to Mr. Cardan, the serious young female novelist—so cultured and intelligent, but so unspoiled—put in an appearance. For his part, with that tact which distinguished him in all his social negotiations, Mr. Cardan accepted the female novelist without showing the least astonishment at the change. At most, he permitted himself from time to time to look at her through his winking eye and smile significantly. Miss Thriplow on these occasions pretended not to notice. In the circumstances, it was the best thing she could do.
@@ -1128,7 +1128,7 @@ Miss Thriplow resented this denial of her childlike simplicity. Of such is the K
 And she had *such* a good heart. Anyone can be clever, she used to say. But what matters is being kind and good, and having nice feelings. She felt more than ever pleased about that bay-leaf incident. That was having nice feelings.
 
 ===Chinese===
-“人们似乎总以为，”思里普洛小姐殉道者似的叹了口气，说，“受过教育就等于世故。而且，他们似乎永远不肯相信，一个人除了好头脑，还有一副好心肠。”
+「人们似乎总以为，」思里普洛小姐殉道者似的叹了口气，说，「受过教育就等于世故。而且，他们似乎永远不肯相信，一个人除了好头脑，还有一副好心肠。」
 
 而她的心肠*就是*那么好。谁都可能聪明，她常这么说。要紧的是善良、仁慈，有美好的情感。她对那桩月桂叶事件比任何时候都更感满意。那才是美好的情感。
 
@@ -1136,37 +1136,37 @@ And she had *such* a good heart. Anyone can be clever, she used to say. But what
 “They always seem entirely to misunderstand what one writes,” Miss Thriplow went on. “They like my books because they’re smart and unexpected and rather paradoxical and cynical and elegantly brutal. They don’t see how serious it all is. They don’t see the tragedy and the tenderness underneath. You see,” she explained, “I’m trying to do something new—a chemical compound of all the categories. Lightness and tragedy and loveliness and wit and fantasy and realism and irony and sentiment all combined. People seem to find it merely amusing, that’s all.” She threw out her hands despairingly.
 
 ===Chinese===
-“他们似乎总是全然误解人写的东西，”思里普洛小姐接着说。“他们喜欢我的书，因为它们俏皮、出人意料、颇为悖论、颇为冷嘲、优雅地狠。他们看不出这一切底下有多严肃。他们看不出底下的悲剧和温柔。您瞧，”她解释道，“我在尝试做一件新东西——一切门类的化合物。轻与悲剧与可爱与机智与幻想与写实与反讽与感伤，全部合在一起。人们却似乎只觉得它逗乐，如此而已。”她绝望地把两手一摊。
+「他们似乎总是全然误解人写的东西，」思里普洛小姐接着说。「他们喜欢我的书，因为它们俏皮、出人意料、颇为悖论、颇为冷嘲、优雅地狠。他们看不出这一切底下有多严肃。他们看不出底下的悲剧和温柔。您瞧，」她解释道，「我在尝试做一件新东西——一切门类的化合物。轻与悲剧与可爱与机智与幻想与写实与反讽与感伤，全部合在一起。人们却似乎只觉得它逗乐，如此而已。」她绝望地把两手一摊。
 
 ===Original===
 “It’s only to be expected,” said Mr. Cardan comfortingly. “Anyone who has anything to say can’t fail to be misunderstood. The public only understands the things with which it is perfectly familiar. Something new makes it lose its orientation. And then think of the misunderstandings between even intelligent people, people who know one another personally. Have you ever corresponded with a distant lover?” Miss Thriplow slightly nodded; she was familiar, professionally, with every painful experience. “Then you must know how easy it is for your correspondent to take the expression of one of your passing moods—forgotten long before the arrival of the letter at its destination—as your permanent spiritual condition. Haven’t you been shocked to receive, by the returning post, a letter rejoicing with you in your gaiety, when in fact, at the moment, you are plunged in gloom; or astonished, when you come whistling down to breakfast, to find beside your plate sixteen pages of sympathy and consolation? And have you ever had the misfortune to be loved by somebody you do not love? Then you know very well how expressions of affection which must have been written with tears in the eyes and from the depth of the heart seem to you not merely silly and irritating, but in the worst possible bad taste. Positively vulgar, like those deplorable letters that are read in the divorce courts. And yet these are precisely the expressions that you habitually use when writing to the person you yourself are in love with. In the same way, the reader of a book who happens to be out of tune with the author’s prevailing mood will be bored to death by the things that were written with the greatest enthusiasm. Or else, like the faraway correspondent, he may seize on something which for you was not essential, to make of it the core and kernel of the whole book. And then, you admitted it yourself, you make it very hard for your readers. You write sentimental tragedies in terms of satire and they see only the satire. Isn’t it to be expected?”
 
 ===Chinese===
-“这原在意料之中，”卡登先生宽慰道。“凡有话可说的人，都免不了被误解。公众只懂得它完全熟悉的东西。新鲜事物一出现，它就失了方向。再说，想想看，连聪明人之间、彼此相识的人之间，都有多少误解。您同远方的恋人通过信么？”思里普洛小姐微微点头；每一种痛苦的体验她都谙熟，那是职业需要。“那您一定知道，收信人多么容易把你一时心境的表达——早在信到达之前你已忘掉的那种心境——当作你永久的精神状况。你正陷在阴郁里，回程邮班却送来一封信，为你的欢快向你道贺，你不曾为之愕然？或者你吹着口哨下楼用早餐，却发现盘子旁边放着十六页的同情与慰问，你不曾为之吃惊？还有，你可曾有过被你不爱的人爱上这桩倒霉事？那你就很清楚，那些必定是含着眼泪、从心底深处写下的话语，在你看来不仅愚蠢、恼人，而且俗不可耐、糟糕透顶。简直就是下流，像离婚法庭上宣读的那些可叹的信。然而恰恰是这些话，你给自己爱着的那位写信时也照用不误。同样，一位读者若恰好与作者当时的主导心境不合拍，就会被那些以最大热忱写下的东西烦得要死。要不然，就像那位远方的通信者一样，他也许会抓住某样对你来说无关紧要的东西，把它做成全书的内核。况且，您自己也承认过，您把读者的难度抬得很高。您用讽刺的笔墨写感伤的悲剧，他们只看见讽刺。这不正是意料之中的么？”
+「这原在意料之中，」卡登先生宽慰道。「凡有话可说的人，都免不了被误解。公众只懂得它完全熟悉的东西。新鲜事物一出现，它就失了方向。再说，想想看，连聪明人之间、彼此相识的人之间，都有多少误解。您同远方的恋人通过信么？」思里普洛小姐微微点头；每一种痛苦的体验她都谙熟，那是职业需要。「那您一定知道，收信人多么容易把你一时心境的表达——早在信到达之前你已忘掉的那种心境——当作你永久的精神状况。你正陷在阴郁里，回程邮班却送来一封信，为你的欢快向你道贺，你不曾为之愕然？或者你吹着口哨下楼用早餐，却发现盘子旁边放着十六页的同情与慰问，你不曾为之吃惊？还有，你可曾有过被你不爱的人爱上这桩倒霉事？那你就很清楚，那些必定是含着眼泪、从心底深处写下的话语，在你看来不仅愚蠢、恼人，而且俗不可耐、糟糕透顶。简直就是下流，像离婚法庭上宣读的那些可叹的信。然而恰恰是这些话，你给自己爱着的那位写信时也照用不误。同样，一位读者若恰好与作者当时的主导心境不合拍，就会被那些以最大热忱写下的东西烦得要死。要不然，就像那位远方的通信者一样，他也许会抓住某样对你来说无关紧要的东西，把它做成全书的内核。况且，您自己也承认过，您把读者的难度抬得很高。您用讽刺的笔墨写感伤的悲剧，他们只看见讽刺。这不正是意料之中的么？」
 
 ===Original===
 “There’s something in that, of course,” said Miss Thriplow. But not everything, she added to herself.
 
 ===Chinese===
-“这话当然有几分道理，”思里普洛小姐说。但不是全部，她心里补了一句。
+「这话当然有几分道理，」思里普洛小姐说。但不是全部，她心里补了一句。
 
 ===Original===
 “And then you must remember,” Mr. Cardan went on, “that most readers don’t really read. When you reflect that the pages which cost a week of unremitting and agonizing labour to write are casually read through—or, more likely, skipped through—in a few minutes, you cannot be surprised if little misunderstandings between author and reader should happen from time to time. We all read too much nowadays to be able to read properly. We read with the eyes alone, not with the imagination; we don’t take the trouble to reconvert the printed word into a living image. And we do this, I may say, in sheer self-defence. For though we read an enormous number of words, nine hundred and ninety out of every thousand of them are not worth reading properly, are not even susceptible of being read except superficially, with the eye alone. Our perfunctory reading of nonsense habituates us to be careless and remiss with all our reading, even of good books. You may take endless pains with your writing, my dear Miss Mary; but out of every hundred of your readers, how many, do you suppose, ever take the pains to read what you write—and when I say read,” Mr. Cardan added, “I mean really *read*—how many, I repeat?”
 
 ===Chinese===
-“还有，您必须记住，”卡登先生继续说，“大多数读者并不真正在读。想到那些花了整整一周不懈而痛苦的心血才写出的书页，几分钟里就被随随便便翻过——更可能是一掠而过——你就不必为作者与读者之间时时发生小小的误解而吃惊了。如今我们全都读得太多，反倒没法好好读了。我们只用眼睛读，不用想象；不肯费事把印出来的字重新化为活的形象。而这样做，我可以说，纯粹出于自卫。因为尽管我们读的字数浩如烟海，每一千个字里有九百九十个不配好好读，甚至除了浮光掠影地用眼睛过一遍，根本没法读。对胡话的敷衍阅读，使我们读什么都马虎怠惰起来，连好书也不例外。您写作尽可以下无限的苦功，亲爱的玛丽小姐；可您的一百个读者里，您猜有几个肯下功夫读您写的东西——我说的读，”卡登先生补充道，“是指真正地*读*——有几个，我再说一遍？”
+「还有，您必须记住，」卡登先生继续说，「大多数读者并不真正在读。想到那些花了整整一周不懈而痛苦的心血才写出的书页，几分钟里就被随随便便翻过——更可能是一掠而过——你就不必为作者与读者之间时时发生小小的误解而吃惊了。如今我们全都读得太多，反倒没法好好读了。我们只用眼睛读，不用想象；不肯费事把印出来的字重新化为活的形象。而这样做，我可以说，纯粹出于自卫。因为尽管我们读的字数浩如烟海，每一千个字里有九百九十个不配好好读，甚至除了浮光掠影地用眼睛过一遍，根本没法读。对胡话的敷衍阅读，使我们读什么都马虎怠惰起来，连好书也不例外。您写作尽可以下无限的苦功，亲爱的玛丽小姐；可您的一百个读者里，您猜有几个肯下功夫读您写的东西——我说的读，」卡登先生补充道，「是指真正地*读*——有几个，我再说一遍？」
 
 ===Original===
 “Who knows?” said Miss Thriplow. But even if they did read properly, she was thinking, would they really unearth that Heart? That was the vital question.
 
 ===Chinese===
-“谁知道呢？”思里普洛小姐说。可就算他们真好好读了，她心想，他们果真会挖出那颗心么？那才是性命攸关的问题。
+「谁知道呢？」思里普洛小姐说。可就算他们真好好读了，她心想，他们果真会挖出那颗心么？那才是性命攸关的问题。
 
 ===Original===
 “It’s this mania for keeping up to date,” said Mr. Cardan, “that has killed the art of reading. Most of the people I know read three or four daily newspapers, look at half a dozen weeklies between Saturday and Monday, and a dozen reviews at the end of every month. And the rest of the time, as the Bible with justifiable vigour would put it, the rest of the time they are whoring after new fiction, new plays and verses and biographies. They’ve no time to do anything but skim along uncomprehendingly. If you must complicate the matter by writing tragedy in terms of farce you can only expect confusion. Books have their destinies like men. And their fates, as made by generations of readers, are very different from the destinies foreseen for them by their authors. *Gulliver’s Travels*, with a minimum of expurgation, has become a children’s book; a new illustrated edition is produced every Christmas. That’s what comes of saying profound things about humanity in terms of a fairy story. The publications of the Purity League figure invariably under the heading ‘Curious’ in the booksellers’ catalogues. The theological and, to Milton himself, the fundamental and essential part of *Paradise Lost* is now so ludicrous that we ignore it altogether. When somebody speaks of Milton, what do we call to mind? A great religious poet? No. Milton means for us a collection of isolated passages, full of bright light, colour and thunderous harmony, hanging like musical stars in the lap of nothing. Sometimes the adult masterpieces of one generation become the reading of schoolboys in the next. Does anyone over sixteen now read the poems of Sir Walter Scott? or his novels, for that matter? How many books of piety and morality survive only for their fine writing! and how our interest in the merely aesthetic qualities of these books would have scandalized their authors! No, at the end of the account it is the readers who make the book what it ultimately is. The writer proposes, the readers dispose. It’s inevitable, Miss Mary. You must reconcile yourself to fate.”
 
 ===Chinese===
-“正是这种赶时兴的狂热，”卡登先生说，“杀死了阅读的艺术。我认识的人大多读三四份日报，周六到周一之间翻上六七份周刊，每月月底再看一打评论刊物。其余的时间呢，用圣经那句理直气壮的话来说，其余的时间他们便在行淫追逐新小说、新剧本、新诗和新传记。他们没有工夫做别的，只能茫然地一路扫过去。倘若您还要把事情搞复杂，用闹剧的笔墨写悲剧，那就只配得到一片混乱。书和人一样各有自己的命运。而它们被一代代读者做成的命，同作者们为它们预见的命大不相同。《格列佛游记》只需稍稍删削，就成了儿童书；每年圣诞节都出一种新的插图版。用童话的形式对人性讲深刻的话，落得的就是这个下场。洁德同盟的出版物在书商目录里一成不变地归在「珍奇」名下。《失乐园》里神学的部分——对弥尔顿本人是根本的、要紧的部分——如今荒唐得让我们干脆不理会。有人说起弥尔顿，我们想到什么？一位伟大的宗教诗人？不。对我们来说，弥尔顿意味着一堆孤立的段落，满是亮光、色彩和雷鸣般的和声，像一颗颗乐音的星，悬在虚无的膝头。有时，一代人的成年杰作，到下一代就成了学童的读物。如今还有十六岁以上的人读沃尔特·司各特爵士的诗么？说起来，还有谁读他的小说？多少虔诚和道德的书籍，仅凭文笔漂亮才活了下来！而我们对这些书纯然审美品质的兴趣，又会叫它们的作者们何等骇然！不，账算到底，是读者把书最终做成了它的样子。作者立意，读者成局。这是免不了的，玛丽小姐。您必须向命运低头。”
+「正是这种赶时兴的狂热，」卡登先生说，「杀死了阅读的艺术。我认识的人大多读三四份日报，周六到周一之间翻上六七份周刊，每月月底再看一打评论刊物。其余的时间呢，用圣经那句理直气壮的话来说，其余的时间他们便在行淫追逐新小说、新剧本、新诗和新传记。他们没有工夫做别的，只能茫然地一路扫过去。倘若您还要把事情搞复杂，用闹剧的笔墨写悲剧，那就只配得到一片混乱。书和人一样各有自己的命运。而它们被一代代读者做成的命，同作者们为它们预见的命大不相同。《格列佛游记》只需稍稍删削，就成了儿童书；每年圣诞节都出一种新的插图版。用童话的形式对人性讲深刻的话，落得的就是这个下场。洁德同盟的出版物在书商目录里一成不变地归在「珍奇」名下。《失乐园》里神学的部分——对弥尔顿本人是根本的、要紧的部分——如今荒唐得让我们干脆不理会。有人说起弥尔顿，我们想到什么？一位伟大的宗教诗人？不。对我们来说，弥尔顿意味着一堆孤立的段落，满是亮光、色彩和雷鸣般的和声，像一颗颗乐音的星，悬在虚无的膝头。有时，一代人的成年杰作，到下一代就成了学童的读物。如今还有十六岁以上的人读沃尔特·司各特爵士的诗么？说起来，还有谁读他的小说？多少虔诚和道德的书籍，仅凭文笔漂亮才活了下来！而我们对这些书纯然审美品质的兴趣，又会叫它们的作者们何等骇然！不，账算到底，是读者把书最终做成了它的样子。作者立意，读者成局。这是免不了的，玛丽小姐。您必须向命运低头。」
 
 ===Original===
 “I suppose I must,” said Miss Thriplow.
@@ -1174,15 +1174,15 @@ And she had *such* a good heart. Anyone can be clever, she used to say. But what
 Calamy broke silence for the first time since they had entered the room. “But I don’t know why you complain of being misunderstood,” he said, smiling. “I should have thought that it was much more disagreeable to be understood. One can get annoyed with imbeciles for failing to understand what seems obvious to oneself; one’s vanity may be hurt by their interpretation of you—they make you out to be as vulgar as themselves. Or you may feel that you have failed as an artist, in so far as you haven’t managed to make yourself transparently plain. But what are all these compared to the horrors of being understood—completely understood? You’ve given yourself away, you’re known, you’re at the mercy of the creatures into whose keeping you have committed your soul—why, the thought’s terrifying. If I were you,” he went on, “I’d congratulate myself. You have a public which likes your books, but for the wrong reasons. And meanwhile you’re safe, you’re out of their reach, you possess yourself intact.”
 
 ===Chinese===
-“我想只能如此了，”思里普洛小姐说。
+「我想只能如此了，」思里普洛小姐说。
 
-进屋以来，卡拉米第一次打破沉默。“可我不明白，您为什么抱怨被人误解，”他微笑着说。“我倒以为，被人理解才讨厌得多。蠢人不懂在你看来显而易见的东西，你可以生他们的气；他们对你的诠释可能伤害你的虚荣——他们把你说成和他们一样俗。或者你可能觉得自己作为艺术家失败了，因为你没能把自己表达得透亮。可这些比起被人理解——被完全理解的恐怖，又算什么？你把自己交了出去，你被人知道了，你落进了那些受你托管灵魂的家伙手里，任其摆布——嘿，这念头想想都可怕。我要是您，”他接着说，“就该额手相庆。您有一批喜欢您书的公众，只是为着错误的理由。而与此同时您是安全的，他们够不着您，您完好无损地拥有着自己。”
+进屋以来，卡拉米第一次打破沉默。「可我不明白，您为什么抱怨被人误解，」他微笑着说。「我倒以为，被人理解才讨厌得多。蠢人不懂在你看来显而易见的东西，你可以生他们的气；他们对你的诠释可能伤害你的虚荣——他们把你说成和他们一样俗。或者你可能觉得自己作为艺术家失败了，因为你没能把自己表达得透亮。可这些比起被人理解——被完全理解的恐怖，又算什么？你把自己交了出去，你被人知道了，你落进了那些受你托管灵魂的家伙手里，任其摆布——嘿，这念头想想都可怕。我要是您，」他接着说，「就该额手相庆。您有一批喜欢您书的公众，只是为着错误的理由。而与此同时您是安全的，他们够不着您，您完好无损地拥有着自己。」
 
 ===Original===
 “Perhaps you’re right,” said Miss Thriplow. Mr. Cardan understood her, she reflected, or at least understood part of her—an unreal, superficial part, it was true; but still, she had to admit, a part. And it certainly wasn’t agreeable.
 
 ===Chinese===
-“也许您说得对，”思里普洛小姐说。卡登先生是懂她的，她思忖，或者至少懂她的一部分——一个不真实的、表面的部分，这不错；可她不得不承认，终究是一部分。而这实在算不上愉快。
+「也许您说得对，」思里普洛小姐说。卡登先生是懂她的，她思忖，或者至少懂她的一部分——一个不真实的、表面的部分，这不错；可她不得不承认，终究是一部分。而这实在算不上愉快。
 
 ### VI / VI
 
@@ -1205,7 +1205,7 @@ But for Aunt Lilian the conflict would never have become serious; indeed, it wou
 ===Original===
 Mrs. Aldwinkle’s enthusiasm for the arts was such that she wanted everyone to practise one or other of them. It was her own greatest regret that she herself had no aptitude for any of them. Nature had endowed her with no power of self-expression; even in ordinary conversation she found it difficult to give utterance to what she wanted to say. Her letters were made up of the fragments of sentences; it was as though her thoughts had been blown to ungrammatical pieces by a bomb and scattered themselves on the page. A curious clumsiness of hand united with her native impatience to prevent her from drawing correctly or even doing plain sewing. And though she listened to music with an expression of rapture, she had an ear that could not distinguish a major from a minor third. “I’m one of those unfortunate people,” she used to say, “who have an artistic temperament without an artist’s powers.” She had to content herself with cultivating her own temperament and developing other people’s capacities. She never met a young person of either sex without encouraging him or her to become a painter, a novelist, a poet or a musician. It was she who had persuaded Irene that her little dexterity with camel’s-hair brushes was a talent and that she ought on the strength of her amusing letters to write lyrics. “How can you spend your time so stupidly and frivolously?” she used to ask, whenever she found Irene busy at her underlinen. And Irene, who adored her Aunt Lilian with the doglike devotion that is only possible when one is eighteen, and rather young for one’s age at that, put her sewing away and devoted all her energy to portraying in watercolours and describing in rhyme the landscape and the flowers of the garden. But the underclothing remained, none the less, a permanent temptation. She found herself wondering whether her chain-stitch wasn’t better than her painting, her buttonholing superior to her verse. She asked herself whether nightdresses weren’t more useful than watercolours. More useful—and besides she was so awfully particular about what she wore next her skin; and she adored pretty things. So did Aunt Lilian, who used to laugh at her when she wore ugly, dowdy ones. At the same time Aunt Lilian didn’t give her much of an allowance. For thirty shillings Irene could make a garment that it would have cost her five or six guineas to buy in a shop. …
 ===Chinese===
-奥尔德温克尔太太对诸门艺术的热忱，大到了恨不得人人都能操演一门的地步。她自己哪一门都无天分，这是她平生最大的憾事。造化没有赋予她任何自我表达的本领；就连寻常谈话，她也觉得难以把想说的话说出口。她的信全由句子的碎块拼成；仿佛她的思想被一颗炸弹炸成了不合语法的一片一片，散落在纸页上。一种说不清的手笨，加上她天生的没耐性，使她连一笔都画不正，连最简单的针线活也做不来。而她听音乐时虽然一脸心醉神迷，那对耳朵却分不清大三度和小三度。“我是那种不幸的人，”她常说，“空有艺术家的气质，没有艺术家的本领。”她只好退而求其次，修炼自己的气质，开发别人的才能。每逢遇见年轻人，不分男女，她总要怂恿人家去做画家、小说家、诗人或音乐家，从无例外。正是她劝服了艾琳，让她相信自己摆弄驼毛画笔的那点小巧熟练算是一种天分，相信凭她那些逗乐的信就该去写抒情诗。“你怎么能把时间花得这么蠢、这么轻浮？”每当撞见艾琳埋头做贴身衣裳，她总这么质问。而艾琳——她以狗一般的忠诚爱慕着莉莲姨妈，这种忠诚只有十八岁才可能有，而且是那种比十八岁还嫌稚嫩的十八岁——便收起针线，把全部精力用来以水彩描绘、以韵文吟咏园林的风景与花草。然而贴身内衣依然是一份驱不散的诱惑。她发觉自己暗自琢磨：她的链式针脚是不是比她的画好，她的锁扣眼是不是胜过她的诗。她问自己：睡裙是不是比水彩画更有用。更有用——况且她对贴着皮肤穿的衣物讲究得要命；而她又那么喜爱漂亮东西。莉莲姨妈也喜爱，见她穿得难看寒碜还要笑话她。可与此同时，莉莲姨妈给她的零用钱又抠得很紧。花三十个先令，艾琳就能做出一件去店里买得花五六几尼的衣裳。……
+奥尔德温克尔太太对诸门艺术的热忱，大到了恨不得人人都能操演一门的地步。她自己哪一门都无天分，这是她平生最大的憾事。造化没有赋予她任何自我表达的本领；就连寻常谈话，她也觉得难以把想说的话说出口。她的信全由句子的碎块拼成；仿佛她的思想被一颗炸弹炸成了不合语法的一片一片，散落在纸页上。一种说不清的手笨，加上她天生的没耐性，使她连一笔都画不正，连最简单的针线活也做不来。而她听音乐时虽然一脸心醉神迷，那对耳朵却分不清大三度和小三度。「我是那种不幸的人，」她常说，「空有艺术家的气质，没有艺术家的本领。」她只好退而求其次，修炼自己的气质，开发别人的才能。每逢遇见年轻人，不分男女，她总要怂恿人家去做画家、小说家、诗人或音乐家，从无例外。正是她劝服了艾琳，让她相信自己摆弄驼毛画笔的那点小巧熟练算是一种天分，相信凭她那些逗乐的信就该去写抒情诗。「你怎么能把时间花得这么蠢、这么轻浮？」每当撞见艾琳埋头做贴身衣裳，她总这么质问。而艾琳——她以狗一般的忠诚爱慕着莉莲姨妈，这种忠诚只有十八岁才可能有，而且是那种比十八岁还嫌稚嫩的十八岁——便收起针线，把全部精力用来以水彩描绘、以韵文吟咏园林的风景与花草。然而贴身内衣依然是一份驱不散的诱惑。她发觉自己暗自琢磨：她的链式针脚是不是比她的画好，她的锁扣眼是不是胜过她的诗。她问自己：睡裙是不是比水彩画更有用。更有用——况且她对贴着皮肤穿的衣物讲究得要命；而她又那么喜爱漂亮东西。莉莲姨妈也喜爱，见她穿得难看寒碜还要笑话她。可与此同时，莉莲姨妈给她的零用钱又抠得很紧。花三十个先令，艾琳就能做出一件去店里买得花五六几尼的衣裳。……
 
 ===Original===
 Underclothing became for Irene the flesh, became illicit love and rebellious reason; poetry and watercolour painting, invested by her adoration of Aunt Lilian with a quality of sacredness, became spirit, duty and religion. The struggle between her inclination and what Aunt Lilian considered good was prolonged and distressing.
@@ -1219,16 +1219,16 @@ On nights like this, however, the Natural Woman faded completely out. Under the 
 
 然而在这样的夜晚，自然女人彻底淡出了。星空底下，庄严的黑暗里，谁还想得起贴身内衣？何况莉莲姨妈又是这般慈爱。不过，天*确实*是相当凉了。
 
-“艺术才是头等大事，”奥尔德温克尔太太恳切地说着，“是真正使人生值得过下去、使人的存在名正言顺的东西。”卡登先生不在跟前，她谈起心爱的题目来便更加放心大胆。
+「艺术才是头等大事，」奥尔德温克尔太太恳切地说着，「是真正使人生值得过下去、使人的存在名正言顺的东西。」卡登先生不在跟前，她谈起心爱的题目来便更加放心大胆。
 
 ===Original===
 And Irene, sitting at her feet, leaning against her knee, couldn’t help agreeing. Mrs. Aldwinkle stroked the girl’s soft hair, or with combing fingers disordered its sleek surface. Irene shut her eyes; happily, drowsily, she listened. Mrs. Aldwinkle’s talk came to her in gusts—here a phrase, there a phrase.
 
 “Disinterested,” she was saying, “disinterested…” Mrs. Aldwinkle had a way, when she wanted to insist on an idea, of repeating the same word several times. “Disinterested…” It saved her the trouble of looking for phrases which she could never find, of making explanations which always turned out, at the best, rather incoherent. “Joy in the work for its own sake.… Flaubert spent days over a single sentence.… Wonderful.…”
 ===Chinese===
-而艾琳坐在她脚边，倚着她的膝，不由得随声附和。奥尔德温克尔太太抚着女孩柔软的头发，间或用梳理的手指弄乱那光滑的一头。艾琳合上眼睛；快活的、半睡半醒地听着。奥尔德温克尔太太的话语一阵一阵飘到她耳里——这里一句，那里一句。
+而艾琳坐在她脚边，倚着她的膝，不由得随声附和。奥尔德温克尔太太抚着女孩柔软的头发，间或用梳理的手指弄乱那光滑的一头。艾琳合上眼睛；快活地、半睡半醒地听着。奥尔德温克尔太太的话语一阵一阵飘到她耳里——这里一句，那里一句。
 
-“超功利，”她正说着，“超功利……”奥尔德温克尔太太有个习惯，每逢想强调一个意思，就把同一个词念上好几遍。“超功利……”这省去了她找措辞的麻烦——那些措辞她永远找不到——也省去了作解释的麻烦，而那些解释充其量也总是前言不搭后语。“为工作本身而感到的喜悦。……福楼拜一个句子磨上好几天。……了不起。……”
+「超功利，」她正说着，「超功利……」奥尔德温克尔太太有个习惯，每逢想强调一个意思，就把同一个词念上好几遍。「超功利……」这省去了她找措辞的麻烦——那些措辞她永远找不到——也省去了作解释的麻烦，而那些解释充其量也总是前言不搭后语。「为工作本身而感到的喜悦。……福楼拜一个句子磨上好几天。……了不起。……」
 
 ===Original===
 “Wonderful!” Irene echoed.
@@ -1237,11 +1237,11 @@ A little breeze stirred among the bay trees. Their stiff leaves rattled dryly to
 
 “It’s the only really creative…” Mrs. Aldwinkle couldn’t think of the word “activity” and had to content herself with making a gesture with her free hand. “Through art man comes nearest to being a god… a god.…”
 ===Chinese===
-“了不起！”艾琳应声道。
+「了不起！」艾琳应声道。
 
 一阵微风在月桂树间掠动。那些硬挺的叶子干涩地相互碰响，像一片片金属的鳞。艾琳微微一颤；是真的冷了。
 
-“这是唯一真正有创造性的……”奥尔德温克尔太太想不起「活动」这个词，只好用闲着的那只手比个手势，将就着算了。“通过艺术，人最接近于成为神……一个神。……”
+「这是唯一真正有创造性的……」奥尔德温克尔太太想不起「活动」这个词，只好用闲着的那只手比个手势，将就着算了。「通过艺术，人最接近于成为神……一个神。……」
 
 
 ===Original===
@@ -1251,7 +1251,7 @@ The night wind rattled more loudly among the bay leaves. Irene crossed her arms 
 ===Chinese===
 夜风在月桂叶间刮得更响了。艾琳双臂交叉抱在胸前，搂着自己取暖。不幸的是，这条血肉做的围脖自己也是怕冷的。她的连衣裙没有袖子。她裸露手臂的暖意顺着风飘散开去；周围大气的温度升高了千亿分之一度。
 
-“这是最高的人生，”奥尔德温克尔太太说。“这是唯一的人生。”
+「这是最高的人生，」奥尔德温克尔太太说。「这是唯一的人生。」
 
 ===Original===
 Tenderly she rumpled Irene’s hair. And at this very moment, Mr. Falx was meditating, at this very moment, on tramcars in the Argentine, among Peruvian guano-beds, in humming power-stations at the foot of African waterfalls, in Australian refrigerators packed with slaughtered mutton, in the heat and darkness of Yorkshire coal-mines, in tea-plantations on the slopes of the Himalaya, in Japanese banks, at the mouth of Mexican oil-wells, in steamers walloping along across the China Sea—at this very moment, men and women of every race and colour were doing their bit to supply Mrs. Aldwinkle with her income. On the two hundred and seventy thousand pounds of Mrs. Aldwinkle’s capital the sun never set. People worked; Mrs. Aldwinkle led the higher life. She for art only, they—albeit unconscious of the privilege—for art in her.
@@ -1267,9 +1267,9 @@ Young Lord Hovenden sighed. If only it were he whose fingers were playing in the
 ===Chinese===
 年轻的霍文登勋爵叹了口气。要是在艾琳那头浓密光滑的发绺间抚弄着的是他的手指，该有多好！她这么依恋莉莲姨妈，简直是天大的浪费。不知怎的，他越喜欢艾琳，就越不喜欢莉莲姨妈。
 
-“霍文登，你难道有时不曾渴望过自己也当个艺术家吗？”奥尔德温克尔太太突然问。她俯身向前，双眼闪着两三亿颗遥远太阳的反光。她正打算建议他不妨一试身手，写些关于政治不公和下层阶级境况的诗性狂想。介于雪莱和沃尔特·惠特曼之间的那种东西。
+「霍文登，你难道有时不曾渴望过自己也当个艺术家吗？」奥尔德温克尔太太突然问。她俯身向前，双眼闪着两三亿颗遥远太阳的反光。她正打算建议他不妨一试身手，写些关于政治不公和下层阶级境况的诗性狂想。介于雪莱和沃尔特·惠特曼之间的那种东西。
 
-“我！”霍文登愕然道。接着他放声大笑：*哈，哈，哈！*这一声笑很刺耳。
+「我！」霍文登愕然道。接着他放声大笑：*哈，哈，哈！*这一声笑很刺耳。
 
 ===Original===
 Mrs. Aldwinkle drew back, pained. “I don’t know why you should think the idea so impossibly comic,” she said.
@@ -1278,11 +1278,11 @@ Mrs. Aldwinkle drew back, pained. “I don’t know why you should think the ide
 
 “More important?” queried Mrs. Aldwinkle. “But can anything be more important? When one thinks of Flaubert…” One thought of Flaubert—working through all a fifty-four hour week at a relative clause. But Mrs. Aldwinkle was too enthusiastic to be able to say what followed when one had thought of Flaubert.
 ===Chinese===
-奥尔德温克尔太太缩了回去，心里受伤。“我不明白，你为什么觉得这主意可笑到这步田地，”她说。
+奥尔德温克尔太太缩了回去，心里受伤。「我不明白，你为什么觉得这主意可笑到这步田地，」她说。
 
-“也许他有别的工作要做，”黑暗里传来法尔克斯先生的声音。“更要紧的工作。”听见那令人震颤的、深沉的、先知般的声音，霍文登勋爵感到自己确实有。
+「也许他有别的工作要做，」黑暗里传来法尔克斯先生的声音。「更要紧的工作。」听见那令人震颤的、深沉的、先知般的声音，霍文登勋爵感到自己确实有。
 
-“更要紧？”奥尔德温克尔太太反问。“可还有比这更要紧的事吗？想想福楼拜吧……”人们想到了福楼拜——用一个整整五十四小时的工作周全程攻坚一个关系从句。可奥尔德温克尔太太热情太盛，想到了福楼拜之后接下去该说什么，竟说不出来了。
+「更要紧？」奥尔德温克尔太太反问。「可还有比这更要紧的事吗？想想福楼拜吧……」人们想到了福楼拜——用一个整整五十四小时的工作周全程攻坚一个关系从句。可奥尔德温克尔太太热情太盛，想到了福楼拜之后接下去该说什么，竟说不出来了。
 
 
 ===Original===
@@ -1292,11 +1292,11 @@ Mrs. Aldwinkle drew back, pained. “I don’t know why you should think the ide
 
 “Think,” said Mr. Falx in his deep voice; and he relapsed into a silence more eloquently prophetical than any speech.
 ===Chinese===
-“换个题目，想想煤矿工人吧，”法尔克斯先生答道。“我是这么建议的。”
+「换个题目，想想煤矿工人吧，」法尔克斯先生答道。「我是这么建议的。」
 
-“是，”霍文登勋爵赞同道，郑重地点头。他的钱有许多来自煤炭。每逢有工夫想起矿工，他就对他们格外感到负有责任。
+「是，」霍文登勋爵赞同道，郑重地点头。他的钱有许多来自煤炭。每逢有工夫想起矿工，他就对他们格外感到负有责任。
 
-“想想吧，”法尔克斯先生用他那深沉的嗓音说；说完便重新坠入沉默，那沉默比任何言语都更雄辩地带着先知的意味。
+「想想吧，」法尔克斯先生用他那深沉的嗓音说；说完便重新坠入沉默，那沉默比任何言语都更雄辩地带着先知的意味。
 
 
 ===Original===
@@ -1308,11 +1308,11 @@ For a long time nobody spoke. The wind came draughtily and in ever chillier gust
 
 It was nearly midnight before Mrs. Aldwinkle finally gave the word to go indoors.
 ===Chinese===
-好半天没有人说话。风一阵一阵灌过来，一阵比一阵冷。艾琳把双臂在胸前抱得更紧；她发着抖，冷得直打呵欠。奥尔德温克尔太太感觉到倚在她膝上那具年轻身体的颤动。她自己也冷；可她对卡登他们说过的话言犹在耳，一时半会儿还进不得屋。于是她为艾琳的发抖恼火起来。“别抖了，”她没好气地说。“不过是个愚蠢的习惯。像条小狗，火炉跟前都发抖。”
+好半天没有人说话。风一阵一阵灌过来，一阵比一阵冷。艾琳把双臂在胸前抱得更紧；她发着抖，冷得直打呵欠。奥尔德温克尔太太感觉到倚在她膝上那具年轻身体的颤动。她自己也冷；可她对卡登他们说过的话言犹在耳，一时半会儿还进不得屋。于是她为艾琳的发抖恼火起来。「别抖了，」她没好气地说。「不过是个愚蠢的习惯。像条小狗，火炉跟前都发抖。」
 
-“可不管怎样，”霍文登勋爵出言护卫艾琳道——他那 r 音还是发不利索——“天素真的越来越冷了。”
+「可不管怎样，」霍文登勋爵出言护卫艾琳道，「天素真的越来越冷了。」
 
-“好啊，既然你们觉得冷，”奥尔德温克尔太太反唇相讥，讥讽得不容招架，“最好就进屋去，叫他们生个火。”
+「好啊，既然你们觉得冷，」奥尔德温克尔太太反唇相讥，讥讽得不容招架，「最好就进屋去，叫他们生个火。」
 
 快到午夜时分，奥尔德温克尔太太才终于发话进屋。
 
@@ -1322,7 +1322,7 @@ It was nearly midnight before Mrs. Aldwinkle finally gave the word to go indoors
 To say good night definitely and for the last time was a thing which Mrs. Aldwinkle found most horribly difficult. With those two fatal words she pronounced sentence of death on yet another day (on yet another, and the days were so few now, so agonizingly brief); she pronounced it also, temporarily at least, on herself. For, the formula once finally uttered, there was nothing for her to do but creep away out of the light and bury herself in the black unconsciousness of sleep. Six hours, eight hours would be stolen from her and never given back. And what marvellous things might not be happening while she was lying dead between the sheets! Extraordinary happinesses might present themselves and, finding her asleep and deaf to their calling, pass on. Or someone, perhaps, would be saying the one supremely important, revealing, apocalyptic thing that she had been waiting all her life to hear. “There!” she could imagine somebody winding up, “that’s the secret of the Universe. What a pity poor Lilian should have gone to bed. She would have loved to hear it.” Good night—it was like parting with a shy lover who had not yet ventured to declare himself. A minute more and he would speak, would reveal himself the unique soul-mate. Good night, and he would remain forever merely diffident little Mr. Jones. Must she part with this day too, before it was transfigured?
 
 ===Chinese===
-断然地道一声晚安、就此作别，是奥尔德温克尔太太觉得最要命地难做到的事。说出那两个致命的字，她就又对一天宣判了死刑（又一天啊，而如今日子这么少，这么痛苦地短促）；她至少也暂时对自己宣判了死刑。因为那句话一旦最终说出口，她就只剩一件事可做：蹑出灯光之外，把自己埋进睡眠的黑色无意识里。六个钟头、八个钟头将从她身上偷走，再也不会归还。而她直挺挺躺在被单之间装殓自己的时候，谁知道会有多少美妙的事情发生！种种非凡的幸福也许会登门，发现她睡着、听不见它们的召唤，便掉头而去。或者，说不定有谁正要说那句顶顶要紧的、揭底的、启示录式的话——她一辈子等着要听的那句话。“喏！”她能想象有人这样收尾，“宇宙的秘密就是这个。可惜呀，可怜的莉琳已经上床了。」——她要是听着了该多喜欢。”道晚安——就像同一个还没敢吐露心迹的羞怯情人分手。再有一分钟他就要开口了，就要显出自己正是那个独一无二的心灵知音。道了晚安，他就永远只是那个畏畏缩缩的小个子琼斯先生。这一天才刚要变容显圣，难道她也非同它分手不可么？
+断然地道一声晚安、就此作别，是奥尔德温克尔太太觉得最要命地难做到的事。说出那两个致命的字，她就又对一天宣判了死刑（又一天啊，而如今日子这么少，这么痛苦地短促）；她至少也暂时对自己宣判了死刑。因为那句话一旦最终说出口，她就只剩一件事可做：蹑出灯光之外，把自己埋进睡眠的黑色无意识里。六个钟头、八个钟头将从她身上偷走，再也不会归还。而她直挺挺躺在被单之间装殓自己的时候，谁知道会有多少美妙的事情发生！种种非凡的幸福也许会登门，发现她睡着、听不见它们的召唤，便掉头而去。或者，说不定有谁正要说那句顶顶要紧的、揭底的、启示录式的话——她一辈子等着要听的那句话。「喏！」她能想象有人这样收尾，「宇宙的秘密就是这个。可惜呀，可怜的莉莲已经上床了。她要是听着了该多喜欢。」道晚安——就像同一个还没敢吐露心迹的羞怯情人分手。再有一分钟他就要开口了，就要显出自己正是那个独一无二的心灵知音。道了晚安，他就永远只是那个畏畏缩缩的小个子琼斯先生。这一天才刚要变容显圣，难道她也非同它分手不可么？
 
 ===Original===
 Good night. Every evening she put off the saying of it as long as she possibly could. It was generally half-past one or two before she could bring herself to leave the drawing-room. And even then the words were not finally spoken. For on the threshold of her bedchamber she would halt, desperately renewing the conversation with whichever of her guests had happened to light her upstairs. Who knew? Perhaps in these last five minutes, in the intimacy, in the nocturnal silence, the important thing really would be said. The five minutes often lengthened themselves out to forty, and still Mrs. Aldwinkle stood there, desperately putting off and putting off the moment when she would have to pronounce the sentence of death.
@@ -1348,9 +1348,9 @@ Tonight, it was one o’clock before Mrs. Aldwinkle made a move towards the door
 “Yes, poor Calamy!” Mr. Cardan repeated, twinkling. “Out of pure sympathy I was suggesting that we should drink a pint or two of red wine before going to bed. There’s nothing like it for making one sleep.”
 
 ===Chinese===
-“你们全都得快点上床，记住了，”她说，冲留在房间那头的三个男人发话，口气既专横又哄诱。“卡登，我就是不许你把这两个可怜的年轻人留到深更半夜不睡。可怜的卡拉米赶了一整天路。霍文登呢，在他这个年纪，能睡多少觉就该睡多少觉。”宾客里只要有谁还醒着、还聊着，而她自己却已躺进睡眠的坟墓里装殓，奥尔德温克尔太太便觉得难以忍受。“*可怜的*卡拉米！”她悲天悯人地叫道，仿佛这是桩虐待动物的案子。一时间她觉得自己对这个年轻人满怀博大而母性的关切。
+「你们全都得快点上床，记住了，」她说，冲留在房间那头的三个男人发话，口气既专横又哄诱。「卡登，我就是不许你把这两个可怜的年轻人留到深更半夜不睡。可怜的卡拉米赶了一整天路。霍文登呢，在他这个年纪，能睡多少觉就该睡多少觉。」宾客里只要有谁还醒着、还聊着，而她自己却已躺进睡眠的坟墓里装殓，奥尔德温克尔太太便觉得难以忍受。「*可怜的*卡拉米！」她悲天悯人地叫道，仿佛这是桩虐待动物的案子。一时间她觉得自己对这个年轻人满怀博大而母性的关切。
 
-“是啊，可怜的卡拉米！”卡登先生眨着眼应和。“出于纯粹的同情，我刚才正提议，睡前喝上一两品脱红酒。要叫人睡着，没有比它更灵的。”
+「是啊，可怜的卡拉米！」卡登先生眨着眼应和。「出于纯粹的同情，我刚才正提议，睡前喝上一两品脱红酒。要叫人睡着，没有比它更灵的。」
 
 ===Original===
 Mrs. Aldwinkle turned her bright blue eyes on Calamy, smiled her sweetest and most piercing smile. “Do come,” she said. “Do.” She extended her hand in a clumsy and inexpressive gesture. “And you, Hovenden,” she added, almost despairingly.
@@ -1360,11 +1360,11 @@ Hovenden looked uncomfortably from Mr. Cardan to Calamy, hoping that one or othe
 “We shan’t be long,” said Calamy. “The time to drink a glass of wine, that’s all. I’m not a bit tired, you know. And Cardan’s suggestion of Chianti is very tempting.”
 
 ===Chinese===
-奥尔德温克尔太太把那双亮蓝的眼睛转向卡拉米，绽出她最甜美也最扎人的微笑。“一定要来，”她说。“一定。”她伸出手，做了个笨拙而不达意的姿势。“还有你，霍文登，”她几乎是绝望地补了一句。
+奥尔德温克尔太太把那双亮蓝的眼睛转向卡拉米，绽出她最甜美也最扎人的微笑。「一定要来，」她说。「一定。」她伸出手，做了个笨拙而不达意的姿势。「还有你，霍文登，」她几乎是绝望地补了一句。
 
 霍文登不自在地从卡登先生望到卡拉米，巴望着他们哪个替他应一声。
 
-“我们不会久留的，”卡拉来说。“喝杯酒的工夫，仅此而已。您知道，我一点儿也不累。何况卡登提议的基安蒂很诱人。”
+「我们不会久留的，」卡拉米说。「喝杯酒的工夫，仅此而已。您知道，我一点儿也不累。何况卡登提议的基安蒂很诱人。」
 
 ===Original===
 “Ah well,” said Mrs. Aldwinkle, “if you prefer a glass of wine…” She turned away with a sad indignation and rustled off towards the door, sweeping the tiled floor with the train of her velvet dress. Mr. Falx and Miss Thriplow, who had been lingering impatiently near the door, drew back in order that she might make her exit in full majesty. With a face that looked very gravely out of the little window in her bell of copper hair, Irene followed. The door closed behind them.
@@ -1374,11 +1374,11 @@ Calamy turned to Mr. Cardan. “If I prefer a glass of wine?” he repeated on a
 “Ah, but then you don’t know Lilian as well as I do,” said Mr. Cardan. “And now, let’s go and hunt out that flask and some glasses in the dining-room.”
 
 ===Chinese===
-“唉，好吧，”奥尔德温克尔太太说，“既然您更想要一杯酒……”她带着悲哀的愤懑转过身去，窸窸窣窣朝门口走去，天鹅绒长裙的裙裾扫过瓷砖地面。一直不耐烦地守在门边的法尔克斯先生和思里普洛小姐退开身子，好让她风风光光、威仪十足地退场。艾琳跟在后面，一张脸从她那头铜钟形红发的钟形小窗里极其庄重地朝外望着。门在他们身后合上了。
+「唉，好吧，」奥尔德温克尔太太说，「既然您更想要一杯酒……」她带着悲哀的愤懑转过身去，窸窸窣窣朝门口走去，天鹅绒长裙的裙裾扫过瓷砖地面。一直不耐烦地守在门边的法尔克斯先生和思里普洛小姐退开身子，好让她风风光光、威仪十足地退场。艾琳跟在后面，一张脸从她那头铜钟形红发的钟形小窗里极其庄重地朝外望着。门在他们身后合上了。
 
-卡拉米转向卡登先生。“既然我更想要一杯酒？”他把这话带着疑问的调子学了一遍。“更想要——比起什么来？她说得倒好像我不得不在她同一品脱基安蒂之间做一次重大而永恒的抉择——而我还挑了基安蒂。这超出我的理解力了。”
+卡拉米转向卡登先生。「既然我更想要一杯酒？」他把这话带着疑问的调子学了一遍。「更想要——比起什么来？她说得倒好像我不得不在她同一品脱基安蒂之间做一次重大而永恒的抉择——而我还挑了基安蒂。这超出我的理解力了。」
 
-“啊，可您对莉莲的了解就不如我了，”卡登先生说。“行了，咱们去饭厅把那瓶酒和几只杯子找出来吧。”
+「啊，可您对莉莲的了解就不如我了，」卡登先生说。「行了，咱们去饭厅把那瓶酒和几只杯子找出来吧。」
 
 ===Original===
 Halfway up the stairs—they were a grand and solemn flight loping gradually upwards under a slanting tunnel of barrel vaulting—Mrs. Aldwinkle paused. “I always think of them,” she said ecstatically, “going up, coming down. Such a spectacle!”
@@ -1390,13 +1390,13 @@ Halfway up the stairs—they were a grand and solemn flight loping gradually upw
 “Oh, the tyrants.”
 
 ===Chinese===
-上楼上一半——那是一段庄严气派的阶梯，在筒形拱顶的斜隧道里缓缓向上盘升——奥尔德温克尔太太停住了。“我总是想起他们，”她心醉神迷地说，“走上，走下。那样一幅景象！”
+上楼上一半——那是一段庄严气派的阶梯，在筒形拱顶的斜隧道里缓缓向上盘升——奥尔德温克尔太太停住了。「我总是想起他们，」她心醉神迷地说，「走上，走下。那样一幅景象！」
 
-“谁？”法尔克斯先生问。
+「谁？」法尔克斯先生问。
 
-“那些显赫的古人。”
+「那些显赫的古人。」
 
-“哦，暴君们。”
+「哦，暴君们。」
 
 ===Original===
 Mrs. Aldwinkle smiled pityingly. “And the poets, the scholars, the philosophers, the painters, the musicians, the beautiful women. You forget those, Mr. Falx.” She raised her hand, as though summoning their spirits from the abyss. Psychical eyes might have seen a jewelled prince with a nose like an anteater’s slowly descending between obsequious human hedges. Behind him a company of buffoons and little hunchbacked dwarfs, stepping cautiously, sidelong, from stair to stair.…
@@ -1404,9 +1404,9 @@ Mrs. Aldwinkle smiled pityingly. “And the poets, the scholars, the philosopher
 “I forget nothing,” said Mr. Falx. “But I think tyrants are too high a price to pay.”
 
 ===Chinese===
-奥尔德温克尔太太怜悯地一笑。“还有诗人、学者、哲学家、画家、音乐家、美人。这些您忘了，法尔克斯先生。”她抬起手，仿佛正把他们的英灵从深渊里唤起。灵视的眼睛兴许真能看见：一位遍体珠光宝气的亲王，长着食蚁兽般的长鼻子，在两行谄媚的人墙之间缓缓而下。他身后跟着一队弄臣和驼背的小矮子，蹑着脚，侧着身，一级楼梯一级楼梯地小心翼翼挪下来。……
+奥尔德温克尔太太怜悯地一笑。「还有诗人、学者、哲学家、画家、音乐家、美人。这些您忘了，法尔克斯先生。」她抬起手，仿佛正把他们的英灵从深渊里唤起。灵视的眼睛兴许真能看见：一位遍体珠光宝气的亲王，长着食蚁兽般的长鼻子，在两行谄媚的人墙之间缓缓而下。他身后跟着一队弄臣和驼背的小矮子，蹑着脚，侧着身，一级楼梯一级楼梯地小心翼翼挪下来。……
 
-“我什么也没忘，”法尔克斯先生说。“可我认为，暴君这个价钱太高，不值。”
+「我什么也没忘，」法尔克斯先生说。「可我认为，暴君这个价钱太高，不值。」
 
 ===Original===
 Mrs. Aldwinkle sighed and resumed her climbing. “What a queer fellow Calamy is, don’t you think?” she said, addressing herself to Miss Thriplow. Mrs. Aldwinkle, who liked discussing other people’s characters and who prided herself on her perspicacity and her psychological intuition, found almost everybody “queer,” even, when she thought it worth while discussing her, little Irene. She liked to think that everyone she knew was tremendously complicated; had strange and improbable motives for his simplest actions, was moved by huge, dark passions; cultivated secret vices; in a word, was larger than life and a good deal more interesting. “What did you think of him, Mary?”
@@ -1414,15 +1414,15 @@ Mrs. Aldwinkle sighed and resumed her climbing. “What a queer fellow Calamy is
 “Very intelligent,” thought Miss Thriplow.
 
 ===Chinese===
-奥尔德温克尔太太叹了口气，继续往上爬。“卡拉米这人真怪，您说是不是？”她对思里普洛小姐说。奥尔德温克尔太太喜欢议论旁人的性格，又为自己的眼力和心理直觉自豪，在她看来几乎人人都是「怪」的，连小艾琳——当她觉得议论她还值当的时候——也不例外。她乐于相信，她认识的每一个人都复杂得了不得；最简单的举动背后都有离奇而不可思议的动机；都被巨大而阴暗的激情驱动着；都培植着隐秘的恶习；一句话，都比生活本身更宏大，也有意思得多。“你觉得他怎么样，玛丽？”
+奥尔德温克尔太太叹了口气，继续往上爬。「卡拉米这人真怪，您说是不是？」她对思里普洛小姐说。奥尔德温克尔太太喜欢议论旁人的性格，又为自己的眼力和心理直觉自豪，在她看来几乎人人都是「怪」的，连小艾琳——当她觉得议论她还值当的时候——也不例外。她乐于相信，她认识的每一个人都复杂得了不得；最简单的举动背后都有离奇而不可思议的动机；都被巨大而阴暗的激情驱动着；都培植着隐秘的恶习；一句话，都比生活本身更宏大，也有意思得多。「你觉得他怎么样，玛丽？」
 
-“很聪明，”思里普洛小姐想。
+「很聪明，」思里普洛小姐认为。
 
 ===Original===
 “Oh, of course, of course,” Mrs. Aldwinkle agreed almost impatiently; that wasn’t anything much to talk about. “But one hears odd stories of his amorous tastes, you know.” The party halted at the door of Mrs. Aldwinkle’s room. “Perhaps that was one of the reasons,” she went on mysteriously, “why he went travelling all that time—right away from civilization.…” On such a theme a conversation might surely be almost indefinitely protracted; the moment for uttering the final, fatal good night had not yet come.
 
 ===Chinese===
-“哦，当然，当然，”奥尔德温克尔太太几乎是急不可耐地表示同意；那算不得什么可谈的。“不过，关于他在情爱上的口味，有些古怪的传闻呢，您知道。”一行人在奥尔德温克尔太太的房门前站住。“也许那正是原因之一，”她神秘兮兮地接着说，“为什么他那一阵子一直在外头旅行——远远躲开文明……”这样的题目，一场谈话几乎肯定可以无限期地拖下去；道出那最后、致命的晚安的时刻，还没有到来。
+「哦，当然，当然，」奥尔德温克尔太太几乎是急不可耐地表示同意；那算不得什么可谈的。「不过，关于他在情爱上的口味，有些古怪的传闻呢，您知道。」一行人在奥尔德温克尔太太的房门前站住。「也许那正是原因之一，」她神秘兮兮地接着说，「为什么他那一阵子一直在外头旅行——远远躲开文明……」这样的题目，一场谈话几乎肯定可以无限期地拖下去；道出那最后、致命的晚安的时刻，还没有到来。
 
 ===Original===
 Downstairs in the great saloon the three men were sitting over their red wine. Mr. Cardan had already twice refilled his glass. Calamy was within sight of the bottom of his first tumbler; young Lord Hovenden’s was still more than half full. He was not a very accomplished drinker and was afraid of being sick if he swallowed too much of this young and generous brew.
@@ -1442,15 +1442,15 @@ Young Lord Hovenden laughed in a very ventriloquial, man-of-the-worldly fashion.
 ===Chinese===
 楼下大厅里，三个男人正围着一瓶红酒坐着。卡登先生已经续过两回杯。卡拉米第一杯已望得见底；年轻的霍文登勋爵那杯还剩一大半。他不是个有造诣的酒客，生怕这种年轻气盛的烈酿喝多了会吐。
 
-“厌倦，你就是厌倦了。就这么回事，”卡登先生正说着。他从杯口上边望着卡拉米，又呷了一口，仿佛是祝他健康。“您近来没遇上一个中意的人；就这么点事。当然喽，除非是胆管里犯了卡他。”
+「厌倦，你就是厌倦了。就这么回事，」卡登先生正说着。他从杯口上边望着卡拉米，又呷了一口，仿佛是祝他健康。「您近来没遇上一个中意的人；就这么点事。当然喽，除非是胆管里犯了卡他。」
 
-“都不是，”卡拉米微笑着说。
+「都不是，」卡拉米微笑着说。
 
-“再不然，就是头一个大关年到了。您该不会碰巧是三十五岁吧？五七三十五——顶顶凶险的年纪。不过还没有六十三那么严重。那才是大关年。”卡登先生摇摇头。“感谢上帝，我熬过了它，没死，没入罗马公教，也没结婚。感谢上帝；可您呢？”
+「再不然，就是头一个大关年到了。您该不会碰巧是三十五岁吧？五七三十五——顶顶凶险的年纪。不过还没有六十三那么严重。那才是大关年。」卡登先生摇摇头。「感谢上帝，我熬过了它，没死，没入罗马公教，也没结婚。感谢上帝；可您呢？」
 
-“我三十三，”卡拉米说。
+「我三十三，」卡拉米说。
 
-“毫无凶险的年纪。那就只是厌倦。您会遇上什么小小的销魂，全部兴致就都回来了。”
+「毫无凶险的年纪。那就只是厌倦。您会遇上什么小小的销魂，全部兴致就都回来了。」
 
 年轻的霍文登勋爵笑起来，那笑法很有点腹语家的、老于世故的派头。
 
@@ -1462,9 +1462,9 @@ Calamy shook his head. “But I don’t really want it to return,” he said. �
 Lord Hovenden nodded and took a sip of wine to show that he entirely agreed with the last speaker.
 
 ===Chinese===
-卡拉米摇摇头。“可我实在不想要它回来，”他说。“我不想再折服于任何小小的销魂。太蠢了；太孩子气了。我从前一向认为，做一个 *homme à bonnes fortunes*（走桃花运的男人）颇有几分可敬、可羡。唐璜在文学里占着一个尊贵的席位；卡萨诺瓦得意洋洋地夸耀自己的成功，也被视为天经地义。我接受了流俗之见，于是每逢情场得意——而我这一向走运得叫人叹惋——便越发觉得自己了不起。”
+卡拉米摇摇头。「可我实在不想要它回来，」他说。「我不想再折服于任何小小的销魂。太蠢了；太孩子气了。我从前一向认为，做一个 *homme à bonnes fortunes*（走桃花运的男人）颇有几分可敬、可羡。唐璜在文学里占着一个尊贵的席位；卡萨诺瓦得意洋洋地夸耀自己的成功，也被视为天经地义。我接受了流俗之见，于是每逢情场得意——而我这一向走运得叫人叹惋——便越发觉得自己了不起。」
 
-“咱们谁没有这么想过，”卡登先生说。“这是个可以原谅的弱点。”
+「咱们谁没有这么想过，」卡登先生说。「这是个可以原谅的弱点。」
 
 霍文登勋爵点点头，呷了一口酒，表明自己完全赞成刚才发言的这位。
 
@@ -1473,7 +1473,7 @@ Lord Hovenden nodded and took a sip of wine to show that he entirely agreed with
 “Pardonable, no doubt,” said Calamy. “But when one comes to think it over, not very reasonable. For, after all, there’s nothing really to be very proud of, there’s nothing very much to boast about. Consider first of all the other heroes who have had the same sort of successes—more notable, very probably, and more numerous than one’s own. Consider them. What do you see? Rows of insolent grooms and pugilists; leather-faced ruffians and disgusting old satyrs; louts with curly hair and no brains, and cunning little pimps like weasels; soft-palmed young epicenes and hairy gladiators—a vast army composed of the most odious specimens of humanity. Is one to be proud of belonging to their numbers?”
 
 ===Chinese===
-“可以原谅，无疑，”卡拉米说。“可是细想起来，并不很有道理。因为，说到底，这里头实在没有什么真值得骄傲的，没有什么可夸耀的。先想想取得过同类战绩的其他英雄们吧——很可能比您更赫赫，也更多。想想他们。您看见什么？一排排趾高气扬的马夫和拳击手；皮革脸的恶棍和恶心老迈的色鬼；卷头发没脑子的粗坯，黄鼠狼一样奸滑的小拉皮条的；手掌软嫩的脂粉气少年和多毛的角斗士——一支由人类最可憎的标本组成的大军。跻身他们的行列，难道值得骄傲么？”
+「可以原谅，无疑，」卡拉米说。「可是细想起来，并不很有道理。因为，说到底，这里头实在没有什么真值得骄傲的，没有什么可夸耀的。先想想取得过同类战绩的其他英雄们吧——很可能比您更赫赫，也更多。想想他们。您看见什么？一排排趾高气扬的马夫和拳击手；皮革脸的恶棍和恶心老迈的色鬼；卷头发没脑子的粗坯，黄鼠狼一样奸滑的小拉皮条的；手掌软嫩的脂粉气少年和多毛的角斗士——一支由人类最可憎的标本组成的大军。跻身他们的行列，难道值得骄傲么？」
 
 ===Original===
 “Why not?” asked Mr. Cardan. “One should always thank God for whatever native talents one possesses. If your talent happens to lie in the direction of higher mathematics, praise God; and if in the direction of seduction, praise God just the same. And thanking God, when one comes to examine the process a little closely, is very much the same as boasting or being proud. I see no harm in boasting a little of one’s Casanovesque capacities. You young men are always so damned intolerant. You won’t allow anyone to go to heaven, or hell, or nowhere, whichever the case may be, by any road except the one you happen to approve of.… You should take a leaf out of the Indians’ book. The Indians calculate that there are eighty-four thousand different types of human beings, each with its own way of getting through life. They probably underestimate.”
@@ -1487,15 +1487,15 @@ Calamy laughed. “I only speak for my type,” he said.
 “Proceed,” said Mr. Cardan, refilling his glass.
 
 ===Chinese===
-“为什么不呢？”卡登先生问。“人有什么天生才能，都该感谢上帝。您的才能碰巧偏在高等数学，赞美上帝；偏在勾引这一道，也一样赞美上帝。而细细推敲起来，感谢上帝这个举动，同自夸和骄傲本来是一回事。为自己那点卡萨诺瓦式的本领稍稍吹嘘一下，我看没什么害处。你们这些年轻人，总是那么该死地不宽容。谁也不许上天堂，不许下地狱，也不许哪儿都不去——不管案情是哪一种——除非走你们恰好认可的那条路。……你们该学学印度人的样。印度人算出来，人有八万四千种，各有各的过活的路子。这八成还是低估了呢。”
+「为什么不呢？」卡登先生问。「人有什么天生才能，都该感谢上帝。您的才能碰巧偏在高等数学，赞美上帝；偏在勾引这一道，也一样赞美上帝。而细细推敲起来，感谢上帝这个举动，同自夸和骄傲本来是一回事。为自己那点卡萨诺瓦式的本领稍稍吹嘘一下，我看没什么害处。你们这些年轻人，总是那么该死地不宽容。谁也不许上天堂，不许下地狱，也不许哪儿都不去——不管案情是哪一种——除非走你们恰好认可的那条路。……你们该学学印度人的样。印度人算出来，人有八万四千种，各有各的过活的路子。这八成还是低估了呢。」
 
-卡拉米笑了。“我只替我这一种人说话，”他说。
+卡拉米笑了。「我只替我这一种人说话，」他说。
 
-“霍文登和我替我们那一种，”卡登先生说。“是不是，霍文登？”
+「霍文登和我替我们那一种，」卡登先生说。「是不是，霍文登？」
 
-“哦，是。是啊，当然，”霍文登勋爵答道；不知怎么，他脸红了。
+「哦，是。是啊，当然，」霍文登勋爵答道；不知怎么，他脸红了。
 
-“接着说，”卡登先生说着，又斟满一杯。
+「接着说，」卡登先生说着，又斟满一杯。
 
 ===Original===
 “Well then,” Calamy went on, “belonging to the species I do belong to, I can’t take much satisfaction in these successes. The more so when I consider their nature. For either you’re in love with the woman or you aren’t; either you’re carried away by your inflamed imagination (for, after all, the person you’re really violently in love with is always your own invention and the wildest of fancies) or by your senses and your intellectual curiosity. If you aren’t in love, it’s a mere experiment in applied physiology, with a few psychological investigations thrown in to make it a little more interesting. But if you are, it means that you become enslaved, involved, dependent on another human being in a way that’s positively disgraceful, and the more disgraceful the more there is in you to be enslaved and involved.”
@@ -1518,22 +1518,22 @@ But Lord Hovenden was silently of opinion that Browning was quite right. He thou
 “Well, to tell the truth,” Mr. Cardan admitted, closing his winking eye a little further, “I secretly agree with you about that. I’m not really as entirely tolerant as I should like to be.”
 
 ===Chinese===
-“那么好吧，”卡拉米接着说，“既然我属于我确实属于的这一物种，这些成功便给不了我多少满足。何况再一考虑它们的性质。因为，你要么爱那个女人，要么不爱；你要么被你发炎的想象力卷走（因为，说到底，你狂热爱恋着的那个对象，从来是你自己的发明，是天字第一号的奇想），要么被你的感官和你智性上的好奇心卷走。你若不爱，那不过是一场应用生理学的实验，外加几项心理学考察，好叫它有趣一点。你若爱，那就意味着你沦为奴隶、被缠住、依附于另一个人，依附得实在不体面——而且你身上可供奴役、可供纠缠的东西越多，就越不体面。”
+「那么好吧，」卡拉米接着说，「既然我属于我确实属于的这一物种，这些成功便给不了我多少满足。何况再一考虑它们的性质。因为，你要么爱那个女人，要么不爱；你要么被你发炎的想象力卷走（因为，说到底，你狂热爱恋着的那个对象，从来是你自己的发明，是天字第一号的奇想），要么被你的感官和你智性上的好奇心卷走。你若不爱，那不过是一场应用生理学的实验，外加几项心理学考察，好叫它有趣一点。你若爱，那就意味着你沦为奴隶、被缠住、依附于另一个人，依附得实在不体面——而且你身上可供奴役、可供纠缠的东西越多，就越不体面。」
 
-“布朗宁可不这么看，”卡登先生说。
+「布朗宁可不这么看，」卡登先生说。
 
 > 远处的那个女人，人生在世
 > 唯一的用处，就是把她得到。
 
-“布朗宁是个傻瓜，”卡拉米说。
+「布朗宁是个傻瓜，」卡拉米说。
 
 可霍文登勋爵心里默默认为，布朗宁说得再对不过。他想起艾琳的脸，从那口铜钟的小窗里朝外望着的那张脸。
 
-“布朗宁属于另一个物种，”卡登先生更正道。
+「布朗宁属于另一个物种，」卡登先生更正道。
 
-“一个愚蠢的物种，我坚持认为，”卡拉米说。
+「一个愚蠢的物种，我坚持认为，」卡拉米说。
 
-“说实话，”卡登先生承认，把那只眨缝眼又眯拢了些，“这一点上我暗自是同意您的。我并不真有自己希望的那样彻底宽容。”
+「说实话，」卡登先生承认，把那只眨缝眼又眯拢了些，「这一点上我暗自是同意您的。我并不真有自己希望的那样彻底宽容。」
 
 ===Original===
 Calamy was frowning pensively over his own affairs, and without discussing the greater or less degree of Mr. Cardan’s tolerance he went on. “The question is, at the end of it all: what’s the way out? what’s to be done about it? For it’s obvious, as you say, that the little ravishments will turn up again. And appetite grows with fasting. And philosophy, which knows very well how to deal with past and future temptations, always seems to break down before the present, the immediate ones.”
@@ -1551,19 +1551,19 @@ Calamy was frowning pensively over his own affairs, and without discussing the g
 Calamy laughed, rather mournfully. “That’s true,” he said. “But at the same time the sports begin to seem rather an outrage on one’s human dignity. Rather immoral, I would say, if the word weren’t so absurd.”
 
 ===Chinese===
-卡拉米正愁思着自己的心事，眉头微蹙；对卡登先生宽容程度的高下深浅，他不置一词，径直说了下去。“问题是，到头来：出路在哪里？拿它怎么办？因为很显然，正如您说的，那些小小的销魂还会再来。而胃口是越斋戒越大。哲学对付过去的和未来的诱惑自有一套好本事，可一到眼前的、当场的诱惑跟前，就总吃败仗。”
+卡拉米正愁思着自己的心事，眉头微蹙；对卡登先生宽容程度的高下深浅，他不置一词，径直说了下去。「问题是，到头来：出路在哪里？拿它怎么办？因为很显然，正如您说的，那些小小的销魂还会再来。而胃口是越斋戒越大。哲学对付过去的和未来的诱惑自有一套好本事，可一到眼前的、当场的诱惑跟前，就总吃败仗。」
 
-“幸亏如此，”卡登先生说。“因为，说到底，还有比这更好的室内运动么？对我坦白；*有*么？”
+「幸亏如此，」卡登先生说。「因为，说到底，还有比这更好的室内运动么？对我坦白；*有*么？」
 
-“大概没有，”卡拉米说；年轻的霍文登勋爵对卡登先生最后这句俏皮话笑了笑，却笑得不起劲，在觉得有趣和觉得骇然之间痛苦地举棋不定。“可问题在于，一个明白人，难道没有比室内运动——哪怕是最好的室内运动——更好的营生么？”
+「大概没有，」卡拉米说；年轻的霍文登勋爵对卡登先生最后这句俏皮话笑了笑，却笑得不起劲，在觉得有趣和觉得骇然之间痛苦地举棋不定。「可问题在于，一个明白人，难道没有比室内运动——哪怕是最好的室内运动——更好的营生么？」
 
-“没有，”卡登先生决然说。
+「没有，」卡登先生决然说。
 
-“对您来说，也许没有。可依我看，”卡拉米接着说，“我对运动，无论室内还是户外，都开始腻了。我想找一件更严肃的营生。”
+「对您来说，也许没有。可依我看，」卡拉米接着说，「我对运动，无论室内还是户外，都开始腻了。我想找一件更严肃的营生。」
 
-“说来容易做来难。”卡登先生摇摇头。“咱们这个物种的成员，要找一件显得完全严肃的营生，可太难了。呃？”
+「说来容易做来难。」卡登先生摇摇头。「咱们这个物种的成员，要找一件显得完全严肃的营生，可太难了。呃？」
 
-卡拉米笑了，笑得颇凄然。“这话不假，”他说。“可与此同时，这些运动开始显得是对人的人格尊严的冒犯了。颇不道德，我要说——倘若『道德』这个词不是这么荒唐的话。”
+卡拉米笑了，笑得颇凄然。「这话不假，」他说。「可与此同时，这些运动开始显得是对人的人格尊严的冒犯了。颇不道德，我要说——倘若『道德』这个词不是这么荒唐的话。」
 
 ===Original===
 “Not at all absurd, I assure you, when used as you use it.” Mr. Cardan twinkled more and more genially over the top of his glass. “As long as you don’t talk about moral laws and all that sort of thing there’s no absurdity. For, it’s obvious, there are no moral laws. There are social customs on the one hand, and there are individuals with their individual feelings and moral reactions on the other. What’s immoral in one man may not matter in another. Almost nothing, for example, is immoral for me. Positively, you know, I can do anything and yet remain respectable in my own eyes, and in the eyes of others not merely wonderfully decent, but even noble.
@@ -1582,14 +1582,14 @@ Calamy laughed, rather mournfully. “That’s true,” he said. “But at the s
 I won’t bore you with the rest of this epitaph which I composed for myself some little time ago. Suffice to say that I point out in the two subsequent stanzas that these things availed absolutely nothing and that, *malgré tout*, I remained the honest, sober, pure and high-minded man that everyone always instinctively recognizes me to be.” Mr. Cardan emptied his glass and reached out once more for the fiasco.
 
 ===Chinese===
-“一点也不荒唐，我向您保证，只要您照您这么用法去用它。”卡登先生从杯口上边越来越和气地眨着眼。“只要您不谈什么道德律和那一套劳什子，就没有荒唐可言。因为，很显然，压根儿没有道德律这种东西。一边是社会的习俗，另一边是一个个的人，各有各的情感和道德反应。在这个人身上不道德的事，在那个人身上也许无关紧要。比如说，几乎没有什么事对我是罪恶的。千真万确，您知道，我干什么都使得，而在我自己眼里依然体面，在别人眼里不但好得惊人，简直高贵。
+「一点也不荒唐，我向您保证，只要您照您这么用法去用它。」卡登先生从杯口上边越来越和气地眨着眼。「只要您不谈什么道德律和那一套劳什子，就没有荒唐可言。因为，很显然，压根儿没有道德律这种东西。一边是社会的习俗，另一边是一个个的人，各有各的情感和道德反应。在这个人身上不道德的事，在那个人身上也许无关紧要。比如说，几乎没有什么事对我是罪恶的。千真万确，您知道，我干什么都使得，而在我自己眼里依然体面，在别人眼里不但好得惊人，简直高贵。
 
 > 啊，灌了铅的骰子又有何用？
 > 啊，一桶桶的酒又有何益？
 > 无论哪种软弱，哪种恶行？
 > 汤姆·卡登，样样都归你。
 
-这墓志铭是我前些时给自己做的，余下的部分就不拿它烦你们了。只消说一句：在后面两节里我指出了，这些东西统统毫无用处，而我 *malgré tout*（尽管如此）依旧是那个诚实、清醒、纯洁、高尚的人——人人凭本能一眼就认得出的那个人。”卡登先生喝干杯中酒，又伸手去够那只酒瓶。
+这墓志铭是我前些时给自己做的，余下的部分就不拿它烦你们了。只消说一句：在后面两节里我指出了，这些东西统统毫无用处，而我 *malgré tout*（尽管如此）依旧是那个诚实、清醒、纯洁、高尚的人——人人凭本能一眼就认得出的那个人。」卡登先生喝干杯中酒，又伸手去够那只酒瓶。
 
 ===Original===
 “You’re fortunate,” said Calamy. “It’s not all of us whose personalities have such a natural odour of sanctity that they can disinfect our septic actions and render them morally harmless. When I do something stupid or dirty I can’t help feeling that it is stupid or dirty. My soul lacks virtues to make it wise or clean. And I can’t dissociate myself from what I do. I wish I could. One does such a devilish number of stupid things. Things one doesn’t want to do. If only one could be a hedonist and only do what was pleasant! But to be a hedonist one must be wholly rational; there’s no such thing as a genuine hedonist, there never has been. Instead of doing what one wants to do or what would give one pleasure, one drifts through existence doing exactly the opposite, most of the time—doing what one has no desire to do, following insane promptings that lead one, fully conscious, into every sort of discomfort, misery, boredom and remorse. Sometimes,” Calamy went on, sighing, “I positively regret the time I spent in the army during the war. Then, at any rate, there was no question of doing what one liked; there was no liberty, no choice. One did what one was told and that was all. Now I’m free; I have every opportunity for doing exactly what I like—and I consistently do what I don’t like.”
@@ -1599,11 +1599,11 @@ I won’t bore you with the rest of this epitaph which I composed for myself som
 Calamy shrugged his shoulders. “Not exactly,” he said. “I suppose I should say reading, and satisfying my curiosity about things, and thinking. But about what, I don’t feel perfectly certain. I don’t like running after women, I don’t like wasting my time in futile social intercourse, or in the pursuit of what is technically known as pleasure. And yet for some reason and quite against my will I find myself passing the greater part of my time immersed in precisely these occupations. It’s an obscure kind of insanity.”
 
 ===Chinese===
-“您真有福，”卡拉米说。“不是每个人的品性都天然带着一股圣洁的气味，能给我们的化脓的行径消消毒、叫它们在道德上无害。我做了蠢事或脏事，就忍不住觉得它蠢、觉得它脏。我的灵魂缺少使它聪明、使它干净的美德。而我没办法同我做的事一刀两断。但愿能够。人做的蠢事多得吓人。净是些不想做的事。人要是能做个享乐主义者，只做愉快的事，该多好！可要做享乐主义者，就得全然理性；世上没有真正的享乐主义者，从来没有过。人不去做想做的事、不去做会带来快乐的事，反而在生存里随波逐流，大半时间做的恰恰相反——做毫无兴致做的事，追随疯狂的驱策，心知肚明地走进各式各样的不适、悲惨、无聊和悔恨。”卡拉米叹了口气，接着说，“有时我当真惋惜起战争年代在军队里度过的那段时光。那时候至少谈不上做自己喜欢的事；没有自由，没有选择。叫你做什么你就做什么，仅此而已。如今我自由了；做什么喜欢的，机会要多少有多少——而我偏偏一以贯之地做我不喜欢的。”
+「您真有福，」卡拉米说。「不是每个人的品性都天然带着一股圣洁的气味，能给我们的化脓的行径消消毒、叫它们在道德上无害。我做了蠢事或脏事，就忍不住觉得它蠢、觉得它脏。我的灵魂缺少使它聪明、使它干净的美德。而我没办法同我做的事一刀两断。但愿能够。人做的蠢事多得吓人。净是些不想做的事。人要是能做个享乐主义者，只做愉快的事，该多好！可要做享乐主义者，就得全然理性；世上没有真正的享乐主义者，从来没有过。人不去做想做的事、不去做会带来快乐的事，反而在生存里随波逐流，大半时间做的恰恰相反——做毫无兴致做的事，追随疯狂的驱策，心知肚明地走进各式各样的不适、悲惨、无聊和悔恨。」卡拉米叹了口气，接着说，「有时我当真惋惜起战争年代在军队里度过的那段时光。那时候至少谈不上做自己喜欢的事；没有自由，没有选择。叫你做什么你就做什么，仅此而已。如今我自由了；做什么喜欢的，机会要多少有多少——而我偏偏一以贯之地做我不喜欢的。」
 
-“可您确切地知道自己喜欢什么吗？”卡登先生问。
+「可您确切地知道自己喜欢什么吗？」卡登先生问。
 
-卡拉米耸耸肩。“不确切，”他说。“我想我该说是读书，是满足自己对万事万物的好奇，是思考。可思考什么，我没有十足把握。我不喜欢追女人，不喜欢把时间浪费在无益的社交应酬上，浪费在追求那种术语上所谓『快乐』的东西上。可不知为什么，又完全违背我的意愿，我发现自己把大部分时间恰恰泡在这些营生里。这是一种说不清道不明的疯狂。”
+卡拉米耸耸肩。「不确切，」他说。「我想我该说是读书，是满足自己对万事万物的好奇，是思考。可思考什么，我没有十足把握。我不喜欢追女人，不喜欢把时间浪费在无益的社交应酬上，浪费在追求那种术语上所谓『快乐』的东西上。可不知为什么，又完全违背我的意愿，我发现自己把大部分时间恰恰泡在这些营生里。这是一种说不清道不明的疯狂。」
 
 ===Original===
 Young Lord Hovenden, who knew that he liked dancing and desired Irene Aldwinkle more than anything in the world, found all this a little incomprehensible. “I can’t see what vere is to prevent a man from doing what he wants to do. Except,” he qualified, remembering the teaching of Mr. Falx, “economic necessity.”
@@ -1617,15 +1617,15 @@ Young Lord Hovenden, who knew that he liked dancing and desired Irene Aldwinkle 
 Calamy laughed. “You’re perfectly right,” he said, and drained his glass. “Shouldn’t we think of going to bed?”
 
 ===Chinese===
-年轻的霍文登勋爵——他知道自己喜欢跳舞，天下最想要的就是艾琳·奥尔德温克尔——觉得这一切有点费解。“我看不出素什么能拦住一个人，叫人做不成自己想做的事。除素，”他想起法尔克斯先生的教导，补上一条限定，“经济上的必需。”
+年轻的霍文登勋爵——他知道自己喜欢跳舞，天下最想要的就是艾琳·奥尔德温克尔——觉得这一切有点费解。「我看不出素什么能拦住一个人，叫人做不成自己想做的事。除素，」他想起法尔克斯先生的教导，补上一条限定，「经济上的必需。」
 
-“还有他自己，”卡登先生补充道。
+「还有他自己，」卡登先生补充道。
 
-“而最叫人丧气的，”卡拉米不理会这插话，接着说，“是那种感觉：人将永远这样下去，怎么下力气都拦不住。有时我希望自己并非身在外在的自由里。因为那样我至少还有个可咒骂的物件，怪它挡我的路，而不必是我自己。真的，千真万确，有时我希望自己是个挖沟的苦力。”
+「而最叫人丧气的，」卡拉米不理会这插话，接着说，「是那种感觉：人将永远这样下去，怎么下力气都拦不住。有时我希望自己并非身在外在的自由里。因为那样我至少还有个可咒骂的物件，怪它挡我的路，而不必是我自己。真的，千真万确，有时我希望自己是个挖沟的苦力。」
 
-“您要是真当过，就不会这么想了，”霍文登勋爵说，语气庄重，一副深知就里、仿佛亲身经历过的神气。
+「您要是真当过，就不会这么想了，」霍文登勋爵说，语气庄重，一副深知就里、仿佛亲身经历过的神气。
 
-卡拉米笑了。“您说得再对不过，”他说，把杯中残酒喝干。“咱们是不是该想着上床了？”
+卡拉米笑了。「您说得再对不过，」他说，把杯中残酒喝干。「咱们是不是该想着上床了？」
 
 ### VIII / VIII
 
@@ -1655,7 +1655,7 @@ Tonight Mrs. Aldwinkle was in a rather gloomy, complaining mood.
 ===Chinese===
 今夜奥尔德温克尔太太的心绪相当阴郁，怨气冲冲。
 
-“我老了，”她叹着气说，睁眼朝镜子里自己的映像看了一眼。那映像并不否认这句话。“可我一直觉得自己这么年轻。”
+「我老了，」她叹着气说，睁眼朝镜子里自己的映像看了一眼。那映像并不否认这句话。「可我一直觉得自己这么年轻。」
 
 ===Original===
 “That’s what really matters,” Irene declared. “And besides, it’s nonsense; you’re not old; you don’t look old.” In Irene’s eyes, moreover, she really didn’t look old.
@@ -1663,9 +1663,9 @@ Tonight Mrs. Aldwinkle was in a rather gloomy, complaining mood.
 “People don’t like one any more when one gets old,” Mrs. Aldwinkle continued. “Friends are terribly faithless. They fall away.” She sighed. “When I think of all the friends…” She left the sentence unfinished.
 
 ===Chinese===
-“要紧的正是这个，”艾琳断言。“再说，这是胡说；您不老；您看上去也不老。”何况在艾琳眼里，她看上去确实不老。
+「要紧的正是这个，」艾琳断言。「再说，这是胡说；您不老；您看上去也不老。」何况在艾琳眼里，她看上去确实不老。
 
-“人一老，人家就不喜欢你了，”奥尔德温克尔太太接着说。“朋友们薄情得很。一个个都散了。”她叹了口气。“我一想起那些朋友……”话到半截，她没说下去。
+「人一老，人家就不喜欢你了，」奥尔德温克尔太太接着说。「朋友们薄情得很。一个个都散了。」她叹了口气。「我一想起那些朋友……」话到半截，她没说下去。
 
 ===Original===
 All her life long Mrs. Aldwinkle had had a peculiar genius for breaking with her friends and lovers. Mr. Cardan was almost the sole survivor from an earlier generation of friends. From all the rest she had parted, and she had parted with a light heart. It had seemed easy to her, when she was younger, to make new friends in place of the old. Potential friends, she thought, were to be found everywhere, every day. But now she was beginning to doubt whether the supply was, after all, so inexhaustible as she had once supposed. People of her own age, she found, were already set fast in the little social worlds they had made for themselves. And people of the younger generation seemed to find it hard to believe that she felt, in her heart, just as young as they did. They mostly treated her with the rather distant politeness which one accords to a stranger and an elder person.
@@ -1683,13 +1683,13 @@ Irene bent over and, for all answer, kissed her on the forehead. Mrs. Aldwinkle 
 “If only everybody were like my little Irene!” Mrs. Aldwinkle let her head fall forward and once more closed her eyes. There was a silence. “What are you sighing about in that heartbreaking way?” she suddenly asked.
 
 ===Chinese===
-“我看这些人可恶，”艾琳说，手里那把发刷格外用力地扫了一下，好强调她的义愤。
+「我看这些人可恶，」艾琳说，手里那把发刷格外用力地扫了一下，好强调她的义愤。
 
-“你不会薄情吧？”奥尔德温克尔太太问。
+「你不会薄情吧？」奥尔德温克尔太太问。
 
 艾琳俯下身去，算作全部回答，在她额头上吻了一下。奥尔德温克尔太太睁开那双亮闪闪的蓝眼睛，仰望着她，同时绽出那个海妖式的微笑——在艾琳眼里，它至今魅力不减当年。
 
-“要是人人都像我的小艾琳就好了！”奥尔德温克尔太太让头往前一垂，重新阖上眼。一阵沉默。“你叹那么令人心碎的气做什么？”她突然问。
+「要是人人都像我的小艾琳就好了！」奥尔德温克尔太太让头往前一垂，重新阖上眼。一阵沉默。「你叹那么令人心碎的气做什么？」她突然问。
 
 ===Original===
 Irene’s blush ran tingling up into her temples and disappeared under the copper-coloured fringe. “Oh, nothing,” she said, with an off-handedness that expressed the depth of her guilty embarrassment. That deep intake of breath, that brief and passionate expiry were not the components of a sigh. She had been yawning with her mouth shut.
@@ -1697,9 +1697,9 @@ Irene’s blush ran tingling up into her temples and disappeared under the coppe
 But Mrs. Aldwinkle, with her bias towards the romantic, did not suspect the truth. “Nothing, indeed!” she echoed incredulously. “Why, it was the noise of the wind blowing through the cracks of a broken heart. I never heard such a sigh.” She looked at the reflection of Irene’s face in the mirror. “And you’re blushing like a peony. What is it?”
 
 ===Chinese===
-艾琳的红晕麻酥酥地爬上太阳穴，消失在那圈铜色的刘海底下。“哦，没什么，”她说，那份漫不经心正泄露了她愧疚窘迫之深。那深深的一口气，那短促而热烈的一呼，并不是叹息的组成部分。她是闭着嘴在打呵欠。
+艾琳的红晕麻酥酥地爬上太阳穴，消失在那圈铜色的刘海底下。「哦，没什么，」她说，那份漫不经心正泄露了她愧疚窘迫之深。那深深的一口气，那短促而热烈的一呼，并不是叹息的组成部分。她是闭着嘴在打呵欠。
 
-可奥尔德温克尔太太偏向浪漫一路，压根儿没想到真相。“没什么，真是！”她不置信地学了一遍。“嘿，那分明是风吹过一颗破碎的心上的裂缝的声音。我从没听见过这样的叹息。”她望着镜子里艾琳的脸。“你还脸红得像朵芍药。到底是怎么回事？”
+可奥尔德温克尔太太偏向浪漫一路，压根儿没想到真相。「没什么，真是！」她不置信地学了一遍。「嘿，那分明是风吹过一颗破碎的心上的裂缝的声音。我从没听见过这样的叹息。」她望着镜子里艾琳的脸。「你还脸红得像朵芍药。到底是怎么回事？」
 
 ===Original===
 “But it’s nothing, I tell you,” Irene declared, speaking almost in a tone of irritation. She was annoyed with herself for having yawned so ineptly and blushed so pointlessly, rather than with her aunt. She immersed herself more than ever deeply in her brushing, hoping and praying that Mrs. Aldwinkle would drop the subject.
@@ -1707,9 +1707,9 @@ But Mrs. Aldwinkle, with her bias towards the romantic, did not suspect the trut
 But Mrs. Aldwinkle was implacable in her tactlessness. “I never heard anything that sounded so lovesick,” she said, smiling archly into the looking-glass. Mrs. Aldwinkle’s humorous sallies had a way of falling ponderously, like bludgeon strokes, on the objects of her raillery. One never knew, when she was being sprightly, whether to feel sorrier for the victim or for Mrs. Aldwinkle herself. For though the victim might get hard knocks, the spectacle of Mrs. Aldwinkle laboriously exerting herself to deliver them was sadly ludicrous; one wished, for her sake, for the sake of the whole human race, that she would desist. But she never did. Mrs. Aldwinkle always carried all her jokes to the foreseen end, and generally far further than was foreseeable by anyone less ponderously minded than herself. “It was like a whale sighing!” she went on with a frightful playfulness. “It must be a grand passion of the largest size. Who is it? Who is it?” She raised her eyebrows, she smiled with what seemed to her, as she studied it in the glass, a most wickedly sly but charming smile—like a smile in a comedy by Congreve, it occurred to her.
 
 ===Chinese===
-“可没什么，我跟您说，”艾琳几乎带着恼怒的口气申明。她恼的是自己呵欠打得那么不是时候、脸红得那么没来由，倒不是恼姨妈。她越发深深地埋头刷起头来，一面盼着、一面祷告奥尔德温克尔太太换个题目。
+「可没什么，我跟您说，」艾琳几乎带着恼怒的口气申明。她恼的是自己呵欠打得那么不是时候、脸红得那么没来由，倒不是恼姨妈。她越发深深地埋头刷起头来，一面盼着、一面祷告奥尔德温克尔太太换个题目。
 
-可奥尔德温克尔太太的不知趣是不依不饶的。“我从没听见过这么害相思的声音，”她说，对着镜子狡黠地笑。奥尔德温克尔太太的诙谐出击，总有那么一股子沉甸甸的劲头，像抡大棒似的落在她取笑的对象身上。每逢她活泼俏皮起来，你永远不知道该更可怜那个挨打的，还是该更可怜奥尔德温克尔太太本人。因为挨打的固然要吃几下重的，可奥尔德温克尔太太费尽九牛二虎之力去抡那几棒的样子，实在可悲又可笑；你为了她、为了全人类的体面，都巴望她住手。可她从来不住。奥尔德温克尔太太总是把她所有的笑话都执行到预见的终点，而且一般还远远超出——超出任何脑子没她那么沉的人所能预见的程度。“那像一头鲸鱼在叹气！”她带着可怕的顽皮劲儿接着说。“这准是一场顶大规格的轰轰烈烈的恋爱。是谁？是谁？”她扬起眉毛，绽出一个笑容——她在镜子里端详着，觉得那笑真是狡黠得邪恶，却又迷人——她忽然想到，像康格里夫喜剧里的一个微笑。
+可奥尔德温克尔太太的不知趣是不依不饶的。「我从没听见过这么害相思的声音，」她说，对着镜子狡黠地笑。奥尔德温克尔太太的诙谐出击，总有那么一股子沉甸甸的劲头，像抡大棒似的落在她取笑的对象身上。每逢她活泼俏皮起来，你永远不知道该更可怜那个挨打的，还是该更可怜奥尔德温克尔太太本人。因为挨打的固然要吃几下重的，可奥尔德温克尔太太费尽九牛二虎之力去抡那几棒的样子，实在可悲又可笑；你为了她、为了全人类的体面，都巴望她住手。可她从来不住。奥尔德温克尔太太总是把她所有的笑话都执行到预见的终点，而且一般还远远超出——超出任何脑子没她那么沉的人所能预见的程度。「那像一头鲸鱼在叹气！」她带着可怕的顽皮劲儿接着说。「这准是一场顶大规格的轰轰烈烈的恋爱。是谁？是谁？」她扬起眉毛，绽出一个笑容——她在镜子里端详着，觉得那笑真是狡黠得邪恶，却又迷人——她忽然想到，像康格里夫喜剧里的一个微笑。
 
 ===Original===
 “But, Aunt Lilian,” protested Irene, almost in despair, almost in tears, “it was nothing, I tell you.” At moments like this she could almost find it in her to hate Aunt Lilian. “As a matter of fact, I was only…” She was going to blurt it out courageously; she was just going to tell Aunt Lilian—at the risk of a teasing or an almost equally unwelcome solicitude: either were better than this—that she had been merely yawning. But Mrs. Aldwinkle, still relentlessly pursuing her fun, interrupted her.
@@ -1717,9 +1717,9 @@ But Mrs. Aldwinkle was implacable in her tactlessness. “I never heard anything
 “But I guess who it is,” she said, wagging a forefinger at the glass. “I guess. I’m not such a blind stupid old auntie as you think. You imagine I haven’t noticed. Silly child! Did she think I didn’t see that he was very assiduous and that she rather liked it? Did she think her stupid old auntie was blind?”
 
 ===Chinese===
-“可是，莉莲姨妈，”艾琳几乎绝望、几乎带着哭腔地抗议，“没什么，我跟您说。”这种时候她几乎能恨起莉莲姨妈来。“其实，我只是……”她正要鼓起勇气一吐为快；她正要告诉莉莲姨妈——豁出去挨一场打趣，或者一场同样不受欢迎的体贴：两样都比眼下这样强——说她不过是打了个呵欠。可奥尔德温克尔太太还穷追着她的玩笑不放，打断了她。
+「可是，莉莲姨妈，」艾琳几乎绝望、几乎带着哭腔地抗议，「没什么，我跟您说。」这种时候她几乎能恨起莉莲姨妈来。「其实，我只是……」她正要鼓起勇气一吐为快；她正要告诉莉莲姨妈——豁出去挨一场打趣，或者一场同样不受欢迎的体贴：两样都比眼下这样强——说她不过是打了个呵欠。可奥尔德温克尔太太还穷追着她的玩笑不放，打断了她。
 
-“可我猜到是谁了，”她朝镜子摇着一根食指。“我猜到了。我可不是你想的那种又瞎又蠢的老姨妈。你当我没留意。傻孩子！她以为我没看见他多么殷勤、她又相当受用么？她以为她这蠢老姨妈是瞎子么？”
+「可我猜到是谁了，」她朝镜子摇着一根食指。「我猜到了。我可不是你想的那种又瞎又蠢的老姨妈。你当我没留意。傻孩子！她以为我没看见他多么殷勤、她又相当受用么？她以为她这蠢老姨妈是瞎子么？」
 
 ===Original===
 Irene blushed again; the tears came into her eyes. “But who are you talking about?” she said in a voice that she had to make a great effort to keep from breaking and trembling out of control.
@@ -1731,13 +1731,13 @@ Irene blushed again; the tears came into her eyes. “But who are you talking ab
 “Injured innocence!” Mrs. Aldwinkle momentarily renewed her trampling fun. “But it’s sufficiently obvious,” she went on in a more natural voice. “The poor boy follows you like a dog.”
 
 ===Chinese===
-艾琳又红了脸；眼泪涌上眼眶。“可您说的是谁呀？”她说，那嗓音她得费好大的劲才守得住，没碎掉、没抖得失了控。
+艾琳又红了脸；眼泪涌上眼眶。「可您说的是谁呀？」她说，那嗓音她得费好大的劲才守得住，没碎掉、没抖得失了控。
 
-“真是个天真无邪的！”奥尔德温克尔太太嘲道，还是十足康格里夫的做派。而到这里——比她平日这种场合收手得早——她发了慈悲，答应把可怜的艾琳从煎熬里解出来。“嗐，霍文登呗，”她说。“还能是谁？”
+「真是个天真无邪的！」奥尔德温克尔太太嘲道，还是十足康格里夫的做派。而到这里——比她平日这种场合收手得早——她发了慈悲，答应把可怜的艾琳从煎熬里解出来。「嗐，霍文登呗，」她说。「还能是谁？」
 
-“霍文登？”艾琳重复了一遍，当真吃了一惊。
+「霍文登？」艾琳重复了一遍，当真吃了一惊。
 
-“无辜受屈了！”奥尔德温克尔太太一时间又续上她那踩踏式的玩笑。“可这不是明摆着的么，”她换了个自然些的嗓音接着说。“那可怜的孩子跟条狗似的跟着你。”
+「无辜受屈了！」奥尔德温克尔太太一时间又续上她那踩踏式的玩笑。「可这不是明摆着的么，」她换了个自然些的嗓音接着说。「那可怜的孩子跟条狗似的跟着你。」
 
 ===Original===
 “Me?” Irene had been too much preoccupied in following her Aunt Lilian to notice that she in her turn was being followed.
@@ -1747,11 +1747,11 @@ Irene blushed again; the tears came into her eyes. “But who are you talking ab
 Irene admitted. “Yes, of course I like him. But not… not in any special way. I’d really not thought of him like that.”
 
 ===Chinese===
-“我？”艾琳一心只顾着追随莉莲姨妈，没留意自己身后也有人追随。
+「我？」艾琳一心只顾着追随莉莲姨妈，没留意自己身后也有人追随。
 
-“得了，别装了，”奥尔德温克尔太太说。“装模作样多蠢。坦率直爽多好。现在承认吧，你喜欢他。”
+「得了，别装了，」奥尔德温克尔太太说。「装模作样多蠢。坦率直爽多好。现在承认吧，你喜欢他。」
 
-艾琳承认了。“是，我当然喜欢他。可不是……不是那种特别的喜欢。我真的没往那方面想过他。”
+艾琳承认了。「是，我当然喜欢他。可不是……不是那种特别的喜欢。我真的没往那方面想过他。」
 
 ===Original===
 A shade contemptuously, benevolently amused, Mrs. Aldwinkle smiled. She forgot her depression, forgot her causes of personal complaint against the universal order of things. Absorbed in the uniquely interesting subject, in the sole and proper study of mankind, she was once more happy. Love—it was the only thing. Even Art, compared with it, hardly existed. Mrs. Aldwinkle was almost as much interested in other people’s love as in her own. She wanted everyone to love, constantly and complicatedly. She liked to bring people together, to foster tender feelings, to watch the development of passion, to assist—when it happened; and Mrs. Aldwinkle was always rather disappointed when it did not—at the tragic catastrophe. And then, when the first love, growing old, had lingeringly or violently died, there was the new love to think of, to arrange, to foster, to watch; and then the third, the fourth.… One must always follow the spontaneous motions of the heart; it is the divine within us that stirs in the heart. And one must worship Eros so reverently that one can never be content with anything but the most poignant, most passionate manifestations of his power. To be content with a love that has turned in the course of time to mere affection, kindliness and quiet comprehension is almost to blaspheme against the name of Eros. Your true lover, thought Mrs. Aldwinkle, leaves the old, paralytic love and turns wholeheartedly to the young passion.
@@ -1765,9 +1765,9 @@ A shade contemptuously, benevolently amused, Mrs. Aldwinkle smiled. She forgot h
 Irene protested with all the energy of which she was capable. One could not have lived as long as she had in Mrs. Aldwinkle’s company without regarding the imputation of coldness, of insensitiveness to passion, as the most damning of all possible impeachments. It was better to be accused of being a murderess—particularly if it were a case of *crime passionnel*. “I don’t know how you say that,” she said indignantly. “I’m always in love.” Had there not been Peter, and Jacques, and Mario?
 
 ===Chinese===
-“你这只呆头鹅！”奥尔德温克尔太太说。“我有时纳闷，”她接着说，“你到底会不会恋爱，你怎么这么不开窍，这么冷。”
+「你这只呆头鹅！」奥尔德温克尔太太说。「我有时纳闷，」她接着说，「你到底会不会恋爱，你怎么这么不开窍，这么冷。」
 
-艾琳拿出全身的力气抗议。在奥尔德温克尔太太身边活了这么久，不可能不把冷淡的指摘、对激情无动于衷的指摘，看作一切指控里最致命的一条。倒不如被指控做杀人犯——尤其是那种*情罪*案。“真不知道您怎么说得出口，”她愤愤地说。“我总是在恋爱。”不是有过彼得，有过雅克，还有过马里奥么？
+艾琳拿出全身的力气抗议。在奥尔德温克尔太太身边活了这么久，不可能不把冷淡的指摘、对激情无动于衷的指摘，看作一切指控里最致命的一条。倒不如被指控做杀人犯——尤其是那种*情罪*案。「真不知道您怎么说得出口，」她愤愤地说。「我总是在恋爱。」不是有过彼得，有过雅克，还有过马里奥么？
 
 ===Original===
 “You may think you have,” said Mrs. Aldwinkle contemptuously, forgetting that it was she herself who had persuaded Irene that she was in love. “But it was more imagination than the real thing. Some women are born like that.” She shook her head. “And they die like that.” One might have inferred from Mrs. Aldwinkle’s words and the tone of her voice that Irene was a superannuated spinster of forty, proved conclusively, after twenty years of accumulated evidence, to be incapable of anything remotely resembling an amorous passion.
@@ -1777,11 +1777,11 @@ Irene made no answer, but went on brushing her aunt’s hair. Mrs. Aldwinkle’s
 “And I’ve always thought Hovenden an extremely nice boy,” Mrs. Aldwinkle continued, with the air of pursuing an argument. She talked on. Irene listened and went on brushing.
 
 ===Chinese===
-“你自己以为是罢了，”奥尔德温克尔太太轻蔑地说，忘了当初说服艾琳相信自己在恋爱的，正是她本人。“可那多半是想象，不是真格的。有些女人生来就那样。”她摇摇头。“到死也那样。”从奥尔德温克尔太太的话音里，人家简直可以推断：艾琳是个过气的四十岁老处女，二十年间证据累积如山，铁案如山地证明她连勉强近似恋爱的东西也无能为之。
+「你自己以为是罢了，」奥尔德温克尔太太轻蔑地说，忘了当初说服艾琳相信自己在恋爱的，正是她本人。「可那多半是想象，不是真格的。有些女人生来就那样。」她摇摇头。「到死也那样。」从奥尔德温克尔太太的话音里，人家简直可以推断：艾琳是个过气的四十岁老处女，二十年间证据累积如山，铁案如山地证明她连勉强近似恋爱的东西也无能为之。
 
 艾琳不答话，只顾继续刷姨妈的头。奥尔德温克尔太太这番贬抑特别伤她。她但愿能干出一件惊人的事，证明这些话纯属无稽。一件轰轰烈烈的事。
 
-“再说，我一向觉得霍文登是个好得不得了的孩子，”奥尔德温克尔太太接着说，一副把论证推进到底的架势。她讲个不停。艾琳听着，手底下刷个不停。
+「再说，我一向觉得霍文登是个好得不得了的孩子，」奥尔德温克尔太太接着说，一副把论证推进到底的架势。她讲个不停。艾琳听着，手底下刷个不停。
 
 ### IX / IX
 
@@ -1811,11 +1811,11 @@ The Quakers pray as the spirit moves them; but to let oneself be moved by the sp
 “Darling Jim, darling Jim.” Miss Thriplow had found the form of words for her worship. “Darling Jim.” The tears did her good; she felt better, kinder, softer. And then, suddenly, she seemed to be listening to herself from outside. “Darling Jim.” But did she really care at all? Wasn’t it all a comedy, all a pretence? He had died so long ago; he had nothing to do with her now. Why should she care or remember? And all this systematic thinking about him, this writing of things in a secret diary devoted to his memory—wasn’t all that merely for the sake of keeping her emotions in training? Wasn’t she deliberately scratching her heart to make it bleed, and then writing stories with the red fluid?
 
 ===Chinese===
-在最后一段的末尾她又添了一个“亲爱的吉姆”，还把这几个字对自己出声地念了一遍又一遍。这功课产生了惯常的功效；她觉得眼泪涌上了眼眶。
+在最后一段的末尾她又添了一个「亲爱的吉姆」，还把这几个字对自己出声地念了一遍又一遍。这功课产生了惯常的功效；她觉得眼泪涌上了眼眶。
 
 贵格会的教友随圣灵的感动祷告；可要让自己受圣灵感动，是桩苦差。更体贴人情、更入世的各派教会，体谅人的软弱，给信众备下了礼仪、连祷文、念珠和转经轮。
 
-“亲爱的吉姆，亲爱的吉姆。”思里普洛小姐为她的敬拜找到了经文。“亲爱的吉姆。”眼泪对她有好处；她觉得好受了些，更善良了，更温柔了。接着，突然之间，她仿佛从外头听见了她自己。“亲爱的吉姆。”可她到底在乎不在乎呢？这一切难道不全是一出喜剧、一场做戏么？他死了那么久；如今同她已毫无干系。她凭什么要在乎、要记得？而这番对他的系统性思念，这本献给他亡灵的秘密日记里的种种文字——难道不全是为了让感情保持操练么？她岂不是在存心抓挠自己的心，叫它出血，然后拿那红色的液体写小说么？
+「亲爱的吉姆，亲爱的吉姆。」思里普洛小姐为她的敬拜找到了经文。「亲爱的吉姆。」眼泪对她有好处；她觉得好受了些，更善良了，更温柔了。接着，突然之间，她仿佛从外头听见了她自己。「亲爱的吉姆。」可她到底在乎不在乎呢？这一切难道不全是一出喜剧、一场做戏么？他死了那么久；如今同她已毫无干系。她凭什么要在乎、要记得？而这番对他的系统性思念，这本献给他亡灵的秘密日记里的种种文字——难道不全是为了让感情保持操练么？她岂不是在存心抓挠自己的心，叫它出血，然后拿那红色的液体写小说么？
 
 ===Original===
 Miss Thriplow put away the thoughts as soon as they occurred to her: put them aside indignantly. They were monstrous thoughts, lying thoughts.
@@ -1829,7 +1829,7 @@ She picked up her pen again and wrote, very quickly, as though she were writing 
 
 她重新拿起笔，飞快地写，仿佛在写一道驱邪的咒，越早落成白纸黑字，那些恶念就消失得越早。
 
-“你可记得，吉姆，那一回我们一同划独木舟出去，差一点淹死？……”
+「你可记得，吉姆，那一回我们一同划独木舟出去，差一点淹死？……」
 
 ## Part II Fragments from the Autobiography of Francis Chelifer / 第二部 弗朗西斯·切利弗自传断章
 
@@ -1899,7 +1899,7 @@ Preserve me, I thought. Did I come to Marina di Vezza to listen to this sort of 
 ===Chinese===
 「云，」我听见那位红脸膛的老先生在说（他刚遵照温室中国灯笼的一个手势回过头去，仰望悬在真山上头、像另一道奇山异岭似的堆积的云团），「您如此倾倒的这些云，全靠大地那排泄般的尘埃悬浮在空中才成得了形。每个立方厘米里有几千颗微粒。水汽在它们周围凝成肉眼看得见的小水珠。于是有了云——奇妙的、天上的形状，内核却是一粒粒尘埃。人类理想主义的多好的象征！」少年一下一下地落桨，那悦耳的嗓音越来越响。「尘世的微粒变容为天上的形。天上的形并不自存，并不绝对。是尘埃在天空上写下这些大字。」
 
-保佑我吧，我心里想。难道我到韦扎滨海来，就是听这个的？
+保佑我吧，我心里想。难道我到韦扎海滨来，就是听这个的？
 
 ===Original===
 In a voice loud but indistinct, and strangely unmusical, the Chinese lantern lady began to quote Shelley, incorrectly. “‘From peak to peak in a bridge-like…’” she began, and relapsed into silence, clawing the air in search of the synonym for shape which ought to rhyme with peak. “‘Over a something sea.’ I think ‘The Cloud’ is almost the loveliest of all. It’s wonderful to think that Shelley sailed in this sea. And that he was burnt only a little way off, down there.” She pointed down the coast to where, behind the haze, the interminable seafront of Viareggio stretched away mile after mile. Faintly now one might discern the ghost of its nearest outskirts. But at evening it would emerge; clear and sharp in the sloping light, as though they had been cut from gems, Palace and Grande Bretagne, Europe (*già* Aquila Nera) and Savoia would twinkle there, majestic toys, among the innumerable lesser inns and boardinghouses, reduced at this distance to an exquisite loveliness and so pathetically small and delicate that one could almost have wept over them. At this very moment, on the other side of the curtain of haze, a hundred thousand bathers were thronging the empty beaches where Shelley’s body had been committed to the fire. The pinewoods in which, riding out from Pisa, he hunted lovely thoughts through the silence and the fragrant shadows teemed now with life. Unnumbered country copulatives roamed at this moment through those glades.… And so forth. Style pours out of my fountain pen. In every drachm of blue-black ink a thousand *mots justes* are implicit, like the future characteristics of a man in a piece of chromosome. I apologize.
@@ -1937,7 +1937,7 @@ The Chinese lantern lady said something, then the red-faced man. But the convers
 ===Chinese===
 一阵沉默；小船一桨一桨地远去。我听见的最后几句话，是船尾那位年轻女子拖着长腔、用相当孩子气的嗓音说的。「但愿我晒黑得快些，」她说着，把一只脚从水里提起来，端详那条白生生的光腿。「人家还当我在地窖里过日子呢。好一股漂白芦笋似的病态的白。干脆说蘑菇得了，」她若有所思地补了一句。
 
-中国灯笼夫人说了句什么，随后是红脸膛的男人。可谈话已经听不真切了。不多时我就什么也听不见了；他们走了，然而把雪莱的名字留在了身后。就在这里，沿着这片海水，他驾着他那艘单薄的小船。一只手擎着他的索福克勒斯，另一只手把着舵柄。眼睛一会儿看那些小小的希腊字母，一会儿望海平线，或者朝陆地望群山和云。「把你的舵打向左舷，雪莱，」威廉斯船长会这样喊。于是舵猛地打向右舷；船一个趔趄，几乎翻了。后来有一天，唰！黑沉沉不透光的天空当空裂开；轰隆、炸响！雷霆在头顶爆开，伴着巨石在金属的云面上滚过的声音，回声在天上和群山之间滚来滚去——「从峰巅到峰巅，」我忽然想起，顺手采纳了中国灯笼夫人的改法，「从峰巅到峰巅，带着锣似的尖叫。」（何等的不公！）然后，一声嘶吼，旋风劈头盖脸扑到了他们身上。一切就此完了。
+中国灯笼夫人说了句什么，随后是红脸膛的男人。可谈话已经听不真切了。不多时我就什么也听不见了；他们走了，然而把雪莱的名字留在了身后。就在这里，沿着这片海水，他驾着他那艘单薄的小船。一只手擎着他的索福克勒斯，另一只手把着舵柄。眼睛一会儿看那些小小的希腊字母，一会儿望海平线，或者朝陆地望群山和云。「把你的舵打向左舷，雪莱，」威廉斯船长会这样喊。于是舵猛地打向右舷；船一个趔趄，几乎翻了。后来有一天，唰！黑沉沉不透光的天空当空裂开；轰隆、炸响！雷霆在头顶爆开，伴着巨石在金属的云面上滚过的声音，回声在天上和群山之间滚来滚去——「从峰巅到峰巅，」我忽然想起，顺手采纳了中国灯笼夫人的改法，「从峰巅到峰巅，带着锣似的尖叫。」（何等的亵渎！）然后，一声嘶吼，旋风劈头盖脸扑到了他们身上。一切就此完了。
 
 ===Original===
 Even without the Chinese lantern lady’s hint I should probably have started thinking of Shelley. For to live on this coast, between the sea and the mountains, among alternate flawless calms and shattering sudden storms, is like living inside one of Shelley’s poems. One walks through a transparent and phantasmagorical beauty. But for the hundred thousand bathers, the jazz band in the Grand Hotel, the unbroken front which civilization, in the form of boardinghouses, presents for miles at a time to the alien and empty sea, but for all these, one might seriously lose one’s sense of reality and imagine that fancy had managed to transform itself into fact. In Shelley’s days, when the coast was all but uninhabited, a man might have had some excuse for forgetting the real nature of things. Living here in an actual world practically indistinguishable from one of imagination, a man might almost be justified for indulging his fancy to the extravagant lengths to which Shelley permitted his to go.
@@ -2005,7 +2005,7 @@ I wrote these lines, I remember, one dark afternoon in my office in Gog’s Cour
 To escape, whether in space or in time, you must run a great deal further now than there was any need to do a hundred years ago when Shelley boated on the Tyrrhenian and conjured up millennial visions. You must go further in space, because there are more people, more and faster vehicles. The Grand Hotel, the hundred thousand bathers, the jazz bands have introduced themselves into that Shelleian poem which is the landscape of Versilia. And the millennium which seemed in the days of Godwin not so very remote has receded further and further from us, as each Reform Bill, each victory over entrenched capitalism dashed yet another illusion to the ground. To escape, in 1924, one must go to Tibet, one must look forward to at least the year 3000; and who knows? they are probably listening-in in the Dalai Lama’s palace; and it is probable that the millennial state of a thousand years hence will be millennial only because it has contrived to make slavery, for the first time, really scientific and efficient.
 
 ===Chinese===
-要逃——无论在空间里还是时间里——如今你都得跑得比一百年前远得多；那时节雪莱在第勒尼安海上荡舟，召唤千年幻象，还用不着跑多远。在空间上你得更远，因为人更多、车也更多更快。大饭店、十万浴客、爵士乐队，已经自己挤进了韦尔西利亚风景这首雪莱的诗。而那在戈德文的时代显得并不遥远的千年盛世，随着一项项改革法案、一次次对盘踞的资本主义的胜利把又一个幻梦摔碎在地，离我们越来越远。到了 1924 年，要逃就得去西藏，就得指望至少公元 3000 年；可谁知道呢？达赖喇嘛的宫殿里恐怕也在听广播；而千年之后的那個千年盛世，说不定之所以千年，只是因为它头一回把奴役办得真正科学、真正高效。
+要逃——无论在空间里还是时间里——如今你都得跑得比一百年前远得多；那时节雪莱在第勒尼安海上荡舟，召唤千年幻象，还用不着跑多远。在空间上你得更远，因为人更多、车也更多更快。大饭店、十万浴客、爵士乐队，已经自己挤进了韦尔西利亚风景这首雪莱的诗。而那在戈德文的时代显得并不遥远的千年盛世，随着一项项改革法案、一次次对盘踞的资本主义的胜利把又一个幻梦摔碎在地，离我们越来越远。到了 1924 年，要逃就得去西藏，就得指望至少公元 3000 年；可谁知道呢？达赖喇嘛的宫殿里恐怕也在听广播；而千年之后的那个千年盛世，说不定之所以千年，只是因为它头一回把奴役办得真正科学、真正高效。
 
 ===Original===
 An escape in space, even if one contrives successfully to make one, is no real escape at all. A man may live in Tibet or among the Andes; but he cannot therefore deny that London and Paris actually exist, he cannot forget that there are such places as New York and Berlin. For the majority of contemporary human beings, London and Manchester are the rule; you may have fled to the eternal spring of Arequipa, but you are not living in what is, for the mass of human consciousness, reality.
@@ -2041,7 +2041,7 @@ This being the case, there is nothing in these virtues à la Dickens to “write
 So much for the last consolation of philosophy. We are left with reality. My office in Gog’s Court is situated, I repeat, at the very heart of it, the palpitating heart.
 
 ===Chinese===
-既然如此，这些狄更斯式（à la Dickens）的美德就没有什么「值得写信回家夸耀」的了——这俗话是我们在当年常说那时说的，那年月我们的这类美德还多得惊人。对于从兽类祖先继承来、又同家养宠物共有的品质，没有理由特别自豪。可喜的倒是，我们能在当代社会里找到特属人类的美德的证据——那些有意识的、理性的美德，按定义本该属于自称*智人*（*Homo Sapiens*）的存在。譬如头脑开放、没有无理性的偏见、彻底的宽容、对公共之善稳定而合乎理性的追求。可惜，恰恰是这些我们无从发现。因为，这一切鄙陋、混乱和丑陋，归根到底不正是缺了人类的诸美德么？事实是——除了造化偶尔兴之所至、忽而在这里忽而在那里生出一个、而且总是生不逢时的变种——我们这些智人实际上根本没有人类的诸美德。随便哪个大城里住上一星期，事实便一清二楚。这种真正人类品质的缺乏如此彻底，以致我们一旦肯屈尊看一看现实，就只好学查尔斯·狄更斯的样，祝贺这个种族仅仅具备兽类的美德。那些快活的乐天派安慰我们说，人类没有问题，因为母亲爱孩子，穷人相怜相助，士兵为旗帜而死——他们安慰我们的理由，是我们同鲸鱼、大象和蜜蜂相似。可我们请他们举一点人类智慧的凭证、给我们几个自觉而理性的善行的标本，他们反倒责备我们智性上的冷血、责备我们总体的「不近人情」——意思是说，我们不肯拿畜生的标准将就。无论我们对文明社会里这些家常丛林美德的存在多么感激，我们都没有正当理由拿它们去抵销文明生活的恐怖与鄙陋。恐怖与鄙陋出自人类理性之匮乏——出自他们未能彻底地、以智人的身份做人。丛林美德不过是这种兽性的另一面：它的正面是本能的和善，背面是愚蠢和本能的残忍。
+既然如此，这些狄更斯式（à la Dickens）的美德就没有什么「值得写信回家夸耀」的了——这俗话是我们当年常说的，那年月我们的这类美德还多得惊人。对于从兽类祖先继承来、又同家养宠物共有的品质，没有理由特别自豪。可喜的倒是，我们能在当代社会里找到特属人类的美德的证据——那些有意识的、理性的美德，按定义本该属于自称*智人*（*Homo Sapiens*）的存在。譬如头脑开放、没有无理性的偏见、彻底的宽容、对公共之善稳定而合乎理性的追求。可惜，恰恰是这些我们无从发现。因为，这一切鄙陋、混乱和丑陋，归根到底不正是缺了人类的诸美德么？事实是——除了造化偶尔兴之所至、忽而在这里忽而在那里生出一个、而且总是生不逢时的变种——我们这些智人实际上根本没有人类的诸美德。随便哪个大城里住上一星期，事实便一清二楚。这种真正人类品质的缺乏如此彻底，以致我们一旦肯屈尊看一看现实，就只好学查尔斯·狄更斯的样，祝贺这个种族仅仅具备兽类的美德。那些快活的乐天派安慰我们说，人类没有问题，因为母亲爱孩子，穷人相怜相助，士兵为旗帜而死——他们安慰我们的理由，是我们同鲸鱼、大象和蜜蜂相似。可我们请他们举一点人类智慧的凭证、给我们几个自觉而理性的善行的标本，他们反倒责备我们智性上的冷血、责备我们总体的「不近人情」——意思是说，我们不肯拿畜生的标准将就。无论我们对文明社会里这些家常丛林美德的存在多么感激，我们都没有正当理由拿它们去抵销文明生活的恐怖与鄙陋。恐怖与鄙陋出自人类理性之匮乏——出自他们未能彻底地、以智人的身份做人。丛林美德不过是这种兽性的另一面：它的正面是本能的和善，背面是愚蠢和本能的残忍。
 
 哲学的这最后一帖安慰，就说到这里。剩下给我们的只有现实。我再说一遍，戈格大院我的办公室正坐落在现实的心脏上——那颗扑腾跳动的心脏。
 
@@ -2103,7 +2103,7 @@ But Mr. Bosk did not retire. Standing there in his favourite and habitual attitu
 
 「谢谢您，博斯克先生，」我说。
 
-可博斯克先生并不退下。他站在那儿，摆出他偏爱的、惯常的姿势——我们的祖先（老博斯克先生确实就是其中之一）在照相馆那根垂着半幅布幔的大理石柱前摆的那种姿势——隔着稀疏的白胡子含笑望着我。他背心的第三颗扣子没扣，右手像一封贴好一半的信，插在那开口里。他全身的分量压在一条笔直的右腿上。另一条腿微微弯着，一只脚的脚跟抵着另一只的脚尖，左脚同右脚摆成一个标准的直角。我看出，一顿训斥是躲不过了。
+可博斯克先生并不退下。他站在那儿，摆出他偏爱的、惯常的姿势——我们的祖先（老博斯克先生确实就是其中之一）在照相馆那根垂着半幅布幔的大理石柱前摆的那种姿势——隔着稀疏的白胡子含笑望着我。他背心的第三颗扣子没扣，右手像一封投进邮筒一半的信，插在那开口里。他全身的分量压在一条笔直的右腿上。另一条腿微微弯着，一只脚的脚跟抵着另一只的脚尖，左脚同右脚摆成一个标准的直角。我看出，一顿训斥是躲不过了。
 
 ===Original===
 “What is it, Mr. Bosk?” I asked.
@@ -2119,7 +2119,7 @@ Among the sparse hairs Mr. Bosk’s smile became piercingly sweet. He put his he
 ===Chinese===
 「什么事，博斯克先生？」我问。
 
-博斯克先生的微笑在那圈稀疏的毛发中间变得刺骨地甜。他把头俏皮地一歪。他开口时的嗓音蜜一样甜。每逢这种要我挨训、要我各安其位的场合，他的客气就退化为一种做作的少女式的卖俏。「您不见怪的话，切利弗先生，」他拿腔拿调地说，「我想您会查到，西班牙语的 *rabear*，并不像您在那篇论 rabbit 一词词源的社论里说的，是「摇尾巴」，倒多半是「摇后半身」。」
+博斯克先生的微笑在那圈稀疏的毛发中间变得刺骨地甜。他把头俏皮地一歪。他开口时的嗓音蜜一样甜。每逢这种要我挨训、要我各安其位的场合，他的客气就退化为一种做作的少女式的卖俏。「您不见怪的话，切利弗先生，」他拿腔拿调地说，「我想您会查到，西班牙语的 *rabear*，并不像您在那篇论 rabbit 一词词源的社论里说的，是『摇尾巴』，倒多半是『摇后半身』。」
 
 「摇后半身，博斯克先生？」我说。「可我听着，这可是一桩很难的绝技。」
 
@@ -2213,7 +2213,7 @@ The managing director, who had hoped to score a point, went on, defeated, to the
 The other directors murmured their assent. There was a prolonged silence.
 
 ===Chinese===
-常务董事本想得上一分，这下败下阵来，便转向诉状的下一条。「再有，切利弗先生，」他说，「我们不太喜欢——我的董事同僚们和我——我们不太喜欢您那篇《养兔之艺及其对人类的教训》里的话。育种家育成了体重四倍于野兔、脑量却只有一半的家兔——这也许是真的。也许是真的。的确是真的。而且是一桩了不起的成就，切利弗先生，实在了不起。可这不能成为理由，像您那样主张——切利弗先生——说什么优生学者应当以求造就的理想工人，是一个力气八倍于今日工人、脑力只及十六分之一的人。倒不是我和我的董事同僚们全然不同意您的话，切利弗先生；远远不是。凡是是非之明的正人君子都必定同意：现代工人受的教育太多了。可我们得记住，切利弗先生，我们的读者里有许多就属于那个阶级。」
+常务董事本想得上一分，这下败下阵来，便转向诉状的下一条。「再有，切利弗先生，」他说，「我们不太喜欢——我的董事同僚们和我——我们不太喜欢您那篇《养兔之艺及其对人类的教训》里的话。育种家育成了体重四倍于野兔、脑量却只有一半的家兔——这也许是真的。的确是真的。而且是一桩了不起的成就，切利弗先生，实在了不起。可这不能成为理由，像您那样主张——切利弗先生——说什么优生学者应当以求造就的理想工人，是一个力气八倍于今日工人、脑力只及十六分之一的人。倒不是我和我的董事同僚们全然不同意您的话，切利弗先生；远远不是。凡是有是非之明的正人君子都必定同意：现代工人受的教育太多了。可我们得记住，切利弗先生，我们的读者里有许多就属于那个阶级。」
 
 「正是。」我领受了这番训斥。
 
@@ -2317,7 +2317,7 @@ Down, down, down! The sensation, though sickening, is really delightful. Most pe
 All my life, I insist; for it is not merely into Gog’s Court that I magically introduce the fun of the fair. I so arrange my private life that I am sliding even out of office hours. My heart, to borrow the poetess’s words, is like a singing bird whose nest is permanently in a water-shoot. Miss Carruthers’s boardinghouse in Chelsea is, I assure you, as suitable a place to slither in as any east of Temple Bar. I have lived there now for four years. I am a pillar of the establishment and every evening, when I sit down to dinner with my fellow guests, I feel as though I were taking my place in a specially capacious family trolley on the switchback railway. All aboard! and away we go. With gathering momentum the trolley plunges down into vacancy.
 
 ===Chinese===
-我说的是一生；因为被我施法引进游乐之趣的，不止戈格大院一处。我的私生活也安排得妙：办公时间之外我照样滑行。借那位女诗人的话来说，我的心像一只鸣啭的鸟，巢永久筑在滑水道里。切尔西卡拉瑟斯小姐的膳宿公寓，我向您保证，是坦普尔酒吧门以东数一数二适宜打滑的去处。我在那里住了四年了。我是这爿产业的一根台柱；每天晚上，同众房客一起在餐桌前落座时，我都觉得自己是在滑行铁道上一辆特大号的家庭小车里有了一席之地。都上车！开车喽。小车攒足了势头，一头扎进空虚。
+我说的是一生；因为被我施法引进游乐之趣的，不止戈格大院一处。我的私生活也安排得妙：办公时间之外我照样滑行。借那位女诗人的话来说，我的心像一只鸣啭的鸟，巢永久筑在滑水道里。切尔西卡拉瑟斯小姐的膳宿公寓，我向您保证，是圣殿关以东数一数二适宜打滑的去处。我在那里住了四年了。我是这爿产业的一根台柱；每天晚上，同众房客一起在餐桌前落座时，我都觉得自己是在滑行铁道上一辆特大号的家庭小车里有了一席之地。都上车！开车喽。小车攒足了势头，一头扎进空虚。
 
 ===Original===
 Let me describe an evening on the Domestic water-shoot. At the head of the table sits Miss Carruthers herself; thirty-seven, plump though unmarried, with a face broadening towards the base and very flabby about the cheeks and chin—bull-doggy, in a word; and the snub nose, staring at you out of its upward-tilted nostrils, the small brown eyes do not belie the comparison. And what activity! never walks, but runs about her establishment like a demoniac, never speaks but shrilly shouts, carves the roast beef with scientific fury, laughs like a giant woodpecker. She belongs to a distinguished family which would never, in its days of glory, have dreamed of allowing one of its daughters to become what Miss Carruthers calls, applying to herself the most humiliating of titles and laughing as she does so, to emphasize the picturesque contrast between what she is by birth and what circumstance has reduced her to becoming, “a common lodging-house keeper.” She is a firm believer in her class, and to her more distinguished guests deplores the necessity under which she labours to admit into her establishment persons not really, really… She is careful not to mix people of different sorts together. Her most genteel guests sit the closest to her at table; it is implied that, in the neighbourhood of Miss Carruthers, they will feel at home. For years I have had the honour of sitting at her left hand; for if less prosperous than Mrs. Cloudesley Shove, the broker’s widow (who sits in glory on the right), I have at least attended in my youth an ancient seat of learning.
@@ -2341,7 +2341,7 @@ Affably I smile, professionally I rub the hands. “Well, I don’t know that I 
 
 我和气地微笑，行家派头地搓着双手。「呃，我想不出有什么新闻。」
 
-「晚上好，福克斯太太。晚上好，福克斯先生。」两位老人在桌子远端落座。他们算不上、算不上……「晚上好，莫纳德小姐。」莫纳德小姐做的是要紧的秘书工作，坐在福克斯夫妇旁边。「晚上好，奎因先生。晚上好，韦伯小姐。晚上好，克罗奇太太。」可她回应达特先生彬彬有礼的问候时，口气就客气得多了——不，是差得多了。达特先生是印度人——用卡拉瑟斯小姐的话说，是个黑人。她那声「晚上好，达特先生」表明她知道自己的地位，也希望那个劣等种族的人知道他的。仆人端着一盆热气腾腾的青菜进来。*Crambe ripetita*（拉丁语：卷心菜重热一遍）——振奋人心的香气！我心里放声唱了起来。
+「晚上好，福克斯太太。晚上好，福克斯先生。」两位老人在桌子远端落座。他们算不上、算不上……「晚上好，莫纳德小姐。」莫纳德小姐做的是要紧的秘书工作，坐在福克斯夫妇旁边。「晚上好，奎因先生。晚上好，韦伯小姐。晚上好，克罗奇太太。」可她回应达特先生彬彬有礼的问候时，口气就不那么和气了。达特先生是印度人——用卡拉瑟斯小姐的话说，是个黑人。她那声「晚上好，达特先生」表明她知道自己的地位，也希望那个劣等种族的人知道他的。仆人端着一盆热气腾腾的青菜进来。*Crambe ripetita*（拉丁语：卷心菜重热一遍）——振奋人心的香气！我心里放声唱了起来。
 
 ===Original===
 > These like remorse inveterate memories,
@@ -2462,7 +2462,7 @@ Inimitable Brimstone! He is the life and soul of Miss Carruthers’s establishme
 ===Chinese===
 「喏！」卡拉瑟斯小姐说着，把切肉的刀叉哐啷一放。她响亮而带劲地履行起女主人的职分。「今天下午我去了趟巴扎德，」她宣称，不无得意。我们这些旧日的郡望世家，巧克力向来是到最好的铺子买的。「可它不如从前喽。」她摇摇头；封建盛世的高华年月过去了。「不一样了。打从 A.B.C. 把它盘过去，就不一样了。」
 
-「您知道吗，」布里姆斯通先生问，重新变回他严肃的本色，「皮卡迪利广场新开的那家里昂角屋餐厅，一年能供应一千四百万份餐？」布里姆斯通先生永远是一座趣闻统计的富矿。
+「您知道吗，」布里姆斯通先生问，重新变回他严肃的本色，「皮卡迪利广场新开的那家莱昂斯角屋餐厅，一年能供应一千四百万份餐？」布里姆斯通先生永远是一座趣闻统计的富矿。
 
 「不会吧，真的？」克劳兹利太太骇然。
 
@@ -2555,7 +2555,7 @@ In one corner of the lawn my mother used to sit at the little harmonium; I sat b
 
 草坪的一角，我母亲惯常坐在那架小簧风琴前；我坐在她身旁替她翻乐谱。对面一角聚着跳舞的人们。我母亲从琴身上方抬起目光，婉转地问：
 
-「下一支跳什么舞，托夫特先生？『特伦奇莫』？还是『大杂烩』？还是『约翰快来吻我』？还是您看『全体翘尾巴』怎么样？还是『拿稻草给她擦身』？还是『老头儿是一床骨头』？真是*琳琅得叫人难挑*（*embarras de richesse*），可不是吗？
+「下一支跳什么舞，托夫特先生？『特伦奇莫』？还是『大杂烩』？还是『约翰快来吻我』？还是您看『全体翘尾巴』怎么样？还是『拿稻草给她擦身』？还是『老头儿是一床骨头』？真是*琳琅得叫人难挑*（*embarras de richesse*），可不是吗？」
 
 ===Original===
 And Mr. Toft would break away from his little company of dancers and come across the lawn wiping his face﻿—for “Hoite-cum-Toite” a moment before had been a most furious affair. It was a grey face with vague indeterminate features and a bright almost clerical smile in the middle of it. When he spoke it was in a very rich voice.
@@ -2569,11 +2569,11 @@ And then there were the young women from North Oxford. What, for example, of Mis
 And I myself, I too had faded. The Francis Chelifer who, standing by the dissipated harmonium, had turned the pages of his mother’s music, was as wholly extinct as Mr. Toft. Within this Gothic tomb reposed his mummy. My weekend visits were archaeological expeditions.
 
 ===Chinese===
-于是托夫特先生便从他那一小队舞侣中脱出身来，擦着脸横穿草坪走过来——因为方才那一曲『蹦跳撒欢』（Hoite-cum-Toite）实在是场火爆的营生。那是一张灰脸，五官模糊、没个定形，脸盘正中亮着一抹近乎牧师气的微笑。他一开口，嗓音十分浑厚。
+于是托夫特先生便从他那一小队舞侣中脱出身来，擦着脸横穿草坪走过来——因为方才那一曲「蹦跳撒欢」（Hoite-cum-Toite）实在是场火爆的营生。那是一张灰脸，五官模糊、没个定形，脸盘正中亮着一抹近乎牧师气的微笑。他一开口，嗓音十分浑厚。
 
 「咱们试试『淡出』怎么样，切利弗太太？」他建议道。「『淡出是支好舞』——您总记得《燃烧的杵骑士》（*Knight of the Burning Pestle*）里市民太太那句不朽的话吧？哈哈！」说着他发出一小串笑声，以示对自己机智的喝彩。因为对托夫特先生来说，每一处文学典故都是一个笑话，而且典故越冷僻，诙谐越精妙。可惜呀，他难得遇上一个能分享这份快活的人。我母亲是少数人中的一个：每逢托夫特先生自笑，她必定报以微笑。哪怕追踪不出典故的出处，她也照样微笑。有时她甚至肯进一步笑出声来。只是我母亲素来不善笑；她天生是个庄重而温柔的微笑的人。
 
-于是，跳的便该是『淡出』了。我母亲按下琴键，那支又欢又愁的密克索吕底亚调便像一支古怪地放荡了的圣咏，从簧风琴里打着呼噜涌出来。「一、二、三……」托夫特先生用浑厚的嗓音喊着。随后，五个人齐刷刷地——那位导师、两名大学生、两位北牛津来的年轻小姐——跺脚、腾跳、踏步，直跺到绅士们灰色法兰绒裤子上那一圈圈缀着小铃铛的袜带（不知怎的，不言自明，小姐们是不兴戴的）叮当作响，像一匹拉着双轮马车脱缰狂奔的马身上的铃铛。一、二、三。……市民太太（哈哈！）说得不错。淡出确确实实是支好舞。人人都在跳淡出。可怜的托夫特先生已经从牛津淡出，已经彻头彻尾从人生里跳了出去，像利西达斯（嘻嘻！）一样未及盛年。流感把他淡没了。而那些先先后后随托夫特先生在这园子里跳过舞的大学生里——又有多少人在德国人的弹幕底下跳过淡出呢？小弗林特——就是那个老是把导师唤作「托夫特先生——啊，我是说克拉伦斯」的（因为托夫特先生正是那种和蔼可亲、孩子气十足、坚持要人叫教名的导师）——小弗林特是准死无疑了。还有拉姆斯登，我有个印象，拉姆斯登也死了。
+于是，跳的便该是「淡出」了。我母亲按下琴键，那支又欢又愁的密克索吕底亚调便像一支古怪地放荡了的圣咏，从簧风琴里打着呼噜涌出来。「一、二、三……」托夫特先生用浑厚的嗓音喊着。随后，五个人齐刷刷地——那位导师、两名大学生、两位北牛津来的年轻小姐——跺脚、腾跳、踏步，直跺到绅士们灰色法兰绒裤子上那一圈圈缀着小铃铛的袜带（不知怎的，不言自明，小姐们是不兴戴的）叮当作响，像一匹拉着双轮马车脱缰狂奔的马身上的铃铛。一、二、三。……市民太太（哈哈！）说得不错。淡出确确实实是支好舞。人人都在跳淡出。可怜的托夫特先生已经从牛津淡出，已经彻头彻尾从人生里跳了出去，像利西达斯（嘻嘻！）一样未及盛年。流感把他淡没了。而那些先先后后随托夫特先生在这园子里跳过舞的大学生里——又有多少人在德国人的弹幕底下跳过淡出呢？小弗林特——就是那个老是把导师唤作「托夫特先生——啊，我是说克拉伦斯」的（因为托夫特先生正是那种和蔼可亲、孩子气十足、坚持要人叫教名的导师）——小弗林特是准死无疑了。还有拉姆斯登，我有个印象，拉姆斯登也死了。
 
 还有北牛津来的那些年轻女子们呢。比如，迪尤博尔小姐的两颊如今怎样了？那两朵甘蓝玫瑰，可还经得住这些年月的销磨？至于希格利特小姐，不用说，再没有淡出的余地，再没有干缩的余地了。她已经是一株烤干在沙里的风铃草。永不凋萎的希格利特，开得臃肿的迪尤博尔。……
 
@@ -3481,7 +3481,7 @@ We had been at the night club about an hour, when a stoutish and flabby young ma
 I was unhappy the whole evening; but at the same time I wished it would never end. I should have liked to go on forever sitting in that stuffy cellar, where the jazz band sounded so loud that it seemed to be playing inside one’s head. I would have breathed the stale air and wearily danced forever, I would even have listened forever to Barbara’s conversation﻿—forever, so that I might have been allowed to be near her, to look at her, to speculate, until she next spoke, on the profound and lovely mysteries behind her eyes, on the ineffable sources of that secret joy which kept her faintly and yet how intently and how rapturously smiling.
 
 ===Chinese===
-整整一晚我都不快活；可与此同时，我又巴望这一晚永不到头。我本愿意永远坐在那间闷热的地下客房里，爵士乐队在那里奏得那么响，响得像是在人脑袋里头演奏。我本愿意永远呼吸那浑浊的空气、疲倦地跳下去，甚至永远听芭芭拉谈话——永远，只要能准我在她近旁，看着她，趁她下一次开口之前，揣摩她眼睛后面那些幽深而可爱的奥秘，揣摩那秘密欢愉的不可言说的源头——那欢愉教她浅浅地、却又是何等专注、何等狂喜地微笑着。
+整整一晚我都不快活；可与此同时，我又巴望这一晚永不到头。我本愿意永远坐在那间闷热的地下室里，爵士乐队在那里奏得那么响，响得像是在人脑袋里头演奏。我本愿意永远呼吸那浑浊的空气、疲倦地跳下去，甚至永远听芭芭拉谈话——永远，只要能准我在她近旁，看着她，趁她下一次开口之前，揣摩她眼睛后面那些幽深而可爱的奥秘，揣摩那秘密欢愉的不可言说的源头——那欢愉教她浅浅地、却又是何等专注、何等狂喜地微笑着。
 
 ===Original===
 The weeks passed. I saw her almost every day. And every day I loved her more violently and painfully, with a love that less and less resembled the religious passion of my boyhood. But it was the persistent memory of that passion which made my present desire so parching and tormenting, that filled me with a thirst that no possible possession could assuage. No possible possession, since whatever I might possess, as I realized more and more clearly each time I saw her, would be utterly different from what I had desired all these years to possess. I had desired all beauty, all that exists of goodness and truth, symbolized and incarnate in one face. And now the face drew near, the lips touched mine; and what I had got was simply a young woman with a “temperament,” as the euphemists who deplore the word admiringly and lovingly qualify the lascivious thing. And yet, against all reason, in spite of all the evidence, I could not help believing that she was somehow and secretly what I had imagined her. My love for her as a symbol strengthened my desire for her as an individual woman.
@@ -3518,7 +3518,7 @@ It was a longing which, for some time, I rigorously suppressed. I fought against
 One very hot evening in July I drove her to the door of the house in Regent Square, Bloomsbury, in which she occupied a little flat under the roof. We had been dancing and it was late; a hunchbacked moon had climbed a third of the way up the sky and was shining down into the square over the shoulder of the church that stands on its eastern side. I paid off the cabman and we were left alone on the pavement. I had been bored and irritated the whole evening; but at the thought that I should have to bid her good night and walk off by myself I was filled with such an anguish that the tears came into my eyes. I stood there in silent irresolution, looking into her face. It was calmly and mysteriously smiling as though to itself and for some secret reason; her eyes were very bright. She too was silent, not restlessly, not irresolutely as I was silent, but easily, with a kind of majesty. She could live in silence, when she so desired, like a being in its proper element.
 
 ===Chinese===
-有一段时候，我严厉地压制着这渴望。我同它斗争，像同一件邪恶的东西斗争——它太可怕地不像我先前的爱，太放肆地不容于我对芭芭拉更高天性的构想。我还没有学会安于这个事实：芭芭拉那更高的天性，是我自己的一项发明，是我这正当想象力捏造出来的东西。
+有一段时候，我严厉地压制着这渴望。我同它斗争，像同一件邪恶的东西斗争——它太可怕地不像我先前的爱，太放肆地不容于我对芭芭拉更高天性的构想。我还没有学会安于这个事实：芭芭拉那更高的天性，是我自己的一项发明，是我自己的想象力捏造出来的东西。
 
 七月里一个极热的晚上，我送她到布卢姆斯伯里摄政广场（Regent Square）一座房子的门口，她在那房子的屋顶下占着一小套公寓。我们跳完了舞，时候已晚；一弯驼背的月亮爬上三分之一的天空，越过广场东侧那座教堂的肩头照下来。我付掉车钱，剩我们两个站在人行道上。我整晚又厌倦又烦躁；可一想到这就得道晚安、得独自走开，我心口一阵绞痛，眼泪都涌了上来。我站在那里，默默地踌躇，望着她的脸。那张脸安详而神秘地微笑着，仿佛为着它自己、为着某个秘密的缘故；她的眼睛很亮。她也沉默，不像我这样浮躁、这样游移地沉默，而是从容地、带着几分庄严地沉默。她高兴时能栖在沉默里，像一个生灵栖在它固有的元素里。
 
@@ -3895,7 +3895,7 @@ And suddenly, at the sound of my voice, the child was overwhelmed by shyness. Sh
 Mournfully, from somewhere in the distance, came the long, suspended cry of the vendor of doughnuts. “*Bomboloni.*” Two young American marchesas in purple bathing gowns went past, talking together on one note, in indefatigable even voices. “… and he has such a lovely mentality,” I heard one of them saying. “But what I like,” said the other, who seemed to have acquired more completely the Latin habit of mind, “what I like is his teeth.” A middle-aged man, with the large stomach that comes of too much pasta, and a very thin little boy of twelve now entered my field of vision, all wet and shiny from the sea. The hot sand burned their feet and they went hopping across the scorching beach with an agility which it was good to see. But the soles of mad Concetta’s feet were made of hornier stuff. Barefooted, she walked down every morning from the mountains, carrying her basket of fruit over one arm and holding in the other hand a long staff. She hawked her wares along the beach, she went the round of the villas until her basket was empty. Then she walked back again, across the plain and up into the hills. Turning from the fat man and the little thin boy I saw her standing before me. She was dressed in a stained and tattered old dress. Her grey hair escaped in wisps from under a wide straw hat. Her old face was eager, thin and sharp; the wrinkled skin was like brown parchment stretched over the bones. Leaning on her staff, she looked at me for a little in silence.
 
 ===Chinese===
-哀婉地，从不远处的什么地方，传来卖炸甜圈小贩那一声拖长的、悬而不落的叫卖。「*Bomboloni*（炸甜圈嘞）。」两位年轻的美洲侯爵夫人穿一身紫色浴袍走了过去，用同一个音调交谈，嗓音不知疲倦地均匀。「……而且他有那么可爱的一个头脑，」我听见其中一位说。「可我喜欢的，」另一位说——她似乎把拉丁人的心智习惯修习得更到家些——「我喜欢的是他的牙齿。」一个中年男人，挺着面条吃出来的大肚子，同一个瘦得可怜的十二岁小男孩，这时走进了我的视野，两人刚从海里出来，浑身湿漉漉、亮闪闪。烫沙烧他们的脚，两人便一跳一跳地蹿过灼热的沙滩，那股敏捷劲儿看着真叫人高兴。可疯婆子康切塔的脚板，是用角质更硬的料子做的。她赤着脚，每天早晨从山里走下来，一只胳膊挎着水果篮，另一只手拄一根长杖。她沿着海滩叫卖她的货色，挨家跑遍各处别墅，直到篮子空了。然后她再走回去，穿过平原，爬上山丘。我把目光从胖男人和瘦小男孩身上转开，看见她正站在我面前。她穿一件沾满污渍的破旧衣裳。灰白的头发一绺一绺，从一顶宽草帽底下钻出来。她那张老脸热切、瘦削而尖利；皱缩的皮肤像绷在骨头上的棕色羊皮纸。她拄着杖，默默看了我一小会儿。
+哀婉地，从不远处的什么地方，传来卖炸甜圈小贩那一声拖长的、悬而不落的叫卖。「*Bomboloni*（炸甜圈嘞）。」两位年轻的美国侯爵夫人穿一身紫色浴袍走了过去，用同一个音调交谈，嗓音不知疲倦地均匀。「……而且他有那么可爱的一个头脑，」我听见其中一位说。「可我喜欢的，」另一位说——她似乎把拉丁人的心智习惯修习得更到家些——「我喜欢的是他的牙齿。」一个中年男人，挺着面条吃出来的大肚子，同一个瘦得可怜的十二岁小男孩，这时走进了我的视野，两人刚从海里出来，浑身湿漉漉、亮闪闪。烫沙烧他们的脚，两人便一跳一跳地蹿过灼热的沙滩，那股敏捷劲儿看着真叫人高兴。可疯婆子康切塔的脚板，是用角质更硬的料子做的。她赤着脚，每天早晨从山里走下来，一只胳膊挎着水果篮，另一只手拄一根长杖。她沿着海滩叫卖她的货色，挨家跑遍各处别墅，直到篮子空了。然后她再走回去，穿过平原，爬上山丘。我把目光从胖男人和瘦小男孩身上转开，看见她正站在我面前。她穿一件沾满污渍的破旧衣裳。灰白的头发一绺一绺，从一顶宽草帽底下钻出来。她那张老脸热切、瘦削而尖利；皱缩的皮肤像绷在骨头上的棕色羊皮纸。她拄着杖，默默看了我一小会儿。
 
 ===Original===
 “So you’re the drowned foreigner,” she said at last.
@@ -4193,7 +4193,7 @@ We walked right through the house into a great quadrangle surrounded on three si
 “What do you think of that?” asked Mrs. Aldwinkle.
 
 ===Chinese===
-我们径直穿过宅子，走进一个方形大庭院：三面围着房屋，第四面朝着隆起的山坡，是一道拱廊。院子正中的基座上立着一尊大于真人尺寸的大理石像；女主人告诉我，那是马萨与卡拉拉的倒数第二位亲王，顶着一部鬈发累累的大垂肩假发，穿着罗马式的短裙、半高筒靴，还套着那类漂亮的双古典胸甲——胸口正中浮雕着一颗戈耳工的头颅，在浑圆磨光的小腹正中，还有一个小小的凹窝，标出肚脐的所在。奥尔德温克尔太太脸上浮着一层微笑，仿佛笑在脸面之下，领我走到雕像脚下；那副神情，像一个人就要揭穿一个逗人的秘密，熬不到揭幕的一刻便要先泄露他的欢喜。「瞧！」她说。这是那种漂亮的西洋景之一——为了五分钟的消遣和眼睛的撩痒，昔日的大君主们肯在它身上花掉一个富庶行省的价值。从拱廊中央的拱门里，一段大理石台阶攀升而上，直抵以一圈柏树为衬、立在山脊顶上的地方——一座小小的圆庙在那里优雅地扮演着异教，正如下面院中那尊裹着半高筒靴与胸甲的雕像，在英雄气概地扮演着普鲁塔克。
+我们径直穿过宅子，走进一个方形大庭院：三面围着房屋，第四面朝着隆起的山坡，是一道拱廊。院子正中的基座上立着一尊大于真人尺寸的大理石像；女主人告诉我，那是马萨与卡拉拉的倒数第二位亲王，顶着一部鬈发累累的大垂肩假发，穿着罗马式的短裙、半高筒靴，还套着那类漂亮的古典胸甲——胸口正中浮雕着一颗戈耳工的头颅，在浑圆磨光的小腹正中，还有一个小小的凹窝，标出肚脐的所在。奥尔德温克尔太太脸上浮着一层微笑，仿佛笑在脸面之下，领我走到雕像脚下；那副神情，像一个人就要揭穿一个逗人的秘密，熬不到揭幕的一刻便要先泄露他的欢喜。「瞧！」她说。这是那种漂亮的西洋景之一——为了五分钟的消遣和眼睛的撩痒，昔日的大君主们肯在它身上花掉一个富庶行省的价值。从拱廊中央的拱门里，一段大理石台阶攀升而上，直抵以一圈柏树为衬、立在山脊顶上的地方——一座小小的圆庙在那里优雅地扮演着异教，正如下面院中那尊裹着半高筒靴与胸甲的雕像，在英雄气概地扮演着普鲁塔克。
 
 「现在再瞧这边！」奥尔德温克尔太太说；她带我绕到雕像另一侧，领我朝拱廊对面那长排屋舍正中的一扇大门走去。门开着；一条拱顶走廊像隧道似的，笔直穿透整座宅子。透过它，我望得见蓝天和遥远的海平线。我们沿着它走去；从那一头的门槛望出去，我发觉自己正俯瞰着那段台阶——我在下面、在大门口望见过的那一段。那是一幅舞台布景，只不过用坚厚的大理石做成，还长着活的树。
 
@@ -4821,7 +4821,7 @@ But Calamy was not disturbed by her laughter. He continued to look at her betwee
 ===Chinese===
 与此同时，在下面一层的台地上，卡拉米和思里普洛小姐正从容地散步。他们讨论着一个思里普洛小姐自诩有特别造诣的题目；用考场里的话来说——那是她的专门科目。他们讨论的是人生。「人生真奇妙，」思里普洛小姐正说着。「一向如此。这样丰饶，这样欢快。就拿今天早晨说吧，我一觉醒来，头一样看见的是一只蹲在窗台上的鸽子——一只肥大的灰鸽子，肚子上别着一道被俘的彩虹。」（那个措辞特别迷人、特别妥帖，思里普洛小姐觉得，早已记进她的笔记本，备日后参考之用了。）「还有，洗脸台上方的墙上，高高地立着一只小黑蝎子，尾巴翘着，样子全然不像真的，倒像黄道十二宫里下来的什么东西。随后尤金妮娅进来叫醒我——想想吧，单说开头：叫一个名叫尤金妮娅的使女给你端热水来！——又花了一刻钟工夫，给我讲她的未婚夫。看样子，他的醋劲儿大得吓人。要是我同这么一对滴溜溜转的眼睛订了婚，我的醋劲儿也会大得吓人。可是想想吧，这一切都赶在早饭之前，就这么随随便便地发生了！多么挥霍！人生就是这样慷慨，这样丰沛。」她把一张光彩焕发的脸转向她的同伴。
 
-卡拉米低头看她，眼睛半阖着，微笑着，带着他特有的那副瞌睡似的傲慢、懒散的权势的神气——尤其是在他同女人的关系上。「慷慨！」他重复道。「可不是，我也觉得它慷慨。早饭前，先赏鸽子。到了早饭，它又端上来请你受用。」
+卡拉米低头看她，眼睛半阖着，微笑着，带着他特有的那副瞌睡似的傲慢、懒散的权势的神气——尤其是在他同女人的关系上。「慷慨！」他重复道。「可不是，我也觉得它慷慨。早饭前，先赏鸽子。到了早饭，它又把你端了上来。」
 
 「倒好像我是一条端上桌来的熏鲱鱼似的，」思里普洛小姐笑着说。
 
@@ -5174,7 +5174,7 @@ Mr. Cardan smiled at her. “Can anybody fail to be serious when it’s a quest
 
 「真拿你没办法。」思里普洛小姐说。
 
-「对不住。」卡登先生分辩道。「可没准儿这样倒最好。闲话少说——那个肉铺小伙计到底是怎么回事？他说的『一件顶古老的雕像』，*究竟*是什么意思？会不会是他们挖出来的、卢纳（Lunae）哪一位有钱的伊特鲁里亚奶酪商的脑袋？某一位长鼻子的原始东方人，脸上凝着一副白痴般狂喜的笑容？或者是他某位希腊化了的后裔身上的一片残料，斜倚在石棺盖上，就当斜倚在宴榻上，从一颗头颅里茫然地朝外瞪视——那颗头颅，若出自普拉克西特列斯（Praxiteles）之手，原可能是阿波罗的，却被伊特鲁里亚的石匠催肥成一副未免太富于人性的臃肿？又或者，它是一尊罗马半身像，真实、逼真而时新得那样彻底，若不是披着托加袍，我们几乎要把它认作我们的老朋友、那位显赫的文官威廉·米德拉什爵士（Sir William Midrash）。再或者——这个我更喜欢——它生在那个奇异、灰白的基督教黎明里，就是帝国沉沦进去的蛮荒黑夜过后迎来的那个黎明。我可以想象从摩德纳（Modena）或托斯卡内拉（Toscanella）来的一片残石——某个古怪、无法逆料的人形，被过量的信仰压折成一种最深沉地富于表现与象征意味的姿态：论肉体是个怪物，一种蛮风，一点小巫术，却燃烧着那样炽烈的内在生命——它可能可爱，也可能凶恶——叫人没法对它无动于衷，没法只把它当作一个或丑或美的形状来看。是的。我倒希望这东西是一件罗马式的雕刻。真是那样，我就额外多给那小伙计 5 法郎。可它要是到头来成了那一路娴雅的意大利哥特式圣徒——衣褶飘飘，身子微微一侧，像神秘微风里的树苗——那也说不定，谁说得准呢——我就扣他 5 法郎。倒不是说它在美洲市场上就卖不出一样的价钱。可它们多么叫我厌倦啊，那些圆熟的哥特式货色，多么叫我厌倦！」
+「对不住。」卡登先生分辩道。「可没准儿这样倒最好。闲话少说——那个肉铺小伙计到底是怎么回事？他说的『一件顶古老的雕像』，*究竟*是什么意思？会不会是他们挖出来的、卢纳（Lunae）哪一位有钱的伊特鲁里亚奶酪商的脑袋？某一位长鼻子的原始东方人，脸上凝着一副白痴般狂喜的笑容？或者是他某位希腊化了的后裔身上的一片残料，斜倚在石棺盖上，就当斜倚在宴榻上，从一颗头颅里茫然地朝外瞪视——那颗头颅，若出自普拉克西特列斯（Praxiteles）之手，原可能是阿波罗的，却被伊特鲁里亚的石匠催肥成一副未免太富于人性的臃肿？又或者，它是一尊罗马半身像，真实、逼真而时新得那样彻底，若不是披着托加袍，我们几乎要把它认作我们的老朋友、那位显赫的文官威廉·米德拉什爵士（Sir William Midrash）。再或者——这个我更喜欢——它生在那个奇异、灰白的基督教黎明里，就是帝国沉沦进去的蛮荒黑夜过后迎来的那个黎明。我可以想象从摩德纳（Modena）或托斯卡内拉（Toscanella）来的一片残石——某个古怪、无法逆料的人形，被过量的信仰压折成一种最深沉地富于表现与象征意味的姿态：论肉体是个怪物，一种蛮风，一点小巫术，却燃烧着那样炽烈的内在生命——它可能可爱，也可能凶恶——叫人没法对它无动于衷，没法只把它当作一个或丑或美的形状来看。是的。我倒希望这东西是一件罗马式的雕刻。真是那样，我就额外多给那小伙计 5 法郎。可它要是到头来成了那一路娴雅的意大利哥特式圣徒——衣褶飘飘，身子微微一侧，像神秘微风里的树苗——那也说不定，谁说得准呢——我就扣他 5 法郎。倒不是说它在美国市场上就卖不出一样的价钱。可它们多么叫我厌倦啊，那些圆熟的哥特式货色，多么叫我厌倦！」
 
 ===Original===
 They were at the top of the hill. Emerging from the sloping forest of olive trees, the road now ran along a bare and almost level ridge. Some little way off, where the ground began to rise once more towards further heights, one could see a cluster of houses and a church tower. Mr. Cardan pointed.
@@ -5314,7 +5314,7 @@ The man looked at Miss Thriplow, who stood there, her nose in the oasis of her h
 Having ordered a couple of glasses of wine, one of which he offered to the grocer, Mr. Cardan embarked on a diplomatic conversation about the object of his visit. At the mention of his brother and the sculpture, the grocer’s face took on an expression of altogether excessive amiability. He bent his thick lips into smiles; deep folds in the shape of arcs of circles appeared in his fat cheeks. He kept bowing again and again. Every now and then he joyously laughed, emitting a blast of garlicky breath that smelt so powerfully like acetylene that one was tempted to put a match to his mouth in the hope that he would immediately break out into a bright white flame. He confirmed all that the butcher’s boy had said. It was all quite true; he had a brother; and his brother had a piece of marble statuary that was beautiful and old, old, old. Unfortunately, however, his brother had removed from this village and had gone down to live in the plain, near the lake of Massaciuccoli, and the sculpture had gone with him. Mr. Cardan tried to find out from him what the work of art looked like; but he could gather nothing beyond the fact that it was beautiful and old and represented a man.
 
 ===Chinese===
-「他说得再对没有。」卡登先生说。「我们就是娇嫩。我相信，到头来，我们会把一切都献祭给舒适和清洁。就我个人说，对你们那些绝对卫生、铺垫得软软和和的乌托邦，我一向抱着最大的疑心。至于眼下这股特别的臭味，」他嗅了嗅空气，简直有滋有味，「我实在不明白你有什么可挑剔的。它卫生，它自然，它还了不得地富于历史。伊特鲁里亚杂货商的铺子，你尽管放心，闻起来准跟这一模一样。不，总的说来，我完全赞同我们这位朋友。」
+「他说得再对没有。」卡登先生说。「我们就是娇嫩。我相信，到头来，我们会把一切都献祭给舒适和清洁。就我个人说，对你们那些绝对卫生、铺垫得软软和和的乌托邦，我一向抱着最大的疑心。至于眼下这股特别的臭味，」他嗅了嗅空气，简直有滋有味，「我实在不明白你有什么可挑剔的。它有益健康，它自然，它还了不得地富于历史。伊特鲁里亚杂货商的铺子，你尽管放心，闻起来准跟这一模一样。不，总的说来，我完全赞同我们这位朋友。」
 
 「话虽这么说，」思里普洛小姐隔着叠起的手帕瓮声瓮气地说，「我还是守着我的紫罗兰。管它合成的还是不合成的。」
 
@@ -5451,7 +5451,7 @@ And all at once, as though in immediate answer to his prayer, he heard the sound
 
 卡登先生把瓶子喝干，塞回软木塞，将它扔进脚下的黑水里。酒一点也没能让他心绪好起来。他求天求地，恨不得此刻回到宫里，身边围着一圈人可以说话。独自一人，他是毫无屏障的。他试着想点轻快有趣的东西；比如室内游戏。可是浮上心来的不是室内游戏，而是疾病、衰朽、死亡的种种景象。他试着想些入情入理的严肃事情，结果也一样：比如说，艺术是什么？还有，眼睛、翅膀或保护色在初萌阶段——还远远不足以看、不足以飞、不足以护身的时候——对一个物种究竟有什么生存价值？身上带着第一个变异、朝着有用方向却还全然无用的那些个体，凭什么就比不带任何怪癖的同类活得更有效率？引人入胜的题目。可卡登先生没法把注意力拴在上头。精神病人的全身麻痹症，他回想，幸而是他往日不曾考取得上资格的毛病；运气！简直是奇迹！可是结石呢，神经炎呢，脂肪变性呢，糖尿病呢。……主啊，他多么盼着身边有个人说说话！
 
-突然之间，仿佛是对他祷告立竿见影的应验，他听见有人语声穿过此刻已然全黑的黑夜渐渐走近。「感谢主！」卡登先生说。他手脚并用地爬起身，朝着人声传来的方向走去。两道黑影从黑暗里隐隐浮出，一道高，是男人；另一道很小，属于一个女人。卡登先生从嘴上取下雪茄，脱下帽子，朝着她们的方向一躬。
+突然之间，仿佛是对他祷告立竿见影的应验，他听见有人语声穿过此刻已然全黑的黑夜渐渐走近。「感谢主！」卡登先生说。他手脚并用地爬起身，朝着人声传来的方向走去。两道黑影从黑暗里隐隐浮出，一道高，是男人；另一道很小，属于一个女人。卡登先生从嘴上取下雪茄，脱下帽子，朝着他们的方向一躬。
 
 ===Original===
 > “*Nel mezzo del cammin di nostra vita*,” he began,
@@ -5534,7 +5534,7 @@ Using gesture to supplement his scanty vocabulary, Mr. Elver gave instructions 
 “Dear, dear,” said Mr. Cardan. “That’s bad. Don’t you even like Venice? All the boats and gondolas?” And meeting those blank infantile eyes, he felt that he might almost go on about there being no gee-gees. The cat is on the mat; the pig in the gig is a big pig; the lass on the ass a crass lass. And so on.
 
 ===Chinese===
-埃尔弗小姐比她哥哥矮了将近一英尺；可她那样子，仿佛造化当初本打算把她造得几乎一样高。因为她的头对身子来说太大，腿又太短。一边肩膀比另一边高。脸相上她有几分像哥哥。看得出同样的长鼻子，只是样子长得更好，同样的下巴软弱；不过有和气的、永含笑意的嘴和一双大大的榛色眼睛来补足——那双眼睛毫不鬼祟、毫不猜疑，反倒极其信任地看人，只是亮得空泛水汪，不见得比幼童的眼睛更有表情。她的年纪，卡登先生揣度，是二十八或三十。她穿一件古怪的、不成形的小袍子，像一只挖了洞让脑袋和胳膊伸出来的麻袋，白料子上印着大花纹，看着像柳纹青花的蹩脚仿本，用亮红色印的。脖子上挂着两三串花哨的珠子。手腕上带着镯子，手里还拎一只金链编成的小手袋。
+埃尔弗小姐比她哥哥矮了将近一英尺；可她那样子，仿佛造化当初本打算把她造得几乎一样高。因为她的头对身子来说太大，腿又太短。一边肩膀比另一边高。脸相上她有几分像哥哥。看得出同样的长鼻子，只是样子长得更好，同样的下巴软弱；不过有和气的、永含笑意的嘴和一双大大的榛色眼睛来补足——那双眼睛毫不鬼祟、毫不猜疑，反倒极其信任地看人，只是亮得空泛水汪，不见得比幼童的眼睛更有表情。她的年纪，卡登先生揣度，是二十八或三十。她穿一件古怪的、不成形的小袍子，像一只挖了洞让脑袋和胳膊伸出来的麻袋，白料子上印着大花纹，看着像柳纹青花的蹩脚仿本，用亮红色印的。脖子上挂着两三串花哨的珠子。手腕上戴着镯子，手里还拎一只金链编成的小手袋。
 
 埃尔弗先生用手势补充他贫乏的词汇，向老妇人吩咐了一番。她把蜡烛留给他，出去了。他把烛火举得高高的，领着路从门厅走进一个大房间。他们围着空空的炉膛，在几把硬邦邦不舒服的椅子上坐下。
 
@@ -5745,7 +5745,7 @@ He broke silence at last. “Tell me,” he said abruptly, and it seemed to his 
 Mr. Cardan was surprised by the question. “Believe in it?” he echoed. “I don’t quite know how one can *believe* in vivisection. I think it useful, if that’s what you mean.”
 
 ===Chinese===
-埃尔弗先生缩在椅子里，对着面前的桌子皱眉。时不时呷一口酒。他醉态多变，情绪陡然间又从欢闹转为深沉的阴郁。这寂静，这被四支纹丝不动的蜡烛丧仪般调暗了的黑暗，在他心上起作用。方才还像一桩闹哄哄的笑话，此刻在他思绪里呈现为骇人听闻。他感到一阵倾吐的急需，想把担子挪到别人肩上，想讨一个能叫他坚守路线的主意。他偷偷地、只瞥一眼地看了看客人。他正多么出神、多么目中无人地瞪视着虚空！一点心思也没有，对可怜的菲利普·埃尔弗没有半点同情。唉，他要是知道就好了。　……
+埃尔弗先生缩在椅子里，对着面前的桌子皱眉。时不时呷一口酒。他醉态多变，情绪陡然间又从欢闹转为深沉的阴郁。这寂静，这被四支纹丝不动的蜡烛丧仪般调暗了的黑暗，在他心上起作用。方才还像一桩闹哄哄的笑话，此刻在他思绪里呈现为骇人听闻。他感到一阵倾吐的急需，想把担子挪到别人肩上，想讨一个能叫他坚守路线的主意。他偷偷地、只瞥一眼地看了看客人。他正多么出神、多么目中无人地瞪视着虚空！一点心思也没有，对可怜的菲利普·埃尔弗没有半点同情。唉，他要是知道就好了。……
 
 他终于打破了沉默。「告诉我，」他突兀地说，在他醉醺醺的心里，他觉得自己在进入正题的方式上显示出了不可思议的精明；「你相信活体解剖么？」
 
@@ -5825,7 +5825,7 @@ For all comment, Mr. Cardan clicked his tongue against his palate and slightly 
 
 「她可以带你来意大利呀，」卡登先生提点道。
 
-「哦，靠利息过活，我们当然不成问题，」埃尔弗先生轻蔑地说。「可我一想到我本可以把它翻上多少倍。」他急切地俯身向前，往卡登先生脸上瞧了一秒钟，随即那双鬼祟的灰眼睛又挪开去，钉在卡登外衣的一颗纽扣上，只是偶尔又倏地窜上来侦察一番，再缩回去。「我都盘算好了，你瞧，」他开了头，说得那么快，字句前赴后拥，几乎语无伦次。「商业周期（the Trade Cycle）。……随便指定哪个时刻，我都能分毫不差地预言将要发生什么。比方说……」他东拉西扯，讲开了一连串复杂的解释。
+「哦，靠利息过活，我们当然不成问题，」埃尔弗先生轻蔑地说。「可我一想到我本可以把它翻上多少倍。」他急切地俯身向前，往卡登先生脸上瞧了一秒钟，随即那双鬼祟的灰眼睛又挪开去，钉在卡登先生外衣的一颗纽扣上，只是偶尔又倏地窜上来侦察一番，再缩回去。「我都盘算好了，你瞧，」他开了头，说得那么快，字句前赴后拥，几乎语无伦次。「商业周期（the Trade Cycle）。……随便指定哪个时刻，我都能分毫不差地预言将要发生什么。比方说……」他东拉西扯，讲开了一连串复杂的解释。
 
 「唔，你既然有那么大的把握，」等他讲完，卡登先生说，「干吗不叫你妹妹把钱借给你呢？」
 
@@ -5891,7 +5891,7 @@ Mr. Cardan insisted, ruthlessly. “Ratsbane?” he queried. “Steel?﻿—no,
 
 对方摇头。
 
-「耗子药？」他探问。「刀子？——不，那个你没胆量。要不然，你是打算让她失足『碰巧』栽进那些现成的沟里去？」
+卡登先生毫不留情地追问。「耗子药？」他探问。「刀子？——不，那个你没胆量。要不然，你是打算让她失足『碰巧』栽进那些现成的沟里去？」
 
 「不，不。不。」
 
@@ -5920,7 +5920,7 @@ Mr. Cardan nodded.
 “And nothing’s happened!” Mr. Cardan leaned back in his chair and roared with laughter. “Well, the moral of that,” he added, when he had breath enough to begin talking again, “the moral of that is: See that your authorities are up to date.”
 
 ===Chinese===
-「这话但丁书里就有，你知道。我父亲拿但丁把我们喂大；那东西我厌恶透了，」他补了一句，仿佛说的是蓖麻油。「可有些句子黏在我脑子里。你可记得那个讲述自己怎么死的女人：『锡耶纳生了我，马雷马毁了我』（意语大意）？她丈夫把她关在马雷马的一座城堡里，她害热病死了。你可记得？」
+「这话但丁书里就有，你知道。我父亲拿但丁把我们喂大；那东西我厌恶透了，」他补了一句，仿佛说的是蓖麻油。「可有些句子黏在我脑子里。你可记得那个讲述自己怎么死的女人：『*Siena mi fe’, disfecemi Maremma*』（意语：锡耶纳生了我，马雷马毁了我）？她丈夫把她关在马雷马的一座城堡里，她害热病死了。你可记得？」
 
 卡登先生点了点头。
 
@@ -6021,7 +6021,7 @@ Miss Elver’s face became bright again. “Will you?” she said, “Oh, that w
 她摇了摇头。
 「连一匹设得兰小马都没有过？」卡登先生用吃惊的调子问。
 轮到她又得回答一声「没有」时，埃尔弗小姐的声音发颤了。一想到这些迷人的东西自己一样也不曾有过，泪水涌上了她的眼睛。
-「在我家里，」卡登先生说——他变出神仙宫殿来，跟阿拉丁一样不费事，「这样的东西有好几百件。等你来我家住的时候，我送你几件。」
+「在我家里，」卡登先生说——他变出神仙宫殿来，跟阿拉丁一样不费事，「这样的动物有好几百只。等你来我家住的时候，我送你几只。」
 埃尔弗小姐的脸又亮了。「真的吗？」她说，「哦，那太好了，那太好了。你还养熊吗？」
 
 ===Original===
@@ -6070,7 +6070,7 @@ Twenty-five thousand pounds, Mr. Cardan was thinking. If one were to invest the
 True, his motive would be different from the Russian’s. He would marry his idiot for comfort and a placid old age﻿—not for the sake of strengthening his moral fibres by hard exercise, not in the voluptuous hope of calling new scruples and finer remorses into existence, or in the religious hope of developing the higher consciousness by leading a low life. But on the other hand, nothing could prevent the life from being, in point of fact, thoroughly low; and he couldn’t guarantee his conscience against the coming of strange qualms. Would seventeen hundred and fifty per annum be a sufficient compensation?
 
 ===Chinese===
-10 点半，卡登先生辞别出门。他告诉主人，说自己去找那件雕像；又安慰埃尔弗小姐——她一见他戴上帽子、拿起手杖，就呜呜咽咽哭起来——向她保证一定回来吃午饭。照着老妇人指点的路走，卡登先生不久便到了马萨丘科利浅湖的湖滨。一英里外，对岸上，望得见那村庄里一簇簇粉红的和刷成白色的房子；他知道，杂货商的弟弟就住在那村里，守着他的宝贝。可是卡登先生没有径直朝这趟朝圣的目标进发，而是点起一支雪茄，在路边的草地上躺下了。天色明亮澄澈。群山上空浮着大团大团的云，衬着天，轮廓分明，坚牢厚重，仿佛是用大理石雕出来的，看着比底下那些大理石的山还要结实。微风把湖里蓝色的水吹起无数耀眼的涟漪，又飒飒地拂过白杨的叶子，那声音像远远听见的涛声。卡登先生躺在这片风景的正当中，沉思地抽着雪茄；烟随风飘散开去。
+10 点半，卡登先生辞别出门。他告诉主人，说自己去找那件雕像；又安慰埃尔弗小姐——她一见他戴上帽子、拿起手杖，就呜呜咽咽哭起来——向她保证一定回来吃午饭。照着老妇人指点的路走，卡登先生不久便到了马萨丘科利浅湖的湖滨。一英里外，对岸上，望得见那村庄里一簇簇粉红的和刷成白色的房子；他知道，杂货商的兄弟就住在那村里，守着他的宝贝。可是卡登先生没有径直朝这趟朝圣的目标进发，而是点起一支雪茄，在路边的草地上躺下了。天色明亮澄澈。群山上空浮着大团大团的云，衬着天，轮廓分明，坚牢厚重，仿佛是用大理石雕出来的，看着比底下那些大理石的山还要结实。微风把湖里蓝色的水吹起无数耀眼的涟漪，又飒飒地拂过白杨的叶子，那声音像远远听见的涛声。卡登先生躺在这片风景的正当中，沉思地抽着雪茄；烟随风飘散开去。
 卡登先生心里盘算的是 2.5 万英镑。这笔钱要是投到 7% 的匈牙利国债上，一年就有 1750 镑的进项。人若住在意大利，这就很经用了；尽可以自认为是个有钱人了。在锡耶纳，在佩鲁贾，在博洛尼亚，置一座好房子——他断定博洛尼亚最好；没有什么比得上博洛尼亚的烹调。一辆汽车——养一辆体面些的也养得起。许许多多好书，好客人常年累月地上门小住，舒舒服服地游遍欧洲。一个安稳的老年；老来贫穷、衰朽不堪的种种惨状永远免掉了。唯一的缺点——是老婆偏偏是个不伤人的白痴。不过，她显然会顶顶尽心；她会竭尽所能。而你会叫她快活，你甚至可以准她养一头家养的熊。说实在的，卡登先生向自己担保，这可怜的家伙惟有走这一条路才得着幸福。她要是留在哥哥身边，哥哥迟早会给那些不中用的疟蚊找到替代品的。她要是落到一个图她钱财的冒险家手里，那家伙多半会比汤姆·卡登无赖得多。实际上，卡登先生看得分明，他满可以论证出一番道理来，说为了这可怜的姑娘起见，娶她正是自己义不容辞的责任。这一层，对莉莲·奥尔德温克尔一流的浪漫性子最合适不过。在他们看来，他是豪侠的搭救人，是珀尔修斯，是骑士风的圣乔治。热情差一些的人，看看那 2.5 万英镑，也许会一笑。可随他们笑去。归根结底，卡登先生自问，多咧一回嘴，少咧一回嘴——有什么要紧？不，真正的问题，真正的难处，在他自己。他干得成干不成？这档子事，怎么说呢，是不是有点儿过火——娶个白痴？是不是太——太俄国气了？太斯塔夫罗金式了？
 不错，他的动机会同那位俄国人的不一样。他娶他的白痴，图的是安适，是一个平静的老年——不是为了靠艰苦的操练来锻炼道德纤维，不是抱着肉欲的希望，指望唤起新的顾忌、更精致的悔恨，也不是怀着宗教的希望，指望靠过卑贱生活修炼出高等意识。可是另一方面，谁也拦不住这日子事实上过得彻头彻尾地卑贱；他也不能担保自己的良心不来一阵阵奇异的痛楚。一年 1750 镑，算不算足够的补偿呢？
 
@@ -6117,7 +6117,7 @@ Mr. Elver turned on him a glance of concentrated loathing and averted his eyes.
 
 ===Chinese===
 卡登先生让埃尔弗小姐独自在花园里玩，自己进了屋。他发现主人关着百叶窗，坐在一片绿幽幽的昏暗里，头支在手上。
-「觉得好些了吗？」卡登先生快活地问；没得到回答，他便接着讲了一个长长的、有声有色的故事，说他怎么去找那杂货商的弟弟，到头来却发现人家出了门，要到明天才回来。「所以我希望你不见怪，」他收尾道，「我再打搅一夜，叨光领受你的殷勤款待。令妹已经好心允许我留下了。」
+「觉得好些了吗？」卡登先生快活地问；没得到回答，他便接着讲了一个长长的、有声有色的故事，说他怎么去找那杂货商的兄弟，到头来却发现人家出了门，要到明天才回来。「所以我希望你不见怪，」他收尾道，「我再打搅一夜，叨光领受你的殷勤款待。令妹已经好心允许我留下了。」
 埃尔弗先生朝他投去凝聚着全部憎恨的一瞥，把眼睛掉了开去。他一言不发。
 
 ===Original===
@@ -6170,7 +6170,7 @@ Mr. Cardan waited. The grocer tiptoed across to the further corner of the shed.
 ===Chinese===
 趁着小马车收拾停当、马匹套辕上鞍的工夫——这类事情在意大利从来是这么办的，不慌不忙，庄重从容——卡登先生去拜访杂货商的兄弟。既然已经到了这么远，再错过看那件宝贝的机会就未免愚蠢了。杂货商的兄弟自己也是个杂货商，长得同他的亲戚那么相像，卡登先生几乎要恍然以为，此刻在这平原上同他说话的，正是山顶上思里普洛小姐那位正经而单纯的朋友。卡登先生说明来意，那人鞠了一躬，满脸堆笑，哈哈大笑，朝他脸上喷出一股乙炔来，同他兄弟当初喷的一模一样。他对自家宝贝的美丽与古老铺陈不休；卡登先生央他快些把雕刻拿出来看看，他却断断不肯容人打断，只顾抒情地继续描摹，同样的字句翻来覆去讲了一遍又一遍，指手画脚，直到自己冒出汗来。末了，他估摸着卡登先生已被酝酿到一份恰如其分的预备性热情，这才打开店铺后间的门，神秘兮兮地招手请客人跟他走。他们走下一道黑黢黢的过道，穿过一间满是乱跑乱跌的小孩子的厨房——走路须得留神别踩着他们——又穿过一个小院子，进了一间霉烂的棚屋。杂货商在前引路，一路上始终踮着脚尖，说话只用耳语——为的什么缘故，卡登先生想象不出，除非是要叫他领教此事干系何等重大，再或者，是要暗示：这件艺术品的美与古，非赤着脚、屏着声，是不配走近前去瞻仰的。
 「在那儿等着，」他们走进棚屋时，他郑重其事地低声说。
-卡登先生等着。杂货商踮着脚尖走到棚子最里面的角落。一件东西裹在麻袋布里，神秘莫测，一动不动立在暗处，很可能是个设伏的汉子。杂货商在它面前站定，身子稍稍偏向一旁，好让卡登先生对即将揭晓的奇观一览无余，然后捏住麻袋布的一角，一个气派十足的戏剧性手势，把它唰地掀了下来。
+卡登先生等着。杂货商踮着脚尖走到棚子最里面的角落。一件东西裹在麻袋布里，神秘莫测，一动不动立在暗处，活像个埋伏的汉子。杂货商在它面前站定，身子稍稍偏向一旁，好让卡登先生对即将揭晓的奇观一览无余，然后捏住麻袋布的一角，一个气派十足的戏剧性手势，把它唰地掀了下来。
 
 ===Original===
 There emerged the marble effigy of what in the imagination of a monumental mason of 1830 figured as a Poet. A slenderer Byron with yet more hyacinthine hair and a profile borrowed from one of Canova’s Greeks, he stood, leaning against a truncated column, his marble eyes turned upwards in pursuit of the flying Muse. A cloak hung lankly from his shoulders; a vine leaf was all the rest of his costume. On the top of the truncated column lay a half-opened marble scroll, which the Poet’s left hand held down for fear it should be blown clean away by the wind of inspiration. His right, it was evident, had originally poised above the virgin page a stylus. But the hand, alas, and the whole forearm almost to the elbow were gone. At the base of the column was a little square tablet on which, if the figure had ever been put to its proper monumental use, should have been written the name and claims to fame of the poet upon whose tomb it was to stand. But the tablet was blank. At the time this statue was carved there had evidently been a dearth of lyrists in the principality of Massa Carrara.
@@ -6317,7 +6317,7 @@ Irene began the nightly brushing of her aunt’s hair. There was a long silence.
 
 ===Chinese===
 艾琳进去时，莉莲姨妈正坐在梳妆镜前，往脸上揉润肤膏。
-「听说，」她说道，一面挑剔地望着镜中的自己，那副神气正像艾琳方才端详她那幅细工杰作时一样，「有一种妙不可言的电动按摩器。我忘了是谁跟我提起的了。」
+「听说，」她说道，一面挑剔地望着镜中的自己，那副神气正像艾琳方才端详她那件细工杰作时一样，「有一种妙不可言的电动按摩器。我忘了是谁跟我提起的了。」
 「是不是贝尔弗里夫人？」艾琳提示道。贝尔弗里夫人的面容浮现在她心眼前——光滑、粉红、圆润、显得年轻，却带着那种科学保养之下的美所特有的人造而岌岌可危的青春。
 「也许就是她，」奥尔德温克尔太太说。「我无论如何得弄一台来。明天替我写信到哈罗德（Harrods）百货问问，好吗，亲爱的？」
 艾琳开始每晚例行为姨妈刷头发的功课。一阵长长的沉默。该怎么开口谈霍文登呢？艾琳思忖着。她必须起个头，起得能显出这一切是多么认真、多么郑重其事。她必须这样起头，让莉莲姨妈无论如何找不出理由用打趣的腔调来接茬。说什么也不能容莉莲姨妈用那种尽人皆知、令人胆寒的大棒式打趣腔调同她说话；决不能给她机会说出「她莫非以为，她那傻乎乎的老姨妈竟没瞧出来？」这类话来。可是，要找到一套全然杜绝玩笑的措辞，并不那么容易。艾琳苦苦地、用心地找了许久。她命里注定找不到。因为同样在转着念头的莉莲姨妈，突然打破了沉默。
@@ -6395,7 +6395,7 @@ Under the torment of pleasure, he thought, women are weaker than men. Their weak
 ===Chinese===
 山谷下面，一座钟敲了一下。钟声提醒他，今晚他答应过要到她那里去。他发觉自己在想两人见面时将会怎样，想那些亲吻，想那些给予和承受的爱抚。他愤然想把念头拨到别的题目上去；他试着去想那漂浮在他上方、黑暗之幕彼侧的神秘与美。可无论他怎样激烈地把它们驱开，那一片阴惨的意象仍旧一次又一次回到他心头。
 「我不去，」他对自己说；可这话正说着，他已知道自己会去。他以一种异乎寻常的鲜明，想象着她躺在他臂弯里的情景——被折磨得脱了形，瘫软着，颤抖着，像一个刚下拉肢刑架的人。是的，他知道自己是会去的。
-他想到那些可怜的倒霉鬼：他们被控行妖术，熬到第三天的酷刑，便招认自己果真曾乘风飞行、穿过锁眼、变作狼身、与梦淫妖交合；而再在刑架上受上一个钟头，他们招认的就不止这些，还会招出自己有同伙，招出这个男人、那个女人、那个幼童也是巫师、是魔鬼的仆役。心灵固然愿意，肉体却软弱了。肉体在痛苦中软弱，他想，在快乐中却更加软弱，软弱得更加无可原谅。因为在快乐的酷刑之下，什么怯懦、什么背弃自己背弃他人的行径，它干不出来！它会多么轻巧地撒谎、作伪证！会多么伶俐地一句话便判别人去受苦！会多么卑贱地为了把那美妙的酷刑多延片刻，交出幸福，几乎交出生性命本身！随后而来的羞愧，是心灵的怨愤，是它对自己的受缚与受辱所怀的悲哀的义愤。
+他想到那些可怜的倒霉鬼：他们被控行妖术，熬到第三天的酷刑，便招认自己果真曾乘风飞行、穿过锁眼、变作狼身、与梦淫妖交合；而再在刑架上受上一个钟头，他们招认的就不止这些，还会招出自己有同伙，招出这个男人、那个女人、那个幼童也是巫师、是魔鬼的仆役。心灵固然愿意，肉体却软弱了。肉体在痛苦中软弱，他想，在快乐中却更加软弱，软弱得更加无可原谅。因为在快乐的酷刑之下，什么怯懦、什么背弃自己背弃他人的行径，它干不出来！它会多么轻巧地撒谎、作伪证！会多么伶俐地一句话便判别人去受苦！会多么卑贱地为了把那美妙的酷刑多延片刻，交出幸福，几乎交出性命本身！随后而来的羞愧，是心灵的怨愤，是它对自己的受缚与受辱所怀的悲哀的义愤。
 在快乐的苦刑之下，他想，女人比男人软弱。她们的软弱恭维着情人对自身力量的意识，满足着他的权力欲。对同性，男人靠叫他受苦来发泄权力欲；对女人，则靠叫她欢愉。让情人得意的，与其说是加在他自己身上的那一份，不如说是他所施加的那种快乐的苦刑。
 
 ===Original===
@@ -6463,7 +6463,7 @@ But a tap on his shoulder reminded him that there was somebody else in the car b
 「哎呀，谢天谢地，」霍文登勋爵正用欢快的声调说着，「这下咱们可以按正常的速度赶路了。」他咧嘴笑了，一个心醉神迷的年轻巨人。
 艾琳也觉得这速度令人振奋。灰色丝绸面罩下——面罩上嵌着两只瞪突出来的眼窗——她的短嘴唇欢快地掀开，露出雪白的小牙齿。「真痛快，」她说。
 「你喜欢就好，」霍文登说。「那可素好极了。」
-可肩膀上被人一拍，提醒他车里除了艾琳和他自己还有别人。法尔克斯先生可丝毫不觉得眼下这局面有什么好。白胡子被风吹得抖动翻飞，像一件陷于致命激愤中的活物。风镜后面，他的黑眼睛里透着焦虑。「你们素不素开得太快了点？」他探身向前，大声喊道，好叫人听得见。
+可肩膀上被人一拍，提醒他车里除了艾琳和他自己还有别人。法尔克斯先生可丝毫不觉得眼下这局面有什么好。白胡子被风吹得抖动翻飞，像一件陷于致命激愤中的活物。风镜后面，他的黑眼睛里透着焦虑。「你们是不是开得太快了点？」他探身向前，大声喊道，好叫人听得见。
 「一点儿也不，」霍文登回头喊道。「素平常的车速。绝对安全。」他那个寻常的步行自我，做梦也不敢做任何违背敬爱的大师意愿的事。可坐在「维洛克斯」方向盘前的这个年轻巨人谁也不放在眼里。他走他自己的路。
 
 ===Original===
@@ -6485,7 +6485,7 @@ They left Volterra behind them. The hellish landscape was gradually tempered wit
 
 ===Chinese===
 「住在素这样的镇子里，日子准素有点儿慢得慌，」霍文登说。他以轻松娴熟的车技绕过一个个发夹弯，把法尔克斯先生吓得心胆俱裂。
-「想想要素一个人生在那里，」艾琳说。
+「想想要是一个人生在那里，」艾琳说。
 「嘿，要素咱们俩都生在那里，」霍文登勋爵答道，狂妄和速度涨红了他的脸，「那也没什么不好。」
 他们把沃尔泰拉抛在了身后。地狱般的风景渐渐掺进了尘世的青翠与宜居。他们顺着急陡的街道驶下科莱。风景重新变得彻头彻尾是人间的了。山上的土壤是红色的，正像上帝用来造亚当的那种土。陡峭的田地里长着一排排矮小的截头树，扭曲的黑枝上垂挂着成串成串的藤蔓。树木之间，这儿那儿，一对白牛拖着犁，缓缓挪动。
 「难得有这么好的路，」霍文登勋爵说。在一段直道上他竟摸到了八十八。法尔克斯先生的胡子痛苦地扭动翻飞，像一只落网的困兽。等车在锡耶纳的旅馆门前停稳，他已是感激不尽了。
@@ -6582,7 +6582,7 @@ Hovenden laughed too. He was happy, he was joyful, he was daring.
 They had passed Castiglione. The fixed stars of Montepulciano and Cortona had set behind them.
 
 ===Chinese===
-「偶不素在说傻话，」霍文登勋爵抗议道。「偶问素一个直截了当的问题。你肯嫁给偶吗？」
+「偶不素在说傻话，」霍文登勋爵抗议道。「偶问的素一个直截了当的问题。你肯嫁给偶吗？」
 「不肯。」
 「为什么不肯？」
 「我不知道，」艾琳说。
@@ -6711,7 +6711,7 @@ And then, suddenly emerging from under the high houses, they found themselves st
 「偶喜欢这地方，」霍文登勋爵说。换作眼下这情境，哪怕威根或匹兹堡他也会喜欢的。
 「我也喜欢，」艾琳说。她浓密的头发开着一扇小窗，她的脸从那窗里微笑着望出来，笑得孩子气十足。
 离开镇上堂皇的区域，他们一头扎进大教堂后面那片陡巷、回廊通道和石级的迷宫。高高的房子凌乱地盖在山坡上，仿佛彼此长成了一体，像一座巨大而奇幻的建筑的各个组成部分，巷子便是它的走廊。路会从房子底下凿成一条长长的黑隧道钻过去，豁然开阔，进入一方井院似的小院落，仰面朝天。透过一扇扇敞开的门，在户外石级的顶端，可以看见明亮的电灯光里一家人围坐在汤盆旁。路化作一段石阶，又沉入另一条隧道，一家开在隧道边的地下酒馆的灯火把它照得喜气洋洋。从那明亮洞穴的洞口，涌上酒香、高声的谈笑和嗡嗡回响的笑声。
-随后，突然从高房子底下钻出来，他们发觉自己已站在一道陡坡的边缘，面对着一大片苍茫的晚空，天空的边缘被群山的蓝色剪影镶成一圈扇贝形，一轮圆月已然明亮，端庄肃穆地悬在正中。凭倚着栏杆，他们俯瞰底下百来英尺处这城市另一区的屋顶。世界的诸般色彩仍在同步步进逼的黑暗抗争；可一位出手阔绰的市政府，已用点点黄灯把街道缀成了珠串。一缕淡淡的柴烟和煎炸的气味，透过稀薄纯净的空气升上来。天空的寂静那么宏阔，那么高远广大，以至城中的种种声响——像一片无边空白草原中央许许多多历历可辨的小物件——反倒只是加深了这份安静，叫听的人愈发意识到它之大，相形之下，它中心那点琐碎的喧闹何其渺小。
+随后，突然从高房子底下钻出来，他们发觉自己已站在一道陡坡的边缘，面对着一大片苍茫的晚空，天空的边缘被群山的蓝色剪影镶成一圈扇贝形，一轮圆月已然明亮，端庄肃穆地悬在正中。凭倚着栏杆，他们俯瞰底下百来英尺处这城市另一区的屋顶。世界的诸般色彩仍在同步步进逼的黑暗抗争；可一个出手阔绰的市政府，已用点点黄灯把街道缀成了珠串。一缕淡淡的柴烟和煎炸的气味，透过稀薄纯净的空气升上来。天空的寂静那么宏阔，那么高远广大，以至城中的种种声响——像一片无边空白草原中央许许多多历历可辨的小物件——反倒只是加深了这份安静，叫听的人愈发意识到它之大，相形之下，它中心那点琐碎的喧闹何其渺小。
 「偶喜欢这地方，」霍文登勋爵又说了一遍。
 
 ===Original===
@@ -6921,7 +6921,7 @@ Mrs. Aldwinkle meanwhile went the round of the sights with Chelifer. She had ho
 ===Chinese===
 白天，凡是霍文登能溜掉不去开会的日子，他们就在城里逛，为他们未来的家购置他们心目中的古董。这道工序未免有点多余。因为，两人一心浸在购物的欢乐里，忘了他们未来的那个家，同时也是一个祖传得无以复加的家。
 
-「那套餐具瞧着真叫好，」霍文登勋爵总会这么说；于是一头扎进店里，当场便买了下来。「磕碰了一点儿。」——他摇摇头。「不过不要紧。」他们未来的家早已备有二十三套贵重餐具，其中有一套足金的，另有一套镀银的，留作不那么要紧的场合之用。尽管如此，买东西多有趣，在店铺里翻翻拣拣多有趣啊！秋天淡蓝的天空下，这座城是金色的和黑色的——阳光照在灰泥或洞石墙上的地方是金色，阴影里是黑色，拱廊底下、教堂门内是深深的黑色，喷泉雕石被不歇的泉水溅得湿漉漉地发亮的地方，是油亮的黑色。空旷处阳光灼热；但海上有一阵小风清爽地吹着，从那些一千年来晒不进太阳的窄巷口，一阵阵透出地窖般美妙的凉气。他们一走就是几个钟头，也不觉得累。
+「那套餐具瞧着真叫好，」霍文登勋爵总会这么说；于是一头扎进店里，当场便买了下来。「磕碰了一点儿。」——他摇摇头。「不过不要紧。」他们未来的家早已备有二十三套贵重餐具，其中有一套足金的，另有一套鎏金银的，留作不那么要紧的场合之用。尽管如此，买东西多有趣，在店铺里翻翻拣拣多有趣啊！秋天淡蓝的天空下，这座城是金色的和黑色的——阳光照在灰泥或洞石墙上的地方是金色，阴影里是黑色，拱廊底下、教堂门内是深深的黑色，喷泉雕石被不歇的泉水溅得湿漉漉地发亮的地方，是油亮的黑色。空旷处阳光灼热；但海上有一阵小风清爽地吹着，从那些一千年来晒不进太阳的窄巷口，一阵阵透出地窖般美妙的凉气。他们一走就是几个钟头，也不觉得累。
 
 与此同时，奥尔德温克尔太太由切利弗陪着，把各处名胜兜了个遍。她指望，西斯廷礼拜堂（Sistine Chapel）、日落时分的阿庇亚大道（the Appian Way）、月色下的罗马斗兽场（the Coliseum）、埃斯特别墅（Villa d’Este）的花园，能在切利弗心里唤起种种情绪，而这些情绪又会反过来使他倾向于对她生出罗曼蒂克的感情来。凭经验她知道，各种情绪并非一格一格分装在互不相通的鸽子笼里；这一格受了刺激，隔壁几格多半也会被惊动。在出租汽车里，在看罢一场瓦格纳歌剧回家的路上，面对一片动人心魄的景色，置身一座残破宫殿的重重迷径——在这些地方开口求婚的，比在灰扑扑的客厅里、在西肯辛顿（West Kensington）的街道上要多。然而阿庇亚大道，哪怕孤零零的伞松衬着落日成了一团团黑影、亡灵们在残破的墓冢里吹着双簧管——不为肉欲的耳朵；罗马斗兽场，哪怕在月下；蒂沃利（Tivoli）的柏树、瀑布和碧玉绿的池水——一概无效。切利弗从不表态；他的举止始终彬彬有礼。
 
@@ -6933,7 +6933,7 @@ On their way from the hotel to the teashop in the Piazza Venezia Mrs. Chelifer,
 ===Chinese===
 在哈德良行宫（Hadrian’s Villa）的废墟里，在一根倒卧的石柱上坐定，奥尔德温克尔太太甚至索性对他讲起自己过往生涯里若干香艳的段落。她把同那位钢琴家埃尔泽弗（Elzevir）的一段情史讲给他听——多么了不起的艺术家！彻头彻尾，直到指尖！又讲同特鲁尼翁勋爵（Lord Trunion）的一段——何等老派的一位*grand seigneur*（法语：大贵人）！只是讲的时候，对事实做了种种小小的改动，而那些改动，她自己早在多年前就已不自觉地信以为真了。至于卡登先生，她只字不提。这倒不是奥尔德温克尔太太那神话创造的天赋，不足以把卡登先生编派成一段了不得的传奇。不，不是的；她常常向那些不认识他的人描绘此君：他是一位乡村汉普登（Hampden），一位无声无息、不曾显达的某某，只要肯费那份事，他本可以成就任何事业——任何事业。他是一位了不起的唐·璜，而且是坐实的，不只是潜在的。他是一位好讥诮的魔鬼代言人，他甚至干脆就是一个魔鬼。但那是因为他不为人所理解——除了奥尔德温克尔太太本人，人人都误解他。他私底下是那样敏感，那样好心肠。只是得有直觉的天赋，才能发现这一点。如此等等；她把他捏成了一个顶呱呱的神话人物。可是一种谨慎的本能拦住了她，叫她不肯在熟识各位原型的人面前过分炫耀自己的神话。切利弗可从来没见过特鲁尼翁勋爵，也没见过那位不朽的埃尔泽弗。卡登先生，他倒是见过的。
 
-然而这番知心话的效力，同浪漫的风景和惊人的艺术杰作一样微小。切利弗既没有受其鼓励而反过来吐露心迹，也没有起而效法埃尔泽弗和特鲁尼翁勋爵的榜样。他专心听着，等她讲完，说出几句斟酌得恰到好处的同情话——就像人们写给相识之人的、吊唁他们高龄祖母亡故的那一种——继而沉默了好一阵子，看了看表，说想必该回去了：他答应过陪母亲用茶，用完茶，他补上一句，他还要带她去看*pensions*（意语：膳宿公寓）。既然她打算在罗马待上一整个冬天，费些心思找个好房间总是值得的。可不是吗？奥尔德温克尔太太只好表示同意。他们穿过晒得焦干的坎帕尼亚，向城里出发。奥尔德温克尔太太一路郁郁地保持着沉默。
+然而这番知心话的效力，同浪漫的风景和惊人的艺术杰作一样微小。切利弗既没有受其鼓励而反过来吐露心迹，也没有起而效法埃尔泽弗和特鲁尼翁勋爵的榜样。他专心听着，等她讲完，说出几句斟酌得恰到好处的同情话——就像人们写给相识之人的、吊唁他们高龄祖母亡故的那一种——继而沉默了好一阵子，看了看表，说想必该回去了：他答应过陪母亲用茶，用完茶，他补上一句，他还要带她去看 *pensions*（法语：膳宿公寓）。既然她打算在罗马待上一整个冬天，费些心思找个好房间总是值得的。可不是吗？奥尔德温克尔太太只好表示同意。他们穿过晒得焦干的坎帕尼亚，向城里出发。奥尔德温克尔太太一路郁郁地保持着沉默。
 
 从旅馆去威尼斯广场（Piazza Venezia）那家茶室的路上，切利弗太太、埃尔弗小姐和卡登先生穿行了图拉真广场（the forum of Trajan）。两座小教堂把它们一对金色的圆顶擎向天空。广场的地面深深陷在路面之下——每百年一英尺——那根巨大的石柱便从坑底拔起，倾倒的柱身和一块块砌石，杂乱地卧在柱基四周。他们驻足环顾。
 
@@ -7017,7 +7017,7 @@ Mr. Cardan shook his head. “It doesn’t compare with the Etruscan,” he sai
 “Which is precisely what the pedagogues will have to do,” said Chelifer, “there being no Etruscan literature beyond the inscriptions and the rigmarole on the mummy-wrappings at Agram.”
 
 ===Chinese===
-「*An pris caruns flucuthukh*」；卡登先生朝向导招了招手。「把灯再拿近一点儿，」他用意大利语说。灯光凑近之后，他又继续慢慢拼读起墓壁上那古朴的希腊文字来：「*flucuthukh nun tithuial khues khathc anulis mulu vizile ziz riin puiian acasri flucuper pris an ti ar vus ta aius muntheri flucuthukh.*」他直起身来。「迷人的语言，」他说，「迷人啊！自从得知伊特鲁里亚人从前把酒神唤作富夫伦斯（Fufluns），我就对他们的语言起了最强烈的兴趣。富夫伦斯——比起巴克斯、利贝尔（Liber）或狄俄尼索斯（Dionysos），这名字何其贴切，简直无与伦比！富夫伦斯，*Fufluns*，」他喜滋滋地重念了一遍，字字着力。「再好不过了。那些家伙是真正的语言天才。他们必定孕育过何等的诗人啊！『当富夫伦斯 *flucuthukhs* 了 *ziz*』——人们尽可以想象咏酒颂歌有这样的开头。在英语里，你可凑不齐八个这样又多汁又醉人的音节，对不对？
+「*An pris caruns flucuthukh*」；卡登先生朝向导招了招手。「把灯再拿近一点儿，」他用意大利语说。灯光凑近之后，他又继续慢慢拼读起墓壁上那古朴的希腊文字来：「*flucuthukh nun tithuial khues khathc anulis mulu vizile ziz riin puiian acasri flucuper pris an ti ar vus ta aius muntheri flucuthukh.*」他直起身来。「迷人的语言，」他说，「迷人啊！自从得知伊特鲁里亚人从前把酒神唤作富夫伦斯（Fufluns），我就对他们的语言起了最强烈的兴趣。富夫伦斯——比起巴克斯、利贝尔（Liber）或狄俄尼索斯（Dionysos），这名字何其贴切，简直无与伦比！富夫伦斯，*Fufluns*，」他喜滋滋地重念了一遍，字字着力。「再好不过了。那些家伙是真正的语言天才。他们必定孕育过何等的诗人啊！『当富夫伦斯 *flucuthukhs* 了 *ziz*』——人们尽可以想象咏酒颂歌有这样的开头。在英语里，你可凑不齐八个这样又多汁又醉人的音节，对不对？」
 
 「那么，『萨克森酒瓮里的麦酒』（Ale in a Saxon rumkin）算什么？」切利弗提议道。
 
@@ -7025,7 +7025,7 @@ Mr. Cardan shook his head. “It doesn’t compare with the Etruscan,” he sai
 
 「可谁保得准呢，」切利弗说，「*flucuthukh* 在伊特鲁里亚语里说不定就是苏打水的意思。我承认，富夫伦斯是贴切的。但那也许只是瞎猫碰上死耗子。你拿不出证据，证明他们在别的词上也把音配得这么贴合意义。『当富夫伦斯 *flucuthukhs* 了 *ziz*』说不定正是『当巴克斯拿苏打水淹了莱茵白葡萄酒』的译文。你并不知道。」
 
-「你说得完全对，」卡登先生表示同意。「我是不知道。别人也谁都不知道。我对富夫伦斯的热情把我冲昏了头。*Flucuthukh* 未必具有一个发音如此的字理所应有的那种果味醇醇的涵义；它甚至可能，如你所说，就是苏打水。不过，我仍然往最好处指望；我信得过我的伊特鲁里亚人。有朝一日，等人们找到这化石语言的钥匙，我相信我将被证明是对的；*flucuthukh* 到头来会和富夫伦斯一样贴切——你记住我这话！这是一种伟大的语言，我坚持这么认为；一种伟大的语言。谁知道呢？再过两三代人，哪个新的巴斯比（Busby）或济慈，说不定正把伊特鲁里亚语的句法和诗律，一板一眼地敲进英国少年的屁股里去。再没有什么比这更让我称心如意了。拉丁语和希腊语尚有极微小的一点实用价值。而伊特鲁里亚语却是彻头彻尾、绝对地无用。还能想出比这更好的绅士教育的基础吗？这是未来的伟大死语言。倘若伊特鲁里亚语并不存在，那就必须把它发明出来。」
+「你说得完全对，」卡登先生表示同意。「我是不知道。别人也谁都不知道。我对富夫伦斯的热情把我冲昏了头。*Flucuthukh* 未必具有一个发音如此的字理所应有的那种果味醇醇的涵义；它甚至可能，如你所说，就是苏打水。不过，我仍然往最好处指望；我信得过我的伊特鲁里亚人。有朝一日，等人们找到这化石语言的钥匙，我相信我将被证明是对的；*flucuthukh* 到头来会和富夫伦斯一样贴切——你记住我这话！这是一种伟大的语言，我坚持这么认为；一种伟大的语言。谁知道呢？再过两三代人，哪个新的巴斯比（Busby）或基特（Keat），说不定正把伊特鲁里亚语的句法和诗律，一板一眼地敲进英国少年的屁股里去。再没有什么比这更让我称心如意了。拉丁语和希腊语尚有极微小的一点实用价值。而伊特鲁里亚语却是彻头彻尾、绝对地无用。还能想出比这更好的绅士教育的基础吗？这是未来的伟大死语言。倘若伊特鲁里亚语并不存在，那就必须把它发明出来。」
 
 「而这恰恰是教书匠们将来不得不干的事，」切利弗说，「因为除了铭文，加上阿格拉姆（Agram）木乃伊裹布上那一套不知所云的东西，伊特鲁里亚语压根儿谈不上有什么文学。」
 
@@ -7076,7 +7076,7 @@ They climbed again towards the light. The steps were so high and her legs so sho
 On the top of a high barrow some two or three hundred yards away stood the figure of a man, distinct against the sky. He was shading his eyes with his hand and seemed to be looking for something. Irene suddenly became very red.
 
 ===Chinese===
-「也还没有文明到真正下流的地步，」切利弗补充道。「在那一层上，他们远远落后于后来的罗马人。你知道拉特兰（Lateran）博物馆里那幅巨大的马赛克吗？它出自某一座皇家浴场——哪一座我忘了——由那个时代主要体育英雄们的肖像组成——拳击手和摔跤手——连同他们的教练和后台老板。后几种人，马赛克匠处理得极为恭敬，把他们画成身穿托加袍、以最高贵的姿态肃立的样子。谁一眼就能看出，这些是体面人物（gens bien，法语：上流人士）、是运动家、是业余爱好者——一句话，是金钱势力。运动员们则被画成赤条条的原生态，而且实在自然得过了头，以致人们很容易把重量级拳击手误认作剃去了多余毛发的猩猩。每幅肖像下面有一行题铭，写着所绘英雄的名字。整件东西让人非常想起画报上的体育版——只不过这一版有四十英尺长、三十英尺宽，而且不是用木浆纸，而是用人类匠心为思想的赋形与可见的永恒化所曾发明出的最耐久的材料制成的。而我想，恰恰是这可怕物件的尺寸和永久性，使它比我们画报上类似的版面恶劣得多。把职业运动员和职业拳击手捧成昙花一现的英雄，已经够糟了；而一个民族竟想让他们名垂不朽，那必定标志着一种更深刻的粗俗与卑贱。跟罗马的暴民一样，我们现代都城的民众也醉心于他们自己并不从事的体育运动；但至少，我们职业选手的名声只在凯旋之后维持一天。我们不把他们的画像印在大理石地面上，造出来就是要活过一百代人的。我们把它们印在木浆纸上，这与印在水面上相差无几。想到到两千一百年之时，当代全部的新闻、文学和思想都将崩解为尘土，着实令人宽慰。而那幅马赛克，却仍将保持它眼下这种完美的保存状态。除了炸药或地震，没有什么能彻底毁掉那些皇家拳击手的画像。这对罗马未来的历史学家们，也是一件大好事。因为不研究那幅马赛克，谁也无权声称自己真正理解了罗马帝国。那片地面是一只容器，盛满了罗马现实的精髓。那样现实的一滴，就足以让历史学家们从古罗马编年史里编织出、或将能编织出的一切回溯式乌托邦统统枯萎。看过那幅马赛克之后，谁也不会再对赞赏它的那些人、对制作它的那个时代，抱任何宽厚的幻想了。他会认识到，罗马文明不但和我们的一样肮脏，恐怕还有过之而无不及。可是在这些伊特鲁里亚的墓窖里，」切利弗环顾四壁画壁，接着说道，「人得不到从那幅罗马马赛克里得到的那种有组织、高效率的兽性印象。这里有一种清新，如你所说，卡登先生，他们画下的种种欢娱里带着某种快活的中学生气。当然，我毫不怀疑，这印象完全是虚妄的。他们的艺术有某种古风的魅力；但那些艺术家们，多半跟他们的罗马后继者们一样老于世故、一样叫人反感。」
+「也还没有文明到真正下流的地步，」切利弗补充道。「在那一层上，他们远远落后于后来的罗马人。你知道拉特兰（Lateran）博物馆里那幅巨大的马赛克吗？它出自某一座皇家浴场——哪一座我忘了——由那个时代主要体育英雄们的肖像组成——拳击手和摔跤手——连同他们的教练和后台老板。后几种人，马赛克匠处理得极为恭敬，把他们画成身穿托加袍、以最高贵的姿态肃立的样子。谁一眼就能看出，这些是体面人物（gens bien，法语：上流人士）、是运动家、是业余爱好者——一句话，是金钱势力。运动员们则被画成赤条条的原生态，而且实在自然得过了头，以致人们很容易把重量级拳击手误认作剃去了多余毛发的猩猩。每幅肖像下面有一行题铭，写着所绘英雄的名字。整件东西让人非常想起画报上的体育版——只不过这一版有四十英尺长、三十英尺宽，而且不是用木浆纸，而是用人类匠心为思想的赋形与可见的永恒化所曾发明出的最耐久的材料制成的。而我想，恰恰是这可怕物件的尺寸和永久性，使它比我们画报上类似的版面恶劣得多。把职业运动员和职业拳击手捧成昙花一现的英雄，已经够糟了；而一个民族竟想让他们名垂不朽，那必定标志着一种更深刻的粗俗与卑贱。跟罗马的暴民一样，我们现代都城的民众也醉心于他们自己并不从事的体育运动；但至少，我们职业选手的名声只在凯旋之后维持一天。我们不把他们的画像印在大理石地面上，造出来就是要活过一百代人的。我们把它们印在木浆纸上，这与印在水面上相差无几。想到到两千一百年之时，当代全部的新闻、文学和思想都将崩解为尘土，着实令人宽慰。而那幅马赛克，却仍将保持它眼下这种完美的保存状态。除了炸药或地震，没有什么能彻底毁掉那些皇家拳击手的画像。这对罗马未来的历史学家们，也是一件大好事。因为不研究那幅马赛克，谁也无权声称自己真正理解了罗马帝国。那片地面是一只容器，盛满了罗马现实的精髓。那样现实的一滴，就足以让历史学家们从古罗马编年史里编织出、或将能编织出的一切回溯式乌托邦统统枯萎。看过那幅马赛克之后，谁也不会再对赞赏它的那些人、对制作它的那个时代，抱任何宽厚的幻想了。他会认识到，罗马文明不但和我们的一样肮脏，恐怕还有过之而无不及。可是在这些伊特鲁里亚的墓窖里，」切利弗环顾四壁壁画，接着说道，「人得不到从那幅罗马马赛克里得到的那种有组织、高效率的兽性印象。这里有一种清新，如你所说，卡登先生，他们画下的种种欢娱里带着某种快活的中学生气。当然，我毫不怀疑，这印象完全是虚妄的。他们的艺术有某种古风的魅力；但那些艺术家们，多半跟他们的罗马后继者们一样老于世故、一样叫人反感。」
 
 「得了，得了，」卡登先生说，「你忘了他们管巴克斯叫富夫伦斯。至少该把应得的荣誉记给他们。」
 
@@ -7173,7 +7173,7 @@ He led the way in the direction of the café.
 
 他在前头带路，朝那家咖啡馆走去。
 
-「说起酒吧，」他们在咖啡馆门前一张小桌旁坐定，切利弗说，「你们可曾起过念头，把那些流通成了国际货币的英语单词一一开列出来？那是一份相当古怪的选目，在我看来，它多少照出了我们盎格鲁-撒克逊文明的性质与意义。莎士比亚的语言里，享有完全全球通行的词有三个：Bar（酒吧）、Sport（体育）和 W.C.（厕所）。如今它们是同样地道的好芬兰语，一如它们是地道的好英语。这几个词，个个都拥有一个我不妨称之为『家族』的东西。围绕『Bar』这个观念，聚拢着一批别的国际词，诸如 Bitter（苦啤酒）、Cocktail（鸡尾酒）、Whiskey（威士忌）之类。『Sport』则夸耀一个人丁兴旺的家族——比如 Match（比赛），比如 Touring Club（观光俱乐部）、作动词用的 Box（拳击）、Cycle-Car（三轮小车）、Performance（Performance，体育意义上的『表现』），还有其他种种。水力卫浴这个观念，据我想得起来的，只有一个孩子，就是 Tub（浴缸）。Tub——这个词在今天的英语里听来出奇地带着旧世界的味道；可另一方面，在南斯拉夫，它却新潮得很。由此又引出国际英语词里极古怪的一类：那些压根儿就不曾是地道英语的词。比如 a Smoking（烟装）、a Dancing（舞厅）、a Five-o’clock（五点茶）——这些说法，除了欧洲大陆，在哪儿都不曾有过。至于 High-Life（上流生活）——在雅典那么风行的一个词，那里人把它拼作约塔、伽马、拉姆达、约塔、斐（iota, gamma, lambda, iota, phi）——那得追溯到我们国民文化史上遥远的维多利亚时代中期了。」
+「说起酒吧，」他们在咖啡馆门前一张小桌旁坐定，切利弗说，「你们可曾起过念头，把那些流通成了国际货币的英语单词一一开列出来？那是一份相当古怪的选目，在我看来，它多少照出了我们盎格鲁-撒克逊文明的性质与意义。莎士比亚的语言里，享有完全全球通行的词有三个：Bar（酒吧）、Sport（体育）和 W.C.（厕所）。如今它们是同样地道的好芬兰语，一如它们是地道的好英语。这几个词，个个都拥有一个我不妨称之为『家族』的东西。围绕『Bar』这个观念，聚拢着一批别的国际词，诸如 Bitter（苦啤酒）、Cocktail（鸡尾酒）、Whiskey（威士忌）之类。『Sport』则夸耀一个人丁兴旺的家族——比如 Match（比赛），比如 Touring Club（观光俱乐部）、作动词用的 Box（拳击）、Cycle-Car（三轮小车）、Performance（体育意义上的『表现』），还有其他种种。水力卫浴这个观念，据我想得起来的，只有一个孩子，就是 Tub（浴缸）。Tub——这个词在今天的英语里听来出奇地带着旧世界的味道；可另一方面，在南斯拉夫，它却新潮得很。由此又引出国际英语词里极古怪的一类：那些压根儿就不曾是地道英语的词。比如 a Smoking（无尾晚礼服）、a Dancing（舞厅）、a Five-o’clock（五点茶）——这些说法，除了欧洲大陆，在哪儿都不曾有过。至于 High-Life（上流生活）——在雅典那么风行的一个词，那里人把它拼作约塔、伽马、拉姆达、约塔、斐（iota, gamma, lambda, iota, phi）——那得追溯到我们国民文化史上遥远的维多利亚时代中期了。」
 
 「还有 Spleen（忧郁），」卡登先生说，「你把 Spleen 给忘了。那要追溯到久远得多的年代。好一个贵族气派的词；我们竟是傻瓜，任它绝了种。如今要想听人把它说出口，得上法国去。」
 
@@ -7376,7 +7376,7 @@ Mrs. Aldwinkle, who in the middle of the tumult had suddenly reappeared (Irene 
 
 「锡耶纳是臭名远扬的，」他压低声音说。「那些在博洛尼亚、罗马或者比萨拿不到学位的低能儿，就跑到那儿去，把自己混成了医生。」
 
-奥尔德温克尔太太在一片忙乱当中突然重新露了面（艾琳不知道她是从哪儿冒出来的），表达了她的骇然。医生是她的专门学问之一；挑医生，她向来极其讲究。奥尔德温克尔太太一生害过一系列饶有兴致的病——三场精神崩溃、一场阑尾炎、痛风，外加形形色色的流感、肺炎之类，但全是贵族气派、拿得出手的病；因为奥尔德温克尔太太把病痛分得泾渭分明：哪些是俗气的病，哪些是绅士派头的病。慢性便秘、疝气、静脉曲张（穷人们给这类病起的骇人叫法是「坏腿」）——这些显然都是俗气的病，体面人压根害不得，或者退一步说，纵然害了，也断断讲不得。她害过的病个个都极其精致，相应地也极其昂贵。凡关于医生的事——英国的、法国的、瑞士的、德国的、瑞典的、乃至日本的医生——凡她不知道的，皆不值得知道。卡登先生关于锡耶纳大学的那番话，给她留下了极深的印象。
+奥尔德温克尔太太在一片忙乱当中突然重新露了面（艾琳不知道她是从哪儿冒出来的），表达了她的骇然。医生是她的专门学问之一；挑医生，她向来极其讲究。奥尔德温克尔太太一生害过一系列颇有意思的病——三场精神崩溃、一场阑尾炎、痛风，外加形形色色的流感、肺炎之类，但全是贵族气派、拿得出手的病；因为奥尔德温克尔太太把病痛分得泾渭分明：哪些是俗气的病，哪些是绅士派头的病。慢性便秘、疝气、静脉曲张（穷人们给这类病起的骇人叫法是「坏腿」）——这些显然都是俗气的病，体面人压根害不得，或者退一步说，纵然害了，也断断讲不得。她害过的病个个都极其精致，相应地也极其昂贵。凡关于医生的事——英国的、法国的、瑞士的、德国的、瑞典的、乃至日本的医生——凡她不知道的，皆不值得知道。卡登先生关于锡耶纳大学的那番话，给她留下了极深的印象。
 
 ===Original===
 “The only thing to do,” she said decisively, “is for Hovenden to drive straight back to Rome and bring back a specialist. At once.” She spoke peremptorily. It was a comfort for her, in her present distress of mind, to be able to do something, to make arrangements, to order people about, even herself to carry and fetch. “The Principessa gave me the name of a wonderful man. I’ve got it written down somewhere. Come.” And she darted off to her room.
@@ -7518,7 +7518,7 @@ The bearers filed in, bringing with them from the fields a healthy smell of swea
 
 蒙福的是傻子，卡登先生想，因为他们必什么都看不见。又或许他们看得见，而看见了，却仍能宽慰地相信来世的补偿与永恒的公道。无论哪种情形——看不见也好，看见了却仍旧信也好——他们都是傻子。不过话说回来，信仰多半是一切解决办法里最好的一个，卡登先生接着想道。因为它容人看见而不必回避。它让人接受事实，又为事实辩护。在一个信者眼里，一两口棺材的存在，并不妨碍他欣赏桑米凯利的建筑。
 
-抬棺人鱼贯而入，从田里带来一股健康的汗味。他们为这场合穿了本该是白色罩袍的衣裳——那其实是些相当脏、皱巴巴的白色防尘罩衣。他们看上去像一支清一色由裁判员组成的板球队。抬棺人之后进来的是神父，身后还跟着一个迷你裁判，罩衣短得遮不住他裸露的膝盖。仪式开始了。神父像跟人赌输了似的，一口气背诵着他的拉丁经文；抬棺人们参差不齐、不成调子地齐声吼回那些听不懂的应答。念到较长的祷文时，他们便互相聊起收葡萄的事。那男孩先挠了挠头，又挠了挠屁股，最后抠起鼻子来。神父祷告得那么快，所有的词都熔成了一体，变成了一个词。卡登先生纳闷，天主教会为什么不批准使用转经轮。一台每分钟六八百转的小小电动机，一天能完成数量惊人的虔诚功课，而且花费比一位神父便宜得多。
+抬棺人鱼贯而入，从田里带来一股健康的汗味。他们为这场合穿了本该是白色罩袍的衣裳——那其实是些相当脏、皱巴巴的白色防尘罩衣。他们看上去像一支清一色由裁判员组成的板球队。抬棺人之后进来的是神父，身后还跟着一个迷你裁判，罩衣短得遮不住他裸露的膝盖。仪式开始了。神父像同人打着赌似的，一口气背诵着他的拉丁经文；抬棺人们参差不齐、不成调子地齐声吼回那些听不懂的应答。念到较长的祷文时，他们便互相聊起收葡萄的事。那男孩先挠了挠头，又挠了挠屁股，最后抠起鼻子来。神父祷告得那么快，所有的词都熔成了一体，变成了一个词。卡登先生纳闷，天主教会为什么不批准使用转经轮。一台每分钟六八百转的小小电动机，一天能完成数量惊人的虔诚功课，而且花费比一位神父便宜得多。
 
 ===Original===
 “Baa baba, baa baa, Boo-oo-baa,” bleated the priest.
@@ -7548,7 +7548,7 @@ The service was over; the bearers picked up the coffin and carried it to the hea
 ===Chinese===
 「咩，」唱诗班低五度回敬道。
 
-男孩端出了水和一种掸刷。神父再度绕行灵床，用蘸湿的掸刷梢头洒下水珠；小裁判跟在他身后随行，提着自己外衣的下摆。抬棺人们这会儿在一旁一本正经地交头接耳，谈着葡萄的事。
+男孩端出了水和一种掸刷。神父再度绕行灵床，用蘸湿的掸刷梢头洒下水珠；小裁判跟在他身后随行，提着神父外衣的下摆。抬棺人们这会儿在一旁一本正经地交头接耳，谈着葡萄的事。
 
 有时候，卡登先生想，心灵把它的角色演得如此庄重、如此出色，叫人不能不信它的实在与终极的意义。一场庄严举行的仪式具有压倒一切的说服力——至少在那一刻是如此。可要是仪式被演得随随便便、马马虎虎，由一群全不去想这仪典本该象征什么的人来演，人们便会察觉符号背后空无一物，要紧的只是表演——肉体那恰到好处的表演——而肉体，那注定朽坏的肉体，才是唯一骇人的事实。
 
@@ -7618,7 +7618,7 @@ Calamy said nothing. The truth was, he was reflecting, that she didn’t bear th
 
 “Of course,” he said; but the tone of his voice did not carry much conviction.
 ===Chinese===
-「那你干吗不想我？」玛丽·思里普洛问。她用一只胳膊肘撑起身子，俯向他；另一只手揉乱他的头发。「我就经不起想吗？」她问。她手里攥着满满一把他的浓发；轻轻地、试探性地扯着，仿佛在为更狠的招数做准备，仿佛在为更猛的一扯稳住手劲。她感到一阵想弄痛他的欲望。哪怕就在她怀里，她一面想，一面他还是从她这儿逃掉了，他干脆就不在这儿。「我就经不起想吗？」她又说了一遍，把他的头发扯得比方才重了些。
+「那你干吗不想我？」玛丽·思里普洛问。她用一只胳膊肘撑起身子，俯向他；另一只手揉乱他的头发。「我就经不起想吗？」她问。她手里攥着满满一把他的浓发；轻轻地、试探性地扯着，仿佛在为更狠的招数做准备，仿佛在为更猛的一扯稳住手劲。她感到一阵想弄痛他的欲望。哪怕就在她怀里，她心里想着，他还是从她这儿逃掉了，他干脆就不在这儿。「我就经不起想吗？」她又说了一遍，把他的头发扯得比方才重了些。
 
 卡拉米什么也没说。实情是——他心里正想着——她确实经不起想。跟许许多多别的事情一样。人的全部日常生活，是在薄冰上滑行，是水甲虫掠过深水那层看不见的表皮。跺得稍重一点，压得稍偏一点，你就掉了下去，就在一种危险而陌生的元素里扑腾。就拿这档子爱情的营生来说吧——它根本经不起想；它驮得住你，条件是你永不停下来想。可想又是必需的，必需破开冰面、沉进深处。然而人还是疯狂地、不顾死活地，一路滑了下去。
 
@@ -7863,7 +7863,7 @@ Miss Thriplow smiled a Christian smile. “You think it’s a joke,” she said,
 
 「我敢肯定，他宁可您别去，」思里普洛小姐说。「他要的就是别去打扰他。这我太理解了，」她重复了一遍。
 
-卡登先生好奇地打量着她；她脸上焕发着一种明朗而郑重的安详。「想不到连您也要遁世了，」他说，眼里闪着光。自可怜的格蕾丝那阴郁的葬礼之前以来，他还从来不曾这样快活过。
+卡登先生好奇地打量着她；她脸上焕发着一种明朗而郑重的安详。「真奇怪，您怎么没也跟着遁世呢，」他说，眼里闪着光。自可怜的格蕾丝那阴郁的葬礼之前以来，他还从来不曾这样快活过。
 
 思里普洛小姐绽出一个基督徒式的微笑。「您觉得这是玩笑，」她摇着头说。「可这不是玩笑，真的，您是知道的。」
 
@@ -7874,7 +7874,7 @@ Miss Thriplow smiled a Christian smile. “You think it’s a joke,” she said,
 
 “Quite,” said Mr. Cardan. “You’re perfectly right.”
 ===Chinese===
-「我肯定它不是玩笑，」卡登先生连忙辩白。「而且请相信我，我绝没有暗示它是玩笑的意思。绝没有，我说话算话。我不过是说——完全是正经地说的，我向您保证——我感到奇怪，连您也……」
+「我肯定它不是玩笑，」卡登先生连忙辩白。「而且请相信我，我绝没有暗示它是玩笑的意思。绝没有，我说话算话。我不过是说——完全是正经地说的，我向您保证——我感到奇怪，您怎么没也……」
 
 「唔，您瞧，依我看，未必非得连人带身子躲到远处去，」思里普洛小姐解释道。「我一向觉得，一个人只要愿意，就是在伦敦市中心也能过隐士的生活，在哪儿都行。」
 
@@ -8139,7 +8139,7 @@ Tonight she sat for some time in front of the open book, pen in hand, without wr
 
 随后是那条论祷告笔记的一条推论。「毫无疑问，」她写道，「祷告的实际操作技巧——跪下来，把脸埋进双手，*用听得见的声音*念出那些字句，字句又被投向空无一物的空间——正是凭着它与日常生活寻常举动之间的全然相异，帮助人进入虔诚的心境。……」
 
-这天夜里，她在摊开的本子前坐了好一阵，手握着笔，一个字也没写。她沉思地皱着眉，咬着笔杆的一端。末了她记下一条：「圣奥古斯丁、圣方济各和圣依纳爵·罗耀拉，皈依之前都过着放荡的生活。」随后她翻开另一本、她那不保密的本子，写道：「X 与 Y 是自幼相交的老友。X 锐气逼人，Y 胆小怕事；Y 仰慕 X。Y 趁 X 在前线打仗的时候，娶了一个热烈的性子，这女人肯跟 Y，怜悯（他负了伤）多于爱情。生了一个孩子。X 回来了，爱上了 Y 的妻子 A。炽烈的恋情，日甚一日的心灵苦楚——在她那面，是因为她欺骗着 Y——她喜欢他、敬重他，却又不敢向他言明，生怕失掉孩子；在他那面，是因为他觉得自己理应摈绝这一类事情，把自己献给上帝，等等；事实上，他感到了皈依的先兆。一天夜里，他们断定分手的时辰到了；不能再这样下去——她是因为那欺瞒，他是因为神秘主义，等等。这是一个极其动人的场面，缠绵了整整最后一个贞洁的夜晚。不幸 Y 因了某种缘故——孩子病了，或是诸如此类——发现 A 并不像她所说的那样住在她母亲家，而是在别处。清晨一早，Y 到 X 的寓所去求他帮忙寻找 A。一眼看见 A 的大衣和帽子搁在客厅沙发上；全明白了。盛怒之下扑向 X；X 在自卫中杀死了他。完。不过有个问题：这样收尾是不是「咔嗒」声太重了？太警句化了，这么说吧？我不知道在这二十世纪，还能不能容许自己享受这般奏效的戏剧手法这份奢侈。是不是该写得更*平淡*些，不知怎么的？更*terre-à-terre*（法语：脚踏实地）些，更照实生活些？我觉得这样的结局几乎算是趁读者不备占了便宜。应当另作安排。可问题是，怎么安排？能不能让他们分开，再写出他们各自过活——她*en bonne mère de famille*（法语：安分守己的贤妻良母），他做修道院修士？那会把故事拖得要命，是不是？这事得仔细想想。」
+这天夜里，她在摊开的本子前坐了好一阵，手握着笔，一个字也没写。她沉思地皱着眉，咬着笔杆的一端。末了她记下一条：「圣奥古斯丁、圣方济各和圣依纳爵·罗耀拉，皈依之前都过着放荡的生活。」随后她翻开另一本、她那不保密的本子，写道：「X 与 Y 是自幼相交的老友。X 锐气逼人，Y 胆小怕事；Y 仰慕 X。Y 趁 X 在前线打仗的时候，娶了一个热烈的性子，这女人肯跟 Y，怜悯（他负了伤）多于爱情。生了一个孩子。X 回来了，爱上了 Y 的妻子 A。炽烈的恋情，日甚一日的心灵苦楚——在她那面，是因为她欺骗着 Y——她喜欢他、敬重他，却又不敢向他言明，生怕失掉孩子；在他那面，是因为他觉得自己理应摈绝这一类事情，把自己献给上帝，等等；事实上，他感到了皈依的先兆。一天夜里，他们断定分手的时辰到了；不能再这样下去——她是因为那欺瞒，他是因为神秘主义，等等。这是一个极其动人的场面，缠绵了整整最后一个贞洁的夜晚。不幸 Y 因了某种缘故——孩子病了，或是诸如此类——发现 A 并不像她所说的那样住在她母亲家，而是在别处。清晨一早，Y 到 X 的寓所去求他帮忙寻找 A。一眼看见 A 的大衣和帽子搁在客厅沙发上；全明白了。盛怒之下扑向 X；X 在自卫中杀死了他。完。不过有个问题：这样收尾是不是『咔嗒』声太重了？太警句化了，这么说吧？我不知道在这二十世纪，还能不能容许自己享受这般奏效的戏剧手法这份奢侈。是不是该写得更*平淡*些，不知怎么的？更*terre-à-terre*（法语：脚踏实地）些，更照实生活些？我觉得这样的结局几乎算是趁读者不备占了便宜。应当另作安排。可问题是，怎么安排？能不能让他们分开，再写出他们各自过活——她*en bonne mère de famille*（法语：安分守己的贤妻良母），他做修道院修士？那会把故事拖得要命，是不是？这事得仔细想想。」
 
 ===Original===
 She shut the book and put the cap on her fountain pen, feeling that she had done a good evening’s work. Calamy was now safely laid down in pickle, waiting to be consumed whenever she should be short of fictional provisions.
@@ -8330,7 +8330,7 @@ Chelifer laughed good-humouredly. “Perhaps you’re right,” he said. “Thou
 ===Chinese===
 「恰恰相反，」卡拉米答道，「从历史事实看，他们通常都是智力最高超的人。佛陀、耶稣、老子、波墨——尽管他有他那些车轮与痛悔、他那些盐和硫磺——还有斯维登堡（Swedenborg）。再说艾萨克·牛顿爵士（Sir Isaac Newton）呢？他三十岁以后几乎抛下数学，转向了神秘主义。倒不是说他是个特别高明的神秘主义者；他不是。可他努力想成为这样的人；总不能说，他是以脑袋软而出名的吧。不，变成神秘主义者的不是傻瓜。要认识到我们生活于其中的这个世界何等异样、何等神秘，是需要相当的智力和想象力的。傻瓜们，那数不清的傻瓜们，把这一切视作理所当然，在表面上欢欢喜喜地滑来滑去，从不想到打听底下是什么。他们满足于表象——比如你们那条哈罗路，或者洛东达咖啡馆——管它们叫现实，接着还要痛骂任何对这些浅表符号底下的东西发生兴趣的人，骂他是浪漫的低能儿。」
 「可逃开是懦怯，」切利弗坚持道。「对每一百个人里的九十九个来说是现实的东西——哪怕它其实算不上真实——人无权视而不见。人没有这个权利。」
-「为什么不呢？」卡拉米问。一个人有权长成六英尺九英寸高，有权穿十六码的靴子。哪怕每一百万人里像他这样的不超过三四个，他也有这个权利。凭什么一个人就没有权利生来便带着一颗不同寻常的心灵，一颗不满足于表象浮面生活的心灵呢？
+「为什么不呢？」卡拉米问。「一个人有权长成六英尺九英寸高，有权穿十六码的靴子。哪怕每一百万人里像他这样的不超过三四个，他也有这个权利。凭什么一个人就没有权利生来便带着一颗不同寻常的心灵，一颗不满足于表象浮面生活的心灵呢？」
 「可这样的心灵是不相干的，是个畸形，」切利弗说。「在现实生活里——或者随您怎么说，在我们姑且当作真实的那种生活里——占上风的是另外那些心灵，它们才是常规。那些畜生般的心灵。我再说一遍：您没有权利从这里逃开。您若想知道人生是什么，就得拿出勇气，照人类大多数实际生活的那样去生活。我向您担保，那是相当令人作呕的。」
 「您那感伤劲儿又来了，」卡拉米抱怨道。「您不过是寻常品种的感伤主义者倒了个个儿。寻常的那种假装所谓现实生活比实际更玫瑰色。倒过来的那种则对它的种种恐怖津津乐道、咂咂品味。两种情形下的坏根子是同一个——对虚幻之物的过分牵挂。明白人看这个表象的世界，既不带太多的玫瑰色，也不带太多的乖戾气，看罢便继续前行。还有那深一层的真实等着去找呢；它更有意思。……」
 「那么，您要一概谴责那无数在表面上度过一生的人吗？」

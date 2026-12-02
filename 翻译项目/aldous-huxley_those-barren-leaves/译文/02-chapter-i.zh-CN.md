@@ -106,7 +106,7 @@ She took the telegram and opened it.
 “It’s from Mr. Calamy,” she explained to the butler. “He says he’s coming by the three-twenty and will walk up. I suppose you had better have his room got ready for him.”
 
 ===Chinese===
-“是卡拉米先生拍来的，”她向管家解释道，“他说他搭三点二十的车来，会自己走上山。我想你们最好把他的房间先收拾好。”
+「是卡拉米先生拍来的，」她向管家解释道，「他说他搭三点二十的车来，会自己走上山。我想你们最好把他的房间先收拾好。」
 
 ===Original===
 The butler retired; but instead of going on with her work, Miss Thriplow leaned back in her chair and pensively lighted a cigarette.
@@ -124,7 +124,7 @@ Miss Thriplow came down at four o’clock, after her siesta, dressed, not in the
 From what Mrs. Aldwinkle had said about him Miss Thriplow flattered herself that she knew just the sort of man he was. Rich, handsome, and what an amorist! Mrs. Aldwinkle had dwelt, of course, very lengthily and admiringly on that last quality. The smartest hostesses pursued him; he was popular in the best and most brilliant sets. But not a mere social butterfly, Mrs. Aldwinkle had insisted. On the contrary, intelligent, fundamentally serious, interested in the arts and so on. Moreover, he had left London at the height of his success and gone travelling round the world to improve his mind. Yes, Calamy was thoroughly serious. Miss Thriplow had taken all this with a grain of salt; she knew Mrs. Aldwinkle’s weakness for being acquainted with great men and her habit, when the admittedly Great were lacking, of promoting her common acquaintances to the rank of greatness. Deducting the usual seventy-five percent rebate from Mrs. Aldwinkle’s encomiums, she pictured to herself a Calamy who was one of Nature’s Guardsmen, touched, as Guardsmen sometimes are, with that awed and simple reverence for the mysteries of art, which makes these aristocratic autodidacts frequent the drawing-rooms where highbrows are to be found, makes them ask poets out to expensive meals, makes them buy cubist drawings, makes them even try, in secret, to write verses and paint themselves. Yes, yes, Miss Thriplow thought, she perfectly knew the type. That was why she had made these preparations—put on that masterpiece of a fashionable black dress, those pearls, those rings; that was why she had donned, at the same time, the dashing manner of one of those brilliant, equivocal-looking, highborn young women at whose expense, according to Mrs. Aldwinkle, he had scored his greatest amorous triumphs. For Miss Thriplow didn’t want to owe any of her success with this young man—and she liked to be successful with everybody—to the fact that she was a female novelist of good repute. She wanted, since he was one of Nature’s Guardsmen with a fortuitous weakness for artists, to present herself to him as one of Nature’s Guardswomen with a talent for writing equally fortuitous and unessential. She wanted to show him that, after all, she was quite up to all this social business, even though she *had* been poor once, and a governess at that (and, knowing her, Miss Thriplow was sure that Mrs. Aldwinkle couldn’t have failed to tell him that). She would meet him on level terms, as Guardswoman to Guardsman. Afterwards, when he had liked her for her Guardish qualities, they could get down to art and he could begin to admire her as a stylist as well as a brilliant young woman of his own sort.
 
 ===Chinese===
-根据奥尔德温克尔太太的介绍，思里普洛小姐自信已把他的底细摸了个透。有钱，漂亮，而且——好一个情场圣手！这最后一条品质，奥尔德温克尔太太当然讲得又长又仰慕。最时髦的女主人个个追他；他在最上等、最风光的圈子里左右逢源。可他并非一只光会社交的花蝴蝶，奥尔德温克尔太太坚持说。恰恰相反：聪明，骨子里严肃，醉心艺术，云云。何况，他还在功成名就的顶点撇下伦敦，环游世界去砥砺心智。是的，卡拉米彻底地严肃。这些话思里普洛小姐只打了折扣听；她深知奥尔德温克尔太太的软处——巴不得结识大人物，一旦公认的大人物告缺，便把她那些平平之交提拔进伟人行列。把奥尔德温克尔太太的颂词照例打个七五折之后，她在心里描出的卡拉米，是造化的一名近卫军，带着——正如近卫军偶尔会染上的那样——一种对艺术奥秘既敬畏又天真的崇敬；正是这份崇敬，引得这些贵族的自学成才者频频光顾文人聚座的客厅，请诗人下馆子吃大餐，买立体派素描，甚至还偷偷自己试着写诗弄画。是啊是啊，思里普洛小姐想，这一类型她清楚得很。所以她才有这一番准备——穿上那件时髦黑裙中的杰作，戴上那些珍珠、那些戒指；所以她才同时又披挂上那副意气扬扬的做派，扮成那种光彩照人、神情暧昧的高门第少女——据奥尔德温克尔太太说，他最得意的情场战绩正是在这类女子身上赢下的。思里普洛小姐喜欢处处讨人喜欢；而对这个年轻人，她不愿自己的任何成功归因于「她是个口碑尚佳的女小说家」这一事实。既然他是造化的近卫军、碰巧偏爱艺术家几分，她便要以造化的近卫军女子自居出现在他面前，那支写作的笔，同样只是碰巧、无足轻重。她要让他看到，尽管她*确实*穷过，甚至还当过家庭女教师（思里普洛小姐了解女主人的为人，断定这一层她不可能不告诉他），可她终究完全拿得下这一套社交的营生。她要以近卫军女子对近卫军汉子的对等身份与他相见。往后等他喜欢上了她这份近卫军的气质，他们再俯下身来谈艺术，他就会开始不仅把她当作自己同类那种光彩照人的年轻女子，而且当作一个文体家来倾慕。
+根据奥尔德温克尔太太的介绍，思里普洛小姐自信已把他的底细摸了个透。有钱，漂亮，而且——好一个情场圣手！这最后一条品质，奥尔德温克尔太太当然讲得又长又仰慕。最时髦的女主人个个追他；他在最上等、最风光的圈子里左右逢源。可他并非一只光会社交的花蝴蝶，奥尔德温克尔太太坚持说。恰恰相反：聪明，骨子里严肃，醉心艺术，云云。何况，他还在功成名就的顶点撇下伦敦，环游世界去砥砺心智。是的，卡拉米彻底地严肃。这些话思里普洛小姐只打了折扣听；她深知奥尔德温克尔太太的软处——巴不得结识大人物，一旦公认的大人物告缺，便把她那些平平之交提拔进伟人行列。把奥尔德温克尔太太的颂词照例扣掉七成五之后，她在心里描出的卡拉米，是造化的一名近卫军，带着——正如近卫军偶尔会染上的那样——一种对艺术奥秘既敬畏又天真的崇敬；正是这份崇敬，引得这些贵族的自学成才者频频光顾文人聚座的客厅，请诗人下馆子吃大餐，买立体派素描，甚至还偷偷自己试着写诗弄画。是啊是啊，思里普洛小姐想，这一类型她清楚得很。所以她才有这一番准备——穿上那件时髦黑裙中的杰作，戴上那些珍珠、那些戒指；所以她才同时又披挂上那副意气扬扬的做派，扮成那种光彩照人、神情暧昧的高门第少女——据奥尔德温克尔太太说，他最得意的情场战绩正是在这类女子身上赢下的。思里普洛小姐喜欢处处讨人喜欢；而对这个年轻人，她不愿自己的任何成功归因于「她是个口碑尚佳的女小说家」这一事实。既然他是造化的近卫军、碰巧偏爱艺术家几分，她便要以造化的近卫军女子自居出现在他面前，那支写作的笔，同样只是碰巧、无足轻重。她要让他看到，尽管她*确实*穷过，甚至还当过家庭女教师（思里普洛小姐了解女主人的为人，断定这一层她不可能不告诉他），可她终究完全拿得下这一套社交的营生。她要以近卫军女子对近卫军汉子的对等身份与他相见。往后等他喜欢上了她这份近卫军的气质，他们再俯下身来谈艺术，他就会开始不仅把她当作自己同类那种光彩照人的年轻女子，而且当作一个文体家来倾慕。
 
 ===Original===
 Her first sight of him confirmed her in her belief that she had been right to put on all her jewellery and her dashing manner. For the butler ushered into the room positively the young man who, on the covers of illustrated magazines, presses his red lips to those of the young woman of his choice. No, that was a little unfair. He was not quite so intolerably handsome and silly as that. He was just one of those awfully nice, well-brought-up, uneducated young creatures who are such a relief, sometimes, after too much highbrow society. Brown, blue-eyed, soldierly and tall. Frightfully upper class and having all the glorious self-confidence that comes of having been born rich and in a secure and privileged position; a little insolent, perhaps, in his consciousness of good looks, in his memory of amorous successes. But lazily insolent; the roasted quails fell into his mouth; it was unnecessary to make an effort. His eyelids drooped in a sleepy arrogance. She knew all about him, at sight; oh, she knew everything.
@@ -152,23 +152,23 @@ That she’d been a governess? Miss Thriplow wondered.
 “And from lots of other people,” he went on. “Not to mention your books.”
 
 ===Chinese===
-“您是卡拉米先生，”她终于向他宣布。
+「您是卡拉米先生，」她终于向他宣布。
 
 他颔首。
 
-“我叫玛丽·思里普洛。旁人都出门了。我会尽力让您玩得高兴。”
+「我叫玛丽·思里普洛。旁人都出门了。我会尽力让您玩得高兴。」
 
-他又鞠一躬，握住她伸来的手。“关于您，莉莲·奥尔德温克尔跟我讲过许多，”他说。
+他又鞠一躬，握住她伸来的手。「关于您，莉莲·奥尔德温克尔跟我讲过许多，」他说。
 
 讲过她当过家庭女教师？思里普洛小姐纳闷。
 
-“还有许许多多别的人也讲过，”他接着说，“更不必说您那些书了。”
+「还有许许多多别的人也讲过，」他接着说，「更不必说您那些书了。」
 
 ===Original===
 “Ah; but don’t let’s talk of those,” she waved them airily away. “They’re irrelevant, one’s old books—irrelevant because they’re written by someone who has ceased to exist. Let the dead bury their dead. The only book that counts is the one one’s writing at the moment. And by the time that it’s published and other people have begun to read it, that too has become irrelevant. So that there never is a book of one’s own that it’s interesting to talk about.” Miss Thriplow spoke languidly, with a little drawl, smiling as she spoke and looking at Calamy with half-closed eyes. “Let’s talk of something more interesting,” she concluded.
 
 ===Chinese===
-“啊，可咱们别谈那些，”她潇洒地一挥手，把它们挥到一边。“都是不相干的东西，一个人旧日的书——不相干，因为写出它们的那个人已经不复存在。让死人去埋葬他们的死人吧。算数的只有眼下正在写的这一本。而等它印出来、旁人开始读它的时候，它也又成了不相干的东西。所以，自己的书从来就没有一本是谈起来有意思的。”思里普洛小姐懒洋洋地说，微微拖着长音，边说边微笑，半阖着眼望卡拉米。“咱们谈点更有意思的吧，”她收了尾。
+「啊，可咱们别谈那些，」她潇洒地一挥手，把它们挥到一边。「都是不相干的东西，一个人旧日的书——不相干，因为写出它们的那个人已经不复存在。让死人去埋葬他们的死人吧。算数的只有眼下正在写的这一本。而等它印出来、旁人开始读它的时候，它也又成了不相干的东西。所以，自己的书从来就没有一本是谈起来有意思的。」思里普洛小姐懒洋洋地说，微微拖着长音，边说边微笑，半阖着眼望卡拉米。「咱们谈点更有意思的吧，」她收了尾。
 
 ===Original===
 “The weather,” he suggested.
@@ -178,47 +178,47 @@ That she’d been a governess? Miss Thriplow wondered.
 “Well, it’s a subject,” said Calamy, “about which, as a matter of fact, I can speak at the moment with interest—I might almost say with warmth.” He pulled out a coloured silk handkerchief and wiped his face. “Such an inferno as those dusty roads in the plain I never walked through before. Sometimes, I confess, in this Italian glare I pine for the glooms of London, the parasol of smoke, the haze that takes the edge off a building at a hundred yards and hangs mosquito netting halfway down every vista.”
 
 ===Chinese===
-“天气，”他提议。
+「天气，」他提议。
 
-“有何不可？”
+「有何不可？」
 
-“唔，天气这个题目嘛，”卡拉米说，“此刻我谈起来倒是真有兴趣——几乎可以说是满怀热望。”他抽出一方彩色丝帕，擦了擦脸。“平原上那些尘土飞扬的路，那样一座地狱，我以前从没穿行过。我承认，有时候，在意大利这片白花花的强光里，我竟渴望起伦敦的昏暗、那把烟的阳伞、那层让百码开外的楼房褪去棱角、又在每一条街景半腰挂上蚊帐的薄雾。”
+「唔，天气这个题目嘛，」卡拉米说，「此刻我谈起来倒是真有兴趣——几乎可以说是满怀热望。」他抽出一方彩色丝帕，擦了擦脸。「平原上那些尘土飞扬的路，那样一座地狱，我以前从没穿行过。我承认，有时候，在意大利这片白花花的强光里，我竟渴望起伦敦的昏暗、那把烟的阳伞、那层让百码开外的楼房褪去棱角、又在每一条街景半腰挂上蚊帐的薄雾。」
 
 ===Original===
 “I remember meeting a Sicilian poet,” said Miss Thriplow, who had invented this successor of Theocritus on the spur of the moment, “who said just the same. Only he preferred Manchester. *Bellissima* Manchester!” She turned up her eyes and brought her hands together with a clap. “He was a specimen in that glorious menagerie one meets at Lady Trunion’s.” That was a good name to drop casually like that. Lady Trunion’s was one of the salons where Nature’s Guardsmen and Guardswomen encountered the funnies and the fuzzy-wuzzies—in a word, the artists. By using the word “menagerie,” Miss Thriplow put herself, with Calamy, on the Guardsmen’s side of the bars.
 
 ===Chinese===
-“我记得结识过一位西西里诗人，”思里普洛小姐说——这位忒奥克里托斯的传人，是她灵机一动现编出来的——“他说过一模一样的话。只是他更偏爱曼彻斯特。*Bellissima*（意语：美极了）曼彻斯特！”她眼珠朝上一翻，两手啪地一合。“他是特鲁尼恩夫人那座辉煌动物园里能碰见的一件展品。”这样随口抛出一个响当当的名字，抛得妙。特鲁尼恩夫人的沙龙，正是造化的近卫军男女与各路活宝、毛茸茸的家伙们碰头的地方之一——一句话，与艺术家们碰头。用了「动物园」这个词，思里普洛小姐便把自己连同卡拉米一起，划到了栏杆近卫军的一侧。
+「我记得结识过一位西西里诗人，」思里普洛小姐说——这位忒奥克里托斯的传人，是她灵机一动现编出来的——「他说过一模一样的话。只是他更偏爱曼彻斯特。*Bellissima*（意语：美极了）曼彻斯特！」她眼珠朝上一翻，两手啪地一合。「他是特鲁尼恩夫人那座辉煌动物园里能碰见的一件展品。」这样随口抛出一个响当当的名字，抛得妙。特鲁尼恩夫人的沙龙，正是造化的近卫军男女与各路活宝、毛茸茸的家伙们碰头的地方之一——一句话，与艺术家们碰头。用了「动物园」这个词，思里普洛小姐便把自己连同卡拉米一起，划到了栏杆近卫军的一侧。
 
 ===Original===
 But the effect of the talismanic name on Calamy was not what she had expected. “And does that frightful woman still continue to function?” he said. “You must remember I’ve been away for a year; I’m not up to date.”
 
 ===Chinese===
-但这个护符般的名字在卡拉米身上唤起的反应，却与她料想的不同。“那个可怕的女人还在照常运转么？”他说，“您得记着，我走开一年了；行情不灵。”
+但这个护符般的名字在卡拉米身上唤起的反应，却与她料想的不同。「那个可怕的女人还在照常运转么？」他说，「您得记着，我走开一年了；行情不灵。」
 
 ===Original===
 Miss Thriplow hastily readjusted the expression of her face, the tone of her voice. Smiling with a knowing contempt, she said: “But she’s nothing to Lady Giblet, is she? For real horrors you must go to her. Why, the house is positively a *mauvais lieu*.” She moved her jewelled hand from side to side with the gesture of a connoisseur in horror.
 
 ===Chinese===
-思里普洛小姐连忙重新调好脸上的表情、嗓音里的调门。她带着心照不宣的轻蔑微笑道：“可她比吉布利特夫人又算得了什么，不是吗？要领略货真价实的恐怖，您得上她那儿去。嘿，那座宅子干脆就是一处 *mauvais lieu*（法语：藏污纳垢之所）。”她那只缀满珠宝的手左右一摆，姿势俨然一位恐怖鉴赏家。
+思里普洛小姐连忙重新调好脸上的表情、嗓音里的调门。她带着心照不宣的轻蔑微笑道：「可她比吉布利特夫人又算得了什么，不是吗？要领略货真价实的恐怖，您得上她那儿去。嘿，那座宅子干脆就是一处 *mauvais lieu*（法语：藏污纳垢之所）。」她那只缀满珠宝的手左右一摆，姿势俨然一位恐怖鉴赏家。
 
 ===Original===
 Calamy did not entirely agree. “Vulgarer, perhaps, at the Giblet’s; but not worse,” he said—and in a tone of voice, with an expression on his face that showed Miss Thriplow that he meant what he said and didn’t at the bottom of his soul secretly adore these social delights. “After having been away, as I have, for a year or so, to come back to civilization and find the same old people doing the same idiotic things—it’s astonishing. One expects everything to be quite different. I don’t know why; perhaps because one’s rather different oneself. But everything is exactly the same. The Giblet, the Trunion and even, let’s be frank, our hostess—though I’m honestly very fond of poor dear Lilian. There’s not the slightest change. Oh, it’s more than astonishing—it’s positively terrifying.”
 
 ===Chinese===
-卡拉米不完全同意。“在吉布利特家，兴许更俗；但并不更糟，”他说——那副腔调、那副神情让思里普洛小姐看明白，他这话是当真的，并不曾在灵魂深处暗暗迷恋这些社交的乐趣。“像我这样出门一年上下，再回到文明社会里，发现还是那同一批老人干着同样那些蠢事——真叫人惊讶。人本指望一切都面目全非才对。我不知道为什么；也许因为人自己先变得有点两样了。可一切分毫未改。吉布利特家、特鲁尼恩家，甚至——恕我们直言——咱们这位女主人，虽说我是真心疼可怜的莉莲。丝毫没有变化。哦，这岂止是惊讶——简直是骇人。”
+卡拉米不完全同意。「在吉布利特家，兴许更俗；但并不更糟，」他说——那副腔调、那副神情让思里普洛小姐看明白，他这话是当真的，并不曾在灵魂深处暗暗迷恋这些社交的乐趣。「像我这样出门一年上下，再回到文明社会里，发现还是那同一批老人干着同样那些蠢事——真叫人惊讶。人本指望一切都面目全非才对。我不知道为什么；也许因为人自己先变得有点两样了。可一切分毫未改。吉布利特家、特鲁尼恩家，甚至——恕我们直言——咱们这位女主人，虽说我是真心疼可怜的莉莲。丝毫没有变化。哦，这岂止是惊讶——简直是骇人。」
 
 ===Original===
 It was at this point in the conversation that Miss Thriplow became aware that she had made a huge mistake, that she was sailing altogether on the wrong tack. Another moment and she would have consummated a hideous error in social judgment, have irreparably made what she called, in her jovial undergraduatish moments, a “floater.” Miss Thriplow was very sensitive about her floaters. Memories of floaters had a way of sticking deep in her spirit, making wounds that never thoroughly healed. Cicatrized, the old scars still hurt from time to time. Suddenly, for no reason, in the middle of the night, or even in the middle of the jolliest party, she would remember an ancient floater—just like that, *à propos de bottes*—would remember and be overcome by a feeling of self-reproach and retrospective shame. And there was no remedy, no spiritual prophylaxis. One might do one’s best to invent triumphantly right and tactful alternatives to the floater—imagine oneself, for example, whispering to sister Fanny the mollifying instead of the bitter, wounding phrase; might walk in fancy with the airiest dignity out of Bardolph’s studio into the dirty little street, past the house with the canary hanging in the window (an exquisite touch the canary), away, away—when in fact (oh Lord, what a fool one had been, and how miserable, afterwards!), in actual fact one had stayed. One could do one’s best; but one could never really persuade oneself that the floater hadn’t happened. Imagination might struggle to annihilate the odious memory; but it never had power to win a decisive victory.
 
 ===Chinese===
-话谈到这一步，思里普洛小姐才省悟自己犯下了大错，航向偏得一塌糊涂。再迟一步，她就要把社交判断上一桩可怖的过错铸成定局，就要不可挽回地犯下她那种快活的大学生腔时刻口中的“floater”（大失着）了。思里普洛小姐对自己的大失着极其敏感。大失着的记性总有一种扎进她心灵深处的本领，留下的创口永难彻底愈合。疤是结了，旧痕仍不时作痛。半夜里，甚至最快活的宴会正中间，她会毫无来由地——就那么一下子，*à propos de bottes*（法语：没来由地）——想起一桩陈年的大失着，一想起来便被自责与事后的羞惭压倒。而这无可救药，没有任何心灵上的预防针。人可以竭力给那大失着编排出风光而得体的另一种说法——比如设想自己当初附在范妮妹妹耳边说的是抚慰的话，而不是那句又毒又伤人的话；可以在幻想里以最轻盈的尊严踱出巴道夫的画室，走进那条肮脏的小街，走过窗前挂着金丝雀的那户人家（金丝雀，神来的一笔），远去，远去——而事实上（主啊，自己那时是个多蠢的傻瓜，事后又多么苦恼！），千真万确，自己是留下没走的。人可以尽力而为；却永远无法真正说服自己那桩大失着不曾发生。想象力可以奋力去歼灭那段可憎的记忆；却永远赢不下一场决定性的胜利。
+话谈到这一步，思里普洛小姐才省悟自己犯下了大错，航向偏得一塌糊涂。再迟一步，她就要把社交判断上一桩可怖的过错铸成定局，就要不可挽回地犯下她那种快活的大学生腔时刻口中的「floater」（大失着）了。思里普洛小姐对自己的大失着极其敏感。大失着的记性总有一种扎进她心灵深处的本领，留下的创口永难彻底愈合。疤是结了，旧痕仍不时作痛。半夜里，甚至最快活的宴会正中间，她会毫无来由地——就那么一下子，*à propos de bottes*（法语：没来由地）——想起一桩陈年的大失着，一想起来便被自责与事后的羞惭压倒。而这无可救药，没有任何心灵上的预防针。人可以竭力给那大失着编排出风光而得体的另一种说法——比如设想自己当初附在范妮妹妹耳边说的是抚慰的话，而不是那句又毒又伤人的话；可以在幻想里以最轻盈的尊严踱出巴道夫的画室，走进那条肮脏的小街，走过窗前挂着金丝雀的那户人家（金丝雀，神来的一笔），远去，远去——而事实上（主啊，自己那时是个多蠢的傻瓜，事后又多么苦恼！），千真万确，自己是留下没走的。人可以尽力而为；却永远无法真正说服自己那桩大失着不曾发生。想象力可以奋力去歼灭那段可憎的记忆；却永远赢不下一场决定性的胜利。
 
 ===Original===
 And now, if she wasn’t careful, she’d have another floater rankling and suppurating in her memory. “How could I have been so stupid?” she thought, “how could I?” For it was obvious now that the dashing manner, the fashionable disguise were entirely inappropriate to the occasion. Calamy, it was clear, didn’t appreciate that sort of thing at all; he might have once, but he didn’t now. If she went on like this she’d have him putting her down as merely frivolous, worldly, a snob; and it would need time and enormous efforts to obliterate the disastrous first impression.
 
 ===Chinese===
-而眼下，稍一不慎，她的记忆里就又要添一桩隐隐作痛、化脓溃烂的大失着。“我怎么会蠢成这样？”她想，“怎么会呢？”因为现在再明白不过：那副神气的做派、那身时髦的伪装，与眼前的场合全然不相称。卡拉米分明对那一套毫无胃口；从前也许有，如今是没有了。她若再这么走下去，他就会把她归到轻浮、世故、势利那一类里去；而这灾难性的第一印象，要费去多少时光和多大力气才能抹平。
+而眼下，稍一不慎，她的记忆里就又要添一桩隐隐作痛、化脓溃烂的大失着。「我怎么会蠢成这样？」她想，「怎么会呢？」因为现在再明白不过：那副神气的做派、那身时髦的伪装，与眼前的场合全然不相称。卡拉米分明对那一套毫无胃口；从前也许有，如今是没有了。她若再这么走下去，他就会把她归到轻浮、世故、势利那一类里去；而这灾难性的第一印象，要费去多少时光和多大力气才能抹平。
 
 ===Original===
 Surreptitiously Miss Thriplow slipped the opal ring from off the little finger of her right hand, held it for a moment, clenched out of sight in her left; then, when Calamy wasn’t looking, pushed it down into the crevice between the padded seat and the back of her chintz-covered armchair.
@@ -230,13 +230,13 @@ Surreptitiously Miss Thriplow slipped the opal ring from off the little finger o
 “Terrifying!” she echoed. “Yes, that’s exactly the word. Those things *are* terrifying. The size of the footmen!” She held up one hand above her head. “The diameter of the strawberries!” She brought both hands (still far too glittering, she regretfully noticed, with their freight of rings) to within a foot of one another in front of her. “The inanity of the lion hunters! The roaring of the lions!” It was unnecessary to do anything with her hands now; she dropped them back into her lap and took the opportunity to rid herself of the scarab and the brilliants. And like the conjuror who makes patter to divert attention from the workings of his trick, she leaned forward and began to talk very rapidly and earnestly. “And seriously,” she went on, putting seriousness into her voice and smoothing the laughter out of her face, so that it was wonderfully round, earnest and ingenuous, “what rot the lions do roar! I suppose it’s awfully innocent of me; but I always imagined that celebrated people must be more interesting than other people. They’re not!” She let herself fall back, rather dramatically, into her chair. In the process, one hand seemed to have got accidentally stuck behind her back. She disengaged it, but not before the scarab and the brilliants had been slipped into the cache. There was nothing left now but the emerald; that could stay. It was very chaste and austere. But she would never be able to take off her pearls without his noticing. Never—even though men are so inconceivably unobservant. Rings were easy enough to get rid of; but a necklace. … And they weren’t even real pearls.
 
 ===Chinese===
-“骇人！”她应声附和，“对，正是这个词。那些东西*就是*骇人。听差的块头！”她把一只手举过头顶。“草莓的直径！”她把两只手（她懊恼地注意到，那满载的戒指依旧亮得扎眼）举到面前，相距不出一英尺。“猎狮人的空虚！狮子们的吼声！”这会儿两只手用不着再比划什么了；她把手放回膝头，顺势又卸掉了圣甲虫戒指和那几粒钻石。像变戏法的耍嘴皮子岔开观众对机关的注意那样，她向前欠身，飞快而恳切地讲起来。“说正经的，”她接着说，往嗓音里注进严肃，把笑意从脸上抹平，使那张脸圆润、诚恳、天真得无以复加，“那些狮子吼出来的全是些什么胡话啊！我猜这一定是我天真得可以；可我一向以为，有名的人物总该比旁人更有意思。其实不然！”她让自己颇为戏剧性地往椅子里一倒。这个动作里，一只手似乎无意间被卡在了背后。她把它抽出来——不过那是等圣甲虫和钻石都滑进藏匿处之后了。如今只剩那枚祖母绿；它可以留着。它十分素净庄重。可她的珍珠再怎么也摘不掉、瞒不过他的眼睛。绝无可能——尽管男人在这上头马虎得不可思议。戒指好打发；项链么……何况那甚至不是真的珍珠。
+「骇人！」她应声附和，「对，正是这个词。那些东西*就是*骇人。听差的块头！」她把一只手举过头顶。「草莓的直径！」她把两只手（她懊恼地注意到，那满载的戒指依旧亮得扎眼）举到面前，相距不出一英尺。「猎狮人的空虚！狮子们的吼声！」这会儿两只手用不着再比划什么了；她把手放回膝头，顺势又卸掉了圣甲虫戒指和那几粒钻石。像变戏法的耍嘴皮子岔开观众对机关的注意那样，她向前欠身，飞快而恳切地讲起来。「说正经的，」她接着说，往嗓音里注进严肃，把笑意从脸上抹平，使那张脸圆润、诚恳、天真得无以复加，「那些狮子吼出来的全是些什么胡话啊！我猜这一定是我天真得可以；可我一向以为，有名的人物总该比旁人更有意思。其实不然！」她让自己颇为戏剧性地往椅子里一倒。这个动作里，一只手似乎无意间被卡在了背后。她把它抽出来——不过那是等圣甲虫和钻石都滑进藏匿处之后了。如今只剩那枚祖母绿；它可以留着。它十分素净庄重。可她的珍珠再怎么也摘不掉、瞒不过他的眼睛。绝无可能——尽管男人在这上头马虎得不可思议。戒指好打发；项链么……何况那甚至不是真的珍珠。
 
 ===Original===
 Calamy, meanwhile, was laughing. “I remember making the same discovery myself,” he said. “It’s rather painful at first. One feels as though one has been somehow swindled and done in. You remember what Beethoven said: ‘that he seldom found in the playing of the most distinguished virtuosi that excellence which he supposed he had a right to expect.’ One has a right to expect celebrated people to live up to their reputations; they *ought* to be interesting.”
 
 ===Chinese===
-卡拉米这边正笑着。“我记得自己也发现过同样的道理，”他说，“起初还挺叫人难受。人只觉得自己像是叫人骗了、坑了。你总记得贝多芬那句话吧：‘在最负盛名的演奏名手的演奏里，他也很少发现他自认为有权期待的那种卓越。’人有权指望名人配得上自己的名声；他们*理应*有意思。”
+卡拉米这边正笑着。「我记得自己也发现过同样的道理，」他说，「起初还挺叫人难受。人只觉得自己像是叫人骗了、坑了。你总记得贝多芬那句话吧：『在最负盛名的演奏名手的演奏里，他也很少发现他自认为有权期待的那种卓越。』人有权指望名人配得上自己的名声；他们*理应*有意思。」
 
 ===Original===
 Miss Thriplow leaned forward again, nodding her assent with a childlike eagerness. “I know lots of obscure little people,” she said, “who are much more interesting and much more genuine, one somehow feels, than the celebrated ones. It’s genuineness that counts, isn’t it?”
@@ -244,7 +244,7 @@ Miss Thriplow leaned forward again, nodding her assent with a childlike eagernes
 Calamy agreed.
 
 ===Chinese===
-思里普洛小姐又朝前凑了凑，孩子般热切地点头称是。“我认识好多无名小卒，”她说，“不知怎么，总觉得他们比那些有名的人物有意思得多、真得多。要紧的是真，对不对？”
+思里普洛小姐又朝前凑了凑，孩子般热切地点头称是。「我认识好多无名小卒，」她说，「不知怎么，总觉得他们比那些有名的人物有意思得多、真得多。要紧的是真，对不对？」
 
 卡拉米同意。
 
@@ -252,19 +252,19 @@ Calamy agreed.
 “I think it’s difficult to be genuine,” Miss Thriplow went on, “if one’s a celebrity or a public figure, or anything of that sort.” She became very confidential indeed. “I get quite frightened when I see my name in the papers and photographers want to take pictures of me and people ask me out to dinner. I’m afraid of losing my obscurity. Genuineness only thrives in the dark. Like celery.” How little and obscure she was! How poor and honest, so to speak. Those roaring lions at Lady Trunion’s, those boring lion huntresses… they had no hope of passing through the needle’s eye.
 
 ===Chinese===
-“我想，一个人一旦成了名人、成了公众人物，或者成了诸如此类的东西，就很难真了，”思里普洛小姐接着说，愈发推心置腹。“看见自己的名字见报、摄影师要给我拍照、人家请我去吃饭，我就怕得很。我怕失掉我的默默无闻。真，只在黑暗里才长得旺。跟芹菜一样。”她多么渺小、多么默默无闻啊！可以说，多么清寒而本分。特鲁尼恩夫人府上那些吼叫的狮子、那些无聊的女猎狮人……她们是休想从针眼里挤过去的。
+「我想，一个人一旦成了名人、成了公众人物，或者成了诸如此类的东西，就很难真了，」思里普洛小姐接着说，愈发推心置腹。「看见自己的名字见报、摄影师要给我拍照、人家请我去吃饭，我就怕得很。我怕失掉我的默默无闻。真，只在黑暗里才长得旺。跟芹菜一样。」她多么渺小、多么默默无闻啊！可以说，多么清寒而本分。特鲁尼恩夫人府上那些吼叫的狮子、那些无聊的女猎狮人……她们是休想从针眼里挤过去的。
 
 ===Original===
 “I’m delighted to hear you saying all this,” said Calamy. “If only all writers felt as you do!”
 
 ===Chinese===
-“听您说这些话，我高兴极了，”卡拉米说，“要是所有的作家都跟您一样想，多好！”
+「听您说这些话，我高兴极了，」卡拉米说，「要是所有的作家都跟您一样想，多好！」
 
 ===Original===
 Miss Thriplow shook her head, modestly declining the implied compliment. “I’m like Jehovah,” she said; “I just am that I am. That’s all. Why should I make believe that I’m somebody else? Though I confess,” she added, with a greatly daring candour, “that I was intimidated by your reputation into pretending that I was more *mondaine* than I really am. I imagined you as being so tremendously worldly and smart. It’s a great relief to find you’re not.”
 
 ===Chinese===
-思里普洛小姐摇摇头，谦逊地谢绝了这句暗含的恭维。“我就像耶和华，”她说，“我就是我所是。仅此而已。我何必假装自己是别个？不过我承认，”她补了一句，坦白得近乎大胆，“我是叫您的名声吓着了，才装出比自己实际更 *mondaine*（法语：爱出入交际场）的样子。我把您想象成一位特别世俗、特别时髦的人物。发现您不是，真是大大的解脱。”
+思里普洛小姐摇摇头，谦逊地谢绝了这句暗含的恭维。「我就像耶和华，」她说，「我就是我所是。仅此而已。我何必假装自己是别个？不过我承认，」她补了一句，坦白得近乎大胆，「我是叫您的名声吓着了，才装出比自己实际更 *mondaine*（法语：爱出入交际场）的样子。我把您想象成一位特别世俗、特别时髦的人物。发现您不是，真是大大的解脱。」
 
 ===Original===
 “Smart?” repeated Calamy, making a grimace.
@@ -272,18 +272,18 @@ Miss Thriplow shook her head, modestly declining the implied compliment. “I’
 “You sounded so dazzlingly social from Mrs. Aldwinkle’s accounts.” And as she spoke the words she felt herself becoming correspondingly obscurer and littler.
 
 ===Chinese===
-“时髦？”卡拉米重复道，做了个怪相。
+「时髦？」卡拉米重复道，做了个怪相。
 
-“从奥尔德温克尔太太那些描述里听来，您社交起来简直光芒万丈。”话一出口，她便觉得自己相应地愈发晦暗、愈发渺小了。
+「从奥尔德温克尔太太那些描述里听来，您社交起来简直光芒万丈。」话一出口，她便觉得自己相应地愈发晦暗、愈发渺小了。
 
 ===Original===
 Calamy laughed. “Perhaps I was that sort of imbecile once,” he said. “But now—well, I hope all that’s over now.”
 
 ===Chinese===
-卡拉米笑了。“也许我一度正是那种白痴，”他说，“不过现在——唉，但愿那一切都过去了。”
+卡拉米笑了。「也许我一度正是那种白痴，」他说，「不过现在——唉，但愿那一切都过去了。」
 
 ===Original===
 “I pictured you,” Miss Thriplow went on, straining, in spite of her obscurity, to be brilliant, “I pictured you as one of those people in the *Sketch*—‘walking in the Park with a friend,’ you know; a friend who would turn out at the least to be a duchess or a distinguished novelist. Can you wonder that I was nervous?” She dropped back into the depths of her chair. Poor little thing! But the pearls, though not marine, were still rather an embarrassment.
 
 ===Chinese===
-“我把您想象成《素描报》上那种人物，”思里普洛小姐接着说——尽管一派晦暗，仍奋力放出光彩——“想象成「在公园里与一位朋友散步」的那路人，您知道；那位朋友起码也得是位公爵夫人，或是位鼎鼎大名的小说家。您还怪我紧张么？”她深深坐回椅子里。可怜的小东西！只是这串珍珠虽然不是海里出的，仍旧叫她颇为尴尬。
+「我把您想象成《素描报》上那种人物，」思里普洛小姐接着说——尽管一派晦暗，仍奋力放出光彩——「想象成「在公园里与一位朋友散步」的那路人，您知道；那位朋友起码也得是位公爵夫人，或是位鼎鼎大名的小说家。您还怪我紧张么？」她深深坐回椅子里。可怜的小东西！只是这串珍珠虽然不是海里出的，仍旧叫她颇为尴尬。

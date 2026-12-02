@@ -26,11 +26,11 @@ The Quakers pray as the spirit moves them; but to let oneself be moved by the sp
 “Darling Jim, darling Jim.” Miss Thriplow had found the form of words for her worship. “Darling Jim.” The tears did her good; she felt better, kinder, softer. And then, suddenly, she seemed to be listening to herself from outside. “Darling Jim.” But did she really care at all? Wasn’t it all a comedy, all a pretence? He had died so long ago; he had nothing to do with her now. Why should she care or remember? And all this systematic thinking about him, this writing of things in a secret diary devoted to his memory—wasn’t all that merely for the sake of keeping her emotions in training? Wasn’t she deliberately scratching her heart to make it bleed, and then writing stories with the red fluid?
 
 ===Chinese===
-在最后一段的末尾她又添了一个“亲爱的吉姆”，还把这几个字对自己出声地念了一遍又一遍。这功课产生了惯常的功效；她觉得眼泪涌上了眼眶。
+在最后一段的末尾她又添了一个「亲爱的吉姆」，还把这几个字对自己出声地念了一遍又一遍。这功课产生了惯常的功效；她觉得眼泪涌上了眼眶。
 
 贵格会的教友随圣灵的感动祷告；可要让自己受圣灵感动，是桩苦差。更体贴人情、更入世的各派教会，体谅人的软弱，给信众备下了礼仪、连祷文、念珠和转经轮。
 
-“亲爱的吉姆，亲爱的吉姆。”思里普洛小姐为她的敬拜找到了经文。“亲爱的吉姆。”眼泪对她有好处；她觉得好受了些，更善良了，更温柔了。接着，突然之间，她仿佛从外头听见了她自己。“亲爱的吉姆。”可她到底在乎不在乎呢？这一切难道不全是一出喜剧、一场做戏么？他死了那么久；如今同她已毫无干系。她凭什么要在乎、要记得？而这番对他的系统性思念，这本献给他亡灵的秘密日记里的种种文字——难道不全是为了让感情保持操练么？她岂不是在存心抓挠自己的心，叫它出血，然后拿那红色的液体写小说么？
+「亲爱的吉姆，亲爱的吉姆。」思里普洛小姐为她的敬拜找到了经文。「亲爱的吉姆。」眼泪对她有好处；她觉得好受了些，更善良了，更温柔了。接着，突然之间，她仿佛从外头听见了她自己。「亲爱的吉姆。」可她到底在乎不在乎呢？这一切难道不全是一出喜剧、一场做戏么？他死了那么久；如今同她已毫无干系。她凭什么要在乎、要记得？而这番对他的系统性思念，这本献给他亡灵的秘密日记里的种种文字——难道不全是为了让感情保持操练么？她岂不是在存心抓挠自己的心，叫它出血，然后拿那红色的液体写小说么？
 
 ===Original===
 Miss Thriplow put away the thoughts as soon as they occurred to her: put them aside indignantly. They were monstrous thoughts, lying thoughts.
@@ -44,4 +44,4 @@ She picked up her pen again and wrote, very quickly, as though she were writing 
 
 她重新拿起笔，飞快地写，仿佛在写一道驱邪的咒，越早落成白纸黑字，那些恶念就消失得越早。
 
-“你可记得，吉姆，那一回我们一同划独木舟出去，差一点淹死？……”
+「你可记得，吉姆，那一回我们一同划独木舟出去，差一点淹死？……」

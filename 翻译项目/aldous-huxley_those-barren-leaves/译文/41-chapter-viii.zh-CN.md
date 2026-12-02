@@ -12,7 +12,7 @@ Mrs. Aldwinkle, who in the middle of the tumult had suddenly reappeared (Irene 
 
 「锡耶纳是臭名远扬的，」他压低声音说。「那些在博洛尼亚、罗马或者比萨拿不到学位的低能儿，就跑到那儿去，把自己混成了医生。」
 
-奥尔德温克尔太太在一片忙乱当中突然重新露了面（艾琳不知道她是从哪儿冒出来的），表达了她的骇然。医生是她的专门学问之一；挑医生，她向来极其讲究。奥尔德温克尔太太一生害过一系列饶有兴致的病——三场精神崩溃、一场阑尾炎、痛风，外加形形色色的流感、肺炎之类，但全是贵族气派、拿得出手的病；因为奥尔德温克尔太太把病痛分得泾渭分明：哪些是俗气的病，哪些是绅士派头的病。慢性便秘、疝气、静脉曲张（穷人们给这类病起的骇人叫法是「坏腿」）——这些显然都是俗气的病，体面人压根害不得，或者退一步说，纵然害了，也断断讲不得。她害过的病个个都极其精致，相应地也极其昂贵。凡关于医生的事——英国的、法国的、瑞士的、德国的、瑞典的、乃至日本的医生——凡她不知道的，皆不值得知道。卡登先生关于锡耶纳大学的那番话，给她留下了极深的印象。
+奥尔德温克尔太太在一片忙乱当中突然重新露了面（艾琳不知道她是从哪儿冒出来的），表达了她的骇然。医生是她的专门学问之一；挑医生，她向来极其讲究。奥尔德温克尔太太一生害过一系列颇有意思的病——三场精神崩溃、一场阑尾炎、痛风，外加形形色色的流感、肺炎之类，但全是贵族气派、拿得出手的病；因为奥尔德温克尔太太把病痛分得泾渭分明：哪些是俗气的病，哪些是绅士派头的病。慢性便秘、疝气、静脉曲张（穷人们给这类病起的骇人叫法是「坏腿」）——这些显然都是俗气的病，体面人压根害不得，或者退一步说，纵然害了，也断断讲不得。她害过的病个个都极其精致，相应地也极其昂贵。凡关于医生的事——英国的、法国的、瑞士的、德国的、瑞典的、乃至日本的医生——凡她不知道的，皆不值得知道。卡登先生关于锡耶纳大学的那番话，给她留下了极深的印象。
 
 ===Original===
 “The only thing to do,” she said decisively, “is for Hovenden to drive straight back to Rome and bring back a specialist. At once.” She spoke peremptorily. It was a comfort for her, in her present distress of mind, to be able to do something, to make arrangements, to order people about, even herself to carry and fetch. “The Principessa gave me the name of a wonderful man. I’ve got it written down somewhere. Come.” And she darted off to her room.

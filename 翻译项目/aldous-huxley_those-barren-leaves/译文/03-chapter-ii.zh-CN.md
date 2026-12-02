@@ -4,7 +4,7 @@
 Mrs. Aldwinkle, when she returned, found them on the upper terrace, looking at the view. It was almost the hour of sunset. The town of Vezza at their feet was already eclipsed by the shadow of the great bluff which projected, on the further side of the westernmost of the two valleys, into the plain. But, beyond, the plain was still bright. It lay, stretched out beneath them like a map of itself—the roads marked in white, the pinewoods dark green, the streams as threads of silver, ploughland and meadowland in chequers of emerald and brown, the railway a dark brown line ruled along it. And beyond its furthest fringes of pinewoods and sand, darkly, opaquely blue, the sea. Towards this wide picture, framed between the projecting hills, of which the eastern was still rosily flushed with the light, the western profoundly dark, a great flight of steps descended, past a lower terrace, down, between columnar cypresses, to a grand sculptured gateway halfway down the hill.
 
 ===Chinese===
-奥尔德温克尔太太回来时，发现他们在上层平台上观景。已近日落时分。脚下的韦扎城已没入大断崖的影子里，那断崖从两谷中偏西那条谷的对岸探进平原。但远处的平原依然明亮。平原铺展在他们脚下，像一幅它自己的地图——道路勾着白色，松林黛绿，溪流如银线，犁田与草场织成翡翠与褐色的方格，铁路沿线划下一道深棕的线。在它最远的松林与沙滩之外，是深蓝、不透光的 海。朝着这幅开阔的图画——它嵌在两道突出的山峦之间，东面一道还染着玫红的余光，西面一道已深沉黢黑——一道宏伟的阶梯顺坡而下，经过一层较低的台地，在圆柱般的柏树之间，直落到半山处一座雕饰华美的大门。
+奥尔德温克尔太太回来时，发现他们在上层平台上观景。已近日落时分。脚下的韦扎城已没入大断崖的影子里，那断崖从两谷中偏西那条谷的对岸探进平原。但远处的平原依然明亮。平原铺展在他们脚下，像一幅它自己的地图——道路勾着白色，松林黛绿，溪流如银线，犁田与草场织成翡翠与褐色的方格，铁路沿线划下一道深棕的线。在它最远的松林与沙滩之外，是深蓝、不透光的海。朝着这幅开阔的图画——它嵌在两道突出的山峦之间，东面一道还染着玫红的余光，西面一道已深沉黢黑——一道宏伟的阶梯顺坡而下，经过一层较低的台地，在圆柱般的柏树之间，直落到半山处一座雕饰华美的大门。
 
 ===Original===
 They stood there in silence, leaning their elbows on the balustrade. Ever since she had jettisoned the Guardswoman they had got on, Miss Thriplow thought, most awfully well. She could see that he liked her combination of moral ingenuousness and mental sophistication, of cleverness and genuineness. Why she had ever thought of pretending she was anything but simple and natural she couldn’t now imagine. After all, that was what she really was—or at least what she had determined that she ought to be.
@@ -22,27 +22,27 @@ From the entrance court on the west flank of the palace came the hoot of a motor
 ===Chinese===
 从宫殿西侧的前院传来汽车喇叭的鸣声和人语声。
 
-“他们回来了，”思里普洛小姐说。
+「他们回来了，」思里普洛小姐说。
 
-“我倒宁愿他们没回来，”他说着叹了口气，挺直身子转过身去，背朝风景，面向宅子。“这一切喧闹——我是说——就像往一泓静池里扔进一块大石头。”
+「我倒宁愿他们没回来，」他说着叹了口气，挺直身子转过身去，背朝风景，面向宅子。「这一切喧闹——我是说——就像往一泓静池里扔进一块大石头。」
 
 ===Original===
 Mentally cataloguing herself among the tranquil charms of evening, Miss Thriplow took the remark to be complimentary to herself. “What smashings of crystal one has to put up with,” she said. “Every other moment, if one’s at all sensitive.”
 
 ===Chinese===
-思里普洛小姐在心里把自己归入暮色宁静的美景之列，便把这句话当作对自己的恭维。“人得忍受多少回水晶被砸碎啊，”她说，“稍有点敏感的人，隔不了片刻就是一场。”
+思里普洛小姐在心里把自己归入暮色宁静的美景之列，便把这句话当作对自己的恭维。「人得忍受多少回水晶被砸碎啊，」她说，「稍有点敏感的人，隔不了片刻就是一场。」
 
 ===Original===
 Through the huge echoing saloons of the palace the sound of an approaching voice could be heard. “Calamy,” it called, “Calamy!” mounting through the syllables of the name from a low to a much higher note, not, however, through any intervals known to music, but in a succession of uncertain and quite unrelated tones. “Calamy!” It was as vague and tuneless as the call of an articulate wind. There were hurrying footsteps, a rustling of draperies. In the huge pompous doorway at the head of the steps leading down from the house to the terrace appeared the figure of Mrs. Aldwinkle.
 
 ===Chinese===
-穿过宫殿里一间间回声洪大的厅堂，一个渐渐走近的声音传了过来。“卡拉米，”那声音喊道，“卡拉米！”这个名字的几个音节从低音爬向高得多的音——只是并非循着音乐里任何已知的音程，而是一连串游移不定、全不相干的调子。“卡拉米！”它含混无调，宛如一阵口齿清楚的风的呼唤。接着是急促的脚步声、衣裙的窸窣声。在宅邸通往平台的台阶顶端那座高大气派的门洞里，出现了奥尔德温克尔太太的身影。
+穿过宫殿里一间间回声洪大的厅堂，一个渐渐走近的声音传了过来。「卡拉米，」那声音喊道，「卡拉米！」这个名字的几个音节从低音爬向高得多的音——只是并非循着音乐里任何已知的音程，而是一连串游移不定、全不相干的调子。「卡拉米！」它含混无调，宛如一阵口齿清楚的风的呼唤。接着是急促的脚步声、衣裙的窸窣声。在宅邸通往平台的台阶顶端那座高大气派的门洞里，出现了奥尔德温克尔太太的身影。
 
 ===Original===
 “There you are!” she called in a rapture. Calamy walked to meet her.
 
 ===Chinese===
-“你可来了！”她狂喜地喊道。卡拉米迎上前去。
+「你可来了！」她狂喜地喊道。卡拉米迎上前去。
 
 ===Original===
 Mrs. Aldwinkle was one of those large, handsome, old-masterish women who look as though they had been built up from sections of two different people—such broad shoulders they have, so Junonian a form; and growing from between the shoulders such a slender neck, such a small, compact and childish head. They look their best between twenty-eight and, shall we say, five-and-thirty, when the body is in its perfect maturity and the neck, the little head, the unravaged features seem still to belong to a young girl. Their beauty is made the more striking, the more attractive by the curious incongruousness of its components.
@@ -54,7 +54,7 @@ Mrs. Aldwinkle was one of those large, handsome, old-masterish women who look as
 “At thirty-three,” Mr. Cardan used to say of her, “Lilian Aldwinkle appealed to all the instinctive bigamist in one. She was eighteen in the attics and widow Dido on the floors below. One had the impression of being with two women at the same time. It was most stimulating.”
 
 ===Chinese===
-“三十三岁那阵子，”卡登先生（Mr. Cardan）常这样评她，“莉莲·奥尔德温克尔唤起的是人身上全部本能的重婚倾向。阁楼里住着一个十八岁的姑娘，楼下几层住着寡妇狄多。人觉得自己同时和两个女人在一起。那真是刺激无比。”
+「三十三岁那阵子，」卡登先生（Mr. Cardan）常这样评她，「莉莲·奥尔德温克尔唤起的是人身上全部本能的重婚倾向。阁楼里住着一个十八岁的姑娘，楼下几层住着寡妇狄多。人觉得自己同时和两个女人在一起。那真是刺激无比。」
 
 ===Original===
 He spoke, alas, in the past tense; for Mrs. Aldwinkle was no longer thirty-three, nor had been these twelve, these fifteen years or more. The Junonian form—that was still stately and as yet not too massive. And from behind, it is true, the head still looked like a child’s head set on those broad shoulders. But the face, which had once been so much the younger member of the partnership, had outstripped the body in the race through time and was old and worn beyond its years. The eyes were the youngest feature. Large, blue and rather prominent, they stared very glitteringly and intently out of the face. But the setting of them was pouchy and crow’s-footed. There were a couple of horizontal wrinkles across the broad forehead. Two deep folds ran down from the corner of the nose, past the mouth, where they were partially interrupted by another system of folds that moved with the movements of the lips, to the lower edge of the jaw, forming a sharp line of demarcation between the sagging cheeks and the strong, prominent chin. The mouth was wide, with lips of rather vague contour, whose indefiniteness was enhanced by Mrs. Aldwinkle’s very careless reddening of them. For Mrs. Aldwinkle was an impressionist; it was the effect at a distance, the grand theatrical flourish that interested her. She had no patience, even at the dressing-table, for niggling pre-Raphaelite detail.
@@ -72,31 +72,31 @@ She stood there for a moment at the top of the steps, an imposing and majestic f
 “There you are!” she smiled at the approaching Calamy, smiled what had once been a smile of piercing sweetness, of alluring enchantment. Its interest now, alas, was chiefly historical. With a gesture at once theatrically exaggerated and inexpressive, Mrs. Aldwinkle suddenly stretched out both her hands in welcome and ran down the steps to meet him. Mrs. Aldwinkle’s movements were as inharmonious and uncertain as her voice. She moved awkwardly and stiffly. The majesty of her repose was dissipated.
 
 ===Chinese===
-“你可来了！”她朝走近的卡拉米微笑，绽出那曾经何等甜美刺心、何等勾魂摄魄的一笑。可惜它如今的兴味，主要是历史性的了。奥尔德温克尔太太猛然伸出双手表示欢迎，那姿势既夸张得像做戏，又毫无表情；她奔下台阶迎他。奥尔德温克尔太太的动作和她嗓音一样不和谐、不稳当。她动得笨拙而僵硬。静立时的那份威仪顿时散尽。
+「你可来了！」她朝走近的卡拉米微笑，绽出那曾经何等甜美刺心、何等勾魂摄魄的一笑。可惜它如今的兴味，主要是历史性的了。奥尔德温克尔太太猛然伸出双手表示欢迎，那姿势既夸张得像做戏，又毫无表情；她奔下台阶迎他。奥尔德温克尔太太的动作和她嗓音一样不和谐、不稳当。她动得笨拙而僵硬。静立时的那份威仪顿时散尽。
 
 ===Original===
 “Dear Calamy,” she cried, and embraced him. “I must kiss you,” she said. “It’s such ages since I saw you.” Then turning with a look of suspicion to Miss Thriplow. “How long has he been here?” she asked.
 
 ===Chinese===
-“亲爱的卡拉米，”她喊着，抱住他。“我必须亲亲你，”她说，“我们多久没见了。”随后她带着狐疑的神色转向思里普洛小姐。“他来多久了？”她问。
+「亲爱的卡拉米，」她喊着，抱住他。「我必须亲亲你，」她说，「我们多久没见了。」随后她带着狐疑的神色转向思里普洛小姐。「他来多久了？」她问。
 
 ===Original===
 “Since before tea,” said Miss Thriplow.
 
 ===Chinese===
-“茶点之前就到了，”思里普洛小姐说。
+「茶点之前就到了，」思里普洛小姐说。
 
 ===Original===
 “Before tea?” Mrs. Aldwinkle echoed shrilly, as though outraged. “But why didn’t you let me know in time when you were coming?” she went on, turning to Calamy. The thought that he had arrived when she was not there, and that he had, moreover, spent all this time talking with Mary Thriplow, annoyed her. Mrs. Aldwinkle was perpetually haunted by the fear that she was missing something. For a number of years now the universe had always seemed to be conspiring to keep her away from the places where the exciting things were happening and the wonderful words being said. She had been loth enough, this morning, to leave Miss Thriplow behind at the palace; Mrs. Aldwinkle didn’t want her guests to lead independent existences out of her sight. But if she had known, if she had had the slightest suspicion, that Calamy was going to arrive while she was away, that he would spend hours *en tête à tête* with Mary Thriplow—why then she would never have gone down to the sea at all. She’d have stayed at home, however tempting the prospect of a bathe.
 
 ===Chinese===
-“茶点之前？”奥尔德温克尔太太尖声应道，一副受了冒犯的样子。“可你怎么不早点让人告诉我你什么时候到？”她转向卡拉米接着说。他趁她不在时到了，而且这些时间全用来跟玛丽·思里普洛说话——这个念头叫她恼火。奥尔德温克尔太太心里永远盘踞着一种怕错过什么的恐惧。多少年来，宇宙在她看来总在暗中串通，把她支开那些正发生妙事、正说着妙语的地方。今天早上把思里普洛小姐留在宫里，她已经老大不情愿；奥尔德温克尔太太不喜欢客人在她视线之外过独立的生活。可她要是知道，哪怕有一星半点的疑心，知道卡拉米要趁她外出时到、要跟玛丽·思里普洛单独密谈（*en tête à tête*，法语：两人面对面地）几个钟头——那她根本就不会下海边的。她会守在家里，海水浴的前景再诱人也是。
+「茶点之前？」奥尔德温克尔太太尖声应道，一副受了冒犯的样子。「可你怎么不早点让人告诉我你什么时候到？」她转向卡拉米接着说。他趁她不在时到了，而且这些时间全用来跟玛丽·思里普洛说话——这个念头叫她恼火。奥尔德温克尔太太心里永远盘踞着一种怕错过什么的恐惧。多少年来，宇宙在她看来总在暗中串通，把她支开那些正发生妙事、正说着妙语的地方。今天早上把思里普洛小姐留在宫里，她已经老大不情愿；奥尔德温克尔太太不喜欢客人在她视线之外过独立的生活。可她要是知道，哪怕有一星半点的疑心，知道卡拉米要趁她外出时到、要跟玛丽·思里普洛单独密谈（*en tête à tête*，法语：两人面对面地）几个钟头——那她根本就不会下海边的。她会守在家里，海水浴的前景再诱人也是。
 
 ===Original===
 “You seem to have made yourself extremely smart for the occasion,” Mrs. Aldwinkle went on, looking at Miss Thriplow’s pearls and her black silk with the white piping round the flounces.
 
 ===Chinese===
-“你似乎为这个场合把自己拾掇得格外漂亮，”奥尔德温克尔太太接着说，眼睛看着思里普洛小姐的珍珠和她那条荷叶边镶白滚边的黑绸裙。
+「你似乎为这个场合把自己拾掇得格外漂亮，」奥尔德温克尔太太接着说，眼睛看着思里普洛小姐的珍珠和她那条荷叶边镶白滚边的黑绸裙。
 
 ===Original===
 Miss Thriplow looked at the view and pretended not to have heard what her hostess had said. She had no wish to engage in a conversation on this particular subject.
@@ -112,17 +112,17 @@ Miss Thriplow looked at the view and pretended not to have heard what her hostes
 At this piece of information Mrs. Aldwinkle looked extremely annoyed. “But she can’t have shown you everything,” she said, “because she doesn’t know what there is to show. And besides, Mary knows nothing about the history of the place, or the Cybo Malaspinas, or the artists who worked on the palace, or…” she waved her hand with a gesture indicating that, in fine, Mary Thriplow knew nothing whatever and was completely incapable of showing anyone round the house and its gardens.
 
 ===Chinese===
-“那么现在，”奥尔德温克尔太太对新来的客人说，“我一定要带你看看这风景、这宅子，还有那些。”
+「那么现在，」奥尔德温克尔太太对新来的客人说，「我一定要带你看看这风景、这宅子，还有那些。」
 
-“思里普洛小姐已经非常好心地领我看过了，”卡拉米说。
+「思里普洛小姐已经非常好心地领我看过了，」卡拉米说。
 
-听到这个消息，奥尔德温克尔太太显得极不痛快。“可她不可能什么都给你看了，”她说，“因为她根本不知道有什么可看的。再说，玛丽对这地方的历史一无所知，对奇博·马拉克斯皮纳家、对参与建造宫殿的艺术家们，也一无所知，还有……”她把手一挥，那姿势表明：总而言之，玛丽·思里普洛什么都不知道，根本没本事领人参观这宅子和园子。
+听到这个消息，奥尔德温克尔太太显得极不痛快。「可她不可能什么都给你看了，」她说，「因为她根本不知道有什么可看的。再说，玛丽对这地方的历史一无所知，对奇博·马拉克斯皮纳家、对参与建造宫殿的艺术家们，也一无所知，还有……」她把手一挥，那姿势表明：总而言之，玛丽·思里普洛什么都不知道，根本没本事领人参观这宅子和园子。
 
 ===Original===
 “In any case,” said Calamy, doing his best to say the right thing, “I’ve seen enough already to make me think the place perfectly lovely.”
 
 ===Chinese===
-“无论如何，”卡拉米说，尽力把话说得妥帖，“我已经看得够多，足够觉得这地方可爱至极了。”
+「无论如何，」卡拉米说，尽力把话说得妥帖，「我已经看得够多，足够觉得这地方可爱至极了。」
 
 ===Original===
 But Mrs. Aldwinkle was not content with this spontaneous and untutored admiration. She was sure that he had not really seen the beauty of the view, that he had not understood it, not known how to analyse it into its component charms. She began to expound the prospect.
@@ -134,7 +134,7 @@ But Mrs. Aldwinkle was not content with this spontaneous and untutored admiratio
 “The cypresses make such a wonderful contrast with the olives,” she explained, prodding the landscape with the tip of her parasol, as though she were giving a lantern lecture with coloured slides.
 
 ===Chinese===
-“柏树和橄榄树构成了多么妙的对比，”她讲解道，用阳伞尖点戳着风景，仿佛在放彩色幻灯讲演。
+「柏树和橄榄树构成了多么妙的对比，」她讲解道，用阳伞尖点戳着风景，仿佛在放彩色幻灯讲演。
 
 ===Original===
 *She* understood it all, of course; *she* was entirely qualified to appreciate it in every detail. For the view was now her property. It was therefore the finest in the world; but at the same time, she alone had the right to let you know the fact.
@@ -152,7 +152,7 @@ We are all apt to value unduly those things which happen to belong to us. Provin
 With the palace Mrs. Aldwinkle had purchased vast domains unmentioned in the contract. She had bought, to begin with, the Cybo Malaspina and their history. This family, whose only claim to fame is to have produced, a little before its extinction, that Prince of Massa Carrara to whom the Old Woman in *Candide*—when she was young and a Pope’s ravishing daughter—was once engaged to be married, had now become for Mrs. Aldwinkle as splendid as the Gonzaga, the Este, the Medici, or the Visconti. Even the dull Dukes of Modena, the tenants of the palace (except during the brief Napoleonic interlude) between the extinction of the Cybo Malaspina and the foundation of the Kingdom of Italy, even the Dukes of Modena had so far profited by their connection with the place that for Mrs. Aldwinkle they were now patrons of letters and fathers of their people. And Napoleon’s sister, Elisa Bacciochi, who had, while Princess of Lucca, passed more than one hot summer on these heights, had come to be credited by the present owner with an unbounded enthusiasm for the arts and, what in Mrs. Aldwinkle’s eyes was almost more splendid, an unbounded enthusiasm for love. In Elisa Bonaparte-Bacciochi Mrs. Aldwinkle had acquired a sister soul, whom she alone understood.
 
 ===Chinese===
-随着这座宫殿，奥尔德温克尔太太还买下了契约里未曾提及的广袤领地。首先，她买下了奇博·马拉克斯皮纳家族及其历史。这个家族唯一可以夸耀的，是在覆灭前不久出过那么一位马萨-卡拉拉亲王——《老实人》（*Candide*）里那位老妇人当年年轻貌美、还是教皇的绝色千金时，曾一度与他订亲——如今在奥尔德温克尔太太心中，这家族已与贡扎加、埃斯特、美第奇、维斯孔蒂同样显赫。就连摩德纳的那些乏味公爵们——奇博·马拉克斯皮纳绝嗣与意大利王国建立之间这座宫殿的租户（拿破仑那段短短的插曲除外）——就连摩德纳公爵们也沾了与这地方的关系的光，在奥尔德温克尔太太眼里俨然成了文艺的赞助人、万民之父。还有拿破仑的妹妹埃莉莎·巴乔基（Elisa Bacciochi），她做卢卡公主时曾在这高山上消过一个又一个盛夏——如今在这位现任主人笔下，她被赋予了 对艺术无限的热爱，以及对爱情无限的热爱——而在奥尔德温克尔太太眼里，后一点几乎更为辉煌。在埃莉莎·波拿巴-巴乔基身上，奥尔德温克尔太太得到了一个灵魂姊妹，一个唯有她才懂得的姊妹。
+随着这座宫殿，奥尔德温克尔太太还买下了契约里未曾提及的广袤领地。首先，她买下了奇博·马拉克斯皮纳家族及其历史。这个家族唯一可以夸耀的，是在覆灭前不久出过那么一位马萨-卡拉拉亲王——《老实人》（*Candide*）里那位老妇人当年年轻貌美、还是教皇的绝色千金时，曾一度与他订亲——如今在奥尔德温克尔太太心中，这家族已与贡扎加、埃斯特、美第奇、维斯孔蒂同样显赫。就连摩德纳的那些乏味公爵们——奇博·马拉克斯皮纳绝嗣与意大利王国建立之间这座宫殿的租户（拿破仑那段短短的插曲除外）——就连摩德纳公爵们也沾了与这地方的关系的光，在奥尔德温克尔太太眼里俨然成了文艺的赞助人、万民之父。还有拿破仑的妹妹埃莉莎·巴乔基（Elisa Bacciochi），她做卢卡公主时曾在这高山上消过一个又一个盛夏——如今在这位现任主人笔下，她被赋予了对艺术无限的热爱，以及对爱情无限的热爱——而在奥尔德温克尔太太眼里，后一点几乎更为辉煌。在埃莉莎·波拿巴-巴乔基身上，奥尔德温克尔太太得到了一个灵魂姊妹，一个唯有她才懂得的姊妹。
 
 ===Original===
 It was the same with the landscape. It was hers down to the remote horizon, and nobody but she could really give it its due. And then, how she appreciated the Italians! Ever since she had bought a house in Italy, she had become the one foreigner who knew them intimately. The whole peninsula and everything it contained were her property and her secret. She had bought its arts, its music, its melodious language, its literature, its wine and cooking, the beauty of its women and the virility of its Fascists. She had acquired Italian passion: *cuore*, *amore* and *dolore* were hers. Nor had she forgotten to buy the climate—the finest in Europe—the fauna—and how proud she was when she read in her morning paper that a wolf had devoured a Pistoiese sportsman within fifteen miles of home!—the flora—especially the red anemones and the wild tulips—the volcanoes—still so wonderfully active—the earthquakes. …
@@ -164,31 +164,31 @@ It was the same with the landscape. It was hers down to the remote horizon, and 
 “And now,” said Mrs. Aldwinkle, when she had polished off the view, “now we must look at the house.”
 
 ===Chinese===
-“现在，”奥尔德温克尔太太把风景收拾停当后说，“现在我们得看看这宅子了。”
+「现在，」奥尔德温克尔太太把风景收拾停当后说，「现在我们得看看这宅子了。」
 
 ===Original===
 She turned her back on the view. “This part of the palace,” she said, continuing her lecture, “dates from about 1630.” She pointed upwards with her parasol; the coloured slides were now architectural. “A very fine specimen of early baroque. What remains of the old castle, with the tower, constitutes the eastern wing of the present house. …”
 
 ===Chinese===
-她转过身去，背朝风景。“宫殿的这一部分，”她继续讲课说，“建于 1630 年前后。”她用阳伞往上一指；这回的彩色幻灯片换成了建筑。“早期巴洛克的一个绝佳标本。旧城堡连同塔楼的遗存，构成如今宅邸的东翼……”
+她转过身去，背朝风景。「宫殿的这一部分，」她继续讲课说，「建于 1630 年前后。」她用阳伞往上一指；这回的彩色幻灯片换成了建筑。「早期巴洛克的一个绝佳标本。旧城堡连同塔楼的遗存，构成如今宅邸的东翼……」
 
 ===Original===
 Miss Thriplow, who had heard all this before, listened none the less with the rapt expression of interest that one sees on the faces of children at Royal Institution lectures; partly to atone in Mrs. Aldwinkle’s eyes for the offence of having been at home when Calamy arrived, and partly to impress Calamy himself with her capacity for being frankly, totally and uncritically absorbed in the little affairs of the moment.
 
 ===Chinese===
-这些思里普洛小姐早都听过了，却仍带着孩子听皇家研究院讲座时那种入迷的神情听着；一半是为了在奥尔德温克尔太太眼里赎清卡拉米到时她竟在家这桩罪过，一半是要让卡拉米本人见识她这份本事——能够坦率的、全然的、不假评判地沉浸于眼前的小事。
+这些思里普洛小姐早都听过了，却仍带着孩子听皇家研究院讲座时那种入迷的神情听着；一半是为了在奥尔德温克尔太太眼里赎清卡拉米到时她竟在家这桩罪过，一半是要让卡拉米本人见识她这份本事——能够坦率地、全然地、不假评判地沉浸于眼前的小事。
 
 ===Original===
 “Now I’ll show you the inside of the palace,” said Mrs. Aldwinkle, mounting the steps that led from the terrace to the house; her treasures jingled at the end of their chains. Obediently Miss Thriplow and Calamy followed in her wake.
 
 ===Chinese===
-“现在我带你看看宫殿里面，”奥尔德温克尔太太说着，登上从平台通向宅邸的台阶；她的宝贝们在链子头上叮当作响。思里普洛小姐和卡拉米乖乖跟在后面。
+「现在我带你看看宫殿里面，」奥尔德温克尔太太说着，登上从平台通向宅邸的台阶；她的宝贝们在链子头上叮当作响。思里普洛小姐和卡拉米乖乖跟在后面。
 
 ===Original===
 “Most of the paintings,” proclaimed Mrs. Aldwinkle, “are by Pasquale da Montecatini. A great painter—dreadfully underrated.” She shook her head.
 
 ===Chinese===
-“这些画大部分，”奥尔德温克尔太太宣布道，“出自帕斯夸莱·达·蒙特卡蒂尼之手。一位大画家——被可怕地低估了。”她摇了摇头。
+「这些画大部分，」奥尔德温克尔太太宣布道，「出自帕斯夸莱·达·蒙特卡蒂尼之手。一位大画家——被可怕地低估了。」她摇了摇头。
 
 ===Original===
 Miss Thriplow was somewhat embarrassed when, at this remark, her companion turned to her and made a hardly perceptible grimace. Whether to smile confidentially and ironically back, whether to ignore the grimace and preserve the Royal Institution expression—that was the question. In the end she decided to ignore the tacit confidence.
@@ -200,7 +200,7 @@ Miss Thriplow was somewhat embarrassed when, at this remark, her companion turne
 On the threshold of the great saloon they were met by a young girl dressed in a frock of pale pink linen, with a very young round face (otherwise ingenuous than Miss Thriplow’s) looking out of a rectangular window cut in a short smooth bell of copper-coloured hair. A pair of wide-open pale blue eyes looked out from beneath the straight metallic fringe. Her nose was small and delicately snubby. A short upper lip made her look at once pathetic and merry, like a child. It was Mrs. Aldwinkle’s niece, Irene.
 
 ===Chinese===
-在大厅门口，迎着他们的是一位少女，穿一条浅粉色亚麻裙，一张十分年幼的圆脸（其天真与思里普洛小姐的天真相径庭）从一口短而光洁的铜色钟发罩上开出的长方窗里望出来。一双睁得大大的淡蓝色眼睛从平直的、金属光泽的刘海底下望出来。鼻子小巧，微微上翘，翘得精致。短短的上唇使她看上去又惹人怜又快活，像个孩子。这是奥尔德温克尔太太的侄女，艾琳（Irene）。
+在大厅门口，迎着他们的是一位少女，穿一条浅粉色亚麻裙，一张十分年幼的圆脸（其天真与思里普洛小姐的天真大相径庭）从一口短而光洁的铜色钟发罩上开出的长方窗里望出来。一双睁得大大的淡蓝色眼睛从平直的、金属光泽的刘海底下望出来。鼻子小巧，微微上翘，翘得精致。短短的上唇使她看上去又惹人怜又快活，像个孩子。这是奥尔德温克尔太太的侄女，艾琳（Irene）。
 
 ===Original===
 She shook hands with Calamy.
@@ -210,19 +210,19 @@ She shook hands with Calamy.
 ===Chinese===
 她和卡拉米握了手。
 
-“我想，”他说，“我本该对你说，自上次见面你长大了不少。可实情是，我觉得你一点儿也没长大。”
+「我想，」他说，「我本该对你说，自上次见面你长大了不少。可实情是，我觉得你一点儿也没长大。」
 
 ===Original===
 “I can’t help my appearance,” she answered. “But inside…” Inside Irene was older than the rocks on which she sat. It was not for nothing that she had passed the five most impressionable years of her life under her Aunt Lilian’s guardianship.
 
 ===Chinese===
-“我的模样我做不了主，”她答道，“可内里……”内里的艾琳，比她端坐其间的岩石还要古老。她一生中最易受熏染的那五年，是在莉莲姨妈的监护下度过的，这绝非枉然。
+「我的模样我做不了主，」她答道，「可内里……」内里的艾琳，比她端坐其间的岩石还要古老。她一生中最易受熏染的那五年，是在莉莲姨妈的监护下度过的，这绝非枉然。
 
 ===Original===
 Mrs. Aldwinkle impatiently cut short the conversation. “I want you to look at this ceiling,” she said to Calamy. Like hens drinking they stared up at the rape of Europa. Mrs. Aldwinkle lowered her gaze. “And the rustic work with the group of marine deities.” In a pair of large niches, lined with shell-work and sponge-stone, two fishy groups furiously writhed. “So delightfully *seicento*,” said Mrs. Aldwinkle.
 
 ===Chinese===
-奥尔德温克尔太太不耐烦地打断了交谈。“我要你看这个天花板，”她对卡拉米说。他们像母鸡饮水似的仰头盯着那幅《欧罗巴的劫夺》。奥尔德温克尔太太垂下目光。“还有这乡村风格装饰，配着一组海神。”在一对大壁龛里——龛内镶着贝壳和海绵石——两群鳞光闪闪的海中神祇正剧烈地扭动。“多么讨人喜欢的 *seicento*（意语：十七世纪式）风味，”奥尔德温克尔太太说。
+奥尔德温克尔太太不耐烦地打断了交谈。「我要你看这个天花板，」她对卡拉米说。他们像母鸡饮水似的仰头盯着那幅《欧罗巴的劫夺》。奥尔德温克尔太太垂下目光。「还有这乡村风格装饰，配着一组海神。」在一对大壁龛里——龛内镶着贝壳和海绵石——两群鳞光闪闪的海中神祇正剧烈地扭动。「多么讨人喜欢的 *seicento*（意语：十七世纪式）风味，」奥尔德温克尔太太说。
 
 ===Original===
 Irene, meanwhile, feeling herself excused by long familiarity from paying much attention to the marine deities, had noticed that the loose cretonne covers of the armchairs were crumpled. Being naturally tidy—and since she had lived with Aunt Lilian she had had to be tidy for two—she tiptoed across the room to smooth them out. Bending down to the nearest of the chairs, she took hold of the loose cover near the front of the seat and gave it a smart pull down, so as to loosen it completely before she tucked it tidily in again. The stuff came forward like a suddenly bellying sail and with it there was shot out—from nowhere, as though Irene had been doing a conjuring trick—a glittering shower of jewels. They rattled on the floor, they rolled over the tiles. The noise disturbed Miss Thriplow in her rapt and childlike contemplation of the sponge-stone niches. She turned round just in time to see a scarab ring racing towards her, with the limp of an eccentric hoop, across the tiles. Arrived within a few feet of her it lost speed, it staggered, it fell on its side. Miss Thriplow picked it up.
@@ -234,7 +234,7 @@ Irene, meanwhile, feeling herself excused by long familiarity from paying much a
 “Oh, it’s only my rings,” she said airily, as though it were the most natural thing in the world for her rings to come jumping out of the chair when Irene straightened out the cover. “That’s all,” she added reassuringly to Irene, who was standing, as though petrified by surprise, looking down at the scattered jewels.
 
 ===Chinese===
-“哦，不过是我的戒指，”她轻描淡写地说，仿佛艾琳一抹平罩布、她的戒指就从椅子里蹦出来，是世上最自然不过的事。“就这样，”她又向艾琳宽慰地补了一句——艾琳正站在那里，像惊得呆了似的，低头望着散了一地的珠宝。
+「哦，不过是我的戒指，」她轻描淡写地说，仿佛艾琳一抹平罩布、她的戒指就从椅子里蹦出来，是世上最自然不过的事。「就这样，」她又向艾琳宽慰地补了一句——艾琳正站在那里，像惊得呆了似的，低头望着散了一地的珠宝。
 
 ===Original===
 Mrs. Aldwinkle was fortunately absorbed in telling Calamy about Pasquale da Montecatini.

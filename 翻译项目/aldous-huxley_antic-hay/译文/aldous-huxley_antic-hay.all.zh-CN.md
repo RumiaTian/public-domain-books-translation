@@ -253,7 +253,7 @@ In 1906 he had fallen in love for the first time—ah, much more violently than 
 
 后来，他十二岁上下、还在预备学校念书时，1902 年，或者 1903 年，他故意把考试考砸了；他怕萨德勒（Sadler）——那人跟他同班，一心想拿奖。萨德勒比他壮，并且有迫害人的天才。他考得那样糟，母亲很不快活；而他又无从解释。
 
-1906 年，他初恋了——啊，比此后任何一次都激烈得多——爱的是个同龄的男孩。那场恋爱是柏拉图式的，而且深挚。那个学期他也考砸了；不是故意的，是因为他把大把光阴花在帮小维克斯（Vickers）补习功课上。维克斯实在蠢得可以。下个学期他「出道」了——*Staphylococcus pyogenes*（化脓性葡萄球菌）酷爱发育中的青春期——满脸满脖子地生粉刺、长疖子。冈布里尔的感情戛然而止，正如它当初突兀而来。他记得，那个学期终了，他还得了个二等奖。
+1906 年，他初恋了——啊，比此后任何一次都激烈得多——爱的是个同龄的男孩。那场恋爱是柏拉图式的，而且深挚。那个学期他也考砸了；不是故意的，是因为他把大把光阴花在帮小维克斯（Vickers）补习功课上。维克斯实在蠢得可以。下个学期他「发」了一脸——*Staphylococcus pyogenes*（化脓性葡萄球菌）酷爱发育中的青春期——满脸满脖子地生粉刺、长疖子。冈布里尔的感情戛然而止，正如它当初突兀而来。他记得，那个学期终了，他还得了个二等奖。
 
 ===Original===
 But it was time to be thinking seriously of *Pio Nono*. With a sigh of disgusted weariness, Gumbril looked at his papers. What had Falarope Major to say of the Pontiff? “Pius IX was called Ferretti. He was a liberal before he was a Pope. A kindly man of less than average intelligence, he thought that all difficulties could be settled by a little goodwill, a few reforms and a political amnesty. He wrote several encyclicals and a syllabus.” Gumbril admired the phrase about less than average intelligence; Falarope Major should have at least one mark for having learnt it so well by heart. He turned to the next paper. Higgs was of opinion that “Pius the Ninth was a good but stupid man, who thought he could settle the Risorgimento with a few reforms and a political armistice.” Beddoes was severer. “Pius IX was a bad man, who said that he was infallible, which showed he had a less than average intelligence.” Sopwith Minor shared the general opinion about Pio’s intelligence, and displayed a great familiarity with the wrong dates. Clegg-Weller was voluminous and informative. “Pius IX was not so clever as his prime minister, Cardinal Antonelli. When he came to the tiara he was a liberal, and Metternich said he had never reckoned on a liberal pope. He then became a conservative. He was kindly, but not intelligent, and he thought Garibaldi and Cavour would be content with a few reforms and an amnesty.” At the top of Garstang’s paper was written: “I have had measles all the holidays, so have been unable to read more than the first thirty pages of the book. Pope Pius IX does not come into these pages, of the contents of which I will proceed to give the following précis.” And the précis duly followed. Gumbril would have liked to give him full marks. But the businesslike answer of Appleyard called him back to a better sense of his duty. “Pius IX became Pope in 1846 and died in 1878. He was a kindly man, but his intelligence was below the. …”
@@ -479,7 +479,7 @@ Your small-clothes sound to me very like one of my old litanies, Theodore.”
 
 > *Promptuarium mysteriorum fidei, ora pro nobis.*（信仰奥秘的库藏，请为我们祈祷。）
 
-你这充气裤，听在我耳朵里实在像我那些老连祷文，西奥多。
+「你这充气裤，听在我耳朵里实在像我那些老连祷文，西奥多。」
 
 ===Original===
 “We want scientific descriptions, not litanies,” said Gumbril Senior. “What *are* Gumbril’s Patent Small-Clothes?”
@@ -573,7 +573,7 @@ Gumbril Senior smiled rather sadly. “Still,” he said, “I can do something.
 
 「我一向欣赏那副单片眼镜。」小冈布里尔文不对题地说。可他父亲硬把这不对题扯成了对题。
 
-「没有它，我相信他挺不过来。那是一枚徽记，一面骄傲的旗。贫穷是寒碜的，一点也不体面。单片眼镜就造成了那么一点分别，你懂吧。我总为此感激不尽：幸亏自己有一点钱。不然我熬不住。那需要力量，比我的力量更大的力量。」他把胡子攥在颏下，出神地沉默了片刻。「波蒂厄斯那一行的妙处，」他终于若有所思地接着说，「在于可以独自经营，无须合作。用不着求助于自身之外的任何人，只要不愿意，跟旁人干脆可以毫无往来。建筑这一行可悲就可悲在这里。简直可以说没有清静可言；想做成任何事情之前，总免不了跟客户、营造商、承包商之流可怕地挤来撞去。真叫人恶心。我不擅于对付人。他们大多数人我根本不喜欢，根本不喜欢，」老冈布里尔顿足了力气重复道，「我跟他们打交道打得很糟；那不是我的本行。我的本行是建筑。可我难得有机会实践它。正经地实践，难得。」
+「没有它，我相信他挺不过来。那是一枚徽记，一面骄傲的旗。贫穷是寒碜的，一点也不体面。单片眼镜就造成了那么一点分别，你懂吧。我总为此感激不尽：幸亏自己有一点钱。不然我熬不住。那需要力量，比我的力量更大的力量。」他把胡子攥在颏下，出神地沉默了片刻。「波蒂厄斯那一行的妙处，」他终于若有所思地接着说，「在于可以独自经营，无须合作。用不着求助于自身之外的任何人，只要不愿意，跟旁人干脆可以毫无往来。建筑这一行可悲就可悲在这里。简直可以说没有清静可言；想做成任何事情之前，总免不了跟客户、营造商、承包商之流可怕地挤来撞去。真叫人恶心。我不擅于对付人。他们大多数人我根本不喜欢，根本不喜欢，」老冈布里尔鼓足了力气重复道，「我跟他们打交道打得很糟；那不是我的本行。我的本行是建筑。可我难得有机会实践它。正经地实践，难得。」
 
 老冈布里尔颇为怏然地一笑。「不过，」他说，「我总还能做点什么。我有我的才华，我有我的想象。这些他们夺不走。来瞧瞧我近来在做的事吧。」
 
@@ -799,7 +799,7 @@ Mr. Bojanus smiled up at him tolerantly and kindly, as he might have smiled at 
 Thoughtfully, Mr. Bojanus twisted to a finer point his waxed moustaches. “Well,” he said at last, “it would be a nice change. I was always one for change and a little excitement. And then there’s the scientific interest. You never quite know ’ow an experiment will turn out, do you, Mr. Gumbril? I remember when I was a boy, my old dad﻿—a great gardener he was, a regular floriculturist, you might say, Mr. Gumbril﻿—he tried the experiment of grafting a sprig of Gloire de Dijon on to a black currant bush. And, would you believe it? the roses came out black, coal black, Mr. Gumbril. Nobody would ever have guessed that if the thing had never been tried. And that’s what I say about the revolution. You don’t know what’ll come of it till you try. Black roses, blue roses﻿—’oo knows, Mr. Gumbril, ’oo knows?”
 
 ===Chinese===
-「从这一切可以推出，」博亚努斯先生继续说，「除了少数几个、极少数几个像您和我这样的人，冈布里尔先生，根本不存在自由这种东西。那是个骗局，冈布里尔先生。一株可怕的毒草。倘若容我直言，」博亚努斯先生压低嗓音，却依旧一字一顿，「那是个血淋淋的大骗局。」
+「从这一切可以推出，」博亚努斯先生继续说，「除了少数几个、极少数几个像您和我这样的人，冈布里尔先生，根本不存在自由这种东西。那是个骗局，冈布里尔先生。一个可怕的圈套。倘若容我直言，」博亚努斯先生压低嗓音，却依旧一字一顿，「那是个血淋淋的大骗局。」
 
 「既然如此，博亚努斯先生，您又何必这样巴望一场革命呢？」冈布里尔问道。
 
@@ -921,7 +921,7 @@ Egg-headed Albemarle confronted him, impeccably the butler, exacerbatingly seren
 
 「我立誓要收复的正是这个，」利皮亚特接着说，「大师们的规模，大师们的雄强。」说着，他感到一股暖流涌遍全身，涌红了双颊，在眼球后面热辣辣地搏动，仿佛灌下了一大口提神的红酒。他自己的话叫他振奋，他醉态可掬地打着手势，整个人真像醉了一般。大师们的伟大——他觉出它就在自己身上。他知道自己的力量，他知道，他知道。他们做过的一切，他都能做。没有什么超出他的力量之外。
 
-鸡蛋脑袋的阿尔比马尔与他相对，把管家的角色扮演得无懈可击，安详得叫人火冒三丈。阿尔比马尔也该开除才是。他又捶了一下桌子，再度发作：
+鸡蛋脑袋的阿尔比马尔与他相对，把管家的角色扮演得无懈可击，安详得叫人火冒三丈。阿尔比马尔也该被点燃才是。他又捶了一下桌子，再度发作：
 
 「这么多年来，」他吼道，「这就是我的使命。」
 
@@ -1519,7 +1519,7 @@ Lypiatt had turned his eyes heavenwards. “What stars,” he said, “and what 
 ===Chinese===
 他们一个接一个地把自己塞进餐馆的旋转门，在移动的玻璃笼子里小跑半圈，又把自己排放到街上的清凉与黑暗里。希尔沃特（Shearwater）抬起他的大脸，深深吸了两三口气。「那里头二氧化碳和氨气太多了。」他说。
 
-「不幸的是，每逢两三个人奉上帝的名聚在一处——或者哪怕奉那个更文明的名号、『美妙中道』的默卡普坦（Mercaptan）的名号聚在一处——」默卡普坦灵巧地挡开了科尔曼（Coleman）朝他戳来的一下，「他们都免不了非把空气熏得恶臭（empest）不可，这实在可叹。」
+「不幸的是，每逢两三个人奉上帝的名聚在一处——或者哪怕奉那个更文明的名号、『美妙中栏』的默卡普坦（Mercaptan）的名号聚在一处——」默卡普坦灵巧地挡开了科尔曼（Coleman）朝他戳来的一下，「他们都免不了非把空气熏得恶臭（empest）不可，这实在可叹。」
 
 利皮亚特（Lypiatt）把眼睛转向了天上。「怎样的星，」他说，「星与星之间又是怎样的惊人的空隙！」
 
@@ -1661,7 +1661,7 @@ Bruin Opps said nothing, but only scowled. He didn’t like these damned intrude
 
 「岛屿究竟有什么，」默卡普坦插进来，打了个妙趣横生的括弧，「叫它们这样格外地撩人欲醉？西苔岛（Cythera），猴岛（Monkey Island），卡普里岛（Capri）。*Je me demande*（我纳闷）。」
 
-「又是一记迷人的中道。」科尔曼拿手杖威吓地一指；默卡普坦先生赶紧跳出了射程。
+「又是一篇迷人的中栏小品。」科尔曼拿手杖威吓地一指；默卡普坦先生赶紧跳出了射程。
 
 ===Original===
 
@@ -1735,7 +1735,7 @@ Mrs. Viveash dropped her arm and pulled the cloak back into place. She looked a
 ===Chinese===
 「咱们可以走了吧？」布鲁因不耐烦地说；他总算把煮鸡蛋的最后一小块咽了下去。维维什夫人不回答，连看也不看他。
 
-希尔沃特回答之前本已迟疑了一会儿，正要开口，科尔曼却替他说了。「放尊重点，」他对维维什夫人说。「这是一位伟人。他不读报纸，连我们的默卡普坦在上面写美文的那些报纸也不读。他不知道海狸（beaver，俚语又指海狸皮高顶礼帽）是什么东西。他活着不为别的，只为肾脏。」
+希尔沃特回答之前本已迟疑了一会儿，正要开口，科尔曼却替他说了。「放尊重点，」他对维维什夫人说。「这是一位伟人。他不读报纸，连我们的默卡普坦在上面写美文的那些报纸也不读。他不知道河狸（beaver，俚语指大胡子）是什么东西。他活着不为别的，只为肾脏。」
 
 维维什夫人绽出她那痛楚的微笑。「肾脏？多好的*memento mori*（勿忘你终有一死）。解剖学上还有别的部位呢。」她把斗篷往后一掀，露出一条手臂、一边光裸的肩、一斜片胸肌。她穿一身白裙，后背和双肩都裸着，裙身从两侧腋下向上收，在身前聚成一点，靠脖子上一根金线拴住。「例如，」她说，把手腕来回拧了几转，让纤细的手臂在肘部转动，仿佛在演示关节的活动与肌肉的运作。
 
@@ -2071,7 +2071,7 @@ Gumbril’s laughter went hooting past the Marble Arch. It stopped rather sudden
 >
 > 『六次伯爵』。」
 
-转得怪俏皮的，恕我自夸。下流也下得相当风雅。
+「转得怪俏皮的，恕我自夸。下流也下得相当风雅。」
 
 冈布里尔的笑声一路呼啸着掠过大理石拱门（Marble Arch）。然而到了埃奇韦尔路（Edgware Road）的街角，它却戛然而止。他猛然想起了默卡普坦先生，这个念头叫他沮丧起来。
 
@@ -2089,7 +2089,7 @@ With a white-gloved finger Mrs. Viveash prodded the air two or three times, indi
 “Never been down *’ere* before,” he said, for the sake of making a little conversation, while Mrs. Viveash fumbled for her money. He looked at her with a polite and slightly ironic curiosity that was frankly mingled with admiration.
 
 ===Chinese===
-卡齐米尔·利皮亚特（Casimir Lypiatt）生活与工作的地方，在怀特菲尔德街（Whitefield Street）与托特纳姆宫廷路（Tottenham Court Road）之间，一条他喜欢称作「天上马厩街」（heavenly Mews）的巷子里——因为他有个标志性的老毛病，偏爱哲学的双关（Mews 谐音 Muse，「缪斯」）。你从一道砖砌的拱门底下走过——那砖光秃秃、黑黢黢——到了夜里，拱门底下那盏绿灯把青灰的光和巨厦般的阴影投在四下，你会恍然觉得自己正站在皮拉内西（Piranesi）某座监狱画的入口——接着便置身一条长长的死巷，两侧排列着低矮的房屋：楼下是圈马的厩，楼上不那么宽敞的阁楼里，圈着做人。一股老派的牲口味儿，混着更有进步气象的烧机油臭。这里的空气似乎比外面的街上稠了一分；哪怕在最晴朗的日子朝巷子深处望去，你也能看见万物的形影渐渐昏昏、渐渐柔化，颜色随着一码又一码的纵深，愈积愈浓、愈沉。全世界研究空气透视的最佳去处，利皮亚特常说，就在此地；他之所以住在这儿，为的就是这个。可是对于可怜的利皮亚特，你心里总觉得：他拿玩笑去抵挡厄运，未免自觉得过了几分。
+卡齐米尔·利皮亚特（Casimir Lypiatt）生活与工作的地方，在怀特菲尔德街（Whitefield Street）与托特纳姆宫廷路（Tottenham Court Road）之间，一条他喜欢称作「天上马厩街」（heavenly Mews）的巷子里——因为他有个标志性的老毛病，偏爱哲学的双关（Mews 谐音 Muse，「缪斯」）。你从一道砖砌的拱门底下走过——那砖光秃秃、黑黢黢——到了夜里，拱门底下那盏绿灯把青灰的光和巨厦般的阴影投在四下，你会恍然觉得自己正站在皮拉内西（Piranesi）某座监狱画的入口——接着便置身一条长长的死巷，两侧排列着低矮的房屋：楼下是圈马的厩，楼上不那么宽敞的阁楼里，圈着人。一股老派的牲口味儿，混着更有进步气象的烧机油臭。这里的空气似乎比外面的街上稠了一分；哪怕在最晴朗的日子朝巷子深处望去，你也能看见万物的形影渐渐昏昏、渐渐柔化，颜色随着一码又一码的纵深，愈积愈浓、愈沉。全世界研究空气透视的最佳去处，利皮亚特常说，就在此地；他之所以住在这儿，为的就是这个。可是对于可怜的利皮亚特，你心里总觉得：他拿玩笑去抵挡厄运，未免自觉得过了几分。
 
 维维什夫人（Mrs. Viveash）的出租汽车从皮拉内西式的拱门底下开了进来，开得慢慢吞吞，仿佛带着几分小心翼翼的不情愿，生怕在这样腌臜的地面上弄脏了它的白轮子。车夫探询地回过头来。
 
@@ -3615,7 +3615,7 @@ It was a relief when Mr. Boldero stopped talking art and consented to get down t
 ===Chinese===
 「咱们必须诉诸，」博尔德罗先生接着说得那样顺溜，使冈布里尔断定这必定是引用别人的话，「人类那些伟大的本能与情感……它们是行动的源头。花钱的正是它们，请容我这样说。」
 
-「这话不坏，」冈布里尔说，「可是这最重要的本能，你打算怎么个诉诸法？你所指的，不难想见，是性。」
+「这话不坏，」冈布里尔说，「可是这最重要的本能，你打算怎么个诉诸法？我所指的，不难想见，是性。」
 
 「我正要说到这个。」博尔德罗先生举起手来，仿佛请求人家耐心听他说完。「唉！不成。我看不出有什么法子，能把咱们的充气裤挂上性这只挂钩。」
 
@@ -3687,7 +3687,7 @@ Gumbril saw the line.
 
 「再往后，」博尔德罗先生说，「咱们就进入这件事的医学一面。医学一面，冈布里尔先生——那最是要紧。如今没有谁觉得真正健康——至少，凡是住在大城市里、干着咱们主顾那一路叫人恶心的活儿的，没有一个觉得。把这个事实摆在眼前，咱们就得叫人明白：唯有穿充气裤的人，才可指望健康。」
 
-「这怕有点难吧？」冈布里尔置疑道。
+「这怕有点难吧？」冈布里尔质疑道。
 
 ===Original===
 "Not a bit of it!" Mr. Boldero laughed with an infectious confidence. "All we have to do is to talk about the great nerve centres of the spine: the shocks they get when you sit down too hard; the wearing exhaustion to which long-protracted sitting on unpadded seats subjects them. We'll have to talk very scientifically about the great lumbar ganglia—if there are such things, which I really don't pretend to know. We'll even talk almost mystically about the ganglia. You know that sort of ganglion philosophy?" Mr. Boldero went on parenthetically. "Very interesting it is, sometimes, I think. We could put in a lot about the dark, powerful sense-life, sex-life, instinct-life which is controlled by the lumbar ganglion. How important it is that that shouldn't be damaged. That already our modern conditions of civilization tend unduly to develop the intellect and the thoracic ganglia controlling the higher emotions. That we're wearing out, growing feeble, losing our balance in consequence. And that the only cure—if we are to continue our present mode of civilized life—is to be found in Gumbril's Patent Small-Clothes." Mr. Boldero brought his hand with an emphatic smack on to the table as he spoke, as he fairly shouted, these last words.
@@ -3813,7 +3813,7 @@ Gumbril was delighted. "Yes, do," he said enthusiastically, "do." He knew how to
 Mr. Boldero's letter came at last, and the proposals it contained were derisory. A hundred pounds down and five pounds a week when the business should be started. Five pounds a week—and for that he was to act as a managing director, writer of advertisements and promoter of foreign sales. Gumbril felt thankful that Mr. Boldero had put the terms in a letter. If they had been offered point-blank across the luncheon table, he would probably have accepted them without a murmur. He wrote a few neat, sharp phrases saying that he could not consider less than five hundred pounds down and a thousand a year. Mr. Boldero's reply was amiable; would Mr. Gumbril come and see him?
 
 ===Chinese===
-冈布里尔大喜过望。「好，写吧，」他热切地说，「写吧。」信件他自有办法应付。他耍起自来水笔来简直是魔鬼。他应付不来的，是这种面对面、白刃战式的交锋。他一向觉得，自己本可以做一个何等狠辣的批评家与讽刺家，一个何等凶猛、无所顾忌的论战文字家。而倘若有一天他把自诉传付与纸墨，那会是何等令人屏息的私密，何等赤裸——赤裸得连一层健康日晒的红润都没有来给这片白着色——何等颤巍巍的一块敏感的胶冻！他从未告诉过任何人的种种，都将载于其中。隔着远距离的忏悔——非但无碍，说不定还相当惬意。
+冈布里尔大喜过望。「好，写吧，」他热切地说，「写吧。」信件他自有办法应付。他耍起自来水笔来简直是魔鬼。他应付不来的，是这种面对面、白刃战式的交锋。他一向觉得，自己本可以做一个何等狠辣的批评家与讽刺家，一个何等凶猛、无所顾忌的论战文字家。而倘若有一天他把自传付与纸墨，那会是何等令人屏息的私密，何等赤裸——赤裸得连一层健康日晒的红润都没有来给这片白着色——何等颤巍巍的一块敏感的胶冻！他从未告诉过任何人的种种，都将载于其中。隔着远距离的忏悔——非但无碍，说不定还相当惬意。
 
 「好，就给我写信吧，」他重复道，「写吧。」
 
@@ -4107,7 +4107,7 @@ Gumbril Junior made an embarrassed gesture that half denied, half admitted the s
 
 ===Chinese===
 
-「主要的原因，」老冈布里尔说，「就在于，正如我方才说过的，他们不懂得思考，也不会从经验中获益。雷恩献给他们开阔的空地与宽阔的街道；献给他们阳光、空气和洁净；献给他们美、秩序与宏伟。他提议为人的想象力与雄心而建造，好教即便最兽性的人，走在那些街上，也能隐隐约约、影影绰绰地感到，自己与米开朗琪罗（Michelangelo）同属一族——或者相去不远；也能感到自己——至少在精神上——同样是恢弘、强壮而自由的。他把这一切献给了他们；他为他们绘好了图纸，在犹自闷烧的废墟中间履险奔走。可他们宁愿把旧日那套繁杂交错的龌龊重新竖起来；他们宁要中世纪的黑暗与歪扭，宁要那股兽性的、参差不齐的古怪劲儿；宁要孔洞、缝隙和弯弯绕绕的地道；宁要恶臭、不见天日的滞浊空气、肺痨和佝偻病；宁要丑陋、琐屑和污秽；宁要那可悲的人的尺度——病体的尺度，而非心智的尺度。一群可怜的蠢材！不过我想，」老人摇着头，接着说，「我们也不能怪他们。」他的头发从拴不牢的锚地里散飘了出来；他做了个无可奈何的手势，把头发抿回原处。「我们不能怪他们。换了我们处他们的境地，也会干出同样的事来——毫无疑问。人家把理性与美奉给我们；我们却一概拒收，因为它们偏偏合不上那些年轻时嫁接进我们灵魂、在那里生根长大、变成我们一部分的观念。Experientia docet（经验给人教训）——对我们大多数人来说，天底下再没有比这更不实的话了。你，亲爱的西奥多，毫无疑问，过去就常常在女人身上出尽洋相……」
+「主要的原因，」老冈布里尔说，「就在于，正如我方才说过的，他们不懂得思考，也不会从经验中获益。雷恩献给他们开阔的空地与宽阔的街道；献给他们阳光、空气和洁净；献给他们美、秩序与宏伟。他提议为人的想象力与雄心而建造，好教即便最兽性的人，走在那些街上，也能隐隐约约、影影绰绰地感到，自己与米开朗琪罗（Michelangelo）同属一族——或者相去不远；也能感到自己——至少在精神上——同样是恢弘、强壮而自由的。他把这一切献给了他们；他为他们绘好了图纸，在犹自闷烧的废墟中间履险奔走。可他们宁愿把旧日那套繁杂交错的龌龊重新竖起来；他们宁要中世纪的黑暗与歪扭，宁要那股兽性的、参差不齐的古怪劲儿；宁要孔洞、缝隙和弯弯绕绕的地道；宁要恶臭、不见天日的滞浊空气、肺痨和佝偻病；宁要丑陋、琐屑和污秽；宁要那可悲的人的尺度——病体的尺度，而非心智的尺度。一群可怜的蠢材！不过我想，」老人摇着头，接着说，「我们也不能怪他们。」他的头发从拴不牢的锚地里散飘了出来；他做了个无可奈何的手势，把头发抿回原处。「我们不能怪他们。换了我们处他们的境地，也会干出同样的事来——毫无疑问。人家把理性与美奉给我们；我们却一概拒收，因为它们偏偏合不上那些年轻时嫁接进我们灵魂、在那里生根长大、变成我们一部分的观念。*Experientia docet*（经验给人教训）——对我们大多数人来说，天底下再没有比这更不实的话了。你，亲爱的西奥多，毫无疑问，过去就常常在女人身上出尽洋相……」
 
 小冈布里尔做了个局促的手势，对这一温和的指控半推半认。希尔沃特别过脸去，一时半忘的事，又被痛楚地勾了起来。老冈布里尔则滔滔不绝地讲了下去。
 
@@ -4559,7 +4559,7 @@ They stood outside, like beggars waiting abjectly at the doors of a banqueting-h
 ===Chinese===
 尽管坐了出租汽车，尽管晚饭是一阵狼吞虎咽，他们还是迟到了。音乐会已经开始。
 
-「不要紧，」冈布里尔说，「我们总还赶得上看小步舞曲。真正的乐子，到那时候才开场呢。」
+「不要紧，」冈布里尔说，「我们总还赶得上听小步舞曲。真正的乐子，到那时候才开场呢。」
 
 「吃不着葡萄说葡萄酸。」艾米莉说着，把耳朵贴在门上。「在我听来，简直美极了。」
 
@@ -4581,7 +4581,7 @@ Blood beats in the ears. Beat, beat, beat. A slow drum in the darkness, beating 
 The G minor Quintet is at an end; the applause rattles out loudly. Enthusiasts stand up and cry bravo. And the five men on the platform rise and bow their acknowledgments. Great Sclopis himself receives his share of the plaudits with a weary condescension; weary are his poached eyes, weary his disillusioned smile. It is only his due, he knows; but he has had so much clapping, so many lovely women. He has a Roman nose, a colossal brow and, though the tawny musical mane does much to conceal the fact, no back to his head. Garofalo, the second fiddle, is black, beady-eyed and potbellied. The convex reflections of the electroliers slide back and forth over his polished bald head, as he bends, again, again, in little military salutes. Peperkoek, two metres high, bows with a sinuous politeness. His face, his hair are all of the same greyish buff colour; he does not smile, his appearance is monolithic and grim. Not so exuberant Knoedler, who sweats and smiles and embraces his cello send lays his hand to his heart and bows almost to the ground as though all this hullabaloo were directed only at him. As for poor little Mr. Jenkins, the subsidiary viola, he has slid away into the background, and feeling that this is really the Sclopis’s show and that he, a mere intruder, has no right to any of these demonstrations, he hardly bows at all, but only smiles, vaguely and nervously, and from time to time makes a little spasmodic twitch to show that he isn’t really ungrateful or haughty, as you might think, but that he feels in the circumstances﻿—the position is a little embarrassing﻿—it is hard to explain.﻿ ﻿…
 
 ===Chinese===
-血在耳中搏动。搏动，搏动，搏动。黑暗里一面缓鼓，敲在一个因热病、因愁苦过多而恶心、醒卧不起的人的耳中。它敲个不停，在耳中，在心灵本身里。身与心不可分，在精神里，血痛苦地悸动。悲哀的念头一株株垂落过心头。一小粒纯净的光，摇摇曳曳地降下黑暗，落定了，听任自己归于不幸的昏暗。有了顺从，可血仍在耳中搏动。心已经默许，血仍在痛苦地搏动。而后，突然，心灵奋起，笑着抖落过多苦难的热病，命令身体起舞。末乐章的引子走到它悬置的、悸动的收束。有一瞬的期待，随即，一串攀升的扬抑格音步，一阵下行的小碎步，一步，又一步，踏着三拍子，舞蹈开始了。全然不相干，全然不敬，与此前的一切统统不合调。可人最伟大的力量，正在于这种不相干的本领。在瘟疫、战争与饥荒之中，他建造大教堂；身为奴隶，他却能怀有自由人的那种不相干的、不合时宜的思想。精神是热病与搏动之血的奴隶，任凭一种晦暗而暴虐的不幸摆布。可它偏偏不相干地，选定以三拍子起舞——一记上扬的蹦跳，一串下行嗒嗒的足音。
+血在耳中搏动。搏动，搏动，搏动。黑暗里一面缓鼓，敲在一个因热病、因愁苦过多而病痛、醒卧不起的人的耳中。它敲个不停，在耳中，在心灵本身里。身与心不可分，在精神里，血痛苦地悸动。悲哀的念头一株株垂落过心头。一小粒纯净的光，摇摇曳曳地降下黑暗，落定了，听任自己归于不幸的昏暗。有了顺从，可血仍在耳中搏动。心已经默许，血仍在痛苦地搏动。而后，突然，心灵奋起，笑着抖落过多苦难的热病，命令身体起舞。末乐章的引子走到它悬置的、悸动的收束。有一瞬的期待，随即，一串攀升的扬抑格音步，一阵下行的小碎步，一步，又一步，踏着三拍子，舞蹈开始了。全然不相干，全然不敬，与此前的一切统统不合调。可人最伟大的力量，正在于这种不相干的本领。在瘟疫、战争与饥荒之中，他建造大教堂；身为奴隶，他却能怀有自由人的那种不相干的、不合时宜的思想。精神是热病与搏动之血的奴隶，任凭一种晦暗而暴虐的不幸摆布。可它偏偏不相干地，选定以三拍子起舞——一记上扬的蹦跳，一串下行嗒嗒的足音。
 
 G小调五重奏到了尽头；掌声哗啦啦地响成一片。狂热的听众站起身来，高呼「好啊」。台上五人起身鞠躬答谢。伟大的斯克洛皮斯本人领受他那一份喝彩，带着一种倦怠的屈尊；他那双煮蛋似的眼睛是倦的，他那个幻灭的微笑也是倦的。他知道，这本是分所应得；可他领受过的鼓掌太多了，可爱的女人也太多了。他有一副罗马鼻，一个魁伟的额头，而且——尽管那片黄褐色的音乐鬃毛极力遮掩这一事实——后脑勺是没有的。第二小提琴加罗法洛（Garofalo）黑黑的，一双圆亮如豆的小眼睛，肚子滚圆。枝形电灯的凸面反光在他擦得锃亮的秃头上来回滑过，他一躬，又一躬，行着小小的军礼。佩珀库克（Peperkoek），两米高的个子，躬身行礼，礼数蜿蜒。他的脸、他的头发全是同一种灰扑扑的土黄色；他不笑，他的模样如整块巨石，严峻逼人。克诺德勒（Knoedler）可没这么含蓄，他流着汗，笑着，一把搂住他的大提琴，又把手按上心口，躬身几乎要躬到地上，仿佛这一片喧闹全是冲着他一个人来的。至于可怜的小个子詹金斯先生（Mr. Jenkins），那位外请中提琴手，他早已溜进了后排；他觉得这终究是斯克洛皮斯们的场子，自己不过是个闯入者，这一切热烈的表示都没他的份儿，于是他几乎全不鞠躬，只管微笑，笑得惘然又不安，还不时小小地抽搐一下，好表明他并非真的不知感激或目中无人——兴许你会那么想——而是他觉得，处此境地——这处境有点难为情——一时说不清楚。……
 
@@ -4793,7 +4793,7 @@ But not much worse, she reflected.
 
 圣詹姆斯广场（St. James's Square）在她面前展开。树影之下，雕像扬蹄欲跃，一派浪漫。这些树给了她一个主意：下午不妨下乡去，雇一辆车，往外开，往外开，天晓得开到哪里去！开到哪座山山顶上去。博克斯山（Box Hill）、莱斯山（Leith Hill）、霍尔姆伯里山（Holmbury Hill）、伊夫尼霍烽火山（Ivinghoe Beacon）——随便哪座山，只要能让人坐下眺望平野。拿一个人的自由这么打发，也算不得最糟。
 
-可也糟不到哪儿去，她想。
+可离最糟也差不了多少了，她想。
 
 ===Original===
 
@@ -5177,7 +5177,7 @@ Mrs. Viveash’s drawing-room was tastefully in the movement. The furniture was
 
 「你该到乡下去赁一幢小屋，」冈布里尔说，「买一匹矮种马、一辆家庭女教师小马车，沿着弯弯绕绕的乡径寻花觅草。喝过茶，你打开那架小立式钢琴」——冈布里尔言出行随，在那架长尾巴的布吕特纳（Blüthner）大钢琴前坐了下来——「你就弹呀，你就弹呀。」他弹起《小咏叹调》的开头主题，弹得极慢，带着戏拟的深情。「那时候你就不会腻烦了。」弹罢，他回头对她说。
 
-「哈，我还会腻烦不成！」维维什夫人说。「那么依你高见，我该同谁合住我的小屋呢？」
+「哈，我岂能不腻烦！」维维什夫人说。「那么依你高见，我该同谁合住我的小屋呢？」
 
 ===Original===
 
@@ -5278,7 +5278,7 @@ At each recurrence of the refrain the four negroes of the orchestra, or at least
 
 每逢副歌重现，乐队的四个黑人——至少是其中三个光凭双手演奏的；因为萨克斯手每到此处，总是加倍甜蜜地吹，用一段啭鸣的对位独白给这一句添彩，直绞得人肺肠寸断，叫那颗被刺穿的心飞升欲举——便放开喉咙，唱起一支忧郁拖腔的歌：
 
-> 「他与赫卡柏何干？」
+> 「他与赫卡柏何干？
  
 
  什么也不是。
@@ -5339,7 +5339,7 @@ They nodded. “And you?”
 ===Chinese===
 「绿眼的妖魔！」
 
-维维什夫人笑了。「当年我在巴黎受『精修』（being 「finished」，闺秀的最后一道教养）的时候，」她说，「Mademoiselle（法语：小姐，此处指她的法国家庭女教师）总是劝我去学击剑。*C’est un exercice très gracieux. Et puis*（法语：这是一项非常优雅的运动。而且呢）——」维维什夫人摹仿出一副热烈恳切的腔调，「*et puis, ça dévelope le bassin*（法语：而且呢，它能发达骨盆）。你那位斗牛士，冈布里尔，瞧那样子，准是花剑场上的冠军。*Quel bassin!*（法语：好一副骨盆！）」
+维维什夫人笑了。「当年我在巴黎受『精修』（being 'finished'，闺秀的最后一道教养）的时候，」她说，「Mademoiselle（法语：小姐，此处指她的法国家庭女教师）总是劝我去学击剑。*C’est un exercice très gracieux. Et puis*（法语：这是一项非常优雅的运动。而且呢）——」维维什夫人摹仿出一副热烈恳切的腔调，「*et puis, ça dévelope le bassin*（法语：而且呢，它能发达骨盆）。你那位斗牛士，冈布里尔，瞧那样子，准是花剑场上的冠军。*Quel bassin!*（法语：好一副骨盆！）」
 
 「嘘。」冈布里尔说。他们恰好同那位斗牛士和她的舞伴并了排。皮尔斯·科顿把他那灰狗似的长鼻子朝他们转了过来。
 
@@ -5397,7 +5397,7 @@ Way down in old Bengal, under the green Paradisiac palms, among the ecstatic mys
 
 「他与赫卡柏何干？」
 
-「什么也不是。」冈布里尔像小丑似的唱道。村舍里的那间屋子，同他毫不相干。他呼吸着维维什夫人记忆中的意大利素馨花（jasmine），把脸颊贴上她光滑的头发，贴了片刻。「什么也不是。」快活的小丑！
+「什么也不是。」冈布里尔像小丑似的唱道。村舍里的那间屋子，同他毫不相干。他呼吸着维维什夫人身上那股意大利茉莉花的回忆，把脸颊贴上她光滑的头发，贴了片刻。「什么也不是。」快活的小丑！
 
 在老孟加拉的深处，在天堂的绿棕榈底下，在那些出神的秘仪法师（mystagogues，传授秘义者）和蒙神圣爱抚而尖叫的圣徒们中间，乐曲到了头。四个黑人擦了擦汗津津发亮的脸。一对对舞伴散开了。冈布里尔和维维什夫人坐下来，抽了支烟。
 
@@ -6072,9 +6072,9 @@ The young man smiled and nodded, rather vaguely. “Is there anything to drink h
 
 ===Chinese===
 「好了，」维维什夫人说，「这总算完了，我很高兴。」
-乐声重新奏起，萨克斯管和大提琴，外加小提琴细细的一缕凉风，给它们的狂喜降降温，还有砰砰锤响的钢琴，提醒大家别忘了正经营生。
+乐声重新奏起，萨克斯管和大提琴，外加小提琴细细的一缕凉风，给它们的狂喜降降温，还有砰砰锤响的钢琴，提醒大家别忘了正经营生。冈布里尔和维维什夫人滑进舞池人群，仿佛出于习惯般旋转起来。
 「这些顶替真正交媾原件的代用品，」科尔曼对他的门徒说，「你我这样的地狱恶犬，是不屑一顾的。」
-年轻人听得心醉神迷，笑了；他一副专心致志的模样，仿佛坐在苏格拉底脚下。
+年轻人听得心醉神迷，笑了；他一副专心致志的模样，仿佛坐在苏格拉底脚下。科尔曼是在一家夜总会里寻到他的——当时他原是去找佐伊的，却撞见这年轻人喝得酩酊大醉，正由两位年长他十五二十岁的厉害女人陪着；她们照料着他，一半出于纯然好心的母性，一半出于职业本能，因为他身上看来带着不少钱。他自己已完全照料不了自己。科尔曼立刻扑上去，攀认了一段老交情——那青年醉得无从否认——便一把将他拐了出来。他一向觉得，看着孩子们像乘雪橇似的滑进粪坑里去，这场面自有一种别致的趣味。
 「我喜欢这地方。」年轻人说。
 「口味人人不同！」科尔曼耸耸肩。「德国的教授们已经编目归档了成千上万号人，他们全部的乐趣就在吃粪上。」
 年轻人笑了笑，点了点头，有点儿茫茫然。「这儿有喝的么？」他问。
@@ -6184,9 +6184,9 @@ Gumbril was looking intently into his glass, as though he hoped to see in its pa
 “Oh, that!” said Gumbril rather irritably. “No. It isn’t an interesting story.”
 
 ===Chinese===
-孩子气恼地推开他。「你干什么？」他嚷道；随即转过身，重新去应付其余的人。「你们要知道，这两百镑我可爱不起——他妈的一个子儿也赔不起。还都不是我自个儿的钱呢。」他似乎觉得这事妙不可言。「再说，那两百镑还不算完呢。」他补上一句，几乎乐得背过气去。
+孩子气恼地推开他。「你干什么？」他嚷道；随即转过身，重新去应付其余的人。「你们要知道，这两百镑我可付不起——他妈的一个子儿也赔不起。还都不是我自个儿的钱呢。」他似乎觉得这事妙不可言。「再说，那两百镑还不算完呢。」他补上一句，几乎乐得背过气去。
 「西奥多，给科尔曼讲讲，你是怎么借他那副胡子的。」
-冈布里尔正专心致志地凝视着自己的杯子，仿佛指望从那金酒兑苏玳（Sauterne）的浅色混合液里，像从水晶球里一样，看出未来的种种景象。
+冈布里尔正专心致志地凝视着自己的杯子，仿佛指望从那金酒兑苏玳（Sauterne）的浅色混合液里，像从水晶球里一样，看出未来的种种景象。维维什夫人碰了碰他的胳膊，把刚才的吩咐又说了一遍。
 「哦，那个呀！」冈布里尔相当不耐烦地说。「不讲。那不是个有意思的故事。」
 
 ===Original===
@@ -6541,7 +6541,7 @@ Lypiatt laughed derisively, and his face went all to pieces, like a pool of wate
 ===Original===
 Mr. Mercaptan put on the expression of one who feels himself injured and misunderstood. He shut his eyes, he flapped deprecatingly with his hand. “I *merely* suggested,” he said, “that you protest *too* much. You defeat your own ends; you lose emphasis by trying to be over-emphatic. All this *folie de grandeur*, all this hankering after *terribiltà*﻿—” sagely Mr. Mercaptan shook his head, “it’s led so *many* people astray. And, in any case, you can’t *really* expect *me* to find it very sympathetic.” Mr. Mercaptan uttered a little laugh and looked affectionately round his boudoir, his retired and perfumed poutery within whose walls so much civilization had finely flowered. He looked at his magnificent sofa, gilded and carved, upholstered in white satin, and so deep﻿—for it was a great square piece of furniture, almost as broad as it was long﻿—that when you sat right back, you had of necessity to lift your feet from the floor and recline at length. It was under the white satin that Crébillon’s spirit found, in these late degenerate days, a sympathetic home. He looked at his exquisite Condor fans over the mantelpiece; his lovely Marie Laurencin of two young girls, pale-skinned and berry-eyed, walking embraced in a shallow myopic landscape amid a troop of bounding heraldic dogs. He looked at his cabinet of *bibelots* in the corner where the nigger mask and the superb Chinese phallus in sculptured rock crystal contrasted so amusingly with the Chelsea china, the little ivory Madonna, which might be a fake, but in any case was quite as good as any medieval French original, and the Italian medals. He looked at his comical writing-desk in shining black papier-mâché and mother-of-pearl; he looked at his article on the “Jus Primæ Noctis,” black and neat on the page, with the red corrections attesting his tireless search for, and his, he flattered himself, almost invariable discovery of, the inevitable word. No, really, one couldn’t expect *him* to find Lypiatt’s notions very sympathetic.
 ===Chinese===
-默卡普坦先生摆出一副受了伤、被误解的神情。他闭起眼睛，不爱听似的摆着手。「我只不过是暗示，」他说，「你抗议得太过了。你毁掉自己的目的；想过分强调，反而失了强调。这一切自大狂（folie de grandeur），这一切对可怖性（terribiltà）的渴慕——」默卡普坦先生睿智地摇了摇头，「把许许多多人引入了歧途。况且，你总不能当真指望我觉着它有多可爱吧。」默卡普坦先生轻笑一声，钟爱地环顾他的闺房——他这退隐而熏香的安乐窝，多少文明曾在它的四壁间精巧地开放。他望着那张华贵的沙发，描金雕花、白缎蒙面，又深——那是件巨大的方形家什，宽几乎等于长——你一旦坐到深处，便不得不把两脚抬离地板，整个人躺展了去。正是在这白缎子底下，克雷比翁的精魂在这些晚近颓败的日子里找到了投契的居所。他望着壁炉上方那几柄精美的神鹰羽扇；他那幅可爱的玛丽·洛朗森：两个少女，肤色素净、一双浆果眼，在一片浅浅近视的风景里相拥而行，身边绕着一群腾跃的纹章犬。他望着墙角那柜小摆设：黑人木雕面具和那件雕工精湛的水晶中国阳物，同切尔西瓷偶、小象牙圣母——也许是个赝品，但无论如何绝不逊于任何法国中世纪的原作——还有意大利徽章摆在一处，相映成趣。他望着他那滑稽的黑亮纸胎嵌螺钿写字台；他望着他那篇《初夜权》，黑字齐整地卧在纸上，红色的改动处见证着他对必然之词的不倦搜寻——以及（他暗自得意）近乎从不落空的发现。不，说真的，总不能指望他觉得利皮亚特的那套想法有多可爱。
+默卡普坦先生摆出一副受了伤、被误解的神情。他闭起眼睛，不爱听似的摆着手。「我只不过是暗示，」他说，「你抗议得太过了。你毁掉自己的目的；想过分强调，反而失了强调。这一切自大狂（folie de grandeur），这一切对可怖性（terribiltà）的渴慕——」默卡普坦先生睿智地摇了摇头，「把许许多多人引入了歧途。况且，你总不能当真指望我觉着它有多可爱吧。」默卡普坦先生轻笑一声，钟爱地环顾他的闺房——他这退隐而熏香的安乐窝，多少文明曾在它的四壁间精巧地开放。他望着那张华贵的沙发，描金雕花、白缎蒙面，又深——那是件巨大的方形家什，宽几乎等于长——你一旦坐到深处，便不得不把两脚抬离地板，整个人躺展了去。正是在这白缎子底下，克雷比永的精魂在这些晚近颓败的日子里找到了投契的居所。他望着壁炉上方那几柄精美的康德尔彩绘扇（Conder，英国画家）；他那幅可爱的玛丽·洛朗森：两个少女，肤色素净、一双浆果眼，在一片浅浅近视的风景里相拥而行，身边绕着一群腾跃的纹章犬。他望着墙角那柜小摆设：黑人木雕面具和那件雕工精湛的水晶中国阳物，同切尔西瓷偶、小象牙圣母——也许是个赝品，但无论如何绝不逊于任何法国中世纪的原作——还有意大利徽章摆在一处，相映成趣。他望着他那滑稽的黑亮纸胎嵌螺钿写字台；他望着他那篇《初夜权》，黑字齐整地卧在纸上，红色的改动处见证着他对必然之词的不倦搜寻——以及（他暗自得意）近乎从不落空的发现。不，说真的，总不能指望他觉得利皮亚特的那套想法有多可爱。
 
 ===Original===
 “But I don’t expect you to,” said Lypiatt, “and, good God! I don’t want you to. But you call me insincere. That’s what I can’t and won’t stand. How dare you do that?” His voice was growing louder.
@@ -6744,7 +6744,7 @@ Rosie smiled. “I don’t know what he’s called,” she said with a cool iron
 
 「三——三层，电报上是这么写的。」罗茜此刻已完全自在。「一见您的名字，我还当那就是他的名字呢。我得说，」她补了一句，斜睨了默卡普坦先生一眼，随即垂下她那木兰花瓣似的睫毛，「这名字在我看来可爱得很。」
 
-「您叫我无地自容了，」默卡普坦先生说，那张快活的猪脸笑开了花，「至于您的芳名——我是个太知分寸的君子（galantuomo），不便动问。况且，名字又有什么要紧？换个名字，玫瑰照样……」
+「您叫我受宠若惊了，」默卡普坦先生说，那张快活的猪脸笑开了花，「至于您的芳名——我是个太知分寸的君子（galantuomo），不便动问。况且，名字又有什么要紧？换个名字，玫瑰照样……」
 
 「不过，说巧不巧，」她说，又一次抬起又放下那光滑白皙的眼睑，「我的名字偏偏真的就叫罗丝；或者至少，叫罗茜。」
 
@@ -6827,7 +6827,7 @@ Mr. Mercaptan bowed.
 ===Chinese===
 可怜的艾吉姨妈！哦，真是可怜的艾吉姨妈！在默卡普坦先生闺房的光照之下，她那敲花铜器和无铅釉彩实在显得有几分滑稽了。
 
-茶后，默卡普坦先生充当向导，领她巡视全屋。他们参观了纸胎写字台、神鹰羽扇、洛朗森、1914 年版的《在斯万家那边》、多半是赝品的圣母像、黑人木雕面具、切尔西瓷偶、水晶雕的中国艺术品、玻璃罩下蜡制的维多利亚女王缩像。托托，事情清楚了，不过是个先行者；最终的启示属于默卡普坦先生。是啊，可怜的艾吉姨妈！而且，当默卡普坦先生开始给她朗读他那篇《领主权》的小品时，那就是人人可怜了。可怜的妈妈，抱着一整套过时而假正经的见解；可怜的一本正经的爸爸，抱着他的一位论、他的《希伯特学报》、他写给报纸的那些论精神再生之必要的信。
+茶后，默卡普坦先生充当向导，领她巡视全屋。他们参观了纸胎写字台、康德尔彩绘扇、洛朗森、1914 年版的《在斯万家那边》、多半是赝品的圣母像、黑人木雕面具、切尔西瓷偶、水晶雕的中国艺术品、玻璃罩下蜡制的维多利亚女王缩像。托托，事情清楚了，不过是个先行者；最终的启示属于默卡普坦先生。是啊，可怜的艾吉姨妈！而且，当默卡普坦先生开始给她朗读他那篇《领主权》的小品时，那就是人人可怜了。可怜的妈妈，抱着一整套过时而假正经的见解；可怜的一本正经的爸爸，抱着他的一位论、他的《希伯特学报》、他写给报纸的那些论精神再生之必要的信。
 
 「好！」她从克雷比永深处喊道。她斜倚在一角，慵懒、蜿蜒、自在，穿斑纹蛇皮鞋的双脚蜷在身下。「好！」默卡普坦先生朗读完毕、抬起头等待喝彩时，她喊道。
 
@@ -6855,7 +6855,7 @@ Like movable raisins in the suet of his snouty face, Mr. Mercaptan’s brown li
 ===Original===
 It was only the evening of the same day. Rosie lay on her sofa﻿—a poor, hire-purchase thing indeed, compared with Mr. Mercaptan’s grand affair in white satin and carved and gilded wood, but still a sofa﻿—lay with her feet on the arm of it and her long suave legs exposed, by the slipping of the kimono, to the top of her stretched stockings. She was reading the little vellum-jacketed volume of Crébillon, which Mr. Mercaptan had given her when he said “goodbye” (or rather, “*À bientôt, mon amie*”); given, not lent, as he had less generously offered at the beginning of their afternoon; given with the most graceful of allusive dedications inscribed on the flyleaf:
 ===Chinese===
-这不过是当天晚上。罗茜躺在她的沙发上——比起默卡普坦先生白缎描金雕花的大制作来，实在是一件寒酸的分期付款货，可总归是张沙发——两脚搁在扶手上，长而柔滑的双腿因晨衣滑开而裸露到绷直的袜口。她正读着那本犊皮封面的小小克雷比翁——道别时（更确切说，「À bientôt, mon amie（回见，我的朋友）」时）默卡普坦先生送给她的；是送，不是借，尽管午后初开口时他较小气地提议的是借；扉页上还题着一句最风雅的用典献辞：
+这不过是当天晚上。罗茜躺在她的沙发上——比起默卡普坦先生白缎描金雕花的大制作来，实在是一件寒酸的分期付款货，可总归是张沙发——两脚搁在扶手上，长而柔滑的双腿因晨衣滑开而裸露到绷直的袜口。她正读着那本犊皮封面的小小克雷比永——道别时（更确切说，「À bientôt, mon amie（回见，我的朋友）」时）默卡普坦先生送给她的；是送，不是借，尽管午后初开口时他较小气地提议的是借；扉页上还题着一句最风雅的用典献辞：
 
 ===Original===
 > To 
@@ -6992,7 +6992,7 @@ Shearwater was left a little at a loss. “Well, I’m very glad to hear it,” 
 
 Rosie laughed again. “What is all this about?” she said.
 ===Chinese===
-「小克雷比翁。」
+「小克雷比永。」
 
 「没听说过。」希尔沃特说。一阵沉默。罗茜继续读。
 
@@ -7088,9 +7088,9 @@ After leaving Mr. Mercaptan, Lypiatt had gone straight home. The bright day see
 
 The cab drove slowly and as though with reluctance down the dirty mews. He paid it off, opened his little door between the wide stable doors, climbed the steep ladder of his stairs and was at home. He sat down and tried to think.
 ===Chinese===
-离开默卡普坦先生之后，利皮亚特径直回了家。明亮的白日仿佛在嘲弄他。闪亮的红色公共马车、阳伞、纱裙少女、新叶初绽的树木、街角的铜管乐队——这一切太像一场游园会，叫人无法忍受。他想要独处。他叫了辆马车回画室。这他自然是坐不起的；可那又算什么，如今那还算得了什么？
+离开默卡普坦先生之后，利皮亚特径直回了家。明亮的白日仿佛在嘲弄他。闪亮的红色公共汽车、阳伞、纱裙少女、新叶初绽的树木、街角的铜管乐队——这一切太像一场游园会，叫人无法忍受。他想要独处。他叫了辆出租汽车回画室。这他自然是坐不起的；可那又算什么，如今那还算得了什么？
 
-马车磨磨蹭蹭、老大不情愿似的驶下肮脏的马厩巷。他付了车钱，推开夹在两扇宽大车库门中间的小门，爬上他那段陡得像梯子的楼梯，到了家。他坐下来，试着想点事情。
+出租车磨磨蹭蹭、老大不情愿似的驶下肮脏的马厩巷。他付了车钱，推开夹在两扇宽大车库门中间的小门，爬上他那段陡得像梯子的楼梯，到了家。他坐下来，试着想点事情。
 
 ===Original===
 “Death, death, death, death,” he kept repeating to himself, moving his lips as though he were praying. If he said the word often enough, if he accustomed himself completely to the idea, death would come almost by itself; he would know it already, while he was still alive, he would pass almost without noticing out of life into death. Into death, he thought, into death. Death like a well. The stone falls, falls, second after second; and at last there is a sound, a far-off, horrible sound of death and then nothing more. The well at Carisbrooke, with a donkey to wind the wheel that pulls up the bucket of water, of icy water.﻿ ﻿… He thought for a long time of the well of death.
@@ -7154,7 +7154,7 @@ Yes, it was my *basso ingegno*: my low genius which did not know how to draw lov
 ===Original===
 Lypiatt was reaching out for another sheet of paper when he was startled to hear the sound of feet on the stairs. He turned towards the door. His heart beat with violence. He was filled with a strange sense of apprehension. In terror he awaited the approach of some unknown and terrible being. The feet of the angel of death were on the stairs. Up, up, up. Lypiatt felt himself trembling as the sound came nearer. He knew for certain that in a few seconds he was going to die. The hangmen had already pinioned him; the soldiers of the firing squad had already raised their rifles. One, two,﻿ ﻿… he thought of Mrs. Viveash standing, bareheaded, the wind blowing in her hair, at the foot of the flagstaff from the site of which Queen Victoria had admired the distant view of Selborne; he thought of her dolorously smiling; he remembered that once she had taken his head between her two hands and kissed him: “Because you’re such a golden ass,” she had said, laughing. Three.﻿ ﻿… There was a little tap at the door. Lypiatt pressed his hand over his heart. The door opened.
 ===Chinese===
-利皮亚特正伸手去拿另一张纸，楼梯上的脚步声吓了他一跳。他朝门口转过身。心剧烈地跳。他被一种莫名的惊惶充满。他恐惧地等待着某个未知的可怕存在的临近。死亡天使的脚步在楼梯上。上，上，上。声音越来越近，利皮亚特觉得自己在发抖。他确知再过几秒钟他就要死了。刽子手已经捆好他的双臂；行刑队的士兵已经举起步枪。一，二，……他想起飞维什夫人光着头站在那根旗杆下，风撩着她的头发——维多利亚女王正是从那里眺望过塞尔博恩的远景；他想她忧伤地微笑的样子；他记得她曾把他的头捧在两手之间吻过他：「因为你就是这么一头金毛驴。」她当时笑着说。三。……门上轻轻敲了一声。利皮亚特把一只手按在心口。门开了。
+利皮亚特正伸手去拿另一张纸，楼梯上的脚步声吓了他一跳。他朝门口转过身。心剧烈地跳。他被一种莫名的惊惶充满。他恐惧地等待着某个未知的可怕存在的临近。死亡天使的脚步在楼梯上。上，上，上。声音越来越近，利皮亚特觉得自己在发抖。他确知再过几秒钟他就要死了。刽子手已经捆好他的双臂；行刑队的士兵已经举起步枪。一，二，……他想起维维什夫人光着头站在那根旗杆下，风撩着她的头发——维多利亚女王正是从那里眺望过塞尔博恩的远景；他想她忧伤地微笑的样子；他记得她曾把他的头捧在两手之间吻过他：「因为你就是这么一头金毛驴。」她当时笑着说。三。……门上轻轻敲了一声。利皮亚特把一只手按在心口。门开了。
 
 ===Original===
 A small, birdlike man with a long, sharp nose and eyes as round and black and shining as buttons stepped into the room.
@@ -7169,7 +7169,7 @@ Lypiatt leaned back in his chair and shut his eyes. His face was as white as pap
 ===Chinese===
 一个矮小、鸟一样的男人走进屋来，长而尖的鼻子，一双纽扣似的又圆又黑又亮的眼睛。
 
-「我猜是利德盖先生吧？」他开了口。接着看了看一张显然写着姓名地址的卡片。「是利皮亚特，对不起。一千个抱歉。我猜是利皮亚特先生吧？」
+「我猜是利德盖特先生吧？」他开了口。接着看了看一张显然写着姓名地址的卡片。「是利皮亚特，对不起。一千个抱歉。我猜是利皮亚特先生吧？」
 
 利皮亚特朝椅背上一靠，闭起眼。他的脸白得像纸。他呼吸粗重，鬓角汗湿，仿佛刚跑过步。
 
@@ -7209,7 +7209,7 @@ Lypiatt suddenly burst out laughing, an embittered Titan. Where do flies go? Whe
 
 利皮亚特突然放声大笑，一个怨毒的提坦。苍蝇飞哪儿去？灵魂飞哪儿去？手摇风琴，如今又是充气裤！随即他又骤然沉默。又是文学？又是表演？「接着说，」他说，「对不起。」
 
-「哪儿的话，哪儿的话，」博尔德罗先生宽容地说，「我知道，恕我直言，这主意乍看确有点滑稽。可我向您担保，这里有钞票，利德盖先生——利皮亚特先生。钞票！」博尔德罗先生戏剧性地顿了顿。「是这样，」他接着说，「我们的想法是拿一场轰轰烈烈的宣传攻势来推出新产品。先在报纸上花几千镑，然后在地铁路牌和广告墙上给足给猛，同奥桥润肺糖浆、《约翰牛》和金选票并排。那么，利皮亚特先生，您想得到，为此我们需要几幅响亮的好画。冈布里尔先生提了您的大名，建议我来拜访您，看看您是否愿意把您的才华借给我们做这件事。而且我可以说，利皮亚特先生，」他的话带着真心的热忱，「看了这幅您的作品」——他指指维维什夫人的肖像——「我觉得您完全能够……」
+「哪儿的话，哪儿的话，」博尔德罗先生宽容地说，「我知道，恕我直言，这主意乍看确有点滑稽。可我向您担保，这里有钞票，利德盖特先生——利皮亚特先生。钞票！」博尔德罗先生戏剧性地顿了顿。「是这样，」他接着说，「我们的想法是拿一场轰轰烈烈的宣传攻势来推出新产品。先在报纸上花几千镑，然后在地铁路牌和广告墙上给足给猛，同奥桥润肺糖浆、《约翰牛》和金选票并排。那么，利皮亚特先生，您想得到，为此我们需要几幅响亮的好画。冈布里尔先生提了您的大名，建议我来拜访您，看看您是否愿意把您的才华借给我们做这件事。而且我可以说，利皮亚特先生，」他的话带着真心的热忱，「看了这幅您的作品」——他指指维维什夫人的肖像——「我觉得您完全能够……」
 
 ===Original===
 He did not finish the sentence; for at this moment Lypiatt leapt up from his chair and, making a shrill, inarticulate, animal noise, rushed on the financier, seized him with both hands by the throat, shook him, threw him to the floor, then picked him up again by the coat collar and pushed him towards the door, kicking him as he went. A final kick sent Mr. Boldero tobogganing down the steep stairs. Lypiatt ran down after him; but Mr. Boldero had picked himself up, had opened the front door, slipped out, slammed it behind him, and was running up the mews before Lypiatt could get to the bottom of the stairs.
@@ -7228,7 +7228,7 @@ Zoe ended the discussion by driving half an inch of penknife into Coleman’s le
 
 “And forthwith came there out blood and water,” he said aloud, and looked at the red stain on the cotton wool. He repeated the words again and again, and at the fiftieth repetition burst out laughing.
 ===Chinese===
-佐薇用把小刀往科尔曼左臂里捅进半英寸、随后冲出公寓摔门而去的办法，结束了那场争论。科尔曼惯于这种事；说实在的，这种事正是他待在那儿的目的。他仔细拔出扎在臂上没掉的小刀，看看刀刃，宽慰地发现它没有预想的那么脏。他找出些药棉，把渗出的血揩掉，往伤口上点了碘酒，然后动手包扎。可要给自己的左臂打绷带并不容易。科尔曼发现要让绒布贴住原位不可能，要把绷带缠得够紧也不可能。一刻钟下来，他只成功地把血抹得满身都是，伤口仍敞着。他放弃了尝试，满足于血一流出来就把它揩掉。
+佐伊用把小刀往科尔曼左臂里捅进半英寸、随后冲出公寓摔门而去的办法，结束了那场争论。科尔曼惯于这种事；说实在的，这种事正是他待在那儿的目的。他仔细拔出扎在臂上没掉的小刀，看看刀刃，宽慰地发现它没有预想的那么脏。他找出些药棉，把渗出的血揩掉，往伤口上点了碘酒，然后动手包扎。可要给自己的左臂打绷带并不容易。科尔曼发现要让绒布贴住原位不可能，要把绷带缠得够紧也不可能。一刻钟下来，他只成功地把血抹得满身都是，伤口仍敞着。他放弃了尝试，满足于血一流出来就把它揩掉。
 
 「随即流出血和水来，」他大声说，看着药棉上的红渍。他把这字句一遍又一遍地重复，到第五十遍，放声大笑起来。
 
@@ -7336,7 +7336,7 @@ Rosie, who had noticed the picture when she came into the room, preferred not to
 ===Chinese===
 罗茜进屋时就注意到了那幅画，这会儿宁可不再细看。「我觉得它相当恶心。」她说，只顾忙着缠绷带。
 
-「啊！这正是关键，全部的关键，」科尔曼说，他清亮的蓝眼睛里跳动着光彩。「这便是伟大激情的美。它就是恶心。您去读读教父们论爱情的那些话。那才是汉子。是克吕尼的奥多吧，把女人叫做 saccus stercoris，一袋粪污。Si quis enim considerat quae intra nares et quae intra fauces et quae intra ventrem lateant, sordes ubique reperiet（但凡想一想鼻腔里、喉咙里、肚腹里各藏着什么，便处处见污秽）。」拉丁文在科尔曼口里滚动，如雄辩的雷。他咂咂嘴。「妙极！」他说。
+「啊！这正是关键，全部的关键，」科尔曼说，他清亮的蓝眼睛里跳动着光彩。「这便是伟大激情的美。它就是恶心。您去读读教父们论爱情的那些话。那才是汉子。是克吕尼的奥多吧，把女人叫做 saccus stercoris，一袋粪污。Si quis enim considerat quae intra nares et quae intra fauces et quae intra ventrem lateant, sordes ubique reperiet（但凡想一想鼻腔里、喉咙里、肚腹里各藏着什么，便处处见污秽）。」拉丁文在科尔曼口里滚动，如雄辩的雷。「*Et si nec extremis digitis flegma vel stercus tangere patimur, quomodo ipsum stercoris saccum amplecti desideramus.*（倘若我们连指尖都不堪触碰痰涕或粪便，又怎会渴望拥抱这只粪污袋本身呢？）」他咂咂嘴。「妙极！」他说。
 
 「我不懂拉丁文，」罗茜说，「我为此高兴。您的绷带缠好了。看。」
 
@@ -7349,11 +7349,11 @@ Rosie, who had noticed the picture when she came into the room, preferred not to
 
 “There’s blood on your beard,” she felt compelled to say.
 ===Chinese===
-「有趣的绞干机！」科尔曼笑纳了她的谢意。「不过奥多主教，我怕是连您也不会放过；哪怕是看在您的善行上。更不会看在您的美貌上——那只会招他把那美貌所遮掩的内脏秘密，讲得越发执拗。」
+「有趣的绞干机！」科尔曼微笑致谢。「不过奥多主教，我怕是连您也不会放过；哪怕是看在您的善行上。更不会看在您的美貌上——那只会招他把那美貌所遮掩的内脏秘密，讲得越发执拗。」
 
 「真的，」罗茜抗议。她本想起身就走，可那哥萨克的蓝眼睛带着那么古怪的神情灼灼地盯着她，他笑得那么莫测，她发现自己仍旧坐在原处，怀着厌恶的快意听他滔滔而谈，听他一声声蓄意的、骇人的大笑。
 
-「啊！」他双手一扬，喊道，「这些老家伙多好色啊！他们对污秽、幽暗、腌臜、无聊，对罪恶的一切恐怖，怀着一股多么地道的声色之乐！他们装作历数罪恶的恐怖来劝人勿犯。其实不过是说了实话，把它变得更够味。O esca vermium, O massa pulveris（蛆虫之食啊，尘土之聚啊）！何等令人作呕的拥抱！同大肠 copulative 动词无聊地变位——还有什么比这更精微、更刺骨、更癫狂的邪劣？」他仰头大笑；金胡子血渍斑斑的须尖直颤。罗茜望着它们，厌恶得入了迷。
+「啊！」他双手一扬，喊道，「这些老家伙多好色啊！他们对污秽、幽暗、腌臜、无聊，对罪恶的一切恐怖，怀着一股多么地道的声色之乐！他们装作历数罪恶的恐怖来劝人勿犯。其实不过是说了实话，把它变得更够味。O esca vermium, O massa pulveris（蛆虫之食啊，尘土之聚啊）！何等令人作呕的拥抱！同一袋下水无聊地把『交合动词』拿来变位——还有什么比这更精微、更刺骨、更癫狂的邪劣？」他仰头大笑；金胡子血渍斑斑的须尖直颤。罗茜望着它们，厌恶得入了迷。
 
 「您胡子上有血。」她忍不住说。
 
@@ -7485,14 +7485,14 @@ Sobbing uncontrollably, Rosie had never in all her life felt less like a great, 
 ===Chinese===
 「好啦，」冈布里尔说，「我又来了。」
 
-「这就回来了？」同皮尔斯·科顿吃过午饭，维维什夫人被剧烈的头痛逼回家里歇息。她用金字塔隆喂过她那饥饿的疼痛，此刻正躺在杜菲布面的沙发上，沙发摆在雅克-埃米尔·布朗什给她画的那幅等身肖像的脚下。头不见得好多少，可是她闷了。女仆通报冈布里尔来访时，她吩咐放他进来。「我病得很重，」她接着说，声气奄奄的。「看看我，」她指指自己，「再看看又一个我。」她把手朝那幅肖像灼灼逼人的光彩一挥。「美容前后。像广告一样，你知道。Every picture tells a story（每幅画都讲一个故事）。」她浅浅一笑，随即做了个小鬼脸，倒抽一口凉气，把手按上额头。
+「这就回来了？」同皮尔斯·科顿吃过午饭，维维什夫人被剧烈的头痛逼回家里歇息。她用匹拉米洞（Pyramidon，旧时镇痛药）喂过她那饥饿的疼痛，此刻正躺在杜菲布面的沙发上，沙发摆在雅克-埃米尔·布朗什给她画的那幅等身肖像的脚下。头不见得好多少，可是她闷了。女仆通报冈布里尔来访时，她吩咐放他进来。「我病得很重，」她接着说，声气奄奄的。「看看我，」她指指自己，「再看看又一个我。」她把手朝那幅肖像灼灼逼人的光彩一挥。「前后对比。像广告一样，你知道。Every picture tells a story（每幅画都讲一个故事）。」她浅浅一笑，随即做了个小鬼脸，倒抽一口凉气，把手按上额头。
 
 ===Original===
 “My poor Myra.” Gumbril pulled up a chair to the sofa and sat there like a doctor at his patient’s bedside. “But before and after what?” he asked, almost professionally.
 
 Mrs. Viveash gave an all but imperceptible shrug. “I don’t know,” she said.
 ===Chinese===
-「我可怜的迈拉。」冈布里尔把一把椅子拖到沙发旁坐下，像个守在病人床边的医生。「可是美容前后什么？」他近乎职业化地问。
+「我可怜的迈拉。」冈布里尔把一把椅子拖到沙发旁坐下，像个守在病人床边的医生。「可是『之前』和『之后』，指的是什么之前之后？」他近乎职业化地问。
 
 维维什夫人几乎察觉不出地耸了耸肩。「我不知道。」她说。
 
@@ -7554,7 +7554,7 @@ Mrs. Viveash shut her eyes. “We’re all in the vacuum,” she said. “You�
 
 「我打算明早出国。」冈布里尔说。
 
-「啊，经典疗法。……可我希望，不是去打大型猎物吧？」她想起提基提基人和采采蝇中间的维维什。他是个可爱的人；可爱，可是……可是什么呢？
+「啊，经典疗法。……可我希望，不是去打大型猎物吧？」她想起蒂基-蒂基人和采采蝇中间的维维什。他是个可爱的人；可爱，可是……可是什么呢？
 
 ===Original===
 “Good heavens!” exclaimed Gumbril. “What do you take me for? Big game!” He leaned back in his chair and began to laugh, heartily, for the first time since he had returned from Robertsbridge, yesterday evening. He had felt then as though he would never laugh again. “Do you see me in a pith helmet, with an elephant gun?”
@@ -7567,7 +7567,7 @@ This time, in spite of her head, Mrs. Viveash laughed.
 ===Chinese===
 「天哪！」冈布里尔叫起来，「你把我当什么人了？大型猎物！」他朝椅背上一仰，笑了起来，打昨天傍晚从罗伯茨布里奇回来后第一次笑得这样畅快。那时他觉得自己只怕再不会笑了。「你看得见我戴木髓盔、扛象枪的样子？」
 
-维维什夫人把手按上额头。「我看得见，西奥多，」她说，「可我竭力想着你看上去会相当正常；为了我这条命的缘故。」
+维维什夫人把手按上额头。「我看得见，西奥多，」她说，「可我竭力想着你看上去会相当正常；因为我头疼。」
 
 「我先去巴黎，」冈布里尔说，「之后，不知道。哪儿有人会买充气裤，我就去哪儿。我这是出差。」
 
@@ -7584,7 +7584,7 @@ The tannin was brought in. Gumbril settled down to talk and Mrs. Viveash to lis
 
 「就这么办。」维维什夫人从那张几乎真算得上灵柩台的沙发上，微弱而不屈地说。「这会儿呢，我们先沏第二壶茶，你给我说话。」
 
-丹宁茶端上来了。冈布里尔安顿下来开讲，维维什夫人听着——一面听，一面时不时往额上扑花露水，闻一闻鹿角精。
+单宁茶端上来了。冈布里尔安顿下来开讲，维维什夫人听着——一面听，一面时不时往额上扑花露水，闻一闻鹿角精。
 
 ===Original===
 Gumbril talked. He talked of the marriage ceremonies of octopuses, of the rites intricately consummated in the submarine green grottos of the Indian Ocean. Given a total of sixteen arms, how many permutations and combinations of caresses? And in the middle of each bunch of arms a mouth like the beak of a macaw.
@@ -7684,7 +7684,7 @@ Gumbril continued his lullaby-soliloquy.
 ===Original===
 “ ‘This charming little book.’﻿ ﻿… *The Scotsman*. ‘This farrago of obscenity, slander and false psychology.’﻿ ﻿… *Darlington Echo*. ‘Mr. Gumbril’s first cousin is St. Francis Xavier, his second cousin is the Earl of Rochester, his third cousin is the Man of Feeling, his fourth cousin is David Hume.’﻿ ﻿… *Court Journal*.” Gumbril was already tired of this joke. “When I consider how my light is spent,” he went on, “when I consider!﻿ ﻿… Herr Jesu, as Fraulein Nimmernein used to exclaim at the critical moment. Consider, dear cow, consider. This is not the time of year for grass to grow. Consider, dear cow, consider, consider.” He got up from his chair and tiptoed across the room to the writing-table. An Indian dagger lay next to the blotting-pad; Mrs. Viveash used it as a paper-knife. Gumbril picked it up, executed several passes with it. “Thumb on the blade,” he said, “and strike upwards. On guard. Lunge. To the hilt it penetrates. Poniard at the tip”﻿—he ran the blade between his fingers﻿—“caress by the time it reaches the hilt. Z﻿—zip.” He put down the knife and stopping for a moment to make a grimace at himself in the mirror over the mantelpiece, he went back to his chair.
 ===Chinese===
-「『这本迷人的小书。』……《苏格兰人报》。『这堆淫秽、诽谤和错误心理学的犬杂烩。』……《达灵顿回声报》。『冈布里尔先生的堂弟是圣方济各·沙勿略，他的表弟是罗切斯特伯爵，他的三表弟是多愁善感者，四表弟是大卫·休谟。』……《宫廷杂志》。」冈布里尔已经腻了这个玩笑。「『当我思量我的光阴如何虚掷』，」他接着说，「当我思量！……Herr Jesu（主耶稣啊），尼默奈因小姐从前总在紧要关头这么喊。思量吧，亲爱的母牛，思量。现在不是长草的时节。思量吧，亲爱的母牛，思量，思量。」他从椅子上起来，踮着脚穿过房间走到写字台前。吸墨纸垫旁边躺着一把印度匕首；维维什夫人拿它当裁纸刀。冈布里尔拾起它，比划了几个剑势。「拇指压剑刃，」他说，「向上撩击。预备。直刺。到剑柄，没身而入。匕首到剑尖时」——他把剑刃在指间抽过一遭——「待到剑柄，已是爱抚。嗤——溜。」他放下刀，在壁炉上方镜子前对自己做了个鬼脸，回到椅子上。
+「『这本迷人的小书。』……《苏格兰人报》。『这堆淫秽、诽谤和错误心理学的大杂烩。』……《达灵顿回声报》。『冈布里尔先生的堂弟是圣方济各·沙勿略，他的表弟是罗切斯特伯爵，他的三表弟是多愁善感者，四表弟是大卫·休谟。』……《宫廷杂志》。」冈布里尔已经腻了这个玩笑。「『当我思量我的光阴如何虚掷』，」他接着说，「当我思量！……Herr Jesu（主耶稣啊），尼默奈因小姐从前总在紧要关头这么喊。思量吧，亲爱的母牛，思量。现在不是长草的时节。思量吧，亲爱的母牛，思量，思量。」他从椅子上起来，踮着脚穿过房间走到写字台前。吸墨纸垫旁边躺着一把印度匕首；维维什夫人拿它当裁纸刀。冈布里尔拾起它，比划了几个剑势。「拇指压剑刃，」他说，「向上撩击。预备。直刺。到剑柄，没身而入。匕首到剑尖时」——他把剑刃在指间抽过一遭——「待到剑柄，已是爱抚。嗤——溜。」他放下刀，在壁炉上方镜子前对自己做了个鬼脸，回到椅子上。
 
 ===Original===
 At seven o’clock Mrs. Viveash woke up. She shook her head to feel if the pain were still rolling about loose inside her skull.
@@ -7884,7 +7884,7 @@ The Green Park remained solitary and remote under the moon. “Wasted on us,” 
 ===Original===
 Mr. Mercaptan, it seemed, had left London. His housekeeper had a long story to tell. A regular Bolshevik had come yesterday, pushing in. And she had heard him shouting at Mr. Mercaptan in his own room. And then, luckily, a lady had come and the Bolshevik had gone away again. And this morning Mr. Mercaptan had decided, quite sudden like, to go away for two or three days. And it wouldn’t surprise her at all if it had something to do with that horrible Bolshevik fellow. Though of course Master Paster hadn’t said anything about it. Still, as she’d known him when he was so high and seen him grow up like, she thought she could say she knew him well enough to guess why he did things. It was only brutally that they contrived to tear themselves away.
 ===Chinese===
-默卡普坦先生，看样子，已经离开了伦敦。他的女管家有一大篇故事好讲。昨天来了个不折不扣的布尔什维克，硬挤了进来。她还听见他在默卡普坦先生自己房间里冲他嚷嚷。后来幸亏来了位太太，那布尔什维克又走了。今儿早上，默卡普坦先生突然心血来潮，决定出门两三天。要说同那个可怕的布尔什维克家伙没关系，她才不信呢。虽然帕斯特少爷自然一个字也没提。不过呢，她从他这么高就看着长大，她想她可以说，她够熟他，猜得出他做事的缘由。好说歹说，他们才恋恋不舍地脱身。
+默卡普坦先生，看样子，已经离开了伦敦。他的女管家有一大篇故事好讲。昨天来了个不折不扣的布尔什维克，硬挤了进来。她还听见他在默卡普坦先生自己房间里冲他嚷嚷。后来幸亏来了位太太，那布尔什维克又走了。今儿早上，默卡普坦先生突然心血来潮，决定出门两三天。要说同那个可怕的布尔什维克家伙没关系，她才不信呢。虽然帕斯特少爷自然一个字也没提。不过呢，她从他这么高就看着长大，她想她可以说，她够熟他，猜得出他做事的缘由。他们只得狠下心硬打断她，才好不容易脱了身。
 
 ===Original===
 Secure, meanwhile, behind a whole troop of butlers and footmen, Mr. Mercaptan was dining comfortably at Oxhanger with the most faithful of his friends and admirers, Mrs. Speegle. It was to Mrs. Speegle that he had dedicated his coruscating little “Loves of the Pachyderms”; for Mrs. Speegle it was who had suggested, casually one day at luncheon, that the human race ought to be classified in two main species﻿—the Pachyderms, and those whose skin, like her own, like Mr. Mercaptan’s and a few others’, was fine and “responsive,” as Mr. Mercaptan himself put it, “to all caresses, including those of pure reason.” Mr. Mercaptan had taken the casual hint and had developed it, richly. The barbarous Pachyderms he divided up into a number of subspecies: steatocephali, acephali, theolaters, industrious Judæorhynci﻿—busy, compact and hard as dung-beetles﻿—Peabodies, Russians and so on. It was all very witty and delicately savage. Mr. Mercaptan had a standing invitation at Oxhanger. With dangerous pachyderms like Lypiatt ranging loose about the town, he thought it best to avail himself of it. Mrs. Speegle, he knew, would be delighted to see him. And indeed she was. He arrived just at lunchtime. Mrs. Speegle and Maisie Furlonger were already at the fish.
@@ -8001,14 +8001,14 @@ Well, really.﻿ ﻿… Gumbril felt positively indignant; not jealous, but as
 
 「他心碎啦。」维维什夫人解释道。
 
-「啊，货真价实的柏拉图式狗崽子？」科尔曼发出他人工的魔鬼之笑。
+「啊，货真价实的柏拉图式轻薄客？」科尔曼发出他人工的魔鬼之笑。
 
 「说得一点不错。」冈布里尔阴着脸说。
 
 ===Original===
 Relieved by the shutting of the door from her immediate embarrassment, Rosie threw back a corner of the counterpane and extruded her head, one arm and the shoulder with the mole on it. She looked about her, opening her slanting eyes as wide as she could. She listened with parted lips to the voices that came, muffled now, through the door. It seemed to her as though she were waking up; as though now, for the first time, she were hearing that shattering laugh, were looking now for the first time on these blank, white walls and the one lovely and horrifying picture. Where was she? What did it all mean? Rosie put her hand to her forehead, tried to think. Her thinking was always a series of pictures; one after another the pictures swam up before her eyes, melted again in an instant.
 ===Chinese===
-门一关，眼前的窘迫解除了，罗茜掀开被子一角，探出头、一条胳膊和那颗长痣的肩膀。她四下张望，把斜眼睁到最大。她张着嘴听门外此刻变得模糊的人声。她恍如刚从梦里醒来；仿佛此刻才头一听见那震裂的笑声，才头一回看见这些空白的白墙和那幅又可爱又骇人的画。这是哪儿？这一切都是什么意思？罗茜把手按在额头上，努力想。她的想总是一连串画面；一幅接一幅，画面在她眼前浮起，转瞬又融化。
+门一关，眼前的窘迫解除了，罗茜掀开被子一角，探出头、一条胳膊和那颗长痣的肩膀。她四下张望，把斜眼睁到最大。她张着嘴听门外此刻变得模糊的人声。她恍如刚从梦里醒来；仿佛此刻才头一回听见那震裂的笑声，才头一回看见这些空白的白墙和那幅又可爱又骇人的画。这是哪儿？这一切都是什么意思？罗茜把手按在额头上，努力想。她的想总是一连串画面；一幅接一幅，画面在她眼前浮起，转瞬又融化。
 
 ===Original===
 Her mother taking off her pince-nez to wipe them﻿—and at once her eyes were tremulous and vague and helpless. “You should always let the gentleman get over the stile first,” she said, and put on her glasses again. Behind the glasses her eyes immediately became clear, piercing, steady and efficient. Rather formidable eyes. They had seen Rosie getting over the stile in front of Willie Hoskyns, and there was too much leg.
@@ -8065,7 +8065,7 @@ And now the Cossack, covered with blood. He, too, might read aloud from the *Hib
 
 「不。」科尔曼摇摇头。「你们也许在吃最后的晚餐。可我这儿同抹大拉的马利亚有个约会。」
 
-「哦，有位女士，」维维什说，「那你怎么不早说？」
+「哦，有位女士，」维维什夫人说，「那你怎么不早说？」
 
 「这个嘛，既然我把门敞着，」科尔曼说，「我想就没有必要了。」
 
@@ -8088,7 +8088,7 @@ Rosie would have given anything in the world to be back again in Bloxam Gardens.
 
 「那可太好了，」科尔曼宣布，「一切合乎该然，一切不出我所料。」他在榻上挨她坐下。「说真的，」他赞叹道，「多精致的腿！」
 
-罗茜肯拿世上的一切换回布洛克瑟姆花园。哪怕詹姆斯一辈子活在书堆里。……世上的一切。
+罗茜肯拿世上的一切换回布洛克萨姆花园。哪怕詹姆斯一辈子活在书堆里。……世上的一切。
 
 ===Original===
 “This time,” said Mrs. Viveash, “we simply must go through Piccadilly Circus.”
@@ -8372,7 +8372,7 @@ Gumbril Senior wouldn’t explain. He just ignored his son’s question and bega
 ===Chinese===
 「等我们吃完，」小冈布里尔嘴里塞得满满的，「你务必给迈拉看看你的伦敦模型。她会迷死的——只可惜没有电动天空招牌。」
 
-他父亲顿时窘极了。「我看它不会让维维什太太多感兴趣。」他说。
+他父亲顿时窘极了。「我看它不会让维维什夫人多感兴趣。」他说。
 
 「哦，会的。真的。」她声明。
 
@@ -8518,7 +8518,7 @@ The rats who were being fed on milk from a London dairy came tumbling from their
 
 「同母鸡在一起时，」兰辛向来访者解释，「它自认是公鸡。同公鸡在一起时，它坚信自己是只小母鸡。」
 
-那些喂着伦敦某牛奶场奶的白鼠从窝里翻滚出来，发出焦灼饥饿的吱吱声。它们一天比一天瘦；过不了几天就要死了。可那只喂着乡下甲级奶的老鼠却懒得动弹。它肥得油光水滑，像一颗棕色的毛皮果子，熟得快要胀裂。没有撇过脂的白垩水，没有干粪和结核菌喂它。它养在苜蓿地里。不过下星期，命运正密谋给它人工造成糖尿病。
+那些喂着伦敦某牛奶场奶的白鼠从窝里翻滚出来，发出焦灼饥饿的吱吱声。它们一天比一天瘦；过不了几天就要死了。可那只喂着乡下甲级奶的老鼠却懒得动弹。它肥得油光水滑，像一颗棕色的毛皮果子，熟得快要胀裂。没有脱脂奶和掺白垩的水，没有干粪和结核菌喂它。它简直养尊处优。不过下星期，命运正密谋给它人工造成糖尿病。
 
 ===Original===
 In their glass pagoda the little black axolotls crawled, the heraldry of Mexico, among a scanty herbage. The beetles, who had had their heads cut off and replaced by the heads of other beetles, darted uncertainly about, some obeying their heads, some their genital organs. A fifteen-year-old monkey, rejuvenated by the Steinach process, was discovered by the light of Lancing’s electric torch, shaking the bars that separated him from the green-furred, bald-rumped, bearded young beauty in the next cage. He was gnashing his teeth with thwarted passion.

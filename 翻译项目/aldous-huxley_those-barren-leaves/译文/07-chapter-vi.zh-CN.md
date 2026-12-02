@@ -19,7 +19,7 @@ But for Aunt Lilian the conflict would never have become serious; indeed, it wou
 ===Original===
 Mrs. Aldwinkle’s enthusiasm for the arts was such that she wanted everyone to practise one or other of them. It was her own greatest regret that she herself had no aptitude for any of them. Nature had endowed her with no power of self-expression; even in ordinary conversation she found it difficult to give utterance to what she wanted to say. Her letters were made up of the fragments of sentences; it was as though her thoughts had been blown to ungrammatical pieces by a bomb and scattered themselves on the page. A curious clumsiness of hand united with her native impatience to prevent her from drawing correctly or even doing plain sewing. And though she listened to music with an expression of rapture, she had an ear that could not distinguish a major from a minor third. “I’m one of those unfortunate people,” she used to say, “who have an artistic temperament without an artist’s powers.” She had to content herself with cultivating her own temperament and developing other people’s capacities. She never met a young person of either sex without encouraging him or her to become a painter, a novelist, a poet or a musician. It was she who had persuaded Irene that her little dexterity with camel’s-hair brushes was a talent and that she ought on the strength of her amusing letters to write lyrics. “How can you spend your time so stupidly and frivolously?” she used to ask, whenever she found Irene busy at her underlinen. And Irene, who adored her Aunt Lilian with the doglike devotion that is only possible when one is eighteen, and rather young for one’s age at that, put her sewing away and devoted all her energy to portraying in watercolours and describing in rhyme the landscape and the flowers of the garden. But the underclothing remained, none the less, a permanent temptation. She found herself wondering whether her chain-stitch wasn’t better than her painting, her buttonholing superior to her verse. She asked herself whether nightdresses weren’t more useful than watercolours. More useful—and besides she was so awfully particular about what she wore next her skin; and she adored pretty things. So did Aunt Lilian, who used to laugh at her when she wore ugly, dowdy ones. At the same time Aunt Lilian didn’t give her much of an allowance. For thirty shillings Irene could make a garment that it would have cost her five or six guineas to buy in a shop. …
 ===Chinese===
-奥尔德温克尔太太对诸门艺术的热忱，大到了恨不得人人都能操演一门的地步。她自己哪一门都无天分，这是她平生最大的憾事。造化没有赋予她任何自我表达的本领；就连寻常谈话，她也觉得难以把想说的话说出口。她的信全由句子的碎块拼成；仿佛她的思想被一颗炸弹炸成了不合语法的一片一片，散落在纸页上。一种说不清的手笨，加上她天生的没耐性，使她连一笔都画不正，连最简单的针线活也做不来。而她听音乐时虽然一脸心醉神迷，那对耳朵却分不清大三度和小三度。“我是那种不幸的人，”她常说，“空有艺术家的气质，没有艺术家的本领。”她只好退而求其次，修炼自己的气质，开发别人的才能。每逢遇见年轻人，不分男女，她总要怂恿人家去做画家、小说家、诗人或音乐家，从无例外。正是她劝服了艾琳，让她相信自己摆弄驼毛画笔的那点小巧熟练算是一种天分，相信凭她那些逗乐的信就该去写抒情诗。“你怎么能把时间花得这么蠢、这么轻浮？”每当撞见艾琳埋头做贴身衣裳，她总这么质问。而艾琳——她以狗一般的忠诚爱慕着莉莲姨妈，这种忠诚只有十八岁才可能有，而且是那种比十八岁还嫌稚嫩的十八岁——便收起针线，把全部精力用来以水彩描绘、以韵文吟咏园林的风景与花草。然而贴身内衣依然是一份驱不散的诱惑。她发觉自己暗自琢磨：她的链式针脚是不是比她的画好，她的锁扣眼是不是胜过她的诗。她问自己：睡裙是不是比水彩画更有用。更有用——况且她对贴着皮肤穿的衣物讲究得要命；而她又那么喜爱漂亮东西。莉莲姨妈也喜爱，见她穿得难看寒碜还要笑话她。可与此同时，莉莲姨妈给她的零用钱又抠得很紧。花三十个先令，艾琳就能做出一件去店里买得花五六几尼的衣裳。……
+奥尔德温克尔太太对诸门艺术的热忱，大到了恨不得人人都能操演一门的地步。她自己哪一门都无天分，这是她平生最大的憾事。造化没有赋予她任何自我表达的本领；就连寻常谈话，她也觉得难以把想说的话说出口。她的信全由句子的碎块拼成；仿佛她的思想被一颗炸弹炸成了不合语法的一片一片，散落在纸页上。一种说不清的手笨，加上她天生的没耐性，使她连一笔都画不正，连最简单的针线活也做不来。而她听音乐时虽然一脸心醉神迷，那对耳朵却分不清大三度和小三度。「我是那种不幸的人，」她常说，「空有艺术家的气质，没有艺术家的本领。」她只好退而求其次，修炼自己的气质，开发别人的才能。每逢遇见年轻人，不分男女，她总要怂恿人家去做画家、小说家、诗人或音乐家，从无例外。正是她劝服了艾琳，让她相信自己摆弄驼毛画笔的那点小巧熟练算是一种天分，相信凭她那些逗乐的信就该去写抒情诗。「你怎么能把时间花得这么蠢、这么轻浮？」每当撞见艾琳埋头做贴身衣裳，她总这么质问。而艾琳——她以狗一般的忠诚爱慕着莉莲姨妈，这种忠诚只有十八岁才可能有，而且是那种比十八岁还嫌稚嫩的十八岁——便收起针线，把全部精力用来以水彩描绘、以韵文吟咏园林的风景与花草。然而贴身内衣依然是一份驱不散的诱惑。她发觉自己暗自琢磨：她的链式针脚是不是比她的画好，她的锁扣眼是不是胜过她的诗。她问自己：睡裙是不是比水彩画更有用。更有用——况且她对贴着皮肤穿的衣物讲究得要命；而她又那么喜爱漂亮东西。莉莲姨妈也喜爱，见她穿得难看寒碜还要笑话她。可与此同时，莉莲姨妈给她的零用钱又抠得很紧。花三十个先令，艾琳就能做出一件去店里买得花五六几尼的衣裳。……
 
 ===Original===
 Underclothing became for Irene the flesh, became illicit love and rebellious reason; poetry and watercolour painting, invested by her adoration of Aunt Lilian with a quality of sacredness, became spirit, duty and religion. The struggle between her inclination and what Aunt Lilian considered good was prolonged and distressing.
@@ -33,16 +33,16 @@ On nights like this, however, the Natural Woman faded completely out. Under the 
 
 然而在这样的夜晚，自然女人彻底淡出了。星空底下，庄严的黑暗里，谁还想得起贴身内衣？何况莉莲姨妈又是这般慈爱。不过，天*确实*是相当凉了。
 
-“艺术才是头等大事，”奥尔德温克尔太太恳切地说着，“是真正使人生值得过下去、使人的存在名正言顺的东西。”卡登先生不在跟前，她谈起心爱的题目来便更加放心大胆。
+「艺术才是头等大事，」奥尔德温克尔太太恳切地说着，「是真正使人生值得过下去、使人的存在名正言顺的东西。」卡登先生不在跟前，她谈起心爱的题目来便更加放心大胆。
 
 ===Original===
 And Irene, sitting at her feet, leaning against her knee, couldn’t help agreeing. Mrs. Aldwinkle stroked the girl’s soft hair, or with combing fingers disordered its sleek surface. Irene shut her eyes; happily, drowsily, she listened. Mrs. Aldwinkle’s talk came to her in gusts—here a phrase, there a phrase.
 
 “Disinterested,” she was saying, “disinterested…” Mrs. Aldwinkle had a way, when she wanted to insist on an idea, of repeating the same word several times. “Disinterested…” It saved her the trouble of looking for phrases which she could never find, of making explanations which always turned out, at the best, rather incoherent. “Joy in the work for its own sake.… Flaubert spent days over a single sentence.… Wonderful.…”
 ===Chinese===
-而艾琳坐在她脚边，倚着她的膝，不由得随声附和。奥尔德温克尔太太抚着女孩柔软的头发，间或用梳理的手指弄乱那光滑的一头。艾琳合上眼睛；快活的、半睡半醒地听着。奥尔德温克尔太太的话语一阵一阵飘到她耳里——这里一句，那里一句。
+而艾琳坐在她脚边，倚着她的膝，不由得随声附和。奥尔德温克尔太太抚着女孩柔软的头发，间或用梳理的手指弄乱那光滑的一头。艾琳合上眼睛；快活地、半睡半醒地听着。奥尔德温克尔太太的话语一阵一阵飘到她耳里——这里一句，那里一句。
 
-“超功利，”她正说着，“超功利……”奥尔德温克尔太太有个习惯，每逢想强调一个意思，就把同一个词念上好几遍。“超功利……”这省去了她找措辞的麻烦——那些措辞她永远找不到——也省去了作解释的麻烦，而那些解释充其量也总是前言不搭后语。“为工作本身而感到的喜悦。……福楼拜一个句子磨上好几天。……了不起。……”
+「超功利，」她正说着，「超功利……」奥尔德温克尔太太有个习惯，每逢想强调一个意思，就把同一个词念上好几遍。「超功利……」这省去了她找措辞的麻烦——那些措辞她永远找不到——也省去了作解释的麻烦，而那些解释充其量也总是前言不搭后语。「为工作本身而感到的喜悦。……福楼拜一个句子磨上好几天。……了不起。……」
 
 ===Original===
 “Wonderful!” Irene echoed.
@@ -51,11 +51,11 @@ A little breeze stirred among the bay trees. Their stiff leaves rattled dryly to
 
 “It’s the only really creative…” Mrs. Aldwinkle couldn’t think of the word “activity” and had to content herself with making a gesture with her free hand. “Through art man comes nearest to being a god… a god.…”
 ===Chinese===
-“了不起！”艾琳应声道。
+「了不起！」艾琳应声道。
 
 一阵微风在月桂树间掠动。那些硬挺的叶子干涩地相互碰响，像一片片金属的鳞。艾琳微微一颤；是真的冷了。
 
-“这是唯一真正有创造性的……”奥尔德温克尔太太想不起「活动」这个词，只好用闲着的那只手比个手势，将就着算了。“通过艺术，人最接近于成为神……一个神。……”
+「这是唯一真正有创造性的……」奥尔德温克尔太太想不起「活动」这个词，只好用闲着的那只手比个手势，将就着算了。「通过艺术，人最接近于成为神……一个神。……」
 
 
 ===Original===
@@ -65,7 +65,7 @@ The night wind rattled more loudly among the bay leaves. Irene crossed her arms 
 ===Chinese===
 夜风在月桂叶间刮得更响了。艾琳双臂交叉抱在胸前，搂着自己取暖。不幸的是，这条血肉做的围脖自己也是怕冷的。她的连衣裙没有袖子。她裸露手臂的暖意顺着风飘散开去；周围大气的温度升高了千亿分之一度。
 
-“这是最高的人生，”奥尔德温克尔太太说。“这是唯一的人生。”
+「这是最高的人生，」奥尔德温克尔太太说。「这是唯一的人生。」
 
 ===Original===
 Tenderly she rumpled Irene’s hair. And at this very moment, Mr. Falx was meditating, at this very moment, on tramcars in the Argentine, among Peruvian guano-beds, in humming power-stations at the foot of African waterfalls, in Australian refrigerators packed with slaughtered mutton, in the heat and darkness of Yorkshire coal-mines, in tea-plantations on the slopes of the Himalaya, in Japanese banks, at the mouth of Mexican oil-wells, in steamers walloping along across the China Sea—at this very moment, men and women of every race and colour were doing their bit to supply Mrs. Aldwinkle with her income. On the two hundred and seventy thousand pounds of Mrs. Aldwinkle’s capital the sun never set. People worked; Mrs. Aldwinkle led the higher life. She for art only, they—albeit unconscious of the privilege—for art in her.
@@ -81,9 +81,9 @@ Young Lord Hovenden sighed. If only it were he whose fingers were playing in the
 ===Chinese===
 年轻的霍文登勋爵叹了口气。要是在艾琳那头浓密光滑的发绺间抚弄着的是他的手指，该有多好！她这么依恋莉莲姨妈，简直是天大的浪费。不知怎的，他越喜欢艾琳，就越不喜欢莉莲姨妈。
 
-“霍文登，你难道有时不曾渴望过自己也当个艺术家吗？”奥尔德温克尔太太突然问。她俯身向前，双眼闪着两三亿颗遥远太阳的反光。她正打算建议他不妨一试身手，写些关于政治不公和下层阶级境况的诗性狂想。介于雪莱和沃尔特·惠特曼之间的那种东西。
+「霍文登，你难道有时不曾渴望过自己也当个艺术家吗？」奥尔德温克尔太太突然问。她俯身向前，双眼闪着两三亿颗遥远太阳的反光。她正打算建议他不妨一试身手，写些关于政治不公和下层阶级境况的诗性狂想。介于雪莱和沃尔特·惠特曼之间的那种东西。
 
-“我！”霍文登愕然道。接着他放声大笑：*哈，哈，哈！*这一声笑很刺耳。
+「我！」霍文登愕然道。接着他放声大笑：*哈，哈，哈！*这一声笑很刺耳。
 
 ===Original===
 Mrs. Aldwinkle drew back, pained. “I don’t know why you should think the idea so impossibly comic,” she said.
@@ -92,11 +92,11 @@ Mrs. Aldwinkle drew back, pained. “I don’t know why you should think the ide
 
 “More important?” queried Mrs. Aldwinkle. “But can anything be more important? When one thinks of Flaubert…” One thought of Flaubert—working through all a fifty-four hour week at a relative clause. But Mrs. Aldwinkle was too enthusiastic to be able to say what followed when one had thought of Flaubert.
 ===Chinese===
-奥尔德温克尔太太缩了回去，心里受伤。“我不明白，你为什么觉得这主意可笑到这步田地，”她说。
+奥尔德温克尔太太缩了回去，心里受伤。「我不明白，你为什么觉得这主意可笑到这步田地，」她说。
 
-“也许他有别的工作要做，”黑暗里传来法尔克斯先生的声音。“更要紧的工作。”听见那令人震颤的、深沉的、先知般的声音，霍文登勋爵感到自己确实有。
+「也许他有别的工作要做，」黑暗里传来法尔克斯先生的声音。「更要紧的工作。」听见那令人震颤的、深沉的、先知般的声音，霍文登勋爵感到自己确实有。
 
-“更要紧？”奥尔德温克尔太太反问。“可还有比这更要紧的事吗？想想福楼拜吧……”人们想到了福楼拜——用一个整整五十四小时的工作周全程攻坚一个关系从句。可奥尔德温克尔太太热情太盛，想到了福楼拜之后接下去该说什么，竟说不出来了。
+「更要紧？」奥尔德温克尔太太反问。「可还有比这更要紧的事吗？想想福楼拜吧……」人们想到了福楼拜——用一个整整五十四小时的工作周全程攻坚一个关系从句。可奥尔德温克尔太太热情太盛，想到了福楼拜之后接下去该说什么，竟说不出来了。
 
 
 ===Original===
@@ -106,11 +106,11 @@ Mrs. Aldwinkle drew back, pained. “I don’t know why you should think the ide
 
 “Think,” said Mr. Falx in his deep voice; and he relapsed into a silence more eloquently prophetical than any speech.
 ===Chinese===
-“换个题目，想想煤矿工人吧，”法尔克斯先生答道。“我是这么建议的。”
+「换个题目，想想煤矿工人吧，」法尔克斯先生答道。「我是这么建议的。」
 
-“是，”霍文登勋爵赞同道，郑重地点头。他的钱有许多来自煤炭。每逢有工夫想起矿工，他就对他们格外感到负有责任。
+「是，」霍文登勋爵赞同道，郑重地点头。他的钱有许多来自煤炭。每逢有工夫想起矿工，他就对他们格外感到负有责任。
 
-“想想吧，”法尔克斯先生用他那深沉的嗓音说；说完便重新坠入沉默，那沉默比任何言语都更雄辩地带着先知的意味。
+「想想吧，」法尔克斯先生用他那深沉的嗓音说；说完便重新坠入沉默，那沉默比任何言语都更雄辩地带着先知的意味。
 
 
 ===Original===
@@ -122,10 +122,10 @@ For a long time nobody spoke. The wind came draughtily and in ever chillier gust
 
 It was nearly midnight before Mrs. Aldwinkle finally gave the word to go indoors.
 ===Chinese===
-好半天没有人说话。风一阵一阵灌过来，一阵比一阵冷。艾琳把双臂在胸前抱得更紧；她发着抖，冷得直打呵欠。奥尔德温克尔太太感觉到倚在她膝上那具年轻身体的颤动。她自己也冷；可她对卡登他们说过的话言犹在耳，一时半会儿还进不得屋。于是她为艾琳的发抖恼火起来。“别抖了，”她没好气地说。“不过是个愚蠢的习惯。像条小狗，火炉跟前都发抖。”
+好半天没有人说话。风一阵一阵灌过来，一阵比一阵冷。艾琳把双臂在胸前抱得更紧；她发着抖，冷得直打呵欠。奥尔德温克尔太太感觉到倚在她膝上那具年轻身体的颤动。她自己也冷；可她对卡登他们说过的话言犹在耳，一时半会儿还进不得屋。于是她为艾琳的发抖恼火起来。「别抖了，」她没好气地说。「不过是个愚蠢的习惯。像条小狗，火炉跟前都发抖。」
 
-“可不管怎样，”霍文登勋爵出言护卫艾琳道——他那 r 音还是发不利索——“天素真的越来越冷了。”
+「可不管怎样，」霍文登勋爵出言护卫艾琳道，「天素真的越来越冷了。」
 
-“好啊，既然你们觉得冷，”奥尔德温克尔太太反唇相讥，讥讽得不容招架，“最好就进屋去，叫他们生个火。”
+「好啊，既然你们觉得冷，」奥尔德温克尔太太反唇相讥，讥讽得不容招架，「最好就进屋去，叫他们生个火。」
 
 快到午夜时分，奥尔德温克尔太太才终于发话进屋。
