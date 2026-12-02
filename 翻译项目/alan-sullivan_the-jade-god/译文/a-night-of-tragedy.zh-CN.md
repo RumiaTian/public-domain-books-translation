@@ -10,7 +10,7 @@ The affair of that night was tacitly avoided, Edith talking for the most part ab
 
 伊迪丝懂得那么多，却又在某种意义上懂得那么少，这倒算得上一种助力。她神志清明，满心欢喜地指望那场活人画（tableau vivant）会把马丁（Martin）吓得吐出什么话来，把事情做个了断；再加上她举止间日益亲热，这几样合在一起，恰似一副急需的强心剂。琴发觉，自己谈得竟比从前想象中能够谈的畅快得多。她明白，这是因为伊迪丝懂得她心里装着什么，认得出爱情，只是玄虚超凡之事，非她所能领会。而两个姑娘之间的这种差异，倒大大加深了她们的情谊。
 
-那一夜的事，两人心照不宣地避开了，伊迪丝谈的，大半是贴着她自己心口最近的东西。那就是德里克。她对他并无芥蒂，只盼他幸福，她天性中的这份宽厚，深深触动了琴。伊迪丝想当然地认定：她所谓的'活人画'成功也罢、不成功也罢，接下来的一桩大事总要明朗些；她这份怡然自得的笃定，自有一种撩人的效力。名分上的字眼还不曾出口，就被人当作了嫂子看待，这滋味真是奇妙。她还在絮絮说着哥哥，说他的艺术，他的抱负，说他身上那份让她钟爱不已的出人意料，说着说着，山庄的大门已经遥遥在望。
+那一夜的事，两人心照不宣地避开了，伊迪丝谈的，大半是贴着她自己心口最近的东西。那就是德里克。她对他并无芥蒂，只盼他幸福，她天性中的这份宽厚，深深触动了琴。伊迪丝想当然地认定：她所谓的“活人画”成功也罢、不成功也罢，接下来的一桩大事总要明朗些；她这份怡然自得的笃定，自有一种撩人的效力。名分上的字眼还不曾出口，就被人当作了嫂子看待，这滋味真是奇妙。她还在絮絮说着哥哥，说他的艺术，他的抱负，说他身上那份让她钟爱不已的出人意料，说着说着，山庄的大门已经遥遥在望。
 
 ===Original===
 Jean fell silent as they passed the cottage, again untenanted, and the rose-trees that bore the marks of Martin’s skill. She recalled her last visit here, and marveled at its outcome. These familiar windows, this well-known door, and most of all that she would soon meet the blank eyes of Perkins, all moved her profoundly. She came to the house again not as a visitor, or to revive memories of the past, but actually to rebuild that past in such a way as to drag into the open the secret of so many years. It was a crusade on behalf of the dead, a high mission that involved putting aside all else till it be performed. Though the wound in her own heart ached, it must ache till the mission be discharged. And behind that was the whisper of love. It was this thought that enabled her to meet Derrick with a glance of high resolution that he found infinitely inspiring.
@@ -115,7 +115,7 @@ He paused, then sent her a glance that gave her renewed fortitude. “Now I’m 
 ===Chinese===
 伊迪丝凑上前去，朝里张望。“明儿我得叫人把这地方好好刷洗干净。太不像话了！”
 
-德里克笑了。“请等一等，总得让我先请教过它再说。”他把那东西取出来，放在灯旁。
+德里克笑了。“先别急，等我开口请你动手再说。”他把那东西取出来，放在灯旁。
 
 “它从前是摆在他另一侧的。”琴的声音平静而安稳。
 
@@ -400,7 +400,7 @@ He made no answer, for there was none, but the look on his face gave her a new t
 “No, no”﻿—she was trembling with a great longing to comfort him﻿—“no one has. It was all written, and had to be. I am full of the horror of it, too, but you and all of us were only pawns. Perkins’s life was utterly unhappy, and her death, however terrible, can’t be more so. To me it all seems like some law.”
 
 ===Chinese===
-“没有，如今再不会有什么事了。我在想小屋里的珀金斯，想是我把她派到那儿去的。我但愿没有这么做。上帝啊，我多么但愿没有！”
+“没有，如今再不会有什么事了。我在想小屋里的珀金斯，想是我把她送到那儿去的。我但愿没有这么做。上帝啊，我多么但愿没有！”
 
 “杰克，”她急急地说，“别那么想！亲爱的，别那么想！”
 

@@ -80,7 +80,7 @@ Lypiatt laughed derisively, and his face went all to pieces, like a pool of wate
 ===Original===
 Mr. Mercaptan put on the expression of one who feels himself injured and misunderstood. He shut his eyes, he flapped deprecatingly with his hand. “I *merely* suggested,” he said, “that you protest *too* much. You defeat your own ends; you lose emphasis by trying to be over-emphatic. All this *folie de grandeur*, all this hankering after *terribiltà*﻿—” sagely Mr. Mercaptan shook his head, “it’s led so *many* people astray. And, in any case, you can’t *really* expect *me* to find it very sympathetic.” Mr. Mercaptan uttered a little laugh and looked affectionately round his boudoir, his retired and perfumed poutery within whose walls so much civilization had finely flowered. He looked at his magnificent sofa, gilded and carved, upholstered in white satin, and so deep﻿—for it was a great square piece of furniture, almost as broad as it was long﻿—that when you sat right back, you had of necessity to lift your feet from the floor and recline at length. It was under the white satin that Crébillon’s spirit found, in these late degenerate days, a sympathetic home. He looked at his exquisite Condor fans over the mantelpiece; his lovely Marie Laurencin of two young girls, pale-skinned and berry-eyed, walking embraced in a shallow myopic landscape amid a troop of bounding heraldic dogs. He looked at his cabinet of *bibelots* in the corner where the nigger mask and the superb Chinese phallus in sculptured rock crystal contrasted so amusingly with the Chelsea china, the little ivory Madonna, which might be a fake, but in any case was quite as good as any medieval French original, and the Italian medals. He looked at his comical writing-desk in shining black papier-mâché and mother-of-pearl; he looked at his article on the “Jus Primæ Noctis,” black and neat on the page, with the red corrections attesting his tireless search for, and his, he flattered himself, almost invariable discovery of, the inevitable word. No, really, one couldn’t expect *him* to find Lypiatt’s notions very sympathetic.
 ===Chinese===
-默卡普坦先生摆出一副受了伤、被误解的神情。他闭起眼睛，不爱听似的摆着手。「我只不过是暗示，」他说，「你抗议得太过了。你毁掉自己的目的；想过分强调，反而失了强调。这一切自大狂（folie de grandeur），这一切对可怖性（terribiltà）的渴慕——」默卡普坦先生睿智地摇了摇头，「把许许多多人引入了歧途。况且，你总不能当真指望我觉着它有多可爱吧。」默卡普坦先生轻笑一声，钟爱地环顾他的闺房——他这退隐而熏香的安乐窝，多少文明曾在它的四壁间精巧地开放。他望着那张华贵的沙发，描金雕花、白缎蒙面，又深——那是件巨大的方形家什，宽几乎等于长——你一旦坐到深处，便不得不把两脚抬离地板，整个人躺展了去。正是在这白缎子底下，克雷比翁的精魂在这些晚近颓败的日子里找到了投契的居所。他望着壁炉上方那几柄精美的神鹰羽扇；他那幅可爱的玛丽·洛朗森：两个少女，肤色素净、一双浆果眼，在一片浅浅近视的风景里相拥而行，身边绕着一群腾跃的纹章犬。他望着墙角那柜小摆设：黑人木雕面具和那件雕工精湛的水晶中国阳物，同切尔西瓷偶、小象牙圣母——也许是个赝品，但无论如何绝不逊于任何法国中世纪的原作——还有意大利徽章摆在一处，相映成趣。他望着他那滑稽的黑亮纸胎嵌螺钿写字台；他望着他那篇《初夜权》，黑字齐整地卧在纸上，红色的改动处见证着他对必然之词的不倦搜寻——以及（他暗自得意）近乎从不落空的发现。不，说真的，总不能指望他觉得利皮亚特的那套想法有多可爱。
+默卡普坦先生摆出一副受了伤、被误解的神情。他闭起眼睛，不爱听似的摆着手。「我只不过是暗示，」他说，「你抗议得太过了。你毁掉自己的目的；想过分强调，反而失了强调。这一切自大狂（folie de grandeur），这一切对可怖性（terribiltà）的渴慕——」默卡普坦先生睿智地摇了摇头，「把许许多多人引入了歧途。况且，你总不能当真指望我觉着它有多可爱吧。」默卡普坦先生轻笑一声，钟爱地环顾他的闺房——他这退隐而熏香的安乐窝，多少文明曾在它的四壁间精巧地开放。他望着那张华贵的沙发，描金雕花、白缎蒙面，又深——那是件巨大的方形家什，宽几乎等于长——你一旦坐到深处，便不得不把两脚抬离地板，整个人躺展了去。正是在这白缎子底下，克雷比永的精魂在这些晚近颓败的日子里找到了投契的居所。他望着壁炉上方那几柄精美的康德尔彩绘扇（Conder，英国画家）；他那幅可爱的玛丽·洛朗森：两个少女，肤色素净、一双浆果眼，在一片浅浅近视的风景里相拥而行，身边绕着一群腾跃的纹章犬。他望着墙角那柜小摆设：黑人木雕面具和那件雕工精湛的水晶中国阳物，同切尔西瓷偶、小象牙圣母——也许是个赝品，但无论如何绝不逊于任何法国中世纪的原作——还有意大利徽章摆在一处，相映成趣。他望着他那滑稽的黑亮纸胎嵌螺钿写字台；他望着他那篇《初夜权》，黑字齐整地卧在纸上，红色的改动处见证着他对必然之词的不倦搜寻——以及（他暗自得意）近乎从不落空的发现。不，说真的，总不能指望他觉得利皮亚特的那套想法有多可爱。
 
 ===Original===
 “But I don’t expect you to,” said Lypiatt, “and, good God! I don’t want you to. But you call me insincere. That’s what I can’t and won’t stand. How dare you do that?” His voice was growing louder.
@@ -283,7 +283,7 @@ Rosie smiled. “I don’t know what he’s called,” she said with a cool iron
 
 「三——三层，电报上是这么写的。」罗茜此刻已完全自在。「一见您的名字，我还当那就是他的名字呢。我得说，」她补了一句，斜睨了默卡普坦先生一眼，随即垂下她那木兰花瓣似的睫毛，「这名字在我看来可爱得很。」
 
-「您叫我无地自容了，」默卡普坦先生说，那张快活的猪脸笑开了花，「至于您的芳名——我是个太知分寸的君子（galantuomo），不便动问。况且，名字又有什么要紧？换个名字，玫瑰照样……」
+「您叫我受宠若惊了，」默卡普坦先生说，那张快活的猪脸笑开了花，「至于您的芳名——我是个太知分寸的君子（galantuomo），不便动问。况且，名字又有什么要紧？换个名字，玫瑰照样……」
 
 「不过，说巧不巧，」她说，又一次抬起又放下那光滑白皙的眼睑，「我的名字偏偏真的就叫罗丝；或者至少，叫罗茜。」
 
@@ -366,7 +366,7 @@ Mr. Mercaptan bowed.
 ===Chinese===
 可怜的艾吉姨妈！哦，真是可怜的艾吉姨妈！在默卡普坦先生闺房的光照之下，她那敲花铜器和无铅釉彩实在显得有几分滑稽了。
 
-茶后，默卡普坦先生充当向导，领她巡视全屋。他们参观了纸胎写字台、神鹰羽扇、洛朗森、1914 年版的《在斯万家那边》、多半是赝品的圣母像、黑人木雕面具、切尔西瓷偶、水晶雕的中国艺术品、玻璃罩下蜡制的维多利亚女王缩像。托托，事情清楚了，不过是个先行者；最终的启示属于默卡普坦先生。是啊，可怜的艾吉姨妈！而且，当默卡普坦先生开始给她朗读他那篇《领主权》的小品时，那就是人人可怜了。可怜的妈妈，抱着一整套过时而假正经的见解；可怜的一本正经的爸爸，抱着他的一位论、他的《希伯特学报》、他写给报纸的那些论精神再生之必要的信。
+茶后，默卡普坦先生充当向导，领她巡视全屋。他们参观了纸胎写字台、康德尔彩绘扇、洛朗森、1914 年版的《在斯万家那边》、多半是赝品的圣母像、黑人木雕面具、切尔西瓷偶、水晶雕的中国艺术品、玻璃罩下蜡制的维多利亚女王缩像。托托，事情清楚了，不过是个先行者；最终的启示属于默卡普坦先生。是啊，可怜的艾吉姨妈！而且，当默卡普坦先生开始给她朗读他那篇《领主权》的小品时，那就是人人可怜了。可怜的妈妈，抱着一整套过时而假正经的见解；可怜的一本正经的爸爸，抱着他的一位论、他的《希伯特学报》、他写给报纸的那些论精神再生之必要的信。
 
 「好！」她从克雷比永深处喊道。她斜倚在一角，慵懒、蜿蜒、自在，穿斑纹蛇皮鞋的双脚蜷在身下。「好！」默卡普坦先生朗读完毕、抬起头等待喝彩时，她喊道。
 
@@ -394,7 +394,7 @@ Like movable raisins in the suet of his snouty face, Mr. Mercaptan’s brown li
 ===Original===
 It was only the evening of the same day. Rosie lay on her sofa﻿—a poor, hire-purchase thing indeed, compared with Mr. Mercaptan’s grand affair in white satin and carved and gilded wood, but still a sofa﻿—lay with her feet on the arm of it and her long suave legs exposed, by the slipping of the kimono, to the top of her stretched stockings. She was reading the little vellum-jacketed volume of Crébillon, which Mr. Mercaptan had given her when he said “goodbye” (or rather, “*À bientôt, mon amie*”); given, not lent, as he had less generously offered at the beginning of their afternoon; given with the most graceful of allusive dedications inscribed on the flyleaf:
 ===Chinese===
-这不过是当天晚上。罗茜躺在她的沙发上——比起默卡普坦先生白缎描金雕花的大制作来，实在是一件寒酸的分期付款货，可总归是张沙发——两脚搁在扶手上，长而柔滑的双腿因晨衣滑开而裸露到绷直的袜口。她正读着那本犊皮封面的小小克雷比翁——道别时（更确切说，「À bientôt, mon amie（回见，我的朋友）」时）默卡普坦先生送给她的；是送，不是借，尽管午后初开口时他较小气地提议的是借；扉页上还题着一句最风雅的用典献辞：
+这不过是当天晚上。罗茜躺在她的沙发上——比起默卡普坦先生白缎描金雕花的大制作来，实在是一件寒酸的分期付款货，可总归是张沙发——两脚搁在扶手上，长而柔滑的双腿因晨衣滑开而裸露到绷直的袜口。她正读着那本犊皮封面的小小克雷比永——道别时（更确切说，「À bientôt, mon amie（回见，我的朋友）」时）默卡普坦先生送给她的；是送，不是借，尽管午后初开口时他较小气地提议的是借；扉页上还题着一句最风雅的用典献辞：
 
 ===Original===
 > To 
@@ -531,7 +531,7 @@ Shearwater was left a little at a loss. “Well, I’m very glad to hear it,” 
 
 Rosie laughed again. “What is all this about?” she said.
 ===Chinese===
-「小克雷比翁。」
+「小克雷比永。」
 
 「没听说过。」希尔沃特说。一阵沉默。罗茜继续读。
 

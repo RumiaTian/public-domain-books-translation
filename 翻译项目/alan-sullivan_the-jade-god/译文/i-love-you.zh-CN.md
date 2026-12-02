@@ -1,4 +1,4 @@
-## XII “I Love You!” / 第十二章 「我爱你！」
+## XII “I Love You!” / 第十二章 “我爱你！”
 
 ===Original===
 Derrick got back to Beech Lodge in time for lunch and plunged at once into a vastly different atmosphere. The house was servantless, and this very fact had kept Edith too busy to indulge in any morbid reflections, even had her resilient nature felt so inclined. She was moved by the knowledge that her brother had been under a strain which, however incomprehensible to herself, was nevertheless to him very real. It was reflected in his eyes, his restless manner, and the notes that had lain untouched for weeks. She wanted him to get back to his work, to be normal, and above all things happy. She recognized and admired the creative side of him, made allowances for what she considered the essential vagaries of his temperament, and had long since decided to sacrifice herself if necessary on so unusual an altar. She could feel for him, if not with him.
@@ -8,7 +8,7 @@ So, returning from the grim scene of Bamberley jail, he found an energetic, prac
 “Of course I’m just dying to know if anything new came out this morning. Martin turned up an hour ago. He seemed to me like another man, got out his tools and went to work without a word, and it made me more curious than ever. That queer puzzling expression has gone out of his eyes, and I couldn’t help thinking he was something like a dog that had been stolen and found his way back to his old home.”
 
 ===Chinese===
-德里克（Derrick）赶回山毛榉山庄（Beech Lodge），正好赶上午饭，随即一头扎进了一种截然不同的气氛里。宅子里没了仆人，单是这一桩，就够伊迪丝（Edith）忙的了，忙得无暇沉溺于任何病态的遐想——纵使她那富有韧性的天性当真想那么想。她知道弟弟心头一直压着一股紧张，那紧张她自己再怎么也领会不了，于他却千真万确地真实。它照在他的眼睛里，照在他那坐立不安的举止里，也照在那搁了几个星期没动的手稿上。她盼他回到工作上去，盼他恢复正常，更要紧的是盼他快活。他身上那创作者的一面，她认得出也佩服，把他性子里那些她认作与生俱来的古怪处，一概宽容过去，而且早就打定了主意：事到必要，把自己牺牲在这座异乎寻常的祭坛上也罢。她能体谅他，只是不能同他一起感受。
+德里克（Derrick）赶回山毛榉山庄（Beech Lodge），正好赶上午饭，随即一头扎进了一种截然不同的气氛里。宅子里没了仆人，单是这一桩，就够伊迪丝（Edith）忙的了，忙得无暇沉溺于任何病态的遐想——纵使她那富有韧性的天性当真想那么想。她知道哥哥心头一直压着一股紧张，那紧张她自己再怎么也领会不了，于他却千真万确地真实。它照在他的眼睛里，照在他那坐立不安的举止里，也照在那搁了几个星期没动的手稿上。她盼他回到工作上去，盼他恢复正常，更要紧的是盼他快活。他身上那创作者的一面，她认得出也佩服，把他性子里那些她认作与生俱来的古怪处，一概宽容过去，而且早就打定了主意：事到必要，把自己牺牲在这座异乎寻常的祭坛上也罢。她能体谅他，只是不能同他一起感受。
 
 就这样，从班伯利（Bamberley）监狱那阴惨的场景里回来，他见到的是一个精力充沛、脚踏实地的年轻人，手边显然满是活计，近在眼前的惨事，在她身上几乎没有挂多少影子。眼下的时刻需要怎样的一笔点染，她便给了怎样的一笔。他欢迎这个，倚靠着它，倚靠得远比他自己觉出的更深，带着一种说不尽的宽慰在桌边坐了下来。这里处处看得见持家巧手的手笔；即便珀金斯（Perkins）那僵直身形的轻薄魂影，偶尔仿佛又立到他肩旁，那感觉也不再来压他了。伊迪丝只谈些不着边际的闲话，直到这顿饭快吃完了，才朝他递来一记坦率的、探询的目光。
 
@@ -66,7 +66,7 @@ He made a grimace. “I’m afraid so. The reporters will gather like a flock of
 
 “离奇不了多少。”他若有所思地说。“过一个钟头左右我就去。他们在等着我。”
 
-“唉，”她的语气越来越恳切，接着说了下去，“我知道这是你的事，可我还是要多一句嘴：能不说的一个字也别说。事情了啦，杰克，只剩下那场讨厌的验尸审讯（inquest），你说我和琴（Jean）都用不着到场，你不知道我听了多高兴。我有这么个感觉：往后有的是年头，够你把剩下的讲给她听——我是说，凡是你觉得她该多知道的，都可以慢慢讲——可那些阴惨的东西，能不叫她背就别叫她背。她太年轻了。像她这样的姑娘，常常仿佛不知不觉地就把身子迎向刀口，事后才发觉那东西扎得有多深。至于米莉森特太太（Mrs. Millicent），我看你也不必打算多说什么。让琴用自己的法子去说。眼下这种时候，什么情分也比不上母女之间那么贴身，她们伤了彼此。你多半要嫌我冒失得不像话了，可我总觉着，你同琴在心思里泡在那些事儿上头，泡得也太久了——你们俩都当我领会不了，因为我不通玄妙；可我也领会得刚好够，知道那些事对你们这样年纪的人，既不叫人快活，在那层古怪的意思上，也算不得有益身心。所以这一切请你多多原谅，递我一支烟，帮着收拾桌子，千万千万告诉我，上哪儿能寻来一个厨娘、一个女仆，不会把山毛榉山庄想成满是妖魔鬼怪的地方。”
+“唉，”她的语气越来越恳切，接着说了下去，“我知道这是你的事，可我还是要多一句嘴：能不说的一个字也别说。事情了啦，杰克，只剩下那场讨厌的验尸审讯（inquest），你说我和琴（Jean）都用不着到场，你不知道我听了多高兴。我有这么个感觉：往后有的是年头，够你把剩下的讲给她听——我是说，凡是你觉得她该多知道的，都可以慢慢讲——可那些阴惨的东西，能不叫她背就别叫她背。她太年轻了。像她这样的姑娘，常常仿佛不知不觉地就把身子迎向刀口，事后才发觉那东西扎得有多深。至于米莉森特太太（Mrs. Millicent），我看你也不必打算多说什么。让琴用自己的法子去说。眼下这种时候，什么情分也比不上母女之间那么贴身，她们不会伤着彼此。你多半要嫌我冒失得不像话了，可我总觉着，你同琴在心思里泡在那些事儿上头，泡得也太久了——你们俩都当我领会不了，因为我不通玄妙；可我也领会得刚好够，知道那些事对你们这样年纪的人，既不叫人快活，在那层古怪的意思上，也算不得有益身心。所以这一切请你多多原谅，递我一支烟，帮着收拾桌子，千万千万告诉我，上哪儿能寻来一个厨娘、一个女仆，不会把山毛榉山庄想成满是妖魔鬼怪的地方。”
 
 ===Original===
 He laughed outright, the first real laugh for weeks. “You’ve got my future pretty well mapped out, but I think you’re right about the Millicents. Been in the study this morning?”

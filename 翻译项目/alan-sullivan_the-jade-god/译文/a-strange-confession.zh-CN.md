@@ -51,7 +51,7 @@ He broke off helplessly, locked and twisted his thick fingers together, stared u
 “It was nearly a year before I found out, but when I got back my wife had gone, leaving no word. Then I went mad, too, blaming myself because I had kept her so long in the jungle and she begging me to take her out. Perhaps as I see it now she felt the madness coming on her, but trade was so promising that I hung on. After a while the natives told me about Mr. Millicent, but none of them knew his name, only that he had come from up country, and there were queer stories about him. I started tracing the thing back till I found a priest who told me that an Englishman like him had robbed a temple up in the Mong Hills. Then I sold my stuff and started for Rangoon. There was more of the story there, and I got Mr. Millicent’s address from a clerk in the shipping office. I took the first boat to England, came to Bamberley, and my wife didn’t know me.”
 
 ===Chinese===
-“那您就别去，先生。那不是白人待的地方，白种女人更去不得。人在那儿仿佛不知不觉就疯了，一种缓慢的、悄悄爬行的疯狂，到头来把他们攥住。作怪的就是那片丛林：兰花的香气像女人的胸脯，空气又稠又重，几乎能用刀像切奶酪一样切下来，脚底下是软的，底下尽是正在死去和正在出生的东西。蝴蝶有您的帽子那么大，扑来扑去，像是叫花香熏醉了——我看它们也真是醉了；花儿软得像果浆，可满个地方，没有一样东西比得上一朵「希灵登夫人」（Lady Hillingdon）月季。过了一阵我就觉得，丛林里的人不是疯了就是醉了——这兴许是一回事——他们自己当然不知道。总之，那是八年前，不对，七年前，米莉森特先生（Mr. Millicent）来了。他溯江而上看那地方，他对那一类事情有兴趣。我当时在更上游的地方，等他回程往仰光（Rangoon）去，在我那儿歇了脚，因为旁处没地方可住。那儿出了什么事，我当时并不知道，可是——”
+“那您就别去，先生。那不是白人待的地方，白种女人更去不得。人在那儿仿佛不知不觉就疯了，一种缓慢的、悄悄爬行的疯狂，到头来把他们攥住。作怪的就是那片丛林：兰花的香气像女人的胸脯，空气又稠又重，几乎能用刀像切奶酪一样切下来，脚底下是软的，底下尽是正在死去和正在出生的东西。蝴蝶有您的帽子那么大，扑来扑去，像是叫花香熏醉了——我看它们也真是醉了；花儿软得像果浆，可满个地方，没有一样东西比得上一朵‘希灵登夫人’（Lady Hillingdon）月季。过了一阵我就觉得，丛林里的人不是疯了就是醉了——这兴许是一回事——他们自己当然不知道。总之，那是八年前，不对，七年前，米莉森特先生（Mr. Millicent）来了。他溯江而上看那地方，他对那一类事情有兴趣。我当时在更上游的地方，等他回程往仰光（Rangoon）去，在我那儿歇了脚，因为旁处没地方可住。那儿出了什么事，我当时并不知道，可是——”
 他无助地收住话头，粗大的手指交锁着绞扭在一起，拿不准地望望德里克，又望望布伦特。
 “说下去。”布伦特平静地说。
 “差不多过了一年我才弄明白。等我回去，我妻子已经走了，一句话也没留。这下我也疯了，直怪自己，谁叫我把她那么久留在丛林里，她一次次求我把她带出去。如今回头看，她兴许是觉出那疯狂要临到头上了，可当时买卖那样有起色，我就硬撑着没走。过了些日子，当地人跟我讲起米莉森特先生，可谁也说不上他的名字，只晓得他是从上游内地来的，关于他还有些古怪的传闻。我顺着这条线往回追，直到寻见一位和尚，告诉我有个他这般模样的英国人，在蒙山（the Mong Hills）上盗劫了一座庙。于是我盘掉货色，动身去仰光。在那儿又访出更多的情节，还从船运行的一个职员手里，拿到了米莉森特先生的地址。我搭上开往英国的头一班船，来到班伯利，我妻子却不认得我了。”
@@ -128,7 +128,7 @@ Martin pulled himself together. “That’s it,” he said, with a glance almost
 Martin nodded. “I saw that, sir, though you were all in the dark. Then Blunt got here, as I knew he would, and you can guess the rest. Last night, when my woman came into the study and saw things just as they once were, she thought she had waked up again, and I hadn’t time to stop her. My God, Mr. Derrick, did you know what was coming?”
 
 ===Chinese===
-“唉，”那低沉的嗓音接着讲，“我回了缅甸，到那时候，神像被盗的事已经传遍蒙山，没人公开谈论，只在耳语里转来转去，我知道必定还要出别的事。我在那儿遇见了布伦特，他知道我知道底细，便跟上了我。那一节他自己的经历，你们问他，他自会讲给你们听。我后来在美国跟我姐姐住，可自始至终有什么在唤我回这儿来，于是我就急如星火地赶回来了。一踏进那宅子，我立刻就知道，神像还在那儿。”
+“唉，”那低沉的嗓音接着讲，“我回了缅甸，到那时候，神像被盗的事已经传遍蒙山，没人公开谈论，只在耳语里转来转去，我知道必定还要出别的事。我在那儿遇见了布伦特，他知道我知道底细，便跟上了我。那一节他自己的经历，你们问他，他自会讲给你们听。我后来在美国跟我妹妹住，可自始至终有什么在唤我回这儿来，于是我就急如星火地赶回来了。一踏进那宅子，我立刻就知道，神像还在那儿。”
 “等你到了，发现在妻子眼里，你还同从前一样不算什么？”
 马丁振作了一下。“正是这样，”他说，眼里的神色几乎是感激，“连从前那点也不如。等米莉森特小姐（Miss Millicent）进了门，我就知道那件地狱里的东西又使上劲儿了。”
 “我也隐约觉出是这一类的事。”
@@ -170,7 +170,7 @@ The voice lifted with a strange domination that brooked no interruption, and the
 
 ===Chinese===
 “嗯，等他把这东西做完——他是用尖砂和几千支小木钻琢那块石头的——他果真把它放进了庙里。这工程费了多久我不知道，只怕不下三十年。随后他稳坐不动，独自微笑，直到和尚们发觉。他们立刻就明白，这东西一旦脱出他们的手，落到谁手里，就要给谁掀起地狱，于是他们日夜看守着，直到一年多以后米莉森特来了。他听说了它；这东西的念头开始在他脑子里使起劲来；长话短说，他买通了一个年轻和尚，带着它脱了身。头一件发生的事，是龙森一天早晨没有醒来，他的脸，变得同玉神一模一样。那和尚再没有人见过。后来不知为了什么，他们把我叫了去，吩咐我出来寻它；不是请求，是吩咐。而我也懂事，知道该去。我费了好几年才寻见马丁。你们要问，我为什么早不撒手，我说不上来，只知道我明白：我身后还会再来一个，然后再来一个，可那些人我只会同他们照一次面。我到了这里，看马丁的脸就知道，神像离此不远。所以如今”——说到这里，他带着君临般的一瞥望住德里克——“这东西必须随我回去。万恶之神就住在它里面，谁留住它，谁就要受诅咒。欢乐要在他那里死绝，恐惧要降临，爱要变成一场恐怖的梦。有神藏在那块石头里，它面前必须献上祭品。我自己的下场无关紧要。那女人杀了那男人，因为是神像命令她。她无可奈何，她的爱早已化成了苦胆。而这还只是个起头——这神像若留在你们手里，往后必有的事，都要接踵而来。”
-那嗓音昂扬起来，带着一种不容打断的奇异威势，货郎的眉眼间浮起一种凛然如神谕的神色。“今日的孩童，哪里知道蒙山之中曾经栖居的智慧——那时候，英格兰还是半裸的蛮人住着的地方。他们就像孩童，玩着不懂得的玩具。乔达摩（Gautama）打开了善与恶的书卷，人人都可以去读。你们西方人压根儿没有读过；龙森只读了恶的那一半，他死了；而这个英国村子里来的人违犯了法度，丧命于一个趁她闭着眼睛时出手的人。两年之后那双眼睛睁开了，她再度出手，这一回却是向着自己。她当时睡着，可神从不睡觉。所以，你们若不把它交给我，那就快些给了我结，也好准备迎候下一个信使——他已经在路上了，他不请求，只攫取。”
+那嗓音昂扬起来，带着一种不容打断的奇异威势，货郎的眉眼间浮起一种凛然如神谕的神色。“今日的孩童，哪里知道蒙山之中曾经栖居的智慧——那时候，英格兰还是半裸的蛮人住着的地方。他们就像孩童，玩着不懂得的玩具。乔达摩（Gautama）打开了善与恶的书卷，人人都可以去读。你们西方人压根儿没有读过；龙森只读了恶的那一半，他死了；而这个英国村子里来的人违犯了法度，丧命于一个趁她闭着眼睛时出手的人。两年之后那双眼睛睁开了，她再度出手，这一回却是向着自己。她当时睡着，可神从不睡觉。所以，你们若不把它交给我，那就快些给我个了结，也好准备迎候下一个信使——他已经在路上了，他不请求，只攫取。”
 
 ===Original===
 Silence descended in the cell. Burke’s eyes were half closed, as though he peered at visions hitherto unguessed. A cart creaked in the distance but did not break the spell. Derrick had an abiding sensation that from the East a hand had reached out and touched the village of Bamberley into a strange sleep. Martin sat motionless, reliving the past, while the peddler clasped his lean fingers, a look of intense abstraction on his dark smooth face. Derrick was aware that he felt amazingly impotent, and with difficulty made an indefinite gesture.

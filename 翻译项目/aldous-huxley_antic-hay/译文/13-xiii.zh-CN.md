@@ -12,7 +12,7 @@ They stood outside, like beggars waiting abjectly at the doors of a banqueting-h
 ===Chinese===
 尽管坐了出租汽车，尽管晚饭是一阵狼吞虎咽，他们还是迟到了。音乐会已经开始。
 
-「不要紧，」冈布里尔说，「我们总还赶得上看小步舞曲。真正的乐子，到那时候才开场呢。」
+「不要紧，」冈布里尔说，「我们总还赶得上听小步舞曲。真正的乐子，到那时候才开场呢。」
 
 「吃不着葡萄说葡萄酸。」艾米莉说着，把耳朵贴在门上。「在我听来，简直美极了。」
 
@@ -34,7 +34,7 @@ Blood beats in the ears. Beat, beat, beat. A slow drum in the darkness, beating 
 The G minor Quintet is at an end; the applause rattles out loudly. Enthusiasts stand up and cry bravo. And the five men on the platform rise and bow their acknowledgments. Great Sclopis himself receives his share of the plaudits with a weary condescension; weary are his poached eyes, weary his disillusioned smile. It is only his due, he knows; but he has had so much clapping, so many lovely women. He has a Roman nose, a colossal brow and, though the tawny musical mane does much to conceal the fact, no back to his head. Garofalo, the second fiddle, is black, beady-eyed and potbellied. The convex reflections of the electroliers slide back and forth over his polished bald head, as he bends, again, again, in little military salutes. Peperkoek, two metres high, bows with a sinuous politeness. His face, his hair are all of the same greyish buff colour; he does not smile, his appearance is monolithic and grim. Not so exuberant Knoedler, who sweats and smiles and embraces his cello send lays his hand to his heart and bows almost to the ground as though all this hullabaloo were directed only at him. As for poor little Mr. Jenkins, the subsidiary viola, he has slid away into the background, and feeling that this is really the Sclopis’s show and that he, a mere intruder, has no right to any of these demonstrations, he hardly bows at all, but only smiles, vaguely and nervously, and from time to time makes a little spasmodic twitch to show that he isn’t really ungrateful or haughty, as you might think, but that he feels in the circumstances﻿—the position is a little embarrassing﻿—it is hard to explain.﻿ ﻿…
 
 ===Chinese===
-血在耳中搏动。搏动，搏动，搏动。黑暗里一面缓鼓，敲在一个因热病、因愁苦过多而恶心、醒卧不起的人的耳中。它敲个不停，在耳中，在心灵本身里。身与心不可分，在精神里，血痛苦地悸动。悲哀的念头一株株垂落过心头。一小粒纯净的光，摇摇曳曳地降下黑暗，落定了，听任自己归于不幸的昏暗。有了顺从，可血仍在耳中搏动。心已经默许，血仍在痛苦地搏动。而后，突然，心灵奋起，笑着抖落过多苦难的热病，命令身体起舞。末乐章的引子走到它悬置的、悸动的收束。有一瞬的期待，随即，一串攀升的扬抑格音步，一阵下行的小碎步，一步，又一步，踏着三拍子，舞蹈开始了。全然不相干，全然不敬，与此前的一切统统不合调。可人最伟大的力量，正在于这种不相干的本领。在瘟疫、战争与饥荒之中，他建造大教堂；身为奴隶，他却能怀有自由人的那种不相干的、不合时宜的思想。精神是热病与搏动之血的奴隶，任凭一种晦暗而暴虐的不幸摆布。可它偏偏不相干地，选定以三拍子起舞——一记上扬的蹦跳，一串下行嗒嗒的足音。
+血在耳中搏动。搏动，搏动，搏动。黑暗里一面缓鼓，敲在一个因热病、因愁苦过多而病痛、醒卧不起的人的耳中。它敲个不停，在耳中，在心灵本身里。身与心不可分，在精神里，血痛苦地悸动。悲哀的念头一株株垂落过心头。一小粒纯净的光，摇摇曳曳地降下黑暗，落定了，听任自己归于不幸的昏暗。有了顺从，可血仍在耳中搏动。心已经默许，血仍在痛苦地搏动。而后，突然，心灵奋起，笑着抖落过多苦难的热病，命令身体起舞。末乐章的引子走到它悬置的、悸动的收束。有一瞬的期待，随即，一串攀升的扬抑格音步，一阵下行的小碎步，一步，又一步，踏着三拍子，舞蹈开始了。全然不相干，全然不敬，与此前的一切统统不合调。可人最伟大的力量，正在于这种不相干的本领。在瘟疫、战争与饥荒之中，他建造大教堂；身为奴隶，他却能怀有自由人的那种不相干的、不合时宜的思想。精神是热病与搏动之血的奴隶，任凭一种晦暗而暴虐的不幸摆布。可它偏偏不相干地，选定以三拍子起舞——一记上扬的蹦跳，一串下行嗒嗒的足音。
 
 G小调五重奏到了尽头；掌声哗啦啦地响成一片。狂热的听众站起身来，高呼「好啊」。台上五人起身鞠躬答谢。伟大的斯克洛皮斯本人领受他那一份喝彩，带着一种倦怠的屈尊；他那双煮蛋似的眼睛是倦的，他那个幻灭的微笑也是倦的。他知道，这本是分所应得；可他领受过的鼓掌太多了，可爱的女人也太多了。他有一副罗马鼻，一个魁伟的额头，而且——尽管那片黄褐色的音乐鬃毛极力遮掩这一事实——后脑勺是没有的。第二小提琴加罗法洛（Garofalo）黑黑的，一双圆亮如豆的小眼睛，肚子滚圆。枝形电灯的凸面反光在他擦得锃亮的秃头上来回滑过，他一躬，又一躬，行着小小的军礼。佩珀库克（Peperkoek），两米高的个子，躬身行礼，礼数蜿蜒。他的脸、他的头发全是同一种灰扑扑的土黄色；他不笑，他的模样如整块巨石，严峻逼人。克诺德勒（Knoedler）可没这么含蓄，他流着汗，笑着，一把搂住他的大提琴，又把手按上心口，躬身几乎要躬到地上，仿佛这一片喧闹全是冲着他一个人来的。至于可怜的小个子詹金斯先生（Mr. Jenkins），那位外请中提琴手，他早已溜进了后排；他觉得这终究是斯克洛皮斯们的场子，自己不过是个闯入者，这一切热烈的表示都没他的份儿，于是他几乎全不鞠躬，只管微笑，笑得惘然又不安，还不时小小地抽搐一下，好表明他并非真的不知感激或目中无人——兴许你会那么想——而是他觉得，处此境地——这处境有点难为情——一时说不清楚。……
 

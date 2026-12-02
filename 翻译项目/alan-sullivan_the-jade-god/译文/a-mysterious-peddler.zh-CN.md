@@ -157,7 +157,7 @@ This time he knew he was observed, for, as he neared the gates, Martin emerged f
 
 这回他知道有人在看他，因为临近大门时，马丁从小屋前面走了出来，碰了碰帽檐。他的脸显出一副古怪的斑驳颜色，透着高度紧张的痕迹，可一触到主人的目光，他便振作起来，摆出平日那副粗声粗气却恭恭敬敬的样子。德里克和气地点了点头。
 
-“喂，马丁，明年那些'希灵登夫人'（Lady Hillingdon）你觉得怎么样？我看你一直在侍弄它们。”
+“喂，马丁，明年那些‘希灵登夫人’（Lady Hillingdon）你觉得怎么样？我看你一直在侍弄它们。”
 
 ===Original===
 “They promise well, sir, but I don’t think so much of the Richmonds.”
@@ -171,7 +171,7 @@ This time he knew he was observed, for, as he neared the gates, Martin emerged f
 “I don’t, sir, and that’s a fact!”
 
 ===Chinese===
-“长势有望，先生，不过那些'里士满'（Richmond）我不怎么看得上。”
+“长势有望，先生，不过那些‘里士满’（Richmond）我不怎么看得上。”
 
 “听你这么说，可惜了。为什么呢？”
 
@@ -737,7 +737,7 @@ Burke nodded approvingly. “Then you want the grounds guarded?”
 Derrick grinned contentedly. “It would be a bit of a feather in your cap, sergeant, if you could pull this thing off after two years.”
 
 ===Chinese===
-“您可真没漏掉什么，先生，”他这会儿东拉西扯地说。“眼下我能做点什么？”
+“您可真没漏掉什么，先生，”他这会儿慢悠悠地说。“眼下我能做点什么？”
 
 “六点钟，那两个人会到书房里。明面上是布伦特归马丁管——我让马丁替他担着责任——可我疑心实际上恰恰倒过来。照我看，马丁是在布伦特的手心里攥着。到时候会问布伦特，这间屋子可曾让他想起什么跟凶案相干的东西。他多半会装作想起，接着编出一段什么古怪故事，那故事倒也未必全无内容。我料他会想方设法把马丁牵扯进去，而那正是马丁怕成那样的缘故。可与此同时，就布伦特而论，我又不觉得马丁有多要紧。他要的是那尊神像。等见了真家伙，他抵不抵得住那份冲动，我说不上；可他若是抵不住，就该您出场了。到那时，米莉森特案将以一桩盗窃未遂重新开场，我也能出面作证：马丁在窃贼的事上对我撒了谎。眼下我能走到的，就到这里。”
 

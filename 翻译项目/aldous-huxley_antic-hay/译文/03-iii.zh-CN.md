@@ -144,7 +144,7 @@ Mr. Bojanus smiled up at him tolerantly and kindly, as he might have smiled at 
 Thoughtfully, Mr. Bojanus twisted to a finer point his waxed moustaches. “Well,” he said at last, “it would be a nice change. I was always one for change and a little excitement. And then there’s the scientific interest. You never quite know ’ow an experiment will turn out, do you, Mr. Gumbril? I remember when I was a boy, my old dad﻿—a great gardener he was, a regular floriculturist, you might say, Mr. Gumbril﻿—he tried the experiment of grafting a sprig of Gloire de Dijon on to a black currant bush. And, would you believe it? the roses came out black, coal black, Mr. Gumbril. Nobody would ever have guessed that if the thing had never been tried. And that’s what I say about the revolution. You don’t know what’ll come of it till you try. Black roses, blue roses﻿—’oo knows, Mr. Gumbril, ’oo knows?”
 
 ===Chinese===
-「从这一切可以推出，」博亚努斯先生继续说，「除了少数几个、极少数几个像您和我这样的人，冈布里尔先生，根本不存在自由这种东西。那是个骗局，冈布里尔先生。一株可怕的毒草。倘若容我直言，」博亚努斯先生压低嗓音，却依旧一字一顿，「那是个血淋淋的大骗局。」
+「从这一切可以推出，」博亚努斯先生继续说，「除了少数几个、极少数几个像您和我这样的人，冈布里尔先生，根本不存在自由这种东西。那是个骗局，冈布里尔先生。一个可怕的圈套。倘若容我直言，」博亚努斯先生压低嗓音，却依旧一字一顿，「那是个血淋淋的大骗局。」
 
 「既然如此，博亚努斯先生，您又何必这样巴望一场革命呢？」冈布里尔问道。
 
@@ -266,7 +266,7 @@ Egg-headed Albemarle confronted him, impeccably the butler, exacerbatingly seren
 
 「我立誓要收复的正是这个，」利皮亚特接着说，「大师们的规模，大师们的雄强。」说着，他感到一股暖流涌遍全身，涌红了双颊，在眼球后面热辣辣地搏动，仿佛灌下了一大口提神的红酒。他自己的话叫他振奋，他醉态可掬地打着手势，整个人真像醉了一般。大师们的伟大——他觉出它就在自己身上。他知道自己的力量，他知道，他知道。他们做过的一切，他都能做。没有什么超出他的力量之外。
 
-鸡蛋脑袋的阿尔比马尔与他相对，把管家的角色扮演得无懈可击，安详得叫人火冒三丈。阿尔比马尔也该开除才是。他又捶了一下桌子，再度发作：
+鸡蛋脑袋的阿尔比马尔与他相对，把管家的角色扮演得无懈可击，安详得叫人火冒三丈。阿尔比马尔也该被点燃才是。他又捶了一下桌子，再度发作：
 
 「这么多年来，」他吼道，「这就是我的使命。」
 

@@ -5,9 +5,9 @@ After leaving Mr. Mercaptan, Lypiatt had gone straight home. The bright day see
 
 The cab drove slowly and as though with reluctance down the dirty mews. He paid it off, opened his little door between the wide stable doors, climbed the steep ladder of his stairs and was at home. He sat down and tried to think.
 ===Chinese===
-离开默卡普坦先生之后，利皮亚特径直回了家。明亮的白日仿佛在嘲弄他。闪亮的红色公共马车、阳伞、纱裙少女、新叶初绽的树木、街角的铜管乐队——这一切太像一场游园会，叫人无法忍受。他想要独处。他叫了辆马车回画室。这他自然是坐不起的；可那又算什么，如今那还算得了什么？
+离开默卡普坦先生之后，利皮亚特径直回了家。明亮的白日仿佛在嘲弄他。闪亮的红色公共汽车、阳伞、纱裙少女、新叶初绽的树木、街角的铜管乐队——这一切太像一场游园会，叫人无法忍受。他想要独处。他叫了辆出租汽车回画室。这他自然是坐不起的；可那又算什么，如今那还算得了什么？
 
-马车磨磨蹭蹭、老大不情愿似的驶下肮脏的马厩巷。他付了车钱，推开夹在两扇宽大车库门中间的小门，爬上他那段陡得像梯子的楼梯，到了家。他坐下来，试着想点事情。
+出租车磨磨蹭蹭、老大不情愿似的驶下肮脏的马厩巷。他付了车钱，推开夹在两扇宽大车库门中间的小门，爬上他那段陡得像梯子的楼梯，到了家。他坐下来，试着想点事情。
 
 ===Original===
 “Death, death, death, death,” he kept repeating to himself, moving his lips as though he were praying. If he said the word often enough, if he accustomed himself completely to the idea, death would come almost by itself; he would know it already, while he was still alive, he would pass almost without noticing out of life into death. Into death, he thought, into death. Death like a well. The stone falls, falls, second after second; and at last there is a sound, a far-off, horrible sound of death and then nothing more. The well at Carisbrooke, with a donkey to wind the wheel that pulls up the bucket of water, of icy water.﻿ ﻿… He thought for a long time of the well of death.
@@ -71,7 +71,7 @@ Yes, it was my *basso ingegno*: my low genius which did not know how to draw lov
 ===Original===
 Lypiatt was reaching out for another sheet of paper when he was startled to hear the sound of feet on the stairs. He turned towards the door. His heart beat with violence. He was filled with a strange sense of apprehension. In terror he awaited the approach of some unknown and terrible being. The feet of the angel of death were on the stairs. Up, up, up. Lypiatt felt himself trembling as the sound came nearer. He knew for certain that in a few seconds he was going to die. The hangmen had already pinioned him; the soldiers of the firing squad had already raised their rifles. One, two,﻿ ﻿… he thought of Mrs. Viveash standing, bareheaded, the wind blowing in her hair, at the foot of the flagstaff from the site of which Queen Victoria had admired the distant view of Selborne; he thought of her dolorously smiling; he remembered that once she had taken his head between her two hands and kissed him: “Because you’re such a golden ass,” she had said, laughing. Three.﻿ ﻿… There was a little tap at the door. Lypiatt pressed his hand over his heart. The door opened.
 ===Chinese===
-利皮亚特正伸手去拿另一张纸，楼梯上的脚步声吓了他一跳。他朝门口转过身。心剧烈地跳。他被一种莫名的惊惶充满。他恐惧地等待着某个未知的可怕存在的临近。死亡天使的脚步在楼梯上。上，上，上。声音越来越近，利皮亚特觉得自己在发抖。他确知再过几秒钟他就要死了。刽子手已经捆好他的双臂；行刑队的士兵已经举起步枪。一，二，……他想起飞维什夫人光着头站在那根旗杆下，风撩着她的头发——维多利亚女王正是从那里眺望过塞尔博恩的远景；他想她忧伤地微笑的样子；他记得她曾把他的头捧在两手之间吻过他：「因为你就是这么一头金毛驴。」她当时笑着说。三。……门上轻轻敲了一声。利皮亚特把一只手按在心口。门开了。
+利皮亚特正伸手去拿另一张纸，楼梯上的脚步声吓了他一跳。他朝门口转过身。心剧烈地跳。他被一种莫名的惊惶充满。他恐惧地等待着某个未知的可怕存在的临近。死亡天使的脚步在楼梯上。上，上，上。声音越来越近，利皮亚特觉得自己在发抖。他确知再过几秒钟他就要死了。刽子手已经捆好他的双臂；行刑队的士兵已经举起步枪。一，二，……他想起维维什夫人光着头站在那根旗杆下，风撩着她的头发——维多利亚女王正是从那里眺望过塞尔博恩的远景；他想她忧伤地微笑的样子；他记得她曾把他的头捧在两手之间吻过他：「因为你就是这么一头金毛驴。」她当时笑着说。三。……门上轻轻敲了一声。利皮亚特把一只手按在心口。门开了。
 
 ===Original===
 A small, birdlike man with a long, sharp nose and eyes as round and black and shining as buttons stepped into the room.
@@ -86,7 +86,7 @@ Lypiatt leaned back in his chair and shut his eyes. His face was as white as pap
 ===Chinese===
 一个矮小、鸟一样的男人走进屋来，长而尖的鼻子，一双纽扣似的又圆又黑又亮的眼睛。
 
-「我猜是利德盖先生吧？」他开了口。接着看了看一张显然写着姓名地址的卡片。「是利皮亚特，对不起。一千个抱歉。我猜是利皮亚特先生吧？」
+「我猜是利德盖特先生吧？」他开了口。接着看了看一张显然写着姓名地址的卡片。「是利皮亚特，对不起。一千个抱歉。我猜是利皮亚特先生吧？」
 
 利皮亚特朝椅背上一靠，闭起眼。他的脸白得像纸。他呼吸粗重，鬓角汗湿，仿佛刚跑过步。
 
@@ -126,7 +126,7 @@ Lypiatt suddenly burst out laughing, an embittered Titan. Where do flies go? Whe
 
 利皮亚特突然放声大笑，一个怨毒的提坦。苍蝇飞哪儿去？灵魂飞哪儿去？手摇风琴，如今又是充气裤！随即他又骤然沉默。又是文学？又是表演？「接着说，」他说，「对不起。」
 
-「哪儿的话，哪儿的话，」博尔德罗先生宽容地说，「我知道，恕我直言，这主意乍看确有点滑稽。可我向您担保，这里有钞票，利德盖先生——利皮亚特先生。钞票！」博尔德罗先生戏剧性地顿了顿。「是这样，」他接着说，「我们的想法是拿一场轰轰烈烈的宣传攻势来推出新产品。先在报纸上花几千镑，然后在地铁路牌和广告墙上给足给猛，同奥桥润肺糖浆、《约翰牛》和金选票并排。那么，利皮亚特先生，您想得到，为此我们需要几幅响亮的好画。冈布里尔先生提了您的大名，建议我来拜访您，看看您是否愿意把您的才华借给我们做这件事。而且我可以说，利皮亚特先生，」他的话带着真心的热忱，「看了这幅您的作品」——他指指维维什夫人的肖像——「我觉得您完全能够……」
+「哪儿的话，哪儿的话，」博尔德罗先生宽容地说，「我知道，恕我直言，这主意乍看确有点滑稽。可我向您担保，这里有钞票，利德盖特先生——利皮亚特先生。钞票！」博尔德罗先生戏剧性地顿了顿。「是这样，」他接着说，「我们的想法是拿一场轰轰烈烈的宣传攻势来推出新产品。先在报纸上花几千镑，然后在地铁路牌和广告墙上给足给猛，同奥桥润肺糖浆、《约翰牛》和金选票并排。那么，利皮亚特先生，您想得到，为此我们需要几幅响亮的好画。冈布里尔先生提了您的大名，建议我来拜访您，看看您是否愿意把您的才华借给我们做这件事。而且我可以说，利皮亚特先生，」他的话带着真心的热忱，「看了这幅您的作品」——他指指维维什夫人的肖像——「我觉得您完全能够……」
 
 ===Original===
 He did not finish the sentence; for at this moment Lypiatt leapt up from his chair and, making a shrill, inarticulate, animal noise, rushed on the financier, seized him with both hands by the throat, shook him, threw him to the floor, then picked him up again by the coat collar and pushed him towards the door, kicking him as he went. A final kick sent Mr. Boldero tobogganing down the steep stairs. Lypiatt ran down after him; but Mr. Boldero had picked himself up, had opened the front door, slipped out, slammed it behind him, and was running up the mews before Lypiatt could get to the bottom of the stairs.

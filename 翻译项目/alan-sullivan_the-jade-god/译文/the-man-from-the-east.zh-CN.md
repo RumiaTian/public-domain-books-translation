@@ -98,9 +98,9 @@ He shook his head. “You’re anything but that. What else is the matter?”
 ===Chinese===
 “你的心思为什么叫你发慌？”他试探着问。
 
-“我不知道。这是我的愚蠢，为这点事就受影响，我真骂自己是傻瓜。可笑的是，杰克，我竟渐渐开始觉得，自己对某个什么东西——我说不清是什么——浅薄得很。家务运转得顺顺当当，珀金斯是件宝贝；有时有点凉飕飕的，却是我用过的顶好的仆人。事情仿佛凭她一念就自动办妥。我凭什么觉得浅薄呢？”
+“我不知道。这是我的愚蠢，为这点事就受影响，我真骂自己是傻瓜。可笑的是，杰克，我竟渐渐开始觉得，自己对某个什么东西——我说不清是什么——显得多余得很。家务运转得顺顺当当，珀金斯是件宝贝；有时有点凉飕飕的，却是我用过的顶好的仆人。事情仿佛凭她一念就自动办妥。我凭什么觉得自己多余呢？”
 
-他摇了摇头。“你同浅薄毫不沾边。还有别的事吗？”
+他摇了摇头。“你同多余毫不沾边。还有别的事吗？”
 
 “什么也没有，可是——”她不安地站起身，一侧身坐上了书桌的一角，紧挨着那块黯淡的污渍。可那污迹没有音信给她。“要是你明明白白说一句，我们租下山毛榉山庄没有租错，我心里就会松快许多。我这是不是傻？这里样样俱全，当家主妇想要什么有什么，可是——”
 
@@ -290,7 +290,7 @@ Even as he spoke there came to him the refutation of his own words. Millicent si
 “I don’t want you to say what you don’t believe in the hope of stiffening me, but I’d be glad if you’d help to prevent my believing it, too. I don’t want to, and I don’t intend to. I’m tremendously in earnest about all this. The reason is that I know I haven’t got the right kind of mental machinery. It would break me all up, while on the contrary it is perfectly natural for you. All I want to do is to carry on here in the ordinary way and make it as easy as possible for you to work. That’s a woman’s job, Jack, and I’m satisfied with it and don’t want to go beyond it. If there’s anything that you’re forced to tell me, well, tell me, but don’t do any more. All this may sound rather hysterical, but it isn’t; and it’s because I know myself better than I begin to think I know you, even after all these years. So don’t try me more than you can avoid.”
 
 ===Chinese===
-“这里什么也没有。”他急忙分辩，“只有我们自己。忘掉我说的话吧。我不过是把梦说出了声。这是苏格兰人所谓的「瞎念叨」（havering）。”
+“这里什么也没有。”他急忙分辩，“只有我们自己。忘掉我说的话吧。我不过是把梦说出了声。这是苏格兰人所谓的‘瞎念叨’（havering）。”
 
 话音未落，驳斥他这番话的东西就到了。头顶的画布上，米莉森特示意了他的不以为然；四下寂静里刺人的低语，宣告他背弃了自己真实的信念。抗议在他唇上消散了，伊迪丝锐利地看着他。
 
@@ -398,7 +398,7 @@ Derrick followed her with his eyes but said nothing. When he was alone, he seate
 “What have you absorbed?” murmured Derrick, half aloud. “What is it you would tell me? You suffered here death and the fear that was perhaps worse than death, but why did you pay the price?” He began to write unconsciously, capturing the words as they came; strange words, unlinked with anything that had gone before, but pregnant with clouded suggestion. “You believed as I do that we are not the masters of things, but that each of us builds up around him invisible towers of influence, by which in time we are dominated. We store the air with records that the air cannot discard or obliterate, eloquent—yet having no voice; strong—yet casting no shadow. And behind it all are Things. We cry for them as children, and when the end comes it is hard to let them go.”
 
 ===Chinese===
-“你吸进了什么？”德里克半出声地喃喃道。“你想告诉我的是什么？你在这里受了死，也受了那也许比死更可怕的惧怕；可你为什么付出这个代价？”他不知不觉写了起来，把涌到笔下的字句一一捉住；是些古怪的字句，同先前写下的一切都不相连，却孕育着朦胧的暗示。“你同我一样相信：我们并不是万物的主人；我们每一个人，都在自己四围筑起一座座看不见的影响之塔，到头来，我们反被这些塔主宰。我们把种种印记存进空气，空气甩它们不掉，也抹它们不掉；它们能言——却没有声音；有力量——却不投影子。而这一切的背后，是那些「物」。我们像孩子似的朝它们哭喊；到末日来临，要撒手放它们走，就难了。”
+“你吸进了什么？”德里克半出声地喃喃道。“你想告诉我的是什么？你在这里受了死，也受了那也许比死更可怕的惧怕；可你为什么付出这个代价？”他不知不觉写了起来，把涌到笔下的字句一一捉住；是些古怪的字句，同先前写下的一切都不相连，却孕育着朦胧的暗示。“你同我一样相信：我们并不是万物的主人；我们每一个人，都在自己四围筑起一座座看不见的影响之塔，到头来，我们反被这些塔主宰。我们把种种印记存进空气，空气甩它们不掉，也抹它们不掉；它们能言——却没有声音；有力量——却不投影子。而这一切的背后，是那些‘物’。我们像孩子似的朝它们哭喊；到末日来临，要撒手放它们走，就难了。”
 
 ===Original===
 He was staring, puzzled, at what he had written, when Perkins came in, her face grave.
@@ -609,7 +609,7 @@ The man glanced at him with a sort of awkward interest. He hesitated a little, a
 “I can’t say much more than that things kind of hinted at it, sir, and kept on hinting till they made me uncomfortable. There wasn’t any special reason I know of. I was doing well enough, trading up the Irrawaddy, when something began to get at me to come back, and it kept on till I started for Rangoon. It stayed with me, hustling me along, and I felt I didn’t even want to go and look up my sister; but I did, and the same feeling lifted me out of their farm in Alberta. Up till about two months ago I believed I wasn’t wanted here; then I knew I was wanted for something.” He frowned to himself at this, as though he hardly expected to be either understood or taken seriously. “Maybe I was a fool to come,” he added, “but in a way it wasn’t left to me to decide. It’s the first time I ever struck anything like that. It was like jungle-fever without the fever.”
 
 ===Chinese===
-“这是怎么回事，马丁——要是你讲得上来：你在世界的那一头待了两年，怎么我来了不出一个星期，你也在这儿冒出来了？这两年里活路一直空着，可这职位——你的旧职——一空出来，你也就到了。”
+“这是怎么回事，马丁——要是你讲得上来：你在世界的那一头待了两年，怎么我来了不出一个星期，你也在这儿冒出来了？这两年里一直没有空缺，可这职位——你的旧职——一空出来，你也就到了。”
 
 马丁挠了挠头，像是当真纳闷。
 
@@ -755,7 +755,7 @@ The scrutiny lasted but a few seconds. The gardener was back in his seat when De
 ===Chinese===
 德里克点点头，像是满意了。“同我在别处听到的几乎一字不差。”他坐了片刻，陷入沉思。“你在原地等一等，马丁。定夺之前，我要同德里克小姐说句话。”
 
-他出去了。马丁在椅子边上欠身坐着，尖起耳朵听那远去的脚步声，听见楼梯上一声吱呀，便警惕地四下扫了一眼。随后他站起来，踮着脚溜到门边，把耳朵贴上钥匙孔。确信万无一失了，他无声无息地爬过地板，路过画像时朝它投去一瞥，直挺挺地停在大书桌旁。到了这里，他的两只手忙碌到了极点，粗手指飞快地抚过雕花的桌框，像盲人的手指。有一处地方他摸索得格外用心，每几秒钟就把那颗大脑袋朝门口转一次，全身上下绷到了神经的极处。他背对着落地窗，灯把他巨人似的影子投上天花板，那变了形的影子瑟瑟颤动，像一个蹲踞的巨人的影子。
+他出去了。马丁在椅子边上欠身坐着，尖起耳朵听那远去的脚步声，听见楼梯上一声吱呀，便警惕地四下扫了一眼。随后他站起来，踮着脚溜到门边，把耳朵贴上钥匙孔。确信万无一失了，他无声无息地溜过地板，路过画像时朝它投去一瞥，直挺挺地停在大书桌旁。到了这里，他的两只手忙碌到了极点，粗手指飞快地抚过雕花的桌框，像盲人的手指。有一处地方他摸索得格外用心，每几秒钟就把那颗大脑袋朝门口转一次，全身上下绷到了神经的极处。他背对着落地窗，灯把他巨人似的影子投上天花板，那变了形的影子瑟瑟颤动，像一个蹲踞的巨人的影子。
 
 可从窗子那里，另一双眼睛正注视着这出无声的戏。离地约五英尺高处，帘子又一次微微分开了；从不久前还悬着马丁那张威吓面具的缝隙里，德里克此刻把一举一动都看在眼里。这正是他寻求的，这个机会；可是什么把他引到这个有利位置的，他说不上来。他记起了那扇窗没有闩。他相信帘子能保他不被人发现，因为他确信，他那位奇怪的来客是来住的，不是来偷的。趁马丁自以为无人看见时观察马丁——知识也许就藏在这个方向。可马丁此刻寻的是什么？
 
@@ -821,7 +821,7 @@ He said this without any seeming thought of the inference Derrick must draw, an 
 
 “随时都成。”马丁捻着帽子。“今晚我能不能就睡在小屋里，先生？我的包袱还在外头呢。”
 
-他说这话时，似乎全然想不到德里克必然要生的那层推想；而那层推想，德里克正巴不得一把抓住。活路还没拿稳，何必先带着包袱来？可是也许——这里有一条音信从细板的墙壁间飘了进来——也许马丁得到这份活路，本是早已安排好的，而这人又以某种古怪的方式知觉着这一点。再说，他凭什么要同他的包袱分开呢？便是睡在树篱底下，他也会枕着它睡。
+他说这话时，似乎全然想不到德里克必然要生的那层推想；而那层推想，德里克正巴不得一把抓住。活路还没拿稳，何必先带着包袱来？可是也许——这里有一条音信从护壁板间飘了进来——也许马丁得到这份活路，本是早已安排好的，而这人又以某种古怪的方式知觉着这一点。再说，他凭什么要同他的包袱分开呢？便是睡在树篱底下，他也会枕着它睡。
 
 ===Original===
 Derrick felt in his pocket. “Perhaps you’d better stop in the village tonight, and clean up the cottage tomorrow. It must be cold and damp. Got enough money?”
@@ -837,7 +837,7 @@ He rang the bell, Martin standing motionless, a baffling expression on his face.
 
 马丁咧出一个歪斜的笑。“够，先生，我有钱。不过您不介意的话，潮就潮吧，我豁出去了。那对我算不得什么。”
 
-“也好，随它去，到明天你再搬进去。十点钟我来见你。”
+“不，还是按我说的，等到明天你再搬进去。十点钟我来见你。”
 
 他按了铃。马丁一动不动地立着，脸上是一副费解的表情。他来要的东西已经到手，却仍旧显得不安、不餍足。随后珀金斯像个蜡黄的鬼魂走了进来；德里克望着这两个人，体验到一种全新的感觉：他们并肩立着，山毛榉山庄的仆役班底，这宅子秘密的保管人。横在他们两人之间的，是他追索的那样东西——或者说，追索他的那样东西。他们彼此不看一眼，只等着，沉默着，冷漠着，隔膜着。他不禁想：头一个打破这层异常平静的，将会是什么？这平静深得已经带上了凶兆。可那会按它注定的轮次来的。
 
@@ -867,7 +867,7 @@ The door closed, and he looked instinctively at the portrait as though to ask wh
 
 马丁的眼皮颤了颤，人却没有动。
 
-“那么眼下，马丁，你只管外面的活。好了，你们去吧。”
+“那么眼下，马丁，你只管外面的活。好了，你可以走了。”
 
 那人含糊地道了晚安，又行了先前那个笨拙的礼，迈步进了门厅（hall）。他没有看那女人一眼，她也没有看他。德里克的眼睛微微眯了起来。
 

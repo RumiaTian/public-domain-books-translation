@@ -77,7 +77,7 @@ The rats who were being fed on milk from a London dairy came tumbling from their
 
 「同母鸡在一起时，」兰辛向来访者解释，「它自认是公鸡。同公鸡在一起时，它坚信自己是只小母鸡。」
 
-那些喂着伦敦某牛奶场奶的白鼠从窝里翻滚出来，发出焦灼饥饿的吱吱声。它们一天比一天瘦；过不了几天就要死了。可那只喂着乡下甲级奶的老鼠却懒得动弹。它肥得油光水滑，像一颗棕色的毛皮果子，熟得快要胀裂。没有撇过脂的白垩水，没有干粪和结核菌喂它。它养在苜蓿地里。不过下星期，命运正密谋给它人工造成糖尿病。
+那些喂着伦敦某牛奶场奶的白鼠从窝里翻滚出来，发出焦灼饥饿的吱吱声。它们一天比一天瘦；过不了几天就要死了。可那只喂着乡下甲级奶的老鼠却懒得动弹。它肥得油光水滑，像一颗棕色的毛皮果子，熟得快要胀裂。没有脱脂奶和掺白垩的水，没有干粪和结核菌喂它。它简直养尊处优。不过下星期，命运正密谋给它人工造成糖尿病。
 
 ===Original===
 In their glass pagoda the little black axolotls crawled, the heraldry of Mexico, among a scanty herbage. The beetles, who had had their heads cut off and replaced by the heads of other beetles, darted uncertainly about, some obeying their heads, some their genital organs. A fifteen-year-old monkey, rejuvenated by the Steinach process, was discovered by the light of Lancing’s electric torch, shaking the bars that separated him from the green-furred, bald-rumped, bearded young beauty in the next cage. He was gnashing his teeth with thwarted passion.

@@ -7,14 +7,14 @@
 ===Chinese===
 「好啦，」冈布里尔说，「我又来了。」
 
-「这就回来了？」同皮尔斯·科顿吃过午饭，维维什夫人被剧烈的头痛逼回家里歇息。她用金字塔隆喂过她那饥饿的疼痛，此刻正躺在杜菲布面的沙发上，沙发摆在雅克-埃米尔·布朗什给她画的那幅等身肖像的脚下。头不见得好多少，可是她闷了。女仆通报冈布里尔来访时，她吩咐放他进来。「我病得很重，」她接着说，声气奄奄的。「看看我，」她指指自己，「再看看又一个我。」她把手朝那幅肖像灼灼逼人的光彩一挥。「美容前后。像广告一样，你知道。Every picture tells a story（每幅画都讲一个故事）。」她浅浅一笑，随即做了个小鬼脸，倒抽一口凉气，把手按上额头。
+「这就回来了？」同皮尔斯·科顿吃过午饭，维维什夫人被剧烈的头痛逼回家里歇息。她用匹拉米洞（Pyramidon，旧时镇痛药）喂过她那饥饿的疼痛，此刻正躺在杜菲布面的沙发上，沙发摆在雅克-埃米尔·布朗什给她画的那幅等身肖像的脚下。头不见得好多少，可是她闷了。女仆通报冈布里尔来访时，她吩咐放他进来。「我病得很重，」她接着说，声气奄奄的。「看看我，」她指指自己，「再看看又一个我。」她把手朝那幅肖像灼灼逼人的光彩一挥。「前后对比。像广告一样，你知道。Every picture tells a story（每幅画都讲一个故事）。」她浅浅一笑，随即做了个小鬼脸，倒抽一口凉气，把手按上额头。
 
 ===Original===
 “My poor Myra.” Gumbril pulled up a chair to the sofa and sat there like a doctor at his patient’s bedside. “But before and after what?” he asked, almost professionally.
 
 Mrs. Viveash gave an all but imperceptible shrug. “I don’t know,” she said.
 ===Chinese===
-「我可怜的迈拉。」冈布里尔把一把椅子拖到沙发旁坐下，像个守在病人床边的医生。「可是美容前后什么？」他近乎职业化地问。
+「我可怜的迈拉。」冈布里尔把一把椅子拖到沙发旁坐下，像个守在病人床边的医生。「可是『之前』和『之后』，指的是什么之前之后？」他近乎职业化地问。
 
 维维什夫人几乎察觉不出地耸了耸肩。「我不知道。」她说。
 
@@ -76,7 +76,7 @@ Mrs. Viveash shut her eyes. “We’re all in the vacuum,” she said. “You�
 
 「我打算明早出国。」冈布里尔说。
 
-「啊，经典疗法。……可我希望，不是去打大型猎物吧？」她想起提基提基人和采采蝇中间的维维什。他是个可爱的人；可爱，可是……可是什么呢？
+「啊，经典疗法。……可我希望，不是去打大型猎物吧？」她想起蒂基-蒂基人和采采蝇中间的维维什。他是个可爱的人；可爱，可是……可是什么呢？
 
 ===Original===
 “Good heavens!” exclaimed Gumbril. “What do you take me for? Big game!” He leaned back in his chair and began to laugh, heartily, for the first time since he had returned from Robertsbridge, yesterday evening. He had felt then as though he would never laugh again. “Do you see me in a pith helmet, with an elephant gun?”
@@ -89,7 +89,7 @@ This time, in spite of her head, Mrs. Viveash laughed.
 ===Chinese===
 「天哪！」冈布里尔叫起来，「你把我当什么人了？大型猎物！」他朝椅背上一仰，笑了起来，打昨天傍晚从罗伯茨布里奇回来后第一次笑得这样畅快。那时他觉得自己只怕再不会笑了。「你看得见我戴木髓盔、扛象枪的样子？」
 
-维维什夫人把手按上额头。「我看得见，西奥多，」她说，「可我竭力想着你看上去会相当正常；为了我这条命的缘故。」
+维维什夫人把手按上额头。「我看得见，西奥多，」她说，「可我竭力想着你看上去会相当正常；因为我头疼。」
 
 「我先去巴黎，」冈布里尔说，「之后，不知道。哪儿有人会买充气裤，我就去哪儿。我这是出差。」
 
@@ -106,7 +106,7 @@ The tannin was brought in. Gumbril settled down to talk and Mrs. Viveash to lis
 
 「就这么办。」维维什夫人从那张几乎真算得上灵柩台的沙发上，微弱而不屈地说。「这会儿呢，我们先沏第二壶茶，你给我说话。」
 
-丹宁茶端上来了。冈布里尔安顿下来开讲，维维什夫人听着——一面听，一面时不时往额上扑花露水，闻一闻鹿角精。
+单宁茶端上来了。冈布里尔安顿下来开讲，维维什夫人听着——一面听，一面时不时往额上扑花露水，闻一闻鹿角精。
 
 ===Original===
 Gumbril talked. He talked of the marriage ceremonies of octopuses, of the rites intricately consummated in the submarine green grottos of the Indian Ocean. Given a total of sixteen arms, how many permutations and combinations of caresses? And in the middle of each bunch of arms a mouth like the beak of a macaw.
@@ -206,7 +206,7 @@ Gumbril continued his lullaby-soliloquy.
 ===Original===
 “ ‘This charming little book.’﻿ ﻿… *The Scotsman*. ‘This farrago of obscenity, slander and false psychology.’﻿ ﻿… *Darlington Echo*. ‘Mr. Gumbril’s first cousin is St. Francis Xavier, his second cousin is the Earl of Rochester, his third cousin is the Man of Feeling, his fourth cousin is David Hume.’﻿ ﻿… *Court Journal*.” Gumbril was already tired of this joke. “When I consider how my light is spent,” he went on, “when I consider!﻿ ﻿… Herr Jesu, as Fraulein Nimmernein used to exclaim at the critical moment. Consider, dear cow, consider. This is not the time of year for grass to grow. Consider, dear cow, consider, consider.” He got up from his chair and tiptoed across the room to the writing-table. An Indian dagger lay next to the blotting-pad; Mrs. Viveash used it as a paper-knife. Gumbril picked it up, executed several passes with it. “Thumb on the blade,” he said, “and strike upwards. On guard. Lunge. To the hilt it penetrates. Poniard at the tip”﻿—he ran the blade between his fingers﻿—“caress by the time it reaches the hilt. Z﻿—zip.” He put down the knife and stopping for a moment to make a grimace at himself in the mirror over the mantelpiece, he went back to his chair.
 ===Chinese===
-「『这本迷人的小书。』……《苏格兰人报》。『这堆淫秽、诽谤和错误心理学的犬杂烩。』……《达灵顿回声报》。『冈布里尔先生的堂弟是圣方济各·沙勿略，他的表弟是罗切斯特伯爵，他的三表弟是多愁善感者，四表弟是大卫·休谟。』……《宫廷杂志》。」冈布里尔已经腻了这个玩笑。「『当我思量我的光阴如何虚掷』，」他接着说，「当我思量！……Herr Jesu（主耶稣啊），尼默奈因小姐从前总在紧要关头这么喊。思量吧，亲爱的母牛，思量。现在不是长草的时节。思量吧，亲爱的母牛，思量，思量。」他从椅子上起来，踮着脚穿过房间走到写字台前。吸墨纸垫旁边躺着一把印度匕首；维维什夫人拿它当裁纸刀。冈布里尔拾起它，比划了几个剑势。「拇指压剑刃，」他说，「向上撩击。预备。直刺。到剑柄，没身而入。匕首到剑尖时」——他把剑刃在指间抽过一遭——「待到剑柄，已是爱抚。嗤——溜。」他放下刀，在壁炉上方镜子前对自己做了个鬼脸，回到椅子上。
+「『这本迷人的小书。』……《苏格兰人报》。『这堆淫秽、诽谤和错误心理学的大杂烩。』……《达灵顿回声报》。『冈布里尔先生的堂弟是圣方济各·沙勿略，他的表弟是罗切斯特伯爵，他的三表弟是多愁善感者，四表弟是大卫·休谟。』……《宫廷杂志》。」冈布里尔已经腻了这个玩笑。「『当我思量我的光阴如何虚掷』，」他接着说，「当我思量！……Herr Jesu（主耶稣啊），尼默奈因小姐从前总在紧要关头这么喊。思量吧，亲爱的母牛，思量。现在不是长草的时节。思量吧，亲爱的母牛，思量，思量。」他从椅子上起来，踮着脚穿过房间走到写字台前。吸墨纸垫旁边躺着一把印度匕首；维维什夫人拿它当裁纸刀。冈布里尔拾起它，比划了几个剑势。「拇指压剑刃，」他说，「向上撩击。预备。直刺。到剑柄，没身而入。匕首到剑尖时」——他把剑刃在指间抽过一遭——「待到剑柄，已是爱抚。嗤——溜。」他放下刀，在壁炉上方镜子前对自己做了个鬼脸，回到椅子上。
 
 ===Original===
 At seven o’clock Mrs. Viveash woke up. She shook her head to feel if the pain were still rolling about loose inside her skull.
@@ -406,7 +406,7 @@ The Green Park remained solitary and remote under the moon. “Wasted on us,” 
 ===Original===
 Mr. Mercaptan, it seemed, had left London. His housekeeper had a long story to tell. A regular Bolshevik had come yesterday, pushing in. And she had heard him shouting at Mr. Mercaptan in his own room. And then, luckily, a lady had come and the Bolshevik had gone away again. And this morning Mr. Mercaptan had decided, quite sudden like, to go away for two or three days. And it wouldn’t surprise her at all if it had something to do with that horrible Bolshevik fellow. Though of course Master Paster hadn’t said anything about it. Still, as she’d known him when he was so high and seen him grow up like, she thought she could say she knew him well enough to guess why he did things. It was only brutally that they contrived to tear themselves away.
 ===Chinese===
-默卡普坦先生，看样子，已经离开了伦敦。他的女管家有一大篇故事好讲。昨天来了个不折不扣的布尔什维克，硬挤了进来。她还听见他在默卡普坦先生自己房间里冲他嚷嚷。后来幸亏来了位太太，那布尔什维克又走了。今儿早上，默卡普坦先生突然心血来潮，决定出门两三天。要说同那个可怕的布尔什维克家伙没关系，她才不信呢。虽然帕斯特少爷自然一个字也没提。不过呢，她从他这么高就看着长大，她想她可以说，她够熟他，猜得出他做事的缘由。好说歹说，他们才恋恋不舍地脱身。
+默卡普坦先生，看样子，已经离开了伦敦。他的女管家有一大篇故事好讲。昨天来了个不折不扣的布尔什维克，硬挤了进来。她还听见他在默卡普坦先生自己房间里冲他嚷嚷。后来幸亏来了位太太，那布尔什维克又走了。今儿早上，默卡普坦先生突然心血来潮，决定出门两三天。要说同那个可怕的布尔什维克家伙没关系，她才不信呢。虽然帕斯特少爷自然一个字也没提。不过呢，她从他这么高就看着长大，她想她可以说，她够熟他，猜得出他做事的缘由。他们只得狠下心硬打断她，才好不容易脱了身。
 
 ===Original===
 Secure, meanwhile, behind a whole troop of butlers and footmen, Mr. Mercaptan was dining comfortably at Oxhanger with the most faithful of his friends and admirers, Mrs. Speegle. It was to Mrs. Speegle that he had dedicated his coruscating little “Loves of the Pachyderms”; for Mrs. Speegle it was who had suggested, casually one day at luncheon, that the human race ought to be classified in two main species﻿—the Pachyderms, and those whose skin, like her own, like Mr. Mercaptan’s and a few others’, was fine and “responsive,” as Mr. Mercaptan himself put it, “to all caresses, including those of pure reason.” Mr. Mercaptan had taken the casual hint and had developed it, richly. The barbarous Pachyderms he divided up into a number of subspecies: steatocephali, acephali, theolaters, industrious Judæorhynci﻿—busy, compact and hard as dung-beetles﻿—Peabodies, Russians and so on. It was all very witty and delicately savage. Mr. Mercaptan had a standing invitation at Oxhanger. With dangerous pachyderms like Lypiatt ranging loose about the town, he thought it best to avail himself of it. Mrs. Speegle, he knew, would be delighted to see him. And indeed she was. He arrived just at lunchtime. Mrs. Speegle and Maisie Furlonger were already at the fish.
@@ -523,14 +523,14 @@ Well, really.﻿ ﻿… Gumbril felt positively indignant; not jealous, but as
 
 「他心碎啦。」维维什夫人解释道。
 
-「啊，货真价实的柏拉图式狗崽子？」科尔曼发出他人工的魔鬼之笑。
+「啊，货真价实的柏拉图式轻薄客？」科尔曼发出他人工的魔鬼之笑。
 
 「说得一点不错。」冈布里尔阴着脸说。
 
 ===Original===
 Relieved by the shutting of the door from her immediate embarrassment, Rosie threw back a corner of the counterpane and extruded her head, one arm and the shoulder with the mole on it. She looked about her, opening her slanting eyes as wide as she could. She listened with parted lips to the voices that came, muffled now, through the door. It seemed to her as though she were waking up; as though now, for the first time, she were hearing that shattering laugh, were looking now for the first time on these blank, white walls and the one lovely and horrifying picture. Where was she? What did it all mean? Rosie put her hand to her forehead, tried to think. Her thinking was always a series of pictures; one after another the pictures swam up before her eyes, melted again in an instant.
 ===Chinese===
-门一关，眼前的窘迫解除了，罗茜掀开被子一角，探出头、一条胳膊和那颗长痣的肩膀。她四下张望，把斜眼睁到最大。她张着嘴听门外此刻变得模糊的人声。她恍如刚从梦里醒来；仿佛此刻才头一听见那震裂的笑声，才头一回看见这些空白的白墙和那幅又可爱又骇人的画。这是哪儿？这一切都是什么意思？罗茜把手按在额头上，努力想。她的想总是一连串画面；一幅接一幅，画面在她眼前浮起，转瞬又融化。
+门一关，眼前的窘迫解除了，罗茜掀开被子一角，探出头、一条胳膊和那颗长痣的肩膀。她四下张望，把斜眼睁到最大。她张着嘴听门外此刻变得模糊的人声。她恍如刚从梦里醒来；仿佛此刻才头一回听见那震裂的笑声，才头一回看见这些空白的白墙和那幅又可爱又骇人的画。这是哪儿？这一切都是什么意思？罗茜把手按在额头上，努力想。她的想总是一连串画面；一幅接一幅，画面在她眼前浮起，转瞬又融化。
 
 ===Original===
 Her mother taking off her pince-nez to wipe them﻿—and at once her eyes were tremulous and vague and helpless. “You should always let the gentleman get over the stile first,” she said, and put on her glasses again. Behind the glasses her eyes immediately became clear, piercing, steady and efficient. Rather formidable eyes. They had seen Rosie getting over the stile in front of Willie Hoskyns, and there was too much leg.
@@ -587,7 +587,7 @@ And now the Cossack, covered with blood. He, too, might read aloud from the *Hib
 
 「不。」科尔曼摇摇头。「你们也许在吃最后的晚餐。可我这儿同抹大拉的马利亚有个约会。」
 
-「哦，有位女士，」维维什说，「那你怎么不早说？」
+「哦，有位女士，」维维什夫人说，「那你怎么不早说？」
 
 「这个嘛，既然我把门敞着，」科尔曼说，「我想就没有必要了。」
 
@@ -610,7 +610,7 @@ Rosie would have given anything in the world to be back again in Bloxam Gardens.
 
 「那可太好了，」科尔曼宣布，「一切合乎该然，一切不出我所料。」他在榻上挨她坐下。「说真的，」他赞叹道，「多精致的腿！」
 
-罗茜肯拿世上的一切换回布洛克瑟姆花园。哪怕詹姆斯一辈子活在书堆里。……世上的一切。
+罗茜肯拿世上的一切换回布洛克萨姆花园。哪怕詹姆斯一辈子活在书堆里。……世上的一切。
 
 ===Original===
 “This time,” said Mrs. Viveash, “we simply must go through Piccadilly Circus.”
@@ -894,7 +894,7 @@ Gumbril Senior wouldn’t explain. He just ignored his son’s question and bega
 ===Chinese===
 「等我们吃完，」小冈布里尔嘴里塞得满满的，「你务必给迈拉看看你的伦敦模型。她会迷死的——只可惜没有电动天空招牌。」
 
-他父亲顿时窘极了。「我看它不会让维维什太太多感兴趣。」他说。
+他父亲顿时窘极了。「我看它不会让维维什夫人多感兴趣。」他说。
 
 「哦，会的。真的。」她声明。
 

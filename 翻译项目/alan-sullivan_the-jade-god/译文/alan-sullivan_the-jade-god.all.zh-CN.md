@@ -208,7 +208,7 @@ Derrick, a tall young man with restless eyes, nodded casually. He did not seem m
 
 “午安，先生。”他说。“我和同事刚好做完我们的工作，您听了会高兴：一切都完好无恙。请您放心，您的利益已经照看得妥妥帖帖。”
 
-德里克是个高个子年轻人，一双不安分的眼睛，随随便便点了点头。他像是没怎么被打动，正忙着对书房来一番飞快的审视。温润的护壁板、大大的壁炉、宽宽的橡木厚板地面，那张气派可亲的大书桌，还有通向平整草坪的落地窗，一同给这间屋子笼上一层又安适又亲切的空气。他觉得自己在这里写得出生东西来。于是他满意地点了点头。
+德里克是个高个子年轻人，一双不安分的眼睛，随随便便点了点头。他像是没怎么被打动，正忙着对书房来一番飞快的审视。温润的护壁板、大大的壁炉、宽宽的橡木厚板地面，那张气派可亲的大书桌，还有通向平整草坪的落地窗，一同给这间屋子笼上一层又安适又亲切的空气。他觉得自己在这里写得出好东西来。于是他满意地点了点头。
 
 ===Original===
 “Thanks very much, but I think you’d better see Miss Derrick about these things.”
@@ -248,7 +248,7 @@ He looked about, almost as though he saw something more than pictures and furnit
 ===Chinese===
 “问了，我还正要同你说那个女仆。你留意她了没有？”
 
-“当然；谁能不给她迷住？头一回来的时候，她就把弄得我神魂颠倒。”他笑了。“你要她吗？”
+“当然；谁能不给她迷住？头一回来的时候，她就把我迷得神魂颠倒。”他笑了。“你要她吗？”
 
 “亲爱的杰克（Jack），这问题得倒过来问。你偏要租一座离哪儿都有两英里的房子，那么头一件要定的，是你要雇的仆人要不要你。至于这一个，我说不准。她叫我身上发毛。”
 
@@ -272,7 +272,7 @@ Her brows wrinkled. “I’m glad you admit that at the very start. You were tir
 “I do,” grinned Derrick, “but I’d never have fallen had I not a very competent sister who I knew would save the situation. You’re quite right, Edith; I really can’t afford it, but the place was dirt cheap.”
 
 ===Chinese===
-“我真说不上来，”他缓缓地说，“可我就是看中，这一点毫无疑问。这宅子的其余部分，都是料得到的样子；唯独这间屋子，唔，我对它动了特别的欢喜，于是就有了今天。一个寻常人能拿出的理由，也就到这一步了。凭这地方给我的感觉，我在这里做得出生东西。”
+“我真说不上来，”他缓缓地说，“可我就是看中，这一点毫无疑问。这宅子的其余部分，都是料得到的样子；唯独这间屋子，唔，我对它动了特别的欢喜，于是就有了今天。一个寻常人能拿出的理由，也就到这一步了。凭这地方给我的感觉，我在这里写得出好东西。”
 
 她带着好奇的兴味检视这间书房。舒适吗？是的。像个干活的屋子吗？是的。一间男人的屋子，屋里没有一样东西不是全然住得惯的。角落的书柜里有几本书；几幅好版画，框子配得同墙壁相谐；那张又大又平的书桌，中央蒙着皮子，深色红木的边缘透出长久而细心的使用；几张皮面的椅子，男人的椅子，宽大而诱人；大大的壁炉嵌在暗色的橡木框子里；主宰这一切的，是那幅油画像，一双沉静的棕色眼睛从画上望出来，那一望既夺目，又沉思。
 
@@ -446,7 +446,7 @@ Mr. Thursby nodded complacently. “That’s so! I picked up the place just at 
 
 瑟斯比先生得意地点头。“正是！这宅子我照当时的样子整个儿接的手，屋里东西差不多全在。我们坐汽车路过，同你哥哥一个样，看见招帖，动了心，第二天就买下了。看准了想要的东西，我不爱在价钱上磨牙。”
 
-“再说，仆人我们也是照原来的样子一并接的。”他妻子插嘴道。“唯一的麻烦是，她们「照原样」得太厉害；事实上，除了珀金斯，个个都这样。”
+“再说，仆人我们也是照原来的样子一并接的。”他妻子插嘴道。“唯一的麻烦是，她们‘照原样’得太厉害；事实上，除了珀金斯，个个都这样。”
 
 ===Original===
 “Really,” said Edith.
@@ -752,7 +752,7 @@ The door opened as he spoke, and Perkins came in with the tray. The two glanced 
 ===Chinese===
 “我正是这个感觉。还有，杰克，我一心盼它正合你的心意。”
 
-“完全合。这我早就知道——只要你嫌它不够热闹、太偏僻。这一层我有点心虚。左近总有些对路的人家吧，米莉森特家又住得不远。那个女仆，你打听到什么称心的结果没有？”
+“完全合。这我早就知道——只要你不嫌它太冷清、太偏僻。这一层我有点心虚。左近总有些对路的人家吧，米莉森特家又住得不远。那个女仆，你打听到什么称心的结果没有？”
 
 “打听到了，”她缓缓地说，“瑟斯比太太的说法是：她极能干、靠得住，兴许还愿意一个人担起全部活计。所以只要她肯留，我就想留下她。”
 
@@ -784,7 +784,7 @@ He laughed. “Hanged if I know yet; something in the air. Probably it’s only 
 
 “她是个什么样的人？像她丈夫？”
 
-“我看像。眼界有限，你知道，可不摆架子，而且看得出非常诚实。她亲口说，珀金斯弄得她觉得自己像个闯进来的外人，对你们就会两样。她说，我们比他们更配山毛榉山庄。这话听着叫人有点心酸。”
+“我看像。眼界有限，你知道，可不摆架子，而且看得出非常诚实。她亲口说，珀金斯弄得她觉得自己像个闯进来的外人，对我们就会两样。她说，我们比他们更配山毛榉山庄。这话听着叫人有点心酸。”
 
 ===Original===
 He put down his cup. “I can easily imagine that. The people who modernized Beech Lodge are our own sort and have a good deal in common with us. For instance, when the Thursbys picked up the place I don’t believe they were meant to, or expected. It’s different now. We were. I knew that as soon as I stepped into the hall.”
@@ -980,7 +980,7 @@ This announcement was made with such calmness that Miss Derrick found herself fo
 ===Chinese===
 “我一向留着的，太太。”她平静地说。
 
-伊迪丝瞪着她。“为什么「一向」？我不大明白。”
+伊迪丝瞪着她。“为什么‘一向’？我不大明白。”
 
 “我是来伺候米莉森特太太的，还有”——说到这里，又浮起一丝笑的影子——“我连瑟斯比太太那儿都留了下来，如今也十分愿意陪你们。人来人往，可什么都不曾真的变过。”
 
@@ -1106,7 +1106,7 @@ Miss Derrick pulled herself together. “Well, Perkins, perhaps you’re quite r
 
 珀金斯又做了那个同样轻微而含糊的手势。“说了那话，我抱歉，太太；那是我糊涂。那不过是我的想头，不作数的。兴许是我填补空空时辰的法子；有时候，我说话不加思索。您吓了我一跳，因为瑟斯比太太从没问过我这样的话。”
 
-德里克小姐定住神。“好吧，珀金斯，兴许你全然是对的，这实在无关紧要。我想，是这座古怪的宅子，加上还没安顿下来的那点感觉，叫人对种种事都起了好奇。你用完茶，请上楼来，我带你看看被褥家什。还有，望你凡事帮衬着点儿，让宅子里的事顺顺当当，看在德里克先生写作的份上。顶要紧的，是尽量别去搅扰他。还有，”她和气地添了一句，“可别再拿什么「从来不曾独自一个」的想头，去填你的脑子了。”
+德里克小姐定住神。“好吧，珀金斯，兴许你全然是对的，这实在无关紧要。我想，是这座古怪的宅子，加上还没安顿下来的那点感觉，叫人对种种事都起了好奇。你用完茶，请上楼来，我带你看看被褥家什。还有，望你凡事帮衬着点儿，让宅子里的事顺顺当当，看在德里克先生写作的份上。顶要紧的，是尽量别去搅扰他。还有，”她和气地添了一句，“可别再拿什么‘从来不曾独自一个’的想头，去填你的脑子了。”
 
 ## II Perkins / 第二章 珀金斯
 
@@ -1300,7 +1300,7 @@ He did not answer, beginning now to perceive why he had been led to this isolate
 ===Chinese===
 “这个你怎么知道的？”
 
-“因为她叮嘱我别孤单，说得人好像真能不孤单似的。她觉得我有点疯癫——所以才当真信了，我甘愿守在这儿，不讨高工钱。”
+“因为她叮嘱我别孤单，说得人好像真能孤单似的。她觉得我有点疯癫——所以才当真信了，我甘愿守在这儿，不讨高工钱。”
 
 他没有作声，此刻才开始明白，自己何以被引到这个僻远的地方来。米莉森特居高临下地凝视着他，他相信从那画框里正发出一缕细弱的求助之声——抑或是求复仇？——米莉森特，他的性命被那样猝然掐灭——米莉森特，死前曾满怀恐惧。怕的是什么呢？
 
@@ -1364,7 +1364,7 @@ A knock sounded at the door.
 “If you please, sir, the inventory men would like to come in for a moment.” The impassive mask had fallen over her face again.
 
 ===Chinese===
-德里克凝视着画像，面容因一种并非全是惊异的什么而变了样。这一切都不真切，却又真切无比。最教他吃惊的是，他竟这样轻易地被准许踏入这片「无人之境」——在那里，神秘像一个披斗篷的身影，在悲剧的暗影间穿行。这里有多少东西？其中多少又是他自己的幻想？真正的米莉森特是谁——那个人里头的人，那个死前满怀恐惧的人？米莉森特是怎样死的，又为什么死？邪恶可是取得了肉身，像幽灵从未知中现身，在他坐着的地方把他屠戮了？德里克想象着他缩回椅中、双目暴突的样子，而某样东西越逼越近，越逼越近。然后——
+德里克凝视着画像，面容因一种并非全是惊异的什么而变了样。这一切都不真切，却又真切无比。最教他吃惊的是，他竟这样轻易地被准许踏入这片“无人之境”——在那里，神秘像一个披斗篷的身影，在悲剧的暗影间穿行。这里有多少东西？其中多少又是他自己的幻想？真正的米莉森特是谁——那个人里头的人，那个死前满怀恐惧的人？米莉森特是怎样死的，又为什么死？邪恶可是取得了肉身，像幽灵从未知中现身，在他坐着的地方把他屠戮了？德里克想象着他缩回椅中、双目暴突的样子，而某样东西越逼越近，越逼越近。然后——
 
 门上响起一记叩门声。
 
@@ -1534,9 +1534,9 @@ He shook his head. “You’re anything but that. What else is the matter?”
 ===Chinese===
 “你的心思为什么叫你发慌？”他试探着问。
 
-“我不知道。这是我的愚蠢，为这点事就受影响，我真骂自己是傻瓜。可笑的是，杰克，我竟渐渐开始觉得，自己对某个什么东西——我说不清是什么——浅薄得很。家务运转得顺顺当当，珀金斯是件宝贝；有时有点凉飕飕的，却是我用过的顶好的仆人。事情仿佛凭她一念就自动办妥。我凭什么觉得浅薄呢？”
+“我不知道。这是我的愚蠢，为这点事就受影响，我真骂自己是傻瓜。可笑的是，杰克，我竟渐渐开始觉得，自己对某个什么东西——我说不清是什么——显得多余得很。家务运转得顺顺当当，珀金斯是件宝贝；有时有点凉飕飕的，却是我用过的顶好的仆人。事情仿佛凭她一念就自动办妥。我凭什么觉得自己多余呢？”
 
-他摇了摇头。“你同浅薄毫不沾边。还有别的事吗？”
+他摇了摇头。“你同多余毫不沾边。还有别的事吗？”
 
 “什么也没有，可是——”她不安地站起身，一侧身坐上了书桌的一角，紧挨着那块黯淡的污渍。可那污迹没有音信给她。“要是你明明白白说一句，我们租下山毛榉山庄没有租错，我心里就会松快许多。我这是不是傻？这里样样俱全，当家主妇想要什么有什么，可是——”
 
@@ -1726,7 +1726,7 @@ Even as he spoke there came to him the refutation of his own words. Millicent si
 “I don’t want you to say what you don’t believe in the hope of stiffening me, but I’d be glad if you’d help to prevent my believing it, too. I don’t want to, and I don’t intend to. I’m tremendously in earnest about all this. The reason is that I know I haven’t got the right kind of mental machinery. It would break me all up, while on the contrary it is perfectly natural for you. All I want to do is to carry on here in the ordinary way and make it as easy as possible for you to work. That’s a woman’s job, Jack, and I’m satisfied with it and don’t want to go beyond it. If there’s anything that you’re forced to tell me, well, tell me, but don’t do any more. All this may sound rather hysterical, but it isn’t; and it’s because I know myself better than I begin to think I know you, even after all these years. So don’t try me more than you can avoid.”
 
 ===Chinese===
-“这里什么也没有。”他急忙分辩，“只有我们自己。忘掉我说的话吧。我不过是把梦说出了声。这是苏格兰人所谓的「瞎念叨」（havering）。”
+“这里什么也没有。”他急忙分辩，“只有我们自己。忘掉我说的话吧。我不过是把梦说出了声。这是苏格兰人所谓的‘瞎念叨’（havering）。”
 
 话音未落，驳斥他这番话的东西就到了。头顶的画布上，米莉森特示意了他的不以为然；四下寂静里刺人的低语，宣告他背弃了自己真实的信念。抗议在他唇上消散了，伊迪丝锐利地看着他。
 
@@ -1834,7 +1834,7 @@ Derrick followed her with his eyes but said nothing. When he was alone, he seate
 “What have you absorbed?” murmured Derrick, half aloud. “What is it you would tell me? You suffered here death and the fear that was perhaps worse than death, but why did you pay the price?” He began to write unconsciously, capturing the words as they came; strange words, unlinked with anything that had gone before, but pregnant with clouded suggestion. “You believed as I do that we are not the masters of things, but that each of us builds up around him invisible towers of influence, by which in time we are dominated. We store the air with records that the air cannot discard or obliterate, eloquent—yet having no voice; strong—yet casting no shadow. And behind it all are Things. We cry for them as children, and when the end comes it is hard to let them go.”
 
 ===Chinese===
-“你吸进了什么？”德里克半出声地喃喃道。“你想告诉我的是什么？你在这里受了死，也受了那也许比死更可怕的惧怕；可你为什么付出这个代价？”他不知不觉写了起来，把涌到笔下的字句一一捉住；是些古怪的字句，同先前写下的一切都不相连，却孕育着朦胧的暗示。“你同我一样相信：我们并不是万物的主人；我们每一个人，都在自己四围筑起一座座看不见的影响之塔，到头来，我们反被这些塔主宰。我们把种种印记存进空气，空气甩它们不掉，也抹它们不掉；它们能言——却没有声音；有力量——却不投影子。而这一切的背后，是那些「物」。我们像孩子似的朝它们哭喊；到末日来临，要撒手放它们走，就难了。”
+“你吸进了什么？”德里克半出声地喃喃道。“你想告诉我的是什么？你在这里受了死，也受了那也许比死更可怕的惧怕；可你为什么付出这个代价？”他不知不觉写了起来，把涌到笔下的字句一一捉住；是些古怪的字句，同先前写下的一切都不相连，却孕育着朦胧的暗示。“你同我一样相信：我们并不是万物的主人；我们每一个人，都在自己四围筑起一座座看不见的影响之塔，到头来，我们反被这些塔主宰。我们把种种印记存进空气，空气甩它们不掉，也抹它们不掉；它们能言——却没有声音；有力量——却不投影子。而这一切的背后，是那些‘物’。我们像孩子似的朝它们哭喊；到末日来临，要撒手放它们走，就难了。”
 
 ===Original===
 He was staring, puzzled, at what he had written, when Perkins came in, her face grave.
@@ -2045,7 +2045,7 @@ The man glanced at him with a sort of awkward interest. He hesitated a little, a
 “I can’t say much more than that things kind of hinted at it, sir, and kept on hinting till they made me uncomfortable. There wasn’t any special reason I know of. I was doing well enough, trading up the Irrawaddy, when something began to get at me to come back, and it kept on till I started for Rangoon. It stayed with me, hustling me along, and I felt I didn’t even want to go and look up my sister; but I did, and the same feeling lifted me out of their farm in Alberta. Up till about two months ago I believed I wasn’t wanted here; then I knew I was wanted for something.” He frowned to himself at this, as though he hardly expected to be either understood or taken seriously. “Maybe I was a fool to come,” he added, “but in a way it wasn’t left to me to decide. It’s the first time I ever struck anything like that. It was like jungle-fever without the fever.”
 
 ===Chinese===
-“这是怎么回事，马丁——要是你讲得上来：你在世界的那一头待了两年，怎么我来了不出一个星期，你也在这儿冒出来了？这两年里活路一直空着，可这职位——你的旧职——一空出来，你也就到了。”
+“这是怎么回事，马丁——要是你讲得上来：你在世界的那一头待了两年，怎么我来了不出一个星期，你也在这儿冒出来了？这两年里一直没有空缺，可这职位——你的旧职——一空出来，你也就到了。”
 
 马丁挠了挠头，像是当真纳闷。
 
@@ -2191,7 +2191,7 @@ The scrutiny lasted but a few seconds. The gardener was back in his seat when De
 ===Chinese===
 德里克点点头，像是满意了。“同我在别处听到的几乎一字不差。”他坐了片刻，陷入沉思。“你在原地等一等，马丁。定夺之前，我要同德里克小姐说句话。”
 
-他出去了。马丁在椅子边上欠身坐着，尖起耳朵听那远去的脚步声，听见楼梯上一声吱呀，便警惕地四下扫了一眼。随后他站起来，踮着脚溜到门边，把耳朵贴上钥匙孔。确信万无一失了，他无声无息地爬过地板，路过画像时朝它投去一瞥，直挺挺地停在大书桌旁。到了这里，他的两只手忙碌到了极点，粗手指飞快地抚过雕花的桌框，像盲人的手指。有一处地方他摸索得格外用心，每几秒钟就把那颗大脑袋朝门口转一次，全身上下绷到了神经的极处。他背对着落地窗，灯把他巨人似的影子投上天花板，那变了形的影子瑟瑟颤动，像一个蹲踞的巨人的影子。
+他出去了。马丁在椅子边上欠身坐着，尖起耳朵听那远去的脚步声，听见楼梯上一声吱呀，便警惕地四下扫了一眼。随后他站起来，踮着脚溜到门边，把耳朵贴上钥匙孔。确信万无一失了，他无声无息地溜过地板，路过画像时朝它投去一瞥，直挺挺地停在大书桌旁。到了这里，他的两只手忙碌到了极点，粗手指飞快地抚过雕花的桌框，像盲人的手指。有一处地方他摸索得格外用心，每几秒钟就把那颗大脑袋朝门口转一次，全身上下绷到了神经的极处。他背对着落地窗，灯把他巨人似的影子投上天花板，那变了形的影子瑟瑟颤动，像一个蹲踞的巨人的影子。
 
 可从窗子那里，另一双眼睛正注视着这出无声的戏。离地约五英尺高处，帘子又一次微微分开了；从不久前还悬着马丁那张威吓面具的缝隙里，德里克此刻把一举一动都看在眼里。这正是他寻求的，这个机会；可是什么把他引到这个有利位置的，他说不上来。他记起了那扇窗没有闩。他相信帘子能保他不被人发现，因为他确信，他那位奇怪的来客是来住的，不是来偷的。趁马丁自以为无人看见时观察马丁——知识也许就藏在这个方向。可马丁此刻寻的是什么？
 
@@ -2257,7 +2257,7 @@ He said this without any seeming thought of the inference Derrick must draw, an 
 
 “随时都成。”马丁捻着帽子。“今晚我能不能就睡在小屋里，先生？我的包袱还在外头呢。”
 
-他说这话时，似乎全然想不到德里克必然要生的那层推想；而那层推想，德里克正巴不得一把抓住。活路还没拿稳，何必先带着包袱来？可是也许——这里有一条音信从细板的墙壁间飘了进来——也许马丁得到这份活路，本是早已安排好的，而这人又以某种古怪的方式知觉着这一点。再说，他凭什么要同他的包袱分开呢？便是睡在树篱底下，他也会枕着它睡。
+他说这话时，似乎全然想不到德里克必然要生的那层推想；而那层推想，德里克正巴不得一把抓住。活路还没拿稳，何必先带着包袱来？可是也许——这里有一条音信从护壁板间飘了进来——也许马丁得到这份活路，本是早已安排好的，而这人又以某种古怪的方式知觉着这一点。再说，他凭什么要同他的包袱分开呢？便是睡在树篱底下，他也会枕着它睡。
 
 ===Original===
 Derrick felt in his pocket. “Perhaps you’d better stop in the village tonight, and clean up the cottage tomorrow. It must be cold and damp. Got enough money?”
@@ -2273,7 +2273,7 @@ He rang the bell, Martin standing motionless, a baffling expression on his face.
 
 马丁咧出一个歪斜的笑。“够，先生，我有钱。不过您不介意的话，潮就潮吧，我豁出去了。那对我算不得什么。”
 
-“也好，随它去，到明天你再搬进去。十点钟我来见你。”
+“不，还是按我说的，等到明天你再搬进去。十点钟我来见你。”
 
 他按了铃。马丁一动不动地立着，脸上是一副费解的表情。他来要的东西已经到手，却仍旧显得不安、不餍足。随后珀金斯像个蜡黄的鬼魂走了进来；德里克望着这两个人，体验到一种全新的感觉：他们并肩立着，山毛榉山庄的仆役班底，这宅子秘密的保管人。横在他们两人之间的，是他追索的那样东西——或者说，追索他的那样东西。他们彼此不看一眼，只等着，沉默着，冷漠着，隔膜着。他不禁想：头一个打破这层异常平静的，将会是什么？这平静深得已经带上了凶兆。可那会按它注定的轮次来的。
 
@@ -2303,7 +2303,7 @@ The door closed, and he looked instinctively at the portrait as though to ask wh
 
 马丁的眼皮颤了颤，人却没有动。
 
-“那么眼下，马丁，你只管外面的活。好了，你们去吧。”
+“那么眼下，马丁，你只管外面的活。好了，你可以走了。”
 
 那人含糊地道了晚安，又行了先前那个笨拙的礼，迈步进了门厅（hall）。他没有看那女人一眼，她也没有看他。德里克的眼睛微微眯了起来。
 
@@ -3009,7 +3009,7 @@ Against it he put the girl’s coming. She had not known what manner of person s
 
 ===Chinese===
 那天深夜，德里克还坐在书房里，连用功的样子也不装。山毛榉山庄已沉入全然的寂静，炉火塌得低低的。他满脑子都是下午那位来客，她的到来给他四周的一切添了新的意义。此刻他更清楚地看出，走这一趟对她是多大的付出。他觉出她那股能感染人的勇气，觉出她青春的动人，而最要紧的是这个事实：对她，也同样有什么从无穷深处低语过。她多么鲜活，多么善解人意！
-他还琢磨着她带走了怎样的印象。他说得太多了，还是太少了？同一个是被害者的女儿说话——她坐在父亲的书房里，坐在父亲的画像下——而他又把复仇者的职分揽上自身，他是不是走得太远、太快了？琴·米莉森特当时必定还在同深重而重被唤醒的情感挣扎，她除了认可，还能有别的做法吗？他是不是显得做作、自以为是、迂腐？是不是自作主张得过了头？这些问题折磨着他。
+他还琢磨着她带走了怎样的印象。他说得太多了，还是太少了？同一位被害者的女儿说话——她坐在父亲的书房里，坐在父亲的画像下——而他又把复仇者的职分揽上自身，他是不是走得太远、太快了？琴·米莉森特当时必定还在同深重而重被唤醒的情感挣扎，她除了认可，还能有别的做法吗？他是不是显得做作、自以为是、迂腐？是不是自作主张得过了头？这些问题折磨着他。
 而在另一头，他摆上的是姑娘的来访。她并不知道等着她的会是怎样一个人，却甘冒着丧亲之痛的重新翻起，打定主意尽己所能，别叫旁人再遭悲剧。这个念头在他心里越长越大，直到反过来，他又认出这桩奇事里的一个新因素。他原本渴望的，是若能做到，便回应死者那无声的祈愿；可如今除此之外，又添了一阵护卫米莉森特身后之人的心意。他明白了，方才同琴·米莉森特交谈时，给他注入生气的正是这个。而她已答应相助。他心神不定地站起身，把灯捻低，走到落地窗前，凝望外面月光泼洒的草坪。今夜如此切近的米莉森特，从前该有多少次也这样凝望？那邪恶之物到来的那一夜，也许正是这样一个夜晚，强悍而无情。可它从何处来，又是怎样来的？
 
 ===Original===
@@ -3058,7 +3058,7 @@ The sergeant, a large, ruddy-faced, cylindrical man, greeted him with undisguise
 
 ===Chinese===
 
-班伯利村（Bamberley）坐落在离山毛榉山庄（Beech Lodge）约两英里的地方，是一窝家园似的屋舍，拢在萨塞克斯（Sussex）丘陵的一道褶皱里。它离哪条大路都远，茅草的屋顶和歪歪扭扭的鹅卵石街巷，侥幸逃过了「进步」那根败兴的手指。事实上，在村中年纪最老的住户的记忆里，它一向就是这副模样。一片村中草坪，一路之隔便是牲口市场的围栏，栏里的牲口挤挤挨挨簇在草场上；一家东歪西斜的酒馆，风紧的时候，悬着的招牌伊呀作响，响得欢畅；几间小铺子；大约百来座村舍；还有十来栋更气派的屋子，以村民会馆为首——再往外，便是环抱的群山了：天鹅绒似的，棕黄而开阔，缀着一块块不规整的树丛，目力所及，星罗棋布全是农舍与谷仓。
+班伯利村（Bamberley）坐落在离山毛榉山庄（Beech Lodge）约两英里的地方，是一窝家园似的屋舍，拢在萨塞克斯（Sussex）丘陵的一道褶皱里。它离哪条大路都远，茅草的屋顶和歪歪扭扭的鹅卵石街巷，侥幸逃过了“进步”那根败兴的手指。事实上，在村中年纪最老的住户的记忆里，它一向就是这副模样。一片村中草坪，一路之隔便是牲口市场的围栏，栏里的牲口挤挤挨挨簇在草场上；一家东歪西斜的酒馆，风紧的时候，悬着的招牌咿呀作响，响得欢畅；几间小铺子；大约百来座村舍；还有十来栋更气派的屋子，以村民会馆为首——再往外，便是环抱的群山了：天鹅绒似的，棕黄而开阔，缀着一块块不规整的树丛，目力所及，星罗棋布全是农舍与谷仓。
 
 班伯利恰是毗邻四村之中最要紧的一个；于是这一片十足乡野之地的警察总部便设在了这里。那是一栋齐齐整整的砖楼，本地拘留所紧贴其后，立在十字路口上——那路口，便是此地生活里头一等的热闹。
 
@@ -3512,7 +3512,7 @@ The sergeant reflected a moment. “I didn’t make much of what she said then. 
 
 “然后呢？”
 
-巡佐寻思了片刻。“她当时说的话，我没大放在心上。她心绪大乱，语无伦次地说了许久，我看得验尸官（coroner）都巴不得快些问完她。我几乎觉得，她把那神像看得同裁纸刀一般要紧，可她自然正歇斯底里。”
+巡佐寻思了片刻。“她当时说的话，我没大放在心上。她心绪大乱，语无伦次地说了许久，我看验尸官（coroner）都巴不得快些问完她。我几乎觉得，她把那神像看得同裁纸刀一般要紧，可她自然正歇斯底里。”
 
 “也许吧。”德里克喃喃道。“那么据我理解，马丁其实要等随医生回来，才可能见到尸体？”
 
@@ -3590,7 +3590,7 @@ Derrick smiled. “Tell me what the doctor said, sergeant.”
 
 “他的证词也没什么分量。他陈述说，他正在小屋的园子里抽烟，珀金斯跑了进来，衣衫不整，疯婆娘似的喊着说米莉森特先生被人谋害了，而且——”
 
-“她对米莉森特太太用的词，可是「意外」。”德里克插话道。
+“她对米莉森特太太用的词，可是‘意外’。”德里克插话道。
 
 “是的，可这一回不是。她叫马丁尽快去请亨利医生。那时山毛榉山庄没有马，他便一路跑到医生家。其余的部分与珀金斯的证词相合。他还说，那一晚他始终在小屋外面，可以起誓，没有一个人从大路进过园子。”
 
@@ -4207,11 +4207,11 @@ She frowned a little, thinking hard. “There were two that came quite often, mo
 
 “她说的是什么？”德里克尖声插问。
 
-“这正是奇怪的地方：我一个字也听不懂。全是些怪里怪气、水一样绵软的话，句尾尽是「翁」「扬」「英」一类的音。有三四次，她说：「主人，主人。」那指的必定是米莉森特先生，她一片忠心都在他身上。后来陡然停了，仿佛她的脑子游历归来，我便再没有听见什么。今天早晨我细细看了她，她脸上没有一条纹路变过，眼睛同往常一模一样。她分明是梦见了米莉森特先生的死；杰克，这如今是她生命里头一件大事了。她从前就又倔又沉默，米莉森特太太今天也这么说；这样一场惨事，落在她那样一个把自己锁死的天性上，意味着什么，想也想得出。”
+“这正是奇怪的地方：我一个字也听不懂。全是些怪里怪气、水一样绵软的话，句尾尽是‘翁’‘扬’‘英’一类的音。有三四次，她说：‘主人，主人。’那指的必定是米莉森特先生，她一片忠心都在他身上。后来陡然停了，仿佛她的脑子游历归来，我便再没有听见什么。今天早晨我细细看了她，她脸上没有一条纹路变过，眼睛同往常一模一样。她分明是梦见了米莉森特先生的死；杰克，这如今是她生命里头一件大事了。她从前就又倔又沉默，米莉森特太太今天也这么说；这样一场惨事，落在她那样一个把自己锁死的天性上，意味着什么，想也想得出。”
 
 “她用的那些外国字，你一个也想得起来吗？”他随口问道。
 
-她微微蹙起眉头，苦苦地想。“有两个来得顶勤，比别的都多：一个像是「鲁马」（rumah），「桑拜翁」（sambayüng）；另一个像「桑塔里」（santari）。我只能学到这里了。你问这个做什么？”
+她微微蹙起眉头，苦苦地想。“有两个来得顶勤，比别的都多：一个像是‘鲁马’（rumah），‘桑拜翁’（sambayüng）；另一个像‘桑塔里’（santari）。我只能学到这里了。你问这个做什么？”
 
 ===Original===
 “No particular reason, except that I’d like to identify the language.”
@@ -4285,7 +4285,7 @@ She sent him a keen glance, at which he colored in spite of himself.
 “I don’t believe, old boy, you’re quite ready for me to go on yet.”
 
 ===Chinese===
-“是说过。可既然我自己这门亲事张罗无望，我倒挺乐意替别人的婚事瞎操操闲心。这本事往后再许对你有用，杰克。至于珀金斯，我敢说你说得对；再说了，他们倘若真到头来凑成一对，那也决计喜庆不起来，是不是？”
+“是说过。可既然我自己这门亲事张罗无望，我倒挺乐意替别人的婚事瞎操操闲心。这本事往后兴许对你有用，杰克。至于珀金斯，我敢说你说得对；再说了，他们倘若真到头来凑成一对，那也决计喜庆不起来，是不是？”
 
 “对，”他笑道，“喜庆不起来。心事重重的马大（Martha），心里还有什么？”
 
@@ -4490,7 +4490,7 @@ She examined it with delighted and intense interest. “It’s perfectly lovely,
 
 她又惊又喜，兴致浓浓地察看。“可爱极了，杰克。可你到底是打哪儿弄来的？总不会是在班伯利吧？”
 
-“可不是嘛。”他笑道。“这是几分钟前人家送我的礼，我那位付房钱的客人送的——或者说得更准些，是马丁的客人。”
+“当然不是。”他笑道。“这是几分钟前人家送我的礼，我那位付房钱的客人送的——或者说得更准些，是马丁的客人。”
 
 ===Original===
 “What do you mean?”
@@ -4793,7 +4793,7 @@ This time he knew he was observed, for, as he neared the gates, Martin emerged f
 
 这回他知道有人在看他，因为临近大门时，马丁从小屋前面走了出来，碰了碰帽檐。他的脸显出一副古怪的斑驳颜色，透着高度紧张的痕迹，可一触到主人的目光，他便振作起来，摆出平日那副粗声粗气却恭恭敬敬的样子。德里克和气地点了点头。
 
-“喂，马丁，明年那些'希灵登夫人'（Lady Hillingdon）你觉得怎么样？我看你一直在侍弄它们。”
+“喂，马丁，明年那些‘希灵登夫人’（Lady Hillingdon）你觉得怎么样？我看你一直在侍弄它们。”
 
 ===Original===
 “They promise well, sir, but I don’t think so much of the Richmonds.”
@@ -4807,7 +4807,7 @@ This time he knew he was observed, for, as he neared the gates, Martin emerged f
 “I don’t, sir, and that’s a fact!”
 
 ===Chinese===
-“长势有望，先生，不过那些'里士满'（Richmond）我不怎么看得上。”
+“长势有望，先生，不过那些‘里士满’（Richmond）我不怎么看得上。”
 
 “听你这么说，可惜了。为什么呢？”
 
@@ -5373,7 +5373,7 @@ Burke nodded approvingly. “Then you want the grounds guarded?”
 Derrick grinned contentedly. “It would be a bit of a feather in your cap, sergeant, if you could pull this thing off after two years.”
 
 ===Chinese===
-“您可真没漏掉什么，先生，”他这会儿东拉西扯地说。“眼下我能做点什么？”
+“您可真没漏掉什么，先生，”他这会儿慢悠悠地说。“眼下我能做点什么？”
 
 “六点钟，那两个人会到书房里。明面上是布伦特归马丁管——我让马丁替他担着责任——可我疑心实际上恰恰倒过来。照我看，马丁是在布伦特的手心里攥着。到时候会问布伦特，这间屋子可曾让他想起什么跟凶案相干的东西。他多半会装作想起，接着编出一段什么古怪故事，那故事倒也未必全无内容。我料他会想方设法把马丁牵扯进去，而那正是马丁怕成那样的缘故。可与此同时，就布伦特而论，我又不觉得马丁有多要紧。他要的是那尊神像。等见了真家伙，他抵不抵得住那份冲动，我说不上；可他若是抵不住，就该您出场了。到那时，米莉森特案将以一桩盗窃未遂重新开场，我也能出面作证：马丁在窃贼的事上对我撒了谎。眼下我能走到的，就到这里。”
 
@@ -5591,9 +5591,9 @@ Once more the light faded, the tense figure slowly relaxed, the face resumed the
 
 他往口袋里一摸，俯身向前。“他要买的，是这件东西的真身。”他答道，一面把那尊蜡模（wax image）放到书桌上，正对着自己面前。
 
-话音未落，他把它夺了回去。珀金斯爆出一股痉挛性的气力，猛扑上来，一只紧张的手已经攫住那蜡模，双眼骤然烧起疯狂的贪欲。一眨眼间她变了形，成了一只野物，被一股压不住的欲念主宰着，那动作快得像光。她的双手像爪子一样合拢，可指尖刚触到那东西，攥劲便松了——就在那一瞬，她知道它不是真的。她朝德里克送来一瞥，同他从货郎那里得到的、那种受挫而不肯信的怪眼色一模一样；随即瘫回椅子里，抖着，泄了劲。她的目光落在他手里安然无恙的那样东西上，游到主人的画像上，又扫过四壁的细板墙，搜寻着她明知必在近旁的什么。她眼里的饥渴暗了下去，随即又死灰复燃，仿佛叫这一点认知扇旺了，直到她重新几乎成了一个恶魔，被某种驱迫的力量推着，那力量大得可怕。
+话音未落，他把它夺了回去。珀金斯爆出一股痉挛性的气力，猛扑上来，一只紧张的手已经攫住那蜡模，双眼骤然烧起疯狂的贪欲。一眨眼间她变了形，成了一只野物，被一股压不住的欲念主宰着，那动作快得像光。她的双手像爪子一样合拢，可指尖刚触到那东西，攥劲便松了——就在那一瞬，她知道它不是真的。她朝德里克送来一瞥，同他从货郎那里得到的、那种受挫而不肯信的怪眼色一模一样；随即瘫回椅子里，抖着，泄了劲。她的目光落在他手里安然无恙的那样东西上，游到主人的画像上，又扫过四壁的护壁板，搜寻着她明知必在近旁的什么。她眼里的饥渴暗了下去，随即又死灰复燃，仿佛叫这一点认知扇旺了，直到她重新几乎成了一个恶魔，被某种驱迫的力量推着，那力量大得可怕。
 
-光又暗了下去，绷紧的身影慢慢松弛，那张脸恢复了司芬克斯似的、他熟到不能再熟的神情；他面前又是原先那个珀金斯，沉默，神秘，隔膜。她微微发颤，像一场暴风雨刚从她身上刮过；身子软着，等着接踵而来的一切。
+光又暗了下去，绷紧的身影慢慢松弛，那张脸恢复了斯芬克司似的、他熟到不能再熟的神情；他面前又是原先那个珀金斯，沉默，神秘，隔膜。她微微发颤，像一场暴风雨刚从她身上刮过；身子软着，等着接踵而来的一切。
 
 ===Original===
 
@@ -6383,7 +6383,7 @@ At the door came a sudden and violent crash. It had opened without sound, and th
 
 “马丁，”德里克缓缓地说，“这会儿在押了，罪名是同谋杀害米莉森特。”
 
-门口猛地响起一声剧烈的碎裂。门原是无声开着的，珀金斯立在当处，脚边是一摊咖啡杯的残骸。她双手死死绞在一起，嘴唇张着，惨白的脸颊上写满了堕入地狱者的苦楚。她那双此刻睁大直瞪的眼睛，仿佛钉死在虚空上。随后，不显山不水地，她挣回了某种战栗着的知觉。
+门口猛地响起一声剧烈的碎裂。门原是无声开着的，珀金斯立在当处，脚边是一摊咖啡杯的残骸。她双手死死绞在一起，嘴唇张着，惨白的脸颊上写满了堕入地狱者的苦楚。她那双此刻睁大直瞪的眼睛，仿佛钉死在虚空上。随后，不显山不露水地，她挣回了某种战栗着的知觉。
 
 “实在对不住，太太，我叫门口的蹭鞋垫绊了一下。”
 
@@ -7050,7 +7050,7 @@ The affair of that night was tacitly avoided, Edith talking for the most part ab
 
 伊迪丝懂得那么多，却又在某种意义上懂得那么少，这倒算得上一种助力。她神志清明，满心欢喜地指望那场活人画（tableau vivant）会把马丁（Martin）吓得吐出什么话来，把事情做个了断；再加上她举止间日益亲热，这几样合在一起，恰似一副急需的强心剂。琴发觉，自己谈得竟比从前想象中能够谈的畅快得多。她明白，这是因为伊迪丝懂得她心里装着什么，认得出爱情，只是玄虚超凡之事，非她所能领会。而两个姑娘之间的这种差异，倒大大加深了她们的情谊。
 
-那一夜的事，两人心照不宣地避开了，伊迪丝谈的，大半是贴着她自己心口最近的东西。那就是德里克。她对他并无芥蒂，只盼他幸福，她天性中的这份宽厚，深深触动了琴。伊迪丝想当然地认定：她所谓的'活人画'成功也罢、不成功也罢，接下来的一桩大事总要明朗些；她这份怡然自得的笃定，自有一种撩人的效力。名分上的字眼还不曾出口，就被人当作了嫂子看待，这滋味真是奇妙。她还在絮絮说着哥哥，说他的艺术，他的抱负，说他身上那份让她钟爱不已的出人意料，说着说着，山庄的大门已经遥遥在望。
+那一夜的事，两人心照不宣地避开了，伊迪丝谈的，大半是贴着她自己心口最近的东西。那就是德里克。她对他并无芥蒂，只盼他幸福，她天性中的这份宽厚，深深触动了琴。伊迪丝想当然地认定：她所谓的“活人画”成功也罢、不成功也罢，接下来的一桩大事总要明朗些；她这份怡然自得的笃定，自有一种撩人的效力。名分上的字眼还不曾出口，就被人当作了嫂子看待，这滋味真是奇妙。她还在絮絮说着哥哥，说他的艺术，他的抱负，说他身上那份让她钟爱不已的出人意料，说着说着，山庄的大门已经遥遥在望。
 
 ===Original===
 Jean fell silent as they passed the cottage, again untenanted, and the rose-trees that bore the marks of Martin’s skill. She recalled her last visit here, and marveled at its outcome. These familiar windows, this well-known door, and most of all that she would soon meet the blank eyes of Perkins, all moved her profoundly. She came to the house again not as a visitor, or to revive memories of the past, but actually to rebuild that past in such a way as to drag into the open the secret of so many years. It was a crusade on behalf of the dead, a high mission that involved putting aside all else till it be performed. Though the wound in her own heart ached, it must ache till the mission be discharged. And behind that was the whisper of love. It was this thought that enabled her to meet Derrick with a glance of high resolution that he found infinitely inspiring.
@@ -7155,7 +7155,7 @@ He paused, then sent her a glance that gave her renewed fortitude. “Now I’m 
 ===Chinese===
 伊迪丝凑上前去，朝里张望。“明儿我得叫人把这地方好好刷洗干净。太不像话了！”
 
-德里克笑了。“请等一等，总得让我先请教过它再说。”他把那东西取出来，放在灯旁。
+德里克笑了。“先别急，等我开口请你动手再说。”他把那东西取出来，放在灯旁。
 
 “它从前是摆在他另一侧的。”琴的声音平静而安稳。
 
@@ -7440,7 +7440,7 @@ He made no answer, for there was none, but the look on his face gave her a new t
 “No, no”﻿—she was trembling with a great longing to comfort him﻿—“no one has. It was all written, and had to be. I am full of the horror of it, too, but you and all of us were only pawns. Perkins’s life was utterly unhappy, and her death, however terrible, can’t be more so. To me it all seems like some law.”
 
 ===Chinese===
-“没有，如今再不会有什么事了。我在想小屋里的珀金斯，想是我把她派到那儿去的。我但愿没有这么做。上帝啊，我多么但愿没有！”
+“没有，如今再不会有什么事了。我在想小屋里的珀金斯，想是我把她送到那儿去的。我但愿没有这么做。上帝啊，我多么但愿没有！”
 
 “杰克，”她急急地说，“别那么想！亲爱的，别那么想！”
 
@@ -7531,7 +7531,7 @@ He broke off helplessly, locked and twisted his thick fingers together, stared u
 “It was nearly a year before I found out, but when I got back my wife had gone, leaving no word. Then I went mad, too, blaming myself because I had kept her so long in the jungle and she begging me to take her out. Perhaps as I see it now she felt the madness coming on her, but trade was so promising that I hung on. After a while the natives told me about Mr. Millicent, but none of them knew his name, only that he had come from up country, and there were queer stories about him. I started tracing the thing back till I found a priest who told me that an Englishman like him had robbed a temple up in the Mong Hills. Then I sold my stuff and started for Rangoon. There was more of the story there, and I got Mr. Millicent’s address from a clerk in the shipping office. I took the first boat to England, came to Bamberley, and my wife didn’t know me.”
 
 ===Chinese===
-“那您就别去，先生。那不是白人待的地方，白种女人更去不得。人在那儿仿佛不知不觉就疯了，一种缓慢的、悄悄爬行的疯狂，到头来把他们攥住。作怪的就是那片丛林：兰花的香气像女人的胸脯，空气又稠又重，几乎能用刀像切奶酪一样切下来，脚底下是软的，底下尽是正在死去和正在出生的东西。蝴蝶有您的帽子那么大，扑来扑去，像是叫花香熏醉了——我看它们也真是醉了；花儿软得像果浆，可满个地方，没有一样东西比得上一朵「希灵登夫人」（Lady Hillingdon）月季。过了一阵我就觉得，丛林里的人不是疯了就是醉了——这兴许是一回事——他们自己当然不知道。总之，那是八年前，不对，七年前，米莉森特先生（Mr. Millicent）来了。他溯江而上看那地方，他对那一类事情有兴趣。我当时在更上游的地方，等他回程往仰光（Rangoon）去，在我那儿歇了脚，因为旁处没地方可住。那儿出了什么事，我当时并不知道，可是——”
+“那您就别去，先生。那不是白人待的地方，白种女人更去不得。人在那儿仿佛不知不觉就疯了，一种缓慢的、悄悄爬行的疯狂，到头来把他们攥住。作怪的就是那片丛林：兰花的香气像女人的胸脯，空气又稠又重，几乎能用刀像切奶酪一样切下来，脚底下是软的，底下尽是正在死去和正在出生的东西。蝴蝶有您的帽子那么大，扑来扑去，像是叫花香熏醉了——我看它们也真是醉了；花儿软得像果浆，可满个地方，没有一样东西比得上一朵‘希灵登夫人’（Lady Hillingdon）月季。过了一阵我就觉得，丛林里的人不是疯了就是醉了——这兴许是一回事——他们自己当然不知道。总之，那是八年前，不对，七年前，米莉森特先生（Mr. Millicent）来了。他溯江而上看那地方，他对那一类事情有兴趣。我当时在更上游的地方，等他回程往仰光（Rangoon）去，在我那儿歇了脚，因为旁处没地方可住。那儿出了什么事，我当时并不知道，可是——”
 他无助地收住话头，粗大的手指交锁着绞扭在一起，拿不准地望望德里克，又望望布伦特。
 “说下去。”布伦特平静地说。
 “差不多过了一年我才弄明白。等我回去，我妻子已经走了，一句话也没留。这下我也疯了，直怪自己，谁叫我把她那么久留在丛林里，她一次次求我把她带出去。如今回头看，她兴许是觉出那疯狂要临到头上了，可当时买卖那样有起色，我就硬撑着没走。过了些日子，当地人跟我讲起米莉森特先生，可谁也说不上他的名字，只晓得他是从上游内地来的，关于他还有些古怪的传闻。我顺着这条线往回追，直到寻见一位和尚，告诉我有个他这般模样的英国人，在蒙山（the Mong Hills）上盗劫了一座庙。于是我盘掉货色，动身去仰光。在那儿又访出更多的情节，还从船运行的一个职员手里，拿到了米莉森特先生的地址。我搭上开往英国的头一班船，来到班伯利，我妻子却不认得我了。”
@@ -7608,7 +7608,7 @@ Martin pulled himself together. “That’s it,” he said, with a glance almost
 Martin nodded. “I saw that, sir, though you were all in the dark. Then Blunt got here, as I knew he would, and you can guess the rest. Last night, when my woman came into the study and saw things just as they once were, she thought she had waked up again, and I hadn’t time to stop her. My God, Mr. Derrick, did you know what was coming?”
 
 ===Chinese===
-“唉，”那低沉的嗓音接着讲，“我回了缅甸，到那时候，神像被盗的事已经传遍蒙山，没人公开谈论，只在耳语里转来转去，我知道必定还要出别的事。我在那儿遇见了布伦特，他知道我知道底细，便跟上了我。那一节他自己的经历，你们问他，他自会讲给你们听。我后来在美国跟我姐姐住，可自始至终有什么在唤我回这儿来，于是我就急如星火地赶回来了。一踏进那宅子，我立刻就知道，神像还在那儿。”
+“唉，”那低沉的嗓音接着讲，“我回了缅甸，到那时候，神像被盗的事已经传遍蒙山，没人公开谈论，只在耳语里转来转去，我知道必定还要出别的事。我在那儿遇见了布伦特，他知道我知道底细，便跟上了我。那一节他自己的经历，你们问他，他自会讲给你们听。我后来在美国跟我妹妹住，可自始至终有什么在唤我回这儿来，于是我就急如星火地赶回来了。一踏进那宅子，我立刻就知道，神像还在那儿。”
 “等你到了，发现在妻子眼里，你还同从前一样不算什么？”
 马丁振作了一下。“正是这样，”他说，眼里的神色几乎是感激，“连从前那点也不如。等米莉森特小姐（Miss Millicent）进了门，我就知道那件地狱里的东西又使上劲儿了。”
 “我也隐约觉出是这一类的事。”
@@ -7650,7 +7650,7 @@ The voice lifted with a strange domination that brooked no interruption, and the
 
 ===Chinese===
 “嗯，等他把这东西做完——他是用尖砂和几千支小木钻琢那块石头的——他果真把它放进了庙里。这工程费了多久我不知道，只怕不下三十年。随后他稳坐不动，独自微笑，直到和尚们发觉。他们立刻就明白，这东西一旦脱出他们的手，落到谁手里，就要给谁掀起地狱，于是他们日夜看守着，直到一年多以后米莉森特来了。他听说了它；这东西的念头开始在他脑子里使起劲来；长话短说，他买通了一个年轻和尚，带着它脱了身。头一件发生的事，是龙森一天早晨没有醒来，他的脸，变得同玉神一模一样。那和尚再没有人见过。后来不知为了什么，他们把我叫了去，吩咐我出来寻它；不是请求，是吩咐。而我也懂事，知道该去。我费了好几年才寻见马丁。你们要问，我为什么早不撒手，我说不上来，只知道我明白：我身后还会再来一个，然后再来一个，可那些人我只会同他们照一次面。我到了这里，看马丁的脸就知道，神像离此不远。所以如今”——说到这里，他带着君临般的一瞥望住德里克——“这东西必须随我回去。万恶之神就住在它里面，谁留住它，谁就要受诅咒。欢乐要在他那里死绝，恐惧要降临，爱要变成一场恐怖的梦。有神藏在那块石头里，它面前必须献上祭品。我自己的下场无关紧要。那女人杀了那男人，因为是神像命令她。她无可奈何，她的爱早已化成了苦胆。而这还只是个起头——这神像若留在你们手里，往后必有的事，都要接踵而来。”
-那嗓音昂扬起来，带着一种不容打断的奇异威势，货郎的眉眼间浮起一种凛然如神谕的神色。“今日的孩童，哪里知道蒙山之中曾经栖居的智慧——那时候，英格兰还是半裸的蛮人住着的地方。他们就像孩童，玩着不懂得的玩具。乔达摩（Gautama）打开了善与恶的书卷，人人都可以去读。你们西方人压根儿没有读过；龙森只读了恶的那一半，他死了；而这个英国村子里来的人违犯了法度，丧命于一个趁她闭着眼睛时出手的人。两年之后那双眼睛睁开了，她再度出手，这一回却是向着自己。她当时睡着，可神从不睡觉。所以，你们若不把它交给我，那就快些给了我结，也好准备迎候下一个信使——他已经在路上了，他不请求，只攫取。”
+那嗓音昂扬起来，带着一种不容打断的奇异威势，货郎的眉眼间浮起一种凛然如神谕的神色。“今日的孩童，哪里知道蒙山之中曾经栖居的智慧——那时候，英格兰还是半裸的蛮人住着的地方。他们就像孩童，玩着不懂得的玩具。乔达摩（Gautama）打开了善与恶的书卷，人人都可以去读。你们西方人压根儿没有读过；龙森只读了恶的那一半，他死了；而这个英国村子里来的人违犯了法度，丧命于一个趁她闭着眼睛时出手的人。两年之后那双眼睛睁开了，她再度出手，这一回却是向着自己。她当时睡着，可神从不睡觉。所以，你们若不把它交给我，那就快些给我个了结，也好准备迎候下一个信使——他已经在路上了，他不请求，只攫取。”
 
 ===Original===
 Silence descended in the cell. Burke’s eyes were half closed, as though he peered at visions hitherto unguessed. A cart creaked in the distance but did not break the spell. Derrick had an abiding sensation that from the East a hand had reached out and touched the village of Bamberley into a strange sleep. Martin sat motionless, reliving the past, while the peddler clasped his lean fingers, a look of intense abstraction on his dark smooth face. Derrick was aware that he felt amazingly impotent, and with difficulty made an indefinite gesture.
@@ -7706,7 +7706,7 @@ Blunt leaped to his feet. “What are you going to do?”
 “您要毁掉它？”布伦特目瞪口呆地低声道。
 “是的。它若真是你说的那件邪物——我相信你——它就该被毁掉。它若不是，那就是你一直在撒谎，而这我不信。布伦特，这一场事让我长了不少见识，”他若有所思地补了一句，“我主意已定。早安，巡佐。”
 
-## XII “I Love You!” / 第十二章 「我爱你！」
+## XII “I Love You!” / 第十二章 “我爱你！”
 
 ===Original===
 Derrick got back to Beech Lodge in time for lunch and plunged at once into a vastly different atmosphere. The house was servantless, and this very fact had kept Edith too busy to indulge in any morbid reflections, even had her resilient nature felt so inclined. She was moved by the knowledge that her brother had been under a strain which, however incomprehensible to herself, was nevertheless to him very real. It was reflected in his eyes, his restless manner, and the notes that had lain untouched for weeks. She wanted him to get back to his work, to be normal, and above all things happy. She recognized and admired the creative side of him, made allowances for what she considered the essential vagaries of his temperament, and had long since decided to sacrifice herself if necessary on so unusual an altar. She could feel for him, if not with him.
@@ -7716,7 +7716,7 @@ So, returning from the grim scene of Bamberley jail, he found an energetic, prac
 “Of course I’m just dying to know if anything new came out this morning. Martin turned up an hour ago. He seemed to me like another man, got out his tools and went to work without a word, and it made me more curious than ever. That queer puzzling expression has gone out of his eyes, and I couldn’t help thinking he was something like a dog that had been stolen and found his way back to his old home.”
 
 ===Chinese===
-德里克（Derrick）赶回山毛榉山庄（Beech Lodge），正好赶上午饭，随即一头扎进了一种截然不同的气氛里。宅子里没了仆人，单是这一桩，就够伊迪丝（Edith）忙的了，忙得无暇沉溺于任何病态的遐想——纵使她那富有韧性的天性当真想那么想。她知道弟弟心头一直压着一股紧张，那紧张她自己再怎么也领会不了，于他却千真万确地真实。它照在他的眼睛里，照在他那坐立不安的举止里，也照在那搁了几个星期没动的手稿上。她盼他回到工作上去，盼他恢复正常，更要紧的是盼他快活。他身上那创作者的一面，她认得出也佩服，把他性子里那些她认作与生俱来的古怪处，一概宽容过去，而且早就打定了主意：事到必要，把自己牺牲在这座异乎寻常的祭坛上也罢。她能体谅他，只是不能同他一起感受。
+德里克（Derrick）赶回山毛榉山庄（Beech Lodge），正好赶上午饭，随即一头扎进了一种截然不同的气氛里。宅子里没了仆人，单是这一桩，就够伊迪丝（Edith）忙的了，忙得无暇沉溺于任何病态的遐想——纵使她那富有韧性的天性当真想那么想。她知道哥哥心头一直压着一股紧张，那紧张她自己再怎么也领会不了，于他却千真万确地真实。它照在他的眼睛里，照在他那坐立不安的举止里，也照在那搁了几个星期没动的手稿上。她盼他回到工作上去，盼他恢复正常，更要紧的是盼他快活。他身上那创作者的一面，她认得出也佩服，把他性子里那些她认作与生俱来的古怪处，一概宽容过去，而且早就打定了主意：事到必要，把自己牺牲在这座异乎寻常的祭坛上也罢。她能体谅他，只是不能同他一起感受。
 
 就这样，从班伯利（Bamberley）监狱那阴惨的场景里回来，他见到的是一个精力充沛、脚踏实地的年轻人，手边显然满是活计，近在眼前的惨事，在她身上几乎没有挂多少影子。眼下的时刻需要怎样的一笔点染，她便给了怎样的一笔。他欢迎这个，倚靠着它，倚靠得远比他自己觉出的更深，带着一种说不尽的宽慰在桌边坐了下来。这里处处看得见持家巧手的手笔；即便珀金斯（Perkins）那僵直身形的轻薄魂影，偶尔仿佛又立到他肩旁，那感觉也不再来压他了。伊迪丝只谈些不着边际的闲话，直到这顿饭快吃完了，才朝他递来一记坦率的、探询的目光。
 
@@ -7774,7 +7774,7 @@ He made a grimace. “I’m afraid so. The reporters will gather like a flock of
 
 “离奇不了多少。”他若有所思地说。“过一个钟头左右我就去。他们在等着我。”
 
-“唉，”她的语气越来越恳切，接着说了下去，“我知道这是你的事，可我还是要多一句嘴：能不说的一个字也别说。事情了啦，杰克，只剩下那场讨厌的验尸审讯（inquest），你说我和琴（Jean）都用不着到场，你不知道我听了多高兴。我有这么个感觉：往后有的是年头，够你把剩下的讲给她听——我是说，凡是你觉得她该多知道的，都可以慢慢讲——可那些阴惨的东西，能不叫她背就别叫她背。她太年轻了。像她这样的姑娘，常常仿佛不知不觉地就把身子迎向刀口，事后才发觉那东西扎得有多深。至于米莉森特太太（Mrs. Millicent），我看你也不必打算多说什么。让琴用自己的法子去说。眼下这种时候，什么情分也比不上母女之间那么贴身，她们伤了彼此。你多半要嫌我冒失得不像话了，可我总觉着，你同琴在心思里泡在那些事儿上头，泡得也太久了——你们俩都当我领会不了，因为我不通玄妙；可我也领会得刚好够，知道那些事对你们这样年纪的人，既不叫人快活，在那层古怪的意思上，也算不得有益身心。所以这一切请你多多原谅，递我一支烟，帮着收拾桌子，千万千万告诉我，上哪儿能寻来一个厨娘、一个女仆，不会把山毛榉山庄想成满是妖魔鬼怪的地方。”
+“唉，”她的语气越来越恳切，接着说了下去，“我知道这是你的事，可我还是要多一句嘴：能不说的一个字也别说。事情了啦，杰克，只剩下那场讨厌的验尸审讯（inquest），你说我和琴（Jean）都用不着到场，你不知道我听了多高兴。我有这么个感觉：往后有的是年头，够你把剩下的讲给她听——我是说，凡是你觉得她该多知道的，都可以慢慢讲——可那些阴惨的东西，能不叫她背就别叫她背。她太年轻了。像她这样的姑娘，常常仿佛不知不觉地就把身子迎向刀口，事后才发觉那东西扎得有多深。至于米莉森特太太（Mrs. Millicent），我看你也不必打算多说什么。让琴用自己的法子去说。眼下这种时候，什么情分也比不上母女之间那么贴身，她们不会伤着彼此。你多半要嫌我冒失得不像话了，可我总觉着，你同琴在心思里泡在那些事儿上头，泡得也太久了——你们俩都当我领会不了，因为我不通玄妙；可我也领会得刚好够，知道那些事对你们这样年纪的人，既不叫人快活，在那层古怪的意思上，也算不得有益身心。所以这一切请你多多原谅，递我一支烟，帮着收拾桌子，千万千万告诉我，上哪儿能寻来一个厨娘、一个女仆，不会把山毛榉山庄想成满是妖魔鬼怪的地方。”
 
 ===Original===
 He laughed outright, the first real laugh for weeks. “You’ve got my future pretty well mapped out, but I think you’re right about the Millicents. Been in the study this morning?”
@@ -8162,7 +8162,7 @@ Mrs. Millicent nodded, but her lips were trembling.
 
 “去了哪儿？”
 
-“他没说。其实我连他的面也没见着，连他要走都不知道。我注意到中午园子里没了他人影，工具棚也上了锁；我便到小屋去，发现一张写给我本人的条子。写得相当凄然。他只写道，如今既没有什么再留得住他，他要回去了。没说回哪里，多半是回东方。今天本该付他一个月的工钱，他也不要了。随后他谢我待他不薄，说他很高兴我打算去做我对布伦特（Blunt）说过的那件事；再就是关于「希灵登夫人」月季的一条附笔，如此而已。”
+“他没说。其实我连他的面也没见着，连他要走都不知道。我注意到中午园子里没了他人影，工具棚也上了锁；我便到小屋去，发现一张写给我本人的条子。写得相当凄然。他只写道，如今既没有什么再留得住他，他要回去了。没说回哪里，多半是回东方。今天本该付他一个月的工钱，他也不要了。随后他谢我待他不薄，说他很高兴我打算去做我对布伦特（Blunt）说过的那件事；再就是关于‘希灵登夫人’月季的一条附笔，如此而已。”
 
 ===Original===
 
@@ -8616,7 +8616,7 @@ Mrs. Thursby dropped the splinter into her bag, got on her knees, and poked abo
 
 ===Chinese===
 
-想到那尊改造过的神像用它冰凉的手指扣在自己的喉咙上，伊迪丝不由得打了个寒噤。
+想到那尊重塑后的神像用冰凉的手指贴在她的颈畔，伊迪丝不由得打了个寒噤。
 
 “我真的不想要它，而且米莉森特太太肯定也不要，所以你们若愿意，就请拿去吧。”
 
@@ -8654,7 +8654,7 @@ The Thursbys’ car rolled away a few minutes later, and Derrick darted upstairs
 
 “高兴二字根本不够形容。”
 
-“杰克，”伊迪丝插话，“我从前竟不知道你还是这么一个生意人。”她顿了顿，狐疑地瞥了他一眼。“你到底是什么时候把咱们这次搬家敲定的？”
+“杰克，”伊迪丝插话，“我从前竟不知道你还是这么一个生意人。”她顿了顿，狐疑地瞥了他一眼。“你到底把咱们这次搬家定在什么时候了？”
 
 “从今天起一个月。我仔细盘算过，觉得这个日子该当合所有人的意。”
 
