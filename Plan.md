@@ -6,7 +6,7 @@
 
 ---
 
-## 📊 全局四阶段总览（快照：2026-12-02，全库生命周期总控）
+## 📊 全局四阶段总览（快照：2026-12-02，PR合并自动同步）
 
 | 流水线阶段 | 核心指标 / 覆盖书目 | 产物规模 / 推进比率 | 关键结果与存储位置 |
 |:---|:---:|:---:|:---|
@@ -507,7 +507,7 @@
 | 482 | `nella-larsen_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/nella-larsen_short-fiction/译文) (2篇) | [✅ 已审(B)](翻译项目/nella-larsen_short-fiction/审核报告.md) | [📦 192KB](翻译项目/nella-larsen_short-fiction/内拉·拉森短篇小说集.epub) | B 良好 | 译文文学质感浓厚、语感极佳，南方黑人方言口吻与哈莱姆沙龙心理意… |
 | 483 | `noah-brooks_our-baseball-club-and-how-it-won-the-championship` | ✅ 已入库 | [✅ **100%**](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/译文) (19篇) | [✅ 已审](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/审核报告.md) | [📦 228KB](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/我们的棒球俱乐部.epub) | A 级（优秀 / Excellent） | 全书 19 篇 200 个双语对… |
 | 484 | `noel-coward_the-vortex` | ✅ 已入库 | [✅ **100%**](翻译项目/noel-coward_the-vortex/译文) (5篇) | [✅ 已审(B)](翻译项目/noel-coward_the-vortex/审核报告.md) | [📦 90KB](翻译项目/noel-coward_the-vortex/The Vortex.epub) | B 良好 | 译文整体文风极佳，精准捕捉了诺埃尔·考沃德 1920 年代上流… |
-| 485 | `noel-loomis_short-science-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/noel-loomis_short-science-fiction/译文) (9篇) | [✅ 已审(B)](翻译项目/noel-loomis_short-science-fiction/审核报告.md) | [📦 221KB](翻译项目/noel-loomis_short-science-fiction/Short Science Fiction.epub) | B 良好（接近优秀，无 A 级问题，B 级仅 3 处轻微） | 译文整体质量… |
+| 485 | `noel-loomis_short-science-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/noel-loomis_short-science-fiction/译文) (9篇) | [✅ 已审(B)](翻译项目/noel-loomis_short-science-fiction/审核报告.md) | [📦 221KB](翻译项目/noel-loomis_short-science-fiction/短篇科幻集.epub) | B 良好（接近优秀，无 A 级问题，B 级仅 3 处轻微） | 译文整体质量… |
 | 486 | `norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare` | ✅ 已入库 | [✅ **100%**](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/译文) (22篇) | [✅ 已审(A)](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/审核报告.md) | [📦 401KB](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/赌徒马布斯博士.epub) | A 优秀（出版预备级） | 全书各章节经分卷 100% 逐段逐句对照全景精读… |
 | 487 | `octave-mirbeau_calvary_louis-rich` | ✅ 已入库 | [✅ **100%**](翻译项目/octave-mirbeau_calvary_louis-rich/译文) (12篇) | [✅ 已审(B)](翻译项目/octave-mirbeau_calvary_louis-rich/审核报告.md) | [📦 406KB](翻译项目/octave-mirbeau_calvary_louis-rich/受难.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 488 | `olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano` | ✅ 已入库 | [✅ **100%**](翻译项目/olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano/译文) (16篇) | ⏳ 待审 | [📦 345KB](翻译项目/olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano/奥拉乌达·艾奎亚诺生平自述.epub) | 已译完待审 |
@@ -572,7 +572,7 @@
 | 547 | `richard-steele_the-conscious-lovers` | ✅ 已入库 | [✅ **100%**](翻译项目/richard-steele_the-conscious-lovers/译文) (11篇) | [✅ 已审(B)](翻译项目/richard-steele_the-conscious-lovers/审核报告.md) | [📦 142KB](翻译项目/richard-steele_the-conscious-lovers/有情的恋人.epub) | B 良好（接近 A 优秀） | 全书 11 篇共 149 对双语块逐篇对照精… |
 | 548 | `richmal-crompton_just-william` | ✅ 已入库 | [✅ **100%**](翻译项目/richmal-crompton_just-william/译文) (12篇) | [✅ 已审(A)](翻译项目/richmal-crompton_just-william/审核报告.md) | [📦 244KB](翻译项目/richmal-crompton_just-william/正是威廉.epub) | A 优秀 | 全书 12 篇、469 组双语对照块结构 100% 闭合合规，… |
 | 549 | `ring-lardner-george-s-kaufman_june-moon` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner-george-s-kaufman_june-moon/译文) (4篇) | [✅ 已审(B)](翻译项目/ring-lardner-george-s-kaufman_june-moon/审核报告.md) | [📦 111KB](翻译项目/ring-lardner-george-s-kaufman_june-moon/六月之月.epub) | B 良好 | 译笔流畅老练，方言土腔与歌词韵译是全书最大亮点，无错配、漏译、… |
-| 550 | `ring-lardner_fred-gross-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_fred-gross-stories/译文) (7篇) | [✅ 已审(B)](翻译项目/ring-lardner_fred-gross-stories/审核报告.md) | [📦 200KB](翻译项目/ring-lardner_fred-gross-stories/弗雷德·格罗斯故事集.epub) | B 良好 | 方言体（半文盲口吻、错拼双关）是全书的翻译难关，本译稿整体执行… |
+| 550 | `ring-lardner_fred-gross-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_fred-gross-stories/译文) (7篇) | [✅ 已审(B)](翻译项目/ring-lardner_fred-gross-stories/审核报告.md) | [📦 199KB](翻译项目/ring-lardner_fred-gross-stories/Fred Gross Stories.epub) | B 良好 | 方言体（半文盲口吻、错拼双关）是全书的翻译难关，本译稿整体执行… |
 | 551 | `ring-lardner_gullibles-travels` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_gullibles-travels/译文) (7篇) | [✅ 已审(B)](翻译项目/ring-lardner_gullibles-travels/审核报告.md) | [📦 123KB](翻译项目/ring-lardner_gullibles-travels/Gullible’s Travels.epub) | B 良好 | 第一人称口语体方言译得生动传神，术语表执行度高（抽查全部命中）… |
 | 552 | `ring-lardner_jack-keefe-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_jack-keefe-stories/译文) (25篇) | ⏳ 待审 | [📦 766KB](翻译项目/ring-lardner_jack-keefe-stories/Jack Keefe Stories.epub) | 已译完待审 |
 | 553 | `ring-lardner_my-four-weeks-in-france` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_my-four-weeks-in-france/译文) (8篇) | [✅ 已审(B)](翻译项目/ring-lardner_my-four-weeks-in-france/审核报告.md) | [📦 166KB](翻译项目/ring-lardner_my-four-weeks-in-france/My Four Weeks in France.epub) | B 良好（接近优秀，无 A 级问题，仅 1 处译名不一致与 3 处笔误） |… |
@@ -1630,7 +1630,7 @@
 | Short Fiction | Nella Larsen | `nella-larsen_short-fiction` | 192KB | - | [`内拉·拉森短篇小说集.epub`](翻译项目/nella-larsen_short-fiction/内拉·拉森短篇小说集.epub) |
 | Our Baseball Club and How It Won the Championship | Noah Brooks | `noah-brooks_our-baseball-club-and-how-it-won-the-championship` | 229KB | - | [`我们的棒球俱乐部.epub`](翻译项目/noah-brooks_our-baseball-club-and-how-it-won-the-championship/我们的棒球俱乐部.epub) |
 | The Vortex | Noël Coward | `noel-coward_the-vortex` | 90KB | - | [`The Vortex.epub`](翻译项目/noel-coward_the-vortex/The Vortex.epub) |
-| Short Science Fiction | Noel Loomis | `noel-loomis_short-science-fiction` | 19KB | - | [`Short Science Fiction.epub`](翻译项目/noel-loomis_short-science-fiction/Short Science Fiction.epub) |
+| Short Science Fiction | Noel Loomis | `noel-loomis_short-science-fiction` | 19KB | - | [`短篇科幻集.epub`](翻译项目/noel-loomis_short-science-fiction/短篇科幻集.epub) |
 | 赌徒马布斯博士 | Norbert Jacques | `norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare` | 401KB | - | [`赌徒马布斯博士.epub`](翻译项目/norbert-jacques_dr-mabuse-the-gambler_lilian-a-clare/赌徒马布斯博士.epub) |
 | 受难 | Octave Mirbeau | `octave-mirbeau_calvary_louis-rich` | 406KB | - | [`受难.epub`](翻译项目/octave-mirbeau_calvary_louis-rich/受难.epub) |
 | 奥拉乌达·艾奎亚诺生平自述 | Olaudah Equiano | `olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano` | 345KB | - | [`奥拉乌达·艾奎亚诺生平自述.epub`](翻译项目/olaudah-equiano_the-interesting-narrative-of-the-life-of-olaudah-equiano/奥拉乌达·艾奎亚诺生平自述.epub) |
@@ -1695,7 +1695,7 @@
 | The Conscious Lovers | Richard Steele | `richard-steele_the-conscious-lovers` | 142KB | - | [`有情的恋人.epub`](翻译项目/richard-steele_the-conscious-lovers/有情的恋人.epub) |
 | Just William | Richmal Crompton | `richmal-crompton_just-william` | 244KB | - | [`正是威廉.epub`](翻译项目/richmal-crompton_just-william/正是威廉.epub) |
 | 六月之月 | Ring Lardner George S Kaufman | `ring-lardner-george-s-kaufman_june-moon` | 111KB | - | [`六月之月.epub`](翻译项目/ring-lardner-george-s-kaufman_june-moon/六月之月.epub) |
-| Fred Gross Stories | Ring Lardner | `ring-lardner_fred-gross-stories` | 200KB | - | [`弗雷德·格罗斯故事集.epub`](翻译项目/ring-lardner_fred-gross-stories/弗雷德·格罗斯故事集.epub) |
+| Fred Gross Stories | Ring Lardner | `ring-lardner_fred-gross-stories` | 200KB | - | [`Fred Gross Stories.epub`](翻译项目/ring-lardner_fred-gross-stories/Fred Gross Stories.epub) |
 | Gullible’s Travels | Ring Lardner | `ring-lardner_gullibles-travels` | 123KB | - | [`Gullible’s Travels.epub`](翻译项目/ring-lardner_gullibles-travels/Gullible’s Travels.epub) |
 | ring-lardner_jack-keefe-stories | Ring Lardner | `ring-lardner_jack-keefe-stories` | 766KB | - | [`Jack Keefe Stories.epub`](翻译项目/ring-lardner_jack-keefe-stories/Jack Keefe Stories.epub) |
 | My Four Weeks in France | Ring Lardner | `ring-lardner_my-four-weeks-in-france` | 166KB | - | [`My Four Weeks in France.epub`](翻译项目/ring-lardner_my-four-weeks-in-france/My Four Weeks in France.epub) |
