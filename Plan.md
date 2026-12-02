@@ -24,7 +24,7 @@
 | # | 项目名 / 书名 | 阶段1: 下载 (原书EPUB) | 阶段2: 翻译 (译文产物) | 阶段3: 审校 (审核报告) | 阶段4: 打包 (双语EPUB) | 阶段摘要与结论 |
 |---|:---|:---:|:---:|:---:|:---:|:---|
 | 1 | `a-p-herbert_the-house-by-the-river` | ✅ 已入库 | [✅ **100%**](翻译项目/a-p-herbert_the-house-by-the-river/译文) (18篇) | [✅ 已审(A)](翻译项目/a-p-herbert_the-house-by-the-river/审核报告.md) | [📦 333KB](翻译项目/a-p-herbert_the-house-by-the-river/河边小屋.epub) | A 优秀 | 全书 18 章 245 个双语块 100% 满足结构契约，已彻… |
-| 2 | `abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani` | ✅ 已入库 | [✅ **100%**](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/译文) (15篇) | [✅ 已审(A)](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/审核报告.md) | [📦 72KB](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/勒祖米亚特诗选.epub) | A 优秀 | 全书 15 篇 230 组双语块 100% 满足结构契约，12… |
+| 2 | `abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani` | ✅ 已入库 | [✅ **100%**](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/译文) (15篇) | [✅ 已审(A)](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/审核报告.md) | [📦 72KB](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/鲁祖米亚特.epub) | A 优秀 | 全书 15 篇 230 组双语块 100% 满足结构契约，12… |
 | 3 | `ada-elizabeth-chesterton_in-darkest-london` | ✅ 已入库 | [✅ **100%**](翻译项目/ada-elizabeth-chesterton_in-darkest-london/译文) (17篇) | [✅ 已审(A)](翻译项目/ada-elizabeth-chesterton_in-darkest-london/审核报告.md) | [📦 276KB](翻译项目/ada-elizabeth-chesterton_in-darkest-london/最黑暗的伦敦.epub) | A 优秀 | 全书 17 篇 248 个双语块 100% 满足结构契约，本次… |
 | 4 | `alan-sullivan_the-jade-god` | ✅ 已入库 | [✅ **100%**](翻译项目/alan-sullivan_the-jade-god/译文) (14篇) | [✅ 已审(A)](翻译项目/alan-sullivan_the-jade-god/审核报告.md) | [📦 363KB](翻译项目/alan-sullivan_the-jade-god/玉神.epub) | A 优秀 | 全书 14 篇 471 个双语块与 1,999 个段落 100… |
 | 5 | `aldous-huxley_antic-hay` | ✅ 已入库 | [✅ **100%**](翻译项目/aldous-huxley_antic-hay/译文) (23篇) | [✅ 已审(A)](翻译项目/aldous-huxley_antic-hay/审核报告.md) | [📦 476KB](翻译项目/aldous-huxley_antic-hay/滑稽的环舞.epub) | A 优秀 | 全书 23 篇 499 组双语对照块 100% 满足结构契约，… |
@@ -572,7 +572,7 @@
 | 547 | `richard-steele_the-conscious-lovers` | ✅ 已入库 | [✅ **100%**](翻译项目/richard-steele_the-conscious-lovers/译文) (11篇) | [✅ 已审(B)](翻译项目/richard-steele_the-conscious-lovers/审核报告.md) | [📦 142KB](翻译项目/richard-steele_the-conscious-lovers/有情的恋人.epub) | B 良好（接近 A 优秀） | 全书 11 篇共 149 对双语块逐篇对照精… |
 | 548 | `richmal-crompton_just-william` | ✅ 已入库 | [✅ **100%**](翻译项目/richmal-crompton_just-william/译文) (12篇) | [✅ 已审(A)](翻译项目/richmal-crompton_just-william/审核报告.md) | [📦 244KB](翻译项目/richmal-crompton_just-william/正是威廉.epub) | A 优秀 | 全书 12 篇、469 组双语对照块结构 100% 闭合合规，… |
 | 549 | `ring-lardner-george-s-kaufman_june-moon` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner-george-s-kaufman_june-moon/译文) (4篇) | [✅ 已审(B)](翻译项目/ring-lardner-george-s-kaufman_june-moon/审核报告.md) | [📦 111KB](翻译项目/ring-lardner-george-s-kaufman_june-moon/六月之月.epub) | B 良好 | 译笔流畅老练，方言土腔与歌词韵译是全书最大亮点，无错配、漏译、… |
-| 550 | `ring-lardner_fred-gross-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_fred-gross-stories/译文) (7篇) | [✅ 已审(B)](翻译项目/ring-lardner_fred-gross-stories/审核报告.md) | [📦 199KB](翻译项目/ring-lardner_fred-gross-stories/Fred Gross Stories.epub) | B 良好 | 方言体（半文盲口吻、错拼双关）是全书的翻译难关，本译稿整体执行… |
+| 550 | `ring-lardner_fred-gross-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_fred-gross-stories/译文) (7篇) | [✅ 已审(B)](翻译项目/ring-lardner_fred-gross-stories/审核报告.md) | [📦 200KB](翻译项目/ring-lardner_fred-gross-stories/弗雷德·格罗斯故事集.epub) | B 良好 | 方言体（半文盲口吻、错拼双关）是全书的翻译难关，本译稿整体执行… |
 | 551 | `ring-lardner_gullibles-travels` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_gullibles-travels/译文) (7篇) | [✅ 已审(B)](翻译项目/ring-lardner_gullibles-travels/审核报告.md) | [📦 123KB](翻译项目/ring-lardner_gullibles-travels/Gullible’s Travels.epub) | B 良好 | 第一人称口语体方言译得生动传神，术语表执行度高（抽查全部命中）… |
 | 552 | `ring-lardner_jack-keefe-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_jack-keefe-stories/译文) (25篇) | ⏳ 待审 | [📦 766KB](翻译项目/ring-lardner_jack-keefe-stories/Jack Keefe Stories.epub) | 已译完待审 |
 | 553 | `ring-lardner_my-four-weeks-in-france` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_my-four-weeks-in-france/译文) (8篇) | [✅ 已审(B)](翻译项目/ring-lardner_my-four-weeks-in-france/审核报告.md) | [📦 166KB](翻译项目/ring-lardner_my-four-weeks-in-france/My Four Weeks in France.epub) | B 良好（接近优秀，无 A 级问题，仅 1 处译名不一致与 3 处笔误） |… |
@@ -1147,7 +1147,7 @@
 | 书名 | 作者 | 项目目录 | EPUB 大小 | 块对数 | EPUB 产物路径 |
 |:---|:---|:---|---:|---:|:---|
 | The House by the River | A. P. Herbert | `a-p-herbert_the-house-by-the-river` | 333KB | - | [`河边小屋.epub`](翻译项目/a-p-herbert_the-house-by-the-river/河边小屋.epub) |
-| The Luzumiyat | Abu al-ʻAlaʼ al-Maʻarri | `abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani` | 72KB | - | [`勒祖米亚特诗选.epub`](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/勒祖米亚特诗选.epub) |
+| The Luzumiyat | Abu al-ʻAlaʼ al-Maʻarri | `abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani` | 72KB | - | [`鲁祖米亚特.epub`](翻译项目/abu-al-ala-al-maarri_the-luzumiyat_ameen-rihani/鲁祖米亚特.epub) |
 | In Darkest London | Ada Elizabeth Chesterton | `ada-elizabeth-chesterton_in-darkest-london` | 276KB | - | [`最黑暗的伦敦.epub`](翻译项目/ada-elizabeth-chesterton_in-darkest-london/最黑暗的伦敦.epub) |
 | The Jade God | Alan Sullivan | `alan-sullivan_the-jade-god` | 362KB | - | [`玉神.epub`](翻译项目/alan-sullivan_the-jade-god/玉神.epub) |
 | Antic Hay | Aldous Huxley | `aldous-huxley_antic-hay` | 476KB | - | [`滑稽的环舞.epub`](翻译项目/aldous-huxley_antic-hay/滑稽的环舞.epub) |
@@ -1695,7 +1695,7 @@
 | The Conscious Lovers | Richard Steele | `richard-steele_the-conscious-lovers` | 142KB | - | [`有情的恋人.epub`](翻译项目/richard-steele_the-conscious-lovers/有情的恋人.epub) |
 | Just William | Richmal Crompton | `richmal-crompton_just-william` | 244KB | - | [`正是威廉.epub`](翻译项目/richmal-crompton_just-william/正是威廉.epub) |
 | 六月之月 | Ring Lardner George S Kaufman | `ring-lardner-george-s-kaufman_june-moon` | 111KB | - | [`六月之月.epub`](翻译项目/ring-lardner-george-s-kaufman_june-moon/六月之月.epub) |
-| Fred Gross Stories | Ring Lardner | `ring-lardner_fred-gross-stories` | 200KB | - | [`Fred Gross Stories.epub`](翻译项目/ring-lardner_fred-gross-stories/Fred Gross Stories.epub) |
+| Fred Gross Stories | Ring Lardner | `ring-lardner_fred-gross-stories` | 200KB | - | [`弗雷德·格罗斯故事集.epub`](翻译项目/ring-lardner_fred-gross-stories/弗雷德·格罗斯故事集.epub) |
 | Gullible’s Travels | Ring Lardner | `ring-lardner_gullibles-travels` | 123KB | - | [`Gullible’s Travels.epub`](翻译项目/ring-lardner_gullibles-travels/Gullible’s Travels.epub) |
 | ring-lardner_jack-keefe-stories | Ring Lardner | `ring-lardner_jack-keefe-stories` | 766KB | - | [`Jack Keefe Stories.epub`](翻译项目/ring-lardner_jack-keefe-stories/Jack Keefe Stories.epub) |
 | My Four Weeks in France | Ring Lardner | `ring-lardner_my-four-weeks-in-france` | 166KB | - | [`My Four Weeks in France.epub`](翻译项目/ring-lardner_my-four-weeks-in-france/My Four Weeks in France.epub) |
