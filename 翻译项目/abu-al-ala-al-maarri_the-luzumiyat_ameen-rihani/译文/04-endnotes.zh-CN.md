@@ -53,7 +53,7 @@ D. S. 马戈柳思（D. S. Margoliouth）教授也已将《阿布·阿拉书信�
 4. When he visited Baghdad he was about thirty-seven years of age. And when he went to attend a lecture there by one of the leading scholars, he was called by the lecturer, *istabl*, which is Syrian slang for blind. ↩︎
 
 ===Chinese===
-4. 他造访巴格达时约三十七岁。一次他去听当地一位领衔学者的讲学，被讲课者唤作「istabl」——这是叙利亚俚语里对盲人的叫法。 ↩︎
+4. 他造访巴格达时约三十七岁。一次他去听当地一位领衔学者的讲学，被讲课者唤作「伊斯塔布勒（*istabl*）」——这是叙利亚俚语里对盲人的叫法。 ↩︎
 
 
 ===Original===
@@ -181,9 +181,9 @@ D. S. 马戈柳思（D. S. Margoliouth）教授也已将《阿布·阿拉书信�
 ===Chinese===
 15. 我们从宰海比那里读到下面这段：
 「一天，其中一位论敌来到阿布·阿拉跟前，他亲自讲述那次谈话道：『人们引述你的、议论你的，究竟是什么？』我问。
-「『是假的；他们嫉妒我。』他答道。
-「『你有什么能激起他们的嫉妒？这个世界和那个世界，你都已留给他们了。』
-「『还有那个世界？』诗人喃喃道，带着疑问，带着沉吟。『那个世界也留给他们了？』」 ↩︎
+『是假的；他们嫉妒我。』他答道。
+『你有什么能激起他们的嫉妒？这个世界和那个世界，你都已留给他们了。』
+『还有那个世界？』诗人喃喃道，带着疑问，带着沉吟。『那个世界也留给他们了？』」 ↩︎
 
 
 ===Original===

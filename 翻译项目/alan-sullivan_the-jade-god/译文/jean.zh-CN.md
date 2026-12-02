@@ -17,10 +17,10 @@ They came to a fork in the lane, one turn of which led past Beech Lodge and then
 
 ===Chinese===
 小路走到一处岔口，一条岔道经过山毛榉山庄，再通往她们自己的小屋。米莉森特太太凭本能拐上了另一条，琴却出于一种她永远说不清的缘故，忽然起了一股冲动，想这一次走那条她们俩至今都在回避的路。她停下脚步，母亲诧异地回头望她。
-"怎么了，亲爱的？
-"我不知道，妈妈，可是——"她迟疑了一下——"我倒想走这边。
-"可是为什么？
-"我真说不上来。这感觉挺古怪的。你是不是宁可不走这边？
+“怎么了，亲爱的？”
+“我不知道，妈妈，可是——”她迟疑了一下——“我倒想走这边。”
+“可是为什么？”
+“我真说不上来。这感觉挺古怪的。你是不是宁可不走这边？”
 
 ===Original===
 It flashed into Mrs. Millicent’s mind that perhaps she had been unwise in allowing her own shrinking timidity to influence the girl. The only reason she had to put forward sounded a little too personal to carry much weight, and if time was healing the wound in Jean’s heart, should she not be thankful﻿—and show it?
@@ -28,7 +28,7 @@ It flashed into Mrs. Millicent’s mind that perhaps she had been unwise in all
 
 ===Chinese===
 米莉森特太太心头忽地闪过一念：自己任凭畏缩怯懦影响了女儿，也许并不明智。她拿得出来的唯一理由，听上去又太嫌私人，压不了多少分量；倘若时间正在愈合琴心上的创口，她难道不该庆幸——并且显露出来吗？
-"好吧，亲爱的，"她缓缓地说，"也许这样开始更好。我想挽着你的胳膊。
+“好吧，亲爱的，”她缓缓地说，“也许这样开始更好。我想挽着你的胳膊。”
 
 ===Original===
 They went on thus, with unvoiced recognition of remembered things. Came the bend in the lane beyond which lay Beech Lodge, and the older woman seemed to feel the knife in her own throat. So many times had she walked here, and so happily. The dip in the hedge, the glimpse of rolling fields patched with woodland, the belt of timber that marked the grounds of Beech Lodge, the cluster of old trees with their pale gray trunks close by the roadside; then the white gates and tiny red-roofed cottage. Her fingers tightened on the girl’s strong arm.
@@ -37,7 +37,7 @@ Jean nodded sympathetically but did not speak. She was staring up the drive at t
 
 ===Chinese===
 两人便这样走下去，对一件件记起的东西心照不宣。走到小路的转弯处，转过弯便是山毛榉山庄，年长的妇人仿佛觉得那把刀就插在自己喉咙里。她从前在这里走过多少回啊，又走得多么快活。树篱的低缺处，绵延起伏、缀着片片林地的田野一望可及，标出山庄地界的那一带树林，路边近处一丛苍老而树干淡灰的老树；然后是两扇白门和红瓦顶的小小屋舍。她的手指在姑娘结实的胳膊上收紧了。
-"亲爱的，亲爱的，"她低声道，"就在两年前！
+“亲爱的，亲爱的，”她低声道，“就在两年前！”
 琴同情地点了点头，没有说话。她正顺着车道望向那宅子，望向它明亮的窗户、簇拥的常春藤和那扇宽宽的大门——门的每一根木料里，仿佛都含着一声欢迎。
 
 ===Original===
@@ -49,12 +49,12 @@ Jean stopped, nearly opposite the white gates. “Who’s that at the window﻿�
 “She always had a very peculiar manner, but she was an excellent servant.”
 
 ===Chinese===
-"怪不怪？"她低声说，"变得这么不同，却又一点没变。"她停了停，又迟疑不定地说了下去。"妈妈，我有时想，房子兴许也有某种知觉，也认得我们这些住过它的人。说来古怪，可我现在就觉得，山毛榉山庄仿佛见到我们很高兴，还在纳闷我们怎么一直没来。
-米莉森特太太摇了摇头。"这是个美丽的遐想，孩子，可是——"
-琴停下脚步，几乎正对着那两扇白门。"窗口那是谁——你从前的屋子？妈妈，看着像珀金斯（Perkins）！
-"正是珀金斯。瑟斯比家（the Thursbys）搬走时她留下来当差，这你是知道的。
-"知道，可我不知道她如今还在。不过我也不惊讶。她算得上这宅子的一部分了。不知德里克一家（the Derricks）喜不喜欢她。
-"她那做派总是十分古怪，可她是个顶好的仆人。
+“怪不怪？”她低声说，“变得这么不同，却又一点没变。”她停了停，又迟疑不定地说了下去。“妈妈，我有时想，房子兴许也有某种知觉，也认得我们这些住过它的人。说来古怪，可我现在就觉得，山毛榉山庄仿佛见到我们很高兴，还在纳闷我们怎么一直没来。”
+米莉森特太太摇了摇头。“这是个美丽的遐想，孩子，可是——”
+琴停下脚步，几乎正对着那两扇白门。“窗口那是谁——你从前的屋子？妈妈，看着像珀金斯（Perkins）！”
+“正是珀金斯。瑟斯比家（the Thursbys）搬走时她留下来当差，这你是知道的。”
+“知道，可我不知道她如今还在。不过我也不惊讶。她算得上这宅子的一部分了。不知德里克一家（the Derricks）喜不喜欢她。”
+“她那做派总是十分古怪，可她是个顶好的仆人。”
 
 ===Original===
 Mrs. Millicent’s voice faltered. This inspection was becoming too poignant, and she moved on. It seemed that any moment there might emerge that well-remembered figure, with the straight, familiar form and those clear, thoughtful eyes. She had turned away, her lips trembling, when Jean spoke quickly and sharply.
@@ -65,9 +65,9 @@ Mrs. Millicent stopped, turned, and came unsteadily back. Then she too looked, 
 
 ===Chinese===
 米莉森特太太的声音颤了。这样一路看下去太锥心了，她往前走去。那个记忆深刻的身影——那挺直熟悉的身形，那双清澈深思的眼睛——仿佛随时都会走出来。她已转过身去，嘴唇发颤，这时琴急促而尖利地开了口。
-"妈妈，那是谁？"
+“妈妈，那是谁？”
 宽阔车道两旁的攀缘蔷薇丛里，走出来一个人影，手里拿着剪枝的剪刀；那身影站住了，直望过来。宽阔的肩膀，粗笨的脑袋，那男人有力而沉稳的一举一动，错不了。
-"马丁！"她压低嗓子说，"是马丁（Martin）！"
+“马丁！”她压低嗓子说，“是马丁（Martin）！”
 米莉森特太太站住，转过身，脚步不稳地走了回来。她也望过去，登时浑身发软，心绪激动起来。
 
 ===Original===
@@ -76,8 +76,8 @@ Mrs. Millicent stopped, turned, and came unsteadily back. Then she too looked, 
 For a moment her mother could not answer, being too shaken by this quivering recognition of one who she felt held the key to her husband’s tragic death. It was Martin who had moved with threatening domination through the nightmare of her dreams for the last two years. Now the threat was alive again. It had returned with him. Then she heard Jean. The color had fled from the girl’s cheeks, but her eyes were alight with some thrilling instinct.
 
 ===Chinese===
-"真是马丁——"
-"可他能是从哪儿来的？又为什么回到这儿来？"
+“真是马丁——”
+“可他能是从哪儿来的？又为什么回到这儿来？”
 母亲一时答不上来，认出这个人，她震颤得太厉害——她总觉得，丈夫惨死之谜的钥匙就握在此人手里。两年来，在她的梦魇里挟着骇人威势来来去去的，正是马丁。如今那威胁又活了。它是随他一起回来的。这时她听见琴说话。血色已从姑娘的双颊褪尽，她的眼睛里却燃着某种令人战栗的本能。
 
 ===Original===
@@ -86,8 +86,8 @@ For a moment her mother could not answer, being too shaken by this quivering rec
 Jean held back. Something more was stirring in her soul than Martin’s return. He had come back to strangers who probably knew nothing of him. If they did, he could not be at Beech Lodge. And Perkins was there, too, and Perkins knew all. It followed, then, that the woman had not spoken. Was it all in preparation for another tragedy? At this thought she felt frightened and choked. Someone must speak﻿—before speech was too late. She glanced again at the motionless figure. Martin was staring, too, and he also had recognized. He touched his cap, and at the curve of that arm she nearly cried out.
 
 ===Chinese===
-"这是什么兆头，妈妈？"
-"我不知道，孩子。走吧，求你了；我必须回家去。"
+“这是什么兆头，妈妈？”
+“我不知道，孩子。走吧，求你了；我必须回家去。”
 琴却止步不前。她灵魂里翻腾的，不止是马丁归来这一桩。他回到的是一些生人当中，那些人多半对他一无所知。倘若知道，他就待不在山毛榉山庄了。珀金斯也在那儿，而珀金斯什么都知道。由此可见，那女人没有开过口。这一切，莫非是在为另一场悲剧做准备？想到这里她觉得又惊又闷。总得有人开口——趁开口还不算晚。她又瞥了一眼那纹丝不动的人影。马丁也在直勾勾望着，他也认出了她们。他抬手碰了碰帽檐，见那条手臂弯起的弧度，她险些叫出声来。
 
 ===Original===
@@ -97,10 +97,10 @@ The girl held her ground. “We must tell the Derricks about Martin. Don’t you
 “If you feel so strongly I’ll write tonight,” protested her mother faintly, “but, Jean, I cannot go in now. I could not walk past that man.”
 
 ===Chinese===
-"妈妈，"她又低声说，"我们必须告诉他们。
-"告诉什么，琴？走吧。我受不住了。"
-姑娘寸步不让。"我们必须把马丁的事告诉德里克一家。你难道不明白，不告诉就太不公平了，兴许还是怯懦？他们盘下了这地方，又是生人，对这里的事能知道的极少。父亲的死，他们多半是从珀金斯那里听来的，可也未必。经纪人自然一字不提，瑟斯比家我也不料会把真相四处张扬。珀金斯显然没提过马丁，不然德里克一家不会雇他。我们什么都知道，连对马丁的种种疑心也知道，我们万万沉默不得。唉，必须告诉他们，现在就去！"
-"你既然这么执意，我今晚就写信，"母亲有气无力地分辩道，"可是琴，我现在进不去。我没法从那人身边走过去。
+“妈妈，”她又低声说，“我们必须告诉他们。”
+“告诉什么，琴？走吧。我受不住了。”
+姑娘寸步不让。“我们必须把马丁的事告诉德里克一家。你难道不明白，不告诉就太不公平了，兴许还是怯懦？他们盘下了这地方，又是生人，对这里的事能知道的极少。父亲的死，他们多半是从珀金斯那里听来的，可也未必。经纪人自然一字不提，瑟斯比家我也不料会把真相四处张扬。珀金斯显然没提过马丁，不然德里克一家不会雇他。我们什么都知道，连对马丁的种种疑心也知道，我们万万沉默不得。唉，必须告诉他们，现在就去！”
+“你既然这么执意，我今晚就写信，”母亲有气无力地分辩道，“可是琴，我现在进不去。我没法从那人身边走过去。”
 
 ===Original===
 The girl was unmoved. “That won’t do, mother. There are too many things one can’t put on paper. One of us must speak.”
@@ -110,11 +110,11 @@ The girl was unmoved. “That won’t do, mother. There are too many things one 
 “Perhaps he does, and if so he’s more afraid of me than I am of him. At any rate I must go. You keep on toward the village, and I’ll catch you up. If I have to wait I’ll have someone walk home with me. And please, please understand that I’m not afraid, because there’s nothing to fear. I know now why we came this way today for the first time.”
 
 ===Chinese===
-姑娘不为所动。"那不行，妈妈。有太多的事是纸上写不出的。我们两个总得有一个开口。
-"我如今开不了口，你也不能一个人进去。
-"为什么不能？
-"马丁正看着你呢。他知道我们在说什么。
-"也许知道。真知道的话，他怕我还胜过我怕他。无论如何我得去。你只管朝村子那边走，我随后赶上来。要是我得等上一阵，我就找个人陪我走回去。还有，求你了，求你明白我并不害怕，因为没有什么可怕的。如今我知道了，为什么我们今天头一回走了这边。
+姑娘不为所动。“那不行，妈妈。有太多的事是纸上写不出的。我们两个总得有一个开口。”
+“我如今开不了口，你也不能一个人进去。”
+“为什么不能？”
+“马丁正看着你呢。他知道我们在说什么。”
+“也许知道。真知道的话，他怕我还胜过我怕他。无论如何我得去。你只管朝村子那边走，我随后赶上来。要是我得等上一阵，我就找个人陪我走回去。还有，求你了，求你明白我并不害怕，因为没有什么可怕的。如今我知道了，为什么我们今天头一回走了这边。”
 
 ===Original===
 Mrs. Millicent sighed despairingly and turned away. There was a look on the girl’s face she could not meet, and Martin had not moved.
@@ -131,10 +131,10 @@ Jean rallied her courage, passed between the white gates, and walked firmly up t
 “No, miss, but Mr. Derrick is here.”
 
 ===Chinese===
-"午安，珀金斯。德里克太太（Mrs. Derrick）在家吗？
-"没有德里克太太，小姐。在这里的是德里克先生的妹妹。
-"哦，那她在家吗？
-"不在，小姐，不过德里克先生在家。
+“午安，珀金斯。德里克太太（Mrs. Derrick）在家吗？”
+“没有德里克太太，小姐。在这里的是德里克先生的妹妹。”
+“哦，那她在家吗？”
+“不在，小姐，不过德里克先生在家。”
 
 ===Original===
 “Then I’d like to see him for a moment.”
@@ -142,9 +142,9 @@ Jean rallied her courage, passed between the white gates, and walked firmly up t
 “Thanks, I’ll wait here.”
 
 ===Chinese===
-"那我想见见他，就一小会儿。
-"您在客厅等好吗，小姐？德里克先生正在书房里用功。
-"谢谢，我就在这儿等。
+“那我想见见他，就一小会儿。”
+“您在客厅等好吗，小姐？德里克先生正在书房里用功。”
+“谢谢，我就在这儿等。”
 
 ===Original===
 Perkins tapped at the study door.
@@ -154,9 +154,9 @@ Derrick put down his pen. “Miss Millicent,” he repeated puzzled.
 
 ===Chinese===
 珀金斯轻叩书房的门。
-"米莉森特小姐（Miss Millicent），先生。"
-德里克（Derrick）放下笔。"米莉森特小姐，"他困惑地重复了一遍。
-"她在门厅里等着，想见您。她先找的德里克小姐（Miss Derrick），可德里克小姐出去了。
+“米莉森特小姐（Miss Millicent），先生。”
+德里克（Derrick）放下笔。“米莉森特小姐，”他困惑地重复了一遍。
+“她在门厅里等着，想见您。她先找的德里克小姐（Miss Derrick），可德里克小姐出去了。”
 
 ===Original===
 He got up, his pulse beating hard, and came quickly into the hall. They glanced at each other, these two, drawn thus together by the shadow of a crime. Instinctively she held out her hand, feeling for a strange moment almost as though no introduction was necessary.
@@ -166,9 +166,9 @@ He nodded, smiling. “I think it’s a wonderful room. Please come in.”
 
 ===Chinese===
 他站起身，脉搏重重地跳着，快步走进门厅。这两个人彼此对望了一眼，被一桩罪行的阴影这样牵到了一处。她本能地伸出手，有那么奇异的一刻，几乎觉得根本无须引见。
-"您好，米莉森特小姐。我妹妹没见着您会非常遗憾的。您去客厅坐，还是——"他迟疑了一瞬——"去书房？
-"我只耽搁您一小会儿，"她略显紧张地说，"您正在书房里用功吗？
-他微笑着点了点头。"我觉得那是间了不起的屋子。请进。
+“您好，米莉森特小姐。我妹妹没见着您会非常遗憾的。您去客厅坐，还是——”他迟疑了一瞬——“去书房？”
+“我只耽搁您一小会儿，”她略显紧张地说，“您正在书房里用功吗？”
+他微笑着点了点头。“我觉得那是间了不起的屋子。请进。”
 
 ===Original===
 He followed her in, while Perkins, after a lingering glance, closed the door. Jean took a big chair by the fireplace, and for a moment neither spoke. Then she saw the manuscript littering the desk.
@@ -177,8 +177,8 @@ He shook his head ruefully. “What I was writing, or trying to write, is all th
 
 ===Chinese===
 他随她进去，珀金斯留恋地望了一眼，掩上了门。琴在壁炉边一张大椅子里坐下，有一会儿两人都没说话。随后她看见了摊得满桌的手稿。
-"真怕我打搅了您。
-他懊恼地摇了摇头。"我方才在写的，或者想写的那些东西，正巴不得被打搅呢。再说，"他补了一句，"我们一直盼着见到您和您母亲。
+“真怕我打搅了您。”
+他懊恼地摇了摇头。“我方才在写的，或者想写的那些东西，正巴不得被打搅呢。再说，”他补了一句，“我们一直盼着见到您和您母亲。”
 
 ===Original===
 Again their eyes met. Derrick noted the smooth oval of her face and the sensitive curve of her lips. Her expression suggested imagination, a mind at once alert and subjective. She was looking now at her father’s portrait, and he saw the resemblance between these two. And, try as he might, he could not guess her thoughts or what brought her there. But something whispered that a Millicent was again in Beech Lodge.
@@ -187,7 +187,7 @@ It was all so strange, and yet so utterly real, that Derrick did not answer at o
 
 ===Chinese===
 两人的目光又碰在了一处。德里克注意到她那光洁的鹅蛋脸和双唇敏感的曲线。她的神情透着想象力，透出一副既敏锐又主观的头脑。她此刻正望着她父亲的画像，他看出了这两人之间的相像。而他无论如何猜测，也猜不透她的心思，猜不透是什么引她前来。可有什么在耳边低语：山毛榉山庄里又有了米莉森特家的人。
-"我今天原本不知道要来这儿，"她郑重地说，"直到妈妈和我走过那两扇门才知道。那时我就知道了。
+“我今天原本不知道要来这儿，”她郑重地说，“直到妈妈和我走过那两扇门才知道。那时我就知道了。”
 这一切如此离奇，却又如此真切，德里克没有立刻作答。米莉森特的女儿，坐在米莉森特的书房里。这是头一件。而这姑娘周身带着一种无以名状的氛围，使得寻常那套结识的客套显得多余而格格不入。他并不觉得自己仿佛早就认识她，只觉得他们在某个地方、以某种方式，共有着一样什么。
 
 ===Original===
@@ -198,11 +198,11 @@ It was all so strange, and yet so utterly real, that Derrick did not answer at o
 “No; that is, if I understand what you mean. I was looking for a quiet place to work in, found this, and fell in love with it. I went straight to the agent in London and made an offer. He telephoned to Mr. Thursby, and the offer was accepted so quickly that it surprised me﻿—and here we are.”
 
 ===Chinese===
-"请告诉我。"他平静地说。
-"好，若能容我先提几个问题。
-"那就太感谢您了。
-"那么，您盘下山毛榉山庄的时候，知道它的底细吗？
-"不知道；或者说，得看您指什么。我当时正寻一处安静的写作之所，找到了这里，一下子就爱上了它。我径直去伦敦找经纪人开了价。他打电话给瑟斯比先生（Mr. Thursby），价码那么快就被应承下来，倒叫我吃了一惊——我们就这样住进来了。
+“请告诉我。”他平静地说。
+“好，若能容我先提几个问题。”
+“那就太感谢您了。”
+“那么，您盘下山毛榉山庄的时候，知道它的底细吗？”
+“不知道；或者说，得看您指什么。我当时正寻一处安静的写作之所，找到了这里，一下子就爱上了它。我径直去伦敦找经纪人开了价。他打电话给瑟斯比先生（Mr. Thursby），价码那么快就被应承下来，倒叫我吃了一惊——我们就这样住进来了。”
 
 ===Original===
 “It was Perkins who showed you over the house?”
@@ -212,11 +212,11 @@ It was all so strange, and yet so utterly real, that Derrick did not answer at o
 “I’m so sorry,” she said involuntarily.
 
 ===Chinese===
-"领您看房子的，是珀金斯？
-"是的，她一个人在这儿，照管着一切。
-"其余的呢？"她瞥了他一眼，仿佛指望他的直觉。
-"那是我们搬进来之后才发现的。
-"我很难过。"她不由自主地说。
+“领您看房子的，是珀金斯？”
+“是的，她一个人在这儿，照管着一切。”
+“其余的呢？”她瞥了他一眼，仿佛指望他的直觉。
+“那是我们搬进来之后才发现的。”
+“我很难过。”她不由自主地说。
 
 ===Original===
 “But why, Miss Millicent?”
@@ -226,10 +226,10 @@ She stopped abruptly. A whisper came to her that she was saying things of which 
 She nodded thankfully. Yes, he did understand.
 
 ===Chinese===
-"可是为什么呢，米莉森特小姐？
-"因为我敢肯定您本来不会——"
+“可是为什么呢，米莉森特小姐？”
+“因为我敢肯定您本来不会——”
 她突兀地住了口。一声低语到她耳边来：她正在说的这些，她自己也没有十分把握。倘若山毛榉山庄已把它秘密的一线锋芒——那个她早就有知觉的秘密——传给了它的新住户呢？他的脸，正是那种接得住这类事情的人的脸。
-"您方才要说的是：倘若我知道两年前这里出过的事，我就不会要这宅子了。
+“您方才要说的是：倘若我知道两年前这里出过的事，我就不会要这宅子了。”
 她感激地点了点头。是的，他果然明白。
 
 ===Original===
@@ -239,9 +239,9 @@ He shook his head. “Nothing. Shall I go on?”
 She nodded again and, lifting her eyes, took a long straight look at her father’s portrait. Perhaps he was here now, and knew, and was in a way glad she had come. She noted, too, with a sort of thankfulness that Derrick did not sit at the desk.
 
 ===Chinese===
-"那么请容我说一句：为了那个目的走进这间屋子，对您必定意味着什么，我想我是体会得到的。还有，米莉森特小姐，当初我虽不知情，如今是知道了的，而且毫无悔意。
-"毫无？"她低声道。
-他摇了摇头。"毫无。我往下说？"
+“那么请容我说一句：为了那个目的走进这间屋子，对您必定意味着什么，我想我是体会得到的。还有，米莉森特小姐，当初我虽不知情，如今是知道了的，而且毫无悔意。”
+“毫无？”她低声道。
+他摇了摇头。“毫无。我往下说？”
 她又点了点头，抬起眼睛，久久直望着她父亲的画像。也许他此刻就在这里，都知道了，还在某种程度上为她到来而高兴。她还带着几分感激注意到，德里克没有坐在那张书桌前。
 
 ===Original===
@@ -250,9 +250,9 @@ She nodded again and, lifting her eyes, took a long straight look at her father�
 He sent her a quick, searching glance. “It helps to have you say that. Well, after we moved in, the thing, or perhaps it was the influence, grew stronger﻿—I can’t express it in any other way﻿—till presently I was sure we were meant to come. I got some details from Perkins, but they were incomplete; I was convinced that I must wait for more﻿—which would certainly be furnished from some source.” He paused, reflected for a moment, and went on rapidly. “Does it seem impertinent for me, an utter stranger, to be so interested and allow myself to be drawn into something which is not my affair? If it does, I can only assure you that it is not curiosity, or,” he added thoughtfully, “the result of anything I have done or said.”
 
 ===Chinese===
-"我头一回来的时候，"他接着说，"见到了珀金斯。她给了我一种奇怪的印象，但并不全然令人不安。我没有同妹妹商量就定下了这宅子；我被它吸引的那种方式，只是到后来才渐渐开始明白。人家还没告诉我，我就实实在在觉出了这里出过的事。这种事没法解释，可是——"
-"这事不需要解释。"她插嘴道。
-他飞快而锐利地看了她一眼。"听您这样说，我心里踏实了些。是这样，我们搬进来之后，那东西——也许该说那股影响力——越来越强，我没法用别的话表达——不久我就确信，我们是注定要来的。我从珀金斯那里得到一些细节，但不齐全；我深信必须等来更多的——而那更多的，必定会从某个来处送到。"他停了停，寻思片刻，又急急说了下去。"我这样一个十足的外人，这般上心，还由着自己被牵进一件与我无干的事里，您看是否有些唐突？若是唐突，我只能向您担保，这并非出于好奇，也不是"——他若有所思地补了一句——"我做过什么、说过什么的结果。
+“我头一回来的时候，”他接着说，“见到了珀金斯。她给了我一种奇怪的印象，但并不全然令人不安。我没有同妹妹商量就定下了这宅子；我被它吸引的那种方式，只是到后来才渐渐开始明白。人家还没告诉我，我就实实在在觉出了这里出过的事。这种事没法解释，可是——”
+“这事不需要解释。”她插嘴道。
+他飞快而锐利地看了她一眼。“听您这样说，我心里踏实了些。是这样，我们搬进来之后，那东西——也许该说那股影响力——越来越强，我没法用别的话表达——不久我就确信，我们是注定要来的。我从珀金斯那里得到一些细节，但不齐全；我深信必须等来更多的——而那更多的，必定会从某个来处送到。”他停了停，寻思片刻，又急急说了下去。“我这样一个十足的外人，这般上心，还由着自己被牵进一件与我无干的事里，您看是否有些唐突？若是唐突，我只能向您担保，这并非出于好奇，也不是”——他若有所思地补了一句——“我做过什么、说过什么的结果。”
 
 ===Original===
 “It is impossible to think that.”
@@ -261,18 +261,18 @@ He sent her a quick, searching glance. “It helps to have you say that. Well, a
 “Then, some day, if you or Mrs. Millicent will tell me, I’d like to hear more about him; but meantime please be assured that Martin’s being here is all part of the rest of it. I knew what was said and thought about him when I took him on. He told me why he happened to come back at this particular time.”
 
 ===Chinese===
-"谁也不会那样想。
-"您能这样看我很高兴，因为这就说到了马丁。您肯赏光进来，正是为了马丁吧？
-"是的。
-"那么，日后您或者米莉森特太太若是愿意讲给我听，关于他我还想多知道一些；只是眼下请尽管放心，马丁在这里，同其余的一切是一体相连的。雇下他的时候，人家怎么说他、怎么想他，我都知道。他为什么偏偏在这个当口回来，也告诉过我。
+“谁也不会那样想。”
+“您能这样看我很高兴，因为这就说到了马丁。您肯赏光进来，正是为了马丁吧？”
+“是的。”
+“那么，日后您或者米莉森特太太若是愿意讲给我听，关于他我还想多知道一些；只是眼下请尽管放心，马丁在这里，同其余的一切是一体相连的。雇下他的时候，人家怎么说他、怎么想他，我都知道。他为什么偏偏在这个当口回来，也告诉过我。”
 
 ===Original===
 “Why was it?” asked Jean swiftly.
 “He *had* to come. Telling you that seems to explain a good many other things one can’t very well put into words. I know now that Perkins had to stay, that I had to take this house, that you had to pass this way for the first time in many months; and I know, too, that the gathering is not yet quite complete. It is all utterly intangible; there is no one point on which one can put a finger and say the reason lies there; and one of the most remarkable things is that we can meet for the first time and talk like this. It is something more than fate; it is purpose.”
 
 ===Chinese===
-"为什么？"琴急问。
-"他非回来不可。这一句告诉了您，许多别的没法形诸言语的事，仿佛就都解释了。如今我知道，珀金斯非留下不可，我非租下这宅子不可，您非在许多个月里头一回走这条路不可；我还知道，这聚拢还没有全然完成。这一切全然无形无迹，没有哪一点能让人指住说：缘故就在那里；而最不可思议的一桩是，我们素昧平生，竟能这样交谈。这比命运更进一层；这是旨意。
+“为什么？”琴急问。
+“他非回来不可。这一句告诉了您，许多别的没法形诸言语的事，仿佛就都解释了。如今我知道，珀金斯非留下不可，我非租下这宅子不可，您非在许多个月里头一回走这条路不可；我还知道，这聚拢还没有全然完成。这一切全然无形无迹，没有哪一点能让人指住说：缘故就在那里；而最不可思议的一桩是，我们素昧平生，竟能这样交谈。这比命运更进一层；这是旨意。”
 
 ===Original===
 She looked at him wonderingly. The room, with its poignant memories, was speaking to her now, its ancient walls vibrant with mystical messages. Here was the sounding-box of the unknown, where in times past she had thrilled to mysterious whispers. Here her father had sat﻿—himself even, with all his love, something of a mystery﻿—and here at the end his life had been snatched from him. What reason was there to assume that evil and danger had passed away? And till it did pass the tale could not be complete.
@@ -280,7 +280,7 @@ She looked at him wonderingly. The room, with its poignant memories, was speakin
 
 ===Chinese===
 她惊叹地望着他。这间满贮锥心往事的屋子，此刻正在对她说话，古老的墙壁因神秘的讯息而震颤。这里是那未知的共鸣箱，从前她曾在这里为神秘的低语而颤栗。她父亲曾在这里坐过——他自己，纵有满腔的爱，也多少是个谜——而最后，他的性命就在这里被人夺走。凭什么假定邪恶与危险已经过去了呢？它们一日不过去，这故事便一日不得完全。
-"我不打算道谢，"她缓缓地说，"谢您把我这趟进门变得远比预想的容易；只是我一见到马丁，就知道自己该做什么了。妈妈同我一起来的，可她受不住，先往村子去了。我进来时马丁望着我，知道我为何而来。这一点他必定知道。
+“我不打算道谢，”她缓缓地说，“谢您把我这趟进门变得远比预想的容易；只是我一见到马丁，就知道自己该做什么了。妈妈同我一起来的，可她受不住，先往村子去了。我进来时马丁望着我，知道我为何而来。这一点他必定知道。”
 
 ===Original===
 “Would you and your mother feel more comfortable if I sent Martin away?”
@@ -289,10 +289,10 @@ He shook his head. “I am convinced that this need not trouble you. The police 
 “Yes,” she whispered, “it’s the only thing.”
 
 ===Chinese===
-"要是我把马丁打发走，您和您母亲会安心些吗？
-"不，千万别那样做。他不会加害我们。我是说，不要为了我们打发他。倒是您妹妹和您自己，该想一想。
-他摇了摇头。"我确信这一点不必让您操心。警察知道新的人事安排，马丁也知道他们知道。您说的那种危险，不在其中。我要让马丁守着他的蔷薇，珀金斯守着她的家务，直到一样我说不出的东西重新立起来。山毛榉山庄仿佛正在等它。珀金斯和马丁也在等，虽然他们自己不觉得。我自然也在等。还有，米莉森特小姐，我想您也在等，只是您自己不知道。
-"是的，"她低声道，"只有这一条路。
+“要是我把马丁打发走，您和您母亲会安心些吗？”
+“不，千万别那样做。他不会加害我们。我是说，不要为了我们打发他。倒是您妹妹和您自己，该想一想。”
+他摇了摇头。“我确信这一点不必让您操心。警察知道新的人事安排，马丁也知道他们知道。您说的那种危险，不在其中。我要让马丁守着他的蔷薇，珀金斯守着她的家务，直到一样我说不出的东西重新立起来。山毛榉山庄仿佛正在等它。珀金斯和马丁也在等，虽然他们自己不觉得。我自然也在等。还有，米莉森特小姐，我想您也在等，只是您自己不知道。”
+“是的，”她低声道，“只有这一条路。”
 
 ===Original===
 “Then, may I ask something that’s rather difficult to ask? I wouldn’t unless I believed that you too felt something that’s very difficult to express.”
@@ -301,10 +301,10 @@ He shook his head. “I am convinced that this need not trouble you. The police 
 “One cannot escape that,” she said slowly.
 
 ===Chinese===
-"那么，我能问一件颇为难开口的事吗？若不是相信您也感到了某种难以言传的东西，我不会问。
-"请问——是什么？
-"您是否与我同见：我们人人都被种种不理解的影响力包围着，而我们越是能解读它们，艰难的事就越不那么逼人？
-"这一点谁也逃不脱。"她缓缓地说。
+“那么，我能问一件颇为难开口的事吗？若不是相信您也感到了某种难以言传的东西，我不会问。”
+“请问——是什么？”
+“您是否与我同见：我们人人都被种种不理解的影响力包围着，而我们越是能解读它们，艰难的事就越不那么逼人？”
+“这一点谁也逃不脱。”她缓缓地说。
 
 ===Original===
 “I thought as much. But there are some who fight against such powers, and, believing them to be all for evil, are frightened, they know not why. If they are not frightened, they scout them. But since these powers are both for good and evil, and I believe those for good must be the strongest, it is only right to admit that the beneficent and invisible influences are always fighting for readjustments of some kind and will conquer in the end. If this were not the case, what advantage could there be in life? You believe all this?”
@@ -313,10 +313,10 @@ He shook his head. “I am convinced that this need not trouble you. The police 
 “You mean my mother?” she said quickly.
 
 ===Chinese===
-"我也这么想。可是有些人同这类力量相抗，认定它们全是恶的，于是害怕起来，自己也不知道为什么；若是不害怕，便对它们嗤之以鼻。但这些力量既兼着善恶两性，而我相信向善的那些必定最强，那么理当承认：那些冥冥行善的影响力，永远在为这样那样的重整而战，并且终将得胜。倘若不是这样，人生还有什么可取？这些您都信？
-"我不能不信。
-"唉，我妹妹就不信；她说自己太讲实际，这一点我不同她争。人若接受不了这个，心里便装不下别的，只有惶惶不安，多半还有恐惧。所以若蒙容许，我想提议：这一切您不要讲给——讲给任何不像——不像我们这样看的人听。
-"您是指我妈妈？"她赶紧说。
+“我也这么想。可是有些人同这类力量相抗，认定它们全是恶的，于是害怕起来，自己也不知道为什么；若是不害怕，便对它们嗤之以鼻。但这些力量既兼着善恶两性，而我相信向善的那些必定最强，那么理当承认：那些冥冥行善的影响力，永远在为这样那样的重整而战，并且终将得胜。倘若不是这样，人生还有什么可取？这些您都信？”
+“我不能不信。”
+“唉，我妹妹就不信；她说自己太讲实际，这一点我不同她争。人若接受不了这个，心里便装不下别的，只有惶惶不安，多半还有恐惧。所以若蒙容许，我想提议：这一切您不要讲给——讲给任何不像——不像我们这样看的人听。”
+“您是指我妈妈？”她赶紧说。
 
 ===Original===
 He nodded. “You told me she could not face coming in here, but you came, and that explained much.”
@@ -326,13 +326,13 @@ He nodded. “You told me she could not face coming in here, but you came, and t
 She said goodbye. The ordeal she had dreaded was over and concluded in a fashion she never anticipated. It was all strange﻿—and yet not strange. She was persuaded that this interview had been dominated by something her father had left behind, in order that it might fight for what Derrick called readjustment. And in that she was ready to aid to the utmost. There was no room for fear now. She declined Derrick’s offer to walk home with her and went thoughtfully back with a new sense of being fortified in things that for years past had stirred secretly in her soul.
 
 ===Chinese===
-他点了点头。"您告诉我她不敢进来；可您进来了，这就说明了许多。
-"妈妈是不会明白的，"她承认道，"我想您非常明智。可还有别的我能做的吗？
-"有。您若愿意，往后找个时候，把一些我想知道的事讲给我听。我可以带我妹妹来见您吗？
-"请一定来；我们会非常高兴。
+他点了点头。“您告诉我她不敢进来；可您进来了，这就说明了许多。”
+“妈妈是不会明白的，”她承认道，“我想您非常明智。可还有别的我能做的吗？”
+“有。您若愿意，往后找个时候，把一些我想知道的事讲给我听。我可以带我妹妹来见您吗？”
+“请一定来；我们会非常高兴。”
 她道了别。她先前惧怕的那场煎熬过去了，收场的方式是她从未料到的。这一切都离奇——却又并不离奇。她相信，这场会面始终被父亲身后留下的一样什么主宰着，好让它为德里克所说的那种重整去作战。而在这件事上，她愿意竭尽全力相助。此刻再没有恐惧的余地了。她谢绝了德里克送她回家的好意，若有所思地往回走去，带着一种新的感觉：多年来在她灵魂深处悄悄鼓动着的那些东西，如今得了增固。
 
----
+
 ===Original===
 Derrick sat in the study late that night, with no pretense at work. Beech Lodge had dipped into utter silence, and the fire was low. His mind was full of the visitor of the afternoon, whose coming had lent a new significance to his surroundings. Now he perceived more clearly what it must have cost her to come. He was conscious of her communicable courage, the charm of her youth, and above all of the fact that to her also something had whispered from the infinite. How vivid she was, how understanding!
 He wondered, too, what impression she carried away. Had he said too much, or too little? In talking, as he had done, to the daughter of a murdered man while she sat in her father’s study beneath her father’s portrait, in taking on himself the office of avenger﻿—had he not already gone too far and too fast? Could Jean Millicent have done otherwise than approve while she must have been still struggling with profound and reawakened emotions? Had he been stilted and self-assured and pedantic? Had he assumed too much? These questions harassed him.
@@ -365,7 +365,7 @@ Now she swayed, leaning ever a little more forward, till at last her head droope
 “Master,” she pleaded, “master, where are you now? Why did you go; why are you not here where you used to be? The evil waits still, and all is empty and cold and dead without you, all dead, all dead!”
 
 ===Chinese===
-"主人，"她哀告着，"主人，你如今在哪里？你为什么走了；你为什么不在你从前的老地方？那邪恶还在等，没有你，一切全是空、是冷、是死，全死了，全死了！
+“主人，”她哀告着，“主人，你如今在哪里？你为什么走了；你为什么不在你从前的老地方？那邪恶还在等，没有你，一切全是空、是冷、是死，全死了，全死了！”
 
 ===Original===
 The voice ceased like a wail in the night, drowned in silence. Her lips pressed close to the stain till they seemed to infuse into it the message of her own blood, while the blind fingers groped and groped for that they could not find. Then with a sigh that hung tremulous in the throbbing air she moved to the portrait, made a slow, despairing gesture of farewell, and glided back to the door and out of sight.

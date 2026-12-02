@@ -20,7 +20,7 @@ It was on a Saturday night, and I had had a good day. I had got into touch with 
 Such was the programme I mapped out—and I recall to this moment the pleasurable feeling with which I sauntered down Whitehall. My open-air life, in spite of the biting weather, had given me an added strength, of which hunger and lack of sleep could not deprive me. After all, I thought, there is a lot to be said for the physical existence which consists of a continual struggle to provide the body with essentials and leaves untouched the field of the mind. This may sound fantastic, but it holds much validity. Later on, when you have led the life of the homeless at a continuous stretch, your imagination comes into play, and the old appetite for ideas returns, invigorated. But at the outset the material blocks all other avenues of approach; you want to feed your belly, as Kitty would say, and rest your limbs, and your body is clamorous until these things are accomplished.
 
 ===Chinese===
-这便是我拟定的日程——直到此刻，我还记得自己悠悠然走下白厅时那份愉快的心情。我的露天生活，尽管天寒刺骨，却给了我一股额外的力气，饥饿和缺觉都夺不走。毕竟，我想，这种肉身的存在自有其一番道理：它 consists of（全副心思）用在源源不断地为身体挣得必需品上，心智的田地反倒无人惊动。这话听着玄虚，却大有道理。到后来，你一连许多时日过惯了无家可归的生活，想象力便开始运转，对思想的老胃口又回来了，而且更加健旺。可在起初，物质堵死了一切旁的门径；用基蒂的话说，你要喂饱肚皮，要让四肢歇息，这些事没办妥之前，你的身体吵闹不休。
+这便是我拟定的日程——直到此刻，我还记得自己悠悠然走下白厅时那份愉快的心情。我的露天生活，尽管天寒刺骨，却给了我一股额外的力气，饥饿和缺觉都夺不走。毕竟，我想，这种肉身的存在自有其一番道理：它全副心思都用在源源不断地为身体挣得必需品上，心智的田地反倒无人惊动。这话听着玄虚，却大有道理。到后来，你一连许多时日过惯了无家可归的生活，想象力便开始运转，对思想的老胃口又回来了，而且更加健旺。可在起初，物质堵死了一切旁的门径；用基蒂的话说，你要喂饱肚皮，要让四肢歇息，这些事没办妥之前，你的身体吵闹不休。
 
 ===Original===
 It was just after nine when I arrived at the Church Army Shelter. The house has an appearance of prosperity that a little chilled me. Through the wide open door I caught a glimpse of white paint and shining brass, which made me very conscious of my bedraggled skirts. But, after all, I had nothing to fear. I could pay for my bed, and I had experienced so much humanity, such ready kindliness in my travels, that I had forgotten the other side of the picture. A woman directed me to the Sister. I went along a passage, and turning to the right, found myself on a small landing, from which a flight of stairs led down into a very bright and pleasant little kitchen. A young woman, in official cap and apron, was frying sausages which sent forth a most appetising smell.
@@ -188,7 +188,7 @@ There is always something to discover in the land of the homeless. You learn qui
 There were not many people in the road that night, and those that I passed were respectably dressed and seemed to be hurrying home to a nice supper. When I had almost given up hope of its discovery I chanced on the lodging house.
 
 ===Chinese===
-在无家可归者的国度里，永远有新东西可发现。你对街道的了解会大长——寻常日子里它们从不出现在你眼下。贝尔维迪尔路在我看是伦敦最长的一条；一路上满是各种古怪的库房堆栈。我路过印度事务部的办事处，它夹在一家 啤酒店和一个同远洋渔业有关的什么机构中间。大而气派的铜牌记录着一些名不见经传的政府部门的名字，老朽得须发皆白。
+在无家可归者的国度里，永远有新东西可发现。你对街道的了解会大长——寻常日子里它们从不出现在你眼下。贝尔维迪尔路在我看是伦敦最长的一条；一路上满是各种古怪的库房堆栈。我路过印度事务部的办事处，它夹在一家啤酒店和一个同远洋渔业有关的什么机构中间。大而气派的铜牌记录着一些名不见经传的政府部门的名字，老朽得须发皆白。
 
 那晚路上人不多，擦肩而过的几个衣履体面，像是都赶着回家吃一顿好晚饭。就在我几乎断了找到它的念头时，寄宿旅舍撞到了眼前。
 
@@ -226,13 +226,13 @@ I could, I am sure, have sat there longer, but if you rest for more than a few m
 ===Chinese===
 我累得没法细看；落魄者之间那种你总能遇到的体谅与礼数，也使我免于攀谈的搅扰。我就坐在炉边，为自己、也为其余一切人难过。（这房子由《基督教先驱报》布道团经办，我发现他们极有基督教精神。这地方我后来重访过，届时自有一番话可说。但我头一夜流落街头的故事，不可中断它的连贯。）不多时，我又上路了。
 
-我确信本可以在那儿多坐一会儿，可你只要歇上几分钟以上，就会发僵——不光身体，连心智也僵，我说过的那套「麻醉」过程，就得从头再走一遍。我把这个区的许多宽街大路都探了一遍，渐渐折回黑衣修士。已过半夜，斗拳场（the Ring）附近还有一个灯火通明的螺肉摊，几只夜鸟围坐着吃。她们中间一个女人也没有。任何一种摊子都不欢迎女人；说真的，许多咖啡摊主见你独身一个女人，根本不卖给你；即便你劝得动掌柜的让你买杯茶，他的态度也无礼，甚至恶声恶气。男人里最卑贱的标本，只要付得出几便士的茶钱，都大受欢迎。可一到女人身上，就有那条根深蒂固的信条：她们必定不是好货，否则怎么没有家；不是贼就是娼，无论哪一种，哪怕同她们做一笔买卖，都可能招来警察的麻烦。
+我确信本可以在那儿多坐一会儿，可你只要歇上几分钟以上，就会发僵——不光身体，连心智也僵，我说过的那套「麻醉」过程，就得从头再走一遍。我把这个区的许多宽街大路都探了一遍，渐渐折回黑修士。已过半夜，斗拳场（the Ring）附近还有一个灯火通明的螺肉摊，几只夜鸟围坐着吃。她们中间一个女人也没有。任何一种摊子都不欢迎女人；说真的，许多咖啡摊主见你独身一个女人，根本不卖给你；即便你劝得动掌柜的让你买杯茶，他的态度也无礼，甚至恶声恶气。男人里最卑贱的标本，只要付得出几便士的茶钱，都大受欢迎。可一到女人身上，就有那条根深蒂固的信条：她们必定不是好货，否则怎么没有家；不是贼就是娼，无论哪一种，哪怕同她们做一笔买卖，都可能招来警察的麻烦。
 
 ===Original===
 When I hear eloquent and educated women declaim on the platforms as to the wrong done to our sex by some inequality of the law that gives the father priority of control over the child, or makes the husband responsible for his wife’s debts, my mind goes spinning back to those real disabilities which press on woman. Feminism might never have blared its trumpet for all the good it has done the derelict. Women have won the vote, it is true, but they have not won the right to decent lodging house accommodation, they have not won the right to purchase at a coffee stall a cup of tea or coffee or a penny bun. Their only hope of getting such refreshment, with civility, is to accompany a man. Woman qua woman among the derelict bears all the disabilities of her sex—and no one cares a pin about it.
 
 ===Chinese===
-每当我听见口若悬河、受过教育的女人们在讲坛上慷慨陈词，说法律如何偏待我们性别——把对子女的优先监护权给父亲，或叫丈夫为妻子的债务负责——我的心便 spinning（飞转）回那些实实在在压在女人身上的障碍。女权运动就是从没吹响过它的大喇叭，对落魄女人又损失了什么呢。女人是赢得了选票，这不假；可她们没有赢得体面寄宿的权利，没有赢得在咖啡摊上买一杯茶、一杯咖啡或一个便士小面包的权利。她们想有礼貌地得到这样一点饮食，唯一的指望是身边带一个男人。落魄者当中的女人，作为女人，承受着她性别的全部障碍——而没有一个人为此操一个铜子儿的心。
+每当我听见口若悬河、受过教育的女人们在讲坛上慷慨陈词，说法律如何偏待我们性别——把对子女的优先监护权给父亲，或叫丈夫为妻子的债务负责——我的心便飞转回那些实实在在压在女人身上的障碍。女权运动就是从没吹响过它的大喇叭，对落魄女人又损失了什么呢。女人是赢得了选票，这不假；可她们没有赢得体面寄宿的权利，没有赢得在咖啡摊上买一杯茶、一杯咖啡或一个便士小面包的权利。她们想有礼貌地得到这样一点饮食，唯一的指望是身边带一个男人。落魄者当中的女人，作为女人，承受着她性别的全部障碍——而没有一个人为此操一个铜子儿的心。
 
 ===Original===
 I have never been able to understand why because a woman is a prostitute—often because she is tired of being without a bed—Society should be held blameless in withholding from her the rights and privileges of an ordinary citizen. Rightly and properly, public indignation is felt and expressed if a man in any walk of life is refused a glass of beer in a saloon bar, on account of his shabbiness. But no one seems to think it unjust or even strange that a coffee stall keeper should “shoo” off a woman who wants to buy food or drink in the watches of the night. I have tested this particular attitude. I have been out late in my ordinary attire and have asked for a cup of coffee, and I have never been refused. Indeed, the same stall keeper who told me gruffly he did not serve women when I was destitute, was more than affable when I appeared decently dressed. He supposed I was having a look round for curiosity, and was quite ready to give me any number of legends as to his observations of life.
@@ -252,7 +252,7 @@ As I emerged from one of the courts that intersect the main road at the foot of 
 ===Chinese===
 这时街上已非常空了。没有伦敦西区东区那种流连不去的夜生活。人行道仿佛被人一扫而空，严寒的空气里，我的脚步声格外脆响。我并不奔哪个特定的地方去——只随兴之所至，钻进一条小巷，又钻出另一条。经过一个敞开的门洞，里面一个睡着的人影蜷成一团，深深缩在衣裳里。有时过道里、楼梯上也看得见一些人影，都在极度疲惫的酣睡中一动不动，睡得像服了麻醉药。
 
-我从黑衣修士桥桥堍横穿大路的那几条小院里走出来时，发觉身后有人跟随着。我走着，背后响起一阵趔趄迟疑的脚步。我停，那陌生的家伙也停。那感觉鬼气森森，它凿穿了神经和肌肉的麻木，唤醒一种真切的恐惧。我警觉起来，却怎么也下不了决心回头，只加快脚步，穿行在院落窄巷的乱阵里。随即我明白了：我越赶路，就越害怕。追随着我的那个东西已经披上了一身魔性；我觉得自己快要叫出来了。可我攥住了自己，一动不动站定，等着那敌人走上前来。
+我从黑修士桥桥堍横穿大路的那几条小院里走出来时，发觉身后有人跟随着。我走着，背后响起一阵趔趄迟疑的脚步。我停，那陌生的家伙也停。那感觉鬼气森森，它凿穿了神经和肌肉的麻木，唤醒一种真切的恐惧。我警觉起来，却怎么也下不了决心回头，只加快脚步，穿行在院落窄巷的乱阵里。随即我明白了：我越赶路，就越害怕。追随着我的那个东西已经披上了一身魔性；我觉得自己快要叫出来了。可我攥住了自己，一动不动站定，等着那敌人走上前来。
 
 ===Original===
 Along the pavement shuffled a pitiable looking woman, with the worst pair of boots that I have ever seen. She was hugging a shabby looking bundle and shivered every now and then with the cold. Her face was ageless with suffering, her eyes seemed to have lost all memory of hope.
@@ -308,7 +308,7 @@ I nodded acquiescence and we walked along in silence, broken occasionally by my 
 “I don’t know as I wants to talk, mate,” said my escort. “I just thought you might like my arm round your waist.”
 
 ===Chinese===
-这时候我想离开南伦敦，回到熟悉些的地界。我过了黑衣修士桥，沿堤岸走。天气不那么酷烈的时候，河边长椅上还见得到落魄的人；可在这样刺骨的夜里，露天过一夜而能活命的人是没有的。
+这时候我想离开南伦敦，回到熟悉些的地界。我过了黑修士桥，沿堤岸走。天气不那么酷烈的时候，河边长椅上还见得到落魄的人；可在这样刺骨的夜里，露天过一夜而能活命的人是没有的。
 
 我在幽灵似的寂静里走着，只有桥墩上的水声偶尔一破。不多时又遇见一个夜行的人，这回是个男人。一个和气的穷途末路者，怀着友好交往的愿望。
 
@@ -368,7 +368,7 @@ I said that was the case.
 “The workhouse ain’t any good,” said Dick. “Look here, my gal, you come on and have a cup o’ cawfee.”
 
 ===Chinese===
-在这一阶层的社会里——我一向有所发现——沉默是一张王牌。你得让别人先开口。两个男人走过来，在我身边坐下。他们在某处工程上夜班。他们又是战场上的一对老伙计，讲了不少旧事。我坐着，以一个女 人相宜的恰到好处的钦敬听着，而我也得了报偿。
+在这一阶层的社会里——我一向有所发现——沉默是一张王牌。你得让别人先开口。两个男人走过来，在我身边坐下。他们在某处工程上夜班。他们又是战场上的一对老伙计，讲了不少旧事。我坐着，以一个女人相宜的恰到好处的钦敬听着，而我也得了报偿。
 
 「乔治」朝我转过身来。
 

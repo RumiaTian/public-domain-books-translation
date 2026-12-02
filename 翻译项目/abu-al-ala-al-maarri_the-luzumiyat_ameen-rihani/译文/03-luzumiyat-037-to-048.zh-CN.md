@@ -21,7 +21,7 @@ But how to rise once in the depth, I cry,
 And cowardly behind my logic slink.
 
 ===Chinese===
-我身内的那个“我”（I）站在井沿上，
+我身内的那个「我」（I）站在井沿上，
 一心想跳进井里喝上一口水；
 可是一旦落入深处怎样再上来？我喊道，
 便怯懦地缩到我的逻辑背后溜走。
@@ -35,10 +35,10 @@ And I: “Why wear it? Leave it here, and go
 Away without it﻿—little do I care.”
 
 ===Chinese===
-她说：“这副重担我还得背多久？
-这身褴褛我还得穿多久？”
-我说：“何必穿它？把它留在这儿，
-扔下它走吧——我才不在乎呢。”
+她说：「这副重担我还得背多久？
+这身褴褛我还得穿多久？」
+我说：「何必穿它？把它留在这儿，
+扔下它走吧——我才不在乎呢。」
 
 ## XL / 四十
 
@@ -52,7 +52,7 @@ Both Rope and Pail; he offered them and said:
 但有一回我们正吵着架，门
 被一位来客推开，他手里
 提着绳子和水桶；他把它们递上来说：
-“喝吧，若你们愿意——只此一次，再无来日。”
+「喝吧，若你们愿意——只此一次，再无来日。」
 
 ## XLI / 四十一
 
@@ -78,8 +78,8 @@ But no one answers save the moaning wind.
 
 ===Chinese===
 我们走到一扇门前，在那里读到铭文：
-“致人类心灵的一切朝圣者：
-敲了门便继续前行！”我们敲了又敲，敲个不停；
+「致人类心灵的一切朝圣者：
+敲了门便继续前行！」我们敲了又敲，敲个不停；
 却无人应门，唯有呜咽的风。
 
 ## XLIII / 四十三
@@ -149,8 +149,8 @@ Which God, that we might understand, repeats.”
 ===Chinese===
 我在隐秘的街巷里听见有人低语——
 在那里，每个智者都遇见同一个哑影：
-“我们不过是时间唇边落下的字词，
-神为了让我们听懂，又将它们复述。”
+「我们不过是时间唇边落下的字词，
+神为了让我们听懂，又将它们复述。」
 
 ## XLVIII[39] / 四十八[39]
 
@@ -161,7 +161,7 @@ That Man was once the bed on which she slept﻿—
 The walking dust was once a thing of stone.”
 
 ===Chinese===
-另一个人说：“那蠕行的蛆虫
+另一个人说：「那蠕行的蛆虫
 在她论人类血肉与骨骸的讲说里已表明：
 人曾是她睡过的床——
-这行走的尘土曾是石头做的东西。”
+这行走的尘土曾是石头做的东西。」

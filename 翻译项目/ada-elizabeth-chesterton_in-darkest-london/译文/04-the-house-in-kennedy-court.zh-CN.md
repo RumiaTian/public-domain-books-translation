@@ -1,4 +1,4 @@
-## IV The House in Kennedy Court / 四　肯尼迪院的屋子
+## IV The House in Kennedy Court / 四　肯尼迪大院的屋子
 
 ===Original===
 Somewhere at the back of the Holborn Restaurant—out of one of those queer streets that seem off the map of London—there is a paved court. Tumbledown dwellings surround it, swarming with humanity, and when you enter through the archway you feel you might be in Montmartre. At the top of the court there is a wooden door with a latch. Lift the latch and you will find yourself in a world of which the ordinary well-fed man or woman has no knowledge.
@@ -12,7 +12,7 @@ Through dark arches on either side of the fireplace is a vista of another room, 
 ===Chinese===
 在霍尔本餐馆背后某处——从那些仿佛不在伦敦地图上的怪街里穿出一条——有一片石板铺地的小院。摇摇欲坠的住屋围着它，人声鼎沸；从拱门底下走进去，你会疑心自己到了蒙马特。院子顶头有一扇木门，门上带门闩。掀起门闩，你就进了一个世界——寻常的饱食男女对这个世界一无所知。
 
-那是肯尼迪院（Kennedy Court）这所经伦敦郡议会查验的寄宿旅舍的厨房。
+那是肯尼迪大院（Kennedy Court）这所经伦敦郡议会查验的寄宿旅舍的厨房。
 
 地面是沥青的，墙刷了白灰，齐腰高绕墙一圈搭着搁板——高度恰好够疲惫的脊背倚靠。搁板前是木条长凳，笔直而毫不通融，每天晚上都挤满了女人。我头一晚去时，刚从苦雨里一头扎进巨大的焦炭炉的火光里，炉膛凸进屋来，屋里点着一盏昏暗的煤气灯，偶尔蹿起一阵没头没脑的亮光。
 
@@ -182,13 +182,13 @@ Evanescent feeling? Easy tears? Hysterical outburst? Not a bit of it. Wait until
 
 她渐渐平静了些；猛然间她一跃而起，放声大笑起来，笑了个够，又从大衣底下摸出一个纸包，把挑好的几只猪蹄分给大家。
 
-转瞬即逝的感情？廉价的眼泪？歇斯底里的发作？全不是。等到你自己没有家可以哭泣，你就懂了。等到你也在街头走动，与同类隔绝得像在沙漠里一样，你就懂了。等到你好不容易碰上一回运气，凑足了付一张床的钱，能够认领那么一点名叫「家」的利益与温情的共同体，你就懂了。那时，只要你的脚一迈过门槛——不管是肯尼迪院的厨房、滑铁卢桥路的宿夜所，还是随便哪家公共寄宿处——你都会豁出去，笑、喊、嘲骂，把漫长疲惫的时辰里积压的情感一齐释放出来。
+转瞬即逝的感情？廉价的眼泪？歇斯底里的发作？全不是。等到你自己没有家可以哭泣，你就懂了。等到你也在街头走动，与同类隔绝得像在沙漠里一样，你就懂了。等到你好不容易碰上一回运气，凑足了付一张床的钱，能够认领那么一点名叫「家」的利益与温情的共同体，你就懂了。那时，只要你的脚一迈过门槛——不管是肯尼迪大院的厨房、滑铁卢桥路的宿夜所，还是随便哪家公共寄宿处——你都会豁出去，笑、喊、嘲骂，把漫长疲惫的时辰里积压的情感一齐释放出来。
 
 ===Original===
 I want to make it quite plain that my friend of the pigs’ trotters was not in the least degree under the influence of drink. Throughout my adventures in the underworld, I did not meet a drunken woman. There is a fixed idea also that those poor little prostitutes, with their pitiful earnings of pence and shillings (it is an event if they should get a pound), spend a large proportion of their income in alcoholic refreshment. This is not so. The girls I met at Kennedy Court, like those I met at Camden Town, the Old Kent Road and all over London, are very moderate in their spirituous tastes. There is a freehanded dispensation of chocolate, and they are extravagant in the matter of fruitdrops and lemonade, but they rarely buy drink for themselves, and there is not much cigarette smoking. The causes for this abstinence may be economic, though, personally, I do not believe that shortage of money affects the manner in which that money is spent. If a woman wants drink, be she in the possession of fourpence, four shillings or four pounds, drink she will have. But, as I say, it is not a craving from which these pretty young prostitutes suffer.
 
 ===Chinese===
-我要说清楚：我这位猪蹄朋友丝毫没有沾酒。我在底层世界的全部历险中，没有遇见过一个喝醉的女人。还有一种成见，说那些可怜的小妓女，挣的是便士先令的可怜钱（挣到一镑就算件大事了）——却把收入的一大半花在酒上。事实并非如此。我在肯尼迪院见到的姑娘们，同我在卡姆登镇、老肯特路和整个伦敦见到的一样，对杯中之物相当节制。巧克力倒是出手大方，水果糖和柠檬水上也挥霍，但她们很少给自己买酒，香烟也抽得不多。这种节制的原因也许是经济上的；不过我个人并不相信缺钱能改变花钱的方式。一个女人若想喝酒，不论她手里是四便士、四先令还是四镑，酒总是要喝的。但正如我所说，这种渴求，这些漂亮年轻妓女并不受它的苦。
+我要说清楚：我这位猪蹄朋友丝毫没有沾酒。我在底层世界的全部历险中，没有遇见过一个喝醉的女人。还有一种成见，说那些可怜的小妓女，挣的是便士先令的可怜钱（挣到一镑就算件大事了）——却把收入的一大半花在酒上。事实并非如此。我在肯尼迪大院见到的姑娘们，同我在卡姆登镇、老肯特路和整个伦敦见到的一样，对杯中之物相当节制。巧克力倒是出手大方，水果糖和柠檬水上也挥霍，但她们很少给自己买酒，香烟也抽得不多。这种节制的原因也许是经济上的；不过我个人并不相信缺钱能改变花钱的方式。一个女人若想喝酒，不论她手里是四便士、四先令还是四镑，酒总是要喝的。但正如我所说，这种渴求，这些漂亮年轻妓女并不受它的苦。
 
 ===Original===
 The level of discussion in any public lodging house is not high. Small interest is shown in politics, and, save to a few women who have obviously drifted from different social strata, literature is a sealed book. Fashion is a fruitful topic of interest, and the passion for crossword puzzles, or the immediate equivalent, runs very high. Local gossip always holds the attention. So-and-so’s mother’s adventure with the lodger—the prospect of a job for a young sister—plans for the future when your own or a friend’s man comes out of gaol. Over and over again these things are talked over, and, save when an emotional tornado breaks up the calm, the conversation is leisurely, one might say spacious.
@@ -258,9 +258,9 @@ For the accommodation I have outlined—the use of a soiled bed, cold water and 
 The process of undressing for the outcast is simple. A dim gas mantle gave an irritating light which enabled me darkly to follow the movements of my room mates. The general custom is to sleep—in the winter at all events—in all your clothes, removing your hat and shoes for the sake of courtesy. The younger girls take off their outer garments sometimes, but the older hands cling tightly to every stitch; a course—as I was subsequently to discover—highly to be commended.
 
 ===Chinese===
-盥洗设施的匮乏不限于肯尼迪院。女子公共寄宿旅舍在这方面一概短缺，宗教团体办的几家通常设备好些。
+盥洗设施的匮乏不限于肯尼迪大院。女子公共寄宿旅舍在这方面一概短缺，宗教团体办的几家通常设备好些。
 
-我上面描写的这些待遇——一张脏床、冷水、旅舍厨房——收费每夜一先令两便士。这是一笔划算的租金：每周八先令两便士的床位费，足够提供干净床单、像样的浴室和人的境况了。可即便打着生意的算盘劝说，我也没能让任何人动一动。于是，在离伦敦最奢华的地段一箭之遥的地方，你看到的情况，就实质而言与贫民窟相差无几。肯尼迪院的这些话，以轻重不同的程度，同样适用于其他各家寄宿旅舍。
+我上面描写的这些待遇——一张脏床、冷水、旅舍厨房——收费每夜一先令两便士。这是一笔划算的租金：每周八先令两便士的床位费，足够提供干净床单、像样的浴室和人的境况了。可即便打着生意的算盘劝说，我也没能让任何人动一动。于是，在离伦敦最奢华的地段一箭之遥的地方，你看到的情况，就实质而言与贫民窟相差无几。肯尼迪大院的这些话，以轻重不同的程度，同样适用于其他各家寄宿旅舍。
 
 落魄者的脱衣程序很简单。一盏昏暗的煤气灯罩发出恼人的光，让我得以影影绰绰地看清同屋人的动作。通行的习惯是和衣而睡——至少冬天如此——出于礼貌才脱掉帽子鞋子。年轻姑娘们有时脱去外衣，老手们则紧抱着每一针每一线不放；这一手——我后来发现——大可推崇。
 
@@ -296,7 +296,7 @@ Presently the old crone extinguished the defective gas mantle, the noise died aw
 
 「我自己有一套公寓，亲爱的，陈设漂亮，电灯、冷热水俱全。可如今这些商家真烦人；我只好离开了。你瞧，我回不去，因为他们非要我结清账单不可。这个，」她说着，做了一个雍容的手势，「就是我穿两套衣裳的缘故。」
 
-不多时，老虔婆熄了那盏不济的煤气灯罩，楼下厨房的喧闹沉了下去，肯尼迪院安定入眠。我睡了，但睡得断断续续。我从没想到，竟有这么多女人没有居所、没有家；而我，纯粹出于境遇的推挤、毫无半点个人的功德，竟两样俱全——这个认知像一根刺扎在心头：一桩生疼的不公。为什么这些年轻的姑娘、这些年长的女人，就该被切断了那些东西——没有它们灵魂便无法开花的东西？为什么我，还有成百上千个像我一样的人，就该睡得柔软安稳，而她们拖着沉重的脚步走街，或者至多在污渍斑斑的地方挨过一夜？
+不多时，老虔婆熄了那盏不济的煤气灯罩，楼下厨房的喧闹沉了下去，肯尼迪大院安定入眠。我睡了，但睡得断断续续。我从没想到，竟有这么多女人没有居所、没有家；而我，纯粹出于境遇的推挤、毫无半点个人的功德，竟两样俱全——这个认知像一根刺扎在心头：一桩生疼的不公。为什么这些年轻的姑娘、这些年长的女人，就该被切断了那些东西——没有它们灵魂便无法开花的东西？为什么我，还有成百上千个像我一样的人，就该睡得柔软安稳，而她们拖着沉重的脚步走街，或者至多在污渍斑斑的地方挨过一夜？
 
 ===Original===
 The tragedy of the outcast came very close to me next morning. Ida woke us up about nine, and from under the clothes my room mates emerged, like full fledged chrysalis, completely clothed. The lady of the flat was not very cheerful. Like the rest, she dressed herself entirely in bed—an art that cannot easily be learned—and then, when the second coat was buttoned and she crawled from the dirty sheets, she began to cry.

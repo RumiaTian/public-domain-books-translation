@@ -68,7 +68,7 @@ I have heard thee asking thy Companion,
 我见过你与老人星（Canopus）同行，
 穿过夜的星辰旷野；
 我听过你询问你的同伴：
-“我的杖如今何在，你的光又何在？”
+「我的杖如今何在，你的光又何在？」
 
 ===Original===
 Abu al-ʻAlaʼ, in the heaving darkness,
@@ -138,7 +138,7 @@ Than all the Heaven-taught Armorers of yore.
 
 ===Chinese===
 无论它在哪里，哦！由它在吧，我的兄弟。——
-你虽被“三重囚禁”[1]，却已为我们
+你虽被「三重囚禁」[1]，却已为我们
 锻出比古昔一切天启铸甲师更坚实的武器，
 足以迎战那终身的战役。
 
@@ -149,7 +149,7 @@ As the whirlwind that compels the ocean,
 As the thunder that compels the wind.
 
 ===Chinese===
-“三重囚禁”的你，在心智的无垠王国里，
+「三重囚禁」的你，在心智的无垠王国里，
 其实同样地雄强，
 像驱迫海洋的旋风，
 像驱迫长风的雷霆。
@@ -161,7 +161,7 @@ Freer than the bearers of the sceptre—
 Freer than the winged lords of the air.
 
 ===Chinese===
-“三重囚禁”的你，实在比那骑牝马的
+「三重囚禁」的你，实在比那骑牝马的
 无主阿拉伯人更自由——
 比执掌权杖者更自由——
 比空中展翼的君王更自由。
@@ -173,7 +173,7 @@ Thou hast undermined the triple prison
 Of the mind and heart and soul of man.
 
 ===Chinese===
-“三重囚禁”的你，曾那样吟唱自由，
+「三重囚禁」的你，曾那样吟唱自由，
 如她英雄中寥寥数人所能；
 你已掘毁那三重的牢狱——
 囚着人之心智、心灵与灵魂的牢狱。
@@ -208,7 +208,7 @@ When Christendom was groping amid the superstitions of the Dark Ages, and the No
 Abu al-ʻAlaʼ al-Maʻarri,[2] the Lucretius of Islam, the Voltaire of the East, was born in the spring of the year 973 AD, in the obscure village of Maʻarra,[3] which is about eighteen hours’ journey south of Halab (Aleppo). And instead of Ahmad ibn Abdallah ibn Sulaiman ut-Tanukhi (of the tribe of Tanukh), he was called Abu al-ʻAlaʼ (the Father of the Sublime), by which patronymic of distinction he is popularly known throughout the Arabic speaking world.
 
 ===Chinese===
-阿布·阿拉·麦阿里[2]——伊斯兰的卢克莱修（Lucretius）、东方的伏尔泰（Voltaire）——公元 973 年春生于麦阿拉（Maʻarra）[3]，一座无名的村落，在哈莱卜（阿勒颇）以南约十八小时路程的地方。人们不叫他艾哈迈德·伊本·阿卜杜拉·伊本·苏莱曼·坦努希（Ahmad ibn Abdallah ibn Sulaiman ut-Tanukhi，属坦努赫部族），而叫他阿布·阿拉（Abu al-ʻAlaʼ，意即「崇高者之父」）；凭着这个显赫的父名，他在整个阿拉伯语世界广为人知。
+阿布·阿拉·麦阿里[2]——伊斯兰的卢克莱修（Lucretius）、东方的伏尔泰（Voltaire）——公元 973 年春生于麦阿拉（Maʻarra）[3]，一座无名的村落，在哈莱卜（阿勒颇）以南约十八小时路程的地方。人们不叫他艾哈迈德·伊本·阿卜杜拉·伊本·苏莱曼·坦努希（Ahmad ibn Abdallah ibn Sulaiman ut-Tanukhi，属坦努赫部族），而叫他阿布·阿拉（Abu al-ʻAlaʼ，意即「崇高者之父」）；凭着这一显赫的尊称（父名），他在整个阿拉伯语世界广为人知。
 
 ===Original===
 When a boy, Abu al-ʻAlaʼ was instructed by his father; and subsequently he was sent to Halab, where he pursued his studies under the tutelage of the grammarian Muhammad ibn Abdallah ibn us-Sad. His literary proclivity was evinced in his boyhood, and he wrote verse, we are told, before he was ten. Of these juvenile pieces, however, nothing was preserved.
@@ -443,7 +443,7 @@ Of blond Illusion and its golden snare.
 ===Chinese===
 哦，我的同伴，夜美得非凡，
 比黎明与黄昏披戴的一切更美；
-也比金发的“幻妄”（Illusion）与其黄金罗网
+也比金发的「幻妄」（Illusion）与其黄金罗网
 所拥有的一切镀金时日更美。
 
 ## III[26] / 三[26]
@@ -542,7 +542,7 @@ And lo! we have the Cradle of the Grave.
 但无论是尘土、烈焰还是泡沫，安拉的
 巨剑总劈开这神秘生命天海的
 行星与波涛；看哪！
-我们便有了那“坟墓的摇篮”。
+我们便有了那「坟墓的摇篮」。
 
 ## X / 十
 
@@ -876,9 +876,9 @@ Who's at the mercy now of Ababil."
 
 ===Chinese===
 终有一日，哭泣的哈迪勒（Hadil）的女儿们
-会对夜莺们说：“让我们
+会对夜莺们说：「让我们
 替人类兄弟向安拉申诉吧，
-他如今正落在阿巴比尔（Ababil）的掌心里。”
+他如今正落在阿巴比尔（Ababil）的掌心里。」
 
 ## XXXIV / 三十四
 
@@ -945,7 +945,7 @@ But how to rise once in the depth, I cry,
 And cowardly behind my logic slink.
 
 ===Chinese===
-我身内的那个“我”（I）站在井沿上，
+我身内的那个「我」（I）站在井沿上，
 一心想跳进井里喝上一口水；
 可是一旦落入深处怎样再上来？我喊道，
 便怯懦地缩到我的逻辑背后溜走。
@@ -959,10 +959,10 @@ And I: “Why wear it? Leave it here, and go
 Away without it﻿—little do I care.”
 
 ===Chinese===
-她说：“这副重担我还得背多久？
-这身褴褛我还得穿多久？”
-我说：“何必穿它？把它留在这儿，
-扔下它走吧——我才不在乎呢。”
+她说：「这副重担我还得背多久？
+这身褴褛我还得穿多久？」
+我说：「何必穿它？把它留在这儿，
+扔下它走吧——我才不在乎呢。」
 
 ## XL / 四十
 
@@ -976,7 +976,7 @@ Both Rope and Pail; he offered them and said:
 但有一回我们正吵着架，门
 被一位来客推开，他手里
 提着绳子和水桶；他把它们递上来说：
-“喝吧，若你们愿意——只此一次，再无来日。”
+「喝吧，若你们愿意——只此一次，再无来日。」
 
 ## XLI / 四十一
 
@@ -1002,8 +1002,8 @@ But no one answers save the moaning wind.
 
 ===Chinese===
 我们走到一扇门前，在那里读到铭文：
-“致人类心灵的一切朝圣者：
-敲了门便继续前行！”我们敲了又敲，敲个不停；
+「致人类心灵的一切朝圣者：
+敲了门便继续前行！」我们敲了又敲，敲个不停；
 却无人应门，唯有呜咽的风。
 
 ## XLIII / 四十三
@@ -1073,8 +1073,8 @@ Which God, that we might understand, repeats.”
 ===Chinese===
 我在隐秘的街巷里听见有人低语——
 在那里，每个智者都遇见同一个哑影：
-“我们不过是时间唇边落下的字词，
-神为了让我们听懂，又将它们复述。”
+「我们不过是时间唇边落下的字词，
+神为了让我们听懂，又将它们复述。」
 
 ## XLVIII[39] / 四十八[39]
 
@@ -1085,10 +1085,10 @@ That Man was once the bed on which she slept﻿—
 The walking dust was once a thing of stone.”
 
 ===Chinese===
-另一个人说：“那蠕行的蛆虫
+另一个人说：「那蠕行的蛆虫
 在她论人类血肉与骨骸的讲说里已表明：
 人曾是她睡过的床——
-这行走的尘土曾是石头做的东西。”
+这行走的尘土曾是石头做的东西。」
 
 ## XLIX[40] / 四十九[40]
 
@@ -1098,13 +1098,13 @@ And still another: “We are coins which fade
  To cheat Iblis: the good and bad alike
  Are spent by Fate upon a passing shade.”
 ===Chinese===
-还有一个人说：“我们是渐渐磨损的钱币，
+还有一个人说：「我们是渐渐磨损的钱币，
 
 在流通中磨损——是安拉铸下的钱币，
 
 为的是瞒骗伊布利斯（Iblis）：善与恶一样，
 
-都被命运花在一个匆匆而过的影子上。”
+都被命运花在一个匆匆而过的影子上。」
 
 ## L[41] / 五十[41]
 
@@ -1118,9 +1118,9 @@ And in the pottery the potter cried,
 
 这时主宰的全副骄傲正照在他的作品上——
 
-“这是怎么回事，拉比（Rabbi）？我，你的奴隶，竟能造出
+「这是怎么回事，拉比（Rabbi）？我，你的奴隶，竟能造出
 
-无人敢嘲弄的器皿？”
+无人敢嘲弄的器皿？」
 
 ## LI / 五十一
 
@@ -1130,13 +1130,13 @@ The Earth then spake: “My children silent be;
  He makes a mess of me to nourish you,
  Then makes a mess of you to nourish me.”
 ===Chinese===
-于是大地开口说：“我的孩子们，安静些；
+于是大地开口说：「我的孩子们，安静些；
 
 骆驼和跳蚤在神眼里是一回事：
 
 祂把我糟践成秽土，好滋养你们，
 
-再把你们糟践成秽土，好滋养我。”
+再把你们糟践成秽土，好滋养我。」
 
 ## LII / 五十二
 
@@ -1214,7 +1214,7 @@ I laugh, but in my laughter-cup I pour
 
 讥诮的眼泪和深重的忧郁；
 
-我这被“怀疑”（Doubt）之手击碎的人，
+我这被「怀疑」（Doubt）之手击碎的人，
 
 已如玻璃，再无重铸之日。
 
@@ -1347,7 +1347,7 @@ The snivelling sheikh says he’s without a garb,
 When in the tap-house he had pawned his cloak,
 
 ===Chinese===
-“酒是被禁止的，”这些老实人说，
+「酒是被禁止的，」这些老实人说，
 可轮到他们自己，便把教法废去；
 那抽着鼻涕的谢赫说自己没了衣袍——
 其实他在小酒铺里已把斗篷典当，
@@ -1362,8 +1362,8 @@ If pulpits tumble down, I’m not to blame.
 
 ===Chinese===
 又或是在淫欲之屋里。教士的名号
-与教士的头巾，从前本属“羞耻”所有——
-而“羞耻”如今正在讲坛上布道——
+与教士的头巾，从前本属「羞耻」所有——
+而「羞耻」如今正在讲坛上布道——
 倘若讲坛坍塌下来，罪不在我。
 
 ## LXVII / 六十七
@@ -1446,7 +1446,7 @@ Where Reason is the prophet and the guide.
 
 ===Chinese===
 啊！由他们在沼泽里摸索，或者骑着
-他们那疲乏的“神话”沿山麓而行；
+他们那疲乏的「神话」沿山麓而行；
 兄弟啊，随我一起登上高处吧，
 在那里，理性就是先知，就是引路人。
 
@@ -1459,8 +1459,8 @@ I am the child of Time, my tribe, mankind,
 And now this world’s my caravanseri.
 
 ===Chinese===
-“你的信仰与信条是什么？”他们这样问我，
-“你是何人？亮出你的世系来。”——
+「你的信仰与信条是什么？」他们这样问我，
+「你是何人？亮出你的世系来。」——
 我是时间之子，我的部族，是全人类，
 而今这整个世界，就是我的商队客栈。
 
@@ -1476,7 +1476,7 @@ The Tailor of the Universe will sew.
 把你自己裹进羊毛里去吧，我的苏菲朋友，自去
 走你的路；我裹着棉衣，反倒越长越聪明；
 但我们自己本是尘土的碎布，而不久
-那“宇宙的裁缝”就要动针缝缀。
+那「宇宙的裁缝」就要动针缝缀。
 
 ## LXXV / 七十五
 
@@ -1489,7 +1489,7 @@ Before whom Saturn and the Heavens kneel.
 ===Chinese===
 是啊！那只神秘之手会突然封结
 圣徒的虔敬与罪人的福乐；
-他们崇拜土星（Saturn），而我崇拜“唯一者”，
+他们崇拜土星（Saturn），而我崇拜「唯一者」，
 在祂面前，土星与诸天齐齐跪拜。
 
 ## LXXVI / 七十六
@@ -1503,8 +1503,8 @@ The pasture here is full of noxious weeds.”
 ===Chinese===
 在纷纷崩塌的信条废墟之间，
 探路人骑在驼背上吹响芦笛，
-向着他的族人高呼——“我们离开这儿吧！
-这片牧场上长满了毒草。”
+向着他的族人高呼——「我们离开这儿吧！
+这片牧场上长满了毒草。」
 
 ## LXXVII[47] / 七十七[47]
 
@@ -1517,8 +1517,8 @@ While Right and Reason are denied a shroud.
 ===Chinese===
 在我们中间，虚妄总被高声宣告，
 真理却只低声说给良心那躬身
-俯首的幽灵；是啊！“错误”永远戴着王冠，
-“公义”与“理性”却连一袭裹尸布也得不到。
+俯首的幽灵；是啊！「错误」永远戴着王冠，
+「公义」与「理性」却连一袭裹尸布也得不到。
 
 ## LXXVIII / 七十八
 
@@ -1531,8 +1531,8 @@ Do what they deem is wrong, and go thy way.”
 ===Chinese===
 为什么还要在这黑暗的国度里缴纳贡赋？
 为什么还要随着喧嚷的人群停下祈祷？
-哦！听那内在的声音：——“你若要行得正，
-就去做他们认为错的事，然后走你的路。”
+哦！听那内在的声音：——「你若要行得正，
+就去做他们认为错的事，然后走你的路。」
 
 ## LXXIX / 七十九
 
@@ -1571,7 +1571,7 @@ Above your heads; Oh! take it up and strike!
 The lion of tyranny is only sleeping.
 
 ===Chinese===
-起来！看哪！那“大笑”与“恸哭”
+起来！看哪！那「大笑」与「恸哭」
 正揭示主人悬守在你们
 头顶上的那件武器；哦！拾起它，出击吧！
 暴虐的雄狮此刻不过是在酣睡。
@@ -1602,7 +1602,7 @@ In his enduring vessels Time and Space.
 太阳便这样写了又涂去，
 那些圣哲徒然追摹的神秘符号——
 因为神的万千世界，全都收存在
-他那恒久的容器“时间”与“空间”里。
+他那恒久的容器「时间」与「空间」里。
 
 ## LXXXIV / 八十四
 
@@ -1614,7 +1614,7 @@ And those who think me—even these I bless.
 
 ===Chinese===
 我全部的学识，我想，不过是一层面纱，
-遮掩着我那“虚无”的幽灵；
+遮掩着我那「虚无」的幽灵；
 话虽如此，总有人把我看作智者，
 也有人把我看作——这样的人，我也祝福。
 
@@ -1656,7 +1656,7 @@ In drafts on Heaven or on the winds that blow.
 
 ===Chinese===
 命运那微妙的路数，我了然于心；
-她在我身上玩她那“予了便走”的游戏。
+她在我身上玩她那「予了便走」的游戏。
 灾祸我一律现款收讫，而欢乐呢，
 只凭向上天或长风开出的期票。
 
@@ -1728,7 +1728,7 @@ The hand of Sin has written on thy face
 看哪！遮蔽你灵魂的那道面纱已被撕裂，
 你全部的秘密都随风飘散：
 罪恶之手已在你脸上写下
-“醒来吧，这些不合时宜的皱纹便是警告！”
+「醒来吧，这些不合时宜的皱纹便是警告！」
 
 ## XCIII[49][50] / 九十三[49][50]
 
@@ -1767,9 +1767,9 @@ Thy Promise of another life on this—
 To have spared us both, it were a boon indeed.
 
 ===Chinese===
-“不可杀人！”——神啊，你的话我们谨守，
+「不可杀人！」——神啊，你的话我们谨守，
 尽管你那两位噬人灵魂的天使，
-正以今生喂养你“另有一生”的应许——
+正以今生喂养你「另有一生」的应许——
 若肯把我们两个一并宽免，那确是恩典。
 
 ## XCVI[54] / 九十六[54]
@@ -1980,7 +1980,7 @@ Has only two Companions—Whence and Why.
 罪恶之路敞阔如天空，
 德行之路却窄似针眼；
 而不论走此路还是彼路，热切的灵魂
-只有两个同伴——“从何”（Whence）与“为何”（Why）。
+只有两个同伴——「从何」（Whence）与「为何」（Why）。
 
 ## CXI / 一百一十一
 
@@ -2007,7 +2007,7 @@ O Soul, I do not know a single thing!
 ===Chinese===
 荨麻从哪里得来它苦毒的螫刺？
 蜜蜂从哪里采来它们的蜂蜜？
-我们的同伴——“从何”与“为何”——又从何而来？
+我们的同伴——「从何」与「为何」——又从何而来？
 灵魂啊，我连一件事也不知道！
 
 ## CXIII / 一百一十三
@@ -2191,7 +2191,7 @@ D. S. 马戈柳思（D. S. Margoliouth）教授也已将《阿布·阿拉书信�
 4. When he visited Baghdad he was about thirty-seven years of age. And when he went to attend a lecture there by one of the leading scholars, he was called by the lecturer, *istabl*, which is Syrian slang for blind. ↩︎
 
 ===Chinese===
-4. 他造访巴格达时约三十七岁。一次他去听当地一位领衔学者的讲学，被讲课者唤作「istabl」——这是叙利亚俚语里对盲人的叫法。 ↩︎
+4. 他造访巴格达时约三十七岁。一次他去听当地一位领衔学者的讲学，被讲课者唤作「伊斯塔布勒（*istabl*）」——这是叙利亚俚语里对盲人的叫法。 ↩︎
 
 
 ===Original===
@@ -2319,9 +2319,9 @@ D. S. 马戈柳思（D. S. Margoliouth）教授也已将《阿布·阿拉书信�
 ===Chinese===
 15. 我们从宰海比那里读到下面这段：
 「一天，其中一位论敌来到阿布·阿拉跟前，他亲自讲述那次谈话道：『人们引述你的、议论你的，究竟是什么？』我问。
-「『是假的；他们嫉妒我。』他答道。
-「『你有什么能激起他们的嫉妒？这个世界和那个世界，你都已留给他们了。』
-「『还有那个世界？』诗人喃喃道，带着疑问，带着沉吟。『那个世界也留给他们了？』」 ↩︎
+『是假的；他们嫉妒我。』他答道。
+『你有什么能激起他们的嫉妒？这个世界和那个世界，你都已留给他们了。』
+『还有那个世界？』诗人喃喃道，带着疑问，带着沉吟。『那个世界也留给他们了？』」 ↩︎
 
 
 ===Original===

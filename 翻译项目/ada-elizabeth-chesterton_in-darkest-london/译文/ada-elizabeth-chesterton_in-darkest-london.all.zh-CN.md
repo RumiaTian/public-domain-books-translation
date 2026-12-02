@@ -94,7 +94,7 @@ The portress told me that there was no accommodation for itinerant wayfarers—t
 
 「可我没地方可去，」我恳求道，「难道没有一个能落脚的地方吗？」
 
-「哈克尼的梅尔街有一家救世军收容所（Shelter），那儿给你免费的床和早餐。不过路很远，」她又补一句，「我也不能保证他们收你，可能没床了。」
+「哈克尼的马尔街有一家救世军收容所（Shelter），那儿给你免费的床和早餐。不过路很远，」她又补一句，「我也不能保证他们收你，可能没床了。」
 
 ===Original===
 It was rather a miserable prospect. Mare Street, Hackney, is a hideous distance from Tottenham Court Road, especially if you walk all the way, and the cold was growing every moment more intense. Just for a second I was tempted to go home. Never had the prospect of a comfortable bed held such allurement. But I stiffened my will and went on. I had vowed to take adventure where it found me, in my struggle to earn a living, and there was nothing for it but to walk.
@@ -102,7 +102,7 @@ It was rather a miserable prospect. Mare Street, Hackney, is a hideous distance 
 It was my first experience of destitution, and it sank deep into my consciousness. It is one thing to walk through London with the knowledge of a comfortable fireside awaiting you—it is another to drag the weary length of interminable streets not knowing what lies at the end of the journey. Along the Euston Road, up Pentonville Hill, on to the Angel, that was the first lap, and I enjoyed it. It was when I began the ghastly stretch of the Essex Road that I grew unhappy. It is a road that, to this day, I think has no ending. To me it goes on and on into infinity. In the cold moonlight of that bitter night, the houses stood out gaunt and hungry, the few wayfarers I passed, huddled themselves against the cold, hurrying along to shelter.
 
 ===Chinese===
-这前景实在凄惨。哈克尼的梅尔街离托特纳姆宫路远得吓人，尤其要一路走过去，而寒气一刻比一刻逼人。有那么一秒钟，我真被引诱着想回家。一张舒适床铺的诱惑，从没有这样大过。但我把意志硬了起来，继续走。我发过誓：在谋生的挣扎中，冒险在哪里碰上我，我就在哪里迎上去；此刻除了走路，别无他法。
+这前景实在凄惨。哈克尼的马尔街离托特纳姆宫路远得吓人，尤其要一路走过去，而寒气一刻比一刻逼人。有那么一秒钟，我真被引诱着想回家。一张舒适床铺的诱惑，从没有这样大过。但我把意志硬了起来，继续走。我发过誓：在谋生的挣扎中，冒险在哪里碰上我，我就在哪里迎上去；此刻除了走路，别无他法。
 
 这是我第一次尝到赤贫的滋味，它沉入了我的意识深处。揣着一个舒适炉边在等你走遍伦敦，是一回事；拖着疲惫的身子走过没完没了的街道、不知道旅程尽头有什么，是另一回事。沿尤斯顿路，上彭顿维尔山，到安吉尔（the Angel），这是第一程，我走得还算有兴致。等到踏上埃塞克斯路那段要命的长路，我开始难受了。那条路，直到今天我仍认为没有尽头。在我看来，它一直延伸、延伸进无穷。在那个苦夜清冷的月光下，房屋现出嶙峋而饥饿的轮廓；路上稀少的行人缩着身子抵御严寒，匆匆赶回栖身之处。
 
@@ -136,7 +136,7 @@ Now Mare Street is at the end of the world and the tram rolled on and on and on,
 ===Chinese===
 人们惯于把词语当作死物来用，然后它们突然又活了过来。「感激」是个铸造得太过容易的词，溜到嘴边毫不费力。它所代表的那个东西，我从前从没有痛切地感受过。可当警察把两便士塞给我时，我懂了，那一刻我真想做点什么来表达我的感受。不光是这笔钱替我省掉了寒风中一场令人心碎的跋涉，更是那一份对人之为人的承认——对被抛弃的人来说，这意味得太多太多。就事而论我或许在骗他，正如我在身份上骗了他一样；可我依旧是一个女人，疲惫而孤苦。他这一给，不问一句、不疑一分，让我与我的同类重新和解了。
 
-梅尔街在世界的尽头，电车摇啊摇、摇啊摇，我疑心一直摇到了下个世纪才到站。抵达终点时我仿佛已活过了好几世，发现自己站在一条宽阔的大街上，两侧是高大的老式房屋和气派堂皇的店铺。可人虽到了梅尔街，寻索还远未到头；这里我要说一件被抛弃者所受的实实在在的苦处。救世军收容所是 259 号。听着容易，找起来难。这一带的店铺和房屋没有一家挂着看得见的门牌，这条惨淡规矩唯一的例外是烟草店。我从一家「灯塔」般的烟草店数起门牌，数到后来，终于站在一幢营房似的大建筑前：一片荒索的园子，一条碎石路。铁门在我身后哐当一响，我登上一长段石阶，抬头迎着三层楼的窗子自上而下的瞪视。
+马尔街在世界的尽头，电车摇啊摇、摇啊摇，我疑心一直摇到了下个世纪才到站。抵达终点时我仿佛已活过了好几世，发现自己站在一条宽阔的大街上，两侧是高大的老式房屋和气派堂皇的店铺。可人虽到了马尔街，寻索还远未到头；这里我要说一件被抛弃者所受的实实在在的苦处。救世军收容所是 259 号。听着容易，找起来难。这一带的店铺和房屋没有一家挂着看得见的门牌，这条惨淡规矩唯一的例外是烟草店。我从一家「灯塔」般的烟草店数起门牌，数到后来，终于站在一幢营房似的大建筑前：一片荒索的园子，一条碎石路。铁门在我身后哐当一响，我登上一长段石阶，抬头迎着三层楼的窗子自上而下的瞪视。
 
 ===Original===
 They were all dead, in the sense that only windows can be—not a spark of life showed through the panes. The place was terribly still, and when, summoning courage, I pulled the bell, its tingling echoes frightened me. What was I to do if they would not let me in? Had I the will, let alone the strength, to walk about until the morning?
@@ -188,7 +188,7 @@ I don’t think anything has ever surprised me more than this. I had not dreamed
 
 安妮·特纳（Annie Turner）——这是我漫游所用的化名，副队长笑着记下了。我原以为会受到严厉的盘问，设想过要面对数不清的表格，查问我的家史、出生地、受教育经过、父母死于何病以及其他种种隐私。完全没有那回事。没有人问我的品行，也没有人问我从前的雇主。我可能是贼，可能是酒鬼——都不要紧。我无家可归，一贫如洗。这就够了。我这个人，夜里的一个陌生客，救世军把我收下了。
 
-我想没有什么事比这更让我惊讶的了。我做梦也想不到会有这样的事。无家的女子要承受多少侮辱与轻慢；人生的一切排场与仪仗都与她为敌。但这一条始终成立：被抛弃的人能在哈克尼的梅尔街找到栖身与善意。单凭这一点，它对我来说就永远是一块福地。
+我想没有什么事比这更让我惊讶的了。我做梦也想不到会有这样的事。无家的女子要承受多少侮辱与轻慢；人生的一切排场与仪仗都与她为敌。但这一条始终成立：被抛弃的人能在哈克尼的马尔街找到栖身与善意。单凭这一点，它对我来说就永远是一块福地。
 
 ===Original===
 My guide led the way along dark passages, over a courtyard paved with cobblestones, into a huge room. In the dim light which filtered through the five tall windows I could see rows of beds against the wall and down the middle of the floor. Each held a sleeping figure. My bed was pointed out to me, and “Good night, dear. God bless you,” said my guide.
@@ -344,7 +344,7 @@ Apart from her tragedy, the little Jewess was quite helpful. She asked me what I
 “That’s a pity,” she said. “It will make it more difficult for you to live in. I don’t hold with girls doing daily work; by the time you’ve paid for your room and had a bit of fun it doesn’t leave enough for food. If you live in you get your nourishment. There’s a lot said against service nowadays, but there’s a lot to be said for it. What I say is, get as much pay, as much food, and as much time off as you can, and then put your back into it.”
 
 ===Chinese===
-我本盼着这番讨论继续下去。听这些年轻的未婚母亲如此明察、如此诚实地点住人生的要害，于我是一番启示。仿佛来到了一片新的、未被发现的大陆。在文人圈子里，我们那么喜欢讨论现代女性还需不需要爱情；我们多数人还同意：她对性事是没什么兴趣的！在哈克尼的梅尔街，这种论调只会招来愕然的瞪视。她们确切地知道自己冒的是什么险、为什么要冒。受了伤，她们也不抱怨。她们不反抗命运，也不怎么反抗给她们惹祸的男人。她们把孩子生下来——这就够了；而且，既已稳稳有所成就，便继续过自己的日子。
+我本盼着这番讨论继续下去。听这些年轻的未婚母亲如此明察、如此诚实地点住人生的要害，于我是一番启示。仿佛来到了一片新的、未被发现的大陆。在文人圈子里，我们那么喜欢讨论现代女性还需不需要爱情；我们多数人还同意：她对性事是没什么兴趣的！在哈克尼的马尔街，这种论调只会招来愕然的瞪视。她们确切地知道自己冒的是什么险、为什么要冒。受了伤，她们也不抱怨。她们不反抗命运，也不怎么反抗给她们惹祸的男人。她们把孩子生下来——这就够了；而且，既已稳稳有所成就，便继续过自己的日子。
 
 撇开她的悲剧不谈，小小的犹太姑娘相当热心。她问我打算做什么，我解释说想找份厨娘的差事，但没有荐保。
 
@@ -390,7 +390,7 @@ The little hunchback did not talk very much; she was still reading. But I gather
 
 「嗐，那又有什么两样？」
 
-姑娘们大都很肯说话。如前所述，多数是家仆。年长些的女人各有各的历史。米莉，那位精神病人，长期住在梅尔街；另有五六个年纪相仿的，正等着被转走。
+姑娘们大都很肯说话。如前所述，多数是家仆。年长些的女人各有各的历史。米莉，那位精神病人，长期住在马尔街；另有五六个年纪相仿的，正等着被转走。
 
 小驼背不大说话；她还在读书。可我从旁人处得知，她暂住收容所，等找到活儿就走。她没有亲人，也从来没有过孩子。这也许就是她把自己埋进书里的缘故。我打算看看她读的是什么，可恰在此时，我被叫到副官那儿去了。
 
@@ -406,7 +406,7 @@ Up to the present I had encountered no officialdom and an entire absence of red 
 I agreed, and knew she was expecting a confession, which, however, I did not make.
 
 ===Chinese===
-到这时为止，我还没有遇到任何官僚气，半点繁文缛节都没有。比这更不像人们心目中那种机构的地方，简直无法想象。世上有些顶着「堕落妇女之家」这种渎神名号的地方，在那里，未婚母亲整日被人说教，夜里被钉上硬床垫和更硬的枕头组成的十字架。在梅尔街，人活动在一种心灵自由的气氛里；救世军在此不为拯救你的灵魂，只为帮助你的身体，你的道德或不道德的程度一概不予计较。尽管如此，走进职员室时，我心里还是有点发怵。副官精明干练，叫我坐下，而且我感觉，她在两分钟之内就掂量完了我的为人。我告诉她，我在利物浦丢了提包，身无分文来到伦敦。我还告诉她——我自己都开始信了——荐保留在被偷的提包里。我上一份差事是在利物浦做的。
+到这时为止，我还没有遇到任何官僚气，半点繁文缛节都没有。比这更不像人们心目中那种机构的地方，简直无法想象。世上有些顶着「堕落妇女之家」这种渎神名号的地方，在那里，未婚母亲整日被人说教，夜里被钉上硬床垫和更硬的枕头组成的十字架。在马尔街，人活动在一种心灵自由的气氛里；救世军在此不为拯救你的灵魂，只为帮助你的身体，你的道德或不道德的程度一概不予计较。尽管如此，走进职员室时，我心里还是有点发怵。副官精明干练，叫我坐下，而且我感觉，她在两分钟之内就掂量完了我的为人。我告诉她，我在利物浦丢了提包，身无分文来到伦敦。我还告诉她——我自己都开始信了——荐保留在被偷的提包里。我上一份差事是在利物浦做的。
 
 「总该有个人肯替你说话吧。」她说。
 
@@ -438,7 +438,7 @@ The steps of Number 259, Mare Street, Hackney, are worn down with the countless 
 In the course of last year the receiving station dealt with 1,298 cases. It was one of the first of the Salvation Army centres, and the house, many years old, has none of the rigidity of an institution. It is large, rambling, unexpected, like the families of the last century, and it preserves the atmosphere and tradition of a Home.1
 
 ===Chinese===
-哈克尼梅尔街 259 号的石阶，被无数前来寻求救助的脚磨得走了样。没有一个人被空着手打发走。这里是一场无穷苦楚的朝圣的终点，疲乏的、负重的人能在这里寻到一丝苦难的喘息。
+哈克尼马尔街 259 号的石阶，被无数前来寻求救助的脚磨得走了样。没有一个人被空着手打发走。这里是一场无穷苦楚的朝圣的终点，疲乏的、负重的人能在这里寻到一丝苦难的喘息。
 
 去年一年，这个收容站经手了 1,298 宗个案。它是救世军最早的一批中心之一，房子有些年头了，没有一点机构的僵硬。它宽大、曲折、出人意料，像上个世纪的大家族，保存着一座「家」的气氛与传统。〔1〕
 
@@ -446,7 +446,7 @@ In the course of last year the receiving station dealt with 1,298 cases. It was 
 I went again to Number 259, and those parts which were closed to me the night I was given shelter I visited, and saw for myself how the inmates live. The work is divided between urgently necessitous cases and those for which time and consideration is required. From all over London, and indeed England, women and girls arrive. If a domestic servant stays out later than she has permission to do, she can always find admission in Mare Street, Hackney. If a girl comes up from the country hoping to get a situation and is disappointed, the police send her to the receiving centre. Each case is kept for a night and then referred to the Army Headquarters on the other side of the road. The Headquarters institute inquiries. I do not mean that they persecute the unfortunate applicant with merciless interrogations. Poverty is no deterrent, and even if the out-of-work has no reference, the deficiency can be dealt with. In the latter case, the girl is offered a sojourn in a training centre, from whence she is found a situation. If, on the other hand, a reference be forthcoming she stays at the shelter until a place is found for her, and from that time on regards Mare Street as her home. Any girl who has once stayed there is free to come for her holidays, or to spend her evenings off, she will meet girls of her own age, and as a rule regards the matron or the adjutant as friend and adviser.
 
 ===Chinese===
-我又去了一趟 259 号，收留我的那晚不曾对我开放的那些区域，这回都走遍了，亲眼看看所里的人怎样生活。工作分两类：一是急迫窘迫的个案，一是需要时间和斟酌的个案。从伦敦各地、甚至从全英国，女人和姑娘们来到这里。家仆若在外逗留得比准许的晚，她总能在哈克尼的梅尔街得到收容。乡下姑娘上来找差事落了空，警察就把她送到这个收容中心。每个个案留宿一夜，然后转到马路对面的救世军总部。总部进行调查。我并不是说他们会用无情的盘问迫害不幸的申请人。贫穷不构成障碍，失业者即便没有荐保，这个缺欠也有办法处置。在后一种情形下，姑娘会被安排到培训中心暂住一段，从那里给她找到差事。反之，若荐保拿得出来，她就住在收容所里等位子找齐，从那时起便把梅尔街当作自己的家。任何住过一回的姑娘，随时可以回来度假，或在这儿消磨歇班的晚上；她会遇到同龄的姑娘，而且照例把女总管（matron）或副官当作朋友和顾问。
+我又去了一趟 259 号，收留我的那晚不曾对我开放的那些区域，这回都走遍了，亲眼看看所里的人怎样生活。工作分两类：一是急迫窘迫的个案，一是需要时间和斟酌的个案。从伦敦各地、甚至从全英国，女人和姑娘们来到这里。家仆若在外逗留得比准许的晚，她总能在哈克尼的马尔街得到收容。乡下姑娘上来找差事落了空，警察就把她送到这个收容中心。每个个案留宿一夜，然后转到马路对面的救世军总部。总部进行调查。我并不是说他们会用无情的盘问迫害不幸的申请人。贫穷不构成障碍，失业者即便没有荐保，这个缺欠也有办法处置。在后一种情形下，姑娘会被安排到培训中心暂住一段，从那里给她找到差事。反之，若荐保拿得出来，她就住在收容所里等位子找齐，从那时起便把马尔街当作自己的家。任何住过一回的姑娘，随时可以回来度假，或在这儿消磨歇班的晚上；她会遇到同龄的姑娘，而且照例把女总管（matron）或副官当作朋友和顾问。
 
 ===Original===
 There are forty-five beds in the house. Of these a fair proportion are filled by temporary visitors. Many cases of attempted suicide are brought to Mare Street, when young mothers, maddened by poverty and suffering have tried to take their own lives and their children’s. These women are nursed back to health for weeks or months, as the case may be, and from the Shelter return once more to the big world. Unmarried mothers, as I have said, come in considerable numbers. They wait at the Shelter until Headquarters make arrangements for them at a maternity home. There are a few cases of inebriates, who do not wish to go into an Institution. These remain at the Shelter until they regain normal health and self-control.
@@ -456,7 +456,7 @@ Perhaps I can best express the spirit which animates this place by describing a 
 “Generally speaking, it’s poverty,” she answered, “and very largely, the shortage of housing. Illness, bad luck, increase of rent, drive many a decent woman out of her home and force her to become a tramp on the road, or to sell matches in the street. Humanity is very decent—at least, I find it so; it’s only very seldom that you can say a woman is down and out by her own fault.”
 
 ===Chinese===
-所里有四十五张床。其中相当一部分由临时来客住着。许多自杀未遂的个案被送到梅尔街——年轻母亲们被贫穷与苦难逼疯了，试图结束自己的性命和孩子的性命。这些女人按情形护理几周或几个月，从收容所重新回到大千世界。如前所说，未婚母亲来得相当多。她们在收容所等着总部为她们安排母亲之家。也有几个酗酒的个案，不愿进收容机构，便留在收容所，直到恢复正常的健康与自制。
+所里有四十五张床。其中相当一部分由临时来客住着。许多自杀未遂的个案被送到马尔街——年轻母亲们被贫穷与苦难逼疯了，试图结束自己的性命和孩子的性命。这些女人按情形护理几周或几个月，从收容所重新回到大千世界。如前所说，未婚母亲来得相当多。她们在收容所等着总部为她们安排母亲之家。也有几个酗酒的个案，不愿进收容机构，便留在收容所，直到恢复正常的健康与自制。
 
 也许，描述一段我与女总管的谈话，最能表明这地方的精神。她是位阅历极广的女人。我问她，依她看，被抛弃者的苦难与饥饿，主要原因是什么。酗酒之害我听得太多了，那么多统计数字塞给我，证明被抛弃者落到这步田地全怪她们自己——所以我急切地等着她的回答。
 
@@ -468,9 +468,9 @@ The Mare Street Shelter is the only receiving station of its kind in London, and
 Notwithstanding the admirable work of the Shelter, its accommodation for the permanently destitute is necessarily limited—but no one is refused a bed if there be one vacant, and the police, before now, have brought a woman all across London to get her a lodging for the night. The young unmarried mother is but an immediate problem—practical help and sympathy will ultimately set her on her feet with her child. Suicides, even drunkards, are only temporarily incapacitated; but what can be done for the woman whom destitution has driven, literally, into the streets, without a home, a change of clothes, without even the means to keep herself clean? Mare Street does its best to help, but obviously only a small proportion of the army of outcasts can be relieved there.
 
 ===Chinese===
-梅尔街收容所是伦敦唯一一个这类收容站，如后文所见，它照管着赤贫的每一个门类。多年前最初寻到这里的女人，有些至今仍与它保持往来；园子里那间专为旧住户保留的俱乐部室，每逢星期三或星期日晚上总是挤得满满的。我最近一次去时，园子里开满了花，十来个婴儿在阳光下安睡。这些婴儿连同她们的母亲，就是我前面说过的那些临时个案。收容所里总有婴儿。他们看起来气色很好，快活得很。
+马尔街收容所是伦敦唯一一个这类收容站，如后文所见，它照管着赤贫的每一个门类。多年前最初寻到这里的女人，有些至今仍与它保持往来；园子里那间专为旧住户保留的俱乐部室，每逢星期三或星期日晚上总是挤得满满的。我最近一次去时，园子里开满了花，十来个婴儿在阳光下安睡。这些婴儿连同她们的母亲，就是我前面说过的那些临时个案。收容所里总有婴儿。他们看起来气色很好，快活得很。
 
-尽管收容所的工作令人敬佩，它对长期赤贫者的收容能力毕竟是有限的——但只要有一张空床，就没有人会被拒绝；警察也曾不止一次，为一个女人横穿整个伦敦，只为给她寻个过夜之处。年轻的未婚母亲只是个眼前的问题——切实的帮助与同情，终能让她带着孩子重新站稳。自杀的、甚至酗酒的，都只是一时困顿；可对一个被赤贫实实在在地赶到街头的女人——没有家，没有换洗衣裳，甚至连保持自身清洁的手段都没有——又能做什么呢？梅尔街尽力帮助，但显然，被抛弃者的大军里只有一小部分能在这里得到救济。
+尽管收容所的工作令人敬佩，它对长期赤贫者的收容能力毕竟是有限的——但只要有一张空床，就没有人会被拒绝；警察也曾不止一次，为一个女人横穿整个伦敦，只为给她寻个过夜之处。年轻的未婚母亲只是个眼前的问题——切实的帮助与同情，终能让她带着孩子重新站稳。自杀的、甚至酗酒的，都只是一时困顿；可对一个被赤贫实实在在地赶到街头的女人——没有家，没有换洗衣裳，甚至连保持自身清洁的手段都没有——又能做什么呢？马尔街尽力帮助，但显然，被抛弃者的大军里只有一小部分能在这里得到救济。
 
 ===Original===
 And of this proportion a certain percentage will not ask for help. It is a mistake to suppose that those women whom you can see any night huddled up in doorways, in back streets, cowering under the arches by the river, are not conscious of their rags and dirt. Believe me, they have no preference for dirt, but to be clean costs money, and such is their state that even if they *could* spare a few coppers necessary for a wash, no public baths or lavatories would admit them. Thus, it is but seldom that Mare Street receives a call from the utterly down and out. All women have their personal pride; it is perhaps the last thing that leaves us. Such as I refer to go elsewhere for a bed. If they have as much as fivepence they can get a clean, not too hard, bed at another Army Shelter in Hansbury Street, Whitechapel. This I shall describe later. I mention it now as one of the few places where matchsellers and kindred traders can get a bed without fear of inspection, or even criticism.
@@ -478,9 +478,9 @@ And of this proportion a certain percentage will not ask for help. It is a mista
 In relation to Mare Street Shelter, it is good to know that it is held in the memory of very many with affectionate gratitude. And, once more, I take pleasure in dealing with an argument the ignorant are continually advancing. It is often said that a girl who has “fallen”—most hideous and obscene description—once, will “fall” again, and that the majority of unmarried mothers find their way to prostitution. This is contradicted alike by figures, facts and experience. My little Madonna of the club foot, about to have her second baby, will remain the same brave, kindly and hardworking woman should she have twenty illegitimate children rather than two. According to the matron, the majority of unmarried mothers who have been through their hands are doing very well, earning enough to keep their child at a foster mother’s or even, in many cases, getting enough to make a home for them both.
 
 ===Chinese===
-而在这被救济的一小部分里，又有一定的百分比不肯求助。若以为那些随便哪个夜晚都能看见的女人——蜷在门洞里、缩在后巷里、伏在河畔桥洞下打颤的女人——对自己的破衣垢面浑然不觉，那就错了。请相信我，她们并不偏爱肮脏；可干净是要花钱的，而她们的处境是：即便真省得出洗一次澡的那几个铜板，也没有一家公共浴堂或盥洗室肯放她们进去。因此，梅尔街极少接到彻底落魄者自己上门。凡是女人都有自己的体面；那恐怕是我们身上最后离去的东西。我说的这类人，会去别处寻床。她们手里若凑得出五便士，就能在白教堂汉斯伯里街（Hansbury Street）另一家救世军收容所睡上一张干净、不算太硬的床。这个我后面再细说。这里先提一句：那是卖火柴的及同类营生的女人少有的几张床——不必怕被查验，甚至连非难也不会有。
+而在这被救济的一小部分里，又有一定的百分比不肯求助。若以为那些随便哪个夜晚都能看见的女人——蜷在门洞里、缩在后巷里、伏在河畔桥洞下打颤的女人——对自己的破衣垢面浑然不觉，那就错了。请相信我，她们并不偏爱肮脏；可干净是要花钱的，而她们的处境是：即便真省得出洗一次澡的那几个铜板，也没有一家公共浴堂或盥洗室肯放她们进去。因此，马尔街极少接到彻底落魄者自己上门。凡是女人都有自己的体面；那恐怕是我们身上最后离去的东西。我说的这类人，会去别处寻床。她们手里若凑得出五便士，就能在白教堂汉斯伯里街（Hansbury Street）另一家救世军收容所睡上一张干净、不算太硬的床。这个我后面再细说。这里先提一句：那是卖火柴的及同类营生的女人少有的几张床——不必怕被查验，甚至连非难也不会有。
 
-关于梅尔街收容所，值得欣慰的是，许许多多的人在记忆里怀着温情的感激惦记着它。这里我又乐意来驳一驳无知者喋喋不休的一种论调。人们常说，一个「堕落」了的——世上最丑恶、最污秽的字眼——姑娘，堕落过一回，就还会再堕落；还说大多数未婚母亲最终都会走上卖淫的路。数字、事实和经验一齐反驳了这种说法。我的那位马蹄足小圣母，眼看要生第二个孩子了，可哪怕她生的不是两个孩子而是二十个私生子，她也仍是那个勇敢、善良、勤勉的女人。据女总管说，从她们手里经过的未婚母亲，大多数如今过得挺好，挣的钱够把孩子寄养在乳母那里，不少情形下，甚至挣得足以安一个母子两人的家。
+关于马尔街收容所，值得欣慰的是，许许多多的人在记忆里怀着温情的感激惦记着它。这里我又乐意来驳一驳无知者喋喋不休的一种论调。人们常说，一个「堕落」了的——世上最丑恶、最污秽的字眼——姑娘，堕落过一回，就还会再堕落；还说大多数未婚母亲最终都会走上卖淫的路。数字、事实和经验一齐反驳了这种说法。我的那位马蹄足小圣母，眼看要生第二个孩子了，可哪怕她生的不是两个孩子而是二十个私生子，她也仍是那个勇敢、善良、勤勉的女人。据女总管说，从她们手里经过的未婚母亲，大多数如今过得挺好，挣的钱够把孩子寄养在乳母那里，不少情形下，甚至挣得足以安一个母子两人的家。
 
 ===Original===
 Something of what these girls feel is expressed in a letter I received when I was writing an account of my experiences for a Sunday newspaper. I had many letters, but this, I think, was the most poignant and revealing.
@@ -493,10 +493,10 @@ Something of what these girls feel is expressed in a letter I received when I wa
 ===Chinese===
 这些姑娘心里的滋味，有一封信道出了几分。那是我在一家星期日报纸连载我的经历时收到的。信收了许多，但我想，这一封最刻骨、最见真相。
 
-> 「梅尔街 259 号，我碰巧相当熟。大约两年前一个又冷又湿的冬日，我像你笔下的那些女人一样，一直走啊——走啊——走得浑身酸痛，那里给了我一顿免费而热乎乎的晚餐，那真正是老天爷的恩赐，我至今欠着他们的情。
-> 「后来我进了另一家救世军救助之家——这回名字起得体贴些，叫『母婴之家』。我在那里待了七个月，把自己招来的耻辱，藏起来不给一个好奇而无情的世界看。同住的正是你那晚在梅尔街见到的那类姑娘，还有许多别的类型；差不多各行各业出来的姑娘都有：唱过合唱队的、工厂的、写字间的、店铺的、帮佣的，间或一个餐馆侍女或农家女；类型繁多，眼界各异，而勇气总是管够；最了不起的就是这个——这些多半是厄遇难民的姑娘，面对灭顶的悲剧所显出的勇气。前途无望而空白，肩上还压着一个要养活的私生孩子。
-> 「你那位黑眼睛犹太姑娘的悲剧情面容，让我想起当年和我一起等着「进院」的姑娘们的模样。她们脸上似乎总挂着那种黯淡惊惶的瞪视，笑起来也那样凄苦！
-> 「过些日子，她们会从克拉普顿妇女医院回来，紧紧搂着各自那团裹在毛毯里、软乎乎的小小人儿，脸色更苍白，举止变沉静；有的才十八岁，多数都才二十出头，可她们已经活过、见过世面了。
+> 「哈克尼马尔街 259 号，我碰巧相当熟。大约两年前一个又冷又湿的冬日，我像你笔下的那些女人一样，一直走啊——走啊——走得浑身酸痛，那里给了我一顿免费而热乎乎的晚餐，那真正是老天爷的恩赐，我至今欠着他们的情。」
+> 「后来我进了另一家救世军救助之家——这回名字起得体贴些，叫『母婴之家』。我在那里待了七个月，把自己招来的耻辱，藏起来不给一个好奇而无情的世界看。同住的正是你那晚在马尔街见到的那类姑娘，还有许多别的类型；差不多各行各业出来的姑娘都有：唱过合唱队的、工厂的、写字间的、店铺的、帮佣的，间或一个餐馆侍女或农家女；类型繁多，眼界各异，而勇气总是管够；最了不起的就是这个——这些多半是厄遇难民的姑娘，面对灭顶的悲剧所显出的勇气。前途无望而空白，肩上还压着一个要养活的私生孩子。」
+> 「你那位黑眼睛犹太姑娘的悲剧面容，让我想起当年和我一起等着『进院』的姑娘们的模样。她们脸上似乎总挂着那种黯淡惊惶的瞪视，笑起来也那样凄苦！」
+> 「过些日子，她们会从克拉普顿妇女医院回来，紧紧搂着各自那团裹在毛毯里、软乎乎的小小人儿，脸色更苍白，举止变沉静；有的才十八岁，多数都才二十出头，可她们已经活过、见过世面了。」
 
 ===Original===
 > “As week succeeded week, and the end of the six months (the ordered time to remain after baby is born) draws to a close, you would see they get perturbed. The fatal day arrives—the parting is hard, ah, how hard only God knows! Tomorrow those arms will be empty. That baby will be in a strange foster home, that mother will be breaking her heart, working feverishly, possibly taking her first place (as a general servant in a Jewish household) working like grim death to kill the ache. Oh, the horror of that first night in a strange bed, with no cot to rock, a nameless child, perhaps, but a mother’s baby for all that. Today as she says ‘Goodbye, girls,’ she smiles, yes, even laughs outright, shrilly, and when someone says ‘Good luck, dear,’ the tears will trickle down her cheeks, still she smiles, waves her hand almost flippantly. ‘Thanks, awfully. See you again.’ The big, brown door swings on its hinges—she is gone—gone—to face—what?
@@ -504,9 +504,9 @@ Something of what these girls feel is expressed in a letter I received when I wa
 > “Yes, and you mention, I notice, the ‘Good night’ and ‘God bless you,’ of that Salvation Army officer. Did that cheer you? It cheered me more than once when I lay on a tear-drenched pillow night after night; made me feel someone *did* care after all, and there must be many poor down and outs who have derived comfort from that very homely phrase.”
 
 ===Chinese===
-> 「一星期又一星期过去，六个月（产后规定的留住期）将近尾声时，你会看到她们不安起来。那个命定的日子到了——分别是难的，唉，有多难只有上帝知道！明天，那双手臂就要空了。孩子将躺在一个陌生的寄养人家，那位母亲将心碎着，发疯似地做工，也许正去上她的第一份差事（到一户犹太人家做杂役女仆），拼死拼活地干，好压住那阵疼。哦，第一夜躺在陌生的床上，没有摇篮可摇——那孩子也许连名字都没有，可终究是母亲的孩子——那滋味多可怕。今天她说「再见吧，姑娘们」时，她笑着，是的，甚至放声笑着，笑得尖利；有人对她说「祝你好运，亲爱的」，眼泪便顺着她的脸颊淌下来，可她还在笑，几乎轻快地挥着手。「多谢啦。回见。」棕色的大门在铰链上晃了一晃——她走了——走了——去面对——什么？
-> 「就在最近，我还重见过她们中间的几个，那些与我共度过一段悲剧岁月的姑娘。我想她们差不多都变了，过得够快活，人也都挺俏丽，有几个——不是全部；想想看，靠着每周九先令的衣装零用钱，顾着孩子和自己，居然能做到这一步，了不起吧？我脑海里记着的这些人*不是*妓女，只是寻常姑娘，在力所能及的范围内过着寻常日子，从生活的残骸里，把能做能得的最好一点，做了、得了。
-> 「对了，我还注意到，你写到那位救世军军官的「晚安」和「上帝保佑你」。那让你宽慰了吗？它不止一次宽慰过我，当我夜复一夜躺在泪湿的枕上；它让我觉得，到底*有人*在乎。必定有许多穷苦的落魄者，从这句家常话里得到过安慰。」
+> 「一星期又一星期过去，六个月（产后规定的留住期）将近尾声时，你会看到她们不安起来。那个命定的日子到了——分别是难的，唉，有多难只有上帝知道！明天，那双手臂就要空了。孩子将躺在一个陌生的寄养人家，那位母亲将心碎着，发疯似地做工，也许正去上她的第一份差事（到一户犹太人家做杂役女仆），拼死拼活地干，好压住那阵疼。哦，第一夜躺在陌生的床上，没有摇篮可摇——那孩子也许连名字都没有，可终究是母亲的孩子——那滋味多可怕。今天她说『再见吧，姑娘们』时，她笑着，是的，甚至放声笑着，笑得尖利；有人对她说『祝你好运，亲爱的』，眼泪便顺着她的脸颊淌下来，可她还在笑，几乎轻快地挥着手。『多谢啦。回见。』棕色的大门在铰链上晃了一晃——她走了——走了——去面对——什么？」
+> 「就在最近，我还重见过她们中间的几个，那些与我共度过一段悲剧岁月的姑娘。我想她们差不多都变了，过得够快活，人也都挺俏丽，有几个——不是全部；想想看，靠着每周九先令的衣装零用钱，顾着孩子和自己，居然能做到这一步，了不起吧？我脑海里记着的这些人*不是*妓女，只是寻常姑娘，在力所能及的范围内过着寻常日子，从生活的残骸里，把能做能得的最好一点，做了、得了。」
+> 「对了，我还注意到，你写到那位救世军军官的『晚安』和『上帝保佑你』。那让你宽慰了吗？它不止一次宽慰过我，当我夜复一夜躺在泪湿的枕上；它让我觉得，到底*有人*在乎。必定有许多穷苦的落魄者，从这句家常话里得到过安慰。」
 
 ===Original===
 I have been over some of the Salvation Army Maternity Homes and, though in some the conditions are more comfortable than others, they are all animated by the same spirit of uncritical helpfulness. Other maternity homes there are, excellently sanitated and most hygienic, where the unmarried mother is nailed to the cross of intolerance, and branded with what the female warders call her “shame.”
@@ -570,7 +570,7 @@ It is interesting to note that the majority of Londoners speak much better nowad
 I remember looking at the list of addresses on that dull and bitter morning, wondering how women found the courage to go on, day after day, looking for work when I, who had been at it only for a few hours, already felt dejected. It was ten o’clock, but even so early the shadow of that problem which nightly must be faced was on me; the problem that the outcast walks with all the day—how and where to find a bed. It was this, I think, that spurred me to sudden effort. I went to the nearest place; a dull, unhappy looking house, let out in floors. The mistress apparently did not like the look of me—at any rate she said she had not any work. I suddenly felt utterly valueless—it was the bitterest slap that I had ever had. Hurt vanity, cold and fatigue (remember I had not slept all night), had brought me to a sorry pass. I have always tried to endure physical hardship without flinching, but ever since my childhood there has been one thing I cannot bear without tears. When my hands get frozen, so that my nails ache with the cold, I inevitably weep! It is a deplorable confession, and I regret it—but it is so, and on that morning I stood in Hackney Road and cried like a little child.
 
 ===Chinese===
-有件事说来有趣：如今大多数伦敦人的谈吐，比十年十五年前强多了。年轻一辈的落魄者里，伦敦东区腔已很罕见；他们的语法或许有毛病，语调却准得惊人。我想，正因如此，我的口音没有引人议论。至于规矩礼数，天下再没有比下等寄宿旅舍更一丝不苟的礼法了——这一点我后文还有机会指出。梅尔街在很大程度上也通行同一套标准：不打探无礼的问题，别人搭话时客气作答，最新来的人等着别人先开口。总之，不知出于什么缘故，我的出身从没被质疑过一次。同伴们从不问我是否也曾体面过，也从不盘问我何以落到这步田地。就我个人而言，把衣裳和零碎物件标出的社会价值放在一边、单凭人来被掂量，实在是无比提神的事。在生活的基岩上，这些东西从你身边滑走，衡量你的只剩品性。
+有件事说来有趣：如今大多数伦敦人的谈吐，比十年十五年前强多了。年轻一辈的落魄者里，伦敦东区腔已很罕见；他们的语法或许有毛病，语调却准得惊人。我想，正因如此，我的口音没有引人议论。至于规矩礼数，天下再没有比下等寄宿旅舍更一丝不苟的礼法了——这一点我后文还有机会指出。马尔街在很大程度上也通行同一套标准：不打探无礼的问题，别人搭话时客气作答，最新来的人等着别人先开口。总之，不知出于什么缘故，我的出身从没被质疑过一次。同伴们从不问我是否也曾体面过，也从不盘问我何以落到这步田地。就我个人而言，把衣裳和零碎物件标出的社会价值放在一边、单凭人来被掂量，实在是无比提神的事。在生活的基岩上，这些东西从你身边滑走，衡量你的只剩品性。
 
 我记得，那个阴沉刺骨的早晨，我望着那一列地址，心里纳闷：女人们哪里来的勇气，日复一日地找下去——我才干了几个钟头，就已经心灰意冷了。才十点钟，可即便这么早，那桩每夜必须面对的难题已经压上心头；落魄者整日与之同行的难题——怎样、到哪里寻一张床。我想，正是这个，逼我猛地振作起来。我去了最近的一处：一幢灰暗、愁苦模样的房子，分层出租。女主人显然看不惯我这块料——总之她说没有活儿。我霎时觉得自己一文不值——这是我这辈子挨过的最狠的一记耳光。受伤的虚荣、寒冷与疲惫（记住我整夜没睡），把我逼到了狼狈的境地。体力上的苦，我一向竭力咬住牙忍；可自童年起，就有一样东西我忍不住泪：双手冻僵、指甲盖冻得发疼时，我必定要哭！这个交代实在不体面，我也懊悔——可事实如此。那天早晨，我就站在哈克尼路上，像个小孩似的哭了起来。
 
@@ -696,11 +696,11 @@ I was quite at sea as to where I could get a bed, and, as usual, I took counsel 
 
 现在，我要抱怨的不止是公共寄宿旅舍的状况，还有其数量相对无家人口的全然不足。〔2〕
 
-伦敦市中心和西区，只有霍尔本旁肯尼迪院（Kennedy Court）一家持照营业的馆子照应。河北岸寥寥无几。南岸好些，但只要想到常年有成千上万没有固定睡处的女人——这些女人一旦挣够了一份铺钱，理应在伦敦任何地段的合理距离内找得到一张床——这类馆子的总数就少得惊人了。
+伦敦市中心和西区，只有霍尔本旁肯尼迪大院（Kennedy Court）一家持照营业的馆子照应。河北岸寥寥无几。南岸好些，但只要想到常年有成千上万没有固定睡处的女人——这些女人一旦挣够了一份铺钱，理应在伦敦任何地段的合理距离内找得到一张床——这类馆子的总数就少得惊人了。
 
 至于哪里能弄到床，我全然摸不着头脑；照老规矩，我向最近的警察讨教。在他的指点下，我寻到了一个地方——那样的地方，我从前连想都无法想到。
 
-## IV The House in Kennedy Court / 四　肯尼迪院的屋子
+## IV The House in Kennedy Court / 四　肯尼迪大院的屋子
 
 ===Original===
 Somewhere at the back of the Holborn Restaurant—out of one of those queer streets that seem off the map of London—there is a paved court. Tumbledown dwellings surround it, swarming with humanity, and when you enter through the archway you feel you might be in Montmartre. At the top of the court there is a wooden door with a latch. Lift the latch and you will find yourself in a world of which the ordinary well-fed man or woman has no knowledge.
@@ -714,7 +714,7 @@ Through dark arches on either side of the fireplace is a vista of another room, 
 ===Chinese===
 在霍尔本餐馆背后某处——从那些仿佛不在伦敦地图上的怪街里穿出一条——有一片石板铺地的小院。摇摇欲坠的住屋围着它，人声鼎沸；从拱门底下走进去，你会疑心自己到了蒙马特。院子顶头有一扇木门，门上带门闩。掀起门闩，你就进了一个世界——寻常的饱食男女对这个世界一无所知。
 
-那是肯尼迪院（Kennedy Court）这所经伦敦郡议会查验的寄宿旅舍的厨房。
+那是肯尼迪大院（Kennedy Court）这所经伦敦郡议会查验的寄宿旅舍的厨房。
 
 地面是沥青的，墙刷了白灰，齐腰高绕墙一圈搭着搁板——高度恰好够疲惫的脊背倚靠。搁板前是木条长凳，笔直而毫不通融，每天晚上都挤满了女人。我头一晚去时，刚从苦雨里一头扎进巨大的焦炭炉的火光里，炉膛凸进屋来，屋里点着一盏昏暗的煤气灯，偶尔蹿起一阵没头没脑的亮光。
 
@@ -884,13 +884,13 @@ Evanescent feeling? Easy tears? Hysterical outburst? Not a bit of it. Wait until
 
 她渐渐平静了些；猛然间她一跃而起，放声大笑起来，笑了个够，又从大衣底下摸出一个纸包，把挑好的几只猪蹄分给大家。
 
-转瞬即逝的感情？廉价的眼泪？歇斯底里的发作？全不是。等到你自己没有家可以哭泣，你就懂了。等到你也在街头走动，与同类隔绝得像在沙漠里一样，你就懂了。等到你好不容易碰上一回运气，凑足了付一张床的钱，能够认领那么一点名叫「家」的利益与温情的共同体，你就懂了。那时，只要你的脚一迈过门槛——不管是肯尼迪院的厨房、滑铁卢桥路的宿夜所，还是随便哪家公共寄宿处——你都会豁出去，笑、喊、嘲骂，把漫长疲惫的时辰里积压的情感一齐释放出来。
+转瞬即逝的感情？廉价的眼泪？歇斯底里的发作？全不是。等到你自己没有家可以哭泣，你就懂了。等到你也在街头走动，与同类隔绝得像在沙漠里一样，你就懂了。等到你好不容易碰上一回运气，凑足了付一张床的钱，能够认领那么一点名叫「家」的利益与温情的共同体，你就懂了。那时，只要你的脚一迈过门槛——不管是肯尼迪大院的厨房、滑铁卢桥路的宿夜所，还是随便哪家公共寄宿处——你都会豁出去，笑、喊、嘲骂，把漫长疲惫的时辰里积压的情感一齐释放出来。
 
 ===Original===
 I want to make it quite plain that my friend of the pigs’ trotters was not in the least degree under the influence of drink. Throughout my adventures in the underworld, I did not meet a drunken woman. There is a fixed idea also that those poor little prostitutes, with their pitiful earnings of pence and shillings (it is an event if they should get a pound), spend a large proportion of their income in alcoholic refreshment. This is not so. The girls I met at Kennedy Court, like those I met at Camden Town, the Old Kent Road and all over London, are very moderate in their spirituous tastes. There is a freehanded dispensation of chocolate, and they are extravagant in the matter of fruitdrops and lemonade, but they rarely buy drink for themselves, and there is not much cigarette smoking. The causes for this abstinence may be economic, though, personally, I do not believe that shortage of money affects the manner in which that money is spent. If a woman wants drink, be she in the possession of fourpence, four shillings or four pounds, drink she will have. But, as I say, it is not a craving from which these pretty young prostitutes suffer.
 
 ===Chinese===
-我要说清楚：我这位猪蹄朋友丝毫没有沾酒。我在底层世界的全部历险中，没有遇见过一个喝醉的女人。还有一种成见，说那些可怜的小妓女，挣的是便士先令的可怜钱（挣到一镑就算件大事了）——却把收入的一大半花在酒上。事实并非如此。我在肯尼迪院见到的姑娘们，同我在卡姆登镇、老肯特路和整个伦敦见到的一样，对杯中之物相当节制。巧克力倒是出手大方，水果糖和柠檬水上也挥霍，但她们很少给自己买酒，香烟也抽得不多。这种节制的原因也许是经济上的；不过我个人并不相信缺钱能改变花钱的方式。一个女人若想喝酒，不论她手里是四便士、四先令还是四镑，酒总是要喝的。但正如我所说，这种渴求，这些漂亮年轻妓女并不受它的苦。
+我要说清楚：我这位猪蹄朋友丝毫没有沾酒。我在底层世界的全部历险中，没有遇见过一个喝醉的女人。还有一种成见，说那些可怜的小妓女，挣的是便士先令的可怜钱（挣到一镑就算件大事了）——却把收入的一大半花在酒上。事实并非如此。我在肯尼迪大院见到的姑娘们，同我在卡姆登镇、老肯特路和整个伦敦见到的一样，对杯中之物相当节制。巧克力倒是出手大方，水果糖和柠檬水上也挥霍，但她们很少给自己买酒，香烟也抽得不多。这种节制的原因也许是经济上的；不过我个人并不相信缺钱能改变花钱的方式。一个女人若想喝酒，不论她手里是四便士、四先令还是四镑，酒总是要喝的。但正如我所说，这种渴求，这些漂亮年轻妓女并不受它的苦。
 
 ===Original===
 The level of discussion in any public lodging house is not high. Small interest is shown in politics, and, save to a few women who have obviously drifted from different social strata, literature is a sealed book. Fashion is a fruitful topic of interest, and the passion for crossword puzzles, or the immediate equivalent, runs very high. Local gossip always holds the attention. So-and-so’s mother’s adventure with the lodger—the prospect of a job for a young sister—plans for the future when your own or a friend’s man comes out of gaol. Over and over again these things are talked over, and, save when an emotional tornado breaks up the calm, the conversation is leisurely, one might say spacious.
@@ -960,9 +960,9 @@ For the accommodation I have outlined—the use of a soiled bed, cold water and 
 The process of undressing for the outcast is simple. A dim gas mantle gave an irritating light which enabled me darkly to follow the movements of my room mates. The general custom is to sleep—in the winter at all events—in all your clothes, removing your hat and shoes for the sake of courtesy. The younger girls take off their outer garments sometimes, but the older hands cling tightly to every stitch; a course—as I was subsequently to discover—highly to be commended.
 
 ===Chinese===
-盥洗设施的匮乏不限于肯尼迪院。女子公共寄宿旅舍在这方面一概短缺，宗教团体办的几家通常设备好些。
+盥洗设施的匮乏不限于肯尼迪大院。女子公共寄宿旅舍在这方面一概短缺，宗教团体办的几家通常设备好些。
 
-我上面描写的这些待遇——一张脏床、冷水、旅舍厨房——收费每夜一先令两便士。这是一笔划算的租金：每周八先令两便士的床位费，足够提供干净床单、像样的浴室和人的境况了。可即便打着生意的算盘劝说，我也没能让任何人动一动。于是，在离伦敦最奢华的地段一箭之遥的地方，你看到的情况，就实质而言与贫民窟相差无几。肯尼迪院的这些话，以轻重不同的程度，同样适用于其他各家寄宿旅舍。
+我上面描写的这些待遇——一张脏床、冷水、旅舍厨房——收费每夜一先令两便士。这是一笔划算的租金：每周八先令两便士的床位费，足够提供干净床单、像样的浴室和人的境况了。可即便打着生意的算盘劝说，我也没能让任何人动一动。于是，在离伦敦最奢华的地段一箭之遥的地方，你看到的情况，就实质而言与贫民窟相差无几。肯尼迪大院的这些话，以轻重不同的程度，同样适用于其他各家寄宿旅舍。
 
 落魄者的脱衣程序很简单。一盏昏暗的煤气灯罩发出恼人的光，让我得以影影绰绰地看清同屋人的动作。通行的习惯是和衣而睡——至少冬天如此——出于礼貌才脱掉帽子鞋子。年轻姑娘们有时脱去外衣，老手们则紧抱着每一针每一线不放；这一手——我后来发现——大可推崇。
 
@@ -998,7 +998,7 @@ Presently the old crone extinguished the defective gas mantle, the noise died aw
 
 「我自己有一套公寓，亲爱的，陈设漂亮，电灯、冷热水俱全。可如今这些商家真烦人；我只好离开了。你瞧，我回不去，因为他们非要我结清账单不可。这个，」她说着，做了一个雍容的手势，「就是我穿两套衣裳的缘故。」
 
-不多时，老虔婆熄了那盏不济的煤气灯罩，楼下厨房的喧闹沉了下去，肯尼迪院安定入眠。我睡了，但睡得断断续续。我从没想到，竟有这么多女人没有居所、没有家；而我，纯粹出于境遇的推挤、毫无半点个人的功德，竟两样俱全——这个认知像一根刺扎在心头：一桩生疼的不公。为什么这些年轻的姑娘、这些年长的女人，就该被切断了那些东西——没有它们灵魂便无法开花的东西？为什么我，还有成百上千个像我一样的人，就该睡得柔软安稳，而她们拖着沉重的脚步走街，或者至多在污渍斑斑的地方挨过一夜？
+不多时，老虔婆熄了那盏不济的煤气灯罩，楼下厨房的喧闹沉了下去，肯尼迪大院安定入眠。我睡了，但睡得断断续续。我从没想到，竟有这么多女人没有居所、没有家；而我，纯粹出于境遇的推挤、毫无半点个人的功德，竟两样俱全——这个认知像一根刺扎在心头：一桩生疼的不公。为什么这些年轻的姑娘、这些年长的女人，就该被切断了那些东西——没有它们灵魂便无法开花的东西？为什么我，还有成百上千个像我一样的人，就该睡得柔软安稳，而她们拖着沉重的脚步走街，或者至多在污渍斑斑的地方挨过一夜？
 
 ===Original===
 The tragedy of the outcast came very close to me next morning. Ida woke us up about nine, and from under the clothes my room mates emerged, like full fledged chrysalis, completely clothed. The lady of the flat was not very cheerful. Like the rest, she dressed herself entirely in bed—an art that cannot easily be learned—and then, when the second coat was buttoned and she crawled from the dirty sheets, she began to cry.
@@ -2198,7 +2198,7 @@ It was on a Saturday night, and I had had a good day. I had got into touch with 
 Such was the programme I mapped out—and I recall to this moment the pleasurable feeling with which I sauntered down Whitehall. My open-air life, in spite of the biting weather, had given me an added strength, of which hunger and lack of sleep could not deprive me. After all, I thought, there is a lot to be said for the physical existence which consists of a continual struggle to provide the body with essentials and leaves untouched the field of the mind. This may sound fantastic, but it holds much validity. Later on, when you have led the life of the homeless at a continuous stretch, your imagination comes into play, and the old appetite for ideas returns, invigorated. But at the outset the material blocks all other avenues of approach; you want to feed your belly, as Kitty would say, and rest your limbs, and your body is clamorous until these things are accomplished.
 
 ===Chinese===
-这便是我拟定的日程——直到此刻，我还记得自己悠悠然走下白厅时那份愉快的心情。我的露天生活，尽管天寒刺骨，却给了我一股额外的力气，饥饿和缺觉都夺不走。毕竟，我想，这种肉身的存在自有其一番道理：它 consists of（全副心思）用在源源不断地为身体挣得必需品上，心智的田地反倒无人惊动。这话听着玄虚，却大有道理。到后来，你一连许多时日过惯了无家可归的生活，想象力便开始运转，对思想的老胃口又回来了，而且更加健旺。可在起初，物质堵死了一切旁的门径；用基蒂的话说，你要喂饱肚皮，要让四肢歇息，这些事没办妥之前，你的身体吵闹不休。
+这便是我拟定的日程——直到此刻，我还记得自己悠悠然走下白厅时那份愉快的心情。我的露天生活，尽管天寒刺骨，却给了我一股额外的力气，饥饿和缺觉都夺不走。毕竟，我想，这种肉身的存在自有其一番道理：它全副心思都用在源源不断地为身体挣得必需品上，心智的田地反倒无人惊动。这话听着玄虚，却大有道理。到后来，你一连许多时日过惯了无家可归的生活，想象力便开始运转，对思想的老胃口又回来了，而且更加健旺。可在起初，物质堵死了一切旁的门径；用基蒂的话说，你要喂饱肚皮，要让四肢歇息，这些事没办妥之前，你的身体吵闹不休。
 
 ===Original===
 It was just after nine when I arrived at the Church Army Shelter. The house has an appearance of prosperity that a little chilled me. Through the wide open door I caught a glimpse of white paint and shining brass, which made me very conscious of my bedraggled skirts. But, after all, I had nothing to fear. I could pay for my bed, and I had experienced so much humanity, such ready kindliness in my travels, that I had forgotten the other side of the picture. A woman directed me to the Sister. I went along a passage, and turning to the right, found myself on a small landing, from which a flight of stairs led down into a very bright and pleasant little kitchen. A young woman, in official cap and apron, was frying sausages which sent forth a most appetising smell.
@@ -2366,7 +2366,7 @@ There is always something to discover in the land of the homeless. You learn qui
 There were not many people in the road that night, and those that I passed were respectably dressed and seemed to be hurrying home to a nice supper. When I had almost given up hope of its discovery I chanced on the lodging house.
 
 ===Chinese===
-在无家可归者的国度里，永远有新东西可发现。你对街道的了解会大长——寻常日子里它们从不出现在你眼下。贝尔维迪尔路在我看是伦敦最长的一条；一路上满是各种古怪的库房堆栈。我路过印度事务部的办事处，它夹在一家 啤酒店和一个同远洋渔业有关的什么机构中间。大而气派的铜牌记录着一些名不见经传的政府部门的名字，老朽得须发皆白。
+在无家可归者的国度里，永远有新东西可发现。你对街道的了解会大长——寻常日子里它们从不出现在你眼下。贝尔维迪尔路在我看是伦敦最长的一条；一路上满是各种古怪的库房堆栈。我路过印度事务部的办事处，它夹在一家啤酒店和一个同远洋渔业有关的什么机构中间。大而气派的铜牌记录着一些名不见经传的政府部门的名字，老朽得须发皆白。
 
 那晚路上人不多，擦肩而过的几个衣履体面，像是都赶着回家吃一顿好晚饭。就在我几乎断了找到它的念头时，寄宿旅舍撞到了眼前。
 
@@ -2404,13 +2404,13 @@ I could, I am sure, have sat there longer, but if you rest for more than a few m
 ===Chinese===
 我累得没法细看；落魄者之间那种你总能遇到的体谅与礼数，也使我免于攀谈的搅扰。我就坐在炉边，为自己、也为其余一切人难过。（这房子由《基督教先驱报》布道团经办，我发现他们极有基督教精神。这地方我后来重访过，届时自有一番话可说。但我头一夜流落街头的故事，不可中断它的连贯。）不多时，我又上路了。
 
-我确信本可以在那儿多坐一会儿，可你只要歇上几分钟以上，就会发僵——不光身体，连心智也僵，我说过的那套「麻醉」过程，就得从头再走一遍。我把这个区的许多宽街大路都探了一遍，渐渐折回黑衣修士。已过半夜，斗拳场（the Ring）附近还有一个灯火通明的螺肉摊，几只夜鸟围坐着吃。她们中间一个女人也没有。任何一种摊子都不欢迎女人；说真的，许多咖啡摊主见你独身一个女人，根本不卖给你；即便你劝得动掌柜的让你买杯茶，他的态度也无礼，甚至恶声恶气。男人里最卑贱的标本，只要付得出几便士的茶钱，都大受欢迎。可一到女人身上，就有那条根深蒂固的信条：她们必定不是好货，否则怎么没有家；不是贼就是娼，无论哪一种，哪怕同她们做一笔买卖，都可能招来警察的麻烦。
+我确信本可以在那儿多坐一会儿，可你只要歇上几分钟以上，就会发僵——不光身体，连心智也僵，我说过的那套「麻醉」过程，就得从头再走一遍。我把这个区的许多宽街大路都探了一遍，渐渐折回黑修士。已过半夜，斗拳场（the Ring）附近还有一个灯火通明的螺肉摊，几只夜鸟围坐着吃。她们中间一个女人也没有。任何一种摊子都不欢迎女人；说真的，许多咖啡摊主见你独身一个女人，根本不卖给你；即便你劝得动掌柜的让你买杯茶，他的态度也无礼，甚至恶声恶气。男人里最卑贱的标本，只要付得出几便士的茶钱，都大受欢迎。可一到女人身上，就有那条根深蒂固的信条：她们必定不是好货，否则怎么没有家；不是贼就是娼，无论哪一种，哪怕同她们做一笔买卖，都可能招来警察的麻烦。
 
 ===Original===
 When I hear eloquent and educated women declaim on the platforms as to the wrong done to our sex by some inequality of the law that gives the father priority of control over the child, or makes the husband responsible for his wife’s debts, my mind goes spinning back to those real disabilities which press on woman. Feminism might never have blared its trumpet for all the good it has done the derelict. Women have won the vote, it is true, but they have not won the right to decent lodging house accommodation, they have not won the right to purchase at a coffee stall a cup of tea or coffee or a penny bun. Their only hope of getting such refreshment, with civility, is to accompany a man. Woman qua woman among the derelict bears all the disabilities of her sex—and no one cares a pin about it.
 
 ===Chinese===
-每当我听见口若悬河、受过教育的女人们在讲坛上慷慨陈词，说法律如何偏待我们性别——把对子女的优先监护权给父亲，或叫丈夫为妻子的债务负责——我的心便 spinning（飞转）回那些实实在在压在女人身上的障碍。女权运动就是从没吹响过它的大喇叭，对落魄女人又损失了什么呢。女人是赢得了选票，这不假；可她们没有赢得体面寄宿的权利，没有赢得在咖啡摊上买一杯茶、一杯咖啡或一个便士小面包的权利。她们想有礼貌地得到这样一点饮食，唯一的指望是身边带一个男人。落魄者当中的女人，作为女人，承受着她性别的全部障碍——而没有一个人为此操一个铜子儿的心。
+每当我听见口若悬河、受过教育的女人们在讲坛上慷慨陈词，说法律如何偏待我们性别——把对子女的优先监护权给父亲，或叫丈夫为妻子的债务负责——我的心便飞转回那些实实在在压在女人身上的障碍。女权运动就是从没吹响过它的大喇叭，对落魄女人又损失了什么呢。女人是赢得了选票，这不假；可她们没有赢得体面寄宿的权利，没有赢得在咖啡摊上买一杯茶、一杯咖啡或一个便士小面包的权利。她们想有礼貌地得到这样一点饮食，唯一的指望是身边带一个男人。落魄者当中的女人，作为女人，承受着她性别的全部障碍——而没有一个人为此操一个铜子儿的心。
 
 ===Original===
 I have never been able to understand why because a woman is a prostitute—often because she is tired of being without a bed—Society should be held blameless in withholding from her the rights and privileges of an ordinary citizen. Rightly and properly, public indignation is felt and expressed if a man in any walk of life is refused a glass of beer in a saloon bar, on account of his shabbiness. But no one seems to think it unjust or even strange that a coffee stall keeper should “shoo” off a woman who wants to buy food or drink in the watches of the night. I have tested this particular attitude. I have been out late in my ordinary attire and have asked for a cup of coffee, and I have never been refused. Indeed, the same stall keeper who told me gruffly he did not serve women when I was destitute, was more than affable when I appeared decently dressed. He supposed I was having a look round for curiosity, and was quite ready to give me any number of legends as to his observations of life.
@@ -2430,7 +2430,7 @@ As I emerged from one of the courts that intersect the main road at the foot of 
 ===Chinese===
 这时街上已非常空了。没有伦敦西区东区那种流连不去的夜生活。人行道仿佛被人一扫而空，严寒的空气里，我的脚步声格外脆响。我并不奔哪个特定的地方去——只随兴之所至，钻进一条小巷，又钻出另一条。经过一个敞开的门洞，里面一个睡着的人影蜷成一团，深深缩在衣裳里。有时过道里、楼梯上也看得见一些人影，都在极度疲惫的酣睡中一动不动，睡得像服了麻醉药。
 
-我从黑衣修士桥桥堍横穿大路的那几条小院里走出来时，发觉身后有人跟随着。我走着，背后响起一阵趔趄迟疑的脚步。我停，那陌生的家伙也停。那感觉鬼气森森，它凿穿了神经和肌肉的麻木，唤醒一种真切的恐惧。我警觉起来，却怎么也下不了决心回头，只加快脚步，穿行在院落窄巷的乱阵里。随即我明白了：我越赶路，就越害怕。追随着我的那个东西已经披上了一身魔性；我觉得自己快要叫出来了。可我攥住了自己，一动不动站定，等着那敌人走上前来。
+我从黑修士桥桥堍横穿大路的那几条小院里走出来时，发觉身后有人跟随着。我走着，背后响起一阵趔趄迟疑的脚步。我停，那陌生的家伙也停。那感觉鬼气森森，它凿穿了神经和肌肉的麻木，唤醒一种真切的恐惧。我警觉起来，却怎么也下不了决心回头，只加快脚步，穿行在院落窄巷的乱阵里。随即我明白了：我越赶路，就越害怕。追随着我的那个东西已经披上了一身魔性；我觉得自己快要叫出来了。可我攥住了自己，一动不动站定，等着那敌人走上前来。
 
 ===Original===
 Along the pavement shuffled a pitiable looking woman, with the worst pair of boots that I have ever seen. She was hugging a shabby looking bundle and shivered every now and then with the cold. Her face was ageless with suffering, her eyes seemed to have lost all memory of hope.
@@ -2486,7 +2486,7 @@ I nodded acquiescence and we walked along in silence, broken occasionally by my 
 “I don’t know as I wants to talk, mate,” said my escort. “I just thought you might like my arm round your waist.”
 
 ===Chinese===
-这时候我想离开南伦敦，回到熟悉些的地界。我过了黑衣修士桥，沿堤岸走。天气不那么酷烈的时候，河边长椅上还见得到落魄的人；可在这样刺骨的夜里，露天过一夜而能活命的人是没有的。
+这时候我想离开南伦敦，回到熟悉些的地界。我过了黑修士桥，沿堤岸走。天气不那么酷烈的时候，河边长椅上还见得到落魄的人；可在这样刺骨的夜里，露天过一夜而能活命的人是没有的。
 
 我在幽灵似的寂静里走着，只有桥墩上的水声偶尔一破。不多时又遇见一个夜行的人，这回是个男人。一个和气的穷途末路者，怀着友好交往的愿望。
 
@@ -2546,7 +2546,7 @@ I said that was the case.
 “The workhouse ain’t any good,” said Dick. “Look here, my gal, you come on and have a cup o’ cawfee.”
 
 ===Chinese===
-在这一阶层的社会里——我一向有所发现——沉默是一张王牌。你得让别人先开口。两个男人走过来，在我身边坐下。他们在某处工程上夜班。他们又是战场上的一对老伙计，讲了不少旧事。我坐着，以一个女 人相宜的恰到好处的钦敬听着，而我也得了报偿。
+在这一阶层的社会里——我一向有所发现——沉默是一张王牌。你得让别人先开口。两个男人走过来，在我身边坐下。他们在某处工程上夜班。他们又是战场上的一对老伙计，讲了不少旧事。我坐着，以一个女人相宜的恰到好处的钦敬听着，而我也得了报偿。
 
 「乔治」朝我转过身来。
 
@@ -2920,7 +2920,7 @@ I asked my way to Hanbury Street of an attractive little Cockney﻿—one of the
 
 对许多人来说，白教堂至今仍是灰暗悲惨的同义词，因此这里或许值得补上一句：横贯全区的那条宽阔大道，是全伦敦最气派的街道之一，至今仍透着它脚下那条古罗马大道帝国式的笔直。干道上见不到寒酸的住屋，南北两侧是宽敞葱茏的广场。你得钻进小巷与陋巷纠结成堆的深处，才碰得上贫民窟；而那贫民窟即便在最糟的时候，也远比贝斯纳尔格林和达尔斯顿的角落强。
 
-我向一个俊俏的伦敦本地妞问路——在这一带，这样的人我统共只遇见寥寥几个。
+我向一个俊俏的伦敦本地妞打听去汉伯利街的路——在这一带，这样的人我统共只遇见寥寥几个。
 
 ===Original===
 
@@ -3780,7 +3780,6 @@ A little sister told me that she had read my articles in a Sunday newspaper, dea
 
 一位小修女告诉我，她在一份星期日报纸上读过我写赤贫女人生活的文章，此后一天又一天地猜想我是否来了圣克里斯平，对每张新面孔都怀着兴味与活泼的好奇打量。我知道，倘若她真的在无家可归者中间遇见了我，我必会在她身上寻得那种唯有单纯之人才能给予的、对人世苦难的慰藉。
 
----
 
 ===Original===
 

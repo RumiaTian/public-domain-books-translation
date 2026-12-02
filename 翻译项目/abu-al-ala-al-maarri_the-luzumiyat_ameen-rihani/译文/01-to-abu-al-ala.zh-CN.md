@@ -34,7 +34,7 @@ I have heard thee asking thy Companion,
 我见过你与老人星（Canopus）同行，
 穿过夜的星辰旷野；
 我听过你询问你的同伴：
-“我的杖如今何在，你的光又何在？”
+「我的杖如今何在，你的光又何在？」
 
 ===Original===
 Abu al-ʻAlaʼ, in the heaving darkness,
@@ -104,7 +104,7 @@ Than all the Heaven-taught Armorers of yore.
 
 ===Chinese===
 无论它在哪里，哦！由它在吧，我的兄弟。——
-你虽被“三重囚禁”[1]，却已为我们
+你虽被「三重囚禁」[1]，却已为我们
 锻出比古昔一切天启铸甲师更坚实的武器，
 足以迎战那终身的战役。
 
@@ -115,7 +115,7 @@ As the whirlwind that compels the ocean,
 As the thunder that compels the wind.
 
 ===Chinese===
-“三重囚禁”的你，在心智的无垠王国里，
+「三重囚禁」的你，在心智的无垠王国里，
 其实同样地雄强，
 像驱迫海洋的旋风，
 像驱迫长风的雷霆。
@@ -127,7 +127,7 @@ Freer than the bearers of the sceptre—
 Freer than the winged lords of the air.
 
 ===Chinese===
-“三重囚禁”的你，实在比那骑牝马的
+「三重囚禁」的你，实在比那骑牝马的
 无主阿拉伯人更自由——
 比执掌权杖者更自由——
 比空中展翼的君王更自由。
@@ -139,7 +139,7 @@ Thou hast undermined the triple prison
 Of the mind and heart and soul of man.
 
 ===Chinese===
-“三重囚禁”的你，曾那样吟唱自由，
+「三重囚禁」的你，曾那样吟唱自由，
 如她英雄中寥寥数人所能；
 你已掘毁那三重的牢狱——
 囚着人之心智、心灵与灵魂的牢狱。

@@ -10,7 +10,7 @@ When Christendom was groping amid the superstitions of the Dark Ages, and the No
 Abu al-ʻAlaʼ al-Maʻarri,[2] the Lucretius of Islam, the Voltaire of the East, was born in the spring of the year 973 AD, in the obscure village of Maʻarra,[3] which is about eighteen hours’ journey south of Halab (Aleppo). And instead of Ahmad ibn Abdallah ibn Sulaiman ut-Tanukhi (of the tribe of Tanukh), he was called Abu al-ʻAlaʼ (the Father of the Sublime), by which patronymic of distinction he is popularly known throughout the Arabic speaking world.
 
 ===Chinese===
-阿布·阿拉·麦阿里[2]——伊斯兰的卢克莱修（Lucretius）、东方的伏尔泰（Voltaire）——公元 973 年春生于麦阿拉（Maʻarra）[3]，一座无名的村落，在哈莱卜（阿勒颇）以南约十八小时路程的地方。人们不叫他艾哈迈德·伊本·阿卜杜拉·伊本·苏莱曼·坦努希（Ahmad ibn Abdallah ibn Sulaiman ut-Tanukhi，属坦努赫部族），而叫他阿布·阿拉（Abu al-ʻAlaʼ，意即「崇高者之父」）；凭着这个显赫的父名，他在整个阿拉伯语世界广为人知。
+阿布·阿拉·麦阿里[2]——伊斯兰的卢克莱修（Lucretius）、东方的伏尔泰（Voltaire）——公元 973 年春生于麦阿拉（Maʻarra）[3]，一座无名的村落，在哈莱卜（阿勒颇）以南约十八小时路程的地方。人们不叫他艾哈迈德·伊本·阿卜杜拉·伊本·苏莱曼·坦努希（Ahmad ibn Abdallah ibn Sulaiman ut-Tanukhi，属坦努赫部族），而叫他阿布·阿拉（Abu al-ʻAlaʼ，意即「崇高者之父」）；凭着这一显赫的尊称（父名），他在整个阿拉伯语世界广为人知。
 
 ===Original===
 When a boy, Abu al-ʻAlaʼ was instructed by his father; and subsequently he was sent to Halab, where he pursued his studies under the tutelage of the grammarian Muhammad ibn Abdallah ibn us-Sad. His literary proclivity was evinced in his boyhood, and he wrote verse, we are told, before he was ten. Of these juvenile pieces, however, nothing was preserved.

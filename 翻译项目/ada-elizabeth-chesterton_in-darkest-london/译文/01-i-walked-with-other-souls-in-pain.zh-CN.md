@@ -68,7 +68,7 @@ The portress told me that there was no accommodation for itinerant wayfarers—t
 
 「可我没地方可去，」我恳求道，「难道没有一个能落脚的地方吗？」
 
-「哈克尼的梅尔街有一家救世军收容所（Shelter），那儿给你免费的床和早餐。不过路很远，」她又补一句，「我也不能保证他们收你，可能没床了。」
+「哈克尼的马尔街有一家救世军收容所（Shelter），那儿给你免费的床和早餐。不过路很远，」她又补一句，「我也不能保证他们收你，可能没床了。」
 
 ===Original===
 It was rather a miserable prospect. Mare Street, Hackney, is a hideous distance from Tottenham Court Road, especially if you walk all the way, and the cold was growing every moment more intense. Just for a second I was tempted to go home. Never had the prospect of a comfortable bed held such allurement. But I stiffened my will and went on. I had vowed to take adventure where it found me, in my struggle to earn a living, and there was nothing for it but to walk.
@@ -76,7 +76,7 @@ It was rather a miserable prospect. Mare Street, Hackney, is a hideous distance 
 It was my first experience of destitution, and it sank deep into my consciousness. It is one thing to walk through London with the knowledge of a comfortable fireside awaiting you—it is another to drag the weary length of interminable streets not knowing what lies at the end of the journey. Along the Euston Road, up Pentonville Hill, on to the Angel, that was the first lap, and I enjoyed it. It was when I began the ghastly stretch of the Essex Road that I grew unhappy. It is a road that, to this day, I think has no ending. To me it goes on and on into infinity. In the cold moonlight of that bitter night, the houses stood out gaunt and hungry, the few wayfarers I passed, huddled themselves against the cold, hurrying along to shelter.
 
 ===Chinese===
-这前景实在凄惨。哈克尼的梅尔街离托特纳姆宫路远得吓人，尤其要一路走过去，而寒气一刻比一刻逼人。有那么一秒钟，我真被引诱着想回家。一张舒适床铺的诱惑，从没有这样大过。但我把意志硬了起来，继续走。我发过誓：在谋生的挣扎中，冒险在哪里碰上我，我就在哪里迎上去；此刻除了走路，别无他法。
+这前景实在凄惨。哈克尼的马尔街离托特纳姆宫路远得吓人，尤其要一路走过去，而寒气一刻比一刻逼人。有那么一秒钟，我真被引诱着想回家。一张舒适床铺的诱惑，从没有这样大过。但我把意志硬了起来，继续走。我发过誓：在谋生的挣扎中，冒险在哪里碰上我，我就在哪里迎上去；此刻除了走路，别无他法。
 
 这是我第一次尝到赤贫的滋味，它沉入了我的意识深处。揣着一个舒适炉边在等你走遍伦敦，是一回事；拖着疲惫的身子走过没完没了的街道、不知道旅程尽头有什么，是另一回事。沿尤斯顿路，上彭顿维尔山，到安吉尔（the Angel），这是第一程，我走得还算有兴致。等到踏上埃塞克斯路那段要命的长路，我开始难受了。那条路，直到今天我仍认为没有尽头。在我看来，它一直延伸、延伸进无穷。在那个苦夜清冷的月光下，房屋现出嶙峋而饥饿的轮廓；路上稀少的行人缩着身子抵御严寒，匆匆赶回栖身之处。
 
@@ -110,7 +110,7 @@ Now Mare Street is at the end of the world and the tram rolled on and on and on,
 ===Chinese===
 人们惯于把词语当作死物来用，然后它们突然又活了过来。「感激」是个铸造得太过容易的词，溜到嘴边毫不费力。它所代表的那个东西，我从前从没有痛切地感受过。可当警察把两便士塞给我时，我懂了，那一刻我真想做点什么来表达我的感受。不光是这笔钱替我省掉了寒风中一场令人心碎的跋涉，更是那一份对人之为人的承认——对被抛弃的人来说，这意味得太多太多。就事而论我或许在骗他，正如我在身份上骗了他一样；可我依旧是一个女人，疲惫而孤苦。他这一给，不问一句、不疑一分，让我与我的同类重新和解了。
 
-梅尔街在世界的尽头，电车摇啊摇、摇啊摇，我疑心一直摇到了下个世纪才到站。抵达终点时我仿佛已活过了好几世，发现自己站在一条宽阔的大街上，两侧是高大的老式房屋和气派堂皇的店铺。可人虽到了梅尔街，寻索还远未到头；这里我要说一件被抛弃者所受的实实在在的苦处。救世军收容所是 259 号。听着容易，找起来难。这一带的店铺和房屋没有一家挂着看得见的门牌，这条惨淡规矩唯一的例外是烟草店。我从一家「灯塔」般的烟草店数起门牌，数到后来，终于站在一幢营房似的大建筑前：一片荒索的园子，一条碎石路。铁门在我身后哐当一响，我登上一长段石阶，抬头迎着三层楼的窗子自上而下的瞪视。
+马尔街在世界的尽头，电车摇啊摇、摇啊摇，我疑心一直摇到了下个世纪才到站。抵达终点时我仿佛已活过了好几世，发现自己站在一条宽阔的大街上，两侧是高大的老式房屋和气派堂皇的店铺。可人虽到了马尔街，寻索还远未到头；这里我要说一件被抛弃者所受的实实在在的苦处。救世军收容所是 259 号。听着容易，找起来难。这一带的店铺和房屋没有一家挂着看得见的门牌，这条惨淡规矩唯一的例外是烟草店。我从一家「灯塔」般的烟草店数起门牌，数到后来，终于站在一幢营房似的大建筑前：一片荒索的园子，一条碎石路。铁门在我身后哐当一响，我登上一长段石阶，抬头迎着三层楼的窗子自上而下的瞪视。
 
 ===Original===
 They were all dead, in the sense that only windows can be—not a spark of life showed through the panes. The place was terribly still, and when, summoning courage, I pulled the bell, its tingling echoes frightened me. What was I to do if they would not let me in? Had I the will, let alone the strength, to walk about until the morning?
@@ -162,7 +162,7 @@ I don’t think anything has ever surprised me more than this. I had not dreamed
 
 安妮·特纳（Annie Turner）——这是我漫游所用的化名，副队长笑着记下了。我原以为会受到严厉的盘问，设想过要面对数不清的表格，查问我的家史、出生地、受教育经过、父母死于何病以及其他种种隐私。完全没有那回事。没有人问我的品行，也没有人问我从前的雇主。我可能是贼，可能是酒鬼——都不要紧。我无家可归，一贫如洗。这就够了。我这个人，夜里的一个陌生客，救世军把我收下了。
 
-我想没有什么事比这更让我惊讶的了。我做梦也想不到会有这样的事。无家的女子要承受多少侮辱与轻慢；人生的一切排场与仪仗都与她为敌。但这一条始终成立：被抛弃的人能在哈克尼的梅尔街找到栖身与善意。单凭这一点，它对我来说就永远是一块福地。
+我想没有什么事比这更让我惊讶的了。我做梦也想不到会有这样的事。无家的女子要承受多少侮辱与轻慢；人生的一切排场与仪仗都与她为敌。但这一条始终成立：被抛弃的人能在哈克尼的马尔街找到栖身与善意。单凭这一点，它对我来说就永远是一块福地。
 
 ===Original===
 My guide led the way along dark passages, over a courtyard paved with cobblestones, into a huge room. In the dim light which filtered through the five tall windows I could see rows of beds against the wall and down the middle of the floor. Each held a sleeping figure. My bed was pointed out to me, and “Good night, dear. God bless you,” said my guide.
@@ -318,7 +318,7 @@ Apart from her tragedy, the little Jewess was quite helpful. She asked me what I
 “That’s a pity,” she said. “It will make it more difficult for you to live in. I don’t hold with girls doing daily work; by the time you’ve paid for your room and had a bit of fun it doesn’t leave enough for food. If you live in you get your nourishment. There’s a lot said against service nowadays, but there’s a lot to be said for it. What I say is, get as much pay, as much food, and as much time off as you can, and then put your back into it.”
 
 ===Chinese===
-我本盼着这番讨论继续下去。听这些年轻的未婚母亲如此明察、如此诚实地点住人生的要害，于我是一番启示。仿佛来到了一片新的、未被发现的大陆。在文人圈子里，我们那么喜欢讨论现代女性还需不需要爱情；我们多数人还同意：她对性事是没什么兴趣的！在哈克尼的梅尔街，这种论调只会招来愕然的瞪视。她们确切地知道自己冒的是什么险、为什么要冒。受了伤，她们也不抱怨。她们不反抗命运，也不怎么反抗给她们惹祸的男人。她们把孩子生下来——这就够了；而且，既已稳稳有所成就，便继续过自己的日子。
+我本盼着这番讨论继续下去。听这些年轻的未婚母亲如此明察、如此诚实地点住人生的要害，于我是一番启示。仿佛来到了一片新的、未被发现的大陆。在文人圈子里，我们那么喜欢讨论现代女性还需不需要爱情；我们多数人还同意：她对性事是没什么兴趣的！在哈克尼的马尔街，这种论调只会招来愕然的瞪视。她们确切地知道自己冒的是什么险、为什么要冒。受了伤，她们也不抱怨。她们不反抗命运，也不怎么反抗给她们惹祸的男人。她们把孩子生下来——这就够了；而且，既已稳稳有所成就，便继续过自己的日子。
 
 撇开她的悲剧不谈，小小的犹太姑娘相当热心。她问我打算做什么，我解释说想找份厨娘的差事，但没有荐保。
 
@@ -364,7 +364,7 @@ The little hunchback did not talk very much; she was still reading. But I gather
 
 「嗐，那又有什么两样？」
 
-姑娘们大都很肯说话。如前所述，多数是家仆。年长些的女人各有各的历史。米莉，那位精神病人，长期住在梅尔街；另有五六个年纪相仿的，正等着被转走。
+姑娘们大都很肯说话。如前所述，多数是家仆。年长些的女人各有各的历史。米莉，那位精神病人，长期住在马尔街；另有五六个年纪相仿的，正等着被转走。
 
 小驼背不大说话；她还在读书。可我从旁人处得知，她暂住收容所，等找到活儿就走。她没有亲人，也从来没有过孩子。这也许就是她把自己埋进书里的缘故。我打算看看她读的是什么，可恰在此时，我被叫到副官那儿去了。
 
@@ -380,7 +380,7 @@ Up to the present I had encountered no officialdom and an entire absence of red 
 I agreed, and knew she was expecting a confession, which, however, I did not make.
 
 ===Chinese===
-到这时为止，我还没有遇到任何官僚气，半点繁文缛节都没有。比这更不像人们心目中那种机构的地方，简直无法想象。世上有些顶着「堕落妇女之家」这种渎神名号的地方，在那里，未婚母亲整日被人说教，夜里被钉上硬床垫和更硬的枕头组成的十字架。在梅尔街，人活动在一种心灵自由的气氛里；救世军在此不为拯救你的灵魂，只为帮助你的身体，你的道德或不道德的程度一概不予计较。尽管如此，走进职员室时，我心里还是有点发怵。副官精明干练，叫我坐下，而且我感觉，她在两分钟之内就掂量完了我的为人。我告诉她，我在利物浦丢了提包，身无分文来到伦敦。我还告诉她——我自己都开始信了——荐保留在被偷的提包里。我上一份差事是在利物浦做的。
+到这时为止，我还没有遇到任何官僚气，半点繁文缛节都没有。比这更不像人们心目中那种机构的地方，简直无法想象。世上有些顶着「堕落妇女之家」这种渎神名号的地方，在那里，未婚母亲整日被人说教，夜里被钉上硬床垫和更硬的枕头组成的十字架。在马尔街，人活动在一种心灵自由的气氛里；救世军在此不为拯救你的灵魂，只为帮助你的身体，你的道德或不道德的程度一概不予计较。尽管如此，走进职员室时，我心里还是有点发怵。副官精明干练，叫我坐下，而且我感觉，她在两分钟之内就掂量完了我的为人。我告诉她，我在利物浦丢了提包，身无分文来到伦敦。我还告诉她——我自己都开始信了——荐保留在被偷的提包里。我上一份差事是在利物浦做的。
 
 「总该有个人肯替你说话吧。」她说。
 

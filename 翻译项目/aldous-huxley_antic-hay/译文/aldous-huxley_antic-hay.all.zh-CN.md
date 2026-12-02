@@ -29,13 +29,13 @@ In the great window opposite, young David stood like a cock, crowing on the dung
 ===Chinese===
 冈布里尔——西奥多·冈布里尔（Theodore Gumbril Junior），牛津大学文学士（B.A. Oxon.）——坐在学校礼拜堂北面的橡木席位上，一面透过五百名学童惴惴的寂静聆听第一篇经课，一面纳闷；一面仰望对面那扇巨大的窗——十九世纪的玻璃把它涂抹得一片蓝、一片黄疸色、一片血红——一面思量；一面以他那迅疾而枝蔓的路数，揣想着上帝的存在与上帝的本性。
 
-佩尔维牧师（the Reverend Pelvey）站在展翼的黄铜雄鹰读经台前，又有《申命记》第六章给他撑腰（因为本学期这第一个礼拜日是复活节后第五主日），说起这些事情来带着一种令人艳羡的笃定。“以色列啊，你要听，”他从那部气象森严的大书顶上轰隆隆地宣讲着，“耶和华我们的神是独一的主。”
+佩尔维牧师（the Reverend Pelvey）站在展翼的黄铜雄鹰读经台前，又有《申命记》第六章给他撑腰（因为本学期这第一个礼拜日是复活节后第五主日），说起这些事情来带着一种令人艳羡的笃定。「以色列啊，你要听，」他从那部气象森严的大书顶上轰隆隆地宣讲着，「耶和华我们的神是独一的主。」
 
 独一的主；佩尔维牧师知道；他是学过神学的。可是既然有神学（theology）和神智学（theosophy），为什么就没有神志学、神测学，为什么没有神相学、神养学、神切学、神婚学？为什么没有神物理学和神化学？为什么没有那件精巧的玩具——神转盘（theotrope），诸神之轮？为什么没有一座巍峨的神竞场（theodrome）？
 
 在对面的大窗上，年轻的大卫昂然而立，像只公鸡，在轰然倒地的巨人这堆粪土上引颈高唱。歌利亚（Goliath）的额头正中冒出一根古怪的赘生物，像独角鲸初萌的角。那是嵌进额头的石子？还是巨人的婚姻生活（西俗额上生角，喻妻子不贞）结出的角？
 
-“……要尽心，”佩尔维牧师朗声道，“尽性，尽力。”
+「……要尽心，」佩尔维牧师朗声道，「尽性，尽力。」
 
 ===Original===
 No, but seriously, Gumbril reminded himself, the problem was very troublesome indeed. God as a sense of warmth about the heart, God as exultation, God as tears in the eyes, God as a rush of power or thought—that was all right. But God as truth, God as 2 + 2 = 4—that wasn’t so clearly all right. Was there any chance of their being the same? Were there bridges to join the two worlds? And could it be that the Reverend Pelvey, M.A., fog-horning away from behind the imperial bird, could it be that he had an answer and a clue? That was hardly believable. Particularly if one knew Mr. Pelvey personally. And Gumbril did.
@@ -49,11 +49,11 @@ Or in the heart, or in the head? Reply, Mr. Pelvey, reply. Gumbril jumped betwee
 ===Chinese===
 不过说正经的，冈布里尔提醒自己，这个问题实在棘手得很。上帝是心口一团暖意，上帝是狂喜，上帝是眼里的泪水，上帝是一股力量或思想的奔涌——那都好说。可上帝若是真理，上帝若是二加二等于四——这就没那么好说了。两者有没有可能是一回事？两个世界之间有没有桥可以相通？而这位文学硕士佩尔维牧师，从那只帝国气派的大鸟后面呜呜地放出雾号，难道他就握着答案和线索？这很难叫人相信。尤其是若你同佩尔维牧师本人打过交道。而冈布里尔打过。
 
-“我今日所吩咐你的这些话，”佩尔维牧师反驳道，“要记在你的心上。”
+「我今日所吩咐你的这些话，」佩尔维牧师反驳道，「要记在你的心上。」
 
 记在心上，还是记在头上？请回答，佩尔维牧师，请回答。冈布里尔从两难的双角之间一跃而过，把票投给了别的器官。
 
-“也要殷勤教训你的儿女；无论你坐在家里、行在路上、躺下、起来，都要谈论。”
+「也要殷勤教训你的儿女；无论你坐在家里、行在路上、躺下、起来，都要谈论。」
 
 ===Original===
 Diligently to thy children. … Gumbril remembered his own childhood; they had not been very diligently taught to him. “Beetles, black beetles”—his father had a really passionate feeling about the clergy. Mumbojumbery was another of his favourite words. An atheist and an anti-clerical of the strict old school he was. Not that, in any case, he gave himself much time to think about these things; he was too busy being an unsuccessful architect. As for Gumbril’s mother, her diligence had not been dogmatic. She had just been diligently good, that was all. Good; good? It was a word people only used nowadays with a kind of deprecating humorousness. Good. Beyond good and evil? We are all that nowadays. Or merely below them, like earwigs? I glory in the name of earwig. Gumbril made a mental gesture and inwardly declaimed. But good in any case, there was no getting out of that, good she had been. Not nice, not merely *molto simpatica*—how charmingly and effectively these foreign tags assist one in the great task of calling a spade by some other name!—but good. You felt the active radiance of her goodness when you were near her. … And that feeling, was that less real and valid than two plus two?
@@ -65,13 +65,13 @@ She had been good and she had died when he was still a boy; died—but he hadn�
 “Thou shalt fear the Lord thy God,” said Mr. Pelvey.
 
 ===Chinese===
-殷勤教训儿女。……冈布里尔记起自己的童年；那些话教训给他时可没怎么殷勤。“甲虫，黑甲虫”——他父亲对教士阶层怀有一种真正火热的情感。“装神弄鬼（Mumbojumbery）”是他爱用的另一个词儿。他是老派中最严厉的那种无神论者兼反教权分子。不过话说回来，这些事他也匀不出多少工夫去想；他忙着做一名失意的建筑师，已经忙得不可开交。至于冈布里尔的母亲，她的殷勤并不带教条。她只是殷殷实实地为善，仅此而已。善；善吗？这个词如今人们只在一种自嘲带贬的口气里才说出口。善。超乎善恶之外？如今我们个个如此。抑或只是沦于善恶之下，像蠼螋一样？我以蠼螋之名自豪。冈布里尔在心里摆了个姿势，无声地朗诵起来。但无论如何她是善的，这一点绕不开去，她就是善的。不是讨喜，不只是*molto simpatica*（十分可人意）——这些外国小词儿在“把铲子唤作别的名目”这桩伟业里帮起忙来，何等迷人、何等见效！——而是善。你一走近她，便能觉出她的善所辐射的活活泼泼的光辉。……而那种感觉，难道就比二加二少了真实、少了效力吗？
+殷勤教训儿女。……冈布里尔记起自己的童年；那些话教训给他时可没怎么殷勤。「甲虫，黑甲虫」——他父亲对教士阶层怀有一种真正火热的情感。「装神弄鬼（Mumbojumbery）」是他爱用的另一个词儿。他是老派中最严厉的那种无神论者兼反教权分子。不过话说回来，这些事他也匀不出多少工夫去想；他忙着做一名失意的建筑师，已经忙得不可开交。至于冈布里尔的母亲，她的殷勤并不带教条。她只是殷殷实实地为善，仅此而已。善；善吗？这个词如今人们只在一种自嘲带贬的口气里才说出口。善。超乎善恶之外？如今我们个个如此。抑或只是沦于善恶之下，像蠼螋一样？我以蠼螋之名自豪。冈布里尔在心里摆了个姿势，无声地朗诵起来。但无论如何她是善的，这一点绕不开去，她就是善的。不是讨喜，不只是*molto simpatica*（十分可人意）——这些外国小词儿在「把铲子唤作别的名目」这桩伟业里帮起忙来，何等迷人、何等见效！——而是善。你一走近她，便能觉出她的善所辐射的活活泼泼的光辉。……而那种感觉，难道就比二加二少了真实、少了效力吗？
 
-佩尔维牧师无话可答。他正以圣洁的兴头读着“那装满各样美物、非你所装满的房屋，凿成的水井、非你所凿成的，葡萄园、橄榄园，非你所栽种的”。
+佩尔维牧师无话可答。他正以圣洁的兴头读着「那装满各样美物、非你所装满的房屋，凿成的水井、非你所凿成的，葡萄园、橄榄园，非你所栽种的」。
 
 她是善的，而他还是个男孩时她就死了；死于一种缓缓爬行、啃噬不休的疼痛——不过这一点，是很久以后才告诉他的。恶性疾患——哦，*caro nome*（多好的名目）！
 
-“你要敬畏耶和华你的神，”佩尔维牧师说。
+「你要敬畏耶和华你的神，」佩尔维牧师说。
 
 ===Original===
 Even when the ulcers are benign; thou shalt fear. He had travelled up from school to see her, just before she died. He hadn’t known that she was going to die, but when he entered her room, when he saw her lying so weakly in the bed, he had suddenly begun to cry, uncontrollably. All the fortitude, the laughter even, had been hers. And she had spoken to him. A few words only; but they had contained all the wisdom he needed to live by. She had told him what he was, and what he should try to be, and how to be it. And crying, still crying, he had promised that he would try.
@@ -85,11 +85,11 @@ And had he kept his promise, Gumbril wondered, had he preserved himself alive?
 ===Chinese===
 哪怕溃疡是良性的；你也当敬畏。她去世前不久，他从学校赶了去看她。他并不知道她将死，可是当他走进她的房间，看见她那样虚弱地躺在床上，他突然哭了起来，收也收不住。全部的坚忍，连欢笑，都是她的。而她对他开了口。只有寥寥数语；却装着了他立身处世所需的全部智慧。她告诉他，他是什么样的人，他该努力成为什么样的人，以及怎样去成为。他哭着，一直哭着，答应她要努力。
 
-“耶和华吩咐我们遵行这一切律例，”佩尔维牧师说，“是要叫我们常常得福，又保全我们的性命，像今日一样。”
+「耶和华吩咐我们遵行这一切律例，」佩尔维牧师说，「是要叫我们常常得福，又保全我们的性命，像今日一样。」
 
 那么，他守住诺言了吗，冈布里尔暗想，他保全自己的性命了吗？
 
-“第一篇经课到此结束。”佩尔维牧师从雄鹰后面退开，管风琴预示着《赞美颂》（Te Deum）将至。
+「第一篇经课到此结束。」佩尔维牧师从雄鹰后面退开，管风琴预示着《赞美颂》（Te Deum）将至。
 
 ===Original===
 Gumbril hoisted himself to his feet; the folds of his B.A. gown billowed nobly about him as he rose. He sighed and shook his head with the gesture of one who tries to shake off a fly or an importunate thought. When the time came for singing, he sang. On the opposite side of the chapel two boys were grinning and whispering to one another behind their lifted Prayer Books. Gumbril frowned at them ferociously. The two boys caught his eye and their faces at once took on an expression of sickly piety; they began to sing with unction. They were two ugly, stupid-looking louts, who ought to have been apprenticed years ago to some useful trade. Instead of which they were wasting their own and their teacher’s and their more intelligent comrades’ time in trying, quite vainly, to acquire an elegant literary education. The minds of dogs, Gumbril reflected, do not benefit by being treated as though they were the minds of men.
@@ -101,9 +101,9 @@ Gumbril shrugged his shoulders and looked round the chapel at the faces of the b
 ===Chinese===
 冈布里尔撑起身来；起身时，文学士袍的褶层在他周身堂堂鼓荡。他叹了口气，摇一摇头，那姿态像是要甩掉一只苍蝇，或一个纠缠不休的念头。该唱歌的时候，他也唱。礼拜堂对面一侧，两个男孩躲在举起的祷书后面咧嘴嬉笑、交头接耳。冈布里尔朝他们狠狠皱眉。两男孩撞上他的目光，脸上顿时摆出一副腻人的虔诚；他们油然满怀地唱了起来。那是两个面目丑陋、一脸蠢相的粗坯，几年前就该送去拜师学徒，学门有用的手艺。他们却偏不，偏要枉费心机地博取一份风雅的文学教育，白白糟蹋自己的、教师的、连同聪明同学的光阴。狗的脑子，冈布里尔想，并不会因为被当作人的脑子来对待，就多得了什么好处。
 
-“主啊，求你怜悯我们：怜悯我们。”
+「主啊，求你怜悯我们：怜悯我们。」
 
-冈布里尔耸耸肩，环顾礼拜堂里一张张男孩的脸。主啊，可不是么，真得怜悯我们！他不安地发现，这层意思在第二篇经课里换了个调子又回响起来——经文选自《路加福音》第二十三章。“父啊，赦免他们，”佩尔维牧师用他那一贯汁水丰沛的嗓音说，“因为他们所做的，他们不晓得。”啊，可倘若一个人偏偏晓得自己在做什么呢？倘若他晓得得太清楚了呢？况且一个人从来都是晓得的。一个人又不是傻瓜。
+冈布里尔耸耸肩，环顾礼拜堂里一张张男孩的脸。主啊，可不是么，真得怜悯我们！他不安地发现，这层意思在第二篇经课里换了个调子又回响起来——经文选自《路加福音》第二十三章。「父啊，赦免他们，」佩尔维牧师用他那一贯汁水丰沛的嗓音说，「因为他们所做的，他们不晓得。」啊，可倘若一个人偏偏晓得自己在做什么呢？倘若他晓得得太清楚了呢？况且一个人从来都是晓得的。一个人又不是傻瓜。
 
 ===Original===
 But this was all nonsense, all nonsense. One must think of something better than this. What a comfort it would be, for example, if one could bring air cushions into chapel! These polished oaken stalls were devilishly hard; they were meant for stout and lusty pedagogues, not for bony starvelings like himself. An air cushion, a delicious pneu.
@@ -117,11 +117,11 @@ The organ blew a thin Puritan-preacher’s note through one of its hundred nostr
 ===Chinese===
 可这全是胡扯，全是胡扯。总得想点比这更好的东西才是。譬如说，倘若能把气垫带进礼拜堂来，将是多大的安慰！这些打磨光滑的橡木席位硬得邪门；它们是给肥壮魁伟的教师们预备的，不是给他这种瘦骨嶙峋的饿殍胚子的。一只气垫，一只妙极的气胎（pneu）。
 
-“到此结束，”佩尔维牧师轰然说道，把书合在德国雄鹰的背上。
+「到此结束，」佩尔维牧师轰然说道，把书合在德国雄鹰的背上。
 
 仿佛变戏法一般，乔利博士（Dr. Jolly）已在管风琴前就位，奏起《赞主曲》（Benedictus）。能再站一会儿，简直是货真价实的解脱；这橡木坚硬如铁。可是气垫，唉，会给男孩们立下太坏的榜样。年轻坚忍的斯巴达人啊！让他们不受气动之惠地聆听启示之言，正是他们教育中不可或缺的一环。不行，气垫使不得。忽然灵光一闪：真正的救星，是带气动坐垫的裤子。诸般场合皆宜；不止是上教堂。
 
-管风琴从它一百个鼻孔中的一个里，吹出一缕清瘦的清教徒布道师式的琴音。“我信……”五百人应声转向东方，窸窣如一阵浪头拍碎。大卫与歌利亚的景象撤了下去，换上一幅一八六〇年宏大风格的《耶稣受难图》。“父啊，赦免他们；因为他们所做的，他们不晓得。”不，不，冈布里尔宁可去看大东窗两侧凹槽石工一路流畅地向拱顶拔起之势；宁可像建筑师的孝顺儿子那样去想：垂直式（Perpendicular）在其最佳状态——而最佳即最大——是英国哥特式里最精美的一路。而在其最差、最小时，比如牛津大多数学院里的那种，便寒酸、琐屑，若不是还有几分画意，几乎全然叫人作呕。他觉得自己像在开讲座：请放下一张幻灯片。“我信永生。阿们。”佩尔维牧师像一支双簧管似的吟诵道：“愿主与你们同在。”
+管风琴从它一百个鼻孔中的一个里，吹出一缕清瘦的清教徒布道师式的琴音。「我信……」五百人应声转向东方，窸窣如一阵浪头拍碎。大卫与歌利亚的景象撤了下去，换上一幅一八六〇年宏大风格的《耶稣受难图》。「父啊，赦免他们；因为他们所做的，他们不晓得。」不，不，冈布里尔宁可去看大东窗两侧凹槽石工一路流畅地向拱顶拔起之势；宁可像建筑师的孝顺儿子那样去想：垂直式（Perpendicular）在其最佳状态——而最佳即最大——是英国哥特式里最精美的一路。而在其最差、最小时，比如牛津大多数学院里的那种，便寒酸、琐屑，若不是还有几分画意，几乎全然叫人作呕。他觉得自己像在开讲座：请放下一张幻灯片。「我信永生。阿们。」佩尔维牧师像一支双簧管似的吟诵道：「愿主与你们同在。」
 
 ===Original===
 For prayer, Gumbril reflected, there would be Dunlop knees. Still, in the days when he had made a habit of praying, they hadn’t been necessary. “Our Father. …” The words were the same as they were in the old days; but Mr. Pelvey’s method of reciting them made them sound rather different. Her dresses, when he had leaned his forehead against her knee to say those words—those words, good Lord! that Mr. Pelvey was oboeing out of existence—were always black in the evenings, and of silk, and smelt of orris root. And when she was dying, she had said to him: “Remember the Parable of the Sower, and the seeds that fell in shallow ground.” No, no. Amen, decidedly. “O Lord, show thy mercy upon us,” chanted oboe Pelvey, and Gumbril trombone responded, profoundly and grotesquely: “And grant us thy salvation.” No, the knees were obviously less important, except for people like revivalists and housemaids, than the seat. Sedentary are commoner than genuflectory professions. One would introduce little flat rubber bladders between two layers of cloth. At the upper end, hidden when one wore a coat, would be a tube with a valve: like a hollow tail. Blow it up—and there would be perfect comfort even for the boniest, even on rock. How did the Greeks stand marble benches in their theatres?
@@ -129,7 +129,7 @@ For prayer, Gumbril reflected, there would be Dunlop knees. Still, in the days w
 The moment had now come for the Hymn. This being the first Sunday of the Summer term, they sang that special hymn, written by the Headmaster, with music by Dr. Jolly, on purpose to be sung on the first Sundays of terms. The organ quietly sketched out the tune. Simple it was, uplifting and manly.
 
 ===Chinese===
-至于祈祷嘛，冈布里尔想，自有邓禄普（Dunlop）牌的膝盖。不过，在他还惯于祈祷的那些日子里，膝盖倒是用不着的。“我们的父……”字句同旧日一模一样；只是经佩尔维牧师这么一念，听上去便大不相同了。当年，他把额头抵在她的膝上念这些字句——这些字句，好主啊！正被佩尔维牧师用双簧管吹到荡然无存——的时候，她晚间的裙衫总是黑色的，真丝料子，带着鸢尾根的香气。而她临终时对他说过：“记住撒种的比喻，和那些落在浅土里的种子。”不，不。阿们，千真万确。“主啊，求你向我们显明慈爱，”双簧管佩尔维咏唱，长号冈布里尔深沉而怪诞地应和：“并将你的救恩赐给我们。”不，膝盖显然不如坐垫要紧——奋兴布道家与女仆之流除外。坐着的营生毕竟比下跪的营生多见。只消在两层布料之间嵌进一只小小的扁平橡胶气囊。上端装一根带气门的小管子，穿上外衣便看不见：像一条空心的尾巴。打上气——那么哪怕最瘦骨嶙峋的人，哪怕坐在石头上，也舒贴妥帖。希腊人当年是怎么受用剧场里那些大理石条凳的？
+至于祈祷嘛，冈布里尔想，自有邓禄普（Dunlop）牌的膝盖。不过，在他还惯于祈祷的那些日子里，膝盖倒是用不着的。「我们的父……」字句同旧日一模一样；只是经佩尔维牧师这么一念，听上去便大不相同了。当年，他把额头抵在她的膝上念这些字句——这些字句，好主啊！正被佩尔维牧师用双簧管吹到荡然无存——的时候，她晚间的裙衫总是黑色的，真丝料子，带着鸢尾根的香气。而她临终时对他说过：「记住撒种的比喻，和那些落在浅土里的种子。」不，不。阿们，千真万确。「主啊，求你向我们显明慈爱，」双簧管佩尔维咏唱，长号冈布里尔深沉而怪诞地应和：「并将你的救恩赐给我们。」不，膝盖显然不如坐垫要紧——奋兴布道家与女仆之流除外。坐着的营生毕竟比下跪的营生多见。只消在两层布料之间嵌进一只小小的扁平橡胶气囊。上端装一根带气门的小管子，穿上外衣便看不见：像一条空心的尾巴。打上气——那么哪怕最瘦骨嶙峋的人，哪怕坐在石头上，也舒贴妥帖。希腊人当年是怎么受用剧场里那些大理石条凳的？
 
 唱赞美诗的时刻到了。这天既是夏季学期的第一个礼拜日，大家便唱起那首特制的赞美诗——校长（the Headmaster）亲自作词，乔利博士谱曲，专为每学期第一个礼拜日而作。管风琴轻轻勾出曲调。调子简单，催人奋发，男子气十足。
 
@@ -201,7 +201,7 @@ Gumbril composed himself as comfortably as he could on his oaken seat. It was go
 
 冈布里尔重新坐下。他想，那根管子若做得够长，让人穿着裤子就能给它打气，岂不方便。果真如此，管子就得像腰带一样在腰间盘上一圈；或者挽成小环，扣在背带的夹子上。
 
-“《使徒行传》第十九章，第三十四节的一部分。”校长响亮而粗厉的声音从讲经坛上轰然迸出。“众人同声喊着说，大哉，以弗所人的亚底米啊，如此约有两小时。”
+「《使徒行传》第十九章，第三十四节的一部分。」校长响亮而粗厉的声音从讲经坛上轰然迸出。「众人同声喊着说，大哉，以弗所人的亚底米啊，如此约有两小时。」
 
 冈布里尔在橡木座位上尽力把自己安顿得舒服些。这将是一场校长货真价实、火力全开的布道。大哉亚底米。那么维纳斯呢？啊，这些座位，这些座位！
 
@@ -215,7 +215,7 @@ But nobody had contradicted him. Nobody ever did; they all knew better. For the 
 ===Chinese===
 晚祷冈布里尔没有去。他留在住处批改分派到他名下的六十三份假期作业。一叠叠厚厚的卷子摊在他座椅旁的地板上：六十三份答卷，回答十个关于意大利复兴运动（Risorgimento）的问题。天底下的题目，偏偏是复兴运动！这是校长一时兴起的新花样。上学期末，他专门召集了一次教师会议，向众人郑重介绍复兴运动。这是他的最新发现。
 
-“先生们，意大利复兴运动是现代欧洲史上最重要的事件。”说着他砰砰捶桌；他挑衅地环视满屋，搜寻胆敢反驳之人。
+「先生们，意大利复兴运动是现代欧洲史上最重要的事件。」说着他砰砰捶桌；他挑衅地环视满屋，搜寻胆敢反驳之人。
 
 可是无人反驳。从来无人反驳；谁都比他心里有数。因为这位校长有多反复无常，就有多凶悍。他永远在发现新东西。两个学期之前是烧灼发梢：剪过头发、洗发之前，必须烧灼发梢。
 
@@ -229,13 +229,13 @@ He picked up the nearest batch of papers. The printed questions were pinned to t
 “Give a brief account of the character and career of Pope Pius IX, *with dates wherever possible*.”
 
 ===Chinese===
-“头发，先生们，是一根管子。剪断之后若不把末端封死，水汽便会钻进去，沤烂这根管子。所以烧灼发梢至关重要，先生们。烧灼能封住管子。明天早晨礼拜之后，我会向学生们讲一讲此事；并且我相信各位舍监”——他从狰狞的浓眉下怒目四顾——“定会负责督促各自的男孩剪发之后按期烧灼。”
+「头发，先生们，是一根管子。剪断之后若不把末端封死，水汽便会钻进去，沤烂这根管子。所以烧灼发梢至关重要，先生们。烧灼能封住管子。明天早晨礼拜之后，我会向学生们讲一讲此事；并且我相信各位舍监」——他从狰狞的浓眉下怒目四顾——「定会负责督促各自的男孩剪发之后按期烧灼。」
 
 此后好几个星期，每个男孩身后都拖着一缕若有若无、令人作呕的焦糊味，仿佛刚从地狱里放出来。而今轮到了复兴运动。冈布里尔心想，不定哪一天，就该轮到节制生育、十进制，或者理性服装（rational dress）了。
 
 他拿起手边最近的一叠卷子。油印的题目别在最上面那一份上。
 
-“简述教皇庇护九世（Pius IX）的为人与生平，*凡有可能，请注明年份*。”
+「简述教皇庇护九世（Pius IX）的为人与生平，*凡有可能，请注明年份*。」
 
 ===Original===
 Gumbril leaned back in his chair and thought of his own character, with dates. 1896: the first serious and conscious and deliberate lie. Did you break that vase, Theodore? No, mother. It lay on his conscience for nearly a month, eating deeper and deeper. Then he had confessed the truth. Or rather he had not confessed; that was too difficult. He led the conversation, very subtly, as he thought, round through the non-malleability of glass, through breakages in general, to this particular broken vase; he practically forced his mother to repeat her question. And then, with a burst of tears, he had answered, yes. It had always been difficult for him to say things directly, point-blank. His mother had told him, when she was dying. … No, no; not that.
@@ -253,7 +253,7 @@ In 1906 he had fallen in love for the first time—ah, much more violently than 
 
 后来，他十二岁上下、还在预备学校念书时，1902 年，或者 1903 年，他故意把考试考砸了；他怕萨德勒（Sadler）——那人跟他同班，一心想拿奖。萨德勒比他壮，并且有迫害人的天才。他考得那样糟，母亲很不快活；而他又无从解释。
 
-1906 年，他初恋了——啊，比此后任何一次都激烈得多——爱的是个同龄的男孩。那场恋爱是柏拉图式的，而且深挚。那个学期他也考砸了；不是故意的，是因为他把大把光阴花在帮小维克斯（Vickers）补习功课上。维克斯实在蠢得可以。下个学期他“出道”了——*Staphylococcus pyogenes*（化脓性葡萄球菌）酷爱发育中的青春期——满脸满脖子地生粉刺、长疖子。冈布里尔的感情戛然而止，正如它当初突兀而来。他记得，那个学期终了，他还得了个二等奖。
+1906 年，他初恋了——啊，比此后任何一次都激烈得多——爱的是个同龄的男孩。那场恋爱是柏拉图式的，而且深挚。那个学期他也考砸了；不是故意的，是因为他把大把光阴花在帮小维克斯（Vickers）补习功课上。维克斯实在蠢得可以。下个学期他「出道」了——*Staphylococcus pyogenes*（化脓性葡萄球菌）酷爱发育中的青春期——满脸满脖子地生粉刺、长疖子。冈布里尔的感情戛然而止，正如它当初突兀而来。他记得，那个学期终了，他还得了个二等奖。
 
 ===Original===
 But it was time to be thinking seriously of *Pio Nono*. With a sigh of disgusted weariness, Gumbril looked at his papers. What had Falarope Major to say of the Pontiff? “Pius IX was called Ferretti. He was a liberal before he was a Pope. A kindly man of less than average intelligence, he thought that all difficulties could be settled by a little goodwill, a few reforms and a political amnesty. He wrote several encyclicals and a syllabus.” Gumbril admired the phrase about less than average intelligence; Falarope Major should have at least one mark for having learnt it so well by heart. He turned to the next paper. Higgs was of opinion that “Pius the Ninth was a good but stupid man, who thought he could settle the Risorgimento with a few reforms and a political armistice.” Beddoes was severer. “Pius IX was a bad man, who said that he was infallible, which showed he had a less than average intelligence.” Sopwith Minor shared the general opinion about Pio’s intelligence, and displayed a great familiarity with the wrong dates. Clegg-Weller was voluminous and informative. “Pius IX was not so clever as his prime minister, Cardinal Antonelli. When he came to the tiara he was a liberal, and Metternich said he had never reckoned on a liberal pope. He then became a conservative. He was kindly, but not intelligent, and he thought Garibaldi and Cavour would be content with a few reforms and an amnesty.” At the top of Garstang’s paper was written: “I have had measles all the holidays, so have been unable to read more than the first thirty pages of the book. Pope Pius IX does not come into these pages, of the contents of which I will proceed to give the following précis.” And the précis duly followed. Gumbril would have liked to give him full marks. But the businesslike answer of Appleyard called him back to a better sense of his duty. “Pius IX became Pope in 1846 and died in 1878. He was a kindly man, but his intelligence was below the. …”
@@ -261,7 +261,7 @@ But it was time to be thinking seriously of *Pio Nono*. With a sigh of disgusted
 Gumbril laid the paper down and shut his eyes. No, this was really impossible. Definitely, it couldn’t go on, it could not go on. There were thirteen weeks in the summer term, there would be thirteen in the autumn and eleven or twelve in the spring; and then another summer of thirteen, and so it would go on forever. Forever. It wouldn’t do. He would go away and live uncomfortably on his three hundred. Or, no, he would go away and he would make money—that was more like it—money on a large scale, easily; he would be free and he would live. For the first time, he would live. Behind his closed eyes, he saw himself living.
 
 ===Chinese===
-不过，该认真来想一想*Pio Nono*（庇护九世）了。冈布里尔带着一阵厌恶的倦怠叹了口气，望着面前的卷子。法拉罗普大学长（Falarope Major）对这位教皇有何高见？“庇护九世姓费雷蒂。当教皇之前是个自由派。为人和善，智力低于平均水准，他以为一切困难都可以靠一点善意、几项改革和一次政治大赦来解决。他写过好几通通谕和一份纲要。”冈布里尔欣赏“智力低于平均水准”这个提法；法拉罗普大学长能把它背得如此烂熟，至少该得一分。他翻到下一份。希格斯认为“庇护九世是个好人但是蠢人，他以为靠几项改革和一场政治停战就能了结复兴运动”。贝多斯更严厉。“庇护九世是个坏人，他说自己绝无谬误，足见其智力低于平均水准。”索普威斯小学长（Sopwith Minor）对庇护智力问题所持见解与大众相同，并且对错误的日期表现出极大的熟稔。克莱格-韦勒下笔万言，材料翔实。“庇护九世不如他的首相安东内利红衣主教聪明。他初登三重冠时是个自由派，梅特涅说他从没料到会出一位自由派教皇。后来他成了保守派。他和善，但不聪明，他以为加里波第和加富尔满足于几项改革和一次大赦。”加斯唐的卷子开头写着：“整个假期我都在出麻疹，所以那本书只读得下头三十页。教皇庇护九世并未出现在这几页里，现将这几页的内容梗概（précis）胪列如下。”接着，梗概如约而至。冈布里尔很想给他满分。但阿普尔亚德那份公事公办的答案把他唤回到职责的良知上来：“庇护九世 1846 年登基，1878 年去世。他为人和善，但智力低于平……”
+不过，该认真来想一想*Pio Nono*（庇护九世）了。冈布里尔带着一阵厌恶的倦怠叹了口气，望着面前的卷子。法拉罗普大学长（Falarope Major）对这位教皇有何高见？「庇护九世姓费雷蒂。当教皇之前是个自由派。为人和善，智力低于平均水准，他以为一切困难都可以靠一点善意、几项改革和一次政治大赦来解决。他写过好几通通谕和一份纲要。」冈布里尔欣赏「智力低于平均水准」这个提法；法拉罗普大学长能把它背得如此烂熟，至少该得一分。他翻到下一份。希格斯认为「庇护九世是个好人但是蠢人，他以为靠几项改革和一场政治停战就能了结复兴运动」。贝多斯更严厉。「庇护九世是个坏人，他说自己绝无谬误，足见其智力低于平均水准。」索普威斯小学长（Sopwith Minor）对庇护智力问题所持见解与大众相同，并且对错误的日期表现出极大的熟稔。克莱格-韦勒下笔万言，材料翔实。「庇护九世不如他的首相安东内利红衣主教聪明。他初登三重冠时是个自由派，梅特涅说他从没料到会出一位自由派教皇。后来他成了保守派。他和善，但不聪明，他以为加里波第和加富尔满足于几项改革和一次大赦。」加斯唐的卷子开头写着：「整个假期我都在出麻疹，所以那本书只读得下头三十页。教皇庇护九世并未出现在这几页里，现将这几页的内容梗概（précis）胪列如下。」接着，梗概如约而至。冈布里尔很想给他满分。但阿普尔亚德那份公事公办的答案把他唤回到职责的良知上来：「庇护九世 1846 年登基，1878 年去世。他为人和善，但智力低于平……」
 
 冈布里尔放下卷子，闭上眼睛。不，这实在受不了了。断乎不行，这样下去不行，断不能再这样下去。夏季学期十三个星期，秋季还会有十三个，春季十一二个；然后又是一个十三周的夏天，如此下去，直到永远。直到永远。这可不行。他要走，靠他那三百镑把日子过得紧巴巴。不，他要走，他要赚钱——这才像话——大大地赚、轻轻松松地赚；他要自由，他要生活。有生以来头一遭，他要生活。在闭合的眼睑后面，他看见自己在生活。
 
@@ -287,7 +287,7 @@ Over the empty plains towards Mantua, towards Mantua, he slid along at ease, fre
 ===Chinese===
 他对女人们说话时——如今他说得何等轻巧、何等放肆！——她们听着，笑着，斜睨他，又垂下眼帘，把那一瞥里的应允与邀请掩住。
 
-空旷的平原上，向曼图亚，向曼图亚，他自在地滑行，自由而孤独。他探访了罗马社会的种种骇人；游历了雅典与塞维利亚。他用乌纳穆诺（Unamuno）和帕皮尼（Papini）各自的母语同他们从容交谈。他毫不费力便透彻理解了量子论。他给了朋友希尔沃特（Shearwater）五十万镑做生理学研究。他拜访了勋伯格（Schoenberg），说服他写出更出色的音乐。他向政客们展览其愚蠢与邪恶的全部程度；他驱策他们去为拯救人类、而非毁灭人类而工作。从前有一回人家请他当众演讲，他紧张得直犯恶心；如今听他演讲的数千人如风中之麦，在他雄辩的劲风下俯仰。不过，肯费神去打动他们，也只是他顺带偶一为之的事。如今他发觉，同每个遇到的人达成谅解、理解一切观点、与哪怕最陌生的灵魂融为一体，都易如反掌。他知道每一种人怎样生活，知道做纱厂女工、清道夫、火车司机、犹太人、英国国教主教、设局的老千，各是什么滋味。他向来惯于被骗、被欺而一声不吭；如今他谙熟了凶狠的艺术。他正痛斥着大陆饭店（Continental）那个放肆的搬运工——那家伙抱怨十法郎不够（而按史实，他还多得了五个法郎）——房东太太敲了敲门，推开门说：“冈布里尔先生，晚饭好了。”
+空旷的平原上，向曼图亚，向曼图亚，他自在地滑行，自由而孤独。他探访了罗马社会的种种骇人；游历了雅典与塞维利亚。他用乌纳穆诺（Unamuno）和帕皮尼（Papini）各自的母语同他们从容交谈。他毫不费力便透彻理解了量子论。他给了朋友希尔沃特（Shearwater）五十万镑做生理学研究。他拜访了勋伯格（Schoenberg），说服他写出更出色的音乐。他向政客们展览其愚蠢与邪恶的全部程度；他驱策他们去为拯救人类、而非毁灭人类而工作。从前有一回人家请他当众演讲，他紧张得直犯恶心；如今听他演讲的数千人如风中之麦，在他雄辩的劲风下俯仰。不过，肯费神去打动他们，也只是他顺带偶一为之的事。如今他发觉，同每个遇到的人达成谅解、理解一切观点、与哪怕最陌生的灵魂融为一体，都易如反掌。他知道每一种人怎样生活，知道做纱厂女工、清道夫、火车司机、犹太人、英国国教主教、设局的老千，各是什么滋味。他向来惯于被骗、被欺而一声不吭；如今他谙熟了凶狠的艺术。他正痛斥着大陆饭店（Continental）那个放肆的搬运工——那家伙抱怨十法郎不够（而按史实，他还多得了五个法郎）——房东太太敲了敲门，推开门说：「冈布里尔先生，晚饭好了。」
 
 ===Original===
 Feeling a little ashamed at having been interrupted in what was, after all, one of the ignobler and more trivial occupations of his new life, Gumbril went down to his fatty chop and green peas. It was the first meal to be eaten under the new dispensation; he ate it, for all that it was unhappily indistinguishable from the meals of the past, with elation and a certain solemnity, as though he were partaking of a sacrament. He felt buoyant with the thought that at last, at last, he was doing something about life.
@@ -3887,7 +3887,7 @@ His father had gone out to dine, and Gumbril had eaten his rump steak and drunk 
 
 ===Chinese===
 
-冈布里尔这个下午是在布洛克萨姆花园（Bloxam Gardens）度过的。下巴还隐隐作痛——那是拿酒精胶（spirit gum）往上面粘贴「完人」的象征时落下的；他还觉得有几分疲惫。罗茜（Rosie）见到他喜出望外；画上的圣哲罗姆（St. Jerome）则自始至终在一本正经地领受着圣餐。
+冈布里尔这个下午是在布洛克萨姆花园（Bloxam Gardens）度过的。下巴还隐隐作痛——那是拿贴须胶（spirit gum）往上面粘贴「完人」的象征时落下的；他还觉得有几分疲惫。罗茜（Rosie）见到他喜出望外；画上的圣哲罗姆（St. Jerome）则自始至终在一本正经地领受着圣餐。
 
 他父亲出门赴宴去了，冈布里尔独自吃了牛后腿肉排，喝了一瓶黑啤。此刻他坐在父亲工作间通往阳台的那扇敞开的落地长窗前，膝上一本拍纸簿，手里一支自来水笔，正在为专利充气坐垫裤撰写广告。外面，广场的悬铃木上，鸟儿们已经演完了它们每夜的例行演出。冈布里尔却没有留意它们。他坐在那儿抽烟，偶尔写下一两个词——沉浸在自己那昏昏欲睡、舒舒服服的躯体的泥沼里。白昼无瑕的天气，已经暗成蓝湛湛的五月的黄昏。光是活着，就已够惬意了。
 
@@ -5339,7 +5339,7 @@ They nodded. “And you?”
 ===Chinese===
 「绿眼的妖魔！」
 
-维维什夫人笑了。「当年我在巴黎受『精修』（being “finished”，闺秀的最后一道教养）的时候，」她说，「Mademoiselle（法语：小姐，此处指她的法国家庭女教师）总是劝我去学击剑。*C’est un exercice très gracieux. Et puis*（法语：这是一项非常优雅的运动。而且呢）——」维维什夫人摹仿出一副热烈恳切的腔调，「*et puis, ça dévelope le bassin*（法语：而且呢，它能发达骨盆）。你那位斗牛士，冈布里尔，瞧那样子，准是花剑场上的冠军。*Quel bassin!*（法语：好一副骨盆！）」
+维维什夫人笑了。「当年我在巴黎受『精修』（being 「finished」，闺秀的最后一道教养）的时候，」她说，「Mademoiselle（法语：小姐，此处指她的法国家庭女教师）总是劝我去学击剑。*C’est un exercice très gracieux. Et puis*（法语：这是一项非常优雅的运动。而且呢）——」维维什夫人摹仿出一副热烈恳切的腔调，「*et puis, ça dévelope le bassin*（法语：而且呢，它能发达骨盆）。你那位斗牛士，冈布里尔，瞧那样子，准是花剑场上的冠军。*Quel bassin!*（法语：好一副骨盆！）」
 
 「嘘。」冈布里尔说。他们恰好同那位斗牛士和她的舞伴并了排。皮尔斯·科顿把他那灰狗似的长鼻子朝他们转了过来。
 
@@ -6267,7 +6267,7 @@ The two o’clock snorted out of Charing Cross, but no healths were drunk, this 
 
 ===Chinese===
 
-> 「你的电报让我非常难过。不只是因为那场意外——虽说一想到兴许出了什么可怕的事，我就不寒而栗，可怜的宝贝——也是因为，自私地讲，我自己的失望。我原本那样地盼着。我把一切都在心里画得清清楚楚。我本要赶着从『棋盘客栈』（the Chequers）借来的马和轻便马车，到车站接你，我们就一路赶回小屋——你准会喜欢那小屋的。我们会喝下午茶，我会让你在旅途劳顿之后，就着茶吃下一个鸡蛋。然后我们会去散步；穿过我昨天发现的那片天堂也似的树林，走到一处景致绝佳的地方——几十里又几十里，望不到头。我们会一直漫游下去，在树下坐一坐，太阳会落山，暮色会慢慢地收尽，我们再回到家，会看见灯已点亮，晚饭已经备好——只怕算不得丰盛，因为沃尔太太（Mrs. Vole）算不得好厨子。然后是钢琴；屋里是有一架钢琴的，昨天我还特意从黑斯廷斯（Hastings）请来调琴师，如今它总算不至于*那么*糟了。你会弹琴；也许我也会到琴上弄出我的响动来。到最后，就到了点蜡烛、上床的时辰。西奥多，听说你要来的时候，我为你对沃尔太太撒了个谎。我说你是我丈夫，因为她这人，不用说，规矩体面得吓人；你要不是，准会把她搅得心神大乱。可这话，我也对自己说了。我是真心要你做我丈夫的。你瞧，我什么都告诉你。我不害臊。我想把我能给出的一切都给你，然后我们就永远在一起，彼此相爱。我本该做你的奴隶，做你的财产，活在你的生活里头。只是你却必须永远、永远爱我。
+> 「你的电报让我非常难过。不只是因为那场意外——虽说一想到兴许出了什么可怕的事，我就不寒而栗，可怜的宝贝——也是因为，自私地讲，我自己的失望。我原本那样地盼着。我把一切都在心里画得清清楚楚。我本要赶着从『棋盘客栈』（the Chequers）借来的马和轻便马车，到车站接你，我们就一路赶回小屋——你准会喜欢那小屋的。我们会喝下午茶，我会让你在旅途劳顿之后，就着茶吃下一个鸡蛋。然后我们会去散步；穿过我昨天发现的那片天堂也似的树林，走到一处景致绝佳的地方——几十里又几十里，望不到头。我们会一直漫游下去，在树下坐一坐，太阳会落山，暮色会慢慢地收尽，我们再回到家，会看见灯已点亮，晚饭已经备好——只怕算不得丰盛，因为沃尔太太（Mrs. Vole）算不得好厨子。然后是钢琴；屋里是有一架钢琴的，昨天我还特意从黑斯廷斯（Hastings）请来调琴师，如今它总算不至于*那么*糟了。你会弹琴；也许我也会到琴上弄出我的响动来。到最后，就到了点蜡烛、上床的时辰。西奥多，听说你要来的时候，我为你对沃尔太太撒了个谎。我说你是我丈夫，因为她这人，不用说，规矩体面得吓人；你要不是，准会把她搅得心神大乱。可这话，我也对自己说了。我是真心要你做我丈夫的。你瞧，我什么都告诉你。我不害臊。我想把我能给出的一切都给你，然后我们就永远在一起，彼此相爱。我本该做你的奴隶，做你的财产，活在你的生活里头。只是你却必须永远、永远爱我。」
 
 > 「后来，我正预备动身，到『棋盘客栈』去取马和车，你的电报到了。我看见『意外』两个字，就想象你浑身是血、摔得稀烂的模样——啊，可怕，可怕极了。可后来，见你拿它开了个不大不小的玩笑——你为什么要说『略感不适』？不知怎么，我觉得那显得多蠢——又说你明天来；叫我心乱的并不是这个，是那可怕的、可怕的失望。那失望像扎进来的一刀；疼得那么厉害，厉害得没有道理。我哭了又哭，哭得我以为再也停不住了。后来，渐渐地，我开始明白，这失望的疼并非大得没有道理。这不单是你的到来推迟一天的问题；是它永远推迟了、我再也见不到你的问题。我看出，那场意外实在是上天安排好的。它是来警告我、指给我看我该做什么的。我看出，我一直在想象的那份幸福，实在无可救药地行不通。我看出，你并不爱我，也不可能用我爱你的方式来爱我，连近似都谈不上。我不过是一场新奇的奇遇，一番新鲜的阅历，一件通向别的目的的凭借。请注意，我丝毫也没有怪你的意思。我只是把真的事告诉你，把我渐渐认清为真的事告诉你。你若是来了——又怎样呢？我会把一切都给你：我的身体，我的头脑，我的灵魂，我的整整一生。我会把自己拧进你生活的丝线里去。到那时，等时候到了，你想了结这段新奇的小小奇遇，你就不得不挥刀斩断这团乱麻，而那会杀了我；也会叫你疼的。至少我想是会的。到头来，我为那场拦住你、没让你来的意外，感谢了上帝。上天就是这样轻轻地放过了我们——你呢，带着一两处青肿（因为我真心希望实在没事，我的宝贝心肝），我呢，带着里面的一处青肿，就围着心口。不过两处都会很快见好。而我们一生一世，都将有这么一段树下的午后，一个有音乐、有黑暗的夜晚，一夜，一段永恒的幸福，可供回望。我这就离开罗伯茨布里奇（Robertsbridge）。再见了，西奥多。好长的一封信！这是你从我这里收到的最后一封了。最后一封——这个词多伤人，多可怕。我这就拿去寄，生怕搁下了，我会心软得改变主意，让你明天来。我这就去寄，然后回家来收拾行装，再对沃尔太太编个新的小瞎话。那之后，也许我会容许自己再哭一场。再见了。」
 
@@ -6571,7 +6571,7 @@ Mr. Mercaptan had recovered from his first terrified surprise. “Really, *real
 ===Original===
 Insincere? Perhaps it was half true. Lypiatt seized his man more furiously than before and shook him, shook him. “And then that vile insult about the vermouth advertisement,” he cried out. That had rankled. Those flaring, vulgar posters! “You thought you could mock me and spit at me with impunity, did you? I’ve stood it so long, you thought I’d always stand it? Was that it? But you’re mistaken.” He lifted his fist. Mr. Mercaptan cowered away, raising his arm to protect his head. “Vile bug of a coward,” said Lypiatt, “why don’t you defend yourself like a man? You can only be dangerous with words. Very witty and spiteful and cutting about those vermouth posters, wasn’t it? But you wouldn’t dare to fight me if I challenged you.”
 ===Chinese===
-不真诚吗？也许有一半是真的。利皮亚特比先前更狂暴地揪住他的人，摇他，摇他。「还有苦艾酒广告那句下流侮辱，」他嚷道。那句最扎心。那些艳俗刺目的招贴！「你以为可以不受惩罚地嘲弄我、唾我，是吧？我忍了这么久，你以为我会一直忍下去？是不是？可你打错了主意。」他举起拳头。默卡普坦先生缩着躲开，抬起胳膊护住脑袋。「卑鄙的胆小臭虫，」利皮亚特说，「你怎么不像个男人一样自卫？你只会在字句上伤人。拿那些苦艾酒招贴开的玩笑，够俏皮、够刻薄了吧？可我要是向你挑战，你是不敢同我打的。」
+不真诚吗？也许有一半是真的。利皮亚特比先前更狂暴地揪住他的人，摇他，摇他。「还有味美思广告那句下流侮辱，」他嚷道。那句最扎心。那些艳俗刺目的招贴！「你以为可以不受惩罚地嘲弄我、唾我，是吧？我忍了这么久，你以为我会一直忍下去？是不是？可你打错了主意。」他举起拳头。默卡普坦先生缩着躲开，抬起胳膊护住脑袋。「卑鄙的胆小臭虫，」利皮亚特说，「你怎么不像个男人一样自卫？你只会在字句上伤人。拿那些味美思招贴开的玩笑，够俏皮、够刻薄了吧？可我要是向你挑战，你是不敢同我打的。」
 
 ===Original===
 “Well, as a matter of *fact*,” said Mr. Mercaptan, peering up from under his defences, “I didn’t invent *that* particular piece of criticism. I borrowed the *apéritif*.” He laughed feebly, more canary than bull.
@@ -6667,7 +6667,7 @@ Lypiatt did not speak, but walked out into the hall. The front door banged behin
 
 「我从没自称过数学家，」油光男人说，笑得仿佛在给自己鼓掌，「可我一向计算得出……」他顿了顿……「enfin, que ma demeure se trouve, en effet（说到底，我的居所确实坐落）在三层。利皮亚特可以作证，我确信。」他转向那个瘦子——那人没有离开壁炉边，从头到尾一动不动地立着，臂肘支在炉架上，阴郁地望着地面。
 
-利皮亚特抬起头。「我得走了。」他唐突地说，随即朝门口走去。像苦艾酒招贴，像苦艾酒招贴！——原来那句嘲弄是迈拉的！他的怒火像被浇熄的火焰般沉了下去。他整个熄了，被不幸浇灭了。
+利皮亚特抬起头。「我得走了。」他唐突地说，随即朝门口走去。像味美思招贴，像味美思招贴！——原来那句嘲弄是迈拉的！他的怒火像被浇熄的火焰般沉了下去。他整个熄了，被不幸浇灭了。
 
 默卡普坦先生彬彬有礼地急步穿过房间，替他开门。「那么，再见。」他轻快地说。
 
@@ -7149,7 +7149,7 @@ The inkpot, he found when he wanted to begin writing, contained nothing but a pa
 ===Original===
 Yes, it was my *basso ingegno*: my low genius which did not know how to draw love from you, nor beauty from the materials of which art is made. Ah, now you’ll smile to yourself and say: Poor Casimir, he has come to admit that at last? Yes, yes, I have come to admit everything. That I couldn’t paint, I couldn’t write, I couldn’t make music. That I was a charlatan and a quack. That I was a ridiculous actor of heroic parts who deserved to be laughed at﻿—and *was* laughed at. But then every man is ludicrous if you look at him from outside, without taking into account what’s going on in his heart and mind. You could turn Hamlet into an epigrammatic farce with an inimitable scene when he takes his adored mother in adultery. You could make the wittiest Guy de Maupassant short story out of the life of Christ, by contrasting the mad rabbi’s pretensions with his abject fate. It’s a question of the point of view. Everyone’s a walking farce and a walking tragedy at the same time. The man who slips on a banana-skin and fractures his skull describes against the sky, as he falls, the most richly comical arabesque. And you, Myra﻿—what do you suppose the unsympathetic gossips say of you? What sort of a farce of the Boulevards is your life in their eyes? For me, Myra, you seem to move all the time through some nameless and incomprehensible tragedy. For them you are what? Merely any sort of a wanton, with amusing adventures. And what am I? A charlatan, a quack, a pretentious, boasting, rhodomontading imbecile, incapable of painting anything but vermouth posters. (Why did that hurt so terribly? I don’t know. There was no reason why you shouldn’t think so if you wanted to.) I was all that﻿—and grotesquely laughable. And very likely your laughter was justified, your judgment was true. I don’t know. I can’t tell. Perhaps I am a charlatan. Perhaps I’m insincere; boasting to others, deceiving myself. I don’t know, I tell you. Everything is confusion in my mind now. The whole fabric seems to have tumbled to pieces; it lies in a horrible chaos. I can make no order within myself. Have I lied to myself? have I acted and postured the Great Man to persuade myself that I am one? have I something in me, or nothing? have I ever achieved anything of worth, anything that rhymed with my conceptions, my dreams (for those were fine; of that, I *am* certain)? I look into the chaos that is my soul and, I tell you, I don’t know, I don’t know. But what I do know is that I’ve spent nearly twenty years now playing the charlatan at whom you all laugh. That I’ve suffered, in mind and in body too﻿—almost from hunger, sometimes﻿—in order to play it. That I’ve struggled, that I’ve exultantly climbed to the attack, that I’ve been thrown down﻿—ah, many times!﻿—that I’ve picked myself up and started again. Well, I suppose all that’s ludicrous, if you like to think of it that way. It is ludicrous that a man should put himself to prolonged inconvenience for the sake of something which doesn’t really exist at all. It’s exquisitely comic, I can see. I can see it in the abstract, so to speak. But in this particular case, you must remember I’m not a dispassionate observer. And if I am overcome now, it is not with laughter. It is with an indescribable unhappiness, with the bitterness of death itself. Death, death, death. I repeat the word to myself, again and again. I think of death, I try to imagine it, I hang over it, looking down, where the stones fall and fall and there is one horrible noise, and then silence again; looking down into the well of death. It is so deep that there is no glittering eye of water to be seen at the bottom. I have no candle to send down. It is horrible, but I do not want to go on living. Living would be worse than.﻿ ﻿…”
 ===Chinese===
-是的，是我的卑微才具（basso ingegno）：我那不懂得从你身上引出爱、也不懂得从艺术材质中取出美的低能。啊，此刻你要独自微笑了，要说：可怜的卡齐米尔，他终于肯承认了？是的，是的，我什么都肯承认了。承认我不会画画，不会写作，不会作曲。承认我是个江湖骗子、卖假药的。承认我是个可笑的英雄戏演员，活该被人笑——也确实被人笑了。可是，若不计算一个人心里头脑里进行着什么，只从外面看，人人都是荒谬的。你能把《哈姆雷特》改成一部警句闹剧，安上一场无从摹仿的好戏：他捉奸他敬爱的母亲。你能把基督的一生编成最俏皮的莫泊桑短篇，让那疯拉比的自我期许同他卑贱的下场两相对照。这是个视角问题。每个人同时是一场行走中的闹剧和一场行走中的悲剧。踩上香蕉皮摔碎头骨的人，坠落时在天幕上描出一幅最富喜剧性的花体弧线。而你呢，迈拉——你想想那些无情的长舌妇怎么说你？在她们眼里，你的生活是林荫大道上哪一出闹剧？在我眼里，迈拉，你始终行走在一出无名而费解的悲剧之中。在她们眼里你是什么？不过是一个随便是哪一种的荡妇，有些有趣的艳遇罢了。而我是什么？一个江湖骗子、卖假药的、自负、吹牛、说大话的蠢材，除了苦艾酒招贴什么也画不出来。（为什么那句话伤得那么厉害？我不知道。你若愿意那样想，本没有什么不可以。）我全都是——而且可笑得骇人。你的笑很可能有理，你的判断很可能属实。我不知道。我说不准。也许我就是个骗子。也许我不真诚；对别人吹嘘，欺骗自己。我告诉你，我不知道。此刻我心里一团混乱。整个织物仿佛塌成了碎片；躺在可怕的混沌里。我在自身之内理不出一点秩序。我对自己撒过谎吗？我演过、摆过大人物的姿势，好说服自己就是那样的人吗？我肚子里有点东西，还是空空如也？我可曾成就过一件与我的构想、我的梦相称的事——（梦是好的；这一点我确信）？我望进我这灵魂的混沌，我告诉你，我不知道，我不知道。但我确知的是：我花了将近二十年，扮演你们人人取笑的那个骗子。为演这个角色，我在精神上、也在肉体上吃过苦——有时几乎挨饿。我挣扎过，我意气风发地扑上去攀登过，我被摔下来过——啊，多少回！——我爬起来重新开始过。好吧，只要你们愿意那样看，这一切想必都荒谬。一个人为他其实根本不存在的东西长久地吃苦，是荒谬的。精妙绝伦的滑稽，我看得见。可以说，我能在抽象中看见它。可在眼下这件事上，你得记住，我不是个冷静的旁观者。而此刻压倒我的不是笑。是一种难以描述的不幸，是死亡本身的苦味。死，死，死。我对自己一遍又一遍重复这个字眼。我想死亡，我试着想象它，我俯身悬在它上方往下看，石头落啊落，一声可怕的响，随后又是寂静；往那口死亡之井里看。它深得井底连一点水面的闪光也望不见。我没有蜡烛可以送下去。这可怕，但我不想再活。活着会比……」
+是的，是我的卑微才具（basso ingegno）：我那不懂得从你身上引出爱、也不懂得从艺术材质中取出美的低能。啊，此刻你要独自微笑了，要说：可怜的卡齐米尔，他终于肯承认了？是的，是的，我什么都肯承认了。承认我不会画画，不会写作，不会作曲。承认我是个江湖骗子、卖假药的。承认我是个可笑的英雄戏演员，活该被人笑——也确实被人笑了。可是，若不计算一个人心里头脑里进行着什么，只从外面看，人人都是荒谬的。你能把《哈姆雷特》改成一部警句闹剧，安上一场无从摹仿的好戏：他捉奸他敬爱的母亲。你能把基督的一生编成最俏皮的莫泊桑短篇，让那疯拉比的自我期许同他卑贱的下场两相对照。这是个视角问题。每个人同时是一场行走中的闹剧和一场行走中的悲剧。踩上香蕉皮摔碎头骨的人，坠落时在天幕上描出一幅最富喜剧性的花体弧线。而你呢，迈拉——你想想那些无情的长舌妇怎么说你？在她们眼里，你的生活是林荫大道上哪一出闹剧？在我眼里，迈拉，你始终行走在一出无名而费解的悲剧之中。在她们眼里你是什么？不过是一个随便是哪一种的荡妇，有些有趣的艳遇罢了。而我是什么？一个江湖骗子、卖假药的、自负、吹牛、说大话的蠢材，除了味美思招贴什么也画不出来。（为什么那句话伤得那么厉害？我不知道。你若愿意那样想，本没有什么不可以。）我全都是——而且可笑得骇人。你的笑很可能有理，你的判断很可能属实。我不知道。我说不准。也许我就是个骗子。也许我不真诚；对别人吹嘘，欺骗自己。我告诉你，我不知道。此刻我心里一团混乱。整个织物仿佛塌成了碎片；躺在可怕的混沌里。我在自身之内理不出一点秩序。我对自己撒过谎吗？我演过、摆过大人物的姿势，好说服自己就是那样的人吗？我肚子里有点东西，还是空空如也？我可曾成就过一件与我的构想、我的梦相称的事——（梦是好的；这一点我确信）？我望进我这灵魂的混沌，我告诉你，我不知道，我不知道。但我确知的是：我花了将近二十年，扮演你们人人取笑的那个骗子。为演这个角色，我在精神上、也在肉体上吃过苦——有时几乎挨饿。我挣扎过，我意气风发地扑上去攀登过，我被摔下来过——啊，多少回！——我爬起来重新开始过。好吧，只要你们愿意那样看，这一切想必都荒谬。一个人为他其实根本不存在的东西长久地吃苦，是荒谬的。精妙绝伦的滑稽，我看得见。可以说，我能在抽象中看见它。可在眼下这件事上，你得记住，我不是个冷静的旁观者。而此刻压倒我的不是笑。是一种难以描述的不幸，是死亡本身的苦味。死，死，死。我对自己一遍又一遍重复这个字眼。我想死亡，我试着想象它，我俯身悬在它上方往下看，石头落啊落，一声可怕的响，随后又是寂静；往那口死亡之井里看。它深得井底连一点水面的闪光也望不见。我没有蜡烛可以送下去。这可怕，但我不想再活。活着会比……」
 
 ===Original===
 Lypiatt was reaching out for another sheet of paper when he was startled to hear the sound of feet on the stairs. He turned towards the door. His heart beat with violence. He was filled with a strange sense of apprehension. In terror he awaited the approach of some unknown and terrible being. The feet of the angel of death were on the stairs. Up, up, up. Lypiatt felt himself trembling as the sound came nearer. He knew for certain that in a few seconds he was going to die. The hangmen had already pinioned him; the soldiers of the firing squad had already raised their rifles. One, two,﻿ ﻿… he thought of Mrs. Viveash standing, bareheaded, the wind blowing in her hair, at the foot of the flagstaff from the site of which Queen Victoria had admired the distant view of Selborne; he thought of her dolorously smiling; he remembered that once she had taken his head between her two hands and kissed him: “Because you’re such a golden ass,” she had said, laughing. Three.﻿ ﻿… There was a little tap at the door. Lypiatt pressed his hand over his heart. The door opened.

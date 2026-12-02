@@ -6,13 +6,13 @@ And still another: “We are coins which fade
  To cheat Iblis: the good and bad alike
  Are spent by Fate upon a passing shade.”
 ===Chinese===
-还有一个人说：“我们是渐渐磨损的钱币，
+还有一个人说：「我们是渐渐磨损的钱币，
 
 在流通中磨损——是安拉铸下的钱币，
 
 为的是瞒骗伊布利斯（Iblis）：善与恶一样，
 
-都被命运花在一个匆匆而过的影子上。”
+都被命运花在一个匆匆而过的影子上。」
 
 ## L[41] / 五十[41]
 
@@ -26,9 +26,9 @@ And in the pottery the potter cried,
 
 这时主宰的全副骄傲正照在他的作品上——
 
-“这是怎么回事，拉比（Rabbi）？我，你的奴隶，竟能造出
+「这是怎么回事，拉比（Rabbi）？我，你的奴隶，竟能造出
 
-无人敢嘲弄的器皿？”
+无人敢嘲弄的器皿？」
 
 ## LI / 五十一
 
@@ -38,13 +38,13 @@ The Earth then spake: “My children silent be;
  He makes a mess of me to nourish you,
  Then makes a mess of you to nourish me.”
 ===Chinese===
-于是大地开口说：“我的孩子们，安静些；
+于是大地开口说：「我的孩子们，安静些；
 
 骆驼和跳蚤在神眼里是一回事：
 
 祂把我糟践成秽土，好滋养你们，
 
-再把你们糟践成秽土，好滋养我。”
+再把你们糟践成秽土，好滋养我。」
 
 ## LII / 五十二
 
@@ -122,7 +122,7 @@ I laugh, but in my laughter-cup I pour
 
 讥诮的眼泪和深重的忧郁；
 
-我这被“怀疑”（Doubt）之手击碎的人，
+我这被「怀疑」（Doubt）之手击碎的人，
 
 已如玻璃，再无重铸之日。
 

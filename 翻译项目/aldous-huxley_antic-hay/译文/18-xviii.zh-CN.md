@@ -110,7 +110,7 @@ Mr. Mercaptan had recovered from his first terrified surprise. “Really, *real
 ===Original===
 Insincere? Perhaps it was half true. Lypiatt seized his man more furiously than before and shook him, shook him. “And then that vile insult about the vermouth advertisement,” he cried out. That had rankled. Those flaring, vulgar posters! “You thought you could mock me and spit at me with impunity, did you? I’ve stood it so long, you thought I’d always stand it? Was that it? But you’re mistaken.” He lifted his fist. Mr. Mercaptan cowered away, raising his arm to protect his head. “Vile bug of a coward,” said Lypiatt, “why don’t you defend yourself like a man? You can only be dangerous with words. Very witty and spiteful and cutting about those vermouth posters, wasn’t it? But you wouldn’t dare to fight me if I challenged you.”
 ===Chinese===
-不真诚吗？也许有一半是真的。利皮亚特比先前更狂暴地揪住他的人，摇他，摇他。「还有苦艾酒广告那句下流侮辱，」他嚷道。那句最扎心。那些艳俗刺目的招贴！「你以为可以不受惩罚地嘲弄我、唾我，是吧？我忍了这么久，你以为我会一直忍下去？是不是？可你打错了主意。」他举起拳头。默卡普坦先生缩着躲开，抬起胳膊护住脑袋。「卑鄙的胆小臭虫，」利皮亚特说，「你怎么不像个男人一样自卫？你只会在字句上伤人。拿那些苦艾酒招贴开的玩笑，够俏皮、够刻薄了吧？可我要是向你挑战，你是不敢同我打的。」
+不真诚吗？也许有一半是真的。利皮亚特比先前更狂暴地揪住他的人，摇他，摇他。「还有味美思广告那句下流侮辱，」他嚷道。那句最扎心。那些艳俗刺目的招贴！「你以为可以不受惩罚地嘲弄我、唾我，是吧？我忍了这么久，你以为我会一直忍下去？是不是？可你打错了主意。」他举起拳头。默卡普坦先生缩着躲开，抬起胳膊护住脑袋。「卑鄙的胆小臭虫，」利皮亚特说，「你怎么不像个男人一样自卫？你只会在字句上伤人。拿那些味美思招贴开的玩笑，够俏皮、够刻薄了吧？可我要是向你挑战，你是不敢同我打的。」
 
 ===Original===
 “Well, as a matter of *fact*,” said Mr. Mercaptan, peering up from under his defences, “I didn’t invent *that* particular piece of criticism. I borrowed the *apéritif*.” He laughed feebly, more canary than bull.
@@ -206,7 +206,7 @@ Lypiatt did not speak, but walked out into the hall. The front door banged behin
 
 「我从没自称过数学家，」油光男人说，笑得仿佛在给自己鼓掌，「可我一向计算得出……」他顿了顿……「enfin, que ma demeure se trouve, en effet（说到底，我的居所确实坐落）在三层。利皮亚特可以作证，我确信。」他转向那个瘦子——那人没有离开壁炉边，从头到尾一动不动地立着，臂肘支在炉架上，阴郁地望着地面。
 
-利皮亚特抬起头。「我得走了。」他唐突地说，随即朝门口走去。像苦艾酒招贴，像苦艾酒招贴！——原来那句嘲弄是迈拉的！他的怒火像被浇熄的火焰般沉了下去。他整个熄了，被不幸浇灭了。
+利皮亚特抬起头。「我得走了。」他唐突地说，随即朝门口走去。像味美思招贴，像味美思招贴！——原来那句嘲弄是迈拉的！他的怒火像被浇熄的火焰般沉了下去。他整个熄了，被不幸浇灭了。
 
 默卡普坦先生彬彬有礼地急步穿过房间，替他开门。「那么，再见。」他轻快地说。
 

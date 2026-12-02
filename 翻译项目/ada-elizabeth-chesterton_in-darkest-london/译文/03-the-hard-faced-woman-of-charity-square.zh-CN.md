@@ -16,7 +16,7 @@ It is interesting to note that the majority of Londoners speak much better nowad
 I remember looking at the list of addresses on that dull and bitter morning, wondering how women found the courage to go on, day after day, looking for work when I, who had been at it only for a few hours, already felt dejected. It was ten o’clock, but even so early the shadow of that problem which nightly must be faced was on me; the problem that the outcast walks with all the day—how and where to find a bed. It was this, I think, that spurred me to sudden effort. I went to the nearest place; a dull, unhappy looking house, let out in floors. The mistress apparently did not like the look of me—at any rate she said she had not any work. I suddenly felt utterly valueless—it was the bitterest slap that I had ever had. Hurt vanity, cold and fatigue (remember I had not slept all night), had brought me to a sorry pass. I have always tried to endure physical hardship without flinching, but ever since my childhood there has been one thing I cannot bear without tears. When my hands get frozen, so that my nails ache with the cold, I inevitably weep! It is a deplorable confession, and I regret it—but it is so, and on that morning I stood in Hackney Road and cried like a little child.
 
 ===Chinese===
-有件事说来有趣：如今大多数伦敦人的谈吐，比十年十五年前强多了。年轻一辈的落魄者里，伦敦东区腔已很罕见；他们的语法或许有毛病，语调却准得惊人。我想，正因如此，我的口音没有引人议论。至于规矩礼数，天下再没有比下等寄宿旅舍更一丝不苟的礼法了——这一点我后文还有机会指出。梅尔街在很大程度上也通行同一套标准：不打探无礼的问题，别人搭话时客气作答，最新来的人等着别人先开口。总之，不知出于什么缘故，我的出身从没被质疑过一次。同伴们从不问我是否也曾体面过，也从不盘问我何以落到这步田地。就我个人而言，把衣裳和零碎物件标出的社会价值放在一边、单凭人来被掂量，实在是无比提神的事。在生活的基岩上，这些东西从你身边滑走，衡量你的只剩品性。
+有件事说来有趣：如今大多数伦敦人的谈吐，比十年十五年前强多了。年轻一辈的落魄者里，伦敦东区腔已很罕见；他们的语法或许有毛病，语调却准得惊人。我想，正因如此，我的口音没有引人议论。至于规矩礼数，天下再没有比下等寄宿旅舍更一丝不苟的礼法了——这一点我后文还有机会指出。马尔街在很大程度上也通行同一套标准：不打探无礼的问题，别人搭话时客气作答，最新来的人等着别人先开口。总之，不知出于什么缘故，我的出身从没被质疑过一次。同伴们从不问我是否也曾体面过，也从不盘问我何以落到这步田地。就我个人而言，把衣裳和零碎物件标出的社会价值放在一边、单凭人来被掂量，实在是无比提神的事。在生活的基岩上，这些东西从你身边滑走，衡量你的只剩品性。
 
 我记得，那个阴沉刺骨的早晨，我望着那一列地址，心里纳闷：女人们哪里来的勇气，日复一日地找下去——我才干了几个钟头，就已经心灰意冷了。才十点钟，可即便这么早，那桩每夜必须面对的难题已经压上心头；落魄者整日与之同行的难题——怎样、到哪里寻一张床。我想，正是这个，逼我猛地振作起来。我去了最近的一处：一幢灰暗、愁苦模样的房子，分层出租。女主人显然看不惯我这块料——总之她说没有活儿。我霎时觉得自己一文不值——这是我这辈子挨过的最狠的一记耳光。受伤的虚荣、寒冷与疲惫（记住我整夜没睡），把我逼到了狼狈的境地。体力上的苦，我一向竭力咬住牙忍；可自童年起，就有一样东西我忍不住泪：双手冻僵、指甲盖冻得发疼时，我必定要哭！这个交代实在不体面，我也懊悔——可事实如此。那天早晨，我就站在哈克尼路上，像个小孩似的哭了起来。
 
@@ -142,6 +142,6 @@ I was quite at sea as to where I could get a bed, and, as usual, I took counsel 
 
 现在，我要抱怨的不止是公共寄宿旅舍的状况，还有其数量相对无家人口的全然不足。〔2〕
 
-伦敦市中心和西区，只有霍尔本旁肯尼迪院（Kennedy Court）一家持照营业的馆子照应。河北岸寥寥无几。南岸好些，但只要想到常年有成千上万没有固定睡处的女人——这些女人一旦挣够了一份铺钱，理应在伦敦任何地段的合理距离内找得到一张床——这类馆子的总数就少得惊人了。
+伦敦市中心和西区，只有霍尔本旁肯尼迪大院（Kennedy Court）一家持照营业的馆子照应。河北岸寥寥无几。南岸好些，但只要想到常年有成千上万没有固定睡处的女人——这些女人一旦挣够了一份铺钱，理应在伦敦任何地段的合理距离内找得到一张床——这类馆子的总数就少得惊人了。
 
 至于哪里能弄到床，我全然摸不着头脑；照老规矩，我向最近的警察讨教。在他的指点下，我寻到了一个地方——那样的地方，我从前连想都无法想到。

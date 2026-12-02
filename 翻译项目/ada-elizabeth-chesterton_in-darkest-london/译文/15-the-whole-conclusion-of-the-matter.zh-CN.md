@@ -222,7 +222,6 @@ A little sister told me that she had read my articles in a Sunday newspaper, dea
 
 一位小修女告诉我，她在一份星期日报纸上读过我写赤贫女人生活的文章，此后一天又一天地猜想我是否来了圣克里斯平，对每张新面孔都怀着兴味与活泼的好奇打量。我知道，倘若她真的在无家可归者中间遇见了我，我必会在她身上寻得那种唯有单纯之人才能给予的、对人世苦难的慰藉。
 
----
 
 ===Original===
 

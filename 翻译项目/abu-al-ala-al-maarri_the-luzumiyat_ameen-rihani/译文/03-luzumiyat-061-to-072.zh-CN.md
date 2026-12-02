@@ -63,7 +63,7 @@ The snivelling sheikh says he’s without a garb,
 When in the tap-house he had pawned his cloak,
 
 ===Chinese===
-“酒是被禁止的，”这些老实人说，
+「酒是被禁止的，」这些老实人说，
 可轮到他们自己，便把教法废去；
 那抽着鼻涕的谢赫说自己没了衣袍——
 其实他在小酒铺里已把斗篷典当，
@@ -78,8 +78,8 @@ If pulpits tumble down, I’m not to blame.
 
 ===Chinese===
 又或是在淫欲之屋里。教士的名号
-与教士的头巾，从前本属“羞耻”所有——
-而“羞耻”如今正在讲坛上布道——
+与教士的头巾，从前本属「羞耻」所有——
+而「羞耻」如今正在讲坛上布道——
 倘若讲坛坍塌下来，罪不在我。
 
 ## LXVII / 六十七
@@ -162,6 +162,6 @@ Where Reason is the prophet and the guide.
 
 ===Chinese===
 啊！由他们在沼泽里摸索，或者骑着
-他们那疲乏的“神话”沿山麓而行；
+他们那疲乏的「神话」沿山麓而行；
 兄弟啊，随我一起登上高处吧，
 在那里，理性就是先知，就是引路人。

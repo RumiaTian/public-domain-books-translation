@@ -6,7 +6,7 @@ The steps of Number 259, Mare Street, Hackney, are worn down with the countless 
 In the course of last year the receiving station dealt with 1,298 cases. It was one of the first of the Salvation Army centres, and the house, many years old, has none of the rigidity of an institution. It is large, rambling, unexpected, like the families of the last century, and it preserves the atmosphere and tradition of a Home.1
 
 ===Chinese===
-哈克尼梅尔街 259 号的石阶，被无数前来寻求救助的脚磨得走了样。没有一个人被空着手打发走。这里是一场无穷苦楚的朝圣的终点，疲乏的、负重的人能在这里寻到一丝苦难的喘息。
+哈克尼马尔街 259 号的石阶，被无数前来寻求救助的脚磨得走了样。没有一个人被空着手打发走。这里是一场无穷苦楚的朝圣的终点，疲乏的、负重的人能在这里寻到一丝苦难的喘息。
 
 去年一年，这个收容站经手了 1,298 宗个案。它是救世军最早的一批中心之一，房子有些年头了，没有一点机构的僵硬。它宽大、曲折、出人意料，像上个世纪的大家族，保存着一座「家」的气氛与传统。〔1〕
 
@@ -14,7 +14,7 @@ In the course of last year the receiving station dealt with 1,298 cases. It was 
 I went again to Number 259, and those parts which were closed to me the night I was given shelter I visited, and saw for myself how the inmates live. The work is divided between urgently necessitous cases and those for which time and consideration is required. From all over London, and indeed England, women and girls arrive. If a domestic servant stays out later than she has permission to do, she can always find admission in Mare Street, Hackney. If a girl comes up from the country hoping to get a situation and is disappointed, the police send her to the receiving centre. Each case is kept for a night and then referred to the Army Headquarters on the other side of the road. The Headquarters institute inquiries. I do not mean that they persecute the unfortunate applicant with merciless interrogations. Poverty is no deterrent, and even if the out-of-work has no reference, the deficiency can be dealt with. In the latter case, the girl is offered a sojourn in a training centre, from whence she is found a situation. If, on the other hand, a reference be forthcoming she stays at the shelter until a place is found for her, and from that time on regards Mare Street as her home. Any girl who has once stayed there is free to come for her holidays, or to spend her evenings off, she will meet girls of her own age, and as a rule regards the matron or the adjutant as friend and adviser.
 
 ===Chinese===
-我又去了一趟 259 号，收留我的那晚不曾对我开放的那些区域，这回都走遍了，亲眼看看所里的人怎样生活。工作分两类：一是急迫窘迫的个案，一是需要时间和斟酌的个案。从伦敦各地、甚至从全英国，女人和姑娘们来到这里。家仆若在外逗留得比准许的晚，她总能在哈克尼的梅尔街得到收容。乡下姑娘上来找差事落了空，警察就把她送到这个收容中心。每个个案留宿一夜，然后转到马路对面的救世军总部。总部进行调查。我并不是说他们会用无情的盘问迫害不幸的申请人。贫穷不构成障碍，失业者即便没有荐保，这个缺欠也有办法处置。在后一种情形下，姑娘会被安排到培训中心暂住一段，从那里给她找到差事。反之，若荐保拿得出来，她就住在收容所里等位子找齐，从那时起便把梅尔街当作自己的家。任何住过一回的姑娘，随时可以回来度假，或在这儿消磨歇班的晚上；她会遇到同龄的姑娘，而且照例把女总管（matron）或副官当作朋友和顾问。
+我又去了一趟 259 号，收留我的那晚不曾对我开放的那些区域，这回都走遍了，亲眼看看所里的人怎样生活。工作分两类：一是急迫窘迫的个案，一是需要时间和斟酌的个案。从伦敦各地、甚至从全英国，女人和姑娘们来到这里。家仆若在外逗留得比准许的晚，她总能在哈克尼的马尔街得到收容。乡下姑娘上来找差事落了空，警察就把她送到这个收容中心。每个个案留宿一夜，然后转到马路对面的救世军总部。总部进行调查。我并不是说他们会用无情的盘问迫害不幸的申请人。贫穷不构成障碍，失业者即便没有荐保，这个缺欠也有办法处置。在后一种情形下，姑娘会被安排到培训中心暂住一段，从那里给她找到差事。反之，若荐保拿得出来，她就住在收容所里等位子找齐，从那时起便把马尔街当作自己的家。任何住过一回的姑娘，随时可以回来度假，或在这儿消磨歇班的晚上；她会遇到同龄的姑娘，而且照例把女总管（matron）或副官当作朋友和顾问。
 
 ===Original===
 There are forty-five beds in the house. Of these a fair proportion are filled by temporary visitors. Many cases of attempted suicide are brought to Mare Street, when young mothers, maddened by poverty and suffering have tried to take their own lives and their children’s. These women are nursed back to health for weeks or months, as the case may be, and from the Shelter return once more to the big world. Unmarried mothers, as I have said, come in considerable numbers. They wait at the Shelter until Headquarters make arrangements for them at a maternity home. There are a few cases of inebriates, who do not wish to go into an Institution. These remain at the Shelter until they regain normal health and self-control.
@@ -24,7 +24,7 @@ Perhaps I can best express the spirit which animates this place by describing a 
 “Generally speaking, it’s poverty,” she answered, “and very largely, the shortage of housing. Illness, bad luck, increase of rent, drive many a decent woman out of her home and force her to become a tramp on the road, or to sell matches in the street. Humanity is very decent—at least, I find it so; it’s only very seldom that you can say a woman is down and out by her own fault.”
 
 ===Chinese===
-所里有四十五张床。其中相当一部分由临时来客住着。许多自杀未遂的个案被送到梅尔街——年轻母亲们被贫穷与苦难逼疯了，试图结束自己的性命和孩子的性命。这些女人按情形护理几周或几个月，从收容所重新回到大千世界。如前所说，未婚母亲来得相当多。她们在收容所等着总部为她们安排母亲之家。也有几个酗酒的个案，不愿进收容机构，便留在收容所，直到恢复正常的健康与自制。
+所里有四十五张床。其中相当一部分由临时来客住着。许多自杀未遂的个案被送到马尔街——年轻母亲们被贫穷与苦难逼疯了，试图结束自己的性命和孩子的性命。这些女人按情形护理几周或几个月，从收容所重新回到大千世界。如前所说，未婚母亲来得相当多。她们在收容所等着总部为她们安排母亲之家。也有几个酗酒的个案，不愿进收容机构，便留在收容所，直到恢复正常的健康与自制。
 
 也许，描述一段我与女总管的谈话，最能表明这地方的精神。她是位阅历极广的女人。我问她，依她看，被抛弃者的苦难与饥饿，主要原因是什么。酗酒之害我听得太多了，那么多统计数字塞给我，证明被抛弃者落到这步田地全怪她们自己——所以我急切地等着她的回答。
 
@@ -36,9 +36,9 @@ The Mare Street Shelter is the only receiving station of its kind in London, and
 Notwithstanding the admirable work of the Shelter, its accommodation for the permanently destitute is necessarily limited—but no one is refused a bed if there be one vacant, and the police, before now, have brought a woman all across London to get her a lodging for the night. The young unmarried mother is but an immediate problem—practical help and sympathy will ultimately set her on her feet with her child. Suicides, even drunkards, are only temporarily incapacitated; but what can be done for the woman whom destitution has driven, literally, into the streets, without a home, a change of clothes, without even the means to keep herself clean? Mare Street does its best to help, but obviously only a small proportion of the army of outcasts can be relieved there.
 
 ===Chinese===
-梅尔街收容所是伦敦唯一一个这类收容站，如后文所见，它照管着赤贫的每一个门类。多年前最初寻到这里的女人，有些至今仍与它保持往来；园子里那间专为旧住户保留的俱乐部室，每逢星期三或星期日晚上总是挤得满满的。我最近一次去时，园子里开满了花，十来个婴儿在阳光下安睡。这些婴儿连同她们的母亲，就是我前面说过的那些临时个案。收容所里总有婴儿。他们看起来气色很好，快活得很。
+马尔街收容所是伦敦唯一一个这类收容站，如后文所见，它照管着赤贫的每一个门类。多年前最初寻到这里的女人，有些至今仍与它保持往来；园子里那间专为旧住户保留的俱乐部室，每逢星期三或星期日晚上总是挤得满满的。我最近一次去时，园子里开满了花，十来个婴儿在阳光下安睡。这些婴儿连同她们的母亲，就是我前面说过的那些临时个案。收容所里总有婴儿。他们看起来气色很好，快活得很。
 
-尽管收容所的工作令人敬佩，它对长期赤贫者的收容能力毕竟是有限的——但只要有一张空床，就没有人会被拒绝；警察也曾不止一次，为一个女人横穿整个伦敦，只为给她寻个过夜之处。年轻的未婚母亲只是个眼前的问题——切实的帮助与同情，终能让她带着孩子重新站稳。自杀的、甚至酗酒的，都只是一时困顿；可对一个被赤贫实实在在地赶到街头的女人——没有家，没有换洗衣裳，甚至连保持自身清洁的手段都没有——又能做什么呢？梅尔街尽力帮助，但显然，被抛弃者的大军里只有一小部分能在这里得到救济。
+尽管收容所的工作令人敬佩，它对长期赤贫者的收容能力毕竟是有限的——但只要有一张空床，就没有人会被拒绝；警察也曾不止一次，为一个女人横穿整个伦敦，只为给她寻个过夜之处。年轻的未婚母亲只是个眼前的问题——切实的帮助与同情，终能让她带着孩子重新站稳。自杀的、甚至酗酒的，都只是一时困顿；可对一个被赤贫实实在在地赶到街头的女人——没有家，没有换洗衣裳，甚至连保持自身清洁的手段都没有——又能做什么呢？马尔街尽力帮助，但显然，被抛弃者的大军里只有一小部分能在这里得到救济。
 
 ===Original===
 And of this proportion a certain percentage will not ask for help. It is a mistake to suppose that those women whom you can see any night huddled up in doorways, in back streets, cowering under the arches by the river, are not conscious of their rags and dirt. Believe me, they have no preference for dirt, but to be clean costs money, and such is their state that even if they *could* spare a few coppers necessary for a wash, no public baths or lavatories would admit them. Thus, it is but seldom that Mare Street receives a call from the utterly down and out. All women have their personal pride; it is perhaps the last thing that leaves us. Such as I refer to go elsewhere for a bed. If they have as much as fivepence they can get a clean, not too hard, bed at another Army Shelter in Hansbury Street, Whitechapel. This I shall describe later. I mention it now as one of the few places where matchsellers and kindred traders can get a bed without fear of inspection, or even criticism.
@@ -46,9 +46,9 @@ And of this proportion a certain percentage will not ask for help. It is a mista
 In relation to Mare Street Shelter, it is good to know that it is held in the memory of very many with affectionate gratitude. And, once more, I take pleasure in dealing with an argument the ignorant are continually advancing. It is often said that a girl who has “fallen”—most hideous and obscene description—once, will “fall” again, and that the majority of unmarried mothers find their way to prostitution. This is contradicted alike by figures, facts and experience. My little Madonna of the club foot, about to have her second baby, will remain the same brave, kindly and hardworking woman should she have twenty illegitimate children rather than two. According to the matron, the majority of unmarried mothers who have been through their hands are doing very well, earning enough to keep their child at a foster mother’s or even, in many cases, getting enough to make a home for them both.
 
 ===Chinese===
-而在这被救济的一小部分里，又有一定的百分比不肯求助。若以为那些随便哪个夜晚都能看见的女人——蜷在门洞里、缩在后巷里、伏在河畔桥洞下打颤的女人——对自己的破衣垢面浑然不觉，那就错了。请相信我，她们并不偏爱肮脏；可干净是要花钱的，而她们的处境是：即便真省得出洗一次澡的那几个铜板，也没有一家公共浴堂或盥洗室肯放她们进去。因此，梅尔街极少接到彻底落魄者自己上门。凡是女人都有自己的体面；那恐怕是我们身上最后离去的东西。我说的这类人，会去别处寻床。她们手里若凑得出五便士，就能在白教堂汉斯伯里街（Hansbury Street）另一家救世军收容所睡上一张干净、不算太硬的床。这个我后面再细说。这里先提一句：那是卖火柴的及同类营生的女人少有的几张床——不必怕被查验，甚至连非难也不会有。
+而在这被救济的一小部分里，又有一定的百分比不肯求助。若以为那些随便哪个夜晚都能看见的女人——蜷在门洞里、缩在后巷里、伏在河畔桥洞下打颤的女人——对自己的破衣垢面浑然不觉，那就错了。请相信我，她们并不偏爱肮脏；可干净是要花钱的，而她们的处境是：即便真省得出洗一次澡的那几个铜板，也没有一家公共浴堂或盥洗室肯放她们进去。因此，马尔街极少接到彻底落魄者自己上门。凡是女人都有自己的体面；那恐怕是我们身上最后离去的东西。我说的这类人，会去别处寻床。她们手里若凑得出五便士，就能在白教堂汉斯伯里街（Hansbury Street）另一家救世军收容所睡上一张干净、不算太硬的床。这个我后面再细说。这里先提一句：那是卖火柴的及同类营生的女人少有的几张床——不必怕被查验，甚至连非难也不会有。
 
-关于梅尔街收容所，值得欣慰的是，许许多多的人在记忆里怀着温情的感激惦记着它。这里我又乐意来驳一驳无知者喋喋不休的一种论调。人们常说，一个「堕落」了的——世上最丑恶、最污秽的字眼——姑娘，堕落过一回，就还会再堕落；还说大多数未婚母亲最终都会走上卖淫的路。数字、事实和经验一齐反驳了这种说法。我的那位马蹄足小圣母，眼看要生第二个孩子了，可哪怕她生的不是两个孩子而是二十个私生子，她也仍是那个勇敢、善良、勤勉的女人。据女总管说，从她们手里经过的未婚母亲，大多数如今过得挺好，挣的钱够把孩子寄养在乳母那里，不少情形下，甚至挣得足以安一个母子两人的家。
+关于马尔街收容所，值得欣慰的是，许许多多的人在记忆里怀着温情的感激惦记着它。这里我又乐意来驳一驳无知者喋喋不休的一种论调。人们常说，一个「堕落」了的——世上最丑恶、最污秽的字眼——姑娘，堕落过一回，就还会再堕落；还说大多数未婚母亲最终都会走上卖淫的路。数字、事实和经验一齐反驳了这种说法。我的那位马蹄足小圣母，眼看要生第二个孩子了，可哪怕她生的不是两个孩子而是二十个私生子，她也仍是那个勇敢、善良、勤勉的女人。据女总管说，从她们手里经过的未婚母亲，大多数如今过得挺好，挣的钱够把孩子寄养在乳母那里，不少情形下，甚至挣得足以安一个母子两人的家。
 
 ===Original===
 Something of what these girls feel is expressed in a letter I received when I was writing an account of my experiences for a Sunday newspaper. I had many letters, but this, I think, was the most poignant and revealing.
@@ -61,10 +61,10 @@ Something of what these girls feel is expressed in a letter I received when I wa
 ===Chinese===
 这些姑娘心里的滋味，有一封信道出了几分。那是我在一家星期日报纸连载我的经历时收到的。信收了许多，但我想，这一封最刻骨、最见真相。
 
-> 「梅尔街 259 号，我碰巧相当熟。大约两年前一个又冷又湿的冬日，我像你笔下的那些女人一样，一直走啊——走啊——走得浑身酸痛，那里给了我一顿免费而热乎乎的晚餐，那真正是老天爷的恩赐，我至今欠着他们的情。
-> 「后来我进了另一家救世军救助之家——这回名字起得体贴些，叫『母婴之家』。我在那里待了七个月，把自己招来的耻辱，藏起来不给一个好奇而无情的世界看。同住的正是你那晚在梅尔街见到的那类姑娘，还有许多别的类型；差不多各行各业出来的姑娘都有：唱过合唱队的、工厂的、写字间的、店铺的、帮佣的，间或一个餐馆侍女或农家女；类型繁多，眼界各异，而勇气总是管够；最了不起的就是这个——这些多半是厄遇难民的姑娘，面对灭顶的悲剧所显出的勇气。前途无望而空白，肩上还压着一个要养活的私生孩子。
-> 「你那位黑眼睛犹太姑娘的悲剧情面容，让我想起当年和我一起等着「进院」的姑娘们的模样。她们脸上似乎总挂着那种黯淡惊惶的瞪视，笑起来也那样凄苦！
-> 「过些日子，她们会从克拉普顿妇女医院回来，紧紧搂着各自那团裹在毛毯里、软乎乎的小小人儿，脸色更苍白，举止变沉静；有的才十八岁，多数都才二十出头，可她们已经活过、见过世面了。
+> 「哈克尼马尔街 259 号，我碰巧相当熟。大约两年前一个又冷又湿的冬日，我像你笔下的那些女人一样，一直走啊——走啊——走得浑身酸痛，那里给了我一顿免费而热乎乎的晚餐，那真正是老天爷的恩赐，我至今欠着他们的情。」
+> 「后来我进了另一家救世军救助之家——这回名字起得体贴些，叫『母婴之家』。我在那里待了七个月，把自己招来的耻辱，藏起来不给一个好奇而无情的世界看。同住的正是你那晚在马尔街见到的那类姑娘，还有许多别的类型；差不多各行各业出来的姑娘都有：唱过合唱队的、工厂的、写字间的、店铺的、帮佣的，间或一个餐馆侍女或农家女；类型繁多，眼界各异，而勇气总是管够；最了不起的就是这个——这些多半是厄遇难民的姑娘，面对灭顶的悲剧所显出的勇气。前途无望而空白，肩上还压着一个要养活的私生孩子。」
+> 「你那位黑眼睛犹太姑娘的悲剧面容，让我想起当年和我一起等着『进院』的姑娘们的模样。她们脸上似乎总挂着那种黯淡惊惶的瞪视，笑起来也那样凄苦！」
+> 「过些日子，她们会从克拉普顿妇女医院回来，紧紧搂着各自那团裹在毛毯里、软乎乎的小小人儿，脸色更苍白，举止变沉静；有的才十八岁，多数都才二十出头，可她们已经活过、见过世面了。」
 
 ===Original===
 > “As week succeeded week, and the end of the six months (the ordered time to remain after baby is born) draws to a close, you would see they get perturbed. The fatal day arrives—the parting is hard, ah, how hard only God knows! Tomorrow those arms will be empty. That baby will be in a strange foster home, that mother will be breaking her heart, working feverishly, possibly taking her first place (as a general servant in a Jewish household) working like grim death to kill the ache. Oh, the horror of that first night in a strange bed, with no cot to rock, a nameless child, perhaps, but a mother’s baby for all that. Today as she says ‘Goodbye, girls,’ she smiles, yes, even laughs outright, shrilly, and when someone says ‘Good luck, dear,’ the tears will trickle down her cheeks, still she smiles, waves her hand almost flippantly. ‘Thanks, awfully. See you again.’ The big, brown door swings on its hinges—she is gone—gone—to face—what?
@@ -72,9 +72,9 @@ Something of what these girls feel is expressed in a letter I received when I wa
 > “Yes, and you mention, I notice, the ‘Good night’ and ‘God bless you,’ of that Salvation Army officer. Did that cheer you? It cheered me more than once when I lay on a tear-drenched pillow night after night; made me feel someone *did* care after all, and there must be many poor down and outs who have derived comfort from that very homely phrase.”
 
 ===Chinese===
-> 「一星期又一星期过去，六个月（产后规定的留住期）将近尾声时，你会看到她们不安起来。那个命定的日子到了——分别是难的，唉，有多难只有上帝知道！明天，那双手臂就要空了。孩子将躺在一个陌生的寄养人家，那位母亲将心碎着，发疯似地做工，也许正去上她的第一份差事（到一户犹太人家做杂役女仆），拼死拼活地干，好压住那阵疼。哦，第一夜躺在陌生的床上，没有摇篮可摇——那孩子也许连名字都没有，可终究是母亲的孩子——那滋味多可怕。今天她说「再见吧，姑娘们」时，她笑着，是的，甚至放声笑着，笑得尖利；有人对她说「祝你好运，亲爱的」，眼泪便顺着她的脸颊淌下来，可她还在笑，几乎轻快地挥着手。「多谢啦。回见。」棕色的大门在铰链上晃了一晃——她走了——走了——去面对——什么？
-> 「就在最近，我还重见过她们中间的几个，那些与我共度过一段悲剧岁月的姑娘。我想她们差不多都变了，过得够快活，人也都挺俏丽，有几个——不是全部；想想看，靠着每周九先令的衣装零用钱，顾着孩子和自己，居然能做到这一步，了不起吧？我脑海里记着的这些人*不是*妓女，只是寻常姑娘，在力所能及的范围内过着寻常日子，从生活的残骸里，把能做能得的最好一点，做了、得了。
-> 「对了，我还注意到，你写到那位救世军军官的「晚安」和「上帝保佑你」。那让你宽慰了吗？它不止一次宽慰过我，当我夜复一夜躺在泪湿的枕上；它让我觉得，到底*有人*在乎。必定有许多穷苦的落魄者，从这句家常话里得到过安慰。」
+> 「一星期又一星期过去，六个月（产后规定的留住期）将近尾声时，你会看到她们不安起来。那个命定的日子到了——分别是难的，唉，有多难只有上帝知道！明天，那双手臂就要空了。孩子将躺在一个陌生的寄养人家，那位母亲将心碎着，发疯似地做工，也许正去上她的第一份差事（到一户犹太人家做杂役女仆），拼死拼活地干，好压住那阵疼。哦，第一夜躺在陌生的床上，没有摇篮可摇——那孩子也许连名字都没有，可终究是母亲的孩子——那滋味多可怕。今天她说『再见吧，姑娘们』时，她笑着，是的，甚至放声笑着，笑得尖利；有人对她说『祝你好运，亲爱的』，眼泪便顺着她的脸颊淌下来，可她还在笑，几乎轻快地挥着手。『多谢啦。回见。』棕色的大门在铰链上晃了一晃——她走了——走了——去面对——什么？」
+> 「就在最近，我还重见过她们中间的几个，那些与我共度过一段悲剧岁月的姑娘。我想她们差不多都变了，过得够快活，人也都挺俏丽，有几个——不是全部；想想看，靠着每周九先令的衣装零用钱，顾着孩子和自己，居然能做到这一步，了不起吧？我脑海里记着的这些人*不是*妓女，只是寻常姑娘，在力所能及的范围内过着寻常日子，从生活的残骸里，把能做能得的最好一点，做了、得了。」
+> 「对了，我还注意到，你写到那位救世军军官的『晚安』和『上帝保佑你』。那让你宽慰了吗？它不止一次宽慰过我，当我夜复一夜躺在泪湿的枕上；它让我觉得，到底*有人*在乎。必定有许多穷苦的落魄者，从这句家常话里得到过安慰。」
 
 ===Original===
 I have been over some of the Salvation Army Maternity Homes and, though in some the conditions are more comfortable than others, they are all animated by the same spirit of uncritical helpfulness. Other maternity homes there are, excellently sanitated and most hygienic, where the unmarried mother is nailed to the cross of intolerance, and branded with what the female warders call her “shame.”

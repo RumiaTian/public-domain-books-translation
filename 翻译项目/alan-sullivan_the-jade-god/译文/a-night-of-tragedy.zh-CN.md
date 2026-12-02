@@ -35,15 +35,15 @@ Derrick nodded, opened a drawer in the bottom of the desk, and produced a velvet
 ===Chinese===
 德里克的眼睛亮得异乎寻常，他等着女仆端着咖啡杯退出不见了，才霍地转向琴。
 
-"现在咱们得动手了。伊迪丝已经给珀金斯派足了活儿，够她忙到九点半。那是一个钟头。在这之前，在这儿做什么都不稳妥，所以东西得咱们自己搬，还要尽可能不出声响。有一件事我想问你：你父亲穿的衣服，跟那幅画像里的一样吗？"说着，他朝那幅肖像摆了摆手。
+“现在咱们得动手了。伊迪丝已经给珀金斯派足了活儿，够她忙到九点半。那是一个钟头。在这之前，在这儿做什么都不稳妥，所以东西得咱们自己搬，还要尽可能不出声响。有一件事我想问你：你父亲穿的衣服，跟那幅画像里的一样吗？”说着，他朝那幅肖像摆了摆手。
 
-"是的，晚饭过后他总要穿上那件外衣。
+“是的，晚饭过后他总要穿上那件外衣。”
 
 德里克点了点头，拉开书桌底层的抽屉，取出一件平绒吸烟服来。
 
-"我料到多半是这样，所以把我这件旧的翻了出来。现在咱们得把书桌挪一挪；挪完你来摆桌上的东西。大体上说，屋里的陈设都还是原样吗？
+“我料到多半是这样，所以把我这件旧的翻了出来。现在咱们得把书桌挪一挪；挪完你来摆桌上的东西。大体上说，屋里的陈设都还是原样吗？”
 
-"我想一点不差。"姑娘飞快地环视了一遍，说道。
+“我想一点不差。”姑娘飞快地环视了一遍，说道。
 
 ===Original===
 “And that French window, was it locked?”
@@ -53,15 +53,15 @@ He gave a curious smile. “Tonight I think we’ll leave it open.”
 “He can’t, because he’ll be chained to the sergeant. It’s with another object. Now are you ready?”
 
 ===Chinese===
-"还有那扇落地窗，当时锁上了吗？
+“还有那扇落地窗，当时锁上了吗？”
 
-"锁了，每年这个时节，晚饭前总是锁上的。
+“锁了，每年这个时节，晚饭前总是锁上的。”
 
-他脸上浮起一个古怪的微笑。"今儿晚上，我想咱们就让它开着。
+他脸上浮起一个古怪的微笑。“今儿晚上，我想咱们就让它开着。”
 
-"多蠢哪，杰克（Jack）！"伊迪丝插嘴道，"那不是放那人逃了吗。
+“多蠢哪，杰克（Jack）！”伊迪丝插嘴道，“那不是放那人逃了吗。”
 
-"他逃不了，他会被拴在巡佐身上。这是另有用意的。好了，你们预备好了吗？
+“他逃不了，他会被拴在巡佐身上。这是另有用意的。好了，你们预备好了吗？”
 
 ===Original===
 Jean sent him a quick glance. She guessed the object, and it made her heart beat faster.
@@ -88,7 +88,7 @@ He turned abruptly, leaving the window ajar, and drawing the curtains close. Cro
 
 他猛地转过身，让窗虚掩着，把窗帘拉严。走到壁炉台前，他朝两位姑娘招了招手。
 
-"现在，我要给你们看山毛榉山庄的一处秘密。
+“现在，我要给你们看山毛榉山庄的一处秘密。”
 
 ===Original===
 He touched the woodwork, a small panel fell forward, and inside gleamed the jade god.
@@ -99,11 +99,11 @@ Jean did not stir. Her eyes, very wide open, were fixed on the image. It was all
 ===Chinese===
 他碰了碰木饰，一块小小的暗板翻落下来，里面亮着那尊玉神。
 
-"这多巧妙呀！"伊迪丝欢欢喜喜地说。
+“这多巧妙呀！”伊迪丝欢欢喜喜地说。
 
 琴一动不动。她的眼睛睁得大大的，定定地落在神像上。这一切委实离奇——却又简单之至。这个藏匿之处，是父亲找到的，还是他亲手造出来的——在那些他独自捱过的漫长夜晚里，自从必须给那件致命的战利品寻一处隐秘的神龛之后？就是这个地方，这么近，却又这么稳妥，那赋予死物以人语的神秘权威，正是从这里来的。是的，玉神藏在那里是安全的。她又望了望德里克。
 
-"我现在开始明白了。"她压低声音说。
+“我现在开始明白了。”她压低声音说。
 
 ===Original===
 Edith moved close and peered in. “I’ll have that well scrubbed out tomorrow. It’s dreadful!”
@@ -113,15 +113,15 @@ Derrick laughed. “Please wait till I ask it.” He took out the thing and set 
 He paused, then sent her a glance that gave her renewed fortitude. “Now I’m going to get into position. Please don’t try and help me unless you feel you must, and it can only last a few minutes. You and Edith stand behind the screen, if you feel that staying there won’t be too much for you, and above all don’t stir till I do. It will all turn on Martin’s first words. If anything happens at the window, leave it to me. When Perkins knocks do not answer on any account. Is the lamp right?”
 
 ===Chinese===
-伊迪丝凑上前去，朝里张望。"明儿我得叫人把这地方好好刷洗干净。太不像话了！
+伊迪丝凑上前去，朝里张望。“明儿我得叫人把这地方好好刷洗干净。太不像话了！”
 
-德里克笑了。"请等一等，总得让我先请教过它再说。"他把那东西取出来，放在灯旁。
+德里克笑了。“请等一等，总得让我先请教过它再说。”他把那东西取出来，放在灯旁。
 
-"它从前是摆在他另一侧的。"琴的声音平静而安稳。
+“它从前是摆在他另一侧的。”琴的声音平静而安稳。
 
-"我知道，不过这一回不要紧。还有，"他若有所思地补充道，"我要让它从窗外看得见。
+“我知道，不过这一回不要紧。还有，”他若有所思地补充道，“我要让它从窗外看得见。”
 
-他顿了顿，又递给她一瞥，那一瞥给了她新的勇气。"现在我就要各就各位了。请不要想着从旁帮我，除非你们觉得非帮不可；这顶多持续几分钟。你和伊迪丝站到屏风后面去，要是你们觉得待在那儿还撑得住的话；最要紧的是，我不动，你们千万也别动。成败全系在马丁开口的头几句话上。窗口要是有什么动静，交给我。珀金斯来敲门，无论如何都不要应声。灯这样行吗？
+他顿了顿，又递给她一瞥，那一瞥给了她新的勇气。“现在我就要各就各位了。请不要想着从旁帮我，除非你们觉得非帮不可；这顶多持续几分钟。你和伊迪丝站到屏风后面去，要是你们觉得待在那儿还撑得住的话；最要紧的是，我不动，你们千万也别动。成败全系在马丁开口的头几句话上。窗口要是有什么动静，交给我。珀金斯来敲门，无论如何都不要应声。灯这样行吗？”
 
 ===Original===
 Jean nodded.
@@ -134,7 +134,7 @@ He put on the velveteen jacket and took the dead man’s chair. Leaning his head
 
 他安慰地握了握她的手，两人的目光再次相遇，在那对视里是完全的相知。
 
-"现在到屏风后面去，"他低声说，"不要看我。
+“现在到屏风后面去，”他低声说，“不要看我。”
 
 他穿上那件平绒吸烟服，在死者的椅子上坐定。头朝前伏在书桌上，那摊模糊的污渍离他的喉咙不过几英寸。那把致命的克里斯短剑（kris）就在他手边。他看得见那尊玉神，它讥诮的眼睛俯视着他，残忍的唇角弯着，仿佛它参透了此刻这森然的反讽。在这道注视之下，他又一次感到那种催眠般的力量——就在前一天，它才在这里显露过身手。
 
@@ -145,11 +145,11 @@ He put on the velveteen jacket and took the dead man’s chair. Leaning his head
 She did this without a sound. Derrick lay still, his eyes closed. He knew that a narrow rib of light was streaming out over the sodden lawn and that the one who hid there could view the strange scene inside. Then silence fell. The tick of the clock sounded heavy and fateful. Shadows danced on the oaken walls, as they had danced two years before, and the flicker of fire cast an intermittent glow on Millicent’s face as it looked down from its gilded frame. From a nearby covert came the soft hooting of a barn-owl.
 
 ===Chinese===
-"伊迪丝。"他低唤道。
+“伊迪丝。”他低唤道。
 
-"嗯？
+“嗯？”
 
-"把窗帘拨动一下，让中间留出约莫一寸宽的缝。然后赶快回去。
+“把窗帘拨动一下，让中间留出约莫一寸宽的缝。然后赶快回去。”
 
 她悄没声儿地照办了。德里克静静躺着，阖着双眼。他知道一道窄窄的光正流泻到外头浸透夜露的草坪上，藏在那儿的那一位，可以把屋内这奇异的一幕尽收眼底。随后一片沉寂落下。时钟的滴答声听来沉重而带着命定的意味。影子在橡木墙壁上舞动，正如两年前舞动过的那样，炉火的摇曳，把断断续续的光投在从镀金画框里俯视下来的米莉森特脸上。近处一处隐蔽的树丛里，传来仓鸮（barn-owl）柔缓的啼声。
 
@@ -171,11 +171,11 @@ For an instant Derrick was unable to move. Perkins crouched on the floor beside 
 “Don’t you go on like that, lass. It’s only a plant. You didn’t do it. I’ll swear you didn’t.”
 
 ===Chinese===
-"主人，主人，您怎么了？跟我说话呀，跟我说话呀！您没有死！我不是故意的。我做下那事的时候，自己都不知道。我当时是睡着的；您不明白吗？等我醒来，您的血就在我手上了。跟我说话呀，主人；看在上帝份上，说句话呀！
+“主人，主人，您怎么了？跟我说话呀，跟我说话呀！您没有死！我不是故意的。我做下那事的时候，自己都不知道。我当时是睡着的；您不明白吗？等我醒来，您的血就在我手上了。跟我说话呀，主人；看在上帝份上，说句话呀！”
 
 有一瞬间，德里克动弹不得。珀金斯蜷伏在他身旁的地板上，身子发着抖，脸埋在臂弯里。马丁又是一声喊，整个人抢上前去，把伯克也拽了个趔趄。他把那只空着的手，放在那女人的头上。
 
-"别这个样子了，姑娘。这不过是设下的一个局。不是你干的。我敢起誓，不是你干的。
+“别这个样子了，姑娘。这不过是设下的一个局。不是你干的。我敢起誓，不是你干的。”
 
 ===Original===
 Perkins staggered to her feet. Her eyes were glazed. She stared wildly up at Martin, then at the sergeant as though she did not see him, then at the French window. The curtains had parted, and in the gap crouched the tense figure of Blunt, poised for a spring. At this last, her features became distorted. All the suffering of the damned crowded into them. With a motion of incredible swiftness, she grasped the kris and plunged it into her heart. Simultaneously Blunt darted forward.
@@ -196,13 +196,13 @@ Burke stared at him. “What are you talking about?”
 “Don’t leave her in the cottage with anyone but me. I’ll be there in the morning. I won’t run away. I’ll do anything else you like, but for God’s sake let me stay with her tonight!”
 
 ===Chinese===
-"现在由我接管了，先生。"伯克冷冷地说。"这两个男人必须随我回警局。至于这位可怜的女人，最妥不过把她抬到小屋去，要是您不介意她在那儿停放到明早，我尽快派一个人上来。还有，"他补充道，"这把刀兴许还是由我收着妥当，等验尸审讯（inquest）过了再说。
+“现在由我接管了，先生。”伯克冷冷地说。“这两个男人必须随我回警局。至于这位可怜的女人，最妥不过把她抬到小屋去，要是您不介意她在那儿停放到明早，我尽快派一个人上来。还有，”他补充道，“这把刀兴许还是由我收着妥当，等验尸审讯（inquest）过了再说。”
 
-"不，不！"马丁转过那张悲痛欲绝的脸，一把抓住警官的胳膊。"看在上帝份上，别那样。让我陪着她。"他嗓音沙哑地哀告道。
+“不，不！”马丁转过那张悲痛欲绝的脸，一把抓住警官的胳膊。“看在上帝份上，别那样。让我陪着她。”他嗓音沙哑地哀告道。
 
-伯克瞪着他。"你在说些什么？
+伯克瞪着他。“你在说些什么？”
 
-"别把她交给除我以外的任何人，搁在小屋里。明早我一定到。我不会跑的。您要我做什么都行，可看在上帝份上，今儿晚上让我陪着她吧！
+“别把她交给除我以外的任何人，搁在小屋里。明早我一定到。我不会跑的。您要我做什么都行，可看在上帝份上，今儿晚上让我陪着她吧！”
 
 ===Original===
 Burke shook his head. “You’ll do what you’re told, and do it now. What is this woman to you?”
@@ -211,13 +211,13 @@ Utter silence fell upon this room of death. Against the wall, Blunt gave a slow 
 “Jack, you must ask the sergeant to permit that. Don’t you understand? One poor woman among all these men,” she whispered. “Oh, the poor, poor soul!”
 
 ===Chinese===
-伯克摇了摇头。"叫你怎么做你就怎么做，这就去办。这女人是你什么人？
+伯克摇了摇头。“叫你怎么做你就怎么做，这就去办。这女人是你什么人？”
 
-"我的妻子。"马丁呻吟道，随即迸出一阵噎在喉头的恸哭。
+“我的妻子。”马丁呻吟道，随即迸出一阵噎在喉头的恸哭。
 
 这间死亡的屋子里，落下了绝对的寂静。墙根下，布伦特缓缓打了个寒噤，抬起头来，以一种奇特的平静注视着这一幕，仿佛这样的惨剧，不过是一出更大戏剧里转瞬即过的插曲。他不打算动弹，只侧着身子用一肘支在那里，是这一切的一部分，却又被隔在无穷远处。德里克望着那两个姑娘。伊迪丝的手臂仍搂着琴，可她们的眼睛都定在地板上躺着的东西上。琴望着她爱的那个男人。惊怖正从她脸上退去，代之以一种浩大的、无从索解的惊奇，又掺着深深的怜悯。那一刻，她整个人是他的，却又隔着说不出的遥远。就像穿行过一座可怖阴影的森林，骤然间两眼发花地踏进光里，先得找回自己，才看得见旁的任何东西。一片浩大的悲悯整个儿裹住了她。她快步上前，在那具一动不动的躯体旁跪了下来。
 
-"杰克，你一定得求巡佐答应这一件事。你难道不明白吗？这么多男人里头，只有她一个可怜的女人，"她低声说，"噢，这可怜、可怜的人啊！
+“杰克，你一定得求巡佐答应这一件事。你难道不明白吗？这么多男人里头，只有她一个可怜的女人，”她低声说，“噢，这可怜、可怜的人啊！”
 
 ===Original===
 Burke nodded. “Perhaps that will be all right, miss,” he broke in with a queer, deep gruffness. “We’ll let it go at that, but I’ll have to send a man up to stay outside till morning. He won’t come into the cottage. Is there anything you want to say, Mr. Derrick, before﻿—”
@@ -226,11 +226,11 @@ The sergeant touched Martin’s shoulder. “Will you﻿—” He glanced at the
 Martin nodded speechlessly. With infinite tenderness he picked up his wife as though she had been a child and, staring straight ahead with unseeing eyes, strode through the door which her lifeless hand had so recently opened for him. Then into the hall alone with his burden. The others heard the front door open and close, and after that the sound of slow feet on the gravel. This dwindled. Burke stepped across to where the peddler lay on his side and snapped on a handcuff. At the ring of metal, Derrick felt his eyes suddenly drawn to the jade god.
 
 ===Chinese===
-伯克点了点头。"这么办兴许行，小姐，"他用一种古怪的、低沉粗厉的嗓音插进来，"就这么定了，不过我得派一个人上来，在外头守到天亮。他不会进小屋。您还有什么要说的吗，德里克先生，趁现在——"
+伯克点了点头。“这么办兴许行，小姐，”他用一种古怪的、低沉粗厉的嗓音插进来，“就这么定了，不过我得派一个人上来，在外头守到天亮。他不会进小屋。您还有什么要说的吗，德里克先生，趁现在——”
 
-德里克摇了摇头。"我想要说的，都已经说了。
+德里克摇了摇头。“我想要说的，都已经说了。”
 
-巡佐碰了碰马丁的肩头。"你可愿意——"他朝那具尸体瞥了一眼。"布伦特跟我走。
+巡佐碰了碰马丁的肩头。“你可愿意——”他朝那具尸体瞥了一眼。“布伦特跟我走。”
 
 马丁无言地点了点头。他以无限的温柔抱起自己的妻子，仿佛她是个孩子，双眼直视前方，什么也看不见，大步走出了那扇她那只再无气息的手方才还为他推开的门。随后独自抱着他的负担进了门厅。其余的人听见前门开了又关上，之后是缓慢的脚步踩上砂砾路的声响。那声响渐渐消逝。伯克跨到侧身躺着的货郎跟前，咔哒铐上一只手铐。金属一响，德里克觉出自己的眼睛，突然被拽向那尊玉神。
 
@@ -242,7 +242,7 @@ The sergeant crooked a finger at Blunt and led him into the hall. Again the clin
 ===Chinese===
 那东西仍安放原处，灯光浸进它翡翠色的深处，那小小的眉眼之间似乎凝着一抹讥诮的得意，仿佛它早已知晓一切，而且自始至终无所不知。区区一己的悲剧算得了什么？这出人类大戏里微末的一角、这须臾之间的痛楚，又怎能与此地深藏的、对邪恶的那种深湛的相识相比？这些演员，不过是在一出没有穷尽的戏里各尽其份，只要人类还能感到激情、愤怒、恐惧与复仇，这出戏就会带着层出不穷的场景一直演下去。德里克盯着神像，默默起誓：不论他的所作所为招来什么后果，这恐怖的统治很快就要终结了。但此时此地都不相宜。他朝伊迪丝做了个手势，伊迪丝便挽住琴的手臂。等知道她们已经到了伊迪丝的房间，德里克才转向伯克。
 
-"我想跟你说几句话。
+“我想跟你说几句话。”
 
 巡佐朝布伦特勾了勾手指，把他带进门厅。又是金属一声轻响，货郎像抛了锚似的固定在一把笨重的椅子上。大个子走回来，脸上挂着冷冷的笑。
 
@@ -253,13 +253,13 @@ Burke grinned. “No, sir; matter of fact, I’m not in love with the ugly thing
 “What’s that?”
 
 ===Chinese===
-"细想起来，这一招还真有用。那么，这尊神像怎么办？眼下是不是最好由我带回警局去？
+“细想起来，这一招还真有用。那么，这尊神像怎么办？眼下是不是最好由我带回警局去？”
 
-德里克摇了摇头。"你要是不介意，我宁愿把它留在手边，等真用得着的时候再说。"接着是小小的停顿，这一夜的种种惊异疾速掠过两人的脑海。"我想，"他补充道，"这总不致有什么异议吧。
+德里克摇了摇头。“你要是不介意，我宁愿把它留在手边，等真用得着的时候再说。”接着是小小的停顿，这一夜的种种惊异疾速掠过两人的脑海。“我想，”他补充道，“这总不致有什么异议吧。”
 
-伯克咧嘴一笑。"没有，先生；不瞒您说，我自己也喜欢不上这丑东西。它到底奏了效，不是吗？您那条计策，"他恭恭敬敬地接着说，"只是路数跟我们俩料想的都不一样。谁想得到呢？至于那位可怜的女人，唉，解释只有一个。
+伯克咧嘴一笑。“没有，先生；不瞒您说，我自己也喜欢不上这丑东西。它到底奏了效，不是吗？您那条计策，”他恭恭敬敬地接着说，“只是路数跟我们俩料想的都不一样。谁想得到呢？至于那位可怜的女人，唉，解释只有一个。”
 
-"什么解释？
+“什么解释？”
 
 ===Original===
 Burke put a significant finger to his forehead.
@@ -270,11 +270,11 @@ Burke put a significant finger to his forehead.
 ===Chinese===
 伯克把一根手指意味深长地指了指自己的额头。
 
-"我说，"德里克突然开口，"我想知道一件事。如今案子到了你手里，下一步怎么走？
+“我说，”德里克突然开口，“我想知道一件事。如今案子到了你手里，下一步怎么走？”
 
-"先有验尸审讯，兴许明天，兴许后天，要看亨利医生（Dr. Henry）的。
+“先有验尸审讯，兴许明天，兴许后天，要看亨利医生（Dr. Henry）的。”
 
-"然后呢？
+“然后呢？”
 
 ===Original===
 “The trial of Blunt and Martin, of course.”
@@ -283,13 +283,13 @@ Burke put a significant finger to his forehead.
 “Then take Martin first. He did not break into this house. I sent for him.”
 
 ===Chinese===
-"当然是审布伦特和马丁。
+“当然是审布伦特和马丁。”
 
-"具体以什么罪名审？
+“具体以什么罪名审？”
 
-"入室行窃、盗窃未遂，外加可能同谋杀害米莉森特先生。
+“入室行窃、盗窃未遂，外加可能同谋杀害米莉森特先生。”
 
-"那就先从马丁说起。他没有闯进这座宅子。是我派人请他来的。
+“那就先从马丁说起。他没有闯进这座宅子。是我派人请他来的。”
 
 ===Original===
 “That may be true, sir, but you can’t say that for the other fellow, and they seem to be in pretty close touch and to have worked together.” Burke paused and looked puzzled. “I don’t very well see how they can be separated in this affair, judging by what you’ve said yourself in the last day or two.”
@@ -297,11 +297,11 @@ Burke put a significant finger to his forehead.
 The big man blinked. “I don’t quite follow you, sir. What’s to be gained by acting like that?”
 
 ===Chinese===
-"这兴许是实情，先生，可那一位就不好这么说了，再说他们俩看上去过从甚密，是一路合伙做下的。"伯克顿了顿，面露难色。"照您自己这一两天说的话来看，在这桩案子里，我还真不大看得出怎么能把两个人拆得开。
+“这兴许是实情，先生，可那一位就不好这么说了，再说他们俩看上去过从甚密，是一路合伙做下的。”伯克顿了顿，面露难色。“照您自己这一两天说的话来看，在这桩案子里，我还真不大看得出怎么能把两个人拆得开。”
 
-"巡佐，"德里克若有所思地说，"假如我到头来决定，根本不对布伦特提出任何指控呢？
+“巡佐，”德里克若有所思地说，“假如我到头来决定，根本不对布伦特提出任何指控呢？”
 
-大个子眨了眨眼。"我不大明白您的意思，先生。这样做，图的是什么呢？
+大个子眨了眨眼。“我不大明白您的意思，先生。这样做，图的是什么呢？”
 
 ===Original===
 “I can’t say yet, but do you honestly think there’s any chance of really proving anything serious now against these two men?”
@@ -309,11 +309,11 @@ The big man blinked. “I don’t quite follow you, sir. What’s to be gained b
 “Then I particularly ask that no charge be laid against either of them till I have had a talk with both. I admit, and you’ve said it, too, that all our suspicions were wrong and unfounded. We were working hard, but only playing about on the edge of the truth. Now we have heard a confession of the act from lips where we never expected to find it, and the person who committed the murder has gone before another court. Our discovery, which has led to this, was a matter of chance, and we were on a false trail from the start.”
 
 ===Chinese===
-"眼下还说不上，可您老实说，当真觉得如今还有什么指望，能给这两个男人坐实什么重罪吗？
+“眼下还说不上，可您老实说，当真觉得如今还有什么指望，能给这两个男人坐实什么重罪吗？”
 
-"有几分办得到的把握，不过我料想，陪审团会跟我们一样犯迷糊，八成还更甚。陪审团的事，谁也说不准。
+“有几分办得到的把握，不过我料想，陪审团会跟我们一样犯迷糊，八成还更甚。陪审团的事，谁也说不准。”
 
-"那么我特别请求：在我跟两人都谈过之前，对哪一个都不提出指控。我承认——你也说过——我们所有的猜疑都错了，全无根据。我们一直很卖力，可只是在真相的边缘上打转。如今我们亲耳听见了对那桩罪行的招供，出自我们做梦也想不到的一张嘴，而犯下谋杀的那个人，已经到另一个法庭上去了。引出这一结局的我们的发现，不过是碰巧，而且我们从一开头，就走在一条歧路上。
+“那么我特别请求：在我跟两人都谈过之前，对哪一个都不提出指控。我承认——你也说过——我们所有的猜疑都错了，全无根据。我们一直很卖力，可只是在真相的边缘上打转。如今我们亲耳听见了对那桩罪行的招供，出自我们做梦也想不到的一张嘴，而犯下谋杀的那个人，已经到另一个法庭上去了。引出这一结局的我们的发现，不过是碰巧，而且我们从一开头，就走在一条歧路上。”
 
 ===Original===
 “I admit that, sir, but you did all the guessing. The only thing we had in common was our suspicion of Martin.”
@@ -321,11 +321,11 @@ The big man blinked. “I don’t quite follow you, sir. What’s to be gained b
 The other man indulged in a broad smile. He had had no time to think about promotion yet, but the prospect was distinctly rosy. “That’s very good of you, sir, and this certainly ought to help.”
 
 ===Chinese===
-"这我承认，先生，不过猜测的活儿，全是您一个人干的。我们唯一共同的，是对马丁的怀疑。
+“这我承认，先生，不过猜测的活儿，全是您一个人干的。我们唯一共同的，是对马丁的怀疑。”
 
-"不假。附在这上面的无论什么责难，都由我一肩挑起。可是就官面而言，最后的结果是：米莉森特谋杀案之谜，是您破的，而且在旁人个个失败之后。巡佐，您别忘了，在旁人看来，我不过是个旁观者。我恭喜您，伯克。这该意味着升迁了。
+“不假。附在这上面的无论什么责难，都由我一肩挑起。可是就官面而言，最后的结果是：米莉森特谋杀案之谜，是您破的，而且在旁人个个失败之后。巡佐，您别忘了，在旁人看来，我不过是个旁观者。我恭喜您，伯克。这该意味着升迁了。”
 
-那一位绽开了一个大大的笑容。他还没来得及琢磨升迁的事，可这前景分明一片大好。"您真客气，先生，这一下自然是帮了大忙。
+那一位绽开了一个大大的笑容。他还没来得及琢磨升迁的事，可这前景分明一片大好。“您真客气，先生，这一下自然是帮了大忙。”
 
 ===Original===
 “So that now the matter of Blunt’s escape does not seem very serious?”
@@ -333,11 +333,11 @@ The other man indulged in a broad smile. He had had no time to think about promo
 “Yes, to make the following arrangement. I’ll be responsible for Martin till morning, and he will then go with your man to the station. Meantime, please understand that I lay no charge whatever against him. As to Blunt, in that case also I lay no charge at present, but reserve the right to do so tomorrow if I wish. Meantime, I’d like it understood, if possible, that you are merely taking him at my request because I found him in my house without my authority. I don’t know the law in such matters but assume that you could not proceed against him till I did actually lay the charge. As for the rest of it, I suppose they will both be needed as witnesses to the confession and suicide. With that, of course, I have nothing to do. Can the matter be left that way for the next day or so?”
 
 ===Chinese===
-"这么说，布伦特逃跑那一节，如今看来不算太要紧了？
+“这么说，布伦特逃跑那一节，如今看来不算太要紧了？”
 
-"呃，先生，亨利医生把那手花招的底细跟我讲了不少，足见上过它当的聪明人，比我聪明的多得是。事实证明它终究无关紧要，我想不至于有人拿它来跟我算账。眼下还有什么事用得着我吗？
+“呃，先生，亨利医生把那手花招的底细跟我讲了不少，足见上过它当的聪明人，比我聪明的多得是。事实证明它终究无关紧要，我想不至于有人拿它来跟我算账。眼下还有什么事用得着我吗？”
 
-"有，作如下的安排。到明早之前，马丁由我负责，到时候他随你的人去警局。同时请明白，我对他不提出任何指控。至于布伦特，这一桩我眼下同样不提指控，但保留明天想提就提的权利。同时，要是可能，我愿意大家这样理解：你带走他，不过是应我的请求，因为我发现他未经我许可待在我的宅子里。这类事情的法律我不懂，但我揣想，在我当真提出指控之前，你无法对他继续追究。至于其余的，我想他们两人都要作那场招供和自戕的证人。那一层，自然与我无干。事情能不能就这样搁上一天两天？
+“有，作如下的安排。到明早之前，马丁由我负责，到时候他随你的人去警局。同时请明白，我对他不提出任何指控。至于布伦特，这一桩我眼下同样不提指控，但保留明天想提就提的权利。同时，要是可能，我愿意大家这样理解：你带走他，不过是应我的请求，因为我发现他未经我许可待在我的宅子里。这类事情的法律我不懂，但我揣想，在我当真提出指控之前，你无法对他继续追究。至于其余的，我想他们两人都要作那场招供和自戕的证人。那一层，自然与我无干。事情能不能就这样搁上一天两天？”
 
 ===Original===
 Burke pondered. He could not get much further at present than that the Millicent mystery was solved, and his own reputation not only reestablished but enhanced, and there was solid satisfaction in the thought. Already he could see the headlines in the London papers.
@@ -347,9 +347,9 @@ Burke pondered. He could not get much further at present than that the Millicent
 ===Chinese===
 伯克沉吟着。眼下他想来想去，无非是米莉森特之谜已破，他自己的名声不但失而复得，还添了成色，这念头里有结结实实的满足。他仿佛已经看见伦敦各报的大字标题了。
 
-"行，"他缓缓说道，"我想可以这样办，先生。您想什么时候跟这两个人谈？
+“行，”他缓缓说道，“我想可以这样办，先生。您想什么时候跟这两个人谈？”
 
-"明天早上，行吗？
+“明天早上，行吗？”
 
 ===Original===
 “All right, Mr. Derrick. I’ll get most of my work out of the way by ten thirty and be ready for you, if that will suit. Nothing more I can do for you here tonight?”
@@ -358,9 +358,9 @@ Burke saluted and went out. There was the slight jingle of a chain, and the fron
 Then over the young man began to creep sensations in which there was no triumph, no pride, no self-congratulation. The blank-faced woman over whom Martin was crouching in the silent cottage seemed to rise up and point a thin accusing finger. Why had he done this thing? Her secret had been torn from her, and her life with it. What had she ever done to Derrick? His lips became dry at the thought, and he felt almost like a murderer himself. What was wrong with his philosophy? Upstairs was Jean waiting for him. He would go to her across the body of another woman.
 
 ===Chinese===
-"好的，德里克先生。十点半以前，我把手头的事务多半办完，就在那儿候着您，要是那个时间合适的话。今儿晚上，这儿还有什么要我效劳的吗？
+“好的，德里克先生。十点半以前，我把手头的事务多半办完，就在那儿候着您，要是那个时间合适的话。今儿晚上，这儿还有什么要我效劳的吗？”
 
-年轻人长长地舒了一口气。"如今再没有什么能出岔子的了，我要把咱们这位玉做的朋友——或者对头——先送回它该在的地方去。晚安，巡佐，我很高兴你的时运转过来了。
+年轻人长长地舒了一口气。“如今再没有什么能出岔子的了，我要把咱们这位玉做的朋友——或者对头——先送回它该在的地方去。晚安，巡佐，我很高兴你的时运转过来了。”
 
 伯克敬了个礼，走了出去。链条轻轻一响，前门关上了。德里克把橡木暗板推了回去。他不由自主地朝那幅肖像瞥了一眼。米莉森特似乎满意了。他如今已经报了仇。
 
@@ -376,7 +376,7 @@ He went upstairs and found Jean waiting for him in the hall. She had watched Blu
 
 他上了楼，见琴已在楼上的厅里等着他。她眼看着布伦特甩着一只胳膊，紧挨着巡佐，走进雾里没了影儿。他们曾在小屋前停留，伯克往里张了张，却没有进去。他看见了他料想会看见的东西。布伦特连看也没想看一眼。随后两人穿过白色的大门走远，被雾吞没了。琴知道，德里克这就要到她身边来了。
 
-"噢，亲爱的，"她说，"这样的事，谁做梦想得到呢？
+“噢，亲爱的，”她说，“这样的事，谁做梦想得到呢？”
 
 ===Original===
 He made no answer, for there was none, but the look on his face gave her a new throb of fear.
@@ -387,11 +387,11 @@ He made no answer, for there was none, but the look on his face gave her a new t
 ===Chinese===
 他没有回答，因为本就没有回答可言，可他脸上的神情，给了她一阵新的恐惧的悸动。
 
-"怎么了，杰克？
+“怎么了，杰克？”
 
-"我不知道，"他疲惫地说，"可要不是有你，我真要后悔做下这一切了。如今呢"——他做了个无可奈何的手势——"瞧瞧我干下了什么！
+“我不知道，”他疲惫地说，“可要不是有你，我真要后悔做下这一切了。如今呢”——他做了个无可奈何的手势——“瞧瞧我干下了什么！”
 
-"还出了别的事吗？"她怯怯地问。
+“还出了别的事吗？”她怯怯地问。
 
 ===Original===
 “No, there’s nothing more to happen now. I’m thinking of Perkins down in the cottage, and that it was I who sent her there. I wish I hadn’t. God, how I wish that!”
@@ -400,13 +400,13 @@ He made no answer, for there was none, but the look on his face gave her a new t
 “No, no”﻿—she was trembling with a great longing to comfort him﻿—“no one has. It was all written, and had to be. I am full of the horror of it, too, but you and all of us were only pawns. Perkins’s life was utterly unhappy, and her death, however terrible, can’t be more so. To me it all seems like some law.”
 
 ===Chinese===
-"没有，如今再不会有什么事了。我在想小屋里的珀金斯，想是我把她派到那儿去的。我但愿没有这么做。上帝啊，我多么但愿没有！
+“没有，如今再不会有什么事了。我在想小屋里的珀金斯，想是我把她派到那儿去的。我但愿没有这么做。上帝啊，我多么但愿没有！”
 
-"杰克，"她急急地说，"别那么想！亲爱的，别那么想！
+“杰克，”她急急地说，“别那么想！亲爱的，别那么想！”
 
-"我害死了一个女人。"他半是耳语地说。
+“我害死了一个女人。”他半是耳语地说。
 
-"不，不"——她满心想安慰他，自己也发着颤——"谁也没有害死谁。这一切都是写定了的，躲也躲不掉。我心里也满是恐惧，可你，还有我们大家，都不过是棋子罢了。珀金斯的一生全然是不幸的，她的死纵然可怕，也可怕不过她的生。在我看来，这一切就像某种法则。
+“不，不”——她满心想安慰他，自己也发着颤——“谁也没有害死谁。这一切都是写定了的，躲也躲不掉。我心里也满是恐惧，可你，还有我们大家，都不过是棋子罢了。珀金斯的一生全然是不幸的，她的死纵然可怕，也可怕不过她的生。在我看来，这一切就像某种法则。”
 
 ===Original===
 “What law?” he asked dully.
@@ -414,11 +414,11 @@ He made no answer, for there was none, but the look on his face gave her a new t
 “But if I had not acted as I have she would be alive now.”
 
 ===Chinese===
-"什么法则？"他木然地问。
+“什么法则？”他木然地问。
 
-"我说不清。她杀了我的父亲，这我们如今都知道了，可为什么，我们不知道。她自己也未必真知道，她为什么非死不可。你不是把她送上死路的。
+“我说不清。她杀了我的父亲，这我们如今都知道了，可为什么，我们不知道。她自己也未必真知道，她为什么非死不可。你不是把她送上死路的。”
 
-"可要是我没有这样做，她如今还活着。
+“可要是我没有这样做，她如今还活着。”
 
 ===Original===
 With that his arms went out, and he held her close. For a moment they clung like children, moved by some common and half-understood impulse. Surrounded by something, they knew not what, it was good to be like this and touch each other in the shadows of life. It brought Derrick a throb of divine comfort, strange and new. It was his turn to feel not so utterly alone.
@@ -427,7 +427,7 @@ With that his arms went out, and he held her close. For a moment they clung like
 ===Chinese===
 说着他伸出了双臂，把她紧紧搂住。有一会儿，他们像孩子一样相偎相依，被某种共同的、半懂不懂的冲动驱使着。他们被某种东西包围着——不知是什么——就这样相拥着，在人生的阴影里彼此触碰，实在是一种好。这给德里克带来一阵神圣的慰藉，新奇而陌生。这一回，轮到他觉出自己不再那么彻底地孤单了。
 
-"明天，还有往后呢？"她问。
+“明天，还有往后呢？”她问。
 
 ===Original===
 He told her, and what he had arranged with Burke.
@@ -436,4 +436,4 @@ He told her, and what he had arranged with Burke.
 ===Chinese===
 他告诉了她，也告诉了她自己与伯克的安排。
 
-"我真高兴。你想想这些年来马丁过的日子：不管怎样，他该是多么爱她；他那样一走了之，还背着嫌疑，只为救她，这得付出多大的代价。而这一切，都藏在他那张古怪而吓人的脸后面。断不会是他做下的什么事，杀死了她对他的爱。杰克，亲爱的，我只觉得怜悯，满心的、世上所有的怜悯，你也务必只这样想。那可怜的女人，绝不会想把这整整一生重活一遍的。还有，噢，这真让我但愿自己从此能体恤人、宽厚人，只要力所能及，对每一个人，永远如此！
+“我真高兴。你想想这些年来马丁过的日子：不管怎样，他该是多么爱她；他那样一走了之，还背着嫌疑，只为救她，这得付出多大的代价。而这一切，都藏在他那张古怪而吓人的脸后面。断不会是他做下的什么事，杀死了她对他的爱。杰克，亲爱的，我只觉得怜悯，满心的、世上所有的怜悯，你也务必只这样想。那可怜的女人，绝不会想把这整整一生重活一遍的。还有，噢，这真让我但愿自己从此能体恤人、宽厚人，只要力所能及，对每一个人，永远如此！”

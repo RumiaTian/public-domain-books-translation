@@ -120,9 +120,9 @@ Who's at the mercy now of Ababil."
 
 ===Chinese===
 终有一日，哭泣的哈迪勒（Hadil）的女儿们
-会对夜莺们说：“让我们
+会对夜莺们说：「让我们
 替人类兄弟向安拉申诉吧，
-他如今正落在阿巴比尔（Ababil）的掌心里。”
+他如今正落在阿巴比尔（Ababil）的掌心里。」
 
 ## XXXIV / 三十四
 

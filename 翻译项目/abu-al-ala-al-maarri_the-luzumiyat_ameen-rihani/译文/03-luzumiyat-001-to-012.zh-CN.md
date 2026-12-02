@@ -23,7 +23,7 @@ Of blond Illusion and its golden snare.
 ===Chinese===
 哦，我的同伴，夜美得非凡，
 比黎明与黄昏披戴的一切更美；
-也比金发的“幻妄”（Illusion）与其黄金罗网
+也比金发的「幻妄」（Illusion）与其黄金罗网
 所拥有的一切镀金时日更美。
 
 ## III[26] / 三[26]
@@ -122,7 +122,7 @@ And lo! we have the Cradle of the Grave.
 但无论是尘土、烈焰还是泡沫，安拉的
 巨剑总劈开这神秘生命天海的
 行星与波涛；看哪！
-我们便有了那“坟墓的摇篮”。
+我们便有了那「坟墓的摇篮」。
 
 ## X / 十
 
