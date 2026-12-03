@@ -20,7 +20,7 @@ And he made haste towards his hut, intending, like Narcissus, to enjoy his own b
 “Pah!” he said, “what pigs these peasants are! I wonder how they *can* live in this dirty sort of way!”
 
 ===Chinese===
-蒂博发觉自个儿竟穿上了这么一身叫人欢喜的行头，乐得心花怒放；那一股理所当然的虚荣心一起，他便迫不及待地想立刻瞧瞧，这身装扮配在自个儿脸上到底是何等模样。可这是黑灯瞎火的野地里，到哪儿去照镜子呢？他四下一望，瞧见离自家的小屋不过一箭之地。
+蒂博发觉自个儿竟穿上了这么一身叫人欢喜的行头，乐得心花怒放；在这种情形下自然而然生出一股虚荣心，他便迫不及待地想立刻瞧瞧，这身装扮配在自个儿脸上到底是何等模样。可这是黑灯瞎火的野地里，到哪儿去照镜子呢？他四下一望，瞧见离自家的小屋不过一箭之地。
 
 “啊！对啦！”他说，“再没有比这更便当的了，我那儿有面镜子呢。”
 
@@ -36,7 +36,7 @@ However, the candle was alight, which was the chief matter, and Thibault now too
 ===Chinese===
 好在蜡烛是点着了，这才是头等要紧的事。蒂博当下把镜子摘下来，端到烛光底下，对着镜子端详起自个儿来。目光才一触到镜中的影像，他便失声惊呼起来——他瞧见的已不再是他自个儿了，或者更准确地说，镜中人精神上仍是蒂博，身子上却已不是蒂博了。他的魂魄已经钻进了一个二十五六岁的俊俏少年的躯壳里，那少年生着一双蓝眼睛、两瓣桃花似的鲜嫩脸颊、红红的嘴唇、雪白的牙齿；一句话，他已钻进了沃帕丰男爵拉乌尔（the Baron Raoul de Vauparfond）的身体里。这一来，蒂博便记起自个儿挨了那一马鞭、又撞了那一马之后，在心头火起之际所发下的那个愿来。他那时许的愿是：但愿二十四个钟头里，他自家能做沃帕丰男爵，而沃帕丰男爵做蒂博。如今这桩原以为讲不通的怪事，便一下子讲通了——为什么那昏倒在大路上的人，穿着的是他的衣裳，顶着的是他的脸。
 
-“可有一桩事我不能忘，”他自言自语道，“那就是，我虽像是站在这儿，其实并不真在这儿，而是躺在外头那儿的，所以我得小心着些，这二十四个钟头里，我既冒冒失失地离开了自家，可不能让自家吃上什么无可挽回的亏。得了吧，沃帕丰先生，别这么娇气了；把这个可怜人抬进去，把他轻轻地搁在这张床上吧。”虽说凭着那一身贵族的 instinct，沃帕丰先生觉得这活计实在叫他作呕，蒂博却鼓起勇气，一把将自家的肉身抱了起来，从大路上抱到了床上。把这条肉身安顿妥当之后，他吹灭了蜡烛——生怕这另一个自家在转醒之前出什么差池；接着小心把门锁上，把钥匙藏进一个树洞里——他往常不愿随身带钥匙时，总把它搁在那儿。
+“可有一桩事我不能忘，”他自言自语道，“那就是，我虽像是站在这儿，其实并不真在这儿，而是躺在外头那儿的，所以我得小心着些，这二十四个钟头里，我既冒冒失失地离开了自家，可不能让自家吃上什么无可挽回的亏。得了吧，沃帕丰先生，别这么娇气了；把这个可怜人抬进去，把他轻轻地搁在这张床上吧。”虽说凭着那一身贵族的本能，沃帕丰先生觉得这活计实在叫他作呕，蒂博却鼓起勇气，一把将自家的肉身抱了起来，从大路上抱到了床上。把这条肉身安顿妥当之后，他吹灭了蜡烛——生怕这另一个自家在转醒之前出什么差池；接着小心把门锁上，把钥匙藏进一个树洞里——他往常不愿随身带钥匙时，总把它搁在那儿。
 
 ===Original===
 The next thing to do was to get hold of the horse’s bridle and mount into the saddle. Once there, Thibault had a preliminary moment of some uneasiness, for, having travelled more on foot than on horseback, he was not an accomplished rider, and he naturally feared that he might not be able to keep his seat when the horse began to move. But it seemed, that, while inheriting Raoul’s body, he also inherited his physical qualities, for the horse, being an intelligent beast, and perfectly conscious of the momentary want of assurance on the part of his rider, made an effort to throw him, whereupon Thibault instinctively gathered up the reins, pressed his knees against the horse’s sides, dug his spurs into them, and gave the animal two or three cuts of the whip, which brought it to order on the spot.
@@ -46,7 +46,7 @@ Thibault, perfectly unknown to himself, was a past master in horsemanship. This 
 ===Chinese===
 接下来要做的，便是抓住马笼头，翻身上了鞍子。一坐上去，蒂博心里先打了个小鼓，因为他往常赶路多是靠两条腿走路，骑马的时候少，算不得什么好骑手，自然生怕马一动起来，他便坐不稳当。可看样子，他既承继了拉乌尔的身子，便也承继了他那一身本事——原来那匹马是个灵性十足的畜生，察觉出骑马的人这一时三刻心里有点发虚，便存心要颠他下来；蒂博见状，不由自主地一收缰绳，两膝一夹马腹，马刺往里一扎，又赏了那畜生两三鞭，登时将它治得服服帖帖。
 
-蒂博自个儿全然不知，他竟已是一位精于骑术的大行家了。这一场与马的小小较量，更叫蒂博深切体味到自个儿这副"一分为二"的光景。论身子，他上上下下、彻头彻尾都是沃帕丰男爵拉乌尔；可论魂魄，他到底还是蒂博。如此说来，那位把身子借给他的少年老爷，其魂魄此刻正昏昏沉睡在那个不省人事的蒂博的躯壳里——也就是他留在小屋床上的那一个。
+蒂博自个儿全然不知，他竟已是一位精于骑术的大行家了。这一场与马的小小较量，更叫蒂博深切体味到自个儿这副“一分为二”的光景。论身子，他上上下下、彻头彻尾都是沃帕丰男爵拉乌尔；可论魂魄，他到底还是蒂博。如此说来，那位把身子借给他的少年老爷，其魂魄此刻正昏昏沉睡在那个不省人事的蒂博的躯壳里——也就是他留在小屋床上的那一个。
 
 ===Original===
 The division of substance and spirit between himself and the Baron, however, left him with a very vague idea of what he was going, or would have, to do. That he was going to Mont-Gobert in answer to the Countess’s letter, so much he knew. But what was in the letter? At what hour was he expected? How was he to gain admission to the Castle? Not one of these questions could he answer, and it only remained for him to discover what to do, step by step, as he proceeded. Suddenly it flashed across him that probably the Countess’s letter was somewhere on his person. He felt about his dress, and, sure enough, inside the side pocket of his coat was something, which by its shape, seemed to be the article he wanted. He stopped his horse, and putting his hand into his pocket, drew out a little scented leather case lined with white satin. In one side of the case were several letters, in the other only one; no doubt the latter would tell him what he wanted to know, if he could once get to read it. He was now only a short distance from the village of Fleury, and he galloped on hoping that he might find a house still lighted up. But villagers go to bed early, in those days even earlier than they do now, and Thibault went from one end of the street to the other without seeing a single light. At last, thinking he heard some kind of movement in the stables of an Inn, he called. A stable boy sallied out with a lantern, and Thibault, forgetting for the moment that he was a lord, said: “Friend, could you show me a light for a moment? You would be doing me a service.”
@@ -60,9 +60,7 @@ The division of substance and spirit between himself and the Baron, however, lef
 ===Chinese===
 然而，他与男爵这身子与魂魄的一分为二，叫他对自个儿要去干什么、该怎么干，心里头一片糊涂。他只知道，自个儿这是要上蒙-戈贝尔（Mont-Gobert）去，为的是回伯爵夫人那封信——这点他是明白的。可那信里写了些什么？约的是几时？他该怎样进那座城堡才好？这些问题他一个也答不上来，只可走一步看一步，边走边摸出门道来。忽然他心头一亮：说不定伯爵夫人那封信就在他身上哪个地方。他在衣裳上上下下摸了一遍，果不其然，外套侧面的口袋里有样东西，凭那形状，正像是他要找的物件。他勒住马，伸手进口袋一掏，摸出一只熏了香的小皮匣子，里子是白缎子的。匣子一面放着好几封信，另一面却只一封；不用说，只要他能读到这封信，它定能把他想知道的事告诉他。这会儿他离弗勒里（Fleury）村已没多远了，便策马飞奔过去，指望能撞见一户还亮着灯的人家。可庄稼人睡得早，那年头比现在睡得更早，蒂博从街头跑到街尾，一盏灯也没瞧见。末了，他以为听见一家客栈的马厩里有点响动，便高声叫唤起来。一个小马夫提着盏灯笼钻了出来，蒂博一时忘了自个儿如今是个老爷了，便道：“朋友，借个火使使成不成？这可就帮了我大忙了。”
 
-“就为这点子事，你把人家从被窝里叫起来？”小马夫粗声粗气地回道，“你可真是个好后生，你！”
-
-说罢便背过身去，正要钻回马厩，蒂博一看不对路，连忙提高嗓门喝道：
+“就为这点子事，你把人家从被窝里叫起来？”小马夫粗声粗气地回道，“你可真是个好后生，你！”说罢便背过身去，正要钻回马厩，蒂博一看不对路，连忙提高嗓门喝道：
 
 “听着，小子！把灯笼给我提过来借个火，不然我叫你尝尝我马鞭的滋味！”
 
@@ -164,9 +162,9 @@ Then the maid suddenly stood still a moment with her head bent, listening.
 
 “可谁来看着它呢？”
 
-“嗨，自然是克拉莫瓦西（Cramoisi）了，一向都是他管的。”
+“嗨，自然是克拉莫西（Cramoisi）了，一向都是他管的。”
 
-“啊，是了，没错，”蒂博说道，装出这些关节他都烂熟于胸的样子，“克拉莫瓦西会照看好它的。”
+“啊，是了，没错，”蒂博说道，装出这些关节他都烂熟于胸的样子，“克拉莫西会照看好它的。”
 
 “来呀，来呀，”侍女说道，“我们得赶紧才是，不然夫人又要怪我们在走廊里磨磨蹭蹭的了。”她说出这话——正好应了写给拉乌尔那封信里的一句——便笑了起来，露出一口珍珠似的皓齿；蒂博只觉得，比起钻进走廊里去，他倒宁可先在这园子里磨蹭一会儿。
 
@@ -176,13 +174,13 @@ Then the maid suddenly stood still a moment with her head bent, listening.
 
 “我好像听见一根树枝叫谁踩得嘎吱一响。”
 
-“多半吧，”蒂博说，“想必是克拉莫瓦西的脚。”
+“多半吧，”蒂博说，“想必是克拉莫西的脚。”
 
 “那您就更该当心着些才是……不管怎么说，在外头这儿。”
 
 “我不懂你的意思。”
 
-“您不知道克拉莫瓦西是我的未婚夫吗？”
+“您不知道克拉莫西是我的未婚夫吗？”
 
 ===Original===
 “Ah! to be sure! But when I am alone with you, my dear Rose, I always forget that.”
@@ -266,7 +264,7 @@ And drawing Thibault after her, she ran up the remaining stairs to the corridor,
 
 “我凭信仰起誓，”他说道，“今儿晚上我若叫蒂博，不叫拉乌尔，我便把你抱上阁楼去，才不在这儿二楼上就停下呢！”
 
-正在这时，只听得一扇门在铰链上"吱呀"一声开了。
+正在这时，只听得一扇门在铰链上“吱呀”一声开了。
 
 “快，快，先生！”侍女说道，“夫人等得不耐烦了。”
 

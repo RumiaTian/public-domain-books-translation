@@ -158,7 +158,7 @@ He fetched a light from the mantelpiece, and with trembling hand, held it to the
 
 可猛然间，他直起身子，两眼直瞪瞪地望着前方，头发根根倒竖，额上沁出一层冷汗。那可怖的真相开始在他心头浮起；伯爵夫人这一觉，睡的是今世的觉，还是永恒的长眠？
 
-他从壁炉台上取过一支烛火，用颤抖的手把它凑近这位神秘睡客的面庞。那张脸白得象象牙，两鬓隐隐透出纤细的青筋，嘴唇却仍旧红润。一滴灼热的粉色烛泪落在这张沉睡不动着的脸上；它没能唤醒伯爵夫人。
+他从壁炉台上取过一支烛火，用颤抖的手把它凑近这位神秘睡客的面庞。那张脸白得像象牙，两鬓隐隐透出纤细的青筋，嘴唇却仍旧红润。一滴灼热的粉色烛泪落在这张沉睡不动的脸上；它没能唤醒伯爵夫人。
 
 “啊！”蒂博叫道，“这是怎么回事？”他那只抖得拿不住的手，便把蜡烛搁到了床头小几上。
 
@@ -257,7 +257,7 @@ And as she spoke, she put the bottle to her mouth and drank the contents at a dr
 
 “是啦，莉赛特，”她说，“我就要把这瓶子里的东西喝下去。”
 
-“怎么，就只喝这个！”
+“怎么，就只喝这个！”莉赛特说。
 
 “这就够啦，莉赛特；因为我把它喝下去之后，便再也不需要什么了。”
 
@@ -358,7 +358,7 @@ The wolves now came in between the horses’ legs, and began caressing Thibault;
 The men could no longer control their horses, which were rearing and shying, and although going at a foot’s pace, were streaming with sweat.
 
 ===Chinese===
-那些狼听得主人一声令，齐齐发出一声悠长而同声相应嚎叫。那几匹马喘息着、战栗着，其中有一两匹直立起来。宪兵们极力安抚坐骑，又是拍抚，又是柔声哄劝。
+那些狼听得主人一声令，齐齐发出一声悠长而同声相应的嚎叫。那几匹马喘息着、战栗着，其中有一两匹直立起来。宪兵们极力安抚坐骑，又是拍抚，又是柔声哄劝。
 
 “这算不得什么，”蒂博说，“等你们瞧见每匹马上挂着两匹狼——一匹吊在马臀上，另一匹扑在马喉咙上——那才叫有热闹看呢。”
 

@@ -52,7 +52,7 @@ The Bishop pronounced sentence of excommunication against the former shoemaker. 
 At the same time, he could not but feel a secret delight, at the thought of the triumphant view-halloos in store for him, and of the fame which he could not fail to win among all sportsmen of repute. His passion for the chase, excited by the way in which his adversaries the wolves had so openly entered upon the struggle, became absolutely overpowering; he allowed neither respite nor repose; he took no sleep himself and ate his meals in the saddle. All night long he scoured the country in company with l’Eveillé and Engoulevent, who, in consideration of his marriage had been raised to the rank of pricker; and the dawn had no sooner appeared before he was again in the saddle, ready to start and chase the wolf until it was too dark to distinguish the hounds. But alas! all his knowledge of the art of Venery, all his courage, all his perseverance, were lost labour. He occasionally brought down some wretched cub, some miserable beast eaten with mange, some imprudent glutton which had so gorged itself with carnage that its breath would not hold out after an hour or two’s run; but the larger, well-grown wolves, with their thick dark coats, their muscles like steel springs and their long slender feet—not one of these lost a hair in the war that was being made upon them. Thanks to Thibault they met their enemies in arms on nearly equal ground.
 
 ===Chinese===
-主教对这位昔日的鞋匠宣布了绝罚的判决。然而韦兹领主（the Lord of Vez）对教会那雷霆之威究竟有多大效用，却不怎么信得过——除非再辅以一场调度得当的围猎。看到这么多血流成河，他颇为沮丧；而他身为猎狼大将（the Grand Master），自家牲口竟在他奉旨专门剿灭的狼口下吃了这么大的亏，这可把他的自尊伤得不轻。
+主教对这位昔日的鞋匠宣布了绝罚的判决。然而韦兹领主（the Lord of Vez）对教会那雷霆之威究竟有多大效用，却不怎么信得过——除非再辅以一场调度得当的围猎。看到这么多血流成河，他颇为沮丧；而他身为狼犬总管（the Grand Master），自家牲口竟在他奉旨专门剿灭的狼口下吃了这么大的亏，这可把他的自尊伤得不轻。
 
 可与此同时，一想到那等着他的、凯旋般的号角声，一想到他在一众有头有脸的猎人中必能赢下的赫赫声名，他心里又忍不住暗暗欢喜。他那嗜猎的狂热，被对手群狼如此公然开战的做派撩拨到了无以复加的地步；他不许人喘一口气、歇一刻脚；自己更是不眠不休，连饭都在马背上吃。他整夜整夜地带着勒韦耶（l’Eveillé）和昂古勒旺（Engoulevent）——昂古勒旺因已成婚的缘故，已被擢升为管犬役夫（pricker）——骑马巡游乡间；天一亮，他早已又跨上了马鞍，预备出发，要把那头狼追到天黑得连猎犬都分辨不清才肯罢休。只可惜！他所有的狩猎之术（the art of Venery）、所有的勇气、所有的坚韧，全都成了徒劳。他偶尔能撂倒一两头可怜的狼崽子，一两头被疥癣烂得不像样子的孱畜，或是哪头贪嘴冒失、吃得肚皮撑足了血肉，跑上一两个钟头便喘不上气的货色；至于那些个头大、长成了的壮狼——一身厚实的深色毛皮，筋肉如钢簧，四脚又长又细——在围剿它们这场仗里，没有一头掉过一根毛。多亏有蒂博在，它们几乎是武装齐备地、在近乎势均力敌的阵地上与来犯之敌相周旋。
 
@@ -66,7 +66,7 @@ As the Baron of Vez remained forever with his dogs, so did Thibault with his wol
 Again, the wolves in their turn followed the huntsmen; it was a pack hunting a pack; only the one hunted in silence, which made it far the more formidable of the two. Did a tired hound fall behind, or another get separated from the main body, it was seized and killed in an instant, and Engoulevent, whom we have had occasion to mention several times before and who had taken poor Marcotte’s place, having hastened one day to the help of one of his hounds that was uttering cries of distress, was himself attacked and only owed his life to the swiftness of his horse.
 
 ===Chinese===
-再者，这一回轮到狼群反过来追踪猎人了；这是一群在猎另一群；只不过被追的那一群是悄然无声地行动，这就使它远比对手更为可怕。只要有一只疲惫的猎犬落了后，或是有哪一只与大部队走散了，它便被瞬间扑倒、咬死。昂古勒旺——我们前面已有几次三番提到他，如今他接了可怜的马尔科特（Marcotte）的班——有一日急忙赶去救援自己一只正哀嚎呼救的猎犬，结果自己也遭到袭击，全靠他的马跑得飞快，这才保住了性命。
+再者，这一回轮到狼群反过来追踪猎人了；这是一群在猎另一群；只不过狼群这一边是悄然无声地捕猎，这就使它远比另一群更为可怕。只要有一只疲惫的猎犬落了后，或是有哪一只与大部队走散了，它便被瞬间扑倒、咬死。昂古勒旺——我们前面已有几次三番提到他，如今他接了可怜的马尔科特（Marcotte）的班——有一日急忙赶去救援自己一只正哀嚎呼救的猎犬，结果自己也遭到袭击，全靠他的马跑得飞快，这才保住了性命。
 
 ===Original===
 It was not long before the Baron’s pack was decimated; his best hounds were nearly dead with fatigue, and his more second-rate ones had perished by the wolves’ teeth. The stable was in no better condition than the kennel; Bayard was foundered, Tancred had sprained a tendon leaping over a ditch, and a strained fetlock had placed Valourous on the list of invalids. Sultan, luckier than his three companions had fallen honourably on the field of battle, having succumbed to a sixteen hours’ run under the weight of his gigantic master, who never for a moment lost courage notwithstanding the fact that the dead bodies of his finest and most faithful servitors lay heaped around him.
@@ -110,7 +110,7 @@ He ran to the spot whence the cry had come, and as he leaped from the underwood 
 “Ah! yes indeed, I know you, Thibault; and it is because I know who you are,” cried the young woman, “that I am afraid!”
 
 ===Chinese===
-他朝那呼救声传来的方向奔去，从矮树丛里一跃而出，跳进哈姆（Ham）附近那条幽深的林间小道——只见一个女人正和一头硕大无朋的狼搏斗，那狼已把她扑倒在地。蒂博说不上来为什么一看见这情形便如此激动，也说不上来为什么心跳得比平日更猛；他一个箭步冲上前去，一把掐住那畜生的喉咙，将它从受害者身上甩了出去，然后双臂将那女子抱起，抱到路边，把她安放在斜坡上。这时一缕月光破云而出，正落在他所救的那张脸上——蒂博一眼看出，这正是阿涅莱特。近处有一眼泉水，蒂博当初正是在这泉里照过自己，也正是在这里瞧见了头上第一根红发（red hair）；他奔过去，双手捧起水，泼到那女子脸上。阿涅莱特睁开眼睛，发出一声惊恐的喊叫，挣扎着想爬起来逃走。
+他朝那呼救声传来的方向奔去，从矮树丛里一跃而出，跳进阿姆（Ham）附近那条幽深的林间小道——只见一个女人正和一头硕大无朋的狼搏斗，那狼已把她扑倒在地。蒂博说不上来为什么一看见这情形便如此激动，也说不上来为什么心跳得比平日更猛；他一个箭步冲上前去，一把掐住那畜生的喉咙，将它从受害者身上甩了出去，然后双臂将那女子抱起，抱到路边，把她安放在斜坡上。这时一缕月光破云而出，正落在他所救的那张脸上——蒂博一眼看出，这正是阿涅莱特。近处有一眼泉水，蒂博当初正是在这泉里照过自己，也正是在这里瞧见了头上第一根红发（red hair）；他奔过去，双手捧起水，泼到那女子脸上。阿涅莱特睁开眼睛，发出一声惊恐的喊叫，挣扎着想爬起来逃走。
 
 “怎么！”狼之领主叫道，那口吻仿佛他还是当年那个鞋匠蒂博似的，“你认不出我了，阿涅莱特？”
 
@@ -340,7 +340,7 @@ On hearing these decisive words from Agnelette, Thibault again became fierce and
 
 “为什么呢，蒂博？”少妇问。
 
-“此刻这儿只有你我两个；天又这么黑，没有一个开化的汉子敢在这种时辰进森林里来；你要知道，国王在他自己的国土上，也不见得比我在这里更是主子。”
+“此刻这儿只有你我两个；天又这么黑，没有一个住在林外的汉子敢在这种时辰进森林里来；你要知道，国王在他自己的国土上，也不见得比我在这里更是主子。”
 
 “我不懂你的话，蒂博？”
 

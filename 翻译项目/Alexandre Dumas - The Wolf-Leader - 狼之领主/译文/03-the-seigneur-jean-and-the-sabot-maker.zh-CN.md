@@ -18,7 +18,7 @@ There was nothing therefore very surprising to him in the sight of the buck, yet
 “Saint Sabot!” he exclaimed—I should explain, that the festival of Saint Sabot is the wooden-shoe fête—“Saint Sabot! but that is a dainty morsel and would taste as fine, I warrant, as the chamois I ate at Vienne once at the grand banquet of the Jolly Shoemakers of Dauphiné. Lucky folk who can dine on the like every day. I tasted such once, it is now nearly four years ago, and my mouth waters now when I think of it. Oh! these lords! these lords! with their fresh meats and their old wines at every meal, while I have to be satisfied with potatoes to eat and water to drink from one week’s end to the other; and it is a chance if even on Sunday, I can feast myself with a lump of rusty bacon and an old cabbage, and a glass of *pignolet* fit to make my old goat stand on her head.”
 
 ===Chinese===
-“木鞋圣徒保佑！”他叫出声来——我得说明一句，木鞋圣徒节（the festival of Saint Sabot）便是木鞋匠人的守护节日——“木鞋圣徒保佑！这可真是块肥嫩的好肉，吃进嘴里保管跟我那回在维埃纳（Vienne）多菲内（Dauphiné）快活鞋匠公会的那场大宴上吃到的岩羚羊肉一般鲜美。那些有福之人，天天都能吃上这样的好东西。我也曾尝过一回那样的滋味，至今快有四年了，如今一想起来嘴里还直淌口水。噢！这些老爷！这些老爷！顿顿吃的是鲜肉，喝的是陈酿，我却只能从这礼拜末熬到下礼拜末，啃土豆、喝清水；就算是礼拜天，能啃上一块生了霉的咸肉、一颗老白菜，再灌上一杯酸得能让我那头老母羊拿大顶的 *pignolet* 粗酒，便得算是撞了大运了。”
+“木鞋圣徒保佑！”他叫出声来——我得说明一句，木鞋圣徒节（the festival of Saint Sabot）便是木鞋匠人的守护节日——“木鞋圣徒保佑！这可真是块肥嫩的好肉，吃进嘴里保管跟我那回在维埃纳（Vienne）多菲内（Dauphiné）快活鞋匠公会的那场大宴上吃到的岩羚羊肉一般鲜美。那些有福之人，天天都能吃上这样的好东西。我也曾尝过一回那样的滋味，至今快有四年了，如今一想起来嘴里还直淌口水。噢！这些老爷！这些老爷！顿顿吃的是鲜肉，喝的是陈酿，我却只能从这礼拜末熬到下礼拜末，啃土豆、喝清水；就算是礼拜天，能啃上一块生了霉的咸肉、一颗老白菜，再灌上一杯酸得能让我那头老母羊拿大顶的皮尼奥粗酒（*pignolet*），便得算是撞了大运了。”
 
 ===Original===
 It need scarcely be said, that as soon as Thibault began this monologue, the buck had turned and disappeared. Thibault had finished rounding his periods, and had just declaimed his peroration, when he heard himself roughly accosted in forcible terms:
@@ -270,7 +270,7 @@ At that moment he heard the dogs so near him, that he deemed it would be imprude
 ===Chinese===
 蒂博这双料的亵渎之辞刚一出口，那头雄鹿竟又折了回来，第四次擦着他身边经过，一闪身便钻进了灌木丛里，来得之快、之突兀，蒂博连举起野猪矛的工夫都没有。
 
-这时他听得猎犬的吠声已近在咫尺，心知再追下去未免太过冒失。他四下一望，瞧见一棵枝叶浓密的橡树，便把野猪矛往灌木丛里一丢，手脚并用攀上树干，藏到浓荫里去了。他有理由料定——而且理由十足——那鹿既然又跑到前头去了，围猎的人马不过循着它的踪迹从树下载过而已。那些猎犬尽管被猎物绕得团团转，却始终没丢了气味，眼下自然更不会丢。蒂博在枝桠间落座不过五分钟光景，先是猎犬们进了视野，继而是男爵——他虽已五十有五，冲在前头的劲头却像个二十岁的小伙子。还得补上一句：韦兹领主此刻那一腔怒火，我们就不必费笔墨去形容了。
+这时他听得猎犬的吠声已近在咫尺，心知再追下去未免太过冒失。他四下一望，瞧见一棵枝叶浓密的橡树，便把野猪矛往灌木丛里一丢，手脚并用攀上树干，藏到浓荫里去了。他有理由料定——而且理由十足——那鹿既然又跑到前头去了，围猎的人马不过循着它的踪迹从树下经过而已。那些猎犬尽管被猎物绕得团团转，却始终没丢了气味，眼下自然更不会丢。蒂博在枝桠间落座不过五分钟光景，先是猎犬们进了视野，继而是男爵——他虽已五十有五，冲在前头的劲头却像个二十岁的小伙子。还得补上一句：韦兹领主此刻那一腔怒火，我们就不必费笔墨去形容了。
 
 ===Original===
 To lose four hours over a wretched deer and still to be running behind it! Such a thing had never happened to him before.
@@ -302,7 +302,7 @@ Then Engoulevent, who had set his heart on a view-halloo being sounded for the a
 “Ten thousand devils!” he thundered.
 
 ===Chinese===
-蓦地，正当那一群猎犬齐声合吠、越叫越叫男爵听得受用，正从蒂博所栖身的那棵树下经过时，整群狗忽然齐刷刷地站住了脚，每一条狗的舌头都像中了定身法似的一下子哑了。马尔科特（Marcotte）奉主人之命下马去查看能不能寻见鹿的踪迹，几名管犬役夫也奔了过来，他们和马尔科特四处张望，却什么也没找着。
+蓦地，正当那一群猎犬齐声合吠、那叫声越发叫男爵听得受用，正从蒂博所栖身的那棵树下经过时，整群狗忽然齐刷刷地站住了脚，每一条狗的舌头都像中了定身法似的一下子哑了。马尔科特（Marcotte）奉主人之命下马去查看能不能寻见鹿的踪迹，几名管犬役夫也奔了过来，他们和马尔科特四处张望，却什么也没找着。
 
 这时，一心盼着能为自己所追踪到的那头畜生吹响一见猎物的号角的昂古勒旺（Engoulevent），也凑到众人一堆，跟着搜寻起来。众人正搜的搜、喊的喊、想法子哄狗起来，忽然之间，压过所有人声的，如同一阵暴风骤雨般，响起了男爵的嗓门。
 

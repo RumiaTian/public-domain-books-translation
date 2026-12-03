@@ -20,19 +20,19 @@
 "You begin to interest me with your 'case,'" he replied, and made himself comfortable to listen.
 
 ===Chinese===
-"究竟是什么让你觉得，这桩案子我能派上用场？"约翰·寂静医生问道，目光带着几分怀疑，望向对面椅子上那位瑞典女士。
+“究竟是什么让你觉得，这桩案子我能派上用场？”约翰·寂静医生问道，目光带着几分怀疑，望向对面椅子上那位瑞典女士。
 
-"你那颗富于同情的心，还有你对神秘学（occultism）的造诣——"
+“你那颗富于同情的心，还有你对神秘学（occultism）的造诣——”
 
-"哦，拜托——这个词可真要命！"他打断她，伸出一根手指，做了个不耐烦的手势。
+“哦，拜托——这个词可真要命！”他打断她，伸出一根手指，做了个不耐烦的手势。
 
-"那么好吧，"她笑道，"就说说你那了不起的透视力（clairvoyance），还有你那经过训练的、关于人格如何被解体、被摧毁的通灵知识——你这些年一直在实验的那些离奇研究——"
+“那么好吧，”她笑道，“就说说你那了不起的透视力（clairvoyance），还有你那经过训练的、关于人格如何被解体、被摧毁的通灵知识——你这些年一直在实验的那些离奇研究——”
 
-"若不过是多重人格的病症，那我实在只能告退了。"医生又急忙打断，眼中一副厌烦的神气。
+“若不过是多重人格的病症，那我实在只能告退了。”医生又急忙打断，眼中一副厌烦的神气。
 
-"不是那种病；好了，正经些吧，我需要你的帮助，"她说；"万一我措辞拙劣，你得包涵我的无知。这桩案子我知道你会有兴趣，旁人谁也处理不了。说真的，寻常的专业医生根本无从下手，因为我不知道有什么疗法、什么药，能让人找回丢失了的幽默感！"
+“不是那种病；好了，正经些吧，我需要你的帮助，”她说；“万一我措辞拙劣，你得包涵我的无知。这桩案子我知道你会有兴趣，旁人谁也处理不了。说真的，寻常的专业医生根本无从下手，因为我不知道有什么疗法、什么药，能让人找回丢失了的幽默感！”
 
-"你这桩'案子'倒让我来了兴致。"他答道，舒舒服服地坐好听她说。
+“你这桩‘案子’倒让我来了兴致。”他答道，舒舒服服地坐好听她说。
 
 ===Original===
 Mrs. Sivendson drew a sigh of contentment as she watched him go to the tube and heard him tell the servant he was not to be disturbed.
@@ -44,7 +44,7 @@ Her friend shook his head and smiled as he drew his chair up to a convenient pos
 ===Chinese===
 西文森夫人满意地舒了口气，看着他走到通话管前，吩咐仆人不得让任何人打扰。
 
-"我相信你已经看透我的心思了，"她说；"你对旁人脑子里在想什么，那种直觉式的了悟，简直令人毛骨悚然。"
+“我相信你已经看透我的心思了，”她说；“你对旁人脑子里在想什么，那种直觉式的了悟，简直令人毛骨悚然。”
 
 她这位朋友摇摇头，笑了笑，把椅子拉到一个合适的位置，专心致志地准备倾听。他闭上了眼睛——每当他想要汲取一段也许词不达意的讲述背后真正的含义时，他总这样做；因为他发现，用这个法子更容易让自己与那些支离破碎的话语背后活生生的思想取得共鸣。
 
@@ -58,13 +58,13 @@ But there was another side to his personality and practice, and one with which w
 In order to grapple with cases of this peculiar kind, he had submitted himself to a long and severe training, at once physical, mental, and spiritual. What precisely this training had been, or where undergone, no one seemed to know—for he never spoke of it, as, indeed, he betrayed no single other characteristic of the charlatan—but the fact that it had involved a total disappearance from the world for five years, and that after he returned and began his singular practice no one ever dreamed of applying to him the so easily acquired epithet of quack, spoke much for the seriousness of his strange quest and also for the genuineness of his attainments.
 
 ===Chinese===
-在朋友们眼中，约翰·寂静是个怪人，因为他阴差阳错地发了财，却又自甘——做个医生。一个有独立财力的人竟肯把时间花在行医上，而且主要医治那些付不起钱的穷人，这实在超乎他们的理解。一颗灵魂生来的高贵，竟以至助那些无力自助之人为第一心愿，这反倒令他们困惑。困惑过后，便是恼怒，于是——令他大为满意的是——他们便由他自便了。
+在朋友们眼中，约翰·寂静是个怪人，因为他阴差阳错地发了财，却又自甘——做个医生。一个有独立财力的人竟肯把时间花在行医上，而且主要医治那些付不起钱的穷人，这实在超乎他们的理解。一颗灵魂生来的高贵，竟把帮助那些无力自助之人当作第一心愿，这反倒令他们困惑。困惑过后，便是恼怒，于是——令他大为满意的是——他们便由他自便了。
 
-然而在医生之中，寂静医生是个自由人，既无诊室，也无账房，更无那副专业人士的派头。他不收诊金，骨子里是个真正的慈善家；但同时也无损于同行，因为他只接那些无利可图的病例，以及出于某种特殊缘由令他感兴趣的病例。他的道理是：富人付得起钱，极贫困的人可以求助于有组织的慈善机构，但有一大批收入微薄、自尊自重的劳动者——其中不乏从事艺术的人——出不起一周舒适生活的代价，却只换来一句"去旅行吧"。他所想帮助的，正是这些人：那些常常需要特别的、耐心的钻研的病例——这些东西没有一个医生能为了一几尼（guinea，英国旧金币，合二十一先令）而给予，也没有人会做梦指望他给予。
+然而在医生之中，寂静医生是个自由人，既无诊室，也无账房，更无那副专业人士的派头。他不收诊金，骨子里是个真正的慈善家；但同时也无损于同行，因为他只接那些无利可图的病例，以及出于某种特殊缘由令他感兴趣的病例。他的道理是：富人付得起钱，极贫困的人可以求助于有组织的慈善机构，但有一大批收入微薄、自尊自重的劳动者——其中不乏从事艺术的人——出不起一周舒适生活的代价，却只换来一句“去旅行吧”。他所想帮助的，正是这些人：那些常常需要特别的、耐心的钻研的病例——这些东西没有一个医生能为了一几尼（guinea，英国旧金币，合二十一先令）而给予，也没有人会做梦指望他给予。
 
-然而他的人格和行医还有另一面，也是我们现在更要直接关注的；因为格外吸引他的那些病例绝非寻常，而是那种难以捉摸、无从把握、棘手异常、最好用"心灵病患"来形容的性质；虽说他自己最不愿认可这个头衔，但无可置疑的是，人们或多或少已普遍称他为"灵异医生"了。
+然而他的人格和行医还有另一面，也是我们现在更要直接关注的；因为格外吸引他的那些病例绝非寻常，而是那种难以捉摸、无从把握、棘手异常、最好用“心灵病患”来形容的性质；虽说他自己最不愿认可这个头衔，但无可置疑的是，人们或多或少已普遍称他为“灵异医生”了。
 
-为了对付这种特殊的病例，他曾让自己接受过一场漫长而严酷的训练，身、心、灵三者兼修。这训练究竟具体是什么、又是在何处完成的，似乎无人知晓——因为他从不提起，一如他不流露半点江湖骗子的气息——但这一训练意味着他从世上整整消失了五年，而当他归来、开始他那异乎寻常的行医之后，再没有人会梦想到把"庸医"这顶轻易到手的帽子扣到他头上——这两点足以说明他这场古怪求索的分量，也足以说明他所获的真才实学货真价实。
+为了对付这种特殊的病例，他曾让自己接受过一场漫长而严酷的训练，身、心、灵三者兼修。这训练究竟具体是什么、又是在何处完成的，似乎无人知晓——因为他从不提起，一如他不流露半点江湖骗子的气息——但这一训练意味着他从世上整整消失了五年，而当他归来、开始他那异乎寻常的行医之后，再没有人会梦想到把“庸医”这顶轻易到手的帽子扣到他头上——这两点足以说明他这场古怪求索的分量，也足以说明他所获的真才实学货真价实。
 
 ===Original===
 For the modern psychical researcher he felt the calm tolerance of the "man who knows." There was a trace of pity in his voice—contempt he never showed—when he spoke of their methods.
@@ -84,21 +84,21 @@ And the words were significant of the methods of this remarkable man, the keynot
 "Learn how to *think*," he would have expressed it, "and you have learned to tap power at its source."
 
 ===Chinese===
-对于现代的心灵研究者，他怀着一种"知情者"才有的平静的宽容。他提起他们的方法时，语调里有一丝怜悯——轻蔑，他从不流露。
+对于现代的心灵研究者，他怀着一种“知情者”才有的平静的宽容。他提起他们的方法时，语调里有一丝怜悯——轻蔑，他从不流露。
 
-"这种对结果进行分门别类的工作，说得再好也是毫无灵气的活计，"有一回他对我说——那时我已做了他多年的机要助手。"它走不到任何地方，再过一百年也走不到任何地方。这无异于在一个颇为危险的玩具上，拿错了那一头在玩。远为上策的，是去审视那些因，而后那些果自然各归其位、自行现身。因为源头是可以触及的，向一切有勇气去过那种生活——唯有那种生活才能使切实的调查成为安全而可能——的人敞开。"
+“这种对结果进行分门别类的工作，说得再好也是毫无灵气的活计，”有一回他对我说——那时我已做了他多年的机要助手。“它走不到任何地方，再过一百年也走不到任何地方。这无异于在一个颇为危险的玩具上，拿错了那一头在玩。远为上策的，是去审视那些因，而后那些果自然各归其位、自行现身。因为源头是可以触及的，向一切有勇气去过那种生活——唯有那种生活才能使切实的调查成为安全而可能——的人敞开。”
 
 关于透视力这桩事，他的态度也分外清醒明达，因为他深知真正的透视力何其罕见，而世人通常所说的透视力，不过是一种善于在心中构图的敏锐能力罢了。
 
-"它意味着感受力略微增强了一点，仅此而已，"他常说。"真正的透视者痛恨自己的能力，深知它给人生平添了一种新的恐怖，其性质近乎一种病患。你会发现，这才是永恒不移的真正试金石。"
+“它意味着感受力略微增强了一点，仅此而已，”他常说。“真正的透视者痛恨自己的能力，深知它给人生平添了一种新的恐怖，其性质近乎一种病患。你会发现，这才是永恒不移的真正试金石。”
 
 正因如此，约翰·寂静这位修为非凡的医生，才能在纯粹的歇斯底里式妄想与那种需要他施展特殊本领的心灵病患之间，了然于胸地甄选他的病例。他从来无须借助占卜那些廉价的玄虚；因为，我曾听他在解开某个格外棘手的难题之后说道——
 
-"种种占卜之法，从泥土占卜到茶叶占卜，不过是种种遮蔽外在视觉的法子，好让内在的视觉得以睁开。一旦掌握了窍门，什么法子都用不着了。"
+“种种占卜之法，从泥土占卜到茶叶占卜，不过是种种遮蔽外在视觉的法子，好让内在的视觉得以睁开。一旦掌握了窍门，什么法子都用不着了。”
 
 这番话正是此非凡之人行事之法的写照，而他力量的基调，或许首先在于这一认知：思想能于远方发生作用；其次，思想具有动力，能成就物质的后果。
 
-他大概会这样来表达："学会了如何*思想*，你便学会了在源头处汲取力量。"
+他大概会这样来表达：“学会了如何*思想*，你便学会了在源头处汲取力量。”
 
 ===Original===
 To look at—he was now past forty—he was sparely built, with speaking brown eyes in which shone the light of knowledge and self-confidence, while at the same time they made one think of that wondrous gentleness seen most often in the eyes of animals. A close beard concealed the mouth without disguising the grim determination of lips and jaw, and the face somehow conveyed an impression of transparency, almost of light, so delicately were the features refined away. On the fine forehead was that indefinable touch of peace that comes from identifying the mind with what is permanent in the soul, and letting the impermanent slip by without power to wound or distress; while, from his manner—so gentle, quiet, sympathetic—few could have guessed the strength of purpose that burned within like a great flame.
@@ -122,19 +122,19 @@ She turned round sharply on the edge of her chair and looked him in the face, lo
 "I don't know what you mean by his 'psychical region,'" said the doctor, with a smile; "though I suppose you wish me to understand that his spiritual, and not his mental, processes are affected. Anyhow, try and tell me briefly and pointedly what you know about the man, his symptoms, his need for help, my peculiar help, that is, and all that seems vital in the case. I promise to listen devotedly."
 
 ===Chinese===
-"我想我该把它描述成一桩心灵病例，"那位瑞典女士接着说，显然在竭力明智地表达自己，"也正是你喜欢的那种。我是说，一桩病因深藏在某种心灵苦痛之中的病例，而且——"
+“我想我该把它描述成一桩心灵病例，”那位瑞典女士接着说，显然在竭力明智地表达自己，“也正是你喜欢的那种。我是说，一桩病因深藏在某种心灵苦痛之中的病例，而且——”
 
-"可是请先说症状，我亲爱的瑞典姑娘（Svenska），"他打断她，举止间带着一种奇异地令人无法抗拒的郑重，"推论留到后头。"
+“可是请先说症状，我亲爱的瑞典姑娘（Svenska），”他打断她，举止间带着一种奇异地令人无法抗拒的郑重，“推论留到后头。”
 
 她在椅子边上猛地转过身来，直视着他的脸，压低了声音，好不让自己的情绪过于外露。
 
-"依我看，症状只有一个，"她压低声音半耳语般地说，仿佛在讲一桩令人不快的事——"恐惧——纯粹的恐惧。"
+“依我看，症状只有一个，”她压低声音半耳语般地说，仿佛在讲一桩令人不快的事——“恐惧——纯粹的恐惧。”
 
-"肉体上的恐惧？"
+“肉体上的恐惧？”
 
-"我想不是；可这我怎说得准？我想是心灵层面的恐惧。那不是寻常的妄想；这人神志完全清醒；可他活在一种对某样东西的极度恐惧之中——"
+“我想不是；可这我怎说得准？我想是心灵层面的恐惧。那不是寻常的妄想；这人神志完全清醒；可他活在一种对某样东西的极度恐惧之中——”
 
-"我不大明白你所说的他的'心灵层面'指什么，"医生微笑着说；"不过我猜你是想让我明白，受创的是他心灵层面、而非精神层面的运作。无论如何，尽量简明扼要地告诉我你所知道的关于这人的一切——他的症状、他对救助的需要、尤其是对我这种特殊救助的需要、以及这桩案子里一切至关重要的东西。我保证用心倾听。"
+“我不大明白你所说的他的‘心灵层面’指什么，”医生微笑着说；“不过我猜你是想让我明白，受创的是他心灵层面、而非精神层面的运作。无论如何，尽量简明扼要地告诉我你所知道的关于这人的一切——他的症状、他对救助的需要、尤其是对我这种特殊救助的需要、以及这桩案子里一切至关重要的东西。我保证用心倾听。”
 
 ===Original===
 "I am trying," she continued earnestly, "but must do so in my own words and trust to your intelligence to disentangle as I go along. He is a young author, and lives in a tiny house off Putney Heath somewhere. He writes humorous stories—quite a genre of his own: Pender—you must have heard the name—Felix Pender? Oh, the man had a great gift, and married on the strength of it; his future seemed assured. I say 'had,' for quite suddenly his talent utterly failed him. Worse, it became transformed into its opposite. He can no longer write a line in the old way that was bringing him success—"
@@ -156,23 +156,23 @@ Again Mrs. Sivendson hesitated for the appropriate word.
 "I wish I knew. All I can say is that he is haunted, and temporarily his sense of humour is shrouded—gone—replaced by something dreadful that writes other things. Unless something competent is done, he will simply starve to death. Yet he is afraid to go to a doctor for fear of being pronounced insane; and, anyhow, a man can hardly ask a doctor to take a guinea to restore a vanished sense of humour, can he?"
 
 ===Chinese===
-"我在尽力，"她恳切地接着说，"可我只能用自己的话来说，指望你的智慧能在我说的时候理出头绪。他是个年轻的作家，住在帕特尼荒原附近某处的一所小房子里。他写幽默故事——自成一派：彭德尔——你一定听过这名字——费利克斯·彭德尔？哦，这人天赋极高，凭这天赋成了家；他的前程似乎已万无一失。我说'天赋极高'，用的是过去式，因为他的才华忽然之间彻底弃他而去了。更糟的是，那才华转化成了它的反面。他再也写不出一行从前那种正在为他带来成功的东西了——"
+“我在尽力，”她恳切地接着说，“可我只能用自己的话来说，指望你的智慧能在我说的时候理出头绪。他是个年轻的作家，住在帕特尼荒原附近某处的一所小房子里。他写幽默故事——自成一派：彭德尔——你一定听过这名字——费利克斯·彭德尔？哦，这人天赋极高，凭这天赋成了家；他的前程似乎已万无一失。我说‘天赋极高’，用的是过去式，因为他的才华忽然之间彻底弃他而去了。更糟的是，那才华转化成了它的反面。他再也写不出一行从前那种正在为他带来成功的东西了——”
 
 寂静医生睁开眼看了她一秒。
 
-"这么说，他还在写？那股力量并没有消失？"他简短地问，随即又闭上眼倾听。
+“这么说，他还在写？那股力量并没有消失？”他简短地问，随即又闭上眼倾听。
 
-"他拼命地写，"她接着说，"却什么也写不出来"——她迟疑了一下——"什么他用得上、卖得掉的东西都写不出来。他的收入实际上已经断了，靠写书评和零杂活勉强糊口——有些活儿零碎得很。可我确信，他的才华并非真的永远抛弃了他，只是暂时——"
+“他拼命地写，”她接着说，“却什么也写不出来”——她迟疑了一下——“什么他用得上、卖得掉的东西都写不出来。他的收入实际上已经断了，靠写书评和零杂活勉强糊口——有些活儿零碎得很。可我确信，他的才华并非真的永远抛弃了他，只是暂时——”
 
 西文森夫人又一次为了找个贴切的词而踌躇。
 
-"暂且搁置了。"他不睁眼地提示道。
+“暂且搁置了。”他不睁眼地提示道。
 
-"被遮蔽了，"她掂量了一下这个词，接着说，"只是被别的什么东西遮蔽了——"
+“被遮蔽了，”她掂量了一下这个词，接着说，“只是被别的什么东西遮蔽了——”
 
-"被别的什么人？"
+“被别的什么人？”
 
-"我要是知道就好了。我只能说，他被什么东西缠上了，他的幽默感暂时被笼罩——没了——被某种可怕的东西取代，那东西写出的全是另一路文字。若不有所作为，他简直只有饿死。可他又不敢去看医生，怕被诊断为疯子；再说了，一个人总不好请医生收下一个几尼、来帮他找回消失了的幽默感吧，你说是不是？"
+“我要是知道就好了。我只能说，他被什么东西缠上了，他的幽默感暂时被笼罩——没了——被某种可怕的东西取代，那东西写出的全是另一路文字。若不有所作为，他简直只有饿死。可他又不敢去看医生，怕被诊断为疯子；再说了，一个人总不好请医生收下一个几尼、来帮他找回消失了的幽默感吧，你说是不是？”
 
 ===Original===
 "Has he tried anyone at all—?"
@@ -190,19 +190,19 @@ John Silence stopped her tirade with a gesture.
 "Not in the least. She is devoted; a woman very well educated, though without being really intelligent, and with so little sense of humour herself that she always laughs at the wrong places. But she has nothing to do with the cause of his distress; and, indeed, has chiefly guessed it from observing him, rather than from what little he has told her. And he, you know, is a really lovable fellow, hardworking, patient—altogether worth saving."
 
 ===Chinese===
-"他到底有没有试过找什么人——？"
+“他到底有没有试过找什么人——？”
 
-"还没找过医生。他找过几个牧师和宗教人士；可他们懂得太少，又太缺乏有见识的同情。他们大多数人都在忙着在自己那小小的基座上保持平衡——"
+“还没找过医生。他找过几个牧师和宗教人士；可他们懂得太少，又太缺乏有见识的同情。他们大多数人都在忙着在自己那小小的基座上保持平衡——”
 
 约翰·寂静一个手势止住了她的滔滔不绝。
 
-"你怎么会对他知道得这么多？"他温和地问。
+“你怎么会对他知道得这么多？”他温和地问。
 
-"我同彭德尔夫人很熟——在她嫁给他之前我就认识她——"
+“我同彭德尔夫人很熟——在她嫁给他之前我就认识她——”
 
-"那么，她或许是病因？"
+“那么，她或许是病因？”
 
-"丝毫不沾边。她对他一心一意；是个受过良好教育的女人，虽算不上真正聪明，而且自己实在没什么幽默感，总在最不该笑的地方发笑。可他的苦痛与她毫无干系；说真的，她主要是从观察他来揣测的，而不是凭他告诉她的那一点点。而他，你可知道，是个实在可爱的人，勤恳、耐心——无论如何值得救一救。"
+“丝毫不沾边。她对他一心一意；是个受过良好教育的女人，虽算不上真正聪明，而且自己实在没什么幽默感，总在最不该笑的地方发笑。可他的苦痛与她毫无干系；说真的，她主要是从观察他来揣测的，而不是凭他告诉她的那一点点。而他，你可知道，是个实在可爱的人，勤恳、耐心——无论如何值得救一救。”
 
 ===Original===
 Dr. Silence opened his eyes and went over to ring for tea. He did not know very much more about the case of the humorist than when he first sat down to listen; but he realised that no amount of words from his Swedish friend would help to reveal the real facts. A personal interview with the author himself could alone do that.
@@ -216,11 +216,11 @@ And, as a result of this conversation, and a little more he had gathered by mean
 ===Chinese===
 寂静医生睁开眼，走过去按铃要茶。关于这位幽默作家的案子，他所知的并不比刚坐下听时多多少；但他明白，这位瑞典朋友再怎么说也无助于揭开真相。唯有与作家本人面谈，才能做到这一点。
 
-"所有的幽默家都值得救，"她倒茶时他微笑着说。"在这般辛苦的年头，我们一个也丢不起。一有机会我就去看你的朋友。"
+“所有的幽默家都值得救，”她倒茶时他微笑着说。“在这般辛苦的年头，我们一个也丢不起。一有机会我就去看你的朋友。”
 
 她千恩万谢，言辞恳切而繁复，而他则煞费苦心，此后的谈话被他牢牢地钉在了茶壶上。
 
-于是，因了这番谈话，又加上一些他以只有他自己和秘书才知晓的法子搜集来的消息，几天后一个下午，他驾着汽车一路飞驰上了帕特尼山，去与费利克斯·彭德尔——那位幽默作家——作第一次会面。这位作家是某种神秘病症的受害者，病在他的"心灵层面"，那病症抹去了他的喜剧感，威胁着要毁掉他的生活、摧毁他的才华。而他想要相助的心愿，其强烈程度大概与想要了解和探究的心愿不相上下。
+于是，因了这番谈话，又加上一些他以只有他自己和秘书才知晓的法子搜集来的消息，几天后一个下午，他驾着汽车一路飞驰上了帕特尼山，去与费利克斯·彭德尔——那位幽默作家——作第一次会面。这位作家是某种神秘病症的受害者，病在他的“心灵层面”，那病症抹去了他的喜剧感，威胁着要毁掉他的生活、摧毁他的才华。而他想要相助的心愿，其强烈程度大概与想要了解和探究的心愿不相上下。
 ===Original===
 The motor stopped with a deep purring sound, as though a great black panther lay concealed within its hood, and the doctor—the "psychic doctor," as he was sometimes called—stepped out through the gathering fog, and walked across the tiny garden that held a blackened fir tree and a stunted laurel shrubbery. The house was very small, and it was some time before anyone answered the bell. Then, suddenly, a light appeared in the hall, and he saw a pretty little woman standing on the top step begging him to come in. She was dressed in grey, and the gaslight fell on a mass of deliberately brushed light hair. Stuffed, dusty birds, and a shabby array of African spears, hung on the wall behind her. A hat-rack, with a bronze plate full of very large cards, led his eye swiftly to a dark staircase beyond. Mrs. Pender had round eyes like a child's, and she greeted him with an effusiveness that barely concealed her emotion, yet strove to appear naturally cordial. Evidently she had been looking out for his arrival, and had outrun the servant girl. She was a little breathless.
 
@@ -229,11 +229,11 @@ The motor stopped with a deep purring sound, as though a great black panther lay
 "Good evening, Mrs. Pender," he said, with a quiet smile that won confidence, yet deprecated unnecessary words, "the fog delayed me a little. I am glad to see you."
 
 ===Chinese===
-汽车停下来，发出一阵深沉的呼噜声，仿佛引擎罩下藏着一头巨大的黑豹。那位医生——那位"灵异医生"，如人们有时所称——从渐浓的雾中走出来，穿过那片小小的花园，园里有一棵焦黑的冷杉和一片矮壮的月桂丛。屋子很小，按了半天门铃才有人应。忽然，门厅里亮起一盏灯，他看见一位娇小漂亮的女人站在最高一级台阶上请他进去。她穿一身灰色，煤气灯的光落在她那一头刻意梳得蓬松的浅色头发上。她身后的墙上挂着几只落满灰尘的鸟类标本和一排寒酸的非洲长矛。一个帽架，上面钉着一块铜牌、插满了硕大的名片，引着他的目光迅速掠向其后一道幽暗的楼梯。彭德尔夫人长着一双孩子般圆圆的眼睛，她迎接他的热切几乎掩饰不住内心的激动，却又竭力显得自然而诚恳。显然她一直在盼着他的到来，抢在女仆前头跑了出来。她有些微微喘息。
+汽车停下来，发出一阵深沉的呼噜声，仿佛引擎罩下藏着一头巨大的黑豹。那位医生——那位“灵异医生”，如人们有时所称——从渐浓的雾中走出来，穿过那片小小的花园，园里有一棵焦黑的冷杉和一片矮壮的月桂丛。屋子很小，按了半天门铃才有人应。忽然，门厅里亮起一盏灯，他看见一位娇小漂亮的女人站在最高一级台阶上请他进去。她穿一身灰色，煤气灯的光落在她那一头刻意梳得蓬松的浅色头发上。她身后的墙上挂着几只落满灰尘的鸟类标本和一排寒酸的非洲长矛。一个帽架，上面钉着一块铜牌、插满了硕大的名片，引着他的目光迅速掠向其后一道幽暗的楼梯。彭德尔夫人长着一双孩子般圆圆的眼睛，她迎接他的热切几乎掩饰不住内心的激动，却又竭力显得自然而诚恳。显然她一直在盼着他的到来，抢在女仆前头跑了出来。她有些微微喘息。
 
-"希望您没等太久——我想您能来真是*太*好了——"她开了口，可一在煤气灯下看见他的脸，便戛然而止。寂静医生的神情里有一种东西，不鼓励人泛泛地说客套话。此刻他若不是一个认真的人，这世上便没有认真的人了。
+“希望您没等太久——我想您能来真是*太*好了——”她开了口，可一在煤气灯下看见他的脸，便戛然而止。寂静医生的神情里有一种东西，不鼓励人泛泛地说客套话。此刻他若不是一个认真的人，这世上便没有认真的人了。
 
-"晚上好，彭德尔夫人，"他说，带着一个沉静的微笑，那微笑既赢得了信任，又谢绝了多余的话，"雾让我耽搁了一会儿。很高兴见到您。"
+“晚上好，彭德尔夫人，”他说，带着一个沉静的微笑，那微笑既赢得了信任，又谢绝了多余的话，“雾让我耽搁了一会儿。很高兴见到您。”
 
 ===Original===
 They went into a dingy sitting room at the back of the house, neatly furnished but depressing. Books stood in a row upon the mantelpiece. The fire had evidently just been lit. It smoked in great puffs into the room.
@@ -257,19 +257,19 @@ Her voice trembled as she thanked him, and when he came and took a chair close b
 ===Chinese===
 他们走进屋后一间昏暗的起居室，陈设整洁却令人压抑。壁炉架上立着一排书。炉火显然才刚生起来，正一阵阵地往屋里冒着浓烟。
 
-"西文森夫人说她觉得您也许能来，"那小女人又试探着开口，讨人喜欢地仰头望着他的脸，一举一动都透着焦虑与急切。"可我几乎不敢相信。您能来真是太好了。我丈夫的情形如此特殊，以至于——唉，您知道的，我十分确信任何一位*寻常*医生都会立刻说——疯人院——"
+“西文森夫人说她觉得您也许能来，”那小女人又试探着开口，讨人喜欢地仰头望着他的脸，一举一动都透着焦虑与急切。“可我几乎不敢相信。您能来真是太好了。我丈夫的情形如此特殊，以至于——唉，您知道的，我十分确信任何一位*寻常*医生都会立刻说——疯人院——”
 
-"这么说，他不在家？"寂静医生温和地问。
+“这么说，他不在家？”寂静医生温和地问。
 
-"在疯人院？"她倒抽一口气。"天哪，不——还没呢！"
+“在疯人院？”她倒抽一口气。“天哪，不——还没呢！”
 
-"我是说，在家不在。"他笑了。
+“我是说，在家不在。”他笑了。
 
 她长长地叹了口气。
 
-"他随时都会回来，"她答道，见他笑了，显然松了口气；"可实情是，我们没料到您来得这么早——我是说，我丈夫几乎以为您根本不会来。"
+“他随时都会回来，”她答道，见他笑了，显然松了口气；“可实情是，我们没料到您来得这么早——我是说，我丈夫几乎以为您根本不会来。”
 
-"凡是我真正被需要、又能帮上忙的时候，我总是乐于前往的，"他赶忙说；"而且，您丈夫不在家，也许反倒正好，因为现在只有我们俩，您可以跟我说说他遇到的难处。到目前为止，您知道，我听到的还很少。"
+“凡是我真正被需要、又能帮上忙的时候，我总是乐于前往的，”他赶忙说；“而且，您丈夫不在家，也许反倒正好，因为现在只有我们俩，您可以跟我说说他遇到的难处。到目前为止，您知道，我听到的还很少。”
 
 她道谢时声音发颤，等他走过来在她身旁坐下时，她竟然一时不知从何说起。
 
@@ -293,23 +293,23 @@ Her voice trembled as she thanked him, and when he came and took a chair close b
 "Very small things, but significant it seemed to me. He changed his workroom from the library, as we call it, to the sitting room. He said all his characters became wrong and terrible in the library; they altered, so that he felt like writing tragedies—vile, debased tragedies, the tragedies of broken souls. But now he says the same of the sitting room, and he's gone back to the library."
 
 ===Chinese===
-"头一件事，"她怯怯地开了口，随即又在一阵紧张而语无伦次的话语中接下去，"您真的来了，他会高兴坏了的，因为他说过，您是他唯一愿意意见的人——我是说，唯一的医生。当然啦，他不知道我有多害怕，也不知道我注意到了多少。他在我面前装作不过是神经衰弱罢了，我敢说他根本没意识到我注意到他做的那些古怪事。可最主要的，我想——"
+“头一件事，”她怯怯地开了口，随即又在一阵紧张而语无伦次的话语中接下去，“您真的来了，他会高兴坏了的，因为他说过，您是他唯一愿意见的人——我是说，唯一的医生。当然啦，他不知道我有多害怕，也不知道我注意到了多少。他在我面前装作不过是神经衰弱罢了，我敢说他根本没意识到我注意到他做的那些古怪事。可最主要的，我想——”
 
-"对，最主要的，彭德尔夫人，"他鼓励地说，留意到了她的迟疑。
+“对，最主要的，彭德尔夫人，”他鼓励地说，留意到了她的迟疑。
 
-"——是他觉得这屋里不止我们。这才是最主要的。"
+“——是他觉得这屋里不止我们。这才是最主要的。”
 
-"再多告诉我一些事实——只要事实。"
+“再多告诉我一些事实——只要事实。”
 
-"这事是去年夏天开始的，那时我从爱尔兰回来；他一个人在这里待了六个星期，我觉得他看上去又疲倦又古怪——脸上像是支离破碎、魂不守舍的样子，不知您明不明白我的意思，而且他的举止疲惫不堪。他说他一直在拼命写，可灵感不知怎的枯竭了，他对自己的作品不满意。他说他的幽默感正在离他而去，或者变成了别的东西。他断言这屋子里有什么东西"——她加重了语气——"妨碍他感到好笑。"
+“这事是去年夏天开始的，那时我从爱尔兰回来；他一个人在这里待了六个星期，我觉得他看上去又疲倦又古怪——脸上像是支离破碎、魂不守舍的样子，不知您明不明白我的意思，而且他的举止疲惫不堪。他说他一直在拼命写，可灵感不知怎的枯竭了，他对自己的作品不满意。他说他的幽默感正在离他而去，或者变成了别的东西。他断言这屋子里有什么东西”——她加重了语气——“妨碍他感到好笑。”
 
-"这屋子里有什么东西妨碍他感到好笑。"医生重复道。"啊，现在我们说到要害了！"
+“这屋子里有什么东西妨碍他感到好笑。”医生重复道。“啊，现在我们说到要害了！”
 
-"是的，"她恍惚地接着说，"他一直就是这么说的。"
+“是的，”她恍惚地接着说，“他一直就是这么说的。”
 
-"那他*做了*什么，让你觉得古怪？"他同情地问。"简短些，不然他没等你讲完就回来了。"
+“那他*做了*什么，让你觉得古怪？”他同情地问。“简短些，不然他没等你讲完就回来了。”
 
-"都是很小的事，可我觉得意味深长。他把工作间从书房——我们管它叫书房——换到了起居室。他说他笔下所有的人物在书房里都变得不对头、变得可怕起来；他们变了样，弄得他只想写悲剧——下流的、堕落的悲剧，破碎灵魂的悲剧。可现在他又说起居室也一样了，于是他又搬回了书房。"
+“都是很小的事，可我觉得意味深长。他把工作间从书房——我们管它叫书房——换到了起居室。他说他笔下所有的人物在书房里都变得不对头、变得可怕起来；他们变了样，弄得他只想写悲剧——下流的、堕落的悲剧，破碎灵魂的悲剧。可现在他又说起居室也一样了，于是他又搬回了书房。”
 
 ===Original===
 "Ah!"
@@ -325,15 +325,15 @@ She paused, and looked about her with a startled air.
 The door opened while she was still speaking, cutting her words off in the middle, and a man came into the room. He was dark and clean-shaven, sallow rather, with the eyes of imagination, and dark hair growing scantily about the temples. He was dressed in a shabby tweed suit, and wore an untidy flannel collar at the neck. The dominant expression of his face was startled—hunted; an expression that might any moment leap into the dreadful stare of terror and announce a total loss of self-control.
 
 ===Chinese===
-"啊！"
+“啊！”
 
-"您看，我能告诉您的实在不多，"她接着说，越说越快，手势不断。"我是说，他做的说的古怪事都极小。让我害怕的是，他总以为这屋里一直有另一个人——一个我从未见过的人。他并没有明说，可我在楼梯上看见过他站到一旁，让什么人过去；我看见过他打开一扇门，让什么人进来或出去；还常常在我们的卧室里摆上椅子，好像是为另一个人坐的。哦——哦对了，还有一两次，"她叫道——"一两次——"
+“您看，我能告诉您的实在不多，”她接着说，越说越快，手势不断。“我是说，他做的说的古怪事都极小。让我害怕的是，他总以为这屋里一直有另一个人——一个我从未见过的人。他并没有明说，可我在楼梯上看见过他站到一旁，让什么人过去；我看见过他打开一扇门，让什么人进来或出去；还常常在我们的卧室里摆上椅子，好像是为另一个人坐的。哦——哦对了，还有一两次，”她叫道——“一两次——”
 
 她停住了，惊惶地四下张望。
 
-"怎么？"
+“怎么？”
 
-"一两次，"她匆匆接着说，仿佛听见了一个令她惊恐的声响，"我听见他在跑——进出那些房间，气喘吁吁，好像有什么东西在追他——"
+“一两次，”她匆匆接着说，仿佛听见了一个令她惊恐的声响，“我听见他在跑——进出那些房间，气喘吁吁，好像有什么东西在追他——”
 
 她话还没说完，门就开了，把她的话拦腰截断，一个男人走了进来。他肤色黝黑，胡子刮得干干净净，毋宁说带着点菜色，一双富于想象力的眼睛，两鬓的深色头发已经稀疏。他穿一身寒酸的粗花呢西装，脖子上围着一圈皱巴巴的法兰绒领子。他脸上最主要的神情是受惊——如被猎逐；那神情随时可能一跃而成为恐怖的凝视，宣告自控的彻底崩溃。
 
@@ -355,17 +355,17 @@ He did not finish the sentence, for the men exchanged a glance of sympathy that 
 ===Chinese===
 一看见来访者，一抹微笑便在他憔悴的面容上漾开，他上前握手。
 
-"我盼着您会来；西文森夫人说您也许能抽出时间，"他直截了当地说。他的嗓音单薄而带着几分穷困相。"很高兴见到您，寂静医生。是'医生'，对吧？"
+“我盼着您会来；西文森夫人说您也许能抽出时间，”他平实地说道。他的嗓音单薄而带着几分穷困相。“很高兴见到您，寂静医生。是‘医生’，对吧？”
 
-"嗯，这个称呼我还是当得起的，"对方笑道，"可我难得被人这样叫。您知道的，我不算是正式挂牌行医的；也就是说，我只接那些让我特别感兴趣的病例，或者——"
+“嗯，这个称呼我还是当得起的，”对方笑道，“可我难得被人这样叫。您知道的，我不算是正式挂牌行医的；也就是说，我只接那些让我特别感兴趣的病例，或者——”
 
 这句话他没说完，因为两人交换了一个惺惺相惜的眼神，话也就不必说了。
 
-"我久仰您的大恩大德。"
+“我久仰您的大恩大德。”
 
-"那是我的嗜好，"对方赶忙说，"也是我的荣幸。"
+“那是我的嗜好，”对方赶忙说，“也是我的荣幸。”
 
-"但愿您听完了我要讲的事之后，还会这么想。"作家接着说，带着几分倦意。他引路穿过门厅，走进那间小小的吸烟室，在那里他们可以畅所欲言、不受打扰。
+“但愿您听完了我要讲的事之后，还会这么想。”作家接着说，带着几分倦意。他引路穿过门厅，走进那间小小的吸烟室，在那里他们可以畅所欲言、不受打扰。
 
 ===Original===
 In the smoking-room, the door shut and privacy about them, Fender's attitude changed somewhat, and his manner became very grave. The doctor sat opposite, where he could watch his face. Already, he saw, it looked more haggard. Evidently it cost him much to refer to his trouble at all.
@@ -385,15 +385,15 @@ John Silence leaned forward a moment and took the speaker's hand and held it in 
 ===Chinese===
 门一关上，四下无人，彭德尔（Pender）的态度便起了些变化，神色变得十分凝重。医生坐在对面，正好看得见他的脸。他已经看出，那张脸比方才更加憔悴了。显然，提起自己的病痛于他而言是万分吃力的事。
 
-"依我看，我得的是一种深切的心灵之疾。"他相当直率地开口，直视着对方的眼睛。
+“依我看，我得的是一种深切的心灵之疾。”他相当直率地开口，直视着对方的眼睛。
 
-"我一眼就看出来了。"寂静医生说。
+“我一眼就看出来了。”寂静医生说。
 
-"是，这您当然看出来了；我的气场对任何一个有通灵之感的人，必能传达这一层。况且，我从所闻的一切确信，您实在是一位治灵魂的医生，不是吗，而不仅仅是治身体的？"
+“是，这您当然看出来了；我的气场对任何一个有通灵之感的人，必能传达这一层。况且，我从所闻的一切确信，您实在是一位治灵魂的医生，不是吗，而不仅仅是治身体的？”
 
-"您过誉了，"对方答道；"不过如您所知，我确实更偏爱那些先是心灵受了扰动、而后才波及身体的病例。"
+“您过誉了，”对方答道；“不过如您所知，我确实更偏爱那些先是心灵受了扰动、而后才波及身体的病例。”
 
-"我明白，是的。是这样，我经历了一种古怪的扰攘——起初并非在我的肉体层面。我是说我的神经没问题，身体也没问题。严格说起来我并没有什么妄想，可我的心灵被一种灾难性的恐惧折磨着，那恐惧最初是以一种古怪的方式降临到我身上的。"
+“我明白，是的。是这样，我经历了一种古怪的扰攘——起初并非在我的肉体层面。我是说我的神经没问题，身体也没问题。严格说起来我并没有什么妄想，可我的心灵被一种灾难性的恐惧折磨着，那恐惧最初是以一种古怪的方式降临到我身上的。”
 
 约翰·寂静探身向前，握住了说话人的手，在自己手中握了短短几秒，同时闭上了眼睛。他并非在号脉，也非在做医生寻常做的那些事；他不过是在将此人精神状态的主调吸纳进自身，好完全站到对方的立场上去，从而能以真正的同情来诊治他的病。一位极其细心的旁观者或许会注意到，在他握住那只手几秒之后，一缕轻微的颤栗掠过了他的身躯。
 
@@ -409,15 +409,15 @@ John Silence leaned forward a moment and took the speaker's hand and held it in 
 "I mention this only in passing, and to give you confidence before you approach the account of your real affliction," continued the doctor. "All perception, as you know, is the result of vibrations; and clairvoyance simply means becoming sensitive to an increased scale of vibrations. The awakening of the inner senses we hear so much about means no more than that. Your partial clairvoyance is easily explained. The only thing that puzzles me is how you managed to procure the drug, for it is not easy to get in pure form, and no adulterated tincture could have given you the terrific impetus I see you have acquired. But, please proceed now and tell me your story in your own way."
 
 ===Chinese===
-"坦白地告诉我吧，彭德尔先生，"他抚慰地说，松开那只手，神态间透着深切的专注，"把引向这场入侵之始的所有经过都告诉我。我的意思是，告诉我那究竟是哪一种药，你为什么要服用它，它又怎样影响了你——"
+“坦白地告诉我吧，彭德尔先生，”他抚慰地说，松开那只手，神态间透着深切的专注，“把引向这场入侵之始的所有经过都告诉我。我的意思是，告诉我那究竟是哪一种药，你为什么要服用它，它又怎样影响了你——”
 
-"这么说，您知道它是从一种药开始的！"作家叫道，毫不掩饰他的惊讶。
+“这么说，您知道它是从一种药开始的！”作家叫道，毫不掩饰他的惊讶。
 
-"我只知道我从你身上观察到的、以及它作用在我身上的效果。你正处于一种令人惊异的心灵状态之中。你气场的某些部分正以远高于其余部分的速率振动着。这是某种药物的作用，但绝非寻常的药物。请容我把话说完。倘若那较高的振动速率蔓延到全身，你自然会永久地感知到一个比你寻常所知的远为广阔的世界。反之，倘若那急速的部分回落到寻常的速率，你便会失去你现在这些偶尔增强的感知力。"
+“我只知道我从你身上观察到的、以及它作用在我身上的效果。你正处于一种令人惊异的心灵状态之中。你气场的某些部分正以远高于其余部分的速率振动着。这是某种药物的作用，但绝非寻常的药物。请容我把话说完。倘若那较高的振动速率蔓延到全身，你自然会永久地感知到一个比你寻常所知的远为广阔的世界。反之，倘若那急速的部分回落到寻常的速率，你便会失去你现在这些偶尔增强的感知力。”
 
-"您真叫我吃惊！"作家叫道；"因为您的话恰如其分地描绘了我一直以来的感受——"
+“您真叫我吃惊！”作家叫道；“因为您的话恰如其分地描绘了我一直以来的感受——”
 
-"我不过顺带一提，好让你在讲述真正的病痛之前先有信心，"医生接着说。"一切感知，如你所知，都是振动的结果；而透视力，简单说就是变得对一种扩大了的振动尺度敏感起来。我们听人说了那么多的'内在感官的觉醒'，意思也不过如此。你这部分的透视力很好解释。唯一令我困惑的是，你怎么弄到那药的，因为要弄到纯净的并不容易，而任何掺了假的酊剂都不可能给你我所看到的这般惊人的推力。不过，现在请接着往下说吧，用你自己的方式把你的故事讲给我听。"
+“我不过顺带一提，好让你在讲述真正的病痛之前先有信心，”医生接着说。“一切感知，如你所知，都是振动的结果；而透视力，简单说就是变得对一种扩大了的振动尺度敏感起来。我们听人说了那么多的‘内在感官的觉醒’，意思也不过如此。你这部分的透视力很好解释。唯一令我困惑的是，你怎么弄到那药的，因为要弄到纯净的并不容易，而任何掺了假的酊剂都不可能给你我所看到的这般惊人的推力。不过，现在请接着往下说吧，用你自己的方式把你的故事讲给我听。”
 
 ===Original===
 "This *Cannabis indica*," the author went on, "came into my possession last autumn while my wife was away. I need not explain how I got it, for that has no importance; but it was the genuine fluid extract, and I could not resist the temptation to make an experiment. One of its effects, as you know, is to induce torrential laughter—"
@@ -437,21 +437,21 @@ John Silence leaned forward a moment and took the speaker's hand and held it in 
 "Always a most uncertain drug," interrupted the doctor. "We make very small use of it on that account."
 
 ===Chinese===
-"这印度大麻（Cannabis indica），"作家接着说，"是去年秋天我妻子不在家时到了我手上的。我怎么弄到的，不必细说，因为那无关紧要；可那是道地的流浸膏，我抵挡不住做一番实验的诱惑。它的功效之一，如您所知，是引发如注的狂笑——"
+“这印度大麻（Cannabis indica），”作家接着说，“是去年秋天我妻子不在家时到了我手上的。我怎么弄到的，不必细说，因为那无关紧要；可那是道地的流浸膏，我抵挡不住做一番实验的诱惑。它的功效之一，如您所知，是引发如注的狂笑——”
 
-"是的：有时候。"
+“是的：有时候。”
 
-"——我是写幽默小说的，我想要增强我自己对笑的感受力——从一个反常的角度去看那滑稽之物。我想稍稍研究它一番，如果可能的话，而且——"
+“——我是写幽默小说的，我想要增强我自己对笑的感受力——从一个反常的角度去看那滑稽之物。我想稍稍研究它一番，如果可能的话，而且——”
 
-"说下去！"
+“说下去！”
 
-"我服了一剂实验用的量。我事先禁食了六个小时以加快药效，把自己锁在这间屋里，吩咐不得打扰。然后我把那东西吞了下去，等着。"
+“我服了一剂实验用的量。我事先禁食了六个小时以加快药效，把自己锁在这间屋里，吩咐不得打扰。然后我把那东西吞了下去，等着。”
 
-"效果呢？"
+“效果呢？”
 
-"我等了一个小时、两个小时、三个小时、四个小时、五个小时。什么也没发生。没有笑意涌来，反倒只有一阵巨大的困倦。屋里的一切也好，我心里的念头也好，没有一样与滑稽沾得上百万分之一的边。"
+“我等了一个小时、两个小时、三个小时、四个小时、五个小时。什么也没发生。没有笑意涌来，反倒只有一阵巨大的困倦。屋里的一切也好，我心里的念头也好，没有一样与滑稽沾得上百万分之一的边。”
 
-"这种药向来最是说不准。"医生插话道。"正因如此，我们极少用到它。"
+“这种药向来最是说不准。”医生插话道。“正因如此，我们极少用到它。”
 
 ===Original===
 "At two o'clock in the morning I felt so hungry and tired that I decided to give up the experiment and wait no longer. I drank some milk and went upstairs to bed. I felt flat and disappointed. I fell asleep at once and must have slept for about an hour, when I awoke suddenly with a great noise in my ears. It was the noise of my own laughter! I was simply shaking with merriment. At first I was bewildered and thought I had been laughing in dreams, but a moment later I remembered the drug, and was delighted to think that after all I had got an effect. It had been working all along, only I had miscalculated the time. The only unpleasant thing *then* was an odd feeling that I had not waked naturally, but had been wakened by someone else—deliberately. This came to me as a certainty in the middle of my noisy laughter and distressed me."
@@ -471,21 +471,21 @@ Pender started a little at the question and his sallow face flushed; it seemed t
 "Evil," he answered briefly, "appallingly evil, and yet mingled with the sheer wickedness of it was also a certain perverseness—the perversity of the unbalanced mind."
 
 ===Chinese===
-"凌晨两点，我又饿又累，便决定放弃实验、不再等了。我喝了些牛奶，上楼去睡。我觉得扫兴而失望。我立刻就睡着了，大约睡了一个钟头，忽然被耳朵里一阵巨响惊醒。那巨响是我自己的笑声！我简直笑得浑身发抖。起初我不知所措，以为自己在梦里笑，可片刻之后我想起了那药，便暗喜到底还是有了效果。它其实一直在起作用，只不过我把时间算错了。那时唯一不快的事，是一种古怪的感觉——我觉得自己并非自然醒来，而是被另一个人——蓄意地——弄醒的。这一点在我放声大笑之中变成了一种确信，令我十分不安。"
+“凌晨两点，我又饿又累，便决定放弃实验、不再等了。我喝了些牛奶，上楼去睡。我觉得扫兴而失望。我立刻就睡着了，大约睡了一个钟头，忽然被耳朵里一阵巨响惊醒。那巨响是我自己的笑声！我简直笑得浑身发抖。起初我不知所措，以为自己在梦里笑，可片刻之后我想起了那药，便暗喜到底还是有了效果。它其实一直在起作用，只不过我把时间算错了。那时唯一不快的事，是一种古怪的感觉——我觉得自己并非自然醒来，而是被另一个人——蓄意地——弄醒的。这一点在我放声大笑之中变成了一种确信，令我十分不安。”
 
-"有没有什么印象，会是谁？"医生问，此刻他对每一个字都凝神细听，高度警觉。
+“有没有什么印象，会是谁？”医生问，此刻他对每一个字都凝神细听，高度警觉。
 
 彭德尔迟疑了一下，勉强笑了笑。他做了一个紧张的手势，把头发从额前往后一捋。
 
-"你必须把你所有的印象都告诉我，哪怕是你的幻想；它们和你的确信同样重要。"
+“你必须把你所有的印象都告诉我，哪怕是你的幻想；它们和你的确信同样重要。”
 
-"我有一种模糊的感觉，觉得那是一个和我已遗忘的梦有关的人，一个在我熟睡时来找过我的人，一个力量极大、本事极大——气势极强——十足异乎寻常的人物——而且，我同样确信——是个女人。"
+“我有一种模糊的感觉，觉得那是一个和我已遗忘的梦有关的人，一个在我熟睡时来找过我的人，一个力量极大、本事极大——气势极强——十足异乎寻常的人物——而且，我同样确信——是个女人。”
 
-"一个善良的女人？"约翰·寂静平静地问。
+“一个善良的女人？”约翰·寂静平静地问。
 
 彭德尔被这一问惊了一下，他那菜色的脸涨红了；这问题似乎出乎他意料。但他飞快地摇了摇头，脸上露出一种难以言喻的恐惧之色。
 
-"邪恶，"他简短地答道，"骇人地邪恶，然而在那纯粹的恶之中，又混杂着某种乖戾——一种心智失衡者的乖戾。"
+“邪恶，”他简短地答道，“骇人地邪恶，然而在那纯粹的恶之中，又混杂着某种乖戾——一种心智失衡者的乖戾。”
 ===Original===
 He hesitated a moment and looked up sharply at his interlocutor. A shade of suspicion showed itself in his eyes.
 
@@ -502,15 +502,15 @@ He hesitated a moment and looked up sharply at his interlocutor. A shade of susp
 ===Chinese===
 他迟疑了片刻，尖锐地抬眼看了看对话者。他的眼中露出一丝疑虑之色。
 
-"不，"医生笑道，"你不必担心我只是在敷衍你，或者以为你疯了。远非如此。你的故事令我极感兴趣，而且你讲的时候，不知不觉为我提供了好些线索。你要知道，关于这些通灵的幽径，我自己也颇有些心得。"
+“不，”医生笑道，“你不必担心我只是在敷衍你，或者以为你疯了。远非如此。你的故事令我极感兴趣，而且你讲的时候，不知不觉为我提供了好些线索。你要知道，关于这些通灵的幽径，我自己也颇有些心得。”
 
-"我笑得那样厉害，"讲述者接着说，瞬间安下心来，"却又不清楚到底是什么逗笑了我，以至于我从椅子上起来去够火柴都万分吃力，还生怕我那一阵阵爆发会吓着楼上睡觉的仆人。点着煤气灯之后，我发现屋里自然是空的，门也照旧锁着。于是我胡乱穿了半件衣服，走到楼梯口，那阵狂笑已稍稍控制住了，便开始下楼。我想把我的感觉记录下来。我把一条手帕塞进嘴里，免得叫出声来，把我的歇斯底里传染给全家上下。"
+“我笑得那样厉害，”讲述者接着说，瞬间安下心来，“却又不清楚到底是什么逗笑了我，以至于我从床上起来去够火柴都万分吃力，还生怕我那一阵阵爆发会吓着楼上睡觉的仆人。点着煤气灯之后，我发现屋里自然是空的，门也照旧锁着。于是我胡乱披上衣服，走到楼梯口，那阵狂笑已稍稍控制住了，便开始下楼。我想把我的感觉记录下来。我把一条手帕塞进嘴里，免得叫出声来，把我的歇斯底里传染给全家上下。”
 
-"那么，那个——那个——的存在呢？"
+“那么，那个——那个——的存在呢？”
 
-"它一直在我身边徘徊不去，"彭德尔说，"不过那一刻它似乎退开了。也许，我的笑也压过了所有别的情绪。"
+“它一直在我身边徘徊不去，”彭德尔说，“不过那一刻它似乎退开了。也许，我的笑也压过了所有别的情绪。”
 
-"你下楼花了多长时间？"
+“你下楼花了多长时间？”
 
 ===Original===
 "I was just coming to that. I see you know all my 'symptoms' in advance, as it were; for, of course, I thought I should never get to the bottom. Each step seemed to take five minutes, and crossing the narrow hall at the foot of the stairs—well, I could have sworn it was half an hour's journey had not my watch certified that it was a few seconds. Yet I walked fast and tried to push on. It was no good. I walked apparently without advancing, and at that rate it would have taken me a week to get down Putney Hill."
@@ -528,19 +528,19 @@ He paused a moment and mopped his forehead. The scared, hunted look in his eyes 
 "Terror, was it?" repeated the doctor soothingly.
 
 ===Chinese===
-"我正要说到这一节。我看您是早就把我的所有'症状'都未卜先知了；因为，我那时当然以为我永远也走不到楼底了。每走一级似乎都要花上五分钟，而穿过楼梯脚下那道狭窄的门厅——唉，若不是我的表证明那不过是几秒钟的事，我简直可以发誓那是半个小时的路程。可我走得很快，拼命往前赶。没有用。我分明在走，却像原地不动，照那个速度，我走下帕特尼山得花上一整个星期。"
+“我正要说到这一节。我看您是早就把我的所有‘症状’都未卜先知了；因为，我那时当然以为我永远也走不到楼底了。每走一级似乎都要花上五分钟，而穿过楼梯脚下那道狭窄的门厅——唉，若不是我的表证明那不过是几秒钟的事，我简直可以发誓那是半个小时的路程。可我走得很快，拼命往前赶。没有用。我分明在走，却像原地不动，照那个速度，我走下帕特尼山得花上一整个星期。”
 
-"一剂实验用的剂量，有时会从根本上改变时间和空间的尺度——"
+“一剂实验用的剂量，有时会从根本上改变时间和空间的尺度——”
 
-"可等我终于进了书房、点着了煤气灯，那变化便可怕地降临了，迅猛如一道闪电。那仿佛是一桶冰水兜头浇下，而就在这一阵笑的风暴之中——"
+“可等我终于进了书房、点着了煤气灯，那变化便可怕地降临了，迅猛如一道闪电。那仿佛是一桶冰水兜头浇下，而就在这一阵笑的风暴之中——”
 
-"是的；怎样？"医生问，身子前倾，凝视着他的眼睛。
+“是的；怎样？”医生问，身子前倾，凝视着他的眼睛。
 
-"——我被恐怖淹没了。"彭德尔说，单是回想起来便压低了他那芦管般的嗓音。
+“——我被恐怖淹没了。”彭德尔说，单是回想起来便压低了他那芦管般的嗓音。
 
 他停了停，抹了一把额头。他眼中那惊惶的、如被猎逐的神情此刻已占据了整张脸。然而，他嘴角的曲线始终暗示着某种可能的笑意，仿佛对那场欢闹的回忆仍在逗乐着他。他脸上恐惧与笑意并存，十分古怪，这倒使他的讲述格外可信；这也使他的手势带上了一种怪诞的恐怖表情。
 
-"是恐怖，是吗？"医生抚慰地重复道。
+“是恐怖，是吗？”医生抚慰地重复道。
 
 ===Original===
 "Yes, terror; for, though the Thing that woke me seemed to have gone, the memory of it still frightened me, and I collapsed into a chair. Then I locked the door and tried to reason with myself, but the drug made my movements so prolonged that it took me five minutes to reach the door, and another five to get back to the chair again. The laughter, too, kept bubbling up inside me—great wholesome laughter that shook me like gusts of wind—so that even my terror almost made me laugh. Oh, but I may tell you, Dr. Silence, it was altogether vile, that mixture of fear and laughter, altogether vile!
@@ -554,13 +554,13 @@ He lay back in his chair, laughing to himself and holding up his hands at the th
 The author pulled himself together and resumed, his face growing quickly grave again.
 
 ===Chinese===
-"是的，恐怖；因为，尽管那个弄醒我的东西似乎已经离去，可对它的记忆仍在吓唬我，我瘫倒在一张椅子里。然后我锁上门，试图跟自己讲道理，可那药把我的动作拖得那样漫长，以至于我走到门边花了五分钟，再走回椅子又花了五分钟。那笑也不停地从我体内冒上来——一阵阵健康的大笑，像阵风似的摇撼着我——以至于连我的恐惧都差点让我笑出声来。哦，可我得告诉您，寂静医生，恐惧与笑混在一起，那真是彻头彻尾的龌龊，彻头彻尾的龌龊！
+“是的，恐怖；因为，尽管那个弄醒我的东西似乎已经离去，可对它的记忆仍在吓唬我，我瘫倒在一张椅子里。然后我锁上门，试图跟自己讲道理，可那药把我的动作拖得那样漫长，以至于我走到门边花了五分钟，再走回椅子又花了五分钟。那笑也不停地从我体内冒上来——一阵阵健康的大笑，像阵风似的摇撼着我——以至于连我的恐惧都差点让我笑出声来。哦，可我得告诉您，寂静医生，恐惧与笑混在一起，那真是彻头彻尾的龌龊，彻头彻尾的龌龊！
 
-"紧接着，屋里的一切忽然又向我露出了它们滑稽的一面，惹得我笑得比先前更凶了。那书柜荒唐可笑，那扶手椅活脱脱一个小丑，壁炉架上那座钟看我的眼神简直滑稽得无法形容；桌上纸张和墨水台的摆设痒得我直哆嗦，笑得我前仰后合、捂着肚子、眼泪顺着脸颊往下淌。还有那只脚凳！哦，那只荒唐的脚凳！"
+“紧接着，屋里的一切忽然又向我露出了它们滑稽的一面，惹得我笑得比先前更凶了。那书柜荒唐可笑，那扶手椅活脱脱一个小丑，壁炉架上那座钟看我的眼神简直滑稽得无法形容；桌上纸张和墨水台的摆设痒得我直哆嗦，笑得我前仰后合、捂着肚子、眼泪顺着脸颊往下淌。还有那只脚凳！哦，那只荒唐的脚凳！”
 
 他靠回椅子里，想到那些便独自笑了起来，举起双手直摇；见他这样，寂静医生也笑了。
 
-"请说下去，"他说，"我完全明白。我自己对那大麻（hashish）的笑也略知一二。"
+“请说下去，”他说，“我完全明白。我自己对那大麻（hashish）的笑也略知一二。”
 
 作家强自镇定下来，接着说，脸色很快又沉了下去。
 
@@ -574,13 +574,13 @@ He hesitated again, using his handkerchief freely.
 "—putting ideas into my mind," he went on glancing nervously about the room. "Actually tapping my thought-stream so as to switch off the usual current and inject her own. How mad that sounds! I know it, but it's true. It's the only way I can express it. Moreover, while the operation terrified me, the skill with which it was accomplished filled me afresh with laughter at the clumsiness of men by comparison. Our ignorant, bungling methods of teaching the minds of others, of inculcating ideas, and so on, overwhelmed me with laughter when I understood this superior and diabolical method. Yet my laughter seemed hollow and ghastly, and ideas of evil and tragedy trod close upon the heels of the comic. Oh, doctor, I tell you again, it was unnerving!"
 
 ===Chinese===
-"所以您看，与这铺张的、显然无缘无故的欢闹并行的，还有一种同样铺张的、显然无缘无故的恐怖。那药引发了笑，这我知道；可那恐怖是从何而来的，我想破脑袋也想不出。欢乐的背后，处处潜伏着恐惧。那是戴着丑角帽的恐怖；而我成了一个角斗场，两股对立的情绪全副武装、拼到你死我活。渐渐地，我心中生出这样一种印象：这恐惧是由那个唤醒我的'人'——您方才所谓的入侵——所引起的：她彻头彻尾地邪恶；与我的灵魂为敌，或者至少与我心中一切向善之物为敌。我就那么站着，流着汗，发着抖，对屋里的一切发笑，可自始至终那惨白的恐怖攫住了我的心。而那个东西正在把——正在把她的——"
+“所以您看，与这铺张的、显然无缘无故的欢闹并行的，还有一种同样铺张的、显然无缘无故的恐怖。那药引发了笑，这我知道；可那恐怖是从何而来的，我想破脑袋也想不出。欢乐的背后，处处潜伏着恐惧。那是戴着丑角帽的恐怖；而我成了一个角斗场，两股对立的情绪全副武装、拼到你死我活。渐渐地，我心中生出这样一种印象：这恐惧是由那个唤醒我的‘人’——您方才所谓的入侵——所引起的：她彻头彻尾地邪恶；与我的灵魂为敌，或者至少与我心中一切向善之物为敌。我就那么站着，流着汗，发着抖，对屋里的一切发笑，可自始至终那惨白的恐怖攫住了我的心。而那个东西正在把——正在把她的——”
 
 他又迟疑了，不停地用着手帕。
 
-"把什么？"
+“把什么？”
 
-"——把念头塞进我的脑子里，"他接着说，紧张地四下扫视着屋子。"实际上是在我的思想之流上凿开一个口子，好截断寻常的电流、注入她自己的。这话听起来多疯啊！我知道，可这是真的。这是我能表达它的唯一方式。况且，那运作虽然令我恐惧，可它手段的高明，却又叫我重新笑了起来——笑的是相比之下人类的笨拙。我们那套无知的、笨手笨脚的教导他人心灵、灌输念头的方法，在我懂得了这种高人一等而又恶毒的方法之后，简直叫我笑得不行。然而我的笑显得空洞而可怖，邪恶与悲剧的念头紧跟着滑稽而来，寸步不离。哦，医生，我再跟您说一遍，那真叫人丧胆！"
+“——把念头塞进我的脑子里，”他接着说，紧张地四下扫视着屋子。“实际上是在我的思想之流上凿开一个口子，好截断寻常的电流、注入她自己的。这话听起来多疯啊！我知道，可这是真的。这是我能表达它的唯一方式。况且，那运作虽然令我恐惧，可它手段的高明，却又叫我重新笑了起来——笑的是相比之下人类的笨拙。我们那套无知的、笨手笨脚的教导他人心灵、灌输念头的方法，在我懂得了这种高人一等而又恶毒的方法之后，简直叫我笑得不行。然而我的笑显得空洞而可怖，邪恶与悲剧的念头紧跟着滑稽而来，寸步不离。哦，医生，我再跟您说一遍，那真叫人丧胆！”
 
 ===Original===
 John Silence sat with his head thrust forward to catch every word of the story which the other continued to pour out in nervous, jerky sentences and lowered voice.
@@ -604,21 +604,21 @@ Dr. Silence pressed his hand and looked steadily into the frightened eyes. His v
 ===Chinese===
 约翰·寂静坐在那里，头往前探着，不错过故事的每一个字——对方正以神经质的、断断续续的句子和压低的嗓音滔滔不绝地讲着。
 
-"这整个过程里，你什么也没看见——没看见任何人？"他问。
+“这整个过程里，你什么也没看见——没看见任何人？”他问。
 
-"肉眼没有看见。并没有什么视觉上的幻觉。可是在我心里，开始长出一幅鲜明的画面——一个女人——身形高大，肤色黝黑，牙齿雪白，五官像男人一样刚硬，一只眼睛——左眼——耷拉得几乎像是闭着。哦，那样一张脸——！"
+“肉眼没有看见。并没有什么视觉上的幻觉。可是在我心里，开始长出一幅鲜明的画面——一个女人——身形高大，肤色黝黑，牙齿雪白，五官像男人一样刚硬，一只眼睛——左眼——耷拉得几乎像是闭着。哦，那样一张脸——！”
 
-"一张你再见能认得出的脸？"
+“一张你再见能认得出的脸？”
 
 彭德尔可怕地笑了一声。
 
-"我巴不得能忘了它，"他低语，"我巴不得能忘了它！"随即他突然从椅子里探身向前，感情激动地抓住了医生的手。
+“我巴不得能忘了它，”他低语，“我巴不得能忘了它！”随即他突然从椅子里探身向前，感情激动地抓住了医生的手。
 
-"我*必须*告诉您，我对您的耐心和同情多么感激，"他叫道，声音发颤，"还有——您并不以为我疯了。这一切，我对任何人都没讲过四分之一，单是能畅所欲言——能把我的苦痛分给另一个人分担——就已经帮了我莫大的忙，多到我说不尽。"
+“我*必须*告诉您，我对您的耐心和同情多么感激，”他叫道，声音发颤，“还有——您并不以为我疯了。这一切，我对任何人都没讲过四分之一，单是能畅所欲言——能把我的苦痛分给另一个人分担——就已经帮了我莫大的忙，多到我说不尽。”
 
 寂静医生握了握他的手，定定地看着那双惊恐的眼睛。他回答时声音极为温和。
 
-"你要知道，你这桩案子非常奇特，可对我来说却有着摄人心魄的兴味，"他说，"因为它所威胁的，不是你肉体的存在，而是你心灵存在的那座殿堂——你的内在生命。你的心智在这一世、在此刻，并不会受到永久的影响；可等到肉身弃置之后的那一世里，你也许会一觉醒来，发现自己的灵魂已被扭曲、被扭曲、被玷污到了那般田地，以至于你将是*心灵意义上的疯子*——那可比仅仅在这一世发疯要彻底得多。"
+“你要知道，你这桩案子非常奇特，可对我来说却有着摄人心魄的兴味，”他说，“因为它所威胁的，不是你肉体的存在，而是你心灵存在的那座殿堂——你的内在生命。你的心智在这一世、在此刻，并不会受到永久的影响；可等到肉身弃置之后的那一世里，你也许会一觉醒来，发现自己的灵魂已被扭曲、被变形、被玷污到了那般田地，以至于你将是*心灵意义上的疯子*——那可比仅仅在这一世发疯要彻底得多。”
 
 ===Original===
 There came a strange hush over the room, and between the two men sitting there facing one another.
@@ -630,9 +630,9 @@ There came a strange hush over the room, and between the two men sitting there f
 ===Chinese===
 屋子里降临了一阵古怪的寂静，在面对面坐着的两人之间。
 
-"您当真是说——老天爷！"作家一找到舌头便结结巴巴地说。
+“您当真是说——老天爷！”作家一找到舌头便结结巴巴地说。
 
-"我详细的含义留到稍后再说，现在我只需告诉你，除非我十分有把握能帮你，否则我不会这样说。哦，这一点毫无疑问，相信我。其一，我对这种非同寻常的药物如何运作了如指掌，这药碰巧打开了你的门户，使你暴露在另一界的力量之下；其二，我对超感官之事的真实性有着坚定的信念，也通过漫长而痛苦的实验获得了相当多的关于通灵过程的知识。剩下的，不过是——或者说应当是——出于同情的施治与切实的运用罢了。那大麻借由提高你心灵振动的速率，从而把你变得反常地敏感，已经向你部分地打开了另一个世界。附着于这所房子的古老力量袭击了你。眼下我只困惑于它们的确切性质；因为它们若是寻常之物，我自己也该通灵到能感觉到了。然而我至今没有感觉到任何东西。不过现在，请继续吧，彭德尔先生，把你那奇妙故事的其余部分讲给我听；等你讲完了，我再谈治疗之法。"
+“我详细的含义留到稍后再说，现在我只需告诉你，除非我十分有把握能帮你，否则我不会这样说。哦，这一点毫无疑问，相信我。其一，我对这种非同寻常的药物如何运作了如指掌，这药碰巧打开了你的门户，使你暴露在另一界的力量之下；其二，我对超感官之事的真实性有着坚定的信念，也通过漫长而痛苦的实验获得了相当多的关于通灵过程的知识。剩下的，不过是——或者说应当是——出于同情的施治与切实的运用罢了。那大麻借由提高你心灵振动的速率，从而把你变得反常地敏感，已经向你部分地打开了另一个世界。附着于这所房子的古老力量袭击了你。眼下我只困惑于它们的确切性质；因为它们若是寻常之物，我自己也该通灵到能感觉到了。然而我至今没有感觉到任何东西。不过现在，请继续吧，彭德尔先生，把你那奇妙故事的其余部分讲给我听；等你讲完了，我再谈治疗之法。”
 
 ===Original===
 Pender shifted his chair a little closer to the friendly doctor and then went on in the same nervous voice with his narrative.
@@ -650,15 +650,15 @@ Pender shifted his chair a little closer to the friendly doctor and then went on
 ===Chinese===
 彭德尔把椅子朝这位友善的医生挪近了一点，然后以同样神经质的嗓音接着讲他的故事。
 
-"记下了一些关于我的感受的笔记之后，我终于又上了楼去睡。那时是凌晨四点。我一路上楼都在笑——笑那些怪诞的楼梯栏杆，笑楼梯窗户那副滑稽的面孔，笑那些家具小丑般的组合，还有楼下那间屋里那只岂有此理的脚凳的记忆；可再没有发生什么惊吓或扰乱我的事，我第二天睡到很晚才醒，一夜无梦，除了轻微的头痛和因血液循环减缓而手脚发凉之外，那场实验并没有让我怎样。"
+“记下了一些关于我的感受的笔记之后，我终于又上了楼去睡。那时是凌晨四点。我一路上楼都在笑——笑那些怪诞的楼梯栏杆，笑楼梯窗户那副滑稽的面孔，笑那些家具小丑般的组合，还有楼下那间屋里那只岂有此理的脚凳的记忆；可再没有发生什么惊吓或扰乱我的事，我第二天睡到很晚才醒，一夜无梦，除了轻微的头痛和因血液循环减缓而手脚发凉之外，那场实验并没有让我怎样。”
 
-"恐惧也没了？"医生问。
+“恐惧也没了？”医生问。
 
-"我似乎已经忘了它，或者至少把它归结为不过是紧张罢了。它的真实感确已消散，至少暂时如此，那一整天我写了又写、写了又写。我的笑感似乎奇妙地敏锐了起来，我笔下的人物毫不费力地从真正的幽默之心深处活了过来。我对这实验的结果极其满意。可等到速记员走了、我来读她打出来的那些稿子时，我这才想起她那些突然的惊讶的目光，以及我口述时她抬头看我的那种古怪眼神。我读到的东西令我大吃一惊，几乎不敢相信那是我自己说出来的。"
+“我似乎已经忘了它，或者至少把它归结为不过是紧张罢了。它的真实感确已消散，至少暂时如此，那一整天我写了又写、写了又写。我的笑感似乎奇妙地敏锐了起来，我笔下的人物毫不费力地从真正的幽默之心深处活了过来。我对这实验的结果极其满意。可等到速记员走了、我来读她打出来的那些稿子时，我这才想起她那些突然的惊讶的目光，以及我口述时她抬头看我的那种古怪眼神。我读到的东西令我大吃一惊，几乎不敢相信那是我自己说出来的。”
 
-"为什么呢？"
+“为什么呢？”
 
-"它全走了样。词句，就我记得的来说，确实是我的，可那意思却显得陌生。它吓着了我。那意味全变了。在我本意是要让人物逗人发笑的地方，结果只产生了一些阴暗而怪异的趣味。可怕的影射不知怎的钻进了字里行间。倒也有一种笑，可那是怪诞的、可怖的、令人难受的笑；我试图加以分析，结果只愈发惶恐。那篇小说读起来让我不寒而栗，因为借着这些细微的变化，它不知怎的竟握住了恐怖的灵魂——那伪装成欢闹的恐怖。幽默的骨架还在，如果您明白我的意思，可人物已经变得阴森，他们的笑是邪恶的。"
+“它全走了样。词句，就我记得的来说，确实是我的，可那意思却显得陌生。它吓着了我。那意味全变了。在我本意是要让人物逗人发笑的地方，结果只产生了一些阴暗而怪异的趣味。可怕的影射不知怎的钻进了字里行间。倒也有一种笑，可那是怪诞的、可怖的、令人难受的笑；我试图加以分析，结果只愈发惶恐。那篇小说读起来让我不寒而栗，因为借着这些细微的变化，它不知怎的竟握住了恐怖的灵魂——那伪装成欢闹的恐怖。幽默的骨架还在，如果您明白我的意思，可人物已经变得阴森，他们的笑是邪恶的。”
 
 ===Original===
 "Can you show me this writing?"
@@ -682,25 +682,25 @@ The author shook his head.
 "Pray, go on. I am merely making notes; you shall know their purport fully later."
 
 ===Chinese===
-"能让我看看那些文字吗？"
+“能让我看看那些文字吗？”
 
 作家摇了摇头。
 
-"我把它烧了。"他低声说。"可到头来，虽然当然为此深感不安，我还是说服了自己，认为那是药物某种后遗作用所致，一种反应扭曲了我的心智，让我在原本并不含那层意思的词句和情境里，读出了阴森可怖的诠释。"
+“我把它烧了。”他低声说。“可到头来，虽然当然为此深感不安，我还是说服了自己，认为那是药物某种后遗作用所致，一种反应扭曲了我的心智，让我在原本并不含那层意思的词句和情境里，读出了阴森可怖的诠释。”
 
-"那么与此同时，那个人的存在离开你了吗？"
+“那么与此同时，那个人的存在离开你了吗？”
 
-"没有；它多多少少一直留着。我心念忙碌的时候便忘了它，可一旦闲下来、做白日梦、或者无所事事的时候，它就在我身旁，可怕地左右着我的心——"
+“没有；它多多少少一直留着。我心念忙碌的时候便忘了它，可一旦闲下来、做白日梦、或者无所事事的时候，它就在我身旁，可怕地左右着我的心——”
 
-"具体是以何种方式？"医生打断道。
+“具体是以何种方式？”医生打断道。
 
-"邪恶的、阴谋的念头涌进我脑子里，犯罪的景象，可憎的恶行画面，还有那种坏的想象——这一切迄今为止对我正常的天性来说都是陌生的，甚至是不可能的——"
+“邪恶的、阴谋的念头涌进我脑子里，犯罪的景象，可憎的恶行画面，还有那种坏的想象——这一切迄今为止对我正常的天性来说都是陌生的，甚至是不可能的——”
 
-"黑暗势力对人格的施压。"医生喃喃地说，飞快地记了一笔。
+“黑暗势力对人格的施压。”医生喃喃地说，飞快地记了一笔。
 
-"嗯？我没太听清——"
+“嗯？我没太听清——”
 
-"请说下去。我不过是在记笔记；它的含义回头你会全部知道。"
+“请说下去。我不过是在记笔记；它的含义回头你会全部知道。”
 
 ===Original===
 "Even when my wife returned I was still aware of this Presence in the house; it associated itself with my inner personality in most intimate fashion; and outwardly I always felt oddly constrained to be polite and respectful towards it—to open doors, provide chairs and hold myself carefully deferential when it was about. It became very compelling at last, and, if I failed in any little particular, I seemed to know that it pursued me about the house, from one room to another, haunting my very soul in its inmost abode. It certainly came before my wife so far as my attentions were concerned.
@@ -710,11 +710,11 @@ The author shook his head.
 "That is often true of an overdose," interjected the doctor, "and you may go a mile in a few minutes, or a few yards in a quarter of an hour. It is quite incomprehensible to those who have never experienced it, and is a curious proof that time and space are merely forms of thought."
 
 ===Chinese===
-"即便我妻子回来了，我仍然感觉到这屋里有那个存在；它以最亲密的方式与我的内在人格纠缠在一起；而在外表上，我总有一种古怪的冲动，要对它以礼相待、恭恭敬敬——给它开门，给它搬椅子，它在的时候小心翼翼地侍奉着。到后来这股力量变得十分强悍，倘若我在哪一个小细节上有所疏忽，我便似乎知道它在屋里追着我，从一个房间追到另一个房间，在我灵魂最隐秘的居所里作祟。论及我的殷勤，它当然排在我妻子之前。
+“即便我妻子回来了，我仍然感觉到这屋里有那个存在；它以最亲密的方式与我的内在人格纠缠在一起；而在外表上，我总有一种古怪的冲动，要对它以礼相待、恭恭敬敬——给它开门，给它搬椅子，它在的时候小心翼翼地侍奉着。到后来这股力量变得十分强悍，倘若我在哪一个小细节上有所疏忽，我便似乎知道它在屋里追着我，从一个房间追到另一个房间，在我灵魂最隐秘的居所里作祟。论及我的殷勤，它当然排在我妻子之前。
 
-"可是，让我先把那次实验剂量的故事讲完吧，因为第三天夜里我又服了一次，经历了一番十分相似的体验，同样迟迟不来，来了之后又以一阵虚假的恶魔之笑将我冲得人仰马翻。只不过这一次，改变了的空间和时间尺度颠倒了过来；它缩短了而不是拉长了，以至于我穿衣下楼只花了大约二十秒，而我在书房里待着工作的那两个钟头，简直就像十分钟一样一晃而过。"
+“可是，让我先把那次实验剂量的故事讲完吧，因为第三天夜里我又服了一次，经历了一番十分相似的体验，同样迟迟不来，来了之后又以一阵虚假的恶魔之笑将我冲得人仰马翻。只不过这一次，改变了的空间和时间尺度颠倒了过来；它缩短了而不是拉长了，以至于我穿衣下楼只花了大约二十秒，而我在书房里待着工作的那两个钟头，简直就像十分钟一样一晃而过。”
 
-"服药过量时往往如此，"医生插话道，"你可能几分钟走一英里，也可能一刻钟才走几步路。这对从未经历过的人来说完全不可理解，它是一个古怪的佐证，证明时间和空间不过是思想的形式而已。"
+“服药过量时往往如此，”医生插话道，“你可能几分钟走一英里，也可能一刻钟才走几步路。这对从未经历过的人来说完全不可理解，它是一个古怪的佐证，证明时间和空间不过是思想的形式而已。”
 
 ===Original===
 "This time," Pender went on, talking more and more rapidly in his excitement, "another extraordinary effect came to me, and I experienced a curious changing of the senses, so that I perceived external things through one large main sense-channel instead of through the five divisions known as sight, smell, touch, and so forth. You will, I know, understand me when I tell you that I *heard* sights and *saw* sounds. No language can make this comprehensible, of course, and I can only say, for instance, that the striking of the clock I saw as a visible picture in the air before me. I saw the sounds of the tinkling bell. And in precisely the same way I heard the colours in the room, especially the colours of those books in the shelf behind you. Those red bindings I heard in deep sounds, and the yellow covers of the French bindings next to them made a shrill, piercing note not unlike the chattering of starlings. That brown bookcase muttered, and those green curtains opposite kept up a constant sort of rippling sound like the lower notes of a wood-horn. But I only was conscious of these sounds when I looked steadily at the different objects, and thought about them. The room, you understand, was not full of a chorus of notes; but when I concentrated my mind upon a colour, I heard, as well as saw, it."
@@ -722,9 +722,9 @@ The author shook his head.
 "That is a known, though rarely obtained, effect of *Cannabis indica*," observed the doctor. "And it provoked laughter again, did it?"
 
 ===Chinese===
-"这一次，"彭德尔接着说，越说越激动，话也越说越快，"又一个非同寻常的效果降临到我身上，我经历了一种感官的古怪互换，以至于我通过一条宽大的主感官通道来感知外在事物，而不是通过视觉、嗅觉、触觉等等那五种分立的渠道。我想您会明白我的意思的——我*听见了*景象，*看见了*声音。当然，任何语言都没法把这说清楚，我只能举例说，钟声的敲响，我在眼前的空气里看见了一幅可见的画面。我看见了那叮叮当当的钟声。而我也以完全相同的方式，听见了屋里的颜色，尤其是您身后书架上那些书的颜色。那些红色的封皮我听成低沉的声响，旁边那些法文装订的黄色封面则发出一种尖厉刺耳的音，颇像椋鸟的聒噪。那只棕色的书柜嘟嘟囔囔，对面那些绿色的窗帘则持续发出一种潺潺的声响，像木管低音区的几个音符。可我只有在定定地注视不同的物件、并想着它们的时候，才意识到这些声响。您要明白，屋里并不是充满了齐鸣的和声；可当我把心神集中到一种颜色上时，我既看见了它，也听见了它。"
+“这一次，”彭德尔接着说，越说越激动，话也越说越快，“又一个非同寻常的效果降临到我身上，我经历了一种感官的古怪互换，以至于我通过一条宽大的主感官通道来感知外在事物，而不是通过视觉、嗅觉、触觉等等那五种分立的渠道。我想您会明白我的意思的——我*听见了*景象，*看见了*声音。当然，任何语言都没法把这说清楚，我只能举例说，钟声的敲响，我在眼前的空气里看见了一幅可见的画面。我看见了那叮叮当当的钟声。而我也以完全相同的方式，听见了屋里的颜色，尤其是您身后书架上那些书的颜色。那些红色的封皮我听成低沉的声响，旁边那些法文装订的黄色封面则发出一种尖厉刺耳的音，颇像椋鸟的聒噪。那只棕色的书柜嘟嘟囔囔，对面那些绿色的窗帘则持续发出一种潺潺的声响，像木管低音区的几个音符。可我只有在定定地注视不同的物件、并想着它们的时候，才意识到这些声响。您要明白，屋里并不是充满了齐鸣的和声；可当我把心神集中到一种颜色上时，我既看见了它，也听见了它。”
 
-"这是印度大麻的一种已知、却难得出现的效果。"医生说道。"它又引发了笑，是吗？"
+“这是印度大麻的一种已知、却难得出现的效果。”医生说道。“它又引发了笑，是吗？”
 
 ===Original===
 "Only the muttering of the cupboard-bookcase made me laugh. It was so like a great animal trying to get itself noticed, and made me think of a performing bear—which is full of a kind of pathetic humour, you know. But this mingling of the senses produced no confusion in my brain. On the contrary, I was unusually clearheaded and experienced an intensification of consciousness, and felt marvellously alive and keen-minded.
@@ -744,21 +744,21 @@ Pender hesitated a moment for words, casting about with his hands in the air and
 "Here is all that remains of the pictures, you see," he added, pushing a number of loose sheets under the doctor's eyes; "nothing but a few scrawly lines. That's all I found the next morning. I had really drawn no heads at all—nothing but those lines and blots and wriggles. The pictures were entirely subjective, and existed only in my mind which constructed them out of a few wild strokes of the pen. Like the altered scale of space and time it was a complete delusion. These all passed, of course, with the passing of the drug's effects. But the other thing did not pass. I mean, the presence of that Dark Soul remained with me. It is here still. It is real. I don't know how I can escape from it."
 
 ===Chinese===
-"只有那只柜式书柜的嘟囔让我笑了。它太像一头巨兽在设法引人注意了，让我想起一头耍把戏的熊——您知道，那其中满是某种可悲的幽默。可这种感官的交融并没有在我的头脑里造成混乱。恰恰相反，我异常地头脑清明，经历了一种意识的强化，觉得自己生机勃发、心思敏锐到了奇妙的地步。
+“只有那只柜式书柜的嘟囔让我笑了。它太像一头巨兽在设法引人注意了，让我想起一头耍把戏的熊——您知道，那其中满是某种可悲的幽默。可这种感官的交融并没有在我的头脑里造成混乱。恰恰相反，我异常地头脑清明，经历了一种意识的强化，觉得自己生机勃发、心思敏锐到了奇妙的地步。
 
-"更有甚者，当我顺着一股画速写的冲动拿起一支铅笔——画画平日并非我的所长——我发现我什么也画不出来，只能画人头，事实上，只能画一颗头——永远是同一颗——一颗肤色黝黑的女人的头，五官巨大而可怕，左眼耷拉得厉害；而且画得那样好，您可以想象我多么惊讶——"
+“更有甚者，当我顺着一股画速写的冲动拿起一支铅笔——画画平日并非我的所长——我发现我什么也画不出来，只能画人头，事实上，只能画一颗头——永远是同一颗——一颗肤色黝黑的女人的头，五官巨大而可怕，左眼耷拉得厉害；而且画得那样好，您可以想象我多么惊讶——”
 
-"那张脸的表情呢——？"
+“那张脸的表情呢——？”
 
 彭德尔迟疑了一阵，找不着词，双手在空中比画着，耸了耸肩。一阵清晰可辨的战栗掠过他全身。
 
-"我只能说那是——*黑暗*，"他低声答道；"一张黑暗而邪恶的灵魂的脸。"
+“我只能说那是——*黑暗*，”他低声答道；“一张黑暗而邪恶的灵魂的脸。”
 
-"那些你也毁了？"医生尖锐地问。
+“那些你也毁了？”医生尖锐地问。
 
-"不；画我还留着。"他一笑说，站起身从身后写字台的抽屉里去取。
+“不；画我还留着。”他一笑说，站起身从身后写字台的抽屉里去取。
 
-"您看，画就剩这些了，"他补充道，把几张散页推到医生眼前；"不过几条潦草的线条。这是第二天早上我看到的全部。我实际上根本没画出过任何人头——只有那些线条、墨点和弯弯扭扭的笔画。那些画完全是主观的，只存在于我的心里，是我的心用几笔狂乱的线条构建出来的。和那改变了的时空尺度一样，它是彻头彻尾的幻觉。这一切当然都随着药效的消退而消退了。可有一样东西没有消退。我是说，那个黑暗之灵的存在一直留在我身边。它此刻还在这里。它是真实的。我不知道怎样才能逃开它。"
+“您看，画就剩这些了，”他补充道，把几张散页推到医生眼前；“不过几条潦草的线条。这是第二天早上我看到的全部。我实际上根本没画出过任何人头——只有那些线条、墨点和弯弯扭扭的笔画。那些画完全是主观的，只存在于我的心里，是我的心用几笔狂乱的线条构建出来的。和那改变了的时空尺度一样，它是彻头彻尾的幻觉。这一切当然都随着药效的消退而消退了。可有一样东西没有消退。我是说，那个黑暗之灵的存在一直留在我身边。它此刻还在这里。它是真实的。我不知道怎样才能逃开它。”
 
 ===Original===
 "It is attached to the house, not to you personally. You must leave the house."
@@ -778,21 +778,21 @@ He screwed his face up and looked about the room as though he expected to see so
 "And shocking!" He passed his hand over his eyes a moment and let the breath escape softly through his teeth. "Yet most damnably clever in the consummate way the vile suggestions are insinuated under cover of a kind of high drollery. My stenographer left me of course—and I've been afraid to take another—"
 
 ===Chinese===
-"它是附在这所房子上的，不是附在你本人身上。你必须离开这所房子。"
+“它是附在这所房子上的，不是附在你本人身上。你必须离开这所房子。”
 
-"是的。只是我离开不起这所房子，因为我的写作是我唯一的生计，而且——唉，您看，自从这一变故之后，我连写都写不出来了。我现在写的这些没有笑意的小说太可怕了，带着那种对笑的嘲弄，那种恶魔般的暗示。可怕？再这样下去我会发疯的。"
+“是的。只是我离开不起这所房子，因为我的写作是我唯一的生计，而且——唉，您看，自从这一变故之后，我连写都写不出来了。我现在写的这些没有笑意的小说太可怕了，带着那种对笑的嘲弄，那种恶魔般的暗示。可怕？再这样下去我会发疯的。”
 
 他扭歪了脸，四下打量着屋子，仿佛期待看见某个作祟的形影。
 
-"我的实验所引出的、这所房子里的这股势力，在一瞬间、在猝然一击之下，扼杀了我幽默的源泉，尽管我仍在继续写滑稽小说——我多少有些名气，您知道的——可我的灵感已经枯竭，我写下的东西有许多我都不得不烧掉——是的，医生，烧掉，在任何人看见之前。"
+“我的实验所引出的、这所房子里的这股势力，在一瞬间、在猝然一击之下，扼杀了我幽默的源泉，尽管我仍在继续写滑稽小说——我多少有些名气，您知道的——可我的灵感已经枯竭，我写下的东西有许多我都不得不烧掉——是的，医生，烧掉，在任何人看见之前。”
 
-"与你的心智和人格完全格格不入？"
+“与你的心智和人格完全格格不入？”
 
-"完全！就好像是另一个人写的——"
+“完全！就好像是另一个人写的——”
 
-"啊！"
+“啊！”
 
-"而且骇人！"他用手在眼前一掩，让一口气从牙缝里轻轻泄出。"然而在那下流暗示被塞进一种高超的滑稽的幌子之下的手法上，却又该死地精明到了家。我的速记员当然辞工不干了——我也一直不敢再雇一个——"
+“而且骇人！”他用手在眼前一掩，让一口气从牙缝里轻轻泄出。“然而在那下流暗示被塞进一种高超的滑稽的幌子之下的手法上，却又该死地精明到了家。我的速记员当然辞工不干了——我也一直不敢再雇一个——”
 ===Original===
 John Silence got up and began to walk about the room leisurely without speaking; he appeared to be examining the pictures on the wall and reading the names of the books lying about. Presently he paused on the hearthrug, with his back to the fire, and turned to look his patient quietly in the eyes. Pender's face was grey and drawn; the hunted expression dominated it; the long recital had told upon him.
 
@@ -809,15 +809,15 @@ Pender heaved a deep sigh and tried to return the smile.
 ===Chinese===
 约翰·寂静站起身，一言不发地在屋里踱起步来，慢慢地走着；他似乎在端详墙上的画，又像在读那些散放着的书的书名。不久他在炉前的地毯上停下，背对着炉火，转过身来平静地直视病人的眼睛。彭德尔的脸色灰败而憔悴；那如被猎逐的神情占据了它；这番长长的讲述已在他身上留下了痕迹。
 
-"谢谢你，彭德尔先生，"他说，那张沉静而精致的脸庞上透出一种奇妙的光彩；"谢谢你的真诚和坦白。不过我想，现在已没有什么再需要问你的了。"他久久地审视着作家那张憔悴的脸，有意把对方的目光引到自己的目光上来，然后以一种充满力量和信心的神色迎上去，那神色足以给最怯懦的灵魂注入勇气。"而且，首先，"他愉快地微笑着补充道，"让我毫不犹豫地向你保证，你完全不必惊慌，因为你并不比我自己更疯癫或更迷乱——"
+“谢谢你，彭德尔先生，”他说，那张沉静而精致的脸庞上透出一种奇妙的光彩；“谢谢你的真诚和坦白。不过我想，现在已没有什么再需要问你的了。”他久久地审视着作家那张憔悴的脸，有意把对方的目光引到自己的目光上来，然后以一种充满力量和信心的神色迎上去，那神色足以给最怯懦的灵魂注入勇气。“而且，首先，”他愉快地微笑着补充道，“让我毫不犹豫地向你保证，你完全不必惊慌，因为你并不比我自己更疯癫或更迷乱——”
 
 彭德尔深深地叹了口气，努力想回报一个微笑。
 
-"——而据我目前的判断，这不过是一桩非常奇特的心灵入侵的病例，而且是一桩非常险恶的心灵入侵，如果你多少明白我的意思的话——"
+“——而据我目前的判断，这不过是一桩非常奇特的心灵入侵的病例，而且是一桩非常险恶的心灵入侵，如果你多少明白我的意思的话——”
 
-"这个词挺古怪；您方才也用过，"作家疲倦地说，却急切地听着诊断的每一个字，深深感动于那份没有立刻把他往疯人院一推了之的、富有见识的同情。
+“这个词挺古怪；您方才也用过，”作家疲倦地说，却急切地听着诊断的每一个字，深深感动于那份没有立刻把他往疯人院一推了之的、富有见识的同情。
 
-"也许吧，"对方答道，"而且你也得承认，这是一种古怪的病症，然而它并非为古人所不知，也许也并非为那些承认在某种致病条件下这一界与另一界之间可以自由行动的现代人所不知。"
+“也许吧，”对方答道，“而且你也得承认，这是一种古怪的病症，然而它并非为古人所不知，也许也并非为那些承认在某种致病条件下这一界与另一界之间可以自由行动的现代人所不知。”
 
 ===Original===
 "And you think," asked Pender hastily, "that it is all primarily due to the Cannabis? There is nothing radically amiss with myself—nothing incurable, or—?"
@@ -827,11 +827,11 @@ Pender heaved a deep sigh and tried to return the smile.
 "You look puzzled. You do not quite gather what I am driving at; and it is not to be expected that you should, for you, I suppose, are the nominal Christian with the nominal Christian's lofty standard of ethics, and his utter ignorance of spiritual possibilities. Beyond a somewhat childish understanding of 'spiritual wickedness in high places,' you probably have no conception of what is possible once you breakdown the slender gulf that is mercifully fixed between you and that Outer World. But my studies and training have taken me far outside these orthodox trips, and I have made experiments that I could scarcely speak to you about in language that would be intelligible to you."
 
 ===Chinese===
-"那么您认为，"彭德尔急切地问，"这一切根本上是由那印度大麻引起的？我自己并没有什么根本性的毛病——并非不可救药，或者——？"
+“那么您认为，”彭德尔急切地问，“这一切根本上是由那印度大麻引起的？我自己并没有什么根本性的毛病——并非不可救药，或者——？”
 
-"完全归咎于那次过量服药，"寂静医生斩钉截铁地答道，"归咎于那药对你心灵之存在的直接作用。它使你变得异常敏感，让你对一种提高了的振动速率起了反应。而且我得告诉你，彭德尔先生，你的实验本可能招致远为可怖的后果。它使你与一类颇为特殊的不见之灵发生了接触，不过据我看，是主要属于人类的那一类。然而，你本来也同样可能被一下子拽出了人类的范围之外，那样的后果将是极其可怖的。果真如此，你如今也不会坐在这里讲述这个故事了。这一层我倒不必吓唬你，只是作为一个告诫提一提，以你经过这番遭遇之后的见识，你不会误解或低估它的。
+“完全归咎于那次过量服药，”寂静医生斩钉截铁地答道，“归咎于那药对你心灵之存在的直接作用。它使你变得异常敏感，让你对一种提高了的振动速率起了反应。而且我得告诉你，彭德尔先生，你的实验本可能招致远为可怖的后果。它使你与一类颇为特殊的不见之灵发生了接触，不过据我看，是主要属于人类的那一类。然而，你本来也同样可能被一下子拽出了人类的范围之外，那样的后果将是极其可怖的。果真如此，你如今也不会坐在这里讲述这个故事了。这一层我倒不必吓唬你，只是作为一个告诫提一提，以你经过这番遭遇之后的见识，你不会误解或低估它的。
 
-"你看上去很困惑。你并不十分明白我的意思；这也不该指望你能明白，因为我想，你大约是个名义上的基督徒，有着名义上的基督徒那崇高的伦理标准，以及对于心灵方面的种种可能性的全然无知。除了对'在高处的心灵之恶'有一种多少孩子气的理解之外，你对于一旦冲垮那道仁慈地横亘在你与那外在世界之间的纤薄鸿沟之后可能发生什么，恐怕毫无概念。可我的研究和训练早已将我带出了这些正统的藩篱，我做过的那些实验，几乎无法用你能听懂的语言对你言说。"
+“你看上去很困惑。你并不十分明白我的意思；这也不该指望你能明白，因为我想，你大约是个名义上的基督徒，有着名义上的基督徒那崇高的伦理标准，以及对于心灵方面的种种可能性的全然无知。除了对‘在高处的心灵之恶’有一种多少孩子气的理解之外，你对于一旦冲垮那道仁慈地横亘在你与那外在世界之间的纤薄鸿沟之后可能发生什么，恐怕毫无概念。可我的研究和训练早已将我带出了这些正统的藩篱，我做过的那些实验，几乎无法用你能听懂的语言对你言说。”
 
 ===Original===
 He paused a moment to note the breathless interest of Pender's face and manner. Every word he uttered was calculated; he knew exactly the value and effect of the emotions he desired to waken in the heart of the afflicted being before him.
@@ -853,19 +853,19 @@ He paused a moment to note the breathless interest of Pender's face and manner. 
 ===Chinese===
 他停了片刻，留意到彭德尔的脸色和举止间那屏息以待的关注。他吐出的每一个字都是经过算计的；他清楚地知道，他想在这位受苦之人心中唤醒的情感，其价值和效果各为何。
 
-"而凭借我从种种经历中所得的某些知识，"他平静地接着说，"我可以如前所说，将你的病诊断为一种心灵入侵。"
+“而凭借我从种种经历中所得的某些知识，”他平静地接着说，“我可以如前所说，将你的病诊断为一种心灵入侵。”
 
-"那么这种——呃——入侵的性质呢？"这位莫名其妙的幽默小说作家结结巴巴地问。
+“那么这种——呃——入侵的性质呢？”这位莫名其妙的幽默小说作家结结巴巴地问。
 
-"我不妨直说，我尚不十分清楚，"寂静医生答道，"这没有理由隐瞒。我也许先得做一两个实验——"
+“我不妨直说，我尚不十分清楚，”寂静医生答道，“这没有理由隐瞒。我也许先得做一两个实验——”
 
-"在我身上？"彭德尔倒抽一口气。
+“在我身上？”彭德尔倒抽一口气。
 
-"不完全是，"医生带着一丝严肃的微笑说，"但也许需要你的协助。我要测试一下这房子的状况——弄清楚，哪怕是不可能的，那些力量的性质，那个一直纠缠你的古怪人格的性质——"
+“不完全是，”医生带着一丝严肃的微笑说，“但也许需要你的协助。我要测试一下这房子的状况——尽可能弄清楚那些力量的性质，那个一直纠缠你的古怪人格的性质——”
 
-"那么眼下您对究竟是谁——是什么——为什么——毫无头绪吗？"对方在一阵兴趣、恐惧和惊愕的狂乱中问道。
+“那么眼下您对究竟是谁——是什么——为什么——毫无头绪吗？”对方在一阵兴趣、恐惧和惊愕的狂乱中问道。
 
-"我倒是有很不错的想法，只是没有证据。"医生答道。"那药改变时空尺度、交融感官的效果，与入侵本身并无根本的关联。只要谁蠢到去服一剂实验用的量，都会有这些效果。你的病例中不同寻常的，是另外一些特征。你看，你如今接触到的，是某些仍在这所房子里活跃着的、狂暴的情感、欲望和意图，它们是过去曾住在这里的某个强大而邪恶的人格所制造的。那是多久以前的事、又为何至今仍如此顽强地存留，我说不确切。但我判断，它们不过是些凭其当初骇人的冲劲而惯性运作的力量罢了。"
+“我倒是有很不错的想法，只是没有证据。”医生答道。“那药改变时空尺度、交融感官的效果，与入侵本身并无根本的关联。只要谁蠢到去服一剂实验用的量，都会有这些效果。你的病例中不同寻常的，是另外一些特征。你看，你如今接触到的，是某些仍在这所房子里活跃着的、狂暴的情感、欲望和意图，它们是过去曾住在这里的某个强大而邪恶的人格所制造的。那是多久以前的事、又为何至今仍如此顽强地存留，我说不确切。但我判断，它们不过是些凭其当初骇人的冲劲而惯性运作的力量罢了。”
 
 ===Original===
 "Not directed by a living being, a conscious will, you mean?"
@@ -877,13 +877,13 @@ Pender stared fixedly at his companion, plain horror showing in his eyes. But he
 "In your case, predisposed by the action of the drug, you have experienced the rush of these forces in undiluted strength. They wholly obliterate in you the sense of humour, fancy, imagination—all that makes for cheerfulness and hope. They seek, though perhaps automatically only, to oust your own thoughts and establish themselves in their place. You are the victim of a psychical invasion. At the same time, you have become clairvoyant in the true sense. You are also a clairvoyant victim."
 
 ===Chinese===
-"您的意思是，并非由一个活人、一个有意识的意志在指挥？"
+“您的意思是，并非由一个活人、一个有意识的意志在指挥？”
 
-"也许不是——但并不因此而少了危险，反而更难对付。我没法在几分钟内向你解释清楚这类事物的本质，因为你没有做过那些能让你跟上我的研究；但我有理由相信，一个人死去、肉身消解之时，他的力量仍可能存留，并以一种盲目的、无意识的方式继续作用。通常它们很快便自行消散，可在一个人格极为强大的情形下，它们或许能延续很久。而且在某些情形下——我倾向于认为本案即是其一——这些力量可能与某些非人类的实体合流，这些实体由此无限期地延续其生命，并将其力量增长到令人难以置信的程度。倘若原本的人格是邪恶的，被那遗留的力量所吸引来的生灵也必是邪恶的。就本案而言，我想，一位心思与才智都极为强大、品行又十恶不赦的女子，在很久以前所留下的念头和意图，已经经历了一场非同寻常而又可怖的壮大。现在，你可多少明白我指的是什么了吧？"
+“也许不是——但并不因此而少了危险，反而更难对付。我没法在几分钟内向你解释清楚这类事物的本质，因为你没有做过那些能让你跟上我的研究；但我有理由相信，一个人死去、肉身消解之时，他的力量仍可能存留，并以一种盲目的、无意识的方式继续作用。通常它们很快便自行消散，可在一个人格极为强大的情形下，它们或许能延续很久。而且在某些情形下——我倾向于认为本案即是其一——这些力量可能与某些非人类的实体合流，这些实体由此无限期地延续其生命，并将其力量增长到令人难以置信的程度。倘若原本的人格是邪恶的，被那遗留的力量所吸引来的生灵也必是邪恶的。就本案而言，我想，一位心思与才智都极为强大、品行又十恶不赦的女子，在很久以前所留下的念头和意图，已经经历了一场非同寻常而又可怖的壮大。现在，你可多少明白我指的是什么了吧？”
 
 彭德尔死死地盯着他的同伴，眼中明明白白地写着恐惧。可他找不出话来说，医生便接着讲——
 
-"就你的情形而言，因药物的作用而预先有了倾向，你便以未掺水的原劲，经历了这些力量的冲刷。它们在你身上彻底抹去了幽默感、幻想、想象力——一切滋生欢快与希望的东西。它们试图——尽管也许只是自动地——驱逐你自己的念头、取而代之。你是一场心灵入侵的受害者。与此同时，你也已成了真正意义上的透视者。你也是一个透视的受害者。"
+“就你的情形而言，因药物的作用而预先有了倾向，你便以未掺水的原劲，经历了这些力量的冲刷。它们在你身上彻底抹去了幽默感、幻想、想象力——一切滋生欢快与希望的东西。它们试图——尽管也许只是自动地——驱逐你自己的念头、取而代之。你是一场心灵入侵的受害者。与此同时，你也已成了真正意义上的透视者。你也是一个透视的受害者。”
 
 ===Original===
 Pender mopped his face and sighed. He left his chair and went over to the fireplace to warm himself.
@@ -899,13 +899,13 @@ The author poked the fire vigorously, emotion rising in him like a tide. He glan
 ===Chinese===
 彭德尔抹了一把脸，叹了口气。他离开椅子，走到壁炉前去取暖。
 
-"你一定觉得我这样说话，要么是个庸医，要么是个疯子。"寂静医生笑道。"可那无关紧要。我是来帮你的，只要你怎么说就怎么做，我就能帮你。办法很简单：你必须立刻搬离这所房子。哦，不必管那些难处；那些我们一起解决。我可以把另一所房子供你使用，或者由我来接下这所房子的租约，日后把它拆了。你的案子令我极感兴趣，我打算管到底，让你不必忧虑，明天就能回到你从前的工作轨道上去！那药为你、也就为我，提供了一条通往一段极有兴味的经历的捷径。我倒要谢谢你才是。"
+“你一定觉得我这样说话，要么是个庸医，要么是个疯子。”寂静医生笑道。“可那无关紧要。我是来帮你的，只要你怎么说就怎么做，我就能帮你。办法很简单：你必须立刻搬离这所房子。哦，不必管那些难处；那些我们一起解决。我可以把另一所房子供你使用，或者由我来接下这所房子的租约，日后把它拆了。你的案子令我极感兴趣，我打算管到底，让你不必忧虑，明天就能回到你从前的工作轨道上去！那药为你、也就为我，提供了一条通往一段极有兴味的经历的捷径。我倒要谢谢你才是。”
 
 作家使劲拨着炉火，情感如潮水般在胸中涌起。他紧张地朝门瞥了一眼。
 
-"没有必要惊动你妻子，也不必把我们谈话的细节告诉她，"对方平静地说。"让她知道你很快就会重新拥有你的幽默感和健康，再说我借你另一所房子住六个月就是了。与此同时，我也许有权使用这所房子一两个晚上来做我的实验。我们之间，这么说定了吧？"
+“没有必要惊动你妻子，也不必把我们谈话的细节告诉她，”对方平静地说。“让她知道你很快就会重新拥有你的幽默感和健康，再说我借你另一所房子住六个月就是了。与此同时，我也许有权使用这所房子一两个晚上来做我的实验。我们之间，这么说定了吧？”
 
-"我只能说打心底里感谢您。"彭德尔结结巴巴地说，感激之情找不到言辞来表达。
+“我只能说打心底里感谢您。”彭德尔结结巴巴地说，感激之情找不到言辞来表达。
 
 ===Original===
 Then he hesitated for a moment, searching the doctor's face anxiously.
@@ -947,37 +947,37 @@ Pender stared as if his eyes would drop out upon the floor, and then led the way
 ===Chinese===
 随即他又迟疑了片刻，焦急地审视着医生的脸。
 
-"那么您对这房子的实验呢？"他终于问道。
+“那么您对这房子的实验呢？”他终于问道。
 
-"再简单不过了，我亲爱的彭德尔先生。虽然我自己是个经过人工训练的通灵者，因而照理说能觉察到离体之灵的存在，可我至今在这里什么也没感觉到。这让我确信，这里作用着的力量非同寻常。我打算做的，是做一个实验，目的是把这股邪恶引出来，可以说是把它从巢穴里诱出来，好让它*从我身上发泄净尽*、永远消散。我已经接种过了，"他补充道，"我自认已有免疫力。"
+“再简单不过了，我亲爱的彭德尔先生。虽然我自己是个经过人工训练的通灵者，因而照理说能觉察到离体之灵的存在，可我至今在这里什么也没感觉到。这让我确信，这里作用着的力量非同寻常。我打算做的，是做一个实验，目的是把这股邪恶引出来，可以说是把它从巢穴里诱出来，好让它*从我身上发泄净尽*、永远消散。我已经接种过了，”他补充道，“我自认已有免疫力。”
 
-"老天爷在上！"作家倒抽一口气，瘫倒在一张椅子里。
+“老天爷在上！”作家倒抽一口气，瘫倒在一张椅子里。
 
-"底下的地狱在下面！也许是更贴切的惊呼。"医生笑道。"不过说正经的，彭德尔先生，这就是我打算做的——征得你的同意。"
+“地狱在下！也许是更贴切的惊呼。”医生笑道。“不过说正经的，彭德尔先生，这就是我打算做的——征得你的同意。”
 
-"当然，当然，"对方叫道，"您有我的同意，也有我最美好的祝愿，祝您成功。我看不出有什么可以反对的，只是——"
+“当然，当然，”对方叫道，“您有我的同意，也有我最美好的祝愿，祝您成功。我看不出有什么可以反对的，只是——”
 
-"只是什么？"
+“只是什么？”
 
-"我求老天爷，您不会一个人来做这个实验吧，会吗？"
+“我求老天爷，您不会一个人来做这个实验吧，会吗？”
 
-"哦，天哪，不；不会一个人。"
+“哦，天哪，不；不会一个人。”
 
-"您会带上一个神经强健的同伴，万一出事也靠得住的同伴吧，会吗？"
+“您会带上一个神经强健的同伴，万一出事也靠得住的同伴吧，会吗？”
 
-"我会带两个同伴。"医生说。
+“我会带两个同伴。”医生说。
 
-"啊，那就好。我放心了。我确信您的熟人里一定有这样的人，他们——"
+“啊，那就好。我放心了。我确信您的熟人里一定有这样的人，他们——”
 
-"我不打算带人，彭德尔先生。"
+“我不打算带人，彭德尔先生。”
 
 对方猛地抬起头。
 
-"不带人，也不带女人；更不带小孩。"
+“不带人，也不带女人；更不带小孩。”
 
-"我不明白。那您要带谁？"
+“我不明白。那您要带谁？”
 
-"动物。"医生解释道，忍不住为对方脸上惊讶的神情微微一笑——"两只动物，一只猫和一只狗。"
+“动物。”医生解释道，忍不住为对方脸上惊讶的神情微微一笑——“两只动物，一只猫和一只狗。”
 
 彭德尔瞪大了眼，眼珠子简直要掉到地板上，然后一言不发地引路走向隔壁，他妻子正在那里等他们喝茶。
 
@@ -1001,7 +1001,7 @@ Cats, in particular, he believed, were almost continuously conscious of a larger
 He selected his animals, therefore, with wisdom so that they might afford a differing test, each in its own way, and that one should not merely communicate its own excitement to the other. He took a dog and a cat.
 
 ===Chinese===
-寂静医生打算借动物的敏感来测试这所建筑气场中任何异常的状况，因此他凭审慎与判断来挑选动物。他相信（并且已经做过一些离奇的实验来加以证明），动物比人类更经常、也更真实地具有透视力。他深信，它们当中许多拥有远胜于那种单纯的感官敏锐——那种为一切荒野居民所共有、感官格外警觉的敏锐——的感知力；它们具有他所谓的"动物的透视力"，而从他对马、狗、猫乃至鸟类的实验中，他得出了一些推论，不过这些此处无须详述。
+寂静医生打算借动物的敏感来测试这所建筑气场中任何异常的状况，因此他凭审慎与判断来挑选动物。他相信（并且已经做过一些离奇的实验来加以证明），动物比人类更经常、也更真实地具有透视力。他深信，它们当中许多拥有远胜于那种单纯的感官敏锐——那种为一切荒野居民所共有、感官格外警觉的敏锐——的感知力；它们具有他所谓的“动物的透视力”，而从他对马、狗、猫乃至鸟类的实验中，他得出了一些推论，不过这些此处无须详述。
 
 他尤其相信，猫几乎持续不断地意识着一个更为广阔的视觉领域，那领域细致到连照相机也拍不出来，远非常人的器官所能企及。他还进一步观察到：狗在这类现象面前通常惊恐万分，而猫则相反，会被安抚、会感到满足。它们欢迎种种显灵，视之为某种格外属于它们自己那个领域的东西。
 
@@ -1017,7 +1017,7 @@ All its forces ran to intelligence—secret intelligence, the wordless incalcula
 ===Chinese===
 他选的那只猫，如今已长得齐齐整整，从幼时起便跟着他——那是一段令人困惑的甜蜜与放肆的淘气并存的幼年。它任性而又多幻想，总是在屋子的角落里玩着自己那套神秘的游戏，朝着看不见的虚无扑跳，侧身跃入空中，又用穿着小软靴似的脚落在地毯的另一处，神态却是一派庄严的认真，仿佛这番表演于它自身的安好乃是必需，而非为了取悦愚蠢的人类观众。正煞有介事地舔着毛，它会忽然一惊，抬起头来，似乎在凝视某个看不见的东西的逼近，把小脑袋侧到一边，伸出一只天鹅绒般的爪子小心翼翼地探一探。然后它又走了神，以同样专注的神情盯着另一个方向（无非是要迷惑旁观者罢了），接着又突然狂热地舔起自己的身子来，不过换了个全然不同的位置。除了胸口一撮白毛，它通体乌黑。它的名字叫——烟（Smoke）。
 
-"烟"这个名字，既描绘了它的性情，也描绘了它的外貌。它的动作，它的个性，它那一副毛茸茸的、藏着诸多秘密的小小身躯的姿态，它那精灵般的飘忽难捉，这一切加起来，都印证了它这个名字；而一位细腻的画家或许会把它画成一缕飘浮的轻烟，其下的火只在两处泄露了自己——那双灼灼发光的眼睛。
+“烟”这个名字，既描绘了它的性情，也描绘了它的外貌。它的动作，它的个性，它那一副毛茸茸的、藏着诸多秘密的小小身躯的姿态，它那精灵般的飘忽难捉，这一切加起来，都印证了它这个名字；而一位细腻的画家或许会把它画成一缕飘浮的轻烟，其下的火只在两处泄露了自己——那双灼灼发光的眼睛。
 
 它一切的力气都汇到了智力上——隐秘的智力，猫的那种无言的、无从估量的直觉。它确实是手头这桩差事的*不二之*猫。
 
@@ -1119,7 +1119,7 @@ After reading a dozen pages, however, he realised that his mind was really occup
 ===Chinese===
 寂静降临在屋子里。深沉的静谧之中，只有毡垫上那只狗的呼吸声传来，像计着分秒的时间的脉搏；而窗外沿台上雾水不停的滴答声，凄凉地印证着外面那个夜晚的苦寒。炉火沉入炉栅、火焰收了它的威势之后，煤块那柔软的爆裂声也越来越轻、越来越听不见了。
 
-此时已过了十一点，寂静医生重新埋头于他的书。他读着印在纸上的文字，浮泛地领会着它们的意思，却不曾激起那些本该伴随有趣阅读而来的联想与念头的连锁。在这表象之下，他全部的心神始终都在守望、倾听、等待着可能到来的东西。他自己并不奢望，却也不愿被打个措手不及。何况，那两只动物——他灵敏的晴雨表——已经不顾一切地睡死了过去。
+此时已过了十一点，寂静医生重新埋头于他的书。他读着印在纸上的文字，浮泛地领会着它们的意思，却不曾激起那些本该伴随有趣阅读而来的联想与念头的连锁。在这表象之下，他全部的心神始终都在守望、倾听、等待着可能到来的东西。他自己并不奢望，却也不愿被打个措手不及。何况，那两只动物——他灵敏的晴雨表——已经径自沉沉睡去了。
 
 然而读了十几页之后，他发觉自己的心其实是在回味彭德尔那桩非凡故事的种种细节，已不再需要靠研读眼前这些枯燥的段落来稳住想象了。于是他放下书，任自己的思绪停留在那桩案子的种种细节上。至于那些含义究竟为何的揣测，他却严格地摁了下去，因为他知道，这类念头作用于想象，就像风之于炉中灼灼的余烬。
 
@@ -1197,7 +1197,7 @@ For several minutes John Silence watched the performance of the cat with profoun
 
 好几分钟里，约翰·寂静全神贯注地、不加干涉地注视着那猫的表演。然后他唤那动物的名字。
 
-"烟，你这个神秘的小东西，你到底在干什么？"他用哄劝的口气说。
+“烟，你这个神秘的小东西，你到底在干什么？”他用哄劝的口气说。
 
 ===Original===
 The cat looked up at him for a moment, smiling in its ecstasy, blinking its eyes, but too happy to pause. He spoke to it again. He called to it several times, and each time it turned upon him its blazing eyes, drunk with inner delight, opening and shutting its lips, its body large and rigid with excitement. Yet it never for one instant paused in its short journeys to and fro.
@@ -1213,7 +1213,7 @@ Again the cat looked up at him for a brief second, and then continued its sentry
 
 他准确地记下了它所做的：它走的是——他看得出——每次同样的步数，大约六七步，然后猛地转身原路折回。他以地毯上大玫瑰花的纹样来丈量。它保持同一个方向、同一条线。它的举止，简直就像在蹭一件实实在在的东西。毫无疑问，地毯那一条上站着什么东西，某种医生看不见的东西，某种令狗惊恐、却令猫得到不可言说的欢愉的东西。
 
-"小烟！"他又唤道，"小烟，你这个黑色的谜，是什么叫你这样兴奋？"
+“小烟！”他又唤道，“小烟，你这个黑色的谜，是什么叫你这样兴奋？”
 
 那猫又抬头看了他短短一秒，然后继续它的哨兵步伐，幸福至极，全神贯注。而在注视着它的那一瞬间，医生觉察到一缕隐约的不安在自己生命的深处蠕动，此刻汇聚到了眼前这个诡异生灵的古怪举止之上。
 
@@ -1221,7 +1221,7 @@ Again the cat looked up at him for a brief second, and then continued its sentry
 There rose in him quite a new realisation of the mystery connected with the whole feline tribe, but especially with that common member of it, the domestic cat—their hidden lives, their strange aloofness, their incalculable subtlety. A feeling strangely akin to awe stirred in his heart. How utterly remote from anything that human beings understood lay the sources of their elusive activities. As he watched the indescribable bearing of the little creature mincing along the strip of carpet under his eyes, coquetting with the powers of darkness, welcoming, maybe, some fearsome visitor, there stirred in his heart a feeling strangely akin to awe. Its indifference to human kind, its serene superiority to the obvious, struck him forcibly with fresh meaning; so remote, so inaccessible seemed the secret purposes of its real life, so alien to the blundering honesty of other animals. Its absolute poise of bearing brought into his mind the opium-eater's words that "no dignity is perfect which does not at some point ally itself with the mysterious"; and he became suddenly aware that the presence of the dog in this foggy, haunted room on the top of Putney Hill was uncommonly welcome to him. He was glad to feel that Flame's dependable personality was with him. The savage growling at his heels was a pleasant sound. He was glad to hear it. That marching cat made him uneasy.
 
 ===Chinese===
-他心中油然生出一种全新的感悟，意识到与整个猫族、尤其是其中那个寻常成员——家猫——相连的神秘——它们隐秘的生活，它们古怪的疏离，它们无从估量的幽微。一种近乎敬畏的情感在他心头搅动。它们那些飘忽行径的源头，与人类所能理解的一切相距何其遥远。他望着眼前那小小的生灵在地毯那一条上款款踱过的那副难以名状的姿态——与黑暗之力调情，也许在迎接某个可怖的访客——他心头搅起了一种近乎敬畏的情感。它对人类的淡漠，它对显而易见之事的从容优越，以一种崭新的意味有力地打动了他；它真实生命的那些隐秘目的显得那样遥远、那样不可企及，与别的动物那笨拙的诚实是那样格格不入。它那绝对从容的风仪，令他想起那位鸦片吸食者的话——"凡尊严若不在某处与神秘结盟，便称不上完美"；他忽然觉察到，在这间雾气弥漫、鬼影憧憧的帕特尼山顶的屋子里，有那只狗在身边，是分外令人安心的。他很高兴感觉到焰那个靠得住的性子就在身边。脚后跟那儿凶猛的咆哮是一阵悦耳的声音。他很高兴听见它。那只踱来踱去的猫让他不安。
+他心中油然生出一种全新的感悟，意识到与整个猫族、尤其是其中那个寻常成员——家猫——相连的神秘——它们隐秘的生活，它们古怪的疏离，它们无从估量的幽微。一种近乎敬畏的情感在他心头搅动。它们那些飘忽行径的源头，与人类所能理解的一切相距何其遥远。他望着眼前那小小的生灵在地毯那一条上款款踱过的那副难以名状的姿态——与黑暗之力调情，也许在迎接某个可怖的访客——他心头搅起了一种近乎敬畏的情感。它对人类的淡漠，它对显而易见之事的从容优越，以一种崭新的意味有力地打动了他；它真实生命的那些隐秘目的显得那样遥远、那样不可企及，与别的动物那笨拙的诚实是那样格格不入。它那绝对从容的风仪，令他想起那位鸦片吸食者的话——“凡尊严若不在某处与神秘结盟，便称不上完美”；他忽然觉察到，在这间雾气弥漫、鬼影憧憧的帕特尼山顶的屋子里，有那只狗在身边，是分外令人安心的。他很高兴感觉到焰那个靠得住的性子就在身边。脚后跟那儿凶猛的咆哮是一阵悦耳的声音。他很高兴听见它。那只踱来踱去的猫让他不安。
 
 ===Original===
 Finding that Smoke paid no further attention to his words, the doctor decided upon action. Would it rub against his leg, too? He would take it by surprise and see.
@@ -1239,7 +1239,7 @@ But no cat is ever taken by surprise! The moment he occupied the space of the In
 
 然而没有哪只猫会被人出其不意地逮着！他一占了那入侵者的位置、把脚踩在行进路线正中的玫瑰花纹上，烟忽然不呼噜了，坐了下来。它抬起脸，以那双绿眼睛送来所能想象的最无辜的一瞥。他简直可以发誓它笑了。它又成了一个十足的孩子。短短一秒之间，它便恢复了它那单纯的家常做派；它那样望着他，以至于他几乎觉得烟才是那个正常的存在，而*他的*举动才是被注视着的那个古怪之举。它促成这变化的手法，如此轻巧、如此迅捷，可谓登峰造极。
 
-"出色的小演员！"他不由得笑了，俯身去摸那油亮的黑背。可是一闪之间，就在他的手碰到它的毛时，那猫转过身来恶狠狠地朝他喷了一口，一爪子朝他的手打来。随即，它一阵急促的小碎步，像一道影子似的射过了地板，片刻之后，已从容地坐在窗帘那边洗起脸来，仿佛全天下再没有什么比它脸颊和胡须的洁净更值得它放在心上。
+“出色的小演员！”他不由得笑了，俯身去摸那油亮的黑背。可是一闪之间，就在他的手碰到它的毛时，那猫转过身来恶狠狠地朝他喷了一口，一爪子朝他的手打来。随即，它一阵急促的小碎步，像一道影子似的射过了地板，片刻之后，已从容地坐在窗帘那边洗起脸来，仿佛全天下再没有什么比它脸颊和胡须的洁净更值得它放在心上。
 
 ===Original===
 John Silence straightened himself up and drew a long breath. He realised that the performance was temporarily at an end. The collie, meanwhile, who had watched the whole proceeding with marked disapproval, had now lain down again upon the mat by the fire, no longer growling. It seemed to the doctor just as though something that had entered the room while he slept, alarming the dog, yet bringing happiness to the cat, had now gone out again, leaving all as it was before. Whatever it was that excited its blissful attentions had retreated for the moment.
@@ -1253,7 +1253,7 @@ For a long time silence and peace reigned in the room and Dr. Silence availed hi
 
 他凭着直觉明白了这一点。烟显然也明白了，因为过了一会儿，它总算肯迈着步子回到炉前，跳上主人的膝头。寂静医生耐心而坚决，重新埋头于他的书。两只动物很快又睡了；炉火欢快地烧着；外面的冷雾从每一条够得着的缝隙和裂口灌进屋来。
 
-很长一段时间里，屋子里一片寂静与安宁，寂静医生便利用这份清静，仔细地记下了所发生的一切。他为了日后其他病例的参考，将他观察到的——尤其是对那两只动物的影响——做了详尽无遗的分析记录。这些观察，此处既不可能、也不会令一位不谙寂静医生这样一位受过科学训练的通灵者所知那个领域的读者明白，故无法详述。但对他而言，事情到某一点为止是清楚的——至于其余的，他仍须等待、仍须守望。至少到目前为止，他明白：当他在椅中睡着时——也就是说，当他的意志处于蛰伏之时——屋子遭到了一股他所认出的、极为活跃的力量的侵入，而这股力量日后他也许不得不承认，它不仅仅是盲目的力量，而是一种明确的人格。
+很长一段时间里，屋子里一片寂静与安宁，寂静医生便利用这份清静，仔细地记下了所发生的一切。他为了日后其他病例的参考，将他观察到的——尤其是对那两只动物的影响——做了详尽无遗的分析记录。此处既无法详述这些观察，而且即便详述，对不谙寂静医生这类受过科学训练的通灵者所知领域的读者来说也难以理解。但对他而言，事情到某一点为止是清楚的——至于其余的，他仍须等待、仍须守望。至少到目前为止，他明白：当他在椅中睡着时——也就是说，当他的意志处于蛰伏之时——屋子遭到了一股他所认出的、极为活跃的力量的侵入，而这股力量日后他也许不得不承认，它不仅仅是盲目的力量，而是一种明确的人格。
 
 ===Original===
 So far it had affected himself scarcely at all, but had acted directly upon the simpler organisms of the animals. It stimulated keenly the centres of the cat's psychic being, inducing a state of instant happiness (intensifying its consciousness probably in the same way a drug or stimulant intensifies that of a human being); whereas it alarmed the less sensitive dog, causing it to feel a vague apprehension and distress.
@@ -1285,7 +1285,7 @@ Dr. Silence was in the act of taking the matches to relight the lamp when an aud
 As he rose the sound was repeated, and he discovered that it was not in the room as he first thought, but outside, and that it came from more directions than one. There was a rushing, sweeping noise against the windowpanes, and simultaneously a sound of something brushing against the door—out in the hall. Smoke advanced sedately across the carpet, twitching his tail, and sat down within a foot of the door. The influence that had destroyed the harmonious conditions of the room had apparently moved in advance of its cause. Clearly, something was about to happen.
 
 ===Chinese===
-凌晨一点已过了好一会儿，寂静医生熄了灯，点上蜡烛，准备上楼去睡。这时烟忽然一声响亮而短促的呼噜醒了过来，坐起身。它既不伸懒腰，也不洗脸，也不转身：它在倾听。医生注视着它，意识到就在那一刻，屋里发生了一种说不清道不明的变化。四面墙壁之内那些力量进行了一次迅速的重新调配——它们的彼此关系有了新的格局。平衡被打破了，先前的和谐不复存在。烟，这最灵敏的晴雨表，头一个感觉到了它，可那只狗也紧随其后，因为他低头一看，发现焰已经不在睡了。它睁着大眼卧在那里，就在那一瞬，它以它那粗壮的后腿坐了起来，开始咆哮。
+凌晨一点已过了好一会儿，寂静医生熄了灯，点上蜡烛，准备上楼去睡。这时烟忽然一声响亮而短促的呼噜醒了过来，坐起身。它既不伸懒腰，也不洗脸，也不转身：它在倾听。医生注视着它，意识到就在那一刻，屋里发生了一种说不清道不明的变化。四面墙壁之内那些力量进行了一次迅速的重新调配——它们的彼此关系有了新的格局。平衡被打破了，先前的和谐不复存在。烟，这最灵敏的晴雨表，头一个感觉到了它，可那只狗也紧随其后，因为他低头一看，发现焰已经不再睡了。它睁着大眼卧在那里，就在那一瞬，它以它那粗壮的后腿坐了起来，开始咆哮。
 
 寂静医生正拿起火柴要点灯，身后屋里一阵可闻的动静使他停住了手。烟从他膝上跳下来，朝地毯那头走了几步。然后它停下，定定地凝视；医生在炉前地毯上站起身来观望。
 
@@ -1470,7 +1470,7 @@ Still uttering his sharp high purrings he marched up to his master and rubbed vi
 John Silence understood. He bent down and stroked the creature's living fur, noting the line of bright blue sparks that followed the motion of his hand down its back. And then they advanced together towards the corner where the dog was.
 
 ===Chinese===
-而在他自己之后，头一个认出这一点的，是躺在角落里的那条老狗。焰忽然开始发出愉悦的声响，那种介于咆哮和呼噜之间的"什么"——狗在重获主人的信任时便会发出那样的声音。寂静医生听见了柯利犬的尾巴拍打地板的咚咚声。那呼噜和咚咚声触到了这个男人心中深情的深处，让他多少领会到那不会说话的生灵所受的是怎样的痛苦。
+而在他自己之后，头一个认出这一点的，是躺在角落里的那条老狗。焰忽然开始发出愉悦的声响，那种介于咆哮和呼噜之间的“什么”——狗在重获主人的信任时便会发出那样的声音。寂静医生听见了柯利犬的尾巴拍打地板的咚咚声。那呼噜和咚咚声触到了这个男人心中深情的深处，让他多少领会到那不会说话的生灵所受的是怎样的痛苦。
 
 紧接着，从窗边的阴影里传来一阵略带尖锐的呼噜声，宣告那只猫已恢复常态。烟正穿过地毯走过来。它似乎对自己十分满意，带着一种极致无辜的表情微笑着。它不是什么影子猫，而是实实在在的，充满了它惯常的、完美的从容自若。它一路走去，精细地择着路，却带着一种庄严的尊贵气度，使人联想到它那与埃及之威严相连的血统。它的眼睛不再灼灼逼视；它们在它面前沉稳地发着光，它们辐射出的不是亢奋，而是知识。它显然急于弥补自己因其敏感而带电的体质所无意间助成的祸端。
 
@@ -1496,7 +1496,7 @@ At any other time the dog would have been upon him in an instant, barking and le
 
 约翰·寂静这才开始明白。他走到屋子那头，大声唤它。
 
-"焰，老家伙！过来！"
+“焰，老家伙！过来！”
 
 换了任何时候，那狗都会立刻扑上来，又吠又跳到他的肩头。而此刻它也站了起来，虽然沉重而笨拙。它开始跑，尾巴摇得更欢了。它先撞上一把椅子，然后又一头撞进一张桌子。烟紧紧地跑在它身旁，拼尽全力想给它引路。可没有用。寂静医生只好把它抱进自己怀里，像个婴儿似的抱着它。因为它瞎了。
 
@@ -1519,13 +1519,13 @@ He told the astonished author something of his experiences in it with the animal
 
 一星期之后，约翰·寂静去看望那位作家的新居，发现他已大有起色、重新埋首于写作了。那如被猎逐的神情已从他眼中离去，他看上去愉快而自信。
 
-"幽默感回来了？"医生笑道，他们在那间俯瞰着公园的屋子里坐定之后。
+“幽默感回来了？”医生笑道，他们在那间俯瞰着公园的屋子里坐定之后。
 
-"自从离开那个可怕的地方，我就再没犯过，"彭德尔感激地说，"都多亏了您——"
+“自从离开那个可怕的地方，我就再没犯过，”彭德尔感激地说，“都多亏了您——”
 
 医生一个手势止住了他。
 
-"那不必说了，"他说，"你新的计划我们回头再谈，还有我那套替你卸掉那所房子、帮你另觅住处的法子。那房子当然得拆掉，因为任何敏感的人都不宜住在里面，换了别的租客也许会遭到和你一样的祸事。不过就我个人而言，我想那股邪气到现在已经自行耗尽了。"
+“那不必说了，”他说，“你新的计划我们回头再谈，还有我那套替你卸掉那所房子、帮你另觅住处的法子。那房子当然得拆掉，因为任何敏感的人都不宜住在里面，换了别的租客也许会遭到和你一样的祸事。不过就我个人而言，我想那股邪气到现在已经自行耗尽了。”
 
 他向这位惊讶的作家略略讲了一些他带着两只动物在那房子里的经历。
 
@@ -1539,13 +1539,13 @@ Dr. Silence drew a typewritten paper from his pocket.
 "You think that after death a soul can still consciously direct—" gasped the author.
 
 ===Chinese===
-"我不敢说看得懂，"彭德尔说，听完讲述之后，"可我和我妻子能摆脱这一切，真是如释重负。只是我得说，我很想知道一些那所房子的旧事。半年前我们租下它的时候，我没听过它半个字的不好。"
+“我不敢说看得懂，”彭德尔说，听完讲述之后，“可我和我妻子能摆脱这一切，真是如释重负。只是我得说，我很想知道一些那所房子的旧事。半年前我们租下它的时候，我没听过它半个字的不好。”
 
 寂静医生从口袋里掏出一份打字稿。
 
-"你的好奇心，我可以满足到一定程度，"他说，目光掠过那几页纸，然后又揣回大衣里；"因为凭我秘书的调查，我已能核实一份由一位在这种案子上帮助我的'敏感者'在催眠恍惚中所获得的情报。那个纠缠你的前住户，似乎是一个生平与品行都骇人听闻的女人，她在一连串令全英格兰为之震骇、只因极其偶然才败露的罪行之后，最终被处以绞刑。她死于一七九八年，因为当年她住的并非现在这所房子，而是一座大得多的宅子，那宅子就矗立在如今这所房子所在的位置上，而那时当然不在伦敦，而在乡间。她是个有才智的人，拥有强大的、受过训练的意志，以及登峰造极的胆大妄为，我确信她借助了下等巫术之力来达到自己的目的。这很大程度上解释了她对你的攻击何以如此凶猛，也解释了她何以能在死后仍继续她在生前那构成其主要目的的恶行。"
+“你的好奇心，我可以满足到一定程度，”他说，目光掠过那几页纸，然后又揣回大衣里；“因为凭我秘书的调查，我已能核实一份由一位在这种案子上帮助我的‘敏感者’在催眠恍惚中所获得的情报。那个纠缠你的前住户，似乎是一个生平与品行都骇人听闻的女人，她在一连串令全英格兰为之震骇、只因极其偶然才败露的罪行之后，最终被处以绞刑。她死于 1798 年，因为当年她住的并非现在这所房子，而是一座大得多的宅子，那宅子就矗立在如今这所房子所在的位置上，而那时当然不在伦敦，而在乡间。她是个有才智的人，拥有强大的、受过训练的意志，以及登峰造极的胆大妄为，我确信她借助了下等巫术之力来达到自己的目的。这很大程度上解释了她对你的攻击何以如此凶猛，也解释了她何以能在死后仍继续她在生前那构成其主要目的的恶行。”
 
-"您是认为，人死后灵魂仍能有意识地指挥——"作家倒抽一口气。
+“您是认为，人死后灵魂仍能有意识地指挥——”作家倒抽一口气。
 
 ===Original===
 "I think, as I told you before, that the forces of a powerful personality may still persist after death in the line of their original momentum," replied the doctor; "and that strong thoughts and purposes can still react upon suitably prepared brains long after their originators have passed away.
@@ -1557,13 +1557,13 @@ Dr. Silence drew a typewritten paper from his pocket.
 "But now, tell me," he added, after a pause, handing to the perplexed author a pencil drawing he had made of the dark countenance that had appeared to him during the night on Putney Hill—"tell me if you recognise this face?"
 
 ===Chinese===
-"我认为，正如我先前告诉你的，一个强大人格的力量在死后仍可沿着其最初的动量方向而存留，"医生答道；"而强烈的念头和意图，在其发起人早已逝去很久之后，仍能作用于那些经过适当准备的大脑。
+“我认为，正如我先前告诉你的，一个强大人格的力量在死后仍可沿着其最初的动量方向而存留，”医生答道；“而强烈的念头和意图，在其发起人早已逝去很久之后，仍能作用于那些经过适当准备的大脑。
 
-"你若对巫术略有所知，"他接着说，"便会知道思想是有动力的，它可以召唤出种种形与相，足以存续数百年。因为，离我们人类生命之域不远，还有另一个区域，那里漂浮着千百年的废物与漂流物，那是亡者之壳的林波（limbo）；一个人口稠密的区域，塞满了形形色色的恐怖与污秽，有时会因一位训练有素的操弄者——一位精通下等巫术之实践的心智——的意志，而再度被激发出活生生的生命。我深信这个女人通晓它那肮脏的营生，而她在生前所发动的那些力量，自那以后一直在积蓄，若不是被引到了你身上、而后又通过我得以泄尽和餍足，它们还会继续积蓄下去。
+“你若对巫术略有所知，”他接着说，“便会知道思想是有动力的，它可以召唤出种种形与相，足以存续数百年。因为，离我们人类生命之域不远，还有另一个区域，那里漂浮着千百年的废物与漂流物，那是亡者之壳的林波（limbo）；一个人口稠密的区域，塞满了形形色色的恐怖与污秽，有时会因一位训练有素的操弄者——一位精通下等巫术之实践的心智——的意志，而再度被激发出活生生的生命。我深信这个女人通晓它那肮脏的营生，而她在生前所发动的那些力量，自那以后一直在积蓄，若不是被引到了你身上、而后又通过我得以泄尽和餍足，它们还会继续积蓄下去。
 
-"任何事情都可能引来那场攻击，因为除了药物之外，还有某些狂暴的情感、某些灵魂的特定心境、某些心灵的热病——恕我这样称呼——会直接打开人的内在之门户，使之感知到我所说的这个星界（astral region）。在你的情形里，碰巧是一剂特别猛烈的药做了这件事。
+“任何事情都可能引来那场攻击，因为除了药物之外，还有某些狂暴的情感、某些灵魂的特定心境、某些心灵的热病——恕我这样称呼——会直接打开人的内在之门户，使之感知到我所说的这个星界（astral region）。在你的情形里，碰巧是一剂特别猛烈的药做了这件事。
 
-"可现在，告诉我，"他停了停，补充道，把一幅铅笔画递到这位困惑的作家手中——那是他在帕特尼山上那个夜晚所见到的那张黝黑面孔的画像——"告诉我，你认不认得这张脸？"
+“可现在，告诉我，”他停了停，补充道，把一幅铅笔画递到这位困惑的作家手中——那是他在帕特尼山上那个夜晚所见到的那张黝黑面孔的画像——“告诉我，你认不认得这张脸？”
 
 ===Original===
 Pender looked at the drawing closely, greatly astonished. He shuddered a little as he looked.
@@ -1579,13 +1579,13 @@ Dr. Silence then produced from his pocketbook an old-fashioned woodcut of the sa
 ===Chinese===
 彭德尔细细地端详着那幅画，大为惊愕。他看着看着，微微打了个寒战。
 
-"没错，"他说，"这正是我一直在试图画的那张脸——黝黑，大嘴大颚，耷拉的眼睛。就是那个女人。"
+“没错，”他说，“这正是我一直在试图画的那张脸——黝黑，大嘴大颚，耷拉的眼睛。就是那个女人。”
 
-寂静医生接着从他的记事本里取出一张老式木刻版画，画的是同一个人，那是他的秘书从《纽盖特刑案录》（Newgate Calendar，英国著名犯罪行刑记录汇编）的档案中翻出来的。那张木刻和那幅铅笔画，是同一张可怖面孔的两个不同侧面。两人默默地对看了好一会儿。
+寂静医生接着从他的记事本里取出一张老式木刻版画，画的是同一个人，那是他的秘书从《纽盖特刑案录》（Newgate Calendar，英国著名犯罪行刑记录汇编）的档案中翻出来的。那张木刻和那幅铅笔画，是同一张可怖面孔的两个不同侧面。两人默默地将两幅画像比对了好一会儿。
 
-"这让我感谢上苍，幸好我们的感官是有所局限的，"彭德尔平静地说，叹了口气；"不间断的透视力一定是一种沉重的折磨。"
+“这让我感谢上苍，幸好我们的感官是有所局限的，”彭德尔平静地说，叹了口气；“不间断的透视力一定是一种沉重的折磨。”
 
-"的确如此，"约翰·寂静意味深长地答道，"倘若当今所有自称有透视力的人当真都有透视之力，自杀和精神失常的统计数字会比现在高出许多。难怪你的幽默感被蒙蔽了——"他补充道，"想想那个死去的怪物的心灵之力，还想用你的脑子来传播它自己呢。你经历了一场有趣的冒险，费利克斯·彭德尔先生，而且容我补一句，一次幸运的脱险。"
+“的确如此，”约翰·寂静意味深长地答道，“倘若当今所有自称有透视力的人当真都有透视之力，自杀和精神失常的统计数字会比现在高出许多。难怪你的幽默感被蒙蔽了——”他补充道，“想想那个死去的怪物的心灵之力，还想用你的脑子来传播它自己呢。你经历了一场有趣的冒险，费利克斯·彭德尔先生，而且容我补一句，一次幸运的脱险。”
 
 ===Original===
 The author was about to renew his thanks when there came a sound of scratching at the door, and the doctor sprang up quickly.
@@ -1597,7 +1597,7 @@ Before he had time to open the door, it had yielded to the pressure behind it an
 ===Chinese===
 作家正要再度道谢，门口传来一阵挠门的声音，医生霍地站了起来。
 
-"我该走了。我把我的狗留在了台阶上，不过我想——"
+“我该走了。我把我的狗留在了台阶上，不过我想——”
 
 他还没来得及开门，门便在背后的推力下开了，大大地敞开，放进来一头黄毛大柯利犬。那狗摇着尾巴，高兴得整个身子都扭了起来，冲过地板，拼命想跳上主人的胸口。而那双老眼里满是笑意与欢欣；因为它们又清澈如白昼了。
 
@@ -1623,9 +1623,9 @@ The world, of course, asks for some plausible basis to which it can attach crede
 "Such a thing happened to *that* man!" it cries﻿—"a commonplace person like that! It is too absurd! There must be something wrong!"
 
 ===Chinese===
-世人，当然，总要求某个说得过去的基础来附上它的轻信——至少要求某个它能装模作样加以解释的东西。冒险型的那一类人它是懂得的：这类人身上自带一套对其刺激人生的充分解释，他们的性情明摆着会驱使他们走进那些催生奇遇的境况。世人对他们别无所求，心满意足。可 dull 而平庸的小人物，却没有资格遭遇什么离奇之事；世人既已被引导着做了别的指望，便对他们大失所望，甚至不无震惊。它那自满的判词被粗暴地搅乱了。
+世人，当然，总要求某个说得过去的基础来附上它的轻信——至少要求某个它能装模作样加以解释的东西。冒险型的那一类人它是懂得的：这类人身上自带一套对其刺激人生的充分解释，他们的性情明摆着会驱使他们走进那些催生奇遇的境况。世人对他们别无所求，心满意足。可枯燥而平庸的小人物，却没有资格遭遇什么离奇之事；世人既已被引导着做了别的指望，便对他们大失所望，甚至不无震惊。它那自满的判词被粗暴地搅乱了。
 
-"这样的事竟然发生在*那个*人身上！"它嚷道——"那样一个平庸的人！太荒唐了！一定哪里出了岔子！"
+“这样的事竟然发生在*那个*人身上！”它嚷道——“那样一个平庸的人！太荒唐了！一定哪里出了岔子！”
 
 ===Original===
 Yet there could be no question that something did actually happen to little Arthur Vezin, something of the curious nature he described to Dr. Silence. Outwardly or inwardly, it happened beyond a doubt, and in spite of the jeers of his few friends who heard the tale, and observed wisely that "such a thing might perhaps have come to Iszard, that crackbrained Iszard, or to that odd fish Minski, but it could never have happened to commonplace little Vezin, who was foreordained to live and die according to scale."
@@ -1633,9 +1633,9 @@ Yet there could be no question that something did actually happen to little Arth
 But, whatever his method of death was, Vezin certainly did not "live according to scale" so far as this particular event in his otherwise uneventful life was concerned; and to hear him recount it, and watch his pale delicate features change, and hear his voice grow softer and more hushed as he proceeded, was to know the conviction that his halting words perhaps failed sometimes to convey. He lived the thing over again each time he told it. His whole personality became muffled in the recital. It subdued him more than ever, so that the tale became a lengthy apology for an experience that he deprecated. He appeared to excuse himself and ask your pardon for having dared to take part in so fantastic an episode. For little Vezin was a timid, gentle, sensitive soul, rarely able to assert himself, tender to man and beast, and almost constitutionally unable to say No, or to claim many things that should rightly have been his. His whole scheme of life seemed utterly remote from anything more exciting than missing a train or losing an umbrella on an omnibus. And when this curious event came upon him he was already more years beyond forty than his friends suspected or he cared to admit.
 
 ===Chinese===
-然而，小个子亚瑟·维赞身上确确实实发生了某件事，那是毋庸置疑的——一桩具有他所描述的那种离奇性质的事，他对寂静医生一五一十地讲了。无论在外还是在内，它确凿无疑地发生了；任凭他那几个听了这故事的朋友如何嗤笑，任凭他们怎样自作聪明地评论说"这样的事嘛，也许会落到伊扎德头上，那个神经兮兮的伊扎德，或者是明斯基那个怪人头上，但绝不可能发生在平庸的小维赞身上——他命中注定要按部就班地活着、死去"——也无济于事。
+然而，小个子亚瑟·维赞身上确确实实发生了某件事，那是毋庸置疑的——一桩具有他所描述的那种离奇性质的事，他对寂静医生一五一十地讲了。无论在外还是在内，它确凿无疑地发生了；任凭他那几个听了这故事的朋友如何嗤笑，任凭他们怎样自作聪明地评论说“这样的事嘛，也许会落到伊扎德头上，那个神经兮兮的伊扎德，或者是明斯基那个怪人头上，但绝不可能发生在平庸的小维赞身上——他命中注定要按部就班地活着、死去”——也无济于事。
 
-可是，无论他的死法如何，至少就他那原本波澜不惊的一生中这桩特殊事件而言，维赞确实没有"按部就班地活过"；而听他讲述此事，看着他苍白而精致的面容起了变化，听着他的声音越说越轻、越说越低沉，你便能感受到一种他的磕磕绊绊的话语有时或许未能传达的信念。他每讲一次，便将那件事重新活过一遍。他整个人仿佛被裹进了讲述之中。它比任何时候都更深地压制着他，以至于这故事成了一篇冗长的致歉，为他所不敢认的一番经历赔罪。他仿佛在为自己开脱，在请求你的原谅——原谅他竟敢参与了如此离奇的一段遭遇。因为小维赞是个胆怯、温柔、敏感的灵魂，极少能够自作主张，对人待畜都一腔柔软，又仿佛天生就不会说"不"，也不会去争取许多本该属于他的东西。他整个的人生图景，似乎与任何比"错过一趟火车"或"在公共马车上丢了一把伞"更刺激的事情都了无瓜葛。而当这桩古怪的事件降临时，他已年过四十——不止四十的年头，比他的朋友们所以为的、比他自己肯承认的还要多。
+可是，无论他的死法如何，至少就他那原本波澜不惊的一生中这桩特殊事件而言，维赞确实没有“按部就班地活过”；而听他讲述此事，看着他苍白而精致的面容起了变化，听着他的声音越说越轻、越说越低沉，你便能感受到一种他的磕磕绊绊的话语有时或许未能传达的信念。他每讲一次，便将那件事重新活过一遍。他整个人仿佛被裹进了讲述之中。它比任何时候都更深地压制着他，以至于这故事成了一篇冗长的致歉，为他所不敢认的一番经历赔罪。他仿佛在为自己开脱，在请求你的原谅——原谅他竟敢参与了如此离奇的一段遭遇。因为小维赞是个胆怯、温柔、敏感的灵魂，极少能够自作主张，对人待畜都一腔柔软，又仿佛天生就不会说“不”，也不会去争取许多本该属于他的东西。他整个的人生图景，似乎与任何比“错过一趟火车”或“在公共马车上丢了一把伞”更刺激的事情都了无瓜葛。而当这桩古怪的事件降临时，他已年过四十——不止四十的年头，比他的朋友们所以为的、比他自己肯承认的还要多。
 
 ===Original===
 John Silence, who heard him speak of his experience more than once, said that he sometimes left out certain details and put in others; yet they were all obviously true. The whole scene was unforgettably cinematographed on to his mind. None of the details were imagined or invented. And when he told the story with them all complete, the effect was undeniable. His appealing brown eyes shone, and much of the charming personality, usually so carefully repressed, came forward and revealed itself. His modesty was always there, of course, but in the telling he forgot the present and allowed himself to appear almost vividly as he lived again in the past of his adventure.
@@ -1659,9 +1659,9 @@ And when the train stopped for ten panting minutes at the little station in nort
 Finding the corridor and steps impassable, he tapped at the window (for he had a corner seat) and begged the Frenchman who sat opposite to hand his luggage out to him, explaining in his wretched French that he intended to break the journey there. And this elderly Frenchman, he declared, gave him a look, half of warning, half of reproach, that to his dying day he could never forget; handed the bag through the window of the moving train; and at the same time poured into his ears a long sentence, spoken rapidly and low, of which he was able to comprehend only the last few words: "*À cause du sommeil et à cause des chats.*"
 
 ===Chinese===
-而当火车在法国北部那座小站喘着粗气停了十分钟、他下车到站台上活动活动腿脚，又惊恐地看到又一批不列颠群岛的子民正从另一列火车里鱼贯而出时，继续这趟旅程忽然变得不可能了。连*他*那软塌塌的灵魂都起了反叛之念，在这座小城留宿一夜、第二天再搭一趟更慢更空的火车走的念头，一闪便掠过他的脑海。列车员已经在喊"*en voiture*"了，他那节车厢的过道已经挤得水泄不通——恰在此时，这个念头来了。而这一次，他竟果断地行动起来，冲回去抓自己的旅行袋。
+而当火车在法国北部那座小站喘着粗气停了十分钟、他下车到站台上活动活动腿脚，又惊恐地看到又一批不列颠群岛的子民正从另一列火车里鱼贯而出时，继续这趟旅程忽然变得不可能了。连*他*那软塌塌的灵魂都起了反叛之念，在这座小城留宿一夜、第二天再搭一趟更慢更空的火车走的念头，一闪便掠过他的脑海。列车员已经在喊“*en voiture*”了，他那节车厢的过道已经挤得水泄不通——恰在此时，这个念头来了。而这一次，他竟果断地行动起来，冲回去抓自己的旅行袋。
 
-过道和车门口已挤得寸步难行，他便敲了敲车窗（他坐在角落的位子），请坐在对面的那个法国人帮他把行李递出来，用他糟糕的法语解释说自己打算在此地中途下车。而这个上了年纪的法国人，他后来坚称，给了他一个眼神——半是警告，半是责备——那眼神他到死的那一天都无法忘怀；那人把旅行袋从正在移动的车窗里递了出来，同时朝他耳边倒了一长串话，说得又急又低，他只听懂了最后几个词："*À cause du sommeil et à cause des chats.*"
+过道和车门口已挤得寸步难行，他便敲了敲车窗（他坐在角落的位子），请坐在对面的那个法国人帮他把行李递出来，用他糟糕的法语解释说自己打算在此地中途下车。而这个上了年纪的法国人，他后来坚称，给了他一个眼神——半是警告，半是责备——那眼神他到死的那一天都无法忘怀；那人把旅行袋从正在移动的车窗里递了出来，同时朝他耳边倒了一长串话，说得又急又低，他只听懂了最后几个词：“*À cause du sommeil et à cause des chats.*”
 
 ===Original===
 In reply to Dr. Silence, whose singular psychic acuteness at once seized upon this Frenchman as a vital point in the adventure, Vezin admitted that the man had impressed him favourably from the beginning, though without being able to explain why. They had sat facing one another during the four hours of the journey, and though no conversation had passed between them﻿—Vezin was timid about his stuttering French﻿—he confessed that his eyes were being continually drawn to his face, almost, he felt, to rudeness, and that each, by a dozen nameless little politenesses and attentions, had evinced the desire to be kind. The men liked each other and their personalities did not clash, or would not have clashed had they chanced to come to terms of acquaintance. The Frenchman, indeed, seemed to have exercised a silent protective influence over the insignificant little Englishman, and without words or gestures betrayed that he wished him well and would gladly have been of service to him.
@@ -1671,7 +1671,7 @@ In reply to Dr. Silence, whose singular psychic acuteness at once seized upon th
 ===Chinese===
 寂静医生那异乎寻常的通灵敏锐，当即把这个法国人锁定为整桩冒险中的一个关键所在；面对医生的追问，维赞承认那人从一开始就给了他好感，尽管他说不上来为什么。旅途的四个小时里他们面对面坐着，虽然彼此间不曾有过交谈——维赞对自己结结巴巴的法语心存怯意——但他承认，自己的目光总被不由自主地引向对方的脸，几乎到了失礼的地步；他还说，他们各自都通过一打叫不出名来的小小殷勤与体贴，流露了愿与对方亲善的心意。两人彼此喜欢，性情并不相冲——或者倘若碰巧结下了交情，也不会相冲。那法国人似乎确实对这个不起眼的英国小个子施展了一种无声的保护之力，不借言语、不凭手势便表露出他心怀善意，乐意为他效劳。
 
-"那么，递完旅行袋之后他朝你甩过来的那句话呢？"约翰·寂静问道，嘴角浮起那特有的、总能融化病人戒备的同情微笑，"你就一点也跟不上它的意思？"
+“那么，递完旅行袋之后他朝你甩过来的那句话呢？”约翰·寂静问道，嘴角浮起那特有的、总能融化病人戒备的同情微笑，“你就一点也跟不上它的意思？”
 
 ===Original===
 "It was so quick and low and vehement," explained Vezin, in his small voice, "that I missed practically the whole of it. I only caught the few words at the very end, because he spoke them so clearly, and his face was bent down out of the carriage window so near to mine."
@@ -1687,15 +1687,15 @@ In reply to Dr. Silence, whose singular psychic acuteness at once seized upon th
 Then, of course, the train rushed off, and left Vezin standing on the platform alone and rather forlorn.
 
 ===Chinese===
-"那话说得太快、太低、太急了，"维赞用他细细的嗓音解释道，"我几乎整句都没听清。我只抓住了最后几个词，因为他说那几个词的时候说得格外清晰，而他的脸从车窗里探下来，离我的脸近得不能再近。"
+“那话说得太快、太低、太急了，”维赞用他细细的嗓音解释道，“我几乎整句都没听清。我只抓住了最后几个词，因为他说那几个词的时候说得格外清晰，而他的脸从车窗里探下来，离我的脸近得不能再近。”
 
-"'*À cause du sommeil et à cause des chats?*'？"寂静医生重复了一遍，像是半在自言自语。
+“‘*À cause du sommeil et à cause des chats?*’”寂静医生重复了一遍，像是半在自言自语。
 
-"一字不差，"维赞说；"我猜这话的意思大概是'因为睡眠，也因为那些猫'之类，是不是？"
+“一字不差，”维赞说；“我猜这话的意思大概是‘因为睡眠，也因为那些猫’之类，是不是？”
 
-"没错，我也会这么译。"医生简短地说了一句，显然不愿多做打断。
+“没错，我也会这么译。”医生简短地说了一句，显然不愿多做打断。
 
-"而那句话的其余部分——我是说我听不懂的全部前半段——是一句警告，叫我不要做某件事——不要在这城里停留，也许是在城里某个特定的地方停留。这是它留给我的印象。"
+“而那句话的其余部分——我是说我听不懂的全部前半段——是一句警告，叫我不要做某件事——不要在这城里停留，也许是在城里某个特定的地方停留。这是它留给我的印象。”
 
 随后，自然是，火车轰隆隆地开走了，把维赞一个人丢在站台上，孤零零的，颇为凄凉。
 
@@ -1715,9 +1715,9 @@ At first, however, Vezin said, he noticed very little of all this. The attempt a
 "Yes. At the very start I felt that." He laughed apologetically. "I felt as though the warmth and the stillness and the comfort made me purr. It seemed to be the general mood of the whole place﻿—then."
 
 ===Chinese===
-"你说，像一只猫？"约翰·寂静插话，一把抓住了他。
+“你说，像一只猫？”约翰·寂静插话，一把抓住了他。
 
-"是的。一开始我就有这种感觉。"他带着歉意笑了笑。"我觉得好像那份温暖、那份静谧和那份舒坦让我打起了呼噜。这似乎是整个地方那时的一般气息。"
+“是的。一开始我就有这种感觉。”他带着歉意笑了笑。“我觉得好像那份温暖、那份静谧和那份舒坦让我打起了呼噜。这似乎是整个地方那时的一般气息。”
 
 ===Original===
 The inn, a rambling ancient house, the atmosphere of the old coaching days still about it, apparently did not welcome him too warmly. He felt he was only tolerated, he said. But it was cheap and comfortable, and the delicious cup of afternoon tea he ordered at once made him feel really very pleased with himself for leaving the train in this bold, original way. For to him it had seemed bold and original. He felt something of a dog. His room, too, soothed him with its dark panelling and low irregular ceiling, and the long sloping passage that led to it seemed the natural pathway to a real Chamber of Sleep﻿—a little dim cubby hole out of the world where noise could not enter. It looked upon the courtyard at the back. It was all very charming, and made him think of himself as dressed in very soft velvet somehow, and the floors seemed padded, the walls provided with cushions. The sounds of the streets could not penetrate there. It was an atmosphere of absolute rest that surrounded him.
@@ -1743,11 +1743,11 @@ He laughed a little soft laugh, and Dr. Silence made a note in his book without 
 "Very soft, yet very active she was, for all her size and mass, and I felt she knew what I was doing even after I had passed and was behind her back. She spoke to me, and her voice was smooth and running. She asked if I had my luggage, and was comfortable in my room, and then added that dinner was at seven o'clock, and that they were very early people in this little country town. Clearly, she intended to convey that late hours were not encouraged."
 
 ===Chinese===
-"可她看向我的时候，你知道，"维赞说，棕色的眼睛里带着那丝歉意微微的笑，两肩做出那微微自抑的手势——那是他的招牌动作——"我心里忽然冒出一个古怪的念头：其实她原本打算做一个全然不同的动作，只消一纵身，她就可以越过那整个石板院子的宽度朝我扑来，像一只巨猫扑向一只老鼠。"
+“可她看向我的时候，你知道，”维赞说，棕色的眼睛里带着那丝歉意微微的笑，两肩做出那微微自抑的手势——那是他的招牌动作——“我心里忽然冒出一个古怪的念头：其实她原本打算做一个全然不同的动作，只消一纵身，她就可以越过那整个石板院子的宽度朝我扑来，像一只巨猫扑向一只老鼠。”
 
 他轻轻地笑了一声。寂静医生在本子上记了一笔，没有打断，维赞则继续往下说，语气像是在担心自己已经说得太过了，说得太多了，超出了我们所能相信的。
 
-"她是极柔软的，却又极其敏捷，尽管有那般体量和块头；我觉得，哪怕我已经走过去、到了她背后，她也知道我在做什么。她跟我说话，声音光滑而流淌。她问我的行李是否到了、房间里住着可还舒适，然后又说晚餐是七点，还说这座乡下小城里的人都是起得很早的。显然，她的意思是不提倡晚睡晚起。"
+“她是极柔软的，却又极其敏捷，尽管有那般体量和块头；我觉得，哪怕我已经走过去、到了她背后，她也知道我在做什么。她跟我说话，声音光滑而流淌。她问我的行李是否到了、房间里住着可还舒适，然后又说晚餐是七点，还说这座乡下小城里的人都是起得很早的。显然，她的意思是不提倡晚睡晚起。”
 
 ===Original===
 Evidently, she contrived by voice and manner to give him the impression that here he would be "managed," that everything would be arranged and planned for him, and that he had nothing to do but fall into the groove and obey. No decided action or sharp personal effort would be looked for from him. It was the very reverse of the train. He walked quietly out into the street feeling soothed and peaceful. He realised that he was in a milieu that suited him and stroked him the right way. It was so much easier to be obedient. He began to purr again, and to feel that all the town purred with him.
@@ -1755,7 +1755,7 @@ Evidently, she contrived by voice and manner to give him the impression that her
 About the streets of that little town he meandered gently, falling deeper and deeper into the spirit of repose that characterised it. With no special aim he wandered up and down, and to and fro. The September sunshine fell slantingly over the roofs. Down winding alleyways, fringed with tumbling gables and open casements, he caught fairylike glimpses of the great plain below, and of the meadows and yellow copses lying like a dream map in the haze. The spell of the past held very potently here, he felt.
 
 ===Chinese===
-显然，她设法以声音和举止给他这样一种印象：在这里，他会被"安排"好的，一切都会替他打点妥当、筹划周全，他什么也不用做，只需顺其道而行、乖乖听命便是。别指望他会做出什么果断的行动或有力的个人努力。这与火车上恰好截然相反。他安安静静地走到街上，觉得身心舒坦、一片宁和。他意识到自己置身于一个与他相宜的、顺毛抚他的环境之中。服从是多么容易的事啊。他又开始打起呼噜来，觉得整座城都在和他一同打呼噜。
+显然，她设法以声音和举止给他这样一种印象：在这里，他会被“安排”好的，一切都会替他打点妥当、筹划周全，他什么也不用做，只需顺其道而行、乖乖听命便是。别指望他会做出什么果断的行动或有力的个人努力。这与火车上恰好截然相反。他安安静静地走到街上，觉得身心舒坦、一片宁和。他意识到自己置身于一个与他相宜的、顺毛抚他的环境之中。服从是多么容易的事啊。他又开始打起呼噜来，觉得整座城都在和他一同打呼噜。
 
 他在这座小城的街巷间轻轻地信步漫游，越走越深地沉入那弥漫全城的安谧气息之中。他上上下下、来来回回，没有特定的目的。九月的阳光斜斜地洒过屋顶。沿着蜿蜒的小巷——两旁歪斜的山墙和敞开的窗户是它们的流苏——他不时瞥见下方那片大平原童话般的远景，以及草场和黄色的小树林，它们在薄霭中如同一张梦中的地图。往昔的咒符在这里笼罩得格外有力，他感到。
 
@@ -1803,13 +1803,13 @@ He listened a long time, wholly surrendering himself as his character was, and t
 "Hardly incidents, I think. A lot of vivid sensations crowded themselves upon my mind and I could trace them to no causes. It was just after sunset and the tumbled old buildings traced magical outlines against an opalescent sky of gold and red. The dusk was running down the twisted streets. All round the hill the plain pressed in like a dim sea, its level rising with the darkness. The spell of this kind of scene, you know, can be very moving, and it was so that night. Yet I felt that what came to me had nothing directly to do with the mystery and wonder of the scene."
 
 ===Chinese===
-"没有什么让你警觉的？"寂静医生简短地插了一句。
+“没有什么让你警觉的？”寂静医生简短地插了一句。
 
-"完全没有，"维赞说；"可你知道，那一切是如此奇幻而迷人，我的想象力被深深打动了。也许，"他带着温和的解释语气继续说，"正是想象力的这番涌动引出了其他的印象；因为在我走回去的路上，此地的咒符开始以一打方式悄悄爬上我的心头——尽管都是说得通的方式。但还有些别的，我即便在当时也丝毫解释不了。"
+“完全没有，”维赞说；“可你知道，那一切是如此奇幻而迷人，我的想象力被深深打动了。也许，”他带着温和的解释语气继续说，“正是想象力的这番涌动引出了其他的印象；因为在我走回去的路上，此地的咒符开始以一打方式悄悄爬上我的心头——尽管都是说得通的方式。但还有些别的，我即便在当时也丝毫解释不了。”
 
-"你是说，一些事件？"
+“你是说，一些事件？”
 
-"算不上事件，我想。许许多多鲜明的感受涌进了我的脑海，我却追溯不到任何因由。那是在日落后不久，参差的老建筑在金红两色的蛋白石天空映衬下勾出魔法般的轮廓。暮色顺着扭曲的街道流淌下来。山丘四周，平原像一片幽暗的海挤压而来，海平面随黑暗一同升高。你知道，这类景象的咒符有时候非常动人心魄，那夜便是如此。可我觉得，来到我心上的那些东西，与景象的神秘和奇妙并无直接的关系。"
+“算不上事件，我想。许许多多鲜明的感受涌进了我的脑海，我却追溯不到任何因由。那是在日落后不久，参差的老建筑在金红两色的蛋白石天空映衬下勾出魔法般的轮廓。暮色顺着扭曲的街道流淌下来。山丘四周，平原像一片幽暗的海挤压而来，海平面随黑暗一同升高。你知道，这类景象的咒符有时候非常动人心魄，那夜便是如此。可我觉得，来到我心上的那些东西，与景象的神秘和奇妙并无直接的关系。”
 
 ===Original===
 "Not merely the subtle transformations of the spirit that come with beauty," put in the doctor, noticing his hesitation.
@@ -1819,11 +1819,11 @@ He listened a long time, wholly surrendering himself as his character was, and t
 "And then, quite suddenly, it dawned upon me with conviction that all the time this indifference and inattention were merely feigned. Everybody as a matter of fact was watching me closely. Every movement I made was known and observed. Ignoring me was all a pretence﻿—an elaborate pretence."
 
 ===Chinese===
-"不仅仅是美所带来的心灵上那些微妙的变化。"医生注意到他的迟疑，便接了一句。
+“不仅仅是美所带来的心灵上那些微妙的变化。”医生注意到他的迟疑，便接了一句。
 
-"正是，"维赞继续说，得到了应有的鼓励，不再那么怕我们笑话他。"那些感受来自别的什么地方。比方说，在那条繁忙的大街上，男男女女正忙着下班回家，在摊位和手推车前采购，三三两两闲聊，如此种种——我看见我引不起任何人的兴趣，没有谁回过头来盯着我这个外国人、这个陌生人看。我被彻底忽视了，我的存在在他们中间没有激起任何特别的兴趣或注意。
+“正是，”维赞继续说，得到了应有的鼓励，不再那么怕我们笑话他。“那些感受来自别的什么地方。比方说，在那条繁忙的大街上，男男女女正忙着下班回家，在摊位和手推车前采购，三三两两闲聊，如此种种——我看见我引不起任何人的兴趣，没有谁回过头来盯着我这个外国人、这个陌生人看。我被彻底忽视了，我的存在在他们中间没有激起任何特别的兴趣或注意。
 
-"然后，非常突然地，我带着一种确信恍然大悟：一直以来，这种冷漠和漫不经心不过是装出来的。事实上，每一个人都在密切注视着我。我的每一个动作都被知晓、被观察着。忽视我全是假装的——一场精心编排的假装。"
+“然后，非常突然地，我带着一种确信恍然大悟：一直以来，这种冷漠和漫不经心不过是装出来的。事实上，每一个人都在密切注视着我。我的每一个动作都被知晓、被观察着。忽视我全是假装的——一场精心编排的假装。”
 
 ===Original===
 He paused a moment and looked at us to see if we were smiling, and then continued, reassured﻿—
@@ -1835,7 +1835,7 @@ The little man left his chair and stood on the mat before the fire. His diffiden
 ===Chinese===
 他停了片刻，望了望我们，看我们是否在笑，然后又安下心来接着说——
 
-"问我怎么注意到这些，是没用的，因为我实在解释不了。可这一发现还是给了我一点震动。不过，在我回到客栈之前，又有一桩古怪的事在脑海中强烈地浮现出来，迫使我承认它是真的。而这件事呢，我也索性直说了吧，对我来说同样不可解释。我的意思是，我只能把事实给你，因为它于我就是事实。"
+“问我怎么注意到这些，是没用的，因为我实在解释不了。可这一发现还是给了我一点震动。不过，在我回到客栈之前，又有一桩古怪的事在脑海中强烈地浮现出来，迫使我承认它是真的。而这件事呢，我也索性直说了吧，对我来说同样不可解释。我的意思是，我只能把事实给你，因为它于我就是事实。”
 
 小个子离开椅子，站到炉前的毡垫上。从这时起，他的怯意开始消退，因为他又一次沉浸到那桩旧日冒险的魔法中去了。他说着话，眼睛已经微微发起光来。
 
@@ -1847,11 +1847,11 @@ The little man left his chair and stood on the mat before the fire. His diffiden
 "For the whole town, I suddenly realised, was something other than I so far saw it. The real activities and interests of the people were elsewhere and otherwise than appeared. Their true lives lay somewhere out of sight behind the scenes. Their busyness was but the outward semblance that masked their actual purposes. They bought and sold, and ate and drank, and walked about the streets, yet all the while the main stream of their existence lay somewhere beyond my ken, underground, in secret places. In the shops and at the stalls they did not care whether I purchased their articles or not; at the inn, they were indifferent to my staying or going; their life lay remote from my own, springing from hidden, mysterious sources, coursing out of sight, unknown. It was all a great elaborate pretence, assumed possibly for my benefit, or possibly for purposes of their own. But the main current of their energies ran elsewhere. I almost felt as an unwelcome foreign substance might be expected to feel when it has found its way into the human system and the whole body organises itself to eject it or to absorb it. The town was doing this very thing to me.
 
 ===Chinese===
-"是这样的，"他继续说，柔和的声音因激动而微微高了一些，"我是在一家店里头一回有这个感觉的——尽管这念头想必在潜意识里已经运作了很久，才会一下子以如此完整的形态冒出来。我当时在买袜子，我想，"他笑了起来，"正跟我那糟糕的法语较劲，忽然发觉店里那个女人压根不在乎我买不买东西。她对我买或不买漠不关心。她不过是在假装卖东西。"
+“是这样的，”他继续说，柔和的声音因激动而微微高了一些，“我是在一家店里头一回有这个感觉的——尽管这念头想必在潜意识里已经运作了很久，才会一下子以如此完整的形态冒出来。我当时在买袜子，我想，”他笑了起来，“正跟我那糟糕的法语较劲，忽然发觉店里那个女人压根不在乎我买不买东西。她对我买或不买漠不关心。她不过是在假装卖东西。”
 
-"这听起来像是一件非常微不足道、非常异想天开的小事，不值得在其上大做文章。可它其实一点也不微不足道。我的意思是，它是那粒点燃火药线的火星，沿着线一路烧到了我脑海中那场大火。
+“这听起来像是一件非常微不足道、非常异想天开的小事，不值得在其上大做文章。可它其实一点也不微不足道。我的意思是，它是那粒点燃火药线的火星，沿着线一路烧到了我脑海中那场大火。
 
-"因为我忽然意识到，整座城并非我迄今所看到的那个样子。人们的真实活动和兴趣在别处，与表象不同。他们真正的生命在幕后某个看不见的地方。他们的忙碌不过是掩藏其真实目的的外壳。他们买卖、吃喝、在街上走来走去，然而他们的生命之主流始终在我的认知之外、在地下、在隐秘之处。在店铺里和摊位前，他们不在乎我买不买他们的东西；在客栈里，他们对我的去留无动于衷；他们的生命与我的相隔遥远，从隐秘的、神秘的源头涌出，在视线之外流淌，不为人知。这一切都是一场精心编排的伪装，也许是专门为我做的，也许是为了他们自己的目的。但他们能量的主流流向别处。我几乎觉得自己就像一颗不受欢迎的外来异物——当它误入了人体、整个身体组织起来要将它排出或吸收时——那异物所应有的感觉。这座城对我做的正是这件事。
+“因为我忽然意识到，整座城并非我迄今所看到的那个样子。人们的真实活动和兴趣在别处，与表象不同。他们真正的生命在幕后某个看不见的地方。他们的忙碌不过是掩藏其真实目的的外壳。他们买卖、吃喝、在街上走来走去，然而他们的生命之主流始终在我的认知之外、在地下、在隐秘之处。在店铺里和摊位前，他们不在乎我买不买他们的东西；在客栈里，他们对我的去留无动于衷；他们的生命与我的相隔遥远，从隐秘的、神秘的源头涌出，在视线之外流淌，不为人知。这一切都是一场精心编排的伪装，也许是专门为我做的，也许是为了他们自己的目的。但他们能量的主流流向别处。我几乎觉得自己就像一颗不受欢迎的外来异物——当它误入了人体、整个身体组织起来要将它排出或吸收时——那异物所应有的感觉。这座城对我做的正是这件事。
 
 ===Original===
 "This bizarre notion presented itself forcibly to my mind as I walked home to the inn, and I began busily to wonder wherein the true life of this town could lie and what were the actual interests and activities of its hidden life.
@@ -1861,11 +1861,11 @@ The little man left his chair and stood on the mat before the fire. His diffiden
 "Yet there was no sign of lethargy or sluggishness anywhere about it. The people were active and alert. Only a magical and uncanny softness lay over them all like a spell."
 
 ===Chinese===
-"这个古怪的念头在我走回客栈的路上强烈地占据了我的心，我开始忙碌地猜想这座城的真实生命究竟藏在哪里，它那隐秘生活的真实兴趣和活动又是什么。
+“这个古怪的念头在我走回客栈的路上强烈地占据了我的心，我开始忙碌地猜想这座城的真实生命究竟藏在哪里，它那隐秘生活的真实兴趣和活动又是什么。
 
-"而既然我的眼睛已半开，我便注意到了其他一些令我困惑的事情。我想，头一桩便是整个地方异乎寻常的寂静。确确实实的，这座城被捂住了。尽管街道铺着鹅卵石，人们走在上面却悄无声息，软软的，像猫一样有着肉垫的脚。什么都不出声。一切都被噤住了、压低了、闷住了。连说话声都是安静的、低沉的，像打呼噜。任何喧嚷的、激烈的或用力过猛的东西，似乎都无法在这座小山城那催人入眠的柔软梦境般昏沉的气息中存活。它就像客栈里那个女人——外在的安谧掩护着内在强烈的行动与目的。
+“而既然我的眼睛已半开，我便注意到了其他一些令我困惑的事情。我想，头一桩便是整个地方异乎寻常的寂静。确确实实的，这座城被捂住了。尽管街道铺着鹅卵石，人们走在上面却悄无声息，软软的，像猫一样有着肉垫的脚。什么都不出声。一切都被噤住了、压低了、闷住了。连说话声都是安静的、低沉的，像打呼噜。任何喧嚷的、激烈的或用力过猛的东西，似乎都无法在这座小山城那催人入眠的柔软梦境般昏沉的气息中存活。它就像客栈里那个女人——外在的安谧掩护着内在强烈的行动与目的。
 
-"然而，任何地方都看不到一丝昏沉或迟钝的迹象。人们活跃而警觉。只不过有一种魔幻的、诡异的柔软笼罩着他们所有人，如同一道咒符。"
+“然而，任何地方都看不到一丝昏沉或迟钝的迹象。人们活跃而警觉。只不过有一种魔幻的、诡异的柔软笼罩着他们所有人，如同一道咒符。”
 
 ===Original===
 Vezin passed his hand across his eyes for a moment as though the memory had become very vivid. His voice had run off into a whisper so that we heard the last part with difficulty. He was telling a true thing obviously, yet something that he both liked and hated telling.
@@ -1877,9 +1877,9 @@ Vezin passed his hand across his eyes for a moment as though the memory had beco
 ===Chinese===
 维赞用手在眼睛上抹了一把，仿佛那记忆已变得十分鲜明。他的声音不知不觉降成了耳语，以至于最后那段我们费了好大力气才听清。他显然在说一件真事，却又是一件他既爱讲又恨讲的事。
 
-"我回到客栈，"过了一会儿他用大一点的声音继续说，"吃了晚饭。我感到身边是一个崭新的、陌生的世界。我那旧的、真实的世界退远了。在这里，不管我愿不愿意，都是某种崭新的、不可理解的东西。我后悔自己不该那样冲动地下车。一桩冒险落到我头上了，而我厌恶冒险——它与我本性相悖。况且，这显然是一桩在我内心深处某处开始的冒险，在一个我无法检验、无法丈量的区域；于是，一种惊恐掺进了我的惊奇之中——为四十年来我一直认作'自我'的那东西的稳固性而惊恐。
+“我回到客栈，”过了一会儿他用大一点的声音继续说，“吃了晚饭。我感到身边是一个崭新的、陌生的世界。我那旧的、真实的世界退远了。在这里，不管我愿不愿意，都是某种崭新的、不可理解的东西。我后悔自己不该那样冲动地下车。一桩冒险落到我头上了，而我厌恶冒险——它与我本性相悖。况且，这显然是一桩在我内心深处某处开始的冒险，在一个我无法检验、无法丈量的区域；于是，一种惊恐掺进了我的惊奇之中——为四十年来我一直认作‘自我’的那东西的稳固性而惊恐。
 
-"我上楼去睡觉，脑海里翻涌着一些对我来说很不寻常的、相当纠缠不去的念头。为了解脱，我不断地想那列可亲的、乏味而嘈杂的火车，和那些健康的、咋咋呼呼的旅客们。我几乎希望自己又回到了他们中间。可我的梦把我带到了别处。我梦见了猫，和一些柔软移动的生灵，以及在一个超越感官的、幽暗而沉闷的世界里，生命的寂静。"
+“我上楼去睡觉，脑海里翻涌着一些对我来说很不寻常的、相当纠缠不去的念头。为了解脱，我不断地想那列可亲的、乏味而嘈杂的火车，和那些健康的、咋咋呼呼的旅客们。我几乎希望自己又回到了他们中间。可我的梦把我带到了别处。我梦见了猫，和一些柔软移动的生灵，以及在一个超越感官的、幽暗而沉闷的世界里，生命的寂静。”
 
 ### II / II
 
@@ -1889,7 +1889,7 @@ Vezin stayed on from day to day, indefinitely, much longer than he had intended.
 Meanwhile the hushed softness of the town held him prisoner and he sought in his muddling, gentle way to find out where the mystery lay, and what it was all about. But his limited French and his constitutional hatred of active investigation made it hard for him to buttonhole anybody and ask questions. He was content to observe, and watch, and remain negative.
 
 ===Chinese===
-维赞一天天地留了下来，无定期地，远比他原打算的住得久。他处在一种恍恍惚惚的、昏昏欲睡的状态中。他什么也不做，可这地方迷住了他，他下不了走的决心。做决定对他向来极难，他有时甚至纳闷自己当初是怎么下得了决心下火车的。仿佛一定是别人替他安排了这一切；有一两次，他的念头跑到了坐在对面那个肤色黝黑的法国人身上。要是他能听懂那句结尾如此古怪的长句就好了——"*À cause du sommeil et à cause des chats*"。他纳闷那一切到底是什么意思。
+维赞一天天地留了下来，无定期地，远比他原打算的住得久。他处在一种恍恍惚惚的、昏昏欲睡的状态中。他什么也不做，可这地方迷住了他，他下不了走的决心。做决定对他向来极难，他有时甚至纳闷自己当初是怎么下得了决心下火车的。仿佛一定是别人替他安排了这一切；有一两次，他的念头跑到了坐在对面那个肤色黝黑的法国人身上。要是他能听懂那句结尾如此古怪的长句就好了——“*À cause du sommeil et à cause des chats*”。他纳闷那一切到底是什么意思。
 
 与此同时，小城那捂住的柔软将他囚禁其中，他以他那糊涂而温柔的方式试图找出秘密藏在何处，到底是什么名堂。可他那有限的法语和他天性中对主动调查的厌恶，使他难以拽住什么人来盘问。他满足于观察、观看、保持消极。
 
@@ -1957,13 +1957,13 @@ And, always when he returned to the inn about the hour of sunset, he saw the fig
 Moreover, something made him sleep like the dead.
 
 ===Chinese===
-"莫非，"他在心里想，却又带着一丝自抑的笑——他竟敢想出如此古怪的事情——"莫非这些人都是暮色之民，只有在夜里才过他们真正的生活，只有在黄昏之后才诚实地出来？莫非白天他们不过是在勇敢地做一场虚假的表演，太阳一落，他们的真实生活才开始？莫非他们有着夜行生灵的灵魂，莫非这一整座该死的小城都掌握在猫的手里？"
+“莫非，”他在心里想，却又带着一丝自抑的笑——他竟敢想出如此古怪的事情——“莫非这些人都是暮色之民，只有在夜里才过他们真正的生活，只有在黄昏之后才诚实地出来？莫非白天他们不过是在勇敢地做一场虚假的表演，太阳一落，他们的真实生活才开始？莫非他们有着夜行生灵的灵魂，莫非这一整座该死的小城都掌握在猫的手里？”
 
 这个念头不知怎的，以一种小小的惊缩和惊骇的电击般的颤动击中了他。然而，尽管他装作一笑置之，他知道自己已开始感到远不止是不安了，一些奇异的力量正用一千根看不见的绳索在他生命的最核心处拉扯。某种与他寻常生活全然无关的、已经沉睡了多年的东西，开始在他灵魂里微弱地骚动，向他的大脑和心脏伸出触须，塑造出古怪的念头，甚至渗透进了他的某些细小行为之中。某件对他本人、对他的灵魂至关重要的事，正悬而未决。
 
 而且，每当他大约在日落时分回到客栈，他便看见城中居民的身影从各自的店门里悄然穿过暮色出来，在街角如哨兵一般来回踱步，却总是在他走近时如影子般无声地消失。而由于客栈一律在十点关门，他至今没有找到那个他半心半意地寻觅的机会，亲眼看看这座城在夜里能交出怎样一幅自己的账目。
 
-"——*À cause du sommeil et à cause des chats*"——这句话如今越来越频繁地在他耳边回响，尽管仍然没有任何明确的意思。
+“——*À cause du sommeil et à cause des chats*”——这句话如今越来越频繁地在他耳边回响，尽管仍然没有任何明确的意思。
 
 况且，有什么东西让他睡得如同死人。
 
@@ -1991,7 +1991,7 @@ This is difficult to describe in words, and it was more by gesture and the expre
 ===Chinese===
 这很难用言语描述，他更多是用手势和面部的表情向寂静医生传达了他所陷入的那种无能状态。他说，所有这些窥探和监视，仿佛在他脚下织了一张网，令他落入陷阱、无力逃脱；他觉得自己像一只误闯进一张巨网的复杂结构中的苍蝇；他被缠住了、被囚禁了、走不掉了。这是一种令人痛苦的感觉。一种麻木爬上了他的意志，直到它几乎无法做出任何决定。仅仅想到有力的行动——想到逃跑的行动——便开始令他恐惧。他生命的所有暗流都转向了内里，转向他自己，竭力要把某种几乎埋到了够不着的地方的东西翻到面上来，执意迫使他认出某样他早已遗忘的东西——遗忘了许多许多年，几乎遗忘了好几个世纪。仿佛在他存在的深处有一扇窗户即将打开，将展现出一个全新的世界，可不知怎的，那又不是一个陌生的世界。在那扇窗的更那边，他幻想还悬挂着一幅巨大的帷幕；待那帷幕也卷起来时，他将看得更远、更深地进入这片领域，终于理解这些非凡之人的隐秘生活的某些东西。
 
-"这就是他们等待和窥看的原因吗？"他问自己，心颇为发颤，"等我加入他们——或者拒绝加入他们？说到底，决定权终究在我手中，而不在他们？"
+“这就是他们等待和窥看的原因吗？”他问自己，心颇为发颤，“等我加入他们——或者拒绝加入他们？说到底，决定权终究在我手中，而不在他们？”
 
 ===Original===
 And it was at this point that the sinister character of the adventure first really declared itself, and he became genuinely alarmed. The stability of his rather fluid little personality was at stake, he felt, and something in his heart turned coward.
@@ -2009,7 +2009,7 @@ And, when John Silence gently pressed him for an explanation of these things, he
 
 而当约翰·寂静温和地追问他对这些事情的解释时，他带着歉意承认自己无话可说。
 
-"不过是我害怕如果不严加提防，就会出什么事。我觉得害怕。那是本能的。"他只能说这些。"我得到的印象是整座城都在追我——想要我做某件事；而一旦它得手，我就会失去自己，至少失去我所认识的那个自我，沦入某种我不熟悉意识状态。可我不是心理学家，你知道，"他温顺地补了一句，"我没法定义得比这更好了。"
+“不过是我害怕如果不严加提防，就会出什么事。我觉得害怕。那是本能的。”他只能说这些。“我得到的印象是整座城都在追我——想要我做某件事；而一旦它得手，我就会失去自己，至少失去我所认识的那个自我，沦入某种我不熟悉的意识状态。可我不是心理学家，你知道，”他温顺地补了一句，“我没法定义得比这更好了。”
 
 ===Original===
 It was while lounging in the courtyard half an hour before the evening meal that Vezin made this discovery, and he at once went upstairs to his quiet room at the end of the winding passage to think it over alone. In the yard it was empty enough, true, but there was always the possibility that the big woman whom he dreaded would come out of some door, with her pretence of knitting, to sit and watch him. This had happened several times, and he could not endure the sight of her. He still remembered his original fancy, bizarre though it was, that she would spring upon him the moment his back was turned and land with one single crush leap upon his neck. Of course it was nonsense, but then it haunted him, and once an idea begins to do that it ceases to be nonsense. It has clothed itself in reality.
@@ -2069,11 +2069,11 @@ His chair was so placed that the door and the greater portion of the long *salle
 "Ah, but M'sieur is not going to leave us just yet, I hope. My mother is too old to look after the comfort of our guests properly, but now I am here I will remedy all that." She laughed deliciously. "M'sieur shall be well looked after."
 
 ===Chinese===
-"啊，*小姐回来了！*"他听到身旁那位老侍者低声说；他刚来得及明白过来她是老板娘的女儿，她已到了他跟前，他听到了她的声音。她在对他说话。他隐约看到了一些红唇和笑着的白牙，以及太阳穴上几缕散落的细黑发丝；可其余的一切都是一场梦——在这梦中他自己的情感如浓云般升在眼前，妨碍他看得分明，或确切地知道自己做了什么。他知道她以一个迷人的一鞠躬向他致意；知道她那双美丽的大眼睛探究地望进了他的眼睛里；知道他在黑暗走廊里闻到的那股芬芳又一次侵袭了他的鼻端；知道她正微微向他俯身，一只手撑在他身旁的桌上。她离他非常近——这是他知道的头等大事——她解释说自己方才在问候母亲那些客人的住得可还舒适，现在来向最新到的客人——也就是他——做自我介绍。
+“啊，*小姐回来了！*”他听到身旁那位老侍者低声说；他刚来得及明白过来她是老板娘的女儿，她已到了他跟前，他听到了她的声音。她在对他说话。他隐约看到了一些红唇和笑着的白牙，以及太阳穴上几缕散落的细黑发丝；可其余的一切都是一场梦——在这梦中他自己的情感如浓云般升在眼前，妨碍他看得分明，或确切地知道自己做了什么。他知道她以一个迷人的小鞠躬向他致意；知道她那双美丽的大眼睛探究地望进了他的眼睛里；知道他在黑暗走廊里闻到的那股芬芳又一次侵袭了他的鼻端；知道她正微微向他俯身，一只手撑在他身旁的桌上。她离他非常近——这是他知道的头等大事——她解释说自己方才在问候母亲的客人们住得可还舒适，现在来向最新到的客人——也就是他——做自我介绍。
 
-"先生已经在此住了几天了。"他听到侍者说；然后是她自己的声音，甜如歌唱，回答道——
+“先生已经在此住了几天了。”他听到侍者说；然后是她自己的声音，甜如歌唱，回答道——
 
-"啊，不过先生暂时还不会离开我们吧，我希望。我母亲年纪太大了，不能好好地照料客人们的舒适，不过现在我来了，这一切我都会补救的。"她动听地笑了。"先生一定会被照顾得妥妥帖帖的。"
+“啊，不过先生暂时还不会离开我们吧，我希望。我母亲年纪太大了，不能好好地照料客人们的舒适，不过现在我来了，这一切我都会补救的。”她动听地笑了。“先生一定会被照顾得妥妥帖帖的。”
 
 ===Original===
 Vezin, struggling with his emotion and desire to be polite, half rose to acknowledge the pretty speech, and to stammer some sort of reply, but as he did so his hand by chance touched her own that was resting upon the table, and a shock that was for all the world like a shock of electricity, passed from her skin into his body. His soul wavered and shook deep within him. He caught her eyes fixed upon his own with a look of most curious intentness, and the next moment he knew that he had sat down wordless again on his chair, that the girl was already halfway across the room, and that he was trying to eat his salad with a dessertspoon and a knife.
@@ -2095,7 +2095,7 @@ This part of the story he told to Dr. Silence, without special coaxing, it is tr
 ===Chinese===
 故事的这一段，他讲给寂静医生听时，虽说不需怎样特别的哄劝，却带着许多磕磕巴巴的窘迫。他说，他一点也搞不懂那姑娘怎能把他的心搅动到这等地步，甚至在他还没见过她之前。因为单是她在黑暗中的临近，便已足够将他点燃。他对蛊惑之术一无所知，而且多年来，他与异性之间任何接近温柔的关系都已形同陌路，因为他被羞怯包裹着，又太清楚地认识到自己那压倒性的缺陷。然而这个迷人的年轻生灵是主动来找他的。她的态度是明确无误的，她抓住一切可能的机会来寻觅他。她无疑是贞洁而甜美的，却也是坦率地邀请着的；她以那双闪亮眼睛的第一瞥便彻底赢得了他——即便她在黑暗中单凭其不可见之存在的魔法，还没有做到这一点的话。
 
-"你觉得她全然是健康而善良的！"医生问道，"你没有产生任何反应——比方说，警惧？"
+“你觉得她全然是健康而善良的！”医生问道，“你没有产生任何反应——比方说，警惧？”
 
 ===Original===
 Vezin looked up sharply with one of his inimitable little apologetic smiles. It was some time before he replied. The mere memory of the adventure had suffused his shy face with blushes, and his brown eyes sought the floor again before he answered.
@@ -2109,11 +2109,11 @@ He hesitated, blushing furiously, and unable to finish the sentence.
 ===Chinese===
 维赞猛地抬起头，带着他那不可模仿的、微微歉意的笑。过了好一会儿他才回答。单是对这段冒险的记忆便已让他那害羞的脸涨得通红，他棕色的眼睛又去找地板，然后才开口。
 
-"我想我不能完全这么说，"过了一会儿他解释道，"我承认有些不安，后来坐在房间里的时候。一种确信在我心中越来越强：她身上有某种东西——我该怎么表达呢？——嗯，某种不神圣的东西。我指的不是任何意义上的不洁，无论是肉体上还是精神上的，而是某种完全无法界定的东西，给了我一种隐约的、令人毛骨悚然的感觉。她吸引着我，同时又排斥着我，胜过——胜过——"
+“我想我不能完全这么说，”过了一会儿他解释道，“我承认有些不安，后来坐在房间里的时候。一种确信在我心中越来越强：她身上有某种东西——我该怎么表达呢？——嗯，某种不神圣的东西。我指的不是任何意义上的不洁，无论是肉体上还是精神上的，而是某种完全无法界定的东西，给了我一种隐约的、令人毛骨悚然的感觉。她吸引着我，同时又排斥着我，胜过——胜过——”
 
 他犹豫着，脸涨得通红，说不出下半句。
 
-"在那之前或之后，没有什么类似的东西曾来到我身上，"他最终以一种蹩脚的慌乱做了结论。"我想，正如你方才所暗示的，那大概是某种蛊惑吧。不管怎么说，它强烈到足以让我觉得，只要能每天看到她、听到她的声音、观赏她那奇妙的动作、也许有时还能触到她的手，我宁愿在那座可怕的小小的鬼魅之城里住上好些年。"
+“在那之前或之后，没有什么类似的东西曾来到我身上，”他最终以一种蹩脚的慌乱做了结论。“我想，正如你方才所暗示的，那大概是某种蛊惑吧。不管怎么说，它强烈到足以让我觉得，只要能每天看到她、听到她的声音、观赏她那奇妙的动作、也许有时还能触到她的手，我宁愿在那座可怕的小小的鬼魅之城里住上好些年。”
 
 ===Original===
 "Can you explain to me what you felt was the source of her power?" John Silence asked, looking purposely anywhere but at the narrator.
@@ -2123,11 +2123,11 @@ He hesitated, blushing furiously, and unable to finish the sentence.
 "But there's one thing I can tell you," he went on earnestly, his eyes aglow, "namely, that she seemed to sum up and synthesise in herself all the strange hidden forces that operated so mysteriously in the town and its inhabitants. She had the silken movements of the panther, going smoothly, silently to and fro, and the same indirect, oblique methods as the townsfolk, screening, like them, secret purposes of her own﻿—purposes that I was sure had *me* for their objective. She kept me, to my terror and delight, ceaselessly under observation, yet so carelessly, so consummately, that another man less sensitive, if I may say so"﻿—he made a deprecating gesture﻿—"or less prepared by what had gone before, would never have noticed it at all. She was always still, always reposeful, yet she seemed to be everywhere at once, so that I never could escape from her. I was continually meeting the stare and laughter of her great eyes, in the corners of the rooms, in the passages, calmly looking at me through the windows, or in the busiest parts of the public streets."
 
 ===Chinese===
-"你能否向我解释一下，你所感到的她的力量之源是什么？"约翰·寂静问道，故意不看叙述者，目光投向别处。
+“你能否向我解释一下，你所感到的她的力量之源是什么？”约翰·寂静问道，故意不看叙述者，目光投向别处。
 
-"你竟问我这样的问题，我很惊讶，"维赞答道，带着他所能拿出的最接近尊严的神态。"我想，没有哪个男人能向另一个男人有说服力地描述：那个俘获了他的女人，她的魔力到底在哪里。我当然不能。我只能说，这个小小的姑娘蛊惑了我，而单单知道她就住在、就睡在同一幢房子里，便已让我充满了一种非凡的欢愉。
+“你竟问我这样的问题，我很惊讶，”维赞答道，带着他所能拿出的最接近尊严的神态。“我想，没有哪个男人能向另一个男人有说服力地描述：那个俘获了他的女人，她的魔力到底在哪里。我当然不能。我只能说，这个小小的姑娘蛊惑了我，而单单知道她就住在、就睡在同一幢房子里，便已让我充满了一种非凡的欢愉。
 
-"但有一件事我可以告诉你，"他热切地接着说，眼睛发着光，"那就是，她似乎把在小城及其居民中神秘地运作着的所有那些奇异的隐藏力量，全都集合并凝缩在了自己身上。她有着黑豹那丝绸般的动作，来来回回地走得又顺滑又无声，又有着与城中居民相同的迂回、间接的手段，像他们一样掩盖着自己的隐秘目的——那些目的，我确信，是以*我*为目标的。她让我——让我恐惧又让我欣喜——一刻不停地处于监视之下，却又是那么漫不经心、那么炉火纯青，换一个不如我敏感的人——如果我可以这么说的话"——他做了一个自抑的手势——"或没有先前那些铺垫的人，根本就不会察觉。她总是静静的，总是安详的，可她似乎同时又无处不在，以至于我永远也逃不开她。我不停地撞见她那双大眼睛的凝视和笑意——在房间的角落里，在走廊里，从窗户后面平静地望着我，或在最热闹的大街上。"
+“但有一件事我可以告诉你，”他热切地接着说，眼睛发着光，“那就是，她似乎把在小城及其居民中神秘地运作着的所有那些奇异的隐藏力量，全都集合并凝缩在了自己身上。她有着黑豹那丝绸般的动作，来来回回地走得又顺滑又无声，又有着与城中居民相同的迂回、间接的手段，像他们一样掩盖着自己的隐秘目的——那些目的，我确信，是以*我*为目标的。她让我——让我恐惧又让我欣喜——一刻不停地处于监视之下，却又是那么漫不经心、那么炉火纯青，换一个不如我敏感的人——如果我可以这么说的话”——他做了一个自抑的手势——“或没有先前那些铺垫的人，根本就不会察觉。她总是静静的，总是安详的，可她似乎同时又无处不在，以至于我永远也逃不开她。我不停地撞见她那双大眼睛的凝视和笑意——在房间的角落里，在走廊里，从窗户后面平静地望着我，或在最热闹的大街上。”
 
 ===Original===
 Their intimacy, it seems, grew very rapidly after this first encounter which had so violently disturbed the little man's equilibrium. He was naturally very prim, and prim folk live mostly in so small a world that anything violently unusual may shake them clean out of it, and they therefore instinctively distrust originality. But Vezin began to forget his primness after awhile. The girl was always modestly behaved, and as her mother's representative she naturally had to do with the guests in the hotel. It was not out of the way that a spirit of camaraderie should spring up. Besides, she was young, she was charmingly pretty, she was French, and﻿—she obviously liked him.
@@ -2149,7 +2149,7 @@ And it was these stray remarks, full of a meaning that evaded him, that pointed 
 ===Chinese===
 尽管离开的念头一次又一次浮上他的心头，可每一次都不如上一次那样执着，于是他便一天天地留了下来，越来越深地成为这座如梦一般的中世纪小城那昏昏欲睡的生活的一部分，一点一点地丧失着他那可辨认的人格。他感到，很快，内在的那道帷幕便会以一种可怖的猛然之势卷起来，而他会发现自己突然被接纳进了那隐藏在一切背后的隐秘生活的秘密目的之中。只不过，到那时，他将已经变成一个全然不同的人了。
 
-与此同时，他注意到种种小小的迹象，表明有意要让他的逗留对他有吸引力：卧室里多了花，角落里换了一把更舒适的扶手椅，甚至餐厅里他那张私人的桌子上还多了几道特别的小菜。与"伊尔丝小姐"的交谈也越来越频繁、越来越愉快，而且尽管她们 seldom 越出天气或小城的种种细节，他注意到，那姑娘从不急于结束谈话，还时常设法插入一些古怪的句子——他从不曾真正听懂，却觉得意味深长。
+与此同时，他注意到种种小小的迹象，表明有意要让他的逗留对他有吸引力：卧室里多了花，角落里换了一把更舒适的扶手椅，甚至餐厅里他那张私人的桌子上还多了几道特别的小菜。与“伊尔丝小姐”的交谈也越来越频繁、越来越愉快，而且尽管他们很少越出天气或小城的种种细节，他注意到，那姑娘从不急于结束谈话，还时常设法插入一些古怪的句子——他从不曾真正听懂，却觉得意味深长。
 
 而正是这些零星的、充满一种他抓不住的意义的话语，指向了她自己的某个隐秘目的，令他感到不安。他确信，它们全都与他无定期地留在这城里的理由有关。
 
@@ -2161,7 +2161,7 @@ The question startled him, following upon his own thoughts. It was spoken with a
 At the same time, her voice, and the fact that she was there so close beside him in her soft dark dress, thrilled him inexpressibly.
 
 ===Chinese===
-"先生难道还没有拿定主意吗？"她在耳边轻声说，在午餐前的阳光院子里坐在他身旁——两人的交情已以一种意味深长的速度推进了。"因为，如果这件事这么难的话，我们必须大家一起合力来帮帮他！"
+“先生难道还没有拿定主意吗？”她在耳边轻声说，在午餐前的阳光院子里坐在他身旁——两人的交情已以一种意味深长的速度推进了。“因为，如果这件事这么难的话，我们必须大家一起合力来帮帮他！”
 
 这问题正接着他自己的念头而来，吓了他一跳。她说时带着一声漂亮的笑，一缕散落的头发遮住一只眼睛，转过身来半带调皮地窥视着他。也许他并没有完全听懂那句话的法语，因为她近在身旁的存在总是令他本就可怜的那点法语知识令人苦恼地混乱。然而那些话、她的神态，以及她心中那一切背后的某种别的东西，吓着了他。它给了他那种感觉如此有力的一击——那座城在等着他就某件重要的事拿定主意。
 
@@ -2179,15 +2179,15 @@ He was surprised at the success of his sentence, and quite delighted with the li
 "It is *soupe à l'onion* today!" she cried, laughing back at him through the sunlight, "and I must go and see about it. Otherwise, you know, M'sieur will not enjoy his dinner, and then, perhaps, he will leave us!"
 
 ===Chinese===
-"确实，我发现很难离开，"他结结巴巴地说，美妙地迷失在她双眸的深处，"尤其是现在伊尔丝小姐来了之后。"
+“确实，我发现很难离开，”他结结巴巴地说，美妙地迷失在她双眸的深处，“尤其是现在伊尔丝小姐来了之后。”
 
 他对这句话的成功感到惊讶，也颇为自己这一小小的殷勤之辞而得意。可同时他恨不得把自己的舌头咬下来。
 
-"那么说到底您还是喜欢我们这座小城的了，否则您不会乐意留下，"她说，对那句恭维不予理会。
+“那么说到底您还是喜欢我们这座小城的了，否则您不会乐意留下，”她说，对那句恭维不予理会。
 
-"我被它迷住了，也被您迷住了。"他叫道，觉得自己的舌头不知怎的滑到了大脑的控制之外。他眼看就要说出各种各样最疯狂的言辞了，这时姑娘从他身旁的椅子上一跃而起，打算走了。
+“我被它迷住了，也被您迷住了。”他叫道，觉得自己的舌头不知怎的滑到了大脑的控制之外。他眼看就要说出各种各样最疯狂的言辞了，这时姑娘从他身旁的椅子上一跃而起，打算走了。
 
-"今天是*洋葱汤*！"她隔着阳光回头笑着冲他喊道，"我得去看看了。要不然的话，您知道，先生就享受不了他的晚餐了，然后呢，也许他就会离开我们了！"
+“今天是*洋葱汤*！”她隔着阳光回头笑着冲他喊道，“我得去看看了。要不然的话，您知道，先生就享受不了他的晚餐了，然后呢，也许他就会离开我们了！”
 
 ===Original===
 He watched her cross the courtyard, moving with all the grace and lightness of the feline race, and her simple black dress clothed her, he thought, exactly like the fur of the same supple species. She turned once to laugh at him from the porch with the glass door, and then stopped a moment to speak to her mother, who sat knitting as usual in her corner seat just inside the hallway.
@@ -2211,11 +2211,11 @@ So actually she sat by him all through that delirious meal, talking quietly to h
 "My mother thinks you ought to know more of the beauties of our little town, and *I* think so too! Would M'sieur like me to be his guide, perhaps? I can show him everything, for our family has lived here for many generations."
 
 ===Chinese===
-而那天的洋葱汤确实格外好喝，因为他看到他那小桌子上又摆了一副餐具，并且——心跳怦怦然——听到侍者低声解释说："伊尔丝小姐今天要在午餐时来奉陪先生，这也是她有时招待母亲客人的习惯。"
+而那天的洋葱汤确实格外好喝，因为他看到他那小桌子上又摆了一副餐具，并且——心跳怦怦然——听到侍者低声解释说：“伊尔丝小姐今天要在午餐时来奉陪先生，这也是她有时招待母亲客人的习惯。”
 
-于是在那顿令人迷狂的一餐中，她果真全程坐在他身旁，用轻松的法语静静地和他交谈，照料着他被好好招待，替他拌沙拉酱，甚至亲手为他夹菜。后来，到了下午，他在院子里抽烟，巴望着一等地忙完便能见到她时——她又来到了他身边；他站起来迎她，她面对他站了片刻，满怀一种令人困惑的甜蜜羞怯，然后才开口——
+于是在那顿令人迷狂的一餐中，她果真全程坐在他身旁，用轻松的法语静静地和他交谈，照料着他被好好招待，替他拌沙拉酱，甚至亲手为他夹菜。后来，到了下午，他在院子里抽烟，巴望着一等她忙完便能见到她时——她又来到了他身边；他站起来迎她，她面对他站了片刻，满怀一种令人困惑的甜蜜羞怯，然后才开口——
 
-"我母亲觉得您应该多了解一些我们这座小城的美，*我*也这么想！先生要不要我来做您的向导呢？我可以带您看每一样东西，因为我们家族在这里已经住了好多代了。"
+“我母亲觉得您应该多了解一些我们这座小城的美，*我*也这么想！先生要不要我来做您的向导呢？我可以带您看每一样东西，因为我们家族在这里已经住了好多代了。”
 
 ===Original===
 She had him by the hand, indeed, before he could find a single word to express his pleasure, and led him, all unresisting, out into the street, yet in such a way that it seemed perfectly natural she should do so, and without the faintest suggestion of boldness or immodesty. Her face glowed with the pleasure and interest of it, and with her short dress and tumbled hair she looked every bit the charming child of seventeen that she was, innocent and playful, proud of her native town, and alive beyond her years to the sense of its ancient beauty.
@@ -2257,15 +2257,15 @@ Already this slip of a child seemed to dominate him; he felt her power coming ov
 ===Chinese===
 他们一同伏在倾圮的城墙上，听着乐队的诡异音乐——正如他到达第一天所听到的那样。那音乐如先前一样深深地打动了他，而不知怎的他竟找到了自己的舌头和他最好的法语。姑娘紧挨着他，俯在石墙上。四下无人。被体内某台无情的引擎驱使着，他开始结结巴巴地说起了什么——他自己几乎不知道是什么——关于他对她那奇异的仰慕。话刚一出口，她便轻巧地跳下墙来，笑着走到他面前，在他坐着的地方轻轻碰了碰他的膝盖。她照例没戴帽子，阳光照在她的头发上，照在她半边脸颊和脖颈上。
 
-"哦，我真高兴！"她叫道，在他面前轻轻拍着她的小手，"太高兴了，因为那意味着，如果你喜欢我，你也一定喜欢我做的事，喜欢我所属的一切。"
+“哦，我真高兴！”她叫道，在他面前轻轻拍着她的小手，“太高兴了，因为那意味着，如果你喜欢我，你也一定喜欢我做的事，喜欢我所属的一切。”
 
-他已经痛悔自己失控了。她那句话的措辞中有什么东西令他发寒。他尝到了 embark upon 一片未知的、危险的海洋的恐惧。
+他已经痛悔自己失控了。她那句话的措辞中有什么东西令他发寒。他尝到了踏上一片未知而危险的海洋的恐惧。
 
-"我的意思是，你将参与我们真正的生命，"她轻柔地补了一句，带着一种不可名状的哄劝之态，仿佛察觉到了他的畏缩。"你会回到我们中间来的。"
+“我的意思是，你将参与我们真正的生命，”她轻柔地补了一句，带着一种不可名状的哄劝之态，仿佛察觉到了他的畏缩。“你会回到我们中间来的。”
 
 这个小丫头似乎已经主宰了他；他感到她的力量越来越多地覆盖过来；有什么东西从她身上散发出来，偷走了他的感官，使他意识到她的人格——尽管有着那简单的优雅——却蕴含着庄严的、堂皇的、可畏的力量。他又看见她在破碎的、暴乱的景色中穿行于烟雾和火焰之间，强大得令人惊恐，她那可怖的母亲在身旁。这一切隐隐地透过她的微笑和她那看似天真的可爱外表而闪着光。
 
-"你会的，我知道。"她重复道，用她的眼睛摄住了他。
+“你会的，我知道。”她重复道，用她的眼睛摄住了他。
 
 ===Original===
 They were quite alone up there on the ramparts, and the sensation that she was overmastering him stirred a wild sensuousness in his blood. The mingled abandon and reserve in her attracted him furiously, and all of him that was man rose up and resisted the creeping influence, at the same time acclaiming it with the full delight of his forgotten youth. An irresistible desire came to him to question her, to summon what still remained to him of his own little personality in an effort to retain the right to his normal self.
@@ -2285,13 +2285,13 @@ Suddenly she opened her eyes to the full. "You love me, then?" she asked softly.
 
 姑娘又安静了下来，此刻正伏在他身旁那宽宽的墙上，凝望着渐渐暗下去的平原，双肘支在墙头上，一动不动如同一尊石雕。他鼓起勇气。
 
-"告诉我，伊尔丝，"他说，不自觉地模仿着她那猫打呼噜般的轻柔嗓音，却知道自己再认真不过了，"这座城是什么意思，你说的那种真正的生命又是什么？为什么人们从早到晚地监视我？告诉我这一切到底是什么意思？还有，告诉我，"他加快了语速，声音中带着激情，"你自己——到底是什么？"
+“告诉我，伊尔丝，”他说，不自觉地模仿着她那猫打呼噜般的轻柔嗓音，却知道自己再认真不过了，“这座城是什么意思，你说的那种真正的生命又是什么？为什么人们从早到晚地监视我？告诉我这一切到底是什么意思？还有，告诉我，”他加快了语速，声音中带着激情，“你自己——到底是什么？”
 
 她转过头来，透过半阖的眼睑看着他，她内心不断增长的兴奋以一道隐约的色彩泄露出自己——那色彩如同一道阴影掠过她的脸。
 
-"在我看来，"——她在她的目光下古怪地嗫嚅着——"我似乎有权利知道——"
+“在我看来，”——他在她的目光下古怪地嗫嚅着——“我似乎有权利知道——”
 
-忽然她把眼睛睁到了最大。"那么，你爱我？"她轻声问。
+忽然她把眼睛睁到了最大。“那么，你爱我？”她轻声问。
 
 ===Original===
 "I swear," he cried impetuously, moved as by the force of a rising tide, "I never felt before﻿—I have never known any other girl who﻿—"
@@ -2305,13 +2305,13 @@ She paused, and a thrill like fire ran swiftly through him. Her words lifted him
 A faint wave of memory troubled the deeps of his soul as her low voice sank into him. What she was saying he knew instinctively to be true, even though he could not as yet understand its full purport. His present life seemed slipping from him as he listened, merging his personality in one that was far older and greater. It was this loss of his present self that brought to him the thought of death.
 
 ===Chinese===
-"我发誓，"他冲动地叫道，被一股涨潮般的力量推动着，"我以前从没有过这种感觉——我从没认识过别的哪个姑娘——"
+“我发誓，”他冲动地叫道，被一股涨潮般的力量推动着，“我以前从没有过这种感觉——我从没认识过别的哪个姑娘——”
 
-"那么你就*有*权知道，"她平静地打断了他那番混乱的告白，"因为爱共享一切秘密。"
+“那么你就*有*权知道，”她平静地打断了他那番混乱的告白，“因为爱共享一切秘密。”
 
 她停了一下，一道如烈火般的战栗迅速穿过他全身。她的话把他托离了地面，他感到了一种光辉的幸福，几乎在同一瞬间又以一种骇人的反差想到了死亡。他察觉到她已把目光转向了他的眼睛，正在重新开口。
 
-"我所说的那种真正的生命，"她低语道，"是那内在的、古老的、古老的生命，是很久很久以前的生命，是你也曾经属于、并且至今仍属于的生命。"
+“我所说的那种真正的生命，”她低语道，“是那内在的、古老的、古老的生命，是很久很久以前的生命，是你也曾经属于、并且至今仍属于的生命。”
 
 一缕微弱的记忆之波搅动了他的灵魂深处，随着她低低的声音沉入他体内。她所说的，他本能地知道是真的，尽管他还不能理解它的全部含义。他听着听着，眼下这生活似乎正从他身上滑落，把他的人格融入一个远更古老、远更宏大的东西之中。正是他当前自我的这种失落，给他带来了死亡之念。
 
@@ -2325,11 +2325,11 @@ Her eyes remained fixed upon his own, but her face began to change, growing larg
 Vezin's timid heart sank with dread as he listened; but the girl's eyes held him with a net of joy so that he had no wish to escape. She fascinated him, as it were, clean out of his normal self.
 
 ===Chinese===
-"你来到这里，"她接着说，"是为了寻找它而来的，人们感觉到了你的存在，正等着知道你的决定——你是要离开他们、不去找到它呢，还是——"
+“你来到这里，”她接着说，“是为了寻找它而来的，人们感觉到了你的存在，正等着知道你的决定——你是要离开他们、不去找到它呢，还是——”
 
 她的眼睛仍然定定地看着他，可她的脸开始变了，变得更大、更暗了，带着一种古老的表情。
 
-"是他们不断围绕着你灵魂的思绪，让你觉得他们在监视你。他们不是用眼睛监视你。他们内在生命的目的在呼唤着你，试图认领你。很久很久以前，你们都曾是同一个生命的一部分，现在他们想让你重新回到他们中间。"
+“是他们不断围绕着你灵魂的思绪，让你觉得他们在监视你。他们不是用眼睛监视你。他们内在生命的目的在呼唤着你，试图认领你。很久很久以前，你们都曾是同一个生命的一部分，现在他们想让你重新回到他们中间。”
 
 维赞胆怯的心一边听一边因恐惧而下沉；可那姑娘的眼睛用一张欢乐的网摄住了他，使他毫无逃脱的念头。她仿佛把他迷得完完全全出了他正常的自我。
 
@@ -2339,7 +2339,7 @@ Vezin's timid heart sank with dread as he listened; but the girl's eyes held him
 Vezin heard, and yet did not hear; understood, yet did not understand. He had passed into a condition of exaltation. The world was beneath his feet, made of music and flowers, and he was flying somewhere far above it through the sunshine of pure delight. He was breathless and giddy with the wonder of her words. They intoxicated him. And, still, the terror of it all, the dreadful thought of death, pressed ever behind her sentences. For flames shot through her voice out of black smoke and licked at his soul.
 
 ===Chinese===
-"然而，单靠这些人，是永远也抓不住你、留不住你的，"她继续说，"那股驱动的力量不够强；它在这许多年间已经褪色了。但是我"——她停了片刻，用她那双华美的眼睛完全信赖地望着他——"我拥有征服你、留住你的咒语：旧爱的咒语。我能把你赢回来，让你和我一同过那旧日的生活，因为我们之间那条古老的纽带的力量——只要我选择使用它——是不可抗拒的。而我确实选择使用它。我仍然要你。而你，我朦胧往昔中亲爱的灵魂啊"——她向他凑得更近，近到她的呼吸拂过他的眼睛，她的声音简直唱了起来——"我一定要得到你，因为你爱我，你完全任我摆布。"
+“然而，单靠这些人，是永远也抓不住你、留不住你的，”她继续说，“那股驱动的力量不够强；它在这许多年间已经褪色了。但是我”——她停了片刻，用她那双华美的眼睛完全信赖地望着他——“我拥有征服你、留住你的咒语：旧爱的咒语。我能把你赢回来，让你和我一同过那旧日的生活，因为我们之间那条古老的纽带的力量——只要我选择使用它——是不可抗拒的。而我确实选择使用它。我仍然要你。而你，我朦胧往昔中亲爱的灵魂啊”——她向他凑得更近，近到她的呼吸拂过他的眼睛，她的声音简直唱了起来——“我一定要得到你，因为你爱我，你完全任我摆布。”
 
 维赞听着，又似乎没有听着；懂了，又似乎没有懂。他已进入了一种亢奋的状态。世界在他脚下，由音乐和花朵构成，而他正飞在远远的高处，穿过纯粹欢愉的阳光。她的言语之奇妙令他喘不过气来、令他头晕目眩。它们令他沉醉。然而，这一切的恐惧、那可怕的死亡之念，始终压在她每一个句子的背后。因为有火焰从她的声音中穿过黑色的浓烟射出来，舔舐着他的灵魂。
 
@@ -2355,9 +2355,9 @@ She rose again and moved closer, looking at him with a certain insolence in the 
 ===Chinese===
 而他俩彼此交流，在他看来，靠的是一种迅疾的传心术，因为他的法语决不可能涵盖他对她说的全部内容。可她完全懂，而她对他说的话如同诵读早已熟知的诗句。他听着，那交织的痛苦与甜蜜几乎超出了他小小灵魂所能容纳的。
 
-"可我是完全偶然地来到这里的——"他听到自己在说。
+“可我是完全偶然地来到这里的——”他听到自己在说。
 
-"不，"她带着激情叫道，"你来到这里是因为我呼唤了你。我呼唤了你许多年，你带着整个过去的全部力量来了。你不得不来，因为我拥有你，我认领你。"
+“不，”她带着激情叫道，“你来到这里是因为我呼唤了你。我呼唤了你许多年，你带着整个过去的全部力量来了。你不得不来，因为我拥有你，我认领你。”
 
 她又站了起来，凑得更近，脸上带着某种傲慢——权力的傲慢——看着他。
 
@@ -2389,15 +2389,15 @@ But even while he did so, and while the hot passion swept him, he felt that she 
 And from the shadows of the old buildings into which she disappeared there rose in the stillness of the night a singular, long-drawn cry, which at first he took for laughter, but which later he was sure he recognised as the almost human wailing of a cat.
 
 ===Chinese===
-"而你呢，"他颤声低语道——"你这个幻象与蛊惑的孩子，你怎么这般迷住了我，让我甚至还没见到你就爱上了你？"
+“而你呢，”他颤声低语道——“你这个幻象与蛊惑的孩子，你怎么这般迷住了我，让我甚至还没见到你就爱上了你？”
 
 她在身旁挺直了身子，带着一种罕有的尊严。
 
-"是过去的召唤。"她说；"而且，"她骄傲地补充道，"在真正的生命里，我是一个公主——"
+“是过去的召唤。”她说；“而且，”她骄傲地补充道，“在真正的生命里，我是一个公主——”
 
-"一个公主！"他叫道。
+“一个公主！”他叫道。
 
-"——而我母亲是一位女王！"
+“——而我母亲是一位女王！”
 
 听到这话，小维赞彻底失去了理智。欢愉撕扯着他的心，将他卷入了纯粹的狂喜。听到那甜如歌唱的声音，看到那双可爱的小嘴唇说出这样的话，把他的平衡搅得一塌糊涂、再无控制的希望。他把她拥入怀中，在她毫不抵抗的脸上盖满了吻。
 
@@ -2459,17 +2459,17 @@ And she whirled him round in the opening steps of some dance that seemed oddly a
 "To the Sabbath! to the Sabbath!" they cried. "On to the Witches' Sabbath!"
 
 ===Chinese===
-"*终于！先生总算拿定了主意。那很好。我很高兴。*"
+“*终于！先生总算拿定了主意。那很好。我很高兴。*”
 
 她的话洪亮地传来，如同穿过一片巨大的空旷之地。
 
 然后那巨大的身影忽然穿过石板铺的门厅朝他扑来，抓住了他颤抖的双手。某种势不可挡的力量随她一同移动，攫住了他。
 
-"*我们可以一起出去走一小圈了，不是吗？我们今夜就去，事先得稍微练习一下。伊尔丝，伊尔丝，到这儿来。快来！*"
+“*我们可以一起出去走一小圈了，不是吗？我们今夜就去，事先得稍微练习一下。伊尔丝，伊尔丝，到这儿来。快来！*”
 
 她拉着他旋转起来，踏出了某种舞的起始步——一种古怪地、可怖地令他觉得熟悉的舞。这一对奇怪的组合在石板上发不出一点声响。一切都柔软而鬼祟。不久，当空气似乎像烟一样浓稠起来，一道火焰般的红光穿过其中时，他觉察到又有一个人加入了他们，而母亲放开的那只手现在被女儿紧紧握住了。伊尔丝应声而来，他看见她黑色的头发上缠着马鞭草的叶子，穿着某种古怪衣衫的褴褛碎片，美如夜色，却又可怖地、可憎地、可厌地妖艳。
 
-"去赴夜会！去赴夜会！"她们叫道，"去赴巫魔夜会！"
+“去赴夜会！去赴夜会！”她们叫道，“去赴巫魔夜会！”
 
 ===Original===
 Up and down that narrow hall they danced, the women on each side of him, to the wildest measure he had ever imagined, yet which he dimly, dreadfully remembered, till the lamp on the wall flickered and went out, and they were left in total darkness. And the devil woke in his heart with a thousand vile suggestions and made him afraid.
@@ -2521,7 +2521,7 @@ It was gone again in a flash with scarcely a sound of its padded feet on the sto
 Then, suddenly, all became hushed and still, and the fever died down a little in his heart. The calm moonlight flooded a courtyard empty and deserted. They had started. The procession was off into the sky. And he was left behind﻿—alone.
 
 ===Chinese===
-突然他猛地退后了一步。一只硕大的、柔韧的猫从下方的阴影中轻巧地跃上了窗台，就在他脸旁，正用一个人的眼睛定定地盯着他。"来吧，"它似乎在说，"跟我们一同去赴那舞会！像从前那样变形吧！快快变了自己，来吧！"他再清楚不过地听懂了那生灵无声的呼唤。
+突然他猛地退后了一步。一只硕大的、柔韧的猫从下方的阴影中轻巧地跃上了窗台，就在他脸旁，正用一个人的眼睛定定地盯着他。“来吧，”它似乎在说，“跟我们一同去赴那舞会！像从前那样变形吧！快快变了自己，来吧！”他再清楚不过地听懂了那生灵无声的呼唤。
 
 它又一闪便不见了，肉垫踩在石头上几乎没发出一点声响，然后又有几十只沿着房子的一侧落下来，就在他眼前经过，全都在坠落中变了形，迅速地、柔软地向集合点飞射而去。他又一次感到那可怖的欲望，想如法炮制；想低声念出那古老的咒语，然后四肢着地，迅速地奔跑、纵身做出那惊天一跃。哦，那激情如何在他体内如洪水般涌起，绞扭着他的五脏六腑，将他心中的渴望化作火焰射入夜空——为了那巫魔夜会上巫师们古老的、古老的舞蹈！群星的旋舞环绕着他；他再次遭遇了月亮的魔法。风的力量，从悬崖和森林中冲来，从悬崖到悬崖、越过山谷地跳跃着，将他撕扯而去。……他听到了舞者的叫喊和他们狂野的笑声，而这个蛮荒的姑娘在他怀中，他疯狂地绕着那昏暗的宝座舞蹈——那宝座上坐着持着威严权杖的身影。……
 
@@ -2577,11 +2577,11 @@ Though a moment before the sky was clear and cloudless, yet even while she spoke
 ===Chinese===
 他看到某种黑色的物质染了姑娘的脸和皮肤，在她向他伸出手来时在月光下闪闪发光；她穿着可怜的褴褛衣衫，那衣衫却又奇异地衬她；芸香和马鞭草缠绕在她的鬓角；她的眼睛闪烁着不洁的光。他好不容易才压住了那股疯狂的冲动——想把她拥入怀中，带她一同从他们那令人目眩的高处跳进下面的山谷。
 
-"看！"她叫道，一条胳膊——上面的破布条在渐起的风中扑棱着——指向远处那片发光的森林。"看他们在那里等着我们！树林活了！大能者们已经到了，舞蹈马上就要开始了！软膏在这里！涂上你自己，来吧！"
+“看！”她叫道，一条胳膊——上面的破布条在渐起的风中扑棱着——指向远处那片发光的森林。“看他们在那里等着我们！树林活了！大能者们已经到了，舞蹈马上就要开始了！软膏在这里！涂上你自己，来吧！”
 
 尽管片刻之前天空还清澈无云，可就在她说话的当儿，月亮的脸暗了下来，风开始在他脚下的梧桐树梢间翻搅。一阵阵风从山坡下方送来了嘶哑的歌唱和叫喊的声音，他在客栈院子里已经闻到过的那股辛辣气味在他四周的空气中升了起来。
 
-"变形，变形！"她又喊道，声音如歌一般升起。"飞之前好好涂抹你的皮肤！来吧！跟我一同去赴夜会，去赴它那狂暴之喜的疯狂，去赴它那邪恶崇拜的甜蜜放纵！看！大能者们在那里，可怖的圣礼已备好。宝座已有人坐。涂上，来吧！涂上，来吧！"
+“变形，变形！”她又喊道，声音如歌一般升起。“飞之前好好涂抹你的皮肤！来吧！跟我一同去赴夜会，去赴它那狂暴之喜的疯狂，去赴它那邪恶崇拜的甜蜜放纵！看！大能者们在那里，可怖的圣礼已备好。宝座已有人坐。涂上，来吧！涂上，来吧！”
 
 ===Original===
 She grew to the height of a tree beside him, leaping upon the wall with flaming eyes and hair strewn upon the night. He too began to change swiftly. Her hands touched the skin of his face and neck, streaking him with the burning salve that sent the old magic into his blood with the power before which fades all that is good.
@@ -2597,7 +2597,7 @@ Just saving himself from the dreadful plunge, Vezin struggled to release himself
 
 一阵狂野的咆哮从森林深处传到了他耳中，姑娘听到后，在她那邪恶之欢的癫狂中跳上了墙头。
 
-"撒旦在那里！"她尖叫着，冲向他，拼命要拉他一同到墙边。"撒旦来了。圣礼在召唤我们！来吧，带着你亲爱的叛教之魂，我们要崇拜、要跳舞，直到月亮死去、世界被遗忘！"
+“撒旦在那里！”她尖叫着，冲向他，拼命要拉他一同到墙边。“撒旦来了。圣礼在召唤我们！来吧，带着你亲爱的叛教之魂，我们要崇拜、要跳舞，直到月亮死去、世界被遗忘！”
 
 维赞险险地躲过了那可怕的一跃，挣扎着从她的抓握中挣脱出来，而激情撕扯着他的腰肾，几乎要控制了他。他放声尖叫，不知道自己在喊什么，然后他又尖叫了一声。那是旧的冲动，是旧的可怖的习惯在本能地发出声音；因为尽管在他看来自己不过是尖叫着胡言乱语，他说出的话其实是有意义的、是听得懂的。那是古老的呼唤。而在下面，它被听到了。它得到了回应。
 
@@ -2611,7 +2611,7 @@ Another moment and he would have yielded and gone, for his will turned soft and 
 ===Chinese===
 风吹口哨般掠过他衣摆，他周围的空气因许多从山谷中涌上来的飞行形体而变得昏暗。嘶哑声音的叫喊击打着他的耳朵，越来越近。一阵阵风击打着他，沿着碎石纷落的墙头把他撕来扯去；而伊尔丝用她那长长的、闪着光的手臂——光滑而裸露——紧紧搂住他的脖子。可不只伊尔丝一个，因为有十来个从空中落下来围住了他。那些涂过膏的身体散发的辛辣气味令他窒息，又刺激他兴奋到夜会的旧日疯狂——女巫和巫师们向这世界人格化的恶致敬的舞蹈。
 
-"涂上，走吧！涂上，走吧！"他们在他周围以狂野的合唱喊道，"去赴那永不消亡的舞蹈！去赴那邪恶的甜蜜而可怖的幻梦！"
+“涂上，走吧！涂上，走吧！”他们在他周围以狂野的合唱喊道，“去赴那永不消亡的舞蹈！去赴那邪恶的甜蜜而可怖的幻梦！”
 
 再过片刻他就要屈服、就要去了，因为他的意志变软了，而激情记忆的洪流几乎将他淹没——这时——一件小事竟能改变一桩冒险的全部走向——他的脚绊在了墙沿一块松动的石头上，然后猛然一声巨响摔到了下面的地上。可他是朝房子那一侧摔的，摔在了尘土和鹅卵石的空地上，幸好没有摔进另一侧那大张着口的深渊。
 
@@ -2637,7 +2637,7 @@ The fire under the wall ran its course, and the moonlight came out again, soft a
 And as he went, a great wailing of cries, and a sound of howling, followed him from the gleaming forest below, growing fainter and fainter with the bursts of wind as he disappeared between the houses.
 
 ===Chinese===
-"伊尔丝！"他无力地唤道，"伊尔丝！"因为他一想到她真的丢下他独自去赴那盛大的舞蹈了、他失去了那可怖之欢的机会，心便隐隐作痛。可同时他的如释重负又是如此巨大，他因为整件事而如此晕眩、如此心乱，以至于他几乎不知道自己在说什么，只是在情感的暴烈风暴中放声喊叫。……
+“伊尔丝！”他无力地唤道，“伊尔丝！”因为他一想到她真的丢下他独自去赴那盛大的舞蹈了、他失去了那可怖之欢的机会，心便隐隐作痛。可同时他的如释重负又是如此巨大，他因为整件事而如此晕眩、如此心乱，以至于他几乎不知道自己在说什么，只是在情感的暴烈风暴中放声喊叫。……
 
 墙根下的火跑完了它的路程，月光从短暂的被遮蔽中重新出来了，柔和而清亮。他最后打了个寒颤地看了一眼倾圮的城墙，又带着一种可怖的好奇望了一眼那之外的鬼魅山谷——那里那些形体仍在聚集、仍在飞翔——然后转过脸朝着城里，慢慢地朝客栈的方向走去。
 
@@ -2657,15 +2657,15 @@ And as he went, a great wailing of cries, and a sound of howling, followed him f
 "For the rest, I can only tell you that I got coffee and bread at a café on the outskirts of this town I had come to, and soon after found my way to the station and caught a train later in the day. That same evening I reached London."
 
 ===Chinese===
-"这结尾对你们来说也许显得有点突兀，这突如其来的一笔带过，"亚瑟·维赞说道，涨红的脸和怯怯的眼睛望了望坐在那里拿着笔记本的寂静医生，"可事实是——呃——从那一刻起，我的记忆似乎就不大管用了。对于自己是怎么回家的、确切地做了些什么，我没有清楚的印象。
+“这结尾对你们来说也许显得有点突兀，这突如其来的一笔带过，”亚瑟·维赞说道，涨红的脸和怯怯的眼睛望了望坐在那里拿着笔记本的寂静医生，“可事实是——呃——从那一刻起，我的记忆似乎就不大管用了。对于自己是怎么回家的、确切地做了些什么，我没有清楚的印象。
 
-"看来我根本没有回过客栈。我只模糊地记得自己在月光下沿着一条长长的白色公路飞奔，经过一片片树林和一座座死寂而空无一人的村庄，然后黎明升了起来，我看到了一座不算太小的城镇的钟楼，就这样到了一个火车站。
+“看来我根本没有回过客栈。我只模糊地记得自己在月光下沿着一条长长的白色公路飞奔，经过一片片树林和一座座死寂而空无一人的村庄，然后黎明升了起来，我看到了一座不算太小的城镇的钟楼，就这样到了一个火车站。
 
-"可在那之前很久，我记得我在路上某个地方停下来，回头望着我那桩冒险所在的那座山城在月光中矗立着，心想它卧在平原上，多么像一只巨大的、狰狞的猫——它那硕大的前爪趴在两条主要的大街上，大教堂那两座残破的孪生钟楼标出了它被撕裂的双耳，映在天际。这幅画面至今仍以最鲜明的清晰留在我脑海中。
+“可在那之前很久，我记得我在路上某个地方停下来，回头望着我那桩冒险所在的那座山城在月光中矗立着，心想它卧在平原上，多么像一只巨大的、狰狞的猫——它那硕大的前爪趴在两条主要的大街上，大教堂那两座残破的孪生钟楼标出了它被撕裂的双耳，映在天际。这幅画面至今仍以最鲜明的清晰留在我脑海中。
 
-"还有一件事也留在我脑海中，是从那次逃亡中来的——那就是我突然尖锐地想起我还没付账，以及我站在那条尘土飞扬的公路上做出的决定：我留下的那点行李足以抵偿我的欠款了。
+“还有一件事也留在我脑海中，是从那次逃亡中来的——那就是我突然尖锐地想起我还没付账，以及我站在那条尘土飞扬的公路上做出的决定：我留下的那点行李足以抵偿我的欠款了。
 
-"其余的，我只能告诉你，我在来到的这座城的郊区一家咖啡馆里喝了咖啡吃了面包，不久后便找到了火车站，赶上了当天晚些时候的一趟火车。当天晚上我就到了伦敦。"
+“其余的，我只能告诉你，我在来到的这座城的郊区一家咖啡馆里喝了咖啡吃了面包，不久后便找到了火车站，赶上了当天晚些时候的一趟火车。当天晚上我就到了伦敦。”
 
 ===Original===
 "And how long altogether," asked John Silence quietly, "do you think you stayed in the town of the adventure?"
@@ -2685,21 +2685,21 @@ Vezin hesitated before replying. He shuffled upon the mat.
 "Last autumn, yes," murmured Vezin; "and I have never dared to go back. I think I never want to."
 
 ===Chinese===
-"那么你前前后后一共，"约翰·寂静平静地问，"觉得自己在那座冒险之城里待了多久？"
+“那么你前前后后一共，”约翰·寂静平静地问，“觉得自己在那座冒险之城里待了多久？”
 
 维赞不好意思地抬起头。
 
-"我正要说到这个，"他接着说，身子带着歉意扭来扭去。"在伦敦我发现自己在时间的计算上整整差了一个星期。我在那城里住了不止一个星期，那天本该是九月十五日——可实际上却只是九月十日！"
+“我正要说到这个，”他接着说，身子带着歉意扭来扭去。“在伦敦我发现自己在时间的计算上整整差了一个星期。我在那城里住了不止一个星期，那天本该是九月十五日——可实际上却只是九月十日！”
 
-"也就是说，实际上，你在客栈里只住了一两个晚上？"医生问道。
+“也就是说，实际上，你在客栈里只住了一两个晚上？”医生问道。
 
 维赞回答前犹豫了一下。他在毡垫上磨蹭着。
 
-"我一定是在什么地方多出了时间，"他终于说道——"在什么地方或以什么方式。我确实多出了一周。我解释不了。我只能把事实给你。"
+“我一定是在什么地方多出了时间，”他终于说道——“在什么地方或以什么方式。我确实多出了一周。我解释不了。我只能把事实给你。”
 
-"这事是去年发生的，从那以后你再也没回过那个地方？"
+“这事是去年发生的，从那以后你再也没回过那个地方？”
 
-"去年秋天，是的，"维赞低声说，"而我再也没有敢回去。我想我永远也不想回去了。"
+“去年秋天，是的，”维赞低声说，“而我再也没有敢回去。我想我永远也不想回去了。”
 
 ===Original===
 "And, tell me," asked Dr. Silence at length, when he saw that the little man had evidently come to the end of his words and had nothing more to say, "had you ever read up the subject of the old witchcraft practices during the Middle Ages, or been at all interested in the subject?"
@@ -2717,19 +2717,19 @@ He took off his collar after infinite fumbling hesitation, and lowered his shirt
 "That was where she held me that night on the ramparts," he whispered, a strange light coming and going in his eyes.
 
 ===Chinese===
-"那么，告诉我，"寂静医生看到这个小个子显然已经说完了、再没什么可说的了，终于问道，"你以前是否读过中世纪那些古老巫术实践的题材，或对这个问题有过丝毫兴趣？"
+“那么，告诉我，”寂静医生看到这个小个子显然已经说完了、再没什么可说的了，终于问道，“你以前是否读过中世纪那些古老巫术实践的题材，或对这个问题有过丝毫兴趣？”
 
-"从来没有！"维赞断然声明，"据我所知，我从未对这些事动过一丝念头——"
+“从来没有！”维赞断然声明，“据我所知，我从未对这些事动过一丝念头——”
 
-"或者，对于转世轮回的问题？"
+“或者，对于转世轮回的问题？”
 
-"从来没有——在我那场冒险之前；但从那以后我有了。"他意味深长地回答。
+“从来没有——在我那场冒险之前；但从那以后我有了。”他意味深长地回答。
 
 然而，这人心里还有一件事，他想通过倾诉来释怀，却又只能勉为其难地提起；直到医生的同情与体贴提供了许多次开口的机会之后，他才终于抓住其中一次，结结巴巴地说，他想让医生看看他脖子上至今还留着的痕迹——他说，那是那姑娘用她涂过膏的手碰过他的地方。
 
 他磨蹭了半天，终于犹犹豫豫地解开了衣领，把衬衫往下拉了一点让医生看。在那里，皮肤表面，有一条隐约的红色线条横过肩膀，沿着后背向脊柱方向延伸了一小段。它确切地标示出了一只手臂在拥抱时可能采取的位置。而在脖子的另一侧，稍高一点的地方，有一个类似的痕迹，尽管不那么清晰。
 
-"那是她那天夜里在城墙上搂住我的地方。"他低声说，一种奇异的光在他眼中来去。
+“那是她那天夜里在城墙上搂住我的地方。”他低声说，一种奇异的光在他眼中来去。
 
 ===Original===
 ---
@@ -2743,11 +2743,11 @@ It was some weeks later when I again found occasion to consult John Silence conc
 ===Chinese===
 ---
 
-过了几个星期，我又因另一桩落到我注意中的非同寻常的案子去请教约翰·寂静，我们便谈起了维赞的故事。自从听了这个故事，医生已自行做了调查，他的一位秘书发现，维赞的祖先实际上在冒险降临的那座城里世代居住过。其中两位——都是女性——曾作为女巫受审并被定罪，被活活烧死在火刑柱上。此外，要证明维赞住的那家客栈正是约一七〇〇年建在火刑柴堆矗立之处、刑决执行之地，也不困难。这座城是整个地区所有巫师和女巫的某种总部，定罪之后他们便在那里被成打成打地烧死。
+过了几个星期，我又因另一桩落到我注意中的非同寻常的案子去请教约翰·寂静，我们便谈起了维赞的故事。自从听了这个故事，医生已自行做了调查，他的一位秘书发现，维赞的祖先实际上在冒险降临的那座城里世代居住过。其中两位——都是女性——曾作为女巫受审并被定罪，被活活烧死在火刑柱上。此外，要证明维赞住的那家客栈正是约 1700 年建在火刑柴堆矗立之处、刑决执行之地，也不困难。这座城是整个地区所有巫师和女巫的某种总部，定罪之后他们便在那里被成打成打地烧死。
 
-"维赞竟然对这一切一无所知，似乎有些奇怪，"医生继续说，"可另一方面，这也不是那种一代代人会急于使之流传、乐于讲给子孙听的历史。因此我倾向于认为他至今仍不知情。
+“维赞竟然对这一切一无所知，似乎有些奇怪，”医生继续说，“可另一方面，这也不是那种一代代人会急于使之流传、乐于讲给子孙听的历史。因此我倾向于认为他至今仍不知情。
 
-"整桩冒险似乎是一场前生记忆的极为生动的复苏，其起因是他直接接触了那些仍浓烈到足以萦绕此地的活的力量，而且又以极其罕见的巧合，接触到了与他一同参与了那特定生命之事件的那些灵魂本身。因为那对给他留下如此奇异印象的母女，必定是与他一道，在那个时代的巫术场景与实践中扮演了主要角色——而那个时代的巫术主宰了举国的想象力。
+“整桩冒险似乎是一场前生记忆的极为生动的复苏，其起因是他直接接触了那些仍浓烈到足以萦绕此地的活的力量，而且又以极其罕见的巧合，接触到了与他一同参与了那特定生命之事件的那些灵魂本身。因为那对给他留下如此奇异印象的母女，必定是与他一道，在那个时代的巫术场景与实践中扮演了主要角色——而那个时代的巫术主宰了举国的想象力。
 
 ===Original===
 "One has only to read the histories of the times to know that these witches claimed the power of transforming themselves into various animals, both for the purposes of disguise and also to convey themselves swiftly to the scenes of their imaginary orgies. Lycanthropy, or the power to change themselves into wolves, was everywhere believed in, and the ability to transform themselves into cats by rubbing their bodies with a special salve or ointment provided by Satan himself, found equal credence. The witchcraft trials abound in evidences of such universal beliefs."
@@ -2757,11 +2757,11 @@ Dr. Silence quoted chapter and verse from many writers on the subject, and showe
 "But that the entire affair took place subjectively in the man's own consciousness, I have no doubt," he went on, in reply to my questions; "for my secretary who has been to the town to investigate, discovered his signature in the visitors' book, and proved by it that he had arrived on September 8th, and left suddenly without paying his bill. He left two days later, and they still were in possession of his dirty brown bag and some tourist clothes. I paid a few francs in settlement of his debt, and have sent his luggage on to him. The daughter was absent from home, but the proprietress, a large woman very much as he described her, told my secretary that he had seemed a very strange, absentminded kind of gentleman, and after his disappearance she had feared for a long time that he had met with a violent end in the neighbouring forest where he used to roam about alone.
 
 ===Chinese===
-"只要读一读那个时代的历史便可知，这些女巫声称拥有把自己变成各种动物的能力——既为了伪装，也为了迅速地把自己送到她们那些虚构的狂欢场景。变狼术，即把自己变成狼的能力，到处都为人所信；而通过用撒旦亲自提供的特殊软膏或油膏涂抹身体来把自己变成猫的能力，也同样广受信奉。巫术审判的记录中充斥着这种普遍信仰的证据。"
+“只要读一读那个时代的历史便可知，这些女巫声称拥有把自己变成各种动物的能力——既为了伪装，也为了迅速地把自己送到她们那些虚构的狂欢场景。变狼术，即把自己变成狼的能力，到处都为人所信；而通过用撒旦亲自提供的特殊软膏或油膏涂抹身体来把自己变成猫的能力，也同样广受信奉。巫术审判的记录中充斥着这种普遍信仰的证据。”
 
 寂静医生引经据典地援引了许多论述此题的作者之言，指出了维赞冒险中的每一个细节在那些黑暗年代的实践中都有根有据。
 
-"然而，整件事完全是在这人的意识中主观地发生的，对此我毫不怀疑。"他接着说，回答我的问题，"因为我那位去城中调查的秘书，在旅客登记簿上发现了他的签名，并由此证明他于九月八日到达，然后突然不辞而别，没有结账。他两天后离开，他们至今还保管着他那只脏兮兮的棕色旅行袋和一些游客衣物。我替他付了几个法郎清了欠款，并把他的行李寄还给了他。女儿不在家，但老板娘——一个正如他所描述的大块头女人——告诉我的秘书，他似乎是一个非常古怪、心不在焉的先生，自从他失踪之后，她很长一段时间都担心他在他常独自漫游的附近森林里遭遇了不测。
+“然而，整件事完全是在这人的意识中主观地发生的，对此我毫不怀疑。”他接着说，回答我的问题，“因为我那位去城中调查的秘书，在旅客登记簿上发现了他的签名，并由此证明他于九月八日到达，然后突然不辞而别，没有结账。他两天后离开，他们至今还保管着他那只脏兮兮的棕色旅行袋和一些游客衣物。我替他付了几个法郎清了欠款，并把他的行李寄还给了他。女儿不在家，但老板娘——一个正如他所描述的大块头女人——告诉我的秘书，他似乎是一个非常古怪、心不在焉的先生，自从他失踪之后，她很长一段时间都担心他在他常独自漫游的附近森林里遭遇了不测。
 
 ===Original===
 "I should like to have obtained a personal interview with the daughter so as to ascertain how much was subjective and how much actually took place with her as Vezin told it. For her dread of fire and the sight of burning must, of course, have been the intuitive memory of her former painful death at the stake, and have thus explained why he fancied more than once that he saw her through smoke and flame."
@@ -2777,15 +2777,15 @@ Dr. Silence quoted chapter and verse from many writers on the subject, and showe
 Dr. Silence spoke gravely and with sadness in his voice.
 
 ===Chinese===
-"我本希望能亲自见见那个女儿，弄清哪些是主观的、哪些是如维赞所讲的那样确实发生在她身上的。因为，她对火和燃烧景象的恐惧，当然必定是她在火刑柱上痛苦死去的直觉记忆，也就解释了他何以不止一次地幻想自己透过烟雾和火焰看见了她。"
+“我本希望能亲自见见那个女儿，弄清哪些是主观的、哪些是如维赞所讲的那样确实发生在她身上的。因为，她对火和燃烧景象的恐惧，当然必定是她在火刑柱上痛苦死去的直觉记忆，也就解释了他何以不止一次地幻想自己透过烟雾和火焰看见了她。”
 
-"那么他皮肤上那个痕迹呢？"我探问。
+“那么他皮肤上那个痕迹呢？”我探问。
 
-"不过是癔症性的忧思所留下的痕迹罢了，"他回答，"如同那些修女的圣痕，以及被告知应该出现淤青的被催眠者身上所出现的淤青。这很常见，也容易解释。只不过，在维赞的案子中，这些痕迹竟然留了这么久，似乎有些奇怪。通常它们很快就会消失。"
+“不过是癔症性的忧思所留下的痕迹罢了，”他回答，“如同那些修女的圣痕，以及被告知应该出现淤青的被催眠者身上所出现的淤青。这很常见，也容易解释。只不过，在维赞的案子中，这些痕迹竟然留了这么久，似乎有些奇怪。通常它们很快就会消失。”
 
-"很显然他仍在想着这一切，忧思着，一遍又一遍地重新活过它。"我斗胆说。
+“很显然他仍在想着这一切，忧思着，一遍又一遍地重新活过它。”我斗胆说。
 
-"很可能。而这让我担心他的麻烦还远未到头。我们还会再听到他的消息的。这是一桩，唉！我无力减轻多少的案子。"
+“很可能。而这让我担心他的麻烦还远未到头。我们还会再听到他的消息的。这是一桩，唉！我无力减轻多少的案子。”
 
 寂静医生说时语调庄重，声音中带着悲伤。
 
@@ -2805,17 +2805,17 @@ Dr. Silence spoke gravely and with sadness in his voice.
 His voice was hushed with sadness as he spoke, and when he turned back into the room again there was an expression of profound yearning upon his face, the yearning of a soul whose desire to help is sometimes greater than his power.
 
 ===Chinese===
-"那么你又怎么看火车上那个法国人？"我进一步追问——"那个警告他不要去那个地方的人，*À cause du sommeil et à cause des chats?* 这的确是一件非常奇异的事吧？"
+“那么你又怎么看火车上那个法国人？”我进一步追问——“那个警告他不要去那个地方的人，*À cause du sommeil et à cause des chats?* 这的确是一件非常奇异的事吧？”
 
-"的确是一件非常奇异的事，"他缓缓地回答，"而我只能以一种极不可能的巧合为基础来解释它——"
+“的确是一件非常奇异的事，”他缓缓地回答，“而我只能以一种极不可能的巧合为基础来解释它——”
 
-" namely？"
+“那就是？”
 
-"那个人自己也曾在那座城里住过，并在那里经历过类似的遭遇。我很想找到这个人，问问他。但水晶球在这里毫无用处，因为我连一丝一毫的线索也没有；我只能推断，是某种奇异的通灵亲和力，是某种从他同一前生中仍然活跃在他存在中的力量，把他吸引到了维赞的人格之上，使他能够预感到可能降临在维赞身上的事，从而如他所做的那样发出了警告。
+“那个人自己也曾在那座城里住过，并在那里经历过类似的遭遇。我很想找到这个人，问问他。但水晶球在这里毫无用处，因为我连一丝一毫的线索也没有；我只能推断，是某种奇异的通灵亲和力，是某种从他同一前生中仍然活跃在他存在中的力量，把他吸引到了维赞的人格之上，使他能够预感到可能降临在维赞身上的事，从而如他所做的那样发出了警告。
 
-"是的，"过了一会儿他接着说，半像在自言自语，"我怀疑在这个案子中，维赞是被卷入了一股由某个前生之强烈活动所涌起的力量的漩涡，他重新活过了一幕他在几个世纪前常常扮演主角的场景。因为强烈的行动所激起的力，其耗竭是如此缓慢，在某种意义上可以说它们永不消亡。在本案中，这些力还不够强大到使幻觉彻底完成，于是这个小个子发现自己陷入了一种令人极为痛苦的当下与往昔的混淆之中；然而他又足够敏感，能够认出这一切是真的，并奋起抗争，抵制那种哪怕仅仅在记忆中退化到先前更低之发展阶段的堕落。
+“是的，”过了一会儿他接着说，半像在自言自语，“我怀疑在这个案子中，维赞是被卷入了一股由某个前生之强烈活动所涌起的力量的漩涡，他重新活过了一幕他在几个世纪前常常扮演主角的场景。因为强烈的行动所激起的力，其耗竭是如此缓慢，在某种意义上可以说它们永不消亡。在本案中，这些力还不够强大到使幻觉彻底完成，于是这个小个子发现自己陷入了一种令人极为痛苦的当下与往昔的混淆之中；然而他又足够敏感，能够认出这一切是真的，并奋起抗争，抵制那种哪怕仅仅在记忆中退化到先前更低之发展阶段的堕落。
 
-"啊，是的！"他继续说，穿过房间去凝望渐暗的天空，似乎完全忘了我的在场，"像这样的潜意识记忆之上涌，可以极度痛苦，有时也可以极度危险。我只希望这个温柔的灵魂能早日从这激情而狂暴的往昔之缠绕中脱身出来。可我怀疑，我怀疑。"
+“啊，是的！”他继续说，穿过房间去凝望渐暗的天空，似乎完全忘了我的在场，“像这样的潜意识记忆之上涌，可以极度痛苦，有时也可以极度危险。我只希望这个温柔的灵魂能早日从这激情而狂暴的往昔之缠绕中脱身出来。可我怀疑，我怀疑。”
 
 他说时声音低沉而带着悲伤，而当他转过身来重新走进房间时，他脸上是一种深深的渴望之色——那是一个灵魂的渴望，它助人之心有时大于它助人之力。
 
@@ -2835,9 +2835,9 @@ By some means which I never could fathom, John Silence always contrived to keep 
 ===Chinese===
 约翰·寂静总有某种我始终琢磨不透的法子，能把整节车厢都留给自己；而这趟车在头一个停站之前可以畅行两个钟头，我们有的是时间，把这案子的来龙去脉先过一遍。就在那天早上，他给我打来了电话，即便隔着那几英里电话线的掩饰，他那不可估量的历险所带来的悸动，仍在话音里听得清清楚楚。
 
-"就当是一次寻常的乡间拜访，"他在电话里冲我喊，作为对我问话的回答；"别忘了带上你的猎枪。"
+“就当是一次寻常的乡间拜访，”他在电话里冲我喊，作为对我问话的回答；“别忘了带上你的猎枪。”
 
-"我想，是装空包弹吧？"因为我深知他在取人性命一事上秉持着何等严苛的原则，猜这几支枪不过是某种显而易见的幌子罢了。
+“我想，是装空包弹吧？”因为我深知他在取人性命一事上秉持着何等严苛的原则，猜这几支枪不过是某种显而易见的幌子罢了。
 
 ===Original===
 Then he thanked me for coming, mentioned the train, snapped down the receiver, and left me, vibrating with the excitement of anticipation, to do my packing. For the honour of accompanying Dr. John Silence on one of his big cases was what many would have considered an empty honour—and risky. Certainly the adventure held all manner of possibilities, and I arrived at Waterloo with the feelings of a man who is about to embark on some dangerous and peculiar mission in which the dangers he expects to run will not be the ordinary dangers to life and limb, but of some secret character difficult to name and still more difficult to cope with.
@@ -2851,9 +2851,9 @@ Then he thanked me for coming, mentioned the train, snapped down the receiver, a
 "Which is likely?"
 
 ===Chinese===
-"'庄园宅邸'这名字听着气派，"我们翘着脚坐下攀谈时，他对我说，"可我料想，它不过是 D—— 以外那片荒凉石楠花乡野里、一座荒长了似的农庄罢了。它的主人拉格上校，一位嗜好读书的退伍军人，据我了解，几乎是独自住在那儿，身边只带着一位年迈多病的妹妹。所以你大可不必指望这是一趟热闹的拜访，除非这案子本身能闹出点花样来。"
+“‘庄园宅邸’这名字听着气派，”我们翘着脚坐下攀谈时，他对我说，“可我料想，它不过是 D—— 以外那片荒凉石楠花乡野里、一座荒长了似的农庄罢了。它的主人拉格上校，一位嗜好读书的退伍军人，据我了解，几乎是独自住在那儿，身边只带着一位年迈多病的妹妹。所以你大可不必指望这是一趟热闹的拜访，除非这案子本身能闹出点花样来。”
 
-"兴许会闹出来？"
+“兴许会闹出来？”
 
 ===Original===
 By way of reply he handed me a letter marked "Private." It was dated a week ago, and signed "Yours faithfully, Horace Wragge."
@@ -2863,11 +2863,11 @@ By way of reply he handed me a letter marked "Private." It was dated a week ago,
 I read the letter. Why it should have been marked private was difficult to understand. It was very brief, direct, and to the point. It referred by way of introduction to Captain Anderson, and then stated quite simply that the writer needed help of a peculiar kind and asked for a personal interview—a morning interview, since it was impossible for him to be absent from the house at night. The letter was dignified even to the point of abruptness, and it is difficult to explain how it managed to convey to me the impression of a strong man, shaken and perplexed. Perhaps the restraint of the wording, and the mystery of the affair had something to do with it; and the reference to the Anderson case, the horror of which lay still vivid in my memory, may have touched the sense of something rather ominous and alarming. But, whatever the cause, there was no doubt that an impression of serious peril rose somehow out of that white paper with the few lines of firm writing, and the spirit of a deep uneasiness ran between the words and reached the mind without any visible form of expression.
 
 ===Chinese===
-算作回答，他递给我一封标着"亲启"的信。信写于一星期之前，署名"您忠诚的，霍勒斯·拉格"。
+算作回答，他递给我一封标着“亲启”的信。信写于一星期之前，署名“您忠诚的，霍勒斯·拉格”。
 
-"你瞧，他是通过安德森上尉听说我的，"医生谦逊地解释道，仿佛他的名声并未几乎已传遍天下；"你该记得印度那一桩附魔案子——"
+“你瞧，他是通过安德森上尉听说我的，”医生谦逊地解释道，仿佛他的名声并未几乎已传遍天下；“你该记得印度那一桩附魔案子——”
 
-我读起信来。它为何要标作"亲启"，实在叫人费解。信写得极为简短、直截了当、一语中的。它以安德森上尉作引荐开头，随后便平平实实地说明：写信人需要一种特殊的帮助，请求一次面谈——一次上午的面谈，因为夜里他不可能离开这所宅子。这封信措辞庄重，甚至庄重得近乎生硬；而它怎能在字里行间向我传达出一个硬汉子的形象——一个被撼动、被困扰的硬汉子——却很难说清。也许是那字句的克制，与这件事本身的神秘，对此都不无关系；而对安德森一案的提及——那案子的可怖我至今记忆犹新——也许触动了我某种颇为不祥、颇为骇人的预感。然而不论缘由为何，毫无疑问，一种大难临头之感，竟从那张白纸、从那几行遒劲的字迹里不知怎地升腾起来；一种深切的不安之灵，在字里行间穿行，无须任何可见的表达，便直抵人心。
+我读起信来。它为何要标作“亲启”，实在叫人费解。信写得极为简短、直截了当、一语中的。它以安德森上尉作引荐开头，随后便平平实实地说明：写信人需要一种特殊的帮助，请求一次面谈——一次上午的面谈，因为夜里他不可能离开这所宅子。这封信措辞庄重，甚至庄重得近乎生硬；而它怎能在字里行间向我传达出一个硬汉子的形象——一个被撼动、被困扰的硬汉子——却很难说清。也许是那字句的克制，与这件事本身的神秘，对此都不无关系；而对安德森一案的提及——那案子的可怖我至今记忆犹新——也许触动了我某种颇为不祥、颇为骇人的预感。然而不论缘由为何，毫无疑问，一种大难临头之感，竟从那张白纸、从那几行遒劲的字迹里不知怎地升腾起来；一种深切的不安之灵，在字里行间穿行，无须任何可见的表达，便直抵人心。
 
 ===Original===
 "And when you saw him—?" I asked, returning the letter as the train rushed clattering noisily through Clapham Junction.
@@ -2881,15 +2881,15 @@ John Silence waited a moment before he replied.
 "Something very serious is amiss there," he said gravely, at length. "Someone—not himself, I gather—has been meddling with a rather dangerous kind of gunpowder. So—yes, there may be excitement, as you put it."
 
 ===Chinese===
-"那你见到他之后——？"我问，把信递还给他，此时列车正轰隆隆地驶过克拉珀姆交汇站。
+“那你见到他之后——？”我问，把信递还给他，此时列车正轰隆隆地驶过克拉珀姆交汇站。
 
-"我还没见过他本人，"他答道。"那人写这封信时，心绪已满溢到了极点；满脑子都是鲜活的心像。你留意一下它的克制。要把握他这案子的主要症结，靠触物感知（psychometry）便足可信赖——他的手所触碰过的那一小片纸，已足以向另一颗心灵——一颗敏感而富于同情的心——传递出正在发生之事的清晰画面。我想，对他的症结，我已有一个相当靠谱的大致判断。"
+“我还没见过他本人，”他答道。“那人写这封信时，心绪已满溢到了极点；满脑子都是鲜活的心像。你留意一下它的克制。要把握他这案子的主要症结，靠触物感知（psychometry）便足可信赖——他的手所触碰过的那一小片纸，已足以向另一颗心灵——一颗敏感而富于同情的心——传递出正在发生之事的清晰画面。我想，对他的症结，我已有一个相当靠谱的大致判断。”
 
-"这么说，到底还是会有点热闹瞧的？"
+“这么说，到底还是会有点热闹瞧的？”
 
 约翰·寂静顿了片刻，才作回答。
 
-"那儿有非常严重的事情出了岔子，"他终于沉声说道。"有人——据我推断并非他本人——一直在摆弄一种颇为危险的火药。所以——是的，正如你所说，兴许是会热闹的。"
+“那儿有非常严重的事情出了岔子，”他终于沉声说道。“有人——据我推断并非他本人——一直在摆弄一种颇为危险的火药。所以——是的，正如你所说，兴许是会热闹的。”
 
 ===Original===
 "And my duties?" I asked, with a decidedly growing interest. "Remember, I am your 'assistant.'"
@@ -2901,13 +2901,13 @@ He broke off suddenly.
 "But I won't tell you my impressions yet," he resumed after a moment's thought. "Just watch and listen as the case proceeds. Form your own impressions and cultivate your intuitions. We come as ordinary visitors, of course," he added, a twinkle showing for an instant in his eye; "hence, the guns."
 
 ===Chinese===
-"那我的差事呢？"我问，兴致明显越来越浓。"别忘了，我是你的'助手'。"
+“那我的差事呢？”我问，兴致明显越来越浓。“别忘了，我是你的‘助手’。”
 
-"就当一个机灵的机要秘书。把一切都看在眼里，却不动声色。什么也别说——不说任何有分量的话。所有面谈你都要在场。我也许会向你索取不少，因为若我的判断无误，这桩案子——"
+“就当一个机灵的机要秘书。把一切都看在眼里，却不动声色。什么也别说——不说任何有分量的话。所有面谈你都要在场。我也许会向你索取不少，因为若我的判断无误，这桩案子——”
 
 他猛地打住了话头。
 
-"不过我暂且还不把我的判断告诉你，"他想了片刻，又接下去说。"你只消随案子推进，边看边听。自己去形成判断，去涵养你的直觉。我们当然是作为寻常访客而来的，"他补了一句，眼中一时闪过一丝促狭的光；"所以，才带上猎枪。"
+“不过我暂且还不把我的判断告诉你，”他想了片刻，又接下去说。“你只消随案子推进，边看边听。自己去形成判断，去涵养你的直觉。我们当然是作为寻常访客而来的，”他补了一句，眼中一时闪过一丝促狭的光；“所以，才带上猎枪。”
 
 ===Original===
 Though disappointed not to hear more, I recognised the wisdom of his words and knew how valueless my impressions would be once the powerful suggestion of having heard his own lay behind them. I likewise reflected that intuition joined to a sense of humour was of more use to a man than double the quantity of mere "brains," as such.
@@ -2927,21 +2927,21 @@ He said nothing by way of comment or reply.
 "And they group themselves now and then," I continued, with painful candour, for I longed to see the pictures he had spoken of, "group themselves into globes and round balls of fire, and the lines that flash about sometimes look like triangles and crosses—almost like geometrical figures. Nothing more."
 
 ===Chinese===
-虽说没能多听一些、未免失望，我却明白他这番话的明智，也深知一旦他那强大的暗示横在背后、压上我自己的印象，这印象便会如何毫无价值。我同样在心里盘算：直觉，再配上一点幽默感，对一个人而言，远胜过双倍分量的区区"头脑"。
+虽说没能多听一些、未免失望，我却明白他这番话的明智，也深知一旦他那强大的暗示横在背后、压上我自己的印象，这印象便会如何毫无价值。我同样在心里盘算：直觉，再配上一点幽默感，对一个人而言，远胜过双倍分量的区区“头脑”。
 
 然而，在把信收起之前，他又把它递还给我，叫我把它贴在额头上搁一会儿，然后描述任何自发浮现于脑海的画面。
 
-"别存心去找什么。你只消想象自己正瞧着眼睑的内侧，然后等着画面在那块黑色的屏幕上升起。"
+“别存心去找什么。你只消想象自己正瞧着眼睑的内侧，然后等着画面在那块黑色的屏幕上升起。”
 
 我依言照做，把心放得尽量空。可并无任何异象浮现。我什么也看不见，只看见那些光的线条，像万花筒的变幻一样，在黑暗中来来回回地掠过。一阵转瞬即逝的温热之感，奇怪地来了又去。
 
-"你看见——什么了？"过了一会儿，他问。
+“你看见——什么了？”过了一会儿，他问。
 
-"什么也没有，"我只好失望地承认；"什么也没有，只有人总会看见的那种寻常闪光。只是，也许比往常更鲜明些。"
+“什么也没有，”我只好失望地承认；“什么也没有，只有人总会看见的那种寻常闪光。只是，也许比往常更鲜明些。”
 
 他未作任何评论或回答。
 
-"而且它们时不时还会聚拢成形，"我带着痛苦的坦诚继续说，因为我太渴望看见他所说的那些画面了，"聚成一个个圆球、一颗颗火球，而那些四处闪烁的线条，有时看着像三角形和十字架——几乎像几何图形。再没别的了。"
+“而且它们时不时还会聚拢成形，”我带着痛苦的坦诚继续说，因为我太渴望看见他所说的那些画面了，“聚成一个个圆球、一颗颗火球，而那些四处闪烁的线条，有时看着像三角形和十字架——几乎像几何图形。再没别的了。”
 
 ===Original===
 I opened my eyes again, and gave him back the letter.
@@ -2957,13 +2957,13 @@ I opened my eyes again, and gave him back the letter.
 ===Chinese===
 我又睁开眼，把信还给他。
 
-"它把我的头都弄热了，"我说，因看不见任何有意味的东西而莫名觉得自己有几分窝囊。可他眼中的神情，立时攫住了我的注意。
+“它把我的头都弄热了，”我说，因看不见任何有意味的东西而莫名觉得自己有几分窝囊。可他眼中的神情，立时攫住了我的注意。
 
-"那种发热的感觉，很重要。"他意味深长地说。
+“那种发热的感觉，很重要。”他意味深长地说。
 
-"那感觉确实真切，而且相当难受，"我答道，盼着他能铺展开来解释一番。"有一种清晰的温热之感——是某种内在的热——从某处透出来——多少带着点压迫。"
+“那感觉确实真切，而且相当难受，”我答道，盼着他能铺展开来解释一番。“有一种清晰的温热之感——是某种内在的热——从某处透出来——多少带着点压迫。”
 
-"这很有意思，"他说着，把信收回口袋，在角落里安顿下来，翻看报纸和书本。他再不肯多吐露半个字，我也明白想让他开口是徒劳。我便学他的样，带着几本杂志，在角落里安顿下来。可当我再次闭上眼，去寻觅那闪烁的光与发热之感时，所见的却不过是这一日种种的寻常幻灯——面孔、场景、记忆——不多时我便沉沉睡去，此后便什么都看不见了。
+“这很有意思，”他说着，把信收回口袋，在角落里安顿下来，翻看报纸和书本。他再不肯多吐露半个字，我也明白想让他开口是徒劳。我便学他的样，带着几本杂志，在角落里安顿下来。可当我再次闭上眼，去寻觅那闪烁的光与发热之感时，所见的却不过是这一日种种的寻常幻灯——面孔、场景、记忆——不多时我便沉沉睡去，此后便什么都看不见了。
 
 ===Original===
 When we left the train, after six hours' travelling, at a little wayside station standing without trees in a world of sand and heather, the late October shadows had already dropped their sombre veil upon the landscape, and the sun dipped almost out of sight behind the moorland hills. In a high dogcart, behind a fast horse, we were soon rattling across the undulating stretches of an open and bleak country, the keen air stinging our cheeks and the scents of pine and bracken strong about us. Bare hills were faintly visible against the horizon, and the coachman pointed to a bank of distant shadows on our left where he told us the sea lay. Occasional stone farmhouses, standing back from the road among straggling fir trees, and large black barns that seemed to shift past us with a movement of their own in the gloom, were the only signs of humanity and civilisation that we saw, until at the end of a bracing five miles the lights of the lodge gates flared before us and we plunged into a thick grove of pine trees that concealed the Manor House up to the moment of actual arrival.
@@ -2983,7 +2983,7 @@ His speech and manner, as he welcomed us, were like his letter, simple and since
 
 他迎我们进去时，言谈举止一如其信，质朴而诚恳。他的性子，直来直去、毫不走偏，像一颗子弹。正因如此，他毫不掩饰地流露出惊讶：寂静医生竟不是独自前来。
 
-"我的机要秘书，哈伯德先生。"医生介绍我说。我记得，当时我接过的那一道沉稳的注视、那有力的一握，恰到好处地叫人认定：这是一个不容人轻慢的男子汉，他的困惑必是源于某种非常真切、非常实在的缘由。而且，他显而易见地为我们的到来松了一口气。他的欢迎，是无可置疑的真诚。
+“我的机要秘书，哈伯德先生。”医生介绍我说。我记得，当时我接过的那一道沉稳的注视、那有力的一握，恰到好处地叫人认定：这是一个不容人轻慢的男子汉，他的困惑必是源于某种非常真切、非常实在的缘由。而且，他显而易见地为我们的到来松了一口气。他的欢迎，是无可置疑的真诚。
 
 ===Original===
 He led us at once into a room, half library, half smoking-room, that opened out of the low-ceilinged hall. The Manor House gave the impression of a rambling and glorified farmhouse, solid, ancient, comfortable, and wholly unpretentious. And so it was. Only the heat of the place struck me as unnatural. This room with the blazing fire may have seemed uncomfortably warm after the long drive through the night air; yet it seemed to me that the hall itself, and the whole atmosphere of the house, breathed a warmth that hardly belonged to well-filled grates or the pipes of hot air and water. It was not the heat of the greenhouse; it was an oppressive heat that somehow got into the head and mind. It stirred a curious sense of uneasiness in me, and I caught myself thinking of the sensation of warmth that had emanated from the letter in the train.
@@ -3003,9 +3003,9 @@ The two men looked at one another for the space of some seconds, and there was a
 ===Chinese===
 我听见他在向寂静医生致谢，感谢我们的到来；毫无客套的开场白，寒暄的交换简短到了极点。显而易见，这人与我这位同伴一样，爱的是行动，而非空谈。他的做派直截了当。我在一瞥之间便看清了他：困惑、忧烦、被某种他所无法理解的东西逼入了惊恐之中；被迫去应付一些他本宁可嗤之以鼻的事，却以一股执拗的认真全盘扛下，且毫不掩饰自己暗暗为这份无能为力而感到羞惭。
 
-"那么，除了我这人的陪伴、以及这儿一直在闹、至今也还在闹的那桩怪事之外，我实在拿不出什么好款待二位的了。"他说着，把头微微朝我一侧，算是把我一并纳入了他的信任之中。
+“那么，除了我这人的陪伴、以及这儿一直在闹、至今也还在闹的那桩怪事之外，我实在拿不出什么好款待二位的了。”他说着，把头微微朝我一侧，算是把我一并纳入了他的信任之中。
 
-"我想，拉格上校，"约翰·寂静语气郑重地答道，"我们几位谁都不会觉得时光难熬的。我揣度，我们都要忙得不可开交呢。"
+“我想，拉格上校，”约翰·寂静语气郑重地答道，“我们几位谁都不会觉得时光难熬的。我揣度，我们都要忙得不可开交呢。”
 
 两个人彼此对视了几秒钟，而他们的沉默中有一种难以言说的东西，头一回叫我心里陡然冒出一个疑问；我不禁有点诧异于自己的孟浪——竟几乎不假思索地，便一头扎进了这位深不可测的医生的这一桩大案里。可也想不出个答案来，而要打退堂鼓，自然更是不可想象的。大门已在我身后合上，历险之灵已带着它那由千百个小希冀与小忧惧组成的先头部队，开始围攻我的心智。
 
@@ -3027,13 +3027,13 @@ But he smiled gravely at the question.
 
 他一向是个所谓严肃的人，所以即便在逗趣的时刻，你也觉得他从未忽略生命那深切的庄严；可当他穿过屋子朝我走来时，我捕捉到了他脸上的神情，顿时明白：他此刻正处于最凝重、最恳切的心境之中。他看上去几乎有几分忧烦。我停下摆弄黑色领带的手，怔怔地望着他。
 
-"事情不轻，"他低声说道，"比我想的还要重。拉格上校对自己心思的把控，在我对那封信的触物感知里，瞒过了许多东西。我进来是想提醒你，要把自己好好管住——总的来说。"
+“事情不轻，”他低声说道，“比我想的还要重。拉格上校对自己心思的把控，在我对那封信的触物感知里，瞒过了许多东西。我进来是想提醒你，要把自己好好管住——总的来说。”
 
-"闹鬼的宅子？"我问，背脊上明显掠过一阵战栗。
+“闹鬼的宅子？”我问，背脊上明显掠过一阵战栗。
 
 可他对这个问题只报以一个凝重的微笑。
 
-"更像是闹鬼的生命之屋，"他答道，眼里浮起一种神情——我只在某个灵魂陷于罗网、他正全力营救之时，才在他眼里见过那种光。他心海的深处被搅动了。
+“更像是闹鬼的生命之屋，”他答道，眼里浮起一种神情——我只在某个灵魂陷于罗网、他正全力营救之时，才在他眼里见过那种光。他心海的深处被搅动了。
 
 ===Original===
 "Colonel Wragge—or the sister?" I asked hurriedly, for the gong was sounding.
@@ -3049,17 +3049,17 @@ I shook my head, avoiding his gaze, for there was something in the eyes that sca
 "Nothing yet," I replied truthfully, wishing I could confess to a real emotion; "nothing but the strange heat of the place."
 
 ===Chinese===
-"是拉格上校——还是他妹妹？"我急急地问，因为就餐的铜锣已经响了。
+“是拉格上校——还是他妹妹？”我急急地问，因为就餐的铜锣已经响了。
 
-"两者都不是直接的，"他从门口说道。"是远为古老的东西，是某种极其、极其邈远的东西。这件事与那些年代有关——除非我大错特错——与那些记忆之雾早已沉沉覆盖、久未惊扰的年代有关。"
+“两者都不是直接的，”他从门口说道。“是远为古老的东西，是某种极其、极其邈远的东西。这件事与那些年代有关——除非我大错特错——与那些记忆之雾早已沉沉覆盖、久未惊扰的年代有关。”
 
 他飞快地穿过屋子，一根手指按在唇上，用一种异乎寻常的、探究的目光望着我。
 
-"你到这里之后，可曾觉察到什么——古怪的地方？"他悄声问。"比方说，某种你没法完全说清的东西。告诉我，哈伯德，因为我想知道你所有的印象。它们也许能帮到我。"
+“你到这里之后，可曾觉察到什么——古怪的地方？”他悄声问。“比方说，某种你没法完全说清的东西。告诉我，哈伯德，因为我想知道你所有的印象。它们也许能帮到我。”
 
 我摇了摇头，避开他的目光，因为他眼里有种东西叫我有点害怕。可他如此恳切，我便也凝神苦思起来。
 
-"暂时还没有，"我如实回答，巴不得能供出一份真切的情绪来；"什么也没有，只除了这地方那古怪的热。"
+“暂时还没有，”我如实回答，巴不得能供出一份真切的情绪来；“什么也没有，只除了这地方那古怪的热。”
 
 ===Original===
 He gave a little jump forward in my direction.
@@ -3077,15 +3077,15 @@ I admitted that he had exactly described my sensations.
 ===Chinese===
 他朝我这边猛地往前一跳。
 
-"又是这热，没错！"他叫起来，仿佛很高兴得到我的印证。"那么，你会怎么形容它呢，说说看？"他飞快地问，一只手已搭在门把上。
+“又是这热，没错！”他叫起来，仿佛很高兴得到我的印证。“那么，你会怎么形容它呢，说说看？”他飞快地问，一只手已搭在门把上。
 
-"它不像是寻常的那种肉身的热度，"我说，在脑子里搜刮着下定义的词。
+“它不像是寻常的那种肉身的热度，”我说，在脑子里搜刮着下定义的词。
 
-"更像是一种心智上的热，"他打断我，"一种念头与欲望的灼灼发光，一种近乎发热的、精神上的暖意。是不是这样？"
+“更像是一种心智上的热，”他打断我，“一种念头与欲望的灼灼发光，一种近乎发热的、精神上的暖意。是不是这样？”
 
 我承认，他把我的感觉形容得分毫不差。
 
-"好！"他说着，推开了门，做了一个难以言说的手势——那手势既是在告诫我作好准备，又是在嘉许我直觉的准确——随后，他便不见了。
+“好！”他说着，推开了门，做了一个难以言说的手势——那手势既是在告诫我作好准备，又是在嘉许我直觉的准确——随后，他便不见了。
 
 ===Original===
 I hurried after him, and found the two men waiting for me in front of the fire.
@@ -3103,13 +3103,13 @@ And this sentence has stayed in my memory only because of the sudden way her bro
 ===Chinese===
 我赶忙跟了出去，只见那两人已在炉火前等着我。
 
-"我得提醒二位，"我进屋时，主人正说着，"你们晚饭时将要见到的家妹，并不知道二位此行的真正目的。她以为，我们志趣相投，都在研究同一门学问——民间传说——以为正是二位的研究，促成我去结交二位。她要坐她的轮椅来用晚餐，你们知道。能见到二位，对她将是莫大的乐事。我们这儿，少有客来。"
+“我得提醒二位，”我进屋时，主人正说着，“你们晚饭时将要见到的家妹，并不知道二位此行的真正目的。她以为，我们志趣相投，都在研究同一门学问——民间传说——以为正是二位的研究，促成我去结交二位。她要坐她的轮椅来用晚餐，你们知道。能见到二位，对她将是莫大的乐事。我们这儿，少有客来。”
 
 因此，进餐厅时，我们已有准备会见到拉格小姐已先在座，坐在一种类似沐浴椅的轮椅里。她是个活泼迷人的老太太，满脸笑意，一双眼睛亮晶晶的，整顿晚饭期间她都滔滔不绝、兴致淋漓，毫无疲态。她生着那样一张脸，光洁无纹、鲜润清新，有些人能从摇篮到坟墓一路带着它走过一生；她那光滑丰润的两颊白里透红，头发仍是乌黑的，从一道齐整的发缝处分作两半，油光水滑地垂在两侧。她戴着一副金丝边眼镜，喉间一枚硕大的绿碧玉圣甲虫，权作一枚很是体面的胸针。
 
 她哥哥和寂静医生都很少开口，于是席间的话头大半在她与我之间来回，她给我讲了许多关于这座老宅的旧事，只怕我多半只用了半只耳朵在听。
 
-"当年克伦威尔住在这里的时候，"她絮絮絮叨叨地说下去，"住的就是楼上面那一间从前归我的屋子。可我哥哥如今觉得，我睡在底楼更稳妥些，以防走水。"
+“当年克伦威尔住在这里的时候，”她絮絮叨叨地说下去，“住的就是楼上面那一间从前归我的屋子。可我哥哥如今觉得，我睡在底楼更稳妥些，以防走水。”
 
 而这一句话之所以留在我记忆里，只是因为她哥哥打断她时那突如其来的样子——他当即就把话头引到了别的话题上。这一处对火的随口一提，似乎搅扰了他，自此之后，便由他亲自掌控着话头。
 
@@ -3121,11 +3121,11 @@ And the rest of us were not long in following suit, for Dr. Silence and myself w
 "My study and workroom," explained Colonel Wragge, with a delightful touch of innocent pride, as though he were a very serious scholar. He placed armchairs for us round the fire. "Here," he added significantly, "we shall be safe from interruption and can talk securely."
 
 ===Chinese===
-很难相信，这位坐在我身旁、对人间万象兴致勃勃的活泼老太太，据我们所知，竟几乎完全不能动用她的双腿；而这些年来，她的全部生活，便只在沙发、床榻、与那张她在餐桌旁如此自然地闲谈着的轮椅之间打转。直到上了甜点，她才头一回提起自己的病患，随即按了按铃，说了一句风趣的小话，说是要"像时间一样，踮着无声的脚步"离开我们，便由管家推着出了屋，被送到宅子另一头她的住处去了。
+很难相信，这位坐在我身旁、对人间万象兴致勃勃的活泼老太太，据我们所知，竟几乎完全不能动用她的双腿；而这些年来，她的全部生活，便只在沙发、床榻、与那张她在餐桌旁如此自然地闲谈着的轮椅之间打转。直到上了甜点，她才头一回提起自己的病患，随即按了按铃，说了一句风趣的小话，说是要“像时间一样，踮着无声的脚步”离开我们，便由管家推着出了屋，被送到宅子另一头她的住处去了。
 
 而我们其余几个，也没过多久便步了后尘，因为寂静医生和我，都急着想知道我们这趟差事的底细，正如主人也急着要把它讲给我们听。他领我们沿一条长长的石板走廊，走到宅子最尽头的一间屋子；这间屋子设有双重门扇，窗户——我看得出——都严严实实地安着护窗板。四面墙壁尽是书，弓形窗前一张大书桌上堆满了书卷，有的翻开着，有的合着，有的书页间夹着零星的纸片，而所有这些，又被一股凌乱的大页纸与零散半页手稿汇成的瀑布，埋得严严实实。
 
-"我的书房兼工作室。"拉格上校解释道，带着一抹讨人喜欢的、天真的得意，仿佛他是个极其用功的学者。他在炉火四周为我们摆好扶手椅。"在这儿，"他意味深长地补了一句，"我们不会被人打扰，可以放心地谈。"
+“我的书房兼工作室。”拉格上校解释道，带着一抹讨人喜欢的、天真的得意，仿佛他是个极其用功的学者。他在炉火四周为我们摆好扶手椅。“在这儿，”他意味深长地补了一句，“我们不会被人打扰，可以放心地谈。”
 
 ===Original===
 During dinner the manner of the doctor had been all that was natural and spontaneous, though it was impossible for me, knowing him as I did, not to be aware that he was subconsciously very keenly alert and already receiving upon the ultra-sensitive surface of his mind various and vivid impressions; and there was now something in the gravity of his face, as well as in the significant tone of Colonel Wragge's speech, and something, too, in the fact that we three were shut away in this private chamber about to listen to things probably strange, and certainly mysterious—something in all this that touched my imagination sharply and sent an undeniable thrill along my nerves. Taking the chair indicated by my host, I lit my cigar and waited for the opening of the attack, fully conscious that we were now too far gone in the adventure to admit of withdrawal, and wondering a little anxiously where it was going to lead.
@@ -3154,11 +3154,11 @@ Colonel Wragge raised his eyes and looked fixedly at him. This reference to an o
 ===Chinese===
 可拉格上校在开口之前，在心里——犹豫了很久。他三言两语地谈了谈我们的旅程、天气、乡野，以及其他一些相较而言无足轻重的话题，一面在脑子里搜寻一个合适的切入口，好进入那个盘踞在我们所有人思路最上头的话题。事实上，他发觉这件事根本难以启齿，最终还是寂静医生替他搭了块跳板，让他越过了那道篱笆。
 
-"等您准备好了，哈伯德先生会记几笔笔记——您不介意吧，"他提议道，"这样一来，我便可全神贯注了。"
+“等您准备好了，哈伯德先生会记几笔笔记——您不介意吧，”他提议道，“这样一来，我便可全神贯注了。”
 
-"完全可以，"他说着，转身去够写字台上几页零散的纸，又瞥了我一眼。我想，他仍有点迟疑。"实不相瞒，"他带着歉意说，"我方才还在想，这么早就拿这事来烦二位，是不是太不公平。也许白天再让二位听我要讲的这些，更合适些。我是说，二位夜里或许能睡得安稳些。"
+“完全可以，”他说着，转身去够写字台上几页零散的纸，又瞥了我一眼。我想，他仍有点迟疑。“实不相瞒，”他带着歉意说，“我方才还在想，这么早就拿这事来烦二位，是不是太不公平。也许白天再让二位听我要讲的这些，更合适些。我是说，二位夜里或许能睡得安稳些。”
 
-"多谢您想得周到，"约翰·寂静带着他温和的微笑答道，仿佛从那一刻起便接管了局面，"不过我们二位实在是对这些早有免疫。我想，没什么能妨碍我们俩入睡的——除非是走水，或是诸如此类非常实在的动静。"
+“多谢您想得周到，”约翰·寂静带着他温和的微笑答道，仿佛从那一刻起便接管了局面，“不过我们二位实在是对这些早有免疫。我想，没什么能妨碍我们俩入睡的——除非是走水，或是诸如此类非常实在的动静。”
 
 拉格上校抬起眼，定定地看着他。我敢肯定，这一处对走水的提及，是有所为而发的。它确实也收到了预期的效果：主人神态上最后那一丝迟疑，就此一扫而空。
 
@@ -3172,13 +3172,13 @@ The soldier looked up for a moment as though he did not quite gather the meaning
 "It's all so utterly out of my line of things," he began, puffing out clouds of cigar smoke between his words, "and there's so little to tell with any real evidence behind it, that it's almost impossible to make a consecutive story for you. It's the total cumulative effect that is so—so disquieting." He chose his words with care, as though determined not to travel one hair's breadth beyond the truth.
 
 ===Chinese===
-"恕我冒昧，"他说，"当然，这类事上头，二位的方法我一无所知——那么，也许二位愿意我这就从头说起，把事情的大概给二位讲一讲？"
+“恕我冒昧，”他说，“当然，这类事上头，二位的方法我一无所知——那么，也许二位愿意我这就从头说起，把事情的大概给二位讲一讲？”
 
-寂静医生颔首应允。"那我便可据此采取相应的防备。"他平静地补了一句。
+寂静医生颔首应允。“那我便可据此采取相应的防备。”他平静地补了一句。
 
 这位军人抬起头看了一会儿，仿佛没能完全领会这句话的意思；但他未再多言，立刻转去对付那个他显然说得既勉强、又生涩的话题。
 
-"这事，彻彻底底地不在我的行当里头，"他开了口，话语间一口一口喷出雪茄的浓烟，"而且，背后有真凭实据可讲的东西又这样少，简直不可能给你们凑成一个连贯的故事。是它那总的、累积起来的效果，才如此——如此令人不安。"他字斟句酌，仿佛铁了心不肯越过真相分毫。
+“这事，彻彻底底地不在我的行当里头，”他开了口，话语间一口一口喷出雪茄的浓烟，“而且，背后有真凭实据可讲的东西又这样少，简直不可能给你们凑成一个连贯的故事。是它那总的、累积起来的效果，才如此——如此令人不安。”他字斟句酌，仿佛铁了心不肯越过真相分毫。
 
 ===Original===
 "I came into this place twenty years ago when my elder brother died," he continued, "but could not afford to live here then. My sister, whom you met at dinner, kept house for him till the end, and during all these years, while I was seeing service abroad, she had an eye to the place—for we never got a satisfactory tenant—and saw that it was not allowed to go to ruin. I myself took possession, however, only a year ago.
@@ -3186,9 +3186,9 @@ The soldier looked up for a moment as though he did not quite gather the meaning
 "My brother," he went on, after a perceptible pause, "spent much of his time away, too. He was a great traveller, and filled the house with stuff he brought home from all over the world. The laundry—a small detached building beyond the servants' quarters—he turned into a regular little museum. The curios and things I have cleared away—they collected dust and were always getting broken—but the laundry house you shall see tomorrow."
 
 ===Chinese===
-"二十年前我哥哥去世的时候，这处产业便归了我，"他继续说，"可那时我养不起这么一处宅子。你们晚饭时见到的家妹，替他料理家务，一直照料到他临终；这些年来，当我在海外服役的当口，都是她替我照看着这地方——因为我们始终没能寻到一位称心的租客——看着它不至败落。然而，我自己真正搬进来接管，也不过是距今一年前的事。"
+“二十年前我哥哥去世的时候，这处产业便归了我，”他继续说，“可那时我养不起这么一处宅子。你们晚饭时见到的家妹，替他料理家务，一直照料到他临终；这些年来，当我在海外服役的当口，都是她替我照看着这地方——因为我们始终没能寻到一位称心的租客——看着它不至败落。然而，我自己真正搬进来接管，也不过是距今一年前的事。”
 
-"家兄，"他顿了顿——那停顿清晰可辨——又接下去说，"生前也常常不在家。他是个大旅行家，把宅子塞满了从世界各地带回来的物件。那间洗衣房——仆人住处之外一座独立的小屋——被他弄成了一座规规整整的小博物馆。那些古董玩意儿我已清理掉了——它们尽招灰尘，又老是磕磕碰碰地弄坏——可那座洗衣房，你们明天可以亲眼去看看。"
+“家兄，”他顿了顿——那停顿清晰可辨——又接下去说，“生前也常常不在家。他是个大旅行家，把宅子塞满了从世界各地带回来的物件。那间洗衣房——仆人住处之外一座独立的小屋——被他弄成了一座规规整整的小博物馆。那些古董玩意儿我已清理掉了——它们尽招灰尘，又老是磕磕碰碰地弄坏——可那座洗衣房，你们明天可以亲眼去看看。”
 
 ===Original===
 Colonel Wragge spoke with such deliberation and with so many pauses that this beginning took him a long time. But at this point he came to a full stop altogether. Evidently there was something he wished to say that cost him considerable effort. At length he looked up steadily into my companion's face.
@@ -3206,15 +3206,15 @@ Dr. Silence answered without a moment's hesitation.
 ===Chinese===
 拉格上校说得这样慢条斯理、停顿又这样多，光是这开头的几句便占去了他好一阵工夫。可说到这儿，他索性整个地停住了。显而易见，有一桩事他想说，却又颇费气力。终于，他抬起头，定定地望进我同伴的脸里。
 
-"我可不可以请问二位——也就是说，要是二位不觉得奇怪的话，"他说，话音和神情间一下子降下了一种屏息般的肃静，"自从二位进了这宅子，可曾注意到任何不寻常的地方——任何古怪的地方？"
+“我可不可以请问二位——也就是说，要是二位不觉得奇怪的话，”他说，话音和神情间一下子降下了一种屏息般的肃静，“自从二位进了这宅子，可曾注意到任何不寻常的地方——任何古怪的地方？”
 
 寂静医生毫不迟疑地答了话。
 
-"注意到了，"他说，"这地方有一种说不清的热。"
+“注意到了，”他说，“这地方有一种说不清的热。”
 
-"啊！"对方轻叫了一声，微微一震。"你们*果然*注意到了。这股没法解释的热——"
+“啊！”对方轻叫了一声，微微一震。“你们*果然*注意到了。这股没法解释的热——”
 
-"不过据我判断，它的根源，不在宅子本身——而在外头。"医生又补了一句，叫我吃了一惊。
+“不过据我判断，它的根源，不在宅子本身——而在外头。”医生又补了一句，叫我吃了一惊。
 
 ===Original===
 Colonel Wragge rose from his chair and turned to unhook a framed map that hung upon the wall. I got the impression that the movement was made with the deliberate purpose of concealing his face.
@@ -3230,13 +3230,13 @@ Colonel Wragge resumed his seat and laid the map upon his knees. His face was ve
 ===Chinese===
 拉格上校从椅子里起身，转过脸去摘墙上挂着的一幅装框地图。我得到的印象是：他这动作是故意做出来好遮住自己的脸。
 
-"您的诊断，我相信，准得惊人，"过了一会儿，他手里拿着地图，转过身来说，"当然啦，您究竟是怎么猜到的，我可一点头绪也没有——"
+“您的诊断，我相信，准得惊人，”过了一会儿，他手里拿着地图，转过身来说，“当然啦，您究竟是怎么猜到的，我可一点头绪也没有——”
 
-约翰·寂静耸了耸肩，表情丰富。"不过是我的一点印象罢了，"他说，"只要您留心去听印象，又不让它们被理智的推演搅混，您往往会发觉，它们准得惊人，准得近乎邪门。"
+约翰·寂静耸了耸肩，表情丰富。“不过是我的一点印象罢了，”他说，“只要您留心去听印象，又不让它们被理智的推演搅混，您往往会发觉，它们准得惊人，准得近乎邪门。”
 
 拉格上校回到座位，把地图摊在膝头。他的脸色颇为凝重，一面又陡然扎回了他的故事里。
 
-"我一接管这地方，"他说，目光轮流地望进我们二人的脸，"便撞上了一茬我平生所听过的、最离奇、最不可能的故事——起初我只当笑话，漫不经心；可后来却不得不正眼看待，哪怕只是为了留得住我那帮仆人。这些故事，我当时以为可以追溯到舍兄之死那件事上——在某种意义上，我至今也还是这么想的。"
+“我一接管这地方，”他说，目光轮流地望进我们二人的脸，“便撞上了一茬我平生所听过的、最离奇、最不可能的故事——起初我只当笑话，漫不经心；可后来却不得不正眼看待，哪怕只是为了留得住我那帮仆人。这些故事，我当时以为可以追溯到舍兄之死那件事上——在某种意义上，我至今也还是这么想的。”
 
 ===Original===
 He leant forward and handed the map to Dr. Silence.
@@ -3246,7 +3246,7 @@ He leant forward and handed the map to Dr. Silence.
 ===Chinese===
 他探身向前，把地图递给寂静医生。
 
-"这是庄园的一份旧图，"他解释道，"不过用来作我们的目的已经够准了，但愿二位能留意一下上面标出的那几片林子的方位，尤其是离宅子近的那几片。那一处，"他用手指点着那个位置，"叫作十二英亩林地。就是在那儿，在靠宅子最近的这一侧，舍兄和那个猎场总管丢了性命。"
+“这是庄园的一份旧图，”他解释道，“不过用来作我们的目的已经够准了，但愿二位能留意一下上面标出的那几片林子的方位，尤其是离宅子近的那几片。那一处，”他用手指点着那个位置，“叫作十二英亩林地。就是在那儿，在靠宅子最近的这一侧，舍兄和那个猎场总管丢了性命。”
 
 ===Original===
 He spoke as a man forced to recognise facts that he deplored, and would have preferred to leave untouched—things he personally would rather have treated with ridicule if possible. It made his words peculiarly dignified and impressive, and I listened with an increasing uneasiness as to the sort of help the doctor would look to me for later. It seemed as though I were a spectator of some drama of mystery in which any moment I might be summoned to play a part.
@@ -3264,15 +3264,15 @@ He spoke as a man forced to recognise facts that he deplored, and would have pre
 ===Chinese===
 他这话说得，像一个被迫去承认那些自己所痛惜、又宁可不去触碰的事实的人——一个倘能办到，宁愿亲自以嗤笑待之的人。这反倒使他的话格外地端庄、格外地压人；我一面听着，心头那股不安越发浓重起来，揣测着医生日后会向我索取怎样的援手。我仿佛是某一出神秘戏剧的看客，而任何一个瞬间，我都可能被点名上台，去扮演一个角色。
 
-"那是二十年前的事了，"上校接着说，"可惜当时闹得满城风雨，二位或许也听说过这桩案子。那个叫斯特赖德的猎场看守，是个脾气火爆、性子刚烈的人；可我很遗憾地说，舍兄也是这种人，两人之间的口角似乎家常便饭一般。"
+“那是二十年前的事了，”上校接着说，“可惜当时闹得满城风雨，二位或许也听说过这桩案子。那个叫斯特赖德的猎场看守，是个脾气火爆、性子刚烈的人；可我很遗憾地说，舍兄也是这种人，两人之间的口角似乎家常便饭一般。”
 
-"这事我倒不曾听闻，"医生说，"可否请问一下，死因是什么？"他话音里有点什么，叫我竖起了耳朵等着那一答。
+“这事我倒不曾听闻，”医生说，“可否请问一下，死因是什么？”他话音里有点什么，叫我竖起了耳朵等着那一答。
 
-"据说是窒息而死。而在验尸时，几位医师都断言，被发现时，这两个人已经死了同样长的一段时间。"
+“据说是窒息而死。而在验尸时，几位医师都断言，被发现时，这两个人已经死了同样长的一段时间。”
 
-"那么令兄呢？"约翰·寂静留意到这处遗漏，凝神问道。
+“那么令兄呢？”约翰·寂静留意到这处遗漏，凝神问道。
 
-"同样地扑朔迷离，"主人压低嗓音、费力地说，"不过有一个令人难受的细节，我想我应当提一提。凡是见过那张脸的人——我自己并未亲见——而且，虽说斯特赖德当时随身带着枪，可那枪膛却并未击发——"他结结巴巴地说着，一脸窘态。那股恐怖之感，又一次在他的字句之间游移。他卡住了。
+“同样地扑朔迷离，”主人压低嗓音、费力地说，“不过有一个令人难受的细节，我想我应当提一提。凡是见过那张脸的人——我自己并未亲见——而且，虽说斯特赖德当时随身带着枪，可那枪膛却并未击发——”他结结巴巴地说着，一脸窘态。那股恐怖之感，又一次在他的字句之间游移。他卡住了。
 
 ===Original===
 "Yes," said the chief listener sympathetically.
@@ -3284,13 +3284,13 @@ Dr. Silence made no comment. He appeared to be studying the map attentively.
 "I did not see the face myself," repeated the other, his manner somehow expressing the sense of awe he contrived to keep out of his voice, "but my sister unfortunately did, and her present state I believe to be entirely due to the shock it gave to her nerves. She never can be brought to refer to it, naturally, and I am even inclined to think that the memory has mercifully been permitted to vanish from her mind. But she spoke of it at the time as a face swept by flame—blasted."
 
 ===Chinese===
-"嗯哼。"主听的那一位同情地应了一声。
+“嗯哼。”主听的那一位同情地应了一声。
 
-"舍兄的脸，他们说，看着像是被火燎焦过。它仿佛被某种燃烧着的东西——某种毁灭性的东西——横扫过一遍。听人说，那样子实在骇人。两具尸首被发现时并排躺着，脸朝下，都朝着背离林子的方向，仿佛正跑着的那一刹那栽倒的；离林子边也不过一打来码远。"
+“舍兄的脸，他们说，看着像是被火燎焦过。它仿佛被某种燃烧着的东西——某种毁灭性的东西——横扫过一遍。听人说，那样子实在骇人。两具尸首被发现时并排躺着，脸朝下，都朝着背离林子的方向，仿佛正跑着的那一刹那栽倒的；离林子边也不过一打来码远。”
 
 寂静医生未作评论。他看上去正在凝神细看那幅地图。
 
-"我自己并未亲见那张脸，"对方又说了一遍，他的神情，不知怎地，倒把他刻意压在话音之外的那份敬畏，给泄露了出来，"可舍妹不幸见到了，我相信她如今这副模样，全是那一幕对她神经的冲击所致。自然，怎么也无法引她再提起那件事；我甚至倾向于认为，那段记忆已蒙上天垂怜，被准许从她心里抹去了。可当时，她曾说起过，说那是一张被火焰横扫过的脸——被毁过的脸。"
+“我自己并未亲见那张脸，”对方又说了一遍，他的神情，不知怎地，倒把他刻意压在话音之外的那份敬畏，给泄露了出来，“可舍妹不幸见到了，我相信她如今这副模样，全是那一幕对她神经的冲击所致。自然，怎么也无法引她再提起那件事；我甚至倾向于认为，那段记忆已蒙上天垂怜，被准许从她心里抹去了。可当时，她曾说起过，说那是一张被火焰横扫过的脸——被毁过的脸。”
 
 ===Original===
 John Silence looked up from his contemplation of the map, but with the air of one who wished to listen, not to speak, and presently Colonel Wragge went on with his account. He stood on the mat, his broad shoulders hiding most of the mantelpiece.
@@ -3300,7 +3300,7 @@ John Silence looked up from his contemplation of the map, but with the air of on
 ===Chinese===
 约翰·寂静从对地图的端详中抬起头来，却是一副只想听、不愿说的神情；不多时，拉格上校便又接着讲他的事。他站在炉毯上，宽阔的肩膀把壁炉的台面遮去了大半。
 
-"这些故事，全都围着这一片林子打转。这也意料之中，因为本地的人，跟爱尔兰乡下人一样地迷信；虽说我拿他们当中的一两个做了做规矩，好堵住那些蠢话，却毫无用处，每个礼拜都有新版本传到我耳朵里来。诸位可以想见，辞退这招有多不管用——我且告诉二位吧，那些仆人是自己辞退自己的。倒不是屋里的仆人，而是在外头庄园上干活的那些汉子。看守们一个接一个地递辞呈，没一个拿得出我能认可的理由；伐木工不肯进林子，赶围的也不肯在里头赶围。十二英亩林地是个昼夜都该躲着走的地方——这风声传遍了四乡八里。
+“这些故事，全都围着这一片林子打转。这也意料之中，因为本地的人，跟爱尔兰乡下人一样地迷信；虽说我拿他们当中的一两个做了做规矩，好堵住那些蠢话，却毫无用处，每个礼拜都有新版本传到我耳朵里来。诸位可以想见，辞退这招有多不管用——我且告诉二位吧，那些仆人是自己辞退自己的。倒不是屋里的仆人，而是在外头庄园上干活的那些汉子。看守们一个接一个地递辞呈，没一个拿得出我能认可的理由；伐木工不肯进林子，赶围的也不肯在里头赶围。十二英亩林地是个昼夜都该躲着走的地方——这风声传遍了四乡八里。
 
 ===Original===
 "There came a point," the Colonel went on, now well in his swing, "when I felt compelled to make investigations on my own account. I could not kill the thing by ignoring it; so I collected and analysed the stories at first hand. For this Twelve Acre Wood, you will see by the map, comes rather near home. Its lower end, if you will look, almost touches the end of the back lawn, as I will show you tomorrow, and its dense growth of pines forms the chief protection the house enjoys from the east winds that blow up from the sea. And in olden days, before my brother interfered with it and frightened all the game away, it was one of the best pheasant coverts on the whole estate."
@@ -3310,11 +3310,11 @@ John Silence looked up from his contemplation of the map, but with the air of on
 "In detail, I cannot tell you, for I do not know—except that I understand it was the subject of his frequent differences with the head keeper; but during the last two years of his life, when he gave up travelling and settled down here, he took a special interest in this wood, and for some unaccountable reason began to build a low stone wall around it. This wall was never finished, but you shall see the ruins tomorrow in the daylight."
 
 ===Chinese===
-"后来到了一个节骨眼上，"上校接着说，此时他已说顺了嘴，"我感到不得不亲自查一查这事。我没办法靠装聋作哑把它弄死；于是我亲手搜集、分析那些故事。因为诸位从图上可以看出来，这片十二英亩林，离宅子着实太近。它的下端，二位瞧，几乎都要挨上后草坪的尽头了——这件事我明天带二位看——而它那一丛密密的松树，又是这宅子抵御从海上刮来的东风的、最主要的屏障。而从前，在舍兄插手它、把它里的野物都惊走之前，它曾是整座庄园上最上好的几处雉鸡栖息地之一。"
+“后来到了一个节骨眼上，”上校接着说，此时他已说顺了嘴，“我感到不得不亲自查一查这事。我没办法靠装聋作哑把它弄死；于是我亲手搜集、分析那些故事。因为诸位从图上可以看出来，这片十二英亩林，离宅子着实太近。它的下端，二位瞧，几乎都要挨上后草坪的尽头了——这件事我明天带二位看——而它那一丛密密的松树，又是这宅子抵御从海上刮来的东风的、最主要的屏障。而从前，在舍兄插手它、把里头的野物都惊走之前，它曾是整座庄园上最上好的几处雉鸡栖息地之一。”
 
-"那么，恕我冒昧，他这种插手，具体是什么形式？"寂静医生问。
+“那么，恕我冒昧，他这种插手，具体是什么形式？”寂静医生问。
 
-"细节我说不上来，因为我也不清楚——我只晓得，这是他和猎场总管屡屡起争执的由头；可是在他生前最后那两年，他放下旅行、在此地安顿下来之后，对这片林子起了特别的兴致，又出于某种说不清的缘由，开始绕着它砌一道低矮的石墙。这墙始终没能完工，不过明天白天，二位可以看看它的残迹。"
+“细节我说不上来，因为我也不清楚——我只晓得，这是他和猎场总管屡屡起争执的由头；可是在他生前最后那两年，他放下旅行、在此地安顿下来之后，对这片林子起了特别的兴致，又出于某种说不清的缘由，开始绕着它砌一道低矮的石墙。这墙始终没能完工，不过明天白天，二位可以看看它的残迹。”
 
 ===Original===
 "And the result of your investigations—these stories, I mean?" the doctor broke in, anxious to keep him to the main issues.
@@ -3324,11 +3324,11 @@ John Silence looked up from his contemplation of the map, but with the air of on
 "And the stories? Well, none of them had anything to do with my poor brother, or the keeper, as you might have expected; and they were all odd—such odd things, I mean, to invent or imagine. I never could make out how these people got such notions into their heads."
 
 ===Chinese===
-"那么您查的结果呢——我是说，那些故事？"医生插话进来，急着要把他拽回到主线上。
+“那么您查的结果呢——我是说，那些故事？”医生插话进来，急着要把他拽回到主线上。
 
-"是，我这就要说到，"他慢吞吞地说，"可先得说说这片林子，因为这片像雨后春笋一样冒出那些故事的林子，本身却没有任何古怪之处。它生得很密，到了正中便升向一片较为疏朗的去处，一处土丘，上头有一圈巨大的圆石——听人说是古德鲁伊之石。另一处有个小池塘。它再没什么特别之处值得我一提——就是一片寻常的松林，一片再寻常不过的松林——只是有些松树树干长得有点拧，长得很密罢了。再没别的。
+“是，我这就要说到，”他慢吞吞地说，“可先得说说这片林子，因为这片像雨后春笋一样冒出那些故事的林子，本身却没有任何古怪之处。它生得很密，到了正中便升向一片较为疏朗的去处，一处土丘，上头有一圈巨大的圆石——听人说是古德鲁伊之石。另一处有个小池塘。它再没什么特别之处值得我一提——就是一片寻常的松林，一片再寻常不过的松林——只是有些松树树干长得有点拧，长得很密罢了。再没别的。
 
-"至于那些故事呢？哎，它们里头没有一桩是和舍兄、或是那个看守有关的——二位原可能以为会有关；而且桩桩都古怪——我是说，要凭空去捏造、去想象这样古怪的东西，未免太古怪了。我始终想不明白，这些人究竟是怎么把这些念头塞进脑袋里去的。"
+“至于那些故事呢？哎，它们里头没有一桩是和舍兄、或是那个看守有关的——二位原可能以为会有关；而且桩桩都古怪——我是说，要凭空去捏造、去想象这样古怪的东西，未免太古怪了。我始终想不明白，这些人究竟是怎么把这些念头塞进脑袋里去的。”
 
 ===Original===
 He paused a moment to relight his cigar.
@@ -3338,7 +3338,7 @@ He paused a moment to relight his cigar.
 ===Chinese===
 他停了停，重新点燃雪茄。
 
-"林子里头没有一条像样的路，"他用力吸着，又开了口，"可周围的地里头人来人往，从不间断；有个园丁，他的小屋就落在那一头，他声言自己常在夜里看见林子里有移动的光，看见树梢之上有发光的形影，像一团团火球，贴着掠过、飘着浮动，还发出一种轻柔的嘶嘶声——他们里头的大多数，其实都这么说——还有一个汉子，看见有影子在树间穿进穿出，那些东西，既不是人，也不是兽，又都隐隐地发着光。从没有人声称见过人形——他们见到的，永远是些古怪的、庞大的、没法好好形容的东西。有时候，整片林子都亮起来；有一个家伙——他如今还在我这里，二位可以见见他——有一段煞有其事的故事，说他亲眼看见林子边沿的地面上，间隔规整地躺着一些硕大的星星——"
+“林子里头没有一条像样的路，”他用力吸着，又开了口，“可周围的地里头人来人往，从不间断；有个园丁，他的小屋就落在那一头，他声言自己常在夜里看见林子里有移动的光，看见树梢之上有发光的形影，像一团团火球，贴着掠过、飘着浮动，还发出一种轻柔的嘶嘶声——他们里头的大多数，其实都这么说——还有一个汉子，看见有影子在树间穿进穿出，那些东西，既不是人，也不是兽，又都隐隐地发着光。从没有人声称见过人形——他们见到的，永远是些古怪的、庞大的、没法好好形容的东西。有时候，整片林子都亮起来；有一个家伙——他如今还在我这里，二位可以见见他——有一段煞有其事的故事，说他亲眼看见林子边沿的地面上，间隔规整地躺着一些硕大的星星——”
 
 ===Original===
 "What kind of stars?" put in John Silence sharply, in a sudden way that made me start.
@@ -3346,9 +3346,9 @@ He paused a moment to relight his cigar.
 "Oh, I don't know quite; ordinary stars, I think he said, only very large, and apparently blazing as though the ground was alight. He was too terrified to go close and examine, and he has never seen them since."
 
 ===Chinese===
-"什么样的星星？"约翰·寂静猛地插进来，那突如其来的样子，把我吓了一跳。
+“什么样的星星？”约翰·寂静猛地插进来，那突如其来的样子，把我吓了一跳。
 
-"哦，我也说不很清；我想他说，就是寻常的星星，只是非常之大，而且分明烧得正旺，仿佛地都着了火似的。他吓得不敢走近去看，自那以后也再没见过。"
+“哦，我也说不很清；我想他说，就是寻常的星星，只是非常之大，而且分明烧得正旺，仿佛地都着了火似的。他吓得不敢走近去看，自那以后也再没见过。”
 
 ===Original===
 He stooped and stirred the fire into a welcome blaze—welcome for its blaze of light rather than for its heat. In the room there was already a strange pervading sensation of warmth that was oppressive in its effect and far from comforting.
@@ -3364,13 +3364,13 @@ He stooped and stirred the fire into a welcome blaze—welcome for its blaze of 
 ===Chinese===
 他弯下腰，把炉火拨旺，拨出一团招人的火光——招人的是那火光，而非它的热。屋子里早已弥漫着一种古怪的热，那热压迫人，远非叫人舒坦。
 
-"当然，"他在炉毯上直起身，又接下去说，"这种夜里见光见影的事儿，本也算寻常。这帮汉子多半都喝酒，想象加上害怕，几乎什么都能编得出来。可另一些人，是大白天里看见的。有个伐木工，为人清醒、体面，抄近路回家吃午饭，赌咒发誓地说，有样东西一路跟着他走完了整片林子，那东西从不现形，只是从一棵树躲到另一棵树，总藏在看不见的地方，可又分明是实实在在的，能把树枝压得摇晃，能把地上的枯枝踩得咔嚓响。而且那东西还会发出声响，他声言——可真是的——"说话的人打住了，短笑了一声，"这未免太荒唐——"
+“当然，”他在炉毯上直起身，又接下去说，“这种夜里见光见影的事儿，本也算寻常。这帮汉子多半都喝酒，想象加上害怕，几乎什么都能编得出来。可另一些人，是大白天里看见的。有个伐木工，为人清醒、体面，抄近路回家吃午饭，赌咒发誓地说，有样东西一路跟着他走完了整片林子，那东西从不现形，只是从一棵树躲到另一棵树，总藏在看不见的地方，可又分明是实实在在的，能把树枝压得摇晃，能把地上的枯枝踩得咔嚓响。而且那东西还会发出声响，他声言——可真是的——”说话的人打住了，短笑了一声，“这未免太荒唐——”
 
-"*请讲！*"医生坚持道，"因为正是这类细枝末节，最能给我线索。"
+“*请讲！*”医生坚持道，“因为正是这类细枝末节，最能给我线索。”
 
-"——它发出一种噼啪的声响，他说，像一堆篝火。这是他的原话：像一堆篝火噼里啪啦地烧着。"这位军人说罢，又短笑了一声。
+“——它发出一种噼啪的声响，他说，像一堆篝火。这是他的原话：像一堆篝火噼里啪啦地烧着。”这位军人说罢，又短笑了一声。
 
-"太有意思了。"寂静医生正色道，"请一个细节都不要漏。"
+“太有意思了。”寂静医生正色道，“请一个细节都不要漏。”
 
 ===Original===
 "Yes," he went on, "and it was soon after that the fires began—the fires in the wood. They started mysteriously burning in the patches of coarse white grass that cover the more open parts of the plantation. No one ever actually saw them start, but many, myself among the number, have seen them burning and smouldering. They are always small and circular in shape, and for all the world like a picnic fire. The head keeper has a dozen explanations, from sparks flying out of the house chimneys to the sunlight focusing through a dewdrop, but none of them, I must admit, convince me as being in the least likely or probable. They are most singular, I consider, most singular, these mysterious fires, and I am glad to say that they come only at rather long intervals and never seem to spread.
@@ -3378,9 +3378,9 @@ He stooped and stirred the fire into a welcome blaze—welcome for its blaze of 
 "But the keeper had other queer stories as well, and about things that are verifiable. He declared that no life ever willingly entered the plantation; more, that no life existed in it at all. No birds nested in the trees, or flew into their shade. He set countless traps, but never caught so much as a rabbit or a weasel. Animals avoided it, and more than once he had picked up dead creatures round the edges that bore no obvious signs of how they had met their death.
 
 ===Chinese===
-"是的，"他接着说，"也正是在那之后不久，火开始了——林子里的火。它们神秘地在那些粗糙的白草丛里烧起来，那些草覆盖着林地里较为空旷的几处。从没有人真正看见它们是怎么起头的，可许多人——我也在内——都见过它们烧着、闷燃的样子。它们总是小小的，圆圆的，活脱脱像一堆野餐的篝火。猎场总管能给出十来种解释，从宅子烟囱飞出的火星，到阳光透过一颗露珠聚焦起火，可我得承认，这些解释里头，没一个让我觉得有半点像样、有半点可能。它们实在是稀奇，我认为，实在稀奇，这些神秘的火；而我还算庆幸的是，它们只在间隔很久的时候才出现一回，而且似乎从不见蔓延。
+“是的，”他接着说，“也正是在那之后不久，火开始了——林子里的火。它们神秘地在那些粗糙的白草丛里烧起来，那些草覆盖着林地里较为空旷的几处。从没有人真正看见它们是怎么起头的，可许多人——我也在内——都见过它们烧着、闷燃的样子。它们总是小小的，圆圆的，活脱脱像一堆野餐的篝火。猎场总管能给出十来种解释，从宅子烟囱飞出的火星，到阳光透过一颗露珠聚焦起火，可我得承认，这些解释里头，没一个让我觉得有半点像样、有半点可能。它们实在是稀奇，我认为，实在稀奇，这些神秘的火；而我还算庆幸的是，它们只在间隔很久的时候才出现一回，而且似乎从不见蔓延。
 
-"可那个看守还有另外一些古怪的故事，是关于一些可以核实的事情的。他声言，没有任何活物曾心甘情愿地进过这片林地；不仅如此，这林子里头根本就没有任何活物。没有鸟在树上做窝，也没有鸟飞进它的树荫里去过。他布了数不清的夹子，可连一只兔子、一只黄鼠狼都没逮着过。动物都躲着它；还不止一次，他在林子边沿捡到过死掉的活物，身上却看不出明显的死因。
+“可那个看守还有另外一些古怪的故事，是关于一些可以核实的事情的。他声言，没有任何活物曾心甘情愿地进过这片林地；不仅如此，这林子里头根本就没有任何活物。没有鸟在树上做窝，也没有鸟飞进它的树荫里去过。他布了数不清的夹子，可连一只兔子、一只黄鼠狼都没逮着过。动物都躲着它；还不止一次，他在林子边沿捡到过死掉的活物，身上却看不出明显的死因。
 
 ===Original===
 "Moreover, he told me one extraordinary tale about his retriever chasing some invisible creature across the field one day when he was out with his gun. The dog suddenly pointed at something in the field at his feet, and then gave chase, yelping like a mad thing. It followed its imaginary quarry to the borders of the wood, and then went in—a thing he had never known it to do before. The moment it crossed the edge—it is darkish in there even in daylight—it began fighting in the most frenzied and terrific fashion. It made him afraid to interfere, he said. And at last, when the dog came out, hanging its tail down and panting, he found something like white hair stuck to its jaws, and brought it to show me. I tell you these details because—"
@@ -3390,11 +3390,11 @@ He stooped and stirred the fire into a welcome blaze—welcome for its blaze of 
 "It disappeared in the oddest way," the Colonel explained. "It was curious looking stuff, something like asbestos, and I sent it to be analysed by the local chemist. But either the man got wind of its origin, or else he didn't like the look of it for some reason, because he returned it to me and said it was neither animal, vegetable, nor mineral, so far as he could make out, and he didn't wish to have anything to do with it. I put it away in paper, but a week later, on opening the package—it was gone! Oh, the stories are simply endless. I could tell you hundreds all on the same lines."
 
 ===Chinese===
-"再者，他给我讲过一桩极其特别的事：有一回他带着枪出去，他的寻回犬追着一样看不见的活物，跑过了整片地。那狗忽然对着他脚边地里的某样东西做出了指示动作，随即追了上去，像疯了一样地吠叫。它追着那个子虚乌有的猎物，一直追到林子边上，然后一头钻了进去——这可是它从前没干过的事。它一越过林子的边沿——那里头即便在大白天也是阴沉沉的——便以一种最癫狂、最凶猛的方式厮打起来。他说，那场面叫他都害怕插手。后来，等到那狗垂着尾巴、气喘吁吁地钻出来，他发现它嘴上粘着一种像白毛一样的东西，便带回来给我看。我把这些细节讲给二位，是因为——"
+“再者，他给我讲过一桩极其特别的事：有一回他带着枪出去，他的寻回犬追着一样看不见的活物，跑过了整片地。那狗忽然对着他脚边地里的某样东西做出了指示动作，随即追了上去，像疯了一样地吠叫。它追着那个子虚乌有的猎物，一直追到林子边上，然后一头钻了进去——这可是它从前没干过的事。它一越过林子的边沿——那里头即便在大白天也是阴沉沉的——便以一种最癫狂、最凶猛的方式厮打起来。他说，那场面叫他都害怕插手。后来，等到那狗垂着尾巴、气喘吁吁地钻出来，他发现它嘴上粘着一种像白毛一样的东西，便带回来给我看。我把这些细节讲给二位，是因为——”
 
-"它们很重要，相信我。"医生打断了他，"那您现在还留着吗，那撮毛？"他问。
+“它们很重要，相信我。”医生打断了他，“那您现在还留着吗，那撮毛？”他问。
 
-"它以一种最古怪的方式不见了。"上校解释道，"那东西看着很怪，有点像石棉，我送到当地的药剂师那儿去化验。可不知是那人风闻了它的来历，还是出于某种原因看不顺眼，反正他把它退了回来，说就他所能判断的而言，这东西既非动物、也非植物、又非矿物，他不愿和它再有任何瓜葛。我用纸把它包起来收好，可过了一星期，等我打开那包——它已经不见了！哎，这类故事简直数不胜数。我能给二位讲上几百桩，桩桩都是这一个路数。"
+“它以一种最古怪的方式不见了。”上校解释道，“那东西看着很怪，有点像石棉，我送到当地的药剂师那儿去化验。可不知是那人风闻了它的来历，还是出于某种原因看不顺眼，反正他把它退了回来，说就他所能判断的而言，这东西既非动物、也非植物、又非矿物，他不愿和它再有任何瓜葛。我用纸把它包起来收好，可过了一星期，等我打开那包——它已经不见了！哎，这类故事简直数不胜数。我能给二位讲上几百桩，桩桩都是这一个路数。”
 
 ===Original===
 "And personal experiences of your own, Colonel Wragge?" asked John Silence earnestly, his manner showing the greatest possible interest and sympathy.
@@ -3406,11 +3406,11 @@ The soldier gave an almost imperceptible start. He looked distinctly uncomfortab
 His mouth closed with a snap. Dr. Silence, after waiting a little to see if he would add to his reply, did not seek to press him on the point.
 
 ===Chinese===
-"那么您本人的亲身经历呢，拉格上校？"约翰·寂静恳切地问，神情间流露着最大可能的兴致与同情。
+“那么您本人的亲身经历呢，拉格上校？”约翰·寂静恳切地问，神情间流露着最大可能的兴致与同情。
 
 这位军人几乎察觉不出地一震。他看上去分明很不自在。
 
-"我想，没有什么，"他慢吞吞地说，"没有什么——呃——是我愿意据以为凭的。我是说，没有什么是我或许有权讲出口的——至少眼下还没有。"
+“我想，没有什么，”他慢吞吞地说，“没有什么——呃——是我愿意据以为凭的。我是说，没有什么是我或许有权讲出口的——至少眼下还没有。”
 
 他啪地一下闭上了嘴。寂静医生等了一会儿，看他可还会再添上几句，见他不再开口，便也不去在这事上逼他。
 
@@ -3420,9 +3420,9 @@ His mouth closed with a snap. Dr. Silence, after waiting a little to see if he w
 "Most distressing and annoying, I can well believe," interposed the doctor.
 
 ===Chinese===
-"后来呢，"过了一会儿他又接上话头，仿佛想要不屑地说，却又不敢，"这种事便一直时断时续地闹到现在。当然了，这种神神叨叨的闲话，像野火一样地传开；人们开始在整个庄园上乱闯乱进，跑来看这片林子，搅得四邻不宁，烦不胜烦。挂出捕兽夹、弹簧枪的告示，反倒好像叫他们越发来劲；而且——二位想想，"他哼了一声，"本地竟有个什么'研究学会'，正儿八经地写信来，请求让他们的一位会员在林子里头过一夜！更大胆的蠢货，连信也不写来请示，直接就跑来从树上扒走一块块树皮，拿去给那些透视者看，那些透视者又凭空编出了一茬新的故事。这事简直没完没了。"
+“后来呢，”过了一会儿他又接上话头，仿佛想要不屑地说，却又不敢，“这种事便一直时断时续地闹到现在。当然了，这种神神叨叨的闲话，像野火一样地传开；人们开始在整个庄园上乱闯乱进，跑来看这片林子，搅得四邻不宁，烦不胜烦。挂出捕兽夹、弹簧枪的告示，反倒好像叫他们越发来劲；而且——二位想想，”他哼了一声，“本地竟有个什么‘研究学会’，正儿八经地写信来，请求让他们的一位会员在林子里头过一夜！更大胆的蠢货，连信也不写来请示，直接就跑来从树上扒走一块块树皮，拿去给那些透视者看，那些透视者又凭空编出了一茬新的故事。这事简直没完没了。”
 
-"我可以想见，那是又头疼、又气人。"医生插话道。
+“我可以想见，那是又头疼、又气人。”医生插话道。
 
 ===Original===
 "Then suddenly, the phenomena ceased as mysteriously as they had begun, and the interest flagged. The tales stopped. People got interested in something else. It all seemed to die out. This was last July. I can tell you exactly, for I've kept a diary more or less of what happened."
@@ -3438,17 +3438,17 @@ His mouth closed with a snap. Dr. Silence, after waiting a little to see if he w
 "It's only that you are thinking very vividly," the doctor said quietly, "and your thoughts form pictures in my mind before you utter them. It's merely a little elementary thought-reading."
 
 ===Chinese===
-"后来忽然之间，这些怪事又像它们开初时那样，莫名其妙地止住了，众人的兴致也就淡了。那些传说没了。大伙儿又对别的事起了兴头。这事似乎整个地销声匿迹了。那是去年七月的事。我能把日子说得分毫不差，因为发生的事，我多多少少都记了日记。"
+“后来忽然之间，这些怪事又像它们开初时那样，莫名其妙地止住了，众人的兴致也就淡了。那些传说没了。大伙儿又对别的事起了兴头。这事似乎整个地销声匿迹了。那是去年七月的事。我能把日子说得分毫不差，因为发生的事，我多多少少都记了日记。”
 
-"啊！"
+“啊！”
 
-"可如今，就在前不久，过去这三个礼拜里头，这一切又猛地卷土重来——可以说是带着一种暴烈的攻势，又起来了。这事当真已经叫人忍无可忍。诸位可以想见这意味着什么、里头的光景又大体如何——我且说一句：连搬走这个念头，我都动过了。"
+“可如今，就在前不久，过去这三个礼拜里头，这一切又猛地卷土重来——可以说是带着一种暴烈的攻势，又起来了。这事当真已经叫人忍无可忍。诸位可以想见这意味着什么、里头的光景又大体如何——我且说一句：连搬走这个念头，我都动过了。”
 
-"纵火？"寂静医生半压着嗓音猜测道，可也并没有压得低到拉格上校听不见的地步。
+“纵火？”寂静医生半压着嗓音猜测道，可也并没有压得低到拉格上校听不见的地步。
 
-"老天爷，先生，您简直是把我要说的话都给说走了！"那惊愕的汉子叫起来，目光从医生跳到我、又从我跳到医生，一面把口袋里的钱币摇得哗哗响，仿佛我那位朋友这种神机妙算的来由，能在那里面找出个解释似的。
+“老天爷，先生，您简直是把我要说的话都给说走了！”那惊愕的汉子叫起来，目光从医生跳到我、又从我跳到医生，一面把口袋里的钱币摇得哗哗响，仿佛我那位朋友这种神机妙算的来由，能在那里面找出个解释似的。
 
-"这不过是因为，您的念头动得格外鲜活，"医生平静地说，"而您的念头，在您还没出口之前，便已在我的脑子里成形为画面了。这不过是一点点最初级的思想传感罢了。"
+“这不过是因为，您的念头动得格外鲜活，”医生平静地说，“而您的念头，在您还没出口之前，便已在我的脑子里成形为画面了。这不过是一点点最初级的思想传感罢了。”
 
 ===Original===
 His intention, I saw, was not to perplex the good man, but to impress him with his powers so as to ensure obedience later.
@@ -3460,9 +3460,9 @@ His intention, I saw, was not to perplex the good man, but to impress him with h
 ===Chinese===
 我看得出，他的用意并非为难这位老实人，而是要显一显自己的能耐给他看，好保得日后他言听计从。
 
-"老天！我竟一点都没想到——"他这句话没说完，便又陡然地一头扎回了他的叙述里。
+“老天！我竟一点都没想到——”他这句话没说完，便又陡然地一头扎回了他的叙述里。
 
-"我自己什么也没瞧见，我得承认；可几位各自独立的目击者所讲的故事，都说有光线，像一道道细细的火流，在林子里移动，有时还会射出来——恰恰就像火焰可能射出来那样——朝这宅子的方向。就在那儿，"他用一根粗手指点着地图，嗓门陡地提高，把我吓了一跳，"在那片林地西侧的边沿、贴上宅子后头那片下层草坪尽头的地方——在那儿，它和那些黑黢黢的斑块接上了，那些斑块是月桂树丛，一路延伸到后院——那些光，就是在那儿被看见的。它们从林子掠到树丛里，就这么一路抵达了宅子本身。有一个汉子形容它们，说像无声的火箭，快如闪电，亮得刺眼。"
+“我自己什么也没瞧见，我得承认；可几位各自独立的目击者所讲的故事，都说有光线，像一道道细细的火流，在林子里移动，有时还会射出来——恰恰就像火焰可能射出来那样——朝这宅子的方向。就在那儿，”他用一根粗手指点着地图，嗓门陡地提高，把我吓了一跳，“在那片林地西侧的边沿、贴上宅子后头那片下层草坪尽头的地方——在那儿，它和那些黑黢黢的斑块接上了，那些斑块是月桂树丛，一路延伸到后院——那些光，就是在那儿被看见的。它们从林子掠到树丛里，就这么一路抵达了宅子本身。有一个汉子形容它们，说像无声的火箭，快如闪电，亮得刺眼。”
 
 ===Original===
 "And this evidence you spoke of?"
@@ -3474,13 +3474,13 @@ His intention, I saw, was not to perplex the good man, but to impress him with h
 "Scorched—yes," repeated the Colonel, failing to catch the rest of the sentence in his excitement.
 
 ===Chinese===
-"那您所说的证据呢？"
+“那您所说的证据呢？”
 
-"它们当真触到了宅子的外墙。它们在墙上留下了焦痕——是另一头洗衣房那座建筑的墙。明天二位自会看见。"他指着地图标出那个位置，然后直起身，目光灼灼地扫视四周，仿佛刚刚说了一句没人会信的话，正等着人来反驳。
+“它们当真触到了宅子的外墙。它们在墙上留下了焦痕——是另一头洗衣房那座建筑的墙。明天二位自会看见。”他指着地图标出那个位置，然后直起身，目光灼灼地扫视四周，仿佛刚刚说了一句没人会信的话，正等着人来反驳。
 
-"焦痕——正像那两张脸。"医生喃喃道，意味深长地望了我一眼。
+“焦痕——正像那两张脸。”医生喃喃道，意味深长地望了我一眼。
 
-"焦痕——是。"上校重复道，因激动没听清这句话的后半截。
+“焦痕——是。”上校重复道，因激动没听清这句话的后半截。
 
 ===Original===
 There was a prolonged silence in the room, in which I heard the gurgling of the oil in the lamp and the click of the coals and the heavy breathing of our host. The most unwelcome sensations were creeping about my spine, and I wondered whether my companion would scorn me utterly if I asked to sleep on the sofa in his room. It was eleven o'clock, I saw by the clock on the mantelpiece. We had crossed the dividing line and were now well in the movement of the adventure. The fight between my interest and my dread became acute. But, even if turning back had been possible, I think the interest would have easily gained the day.
@@ -3496,11 +3496,11 @@ He left the sentence unfinished, and looked down at the floor with an expression
 ===Chinese===
 屋里落下一阵长久的沉默，在那沉默里，我听见灯里油在咕嘟咕嘟地响，听见煤块剥剥地裂，听见我们主人沉重的呼吸。一股股最不受欢迎的感觉，正沿着我的脊骨爬来爬去；我暗自揣度，要是我开口求医生、让我睡到他屋里的沙发上去，他会不会彻底地瞧不起我。壁炉架上的钟告诉我，已是十一点了。我们已经越过了那条分水岭，此刻正稳稳地走在历险的浪头里。兴趣与恐惧之间的那场较量，变得炽烈起来。可即便回头还来得及，我想，兴趣也一定会轻而易举地占得上风。
 
-"我当然也有对头，"过了一会儿，我听见上校粗砺的嗓音打破了那阵停顿，"也辞退过一些仆人——"
+“我当然也有对头，”过了一会儿，我听见上校粗砺的嗓音打破了那阵停顿，“也辞退过一些仆人——”
 
-"不是那么回事。"约翰·寂静简短地插话。
+“不是那么回事。”约翰·寂静简短地插话。
 
-"您这么认为？在某种意义上，我反倒松了口气，可话又说回来——总有些东西，是可以正面交锋、可以对付的——"
+“您这么认为？在某种意义上，我反倒松了口气，可话又说回来——总有些东西，是可以正面交锋、可以对付的——”
 
 他这句话没说完，便低头望着地板，一脸冷峻的严厉，那一闪而过的神情泄露了他的性情。这个以打仗为业的人，深恶痛绝地讨厌一个他看不见、又无从近身搏斗的敌人。过了一会儿，他挪了过来，在我们两人中间的那张椅子上坐下。一声近似叹息的气息，从他唇间溜了出来。寂静医生一言未发。
 
@@ -3510,7 +3510,7 @@ He left the sentence unfinished, and looked down at the floor with an expression
 There came then an interval in the conversation that was very significant. It did not seem a real pause, or the silence real silence, for both men continued to think so rapidly and strongly that one almost imagined their thoughts clothed themselves in words in the air of the room. I was more than a little keyed up with the strange excitement of all I had heard, but what stimulated my nerves more than anything else was the obvious fact that the doctor was clearly upon the trail of discovery. In his mind at that moment, I believe, he had already solved the nature of this perplexing psychical problem. His face was like a mask, and he employed the absolute minimum of gesture and words. All his energies were directed inwards, and by those incalculable methods and processes he had mastered with such infinite patience and study, I felt sure he was already in touch with the forces behind these singular phenomena and laying his deep plans for bringing them into the open, and then effectively dealing with them.
 
 ===Chinese===
-"当然，家妹只要做得到，是被蒙在鼓里的，这一切都不让她知道。"他语无伦次地说，像是自言自语，"可她纵然知道了，也会找出些实打实的解释来。我只盼我自己也能找到。我确信，它们是存在的。"
+“当然，家妹只要做得到，是被蒙在鼓里的，这一切都不让她知道。”他语无伦次地说，像是自言自语，“可她纵然知道了，也会找出些实打实的解释来。我只盼我自己也能找到。我确信，它们是存在的。”
 
 接下来，谈话里出现了一段很有意味的间隔。它并不像是一次真正的停顿，那段沉默也并非真正的沉默，因为两个人都在飞快地、强有力地思索着，叫人几乎以为他们的念头，已在这屋子的空气里化作了字句。我所听见的这一切，那古怪的兴奋已把我撩拨得颇为亢奋；可撩拨我神经最甚的，是医生显然已经踏上发现之路这一明摆着的事实。我相信，在那一刻，他心里早已把这桩棘手的心灵难题的本质解开了。他那张脸如同一副面具，举手投足、只字片语，都被他压到了最低限度。他全部的精力都向内收拢；而凭借那些他以无穷耐性与钻研才驾驭的、深不可测的法门与进程，我敢肯定，他早已与这些怪象背后的力量接上了头，正在那儿布下他的深谋远虑，要把它们引出暗处，再有效地加以收拾。
 
@@ -3532,13 +3532,13 @@ Dr. Silence looked up sympathetically.
 
 寂静医生同情地抬起眼。
 
-"您自己的亲身经历，对我最有帮助。"他平静地说。
+“您自己的亲身经历，对我最有帮助。”他平静地说。
 
-"实情是这样，"上校说，嗓音压得很低，"过去这一个礼拜，宅子本身也走起水来了。先后三回——而且，三回都——在家妹的房里。"
+“实情是这样，”上校说，嗓音压得很低，“过去这一个礼拜，宅子本身也走起水来了。先后三回——而且，三回都——在家妹的房里。”
 
-"嗯。"医生应道，仿佛这正是他一直等着听到的话。
+“嗯。”医生应道，仿佛这正是他一直等着听到的话。
 
-"全都没法解释——三回都是。"对方又添了一句，然后坐了下来。我开始多少明白了他之所以激动的缘由。他终于意识到，自己一向死守的那套"自然"解释，正变得站不住脚，而他恨透了这一点。这叫他恼火。
+“全都没法解释——三回都是。”对方又添了一句，然后坐了下来。我开始多少明白了他之所以激动的缘由。他终于意识到，自己一向死守的那套“自然”解释，正变得站不住脚，而他恨透了这一点。这叫他恼火。
 
 ===Original===
 "Fortunately," he went on, "she was out each time and does not know. But I have made her sleep now in a room on the ground floor."
@@ -3550,13 +3550,13 @@ Dr. Silence looked up sympathetically.
 "It sounds foolish to say so," replied the soldier, after a moment's hesitation, "but I feel exactly as I have often felt on active service in my Indian campaigns: just as if the house and all in it were in a state of siege; as though a concealed enemy were encamped about us—in ambush somewhere." He uttered a soft nervous laugh. "As if the next sign of smoke would precipitate a panic—a dreadful panic."
 
 ===Chinese===
-"所幸，"他接着说，"每一回她都不在屋里，并不知情。可如今，我已让她睡到底楼的一间房里去了。"
+“所幸，”他接着说，“每一回她都不在屋里，并不知情。可如今，我已让她睡到底楼的一间房里去了。”
 
-"审慎的预防。"医生简短地说。他问了一两个问题。火是从窗帘起的——一回是窗户边，一回是床边。第三回，是女佣发现橱里有烟冒出来，一查，原来是挂在钩子上的拉格小姐的衣裳正在闷燃。医生凝神听着，却不置一词。
+“审慎的预防。”医生简短地说。他问了一两个问题。火是从窗帘起的——一回是窗户边，一回是床边。第三回，是女佣发现橱里有烟冒出来，一查，原来是挂在钩子上的拉格小姐的衣裳正在闷燃。医生凝神听着，却不置一词。
 
-"那么现在，您可不可以告诉我，"过了一会儿他说，"您自己对此的感觉——您总体的印象？"
+“那么现在，您可不可以告诉我，”过了一会儿他说，“您自己对此的感觉——您总体的印象？”
 
-"说来未免可笑，"那军人迟疑了片刻，答道，"可我的感觉，正像我当年在印度打仗、身处战事之中时常常感到的那样：就仿佛这座宅子、以及宅子里所有的一切，都处于被围困的状态；仿佛有一个隐蔽的敌人，正驻扎在我们四周——在某处理伏着。"他发出一声轻柔的、神经质的笑，"仿佛下一缕烟的征兆，便会引爆一场恐慌——一场骇人的恐慌。"
+“说来未免可笑，”那军人迟疑了片刻，答道，“可我的感觉，正像我当年在印度打仗、身处战事之中时常常感到的那样：就仿佛这座宅子、以及宅子里所有的一切，都处于被围困的状态；仿佛有一个隐蔽的敌人，正驻扎在我们四周——在某处埋伏着。”他发出一声轻柔的、神经质的笑，“仿佛下一缕烟的征兆，便会引爆一场恐慌——一场骇人的恐慌。”
 
 ===Original===
 The picture came before me of the night shadowing the house, and the twisted pine trees he had described crowding about it, concealing some powerful enemy; and, glancing at the resolute face and figure of the old soldier, forced at length to his confession, I understood something of all he had been through before he sought the assistance of John Silence.
@@ -3572,13 +3572,13 @@ Colonel Wragge gave an uncontrollable start, and his face for the first time sho
 ===Chinese===
 我心里浮现出一幅画面：夜色笼罩着宅子，他所描述的那些拧着长的松树，围拢在宅子四周，藏匿着某个强大的敌人；我又瞥了一眼这位老军人那张决绝的脸、那副决绝的身板——他到底是被逼着吐露了真情——我便多少明白了，在向约翰·寂静求援之前，他所经历过的一切。
 
-"而明天，要是我没弄错，正是满月。"医生忽然说，一面观察着对方脸上的反应，看他这句仿佛漫不经心的话会激起什么。
+“而明天，要是我没弄错，正是满月。”医生忽然说，一面观察着对方脸上的反应，看他这句仿佛漫不经心的话会激起什么。
 
 拉格上校控制不住地一震，脸上头一回浮起了无可置疑的苍白。
 
-"这究竟——？"他开口道，嘴唇哆嗦着。
+“这究竟——？”他开口道，嘴唇哆嗦着。
 
-"只不过是因为，这桩奇案，我已经开始看出些光亮来了，"对方平静地答道，"而且，倘若我的推断没错，那么每月月圆之时，这些怪象的活跃程度都该有所增强。"
+“只不过是因为，这桩奇案，我已经开始看出些光亮来了，”对方平静地答道，“而且，倘若我的推断没错，那么每月月圆之时，这些怪象的活跃程度都该有所增强。”
 
 ===Original===
 "I don't see the connection," Colonel Wragge answered almost savagely, "but I am bound to say my diary bears you out." He wore the most puzzled expression I have ever seen upon an honest face, but he abhorred this additional corroboration of an explanation that perplexed him.
@@ -3588,11 +3588,11 @@ Colonel Wragge gave an uncontrollable start, and his face for the first time sho
 "Why should you?" said the doctor, with his first laugh that evening. He got up and hung the map upon the wall again. "But I do—because these things are my special study—and let me add that I have yet to come across a problem that is not natural, and has not a natural explanation. It's merely a question of how much one knows—and admits."
 
 ===Chinese===
-"我看不出这里头的关联。"拉格上校几乎恶狠狠地答道，"可我不得不承认，我的日记，倒也证实了您的说法。"他脸上挂着那种我所见过的、一张诚实面孔上最困惑的神情；可他又深恶痛绝这一份、给那个叫他困惑的解释所作的额外佐证。
+“我看不出这里头的关联。”拉格上校几乎恶狠狠地答道，“可我不得不承认，我的日记，倒也证实了您的说法。”他脸上挂着那种我所见过的、一张诚实面孔上最困惑的神情；可他又深恶痛绝这一份、给那个叫他困惑的解释所作的额外佐证。
 
-"我承认，"他又说了一遍，"我实在看不出这里头的关联。"
+“我承认，”他又说了一遍，“我实在看不出这里头的关联。”
 
-"您又何必看得出来呢？"医生说，露出了那一晚的头一个笑。他站起身，把地图重新挂回墙上。"可我看得出来——因为这些东西，正是我专门研习的学问——我还要补一句：我至今还没遇见过一桩不自然、或者没有一个自然解释的难题。那不过是一个人知道多少——又肯承认多少——的问题罢了。"
+“您又何必看得出来呢？”医生说，露出了那一晚的头一个笑。他站起身，把地图重新挂回墙上。“可我看得出来——因为这些东西，正是我专门研习的学问——我还要补一句：我至今还没遇见过一桩不自然、或者没有一个自然解释的难题。那不过是一个人知道多少——又肯承认多少——的问题罢了。”
 
 ===Original===
 Colonel Wragge eyed him with a new and curious respect in his face. But his feelings were soothed. Moreover, the doctor's laugh and change of manner came as a relief to all, and broke the spell of grave suspense that had held us so long. We all rose and stretched our limbs, and took little walks about the room.
@@ -3604,7 +3604,7 @@ The end was abrupt, yet natural, for there was nothing more to say, and neither 
 ===Chinese===
 拉格上校打量着他，脸上添了一种新的、好奇的敬意。可他的心绪已被抚平。况且，医生的这一笑、这一变脸，对众人都是一种宽慰，打破了长久以来攫住我们的那种凝重悬念的咒缚。我们都站起身，伸展四肢，在屋里来回走了几小圈。
 
-"寂静医生，要是您允许我这么说的话，您能在这儿，我很高兴，"他朴实地说道，"实在是非常高兴。那么现在，我怕是我让二位熬得太久了，"他瞥了我一眼，把我也算上，"二位想必累了，也该就寝了。该讲的，我都讲完了，"他又说，"明天，二位尽可放手去做，采取任何二位认为必要的步骤。"
+“寂静医生，要是您允许我这么说的话，您能在这儿，我很高兴，”他朴实地说道，“实在是非常高兴。那么现在，我怕是我让二位熬得太久了，”他瞥了我一眼，把我也算上，“二位想必累了，也该就寝了。该讲的，我都讲完了，”他又说，“明天，二位尽可放手去做，采取任何二位认为必要的步骤。”
 
 这个收尾来得突兀，却也自然，因为再没什么可说的了，而这两人中的任何一个，都不是为说话而说话的人。
 
@@ -3624,9 +3624,9 @@ He wished us pleasant dreams and disappeared down the passage into his room, sha
 
 主人到我们房里来了一趟，看看我们什么都不缺。他指了指窗边放着的一盘粗绳，那绳子靠一枚铁环固定在墙上。看得出，这是新近才装上去的。
 
-"我想，我们用不着它。"寂静医生微笑着说。
+“我想，我们用不着它。”寂静医生微笑着说。
 
-"但愿用不着。"主人正色答道，"我就睡在楼梯口对面，离二位很近。"他悄声说，指了指自己的房门，"要是二位——要是二位夜里需要什么，便知道上哪儿去找我了。"
+“但愿用不着。”主人正色答道，“我就睡在楼梯口对面，离二位很近。”他悄声说，指了指自己的房门，“要是二位——要是二位夜里需要什么，便知道上哪儿去找我了。”
 
 他祝我们好梦，便顺着过道回自己的屋去了，一路上用那只筋骨粗壮的大手挡着穿堂风，护着烛火。
 
@@ -3646,15 +3646,15 @@ He looked disappointed, but not half as disappointed as I felt.
 ===Chinese===
 我正要走，约翰·寂静把我叫住了。
 
-"你知道这是怎么回事？"我问，那股兴奋，连我的疲惫都盖过去了。
+“你知道这是怎么回事？”我问，那股兴奋，连我的疲惫都盖过去了。
 
-"嗯，"他说，"我几乎可以肯定。你呢？"
+“嗯，”他说，“我几乎可以肯定。你呢？”
 
-"一点概念也没有。"
+“一点概念也没有。”
 
 他一脸失望，可还不及我的一半。
 
-"埃及，"他悄声说，"埃及！"
+“埃及，”他悄声说，“埃及！”
 ### II / II
 
 ===Original===
@@ -3687,7 +3687,7 @@ We found the dogs in the stable, and I recalled the deep baying of the night whe
 ===Chinese===
 可我们这位主人，对这亮闪闪的美景没多少兴致，也无意炫耀自家地界上的风光。他的心思另有所属，而且，就这一点而言，我们自己也一样。
 
-"那些荒凉的旷原和丘陵，连绵不断，走上几个钟头也走不到头，"他一挥手，说道，"而那一边，约莫四英里，"他朝另一个方向指了指，"便是 S—— 湾，一道长长的、沼泽般的海汊子，成千上万的海鸟栖居其上。宅子的另一面，便是那几片林地和松林了。我想，我们不妨先牵上狗，到我昨夜跟二位讲过的那片十二英亩林去看看。它就在近处。"
+“那些荒凉的旷原和丘陵，连绵不断，走上几个钟头也走不到头，”他一挥手，说道，“而那一边，约莫四英里，”他朝另一个方向指了指，“便是 S—— 湾，一道长长的、沼泽般的海汊子，成千上万的海鸟栖居其上。宅子的另一面，便是那几片林地和松林了。我想，我们不妨先牵上狗，到我昨夜跟二位讲过的那片十二英亩林去看看。它就在近处。”
 
 我们在马厩里寻见那几条狗，一条上好的寻血猎犬、两条大丹犬蹦出来迎我们，我这才想起夜里那一阵低沉的吠叫。我心想，这跟猎枪作伴，倒也是古怪的一群；我们一路穿过田野，这几头庞然大物在我们身旁奔跑跳跃，鼻子贴着地面。
 
@@ -3701,7 +3701,7 @@ Yet not all the crisp beauty of the morning seemed able to dispel the feelings o
 ===Chinese===
 话头稀少。约翰·寂静那张凝重的脸，并不鼓励人说话。他脸上挂着那种我再熟悉不过的神情——那一脸恳切的忧切，意味着他整个的人都深深沉浸其中、心无旁骛。害怕，我是从未见他害怕过；可焦虑，倒是常常有的——每见着都叫我动容——而此刻，他正焦虑着。
 
-"回来的路上，二位可以看看那座洗衣房。"拉格上校简短地说，因为他也觉着没什么可说的。"那样，便不至太引人注目。"
+“回来的路上，二位可以看看那座洗衣房。”拉格上校简短地说，因为他也觉着没什么可说的。“那样，便不至太引人注目。”
 
 然而，这个早晨那种清冽的美，似乎丝毫也驱不散那一股股不安的恐惧，反倒随着我们一路前行，越发浓重地向我们心头聚拢来。
 
@@ -3719,17 +3719,17 @@ His tone was absolutely final, and the Colonel acquiesced so politely that even 
 "Perfectly. I understand," rejoined the soldier, though with an expression of countenance that plainly contradicted his words. "Then I will wait here with the dogs; and we'll have a look at the laundry on our way home."
 
 ===Chinese===
-没过几分钟，一丛松树便把宅子遮得看不见了，我们发现自己已置身于一片生得密不透风的针叶林地的外围。拉格上校陡地停住，从口袋里摸出一份地图，又一次简而又简地讲解了它相对于宅子的方位。他比划着它是怎样一路延伸、几乎要贴到洗衣房那座建筑的墙根的——虽然此刻还看不见——又指了指他妹妹卧室的几扇窗户，那儿正是几回走水的地方。那间屋子此刻空着，正对着林子。然后，他紧张地四下里扫了一眼，把狗唤到脚边，提议我们进林地里头去，能查多细就查多细。他又说，那几条狗，也许还能劝着陪我们走上几步——他指了指它们缩在他脚边的样子——可他拿不准。"只怕是嗓门也好，鞭子也好，都弄不了多远，"他说，"我有数。"
+没过几分钟，一丛松树便把宅子遮得看不见了，我们发现自己已置身于一片生得密不透风的针叶林地的外围。拉格上校陡地停住，从口袋里摸出一份地图，又一次简而又简地讲解了它相对于宅子的方位。他比划着它是怎样一路延伸、几乎要贴到洗衣房那座建筑的墙根的——虽然此刻还看不见——又指了指他妹妹卧室的几扇窗户，那儿正是几回走水的地方。那间屋子此刻空着，正对着林子。然后，他紧张地四下里扫了一眼，把狗唤到脚边，提议我们进林地里头去，能查多细就查多细。他又说，那几条狗，也许还能劝着陪我们走上几步——他指了指它们缩在他脚边的样子——可他拿不准。“只怕是嗓门也好，鞭子也好，都弄不了多远，”他说，“我有数。”
 
-"您要是不反对的话，"寂静医生果断地答道，这几乎是他头一回开口，"这番查看，我们想自己进去——就哈伯德先生和我两个。这样最好。"
+“您要是不反对的话，”寂静医生果断地答道，这几乎是他头一回开口，“这番查看，我们想自己进去——就哈伯德先生和我两个。这样最好。”
 
 他这话音里毫无半点商量的余地，上校便也极其客气地应承了；哪怕是个远不及我这么敏感的人，也看得出他实实在在是松了口气。
 
-"您必然是有充分理由的。"他说。
+“您必然是有充分理由的。”他说。
 
-"不过是我想让自己的印象保持纯粹罢了。我正循着的那条微妙的线索，太容易被另一个带着强烈先入之见的心智的思绪之流所搅浑了。"
+“不过是我想让自己的印象保持纯粹罢了。我正循着的那条微妙的线索，太容易被另一个带着强烈先入之见的心智的思绪之流所搅浑了。”
 
-"完全理解。我明白。"这位军人接话道，可他脸上那副神情，却明明白白地驳斥了他的话。"那么我就在这儿带着狗等二位；回来的路上，咱们顺道看看那座洗衣房。"
+“完全理解。我明白。”这位军人接话道，可他脸上那副神情，却明明白白地驳斥了他的话。“那么我就在这儿带着狗等二位；回来的路上，咱们顺道看看那座洗衣房。”
 
 ===Original===
 I turned once to look back as we clambered over the low stone wall built by the late owner, and saw his straight, soldierly figure standing in the sunlit field watching us with a curiously intent look on his face. There was something to me incongruous, yet distinctly pathetic, in the man's efforts to meet all farfetched explanations of the mystery with contempt, and at the same time in his stolid, unswerving investigation of it all. He nodded at me and made a gesture of farewell with his hand. That picture of him, standing in the sunshine with his big dogs, steadily watching us, remains with me to this day.
@@ -3747,11 +3747,11 @@ Dr. Silence led the way in among the twisted trunks, planted closely together in
 
 寂静医生领头走进那些拧着长的树干之间，那些树密密匝匝地、一排挨一排地立着，我紧紧跟在他脚后。我们一走到看不见的地方，他便转过身，把枪靠在一棵大树的根上，我也照他的样做了。
 
-"我们多半用不着这些累赘的杀人家伙。"他说着，露出一抹转瞬即逝的微笑。
+“我们多半用不着这些累赘的杀人家伙。”他说着，露出一抹转瞬即逝的微笑。
 
-"那么，你对自己的线索很有把握了？"我立刻问，好奇得要炸开了，又怕泄露出来、惹他觉得我上不了台面。他那套法子，实在质朴之极，毫无半点戏剧腔。
+“那么，你对自己的线索很有把握了？”我立刻问，好奇得要炸开了，又怕泄露出来、惹他觉得我上不了台面。他那套法子，实在质朴之极，毫无半点戏剧腔。
 
-"我对自己的线索有把握。"他正色答道，"而且我想，我们来得正是时候。该知道的时候，你自会知道。眼下——你只管跟着、看着就是。还要稳稳地想着。你心智的支撑，会助我一臂之力。"
+“我对自己的线索有把握。”他正色答道，“而且我想，我们来得正是时候。该知道的时候，你自会知道。眼下——你只管跟着、看着就是。还要稳稳地想着。你心智的支撑，会助我一臂之力。”
 
 ===Original===
 His voice had that quiet mastery in it which leads men to face death with a sort of happiness and pride. I would have followed him anywhere at that moment. At the same time his words conveyed a sense of dread seriousness. I caught the thrill of his confidence; but also, in this broad light of day, I felt the measure of alarm that lay behind.
@@ -3771,17 +3771,17 @@ I answered truly that I thought I had seen a flash during a moment of wakefulnes
 ===Chinese===
 他的嗓音里，有一种沉静的、驾驭之力，正是这种力量，能引着人怀着某种幸福与骄傲去赴死。换作那一刻，叫我跟他上哪儿，我都肯。可与此同时，他的话又透着一股叫人胆寒的郑重。我染上了他那份信心的激越；可同样地，在这大白天里，我也觉出了那藏在其后的、那一份惊惶的分量。
 
-"你还是没有什么强烈的印象？"他问，"比方说，夜里没发生什么事？没什么鲜活的梦境？"
+“你还是没有什么强烈的印象？”他问，“比方说，夜里没发生什么事？没什么鲜活的梦境？”
 
 我察觉到，他在留神地等着我的回答。
 
-"我几乎睡了一个囫囵觉。你也知道，我累得不行，要不是那股子压迫人的热——"
+“我几乎睡了一个囫囵觉。你也知道，我累得不行，要不是那股子压迫人的热——”
 
-"好！这么说，你还是留意到那股热了。"这话他是说给自己听的，并不指望我回答。"还有那道闪电？"他又添一句，"那道晴空里冒出来的闪电——那一闪——*那个*你可留意到了？"
+“好！这么说，你还是留意到那股热了。”这话他是说给自己听的，并不指望我回答。“还有那道闪电？”他又添一句，“那道晴空里冒出来的闪电——那一闪——*那个*你可留意到了？”
 
 我如实回答，说我有那么一会儿醒着的时候，好像瞧见了一道闪光。他于是趁我还没往前走，把几桩事点拨给我留意。
 
-"你总还记得，火车上你把那封信贴在额头上时，那一阵温热的感觉；还有昨晚宅子里头总体的那股热，以及你方才提到的、夜里的热。你也听见了上校所讲的、这片林子里头、以及宅子本身出现的种种火光，还有二十年前他哥哥和那个猎场看守是怎么送命的事。"
+“你总还记得，火车上你把那封信贴在额头上时，那一阵温热的感觉；还有昨晚宅子里头总体的那股热，以及你方才提到的、夜里的热。你也听见了上校所讲的、这片林子里头、以及宅子本身出现的种种火光，还有二十年前他哥哥和那个猎场看守是怎么送命的事。”
 
 ===Original===
 I searched every corner of my mind and imagination for some inkling of his meaning, but was obliged to admit that I understood nothing so far.
@@ -3797,11 +3797,11 @@ He spoke with dramatic conviction, gazing hard at me as though to enforce his me
 ===Chinese===
 我在心智与想象的每一个角落里搜寻，想找出哪怕一星半点他话里的意思，却不得不承认，到目前为止，我什么都不明白。
 
-"不打紧，往后你会明白的。那么现在，"他又说，"我们把这林子走一遍，看看能找到什么。"
+“不打紧，往后你会明白的。那么现在，”他又说，“我们把这林子走一遍，看看能找到什么。”
 
 他这几句话，向我点破了他那套法子的一二。我们要保持心智警醒，但凡有一丝最微的念头掠过我们思路的那间画廊，都要彼此禀报一声。可就在我们动身之际，他又回过头来，给了我最后一句告诫。
 
-"还有，为了你自身的安全，"他恳切地说，"*现在*就想——而且，就此直到我们离开这地方为止，时刻都想——竭尽你所能去想象：你的周身被一层护住你的外壳包裹着。在心头描画你自己置身于一道护体的罩子之内，再用你所能唤起的最强烈的想象，把它一点点筑起来。把你全部的思绪与意志之力，都灌注到里头去。在这一整趟历险里头，你要鲜活地相信：这样一层由你的思绪、意志和想象筑起来的外壳，把你完完整整地裹在当中，没有任何东西能穿透它、伤到你。"
+“还有，为了你自身的安全，”他恳切地说，“*现在*就想——而且，就此直到我们离开这地方为止，时刻都想——竭尽你所能去想象：你的周身被一层护住你的外壳包裹着。在心头描画你自己置身于一道护体的罩子之内，再用你所能唤起的最强烈的想象，把它一点点筑起来。把你全部的思绪与意志之力，都灌注到里头去。在这一整趟历险里头，你要鲜活地相信：这样一层由你的思绪、意志和想象筑起来的外壳，把你完完整整地裹在当中，没有任何东西能穿透它、伤到你。”
 
 他说得极有戏剧性的笃定，目光灼灼地盯着我，仿佛要把自己这话钉进我心里；说罢，他便往前迈步，开始在那坑坑洼洼、一丛丛草墩子的地面上，择路走进林子。与此同时，深知他这副方子的灵验，我便尽力照办了。
 
@@ -3811,7 +3811,7 @@ The trees at once closed about us like the night. Their branches met overhead in
 Here and there the sunlight shot in with vivid spots of white light, dazzling the sight, but only making the surrounding gloom deeper by contrast. And on two occasions we passed dark circular places in the grass where fires had eaten their mark and left a ring of ashes. Dr. Silence pointed to them, but without comment and without pausing, and the sight of them woke in me a singular realisation of the dread that lay so far only just out of sight in this adventure.
 
 ===Chinese===
-树木立时便像夜色一样把我们合拢起来。它们的枝桠在头顶交织成一道连绵的乱网，树干一棵棵地朝我们逼拢过来，带刺的灌木丛一丛浓似一丛。我们的裤腿被刮破了，手被划伤了，眼里落满了细细的尘屑，叫人格外难以躲开那一张黏人的、带刺的枝条与藤蔓的网。粗硬的白草，像绳子一样缠住我们的脚，东一丛西一丛地长着。它覆在一簇簇泥炭般的草墩子上，那草墩子像一颗颗人头似的撅出地面，披着怪诞的装扮，顶着枯死的发生一般的冠毛，从地底下朝我们戳上来。我们在其间跌跌撞撞、踉踉跄跄。这路实在难走，我也完全想见，到了夜里根本无从觅路。只要能办到，我们便从一个草墩跳到另一个草墩，那情形，就仿佛我们在一片战场的人头之间跳跃，又仿佛这枯死白草底下，藏着一只只在我们经过时转过来盯着我们瞧的眼睛。
+树木立时便像夜色一样把我们合拢起来。它们的枝桠在头顶交织成一道连绵的乱网，树干一棵棵地朝我们逼拢过来，带刺的灌木丛一丛浓似一丛。我们的裤腿被刮破了，手被划伤了，眼里落满了细细的尘屑，叫人格外难以躲开那一张黏人的、带刺的枝条与藤蔓的网。粗硬的白草，像绳子一样缠住我们的脚，东一丛西一丛地长着。它覆在一簇簇泥炭般的草墩子上，那草墩子像一颗颗人头似的撅出地面，披着怪诞的装扮，顶着枯死的发丝一般的冠毛，从地底下朝我们戳上来。我们在其间跌跌撞撞、踉踉跄跄。这路实在难走，我也完全想见，到了夜里根本无从觅路。只要能办到，我们便从一个草墩跳到另一个草墩，那情形，就仿佛我们在一片战场的人头之间跳跃，又仿佛这枯死白草底下，藏着一只只在我们经过时转过来盯着我们瞧的眼睛。
 
 这里那里，阳光带着一处处鲜亮的光斑射进来，炫人眼目，却只是把四周的幽暗衬得越发深沉。有两次，我们经过草地上一些暗色的圆形地方，那是火啃出了自己的印记、留下一圈灰烬的所在。寂静医生朝它们指了指，却不置一词，也不停步；而瞧见它们，叫我格外真切地意识到，这一趟历险里头，迄今一直只在视野之外的那一份惊恐。
 
@@ -3839,9 +3839,9 @@ A thin, almost imperceptible column of blue smoke was rising among the trees som
 ===Chinese===
 我想着，这一圈粗砺的史前巨石，或许曾见证过怎样的仪式与献祭，便抬起头，带着一个不曾出口的疑问，望进同伴的脸里。可他读懂了我的心思，摇了摇头。
 
-"我们这桩谜案，与这些死去的符号无关，"他说，"倒是与某种或许更为古老、且完完全全属于另一个国度的东西有关。"
+“我们这桩谜案，与这些死去的符号无关，”他说，“倒是与某种或许更为古老、且完完全全属于另一个国度的东西有关。”
 
-"埃及？"我半压着嗓音说，茫然不解，却又想起他在我卧室里说过的话。
+“埃及？”我半压着嗓音说，茫然不解，却又想起他在我卧室里说过的话。
 
 他点了点头。我心里依旧在扑腾，可他似乎正全神贯注，此刻也不是问话的时候；于是，当他的话仍在我脑子里不着边际地打转时，我便打量起眼前的景象来，庆幸有这空当能喘口气、也找回几分镇定。可我还没来得及留意身边许多松树那拧着、扭着的身形，寂静医生便俯下身，碰了碰我的肩。他朝坡下一指。而我在他眼里瞧见的那一道光，立时把我全身上下每一根神经，都绷到了极点。
 
@@ -3855,7 +3855,7 @@ He rose at once and moved swiftly down the slope towards the smoke, and I follow
 As we drew nearer his pace slackened. Then he stopped and pointed, and I saw a small circle of burnt grass upon the ground. The tussocks were blackened and smouldering, and from the centre rose this line of smoke, pale, blue, steady. Then I noticed a movement of the atmosphere beside us, as if the warm air were rising and the cooler air rushing in to take its place: a little centre of wind in the stillness. Overhead the boughs stirred and trembled where the smoke disappeared. Otherwise, not a tree sighed, not a sound made itself heard. The wood was still as a graveyard. A horrible idea came to me that the course of nature was about to change without warning, had changed a little already, that the sky would drop, or the surface of the earth crash inwards like a broken bubble. Something, certainly, reached up to the citadel of my reason, causing its throne to shake.
 
 ===Chinese===
-"护住你自己！把你的外壳想得牢牢的，"医生厉声悄语，"紧紧跟着我。"
+“护住你自己！把你的外壳想得牢牢的，”医生厉声悄语，“紧紧跟着我。”
 
 他立时起身，飞快地朝那烟、朝坡下走去，我紧紧跟上，唯恐被独自留下。我听见我们的脚步踩在松针上，发出轻柔的咯吱声。越过他的肩头，我盯着那一缕蓝色的细烟，一眼也不挪开。那一缕烟，像一管笔似的，在幽暗的树木之间一笔一笔地往上描——我简直不知该如何形容，它在我心头激起的那种说不清道不明的恐惧。而随着我们走近，那股越来越浓的热，简直叫人咋舌。那就像正朝着一团灼热却又看不见的火走去。
 
@@ -3913,13 +3913,13 @@ Dr. Silence turned and shot a glance at me that made me think of lightning. I be
 The alarm in his voice quite terrified me. Without a false step I dashed round the slippery banks and dived again at his heels into the sea of bushes and tree trunks. We were now in the thick of the very dense belt that ran around the outer edge of the plantation, and the field was near; yet so dark was the tangle that it was some time before the first shafts of white sunlight became visible. The doctor now ran in zigzags. He was following something that dodged and doubled quite wonderfully, yet had begun, I fancied, to move more slowly than before.
 
 ===Chinese===
-"看着！"我赶上去时，他喊道，"它要穿过去啦。它非得露出马脚不可。水是它的天敌，咱们就能看清它的方向了。"
+“看着！”我赶上去时，他喊道，“它要穿过去啦。它非得露出马脚不可。水是它的天敌，咱们就能看清它的方向了。”
 
 就在他说话的当口，一道细细的、像水蜘蛛的痕迹似的线，飞快地掠过了那亮闪闪的水面；上头的空气里，飘着一缕近乎虚幻的蒸汽；紧接着，我便闻到了一股烧焦的气味。
 
 寂静医生转过头，朝我射来一道目光，那目光叫我联想起闪电。我整个人开始打起战来。
 
-"快！"他激动地喊，"再追上去！咱们得绕过去。它朝宅子去了！"
+“快！”他激动地喊，“再追上去！咱们得绕过去。它朝宅子去了！”
 
 他话音里那股惊惶，简直把我吓坏了。我一步不乱地绕过滑腻的塘沿，又一头扎进他脚后那片灌木与树干的海洋里。此刻我们正身处林地外围那一圈最密的林带正中央，田野近在咫尺；可那乱作一团的枝蔓实在太幽暗，过了好一阵子，第一束束白色的阳光才透得进来。医生这会儿跑起了之字形。他追着的那东西，闪转腾挪得实在精妙，可我觉得，它已开始比先前走得慢了些。
 
@@ -3935,15 +3935,15 @@ I saw the Colonel standing in the field with his dogs where we had left him. He 
 "We shall lose the trail in the light," I heard him cry as he ran. "But quick! We may yet get there in time!"
 
 ===Chinese===
-"快！"他喊，"一到光天化日之下，咱们就要跟丢它了！"
+“快！”他喊，“一到光天化日之下，咱们就要跟丢它了！”
 
 我仍旧什么也看不见，什么也听不见，抓不着半点踪迹的影子；可这个人，被某种内里的、仿佛万无一失的灵觉牵引着，从不走错一个弯；至于他怎能没有一头撞在树上，至今对我仍是一个谜。然后，猛地一冲，我们便到了林子的边沿，眼前是一片洒满明亮阳光的空旷田野。
 
-"太迟了！"我听见他叫，话音里带着一抹痛苦，"它出去了——老天爷，它朝宅子去了！"
+“太迟了！”我听见他叫，话音里带着一抹痛苦，“它出去了——老天爷，它朝宅子去了！”
 
 我看见上校带着他的狗，站在田野里我们离开他时的那个位置。他正弯着腰，朝他听见我们奔跑声的林子里张望，随即像一根松开的弯鞭子似的直起了身。约翰·寂静从他身旁一掠而过，喊着让他跟上。
 
-"一到光里，咱们就要跟丢踪迹了，"我听见他一边跑一边喊，"可是快！咱们也许还来得及赶到！"
+“一到光里，咱们就要跟丢踪迹了，”我听见他一边跑一边喊，“可是快！咱们也许还来得及赶到！”
 
 ===Original===
 That wild rush across the open field, with the dogs at our heels, leaping and barking, and the elderly Colonel behind us running as though for his life, shall I ever forget it? Though I had only vague ideas of the meaning of it all, I put my best foot forward, and, being the youngest of the three, I reached the house an easy first. I drew up, panting, and turned to wait for the others. But, as I turned, something moving a little distance away caught my eye, and in that moment I swear I experienced the most overwhelming and singular shock of surprise and terror I have ever known, or can conceive as possible.
@@ -3971,11 +3971,11 @@ But the nightmare horror of it all reached the breaking point a few minutes late
 ===Chinese===
 紧跟着她脚跟的，是那个吓坏了的看护，她比老太太更镇定些，也还能开口说话——老太太是一句话也说不出来了——可她那张脸，即便不是同样恐惧，也几乎一样地骇人。
 
-"我们正在阳光底下的灌木丛边上，"——她气喘吁吁、又哭又叫地回答拉格上校那心慌意乱的追问——"我正照常推着轮椅呢，她忽然尖叫一声，跳了起来——我也说不很清——我吓得太厉害，没看清——老天爷呀！她整个人从轮椅上蹦了出去——*然后跑了起来*！林子那边刮过来一股热风，她就捂住脸，跳了起来。她一点声响也没出——她没有叫，也没有出一点声。她就是跑。"
+“我们正在阳光底下的灌木丛边上，”——她气喘吁吁、又哭又叫地回答拉格上校那心慌意乱的追问——“我正照常推着轮椅呢，她忽然尖叫一声，跳了起来——我也说不很清——我吓得太厉害，没看清——老天爷呀！她整个人从轮椅上蹦了出去——*然后跑了起来*！林子那边刮过来一股热风，她就捂住脸，跳了起来。她一点声响也没出——她没有叫，也没有出一点声。她就是跑。”
 
 可这一切那噩梦般的恐怖，在几分钟之后便到达了崩溃的临界点；那时我还站在大厅里，一时之间说不出话、也动弹不得；因为，正当医生、上校和看护三人在楼梯半道，搀着那位快要昏厥的女人、要把她送回她房里那点清静里去，三个人挤作一团黑影之际，我身后响起了一个嗓音，我回头一看，是管家，他满脸淌着汗，一双眼睛几乎要从眼眶里瞪出来。
 
-"洗衣房走水啦！"他喊，"洗衣房那座屋子着起来啦！"
+“洗衣房走水啦！”他喊，“洗衣房那座屋子着起来啦！”
 
 ===Original===
 I remember his odd expression "a-caught," and wanting to laugh, but finding my face rigid and inflexible.
@@ -3987,9 +3987,9 @@ And then the group on the stairs scattered as at the sound of a shot, and the Co
 We were out across the front lawn in a moment and round the corner of the house, the Colonel leading, Silence and I at his heels, and the portly butler puffing some distance in the rear, getting more and more mixed in his addresses to God and the devil; and the moment we passed the stables and came into view of the laundry building, we saw a wicked-looking volume of smoke pouring out of the narrow windows, and the frightened women-servants and grooms running hither and thither, calling aloud as they ran.
 
 ===Chinese===
-我记得他那句古怪的措辞"着起来啦"，记得自己想笑，却发觉自己的脸僵着，纹丝不动。
+我记得他那句古怪的措辞“着起来啦”，记得自己想笑，却发觉自己的脸僵着，纹丝不动。
 
-"魔鬼又出来作祟啦，老天爷作证！"他用一个被恐惧逼得又细又尖的嗓音喊道，一圈一圈地团团乱转。
+“魔鬼又出来作祟啦，老天爷作证！”他用一个被恐惧逼得又细又尖的嗓音喊道，一圈一圈地团团乱转。
 
 紧接着，楼梯上那一团人便像听见一声枪响似的散开了，上校和寂静医生三步并作两步地冲了下来，把受惊的拉格小姐留给她的看护独自照料。
 
@@ -4007,11 +4007,11 @@ And, true enough, there was no fire. The interior was thick with smoke, but it s
 ===Chinese===
 主人一现身，秩序立时便恢复了；这位退伍军人，思考或许不甚灵光，却是个说到做到的行动派，一上来便把局面稳稳地攥在了手里。他像一个严厉的教官那样发号施令，几乎还没等我回过神来，一桶桶水已流水般地送到了现场，一队男女已在屋子与马厩的水泵之间排成了一行。
 
-"进里头去，"我听见约翰·寂静喊道，上校跟着他冲进门里，而我紧跟在他们脚后，恰好来得及听见他又补了一句："烟才是最要命的。我看，火还没起来。"
+“进里头去，”我听见约翰·寂静喊道，上校跟着他冲进门里，而我紧跟在他们脚后，恰好来得及听见他又补了一句：“烟才是最要命的。我看，火还没起来。”
 
 果不其然，并没有火。屋里头浓烟弥漫，但很快便散去了，地板和墙壁上一桶水也没用上。空气叫人窒息，热度骇人。
 
-"这里头能烧的东西少得可怜；全是石头。"上校咳着喊道。可医生正指着那口供洗衣用的大锅的木盖子，我们看见那盖子正在闷燃、已被烧焦。我们往上面洒了半桶水，周围的砖头便嘶嘶作响、咝咝冒泡，腾起一团团的蒸汽。这蒸汽连同其余的烟，一起从敞开的门窗涌了出去；我们三个就站在那砖地上，盯着那个地方，各以各的方式在心里纳闷：以自然之理的名义，这地方究竟是怎么着起来、又怎么冒起烟来的。三个人都不作声——我，是纯粹出于无能与昏头转向；上校，是出于那种直面一切却寡言少语的、沉静的胆气；而约翰·寂静，则是出于正全神贯注地与这一深刻难题的最新一次显现角力，那需要的是凝神苦思，而非任何言语。
+“这里头能烧的东西少得可怜；全是石头。”上校咳着喊道。可医生正指着那口供洗衣用的大锅的木盖子，我们看见那盖子正在闷燃、已被烧焦。我们往上面洒了半桶水，周围的砖头便嘶嘶作响、咝咝冒泡，腾起一团团的蒸汽。这蒸汽连同其余的烟，一起从敞开的门窗涌了出去；我们三个就站在那砖地上，盯着那个地方，各以各的方式在心里纳闷：以自然之理的名义，这地方究竟是怎么着起来、又怎么冒起烟来的。三个人都不作声——我，是纯粹出于无能与昏头转向；上校，是出于那种直面一切却寡言少语的、沉静的胆气；而约翰·寂静，则是出于正全神贯注地与这一深刻难题的最新一次显现角力，那需要的是凝神苦思，而非任何言语。
 
 ===Original===
 There was really nothing to say. The facts were indisputable.
@@ -4028,7 +4028,7 @@ Then Dr. Silence turned and looked at me. The absolute control he possessed, not
 ===Chinese===
 拉格上校头一个开了口。
 
-"我妹妹。"他简短地说，便动身走了。在院子里，我听见他用一种极其就事论事的口气，把那些吓坏了的仆人打发去各干各的活，还把某个人狠狠训了一顿，怪他生了那么大一炉火、让烟道过热；对那人结结巴巴地分辩说这儿已经好几天没生过火了，他却充耳不闻。随后，他又派一个马夫骑马去请当地的医生。
+“我妹妹。”他简短地说，便动身走了。在院子里，我听见他用一种极其就事论事的口气，把那些吓坏了的仆人打发去各干各的活，还把某个人狠狠训了一顿，怪他生了那么大一炉火、让烟道过热；对那人结结巴巴地分辩说这儿已经好几天没生过火了，他却充耳不闻。随后，他又派一个马夫骑马去请当地的医生。
 
 接着，寂静医生转过身来，望着我。他那种绝对的自制——不仅是对情绪的外在表露的控制，诸如手势、脸色、眼里的光等等；而且，正如我深知的那样，是对情绪在心头降生之初的控制，是他随时随地都能摆出的、一副死者那样的、面具般的脸——使得人在任何一个特定的瞬间，都极难窥见他内里究竟在动着什么念头。可这一回，当他转过身来望着我时，他脸上并没有那副斯芬克斯般的神情，倒是一张锐利的、凯旋的脸——一个刚刚解开了一道凶险而繁复的难题、并已望见通向一场干脆胜利之路的人的脸。
 
@@ -4044,15 +4044,15 @@ I could only stare stupidly and remain silent. He glanced down at the charred ca
 "It's a fire elemental," repeated Dr. Silence more calmly, but with a note of triumph in his voice he could not keep out, "and a fire elemental enraged."
 
 ===Chinese===
-"*现在*你猜到了吗？"他平静地问，仿佛这是世上最简单的一件事，仿佛一无所知根本就不可能。
+“*现在*你猜到了吗？”他平静地问，仿佛这是世上最简单的一件事，仿佛一无所知根本就不可能。
 
 我只能傻乎乎地瞪着他，说不出话来。他低头瞥了一眼烧焦的锅盖，又用手指在空中画了一个图形。可我也许太激动，也许太挫败，又也许仍旧太恍惚，看不清他画的究竟是什么图形，也领会不了他要传达的意思。我只能继续瞪着，困惑地摇着我那颗脑袋。
 
-"一个火元素灵（fire elemental），"他喊，"一个最强大、最凶恶的火元素灵——"
+“一个火元素灵（fire elemental），”他喊，“一个最强大、最凶恶的火元素灵——”
 
-"一个什么？"我们身后响起了拉格上校的雷霆之声，他刚巧折了回来，听见了这话。
+“一个什么？”我们身后响起了拉格上校的雷霆之声，他刚巧折了回来，听见了这话。
 
-"是一个火元素灵。"寂静医生较为平静地重复道，可话音里那一抹他怎么也压不住的凯旋之意，"一个被激怒的火元素灵。"
+“是一个火元素灵。”寂静医生较为平静地重复道，可话音里那一抹他怎么也压不住的凯旋之意，“一个被激怒的火元素灵。”
 
 ===Original===
 The light began to dawn in my mind at last. But the Colonel—who had never heard the term before, and was besides feeling considerably worked up for a plain man with all this mystery he knew not how to grapple with—the Colonel stood, with the most dumbfounded look ever seen on a human countenance, and continued to roar, and stammer, and stare.
@@ -4064,9 +4064,9 @@ The light began to dawn in my mind at last. But the Colonel—who had never hear
 ===Chinese===
 我脑子里总算亮起了一线光。可上校呢——他这辈子从没听过这个词，何况他这么个老实人，面对这一团他不知从何下手的神秘，早就心烦意乱到了相当的地步——上校站在那儿，脸上挂着人情容颜上所见过的、最瞠目结舌的神情，继续地嚷，继续地结巴，继续地瞪。
 
-"那么，为什么，"他开了口，因急于找出一个看得见、打得着的东西而几近凶狠——"为什么，看在老天爷的分上——？"话没说完便停住了，因为约翰·寂静已走上前，挽住了他的胳膊。
+“那么，为什么，”他开了口，因急于找出一个看得见、打得着的东西而几近凶狠——“为什么，看在老天爷的分上——？”话没说完便停住了，因为约翰·寂静已走上前，挽住了他的胳膊。
 
-"好啦，我亲爱的拉格上校，"他温声说道，"您一指头就戳中了整件事的心脏。您问的是'为什么'。这恰恰正是我们的难题。"他用目光牢牢地接住了这位军人的目光，"而这一层，我想，我们很快也就会知道的。来，咱们去商量一个行动的方案——也许，就那间有双重门的屋子。"
+“好啦，我亲爱的拉格上校，”他温声说道，“您一指头就戳中了整件事的心脏。您问的是‘为什么’。这恰恰正是我们的难题。”他用目光牢牢地接住了这位军人的目光，“而这一层，我想，我们很快也就会知道的。来，咱们去商量一个行动的方案——也许，就那间有双重门的屋子。”
 
 ===Original===
 The word "action" calmed him a little, and he led the way, without further speech, back into the house, and down the long stone passage to the room where we had heard his stories on the night of our arrival. I understood from the doctor's glance that my presence would not make the interview easier for our host, and I went upstairs to my own room—shaking.
@@ -4076,11 +4076,11 @@ But in the solitude of my room the vivid memories of the last hour revived so me
 "I think it is better you should be present," was all Colonel Wragge said as I entered the room. I took the chair with my back to the window. There was still an hour before lunch, though I imagine that the usual divisions of the day hardly found a place in the thoughts of anyone of us.
 
 ===Chinese===
-"行动"二字让他稍稍安定了些，他不再多言，领着我们回到宅子里，沿那条长长的石板走廊，走进我们抵宅那夜听他讲故事的那间屋子。我从医生那一瞥里领会到：有我在场，并不会让主人这一场谈话更好受些，便上楼回自己房里去了——一路打着战。
+“行动”二字让他稍稍安定了些，他不再多言，领着我们回到宅子里，沿那条长长的石板走廊，走进我们抵宅那夜听他讲故事的那间屋子。我从医生那一瞥里领会到：有我在场，并不会让主人这一场谈话更好受些，便上楼回自己房里去了——一路打着战。
 
 可在我房里的独处之中，过去这一个钟头那些鲜活的记忆，又毫不留情地涌了上来，弄得我开始觉得，我这一辈子怕是再也甩不掉拉格小姐奔跑的那幅骇人画面了——那是林子里一切非人的神秘之后，那一个骇人的、属于人的高潮——所以，当有个仆人来敲我的门，说拉格上校愿意劳我大驾、到那间小吸烟室去与他们一处时，我并不觉得懊恼。
 
-"我想，您还是在场的好。"我进屋时，拉格上校只说了这一句。我在背对窗户的那张椅子上坐下。离午饭还有一个钟头，虽然我猜想，一日里头那些惯常的时辰划分，怕是已经不在我们任何一个人的念头里了。
+“我想，您还是在场的好。”我进屋时，拉格上校只说了这一句。我在背对窗户的那张椅子上坐下。离午饭还有一个钟头，虽然我猜想，一日里头那些惯常的时辰划分，怕是已经不在我们任何一个人的念头里了。
 
 ===Original===
 The atmosphere of the room was what I might call electric. The Colonel was positively bristling; he stood with his back to the fire, fingering an unlit black cigar, his face flushed, his being obviously roused and ready for action. He hated this mystery. It was poisonous to his nature, and he longed to meet something face-to-face—something he could gauge and fight. Dr. Silence, I noticed at once, was sitting before the map of the estate which was spread upon a table. I knew by his expression the state of his mind. He was in the thick of it all, knew it, delighted in it, and was working at high pressure. He recognised my presence with a lifted eyelid, and the flash of the eye, contrasted with his stillness and composure, told me volumes.
@@ -4090,7 +4090,7 @@ The atmosphere of the room was what I might call electric. The Colonel was posit
 ===Chinese===
 屋子里的气氛，我可以称之为一种带电的气氛。上校简直是一身倒竖的刺；他背朝着炉火站着，手指捻着一支没点燃的黑雪茄，涨红了脸，整个人分明已被激起来、蓄势待发。他恨透了这桩神秘。这东西对他的性子而言是毒药，他巴不得能面对面撞上点什么东西——某种他能掂量、能较量的东西。我随即注意到，寂静医生正坐在那张摊开的庄园地图前。我从他的神情便看出了他的心境。他正置身于这一切的正中心，他自知如此，乐在其中，正高速运转着。他抬了抬眼皮，算是对我到场的致意；那眼里的一闪，对照着他周身的沉静与从容，已足以让我读懂千言万语。
 
-"我正要向咱们的主人简略地讲一讲，依我看，这整桩事情里头究竟在搞些什么名堂，"他头也不抬地说，"他便请了您也过来，好让咱们一同办事。"我一面表示赞同，一面不禁在心里纳闷：这个不形于色的人，他那平静的言谈里，究竟是怎样一种特质，如此地充满力量、如此地充盈着其背后那奇异的、雄健的人格，又仿佛以一种辐射的过程，把他自己的信心灌注到了我们身上。
+“我正要向咱们的主人简略地讲一讲，依我看，这整桩事情里头究竟在搞些什么名堂，”他头也不抬地说，“他便请了您也过来，好让咱们一同办事。”我一面表示赞同，一面不禁在心里纳闷：这个不形于色的人，他那平静的言谈里，究竟是怎样一种特质，如此地充满力量、如此地充盈着其背后那奇异的、雄健的人格，又仿佛以一种辐射的过程，把他自己的信心灌注到了我们身上。
 
 ===Original===
 "Mr. Hubbard," he went on gravely, turning to the soldier, "knows something of my methods, and in more than one—er—interesting situation has proved of assistance. What we want now"—and here he suddenly got up and took his place on the mat beside the Colonel, and looked hard at him—"is men who have self-control, who are sure of themselves, whose minds at the critical moment will emit positive forces, instead of the wavering and uncertain currents due to negative feelings—due, for instance, to fear."
@@ -4104,15 +4104,15 @@ He looked at us each in turn. Colonel Wragge moved his feet farther apart, and s
 "I'm ready," I heard myself say, as it were automatically, "for anything," and then added, feeling the declaration was lamely insufficient, "and everything."
 
 ===Chinese===
-"哈伯德先生，"他转向那位军人，正色接着说，"对我的法子略有所知，在不止一个——呃——有意味的局面里头，都曾帮过我的忙。咱们眼下所需要的——"说到这儿，他忽然站起身，走到炉毯上、挨到上校身边的位置，目光灼灼地盯着他——"是这样一些人：他们能自制，对自己有把握，他们的心智在紧要关头能释放出正向的力量，而不是那种因负面情绪——比方说，因恐惧——而生出的摇摆不定、犹疑不决的思绪之流。"
+“哈伯德先生，”他转向那位军人，正色接着说，“对我的法子略有所知，在不止一个——呃——有意味的局面里头，都曾帮过我的忙。咱们眼下所需要的——”说到这儿，他忽然站起身，走到炉毯上、挨到上校身边的位置，目光灼灼地盯着他——“是这样一些人：他们能自制，对自己有把握，他们的心智在紧要关头能释放出正向的力量，而不是那种因负面情绪——比方说，因恐惧——而生出的摇摆不定、犹疑不决的思绪之流。”
 
 他轮流地望着我们两个。拉格上校把两脚分得更开了一些，一沉肩膀；而我心虚地一言不发，只觉得自己那点潜伏的勇气，正被人有意识地往前头拽。他这是在像给钟上发条那样地给我上劲。
 
-"如此一来，在接下去将要发生的一切里头，"我们的领头人接着说，"我们每个人都会贡献出自己那一份力量，保得我的方案成功。"
+“如此一来，在接下去将要发生的一切里头，”我们的领头人接着说，“我们每个人都会贡献出自己那一份力量，保得我的方案成功。”
 
-"凡是我能*看得见*的，我都不怕。"上校直截了当地说。
+“凡是我能*看得见*的，我都不怕。”上校直截了当地说。
 
-"我随时奉陪，"我听见自己几乎是下意识地说，"对任何事，"接着，又觉得这话未免单薄得不够分量，便又补了一句，"以及对一切。"
+“我随时奉陪，”我听见自己几乎是下意识地说，“对任何事，”接着，又觉得这话未免单薄得不够分量，便又补了一句，“以及对一切。”
 
 ===Original===
 Dr. Silence left the mat and began walking to and fro about the room, both hands plunged deep into the pockets of his shooting-jacket. Tremendous vitality streamed from him. I never took my eyes off the small, moving figure; small yes—and yet somehow making me think of a giant plotting the destruction of worlds. And his manner was gentle, as always, soothing almost, and his words uttered quietly without emphasis or emotion. Most of what he said was addressed, though not too obviously, to the Colonel.
@@ -4128,11 +4128,11 @@ Dr. Silence left the mat and began walking to and fro about the room, both hands
 "I cannot give you at this moment," replied Dr. Silence, turning to him, but undisturbed by the interruption, "a lecture on the nature and history of magic, but can only say that an Elemental is the active force behind the elements—whether earth, air, water, *or fire*—it is impersonal in its essential nature, but can be focused, personified, ensouled, so to say, by those who know how—by magicians, if you will—for certain purposes of their own, much in the same way that steam and electricity can be harnessed by the practical man of this century.
 
 ===Chinese===
-"这一场突如其来的猛攻之所以如此暴烈，"他在屋子尽头那排书架底下踱来踱去，轻声说道，"当然，一部分是因为今夜正值满月——"说到这儿，他朝我瞥了一眼——"另一部分，则是因为我们几个人一直都在这么刻意地对这件事凝神苦思。我们的思虑、我们的查究，已把它搅得异乎寻常地活跃起来。我的意思是，这些显现背后的那一股有智识的力量，已经察觉到有人在忙着谋求毁灭它。此刻它已处于守势；不止如此，它正在主动出击。"
+“这一场突如其来的猛攻之所以如此暴烈，”他在屋子尽头那排书架底下踱来踱去，轻声说道，“当然，一部分是因为今夜正值满月——”说到这儿，他朝我瞥了一眼——“另一部分，则是因为我们几个人一直都在这么刻意地对这件事凝神苦思。我们的思虑、我们的查究，已把它搅得异乎寻常地活跃起来。我的意思是，这些显现背后的那一股有智识的力量，已经察觉到有人在忙着谋求毁灭它。此刻它已处于守势；不止如此，它正在主动出击。”
 
-"可'它'——'它'是什么？"那军人怒气冲冲地开口，"看在一切可怖之物的分上，*究竟什么是*火元素灵？"
+“可‘它’——‘它’是什么？”那军人怒气冲冲地开口，“看在一切可怖之物的分上，*究竟什么是*火元素灵？”
 
-"此时此刻，"寂静医生转向他，却并不为这打断所动，答道，"我没法给您开讲一堂关于魔法之本质与历史的课，我只能说：所谓元素灵（Elemental），就是地、气、水、*或火*这些元素背后那一股主动的力量——它在其本质上是非人格的，可它却能被那些懂门道的人——您愿意的话，可以说是被术士们——为着各自的某种目的，加以凝聚、加以人格化、乃至赋之以魂，情形就跟本世纪那些实干家能驾驭蒸汽与电力，差不多是一回事。
+“此时此刻，”寂静医生转向他，却并不为这打断所动，答道，“我没法给您开讲一堂关于魔法之本质与历史的课，我只能说：所谓元素灵（Elemental），就是地、气、水、*或火*这些元素背后那一股主动的力量——它在其本质上是非人格的，可它却能被那些懂门道的人——您愿意的话，可以说是被术士们——为着各自的某种目的，加以凝聚、加以人格化、乃至赋之以魂，情形就跟本世纪那些实干家能驾驭蒸汽与电力，差不多是一回事。
 
 ===Original===
 "Alone, these blind elemental energies can accomplish little, but governed and directed by the trained will of a powerful manipulator they may become potent activities for good or evil. They are the basis of all magic, and it is the motive behind them that constitutes the magic 'black' or 'white'; they can be the vehicles of curses or of blessings, for a curse is nothing more than the thought of a violent will perpetuated. And in such cases—cases like this—the conscious, directing will of the mind that is using the elemental stands always behind the phenomena—"
@@ -4142,11 +4142,11 @@ Dr. Silence left the mat and began walking to and fro about the room, both hands
 "Has nothing whatever to do with it—directly. The fire elemental that has here been tormenting you and your household was sent upon its mission long before you, or your family, or your ancestors, or even the nation you belong to—unless I am much mistaken—was even in existence. We will come to that a little later; after the experiment I propose to make we shall be more positive. At present I can only say we have to deal now, not only with the phenomenon of Attacking Fire merely, but with the vindictive and enraged intelligence that is directing it from behind the scenes—vindictive and enraged,"—he repeated the words.
 
 ===Chinese===
-"独自之时，这些盲目的元素之力所能成就的并不多，可一旦被一个强大的操弄者那训练有素的意志所统御、所引导，它们便能成为或善或恶的、强有力的大力。它们是一切魔法的基础，而决定这魔法是'黑'是'白'的，是它们背后的动机；它们既能作诅咒之器，也能作祝福之器，因为诅咒，不过是某个暴烈的意志之念，被长久地延续下去罢了。而在诸如此类的情形里——像这一桩——那运用元素灵的心智、它那有意识的、主导的意志，始终都矗立在这些显现的背后——"
+“独自之时，这些盲目的元素之力所能成就的并不多，可一旦被一个强大的操弄者那训练有素的意志所统御、所引导，它们便能成为或善或恶的、强有力的大力。它们是一切魔法的基础，而决定这魔法是‘黑’是‘白’的，是它们背后的动机；它们既能作诅咒之器，也能作祝福之器，因为诅咒，不过是某个暴烈的意志之念，被长久地延续下去罢了。而在诸如此类的情形里——像这一桩——那运用元素灵的心智、它那有意识的、主导的意志，始终都矗立在这些显现的背后——”
 
-"那您的意思是，舍兄他——！"上校惊骇地插进来。
+“那您的意思是，舍兄他——！”上校惊骇地插进来。
 
-"与此事毫无瓜葛——至少直接的瓜葛是没有的。这一直在折磨您和您全家的火元素灵，被遣上它这趟差事的时候，远在您、或您的家族、或您的祖先、乃至您所隶属的那个国度——要是我没大错的话——还不曾存在之前。这件事我们待会儿再说；等我做完我打算做的这场实验，咱们便能更加确定。眼下我只能说：我们此刻要对付的，不只是单纯的'来袭之火'这一现象，更是那在幕后指挥着它、满怀报复与暴怒的智识——满怀报复与暴怒。"他把这两个词又说了一遍。
+“与此事毫无瓜葛——至少直接的瓜葛是没有的。这一直在折磨您和您全家的火元素灵，被遣上它这趟差事的时候，远在您、或您的家族、或您的祖先、乃至您所隶属的那个国度——要是我没大错的话——还不曾存在之前。这件事我们待会儿再说；等我做完我打算做的这场实验，咱们便能更加确定。眼下我只能说：我们此刻要对付的，不只是单纯的‘来袭之火’这一现象，更是那在幕后指挥着它、满怀报复与暴怒的智识——满怀报复与暴怒。”他把这两个词又说了一遍。
 
 ===Original===
 "That explains—" began Colonel Wragge, seeking furiously for words he could not find quickly enough.
@@ -4156,9 +4156,9 @@ Dr. Silence left the mat and began walking to and fro about the room, both hands
 He stopped a moment in the middle of his walk, and a deep silence came down over the little room. Through the windows the sunlight seemed less bright, the long line of dark hills less friendly, making me think of a vast wave towering to heaven and about to break and overwhelm us. Something formidable had crept into the world about us. For, undoubtedly, there was a disquieting thought, holding terror as well as awe, in the picture his words conjured up: the conception of a human will reaching its deathless hand, spiteful and destructive, down through the ages, to strike the living and afflict the innocent.
 
 ===Chinese===
-"这便解释了——"拉格上校开口道，急急地搜刮着却一时找不着合适的词。
+“这便解释了——”拉格上校开口道，急急地搜刮着却一时找不着合适的词。
 
-"许多事。"约翰·寂静说，做了个手势，按住他。
+“许多事。”约翰·寂静说，做了个手势，按住他。
 
 他在踱步的半道停了片刻，一种深深的寂静降临在这间小屋子上空。透过窗户看去，阳光似乎没那么明亮了，那一带绵长的暗色丘陵也没那么友善了，叫我联想到一堵巨浪，高耸着直抵天庭，眼看就要崩塌下来、把我们吞没。某种可怖的东西，已经悄然爬进了我们周遭的世界。因为，毫无疑问，他这几句话所唤起的图景里，藏着一个叫人不安的念头，那念头里既有敬畏，也有恐惧：那是这样一幅图景——一只属人的意志，伸出它那只不死的、怨毒而毁灭性的手，穿越悠悠岁月，直探下来，去击杀生者、降祸于无辜。
 
@@ -4174,15 +4174,15 @@ He stopped a moment in the middle of his walk, and a deep silence came down over
 "The man behind the gun!" cried the Colonel, beginning to understand something, and leaning forward so as not to miss a single syllable.
 
 ===Chinese===
-"可它的目的何在？"那军人再也按捺不住，在沉默里爆发出来，"它为什么要从那片林子里出来？它又为什么要攻击我们，或者，攻击随便哪一个特定的人？"一连串的问题，像水一样从他嘴里倾泻而出。
+“可它的目的何在？”那军人再也按捺不住，在沉默里爆发出来，“它为什么要从那片林子里出来？它又为什么要攻击我们，或者，攻击随便哪一个特定的人？”一连串的问题，像水一样从他嘴里倾泻而出。
 
-"且慢，时候到了自然会晓得。"医生等他一股脑儿地说了好几分钟，才平静地答道，"可我必须先确切地弄明白：究竟是什么、或者是什么人，在指挥这一个特别的火元素灵。而要做到这一点，我们首先得——"他字字顿挫地说，"设法去捕获它——用可见之形把它困住——把它局限在一个具体的形体里。"
+“且慢，时候到了自然会晓得。”医生等他一股脑儿地说了好几分钟，才平静地答道，“可我必须先确切地弄明白：究竟是什么、或者是什么人，在指挥这一个特别的火元素灵。而要做到这一点，我们首先得——”他字字顿挫地说，“设法去捕获它——用可见之形把它困住——把它局限在一个具体的形体里。”
 
-"老天爷万能啊！"那军人叫起来，因为太出乎意料，把话都搅在了一起。
+“老天爷万能啊！”那军人叫起来，因为太出乎意料，把话都搅在了一起。
 
-"正是如此。"对方平静地接着说，"因为这么做，我想我们便能把它从束缚着它的那个目的里解脱出来，让它恢复到它潜伏之火的常态；而且还能——"他有意压低了嗓音——"还能看清那个赋之以魂的存在，它的脸与形。"
+“正是如此。”对方平静地接着说，“因为这么做，我想我们便能把它从束缚着它的那个目的里解脱出来，让它恢复到它潜伏之火的常态；而且还能——”他有意压低了嗓音——“还能看清那个赋之以魂的存在，它的脸与形。”
 
-"开枪的人！"上校叫起来，开始摸着了点门道，身子前倾着，生怕漏听一个字。
+“开枪的人！”上校叫起来，开始摸着了点门道，身子前倾着，生怕漏听一个字。
 
 ===Original===
 "I mean that in the last resort, before it returns to the womb of potential fire, it will probably assume the face and figure of its Director, of the man of magical knowledge who originally bound it with his incantations and sent it forth upon its mission of centuries."
@@ -4194,13 +4194,13 @@ The soldier sat down and gasped openly in his face, breathing hard; but it was a
 "By furnishing it with the materials for a form. By the process of materialisation simply. Once limited by dimensions, it will become slow, heavy, visible. We can then dissipate it. Invisible fire, you see, is dangerous and incalculable; locked up in a form we can perhaps manage it. We must betray it—to its death."
 
 ===Chinese===
-"我的意思是，到了最后一着，在它回归到潜能之火的子宫之前，它多半会现出它的指挥者——那个最初以咒术束缚了它、把它遣上这趟绵延几个世纪之久的差使的、精通魔法之人的——脸与身形。"
+“我的意思是，到了最后一着，在它回归到潜能之火的子宫之前，它多半会现出它的指挥者——那个最初以咒术束缚了它、把它遣上这趟绵延几个世纪之久的差使的、精通魔法之人的——脸与身形。”
 
 那军人坐了下来，当着他的面毫不掩饰地倒吸一口凉气，喘得厉害；可他提出那个问题时，嗓音已大为低抑。
 
-"那您打算怎样叫它现形？怎样捕获它、困住它？您是什么意思，约翰·寂静医生？"
+“那您打算怎样叫它现形？怎样捕获它、困住它？您是什么意思，约翰·寂静医生？”
 
-"给它提供构成一个形体的材料。就是显形这道法子。它一旦被尺寸所局限，便会变得迟缓、沉重、可见。到那时我们便能将它驱散。看不见的火，您瞧，既危险又不可捉摸；锁进一个形体里，我们也许就能驾驭它了。我们必须诱它——置它于死地。"
+“给它提供构成一个形体的材料。就是显形这道法子。它一旦被尺寸所局限，便会变得迟缓、沉重、可见。到那时我们便能将它驱散。看不见的火，您瞧，既危险又不可捉摸；锁进一个形体里，我们也许就能驾驭它了。我们必须诱它——置它于死地。”
 
 ===Original===
 "And this material?" we asked in the same breath, although I think I had already guessed.
@@ -4216,15 +4216,15 @@ The face of Dr. Silence relaxed in spite of himself, and his spontaneous little 
 He turned to hide a smile; but the passing touch of comedy found no echo in the mind of our host, who did not understand how to change quickly from one emotion to another. Clearly he was debating many things laboriously in his honest brain. But, in the end, the earnestness and scientific disinterestedness of the doctor, whose influence over him was already very great, won the day, and he presently looked up more calmly, and observed shortly that he thought perhaps the matter could be arranged.
 
 ===Chinese===
-"那么这材料是？"我们异口同声地问，虽说我想我自己已经猜到了。
+“那么这材料是？”我们异口同声地问，虽说我想我自己已经猜到了。
 
-"不算悦人，却很管用，"传来那一句平静的回答，"新鲜流出的血，所散发的东西。"
+“不算悦人，却很管用，”传来那一句平静的回答，“新鲜流出的血，所散发的东西。”
 
-"总不是人血吧！"拉格上校叫起来，从椅子里一蹦而起，嗓音像一声爆炸。我以为他那双眼珠子都要从眼眶里瞪出来了。
+“总不是人血吧！”拉格上校叫起来，从椅子里一蹦而起，嗓音像一声爆炸。我以为他那双眼珠子都要从眼眶里瞪出来了。
 
 寂静医生的脸不由自主地松弛下来，他那一阵自发的轻笑，带来了虽短暂、却叫人如释重负的一丝宽慰。
 
-"以活人献祭的那个年月，我希望，是再也不会回来了。"他解释道，"牲畜的血便能管用，咱们尽可能把这场实验办得妥帖些。只是，这血必须是新放的，而且要饱含那种能吸引这一类特别的元素灵生灵的生气之散发。也许——也许庄园上若是正好有哪口猪到了能上市的日子——"
+“以活人献祭的那个年月，我希望，是再也不会回来了。”他解释道，“牲畜的血便能管用，咱们尽可能把这场实验办得妥帖些。只是，这血必须是新放的，而且要饱含那种能吸引这一类特别的元素灵生灵的生气之散发。也许——也许庄园上若是正好有哪口猪到了能上市的日子——”
 
 他转过脸，藏起一抹笑；可这一抹转瞬即逝的诙谐，在我们主人的心头却没激起半点回响，他不懂得如何迅速地从一种情绪转入另一种情绪。显而易见，他正在那颗老实的脑瓜里，费力地权衡着许多事。可到最后，医生那份诚挚与出于科学的无私——他对上校的影响已然十分之大——占了上风；过了一会儿，他便较为平静地抬起头来，简短地说，他觉得这事也许能安排得妥。
 
@@ -4232,7 +4232,7 @@ He turned to hide a smile; but the passing touch of comedy found no echo in the 
 "There are other and pleasanter methods," Dr. Silence went on to explain, "but they require time and preparation, and things have gone much too far, in my opinion, to admit of delay. And the process need cause you no distress: we sit round the bowl and await results. Nothing more. The emanations of blood—which, as Levi says, is the first incarnation of the universal fluid—furnish the materials out of which the creatures of discarnate life, spirits if you prefer, can fashion themselves a temporary appearance. The process is old, and lies at the root of all blood sacrifice. It was known to the priests of Baal, and it is known to the modern ecstasy dancers who cut themselves to produce objective phantoms who dance with them. And the least gifted clairvoyant could tell you that the forms to be seen in the vicinity of slaughterhouses, or hovering above the deserted battlefields, are—well, simply beyond all description. I do not mean," he added, noticing the uneasy fidgeting of his host, "that anything in our laundry experiment need appear to terrify us, for this case seems a comparatively simple one, and it is only the vindictive character of the intelligence directing this fire elemental that causes anxiety and makes for personal danger."
 
 ===Chinese===
-"另外还有些更叫人愉快的法子，"寂静医生接着解释道，"可那些法子都需要时间与准备，而依我看，事情已经走得太远，容不得拖延了。这道法子也不会叫您难受：我们围着那只碗坐下，静候结果便是。仅此而已。血所散发的东西——正如利维（Levi）所言，血是那普遍流质的第一次肉身化——为那些离体之灵的生命，您愿意的话也可以说是鬼魂，提供了材料，让它们能为自己塑造出一个短暂的形貌。这道法子由来已久，是一切血祭的根底。巴力的祭司们懂得它，现代那些割伤自己、以生出与自己共舞的客观幻影的迷狂舞者，也懂得它。而哪怕是最不入流的透视者，也能告诉您：屠宰场附近、或那些无人过问的旧战场上空，所能见到的那些形影——哎，简直没法用言语形容。我并不是说，"他留意到主人不安的扭动，便补了一句，"咱们洗衣房这场实验里，会有什么出来吓着咱们，因为这一桩案子看来还算单纯，唯有那个指挥这火元素灵的智识，它那报复的脾性，才叫人忧虑、才构成对人的危险。"
+“另外还有些更叫人愉快的法子，”寂静医生接着解释道，“可那些法子都需要时间与准备，而依我看，事情已经走得太远，容不得拖延了。这道法子也不会叫您难受：我们围着那只碗坐下，静候结果便是。仅此而已。血所散发的东西——正如利维（Levi）所言，血是那普遍流质的第一次肉身化——为那些离体之灵的生命，您愿意的话也可以说是鬼魂，提供了材料，让它们能为自己塑造出一个短暂的形貌。这道法子由来已久，是一切血祭的根底。巴力的祭司们懂得它，现代那些割伤自己、以生出与自己共舞的客观幻影的迷狂舞者，也懂得它。而哪怕是最不入流的透视者，也能告诉您：屠宰场附近、或那些无人过问的旧战场上空，所能见到的那些形影——哎，简直没法用言语形容。我并不是说，”他留意到主人不安的扭动，便补了一句，“咱们洗衣房这场实验里，会有什么出来吓着咱们，因为这一桩案子看来还算单纯，唯有那个指挥这火元素灵的智识，它那报复的脾性，才叫人忧虑、才构成对人的危险。”
 
 ===Original===
 "It is curious," said the Colonel, with a sudden rush of words, drawing a deep breath, and as though speaking of things distasteful to him, "that during my years among the Hill Tribes of Northern India I came across—personally came across—instances of the sacrifices of blood to certain deities being stopped suddenly, and all manner of disasters happening until they were resumed. Fires broke out in the huts, and even on the clothes, of the natives—and—and I admit I have read, in the course of my studies,"—he made a gesture toward his books and heavily laden table—"of the Yezidis of Syria evoking phantoms by means of cutting their bodies with knives during their whirling dances—enormous globes of fire which turned into monstrous and terrible forms—and I remember an account somewhere, too, how the emaciated forms and pallid countenances of the spectres, that appeared to the Emperor Julian, claimed to be the true Immortals, and told him to renew the sacrifices of blood 'for the fumes of which, since the establishment of Christianity, they had been pining'—that these were in reality the phantoms evoked by the rites of blood."
@@ -4244,13 +4244,13 @@ Both Dr. Silence and myself listened in amazement, for this sudden speech was so
 "No," he answered; "that is new to me."
 
 ===Chinese===
-"说来也巧，"上校忽然滔滔不绝地说起来，深吸了一口气，仿佛在说一些自己厌恶的事情，"我当年在印度北部山区部落里头的那些年，曾亲身——确确实实亲身——遇到过这样的事：某些部族向某些神祇献血的祭仪被骤然叫停，于是便出了各种各样的灾祸，直到祭仪恢复才算太平。那些土人的茅屋上，甚至他们穿在身上的衣裳上，都着起火来——而且——而且我承认，在我的研读里，我也读到过，"他朝自己的藏书和堆得满满当当的书桌做了个手势，"读到过叙利亚的雅兹迪人，在他们那种旋转的舞蹈里，用刀割伤自己的身体，借此召出幻影——召出极大的火球，那些火球又化作怪诞而可怖的形体——我还记得，不知在哪儿读到过一桩记载，说当年显现于尤利安皇帝之前的、那些形容枯槁、面色苍白的幽灵，自称才是真正的长生之神，还吩咐他重新举行献血之祭，'因为自从基督教立教以来，它们便一直为这祭血的烟气而憔悴'——说这些，其实不过是血祭之仪召出来的幻影。"
+“说来也巧，”上校忽然滔滔不绝地说起来，深吸了一口气，仿佛在说一些自己厌恶的事情，“我当年在印度北部山区部落里头的那些年，曾亲身——确确实实亲身——遇到过这样的事：某些部族向某些神祇献血的祭仪被骤然叫停，于是便出了各种各样的灾祸，直到祭仪恢复才算太平。那些土人的茅屋上，甚至他们穿在身上的衣裳上，都着起火来——而且——而且我承认，在我的研读里，我也读到过，”他朝自己的藏书和堆得满满当当的书桌做了个手势，“读到过叙利亚的雅兹迪人，在他们那种旋转的舞蹈里，用刀割伤自己的身体，借此召出幻影——召出极大的火球，那些火球又化作怪诞而可怖的形体——我还记得，不知在哪儿读到过一桩记载，说当年显现于尤利安皇帝之前的、那些形容枯槁、面色苍白的幽灵，自称才是真正的长生之神，还吩咐他重新举行献血之祭，‘因为自从基督教立教以来，它们便一直为这祭血的烟气而憔悴’——说这些，其实不过是血祭之仪召出来的幻影。”
 
 寂静医生和我，都听得惊诧不已，因为这突如其来的一番话太出人意料，又暴露出这位老军人所知的，远比我们俩任何一人所揣度的都要多。
 
-"那么，您或许也读到过，"医生说，"那些野蛮部族的宇宙神祇——它们本性上便是元素性的——是如何靠这些血祭，被一代代地延续着生命的？"
+“那么，您或许也读到过，”医生说，“那些野蛮部族的宇宙神祇——它们本性上便是元素性的——是如何靠这些血祭，被一代代地延续着生命的？”
 
-"没有，"他答道，"这倒是我头一回听说。"
+“没有，”他答道，“这倒是我头一回听说。”
 
 ===Original===
 "In any case," Dr. Silence added, "I am glad you are not wholly unfamiliar with the subject, for you will now bring more sympathy, and therefore more help, to our experiment. For, of course, in this case, we only want the blood to tempt the creature from its lair and enclose it in a form—"
@@ -4264,15 +4264,15 @@ Colonel Wragge signified his assent with a bow.
 "And the moon will help us," the other said, "for it will be full in the early hours of the morning, and this kind of elemental-being is always most active at the period of full moon. Hence, you see, the clue furnished by your diary."
 
 ===Chinese===
-"无论如何，"寂静医生又补了一句，"我很高兴您对这桩学问并非全然陌生，因为这一来，您便会带着更多的同情、因而也是更多的助力，来投入咱们的实验。因为，当然了，在眼下这桩案子里，我们要这血，不过是想把这东西从它的巢穴里诱出来、把它困进一个形体里罢了——"
+“无论如何，”寂静医生又补了一句，“我很高兴您对这桩学问并非全然陌生，因为这一来，您便会带着更多的同情、因而也是更多的助力，来投入咱们的实验。因为，当然了，在眼下这桩案子里，我们要这血，不过是想把这东西从它的巢穴里诱出来、把它困进一个形体里罢了——”
 
-"我完全明白。而我方才之所以迟疑，"他接着说，话讲得慢了许多，仿佛觉得自己已经讲得太多，"是因为我想切实地确认：指使咱们做这场可怖实验的，并非单纯的好奇，而是真真切切的必要之感。"
+“我完全明白。而我方才之所以迟疑，”他接着说，话讲得慢了许多，仿佛觉得自己已经讲得太多，“是因为我想切实地确认：指使咱们做这场可怖实验的，并非单纯的好奇，而是真真切切的必要之感。”
 
-"牵涉其中的，是您本人、您一家上下、以及令妹的安危。"医生答道，"我一旦*看见*了，便有指望查清这元素灵从何而来，它真正的目的又是什么。"
+“牵涉其中的，是您本人、您一家上下、以及令妹的安危。”医生答道，“我一旦*看见*了，便有指望查清这元素灵从何而来，它真正的目的又是什么。”
 
 拉格上校一躬身，表示应允。
 
-"而月亮也会助咱们一臂之力，"对方说，"因为凌晨时分它便会圆，而这种元素灵一类的生灵，在月圆之时总是最为活跃。所以您瞧，您那本日记所提供的线索，正与此相应。"
+“而月亮也会助咱们一臂之力，”对方说，“因为凌晨时分它便会圆，而这种元素灵一类的生灵，在月圆之时总是最为活跃。所以您瞧，您那本日记所提供的线索，正与此相应。”
 
 ===Original===
 So it was finally settled. Colonel Wragge would provide the materials for the experiment, and we were to meet at midnight. How he would contrive at that hour—but that was his business. I only know we both realised that he would keep his word, and whether a pig died at midnight, or at noon, was after all perhaps only a question of the sleep and personal comfort of the executioner.
@@ -4284,7 +4284,7 @@ He exchanged significant glances with our host, who, at that moment, was called 
 ===Chinese===
 于是，事情就此定下。拉格上校会为这场实验提供所需材料，我们约定半夜碰头。至于他要在那个时辰怎么设法——那是他自己的事。我只知道，我们俩都意识到他是个说话算数的人；至于一口猪是死于半夜，还是死于正午，说到底，也许不过是那个行刑之人睡眠与个人安逸的问题罢了。
 
-"那么，今夜，在洗衣房。"寂静医生最后说，给这方案一锤定音，"就我们三个——定在半夜，等全宅子的人都睡下，咱们便不会受打扰。"
+“那么，今夜，在洗衣房。”寂静医生最后说，给这方案一锤定音，“就我们三个——定在半夜，等全宅子的人都睡下，咱们便不会受打扰。”
 
 他与主人交换了一个意味深长的眼色；正在这时，主人被叫了出去——有人来报，说家庭医生已经到了，正在他妹妹房里等着见他。
 
@@ -4300,7 +4300,7 @@ Colonel Wragge, too, remained absent the greater part of the afternoon, and, dee
 
 那天下午大半的时光，拉格上校也不见踪影；他深受打击，几乎不曾离开过妹妹的床畔；可等到我们吃下午茶时碰了一面，我问他情形，他告诉我，她虽然时有想要开口的样子，可说的话全无条理、歇斯底里，仍旧完全说不出她所见到的那一幕究竟是怎么回事。他说，医生担心她是恢复了双腿的功能，却转而失去了记忆的功能，甚或失去了心智。
 
-"那么，但愿她这双腿的恢复，无论如何是能持久的了。"我试探着说，实在不知该奉上怎样的安慰才好。他却回了我一声古怪的短笑："哦，那是一定的；这一点，毫无疑问。"
+“那么，但愿她这双腿的恢复，无论如何是能持久的了。”我试探着说，实在不知该奉上怎样的安慰才好。他却回了我一声古怪的短笑：“哦，那是一定的；这一点，毫无疑问。”
 
 ===Original===
 And it was due merely to the chance of my overhearing a fragment of conversation—unwillingly, of course—that a little further light was thrown upon the state in which the old lady actually lay. For, as I came out of my room, it happened that Colonel Wragge and the doctor were going downstairs together, and their words floated up to my ears before I could make my presence known by so much as a cough.
@@ -4316,11 +4316,11 @@ At dinner Dr. Silence was still absent, on the public plea of a headache, and th
 ===Chinese===
 而老太太实际所处的情形，之所以又多透出了一点光亮，完全是由于我偶然听见了一星半点的谈话——当然，是不情愿听见的。因为，我正从房里出来，恰好拉格上校和医生一道下楼，他们的字句便飘上了我的耳朵，我甚至来不及咳嗽一声、好让他们知道我就在那儿。
 
-"那么您必须想个法子，"医生正果断地说着，"因为这一点我怎么强调都不为过——务必不惜一切代价让她保持安静。她想出去的那些个举动，必须加以阻止——必要时，可以用强。她嘴里一直念叨着、想去什么林子还是别的什么的那个念头，自然是歇斯底里的性质。一刻也不能容许。"
+“那么您必须想个法子，”医生正果断地说着，“因为这一点我怎么强调都不为过——务必不惜一切代价让她保持安静。她想出去的那些个举动，必须加以阻止——必要时，可以用强。她嘴里一直念叨着、想去什么林子还是别的什么的那个念头，自然是歇斯底里的性质。一刻也不能容许。”
 
-"一刻也不会容许。"我听见那军人答道，其时他们已到了楼下的大厅。
+“一刻也不会容许。”我听见那军人答道，其时他们已到了楼下的大厅。
 
-"这念头，不知出于什么缘故，印进了她的心里——"医生又接下去，显然是作为一种安抚的解释，可随后距离便叫我没法再听下去了。
+“这念头，不知出于什么缘故，印进了她的心里——”医生又接下去，显然是作为一种安抚的解释，可随后距离便叫我没法再听下去了。
 
 晚饭时，寂静医生仍旧没有露面，对外说是头痛；虽说让人把饭菜送到了他房里，我却倾向于相信他一口也没动，整段时间都在斋戒。
 
@@ -4379,17 +4379,17 @@ He took my hand and shook it, and the contact seemed to shake into me something 
 ===Chinese===
 也许是一阵不由自主的战栗掠过了我全身，因为我的同伴转过脸来，用一种笃定的眼神宽慰我；他是如此地完全主宰着自己，以至我当即从他那份丰盈里汲取了一份，觉得自己那正在溃散的勇气，裂隙开始弥合起来。在危险之中迎上他的目光，就像摸到了一道心智上的栏杆，沿着惊惶那叫人晕眩的边缘，引导着、支撑着人的思绪。
 
-"我准备好了。"我悄声说，回过头去听有没有走近的脚步声。
+“我准备好了。”我悄声说，回过头去听有没有走近的脚步声。
 
 他点了点头，眼睛仍旧望着我的眼睛。我们的低语，在头顶的椽木间回荡，听着空洞洞的。
 
-"我很高兴你来了，"他说，"换作旁人，未必都有这份胆气。管住你的念头，想象那道护体的外壳围着你——围着你的内里。"
+“我很高兴你来了，”他说，“换作旁人，未必都有这份胆气。管住你的念头，想象那道护体的外壳围着你——围着你的内里。”
 
-"我没事。"我又说了一句，暗暗咒骂自己那对咯咯作响的牙关。
+“我没事。”我又说了一句，暗暗咒骂自己那对咯咯作响的牙关。
 
 他握住我的手，摇了一摇，那一点触碰，仿佛把他那份至高的信心摇进了我的身上。一个强者的眼与手，能够触及灵魂。我想他看出了我的心事，因为一抹转瞬即逝的微笑，从他嘴角一闪而过。
 
-"等这条链子接齐了，你就会自在些。"他压低了嗓音说，"上校，咱们自然是可以指望的。不过要记住，"他告诫地补了一句，"等那东西来的时候，他说不定会被制住——被附体——因为他不懂得如何去抵御。而要向这么一个人把里头的门道讲清楚——！"他表情丰富地耸了耸肩，"可那也不过是暂时的，我会留心不叫他受到伤害。"
+“等这条链子接齐了，你就会自在些。”他压低了嗓音说，“上校，咱们自然是可以指望的。不过要记住，”他告诫地补了一句，“等那东西来的时候，他说不定会被制住——被附体——因为他不懂得如何去抵御。而要向这么一个人把里头的门道讲清楚——！”他表情丰富地耸了耸肩，“可那也不过是暂时的，我会留心不叫他受到伤害。”
 
 ===Original===
 He glanced round at the arrangements with approval.
@@ -4403,11 +4403,11 @@ There was a step outside, and the figure of Colonel Wragge stood in the doorway.
 ===Chinese===
 他环视了一下四周的布置，露出赞许。
 
-"红光，"他指着那几盏罩了罩子的灯说，"有着最低的振动频率。显形之物，会被强光驱散——在迅疾的振动里，它们形不成、也拢不住。"
+“红光，”他指着那几盏罩了罩子的灯说，“有着最低的振动频率。显形之物，会被强光驱散——在迅疾的振动里，它们形不成、也拢不住。”
 
 我倒不一定完全赞同这昏暗的光线，因为彻彻底底的黑暗里，自有某种护佑之感——多半是知道自己不会被看见那一点——而半明半暗的光，恰把这东西毁了；可我想起了要稳住念头的告诫，便也忍住，没把这话说出来。
 
-外头响起了一阵脚步声，拉格上校的身影出现在门口。他虽是踮着脚进来的，却还是弄出了不小的动静和哗啷声，因为他那自由自在的动作被手里捧着的东西妨碍了；我们看见一只很大的、淡黄色的碗，被他伸直了胳膊、远远地捧离身子，碗口蒙着一块白布。我留意到，他的脸绷得严严地镇定着。他，也把自己管得牢牢的。而一想到这位老军人，在这一长串的惊扰里穿行，熬尽了守望、疲于应付，既不得开悟、又不曾丧胆，甚至一路捱到了他妹妹那场惊怖的骇人冲击，却仍旧显出那种在败局面前死撑到底的倔劲儿——我便明白了，寂静医生称他为"靠得住"的人，这话是什么意思。
+外头响起了一阵脚步声，拉格上校的身影出现在门口。他虽是踮着脚进来的，却还是弄出了不小的动静和哗啷声，因为他那自由自在的动作被手里捧着的东西妨碍了；我们看见一只很大的、淡黄色的碗，被他伸直了胳膊、远远地捧离身子，碗口蒙着一块白布。我留意到，他的脸绷得严严地镇定着。他，也把自己管得牢牢的。而一想到这位老军人，在这一长串的惊扰里穿行，熬尽了守望、疲于应付，既不得开悟、又不曾丧胆，甚至一路捱到了他妹妹那场惊怖的骇人冲击，却仍旧显出那种在败局面前死撑到底的倔劲儿——我便明白了，寂静医生称他为“靠得住”的人，这话是什么意思。
 
 ===Original===
 I think there was nothing beyond this rigidity of his stern features, and a certain greyness of the complexion, to betray the turmoil of the emotions that were doubtless going on within; and the quality of these two men, each in his own way, so keyed me up that, by the time the door was shut and we had exchanged silent greetings, all the latent courage I possessed was well to the fore, and I felt as sure of myself as I knew I ever could feel.
@@ -4425,11 +4425,11 @@ The doctor had indicated our respective places, and I found myself seated with m
 
 拉格上校小心翼翼地把那只碗搁在桌子正中央。
 
-"半夜了。"他瞥了一眼怀表，简短地说，我们三个便都移到了各自的椅子前。
+“半夜了。”他瞥了一眼怀表，简短地说，我们三个便都移到了各自的椅子前。
 
 就在那个又冷又静的屋子的正中央，我们坐了下来，面前摆着那只可厌的碗，一缕细细的、几乎觉察不出的水汽，透过潮湿的空气，从白布的面上袅袅升起，可一旦越过那片红光的区域、钻进凸出的烟囱墙投在前方的深影里，便即刻消失无踪了。
 
-医生早已指定了我们各自的位置，我发觉自己背朝着门、正对着那黑魆魆的炉床坐着。上校在我左边，寂静医生在我右边，两人都半侧着身子朝向我，后者比前者隐得更深的阴影里。我们就这样把那张小桌分成了均等的三份，各自靠在椅背上，静默地等待着事情的到来。
+医生早已指定了我们各自的位置，我发觉自己背朝着门、正对着那黑魆魆的炉床坐着。上校在我左边，寂静医生在我右边，两人都半侧着身子朝向我，后者比前者隐在更深的阴影里。我们就这样把那张小桌分成了均等的三份，各自靠在椅背上，静默地等待着事情的到来。
 
 ===Original===
 For something like an hour I do not think there was even the faintest sound within those four walls and under the canopy of that vaulted roof. Our slippers made no scratching on the gritty floor, and our breathing was suppressed almost to nothing; even the rustle of our clothes as we shifted from time to time upon our seats was inaudible. Silence smothered us absolutely—the silence of night, of listening, the silence of a haunted expectancy. The very gurgling of the lamps was too soft to be heard, and if light itself had sound, I do not think we should have noticed the silvery tread of the moonlight as it entered the high narrow windows and threw upon the floor the slender traces of its pallid footsteps.
@@ -4471,9 +4471,9 @@ Yet long before Colonel Wragge had turned to stare about the room, and long befo
 ===Chinese===
 而寂静医生回应他那一眼的方式——虽然只不过是极微妙的一瞥同情——却也证实了我的印象。
 
-"现在，咱们算是准备好了。"我听见他悄声说，我明白这话意在稳住我们、是一句告诫，便竭尽全力地在心里绷紧了自己。
+“现在，咱们算是准备好了。”我听见他悄声说，我明白这话意在稳住我们、是一句告诫，便竭尽全力地在心里绷紧了自己。
 
-然而，早在拉格上校转身四下张望之前，早在医生证实我那"事情到底开始动了"的印象之前，我已以一种极不寻常的方式，察觉到这地方所容纳的，已不止我们三个。风一起，这数目的增添便发生了。那几条猎犬的吠叫，几乎像是为它打了个信号。当那位新来者，并不是任何能诉诸我们任何一种感官的东西时，一个人又怎可能意识到，一个原本空着的地方，忽然之间变得——不再空了——我说不上来；因为这种对一个"看不见的东西"的察觉，就像察觉一个人群里个人之力量的均衡所发生的变化一样，没法界定，也无从证明。可它却无可置疑。而这四壁之内的气氛，是在哪一个确切的瞬间，被除我们之外的、别的生灵的到场充盈起来的，我知道得一清二楚。而且，回想起来，我确信我的两位同伴对此也都知道。
+然而，早在拉格上校转身四下张望之前，早在医生证实我那“事情到底开始动了”的印象之前，我已以一种极不寻常的方式，察觉到这地方所容纳的，已不止我们三个。风一起，这数目的增添便发生了。那几条猎犬的吠叫，几乎像是为它打了个信号。当那位新来者，并不是任何能诉诸我们任何一种感官的东西时，一个人又怎可能意识到，一个原本空着的地方，忽然之间变得——不再空了——我说不上来；因为这种对一个“看不见的东西”的察觉，就像察觉一个人群里个人之力量的均衡所发生的变化一样，没法界定，也无从证明。可它却无可置疑。而这四壁之内的气氛，是在哪一个确切的瞬间，被除我们之外的、别的生灵的到场充盈起来的，我知道得一清二楚。而且，回想起来，我确信我的两位同伴对此也都知道。
 
 ===Original===
 "Watch the light," said the doctor under his breath, and then I knew too that it was no fancy of my own that had turned the air darker, and the way he turned to examine the face of our host sent an electric thrill of wonder and expectancy shivering along every nerve in my body.
@@ -4481,7 +4481,7 @@ Yet long before Colonel Wragge had turned to stare about the room, and long befo
 Yet it was no kind of terror that I experienced, but rather a sort of mental dizziness, and a sensation as of being suspended in some remote and dreadful altitude where things might happen, indeed were about to happen, that had never before happened within the ken of man. Horror may have formed an ingredient, but it was not chiefly horror, and in no sense ghostly horror.
 
 ===Chinese===
-"看着那光。"医生压着嗓子说。于是我也明白了：把空气弄得暗下来的，并非我自己的幻觉；而他转头去审视我们主人那张脸的那个样子，则把一道带着惊异与期盼的电颤，送得我全身上下每一根神经都战栗起来。
+“看着那光。”医生压着嗓子说。于是我也明白了：把空气弄得暗下来的，并非我自己的幻觉；而他转头去审视我们主人那张脸的那个样子，则把一道带着惊异与期盼的电颤，送得我全身上下每一根神经都战栗起来。
 
 可我所经历的，并不是哪一种恐惧，倒更像是一种心智上的晕眩，一种仿佛被悬在某个遥远而又可怖的高处的感觉——在那上面，事情也许会发生，事实上正要发生，而且是些从前不曾发生在人类眼界之内的事情。恐怖，也许是一种成分，可那主要并不是恐怖，也绝不是那种闹鬼式的恐怖。
 
@@ -4503,7 +4503,7 @@ The patches of moonlight on the floor, I noted, had become curiously shaded; the
 ===Chinese===
 我留意到，地板上那一块块月光，已变得古怪地暗淡下来；对面我那两位同伴的脸，也不像先前那样看得清楚了；而拉格上校的额头和两颊，正闪着汗光。我更进而意识到，这空气的温度，已发生了非同寻常的变化。那越发浓重的热，带来的不仅是上校一个人的痛楚，而是我们所有人的痛楚。它压迫人，又不自然。我们既是在比喻的意义上、也是在实在的意义上，喘起气来。
 
-"您是头一个觉出它的。"寂静医生压低嗓音说，隔着桌子望着他，"自然，您与之有着更为密切的接触——"
+“您是头一个觉出它的。”寂静医生压低嗓音说，隔着桌子望着他，“自然，您与之有着更为密切的接触——”
 
 ===Original===
 The Colonel was trembling, and appeared to be in considerable distress. His knees shook, so that the shuffling of his slippered feet became audible. He inclined his head to show that he had heard, but made no other reply. I think, even then, he was sore put to it to keep himself in hand. I knew what he was struggling against. As Dr. Silence had warned me, he was about to be obsessed, and was savagely, though vainly, resisting.
@@ -4523,7 +4523,7 @@ The rest of the experiment was witnessed by us standing. It came, too, with a cu
 I shall never forget the figure of Colonel Wragge standing there beside me, upright and unshaken, squarely planted on his feet, looking about him, puzzled beyond belief, yet full of a fighting anger. Framed by the white walls, the red glow of the lamps upon his streaming cheeks, his eyes glowing against the deathly pallor of his skin, breathing hard and making convulsive efforts of hands and body to keep himself under control, his whole being roused to the point of savage fighting, yet with nothing visible to get at anywhere—he stood there, immovable against odds. And the strange contrast of the pale skin and the burning face I had never seen before, or wish to see again.
 
 ===Chinese===
-"稳住！"约翰·寂静的声音在我耳畔悄声响起，我一惊，抬起头，只见上校已经从椅子里站了起来。医生也站了起来。我跟着起身，这才头一回看清了碗里的情形。叫我既惊且惧的是，我看见那里面的东西正翻腾着。那血，正因为某种动静而骚动不安。
+“稳住！”约翰·寂静的声音在我耳畔悄声响起，我一惊，抬起头，只见上校已经从椅子里站了起来。医生也站了起来。我跟着起身，这才头一回看清了碗里的情形。叫我既惊且惧的是，我看见那里面的东西正翻腾着。那血，正因为某种动静而骚动不安。
 
 这场实验余下的部分，是我们站着看完的。而它的到来，也带着一种古怪的突然。再也没有做梦的份儿了——至少对我是如此。
 
@@ -4551,11 +4551,11 @@ I gave a dreadful start. The doctor turned to look at me for an instant, and the
 
 随即他忽然张开嘴，说起话来；那变了嗓音的声响，虽然深沉而悦耳，却把我冷得透心，叫我的心以一种叫人不自在的急速跳将起来。那个生灵，正如他所惧怕的那样，已经控制住了他的脑子，正借着他的嘴说话。
 
-"在我面前，我看见一片黑暗，如同埃及的黑暗。"那个陌生的嗓音说道，那嗓音似乎一半是他自己的、一半又属于另一个，"而从这片黑暗里，它们来了，它们来了。"
+“在我面前，我看见一片黑暗，如同埃及的黑暗。”那个陌生的嗓音说道，那嗓音似乎一半是他自己的、一半又属于另一个，“而从这片黑暗里，它们来了，它们来了。”
 
-我惊骇地一哆嗦。医生转过脸看了我一瞬，随即便把注意力集中到我们主人的身影上；我凭着某种直觉领悟到：他在那儿，是为了守望一场人类所见过的、最为离异的较量——守望它，必要时，则出手护持。
+我惊骇地一哆嗦。医生转过脸看了我一瞬，随即便把注意力集中到我们主人的身影上；我凭着某种直觉领悟到：他在那儿，是为了守望一场人类所见过的、最为离奇的较量——守望它，必要时，则出手护持。
 
-"他正被制住——被附体。"他隔着阴影向我悄声说。他脸上是一副奇绝的神情，一半是凯旋，一半是钦慕。
+“他正被制住——被附体。”他隔着阴影向我悄声说。他脸上是一副奇绝的神情，一半是凯旋，一半是钦慕。
 
 ===Original===
 Even as Colonel Wragge spoke, it seemed to me that this visible darkness began to increase, pouring up thickly out of the ground by the hearth, rising up in sheets and veils, shrouding our eyes and faces. It stole up from below—an awful blackness that seemed to drink in all the radiations of light in the building, leaving nothing but the ghost of a radiance in their place. Then, out of this rising sea of shadows, issued a pale and spectral light that gradually spread itself about us, and from the heart of this light I saw the shapes of fire crowd and gather. And these were not human shapes, or the shapes of anything I recognised as alive in the world, but outlines of fire that traced globes, triangles, crosses, and the luminous bodies of various geometrical figures. They grew bright, faded, and then grew bright again with an effect almost of pulsation. They passed swiftly to and fro through the air, rising and falling, and particularly in the immediate neighbourhood of the Colonel, often gathering about his head and shoulders, and even appearing to settle upon him like giant insects of flame. They were accompanied, moreover, by a faint sound of hissing—the same sound we had heard that afternoon in the plantation.
@@ -4565,7 +4565,7 @@ Even as Colonel Wragge spoke, it seemed to me that this visible darkness began t
 ===Chinese===
 就在拉格上校说话的当口，我觉得这肉眼可见的黑暗，开始增浓起来，从炉床边的地里浓浓地涌出，如一片片、一重重地升起，罩住了我们的眼与脸。它从下头悄悄爬上来——一种骇人的黑，仿佛把这屋里一切光的辐射都吞了进去，留下的不过是光的一缕幽魂。紧接着，从这一片上涨的阴影之海里，透出一种苍白的、幽灵般的光，渐渐地在我们四周漫开；而从这片光的心脏里，我看见火的形状，攒聚拢来。这些并不是人的形状，也不是我所认识的、世上任何活物的形状，而是一些火的外廓，勾出圆球、三角、十字，以及各种几何图形那发光的形体。它们亮起来，又暗下去，接着又亮起来，带着一种近乎脉动的效果。它们在空气里飞快地穿来穿去，起起落落，尤以上校近旁最为密集，常常聚拢在他的头与肩四周，甚至像一只只巨大的火焰之虫，仿佛要落到他身上。而且，伴随着它们的，还有一阵隐约的嘶嘶声——正是那天下午我们在林地里听见的那同一种声响。
 
-"那是先于其主而来的火元素灵。"医生低声说，"作好准备。"
+“那是先于其主而来的火元素灵。”医生低声说，“作好准备。”
 
 ===Original===
 And while this weird display of the shapes of fire alternately flashed and faded, and the hissing echoed faintly among the dim rafters overhead, we heard the awful voice issue at intervals from the lips of the afflicted soldier. It was a voice of power, splendid in some way I cannot describe, and with a certain sense of majesty in its cadences, and, as I listened to it with quickly beating heart, I could fancy it was some ancient voice of Time itself, echoing down immense corridors of stone, from the depths of vast temples, from the very heart of mountain tombs.
@@ -4577,9 +4577,9 @@ Something grand came into the soldier's face. He was staring fixedly before him,
 ===Chinese===
 而在这火的形状的古怪显现忽明忽暗、那嘶嘶声在头顶昏暗的椽木间隐隐回荡之际，我们听见那可怖的嗓音，一阵阵地从那位受苦的军人唇间吐出。那是一种有力量的嗓音，以某种我无法言传的方式显得辉煌，它的抑扬里带着一种庄严；我以急跳的心倾听着它，竟能幻想那是时间本身某种古老的嗓音，顺着巨大的石之回廊、从巍峨神庙的深处、从大山陵墓的心里，一路回荡下来。
 
-"我已见我神圣之父，奥西里斯（Osiris），"那洪大的嗓音如雷，"我已驱散夜的幽暗。我已破土而出，与群星之神合而为一！"
+“我已见我神圣之父，奥西里斯（Osiris），”那洪大的嗓音如雷，“我已驱散夜的幽暗。我已破土而出，与群星之神合而为一！”
 
-一种壮严的东西，浮上了那位军人的脸。他定定地直视着前方，仿佛什么也没看见。
+一种庄严的东西，浮上了那位军人的脸。他定定地直视着前方，仿佛什么也没看见。
 
 ===Original===
 "Watch," whispered Dr. Silence in my ear, and his whisper seemed to come from very far away.
@@ -4599,21 +4599,21 @@ The voice ceased and the sound died away. Something about the face and figure of
 "The great Ritual," said Dr. Silence aside to me, very low, "the Book of the Dead. Now it's leaving him. Soon the blood will fashion it a body."
 
 ===Chinese===
-"看着。"约翰·寂静在我耳畔悄声说，他的低语仿佛从极远极远的地方飘来。
+“看着。”约翰·寂静在我耳畔悄声说，他的低语仿佛从极远极远的地方飘来。
 
 那张嘴再一次张开，那令人敬畏的嗓音再一次吐出。
 
-"托特（Thoth），"它嗡然作响，"已解开那束缚我口的、塞特（Set）的缠带。我已在大天风之中，占定了我的位置。"
+“托特（Thoth），”它嗡然作响，“已解开那束缚我口的、塞特（Set）的缠带。我已在大天风之中，占定了我的位置。”
 
 我听见夜里那一缕小风，带着它那哀悼了千秋的嗓音，在墙外、在屋顶上叹息。
 
-"听着！"我身边的医生说，那嗓音的雷鸣还在继续——
+“听着！”我身边的医生说，那嗓音的雷鸣还在继续——
 
-"我与你们一同隐匿，永不减损的群星啊。我在——火——之——殿——中，记得我的名！"
+“我与你们一同隐匿，永不减损的群星啊。我在——火——之——殿——中，记得我的名！”
 
 嗓音止了，声响也消散了。我觉得，拉格上校的脸与身形，有什么松弛了下来。那可怖的神情，从他脸上褪去了。附在他身上的那个生灵，走了。
 
-"那是伟大的仪轨，"寂静医生隔着我、极低地悄声说，"《死者之书》。它现在正离开他。很快，血就要为它塑出一个形体了。"
+“那是伟大的仪轨，”寂静医生隔着我、极低地悄声说，“《死者之书》。它现在正离开他。很快，血就要为它塑出一个形体了。”
 
 ===Original===
 Colonel Wragge, who had stood absolutely motionless all this time, suddenly swayed, so that I thought he was going to fall—and, but for the quick support of the doctor's arm, he probably would have fallen, for he staggered as in the beginning of collapse.
@@ -4629,9 +4629,9 @@ We were both gazing at the bowl, now almost empty; the Colonel stooped so low I 
 ===Chinese===
 拉格上校在这一整段时间里纹丝不动地站着，这时忽然一晃，晃得我以为他就要倒下去——若不是医生的胳膊及时一托，他多半真就倒下去了，因为他踉跄着，像是一个即将虚脱的人。
 
-"我醉于奥西里斯的酒，"他喊——这一回，有一半是他自己的嗓音了——"可是荷鲁斯（Horus），那永恒的守望者，护在我的路途——以保——平安。"嗓音衰了下去、泄了下来，消散在一种几乎像是哀号的声音里。
+“我醉于奥西里斯的酒，”他喊——这一回，有一半是他自己的嗓音了——“可是荷鲁斯（Horus），那永恒的守望者，护在我的路途——以保——平安。”嗓音衰了下去、泄了下来，消散在一种几乎像是哀号的声音里。
 
-"现在，仔细看着，"寂静医生提高了嗓音说，"因为那声哀号之后，紧接着来的便是火！"
+“现在，仔细看着，”寂静医生提高了嗓音说，“因为那声哀号之后，紧接着来的便是火！”
 
 我不由自主地打起战来；空气里毫无预兆地起了一种可怖的变化；我的两腿在我身子的重量下软得像纸，只好靠住桌子支撑着自己。我看见拉格上校也带着一种萎顿的样子，朝前倾着。火的形状已尽数消失，可他的脸仍被那几盏红灯照亮，那一缕苍白的、游移的月光，像雾似的在他身后升起。
 
@@ -4657,7 +4657,7 @@ There was a sudden roar as of flame from the very mouth of the pit, and for the 
 ===Chinese===
 可寂静医生在那一瞬间所做的，是如此地出人意料，又如此地叫我猝不及防，以至我至今都未能真正弄明白它的性质，而他也始终不曾觉得该向我详细解释一番。他发出了一声带着命令之意的声响——一边这么做，一边上前一步，挡在了我和那张脸之间。于是那个眼看就要大功告成的身形，他便从我的视野里遮了去——而且我向来以为，他是存心把它从我眼前遮去的。
 
-"火！"他喊，"火！小心！"
+“火！”他喊，“火！小心！”
 
 地渊之口猛地发出一声仿佛烈焰的咆哮，有那么一秒钟的工夫，满室亮如白昼。一道炫目的闪光掠过我的脸，有一瞬间的热，仿佛要把皮肤、血肉、骨头都炙得蜷缩起来。接着是脚步声，我听见拉格上校发出一声大叫，比我平生所知的任何人声都更狂野。那股热，一阵风似的把我肺里的气全抽了去；而那一片光，消失之际，把我的视觉也一并席卷进了四合的黑暗里。
 
@@ -4673,7 +4673,7 @@ After the sheet of flame, a wind raged round the building as though it would lif
 
 那一片火光之后，一阵狂风绕着这建筑肆虐，仿佛要把屋顶掀掉，可随即又像它来时那样，骤然地过去了。在随之而来的那一片死寂里，我看见那身形已不见了，而医生正俯身在地板上的拉格上校身旁，想把他扶成坐着的姿势。
 
-"光，"他平静地说，"再多点光。把灯罩摘了。"
+“光，”他平静地说，“再多点光。把灯罩摘了。”
 
 ===Original===
 Colonel Wragge sat up and the glare of the unshaded lamps fell upon his face. It was grey and drawn, still running heat, and there was a look in the eyes and about the corners of the mouth that seemed in this short space of time to have added years to its age. At the same time, the expression of effort and anxiety had left it. It showed relief.
@@ -4689,13 +4689,13 @@ He gave me a swift glance to hide the bowl, standing between me and our host whi
 ===Chinese===
 拉格上校坐起身来，那摘了罩子的灯的强光落在他脸上。那是一张灰白而扭曲的脸，还冒着热气；他的眼里、嘴角四周，有一种神情，仿佛就在这短短一瞬间，已给这张脸添了好些年的岁数。可与此同时，那副勉力与焦虑的神情，也从脸上褪去了。它显出了如释重负。
 
-"走了！"他说，迷迷瞪瞪地抬头望着医生，挣扎着站起身来，"谢天谢地！它总算走了。"他四下里打量着这间洗衣房，仿佛要弄清楚自己身在何处。"它制住我了吗——它附了我的身了吗？我胡说八道了吗？"他直统统地问，"那股热一来之后的事，我什么都不记得了——"
+“走了！”他说，迷迷瞪瞪地抬头望着医生，挣扎着站起身来，“谢天谢地！它总算走了。”他四下里打量着这间洗衣房，仿佛要弄清楚自己身在何处。“它制住我了吗——它附了我的身了吗？我胡说八道了吗？”他直统统地问，“那股热一来之后的事，我什么都不记得了——”
 
-"过几分钟您就会复原的。"医生说。叫我万分惊恐的是，我看见他正偷偷地擦去那张脸上几处暗色的渍痕。"咱们的实验成功了，而且——"
+“过几分钟您就会复原的。”医生说。叫我万分惊恐的是，我看见他正偷偷地擦去那张脸上几处暗色的渍痕。“咱们的实验成功了，而且——”
 
 他飞快地朝我使了个眼色，叫我藏起那只碗，一面挡在我和主人之间，我则赶紧把那只碗塞到最近那口大锅的盖子底下。
 
-"——而且咱们谁都没伤着。"他收尾道。
+“——而且咱们谁都没伤着。”他收尾道。
 
 ===Original===
 "And fires?" he asked, still dazed, "there'll be no more fires?"
@@ -4713,19 +4713,19 @@ Colonel Wragge pulled himself together and got upon his feet. The words conveyed
 "Thanks to you—both, yes." He drew a deep breath, and mopped his face, and even attempted a smile. He made me think of a man coming from the battlefield with the stains of fighting still upon him, but scornful of his wounds. Then he turned gravely towards the doctor with a question in his eyes. Memory had returned and he was himself again.
 
 ===Chinese===
-"那么火呢？"他问，仍旧迷迷瞪瞪的，"不会再有火了吧？"
+“那么火呢？”他问，仍旧迷迷瞪瞪的，“不会再有火了吧？”
 
-"它已被驱散了——至少，驱散了一部分。"寂静医生谨慎地答道。
+“它已被驱散了——至少，驱散了一部分。”寂静医生谨慎地答道。
 
-"那么开枪的那个人呢，"他接着说，我想他对自己在说些什么，只是一知半解，"您把*那个*查清楚了吗？"
+“那么开枪的那个人呢，”他接着说，我想他对自己在说些什么，只是一知半解，“您把*那个*查清楚了吗？”
 
-"有一个形体显形了。"医生简短地说，"幕后指挥这一切的，究竟是怎样一种智识，我现在是确凿无疑地知道了。"
+“有一个形体显形了。”医生简短地说，“幕后指挥这一切的，究竟是怎样一种智识，我现在是确凿无疑地知道了。”
 
 拉格上校打起精神，站直了身子。这些话，眼下对他还没传达出什么清晰的意思。可他的记忆正在一点一点地回来，他正试着把那些碎片，拼成一个连贯的整体。他微微打了个寒颤，因为那地方忽然间冷了下来。空气又空了，了无生气。
 
-"您这下觉得全好了。"寂静医生说，那口气，像一个人在陈述一个事实，而不是在发问。
+“您这下觉得全好了。”寂静医生说，那口气，像一个人在陈述一个事实，而不是在发问。
 
-"多亏了二位——是的。"他深吸了一口气，抹了把脸，甚至还试着挤出一个微笑。他叫我联想到一个刚从战场上下来的人，身上还带着厮杀的斑驳，却对自己的伤满不在乎。随即他神色郑重地转向医生，眼里带着一个疑问。记忆已然归来，他又做回了他自己。
+“多亏了二位——是的。”他深吸了一口气，抹了把脸，甚至还试着挤出一个微笑。他叫我联想到一个刚从战场上下来的人，身上还带着厮杀的斑驳，却对自己的伤满不在乎。随即他神色郑重地转向医生，眼里带着一个疑问。记忆已然归来，他又做回了他自己。
 
 ===Original===
 "Precisely what I expected," the doctor said calmly; "a fire elemental sent upon its mission in the days of Thebes, centuries before Christ, and tonight, for the first time all these thousands of years, released from the spell that originally bound it."
@@ -4741,17 +4741,17 @@ John Silence inclined his head slowly. "I think so," he said quietly. "Your brot
 "But burying what?" asked the soldier faintly, stepping backwards towards the support of the wall.
 
 ===Chinese===
-"正如我所料。"医生平静地说，"一个在基督降生之前几个世纪、在底比斯（Thebes）那个年代，被遣上它这趟差使的火元素灵；而今夜，是这数千年来头一回，它从最初束缚它的那道咒缚里被释放了出来。"
+“正如我所料。”医生平静地说，“一个在基督降生之前几个世纪、在底比斯（Thebes）那个年代，被遣上它这趟差使的火元素灵；而今夜，是这数千年来头一回，它从最初束缚它的那道咒缚里被释放了出来。”
 
 我们瞠目结舌地望着他，拉格上校张着嘴，话却吐不出来。
 
-"而且，只要咱们往下挖，"他意味深长地接着说，指着那黑色曾从地里涌上来的地板，"咱们便会发现一条地下的通道——多半是一条地道——直通十二英亩林。那是一个——您的前任——所造。"
+“而且，只要咱们往下挖，”他意味深长地接着说，指着那黑色曾从地里涌上来的地板，“咱们便会发现一条地下的通道——多半是一条地道——直通十二英亩林。那是——您的前任——所造。”
 
-"一条我哥哥造的地道！"那军人倒抽一口气，"那么舍妹应该知道——她当年和他住在一处——"他猛地住了口。
+“一条我哥哥造的地道！”那军人倒抽一口气，“那么舍妹应该知道——她当年和他住在一处——”他猛地住了口。
 
-约翰·寂静缓缓点了点头。"我是这么想的。"他平静地说，"令兄无疑也和您一样，深受其苦。"他顿了顿——在那一顿里，拉格上校似乎深深地陷入了思绪——又接下去说，"他试着借由把它埋进林子里，求得太平，又用那些古老公式的咒术，像一道巨大的魔法之环似的，把那片林子环绕起来。所以，那个人所见的、在地上燃烧的星星——"
+约翰·寂静缓缓点了点头。“我是这么想的。”他平静地说，“令兄无疑也和您一样，深受其苦。”他顿了顿——在那一顿里，拉格上校似乎深深地陷入了思绪——又接下去说，“他试着借由把它埋进林子里，求得太平，又用那些古老公式的咒术，像一道巨大的魔法之环似的，把那片林子环绕起来。所以，那个人所见的、在地上燃烧的星星——”
 
-"可埋的是什么？"那军人声音虚浮地问，一步步退向墙壁的支撑。
+“可埋的是什么？”那军人声音虚浮地问，一步步退向墙壁的支撑。
 
 ===Original===
 Dr. Silence regarded us both intently for a moment before he replied. I think he weighed in his mind whether to tell us now, or when the investigation was absolutely complete.
@@ -4765,11 +4765,11 @@ Colonel Wragge dropped down upon the nearest chair, hanging breathlessly on ever
 ===Chinese===
 寂静医生先把我们两个都凝神地端详了片刻，才作回答。我想，他在心里掂量着：是现在就告诉我们，还是等这桩查究彻彻底底地告终了再说。
 
-"那具木乃伊，"过了一会儿，他轻声说，"令兄从它安息了几个世纪的所在取走、带回家——带到这儿来的、那具木乃伊。"
+“那具木乃伊，”过了一会儿，他轻声说，“令兄从它安息了几个世纪的所在取走、带回家——带到这儿来的、那具木乃伊。”
 
 拉格上校一屁股坐到最近那张椅子上，屏着气，一字不漏地听着。他惊得一句话也说不出来。
 
-"那是某个要人的木乃伊——多半是一位祭司——受那个时代的仪轨之魔法所护，免遭惊扰与亵渎。因为他们懂得，如何把一股元素之力，附在木乃伊上、和它一同锁进陵墓里，好让这股力量，哪怕过了若干世代，仍能自行指向任何一个胆敢冒犯它的人。在眼下这一桩里，那是一股火之元素灵。"
+“那是某个要人的木乃伊——多半是一位祭司——受那个时代的仪轨之魔法所护，免遭惊扰与亵渎。因为他们懂得，如何把一股元素之力，附在木乃伊上、和它一同锁进陵墓里，好让这股力量，哪怕过了若干世代，仍能自行指向任何一个胆敢冒犯它的人。在眼下这一桩里，那是一股火之元素灵。”
 
 ===Original===
 Dr. Silence crossed the floor and turned out the lamps one by one. He had nothing more to say for the moment. Following his example, I folded the table together and took up the chairs, and our host, still dazed and silent, mechanically obeyed him and moved to the door.
@@ -4804,7 +4804,7 @@ I sprang up and made a hurried toilet, while my companion sat and talked. He loo
 ===Chinese===
 可即便是那些关于木乃伊的神秘暗示，或是挖掘有望揭开真相的前景，也都没能拦住过去十二个钟头那种高度亢奋之后所爆发的反应；我睡了个死去一般沉的觉，无梦，也不曾受扰。一只手搭上我的肩头，把我弄醒了；我看见寂静医生立在床边，已穿戴齐整、准备出门。
 
-"来吧，"他说，"该喝下午茶了。你这一觉，睡了差不多十二个钟头。"
+“来吧，”他说，“该喝下午茶了。你这一觉，睡了差不多十二个钟头。”
 
 我一跃而起，匆匆地拾掇了一番，我的同伴则坐着说话。他看上去神清气爽、歇够了，举止甚至比平常还要沉静。
 
@@ -4820,15 +4820,15 @@ But Dr. Silence shook his head.
 "This case is really typical of all stories of mummy-haunting, and none of them are cases to trifle with," he explained, "for the mummies of important people—kings, priests, magicians—were laid away with profoundly significant ceremonial, and were very effectively protected, as you have seen, against desecration, and especially against destruction.
 
 ===Chinese===
-"拉格上校已经备好了铁锹和镐头。我们这就出去，把那具木乃伊挖出来。"他说，"没什么理由我们不能搭明早的火车离开。"
+“拉格上校已经备好了铁锹和镐头。我们这就出去，把那具木乃伊挖出来。”他说，“没什么理由我们不能搭明早的火车离开。”
 
-"你要是今晚走，我也随时奉陪。"我老老实实地说。
+“你要是今晚走，我也随时奉陪。”我老老实实地说。
 
 可寂静医生摇了摇头。
 
-"这事我必须亲眼看到底。"他正色说道，那口气叫我寻思，他多半仍预感着还会有什么严重的事情。他一边说，我一边穿戴，他便继续讲下去。
+“这事我必须亲眼看到底。”他正色说道，那口气叫我寻思，他多半仍预感着还会有什么严重的事情。他一边说，我一边穿戴，他便继续讲下去。
 
-"这一桩案子，实在是一切木乃伊作祟故事的典型，而这类案子，没有一桩是可以掉以轻心的，"他解释道，"因为那些要人——国王、祭司、术士——的木乃伊，下葬时都伴以意味深远的仪轨，而且正如你们所见，被极为有效地护佑着，免遭亵渎，尤其是免遭毁坏。
+“这一桩案子，实在是一切木乃伊作祟故事的典型，而这类案子，没有一桩是可以掉以轻心的，”他解释道，“因为那些要人——国王、祭司、术士——的木乃伊，下葬时都伴以意味深远的仪轨，而且正如你们所见，被极为有效地护佑着，免遭亵渎，尤其是免遭毁坏。
 
 ===Original===
 "The general belief," he went on, anticipating my questions, "held, of course, that the perpetuity of the mummy guaranteed that of its Ka—the owner's spirit—but it is not improbable that the magical embalming was also used to retard reincarnation, the preservation of the body preventing the return of the spirit to the toil and discipline of earth-life; and, in any case, they knew how to attach powerful guardian-forces to keep off trespassers. And anyone who dared to remove the mummy, or especially to unwind it—well," he added, with meaning, "you have seen—and you will see."
@@ -4836,7 +4836,7 @@ But Dr. Silence shook his head.
 I caught his face in the mirror while I struggled with my collar. It was deeply serious. There could be no question that he spoke of what he believed and knew.
 
 ===Chinese===
-"通行的那种信仰，"他接着说，预先答了我心里的问题，"当然认为，木乃伊的永存，便担保了它的卡（Ka）——即主人的灵魂——的永存；可那种魔法的防腐，多半也另有一个用途，便是延缓转世，借由肉身的保存，挡住灵魂重新回到尘世生活的劳苦与磨砺里去；而且无论如何，他们懂得如何附上强大的守护之力，好把擅入者挡在外面。而任何一个胆敢搬走木乃伊、尤其是胆敢解其缠带的人——呃，"他意味深长地补了一句，"你们已经见识了——而且你们还会见识。"
+“通行的那种信仰，”他接着说，预先答了我心里的问题，“当然认为，木乃伊的永存，便担保了它的卡（Ka）——即主人的灵魂——的永存；可那种魔法的防腐，多半也另有一个用途，便是延缓转世，借由肉身的保存，挡住灵魂重新回到尘世生活的劳苦与磨砺里去；而且无论如何，他们懂得如何附上强大的守护之力，好把擅入者挡在外面。而任何一个胆敢搬走木乃伊、尤其是胆敢解其缠带的人——呃，”他意味深长地补了一句，“你们已经见识了——而且你们还会见识。”
 
 我同硬领子较劲的时候，从镜子里瞥见了他的脸。那张脸深沉而严肃。毫无疑问，他所说的是他所信、他所知的。
 
@@ -4852,15 +4852,15 @@ I caught his face in the mirror while I struggled with my collar. It was deeply 
 "Ah, Miss Wragge," he repeated with increased gravity, "Miss Wragge—"
 
 ===Chinese===
-"那个把它带到这里来的、爱旅行的哥哥，想必也被它缠过，"他接着说，"因为他曾试着把它埋进林子里、再画一道魔法之环把它圈起来，借此驱走它。真正的仪轨之学，他想必也懂得一些，因为那个人所见的星星，当然就是他在那道环上、间隔着描下的、仍在燃烧的五芒星（pentagrams）的残余。只不过他懂得还不够多，又或者，他不知道那木乃伊的守护者是一股火之力。火，是不能被火关住的——虽说，正如你们所见，火倒能把它释放出来。"
+“那个把它带到这里来的、爱旅行的哥哥，想必也被它缠过，”他接着说，“因为他曾试着把它埋进林子里、再画一道魔法之环把它圈起来，借此驱走它。真正的仪轨之学，他想必也懂得一些，因为那个人所见的星星，当然就是他在那道环上、间隔着描下的、仍在燃烧的五芒星（pentagrams）的残余。只不过他懂得还不够多，又或者，他不知道那木乃伊的守护者是一股火之力。火，是不能被火关住的——虽说，正如你们所见，火倒能把它释放出来。”
 
-"那么，洗衣房里那个可怕的身形呢？"我问，见他这般肯开口，激动得很。
+“那么，洗衣房里那个可怕的身形呢？”我问，见他这般肯开口，激动得很。
 
-"毫无疑问，那正是木乃伊的卡本身，始终在它的代理人——那元素灵——的幕后操弄着，而且多半已有好几千岁了。"
+“毫无疑问，那正是木乃伊的卡本身，始终在它的代理人——那元素灵——的幕后操弄着，而且多半已有好几千岁了。”
 
-"那么拉格小姐呢——？"我又大着胆子问了一句。
+“那么拉格小姐呢——？”我又大着胆子问了一句。
 
-"啊，拉格小姐，"他带着愈发凝重的语气重复道，"拉格小姐——"
+“啊，拉格小姐，”他带着愈发凝重的语气重复道，“拉格小姐——”
 
 ===Original===
 A knock at the door brought a servant with word that tea was ready, and the Colonel had sent to ask if we were coming down. The thread was broken. Dr. Silence moved to the door and signed to me to follow. But his manner told me that in any case no real answer would have been forthcoming to my question.
@@ -4872,7 +4872,7 @@ He paused at the door and looked back at me, and with that he left me to finish 
 ===Chinese===
 一声敲门，送来一个仆人，传话说下午茶备好了，上校派人问我们下不下去。话头就此断了。寂静医生走到门口，示意我跟上。可他的神情告诉我，无论如何，对我的那个问题，他是不会有什么真正的回答的。
 
-"那么开挖的地点呢，"我按捺不住好奇地问，"你是靠某种占卜的法子去找呢，还是——？"
+“那么开挖的地点呢，”我按捺不住好奇地问，“你是靠某种占卜的法子去找呢，还是——？”
 
 他在门口停了停，回头看了我一眼，就此把我留下，让我把穿戴收尾。
 
@@ -4884,7 +4884,7 @@ It was growing dark when the three of us silently made our way to the Twelve Acr
 ===Chinese===
 我们三个默然地朝十二英亩林地走去时，天色正暗下来；天空阴云密布，一股黑风从东方刮来。阴郁笼罩着那座老宅，空气里仿佛满是叹息。我们发现工具已在林子边上备好，便各自扛上一件，紧跟着我们的领头人进了林子。他径直往前走了约莫二十来码，便停了下来。他脚下，正是那几处烧过的地方之一、那个焦黑的圆圈。在周围白草的映衬下，它勉强可辨。
 
-"这样的地方，一共有三处。"他说，"它们彼此连成一条直线。从任何一处下手，都能挖到那条地道——那条把洗衣房——也就是原先的博物馆——和如今木乃伊埋藏的那间墓室连通起来的地道。"
+“这样的地方，一共有三处。”他说，“它们彼此连成一条直线。从任何一处下手，都能挖到那条地道——那条把洗衣房——也就是原先的博物馆——和如今木乃伊埋藏的那间墓室连通起来的地道。”
 
 ===Original===
 He at once cleared away the burnt grass and began to dig; we all began to dig. While I used the pick, the others shovelled vigorously. No one spoke. Colonel Wragge worked the hardest of the three. The soil was light and sandy, and there were only a few snakelike roots and occasional loose stones to delay us. The pick made short work of these. And meanwhile the darkness settled about us and the biting wind swept roaring through the trees overhead.
@@ -4898,7 +4898,7 @@ Then, quite suddenly, without a cry, Colonel Wragge disappeared up to his neck.
 
 接着，毫无预兆地，连一声叫喊都没有，拉格上校一下子没到了脖子。
 
-"地道！"医生喊，帮着把他拽了出来，他涨红着脸、喘着气、满身是沙和汗，"现在，让我来领路。"说罢便灵巧地滑进了那个洞里，不一会儿，我们便听见他那被沙和距离闷住了的嗓音，从下面传上来。
+“地道！”医生喊，帮着把他拽了出来，他涨红着脸、喘着气、满身是沙和汗，“现在，让我来领路。”说罢便灵巧地滑进了那个洞里，不一会儿，我们便听见他那被沙和距离闷住了的嗓音，从下面传上来。
 
 ===Original===
 "Hubbard, you come next, and then Colonel Wragge—if he wishes," we heard.
@@ -4914,13 +4914,13 @@ In this slow, laborious fashion we wormed our way along a tunnel that had been r
 We had travelled in this way for ten minutes, and gone perhaps as much as ten yards, when I lost my grasp of the doctor's heel.
 
 ===Chinese===
-"哈伯德，你下一个，然后是拉格上校——如果他愿意的话。"我们听见他这么说。
+“哈伯德，你下一个，然后是拉格上校——如果他愿意的话。”我们听见他这么说。
 
-"我当然跟着你。"他望着我手脚并用地爬进去的样子说。
+“我当然跟着你。”他望着我手脚并用地爬进去的样子说。
 
 洞口这下大些了，我四肢着地，爬进了一条不比一根大下水管道粗多少的通道，发觉自己置身于彻底的黑暗里。一分钟后，一声沉闷的钝响、紧跟着一阵松沙的瀑布，宣告了上校的到来。
 
-"抓住我的脚后跟，"寂静医生喊，"拉格上校再抓你的。"
+“抓住我的脚后跟，”寂静医生喊，“拉格上校再抓你的。”
 
 我们就这么慢吞吞、苦哈哈地，沿着一条地道蜿蜒前行；那地道是从流沙里粗粗挖出来的，靠一些木柱和木桩笨拙地撑着。我觉得，任何一个瞬间，我们都可能被活埋。我们眼前一寸也看不见，只能摸着柱子和墙壁、摸索着前行。呼吸很困难，我身后的上校也进展迟缓，因为我们身子这般蜷缩的姿势实在很吃力。
 
@@ -4932,7 +4932,7 @@ We had travelled in this way for ten minutes, and gone perhaps as much as ten ya
 Yet even before there was light, an indefinable sensation of awe came over us all. In this hole in the sand, some three feet under ground, we stood side by side, cramped and huddled, struck suddenly with an over whelming apprehension of something ancient, something formidable, something incalculably wonderful, that touched in each one of us a sense of the sublime and the terrible even before we could see an inch before our faces. I know not how to express in language this singular emotion that caught us here in utter darkness, touching no sense directly, it seemed, yet with the recognition that before us in the blackness of this underground night there lay something that was mighty with the mightiness of long past ages.
 
 ===Chinese===
-"啊！"我听见他的嗓音，似乎是从我头顶某处传来的。他正站在一处空旷的地方，下一刻我便立到了他身旁。拉格上校沉重地跟了上来，他也直起身、站着。然后，寂静医生摸出蜡烛，我们听见了一阵划火柴的准备声。
+“啊！”我听见他的嗓音，似乎是从我头顶某处传来的。他正站在一处空旷的地方，下一刻我便立到了他身旁。拉格上校沉重地跟了上来，他也直起身、站着。然后，寂静医生摸出蜡烛，我们听见了一阵划火柴的准备声。
 
 然而，甚至还没等有了光，一种无法言说的敬畏之感便已攫住了我们所有人。在这沙里的一个洞中，在地下约莫三英尺深的地方，我们并肩站着，蜷曲、挤挨，骤然被一种压倒性的预感击中——预感到某种古老的、某种可畏的、某种不可估量地奇妙的东西；它在每一个人心里，都触动了一种崇高与可怖之感，甚至在我们能看见眼前一寸之前。我不知道该怎样用言语来表达这种奇异的情感——它是在这彻彻底底的黑暗里攫住我们的，似乎并不直接触及任何一种感官，却又伴随着这样一种认知：在我们面前，在这地下之夜的漆黑里，躺着某种带着久远年代之大威能的东西。
 
@@ -4960,7 +4960,7 @@ Dr. Silence said nothing. He stooped down and began to make a search of the cham
 ===Chinese===
 寂静医生点燃三支蜡烛，分给我们每人一支。他又把第四支插在他右侧靠墙的沙里，再插一支，用来标出地道的入口。我们站着，四下里打量，本能地屏住了呼吸。
 
-"空的，老天爷！"拉格上校叫起来。他话音里带着激动的颤。紧接着，他的目光落到地上，又补了一句，"还有脚印——瞧——沙里有脚印！"
+“空的，老天爷！”拉格上校叫起来。他话音里带着激动的颤。紧接着，他的目光落到地上，又补了一句，“还有脚印——瞧——沙里有脚印！”
 
 寂静医生什么也没说。他弯下腰，开始在这间墓室里搜找起来；他挪动的时候，我的目光追着他那个蹲伏的身影，留意到那些怪诞、扭曲的影子，顺着他、漫过墙壁和顶棚。这里那里，一缕缕细细的松沙，嗤嗤地顺着壁面淌下来。空气里饱含着淡淡的、却辛辣的气味，纹丝不动地躺着，那几支蜡烛的火苗，简直像是画在空气上的，一动也不动。
 
@@ -4984,9 +4984,9 @@ He was standing exactly in the centre of the little chamber when this happened, 
 ===Chinese===
 这事发生时，他正站在小墓室的正中央，他当即用脚把沙子扒开。不到一分钟，一片光滑的表面露了出来——那是一片木质盖板的表面。下一件事，我便看见他已掀起了它，正朝下面一个空间里张望。一瞬间，一股硝石与沥青的浓烈气味，混着一些陌生的、研成粉末的香料的奇异芬芳，从那揭开的口子里升起，充满了整间墓室，刺得人喉咙发痒，熏得人眼睛淌水、发疼。
 
-"木乃伊！"寂静医生隔着蜡烛、抬头望进我们的脸，悄声说；他说出这个词的时候，我觉得那位军人朝我一歪、靠了过来，我听见他的呼吸就在我耳边。
+“木乃伊！”寂静医生隔着蜡烛、抬头望进我们的脸，悄声说；他说出这个词的时候，我觉得那位军人朝我一歪、靠了过来，我听见他的呼吸就在我耳边。
 
-"木乃伊！"他又压低了嗓音重复道，其时我们已挤上前去看。
+“木乃伊！”他又压低了嗓音重复道，其时我们已挤上前去看。
 
 ===Original===
 It is difficult to say exactly why the sight should have stirred in me so prodigious an emotion of wonder and veneration, for I have had not a little to do with mummies, have unwound scores of them, and even experimented magically with not a few. But there was something in the sight of that grey and silent figure, lying in its modern box of lead and wood at the bottom of this sandy grave, swathed in the bandages of centuries and wrapped in the perfumed linen that the priests of Egypt had prayed over with their mighty enchantments thousands of years before—something in the sight of it lying there and breathing its own spice-laden atmosphere even in the darkness of its exile in this remote land, something that pierced to the very core of my being and touched that root of awe which slumbers in every man near the birth of tears and the passion of true worship.
@@ -5018,7 +5018,7 @@ The earthen plates covered with hieroglyphics still lay beside the mummy, and ro
 ===Chinese===
 空气里响起一阵轻柔的嘶嘶声，医生飞快地往后退。那声音逼近了我们的脸，随即又仿佛在四壁和顶棚上盘桓。
 
-"这是火之最后的余烬——仍在等候它的大功彻底告成。"他喃喃道；可我听着那字句、听着那嘶嘶声，都像是远在天边的事，因为我的心仍忙着随那灵魂一同穿过死亡之七殿，倾听着人类所知的最宏大仪轨的回声。
+“这是火之最后的余烬——仍在等候它的大功彻底告成。”他喃喃道；可我听着那字句、听着那嘶嘶声，都像是远在天边的事，因为我的心仍忙着随那灵魂一同穿过死亡之七殿，倾听着人类所知的最宏大仪轨的回声。
 
 那些刻满象形文字的陶板，仍搁在木乃伊旁边；而在它四周，依着罗盘的四个方位，仔细地摆着那四只罐子——长着鹰头、胡狼头、犬面狒狒头和人头的四只罐子，那是用来放置头发、指甲、心脏以及身体其他特别部位的罐子。甚至连护符、铜镜、那几尊蓝色陶土烧制的卡之雕像，以及那盏七芯灯，也都还在。唯独那枚神圣的圣甲虫，不见了。
 
@@ -5028,7 +5028,7 @@ The earthen plates covered with hieroglyphics still lay beside the mummy, and ro
 The hissing, that was like the hissing of an invisible flame, had ceased; only from time to time we heard it as though it passed backwards and forwards in the tunnel; and we stood looking into each other's faces without speaking.
 
 ===Chinese===
-"它不仅被人从古老的安息之所里硬扯了出来，"我听见寂静医生以一种庄严的嗓音说道，目光定定地望着拉格上校，"而且缠带还被解开了一部分，"——他指了指胸前的缠带——"而且——喉咙上的那枚圣甲虫，也被人取走了。"
+“它不仅被人从古老的安息之所里硬扯了出来，”我听见寂静医生以一种庄严的嗓音说道，目光定定地望着拉格上校，“而且缠带还被解开了一部分，”——他指了指胸前的缠带——“而且——喉咙上的那枚圣甲虫，也被人取走了。”
 
 那一阵嘶嘶声——那阵像一团看不见的火发出的嘶嘶声——已经停了；只是偶尔地，我们还能听见它，仿佛它在地道里来回穿行；我们便那么站着，彼此对望着脸，谁也不说话。
 
@@ -5050,17 +5050,17 @@ Colonel Wragge made a movement of assent with his head.
 ===Chinese===
 过了一会儿，拉格上校猛一使劲，撑住了自己。我听见那声音在他喉咙里卡了一阵，才真正听得见。
 
-"舍妹。"他说，声音极低。接着便是长长的一段沉默，最后还是约翰·寂静打破了它。
+“舍妹。”他说，声音极低。接着便是长长的一段沉默，最后还是约翰·寂静打破了它。
 
-"它必须归位。"他意味深长地说。
+“它必须归位。”他意味深长地说。
 
-"我毫不知情。"那军人说，逼着自己说出他不愿说的话，"毫不知情。"
+“我毫不知情。”那军人说，逼着自己说出他不愿说的话，“毫不知情。”
 
-"它必须放回去。"对方又说了一遍，"要是现在还不算太迟的话。因为我恐怕——我恐怕——"
+“它必须放回去。”对方又说了一遍，“要是现在还不算太迟的话。因为我恐怕——我恐怕——”
 
 拉格上校点了点头，做了一个应允的动作。
 
-"一定放回去。"他说。
+“一定放回去。”他说。
 
 ===Original===
 The place was still as the grave.
@@ -5080,7 +5080,7 @@ A distant shuffling noise became distinctly audible coming from a point about ha
 
 医生正要把盖板重新盖到木乃伊上，忽然像中了弹似的，直起了身。
 
-"有什么东西过来了。"拉格上校压着嗓子说，而医生那双、朝地道那个小小的口子里张望的眼睛，给我指明了真正的方向。
+“有什么东西过来了。”拉格上校压着嗓子说，而医生那双、朝地道那个小小的口子里张望的眼睛，给我指明了真正的方向。
 
 一阵远远的、窸窸窣窣的拖曳声，变得清晰可闻，它从我们费了那么大劲才钻进来的那条地道、约莫一半的地方传来。
 
@@ -5096,13 +5096,13 @@ He stared about him with a look of resolution that made his face almost noble. T
 He leaned the lid against the sand, and waited. I knew by the masklike expression of his face, the pallor, and the steadiness of the eyes, that he anticipated something that might be very terrible—appalling.
 
 ===Chinese===
-"是沙子塌下来了。"我说，虽然明知这话蠢。
+“是沙子塌下来了。”我说，虽然明知这话蠢。
 
-"不，"上校平静地说，嗓音里仿佛带着铁的铿锵，"这一阵子我一直听得见。那是某种活的东西——而且越来越近。"
+“不，”上校平静地说，嗓音里仿佛带着铁的铿锵，“这一阵子我一直听得见。那是某种活的东西——而且越来越近。”
 
 他四下里张望着，一脸的决绝，那神情几乎使他的脸显得高贵起来。他心里的恐惧已压倒了一切，可他仍立在那儿，对任何可能到来的事，都做好了准备。
 
-"没有别的出路了。"约翰·寂静说。
+“没有别的出路了。”约翰·寂静说。
 
 他把盖板靠在沙壁上，等着。我从他那张面具般的脸、那份苍白、以及那双眼的沉稳里，便知道：他所预感的，可能是某种极其可怖的——骇人的事。
 
@@ -5122,7 +5122,7 @@ And it was far more distressingly horrible than anything I had anticipated.
 
 被活埋的念头、像耗子一样困在笼里憋死的念头、被某种看不见又毫不留情、我们无从与之搏斗的力量擒住、弄死的念头，一窝蜂地涌进我心里。接着我又想到了火——想到了窒息——想到了被活活烤死。汗水开始从我脸上哗哗地淌下来。
 
-"稳住！"寂静医生的声音穿过墓室，传到我这里。
+“稳住！”寂静医生的声音穿过墓室，传到我这里。
 
 足足五分钟——感觉像五十分钟——我们站着等，目光从彼此的脸移到木乃伊上，又从木乃伊移到洞口；而那阵窸窣声，轻柔、鬼祟，一直渐渐近了。那紧张的劲头，至少对我是如此，已逼近了崩溃的临界点；这时，那个搅扰的源头，终于到了边沿。一时间，它藏在那道破损的土沿后头。一注沙子，被那近在咫尺的振动震落，淌到了地上；我这辈子从没见过哪样东西，是以那样费力的、慢条斯理的姿态落下来的。下一秒，它发出一声音色古怪的叫喊，进入了视野。
 
@@ -5150,7 +5150,7 @@ At the sight of the wrapped figure of the mummy I was fully prepared to see her 
 ===Chinese===
 这时，约翰·寂静上前一步，以一种极低、却又极为平静自然的嗓音说起话来。
 
-"我很高兴您来了，"他说，"此刻，您正是那个最需要在场的人。而我希望，您或许还来得及平息火的怒气，为您一家重新带回太平，而且，"他又压低了声音补了一句，低得除了我自己谁也没听见，"*也为您自己带回平安*。"
+“我很高兴您来了，”他说，“此刻，您正是那个最需要在场的人。而我希望，您或许还来得及平息火的怒气，为您一家重新带回太平，而且，”他又压低了声音补了一句，低得除了我自己谁也没听见，“*也为您自己带回平安*。”
 
 她哥哥踉踉跄跄地往后退，慌乱中把一支蜡烛摁进了沙里；老太太则往这间拱顶墓室里爬得更深了些，随即慢慢地，靠着双脚站了起来。
 
@@ -5166,7 +5166,7 @@ Miss Wragge was kneeling at the feet of the mummy when this happened. We three m
 ===Chinese===
 她哥哥沉重地靠在身后的墙上，发出一声半是惊叫、半是呼喊的声音；可约翰·寂静立在她正前方，只是把目光钉在她身上，朝下面那张瞪视着的脸指了下去。
 
-"把它放回去，"他严厉地说，"放回它该在的地方。"
+“把它放回去，”他严厉地说，“放回它该在的地方。”
 
 这事发生时，拉格小姐正跪在木乃伊的脚边。我们三个男人，目光都死死地钉在接下来的事上。唯有那种读者——他若凭着某种极偶然的机缘，曾目睹过一排木乃伊，刚刚从陵墓里被搬到沙地上，在埃及太阳的热力下、古老身躯被烘出生命的幻象、从而缓缓地扭动、弯曲——唯有那样的读者，才能对我们此刻所经历的那最终的恐怖，有半点概念：我们面前那沉默的身影，在它那铅与沙的坟茔里，动了起来。在我们眼前，它缓缓地扭曲着，伴着那亘古缠带的一阵微弱的窸窣，坐了起来，透过那双瞎了、缠着布的眼睛，隔着昏黄的烛光，瞪视着那个冒犯了它的女人。
 
@@ -5202,15 +5202,15 @@ It was in a dream, too, that we left.
 "Scorched and blasted," he whispered.
 
 ===Chinese===
-"那具木乃伊不会再作祟了。"那天傍晚，我们准备驱车去赶夜车时，我听见寂静医生对主人说，"只要——"他意味深长地补了一句，"您和您一家，不再去惊动它。"
+“那具木乃伊不会再作祟了。”那天傍晚，我们准备驱车去赶夜车时，我听见寂静医生对主人说，“只要——”他意味深长地补了一句，“您和您一家，不再去惊动它。”
 
 我们离开的时候，也像在梦里一样。
 
-"你没有看她的脸，我知道。"在空荡荡的车厢里，我们裹上旅行毯时，他对我说。我摇了摇头，完全说不清自己心里那股别去张望的本能是从何而来；他便转过身来对着我，脸色苍白，真切地悲伤着。
+“你没有看她的脸，我知道。”在空荡荡的车厢里，我们裹上旅行毯时，他对我说。我摇了摇头，完全说不清自己心里那股别去张望的本能是从何而来；他便转过身来对着我，脸色苍白，真切地悲伤着。
 
-"燎焦了，也毁掉了。"他悄声说。
+“燎焦了，也毁掉了。”他悄声说。
 
-## Case IV / 案 IV
+## Case IV / 案例 IV
 
 ### Secret Worship / 秘密崇拜
 
@@ -5224,7 +5224,7 @@ The life, indeed, had proved exceedingly severe, and young Harris benefited acco
 ===Chinese===
 丝绸商人哈里斯（Harris）在结束一趟公务旅行、取道南德意志返家途中，忽然心血来潮，想从斯特拉斯堡（Strasbourg）搭乘那条山地铁路，去看看阔别三十余年的母校。正是圣保罗教堂墓地（St. Paul's Churchyard）哈里斯兄弟商行这位初级合伙人这一时的随性念头，让约翰·寂静医生（John Silence）得到了他行医生涯中最为离奇的案例之一；因为就在那一刻，寂静医生恰好背着度假的行囊，正徒步漫游这片同样的群山——两人从罗盘上不同的方向，竟不约而同地向着同一家客栈聚拢而来。
 
-在那一颗三十年来几乎只关心丝绸买卖盈亏的心底深处，这所学校其实留下了它独特影响的深深烙印；这一点哈里斯或许并不自觉，却实实在在地染遍了他此后全部的人生。这学校隶属于一个小小新教团体（此处无须指明其名）深沉的宗教生活，父亲把他十五岁时送到这里，一来是为让他学会经营丝绸生意所必需的德语，二来是因为这里的管教甚严——而当时他的灵与肉所需要的，胜过一切的，正是管教。
+在那一颗三十年来几乎只关心丝绸买卖盈亏的心底深处，这所学校其实留下了它独特影响的深深烙印；这一点哈里斯或许并不自觉，却实实在在地染遍了他此后全部的人生。这学校隶属于一个小小新教团体（此处无须指明其名）深沉的宗教生活，父亲在他十五岁时把他送到这里，一来是为让他学会经营丝绸生意所必需的德语，二来是因为这里的管教甚严——而当时他的灵与肉所需要的，胜过一切的，正是管教。
 
 那里的生活确实极为严苛，少年哈里斯也因此受益。体罚虽无从听闻，却另有一套精神与心灵的惩戒之法：它总能让受罚的灵魂昂然挺立、坦然领受，同时又直击过错的根本，让孩子明白自己的品性正被涤荡、被加固，而非仅仅遭受某种泄私愤般的折磨。
 
@@ -5238,7 +5238,7 @@ And he recalled the dreadful standing motionless for an hour, book in hand, whil
 ===Chinese===
 那是三十多年前的事了，那时他还是个十五岁、爱幻想而易受感动的少年。如今，火车缓缓攀上蜿蜒的山间峡谷，他的心便带着几分温柔，溯流而上，走过其间那段岁月，被遗忘的种种细节又从幽影之中鲜明地浮起。在彼时他看来，那个偏远山村里的一切真是奇妙非凡：它被一群虔诚弟兄们的爱与崇拜遮护在尘世的喧嚣之外，由这群弟兄照料着来自欧洲各国的百来个少年。种种景象鲜明地涌回心头。他又闻见了那长长的石砌走廊，那燥热的松木板房；夏日的午间功课就在那里熬过，蜜蜂从敞开的窗子嗡嗡地飞进阳光里，德文字母在脑海里同英格兰草坪上的梦境苦苦争斗——紧接着，便传来先生用德语发出的那声骇人的厉喝——
 
-"哈里斯，站起来！你睡着了！"
+“哈里斯，站起来！你睡着了！”
 
 他还记得那可怕的一小时纹丝不动的罚站，手里捧着书，两膝软得像蜡，而脑袋却沉得重过一颗炮弹。
 
@@ -5250,11 +5250,11 @@ And this, in turn, made him think of the great barnlike room on the top floor wh
 From this his mind passed swiftly, with vivid picture-thoughts, to other things, and with a passing shiver he remembered how the loneliness of never being alone had eaten into him, and how everything﻿—work, meals, sleep, walks, leisure﻿—was done with his “division” of twenty other boys and under the eyes of at least two masters. The only solitude possible was by asking for half an hour’s practice in the cell-like music rooms, and Harris smiled to himself as he recalled the zeal of his violin studies.
 
 ===Chinese===
-连饭菜的气味都重又扑鼻而来——每日的酸菜，礼拜日稀薄的巧克力，每周两次午餐（Mittagessen）上那嚼不烂的筋肉的味道；他想到当初因说英语而受的"半份口粮"之罚，不禁莞尔。牛奶钵的气味——六点钟早餐时 peasant 面包浸泡其中升腾起的热腾腾的甜香——辛辣地钻回鼻端；他看见那巨大的饭厅（Speisesaal），百来个少年身着校服，全都睡眼惺忪地默然进食，囫囵吞下粗面包、烫牛奶，唯恐那随时会打断他们的铃声——而在先生们落座的另一端，他望见那几扇窄长如缝的窗，窗外是诱人的田野与森林的远景。
+连饭菜的气味都重又扑鼻而来——每日的酸菜，礼拜日稀薄的巧克力，每周两次午餐（Mittagessen）上那嚼不烂的筋肉的味道；他想到当初因说英语而受的“半份口粮”之罚，不禁莞尔。牛奶钵的气味——六点钟早餐时农家面包浸泡其中升腾起的热腾腾的甜香——辛辣地钻回鼻端；他看见那巨大的饭厅（Speisesaal），百来个少年身着校服，全都睡眼惺忪地默然进食，囫囵吞下粗面包、烫牛奶，唯恐那随时会打断他们的铃声——而在先生们落座的另一端，他望见那几扇窄长如缝的窗，窗外是诱人的田野与森林的远景。
 
-这又使他想起顶层那间谷仓般的大屋，所有人一齐睡在木榻上；他在记忆里听见了那口残酷的铃声，冬日清晨五点将他们唤醒，召他们去往石板铺地的盥洗室（Waschkammer），在那里，少年与先生 alike，在草草而冰凉的洗漱之后，于彻底的静默中穿戴齐整。
+这又使他想起顶层那间谷仓般的大屋，所有人一齐睡在木榻上；他在记忆里听见了那口残酷的铃声，冬日清晨五点将他们唤醒，召他们去往石板铺地的盥洗室（Waschkammer），在那里，少年与先生一视同仁，在草草而冰凉的洗漱之后，于彻底的静默中穿戴齐整。
 
-由此，他的心又带着鲜活的画面之思，迅速滑向别处。他不寒而栗地记起那种"永无独处之时"的孤独是如何啮噬过他，记起一切——功课、饭食、睡眠、散步、闲暇——都要与他那个由另外二十名少年组成的"分队"一道、在至少两名先生的注视下完成。唯一可能寻得的清静，唯有申请到那如囚室般的琴房里练上半小时琴；哈里斯想起自己当年习小提琴的那股热忱，不禁暗自一笑。
+由此，他的心又带着鲜活的画面之思，迅速滑向别处。他不寒而栗地记起那种“永无独处之时”的孤独是如何啮噬过他，记起一切——功课、饭食、睡眠、散步、闲暇——都要与他那个由另外二十名少年组成的“分队”一道、在至少两名先生的注视下完成。唯一可能寻得的清静，唯有申请到那如囚室般的琴房里练上半小时琴；哈里斯想起自己当年习小提琴的那股热忱，不禁暗自一笑。
 
 ===Original===
 Then, as the train puffed laboriously through the great pine forests that cover these mountains with a giant carpet of velvet, he found the pleasanter layers of memory giving up their dead, and he recalled with admiration the kindness of the masters, whom all addressed as Brother, and marvelled afresh at their devotion in burying themselves for years in such a place, only to leave it, in most cases, for the still rougher life of missionaries in the wild places of the world.
@@ -5262,9 +5262,9 @@ Then, as the train puffed laboriously through the great pine forests that cover 
 He thought once more of the still, religious atmosphere that hung over the little forest community like a veil, barring the distressful world; of the picturesque ceremonies at Easter, Christmas, and New Year; of the numerous feast-days and charming little festivals. The *Beschehr-Fest*, in particular, came back to him﻿—the feast of gifts at Christmas﻿—when the entire community paired off and gave presents, many of which had taken weeks to make or the savings of many days to purchase. And then he saw the midnight ceremony in the church at New Year, with the shining face of the *Prediger* in the pulpit﻿—the village preacher who, on the last night of the old year, saw in the empty gallery beyond the organ loft the faces of all who were to die in the ensuing twelve months, and who at last recognised himself among them, and, in the very middle of his sermon, passed into a state of rapt ecstasy and burst into a torrent of praise.
 
 ===Chinese===
-后来，火车吃力地喷着烟汽，穿过覆盖着这些山岭的巨大松林——那林子像一层天鹅绒的厚毯铺满群山——他便觉得记忆中较为 pleasant 的层层叠叠也纷纷交出它们深藏的旧物；他怀着钦佩忆起先生们的慈蔼（人人都称他们为"弟兄"），又再一次惊叹于他们的献身：他们年复一年地把自己埋藏在这种地方，到头来多数人却是为了离开此地，去往世上更荒僻的角落，过那更为粗砺的传教士生活。
+后来，火车吃力地喷着烟汽，穿过覆盖着这些山岭的巨大松林——那林子像一层天鹅绒的厚毯铺满群山——他便觉得记忆中较为愉悦的层层叠叠也纷纷交出它们深藏的旧物；他怀着钦佩忆起先生们的慈蔼（人人都称他们为“弟兄”），又再一次惊叹于他们的献身：他们年复一年地把自己埋藏在这种地方，到头来多数人却是为了离开此地，去往世上更荒僻的角落，过那更为粗砺的传教士生活。
 
-他又一次想起那层静穆的宗教氛围，它如同一袭面纱笼罩在这小小的林间共同体之上，将多苦多难的世界隔绝在外；想起复活节、圣诞、新年那些如画的仪式；想起数不清的节庆日和那些可爱的小小庆典。尤其是那个"馈赠节"（Beschehr-Fest）——圣诞节的赠礼之宴——又浮上心头：届时整个共同体的人两两结对，互赠礼物，其中不少礼物要花上好几周才能做成，或要攒上许多天的零用钱才能买到。接着他眼前又浮现出新年午夜在教堂里举行的仪式，讲坛上那张容光焕发的脸——那位传道人（Prediger）——这位乡村的布道者在旧年的最后一夜，能在管风琴阁楼另一侧空荡荡的楼厢里，看见此后十二个月内将死之人的所有面孔；末了他终于在那些面孔之中认出了自己，于是在布道正进行到一半时，他陷入了一种出神的狂喜，骤然迸发出一阵赞美如急流倾泻。
+他又一次想起那层静穆的宗教氛围，它如同一袭面纱笼罩在这小小的林间共同体之上，将多苦多难的世界隔绝在外；想起复活节、圣诞、新年那些如画的仪式；想起数不清的节庆日和那些可爱的小小庆典。尤其是那个“馈赠节”（Beschehr-Fest）——圣诞节的赠礼之宴——又浮上心头：届时整个共同体的人两两结对，互赠礼物，其中不少礼物要花上好几周才能做成，或要攒上许多天的零用钱才能买到。接着他眼前又浮现出新年午夜在教堂里举行的仪式，讲坛上那张容光焕发的脸——那位传道人（Prediger）——这位乡村的布道者在旧年的最后一夜，能在管风琴阁楼另一侧空荡荡的楼厢里，看见此后十二个月内将死之人的所有面孔；末了他终于在那些面孔之中认出了自己，于是在布道正进行到一半时，他陷入了一种出神的狂喜，骤然迸发出一阵赞美如急流倾泻。
 
 ===Original===
 Thickly the memories crowded upon him. The picture of the small village dreaming its unselfish life on the mountaintops, clean, wholesome, simple, searching vigorously for its God, and training hundreds of boys in the grand way, rose up in his mind with all the power of an obsession. He felt once more the old mystical enthusiasm, deeper than the sea and more wonderful than the stars; he heard again the winds sighing from leagues of forest over the red roofs in the moonlight; he heard the Brothers’ voices talking of the things beyond this life as though they had actually experienced them in the body; and, as he sat in the jolting train, a spirit of unutterable longing passed over his seared and tired soul, stirring in the depths of him a sea of emotions that he thought had long since frozen into immobility.
@@ -5306,15 +5306,15 @@ He smiled a little as the train slid past.
 ===Chinese===
 火车在一个小站猛地一顿、停了下来，他看见灰色的石屋墙上那几个黑色大字写着的站名，下面还标着此地高出海平面的米数——他周身掠过一阵战栗。
 
-"全线最高的地方！"他叫出声来，"我记得多清楚啊——索默劳（Sommerau）——夏日草甸。再下一站就是我的站了！"
+“全线最高的地方！”他叫出声来，“我记得多清楚啊——索默劳（Sommerau）——夏日草甸。再下一站就是我的站了！”
 
 火车关了汽、带着闸向下滑行，他把头探出窗外，在暮色里一一认出那些旧日熟悉的地标。它们像梦中的死者面孔般瞪着他。古怪而尖锐的感觉在他心头搅动，一半是痛切，一半是甘甜。
 
-"那条滚烫的白路，我们从前常常沿着它走，身后总跟着两位弟兄（Brüder）——"他心里想，"还有那边，老天，那就是穿过森林拐向'绞刑架'（Die Galgen）的岔口，那座石头的绞架，古时候他们就在那里绞死女巫！"
+“那条滚烫的白路，我们从前常常沿着它走，身后总跟着两位弟兄（Brüder）——”他心里想，“还有那边，老天，那就是穿过森林拐向‘绞刑架’（Die Galgen）的岔口，那座石头的绞架，古时候他们就在那里绞死女巫！”
 
 火车滑行而过，他微微一笑。
 
-"还有那片矮树林，春天里铃兰像粉屑般撒满一地；而且我敢起誓——"他一时冲动又把头探出去，"那不正是当年法国孩子卡拉梅（Calame）和我一起追凤蝶的那片林中空地么，帕格尔弟兄（Bruder Pagel）就因为我们擅自离道、又用各自的母语嚷嚷，罚了我们半份口粮！"记忆又潮涌而回，把鲜明的细节注满他心头，他不由得又笑了起来。
+“还有那片矮树林，春天里铃兰像粉屑般撒满一地；而且我敢起誓——”他一时冲动又把头探出去，“那不正是当年法国孩子卡拉梅（Calame）和我一起追凤蝶的那片林中空地么，帕格尔弟兄（Bruder Pagel）就因为我们擅自离道、又用各自的母语嚷嚷，罚了我们半份口粮！”记忆又潮涌而回，把鲜明的细节注满他心头，他不由得又笑了起来。
 
 ===Original===
 The train stopped, and he stood on the grey gravel platform like a man in a dream. It seemed half a century since he last waited there with corded wooden boxes, and got into the train for Strasbourg and home after the two years’ exile. Time dropped from him like an old garment and he felt a boy again. Only, things looked so much smaller than his memory of them; shrunk and dwindled they looked, and the distances seemed on a curiously smaller scale.
@@ -5330,7 +5330,7 @@ He made his way across the road to the little *Gasthaus*, and, as he went, faces
 Yet, in spite of the underlying sadness inseparable from such an experience, it was all very interesting, and held a pleasure peculiarly its own, so that Harris engaged his room and ordered supper feeling well pleased with himself, and intending to walk up to the old school that very evening. It stood in the centre of the community’s village, some four miles distant through the forest, and he now recollected for the first time that this little Protestant settlement dwelt isolated in a section of the country that was otherwise Catholic. Crucifixes and shrines surrounded the clearing like the sentries of a beleaguering army. Once beyond the square of the village, with its few acres of field and orchard, the forest crowded up in solid phalanxes, and beyond the rim of trees began the country that was ruled by the priests of another faith. He vaguely remembered, too, that the Catholics had showed sometimes a certain hostility towards the little Protestant oasis that flourished so quietly and benignly in their midst. He had quite forgotten this. How trumpery it all seemed now with his wide experience of life and his knowledge of other countries and the great outside world. It was like stepping back, not thirty years, but three hundred.
 
 ===Chinese===
-然而，尽管这种经历必然伴随着一种挥之不去的、底层的伤感，这一切又都十分有趣，自有一种独有的乐趣；于是哈里斯订下了房间、点了晚餐，对自己颇为满意，打算当晚就步行上山去看那所旧日的学校。学校坐落在共同体村落正中，穿过森林约有四英里之遥。此时他才头一回想起来：这个小小的新教聚落孤零零地栖身于一片 otherwise 信天主教的乡野之中。十字架与神龛像围城大军的哨兵一般，把这片林中空地团团围住。一旦走出村落那方圆几英亩田野与果园的方块，森林便以严实的方阵逼压上来；越过树林的边界，便开始了由另一种信仰的祭司所统辖的乡野。他也隐隐记得，天主教徒有时会对这小片在他们当中如此安宁、如此慈和地繁盛着的新教绿洲显出几分敌意。这件事他早已忘干净了。如今凭他阅历之广、对异国与外面大千世界的见识，这一切显得多么琐碎可笑。这不像倒退了三十年，倒像倒退了三百年。
+然而，尽管这种经历必然伴随着一种挥之不去的、底层的伤感，这一切又都十分有趣，自有一种独有的乐趣；于是哈里斯订下了房间、点了晚餐，对自己颇为满意，打算当晚就步行上山去看那所旧日的学校。学校坐落在共同体村落正中，穿过森林约有四英里之遥。此时他才头一回想起来：这个小小的新教聚落孤零零地栖身于一片其余皆信天主教的乡野之中。十字架与神龛像围城大军的哨兵一般，把这片林中空地团团围住。一旦走出村落那方圆几英亩田野与果园的方块，森林便以严实的方阵逼压上来；越过树林的边界，便开始了由另一种信仰的祭司所统辖的乡野。他也隐隐记得，天主教徒有时会对这小片在他们当中如此安宁、如此慈和地繁盛着的新教绿洲显出几分敌意。这件事他早已忘干净了。如今凭他阅历之广、对异国与外面大千世界的见识，这一切显得多么琐碎可笑。这不像倒退了三十年，倒像倒退了三百年。
 
 ===Original===
 There were only two others besides himself at supper. One of them, a bearded, middle-aged man in tweeds, sat by himself at the far end, and Harris kept out of his way because he was English. He feared he might be in business, possibly even in the silk business, and that he would perhaps talk on the subject. The other traveller, however, was a Catholic priest. He was a little man who ate his salad with a knife, yet so gently that it was almost inoffensive, and it was the sight of “the cloth” that recalled his memory of the old antagonism. Harris mentioned by way of conversation the object of his sentimental journey, and the priest looked up sharply at him with raised eyebrows and an expression of surprise and suspicion that somehow piqued him. He ascribed it to his difference of belief.
@@ -5346,17 +5346,17 @@ The face of the other, for some unaccountable reason, darkened. After a slight p
 “It was a flourishing school in those days, of course. Afterwards, I have heard﻿—” He shrugged his shoulders slightly, and the odd look﻿—it almost seemed a look of alarm﻿—came back into his eyes. The sentence remained unfinished.
 
 ===Chinese===
-晚餐时，除他之外只有两个人。其中一个蓄着络腮胡、穿粗花呢衣裳的中年男人，独自坐在最远的那一头；哈里斯有意躲着他，因为那人是英国人。他怕对方是做买卖的，没准还做的是丝绸买卖，到时候又要攀谈这话题。另一位旅客却是位天主教神父。他是个小个子，用刀叉着沙拉吃，动作却轻柔得几乎不惹人反感。正是瞥见这一身神职的装束（"the cloth"），勾起了他记忆中那桩旧日的敌意。哈里斯顺口提起了自己这趟怀旧之旅的来意，那神父却猛地抬起头，扬起眉毛，带着一种又惊又疑的神色紧盯他——这神色不知怎的刺了他一下。他把这归因于两人信仰的不同。
+晚餐时，除他之外只有两个人。其中一个蓄着络腮胡、穿粗花呢衣裳的中年男人，独自坐在最远的那一头；哈里斯有意躲着他，因为那人是英国人。他怕对方是做买卖的，没准还做的是丝绸买卖，到时候又要攀谈这话题。另一位旅客却是位天主教神父。他是个小个子，用刀叉着沙拉吃，动作却轻柔得几乎不惹人反感。正是瞥见这一身神职的装束（“the cloth”），勾起了他记忆中那桩旧日的敌意。哈里斯顺口提起了自己这趟怀旧之旅的来意，那神父却猛地抬起头，扬起眉毛，带着一种又惊又疑的神色紧盯他——这神色不知怎的刺了他一下。他把这归因于两人信仰的不同。
 
-"是啊，"丝绸商人接着说，正乐于倾吐满腹的心事，"对一个英国少年来说，忽然被丢进一所满是百来个外国人的学校，那可真是段奇异的经历。我还清楚地记得最初那种孤独，那种难以忍受的乡愁（Heimweh）。"他的德语十分流利。
+“是啊，”丝绸商人接着说，正乐于倾吐满腹的心事，“对一个英国少年来说，忽然被丢进一所满是百来个外国人的学校，那可真是段奇异的经历。我还清楚地记得最初那种孤独，那种难以忍受的乡愁（Heimweh）。”他的德语十分流利。
 
 对面的神父从他的冷小牛肉和土豆沙拉上抬起头来，笑了笑。那是一张和善的脸。他平静地解释说，自己并不属于本堂，只是正在符腾堡（Württemberg）与巴登（Baden）各教区巡回走访。
 
-"那日子可严哪，"哈里斯又道，"我记得我们英国人当时管它叫'狱中生活'（Gefängnisleben）——监狱生活！"
+“那日子可严哪，”哈里斯又道，“我记得我们英国人当时管它叫‘狱中生活’（Gefängnisleben）——监狱生活！”
 
 不知为何，对方的脸色阴沉了下来。略一停顿之后——更多是出于礼貌，而非真想顺着这话题讲下去——他平静地说：
 
-"那些年它当然是一所兴旺的学校。后来嘛，我听说——"他微微耸了耸肩，那种古怪的神情——几乎像是惊惶——又回到了他眼里。这句话便没了下文。
+“那些年它当然是一所兴旺的学校。后来嘛，我听说——”他微微耸了耸肩，那种古怪的神情——几乎像是惊惶——又回到了他眼里。这句话便没了下文。
 
 ===Original===
 Something in the tone of the man seemed to his listener uncalled for﻿—in a sense reproachful, singular. Harris bridled in spite of himself.
@@ -5378,17 +5378,17 @@ And, after him, from the far end rose also the figure in the tweed suit, leaving
 ===Chinese===
 这人的语气里有什么东西，在哈里斯听来未免多余——带点责备的意味，又透着古怪。哈里斯不由得心生抵触。
 
-"它变了？"他问，"我几乎不能相信——"
+“它变了？”他问，“我几乎不能相信——”
 
-"那么您没听说过了？"神父轻声道，一边做了个似乎要在胸前画十字、却终未画完的手势，"您没听说它被废弃之前，那里发生过什么事么——？"
+“那么您没听说过了？”神父轻声道，一边做了个似乎要在胸前画十字、却终未画完的手势，“您没听说它被废弃之前，那里发生过什么事么——？”
 
 当然，这十分孩子气，也许他是有什么缘故过度疲惫、过度紧张了，可这小个子神父的言辞与态度在他看来竟是如此冒犯——如此不成比例地冒犯——以至于他几乎没听见那后半句。旧日的怨愤与敌意一并涌回心头，有片刻他差点发作。
 
-"胡说，"他强笑着打断道，"胡说（Unsinn）！先生，恕我直言相驳。可我本人就是那里的学生。我在那儿念过书。再没有哪个地方能与之相比。我不相信那里会出什么了不得的事——会毁了它的名声。那些弟兄们的献身精神，无论何处都难以匹敌——"
+“胡说，”他强笑着打断道，“胡说（Unsinn）！先生，恕我直言相驳。可我本人就是那里的学生。我在那儿念过书。再没有哪个地方能与之相比。我不相信那里会出什么了不得的事——会毁了它的名声。那些弟兄们的献身精神，无论何处都难以匹敌——”
 
 他猛地顿住，意识到自己的嗓门提得太高，而餐桌那一头的男人没准听得懂德语；就在同一瞬间，他抬起头，看见那人的目光正凝定在自己脸上。那双眼出奇地亮。而且那是相当奇妙的眼睛；它们迎上他目光的方式，竟以某种他无法理解的方式，同时传达出一种责备与一种警告。这陌生人的整张脸确实给了他一个鲜明的印象；因为这是这样一张脸——他此刻才头一次察觉——在它面前，人是不愿轻易说出或做出任何有失体面之事的。哈里斯自己也说不清，怎么会这么迟才意识到这张脸的存在。
 
-他恨不得把自己的舌头咬下来，怨自己竟忘形到这地步。那小个子神父陷入了沉默。只有一次，他抬起头，压低了嗓音说了一句——本不打算让人听见、却分明被听见了的话："您会发现它不一样了。"过了一会儿，他站起身，向另外两人一齐鞠了个礼貌的躬，离席而去。
+他恨不得把自己的舌头咬下来，怨自己竟忘形到这地步。那小个子神父陷入了沉默。只有一次，他抬起头，压低了嗓音说了一句——本不打算让人听见、却分明被听见了的话：“您会发现它不一样了。”过了一会儿，他站起身，向另外两人一齐鞠了个礼貌的躬，离席而去。
 
 在他之后，那一头的粗花呢身影也起身离去，只剩哈里斯独自一人。
 
@@ -5412,7 +5412,7 @@ It was then just after seven o’clock, and the October evening was drawing in w
 He marched on and on. There was powdered gold in the sky till the moon rose, and then a wind of faint silver spread silently between the earth and stars. He saw the tips of the fir trees shimmer, and heard them whisper as the breeze turned their needles towards the light. The mountain air was indescribably sweet. The road shone like the foam of a river through the gloom. White moths flitted here and there like silent thoughts across his path, and a hundred smells greeted him from the forest caverns across the years.
 
 ===Chinese===
-此时刚过七点。十月的夜从森林深处挟来寒意，渐渐合拢。大路从铁道旁的林中空地径直扎进森林的腹地，不消几分钟，树木便将他吞没，他的靴声撞在密密匝匝、成百万株冷杉的树干上，闷然无声，再无回响。四下里黑极了，一株树干几乎辨不出另一株。他大步流星地走着，甩动着冬青木手杖。有一两回他与一个正要就寝的农夫擦肩而过，那句喉音浓重的"上帝问候你"（Grüß Gott）——久违了的声音——既凸显了时光的流逝，又仿佛使这流逝显得微不足道。又一组新鲜的画面挤进他脑海。昔日同学的身形再度从林间翩然掠出，与他并肩而行，低语着久远往事。一段遐想紧踩着另一段的脚跟。路上的每一处拐弯、森林里的每一片空地，他都认得；而每一处又轮番唤起被遗忘的旧事。他玩味得十分尽兴。
+此时刚过七点。十月的夜从森林深处挟来寒意，渐渐合拢。大路从铁道旁的林中空地径直扎进森林的腹地，不消几分钟，树木便将他吞没，他的靴声撞在密密匝匝、成百万株冷杉的树干上，闷然无声，再无回响。四下里黑极了，一株树干几乎辨不出另一株。他大步流星地走着，甩动着冬青木手杖。有一两回他与一个正要就寝的农夫擦肩而过，那句喉音浓重的“上帝问候你”（Grüß Gott）——久违了的声音——既凸显了时光的流逝，又仿佛使这流逝显得微不足道。又一组新鲜的画面挤进他脑海。昔日同学的身形再度从林间翩然掠出，与他并肩而行，低语着久远往事。一段遐想紧踩着另一段的脚跟。路上的每一处拐弯、森林里的每一片空地，他都认得；而每一处又轮番唤起被遗忘的旧事。他玩味得十分尽兴。
 
 他一直向前赶路。月亮升起之前，天上是细碎的金粉；月亮升起之后，一阵淡银色的风无声地在天地与星辰之间铺开。他看见冷杉的树梢微微闪光，听见微风把它们的针叶拨向光处时它们发出的低语。山间的空气甜得难以言喻。大路在幽暗中亮得像河上的泡沫。白色的飞蛾东一只西一只，像无声的念头掠过他脚下的小径；上百种气味越过岁月，从森林的洞窟里迎面扑来。
 
@@ -5446,7 +5446,7 @@ Almost timorously he pulled the rope and listened with a tremor of excitement to
 
 他几乎是怯生生地拉动了铃绳，怀着激动得发颤的心情，听着铃声在大楼深处当当地响。那久已遗忘的声音竟把往昔带到他眼前，真实得令他实实在在地打了个寒噤。它像童话里那口魔铃，能卷起时光的帷幕，从死者的幽影里唤出种种身影。他平生从未这样多愁善感过。这又像是重回了少年时。与此同时，他也不由得在自己眼里凭空膨胀出几分虚张的重要性来。他是从那纷争与行动的大千世界里来的大人物。在这片宁静的梦之小天地里，他或许还不免要显出几分气派？
 
-"我再拉一次，"过了许久他这样想着，抓住了那根铁铃绳，正要拉时，里面石砌走廊上响起了一阵脚步声，那扇沉重的大门缓缓地开了。
+“我再拉一次，”过了许久他这样想着，抓住了那根铁铃绳，正要拉时，里面石砌走廊上响起了一阵脚步声，那扇沉重的大门缓缓地开了。
 
 ===Original===
 A tall man with a rather severe cast of countenance stood facing him in silence.
@@ -5468,19 +5468,19 @@ Harris sighed involuntarily and turned towards his host, who returned his smile 
 ===Chinese===
 一个高个子男人，神情颇为冷峻，默默地立着迎他。
 
-"恕我冒昧——时候有些晚了，"他略带几分端架子地开口，"实情是，我是这里从前的学生。我刚到，实在按捺不住。"他的德语似乎不像平常那样流利。"我兴致太浓了。七〇年我在这里。"
+“恕我冒昧——时候有些晚了，”他略带几分端架子地开口，“实情是，我是这里从前的学生。我刚到，实在按捺不住。”他的德语似乎不像平常那样流利。“我兴致太浓了。70 年我在这里。”
 
 对方把门开得更大些，随即带着一个真诚欢迎的微笑，鞠躬将他让入。
 
-"我是卡尔克曼弟兄（Bruder Kalkmann），"他用低沉的嗓音平静地说，"当年我也大约在那时候在此任教。能迎接一位昔日的学生，总是莫大的乐事。"他极锐利地打量了他几秒，又补上一句，"而且我想，您肯来——真是太了不起了，太了不起了。"
+“我是卡尔克曼弟兄（Bruder Kalkmann），”他用低沉的嗓音平静地说，“当年我也大约在那时候在此任教。能迎接一位昔日的学生，总是莫大的乐事。”他极锐利地打量了他几秒，又补上一句，“而且我想，您肯来——真是太了不起了，太了不起了。”
 
-"这是莫大的荣幸，"哈里斯答道，对这番接待满心欢喜。
+“这是莫大的荣幸，”哈里斯答道，对这番接待满心欢喜。
 
 昏暗的走廊，灰石铺地，再加上一个德语嗓音在其中回荡的熟稔声响——带着弟兄们说话时惯有的那种独特语调——这一切汇在一起，竟仿佛把他整个人抬起来，送进了久已遗忘的岁月里那种梦一般的氛围。他欣然迈入楼中，大门随着一声熟稔的轰然巨响合拢，把往昔的重构补上了最后一笔。他几乎又体会到了当年那种囚徒之感，那种隐隐作痛的乡愁，那种失去了自由的滋味。
 
 哈里斯不由自主地叹了口气，转向主人。主人淡淡地回了他一个微笑，便引着他沿走廊走去。
 
-"孩子们都已就寝，"他解释道，"您想必记得，我们这里歇得早。不过，您至少肯到弟兄室里与我们小坐片刻，用一杯咖啡吧。"这正是这丝绸商人所盼望的，他便欣然应允，又刻意让自己答得从容优雅些。"还有明天，"那弟兄接着说，"您一定要来与我们共度一整天。没准您还能撞见熟人，因为您当年的好几个学生如今已回到这里任教。"
+“孩子们都已就寝，”他解释道，“您想必记得，我们这里歇得早。不过，您至少肯到弟兄室里与我们小坐片刻，用一杯咖啡吧。”这正是这丝绸商人所盼望的，他便欣然应允，又刻意让自己答得从容优雅些。“还有明天，”那弟兄接着说，“您一定要来与我们共度一整天。没准您还能撞见熟人，因为您当年的好几个学生如今已回到这里任教。”
 
 ===Original===
 For one brief second there passed into the man’s eyes a look that made the visitor start. But it vanished as quickly as it came. It was impossible to define. Harris convinced himself it was the effect of a shadow cast by the lamp they had just passed on the wall. He dismissed it from his mind.
@@ -5498,15 +5498,15 @@ Bruder Kalkmann stopped indulgently, smiling, to allow his guest a moment of ins
 ===Chinese===
 有那么短短一瞬，这人的眼里掠过一种神色，叫来客猛地一惊。可它来得快去得也快，无从确指。哈里斯说服自己，那不过是他们刚经过的那盏灯在墙上投下的阴影所致。他便把它从心里打发了。
 
-"您太客气了，"他礼貌地说，"能再见到这个地方，给我带来的快乐，也许远超您想象。啊——"他在一扇上半截镶玻璃的门前陡然止步，向里张望——"这想必就是我从前练小提琴的琴房之一。这么多年过去，它竟又这样鲜明地回到我眼前！"
+“您太客气了，”他礼貌地说，“能再见到这个地方，给我带来的快乐，也许远超您想象。啊——”他在一扇上半截镶玻璃的门前陡然止步，向里张望——“这想必就是我从前练小提琴的琴房之一。这么多年过去，它竟又这样鲜明地回到我眼前！”
 
 卡尔克曼弟兄宽容地停下，微笑着，任客人打量片刻。
 
-"你们还留着学生乐队吗？我记得我从前在里头拉'第二小提琴'（zweite Geige）。施利曼弟兄在钢琴前指挥。哎呀，我现在还能看见他，一头长长的黑发，还有——还有——"他骤然顿住。那古怪阴沉的神色又一次掠过同伴那张冷峻的脸。一瞬间，它竟奇怪地显得有些熟悉。
+“你们还留着学生乐队吗？我记得我从前在里头拉‘第二小提琴’（zweite Geige）。施利曼弟兄在钢琴前指挥。哎呀，我现在还能看见他，一头长长的黑发，还有——还有——”他骤然顿住。那古怪阴沉的神色又一次掠过同伴那张冷峻的脸。一瞬间，它竟奇怪地显得有些熟悉。
 
-"我们还保留着学生乐队，"他说，"可是施利曼弟兄，很遗憾——"他迟疑了一瞬，又补上，"施利曼弟兄已经去世了。"
+“我们还保留着学生乐队，”他说，“可是施利曼弟兄，很遗憾——”他迟疑了一瞬，又补上，“施利曼弟兄已经去世了。”
 
-"哦，哦，"哈里斯忙道，"听您这么说，我很遗憾。"他感到一丝淡淡的悲戚，可这悲戚究竟起于昔日音乐老师离世的消息，还是——起于别的什么——他却说不分明。他望着那条没入幽影深处的走廊。在街上、在村里，一切都比他记忆里小得多；可这里，在校舍之内，一切却似乎大得多。走廊比他心头留存的那幅图景更高、更长、更宽敞、更空阔。他的思绪有片刻恍然地游离开去。
+“哦，哦，”哈里斯忙道，“听您这么说，我很遗憾。”他感到一丝淡淡的悲戚，可这悲戚究竟起于昔日音乐老师离世的消息，还是——起于别的什么——他却说不分明。他望着那条没入幽影深处的走廊。在街上、在村里，一切都比他记忆里小得多；可这里，在校舍之内，一切却似乎大得多。走廊比他心头留存的那幅图景更高、更长、更宽敞、更空阔。他的思绪有片刻恍然地游离开去。
 
 ===Original===
 He glanced up and saw the face of the Bruder watching him with a smile of patient indulgence.
@@ -5530,21 +5530,21 @@ Bruder Kalkmann, he saw, was listening intently.
 ===Chinese===
 他抬眼，看见那弟兄正带着一种耐心的、宽容的微笑注视他。
 
-"您的记忆把您攫住了，"他温和地说，那冷峻的神色转为近乎怜悯。
+“您的记忆把您攫住了，”他温和地说，那冷峻的神色转为近乎怜悯。
 
-"您说得对，"这丝绸商答道，"的确如此。从某种意义上说，这是我一生中最奇妙的一段时光。当年我是恨它的——"他迟疑了一下，不愿伤这弟兄的感情。
+“您说得对，”这丝绸商答道，“的确如此。从某种意义上说，这是我一生中最奇妙的一段时光。当年我是恨它的——”他迟疑了一下，不愿伤这弟兄的感情。
 
-"在英格兰人的观念里，它自然显得严苛，"对方循循善诱地说，于是他便接下去。
+“在英格兰人的观念里，它自然显得严苛，”对方循循善诱地说，于是他便接下去。
 
-"——是的，部分是为此；部分是因为那绵绵不绝的乡愁，还有那种因从未真正独处而生的孤独。您知道，在英国的学校里，少年们享有特别的自由。"
+“——是的，部分是为此；部分是因为那绵绵不绝的乡愁，还有那种因从未真正独处而生的孤独。您知道，在英国的学校里，少年们享有特别的自由。”
 
 他看见卡尔克曼弟兄正凝神细听。
 
-"可它也结出了一样果实，是我至今未曾尽失、并且心存感激的，"他略显局促地接着说。
+“可它也结出了一样果实，是我至今未曾尽失、并且心存感激的，”他略显局促地接着说。
 
-"啊！那是怎么回事呢？（Ach! Wie so, denn?）"
+“啊！那是怎么回事呢？（Ach! Wie so, denn?）”
 
-"那绵绵不绝的内心之痛，把我一头掷进了你们宗教的生活里，使我整个生命的力量仿佛都朝着寻找更深满足——一个灵魂真正的安息之所——而投射出去。我在这里的两年间，以我少年的方式渴慕着上帝，这份渴慕，也许此后再不曾有过。而且，伴随这寻觅而来的那种安宁与内在的喜乐，我也从未真正失却。我永远不会完全忘记这所学校，以及它教给我的那些深沉之事。"
+“那绵绵不绝的内心之痛，把我一头掷进了你们宗教的生活里，使我整个生命的力量仿佛都朝着寻找更深满足——一个灵魂真正的安息之所——而投射出去。我在这里的两年间，以我少年的方式渴慕着上帝，这份渴慕，也许此后再不曾有过。而且，伴随这寻觅而来的那种安宁与内在的喜乐，我也从未真正失却。我永远不会完全忘记这所学校，以及它教给我的那些深沉之事。”
 
 ===Original===
 He paused at the end of his long speech, and a brief silence fell between them. He feared he had said too much, or expressed himself clumsily in the foreign language, and when Bruder Kalkmann laid a hand upon his shoulder, he gave a little involuntary start.
@@ -5562,13 +5562,13 @@ The sound of voices came pleasantly through the door, men’s voices talking tog
 ===Chinese===
 长长一席话说罢，他顿住，两人之间落下短暂的静默。他怕自己说得太多，或在这门外语里表达得笨拙失当；当卡尔克曼弟兄把一只手按上他肩头时，他不由得小小一惊。
 
-"这么说，我的记忆的确把我攫得紧了些，"他歉然补了一句，"这条长长的走廊，这些房间，那扇上了闩、阴沉沉的正门，都拨动了某些心弦，那——那——"他的德语忽然不够用了，他带着解释的微笑和手势望向同伴。可那弟兄已把手从他肩头撤去，背对着他，朝走廊深处望去。
+“这么说，我的记忆的确把我攫得紧了些，”他歉然补了一句，“这条长长的走廊，这些房间，那扇上了闩、阴沉沉的正门，都拨动了某些心弦，那——那——”他的德语忽然不够用了，他带着解释的微笑和手势望向同伴。可那弟兄已把手从他肩头撤去，背对着他，朝走廊深处望去。
 
-"自然，自然如此，"他没回过头，急急地说，"这自然是很明白的（Es ist doch selbstverständlich）。我们都能理解的。"
+“自然，自然如此，”他没回过头，急急地说，“这自然是很明白的（Es ist doch selbstverständlich）。我们都能理解的。”
 
 随即他猝然转过身来，哈里斯看见他的脸已变得说不出的古怪而令人不快地阴险。也许不过是那些幽影又在拿墙上那几盏可怜的油灯耍把戏，因为当他们沿走廊折返时，那阴沉的神色转瞬即逝；可这英国人却莫名地生出一种印象：自己说了什么冒犯的话，说了什么不大合对方胃口的话。他们在弟兄室的门前停下。哈里斯意识到时候已晚，自己或许闲扯得太久了。他试探着想告辞，同伴却绝不答应。
 
-"您一定要与我们共饮一杯咖啡，"他语气坚定地说，像是认真的，"我的同僚们会很高兴见您。没准有几位还记得您。"
+“您一定要与我们共饮一杯咖啡，”他语气坚定地说，像是认真的，“我的同僚们会很高兴见您。没准有几位还记得您。”
 
 门里传来悦耳的说话声——是几个男人在一起交谈的声音。卡尔克曼弟兄转动把手，他们便走进了一间灯火通明、满室皆人的房间。
 
@@ -5586,15 +5586,15 @@ The door closed behind them and, in the sudden light which made his sight swim f
 It was a very formal, a very German introduction, but Harris rather liked it. It made him feel important and he appreciated the tact that made it almost seem as though he had been expected.
 
 ===Chinese===
-"啊——不过您的名字呢？"他弯下身，凑近去听答话，低声道，"您还没告诉我您的名字。"
+“啊——不过您的名字呢？”他弯下身，凑近去听答话，低声道，“您还没告诉我您的名字。”
 
-"哈里斯，"这英国人边进门边忙不迭地说。跨过门槛时他感到一阵紧张，却把这瞬间的惶恐归因于自己正在破坏全院最严的一条规矩：那规矩严禁学生——违者重罚——靠近先生们在此小憩的这处"至圣之所"。
+“哈里斯，”这英国人边进门边忙不迭地说。跨过门槛时他感到一阵紧张，却把这瞬间的惶恐归因于自己正在破坏全院最严的一条规矩：那规矩严禁学生——违者重罚——靠近先生们在此小憩的这处“至圣之所”。
 
-"啊，是了，当然——哈里斯，"对方像是想了起来似地重复道，"请进，哈里斯先生，请进。您的造访一定会令我们感念不已。您这样子前来，真是太好了，太了不起了。"
+“啊，是了，当然——哈里斯，”对方像是想了起来似地重复道，“请进，哈里斯先生，请进。您的造访一定会令我们感念不已。您这样子前来，真是太好了，太了不起了。”
 
 门在他们身后合上；在骤然亮起、令他眼前一花的光线里，他没留心那言辞的夸诞。他听见卡尔克曼弟兄介绍他的声音。那声音非常之响——的确响得没必要——响得近乎荒唐，哈里斯心想。
 
-"弟兄们，"他朗声道，"我很荣幸，能向诸位介绍这位来自英格兰的哈里斯先生。他刚抵达，要来小住，我已代表我们全体，向他表达了我们因他在此而生的欣喜。诸位想必记得，他是七〇年的学生。"
+“弟兄们，”他朗声道，“我很荣幸，能向诸位介绍这位来自英格兰的哈里斯先生。他刚抵达，要来小住，我已代表我们全体，向他表达了我们因他在此而生的欣喜。诸位想必记得，他是 70 年的学生。”
 
 这是一番非常正式、非常德国气的介绍，可哈里斯颇为受用。它让他觉得自己举足轻重；而那种使它读来几乎像他早已被期盼着的得体，更令他欣赏。
 
@@ -5624,9 +5624,9 @@ They both laughed presently. It was soothing to find his mood understood and app
 
 咖啡端上来了，是一个黑发的弟兄煮的——他坐在钢琴旁的角落里，与三十年前的音乐指导施利曼弟兄酷肖。哈里斯从他白净的手里接过杯子时与他互鞠一躬，他注意到那双手像女人的手。他点燃了邻座递来的一支雪茄——他正与这邻座聊得十分投契——而就在火柴亮起的那一瞬，这人使他猛地想起从前的舍监帕格尔弟兄。
 
-"这真是奇妙（Es ist wirklich merkwürdig），"他说，"我看到了多少相像之处啊，又或者只是我的想象。这真是太古怪了！"
+“这真是奇妙（Es ist wirklich merkwürdig），”他说，“我看到了多少相像之处啊，又或者只是我的想象。这真是太古怪了！”
 
-"是呀，"对方从咖啡杯上方窥着他答道，"这地方的咒力大得惊人。我完全能理解，旧日的面孔浮现在您心眼之前——甚至几乎要把我们自己挤到一边去了。"
+“是呀，”对方从咖啡杯上方窥着他答道，“这地方的咒力大得惊人。我完全能理解，旧日的面孔浮现在您心眼之前——甚至几乎要把我们自己挤到一边去了。”
 
 两人随即都笑了。能发现自己的心境被理解、被体味，真是令人宽慰。他们转而谈起这座山村，谈起它的与世隔绝，它远离尘世的生活，谈起它如何特别适宜于冥想与崇拜，适宜于灵性的修炼——某一种的灵性修炼。
 
@@ -5650,21 +5650,21 @@ The Englishman felt slightly uncomfortable. These worthy men really made too muc
 A pause followed, and the silk merchant felt relieved when the conversation took a more general turn, although he noted that it never travelled very far from the subject of his visit and the wonderful situation of the lonely village for men who wished to develop their spiritual powers and practise the rites of a high worship. Others joined in, complimenting him on his knowledge of the language, making him feel utterly at his ease, yet at the same time a little uncomfortable by the excess of their admiration. After all, it was such a very small thing to do, this sentimental journey.
 
 ===Chinese===
-"而您这样子回来，哈里斯先生，使我们全体都喜出望外，"他左边那位弟兄插话道，"我们因此极为敬重您。我们因此向您致敬。"
+“而您这样子回来，哈里斯先生，使我们全体都喜出望外，”他左边那位弟兄插话道，“我们因此极为敬重您。我们因此向您致敬。”
 
-哈里斯做了一个谦逊的手势。"我看，就我而言，这不过是一种很自私的乐趣罢了，"他略带几分油腻地说。
+哈里斯做了一个谦逊的手势。“我看，就我而言，这不过是一种很自私的乐趣罢了，”他略带几分油腻地说。
 
-"并不是人人都有这份勇气的，"那个像帕格尔弟兄的人补了一句。
+“并不是人人都有这份勇气的，”那个像帕格尔弟兄的人补了一句。
 
-"您的意思是，"哈里斯有点困惑地说，"那些扰人的记忆——？"
+“您的意思是，”哈里斯有点困惑地说，“那些扰人的记忆——？”
 
-帕格尔弟兄目不转睛地看着他，带着明白无误的钦慕与敬意。"我的意思是，多数人都太贪恋生，能为自己的信仰舍弃的太少，"他庄重地说。
+帕格尔弟兄目不转睛地看着他，带着明白无误的钦慕与敬意。“我的意思是，多数人都太贪恋生，能为自己的信仰舍弃的太少，”他庄重地说。
 
 这英国人稍觉不自在。这些可敬的人未免把他这趟怀旧之旅看得太重了。况且这谈话也渐渐超出了他的把握。他有点跟不上。
 
-"尘世的生活对我来说多少还有些魅力，"他含笑答道，仿佛在表示圣徒的境界目前他还够不上。
+“尘世的生活对我来说多少还有些魅力，”他含笑答道，仿佛在表示圣徒的境界目前他还够不上。
 
-"那么，您能这样毫无保留地前来，我们更要向您致敬了，"左边那位弟兄说，"如此无条件地！"
+“那么，您能这样毫无保留地前来，我们更要向您致敬了，”左边那位弟兄说，“如此无条件地！”
 
 接着是一阵沉默；当话题转回更宽泛的方向时，丝绸商松了口气——尽管他注意到，话题从不曾离他的造访、以及这座孤村对那些想修炼灵力、奉行崇高崇拜之礼的人而言位置何等奇妙这些主题太远。旁人也加入进来，恭维他的语言造诣，让他感到彻底自在；可同时他们过度的钦慕又让他略觉不适。说到底，这趟怀旧之旅，不过是件很小很小的事。
 
@@ -5682,11 +5682,11 @@ Meyer rose and excused himself with a little bow, and the Englishman quickly obs
 ===Chinese===
 时间过得飞快；咖啡极好，雪茄醇和，带着他偏爱的那股坚果香。终于，怕自己坐得过久招人嫌，他勉强起身告辞。可旁人绝不答应。昔日的学生这样质朴、这样不做作地回来看他们，并不常有。夜还早。必要时，他们甚至能在楼上那间大寝室（Schlafzimmer）里给他腾出一个角落。他轻易便被劝说多留一会儿。不知怎的，他竟成了这场小聚的中心。他既高兴，又受宠若惊，倍感荣耀。
 
-"也许施利曼弟兄现在肯为我们弹上一曲。"
+“也许施利曼弟兄现在肯为我们弹上一曲。”
 
 是卡尔克曼在说话。哈里斯听见这名字，又看见钢琴旁那黑发男子含笑转过身来，明显地一惊。因为施利曼是他那位已故的老音乐指导的姓。莫非这是他的儿子？两人竟如此一模一样。
 
-"要是迈尔弟兄还没把他的阿马蒂（Amati）送上床，我就给他伴奏，"那音乐家意味深长地说，朝一个哈里斯尚未留意到的男子望去——而他如今才看清，那人竟与从前一位同姓的先生如出一辙。
+“要是迈尔弟兄还没把他的阿马蒂（Amati）送上床，我就给他伴奏，”那音乐家意味深长地说，朝一个哈里斯尚未留意到的男子望去——而他如今才看清，那人竟与从前一位同姓的先生如出一辙。
 
 迈尔起身，微微一鞠躬推辞了；这英国人立刻注意到他有个古怪的动作，仿佛他的脖子是在领口正下方接在身上的一个假关节，生怕它会折断。当年的迈尔就有这一招动作。他还记得孩子们从前怎样学他这模样。
 
@@ -5718,9 +5718,9 @@ Schliemann, meanwhile, utterly absorbed in his music, was playing a solemn measu
 ===Chinese===
 可那阵战栗已在他身心之中扎下根来，不由他愿不愿意，一次又一次地重复。正如某座远在内陆河流上游的城镇也能感受到远方大海的重压一般，他渐渐觉察到，某种来自他所不知的远方的强大力量，正把这烟雾缭绕的小屋，向他的灵魂挤压过来。他开始感到极度的不安。
 
-而随着乐声充塞四野，他的心开始澄明起来。仿佛一层被揭起的帷幕，有某种此前一直遮蔽他视线的东西升了起来。铁路客栈里那神父的话不召自来地闪过他脑际："您会发现它不一样了。"而且，虽不知为何，他在心里又看见了晚餐桌上那位另一位客人那双坚毅、颇为奇妙的眼睛——那个偷听到他谈话、后来又与神父郑重交谈的人。他掏出怀表，偷偷瞥了一眼。两个钟头已经溜过去了。已经是十一点了。
+而随着乐声充塞四野，他的心开始澄明起来。仿佛一层被揭起的帷幕，有某种此前一直遮蔽他视线的东西升了起来。铁路客栈里那神父的话不召自来地闪过他脑际：“您会发现它不一样了。”而且，虽不知为何，他在心里又看见了晚餐桌上另一位客人那双坚毅、颇为奇妙的眼睛——那个偷听到他谈话、后来又与神父郑重交谈的人。他掏出怀表，偷偷瞥了一眼。两个钟头已经溜过去了。已经是十一点了。
 
-施利曼则全然沉醉在他的音乐里，奏着一支庄严的乐曲。钢琴唱得妙不可言。一种伟大信念的力量，一种伟大艺术的质朴，一颗寻得自身的灵魂所发出的、那关乎生命的灵性讯息——这一切，以及更多，都在这些和弦里；可这音乐，不知怎的，却只能用"不洁"二字来形容——骇人地、恶魔般地不洁。而这首曲子本身——尽管哈里斯辨不出它是何方神圣——分明是一支弥撒曲的音乐——宏大、庄严、阴郁？它以缓慢的力量穿过这烟雾缭绕的房间，像某种强大而又亲密无间之物的经过；而当它经过时，他周围每一张脸上，都搅起了它作为可闻象征的那股巨大力量的印记。他四周那些面容变得阴险——不是无所事事地、消极地阴险：它们因某种目的而转暗。他猛地想起傍晚早些时候卡尔克曼弟兄在走廊里的那张脸。他们隐秘灵魂的动机浮上了眼睛、嘴巴和前额，挂在那儿任人观瞻，像一群命途多舛的堕落生灵集会上的黑色旗帜。恶魔——这个词像一片火光，闪过他脑际。
+施利曼则全然沉醉在他的音乐里，奏着一支庄严的乐曲。钢琴唱得妙不可言。一种伟大信念的力量，一种伟大艺术的质朴，一颗寻得自身的灵魂所发出的、那关乎生命的灵性讯息——这一切，以及更多，都在这些和弦里；可这音乐，不知怎的，却只能用“不洁”二字来形容——骇人地、恶魔般地不洁。而这首曲子本身——尽管哈里斯辨不出它是何方神圣——分明是一支弥撒曲的音乐——宏大、庄严、阴郁？它以缓慢的力量穿过这烟雾缭绕的房间，像某种强大而又亲密无间之物的经过；而当它经过时，他周围每一张脸上，都搅起了它作为可闻象征的那股巨大力量的印记。他四周那些面容变得阴险——不是无所事事地、消极地阴险：它们因某种目的而转暗。他猛地想起傍晚早些时候卡尔克曼弟兄在走廊里的那张脸。他们隐秘灵魂的动机浮上了眼睛、嘴巴和前额，挂在那儿任人观瞻，像一群命途多舛的堕落生灵集会上的黑色旗帜。恶魔——这个词像一片火光，闪过他脑际。
 
 ===Original===
 When this sudden discovery leaped out upon him, for a moment he lost his self-control. Without waiting to think and weigh his extraordinary impression, he did a very foolish but a very natural thing. Feeling himself irresistibly driven by the sudden stress to some kind of action, he sprang to his feet﻿—and screamed! To his own utter amazement he stood up and shrieked aloud!
@@ -5766,21 +5766,21 @@ Their German seemed to him more and more difficult to understand. He noted that 
 
 可与此同时，他发觉自己正一点点向门口挪去，越来越近，一有机会便换座位，凑到那些最靠近逃生之路的人群里去。
 
-"我必须向诸位道谢一千次（tausendmal），谢你们为我设的这个小欢迎，谢你们给我的莫大快乐——这份极大的荣耀，"终于，他用坚定的口吻开口道，"但只怕我在诸位的盛情里已叨扰得太久了。况且，我回客栈还有一段路要走呢。"
+“我必须向诸位道谢一千次（tausendmal），谢你们为我设的这个小欢迎，谢你们给我的莫大快乐——这份极大的荣耀，”终于，他用坚定的口吻开口道，“但只怕我在诸位的盛情里已叨扰得太久了。况且，我回客栈还有一段路要走呢。”
 
 他的话引来一片齐声的呼应。他们不许他走——至少不能不先用些点心再走。他们从一只橱柜里拿出黑麦面包（pumpernickel），又从另一只里拿出裸麦面包和香肠，众人又谈笑吃起来。又煮了咖啡，又点了新雪茄，迈尔弟兄取出小提琴，轻轻调起弦来。
 
-"楼上总有一张床，就怕哈里斯先生不肯赏光，"一位说。
+“楼上总有一张床，就怕哈里斯先生不肯赏光，”一位说。
 
-"这会儿要找着出去的路可难了，因为所有的门都锁上了，"另一位大声笑道。
+“这会儿要找着出去的路可难了，因为所有的门都锁上了，”另一位大声笑道。
 
-"让我们有福同享这朴素的乐趣吧，"第三位嚷道，"哈里斯弟兄当能明白，我们是多么珍重他这最后一访所赐的荣光。"
+“让我们有福同享这朴素的乐趣吧，”第三位嚷道，“哈里斯弟兄当能明白，我们是多么珍重他这最后一访所赐的荣光。”
 
 他们找出十来个借口。他们都笑着，仿佛他们言辞里的客套只是虚套，薄薄地——越来越薄地——遮掩着一个截然不同的意思。
 
-"而午夜的时辰近了，"卡尔克曼弟兄带着迷人的微笑补上一句，可那嗓音在哈里斯听来，却像铰链磨擦的钝响。
+“而午夜的时辰近了，”卡尔克曼弟兄带着迷人的微笑补上一句，可那嗓音在哈里斯听来，却像铰链磨擦的钝响。
 
-他觉得他们的德语越来越难听懂了。他注意到他们也管他叫"弟兄"，把他归入他们一伙之中。
+他觉得他们的德语越来越难听懂了。他注意到他们也管他叫“弟兄”，把他归入他们一伙之中。
 
 ===Original===
 And then suddenly he had a flash of keener perception, and realised with a creeping of his flesh that he had all along misinterpreted﻿—grossly misinterpreted all they had been saying. They had talked about the beauty of the place, its isolation and remoteness from the world, its peculiar fitness for certain kinds of spiritual development and worship﻿—yet hardly, he now grasped, in the sense in which he had taken the words. They had meant something different. Their spiritual powers, their desire for loneliness, their passion for worship, were not the powers, the solitude, or the worship that *he* meant and understood. He was playing a part in some horrible masquerade; he was among men who cloaked their lives with religion in order to follow their real purposes unseen of men.
@@ -5792,9 +5792,9 @@ Fear stirred in his heart most horribly, and he found no answer to any of his qu
 ===Chinese===
 紧接着，他心头忽地闪过一道更锐利的洞察；他意识到——并且寒毛直竖地意识到——他自始至终都误解了，都严重地误解了他们所说的一切。他们谈过这地方之美，谈过它的与世隔绝、远离尘世，谈过它如何特别适宜于某几类灵性的修炼与崇拜——可如今他才明白，那意思并非他所领会的意思。他们指的是另一回事。他们的灵力、他们对孤独的渴慕、他们对崇拜的狂热，并非他所指、所理解的那种力量、孤独或崇拜。他是在一场可怖的化装戏里充当一个角色；他与一群以宗教作幌子来掩护自己生活、好暗地里追逐真实目的的人为伍。
 
-这一切究竟是什么意思？他怎会误闯进如此暧昧的境地？他当真是误闯进来的么？倒不如说，他是被引入其中的，是被蓄意引入的？他的思绪变得可怕地混乱，对自己的信心也开始消退。还有，他忽而又想，他们为何单单对他回访母校这一事实如此感佩不已？在他这简单的举动里，他们到底钦慕、惊奇什么？他们为何如此看重他有勇气前来、"如此自由地献出自己"、"无条件地"——其中一人曾用这种夸张得近乎嘲弄的说法？
+这一切究竟是什么意思？他怎会误闯进如此暧昧的境地？他当真是误闯进来的么？倒不如说，他是被引入其中的，是被蓄意引入的？他的思绪变得可怕地混乱，对自己的信心也开始消退。还有，他忽而又想，他们为何单单对他回访母校这一事实如此感佩不已？在他这简单的举动里，他们到底钦慕、惊奇什么？他们为何如此看重他有勇气前来、“如此自由地献出自己”、“无条件地”——其中一人曾用这种夸张得近乎嘲弄的说法？
 
-恐惧最骇人地在他心头翻搅，而他对自己所有的诘问都找不出答案。只有一件事他如今看得清清楚楚：他们的目的便是把他留在这里。他们不打算放他走。从这一刻起，他明白了他们是阴险的、可怕的，而且以某种他尚待发现的方式，与他为敌，与他的性命为敌。而其中一人刚才那句话——"他这最后一访"——在他眼前燃起了火焰般的字迹。
+恐惧最骇人地在他心头翻搅，而他对自己所有的诘问都找不出答案。只有一件事他如今看得清清楚楚：他们的目的便是把他留在这里。他们不打算放他走。从这一刻起，他明白了他们是阴险的、可怕的，而且以某种他尚待发现的方式，与他为敌，与他的性命为敌。而其中一人刚才那句话——“他这最后一访”——在他眼前燃起了火焰般的字迹。
 
 ===Original===
 Harris was not a man of action, and had never known in all the course of his career what it meant to be in a situation of real danger. He was not necessarily a coward, though, perhaps, a man of untried nerve. He realised at last plainly that he was in a very awkward predicament indeed, and that he had to deal with men who were utterly in earnest. What their intentions were he only vaguely guessed. His mind, indeed, was too confused for definite ratiocination, and he was only able to follow blindly the strongest instincts that moved in him. It never occurred to him that the Brothers might all be mad, or that he himself might have temporarily lost his senses and be suffering under some terrible delusion. In fact, nothing occurred to him﻿—he realised nothing﻿—except that he meant to escape﻿—and the quicker the better. A tremendous revulsion of feeling set in and overpowered him.
@@ -5808,13 +5808,13 @@ Accordingly, without further protest for the moment, he ate his pumpernickel and
 And at the same moment at least half a dozen of the Brothers took up their position between himself and the door.
 
 ===Chinese===
-哈里斯并非行动之人，一生事业中也从未尝过身陷真正险境的滋味。他未必是个懦夫，不过或许是个未经考验 nerve 的人。他终于明白无误地意识到，自己的处境确实极为棘手，而他所面对的，是一群绝不儿戏的人。他们的意图为何，他只能隐约猜测。他的心绪实在太过混乱，无从进行清晰的推演，只能盲目地听从心底最强烈的本能。他压根儿没想过，这些弟兄可能全都疯了；也没想过，自己也许一时神志失常，正受着某种可怖妄想的折磨。事实上，他什么也没想——什么也没意识到——只意识到他要逃——越快越好。一股天翻地覆的情感逆转涌上来，压倒了他。
+哈里斯并非行动之人，一生事业中也从未尝过身陷真正险境的滋味。他未必是个懦夫，不过或许是个胆量未经考验的人。他终于明白无误地意识到，自己的处境确实极为棘手，而他所面对的，是一群绝不儿戏的人。他们的意图为何，他只能隐约猜测。他的心绪实在太过混乱，无从进行清晰的推演，只能盲目地听从心底最强烈的本能。他压根儿没想过，这些弟兄可能全都疯了；也没想过，自己也许一时神志失常，正受着某种可怖妄想的折磨。事实上，他什么也没想——什么也没意识到——只意识到他要逃——越快越好。一股天翻地覆的情感逆转涌上来，压倒了他。
 
 于是，他暂且不再抗议，吃着他的黑麦面包，喝着他的咖啡，一边尽可能自然愉快地说着话；待到一段合适的间隔过去，他站起身，再次宣布自己必须告辞了。他说得极轻，却极坚定。听见他说话的人，都不会怀疑他是认真的。这时他已离门很近了。
 
-"很遗憾，"他说，用着他最好的德语，对着一间鸦雀无声的屋子，"我们愉快的夜晚不得不结束了，不过现在已是我向诸位道晚安的时候。"见无人作声，他又补了一句，虽说少了些许底气，"我由衷地感谢诸位的款待。"
+“很遗憾，”他说，用着他最好的德语，对着一间鸦雀无声的屋子，“我们愉快的夜晚不得不结束了，不过现在已是我向诸位道晚安的时候。”见无人作声，他又补了一句，虽说少了些许底气，“我由衷地感谢诸位的款待。”
 
-"恰恰相反，"卡尔克曼立刻答道，从椅上站起来，对这英国人伸出的手视而不见，"该道谢的是我们；我们怀着最深的感激与诚挚向您道谢。"
+“恰恰相反，”卡尔克曼立刻答道，从椅上站起来，对这英国人伸出的手视而不见，“该道谢的是我们；我们怀着最深的感激与诚挚向您道谢。”
 
 与此同时，至少有六七位弟兄占据了介于他与门之间的位置。
 
@@ -5830,15 +5830,15 @@ And at the same moment at least half a dozen of the Brothers took up their posit
 He used a word Harris did not understand. He said “*Opfer.*” The bewildered Englishman searched his brain for the translation, and searched in vain. For the life of him he could not remember what it meant. But the word, for all his inability to translate it, touched his soul with ice. It was worse, far worse, than anything he had imagined. He felt like a lost, helpless creature, and all power to fight sank out of him from that moment.
 
 ===Chinese===
-"您太客气了，"哈里斯尽可能地坚定答道，余光里留意到这一动作，"可我真没想到——我这偶然的小小造访，竟能带给诸位这么大的快乐。"他又朝门挪近一步，可施利曼弟兄快步穿过房间，挡在他面前。他的姿态毫不妥协。一张阴暗而可怕的神色浮上了他的脸。
+“您太客气了，”哈里斯尽可能地坚定答道，余光里留意到这一动作，“可我真没想到——我这偶然的小小造访，竟能带给诸位这么大的快乐。”他又朝门挪近一步，可施利曼弟兄快步穿过房间，挡在他面前。他的姿态毫不妥协。一张阴暗而可怕的神色浮上了他的脸。
 
-"可是您前来，并非出于偶然啊，哈里斯弟兄，"他放高了声音让满屋人都听见，"想必我们没有误会您在此出现吧？"他扬起那两道黑眉。
+“可是您前来，并非出于偶然啊，哈里斯弟兄，”他放高了声音让满屋人都听见，“想必我们没有误会您在此出现吧？”他扬起那两道黑眉。
 
-"不，不，"这英国人忙不迭地答道，"我曾是——我现在也很高兴能在此。我跟你们说过，置身诸位之间给我带来多大的快乐。求你们别误会我。"他的声音有点发颤，找词儿颇费力气。而且，他越来越听不懂他们的话了。
+“不，不，”这英国人忙不迭地答道，“我曾是——我现在也很高兴能在此。我跟你们说过，置身诸位之间给我带来多大的快乐。求你们别误会我。”他的声音有点发颤，找词儿颇费力气。而且，他越来越听不懂他们的话了。
 
-"当然，"卡尔克曼弟兄用他钢铁般的男低音插话，"我们并没有误会。您是怀着真正无私的虔诚之灵回来的。您自愿献身，我们人人都感念在心。正是您的甘愿与高贵，彻底赢得了我们的崇敬与尊重。"屋里响起一阵微弱的掌声。"我们全体所喜——我们伟大的主上所格外喜的——是您那出于自发与自愿的……的价值——"
+“当然，”卡尔克曼弟兄用他钢铁般的男低音插话，“我们并没有误会。您是怀着真正无私的虔诚之灵回来的。您自愿献身，我们人人都感念在心。正是您的甘愿与高贵，彻底赢得了我们的崇敬与尊重。”屋里响起一阵微弱的掌声。“我们全体所喜——我们伟大的主上所格外喜的——是您那出于自发与自愿的……的价值——”
 
-他用了一个哈里斯听不懂的词。他说的是"Opfer"。这惶惑的英国人在脑中苦寻其译，却徒劳无功。他怎么也想不起这词是什么意思。可这词，尽管他译不出来，却用冰触了他的灵魂。这比他所想象的一切都要糟，糟得多。他觉得自己像一只走投无路、孤立无援的生灵；从这一刻起，所有反抗的力量都从他身上流失了。
+他用了一个哈里斯听不懂的词。他说的是“Opfer”。这惶惑的英国人在脑中苦寻其译，却徒劳无功。他怎么也想不起这词是什么意思。可这词，尽管他译不出来，却用冰触了他的灵魂。这比他所想象的一切都要糟，糟得多。他觉得自己像一只走投无路、孤立无援的生灵；从这一刻起，所有反抗的力量都从他身上流失了。
 
 ===Original===
 “It is magnificent to be such a willing﻿—” added Schliemann, sidling up to him with a dreadful leer on his face. He made use of the same word﻿—“*Opfer.*”
@@ -5852,15 +5852,15 @@ Then Kalkmann, pale as death, but his face hard as iron, spoke a few low words t
 “It is time,” he heard Kalkmann’s remorseless voice continue just behind him. “The hour of midnight is at hand. Let us prepare. He comes! He comes; Bruder Asmodelius comes!” His voice rose to a chant.
 
 ===Chinese===
-"能做这样一个甘愿的——真是太壮丽了，"施利曼补上一句，脸上带着可怕的斜睨，侧身挨近来。他用的是同一个词——"Opfer"。
+“能做这样一个甘愿的——真是太壮丽了，”施利曼补上一句，脸上带着可怕的斜睨，侧身挨近来。他用的是同一个词——“Opfer”。
 
-"上帝啊！这一切到底是什么意思？""献出他自己"！"真正的虔诚之灵"！"甘愿"、"无私"、"壮丽"！Opfer, Opfer, Opfer！看在老天份上，这个把他心头吓得如此发颤的、古怪而神秘的词，究竟是什么意思？
+“上帝啊！这一切到底是什么意思？”“献出他自己”！“真正的虔诚之灵”！“甘愿”、“无私”、“壮丽”！Opfer, Opfer, Opfer！看在老天份上，这个把他心头吓得如此发颤的、古怪而神秘的词，究竟是什么意思？
 
-他奋力保持镇定，稳住自己的神经。一转身，他看见卡尔克曼的脸是死白死白的。卡尔克曼！这个他倒是懂得。Kalkmann 的意思是"白垩之人"（Man of Chalk）：这个他知道。可是"Opfer"是什么意思？那才是这处境真正的钥匙。无数词儿从他纷乱的心头源源流过——尽是些古怪、生僻、他平生也许只听过一回的词——而"Opfer"这样一个常用词，却从他脑中彻底溜走了。这一切真是荒谬得离奇！
+他奋力保持镇定，稳住自己的神经。一转身，他看见卡尔克曼的脸是死白死白的。卡尔克曼！这个他倒是懂得。Kalkmann 的意思是“白垩之人”（Man of Chalk）：这个他知道。可是“Opfer”是什么意思？那才是这处境真正的钥匙。无数词儿从他纷乱的心头源源流过——尽是些古怪、生僻、他平生也许只听过一回的词——而“Opfer”这样一个常用词，却从他脑中彻底溜走了。这一切真是荒谬得离奇！
 
 随后，卡尔克曼面白如死，脸却硬如生铁，低声说了几句他没听清的话；站在墙边的弟兄们随即把灯捻低，使屋子昏暗下来。在半明半暗里，他只能勉强辨出他们的脸与动作。
 
-"到时候了，"他听见卡尔克曼那毫不容情的嗓音就在他身后接着说，"午夜的时辰近了。让我们预备好。他来了！他来了；阿斯莫德利乌斯弟兄（Bruder Asmodelius）来了！"他的嗓音升高，成了吟诵。
+“到时候了，”他听见卡尔克曼那毫不容情的嗓音就在他身后接着说，“午夜的时辰近了。让我们预备好。他来了！他来了；阿斯莫德利乌斯弟兄（Bruder Asmodelius）来了！”他的嗓音升高，成了吟诵。
 
 ===Original===
 And the sound of that name, for some extraordinary reason, was terrible﻿—utterly terrible; so that Harris shook from head to foot as he heard it. Its utterance filled the air like soft thunder, and a hush came over the whole room. Forces rose all about him, transforming the normal into the horrible, and the spirit of craven fear ran through all his being, bringing him to the verge of collapse.
@@ -5876,13 +5876,13 @@ Two of the Brothers approached and took him gently by the arm.
 ===Chinese===
 那名字的声音，出于某种非凡的缘故，是可怖的——彻骨地可怖；哈里斯听见它，从头顶直抖到脚底。它的吐字如柔雷一般充塞四野，整间屋子落下一片死寂。种种力量在他四周升起，把寻常化为可怖；怯懦的恐惧之灵贯穿了他整个身心，把他推到了崩溃的边缘。
 
-阿斯莫德利乌斯！阿斯莫德利乌斯！这名字令人胆寒。因为他终于明白它所指是谁，明白它那沉重音节之间所蕴的意义。就在同一瞬间，他也骤然明白了那个想不起来的词的意义。"Opfer"一词的含义，像一道死亡的消息，闪上了他的灵魂。
+阿斯莫德利乌斯！阿斯莫德利乌斯！这名字令人胆寒。因为他终于明白它所指是谁，明白它那沉重音节之间所蕴的意义。就在同一瞬间，他也骤然明白了那个想不起来的词的意义。“Opfer”一词的含义，像一道死亡的消息，闪上了他的灵魂。
 
 他想奋力冲向门口，可两膝发软打颤，又有一排黑色身影挡在中间，立时打消了他这念头。他本想大声呼救，可一想这庞大楼宇的空旷、处境的孤立，便明白这条路不可能等来援手，于是把嘴唇闭紧了。他一动不动地站着，什么也没做。可他现在知道，接下来会发生什么了。
 
 两位弟兄走上前来，轻轻挽住他的胳膊。
 
-"阿斯莫德利乌斯弟兄接纳你了，"他们低语道，"你准备好了么？"
+“阿斯莫德利乌斯弟兄接纳你了，”他们低语道，“你准备好了么？”
 
 ===Original===
 Then he found his tongue and tried to speak. “But what have I to do with this Bruder Asm﻿—Asmo﻿—?” he stammered, a desperate rush of words crowding vainly behind the halting tongue.
@@ -5900,19 +5900,19 @@ What followed he heard and saw as in a nightmare.
 “In the mists that protect our faces before the Black Throne, let us make ready the willing victim,” echoed Kalkmann in his great bass.
 
 ===Chinese===
-于是他找回了自己的舌头，想要说话。"可我与这位阿斯莫——阿斯莫德——弟兄有何相干？"他结结巴巴地说，绝望的话语潮水般涌来，却徒劳地堵在那条迟钝的舌头后面。
+于是他找回了自己的舌头，想要说话。“可我与这位阿斯莫——阿斯莫德——弟兄有何相干？”他结结巴巴地说，绝望的话语潮水般涌来，却徒劳地堵在那条迟钝的舌头后面。
 
 那名字不肯过他的嘴唇。他不能像他们那样念出它。他根本念不出它来。他的无助之感于是进入了急性的阶段，因为这种无法念出名字的无能，在他心头又生出一种相当可怖的混乱，他变得异常躁动。
 
-"我是来作友好拜访的，"他费了老大劲想说，可令他万分惊恐的是，他听见自己的嗓音说的是全然不同的话，而且用的正是他们人人用过的那个词："我是作为一个甘愿的 Opfer 来的，"他听见自己的嗓音说，"而我已完全准备好了。"
+“我是来作友好拜访的，”他费了老大劲想说，可令他万分惊恐的是，他听见自己的嗓音说的是全然不同的话，而且用的正是他们人人用过的那个词：“我是作为一个甘愿的 Opfer 来的，”他听见自己的嗓音说，“而我已完全准备好了。”
 
 他这下是彻底万劫不复了！不只是他的心神，连他肉体的肌肉也已失控。他觉得自己正悬荡在一个幻影与恶魔之世界的边缘——一个以他们所念之名为主名、为终极权力之词的世界。
 
 接下来的事，他犹如在梦魇中听见、看见。
 
-"在遮蔽一切真理的半明半暗里，让我们预备崇拜与敬奉，"施利曼吟诵道，他已先他一步走到房间那一头。
+“在遮蔽一切真理的半明半暗里，让我们预备崇拜与敬奉，”施利曼吟诵道，他已先他一步走到房间那一头。
 
-"在黑座之前护佑我们面孔的迷雾里，让我们备好这甘愿的牺牲，"卡尔克曼以他雄浑的低音应和。
+“在黑座之前护佑我们面孔的迷雾里，让我们备好这甘愿的牺牲，”卡尔克曼以他雄浑的低音应和。
 
 ===Original===
 They raised their faces, listening expectantly, as a roaring sound, like the passing of mighty projectiles, filled the air, far, far away, very wonderful, very forbidding. The walls of the room trembled.
@@ -5932,15 +5932,15 @@ The Brother retreated again silently, and in the pause that followed all the fig
 ===Chinese===
 他们仰起脸，期待地侧耳听着；一种轰鸣之声，像巨大的抛射物掠过，充塞了四野——很远，很远，十分奇妙，又十分不祥。屋子的墙壁颤动了。
 
-"他来了！他来了！他来了！"弟兄们齐声吟诵。
+“他来了！他来了！他来了！”弟兄们齐声吟诵。
 
 轰鸣之声消逝，一种静止而彻骨寒冷的氛围笼罩了一切。随即，卡尔克曼——阴沉而冷峻得无以复加——在昏暗里转过身，面向其余的人。
 
-"阿斯莫德利乌斯，我们的首席弟兄（Hauptbruder），就在我们左右，"他用一种即便发颤却仍是钢铁般的嗓音呼喊，"阿斯莫德利乌斯就在我们左右。预备好。"
+“阿斯莫德利乌斯，我们的首席弟兄（Hauptbruder），就在我们左右，”他用一种即便发颤却仍是钢铁般的嗓音呼喊，“阿斯莫德利乌斯就在我们左右。预备好。”
 
 随后是一阵静默，无人动弹，无人作声。一个高个子弟兄向这英国人走来；可卡尔克曼抬起了手。
 
-"让眼睛不被遮住，"他说，"以示对他如此慷慨献身的敬意。"哈里斯这才惊恐地头一回发觉：他的双手已经被缚在身体两侧了。
+“让眼睛不被遮住，”他说，“以示对他如此慷慨献身的敬意。”哈里斯这才惊恐地头一回发觉：他的双手已经被缚在身体两侧了。
 
 那弟兄又默默退回去；在随后的静默里，他四周的所有身影都跪了下去，只留他独自站着；他们跪下时，以夹杂着敬畏与震悚的低语，轻柔地、可憎地、骇人地，呼喊着他们每一刻都在期待出现的那位生灵的名字。
 
@@ -5956,7 +5956,7 @@ And then the room filled and trembled with sounds that Harris understood full we
 
 这身影悬得如此遥远、如此不可触及，以至无从估量其大小；可同时它又奇异地近，当它那张破碎而威严、悲恸的脸所放出的灰色光辉，像一颗暗星般搏动着灵性邪恶的力量，倾泻在他的灵魂上时，他几乎觉得自己正在凝视一张脸——这张脸与他在空间里的距离，并不比立在他身旁的任何一位弟兄的脸更远。
 
-紧接着，房间被声响充满、震颤；哈里斯完全明白，那是许多年来在他之前的一长串前人的衰弱之声。先是一声清亮尖锐的叫喊，像一个濒于绝境的人在最后痛苦中的人所发，他呛着气，却在最后一口气的尽头，吐出了那崇拜之名——那乐于倾听此名的黑暗生灵之名。被扼杀者的叫喊；窒息者短促而急奔的喘息；喉咙被勒紧时被捂住的咯咯声——这一切，以及更多，在四壁之间来回激荡；他如今正囚于这四壁之内，做一个献祭的牺牲。这些叫喊，也不仅是破碎肉体的叫喊——更糟得多——是被击溃、被碾碎的灵魂的叫喊。而随着这可怖的合唱起起落落，那些属于这些声音的、失丧而不幸的生灵的面孔也一并来到；在那层浅灰色光的帷幕上，他看见一连串苍白而可悲的人脸从空中飘过他身旁，仿佛在向他招手、向他呲牙咧嘴，仿佛他已是他们中的一员。
+紧接着，房间被声响充满、震颤；哈里斯完全明白，那是许多年来在他之前的一长串前人的衰弱之声。先是一声清亮尖锐的叫喊，像一个濒于绝境的人在最后痛苦中所发，他呛着气，却在最后一口气的尽头，吐出了那崇拜之名——那乐于倾听此名的黑暗生灵之名。被扼杀者的叫喊；窒息者短促而急奔的喘息；喉咙被勒紧时被捂住的咯咯声——这一切，以及更多，在四壁之间来回激荡；他如今正囚于这四壁之内，做一个献祭的牺牲。这些叫喊，也不仅是破碎肉体的叫喊——更糟得多——是被击溃、被碾碎的灵魂的叫喊。而随着这可怖的合唱起起落落，那些属于这些声音的、失丧而不幸的生灵的面孔也一并来到；在那层浅灰色光的帷幕上，他看见一连串苍白而可悲的人脸从空中飘过他身旁，仿佛在向他招手、向他呲牙咧嘴，仿佛他已是他们中的一员。
 
 ===Original===
 Slowly, too, as the voices rose, and the pallid crew sailed past, that giant form of grey descended from the sky and approached the room that contained the worshippers and their prisoner. Hands rose and sank about him in the darkness, and he felt that he was being draped in other garments than his own; a circlet of ice seemed to run about his head, while round the waist, enclosing the fastened arms, he felt a girdle tightly drawn. At last, about his very throat, there ran a soft and silken touch which, better than if there had been full light, and a mirror held to his face, he understood to be the cord of sacrifice﻿—and of death.
@@ -5976,7 +5976,7 @@ Then the majestic grey face turned slowly downwards upon him, and his very soul 
 
 他如今已超乎一切寻常的恐惧之感，心头只有一种死气沉沉之感——灵魂之死——在搅动。他的念头甚至不再徒劳地企图逃生。结局近了，他知道。
 
-那可怖的吟诵之声如浪潮在他四周涌起："我们崇拜！我们敬奉！我们献祭！"声响灌满他的双耳，几乎无意义地锤击着他的脑。
+那可怖的吟诵之声如浪潮在他四周涌起：“我们崇拜！我们敬奉！我们献祭！”声响灌满他的双耳，几乎无意义地锤击着他的脑。
 
 随即，那张庄严的灰色面孔缓缓向下转向他，他的灵魂本身便向外倾出，仿佛被那双痛苦的眼睛的海洋所吸纳。同一瞬间，十几只手把他按到跪下，他看见面前的空气里卡尔克曼的手臂高高扬起，又感到喉间的压力渐渐加重。
 
@@ -6004,11 +6004,11 @@ And, by his side, sat down a slight un-German figure﻿—the figure of the stra
 
 有片刻，混乱可怖之极。传来一声巨大的破碎之响。仿佛大地本身都在颤抖。可哈里斯事后所记得的，只是他四周响起了带着惊恐警报的喧嚷之声——
 
-"一个有力量的人在我们中间！一个属神的人！"
+“一个有力量的人在我们中间！一个属神的人！”
 
 那巨大的声响再度传来——巨大抛射物掠过太空般的呼啸——他瘫倒在屋子的地板上，失去了知觉。整个场景消失了，消失得像一阵风掠过茅屋顶上的炊烟。
 
-而就在他身旁，坐下了那个瘦削的、不像德国人的身影——客栈里那个陌生人的身影——那个有着"相当奇妙的眼睛"的人。
+而就在他身旁，坐下了那个瘦削的、不像德国人的身影——客栈里那个陌生人的身影——那个有着“相当奇妙的眼睛”的人。
 
 ---
 
@@ -6046,15 +6046,15 @@ He stared wildly about him, and the stranger moved forward and took his arm. “
 ===Chinese===
 忽然，他觉察到幽暗里有个人影立了起来，站在他身旁。他眯眼细看，觉得认出了铁路客栈里那个陌生人的脸。
 
-"你……是真的么？"他用一个自己几乎听不出是自己的嗓音问。
+“你……是真的么？”他用一个自己几乎听不出是自己的嗓音问。
 
-"比真的还真——我是友善的，"陌生人答道，"我从客栈一路跟着你到了这儿。"
+“比真的还真——我是友善的，”陌生人答道，“我从客栈一路跟着你到了这儿。”
 
 哈里斯站住盯着看了好几分钟，没再添一句话。他牙齿打颤。最轻微的声响都会叫他一惊；可是这几句他本国语言的朴素话语，以及说这话的语气，给了他难以想象的慰藉。
 
-"你也是英国人，谢天谢地，"他不着边际地说，"这些德国魔鬼——"他戛然止住，把一只手按在眼睛上，"可他们全都不见了——那间屋子——还有——还有——"那只手滑到喉头，不安地绕着脖颈摸索。他长长地、长长地松了一口气。"我是不是把一切都梦到了——一切都梦到了？"他神志错乱地说。
+“你也是英国人，谢天谢地，”他不着边际地说，“这些德国魔鬼——”他戛然止住，把一只手按在眼睛上，“可他们全都不见了——那间屋子——还有——还有——”那只手滑到喉头，不安地绕着脖颈摸索。他长长地、长长地松了一口气。“我是不是把一切都梦到了——一切都梦到了？”他神志错乱地说。
 
-他狂乱地四下张望，陌生人上前挽住他的胳膊。"来，"他安抚道，可嗓音里带着一丝命令的意味，"我们离开这儿。大路，哪怕是树林，都更合你的口味，因为我们此刻站的地方，是全世界最闹鬼——最可怕地闹鬼——的所在之一。"
+他狂乱地四下张望，陌生人上前挽住他的胳膊。“来，”他安抚道，可嗓音里带着一丝命令的意味，“我们离开这儿。大路，哪怕是树林，都更合你的口味，因为我们此刻站的地方，是全世界最闹鬼——最可怕地闹鬼——的所在之一。”
 
 ===Original===
 He guided his companion’s stumbling footsteps over the broken masonry until they reached the path, the nettles stinging their hands, and Harris feeling his way like a man in a dream. Passing through the twisted iron railing they reached the path, and thence made their way to the road, shining white in the night. Once safely out of the ruins, Harris collected himself and turned to look back.
@@ -6076,19 +6076,19 @@ Then suddenly the words of the stranger, which he had only half heard or underst
 ===Chinese===
 他引导着同伴踉跄的脚步，跨过断壁残垣，直到他们踏上小径——荨麻扎着他们的手，哈里斯像个梦中人似的摸索着前行。穿过那道扭曲的铁栏杆，他们上了小径，又从那里走上夜里泛着白光的大路。一旦安全地走出废墟，哈里斯定下神，回头望去。
 
-"可是，这怎么可能呢？"他叫道，嗓音还在发抖，"这怎么可能？我进来时，清清楚楚在月光下看见了那栋楼。他们开了门。我看见了那些身影，听见了那些声音，还摸到了——是的，摸到了他们真真切切的手——还看见他们那些该死的黑脸，看得比我现在看你还要清楚得多。"他深感迷惑。那道魅影般的障眼法仍蒙在他眼上，其真实的程度，甚至比寻常生活的真实更强。"我是被如此彻底地蒙骗了么？"
+“可是，这怎么可能呢？”他叫道，嗓音还在发抖，“这怎么可能？我进来时，清清楚楚在月光下看见了那栋楼。他们开了门。我看见了那些身影，听见了那些声音，还摸到了——是的，摸到了他们真真切切的手——还看见他们那些该死的黑脸，看得比我现在看你还要清楚得多。”他深感迷惑。那道魅影般的迷障仍蒙在他眼上，其真实的程度，甚至比寻常生活的真实更强。“我是被如此彻底地蒙骗了么？”
 
 随即，陌生人那些他只听清、听懂了一半的话，又回到他心头。
 
-"闹鬼？"他死死盯着对方问，"闹鬼，你是说闹鬼？"他在路上停下，凝视着旧日校舍最初向他显现的那片黑暗。可陌生人催他快走。
+“闹鬼？”他死死盯着对方问，“闹鬼，你是说闹鬼？”他在路上停下，凝视着旧日校舍最初向他显现的那片黑暗。可陌生人催他快走。
 
-"再往前走些，我们谈起来更安全，"他说，"我一发觉你去了哪里，便从客栈跟着你出来。我找到你时，已是十一点钟——"
+“再往前走些，我们谈起来更安全，”他说，“我一发觉你去了哪里，便从客栈跟着你出来。我找到你时，已是十一点钟——”
 
-"十一点钟，"哈里斯说，战栗着记起来。
+“十一点钟，”哈里斯说，战栗着记起来。
 
-"——我看见你倒下。我在你身旁守着，直到你自己恢复知觉，而现在——现在我在此领你安然回客栈去。我已经破了那咒语——那障眼法——"
+“——我看见你倒下。我在你身旁守着，直到你自己恢复知觉，而现在——现在我在此领你安然回客栈去。我已经破了那咒语——那迷障——”
 
-"我欠您太多了，先生，"哈里斯又打断道，开始领会到这陌生人善意的一二，"可这一切我都不明白。我发懵，我发颤。"他牙齿还在打战，一阵阵剧烈的寒颤从头到脚掠过他全身。他发觉自己正紧紧抓着对方的胳膊。就这样，他们走过了那座荒废、坍塌的村落，上了那条穿过森林、通往归途的大路。
+“我欠您太多了，先生，”哈里斯又打断道，开始领会到这陌生人善意的一二，“可这一切我都不明白。我发懵，我发颤。”他牙齿还在打战，一阵阵剧烈的寒颤从头到脚掠过他全身。他发觉自己正紧紧抓着对方的胳膊。就这样，他们走过了那座荒废、坍塌的村落，上了那条穿过森林、通往归途的大路。
 
 ===Original===
 “That school building has long been in ruins,” said the man at his side presently; “it was burnt down by order of the Elders of the community at least ten years ago. The village has been uninhabited ever since. But the simulacra of certain ghastly events that took place under that roof in past days still continue. And the ‘shells’ of the chief participants still enact there the dreadful deeds that led to its final destruction, and to the desertion of the whole settlement. They were devil worshippers!”
@@ -6098,11 +6098,11 @@ Harris listened with beads of perspiration on his forehead that did not come alo
 It somehow never occurred to him to ask his name, or to feel any undue wonder that one passing tourist should take so much trouble on behalf of another. He just walked by his side, listening to his quiet words, and allowing himself to enjoy the very wonderful experience after his recent ordeal, of being helped, strengthened, blessed. Only once, remembering vaguely something of his reading of years ago, he turned to the man beside him, after some more than usually remarkable words, and heard himself, almost involuntarily it seemed, putting the question: “Then are you a Rosicrucian, sir, perhaps?” But the stranger had ignored the words, or possibly not heard them, for he continued with his talk as though unconscious of any interruption, and Harris became aware that another somewhat unusual picture had taken possession of his mind, as they walked there side by side through the cool reaches of the forest, and that he had found his imagination suddenly charged with the childhood memory of Jacob wrestling with an angel﻿—wrestling all night with a being of superior quality whose strength eventually became his own.
 
 ===Chinese===
-"那栋校舍早就成了废墟，"身旁的人过了一会儿说，"至少十年前，共同体的长老们便下令把它烧毁了。从那以后，这村子就一直无人居住。但昔日在那屋顶之下发生的某些可怖事件的幻影，至今仍在重演。而主要参与者的'空壳'，仍在那里上演那导致它最终毁灭、导致整个聚落被弃的可怕勾当。他们都是崇拜魔鬼的人！"
+“那栋校舍早就成了废墟，”身旁的人过了一会儿说，“至少十年前，共同体的长老们便下令把它烧毁了。从那以后，这村子就一直无人居住。但昔日在那屋顶之下发生的某些可怖事件的幻影，至今仍在重演。而主要参与者的‘空壳’，仍在那里上演那导致它最终毁灭、导致整个聚落被弃的可怕勾当。他们都是崇拜魔鬼的人！”
 
 哈里斯听着，额上沁出涔涔冷汗——这汗并不只是因为他们在这凉夜里悠然徐行。虽然他平生只见过此人一次，此前与他连一个字都不曾交换过，他却在他身边感到一种信赖，一种微妙的安全与安适之感；这感觉是他经历方才那一切之后，所能企盼的最具疗愈之功的影响。尽管如此，他仍觉得自己仿佛走在梦中；虽然同伴唇间落下的每一个字他都听见了，可直到第二天，他所说的一切的全部含义，才彻底在他心里清晰起来。这个沉静的陌生人——那个他此刻是感觉到、而非看见的、长着奇妙眼睛的人——他的在场，给他那破碎的灵魂敷上了一剂镇定的良药，把他从头到脚地治愈了。而这股疗愈之力，从他身旁这个黑色的身影里蒸馏而出，满足了他头一样迫切的需要，以至于他几乎忘了去想：这个人竟会出现在那里，本身有多么古怪、又多么及时。
 
-他不知怎的，竟从未想到要问他的名字，也未对一位过路游客竟肯为另一位如此费心感到过多的惊奇。他只是走在他身旁，听着他沉静的话语，任由自己在那场劫难之后，享受这极其奇妙的经历——被人帮助、被人坚固、被人祝福。只有一次，他依稀记起多年前读过的某些东西，在对方说了几句异乎寻常的话之后，他转向身边的人，听见自己——似乎几乎是不由自主地——提出了那个问题："那么，先生，您莫非是一位玫瑰十字团（Rosicrucian）的成员？"可那陌生人没理会这话，或许根本没听见，因为他继续着自己的谈吐，仿佛不觉得有任何打断；而哈里斯则觉察到，又有另一幅颇为不寻常的画面占据了他的心——他们并肩穿过森林清凉的腹地走着——他发觉自己的想象里骤然充盈起一个童年的记忆：雅各与一位天使角力——彻夜与一个品级更高的生灵角力，那生灵的力量最终成了他自己的力量。
+他不知怎的，竟从未想到要问他的名字，也未对一位过路游客竟肯为另一位如此费心感到过多的惊奇。他只是走在他身旁，听着他沉静的话语，任由自己在那场劫难之后，享受这极其奇妙的经历——被人帮助、被人坚固、被人祝福。只有一次，他依稀记起多年前读过的某些东西，在对方说了几句异乎寻常的话之后，他转向身边的人，听见自己——似乎几乎是不由自主地——提出了那个问题：“那么，先生，您莫非是一位玫瑰十字团（Rosicrucian）的成员？”可那陌生人没理会这话，或许根本没听见，因为他继续着自己的谈吐，仿佛不觉得有任何打断；而哈里斯则觉察到，又有另一幅颇为不寻常的画面占据了他的心——他们并肩穿过森林清凉的腹地走着——他发觉自己的想象里骤然充盈起一个童年的记忆：雅各与一位天使角力——彻夜与一个品级更高的生灵角力，那生灵的力量最终成了他自己的力量。
 
 ===Original===
 “It was your abrupt conversation with the priest at supper that first put me upon the track of this remarkable occurrence,” he heard the man’s quiet voice beside him in the darkness, “and it was from him I learned after you left the story of the devil-worship that became secretly established in the heart of this simple and devout little community.”
@@ -6118,17 +6118,17 @@ It somehow never occurred to him to ask his name, or to feel any undue wonder th
 “My safety! The danger, then, was real. They were alive and﻿—” Words failed him. He stopped in the road and turned towards his companion, the shining of whose eyes he could just make out in the gloom.
 
 ===Chinese===
-"正是你晚餐时与那神父那番唐突的交谈，头一个把我引上了这桩奇事的线索，"他在黑暗里听见身边那人沉静的嗓音，"你走后，正是从他那里，我得知了那在这质朴而虔诚的小小共同体心脏里秘密扎下根来的魔鬼崇拜的故事。"
+“正是你晚餐时与那神父那番唐突的交谈，头一个把我引上了这桩奇事的线索，”他在黑暗里听见身边那人沉静的嗓音，“你走后，正是从他那里，我得知了那在这质朴而虔诚的小小共同体心脏里秘密扎下根来的魔鬼崇拜的故事。”
 
-"魔鬼崇拜！就在这儿——！"哈里斯瞠目结舌地结巴道。
+“魔鬼崇拜！就在这儿——！”哈里斯瞠目结舌地结巴道。
 
-"是的——就在这儿；——由一小群弟兄秘密奉行了多年，直到附近接连发生了一些无从解释的失踪事件，才终被发觉。因为，要在全世界为他们那可怖的交易与扭曲的力量找一个更安全的所在，又能找到哪里比这儿更妥——就在这圣洁与神圣生活的阴影的掩护之下？"
+“是的——就在这儿；——由一小群弟兄秘密奉行了多年，直到附近接连发生了一些无从解释的失踪事件，才终被发觉。因为，要在全世界为他们那可怖的交易与扭曲的力量找一个更安全的所在，又能找到哪里比这儿更妥——就在这圣洁与神圣生活的阴影的掩护之下？”
 
-"可怕，太可怕了！"丝绸商人低语道，"等我告诉您他们对我说的话——"
+“可怕，太可怕了！”丝绸商人低语道，“等我告诉您他们对我说的话——”
 
-"我全都知道，"陌生人平静地说，"我什么都看见了，什么都听见了。我原计划一直等到终局，再着手将他们歼灭，可为了你的人身安全——"他以极度的庄重与笃定说，"为了你灵魂的安全，我在那一刻表明了我的存在，在那结局达成之前——"
+“我全都知道，”陌生人平静地说，“我什么都看见了，什么都听见了。我原计划一直等到终局，再着手将他们歼灭，可为了你的人身安全——”他以极度的庄重与笃定说，“为了你灵魂的安全，我在那一刻表明了我的存在，在那结局达成之前——”
 
-"我的安全！那么，那危险是真的。他们是活的，而且——"他说不下去了。他在路上停下，转向同伴，在幽暗里勉强辨出对方眼中那点闪光。
+“我的安全！那么，那危险是真的。他们是活的，而且——”他说不下去了。他在路上停下，转向同伴，在幽暗里勉强辨出对方眼中那点闪光。
 
 ===Original===
 “It was a concourse of the shells of violent men, spiritually developed but evil men, seeking after death﻿—the death of the body﻿—to prolong their vile and unnatural existence. And had they accomplished their object you, in turn, at the death of your body, would have passed into their power and helped to swell their dreadful purposes.”
@@ -6142,15 +6142,15 @@ Harris tightened his hold upon the stranger’s arm as he heard. At the moment h
 “It is, alas, chiefly the evil emotions that are able to leave their photographs upon surrounding scenes and objects,” the other added, “and who ever heard of a place haunted by a noble deed, or of beautiful and lovely ghosts revisiting the glimpses of the moon? It is unfortunate. But the wicked passions of men’s hearts alone seem strong enough to leave pictures that persist; the good are ever too lukewarm.”
 
 ===Chinese===
-"那是一群暴戾之人的空壳的集会——他们在灵性上已有所成就，却是邪恶的人，他们寻求死后——肉身之死——来延续自己污秽而反常的存在。倘若他们得逞，那么轮到你，在你肉身死去之时，便会落入他们的权势，助长他们可怖的图谋。"
+“那是一群暴戾之人的空壳的集会——他们在灵性上已有所成就，却是邪恶的人，他们寻求死后——肉身之死——来延续自己污秽而反常的存在。倘若他们得逞，那么轮到你，在你肉身死去之时，便会落入他们的权势，助长他们可怖的图谋。”
 
 哈里斯没有作答。他正竭力把心神凝聚到生活中那些甘甜而寻常的事物上去。他甚至想到了丝绸，想到了圣保罗教堂墓地，想到了他那些合伙人的脸。
 
-"因为你来时，是全然备好了被擒的，"他听见对方的声音，像有人在远处同他说话，"你那深深的内省心境，已把往昔重构得如此鲜明、如此强烈，以至于你立刻便与那些日子里碰巧仍残存的任何力量相通了（en rapport）。他们便毫不费力地把你就此裹挟而去。"
+“因为你来时，是全然备好了被擒的，”他听见对方的声音，像有人在远处同他说话，“你那深深的内省心境，已把往昔重构得如此鲜明、如此强烈，以至于你立刻便与那些日子里碰巧仍残存的任何力量相通了（en rapport）。他们便毫不费力地把你就此裹挟而去。”
 
 哈里斯听见这话，更紧地攥住了陌生人的胳膊。此刻他心里只容得下一种情感。这人竟对他心思了如指掌，在他看来也并不为奇。
 
-"唉，能够把它们的影像留在周围的场景与物件之上的，主要还是那些邪恶的情感，"对方又补上一句，"谁曾听说过哪个地方被一桩高尚的行迹所闹鬼，又有谁见过美丽可爱的鬼魂在月光里重返旧地？这实在不幸。可唯有人们心底那些邪恶的激情，似乎才有足够的力量留下历久不灭的图景；善的，向来太过温吞。"
+“唉，能够把它们的影像留在周围的场景与物件之上的，主要还是那些邪恶的情感，”对方又补上一句，“谁曾听说过哪个地方被一桩高尚的行迹所闹鬼，又有谁见过美丽可爱的鬼魂在月光里重返旧地？这实在不幸。可唯有人们心底那些邪恶的激情，似乎才有足够的力量留下历久不灭的图景；善的，向来太过温吞。”
 
 ===Original===
 The stranger sighed as he spoke. But Harris, exhausted and shaken as he was to the very core, paced by his side, only half listening. He moved as in a dream still. It was very wonderful to him, this walk home under the stars in the early hours of the October morning, the peaceful forest all about them, mist rising here and there over the small clearings, and the sound of water from a hundred little invisible streams filling in the pauses of the talk. In after life he always looked back to it as something magical and impossible, something that had seemed too beautiful, too curiously beautiful, to have been quite true. And, though at the time he heard and understood but a quarter of what the stranger said, it came back to him afterwards, staying with him till the end of his days, and always with a curious, haunting sense of unreality, as though he had enjoyed a wonderful dream of which he could recall only faint and exquisite portions.
@@ -6164,7 +6164,7 @@ But the horror of the earlier experience was effectually dispelled; and when the
 
 但先前那场经历的恐怖已被有效地驱散了；当他们抵达铁路客栈时——大约是凌晨三点钟——哈里斯感激地、热切地握住陌生人的手，以一颗盈满的心迎上那双相当奇妙的眼睛的目光，然后上楼回房；他恍恍惚惚、如在梦中般，想着陌生人在他们走出森林边界、结束这番谈话时所说的最后一句话——
 
-"若是思想与情感，在送它们出来的那个头脑已化为尘土之后，还能这样长久地存续，那么，在它们最初于心头诞生之时便加以节制，以最敏锐的克制守护着它们，该是何等要紧的事啊。"
+“若是思想与情感，在送它们出来的那个头脑已化为尘土之后，还能这样长久地存续，那么，在它们最初于心头诞生之时便加以节制，以最敏锐的克制守护着它们，该是何等要紧的事啊。”
 
 ===Original===
 But Harris, the silk merchant, slept better than might have been expected, and with a soundness that carried him halfway through the day. And when he came downstairs and learned that the stranger had already taken his departure, he realised with keen regret that he had never once thought of asking his name.
@@ -6178,11 +6178,11 @@ And he turned over the blotted pages and found there, the last entry, in a very 
 ===Chinese===
 然而丝绸商人哈里斯却睡得比预想的还好，一觉沉酣，直睡到日已过午。等他下楼，得知那陌生人已经离去，他才痛切地懊悔：自己竟一次也不曾想到问他的名字。
 
-"是的，他在旅客簿上签过名，"姑娘回答他的问话。
+“是的，他在旅客簿上签过名，”姑娘回答他的问话。
 
 他翻着那墨渍斑斑的纸页，找到了那里最后的一笔登记，一手十分雅致、独具一格的字迹——
 
-"约翰·寂静（John Silence），伦敦。"
+“约翰·寂静（John Silence），伦敦。”
 
 ## Case V / 案例 V
 
@@ -6220,9 +6220,9 @@ For the moment, however, Dr. Silence was not of the party. Some private case in 
 ===Chinese===
 这样人间的绝美之地，我寻访过、栖居过的实在太多，以至于我心中所留的，不过是它们面目的一幅合成的记忆，一幅真正的天堂地图——可以说；而这一处却异乎寻常地清晰分明地从中凸显出来，一则是因为那里发生过种种怪事，二则我想，也因为凡是约翰·寂静插手其间的任何事情，都有一种在心头扎下根来的习惯，带着一种活的、历久不褪的鲜明。
 
-不过眼下，寂静医生并不在同行之中。匈牙利内地有桩私人的案子等着他料理，我与他约定后來在柏林相会——准确地说，是八月十五日——然后一同回伦敦，开始我们一冬的活计。然而同行的几位，他多少都认识。就在这第三天上，当我们驶过狭窄的入口进到潟湖里，看见一圈树的山脊在金红交织的落日里横亘眼前，他在伦敦与我分手时最后说的那几句话，竟出于某种说不清的缘故，分外锐利地回到了我的记忆里，唤起了我初听时那种仿佛预言般的奇异印象：
+不过眼下，寂静医生并不在同行之中。匈牙利内地有桩私人的案子等着他料理，我与他约定后来在柏林相会——准确地说，是八月十五日——然后一同回伦敦，开始我们一冬的活计。然而同行的几位，他多少都认识。就在这第三天上，当我们驶过狭窄的入口进到潟湖里，看见一圈树的山脊在金红交织的落日里横亘眼前，他在伦敦与我分手时最后说的那几句话，竟出于某种说不清的缘故，分外锐利地回到了我的记忆里，唤起了我初听时那种仿佛预言般的奇异印象：
 
-"好好享受你的假期，尽量积蓄气力，"火车驶出维多利亚站时他说过，"我们八月十五在柏林见——除非你派人来叫我更早一些。"
+“好好享受你的假期，尽量积蓄气力，”火车驶出维多利亚站时他说过，“我们八月十五在柏林见——除非你派人来叫我更早一些。”
 
 ===Original===
 And now suddenly the words returned to me so clearly that it seemed I almost heard his voice in my ear: "Unless you should send for me sooner"; and returned, moreover, with a significance I was wholly at a loss to understand that touched somewhere in the depths of my mind a vague sense of apprehension that they had all along been intended in the nature of a prophecy.
@@ -6232,7 +6232,7 @@ In the lagoon, then, the wind failed us this July evening, as was only natural b
 And during this busy sunset hour of unloading before the dark, the souls of my companions adopted the trick of presenting themselves very vividly anew before my mind, and introducing themselves afresh.
 
 ===Chinese===
-而此刻这话忽然又回到我心头，清晰得我仿佛几乎听见他的声音就在耳畔："除非你派人来叫我更早一些。"而且带着一种我全然无从理解的意味回来，它在我心底某处触动了一缕隐约的不安——仿佛这些话自始至终便是当作一句预言来说的。
+而此刻这话忽然又回到我心头，清晰得我仿佛几乎听见他的声音就在耳畔：“除非你派人来叫我更早一些。”而且带着一种我全然无从理解的意味回来，它在我心底某处触动了一缕隐约的不安——仿佛这些话自始至终便是当作一句预言来说的。
 
 那个七月的黄昏，潟湖里的风果然歇了——这是理所当然的，有那一带林子挡着——我们便操起了桨，人人都为初见这岛屿之家之美而屏息，却又都压低了嗓子商量着：在哪里上岸最好，水有多深，哪里抛锚最稳妥，帐篷搭在何处，篝火生在最避风的地方，还有一打要紧的事——当荒野中的一个家当真要着手安顿下来时，这些事便冒出来了。
 
@@ -6242,7 +6242,7 @@ And during this busy sunset hour of unloading before the dark, the souls of my c
 In reality, I suppose, our party was in no sense singular. In the conventional life at home they certainly seemed ordinary enough, but suddenly, as we passed through these gates of the wilderness, I saw them more sharply than before, with characters stripped of the atmosphere of men and cities. A complete change of setting often furnishes a startlingly new view of people hitherto held for well-known; they present another facet of their personalities. I seemed to see my own party almost as new people—people I had not known properly hitherto, people who would drop all disguises and henceforth reveal themselves as they really were. And each one seemed to say: "Now you will see me as I am. You will see me here in this primitive life of the wilderness without clothes. All my masks and veils I have left behind in the abodes of men. So, look out for surprises!"
 
 ===Chinese===
-说实在的，我想我们这一行人无论如何也算不得古怪。在家乡那循规蹈矩的生活里，他们看上去当然够寻常的了；可是一旦穿过荒野的这些门户，我忽然比从前更锐利地看清了他们，他们的性情已被剥去了人世与都会的那层氛围。彻底换个场景，往往能给人一个惊人崭新的视角，去打量那些向来被当作熟客的人；他们露出性情的另一面来。我似乎把自己这一行人几乎当作新结识的人——此前并未真正认识的人——这些人将从今往后卸下一切伪装，露出本来的面目。而每一个人似乎都在说："这一回你可要看到我的真身了。你将在这荒野的、不著寸缕的原始生活里看到我。我所有的面具与纱幔，都留在人居住的地方了。那么，就等着吃惊吧！"
+说实在的，我想我们这一行人无论如何也算不得古怪。在家乡那循规蹈矩的生活里，他们看上去当然够寻常的了；可是一旦穿过荒野的这些门户，我忽然比从前更锐利地看清了他们，他们的性情已被剥去了人世与都会的那层氛围。彻底换个场景，往往能给人一个惊人崭新的视角，去打量那些向来被当作熟客的人；他们露出性情的另一面来。我似乎把自己这一行人几乎当作新结识的人——此前并未真正认识的人——这些人将从今往后卸下一切伪装，露出本来的面目。而每一个人似乎都在说：“这一回你可要看到我的真身了。你将在这荒野的、不著寸缕的原始生活里看到我。我所有的面具与纱幔，都留在人居住的地方了。那么，就等着吃惊吧！”
 
 ===Original===
 The Reverend Timothy Maloney helped me to put up the tents, long practice making the process easy, and while he drove in pegs and tightened ropes, his coat off, his flannel collar flying open without a tie, it was impossible to avoid the conclusion that he was cut out for the life of a pioneer rather than the church. He was fifty years of age, muscular, blue-eyed and hearty, and he took his share of the work, and more, without shirking. The way he handled the axe in cutting down saplings for the tent-poles was a delight to see, and his eye in judging the level was unfailing.
@@ -6252,7 +6252,7 @@ Bullied as a young man into a lucrative family living, he had in turn bullied hi
 ===Chinese===
 蒂莫西·马洛尼牧师帮我搭帐篷，多年的操练使这事轻而易举；他脱了外衣，法兰绒领口敞着、不系领带，一边钉地钉、一边收紧绳索，让人不得不认定：他天生是块做拓荒者的料，而非做神职的料。他年方五十，筋骨强健，蓝眼睛，为人热忱，干起活来不但不偷懒，还总多干一份。他抡起斧头砍小树做帐篷杆的那份利落，看着真叫人痛快；他目测水平的那双眼，从不走眼。
 
-年轻时被人连哄带逼地塞进一桩油水丰厚的世袭教区，他便也反过来硬把自己的心思逼出几分正统信仰的模样来，在那座乡间小教堂里尽着主礼的职分，那股卖力的劲儿，叫人想到一个搬煤汉子在伺候瓷器；直到这几年，他才辞了教区，改行给年轻人补习迎考。这差事更合他的脾胃。这也使他得以纵情于他那"野外生活"的癖好，一年里多数时候的夏日，都在世界某处的帐篷下度过，把那班年轻人带在身边，将"读书"与露天生活合而为一。
+年轻时被人连哄带逼地塞进一桩油水丰厚的世袭教区，他便也反过来硬把自己的心思逼出几分正统信仰的模样来，在那座乡间小教堂里尽着主礼的职分，那股卖力的劲儿，叫人想到一个搬煤汉子在伺候瓷器；直到这几年，他才辞了教区，改行给年轻人补习迎考。这差事更合他的脾胃。这也使他得以纵情于他那“野外生活”的癖好，一年里多数时候的夏日，都在世界某处的帐篷下度过，把那班年轻人带在身边，将“读书”与露天生活合而为一。
 
 ===Original===
 His wife usually accompanied him, and there was no doubt she enjoyed the trips, for she possessed, though in less degree, the same joy of the wilderness that was his own distinguishing characteristic. The only difference was that while he regarded it as the real life, she regarded it as an interlude. While he camped out with his heart and mind, she played at camping out with her clothes and body. None the less, she made a splendid companion, and to watch her busy cooking dinner over the fire we had built among the stones was to understand that her heart was in the business for the moment and that she was happy even with the detail.
@@ -6290,7 +6290,7 @@ In town life she always seemed to me to feel cramped, bored, a devil in a cage, 
 Peter Sangree, of course, at once went down before her. But she was so obviously beyond his reach, and besides so well able to take care of herself, that I think her parents gave the matter but little thought, and he himself worshipped at a respectful distance, keeping admirable control of his passion in all respects save one; for at his age the eyes are difficult to master, and the yearning, almost the devouring, expression often visible in them was probably there unknown even to himself. He, better than anyone else, understood that he had fallen in love with something most hard of attainment, something that drew him to the very edge of life, and almost beyond it. It, no doubt, was a secret and terrible joy to him, this passionate worship from afar; only I think he suffered more than anyone guessed, and that his want of vitality was due in large measure to the constant stream of unsatisfied yearning that poured forever from his soul and body. Moreover, it seemed to me, who now saw them for the first time together, that there was an unnamable something—an elusive quality of some kind—that marked them as belonging to the same world, and that although the girl ignored him she was secretly, and perhaps unknown to herself, drawn by some attribute very deep in her own nature to some quality equally deep in his.
 
 ===Chinese===
-在城镇生活里，她在我看來总觉得憋闷、厌倦，像一只笼中的困兽，眼里有一种被追猎的神情，仿佛时刻生怕被人逮住。可一到这些开阔的寂寥之地，这一切便消散了。远离那些折磨她、刺痛她的种种束缚，她便显出最好的一面来；我看着她在营地四周走动，一次又一次不由自主地想到一只刚刚获得自由、正在试探自己筋骨的野兽。
+在城镇生活里，她在我看来总觉得憋闷、厌倦，像一只笼中的困兽，眼里有一种被追猎的神情，仿佛时刻生怕被人逮住。可一到这些开阔的寂寥之地，这一切便消散了。远离那些折磨她、刺痛她的种种束缚，她便显出最好的一面来；我看着她在营地四周走动，一次又一次不由自主地想到一只刚刚获得自由、正在试探自己筋骨的野兽。
 
 彼得·桑格里，自然，一下子便拜倒在她的脚下。可她显然是他高不可攀的，况且又极能照料自己，我想她的父母对此事并未怎么放在心上；他自己则在一段敬而远的距离上顶礼膜拜，把自己那股激情克制得极好，方方面面都无可挑剔——只除了一处：在他这年纪，眼睛是不易驾驭的，那常常可见的、近乎贪婪的渴望神情，恐怕连他自己都不曾察觉。他比谁都更明白，他爱上的是极难得手的东西，一样把他引到生命边缘、几乎引到生命之外的东西。这从远处的火热崇拜，对他无疑是一种隐秘而可怖的欢乐；只是我想，他受的苦比任何人猜想的都多，他那萎靡的生气，很大程度上要归因于从他灵魂与肉身里永不止息地倾泻而出的、那一股得不到满足的渴望。而且，在我——如今头一回看见他们俩在一起——看来，他们之间有一种说不清的东西——一种难以捉摸的特质——标示出他们属于同一个世界；虽说那姑娘并不理睬他，她却暗暗地、也许连自己都不自知地，被她自己天性深处某种品性所牵引，走向他天性深处同样深沉的某种品性。
 
@@ -6312,7 +6312,7 @@ The deep stillness, after that roar of steamers, trains, and tourists, held some
 ===Chinese===
 在火轮、火车和游客那一片喧嚣之后，这深沉的寂静里有一种令人战栗的东西；因为我们围着火躺下时，除了松林隐隐的叹息、波浪沿着海岸和在潟湖里轻拍船舷的柔声，再没有别的声响。透过树丛，依稀可见她白色帆篷的幽幽轮廓，在那安宁的泊位上慵懒地摇来晃去，帆索轻轻地拍打着桅杆。更远处，是别的岛屿浮在夜色里的暗蓝色身影；从我们周围一切广袤的空间里，传来大海的低语和大森林柔和的呼吸。荒野的气息——风与土的气息、树与水的气息，洁净、刚健、雄浑——乃是一个未被人类玷污的处女世界的真气息，比全世界上任何别的香气都更穿透、更微妙地醉人。哦！——而且无疑，对某些天性而言，也强烈到了危险的地步！
 
-"啊——！"饭后牧师呼出一口气来，带着一种说不出的满足与如释重负的姿态。"这里有自由，有让身心转圜的余地。在这里人能做工、能歇息、也能玩耍。在这里人能活着，能汲取到一些在城里永远够不着、摸不到的地气。老天，我要在这儿扎一个长久的营，等死期到了就来！"
+“啊——！”饭后牧师呼出一口气来，带着一种说不出的满足与如释重负的姿态。“这里有自由，有让身心转圜的余地。在这里人能做工、能歇息、也能玩耍。在这里人能活着，能汲取到一些在城里永远够不着、摸不到的地气。老天，我要在这儿扎一个长久的营，等死期到了就来！”
 
 ===Original===
 The good man was merely giving vent to his delight at being under canvas. He said the same thing every year, and he said it often. But it more or less expressed the superficial feelings of us all. And when, a little later, he turned to compliment his wife on the fried potatoes, and discovered that she was snoring, with her back against a tree, he grunted with content at the sight and put a groundsheet over her feet, as if it were the most natural thing in the world for her to fall asleep after dinner, and then moved back to his own corner, smoking his pipe with great satisfaction.
@@ -6322,7 +6322,7 @@ And I, smoking mine too, lay and fought against the most delicious sleep imagina
 ===Chinese===
 这位好人不过是抒发他重归帐下的喜悦罢了。他年年都说这话，而且常说。可这话多少道出了我们所有人浮在表面的心情。过了一会儿，他转过头去夸他太太的煎土豆，却发现她背靠着一棵树、正在打鼾，他便满意地哼了一声，拿一块防潮布盖在她脚上，仿佛饭后睡着了是她世上最自然不过的事，然后挪回自己的角落，心满意足地抽他的烟斗。
 
-而我，也抽着我的烟斗，躺着，同想象中最甜美的睡意搏斗，目光在火堆和从枝叶间窥探的星光之间游移，又回到我周围这一圈人身上。蒂莫西牧师很快便让烟斗熄了，像他太太一样投降了，因为他卖力地干了一天、又饱餐了一顿。桑格里也抽着烟，靠在一棵树上，目光定定地望着那姑娘，脸上那种深切的渴望是他藏不住的，真叫我为她他难过。而琼自己，睁着一双大大的、发亮的眼睛，警觉，满溢着此地的勃勃新力，显然因为发现自己置身于她灵魂认作"家"的一切之中、为这法术所激荡，僵直地坐在火边，思绪在广袤中漫游，心头热血翻涌。她对那加拿大人的注视毫无所觉，一如她毫无所觉父母二人都已睡去。在我看來，她与其说是当世纪一个活生生的姑娘，毋宁说像一棵树，像一样从岛上长出来的东西；等我低声隔着火跟她说话、提议出去转一圈查看查看，她一惊，抬头望我，仿佛在梦中听见了一个声音。
+而我，也抽着我的烟斗，躺着，同想象中最甜美的睡意搏斗，目光在火堆和从枝叶间窥探的星光之间游移，又回到我周围这一圈人身上。蒂莫西牧师很快便让烟斗熄了，像他太太一样投降了，因为他卖力地干了一天、又饱餐了一顿。桑格里也抽着烟，靠在一棵树上，目光定定地望着那姑娘，脸上那种深切的渴望是他藏不住的，真叫我为他难过。而琼自己，睁着一双大大的、发亮的眼睛，警觉，满溢着此地的勃勃新力，显然因为发现自己置身于她灵魂认作“家”的一切之中、为这法术所激荡，僵直地坐在火边，思绪在广袤中漫游，心头热血翻涌。她对那加拿大人的注视毫无所觉，一如她毫无所觉父母二人都已睡去。在我看来，她与其说是当世纪一个活生生的姑娘，毋宁说像一棵树，像一样从岛上长出来的东西；等我低声隔着火跟她说话、提议出去转一圈查看查看，她一惊，抬头望我，仿佛在梦中听见了一个声音。
 
 ===Original===
 Sangree leaped up and joined us, and without waking the others we three went over the ridge of the island and made our way down to the shore behind. The water lay like a lake before us still coloured by the sunset. The air was keen and scented, wafting the smell of the wooded islands that hung about us in the darkening air. Very small waves tumbled softly on the sand. The sea was sown with stars, and everywhere breathed and pulsed the beauty of the northern summer night. I confess I speedily lost consciousness of the human presences beside me, and I have little doubt Joan did too. Only Sangree felt otherwise, I suppose, for presently we heard him sighing; and I can well imagine that he absorbed the whole wonder and passion of the scene into his aching heart, to swell the pain there that was more searching even than the pain at the sight of such matchless and incomprehensible beauty.
@@ -6340,11 +6340,11 @@ The splash of a fish jumping broke the spell.
 
 一条鱼跃出水面的泼剌声打破了这法术。
 
-"这会儿要是有独木舟就好了，"琼说，"我们就能划到别的岛上去了。"
+“这会儿要是有独木舟就好了，”琼说，“我们就能划到别的岛上去了。”
 
-"当然，"我说，"在这儿等着，我去那边取，"正转身要在黑暗里摸回去，她却用一种言出必行的嗓音拦住了我。
+“当然，”我说，“在这儿等着，我去那边取，”正转身要在黑暗里摸回去，她却用一种言出必行的嗓音拦住了我。
 
-"不；让桑格里先生去取吧。我们在这儿等着，吆喝着给他指路。"
+“不；让桑格里先生去取吧。我们在这儿等着，吆喝着给他指路。”
 
 ===Original===
 The Canadian was off in a moment, for she had only to hint of her wishes and he obeyed.
@@ -6360,11 +6360,11 @@ She stopped abruptly.
 ===Chinese===
 那加拿大人转眼便去了，因为她只消暗示一下心愿，他便奉命唯谨。
 
-"离岸远些，当心礁石，"他走时我喊道，"出潟湖往右拐。照地图那样走最近。"
+“离岸远些，当心礁石，”他走时我喊道，“出潟湖往右拐。照地图那样走最近。”
 
 我的声音掠过平静的水面，惊醒了远处岛上的回声，那回声传回来，像是从虚空里有人在呼唤。翻过岛脊、下到另一面的潟湖泊船处，不过三四十码远；可要在黑暗里沿着岸边绕到我们站立等候的地方，足足有一英里路。我们听见他在乱石间跌跌撞撞地走远，随后声响陡然止住——他已翻过山脊，从另一面的火堆旁下去了。
 
-"我不想和他单独待在一起，"过了一会儿，姑娘低声说，"我总怕他要说些什么、或做些什么——"她迟疑了一下，飞快地回头朝他刚消失的那道山脊望了一眼——"做些可能惹出不愉快的事。"
+“我不想和他单独待在一起，”过了一会儿，姑娘低声说，“我总怕他要说些什么、或做些什么——”她迟疑了一下，飞快地回头朝他刚消失的那道山脊望了一眼——“做些可能惹出不愉快的事。”
 
 她猛地打住了。
 
@@ -6378,13 +6378,13 @@ She stopped abruptly.
 "But, poor man, it's not his fault if he is delicate and sometimes looks like death," I laughed gently, by way of defending what I felt to be a very innocent member of my sex.
 
 ===Chinese===
-"*你*也会害怕，琼！"我惊呼，着实吃了一惊。"这倒叫我对你这刁钻的性子有了新的认识。我还以为能吓得住你的人，世上并没有呢。"随即我忽然意识到她是认真的——她在向我求助某种东西——便立刻收起了打趣的态度。
+“*你*也会害怕，琼！”我惊呼，着实吃了一惊。“这倒叫我对你这刁钻的性子有了新的认识。我还以为能吓得住你的人，世上并没有呢。”随即我忽然意识到她是认真的——她在向我求助某种东西——便立刻收起了打趣的态度。
 
-"我想他陷得很深了，琼，"我郑重地加上一句，"不论你别的感受如何，你总得待他好些。他十分爱慕你。"
+“我想他陷得很深了，琼，”我郑重地加上一句，“不论你别的感受如何，你总得待他好些。他十分爱慕你。”
 
-"我知道，可我没办法，"她低语，生怕声音在静寂里传开去；"他身上有一样东西——一样让我觉得毛骨悚然、半是害怕的东西。"
+“我知道，可我没办法，”她低语，生怕声音在静寂里传开去；“他身上有一样东西——一样让我觉得毛骨悚然、半是害怕的东西。”
 
-"可是，可怜的人，他身子弱、有时看上去一脸死气，那也不是他的错呀，"我轻轻笑着，替我觉得是我这性别里一个十分无辜的成员辩护。
+“可是，可怜的人，他身子弱、有时看上去一脸死气，那也不是他的错呀，”我轻轻笑着，替我觉得是我这性别里一个十分无辜的成员辩护。
 
 ===Original===
 "Oh, but it's not that I mean," she answered quickly; "it's something I feel about him, something in his soul, something he hardly knows himself, but that may come out if we are much together. It draws me, I feel, tremendously. It stirs what is wild in me—deep down—oh, very deep down—yet at the same time makes me feel afraid."
@@ -6396,13 +6396,13 @@ She stopped abruptly.
 "You know, Mr. Hubbard, sometimes my intuitions warn me a little too strongly to be ignored. Oh, yes, you needn't tell me again that it's difficult to distinguish between fancy and intuition. I know all that. But I also know that there's something deep down in that man's soul that calls to something deep down in mine. And at present it frightens me. Because I cannot make out what it is; and I know, I *know*, he'll do something some day that—that will shake my life to the very bottom." She laughed a little at the strangeness of her own description.
 
 ===Chinese===
-"哦，可我指的不是那个，"她急急地答道，"是我对他的一种感觉，是他灵魂里的某样东西，一样连他自己几乎都不知道的东西，可要是我们常在一起，它也许会冒出来。它吸引着我，我觉得，强烈地吸引着。它搅动了我内心深处那野的东西——很深——哦，很深很深——可同时又叫我害怕。"
+“哦，可我指的不是那个，”她急急地答道，“是我对他的一种感觉，是他灵魂里的某样东西，一样连他自己几乎都不知道的东西，可要是我们常在一起，它也许会冒出来。它吸引着我，我觉得，强烈地吸引着。它搅动了我内心深处那野的东西——很深——哦，很深很深——可同时又叫我害怕。”
 
-"我想他的念头总在你身上打转吧，"我说，"可他心思正派，而且——"
+“我想他的念头总在你身上打转吧，”我说，“可他心思正派，而且——”
 
-"是，是，"她不耐烦地打断我，"我和他在一起可以完全放心。他温和，心地异常纯洁。可还有一样别的东西——"她又猛地顿住，侧耳倾听。然后她在黑暗里凑到我身边，低语道——
+“是，是，”她不耐烦地打断我，“我和他在一起可以完全放心。他温和，心地异常纯洁。可还有一样别的东西——”她又猛地顿住，侧耳倾听。然后她在黑暗里凑到我身边，低语道——
 
-"您知道的，哈伯德先生，有时候我的直觉警告我，警告得太强了，不容忽视。哦，是，您不必再告诉我直觉和幻想难以分辨。这些我都知道。可我也知道，那个人灵魂深处有一样东西，在呼唤我灵魂深处的某样东西。而眼下它叫我害怕。因为我弄不清那是什么；而且我知道，我*知道*，他总有一天会做出一件事来——一件会把我的一生连根摇撼的事。"她为自己这番古怪的描述轻轻笑了一下。
+“您知道的，哈伯德先生，有时候我的直觉警告我，警告得太强了，不容忽视。哦，是，您不必再告诉我直觉和幻想难以分辨。这些我都知道。可我也知道，那个人灵魂深处有一样东西，在呼唤我灵魂深处的某样东西。而眼下它叫我害怕。因为我弄不清那是什么；而且我知道，我*知道*，他总有一天会做出一件事来——一件会把我的一生连根摇撼的事。”她为自己这番古怪的描述轻轻笑了一下。
 
 ===Original===
 I turned to look at her more closely, but the darkness was too great to show her face. There was an intensity, almost of suppressed passion, in her voice that took me completely by surprise.
@@ -6416,11 +6416,11 @@ I turned to look at her more closely, but the darkness was too great to show her
 ===Chinese===
 我转过身想把她看得更真切些，可夜太深了，看不见她的脸。她的声音里有一种强烈，几乎是压抑着的激情，完全出乎我的意料。
 
-"胡说，琼，"我略带严厉地说，"你很了解他。他在你父亲身边已经好几个月了。"
+“胡说，琼，”我略带严厉地说，“你很了解他。他在你父亲身边已经好几个月了。”
 
-"可那是在伦敦；到了这儿就不一样了——我是说，我觉得也许会不一样。像这种地方的生活，会把家乡那人为生活里的种种束缚吹散。我知道，哦，我知道自己在说什么。在这样一个地方，我觉得自己整个人都松开了；天性里那份僵硬开始融化、开始流动。*您*总该明白我的意思吧！"
+“可那是在伦敦；到了这儿就不一样了——我是说，我觉得也许会不一样。像这种地方的生活，会把家乡那人为生活里的种种束缚吹散。我知道，哦，我知道自己在说什么。在这样一个地方，我觉得自己整个人都松开了；天性里那份僵硬开始融化、开始流动。*您*总该明白我的意思吧！”
 
-"我当然明白，"我答道，却不想助长她眼下这一路的念头，"而且这是一次了不起的经历——短暂地经历一下。可你今晚太累了，琼，和我们大家一样。在这种空气里待上几天，你所提的那一类恐惧便会一扫而空。"
+“我当然明白，”我答道，却不想助长她眼下这一路的念头，“而且这是一次了不起的经历——短暂地经历一下。可你今晚太累了，琼，和我们大家一样。在这种空气里待上几天，你所提的那一类恐惧便会一扫而空。”
 
 ===Original===
 Then, after a moment's silence, I added, feeling I should estrange her confidence altogether if I blundered any more and treated her like a child—
@@ -6438,15 +6438,15 @@ The girl made no reply, and when I took her hand I felt that it trembled a littl
 ===Chinese===
 随后，沉默了片刻，我又补了一句——我觉得，要是我再笨手笨脚地把她当小孩子对待，便会彻底失去她的信任——
 
-"我想，也许真正的解释是：你因为他的爱而怜悯他，同时又怀着一个健康强壮的动物对孱弱胆怯之物的反感。要是他大胆地走上来、掐住你的喉咙、嚷着要强迫你爱他——那么你反而一点也不会害怕了。你会完全知道怎样对付他。是不是，多少有点像那一类情形？"
+“我想，也许真正的解释是：你因为他的爱而怜悯他，同时又怀着一个健康强壮的动物对孱弱胆怯之物的反感。要是他大胆地走上来、掐住你的喉咙、嚷着要强迫你爱他——那么你反而一点也不会害怕了。你会完全知道怎样对付他。是不是，多少有点像那一类情形？”
 
 姑娘没有回答，等我握住她的手时，我觉得那手微微发抖、冰凉。
 
-"我害怕的不是他的爱，"她急急地说，因为这时我们听见了水里桨声，"是他灵魂里的一样东西，以一种我从未被吓到过的方式吓着我——却又迷住了我。在城里我几乎意识不到他的存在。可我们一离开文明，它就开始来了。他在这儿显得那么——那么*真切*。我怕和他单独待在一起。那让我觉得有什么东西一定要胀破、一定要挣出来——他会做什么——或者我会做什么——我也不太清楚自己到底是什么意思，也许——可我会按捺不住自己、尖叫起来——"
+“我害怕的不是他的爱，”她急急地说，因为这时我们听见了水里桨声，“是他灵魂里的一样东西，以一种我从未被吓到过的方式吓着我——却又迷住了我。在城里我几乎意识不到他的存在。可我们一离开文明，它就开始来了。他在这儿显得那么——那么*真切*。我怕和他单独待在一起。那让我觉得有什么东西一定要胀破、一定要挣出来——他会做什么——或者我会做什么——我也不太清楚自己到底是什么意思，也许——可我会按捺不住自己、尖叫起来——”
 
-"琼！"
+“琼！”
 
-"别慌，"她短促地笑了笑，"我不会做什么傻事，可我想把我的感受告诉您，万一我需要您的帮助。我的直觉这么强烈的时候，从来没有错过，只是我还不知道它到底是什么意思。"
+“别慌，”她短促地笑了笑，“我不会做什么傻事，可我想把我的感受告诉您，万一我需要您的帮助。我的直觉这么强烈的时候，从来没有错过，只是我还不知道它到底是什么意思。”
 
 ===Original===
 "You must hold out for the month, at any rate," I said in as matter-of-fact a voice as I could manage, for her manner had somehow changed my surprise to a subtle sense of alarm. "Sangree only stays the month, you know. And, anyhow, you are such an odd creature yourself that you should feel generously towards other odd creatures," I ended lamely, with a forced laugh.
@@ -6456,9 +6456,9 @@ She gave my hand a sudden pressure. "I'm glad I've told you at any rate," she sa
 I made Sangree change into the bows and got into the steering seat myself, putting the girl between us so that I could watch them both by keeping their outlines against the sea and stars. For the intuitions of certain folk—women and children usually, I confess—I have always felt a great respect that has more often than not been justified by experience; and now the curious emotion stirred in me by the girl's words remained somewhat vividly in my consciousness. I explained it in some measure by the fact that the girl, tired out by the fatigue of many days' travel, had suffered a vigorous reaction of some kind from the strong, desolate scenery, and further, perhaps, that she had been treated to my own experience of seeing the members of the party in a new light—the Canadian, being partly a stranger, more vividly than the rest of us. But, at the same time, I felt it was quite possible that she had sensed some subtle link between his personality and her own, some quality that she had hitherto ignored and that the routine of town life had kept buried out of sight. The only thing that seemed difficult to explain was the fear she had spoken of, and this I hoped the wholesome effects of camp life and exercise would sweep away naturally in the course of time.
 
 ===Chinese===
-"无论如何，你总得撑过这个月，"我尽量用一种就事论事的口吻说，因为她的神态不知怎地已把我那点惊讶变成了一丝隐隐的警觉。"你知道，桑格里只待一个月。再说，你自己就是这么个古怪的生灵，对别的古怪生灵总该宽厚些才是，"我笨拙地收尾，勉强笑了一声。
+“无论如何，你总得撑过这个月，”我尽量用一种就事论事的口吻说，因为她的神态不知怎地已把我那点惊讶变成了一丝隐隐的警觉。“你知道，桑格里只待一个月。再说，你自己就是这么个古怪的生灵，对别的古怪生灵总该宽厚些才是，”我笨拙地收尾，勉强笑了一声。
 
-她忽然紧了紧我的手。"无论如何，告诉了您我很高兴，"她压低声音飞快地说，因为独木舟这会儿正像幽灵一般无声地滑到我们脚边，"我也很高兴有您在，"她补了一句，我们便朝水边迎下去。
+她忽然紧了紧我的手。“无论如何，告诉了您我很高兴，”她压低声音飞快地说，因为独木舟这会儿正像幽灵一般无声地滑到我们脚边，“我也很高兴有您在，”她补了一句，我们便朝水边迎下去。
 
 我叫桑格里换到船头，自己坐到舵位上，把姑娘安在两人中间，这样我就能借着海与星光勾出他俩的轮廓、把两人都看在眼里。因为对于某些人——我承认通常是女人和孩子——的直觉，我一向怀有一种很大的敬意，而经验也往往证实了这种敬意；如今这姑娘的话在我心里搅起的那种古怪情绪，相当鲜明地留在了我的意识里。我多少这样解释它：这姑娘连日赶路、疲惫不堪，在那雄浑而荒凉的景色作用下产生了一种强烈的反应；再者，也许她和我一样，也经历了一番用新的眼光看同行人的事——那加拿大人既然算半个外人，自然比我们其余人更显眼。但同时我也觉得，她完全可能察觉到了他的性情与她自己的性情之间某种微妙的关联，某种她一向忽视、被城镇生活的例行公事埋没了的品性。唯一似乎难以解释的，是她所说的那份恐惧；而这，我希望露营生活和运动的有益影响，会随时光自然地把它扫除干净。
 
@@ -6476,7 +6476,7 @@ His cheery laugh floated across the water; he had not been in the least disturbe
 
 蒂莫西牧师已经醒了，正自得其乐地哼着歌；当我们滑过那五十码围合的水面时，他的歌声飘过来，听着悦耳，而且无可否认地叫人安心。我们看见山脊上树丛间的火光，看见他添柴时移动的影子。
 
-"你们回来啦！"他高声喊，"好极了！去下夜钓线了，嗯？妙！你妈还睡得死沉呢，琼。"
+“你们回来啦！”他高声喊，“好极了！去下夜钓线了，嗯？妙！你妈还睡得死沉呢，琼。”
 
 他那欢快的笑声飘过水面；他一点也不因我们的外出而挂虑，因为老露营的人是不易惊慌的。
 
@@ -6486,7 +6486,7 @@ His cheery laugh floated across the water; he had not been in the least disturbe
 Mrs. Maloney's fifth interruption about the door of her tent, and her further pointed observation that it was past nine o'clock, set us lighting lanterns and putting the fire out for safety.
 
 ===Chinese===
-"好了，记着，"他在火边听我们讲完这一趟出行的小小见闻之后——这时马洛尼夫人已经第四次追问她的帐篷到底在哪、门朝东还是朝南——接着说，"每个人都轮着做早饭，而且总有一个男人在日出时先起来生火。哈伯德，我们掷硬币决定明早谁做粥、谁生火！"他输了。"那就我来生火吧，"我说，笑他的狼狈，因为我知道他最讨厌搅粥。"还有，可别像去年在伏尔加河上那样，回回都把粥烧糊，"我补了一句提醒他。
+“好了，记着，”他在火边听我们讲完这一趟出行的小小见闻之后——这时马洛尼夫人已经第四次追问她的帐篷到底在哪、门朝东还是朝南——接着说，“每个人都轮着做早饭，而且总有一个男人在日出时先出去捕鱼。哈伯德，我们掷硬币决定明早谁做饭、谁捕鱼！”他输了。“那就我来捕鱼吧，”我说，笑他的狼狈，因为我知道他最讨厌搅粥。“还有，可别像去年在伏尔加河上那样，回回都把粥烧糊，”我补了一句提醒他。
 
 马洛尼夫人第五次插嘴问她的帐篷门的事，又尖刻地指出已经过了九点，我们便点起灯、为安全起见把火灭了。
 
@@ -6514,7 +6514,7 @@ And Joan, luckily, had not observed him, her head being bowed and her eyes tight
 Half an hour later the island was silent as the grave, but for the mournful voices of the wind as it sighed up from the sea. Like white sentries stood the three tents of the men on one side of the ridge, and on the other side, half hidden by some birches, whose leaves just shivered as the breeze caught them, the women's tents, patches of ghostly grey, gathered more closely together for mutual shelter and protection. Something like fifty yards of broken ground, grey rock, moss and lichen, lay between, and over all lay the curtain of the night and the great whispering winds from the forests of Scandinavia.
 
 ===Chinese===
-"这姑娘的想象力可真够丰富的，"我点亮灯时半笑着想，"要是她的念头能这样给我的念头施一道魅法的话"；可不知怎地，在我们道晚安时，我还是借机给了她几句有力的鼓励，又走到她的帐篷跟前，确保夜里万一有什么事、我能很快找到它。姑娘以其敏锐的方式，懂得了，也道了谢；我朝男人们那一头走去时，最后听见的，是马洛尼夫人嚷着她帐篷里有甲虫，以及琼去帮她赶甲虫时的笑声。
+“这姑娘的想象力可真够丰富的，”我点亮灯时半笑着想，“要是她的念头能这样给我的念头施一道魅法的话”；可不知怎地，在我们道晚安时，我还是借机给了她几句有力的鼓励，又走到她的帐篷跟前，确保夜里万一有什么事、我能很快找到它。姑娘以其敏锐的方式，懂得了，也道了谢；我朝男人们那一头走去时，最后听见的，是马洛尼夫人嚷着她帐篷里有甲虫，以及琼去帮她赶甲虫时的笑声。
 
 半小时后，岛上静得如同坟墓，只除了风从海上叹着气涌上来时那凄凉的声息。男人们的三顶帐篷像白色的哨兵一样立在山脊的一侧；另一侧，半隐在几棵白桦后面——白桦的叶子被微风一拂便簌簌地抖——是女人们的帐篷，几片幽幽的灰，更紧地凑在一处，彼此遮蔽、彼此护卫。中间隔着大约五十码崎岖的地面、灰色的岩石、苔藓和地衣；笼罩一切的，是夜的幕布，以及从斯堪的纳维亚森林里吹来的、那些低语着的大风。
 
@@ -6526,7 +6526,7 @@ And the very last thing, just before floating away on that mighty wave that carr
 ===Chinese===
 而最后一件事，就在我将要乘上那道把人轻轻送入忘却深处的巨浪、漂然而去之前，我又一次听见了约翰·寂静的声音，那是火车驶出维多利亚站时他说的话；凭着某种在我意识门槛上迎上来的微妙联系，姑娘那半吐半露的心事、她的苦恼，同时在我心里浮了起来。仿佛凭着即将来临的梦境的某种法术，它们在那一瞬间显得彼此相关；可我还没来得及分析个中的缘由，两者便又一同沉了下去、没了踪影，而我也一去不返地睡去了。
 
-"除非你派人来叫我更早一些。"
+“除非你派人来叫我更早一些。”
 
 ### II / II
 
@@ -6536,9 +6536,9 @@ Whether Mrs. Maloney's tent door opened south or east I think she never discover
 It was barely four o'clock, and the sun came down a long vista of blue islands that led out to the open sea and Finland. Nearer by rose the wooded domes of our own property, still capped and wreathed with smoky trails of fast-melting mist, and looking as fresh as though it was the morning of Mrs. Maloney's Sixth Day and they had just issued, clean and brilliant, from the hands of the great Architect.
 
 ===Chinese===
-马洛尼夫人那帐篷的门到底朝南还是朝东，我想她自己始终也没弄明白，因为可以肯定的是，她睡觉时总把门帘系得严严实实；我只知道我自己那顶小小的"五乘七、全真丝"是正朝东的，因为第二天早上，太阳以一种只有荒野的太阳才懂得的倾泻之势灌进来，早早地把我弄醒了；片刻之后，我踩着软软的苔藓小跑几步，从花岗岩的石台上一个飞扑，便扎进了想象中最晶莹闪烁的水里。
+马洛尼夫人那帐篷的门到底朝南还是朝东，我想她自己始终也没弄明白，因为可以肯定的是，她睡觉时总把门帘系得严严实实；我只知道我自己那顶小小的“五乘七、全真丝”是正朝东的，因为第二天早上，太阳以一种只有荒野的太阳才懂得的倾泻之势灌进来，早早地把我弄醒了；片刻之后，我踩着软软的苔藓小跑几步，从花岗岩的石台上一个飞扑，便扎进了想象中最晶莹闪烁的水里。
 
-那时不过刚四点，太阳沿着一条长长的、蔚蓝岛屿夹道的远景照过来，那远景通向开阔的大海和芬兰。近处，是我们自己那片领地上林木蓊郁的穹顶，还戴着、缠着一缕缕正在飞快消融的烟雾似的晨雾，看上去清新得仿佛这是马洛尼夫人那"第六日"的早晨，它们刚刚从那位伟大的造物主手中光光鲜鲜、明晃晃地造出来。
+那时不过刚四点，太阳沿着一条长长的、蔚蓝岛屿夹道的远景照过来，那远景通向开阔的大海和芬兰。近处，是我们自己那片领地上林木蓊郁的穹顶，还戴着、缠着一缕缕正在飞快消融的烟雾似的晨雾，看上去清新得仿佛这是马洛尼夫人那“第六日”的早晨，它们刚刚从那位伟大的造物主手中光光鲜鲜、明晃晃地造出来。
 
 ===Original===
 In the open spaces the ground was drenched with dew, and from the sea a cool salt wind stole in among the trees and set the branches trembling in an atmosphere of shimmering silver. The tents shone white where the sun caught them in patches. Below lay the lagoon, still dreaming of the summer night; in the open the fish were jumping busily, sending musical ripples towards the shore; and in the air hung the magic of dawn—silent, incommunicable.
@@ -6564,13 +6564,13 @@ It was Joan. She had already been up an hour, she told me, and had bathed before
 ===Chinese===
 是琼。她告诉我，她已经起了有一个钟头了，在最后几颗星星离开天空之前就洗过澡了。我一眼便看出，这片僻远之地的新精神已经进入她体内，把昨夜的恐惧驱散了，因为她的脸就像一个快乐的荒野居民的脸，她的眼睛洁净无瑕、闪闪发亮。她光着脚，她从枝头抖落的露珠还挂在她那松散飞扬的头发上。显然，她已如鱼得水了。
 
-"我把全岛都跑遍了，"她笑着宣布，"只有两样缺憾。"
+“我把全岛都跑遍了，”她笑着宣布，“只有两样缺憾。”
 
-"你倒是好眼力，琼。哪两样？"
+“你倒是好眼力，琼。哪两样？”
 
-"这儿没有动物，也没有——淡水。"
+“这儿没有动物，也没有——淡水。”
 
-"这两样是连在一起的，"我说，"要没有泉水，动物才不稀罕这样一块光石头呢。"
+“这两样是连在一起的，”我说，“要没有泉水，动物才不稀罕这样一块光石头呢。”
 
 ===Original===
 And as she led me from place to place, happy and excited, leaping adroitly from rock to rock, I was glad to note that my first impressions were correct. She made no reference to our conversation of the night before. The new spirit had driven out the old. There was no room in her heart for fear or anxiety, and Nature had everything her own way.
@@ -6606,13 +6606,13 @@ We reported the discovery of water and held up the fish.
 ===Chinese===
 等我们朝六点钟靠岸时，听见牧师照旧在唱歌，看见他太太和桑格里正在日头里抖开毯子，那身打扮终于把一切关于街道和文明的记忆都驱散了。
 
-"小精灵们替我把火生好了，"马洛尼嚷道，他穿着那身旧法兰绒衣裳，看上去自在而适意，唱到一半停了下来，"所以我已经把粥熬上了——这一回*没有*烧糊。"
+“小精灵们替我把火生好了，”马洛尼嚷道，他穿着那身旧法兰绒衣裳，看上去自在而适意，唱到一半停了下来，“所以我已经把粥熬上了——这一回*没有*烧糊。”
 
 我们报告了发现淡水的事，又举起鱼来。
 
-"好！又好了！"他喊，"我们这就要吃上今年头一顿像样的早饭了。桑格里一眨眼就能把鱼拾掇干净，副水手长嘛——"
+“好！又好了！”他喊，“我们这就要吃上今年头一顿像样的早饭了。桑格里一眨眼就能把鱼拾掇干净，副水手长嘛——”
 
-"会把它们炸得恰到好处，"马洛尼夫人的声音笑着接道，她穿着一件紧身的蓝色绒衫、趿着凉鞋出现在现场，一把抄起煎锅。在营地里，她丈夫总管她叫"副水手长（Bo'sun's Mate）"，因为她的职责之一，便是吹号集合众人来用饭。
+“会把它们炸得恰到好处，”马洛尼夫人的声音笑着接道，她穿着一件紧身的蓝色绒衫、趿着凉鞋出现在现场，一把抄起煎锅。在营地里，她丈夫总管她叫“副水手长（Bo'sun's Mate）”，因为她的职责之一，便是吹号集合众人来用饭。
 
 ===Original===
 "And as for you, Joan," went on the happy man, "you look like the spirit of the island, with moss in your hair and wind in your eyes, and sun and stars mixed in your face." He looked at her with delighted admiration. "Here, Sangree, take these twelve, there's a good fellow, they're the biggest; and we'll have 'em in butter in less time than you can say Baltic island!"
@@ -6620,7 +6620,7 @@ We reported the discovery of water and held up the fish.
 I watched the Canadian as he slowly moved off to the cleaning pail. His eyes were drinking in the girl's beauty, and a wave of passionate, almost feverish, joy passed over his face, expressive of the ecstasy of true worship more than anything else. Perhaps he was thinking that he still had three weeks to come with that vision always before his eyes; perhaps he was thinking of his dreams in the night. I cannot say. But I noticed the curious mingling of yearning and happiness in his eyes, and the strength of the impression touched my curiosity. Something in his face held my gaze for a second, something to do with its intensity. That so timid, so gentle a personality should conceal so virile a passion almost seemed to require explanation.
 
 ===Chinese===
-"至于你嘛，琼，"这快活的人接着说，"你看上去就像这岛上的精灵，头发里沾着苔藓，眼睛里装着风，脸上揉着日头和星星。"他满心欢喜、赞叹地望着她。"来，桑格里，把这十二条拿去，好伙计，这些都是最大的；不等你说完'波罗的海的岛'几个字，我们就让它们下了奶油锅！"
+“至于你嘛，琼，”这快活的人接着说，“你看上去就像这岛上的精灵，头发里沾着苔藓，眼睛里装着风，脸上揉着日头和星星。”他满心欢喜、赞叹地望着她。“来，桑格里，把这十二条拿去，好伙计，这些都是最大的；不等你说完‘波罗的海的岛’几个字，我们就让它们下了奶油锅！”
 
 我注视着那加拿大人慢慢朝洗鱼的桶走去。他的眼睛正痛饮着姑娘的美丽，一波热烈的、近乎狂热的喜悦掠过他的脸，那与其说是别的什么，不如说是真正崇拜的出神。也许他在想，他还有整整三个星期，可以一直把这一幅美景摆在眼前；也许他在想夜里做的梦。我说不准。但我注意到他眼里那种古怪的渴望与快乐的交织，那印象之强烈，触动了我的好奇心。他脸上有什么东西把我的目光攫住了一瞬，某种与那股强烈有关的东西。这样一个如此胆怯、如此温顺的人，竟暗藏着如此刚健的激情，几乎像是要个说法才说得通。
 
@@ -6630,7 +6630,7 @@ But the impression was momentary, for that first breakfast in Camp permitted no 
 The first clear day in a new camp is always a furiously busy one, and we soon dropped into the routine upon which in large measure the real comfort of everyone depends. About the cooking-fire, greatly improved with stones from the shore, we built a high stockade consisting of upright poles thickly twined with branches, the roof lined with moss and lichen and weighted with rocks, and round the interior we made low wooden seats so that we could lie round the fire even in rain and eat our meals in peace. Paths, too, outlined themselves from tent to tent, from the bathing places and the landing stage, and a fair division of the island was decided upon between the quarters of the men and the women. Wood was stacked, awkward trees and boulders removed, hammocks slung, and tents strengthened. In a word, Camp was established, and duties were assigned and accepted as though we expected to live on this Baltic island for years to come and the smallest detail of the Community life was important.
 
 ===Chinese===
-可这印象转瞬即逝，因为营地里这头一顿早饭容不得分心，我敢发誓，那粥、那茶、那瑞典"薄面饼"，还有那带着一条条焦脆咸肉末的煎鱼，比那天全世界任何别处吃到的任何一餐都好。
+可这印象转瞬即逝，因为营地里这头一顿早饭容不得分心，我敢发誓，那粥、那茶、那瑞典“薄面饼”，还有那带着一条条焦脆咸肉末的煎鱼，比那天全世界任何别处吃到的任何一餐都好。
 
 新营地的头一个晴天总是忙得不可开交，我们很快便落入了那套在很大程度上决定着每个人真实舒适的日常规矩。在灶火四周——我们用岸上的石头把它大大改良了一番——我们搭起一道高高的栅栏，由直立的杆子密密地缠着树枝构成，顶上衬了苔藓和地衣、压着石块，沿里面我们做了一圈低低的木座，好让我们下雨天也能围着火躺着、安安稳稳地吃饭。一条条小径也自然地从这顶帐篷连到那顶帐篷，从洗澡的地方和泊船的码头连过来；岛的男区女区之间也公平地划定了界限。柴火码好了，碍事的树和石头搬走了，吊床挂上了，帐篷加固了。一句话，营地落成了，各项职责分派下去也接受了，仿佛我们打算在这座波罗的海的岛上住上许多年、这共同体生活里最细小的细节都很要紧似的。
 
@@ -6650,7 +6650,7 @@ Nor was the "reading" neglected; for most mornings there came a sound of droning
 And while Mrs. Maloney, also by natural selection, took charge of the larder and the kitchen, the mending and general supervision of the rough comforts, she also made herself peculiarly mistress of the megaphone which summoned to meals and carried her voice easily from one end of the island to the other; and in her hours of leisure she daubed the surrounding scenery on to a sketching block with all the honesty and devotion of her determined but unreceptive soul.
 
 ===Chinese===
-"读书"也没有荒废；因为多数早晨，覆盆子丛旁那顶白帐篷里都会传来嗡嗡的读书声，那意味着桑格里这位家庭教师，以及当时恰好在队里的别的什么人，正埋头苦读历史或古典著作。
+“读书”也没有荒废；因为多数早晨，覆盆子丛旁那顶白帐篷里都会传来嗡嗡的读书声，那意味着桑格里、那位导师，以及当时恰好在队里的别的什么人，正埋头苦读历史或古典著作。
 
 而马洛尼夫人，同样仿佛出于自然淘汰，掌管起食品柜和厨房、缝缝补补，以及一切粗陋舒适的总体监督，她还特别把那只能召集众人用饭的扩音筒操弄得得心应手，她的声音借此轻易地从岛的一头传到另一头；闲暇时分，她便以她那坚决却毫无感悟力的灵魂所特有的全部诚恳与虔诚，把周围的风景涂抹到速写本上。
 
@@ -6660,7 +6660,7 @@ Joan, meanwhile, Joan, elusive creature of the wilds, became I know not exactly 
 So completely, too, was she possessed by the strong spirit of the place that the little human fear she had yielded to so strangely on our arrival seemed to have been utterly dispossessed. As I hoped and expected, she made no reference to our conversation of the first evening. Sangree bothered her with no special attentions, and after all they were very little together. His behaviour was perfect in that respect, and I, for my part, hardly gave the matter another thought. Joan was ever a prey to vivid fancies of one kind or another, and this was one of them. Mercifully for the happiness of all concerned, it had melted away before the spirit of busy, active life and deep content that reigned over the island. Everyone was intensely alive, and peace was upon all.
 
 ===Chinese===
-与此同时，琼，琼，这荒野里难以捉摸的生灵，变成了什么样子，我实在说不大清楚。她在营地里干了不少活，却似乎没有什么很明确的职责。她无处不在、无处不有。有时她睡在帐篷里，有时裹一条毯子睡在星空下。她对岛上每一寸都了如指掌，老是在最料想不到的地方冒出来——永远在游荡，在避风的角落里读她的书，在没有太阳的日子里生起一堆堆小火来"对着神明敬拜"——她如此说，永远在寻找新的水潭扎进去洗澡，日日夜夜在那温暖无浪的潟湖里游着，像一条大水箱里的鱼。她光着腿、赤着脚，头发披散着，裙摆撩到膝盖；如果曾经有人在一星期之内就变成一个快活的野蛮人，琼·马洛尼无疑就是那个人。她撒开了野。
+与此同时，琼，琼，这荒野里难以捉摸的生灵，变成了什么样子，我实在说不大清楚。她在营地里干了不少活，却似乎没有什么很明确的职责。她无处不在、无处不有。有时她睡在帐篷里，有时裹一条毯子睡在星空下。她对岛上每一寸都了如指掌，老是在最料想不到的地方冒出来——永远在游荡，在避风的角落里读她的书，在没有太阳的日子里生起一堆堆小火来“对着神明敬拜”——她如此说，永远在寻找新的水潭扎进去洗澡，日日夜夜在那温暖无浪的潟湖里游着，像一条大水箱里的鱼。她光着腿、赤着脚，头发披散着，裙摆撩到膝盖；如果曾经有人在一星期之内就变成一个快活的野蛮人，琼·马洛尼无疑就是那个人。她撒开了野。
 
 她也被此地那强悍的精神攫取得如此彻底，以至于她在我们到达时那样奇怪地屈从过的那一丝属于人的恐惧，似乎已被彻底驱逐了。正如我所希望和期待的，她只字未提头一个傍晚我们的谈话。桑格里也没有用什么特别的殷勤来烦扰她，毕竟他们也很少单独在一起。他在这方面的行为无可挑剔，而我也几乎不再把这事放在心上了。琼向来是这种那种鲜明幻想的猎物，这不过是其中之一。所幸，为了所有相关之人的幸福，它已在统御着全岛的那种忙碌、活跃的生活和深深的满足之感的精神面前消融了。人人都生机勃勃，太平笼罩着一切。
 
@@ -6696,7 +6696,7 @@ To begin with, he had changed immensely in mere physical appearance, and the ful
 All this, of course, was natural enough, and most welcome. But, altogether apart from this physical change, which no doubt had also been going forward in the rest of us, there was a subtle note in his personality that came to me with a degree of surprise that almost amounted to shock.
 
 ===Chinese===
-头一样，他单是外貌上就变了极多，那饱满棕色的脸颊，那绝对健康带来的更明亮的眼神，以及那取代了他素常的慵懒与胆怯的、浑身朝气蓬勃的强健气概，所产生的变化之大，让我几乎认不出他是同一个人了。他的嗓音也更深沉了，他的举止头一回显示出他对自己的信心更足了些。他如今多少有几分资格被称作好看了，或者至少有一种男子气概，而这种气概在他这年纪，不会削弱他在异性眼中的分量——尽管也许会叫人为别的缘故担心。
+头一样，他单是外貌上就变了极多，那饱满棕色的脸颊，那绝对健康带来的更明亮的眼神，以及那取代了他素常的慵懒与胆怯的、浑身朝气蓬勃的强健气概，所产生的变化之大，让我几乎认不出他是同一个人了。他的嗓音也更深沉了，他的举止头一回显示出他对自己的信心更足了些。他如今多少有几分资格被称作好看了，或者至少有了一种男子气概，不会削弱他在异性眼中的分量。
 
 这一切，自然，都够自然，也极受欢迎。可是，除了这身体上的变化——这变化无疑在我们其余人身上也同样进行着——之外，他的性情里还有一缕微妙的调子，向我袭来时带着一种几乎等于震惊的意外。
 
@@ -6736,11 +6736,11 @@ In this and in a hundred other little ways the change showed, ways difficult to 
 And in each, according to temperament and character, there stirred the life-instincts that were natural, untamed, and, in a sense—savage.
 
 ===Chinese===
-"我说，哈伯德，你晒得跟个土著似的，看上去也像那么回事，"马洛尼笑道。
+“我说，哈伯德，你晒得跟个土著似的，看上去也像那么回事，”马洛尼笑道。
 
-"这话我也原样奉还，"我答道，这时我们大家都围着一壶新沏的茶聚拢来，交换新闻、互通有无。
+“这话我也原样奉还，”我答道，这时我们大家都围着一壶新沏的茶聚拢来，交换新闻、互通有无。
 
-后来吃晚饭时，我颇觉有趣地注意到：那位堂堂的家庭教师、昔日的牧师，吃东西不再像在家里那样"斯文"了——他是狼吞虎咽；马洛尼夫人吃得比她在英国饭厅那精致的气氛里的习惯要多，而且至少可以说，吃得没那么慢条斯理了；而琼以真切的馋劲对付她那一铁盘子食物时，那加拿大人桑格里则又是咬又是啃，一边吃一边又说又笑、夸赞厨子，让我暗暗好笑地想到一头饿坏了的野兽吃它的头一顿饭。而从他们谈论我的话里，我判断我自己也和其余人一样，变了，野了。
+后来吃晚饭时，我颇觉有趣地注意到：那位堂堂的家庭教师、昔日的牧师，吃东西不再像在家里那样“斯文”了——他是狼吞虎咽；马洛尼夫人吃得比她在英国饭厅那精致的气氛里的习惯要多，而且至少可以说，吃得没那么慢条斯理了；而琼以真切的馋劲对付她那一铁盘子食物时，那加拿大人桑格里则又是咬又是啃，一边吃一边又说又笑、夸赞厨子，让我暗暗好笑地想到一头饿坏了的野兽吃它的头一顿饭。而从他们谈论我的话里，我判断我自己也和其余人一样，变了，野了。
 
 这变化，还有成百上千种别的小地方都显露出来，这些小地方难以一一细说，但都证明着——那不是过原始生活所造成的粗鄙化，而是，可以说，更直截了当、更不加粉饰的作风成了主流。因为我们整日整日地泡在风雨水火的天候里——风、水、太阳——正如同身体对寒冷不再敏感、脱去多余的衣裳，心智也变得直来直去，卸下了文明的规矩所要求的种种伪装。
 
@@ -6770,7 +6770,7 @@ It came, at first, gently, but from the very start it made me realise the unplea
 ===Chinese===
 它起初来得轻柔，但从一开始便让我意识到我们处境中那种不愉快的孤寂，意识到我们在这片海与石的荒野里、那种遥远的与世隔绝，以及这没有潮汐的波罗的海上、那些岛屿如何像一支庞大的围城大军的先锋一样散布在我们四周。它的登场，如我所说，是轻柔的，事实上我们大多数人几乎不曾留意：它确然是异乎寻常地不动声色。可是，话说回来，在真实生活里，可怖的高潮往往正是这样朝我们逼近的，让心头几乎到最后一刻都波澜不惊，然后以一阵突然涌上的惊骇将它淹没。因为早饭时有个习惯：大家耐心地听着，轮流由各人讲述夜里那些琐碎的奇遇——睡得怎样，风有没有摇动帐篷，帐篷脊杆上的蜘蛛挪没挪窝，听没听见那只蟾蜍，等等——而就在这个特别的早晨，琼在一小段停顿的当口，做出了一个真正新鲜的宣告：
 
-"夜里我听见了狗叫，"她说，随即当我们哄堂大笑时，她涨红了脸，一直红到发根。因为在这座只养得活一条蛇和两只蟾蜍的、被遗弃的岛上竟然会有一条狗，这想法分明是滑稽的；我记得马洛尼正吃到一半他那烧糊的粥，以宣称自己在潟湖里听见了"波罗的海乌龟"来盖过这个宣告，而他太太那副惊恐万状的模样，直等到笑声使她恍然大悟才消散。
+“夜里我听见了狗叫，”她说，随即当我们哄堂大笑时，她涨红了脸，一直红到发根。因为在这座只养得活一条蛇和两只蟾蜍的、被遗弃的岛上竟然会有一条狗，这想法分明是滑稽的；我记得马洛尼正吃到一半他那烧糊的粥，以宣称自己在潟湖里听见了“波罗的海乌龟”来盖过这个宣告，而他太太那副惊恐万状的模样，直等到笑声使她恍然大悟才消散。
 
 ===Original===
 But the next morning Joan repeated the story with additional and convincing detail.
@@ -6788,15 +6788,15 @@ But the girl's voice had sounded to me in quite another key, and looking up I sa
 ===Chinese===
 可第二天早上，琼又把这事说了一遍，还添了些令人信服的细节。
 
-"一阵呜咽和低吼的声音把我吵醒了，"她说，"我清清楚楚地听见在我的帐篷底下闻嗅，还有爪子抓挠的声音。"
+“一阵呜咽和低吼的声音把我吵醒了，”她说，“我清清楚楚地听见在我的帐篷底下闻嗅，还有爪子抓挠的声音。”
 
-"哎呀，蒂莫西！莫非是豪猪？"副水手长惊慌地叫道，忘了瑞典不是加拿大。
+“哎呀，蒂莫西！莫非是豪猪？”副水手长惊慌地叫道，忘了瑞典不是加拿大。
 
 可那姑娘的声音在我听来却完全是另一种调子，抬头一看，我见她父亲和桑格里都死死地盯着她。他们也明白她是认真的，也被她声音里那严肃的调子触动了。
 
-"胡扯，琼！你老是梦见些稀奇古怪的东西，"她父亲略带不耐烦地说。
+“胡扯，琼！你老是梦见些稀奇古怪的东西，”她父亲略带不耐烦地说。
 
-"全岛连一只稍微大点的动物都没有啊，"桑格里带着困惑的神情加上一句。他的目光一刻也没离开她的脸。
+“全岛连一只稍微大点的动物都没有啊，”桑格里带着困惑的神情加上一句。他的目光一刻也没离开她的脸。
 
 ===Original===
 "But there's nothing to prevent one swimming over," I put in briskly, for somehow a sense of uneasiness that was not pleasant had woven itself into the talk and pauses. "A deer, for instance, might easily land in the night and take a look round—"
@@ -6812,17 +6812,17 @@ We saw plainly. The moss and lichen—for earth there was hardly any—had been 
 "Close to my head," repeated the girl, looking round at us. Her face, I noticed, was very pale, and her lip seemed to quiver for an instant. Then she gave a sudden gulp—and burst into a flood of tears.
 
 ===Chinese===
-"可也没什么能拦住一只游过来的呀，"我轻快地插嘴，因为不知怎地，一种并不愉快的不安已织进了这谈话与停顿里。"比方说，一头鹿就很容易夜里上岸来，四下里张望张望——"
+“可也没什么能拦住一只游过来的呀，”我轻快地插嘴，因为不知怎地，一种并不愉快的不安已织进了这谈话与停顿里。“比方说，一头鹿就很容易夜里上岸来，四下里张望张望——”
 
-"或者一头熊！"副水手长倒抽一口冷气，那副如临大祸的样子让我们大家都乐得笑了起来。
+“或者一头熊！”副水手长倒抽一口冷气，那副如临大祸的样子让我们大家都乐得笑了起来。
 
 可琼没有笑。相反，她跳起来，叫我们跟她去。
 
-"喏，"她说，指着她的帐篷旁、离她母亲那一侧最远的地面；"痕迹就在我脑袋边上。你们自己看吧。"
+“喏，”她说，指着她的帐篷旁、离她母亲那一侧最远的地面；“痕迹就在我脑袋边上。你们自己看吧。”
 
 我们看得一清二楚。苔藓和地衣——因为这儿几乎没有土——被爪子刨了起来。从痕迹来看，那准是一只大狗大小的动物。我们站成一排，直瞪瞪地瞧着。
 
-"就在我脑袋边上，"姑娘重复道，回头望着我们。我注意到，她的脸非常苍白，嘴唇似乎抖了一下。随后她猛地咽了一口——便泪如泉涌。
+“就在我脑袋边上，”姑娘重复道，回头望着我们。我注意到，她的脸非常苍白，嘴唇似乎抖了一下。随后她猛地咽了一口——便泪如泉涌。
 
 ===Original===
 The whole thing had come about in the brief space of a few minutes, and with a curious sense of inevitableness, moreover, as though it had all been carefully planned from all time and nothing could have stopped it. It had all been rehearsed before—had actually happened before, as the strange feeling sometimes has it; it seemed like the opening movement in some ominous drama, and that I knew exactly what would happen next. Something of great moment was impending.
@@ -6854,11 +6854,11 @@ We lit our pipes and strolled over in silence to the men's quarters, and it was 
 
 桑格里尤其明显地不安。他见不得姑娘受屈，听见她当真哭出来更是几乎受不了。那种他无权保护她的感觉，深深地刺痛了他，我看得出他巴不得做点什么来帮忙，我也因此而喜欢他。他的神情分明在说，凡是敢动她一根头发的，他都要把它撕成碎片。
 
-我们点上烟斗，默默地踱到男人们的住处去，正是他那句古怪的加拿大口头禅"哎呀老天！"引起了我的注意，让我有了进一步的发现。
+我们点上烟斗，默默地踱到男人们的住处去，正是他那句古怪的加拿大口头禅“哎呀老天！”引起了我的注意，让我有了进一步的发现。
 
-"那畜生也在我的帐篷周围挠过了，"他叫道，一边指着门口类似的痕迹，我弯下腰去查看。我们俩都瞪着眼、好几分钟说不出话来。
+“那畜生也在我的帐篷周围挠过了，”他叫道，一边指着门口类似的痕迹，我弯下腰去查看。我们俩都瞪着眼、好几分钟说不出话来。
 
-"幸亏我睡得跟死人一样，"他直起身子又补了一句，"所以大概什么也没听见。"
+“幸亏我睡得跟死人一样，”他直起身子又补了一句，“所以大概什么也没听见。”
 
 ===Original===
 We traced the paw-marks from the mouth of his tent in a direct line across to the girl's, but nowhere else about the Camp was there a sign of the strange visitor. The deer, dog, or whatever it was that had twice favoured us with a visit in the night, had confined its attentions to these two tents. And, after all, there was really nothing out of the way about these visits of an unknown animal, for although our own island was destitute of life, we were in the heart of a wilderness, and the mainland and larger islands must be swarming with all kinds of four-footed creatures, and no very prolonged swimming was necessary to reach us. In any other country it would not have caused a moment's interest—interest of the kind we felt, that is. In our Canadian camps the bears were forever grunting about among the provision bags at night, porcupines scratching unceasingly, and chipmunks scuttling over everything.
@@ -6868,9 +6868,9 @@ We traced the paw-marks from the mouth of his tent in a direct line across to th
 And by lunchtime the cloud had passed away as suddenly, and as suspiciously, as it had come.
 
 ===Chinese===
-我们顺着爪印，从他帐篷门口一路笔直地追到姑娘的帐篷，可营地里别的地方，再没有那个不速之客的一丝踪影。那头鹿、那条狗，或无论什么东西，夜里两度光临我们这里，都把它的注意力集中在那两顶帐篷上。说到底，一个不知名的野兽这样来访，实在没什么好大惊小怪的，因为虽然我们自己的岛上寸草不生、了无生灵，我们却在一片荒野的腹地，大陆和那些大岛上必定有成群结队的四脚生物，要游到我们这儿来也用不着游多久。在别的任何国度，这都不会引起片刻的兴趣——我是说，引起我们所感到的那种兴趣。在加拿大的营地里，夜里熊老是在干粮袋子中间哼哼唧唧，豪猪不停地挠抓，花栗鼠在所有的东西上窜来窜去。
+我们顺着爪印，从他帐篷门口一路笔直地追到姑娘的帐篷，可营地里别的地方，再没有那个不速之客的一丝踪影。那头鹿、那条狗，或无论什么东西，夜里两度光临我们这里，都把它的注意力集中在那两顶帐篷上。说到底，一个不知名的野兽这样来访，实在没什么好大惊小怪的，因为虽然我们自己的岛上了无走兽生灵，我们却在一片荒野的腹地，大陆和那些大岛上必定有成群结队的四脚生物，要游到我们这儿来也用不着游多久。在别的任何国度，这都不会引起片刻的兴趣——我是说，引起我们所感到的那种兴趣。在加拿大的营地里，夜里熊老是在干粮袋子中间哼哼唧唧，豪猪不停地挠抓，花栗鼠在所有的东西上窜来窜去。
 
-"我女儿是累坏了，这才是实话，"马洛尼过了一会儿回到我们这里、又依次查看了那些别的爪印之后，解释道。"她近来太拼命了，你知道，露营的生活对她向来意味着极大的兴奋。这也够自然的，只要我们不去理会，她就会好的。"他停下来借我的烟袋去装烟斗，而他装烟斗时那笨手笨脚、把珍贵的烟丝撒了一地的样子，分明戳穿了他那番轻巧话里的镇定。"你能不能带她出去钓会儿鱼，哈伯德，做个好伙计；她大概还撑不住在帆船上待一整天。也许用你的独木舟带她看看别的岛。嗯？"
+“我女儿是累坏了，这才是实话，”马洛尼过了一会儿回到我们这里、又依次查看了那些别的爪印之后，解释道。“她近来太拼命了，你知道，露营的生活对她向来意味着极大的兴奋。这也够自然的，只要我们不去理会，她就会好的。”他停下来借我的烟袋去装烟斗，而他装烟斗时那笨手笨脚、把珍贵的烟丝撒了一地的样子，分明戳穿了他那番轻巧话里的镇定。“你能不能带她出去钓会儿鱼，哈伯德，做个好伙计；她大概还撑不住在帆船上待一整天。也许用你的独木舟带她看看别的岛。嗯？”
 
 到了午饭时分，那片阴云已经像它来时那样突然地——也那样可疑地——散去了。
 
@@ -6890,15 +6890,15 @@ It was a good deal to ask, and I suppose my hesitation was plain; for she went o
 ===Chinese===
 可是在回家的独木舟上，此前我一直有意避开了我们心头最挂念的那个话题，她忽然以一种再次触到了那阴险警讯的方式对我开口了——那警讯一遍又一遍地响着、响着，直到最后约翰·寂静以他那强大的、震颤人心的气场来到，才把它解了去；是的，甚至在他来了之后，还响了一阵子。
 
-"我不好意思开口求您，"她突然说道，一面掌着舵带我回家，袖子卷着，头发在风里飘，"也为我那些傻眼泪感到惭愧，因为我实在弄不清是什么惹出来的；可是，哈伯德先生，我想求您答应我，别去进行您的长途探险——暂时别去。我求您了。"她是那样认真，竟忘了独木舟，风从侧面一卷，船身危险地摇晃起来。"我一直努力忍着不开这个口，"她把船头转回来，又补了一句，"可我实在忍不住了。"
+“我不好意思开口求您，”她突然说道，一面掌着舵带我回家，袖子卷着，头发在风里飘，“也为我那些傻眼泪感到惭愧，因为我实在弄不清是什么惹出来的；可是，哈伯德先生，我想求您答应我，别去进行您的长途探险——暂时别去。我求您了。”她是那样认真，竟忘了独木舟，风从侧面一卷，船身危险地摇晃起来。“我一直努力忍着不开这个口，”她把船头转回来，又补了一句，“可我实在忍不住了。”
 
 这要求未免过分了些，我想我的犹豫是看得出来的；因为她没等我回答便又说了下去，她那恳求的神情和热烈的举止给了我极深的印象。
 
-"再过两个星期就行——"
+“再过两个星期就行——”
 
-"桑格里两星期后就走了，"我说，一眼看穿她的意图，却不知该不该成全她。
+“桑格里两星期后就走了，”我说，一眼看穿她的意图，却不知该不该成全她。
 
-"要是我知道您会留在岛上直到那时，"她说，脸一阵白一阵红，声音微微发抖，"我会安心得多。"
+“要是我知道您会留在岛上直到那时，”她说，脸一阵白一阵红，声音微微发抖，“我会安心得多。”
 
 ===Original===
 I looked at her steadily, waiting for her to finish.
@@ -6926,25 +6926,25 @@ It was really difficult to refuse, whatever my thoughts and judgment may have be
 ===Chinese===
 我定定地看着她，等她说完。
 
-"也更安全，"她几乎是耳语般地补了一句；"尤其是——我是说，夜里。"
+“也更安全，”她几乎是耳语般地补了一句；“尤其是——我是说，夜里。”
 
-"更安全，琼？"我重复道，心想我从未见过她的眼神如此柔和、如此温存。她点点头，目光定定地望着我的脸。
+“更安全，琼？”我重复道，心想我从未见过她的眼神如此柔和、如此温存。她点点头，目光定定地望着我的脸。
 
 不管我心里想什么、判断如何，要拒绝实在是难的，而且不知怎地我懂得，她这样说不是没有道理的，虽然打死我也说不清楚个所以然。
 
-"更安心——也更安全，"她郑重地说，独木舟因为她身子前倾要听我的答复而危险地一侧。也许，终究最明智的法子还是答应她、把这事看轻些，既缓释她的忧虑，又不至于太助长那忧虑的根由。
+“更安心——也更安全，”她郑重地说，独木舟因为她身子前倾要听我的答复而危险地一侧。也许，终究最明智的法子还是答应她、把这事看轻些，既缓释她的忧虑，又不至于太助长那忧虑的根由。
 
-"好吧，琼，你这古怪的生灵；我答应你，"她脸上立时浮现的如释重负，和那像阳光一样回到她眼里的笑，让我觉得，原来我自己和这世上都不曾觉察地，我终究还是能做出相当的牺牲的。
+“好吧，琼，你这古怪的生灵；我答应你，”她脸上立时浮现的如释重负，和那像阳光一样回到她眼里的笑，让我觉得，连我自己和这世上都未曾料到，我终究还是能做出相当牺牲的。
 
-"不过，你知道，没什么好怕的，"我尖锐地加上一句；她抬起头望着我的脸，带着那种女人们明知我们在说空话、却不愿点破时所有的微笑。
+“不过，你知道，没什么好怕的，”我尖锐地加上一句；她抬起头望着我的脸，带着那种女人们明知我们在说空话、却不愿点破时所有的微笑。
 
-"*您*是不害怕的，我知道，"她平静地说。
+“*您*是不害怕的，我知道，”她平静地说。
 
-"当然不；我为什么要怕？"
+“当然不；我为什么要怕？”
 
-"那么，要是您就这一次迁就我，我——我这辈子再也不向您提什么傻要求了，"她感激地说。
+“那么，要是您就这一次迁就我，我——我这辈子再也不向您提什么傻要求了，”她感激地说。
 
-"我已经答应你了，"这是我能找到的、唯一可说的话。
+“我已经答应你了，”这是我能找到的、唯一可说的话。
 
 ===Original===
 She headed the nose of the canoe for the lagoon lying a quarter of a mile ahead, and paddled swiftly; but a minute or two later she paused again and stared hard at me with the dripping paddle across the thwarts.
@@ -6970,23 +6970,23 @@ This seemed to relieve her mind a little. "I know mother hasn't," she added, as 
 ===Chinese===
 她把独木舟的船头对准前方四分之一英里外的潟湖，飞快地划起来；可过了一两分钟她又停住了，把滴着水的桨横搁在座板上，定定地盯着我。
 
-"您夜里自己没听见什么吧，对吗？"她问。
+“您夜里自己没听见什么吧，对吗？”她问。
 
-"我夜里从来什么也听不见，"我简短地答道，"从我躺下到我起来，一向如此。"
+“我夜里从来什么也听不见，”我简短地答道，“从我躺下到我起来，一向如此。”
 
-"比方说那种凄凉的嚎叫，"她下了决心要说出来，"起先在远处，然后越来越近，最后在营地外头停下来？"
+“比方说那种凄凉的嚎叫，”她下了决心要说出来，“起先在远处，然后越来越近，最后在营地外头停下来？”
 
-"当然没有。"
+“当然没有。”
 
-"因为，有时候我觉得我几乎是在做梦。"
+“因为，有时候我觉得我几乎是在做梦。”
 
-"八成是吧，"我毫无同情的回答。
+“八成是吧，”我毫无同情的回答。
 
-"那您觉得父亲也没有听见过？"
+“那您觉得父亲也没有听见过？”
 
-"没有。他要是听见过，会告诉我的。"
+“没有。他要是听见过，会告诉我的。”
 
-这似乎让她心里轻松了些。"我知道母亲没有，"她补了一句，仿佛自言自语，"因为她什么也听不见——从来都听不见。"
+这似乎让她心里轻松了些。“我知道母亲没有，”她补了一句，仿佛自言自语，“因为她什么也听不见——从来都听不见。”
 
 ---
 
@@ -7010,13 +7010,13 @@ She had instantly dashed out through the open flap and screamed at the top of he
 "The dog again," Maloney explained briefly, forestalling his questions; "been at Joan's tent. Torn it, by Gad! this time. It's time we did something." He went on mumbling confusedly to himself.
 
 ===Chinese===
-"有东西碰了我一下，我就醒了，"她简单地说，可声音仍低哑、仍因那恐怖而断续，"有什么东西在顶帐篷；我隔着帆布感觉到了。还是和先前一样的闻嗅和抓挠，我觉得帐篷微微让了一下，就像风吹动它时那样。我听见了呼吸声——很响、很沉重的呼吸——接着忽然来了狠狠一记撕裂的打击，帆布就在我脸边裂开了。"
+“有东西碰了我一下，我就醒了，”她简单地说，可声音仍低哑、仍因那恐怖而断续，“有什么东西在顶帐篷；我隔着帆布感觉到了。还是和先前一样的闻嗅和抓挠，我觉得帐篷微微让了一下，就像风吹动它时那样。我听见了呼吸声——很响、很沉重的呼吸——接着忽然来了狠狠一记撕裂的打击，帆布就在我脸边裂开了。”
 
 她当即从敞开的门帘冲了出去，扯着嗓子尖叫，以为那畜生当真钻进了帐篷。可她说，什么也看不见，她连那畜生在黑暗掩护下逃走的最微弱的声响都没听见。这短短的叙述，在我们听来似乎产生了某种令人瘫痪的效用。至今我仍看得见那群衣衫不整的人，风吹着女人们的头发，马洛尼伸长了脖子在听，他太太张着嘴、喘着气，靠在一棵松树上。
 
-"到栅栏那边去，我们把火生起来，"我说；"这是头一桩事，"因为我们衣衫单薄，都冻得发抖。就在这时，桑格里裹着一条毯子、提着他的枪赶到了；他还睡眼惺忪。
+“到栅栏那边去，我们把火生起来，”我说；“这是头一桩事，”因为我们衣衫单薄，都冻得发抖。就在这时，桑格里裹着一条毯子、提着他的枪赶到了；他还睡眼惺忪。
 
-"又是那条狗，"马洛尼简短地解释，抢在他发问之前；"又来捣琼的帐篷了。老天，这回撕破了！是该做点什么了。"他含含糊糊地自言自语下去。
+“又是那条狗，”马洛尼简短地解释，抢在他发问之前；“又来捣琼的帐篷了。老天，这回撕破了！是该做点什么了。”他含含糊糊地自言自语下去。
 
 ===Original===
 Sangree gripped his gun and looked about swiftly in the darkness. I saw his eyes aflame in the glare of the flickering lanterns. He made a movement as though to start out and hunt—and kill. Then his glance fell on the girl crouching on the ground, her face hidden in her hands, and there leaped into his features an expression of savage anger that transformed them. He could have faced a dozen lions with a walking stick at that moment, and again I liked him for the strength of his anger, his self-control, and his hopeless devotion.
@@ -7034,11 +7034,11 @@ But I stopped him going off on a blind and useless chase.
 
 可我拦住了他，不让他去作那盲目而无用的追逐。
 
-"来帮我生火，桑格里，"我说，我也急于让姑娘从我们的注视下解脱出来；几分钟后，夜里那堆火尚在增长的余烬，已点燃了新柴，腾起一团火焰，把我们烤得暖暖的，同时也照亮了方圆二十码内的树木。
+“来帮我生火，桑格里，”我说，我也急于让姑娘从我们的注视下解脱出来；几分钟后，夜里那堆火尚在闷燃的余烬，已点燃了新柴，腾起一团火焰，把我们烤得暖暖的，同时也照亮了方圆二十码内的树木。
 
-"我什么也没听见，"他低语；"您到底觉得那是什么？总不会单单是一条狗吧！"
+“我什么也没听见，”他低语；“您到底觉得那是什么？总不会单单是一条狗吧！”
 
-"那个待会儿再说，"我说，这时旁人也凑到这令人感激的暖意跟前来了；"头一桩是把火生得越大越好。"
+“那个待会儿再说，”我说，这时旁人也凑到这令人感激的暖意跟前来了；“头一桩是把火生得越大越好。”
 
 ===Original===
 Joan was calmer now, and her mother had put on some warmer, and less miraculous, garments. And while they stood talking in low voices Maloney and I slipped off to examine the tent. There was little enough to see, but that little was unmistakable. Some animal had scratched up the ground at the head of the tent, and with a great blow of a powerful paw—a paw clearly provided with good claws—had struck the silk and torn it open. There was a hole large enough to pass a fist and arm through.
@@ -7052,11 +7052,11 @@ We hurried back to the fire, Maloney talking boisterously about his proposed hun
 ===Chinese===
 琼这会儿平静些了，她母亲也换上了暖和些、也没那么称奇的衣服。趁她们站着低声说话的当儿，马洛尼和我溜出去查看帐篷。能看的东西少之又少，但那一点却不容置疑。有什么动物在帐篷的床头把地刨了起来，又用一只有力的爪子——一只分明长着利爪的爪子——狠狠一击，打在丝面上，把它撕了开来。那个洞大得足以伸进一只拳头和一条胳膊。
 
-"它跑不远，"马洛尼激动地说，"我们马上组织一场围猎；立刻就去。"
+“它跑不远，”马洛尼激动地说，“我们马上组织一场围猎；立刻就去。”
 
-我们赶回火堆旁，马洛尼大嗓门地嚷着他那场围猎的计划。"再没有比雷厉风行更能驱散惊惶的了，"他凑在我耳边低语；然后转向大家。
+我们赶回火堆旁，马洛尼大嗓门地嚷着他那场围猎的计划。“再没有比雷厉风行更能驱散惊惶的了，”他凑在我耳边低语；然后转向大家。
 
-"我们立刻把全岛从头到尾搜一遍，"他兴奋地说，"就这么办。那畜生跑不远。副水手长和琼也必须一起来，因为不能让她们单独留下。哈伯德，你走右岸，你呢，桑格里，走左岸，我带着女人们走中间。这样我们就能把整道山脊干干净净地横扫一遍，再没有比兔子大的东西能溜得掉。"我想他兴奋得异乎寻常。凡涉及琼的事，自然都极大地牵动他。"拿上枪，我们马上开始驱赶，"他喊道。他又点了一盏灯，给他太太和琼各递了一盏，我去取枪的时候，听见他因为这一切而兴奋得自个儿唱了起来。
+“我们立刻把全岛从头到尾搜一遍，”他兴奋地说，“就这么办。那畜生跑不远。副水手长和琼也必须一起来，因为不能让她们单独留下。哈伯德，你走右岸，你呢，桑格里，走左岸，我带着女人们走中间。这样我们就能把整道山脊干干净净地横扫一遍，再没有比兔子大的东西能溜得掉。”我想他兴奋得异乎寻常。凡涉及琼的事，自然都极大地牵动他。“拿上枪，我们马上开始驱赶，”他喊道。他又点了一盏灯，给他太太和琼各递了一盏，我去取枪的时候，听见他因为这一切而兴奋得自个儿唱了起来。
 
 ===Original===
 Meanwhile the dawn had come on quickly. It made the flickering lanterns look pale. The wind, too, was rising, and I heard the trees moaning overhead and the waves breaking with increasing clamour on the shore. In the lagoon the boat dipped and splashed, and the sparks from the fire were carried aloft in a stream and scattered far and wide.
@@ -7072,7 +7072,7 @@ No one said anything in reply, and he began to sing again very low to himself.
 
 我们走到岛的尽头，仔细地量好彼此的间距，然后开始推进。谁也不说话。桑格里和我端着上了膛的枪，注视着海岸线，彼此都在伸手可及、开口可闻的距离之内。这是一场缓慢而笨拙的驱赶，有好几次虚惊，可大半个钟头之后，我们站在了另一头，已绕完了一整圈，连一只松鼠也没惊起来。岛上除了我们，确凿无疑没有任何活物。
 
-"我知道了！"马洛尼叫道，望着灰蒙蒙的大海那一片朦胧的广阔，一副有所发现的口气；"是大岛上哪个农庄跑出来的狗——"他朝群岛更密的海面指了指——"它逃出来，变野了。我们的火光和人声引来了它，它大概又饿又凶，可怜的畜生！"
+“我知道了！”马洛尼叫道，望着灰蒙蒙的大海那一片朦胧的广阔，一副有所发现的口气；“是大岛上哪个农庄跑出来的狗——”他朝群岛更密的海面指了指——“它逃出来，变野了。我们的火光和人声引来了它，它大概又饿又凶，可怜的畜生！”
 
 没有人答话，他又很低地自顾自唱了起来。
 
@@ -7098,7 +7098,7 @@ All of us heard that laugh, and all of us tried hard to smother the sound, or at
 ===Chinese===
 说真的，人若冷静地回味这一切，便会觉得它实在离奇至极。神秘学者说，事件是有灵魂的，或者至少具有那种由所有参与其事者的情感与思想凝聚而成的生命，以至于城市，甚至整个国家，都有巨大的星界形态，可以为天眼所见；而在这里，这场围猎的灵魂——这场徒然的、笨拙的、白费功夫的围猎——确实站在我们和某物之间——笑了。
 
-我们每个人都听见了那笑声，每个人都竭力想把那声音压下去，或至少装作没听见。大家同时说话，嗓门很大，带着一种夸张的笃定，显然是想在压倒性的劣势下说些说得过去的道理，竭力用自然的道理解释：一只动物多么容易在我们眼皮底下藏起来，或者在我们来得及发现它的踪迹之前就游走了。因为我们说起那条"踪迹"来，仿佛它当真存在似的，仿佛我们手里的依据，远不止琼和那加拿大人的帐篷周围的几道爪印。说真的，要不是这些爪印，加上那顶撕破的帐篷，我想我们本来完全可以对这个闯进来的畜生视而不见的。
+我们每个人都听见了那笑声，每个人都竭力想把那声音压下去，或至少装作没听见。大家同时说话，嗓门很大，带着一种夸张的笃定，显然是想在压倒性的劣势下说些说得过去的道理，竭力用自然的道理解释：一只动物多么容易在我们眼皮底下藏起来，或者在我们来得及发现它的踪迹之前就游走了。因为我们说起那条“踪迹”来，仿佛它当真存在似的，仿佛我们手里的依据，远不止琼和那加拿大人的帐篷周围的几道爪印。说真的，要不是这些爪印，加上那顶撕破的帐篷，我想我们本来完全可以对这个闯进来的畜生视而不见的。
 
 ===Original===
 And it was here, under this angry dawn, as we stood in the shelter of the stockade from the pouring rain, weary yet so strangely excited—it was here, out of this confusion of voices and explanations, that—very stealthily—the ghost of something horrible slipped in and stood among us. It made all our explanations seem childish and untrue; the false relation was instantly exposed. Eyes exchanged quick, anxious glances, questioning, expressive of dismay. There was a sense of wonder, of poignant distress, and of trepidation. Alarm stood waiting at our elbows. We shivered.
@@ -7120,7 +7120,7 @@ Each went to his duty, but hurriedly, awkwardly, silently; and this new arrival,
 
 各人走向各人的职责，却都仓促、笨拙、沉默；而这位新来的不速之客，这恐怖与苦恼的形体，无形无影地，傍着每个人游荡。
 
-"要是我能追到那条狗就好了，"我想，这大约是所有人心里的话。
+“要是我能追到那条狗就好了，”我想，这大约是所有人心里的话。
 
 ===Original===
 But in Camp, where everyone realises how important the individual contribution is to the comfort and well-being of all, the mind speedily recovers tone and pulls itself together.
@@ -7132,9 +7132,9 @@ And by suppertime we were more or less even-minded again, and almost jolly. I on
 ===Chinese===
 不过在营地里，人人都明白个人的一份对众人的舒适与安乐有多么要紧，心智很快便能恢复元气、重整旗鼓。
 
-那一整天，雨又大又不停，我们或多或少地待在帐篷里，虽然马洛尼一家三口之间有神秘商议的迹象，我想我们大多数人多半时间都在睡觉，独自守着自己的心思。我就确是如此，因为当马洛尼来通知说他太太请我们大家到她帐篷里喝一顿特别的"茶"时，他不得不把我摇醒，我才发觉他到了跟前。
+那一整天，雨又大又不停，我们或多或少地待在帐篷里，虽然马洛尼一家三口之间有神秘商议的迹象，我想我们大多数人多半时间都在睡觉，独自守着自己的心思。我就确是如此，因为当马洛尼来通知说他太太请我们大家到她帐篷里喝一顿特别的“茶”时，他不得不把我摇醒，我才发觉他到了跟前。
 
-到了晚饭时分，我们多少又恢复了平匀的心境，几乎快活了。我只注意到有一股暗流，最好形容为"一惊一乍"，连最细微的一声树枝折断、或潟湖里一条鱼的扑通声，都足以让我们一哆嗦、回头张望。我们的谈话里很少出现停顿，火也一刻不让它低下去。风雨已停，但树枝上滴下的水仍在出色地模仿着一场倾盆大雨。尤其是马洛尼，他警觉而留神，给我们讲了一连串故事，其中那种有益身心的幽默成分格外浓厚。桑格里睡了之后，他还留下来陪我，我给自己兑一杯热的瑞典潘趣酒时，他做了一件我从未见他做过的事——他也给自己兑了一杯，然后请我给他照着路回帐篷。一路上我们什么也没说，可我觉得，有我做伴他是高兴的。
+到了晚饭时分，我们多少又恢复了平匀的心境，几乎快活了。我只注意到有一股暗流，最好形容为“一惊一乍”，连最细微的一声树枝折断、或潟湖里一条鱼的扑通声，都足以让我们一哆嗦、回头张望。我们的谈话里很少出现停顿，火也一刻不让它低下去。风雨已停，但树枝上滴下的水仍在出色地模仿着一场倾盆大雨。尤其是马洛尼，他警觉而留神，给我们讲了一连串故事，其中那种有益身心的幽默成分格外浓厚。桑格里睡了之后，他还留下来陪我，我给自己兑一杯热的瑞典潘趣酒时，他做了一件我从未见他做过的事——他也给自己兑了一杯，然后请我给他照着路回帐篷。一路上我们什么也没说，可我觉得，有我做伴他是高兴的。
 
 ===Original===
 I returned alone to the stockade, and for a long time after that kept the fire blazing, and sat up smoking and thinking. I hardly knew why; but sleep was far from me for one thing, and for another, an idea was taking form in my mind that required the comfort of tobacco and a bright fire for its growth. I lay against a corner of the stockade seat, listening to the wind whispering and to the ceaseless drip-drip of the trees. The night, otherwise, was very still, and the sea quiet as a lake. I remember that I was conscious, peculiarly conscious, of this host of desolate islands crowding about us in the darkness, and that we were the one little spot of humanity in a rather wonderful kind of wilderness.
@@ -7146,7 +7146,7 @@ And though it was after one o'clock, Maloney's light was still burning, for I sa
 ===Chinese===
 我独自回到栅栏旁，此后好久都让火烧得旺旺的，坐着抽烟、想心事。我几乎不知道为什么；一来睡意离我很远，二来，有一个念头正在我脑中成形，它需要烟草的慰藉和一团明火的滋养才能生长。我靠在栅栏座位的一角，听着风在低语，听着树木不停的滴答声。此外，夜里很静，海面平静如湖。我记得，我意识到——格外地意识到——这一大群荒凉的岛屿在黑暗中簇拥在我们四周，而我们是一片颇为了不起的荒野里、唯一的一小点人烟。
 
-不过我想，这是唯一一个来警告我神经绷得太紧的征兆，它当然还不至于可怕到摧毁我心境安宁的地步。然而，有一件事确实来搅扰了我的安宁，因为正当我最后准备走、把余烬踢出最后一点火星时，我恍惚看见，在栅栏墙更远的那一头，有什么东西探出头来窥视我——一团黑黑的、影影绰绰的东西，可能是一——事实上很像——一只大动物的身躯。两只发亮的眼睛在它中间闪了一瞬。可下一秒我便看清，那不过是栅栏墙上一团凸出来的苔藓和地衣，而那眼睛，是我踢起的将熄的火星里两颗游荡的火星。我蹑手蹑脚地摸回帐篷时，也很容易想象自己看见一只动物在树间这里那里地走动。当然，是阴影骗了我。
+不过我想，这是唯一一个来警告我神经绷得太紧的征兆，它当然还不至于可怕到摧毁我心境安宁的地步。然而，有一件事确实来搅扰了我的安宁，因为正当我最后准备走、把余烬踢出最后一点火星时，我恍惚看见，在栅栏墙更远的那一头，有什么东西探出头来窥视我——一团黑黑的、影影绰绰的东西，可能是——事实上很像——一只大动物的身躯。两只发亮的眼睛在它中间闪了一瞬。可下一秒我便看清，那不过是栅栏墙上一团凸出来的苔藓和地衣，而那眼睛，是我踢起的将熄的火星里两颗游荡的火星。我蹑手蹑脚地摸回帐篷时，也很容易想象自己看见一只动物在树间这里那里地走动。当然，是阴影骗了我。
 
 虽然已过了一点钟，马洛尼的灯还亮着，因为我看见他的帐篷在松林间闪着白光。
 
@@ -7160,7 +7160,7 @@ It was, however, in the short space between consciousness and sleep—that time 
 ===Chinese===
 然而，正是在清醒与入睡之间那短短的间隙里——也就是身体低伏、那沉没之域的声音有时所说为真的时刻——那个一直在成熟的念头，到了一个真正决断的地步，我忽然意识到，我已经下定决心要给寂静医生送信了。因为，带着一种对自己迄今如此盲目忽然生出的惊异，一个不受欢迎的信念一下子在我心里亮了起来：有某种可怖的东西在这座岛上、在我们周围潜伏着，而我们之中至少有一个人的安全，正受到某种怪诞而污秽、可怖到不堪设想的东西的威胁。而再一次想起火车驶出站台时他那最后几句话，我便明白，寂静医生一定正整装待发、随时准备前来。
 
-"除非你派人来叫我更早一些。"他这样说过。
+“除非你派人来叫我更早一些。”他这样说过。
 
 ---
 
@@ -7218,7 +7218,7 @@ The creature seemed somehow to melt away into him, almost as though it belonged 
 
 那畜生仿佛不知怎地融化进了他的身体里去，几乎像是它本就属于他、是他自身的一部分，可同一瞬间——我心中那非同寻常的慌乱与恐怖的一瞬——它又似乎从他身上越过、绕到了他身后，然后，以一种完全无法解释的方式，没了。那加拿大人惊醒过来，猛地坐起。
 
-"快！你这蠢货！"我激动地喊，"那畜生方才一直在你帐篷里，就在你睡得跟死人一样的时候、就在你喉咙边上！起来，伙计！拿枪！就这一秒钟，它才在你脑后那边消失。快！要不琼——！"
+“快！你这蠢货！”我激动地喊，“那畜生方才一直在你帐篷里，就在你睡得跟死人一样的时候、就在你喉咙边上！起来，伙计！拿枪！就这一秒钟，它才在你脑后那边消失。快！要不琼——！”
 
 ===Original===
 And somehow the fact that he was there, wideawake now, to corroborate me, brought the additional conviction to my own mind that this was no animal, but some perplexing and dreadful form of life that drew upon my deeper knowledge, that much reading had perhaps assented to, but that had never yet come within actual range of my senses.
@@ -7236,11 +7236,11 @@ He talked a lot of rubbish in his excitement. He declared he would sleep by day 
 
 他一闪便起来了，出去了。他在发抖，脸色惨白。我们匆忙地、狂热地搜索，却只找到爪印的痕迹，从他帐篷门口穿过苔藓、一直通到女人们的帐篷。而马洛尼夫人帐篷周围——琼此刻就睡在那里——那一道道足迹，使他暴怒如狂。
 
-"您知道这是什么吗，哈伯德，这畜生？"他压低声音冲我嘶声说道；"是一只该死的狼，没错——一只迷失在群岛之间、饿得要死的狼——走投无路。老天作证，我相信就是它！"
+“您知道这是什么吗，哈伯德，这畜生？”他压低声音冲我嘶声说道；“是一只该死的狼，没错——一只迷失在群岛之间、饿得要死的狼——走投无路。老天作证，我相信就是它！”
 
 他一激动说起一大堆胡话来。他宣称他要白天睡觉、夜夜守着，直到把它杀了为止。他的狂怒再一次触动了我的赞赏；可我趁他还没吵醒整个营地，便把他带开了。
 
-"我有一个比那更好的法子，"我说，紧紧盯着他的脸。"我觉得这不是我们应付得了的东西。我要去请我所认识的、唯一能帮忙的人。我们今天一早就去瓦克斯霍尔姆，拍一份电报。"
+“我有一个比那更好的法子，”我说，紧紧盯着他的脸。“我觉得这不是我们应付得了的东西。我要去请我所认识的、唯一能帮忙的人。我们今天一早就去瓦克斯霍尔姆，拍一份电报。”
 
 ===Original===
 Sangree stared at me with a curious expression as the fury died out of his face and a new look of alarm took its place.
@@ -7262,13 +7262,13 @@ So, with frying-pan, provisions, and blankets aboard, Sangree and I sailed out o
 ===Chinese===
 桑格里瞪着我，带着一种古怪的神情，脸上的狂怒渐渐褪去，取而代之的是一种新的惊惶。
 
-"约翰·寂静，"我说，"会知道——"
+“约翰·寂静，”我说，“会知道——”
 
-"您觉得那是——那一类的东西？"他结结巴巴地说。
+“您觉得那是——那一类的东西？”他结结巴巴地说。
 
-"我确信是。"
+“我确信是。”
 
-停了片刻。"那更糟，比任何物质上的东西都糟得多，"他说，肉眼可见地更白了。他看看我、又看看天，随即果断地加上一句，"走吧；起风了。我们马上出发。从那儿您可以打电话到斯德哥尔摩，毫不耽搁地把电报发出去。"
+停了片刻。“那更糟，比任何物质上的东西都糟得多，”他说，肉眼可见地更白了。他看看我、又看看天，随即果断地加上一句，“走吧；起风了。我们马上出发。从那儿您可以打电话到斯德哥尔摩，毫不耽搁地把电报发出去。”
 
 我打发他下去把船备好，自己则趁机跑去叫醒马洛尼。他睡得很浅，我一探头进帐篷他便弹了起来。我简短地告诉他我看见了什么，他显得那样毫不惊讶，以至于我头一回忍不住怀疑：他自己是不是看见了更多的事、只是觉得不宜告诉我们。
 
@@ -7286,9 +7286,9 @@ My years of intercourse with him were full of "coincidences" of this description
 Sangree was as much relieved as I was, and within an hour of sunset that very evening we met him on the arrival of the little coasting steamer, and carried him off in the dinghy to the camp we had prepared on a neighbouring island, meaning to start for home early next morning.
 
 ===Chinese===
-虽说约翰·寂静所做的任何事，严格来讲，从来不曾让我真正意外过，可发现有一封来自斯德哥尔摩的信在等着我，毕竟还是出乎意料。"我匈牙利的事办完了，"他写道，"在这儿待十天。需要我时尽管开口。你哪天早上从瓦克斯霍尔姆打电话来，我就能赶上下午的火轮。"
+虽说约翰·寂静所做的任何事，严格来讲，从来不曾让我真正意外过，可发现有一封来自斯德哥尔摩的信在等着我，毕竟还是出乎意料。“我匈牙利的事办完了，”他写道，“在这儿待十天。需要我时尽管开口。你哪天早上从瓦克斯霍尔姆打电话来，我就能赶上下午的火轮。”
 
-我与他多年的交往里，满是这一类"巧合"，虽说他从不曾声称用什么神奇的心灵感应系统来与我的心智沟通、借此解释这些巧合，我却从不怀疑，他与我之间确然存在着某种隐秘的传心之法，凭此他知晓我的境况、掂量出我需要的程度。而这能力之独立于时间——在它能洞见未来这层意义上——在我看来也一向同样显然。
+我与他多年的交往里，满是这一类“巧合”，虽说他从不曾声称用什么神奇的心灵感应系统来与我的心智沟通、借此解释这些巧合，我却从不怀疑，他与我之间确然存在着某种隐秘的传心之法，凭此他知晓我的境况、掂量出我需要的程度。而这能力之独立于时间——在它能洞见未来这层意义上——在我看来也一向同样显然。
 
 桑格里和我一样如释重负，就在日落之后一个钟头内，我们便在那艘沿岸小火轮抵达时接到了他，用小艇把他载到我们在一座邻近岛上备好的营地里，打算第二天一早动身回家。
 
@@ -7300,9 +7300,9 @@ Sangree was as much relieved as I was, and within an hour of sunset that very ev
 My listener lay on the other side of the fire, his face half hidden by a big sombrero; sometimes he glanced up questioningly when a point needed elaboration, but he uttered no single word till I had reached the end, and his manner all through the recital was grave and attentive. Overhead, the wash of the wind in the pine branches filled in the pauses; the darkness settled down over the sea, and the stars came out in thousands, and by the time I finished the moon had risen to flood the scene with silver. Yet, by his face and eyes, I knew quite well that the doctor was listening to something he had expected to hear, even if he had not actually anticipated all the details.
 
 ===Chinese===
-"好了，"晚饭后我们围着火抽烟时，他说，"让我听听你们的经过吧。"他微笑着，把我们俩挨个看了看。
+“好了，”晚饭后我们围着火抽烟时，他说，“让我听听你们的经过吧。”他微笑着，把我们俩挨个看了看。
 
-"您来讲吧，哈伯德先生，"桑格里突然插嘴，然后走到一边去洗碗，却没走远到听不见的地方。当他在热水里哗啦哗啦地洗、用沙子和苔藓刮着铁盘子时，我的声音——没被寂静医生的任何一个问题打断——在接下来的半个钟头里滔滔不绝地讲着，竭我所能把发生的事作了个最好的交代。
+“您来讲吧，哈伯德先生，”桑格里突然插嘴，然后走到一边去洗碗，却没走远到听不见的地方。当他在热水里哗啦哗啦地洗、用沙子和苔藓刮着铁盘子时，我的声音——没被寂静医生的任何一个问题打断——在接下来的半个钟头里滔滔不绝地讲着，竭我所能把发生的事作了个最好的交代。
 
 我的听者躺在火的另一边，脸半隐在一顶大宽边帽后面；有时某一点需要详述时，他便抬眼疑问地望一望，但在我讲到结尾之前，他没吐露过一个字，而在整段讲述中，他的神态都是庄重而专注的。头顶上，风过松枝的涛声填补着停顿；黑暗在海面上沉降下来，星星成千地钻出来，等我讲完时，月亮已升起，把这一片景象淹没在银光里。然而，凭他的脸和眼睛，我看得一清二楚，医生此刻所听的，正是他预料之中要听的，即便他并未真个预见到所有的细节。
 
@@ -7316,14 +7316,13 @@ I jumped as though I had been shot, but the next second was heartily ashamed of 
 "Good heavens, no!" cried the Canadian, throwing down his dishcloths and coming forward into the circle of firelight. "Surely there can be no question of this poor starved beast injuring anybody, can there?"
 
 ===Chinese===
-"你找我找对了，"我讲完时，他极低地说，意味深长地瞥了我一眼；"找得很对——"他的目光飞快地扫过桑格里一秒——"因为我们在这里要对付的，无非是一头狼人（werewolf）——我高兴地说一句，这已经够罕见了，而且往往很可悲，有时非常可怕。"
+“你找我找对了，”我讲完时，他极低地说，意味深长地瞥了我一眼；“找得很对——”他的目光飞快地扫过桑格里一秒——“因为我们在这里要对付的，无非是一头狼人（werewolf）——我高兴地说一句，这已经够罕见了，而且往往很可悲，有时非常可怕。”
 
 我像挨了一枪似的跳了起来，可下一秒便为自己的失态深感惭愧；因为这一句简短的话，既然证实了我自己最坏的疑心，比任何数量的盘问或解释都更有力地说服了我这桩奇遇的严重。它仿佛把我们周围的圈子收紧了，在某处关上了一扇门，把我们和那畜生、那恐怖锁在了一起，并且转动了钥匙。无论那是什么，如今都得面对、都得处置了。
 
-"到目前为止还没有人真的受伤吧？"他出声问，但用的是一种就事论事的口吻，反倒让那些阴森的可能性显得真切起来。
+“到目前为止还没有人真的受伤吧？”他出声问，但用的是一种就事论事的口吻，反倒让那些阴森的可能性显得真切起来。
 
-
-"老天爷，没有！"那加拿大人叫道，扔下抹布，走到火光圈里来。"这可怜的、饿坏了的畜生会伤人，总不会有这种问题吧，对吗？"
+“老天爷，没有！”那加拿大人叫道，扔下抹布，走到火光圈里来。“这可怜的、饿坏了的畜生会伤人，总不会有这种问题吧，对吗？”
 
 ===Original===
 His hair straggled untidily over his forehead, and there was a gleam in his eyes that was not all reflection from the fire. His words made me turn sharply. We all laughed a little short, forced laugh.
@@ -7343,17 +7342,17 @@ Sangree hesitated a moment, as though the question took him by surprise. But he 
 ===Chinese===
 他的头发乱糟糟地搭在额前，眼里有一种光，那不全是从火里反照出来的。他的话使我猛地转过身去。我们都短促地、勉强地笑了一笑。
 
-"我但愿没有，真的，"寂静医生平静地说。"可你凭什么觉得那畜生是饿坏了的呢？"他问这话时，眼睛直直地盯着对方的脸。这个突如其来的一问，向我解释了我方才为何会一惊，我便带着一丝兴奋的战栗，等着回答。
+“我但愿没有，真的，”寂静医生平静地说。“可你凭什么觉得那畜生是饿坏了的呢？”他问这话时，眼睛直直地盯着对方的脸。这个突如其来的一问，向我解释了我方才为何会一惊，我便带着一丝兴奋的战栗，等着回答。
 
 桑格里迟疑了片刻，仿佛这问题出乎他意料。但他隔着火、毫不退缩地迎上医生的目光，带着完全的坦诚。
 
-"说真的，"他结结巴巴地说，微微耸了耸肩，"我很难告诉您。这句话好像是脱口而出的。我从一开始就觉得它在痛苦中、而且——饿坏了，可为什么我会有这种感觉，直到您问起才头一回想到。"
+“说真的，”他结结巴巴地说，微微耸了耸肩，“我很难告诉您。这句话好像是脱口而出的。我从一开始就觉得它在痛苦中、而且——饿坏了，可为什么我会有这种感觉，直到您问起才头一回想到。”
 
-"这么说，你对它实在所知甚少？"对方说，声音里忽然添了一种温柔。
+“这么说，你对它实在所知甚少？”对方说，声音里忽然添了一种温柔。
 
-"就知道这么多，"桑格里答道，带着一种明白无误地真诚的困惑神情望着他。"事实上，简直一无所知，真的，"他补了一句，权作进一步的解释。
+“就知道这么多，”桑格里答道，带着一种明白无误地真诚的困惑神情望着他。“事实上，简直一无所知，真的，”他补了一句，权作进一步的解释。
 
-"那我很高兴，"我听见医生在鼻子底下嘟囔了一句，可声音低得我只勉强听见，而桑格里则全然没有听见——显然，本就是要他听不见的。
+“那我很高兴，”我听见医生在鼻子底下嘟囔了一句，可声音低得我只勉强听见，而桑格里则全然没有听见——显然，本就是要他听不见的。
 
 ===Original===
 "And now," he cried, getting on his feet and shaking himself with a characteristic gesture, as though to shake out the horror and the mystery, "let us leave the problem till tomorrow and enjoy this wind and sea and stars. I've been living lately in the atmosphere of many people, and feel that I want to wash and be clean. I propose a swim and then bed. Who'll second me?" And two minutes later we were all diving from the boat into cool, deep water, that reflected a thousand moons as the waves broke away from us in countless ripples.
@@ -7361,7 +7360,7 @@ Sangree hesitated a moment, as though the question took him by surprise. But he 
 We slept in blankets under the open sky, Sangree and I taking the outside places, and were up before sunrise to catch the dawn wind. Helped by this early start we were halfway home by noon, and then the wind shifted to a few points behind us so that we fairly ran. In and out among a thousand islands, down narrow channels where we lost the wind, out into open spaces where we had to take in a reef, racing along under a hot and cloudless sky, we flew through the very heart of the bewildering and lonely scenery.
 
 ===Chinese===
-"好了，"他叫着站起身来，带着一种惯有的姿态抖了抖身子，仿佛要把那恐怖和神秘抖落掉，"让我们把问题留给明天，先来享受这风、这海、这星光吧。我近来一直生活在人群的氛围里，觉得需要洗一洗、清一清。我提议游个泳，然后睡觉。谁来附议？"两分钟后，我们已都从船上扎进清凉的深水里，那水映着成千上万的月亮，波浪从我们身边以无数的涟漪散开去。
+“好了，”他叫着站起身来，带着一种惯有的姿态抖了抖身子，仿佛要把那恐怖和神秘抖落掉，“让我们把问题留给明天，先来享受这风、这海、这星光吧。我近来一直生活在人群的氛围里，觉得需要洗一洗、清一清。我提议游个泳，然后睡觉。谁来附议？”两分钟后，我们已都从船上扎进清凉的深水里，那水映着成千上万的月亮，波浪从我们身边以无数的涟漪散开去。
 
 我们在露天之下裹着毯子睡下，桑格里和我睡外侧，日出前便起来赶晨风。托这一早起的福，我们中午前已走了一半的路，随后风转到了我们身后偏几个方位，我们便顺风飞驰。在成千座岛屿之间穿进穿出，顺着窄窄的水道下去——在那儿我们没了风，再驶入开阔的水面——在那儿我们得收起一折帆，在炎热无云的天空下飞驰，我们掠过了那片令人迷惘而孤寂的景色的正中心。
 
@@ -7379,17 +7378,17 @@ John Silence nodded his head with approval.
 "Something like that," I answered, watching the gusts of wind on the sails. "Not dead so much, as without soul. That's it."
 
 ===Chinese===
-"真正的荒野，"寂静医生在船头他握着前帆索的座位上喊道。他没戴帽子，头发在风里乱舞，他那张瘦削的棕脸让他带了一点东方人的味道。过了一会儿他和桑格里换了位置，下来到舵柄边和我说话。
+“真正的荒野，”寂静医生在船头他握着前帆索的座位上喊道。他没戴帽子，头发在风里乱舞，他那张瘦削的棕脸让他带了一点东方人的味道。过了一会儿他和桑格里换了位置，下来到舵柄边和我说话。
 
-"一片奇妙的疆域，这整个的群岛世界，"他说，朝我们身边飞掠而过的景色挥了挥手，"可你没觉得它缺了点什么吗？"
+“一片奇妙的疆域，这整个的群岛世界，”他说，朝我们身边飞掠而过的景色挥了挥手，“可你没觉得它缺了点什么吗？”
 
-"它——生硬，"我想了想之后答道。"它有一种浮泛的、闪闪发亮的漂亮，却缺少——"我犹豫着，找不到我要的词。
+“它——生硬，”我想了想之后答道。“它有一种浮泛的、闪闪发亮的漂亮，却缺少——”我犹豫着，找不到我要的词。
 
 约翰·寂静赞许地点了点头。
 
-"正是，"他说。"那种布景的如画，不是真的，不是活的。它像一幅聪明画家的风景，却没有真正的想象力。没有灵魂——这就是你要找的词。"
+“正是，”他说。“那种布景的如画，不是真的，不是活的。它像一幅聪明画家的风景，却没有真正的想象力。没有灵魂——这就是你要找的词。”
 
-"差不离，"我答道，看着帆上一阵阵的风。"倒不是说它死，而是没有灵魂。就是这个。"
+“差不离，”我答道，看着帆上一阵阵的风。“倒不是说它死，而是没有灵魂。就是这个。”
 
 ===Original===
 "Of course," he went on, in a voice calculated, it seemed to me, not to reach our companion in the bows, "to live long in a place like this—long and alone—might bring about a strange result in some men."
@@ -7409,21 +7408,21 @@ He went back to the bows, and Dr. Silence continued—
 "The passions would run wild, selfishness become supreme, the instincts coarsen and turn savage probably."
 
 ===Chinese===
-"当然，"他接着说，那嗓音在我看来是故意算好了、好不让船头那位同伴听见的，"一个人在这种地方住久了——长久地、独自地——可能在某些人身上产生古怪的结果。"
+“当然，”他接着说，那嗓音在我看来是故意算好了、好不让船头那位同伴听见的，“一个人在这种地方住久了——长久地、独自地——可能在某些人身上产生古怪的结果。”
 
 我忽然意识到他是话里有话，便竖起了耳朵。
 
-"这里没有生命。这些岛屿不过是从海底推上来的死岩石——不是活的土地；上面没有一样东西是真活着的。就连这片海，这没有潮汐的、半咸的海，既非咸水又非淡水，也是死的。这一切都是生命的一幅漂亮的影像，却没有生命真正的心和灵魂。对一个欲望过强的人，如果他来到这里、贴近自然地生活，可能会发生古怪的事。"
+“这里没有生命。这些岛屿不过是从海底推上来的死岩石——不是活的土地；上面没有一样东西是真活着的。就连这片海，这没有潮汐的、半咸的海，既非咸水又非淡水，也是死的。这一切都是生命的一幅漂亮的影像，却没有生命真正的心和灵魂。对一个欲望过强的人，如果他来到这里、贴近自然地生活，可能会发生古怪的事。”
 
-"把帆放出去一点，"我冲走过来的桑格里喊，"风一阵阵的，我们几乎没有压舱物。"
+“把帆放出去一点，”我冲走过来的桑格里喊，“风一阵阵的，我们几乎没有压舱物。”
 
 他回到船头去了，寂静医生接着说——
 
-"我是说，在这里，长久的居留会导致退化、导致堕落。这地方完全没有被人影响所软化，没有任何或好或坏的人性化的历史联想。这片风景从未苏醒过来过；它仍旧在它原始的沉睡中做梦。"
+“我是说，在这里，长久的居留会导致退化、导致堕落。这地方完全没有被人影响所软化，没有任何或好或坏的人性化的历史联想。这片风景从未苏醒过来过；它仍旧在它原始的沉睡中做梦。”
 
-"久而久之，"我插嘴，"你的意思是，住在这里的人可能变得残暴？"
+“久而久之，”我插嘴，“你的意思是，住在这里的人可能变得残暴？”
 
-"种种激情会撒起野来，自私会至上，本能会粗鄙化，很可能变得野蛮。"
+“种种激情会撒起野来，自私会至上，本能会粗鄙化，很可能变得野蛮。”
 
 ===Original===
 "But—"
@@ -7439,17 +7438,17 @@ I looked at him with many questions in my eyes, and a precautionary cry to Sangr
 "Without being aware of it, yes; he might turn savage, his instincts and desires turn animal. And if"—he lowered his voice and turned for a moment towards the bows, and then continued in his most weighty manner—"owing to delicate health or other predisposing causes, his Double—you know what I mean, of course—his etheric Body of Desire, or astral body, as some term it—that part in which the emotions, passions and desires reside—if this, I say, were for some constitutional reason loosely joined to his physical organism, there might well take place an occasional projection—"
 
 ===Chinese===
-"可是——"
+“可是——”
 
-"在别的一些同样荒野的地方，比如意大利的某些地方，那里有别的缓和性的影响，就不会发生。性情也许会变野，在某种意义上也会变野蛮，但那是一种人所能理解、所能对付的人性的野。可在这里，在这样一个生硬的地方，可能就另当别论了。"他说得很慢，字斟句酌。
+“在别的一些同样荒野的地方，比如意大利的某些地方，那里有别的缓和性的影响，就不会发生。性情也许会变野，在某种意义上也会变野蛮，但那是一种人所能理解、所能对付的人性的野。可在这里，在这样一个生硬的地方，可能就另当别论了。”他说得很慢，字斟句酌。
 
 我带着满眼的疑问望着他，又防患于未然地喊了桑格里一声，让他待在船的前部、听不见的地方。
 
-"头一样来的，是对痛苦的麻木，是对他人权利的漠然。然后灵魂会变野蛮——不是出于充满激情的人性缘由，也不是带着热忱，而是经由一种沉钝下去、变成一种冰冷的、原始的、无情的野蛮——经由变得像这风景一样、没有灵魂。"
+“头一样来的，是对痛苦的麻木，是对他人权利的漠然。然后灵魂会变野蛮——不是出于充满激情的人性缘由，也不是带着热忱，而是经由一种沉钝下去、变成一种冰冷的、原始的、无情的野蛮——经由变得像这风景一样、没有灵魂。”
 
-"那你说，一个欲望强烈的人，可能会变？"
+“那你说，一个欲望强烈的人，可能会变？”
 
-"自己浑然不觉地，是的；他可能变野，他的本能和欲望变成兽的。而且如果——"他放低了声音，朝船头转了一下身子，然后以他最郑重的口吻接着说——"由于身子单薄或其他诱发之因，他的二重身（Double）——你当然明白我指的是什么——他的以太的'欲望之身'，或有些人所称的星光体（astral body）——也就是种种情感、激情与欲望所寄居的那一部分——如果我说，这一部分出于某种体质上的缘故，与他肉身的机体结合得松弛，那么便完全可能不时地发生一次投射——"
+“自己浑然不觉地，是的；他可能变野，他的本能和欲望变成兽的。而且如果——”他放低了声音，朝船头转了一下身子，然后以他最郑重的口吻接着说——“由于身子单薄或其他诱发之因，他的二重身（Double）——你当然明白我指的是什么——他的以太的‘欲望之身’，或有些人所称的星光体（astral body）——也就是种种情感、激情与欲望所寄居的那一部分——如果我说，这一部分出于某种体质上的缘故，与他肉身的机体结合得松弛，那么便完全可能不时地发生一次投射——”
 
 ===Original===
 Sangree came aft with a sudden rush, his face aflame, but whether with wind or sun, or with what he had heard, I cannot say. In my surprise I let the tiller slip and the cutter gave a great plunge as she came sharply into the wind and flung us all together in a heap on the bottom. Sangree said nothing, but while he scrambled up and made the jib sheet fast my companion found a moment to add to his unfinished sentence the words, too low for any ear but mine—
@@ -7461,9 +7460,9 @@ We righted the boat and laughed, and then Sangree produced the map and explained
 ===Chinese===
 桑格里忽然一阵风似的冲到船尾来，脸通红，可那是风吹的、日头晒的，还是他听见了什么，我说不准。我一惊之下松了舵柄，帆船猛地一栽，船头陡然迎风一转，把我们三个人一齐摔成一堆、跌在船底。桑格里什么也没说，可他一边爬起来一边系紧前帆索的当儿，我的同伴却找到机会，把他那没说完的话补完了，声音低得只有我的耳朵听得见——
 
-"然而，他自己完全不知情。"
+“然而，他自己完全不知情。”
 
-我们把船扶正，笑了起来，随后桑格里拿出地图，说明我们到底在哪儿。远远的地平线上，隔着一片开阔的水面，躺着一簇蓝色的岛屿，我们那月牙形的家便在其中，还有潟湖里安全的泊位。这样的风，一个钟头便能舒舒服服地到那儿；寂静医生和桑格里攀谈起来时，我便坐着，琢磨着方才灌进我脑子里那些关于"二重身"的奇怪暗示——当它暂时与肉身分离时，可能呈现什么样的形态。
+我们把船扶正，笑了起来，随后桑格里拿出地图，说明我们到底在哪儿。远远的地平线上，隔着一片开阔的水面，躺着一簇蓝色的岛屿，我们那月牙形的家便在其中，还有潟湖里安全的泊位。这样的风，一个钟头便能舒舒服服地到那儿；寂静医生和桑格里攀谈起来时，我便坐着，琢磨着方才灌进我脑子里那些关于“二重身”的奇怪暗示——当它暂时与肉身分离时，可能呈现什么样的形态。
 
 ===Original===
 The whole way home these two chatted, and John Silence was as gentle and sympathetic as a woman. I did not hear much of their talk, for the wind grew occasionally to the force of a hurricane and the sails and tiller absorbed my attention; but I could see that Sangree was pleased and happy, and was pouring out intimate revelations to his companion in the way that most people did—when John Silence wished them to do so.
@@ -7475,7 +7474,7 @@ And half an hour before sunset we raced through the narrow opening of the lagoon
 ===Chinese===
 回家的整一路上这俩人都在聊天，约翰·寂静温和而富于同情，像个女人。他们的话我没听进去多少，因为风偶尔大得近乎飓风，帆和舵柄占去了我全部的注意；但我看得出桑格里又高兴又快活，正把心里隐秘的话一股脑儿地向他的同伴倾吐——大多数人在约翰·寂静愿意他们这么做的时候，都是这样。
 
-可就在我全神贯注于风和帆的时候，忽然之间，桑格里那番关于那畜生的话的真正含义，以其全部的分量在我心里轰地亮了起来。因为他承认他知道那畜生在痛苦中、饿坏了，这其实不折不扣地是他更深一层自我的泄露。这无异于一种忏悔。他说的是他确切知道的事，是一件不容置疑、不容争辩的事，是一件与他自身直接相关的事。"可怜的、饿坏了的畜生"——他是用"脱口而出"的话这样称呼它的，丝毫看不出一点要掩饰或搪塞的意思。他是凭本能说的——发自内心地说——仿佛说的是他自己。
+可就在我全神贯注于风和帆的时候，忽然之间，桑格里那番关于那畜生的话的真正含义，以其全部的分量在我心里轰地亮了起来。因为他承认他知道那畜生在痛苦中、饿坏了，这其实不折不扣地是他更深一层自我的泄露。这无异于一种忏悔。他说的是他确切知道的事，是一件不容置疑、不容争辩的事，是一件与他自身直接相关的事。“可怜的、饿坏了的畜生”——他是用“脱口而出”的话这样称呼它的，丝毫看不出一点要掩饰或搪塞的意思。他是凭本能说的——发自内心地说——仿佛说的是他自己。
 
 日落前半个钟头，我们飞驰着穿过潟湖窄窄的入口，看见炊火做饭的烟在树间东飘西荡，还有琼和副水手长跑到泊船的码头来迎我们的身影。
 
@@ -7521,7 +7520,7 @@ The wind had gone down with the sun and an unusual warmth lay over the island th
 ===Chinese===
 那天傍晚营地里弥漫着一种不安的情绪，我们谁也没有像往常那样饭后还围着火流连。桑格里和我忙着为我们的客人缝补那顶破帐篷、找沉甸甸的石头来压绳索，因为寂静医生执意要把它搭在岛脊的最高处，恰是石头最多、没有土可以钉地钉的地方。而且那地方位于男帐篷和女帐篷的正中间，自然，也最能俯瞰全营地的全景。
 
-"这样，要是你的狗来了，"他简单地说，"它打这儿经过时，我也许就能逮住它。"
+“这样，要是你的狗来了，”他简单地说，“它打这儿经过时，我也许就能逮住它。”
 
 风随太阳一同落了，一种不寻常的闷热笼罩着全岛，使睡意变得沉甸甸的，早上我们集合吃一顿迟了的早饭时，都在揉眼睛、打哈欠。清凉的北风已让位给暖湿的南风——这种风有时会带着雾气和潮气越过波罗的海而来，带来那种令人松弛、产生倦怠与慵懒的感觉。
 
@@ -7541,11 +7540,11 @@ A desire to ask questions was stopped in me by a swift glance from Dr. Silence, 
 
 我刚想开口发问，便被寂静医生飞快的一眼止住了，我忽然模模糊糊地懂得，他们一直在等桑格里走开。这个念头怎么来的我说不清，但这直觉的可靠很快就得到了证明，因为他一动身回帐篷，马洛尼便抬头望着我，低声说起话来。
 
-"你一宿都睡过去了，"他半是耳语。
+“你一宿都睡过去了，”他半是耳语。
 
-"睡过什么了？"我问，忽然因为知道发生了什么可怕的事而一阵激灵。
+“睡过什么了？”我问，忽然因为知道发生了什么可怕的事而一阵激灵。
 
-"我们没叫醒你，怕把整个营地都吵起来，"他接着说，他所谓的营地，我料想是指桑格里。"就在天快亮的时候，那阵尖叫把我吵醒的。"
+“我们没叫醒你，怕把整个营地都吵起来，”他接着说，他所谓的营地，我料想是指桑格里。“就在天快亮的时候，那阵尖叫把我吵醒的。”
 
 ===Original===
 "The dog again?" I asked, with a curious sinking of the heart.
@@ -7561,17 +7560,17 @@ A desire to ask questions was stopped in me by a swift glance from Dr. Silence, 
 "It has been a most merciful escape," Maloney said, his pulpit voice struggling with his emotion. "But, of course, we cannot risk another—we must strike Camp and get away at once—"
 
 ===Chinese===
-"又是那条狗？"我问，心头一种古怪的下沉。
+“又是那条狗？”我问，心头一种古怪的下沉。
 
-"钻进帐篷里来了，"他接着说，激动却压得很低，"在我太太身上乱爬，把她弄醒了。然后她才发现琼在她身边挣扎。老天！那畜生把她的胳膊抓了；整条胳膊都被抓破了，在流血。"
+“钻进帐篷里来了，”他接着说，激动却压得很低，“在我太太身上乱爬，把她弄醒了。然后她才发现琼在她身边挣扎。老天！那畜生把她的胳膊抓了；整条胳膊都被抓破了，在流血。”
 
-"琼受伤了？"我倒抽一口气。
+“琼受伤了？”我倒抽一口气。
 
-"不过是抓伤——这一回，"约翰·寂静插话，头一次开口；"受的惊吓和惊恐比实际的伤更要紧。"
+“不过是抓伤——这一回，”约翰·寂静插话，头一次开口；“受的惊吓和惊恐比实际的伤更要紧。”
 
-"医生在这儿，不是天大的侥幸吗？"马洛尼夫人说，那神情仿佛再也不知安宁为何物了。"我想我们俩都险些没命了。"
+“医生在这儿，不是天大的侥幸吗？”马洛尼夫人说，那神情仿佛再也不知安宁为何物了。“我想我们俩都险些没命了。”
 
-"这真是一次万幸的脱险，"马洛尼说，他那讲道的嗓音在和情感搏斗。"可是，当然，我们不能再冒一次险了——我们必须拔营，立刻离开——"
+“这真是一次万幸的脱险，”马洛尼说，他那讲道的嗓音在和情感搏斗。“可是，当然，我们不能再冒一次险了——我们必须拔营，立刻离开——”
 
 ===Original===
 "Only poor Mr. Sangree must not know what has happened. He is so attached to Joan and would be so terribly upset," added the Bo'sun's Mate distractedly, looking all about in her terror.
@@ -7587,17 +7586,17 @@ A desire to ask questions was stopped in me by a swift glance from Dr. Silence, 
 "Oh, Timothy, does he think it's a devil—?" cried the Bo'sun's Mate in a voice that even the Canadian must have heard.
 
 ===Chinese===
-"只是可怜的桑格里先生千万不能知道出了什么事。他那么喜欢琼，知道了会难过得不得了的，"副水手长心慌意乱地加上一句，惊恐地四下张望。
+“只是可怜的桑格里先生千万不能知道出了什么事。他那么喜欢琼，知道了会难过得不得了的，”副水手长心慌意乱地加上一句，惊恐地四下张望。
 
-"桑格里先生不知道出了事，也许倒是妥当的，"寂静医生以一种平静的权威说，"不过我想，为了所有相关之人的安全，眼下最好还是不要离开这座岛。"他说得极其果断，马洛尼抬起头来，紧跟着他的话。
+“桑格里先生不知道出了事，也许倒是妥当的，”寂静医生以一种平静的权威说，“不过我想，为了所有相关之人的安全，眼下最好还是不要离开这座岛。”他说得极其果断，马洛尼抬起头来，紧跟着他的话。
 
-"如果你们同意再在这里待几天，我毫不怀疑，我们能叫你们那位奇怪的访客停止它的造访，顺便还有机会观察一个极其罕见、极其有趣的现象——"
+“如果你们同意再在这里待几天，我毫不怀疑，我们能叫你们那位奇怪的访客停止它的造访，顺便还有机会观察一个极其罕见、极其有趣的现象——”
 
-"什么！"马洛尼夫人倒抽一口气，"现象？——您的意思是，您知道那是什么？"
+“什么！”马洛尼夫人倒抽一口气，“现象？——您的意思是，您知道那是什么？”
 
-"我十分确信我知道那是什么，"他极低地答道，因为我们听见了桑格里走近的脚步声，"虽然对于处置它的最好办法，我目前还不太确定。但无论如何，仓皇离去是不明智的——"
+“我十分确信我知道那是什么，”他极低地答道，因为我们听见了桑格里走近的脚步声，“虽然对于处置它的最好办法，我目前还不太确定。但无论如何，仓皇离去是不明智的——”
 
-"哎呀，蒂莫西，他是不是觉得那是魔鬼——？"副水手长叫道，声音大得连那加拿大人都必定听得见。
+“哎呀，蒂莫西，他是不是觉得那是魔鬼——？”副水手长叫道，声音大得连那加拿大人都必定听得见。
 
 ===Original===
 "In my opinion," continued John Silence, looking across at me and the clergyman, "it is a case of modern lycanthropy with other complications that may—" He left the sentence unfinished, for Mrs. Maloney got up with a jump and fled to her tent fearful she might hear a worse thing, and at that moment Sangree turned the corner of the stockade and came into view.
@@ -7611,13 +7610,13 @@ But later in the day, while Sangree went off in the canoe to fish the pools near
 For, though the very air was charged with strange emotions, everyone talked quietly and naturally as with a definite desire to counteract unnecessary excitement.
 
 ===Chinese===
-"依我看，"约翰·寂静接着说，目光越过我们望向我和牧师，"这是一桩现代的变狼症（lycanthropy），还伴有别的并发症，可能——"他这句话没说完，因为马洛尼夫人猛地跳起来，逃回了她的帐篷，生怕听见更糟的事，而就在那一刻，桑格里转过栅栏的拐角，走进了视野。
+“依我看，”约翰·寂静接着说，目光越过我们望向我和牧师，“这是一桩现代的变狼症（lycanthropy），还伴有别的并发症，可能——”他这句话没说完，因为马洛尼夫人猛地跳起来，逃回了她的帐篷，生怕听见更糟的事，而就在那一刻，桑格里转过栅栏的拐角，走进了视野。
 
-"我的帐篷门口四周全是脚印，"他兴奋地说，"那畜生夜里又来过了。寂静医生，您真的得亲自来看看。那些印子在苔藓上，就跟雪地里的踪迹一样清楚。"
+“我的帐篷门口四周全是脚印，”他兴奋地说，“那畜生夜里又来过了。寂静医生，您真的得亲自来看看。那些印子在苔藓上，就跟雪地里的踪迹一样清楚。”
 
 可到了那天晚些时候，趁桑格里划着独木舟去大岛附近的水潭钓鱼、琼还裹着绷带在帐篷里歇息的时候，寂静医生把我和那位家庭教师叫到一起，提议到岛那头的花岗岩石板那儿去走走。马洛尼夫人坐在女儿近旁的一截树桩上，起劲地一会儿照料病人、一会儿画画。
 
-"这儿就交给您了，"医生带着一个有意鼓励的微笑说，"什么时候要用我们吃午饭、或别的什么事，扩音筒一叫，总能及时把我们叫回来。"
+“这儿就交给您了，”医生带着一个有意鼓励的微笑说，“什么时候要用我们吃午饭、或别的什么事，扩音筒一叫，总能及时把我们叫回来。”
 
 因为，虽说连空气里都充满了古怪的情绪，每个人说话都又平静又自然，分明是有意要抵消不必要的激动。
 
@@ -7633,13 +7632,13 @@ At the far end we made a little fire and lay round it in the shadow of a big bou
 His words had the effect precisely of a bombshell. Maloney listened as though he had been struck.
 
 ===Chinese===
-"我来守着，"勇敢的副水手长说，"同时我在我的工作里找到慰藉。"她正忙着画那幅从我们到达第二天就开始的速写。"因为，就连一棵树，"她骄傲地补了一句，指着她的小画架，"也是神性的一个象征，这个念头让我觉得安全些。"我们朝那一坨涂鸦瞥了一眼——那与其说是神性的象征，不如说是某种病症的症状——然后便沿着潟湖绕了过去。
+“我来守着，”勇敢的副水手长说，“同时我在我的工作里找到慰藉。”她正忙着画那幅从我们到达第二天就开始的速写。“因为，就连一棵树，”她骄傲地补了一句，指着她的小画架，“也是神性的一个象征，这个念头让我觉得安全些。”我们朝那一坨涂鸦瞥了一眼——那与其说是神性的象征，不如说是某种病症的症状——然后便沿着潟湖绕了过去。
 
 在岛的那一头，我们生了一小堆火，在一块大圆石的阴影里围着躺下。马洛尼忽然停了他的哼唱，转向他的同伴。
 
-"这一切您怎么看？"他突兀地问。
+“这一切您怎么看？”他突兀地问。
 
-"头一件事，"约翰·寂静答道，让自己在岩石上靠得舒舒服服的，"这畜生是出自人的；这是确凿无疑的变狼症。"
+“头一件事，”约翰·寂静答道，让自己在岩石上靠得舒舒服服的，“这畜生是出自人的；这是确凿无疑的变狼症。”
 
 他的话精确地像一颗炸弹。马洛尼听着，仿佛挨了一击。
 
@@ -7665,25 +7664,25 @@ Neither of us found anything to reply.
 "Atavism can hardly explain a roaming animal with teeth and claws and sanguinary instincts," interrupted Maloney with impatience.
 
 ===Chinese===
-"您真把我彻底弄糊涂了，"他说，坐近些，瞪着他。
+“您真把我彻底弄糊涂了，”他说，坐近些，瞪着他。
 
-"也许吧，"对方答道，"不过要是您愿意听我说上片刻，到最后您也许没那么糊涂了——或者更糊涂。那要看您知道多少。让我进一步说：你们都低估了、或者说算错了，这原始的野外生活对你们所有人的影响。"
+“也许吧，”对方答道，“不过要是您愿意听我说上片刻，到最后您也许没那么糊涂了——或者更糊涂。那要看您知道多少。让我进一步说：你们都低估了、或者说算错了，这原始的野外生活对你们所有人的影响。”
 
-"哪方面？"牧师问，有点竖起了毛。
+“哪方面？”牧师问，有点竖起了毛。
 
-"对任何城里人来说，这都是一剂猛药，而对你们中某些人来说，它已经太猛了。你们中有一个，已经变野了。"最后这几个字他说得极重。
+“对任何城里人来说，这都是一剂猛药，而对你们中某些人来说，它已经太猛了。你们中有一个，已经变野了。”最后这几个字他说得极重。
 
-"变野蛮了。"他补了一句，把我们俩挨个看了看。
+“变野蛮了。”他补了一句，把我们俩挨个看了看。
 
 我们俩谁也找不出话来回答。
 
-"说一个人身上的兽性苏醒了，这话并非永远是比喻，"过了一会儿他接着说。
+“说一个人身上的兽性苏醒了，这话并非永远是比喻，”过了一会儿他接着说。
 
-"当然不是！"
+“当然不是！”
 
-"可是在我所说的意义上，它可能有非常字面的、可怖的含义，"寂静医生接着说，"那些谁也没梦见过的——其主人最没梦见过的——古老本能，可能跃出来——"
+“可是在我所说的意义上，它可能有非常字面的、可怖的含义，”寂静医生接着说，“那些谁也没梦见过的——其主人最没梦见过的——古老本能，可能跃出来——”
 
-"返祖，可解释不了一头长着牙和爪、嗜血的、四处游荡的野兽，"马洛尼不耐烦地打断。
+“返祖，可解释不了一头长着牙和爪、嗜血的、四处游荡的野兽，”马洛尼不耐烦地打断。
 
 ===Original===
 "The term is of your own choice," continued the doctor equably, "not mine, and it is a good example of a word that indicates a result while it conceals the process; but the explanation of this beast that haunts your island and attacks your daughter is of far deeper significance than mere atavistic tendencies, or throwing back to animal origin, which I suppose is the thought in your mind."
@@ -7693,9 +7692,9 @@ Neither of us found anything to reply.
 He looked round at me with his jolly red face, and the expression of astonishment and dismay on it would have made me shout with laughter at any other time. Laughter, however, was never farther from my mind than at this moment when I listened to Dr. Silence as he carefully suggested to the clergyman the very explanation that had gradually been forcing itself upon my own mind.
 
 ===Chinese===
-"这个词是您自己选的，"医生不动声色地接着说，"不是我选的，它倒是一个很好的例子，说明一个词标示了结果、却遮蔽了过程；但是，出没于您这座岛、攻击您女儿的那畜生，其解释的意义远比单纯的返祖倾向——或者说比退回到兽的源头，我想您脑子里想的是这个——要深远得多。"
+“这个词是您自己选的，”医生不动声色地接着说，“不是我选的，它倒是一个很好的例子，说明一个词标示了结果、却遮蔽了过程；但是，出没于您这座岛、攻击您女儿的那畜生，其解释的意义远比单纯的返祖倾向——或者说比退回到兽的源头，我想您脑子里想的是这个——要深远得多。”
 
-"您方才说到变狼症，"马洛尼说，一脸茫然，显然急于紧扣明白的事实；"我想我是见过这个词的，可是说真的——真的——它在今天不可能有什么实际的含义了吧，对吗？那些中世纪的迷信总不至于——"
+“您方才说到变狼症，”马洛尼说，一脸茫然，显然急于紧扣明白的事实；“我想我是见过这个词的，可是说真的——真的——它在今天不可能有什么实际的含义了吧，对吗？那些中世纪的迷信总不至于——”
 
 他用那张红扑扑的快活脸庞转向我，脸上那副惊诧与沮丧的神情，换在别的时候准会让我放声大笑。然而，此刻笑声离我的心比任何时候都远——我正听着寂静医生小心翼翼地向这位牧师提出那个解释，而正是那个解释，一直在渐渐地强加到我自己的心上。
 
@@ -7711,15 +7710,15 @@ We all agreed with that at any rate. There was no need to speak of Sangree, or o
 "No doubt," said the other, smiling, "no doubt you have;—that this Double, or fluidic body of a man, as I was saying, has the power under certain conditions of projecting itself and becoming visible to others. Certain training will accomplish this, and certain drugs likewise; illnesses, too, that ravage the body may produce temporarily the result that death produces permanently, and let loose this counterpart of a human being and render it visible to the sight of others.
 
 ===Chinese===
-"中世纪的想法不管怎样夸大了这一观念，对我们眼下已无多大要紧，"他平静地说，"既然我们正面对着一个现代的例子，而它，我以为，从来就是一个深刻的事实。眼下，让我们先不提任何具体的人名，来考虑几种可能性。"
+“中世纪的想法不管怎样夸大了这一观念，对我们眼下已无多大要紧，”他平静地说，“既然我们正面对着一个现代的例子，而它，我以为，从来就是一个深刻的事实。眼下，让我们先不提任何具体的人名，来考虑几种可能性。”
 
 至少这一点我们大家都同意。在知道得多一点之前，没有必要提桑格里，或别的什么人。
 
-"这桩极其离奇的案子里，最根本的事实，"他接着说，"是一个人的'二重身'——"
+“这桩极其离奇的案子里，最根本的事实，”他接着说，“是一个人的‘二重身’——”
 
-"您是指星光体？那个我当然听说过，"马洛尼带着一声胜利的鼻息插嘴。
+“您是指星光体？那个我当然听说过，”马洛尼带着一声胜利的鼻息插嘴。
 
-"无疑，"对方微笑着说，"无疑您听说过；——这个二重身，或者说一个人的流质身体，正如我方才所说，在某些条件下有能力自行投射出去、为他人所见。某些训练可以做到这一点，某些药物同样可以；某些把身体折磨得够呛的疾病，也可能暂时地产生死亡所永久产生的那种结果，把这个人的对应体释放出来，使它能为他人的视力所见。
+“无疑，”对方微笑着说，“无疑您听说过；——这个二重身，或者说一个人的流质身体，正如我方才所说，在某些条件下有能力自行投射出去、为他人所见。某些训练可以做到这一点，某些药物同样可以；某些把身体折磨得够呛的疾病，也可能暂时地产生死亡所永久产生的那种结果，把这个人的对应体释放出来，使它能为他人的视力所见。
 
 ===Original===
 "Everyone, of course, knows this more or less today; but it is not so generally known, and probably believed by none who have not witnessed it, that this fluidic body can, under certain conditions, assume other forms than human, and that such other forms may be determined by the dominating thought and wish of the owner. For this Double, or astral body as you call it, is really the seat of the passions, emotions and desires in the psychical economy. It is the Passion Body; and, in projecting itself, it can often assume a form that gives expression to the overmastering desire that moulds it; for it is composed of such tenuous matter that it lends itself readily to the moulding by thought and wish."
@@ -7729,11 +7728,11 @@ We all agreed with that at any rate. There was no need to speak of Sangree, or o
 "And there are some persons so constituted," the doctor went on with increasing seriousness, "that the fluid body in them is but loosely associated with the physical, persons of poor health as a rule, yet often of strong desires and passions; and in these persons it is easy for the Double to dissociate itself during deep sleep from their system, and, driven forth by some consuming desire, to assume an animal form and seek the fulfilment of that desire."
 
 ===Chinese===
-"这一点，当然，今天多少人人都知道；可是并不那么广为人知——而且恐怕没有亲眼见过的人没有一个会相信——的是：这个流质身体在某些条件下，可以呈现人形以外的别的形态，而这些别的形态，可以由其主人的主导思想和愿望所决定。因为这个二重身，或你所说的星光体，在心灵的结构里，其实正是激情、情感与欲望的所在。它是'情欲之身'；而在它投射出去的时候，它往往能呈现一种形态，来表达那塑造它的、压倒一切的欲望；因为它是由如此稀薄的物质构成的，以至于它很容易任凭思想和愿望来塑造。"
+“这一点，当然，今天多少人人都知道；可是并不那么广为人知——而且恐怕没有亲眼见过的人没有一个会相信——的是：这个流质身体在某些条件下，可以呈现人形以外的别的形态，而这些别的形态，可以由其主人的主导思想和愿望所决定。因为这个二重身，或你所说的星光体，在心灵的结构里，其实正是激情、情感与欲望的所在。它是‘情欲之身’；而在它投射出去的时候，它往往能呈现一种形态，来表达那塑造它的、压倒一切的欲望；因为它是由如此稀薄的物质构成的，以至于它很容易任凭思想和愿望来塑造。”
 
-"我完全听得懂，"马洛尼说，那神情仿佛他宁可到别处去劈柴唱歌。
+“我完全听得懂，”马洛尼说，那神情仿佛他宁可到别处去劈柴唱歌。
 
-"而且有一些体质特殊的人，"医生愈发严肃地接着说，"他们身上的流质身体与肉身的结合颇为松弛，这些人通常身体不好，却往往有着强烈的欲望和激情；而在这些人身上，二重身在沉睡时很容易从他们的机体里分离出去，被某种吞噬人的欲望驱赶出来，化成兽形，去寻求那欲望的满足。"
+“而且有一些体质特殊的人，”医生愈发严肃地接着说，“他们身上的流质身体与肉身的结合颇为松弛，这些人通常身体不好，却往往有着强烈的欲望和激情；而在这些人身上，二重身在沉睡时很容易从他们的机体里分离出去，被某种吞噬人的欲望驱赶出来，化成兽形，去寻求那欲望的满足。”
 
 ===Original===
 There, in broad daylight, I saw Maloney deliberately creep closer to the fire and heap the wood on. We gathered in to the heat, and to each other, and listened to Dr. Silence's voice as it mingled with the swish and whirr of the wind about us, and the falling of the little waves.
@@ -7745,9 +7744,9 @@ There, in broad daylight, I saw Maloney deliberately creep closer to the fire an
 ===Chinese===
 就在光天化日之下，我看见马洛尼故意地朝火堆挪近了些，往上面添了柴。我们朝着热气、也朝着彼此凑拢来，听着寂静医生的声音和我们周围风的嗖嗖声、呼呼声，以及小浪拍岸的声音交织在一起。
 
-"比方说，举个具体的例子，"他重新开口；"假设某个年轻人，有着我所说的那种纤弱体质，对一位年轻女子生出了压倒一切的爱慕，却又察觉这爱慕并不受欢迎，而且他有足够的男子气概去压抑它外在的表现。在这种情况下，假设他的二重身容易被投射出去，那么他在白天对他爱情的压抑，反而会加重他在沉睡中摆脱意志控制时那欲望的强烈程度，于是他的流质身体便可能以怪诞或兽的形态涌出，实实在在地为他人所见。而且，如果他的忠诚如犬一般忠贞，其下却暗藏着炽烈激情的烈火，那么它完全可能呈现为一个仿佛半犬半狼的生灵的形态——"
+“比方说，举个具体的例子，”他重新开口；“假设某个年轻人，有着我所说的那种纤弱体质，对一位年轻女子生出了压倒一切的爱慕，却又察觉这爱慕并不受欢迎，而且他有足够的男子气概去压抑它外在的表现。在这种情况下，假设他的二重身容易被投射出去，那么他在白天对他爱情的压抑，反而会加重他在沉睡中摆脱意志控制时那欲望的强烈程度，于是他的流质身体便可能以怪诞或兽的形态涌出，实实在在地为他人所见。而且，如果他的忠诚如犬一般忠贞，其下却暗藏着炽烈激情的烈火，那么它完全可能呈现为一个仿佛半犬半狼的生灵的形态——”
 
-"您的意思是狼人？"马洛尼叫道，听着听着，脸白到了嘴唇。
+“您的意思是狼人？”马洛尼叫道，听着听着，脸白到了嘴唇。
 
 ===Original===
 John Silence held up a restraining hand. "A werewolf," he said, "is a true psychical fact of profound significance, however absurdly it may have been exaggerated by the imaginations of a superstitious peasantry in the days of unenlightenment, for a werewolf is nothing but the savage, and possibly sanguinary, instincts of a passionate man scouring the world in his fluidic body, his passion body, his body of desire. As in the case at hand, he may not know it—"
@@ -7757,11 +7756,11 @@ John Silence held up a restraining hand. "A werewolf," he said, "is a true psych
 "—It is hardly ever deliberate. It is the desires released in sleep from the control of the will finding a vent. In all savage races it has been recognised and dreaded, this phenomenon styled 'Wehr Wolf,' but today it is rare. And it is becoming rarer still, for the world grows tame and civilised, emotions have become refined, desires lukewarm, and few men have savagery enough left in them to generate impulses of such intense force, and certainly not to project them in animal form."
 
 ===Chinese===
-约翰·寂静举起一只制止的手。"狼人，"他说，"是一个有着深刻含义的、真实的通灵事实，无论它在蒙昧时代被迷信的乡民的想象如何荒唐地夸大了；因为狼人，不过是一个充满激情的人，以其流质之身、其情欲之身、其欲望之身，将他那些野蛮的、可能嗜血的本能放出去在世界里巡行。正如眼前的案子，他自己也许并不知道——"
+约翰·寂静举起一只制止的手。“狼人，”他说，“是一个有着深刻含义的、真实的通灵事实，无论它在蒙昧时代被迷信的乡民的想象如何荒唐地夸大了；因为狼人，不过是一个充满激情的人，以其流质之身、其情欲之身、其欲望之身，将他那些野蛮的、可能嗜血的本能放出去在世界里巡行。正如眼前的案子，他自己也许并不知道——”
 
-"那么，这不一定是故意的？"马洛尼赶紧插嘴，带着如释重负。
+“那么，这不一定是故意的？”马洛尼赶紧插嘴，带着如释重负。
 
-"——几乎从来不是故意的。那是欲望在睡眠中摆脱了意志的控制之后，找到了一个出口。在一切野蛮的种族里，这种被称为'维尔狼（Wehr Wolf）'的现象都已被认识、被畏惧，但在今天已经很罕见了。而且还在变得更加罕见，因为世界变得驯顺而文明，情感已被磨得精致，欲望变得温吞，没有几个人身上还留有足够的野性，能生出这般强烈力度的冲动，更不用说把它们投射成兽形了。"
+“——几乎从来不是故意的。那是欲望在睡眠中摆脱了意志的控制之后，找到了一个出口。在一切野蛮的种族里，这种被称为‘维尔狼（Wehr Wolf）’的现象都已被认识、被畏惧，但在今天已经很罕见了。而且还在变得更加罕见，因为世界变得驯顺而文明，情感已被磨得精致，欲望变得温吞，没有几个人身上还留有足够的野性，能生出这般强烈力度的冲动，更不用说把它们投射成兽形了。”
 
 ===Original===
 "By Gad!" exclaimed the clergyman breathlessly, and with increasing excitement, "then I feel I must tell you—what has been given to me in confidence—that Sangree has in him an admixture of savage blood—of Red Indian ancestry—"
@@ -7777,17 +7776,17 @@ He looked hard at Timothy Maloney, and the clergyman looked hard at him.
 "The wild life such as you lead here on this island, for instance, might quickly awaken his savage instincts—his buried instincts—and with profoundly disquieting results."
 
 ===Chinese===
-"老天！"牧师气喘吁吁地、越来越激动地叫道，"那么我觉得我必须告诉您——一件别人私下告诉我的事——桑格里身上有一股野蛮的血统——有红皮肤印第安人的祖源——"
+“老天！”牧师气喘吁吁地、越来越激动地叫道，“那么我觉得我必须告诉您——一件别人私下告诉我的事——桑格里身上有一股野蛮的血统——有红皮肤印第安人的祖源——”
 
-"我们还是坚持方才所假设的那个人的情形吧，"医生平静地止住他，"让我们设想，他身上确实有这一股野蛮的血统；而且，他对自身那可怕的身体与心灵的缺陷全然不知；他又忽然发现自己正和心上人一起过着原始的生活；结果是，他血液里那股未驯的野人的血统——"
+“我们还是坚持方才所假设的那个人的情形吧，”医生平静地止住他，“让我们设想，他身上确实有这一股野蛮的血统；而且，他对自身那可怕的身体与心灵的缺陷全然不知；他又忽然发现自己正和心上人一起过着原始的生活；结果是，他血液里那股未驯的野人的血统——”
 
-"比方说，红皮肤印第安人，"马洛尼接话。
+“比方说，红皮肤印第安人，”马洛尼接话。
 
-"红皮肤印第安人，完全正确，"医生赞同；"我说，结果是，他身上这股野性的血统被唤醒，跃入了火热的生命。那又如何呢？"
+“红皮肤印第安人，完全正确，”医生赞同；“我说，结果是，他身上这股野性的血统被唤醒，跃入了火热的生命。那又如何呢？”
 
 他紧紧地盯着蒂莫西·马洛尼，牧师也紧紧地盯着他。
 
-"比方说，你们在这座岛上过的这种野外生活，可能很快就会唤醒他的野性本能——那些被埋藏的本能——而且带来极其令人不安的后果。"
+“比方说，你们在这座岛上过的这种野外生活，可能很快就会唤醒他的野性本能——那些被埋藏的本能——而且带来极其令人不安的后果。”
 
 ===Original===
 "You mean his Subtle Body, as you call it, might issue forth automatically in deep sleep and seek the object of its desire?" I said, coming to Maloney's aid, who was finding it more and more difficult to get words.
@@ -7803,17 +7802,17 @@ He paused a moment and looked into Maloney's eyes.
 "To bathe in the very heart's blood of the one desired," he added with grave emphasis.
 
 ===Chinese===
-"您的意思是，他的微妙之身——您是这么叫的——可能在沉睡中自动地涌出来，去寻觅它欲望的对象？"我说，前来给马洛尼解围，他越来越找不到话说了。
+“您的意思是，他的微妙之身——您是这么叫的——可能在沉睡中自动地涌出来，去寻觅它欲望的对象？”我说，前来给马洛尼解围，他越来越找不到话说了。
 
-"一点不错；——然而那人的欲望却始终毫无恶意——在一切意义上都是纯洁而健全的——"
+“一点不错；——然而那人的欲望却始终毫无恶意——在一切意义上都是纯洁而健全的——”
 
-"啊！"我听见牧师倒抽一口气。
+“啊！”我听见牧师倒抽一口气。
 
-"我是说，那情人渴望合一的欲望撒了野、变得蛮横，以原始的、未驯的方式挣脱出来，"医生接着说，竭力向一个被常规的思想和知识所局限的心智讲清楚自己；"因为要知道，那占有的欲望，是很容易变得咄咄逼人的，而它一旦寄寓在这充当其载体的、兽形的微妙之身里，便会出去撕裂一切阻碍之物，直抵那被爱之人的心脏、攫住它。说到底，这无非是合一的渴求，正如我方才所说——那种辉煌的、完全洁净的、渴望将自己彻底融入对方的欲望——"
+“我是说，那情人渴望合一的欲望撒了野、变得蛮横，以原始的、未驯的方式挣脱出来，”医生接着说，竭力向一个被常规的思想和知识所局限的心智讲清楚自己；“因为要知道，那占有的欲望，是很容易变得咄咄逼人的，而它一旦寄寓在这充当其载体的、兽形的微妙之身里，便会出去撕裂一切阻碍之物，直抵那被爱之人的心脏、攫住它。说到底，这无非是合一的渴求，正如我方才所说——那种辉煌的、完全洁净的、渴望将自己彻底融入对方的欲望——”
 
 他停了一下，望进马洛尼的眼睛。
 
-"在所爱之人的心血里沐浴。"他带着郑重的强调补了一句。
+“在所爱之人的心血里沐浴。”他带着郑重的强调补了一句。
 
 ===Original===
 The fire spurted and crackled and made me start, but Maloney found relief in a genuine shudder, and I saw him turn his head and look about him from the sea to the trees. The wind dropped just at that moment and the doctor's words rang sharply through the stillness.
@@ -7831,15 +7830,15 @@ Maloney sat up and found his tongue.
 ===Chinese===
 火苗蹿起来、噼啪作响，吓了我一跳，可马洛尼却在一次由衷的战栗里找到了解脱，我看见他转过头，从大海到树木地四下张望。风恰在那一刻停了，医生的话在寂静里分外地响。
 
-"那么它甚至会杀人？"过了一会儿，牧师以一种压低的嗓音结结巴巴地问，还勉强笑了一声作为抗议，那笑声听着十分骇人。
+“那么它甚至会杀人？”过了一会儿，牧师以一种压低的嗓音结结巴巴地问，还勉强笑了一声作为抗议，那笑声听着十分骇人。
 
-"在万不得已的时候，它可能会杀人。"寂静医生重复道。随后，又停了片刻——他显然在斟酌该给他的听众多少、是多是少——他接着说："而如果那二重身没能回到它的肉身里去，那肉身醒来便会是个白痴——一个傻子——又或许永远也醒不过来。"
+“在万不得已的时候，它可能会杀人。”寂静医生重复道。随后，又停了片刻——他显然在斟酌该给他的听众多少、是多是少——他接着说：“而如果那二重身没能回到它的肉身里去，那肉身醒来便会是个白痴——一个傻子——又或许永远也醒不过来。”
 
 马洛尼坐直了身子，找回了舌头。
 
-"您的意思是，如果这流质的兽形之物，或无论它是什么，被阻止了、回不去，那个人就可能再也醒不过来？"他声音发抖地问。
+“您的意思是，如果这流质的兽形之物，或无论它是什么，被阻止了、回不去，那个人就可能再也醒不过来？”他声音发抖地问。
 
-"他可能就死了。"对方平静地答。一种确凿的震撼之感在我们周围的空气里颤动。
+“他可能就死了。”对方平静地答。一种确凿的震撼之感在我们周围的空气里颤动。
 
 ===Original===
 "Then isn't that the best way to cure the fool—the brute—?" thundered the clergyman, half rising to his feet.
@@ -7851,13 +7850,13 @@ Maloney collapsed visibly, and I gathered the wood over the fire and coaxed up a
 "The greater part of the man's life—of his vital forces—goes out with this Double," Dr. Silence resumed, after a moment's consideration, "and a considerable portion of the actual material of his physical body. So the physical body that remains behind is depleted, not only of force, but of matter. You would see it small, shrunken, dropped together, just like the body of a materialising medium at a séance. Moreover, any mark or injury inflicted upon this Double will be found exactly reproduced by the phenomenon of repercussion upon the shrunken physical body lying in its trance—"
 
 ===Chinese===
-"那么，治那蠢货——那畜生——这不正是最好的法子吗？"牧师吼道，半直起身子来。
+“那么，治那蠢货——那畜生——这不正是最好的法子吗？”牧师吼道，半直起身子来。
 
-"那无疑是一种轻而易举、又无从查究的谋杀。"是那严厉的回答，说得平静得仿佛在议论天气。
+“那无疑是一种轻而易举、又无从查究的谋杀。”是那严厉的回答，说得平静得仿佛在议论天气。
 
 马洛尼肉眼可见地垮了下去，我把火上的柴收拢了收拢，哄出一团旺火来。
 
-"这人的生命的大部分——他的生气的大部分——都随这二重身出去了，"寂静医生想了一想之后接着说，"还有他肉身相当一部分实实在在的物质。所以留在后面的那个肉身，不仅被抽去了气力，也被抽去了物质。你会看到它变小、萎缩、耷拉下去，正如降神会上一个显形媒介的身体。而且，任何施加在这二重身上的印记或伤害，都会通过'反噬'的现象，精确无误地复现在那躺在昏迷中的、萎缩的肉身上——"
+“这人的生命的大部分——他的生气的大部分——都随这二重身出去了，”寂静医生想了一想之后接着说，“还有他肉身相当一部分实实在在的物质。所以留在后面的那个肉身，不仅被抽去了气力，也被抽去了物质。你会看到它变小、萎缩、耷拉下去，正如降神会上一个显形媒介的身体。而且，任何施加在这二重身上的印记或伤害，都会通过‘反噬’的现象，精确无误地复现在那躺在昏迷中的、萎缩的肉身上——”
 
 ===Original===
 "An injury inflicted upon the one you say would be reproduced also on the other?" repeated Maloney, his excitement growing again.
@@ -7871,15 +7870,15 @@ Maloney collapsed visibly, and I gathered the wood over the fire and coaxed up a
 "Has sufficient material drawn from the depleted body to produce physical results? Certainly!" the doctor took him up. "Although to explain at this moment such problems as the passage of matter through matter would be as difficult as to explain how the thought of a mother can actually break the bones of the child unborn."
 
 ===Chinese===
-"您是说，施加在这一个身上的伤害，也会复现在另一个身上？"马洛尼重复道，他的激动又涨了上来。
+“您是说，施加在这一个身上的伤害，也会复现在另一个身上？”马洛尼重复道，他的激动又涨了上来。
 
-"毫无疑问，"对方平静地答；"因为肉身与二重身之间，自始至终存在着一条绵延不断的联系——一条物质的联系，虽然是极其稀薄的、可能是以太的物质。那伤口，可以说，从一个*旅行*到另一个，而这条联系一旦断裂，结果便是死亡。"
+“毫无疑问，”对方平静地答；“因为肉身与二重身之间，自始至终存在着一条绵延不断的联系——一条物质的联系，虽然是极其稀薄的、可能是以太的物质。那伤口，可以说，从一个*旅行*到另一个，而这条联系一旦断裂，结果便是死亡。”
 
-"死亡，"马洛尼自言自语地重复，"死亡！"他焦急地望着我们的脸，心思显然开始清明起来。
+“死亡，”马洛尼自言自语地重复，“死亡！”他焦急地望着我们的脸，心思显然开始清明起来。
 
-"那这种实实在在的固体性呢？"全场停顿了一阵之后，过了一会儿他问；"这种撕裂帐篷和皮肉；这种嚎叫，还有爪印？您的意思是，那二重身——？"
+“那这种实实在在的固体性呢？”全场停顿了一阵之后，过了一会儿他问；“这种撕裂帐篷和皮肉；这种嚎叫，还有爪印？您的意思是，那二重身——？”
 
-"从那被抽空的肉身上汲取了足够的物质，能产生实实在在的物质效果？当然！"医生接过话头。"虽然此刻要去解释诸如'物质穿过物质'这类难题，就跟要解释一个母亲的念头如何能实实在在地折断未出生的孩子的骨头一样困难。"
+“从那被抽空的肉身上汲取了足够的物质，能产生实实在在的物质效果？当然！”医生接过话头。“虽然此刻要去解释诸如‘物质穿过物质’这类难题，就跟要解释一个母亲的念头如何能实实在在地折断未出生的孩子的骨头一样困难。”
 
 ===Original===
 Dr. Silence pointed out to sea, and Maloney, looking wildly about him, turned with a violent start. I saw a canoe, with Sangree in the stern-seat, slowly coming into view round the farther point. His hat was off, and his tanned face for the first time appeared to me—to us all, I think—as though it were the face of someone else. He looked like a wild man. Then he stood up in the canoe to make a cast with the rod, and he looked for all the world like an Indian. I recalled the expression of his face as I had seen it once or twice, notably on that occasion of the evening prayer, and an involuntary shudder ran down my spine.
@@ -7905,15 +7904,15 @@ He stopped abruptly, and the eyes of the two men met in a single glance of compr
 
 有一阵子，我们谁也没说一个字。
 
-"那治法呢？"马洛尼终于大着胆子问。
+“那治法呢？”马洛尼终于大着胆子问。
 
-"不是去扑灭这股野蛮的力量，"寂静医生答道，"而是把它引得更好些，给它别的出路。这就是所有这类积蓄之力的问题的解答，因为这股力量是有用之物的原料，应当增加它、珍惜它，而不是用死亡把它和肉身分开，而是把它提升到更高的渠道里去。最好、最快的治法，"他接着说，说得很温柔，一只手搭在牧师的胳膊上，"就是把它引向它的对象，只要那个对象不是不可更改地敌对——让它找到一个安息之处，在那里——"
+“不是去扑灭这股野蛮的力量，”寂静医生答道，“而是把它引得更好些，给它别的出路。这就是所有这类积蓄之力的问题的解答，因为这股力量是有用之物的原料，应当增加它、珍惜它，而不是用死亡把它和肉身分开，而是把它提升到更高的渠道里去。最好、最快的治法，”他接着说，说得很温柔，一只手搭在牧师的胳膊上，“就是把它引向它的对象，只要那个对象不是不可更改地敌对——让它找到一个安息之处，在那里——”
 
 他陡然打住，两人的目光在一瞥的领悟中相遇。
 
-"琼？"马洛尼压低声音叫道。
+“琼？”马洛尼压低声音叫道。
 
-"琼！"约翰·寂静答。
+“琼！”约翰·寂静答。
 
 ---
 
@@ -7957,11 +7956,11 @@ Dr. Silence leaned forward, opened the lantern and blew the light out. "Speak lo
 ===Chinese===
 他在我那块防潮布的一角坐下，我把毯子推过去，让他盖住腿。他把帐篷的门帘拉到身后，安顿下来，可他刚安顿好，帆布便又抖了第二下，马洛尼跌跌撞撞地钻了进来。
 
-"坐在黑灯瞎火里？"他不大自在地说，把脑袋探进来，把灯挂在脊杆的钉子上。"我就是进来抽口烟。我想——"
+“坐在黑灯瞎火里？”他不大自在地说，把脑袋探进来，把灯挂在脊杆的钉子上。“我就是进来抽口烟。我想——”
 
 他扫了一眼，撞上寂静医生的目光，便止住了。他把烟斗塞回口袋，开始轻轻地哼起来——哼的是一支说不上名目的调子，那种压在嗓子底下的哼哼，我再熟悉不过、而且已经变得十分讨厌了。
 
-寂静医生探过身去，打开灯罩，一口把灯吹灭了。"说话小声点，"他说，"也别划火柴。留意营地周围的声响和动静，随时准备跟着我走。"光线还够让我们轻易地分辨出彼此的脸，我看见马洛尼又匆忙地朝我们俩瞥了一眼。
+寂静医生探过身去，打开灯罩，一口把灯吹灭了。“说话小声点，”他说，“也别划火柴。留意营地周围的声响和动静，随时准备跟着我走。”光线还够让我们轻易地分辨出彼此的脸，我看见马洛尼又匆忙地朝我们俩瞥了一眼。
 
 ===Original===
 "Is the Camp asleep?" the doctor asked presently, whispering.
@@ -7977,17 +7976,17 @@ I cannot say what it was in this commonplace exchange of remarks that thrilled. 
 "Report to me," repeated John Silence once again, "the least sound, and do nothing precipitately."
 
 ===Chinese===
-"营地都睡了吗？"过了一会儿，医生低声问。
+“营地都睡了吗？”过了一会儿，医生低声问。
 
-"桑格里睡了，"牧师以同样低的声音答。"女人们我不敢打包票；我想她们还坐着呢。"
+“桑格里睡了，”牧师以同样低的声音答。“女人们我不敢打包票；我想她们还坐着呢。”
 
-"那是最好不过。"随后他又加了一句："我希望雾能薄一点，让月光透进来；待会儿——我们也许用得着。"
+“那是最好不过。”随后他又加了一句：“我希望雾能薄一点，让月光透进来；待会儿——我们也许用得着。”
 
-"我看这会儿正在散呢，"马洛尼低声回他，"已经到树顶上面去了。"
+“我看这会儿正在散呢，”马洛尼低声回他，“已经到树顶上面去了。”
 
 我说不上这番寻常的对话里有什么叫我激动的。也许是马洛尼对医生的情绪那种迅捷的顺从起了些作用；因为他那迅速的服从，确实给了我颇深的印象。可是即便没有这点微末的证据，也很清楚：每个人都意识到了此番事态的严重，都明白睡觉是不可能的了，值夜是今夜的命令。
 
-"向我报告，"约翰·寂静又重复了一遍，"哪怕最小的声响，也别冒失行事。"
+“向我报告，”约翰·寂静又重复了一遍，“哪怕最小的声响，也别冒失行事。”
 
 ===Original===
 He shifted across to the mouth of the tent and raised the flap, fastening it against the pole so that he could see out. Maloney stopped humming and began to force the breath through his teeth with a kind of faint hissing, treating us to a medley of church hymns and popular songs of the day.
@@ -8007,11 +8006,11 @@ We had sat for something over an hour in this way, and Maloney and I were findin
 
 随后帐篷颤了一下，仿佛有人碰了它。
 
-"起风了，"牧师低语，把门帘尽量拉开。一股又冷又湿的空气涌了进来，让我们打了个寒颤，随之而来的还有大海的声音，头一道浪正沿着海岸轻柔地洗刷过去。
+“起风了，”牧师低语，把门帘尽量拉开。一股又冷又湿的空气涌了进来，让我们打了个寒颤，随之而来的还有大海的声音，头一道浪正沿着海岸轻柔地洗刷过去。
 
-"风转到北边来了，"他补了一句，紧随着他的声音，一声长长的、拖长的低语从全岛升起，那是树木发出的叹息般的回应。"雾这会儿该散一些了。我已经能分辨出海上一条通道了。"
+“风转到北边来了，”他补了一句，紧随着他的声音，一声长长的、拖长的低语从全岛升起，那是树木发出的叹息般的回应。“雾这会儿该散一些了。我已经能分辨出海上一条通道了。”
 
-"嘘！"寂静医生说，因为马洛尼的声音已高过了耳语，我们便又安顿下来，进入了又一段漫长的守望与等待，其间只有我们挪动身子时肩膀偶尔蹭到帆布的声响，以及岛外侧海岸线上越来越响的浪涛声。笼罩一切的，是风扫过树顶时如同一架巨型竖琴般的嗡鸣，还有帐篷上轻轻的叩击声——那是从枝头落下的水滴，发出锐利的叮当声。
+“嘘！”寂静医生说，因为马洛尼的声音已高过了耳语，我们便又安顿下来，进入了又一段漫长的守望与等待，其间只有我们挪动身子时肩膀偶尔蹭到帆布的声响，以及岛外侧海岸线上越来越响的浪涛声。笼罩一切的，是风扫过树顶时如同一架巨型竖琴般的嗡鸣，还有帐篷上轻轻的叩击声——那是从枝头落下的水滴，发出锐利的叮当声。
 
 我们就这样坐了一个多钟头，马洛尼和我越来越难保持清醒，这时寂静医生忽然站起身来，朝外张望。下一分钟他便出去了。
 
@@ -8031,19 +8030,19 @@ Maloney put the book back into his hip-pocket, and peered out of the doorway. "W
 "Just trust him and wait," I said quickly, for the doctor was already on his way back. "Remember, he has the knowledge, and knows what he's about. I've been with him through worse cases than this."
 
 ===Chinese===
-失去了那压倒一切的在场，牧师把脸凑到我眼前。"我不大喜欢这种干等的把戏，"他低语，"可是寂静不让我和别人一起守夜；他说我要是守夜，反倒会妨碍事情发生。"
+失去了那压倒一切的在场，牧师把脸凑到我眼前。“我不大喜欢这种干等的把戏，”他低语，“可是寂静不让我和别人一起守夜；他说我要是守夜，反倒会妨碍事情发生。”
 
-"他懂，"我简短地答。
+“他懂，”我简短地答。
 
-"这世上再没有比这更确定的事了，"他低声回我；"就是他所说的'二重身'那一套，要不然就是圣经里所说的'附身'。可不管是哪一样，都糟透了，我已经把我的温彻斯特步枪在外面上了膛备着了，我还带了这个来。"他把一本袖珍《圣经》捅到我鼻子底下。在他一生中的某段时期，这本圣经曾是他形影不离的伴侣。
+“这世上再没有比这更确定的事了，”他低声回我；“就是他所说的‘二重身’那一套，要不然就是圣经里所说的‘附身’。可不管是哪一样，都糟透了，我已经把我的温彻斯特步枪在外面上了膛备着了，我还带了这个来。”他把一本袖珍《圣经》捅到我鼻子底下。在他一生中的某段时期，这本圣经曾是他形影不离的伴侣。
 
-"一个没用，另一个危险，"我屏着气回答，意识到自己有一股强烈的想笑的冲动，便让他自己去选。"安全在于跟着我们的领头人——"
+“一个没用，另一个危险，”我屏着气回答，意识到自己有一股强烈的想笑的冲动，便让他自己去选。“安全在于跟着我们的领头人——”
 
-"我不是在替自己想，"他尖锐地打断；"只是，今晚琼要是出了什么事，我就先开枪——然后再祷告！"
+“我不是在替自己想，”他尖锐地打断；“只是，今晚琼要是出了什么事，我就先开枪——然后再祷告！”
 
-马洛尼把书塞回臀部的口袋，朝门口外张望。"他这会儿到底在干什么，看在魔鬼的份上，我倒想知道！"他补了一句；"绕着桑格里的帐篷转，还比比画画。他消失在雾里又出现，看着多怪。"
+马洛尼把书塞回臀部的口袋，朝门口外张望。“他这会儿到底在干什么，看在魔鬼的份上，我倒想知道！”他补了一句；“绕着桑格里的帐篷转，还比比画画。他消失在雾里又出现，看着多怪。”
 
-"只管信他、等着，"我赶紧说，因为医生已经在往回走了。"记住，他有这知识，他知道自己在做什么。比这更糟的案子我都跟着他经历过。"
+“只管信他、等着，”我赶紧说，因为医生已经在往回走了。“记住，他有这知识，他知道自己在做什么。比这更糟的案子我都跟着他经历过。”
 
 ===Original===
 Maloney moved back as Dr. Silence darkened the doorway and stooped to enter.
@@ -8057,7 +8056,7 @@ And, meanwhile, the wind came steadily over the sea and opened the mist into lan
 ===Chinese===
 马洛尼往后挪了挪，寂静医生的身影遮暗了门口，他弯腰钻了进来。
 
-"他睡得很沉，"他低语，又在门边坐下。"他处于僵厥的状态，二重身随时可能被释放出来。但我已经采取措施，把它囚在帐篷里了，没有得到我的许可，它出不去。留意动静的迹象。"然后他紧紧地盯着马洛尼。"但不许动粗，不许开枪，记着，马洛尼先生，除非您想弄出一桩谋杀案来。施加在二重身上的任何举动，都会通过反噬作用于肉身。您最好立刻把子弹退出来。"
+“他睡得很沉，”他低语，又在门边坐下。“他处于僵厥的状态，二重身随时可能被释放出来。但我已经采取措施，把它囚在帐篷里了，没有得到我的许可，它出不去。留意动静的迹象。”然后他紧紧地盯着马洛尼。“但不许动粗，不许开枪，记着，马洛尼先生，除非您想弄出一桩谋杀案来。施加在二重身上的任何举动，都会通过反噬作用于肉身。您最好立刻把子弹退出来。”
 
 他的声音很严厉。牧师出去了，我听见他在退步枪弹仓里的子弹。他回来时，坐得比先前离门更近，从那一刻起到我们离开帐篷为止，他的目光一刻也没离开过寂静医生那映在天幕与帆布上的剪影。
 
@@ -8075,11 +8074,11 @@ I craned my head round the corner, but at first the effect of the fog was so con
 ===Chinese===
 想必已过了午夜许久，一声低沉的轰响引起了我的注意；可起初听觉绷得太紧，根本无法准确定位它，我便想象那是远海上大炮的雷鸣，被渐起的风送了过来。随后马洛尼一把抓住我的胳膊、身子前倾，不知怎地就把那真正的关系点破了，下一秒我便意识到，那声音就在几英尺之外。
 
-"桑格里的帐篷。"他用一种又响又惊的耳语叫道。
+“桑格里的帐篷。”他用一种又响又惊的耳语叫道。
 
 我探出头去，绕过帐篷的拐角张望，可起初雾的效果太迷惑人了，每一团在风前飘动的白色，都像一顶在移动的帐篷，过了好几秒我才找到那固定不动的一团。随后我看见它整个都在抖，它的侧面——在绳子所允许的紧绷范围内尽可能拍打着——正是我们听到的那轰响的来源。有什么活物在里头疯狂地乱冲，撞击着绷紧的帆布，那样子让我想到一只大飞蛾在房间的墙壁和天花板上乱撞。帐篷鼓胀着、摇晃着。
 
-"它想出来，老天！"牧师嘟囔着，站起身来，转向那支退了膛的步枪放着的一侧。我也跳起来，几乎不知道自己心里有什么打算，只急于对任何事都做好准备。然而约翰·寂静抢在了我们俩前头，他的身影一闪而过，堵住了帐篷的门口。下一分钟他开口说话时，他的声音里有一种特质，立时把我们的心智带入了平静服从的状态。
+“它想出来，老天！”牧师嘟囔着，站起身来，转向那支退了膛的步枪放着的一侧。我也跳起来，几乎不知道自己心里有什么打算，只急于对任何事都做好准备。然而约翰·寂静抢在了我们俩前头，他的身影一闪而过，堵住了帐篷的门口。下一分钟他开口说话时，他的声音里有一种特质，立时把我们的心智带入了平静服从的状态。
 
 ===Original===
 "First—the women's tent," he said low, looking sharply at Maloney, "and if I need your help, I'll call."
@@ -8093,15 +8092,15 @@ Dr. Silence turned to me. "You heard those footsteps about half an hour ago?" he
 "They were extraordinarily soft—almost the soundless tread of a wild creature. But now, follow me closely," he added, "for we must waste no time if I am to save this poor man from his affliction and lead his werewolf Double to its rest. And, unless I am much mistaken"—he peered at me through the darkness, whispering with the utmost distinctness—"Joan and Sangree are absolutely made for one another. And I think she knows it too—just as well as he does."
 
 ===Chinese===
-"先——去女人们的帐篷，"他低声说，锐利地看了马洛尼一眼，"我要是需要你帮忙，会叫你的。"
+“先——去女人们的帐篷，”他低声说，锐利地看了马洛尼一眼，“我要是需要你帮忙，会叫你的。”
 
 牧师不须第二遍吩咐。他从我身边一钻，转眼便出去了。他显然在强烈的激动下煎熬着。我看着他无声地在湿滑的地面上择路而行，远远地绕开那顶晃动的帐篷，不久便消失在飘浮的雾影之中。
 
-寂静医生转向我。"半小时前那些脚步声，你听见了吗？"他意味深长地问。
+寂静医生转向我。“半小时前那些脚步声，你听见了吗？”他意味深长地问。
 
-"我什么也没听见。"
+“我什么也没听见。”
 
-"那脚步声异乎寻常地轻——几乎是一头野兽那种无声的步伐。可现在，紧跟着我，"他补了一句，"我们要救这个可怜人脱离他的病患、引他那狼人的二重身归于安息，一刻也耽搁不得。而且，除非我大错特错——"他在黑暗中凝视着我，以极清晰的声音低语——"琼和桑格里，简直就是天生的一对。而且我想，她自己也知道这一点——和他知道得一样清楚。"
+“那脚步声异乎寻常地轻——几乎是一头野兽那种无声的步伐。可现在，紧跟着我，”他补了一句，“我们要救这个可怜人脱离他的病患、引他那狼人的二重身归于安息，一刻也耽搁不得。而且，除非我大错特错——”他在黑暗中凝视着我，以极清晰的声音低语——“琼和桑格里，简直就是天生的一对。而且我想，她自己也知道这一点——和他知道得一样清楚。”
 
 ===Original===
 My head swam a little as I listened, but at the same time something cleared in my brain and I saw that he was right. Yet it was all so weird and incredible, so remote from the commonplace facts of life as commonplace people know them; and more than once it flashed upon me that the whole scene—people, words, tents, and all the rest of it—were delusions created by the intense excitement of my own mind somehow, and that suddenly the sea-fog would clear off and the world become normal again.
@@ -8119,7 +8118,7 @@ The doctor moved just ahead of me, quickly and silently; he was making straight 
 
 医生就在我前面，移动得又快又无声；他径直朝那加拿大人的帐篷走去，那帐篷的侧面还在轰响、摇晃，因为那个带着阴森生命的生灵正在里头不耐烦地狂奔乱撞。离门口还有一小段距离，他停住了，举起一只手示意我停下。我们大约在十二英尺开外。
 
-"在我放它出来之前，你要亲眼看看，"他说，"这狼人的真实性是毋庸置疑的。它所由以构成的物质，自然是极其稀薄的，可你有几分透视之力——即便它稠密不到寻常视力所能见的程度，你也会看到一些东西。"
+“在我放它出来之前，你要亲眼看看，”他说，“这狼人的真实性是毋庸置疑的。它所由以构成的物质，自然是极其稀薄的，可你有几分透视之力——即便它稠密不到寻常视力所能见的程度，你也会看到一些东西。”
 
 ===Original===
 He added a little more I could not catch. The fact was that the curiously strong vibrating atmosphere surrounding his person somewhat confused my senses. It was the result, of course, of his intense concentration of mind and forces, and pervaded the entire Camp and all the persons in it. And as I watched the canvas shake and heard it boom and flap I heartily welcomed it. For it was also protective.
@@ -8129,7 +8128,7 @@ At the back of Sangree's tent stood a thin group of pine trees, but in front and
 ===Chinese===
 他又添了几句什么，我没听清。事实上，他身上散发出的那种奇异地强烈、震颤的气场，多少搅乱了我的感官。那自然是他心智与力量极度凝聚的结果，它弥漫了整个营地和营地里所有的人。当我看着帆布摇晃、听着它轰鸣拍打时，我由衷地欢迎它。因为它同时也是保护。
 
-桑格里帐篷的背后立着一小丛松树，但前方和两侧的地面相对开阔。门帘大开着，任何寻常的动物都会毫不费力地出去、跑掉。寂静医生领我走到几英尺之内，显然小心着不超过某个界限，然后弯下腰，示意我也这样做。从他肩头望过去，我看见帐篷内部被雾反射出的鬼魅般的光淡淡照亮了，香脂冷杉枝和毯子上那团模糊的影斑，便是桑格里；而在他身上、在他四周、在他身上上下下，飞着那团黑乎乎的"什么东西"，四条腿，尖尖的口鼻和尖尖的耳朵在帐篷的帆布上映得分明，还有那偶一闪烁的火红的眼睛和白色的獠牙。
+桑格里帐篷的背后立着一小丛松树，但前方和两侧的地面相对开阔。门帘大开着，任何寻常的动物都会毫不费力地出去、跑掉。寂静医生领我走到几英尺之内，显然小心着不超过某个界限，然后弯下腰，示意我也这样做。从他肩头望过去，我看见帐篷内部被雾反射出的鬼魅般的光淡淡照亮了，香脂冷杉枝和毯子上那团模糊的影斑，便是桑格里；而在他身上、在他四周、在他身上上下下，飞着那团黑乎乎的“什么东西”，四条腿，尖尖的口鼻和尖尖的耳朵在帐篷的帆布上映得分明，还有那偶一闪烁的火红的眼睛和白色的獠牙。
 
 ===Original===
 I held my breath and kept utterly still, inwardly and outwardly, for fear, I suppose, that the creature would become conscious of my presence; but the distress I felt went far deeper than the mere sense of personal safety, or the fact of watching something so incredibly active and real. I became keenly aware of the dreadful psychic calamity it involved. The realisation that Sangree lay confined in that narrow space with this species of monstrous projection of himself—that he was wrapped there in the cataleptic sleep, all unconscious that this thing was masquerading with his own life and energies—added a distressing touch of horror to the scene. In all the cases of John Silence—and they were many and often terrible—no other psychic affliction has ever, before or since, impressed me so convincingly with the pathetic impermanence of the human personality, with its fluid nature, and with the alarming possibilities of its transformations.
@@ -8139,7 +8138,7 @@ I held my breath and kept utterly still, inwardly and outwardly, for fear, I sup
 ===Chinese===
 我屏住呼吸，内外都纹丝不动，大概是生怕那畜生察觉到我的存在；可我感到的苦痛，远比单纯的人身安全感、或目睹某样如此不可思议地活跃而真实的东西这一事实来得更深。我敏锐地意识到了它所牵涉的那场可怕的心灵灾祸。意识到桑格里就躺在那狭窄的空间里，与这团他自身怪诞的投射之物共处——意识到他被裹在那僵厥的睡眠里，全然不知这个东西正冒用着他自己的生命和精力在招摇——这给这一幕添上了一层令人难堪的恐怖。在约翰·寂静所有的案子里——那些案子很多，而且往往很可怕——此前或此后，没有任何别的心灵病患，曾如此令我信服地触动我：人格的可怜的无常性、它那流变的本性、以及它种种令人惊骇的蜕变可能。
 
-"来，"我们看了一会儿那畜生拼命想从囚禁它的思想与意志的圈子里逃出去的挣扎之后，他低语道，"来，离远一点，趁我把它放出来。"
+“来，”我们看了一会儿那畜生拼命想从囚禁它的思想与意志的圈子里逃出去的挣扎之后，他低语道，“来，离远一点，趁我把它放出来。”
 
 ===Original===
 We moved back a dozen yards or so. It was like a scene in some impossible play, or in some ghastly and oppressive nightmare from which I should presently awake to find the blankets all heaped up upon my chest.
@@ -8153,7 +8152,7 @@ There, in the doorway, stood an animal, with neck and muzzle thrust forward, its
 ===Chinese===
 我们往后退了十几码。这就像一出不可能的戏里的一幕，或者一场可怖而压抑的噩梦中的一个场景，我过一会儿就该醒来，发现毯子全堆在我胸口上。
 
-凭借一种无疑是心智的、但在我的慌乱与激动中我没能领会的法子，医生达到了他的目的，下一分钟我便听见他压低声音干脆地说："出来了！现在看着！"
+凭借一种无疑是心智的、但在我的慌乱与激动中我没能领会的法子，医生达到了他的目的，下一分钟我便听见他压低声音干脆地说：“出来了！现在看着！”
 
 就在这一刻，海上忽然一阵疾风吹开了雾，天空中开出一道通道，月亮——其效果如舞台石灰光灯般惨白而不自然——在一瞬间的光亮里照到了桑格里帐篷的门上，我察觉到有什么东西从里头的黑暗中朝前移动了，清清楚楚地站在门槛上。同一刻，帐篷停止了颤动，安静了下来。
 
@@ -8179,7 +8178,7 @@ And when I looked again more calmly, I plainly saw that it was indeed the face o
 
 随后，像一口钟穿透浓雾一般，约翰·寂静的声音越过这片心智的混乱之海传过来，把我带回了这一切皆为真实的意识——
 
-"桑格里——在他的二重身里！"
+“桑格里——在他的二重身里！”
 
 等我更平静地再看时，我清清楚楚地看见，那确实是那加拿大人的脸，但他的脸变成了兽，然而在那兽的神情里，又混杂着一种古怪地令人心酸的神色，就像有时候在一只狗那渴望的眼睛里所看见的灵魂一样——一张兽的脸，被一道道鲜明的人的条纹所贯穿。
 
@@ -8197,13 +8196,13 @@ But, when I heard that howling rise to heaven, the breath caught and strangled i
 ===Chinese===
 医生在鼻子底下轻柔地唤他——
 
-"桑格里！桑格里，你这可怜的、受苦的生灵！你认得我吗？你能明白你在你的'欲望之身'里所做的是什么吗？"
+“桑格里！桑格里，你这可怜的、受苦的生灵！你认得我吗？你能明白你在你的‘欲望之身’里所做的是什么吗？”
 
 自它出现以来，那畜生头一次动了。它的耳朵抽动了一下，把身体的重量移到了后腿上。随后，它抬起头和口鼻，朝向天空，张开长长的下颌，发出一声凄凉而悠长的嚎叫。
 
 可是，当我听见那嚎叫升上天空时，呼吸在我喉咙里卡住、哽住了，我的心仿佛漏跳了一拍；因为，那声音虽然完全是兽的，却同时也是完全是人的。可不止于此，那是我常在美国西部诸州听见的呼声——在那里，印第安人仍在战斗、狩猎、挣扎——那是红皮肤人的呼声！
 
-"那印第安的血！"约翰·寂静低语，这时我抓住他的胳膊求支撑；"祖先的呼声。"
+“那印第安的血！”约翰·寂静低语，这时我抓住他的胳膊求支撑；“祖先的呼声。”
 
 ===Original===
 And that poignant, beseeching cry, that broken human voice, mingling with the savage howl of the brute beast, pierced straight to my very heart and touched there something that no music, no voice, passionate or tender, of man, woman or child has ever stirred before or since for one second into life. It echoed away among the fog and the trees and lost itself somewhere out over the hidden sea. And some part of myself—something that was far more than the mere act of intense listening—went out with it, and for several minutes I lost consciousness of my surroundings and felt utterly absorbed in the pain of another stricken fellow-creature.
@@ -8223,13 +8222,13 @@ Far across the island, faintly sounding through the trees and brushwood, came a 
 
 约翰·寂静的声音再一次把我唤回了自己。
 
-"听！"他大声说。"听！"
+“听！”他大声说。“听！”
 
 他的语调重新给了我一道电流。我们并肩站着倾听。
 
 在岛的那一头，远远地透过树木和灌木丛传来一声相似的、应答的呼声。尖细，却奇妙地富有乐感，以一种无法言传的、奇异的野性的甜蜜撼动人心，我们听见它在夜空中升起又落下。
 
-"在潟湖那一边，"寂静医生叫道，但这次用的是全副的、毫不顾忌小心的嗓音。"是琼！她在回应他！"
+“在潟湖那一边，”寂静医生叫道，但这次用的是全副的、毫不顾忌小心的嗓音。“是琼！她在回应他！”
 
 ===Original===
 Again the wonderful cry rose and fell, and that same instant the animal lowered its head, and, muzzle to earth, set off on a swift easy canter that took it off into the mist and out of our sight like a thing of wind and vision.
@@ -8249,7 +8248,7 @@ And twice as we ran we heard the sound of that dismal howling drawing nearer and
 
 凭着在我学徒阶段的此时还常常领会不了的又一种迅捷而不可测的过程，寂静医生重新把那个围绕帐篷和身体的圈子闭合了起来。
 
-"现在它回不来了，直到我允许它。"他说，下一秒便以全速冲进了树林，我紧随其后。我早已领教过我的同伴在密林中快跑的能力，如今又进一步见证了他那几乎能在暗中视物的本事。因为一旦我们离开了帐篷周围的开阔地，树木便仿佛吸尽了所有残存的光，我也明白了据说会在盲人身上发展出来的那种特殊的感觉力——对障碍物的感觉。
+“现在它回不来了，直到我允许它。”他说，下一秒便以全速冲进了树林，我紧随其后。我早已领教过我的同伴在密林中快跑的能力，如今又进一步见证了他那几乎能在暗中视物的本事。因为一旦我们离开了帐篷周围的开阔地，树木便仿佛吸尽了所有残存的光，我也明白了据说会在盲人身上发展出来的那种特殊的感觉力——对障碍物的感觉。
 
 我们跑的时候，有两次听见那凄凉的嚎叫声越来越近、越来越近那从岛的尽头传来的、应答的微弱呼声——我们正朝那里赶去。
 
@@ -8273,11 +8272,11 @@ I made an impulsive forward movement, but Dr. Silence instantly dragged me back.
 
 我冲动地要上前，可寂静医生立时把我拽了回来。
 
-"不，"他叫道，"别弄醒她！"
+“不，”他叫道，“别弄醒她！”
 
-"你什么意思？"我出声答，在他手里挣扎。
+“你什么意思？”我出声答，在他手里挣扎。
 
-"她在睡觉。是梦游。这惊吓可能永久地伤害她。"
+“她在睡觉。是梦游。这惊吓可能永久地伤害她。”
 
 ===Original===
 I turned and peered closely into his face. He was absolutely calm. I began to understand a little more, catching, I suppose, something of his strong thinking.
@@ -8297,17 +8296,17 @@ John Silence smiled his inscrutable smile. "Profoundly," he answered, "and as si
 ===Chinese===
 我转过身，凑近端详他的脸。他绝对地平静。我开始多懂了一些，大概是感染了他那强有力的思绪的几分吧。
 
-"你的意思是，她在梦游？"
+“你的意思是，她在梦游？”
 
-他点点头。"她正要去见他。从最初起，他一定就一直在吸引着她——不可抗拒地。"
+他点点头。“她正要去见他。从最初起，他一定就一直在吸引着她——不可抗拒地。”
 
-"那撕破的帐篷和受伤的皮肉呢？"
+“那撕破的帐篷和受伤的皮肉呢？”
 
-"当她睡得不够深、没能进入梦游的迷狂时，他便找不到她——他便本能地、全然无邪地去找寻她——其结果，自然是，她醒了、吓坏了——"
+“当她睡得不够深、没能进入梦游的迷狂时，他便找不到她——他便本能地、全然无邪地去找寻她——其结果，自然是，她醒了、吓坏了——”
 
-"那么说，在他们心底深处，他们是相爱的？"我终于问道。
+“那么说，在他们心底深处，他们是相爱的？”我终于问道。
 
-约翰·寂静露出了他那莫测高深的微笑。"深深地，"他答道，"而且像只有原始的灵魂所能爱的那样单纯。只要他们俩都在正常的清醒状态中意识到这一点，他的二重身便会停止这些夜间的出游。他就会被治愈，归于安宁。"
+约翰·寂静露出了他那莫测高深的微笑。“深深地，”他答道，“而且像只有原始的灵魂所能爱的那样单纯。只要他们俩都在正常的清醒状态中意识到这一点，他的二重身便会停止这些夜间的出游。他就会被治愈，归于安宁。”
 
 ===Original===
 The words had hardly left his lips when there was a sound of rustling branches on our left, and the very next instant the dense brushwood parted where it was darkest and out rushed the swift form of an animal at full gallop. The noise of feet was scarcely audible, but in that utter stillness I heard the heavy panting breath and caught the swish of the low bushes against its sides. It went straight towards Joan—and as it went the girl lifted her head and turned to meet it. And the same instant a canoe that had been creeping silently and unobserved round the inner shore of the lagoon, emerged from the shadows and defined itself upon the water with a figure at the middle thwart. It was Maloney.
@@ -8321,7 +8320,7 @@ It was only afterwards I realised that we were invisible to him where we stood a
 
 只是后来我才意识到，我们站在树木的深色背景前，对他来说是看不见的；琼和那畜生的身影他看得清清楚楚，可我和寂静医生就站在它们稍后的地方，他却没看见。他在独木舟里站起来，用右臂一指。我看见他手里有什么东西在闪光。
 
-"闪开，琼丫头，不然你要挨枪了，"他喊道，他的声音在那深沉的寂静里可怕地回响着，同一瞬间，一声枪响伴着一团火焰和烟雾炸裂开来，那畜物的身影猛地往空中一跃，跌回了阴影里，像一团夜与雾的形状似的消失了。随即，琼睁开眼睛，茫然地四下张望了一下，双手按住心口，一声尖叫，跌进我恰好来得及接住她的臂弯里。
+“闪开，琼丫头，不然你要挨枪了，”他喊道，他的声音在那深沉的寂静里可怕地回响着，同一瞬间，一声枪响伴着一团火焰和烟雾炸裂开来，那畜生的身影猛地往空中一跃，跌回了阴影里，像一团夜与雾的形状似的消失了。随即，琼睁开眼睛，茫然地四下张望了一下，双手按住心口，一声尖叫，跌进我恰好来得及接住她的臂弯里。
 
 ===Original===
 And an answering cry sounded across the lagoon—thin, wailing, piteous. It came from Sangree's tent.
@@ -8339,15 +8338,15 @@ Joan stared at him; she was still dazed and bewildered, and still imagined herse
 ===Chinese===
 一声应答的呼声从潟湖对面传来——细弱、哀号、凄楚。那呼声来自桑格里的帐篷。
 
-"蠢货！"寂静医生叫道，"你伤了他！"我们还没来得及动弹、或完全明白这意味着什么，他已经跳上独木舟、划到潟湖中央了。
+“蠢货！”寂静医生叫道，“你伤了他！”我们还没来得及动弹、或完全明白这意味着什么，他已经跳上独木舟、划到潟湖中央了。
 
 某种类似的咒骂也从我嘴里滔滔涌出——虽然具体的词句我记不起来了——我一边骂这人的违令，一边设法让姑娘在地上躺得舒服些。可牧师却更实际。他正把外套铺在她身上，往她脸上泼水。
 
-"无论如何，我杀的不是琼。"我听见他嘟囔，这时她转过身来、睁开眼睛、虚弱地朝他脸上笑了笑。"我发誓子弹走得笔直。"
+“无论如何，我杀的不是琼。”我听见他嘟囔，这时她转过身来、睁开眼睛、虚弱地朝他脸上笑了笑。“我发誓子弹走得笔直。”
 
 琼瞪着他；她还在发懵、还在困惑之中，还以为自己仍和迷狂中的伴侣在一起。梦游者那种奇异的清明还笼罩着她的脑和心，尽管她外表上显得不安而混乱。
 
-"他到哪儿去了？他忽然就不见了，喊着说他受了伤，"她问，望着她父亲，仿佛不认得他。"要是他们对他做了什么——他们也对我做了同样的事——因为他对我说来，比——"
+“他到哪儿去了？他忽然就不见了，喊着说他受了伤，”她问，望着她父亲，仿佛不认得他。“要是他们对他做了什么——他们也对我做了同样的事——因为他对我说来，比——”
 
 ===Original===
 Her words grew vaguer and vaguer as she returned slowly to her normal waking state, and now she stopped altogether, as though suddenly aware that she had been surprised into telling secrets. But all the way back, as we carried her carefully through the trees, the girl smiled and murmured Sangree's name and asked if he was injured, until it finally became clear to me that the wild soul of the one had called to the wild soul of the other and in the secret depths of their beings the call had been heard and understood. John Silence was right. In the abyss of her heart, too deep at first for recognition, the girl loved him, and had loved him from the very beginning. Once her normal waking consciousness recognised the fact they would leap together like twin flames, and his affliction would be at an end; his intense desire would be satisfied; he would be cured.
@@ -8365,7 +8364,7 @@ And in Sangree's tent Dr. Silence and I sat up for the remainder of the night—
 His words mingled in my dazed mind with the sighs of the troubled sleeper and the crying of the wind about the tent. Nothing seemed to paralyse my powers of realisation so much as these twin stains of mysterious significance upon the face before me.
 
 ===Chinese===
-"你看，马洛尼打得准，"牧师回了自己帐篷、把琼安顿在她母亲身边睡着之后——顺便说一句，她母亲一次也没醒过——寂静医生对我低语。"那子弹一定是从脸上穿过去的，因为两边脸颊都留了痕。他这辈子都要带着这些印记了——会变小，但总在那儿。这是世界上最古怪的疤痕了，这些因反噬、从受伤的二重身转移到肉身上的疤痕。它们会一直可见，直到他临死之前，然后随着微妙之身的退出，它们才会最终消失。"
+“你看，马洛尼打得准，”牧师回了自己帐篷、把琼安顿在她母亲身边睡着之后——顺便说一句，她母亲一次也没醒过——寂静医生对我低语。“那子弹一定是从脸上穿过去的，因为两边脸颊都留了痕。他这辈子都要带着这些印记了——会变小，但总在那儿。这是世界上最古怪的疤痕了，这些因反噬、从受伤的二重身转移到肉身上的疤痕。它们会一直可见，直到他临死之前，然后随着微妙之身的退出，它们才会最终消失。”
 
 他的话和我那发懵的头脑里那位不安的睡眠者的叹息、以及帐篷周围风的哭号混在一起。似乎没有什么比眼前这张脸上这两处神秘意义的双生瘀痕，更能瘫痪我那领悟的力量了。
 
@@ -8381,7 +8380,7 @@ And it has always seemed to me that the presence of John Silence, so potent, so 
 
 然而事实上，这变化并不如表面那样突如其来、翻天覆地。在那底下，在意识那些更偏远的区域里——情感在那些区域里，不为它们的主人所知地，暗暗地成熟，并由此将它们突如其来的揭示，归因于某个突兀的心理高潮——毫无疑问，琼对那加拿大人的爱，一直以来都在稳健而不可抗拒地生长着。它如今冲到了表面，于是她认出了它；仅此而已。
 
-而在我看来，约翰·寂静的在场——如此有力、如此悄然地奏效——产生了一种效果，可以说，像一个心灵上的催熟室，不可估量地加速了这两个"野性的"恋人的结合。在那突然的觉醒里，正发生了那个揭示积压在底下的激情所必需的心理高潮。那更深一层的知识一跃而过、转移到了她寻常的意识里，而在那一下震荡中，两个性情的碰撞把它们摇到了深处，向她显示了那无可怀疑的真相。
+而在我看来，约翰·寂静的在场——如此有力、如此悄然地奏效——产生了一种效果，可以说，像一个心灵上的催熟室，不可估量地加速了这两个“野性的”恋人的结合。在那突然的觉醒里，正发生了那个揭示积压在底下的激情所必需的心理高潮。那更深一层的知识一跃而过、转移到了她寻常的意识里，而在那一下震荡中，两个性情的碰撞把它们摇到了深处，向她显示了那无可怀疑的真相。
 
 ===Original===
 "He's sleeping quietly now," the doctor said, interrupting my reflections. "If you will watch alone for a bit I'll go to Maloney's tent and help him to arrange his thoughts." He smiled in anticipation of that "arrangement." "He'll never quite understand how a wound on the Double can transfer itself to the physical body, but at least I can persuade him that the less he talks and 'explains' tomorrow, the sooner the forces will run their natural course now to peace and quietness."
@@ -8391,7 +8390,7 @@ He went away softly, and with the removal of his presence Sangree, sleeping heav
 And it was in the still hour just before the dawn, when all the islands were hushed, the wind and sea still dreaming, and the stars visible through clearing mists, that a figure crept silently over the ridge and reached the door of the tent where I dozed beside the sufferer, before I was aware of its presence. The flap was cautiously lifted a few inches and in looked—Joan.
 
 ===Chinese===
-"他这会儿睡得安稳了，"医生打断了我的沉思。"你要是能单独守一会儿，我就去马洛尼的帐篷、帮他把思绪理一理。"他想到那番"整理"，不禁笑了。"他永远也不会完全明白，二重身上的伤怎么能转移到肉身上去，可至少我能劝服他：明天他越是少说少'解释'，这些力量如今就能越快地沿着它们自然的轨道、走向安宁与平静。"
+“他这会儿睡得安稳了，”医生打断了我的沉思。“你要是能单独守一会儿，我就去马洛尼的帐篷、帮他把思绪理一理。”他想到那番“整理”，不禁笑了。“他永远也不会完全明白，二重身上的伤怎么能转移到肉身上去，可至少我能劝服他：明天他越是少说少‘解释’，这些力量如今就能越快地沿着它们自然的轨道、走向安宁与平静。”
 
 他轻轻地走了，随着他的离去，沉沉睡着的桑格里翻了个身，为他那受了伤的脑袋痛苦地呻吟了一声。
 
@@ -8419,19 +8418,19 @@ I left her at the door, and as I went back softly to take up my place of sentry 
 ===Chinese===
 同一瞬间，桑格里醒了，在他的树枝铺上坐起来。还没等我开口，他便认出了她，发出一声低低的呼唤。那是痛苦与欢乐交织，而这一回，全是人的。那姑娘也不再是梦游了，而是完全清醒地知道自己在做什么。我好不容易才拦住他从毯子里跳起来。
 
-"琼，琼！"他喊，一闪之间她便应了他，"我在这儿——我如今永远和你在一起了，"她便从我身边挤进帐篷，扑到了他胸前。
+“琼，琼！”他喊，一闪之间她便应了他，“我在这儿——我如今永远和你在一起了，”她便从我身边挤进帐篷，扑到了他胸前。
 
-"我知道你终究会来到我身边的。"我听见他低语。
+“我知道你终究会来到我身边的。”我听见他低语。
 
-"这一切起初对我来说太大了，我理解不了，"她喃喃地说，"有很长一段时间我都害怕——"
+“这一切起初对我来说太大了，我理解不了，”她喃喃地说，“有很长一段时间我都害怕——”
 
-"可现在不怕了！"他更大声地喊；"你现在不再害怕——不再害怕我里面的——任何东西了——"
+“可现在不怕了！”他更大声地喊；“你现在不再害怕——不再害怕我里面的——任何东西了——”
 
-"我什么都不怕，"她叫道，"什么也不怕，什么也不怕！"
+“我什么都不怕，”她叫道，“什么也不怕，什么也不怕！”
 
 我把她领了出去。她稳稳地望着我的脸，眼睛闪着光，整个人都变了。凭着某种直觉的方式——也许是从梦游中存留的——她知道、或猜到了我所知道的那么多。
 
-"明天你得和约翰·寂静谈谈，"我轻声说，领她朝她自己的帐篷走去。"他什么都懂。"
+“明天你得和约翰·寂静谈谈，”我轻声说，领她朝她自己的帐篷走去。“他什么都懂。”
 
 我把她留在门口，等我轻轻地走回去、重新在加拿大人身边坐下守夜时，我看见黎明的头一道光，正照亮远处那些岛屿背后那一带遥远的海的边缘。
 
@@ -8451,9 +8450,9 @@ And, as though to emphasise the eternal closeness of comedy to tragedy, two smal
 "Why 'extraordinary'?" asked Dr. Silence, drawing the tips of his thin fingers through his brown beard. His eyes twinkled pleasantly. "Why 'extraordinary,' Barker?" he repeated encouragingly, noticing the perplexed expression in the man's eyes.
 
 ===Chinese===
-"有位非同寻常的先生要见您，先生。"那个新来的男仆说。
+“有位非同寻常的先生要见您，先生。”那个新来的男仆说。
 
-"怎么个'非同寻常'？"寂静医生问道，修长的指尖捋过他那棕色胡须。他的眼中闪着愉悦的光。"怎么个'非同寻常'，巴克？"见那人眼中露出困惑之色，他又鼓励地重复了一遍。
+“怎么个‘非同寻常’？”寂静医生问道，修长的指尖捋过他那棕色胡须。他的眼中闪着愉悦的光。“怎么个‘非同寻常’，巴克？”见那人眼中露出困惑之色，他又鼓励地重复了一遍。
 
 ===Original===
 "He's so—so thin, sir. I could hardly see 'im at all—at first. He was inside the house before I could ask the name," he added, remembering strict orders.
@@ -8465,11 +8464,11 @@ And, as though to emphasise the eternal closeness of comedy to tragedy, two smal
 The man stopped short with obvious embarrassment, as though he had already said enough to jeopardise his new situation, but trying hard to show that he remembered the instructions and warnings he had received with regard to the admission of strangers not properly accredited.
 
 ===Chinese===
-"他太——太瘦了，先生。我几乎看不见他——一开始的时候。还没等我问上名号，他就已经进了屋。"他又补了一句，想起了那道严令。
+“他太——太瘦了，先生。我几乎看不见他——一开始的时候。还没等我问上名号，他就已经进了屋。”他又补了一句，想起了那道严令。
 
-"是谁领他来的？"
+“是谁领他来的？”
 
-"他自己来的，先生，坐一辆带篷的马车。还没等我开口说一个字，他就从我身边挤了过去——没发出一点声响，我一点都听不见。他走起路来好像软绵绵的——"
+“他自己来的，先生，坐一辆带篷的马车。还没等我开口说一个字，他就从我身边挤了过去——没发出一点声响，我一点都听不见。他走起路来好像软绵绵的——”
 
 这人猛地打住，显然很窘迫，似乎觉得自己已经说得太多、恐将危及这份新差事，却又竭力表明自己记得那套关于放陌生人进来、未经妥善引荐者一律挡驾的吩咐和告诫。
 
@@ -8483,13 +8482,13 @@ The doctor looked up sharply. "But why in the hall, Barker? Why not in the waiti
 "I think he did, sir, if I may say so. I seemed to lose sight of him, as it were—" The man stammered, evidently convinced by now that he had earned his dismissal. "He come in so funny, just like a cold wind," he added boldly, setting his heels at attention and looking his master full in the face.
 
 ===Chinese===
-"那位先生现在人在哪里？"寂静医生问，转过脸去，藏起他眼中那一丝好笑。
+“那位先生现在人在哪里？”寂静医生问，转过脸去，藏起他眼中那一丝好笑。
 
-"我实在说不准，先生。我让他站在大厅里——"
+“我实在说不准，先生。我让他站在大厅里——”
 
-医生猛地抬起头。"可为什么在大厅里，巴克？为什么不在候诊室？"他那双锐利却慈和的眼睛定定地看着这人的脸。"他吓着你了？"他紧着追问。
+医生猛地抬起头。“可为什么在大厅里，巴克？为什么不在候诊室？”他那双锐利却慈和的眼睛定定地看着这人的脸。“他吓着你了？”他紧着追问。
 
-"我想他确实吓着我了，先生，恕我这么说。我好像看不见他了，就好像——"这男人结结巴巴地说，显然此时已认定自己准被辞退了。"他进来的时候怪极了，就像一阵冷风。"他又大着胆子补了一句，把脚跟一并，直直地望着主人的脸。
+“我想他确实吓着我了，先生，恕我这么说。我好像看不见他了，就好像——”这男人结结巴巴地说，显然此时已认定自己准被辞退了。“他进来的时候怪极了，就像一阵冷风。”他又大着胆子补了一句，把脚跟一并，直直地望着主人的脸。
 
 ===Original===
 The doctor made an internal note of the man's halting description; he was pleased that the slight signs of psychic intuition which had induced him to engage Barker had not entirely failed at the first trial. Dr. Silence sought for this qualification in all his assistants, from secretary to serving man, and if it surrounded him with a somewhat singular crew, the drawbacks were more than compensated for on the whole by their occasional flashes of insight.
@@ -8503,11 +8502,11 @@ The doctor made an internal note of the man's halting description; he was please
 ===Chinese===
 医生心里暗暗记下这仆人磕磕绊绊的描述；他很高兴，当初促使他雇用巴克的那些微弱的通灵直觉迹象，在头一回试手时竟没有完全落空。从秘书到仆役，寂静医生在他所有的助手身上都寻觅这项资质；纵使这使他身边聚起一帮颇为古怪的人，但他们偶尔迸发的灵光，总体上已将种种不便尽数抵偿有余。
 
-"这么说，那位先生让你觉得异样，是吧？"
+“这么说，那位先生让你觉得异样，是吧？”
 
-"就是这个，我想，先生。"那人木然地重复。
+“就是这个，我想，先生。”那人木然地重复。
 
-"他也没给我带什么引荐——没有信件或别的什么？"医生问，故作惊讶，仿佛已知接下来会是什么。
+“他也没给我带什么引荐——没有信件或别的什么？”医生问，故作惊讶，仿佛已知接下来会是什么。
 
 ===Original===
 The man fumbled, both in mind and pockets, and finally produced an envelope.
@@ -8521,11 +8520,11 @@ It was a note from a discerning friend, who had never yet sent him a case that w
 ===Chinese===
 那人手忙脚乱，心里和口袋里都摸了一阵，终于掏出一个信封。
 
-"恕我冒犯，先生，"他说，慌得不行；"那位先生把这个交给我，让我转交给您。"
+“恕我冒犯，先生，”他说，慌得不行；“那位先生把这个交给我，让我转交给您。”
 
 那是一位有眼光的朋友写来的便笺，此人所荐之案，从未有过不是从某个角度看都极有兴味的。
 
-"请接见持此便笺之人，"简短的来函写道，"不过我疑心即便是你也帮不了他多少忙。"
+“请接见持此便笺之人，”简短的来函写道，“不过我疑心即便是你也帮不了他多少忙。”
 
 ===Original===
 John Silence paused a moment, so as to gather from the mind of the writer all that lay behind the brief words of the letter. Then he looked up at his servant with a graver expression than he had yet worn.
@@ -8537,7 +8536,7 @@ He smiled, and Barker, who had recovered his composure in the doctor's presence,
 ===Chinese===
 约翰·寂静停了片刻，好从写信人的心里，捕捉这寥寥数语背后所藏的一切。随后他抬眼望向仆人，神情比先前都更加凝重。
 
-"回去找到那位先生，"他说，"领他进绿色书房。不要回答他的问话，也不要多嘴，能不说就不说；但是巴克，你要尽你所能，用力去想那些善意、乐于助人、满怀同情的念头。你记得我雇你的时候，跟你说过*动念*有多要紧。把好奇心从脑子里赶出去，温柔地、同情地、带着关爱地去想，你做得到的话。"
+“回去找到那位先生，”他说，“领他进绿色书房。不要回答他的问话，也不要多嘴，能不说就不说；但是巴克，你要尽你所能，用力去想那些善意、乐于助人、满怀同情的念头。你记得我雇你的时候，跟你说过*动念*有多要紧。把好奇心从脑子里赶出去，温柔地、同情地、带着关爱地去想，你做得到的话。”
 
 他微微一笑。巴克在医生面前已恢复了镇定，默默一躬身，退了出去。
 
@@ -8545,7 +8544,7 @@ He smiled, and Barker, who had recovered his composure in the doctor's presence,
 There were two different reception rooms in Dr. Silence's house. One (intended for persons who imagined they needed spiritual assistance when really they were only candidates for the asylum) had padded walls, and was well supplied with various concealed contrivances by means of which sudden violence could be instantly met and overcome. It was, however, rarely used. The other, intended for the reception of genuine cases of spiritual distress and out-of-the-way afflictions of a psychic nature, was entirely draped and furnished in a soothing deep green, calculated to induce calmness and repose of mind. And this room was the one in which Dr. Silence interviewed the majority of his "queer" cases, and the one into which he had directed Barker to show his present caller.
 
 ===Chinese===
-寂静医生的宅子里有两间不同的接待室。其中一间（专为那些自以为需要心灵救治、实则不过是疯人院候补之人的来客所设）四壁都垫了软衬，还暗藏种种机关，以便在任何突如其来的暴行面前都能当即制服化解。然而这间屋子很少派上用场。另一间，则专为接待那些真正陷于心灵困厄、及种种罕见的通灵病症而设，整间屋子从帷幔到家具一律裹成安神的深绿，意在唤起心神的宁静与安歇。寂静医生大多数"古怪"病例都在这间屋子里接见，他方才也正是吩咐巴克将这位来客领进此屋。
+寂静医生的宅子里有两间不同的接待室。其中一间（专为那些自以为需要心灵救治、实则不过是疯人院候补之人的来客所设）四壁都垫了软衬，还暗藏种种机关，以便在任何突如其来的暴行面前都能当即制服化解。然而这间屋子很少派上用场。另一间，则专为接待那些真正陷于心灵困厄、及种种罕见的通灵病症而设，整间屋子从帷幔到家具一律裹成安神的深绿，意在唤起心神的宁静与安歇。寂静医生大多数“古怪”病例都在这间屋子里接见，他方才也正是吩咐巴克将这位来客领进此屋。
 
 ===Original===
 To begin with, the armchair in which the patient was always directed to sit, was nailed to the floor, since its immovability tended to impart this same excellent characteristic to the occupant. Patients invariably grew excited when talking about themselves, and their excitement tended to confuse their thoughts and to exaggerate their language. The inflexibility of the chair helped to counteract this. After repeated endeavours to drag it forward, or push it back, they ended by resigning themselves to sitting quietly. And with the futility of fidgeting there followed a calmer state of mind.
@@ -8557,7 +8556,7 @@ To begin with, the armchair in which the patient was always directed to sit, was
 Upon the floor, and at intervals in the wall immediately behind, were certain tiny green buttons, practically unnoticeable, which on being pressed permitted a soothing and persuasive narcotic to rise invisibly about the occupant of the chair. The effect upon the excitable patient was rapid, admirable, and harmless. The green study was further provided with a secret spyhole; for John Silence liked when possible to observe his patient's face before it had assumed that mask the features of the human countenance invariably wear in the presence of another person. A man sitting alone wears a psychic expression; and this expression is the man himself. It disappears the moment another person joins him. And Dr. Silence often learned more from a few moments' secret observation of a face than from hours of conversation with its owner afterwards.
 
 ===Chinese===
-地板之上，以及紧贴其后的墙壁间，每隔一段便安着一颗小小的绿色按钮，几乎不惹人注目；一按之下，便有一种令人宁神、又不知不觉的麻醉之气，无形无影地从椅上之人四周升起。这对易激动的病人生效奇速，效果绝佳且无碍身体。这绿色书房另设有一道隐秘的窥孔；因为约翰·寂静总愿在可能之时，抢在病人戴上那副人见人时必戴的面具之前，先看清他的面目。一个人独坐之时，脸上是一副通灵的表情；这副表情，正是他本来的自己。一旦另一个人走近，它便立时消失。寂静医生往往从暗中窥看一张脸那片刻所得的，比事后与那张脸的主人长谈数小时所得的还要多。
+地板之上，以及紧贴其后的墙壁间，每隔一段便安着一颗小小的绿色按钮，几乎不惹人注目；一按之下，便有一种宁神且叫人无从抗拒的麻醉之气，无形无影地从椅上之人四周升起。这对易激动的病人生效奇速，效果绝佳且无碍身体。这绿色书房另设有一道隐秘的窥孔；因为约翰·寂静总愿在可能之时，抢在病人戴上那副人见人时必戴的面具之前，先看清他的面目。一个人独坐之时，脸上是一副通灵的表情；这副表情，正是他本来的自己。一旦另一个人走近，它便立时消失。寂静医生往往从暗中窥看一张脸那片刻所得的，比事后与那张脸的主人长谈数小时所得的还要多。
 
 ===Original===
 A very light, almost a dancing, step followed Barker's heavy tread towards the green room, and a moment afterwards the man came in and announced that the gentleman was waiting. He was still pale and his manner nervous.
@@ -8569,9 +8568,9 @@ A very light, almost a dancing, step followed Barker's heavy tread towards the g
 ===Chinese===
 在巴克沉重的脚步声朝绿室去之后，紧跟着一阵极轻、几乎像在跳舞的步子；片刻之后，那仆人进来禀报说，那位先生已在候着了。他仍然脸色发白，举止紧张。
 
-"别在意，巴克，"医生和蔼地说；"你若不是有通灵之感，那人根本不会对你有任何影响。你只需受些训练和开发就是了。等你学会更好地解读这些感觉和感受之后，你便不会再害怕，只会生出莫大的同情。"
+“别在意，巴克，”医生和蔼地说；“你若不是有通灵之感，那人根本不会对你有任何影响。你只需受些训练和开发就是了。等你学会更好地解读这些感觉和感受之后，你便不会再害怕，只会生出莫大的同情。”
 
-"是，先生；多谢先生！"巴克一躬身，溜之大吉。而寂静医生，嘴角边藏着一丝好笑，悄无声息地沿着走廊走过去，把眼睛贴到了绿色书房门上的窥孔前。
+“是，先生；多谢先生！”巴克一躬身，溜之大吉。而寂静医生，嘴角边藏着一丝好笑，悄无声息地沿着走廊走过去，把眼睛贴到了绿色书房门上的窥孔前。
 
 ===Original===
 This spyhole was so placed that it commanded a view of almost the entire room, and, looking through it, the doctor saw a hat, gloves, and umbrella lying on a chair by the table, but searched at first in vain for their owner.
@@ -8633,7 +8632,7 @@ The man, he saw, was of middle age and of very ordinary appearance; so ordinary,
 But the patient interrupted him at once. His voice was hurried and had odd, shrill changes in it, breaking from high to low in unexpected fashion. One moment it thundered, the next it almost squeaked.
 
 ===Chinese===
-"我方才透过我的小窥孔在看你——你也看见了。"他带着和悦的笑意开口，一边上前握手。"我发现，这法子有时顶顶管用——"
+“我方才透过我的小窥孔在看你——你也看见了。”他带着和悦的笑意开口，一边上前握手。“我发现，这法子有时顶顶管用——”
 
 可病人立时打断了他。他的语声急促，带着古怪的、尖利的起落，出人意料地从高处跌到低处。前一刻还如雷鸣，后一刻几乎成了尖啸。
 
@@ -8645,11 +8644,11 @@ But the patient interrupted him at once. His voice was hurried and had odd, shri
 "Mudge—Racine Mudge," returned the other.
 
 ===Chinese===
-"不必解释，我都明白。"他急急地插话。"用这法子，才能听出一个人的真声——当他自以为无人窥看之时。我完全赞同。只是就我而言，我怕是你没看见多少。我这个案子，寂静医生，您自然也掂量得出，是极其古怪的，古怪得令人难安。说真的，要不是威廉爵士再三向我保证——"
+“不必解释，我都明白。”他急急地插话。“用这法子，才能听出一个人的真声——当他自以为无人窥看之时。我完全赞同。只是就我而言，我怕是你没看见多少。我这个案子，寂静医生，您自然也掂量得出，是极其古怪的，古怪得令人难安。说真的，要不是威廉爵士再三向我保证——”
 
-"我那位朋友既已将你荐到我这里，"医生神情庄重地打断他，语调里含着一丝温和的威严，"那便足矣。请坐吧，——先生怎么称呼？"
+“我那位朋友既已将你荐到我这里，”医生神情庄重地打断他，语调里含着一丝温和的威严，“那便足矣。请坐吧，——先生怎么称呼？”
 
-"马奇——雷辛·马奇。"那人答道。
+“马奇——雷辛·马奇。”那人答道。
 
 ===Original===
 "Take this comfortable one, Mr. Mudge," leading him to the fixed chair, "and tell me your condition in your own way and at your own pace. My whole day is at your service if you require it."
@@ -8659,11 +8658,11 @@ Mr. Mudge moved towards the chair in question and then hesitated.
 "You will promise me not to use the narcotic buttons," he said, before sitting down. "I do not need them. Also I ought to mention that anything you think of vividly will reach my mind. That is apparently part of my peculiar case." He sat down with a sigh and arranged his thin legs and body into a position of comfort. Evidently he was very sensitive to the thoughts of others, for the picture of the green buttons had only entered the doctor's mind for a second, yet the other had instantly snapped it up. Dr. Silence noticed, too, that Mr. Mudge held on tightly with both hands to the arms of the chair.
 
 ===Chinese===
-"坐这把舒坦的，马奇先生。"他一面引他走向那把钉死的椅子，一面说，"照你自己的法子、你自己的步子，跟我讲讲你的情形吧。我这一整天都归你用，你要是需要的话。"
+“坐这把舒坦的，马奇先生。”他一面引他走向那把钉死的椅子，一面说，“照你自己的法子、你自己的步子，跟我讲讲你的情形吧。我这一整天都归你用，你要是需要的话。”
 
 马奇先生朝那把椅子走去，却又迟疑起来。
 
-"您得答应我，别用那些麻醉按钮。"他还没坐下便说。"我用不着它们。还有我该提一句，您脑子里想得真切的一切，都会传到我的心里。这显然是我这桩怪病的一部分。"他叹了口气坐下，把自己那双瘦腿和瘦身子挪了个舒坦的姿势。他显然对他人的念头极敏感，因为那绿色按钮的画面不过在医生脑海里一闪，对方便已立刻捕捉了去。寂静医生还留意到，马奇先生双手紧紧抓着椅子的扶手。
+“您得答应我，别用那些麻醉按钮。”他还没坐下便说。“我用不着它们。还有我该提一句，您脑子里想得真切的一切，都会传到我的心里。这显然是我这桩怪病的一部分。”他叹了口气坐下，把自己那双瘦腿和瘦身子挪了个舒坦的姿势。他显然对他人的念头极敏感，因为那绿色按钮的画面不过在医生脑海里一闪，对方便已立刻捕捉了去。寂静医生还留意到，马奇先生双手紧紧抓着椅子的扶手。
 
 ===Original===
 "I'm rather glad the chair is nailed to the floor," he remarked, as he settled himself more comfortably. "It suits me admirably. The fact is—and this is my case in a nutshell—which is all that a doctor of your marvellous development requires—the fact is, Dr. Silence, I am a victim of Higher Space. That's what's the matter with me—Higher Space!"
@@ -8673,11 +8672,11 @@ The two looked at each other for a space in silence, the little patient holding 
 "Higher Space," repeated Mr. Mudge, "that's what it is. Now, do you think you can help me with *that*?"
 
 ===Chinese===
-"这椅子钉死在地板上，我倒蛮高兴。"他把身子挪得更舒坦些时说道。"它再合我意不过了。实情是——我这病一句话便能说尽——像您这样修为惊人的医生，听这一句也就够了——实情是，寂静医生，我是一个高维空间的受害者。我得的就是这个病——高维空间！"
+“这椅子钉死在地板上，我倒蛮高兴。”他把身子挪得更舒坦些时说道。“它再合我意不过了。实情是——我这病一句话便能说尽——像您这样修为惊人的医生，听这一句也就够了——实情是，寂静医生，我是一个高维空间的受害者。我得的就是这个病——高维空间！”
 
-两人默默对视了一阵，小小的病人紧紧攥着那把"再合他意不过"的椅子的扶手，睁大双眼仰望着，他的气场分明正随着某种未知活动的波涛而颤动；而医生则和蔼、同情地微笑着，将自己整个身心尽可能地调到对方的心境上去。
+两人默默对视了一阵，小小的病人紧紧攥着那把“再合他意不过”的椅子的扶手，睁大双眼仰望着，他的气场分明正随着某种未知活动的波涛而颤动；而医生则和蔼、同情地微笑着，将自己整个身心尽可能地调到对方的心境上去。
 
-"高维空间，"马奇先生重复道，"就是这个。那么，您觉得*这个*您能帮上忙吗？"
+“高维空间，”马奇先生重复道，“就是这个。那么，您觉得*这个*您能帮上忙吗？”
 
 ===Original===
 There was a pause during which the men's eyes steadily searched down below the surface of their respective personalities. Then Dr. Silence spoke.
@@ -8689,7 +8688,7 @@ He drew a chair up beside his interlocutor and laid a hand on his shoulder for a
 ===Chinese===
 这中间有一阵停顿，两人的目光都稳稳地探入彼此性情的表层之下。随后寂静医生开口了。
 
-"我十分确信我能帮你。"他平静地答道，"同情之心总能助人，而苦痛之人向来得着我的同情。我看得出，你受了大苦。你得把你这桩案子一五一十都告诉我，等我听清你是如何一步步走到这等古怪境地的，我定能助你一臂之力。"
+“我十分确信我能帮你。”他平静地答道，“同情之心总能助人，而苦痛之人向来得着我的同情。我看得出，你受了大苦。你得把你这桩案子一五一十都告诉我，等我听清你是如何一步步走到这等古怪境地的，我定能助你一臂之力。”
 
 他在对方身旁拉过一把椅子坐下，片刻间把手搭上对方的肩头。他整个人都散发着善意、睿智和乐于相助之意。
 
@@ -8699,9 +8698,9 @@ He drew a chair up beside his interlocutor and laid a hand on his shoulder for a
 "Oh!" cried the other, rubbing his birdlike hands with pleasure, "the relief it is to be able to talk to someone who can understand! Of course what you say is the utter truth. And you are right that no mere chance led me to my present condition, but, on the other hand, prolonged and deliberate study. Yet chance in a sense now governs it. I mean, my entering the condition of Higher Space seems to depend upon the chance of this and that circumstance. For instance, the mere sound of that German band sent me off. Not that all music will do so, but certain sounds, certain vibrations, at once key me up to the requisite pitch, and off I go. Wagner's music always does it, and that band must have been playing a stray bit of Wagner. But I'll come to all that later. Only first, I must ask you to send away your man from the spyhole."
 
 ===Chinese===
-"比方说，"他接着说，"我深信，你之所以会熟稔你所称的高维空间的种种可怖，绝非出于偶然；因为高维空间绝非单纯的外在度量。它自然是一种心灵的境界、一种心灵的状况、一种内在的开展，而且我们得承认它是反常的，因为它已超乎现下进化阶段这世人的所能触及。高维空间是一种近乎神话的境界。"
+“比方说，”他接着说，“我深信，你之所以会熟稔你所称的高维空间的种种可怖，绝非出于偶然；因为高维空间绝非单纯的外在度量。它自然是一种心灵的境界、一种心灵的状况、一种内在的开展，而且我们得承认它是反常的，因为它已超乎现下进化阶段这世人的所能触及。高维空间是一种近乎神话的境界。”
 
-"啊！"对方欢喜地搓着他那双鸟爪般的手叫道，"能跟一个听得懂的人说上话，真是多大的宽慰！您说的自然是句句实话。您说得对，引我到今日这般田地的，并非偶然，反倒是长久而有意的钻研。然而从某种意义上说，如今倒是由偶然在主宰它了。我是说，我进入高维空间的状态，似乎全看这样那样境况的凑巧。比方说，方才那德国乐队一响，我就被送走了。倒不是说所有的音乐都能如此，而是某些声响、某些振动，能立时把我调到所需的音高，于是我便——去了。瓦格纳的音乐向来如此，那乐队方才奏的，必是一段零星的瓦格纳。这些我待会儿再说。只是头一件事，我得请您叫您那个人从窥孔前走开。"
+“啊！”对方欢喜地搓着他那双鸟爪般的手叫道，“能跟一个听得懂的人说上话，真是多大的宽慰！您说的自然是句句实话。您说得对，引我到今日这般田地的，并非偶然，反倒是长久而有意的钻研。然而从某种意义上说，如今倒是由偶然在主宰它了。我是说，我进入高维空间的状态，似乎全看这样那样境况的凑巧。比方说，方才那德国乐队一响，我就被送走了。倒不是说所有的音乐都能如此，而是某些声响、某些振动，能立时把我调到所需的音高，于是我便——去了。瓦格纳的音乐向来如此，那乐队方才奏的，必是一段零星的瓦格纳。这些我待会儿再说。只是头一件事，我得请您叫您那个人从窥孔前走开。”
 
 ===Original===
 John Silence looked up with a start, for Mr. Mudge's back was to the door, and there was no mirror. He saw the brown eye of Barker glued to the little circle of glass, and he crossed the room without a word and snapped down the black shutter provided for the purpose, and then heard Barker snuffle away along the passage.
@@ -8711,11 +8710,11 @@ John Silence looked up with a start, for Mr. Mudge's back was to the door, and t
 "My dear friend," put in the other calmly, "that goes without saying. To know Higher Space is an experience that defies description, and one is obliged to make use of more or less intelligible symbols. But, pray, proceed. Your vivid thoughts will tell me more than your halting words."
 
 ===Chinese===
-约翰·寂静猛地一抬头，因为马奇先生背对着门，而屋里并无镜子。他看见巴克那只褐色的眼睛正贴在那小小的玻璃圆孔上，便一言不发地穿过屋子，把专为遮挡而设的黑色小百叶"啪"地一合，随即听见巴克吸着鼻子沿走廊溜了开去。
+约翰·寂静猛地一抬头，因为马奇先生背对着门，而屋里并无镜子。他看见巴克那只褐色的眼睛正贴在那小小的玻璃圆孔上，便一言不发地穿过屋子，把专为遮挡而设的黑色小百叶“啪”地一合，随即听见巴克吸着鼻子沿走廊溜了开去。
 
-"好了，"椅中的小个子接着说，"我可以开始了。您竟让我如此彻底地安下心来，我觉得自己尽可以毫无羞惭、毫无保留地把整桩案子讲给您听。您会明白的。只是您得对我耐心些，万一我讲些您早已熟稔的细枝末节——我是说关于高维空间的细枝末节——又或者，当我不得不去描绘那些超乎语言之力、因而实在无从描绘的事物时显得笨拙，还请见谅。"
+“好了，”椅中的小个子接着说，“我可以开始了。您竟让我如此彻底地安下心来，我觉得自己尽可以毫无羞惭、毫无保留地把整桩案子讲给您听。您会明白的。只是您得对我耐心些，万一我讲些您早已熟稔的细枝末节——我是说关于高维空间的细枝末节——又或者，当我不得不去描绘那些超乎语言之力、因而实在无从描绘的事物时显得笨拙，还请见谅。”
 
-"我亲爱的朋友，"对方平静地插话，"这是不消说的。识得高维空间，是一种无法言传的经历，人只好借用些多少能听懂的象征。但请讲下去吧。你那些真切的念头，会比你这磕磕巴巴的话语告诉我更多。"
+“我亲爱的朋友，”对方平静地插话，“这是不消说的。识得高维空间，是一种无法言传的经历，人只好借用些多少能听懂的象征。但请讲下去吧。你那些真切的念头，会比你这磕磕巴巴的话语告诉我更多。”
 
 ===Original===
 An immense sigh of relief proceeded from the little figure half lost in the depths of the chair. Such intelligent sympathy meeting him halfway was a new experience to him, and it touched his heart at once. He leaned back, relaxing his tight hold of the arms, and began in his thin, scale-like voice.
@@ -8725,7 +8724,7 @@ An immense sigh of relief proceeded from the little figure half lost in the dept
 ===Chinese===
 一声如释重负的长叹，从那半隐在椅子深处的小小身形里吐了出来。这般聪慧的同情，半道上来迎他，于他是头一遭的经历，顿时打动他的心。他往后一靠，松开紧攥扶手的手，用他那又细又像鳞片刮擦般的嗓音开了口。
 
-"我母亲是法国人，我父亲是埃塞克斯的驳船工。"他突然说道，"我的名字便由此而来——雷辛与马奇。我父亲在我尚未见过他一面时便已去世。母亲从她波尔多的亲戚那里继承了一笔钱，不久她也撒手人寰，留下我一个人，有钱，又有一种古怪的自在。我没有监护人、没有受托人，没有姐妹、没有兄弟，世上没有任何亲人照看我。于是我便在毫无教育的境地里长大。这倒于我有利：学校里教的那些骗人的劳什子我一点没学，待我觉醒于我的真爱——数学，高等数学与高等几何——之时，便无须再去忘掉什么。然而这些学问，我仿佛是凭本能就懂的。那就像是我从前深研过的东西的记忆；那些原理就在我的血液里，我只是一路飞奔着穿过寻常的阶段，奔到更远之处，又对几何如法炮制。后来，等我读了这些科目的书，我才明白这知识回来得是何等迅疾、何等不偏不倚。那不过是记忆罢了。那不过是*追忆*起我在前生已然知晓的东西，根本无须书本相授。"
+“我母亲是法国人，我父亲是埃塞克斯的驳船工。”他突然说道，“我的名字便由此而来——雷辛与马奇。我父亲在我尚未见过他一面时便已去世。母亲从她波尔多的亲戚那里继承了一笔钱，不久她也撒手人寰，留下我一个人，有钱，又有一种古怪的自在。我没有监护人、没有受托人，没有姐妹、没有兄弟，世上没有任何亲人照看我。于是我便在毫无教育的境地里长大。这倒于我有利：学校里教的那些骗人的劳什子我一点没学，待我觉醒于我的真爱——数学，高等数学与高等几何——之时，便无须再去忘掉什么。然而这些学问，我仿佛是凭本能就懂的。那就像是我从前深研过的东西的记忆；那些原理就在我的血液里，我只是一路飞奔着穿过寻常的阶段，奔到更远之处，又对几何如法炮制。后来，等我读了这些科目的书，我才明白这知识回来得是何等迅疾、何等不偏不倚。那不过是记忆罢了。那不过是*追忆*起我在前生已然知晓的东西，根本无须书本相授。”
 
 ===Original===
 In his growing excitement, Mr. Mudge attempted to drag the chair forward a little nearer to his listener, and then smiled faintly as he resigned himself instantly again to its immovability, and plunged anew into the recital of his singular "disease."
@@ -8733,9 +8732,9 @@ In his growing excitement, Mr. Mudge attempted to drag the chair forward a littl
 "The audacious speculations of Bolyai, the amazing theories of Gauss—that through a point more than one line could be drawn parallel to a given line; the possibility that the angles of a triangle are together *greater* than two right angles, if drawn upon immense curvatures—the breathless intuitions of Beltrami and Lobatchewsky—all these I hurried through, and emerged, panting but unsatisfied, upon the verge of my—my new world, my Higher Space possibilities—in a word, my disease!
 
 ===Chinese===
-马奇先生越说越激动，想把椅子往前拖一点、离听者近些，随即便微微一笑，立时又认命于它的不可移动，重新一头扎进他那桩怪"病"的讲述里去。
+马奇先生越说越激动，想把椅子往前拖一点、离听者近些，随即便微微一笑，立时又认命于它的不可移动，重新一头扎进他那桩怪“病”的讲述里去。
 
-"波尔约那些大胆的玄想，高斯那些惊人的理论——过一点可作不止一条直线与一给定直线平行；一个三角形的内角和，若画在极大的曲面上，可能合起来*大于*两个直角——贝尔特拉米与罗巴切夫斯基那些令人屏息的直觉——这一切我都匆匆奔过，气喘吁吁却不满足地，来到了我的——我的新世界的边缘，我的高维空间之诸般可能——一句话，我的病！
+“波尔约那些大胆的玄想，高斯那些惊人的理论——过一点可作不止一条直线与一给定直线平行；一个三角形的内角和，若画在极大的曲面上，可能合起来*大于*两个直角——贝尔特拉米与罗巴切夫斯基那些令人屏息的直觉——这一切我都匆匆奔过，气喘吁吁却不满足地，来到了我的——我的新世界的边缘，我的高维空间之诸般可能——一句话，我的病！
 
 ===Original===
 "How I got there," he resumed after a brief pause, during which he appeared to be listening intently for an approaching sound, "is more than I can put intelligibly into words. I can only hope to leave your mind with an intuitive comprehension of the possibility of what I say.
@@ -8743,9 +8742,9 @@ In his growing excitement, Mr. Mudge attempted to drag the chair forward a littl
 "Here, however, came a change. At this point I was no longer absorbing the fruits of studies I had made before; it was the beginning of new efforts to learn for the first time, and I had to go slowly and laboriously through terrible work. Here I sought for the theories and speculations of others. But books were few and far between, and with the exception of one man—a 'dreamer,' the world called him—whose audacity and piercing intuition amazed and delighted me beyond description, I found no one to guide or help.
 
 ===Chinese===
-"我是如何到达那里的，"他停了片刻又说——这中间他似乎在凝神倾听一个正逼近的声响——"这我可没法用言语说得分明。我唯有希望，能让您心里对我所言的可能性，生出一种直觉的领会。
+“我是如何到达那里的，”他停了片刻又说——这中间他似乎在凝神倾听一个正逼近的声响——“这我可没法用言语说得分明。我唯有希望，能让您心里对我所言的可能性，生出一种直觉的领会。
 
-"然而到了这里，情形变了。到了这一步，我便不再只是吸收往日所下功夫的果实；这是头一回要去学着下新功夫的开端，我只好缓慢而艰苦地熬过可怖的劳作。在这里，我寻觅他人的理论与玄想。可相关之书寥若晨星，除了一人——世人称之为'梦想家'——其胆识与洞穿一切的直觉令我惊叹喜悦到无以复加之外，我再找不到谁来引我、助我。
+“然而到了这里，情形变了。到了这一步，我便不再只是吸收往日所下功夫的果实；这是头一回要去学着下新功夫的开端，我只好缓慢而艰苦地熬过可怖的劳作。在这里，我寻觅他人的理论与玄想。可相关之书寥若晨星，除了一人——世人称之为‘梦想家’——其胆识与洞穿一切的直觉令我惊叹喜悦到无以复加之外，我再找不到谁来引我、助我。
 
 ===Original===
 "You, of course, Dr. Silence, understand something of what I am driving at with these stammering words, though you cannot perhaps yet guess what depths of pain my new knowledge brought me to, nor why an acquaintance with a new development of space should prove a source of misery and terror."
@@ -8753,7 +8752,7 @@ In his growing excitement, Mr. Mudge attempted to drag the chair forward a littl
 Mr. Racine Mudge, remembering that the chair would not move, did the next best thing he could in his desire to draw nearer to the attentive man facing him, and sat forward upon the very edge of the cushions, crossing his legs and gesticulating with both hands as though he saw into this region of new space he was attempting to describe, and might any moment tumble into it bodily from the edge of the chair and disappear from view. John Silence, separated from him by three paces, sat with his eyes fixed upon the thin white face opposite, noting every word and every gesture with deep attention.
 
 ===Chinese===
-"您自然，寂静医生，从我这些结结巴巴的话语里明白了几分我所指的方向，尽管您或许还猜不到这新知识将我带入了多深的痛苦，也想不通何以识得空间的一种新开展，竟会沦为苦痛与惊惧之源。"
+“您自然，寂静医生，从我这些结结巴巴的话语里明白了几分我所指的方向，尽管您或许还猜不到这新知识将我带入了多深的痛苦，也想不通何以识得空间的一种新开展，竟会沦为苦痛与惊惧之源。”
 
 雷辛·马奇先生记起椅子挪不动，便尽其想凑近对面那位专注之人的渴望，做了件退而求其次的事——他坐到坐垫的最前沿，翘起二郎腿，双手比画着，仿佛他已望见他正竭力描绘的那片新空间之境，随时都会从椅子边上连人带身栽进去、没了踪影。约翰·寂静与他隔着三步之遥，坐着，目光定定地落在对面那张瘦白的脸上，一字一句、一举一停都看得入微。
 
@@ -8767,13 +8766,13 @@ Mr. Racine Mudge, remembering that the chair would not move, did the next best t
 "Now, you may begin to grasp something of what I am coming to."
 
 ===Chinese===
-"我们如今所坐的这间屋子，寂静医生，有一面对着空间——对着高维空间——是敞开的。一只合上的盒子，不过是*看似*合上罢了。不弄破表皮，也有法子进出一个肥皂泡。"
+“我们如今所坐的这间屋子，寂静医生，有一面对着空间——对着高维空间——是敞开的。一只合上的盒子，不过是*看似*合上罢了。不弄破表皮，也有法子进出一个肥皂泡。”
 
-"你这话对我并非新鲜。"医生温和地插言。
+“你这话对我并非新鲜。”医生温和地插言。
 
-"由此，若高维空间存在，而我们的世界与它接壤、且部分地置身其中，那么必然的结果便是：一切事物，我们都只看得见其中一部分。我们从未见过它们真实而完整的形状。我们看见它们的长宽高三维，却看不见那第四维。那新的方向对我们是隐没的，当我拿起一本书、把手沿它兜上一圈时，我其实并未真正绕满一整圈。任何事物，我们只觉察到存在于我们三维之内的那些部分；其余的尽从我们眼前溜走。可是一旦我们学会在高维空间里去看，事物便会显出它们本来的样子。只不过这样一来，它们便几乎认不出来了！
+“由此，若高维空间存在，而我们的世界与它接壤、且部分地置身其中，那么必然的结果便是：一切事物，我们都只看得见其中一部分。我们从未见过它们真实而完整的形状。我们看见它们的长宽高三维，却看不见那第四维。那新的方向对我们是隐没的，当我拿起一本书、把手沿它兜上一圈时，我其实并未真正绕满一整圈。任何事物，我们只觉察到存在于我们三维之内的那些部分；其余的尽从我们眼前溜走。可是一旦我们学会在高维空间里去看，事物便会显出它们本来的样子。只不过这样一来，它们便几乎认不出来了！
 
-"现在，您大约开始能摸到我下面要说什么了。"
+“现在，您大约开始能摸到我下面要说什么了。”
 
 ===Original===
 "I am beginning to understand something of what you must have suffered," observed the doctor soothingly, "for I have made similar experiments myself, and only stopped just in time—"
@@ -8785,13 +8784,13 @@ Mr. Racine Mudge, remembering that the chair would not move, did the next best t
 "So, at least, I thought," he added, making a wry face. "I had reached the stage, you see, when I could imagine in a new dimension. I was able to conceive the shape of that new figure which is intrinsically different to all we know—the shape of the tessaract. I could perceive in four dimensions. When, therefore, I looked at a cube I could see all its sides at once. Its top was not foreshortened, nor its farther side and base invisible. I saw the whole thing out flat, so to speak. And this tessaract was bounded by cubes! Moreover, I also saw its content—its insides."
 
 ===Chinese===
-"我开始明白几分你必定受过的苦了。"医生抚慰地说，"因为我自己也做过类似的实验，只是及时收了手——"
+“我开始明白几分你必定受过的苦了。”医生抚慰地说，“因为我自己也做过类似的实验，只是及时收了手——”
 
-"您是这世上唯一能听、能懂，*又能*同情的人！"马奇先生叫道，一面抓住他的手紧紧握着，一面说。那钉死的椅子，阻止了他进一步的激动。
+“您是这世上唯一能听、能懂，*又能*同情的人！”马奇先生叫道，一面抓住他的手紧紧握着，一面说。那钉死的椅子，阻止了他进一步的激动。
 
-"嗯，"他停了片刻又接着说，"我弄来了器具和上了色的木块，着手实际操演，并仔细依着说明，直到我对四维空间有了一个能上手操作的概念。那超立方体——以立方体为界面的图形——我背得烂熟。也就是说，我心知其形、心见其形，因为我的眼睛，自然永远无法容纳一个新的维度，我的手脚也无法去把弄它。
+“嗯，”他停了片刻又接着说，“我弄来了器具和上了色的木块，着手实际操演，并仔细依着说明，直到我对四维空间有了一个能上手操作的概念。那超立方体——以立方体为界面的图形——我背得烂熟。也就是说，我心知其形、心见其形，因为我的眼睛，自然永远无法容纳一个新的维度，我的手脚也无法去把弄它。
 
-"至少，我那时是这么想的。"他扮了个鬼脸，又补道。"您看，我已到了能在新的维度里去想象的阶段。我已能构想那个在本质上与我们一切所知截然不同的新图形的形状——那超立方体的形状。我能在四维里去感知。于是，当我看一只立方体时，我能一眼看见它所有的面。它的顶并不因透视而缩短，它的远侧和底也并非看不见。可以这么说，我把整件东西平平地看了个通透。而这一只超立方体，是以立方体为界的！不仅如此，我还看见了它的内涵——它的内里。"
+“至少，我那时是这么想的。”他扮了个鬼脸，又补道。“您看，我已到了能在新的维度里去想象的阶段。我已能构想那个在本质上与我们一切所知截然不同的新图形的形状——那超立方体的形状。我能在四维里去感知。于是，当我看一只立方体时，我能一眼看见它所有的面。它的顶并不因透视而缩短，它的远侧和底也并非看不见。可以这么说，我把整件东西平平地看了个通透。而这一只超立方体，是以立方体为界的！不仅如此，我还看见了它的内涵——它的内里。”
 
 ===Original===
 "You were not yourself able to enter this new world," interrupted Dr. Silence.
@@ -8799,9 +8798,9 @@ Mr. Racine Mudge, remembering that the chair would not move, did the next best t
 "Not then. I was only able to conceive intuitively what it was like and how exactly it must look. Later, when I slipped in there and saw objects in their entirety, unlimited by the paucity of our poor three measurements, I very nearly lost my life. For, you see, space does not stop at a single new dimension, a fourth. It extends in all possible new ones, and we must conceive it as containing any number of new dimensions. In other words, there is no space at all, but only a spiritual condition. But, meanwhile, I had come to grasp the strange fact that the objects in our normal world appear to us only partially."
 
 ===Chinese===
-"你自己还没能走进这个新世界。"寂静医生插言道。
+“你自己还没能走进这个新世界。”寂静医生插言道。
 
-"那时还不能。我只不过能凭直觉构想它是什么模样、它确切的样貌该当如何。后来，当我滑进了那里，看见事物那不受我们可怜三维之贫乏所限的、完整的全貌之时，我险些丢了性命。因为您看，空间并不止于一个新维度、不止于第四维。它向一切可能的新维度延伸，我们得把它设想成包容着任意多个新维度。换句话说，根本无所谓空间，唯有心灵的境界而已。但与此同时，我已领会到那桩古怪的事实：我们寻常世界里的种种事物，在我们看来只是部分的呈现。"
+“那时还不能。我只不过能凭直觉构想它是什么模样、它确切的样貌该当如何。后来，当我滑进了那里，看见事物那不受我们可怜三维之贫乏所限的、完整的全貌之时，我险些丢了性命。因为您看，空间并不止于一个新维度、不止于第四维。它向一切可能的新维度延伸，我们得把它设想成包容着任意多个新维度。换句话说，根本无所谓空间，唯有心灵的境界而已。但与此同时，我已领会到那桩古怪的事实：我们寻常世界里的种种事物，在我们看来只是部分的呈现。”
 
 ===Original===
 Mr. Mudge moved farther forward till he was balanced dangerously on the very edge of the chair. "From this starting point," he resumed, "I began my studies and experiments, and continued them for years. I had money, and I was without friends. I lived in solitude and experimented. My intellect, of course, had little part in the work, for intellectually it was all unthinkable. Never was the limitation of mere reason more plainly demonstrated. It was mystically, intuitively, spiritually that I began to advance. And what I learnt, and knew, and did is all impossible to put into language, since it all describes experiences transcending the experiences of men. It is only some of the results—what you would call the symptoms of my disease—that I can give you, and even these must often appear absurd contradictions and impossible paradoxes.
@@ -8809,9 +8808,9 @@ Mr. Mudge moved farther forward till he was balanced dangerously on the very edg
 "I can only tell you, Dr. Silence"—his manner became exceedingly impressive—"that I reached sometimes a point of view whence all the great puzzle of the world became plain to me, and I understood what they call in the Yoga books 'The Great Heresy of Separateness'; why all great teachers have urged the necessity of man loving his neighbour as himself; how men are all really one; and why the utter loss of self is necessary to salvation and the discovery of the true life of the soul."
 
 ===Chinese===
-马奇先生又往前挪了挪，挪到险险地坐在椅子最边上。"从这一起点出发，"他接着说，"我开始了我多年的钻研与实验，年复一年。我有钱，又没有朋友。我独居，操演。在这其中，我的理智自然所起的作用甚微，因为就理智而言，这一切都无从设想。纯粹的理性所受的限制，从未被揭示得如此彰明。我是从神秘、直觉、心灵之上开始向前迈步的。而我所学、所知、所行的一切，全都没法诉诸语言，因为它们描绘的全是超乎世人经验的经历。我能给您的，只不过是其中一些结果——也就是您会称作我那病之症候的东西——而且即便这些，也往往必显得是荒唐的自相矛盾、是不可能的悖论。
+马奇先生又往前挪了挪，挪到险险地坐在椅子最边上。“从这一起点出发，”他接着说，“我开始了我多年的钻研与实验，年复一年。我有钱，又没有朋友。我独居，操演。在这其中，我的理智自然所起的作用甚微，因为就理智而言，这一切都无从设想。纯粹的理性所受的限制，从未被揭示得如此彰明。我是从神秘、直觉、心灵之上开始向前迈步的。而我所学、所知、所行的一切，全都没法诉诸语言，因为它们描绘的全是超乎世人经验的经历。我能给您的，只不过是其中一些结果——也就是您会称作我那病之症候的东西——而且即便这些，也往往必显得是荒唐的自相矛盾、是不可能的悖论。
 
-"我只能告诉您，寂静医生——"他的神态变得极有分量——"我有时会到达一个视角，从那里望去，这世界一切的大谜团于我都豁然开朗，我明白了瑜伽经典里所谓的'分离之大异端'；明白了何以一切大导师都力劝人须爱人如己；明白了人原来本是一体；又何以自我的彻底丧失，乃得救与发现灵魂真生命之所必需。"
+“我只能告诉您，寂静医生——”他的神态变得极有分量——“我有时会到达一个视角，从那里望去，这世界一切的大谜团于我都豁然开朗，我明白了瑜伽经典里所谓的‘分离之大异端’；明白了何以一切大导师都力劝人须爱人如己；明白了人原来本是一体；又何以自我的彻底丧失，乃得救与发现灵魂真生命之所必需。”
 
 ===Original===
 He paused a moment and drew breath.
@@ -8827,13 +8826,13 @@ He stammered and showed visible signs of distress.
 ===Chinese===
 他停了停，喘了口气。
 
-"你的这些玄想，早就是我自己的了。"医生平静地说。"我完全体会得到你这些话的分量。人无疑根本不是彼此分离的——并非他们所想象的那种分离——"
+“你的这些玄想，早就是我自己的了。”医生平静地说。“我完全体会得到你这些话的分量。人无疑根本不是彼此分离的——并非他们所想象的那种分离——”
 
-"这一切关于那更高得多的高维空间的事，我当然只是隐约地、十分隐约地构想过，"对方接着说，声音又一跳一跳地高了起来；"可真正发生在我身上的，是那桩较卑微的意外——那较简单的灾祸——哎呀，天哪，我该怎么说才好——？"
+“这一切关于那更高得多的高维空间的事，我当然只是隐约地、十分隐约地构想过，”对方接着说，声音又一跳一跳地高了起来；“可真正发生在我身上的，是那桩较卑微的意外——那较简单的灾祸——哎呀，天哪，我该怎么说才好——？”
 
 他结巴起来，脸上明显露出痛苦之色。
 
-"其实简单说来是这样，"他忽然一串话涌了出来，"作为我多年实验的结果，我竟在某一天连人带身地滑进了下一个世界，滑进了四维的世界，却又说不清自己是怎样到达那里的、又怎样能再回去。也就是说，我发现我寻常的三维肉身，不过是我那更高的四维之身的一种表达——一种投影！
+“其实简单说来是这样，”他忽然一串话涌了出来，“作为我多年实验的结果，我竟在某一天连人带身地滑进了下一个世界，滑进了四维的世界，却又说不清自己是怎样到达那里的、又怎样能再回去。也就是说，我发现我寻常的三维肉身，不过是我那更高的四维之身的一种表达——一种投影！
 
 ===Original===
 "Now you understand what I meant much earlier in our talk when I spoke of chance. I cannot control my entrance or exit. Certain people, certain human atmospheres, certain wandering forces, thoughts, desires even—the radiations of certain combinations of colour, and above all, the vibrations of certain kinds of music, will suddenly throw me into a state of what I can only describe as an intense and terrific inner vibration—and behold I am off! Off in the direction at right angles to all our known directions! Off in the direction the cube takes when it begins to trace the outlines of the new figure! Off into my breathless and semi-divine Higher Space! Off, *inside myself*, into the world of four dimensions!"
@@ -8843,11 +8842,11 @@ He gasped and dropped back into the depths of the immovable chair.
 "And there," he whispered, his voice issuing from among the cushions, "there I have to stay until these vibrations subside, or until they do something which I cannot find words to describe properly or intelligibly to you—and then, behold, I am back again. First, that is, I disappear. Then I reappear."
 
 ===Chinese===
-"现在您明白，我们谈的话一开始我所说的偶然是什么意思了吧。我控制不了我的出入。某些人、某些人的气场、某些游荡的力量、念头、甚至欲望——某些色彩组合的辐射，尤其是，某些音乐的振动，会猛地将我抛入一种我只能形容为剧烈而骇人的内在震颤的状态——你看，我就此去了！朝着与我们所知一切方向皆成直角的方向而去！朝着立方体开始描画那新图形轮廓时所取的方向而去！朝着我那令人屏息的、半神半圣的高维空间而去！朝着，*在我自身之内*，朝着那四维的世界而去！"
+“现在您明白，我们谈的话一开始我所说的偶然是什么意思了吧。我控制不了我的出入。某些人、某些人的气场、某些游荡的力量、念头、甚至欲望——某些色彩组合的辐射，尤其是，某些音乐的振动，会猛地将我抛入一种我只能形容为剧烈而骇人的内在震颤的状态——你看，我就此去了！朝着与我们所知一切方向皆成直角的方向而去！朝着立方体开始描画那新图形轮廓时所取的方向而去！朝着我那令人屏息的、半神半圣的高维空间而去！朝着，*在我自身之内*，朝着那四维的世界而去！”
 
 他倒抽一口气，跌回那不可移动的椅子的深处。
 
-"在那里，"他低语道，声音从靠垫之间传出，"我只好待下去，直到这些振动平息，或者直到它们作了某件我没法向您妥帖而分明地形容的事——而后，你看，我又回来了。也就是说，我先消失。然后我又重现。"
+“在那里，”他低语道，声音从靠垫之间传出，“我只好待下去，直到这些振动平息，或者直到它们作了某件我没法向您妥帖而分明地形容的事——而后，你看，我又回来了。也就是说，我先消失。然后我又重现。”
 
 ===Original===
 "Just so," exclaimed Dr. Silence, "and that is why a few—"
@@ -8857,9 +8856,9 @@ He gasped and dropped back into the depths of the immovable chair.
 Mr. Mudge stopped and again mopped his brow. A light trembling ran over the surface of his small body like wind over grass. He still held tightly to the arms of the chair.
 
 ===Chinese===
-"正是如此，"寂静医生叫道，"这便是何以方才——"
+“正是如此，”寂静医生叫道，“这便是何以方才——”
 
-"何以方才片刻之前，"马奇先生从他嘴里抢过话头，"您发现我没了，又看见我回来。那倒霉德国乐队的乐声把我送走的。您对我那一阵用力的想念又把我带了回来——待到那乐队停了它的瓦格纳。我看见您走向窥孔，也看见巴克随后想去看的念头。于我而言，没有什么内里是藏得住的。我能看见内里。当处于那状态之时，您的心，正如您的身，其内涵对我敞开如白昼。唉，天哪，唉，天哪，唉，天哪！"
+“何以方才片刻之前，”马奇先生从他嘴里抢过话头，“您发现我没了，又看见我回来。那倒霉德国乐队的乐声把我送走的。您对我那一阵用力的想念又把我带了回来——待到那乐队停了它的瓦格纳。我看见您走向窥孔，也看见巴克随后想去看的念头。于我而言，没有什么内里是藏得住的。我能看见内里。当处于那状态之时，您的心，正如您的身，其内涵对我敞开如白昼。唉，天哪，唉，天哪，唉，天哪！”
 
 马奇先生停下来，又抹了一把额头。一阵轻微的颤栗掠过他那小小的身躯表面，像风掠过青草。他仍紧紧抓着椅子的扶手。
 
@@ -8875,15 +8874,15 @@ Mr. Mudge nodded a perspiring face in reply.
 "The spirit, of course, can never sleep. Only the body becomes unconscious," interposed John Silence.
 
 ===Chinese===
-"起初，"他过了一会儿又往下说，"我这些新经历鲜明有趣得很，我一点也没觉得惊慌。根本顾不上。惊慌是稍后才来的。"
+“起初，”他过了一会儿又往下说，“我这些新经历鲜明有趣得很，我一点也没觉得惊慌。根本顾不上。惊慌是稍后才来的。”
 
-"这么说，你当真深入那境界到足以把自身当作其中寻常一份子来体验了？"医生问，身子前倾，深感兴趣。
+“这么说，你当真深入那境界到足以把自身当作其中寻常一份子来体验了？”医生问，身子前倾，深感兴趣。
 
 马奇先生点了点那张冒着汗的脸，权作回答。
 
-"我体验过，"他低语，"确凿无疑地体验过。我这就说到那里。这事起初发生在夜里，那时我发觉，睡眠并未带来意识的失落——"
+“我体验过，”他低语，“确凿无疑地体验过。我这就说到那里。这事起初发生在夜里，那时我发觉，睡眠并未带来意识的失落——”
 
-"心灵，自然是从不入眠的。失去知觉的只是肉身。"约翰·寂静插话。
+“心灵，自然是从不入眠的。失去知觉的只是肉身。”约翰·寂静插话。
 
 ===Original===
 "Yes, we know that—theoretically. At night, of course, the spirit is active elsewhere, and we have no memory of where and how, simply because the brain stays behind and receives no record. But I found that, while remaining conscious, I also retained memory. I had attained to the state of continuous consciousness, for at night I regularly, with the first approaches of drowsiness, entered *nolens volens* the four-dimensional world.
@@ -8893,11 +8892,11 @@ Mr. Mudge nodded a perspiring face in reply.
 "Perfectly," interrupted John Silence, noticing the increase of the other's excitement, "I understand exactly. But now, please, tell me a little more of this alarm you experienced, and how it affected you."
 
 ===Chinese===
-"是，这个我们知道——理论上知道。夜里，心灵自然在别处活跃，而我们之所以不记得身在何处、所为何事，不过是因为头脑被留了下来、收不到任何记录。可我却发觉，在保持清醒的同时，我也保住了记忆。我已达到连续意识的境地，因为夜里，每当头一阵困倦袭来，我便不论情愿与否地、身不由己地，进入那四维的世界。
+“是，这个我们知道——理论上知道。夜里，心灵自然在别处活跃，而我们之所以不记得身在何处、所为何事，不过是因为头脑被留了下来、收不到任何记录。可我却发觉，在保持清醒的同时，我也保住了记忆。我已达到连续意识的境地，因为夜里，每当头一阵困倦袭来，我便不论情愿与否地、身不由己地，进入那四维的世界。
 
-"有一阵子这事夜夜如此，我无法控制；不过后来我找到了一种更好地加以调控的法子。在那更高的——那四维的——身体里，睡眠似乎并不必要。也许是吧。可我宁愿千百倍地换取那酣沉的睡眠，也不愿换得这知识。因为我既无法掌控自己的行止，便只能来回游荡，又因我的半成之姿、过早到来之故，被吸引到这新世界里那些令我越发惊恐的地带。那是一个庞然的世界，其可怖的荒芜与漂流，与我们一切所见所知全然不同，我甚至无法对其中那些景象、物事和生灵的性质稍作暗示。不止如此，我甚至连它们都记不住。我此刻连在心里把它们浮现出来都做不到，所能追忆的，只有它们*在我心上留下的印象*——那一切的恐怖与毁灭性的惊惧。比如说，同时身处数地——"
+“有一阵子这事夜夜如此，我无法控制；不过后来我找到了一种更好地加以调控的法子。在那更高的——那四维的——身体里，睡眠似乎并不必要。也许是吧。可我宁愿千百倍地换取那酣沉的睡眠，也不愿换得这知识。因为我既无法掌控自己的行止，便只能来回游荡，又因我的半成之姿、过早到来之故，被吸引到这新世界里那些令我越发惊恐的地带。那是一个庞然的世界，其可怖的荒芜与漂流，与我们一切所见所知全然不同，我甚至无法对其中那些景象、物事和生灵的性质稍作暗示。不止如此，我甚至连它们都记不住。我此刻连在心里把它们浮现出来都做不到，所能追忆的，只有它们*在我心上留下的印象*——那一切的恐怖与毁灭性的惊惧。比如说，同时身处数地——”
 
-"完全明白。"约翰·寂静注意到对方越发激动，便插言道，"我完全懂得。可现在，请你再跟我多讲一点你所经历的这份惊慌，以及它如何影响了你。"
+“完全明白。”约翰·寂静注意到对方越发激动，便插言道，“我完全懂得。可现在，请你再跟我多讲一点你所经历的这份惊慌，以及它如何影响了你。”
 
 ===Original===
 "It's not the disappearing and reappearing *per se* that I mind," continued Mr. Mudge, "so much as certain other things. It's seeing people and objects in their weird entirety, in their true and complete shapes, that is so distressing. It introduces me to a world of monsters. Horses, dogs, cats, all of which I loved; people, trees, children; all that I have considered beautiful in life—everything, from a human face to a cathedral—appear to me in a different shape and aspect to all I have known before. I cannot perhaps convince you why this should be terrible, but I assure you that it is so. To hear the human voice proceeding from this novel appearance which I scarcely recognise as a human body is ghastly, simply ghastly. To see inside everything and everybody is a form of insight peculiarly distressing. To be so confused in geography as to find myself one moment at the North Pole, and the next at Clapham Junction—or possibly at both places simultaneously—is absurdly terrifying. Your imagination will readily furnish other details without my multiplying my experiences now. But you have no idea what it all means, and how I suffer."
@@ -8905,7 +8904,7 @@ Mr. Mudge nodded a perspiring face in reply.
 Mr. Mudge paused in his panting account and lay back in his chair. He still held tightly to the arms as though they could keep him in the world of sanity and three measurements, and only now and again released his left hand in order to mop his face. He looked very thin and white and oddly unsubstantial, and he stared about him as though he saw into this other space he had been talking about.
 
 ===Chinese===
-"我所在意的，倒不是那消失与重现本身，"马奇先生接着说，"而是另外一些事。是看见人与物那怪诞的全体、那真实而完整的形状，才这般令人难堪。它把我引入了一个怪物的世界。马、狗、猫，这些我素来所爱的；人、树、孩童；一切我在生命中曾视作美的——从一张人脸到一座大教堂，每一件——在我眼里都呈现出与我从前所知全然不同的形状和面貌。我也许无法说服您这为何可怖，可我向您保证，它确是如此。听见人声从这副我几乎认不出是人身的崭新模样里发出，是可怖的，简直可怖。能看穿一切物、一切人的内里，是这样一种分外折磨人的洞见。在地理想象上混乱到这一刻还在北极、下一刻就到了克拉珀姆交汇站——又或者可能同时身处两地——是荒唐得令人惊惧的。其余的细节，您的想象力尽可轻易补足，无须我在此一一罗列我的经历。可您不知道这一切意味着什么，不知道我怎样受苦。"
+“我所在意的，倒不是那消失与重现本身，”马奇先生接着说，“而是另外一些事。是看见人与物那怪诞的全体、那真实而完整的形状，才这般令人难堪。它把我引入了一个怪物的世界。马、狗、猫，这些我素来所爱的；人、树、孩童；一切我在生命中曾视作美的——从一张人脸到一座大教堂，每一件——在我眼里都呈现出与我从前所知全然不同的形状和面貌。我也许无法说服您这为何可怖，可我向您保证，它确是如此。听见人声从这副我几乎认不出是人身的崭新模样里发出，是可怖的，简直可怖。能看穿一切物、一切人的内里，是这样一种分外折磨人的洞见。在地理想象上混乱到这一刻还在北极、下一刻就到了克拉珀姆交汇站——又或者可能同时身处两地——是荒唐得令人惊惧的。其余的细节，您的想象力尽可轻易补足，无须我在此一一罗列我的经历。可您不知道这一切意味着什么，不知道我怎样受苦。”
 
 马奇先生在他气喘吁吁的讲述里停了下来，靠回椅子里。他仍紧紧攥着扶手，仿佛它们能把他留在这清醒而三维的世界里，只是偶或松开左手去抹一把脸。他看上去极瘦、极白，古怪地虚渺不实，他四下张望着，仿佛已望进他所讲的那个别样的空间里去了。
 
@@ -8925,7 +8924,7 @@ After a pause that prolonged itself into minutes, he crossed the room and unlock
 The perspiring son of the Essex bargeman and the woman of Normandy bent his head several times in assent, but uttered no word in reply.
 
 ===Chinese===
-"治愈您，马奇先生，几乎令人惋惜。"他终于说道。"您正走在发现伟大事物的道上。尽管您也许会在此过程中失了性命——也就是说，失了您在这三维世界里的性命——可您由此所失的并无多大价值——我知道您会原谅我这话里的冒昧——而您也许会得到那远为宏大的东西。您的苦痛，自然在于您往返于两个世界之间，从未全然身处其一。还有，我多少猜想——虽说我不能凭任何亲身实验来断定这一点——您这里那里，甚至已深入过四维以上的空间，因而经历了您所说的那份惊惧。"
+“治愈您，马奇先生，几乎令人惋惜。”他终于说道。“您正走在发现伟大事物的道上。尽管您也许会在此过程中失了性命——也就是说，失了您在这三维世界里的性命——可您由此所失的并无多大价值——我知道您会原谅我这话里的冒昧——而您也许会得到那远为宏大的东西。您的苦痛，自然在于您往返于两个世界之间，从未全然身处其一。还有，我多少猜想——虽说我不能凭任何亲身实验来断定这一点——您这里那里，甚至已深入过四维以上的空间，因而经历了您所说的那份惊惧。”
 
 这位埃塞克斯驳船工与诺曼底女子所生的、汗涔涔的儿子，连点了几下头表示赞同，却未置一词作答。
 
@@ -8937,11 +8936,11 @@ Mr. Mudge, sitting in his immovable chair, began to tremble slightly. A wind aga
 "You are merely talking to gain time," he said hurriedly, in a shaking voice. "This thinking aloud delays us. I see ahead what you are coming to, only please be quick, for something is going to happen. A band is again coming down the street, and if it plays—if it plays Wagner—I shall be off in a twinkling."
 
 ===Chinese===
-"某种古怪的通灵禀赋，无疑可追溯到您的前生之一，助长了您这'病'的滋长；而您未曾在中学或大学受过正规的训练、未曾被那可怜的理智领进那些被谬称为知识的死胡同，这一点又进一步促使您沿着直接内在体验的路线飞快地前行。您所预示的那一切知识，当然没有一丝一毫是经由感官来到您这里的。"
+“某种古怪的通灵禀赋，无疑可追溯到您的前生之一，助长了您这‘病’的滋长；而您未曾在中学或大学受过正规的训练、未曾被那可怜的理智领进那些被谬称为知识的死胡同，这一点又进一步促使您沿着直接内在体验的路线飞快地前行。您所预示的那一切知识，当然没有一丝一毫是经由感官来到您这里的。”
 
 马奇先生坐在那不可移动的椅子里，开始微微发抖。仿佛又有一阵风掠过他的表面，又一次奇异地使它波动起来，如同一片草地。
 
-"您不过是在拖延时间。"他声音发抖、急急地说。"您这样把心里话念出来，耽误了我们。我看得到您下面要说什么，只是请您快些，因为要有事发生了。又有一支乐队正沿街而来，它要是奏起来——要是奏起瓦格纳——我眨眼间就要去了。"
+“您不过是在拖延时间。”他声音发抖、急急地说。“您这样把心里话念出来，耽误了我们。我看得到您下面要说什么，只是请您快些，因为要有事发生了。又有一支乐队正沿街而来，它要是奏起来——要是奏起瓦格纳——我眨眼间就要去了。”
 
 ===Original===
 "Precisely. I will be quick. I was leading up to the point of how to effect your cure. The way is this: You must simply learn to *block the entrances*."
@@ -8957,15 +8956,15 @@ Mr. Mudge, sitting in his immovable chair, began to tremble slightly. A wind aga
 Mr. Mudge sat bolt upright in his chair to listen, and John Silence cleared his throat and began to read slowly in a very distinct voice.
 
 ===Chinese===
-"正是。我这就快些。我正要说到如何着手治您这病。法子是这样的：您只须学会*堵住那些入口*。"
+“正是。我这就快些。我正要说到如何着手治您这病。法子是这样的：您只须学会*堵住那些入口*。”
 
-"对，对，千真万确！"那小个子叫道，在椅子深处紧张地躲来闪去。"可看在空间的份上，这要怎么做到？"
+“对，对，千真万确！”那小个子叫道，在椅子深处紧张地躲来闪去。“可看在空间的份上，这要怎么做到？”
 
-"靠凝神定念。那些入口，全在您的内里，尽管色彩、音乐之类的外在事物会引您走向它们。这些外在之物您无从指望将之毁去，可那些入口一旦堵上，它们便只能把您引到砖墙之前、封闭的甬道之中。您将再也找不到那条路。"
+“靠凝神定念。那些入口，全在您的内里，尽管色彩、音乐之类的外在事物会引您走向它们。这些外在之物您无从指望将之毁去，可那些入口一旦堵上，它们便只能把您引到砖墙之前、封闭的甬道之中。您将再也找不到那条路。”
 
-"快，快！"椅子里那颠动不止的身影叫道。"这凝神定念要怎么做到？"
+“快，快！”椅子里那颠动不止的身影叫道。“这凝神定念要怎么做到？”
 
-"这本小书，"寂静医生平静地接着说，"会向您讲明法子。"他敲了敲封皮。"现在让我给您读几条简单的指引——我看出您已猜到——这些全是我本人在同一方向上的亲身经历所写成的。照这些指引去做，您便不会再进入高维空间的状态。那些入口将被有效地堵上。"
+“这本小书，”寂静医生平静地接着说，“会向您讲明法子。”他敲了敲封皮。“现在让我给您读几条简单的指引——我看出您已猜到——这些全是我本人在同一方向上的亲身经历所写成的。照这些指引去做，您便不会再进入高维空间的状态。那些入口将被有效地堵上。”
 
 马奇先生在椅子里挺直了腰板来听，约翰·寂静清了清嗓子，开始用十分清晰的嗓音慢慢地读起来。
 
@@ -8981,7 +8980,7 @@ Mr. Racine Mudge heard it. He uttered a sharp, squeaking cry and twisted his arm
 
 雷辛·马奇先生听见了。他发出一声尖锐刺耳的惊叫，两条胳膊神经质地使劲绞住椅子。一张凄楚的、几乎要落泪的神情在他发白的脸上漫开来。灰色的阴影随之而来——那是恐惧的灰。他开始抽搐般地挣扎。
 
-"抓紧我！抓住我！看在上帝份上，把我留在这儿！我已在飞冲之中了。哦，太可怕了！"他痛苦的声调里叫道，声音细如芦管。
+“抓紧我！抓住我！看在上帝份上，把我留在这儿！我已在飞冲之中了。哦，太可怕了！”他用痛苦的声调叫道，声音细如芦管。
 
 ===Original===
 Dr. Silence made a plunge forward to seize him, but in a flash, before he could cover the space between them, Mr. Racine Mudge, screaming and struggling, seemed to shoot past him into invisibility. He disappeared like an arrow from a bow propelled at infinite speed, and his voice no longer sounded in the external air, but seemed in some curious way to make itself heard somewhere within the depths of the doctor's own being. It was almost like a faint singing cry in his head, like a voice of dream, a voice of vision and unreality.
@@ -8995,11 +8994,11 @@ The doctor, accustomed to rapid decisions and even more rapid action, remembered
 ===Chinese===
 寂静医生一个箭步上前去抓他，可一闪之间，还没等他越过两人之间的距离，雷辛·马奇先生便尖叫着、挣扎着，仿佛从他身旁射了过去，射入了无形。他像一支以无限之速射出的箭那样消失了，而他的声音不再响在外面的空气里，却仿佛以某种古怪的方式，在医生自己生命的深处某处响了起来。那几乎像他脑中一声隐约的、歌唱般的呼喊，像梦中的声音，像幻象与虚妄之声。
 
-"酒，酒！"那声音叫道，"给我酒！这是最快的法子。酒，趁我还够得着！"
+“酒，酒！”那声音叫道，“给我酒！这是最快的法子。酒，趁我还够得着！”
 
-这位医生素来惯于当机立断，行事更比决断还快，他记起壁炉架上搁着一只白兰地酒瓶，不出一秒便已抓在手中，朝那方才尚有那看得见的马奇所坐的椅子上方的空间伸去。随即，就在他眼前，还没等他拧开那金属瓶塞，他便看见那只封口的玻璃瓶里，液面下沉、见少，仿佛有什么人正凶猛而贪婪地大口吞饮着里面的酒。
+这位医生素来惯于当机立断，行事更比决断还快，他记起壁炉架上搁着一只白兰地酒瓶，不出一秒便已抓在手中，朝方才马奇仍可见时所坐椅子上方的空间伸去。随即，就在他眼前，还没等他拧开那金属瓶塞，他便看见那只封口的玻璃瓶里，液面下沉、见少，仿佛有什么人正凶猛而贪婪地大口吞饮着里面的酒。
 
-"谢了！够了！它麻痹了那些振动！"他体内那隐约的声音叫道，他随即把酒瓶收回，放回壁炉架上。他明白了，在马奇眼下的状态里，那瓶子有一面对空间是敞开的，他尽可不拔瓶塞便喝到酒。他方才听了那么长一大段描绘，要找印证，再没有比这更有趣的了。
+“谢了！够了！它麻痹了那些振动！”他体内那隐约的声音叫道，他随即把酒瓶收回，放回壁炉架上。他明白了，在马奇眼下的状态里，那瓶子有一面对空间是敞开的，他尽可不拔瓶塞便喝到酒。他方才听了那么长一大段描绘，要找印证，再没有比这更有趣的了。
 
 ===Original===
 But the next moment—the very same moment it almost seemed—the German band stopped midway in its tune—and there was Mr. Mudge back in his chair again, gasping and panting!
@@ -9013,7 +9012,7 @@ But the brief interruption gave Dr. Silence a moment in which to collect his sca
 ===Chinese===
 可下一刻——几乎像是同一刻——那德国乐队奏到半句停了下来——而马奇先生已回到了他的椅子上，气喘吁吁！
 
-"快！"他尖叫，"叫那乐队停下！叫他们走！抓住我！堵上那些入口！堵上那些入口！把那本红书给我！哦，哦，哦——呀——！！！"
+“快！”他尖叫，“叫那乐队停下！叫他们走！抓住我！堵上那些入口！堵上那些入口！把那本红书给我！哦，哦，哦——呀——！！！”
 
 乐声又响了起来。方才不过是一时中断。《唐豪瑟》进行曲重新奏起，这回快到了惊人的速度，听起来像一支急促的两步舞曲，仿佛那些乐器正与时间赛跑。
 
@@ -9025,7 +9024,7 @@ Yet, even as he did so, and felt the wriggling form underneath him, it began to 
 John Silence half rose up to watch. Racine Mudge, his face distorted beyond all recognition, was making a marvellous inward movement, as though doubling back upon himself. He turned funnel-wise like water in a whirling vortex, and then appeared to break up somewhat as a reflection breaks up and divides in a distorting convex mirror. He went neither forward nor backwards, neither to the right nor the left, neither up nor down. But he went. He went utterly. He simply flashed away out of sight like a vanishing projectile.
 
 ===Chinese===
-然而，即便在他这样做、感觉到身下那扭动身形的同时，那身形已开始融化、滑脱，像空气，像水。那扶手椅的木头，竟不知怎地从他自己的胳膊与马奇的胳膊之间挣脱了出去。那被称为穿物——物质穿过物质——的现象发生了。这小个子仿佛真的在他自身的存在里搅作了一团。寂静医生勉强看得见他身下那张脸。那张脸皱缩着、发暗，仿佛出于某种巨大的内在用力。他听见那又细又像芦管的嗓音在他耳边喊"堵上那些入口，堵上那些入口！"接着——可这叫人怎么去描绘那无从描绘的事？
+然而，即便在他这样做、感觉到身下那扭动身形的同时，那身形已开始融化、滑脱，像空气，像水。那扶手椅的木头，竟不知怎地从他自己的胳膊与马奇的胳膊之间挣脱了出去。那被称为穿物——物质穿过物质——的现象发生了。这小个子仿佛真的在他自身的存在里搅作了一团。寂静医生勉强看得见他身下那张脸。那张脸皱缩着、发暗，仿佛出于某种巨大的内在用力。他听见那又细又像芦管的嗓音在他耳边喊“堵上那些入口，堵上那些入口！”接着——可这叫人怎么去描绘那无从描绘的事？
 
 约翰·寂静半直起身来看。雷辛·马奇，那张脸扭曲得判若两人，正作着一个奇妙的向内的动作，仿佛朝他自己身上折了回去。他如旋涡里的水一般，漏斗似的打着转，接着仿佛破碎开来，有点像映像在变形的凸面镜里破碎、分裂。他既不向前，也不向后；既不向右，也不向左；既不向上，也不向下。可他去了。他去得彻彻底底。他就像一颗消失的弹丸，倏地一闪，便没了踪影。
 
@@ -9041,7 +9040,7 @@ The foot was in his grasp one moment, and the next it seemed—this was the only
 
 那只脚前一瞬还在他掌中，下一瞬便仿佛——他只能这样来形容——钻进了他自己的皮肉骨血之中，同时又在他手之外、把手整个儿围住。它仿佛以某种惊人的方式与他自己的血肉搅在了一起。接着它便没了，他紧紧攥住的，不过是一团热气。
 
-"去了！去了！去了！"一个浑浊的低语声，在他自己意识的深处某处叫道。"失了！失了！失了！"它一遍遍重复，越来越轻，越来越轻，到末了终于归于虚无，而雷辛·马奇先生最后的痕迹，也随之一同消失了。
+“去了！去了！去了！”一个浑浊的低语声，在他自己意识的深处某处叫道。“失了！失了！失了！”它一遍遍重复，越来越轻，越来越轻，到末了终于归于虚无，而雷辛·马奇先生最后的痕迹，也随之一同消失了。
 
 ===Original===
 John Silence locked his red book and replaced it in the cabinet, which he fastened with a click, and when Barker answered the bell he inquired if Mr. Mudge had left a card upon the table. It appeared that he had, and when the servant returned with it, Dr. Silence read the address and made a note of it. It was in North London.
@@ -9057,17 +9056,17 @@ John Silence locked his red book and replaced it in the cabinet, which he fasten
 "And the umbrella."
 
 ===Chinese===
-约翰·寂静锁上他那本红书，放回柜中，"咔哒"一声锁好。待巴克应铃而来，他问起马奇先生可曾把名片留在桌上。据说留了，仆人取来时，寂静医生读了上面的地址，记了下来。地址在北伦敦。
+约翰·寂静锁上他那本红书，放回柜中，“咔哒”一声锁好。待巴克应铃而来，他问起马奇先生可曾把名片留在桌上。据说留了，仆人取来时，寂静医生读了上面的地址，记了下来。地址在北伦敦。
 
-"马奇先生走了。"他注意到巴克那惊惶的神色，平静地对他说。
+“马奇先生走了。”他注意到巴克那惊惶的神色，平静地对他说。
 
-"他没把帽子带走，先生。"
+“他没把帽子带走，先生。”
 
-"马奇先生如今所在之处，用不着帽子。"医生接着说，俯身拨了拨炉火。"不过他也许会回来取——"
+“马奇先生如今所在之处，用不着帽子。”医生接着说，俯身拨了拨炉火。“不过他也许会回来取——”
 
-"还有那把伞，先生。"
+“还有那把伞，先生。”
 
-"还有那把伞。"
+“还有那把伞。”
 
 ===Original===
 "He didn't go out *my* way, sir, if you please," stuttered the amazed servant, his curiosity overcoming his nervousness.
@@ -9077,9 +9076,9 @@ John Silence locked his red book and replaced it in the cabinet, which he fasten
 Barker bowed and went out of the room backwards, gasping and feeling round the inside of his collar with three very hot fingers of one hand.
 
 ===Chinese===
-"他可不是从*我*这边出去的，先生，恕我这么讲。"那惊愕的仆人结结巴巴地说，他的好奇压过了紧张。
+“他可不是从*我*这边出去的，先生，恕我这么讲。”那惊愕的仆人结结巴巴地说，他的好奇压过了紧张。
 
-"马奇先生有他自己来去的法子，他也乐意如此。他若是何时从门里回来，记着立刻领他来见我，要和善、温存地待他，什么也莫问。还有，记着，巴克，他不在的时候，要想着他的好，要同情他，要带着关爱去想他。马奇先生是个极受苦的先生。"
+“马奇先生有他自己来去的法子，他也乐意如此。他若是何时从门里回来，记着立刻领他来见我，要和善、温存地待他，什么也莫问。还有，记着，巴克，他不在的时候，要想着他的好，要同情他，要带着关爱去想他。马奇先生是个极受苦的先生。”
 
 巴克一躬身，倒退着出了屋子，喘着气，一只手的三根滚烫手指在衣领里面摸了一圈。
 
@@ -9097,10 +9096,10 @@ Dr. Silence looked up and saw Barker staring at him bewilderingly. It occurred t
 ===Chinese===
 两天之后，他送了一份电报进书房。寂静医生拆开一看，上头写着：
 
-"孟买。又滑了出来。一切平安。已堵上各入口。万分感谢。地址库克公司，伦敦。——马奇"
+“孟买。又滑了出来。一切平安。已堵上各入口。万分感谢。地址库克公司，伦敦。——马奇”
 
 寂静医生抬起头，看见巴克正一脸茫然地盯着他。他忽然想到，这仆人竟似已知道了电报的内容。
 
-"把马奇先生的东西打成包裹，"他简短地说，"地址写托马斯·库克父子公司，拉德门马戏广场。整一个月后寄到那里，注明'留交自取'。"
+“把马奇先生的东西打成包裹，”他简短地说，“地址写托马斯·库克父子公司，拉德门圆环广场。整一个月后寄到那里，注明‘留交自取’。”
 
-"是，先生。"巴克说，深叹一声出了屋子，临走匆匆瞥了一眼废纸篓——主人已把那张粉色的电报纸丢在了里头。
+“是，先生。”巴克说，深叹一声出了屋子，临走匆匆瞥了一眼废纸篓——主人已把那张粉色的电报纸丢在了里头。

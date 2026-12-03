@@ -20,9 +20,9 @@ The world, of course, asks for some plausible basis to which it can attach crede
 "Such a thing happened to *that* man!" it cries﻿—"a commonplace person like that! It is too absurd! There must be something wrong!"
 
 ===Chinese===
-世人，当然，总要求某个说得过去的基础来附上它的轻信——至少要求某个它能装模作样加以解释的东西。冒险型的那一类人它是懂得的：这类人身上自带一套对其刺激人生的充分解释，他们的性情明摆着会驱使他们走进那些催生奇遇的境况。世人对他们别无所求，心满意足。可 dull 而平庸的小人物，却没有资格遭遇什么离奇之事；世人既已被引导着做了别的指望，便对他们大失所望，甚至不无震惊。它那自满的判词被粗暴地搅乱了。
+世人，当然，总要求某个说得过去的基础来附上它的轻信——至少要求某个它能装模作样加以解释的东西。冒险型的那一类人它是懂得的：这类人身上自带一套对其刺激人生的充分解释，他们的性情明摆着会驱使他们走进那些催生奇遇的境况。世人对他们别无所求，心满意足。可枯燥而平庸的小人物，却没有资格遭遇什么离奇之事；世人既已被引导着做了别的指望，便对他们大失所望，甚至不无震惊。它那自满的判词被粗暴地搅乱了。
 
-"这样的事竟然发生在*那个*人身上！"它嚷道——"那样一个平庸的人！太荒唐了！一定哪里出了岔子！"
+“这样的事竟然发生在*那个*人身上！”它嚷道——“那样一个平庸的人！太荒唐了！一定哪里出了岔子！”
 
 ===Original===
 Yet there could be no question that something did actually happen to little Arthur Vezin, something of the curious nature he described to Dr. Silence. Outwardly or inwardly, it happened beyond a doubt, and in spite of the jeers of his few friends who heard the tale, and observed wisely that "such a thing might perhaps have come to Iszard, that crackbrained Iszard, or to that odd fish Minski, but it could never have happened to commonplace little Vezin, who was foreordained to live and die according to scale."
@@ -30,9 +30,9 @@ Yet there could be no question that something did actually happen to little Arth
 But, whatever his method of death was, Vezin certainly did not "live according to scale" so far as this particular event in his otherwise uneventful life was concerned; and to hear him recount it, and watch his pale delicate features change, and hear his voice grow softer and more hushed as he proceeded, was to know the conviction that his halting words perhaps failed sometimes to convey. He lived the thing over again each time he told it. His whole personality became muffled in the recital. It subdued him more than ever, so that the tale became a lengthy apology for an experience that he deprecated. He appeared to excuse himself and ask your pardon for having dared to take part in so fantastic an episode. For little Vezin was a timid, gentle, sensitive soul, rarely able to assert himself, tender to man and beast, and almost constitutionally unable to say No, or to claim many things that should rightly have been his. His whole scheme of life seemed utterly remote from anything more exciting than missing a train or losing an umbrella on an omnibus. And when this curious event came upon him he was already more years beyond forty than his friends suspected or he cared to admit.
 
 ===Chinese===
-然而，小个子亚瑟·维赞身上确确实实发生了某件事，那是毋庸置疑的——一桩具有他所描述的那种离奇性质的事，他对寂静医生一五一十地讲了。无论在外还是在内，它确凿无疑地发生了；任凭他那几个听了这故事的朋友如何嗤笑，任凭他们怎样自作聪明地评论说"这样的事嘛，也许会落到伊扎德头上，那个神经兮兮的伊扎德，或者是明斯基那个怪人头上，但绝不可能发生在平庸的小维赞身上——他命中注定要按部就班地活着、死去"——也无济于事。
+然而，小个子亚瑟·维赞身上确确实实发生了某件事，那是毋庸置疑的——一桩具有他所描述的那种离奇性质的事，他对寂静医生一五一十地讲了。无论在外还是在内，它确凿无疑地发生了；任凭他那几个听了这故事的朋友如何嗤笑，任凭他们怎样自作聪明地评论说“这样的事嘛，也许会落到伊扎德头上，那个神经兮兮的伊扎德，或者是明斯基那个怪人头上，但绝不可能发生在平庸的小维赞身上——他命中注定要按部就班地活着、死去”——也无济于事。
 
-可是，无论他的死法如何，至少就他那原本波澜不惊的一生中这桩特殊事件而言，维赞确实没有"按部就班地活过"；而听他讲述此事，看着他苍白而精致的面容起了变化，听着他的声音越说越轻、越说越低沉，你便能感受到一种他的磕磕绊绊的话语有时或许未能传达的信念。他每讲一次，便将那件事重新活过一遍。他整个人仿佛被裹进了讲述之中。它比任何时候都更深地压制着他，以至于这故事成了一篇冗长的致歉，为他所不敢认的一番经历赔罪。他仿佛在为自己开脱，在请求你的原谅——原谅他竟敢参与了如此离奇的一段遭遇。因为小维赞是个胆怯、温柔、敏感的灵魂，极少能够自作主张，对人待畜都一腔柔软，又仿佛天生就不会说"不"，也不会去争取许多本该属于他的东西。他整个的人生图景，似乎与任何比"错过一趟火车"或"在公共马车上丢了一把伞"更刺激的事情都了无瓜葛。而当这桩古怪的事件降临时，他已年过四十——不止四十的年头，比他的朋友们所以为的、比他自己肯承认的还要多。
+可是，无论他的死法如何，至少就他那原本波澜不惊的一生中这桩特殊事件而言，维赞确实没有“按部就班地活过”；而听他讲述此事，看着他苍白而精致的面容起了变化，听着他的声音越说越轻、越说越低沉，你便能感受到一种他的磕磕绊绊的话语有时或许未能传达的信念。他每讲一次，便将那件事重新活过一遍。他整个人仿佛被裹进了讲述之中。它比任何时候都更深地压制着他，以至于这故事成了一篇冗长的致歉，为他所不敢认的一番经历赔罪。他仿佛在为自己开脱，在请求你的原谅——原谅他竟敢参与了如此离奇的一段遭遇。因为小维赞是个胆怯、温柔、敏感的灵魂，极少能够自作主张，对人待畜都一腔柔软，又仿佛天生就不会说“不”，也不会去争取许多本该属于他的东西。他整个的人生图景，似乎与任何比“错过一趟火车”或“在公共马车上丢了一把伞”更刺激的事情都了无瓜葛。而当这桩古怪的事件降临时，他已年过四十——不止四十的年头，比他的朋友们所以为的、比他自己肯承认的还要多。
 
 ===Original===
 John Silence, who heard him speak of his experience more than once, said that he sometimes left out certain details and put in others; yet they were all obviously true. The whole scene was unforgettably cinematographed on to his mind. None of the details were imagined or invented. And when he told the story with them all complete, the effect was undeniable. His appealing brown eyes shone, and much of the charming personality, usually so carefully repressed, came forward and revealed itself. His modesty was always there, of course, but in the telling he forgot the present and allowed himself to appear almost vividly as he lived again in the past of his adventure.
@@ -56,9 +56,9 @@ And when the train stopped for ten panting minutes at the little station in nort
 Finding the corridor and steps impassable, he tapped at the window (for he had a corner seat) and begged the Frenchman who sat opposite to hand his luggage out to him, explaining in his wretched French that he intended to break the journey there. And this elderly Frenchman, he declared, gave him a look, half of warning, half of reproach, that to his dying day he could never forget; handed the bag through the window of the moving train; and at the same time poured into his ears a long sentence, spoken rapidly and low, of which he was able to comprehend only the last few words: "*À cause du sommeil et à cause des chats.*"
 
 ===Chinese===
-而当火车在法国北部那座小站喘着粗气停了十分钟、他下车到站台上活动活动腿脚，又惊恐地看到又一批不列颠群岛的子民正从另一列火车里鱼贯而出时，继续这趟旅程忽然变得不可能了。连*他*那软塌塌的灵魂都起了反叛之念，在这座小城留宿一夜、第二天再搭一趟更慢更空的火车走的念头，一闪便掠过他的脑海。列车员已经在喊"*en voiture*"了，他那节车厢的过道已经挤得水泄不通——恰在此时，这个念头来了。而这一次，他竟果断地行动起来，冲回去抓自己的旅行袋。
+而当火车在法国北部那座小站喘着粗气停了十分钟、他下车到站台上活动活动腿脚，又惊恐地看到又一批不列颠群岛的子民正从另一列火车里鱼贯而出时，继续这趟旅程忽然变得不可能了。连*他*那软塌塌的灵魂都起了反叛之念，在这座小城留宿一夜、第二天再搭一趟更慢更空的火车走的念头，一闪便掠过他的脑海。列车员已经在喊“*en voiture*”了，他那节车厢的过道已经挤得水泄不通——恰在此时，这个念头来了。而这一次，他竟果断地行动起来，冲回去抓自己的旅行袋。
 
-过道和车门口已挤得寸步难行，他便敲了敲车窗（他坐在角落的位子），请坐在对面的那个法国人帮他把行李递出来，用他糟糕的法语解释说自己打算在此地中途下车。而这个上了年纪的法国人，他后来坚称，给了他一个眼神——半是警告，半是责备——那眼神他到死的那一天都无法忘怀；那人把旅行袋从正在移动的车窗里递了出来，同时朝他耳边倒了一长串话，说得又急又低，他只听懂了最后几个词："*À cause du sommeil et à cause des chats.*"
+过道和车门口已挤得寸步难行，他便敲了敲车窗（他坐在角落的位子），请坐在对面的那个法国人帮他把行李递出来，用他糟糕的法语解释说自己打算在此地中途下车。而这个上了年纪的法国人，他后来坚称，给了他一个眼神——半是警告，半是责备——那眼神他到死的那一天都无法忘怀；那人把旅行袋从正在移动的车窗里递了出来，同时朝他耳边倒了一长串话，说得又急又低，他只听懂了最后几个词：“*À cause du sommeil et à cause des chats.*”
 
 ===Original===
 In reply to Dr. Silence, whose singular psychic acuteness at once seized upon this Frenchman as a vital point in the adventure, Vezin admitted that the man had impressed him favourably from the beginning, though without being able to explain why. They had sat facing one another during the four hours of the journey, and though no conversation had passed between them﻿—Vezin was timid about his stuttering French﻿—he confessed that his eyes were being continually drawn to his face, almost, he felt, to rudeness, and that each, by a dozen nameless little politenesses and attentions, had evinced the desire to be kind. The men liked each other and their personalities did not clash, or would not have clashed had they chanced to come to terms of acquaintance. The Frenchman, indeed, seemed to have exercised a silent protective influence over the insignificant little Englishman, and without words or gestures betrayed that he wished him well and would gladly have been of service to him.
@@ -68,7 +68,7 @@ In reply to Dr. Silence, whose singular psychic acuteness at once seized upon th
 ===Chinese===
 寂静医生那异乎寻常的通灵敏锐，当即把这个法国人锁定为整桩冒险中的一个关键所在；面对医生的追问，维赞承认那人从一开始就给了他好感，尽管他说不上来为什么。旅途的四个小时里他们面对面坐着，虽然彼此间不曾有过交谈——维赞对自己结结巴巴的法语心存怯意——但他承认，自己的目光总被不由自主地引向对方的脸，几乎到了失礼的地步；他还说，他们各自都通过一打叫不出名来的小小殷勤与体贴，流露了愿与对方亲善的心意。两人彼此喜欢，性情并不相冲——或者倘若碰巧结下了交情，也不会相冲。那法国人似乎确实对这个不起眼的英国小个子施展了一种无声的保护之力，不借言语、不凭手势便表露出他心怀善意，乐意为他效劳。
 
-"那么，递完旅行袋之后他朝你甩过来的那句话呢？"约翰·寂静问道，嘴角浮起那特有的、总能融化病人戒备的同情微笑，"你就一点也跟不上它的意思？"
+“那么，递完旅行袋之后他朝你甩过来的那句话呢？”约翰·寂静问道，嘴角浮起那特有的、总能融化病人戒备的同情微笑，“你就一点也跟不上它的意思？”
 
 ===Original===
 "It was so quick and low and vehement," explained Vezin, in his small voice, "that I missed practically the whole of it. I only caught the few words at the very end, because he spoke them so clearly, and his face was bent down out of the carriage window so near to mine."
@@ -84,15 +84,15 @@ In reply to Dr. Silence, whose singular psychic acuteness at once seized upon th
 Then, of course, the train rushed off, and left Vezin standing on the platform alone and rather forlorn.
 
 ===Chinese===
-"那话说得太快、太低、太急了，"维赞用他细细的嗓音解释道，"我几乎整句都没听清。我只抓住了最后几个词，因为他说那几个词的时候说得格外清晰，而他的脸从车窗里探下来，离我的脸近得不能再近。"
+“那话说得太快、太低、太急了，”维赞用他细细的嗓音解释道，“我几乎整句都没听清。我只抓住了最后几个词，因为他说那几个词的时候说得格外清晰，而他的脸从车窗里探下来，离我的脸近得不能再近。”
 
-"'*À cause du sommeil et à cause des chats?*'？"寂静医生重复了一遍，像是半在自言自语。
+“‘*À cause du sommeil et à cause des chats?*’”寂静医生重复了一遍，像是半在自言自语。
 
-"一字不差，"维赞说；"我猜这话的意思大概是'因为睡眠，也因为那些猫'之类，是不是？"
+“一字不差，”维赞说；“我猜这话的意思大概是‘因为睡眠，也因为那些猫’之类，是不是？”
 
-"没错，我也会这么译。"医生简短地说了一句，显然不愿多做打断。
+“没错，我也会这么译。”医生简短地说了一句，显然不愿多做打断。
 
-"而那句话的其余部分——我是说我听不懂的全部前半段——是一句警告，叫我不要做某件事——不要在这城里停留，也许是在城里某个特定的地方停留。这是它留给我的印象。"
+“而那句话的其余部分——我是说我听不懂的全部前半段——是一句警告，叫我不要做某件事——不要在这城里停留，也许是在城里某个特定的地方停留。这是它留给我的印象。”
 
 随后，自然是，火车轰隆隆地开走了，把维赞一个人丢在站台上，孤零零的，颇为凄凉。
 
@@ -112,9 +112,9 @@ At first, however, Vezin said, he noticed very little of all this. The attempt a
 "Yes. At the very start I felt that." He laughed apologetically. "I felt as though the warmth and the stillness and the comfort made me purr. It seemed to be the general mood of the whole place﻿—then."
 
 ===Chinese===
-"你说，像一只猫？"约翰·寂静插话，一把抓住了他。
+“你说，像一只猫？”约翰·寂静插话，一把抓住了他。
 
-"是的。一开始我就有这种感觉。"他带着歉意笑了笑。"我觉得好像那份温暖、那份静谧和那份舒坦让我打起了呼噜。这似乎是整个地方那时的一般气息。"
+“是的。一开始我就有这种感觉。”他带着歉意笑了笑。“我觉得好像那份温暖、那份静谧和那份舒坦让我打起了呼噜。这似乎是整个地方那时的一般气息。”
 
 ===Original===
 The inn, a rambling ancient house, the atmosphere of the old coaching days still about it, apparently did not welcome him too warmly. He felt he was only tolerated, he said. But it was cheap and comfortable, and the delicious cup of afternoon tea he ordered at once made him feel really very pleased with himself for leaving the train in this bold, original way. For to him it had seemed bold and original. He felt something of a dog. His room, too, soothed him with its dark panelling and low irregular ceiling, and the long sloping passage that led to it seemed the natural pathway to a real Chamber of Sleep﻿—a little dim cubby hole out of the world where noise could not enter. It looked upon the courtyard at the back. It was all very charming, and made him think of himself as dressed in very soft velvet somehow, and the floors seemed padded, the walls provided with cushions. The sounds of the streets could not penetrate there. It was an atmosphere of absolute rest that surrounded him.
@@ -140,11 +140,11 @@ He laughed a little soft laugh, and Dr. Silence made a note in his book without 
 "Very soft, yet very active she was, for all her size and mass, and I felt she knew what I was doing even after I had passed and was behind her back. She spoke to me, and her voice was smooth and running. She asked if I had my luggage, and was comfortable in my room, and then added that dinner was at seven o'clock, and that they were very early people in this little country town. Clearly, she intended to convey that late hours were not encouraged."
 
 ===Chinese===
-"可她看向我的时候，你知道，"维赞说，棕色的眼睛里带着那丝歉意微微的笑，两肩做出那微微自抑的手势——那是他的招牌动作——"我心里忽然冒出一个古怪的念头：其实她原本打算做一个全然不同的动作，只消一纵身，她就可以越过那整个石板院子的宽度朝我扑来，像一只巨猫扑向一只老鼠。"
+“可她看向我的时候，你知道，”维赞说，棕色的眼睛里带着那丝歉意微微的笑，两肩做出那微微自抑的手势——那是他的招牌动作——“我心里忽然冒出一个古怪的念头：其实她原本打算做一个全然不同的动作，只消一纵身，她就可以越过那整个石板院子的宽度朝我扑来，像一只巨猫扑向一只老鼠。”
 
 他轻轻地笑了一声。寂静医生在本子上记了一笔，没有打断，维赞则继续往下说，语气像是在担心自己已经说得太过了，说得太多了，超出了我们所能相信的。
 
-"她是极柔软的，却又极其敏捷，尽管有那般体量和块头；我觉得，哪怕我已经走过去、到了她背后，她也知道我在做什么。她跟我说话，声音光滑而流淌。她问我的行李是否到了、房间里住着可还舒适，然后又说晚餐是七点，还说这座乡下小城里的人都是起得很早的。显然，她的意思是不提倡晚睡晚起。"
+“她是极柔软的，却又极其敏捷，尽管有那般体量和块头；我觉得，哪怕我已经走过去、到了她背后，她也知道我在做什么。她跟我说话，声音光滑而流淌。她问我的行李是否到了、房间里住着可还舒适，然后又说晚餐是七点，还说这座乡下小城里的人都是起得很早的。显然，她的意思是不提倡晚睡晚起。”
 
 ===Original===
 Evidently, she contrived by voice and manner to give him the impression that here he would be "managed," that everything would be arranged and planned for him, and that he had nothing to do but fall into the groove and obey. No decided action or sharp personal effort would be looked for from him. It was the very reverse of the train. He walked quietly out into the street feeling soothed and peaceful. He realised that he was in a milieu that suited him and stroked him the right way. It was so much easier to be obedient. He began to purr again, and to feel that all the town purred with him.
@@ -152,7 +152,7 @@ Evidently, she contrived by voice and manner to give him the impression that her
 About the streets of that little town he meandered gently, falling deeper and deeper into the spirit of repose that characterised it. With no special aim he wandered up and down, and to and fro. The September sunshine fell slantingly over the roofs. Down winding alleyways, fringed with tumbling gables and open casements, he caught fairylike glimpses of the great plain below, and of the meadows and yellow copses lying like a dream map in the haze. The spell of the past held very potently here, he felt.
 
 ===Chinese===
-显然，她设法以声音和举止给他这样一种印象：在这里，他会被"安排"好的，一切都会替他打点妥当、筹划周全，他什么也不用做，只需顺其道而行、乖乖听命便是。别指望他会做出什么果断的行动或有力的个人努力。这与火车上恰好截然相反。他安安静静地走到街上，觉得身心舒坦、一片宁和。他意识到自己置身于一个与他相宜的、顺毛抚他的环境之中。服从是多么容易的事啊。他又开始打起呼噜来，觉得整座城都在和他一同打呼噜。
+显然，她设法以声音和举止给他这样一种印象：在这里，他会被“安排”好的，一切都会替他打点妥当、筹划周全，他什么也不用做，只需顺其道而行、乖乖听命便是。别指望他会做出什么果断的行动或有力的个人努力。这与火车上恰好截然相反。他安安静静地走到街上，觉得身心舒坦、一片宁和。他意识到自己置身于一个与他相宜的、顺毛抚他的环境之中。服从是多么容易的事啊。他又开始打起呼噜来，觉得整座城都在和他一同打呼噜。
 
 他在这座小城的街巷间轻轻地信步漫游，越走越深地沉入那弥漫全城的安谧气息之中。他上上下下、来来回回，没有特定的目的。九月的阳光斜斜地洒过屋顶。沿着蜿蜒的小巷——两旁歪斜的山墙和敞开的窗户是它们的流苏——他不时瞥见下方那片大平原童话般的远景，以及草场和黄色的小树林，它们在薄霭中如同一张梦中的地图。往昔的咒符在这里笼罩得格外有力，他感到。
 
@@ -200,13 +200,13 @@ He listened a long time, wholly surrendering himself as his character was, and t
 "Hardly incidents, I think. A lot of vivid sensations crowded themselves upon my mind and I could trace them to no causes. It was just after sunset and the tumbled old buildings traced magical outlines against an opalescent sky of gold and red. The dusk was running down the twisted streets. All round the hill the plain pressed in like a dim sea, its level rising with the darkness. The spell of this kind of scene, you know, can be very moving, and it was so that night. Yet I felt that what came to me had nothing directly to do with the mystery and wonder of the scene."
 
 ===Chinese===
-"没有什么让你警觉的？"寂静医生简短地插了一句。
+“没有什么让你警觉的？”寂静医生简短地插了一句。
 
-"完全没有，"维赞说；"可你知道，那一切是如此奇幻而迷人，我的想象力被深深打动了。也许，"他带着温和的解释语气继续说，"正是想象力的这番涌动引出了其他的印象；因为在我走回去的路上，此地的咒符开始以一打方式悄悄爬上我的心头——尽管都是说得通的方式。但还有些别的，我即便在当时也丝毫解释不了。"
+“完全没有，”维赞说；“可你知道，那一切是如此奇幻而迷人，我的想象力被深深打动了。也许，”他带着温和的解释语气继续说，“正是想象力的这番涌动引出了其他的印象；因为在我走回去的路上，此地的咒符开始以一打方式悄悄爬上我的心头——尽管都是说得通的方式。但还有些别的，我即便在当时也丝毫解释不了。”
 
-"你是说，一些事件？"
+“你是说，一些事件？”
 
-"算不上事件，我想。许许多多鲜明的感受涌进了我的脑海，我却追溯不到任何因由。那是在日落后不久，参差的老建筑在金红两色的蛋白石天空映衬下勾出魔法般的轮廓。暮色顺着扭曲的街道流淌下来。山丘四周，平原像一片幽暗的海挤压而来，海平面随黑暗一同升高。你知道，这类景象的咒符有时候非常动人心魄，那夜便是如此。可我觉得，来到我心上的那些东西，与景象的神秘和奇妙并无直接的关系。"
+“算不上事件，我想。许许多多鲜明的感受涌进了我的脑海，我却追溯不到任何因由。那是在日落后不久，参差的老建筑在金红两色的蛋白石天空映衬下勾出魔法般的轮廓。暮色顺着扭曲的街道流淌下来。山丘四周，平原像一片幽暗的海挤压而来，海平面随黑暗一同升高。你知道，这类景象的咒符有时候非常动人心魄，那夜便是如此。可我觉得，来到我心上的那些东西，与景象的神秘和奇妙并无直接的关系。”
 
 ===Original===
 "Not merely the subtle transformations of the spirit that come with beauty," put in the doctor, noticing his hesitation.
@@ -216,11 +216,11 @@ He listened a long time, wholly surrendering himself as his character was, and t
 "And then, quite suddenly, it dawned upon me with conviction that all the time this indifference and inattention were merely feigned. Everybody as a matter of fact was watching me closely. Every movement I made was known and observed. Ignoring me was all a pretence﻿—an elaborate pretence."
 
 ===Chinese===
-"不仅仅是美所带来的心灵上那些微妙的变化。"医生注意到他的迟疑，便接了一句。
+“不仅仅是美所带来的心灵上那些微妙的变化。”医生注意到他的迟疑，便接了一句。
 
-"正是，"维赞继续说，得到了应有的鼓励，不再那么怕我们笑话他。"那些感受来自别的什么地方。比方说，在那条繁忙的大街上，男男女女正忙着下班回家，在摊位和手推车前采购，三三两两闲聊，如此种种——我看见我引不起任何人的兴趣，没有谁回过头来盯着我这个外国人、这个陌生人看。我被彻底忽视了，我的存在在他们中间没有激起任何特别的兴趣或注意。
+“正是，”维赞继续说，得到了应有的鼓励，不再那么怕我们笑话他。“那些感受来自别的什么地方。比方说，在那条繁忙的大街上，男男女女正忙着下班回家，在摊位和手推车前采购，三三两两闲聊，如此种种——我看见我引不起任何人的兴趣，没有谁回过头来盯着我这个外国人、这个陌生人看。我被彻底忽视了，我的存在在他们中间没有激起任何特别的兴趣或注意。
 
-"然后，非常突然地，我带着一种确信恍然大悟：一直以来，这种冷漠和漫不经心不过是装出来的。事实上，每一个人都在密切注视着我。我的每一个动作都被知晓、被观察着。忽视我全是假装的——一场精心编排的假装。"
+“然后，非常突然地，我带着一种确信恍然大悟：一直以来，这种冷漠和漫不经心不过是装出来的。事实上，每一个人都在密切注视着我。我的每一个动作都被知晓、被观察着。忽视我全是假装的——一场精心编排的假装。”
 
 ===Original===
 He paused a moment and looked at us to see if we were smiling, and then continued, reassured﻿—
@@ -232,7 +232,7 @@ The little man left his chair and stood on the mat before the fire. His diffiden
 ===Chinese===
 他停了片刻，望了望我们，看我们是否在笑，然后又安下心来接着说——
 
-"问我怎么注意到这些，是没用的，因为我实在解释不了。可这一发现还是给了我一点震动。不过，在我回到客栈之前，又有一桩古怪的事在脑海中强烈地浮现出来，迫使我承认它是真的。而这件事呢，我也索性直说了吧，对我来说同样不可解释。我的意思是，我只能把事实给你，因为它于我就是事实。"
+“问我怎么注意到这些，是没用的，因为我实在解释不了。可这一发现还是给了我一点震动。不过，在我回到客栈之前，又有一桩古怪的事在脑海中强烈地浮现出来，迫使我承认它是真的。而这件事呢，我也索性直说了吧，对我来说同样不可解释。我的意思是，我只能把事实给你，因为它于我就是事实。”
 
 小个子离开椅子，站到炉前的毡垫上。从这时起，他的怯意开始消退，因为他又一次沉浸到那桩旧日冒险的魔法中去了。他说着话，眼睛已经微微发起光来。
 
@@ -244,11 +244,11 @@ The little man left his chair and stood on the mat before the fire. His diffiden
 "For the whole town, I suddenly realised, was something other than I so far saw it. The real activities and interests of the people were elsewhere and otherwise than appeared. Their true lives lay somewhere out of sight behind the scenes. Their busyness was but the outward semblance that masked their actual purposes. They bought and sold, and ate and drank, and walked about the streets, yet all the while the main stream of their existence lay somewhere beyond my ken, underground, in secret places. In the shops and at the stalls they did not care whether I purchased their articles or not; at the inn, they were indifferent to my staying or going; their life lay remote from my own, springing from hidden, mysterious sources, coursing out of sight, unknown. It was all a great elaborate pretence, assumed possibly for my benefit, or possibly for purposes of their own. But the main current of their energies ran elsewhere. I almost felt as an unwelcome foreign substance might be expected to feel when it has found its way into the human system and the whole body organises itself to eject it or to absorb it. The town was doing this very thing to me.
 
 ===Chinese===
-"是这样的，"他继续说，柔和的声音因激动而微微高了一些，"我是在一家店里头一回有这个感觉的——尽管这念头想必在潜意识里已经运作了很久，才会一下子以如此完整的形态冒出来。我当时在买袜子，我想，"他笑了起来，"正跟我那糟糕的法语较劲，忽然发觉店里那个女人压根不在乎我买不买东西。她对我买或不买漠不关心。她不过是在假装卖东西。"
+“是这样的，”他继续说，柔和的声音因激动而微微高了一些，“我是在一家店里头一回有这个感觉的——尽管这念头想必在潜意识里已经运作了很久，才会一下子以如此完整的形态冒出来。我当时在买袜子，我想，”他笑了起来，“正跟我那糟糕的法语较劲，忽然发觉店里那个女人压根不在乎我买不买东西。她对我买或不买漠不关心。她不过是在假装卖东西。”
 
-"这听起来像是一件非常微不足道、非常异想天开的小事，不值得在其上大做文章。可它其实一点也不微不足道。我的意思是，它是那粒点燃火药线的火星，沿着线一路烧到了我脑海中那场大火。
+“这听起来像是一件非常微不足道、非常异想天开的小事，不值得在其上大做文章。可它其实一点也不微不足道。我的意思是，它是那粒点燃火药线的火星，沿着线一路烧到了我脑海中那场大火。
 
-"因为我忽然意识到，整座城并非我迄今所看到的那个样子。人们的真实活动和兴趣在别处，与表象不同。他们真正的生命在幕后某个看不见的地方。他们的忙碌不过是掩藏其真实目的的外壳。他们买卖、吃喝、在街上走来走去，然而他们的生命之主流始终在我的认知之外、在地下、在隐秘之处。在店铺里和摊位前，他们不在乎我买不买他们的东西；在客栈里，他们对我的去留无动于衷；他们的生命与我的相隔遥远，从隐秘的、神秘的源头涌出，在视线之外流淌，不为人知。这一切都是一场精心编排的伪装，也许是专门为我做的，也许是为了他们自己的目的。但他们能量的主流流向别处。我几乎觉得自己就像一颗不受欢迎的外来异物——当它误入了人体、整个身体组织起来要将它排出或吸收时——那异物所应有的感觉。这座城对我做的正是这件事。
+“因为我忽然意识到，整座城并非我迄今所看到的那个样子。人们的真实活动和兴趣在别处，与表象不同。他们真正的生命在幕后某个看不见的地方。他们的忙碌不过是掩藏其真实目的的外壳。他们买卖、吃喝、在街上走来走去，然而他们的生命之主流始终在我的认知之外、在地下、在隐秘之处。在店铺里和摊位前，他们不在乎我买不买他们的东西；在客栈里，他们对我的去留无动于衷；他们的生命与我的相隔遥远，从隐秘的、神秘的源头涌出，在视线之外流淌，不为人知。这一切都是一场精心编排的伪装，也许是专门为我做的，也许是为了他们自己的目的。但他们能量的主流流向别处。我几乎觉得自己就像一颗不受欢迎的外来异物——当它误入了人体、整个身体组织起来要将它排出或吸收时——那异物所应有的感觉。这座城对我做的正是这件事。
 
 ===Original===
 "This bizarre notion presented itself forcibly to my mind as I walked home to the inn, and I began busily to wonder wherein the true life of this town could lie and what were the actual interests and activities of its hidden life.
@@ -258,11 +258,11 @@ The little man left his chair and stood on the mat before the fire. His diffiden
 "Yet there was no sign of lethargy or sluggishness anywhere about it. The people were active and alert. Only a magical and uncanny softness lay over them all like a spell."
 
 ===Chinese===
-"这个古怪的念头在我走回客栈的路上强烈地占据了我的心，我开始忙碌地猜想这座城的真实生命究竟藏在哪里，它那隐秘生活的真实兴趣和活动又是什么。
+“这个古怪的念头在我走回客栈的路上强烈地占据了我的心，我开始忙碌地猜想这座城的真实生命究竟藏在哪里，它那隐秘生活的真实兴趣和活动又是什么。
 
-"而既然我的眼睛已半开，我便注意到了其他一些令我困惑的事情。我想，头一桩便是整个地方异乎寻常的寂静。确确实实的，这座城被捂住了。尽管街道铺着鹅卵石，人们走在上面却悄无声息，软软的，像猫一样有着肉垫的脚。什么都不出声。一切都被噤住了、压低了、闷住了。连说话声都是安静的、低沉的，像打呼噜。任何喧嚷的、激烈的或用力过猛的东西，似乎都无法在这座小山城那催人入眠的柔软梦境般昏沉的气息中存活。它就像客栈里那个女人——外在的安谧掩护着内在强烈的行动与目的。
+“而既然我的眼睛已半开，我便注意到了其他一些令我困惑的事情。我想，头一桩便是整个地方异乎寻常的寂静。确确实实的，这座城被捂住了。尽管街道铺着鹅卵石，人们走在上面却悄无声息，软软的，像猫一样有着肉垫的脚。什么都不出声。一切都被噤住了、压低了、闷住了。连说话声都是安静的、低沉的，像打呼噜。任何喧嚷的、激烈的或用力过猛的东西，似乎都无法在这座小山城那催人入眠的柔软梦境般昏沉的气息中存活。它就像客栈里那个女人——外在的安谧掩护着内在强烈的行动与目的。
 
-"然而，任何地方都看不到一丝昏沉或迟钝的迹象。人们活跃而警觉。只不过有一种魔幻的、诡异的柔软笼罩着他们所有人，如同一道咒符。"
+“然而，任何地方都看不到一丝昏沉或迟钝的迹象。人们活跃而警觉。只不过有一种魔幻的、诡异的柔软笼罩着他们所有人，如同一道咒符。”
 
 ===Original===
 Vezin passed his hand across his eyes for a moment as though the memory had become very vivid. His voice had run off into a whisper so that we heard the last part with difficulty. He was telling a true thing obviously, yet something that he both liked and hated telling.
@@ -274,9 +274,9 @@ Vezin passed his hand across his eyes for a moment as though the memory had beco
 ===Chinese===
 维赞用手在眼睛上抹了一把，仿佛那记忆已变得十分鲜明。他的声音不知不觉降成了耳语，以至于最后那段我们费了好大力气才听清。他显然在说一件真事，却又是一件他既爱讲又恨讲的事。
 
-"我回到客栈，"过了一会儿他用大一点的声音继续说，"吃了晚饭。我感到身边是一个崭新的、陌生的世界。我那旧的、真实的世界退远了。在这里，不管我愿不愿意，都是某种崭新的、不可理解的东西。我后悔自己不该那样冲动地下车。一桩冒险落到我头上了，而我厌恶冒险——它与我本性相悖。况且，这显然是一桩在我内心深处某处开始的冒险，在一个我无法检验、无法丈量的区域；于是，一种惊恐掺进了我的惊奇之中——为四十年来我一直认作'自我'的那东西的稳固性而惊恐。
+“我回到客栈，”过了一会儿他用大一点的声音继续说，“吃了晚饭。我感到身边是一个崭新的、陌生的世界。我那旧的、真实的世界退远了。在这里，不管我愿不愿意，都是某种崭新的、不可理解的东西。我后悔自己不该那样冲动地下车。一桩冒险落到我头上了，而我厌恶冒险——它与我本性相悖。况且，这显然是一桩在我内心深处某处开始的冒险，在一个我无法检验、无法丈量的区域；于是，一种惊恐掺进了我的惊奇之中——为四十年来我一直认作‘自我’的那东西的稳固性而惊恐。
 
-"我上楼去睡觉，脑海里翻涌着一些对我来说很不寻常的、相当纠缠不去的念头。为了解脱，我不断地想那列可亲的、乏味而嘈杂的火车，和那些健康的、咋咋呼呼的旅客们。我几乎希望自己又回到了他们中间。可我的梦把我带到了别处。我梦见了猫，和一些柔软移动的生灵，以及在一个超越感官的、幽暗而沉闷的世界里，生命的寂静。"
+“我上楼去睡觉，脑海里翻涌着一些对我来说很不寻常的、相当纠缠不去的念头。为了解脱，我不断地想那列可亲的、乏味而嘈杂的火车，和那些健康的、咋咋呼呼的旅客们。我几乎希望自己又回到了他们中间。可我的梦把我带到了别处。我梦见了猫，和一些柔软移动的生灵，以及在一个超越感官的、幽暗而沉闷的世界里，生命的寂静。”
 
 ### II / II
 
@@ -286,7 +286,7 @@ Vezin stayed on from day to day, indefinitely, much longer than he had intended.
 Meanwhile the hushed softness of the town held him prisoner and he sought in his muddling, gentle way to find out where the mystery lay, and what it was all about. But his limited French and his constitutional hatred of active investigation made it hard for him to buttonhole anybody and ask questions. He was content to observe, and watch, and remain negative.
 
 ===Chinese===
-维赞一天天地留了下来，无定期地，远比他原打算的住得久。他处在一种恍恍惚惚的、昏昏欲睡的状态中。他什么也不做，可这地方迷住了他，他下不了走的决心。做决定对他向来极难，他有时甚至纳闷自己当初是怎么下得了决心下火车的。仿佛一定是别人替他安排了这一切；有一两次，他的念头跑到了坐在对面那个肤色黝黑的法国人身上。要是他能听懂那句结尾如此古怪的长句就好了——"*À cause du sommeil et à cause des chats*"。他纳闷那一切到底是什么意思。
+维赞一天天地留了下来，无定期地，远比他原打算的住得久。他处在一种恍恍惚惚的、昏昏欲睡的状态中。他什么也不做，可这地方迷住了他，他下不了走的决心。做决定对他向来极难，他有时甚至纳闷自己当初是怎么下得了决心下火车的。仿佛一定是别人替他安排了这一切；有一两次，他的念头跑到了坐在对面那个肤色黝黑的法国人身上。要是他能听懂那句结尾如此古怪的长句就好了——“*À cause du sommeil et à cause des chats*”。他纳闷那一切到底是什么意思。
 
 与此同时，小城那捂住的柔软将他囚禁其中，他以他那糊涂而温柔的方式试图找出秘密藏在何处，到底是什么名堂。可他那有限的法语和他天性中对主动调查的厌恶，使他难以拽住什么人来盘问。他满足于观察、观看、保持消极。
 
@@ -354,13 +354,13 @@ And, always when he returned to the inn about the hour of sunset, he saw the fig
 Moreover, something made him sleep like the dead.
 
 ===Chinese===
-"莫非，"他在心里想，却又带着一丝自抑的笑——他竟敢想出如此古怪的事情——"莫非这些人都是暮色之民，只有在夜里才过他们真正的生活，只有在黄昏之后才诚实地出来？莫非白天他们不过是在勇敢地做一场虚假的表演，太阳一落，他们的真实生活才开始？莫非他们有着夜行生灵的灵魂，莫非这一整座该死的小城都掌握在猫的手里？"
+“莫非，”他在心里想，却又带着一丝自抑的笑——他竟敢想出如此古怪的事情——“莫非这些人都是暮色之民，只有在夜里才过他们真正的生活，只有在黄昏之后才诚实地出来？莫非白天他们不过是在勇敢地做一场虚假的表演，太阳一落，他们的真实生活才开始？莫非他们有着夜行生灵的灵魂，莫非这一整座该死的小城都掌握在猫的手里？”
 
 这个念头不知怎的，以一种小小的惊缩和惊骇的电击般的颤动击中了他。然而，尽管他装作一笑置之，他知道自己已开始感到远不止是不安了，一些奇异的力量正用一千根看不见的绳索在他生命的最核心处拉扯。某种与他寻常生活全然无关的、已经沉睡了多年的东西，开始在他灵魂里微弱地骚动，向他的大脑和心脏伸出触须，塑造出古怪的念头，甚至渗透进了他的某些细小行为之中。某件对他本人、对他的灵魂至关重要的事，正悬而未决。
 
 而且，每当他大约在日落时分回到客栈，他便看见城中居民的身影从各自的店门里悄然穿过暮色出来，在街角如哨兵一般来回踱步，却总是在他走近时如影子般无声地消失。而由于客栈一律在十点关门，他至今没有找到那个他半心半意地寻觅的机会，亲眼看看这座城在夜里能交出怎样一幅自己的账目。
 
-"——*À cause du sommeil et à cause des chats*"——这句话如今越来越频繁地在他耳边回响，尽管仍然没有任何明确的意思。
+“——*À cause du sommeil et à cause des chats*”——这句话如今越来越频繁地在他耳边回响，尽管仍然没有任何明确的意思。
 
 况且，有什么东西让他睡得如同死人。
 
@@ -388,7 +388,7 @@ This is difficult to describe in words, and it was more by gesture and the expre
 ===Chinese===
 这很难用言语描述，他更多是用手势和面部的表情向寂静医生传达了他所陷入的那种无能状态。他说，所有这些窥探和监视，仿佛在他脚下织了一张网，令他落入陷阱、无力逃脱；他觉得自己像一只误闯进一张巨网的复杂结构中的苍蝇；他被缠住了、被囚禁了、走不掉了。这是一种令人痛苦的感觉。一种麻木爬上了他的意志，直到它几乎无法做出任何决定。仅仅想到有力的行动——想到逃跑的行动——便开始令他恐惧。他生命的所有暗流都转向了内里，转向他自己，竭力要把某种几乎埋到了够不着的地方的东西翻到面上来，执意迫使他认出某样他早已遗忘的东西——遗忘了许多许多年，几乎遗忘了好几个世纪。仿佛在他存在的深处有一扇窗户即将打开，将展现出一个全新的世界，可不知怎的，那又不是一个陌生的世界。在那扇窗的更那边，他幻想还悬挂着一幅巨大的帷幕；待那帷幕也卷起来时，他将看得更远、更深地进入这片领域，终于理解这些非凡之人的隐秘生活的某些东西。
 
-"这就是他们等待和窥看的原因吗？"他问自己，心颇为发颤，"等我加入他们——或者拒绝加入他们？说到底，决定权终究在我手中，而不在他们？"
+“这就是他们等待和窥看的原因吗？”他问自己，心颇为发颤，“等我加入他们——或者拒绝加入他们？说到底，决定权终究在我手中，而不在他们？”
 
 ===Original===
 And it was at this point that the sinister character of the adventure first really declared itself, and he became genuinely alarmed. The stability of his rather fluid little personality was at stake, he felt, and something in his heart turned coward.
@@ -406,7 +406,7 @@ And, when John Silence gently pressed him for an explanation of these things, he
 
 而当约翰·寂静温和地追问他对这些事情的解释时，他带着歉意承认自己无话可说。
 
-"不过是我害怕如果不严加提防，就会出什么事。我觉得害怕。那是本能的。"他只能说这些。"我得到的印象是整座城都在追我——想要我做某件事；而一旦它得手，我就会失去自己，至少失去我所认识的那个自我，沦入某种我不熟悉意识状态。可我不是心理学家，你知道，"他温顺地补了一句，"我没法定义得比这更好了。"
+“不过是我害怕如果不严加提防，就会出什么事。我觉得害怕。那是本能的。”他只能说这些。“我得到的印象是整座城都在追我——想要我做某件事；而一旦它得手，我就会失去自己，至少失去我所认识的那个自我，沦入某种我不熟悉的意识状态。可我不是心理学家，你知道，”他温顺地补了一句，“我没法定义得比这更好了。”
 
 ===Original===
 It was while lounging in the courtyard half an hour before the evening meal that Vezin made this discovery, and he at once went upstairs to his quiet room at the end of the winding passage to think it over alone. In the yard it was empty enough, true, but there was always the possibility that the big woman whom he dreaded would come out of some door, with her pretence of knitting, to sit and watch him. This had happened several times, and he could not endure the sight of her. He still remembered his original fancy, bizarre though it was, that she would spring upon him the moment his back was turned and land with one single crush leap upon his neck. Of course it was nonsense, but then it haunted him, and once an idea begins to do that it ceases to be nonsense. It has clothed itself in reality.
@@ -466,11 +466,11 @@ His chair was so placed that the door and the greater portion of the long *salle
 "Ah, but M'sieur is not going to leave us just yet, I hope. My mother is too old to look after the comfort of our guests properly, but now I am here I will remedy all that." She laughed deliciously. "M'sieur shall be well looked after."
 
 ===Chinese===
-"啊，*小姐回来了！*"他听到身旁那位老侍者低声说；他刚来得及明白过来她是老板娘的女儿，她已到了他跟前，他听到了她的声音。她在对他说话。他隐约看到了一些红唇和笑着的白牙，以及太阳穴上几缕散落的细黑发丝；可其余的一切都是一场梦——在这梦中他自己的情感如浓云般升在眼前，妨碍他看得分明，或确切地知道自己做了什么。他知道她以一个迷人的一鞠躬向他致意；知道她那双美丽的大眼睛探究地望进了他的眼睛里；知道他在黑暗走廊里闻到的那股芬芳又一次侵袭了他的鼻端；知道她正微微向他俯身，一只手撑在他身旁的桌上。她离他非常近——这是他知道的头等大事——她解释说自己方才在问候母亲那些客人的住得可还舒适，现在来向最新到的客人——也就是他——做自我介绍。
+“啊，*小姐回来了！*”他听到身旁那位老侍者低声说；他刚来得及明白过来她是老板娘的女儿，她已到了他跟前，他听到了她的声音。她在对他说话。他隐约看到了一些红唇和笑着的白牙，以及太阳穴上几缕散落的细黑发丝；可其余的一切都是一场梦——在这梦中他自己的情感如浓云般升在眼前，妨碍他看得分明，或确切地知道自己做了什么。他知道她以一个迷人的小鞠躬向他致意；知道她那双美丽的大眼睛探究地望进了他的眼睛里；知道他在黑暗走廊里闻到的那股芬芳又一次侵袭了他的鼻端；知道她正微微向他俯身，一只手撑在他身旁的桌上。她离他非常近——这是他知道的头等大事——她解释说自己方才在问候母亲的客人们住得可还舒适，现在来向最新到的客人——也就是他——做自我介绍。
 
-"先生已经在此住了几天了。"他听到侍者说；然后是她自己的声音，甜如歌唱，回答道——
+“先生已经在此住了几天了。”他听到侍者说；然后是她自己的声音，甜如歌唱，回答道——
 
-"啊，不过先生暂时还不会离开我们吧，我希望。我母亲年纪太大了，不能好好地照料客人们的舒适，不过现在我来了，这一切我都会补救的。"她动听地笑了。"先生一定会被照顾得妥妥帖帖的。"
+“啊，不过先生暂时还不会离开我们吧，我希望。我母亲年纪太大了，不能好好地照料客人们的舒适，不过现在我来了，这一切我都会补救的。”她动听地笑了。“先生一定会被照顾得妥妥帖帖的。”
 
 ===Original===
 Vezin, struggling with his emotion and desire to be polite, half rose to acknowledge the pretty speech, and to stammer some sort of reply, but as he did so his hand by chance touched her own that was resting upon the table, and a shock that was for all the world like a shock of electricity, passed from her skin into his body. His soul wavered and shook deep within him. He caught her eyes fixed upon his own with a look of most curious intentness, and the next moment he knew that he had sat down wordless again on his chair, that the girl was already halfway across the room, and that he was trying to eat his salad with a dessertspoon and a knife.
@@ -492,7 +492,7 @@ This part of the story he told to Dr. Silence, without special coaxing, it is tr
 ===Chinese===
 故事的这一段，他讲给寂静医生听时，虽说不需怎样特别的哄劝，却带着许多磕磕巴巴的窘迫。他说，他一点也搞不懂那姑娘怎能把他的心搅动到这等地步，甚至在他还没见过她之前。因为单是她在黑暗中的临近，便已足够将他点燃。他对蛊惑之术一无所知，而且多年来，他与异性之间任何接近温柔的关系都已形同陌路，因为他被羞怯包裹着，又太清楚地认识到自己那压倒性的缺陷。然而这个迷人的年轻生灵是主动来找他的。她的态度是明确无误的，她抓住一切可能的机会来寻觅他。她无疑是贞洁而甜美的，却也是坦率地邀请着的；她以那双闪亮眼睛的第一瞥便彻底赢得了他——即便她在黑暗中单凭其不可见之存在的魔法，还没有做到这一点的话。
 
-"你觉得她全然是健康而善良的！"医生问道，"你没有产生任何反应——比方说，警惧？"
+“你觉得她全然是健康而善良的！”医生问道，“你没有产生任何反应——比方说，警惧？”
 
 ===Original===
 Vezin looked up sharply with one of his inimitable little apologetic smiles. It was some time before he replied. The mere memory of the adventure had suffused his shy face with blushes, and his brown eyes sought the floor again before he answered.
@@ -506,11 +506,11 @@ He hesitated, blushing furiously, and unable to finish the sentence.
 ===Chinese===
 维赞猛地抬起头，带着他那不可模仿的、微微歉意的笑。过了好一会儿他才回答。单是对这段冒险的记忆便已让他那害羞的脸涨得通红，他棕色的眼睛又去找地板，然后才开口。
 
-"我想我不能完全这么说，"过了一会儿他解释道，"我承认有些不安，后来坐在房间里的时候。一种确信在我心中越来越强：她身上有某种东西——我该怎么表达呢？——嗯，某种不神圣的东西。我指的不是任何意义上的不洁，无论是肉体上还是精神上的，而是某种完全无法界定的东西，给了我一种隐约的、令人毛骨悚然的感觉。她吸引着我，同时又排斥着我，胜过——胜过——"
+“我想我不能完全这么说，”过了一会儿他解释道，“我承认有些不安，后来坐在房间里的时候。一种确信在我心中越来越强：她身上有某种东西——我该怎么表达呢？——嗯，某种不神圣的东西。我指的不是任何意义上的不洁，无论是肉体上还是精神上的，而是某种完全无法界定的东西，给了我一种隐约的、令人毛骨悚然的感觉。她吸引着我，同时又排斥着我，胜过——胜过——”
 
 他犹豫着，脸涨得通红，说不出下半句。
 
-"在那之前或之后，没有什么类似的东西曾来到我身上，"他最终以一种蹩脚的慌乱做了结论。"我想，正如你方才所暗示的，那大概是某种蛊惑吧。不管怎么说，它强烈到足以让我觉得，只要能每天看到她、听到她的声音、观赏她那奇妙的动作、也许有时还能触到她的手，我宁愿在那座可怕的小小的鬼魅之城里住上好些年。"
+“在那之前或之后，没有什么类似的东西曾来到我身上，”他最终以一种蹩脚的慌乱做了结论。“我想，正如你方才所暗示的，那大概是某种蛊惑吧。不管怎么说，它强烈到足以让我觉得，只要能每天看到她、听到她的声音、观赏她那奇妙的动作、也许有时还能触到她的手，我宁愿在那座可怕的小小的鬼魅之城里住上好些年。”
 
 ===Original===
 "Can you explain to me what you felt was the source of her power?" John Silence asked, looking purposely anywhere but at the narrator.
@@ -520,11 +520,11 @@ He hesitated, blushing furiously, and unable to finish the sentence.
 "But there's one thing I can tell you," he went on earnestly, his eyes aglow, "namely, that she seemed to sum up and synthesise in herself all the strange hidden forces that operated so mysteriously in the town and its inhabitants. She had the silken movements of the panther, going smoothly, silently to and fro, and the same indirect, oblique methods as the townsfolk, screening, like them, secret purposes of her own﻿—purposes that I was sure had *me* for their objective. She kept me, to my terror and delight, ceaselessly under observation, yet so carelessly, so consummately, that another man less sensitive, if I may say so"﻿—he made a deprecating gesture﻿—"or less prepared by what had gone before, would never have noticed it at all. She was always still, always reposeful, yet she seemed to be everywhere at once, so that I never could escape from her. I was continually meeting the stare and laughter of her great eyes, in the corners of the rooms, in the passages, calmly looking at me through the windows, or in the busiest parts of the public streets."
 
 ===Chinese===
-"你能否向我解释一下，你所感到的她的力量之源是什么？"约翰·寂静问道，故意不看叙述者，目光投向别处。
+“你能否向我解释一下，你所感到的她的力量之源是什么？”约翰·寂静问道，故意不看叙述者，目光投向别处。
 
-"你竟问我这样的问题，我很惊讶，"维赞答道，带着他所能拿出的最接近尊严的神态。"我想，没有哪个男人能向另一个男人有说服力地描述：那个俘获了他的女人，她的魔力到底在哪里。我当然不能。我只能说，这个小小的姑娘蛊惑了我，而单单知道她就住在、就睡在同一幢房子里，便已让我充满了一种非凡的欢愉。
+“你竟问我这样的问题，我很惊讶，”维赞答道，带着他所能拿出的最接近尊严的神态。“我想，没有哪个男人能向另一个男人有说服力地描述：那个俘获了他的女人，她的魔力到底在哪里。我当然不能。我只能说，这个小小的姑娘蛊惑了我，而单单知道她就住在、就睡在同一幢房子里，便已让我充满了一种非凡的欢愉。
 
-"但有一件事我可以告诉你，"他热切地接着说，眼睛发着光，"那就是，她似乎把在小城及其居民中神秘地运作着的所有那些奇异的隐藏力量，全都集合并凝缩在了自己身上。她有着黑豹那丝绸般的动作，来来回回地走得又顺滑又无声，又有着与城中居民相同的迂回、间接的手段，像他们一样掩盖着自己的隐秘目的——那些目的，我确信，是以*我*为目标的。她让我——让我恐惧又让我欣喜——一刻不停地处于监视之下，却又是那么漫不经心、那么炉火纯青，换一个不如我敏感的人——如果我可以这么说的话"——他做了一个自抑的手势——"或没有先前那些铺垫的人，根本就不会察觉。她总是静静的，总是安详的，可她似乎同时又无处不在，以至于我永远也逃不开她。我不停地撞见她那双大眼睛的凝视和笑意——在房间的角落里，在走廊里，从窗户后面平静地望着我，或在最热闹的大街上。"
+“但有一件事我可以告诉你，”他热切地接着说，眼睛发着光，“那就是，她似乎把在小城及其居民中神秘地运作着的所有那些奇异的隐藏力量，全都集合并凝缩在了自己身上。她有着黑豹那丝绸般的动作，来来回回地走得又顺滑又无声，又有着与城中居民相同的迂回、间接的手段，像他们一样掩盖着自己的隐秘目的——那些目的，我确信，是以*我*为目标的。她让我——让我恐惧又让我欣喜——一刻不停地处于监视之下，却又是那么漫不经心、那么炉火纯青，换一个不如我敏感的人——如果我可以这么说的话”——他做了一个自抑的手势——“或没有先前那些铺垫的人，根本就不会察觉。她总是静静的，总是安详的，可她似乎同时又无处不在，以至于我永远也逃不开她。我不停地撞见她那双大眼睛的凝视和笑意——在房间的角落里，在走廊里，从窗户后面平静地望着我，或在最热闹的大街上。”
 
 ===Original===
 Their intimacy, it seems, grew very rapidly after this first encounter which had so violently disturbed the little man's equilibrium. He was naturally very prim, and prim folk live mostly in so small a world that anything violently unusual may shake them clean out of it, and they therefore instinctively distrust originality. But Vezin began to forget his primness after awhile. The girl was always modestly behaved, and as her mother's representative she naturally had to do with the guests in the hotel. It was not out of the way that a spirit of camaraderie should spring up. Besides, she was young, she was charmingly pretty, she was French, and﻿—she obviously liked him.
@@ -546,7 +546,7 @@ And it was these stray remarks, full of a meaning that evaded him, that pointed 
 ===Chinese===
 尽管离开的念头一次又一次浮上他的心头，可每一次都不如上一次那样执着，于是他便一天天地留了下来，越来越深地成为这座如梦一般的中世纪小城那昏昏欲睡的生活的一部分，一点一点地丧失着他那可辨认的人格。他感到，很快，内在的那道帷幕便会以一种可怖的猛然之势卷起来，而他会发现自己突然被接纳进了那隐藏在一切背后的隐秘生活的秘密目的之中。只不过，到那时，他将已经变成一个全然不同的人了。
 
-与此同时，他注意到种种小小的迹象，表明有意要让他的逗留对他有吸引力：卧室里多了花，角落里换了一把更舒适的扶手椅，甚至餐厅里他那张私人的桌子上还多了几道特别的小菜。与"伊尔丝小姐"的交谈也越来越频繁、越来越愉快，而且尽管她们 seldom 越出天气或小城的种种细节，他注意到，那姑娘从不急于结束谈话，还时常设法插入一些古怪的句子——他从不曾真正听懂，却觉得意味深长。
+与此同时，他注意到种种小小的迹象，表明有意要让他的逗留对他有吸引力：卧室里多了花，角落里换了一把更舒适的扶手椅，甚至餐厅里他那张私人的桌子上还多了几道特别的小菜。与“伊尔丝小姐”的交谈也越来越频繁、越来越愉快，而且尽管他们很少越出天气或小城的种种细节，他注意到，那姑娘从不急于结束谈话，还时常设法插入一些古怪的句子——他从不曾真正听懂，却觉得意味深长。
 
 而正是这些零星的、充满一种他抓不住的意义的话语，指向了她自己的某个隐秘目的，令他感到不安。他确信，它们全都与他无定期地留在这城里的理由有关。
 
@@ -558,7 +558,7 @@ The question startled him, following upon his own thoughts. It was spoken with a
 At the same time, her voice, and the fact that she was there so close beside him in her soft dark dress, thrilled him inexpressibly.
 
 ===Chinese===
-"先生难道还没有拿定主意吗？"她在耳边轻声说，在午餐前的阳光院子里坐在他身旁——两人的交情已以一种意味深长的速度推进了。"因为，如果这件事这么难的话，我们必须大家一起合力来帮帮他！"
+“先生难道还没有拿定主意吗？”她在耳边轻声说，在午餐前的阳光院子里坐在他身旁——两人的交情已以一种意味深长的速度推进了。“因为，如果这件事这么难的话，我们必须大家一起合力来帮帮他！”
 
 这问题正接着他自己的念头而来，吓了他一跳。她说时带着一声漂亮的笑，一缕散落的头发遮住一只眼睛，转过身来半带调皮地窥视着他。也许他并没有完全听懂那句话的法语，因为她近在身旁的存在总是令他本就可怜的那点法语知识令人苦恼地混乱。然而那些话、她的神态，以及她心中那一切背后的某种别的东西，吓着了他。它给了他那种感觉如此有力的一击——那座城在等着他就某件重要的事拿定主意。
 
@@ -576,15 +576,15 @@ He was surprised at the success of his sentence, and quite delighted with the li
 "It is *soupe à l'onion* today!" she cried, laughing back at him through the sunlight, "and I must go and see about it. Otherwise, you know, M'sieur will not enjoy his dinner, and then, perhaps, he will leave us!"
 
 ===Chinese===
-"确实，我发现很难离开，"他结结巴巴地说，美妙地迷失在她双眸的深处，"尤其是现在伊尔丝小姐来了之后。"
+“确实，我发现很难离开，”他结结巴巴地说，美妙地迷失在她双眸的深处，“尤其是现在伊尔丝小姐来了之后。”
 
 他对这句话的成功感到惊讶，也颇为自己这一小小的殷勤之辞而得意。可同时他恨不得把自己的舌头咬下来。
 
-"那么说到底您还是喜欢我们这座小城的了，否则您不会乐意留下，"她说，对那句恭维不予理会。
+“那么说到底您还是喜欢我们这座小城的了，否则您不会乐意留下，”她说，对那句恭维不予理会。
 
-"我被它迷住了，也被您迷住了。"他叫道，觉得自己的舌头不知怎的滑到了大脑的控制之外。他眼看就要说出各种各样最疯狂的言辞了，这时姑娘从他身旁的椅子上一跃而起，打算走了。
+“我被它迷住了，也被您迷住了。”他叫道，觉得自己的舌头不知怎的滑到了大脑的控制之外。他眼看就要说出各种各样最疯狂的言辞了，这时姑娘从他身旁的椅子上一跃而起，打算走了。
 
-"今天是*洋葱汤*！"她隔着阳光回头笑着冲他喊道，"我得去看看了。要不然的话，您知道，先生就享受不了他的晚餐了，然后呢，也许他就会离开我们了！"
+“今天是*洋葱汤*！”她隔着阳光回头笑着冲他喊道，“我得去看看了。要不然的话，您知道，先生就享受不了他的晚餐了，然后呢，也许他就会离开我们了！”
 
 ===Original===
 He watched her cross the courtyard, moving with all the grace and lightness of the feline race, and her simple black dress clothed her, he thought, exactly like the fur of the same supple species. She turned once to laugh at him from the porch with the glass door, and then stopped a moment to speak to her mother, who sat knitting as usual in her corner seat just inside the hallway.
@@ -608,11 +608,11 @@ So actually she sat by him all through that delirious meal, talking quietly to h
 "My mother thinks you ought to know more of the beauties of our little town, and *I* think so too! Would M'sieur like me to be his guide, perhaps? I can show him everything, for our family has lived here for many generations."
 
 ===Chinese===
-而那天的洋葱汤确实格外好喝，因为他看到他那小桌子上又摆了一副餐具，并且——心跳怦怦然——听到侍者低声解释说："伊尔丝小姐今天要在午餐时来奉陪先生，这也是她有时招待母亲客人的习惯。"
+而那天的洋葱汤确实格外好喝，因为他看到他那小桌子上又摆了一副餐具，并且——心跳怦怦然——听到侍者低声解释说：“伊尔丝小姐今天要在午餐时来奉陪先生，这也是她有时招待母亲客人的习惯。”
 
-于是在那顿令人迷狂的一餐中，她果真全程坐在他身旁，用轻松的法语静静地和他交谈，照料着他被好好招待，替他拌沙拉酱，甚至亲手为他夹菜。后来，到了下午，他在院子里抽烟，巴望着一等地忙完便能见到她时——她又来到了他身边；他站起来迎她，她面对他站了片刻，满怀一种令人困惑的甜蜜羞怯，然后才开口——
+于是在那顿令人迷狂的一餐中，她果真全程坐在他身旁，用轻松的法语静静地和他交谈，照料着他被好好招待，替他拌沙拉酱，甚至亲手为他夹菜。后来，到了下午，他在院子里抽烟，巴望着一等她忙完便能见到她时——她又来到了他身边；他站起来迎她，她面对他站了片刻，满怀一种令人困惑的甜蜜羞怯，然后才开口——
 
-"我母亲觉得您应该多了解一些我们这座小城的美，*我*也这么想！先生要不要我来做您的向导呢？我可以带您看每一样东西，因为我们家族在这里已经住了好多代了。"
+“我母亲觉得您应该多了解一些我们这座小城的美，*我*也这么想！先生要不要我来做您的向导呢？我可以带您看每一样东西，因为我们家族在这里已经住了好多代了。”
 
 ===Original===
 She had him by the hand, indeed, before he could find a single word to express his pleasure, and led him, all unresisting, out into the street, yet in such a way that it seemed perfectly natural she should do so, and without the faintest suggestion of boldness or immodesty. Her face glowed with the pleasure and interest of it, and with her short dress and tumbled hair she looked every bit the charming child of seventeen that she was, innocent and playful, proud of her native town, and alive beyond her years to the sense of its ancient beauty.
@@ -654,15 +654,15 @@ Already this slip of a child seemed to dominate him; he felt her power coming ov
 ===Chinese===
 他们一同伏在倾圮的城墙上，听着乐队的诡异音乐——正如他到达第一天所听到的那样。那音乐如先前一样深深地打动了他，而不知怎的他竟找到了自己的舌头和他最好的法语。姑娘紧挨着他，俯在石墙上。四下无人。被体内某台无情的引擎驱使着，他开始结结巴巴地说起了什么——他自己几乎不知道是什么——关于他对她那奇异的仰慕。话刚一出口，她便轻巧地跳下墙来，笑着走到他面前，在他坐着的地方轻轻碰了碰他的膝盖。她照例没戴帽子，阳光照在她的头发上，照在她半边脸颊和脖颈上。
 
-"哦，我真高兴！"她叫道，在他面前轻轻拍着她的小手，"太高兴了，因为那意味着，如果你喜欢我，你也一定喜欢我做的事，喜欢我所属的一切。"
+“哦，我真高兴！”她叫道，在他面前轻轻拍着她的小手，“太高兴了，因为那意味着，如果你喜欢我，你也一定喜欢我做的事，喜欢我所属的一切。”
 
-他已经痛悔自己失控了。她那句话的措辞中有什么东西令他发寒。他尝到了 embark upon 一片未知的、危险的海洋的恐惧。
+他已经痛悔自己失控了。她那句话的措辞中有什么东西令他发寒。他尝到了踏上一片未知而危险的海洋的恐惧。
 
-"我的意思是，你将参与我们真正的生命，"她轻柔地补了一句，带着一种不可名状的哄劝之态，仿佛察觉到了他的畏缩。"你会回到我们中间来的。"
+“我的意思是，你将参与我们真正的生命，”她轻柔地补了一句，带着一种不可名状的哄劝之态，仿佛察觉到了他的畏缩。“你会回到我们中间来的。”
 
 这个小丫头似乎已经主宰了他；他感到她的力量越来越多地覆盖过来；有什么东西从她身上散发出来，偷走了他的感官，使他意识到她的人格——尽管有着那简单的优雅——却蕴含着庄严的、堂皇的、可畏的力量。他又看见她在破碎的、暴乱的景色中穿行于烟雾和火焰之间，强大得令人惊恐，她那可怖的母亲在身旁。这一切隐隐地透过她的微笑和她那看似天真的可爱外表而闪着光。
 
-"你会的，我知道。"她重复道，用她的眼睛摄住了他。
+“你会的，我知道。”她重复道，用她的眼睛摄住了他。
 
 ===Original===
 They were quite alone up there on the ramparts, and the sensation that she was overmastering him stirred a wild sensuousness in his blood. The mingled abandon and reserve in her attracted him furiously, and all of him that was man rose up and resisted the creeping influence, at the same time acclaiming it with the full delight of his forgotten youth. An irresistible desire came to him to question her, to summon what still remained to him of his own little personality in an effort to retain the right to his normal self.
@@ -682,13 +682,13 @@ Suddenly she opened her eyes to the full. "You love me, then?" she asked softly.
 
 姑娘又安静了下来，此刻正伏在他身旁那宽宽的墙上，凝望着渐渐暗下去的平原，双肘支在墙头上，一动不动如同一尊石雕。他鼓起勇气。
 
-"告诉我，伊尔丝，"他说，不自觉地模仿着她那猫打呼噜般的轻柔嗓音，却知道自己再认真不过了，"这座城是什么意思，你说的那种真正的生命又是什么？为什么人们从早到晚地监视我？告诉我这一切到底是什么意思？还有，告诉我，"他加快了语速，声音中带着激情，"你自己——到底是什么？"
+“告诉我，伊尔丝，”他说，不自觉地模仿着她那猫打呼噜般的轻柔嗓音，却知道自己再认真不过了，“这座城是什么意思，你说的那种真正的生命又是什么？为什么人们从早到晚地监视我？告诉我这一切到底是什么意思？还有，告诉我，”他加快了语速，声音中带着激情，“你自己——到底是什么？”
 
 她转过头来，透过半阖的眼睑看着他，她内心不断增长的兴奋以一道隐约的色彩泄露出自己——那色彩如同一道阴影掠过她的脸。
 
-"在我看来，"——她在她的目光下古怪地嗫嚅着——"我似乎有权利知道——"
+“在我看来，”——他在她的目光下古怪地嗫嚅着——“我似乎有权利知道——”
 
-忽然她把眼睛睁到了最大。"那么，你爱我？"她轻声问。
+忽然她把眼睛睁到了最大。“那么，你爱我？”她轻声问。
 
 ===Original===
 "I swear," he cried impetuously, moved as by the force of a rising tide, "I never felt before﻿—I have never known any other girl who﻿—"
@@ -702,13 +702,13 @@ She paused, and a thrill like fire ran swiftly through him. Her words lifted him
 A faint wave of memory troubled the deeps of his soul as her low voice sank into him. What she was saying he knew instinctively to be true, even though he could not as yet understand its full purport. His present life seemed slipping from him as he listened, merging his personality in one that was far older and greater. It was this loss of his present self that brought to him the thought of death.
 
 ===Chinese===
-"我发誓，"他冲动地叫道，被一股涨潮般的力量推动着，"我以前从没有过这种感觉——我从没认识过别的哪个姑娘——"
+“我发誓，”他冲动地叫道，被一股涨潮般的力量推动着，“我以前从没有过这种感觉——我从没认识过别的哪个姑娘——”
 
-"那么你就*有*权知道，"她平静地打断了他那番混乱的告白，"因为爱共享一切秘密。"
+“那么你就*有*权知道，”她平静地打断了他那番混乱的告白，“因为爱共享一切秘密。”
 
 她停了一下，一道如烈火般的战栗迅速穿过他全身。她的话把他托离了地面，他感到了一种光辉的幸福，几乎在同一瞬间又以一种骇人的反差想到了死亡。他察觉到她已把目光转向了他的眼睛，正在重新开口。
 
-"我所说的那种真正的生命，"她低语道，"是那内在的、古老的、古老的生命，是很久很久以前的生命，是你也曾经属于、并且至今仍属于的生命。"
+“我所说的那种真正的生命，”她低语道，“是那内在的、古老的、古老的生命，是很久很久以前的生命，是你也曾经属于、并且至今仍属于的生命。”
 
 一缕微弱的记忆之波搅动了他的灵魂深处，随着她低低的声音沉入他体内。她所说的，他本能地知道是真的，尽管他还不能理解它的全部含义。他听着听着，眼下这生活似乎正从他身上滑落，把他的人格融入一个远更古老、远更宏大的东西之中。正是他当前自我的这种失落，给他带来了死亡之念。
 
@@ -722,11 +722,11 @@ Her eyes remained fixed upon his own, but her face began to change, growing larg
 Vezin's timid heart sank with dread as he listened; but the girl's eyes held him with a net of joy so that he had no wish to escape. She fascinated him, as it were, clean out of his normal self.
 
 ===Chinese===
-"你来到这里，"她接着说，"是为了寻找它而来的，人们感觉到了你的存在，正等着知道你的决定——你是要离开他们、不去找到它呢，还是——"
+“你来到这里，”她接着说，“是为了寻找它而来的，人们感觉到了你的存在，正等着知道你的决定——你是要离开他们、不去找到它呢，还是——”
 
 她的眼睛仍然定定地看着他，可她的脸开始变了，变得更大、更暗了，带着一种古老的表情。
 
-"是他们不断围绕着你灵魂的思绪，让你觉得他们在监视你。他们不是用眼睛监视你。他们内在生命的目的在呼唤着你，试图认领你。很久很久以前，你们都曾是同一个生命的一部分，现在他们想让你重新回到他们中间。"
+“是他们不断围绕着你灵魂的思绪，让你觉得他们在监视你。他们不是用眼睛监视你。他们内在生命的目的在呼唤着你，试图认领你。很久很久以前，你们都曾是同一个生命的一部分，现在他们想让你重新回到他们中间。”
 
 维赞胆怯的心一边听一边因恐惧而下沉；可那姑娘的眼睛用一张欢乐的网摄住了他，使他毫无逃脱的念头。她仿佛把他迷得完完全全出了他正常的自我。
 
@@ -736,7 +736,7 @@ Vezin's timid heart sank with dread as he listened; but the girl's eyes held him
 Vezin heard, and yet did not hear; understood, yet did not understand. He had passed into a condition of exaltation. The world was beneath his feet, made of music and flowers, and he was flying somewhere far above it through the sunshine of pure delight. He was breathless and giddy with the wonder of her words. They intoxicated him. And, still, the terror of it all, the dreadful thought of death, pressed ever behind her sentences. For flames shot through her voice out of black smoke and licked at his soul.
 
 ===Chinese===
-"然而，单靠这些人，是永远也抓不住你、留不住你的，"她继续说，"那股驱动的力量不够强；它在这许多年间已经褪色了。但是我"——她停了片刻，用她那双华美的眼睛完全信赖地望着他——"我拥有征服你、留住你的咒语：旧爱的咒语。我能把你赢回来，让你和我一同过那旧日的生活，因为我们之间那条古老的纽带的力量——只要我选择使用它——是不可抗拒的。而我确实选择使用它。我仍然要你。而你，我朦胧往昔中亲爱的灵魂啊"——她向他凑得更近，近到她的呼吸拂过他的眼睛，她的声音简直唱了起来——"我一定要得到你，因为你爱我，你完全任我摆布。"
+“然而，单靠这些人，是永远也抓不住你、留不住你的，”她继续说，“那股驱动的力量不够强；它在这许多年间已经褪色了。但是我”——她停了片刻，用她那双华美的眼睛完全信赖地望着他——“我拥有征服你、留住你的咒语：旧爱的咒语。我能把你赢回来，让你和我一同过那旧日的生活，因为我们之间那条古老的纽带的力量——只要我选择使用它——是不可抗拒的。而我确实选择使用它。我仍然要你。而你，我朦胧往昔中亲爱的灵魂啊”——她向他凑得更近，近到她的呼吸拂过他的眼睛，她的声音简直唱了起来——“我一定要得到你，因为你爱我，你完全任我摆布。”
 
 维赞听着，又似乎没有听着；懂了，又似乎没有懂。他已进入了一种亢奋的状态。世界在他脚下，由音乐和花朵构成，而他正飞在远远的高处，穿过纯粹欢愉的阳光。她的言语之奇妙令他喘不过气来、令他头晕目眩。它们令他沉醉。然而，这一切的恐惧、那可怕的死亡之念，始终压在她每一个句子的背后。因为有火焰从她的声音中穿过黑色的浓烟射出来，舔舐着他的灵魂。
 
@@ -752,9 +752,9 @@ She rose again and moved closer, looking at him with a certain insolence in the 
 ===Chinese===
 而他俩彼此交流，在他看来，靠的是一种迅疾的传心术，因为他的法语决不可能涵盖他对她说的全部内容。可她完全懂，而她对他说的话如同诵读早已熟知的诗句。他听着，那交织的痛苦与甜蜜几乎超出了他小小灵魂所能容纳的。
 
-"可我是完全偶然地来到这里的——"他听到自己在说。
+“可我是完全偶然地来到这里的——”他听到自己在说。
 
-"不，"她带着激情叫道，"你来到这里是因为我呼唤了你。我呼唤了你许多年，你带着整个过去的全部力量来了。你不得不来，因为我拥有你，我认领你。"
+“不，”她带着激情叫道，“你来到这里是因为我呼唤了你。我呼唤了你许多年，你带着整个过去的全部力量来了。你不得不来，因为我拥有你，我认领你。”
 
 她又站了起来，凑得更近，脸上带着某种傲慢——权力的傲慢——看着他。
 
@@ -786,15 +786,15 @@ But even while he did so, and while the hot passion swept him, he felt that she 
 And from the shadows of the old buildings into which she disappeared there rose in the stillness of the night a singular, long-drawn cry, which at first he took for laughter, but which later he was sure he recognised as the almost human wailing of a cat.
 
 ===Chinese===
-"而你呢，"他颤声低语道——"你这个幻象与蛊惑的孩子，你怎么这般迷住了我，让我甚至还没见到你就爱上了你？"
+“而你呢，”他颤声低语道——“你这个幻象与蛊惑的孩子，你怎么这般迷住了我，让我甚至还没见到你就爱上了你？”
 
 她在身旁挺直了身子，带着一种罕有的尊严。
 
-"是过去的召唤。"她说；"而且，"她骄傲地补充道，"在真正的生命里，我是一个公主——"
+“是过去的召唤。”她说；“而且，”她骄傲地补充道，“在真正的生命里，我是一个公主——”
 
-"一个公主！"他叫道。
+“一个公主！”他叫道。
 
-"——而我母亲是一位女王！"
+“——而我母亲是一位女王！”
 
 听到这话，小维赞彻底失去了理智。欢愉撕扯着他的心，将他卷入了纯粹的狂喜。听到那甜如歌唱的声音，看到那双可爱的小嘴唇说出这样的话，把他的平衡搅得一塌糊涂、再无控制的希望。他把她拥入怀中，在她毫不抵抗的脸上盖满了吻。
 
@@ -856,17 +856,17 @@ And she whirled him round in the opening steps of some dance that seemed oddly a
 "To the Sabbath! to the Sabbath!" they cried. "On to the Witches' Sabbath!"
 
 ===Chinese===
-"*终于！先生总算拿定了主意。那很好。我很高兴。*"
+“*终于！先生总算拿定了主意。那很好。我很高兴。*”
 
 她的话洪亮地传来，如同穿过一片巨大的空旷之地。
 
 然后那巨大的身影忽然穿过石板铺的门厅朝他扑来，抓住了他颤抖的双手。某种势不可挡的力量随她一同移动，攫住了他。
 
-"*我们可以一起出去走一小圈了，不是吗？我们今夜就去，事先得稍微练习一下。伊尔丝，伊尔丝，到这儿来。快来！*"
+“*我们可以一起出去走一小圈了，不是吗？我们今夜就去，事先得稍微练习一下。伊尔丝，伊尔丝，到这儿来。快来！*”
 
 她拉着他旋转起来，踏出了某种舞的起始步——一种古怪地、可怖地令他觉得熟悉的舞。这一对奇怪的组合在石板上发不出一点声响。一切都柔软而鬼祟。不久，当空气似乎像烟一样浓稠起来，一道火焰般的红光穿过其中时，他觉察到又有一个人加入了他们，而母亲放开的那只手现在被女儿紧紧握住了。伊尔丝应声而来，他看见她黑色的头发上缠着马鞭草的叶子，穿着某种古怪衣衫的褴褛碎片，美如夜色，却又可怖地、可憎地、可厌地妖艳。
 
-"去赴夜会！去赴夜会！"她们叫道，"去赴巫魔夜会！"
+“去赴夜会！去赴夜会！”她们叫道，“去赴巫魔夜会！”
 
 ===Original===
 Up and down that narrow hall they danced, the women on each side of him, to the wildest measure he had ever imagined, yet which he dimly, dreadfully remembered, till the lamp on the wall flickered and went out, and they were left in total darkness. And the devil woke in his heart with a thousand vile suggestions and made him afraid.
@@ -918,7 +918,7 @@ It was gone again in a flash with scarcely a sound of its padded feet on the sto
 Then, suddenly, all became hushed and still, and the fever died down a little in his heart. The calm moonlight flooded a courtyard empty and deserted. They had started. The procession was off into the sky. And he was left behind﻿—alone.
 
 ===Chinese===
-突然他猛地退后了一步。一只硕大的、柔韧的猫从下方的阴影中轻巧地跃上了窗台，就在他脸旁，正用一个人的眼睛定定地盯着他。"来吧，"它似乎在说，"跟我们一同去赴那舞会！像从前那样变形吧！快快变了自己，来吧！"他再清楚不过地听懂了那生灵无声的呼唤。
+突然他猛地退后了一步。一只硕大的、柔韧的猫从下方的阴影中轻巧地跃上了窗台，就在他脸旁，正用一个人的眼睛定定地盯着他。“来吧，”它似乎在说，“跟我们一同去赴那舞会！像从前那样变形吧！快快变了自己，来吧！”他再清楚不过地听懂了那生灵无声的呼唤。
 
 它又一闪便不见了，肉垫踩在石头上几乎没发出一点声响，然后又有几十只沿着房子的一侧落下来，就在他眼前经过，全都在坠落中变了形，迅速地、柔软地向集合点飞射而去。他又一次感到那可怖的欲望，想如法炮制；想低声念出那古老的咒语，然后四肢着地，迅速地奔跑、纵身做出那惊天一跃。哦，那激情如何在他体内如洪水般涌起，绞扭着他的五脏六腑，将他心中的渴望化作火焰射入夜空——为了那巫魔夜会上巫师们古老的、古老的舞蹈！群星的旋舞环绕着他；他再次遭遇了月亮的魔法。风的力量，从悬崖和森林中冲来，从悬崖到悬崖、越过山谷地跳跃着，将他撕扯而去。……他听到了舞者的叫喊和他们狂野的笑声，而这个蛮荒的姑娘在他怀中，他疯狂地绕着那昏暗的宝座舞蹈——那宝座上坐着持着威严权杖的身影。……
 
@@ -974,11 +974,11 @@ Though a moment before the sky was clear and cloudless, yet even while she spoke
 ===Chinese===
 他看到某种黑色的物质染了姑娘的脸和皮肤，在她向他伸出手来时在月光下闪闪发光；她穿着可怜的褴褛衣衫，那衣衫却又奇异地衬她；芸香和马鞭草缠绕在她的鬓角；她的眼睛闪烁着不洁的光。他好不容易才压住了那股疯狂的冲动——想把她拥入怀中，带她一同从他们那令人目眩的高处跳进下面的山谷。
 
-"看！"她叫道，一条胳膊——上面的破布条在渐起的风中扑棱着——指向远处那片发光的森林。"看他们在那里等着我们！树林活了！大能者们已经到了，舞蹈马上就要开始了！软膏在这里！涂上你自己，来吧！"
+“看！”她叫道，一条胳膊——上面的破布条在渐起的风中扑棱着——指向远处那片发光的森林。“看他们在那里等着我们！树林活了！大能者们已经到了，舞蹈马上就要开始了！软膏在这里！涂上你自己，来吧！”
 
 尽管片刻之前天空还清澈无云，可就在她说话的当儿，月亮的脸暗了下来，风开始在他脚下的梧桐树梢间翻搅。一阵阵风从山坡下方送来了嘶哑的歌唱和叫喊的声音，他在客栈院子里已经闻到过的那股辛辣气味在他四周的空气中升了起来。
 
-"变形，变形！"她又喊道，声音如歌一般升起。"飞之前好好涂抹你的皮肤！来吧！跟我一同去赴夜会，去赴它那狂暴之喜的疯狂，去赴它那邪恶崇拜的甜蜜放纵！看！大能者们在那里，可怖的圣礼已备好。宝座已有人坐。涂上，来吧！涂上，来吧！"
+“变形，变形！”她又喊道，声音如歌一般升起。“飞之前好好涂抹你的皮肤！来吧！跟我一同去赴夜会，去赴它那狂暴之喜的疯狂，去赴它那邪恶崇拜的甜蜜放纵！看！大能者们在那里，可怖的圣礼已备好。宝座已有人坐。涂上，来吧！涂上，来吧！”
 
 ===Original===
 She grew to the height of a tree beside him, leaping upon the wall with flaming eyes and hair strewn upon the night. He too began to change swiftly. Her hands touched the skin of his face and neck, streaking him with the burning salve that sent the old magic into his blood with the power before which fades all that is good.
@@ -994,7 +994,7 @@ Just saving himself from the dreadful plunge, Vezin struggled to release himself
 
 一阵狂野的咆哮从森林深处传到了他耳中，姑娘听到后，在她那邪恶之欢的癫狂中跳上了墙头。
 
-"撒旦在那里！"她尖叫着，冲向他，拼命要拉他一同到墙边。"撒旦来了。圣礼在召唤我们！来吧，带着你亲爱的叛教之魂，我们要崇拜、要跳舞，直到月亮死去、世界被遗忘！"
+“撒旦在那里！”她尖叫着，冲向他，拼命要拉他一同到墙边。“撒旦来了。圣礼在召唤我们！来吧，带着你亲爱的叛教之魂，我们要崇拜、要跳舞，直到月亮死去、世界被遗忘！”
 
 维赞险险地躲过了那可怕的一跃，挣扎着从她的抓握中挣脱出来，而激情撕扯着他的腰肾，几乎要控制了他。他放声尖叫，不知道自己在喊什么，然后他又尖叫了一声。那是旧的冲动，是旧的可怖的习惯在本能地发出声音；因为尽管在他看来自己不过是尖叫着胡言乱语，他说出的话其实是有意义的、是听得懂的。那是古老的呼唤。而在下面，它被听到了。它得到了回应。
 
@@ -1008,7 +1008,7 @@ Another moment and he would have yielded and gone, for his will turned soft and 
 ===Chinese===
 风吹口哨般掠过他衣摆，他周围的空气因许多从山谷中涌上来的飞行形体而变得昏暗。嘶哑声音的叫喊击打着他的耳朵，越来越近。一阵阵风击打着他，沿着碎石纷落的墙头把他撕来扯去；而伊尔丝用她那长长的、闪着光的手臂——光滑而裸露——紧紧搂住他的脖子。可不只伊尔丝一个，因为有十来个从空中落下来围住了他。那些涂过膏的身体散发的辛辣气味令他窒息，又刺激他兴奋到夜会的旧日疯狂——女巫和巫师们向这世界人格化的恶致敬的舞蹈。
 
-"涂上，走吧！涂上，走吧！"他们在他周围以狂野的合唱喊道，"去赴那永不消亡的舞蹈！去赴那邪恶的甜蜜而可怖的幻梦！"
+“涂上，走吧！涂上，走吧！”他们在他周围以狂野的合唱喊道，“去赴那永不消亡的舞蹈！去赴那邪恶的甜蜜而可怖的幻梦！”
 
 再过片刻他就要屈服、就要去了，因为他的意志变软了，而激情记忆的洪流几乎将他淹没——这时——一件小事竟能改变一桩冒险的全部走向——他的脚绊在了墙沿一块松动的石头上，然后猛然一声巨响摔到了下面的地上。可他是朝房子那一侧摔的，摔在了尘土和鹅卵石的空地上，幸好没有摔进另一侧那大张着口的深渊。
 
@@ -1034,7 +1034,7 @@ The fire under the wall ran its course, and the moonlight came out again, soft a
 And as he went, a great wailing of cries, and a sound of howling, followed him from the gleaming forest below, growing fainter and fainter with the bursts of wind as he disappeared between the houses.
 
 ===Chinese===
-"伊尔丝！"他无力地唤道，"伊尔丝！"因为他一想到她真的丢下他独自去赴那盛大的舞蹈了、他失去了那可怖之欢的机会，心便隐隐作痛。可同时他的如释重负又是如此巨大，他因为整件事而如此晕眩、如此心乱，以至于他几乎不知道自己在说什么，只是在情感的暴烈风暴中放声喊叫。……
+“伊尔丝！”他无力地唤道，“伊尔丝！”因为他一想到她真的丢下他独自去赴那盛大的舞蹈了、他失去了那可怖之欢的机会，心便隐隐作痛。可同时他的如释重负又是如此巨大，他因为整件事而如此晕眩、如此心乱，以至于他几乎不知道自己在说什么，只是在情感的暴烈风暴中放声喊叫。……
 
 墙根下的火跑完了它的路程，月光从短暂的被遮蔽中重新出来了，柔和而清亮。他最后打了个寒颤地看了一眼倾圮的城墙，又带着一种可怖的好奇望了一眼那之外的鬼魅山谷——那里那些形体仍在聚集、仍在飞翔——然后转过脸朝着城里，慢慢地朝客栈的方向走去。
 
@@ -1054,15 +1054,15 @@ And as he went, a great wailing of cries, and a sound of howling, followed him f
 "For the rest, I can only tell you that I got coffee and bread at a café on the outskirts of this town I had come to, and soon after found my way to the station and caught a train later in the day. That same evening I reached London."
 
 ===Chinese===
-"这结尾对你们来说也许显得有点突兀，这突如其来的一笔带过，"亚瑟·维赞说道，涨红的脸和怯怯的眼睛望了望坐在那里拿着笔记本的寂静医生，"可事实是——呃——从那一刻起，我的记忆似乎就不大管用了。对于自己是怎么回家的、确切地做了些什么，我没有清楚的印象。
+“这结尾对你们来说也许显得有点突兀，这突如其来的一笔带过，”亚瑟·维赞说道，涨红的脸和怯怯的眼睛望了望坐在那里拿着笔记本的寂静医生，“可事实是——呃——从那一刻起，我的记忆似乎就不大管用了。对于自己是怎么回家的、确切地做了些什么，我没有清楚的印象。
 
-"看来我根本没有回过客栈。我只模糊地记得自己在月光下沿着一条长长的白色公路飞奔，经过一片片树林和一座座死寂而空无一人的村庄，然后黎明升了起来，我看到了一座不算太小的城镇的钟楼，就这样到了一个火车站。
+“看来我根本没有回过客栈。我只模糊地记得自己在月光下沿着一条长长的白色公路飞奔，经过一片片树林和一座座死寂而空无一人的村庄，然后黎明升了起来，我看到了一座不算太小的城镇的钟楼，就这样到了一个火车站。
 
-"可在那之前很久，我记得我在路上某个地方停下来，回头望着我那桩冒险所在的那座山城在月光中矗立着，心想它卧在平原上，多么像一只巨大的、狰狞的猫——它那硕大的前爪趴在两条主要的大街上，大教堂那两座残破的孪生钟楼标出了它被撕裂的双耳，映在天际。这幅画面至今仍以最鲜明的清晰留在我脑海中。
+“可在那之前很久，我记得我在路上某个地方停下来，回头望着我那桩冒险所在的那座山城在月光中矗立着，心想它卧在平原上，多么像一只巨大的、狰狞的猫——它那硕大的前爪趴在两条主要的大街上，大教堂那两座残破的孪生钟楼标出了它被撕裂的双耳，映在天际。这幅画面至今仍以最鲜明的清晰留在我脑海中。
 
-"还有一件事也留在我脑海中，是从那次逃亡中来的——那就是我突然尖锐地想起我还没付账，以及我站在那条尘土飞扬的公路上做出的决定：我留下的那点行李足以抵偿我的欠款了。
+“还有一件事也留在我脑海中，是从那次逃亡中来的——那就是我突然尖锐地想起我还没付账，以及我站在那条尘土飞扬的公路上做出的决定：我留下的那点行李足以抵偿我的欠款了。
 
-"其余的，我只能告诉你，我在来到的这座城的郊区一家咖啡馆里喝了咖啡吃了面包，不久后便找到了火车站，赶上了当天晚些时候的一趟火车。当天晚上我就到了伦敦。"
+“其余的，我只能告诉你，我在来到的这座城的郊区一家咖啡馆里喝了咖啡吃了面包，不久后便找到了火车站，赶上了当天晚些时候的一趟火车。当天晚上我就到了伦敦。”
 
 ===Original===
 "And how long altogether," asked John Silence quietly, "do you think you stayed in the town of the adventure?"
@@ -1082,21 +1082,21 @@ Vezin hesitated before replying. He shuffled upon the mat.
 "Last autumn, yes," murmured Vezin; "and I have never dared to go back. I think I never want to."
 
 ===Chinese===
-"那么你前前后后一共，"约翰·寂静平静地问，"觉得自己在那座冒险之城里待了多久？"
+“那么你前前后后一共，”约翰·寂静平静地问，“觉得自己在那座冒险之城里待了多久？”
 
 维赞不好意思地抬起头。
 
-"我正要说到这个，"他接着说，身子带着歉意扭来扭去。"在伦敦我发现自己在时间的计算上整整差了一个星期。我在那城里住了不止一个星期，那天本该是九月十五日——可实际上却只是九月十日！"
+“我正要说到这个，”他接着说，身子带着歉意扭来扭去。“在伦敦我发现自己在时间的计算上整整差了一个星期。我在那城里住了不止一个星期，那天本该是九月十五日——可实际上却只是九月十日！”
 
-"也就是说，实际上，你在客栈里只住了一两个晚上？"医生问道。
+“也就是说，实际上，你在客栈里只住了一两个晚上？”医生问道。
 
 维赞回答前犹豫了一下。他在毡垫上磨蹭着。
 
-"我一定是在什么地方多出了时间，"他终于说道——"在什么地方或以什么方式。我确实多出了一周。我解释不了。我只能把事实给你。"
+“我一定是在什么地方多出了时间，”他终于说道——“在什么地方或以什么方式。我确实多出了一周。我解释不了。我只能把事实给你。”
 
-"这事是去年发生的，从那以后你再也没回过那个地方？"
+“这事是去年发生的，从那以后你再也没回过那个地方？”
 
-"去年秋天，是的，"维赞低声说，"而我再也没有敢回去。我想我永远也不想回去了。"
+“去年秋天，是的，”维赞低声说，“而我再也没有敢回去。我想我永远也不想回去了。”
 
 ===Original===
 "And, tell me," asked Dr. Silence at length, when he saw that the little man had evidently come to the end of his words and had nothing more to say, "had you ever read up the subject of the old witchcraft practices during the Middle Ages, or been at all interested in the subject?"
@@ -1114,19 +1114,19 @@ He took off his collar after infinite fumbling hesitation, and lowered his shirt
 "That was where she held me that night on the ramparts," he whispered, a strange light coming and going in his eyes.
 
 ===Chinese===
-"那么，告诉我，"寂静医生看到这个小个子显然已经说完了、再没什么可说的了，终于问道，"你以前是否读过中世纪那些古老巫术实践的题材，或对这个问题有过丝毫兴趣？"
+“那么，告诉我，”寂静医生看到这个小个子显然已经说完了、再没什么可说的了，终于问道，“你以前是否读过中世纪那些古老巫术实践的题材，或对这个问题有过丝毫兴趣？”
 
-"从来没有！"维赞断然声明，"据我所知，我从未对这些事动过一丝念头——"
+“从来没有！”维赞断然声明，“据我所知，我从未对这些事动过一丝念头——”
 
-"或者，对于转世轮回的问题？"
+“或者，对于转世轮回的问题？”
 
-"从来没有——在我那场冒险之前；但从那以后我有了。"他意味深长地回答。
+“从来没有——在我那场冒险之前；但从那以后我有了。”他意味深长地回答。
 
 然而，这人心里还有一件事，他想通过倾诉来释怀，却又只能勉为其难地提起；直到医生的同情与体贴提供了许多次开口的机会之后，他才终于抓住其中一次，结结巴巴地说，他想让医生看看他脖子上至今还留着的痕迹——他说，那是那姑娘用她涂过膏的手碰过他的地方。
 
 他磨蹭了半天，终于犹犹豫豫地解开了衣领，把衬衫往下拉了一点让医生看。在那里，皮肤表面，有一条隐约的红色线条横过肩膀，沿着后背向脊柱方向延伸了一小段。它确切地标示出了一只手臂在拥抱时可能采取的位置。而在脖子的另一侧，稍高一点的地方，有一个类似的痕迹，尽管不那么清晰。
 
-"那是她那天夜里在城墙上搂住我的地方。"他低声说，一种奇异的光在他眼中来去。
+“那是她那天夜里在城墙上搂住我的地方。”他低声说，一种奇异的光在他眼中来去。
 
 ===Original===
 ---
@@ -1140,11 +1140,11 @@ It was some weeks later when I again found occasion to consult John Silence conc
 ===Chinese===
 ---
 
-过了几个星期，我又因另一桩落到我注意中的非同寻常的案子去请教约翰·寂静，我们便谈起了维赞的故事。自从听了这个故事，医生已自行做了调查，他的一位秘书发现，维赞的祖先实际上在冒险降临的那座城里世代居住过。其中两位——都是女性——曾作为女巫受审并被定罪，被活活烧死在火刑柱上。此外，要证明维赞住的那家客栈正是约一七〇〇年建在火刑柴堆矗立之处、刑决执行之地，也不困难。这座城是整个地区所有巫师和女巫的某种总部，定罪之后他们便在那里被成打成打地烧死。
+过了几个星期，我又因另一桩落到我注意中的非同寻常的案子去请教约翰·寂静，我们便谈起了维赞的故事。自从听了这个故事，医生已自行做了调查，他的一位秘书发现，维赞的祖先实际上在冒险降临的那座城里世代居住过。其中两位——都是女性——曾作为女巫受审并被定罪，被活活烧死在火刑柱上。此外，要证明维赞住的那家客栈正是约 1700 年建在火刑柴堆矗立之处、刑决执行之地，也不困难。这座城是整个地区所有巫师和女巫的某种总部，定罪之后他们便在那里被成打成打地烧死。
 
-"维赞竟然对这一切一无所知，似乎有些奇怪，"医生继续说，"可另一方面，这也不是那种一代代人会急于使之流传、乐于讲给子孙听的历史。因此我倾向于认为他至今仍不知情。
+“维赞竟然对这一切一无所知，似乎有些奇怪，”医生继续说，“可另一方面，这也不是那种一代代人会急于使之流传、乐于讲给子孙听的历史。因此我倾向于认为他至今仍不知情。
 
-"整桩冒险似乎是一场前生记忆的极为生动的复苏，其起因是他直接接触了那些仍浓烈到足以萦绕此地的活的力量，而且又以极其罕见的巧合，接触到了与他一同参与了那特定生命之事件的那些灵魂本身。因为那对给他留下如此奇异印象的母女，必定是与他一道，在那个时代的巫术场景与实践中扮演了主要角色——而那个时代的巫术主宰了举国的想象力。
+“整桩冒险似乎是一场前生记忆的极为生动的复苏，其起因是他直接接触了那些仍浓烈到足以萦绕此地的活的力量，而且又以极其罕见的巧合，接触到了与他一同参与了那特定生命之事件的那些灵魂本身。因为那对给他留下如此奇异印象的母女，必定是与他一道，在那个时代的巫术场景与实践中扮演了主要角色——而那个时代的巫术主宰了举国的想象力。
 
 ===Original===
 "One has only to read the histories of the times to know that these witches claimed the power of transforming themselves into various animals, both for the purposes of disguise and also to convey themselves swiftly to the scenes of their imaginary orgies. Lycanthropy, or the power to change themselves into wolves, was everywhere believed in, and the ability to transform themselves into cats by rubbing their bodies with a special salve or ointment provided by Satan himself, found equal credence. The witchcraft trials abound in evidences of such universal beliefs."
@@ -1154,11 +1154,11 @@ Dr. Silence quoted chapter and verse from many writers on the subject, and showe
 "But that the entire affair took place subjectively in the man's own consciousness, I have no doubt," he went on, in reply to my questions; "for my secretary who has been to the town to investigate, discovered his signature in the visitors' book, and proved by it that he had arrived on September 8th, and left suddenly without paying his bill. He left two days later, and they still were in possession of his dirty brown bag and some tourist clothes. I paid a few francs in settlement of his debt, and have sent his luggage on to him. The daughter was absent from home, but the proprietress, a large woman very much as he described her, told my secretary that he had seemed a very strange, absentminded kind of gentleman, and after his disappearance she had feared for a long time that he had met with a violent end in the neighbouring forest where he used to roam about alone.
 
 ===Chinese===
-"只要读一读那个时代的历史便可知，这些女巫声称拥有把自己变成各种动物的能力——既为了伪装，也为了迅速地把自己送到她们那些虚构的狂欢场景。变狼术，即把自己变成狼的能力，到处都为人所信；而通过用撒旦亲自提供的特殊软膏或油膏涂抹身体来把自己变成猫的能力，也同样广受信奉。巫术审判的记录中充斥着这种普遍信仰的证据。"
+“只要读一读那个时代的历史便可知，这些女巫声称拥有把自己变成各种动物的能力——既为了伪装，也为了迅速地把自己送到她们那些虚构的狂欢场景。变狼术，即把自己变成狼的能力，到处都为人所信；而通过用撒旦亲自提供的特殊软膏或油膏涂抹身体来把自己变成猫的能力，也同样广受信奉。巫术审判的记录中充斥着这种普遍信仰的证据。”
 
 寂静医生引经据典地援引了许多论述此题的作者之言，指出了维赞冒险中的每一个细节在那些黑暗年代的实践中都有根有据。
 
-"然而，整件事完全是在这人的意识中主观地发生的，对此我毫不怀疑。"他接着说，回答我的问题，"因为我那位去城中调查的秘书，在旅客登记簿上发现了他的签名，并由此证明他于九月八日到达，然后突然不辞而别，没有结账。他两天后离开，他们至今还保管着他那只脏兮兮的棕色旅行袋和一些游客衣物。我替他付了几个法郎清了欠款，并把他的行李寄还给了他。女儿不在家，但老板娘——一个正如他所描述的大块头女人——告诉我的秘书，他似乎是一个非常古怪、心不在焉的先生，自从他失踪之后，她很长一段时间都担心他在他常独自漫游的附近森林里遭遇了不测。
+“然而，整件事完全是在这人的意识中主观地发生的，对此我毫不怀疑。”他接着说，回答我的问题，“因为我那位去城中调查的秘书，在旅客登记簿上发现了他的签名，并由此证明他于九月八日到达，然后突然不辞而别，没有结账。他两天后离开，他们至今还保管着他那只脏兮兮的棕色旅行袋和一些游客衣物。我替他付了几个法郎清了欠款，并把他的行李寄还给了他。女儿不在家，但老板娘——一个正如他所描述的大块头女人——告诉我的秘书，他似乎是一个非常古怪、心不在焉的先生，自从他失踪之后，她很长一段时间都担心他在他常独自漫游的附近森林里遭遇了不测。
 
 ===Original===
 "I should like to have obtained a personal interview with the daughter so as to ascertain how much was subjective and how much actually took place with her as Vezin told it. For her dread of fire and the sight of burning must, of course, have been the intuitive memory of her former painful death at the stake, and have thus explained why he fancied more than once that he saw her through smoke and flame."
@@ -1174,15 +1174,15 @@ Dr. Silence quoted chapter and verse from many writers on the subject, and showe
 Dr. Silence spoke gravely and with sadness in his voice.
 
 ===Chinese===
-"我本希望能亲自见见那个女儿，弄清哪些是主观的、哪些是如维赞所讲的那样确实发生在她身上的。因为，她对火和燃烧景象的恐惧，当然必定是她在火刑柱上痛苦死去的直觉记忆，也就解释了他何以不止一次地幻想自己透过烟雾和火焰看见了她。"
+“我本希望能亲自见见那个女儿，弄清哪些是主观的、哪些是如维赞所讲的那样确实发生在她身上的。因为，她对火和燃烧景象的恐惧，当然必定是她在火刑柱上痛苦死去的直觉记忆，也就解释了他何以不止一次地幻想自己透过烟雾和火焰看见了她。”
 
-"那么他皮肤上那个痕迹呢？"我探问。
+“那么他皮肤上那个痕迹呢？”我探问。
 
-"不过是癔症性的忧思所留下的痕迹罢了，"他回答，"如同那些修女的圣痕，以及被告知应该出现淤青的被催眠者身上所出现的淤青。这很常见，也容易解释。只不过，在维赞的案子中，这些痕迹竟然留了这么久，似乎有些奇怪。通常它们很快就会消失。"
+“不过是癔症性的忧思所留下的痕迹罢了，”他回答，“如同那些修女的圣痕，以及被告知应该出现淤青的被催眠者身上所出现的淤青。这很常见，也容易解释。只不过，在维赞的案子中，这些痕迹竟然留了这么久，似乎有些奇怪。通常它们很快就会消失。”
 
-"很显然他仍在想着这一切，忧思着，一遍又一遍地重新活过它。"我斗胆说。
+“很显然他仍在想着这一切，忧思着，一遍又一遍地重新活过它。”我斗胆说。
 
-"很可能。而这让我担心他的麻烦还远未到头。我们还会再听到他的消息的。这是一桩，唉！我无力减轻多少的案子。"
+“很可能。而这让我担心他的麻烦还远未到头。我们还会再听到他的消息的。这是一桩，唉！我无力减轻多少的案子。”
 
 寂静医生说时语调庄重，声音中带着悲伤。
 
@@ -1202,16 +1202,16 @@ Dr. Silence spoke gravely and with sadness in his voice.
 His voice was hushed with sadness as he spoke, and when he turned back into the room again there was an expression of profound yearning upon his face, the yearning of a soul whose desire to help is sometimes greater than his power.
 
 ===Chinese===
-"那么你又怎么看火车上那个法国人？"我进一步追问——"那个警告他不要去那个地方的人，*À cause du sommeil et à cause des chats?* 这的确是一件非常奇异的事吧？"
+“那么你又怎么看火车上那个法国人？”我进一步追问——“那个警告他不要去那个地方的人，*À cause du sommeil et à cause des chats?* 这的确是一件非常奇异的事吧？”
 
-"的确是一件非常奇异的事，"他缓缓地回答，"而我只能以一种极不可能的巧合为基础来解释它——"
+“的确是一件非常奇异的事，”他缓缓地回答，“而我只能以一种极不可能的巧合为基础来解释它——”
 
-" namely？"
+“那就是？”
 
-"那个人自己也曾在那座城里住过，并在那里经历过类似的遭遇。我很想找到这个人，问问他。但水晶球在这里毫无用处，因为我连一丝一毫的线索也没有；我只能推断，是某种奇异的通灵亲和力，是某种从他同一前生中仍然活跃在他存在中的力量，把他吸引到了维赞的人格之上，使他能够预感到可能降临在维赞身上的事，从而如他所做的那样发出了警告。
+“那个人自己也曾在那座城里住过，并在那里经历过类似的遭遇。我很想找到这个人，问问他。但水晶球在这里毫无用处，因为我连一丝一毫的线索也没有；我只能推断，是某种奇异的通灵亲和力，是某种从他同一前生中仍然活跃在他存在中的力量，把他吸引到了维赞的人格之上，使他能够预感到可能降临在维赞身上的事，从而如他所做的那样发出了警告。
 
-"是的，"过了一会儿他接着说，半像在自言自语，"我怀疑在这个案子中，维赞是被卷入了一股由某个前生之强烈活动所涌起的力量的漩涡，他重新活过了一幕他在几个世纪前常常扮演主角的场景。因为强烈的行动所激起的力，其耗竭是如此缓慢，在某种意义上可以说它们永不消亡。在本案中，这些力还不够强大到使幻觉彻底完成，于是这个小个子发现自己陷入了一种令人极为痛苦的当下与往昔的混淆之中；然而他又足够敏感，能够认出这一切是真的，并奋起抗争，抵制那种哪怕仅仅在记忆中退化到先前更低之发展阶段的堕落。
+“是的，”过了一会儿他接着说，半像在自言自语，“我怀疑在这个案子中，维赞是被卷入了一股由某个前生之强烈活动所涌起的力量的漩涡，他重新活过了一幕他在几个世纪前常常扮演主角的场景。因为强烈的行动所激起的力，其耗竭是如此缓慢，在某种意义上可以说它们永不消亡。在本案中，这些力还不够强大到使幻觉彻底完成，于是这个小个子发现自己陷入了一种令人极为痛苦的当下与往昔的混淆之中；然而他又足够敏感，能够认出这一切是真的，并奋起抗争，抵制那种哪怕仅仅在记忆中退化到先前更低之发展阶段的堕落。
 
-"啊，是的！"他继续说，穿过房间去凝望渐暗的天空，似乎完全忘了我的在场，"像这样的潜意识记忆之上涌，可以极度痛苦，有时也可以极度危险。我只希望这个温柔的灵魂能早日从这激情而狂暴的往昔之缠绕中脱身出来。可我怀疑，我怀疑。"
+“啊，是的！”他继续说，穿过房间去凝望渐暗的天空，似乎完全忘了我的在场，“像这样的潜意识记忆之上涌，可以极度痛苦，有时也可以极度危险。我只希望这个温柔的灵魂能早日从这激情而狂暴的往昔之缠绕中脱身出来。可我怀疑，我怀疑。”
 
 他说时声音低沉而带着悲伤，而当他转过身来重新走进房间时，他脸上是一种深深的渴望之色——那是一个灵魂的渴望，它助人之心有时大于它助人之力。

@@ -52,7 +52,7 @@ But, as he looked without speaking, and all the while the blows were still falli
 ===Chinese===
 可他只管看着不说话，那一鞭一鞭却还在不停落下，少女便又喊了起来，声音与神气越发恳切。
 “求您开恩吧，看在上天的份上，老爷！叫您的仆人们放了这个苦命人吧，他这叫声句句扎在我心上。”
-“一万个小鬼！”那位猎狼大将（the Grand Master）叫道，“我那漂亮的小丫头，你倒对那边那个无赖上心得很哪。他是你哥哥？”
+“一万个小鬼！”那位狼犬总管（the Grand Master）叫道，“我那漂亮的小丫头，你倒对那边那个无赖上心得很哪。他是你哥哥？”
 “不是，老爷。”
 “是你表兄？”
 “不是，老爷。”
@@ -255,14 +255,14 @@ Thibault made a movement, which Agnelette either did not, or pretended not to se
 “But do you think your husband,” said Thibault, “would be willing that you should love your grandmother more than you loved him? and do you not think he might be jealous at seeing you lavish so much tenderness upon her?”
 
 ===Chinese===
-“没错，”她重复道，“一个丈夫。外祖母年迈体弱，要是有个情郎，便会叫我分心，把如今侍奉她的那些心力分去太多；可一个丈夫呢，倘若我能寻着一个好小伙子愿意娶我——一个丈夫便能帮我一道照料她的晚年，与我分担上帝加在我肩头的那桩差事，好叫她老人家在风烛残年里过得舒坦、过得安乐。”
-“可是你想，”蒂博说道，“你的丈夫会乐意你爱外祖母胜过爱他么？你就不怕他瞧着你把那般多的柔情都倾在她身上，心里要犯醋意？”
+“没错，”她重复道，“一个丈夫。祖母年迈体弱，要是有个情郎，便会叫我分心，把如今侍奉她的那些心力分去太多；可一个丈夫呢，倘若我能寻着一个好小伙子愿意娶我——一个丈夫便能帮我一道照料她的晚年，与我分担上帝加在我肩头的那桩差事，好叫她老人家在风烛残年里过得舒坦、过得安乐。”
+“可是你想，”蒂博说道，“你的丈夫会乐意你爱祖母胜过爱他么？你就不怕他瞧着你把那般多的柔情都倾在她身上，心里要犯醋意？”
 
 ===Original===
 “Oh,” replied Agnelette, with an adorable smile, “there is no fear of that, for I will manage so as to let him have such a large share of my love and attention that he will have no cause to complain; the kinder and the more patient he is for the dear old thing, the more I shall devote myself to him, the harder shall I work that there may be nothing wanting to our little household. You see me looking small and delicate, and you doubt that I should have strength for this; but I have plenty of spirit and energy for work, and then, when the heart gives consent, one can work day and night without fatigue. Oh! how I should love the man who loved my grandmother! I promise you, that she, and my husband, and I, we should be three happy folks together.”
 
 ===Chinese===
-“噢，”阿涅莱特带着一个可爱极了的微笑答道，“这倒不必担忧，因为我会安排得当，叫他分得的那份情意与照拂足够大，大到他没有半点怨言的由头；他待我那可怜的老人家越是和善、越是耐烦，我便越发一心一意地待他，越发拼命操持，好叫咱们那个小家里什么都不缺。您瞧我个头小小的、身子单薄，便疑心我没这份力气；可我做工的心气和精神头足得很呢，再者说，只要心里头愿意，一个人便是日以继夜地干活也不知疲倦的。噢！谁要是爱我的外祖母，我便会怎样地爱他呀！我敢跟您打保票，她老人家，还有我丈夫，还有我，我们三个凑在一处，定是三个有福气的人。”
+“噢，”阿涅莱特带着一个可爱极了的微笑答道，“这倒不必担忧，因为我会安排得当，叫他分得的那份情意与照拂足够大，大到他没有半点怨言的由头；他待我那可怜的老人家越是和善、越是耐烦，我便越发一心一意地待他，越发拼命操持，好叫咱们那个小家里什么都不缺。您瞧我个头小小的、身子单薄，便疑心我没这份力气；可我做工的心气和精神头足得很呢，再者说，只要心里头愿意，一个人便是日以继夜地干活也不知疲倦的。噢！谁要是爱我的祖母，我便会怎样地爱他呀！我敢跟您打保票，她老人家，还有我丈夫，还有我，我们三个凑在一处，定是三个有福气的人。”
 
 ===Original===
 “You mean that you would be three very poor folks together, Agnelette!”
@@ -270,7 +270,7 @@ Thibault made a movement, which Agnelette either did not, or pretended not to se
 
 ===Chinese===
 “你是说你们三个凑在一处，定是三个穷光蛋吧，阿涅莱特！”
-“难道您以为，富人们的情爱与友谊，便比穷人们的多值半个子儿吗？有些时候，蒂博先生，我正爱着外祖母、依偎着她，她便把我搂到膝上，用她那双可怜的、虚弱的、颤抖着的胳膊把我紧紧一抱，把她那张亲爱的、满是皱纹的老脸贴在我的脸上，我觉得自己的脸蛋儿被她洒下的慈爱泪水打湿了，我便也哭了起来——我跟您说，蒂博先生，我流的那泪又软又甜，天底下无论哪个女人或姑娘，便是王后也好公主也罢，我敢说，便是在她最快活的日子里，也断未曾尝过我这般实实在在的欢喜。然而，方圆几百里之内，再没有谁比我们祖孙俩更一贫如洗的了。”
+“难道您以为，富人们的情爱与友谊，便比穷人们的多值半个子儿吗？有些时候，蒂博先生，我正爱着祖母、依偎着她，她便把我搂到膝上，用她那双可怜的、虚弱的、颤抖着的胳膊把我紧紧一抱，把她那张亲爱的、满是皱纹的老脸贴在我的脸上，我觉得自己的脸蛋儿被她洒下的慈爱泪水打湿了，我便也哭了起来——我跟您说，蒂博先生，我流的那泪又软又甜，天底下无论哪个女人或姑娘，便是王后也好公主也罢，我敢说，便是在她最快活的日子里，也断未曾尝过我这般实实在在的欢喜。然而，方圆几百里之内，再没有谁比我们祖孙俩更一贫如洗的了。”
 
 ===Original===
 Thibault listened to what Agnelette was saying without answering; his mind was occupied with many thoughts, such thoughts as are indulged in by the ambitious; but his dreams of ambition were disturbed at moments by a passing sensation of depression and disillusionment.
@@ -298,7 +298,7 @@ Thibault took hold of her hand.
 “Never mind, I want you just to take a little oath, something of this kind, for instance; Monsieur Thibault, I swear that I will never love anyone but you.”
 
 ===Chinese===
-“肯的，”她说，“只要这件事对外祖母有好处。”
+“肯的，”她说，“只要这件事对祖母有好处。”
 蒂博握住了她的手。
 “那么，阿涅莱特，”他说，“咱们这件事回头再细谈，好孩子，越快越好。”
 “您什么时候愿意都成，蒂博先生。”
@@ -316,7 +316,7 @@ But Agnelette gently disengaged herself.
 “何必要立誓呢？一个正经姑娘的一句允诺，对一个正经汉子来说，便该是足够了的。”
 “那咱们什么时候办喜事呢，阿涅莱特？”蒂博一边说着，一边便想伸手去揽她的腰。
 可阿涅莱特轻轻地挣开了身子。
-“去看望我外祖母吧，”她说，“这件事由她老人家做主定夺；今儿晚上您就先帮我顶这一捆石楠花上路，便算尽了心了，时候不早啦，从这儿到普雷西亚蒙可还有足足三英里地呢。”
+“去看望我祖母吧，”她说，“这件事由她老人家做主定夺；今儿晚上您就先帮我顶这一捆石楠花上路，便算尽了心了，时候不早啦，从这儿到普雷西亚蒙可还有足足三英里地呢。”
 
 ===Original===
 So Thibault helped her as desired, and then accompanied her on her way home as far as the Forest-fence of Billemont, that is until they came in sight of the village steeple. Before parting, he so begged of pretty Agnelette to give him one kiss as an earnest of his future happiness, that at last she consented, and then, far more agitated by this one kiss than she had been by the Baron’s double embrace, Agnelette hastened on her way, in spite of the load which she was carrying on her head, and which seemed far too heavy for so slender and delicate a creature.

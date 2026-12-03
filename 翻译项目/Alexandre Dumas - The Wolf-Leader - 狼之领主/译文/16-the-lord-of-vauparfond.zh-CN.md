@@ -100,7 +100,7 @@ François seated himself so as to be able to see the person he was expecting, wh
 
 “我明白了；我完全明白了。你家老爷沃帕丰领主，爱上了蒙-戈贝尔伯爵夫人，这会儿你正等着香槟替你从那位太太那儿捎一封信来。”
 
-“*Optimé*（好极了）！”这正是拉乌尔先生幼弟的那位家庭教师常说的口头禅。
+“好极了（*Optimé*）！就像拉乌尔先生幼弟的那位家庭教师常说的。”
 
 ===Original===
 “My Lord Raoul is a lucky fellow!”

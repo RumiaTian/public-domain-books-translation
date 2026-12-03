@@ -25,6 +25,9 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROJECTS_DIR = os.path.join(ROOT, "翻译项目")
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bilingual_to_epub import EPUB_CSS, PANDOC_INPUT_FORMAT, process_markdown
+
 manual_zh_titles = {
     "alexander-mackenzie_journals": "亚历山大·麦肯齐探险日志",
     "anthony-trollope_short-fiction": "安东尼·特罗洛普短篇小说集",
@@ -34,59 +37,6 @@ manual_zh_titles = {
     "geronimo_geronimos-story-of-his-life": "杰罗尼莫自述生平",
     "manly-wade-wellman_short-fiction": "曼利·韦德·威尔曼短篇小说集",
 }
-
-# 标记格式：独占一行的 ===Original=== 或 ===Chinese===
-_MARKER_RE = re.compile(r"^={3,}\s*(original|chinese)\s*={0,}\s*$", re.IGNORECASE)
-_HEADING_RE = re.compile(r"^#{1,6}\s")
-
-EPUB_CSS = """
-/* 译文：淡黄色背景 + 左边竖线，字体一律阅读器默认 */
-div.translation {
-    background-color: #FFF8DC;
-    border-left: 3px solid #E0C36A;
-    padding: 0.6em 0.9em;
-    margin: 0.6em 0;
-    page-break-inside: avoid;
-}
-pre, code { font-family: monospace; }
-"""
-
-
-def process_markdown(md_text):
-    """将 ===Original=== / ===Chinese=== 块转换为 Pandoc 围栏 div"""
-    out = []
-    buf = []
-    cur_type = None
-
-    def flush():
-        nonlocal buf, cur_type
-        content = "\n".join(buf).strip()
-        if content:
-            if cur_type == "chinese":
-                out.append("::: {.translation}")
-                out.append("")
-                out.append(content)
-                out.append("")
-                out.append(":::")
-                out.append("")
-            else:
-                out.append(content)
-                out.append("")
-        buf = []
-        cur_type = None
-
-    for line in md_text.split("\n"):
-        m = _MARKER_RE.match(line)
-        if m:
-            flush()
-            cur_type = m.group(1).lower()
-            continue
-        if _HEADING_RE.match(line):
-            flush()
-            cur_type = None
-        buf.append(line)
-    flush()
-    return "\n".join(out)
 
 
 def get_epub_dir(pdir):
@@ -340,7 +290,7 @@ def package_project(pname, force=False):
         cmd = [
             "pandoc",
             "-f",
-            "markdown+pipe_tables+backtick_code_blocks+fenced_code_blocks-yaml_metadata_block",
+            PANDOC_INPUT_FORMAT,
             "-t",
             "epub3",
             "--standalone",

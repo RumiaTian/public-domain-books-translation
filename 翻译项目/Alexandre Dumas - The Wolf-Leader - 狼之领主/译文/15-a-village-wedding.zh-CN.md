@@ -60,7 +60,7 @@ And the bride herself﻿—Thibault stared at her with wild fixed eyes; he endea
 Agnelette!
 
 ===Chinese===
-那鸟儿为迎接这明媚而意外的一天而唱出的歌喉，那朵花仿佛拿自己的光华来感谢太阳前来探望它而绽放的明亮，那一片欢腾的乐声——它们告诉这个迷途而不幸的汉子，他的同类正与万物一道，在苍穹之下共同欢庆——这一切喜悦的芬芳，这一派蓬勃涌现的幸福，并不能给蒂博的心头带回半分宁静，反倒更添了他胸中的怒火与苦涩。他巴不得整个天下都像他自己的灵魂一般阴沉晦暗。一开头听见那支乡野乐队渐近的声响时，他还想过远远地躲开；可有一股力量——在他看来比他的意志更为强大——竟把他钉在了原地，动弹不得；于是他藏身到橡树的树洞里，等着。欢快的嗓音、活泼的歌声，夹杂在小提琴和高音双簧管的乐音里，阵阵传来；时不时地放一声枪，或是炸响一个炮仗；蒂博断定，这诸般欢庆的声响，定是哪家村里办喜事娶亲闹出来的。他猜得不错，因为不多时他便瞧见一队乡民鱼贯而来，个个都穿上了自己最好的衣裳，五颜六色的长绸带在风里飘飘荡荡，有的系在妇人的腰间，有的从汉子的帽檐上或纽扣眼里垂下来。他们从哈姆（Ham）那条长长的小巷尽头现出身来。
+那鸟儿为迎接这明媚而意外的一天而唱出的歌喉，那朵花仿佛拿自己的光华来感谢太阳前来探望它而绽放的明亮，那一片欢腾的乐声——它们告诉这个迷途而不幸的汉子，他的同类正与万物一道，在苍穹之下共同欢庆——这一切喜悦的芬芳，这一派蓬勃涌现的幸福，并不能给蒂博的心头带回半分宁静，反倒更添了他胸中的怒火与苦涩。他巴不得整个天下都像他自己的灵魂一般阴沉晦暗。一开头听见那支乡野乐队渐近的声响时，他还想过远远地躲开；可有一股力量——在他看来比他的意志更为强大——竟把他钉在了原地，动弹不得；于是他藏身到橡树的树洞里，等着。欢快的嗓音、活泼的歌声，夹杂在小提琴和高音双簧管的乐音里，阵阵传来；时不时地放一声枪，或是炸响一个炮仗；蒂博断定，这诸般欢庆的声响，定是哪家村里办喜事娶亲闹出来的。他猜得不错，因为不多时他便瞧见一队乡民鱼贯而来，个个都穿上了自己最好的衣裳，五颜六色的长绸带在风里飘飘荡荡，有的系在妇人的腰间，有的从汉子的帽檐上或纽扣眼里垂下来。他们从阿姆（Ham）那条长长的小巷尽头现出身来。
 
 打头的是那几个琴师；随后跟着几个庄稼汉，其中几张面孔，蒂博凭他们身上的号衣认出是韦兹领主（the lord of Vez）麾下的看林人。再往后是昂古勒旺（Engoulevent），第二号猎手，正挽着一位双目失明的老妇人，那老妇人也和别人一样浑身上下缀满了彩带；接着是韦兹城堡（the Castle of Vez）的总管，大约是代这位小猎手的父亲出席的，正挽着新娘。
 
@@ -186,7 +186,7 @@ Ah! if he had but known! to him and not to Marcotte would he have willed that ev
 And if only ambition had not taken such hold upon him, had not borne him on the wings of pride above his sphere, what happiness might have been his, as the clever workman, able to earn as much as six francs a day, with Agnelette for his charming little housekeeper! For he had certainly been the one whom Agnelette had first loved; perhaps, although marrying another man, she still loved him. And as Thibault sat pondering over these things, he became conscious that time was passing, that night was approaching.
 
 ===Chinese===
-那么，那另一个男人又是谁呢？便是那个卑鄙的小人昂古勒旺——正是他当初蒂博蹲在树上时把他给瞅了出来，又是他在灌木丛里寻见了那杆野猪矛，这才害得蒂博挨了马尔科特好一顿皮鞭。
+那么，那另一个男人又是谁呢？便是那个卑鄙的小人昂古勒旺——正是他当初在蒂博蹲在树上时把他给瞅了出来，又是他在灌木丛里寻见了那杆野猪矛，这才害得蒂博挨了马尔科特好一顿皮鞭。
 
 啊！早知如此！他当初发愿降灾时，要降的灾祸便该落在昂古勒旺身上，而不是马尔科特身上！他从前受那皮鞭抽打的皮肉之苦，比起他此刻所煎熬的这份心头之苦来，又算得了什么！
 

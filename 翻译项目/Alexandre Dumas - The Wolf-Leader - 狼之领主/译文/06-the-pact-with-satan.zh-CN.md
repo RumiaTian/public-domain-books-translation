@@ -72,7 +72,7 @@ Thibault broke into a laugh: “If that is all you require, Master Wolf, I accep
 
 蒂博倒退一步，失声惊呼起来。
 
-“噢！不必惊慌！我可不会像我所认识的一位犹太人那样，向他的债主讨一磅肉。”
+“噢！不必惊慌！我可不会像我所认识的一位犹太人那样，向他的债务人讨一磅肉。”
 
 “那你向我要的是什么呢？”
 
@@ -128,7 +128,7 @@ And Thibault began humming a song, trying to drown his thoughts, but his voice f
 He had only just begun, however, to shape his wooden shoe, when, some distance off, from the direction of Baisemont, he again heard the baying of the hounds, and the notes of the Baron’s horn. Thibault left off working to listen to these various sounds.
 
 ===Chinese===
-起先他还道这整件事不过是场梦，可一低头，却见右手中指上套着那枚魔鬼的戒指；他把它褪下来，细细端详。只见戒指内侧刻着一个花押，凑近了细看，认出是由两个字母拼成的——T. 与 S.
+起先他还道这整件事不过是场梦，可一低头，却见右手无名指上套着那枚魔鬼的戒指；他把它褪下来，细细端详。只见戒指内侧刻着一个花押，凑近了细看，认出是由两个字母拼成的——T. 与 S.
 
 “啊！”他冷汗直冒地叫道，“蒂博（Thibault）与撒旦（Satan），立约双方的姓氏缩写。这下我可倒了大霉啦！不过，人既已把自己交给了魔鬼，便不得不交得彻彻底底、毫无保留。”
 
@@ -144,7 +144,7 @@ He had only just begun, however, to shape his wooden shoe, when, some distance o
 “I shall have plenty of hairs left to lose,” he continued. “Why bother about one! And, besides, it will be an opportunity for seeing whether my friend the devil has been playing false with me or not. Very well then, I wish a serious accident to befall the Baron, and as for that good-for-nothing of a Marcotte, who laid on to me so roughly yesterday, it is only fair that something as bad again should happen to him.”
 
 ===Chinese===
-“哈，我的好老爷，你爱追你的狼追多久便追多久吧；可我告诉你，这一只的爪子，你休想钉到你城堡门楣上去当战利品。我这人可真是走了大运！我眼下几乎跟个魔法师差不多了，你只管策马往前赶，一点儿风声也没察觉，我这位好挥鞭子的好汉——我只消一句话，一道咒语便落到你头上，叫你吃不了兜着走，好生替我出了这口恶气。”正想到这里，蒂博忽然顿了一顿。
+“哈，我的好老爷，你爱追你的狼追多久便追多久吧；可我告诉你，这一只的爪子，你休想钉到你城堡门楣上去当战利品。我这人可真是走了大运！我眼下几乎跟个魔法师差不多了，你只管策马往前赶，一点儿风声也没察觉，我这位爱赏人鞭子的好汉——我只消一句话，一道咒语便落到你头上，叫你吃不了兜着走，好生替我出了这口恶气。”正想到这里，蒂博忽然顿了一顿。
 
 “再说，”他接着想道，“我怎就不该向这该死的男爵和马尔科特（Marcotte）师傅报仇雪恨呢？呸！不过押上一根头发罢了，这一口恶气我尽可以痛痛快快地出了。”蒂博一边说，一边把手指插进那一头浓密、丝一般柔滑、如狮鬃般披满头颅的头发里。
 
@@ -168,7 +168,7 @@ But at that moment, not more than a hundred paces behind him, the whole pack of 
 
 蒂博把猎犬引上歧路的那点子计谋居然奏了效，只要那头雄鹿还藏身在树丛里，一切便都顺顺当当；可它在马罗勒（Marolle）附近折了个弯，穿过荒原时，竟打男爵跟前不出十步的地方跑了过去。男爵起初还道那畜生是听得猎犬吠声受了惊，正想找个地方藏身。
 
-可就在那一刻，他身后不出一百步的地方，整群猎犬冒了出来——四十条狗，跑着、吠着、嚷着、叫着，有的嗓音低沉如大教堂的钟鸣，有的鼓荡如铜锣轰响，又有的扯着假声高亢，像走了调的 clarinet（单簧管）——一条条都在拼命扯开嗓子叫，那股子又急又欢的劲头，仿佛这辈子还没追过别的畜生的气味似的。
+可就在那一刻，他身后不出一百步的地方，整群猎犬冒了出来——四十条狗，跑着、吠着、嚷着、叫着，有的嗓音低沉如大教堂的钟鸣，有的鼓荡如铜锣轰响，又有的扯着假声高亢，像走了调的单簧管——一条条都在拼命扯开嗓子叫，那股子又急又欢的劲头，仿佛这辈子还没追过别的畜生的气味似的。
 
 ===Original===
 Then the Baron gave way to one of his wild fits of rage, fits only worthy of Polichinello tearing a passion to tatters in a puppet-show. He did not shout, he yelled; he did not swear, he cursed. Not satisfied with lashing his dogs, he rode them down, trampling them beneath his horse’s hoofs, flinging himself about in his saddle like a devil in a stoup of holy water.
@@ -262,4 +262,4 @@ Then he turned himself round with his face to the wall, and murmuring﻿—Mâco
 
 昂古勒旺拿一只木制饮杯盛了水递给他——这饮杯是蒂博家传的旧物，蒂博一直引以为豪。可男爵嘴唇才一沾那杯口，辨出他们竟敢拿这等污浊不堪的液体来孝敬他，便厌恶地低呼一声，将杯子和杯里的水狠狠朝墙上一甩，杯子落下地来，摔得粉碎。紧接着，他用洪亮浑厚的嗓门——这一嗓子，足以叫人对他的痊愈不再有半点疑心——高声吩咐道：“拿酒来。”一个猎犬长翻身上马，全速驰往瓦尼（Oigny）城堡，请那里的领主给他一两瓶上好的陈年勃艮第（Burgundy）；不出十分钟便赶了回来。拔开两瓶酒的塞子，手边又没有杯子，男爵便把酒瓶轮流举到嘴边，一瓶一口，一饮而尽。
 
-随后他转过身去，脸朝着墙，嘴里喃喃念着——Mâcon，1743——便沉沉睡去了。
+随后他转过身去，脸朝着墙，嘴里喃喃念着——马孔（Mâcon），1743——便沉沉睡去了。

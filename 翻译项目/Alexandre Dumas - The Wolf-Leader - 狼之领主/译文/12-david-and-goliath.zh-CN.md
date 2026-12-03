@@ -4,7 +4,7 @@
 After walking the whole length of the village, they stopped before an imposing looking house at the junction of the roads leading to Longpré and Haramont. As they neared the house—the little host, with all the gallantry of a *preux chevalier* went on ahead, mounted the flight of five or six steps with an agility which one could not have expected, and, by dint of standing on tiptoe, managed to reach the bell with the tips of his fingers. It should be added, that having once got hold of it, he gave it a pull which unmistakeably announced the return of the master. It was, in short, no ordinary return, but a triumphal one, for the Bailiff was bringing home a guest.
 
 ===Chinese===
-他们走遍了整座村子，在通往龙普雷（Longpré）与阿拉蒙（Haramont）两条路的交叉口前，一座气派非凡的宅子跟前停了下来。将近门口时——这位身材矮小的主人，拿出一副 *preux chevalier*（侠义骑士）的全副殷勤，抢在前头，登上有五六级之多的台阶，那股子身手之矫捷，实出人意料，又踮起脚尖，好歹用指尖够到了门铃。还得补上一句：他既把那铃绳抓到手里，便使劲拽了一下，那动静分明是在向人宣告——老爷回家了。简而言之，这一趟回家并非寻常回家，而是一趟凯旋，因为执达吏（the Bailiff）这回带了一位客人回来。
+他们走遍了整座村子，在通往龙普雷（Longpré）与阿拉蒙（Haramont）两条路的交叉口前，一座气派非凡的宅子跟前停了下来。将近门口时——这位身材矮小的主人，拿出一副侠义骑士（*preux chevalier*）的全副殷勤，抢在前头，登上有五六级之多的台阶，那股子身手之矫捷，实出人意料，又踮起脚尖，好歹用指尖够到了门铃。还得补上一句：他既把那铃绳抓到手里，便使劲拽了一下，那动静分明是在向人宣告——老爷回家了。简而言之，这一趟回家并非寻常回家，而是一趟凯旋，因为执达吏（the Bailiff）这回带了一位客人回来。
 
 ===Original===
 A maid, neatly dressed in her best clothes, opened the door. The Bailiff gave her an order in a low voice, and Thibault, whose adoration of beautiful women did not prevent him from liking a good dinner, gathered that these few whispered words referred to the menu which Perrine was to prepare. Then turning round, his host addressed Thibault:
@@ -134,11 +134,11 @@ The little man gave visible signs of rejoicing on hearing his wife’s answer, b
 “She has a headache! she has a headache! Come along then, sit down! sit down!” And thereupon, besides the two bottles of old Mâcon, which had already been respectively placed within reach of the host and guest, as *vin ordinaire*, between the Hors-d’œuvres and the dessert plates, he introduced the four other bottles which he had just brought up from the cellar.
 
 ===Chinese===
-蒂博一心一意地端详着这桌外行却丰盛的小晚饭，竟几乎没听清佩琳从太太那边带回的话——太太传话说自己犯了头风，恳请向客人告罪，并指望下回他再来时，能有款待他的荣幸。
+蒂博一心一意地端详着这桌精致可口的小晚饭，竟几乎没听清佩琳从太太那边带回的话——太太传话说自己犯了头风，恳请向客人告罪，并指望下回他再来时，能有款待他的荣幸。
 
 这小个子一听太太的回话，那一份欢喜便明明白白地摆在了脸上，他大声喘着气，拍着手，叫道：
 
-“她犯了头风！她犯了头风！那好，快请坐！快请坐！”说罢，除了已经分别摆在主客二人手边、权作 *vin ordinaire*（家常佐餐酒）的那两瓶陈年马孔（Mâcon），搁在前菜碟与水果碟之间的位置之外，他又把方才从地窖里搬上来的另外四瓶也请上了桌。
+“她犯了头风！她犯了头风！那好，快请坐！快请坐！”说罢，除了已经分别摆在主客二人手边、权作家常佐餐酒（*vin ordinaire*）的那两瓶陈年马孔（Mâcon），搁在前菜碟与水果碟之间的位置之外，他又把方才从地窖里搬上来的另外四瓶也请上了桌。
 
 ===Original===
 Madame Magloire had, I think, acted not unwisely in refusing to sup with these stalwart champions of the table, for such was their hunger and thirst, that half the carp and the two bottles of wine disappeared without a word passing between them except such exclamations as:
@@ -232,7 +232,7 @@ There was, he continued, a splendid warren on these hundred acres, with a wonder
 And now, the last drop of the seventh bottle having been scrupulously divided between the two glasses, they decided that it was time to stop.
 
 ===Chinese===
-他又接着说，那一百亩地上有一片顶呱呱的猎苑，红鹿、扁角鹿、野猪、山鹑、野鸡和野兔，要多少有多少，回头定要请执达吏尝上几味。执达吏又惊又喜。如我们所见，从他那一桌的菜单便瞧得出，他嗜好野味，一想到能不必再仰仗偷猎者、单凭这段新交情的门路便能弄到野味，他便欢喜得忘乎所以。
+他又接着说，那一百亩地上有一片顶呱呱的猎苑，赤鹿、扁角鹿、野猪、山鹑、野鸡和野兔，要多少有多少，回头定要请执达吏尝上几味。执达吏又惊又喜。如我们所见，从他那一桌的菜单便瞧得出，他嗜好野味，一想到能不必再仰仗偷猎者、单凭这段新交情的门路便能弄到野味，他便欢喜得忘乎所以。
 
 到了这时，第七瓶酒里的最后几滴，已被一丝不苟地均分到两只杯子里，他们便议定：是时候打住了。
 

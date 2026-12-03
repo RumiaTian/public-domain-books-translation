@@ -10,7 +10,7 @@ Why, I ask myself, during those first twenty years of my literary life, from 182
 Alas! simply because during the first twenty years of our life, we have Hope for our guide, and during the last twenty, Reality.
 
 ===Chinese===
-唉！无非是因为，在我们一生的最初二十年里，引领我们的是「希望」，而在最后的二十年里，引领我们的却是「现实」。
+唉！无非是因为，在我们一生的最初二十年里，引领我们的是“希望”，而在最后的二十年里，引领我们的却是“现实”。
 
 ===Original===
 From the hour when, weary with our journey, we ungird ourselves, and dropping the traveller’s staff, sit down by the wayside, we begin to look back over the road that we have traversed; for it is the way ahead that now is dark and misty, and so we turn and gaze into the depths of the past.
@@ -46,7 +46,7 @@ But the body cannot go back and renew its existence, and so memory has to make i
 The body, with chance for its guide, moves towards the unknown.
 
 ===Chinese===
-肉身，以「机缘」为向导，向着未知前行。
+肉身，以“机缘”为向导，向着未知前行。
 
 ===Original===
 Memory, that bright will-o’-the-wisp, hovers over the landmarks that are left behind; and memory, we may be sure, will not lose her way. Every oasis is revisited, every association recalled, and then with a rapid flight she returns to the body that grows ever more and more weary, and like the humming of a bee, like the song of a bird, like the murmur of a stream, tells the tale of all that she has seen.
@@ -113,7 +113,7 @@ I do not mention my sister, for she was at school in Paris, and we only saw her 
 The household, apart from my father, mother and myself, consisted—firstly: of a large black dog, called Truffe, who was a privileged animal and made welcome wherever he appeared, more especially as I regularly went about on his back; secondly: of a gardener, named Pierre, who kept me amply provided with frogs and snakes, two species of living creatures in which I was particularly interested; thirdly: of a negro, a valet of my father’s, named Hippolyte, a sort of black merry-andrew, whom my father, I believe, only kept that he might be well primed with anecdotes wherewith to gain the advantage in his encounters with Brunel1 and beat his wonderful stories; fourthly: of a keeper named Mocquet, for whom I had a great admiration, seeing that he had magnificent stories to tell of ghosts and werewolves, to which I listened every evening, and which were abruptly broken off the instant the General—as my father was usually called—appeared on the scene; fifthly: of a cook, who answered to the name of Marie, but this figure I can no longer recall, it is lost to me in the misty twilight of life; I remember only the name, as given to someone of whom but a shadowy outline remains in my memory, and about whom, as far as I recollect, there was nothing of a very poetic character.
 
 ===Chinese===
-除了父亲、母亲和我之外，这一家子还有——其一：一条大黑狗，名叫特吕夫（Truffe），它是享有特权的动物，无论走到哪里都受欢迎，尤其因为我惯常是骑在它背上的；其二：一名园丁，名叫皮埃尔（Pierre），他为我源源不断地供给青蛙和蛇，那是我当时格外着迷的两类活物；其三：一个黑人，是父亲的贴身男仆，名叫伊波利特（Hippolyte），一个黑色的丑角式人物，我相信父亲之所以留着他，不过是为了让他肚里装满轶闻趣事，好让父亲在与布鲁内尔（Brunel）交锋时占得上风，压过对方那些天花乱坠的故事；其四：一名看林人，名叫莫凯，我对他仰慕极了，因为他能讲出极精彩的鬼怪与狼人（werewolf）故事，我每晚都去听，而这些故事总在「将军」（the General）——人们通常这样称呼我父亲——一露面的当口就戛然而止；其五：一名厨娘，名叫玛丽（Mararie），但这一个人物我如今已记不真切了，她在我生命中已隐没于那一片朦胧的暮霭；我只记得那个名字，附在某个记忆中仅剩模糊轮廓的人身上，而就我所能忆及的，关于她并没有什么很富诗意的地方。
+除了父亲、母亲和我之外，这一家子还有——其一：一条大黑狗，名叫特吕夫（Truffe），它是享有特权的动物，无论走到哪里都受欢迎，尤其因为我惯常是骑在它背上的；其二：一名园丁，名叫皮埃尔（Pierre），他为我源源不断地供给青蛙和蛇，那是我当时格外着迷的两类活物；其三：一个黑人，是父亲的贴身男仆，名叫伊波利特（Hippolyte），一个黑色的丑角式人物，我相信父亲之所以留着他，不过是为了让他肚里装满轶闻趣事，好让父亲在与布鲁内尔（Brunel）交锋时占得上风，压过对方那些天花乱坠的故事；其四：一名看林人，名叫莫凯，我对他仰慕极了，因为他能讲出极精彩的鬼怪与狼人（werewolf）故事，我每晚都去听，而这些故事总在“将军”（the General）——人们通常这样称呼我父亲——一露面的当口就戛然而止；其五：一名厨娘，名叫玛丽（Marie），但这一个人物我如今已记不真切了，她在我生命中已隐没于那一片朦胧的暮霭；我只记得那个名字，附在某个记忆中仅剩模糊轮廓的人身上，而就我所能忆及的，关于她并没有什么很富诗意的地方。
 
 ===Original===
 Mocquet, however, is the only person that need occupy our attention for the present. Let me try to make him known to you, both as regards his personal appearance and his character.
@@ -169,13 +169,13 @@ Early one morning, before my father had risen, Mocquet walked into his room, and
 “Well, Mocquet,” said my father, “what’s the matter now? what gives me the pleasure of seeing you here at this early hour?”
 
 ===Chinese===
-「怎么了，莫凯，」父亲说，「又出什么事了？什么事让我大清早就有幸见到你？」
+“怎么了，莫凯，”父亲说，“又出什么事了？什么事让我大清早就有幸见到你？”
 
 ===Original===
 “The matter is, General,” replied Mocquet with the utmost gravity, “the matter is that I am *nightmared*.”
 
 ===Chinese===
-「事情是这样的，将军，」莫凯一脸庄重地答道，「事情就是，我*被魇住了*（*nightmared*）。」
+“事情是这样的，将军，”莫凯一脸庄重地答道，“事情就是，我*被魇住了*（*nightmared*）。”
 
 ===Original===
 Mocquet had, quite unawares to himself, enriched the language with a double verb, both active and passive.
@@ -187,13 +187,13 @@ Mocquet had, quite unawares to himself, enriched the language with a double verb
 “You are *nightmared*?” responded my father, raising himself on his elbow. “Dear, dear, that’s a serious matter, my poor Mocquet.”
 
 ===Chinese===
-「你*被魇住了*？」父亲应道，用胳膊肘撑起身子，「哎呀呀，这可是桩要紧事，我可怜的莫凯。」
+“你*被魇住了*？”父亲应道，用胳膊肘撑起身子，“哎呀呀，这可是桩要紧事，我可怜的莫凯。”
 
 ===Original===
 “You are right there, General.”
 
 ===Chinese===
-「您说得没错，将军。」
+“您说得没错，将军。”
 
 ===Original===
 And Mocquet took his pipe out of his mouth, a thing he did rarely, and only on the most important occasions.
@@ -205,110 +205,110 @@ And Mocquet took his pipe out of his mouth, a thing he did rarely, and only on t
 “And how long have you been *nightmared*?” continued my father compassionately.
 
 ===Chinese===
-「那你*被魇住*有多久了？」父亲怜悯地接着问。
+“那你*被魇住*有多久了？”父亲怜悯地接着问。
 
 ===Original===
 “For a whole week, General.”
 
 ===Chinese===
-「整整一个礼拜了，将军。」
+“整整一个礼拜了，将军。”
 
 ===Original===
 “And who by, Mocquet?”
 
 ===Chinese===
-「是谁魇的你，莫凯？」
+“是谁魇的你，莫凯？”
 
 ===Original===
 “Ah! I know very well who by,” answered Mocquet, through his teeth, which were so much the more tightly closed that his pipe was in his hand, and his hand behind his back.
 
 ===Chinese===
-「哼！我心里明镜似的，知道是谁，」莫凯从齿缝里答道，此刻他的牙咬得格外紧，因为烟斗在他手里，而那只手又背在身后。
+“哼！我心里明镜似的，知道是谁，”莫凯从齿缝里答道，此刻他的牙咬得格外紧，因为烟斗在他手里，而那只手又背在身后。
 
 ===Original===
 “And may I also know by whom?”
 
 ===Chinese===
-「那我也可以知道是谁吗？」
+“那我也可以知道是谁吗？”
 
 ===Original===
 “By Mother Durand, of Haramont, who, as you will have heard, is an old witch.”
 
 ===Chinese===
-「是阿拉蒙的杜朗大妈（Mother Durand），您想必也听说了，她是个老巫婆。」
+“是阿拉蒙的杜朗大妈（Mother Durand），您想必也听说了，她是个老巫婆。”
 
 ===Original===
 “No, indeed, I assure you I had no idea of such a thing.”
 
 ===Chinese===
-「没有的事，我向你保证，我对此一无所知。」
+“没有的事，我向你保证，我对此一无所知。”
 
 ===Original===
 “Ah! but I know it well enough; I’ve seen her riding past on her broomstick to her Witches’ Sabbath.”
 
 ===Chinese===
-「哼！我可知道得一清二楚；我亲眼见她骑着扫帚从我跟前掠过，去赶她的巫魔会（Witches’ Sabbath）。」
+“哼！我可知道得一清二楚；我亲眼见她骑着扫帚从我跟前掠过，去赶她的巫魔会（Witches’ Sabbath）。”
 
 ===Original===
 “You have seen her go by on her broomstick?”
 
 ===Chinese===
-「你亲眼见她骑着扫帚从你跟前过？」
+“你亲眼见她骑着扫帚从你跟前过？”
 
 ===Original===
 “As plainly as I see you, General; and more than that, she has an old black billy-goat at home that she worships.”
 
 ===Chinese===
-「就跟我现在清清楚楚看见您一样，将军；不止如此，她家里还养着一只老黑公羊，她把它当神明一样供奉着。」
+“就跟我现在清清楚楚看见您一样，将军；不止如此，她家里还养着一只老黑公羊，她把它当神明一样供奉着。”
 
 ===Original===
 “And why should she come and nightmare you?”
 
 ===Chinese===
-「那她为什么要来魇你呢？」
+“那她为什么要来魇你呢？”
 
 ===Original===
 “To revenge herself on me, because I came upon her once at midnight on the heath of Gondreville, when she was dancing round and round in her devil’s circle.”
 
 ===Chinese===
-「是为了向我报复，因为我有一回半夜在贡德勒维尔（Gondreville）的荒原上撞见了她，那时她正在她的魔鬼圈子里一圈一圈地跳舞。」
+“是为了向我报复，因为我有一回半夜在贡德勒维尔（Gondreville）的荒原上撞见了她，那时她正在她的魔鬼圈子里一圈一圈地跳舞。”
 
 ===Original===
 “This is a most serious accusation which you bring against her, my friend; and before repeating to anyone what you have been telling me in private, I think it would be as well if you tried to collect some more proofs.”
 
 ===Chinese===
-「你加在她身上的，可是极严重的指控啊，我的朋友；在把私下里对我说的这番话讲给旁人听之前，我看你最好还是再多搜罗些证据才是。」
+“你加在她身上的，可是极严重的指控啊，我的朋友；在把私下里对我说的这番话讲给旁人听之前，我看你最好还是再多搜罗些证据才是。”
 
 ===Original===
 “Proofs! What more proofs do I want! Does not every soul in the village know that in her youth she was the Mistress of Thibault, the wolf-leader?”
 
 ===Chinese===
-「证据！我还要什么证据！全村上上下下谁不知道，她年轻那会儿，是狼之领主（the wolf-leader）蒂博的情妇？」
+“证据！我还要什么证据！全村上上下下谁不知道，她年轻那会儿，是狼之领主（the wolf-leader）蒂博的情妇？”
 
 ===Original===
 “Indeed! I must look carefully into this matter, Mocquet.”
 
 ===Chinese===
-「竟有此事！这件事我可得好好查一查，莫凯。」
+“竟有此事！这件事我可得好好查一查，莫凯。”
 
 ===Original===
 “I am looking very carefully into it myself, and she shall pay for it, the old mole!”
 
 ===Chinese===
-「我自己也在仔仔细细地查呢，她得为此付出代价，那只老鼹鼠！」
+“我自己也在仔仔细细地查呢，她得为此付出代价，那只老鼹鼠！”
 
 ===Original===
 Old mole was an expression that Mocquet had borrowed from his friend Pierre, the gardener, who, as he had no worse enemies to deal with than moles, gave the name of mole to everything and everybody that he particularly detested.
 
 ===Chinese===
-「老鼹鼠」这个词，是莫凯从他的朋友、园丁皮埃尔那里借来的；皮埃尔因为没有比鼹鼠更可恨的仇敌，便把「鼹鼠」这个名字加诸一切他所格外憎恶的事物和人物。
+“老鼹鼠”这个词，是莫凯从他的朋友、园丁皮埃尔那里借来的；皮埃尔因为没有比鼹鼠更可恨的仇敌，便把“鼹鼠”这个名字加诸一切他所格外憎恶的事物和人物。
 
 ### V
 ===Original===
 “I must look carefully into this matter”—these words were not said by my father by reason of any belief he had in the truth of Mocquet’s tale about his nightmare; and even the fact of the nightmare being admitted by him, he gave no credence to the idea that it was Mother Durand who had *nightmared* the keeper. Far from it; but my father was not ignorant of the superstitions of the people, and he knew that belief in spells was still widespread among the peasantry in the country districts. He had heard of terrible acts of revenge carried out by the victims on some man or woman who they thought had bewitched them, in the belief that the charm would thus be broken; and Mocquet, while he stood denouncing Mother Durand to my father, had had such an accent of menace in his voice, and had given such a grip to his gun, that my father thought it wise to appear to agree with everything he said, in order to gain his confidence and so prevent him doing anything without first consulting him.
 
 ===Chinese===
-「这件事我可得好好查一查」——父亲说出这句话，并非出于他对莫凯那套梦魇故事的真实性有什么相信；退一步说，即便承认了那梦魇一事，他也根本不信魇住这看林人的会是杜朗大妈。远非如此；但父亲并非不知道乡民的迷信，他知道在乡间农夫之中，对符咒的信仰依旧广为流传。他曾听说过一些骇人的报复之举——被魇的人对他们自认为是施了魔法的那个人，不论是男是女，痛下毒手，因为他们深信唯有如此才能破除那道邪咒；而当莫凯站在父亲面前痛斥杜朗大妈时，他话音里带着那样一种威胁的口气，又把猎枪攥得那样紧，以至于父亲认为，明智之举是装作对他所说的一切都深以为然，好借此赢取他的信任，免得他不经通报便擅自妄为。
+“这件事我可得好好查一查”——父亲说出这句话，并非出于他对莫凯那套梦魇故事的真实性有什么相信；退一步说，即便承认了那梦魇一事，他也根本不信魇住这看林人的会是杜朗大妈。远非如此；但父亲并非不知道乡民的迷信，他知道在乡间农夫之中，对符咒的信仰依旧广为流传。他曾听说过一些骇人的报复之举——被魇的人对他们自认为是施了魔法的那个人，不论是男是女，痛下毒手，因为他们深信唯有如此才能破除那道邪咒；而当莫凯站在父亲面前痛斥杜朗大妈时，他话音里带着那样一种威胁的口气，又把猎枪攥得那样紧，以至于父亲认为，明智之举是装作对他所说的一切都深以为然，好借此赢取他的信任，免得他不经通报便擅自妄为。
 
 ===Original===
 So, thinking that he had so far gained an influence over Mocquet, my father ventured to say:
@@ -320,163 +320,163 @@ So, thinking that he had so far gained an influence over Mocquet, my father vent
 “But before you make her pay for it, my good Mocquet, you ought to be quite sure that no one can cure you of your nightmare.”
 
 ===Chinese===
-「不过，在你让她付出代价之前，我亲爱的莫凯，你总该先弄个明白：确实没有谁能治得好你这魇病了吧？」
+“不过，在你让她付出代价之前，我亲爱的莫凯，你总该先弄个明白：确实没有谁能治得好你这魇病了吧？”
 
 ===Original===
 “No one can cure me, General,” replied Mocquet in a tone of conviction.
 
 ===Chinese===
-「没人治得好我，将军，」莫凯以一种深信不疑的口吻答道。
+“没人治得好我，将军，”莫凯以一种深信不疑的口吻答道。
 
 ===Original===
 “How! No one able to cure you?”
 
 ===Chinese===
-「怎么！没人能治得好你？」
+“怎么！没人能治得好你？”
 
 ===Original===
 “No one; I have tried the impossible.”
 
 ===Chinese===
-「没人；我什么办法都试过了。」
+“没人；我什么办法都试过了。”
 
 ===Original===
 “And how did you try?”
 
 ===Chinese===
-「你是怎么试的？」
+“你是怎么试的？”
 
 ===Original===
 “First of all, I drank a large bowl of hot wine before going to bed.”
 
 ===Chinese===
-「头一桩，我睡前灌下一大碗滚烫的酒。」
+“头一桩，我睡前灌下一大碗滚烫的酒。”
 
 ===Original===
 “And who recommended that remedy? was it Monsieur Lécosse?” Monsieur Lécosse was the doctor in repute at Villers-Cotterets.
 
 ===Chinese===
-「是谁给你开的这个方子？是勒科斯先生（Monsieur Lécosse）吗？」勒科斯先生是维莱-科特雷（Villers-Cotterets）一带有名望的医生。
+“是谁给你开的这个方子？是勒科斯先生（Monsieur Lécosse）吗？”勒科斯先生是维莱-科特雷（Villers-Cotterets）一带有名望的医生。
 
 ===Original===
 “Monsieur Lécosse?” exclaimed Mocquet. “No, indeed! What should he know about spells! By my faith, no! it was not Monsieur Lécosse.”
 
 ===Chinese===
-「勒科斯先生？」莫凯叫起来，「哪里的话！他懂什么符咒！凭良心说，不是他！可不是勒科斯先生。」
+“勒科斯先生？”莫凯叫起来，“哪里的话！他懂什么符咒！凭良心说，不是他！可不是勒科斯先生。”
 
 ===Original===
 “Who was it, then?”
 
 ===Chinese===
-「那又是谁呢？」
+“那又是谁呢？”
 
 ===Original===
 “It was the shepherd of Longpré.”
 
 ===Chinese===
-「是龙普雷那个牧羊人。」
+“是龙普雷那个牧羊人。”
 
 ===Original===
 “But a bowl of wine, you dunderhead! Why, you must have been dead drunk.”
 
 ===Chinese===
-「可一碗酒，你这榆木脑袋！那你岂不是喝得烂醉如泥了。」
+“可一碗酒，你这榆木脑袋！那你岂不是喝得烂醉如泥了。”
 
 ===Original===
 “The shepherd drank half of it.”
 
 ===Chinese===
-「那牧羊人陪我喝了半碗。」
+“那牧羊人陪我喝了半碗。”
 
 ===Original===
 “I see; now I understand why he prescribed it. And did the bowl of wine have any effect?”
 
 ===Chinese===
-「我明白了；现在我懂他为什么开这个方子了。那这一碗酒可曾有些效用？」
+“我明白了；现在我懂他为什么开这个方子了。那这一碗酒可曾有些效用？”
 
 ===Original===
 “Not any, General; she came trampling over my chest that night, just as if I had taken nothing.”
 
 ===Chinese===
-「一点也没有，将军；那天夜里她照样踩着我的胸口蹦跶，就跟什么也没喝一样。」
+“一点也没有，将军；那天夜里她照样踩着我的胸口蹦跶，就跟什么也没喝一样。”
 
 ===Original===
 “And what did you do next? You were not obliged, I suppose, to limit your efforts to your bowl of hot wine?”
 
 ===Chinese===
-「那后来你又如何？你总不见得非得把你那一套本事都耗在一碗热酒上吧？」
+“那后来你又如何？你总不见得非得把你那一套本事都耗在一碗热酒上吧？”
 
 ===Original===
 “I did what I do when I want to catch a *wily beast*.”
 
 ===Chinese===
-「我使的是我想要捉一只*狡兽*（*wily beast*）时使的那一手。」
+“我使的是我想要捉一只*狡兽*（*wily beast*）时使的那一手。”
 
 ===Original===
 Mocquet made use of a phraseology which was all his own; no one had ever succeeded in inducing him to say a *wild beast*; every time my father said *wild beast*, Mocquet would answer, “Yes, General, I know, a *wily beast*.”
 
 ===Chinese===
-莫凯用的是一套只属于他自己的措辞；从来没有人能说服他把「野兽」（*wild beast*）说成「野兽」；每逢父亲说「野兽」，莫凯总要应上一句：「是，将军，我知道，一只『狡兽』（*wily beast*）。」
+莫凯用的是一套只属于他自己的措辞；从来没有人能说服他把“狡兽”改口说成“野兽”（*wild beast*）；每逢父亲说“野兽”，莫凯总要应上一句：“是，将军，我知道，一只‘狡兽’（*wily beast*）。”
 
 ===Original===
 “You still stick to your *wily beast*, then?” my father said to him on one occasion.
 
 ===Chinese===
-「这么说，你还是咬定你的『狡兽』不放？」有一次父亲对他说。
+“这么说，你还是咬定你的‘狡兽’不放？”有一次父亲对他说。
 
 ===Original===
 “Yes, General, but not out of obstinacy.”
 
 ===Chinese===
-「是的，将军，可这并不是出于拗性子。」
+“是的，将军，可这并不是出于拗性子。”
 
 ===Original===
 “And why then, may I ask?”
 
 ===Chinese===
-「那敢问又是为什么呢？」
+“那敢问又是为什么呢？”
 
 ===Original===
 “Because, General, with all due respect to you, you are mistaken about it.”
 
 ===Chinese===
-「因为，将军，恕我冒犯，在这件事上您弄错了。」
+“因为，将军，恕我冒犯，在这件事上您弄错了。”
 
 ===Original===
 “Mistaken? I? How?”
 
 ===Chinese===
-「弄错了？我？怎么错了？」
+“弄错了？我？怎么错了？”
 
 ===Original===
 “Because you ought not to say a *wild beast*, but a *wily beast*.”
 
 ===Chinese===
-「因为您不该说『野兽』，而该说『狡兽』。」
+“因为您不该说‘野兽’，而该说‘狡兽’。”
 
 ===Original===
 “And what is a *wily beast*, Mocquet?”
 
 ===Chinese===
-「那什么叫『狡兽』呢，莫凯？」
+“那什么叫‘狡兽’呢，莫凯？”
 
 ===Original===
 “It is an animal that only goes about at night; that is, an animal that creeps into the pigeon-houses and kills the pigeons, like the polecat, or into the chicken-houses, to kill the chickens, like the fox; or into the folds, to kill the sheep, like the wolf; it means an animal which is cunning and deceitful, in short, a *wily beast*.”
 
 ===Chinese===
-「那是一种只在夜里出来走动的动物；也就是说，一种溜进鸽棚去咬鸽子的动物，比如鸡鼬；或者溜进鸡舍去咬鸡的，比如狐狸；又或者溜进羊圈去咬羊的，比如狼；它的意思是一种既狡猾又阴险的动物，简而言之，一只『狡兽』。」
+“那是一种只在夜里出来走动的动物；也就是说，一种溜进鸽棚去咬鸽子的动物，比如鸡貂；或者溜进鸡舍去咬鸡的，比如狐狸；又或者溜进羊圈去咬羊的，比如狼；它的意思是一种既狡猾又阴险的动物，简而言之，一只‘狡兽’。”
 
 ===Original===
 It was impossible to find anything to say after such a logical definition as this.—My father, therefore, remained silent, and Mocquet, feeling that he had gained a victory, continued to call *wild beasts*, *wily beasts*, utterly unable to understand my father’s obstinacy in continuing to call *wily beasts*, *wild beasts*.
 
 ===Chinese===
-面对如此合乎逻辑的定义，实在再无可辩驳之言。——于是父亲默然不语，而莫凯自觉胜券在握，继续管「野兽」叫「狡兽」，对我父亲竟还拗着把「狡兽」叫作「野兽」百思不得其解。
+面对如此合乎逻辑的定义，实在再无可辩驳之言。——于是父亲默然不语，而莫凯自觉胜券在握，继续管“野兽”叫“狡兽”，对我父亲竟还拗着把“狡兽”叫作“野兽”百思不得其解。
 
 ===Original===
 So now you understand why, when my father asked him what else he had done, Mocquet answered, “I did what I do when I want to catch a *wily beast*.”
 
 ===Chinese===
-那么诸位现在便明白，父亲问他此外还做了些什么时，莫凯为何答道：「我使的是我想要捉一只*狡兽*时使的那一手。」
+那么诸位现在便明白，父亲问他此外还做了些什么时，莫凯为何答道：“我使的是我想要捉一只*狡兽*时使的那一手。”
 
 ===Original===
 We have interrupted the conversation to give this explanation; but as there was no need of explanation between my father and Mocquet, they had gone on talking, you must understand, without any such break.
@@ -489,37 +489,37 @@ We have interrupted the conversation to give this explanation; but as there was 
 “And what is it you do, Mocquet, when you want to catch this animal of yours?” asked my father.
 
 ===Chinese===
-「那么你要捉你那畜生时，是怎么个捉法呢，莫凯？」父亲问。
+“那么你要捉你那畜生时，是怎么个捉法呢，莫凯？”父亲问。
 
 ===Original===
 “I set a *trarp*, General.” Mocquet always called a trap a trarp.
 
 ===Chinese===
-「我下个*陷夹*（*trarp*），将军。」莫凯总把陷阱（trap）说成「陷夹」（trarp）。
+“我下个*陷夹*（*trarp*），将军。”莫凯总把陷阱（trap）说成“陷夹”（trarp）。
 
 ===Original===
 “Do you mean to tell me you have set a trap to catch Mother Durand?”
 
 ===Chinese===
-「你是想告诉我，你下了个陷阱去捉杜朗大妈？」
+“你是想告诉我，你下了个陷阱去捉杜朗大妈？”
 
 ===Original===
 My father had of course said *trap*; but Mocquet did not like anyone to pronounce words differently from himself, so he went on:
 
 ===Chinese===
-父亲说的自然是「陷阱」二字；可莫凯见不得旁人把字眼念得跟他不一样，于是他接着道：
+父亲说的自然是“陷阱”二字；可莫凯见不得旁人把字眼念得跟他不一样，于是他接着道：
 
 ===Original===
 “Just so, General; I have set a *trarp* for Mother Durand.”
 
 ===Chinese===
-「正是如此，将军；我给杜朗大妈下了个*陷夹*。」
+“正是如此，将军；我给杜朗大妈下了个*陷夹*。”
 
 ===Original===
 “And where have you put your *trarp*? Outside your door?”
 
 ===Chinese===
-「那你这*陷夹*下在哪儿了？门外吗？」
+“那你这*陷夹*下在哪儿了？门外吗？”
 
 ===Original===
 My father, you see, was willing to make concessions.
@@ -531,271 +531,271 @@ My father, you see, was willing to make concessions.
 “Outside my door! Much good that would be! I only know she gets into my room, but I cannot even guess which way she comes.”
 
 ===Chinese===
-「门外！那能顶什么用！我只知道她钻进了我房里，可她究竟从哪儿进来，我连猜都猜不着。」
+“门外！那能顶什么用！我只知道她钻进了我房里，可她究竟从哪儿进来，我连猜都猜不着。”
 
 ===Original===
 “Down the chimney, perhaps?”
 
 ===Chinese===
-「莫不是从烟囱下来的？」
+“莫不是从烟囱下来的？”
 
 ===Original===
 “There is no chimney, and besides, I never see her until I feel her.”
 
 ===Chinese===
-「压根儿没有烟囱，再说，我总是先感觉到她，才能看见她。」
+“压根儿没有烟囱，再说，我总是先感觉到她，才能看见她。”
 
 ===Original===
 “And you do see her, then?”
 
 ===Chinese===
-「这么说，你确实看见她了？」
+“这么说，你确实看见她了？”
 
 ===Original===
 “As plainly I see you, General.”
 
 ===Chinese===
-「就跟我现在清清楚楚看见您一样，将军。」
+“就跟我现在清清楚楚看见您一样，将军。”
 
 ===Original===
 “And what does she do?”
 
 ===Chinese===
-「那她都干些什么？」
+“那她都干些什么？”
 
 ===Original===
 “Nothing agreeable, you may be sure; she tramples all over my chest: thud, thud! thump, thump!”
 
 ===Chinese===
-「您放心，没什么舒坦的；她在我胸口一顿乱踩：咚，咚！嘭，嘭！」
+“您放心，没什么舒坦的；她在我胸口一顿乱踩：咚，咚！嘭，嘭！”
 
 ===Original===
 “Well, where *have* you set your trap, then?”
 
 ===Chinese===
-「那你这陷阱到底下在哪儿了？」
+“那你这陷阱到底下在哪儿了？”
 
 ===Original===
 “The *trarp*, why, I put it on my own stomach.”
 
 ===Chinese===
-「*陷夹*么，嗨，我把它搁在了自己肚皮上。」
+“*陷夹*么，嗨，我把它搁在了自己肚皮上。”
 
 ===Original===
 “And what kind of a *trarp* did you use?”
 
 ===Chinese===
-「那你用的是一副什么样的*陷夹*？」
+“那你用的是一副什么样的*陷夹*？”
 
 ===Original===
 “Oh! a first-rate *trarp*!”
 
 ===Chinese===
-「噢！一副顶呱呱的*陷夹*！」
+“噢！一副顶呱呱的*陷夹*！”
 
 ===Original===
 “What was it?”
 
 ===Chinese===
-「什么样的？」
+“什么样的？”
 
 ===Original===
 “The one I made to catch the grey wolf with, that used to kill M. Destournelles’ sheep.”
 
 ===Chinese===
-「就是我做来捉那头灰色恶狼的那一副，那狼专爱咬德图尔内勒先生（M. Destournelles）的羊。」
+“就是我做来捉那头灰色恶狼的那一副，那狼专爱咬德图尔内勒先生（M. Destournelles）的羊。”
 
 ===Original===
 “Not such a first-rate one, then, for the grey wolf ate up your bait, and then bolted.”
 
 ===Chinese===
-「那可不见得顶呱呱吧——那头灰狼把你的饵吃了，然后一溜烟跑了。」
+“那可不见得顶呱呱吧——那头灰狼把你的饵吃了，然后一溜烟跑了。”
 
 ===Original===
 “You know why he was not caught, General.”
 
 ===Chinese===
-「您知道它为什么没被捉住的，将军。」
+“您知道它为什么没被捉住的，将军。”
 
 ===Original===
 “No, I do not.”
 
 ===Chinese===
-「不，我不知道。」
+“不，我不知道。”
 
 ===Original===
 “Because it was the black wolf that belonged to old Thibault, the sabot-maker.”
 
 ===Chinese===
-「因为那是老木屐匠蒂博的那头黑狼。」
+“因为那是老木屐匠蒂博的那头黑狼。”
 
 ===Original===
 “It could not have been Thibault’s black wolf, for you said yourself just this moment that the wolf that used to come and kill M. Destournelles’ sheep was a grey one.”
 
 ===Chinese===
-「那不可能是蒂博的黑狼，因为方才你自己还说过，常来咬德图尔内勒先生羊群的那头狼是灰色的。」
+“那不可能是蒂博的黑狼，因为方才你自己还说过，常来咬德图尔内勒先生羊群的那头狼是灰色的。”
 
 ===Original===
 “He is grey now, General; but thirty years ago, when Thibault the sabot-maker was alive, he was black; and, to assure you of the truth of this, look at my hair, which was black as a raven’s thirty years ago, and now is as grey as the Doctor’s.”
 
 ===Chinese===
-「它现在是灰的，将军；可三十年前，木屐匠蒂博还在世的时候，它是黑的；为了向您担保这话不假，您瞧瞧我的头发，三十年前黑得跟乌鸦一样，如今却已花白得跟『医生』一个样了。」
+“它现在是灰的，将军；可三十年前，木屐匠蒂博还在世的时候，它是黑的；为了向您担保这话不假，您瞧瞧我的头发，三十年前黑得跟乌鸦一样，如今却已花白得跟‘医生’一个样了。”
 
 ===Original===
 The Doctor was a cat, an animal of some fame, that you will find mentioned in my *Mémoires* and known as the Doctor on account of the magnificent fur which nature had given it for a coat.
 
 ===Chinese===
-「医生」是一只猫，颇有些名头，在我的《回忆录》里也能查到它；它之所以被叫作「医生」，全因造物赏了它一身华丽无比的皮毛。
+“医生”是一只猫，颇有些名头，在我的《回忆录》里也能查到它；它之所以被叫作“医生”，全因造物赏了它一身华丽无比的皮毛。
 
 ===Original===
 “Yes,” replied my father, “I know your tale about Thibault, the sabot-maker; but, if the black wolf is the devil, Mocquet, as you say he is, he would not change colour.”
 
 ===Chinese===
-「不错，」父亲应道，「我知道你那套关于木屐匠蒂博的说法；不过，莫凯，倘若那头黑狼如你所说就是魔鬼，它便不会改换颜色。」
+“不错，”父亲应道，“我知道你那套关于木屐匠蒂博的说法；不过，莫凯，倘若那头黑狼如你所说就是魔鬼，它便不会改换颜色。”
 
 ===Original===
 “Not at all, General; only it takes him a hundred years to become quite white, and the last midnight of every hundred years, he turns black as a coal again.”
 
 ===Chinese===
-「一点也不，将军；只不过它要花上一百年才能变得通体雪白，而每一百年的最后一个午夜，它又会重新变得像煤一样黑。」
+“一点也不，将军；只不过它要花上一百年才能变得通体雪白，而每一百年的最后一个午夜，它又会重新变得像煤一样黑。”
 
 ===Original===
 “I give up the case, then, Mocquet: all I ask is, that you will not tell my son this fine tale of yours, until he is fifteen at least.”
 
 ===Chinese===
-「那么这桩案子我便不再追究了，莫凯：我只求你一件事——在我儿子至少满十五岁之前，别把你这美妙的故事讲给他听。」
+“那么这桩案子我便不再追究了，莫凯：我只求你一件事——在我儿子至少满十五岁之前，别把你这美妙的故事讲给他听。”
 
 ===Original===
 “And why, General?”
 
 ===Chinese===
-「这是为何，将军？」
+“这是为何，将军？”
 
 ===Original===
 “Because it is no use stuffing his mind with nonsense of that kind, until he is old enough to laugh at wolves, whether they are white, grey or black.”
 
 ===Chinese===
-「因为在他长到能对狼一笑置之前——管它是白是灰是黑——拿这种不着边际的胡话去塞满他的脑袋，是全无益处的。」
+“因为在他长到能对狼一笑置之前——管它是白是灰是黑——拿这种不着边际的胡话去塞满他的脑袋，是全无益处的。”
 
 ===Original===
 “It shall be as you say, General; he shall hear nothing of this matter.”
 
 ===Chinese===
-「一切照您吩咐，将军；关于这件事，他一个字也不会听见。」
+“一切照您吩咐，将军；关于这件事，他一个字也不会听见。”
 
 ===Original===
 “Go on, then.”
 
 ===Chinese===
-「那你说下去。」
+“那你说下去。”
 
 ===Original===
 “Where had we got to, General?”
 
 ===Chinese===
-「我们刚才说到哪儿了，将军？」
+“我们刚才说到哪儿了，将军？”
 
 ===Original===
 “We had got to your *trarp*, which you had put on your stomach, and you were saying that it was a first-rate *trarp*.”
 
 ===Chinese===
-「说到你那副*陷夹*，你把它搁在了肚皮上，还夸它是一副顶呱呱的*陷夹*。」
+“说到你那副*陷夹*，你把它搁在了肚皮上，还夸它是一副顶呱呱的*陷夹*。”
 
 ===Original===
 “By my faith, General, that was a first-rate *trarp*! It weighed a good ten pounds. What am I saying! fifteen pounds at least with its chain!”
 
 ===Chinese===
-「凭良心说，将军，那可真是一副顶呱呱的*陷夹*！足有十磅重。我说什么呀！连铁链算在内，至少十五磅！」
+“凭良心说，将军，那可真是一副顶呱呱的*陷夹*！足有十磅重。我说什么呀！连铁链算在内，至少十五磅！”
 
 ===Original===
 I put the chain over my wrist.
 
 ===Chinese===
-「我把铁链缠在手腕上。」
+“我把铁链缠在手腕上。”
 
 ===Original===
 “And what happened that night?”
 
 ===Chinese===
-「那夜又如何呢？」
+“那夜又如何呢？”
 
 ===Original===
 “That night? why, it was worse than ever! Generally, it was in her leather overshoes she came and kneaded my chest, but that night she came in her wooden sabots.”
 
 ===Chinese===
-「那夜？嘿，比哪一夜都凶！往常她来踩我的胸口，穿的是皮套鞋，可那一夜她穿的是木屐。」
+“那夜？嘿，比哪一夜都凶！往常她来踩我的胸口，穿的是皮套鞋，可那一夜她穿的是木屐。”
 
 ===Original===
 “And she comes like this…?”
 
 ===Chinese===
-「她就这样每夜都来……？」
+“她就这样每夜都来……？”
 
 ===Original===
 “Every blessed one of God’s nights, and it is making me quite thin; you can see for yourself, General, I am growing as thin as a lath. However, this morning I made up my mind.”
 
 ===Chinese===
-「上帝赐下的每一个夜晚，一个不落，这事可把我折腾瘦了；您自己瞧得见，将军，我瘦得像根板条了。不过，今天早上我拿定了主意。」
+“上帝赐下的每一个夜晚，一个不落，这事可把我折腾瘦了；您自己瞧得见，将军，我瘦得像根板条了。不过，今天早上我拿定了主意。”
 
 ===Original===
 “And what did you decide upon, Mocquet?”
 
 ===Chinese===
-「你拿定了什么主意，莫凯？」
+“你拿定了什么主意，莫凯？”
 
 ===Original===
 “Well, then, I made up my mind I would let fly at her with my gun.”
 
 ===Chinese===
-「是这样的，我打定主意，要照她开上一枪。」
+“是这样的，我打定主意，要照她开上一枪。”
 
 ===Original===
 “That was a wise decision to come to. And when do you think of carrying it out?”
 
 ===Chinese===
-「这倒是个明智的决定。那你打算什么时候动手？」
+“这倒是个明智的决定。那你打算什么时候动手？”
 
 ===Original===
 “This evening, or tomorrow at latest, General.”
 
 ===Chinese===
-「今儿晚上，至迟明天，将军。」
+“今儿晚上，至迟明天，将军。”
 
 ===Original===
 “Confound it! And just as I was wanting to send you over to Villers-Hellon.”
 
 ===Chinese===
-「见鬼！偏偏我正想差你去一趟维莱-埃隆（Villers-Hellon）。」
+“见鬼！偏偏我正想差你去一趟维莱-埃隆（Villers-Hellon）。”
 
 ===Original===
 “That won’t matter, General. Was it something that you wanted done at once?”
 
 ===Chinese===
-「这不要紧，将军。是有什么要紧事非得马上办吗？」
+“这不要紧，将军。是有什么要紧事非得马上办吗？”
 
 ===Original===
 “Yes, at once.”
 
 ===Chinese===
-「是的，马上要办。」
+“是的，马上要办。”
 
 ===Original===
 “Very well, then, I can go over to Villers-Hellon—it’s not above a few miles, if I go through the wood—and get back here this evening; the journey both ways is only twenty-four miles, and we have covered a few more than that before now out shooting, General.”
 
 ===Chinese===
-「那好，我可以去一趟维莱-埃隆——要是我穿过林子走，也不过几英里的路——今晚就能赶回来；来回加起来也不过二十四英里，从前我们出门打猎，走的路可比这还多上几英里呢，将军。」
+“那好，我可以去一趟维莱-埃隆——要是我穿过林子走，也不过几英里的路——今晚就能赶回来；来回加起来也不过二十四英里，从前我们出门打猎，走的路可比这还多上几英里呢，将军。”
 
 ===Original===
 “That’s settled, then; I will write a letter for you to give to M. Collard, and then you can start.”
 
 ===Chinese===
-「那就这么定了；我给你写封信，你带去给科拉尔先生（M. Collard），然后你就可以动身了。」
+“那就这么定了；我给你写封信，你带去给科拉尔先生（M. Collard），然后你就可以动身了。”
 
 ===Original===
 “I will start, General, without a moment’s delay.”
 
 ===Chinese===
-「我马上动身，将军，一刻也不耽搁。」
+“我马上动身，将军，一刻也不耽搁。”
 
 ===Original===
 My father rose, and wrote to M. Collard; the letter was as follows:
@@ -813,19 +813,19 @@ My father rose, and wrote to M. Collard; the letter was as follows:
 > “Your friend,
 
 ===Chinese===
-> 「我亲爱的科拉尔：
-> 「我把我那个白痴看林人给你送去，你认得他的；他忽然动了念头，认定有个老太婆每夜来魇他，为了摆脱这个吸血鬼，他打算干脆把她杀了。
-> 「不过，法律对他这种医治『消化不良』的法子，怕是不大能另眼相看的，所以我打算找个什么由头把他打发到你那儿去。也请你随便找个由头，他一到你那儿便把他转送给武蒂（Vouty）的当雷（Danré），当雷再把他转送给迪洛卢瓦（Dulauloy），迪洛卢瓦呢，有无由头皆可，尽可把他打发去见鬼，我才不管呢。
-> 「总之，必须让他在外头至少转悠上半个月。届时我们便已搬离此地、住到昂蒂伊（Antilly）去了，而他既然不再身处阿拉蒙一带，又多半在半路上就甩掉了那魇病，杜朗大妈也就可以安然入睡了——当然，倘若莫凯还留在她左近，我可是断然不会劝她安然入睡的。
-> 「他给你捎去六对鹬鸟和一只野兔，是我们昨天在瓦吕（Vallue）的沼泽上打猎时猎得的。
-> 「代我向美丽的埃尔米妮（Herminie）献上一千零一个最温柔的致意，再替我吻可爱的小卡罗琳（Caroline）同样那么多下。
-> 「你的朋友，
+> “我亲爱的科拉尔：
+> “我把我那个白痴看林人给你送去，你认得他的；他忽然动了念头，认定有个老太婆每夜来魇他，为了摆脱这个吸血鬼，他打算干脆把她杀了。
+> “不过，法律对他这种医治‘消化不良’的法子，怕是不大能另眼相看的，所以我打算找个什么由头把他打发到你那儿去。也请你随便找个由头，他一到你那儿便把他转送给武蒂（Vouty）的当雷（Danré），当雷再把他转送给迪洛卢瓦（Dulauloy），迪洛卢瓦呢，有无由头皆可，尽可把他打发去见鬼，我才不管呢。
+> “总之，必须让他在外头至少转悠上半个月。届时我们便已搬离此地、住到昂蒂伊（Antilly）去了，而他既然不再身处阿拉蒙一带，又多半在半路上就甩掉了那魇病，杜朗大妈也就可以安然入睡了——当然，倘若莫凯还留在她左近，我可是断然不会劝她安然入睡的。
+> “他给你捎去六对鹬鸟和一只野兔，是我们昨天在瓦吕（Vallue）的沼泽上打猎时猎得的。
+> “代我向美丽的埃尔米妮（Herminie）献上一千零一个最温柔的致意，再替我吻可爱的小卡罗琳（Caroline）同样那么多下。
+> “你的朋友，
 
 ===Original===
  “**Alex. Dumas**.”
 
 ===Chinese===
- **亚历·大仲马**（**Alex. Dumas**）。」
+ **亚历·大仲马**（**Alex. Dumas**）。”
 
 ===Original===
 An hour later Mocquet was on his way, and, at the end of three weeks, he rejoined us at Antilly.
@@ -837,13 +837,13 @@ An hour later Mocquet was on his way, and, at the end of three weeks, he rejoine
 “Well,” asked my father, seeing him reappear in robust health, “well, and how about Mother Durand?”
 
 ===Chinese===
-「怎么样，」父亲见他重新露面时红光满面、身体硬朗，便问道，「怎么样，杜朗大妈的事呢？」
+“怎么样，”父亲见他重新露面时红光满面、身体硬朗，便问道，“怎么样，杜朗大妈的事呢？”
 
 ===Original===
 “Well, General,” replied Mocquet cheerfully, “I’ve got rid of the old mole; it seems she has no power except in her own district.”
 
 ===Chinese===
-「嘿，将军，」莫凯兴高采烈地答道，「我甩掉那只老鼹鼠了；看来她的法力只在自己那一带才管用。」
+“嘿，将军，”莫凯兴高采烈地答道，“我甩掉那只老鼹鼠了；看来她的法力只在自己那一带才管用。”
 
 ### VII
 ===Original===
@@ -862,13 +862,13 @@ We no longer had a Pierre for gardener, a Hippolyte for valet, or a Mocquet for 
 As you have already read in my *Mémoires*, although still young, I was an enthusiastic sportsman. As far as sport went, however, that is according to the usual acceptation of the word, I had none, except when my cousin, M. Deviolaine, the ranger of the forest at Villers-Cotterets, was kind enough to ask leave of my mother to take me with him. I filled up the remainder of my time with poaching.
 
 ===Chinese===
-诸位在我的《回忆录》里已经读到，我虽年纪尚轻，却已是一个热衷的猎手。不过严格说来，按这个词通常的意义来论「打猎」，我是没有份的——唯有我表兄、维莱-科特雷森林的林务官德维奥莱纳先生（M. Deviolaine）好心地向我母亲求得允许、带我一同出去时，才算例外。余下的时间，我便以偷猎来打发。
+诸位在我的《回忆录》里已经读到，我虽年纪尚轻，却已是一个热衷的猎手。不过严格说来，按这个词通常的意义来论“打猎”，我是没有份的——唯有我表兄、维莱-科特雷森林的林务官德维奥莱纳先生（M. Deviolaine）好心地向我母亲求得允许、带我一同出去时，才算例外。余下的时间，我便以偷猎来打发。
 
 ===Original===
 For this double function of sportsman and poacher I was well provided with a delightful single-barrelled gun, on which was engraven the monogram of the Princess Borghese, to whom it had originally belonged. My father had given it me when I was a child, and when, after his death, everything had to be sold, I implored so urgently to be allowed to keep my gun, that it was not sold with the other weapons, and the horses and carriages.
 
 ===Chinese===
-为了这「猎手兼偷猎者」的双重身份，我手下有一杆称心如意的单管猎枪，枪上刻着博尔盖塞公主（Princess Borghese）的花体字母缩写，这杆枪原是她的物事。这枪是父亲在我孩提时赠我的；待他身后、万事皆需变卖之时，我苦苦哀求留下我的枪，于是它才没有随其他武器、马匹与车马一同被卖掉。
+为了这“猎手兼偷猎者”的双重身份，我手下有一杆称心如意的单管猎枪，枪上刻着博尔盖塞公主（Princess Borghese）的花体字母缩写，这杆枪原是她的物事。这枪是父亲在我孩提时赠我的；待他身后、万事皆需变卖之时，我苦苦哀求留下我的枪，于是它才没有随其他武器、马匹与车马一同被卖掉。
 
 ===Original===
 The most enjoyable time for me was the winter; then the snow lay on the ground, and the birds, in their search for food, were ready to come wherever grain was sprinkled for them. Some of my father’s old friends had fine gardens, and I was at liberty to go and shoot the birds there as I liked. So I used to sweep the snow away, spread some grain, and, hiding myself within easy gunshot, fire at the birds, sometimes killing six, eight, or even ten at a time.
@@ -898,91 +898,91 @@ Towards four o’clock one afternoon Mocquet called upon us; he had come to lay 
 “What is it, Mocquet?” I asked, “tell me.”
 
 ===Chinese===
-「什么事，莫凯？」我问，「告诉我吧。」
+“什么事，莫凯？”我问，“告诉我吧。”
 
 ===Original===
 “Can’t you guess, Monsieur Alexandre?”
 
 ===Chinese===
-「您猜不着么，亚历山大先生（Monsieur Alexandre）？」
+“您猜不着么，亚历山大先生（Monsieur Alexandre）？”
 
 ===Original===
 “No, Mocquet.”
 
 ===Chinese===
-「猜不着，莫凯。」
+“猜不着，莫凯。”
 
 ===Original===
 “You don’t guess, then, that if I come and buy powder here from Madame, your mother, instead of going to Haramont for it—in short, if I walk three miles instead of only a quarter that distance, that I might possibly have a bit of a shoot to propose to you?”
 
 ===Chinese===
-「那您就没琢磨琢磨，我若不到阿拉蒙去买火药，偏要上您母亲夫人这里来买——一句话，我宁肯走三英里，也不肯只走那三英里的四分之一，是不是想邀您一块儿去打上一阵？」
+“那您就没琢磨琢磨，我若不到阿拉蒙去买火药，偏要上您母亲夫人这里来买——一句话，我宁肯走三英里，也不肯只走那三英里的四分之一，是不是想邀您一块儿去打上一阵？”
 
 ===Original===
 “Oh, you good Mocquet! and what and where?”
 
 ===Chinese===
-「哦，好莫凯！打什么？上哪儿打？」
+“哦，好莫凯！打什么？上哪儿打？”
 
 ===Original===
 “There’s a wolf, Monsieur Alexandre.”
 
 ===Chinese===
-「有一头狼，亚历山大先生。」
+“有一头狼，亚历山大先生。”
 
 ===Original===
 “Not really?”
 
 ===Chinese===
-「当真？」
+“当真？”
 
 ===Original===
 “He carried off one of M. Destournelles’ sheep last night, I have traced him to the Tillet woods.”
 
 ===Chinese===
-「昨儿夜里它叼走了德图尔内勒先生一只羊，我循着踪迹追到了蒂莱（Tillet）树林。」
+“昨儿夜里它叼走了德图尔内勒先生一只羊，我循着踪迹追到了蒂莱（Tillet）树林。”
 
 ===Original===
 “And what then?”
 
 ===Chinese===
-「然后呢？」
+“然后呢？”
 
 ===Original===
 “Why then, I am certain to see him again tonight, and shall find out where his lair is, and tomorrow morning we’ll finish his business for him.”
 
 ===Chinese===
-「然后嘛，今夜它必定还会露面，我就能摸清它的老巢在哪儿，明天一早，咱们便给它送终。」
+“然后嘛，今夜它必定还会露面，我就能摸清它的老巢在哪儿，明天一早，咱们便给它送终。”
 
 ===Original===
 “Oh, this is luck!”
 
 ===Chinese===
-「哦，这可真是运气！」
+“哦，这可真是运气！”
 
 ===Original===
 “Only, we must first ask leave.…”
 
 ===Chinese===
-「只是，咱们得先求得许可……」
+“只是，咱们得先求得许可……”
 
 ===Original===
 “Of whom, Mocquet?”
 
 ===Chinese===
-「求谁，莫凯？」
+“求谁，莫凯？”
 
 ===Original===
 “Leave of Madame.”
 
 ===Chinese===
-「求夫人。」
+“求夫人。”
 
 ===Original===
 “All right, come in, then, we will ask her at once.”
 
 ===Chinese===
-「好，那就进来吧，我们这便去问她。」
+“好，那就进来吧，我们这便去问她。”
 
 ===Original===
 My mother had been watching us through the window; she suspected that some plot was hatching between us.
@@ -994,37 +994,37 @@ My mother had been watching us through the window; she suspected that some plot 
 “I have no patience with you, Mocquet,” she said, as we went in, “you have no sense or discretion.”
 
 ===Chinese===
-「我对你真是没了耐心，莫凯，」我们进屋时她说，「你一点分寸和忌讳都没有。」
+“我对你真是没了耐心，莫凯，”我们进屋时她说，“你一点分寸和忌讳都没有。”
 
 ===Original===
 “In what way, Madame?” asked Mocquet.
 
 ===Chinese===
-「这话从何说起，夫人？」莫凯问。
+“这话从何说起，夫人？”莫凯问。
 
 ===Original===
 “To go exciting him in the way you do; he thinks too much of sport as it is.”
 
 ===Chinese===
-「这样去撩拨他；他本来就太把打猎当回事了。」
+“这样去撩拨他；他本来就太把打猎当回事了。”
 
 ===Original===
 “Nay, Madame, it is with him, as with dogs of breed; his father was a sportsman, he is a sportsman, and his son will be a sportsman after him; you must make up your mind to that.”
 
 ===Chinese===
-「嗳，夫人，他这情形啊，跟那些名种猎犬一个样；他父亲是猎人，他就是猎人，往后他的儿子也还是猎人；您可得把心放宽了认下这一桩。」
+“嗳，夫人，他这情形啊，跟那些名种猎犬一个样；他父亲是猎人，他就是猎人，往后他的儿子也还是猎人；您可得把心放宽了认下这一桩。”
 
 ===Original===
 “And supposing some harm should come to him?”
 
 ===Chinese===
-「可万一他出了什么事呢？」
+“可万一他出了什么事呢？”
 
 ===Original===
 “Harm come to him with me? With Mocquet? No, indeed! I will answer for it with my own life, that he shall be safe. Harm happen to him, to him, the General’s son? Never, never, never!”
 
 ===Chinese===
-「他跟着我会出事？跟着我莫凯？断断不会！我愿拿自己这条命担保，他一定安然无恙。他会出事，他，将军的儿子？绝不，绝不，绝不！」
+“他跟着我会出事？跟着我莫凯？断断不会！我愿拿自己这条命担保，他一定安然无恙。他会出事，他，将军的儿子？绝不，绝不，绝不！”
 
 ===Original===
 But my poor mother shook her head; I went to her and flung my arms round her neck.
@@ -1036,121 +1036,121 @@ But my poor mother shook her head; I went to her and flung my arms round her nec
 “Mother, dearest,” I cried, “please let me go.”
 
 ===Chinese===
-「最亲爱的妈妈，」我喊道，「求您让我去吧。」
+“最亲爱的妈妈，”我喊道，“求您让我去吧。”
 
 ===Original===
 “You will load his gun for him, then, Mocquet?”
 
 ===Chinese===
-「那你会替他往枪里装药吗，莫凯？」
+“那你会替他往枪里装药吗，莫凯？”
 
 ===Original===
 “Have no fear, sixty grains of powder, not a grain more or less, and a twenty to the pound bullet.”
 
 ===Chinese===
-「您只管放心，整整六十格令火药，不多一粒不少一粒，再加一颗二十颗一磅的弹丸。」
+“您只管放心，整整六十格令火药，不多一粒不少一粒，再加一颗二十颗一磅的弹丸。”
 
 ===Original===
 “And you will not leave him?”
 
 ===Chinese===
-「你不离开他？」
+“你不离开他？”
 
 ===Original===
 “I will stay by him like his shadow.”
 
 ===Chinese===
-「我如影随形地守着他。」
+“我如影随形地守着他。”
 
 ===Original===
 “You will keep him near you?”
 
 ===Chinese===
-「你让他紧跟着你？」
+“你让他紧跟着你？”
 
 ===Original===
 “Between my legs.”
 
 ===Chinese===
-「就在我两腿之间。」
+“就在我两腿之间。”
 
 ===Original===
 “I give him into your sole charge, Mocquet.”
 
 ===Chinese===
-「那我就把他全权交给你了，莫凯。」
+“那我就把他全权交给你了，莫凯。”
 
 ===Original===
 “And he shall be given back to you safe and sound. Now, Monsieur Alexandre, gather up your traps, and let us be off; your mother has given her permission.”
 
 ===Chinese===
-「我保准把他毫发无伤地还给您。好了，亚历山大先生，收拾您的家伙，咱们走吧；令堂已经应允了。」
+“我保准把他毫发无伤地还给您。好了，亚历山大先生，收拾您的家伙，咱们走吧；令堂已经应允了。”
 
 ===Original===
 “You are not taking him away this evening, Mocquet.”
 
 ===Chinese===
-「你今晚不就把他带走了吧，莫凯。」
+“你今晚不就把他带走了吧，莫凯。”
 
 ===Original===
 “I must, Madame, tomorrow morning will be too late to fetch him; we must hunt the wolf at dawn.”
 
 ===Chinese===
-「我非得今晚不可，夫人，明天一早再去接他就太迟了；我们得在破晓时分围猎那头狼。」
+“我非得今晚不可，夫人，明天一早再去接他就太迟了；我们得在破晓时分围猎那头狼。”
 
 ===Original===
 “The wolf! it is for a wolf-hunt that you are asking for him to go with you?”
 
 ===Chinese===
-「狼！你要他同去，是为了一场猎狼？」
+“狼！你要他同去，是为了一场猎狼？”
 
 ===Original===
 “Are you afraid that the wolf will eat him?”
 
 ===Chinese===
-「您是怕那狼把他吃了么？」
+“您是怕那狼把他吃了么？”
 
 ===Original===
 “Mocquet! Mocquet!”
 
 ===Chinese===
-「莫凯！莫凯！」
+“莫凯！莫凯！”
 
 ===Original===
 “But when I tell you that I will be answerable for everything!”
 
 ===Chinese===
-「可我都说了，一切由我一力担待！」
+“可我都说了，一切由我一力担待！”
 
 ===Original===
 “And where will the poor child sleep?”
 
 ===Chinese===
-「那可怜的孩子在哪睡呢？」
+“那可怜的孩子在哪睡呢？”
 
 ===Original===
 “With father Mocquet, of course, he will have a good mattress laid on the floor, and sheets white as those which God has spread over the fields, and two good warm coverlids; I promise you that he shall not catch cold.”
 
 ===Chinese===
-「当然跟莫凯爹爹一起睡啦，我会给他地上铺一张厚实的床垫，再给他铺上雪白的床单——白得就像上帝铺在田野上的那层雪——还有两床暖和的厚被子；我向您保证，他绝不会着凉。」
+“当然跟莫凯爹爹一起睡啦，我会给他地上铺一张厚实的床垫，再给他铺上雪白的床单——白得就像上帝铺在田野上的那层雪——还有两床暖和的厚被子；我向您保证，他绝不会着凉。”
 
 ===Original===
 “I shall be all right, mother, you may be sure! Now then, Mocquet, I am ready.”
 
 ===Chinese===
-「我会没事的，妈妈，您放心好啦！那么，莫凯，我准备好了。」
+“我会没事的，妈妈，您放心好啦！那么，莫凯，我准备好了。”
 
 ===Original===
 “And you don’t even give me a kiss, you poor boy, you!”
 
 ===Chinese===
-「你这可怜的孩子，连亲都不亲我一下！」
+“你这可怜的孩子，连亲都不亲我一下！”
 
 ===Original===
 “Indeed, yes, dear mother, and a good many more than one!”
 
 ===Chinese===
-「怎么会不亲，亲爱的妈妈，何止一下，要亲上好些下呢！」
+“怎么会不亲，亲爱的妈妈，何止一下，要亲上好些下呢！”
 
 ===Original===
 And I threw myself on my mother’s neck, stifling her with my caresses as I clasped her in my arms.
@@ -1162,55 +1162,55 @@ And I threw myself on my mother’s neck, stifling her with my caresses as I cla
 “And when shall I see you again?”
 
 ===Chinese===
-「那我什么时候能再见到你？」
+“那我什么时候能再见到你？”
 
 ===Original===
 “Oh, do not be uneasy if he does not return before tomorrow evening.”
 
 ===Chinese===
-「哦，夫人不必挂心，他若到明晚才回来，您也别慌。」
+“哦，夫人不必挂心，他若到明晚才回来，您也别慌。”
 
 ===Original===
 “How, tomorrow evening! and you spoke of starting at dawn!”
 
 ===Chinese===
-「怎么，明晚！你刚才还说要破晓动身呢！」
+“怎么，明晚！你刚才还说要破晓动身呢！”
 
 ===Original===
 “At dawn for the wolf; but if we miss him, the lad must have a shot or two at the wild ducks on the marshes of Vallue.”
 
 ===Chinese===
-「破晓是去围那头狼；可万一扑了空，这孩子总该在瓦吕的沼泽上朝野鸭子放上几枪才是。」
+“破晓是去围那头狼；可万一扑了空，这孩子总该在瓦吕的沼泽上朝野鸭子放上几枪才是。”
 
 ===Original===
 “I see! you are going to drown him for me!”
 
 ===Chinese===
-「我懂了！你是要替我把他淹死！」
+“我懂了！你是要替我把他淹死！”
 
 ===Original===
 “By the name of all that’s good, Madame, if I was not speaking to the General’s widow—I should say—”
 
 ===Chinese===
-「凭一切神圣之物起誓，夫人，若不是我此刻正对着将军的遗孀说话——我倒要说——」
+“凭一切神圣之物起誓，夫人，若不是我此刻正对着将军的遗孀说话——我倒要说——”
 
 ===Original===
 “What Mocquet? What would you say?”
 
 ===Chinese===
-「说什么，莫凯？你要说什么？」
+“说什么，莫凯？你要说什么？”
 
 ===Original===
 “That you will make nothing but a wretched milksop of your boy.… If the General’s mother had been always behind him, pulling at his coattails, as you are behind this child, he would never even have had the courage to cross the sea to France.”
 
 ===Chinese===
-「我要说，您这样下去，只会把您儿子养成一个没出息的娘娘腔。……倘若将军的母亲当年也像您拉扯这孩子这样，老在将军身后扯着他的衣后摆，那他怕是一辈子也生不出渡海来到法兰西的那股子胆气了。」
+“我要说，您这样下去，只会把您儿子养成一个没出息的娘娘腔。……倘若将军的母亲当年也像您拉扯这孩子这样，老在将军身后扯着他的衣后摆，那他怕是一辈子也生不出渡海来到法兰西的那股子胆气了。”
 
 ===Original===
 “You are right, Mocquet! take him away! I am a poor fool.”
 
 ===Chinese===
-「你说得对，莫凯！带他走吧！我是个可怜的糊涂虫。」
+“你说得对，莫凯！带他走吧！我是个可怜的糊涂虫。”
 
 ===Original===
 And my mother turned aside, to wipe away a tear.
@@ -1222,13 +1222,13 @@ And my mother turned aside, to wipe away a tear.
 A mother’s tear, that heart’s diamond, more precious than all the pearls of Ophir! I saw it running down her cheek. I ran to the poor woman, and whispered to her, “Mother, if you like, I will stay at home.”
 
 ===Chinese===
-母亲的一滴泪——那心头落下的钻石，比俄斐（Ophir）所有的珍珠还要珍贵！我看见它顺着她的脸颊淌下。我奔到这可怜的女人身边，低声对她说：「妈妈，要是您愿意，我就留在家里。」
+母亲的一滴泪——那心头落下的钻石，比俄斐（Ophir）所有的珍珠还要珍贵！我看见它顺着她的脸颊淌下。我奔到这可怜的女人身边，低声对她说：“妈妈，要是您愿意，我就留在家里。”
 
 ===Original===
 “No, no, go, my child,” she said, “Mocquet is right; you must, sooner or later, learn to be a man.”
 
 ===Chinese===
-「不，不，去吧，我的孩子，」她说，「莫凯说得对；你迟早要学会做一个男子汉。」
+“不，不，去吧，我的孩子，”她说，“莫凯说得对；你迟早要学会做一个男子汉。”
 
 ===Original===
 I gave her another last kiss; then I ran after Mocquet, who had already started.
@@ -1246,13 +1246,13 @@ After I had gone a few paces, I looked round; my mother had run into the middle 
 “How now?” said Mocquet, “you crying too, Monsieur Alexandre!”
 
 ===Chinese===
-「这是怎么了？」莫凯说，「您也哭啦，亚历山大先生！」
+“这是怎么了？”莫凯说，“您也哭啦，亚历山大先生！”
 
 ===Original===
 “Nonsense, Mocquet! it’s only the cold makes my eyes run.”
 
 ===Chinese===
-「胡说，莫凯！不过是冷风把眼睛吹得淌水罢了。」
+“胡说，莫凯！不过是冷风把眼睛吹得淌水罢了。”
 
 ===Original===
 But Thou, O God, who gavest me that tear, Thou knowest that it was not because of the cold that I was crying.
@@ -1271,67 +1271,67 @@ It was pitch dark when we reached Mocquet’s house. We had a savoury omelette a
 “Now,” said Mocquet, “tuck yourself in there, and go to sleep; we may probably have to be off at four o’clock tomorrow morning.”
 
 ===Chinese===
-「好啦，」莫凯说，「钻进被窝里，睡吧；明天早晨四点钟我们多半就得动身。」
+“好啦，”莫凯说，“钻进被窝里，睡吧；明天早晨四点钟我们多半就得动身。”
 
 ===Original===
 “At any hour you like, Mocquet.”
 
 ===Chinese===
-「随您几时都行，莫凯。」
+“随您几时都行，莫凯。”
 
 ===Original===
 “Yes, I know, you are a capital riser over night, and tomorrow morning I shall have to throw a jug of cold water over you to make you get up.”
 
 ===Chinese===
-「是啦，我知道，头天夜里您是个顶呱呱的早起人，到了明早，怕是要泼您一壶凉水才叫得起来。」
+“是啦，我知道，头天夜里您是个顶呱呱的早起人，到了明早，怕是要泼您一壶凉水才叫得起来。”
 
 ===Original===
 “You are welcome to do that, Mocquet, if you have to call me twice.”
 
 ===Chinese===
-「您大可那么做，莫凯，只要您得叫上我两回。」
+“您大可那么做，莫凯，只要您得叫上我两回。”
 
 ===Original===
 “Well, we’ll see about that.”
 
 ===Chinese===
-「嘿，到时候瞧吧。」
+“嘿，到时候瞧吧。”
 
 ===Original===
 “Are you in a hurry to go to sleep, Mocquet?”
 
 ===Chinese===
-「您急着要睡吗，莫凯？」
+“您急着要睡吗，莫凯？”
 
 ===Original===
 “Why, whatever do you want me to do at this hour of the night?”
 
 ===Chinese===
-「怎么？都这大半夜了，您还要我做什么？」
+“怎么？都这大半夜了，您还要我做什么？”
 
 ===Original===
 “I thought, perhaps, Mocquet, you would tell me one of those stories that I used to find so amusing when I was a child.”
 
 ===Chinese===
-「我想，莫凯，您兴许肯给我讲一个我小时候最爱听的那种故事呢。」
+“我想，莫凯，您兴许肯给我讲一个我小时候最爱听的那种故事呢。”
 
 ===Original===
 “And who is going to get up for me at two o’clock tomorrow, if I sit telling you tales till midnight? Our good priest, perhaps?”
 
 ===Chinese===
-「可我要是坐着给您讲故事讲到半夜，明天两点钟谁来叫我起身呢？总不见得是咱们那位好神父吧？」
+“可我要是坐着给您讲故事讲到半夜，明天两点钟谁来叫我起身呢？总不见得是咱们那位好神父吧？”
 
 ===Original===
 “You are right, Mocquet.”
 
 ===Chinese===
-「您说得对，莫凯。」
+“您说得对，莫凯。”
 
 ===Original===
 “It’s fortunate you think so!”
 
 ===Chinese===
-「您能这么想，可真是万幸！」
+“您能这么想，可真是万幸！”
 
 ===Original===
 So I undressed and went to bed. Five minutes later Mocquet was snoring like a bass viol.
@@ -1349,61 +1349,61 @@ I turned and twisted for a good two hours before I could get to sleep. How many 
 “Well, how have you got on, Mocquet?”
 
 ===Chinese===
-「怎么样，事情办得如何了，莫凯？」
+“怎么样，事情办得如何了，莫凯？”
 
 ===Original===
 “He has been tracked to his lair.”
 
 ===Chinese===
-「它已被追到老巢了。」
+“它已被追到老巢了。”
 
 ===Original===
 “The wolf? and who tracked him?”
 
 ===Chinese===
-「那头狼？谁追到的？」
+“那头狼？谁追到的？”
 
 ===Original===
 “This foolish old Mocquet.”
 
 ===Chinese===
-「是这个老糊涂莫凯。」
+“是这个老糊涂莫凯。”
 
 ===Original===
 “Bravo!”
 
 ===Chinese===
-「好极了！」
+“好极了！”
 
 ===Original===
 “But guess where he has chosen to take covert, this most accommodating of good wolves!”
 
 ===Chinese===
-「不过您猜猜，这头最通情达理的好狼，挑了什么地方藏身！」
+“不过您猜猜，这头最通情达理的好狼，挑了什么地方藏身！”
 
 ===Original===
 “Where was it then, Mocquet?”
 
 ===Chinese===
-「那是什么地方，莫凯？」
+“那是什么地方，莫凯？”
 
 ===Original===
 “If I gave you a hundred chances you wouldn’t guess! in the Three Oaks Covert.”
 
 ===Chinese===
-「给您一百次机会也猜不着！在三橡林（Three Oaks Covert）。」
+“给您一百次机会也猜不着！在三橡林（Three Oaks Covert）。”
 
 ===Original===
 “We’ve got him, then?”
 
 ===Chinese===
-「那我们可就攥着它了？」
+“那我们可就攥着它了？”
 
 ===Original===
 “I should rather think so.”
 
 ===Chinese===
-「那还用说。」
+“那还用说。”
 
 ===Original===
 The Three Oaks Covert is a patch of trees and undergrowth, about two acres in extent, situated in the middle of the plain of Largny, about five hundred paces from the forest.
@@ -1415,43 +1415,43 @@ The Three Oaks Covert is a patch of trees and undergrowth, about two acres in ex
 “And the keepers?” I went on.
 
 ===Chinese===
-「那其他看林人呢？」我接着问。
+“那其他看林人呢？”我接着问。
 
 ===Original===
 “All had notice sent them,” replied Mocquet; “Moynat, Mildet, Vatrin, Lafeuille, all the best shots in short, are waiting in readiness just outside the forest. You and I, with Monsieur Charpentier, from Vallue, Monsieur Hochedez, from Largny, Monsieur Destournelles, from Les Fossés, are to surround the Covert; the dogs will be slipped, the field-keeper will go with them, and we shall have him, that’s certain.”
 
 ===Chinese===
-「都通知到了，」莫凯答道，「穆瓦纳（Moynat）、米尔德（Mildet）、瓦特兰（Vatrin）、拉弗耶（Lafeuille），一句话，所有那些顶呱呱的神枪手，都已在森林外头待命。您和我，加上瓦吕来的卡尔庞捷先生（Monsieur Charpentier）、拉尔尼来的奥什德先生（Monsieur Hochedez）、莱福塞来的德图尔内勒先生，一同围住这片林子；猎犬一放，护林员跟着进去，这头狼咱们是稳拿了。」
+“都通知到了，”莫凯答道，“穆瓦纳（Moynat）、米尔德（Mildet）、瓦特兰（Vatrin）、拉弗耶（Lafeuille），一句话，所有那些顶呱呱的神枪手，都已在森林外头待命。您和我，加上瓦吕来的卡尔庞捷先生（Monsieur Charpentier）、拉尔尼来的奥什德先生（Monsieur Hochedez）、莱福塞来的德图尔内勒先生，一同围住这片林子；猎犬一放，护林员跟着进去，这头狼咱们是稳拿了。”
 
 ===Original===
 “You’ll put me in a good place, Mocquet?”
 
 ===Chinese===
-「您会把我安排在一个好位置吧，莫凯？」
+“您会把我安排在一个好位置吧，莫凯？”
 
 ===Original===
 “Haven’t I said that you will be near me; but you must get up first.”
 
 ===Chinese===
-「我不是说了嘛，您就在我身旁；不过您得先起床。」
+“我不是说了嘛，您就在我身旁；不过您得先起床。”
 
 ===Original===
 “That’s true—*Brrou!*”
 
 ===Chinese===
-「这倒也是——*布噜！*」
+“这倒也是——*布噜！*”
 
 ===Original===
 “And I am going to have pity on your youth and put a bundle of wood in the fireplace.”
 
 ===Chinese===
-「我可要怜惜您年纪小，往壁炉里添一捆柴了。」
+“我可要怜惜您年纪小，往壁炉里添一捆柴了。”
 
 ===Original===
 “I didn’t dare ask for it; but, on my word of honour, it will be kind of you if you will.”
 
 ===Chinese===
-「我没敢开口要；不过，凭我的名誉，您要是肯添，那真是再好也没有了。」
+“我没敢开口要；不过，凭我的名誉，您要是肯添，那真是再好也没有了。”
 
 ===Original===
 Mocquet went out and brought in an armful of wood from the timber-yard, and threw it on to the hearth, poking it down with his foot; then he threw a lighted match among the twigs, and in another moment the clear bright flames were dancing and crackling up the chimney. I went and sat on the stool by the fireside, and there dressed myself; you may be sure that I was not long over my toilette; even Mocquet was astonished at my celerity.
@@ -1463,68 +1463,68 @@ Mocquet went out and brought in an armful of wood from the timber-yard, and thre
 “Now, then,” he said, “a drop of this, and then off!” And saying this, he filled two small glasses with a yellowish coloured liquor, which did not require any tasting on my part to recognize.
 
 ===Chinese===
-「那么，」他说，「来一口这个，然后动身！」说着，他斟满两只小杯，杯里是一种微黄的酒液，不劳我尝便认得出来。
+“那么，”他说，“来一口这个，然后动身！”说着，他斟满两只小杯，杯里是一种微黄的酒液，不劳我尝便认得出来。
 
 ===Original===
 “You know I never drink brandy, Mocquet.”
 
 ===Chinese===
-「您知道我从不喝白兰地的，莫凯。」
+“您知道我从不喝白兰地的，莫凯。”
 
 ===Original===
 “Ah, you are your father’s son, all over! What will you have, then?”
 
 ===Chinese===
-「哈，您可真是您父亲的儿子，一个模子刻出来的！那您要喝点什么？」
+“哈，您可真是您父亲的儿子，一个模子刻出来的！那您要喝点什么？”
 
 ===Original===
 “Nothing, Mocquet, nothing.”
 
 ===Chinese===
-「什么也不要，莫凯，什么也不要。」
+“什么也不要，莫凯，什么也不要。”
 
 ===Original===
 “You know the proverb: ‘Leave the house empty; the devil will be there.’ Believe me, you had better put something into your stomach, while I load your gun, for I must keep my promise to that poor mother of yours.”
 
 ===Chinese===
-「您该知道那句谚语：『屋里空空，魔鬼便来登门。』听我的，您还是往肚里垫点什么的好，正好我替您装枪药，我对我那可怜的令堂许下的诺言可不能不算数。」
+“您该知道那句谚语：‘屋里空空，魔鬼便来登门。’听我的，您还是往肚里垫点什么的好，正好我替您装枪药，我对您那可怜的母亲许下的诺言可不能不算数。”
 
 ===Original===
 “Well, then, I will have a crust of bread and a glass of *pignolet*.” *Pignolet* is a light wine made in non-winegrowing districts, generally said to require three men to drink it, one to drink, and two to hold him; I was, however, pretty well accustomed to *pignolet*, and could drink it up without help. So I swallowed my glass of wine while Mocquet loaded my gun.
 
 ===Chinese===
-「那么好吧，我要一块面包皮和一杯*皮尼奥酒*（*pignolet*）。」皮尼奥酒是一种在不产葡萄的地区酿制的淡酒，据说喝这种酒通常得三个人才对付得了——一个负责喝，另外两个负责按住他；不过我对皮尼奥酒早已相当习惯，独自一人便能把它灌下去。于是我便吞下那杯酒，由莫凯替我装填枪药。
+“那么好吧，我要一块面包皮和一杯*皮尼奥酒*（*pignolet*）。”皮尼奥酒是一种在不产葡萄的地区酿制的淡酒，据说喝这种酒通常得三个人才对付得了——一个负责喝，另外两个负责按住他；不过我对皮尼奥酒早已相当习惯，独自一人便能把它灌下去。于是我便吞下那杯酒，由莫凯替我装填枪药。
 
 ===Original===
 “What are you doing, Mocquet?” I asked him.
 
 ===Chinese===
-「您在做什么，莫凯？」我问他。
+“您在做什么，莫凯？”我问他。
 
 ===Original===
 “Making a cross on your bullet,” he replied. “As you will be near me, we shall probably let fly together, and, although I know you would give me up your share, still, for the glory of it, it will be as well to know which of us killed him, if the wolf falls. So, mind you aim straight.”
 
 ===Chinese===
-「在您的弹丸上划一个十字，」他答道，「您既在我身边，我们多半会一同开枪；虽说我知道您会让出您那一份功劳，可为了争个名头，要是狼倒下了，到底是谁打死的总该弄个明白。所以，您可要瞄得准。」
+“在您的弹丸上划一个十字，”他答道，“您既在我身边，我们多半会一同开枪；虽说我知道您会让出您那一份功劳，可为了争个名头，要是狼倒下了，到底是谁打死的总该弄个明白。所以，您可要瞄得准。”
 
 ===Original===
 “I’ll do my best, Mocquet.”
 
 ===Chinese===
-「我尽力就是，莫凯。」
+“我尽力就是，莫凯。”
 
 ===Original===
 “Here’s your gun, then, loaded for bird-shooting; and now, gun over your shoulder, and off we start.”
 
 ===Chinese===
-「枪给您，装的是打鸟的霰弹；好了，把枪往肩上一挎，咱们动身。」
+“枪给您，装的是打鸟的霰弹；好了，把枪往肩上一挎，咱们动身。”
 
 ### IX
 ===Original===
 The meeting-place was on the road leading to Chavigny. Here we found the keepers and some of the huntsmen, and within another ten minutes those who were missing had also joined us. Before five o’clock struck, our number was complete, and then we held a council of war to decide our further proceedings. It was finally arranged that we should first take up our position round the Three Oaks Covert at some considerable distance from it, and then gradually advance so as to form a cordon round it. Everything was to be done with the utmost silence, it being well known that wolves decamp on hearing the slightest noise. Each of us was ordered to look carefully along the path he followed, to make quite sure that the wolf had not left the covert. Meanwhile the field-keeper was holding Mocquet’s hounds in leash.
 
 ===Chinese===
-集合的地点在通往沙维尼（Chavigny）的那条路上。我们到了那里，看见看林人和几位猎手已先在；不出十分钟，缺席的人也都到齐了。五点钟敲响之前，人马齐备，于是我们召开了一次「军事会议」，商定下一步如何行事。最终议定：先在距三橡林相当远的地方各就各位，然后逐步推进，把它围成一个圈。一切行动都必须在最寂静中进行，因为众所周知，狼一听见些许动静便会逃遁。每人都奉命仔细察看自己所走的那条小径，确证那头狼不曾离开这片林子。与此同时，护林员正牵着莫凯的猎犬，勒紧了皮带。
+集合的地点在通往沙维尼（Chavigny）的那条路上。我们到了那里，看见看林人和几位猎手已先在；不出十分钟，缺席的人也都到齐了。五点钟敲响之前，人马齐备，于是我们召开了一次“军事会议”，商定下一步如何行事。最终议定：先在距三橡林相当远的地方各就各位，然后逐步推进，把它围成一个圈。一切行动都必须在最寂静中进行，因为众所周知，狼一听见些许动静便会逃遁。每人都奉命仔细察看自己所走的那条小径，确证那头狼不曾离开这片林子。与此同时，护林员正牵着莫凯的猎犬，勒紧了皮带。
 
 ===Original===
 One by one we took our stand facing the covert, on the spot to which our particular path had conducted us. As it happened, Mocquet and I found ourselves on the north side of the warren, which was parallel with the forest.
@@ -1548,7 +1548,7 @@ We took our stand, each in front of an oak tree, fifty paces apart from one anot
 “Halloa, Mocquet!” cried the keeper, “this wolf of yours must be an extra plucky one, Rocador and Tombelle refuse to tackle him.”
 
 ===Chinese===
-「喂，莫凯！」看林人喊道，「您这头狼怕是格外凶悍，罗卡多尔（Rocador）和通贝尔（Tombelle）都拒不肯招惹它。」
+“喂，莫凯！”看林人喊道，“您这头狼怕是格外凶悍，罗卡多尔（Rocador）和通贝尔（Tombelle）都拒不肯招惹它。”
 
 ===Original===
 But Mocquet was too wise to make any answer, for the sound of his voice would have warned the wolf that there were enemies in that direction.
@@ -1566,7 +1566,7 @@ The keeper went forward, still beating the trees, the two dogs after him cautiou
 All of a sudden there was a loud exclamation from the keeper, who called out, “I nearly trod on his tail! the wolf! the wolf! Look out, Mocquet, look out!”
 
 ===Chinese===
-猛然间，看林人高声惊呼起来，他大叫：「我差点踩到它的尾巴！狼！狼！当心，莫凯，当心！」
+猛然间，看林人高声惊呼起来，他大叫：“我差点踩到它的尾巴！狼！狼！当心，莫凯，当心！”
 
 ===Original===
 And at that moment something came rushing towards us, and the animal leapt out of the covert, passing between us like a flash of lightning. It was an enormous wolf, nearly white with age. Mocquet turned and sent two bullets after him; I saw them bound and rebound along the snow.
@@ -1578,7 +1578,7 @@ And at that moment something came rushing towards us, and the animal leapt out o
 “Shoot, shoot!” he called out to me.
 
 ===Chinese===
-「开枪，开枪！」他冲我喊。
+“开枪，开枪！”他冲我喊。
 
 ===Original===
 Only then did I bring my gun to the shoulder; I took aim, and fired; the wolf made a movement as if he wanted to bite his shoulder.
@@ -1590,7 +1590,7 @@ Only then did I bring my gun to the shoulder; I took aim, and fired; the wolf ma
 “We have him! we have him!” cried Mocquet, “the lad has hit his mark! Success to the innocent!”
 
 ===Chinese===
-「中了！中了！」莫凯高呼，「这孩子打中了！愿无辜者得胜！」
+“中了！中了！”莫凯高呼，“这孩子打中了！愿无辜者得胜！”
 
 ===Original===
 But the wolf ran on, making straight for Moynat and Mildet, the two best shots in the country round.
@@ -1620,25 +1620,25 @@ The keepers went into the forest after the wolf; we looked anxiously towards the
 “Well?” cried Mocquet interrogatively.
 
 ===Chinese===
-「怎么样？」莫凯探询地喊道。
+“怎么样？”莫凯探询地喊道。
 
 ===Original===
 “Bah!” answered Mildet, with an impatient movement of his arm, “he’s at Taille-Fontaine by this time.”
 
 ===Chinese===
-「呸！」米尔德不耐烦地一甩胳膊，答道，「这会儿它早到塔耶-丰丹（Taille-Fontaine）了。」
+“呸！”米尔德不耐烦地一甩胳膊，答道，“这会儿它早到塔耶-丰丹（Taille-Fontaine）了。”
 
 ===Original===
 “At Taille-Fontaine!” exclaimed Mocquet, completely taken aback. “What! the fools have gone and missed him, then!”
 
 ===Chinese===
-「到塔耶-丰丹了！」莫凯惊得目瞪口呆，「怎么！那两个蠢货竟失手了！」
+“到塔耶-丰丹了！”莫凯惊得目瞪口呆，“怎么！那两个蠢货竟失手了！”
 
 ===Original===
 “Well, what of that? you missed him yourself, did you not?”
 
 ===Chinese===
-「那又怎样？您自己不也失手了么？」
+“那又怎样？您自己不也失手了么？”
 
 ===Original===
 Mocquet shook his head.
@@ -1650,49 +1650,49 @@ Mocquet shook his head.
 “Well, well, there’s some devilry about this,” he said. “That I should miss him was surprising, but it was perhaps possible; but that Moynat should have shot twice and missed him is not possible, no, I say, no.”
 
 ===Chinese===
-「嘿，嘿，这里头有鬼，」他说，「我失了手，固然令人诧异，可也并非绝无可能；但穆瓦纳连开两枪竟都失了手，这便绝无可能，不，我说，绝无可能。」
+“嘿，嘿，这里头有鬼，”他说，“我失了手，固然令人诧异，可也并非绝无可能；但穆瓦纳连开两枪竟都失了手，这便绝无可能，不，我说，绝无可能。”
 
 ===Original===
 “Nevertheless, so it is, my good Mocquet.”
 
 ===Chinese===
-「可事实偏就是这样，我亲爱的莫凯。」
+“可事实偏就是这样，我亲爱的莫凯。”
 
 ===Original===
 “Besides, you, you hit him,” he said to me.
 
 ===Chinese===
-「再者，您，您打中了它，」他对我说。
+“再者，您，您打中了它，”他对我说。
 
 ===Original===
 “I!… are you sure?”
 
 ===Chinese===
-「我！……您当真？」
+“我！……您当真？”
 
 ===Original===
 “We others may well be ashamed to say it. But as sure as my name is Mocquet, you hit the wolf.”
 
 ===Chinese===
-「我们这些人，说出来着实羞煞。可我莫凯以性命作保，您打中了那头狼。」
+“我们这些人，说出来着实羞煞。可我莫凯以性命作保，您打中了那头狼。”
 
 ===Original===
 “Well, it’s easy to find out if I did hit him, there would be blood on the snow.—Come, Mocquet, let us run and see.” And suiting the action to the word, I set off running.
 
 ===Chinese===
-「这不难查明我究竟有没有打中它——雪地上该有血迹。——来吧，莫凯，咱们跑去瞧瞧。」我一面说一面已撒开腿跑了出去。
+“这不难查明我究竟有没有打中它——雪地上该有血迹。——来吧，莫凯，咱们跑去瞧瞧。”我一面说一面已撒开腿跑了出去。
 
 ===Original===
 “Stop, stop, do not run, whatever you do,” cried Mocquet, clenching his teeth and stamping. “We must go quietly, until we know better what we have to deal with.”
 
 ===Chinese===
-「站住，站住，千万别跑，」莫凯咬紧牙关、一顿足喊道，「我们必须悄悄地走，直到摸清我们面对的到底是什么为止。」
+“站住，站住，千万别跑，”莫凯咬紧牙关、一顿足喊道，“我们必须悄悄地走，直到摸清我们面对的到底是什么为止。”
 
 ===Original===
 “Well, we will go quietly, then; but at any rate, let us go!”
 
 ===Chinese===
-「好，那我们就悄悄地走；可无论如何，走吧！」
+“好，那我们就悄悄地走；可无论如何，走吧！”
 
 ===Original===
 Mocquet then began to follow the wolf’s track, step by step.
@@ -1704,31 +1704,31 @@ Mocquet then began to follow the wolf’s track, step by step.
 “There’s not much fear of losing it,” I said.
 
 ===Chinese===
-「这踪迹倒是不愁跟丢。」我说。
+“这踪迹倒是不愁跟丢。”我说。
 
 ===Original===
 “It’s plain enough.”
 
 ===Chinese===
-「够分明的了。」
+“够分明的了。”
 
 ===Original===
 “Yes, but that’s not what I am looking for.”
 
 ===Chinese===
-「是，可我找的不是这个。」
+“是，可我找的不是这个。”
 
 ===Original===
 “What are you looking for, then?”
 
 ===Chinese===
-「那您在找什么？」
+“那您在找什么？”
 
 ===Original===
 “You will know in a minute or two.”
 
 ===Chinese===
-「一会儿您便知道了。」
+“一会儿您便知道了。”
 
 ===Original===
 The other huntsmen had now joined us, and as they came along after us, the keeper related to them what had taken place. Meanwhile, Mocquet and I continued to follow the wolf’s footprints, which were deeply indented in the snow. At last we came to the spot where he had received my fire.
@@ -1740,25 +1740,25 @@ The other huntsmen had now joined us, and as they came along after us, the keepe
 “There, Mocquet,” I said to him, “you see I did miss him after all!”
 
 ===Chinese===
-「瞧，莫凯，」我对他说，「您瞧，我到底还是失了手！」
+“瞧，莫凯，”我对他说，“您瞧，我到底还是失了手！”
 
 ===Original===
 “How do you know that you missed him?”
 
 ===Chinese===
-「您怎么知道失了手？」
+“您怎么知道失了手？”
 
 ===Original===
 “Because there are no blood marks.”
 
 ===Chinese===
-「因为没有血迹。」
+“因为没有血迹。”
 
 ===Original===
 “Look for the mark of your bullet, then, in the snow.”
 
 ===Chinese===
-「那您就在雪地上找找您那颗弹丸的痕迹。」
+“那您就在雪地上找找您那颗弹丸的痕迹。”
 
 ===Original===
 I looked to see which way my bullet would have sped if it had not hit the wolf, and then went in that direction; but I tracked for more than a quarter of a mile to no purpose, so I thought I might as well go back to Mocquet. He beckoned to the keepers to approach, and then turning to me, said:—
@@ -1770,115 +1770,115 @@ I looked to see which way my bullet would have sped if it had not hit the wolf, 
 “Well, and the bullet?”
 
 ===Chinese===
-「怎么样，那颗弹丸呢？」
+“怎么样，那颗弹丸呢？”
 
 ===Original===
 “I cannot find it.”
 
 ===Chinese===
-「我找不到。」
+“我找不到。”
 
 ===Original===
 “I have been luckier than you, then, for I have found it.”
 
 ===Chinese===
-「那我可比您走运，因为我找到了。」
+“那我可比您走运，因为我找到了。”
 
 ===Original===
 “What, you found it?”
 
 ===Chinese===
-「怎么，您找到了？」
+“怎么，您找到了？”
 
 ===Original===
 “Right about and come behind me.”
 
 ===Chinese===
-「转身，跟到我身后去。」
+“转身，跟到我身后去。”
 
 ===Original===
 I did as I was told, and the huntsmen having come up, Mocquet pointed out a line to them beyond which they were not to pass. The keepers Mildet and Moynat now joined us. “Well?” said Mocquet to them in their turn.
 
 ===Chinese===
-我依言而行，猎手们也已赶上前来，莫凯给他们指了一道线，叫他们不得越过。看林人米尔德和穆瓦纳这时也来到我们这边。「怎么样？」莫凯轮到问他们。
+我依言而行，猎手们也已赶上前来，莫凯给他们指了一道线，叫他们不得越过。看林人米尔德和穆瓦纳这时也来到我们这边。“怎么样？”莫凯轮到问他们。
 
 ===Original===
 “Missed,” they both answered at once.
 
 ===Chinese===
-「失手了。」他们俩异口同声地答道。
+“失手了。”他们俩异口同声地答道。
 
 ===Original===
 “I saw you had missed him in the open, but when he had reached covert…?”
 
 ===Chinese===
-「在空旷处失手我看见了，可它窜进了林子之后呢……？」
+“在空旷处失手我看见了，可它窜进了林子之后呢……？”
 
 ===Original===
 “Missed him there too.”
 
 ===Chinese===
-「那儿也失手了。」
+“那儿也失手了。”
 
 ===Original===
 “Are you sure?”
 
 ===Chinese===
-「你们敢保？」
+“你们敢保？”
 
 ===Original===
 “Both the bullets have been found, each of them in the trunk of a tree.”
 
 ===Chinese===
-「两颗弹丸都寻到了，各自嵌在一棵树的树干里。」
+“两颗弹丸都寻到了，各自嵌在一棵树的树干里。”
 
 ===Original===
 “It is almost past belief,” said Vatrin.
 
 ===Chinese===
-「这简直难以置信。」瓦特兰说。
+“这简直难以置信。”瓦特兰说。
 
 ===Original===
 “Yes,” rejoined Mocquet, “it is almost past belief, but I have something to show you which is even more difficult to believe.”
 
 ===Chinese===
-「不错，」莫凯应道，「简直难以置信，不过我有一件东西要给你们看，那比这更难以置信。」
+“不错，”莫凯应道，“简直难以置信，不过我有一件东西要给你们看，那比这更难以置信。”
 
 ===Original===
 “Show it us, then.”
 
 ===Chinese===
-「那就拿出来给我们看看。」
+“那就拿出来给我们看看。”
 
 ===Original===
 “Look there, what do you see on the snow?”
 
 ===Chinese===
-「瞧那儿，你们在雪地上看见了什么？」
+“瞧那儿，你们在雪地上看见了什么？”
 
 ===Original===
 “The track of a wolf; what of that?”
 
 ===Chinese===
-「一头狼的足印；怎么了？」
+“一头狼的足印；怎么了？”
 
 ===Original===
 “And close to the mark of the right foot—there—what do you see?”
 
 ===Chinese===
-「再瞧右脚足印近旁——那儿——你们看见了什么？」
+“再瞧右脚足印近旁——那儿——你们看见了什么？”
 
 ===Original===
 “A little hole.”
 
 ===Chinese===
-「一个小洞。」
+“一个小洞。”
 
 ===Original===
 “Well, do you understand?”
 
 ===Chinese===
-「那么，你们可明白了？」
+“那么，你们可明白了？”
 
 ===Original===
 The keepers looked at each other in astonishment.
@@ -1890,19 +1890,19 @@ The keepers looked at each other in astonishment.
 “Do you understand now?” repeated Mocquet.
 
 ===Chinese===
-「你们现在可明白了？」莫凯又问一遍。
+“你们现在可明白了？”莫凯又问一遍。
 
 ===Original===
 “The thing’s impossible!” exclaimed the keepers.
 
 ===Chinese===
-「这绝不可能！」看林人们叫起来。
+“这绝不可能！”看林人们叫起来。
 
 ===Original===
 “Nevertheless it is so, and I will prove it to you.”
 
 ===Chinese===
-「可事实偏就是如此，我这就证明给你们看。」
+“可事实偏就是如此，我这就证明给你们看。”
 
 ===Original===
 And so saying, Mocquet plunged his hand into the snow, felt about a moment or two, and then, with a cry of triumph, pulled out a flattened bullet.
@@ -1914,109 +1914,109 @@ And so saying, Mocquet plunged his hand into the snow, felt about a moment or tw
 “Why, that’s my bullet,” I said.
 
 ===Chinese===
-「咦，这是我那颗弹丸啊。」我说。
+“咦，这是我那颗弹丸啊。”我说。
 
 ===Original===
 “You recognise it, then?”
 
 ===Chinese===
-「您认得它？」
+“您认得它？”
 
 ===Original===
 “Of course I do, you marked it for me.”
 
 ===Chinese===
-「那当然，您替我划过记号。」
+“那当然，您替我划过记号。”
 
 ===Original===
 “And what mark did I put on it?”
 
 ===Chinese===
-「我划的是什么记号？」
+“我划的是什么记号？”
 
 ===Original===
 “A cross.”
 
 ===Chinese===
-「一个十字。」
+“一个十字。”
 
 ===Original===
 “You see, sirs,” said Mocquet.
 
 ===Chinese===
-「诸位瞧见了吧。」莫凯说。
+“诸位瞧见了吧。”莫凯说。
 
 ===Original===
 “Yes, but explain how this happened.”
 
 ===Chinese===
-「是瞧见了，可你得解释这是怎么回事。」
+“是瞧见了，可你得解释这是怎么回事。”
 
 ===Original===
 “This is it; he could turn aside the ordinary bullets, but he had no power over the youngster’s, which was marked with a cross; it hit him in the shoulder, I saw him make a movement as if to try and bite himself.”
 
 ===Chinese===
-「事情是这样的：他可以拨开寻常的弹丸，可对这个孩子那颗——上面划着十字——他却无能为力；它打中了他的肩膀，我亲眼看见他做了一个仿佛要回头咬自己的动作。」
+“事情是这样的：他可以拨开寻常的弹丸，可对这个孩子那颗——上面划着十字——他却无能为力；它打中了他的肩膀，我亲眼看见他做了一个仿佛要回头咬自己的动作。”
 
 ===Original===
 “But,” I broke in, astonished at the silence and amazement which had fallen on the keepers, “if my bullet hit him in the shoulder, why did it not kill him?”
 
 ===Chinese===
-「可是，」我打断道，对看林人们骤然降临的沉默与惊愕大为不解，「既然我的弹丸打中了他的肩膀，为什么没有把他打死？」
+“可是，”我打断道，对看林人们骤然降临的沉默与惊愕大为不解，“既然我的弹丸打中了他的肩膀，为什么没有把他打死？”
 
 ===Original===
 “Because it was made neither of gold nor of silver, my dear boy; and because no bullets but those that are made of gold or silver can pierce the skin of the devil, or kill those who have made a compact with him.”
 
 ===Chinese===
-「因为那颗弹丸既不是金子做的，也不是银子做的，我亲爱的孩子；而能刺穿魔鬼皮肉、能杀死那些与魔鬼订过契约之人的弹丸，唯有金子或银子做成的那一种。」
+“因为那颗弹丸既不是金子做的，也不是银子做的，我亲爱的孩子；而能刺穿魔鬼皮肉、能杀死那些与魔鬼订过契约之人的弹丸，唯有金子或银子做成的那一种。”
 
 ===Original===
 “But, Mocquet,” said the keepers, shuddering, “do you really think…?”
 
 ===Chinese===
-「可是，莫凯，」看林人们打着寒颤说，「您当真以为……？」
+“可是，莫凯，”看林人们打着寒颤说，“您当真以为……？”
 
 ===Original===
 “Think? Yes, I do! I could swear that we have had to do this morning with Thibault, the sabot-maker’s wolf.”
 
 ===Chinese===
-「以为？是的，我当真以为！我可以起誓，今天早晨我们打交道的，正是木屐匠蒂博的那头狼。」
+“以为？是的，我当真以为！我可以起誓，今天早晨我们打交道的，正是木屐匠蒂博的那头狼。”
 
 ===Original===
 The huntsman and keepers looked at one another; two or three of them made the sign of the cross; and they all appeared to share Mocquet’s opinion, and to know quite well what he meant by Thibault’s wolf. I, alone, knew nothing about it, and therefore asked impatiently, “What is this wolf, and who is this Thibault, the sabot-maker?”
 
 ===Chinese===
-猎手和看林人们彼此对视；其中有两三个人画了个十字；他们似乎都赞同莫凯的看法，也显然完全明白他所说的「蒂博的狼」指的是什么。唯独我对此一无所知，于是不耐烦地问：「这头狼是怎么回事？那个木屐匠蒂博又是何许人也？」
+猎手和看林人们彼此对视；其中有两三个人画了个十字；他们似乎都赞同莫凯的看法，也显然完全明白他所说的“蒂博的狼”指的是什么。唯独我对此一无所知，于是不耐烦地问：“这头狼是怎么回事？那个木屐匠蒂博又是何许人也？”
 
 ===Original===
 Mocquet hesitated before replying, then, “Ah! to be sure!” he exclaimed, “the General told me that I might let you know about it when you were fifteen. You are that age now, are you not?”
 
 ===Chinese===
-莫凯迟疑了一下才答话，随后，「啊！对了！」他叫起来，「将军曾吩咐过我，等您满了十五岁，便可以把这事告诉您。您如今正好这个年纪，是吧？」
+莫凯迟疑了一下才答话，随后，“啊！对了！”他叫起来，“将军曾吩咐过我，等您满了十五岁，便可以把这事告诉您。您如今正好这个年纪，是吧？”
 
 ===Original===
 “I am sixteen,” I replied with some pride.
 
 ===Chinese===
-「我十六了。」我带着几分骄傲答道。
+“我十六了。”我带着几分骄傲答道。
 
 ===Original===
 “Well, then, my dear Monsieur Alexandre, Thibault, the sabot-maker’s wolf, is the devil. You were asking me last night for a tale, were you not?”
 
 ===Chinese===
-「那么，我亲爱的亚历山大先生，木屐匠蒂博的那头狼，便是魔鬼。您昨儿夜里不是央我讲个故事么？」
+“那么，我亲爱的亚历山大先生，木屐匠蒂博的那头狼，便是魔鬼。您昨儿夜里不是央我讲个故事么？”
 
 ===Original===
 “Yes.”
 
 ===Chinese===
-「是的。」
+“是的。”
 
 ===Original===
 “Come back home with me this morning, then, and I will tell you a tale, and a fine one too.”
 
 ===Chinese===
-「那么，今早随我回家去，我给您讲一个故事，一个顶精彩的故事。」
+“那么，今早随我回家去，我给您讲一个故事，一个顶精彩的故事。”
 
 ===Original===
 The keepers and huntsmen shook hands with one another in silence and separated, each going his own way; I went back with Mocquet, who then told me the tale which you shall now hear.
@@ -2034,7 +2034,7 @@ Perhaps you will ask me why, having heard it so long ago, I have not told it bef
 I say my tale; I ought perhaps to call it Mocquet’s tale—but, upon my word! when you have been sitting on an egg for thirty-eight years, you may be excused for coming to believe at last that you’ve laid it yourself!
 
 ===Chinese===
-我说「我的故事」；也许我该称它作「莫凯的故事」——可是，凭良心说！当您在一颗蛋上头孵了三十八年，您到头来竟会相信自己把它生下来，这也是情有可原的！
+我说“我的故事”；也许我该称它作“莫凯的故事”——可是，凭良心说！当您在一颗蛋上头孵了三十八年，您到头来竟会相信自己把它生下来，这也是情有可原的！
 
 ## I The Grand Master of His Highness’ Wolf Hounds / I 殿下狼犬总管
 
@@ -2174,7 +2174,7 @@ The Baron was about to express his willingness to agree to this proposal when he
 “Let me have Matador and Jupiter, and then we shall see.” Matador and Jupiter were the finest among the hounds belonging to the Lord of Vez. And indeed, Engoulevent had not gone a hundred paces with them through the thicket, before, by the lashing of their tails, and their repeated yelping, he knew that they were on the right scent. In another minute or two a magnificent ten-tined stag came into view. Marcotte cried Tally-ho, sounded his horn, and the hunt began, to the great satisfaction of the Lord of Vez, who, although regretting the black wolf, was willing to make the best of a fine buck in its stead. The hunt had lasted two hours, and the quarry still held on. It had first led its pursuers from the little wood of Haramont to the Chemin du Pendu, and thence straight to the back of Oigny, and it still showed no sign of fatigue; for it was not one of those poor animals of the flat country who get their tails pulled by every wretched terrier.
 
 ===Chinese===
-“把斗牛士（Matador）和朱庇特（Jupiter）给我，咱们便见分晓。”斗牛士和朱庇特，是韦兹领主那一群猎犬里最出色的两条。果然，昂古勒旺牵着它们在矮树林里还没走上百步，凭它们那不住甩动的尾巴和一声紧似一声的吠叫，他便知道嗅迹已上了正路。不出一两分钟，一头壮美的十杈雄鹿便现出身来。马尔科特一声“发现猎物”的吆喝，又吹响号角，围猎就此开场——韦兹领主好不称心，他虽惋惜那头黑狼，却也乐得拿一头顶刮的雄鹿来将就。这场围猎持续了整整两个钟头，猎物仍在苦苦支撑。它先把追兵从阿拉蒙（Haramont）那片小树林引到“吊死人路”（Chemin du Pendu），又从那里径直奔到瓦尼（Oigny）的背后，却依然不见半点疲乏的迹象；因为它可不是平原上那种任什么蹩脚小犬都能扯住尾巴的可怜畜生。
+“把斗牛士（Matador）和朱庇特（Jupiter）给我，咱们便见分晓。”斗牛士和朱庇特，是韦兹领主那一群猎犬里最出色的两条。果然，昂古勒旺牵着它们在矮树林里还没走上百步，凭它们那不住甩动的尾巴和一声紧似一声的吠叫，他便知道嗅迹已上了正路。不出一两分钟，一头壮美的十杈雄鹿便现出身来。马尔科特一声“发现猎物”的吆喝，又吹响号角，围猎就此开场——韦兹领主好不称心，他虽惋惜那头黑狼，却也乐得拿一头顶呱呱的雄鹿来将就。这场围猎持续了整整两个钟头，猎物仍在苦苦支撑。它先把追兵从阿拉蒙（Haramont）那片小树林引到“吊死人路”（Chemin du Pendu），又从那里径直奔到瓦尼（Oigny）的背后，却依然不见半点疲乏的迹象；因为它可不是平原上那种任什么蹩脚小犬都能扯住尾巴的可怜畜生。
 
 ===Original===
 As it neared the low grounds of Bourg-fontaine, however, it evidently decided that it was being run rather hard, for it gave up the bolder measures which had hitherto enabled it to keep ahead, and began to double.
@@ -2266,7 +2266,7 @@ But as Providence took care not to make any answer to these *apostrophés*, and 
 As he had leave to establish himself in whatever part of the forest he liked best, Thibault chose the spot near the osier-beds, where the roads crossed, one of the most beautiful parts of the woods, less than a mile from Oigny and about three times that distance from Villers-Cotterets. The shoemaker put up his workshop, built partly of old planks given him by M. Panisis, who had been having a sale in the neighbourhood, and partly of the branches which the steward gave him leave to cut in the forest.
 
 ===Chinese===
-然而老天爷对这些 *apostrophés*（呼告之词）一向不肯作答；蒂博也渐渐发觉，跳舞、抡短棍、掷野猪矛，只会徒然累乏了筋骨，却带不来半点实在的好处。于是他重新把心思转向了那门古老的行当——纵然卑微，心想：这门手艺既养活了父亲，也就能养活儿子。蒂博便去取回了工具；随后工具在手，便去求奥尔良公爵路易·菲利普殿下的管家恩准，许他在林子里搭一间小屋，好操持他的营生。这事他办得毫不费力，因为那位管家凭经验深知自己的主人为人心善，每年施与穷人的款项多达二十四万法郎；他因而笃信，一个肯如此慷慨解囊的人，断不会不肯让一个诚实的匠人——一个只想安安分分做活的人——占用三四十英尺见方的一块地皮。
+然而老天爷对这些呼告之词（*apostrophés*）一向不肯作答；蒂博也渐渐发觉，跳舞、抡短棍、掷野猪矛，只会徒然累乏了筋骨，却带不来半点实在的好处。于是他重新把心思转向了那门古老的行当——纵然卑微，心想：这门手艺既养活了父亲，也就能养活儿子。蒂博便去取回了工具；随后工具在手，便去求奥尔良公爵路易·菲利普殿下的管家恩准，许他在林子里搭一间小屋，好操持他的营生。这事他办得毫不费力，因为那位管家凭经验深知自己的主人为人心善，每年施与穷人的款项多达二十四万法郎；他因而笃信，一个肯如此慷慨解囊的人，断不会不肯让一个诚实的匠人——一个只想安安分分做活的人——占用三四十英尺见方的一块地皮。
 
 既然准他在林子里任择一处最中意的地方安身，蒂博便挑中了柳条丛附近、几条路交汇的那块地——那是整片林子里最美的一隅，离瓦尼不到一英里，离维莱-科特雷大约是这个距离的三倍。鞋匠搭起了他的工棚，材料一部分是帕尼齐先生（M. Panisis）给他的旧木板——那位先生恰在邻近办一场拍卖——另一部分则是管家准他从林子里砍来的树枝。
 
@@ -2306,7 +2306,7 @@ There was nothing therefore very surprising to him in the sight of the buck, yet
 “Saint Sabot!” he exclaimed—I should explain, that the festival of Saint Sabot is the wooden-shoe fête—“Saint Sabot! but that is a dainty morsel and would taste as fine, I warrant, as the chamois I ate at Vienne once at the grand banquet of the Jolly Shoemakers of Dauphiné. Lucky folk who can dine on the like every day. I tasted such once, it is now nearly four years ago, and my mouth waters now when I think of it. Oh! these lords! these lords! with their fresh meats and their old wines at every meal, while I have to be satisfied with potatoes to eat and water to drink from one week’s end to the other; and it is a chance if even on Sunday, I can feast myself with a lump of rusty bacon and an old cabbage, and a glass of *pignolet* fit to make my old goat stand on her head.”
 
 ===Chinese===
-“木鞋圣徒保佑！”他叫出声来——我得说明一句，木鞋圣徒节（the festival of Saint Sabot）便是木鞋匠人的守护节日——“木鞋圣徒保佑！这可真是块肥嫩的好肉，吃进嘴里保管跟我那回在维埃纳（Vienne）多菲内（Dauphiné）快活鞋匠公会的那场大宴上吃到的岩羚羊肉一般鲜美。那些有福之人，天天都能吃上这样的好东西。我也曾尝过一回那样的滋味，至今快有四年了，如今一想起来嘴里还直淌口水。噢！这些老爷！这些老爷！顿顿吃的是鲜肉，喝的是陈酿，我却只能从这礼拜末熬到下礼拜末，啃土豆、喝清水；就算是礼拜天，能啃上一块生了霉的咸肉、一颗老白菜，再灌上一杯酸得能让我那头老母羊拿大顶的 *pignolet* 粗酒，便得算是撞了大运了。”
+“木鞋圣徒保佑！”他叫出声来——我得说明一句，木鞋圣徒节（the festival of Saint Sabot）便是木鞋匠人的守护节日——“木鞋圣徒保佑！这可真是块肥嫩的好肉，吃进嘴里保管跟我那回在维埃纳（Vienne）多菲内（Dauphiné）快活鞋匠公会的那场大宴上吃到的岩羚羊肉一般鲜美。那些有福之人，天天都能吃上这样的好东西。我也曾尝过一回那样的滋味，至今快有四年了，如今一想起来嘴里还直淌口水。噢！这些老爷！这些老爷！顿顿吃的是鲜肉，喝的是陈酿，我却只能从这礼拜末熬到下礼拜末，啃土豆、喝清水；就算是礼拜天，能啃上一块生了霉的咸肉、一颗老白菜，再灌上一杯酸得能让我那头老母羊拿大顶的皮尼奥粗酒（*pignolet*），便得算是撞了大运了。”
 
 ===Original===
 It need scarcely be said, that as soon as Thibault began this monologue, the buck had turned and disappeared. Thibault had finished rounding his periods, and had just declaimed his peroration, when he heard himself roughly accosted in forcible terms:
@@ -2558,7 +2558,7 @@ At that moment he heard the dogs so near him, that he deemed it would be imprude
 ===Chinese===
 蒂博这双料的亵渎之辞刚一出口，那头雄鹿竟又折了回来，第四次擦着他身边经过，一闪身便钻进了灌木丛里，来得之快、之突兀，蒂博连举起野猪矛的工夫都没有。
 
-这时他听得猎犬的吠声已近在咫尺，心知再追下去未免太过冒失。他四下一望，瞧见一棵枝叶浓密的橡树，便把野猪矛往灌木丛里一丢，手脚并用攀上树干，藏到浓荫里去了。他有理由料定——而且理由十足——那鹿既然又跑到前头去了，围猎的人马不过循着它的踪迹从树下载过而已。那些猎犬尽管被猎物绕得团团转，却始终没丢了气味，眼下自然更不会丢。蒂博在枝桠间落座不过五分钟光景，先是猎犬们进了视野，继而是男爵——他虽已五十有五，冲在前头的劲头却像个二十岁的小伙子。还得补上一句：韦兹领主此刻那一腔怒火，我们就不必费笔墨去形容了。
+这时他听得猎犬的吠声已近在咫尺，心知再追下去未免太过冒失。他四下一望，瞧见一棵枝叶浓密的橡树，便把野猪矛往灌木丛里一丢，手脚并用攀上树干，藏到浓荫里去了。他有理由料定——而且理由十足——那鹿既然又跑到前头去了，围猎的人马不过循着它的踪迹从树下经过而已。那些猎犬尽管被猎物绕得团团转，却始终没丢了气味，眼下自然更不会丢。蒂博在枝桠间落座不过五分钟光景，先是猎犬们进了视野，继而是男爵——他虽已五十有五，冲在前头的劲头却像个二十岁的小伙子。还得补上一句：韦兹领主此刻那一腔怒火，我们就不必费笔墨去形容了。
 
 ===Original===
 To lose four hours over a wretched deer and still to be running behind it! Such a thing had never happened to him before.
@@ -2590,7 +2590,7 @@ Then Engoulevent, who had set his heart on a view-halloo being sounded for the a
 “Ten thousand devils!” he thundered.
 
 ===Chinese===
-蓦地，正当那一群猎犬齐声合吠、越叫越叫男爵听得受用，正从蒂博所栖身的那棵树下经过时，整群狗忽然齐刷刷地站住了脚，每一条狗的舌头都像中了定身法似的一下子哑了。马尔科特（Marcotte）奉主人之命下马去查看能不能寻见鹿的踪迹，几名管犬役夫也奔了过来，他们和马尔科特四处张望，却什么也没找着。
+蓦地，正当那一群猎犬齐声合吠、那叫声越发叫男爵听得受用，正从蒂博所栖身的那棵树下经过时，整群狗忽然齐刷刷地站住了脚，每一条狗的舌头都像中了定身法似的一下子哑了。马尔科特（Marcotte）奉主人之命下马去查看能不能寻见鹿的踪迹，几名管犬役夫也奔了过来，他们和马尔科特四处张望，却什么也没找着。
 
 这时，一心盼着能为自己所追踪到的那头畜生吹响一见猎物的号角的昂古勒旺（Engoulevent），也凑到众人一堆，跟着搜寻起来。众人正搜的搜、喊的喊、想法子哄狗起来，忽然之间，压过所有人声的，如同一阵暴风骤雨般，响起了男爵的嗓门。
 
@@ -2864,7 +2864,7 @@ But, as he looked without speaking, and all the while the blows were still falli
 ===Chinese===
 可他只管看着不说话，那一鞭一鞭却还在不停落下，少女便又喊了起来，声音与神气越发恳切。
 “求您开恩吧，看在上天的份上，老爷！叫您的仆人们放了这个苦命人吧，他这叫声句句扎在我心上。”
-“一万个小鬼！”那位猎狼大将（the Grand Master）叫道，“我那漂亮的小丫头，你倒对那边那个无赖上心得很哪。他是你哥哥？”
+“一万个小鬼！”那位狼犬总管（the Grand Master）叫道，“我那漂亮的小丫头，你倒对那边那个无赖上心得很哪。他是你哥哥？”
 “不是，老爷。”
 “是你表兄？”
 “不是，老爷。”
@@ -3067,14 +3067,14 @@ Thibault made a movement, which Agnelette either did not, or pretended not to se
 “But do you think your husband,” said Thibault, “would be willing that you should love your grandmother more than you loved him? and do you not think he might be jealous at seeing you lavish so much tenderness upon her?”
 
 ===Chinese===
-“没错，”她重复道，“一个丈夫。外祖母年迈体弱，要是有个情郎，便会叫我分心，把如今侍奉她的那些心力分去太多；可一个丈夫呢，倘若我能寻着一个好小伙子愿意娶我——一个丈夫便能帮我一道照料她的晚年，与我分担上帝加在我肩头的那桩差事，好叫她老人家在风烛残年里过得舒坦、过得安乐。”
-“可是你想，”蒂博说道，“你的丈夫会乐意你爱外祖母胜过爱他么？你就不怕他瞧着你把那般多的柔情都倾在她身上，心里要犯醋意？”
+“没错，”她重复道，“一个丈夫。祖母年迈体弱，要是有个情郎，便会叫我分心，把如今侍奉她的那些心力分去太多；可一个丈夫呢，倘若我能寻着一个好小伙子愿意娶我——一个丈夫便能帮我一道照料她的晚年，与我分担上帝加在我肩头的那桩差事，好叫她老人家在风烛残年里过得舒坦、过得安乐。”
+“可是你想，”蒂博说道，“你的丈夫会乐意你爱祖母胜过爱他么？你就不怕他瞧着你把那般多的柔情都倾在她身上，心里要犯醋意？”
 
 ===Original===
 “Oh,” replied Agnelette, with an adorable smile, “there is no fear of that, for I will manage so as to let him have such a large share of my love and attention that he will have no cause to complain; the kinder and the more patient he is for the dear old thing, the more I shall devote myself to him, the harder shall I work that there may be nothing wanting to our little household. You see me looking small and delicate, and you doubt that I should have strength for this; but I have plenty of spirit and energy for work, and then, when the heart gives consent, one can work day and night without fatigue. Oh! how I should love the man who loved my grandmother! I promise you, that she, and my husband, and I, we should be three happy folks together.”
 
 ===Chinese===
-“噢，”阿涅莱特带着一个可爱极了的微笑答道，“这倒不必担忧，因为我会安排得当，叫他分得的那份情意与照拂足够大，大到他没有半点怨言的由头；他待我那可怜的老人家越是和善、越是耐烦，我便越发一心一意地待他，越发拼命操持，好叫咱们那个小家里什么都不缺。您瞧我个头小小的、身子单薄，便疑心我没这份力气；可我做工的心气和精神头足得很呢，再者说，只要心里头愿意，一个人便是日以继夜地干活也不知疲倦的。噢！谁要是爱我的外祖母，我便会怎样地爱他呀！我敢跟您打保票，她老人家，还有我丈夫，还有我，我们三个凑在一处，定是三个有福气的人。”
+“噢，”阿涅莱特带着一个可爱极了的微笑答道，“这倒不必担忧，因为我会安排得当，叫他分得的那份情意与照拂足够大，大到他没有半点怨言的由头；他待我那可怜的老人家越是和善、越是耐烦，我便越发一心一意地待他，越发拼命操持，好叫咱们那个小家里什么都不缺。您瞧我个头小小的、身子单薄，便疑心我没这份力气；可我做工的心气和精神头足得很呢，再者说，只要心里头愿意，一个人便是日以继夜地干活也不知疲倦的。噢！谁要是爱我的祖母，我便会怎样地爱他呀！我敢跟您打保票，她老人家，还有我丈夫，还有我，我们三个凑在一处，定是三个有福气的人。”
 
 ===Original===
 “You mean that you would be three very poor folks together, Agnelette!”
@@ -3082,7 +3082,7 @@ Thibault made a movement, which Agnelette either did not, or pretended not to se
 
 ===Chinese===
 “你是说你们三个凑在一处，定是三个穷光蛋吧，阿涅莱特！”
-“难道您以为，富人们的情爱与友谊，便比穷人们的多值半个子儿吗？有些时候，蒂博先生，我正爱着外祖母、依偎着她，她便把我搂到膝上，用她那双可怜的、虚弱的、颤抖着的胳膊把我紧紧一抱，把她那张亲爱的、满是皱纹的老脸贴在我的脸上，我觉得自己的脸蛋儿被她洒下的慈爱泪水打湿了，我便也哭了起来——我跟您说，蒂博先生，我流的那泪又软又甜，天底下无论哪个女人或姑娘，便是王后也好公主也罢，我敢说，便是在她最快活的日子里，也断未曾尝过我这般实实在在的欢喜。然而，方圆几百里之内，再没有谁比我们祖孙俩更一贫如洗的了。”
+“难道您以为，富人们的情爱与友谊，便比穷人们的多值半个子儿吗？有些时候，蒂博先生，我正爱着祖母、依偎着她，她便把我搂到膝上，用她那双可怜的、虚弱的、颤抖着的胳膊把我紧紧一抱，把她那张亲爱的、满是皱纹的老脸贴在我的脸上，我觉得自己的脸蛋儿被她洒下的慈爱泪水打湿了，我便也哭了起来——我跟您说，蒂博先生，我流的那泪又软又甜，天底下无论哪个女人或姑娘，便是王后也好公主也罢，我敢说，便是在她最快活的日子里，也断未曾尝过我这般实实在在的欢喜。然而，方圆几百里之内，再没有谁比我们祖孙俩更一贫如洗的了。”
 
 ===Original===
 Thibault listened to what Agnelette was saying without answering; his mind was occupied with many thoughts, such thoughts as are indulged in by the ambitious; but his dreams of ambition were disturbed at moments by a passing sensation of depression and disillusionment.
@@ -3110,7 +3110,7 @@ Thibault took hold of her hand.
 “Never mind, I want you just to take a little oath, something of this kind, for instance; Monsieur Thibault, I swear that I will never love anyone but you.”
 
 ===Chinese===
-“肯的，”她说，“只要这件事对外祖母有好处。”
+“肯的，”她说，“只要这件事对祖母有好处。”
 蒂博握住了她的手。
 “那么，阿涅莱特，”他说，“咱们这件事回头再细谈，好孩子，越快越好。”
 “您什么时候愿意都成，蒂博先生。”
@@ -3128,7 +3128,7 @@ But Agnelette gently disengaged herself.
 “何必要立誓呢？一个正经姑娘的一句允诺，对一个正经汉子来说，便该是足够了的。”
 “那咱们什么时候办喜事呢，阿涅莱特？”蒂博一边说着，一边便想伸手去揽她的腰。
 可阿涅莱特轻轻地挣开了身子。
-“去看望我外祖母吧，”她说，“这件事由她老人家做主定夺；今儿晚上您就先帮我顶这一捆石楠花上路，便算尽了心了，时候不早啦，从这儿到普雷西亚蒙可还有足足三英里地呢。”
+“去看望我祖母吧，”她说，“这件事由她老人家做主定夺；今儿晚上您就先帮我顶这一捆石楠花上路，便算尽了心了，时候不早啦，从这儿到普雷西亚蒙可还有足足三英里地呢。”
 
 ===Original===
 So Thibault helped her as desired, and then accompanied her on her way home as far as the Forest-fence of Billemont, that is until they came in sight of the village steeple. Before parting, he so begged of pretty Agnelette to give him one kiss as an earnest of his future happiness, that at last she consented, and then, far more agitated by this one kiss than she had been by the Baron’s double embrace, Agnelette hastened on her way, in spite of the load which she was carrying on her head, and which seemed far too heavy for so slender and delicate a creature.
@@ -3200,7 +3200,7 @@ These fruitless efforts were accompanied by a terrible turmoil in poor Thibault�
 Thibault had such convincing and excellent reasons ready to hand, that he quite made up his mind to keep the buck, come whence it might, and even went so far as to decide that the money he received for it should be devoted to buying a wedding dress for his betrothed. For, strange to say, by some freak of memory, his thoughts would keep returning towards Agnelette; and he seemed to see her clad in a long white dress with a crown of white lilies on her head and a long veil. If, he said to himself, he could have such a charming guardian angel in his house, no devil, however strong and cunning he might be, would ever dare to cross the threshold. “So,” he went on, “there is always that remedy at hand, and if my lord Satan begins to be too troublesome, I shall be off to the grandmother to ask for Agnelette; I shall marry her, and if I cannot remember my prayers or am unable to make the sign of the cross, there will be a dear pretty little woman, who has had no traffic with Satan, who will do all that sort of thing for me.”
 
 ===Chinese===
-蒂博手里攥着这样一些又管用又漂亮的好理由，便铁了心要留下这头鹿——管它是从哪儿来的——甚至拿定了主意：卖鹿所得的钱，要拿去给他的未婚妻添置一身嫁衣。因为说来也怪，不知是记忆出了什么岔子，他的心思总是一再飘回到阿涅莱特（Agnelette）身上；他仿佛看见她身着一袭长长的白裙，头戴白百合花冠，披着长长的面纱。他心想，若是家里能有这样一位可爱的守护天使，那么不论魔鬼有多强、多狡猾，也绝不敢跨过他家门槛一步。“这么着，”他接着盘算，“这条退路到底是在手边的，万一撒旦老爷闹得太凶，我便去找那外祖母，讨阿涅莱特做媳妇；我娶了她，就算我念不出祷告、画不成十字，有这样一个不曾与撒旦打过交道的可亲可爱的小女人，这些事她自会替我做。”
+蒂博手里攥着这样一些又管用又漂亮的好理由，便铁了心要留下这头鹿——管它是从哪儿来的——甚至拿定了主意：卖鹿所得的钱，要拿去给他的未婚妻添置一身嫁衣。因为说来也怪，不知是记忆出了什么岔子，他的心思总是一再飘回到阿涅莱特（Agnelette）身上；他仿佛看见她身着一袭长长的白裙，头戴白百合花冠，披着长长的面纱。他心想，若是家里能有这样一位可爱的守护天使，那么不论魔鬼有多强、多狡猾，也绝不敢跨过他家门槛一步。“这么着，”他接着盘算，“这条退路到底是在手边的，万一撒旦老爷闹得太凶，我便去找那祖母，讨阿涅莱特做媳妇；我娶了她，就算我念不出祷告、画不成十字，有这样一个不曾与撒旦打过交道的可亲可爱的小女人，这些事她自会替我做。”
 
 ===Original===
 Having more or less reassured himself with the idea of this compromise, Thibault, in order that the buck should not run down in value, and might be as fine an animal as possible to offer to the holy ladies, to whom he calculated to sell it, went and filled the rack with fodder and looked to see that the litter was soft and thick enough for the buck to rest fully at its ease. The remainder of the night passed without further incident, and without even a bad dream.
@@ -3598,7 +3598,7 @@ Thibault broke into a laugh: “If that is all you require, Master Wolf, I accep
 
 蒂博倒退一步，失声惊呼起来。
 
-“噢！不必惊慌！我可不会像我所认识的一位犹太人那样，向他的债主讨一磅肉。”
+“噢！不必惊慌！我可不会像我所认识的一位犹太人那样，向他的债务人讨一磅肉。”
 
 “那你向我要的是什么呢？”
 
@@ -3654,7 +3654,7 @@ And Thibault began humming a song, trying to drown his thoughts, but his voice f
 He had only just begun, however, to shape his wooden shoe, when, some distance off, from the direction of Baisemont, he again heard the baying of the hounds, and the notes of the Baron’s horn. Thibault left off working to listen to these various sounds.
 
 ===Chinese===
-起先他还道这整件事不过是场梦，可一低头，却见右手中指上套着那枚魔鬼的戒指；他把它褪下来，细细端详。只见戒指内侧刻着一个花押，凑近了细看，认出是由两个字母拼成的——T. 与 S.
+起先他还道这整件事不过是场梦，可一低头，却见右手无名指上套着那枚魔鬼的戒指；他把它褪下来，细细端详。只见戒指内侧刻着一个花押，凑近了细看，认出是由两个字母拼成的——T. 与 S.
 
 “啊！”他冷汗直冒地叫道，“蒂博（Thibault）与撒旦（Satan），立约双方的姓氏缩写。这下我可倒了大霉啦！不过，人既已把自己交给了魔鬼，便不得不交得彻彻底底、毫无保留。”
 
@@ -3670,7 +3670,7 @@ He had only just begun, however, to shape his wooden shoe, when, some distance o
 “I shall have plenty of hairs left to lose,” he continued. “Why bother about one! And, besides, it will be an opportunity for seeing whether my friend the devil has been playing false with me or not. Very well then, I wish a serious accident to befall the Baron, and as for that good-for-nothing of a Marcotte, who laid on to me so roughly yesterday, it is only fair that something as bad again should happen to him.”
 
 ===Chinese===
-“哈，我的好老爷，你爱追你的狼追多久便追多久吧；可我告诉你，这一只的爪子，你休想钉到你城堡门楣上去当战利品。我这人可真是走了大运！我眼下几乎跟个魔法师差不多了，你只管策马往前赶，一点儿风声也没察觉，我这位好挥鞭子的好汉——我只消一句话，一道咒语便落到你头上，叫你吃不了兜着走，好生替我出了这口恶气。”正想到这里，蒂博忽然顿了一顿。
+“哈，我的好老爷，你爱追你的狼追多久便追多久吧；可我告诉你，这一只的爪子，你休想钉到你城堡门楣上去当战利品。我这人可真是走了大运！我眼下几乎跟个魔法师差不多了，你只管策马往前赶，一点儿风声也没察觉，我这位爱赏人鞭子的好汉——我只消一句话，一道咒语便落到你头上，叫你吃不了兜着走，好生替我出了这口恶气。”正想到这里，蒂博忽然顿了一顿。
 
 “再说，”他接着想道，“我怎就不该向这该死的男爵和马尔科特（Marcotte）师傅报仇雪恨呢？呸！不过押上一根头发罢了，这一口恶气我尽可以痛痛快快地出了。”蒂博一边说，一边把手指插进那一头浓密、丝一般柔滑、如狮鬃般披满头颅的头发里。
 
@@ -3694,7 +3694,7 @@ But at that moment, not more than a hundred paces behind him, the whole pack of 
 
 蒂博把猎犬引上歧路的那点子计谋居然奏了效，只要那头雄鹿还藏身在树丛里，一切便都顺顺当当；可它在马罗勒（Marolle）附近折了个弯，穿过荒原时，竟打男爵跟前不出十步的地方跑了过去。男爵起初还道那畜生是听得猎犬吠声受了惊，正想找个地方藏身。
 
-可就在那一刻，他身后不出一百步的地方，整群猎犬冒了出来——四十条狗，跑着、吠着、嚷着、叫着，有的嗓音低沉如大教堂的钟鸣，有的鼓荡如铜锣轰响，又有的扯着假声高亢，像走了调的 clarinet（单簧管）——一条条都在拼命扯开嗓子叫，那股子又急又欢的劲头，仿佛这辈子还没追过别的畜生的气味似的。
+可就在那一刻，他身后不出一百步的地方，整群猎犬冒了出来——四十条狗，跑着、吠着、嚷着、叫着，有的嗓音低沉如大教堂的钟鸣，有的鼓荡如铜锣轰响，又有的扯着假声高亢，像走了调的单簧管——一条条都在拼命扯开嗓子叫，那股子又急又欢的劲头，仿佛这辈子还没追过别的畜生的气味似的。
 
 ===Original===
 Then the Baron gave way to one of his wild fits of rage, fits only worthy of Polichinello tearing a passion to tatters in a puppet-show. He did not shout, he yelled; he did not swear, he cursed. Not satisfied with lashing his dogs, he rode them down, trampling them beneath his horse’s hoofs, flinging himself about in his saddle like a devil in a stoup of holy water.
@@ -3788,7 +3788,7 @@ Then he turned himself round with his face to the wall, and murmuring﻿—Mâco
 
 昂古勒旺拿一只木制饮杯盛了水递给他——这饮杯是蒂博家传的旧物，蒂博一直引以为豪。可男爵嘴唇才一沾那杯口，辨出他们竟敢拿这等污浊不堪的液体来孝敬他，便厌恶地低呼一声，将杯子和杯里的水狠狠朝墙上一甩，杯子落下地来，摔得粉碎。紧接着，他用洪亮浑厚的嗓门——这一嗓子，足以叫人对他的痊愈不再有半点疑心——高声吩咐道：“拿酒来。”一个猎犬长翻身上马，全速驰往瓦尼（Oigny）城堡，请那里的领主给他一两瓶上好的陈年勃艮第（Burgundy）；不出十分钟便赶了回来。拔开两瓶酒的塞子，手边又没有杯子，男爵便把酒瓶轮流举到嘴边，一瓶一口，一饮而尽。
 
-随后他转过身去，脸朝着墙，嘴里喃喃念着——Mâcon，1743——便沉沉睡去了。
+随后他转过身去，脸朝着墙，嘴里喃喃念着——马孔（Mâcon），1743——便沉沉睡去了。
 
 ## VI The Bedevilled Hair / VI 中了邪的头发
 
@@ -3802,7 +3802,7 @@ The huntsmen, being reassured with regard to their master’s health, now went i
 He gathered up the fragments of his beloved drinking-cup, and seeing that it was useless to think of ever being able to put it together again, he began turning over in his mind what it might be possible for him to do, so as to free himself from the miserable existence which the events of the last two days had rendered more insupportable than ever. The first image that appeared to him, was that of Agnelette. Like the beautiful angels that pass before the eyes of children in their dreams, he saw her figure, dressed all in white, with large white wings, floating across a blue sky. She seemed happy and beckoned to him to follow, saying the while “Those who come with me will be very happy.” But the only answer which Thibault vouchsafed to this charming vision was a movement of the head and shoulders, which interpreted, meant, “Yes, yes, Agnelette, I see you, and recognise you; yesterday, it would have been all very well to follow you; but today I am, like a king, the arbiter of life and death, and I am not the man to make foolish concessions to a love only born a day ago, and which has hardly learnt to stammer out its first words. To marry you, my poor child, far from lessening the bitter hardships of our lives, would only double or treble the burden under which we are both borne down. No, Agnelette, no! You would make a charming mistress; but, a wife﻿—she must be in a position to bring money to support the household, equal in proportion to the power which I should contribute.”
 
 ===Chinese===
-他把那只心爱酒杯的碎瓷片一一拾起，眼见想再把它拼回原样已是痴心妄想，便在肚里盘算起来：自己到底还能做些什么，好摆脱这桩苦日子——过去两日发生的种种，已把这苦日子熬得比从前更叫人难以忍受了。头一个浮现在他心头的，是阿涅莱特（Agnelette）的身影。如同孩童梦中那翩翩掠过眼前的美丽天使一般，他看见她的身形，通体缟素，生着一双硕大的白翅膀，悠悠飘过一片湛蓝的天空。她满面喜色，招手唤他跟上来，一边说道：“随我同去的人，必定快活。”可蒂博对这迷人的幻象唯一的回礼，不过是把头和肩膀那么一耸，这动作译作言语，便是：“是啦，是啦，阿涅莱特，我瞧见你了，也认出你了；换作昨日，跟着你走倒也罢了；可今日的我，已如帝王一般，操着生杀予夺之权，我可不是那种会为一段昨日才落地、才咿呀着学会吐出第一个字的情爱，便做出糊涂让步的人。娶了你，我可怜的孩子，非但减轻不了咱俩生计上的苦楚，反倒要把你我肩头都压垮了的那副重担再加倍、再加三倍。不，阿涅莱特，不！你做个可人的情人倒还使得；可做起妻子来——她总该带得出一笔与我所贡献的权力相称的银钱，好撑持这个家才是。”
+他把那只心爱木杯的碎片一一拾起，眼见想再把它拼回原样已是痴心妄想，便在肚里盘算起来：自己到底还能做些什么，好摆脱这桩苦日子——过去两日发生的种种，已把这苦日子熬得比从前更叫人难以忍受了。头一个浮现在他心头的，是阿涅莱特（Agnelette）的身影。如同孩童梦中那翩翩掠过眼前的美丽天使一般，他看见她的身形，通体缟素，生着一双硕大的白翅膀，悠悠飘过一片湛蓝的天空。她满面喜色，招手唤他跟上来，一边说道：“随我同去的人，必定快活。”可蒂博对这迷人的幻象唯一的回礼，不过是把头和肩膀那么一耸，这动作译作言语，便是：“是啦，是啦，阿涅莱特，我瞧见你了，也认出你了；换作昨日，跟着你走倒也罢了；可今日的我，已如帝王一般，操着生杀予夺之权，我可不是那种会为一段昨日才落地、才咿呀着学会吐出第一个字的情爱，便做出糊涂让步的人。娶了你，我可怜的孩子，非但减轻不了咱俩生计上的苦楚，反倒要把你我肩头都压垮了的那副重担再加倍、再加三倍。不，阿涅莱特，不！你做个可人的情人倒还使得；可做起妻子来——她总该带得出一笔与我所贡献的权力相称的银钱，好撑持这个家才是。”
 
 ===Original===
 His conscience told him plainly that he was engaged to marry Agnelette; but he quieted it with the assurance that if he broke the engagement, it would be for the good of that gentle creature.
@@ -4014,7 +4014,7 @@ Thibault, stunned by what had happened, did not even attempt to follow her; he s
 What had Agnelette seen that had alarmed her so? What was it that she pointed to with her finger? Had God branded him, as He branded the first murderer? And why not? Had not he, like Cain, killed a man? and in the last sermon he had heard at Oigny had not the preacher said that all men were brothers? Thibault felt wild with misgivings; what had so terrified Agnelette? That he must find out without delay. At first he thought he would go into the town of Bourg-Fontaine and look at himself in a glass. But then, supposing the fatal mark was upon him, and others, besides Agnelette, were to see it! No, he must think of some other way of finding out. He could, of course, pull his hat over his brow, and run back to Oigny, where he had a fragment of mirror in which he could see himself; but Oigny was a long way off. Then he remembered that only a few paces from where he stood, there was a spring as transparent as crystal, which fed the pond near Baisemont, and those at Bourg; he would be able to see himself in that as clearly as in the finest mirror from Saint-Gobain. So Thibault went to the side of the stream and, kneeling down, looked at himself. He saw the same eyes, the same nose, and the same mouth, and not even the slightest little mark upon the forehead﻿—he drew a breath of relief. But still, there must have been something. Agnelette had certainly not taken fright as she had, for nothing. Thibault bent over closer to the crystal water; and now he saw there was something bright that shone amid the dark curls on his head and fell over his forehead. He leaned closer still﻿—it was a red hair. A red hair, but of a most peculiar red﻿—not sandy coloured or carrotty; neither of a light shade nor a dark; but a red of the colour of blood, with a brightness of the most vivid flame.
 
 ===Chinese===
-蒂博被方才发生的事惊得呆了，竟连追上去追也没有追；他像被雷劈中了一般，钉在了原地，动弹不得，也作声不得。
+蒂博被方才发生的事惊得呆了，竟连追也没追上去；他像被雷劈中了一般，钉在了原地，动弹不得，也作声不得。
 
 阿涅莱特到底瞧见了什么，才吓成那样？她用手指点的又究竟是什么？莫非是上帝在他身上打了记号，就像给头一个杀人凶手打的记号一样？又为什么不会呢？他岂不是跟该隐（Cain）一样，杀过一个人？再说，他上一回在瓦尼听的那篇讲道里，那讲道的人不还说众人都是兄弟么？蒂博心里七上八下，满腹疑惧：究竟是什么把阿涅莱特吓成了那样？这件事他非得马上弄个水落石出不可。他起初想进布尔丰泉（Bourg-Fontaine）城里去，找面镜子照照自个儿。可转念一想，万一这要命的记号真在身上，被阿涅莱特之外的人也瞧见了，那还了得！不行，他得另想法子打听明白。他当然可以把帽子往眉骨上一压，奔回瓦尼去——那儿他有一小片镜子，可以照见自己；可瓦尼路途不近。这时他想起，离他所站之处不过几步开外，便有一汪泉水，清澈如水晶，那泉便是贝斯蒙（Baisemont）附近那口池塘、还有布尔（Bourg）那几口水塘的水源；他尽可以从中照见自己，照得跟圣戈班（Saint-Gobain）出产的上好镜子一般清楚。于是蒂博走到溪边，跪下身来，朝水里照了照。他瞧见的是同一双眼睛、同一个鼻子、同一张嘴，额头上连一丁点儿记号也没有——他长长地舒了一口气。可总该有点什么才是。阿涅莱特断不至于无缘无故吓成那个样子。蒂博把身子更凑近那水晶般的水面；这一回，他瞧见自己头顶那一片黑色的鬈发当中，有一点亮晶晶的东西在闪闪发亮，垂到了额前。他再把脸凑近些——那是一根红发。一根红发，可那红的颜色古怪至极——既不是沙褐色，也不是胡萝卜色；既不算浅，也不算深；而是一种血一般的红，带着最鲜明炽烈的火焰般的亮光。
 
@@ -4264,7 +4264,7 @@ Landry again drew a deep sigh, more laden with despair even than his former one.
 “Because, as they say with us, ‘Best let sleeping dogs lie.’”
 
 ===Chinese===
-“唉！你要是知道我过的什么日子就好了！再没一个眼神、再没一丝笑了！她遇见我，便扭头过去；我跟她谈磨坊里的事，她那神情鄙夷得很，我本该讲的是麦麸、小麦、黑麦，讲大麦和燕麦，讲头茬二茬的收成，却忍不住哭了起来；这时她便对我说一句“*当心！*”声调那么吓人，吓得我一溜烟跑到筛粉机背后躲起来。”
+“唉！你要是知道我过的什么日子就好了！再没一个眼神、再没一丝笑了！她遇见我，便扭头过去；我跟她谈磨坊里的事，她那神情鄙夷得很，我本该讲的是麦麸、小麦、黑麦，讲大麦和燕麦，讲头茬二茬的收成，却忍不住哭了起来；这时她便对我说一句‘*当心！*’，声调那么吓人，吓得我一溜烟跑到筛粉机背后躲起来。”
 
 “可你何苦还去缠着这位女主人呢？四乡里头，肯要你做她们追求者的姑娘有的是。”
 
@@ -4352,7 +4352,7 @@ Noticing a minute later that Madame Polet had finally gone back to the earlier s
 ===Chinese===
 他在心里起了一个誓——用的是他曾听让领主（the Seigneur Jean）嘴里说过的那种咒语，而他如今既是魔鬼的朋友，便觉得自己也可以像任何一位大老爷那样随口说说了：“难道真有这种事，”他想，“她当真爱上了这么个半大的毛孩子？倘若当真如此，那她的品味也未免太差了点，更要紧的是，这与我的盘算全然相左。不成，不成，我美貌的女主人，你需要的，是一个懂得如何照管磨坊事务的汉子，而这汉子，非我莫属——要不然，就叫黑狼自认倒了大霉去吧。”
 
-过了一会儿，他发觉波莱太太到底又回到了朗德里对他描述过的那个地步——又递眼色，又含笑意。他接着想下去：“看来我非得用上更厉害的手段不可了，因为我绝不放手；放眼这一带乡下，再找不出第二门像我这样合算的亲事。可是，朗德里表弟这头又该怎么打发？他这一片痴情，诚然打乱了我的部署；可我也实在犯不着为这点小事就把他打发到另一个世界去，叫他与那可怜的马尔科特（Marcotte）作伴。唉，我这是何苦来，绞尽脑汁地想法子帮自己！这本是那狼的事，又不是我的事？”于是他压低嗓门念道：“黑狼啊，”他说，“把事情安排一下，让我既不遭什么意外、也不受什么伤害地摆脱我的朗德里表弟。”这祷告才一出口，他便瞧见一小队四五个穿军装的人，正从山坡上下来，朝磨坊走来。朗德里也瞧见了他们——他高叫一声，猛地起身像要逃跑，可又跌回椅子里，仿佛浑身的力气都已离他而去。
+过了一会儿，他发觉波莱太太到底又回到了朗德里对他描述过的那个地步——又递眼色，又含笑意。他接着想下去：“看来我非得用上更厉害的手段不可了，因为我绝不放手；放眼这一带乡下，再找不出第二门像我这样合算的亲事。可是，朗德里表弟这头又该怎么打发？他这一片痴情，诚然打乱了我的部署；可我也实在犯不着为这点小事就把他打发到另一个世界去，叫他与那可怜的马尔科特（Marcotte）作伴。唉，我这是何苦来，绞尽脑汁地想法子帮自己！这本是那狼的事，又不是我的事？”于是他压低嗓门念道：“黑狼啊，”他说，“把事情安排一下，让我在不叫朗德里表弟遭什么意外、也不受什么伤害的情况下，摆脱掉他。”这祷告才一出口，他便瞧见一小队四五个穿军装的人，正从山坡上下来，朝磨坊走来。朗德里也瞧见了他们——他高叫一声，猛地起身像要逃跑，可又跌回椅子里，仿佛浑身的力气都已离他而去。
 
 ## VIII Thibault’s Wishes / VIII 蒂博的愿望
 
@@ -4386,7 +4386,7 @@ The widow, on perceiving the effect which the sight of the soldiers advancing to
 
 “是啊，出什么事了？”蒂博也跟着问。
 
-“唉！”朗德里答道，“上礼拜四，我一时间想不开，在多菲内客栈（the Dauphin Inn）碰上那个招兵的中士，便应了募。”
+“唉！”朗德里答道，“上礼拜四，我一时间想不开，在王太子客栈（the Dauphin Inn）碰上那个招兵的中士，便应了募。”
 
 “一时间想不开！”磨坊女主人失声叫道，“你有什么好想不开的？”
 
@@ -4550,7 +4550,7 @@ But the end of Thibault’s sentence remained unspoken.
 “What!” cried the widow, whose fury was the greater for having been kept in check until then, “What! you, whom I thought my friend, you dare to speak of replacing him in my heart! you try to dissuade me from keeping my faith to your cousin. Get out of the place, you worthless scoundrel! out of the place, I say! or I will not answer for the consequences; I have a good mind to get four of my men to collar you and throw you under the Mill-wheel.”
 
 ===Chinese===
-“这个嘛，我招认，”他答道，“方才我说像您这般标致的寡妇，要找一个正配做您丈夫的人，不必往远处寻——那当口我心里想的正是我自己，因为能当上您的丈夫，我会觉得自己是天底下最有福气的人，是天底下最得意的人。啊！我向您保证，”他接着说，磨坊女主人却站着不动，眼里那厌恶之色越来越浓，“我向您保证，跟了我，您想怎样便怎样，绝无半分掣肘：论性情，我是再温顺不过的一只羔羊，我只有一条规矩、一个心愿，我的规矩便是听您的话，我的心愿便是讨您欢心！至于您的家产嘛，我自有法子叫它添上一笔，这法子我日后再同您细说。……”
+“这个嘛，我招认，”他答道，“方才我说像您这般标致的寡妇，要找一个正配做您丈夫的人，不必往远处寻——那当口我心里想的正是我自己，因为能当上您的丈夫，我会觉得自己是天底下最有福气的人，是天底下最得意的人。啊！我向您保证，”他接着说，磨坊女主人却站着不动，眼里那厌恶之色越来越浓，“我向您保证，跟了我，您想怎样便怎样，绝无半分掣肘：论性情，我是再温顺不过的一只羔羊，我只有一条规矩、一个心愿，我的规矩便是听您的话，我的心愿便是讨您欢心！至于您的家产嘛，我自有法子叫它添上一笔，这法子我日后再同您细说……”
 
 可蒂博这下半截话，到底没能说出口。
 
@@ -4560,7 +4560,7 @@ But the end of Thibault’s sentence remained unspoken.
 Thibault was anxious to make some sort of response, but, although ready with an answer on ordinary occasions, he could not for the moment think of a single word whereby to justify himself. True, Madame Polet, gave him no time to think, but seizing hold of a beautiful new jug that stood near her, she flung it at Thibault’s head. Luckily for him, Thibault dodged to the left and escaped the missile, which flew past him, crashing to pieces against the chimneypiece. Then the mistress of the house took up a stool, and aimed it at him with equal violence; this time Thibault dodged to the right, and the stool went against the window, smashing two or three panes of glass. At the sound of the falling glass, all the youths and maids of the Mill came running up. They found their mistress flinging bottles, water-jugs, saltcellars, plates, everything in short that came to hand, with all her might at Thibault’s head. Fortunately for him widow Polet was too much incensed to be able to speak; if she had been able to do so, she would have called out; “Kill him! Strangle him! Kill the rascal! the scoundrel! the villain!”
 
 ===Chinese===
-蒂博急着要分辩几句，可他平日里虽能言善辩，这会儿竟一时想不出半句话来替自己开脱。好在波莱太太也不容他多想，她一把抄起手边一只崭新漂亮的瓦罐，便朝蒂博的脑袋砸了过来。蒂博侥幸往左边一闪，躲开了这件暗器，瓦罐擦着他飞了过去，在壁炉架上摔了个粉碎。紧接着这家女主又抄起一张板凳，使着同样的狠劲儿朝他砸来；这一回蒂博往右边一闪，板凳直奔窗户而去，砸碎了两三块玻璃。听得玻璃落地的声响，磨坊里那些长工小伙子和使女丫头全都跑了过来。他们只见自家女主人正把手边够得着的家什——酒瓶、水罐、盐罐、盘子，总之是抓到什么算什么——一股脑儿朝蒂博的头上砸去，用尽了吃奶的力气。也算蒂博走运，波莱太太气得连话都说不出来了；她若是还说得出口，必定要喊：“打死他！掐死他！打死这个泼皮！这恶棍！这无赖！”
+蒂博急着要分辩几句，可他平日里虽能言善辩，这会儿竟一时想不出半句话来替自己开脱。好在波莱太太也不容他多想，她一把抄起手边一只崭新漂亮的瓦罐，便朝蒂博的脑袋砸了过来。蒂博侥幸往左边一闪，躲开了这件暗器，瓦罐擦着他飞了过去，在壁炉架上摔了个粉碎。紧接着这位女主人又抄起一张板凳，使着同样的狠劲儿朝他砸来；这一回蒂博往右边一闪，板凳直奔窗户而去，砸碎了两三块玻璃。听得玻璃落地的声响，磨坊里那些长工小伙子和使女丫头全都跑了过来。他们只见自家女主人正把手边够得着的家什——酒瓶、水罐、盐罐、盘子，总之是抓到什么算什么——一股脑儿朝蒂博的头上砸去，用尽了吃奶的力气。也算蒂博走运，波莱太太气得连话都说不出来了；她若是还说得出口，必定要喊：“打死他！掐死他！打死这个泼皮！这恶棍！这无赖！”
 
 ===Original===
 On seeing the reinforcements arriving to help the widow, Thibault endeavoured to escape by the door that had been left open by the recruiting party, but just as he was running out, the good pig, that we saw taking its siesta in the sun, being roused out of its first sleep by all this hullabaloo, and thinking the farm people were after it, made a dash for its stye, and in so doing charged right against Thibault’s legs. The latter lost his balance, and went rolling over and over for a good ten paces in the dirt and slush. “Devil take you, you beast!” cried the shoemaker, bruised by his fall, but even more furious at seeing his new clothes covered with mud. The wish was hardly out of his mouth, when the pig was suddenly taken with a fit of frenzy, and began rushing about the farmyard like a mad animal, breaking, shattering, and turning over everything that came in its way. The farm hands, who had run to their mistress on hearing her cries, thought the pig’s behaviour was the cause of them﻿—and started off in pursuit of the animal. But it eluded all their attempts to seize hold of it, knocking over boys and girls, as it had knocked Thibault over, until, at last, coming to where the mill was separated from the sluice by a wooden partition, it crashed through the latter as easily as if it were made of paper, threw itself under the mill wheel﻿ ﻿… and disappeared as if sucked down by a whirlpool. The mistress of the mill had by this time recovered her speech. “Lay hold of Thibault!” she cried, for she had heard Thibault’s curse, and had been amazed and horrified at the instantaneous way in which it had worked. “Lay hold of him! knock him down! he is a wizard, a sorcerer! a werewolf!”﻿—applying to Thibault with this last word, one of the most terrible epithets that can be given to a man in our forest lands. Thibault, who scarcely knew where he was, seeing the momentary stupefaction which took possession of the farm people on hearing their mistress’s final invective, made use of the opportunity to dash past them, and while one went to get a pitchfork and another a spade, he darted through the farmyard gate, and began running up an almost perpendicular hillside at full speed, with an ease which only confirmed Madame Polet’s suspicions, for the hill had always hitherto been looked upon as absolutely inaccessible, at any rate by the way Thibault had chosen to climb it.
@@ -4608,7 +4608,7 @@ To anyone else the mere proximity of the animals would have been most alarming, 
 Thibault lit his little iron lamp and put it on the table; drew the scattered wood-ashes of his hearth together and threw on them a bundle of chips, and then made a good fire, hoping that the reflection of the blaze would frighten away the wolves. But Thibault’s wolves were evidently wolves of a special sort, accustomed to fire, for they did not budge an inch from the post they had taken up. The state of uneasiness he was in prevented Thibault from sleeping, and directly dawn broke, he was able to look out and count them. They seemed, just as on the night before, to be waiting, some seated, some lying down, others sleeping or walking up and down like sentinels. But at length, as the last star melted away, drowned in the waves of purple light ebbing up from the east, all the wolves with one accord rose, and uttering the mournful howl with which animals of darkness are wont to salute the day, they dispersed in various directions and disappeared. Thibault was now able to sit down and think over the misadventure of the previous day, and he began by asking himself how it was that the mistress of the Mill had not preferred him to his cousin Landry. Was he no longer the handsome Thibault, or had some disadvantageous change come over his personal appearance? There was only one way of ascertaining whether this was so or not, namely, by consulting his mirror. So he took down the fragment of looking-glass hanging over the chimneypiece, and carried it towards the light, smiling to himself the while like a vain woman. But he had hardly given the first glance at himself in the mirror, before he uttered a cry, half of astonishment, half of horror. True, he was still the handsome Thibault, but the one red hair, thanks to the hasty wishes which had so imprudently escaped him, had now grown to a regular lock of hair, of a colour and brilliancy that vied with the brightest flames upon his hearth.
 
 ===Chinese===
-蒂博点亮他那盏小铁灯，搁在桌上；又把炉灶里散落的草木灰归拢到一处，往上面扔了一把劈柴，把火生得旺旺的，指望那火光的映照能把这些狼吓走。可蒂博这帮狼显然与众不同，是见过火的，一寸也不肯挪动它们所占的位置。他这一夜心里七上八下，合不得眼，天刚一亮便往外看，数起它们来。它们和昨夜一样，像是在等候什么：有的坐着，有的趴着，有的睡着，还有的像哨兵一样来回踱步。可终于，当最后一颗星子融化在自东方涌上来的紫红色光浪里、沉没下去，所有的狼一齐站起身来，发出那种黑暗中的畜生惯于用来迎接白昼的哀嚎，随即四散奔开，没了踪影。蒂博这才坐下来，回想昨日那桩倒霉事，头一个涌上心头的疑问便是：磨坊女主人怎么就不肯要他、偏看中他表兄朗德里（Landry）呢？莫非他不再是那个英俊的蒂博了，又或者他的容貌有了什么不妙的变化？要弄清这一点，只有一条法子，那便是照一照镜子。于是他把挂在壁炉上方的破镜片摘下来，端到光亮处，一边独自笑吟吟的，像个爱慕虚荣的女人。可他对着镜子才瞧了头一眼，便失声叫了起来，那叫声一半是惊奇，一半是骇惧。不错，他还是那个英俊的蒂博，可那一根红发（red hair），拜他一时嘴快、冒冒失失许下的那几个愿所赐，如今竟长成了整整一绺头发，那颜色、那光泽，竟与炉膛里最旺的火苗不相上下。
+蒂博点亮他那盏小铁灯，搁在桌上；又把炉灶里散落的草木灰归拢到一处，往上面扔了一把劈柴，把火生得旺旺的，指望那火光的映照能把这些狼吓走。可蒂博这帮狼显然与众不同，是见过火的，一寸也不肯挪动它们所占的位置。他这一夜心里七上八下，合不得眼，天刚一亮便往外看，数起它们来。它们和昨夜一样，像是在等候什么：有的坐着，有的趴着，有的睡着，还有的像哨兵一样来回踱步。可终于，当最后一颗星子融化在自东方涌上来的紫红色光浪里、沉没下去，所有的狼一齐站起身来，发出那种黑暗中的畜生惯于用来迎接白昼的哀嚎，随即四散奔开，没了踪影。蒂博这才坐下来，回想昨日那桩倒霉事，头一个涌上心头的疑问便是：磨坊女主人怎么就不肯要他、偏看中他表弟朗德里（Landry）呢？莫非他不再是那个英俊的蒂博了，又或者他的容貌有了什么不妙的变化？要弄清这一点，只有一条法子，那便是照一照镜子。于是他把挂在壁炉上方的破镜片摘下来，端到光亮处，一边独自笑吟吟的，像个爱慕虚荣的女人。可他对着镜子才瞧了头一眼，便失声叫了起来，那叫声一半是惊奇，一半是骇惧。不错，他还是那个英俊的蒂博，可那一根红发（red hair），拜他一时嘴快、冒冒失失许下的那几个愿所赐，如今竟长成了整整一绺头发，那颜色、那光泽，竟与炉膛里最旺的火苗不相上下。
 
 ===Original===
 His forehead grew cold with sweat. Knowing, however, that all attempts to pluck it out or cut it off would be futile, he made up his mind to make the best of the matter as it stood, and in future to forbear as far as possible from framing any wishes. The best thing was to put out of his mind all the ambitious desires that had worked so fatally for him, and go back to his humble trade. So Thibault sat down and tried to work, but he had no heart for the job. In vain he tried to remember the carols he had been in the habit of singing in the happier days when the beech and the birch shaped themselves so quickly beneath his fingers; his tools lay untouched for hours together. He pondered over matters, asking himself whether it was not a miserable thing to be sweating one’s heart out merely for the privilege of leading a painful and wretched existence, when, by judiciously directing one’s wishes one might so easily attain to happiness. Formerly, even the preparation of his frugal meal had been an agreeable distraction, but it was so no longer; when hunger seized him and he was forced to eat his piece of black bread, he did it with a feeling of repugnance, and the envy, which had hitherto been nothing more than a vague aspiration after ease and comfort, was now developed into a blind and violent hatred towards his fellow creatures.
@@ -4686,7 +4686,7 @@ In this reckless state of mind Thibault, who had not as yet decided on any speci
 Thus it came about that, apart from the disquieting fact that his mesh of red hair was getting larger and larger almost every day, Thibault entered upon the New Year in a better condition as to material matters than he had ever known before. Observe, I say, as to *material* matters, and material matters only; for albeit the body might seem in good plight, the soul was already alarmingly compromised. The body, at any rate was well clothed, and ten crowns or more made a merry jingling in his waistcoat pocket; and so dressed, and so accompanied by this silvery music, Thibault no longer appeared like a wooden shoemaker’s apprentice, but like some well-to-do farmer, or even a comfortable citizen, carrying on a trade maybe, but simply for his own pleasure. Looking such as he now did, Thibault went to one of those village functions, which are fête-days for the whole province. The magnificent ponds of Berval and Poudron were to be drawn. Now the drawing of a pond is a grand affair for the owner, or for the one who farms it, not to mention the great pleasure it affords to the spectators. Such an event therefore is advertised a month in advance, and people come from thirty miles round to enjoy this fine entertainment. And to those of my readers who are not accustomed to the manners and customs of the provinces, let me explain that the fishing which takes place is not a fishing with the line, baited with worms, or scented wheat, or with the cast-net, or the sweep-net, nothing of the kind; this fishing consists in emptying a pond, sometimes nearly a mile, or even three miles long, of every fish from the largest pike to the smallest minnow. This is how the thing is managed. In all probability, not a single one of my readers has ever seen the kind of pond to which I refer. I will describe it; to begin with, it always has two issues, that by which the water flows in, that by which the water flows out; that by which the water enters has no particular name, that by which it is let out is called the sluice. The water as it leaves the sluice falls into a large reservoir whence it escapes through the meshes of a strong net; the water flows away, but the fish remain. Everyone knows that it takes several days to empty a pond, therefore those who wish to take a share in the fishing, and the onlookers, are not summoned to attend before the second, third, or fourth day, according to the volume of water which the pond has to disgorge before it is ready for the final act, and this takes place as soon as the fish appear at the sluice.
 
 ===Chinese===
-蒂博（Thibault）便在这种天不怕地不怕的心境里，送走了旧年的最后几天，又迎来了新年的头几天，他至今尚未拿定任何一条具体的行止。不过，他记得元旦这天人人都免不了要大破费一笔，于是随着这难熬的关头一天天逼近，他先是从平日采买的店家那里榨来了双份的口粮，与此同时，又从金球客栈（the Boule-d’Or）的老板那里攫取了双倍的进项。
+蒂博（Thibault）便在这种天不怕地不怕的心境里，送走了旧年的最后几天，又迎来了新年的头几天，他至今尚未拿定任何一条具体的行止。不过，他记得元旦这天人人都免不了要大破费一笔，于是随着这难熬的关头一天天逼近，他先是向他平日的供货商索要了双倍的猎物，与此同时，又从金球客栈（the Boule-d’Or）的老板那里攫取了双倍的进项。
 
 因此，且不说他那绺红发几乎一天比一天越长越大这桩叫人忧心的事，蒂博步入新年之时，论起身外之物，境况竟比从前哪一年都好。请诸位注意，我说的是论起*身外*之物，而且单指身外之物；因为身子骨看着虽还光鲜，那灵魂却早已败坏到了令人心惊的地步。至少，这身子的衣着是体面的，马甲口袋里有十来枚埃居叮当作响，煞是悦耳；蒂博这副打扮，又有这银铃般的乐声相伴，便再不像是哪个做木屐的鞋匠学徒，倒像个殷实的庄稼汉，甚至像个体面的市民，纵使也操持一桩营生，也不过是为着自家消遣罢了。蒂博便以如今这副模样，去赶一场村里的盛会——这种场面，是全省一同欢度的节日。贝尔瓦尔（Berval）和普德朗（Poudron）那两口气派非凡的大塘，要开塘起鱼了。须知开塘起鱼，对塘主或承包塘面的人来说，乃是一桩了不得的大事，更不必说它给看客们带来的那一份大乐趣了。这样的盛事因此往往提前一个月便四下张榜，方圆三十英里的人都赶来同享这桩好消遣。对那些不谙外省风土人情的读者，容我说明一句：这里所说的捉鱼，可不是拿钓竿钓——不论饵上挂的是蚯蚓还是喷了香味的麦粒——也不是撒旋网、拖曳网，全不是那么回事；这种捉鱼，是要把一口塘——有时将近一英里长，甚至有三英里长的——里头大大小小的鱼，从最大的狗鱼到最小的鲦鱼，统统掏个干净。事情是这么个办法的。十之八九，我的读者里没有一个人见过我所说的这种池塘。我来描摹一番：头一样，它总有上下两个口子，一个是水流入的口子，一个是水流出的口子；水流入的那个口子并无特别的名称，水放出去的那个口子，叫做水闸。水一出闸，便落进一个大蓄水池，再从一张结实大网的网眼里漏出去；水流走了，鱼却留了下来。谁都知道，要放干一口塘总得花上好几天，因此那些想参与起鱼的人和看客们，并不在第二天、第三天乃至第四天之前被传唤到场——具体是第几天，要看这口塘在最后一幕上演之前，还得吐出多少水，而这一幕，是等鱼一在水闸露面便立即开始的。
 
@@ -4694,7 +4694,7 @@ Thus it came about that, apart from the disquieting fact that his mesh of red ha
 At the hour announced for the fishing, a crowd assembles, varying in number according to the size and the celebrity of the pond, but comparatively as large and as fashionable as that to be seen at the Champ de Mars or Chantilly on race days when favourite horses are to run and favourite jockeys to ride. Only here the spectators do not look on from grand stands and carriages; on the contrary, they come as they can, or as they like, in gigs, pleasure vans, phaëtons, carts, on horseback, on donkey-back, but once on the spot everyone rushes to find a place, stationing him or herself either in order of arrival, or according to the amount of elbowing and pushing of which each is capable, always, however, with that due respect for authority which is observed even in the least civilised districts. A sort of stout trellis-work, however, firmly sunk into the ground, prevents the onlookers from falling into the reservoir.
 
 ===Chinese===
-到了宣布起鱼的时辰，人群便聚拢来，人数多少视这口塘的大小和名气而定，可那份热闹和讲究劲儿，比起战神广场（Champ de Mars）或香榭丽舍（Chantilly）赛马日上名马要跑、名骑师要骑时的光景，也不遑多让。只不过这里的看客并不坐在大看台和马车里观瞧；恰恰相反，他们各显其能、各随其便地赶来——坐双轮轻便马车的，坐游玩篷车的，坐四轮敞篷马车的，坐大板车的，骑马的，骑驴的——可一到地方，人人都争着抢个位置，或按先来后到，或看各人胳膊肘顶撞推搡的能耐大小，自寻落脚之处，不过，纵在最不开化的地方也有的那份对官长的敬畏，在这里始终不曾或缺。倒是有一道结实的木栅栏，牢牢地埋在地里，挡住了看客，不叫他们栽进蓄水池去。
+到了宣布起鱼的时辰，人群便聚拢来，人数多少视这口塘的大小和名气而定，可那份热闹和讲究劲儿，比起战神广场（Champ de Mars）或尚蒂伊（Chantilly）赛马日上名马要跑、名骑师要骑时的光景，也不遑多让。只不过这里的看客并不坐在大看台和马车里观瞧；恰恰相反，他们各显其能、各随其便地赶来——坐双轮轻便马车的，坐游玩篷车的，坐四轮敞篷马车的，坐大板车的，骑马的，骑驴的——可一到地方，人人都争着抢个位置，或按先来后到，或看各人胳膊肘顶撞推搡的能耐大小，自寻落脚之处，不过，纵在最不开化的地方也有的那份对官长的敬畏，在这里始终不曾或缺。倒是有一道结实的木栅栏，牢牢地埋在地里，挡住了看客，不叫他们栽进蓄水池去。
 
 ===Original===
 The colour and the smell of the water betoken the arrival of the fish. Every kind of show has its drawbacks: the larger and grander the audience at the opera house, the more carbonic acid is there to draw into the lungs; at the drawing of a pond, the nearer the supreme moment approaches, the more marsh-gas is there to inhale.
@@ -4736,7 +4736,7 @@ It was to a fête of this kind that everyone at Villers-Cotterets, at Crespy, at
 There is no need to remind the reader that of all aristocracies, beauty is still the chief. If the woman had been old and ugly, she might have been a Marquise, but Thibault would certainly have called her by some opprobrious title. It is possible also that Thibault’s ideas were somewhat distracted by the strange appearance of the man who served as knight to this lady, He was a stout man of about sixty years of age, dressed entirely in black, and of a perfectly dazzling exactness of toilet; but therewith, so extremely short, that his head scarcely reached the lady’s elbow, and as she would have been unable to take his arm, without positive torture to herself, she was content to lean majestically upon his shoulder. Seeing them thus together, one might have taken her for an ancient Cybele leaning on one of those grotesque little modern figures of Chinese idols. And what a fascinating idol it was with those short legs, that bulgy stomach, those little fat podgy arms, those white hands under the lace ruffles, that plump, rubicund head and face, that well-combed, well-powdered, well-curled head of hair, and that tiny pigtail, which with every movement of its wearer’s, went bobbing up and down with its neat bow of ribbon against the coat collar. It reminded one of those black beetles of which the legs seem so little in harmony with the body, that the insects seem rather to roll than to walk. And with it all, the face was so jovial, the little eyes level with the forehead, were so full of kindness, that one felt involuntarily drawn towards him; one could be sure that the pleasant little man was too intent on giving himself a good time, by every means in his power, to think of quarrelling with that vague and indefinite person known as one’s neighbour. Wherefore, on hearing his companion speak so cavalierly to Thibault, the good fat little man appeared to be in despair.
 
 ===Chinese===
-不必提醒读者诸君，在一切门第的高贵之中，美貌仍是头一等的高贵。倘若这妇人是又老又丑的，那么她便是个侯爵夫人，蒂博也定要骂她一句什么难听的称呼。再者，蒂博的心思，说不定也被充当这位夫人护花使者的那个男人的怪模样岔开了几分。那是个约莫六十岁的胖子，通体着黑，衣饰之考究齐整，简直叫人眼花缭乱；可同时，他个子又极矮，脑袋勉强够得到那位夫人的胳膊肘，她若要挽他的胳膊，不啻是活受罪，便也知足地威仪凛凛地把身子倚在他肩头上。瞧他俩这般并排走着，倒叫人把她看作一尊古代的众神之母西布莉（Cybele），倚靠在一尊近代中国偶像那种怪模怪样的小人像上。而这又是何等迷人的一尊偶像啊——那两条短腿，那个鼓鼓囊囊的肚子，那两条胖乎乎圆滚滚的小胳膊，那双在花边褶裥下露出来的白手，那个丰润红润的脑袋和面庞，那梳得一丝不乱、扑得喷香、卷得齐整的一头假发，还有那根细小的辫子，随着主人的每一个动作，系着整洁缎带蝴蝶结的辫子一翘一翘地在上衣领子上蹦跳。这倒叫人想起那种黑色的甲虫，腿和身子看上去是那样不相称，这虫子与其说在走，倒不如说在滚。纵然如此，那张脸却是那样和气，那双与额头齐平的小眼睛里盛满了善意，叫人情不自禁地想亲近他；你尽可以放心，这位讨人喜欢的小个子一心只想用尽法子让自个儿舒坦快活，断断不会去和那个含糊暧昧、被称作"旁人"的家伙过不去。正因如此，听得同伴这般倨傲地对待蒂博，这好心肠的胖小个一脸的过意不去。
+不必提醒读者诸君，在一切门第的高贵之中，美貌仍是头一等的高贵。倘若这妇人是又老又丑的，那么她便是个侯爵夫人，蒂博也定要骂她一句什么难听的称呼。再者，蒂博的心思，说不定也被充当这位夫人护花使者的那个男人的怪模样岔开了几分。那是个约莫六十岁的胖子，通体着黑，衣饰之考究齐整，简直叫人眼花缭乱；可同时，他个子又极矮，脑袋勉强够得到那位夫人的胳膊肘，她若要挽他的胳膊，不啻是活受罪，便也知足地威仪凛凛地把身子倚在他肩头上。瞧他俩这般并排走着，倒叫人把她看作一尊古代的众神之母西布莉（Cybele），倚靠在一尊近代中国偶像那种怪模怪样的小人像上。而这又是何等迷人的一尊偶像啊——那两条短腿，那个鼓鼓囊囊的肚子，那两条胖乎乎圆滚滚的小胳膊，那双在花边褶裥下露出来的白手，那个丰润红润的脑袋和面庞，那梳得一丝不乱、扑得喷香、卷得齐整的一头假发，还有那根细小的辫子，随着主人的每一个动作，系着整洁缎带蝴蝶结的辫子一翘一翘地在上衣领子上蹦跳。这倒叫人想起那种黑色的甲虫，腿和身子看上去是那样不相称，这虫子与其说在走，倒不如说在滚。纵然如此，那张脸却是那样和气，那双与额头齐平的小眼睛里盛满了善意，叫人情不自禁地想亲近他；你尽可以放心，这位讨人喜欢的小个子一心只想用尽法子让自个儿舒坦快活，断断不会去和那个含糊暧昧、被称作“旁人”的家伙过不去。正因如此，听得同伴这般倨傲地对待蒂博，这好心肠的胖小个一脸的过意不去。
 
 ===Original===
 “Gently, Madame Magloire! gently, Madame Bailiff!” he said, contriving in these few words to let his neighbours know what and who he was; “gently! those were ugly words to use to the poor fellow, who is more sorry than you are for the accident.”
@@ -4774,7 +4774,7 @@ Her stout little companion however, was more indulgent, for he clapped loudly wi
 ===Chinese===
 “啊！内波米塞纳师傅（Master Népomucène），我算把你看透了；不论什么由头都够你和什么人碰上几杯，万一连个像样的由头也寻不着，你又能耐，不知打哪儿也要挖出一个来。可您是知道的，马格卢瓦先生，大夫明令不许您在两顿饭之间喝酒的。”
 
-“不错，执达吏太太，不错，”她丈夫答道，“可他并没有不许我对一位可心的年轻人表示礼数——这位先生在我看来便是这样一位。求您宽和些吧，苏珊（Suzanne）；收起这副凶巴巴的样子吧，它跟您这样不相称。哎呀，夫人，那些不知您为人的人，听您这么一说，还当我们险些为一件袍子吵起来了呢。也罢，为了向这位先生证明并非如此，我答应您：只要您能请得动他同我们回去，咱们一到家，我立马便把钱给您，让您去买那身您盼了这许久的提花绸裙子。”
+“不错，执达吏太太，不错，”她丈夫答道，“可他并没有不许我对一位可心的年轻人表示礼数——这位先生在我看来便是这样一位。求您宽和些吧，苏珊娜（Suzanne）；收起这副凶巴巴的样子吧，它跟您这样不相称。哎呀，夫人，那些不知您为人的人，听您这么一说，还当我们险些为一件袍子吵起来了呢。也罢，为了向这位先生证明并非如此，我答应您：只要您能请得动他同我们回去，咱们一到家，我立马便把钱给您，让您去买那身您盼了这许久的提花绸裙子。”
 
 ===Original===
 The effect of this promise was like magic. Madame Magloire was instantly mollified, and as the fishing was now drawing to a close, she accepted with less ungraciousness the arm which Thibault, somewhat awkwardly we must confess, now offered her.
@@ -4796,9 +4796,9 @@ As on her side also, Madame Magloire was not only very much preoccupied with her
 And so with Thibault engaged in his calculations, and the Bailiff’s wife with her dreams, the Bailiff trotting beside them talking and wiping his forehead with a fine cambric pocket-handkerchief, they arrived at the village of Erneville, which is situated about a mile and a half from the Poudron ponds. It was here, in this charming village, which lies halfway between Haramont and Bonneuil, within a stone’s throw or two of the Castle of Vez, the dwelling of my lord the Baron, that Monsieur Magloire sat as magistrate.
 
 ===Chinese===
-而马格卢瓦太太这边呢，她不仅一心想着自己的心事，对他也全然没几分留意，左顾右盼，时而看前面，时而望身后，仿佛在找什么人，他们这一路走着，谈话本会冷场得可怕，幸而有他们那位出色的小个同伴，独自扛下了这场谈话的大半费用——他一会儿颠到蒂博身旁，一会儿颠到苏珊身旁，摇摇摆摆地走着，活像一只饱餐一顿后颠着回家的鸭子。
+而马格卢瓦太太这边呢，她不仅一心想着自己的心事，对他也全然没几分留意，左顾右盼，时而看前面，时而望身后，仿佛在找什么人，他们这一路走着，谈话本会冷场得可怕，幸而有他们那位出色的小个同伴，独自扛下了这场谈话的大半费用——他一会儿颠到蒂博身旁，一会儿颠到苏珊娜身旁，摇摇摆摆地走着，活像一只饱餐一顿后颠着回家的鸭子。
 
-就这样，蒂博沉浸在他的盘算里，执达吏太太沉浸在她的美梦里，那位执达吏在他们身边一路小跑，一边说着话，一边拿一方细白麻纱手帕抹着脑门——他们一行人便到了埃讷维尔（Erneville）村，这村子坐落在离普德朗塘约莫一英里半的地方。便是在这里，在这座宜人的村子里——它位于阿拉蒙（Haramont）与博纳伊（Bonneuil）之间，离男爵（the Baron）老爷的居所韦兹城堡（the Castle of Vez）不过一两个投石之遥——马格卢瓦先生就任法官之职。
+就这样，蒂博沉浸在他的盘算里，执达吏太太沉浸在她的美梦里，那位执达吏在他们身边一路小跑，一边说着话，一边拿一方细白麻纱手帕抹着脑门——他们一行人便到了埃纳维尔（Erneville）村，这村子坐落在离普德朗塘约莫一英里半的地方。便是在这里，在这座宜人的村子里——它位于阿拉蒙（Haramont）与博纳伊（Bonneuil）之间，离男爵（the Baron）老爷的居所韦兹城堡（the Castle of Vez）不过一两个投石之遥——马格卢瓦先生就任法官之职。
 
 ## XI David and Goliath / XI 大卫与歌利亚
 
@@ -4806,7 +4806,7 @@ And so with Thibault engaged in his calculations, and the Bailiff’s wife with 
 After walking the whole length of the village, they stopped before an imposing looking house at the junction of the roads leading to Longpré and Haramont. As they neared the house—the little host, with all the gallantry of a *preux chevalier* went on ahead, mounted the flight of five or six steps with an agility which one could not have expected, and, by dint of standing on tiptoe, managed to reach the bell with the tips of his fingers. It should be added, that having once got hold of it, he gave it a pull which unmistakeably announced the return of the master. It was, in short, no ordinary return, but a triumphal one, for the Bailiff was bringing home a guest.
 
 ===Chinese===
-他们走遍了整座村子，在通往龙普雷（Longpré）与阿拉蒙（Haramont）两条路的交叉口前，一座气派非凡的宅子跟前停了下来。将近门口时——这位身材矮小的主人，拿出一副 *preux chevalier*（侠义骑士）的全副殷勤，抢在前头，登上有五六级之多的台阶，那股子身手之矫捷，实出人意料，又踮起脚尖，好歹用指尖够到了门铃。还得补上一句：他既把那铃绳抓到手里，便使劲拽了一下，那动静分明是在向人宣告——老爷回家了。简而言之，这一趟回家并非寻常回家，而是一趟凯旋，因为执达吏（the Bailiff）这回带了一位客人回来。
+他们走遍了整座村子，在通往龙普雷（Longpré）与阿拉蒙（Haramont）两条路的交叉口前，一座气派非凡的宅子跟前停了下来。将近门口时——这位身材矮小的主人，拿出一副侠义骑士（*preux chevalier*）的全副殷勤，抢在前头，登上有五六级之多的台阶，那股子身手之矫捷，实出人意料，又踮起脚尖，好歹用指尖够到了门铃。还得补上一句：他既把那铃绳抓到手里，便使劲拽了一下，那动静分明是在向人宣告——老爷回家了。简而言之，这一趟回家并非寻常回家，而是一趟凯旋，因为执达吏（the Bailiff）这回带了一位客人回来。
 
 ===Original===
 A maid, neatly dressed in her best clothes, opened the door. The Bailiff gave her an order in a low voice, and Thibault, whose adoration of beautiful women did not prevent him from liking a good dinner, gathered that these few whispered words referred to the menu which Perrine was to prepare. Then turning round, his host addressed Thibault:
@@ -4936,11 +4936,11 @@ The little man gave visible signs of rejoicing on hearing his wife’s answer, b
 “She has a headache! she has a headache! Come along then, sit down! sit down!” And thereupon, besides the two bottles of old Mâcon, which had already been respectively placed within reach of the host and guest, as *vin ordinaire*, between the Hors-d’œuvres and the dessert plates, he introduced the four other bottles which he had just brought up from the cellar.
 
 ===Chinese===
-蒂博一心一意地端详着这桌外行却丰盛的小晚饭，竟几乎没听清佩琳从太太那边带回的话——太太传话说自己犯了头风，恳请向客人告罪，并指望下回他再来时，能有款待他的荣幸。
+蒂博一心一意地端详着这桌精致可口的小晚饭，竟几乎没听清佩琳从太太那边带回的话——太太传话说自己犯了头风，恳请向客人告罪，并指望下回他再来时，能有款待他的荣幸。
 
 这小个子一听太太的回话，那一份欢喜便明明白白地摆在了脸上，他大声喘着气，拍着手，叫道：
 
-“她犯了头风！她犯了头风！那好，快请坐！快请坐！”说罢，除了已经分别摆在主客二人手边、权作 *vin ordinaire*（家常佐餐酒）的那两瓶陈年马孔（Mâcon），搁在前菜碟与水果碟之间的位置之外，他又把方才从地窖里搬上来的另外四瓶也请上了桌。
+“她犯了头风！她犯了头风！那好，快请坐！快请坐！”说罢，除了已经分别摆在主客二人手边、权作家常佐餐酒（*vin ordinaire*）的那两瓶陈年马孔（Mâcon），搁在前菜碟与水果碟之间的位置之外，他又把方才从地窖里搬上来的另外四瓶也请上了桌。
 
 ===Original===
 Madame Magloire had, I think, acted not unwisely in refusing to sup with these stalwart champions of the table, for such was their hunger and thirst, that half the carp and the two bottles of wine disappeared without a word passing between them except such exclamations as:
@@ -5034,7 +5034,7 @@ There was, he continued, a splendid warren on these hundred acres, with a wonder
 And now, the last drop of the seventh bottle having been scrupulously divided between the two glasses, they decided that it was time to stop.
 
 ===Chinese===
-他又接着说，那一百亩地上有一片顶呱呱的猎苑，红鹿、扁角鹿、野猪、山鹑、野鸡和野兔，要多少有多少，回头定要请执达吏尝上几味。执达吏又惊又喜。如我们所见，从他那一桌的菜单便瞧得出，他嗜好野味，一想到能不必再仰仗偷猎者、单凭这段新交情的门路便能弄到野味，他便欢喜得忘乎所以。
+他又接着说，那一百亩地上有一片顶呱呱的猎苑，赤鹿、扁角鹿、野猪、山鹑、野鸡和野兔，要多少有多少，回头定要请执达吏尝上几味。执达吏又惊又喜。如我们所见，从他那一桌的菜单便瞧得出，他嗜好野味，一想到能不必再仰仗偷猎者、单凭这段新交情的门路便能弄到野味，他便欢喜得忘乎所以。
 
 到了这时，第七瓶酒里的最后几滴，已被一丝不苟地均分到两只杯子里，他们便议定：是时候打住了。
 
@@ -5218,7 +5218,7 @@ He was hatching a plot. He had not forgotten the promise he had made to the Bail
 He tracked the deer to its lair, the wild boar to its soil, the hare to its form; and followed their traces to discover where they went at night.
 
 ===Chinese===
-他正盘算着一桩计议。他没忘记自己对执达吏许下的诺言——要从他的兔苑里送些野味过去；他那兔苑，实则是奥尔良公爵殿下所领的全部森林。正因如此，他才起得这般早。天亮前下了两个时辰的雪；他便如一头寻血猎犬，凭那般本事与狡黠，向四面八方探查整片林子。
+他正盘算着一桩计议。他没忘记自己对执达吏许下的诺言——要从他的兔苑里送些野味过去；他那兔苑，实则是奥尔良公爵殿下所领的全部森林。正因如此，他才起得这般早。天亮前下了两个钟头的雪；他便如一头寻血猎犬，凭那般本事与狡黠，向四面八方探查整片林子。
 
 他循鹿至其窝，循野猪至其卧处，循野兔至其伏地；又一路追寻它们的足迹，要看清它们夜里都往何处去。
 
@@ -5258,7 +5258,7 @@ Thibault selected what he wanted for his own purposes, and left over sufficient 
 His first intention had been to go in person with his gift to the Bailiff; but Thibault was beginning to have a smattering of the ways of the world, and thought it would, therefore, be more becoming to allow his offering of game to precede him. To this end he employed a peasant on payment of a few coppers, to carry the game to the Bailiff of Erneville, merely accompanying it with a slip of paper, on which he wrote: “From Monsieur Thibault.” He, himself, was to follow closely on the message; and, indeed, so closely did he do so, that he arrived just as Maître Magloire was having the game he had received spread out on a table.
 
 ===Chinese===
-不过两个时辰，狼群便在蒂博小屋前堆起了满满一车野味。
+不过两个钟头，狼群便在蒂博小屋前堆起了满满一车野味。
 
 蒂博挑出自己用得上的那一份，余下的留给它们饱餐一顿。他向一名烧炭人借了一头骡子，托词说要驮鞋进城，却把野味装上驮子，直奔维莱-科特雷而去。到了那里，他把这批战利品的一部分卖给野味商，又留下最好、被狼爪糟蹋得最少的几件，好送给马格卢瓦太太。
 
@@ -5270,7 +5270,7 @@ The Bailiff, in the warmth of his gratitude, extended his arms towards his frien
 But thinking that where his capacities were insufficient, Madame Magloire might be of assistance, he ran to the door, calling at the top of his voice: “Suzanne, Suzanne!”
 
 ===Chinese===
-执达吏满怀感激之情，朝这位昨夜的朋友伸出双臂，高声欢呼着想要拥抱他。我说 *tried*（“想要”），是因为有两样东西拦着他不能如愿：一样是他的胳膊太短，另一样是他这副身板太圆。
+执达吏满怀感激之情，朝这位昨夜的朋友伸出双臂，高声欢呼着想要拥抱他。我说“想要”（*tried*），是因为有两样东西拦着他不能如愿：一样是他的胳膊太短，另一样是他这副身板太圆。
 
 可他转念一想，既自己的本事不济，或许马格卢瓦太太能帮上一把，便奔到门口，放开嗓子高喊：“苏珊娜！苏珊娜！”
 
@@ -5292,7 +5292,7 @@ First, as prime pieces, came a boar’s head and ham, firm and savoury morsels; 
 ===Chinese===
 马格卢瓦太太温文尔雅地听从了丈夫的吩咐：她把手伸给蒂博，任他亲吻，又把那一双美目投向这堆让执达吏赞叹不绝的食物。这堆东西既是要为平日的家常饭菜添上如此讨喜的一笔，自然当得起万般赞赏。
 
-头一等的主菜，是野猪头与野猪腿，肉质紧实有味；接着是一头三岁口的小山羊，本该嫩得像昨夜还凝在它所啃的青草上的露珠一般；再下来是几只野兔，产自贡德勒维尔（Gondreville）荒原、吃野百里香育肥的肥硕肉兔；其后又是几只香气扑鼻的野鸡，还有几只美味的红腿鹧鸪——这些珍禽一旦上了烤叉，其羽衣之华美便都在肉香的芬芳中被人忘却了。这堆好东西，那位胖小个子已在脑海中先行享用了一遍：他已瞧见野猪在炭火上烤着，小山羊浇上了 *sauce piquante*（辛辣酱汁），野兔做成了肉馅饼，野鸡塞满了松露，鹧鸪配上了白菜——他下达各项吩咐与指点时，那股热切与动情劲儿，单是听他一叙，便足够叫一个老饕馋涎欲滴。
+头一等的主菜，是野猪头与野猪腿，肉质紧实有味；接着是一头三岁口的小山羊，本该嫩得像昨夜还凝在它所啃的青草上的露珠一般；再下来是几只野兔，产自贡德勒维尔（Gondreville）荒原、吃野百里香育肥的肥硕肉兔；其后又是几只香气扑鼻的野鸡，还有几只美味的红腿鹧鸪——这些珍禽一旦上了烤叉，其羽衣之华美便都在肉香的芬芳中被人忘却了。这堆好东西，那位胖小个子已在脑海中先行享用了一遍：他已瞧见野猪在炭火上烤着，小山羊浇上了辛辣酱汁（*sauce piquante*），野兔做成了肉馅饼，野鸡塞满了松露，鹧鸪配上了白菜——他下达各项吩咐与指点时，那股热切与动情劲儿，单是听他一叙，便足够叫一个老饕馋涎欲滴。
 
 ===Original===
 It was this enthusiasm on the part of the Bailiff which no doubt made Madame Suzanne appear somewhat cold and unappreciative in comparison. Nevertheless she took the initiative, and with much graciousness assured Thibault that she would on no account allow him to return to his farms until all the provisions, with which, thanks to him, the larder would now overflow, had been consumed. You may guess how delighted Thibault was at having his cherished wishes thus met by Madame herself. He promised himself no end of grand things from this stay at Erneville, and his spirits rose to the point of himself proposing to Maître Magloire that they should indulge in a preparatory whack of liquor to prepare their digestions for the savoury dishes that Mademoiselle Perrine was preparing for them.
@@ -5382,7 +5382,7 @@ And after this there was no further talk of Thibault’s fiery head. Nevertheles
 
 马格卢瓦太太听了这句拿木鞋作比的粗俗谚语，皱了皱眉头；可正如常有的情形那样，执达吏在这上头却与妻子意见相左。
 
-“我的朋友蒂博说的可是金玉良言，”他说，“我要给他的谚语作证，原也不必舍近求远。……瞧瞧咱们眼前这盆汤吧，卖相原也没什么稀奇，可鹅油煎洋葱面包，我平生不曾尝过比这更合口味的。”
+“我的朋友蒂博说的可是金玉良言，”他说，“我要给他的谚语作证，原也不必舍近求远……瞧瞧咱们眼前这盆汤吧，卖相原也没什么稀奇，可鹅油煎洋葱面包，我平生不曾尝过比这更合口味的。”
 
 此后便再无人提起蒂博那着了火似的脑袋了。然而，苏珊娜太太那一双眼似乎总被那绺倒运的头发不可抗拒地牵引过去；每逢蒂博的目光迎上她眼里那股嘲弄之意，他便觉得在她脸上又瞧见了那抹笑的余韵——方才那一笑，教他浑身不自在。他为此大是懊恼，身不由己地一次又一次抬手，想把这绺不幸的头发藏到其余头发底下。可这些发丝不仅颜色出奇，其硬挺也异乎寻常——那已不是人发，而是马鬃。蒂博枉费心机地想把魔鬼的头发藏到自己的头发下面，任什么——哪怕是理发匠的火钳——也休想叫它们伏得与它们自以为顺乎天然的样子有半点不同。不过，蒂博虽一心惦着头发，他那两条腿仍在继续着脉脉含情的动作；马格卢瓦太太虽对它们的挑逗不作回应，倒显然也无心躲闪，蒂博便得意忘形地以为，自己已把她弄到了手。
 
@@ -5500,7 +5500,7 @@ But whoever this nocturnal visitor might be, Madame Suzanne held out her hand to
 ===Chinese===
 “我也一样啊，老爷，”马格卢瓦太太装出一副娇态答道，“让您在外头寒风里受冻，我心里也过意不去，可今晚在咱们这儿作客的那位，半个钟头前才走呢。”
 
-“这一个钟头里，我的心肝，你又在做什么呢？”
+“这半个钟头里，我的心肝，你又在做什么呢？”
 
 “我不得不去照应马格卢瓦先生，老爷，要保准他不会过来打搅咱们。”
 
@@ -5510,7 +5510,7 @@ But whoever this nocturnal visitor might be, Madame Suzanne held out her hand to
 
 “把窗子关上吧，亲爱的，”那嗓音预先咳罢之后说道。
 
-“噢！老爷，恕罪，”马格卢瓦太太说，“本该早些关上的。”说着她便走到窗前，先把窗扇严严关好，又拉上帘子，使它关得更密不透风。那陌生人这时已宾至如归，拖过一张安乐椅到炉边，伸开两腿坐定，以最舒坦的姿式烤着脚。苏珊娜太太大约想，对一个冻了半僵的人来说，眼下头一桩急务便是回暖，因此对这位贵族情人这般放肆做派，倒不以为忤，反而走到他椅前，把那双娇嫩的手臂风情万种地搭在椅背上。蒂博从他们身后把这个画面看得一清二楚，炉火映得轮廓分明，他胸中那股子妒恨简直要满溢出来。陌生人一时似乎只顾烤火、再无别念；可炉火到底尽到了它的本分之后，他便开口问道：
+“噢！老爷，恕罪，”马格卢瓦太太说，“本该早些关上的。”说着她便走到窗前，先把窗扇严严关好，又拉上帘子，使它关得更密不透风。那陌生人这时已宾至如归，拖过一张安乐椅到炉边，伸开两腿坐定，以最舒坦的姿势烤着脚。苏珊娜太太大约想，对一个冻了半僵的人来说，眼下头一桩急务便是回暖，因此对这位贵族情人这般放肆做派，倒不以为忤，反而走到他椅前，把那双娇嫩的手臂风情万种地搭在椅背上。蒂博从他们身后把这个画面看得一清二楚，炉火映得轮廓分明，他胸中那股子妒恨简直要满溢出来。陌生人一时似乎只顾烤火、再无别念；可炉火到底尽到了它的本分之后，他便开口问道：
 
 ===Original===
 “And this stranger, this guest of yours, who was he?”
@@ -5540,7 +5540,7 @@ But whoever this nocturnal visitor might be, Madame Suzanne held out her hand to
 
 “老爷，”苏珊娜用如乐声一般温柔的声音答道，“您不可对仇人怀歹意；相反，您要宽恕他们，一如咱们的圣教所教导的那样。”
 
-“还有另一种教门也是这样教导的呢，我的至爱，那一教门里您是至高无上的女神，而我不过是个谦卑的新入门者。……我盼那恶棍遭殃，原是我的不是；因为正是他下手又阴又怯、把我打倒在地，我才能得到我盼望已久的机缘，被引进这座宅子。他那块石头运气好，正砸在我额头上，砸得我昏了过去；您见我昏倒，便喊您丈夫出来；正因您丈夫在我窗下瞧我人事不省、又当我遭了贼人打劫，才命人把我抬进屋来；最后，又因为您想到我是为您受了这番苦，心生怜悯，才肯放我进来。这么着，这个无用之辈、这个卑鄙小人，到底成了我一切福分的源头，因为我此生一切福分尽在您的爱里；不过，哪天他若够得着我的马鞭，他可就别想好过。”
+“还有另一种教门也是这样教导的呢，我的至爱，那一教门里您是至高无上的女神，而我不过是个谦卑的新入门者……我盼那恶棍遭殃，原是我的不是；因为正是他下手又阴又怯、把我打倒在地，我才能得到我盼望已久的机缘，被引进这座宅子。他那块石头运气好，正砸在我额头上，砸得我昏了过去；您见我昏倒，便喊您丈夫出来；正因您丈夫在您窗下瞧我人事不省、又当我遭了贼人打劫，才命人把我抬进屋来；最后，又因为您想到我是为您受了这番苦，心生怜悯，才肯放我进来。这么着，这个无用之辈、这个卑鄙小人，到底成了我一切福分的源头，因为我此生一切福分尽在您的爱里；不过，哪天他若够得着我的马鞭，他可就别想好过。”
 
 ===Original===
 “It seems then,” muttered Thibault, swearing to himself, “that my wish has again turned to the advantage of someone else! Ah! my friend, black wolf, I have still something to learn, but, confound it all! I will in future think so well over my wishes before expressing them that the pupil will become master… but to whom does that voice, that I seem to know, belong?” Thibault continued, trying to recall it, “for the voice is familiar to me, of that I am certain!”
@@ -5592,7 +5592,7 @@ Scarcely was the wish uttered, when the door of communication between Suzanne’
 
 一股对执达吏太太的强烈怒火攫住了蒂博。
 
-“啊！你这奸细！”他暗自呼道，“我倒不惜一切，盼着你丈夫——你那个好端端、正直的丈夫——此刻一脚迈进房门，撞破你们的勾当。”
+“啊！你这负心人！”他暗自呼道，“我倒不惜一切，盼着你丈夫——你那个好端端、正直的丈夫——此刻一脚迈进房门，撞破你们的勾当。”
 
 话音未落，苏珊娜房间与马格卢瓦先生房间之间那扇里门便猛地大开，她丈夫走了进来，头上戴着一顶硕大无朋的睡帽，那模样倒使他的身量瞧上去足有五尺来高，手里擎着一支点亮的蜡烛。
 
@@ -5666,13 +5666,13 @@ The Baron, also, evidently detected nothing more, for with a coolness and ease o
 ===Chinese===
 “等等，等等，马格卢瓦先生！”老爷说道，“咱们得先把尊夫人安顿到一张扶手椅里，让她躺得舒坦些；女人家最懊恼的，莫过于不幸晕过去的时候没能舒舒服服地躺着。”
 
-“您说得对，老爷；咱们先把她扶到扶手椅里。……噢，苏珊娜！可怜的苏珊娜！这种事到底是怎么发生的呢？”
+“您说得对，老爷；咱们先把她扶到扶手椅里……噢，苏珊娜！可怜的苏珊娜！这种事到底是怎么发生的呢？”
 
 “我亲爱的朋友，我至少求您一件事，大半夜的在您府上撞见我，可千万别往坏处想我！”
 
 “哪里哪里，老爷，”执达吏答道，“您对我们厚赐的友谊，再加上马格卢瓦太太的贞操，对我来说便是足够的担保了，无论什么时候我的寒舍能蒙您大驾光临，我都是高兴的。”
 
-“三重的彩头大笨蛋！”鞋匠咕哝道，“要不，我倒该叫他一个双料的装假老手。……管他哪个呢！咱们且瞧老爷这一回怎么脱身。”
+“彻头彻尾的大笨蛋！”鞋匠咕哝道，“要不，我倒该叫他一个双料的装假老手……管他哪个呢！咱们且瞧老爷这一回怎么脱身。”
 
 ===Original===
 “Nevertheless,” continued Maître Magloire, dipping a handkerchief into some aromatic water, and bathing his wife’s temples with it, “nevertheless, I am curious to know how my poor wife can have received such a shock.”
@@ -5734,7 +5734,7 @@ The Baron made a gesture of assent, and went on:
 
 “您好心称作宝贵的那条性命，正担着风险？”
 
-“这会儿不了啦，有我在这里呢。”
+“这会儿不了，有我在这里呢。”
 
 “可您倒是告诉我呀，老爷，到底出了什么事？我原想问我太太，可您也瞧见了，她还答不上话呢。”
 
@@ -5808,7 +5808,7 @@ The good man, now easier in his mind, began slapping his wife’s palms with his
 
 “对，对，我可怜的苏珊娜！老爷，帮我掰开她的手，我好拍她的手心。”
 
-韦兹领主尽力相助，与马格卢瓦先生一道；两人合力，总算掰开了马格卢瓦太太紧攥的双手。
+韦兹领主尽力相助马格卢瓦先生，两人合力，总算掰开了马格卢瓦太太紧攥的双手。
 
 这位老实人心里松快了些，便开始用他那双胖乎乎的小手拍打起太太的手心来，一边拍，一边仍把耳朵竖起来听男爵那段有趣而又真实的故事的下半段。
 
@@ -6038,7 +6038,7 @@ But all at once the Bailiff stayed his hand, and stood as if arrested like a sch
 ===Chinese===
 “噢！这卑鄙的小人！”执达吏怒吼一声，一把抓起男爵搁在椅上的那把剑，从鞘中抽了出来，随即朝妻子所指的那扇窗子奔过去，“他最好别藏在这窗帘后头，不然我把他像串田鹬一样串起来，”说着便朝那窗帘帷子一剑两剑地捅了过去。
 
-可执达吏的手突然停住了，他僵在那里，活像一个被当场拿住的越界学童；他棉睡帽底下的头发一根根竖了起来，这顶做丈夫的睡帽也跟着痉挛似地颤动起来。剑从他发抖的手中滑落，“当啷”一声掉在地上。原来他从窗帘后头瞧见了蒂博——正如哈姆雷特（Hamlet）一剑刺死波洛涅斯（Polonius）、以为是杀了杀父仇人一样，他呢，本以为是对着空处一刺，险些就把昨夜的酒友——那个早有工夫证明自己是假朋友的——给结果了。况且他用剑尖挑开窗帘的当儿，瞧见蒂博的不止执达吏一个。他太太和韦兹领主也都撞见了这意想不到的一幕，两人齐声惊叫起来。他们把那套谎话编得如此天花乱坠，却万没想到自己竟离真相这么近。男爵呢，不但看清了窗帘后头有个男人，更认出了那男人就是蒂博。
+可执达吏的手突然停住了，他僵在那里，活像一个被当场拿住的越界学童；他棉睡帽底下的头发一根根竖了起来，这顶夫婿睡帽也跟着痉挛似的颤动起来。剑从他发抖的手中滑落，“当啷”一声掉在地上。原来他从窗帘后头瞧见了蒂博——正如哈姆雷特（Hamlet）一剑刺死波洛涅斯（Polonius）、以为是杀了杀父仇人一样，他呢，本以为是对着空处一刺，险些就把昨夜的酒友——那个早有工夫证明自己是假朋友的——给结果了。况且他用剑尖挑开窗帘的当儿，瞧见蒂博的不止执达吏一个。他太太和韦兹领主也都撞见了这意想不到的一幕，两人齐声惊叫起来。他们把那套谎话编得如此天花乱坠，却万没想到自己竟离真相这么近。男爵呢，不但看清了窗帘后头有个男人，更认出了那男人就是蒂博。
 
 ===Original===
 “Damn me!” he exclaimed, as he went nearer to him, “if I mistake not, this is my old acquaintance, the man with the boar-spear!”
@@ -6056,7 +6056,7 @@ But all at once the Bailiff stayed his hand, and stood as if arrested like a sch
 
 “怎么！怎么！玩野猪矛的朋友？”执达吏问，牙齿捉对儿厮打，“无论如何，但愿他这会儿没把那野猪矛带在身上！”说着便躲到妻子身后去寻庇护。
 
-“别怕，别怕，不用慌，”韦兹领主说，“就算他把它带在身上，我保管它在他手里待不长。那么，偷猎先生，”他转向蒂博接着说，“您在维莱-科特雷（Villers-Cotterets）的林子里偷猎奥尔良公爵（the Duke of Orleans）殿下的野味还不满足，又得到我这朋友马格卢瓦师傅的地盘上来明火执仗地打 excursion、上这儿偷猎来了？”
+“别怕，别怕，不用慌，”韦兹领主说，“就算他把它带在身上，我保管它在他手里待不长。那么，偷猎先生，”他转向蒂博接着说，“您在维莱-科特雷（Villers-Cotterets）的林子里偷猎奥尔良公爵（the Duke of Orleans）殿下的野味还不满足，又得到我这朋友马格卢瓦师傅的地盘上来明火执仗地跑出来、上这儿偷猎来了？”
 
 “偷猎的！您说？”执达吏叫道，“蒂博先生（Monsieur Thibault）不是个地主，不是好些田产的业主，不是靠着他那一百亩地的出息、住着自家的乡间别墅过活的人吗？”
 
@@ -6222,7 +6222,7 @@ And the bride herself﻿—Thibault stared at her with wild fixed eyes; he endea
 Agnelette!
 
 ===Chinese===
-那鸟儿为迎接这明媚而意外的一天而唱出的歌喉，那朵花仿佛拿自己的光华来感谢太阳前来探望它而绽放的明亮，那一片欢腾的乐声——它们告诉这个迷途而不幸的汉子，他的同类正与万物一道，在苍穹之下共同欢庆——这一切喜悦的芬芳，这一派蓬勃涌现的幸福，并不能给蒂博的心头带回半分宁静，反倒更添了他胸中的怒火与苦涩。他巴不得整个天下都像他自己的灵魂一般阴沉晦暗。一开头听见那支乡野乐队渐近的声响时，他还想过远远地躲开；可有一股力量——在他看来比他的意志更为强大——竟把他钉在了原地，动弹不得；于是他藏身到橡树的树洞里，等着。欢快的嗓音、活泼的歌声，夹杂在小提琴和高音双簧管的乐音里，阵阵传来；时不时地放一声枪，或是炸响一个炮仗；蒂博断定，这诸般欢庆的声响，定是哪家村里办喜事娶亲闹出来的。他猜得不错，因为不多时他便瞧见一队乡民鱼贯而来，个个都穿上了自己最好的衣裳，五颜六色的长绸带在风里飘飘荡荡，有的系在妇人的腰间，有的从汉子的帽檐上或纽扣眼里垂下来。他们从哈姆（Ham）那条长长的小巷尽头现出身来。
+那鸟儿为迎接这明媚而意外的一天而唱出的歌喉，那朵花仿佛拿自己的光华来感谢太阳前来探望它而绽放的明亮，那一片欢腾的乐声——它们告诉这个迷途而不幸的汉子，他的同类正与万物一道，在苍穹之下共同欢庆——这一切喜悦的芬芳，这一派蓬勃涌现的幸福，并不能给蒂博的心头带回半分宁静，反倒更添了他胸中的怒火与苦涩。他巴不得整个天下都像他自己的灵魂一般阴沉晦暗。一开头听见那支乡野乐队渐近的声响时，他还想过远远地躲开；可有一股力量——在他看来比他的意志更为强大——竟把他钉在了原地，动弹不得；于是他藏身到橡树的树洞里，等着。欢快的嗓音、活泼的歌声，夹杂在小提琴和高音双簧管的乐音里，阵阵传来；时不时地放一声枪，或是炸响一个炮仗；蒂博断定，这诸般欢庆的声响，定是哪家村里办喜事娶亲闹出来的。他猜得不错，因为不多时他便瞧见一队乡民鱼贯而来，个个都穿上了自己最好的衣裳，五颜六色的长绸带在风里飘飘荡荡，有的系在妇人的腰间，有的从汉子的帽檐上或纽扣眼里垂下来。他们从阿姆（Ham）那条长长的小巷尽头现出身来。
 
 打头的是那几个琴师；随后跟着几个庄稼汉，其中几张面孔，蒂博凭他们身上的号衣认出是韦兹领主（the lord of Vez）麾下的看林人。再往后是昂古勒旺（Engoulevent），第二号猎手，正挽着一位双目失明的老妇人，那老妇人也和别人一样浑身上下缀满了彩带；接着是韦兹城堡（the Castle of Vez）的总管，大约是代这位小猎手的父亲出席的，正挽着新娘。
 
@@ -6348,7 +6348,7 @@ Ah! if he had but known! to him and not to Marcotte would he have willed that ev
 And if only ambition had not taken such hold upon him, had not borne him on the wings of pride above his sphere, what happiness might have been his, as the clever workman, able to earn as much as six francs a day, with Agnelette for his charming little housekeeper! For he had certainly been the one whom Agnelette had first loved; perhaps, although marrying another man, she still loved him. And as Thibault sat pondering over these things, he became conscious that time was passing, that night was approaching.
 
 ===Chinese===
-那么，那另一个男人又是谁呢？便是那个卑鄙的小人昂古勒旺——正是他当初蒂博蹲在树上时把他给瞅了出来，又是他在灌木丛里寻见了那杆野猪矛，这才害得蒂博挨了马尔科特好一顿皮鞭。
+那么，那另一个男人又是谁呢？便是那个卑鄙的小人昂古勒旺——正是他当初在蒂博蹲在树上时把他给瞅了出来，又是他在灌木丛里寻见了那杆野猪矛，这才害得蒂博挨了马尔科特好一顿皮鞭。
 
 啊！早知如此！他当初发愿降灾时，要降的灾祸便该落在昂古勒旺身上，而不是马尔科特身上！他从前受那皮鞭抽打的皮肉之苦，比起他此刻所煎熬的这份心头之苦来，又算得了什么！
 
@@ -6480,7 +6480,7 @@ François seated himself so as to be able to see the person he was expecting, wh
 
 “我明白了；我完全明白了。你家老爷沃帕丰领主，爱上了蒙-戈贝尔伯爵夫人，这会儿你正等着香槟替你从那位太太那儿捎一封信来。”
 
-“*Optimé*（好极了）！”这正是拉乌尔先生幼弟的那位家庭教师常说的口头禅。
+“好极了（*Optimé*）！就像拉乌尔先生幼弟的那位家庭教师常说的。”
 
 ===Original===
 “My Lord Raoul is a lucky fellow!”
@@ -6788,7 +6788,7 @@ And he made haste towards his hut, intending, like Narcissus, to enjoy his own b
 “Pah!” he said, “what pigs these peasants are! I wonder how they *can* live in this dirty sort of way!”
 
 ===Chinese===
-蒂博发觉自个儿竟穿上了这么一身叫人欢喜的行头，乐得心花怒放；那一股理所当然的虚荣心一起，他便迫不及待地想立刻瞧瞧，这身装扮配在自个儿脸上到底是何等模样。可这是黑灯瞎火的野地里，到哪儿去照镜子呢？他四下一望，瞧见离自家的小屋不过一箭之地。
+蒂博发觉自个儿竟穿上了这么一身叫人欢喜的行头，乐得心花怒放；在这种情形下自然而然生出一股虚荣心，他便迫不及待地想立刻瞧瞧，这身装扮配在自个儿脸上到底是何等模样。可这是黑灯瞎火的野地里，到哪儿去照镜子呢？他四下一望，瞧见离自家的小屋不过一箭之地。
 
 “啊！对啦！”他说，“再没有比这更便当的了，我那儿有面镜子呢。”
 
@@ -6804,7 +6804,7 @@ However, the candle was alight, which was the chief matter, and Thibault now too
 ===Chinese===
 好在蜡烛是点着了，这才是头等要紧的事。蒂博当下把镜子摘下来，端到烛光底下，对着镜子端详起自个儿来。目光才一触到镜中的影像，他便失声惊呼起来——他瞧见的已不再是他自个儿了，或者更准确地说，镜中人精神上仍是蒂博，身子上却已不是蒂博了。他的魂魄已经钻进了一个二十五六岁的俊俏少年的躯壳里，那少年生着一双蓝眼睛、两瓣桃花似的鲜嫩脸颊、红红的嘴唇、雪白的牙齿；一句话，他已钻进了沃帕丰男爵拉乌尔（the Baron Raoul de Vauparfond）的身体里。这一来，蒂博便记起自个儿挨了那一马鞭、又撞了那一马之后，在心头火起之际所发下的那个愿来。他那时许的愿是：但愿二十四个钟头里，他自家能做沃帕丰男爵，而沃帕丰男爵做蒂博。如今这桩原以为讲不通的怪事，便一下子讲通了——为什么那昏倒在大路上的人，穿着的是他的衣裳，顶着的是他的脸。
 
-“可有一桩事我不能忘，”他自言自语道，“那就是，我虽像是站在这儿，其实并不真在这儿，而是躺在外头那儿的，所以我得小心着些，这二十四个钟头里，我既冒冒失失地离开了自家，可不能让自家吃上什么无可挽回的亏。得了吧，沃帕丰先生，别这么娇气了；把这个可怜人抬进去，把他轻轻地搁在这张床上吧。”虽说凭着那一身贵族的 instinct，沃帕丰先生觉得这活计实在叫他作呕，蒂博却鼓起勇气，一把将自家的肉身抱了起来，从大路上抱到了床上。把这条肉身安顿妥当之后，他吹灭了蜡烛——生怕这另一个自家在转醒之前出什么差池；接着小心把门锁上，把钥匙藏进一个树洞里——他往常不愿随身带钥匙时，总把它搁在那儿。
+“可有一桩事我不能忘，”他自言自语道，“那就是，我虽像是站在这儿，其实并不真在这儿，而是躺在外头那儿的，所以我得小心着些，这二十四个钟头里，我既冒冒失失地离开了自家，可不能让自家吃上什么无可挽回的亏。得了吧，沃帕丰先生，别这么娇气了；把这个可怜人抬进去，把他轻轻地搁在这张床上吧。”虽说凭着那一身贵族的本能，沃帕丰先生觉得这活计实在叫他作呕，蒂博却鼓起勇气，一把将自家的肉身抱了起来，从大路上抱到了床上。把这条肉身安顿妥当之后，他吹灭了蜡烛——生怕这另一个自家在转醒之前出什么差池；接着小心把门锁上，把钥匙藏进一个树洞里——他往常不愿随身带钥匙时，总把它搁在那儿。
 
 ===Original===
 The next thing to do was to get hold of the horse’s bridle and mount into the saddle. Once there, Thibault had a preliminary moment of some uneasiness, for, having travelled more on foot than on horseback, he was not an accomplished rider, and he naturally feared that he might not be able to keep his seat when the horse began to move. But it seemed, that, while inheriting Raoul’s body, he also inherited his physical qualities, for the horse, being an intelligent beast, and perfectly conscious of the momentary want of assurance on the part of his rider, made an effort to throw him, whereupon Thibault instinctively gathered up the reins, pressed his knees against the horse’s sides, dug his spurs into them, and gave the animal two or three cuts of the whip, which brought it to order on the spot.
@@ -6814,7 +6814,7 @@ Thibault, perfectly unknown to himself, was a past master in horsemanship. This 
 ===Chinese===
 接下来要做的，便是抓住马笼头，翻身上了鞍子。一坐上去，蒂博心里先打了个小鼓，因为他往常赶路多是靠两条腿走路，骑马的时候少，算不得什么好骑手，自然生怕马一动起来，他便坐不稳当。可看样子，他既承继了拉乌尔的身子，便也承继了他那一身本事——原来那匹马是个灵性十足的畜生，察觉出骑马的人这一时三刻心里有点发虚，便存心要颠他下来；蒂博见状，不由自主地一收缰绳，两膝一夹马腹，马刺往里一扎，又赏了那畜生两三鞭，登时将它治得服服帖帖。
 
-蒂博自个儿全然不知，他竟已是一位精于骑术的大行家了。这一场与马的小小较量，更叫蒂博深切体味到自个儿这副"一分为二"的光景。论身子，他上上下下、彻头彻尾都是沃帕丰男爵拉乌尔；可论魂魄，他到底还是蒂博。如此说来，那位把身子借给他的少年老爷，其魂魄此刻正昏昏沉睡在那个不省人事的蒂博的躯壳里——也就是他留在小屋床上的那一个。
+蒂博自个儿全然不知，他竟已是一位精于骑术的大行家了。这一场与马的小小较量，更叫蒂博深切体味到自个儿这副“一分为二”的光景。论身子，他上上下下、彻头彻尾都是沃帕丰男爵拉乌尔；可论魂魄，他到底还是蒂博。如此说来，那位把身子借给他的少年老爷，其魂魄此刻正昏昏沉睡在那个不省人事的蒂博的躯壳里——也就是他留在小屋床上的那一个。
 
 ===Original===
 The division of substance and spirit between himself and the Baron, however, left him with a very vague idea of what he was going, or would have, to do. That he was going to Mont-Gobert in answer to the Countess’s letter, so much he knew. But what was in the letter? At what hour was he expected? How was he to gain admission to the Castle? Not one of these questions could he answer, and it only remained for him to discover what to do, step by step, as he proceeded. Suddenly it flashed across him that probably the Countess’s letter was somewhere on his person. He felt about his dress, and, sure enough, inside the side pocket of his coat was something, which by its shape, seemed to be the article he wanted. He stopped his horse, and putting his hand into his pocket, drew out a little scented leather case lined with white satin. In one side of the case were several letters, in the other only one; no doubt the latter would tell him what he wanted to know, if he could once get to read it. He was now only a short distance from the village of Fleury, and he galloped on hoping that he might find a house still lighted up. But villagers go to bed early, in those days even earlier than they do now, and Thibault went from one end of the street to the other without seeing a single light. At last, thinking he heard some kind of movement in the stables of an Inn, he called. A stable boy sallied out with a lantern, and Thibault, forgetting for the moment that he was a lord, said: “Friend, could you show me a light for a moment? You would be doing me a service.”
@@ -6828,9 +6828,7 @@ The division of substance and spirit between himself and the Baron, however, lef
 ===Chinese===
 然而，他与男爵这身子与魂魄的一分为二，叫他对自个儿要去干什么、该怎么干，心里头一片糊涂。他只知道，自个儿这是要上蒙-戈贝尔（Mont-Gobert）去，为的是回伯爵夫人那封信——这点他是明白的。可那信里写了些什么？约的是几时？他该怎样进那座城堡才好？这些问题他一个也答不上来，只可走一步看一步，边走边摸出门道来。忽然他心头一亮：说不定伯爵夫人那封信就在他身上哪个地方。他在衣裳上上下下摸了一遍，果不其然，外套侧面的口袋里有样东西，凭那形状，正像是他要找的物件。他勒住马，伸手进口袋一掏，摸出一只熏了香的小皮匣子，里子是白缎子的。匣子一面放着好几封信，另一面却只一封；不用说，只要他能读到这封信，它定能把他想知道的事告诉他。这会儿他离弗勒里（Fleury）村已没多远了，便策马飞奔过去，指望能撞见一户还亮着灯的人家。可庄稼人睡得早，那年头比现在睡得更早，蒂博从街头跑到街尾，一盏灯也没瞧见。末了，他以为听见一家客栈的马厩里有点响动，便高声叫唤起来。一个小马夫提着盏灯笼钻了出来，蒂博一时忘了自个儿如今是个老爷了，便道：“朋友，借个火使使成不成？这可就帮了我大忙了。”
 
-“就为这点子事，你把人家从被窝里叫起来？”小马夫粗声粗气地回道，“你可真是个好后生，你！”
-
-说罢便背过身去，正要钻回马厩，蒂博一看不对路，连忙提高嗓门喝道：
+“就为这点子事，你把人家从被窝里叫起来？”小马夫粗声粗气地回道，“你可真是个好后生，你！”说罢便背过身去，正要钻回马厩，蒂博一看不对路，连忙提高嗓门喝道：
 
 “听着，小子！把灯笼给我提过来借个火，不然我叫你尝尝我马鞭的滋味！”
 
@@ -6932,9 +6930,9 @@ Then the maid suddenly stood still a moment with her head bent, listening.
 
 “可谁来看着它呢？”
 
-“嗨，自然是克拉莫瓦西（Cramoisi）了，一向都是他管的。”
+“嗨，自然是克拉莫西（Cramoisi）了，一向都是他管的。”
 
-“啊，是了，没错，”蒂博说道，装出这些关节他都烂熟于胸的样子，“克拉莫瓦西会照看好它的。”
+“啊，是了，没错，”蒂博说道，装出这些关节他都烂熟于胸的样子，“克拉莫西会照看好它的。”
 
 “来呀，来呀，”侍女说道，“我们得赶紧才是，不然夫人又要怪我们在走廊里磨磨蹭蹭的了。”她说出这话——正好应了写给拉乌尔那封信里的一句——便笑了起来，露出一口珍珠似的皓齿；蒂博只觉得，比起钻进走廊里去，他倒宁可先在这园子里磨蹭一会儿。
 
@@ -6944,13 +6942,13 @@ Then the maid suddenly stood still a moment with her head bent, listening.
 
 “我好像听见一根树枝叫谁踩得嘎吱一响。”
 
-“多半吧，”蒂博说，“想必是克拉莫瓦西的脚。”
+“多半吧，”蒂博说，“想必是克拉莫西的脚。”
 
 “那您就更该当心着些才是……不管怎么说，在外头这儿。”
 
 “我不懂你的意思。”
 
-“您不知道克拉莫瓦西是我的未婚夫吗？”
+“您不知道克拉莫西是我的未婚夫吗？”
 
 ===Original===
 “Ah! to be sure! But when I am alone with you, my dear Rose, I always forget that.”
@@ -7034,7 +7032,7 @@ And drawing Thibault after her, she ran up the remaining stairs to the corridor,
 
 “我凭信仰起誓，”他说道，“今儿晚上我若叫蒂博，不叫拉乌尔，我便把你抱上阁楼去，才不在这儿二楼上就停下呢！”
 
-正在这时，只听得一扇门在铰链上"吱呀"一声开了。
+正在这时，只听得一扇门在铰链上“吱呀”一声开了。
 
 “快，快，先生！”侍女说道，“夫人等得不耐烦了。”
 
@@ -7052,7 +7050,7 @@ The central medallion was surrounded by a series of panels, on which were painte
 ===Chinese===
 蒂博发觉自己已置身于伯爵夫人的房中。倘若说，执达吏马格卢瓦师傅那些从奥尔良公爵（the Duke of Orleans）殿下杂物间里搬来的华美家具，曾叫蒂博惊叹不已，那么，伯爵夫人这间屋子里的精巧、和谐与雅致，便使他满心沉醉的欢喜了。这个林子里长大的粗野汉子，便是做梦也未曾见过这般景象；因为凡是人心中了无概念的事物，做梦也是梦不出来的。
 
-两扇窗子都挂着双层帘子，一层是镶着花边的白绸，另一层是浅淡的瓷青蓝缎，上头绣着银色的花朵。床铺与梳妆台的帷幔与窗帘同一式样，几乎埋在瓦朗西安花边的云堆里。四壁挂着极淡的玫瑰色丝绸，外面又罩着一层厚厚的印度细纱褶皱，轻妙如织就的空气，门缝里透进一丝风，便如薄雾的波涛般荡漾起伏。天花板上绘着一幅布歇（Boucher）所作的圆形画，画的是维纳斯梳妆；她正将女人各式衣饰一件件递给她那些小爱神，如今这些衣饰都已分发完毕，只除下女神的那条腰裙。
+两扇窗子都挂着双层帘子，一层是镶着花边的白绸，另一层是浅淡的瓷青蓝缎，上头绣着银色的花朵。床铺与梳妆台的帷幔与窗帘同一式样，几乎埋在瓦朗西安花边的云堆里。四壁挂着极淡的玫瑰色丝绸，外面又罩着一层厚厚的印度细纱褶皱，轻妙如织就的空气，门缝里透进一丝风，便如薄雾的波涛般荡漾起伏。天花板上绘着一幅布歇（Boucher）所作的圆形画，画的是维纳斯梳妆；她正将女人各式衣饰一件件递给她那些小爱神，如今这些衣饰都已分发完毕，只除下女神的那条腰带。
 
 这幅中央圆画四周环着一圈嵌板，板上画着尼多斯（Cnidos）、帕福斯（Paphos）和阿玛图斯（Amathus）的假想风光。全套家具——靠背椅、扶手椅、长榻、对坐椅——全蒙着与窗帘相同的瓷青缎子；地毯底色作浅碧水色，上头撒满一束束蓝矢车菊、粉红的罂粟和白色的雏菊。桌子是花梨木的，墙角柜是印度漆器的；整间屋子由两座烛台上粉色蜡烛的柔光轻轻照亮。一股若有若无、妙不可言的幽香弥漫在空气里，说不清出自哪一种香精，因为它几乎算不得是一股香气，倒更像一缕芳息——正如《埃涅阿斯纪》（*Aeneid*）里的埃涅阿斯，便是凭着这一类芬芳的气息，认出了他母亲的临在。
 
@@ -7144,7 +7142,7 @@ Thibault took the soft, sweet hand in his own and kissed it; never had his lips 
 
 “我正等着您来告诉我呢，伯爵夫人。我自知清白无辜，您怎能指望我来自我指控呢？”
 
-“好罢！那我在走廊里磨蹭那一桩，便不先提了。”
+“好罢！那你在走廊里磨蹭那一桩，便不先提了。”
 
 “噢，求您了，咱们偏要提提这一桩！您怎么想得到，伯爵夫人，我明知您这钻石中的钻石在等着我，反倒会停下脚步去捡一颗假珠子呢？”
 
@@ -7312,7 +7310,7 @@ And, as if to await this sentence, Thibault fell on his knees before the Countes
 
 “等着伯爵，把他杀了。”蒂博斩钉截铁地说——他眼睁睁看着到手的福气又要从他手边溜走，眼看要失去他这凌驾一切之上的、野心勃勃一心想弄到手的东西，恨得直咬牙。
 
-“杀了他！杀了伯爵？你疯了吗，拉乌尔？不行，不行，你赶快逃，赶快救你自己。……莉赛特！莉赛特！领男爵打我梳妆室那边出去。”蒂博虽还挣扎，莉赛特连推带搡，到底把他安然送走了。真是分秒不差！只听得宽大的正楼梯上已传来上楼的脚步声。伯爵夫人对那她以为是拉乌尔的人丢下最后一句情话，便一溜烟闪进了自己的卧房，蒂博则跟着莉赛特去了。她领着他飞快穿过走廊——克拉莫西正在走廊那一头望风；接着进了一间屋子，穿过这间又进另一间，末了进了一间小些的，通向一座小塔楼；到了这儿，逃命的二人又踏上一道楼梯，与他们方才上来的那道相对应，可赶到楼下，却发现门锁着。莉赛特，蒂博仍跟着她，折回几级，进了一间像是账房的小屋，里头有一扇对着花园的窗子；她把窗子推开。窗子离地不过几尺，蒂博纵身一跃，安然落在下头。
+“杀了他！杀了伯爵？你疯了吗，拉乌尔？不行，不行，你赶快逃，赶快救你自己……莉赛特！莉赛特！领男爵打我梳妆室那边出去。”蒂博虽还挣扎，莉赛特连推带搡，到底把他安然送走了。真是分秒不差！只听得宽大的正楼梯上已传来上楼的脚步声。伯爵夫人对那她以为是拉乌尔的人丢下最后一句情话，便一溜烟闪进了自己的卧房，蒂博则跟着莉赛特去了。她领着他飞快穿过走廊——克拉莫西正在走廊那一头望风；接着进了一间屋子，穿过这间又进另一间，末了进了一间小些的，通向一座小塔楼；到了这儿，逃命的二人又踏上一道楼梯，与他们方才上来的那道相对应，可赶到楼下，却发现门锁着。莉赛特，蒂博仍跟着她，折回几级，进了一间像是账房的小屋，里头有一扇对着花园的窗子；她把窗子推开。窗子离地不过几尺，蒂博纵身一跃，安然落在下头。
 
 “你知道你的马在哪儿，”莉赛特喊道，“翻身上马，到了沃帕丰（Vauparfond）之前别停下。”
 
@@ -7380,7 +7378,7 @@ He had until nine o’clock that evening; but would he live till then? This ques
 At last, with a terrible effort, and suffering the while excruciating pain, Thibault succeeded in dragging himself on to one knee. He could then make out people walking along a road not far off on their way to market, and he tried to call to them, but the blood filled his mouth and nearly choked him. So he put his hat on the point of his knife and signalled to them like a shipwrecked mariner, but his strength again failing, he once more fell back unconscious. In a little while, however, he again awoke to sensation; he appeared to be swaying from side to side as if in a boat. He opened his eyes; the peasants, it seemed, had seen him, and although not knowing who he was, had had compassion on this handsome young man lying covered with blood, and had concocted a sort of handbarrow out of some branches, on which they were now carrying him to Villers-Cotterets. But by the time they reached Puiseux, the wounded man felt that he could no longer bear the movement, and begged them to put him down in the first peasant’s hut they came to, and to send a doctor to him there. The carriers took him to the house of the village priest, and left him there, Thibault before they parted, distributing gold among them from Raoul’s purse, accompanied by many thanks for all their kind offices. The priest was away saying mass, but on returning and finding the wounded man, he uttered loud cries of lamentation.
 
 ===Chinese===
-终于，蒂博拼了命地一使力，一边痛得钻心彻骨，一边到底撑着跪起了一条腿。这时他已能瞧见不远处的路上有人走过，是去赶集的，他便想出声唤他们，可血涌进嘴里，险些把他呛死。于是他把帽子挑在刀尖上，像落难的水手那样朝他们打信号，但气力再一次不济，他又昏了过去。不过片刻之后，他又恢复了知觉；只觉得自己左摇右晃，仿佛坐在船上。他睁开眼来；原来那些庄稼人瞧见了他，虽不认得他是谁，却怜悯这个血泊里躺着的英俊青年，便用树枝扎成一副简易担架，正抬着他往维莱-科特雷（Villers-Cotterets）去。可待抬到皮瑟勒（Puiseux），伤者已觉得再也受不住这一路颠簸，便求他们就近找头一家农舍把他放下，再替他请个医生来。抬担架的人把他送到了本堂神父的宅子里，安顿下来；临别之际，蒂博从拉乌尔的钱袋里掏出金币，散给他们每人一枚，对这一路上种种照应千恩万谢。神父出门做弥撒去了，待他回来瞧见这个伤者，顿时发出了大声的哀号。
+终于，蒂博拼了命地一使力，一边痛得钻心彻骨，一边到底撑着跪起了一条腿。这时他已能瞧见不远处的路上有人走过，是去赶集的，他便想出声唤他们，可血涌进嘴里，险些把他呛死。于是他把帽子挑在刀尖上，像落难的水手那样朝他们打信号，但气力再一次不济，他又昏了过去。不过片刻之后，他又恢复了知觉；只觉得自己左摇右晃，仿佛坐在船上。他睁开眼来；原来那些庄稼人瞧见了他，虽不认得他是谁，却怜悯这个血泊里躺着的英俊青年，便用树枝扎成一副简易担架，正抬着他往维莱-科特雷（Villers-Cotterets）去。可待抬到皮瑟（Puiseux），伤者已觉得再也受不住这一路颠簸，便求他们就近找头一家农舍把他放下，再替他请个医生来。抬担架的人把他送到了本堂神父的宅子里，安顿下来；临别之际，蒂博从拉乌尔的钱袋里掏出金币，散给他们每人一枚，对这一路上种种照应千恩万谢。神父出门做弥撒去了，待他回来瞧见这个伤者，顿时发出了大声的哀号。
 
 ===Original===
 Had he been Raoul himself, Thibault could not have found a better hospital. The priest had at one time been Curé of Vauparfond, and while there had been engaged to give Raoul his first schooling. Like all country priests, he knew, or thought he knew, something about doctoring; so he examined his old pupil’s wound. The knife had passed under the shoulder-blade, through the right lung, and out between the second and third ribs.
@@ -7452,7 +7450,7 @@ Before long it seemed to him that some sort of hot burning pan was being inserte
 His whole life﻿—and his life had really only existed since his first acquaintance with the black wolf﻿—passed before him. He saw himself following, and failing to hit the buck; saw himself tied to the oak-tree, and the blows of the strap falling on him; saw himself and the black wolf drawing up their compact; saw himself trying to pass the devil’s ring over Agnelette’s finger; saw himself trying to pull out the red hairs, which now covered a third of his head. Then he saw himself on his way to pay court to the pretty Madame Polet of the mill, meeting Landry, and getting rid of his rival; pursued by the farm servants, and followed by his wolves. He saw himself making the acquaintance of Madame Magloire, hunting for her, eating his share of the game, hiding behind the curtains, discovered by Maître Magloire, flouted by the Baron of Vez, turned out by all three. Again he saw the hollow tree, with his wolves couching around it and the owls perched on its branches, and heard the sounds of the approaching violins and hautboy and saw himself looking, as Agnelette and the happy wedding party went by. He saw himself the victim of angry jealousy, endeavouring to fight against it by the help of drink, and across his troubled brain came the recollection of François, of Champagne, and the Innkeeper; he heard the galloping of Baron Raoul’s horse, and he felt himself knocked down and rolling in the muddy road. Then he ceased to see himself as Thibault; in his stead arose the figure of the handsome young rider whose form he had taken for a while. Once more he was kissing Lisette, once more his lips were touching the Countess’s hand; then he was wanting to escape, but he found himself at a crossroad where three ways only met, and each of these was guarded by one of his victims: the first, by the spectre of a drowned man, that was Marcotte; the second, by a young man dying of fever on a hospital bed, that was Landry; the third, by a wounded man, dragging himself along on one knee, and trying in vain to stand up on his mutilated leg, that was the Comte de Mont-Gobert.
 
 ===Chinese===
-他这一生——而他这一生，其实是从与那头黑狼相识之后才算真正开始的——一幕幕在眼前掠过。他看见自己追赶那头雄鹿，却失了手；看见自己被绑在橡树上，皮带一下下抽在身上；看见自己与那头黑狼订下盟约；看见自己想把那枚魔鬼的戒指套上阿涅莱特（Agnelette）的手指；又看见自己拼命想拔掉那一头红发——那红发如今已占去了他大半个脑袋。随后，他看见自己前去向磨坊那位俏丽的波莱太太（Madame Polet）献殷勤，遇见朗德里（Landry），又除掉了这个情敌；看见自己被庄户人家追赶，身后跟着他那群狼。他看见自己结识了马格卢瓦太太（Madame Magloire），替她打猎，分吃猎物，躲在帘子后面，被马格卢瓦师傅当场撞破，遭韦兹男爵（the Baron of Vez）一顿奚落，终被那三个人一并轰出门去。他又一次看见那棵中空的老树，群狼伏在四周，猫头鹰栖在枝桠上，他听得渐渐近来的小提琴与高音双簧管的乐声，又看见自己站在那里望着——望着阿涅莱特与那一队快活的送亲队伍走过。他看见自己被怒火中烧的嫉妒所折磨，想借酒浇愁来与之对抗；在那纷乱的脑海中，又掠过弗朗索瓦（François）、香槟（Champagne）和那客栈老板的影子；他听见了男爵拉乌尔的坐骑疾驰而来的马蹄声，觉得自己被撞倒在地，在泥泞的路上打着滚。随后，他便不再以蒂博的身份看见自己了；取而代之的，是那个英俊青年骑手的身影——他这副皮囊，是他暂时借来一用的。他又一次在亲吻莉赛特（Lisette），又一次将嘴唇贴上了伯爵夫人的手；继而他想要逃走，却发觉自己置身于一个三岔路口，三条路各由一个被他害过的人把守：第一条路，由一个淹死鬼的幽魂把守，那是马尔科特（Marcotte）；第二条路，由一个年轻人把守，他正发着高烧、死在医院病床上，那是朗德里；第三条路，由一个伤者把守，他正单膝跪地拖着身子往前挪，那条残腿怎么也撑不起身来——那便是蒙-戈贝尔伯爵。
+他这一生——而他这一生，其实是从与那头黑狼相识之后才算真正开始的——一幕幕在眼前掠过。他看见自己追赶那头雄鹿，却失了手；看见自己被绑在橡树上，皮带一下下抽在身上；看见自己与那头黑狼订下盟约；看见自己想把那枚魔鬼的戒指套上阿涅莱特（Agnelette）的手指；又看见自己拼命想拔掉那一头红发——那红发如今已占去了他三分之一个脑袋。随后，他看见自己前去向磨坊那位俏丽的波莱太太（Madame Polet）献殷勤，遇见朗德里（Landry），又除掉了这个情敌；看见自己被庄户人家追赶，身后跟着他那群狼。他看见自己结识了马格卢瓦太太（Madame Magloire），替她打猎，分吃猎物，躲在帘子后面，被马格卢瓦师傅当场撞破，遭韦兹男爵（the Baron of Vez）一顿奚落，终被那三个人一并轰出门去。他又一次看见那棵中空的老树，群狼伏在四周，猫头鹰栖在枝桠上，他听得渐渐近来的小提琴与高音双簧管的乐声，又看见自己站在那里望着——望着阿涅莱特与那一队快活的送亲队伍走过。他看见自己被怒火中烧的嫉妒所折磨，想借酒浇愁来与之对抗；在那纷乱的脑海中，又掠过弗朗索瓦（François）、香槟（Champagne）和那客栈老板的影子；他听见了男爵拉乌尔的坐骑疾驰而来的马蹄声，觉得自己被撞倒在地，在泥泞的路上打着滚。随后，他便不再以蒂博的身份看见自己了；取而代之的，是那个英俊青年骑手的身影——他这副皮囊，是他暂时借来一用的。他又一次在亲吻莉赛特（Lisette），又一次将嘴唇贴上了伯爵夫人的手；继而他想要逃走，却发觉自己置身于一个三岔路口，三条路各由一个被他害过的人把守：第一条路，由一个淹死鬼的幽魂把守，那是马尔科特（Marcotte）；第二条路，由一个年轻人把守，他正发着高烧、在医院病床上奄奄一息，那是朗德里；第三条路，由一个伤者把守，他正单膝跪地拖着身子往前挪，那条残腿怎么也撑不起身来——那便是蒙-戈贝尔伯爵。
 
 ===Original===
 He fancied that as all these things passed before him, he told the history of them one by one, and that the priest, as he listened to this strange confession, looked more like a dying man, was paler and more trembling than the man whose confession he was listening to; that he wanted to give him absolution, but that he, Thibault, pushed him away, shaking his head, and that he cried out with a terrible laugh: “I want no absolution! I am damned! damned! damned!”
@@ -7492,7 +7490,7 @@ The twenty-four hours, during which he had lived another existence than his own,
 ===Chinese===
 年轻男爵那颤抖的灵魂离开躯壳的同一刹那，蒂博像从一场尽是骇人噩梦的躁动睡梦里醒过来似的，在床上坐起了身。他四下里被火围着，小屋的每一个角落都烧着了；起初他还以为这不过是那场噩梦的延续，可随后他听见了那一阵阵喊声：“巫师该死！术士该死！狼人该死！”他便明白，正有一场可怕的袭击落在他头上。
 
-火焰逼了过来，烧到了床边，他已经觉出那热度烤在身上；再过几秒钟，他就要被活活烧死在这熊熊火堆之中了。蒂博从床上一跃而起，抄起他的野猪矛（boar-spear），从小屋后门冲了出去。他的敌人们一见他冲过火光、从浓烟里钻出来，“打死他！”“打死他！”的喊声便加倍地响了起来。一两枪朝他放了过来；蒂博听见子弹从耳边嗖嗖飞过；朝他开枪的人身上穿着猎狼大将（the Grand Master）的号衣，蒂博便记起了韦兹领主（the lord of Vez）几天前对他发出的那一番威吓。
+火焰逼了过来，烧到了床边，他已经觉出那热度烤在身上；再过几秒钟，他就要被活活烧死在这熊熊火堆之中了。蒂博从床上一跃而起，抄起他的野猪矛（boar-spear），从小屋后门冲了出去。他的敌人们一见他冲过火光、从浓烟里钻出来，“打死他！”“打死他！”的喊声便加倍地响了起来。一两枪朝他放了过来；蒂博听见子弹从耳边嗖嗖飞过；朝他开枪的人身上穿着狼犬总管（the Grand Master）的号衣，蒂博便记起了韦兹领主（the lord of Vez）几天前对他发出的那一番威吓。
 
 这么说，他已落在法度的庇护之外了；人家可以像熏一只狐狸那样，把他从洞里熏出来；可以像射一头雄鹿那样，把他射倒。算蒂博走运，没有一颗子弹打中他，而那燃烧的小屋围出来的火圈本也不大，他没多会儿便安然冲到了火圈之外，重又躲进了那片广袤阴森的大森林——在这里，若不是那些正放火烧他屋子的下人们嚷个不住，那一片寂静本该和那一片黑暗一样深重的。他在一棵树下坐下来，把头埋进了两只手里。这四十八小时之内发生的事，一桩接一桩来得这样急，倒叫这位鞋匠有的是材料可供反复思量。
 
@@ -7528,7 +7526,7 @@ The woman in black went in, walked slowly towards the bed, stopped a moment to w
 Then she fell on her knees, praying and sobbing. Her prayer being ended, she rose again, kissed the pale forehead of the dead, and the blue marks of the wound through which the soul had fled.
 
 ===Chinese===
-蒂博走时没关门，他听见了轻盈的脚步声渐渐近来；床龛后头挂着一条哔叽帷幕，遮住了一扇门，必要的时候他可以从那儿退走，于是他便走过去躲到了帷幕背后。一个一身黑衣、蒙着黑面纱的女子，在门口停下，有些迟疑。另一个女子的头从她身前探出来，细细地朝屋里四下张望了一番。
+蒂博进门时没把门关上，他听见了轻盈的脚步声渐渐近来；床龛后头挂着一条哔叽帷幕，遮住了一扇门，必要的时候他可以从那儿退走，于是他便走过去躲到了帷幕背后。一个一身黑衣、蒙着黑面纱的女子，在门口停下，有些迟疑。另一个女子的头从她身前探出来，细细地朝屋里四下张望了一番。
 
 “我看夫人进去是稳妥的；我没瞧见附近有人，再者，由我替您放哨。”
 
@@ -7748,7 +7746,7 @@ Thibault was equally laconic.
 
 “您的情人听您这一桩桩责问，便替自己分辩起来，有的说辞尚好，有的却蹩脚；您听了却还算满意，正要饶恕他，莉赛特便慌慌张张地奔了进来，叫拉乌尔先生快逃，说是您的丈夫刚刚回来了。”
 
-“莉赛特说得不错，你除了是魔鬼，再不可能是别的了，”伯爵夫人阴恻恻地笑了一声，说道，“我想，咱们是能做得成一桩买卖的。……把你的话说完罢。”
+“莉赛特说得不错，你除了是魔鬼，再不可能是别的了，”伯爵夫人阴恻恻地笑了一声，说道，“我想，咱们是能做得成一桩买卖的……把你的话说完罢。”
 
 “于是您和您的丫鬟一同把反抗着的拉乌尔先生推进了梳妆室；莉赛特押着他穿过走廊，又过了两三间屋子；随后他们下了一道旋梯，那旋梯在城堡里与他们上来的那一翼相对的另一翼之中。逃命的人下到梯脚，却发现那门锁着；他们便奔进一间像是账房之类的屋子，莉赛特打开了窗，那窗子离地约莫七八英尺高。拉乌尔先生从这窗子里跳了下去，奔到马厩，发觉他的马还在，可腿筋已被人挑断；他便发下誓愿，倘若日后撞见伯爵，定要把伯爵的腿筋也挑断，一如伯爵挑断他这匹马的腿筋，因为他觉得，如此毫无必要地伤害一头可怜的畜生，实是怯懦之举。随后他步行到缺口处，攀了过去，便瞧见伯爵手执出鞘的长剑，在园子外头等着他。男爵随身带着猎刀；他抽了出来，决斗便开始了。”
 
@@ -7816,7 +7814,7 @@ Thibault went out. The Countess went and replaced the pearls in her dressing cas
 
 “明儿见。”
 
-蒂博走了出去。伯爵夫人走过去，把那串珍珠放回首饰匣；她掀起匣底一块活动的夹板，从底下取出一只小瓶——里头盛着一种蛋白石般颜色的液体——还有一把镶珠嵌玉、连鞘带柄的小匕首，刀刃上镶着黄金。她把这两样东西都藏在枕头底下，跪到祈祷台（prie-dieu）前，祷告已毕，便连衣裳也不脱，一头扑到床上。……
+蒂博走了出去。伯爵夫人走过去，把那串珍珠放回首饰匣；她掀起匣底一块活动的夹板，从底下取出一只小瓶——里头盛着一种蛋白石般颜色的液体——还有一把镶珠嵌玉、连鞘带柄的小匕首，刀刃上镶着黄金。她把这两样东西都藏在枕头底下，跪到祈祷台（prie-dieu）前，祷告已毕，便连衣裳也不脱，一头扑到床上……
 
 ## XX True to Tryst / XX 践约
 
@@ -7978,7 +7976,7 @@ He fetched a light from the mantelpiece, and with trembling hand, held it to the
 
 可猛然间，他直起身子，两眼直瞪瞪地望着前方，头发根根倒竖，额上沁出一层冷汗。那可怖的真相开始在他心头浮起；伯爵夫人这一觉，睡的是今世的觉，还是永恒的长眠？
 
-他从壁炉台上取过一支烛火，用颤抖的手把它凑近这位神秘睡客的面庞。那张脸白得象象牙，两鬓隐隐透出纤细的青筋，嘴唇却仍旧红润。一滴灼热的粉色烛泪落在这张沉睡不动着的脸上；它没能唤醒伯爵夫人。
+他从壁炉台上取过一支烛火，用颤抖的手把它凑近这位神秘睡客的面庞。那张脸白得像象牙，两鬓隐隐透出纤细的青筋，嘴唇却仍旧红润。一滴灼热的粉色烛泪落在这张沉睡不动的脸上；它没能唤醒伯爵夫人。
 
 “啊！”蒂博叫道，“这是怎么回事？”他那只抖得拿不住的手，便把蜡烛搁到了床头小几上。
 
@@ -8077,7 +8075,7 @@ And as she spoke, she put the bottle to her mouth and drank the contents at a dr
 
 “是啦，莉赛特，”她说，“我就要把这瓶子里的东西喝下去。”
 
-“怎么，就只喝这个！”
+“怎么，就只喝这个！”莉赛特说。
 
 “这就够啦，莉赛特；因为我把它喝下去之后，便再也不需要什么了。”
 
@@ -8178,7 +8176,7 @@ The wolves now came in between the horses’ legs, and began caressing Thibault;
 The men could no longer control their horses, which were rearing and shying, and although going at a foot’s pace, were streaming with sweat.
 
 ===Chinese===
-那些狼听得主人一声令，齐齐发出一声悠长而同声相应嚎叫。那几匹马喘息着、战栗着，其中有一两匹直立起来。宪兵们极力安抚坐骑，又是拍抚，又是柔声哄劝。
+那些狼听得主人一声令，齐齐发出一声悠长而同声相应的嚎叫。那几匹马喘息着、战栗着，其中有一两匹直立起来。宪兵们极力安抚坐骑，又是拍抚，又是柔声哄劝。
 
 “这算不得什么，”蒂博说，“等你们瞧见每匹马上挂着两匹狼——一匹吊在马臀上，另一匹扑在马喉咙上——那才叫有热闹看呢。”
 
@@ -8286,7 +8284,7 @@ The Bishop pronounced sentence of excommunication against the former shoemaker. 
 At the same time, he could not but feel a secret delight, at the thought of the triumphant view-halloos in store for him, and of the fame which he could not fail to win among all sportsmen of repute. His passion for the chase, excited by the way in which his adversaries the wolves had so openly entered upon the struggle, became absolutely overpowering; he allowed neither respite nor repose; he took no sleep himself and ate his meals in the saddle. All night long he scoured the country in company with l’Eveillé and Engoulevent, who, in consideration of his marriage had been raised to the rank of pricker; and the dawn had no sooner appeared before he was again in the saddle, ready to start and chase the wolf until it was too dark to distinguish the hounds. But alas! all his knowledge of the art of Venery, all his courage, all his perseverance, were lost labour. He occasionally brought down some wretched cub, some miserable beast eaten with mange, some imprudent glutton which had so gorged itself with carnage that its breath would not hold out after an hour or two’s run; but the larger, well-grown wolves, with their thick dark coats, their muscles like steel springs and their long slender feet—not one of these lost a hair in the war that was being made upon them. Thanks to Thibault they met their enemies in arms on nearly equal ground.
 
 ===Chinese===
-主教对这位昔日的鞋匠宣布了绝罚的判决。然而韦兹领主（the Lord of Vez）对教会那雷霆之威究竟有多大效用，却不怎么信得过——除非再辅以一场调度得当的围猎。看到这么多血流成河，他颇为沮丧；而他身为猎狼大将（the Grand Master），自家牲口竟在他奉旨专门剿灭的狼口下吃了这么大的亏，这可把他的自尊伤得不轻。
+主教对这位昔日的鞋匠宣布了绝罚的判决。然而韦兹领主（the Lord of Vez）对教会那雷霆之威究竟有多大效用，却不怎么信得过——除非再辅以一场调度得当的围猎。看到这么多血流成河，他颇为沮丧；而他身为狼犬总管（the Grand Master），自家牲口竟在他奉旨专门剿灭的狼口下吃了这么大的亏，这可把他的自尊伤得不轻。
 
 可与此同时，一想到那等着他的、凯旋般的号角声，一想到他在一众有头有脸的猎人中必能赢下的赫赫声名，他心里又忍不住暗暗欢喜。他那嗜猎的狂热，被对手群狼如此公然开战的做派撩拨到了无以复加的地步；他不许人喘一口气、歇一刻脚；自己更是不眠不休，连饭都在马背上吃。他整夜整夜地带着勒韦耶（l’Eveillé）和昂古勒旺（Engoulevent）——昂古勒旺因已成婚的缘故，已被擢升为管犬役夫（pricker）——骑马巡游乡间；天一亮，他早已又跨上了马鞍，预备出发，要把那头狼追到天黑得连猎犬都分辨不清才肯罢休。只可惜！他所有的狩猎之术（the art of Venery）、所有的勇气、所有的坚韧，全都成了徒劳。他偶尔能撂倒一两头可怜的狼崽子，一两头被疥癣烂得不像样子的孱畜，或是哪头贪嘴冒失、吃得肚皮撑足了血肉，跑上一两个钟头便喘不上气的货色；至于那些个头大、长成了的壮狼——一身厚实的深色毛皮，筋肉如钢簧，四脚又长又细——在围剿它们这场仗里，没有一头掉过一根毛。多亏有蒂博在，它们几乎是武装齐备地、在近乎势均力敌的阵地上与来犯之敌相周旋。
 
@@ -8300,7 +8298,7 @@ As the Baron of Vez remained forever with his dogs, so did Thibault with his wol
 Again, the wolves in their turn followed the huntsmen; it was a pack hunting a pack; only the one hunted in silence, which made it far the more formidable of the two. Did a tired hound fall behind, or another get separated from the main body, it was seized and killed in an instant, and Engoulevent, whom we have had occasion to mention several times before and who had taken poor Marcotte’s place, having hastened one day to the help of one of his hounds that was uttering cries of distress, was himself attacked and only owed his life to the swiftness of his horse.
 
 ===Chinese===
-再者，这一回轮到狼群反过来追踪猎人了；这是一群在猎另一群；只不过被追的那一群是悄然无声地行动，这就使它远比对手更为可怕。只要有一只疲惫的猎犬落了后，或是有哪一只与大部队走散了，它便被瞬间扑倒、咬死。昂古勒旺——我们前面已有几次三番提到他，如今他接了可怜的马尔科特（Marcotte）的班——有一日急忙赶去救援自己一只正哀嚎呼救的猎犬，结果自己也遭到袭击，全靠他的马跑得飞快，这才保住了性命。
+再者，这一回轮到狼群反过来追踪猎人了；这是一群在猎另一群；只不过狼群这一边是悄然无声地捕猎，这就使它远比另一群更为可怕。只要有一只疲惫的猎犬落了后，或是有哪一只与大部队走散了，它便被瞬间扑倒、咬死。昂古勒旺——我们前面已有几次三番提到他，如今他接了可怜的马尔科特（Marcotte）的班——有一日急忙赶去救援自己一只正哀嚎呼救的猎犬，结果自己也遭到袭击，全靠他的马跑得飞快，这才保住了性命。
 
 ===Original===
 It was not long before the Baron’s pack was decimated; his best hounds were nearly dead with fatigue, and his more second-rate ones had perished by the wolves’ teeth. The stable was in no better condition than the kennel; Bayard was foundered, Tancred had sprained a tendon leaping over a ditch, and a strained fetlock had placed Valourous on the list of invalids. Sultan, luckier than his three companions had fallen honourably on the field of battle, having succumbed to a sixteen hours’ run under the weight of his gigantic master, who never for a moment lost courage notwithstanding the fact that the dead bodies of his finest and most faithful servitors lay heaped around him.
@@ -8344,7 +8342,7 @@ He ran to the spot whence the cry had come, and as he leaped from the underwood 
 “Ah! yes indeed, I know you, Thibault; and it is because I know who you are,” cried the young woman, “that I am afraid!”
 
 ===Chinese===
-他朝那呼救声传来的方向奔去，从矮树丛里一跃而出，跳进哈姆（Ham）附近那条幽深的林间小道——只见一个女人正和一头硕大无朋的狼搏斗，那狼已把她扑倒在地。蒂博说不上来为什么一看见这情形便如此激动，也说不上来为什么心跳得比平日更猛；他一个箭步冲上前去，一把掐住那畜生的喉咙，将它从受害者身上甩了出去，然后双臂将那女子抱起，抱到路边，把她安放在斜坡上。这时一缕月光破云而出，正落在他所救的那张脸上——蒂博一眼看出，这正是阿涅莱特。近处有一眼泉水，蒂博当初正是在这泉里照过自己，也正是在这里瞧见了头上第一根红发（red hair）；他奔过去，双手捧起水，泼到那女子脸上。阿涅莱特睁开眼睛，发出一声惊恐的喊叫，挣扎着想爬起来逃走。
+他朝那呼救声传来的方向奔去，从矮树丛里一跃而出，跳进阿姆（Ham）附近那条幽深的林间小道——只见一个女人正和一头硕大无朋的狼搏斗，那狼已把她扑倒在地。蒂博说不上来为什么一看见这情形便如此激动，也说不上来为什么心跳得比平日更猛；他一个箭步冲上前去，一把掐住那畜生的喉咙，将它从受害者身上甩了出去，然后双臂将那女子抱起，抱到路边，把她安放在斜坡上。这时一缕月光破云而出，正落在他所救的那张脸上——蒂博一眼看出，这正是阿涅莱特。近处有一眼泉水，蒂博当初正是在这泉里照过自己，也正是在这里瞧见了头上第一根红发（red hair）；他奔过去，双手捧起水，泼到那女子脸上。阿涅莱特睁开眼睛，发出一声惊恐的喊叫，挣扎着想爬起来逃走。
 
 “怎么！”狼之领主叫道，那口吻仿佛他还是当年那个鞋匠蒂博似的，“你认不出我了，阿涅莱特？”
 
@@ -8574,7 +8572,7 @@ On hearing these decisive words from Agnelette, Thibault again became fierce and
 
 “为什么呢，蒂博？”少妇问。
 
-“此刻这儿只有你我两个；天又这么黑，没有一个开化的汉子敢在这种时辰进森林里来；你要知道，国王在他自己的国土上，也不见得比我在这里更是主子。”
+“此刻这儿只有你我两个；天又这么黑，没有一个住在林外的汉子敢在这种时辰进森林里来；你要知道，国王在他自己的国土上，也不见得比我在这里更是主子。”
 
 “我不懂你的话，蒂博？”
 
@@ -8696,7 +8694,7 @@ The young huntsman laughed again. "Well, now then, you will make all the gossips
 
 “你到底遇上什么事了？来，原原本本地讲给我听。”艾蒂安说着，亲了妻子一下。于是阿涅莱特便把那头狼如何扑袭她、蒂博如何从狼爪下将她救出、以及之后两人之间所发生的一切，一一讲给他听。昂古勒旺凝神细听，一字不落。
 
-“你听我说，”他对阿涅莱特说道，“我先把你送回家，把你和奶奶一块儿严严实实地安顿好，保准叫你毫发无损；然后我骑马过去一趟，把蒂博的藏身之处禀报给韦兹领主（the lord of Vez）。”
+“你听我说，”他对阿涅莱特说道，“我先把你送回家，把你和祖母一块儿严严实实地安顿好，保准叫你毫发无损；然后我骑马过去一趟，把蒂博的藏身之处禀报给韦兹领主（the lord of Vez）。”
 
 “噢！不，不！”阿涅莱特叫道，“那你可就得穿过森林了，天知道你会碰上什么样的凶险呢。”
 
@@ -8714,7 +8712,7 @@ As they drew near Préciamont, Agnelette, who had not spoken for a while, decide
 
 说实在的，这年轻猎人不过是觉得自个儿在尽本分罢了，因为次日已安排了一场大围猎，地点就在森林那一边——与阿涅莱特撞见蒂博的那一头相隔着整片林子。艾蒂安因此责无旁贷，非得立刻去将狼之领主（the Wolf-leader）的下落禀报主人不可。要重新安排明日围猎的事宜，所剩的这一夜光阴已不算多了。
 
-两人将近普雷西亚蒙时，沉默了好一阵子的阿涅莱特，自以为在这一阵沉默里已攒足了充足的理由，足以叫她重又开始央求起来——这一回央求得比方才更加恳切。她提醒艾蒂安说，蒂博即便当真是个狼人，非但未曾伤她分毫，反倒救了她的性命；再者说，当她落在他手里之时，他也并未仗势欺凌于她，而是放她走、让她回到丈夫身边。既然如此，转头便去向他的死仇韦兹领主告发他的藏身之处，那便不是在尽什么本分，而是在行一桩背信弃义之事；而蒂博一旦嗅出这桩背信弃义的风声（他必定会嗅出来的），日后便是再遇着同样的情形，也断断不会再发什么善心了。阿涅莱特替蒂博辩白起来，竟说得头头是道、颇为动人。可她当年嫁给昂古勒旺时，对从前与那鞋匠的婚约并未讳莫如深，对这最后一回的相会也不曾有半点隐瞒，因此昂古勒旺对妻子纵有万分的信任，却也不是全然不会吃醋的。更何况，这两个男人之间本就有一笔旧账，打从那一日昂古勒旺在树上窥破了蒂博、又在他旁边的灌木丛里搜出那杆野猪矛（boar-spear）起，这笔账便记下了。于是他寸步不让，一面听着阿涅莱特说话，一面脚下不停，仍是大步流星地朝普雷西亚蒙走去。两人就这样一路争执着，各人都坚持自个儿有理，不知不觉已走到离第一道林边栅栏不过一掷之遥的地方。庄户人为了尽可能防备蒂博猝不及防的袭击，早已组织起了巡逻队，夜间轮班守望，一如战时那般。艾蒂安和阿涅莱特两人正全神贯注地争辩，竟没听见树篱后头那哨兵一声“口令！”的喝问，径直朝村庄的方向走去。那哨兵瞧见黑暗中有什么东西在移动——在他那先入为主、疑神疑鬼的想象里，那东西仿佛是一头什么形状可怖的怪物——又听得一声喝问无人回应，便端枪待发。就在这一刹那，年轻的猎人猛一抬头，借着月光照在枪管上的一闪，忽然瞧见了那哨兵。他高喊一声“朋友”，便纵身扑到阿涅莱特身前，张开双臂将她紧紧搂住，拿自己的身子作她的一面盾牌。可就在同一瞬间，枪声响了，可怜的艾蒂安只发出最后一声叹息，便一声不哼地朝他所紧搂着的妻子身上扑倒下去。子弹洞穿了他的心脏。普雷西亚蒙的人们听见枪声，纷纷奔到出事地点，只见昂古勒旺已然断了气，阿涅莱特昏死在丈夫身旁。众人将她抬到她祖母家中，可她一醒过来便陷入了近乎谵妄的绝望之中，到最后几乎与疯癫无异。她痛责自己害了丈夫的性命，一遍又一遍地唤着他的名字，央求那些仿佛缠着她不放的无形幽魂——哪怕在她那亢奋异常的脑子所能容许的片刻浅眠之中，那些幽魂也似来缠扰——对它发发慈悲。她唤着蒂博的名字，向他说出那样肝肠寸断的哀求之辞，引得身旁之人无不落泪。渐渐地，纵然她的话前言不搭后语，事情的真相却一点点显出了轮廓，众人慢慢地都明白了过来：狼之领主与那桩害了可怜艾蒂安性命的不幸意外，多少脱不开干系。于是这个众矢之的便被指控对这一对不幸的年轻人施了邪术，乡人们对这个昔日鞋匠的仇恨，愈发炽烈了。
+两人将近普雷西亚蒙时，沉默了好一阵子的阿涅莱特，自以为在这一阵沉默里已攒足了充足的理由，足以叫她重又开始央求起来——这一回央求得比方才更加恳切。她提醒艾蒂安说，蒂博即便当真是个狼人，非但未曾伤她分毫，反倒救了她的性命；再者说，当她落在他手里之时，他也并未仗势欺凌于她，而是放她走、让她回到丈夫身边。既然如此，转头便去向他的死仇韦兹领主告发他的藏身之处，那便不是在尽什么本分，而是在行一桩背信弃义之事；而蒂博一旦嗅出这桩背信弃义的风声（他必定会嗅出来的），日后便是再遇着同样的情形，也断断不会再发什么善心了。阿涅莱特替蒂博辩白起来，竟说得头头是道、颇为动人。可她当年嫁给昂古勒旺时，对从前与那鞋匠的婚约并未讳莫如深，对这最后一回的相会也不曾有半点隐瞒，因此昂古勒旺对妻子纵有万分的信任，却也不是全然不会吃醋的。更何况，这两个男人之间本就有一笔旧账，打从那一日昂古勒旺在树上窥破了蒂博、又在他旁边的灌木丛里搜出那杆野猪矛（boar-spear）起，这笔账便记下了。于是他寸步不让，一面听着阿涅莱特说话，一面脚下不停，仍是大步流星地朝普雷西亚蒙走去。两人就这样一路争执着，各人都坚持自个儿有理，不知不觉已走到离第一道林边栅栏不过一掷之遥的地方。庄户人为了尽可能防备蒂博猝不及防的袭击，早已组织起了巡逻队，夜间轮班守望，一如战时那般。艾蒂安和阿涅莱特两人正全神贯注地争辩，竟没听见树篱后头那哨兵一声“口令！”的喝问，径直朝村庄的方向走去。那哨兵瞧见黑暗中有什么东西在移动——在他那先入为主、疑神疑鬼的想象里，那东西仿佛是一头什么形状可怖的怪物——又听得一声喝问无人回应，便端枪待发。就在这一刹那，年轻的猎人猛一抬头，借着月光照在枪管上的一闪，忽然瞧见了那哨兵。他高喊一声“朋友”，便纵身扑到阿涅莱特身前，张开双臂将她紧紧搂住，拿自己的身子作她的一面盾牌。可就在同一瞬间，枪声响了，可怜的艾蒂安只发出最后一声叹息，便一声不哼地朝他所紧搂着的妻子身上扑倒下去。子弹洞穿了他的心脏。普雷西亚蒙的人们听见枪声，纷纷奔到出事地点，只见昂古勒旺已然断了气，阿涅莱特昏死在丈夫身旁。众人将她抬到她祖母家中，可她一醒过来便陷入了近乎谵妄的绝望之中，到最后几乎与疯癫无异。她痛责自己害了丈夫的性命，一遍又一遍地唤着他的名字，央求那些仿佛缠着她不放的无形幽魂——哪怕在她那亢奋异常的脑子所能容许的片刻浅眠之中，那些幽魂也似来缠扰——对他发发慈悲。她唤着蒂博的名字，向他说出那样肝肠寸断的哀求之辞，引得身旁之人无不落泪。渐渐地，纵然她的话前言不搭后语，事情的真相却一点点显出了轮廓，众人慢慢地都明白了过来：狼之领主与那桩害了可怜艾蒂安性命的不幸意外，多少脱不开干系。于是这个众矢之的便被指控对这一对不幸的年轻人施了邪术，乡人们对这个昔日鞋匠的仇恨，愈发炽烈了。
 
 ===Original===
 In vain doctors were sent for from Villers-Cotterets and Ferté-Milon, Agnelette became worse and worse; her strength was rapidly failing; her voice, after the first few days, grew feebler, her breath shorter, although her delirium was as violent as ever, and everything, even the silence on the doctors' part, led to the belief that poor Agnelette would soon follow her husband to the grave. The voice of the old blind woman alone seemed to have any power to allay the fever. When she heard her grandmother speaking, she grew calmer, the haggard staring eyes grew softer and suffused with tears; she would pass her hand over her forehead as if to drive away some haunting thought, and a sorrowful wandering smile would pass across her lips.
@@ -8762,13 +8760,13 @@ He turned; there was the black wolf himself, creeping noiselessly along, like a 
 "What is this!" he said. "Master Thibault not satisfied? It seems that Master Thibault is difficult to please."
 
 ===Chinese===
-"该诅咒啊，那个日子！"蒂博叫道，"我头一回盼求上帝所肯放进一个穷苦匠人手边的东西之外的事物，便是那一天！"该诅咒啊，黑狼（the black wolf）赐我作恶之力的那一天！因为我所作下的那些恶，非但没有添我半分福分，反倒把我的福气永远毁了个干净！"
+“该诅咒啊，那个日子！”蒂博叫道，“我头一回盼求上帝所肯放进一个穷苦匠人手边的东西之外的事物，便是那一天！该诅咒啊，黑狼（the black wolf）赐我作恶之力的那一天！因为我所作下的那些恶，非但没有添我半分福分，反倒把我的福气永远毁了个干净！”
 
 蒂博身后响起一阵响亮的笑声。
 
 他回过头去；只见那黑狼本尊，正像一条狗归来寻主似的，悄没声儿地爬了过来。若不是它双眼里射出的火焰照亮了周遭的黑暗，它在幽暗中本会隐没无形；它绕着那炉灶转了一圈，在鞋匠对面坐了下来。
 
-"这是怎么说的！"它说道，"蒂博师傅不称心？看来蒂博师傅还真难伺候啊。"
+“这是怎么说的！”它说道，“蒂博师傅不称心？看来蒂博师傅还真难伺候啊。”
 
 ===Original===
 "How can I feel satisfied," said Thibault. "I, who since I first met you, have known nothing but vain aspirations and endless regrets? I wished for riches, and here I am in despair at having lost the humble roof of bracken under shelter of which I could sleep in peace without anxiety as to the morrow, without troubling myself about the rain or the wind beating against the branches of the giant oaks.
@@ -8776,9 +8774,9 @@ He turned; there was the black wolf himself, creeping noiselessly along, like a 
 "I wished for position, and here I am, stoned and hunted down by the lowest peasants, whom formerly I despised. I asked for love, and the only woman who loved me and whom I loved became the wife of another, and she is at this moment cursing me as she lies dying, while I, notwithstanding all the power you have given me, can do nothing to help her!"
 
 ===Chinese===
-"我怎么能称心呢？"蒂博说，"我这个人，自打头一回遇见你，就再没尝过什么滋味，净是些空落落的贪求和无穷无尽的懊悔！我盼的是富贵，可如今，我连往日那一顶朴素的蕨草屋棚都丢了，正绝望得要命——往日在它遮蔽之下，我能安安稳稳地睡上一觉，不必为明日发愁，也不必理会那风雨敲打着巨橡的枝桠。
+“我怎么能称心呢？”蒂博说，“我这个人，自打头一回遇见你，就再没尝过什么滋味，净是些空落落的贪求和无穷无尽的懊悔！我盼的是富贵，可如今，我连往日那一顶朴素的蕨草屋棚都丢了，正绝望得要命——往日在它遮蔽之下，我能安安稳稳地睡上一觉，不必为明日发愁，也不必理会那风雨敲打着巨橡的枝桠。
 
-"我盼的是体面，可如今，我却叫那些从前我瞧不上眼的最低贱的乡下人，拿石头砸我、四下追捕我。我求的是爱情，可那唯一爱我、我也爱她的女子，竟作了别人的妻，此刻正躺在那里奄奄一息地咒骂着我，而我呢，纵有你赐我的那些神通，却半点也救不了她！"
+“我盼的是体面，可如今，我却叫那些从前我瞧不上眼的最低贱的乡下人，拿石头砸我、四下追捕我。我求的是爱情，可那唯一爱我、我也爱她的女子，竟作了别人的妻，此刻正躺在那里奄奄一息地咒骂着我，而我呢，纵有你赐我的那些神通，却半点也救不了她！”
 
 ===Original===
 "Leave off loving anybody but yourself, Thibault."
@@ -8794,17 +8792,17 @@ He turned; there was the black wolf himself, creeping noiselessly along, like a 
 "You are one in your envious disposition with the fallen Angel, your master and mine; only, as you were not clever enough to reap the benefit that might have accrued to you from your power of inflicting evil, it would perhaps have been more to your interest to continue to lead an honest life."
 
 ===Chinese===
-"蒂博啊，别再爱别人，只爱你自个儿就是了。"
+“蒂博啊，别再爱别人，只爱你自个儿就是了。”
 
-"噢！好啊，你尽管笑我吧，笑吧！"
+“噢！好啊，你尽管笑我吧，笑吧！”
 
-"我并非笑你。可你在遇见我之前，难道不曾拿妒忌的眼光，去瞟旁人的财物么？"
+“我并非笑你。可你在遇见我之前，难道不曾拿妒忌的眼光，去瞟旁人的财物么？”
 
-"不错，为了一头区区的雄鹿，那样的鹿，林子里正有成百头同样好的，在啃着草呢！"
+“不错，为了一头区区的雄鹿，那样的鹿，林子里正有成百头同样好的，在啃着草呢！”
 
-"你以为你的那些愿望会止于那头鹿罢了，蒂博；可愿望是一个连着一个的，正如夜连着昼，昼连着夜。你盼那头鹿的时候，也连带盼上了要盛它的那一只银盘；那银盘又勾着你，盼上了捧盘子的仆役，盼上了分割鹿肉的那位切肉人。野心好比那苍穹，看上去像被地平线圈住了，其实它罩着整个大地。你鄙弃了阿涅莱特的清纯，转去追逐波莱太太（Madame Polet）的磨坊；你若得了磨坊，立刻便要想要执达吏马格卢瓦（the Bailiff Magloire）的那座宅子；等他的宅子你看过了，蒙-戈贝尔城堡（the Castle of Mont-Gobert）又再不能叫你动心。
+“你以为你的那些愿望会止于那头鹿罢了，蒂博；可愿望是一个连着一个的，正如夜连着昼，昼连着夜。你盼那头鹿的时候，也连带盼上了要盛它的那一只银盘；那银盘又勾着你，盼上了捧盘子的仆役，盼上了分割鹿肉的那位切肉人。野心好比那苍穹，看上去像被地平线圈住了，其实它罩着整个大地。你鄙弃了阿涅莱特的清纯，转去追逐波莱太太（Madame Polet）的磨坊；你若得了磨坊，立刻便要想要执达吏马格卢瓦（the Bailiff Magloire）的那座宅子；可等你一旦见识了蒙-戈贝尔城堡（the Castle of Mont-Gobert），他那座宅子便又再也引不起你的兴趣了。
 
-"你这好妒的性子，与那位堕落的天使——你的主子、也是我的主子——原是一脉相承；只不过，你既不够精明，捞不到你这作恶之力本可带给你的好处，那么，你与其如此，倒不如接着过你那清白日子，许还更合算些。"
+“你这好妒的性子，与那位堕落的天使——你的主子、也是我的主子——原是一脉相承；只不过，你既不够精明，捞不到你这作恶之力本可带给你的好处，那么，你与其如此，倒不如接着过你那清白日子，许还更合算些。”
 
 ===Original===
 "Yes, indeed," replied the shoemaker, "I feel the truth of the proverb, 'Evil to him who evil wishes.' But," he continued, "can I not become an honest man again?"
@@ -8818,15 +8816,15 @@ The wolf gave a mocking chuckle.
 "I cannot tell you that exactly either, but I know how many you have which are still your own. You have one left! You see it is long past the time for repentance."
 
 ===Chinese===
-"是啊，一点不错，"鞋匠答道，"那句谚语说得真不差：'心怀恶念者，恶报必临头。'可是，"他接着说，"我就不能再做回一个清白人么？"
+“是啊，一点不错，”鞋匠答道，“那句谚语说得真不差：‘心怀恶念者，恶报必临头。’可是，”他接着说，“我就不能再做回一个清白人么？”
 
 那狼嘲弄地哼了一声笑。
 
-"我的好朋友，魔鬼拽一个人下地狱，"它说道，"只消一根头发就成了。你可曾数过，你那脑袋上有多少根已经归他所有了？"
+“我的好朋友，魔鬼拽一个人下地狱，”它说道，“只消一根头发就成了。你可曾数过，你那脑袋上有多少根已经归他所有了？”
 
-"没有。"
+“没有。”
 
-"我也说不上准确的数，可我知道还有多少根仍是你自个儿的。你只剩下一根了！你瞧，悔改的日子早就过啦。"
+“我也说不上准确的数，可我知道还有多少根仍是你自个儿的。你只剩下一根了！你瞧，悔改的日子早就过啦。”
 
 ===Original===
 "But if a man is lost when but one of his hairs belongs to the devil," said Thibault, "why cannot God likewise save a man in virtue of a single hair?"
@@ -8838,13 +8836,13 @@ The wolf gave a mocking chuckle.
 "Oh, yes! I know all about the bad faith of you men! Was it no compact then to consent to give me your hairs, you stupid fool? Since men invented baptism, we do not know how to get hold of them, and so, in return for any concessions we make them, we are bound to insist on their relinquishing to us some part of their body on which we can lay hands. You gave us the hairs of your head; they are firmly rooted, as you have proved yourself and will not come away in our grasp.… No, no, Thibault, you have belonged to us ever since, standing on the threshold of the door that was once there, you cherished within you thoughts of deceit and violence."
 
 ===Chinese===
-"可要是人只消有一根头发归了魔鬼，便算是没救了，"蒂博说，"那上帝怎么就不能照样凭一根头发来拯救一个人呢？"
+“可要是人只消有一根头发归了魔鬼，便算是没救了，”蒂博说，“那上帝怎么就不能照样凭一根头发来拯救一个人呢？”
 
-"那么，你就试试看是不是这样吧！"
+“那么，你就试试看是不是这样吧！”
 
-"再说，当初我跟你做成那桩不幸的交易时，我可没料到它会是这样的一份契约（compact）。"
+“再说，当初我跟你做成那桩不幸的交易时，我可没料到它会是这样的一份契约（compact）。”
 
-"哦，是啦！你们人类的不守信我还不清楚么！你答应把你的头发给我，这难道不算契约么，你这蠢货？自从人类发明了洗礼这玩意儿，我们就再也抓不住他们了，所以，作为我们对他们所作让步的回报，我们非要他们舍弃身上某一处我们能下手抓住的部分不可。你把你的头发给了我们；它们的根扎得牢牢的，你自己已经试过了，在我们爪子里也揪不下来。……不，不，蒂博，你早就是我们的了——打从你站在那道曾经存在过的门槛上、心里藏着那些欺瞒与暴力的念头那一刻起，你就归我们了。"
+“哦，是啦！你们人类的不守信我还不清楚么！你答应把你的头发给我，这难道不算契约么，你这蠢货？自从人类发明了洗礼这玩意儿，我们就再也抓不住他们了，所以，作为我们对他们所作让步的回报，我们非要他们舍弃身上某一处我们能下手抓住的部分不可。你把你的头发给了我们；它们的根扎得牢牢的，你自己已经试过了，在我们爪子里也揪不下来……不，不，蒂博，你早就是我们的了——打从你站在那道曾经存在过的门槛上、心里藏着那些欺瞒与暴力的念头那一刻起，你就归我们了。”
 
 ===Original===
 "And so," cried Thibault passionately, rising and stamping his foot, "and so I am lost as regards the next world without having enjoyed the pleasures of this!"
@@ -8864,21 +8862,21 @@ The wolf gave a mocking chuckle.
 "You will then acquire my power, and you will have nothing left to wish for."
 
 ===Chinese===
-"这么说来，"蒂博激愤地叫道，一边站起身来直跺脚，"这么说来，来世我是毁了，可这一世的种种快活我却连半点也没尝到！"
+“这么说来，”蒂博激愤地叫道，一边站起身来直跺脚，“这么说来，来世我是毁了，可这一世的种种快活我却连半点也没尝到！”
 
-"这些快活你倒还尝得到。"
+“这些快活你倒还尝得到。”
 
-"请问怎么个尝法？"
+“请问怎么个尝法？”
 
-"那就是大胆地顺着那条你不意间闯出来的路走下去，铁了心照着那套你至今还只是三心二意去做的做派做下去；一句话，痛痛快快地承认你是我们一伙的。"
+“那就是大胆地顺着那条你不意间闯出来的路走下去，铁了心照着那套你至今还只是三心二意去做的做派做下去；一句话，痛痛快快地承认你是我们一伙的。”
 
-"那要我怎么做呢？"
+“那要我怎么做呢？”
 
-"顶替我的位子。"
+“顶替我的位子。”
 
-"顶替了又如何？"
+“顶替了又如何？”
 
-"你便能得着我的神通，便再无所可盼了。"
+“你便能得着我的神通，便再无所可盼了。”
 
 ===Original===
 "If your power is so great, if it can give you all the riches that I long for, why do you give it up?"
@@ -8896,19 +8894,19 @@ The wolf gave a mocking chuckle.
 "Ah!" said Thibault, "that explains why you feared my Lord Baron's dogs."
 
 ===Chinese===
-"若你的神通真这么厉害，若它能给你一切我所眼热的富贵，那你为何要把它拱手让出？"
+“若你的神通真这么厉害，若它能给你一切我所眼热的富贵，那你为何要把它拱手让出？”
 
-"这个你就不必替我操心了。我替那位主子拉到了一个仆从，他自会重重地赏我。"
+“这个你就不必替我操心了。我替那位主子拉到了一个仆从，他自会重重地赏我。”
 
-"我若顶替你的位子，是不是也得顶替你的模样？"
+“我若顶替你的位子，是不是也得顶替你的模样？”
 
-"不错，到了夜间便得如此；一到白天，你便又变回人。"
+“不错，到了夜间便得如此；一到白天，你便又变回人。”
 
-"夜长、夜黑、夜里满是机关陷阱；我说不定叫哪个看守一枪打翻，说不定落进陷阱里被捉，到那时候，富贵啦，体面和快活啦，全都别提了。"
+“夜长、夜黑、夜里满是机关陷阱；我说不定叫哪个看守一枪打翻，说不定落进陷阱里被捉，到那时候，富贵啦，体面和快活啦，全都别提了。”
 
-"不然；因为我身上这一层皮，刀枪不入，铁、铅、钢通通扎不进。只要它护着你的肉身，你不但刀枪不入，而且是长生不老的；一年一度，跟所有的狼人（werewolf）一样，你会重新化作狼二十四个钟头；而在那段工夫里，你便会跟任何一头畜生一样，有送命的危险。一年前的今天，我正到了那段险期，便遇见了你。"
+“不然；因为我身上这一层皮，刀枪不入，铁、铅、钢通通扎不进。只要它护着你的肉身，你不但刀枪不入，而且是长生不老的；一年一度，跟所有的狼人（werewolf）一样，你会重新化作狼二十四个钟头；而在那段工夫里，你便会跟任何一头畜生一样，有送命的危险。一年前的今天，我正到了那段险期，便遇见了你。”
 
-"啊！"蒂博说，"这便说明了，你当初为何那么怕男爵老爷（my Lord Baron）的猎犬。"
+“啊！”蒂博说，“这便说明了，你当初为何那么怕男爵老爷（my Lord Baron）的猎犬。”
 
 ===Original===
 "When we have dealings with men, we are forbidden to speak anything but the truth, and the whole truth; it is for them to accept or refuse."
@@ -8922,15 +8920,15 @@ The wolf gave a mocking chuckle.
 "So rich, that you will come in time to despise riches, since, by the mere force of your will, you will obtain not only what men can only acquire with gold and silver, but also all that superior beings get by their conjurations."
 
 ===Chinese===
-"我们与人类打交道时，是被严禁说一句假话、或者只说半截真话的；信与不信，全凭他们自个儿做主。"
+“我们与人类打交道时，是被严禁说一句假话、或者只说半截真话的；信与不信，全凭他们自个儿做主。”
 
-"你既向我夸下了我所能得的神通，那你如今且告诉我，这神通究竟到了何等地步？"
+“你既向我夸下了我所能得的神通，那你如今且告诉我，这神通究竟到了何等地步？”
 
-"它将大到连最有权势的国王也抵挡不住，因为他的权柄，到底还受着人力与可能之力的限制。"
+“它将大到连最有权势的国王也抵挡不住，因为他的权柄，到底还受着人力与可能之力的限制。”
 
-"我会富么？"
+“我会富么？”
 
-"富到将来你迟早会鄙薄富贵；因为单凭你意志之力，你不单能弄到旁人非得用金银才能到手的东西，更能弄到那些超凡之灵凭咒语才能弄到的一切。"
+“富到将来你迟早会鄙薄富贵；因为单凭你意志之力，你不单能弄到旁人非得用金银才能到手的东西，更能弄到那些超凡之灵凭咒语才能弄到的一切。”
 
 ===Original===
 "Shall I be able to revenge myself on my enemies?"
@@ -8956,27 +8954,27 @@ The wolf gave a mocking chuckle.
 "Good," said Thibault, "then let it be so; a wolf for four and twenty hours, for the rest of the time the monarch of creation! What am I to do? I am ready."
 
 ===Chinese===
-"我能向我的仇人们报仇雪恨么？"
+“我能向我的仇人们报仇雪恨么？”
 
-"凡与恶相关的一切，你都有着无边无际的权柄。"
+“凡与恶相关的一切，你都有着无边无际的权柄。”
 
-"我若爱了一个女子，难道还会有失掉她的可能么？"
+“我若爱了一个女子，难道还会有失掉她的可能么？”
 
-"你既对一切同类都有统治之权，那对他们要怎样便怎样，悉听尊便。"
+“你既对一切同类都有统治之权，那对他们要怎样便怎样，悉听尊便。”
 
-"那便没有任何力量能叫他们从我意志的桎梏里挣脱出去么？"
+“那便没有任何力量能叫他们从我意志的桎梏里挣脱出去么？”
 
-"没有，除了死亡——死亡强过一切。"
+“没有，除了死亡——死亡强过一切。”
 
-"而我自己，只在三百六十五天里头的一天，才有送命的危险？"
+“而我自己，只在三百六十五天里头的一天，才有送命的危险？”
 
-"只一天而已；其余那些日子里，任何东西都伤不着你，铁也好、铅也好、钢也好，水也好、火也好，都伤不着。"
+“只一天而已；其余那些日子里，任何东西都伤不着你，铁也好、铅也好、钢也好，水也好、火也好，都伤不着。”
 
-"你这番话里头，没有欺瞒，也没有设下什么套子要我钻吧？"
+“你这番话里头，没有欺瞒，也没有设下什么套子要我钻吧？”
 
-"绝无半点，凭我身为狼的荣誉起誓！"
+“绝无半点，凭我身为狼的荣誉起誓！”
 
-"好，"蒂博说，"那就一言为定；二十四个钟头做狼，余下的时日做造物之主！要我做什么？我预备好了。"
+“好，”蒂博说，“那就一言为定；二十四个钟头做狼，余下的时日做造物之主！要我做什么？我预备好了。”
 
 ===Original===
 "Pick a holly-leaf, tear it in three pieces with your teeth, and throw it away from you, as far as you can."
@@ -8988,13 +8986,13 @@ Having torn the leaf in three pieces, he scattered them on the air, and although
 "And now, brother Thibault," said the wolf, "take my place, and good luck be with you! As was my case just a year ago, so you will have to become a wolf for four and twenty hours; you must endeavour to come out of the ordeal as happily as I did, thanks to you, and then you will see realised all that I have promised you. Meanwhile, I will pray the lord of the cloven hoof that he will protect you from the teeth of the Baron's hounds, for, by the devil himself, I take a genuine interest in you, friend Thibault."
 
 ===Chinese===
-"摘一片冬青叶子，用牙齿把它撕成三片，再使劲往远处一甩。"
+“摘一片冬青叶子，用牙齿把它撕成三片，再使劲往远处一甩。”
 
 蒂博依言而行。
 
 他把那片叶子撕成三片，往空中一撒；虽说方才那夜还是宁静的，可这一下子便听得一声响雷，又卷起一阵暴烈的旋风，将那几片碎叶卷起来，滴溜溜地旋着带走了。
 
-"那么，蒂博兄弟，"那狼说道，"顶我的位子吧，愿你走运！正如我一年前的处境那样，你也得化作狼二十四个钟头；你可得拼命熬过这一关，像我当初托你的福那么圆满地熬过来才好；熬过了，你便能瞧见我答应你的一桩桩都兑现。这其间，我自会向那位分蹄大老爷祷告，求他护佑你，叫男爵的猎犬伤不着你；因为，凭魔鬼本尊起誓，我是真心关照你的，蒂博老兄。"
+“那么，蒂博兄弟，”那狼说道，“顶我的位子吧，愿你走运！正如我一年前的处境那样，你也得化作狼二十四个钟头；你可得拼命熬过这一关，像我当初托你的福那么圆满地熬过来才好；熬过了，你便能瞧见我答应你的一桩桩都兑现。这其间，我自会向那位分蹄大老爷祷告，求他护佑你，叫男爵的猎犬伤不着你；因为，凭魔鬼本尊起誓，我是真心关照你的，蒂博老兄。”
 
 ===Original===
 And then it seemed to Thibault that he saw the black wolf grow larger and taller, that it stood up on its hind legs and finally walked away in the form of a man, who made a sign to him with his hand as he disappeared.
@@ -9014,11 +9012,11 @@ Thibault had scarcely had time to recover himself when he fancied he heard a rus
 "I was in fault, I do not deny it, my Lord; but as I saw it go by last evening only a few yards from this spot, I never guessed that it would take up its quarters for the night in this part of the wood and that it was so close to us as all that."
 
 ===Chinese===
-蒂博才刚刚定下神来，便仿佛听见灌木丛里有窸窸窣窣的响动，又听得一声低沉而闷着的吠叫。……他想起男爵和他那群猎犬，不由得直打哆嗦。既已化作这头黑狼，他便打定主意，绝不肯学他前任的样儿，坐等那些狗扑到身上。方才他听见的大概是一条寻血猎犬，那他便赶在那些狗解开绳索之前先溜之大吉。他撒腿就跑，照着狼的做派一路照直冲了出去；而他发觉自己在这副新躯壳里，筋骨之强健、四肢之轻灵，竟十倍于从前，这实在叫他舒坦极了。
+蒂博才刚刚定下神来，便仿佛听见灌木丛里有窸窸窣窣的响动，又听得一声低沉而闷着的吠叫……他想起男爵和他那群猎犬，不由得直打哆嗦。既已化作这头黑狼，他便打定主意，绝不肯学他前任的样儿，坐等那些狗扑到身上。方才他听见的大概是一条寻血猎犬，那他便赶在那些狗解开绳索之前先溜之大吉。他撒腿就跑，照着狼的做派一路照直冲了出去；而他发觉自己在这副新躯壳里，筋骨之强健、四肢之轻灵，竟十倍于从前，这实在叫他舒坦极了。
 
-"凭魔鬼和他的犄角起誓！"几步开外，韦兹领主（the Lord of Vez）的嗓音此刻正冲着他新来的猎手响起来，"你那绳子牵得也太松啦，小子；你由着那条寻血犬开了腔，这下咱们再也别想把那头狼截回来啦。"
+“凭魔鬼和他的犄角起誓！”几步开外，韦兹领主（the Lord of Vez）的嗓音此刻正冲着他新来的猎手响起来，“你那绳子牵得也太松啦，小子；你由着那条寻血犬开了腔，这下咱们再也别想把那头狼截回来啦。”
 
-"是小的不是，小的也不抵赖，老爷；可我昨晚亲眼瞧见它打这地儿才几码远的地方经过，哪里猜得到，它竟会在林子这一带过夜，又跟咱们挨得这么近呢。"
+“是小的不是，小的也不抵赖，老爷；可我昨晚亲眼瞧见它打这地儿才几码远的地方经过，哪里猜得到，它竟会在林子这一带过夜，又跟咱们挨得这么近呢。”
 
 ===Original===
 "Are you sure it is the same one that has got away from us so often?"
@@ -9034,17 +9032,17 @@ Thibault had scarcely had time to recover himself when he fancied he heard a rus
 "Ten leagues at least," said l'Eveillé, shaking his head.
 
 ===Chinese===
-"你敢保准就是那头屡屡从咱们手里溜走的畜生么？"
+“你敢保准就是那头屡屡从咱们手里溜走的畜生么？”
 
-"老爷要不是我去年追的那头黑狼，就叫我吃您家饭的那口面包噎死我；那一年，可怜的马尔科特（Marcotte）就是追它时淹死的。"
+“老爷，这要不是咱们去年追的那头黑狼，就叫我在您府上吃的那口面包噎死我；那一年，可怜的马尔科特（Marcotte）就是追它时淹死的。”
 
-"我倒真巴不得把猎犬撒到它踪迹上去，"男爵叹了口气说道。
+“我倒真巴不得把猎犬撒到它踪迹上去，”男爵叹了口气说道。
 
-"老爷只消一声令下，我们便撒狗；可老爷也得容我进一言，咱们前头还有足足两个钟头的好天黑呢，这些马儿要在这当儿跌断腿，工夫是绰绰有余的。"
+“老爷只消一声令下，我们便撒狗；可老爷也得容我进一言，咱们前头还有足足两个钟头的好天黑呢，这些马儿要在这当儿跌断腿，工夫是绰绰有余的。”
 
-"那或许不假，可咱们要等到天亮，勒韦耶（l'Eveillé），那家伙便有的是工夫逃出十里格（leagues）开外了。"
+“那或许不假，可咱们要等到天亮，勒韦耶（l'Eveillé），那家伙便有的是工夫逃出十里格（leagues）开外了。”
 
-"至少十里格，"勒韦耶摇着头说道。
+“至少十里格，”勒韦耶摇着头说道。
 
 ===Original===
 "I have got this cursed black wolf on my brain," added the Baron, "and I have such a longing to have its skin, that I feel sure I shall catch an illness if I do not get hold of it."
@@ -9058,15 +9056,15 @@ L'Eveillé went back to his horse, that he had tied to a tree outside the wood, 
 "Gently, gently, my lads!" said the Lord of Vez, "you forget you are not handling your old well-trained dogs; if you get excited with these raw recruits, they'll merely kick up a devil of a row, and be no more good than so many turnspits; let 'em get warmed up by degrees."
 
 ===Chinese===
-"我满脑子都是这头该死的黑狼，"男爵又说道，"我一心想扒下它那张皮，想得这般厉害，我敢说，我要是抓不到它，非得染上一场大病不可。"
+“我满脑子都是这头该死的黑狼，”男爵又说道，“我一心想扒下它那张皮，想得这般厉害，我敢说，我要是抓不到它，非得染上一场大病不可。”
 
-"既然如此，老爷，那就一秒钟也别耽搁，把狗放出来吧。"
+“既然如此，老爷，那就一秒钟也别耽搁，把狗放出来吧。”
 
-"你说得对，勒韦耶；去把猎犬牵来。"
+“你说得对，勒韦耶；去把猎犬牵来。”
 
 勒韦耶回到林子外面拴在树上的坐骑旁，飞身上马疾驰而去。不出十分钟——在男爵觉着却像是十个世纪——他便带着整套狩猎人马转了回来。猎犬们立时被解了索。
 
-"稳着些，稳着些，伙计们！"韦兹领主说道，"你们忘了，今儿使的可不是你们平日那些驯熟的老狗；你们要是对这帮新兵崽子也跟着起劲，它们不过闹个鸡飞狗跳，跟一窝烤叉狗也强不到哪儿去；得让它们慢慢热起身来。"
+“稳着些，稳着些，伙计们！”韦兹领主说道，“你们忘了，今儿使的可不是你们平日那些驯熟的老狗；你们要是对这帮新兵崽子也跟着起劲，它们不过闹个鸡飞狗跳，跟一窝烤叉狗也强不到哪儿去；得让它们慢慢热起身来。”
 
 ===Original===
 And, indeed, the dogs were no sooner loose, than two or three got at once on to the scent of the werewolf, and began to give cry, whereupon the others joined them. The whole pack started off on Thibault's track, at first quietly following up the scent, and only giving cry at long intervals, then more excitedly and of more accord, until they had so thoroughly imbibed the odour of the wolf ahead of them, and the scent had become so strong, that they tore along, baying furiously, and with unparalleled eagerness in the direction of the Yvors coppice.
@@ -9078,7 +9076,7 @@ After pronouncing these words of encouragement, the Baron put his horse to the g
 ===Chinese===
 果不其然，那些狗一松开，便有两三条立刻嗅上了那狼人的气味，开口吠了起来；其余的随即也跟着凑上来。整群猎犬循着蒂博的踪迹追了出去，起初还不慌不忙地循着气味走，老半天才叫上一声，渐渐地越追越起劲、叫得也越齐整，到末了它们把前头那头狼的气味吸得透透的，那气味也浓烈到了极点，它们便咆哮着疯狂地冲了出去，以一种前所未见的急切劲儿，朝着伊沃尔（Yvors）矮树林的方向狂奔而去。
 
-"良好的开端是成功的一半！"男爵叫道，"勒韦耶，你照应着那些接力犬去；我要它们随时待命！我来给猎犬们鼓劲。……你们几个也给我警醒着点儿，"他又转向那几个年轻的看守说道，"咱们败在它手里的次数可不只一回了，这回要是有谁坏了事，叫我丢了这一声追猎的号角，凭魔鬼和他的犄角起誓，我便叫他替那头狼去喂狗！"
+“良好的开端是成功的一半！”男爵叫道，“勒韦耶，你照应着那些接力犬去；我要它们随时待命！我来给猎犬们鼓劲……你们几个也给我警醒着点儿，”他又转向那几个年轻的看守说道，“咱们败在它手里的次数可不只一回了，这回要是有谁坏了事，叫我丢了这一声追猎的号角，凭魔鬼和他的犄角起誓，我便叫他替那头狼去喂狗！”
 
 男爵发表完这番鼓劲的话，便策马飞奔起来；虽说天还黑得伸手不见五指，地面又高低不平，他却仍纵马全速疾驰，好追上那群猎犬——只听得它们正在布尔丰泉（Bourg-Fontaine）一带的低地里此起彼伏地吠叫着。
 
@@ -9098,13 +9096,13 @@ It required a wolf's ear to distinguish them so far off. Thibault went down the 
 After another dash of a mile or so, he decided that by doubling boldly he would be most likely to put the dogs off the scent. He crossed at a gallop all the stretch of plain between Pierrefond and Mont-Gobert, took to the woods at the Champ Meutard, came out again at Vauvaudrand, regained the stream by the Sancères timber floatage, and once more found himself in the forest near Longpont. Unfortunately for him, just as he reached the end of the Route du Pendu, he came across another pack of twenty dogs, which Monsieur de Montbreton's huntsman was bringing up as a relay, for the Baron had sent his neighbour news of the chase. Instantly the hounds were uncoupled by the huntsman as he caught sight of the wolf, for seeing that the latter kept its distance, he feared it would get too far ahead if he waited for the others to come up before loosing his dogs. And now began the struggle between the werewolf and the dogs in very earnest. It was a wild chase, which the horses, in spite of their skilled riders, had great difficulty in following, a chase over plains, through woods, across heaths, pursued at a headlong pace. As the hunt flew by, it appeared and disappeared like a flash of lightning across a cloud, leaving behind a whirlwind of dust, and a sound of horns and cries which echo had hardly time to repeat. It rushed over hill and dale, through torrents and bogs, and over precipices, as if horses and dogs had been winged like Hippogriffs and Chimeras. The Baron had come up with his huntsmen, riding at their head, and almost riding on the tails of his dogs, his eye flashing, his nostrils dilated, exciting the pack with wild shouts and furious blasts, digging his spurs into his horse's sides whenever an obstacle of any kind caused it to hesitate for a single instant. The black wolf, on his side, still held on at the same rapid pace; although sorely shaken at hearing the fresh pack in full pursuit only a short way behind him, just as he had got back to the forest, he had not lost an inch of ground. As he retained to the full all his human consciousness, it seemed to him impossible, as he still ran on, that he should not escape in safety from this ordeal; he felt that it was not possible for him to die before he had taken vengeance for all the agony that others made him suffer, before he had known those pleasures that had been promised him, above all—for at this critical moment his thoughts kept on running on this—before he had gained Agnelette's love. At moments he was possessed by terror, at others by anger. He thought at times that he would turn and face this yelling pack of dogs, and, forgetting his present form, scatter them with stones and blows. Then, an instant after, feeling mad with rage, deafened by the death-knell the hounds were ringing in his ears, he fled, he leaped, he flew with the legs of a deer, with the wings of an eagle. But his efforts were in vain; he might run, leap, almost fly, the sounds of death still clung to him, and if for a moment they became more distant, it was only to hear them a moment after nearer and more threatening still. But still the instinct of self-preservation did not fail him; and still his strength was undiminished; only, if by ill luck, he were to come across other relays, he felt that it might give way. So he determined to take a bold course so as to outdistance the dogs, and to get back to his lairs, where he knew his ground and hoped to evade the dogs. He therefore doubled for the second time. He first ran back to Puiseux, then skirted past Viviers, regained the forest of Compiègne, made a dash into the forest of Largue, returned and crossed the Aisne at Attichy, and finally got back to the forest of Villers-Cotterets at the low lands of Argent. He trusted in this way to baffle the strategical plans of the Lord of Vez, who had, no doubt, posted his dogs at various likely points.
 
 ===Chinese===
-又猛窜了一英里光景，他拿定主意：只要大胆地兜个圈子折回去，便最有把握叫那群猎犬把气味跟丢。他放开四蹄飞驰，横穿过皮埃尔丰与蒙-戈贝尔之间的那片平原，在默塔尔草场钻进树林，又在沃沃德朗钻出来，顺着桑塞尔木材浮运道那条小溪回到水边，再度来到了龙蓬附近的森林。可惜他运气不好——才奔到吊死人路尽头，便迎头撞上了另一群二十条猎犬，这是蒙布雷东先生家的猎手牵来作接力的，原来男爵早已把围猎的消息派人知会了这位邻居。那猎手一瞧见狼，立刻便把猎犬解了索，因为他见这畜生只顾远远地跑，生怕等大队人马到齐再放狗，它便要跑得太远了。于是，狼人与群犬之间的较量就此当真开了场。那是一场惊心动魄的追逐，任骑手骑术如何了得，胯下的马也极难跟上——这一路追逐，越过平原，穿过树林，跨过荒原，一概是不要命的狂奔。围猎的队伍飞驰而过，恰似一道闪电掠过乌云，忽隐忽现，身后只留下一阵卷地的尘土，一片号角声与呐喊声，连回声都来不及应和。这一行人马冲过山冈与溪谷，蹚过激流与沼泽，越过悬崖峭壁，仿佛那些马和狗都如飞马与吐火兽一般生出了翅膀。男爵已带着手下的猎手们赶了上来，他冲在最前头，几乎踩着自家猎犬的尾巴，双目炯炯，鼻翼大张，以狂野的呼喝与猛烈的号角声激励着群犬，坐骑只要因任何障碍稍有迟疑，他便一马刺扎进马肋。那黑狼这一边呢，却仍以同样的高速奔逃；虽说刚奔回森林便听得身后不远处这一群新上来的生力军穷追不舍，心中着实一凛，到底没让出半寸地盘。他既仍全须全尾地保有着人的神志，便一边跑一边只觉得：要他从这场劫难中安然脱身是不可能的，他不可能就这么死了——他还没有为旁人加诸于他的种种苦楚报过仇，还没有尝到那许诺给他的种种快活，尤其要紧的是——因为这生死关头他的念头总在这一点上打转——他还没有赢得阿涅莱特的爱。他时而为恐惧所攫，时而又为愤怒所制。他有时真想掉过头来，迎着这一群嗥叫的猎犬扑上去，忘却自己眼下的这副模样，拿石头和拳脚把它们打散。可一转眼，他又狂怒起来，被那群犬在耳边敲响的丧钟之声震得发聋，便撒腿逃窜、纵跃、飞翔起来，有如鹿的腿、鹰的翅膀。可他的种种挣扎终归徒劳；他跑也好、跳也好、几乎要飞起来也好，那催命的声音始终缠着他不放，纵使有一刻远去了些，下一刻便又听得它更近、更凶险。然而那求生的本能不曾抛弃他，他的力气也不曾衰减分毫；只不过，万一他再撞上别的接力犬群，这股力气怕就撑不住了。于是他决意行一着险棋，以便把狗群远远甩开，奔回自己的老窝去——那儿地形他熟，他指望能把猎犬甩脱。因此他第二次兜了个圈子。他先奔回皮瑟，接着从维维耶尔旁边绕过去，重又奔回贡比涅森林，一头扎进拉尔格森林，折回来在阿蒂希渡过埃纳河，末了终于回到了维莱-科特雷森林的阿尔让低地。他指望以此搅乱韦兹领主的部署——这位领主想必早已在各处要冲布下了犬队。
+又猛窜了一英里光景，他拿定主意：只要大胆地兜个圈子折回去，便最有把握叫那群猎犬把气味跟丢。他放开四蹄飞驰，横穿过皮埃尔丰与蒙-戈贝尔之间的那片平原，在默塔尔草场钻进树林，又在沃沃德朗钻出来，顺着桑塞尔木材浮运道那条小溪回到水边，再度来到了龙蓬附近的森林。可惜他运气不好——才奔到吊死人路尽头，便迎头撞上了另一群二十条猎犬，这是蒙布雷东先生家的猎手牵来作接力的，原来男爵早已把围猎的消息派人知会了这位邻居。那猎手一瞧见狼，立刻便把猎犬解了索，因为他见这畜生只顾远远地跑，生怕等大队人马到齐再放狗，它便要跑得太远了。于是，狼人与群犬之间的较量就此当真开了场。那是一场惊心动魄的追逐，任骑手骑术如何了得，胯下的马也极难跟上——这一路追逐，越过平原，穿过树林，跨过荒原，一概是不要命的狂奔。围猎的队伍飞驰而过，恰似一道闪电掠过乌云，忽隐忽现，身后只留下一阵卷地的尘土，一片号角声与呐喊声，连回声都来不及应和。这一行人马冲过山冈与溪谷，蹚过激流与沼泽，越过悬崖峭壁，仿佛那些马和狗都如飞马与吐火兽一般生出了翅膀。男爵已带着手下的猎手们赶了上来，他冲在最前头，几乎踩着自家猎犬的尾巴，双目炯炯，鼻翼大张，以狂野的呼喝与猛烈的号角声激励着群犬，坐骑只要因任何障碍稍有迟疑，他便一马刺扎进马肋。那黑狼这一边呢，却仍以同样的高速奔逃；虽说刚奔回森林便听得身后不远处这一群新上来的生力军穷追不舍，心中着实一凛，到底没让出半寸地盘。他既仍全须全尾地保有着人的神志，便一边跑一边只觉得：自己断无可能逃不出这场劫难，他不可能就这么死了——他还没有为旁人加诸于他的种种苦楚报过仇，还没有尝到那许诺给他的种种快活，尤其要紧的是——因为这生死关头他的念头总在这一点上打转——他还没有赢得阿涅莱特的爱。他时而为恐惧所攫，时而又为愤怒所制。他有时真想掉过头来，迎着这一群嗥叫的猎犬扑上去，忘却自己眼下的这副模样，拿石头和拳脚把它们打散。可一转眼，他又狂怒起来，被那群犬在耳边敲响的丧钟之声震得发聋，便撒腿逃窜、纵跃、飞翔起来，有如鹿的腿、鹰的翅膀。可他的种种挣扎终归徒劳；他跑也好、跳也好、几乎要飞起来也好，那催命的声音始终缠着他不放，纵使有一刻远去了些，下一刻便又听得它更近、更凶险。然而那求生的本能不曾抛弃他，他的力气也不曾衰减分毫；只不过，万一他再撞上别的接力犬群，这股力气怕就撑不住了。于是他决意行一着险棋，以便把狗群远远甩开，奔回自己的老窝去——那儿地形他熟，他指望能把猎犬甩脱。因此他第二次兜了个圈子。他先奔回皮瑟，接着从维维耶尔旁边绕过去，重又奔回贡比涅森林，一头扎进拉尔格森林，折回来在阿蒂希渡过埃纳河，末了终于回到了维莱-科特雷森林的阿尔让低地。他指望以此搅乱韦兹领主的部署——这位领主想必早已在各处要冲布下了犬队。
 
 ===Original===
 Once back in his old quarters Thibault breathed more freely. He was now on the banks of the Ourcq between Norroy and Trouennes, where the river runs at the foot of deep rocks on either side; he leaped up on to a sharp-pointed crag overhanging the water, and from this high vantage ground he sprang into the waves below, then swam to a crevice at the base of the rock from which he had leapt, which was situated rather below the ordinary level of the water, and here, at the back of this cave, he waited. He had gained at least three miles upon the dogs; and yet, scarcely another ten minutes had elapsed, when the whole pack arrived and stormed the crest of the rock. Those who were leading, mad with excitement, did not see the gulf in front of them, or else, like their quarry they thought they would leap safely into it, for they plunged, and Thibault was splashed, far back as he was hidden, by the water that was scattered in every direction as they fell into it one by one. Less fortunate, however, and less vigorous than he was, they were unable to fight against the current, and after vainly battling with it, they were borne along out of sight before they had even got scent of the werewolf's retreat. Overhead he could hear the tramping of the horses' feet, the baying of the dogs that were still left, the cries of men, and above all these sounds, dominating the other voices, that of the Baron as he cursed and swore. When the last dog had fallen into the water, and been carried away like the others, he saw, thanks to a bend in the river, that the huntsmen were going down it, and persuaded that the Baron, whom he recognised at the head of his hunting-train, would only do this with the intention of coming up it again, he determined not to wait for this, and left his hiding-place. Now swimming, now leaping with agility from one rock to the other, at times wading through the water, he went up the river to the end of the Crêne coppice. Certain that he had now made a considerable advance on his enemies, he resolved to get to one of the villages near and run in and out among the houses, feeling sure that they would not think of coming after him there. He thought of Préciamont; if any village was well known to him, it was that; and then, at Préciamont, he would be near Agnelette. He felt that this neighbourhood would put fresh vigour into him, and would bring him good fortune, and that the gentle image of the innocent girl would have some influence on his fate. So he started off in that direction. It was now six o'clock in the evening; the hunt had lasted nearly fifteen hours, and wolf, dogs and huntsmen had covered fifty leagues at least. When, at last, after circling round by Manereux and Oigny, the black wolf reached the borders of the heath by the lane of Ham, the sun was already beginning to sink, and shedding a dazzling light over the flowery plain; the little white and pink flowers scented the breeze that played caressingly around them; the grasshopper was singing in its little house of moss, and the lark was soaring up towards heaven, saluting the eve with its song, as twelve hours before it had saluted the morn. The peaceful beauty of nature had a strange effect on Thibault. It seemed enigmatical to him that nature could be so smiling and beautiful, while anguish such as his was devouring his soul. He saw the flowers, and heard the insects and the birds, and he compared the quiet joy of this innocent world with the horrible pangs he was enduring, and asked himself, whether after all, notwithstanding all the new promises that had been made him by the devil's envoy, he had acted any more wisely in making this second compact than he had in making the first. He began to doubt whether he might not find himself deceived in the one as he had been in the other.
 
 ===Chinese===
-一回到老地盘，蒂博便松了口气。这会儿他正待在诺鲁瓦与特吕埃纳之间的乌尔克河边，此处的河水夹在两岸高耸的岩壁之间奔流；他纵身跃上一块突出于水面之上的尖削岩石，从这高处纵身一跳，扎进了下头的波浪里，随后又游到他所跳下的那块岩壁底部的裂缝中——那裂缝恰好位于水面寻常水位之下一点，他便躲在这岩洞的最深处等着。他至少已把猎犬甩开了三英里；然而不过又过了十分钟，整群猎犬便已赶到，一窝蜂涌上了岩顶。跑在前头的那几条狗兴奋得发了狂，不是没瞧见眼前是一道深渊，便是和它们的猎物一样，以为自己也能安然跳将下去——它们一条接一条地栽了下来，蒂博虽藏身在最深处，也被那四下飞溅的水花溅了一身。不过它们到底没有他这般走运、没有他这般健壮，敌不过那湍急的水流，徒自挣扎了一阵，便一个个被冲得没了踪影——它们甚至还没嗅出狼人藏身之处的气味呢。头顶上方，他听得见马蹄声、剩下那几条狗的吠声、人们的呐喊声，而在这一切声响之上，压过所有嗓门的，是男爵咒骂与赌咒的声音。待到最后一条狗也跌进水里、像其余的狗一样被冲走，他借着河道一弯，瞧见猎手们正顺流而下，心知他认出来的那位策马走在队伍前头的男爵，此举无非是为了再从下游绕上来，便拿定主意不再坐等，离开了藏身之处。他一会儿游水，一会儿身手矫健地从一块岩石跳到另一块岩石，时而又蹚水前行，就这样沿河而上去，一直到了克雷恩树林的尽头。他确信这一来已把追兵甩下了一大截，便决意到附近的某个村庄去，在那些房屋之间穿来穿去地兜圈子，笃定他们想不到会追到那儿去找他。他想到了普雷西亚蒙；要说哪个村庄他最熟，非此地莫属；况且，到了普雷西亚蒙，他便离阿涅莱特近了。他觉得这邻近之地会为他注入新的气力，会给他带来好运，那无辜少女温柔的形象也会对他的命运有所影响。于是他便朝那个方向奔去。此时已是傍晚六点；这场围猎已持续了近十五个钟头，狼、狗与猎手们少说也跑足了五十里格的路。末了，黑狼绕过马讷勒与瓦尼，终于来到了哈姆小巷旁的荒原边上，此时太阳已开始西沉，将一片耀眼的光辉洒在繁花盛开的平原上；那小小的白花与粉花散发出阵阵幽香，弥漫在它们身边亲昵地嬉戏的微风里；蚱蜢在它那小小的苔藓小屋里歌唱着，云雀正展翅直上云霄，以歌声向黄昏致意，一如十二个钟头之前它曾以歌声向清晨致意。大自然这般宁静的美景，在蒂博身上生出了一种奇异的效果。他百思不得其解：自己这般撕心裂肺的苦痛正吞噬着他的灵魂，大自然却怎能如此笑容满面、如此明媚娇好。他望着那些花儿，听着那些虫鸣鸟啼，将这无辜世界恬静的欢欣与自己正承受的万般煎熬两相对照，扪心自问：归根结底，纵使魔鬼的使者又向他许下了一堆新的诺言，他这第二次立约，难道就比头一次立约来得更明智些么？他开始怀疑，自己在这第二份契约上，会不会也和头一份一样，落得个被人愚弄的下场。
+一回到老地盘，蒂博便松了口气。这会儿他正待在诺鲁瓦与特吕埃纳之间的乌尔克河边，此处的河水夹在两岸高耸的岩壁之间奔流；他纵身跃上一块突出于水面之上的尖削岩石，从这高处纵身一跳，扎进了下头的波浪里，随后又游到他所跳下的那块岩壁底部的裂缝中——那裂缝恰好位于水面寻常水位之下一点，他便躲在这岩洞的最深处等着。他至少已把猎犬甩开了三英里；然而不过又过了十分钟，整群猎犬便已赶到，一窝蜂涌上了岩顶。跑在前头的那几条狗兴奋得发了狂，不是没瞧见眼前是一道深渊，便是和它们的猎物一样，以为自己也能安然跳将下去——它们一条接一条地栽了下来，蒂博虽藏身在最深处，也被那四下飞溅的水花溅了一身。不过它们到底没有他这般走运、没有他这般健壮，敌不过那湍急的水流，徒自挣扎了一阵，便一个个被冲得没了踪影——它们甚至还没嗅出狼人藏身之处的气味呢。头顶上方，他听得见马蹄声、剩下那几条狗的吠声、人们的呐喊声，而在这一切声响之上，压过所有嗓门的，是男爵咒骂与赌咒的声音。待到最后一条狗也跌进水里、像其余的狗一样被冲走，他借着河道一弯，瞧见猎手们正顺流而下，心知他认出来的那位策马走在队伍前头的男爵，此举无非是为了再从下游绕上来，便拿定主意不再坐等，离开了藏身之处。他一会儿游水，一会儿身手矫健地从一块岩石跳到另一块岩石，时而又蹚水前行，就这样沿河而上去，一直到了克雷恩树林的尽头。他确信这一来已把追兵甩下了一大截，便决意到附近的某个村庄去，在那些房屋之间穿来穿去地兜圈子，笃定他们想不到会追到那儿去找他。他想到了普雷西亚蒙；要说哪个村庄他最熟，非此地莫属；况且，到了普雷西亚蒙，他便离阿涅莱特近了。他觉得这邻近之地会为他注入新的气力，会给他带来好运，那无辜少女温柔的形象也会对他的命运有所影响。于是他便朝那个方向奔去。此时已是傍晚六点；这场围猎已持续了近十五个钟头，狼、狗与猎手们少说也跑足了五十里格的路。末了，黑狼绕过马讷勒与瓦尼，终于来到了阿姆小巷旁的荒原边上，此时太阳已开始西沉，将一片耀眼的光辉洒在繁花盛开的平原上；那小小的白花与粉花散发出阵阵幽香，弥漫在它们身边亲昵地嬉戏的微风里；蚱蜢在它那小小的苔藓小屋里歌唱着，云雀正展翅直上云霄，以歌声向黄昏致意，一如十二个钟头之前它曾以歌声向清晨致意。大自然这般宁静的美景，在蒂博身上生出了一种奇异的效果。他百思不得其解：自己这般撕心裂肺的苦痛正吞噬着他的灵魂，大自然却怎能如此笑容满面、如此明媚娇好。他望着那些花儿，听着那些虫鸣鸟啼，将这无辜世界恬静的欢欣与自己正承受的万般煎熬两相对照，扪心自问：归根结底，纵使魔鬼的使者又向他许下了一堆新的诺言，他这第二次立约，难道就比头一次立约来得更明智些么？他开始怀疑，自己在这第二份契约上，会不会也和头一份一样，落得个被人愚弄的下场。
 
 ===Original===
 As he went along a little footpath nearly hidden under the golden broom, he suddenly remembered that it was by this very path that he had taken Agnelette home on the first day of their acquaintance; the day, when inspired by his good angel, he had asked her to be his wife. The thought that, thanks to this new compact, he might be able to recover Agnelette's love, revived his spirits, which had been saddened and depressed by the sight of the universal happiness around him. He heard the church bells at Préciamont ringing in the valley below; its solemn, monotonous tones recalled the thought of his fellow men to the black wolf, and of all he had to fear from them. So he ran boldly on, across the fields, to the village, where he hoped to find a refuge in some empty building. As he was skirting the little stone wall of the village cemetery, he heard a sound of voices, approaching along the road he was in. He could not fail to meet whoever they might be who were coming towards him, if he himself went on; it was not safe to turn back, as he would have to cross some rising ground whence he might easily be seen; so there was nothing left for it but to jump over the wall of the cemetery, and with a bound he was on the other side. This graveyard as usual adjoined the church; it was uncared for, and overgrown with tall grass, while brambles and thorns grew rankly in places. The wolf made for the thickest of these bramble bushes; he found a sort of ruined vault, whence he could look out without being seen, and he crept under the branches and hid himself inside. A few yards away from him was a newly-dug grave; within the church could be heard the chanting of priests, the more distinctly that the vault must at one time have communicated by a passage with the crypt. Presently the chanting ceased, and the black wolf, who did not feel quite at ease in the neighbourhood of a church, and thought that the road must now be clear, decided that it was time to start off again and to find a safer retreat than the one he had fled to in his haste.
@@ -9118,7 +9116,7 @@ But he had scarcely got his nose outside the bramble bush when the gate of the c
 Behind these were four peasants carrying a bier covered with a white pall over which were scattered green branches and flowers, and beneath the sheet could be seen the outline of a coffin; a few villagers from Préciamont wound up this little procession. Although there was nothing unusual in such a sight as this, seeing that he was in a cemetery, and that the newly-dug grave must have prepared him for it, Thibault, nevertheless, felt strangely moved as he looked on. Although the slightest movement might betray his presence and bring destruction upon him, he anxiously watched every detail of the ceremony.
 
 ===Chinese===
-可他才把鼻子探出荆棘丛，公墓的大门便开了，他赶紧又缩回洞里，心惊胆战地揣测这回来的又是些什么人。他瞧见的头一个人是个孩子，身着白色白袍，捧着一只圣水钵；其后跟着一个穿白罩衫的男子，擎着一架银十字架；再后头便是一位神父，正吟唱着亡者诗篇。
+可他才把鼻子探出荆棘丛，公墓的大门便开了，他赶紧又缩回洞里，心惊胆战地揣测这回来的又是些什么人。他瞧见的头一个人是个孩子，身着白色祭袍，捧着一只圣水钵；其后跟着一个穿白罩衫的男子，擎着一架银十字架；再后头便是一位神父，正吟唱着亡者诗篇。
 
 这几个人身后，是四个庄稼汉，抬着一副覆着白布的担架，白布上散着些青枝与花朵，布单底下能看出一具棺木的轮廓；普雷西亚蒙的几个村民缀在这小小的送葬队伍末尾。虽说身在公墓之中，又瞧见那座新挖的坟穴，本该对此早有准备，这样的场面原也不足为奇，可蒂博在一旁看着，心头竟涌起一阵奇异的激动。尽管他深知，自己稍有动静便会暴露行迹、招来杀身之祸，却还是目不转睛、忧心如焚地注视着这场仪式的每一个细节。
 
@@ -9154,19 +9152,19 @@ Such is the history of the black wolf, as it was told me by old Mocquet, my fath
 ===Chinese===
 他听见锤子一下一下把钉子敲进棺木，听见一锹锹的泥土与石块被铲进坟穴、闷声闷气地砸在他此生唯一爱过的女人身上，一阵天旋地转的晕眩袭上心头。他想，那硬邦邦的石头砸下去，定要把阿涅莱特那娇嫩的皮肉磕得青紫——那皮肉不过几天之前还那样鲜嫩甘美，就在昨天还在鲜活地搏动着——他身子一动，仿佛要冲出去扑向那些施害的人，把那遗体夺回来；这遗体既已死了，理当属于他，因为活着的时候，它是属于别人的。
 
-然而，为人的悲恸终究压过了这困兽犹搏的野兽本能；那藏身于狼皮之下的身躯猛地一颤；泪水从那双凶狠的血红眼睛里滚落下来，这不幸的人高声喊道："噢，上帝啊！拿走我的命吧，我心甘情愿地奉上，只要我的死能换回我所害死的她的一条命！"
+然而，为人的悲恸终究压过了这困兽犹搏的野兽本能；那藏身于狼皮之下的身躯猛地一颤；泪水从那双凶狠的血红眼睛里滚落下来，这不幸的人高声喊道：“噢，上帝啊！拿走我的命吧，我心甘情愿地奉上，只要我的死能换回我所害死的她的一条命！”
 
 话音落处，紧随而来的是一声惨绝人寰的嚎叫，直叫得坟场里所有的人四散奔逃，那地方霎时变得空空荡荡、阒无一人。几乎就在同一刻，那群猎犬重又嗅着了气味，翻过墙头纵身跳了进来，其后紧跟着男爵——他骑在马上，浑身大汗淋漓，那匹马则浑身是沫、遍体血污。
 
 群犬直扑那丛荆棘，开始撕咬着藏在里头的什么东西。
 
-"嗬！嗬！！嗬！！！"韦兹领主如雷般地吼道，他翻身跳下马——也顾不上有没有人替他照看坐骑——抽出猎刀，朝着那墓穴冲了过去，拨开群犬挤了进去。他只见它们正为一张鲜血淋漓、尚是新鲜的狼皮争抢撕扯，可那躯身却不翼而飞了。
+“嗬！嗬！！嗬！！！”韦兹领主如雷般地吼道，他翻身跳下马——也顾不上有没有人替他照看坐骑——抽出猎刀，朝着那墓穴冲了过去，拨开群犬挤了进去。他只见它们正为一张鲜血淋漓、尚是新鲜的狼皮争抢撕扯，可那躯身却不翼而飞了。
 
 这确确实实是他们一路追猎的那头狼人的皮，无可置疑——因为除了一根白毛之外，通体乌黑。
 
 那躯身究竟怎么了？谁也无从知晓。只不过，自打这以后蒂博便再也没人见过，于是大伙儿便都认定：当初那个木屐匠不是别人，正是这狼人。
 
-再者，既然这皮是没了躯身寻获的，又既然有庄稼汉报称，在那皮被发现之处听见有人说了这么一句话："噢，上帝啊！拿走我的命吧！我心甘情愿地奉上，只要我的死能换回我所害死的她的一条命"——神父便公开宣告：蒂博既已作了那样的牺牲与忏悔，他的灵魂已经得救了！
+再者，既然这皮是没了躯身寻获的，又既然有庄稼汉报称，在那皮被发现之处听见有人说了这么一句话：“噢，上帝啊！拿走我的命吧！我心甘情愿地奉上，只要我的死能换回我所害死的她的一条命”——神父便公开宣告：蒂博既已作了那样的牺牲与忏悔，他的灵魂已经得救了！
 
 而更叫人坚信这一传闻的，还有一桩事：此后年年阿涅莱特的忌日，直到大革命时期所有修道院尽被废止之前，总有人瞧见布尔丰泉的普雷蒙特雷修会修道院——那修道院离普雷西亚蒙不过半里格路——派出的一位修士前来，在她的坟旁祷告。
 

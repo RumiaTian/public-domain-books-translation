@@ -136,7 +136,7 @@ The Baron was about to express his willingness to agree to this proposal when he
 “Let me have Matador and Jupiter, and then we shall see.” Matador and Jupiter were the finest among the hounds belonging to the Lord of Vez. And indeed, Engoulevent had not gone a hundred paces with them through the thicket, before, by the lashing of their tails, and their repeated yelping, he knew that they were on the right scent. In another minute or two a magnificent ten-tined stag came into view. Marcotte cried Tally-ho, sounded his horn, and the hunt began, to the great satisfaction of the Lord of Vez, who, although regretting the black wolf, was willing to make the best of a fine buck in its stead. The hunt had lasted two hours, and the quarry still held on. It had first led its pursuers from the little wood of Haramont to the Chemin du Pendu, and thence straight to the back of Oigny, and it still showed no sign of fatigue; for it was not one of those poor animals of the flat country who get their tails pulled by every wretched terrier.
 
 ===Chinese===
-“把斗牛士（Matador）和朱庇特（Jupiter）给我，咱们便见分晓。”斗牛士和朱庇特，是韦兹领主那一群猎犬里最出色的两条。果然，昂古勒旺牵着它们在矮树林里还没走上百步，凭它们那不住甩动的尾巴和一声紧似一声的吠叫，他便知道嗅迹已上了正路。不出一两分钟，一头壮美的十杈雄鹿便现出身来。马尔科特一声“发现猎物”的吆喝，又吹响号角，围猎就此开场——韦兹领主好不称心，他虽惋惜那头黑狼，却也乐得拿一头顶刮的雄鹿来将就。这场围猎持续了整整两个钟头，猎物仍在苦苦支撑。它先把追兵从阿拉蒙（Haramont）那片小树林引到“吊死人路”（Chemin du Pendu），又从那里径直奔到瓦尼（Oigny）的背后，却依然不见半点疲乏的迹象；因为它可不是平原上那种任什么蹩脚小犬都能扯住尾巴的可怜畜生。
+“把斗牛士（Matador）和朱庇特（Jupiter）给我，咱们便见分晓。”斗牛士和朱庇特，是韦兹领主那一群猎犬里最出色的两条。果然，昂古勒旺牵着它们在矮树林里还没走上百步，凭它们那不住甩动的尾巴和一声紧似一声的吠叫，他便知道嗅迹已上了正路。不出一两分钟，一头壮美的十杈雄鹿便现出身来。马尔科特一声“发现猎物”的吆喝，又吹响号角，围猎就此开场——韦兹领主好不称心，他虽惋惜那头黑狼，却也乐得拿一头顶呱呱的雄鹿来将就。这场围猎持续了整整两个钟头，猎物仍在苦苦支撑。它先把追兵从阿拉蒙（Haramont）那片小树林引到“吊死人路”（Chemin du Pendu），又从那里径直奔到瓦尼（Oigny）的背后，却依然不见半点疲乏的迹象；因为它可不是平原上那种任什么蹩脚小犬都能扯住尾巴的可怜畜生。
 
 ===Original===
 As it neared the low grounds of Bourg-fontaine, however, it evidently decided that it was being run rather hard, for it gave up the bolder measures which had hitherto enabled it to keep ahead, and began to double.
@@ -228,7 +228,7 @@ But as Providence took care not to make any answer to these *apostrophés*, and 
 As he had leave to establish himself in whatever part of the forest he liked best, Thibault chose the spot near the osier-beds, where the roads crossed, one of the most beautiful parts of the woods, less than a mile from Oigny and about three times that distance from Villers-Cotterets. The shoemaker put up his workshop, built partly of old planks given him by M. Panisis, who had been having a sale in the neighbourhood, and partly of the branches which the steward gave him leave to cut in the forest.
 
 ===Chinese===
-然而老天爷对这些 *apostrophés*（呼告之词）一向不肯作答；蒂博也渐渐发觉，跳舞、抡短棍、掷野猪矛，只会徒然累乏了筋骨，却带不来半点实在的好处。于是他重新把心思转向了那门古老的行当——纵然卑微，心想：这门手艺既养活了父亲，也就能养活儿子。蒂博便去取回了工具；随后工具在手，便去求奥尔良公爵路易·菲利普殿下的管家恩准，许他在林子里搭一间小屋，好操持他的营生。这事他办得毫不费力，因为那位管家凭经验深知自己的主人为人心善，每年施与穷人的款项多达二十四万法郎；他因而笃信，一个肯如此慷慨解囊的人，断不会不肯让一个诚实的匠人——一个只想安安分分做活的人——占用三四十英尺见方的一块地皮。
+然而老天爷对这些呼告之词（*apostrophés*）一向不肯作答；蒂博也渐渐发觉，跳舞、抡短棍、掷野猪矛，只会徒然累乏了筋骨，却带不来半点实在的好处。于是他重新把心思转向了那门古老的行当——纵然卑微，心想：这门手艺既养活了父亲，也就能养活儿子。蒂博便去取回了工具；随后工具在手，便去求奥尔良公爵路易·菲利普殿下的管家恩准，许他在林子里搭一间小屋，好操持他的营生。这事他办得毫不费力，因为那位管家凭经验深知自己的主人为人心善，每年施与穷人的款项多达二十四万法郎；他因而笃信，一个肯如此慷慨解囊的人，断不会不肯让一个诚实的匠人——一个只想安安分分做活的人——占用三四十英尺见方的一块地皮。
 
 既然准他在林子里任择一处最中意的地方安身，蒂博便挑中了柳条丛附近、几条路交汇的那块地——那是整片林子里最美的一隅，离瓦尼不到一英里，离维莱-科特雷大约是这个距离的三倍。鞋匠搭起了他的工棚，材料一部分是帕尼齐先生（M. Panisis）给他的旧木板——那位先生恰在邻近办一场拍卖——另一部分则是管家准他从林子里砍来的树枝。
 

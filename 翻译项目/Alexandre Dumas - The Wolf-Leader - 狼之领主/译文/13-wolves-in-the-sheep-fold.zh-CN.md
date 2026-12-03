@@ -62,7 +62,7 @@ He was hatching a plot. He had not forgotten the promise he had made to the Bail
 He tracked the deer to its lair, the wild boar to its soil, the hare to its form; and followed their traces to discover where they went at night.
 
 ===Chinese===
-他正盘算着一桩计议。他没忘记自己对执达吏许下的诺言——要从他的兔苑里送些野味过去；他那兔苑，实则是奥尔良公爵殿下所领的全部森林。正因如此，他才起得这般早。天亮前下了两个时辰的雪；他便如一头寻血猎犬，凭那般本事与狡黠，向四面八方探查整片林子。
+他正盘算着一桩计议。他没忘记自己对执达吏许下的诺言——要从他的兔苑里送些野味过去；他那兔苑，实则是奥尔良公爵殿下所领的全部森林。正因如此，他才起得这般早。天亮前下了两个钟头的雪；他便如一头寻血猎犬，凭那般本事与狡黠，向四面八方探查整片林子。
 
 他循鹿至其窝，循野猪至其卧处，循野兔至其伏地；又一路追寻它们的足迹，要看清它们夜里都往何处去。
 
@@ -102,7 +102,7 @@ Thibault selected what he wanted for his own purposes, and left over sufficient 
 His first intention had been to go in person with his gift to the Bailiff; but Thibault was beginning to have a smattering of the ways of the world, and thought it would, therefore, be more becoming to allow his offering of game to precede him. To this end he employed a peasant on payment of a few coppers, to carry the game to the Bailiff of Erneville, merely accompanying it with a slip of paper, on which he wrote: “From Monsieur Thibault.” He, himself, was to follow closely on the message; and, indeed, so closely did he do so, that he arrived just as Maître Magloire was having the game he had received spread out on a table.
 
 ===Chinese===
-不过两个时辰，狼群便在蒂博小屋前堆起了满满一车野味。
+不过两个钟头，狼群便在蒂博小屋前堆起了满满一车野味。
 
 蒂博挑出自己用得上的那一份，余下的留给它们饱餐一顿。他向一名烧炭人借了一头骡子，托词说要驮鞋进城，却把野味装上驮子，直奔维莱-科特雷而去。到了那里，他把这批战利品的一部分卖给野味商，又留下最好、被狼爪糟蹋得最少的几件，好送给马格卢瓦太太。
 
@@ -114,7 +114,7 @@ The Bailiff, in the warmth of his gratitude, extended his arms towards his frien
 But thinking that where his capacities were insufficient, Madame Magloire might be of assistance, he ran to the door, calling at the top of his voice: “Suzanne, Suzanne!”
 
 ===Chinese===
-执达吏满怀感激之情，朝这位昨夜的朋友伸出双臂，高声欢呼着想要拥抱他。我说 *tried*（“想要”），是因为有两样东西拦着他不能如愿：一样是他的胳膊太短，另一样是他这副身板太圆。
+执达吏满怀感激之情，朝这位昨夜的朋友伸出双臂，高声欢呼着想要拥抱他。我说“想要”（*tried*），是因为有两样东西拦着他不能如愿：一样是他的胳膊太短，另一样是他这副身板太圆。
 
 可他转念一想，既自己的本事不济，或许马格卢瓦太太能帮上一把，便奔到门口，放开嗓子高喊：“苏珊娜！苏珊娜！”
 
@@ -136,7 +136,7 @@ First, as prime pieces, came a boar’s head and ham, firm and savoury morsels; 
 ===Chinese===
 马格卢瓦太太温文尔雅地听从了丈夫的吩咐：她把手伸给蒂博，任他亲吻，又把那一双美目投向这堆让执达吏赞叹不绝的食物。这堆东西既是要为平日的家常饭菜添上如此讨喜的一笔，自然当得起万般赞赏。
 
-头一等的主菜，是野猪头与野猪腿，肉质紧实有味；接着是一头三岁口的小山羊，本该嫩得像昨夜还凝在它所啃的青草上的露珠一般；再下来是几只野兔，产自贡德勒维尔（Gondreville）荒原、吃野百里香育肥的肥硕肉兔；其后又是几只香气扑鼻的野鸡，还有几只美味的红腿鹧鸪——这些珍禽一旦上了烤叉，其羽衣之华美便都在肉香的芬芳中被人忘却了。这堆好东西，那位胖小个子已在脑海中先行享用了一遍：他已瞧见野猪在炭火上烤着，小山羊浇上了 *sauce piquante*（辛辣酱汁），野兔做成了肉馅饼，野鸡塞满了松露，鹧鸪配上了白菜——他下达各项吩咐与指点时，那股热切与动情劲儿，单是听他一叙，便足够叫一个老饕馋涎欲滴。
+头一等的主菜，是野猪头与野猪腿，肉质紧实有味；接着是一头三岁口的小山羊，本该嫩得像昨夜还凝在它所啃的青草上的露珠一般；再下来是几只野兔，产自贡德勒维尔（Gondreville）荒原、吃野百里香育肥的肥硕肉兔；其后又是几只香气扑鼻的野鸡，还有几只美味的红腿鹧鸪——这些珍禽一旦上了烤叉，其羽衣之华美便都在肉香的芬芳中被人忘却了。这堆好东西，那位胖小个子已在脑海中先行享用了一遍：他已瞧见野猪在炭火上烤着，小山羊浇上了辛辣酱汁（*sauce piquante*），野兔做成了肉馅饼，野鸡塞满了松露，鹧鸪配上了白菜——他下达各项吩咐与指点时，那股热切与动情劲儿，单是听他一叙，便足够叫一个老饕馋涎欲滴。
 
 ===Original===
 It was this enthusiasm on the part of the Bailiff which no doubt made Madame Suzanne appear somewhat cold and unappreciative in comparison. Nevertheless she took the initiative, and with much graciousness assured Thibault that she would on no account allow him to return to his farms until all the provisions, with which, thanks to him, the larder would now overflow, had been consumed. You may guess how delighted Thibault was at having his cherished wishes thus met by Madame herself. He promised himself no end of grand things from this stay at Erneville, and his spirits rose to the point of himself proposing to Maître Magloire that they should indulge in a preparatory whack of liquor to prepare their digestions for the savoury dishes that Mademoiselle Perrine was preparing for them.
@@ -226,7 +226,7 @@ And after this there was no further talk of Thibault’s fiery head. Nevertheles
 
 马格卢瓦太太听了这句拿木鞋作比的粗俗谚语，皱了皱眉头；可正如常有的情形那样，执达吏在这上头却与妻子意见相左。
 
-“我的朋友蒂博说的可是金玉良言，”他说，“我要给他的谚语作证，原也不必舍近求远。……瞧瞧咱们眼前这盆汤吧，卖相原也没什么稀奇，可鹅油煎洋葱面包，我平生不曾尝过比这更合口味的。”
+“我的朋友蒂博说的可是金玉良言，”他说，“我要给他的谚语作证，原也不必舍近求远……瞧瞧咱们眼前这盆汤吧，卖相原也没什么稀奇，可鹅油煎洋葱面包，我平生不曾尝过比这更合口味的。”
 
 此后便再无人提起蒂博那着了火似的脑袋了。然而，苏珊娜太太那一双眼似乎总被那绺倒运的头发不可抗拒地牵引过去；每逢蒂博的目光迎上她眼里那股嘲弄之意，他便觉得在她脸上又瞧见了那抹笑的余韵——方才那一笑，教他浑身不自在。他为此大是懊恼，身不由己地一次又一次抬手，想把这绺不幸的头发藏到其余头发底下。可这些发丝不仅颜色出奇，其硬挺也异乎寻常——那已不是人发，而是马鬃。蒂博枉费心机地想把魔鬼的头发藏到自己的头发下面，任什么——哪怕是理发匠的火钳——也休想叫它们伏得与它们自以为顺乎天然的样子有半点不同。不过，蒂博虽一心惦着头发，他那两条腿仍在继续着脉脉含情的动作；马格卢瓦太太虽对它们的挑逗不作回应，倒显然也无心躲闪，蒂博便得意忘形地以为，自己已把她弄到了手。
 
@@ -344,7 +344,7 @@ But whoever this nocturnal visitor might be, Madame Suzanne held out her hand to
 ===Chinese===
 “我也一样啊，老爷，”马格卢瓦太太装出一副娇态答道，“让您在外头寒风里受冻，我心里也过意不去，可今晚在咱们这儿作客的那位，半个钟头前才走呢。”
 
-“这一个钟头里，我的心肝，你又在做什么呢？”
+“这半个钟头里，我的心肝，你又在做什么呢？”
 
 “我不得不去照应马格卢瓦先生，老爷，要保准他不会过来打搅咱们。”
 
@@ -354,7 +354,7 @@ But whoever this nocturnal visitor might be, Madame Suzanne held out her hand to
 
 “把窗子关上吧，亲爱的，”那嗓音预先咳罢之后说道。
 
-“噢！老爷，恕罪，”马格卢瓦太太说，“本该早些关上的。”说着她便走到窗前，先把窗扇严严关好，又拉上帘子，使它关得更密不透风。那陌生人这时已宾至如归，拖过一张安乐椅到炉边，伸开两腿坐定，以最舒坦的姿式烤着脚。苏珊娜太太大约想，对一个冻了半僵的人来说，眼下头一桩急务便是回暖，因此对这位贵族情人这般放肆做派，倒不以为忤，反而走到他椅前，把那双娇嫩的手臂风情万种地搭在椅背上。蒂博从他们身后把这个画面看得一清二楚，炉火映得轮廓分明，他胸中那股子妒恨简直要满溢出来。陌生人一时似乎只顾烤火、再无别念；可炉火到底尽到了它的本分之后，他便开口问道：
+“噢！老爷，恕罪，”马格卢瓦太太说，“本该早些关上的。”说着她便走到窗前，先把窗扇严严关好，又拉上帘子，使它关得更密不透风。那陌生人这时已宾至如归，拖过一张安乐椅到炉边，伸开两腿坐定，以最舒坦的姿势烤着脚。苏珊娜太太大约想，对一个冻了半僵的人来说，眼下头一桩急务便是回暖，因此对这位贵族情人这般放肆做派，倒不以为忤，反而走到他椅前，把那双娇嫩的手臂风情万种地搭在椅背上。蒂博从他们身后把这个画面看得一清二楚，炉火映得轮廓分明，他胸中那股子妒恨简直要满溢出来。陌生人一时似乎只顾烤火、再无别念；可炉火到底尽到了它的本分之后，他便开口问道：
 
 ===Original===
 “And this stranger, this guest of yours, who was he?”
@@ -384,7 +384,7 @@ But whoever this nocturnal visitor might be, Madame Suzanne held out her hand to
 
 “老爷，”苏珊娜用如乐声一般温柔的声音答道，“您不可对仇人怀歹意；相反，您要宽恕他们，一如咱们的圣教所教导的那样。”
 
-“还有另一种教门也是这样教导的呢，我的至爱，那一教门里您是至高无上的女神，而我不过是个谦卑的新入门者。……我盼那恶棍遭殃，原是我的不是；因为正是他下手又阴又怯、把我打倒在地，我才能得到我盼望已久的机缘，被引进这座宅子。他那块石头运气好，正砸在我额头上，砸得我昏了过去；您见我昏倒，便喊您丈夫出来；正因您丈夫在我窗下瞧我人事不省、又当我遭了贼人打劫，才命人把我抬进屋来；最后，又因为您想到我是为您受了这番苦，心生怜悯，才肯放我进来。这么着，这个无用之辈、这个卑鄙小人，到底成了我一切福分的源头，因为我此生一切福分尽在您的爱里；不过，哪天他若够得着我的马鞭，他可就别想好过。”
+“还有另一种教门也是这样教导的呢，我的至爱，那一教门里您是至高无上的女神，而我不过是个谦卑的新入门者……我盼那恶棍遭殃，原是我的不是；因为正是他下手又阴又怯、把我打倒在地，我才能得到我盼望已久的机缘，被引进这座宅子。他那块石头运气好，正砸在我额头上，砸得我昏了过去；您见我昏倒，便喊您丈夫出来；正因您丈夫在您窗下瞧我人事不省、又当我遭了贼人打劫，才命人把我抬进屋来；最后，又因为您想到我是为您受了这番苦，心生怜悯，才肯放我进来。这么着，这个无用之辈、这个卑鄙小人，到底成了我一切福分的源头，因为我此生一切福分尽在您的爱里；不过，哪天他若够得着我的马鞭，他可就别想好过。”
 
 ===Original===
 “It seems then,” muttered Thibault, swearing to himself, “that my wish has again turned to the advantage of someone else! Ah! my friend, black wolf, I have still something to learn, but, confound it all! I will in future think so well over my wishes before expressing them that the pupil will become master… but to whom does that voice, that I seem to know, belong?” Thibault continued, trying to recall it, “for the voice is familiar to me, of that I am certain!”
@@ -436,7 +436,7 @@ Scarcely was the wish uttered, when the door of communication between Suzanne’
 
 一股对执达吏太太的强烈怒火攫住了蒂博。
 
-“啊！你这奸细！”他暗自呼道，“我倒不惜一切，盼着你丈夫——你那个好端端、正直的丈夫——此刻一脚迈进房门，撞破你们的勾当。”
+“啊！你这负心人！”他暗自呼道，“我倒不惜一切，盼着你丈夫——你那个好端端、正直的丈夫——此刻一脚迈进房门，撞破你们的勾当。”
 
 话音未落，苏珊娜房间与马格卢瓦先生房间之间那扇里门便猛地大开，她丈夫走了进来，头上戴着一顶硕大无朋的睡帽，那模样倒使他的身量瞧上去足有五尺来高，手里擎着一支点亮的蜡烛。
 

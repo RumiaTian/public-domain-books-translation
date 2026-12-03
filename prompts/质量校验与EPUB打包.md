@@ -148,18 +148,25 @@ EPUB 产物放仓库根目录或项目目录下（看用户指定；默认放项
 
 ```
 python -c "
-import zipfile, sys
+import zipfile, xml.etree.ElementTree as ET
 p = '<书名>.epub'
 z = zipfile.ZipFile(p)
 bad = z.testzip()
+names = z.namelist()
+xhtmls = sorted(n for n in names if n.startswith('EPUB/text/ch') and n.endswith('.xhtml'))
+colons = sum(z.read(n).decode('utf-8', 'ignore').count(':::') for n in xhtmls)
+ns = {'x': 'http://www.w3.org/1999/xhtml', 'e': 'http://www.idpf.org/2007/ops'}
+nav = ET.fromstring(z.read('EPUB/nav.xhtml'))
+toc = next(e for e in nav.findall('.//x:nav', ns) if e.attrib.get('{http://www.idpf.org/2007/ops}type') == 'toc')
+top_lis = toc.find('x:ol', ns).findall('x:li', ns)
+long_tocs = [len(''.join(a.itertext()).strip()) for a in toc.findall('.//x:a', ns) if len(''.join(a.itertext()).strip()) > 100]
 print('EPUB 完整性:', 'OK' if bad is None else f'损坏: {bad}')
-print('文件数:', len(z.namelist()))
-print('含 mimetype:', 'mimetype' in z.namelist())
-print('含 CSS:', any('css' in n for n in z.namelist()))
+print('章节 XHTML 数:', len(xhtmls), '| 顶层目录数:', len(top_lis), '| 超长目录(>100字):', len(long_tocs))
+print('含 mimetype:', 'mimetype' in names, '| 含 CSS:', any(n.endswith('.css') for n in names), '| 泄漏 ::::', colons)
 "
 ```
 
-确认：zip 完整、含 mimetype、含注入的 CSS（译文淡黄背景靠它）。可选：用 EPUB 阅读器打开抽检一两章渲染。
+确认：zip 完整、含 mimetype 与 CSS、章节按章拆分为多个 `ch*.xhtml`、顶层目录直接展开章节、正文中 `:::` 泄漏数为 0 且无正文段落混入目录。
 
 ### 7. 交付报告与总控同步
 
@@ -198,5 +205,7 @@ print('含 CSS:', any('css' in n for n in z.namelist()))
 | `check_bilingual` 报「连续同标记」 | 漏了配对标记，或两块间夹了游离内容把块打断 | 看该处上下文补标记 |
 | pandoc 报 `yaml_metadata_block` 相关 | 文件开头有形似 YAML 的 `---...---` | 脚本已默认关 yaml_metadata_block；若仍报，删文件开头的 YAML 头 |
 | EPUB 里译文无黄底 | CSS 未注入或阅读器忽略背景 | 确认 zip 里含 css 文件；部分阅读器不支持 div 背景，属阅读器限制非产物问题 |
+| 目录出现整段正文、漏章或正文裸露 `:::` | 紧贴正文的 `---` / `=` 触发 Setext 标题，或块首 `---` 触发多行表格 | 确认 `bilingual_to_epub.py` 已转义分隔线并关闭 `multiline_tables`/`simple_tables`/`grid_tables` 后重打包 |
+| 全书挤在单个 `ch001.xhtml` 且目录套一层书名 | 源译文最高标题为 `##` 且未对齐到一级标题 | 确认 `process_markdown()` 已将全书最小标题层级统一上移至 H1 后重打包 |
 
 > 两条高频判读经验：① `check_coverage` 报**短对话行**覆盖率低，绝大多数是并入邻块的误报，不是漏译；② 标题是**纯罗马数字/阿拉伯数字章号**（原文无英文标题）触发「无 `/`」警告，属合法例外。
