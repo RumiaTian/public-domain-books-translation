@@ -10,7 +10,7 @@ Gordon was no coward, as he afterward proved by his gallant death upon the enemy
 Gordon was taken into custody and an inquest held, but what has been related was all that could be ascertained. The most diligent efforts on the part of the police and the press failed to identify the dead. Physicians testifying at the inquest agreed that death had occurred but a few hours before the discovery, but none was able to divine the cause; all the organs of the body were in an apparently healthy condition; there were no traces of either violence or poison.
 
 ===Chinese===
-1843年夏天的一个晚上，费城的威廉·海纳·戈登（William Hayner Gordon）躺在床上，借着烛光阅读戈德史密斯的《旅行者》（Goldsmith's "Traveler"）。大约十一点钟。房间在房子的三楼，有两扇窗户朝向栗树街（Chestnut Street）；没有阳台，窗户下方除了光滑砖墙上的其他窗外什么也没有。
+1843年夏天的一个晚上，费城的威廉·海纳·戈登（William Hayner Gordon）躺在床上，借着烛光阅读戈德史密斯的《旅行者》（Goldsmith's "Traveler"）。大约十一点钟。房间在房子的三楼，有两扇窗户朝向栗树街（Chestnut Street）；没有阳台，窗户下方除了光滑砖墙上的其他窗户外什么也没有。
 
 戈登感到困倦，便放下书，吹灭蜡烛，准备睡觉。过了一会儿（正如他后来断言的那样），他想起忘了把手表放在够得着的地方，于是在黑暗中起身，从他挂在房间对面靠近一扇窗户的椅子背上的马甲口袋里取手表。在穿过房间时，他的脚碰到了某个沉重的东西，被绊倒在地。他爬起来，划了一根火柴，点燃了蜡烛。房间中央躺着一具男人的尸体。
 
@@ -28,6 +28,6 @@ On some pretense Gordon and his friends obtained authority to open the dead man'
 ===Chinese===
 八到十个月后，戈登收到了查尔斯·里彻（Charles Ritcher）从孟买寄来的一封信，信中讲述了查尔斯·法夸尔森（Charles Farquharson）在该市去世的消息，戈登和里彻在年少时都认识他。信中附有一张死者的银版照片，在其遗物中发现。活人看上去与死者相像的程度有限，但这张照片与戈登卧室中发现的那具神秘尸体极为相似，戈登怀着一种奇怪的感觉注意到，考虑到时间差异，据说死亡发生在那个冒险之夜的同一天晚上。他写信询问更多细节，特别是关于法夸尔森尸体的处理情况。
 
-"你知道他改信了帕西教（Parsee），"里彻回信写道；"所以他的裸露遗体被陈列在静默之塔（Tower of Silence）的格栅上，就像所有虔诚的帕西教徒那样。我看到秃鹫为了他的遗体而争斗，贪婪地吞食他的碎片，直到自己动弹不得。"
+“你知道他改信了帕西教（Parsee），”里彻回信写道；“所以他的裸露遗体被陈列在静默之塔（Tower of Silence）的格栅上，就像所有虔诚的帕西教徒那样。我看到秃鹫为了他的遗体而争斗，贪婪地吞食他的碎片，直到自己动弹不得。”
 
 戈登和他的朋友们以某种借口获得了打开这座坟墓的许可。棺材显然未被打开过。他们拧开棺盖。裹尸布有点发霉。没有尸体，也没有任何痕迹。

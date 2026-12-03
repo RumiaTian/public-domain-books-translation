@@ -1,4 +1,4 @@
-## An Arrest / 一次逮捕
+### An Arrest / 一次逮捕
 
 ===Original===
 Having murdered his brother-in-law, Orrin Brower of Kentucky was a fugitive from justice. From the county jail where he had been confined to await his trial he had escaped by knocking down his jailer with an iron bar, robbing him of his keys and, opening the outer door, walking out into the night. The jailer being unarmed, Brower got no weapon with which to defend his recovered liberty. As soon as he was out of the town he had the folly to enter a forest; this was many years ago, when that region was wilder than it is now.
@@ -16,7 +16,7 @@ The night was pretty dark, with neither moon nor stars visible, and as Brower ha
 Suddenly he emerged from the forest into an old road, and there before him saw, indistinctly, the figure of a man, motionless in the gloom. It was too late to retreat: the fugitive felt that at the first movement back toward the wood he would be, as he afterward explained, "filled with buckshot." So the two stood there like trees, Brower nearly suffocated by the activity of his own heart; the other—the emotions of the other are not recorded.
 
 ===Chinese===
-突然，他从森林中走出来，踏上一条旧路，隐约看到前方有一个人影，一动不动地伫立在幽暗中。撤退已经太晚了：逃犯觉得，只要他朝树林方向迈出第一步，就会如他后来解释的那样，"被塞满铅弹"。于是两人像树一样站在那里，布劳尔的心脏剧烈跳动几乎令他窒息；另一个人——另一个人的情感则未被记录。
+突然，他从森林中走出来，踏上一条旧路，隐约看到前方有一个人影，一动不动地伫立在幽暗中。撤退已经太晚了：逃犯觉得，只要他朝树林方向迈出第一步，就会如他后来解释的那样，“被塞满铅弹”。于是两人像树一样站在那里，布劳尔的心脏剧烈跳动几乎令他窒息；另一个人——另一个人的情感则未被记录。
 
 ===Original===
 A moment later—it may have been an hour—the moon sailed into a patch of unclouded sky and the hunted man saw that visible embodiment of Law lift an arm and point significantly toward and beyond him. He understood. Turning his back to his captor, he walked submissively away in the direction indicated, looking to neither the right nor the left; hardly daring to breathe, his head and back actually aching with a prophecy of buckshot.

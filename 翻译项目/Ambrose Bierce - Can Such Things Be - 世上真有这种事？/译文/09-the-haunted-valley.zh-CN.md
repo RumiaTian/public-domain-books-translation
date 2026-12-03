@@ -17,7 +17,7 @@ It was said that Jo. had once undertaken to erect a cabin in some remote part of
 This Jo. Dunfer—or, as he was familiarly known in the neighborhood, Whisky Jo.—was a very important personage in those parts. He was apparently about forty years of age, a long, shock-headed fellow, with a corded face, a gnarled arm and a knotty hand like a bunch of prison-keys. He was a hairy man, with a stoop in his walk, like that of one who is about to spring upon something and rend it.
 
 ===Chinese===
-这个乔·邓弗——或者如邻里对他的昵称，"威士忌乔"（Whisky Jo.）——在当地可是个举足轻重的人物。他看上去大约四十岁，高个子，头发蓬乱，脸上皱纹纵横，手臂粗粝，双手关节突出，活像一串牢房钥匙。他毛发浓密，走路时弓着身子，像是随时准备扑向什么东西把它撕碎。
+这个乔·邓弗——或者如邻里对他的昵称，“威士忌乔”（Whisky Jo.）——在当地可是个举足轻重的人物。他看上去大约四十岁，高个子，头发蓬乱，脸上皱纹纵横，手臂粗粝，双手关节突出，活像一串牢房钥匙。他毛发浓密，走路时弓着身子，像是随时准备扑向什么东西把它撕碎。
 
 ===Original===
 Next to the peculiarity to which he owed his local appellation, Mr. Dunfer’s most obvious characteristic was a deep-seated antipathy to the Chinese. I saw him once in a towering rage because one of his herdsmen had permitted a travel-heated Asian to slake his thirst at the horse-trough in front of the saloon end of Jo.’s establishment. I ventured faintly to remonstrate with Jo. for his unchristian spirit, but he merely explained that there was nothing about Chinamen in the New Testament, and strode away to wreak his displeasure upon his dog, which also, I suppose, the inspired scribes had overlooked.
@@ -35,25 +35,25 @@ Some days afterward, finding him sitting alone in his barroom, I cautiously appr
 "You young Easterners," he said, "are a mile-and-a-half too good for this country, and you don't catch on to our play. People who don't know a Chileño from a Kanaka can afford to hang out liberal ideas about Chinese immigration, but a fellow that has to fight for his bone with a lot of mongrel coolies hasn't any time for foolishness."
 
 ===Chinese===
-"你们这些东部来的年轻人，"他说，"比这地方好上一英里半都不止，你们不懂我们的门道。那些分不清智利人和夏威夷人的人，大可以对中国移民高谈阔论什么自由理念，可一个得跟一群杂种苦力抢饭碗的家伙，可没工夫去搞什么蠢事。"
+“你们这些东部来的年轻人，”他说，“比这地方好上一英里半都不止，你们不懂我们的门道。那些分不清智利人和夏威夷人的人，大可以对中国移民高谈阔论什么自由理念，可一个得跟一群杂种苦力抢饭碗的家伙，可没工夫去搞什么蠢事。”
 
 ===Original===
 This long consumer, who had probably never done an honest day's-work in his life, sprung the lid of a Chinese tobacco-box and with thumb and forefinger forked out a wad like a small haycock. Holding this reinforcement within supporting distance he fired away with renewed confidence.
 
 ===Chinese===
-这个瘦长的消耗者——恐怕一辈子也没干过一天正经活儿——"咔"地弹开一个中国烟盒的盖子，用拇指和食指夹出一小团干草垛似的烟丝。把这支援弹药攥在够得着的距离内，他又信心十足地喷射起来。
+这个瘦长的消耗者——恐怕一辈子也没干过一天正经活儿——“咔”地弹开一个中国烟盒的盖子，用拇指和食指夹出一小团干草垛似的烟丝。把这支援弹药攥在够得着的距离内，他又信心十足地喷射起来。
 
 ===Original===
 "They're a flight of devouring locusts, and they're going for everything green in this God blest land, if you want to know."
 
 ===Chinese===
-"他们是一群贪婪的蝗虫，"他说，"他们要把这片上帝保佑的土地上所有绿油油的东西全啃光，你想知道的话。"
+“他们是一群贪婪的蝗虫，”他说，“他们要把这片上帝保佑的土地上所有绿油油的东西全啃光，你想知道的话。”
 
 ===Original===
 "I had one of them on this ranch five years ago, and I'll tell you about it, so that you can see the nub of this whole question. I didn't pan out particularly well those days—drank more whisky than was prescribed for me and didn't seem to care for my duty as a patriotic American citizen; so I took that pagan in, as a kind of cook. But when I got religion over at the Hill and they talked of running me for the Legislature it was given to me to see the light. But what was I to do? If I gave him the go somebody else would take him, and mightn't treat him white. What was I to do? What would any good Christian do, especially one new to the trade and full to the neck with the brotherhood of Man and the fatherhood of God?"
 
 ===Chinese===
-"五年前我雇过一个中国人在这牧场上，我给你讲讲这事，你就能明白整个问题的症结。那些日子我混得不太好——喝的威士忌超了量，好像也不在乎自己作为一个爱国美国公民的义务了；所以我收留了那个异教徒，让他当厨子。但自从我在山那边归了教，他们又张罗着要推我进州议会，我就看清了光。可我该怎么办呢？我要是辞了他，别人会收留他，还不一定好好待他。我该怎么办？任何一个好基督徒——尤其是刚入道、脑子里灌满了'四海之内皆兄弟、天父之下皆子民'的新手——该怎么做？"
+“五年前我雇过一个中国人在这牧场上，我给你讲讲这事，你就能明白整个问题的症结。那些日子我混得不太好——喝的威士忌超了量，好像也不在乎自己作为一个爱国美国公民的义务了；所以我收留了那个异教徒，让他当厨子。但自从我在山那边归了教，他们又张罗着要推我进州议会，我就看清了光。可我该怎么办呢？我要是辞了他，别人会收留他，还不一定好好待他。我该怎么办？任何一个好基督徒——尤其是刚入道、脑子里灌满了‘四海之内皆兄弟、天父之下皆子民’的新手——该怎么做？”
 
 ===Original===
 Jo. paused for a reply, with an expression of unstable satisfaction, as of one who has solved a problem by a distrusted method. Presently he rose and swallowed a glass of whisky from a full bottle on the counter, then resumed his story.
@@ -65,7 +65,7 @@ Jo. paused for a reply, with an expression of unstable satisfaction, as of one w
 "Besides, he didn't count for much—didn't know anything and gave himself airs. They all do that. I said him nay, but he muled it through on that line while he lasted; but after turning the other cheek seventy and seven times I doctored the dice so that he didn't last forever. And I'm almighty glad I had the sand to do it."
 
 ===Chinese===
-"再说了，他算不上什么——啥也不懂，还摆架子。他们全都那样。我反对过，可他在世的时候一直我行我素；但在我忍让了七十七次之后，我做了点手脚，让他没能撑到永远。我很庆幸自己有这个胆量干这事。"
+“再说了，他算不上什么——啥也不懂，还摆架子。他们全都那样。我反对过，可他在世的时候一直我行我素；但在我忍让了七十七次之后，我做了点手脚，让他没能撑到永远。我很庆幸自己有这个胆量干这事。”
 
 ===Original===
 Jo.'s gladness, which somehow did not impress me, was duly and ostentatiously celebrated at the bottle.
@@ -77,7 +77,7 @@ Jo.'s gladness, which somehow did not impress me, was duly and ostentatiously ce
 "About five years ago I started in to stick up a shack. That was before this one was built, and I put it in another place. I set Ah Wee and a little cuss named Gopher to cutting the timber. Of course I didn't expect Ah Wee to help much, for he had a face like a day in June and big black eyes—I guess maybe they were the damn'dest eyes in this neck o' woods."
 
 ===Chinese===
-"大约五年前，我着手搭一间棚子。那是这座棚子建起来之前，我把它搭在另一个地方。我派阿威（Ah Wee）和一个叫地鼠（Gopher）的小混蛋去砍木料。我当然没指望阿威帮多大忙，因为他长了一张六月晴天似的脸和一双大黑眼睛——我敢说那大概是这方圆一带最要命的眼睛。"
+“大约五年前，我着手搭一间棚子。那是这座棚子建起来之前，我把它搭在另一个地方。我派阿威（Ah Wee）和一个叫地鼠（Gopher）的小混蛋去砍木料。我当然没指望阿威帮多大忙，因为他长了一张六月晴天似的脸和一双大黑眼睛——我敢说那大概是这方圆一带最要命的眼睛。”
 
 ===Original===
 While delivering this trenchant thrust at common sense Mr. Dunfer absently regarded a knothole in the thin board partition separating the bar from the living-room, as if that were one of the eyes whose size and color had incapacitated his servant for good service.
@@ -89,19 +89,19 @@ While delivering this trenchant thrust at common sense Mr. Dunfer absently regar
 "Now you Eastern galoots won't believe anything against the yellow devils," he suddenly flamed out with an appearance of earnestness not altogether convincing, "but I tell you that Chink was the perversest scoundrel outside San Francisco. The miserable pigtail Mongolian went to hewing away at the saplings all round the stems, like a worm o' the dust gnawing a radish. I pointed out his error as patiently as I knew how, and showed him how to cut them on two sides, so as to make them fall right; but no sooner would I turn my back on him, like this"—and he turned it on me, amplifying the illustration by taking some more liquor—"than he was at it again. It was just this way: while I looked at him, so"—regarding me rather unsteadily and with evident complexity of vision—"he was all right; but when I looked away, so"—taking a long pull at the bottle—"he defied me. Then I'd gaze at him reproachfully, so, and butter wouldn't have melted in his mouth."
 
 ===Chinese===
-"你们这些东部来的笨蛋不会相信任何对中国佬不利的事，"他突然发作了，带着一种不完全令人信服的诚恳样子，"可我告诉你，那个中国佬是旧金山以西最顽固的无赖。那个可恶的、拖着辫子的蒙古人，就那么围着树干乱砍，像条土虫啃萝卜似的。我尽量耐心地指出他的错误，教他如何在两边下刀，好让树倒向正确方向；可我刚一转身，就像这样"——他转过身去，还喝了一口酒来加强示范——"他又故态复萌了。情况就是这样：我看着他的时候，像这样"——他用一种相当不稳定、明显有些迷离的目光看着我——"他就挺好的；可我一移开目光，像这样"——他从瓶子里大灌了一口——"他就跟我对着干。然后我就会责备地看着他，像这样，他嘴上乖得像含了黄油。"
+“你们这些东部来的笨蛋不会相信任何对中国佬不利的事，”他突然发作了，带着一种不完全令人信服的诚恳样子，“可我告诉你，那个中国佬是旧金山以外最顽固的无赖。那个可恶的、拖着辫子的蒙古人，就那么围着树干乱砍，像条土虫啃萝卜似的。我尽量耐心地指出他的错误，教他如何在两边下刀，好让树倒向正确方向；可我刚一转身，就像这样”——他转过身去，还喝了一口酒来加强示范——“他又故态复萌了。情况就是这样：我看着他的时候，像这样”——他用一种相当不稳定、明显有些迷离的目光看着我——“他就挺好的；可我一移开目光，像这样”——他从瓶子里大灌了一口——“他就跟我对着干。然后我就会责备地看着他，像这样，他嘴上乖得像含了黄油。”
 
 ===Original===
 Doubtless Mr. Dunfer honestly intended the look that he fixed upon me to be merely reproachful, but it was singularly fit to arouse the gravest apprehension in any unarmed person incurring it; and as I had lost all interest in his pointless and interminable narrative, I rose to go. Before I had fairly risen, he had again turned to the counter, and with a barely audible "so," had emptied the bottle at a gulp.
 
 ===Chinese===
-毫无疑问，邓弗先生真心实意地想把投向我的那一瞥表现为单纯的责备，但那眼神却异常适合激起任何手无寸铁的遭遇者心中最深的恐惧；而且我对这无聊冗长的叙述已经兴味索然，便起身告辞。我还没完全站起身，他又转向了柜台，低声嘟囔了一声"就这样"，一口气灌干了整瓶酒。
+毫无疑问，邓弗先生真心实意地想把投向我的那一瞥表现为单纯的责备，但那眼神却异常适合激起任何手无寸铁的遭遇者心中最深的恐惧；而且我对这无聊冗长的叙述已经兴味索然，便起身告辞。我还没完全站起身，他又转向了柜台，低声嘟囔了一声“就这样”，一口气灌干了整瓶酒。
 
 ===Original===
 Heavens! what a yell! It was like a Titan in his last, strong agony. Jo. staggered back after emitting it, as a cannon recoils from its own thunder, and then dropped into his chair, as if he had been "knocked in the head" like a beef—his eyes drawn sidewise toward the wall, with a stare of terror. Looking in the same direction, I saw that the knothole in the wall had indeed become a human eye—a full, black eye, that glared into my own with an entire lack of expression more awful than the most devilish glitter. I think I must have covered my face with my hands to shut out the horrible illusion, if such it was, and Jo.'s little white man-of-all-work coming into the room broke the spell, and I walked out of the house with a sort of dazed fear that delirium tremens might be infectious. My horse was hitched at the watering-trough, and untying him I mounted and gave him his head, too much troubled in mind to note whither he took me.
 
 ===Chinese===
-天哪！那声嚎叫！简直像一个巨人在临终前发出的最后、最强的痛苦呼号。乔发出这声嚎叫后踉跄后退，就像一门大炮被自己的雷声震退，然后跌坐到椅子里，仿佛像宰牛那样被"敲了闷棍"——他的眼睛斜向墙边，带着惊恐的凝视。我朝同一方向望去，发现墙上的节孔确实变成了一只人眼——一只浑圆的黑眼睛，正毫无表情地瞪着我，那种空洞比最邪恶的凶光还要骇人。我想我一定是用手捂住了脸，想挡住那可怕的幻象——如果那真是幻象的话——而乔的白人小杂工走进房间打破了这魔咒，我带着一种恍恍惚惚的恐惧走出屋子，生怕震颤性谵妄会传染。我的马拴在饮水槽边，我解开缰绳跨上马，任由它随意行走，心里纷乱得无暇注意它把我带向何方。
+天哪！那声嚎叫！简直像一个巨人在临终前发出的最后、最强的痛苦呼号。乔发出这声嚎叫后踉跄后退，就像一门大炮被自己的雷声震退，然后跌坐到椅子里，仿佛像宰牛那样被“敲了闷棍”——他的眼睛斜向墙边，带着惊恐的凝视。我朝同一方向望去，发现墙上的节孔确实变成了一只人眼——一只浑圆的黑眼睛，正毫无表情地瞪着我，那种空洞比最邪恶的凶光还要骇人。我想我一定是用手捂住了脸，想挡住那可怕的幻象——如果那真是幻象的话——而乔的白人小杂工走进房间打破了这魔咒，我带着一种恍恍惚惚的恐惧走出屋子，生怕震颤性谵妄会传染。我的马拴在饮水槽边，我解开缰绳跨上马，任由它随意行走，心里纷乱得无暇注意它把我带向何方。
 
 ===Original===
 I did not know what to think of all this, and like every one who does not know what to think I thought a great deal, and to little purpose. The only reflection that seemed at all satisfactory, was, that on the morrow I should be some miles away, with a strong probability of never returning.
@@ -131,7 +131,7 @@ The trees among which the path straggled were ordinary, well-behaved plants, a t
 I had not thought of connecting Jo. Dunfer’s drunken narrative with what I now sought, and only when I came into a clear space and stumbled over the level trunks of some small trees did I have the revelation. This was the site of the abandoned "shack." The discovery was verified by noting that some of the rotting stumps were hacked all round, in a most unwoodmanlike way, while others were cut straight across, and the butt ends of the corresponding trunks had the blunt wedge-form given by the axe of a master.
 
 ===Chinese===
-我没想到要把乔·邓弗的醉话和我此刻寻找的东西联系起来，直到我走进一片空地，被几棵小树平躺的树干绊了一下，这才恍然大悟。这里就是那间被遗弃的"棚子"的遗址。这一发现通过观察得到了证实：有些腐烂的树桩被砍得遍体鳞伤，手法完全不像行家所为；另一些则齐齐横断，对应的树干底部呈现出行家斧头劈出的那种钝楔形。
+我没想到要把乔·邓弗的醉话和我此刻寻找的东西联系起来，直到我走进一片空地，被几棵小树平躺的树干绊了一下，这才恍然大悟。这里就是那间被遗弃的“棚子”的遗址。这一发现通过观察得到了证实：有些腐烂的树桩被砍得遍体鳞伤，手法完全不像行家所为；另一些则齐齐横断，对应的树干底部呈现出行家斧头劈出的那种钝楔形。
 
 ===Original===
 The opening among the trees was not more than thirty paces across. At one side was a little knoll—a natural hillock, bare of shrubbery but covered with wild grass, and on this, standing out of the grass, the headstone of a grave!
@@ -170,5 +170,4 @@ The grave—a rather short one—was in somewhat better repair than was consiste
 I cannot adequately relate my astonishment at this uncommon inscription! The meagre but sufficient identification of the deceased; the impudent candor of confession; the brutal anathema; the ludicrous change of sex and sentiment—all marked this record as the work of one who must have been at least as much demented as bereaved. I felt that any further disclosure would be a paltry anticlimax, and with an unconscious regard for dramatic effect turned squarely about and walked away. Nor did I return to that part of the county for four years.
 
 ===Chinese===
-我无法充分描述自己对这段不同寻常的铭文的惊愕！死者那贫乏却充分的身份交代；那厚颜无耻的坦白；那野蛮的诅咒；那可笑的性别与情感错乱——这一切都表明这份记录出自一个至少与死者一样疯癫的人之手。我觉得任何进一步的披露都会是微不足道的虎头蛇尾，于是怀着对戏剧效果的无意识考虑，猛地转身离开了。此后四年里，我再也没有回到这个县的那片地方。
-A. B.
+我无法充分描述自己对这段不同寻常的铭文的惊愕！死者那贫乏却充分的身份交代；那厚颜无耻的坦白；那野蛮的诅咒；那可笑的性别与情感错乱——这一切都表明这份记录出自一个疯癫程度至少不亚于悲痛之情的人之手。我觉得任何进一步的披露都会是微不足道的虎头蛇尾，于是怀着对戏剧效果的无意识考虑，猛地转身离开了。此后四年里，我再也没有回到这个县的那片地方。

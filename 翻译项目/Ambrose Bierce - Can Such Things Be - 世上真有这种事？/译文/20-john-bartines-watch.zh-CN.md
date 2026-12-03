@@ -4,13 +4,13 @@
 "The exact time? Good God! my friend, why do you insist? One would think﻿—but what does it matter; it is easily bedtime﻿—isn't that near enough? But, here, if you must set your watch, take mine and see for yourself."
 
 ===Chinese===
-"确切时间？天哪！朋友，你何必这么坚持？人家会以为——不过这有什么关系；马上就该就寝了——还不够接近吗？不过，既然你非要对表，就拿我这块自己看吧。"
+“确切时间？天哪！朋友，你何必这么坚持？人家会以为——不过这有什么关系；马上就该就寝了——还不够接近吗？不过，既然你非要对表，就拿我这块自己看吧。”
 
 ===Original===
 With that he detached his watch﻿—a tremendously heavy, old-fashioned one﻿—from the chain, and handed it to me; then turned away, and walking across the room to a shelf of books, began an examination of their backs. His agitation and evident distress surprised me; they appeared reasonless. Having set my watch by his, I stepped over to where he stood and said, "Thank you."
 
 ===Chinese===
-说着他从链子上解下那块沉甸甸的老式怀表递给我，然后转身走到房间另一头的书架前，开始端详书脊。他的激动与明显的不安令我惊讶——那似乎毫无道理。我按他的表对好时间，走到他站立的地方说了声"谢谢"。
+说着他从链子上解下那块沉甸甸的老式怀表递给我，然后转身走到房间另一头的书架前，开始端详书脊。他的激动与明显的不安令我惊讶——那似乎毫无道理。我按他的表对好时间，走到他站立的地方说了声“谢谢”。
 
 ===Original===
 As he took his timepiece and reattached it to the guard I observed that his hands were unsteady. With a tact upon which I greatly prided myself, I sauntered carelessly to the sideboard and took some brandy and water; then, begging his pardon for my thoughtlessness, asked him to have some and went back to my seat by the fire, leaving him to help himself, as was our custom. He did so and presently joined me at the hearth, as tranquil as ever.
@@ -28,7 +28,7 @@ This odd little incident occurred in my apartment, where John Bartine was passin
 "John Bartine," I said, "you must try to forgive me if I am wrong, but with the light that I have at present I cannot concede your right to go all to pieces when asked the time o' night. I cannot admit that it is proper to experience a mysterious reluctance to look your own watch in the face and to cherish in my presence, without explanation, painful emotions which are denied to me, and which are none of my business."
 
 ===Chinese===
-"约翰·巴廷，"我说，"我错了的话请你多多包涵，但以我目前的了解，我不能承认你有权在别人问个钟点时就崩溃成那样。我无法认同这样一种做法：莫名其妙地不肯面对自己的表，在我面前无端怀藏着某种我无从得知、也不关我事的痛苦情感。"
+“约翰·巴廷，”我说，“我错了的话请你多多包涵，但以我目前的了解，我不能承认你有权在别人问个钟点时就崩溃成那样。我无法认同这样一种做法：莫名其妙地不肯面对自己的表，在我面前无端怀藏着某种我无从得知、也不关我事的痛苦情感。”
 
 ===Original===
 To this ridiculous speech Bartine made no immediate reply, but sat looking gravely into the fire. Fearing that I had offended I was about to apologize and beg him to think no more about the matter, when looking me calmly in the eyes he said:
@@ -40,13 +40,13 @@ To this ridiculous speech Bartine made no immediate reply, but sat looking grave
 "My dear fellow, the levity of your manner does not at all disguise the hideous impudence of your demand; but happily I had already decided to tell you what you wish to know, and no manifestation of your unworthiness to hear it shall alter my decision. Be good enough to give me your attention and you shall hear all about the matter.
 
 ===Chinese===
-"亲爱的朋友，你那轻佻的态度丝毫掩饰不了你这个要求的厚颜无耻；不过幸好我已经决定告诉你你想知道的事，而你任何不配听此话的表现都不会改变我的决定。请你专心听好，我会把整件事讲给你听。
+“亲爱的朋友，你那轻佻的态度丝毫掩饰不了你这个要求的厚颜无耻；不过幸好我已经决定告诉你你想知道的事，而你任何不配听此话的表现都不会改变我的决定。请你专心听好，我会把整件事讲给你听。
 
 ===Original===
 "This watch," he said, "had been in my family for three generations before it fell to me. Its original owner, for whom it was made, was my great-grandfather, Bramwell Olcott Bartine, a wealthy planter of Colonial Virginia, and as stanch a Tory as ever lay awake nights contriving new kinds of maledictions for the head of Mr. Washington, and new methods of aiding and abetting good King George. One day this worthy gentleman had the deep misfortune to perform for his cause a service of capital importance which was not recognized as legitimate by those who suffered its disadvantages. It does not matter what it was, but among its minor consequences was my excellent ancestor's arrest one night in his own house by a party of Mr. Washington's rebels. He was permitted to say farewell to his weeping family, and was then marched away into the darkness which swallowed him up forever. Not the slenderest clue to his fate was ever found. After the war the most diligent inquiry and the offer of large rewards failed to turn up any of his captors or any fact concerning his disappearance. He had disappeared, and that was all."
 
 ===Chinese===
-"这块表，"他说，"在我家族中传了三代才到我手里。它的第一任主人——也是它最初的定制者——是我的曾祖父布兰韦尔·奥尔科特·巴廷（Bramwell Olcott Bartine），殖民地时期弗吉尼亚的一位富裕种植园主，也是最铁杆的保王党人之一，彻夜不眠地为华盛顿先生发明各种诅咒的新花样，为善良的乔治国王想出各种助纣为虐的新招。有一天，这位可敬的先生不幸为他的事业立下了一桩至关重要的功劳，而那些深受其害的人并不承认这功劳的正当性。具体做了什么无关紧要，但其若干后果之一便是：我这位优秀的曾祖父有天夜里在自己家中被华盛顿先生的一群叛军逮捕了。他被允许与哭泣的家人诀别，随后便被押入黑暗之中，永远消失了。关于他的下落，连最微小的线索都未能找到。战后最细致的调查和高额悬赏都未能找到任何一个俘虏他的人，或得知任何关于他失踪的事实。他消失了，仅此而已。"
+“这块表，”他说，“在我家族中传了三代才到我手里。它的第一任主人——也是它最初的定制者——是我的曾祖父布兰韦尔·奥尔科特·巴廷（Bramwell Olcott Bartine），殖民地时期弗吉尼亚的一位富裕种植园主，也是最铁杆的保王党人之一，彻夜不眠地为华盛顿先生发明各种诅咒的新花样，为善良的乔治国王想出各种助纣为虐的新招。有一天，这位可敬的先生不幸为他的事业立下了一桩至关重要的功劳，而那些深受其害的人并不承认这功劳的正当性。具体做了什么无关紧要，但其若干后果之一便是：我这位优秀的曾祖父有天夜里在自己家中被华盛顿先生的一群叛军逮捕了。他被允许与哭泣的家人诀别，随后便被押入黑暗之中，永远消失了。关于他的下落，连最微小的线索都未能找到。战后最细致的调查和高额悬赏都未能找到任何一个俘虏他的人，或得知任何关于他失踪的事实。他消失了，仅此而已。”
 
 ===Original===
 Something in Bartine's manner that was not in his words﻿—I hardly knew what it was﻿—prompted me to ask:
@@ -58,13 +58,13 @@ Something in Bartine's manner that was not in his words﻿—I hardly knew what 
 "What is your view of the matter﻿—of the justice of it?"
 
 ===Chinese===
-"你对此事怎么看——你觉得公道吗？"
+“你对此事怎么看——你觉得公道吗？”
 
 ===Original===
 "My view of it," he flamed out, bringing his clenched hand down upon the table as if he had been in a public house dicing with blackguards﻿—"my view of it is that it was a characteristically dastardly assassination by that damned traitor, Washington, and his ragamuffin rebels!"
 
 ===Chinese===
-"我的看法，"他猛然爆发，紧握的拳头砸在桌上，仿佛身处小酒馆里与无赖们掷骰子一般——"我的看法是，那正是那个该死的叛徒华盛顿和他那帮乌合之众叛匪的一贯做法——卑鄙无耻的暗杀！"
+“我的看法，”他猛然爆发，紧握的拳头砸在桌上，仿佛身处小酒馆里与无赖们掷骰子一般——“我的看法是，那正是那个该死的叛徒华盛顿和他那帮乌合之众叛匪的一贯做法——卑鄙无耻的暗杀！”
 
 ===Original===
 For some minutes nothing was said: Bartine was recovering his temper, and I waited. Then I said:
@@ -76,13 +76,13 @@ For some minutes nothing was said: Bartine was recovering his temper, and I wait
 "Was that all?"
 
 ===Chinese===
-"就这些吗？"
+“就这些吗？”
 
 ===Original===
 "No—there was something else. A few weeks after my great-grandfather's arrest his watch was found lying on the porch at the front door of his dwelling. It was wrapped in a sheet of letter paper bearing the name of Rupert Bartine, his only son, my grandfather. I am wearing that watch."
 
 ===Chinese===
-"不——还有别的情况。我曾祖父被捕几周后，他的表被发现搁在他家前门的门廊上。表用一张信纸包着，纸上写着鲁珀特·巴廷（Rupert Bartine）的名字——他是曾祖父唯一的儿子，也就是我的祖父。我戴的就是那块表。"
+“不——还有别的情况。我曾祖父被捕几周后，他的表被发现搁在他家前门的门廊上。表用一张信纸包着，纸上写着鲁珀特·巴廷（Rupert Bartine）的名字——他是曾祖父唯一的儿子，也就是我的祖父。我戴的就是那块表。”
 
 ===Original===
 Bartine paused. His usually restless black eyes were staring fixedly into the grate, a point of red light in each, reflected from the glowing coals. He seemed to have forgotten me. A sudden threshing of the branches of a tree outside one of the windows, and almost at the same instant a rattle of rain against the glass, recalled him to a sense of his surroundings. A storm had risen, heralded by a single gust of wind, and in a few moments the steady plash of the water on the pavement was distinctly heard. I hardly know why I relate this incident; it seemed somehow to have a certain significance and relevancy which I am unable now to discern. It at least added an element of seriousness, almost solemnity. Bartine resumed:
@@ -94,13 +94,13 @@ Bartine paused. His usually restless black eyes were staring fixedly into the gr
 "I have a singular feeling toward this watch﻿—a kind of affection for it; I like to have it about me, though partly from its weight, and partly for a reason I shall now explain, I seldom carry it. The reason is this: Every evening when I have it with me I feel an unaccountable desire to open and consult it, even if I can think of no reason for wishing to know the time. But if I yield to it, the moment my eyes rest upon the dial I am filled with a mysterious apprehension﻿—a sense of imminent calamity. And this is the more insupportable the nearer it is to eleven o'clock﻿—by this watch, no matter what the actual hour may be. After the hands have registered eleven the desire to look is gone; I am entirely indifferent. Then I can consult the thing as often as I like, with no more emotion than you feel in looking at your own. Naturally I have trained myself not to look at that watch in the evening before eleven; nothing could induce me. Your insistence this evening upset me a trifle. I felt very much as I suppose an opium-eater might feel if his yearning for his special and particular kind of hell were reinforced by opportunity and advice."
 
 ===Chinese===
-"我对这块表怀有一种奇特的感情——一种依恋；我喜欢把它带在身边，但部分是因为它的分量，部分是因为我现在要说明的原因，我很少随身携带它。原因是这样的：每天晚上带着它时，我都会产生一种难以解释的冲动，想打开它看看时间，即使我想不出有什么理由需要知道几点钟。但如果我顺从了这种冲动，一旦目光落到表盘上，我便会被一种莫名的恐惧攫住——一种大难临头的感觉。而且越接近十一点——以这块表为准，不论实际几点——这种感觉就越是难以忍受。时针走过十一点之后，看表的欲望便消失了；我完全无动于衷。那时我可以随意查看这块表，和你看自己的表时一样毫无波澜。自然，我已养成习惯在晚上十一点之前不去看那块表；什么也不能诱使我去看。今晚你的坚持让我多少有些不安。我觉得那种感觉就好比一个瘾君子，正渴望着属于他自己的那种特别的地狱，却偏偏被人递上了机会和建议。"
+“我对这块表怀有一种奇特的感情——一种依恋；我喜欢把它带在身边，但部分是因为它的分量，部分是因为我现在要说明的原因，我很少随身携带它。原因是这样的：每天晚上带着它时，我都会产生一种难以解释的冲动，想打开它看看时间，即使我想不出有什么理由需要知道几点钟。但如果我顺从了这种冲动，一旦目光落到表盘上，我便会被一种莫名的恐惧攫住——一种大难临头的感觉。而且越接近十一点——以这块表为准，不论实际几点——这种感觉就越是难以忍受。时针走过十一点之后，看表的欲望便消失了；我完全无动于衷。那时我可以随意查看这块表，和你看自己的表时一样毫无波澜。自然，我已养成习惯在晚上十一点之前不去看那块表；什么也不能诱使我去看。今晚你的坚持让我多少有些不安。我觉得那种感觉就好比一个瘾君子，正渴望着属于他自己的那种特别的地狱，却偏偏被人递上了机会和建议。”
 
 ===Original===
 "Now that is my story, and I have told it in the interest of your trumpery science; but if on any evening hereafter you observe me wearing this damnable watch, and you have the thoughtfulness to ask me the hour, I shall beg leave to put you to the inconvenience of being knocked down."
 
 ===Chinese===
-"这就是我的故事，我讲出来是为了你那微不足道的科学；不过今后若哪个晚上你看到我戴着这块该死的表，还好心地问我几点钟，我只好请你承受被打倒在地的不便了。"
+“这就是我的故事，我讲出来是为了你那微不足道的科学；不过今后若哪个晚上你看到我戴着这块该死的表，还好心地问我几点钟，我只好请你承受被打倒在地的不便了。”
 
 ===Original===
 His humor did not amuse me. I could see that in relating his delusion he was again somewhat disturbed. His concluding smile was positively ghastly, and his eyes had resumed something more than their old restlessness; they shifted hither and thither about the room with apparent aimlessness and I fancied had taken on a wild expression, such as is sometimes observed in cases of dementia. Perhaps this was my own imagination, but at any rate I was now persuaded that my friend was afflicted with a most singular and interesting monomania. Without, I trust, any abatement of my affectionate solicitude for him as a friend, I began to regard him as a patient, rich in possibilities of profitable study. Why not? Had he not described his delusion in the interest of science? Ah, poor fellow, he was doing more for science than he knew: not only his story but himself was in evidence. I should cure him if I could, of course, but first I should make a little experiment in psychology﻿—nay, the experiment itself might be a step in his restoration.
@@ -112,7 +112,7 @@ His humor did not amuse me. I could see that in relating his delusion he was aga
 "That is very frank and friendly of you, Bartine," I said cordially, "and I'm rather proud of your confidence. It is all very odd, certainly. Do you mind showing me the watch?"
 
 ===Chinese===
-"巴廷，你如此坦诚友好，我很欣慰，"我热忱地说，"而且我颇为你的信任感到自豪。这一切确实非常奇怪。你能让我看看那块表吗？"
+“巴廷，你如此坦诚友好，我很欣慰，”我热忱地说，“而且我颇为你的信任感到自豪。这一切确实非常奇怪。你能让我看看那块表吗？”
 
 ===Original===
 He detached it from his waistcoat, chain and all, and passed it to me without a word. The case was of gold, very thick and strong, and singularly engraved. After closely examining the dial and observing that it was nearly twelve o'clock, I opened it at the back and was interested to observe an inner case of ivory, upon which was painted a miniature portrait in that exquisite and delicate manner which was in vogue during the eighteenth century.
@@ -124,19 +124,19 @@ He detached it from his waistcoat, chain and all, and passed it to me without a 
 "Why, bless my soul!" I exclaimed, feeling a sharp artistic delight﻿—"how under the sun did you get that done? I thought miniature painting on ivory was a lost art."
 
 ===Chinese===
-"哎呀，天哪！"我惊叹道，感到一种强烈而锐利的艺术快感——"你到底是怎么弄到的？我以为象牙微型画已经失传了呢。"
+“哎呀，天哪！”我惊叹道，感到一种强烈而锐利的艺术快感——“你到底是怎么弄到的？我以为象牙微型画已经失传了呢。”
 
 ===Original===
 "That," he replied, gravely smiling, "is not I; it is my excellent great-grandfather, the late Bramwell Olcott Bartine, Esquire, of Virginia. He was younger then than later﻿—about my age, in fact. It is said to resemble me; do you think so?"
 
 ===Chinese===
-"那，"他微笑着，神情严肃地答道，"不是我；那是我优秀的曾祖父，已故弗吉尼亚的布兰韦尔·奥尔科特·巴廷先生。他那时比后来年轻——其实跟我现在差不多大。据说他跟我很像，你觉得呢？"
+“那，”他微笑着，神情严肃地答道，“不是我；那是我优秀的曾祖父，已故弗吉尼亚的布兰韦尔·奥尔科特·巴廷先生。他那时比后来年轻——其实跟我现在差不多大。据说他跟我很像，你觉得呢？”
 
 ===Original===
 "Resemble you? I should say so! Barring the costume, which I supposed you to have assumed out of compliment to the art﻿—or for *vraisemblance*, so to say﻿—and the no mustache, that portrait is you in every feature, line, and expression."
 
 ===Chinese===
-"跟你像？那还用说！除了那身衣裳——我想你穿它是为了向这门艺术致敬，或者说，为了求个*逼真*——还有没留胡子这一点，那幅画在每一个特征、每一条线条、每一种表情上都跟你一模一样。"
+“跟你像？那还用说！除了那身衣裳——我想你穿它是为了向这门艺术致敬，或者说，为了求个*逼真*——还有没留胡子这一点，那幅画在每一个特征、每一条线条、每一种表情上都跟你一模一样。”
 
 ===Original===
 No more was said at that time. Bartine took a book from the table and began reading. I heard outside the incessant plash of the rain in the street. There were occasional hurried footfalls on the sidewalks; and once a slower, heavier tread seemed to cease at my door﻿—a policeman, I thought, seeking shelter in the doorway. The boughs of the trees tapped significantly on the window panes, as if asking for admittance. I remember it all through these years and years of a wiser, graver life.
@@ -154,7 +154,7 @@ Seeing myself unobserved, I took the old-fashioned key that dangled from the cha
 "I think you said," I began, with assumed carelessness, "that after eleven the sight of the dial no longer affects you. As it is now nearly twelve"﻿—looking at my own timepiece﻿—"perhaps, if you don't resent my pursuit of proof, you will look at it now."
 
 ===Chinese===
-"我想你说过，"我故作漫不经心地开口道，"十一点过后表盘的景象就不会再影响你了。既然现在快十二点了"——我看了看自己的表——"或许，你不介意我求证一下的话，现在看一眼吧。"
+“我想你说过，”我故作漫不经心地开口道，“十一点过后表盘的景象就不会再影响你了。既然现在快十二点了”——我看了看自己的表——“或许，你不介意我求证一下的话，现在看一眼吧。”
 
 ===Original===
 He smiled good-humoredly, pulled out the watch again, opened it, and instantly sprang to his feet with a cry that Heaven has not had the mercy to permit me to forget! His eyes, their blackness strikingly intensified by the pallor of his face, were fixed upon the watch, which he clutched in both hands. For some time he remained in that attitude without uttering another sound; then, in a voice that I should not have recognized as his, he said:
@@ -166,7 +166,7 @@ He smiled good-humoredly, pulled out the watch again, opened it, and instantly s
 "Damn you! it is two minutes to eleven!"
 
 ===Chinese===
-"你这该死的！现在差两分十一点！"
+“你这该死的！现在差两分十一点！”
 
 ===Original===
 I was not unprepared for some such outbreak, and without rising replied, calmly enough:
@@ -178,13 +178,13 @@ I was not unprepared for some such outbreak, and without rising replied, calmly 
 "I beg your pardon; I must have misread your watch in setting my own by it."
 
 ===Chinese===
-"对不起；我刚才对表的时候一定是看错了你的表。"
+“对不起；我刚才对表的时候一定是看错了你的表。”
 
 ===Original===
 He shut the case with a sharp snap and put the watch in his pocket. He looked at me and made an attempt to smile, but his lower lip quivered and he seemed unable to close his mouth. His hands, also, were shaking, and he thrust them, clenched, into the pockets of his sack-coon. The courageous spirit was manifestly endeavoring to subdue the coward body. The effort was too great; he began to sway from side to side, as from vertigo, and before I could spring from my chair to support him his knees gave way and he pitched awkwardly forward and fell upon his face. I sprang to assist him to rise; but when John Bartine rises we shall all rise.
 
 ===Chinese===
-他"啪"地一声合上表壳，把表塞进衣袋。他看着我，试图挤出一个笑容，但下唇不停地颤抖，似乎合不拢嘴。他的手也在发抖，紧握着拳头插进了短外套的口袋。勇敢的灵魂显然在竭力压制怯懦的肉体。然而力不从心；他开始左右摇晃，仿佛眩晕，还没等我从椅子上跳起来扶他，他的膝盖便一软，笨拙地朝前栽倒在地。我赶紧上前去扶他起来；但约翰·巴廷再站起来的那天，就是我们所有人都要复活的日子。
+他“啪”地一声合上表壳，把表塞进衣袋。他看着我，试图挤出一个笑容，但下唇不停地颤抖，似乎合不拢嘴。他的手也在发抖，紧握着拳头插进了短外套的口袋。勇敢的灵魂显然在竭力压制怯懦的肉体。然而力不从心；他开始左右摇晃，仿佛眩晕，还没等我从椅子上跳起来扶他，他的膝盖便一软，笨拙地朝前栽倒在地。我赶紧上前去扶他起来；但约翰·巴廷再站起来的那天，就是我们所有人都要复活的日子。
 
 ===Original===
 The postmortem examination disclosed nothing; every organ was normal and sound. But when the body had been prepared for burial a faint dark circle was seen to have developed around the neck; at least I was so assured by several persons who said they saw it, but of my own knowledge I cannot say if that was true.

@@ -30,7 +30,7 @@ I observed in the herbage a number of weatherworn stones, evidently shaped with 
 Filled with these reflections, I was for some time heedless of the sequence of my own experiences, but soon I thought, "How came I hither?" A moment's reflection seemed to make this all clear and explain at the same time, though in a disquieting way, the singular character with which my fancy had invested all that I saw or heard. I was ill. I remembered now that I had been prostrated by a sudden fever, and that my family had told me that in my periods of delirium I had constantly cried out for liberty and air, and had been held in bed to prevent my escape out-of-doors. Now I had eluded the vigilance of my attendants and had wandered hither to—to where? I could not conjecture. Clearly I was at a considerable distance from the city where I dwelt—the ancient and famous city of Carcosa.
 
 ===Chinese===
-我沉浸在这些思绪中，一度忽略了自己的经历前后的关联，但不久我想到："我是怎么来到这里的？"片刻的思索似乎使一切都清楚了，同时也令人不安地解释了我所见所闻为何都带上了奇异的色彩。我病了。我想起来了，我曾因一场突如其来的高烧而倒下，家人告诉我，在我谵妄发作时，我不断呼喊要自由、要空气，他们不得不把我按在床上以防我跑出门外。如今我已躲开了看护者的看守，游荡到了这里——到了哪里？我无从猜测。显然，我离我所居住的城市——那座古老而著名的卡科萨城（Carcosa）——相距甚远。
+我沉浸在这些思绪中，一度忽略了自己的经历前后的关联，但不久我想到：“我是怎么来到这里的？”片刻的思索似乎使一切都清楚了，同时也令人不安地解释了我所见所闻为何都带上了奇异的色彩。我病了。我想起来了，我曾因一场突如其来的高烧而倒下，家人告诉我，在我谵妄发作时，我不断呼喊要自由、要空气，他们不得不把我按在床上以防我跑出门外。如今我已躲开了看护者的看守，游荡到了这里——到了哪里？我无从猜测。显然，我离我所居住的城市——那座古老而著名的卡科萨城（Carcosa）——相距甚远。
 
 ===Original===
 No signs of human life were anywhere visible nor audible; no rising smoke, no watchdog's bark, no lowing of cattle, no shouts of children at play—nothing but that dismal burial-place, with its air of mystery and dread, due to my own disordered brain. Was I not becoming again delirious, there beyond human aid? Was it not indeed *all* an illusion of my madness? I called aloud the names of my wives and sons, reached out my hands in search of theirs, even as I walked among the crumbling stones and in the withered grass.
@@ -48,7 +48,7 @@ A noise behind me caused me to turn about. A wild animal—a lynx—was approach
 A moment later a man's head appeared to rise out of the ground a short distance away. He was ascending the farther slope of a low hill whose crest was hardly to be distinguished from the general level. His whole figure soon came into view against the background of gray cloud. He was half naked, half clad in skins. His hair was unkempt, his beard long and ragged. In one hand he carried a bow and arrow; the other held a blazing torch with a long trail of black smoke. He walked slowly and with caution, as if he feared falling into some open grave concealed by the tall grass. This strange apparition surprised but did not alarm, and taking such a course as to intercept him I met him almost face to face, accosting him with the familiar salutation, "God keep you."
 
 ===Chinese===
-片刻之后，不远处一个男人的头仿佛从地面升起。他正攀上一座矮丘的远坡，那丘顶几乎与周围的地面难以区分。很快，他的整个身影在灰色云幕的衬托下显现出来。他半裸着身子，半穿着兽皮。头发蓬乱，胡须又长又乱。一只手握着弓箭；另一只手擎着一支燃烧的火炬，拖着长长的黑烟。他行走缓慢而谨慎，仿佛害怕掉进高草掩盖下的某个敞开的坟墓。这奇怪的出现令我惊讶但并不使我恐惧，我走上前去拦截他，几乎面对面地相遇了，便以惯常的问候向他打招呼："愿上帝保佑你。"
+片刻之后，不远处一个男人的头仿佛从地面升起。他正攀上一座矮丘的远坡，那丘顶几乎与周围的地面难以区分。很快，他的整个身影在灰色云幕的衬托下显现出来。他半裸着身子，半穿着兽皮。头发蓬乱，胡须又长又乱。一只手握着弓箭；另一只手擎着一支燃烧的火炬，拖着长长的黑烟。他行走缓慢而谨慎，仿佛害怕掉进高草掩盖下的某个敞开的坟墓。这奇怪的出现令我惊讶但并不使我恐惧，我走上前去拦截他，几乎面对面地相遇了，便以惯常的问候向他打招呼：“愿上帝保佑你。”
 
 ===Original===
 He gave no heed, nor did he arrest his pace.
@@ -60,7 +60,7 @@ The man broke into a barbarous chant in an unknown tongue, passing on and away.
 ===Chinese===
 他没有理会，也没有停下脚步。
 
-"好心的陌生人，"我接着说，"我病了，迷路了。求求你，给我指路去卡科萨。"
+“好心的陌生人，”我接着说，“我病了，迷路了。求求你，给我指路去卡科萨。”
 
 那人突然用一种陌生的语言唱起粗犷的歌谣，继续前行，走远了。
 

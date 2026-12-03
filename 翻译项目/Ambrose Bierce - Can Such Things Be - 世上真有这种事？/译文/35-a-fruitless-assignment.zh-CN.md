@@ -10,7 +10,7 @@ Henry Saylor, who was killed in Covington, in a quarrel with Antonio Finch, was 
 One day during the prevalence of the excitement Saylor presented himself at the office of the *Commercial* for orders. He received a note from the city editor which read as follows: "Go and pass the night alone in the haunted house in Vine street and if anything occurs worth while make two columns." Saylor obeyed his superior; he could not afford to lose his position on the paper.
 
 ===Chinese===
-就在骚动最盛的一天，塞勒来到《商业报》办公室等候任务。他从城市版编辑那里收到一张字条，上面写着："去葡萄街的凶宅独自过夜，如果有值得报道的事情发生，写两栏报道。"塞勒服从了上司；他丢不起报社的工作。
+就在骚动最盛的一天，塞勒来到《商业报》办公室等候任务。他从城市版编辑那里收到一张字条，上面写着：“去葡萄街的凶宅独自过夜，如果有值得报道的事情发生，写两栏报道。”塞勒服从了上司；他丢不起报社的工作。
 
 ===Original===
 Apprising the police of his intention, he effected an entrance through a rear window before dark, walked through the deserted rooms, bare of furniture, dusty and desolate, and seating himself at last in the parlor on an old sofa which he had dragged in from another room watched the deepening of the gloom as night came on. Before it was altogether dark the curious crowd had collected in the street, silent, as a rule, and expectant, with here and there a scoffer uttering his incredulity and courage with scornful remarks or ribald cries. None knew of the anxious watcher inside. He feared to make a light; the uncurtained windows would have betrayed his presence, subjecting him to insult, possibly to injury. Moreover, he was too conscientious to do anything to enfeeble his impressions and unwilling to alter any of the customary conditions under which the manifestations were said to occur.
@@ -34,40 +34,40 @@ Saylor promptly drew his pistol, and groping his way up the stairs entered the c
 "Ladies and gentlemen," he said, coolly, "you see me under suspicious circumstances, but"—his voice was drowned in peals of laughter—such laughter as is heard in asylums for the insane. The persons about him pointed at the object in his hand and their merriment increased as he dropped it and it went rolling among their feet. They danced about it with gestures grotesque and attitudes obscene and indescribable. They struck it with their feet, urging it about the room from wall to wall; pushed and overthrew one another in their struggles to kick it; cursed and screamed and sang snatches of ribald songs as the battered head bounced about the room as if in terror and trying to escape. At last it shot out of the door into the hall, followed by all, with tumultuous haste. That moment the door closed with a sharp concussion. Saylor was alone, in dead silence.
 
 ===Chinese===
-"女士们，先生们，"他镇定地说，"你们看到我身处可疑的境地，但是"——他的声音被一阵阵大笑淹没——那种笑声仿佛出自疯人院。围着他的人指着那件东西，当他松手让它滚落在他们脚边时，他们的欢闹更甚。他们围着它跳舞，做出怪异而淫秽、难以形容的姿势。他们用脚踢它，在房间里从这面墙赶到那面墙；为了踢它而互相推挤、撞倒对方；当那颗被打烂的头颅在房间里弹来弹去，仿佛惊恐万状试图逃脱时，他们咒骂、尖叫，唱着粗俗歌曲的片段。最后，它猛地射出门外冲进走廊，所有人紧随其后，一片喧嚣匆忙。就在那一刻，门砰地一声关上了。塞勒独自一人，死寂一片。
+“女士们，先生们，”他镇定地说，“你们看到我身处可疑的境地，但是”——他的声音被一阵阵大笑淹没——那种笑声仿佛出自疯人院。围着他的人指着那件东西，当他松手让它滚落在他们脚边时，他们的欢闹更甚。他们围着它跳舞，做出怪异而淫秽、难以形容的姿势。他们用脚踢它，在房间里从这面墙赶到那面墙；为了踢它而互相推挤、撞倒对方；当那颗被打烂的头颅在房间里弹来弹去，仿佛惊恐万状试图逃脱时，他们咒骂、尖叫，唱着粗俗歌曲的片段。最后，它猛地射出门外冲进走廊，所有人紧随其后，一片喧嚣匆忙。就在那一刻，门砰地一声关上了。塞勒独自一人，死寂一片。
 
 ===Original===
 Carefully putting away his pistol, which all the time he had held in his hand, he went to a window and looked out. The street was deserted and silent; the lamps were extinguished; the roofs and chimneys of the houses were sharply outlined against the dawn-light in the east. He left the house, the door yielding easily to his hand, and walked to the *Commercial* office. The city editor was still in his office—asleep. Saylor waked him and said: "I have been at the haunted house."
 
 ===Chinese===
-他小心地收好一直握在手里的手枪，走到一扇窗前向外望去。街上空无一人，寂静无声；路灯已熄灭；房屋的屋顶和烟囱在东方曙光的映衬下轮廓分明。他离开了房子，门轻易地在他手下开启，步行前往《商业报》办公室。城市版编辑还在办公室里——睡着了。塞勒叫醒他说："我去过那栋凶宅了。"
+他小心地收好一直握在手里的手枪，走到一扇窗前向外望去。街上空无一人，寂静无声；路灯已熄灭；房屋的屋顶和烟囱在东方曙光的映衬下轮廓分明。他离开了房子，门轻易地在他手下开启，步行前往《商业报》办公室。城市版编辑还在办公室里——睡着了。塞勒叫醒他说：“我去过那栋凶宅了。”
 
 ===Original===
 The editor stared blankly as if not wholly awake. "Good God!" he cried, "are you Saylor?"
 
 ===Chinese===
-编辑茫然地瞪着他，仿佛还没完全清醒。"天哪！"他叫道，"你是塞勒？"
+编辑茫然地瞪着他，仿佛还没完全清醒。“天哪！”他叫道，“你是塞勒？”
 
 ===Original===
 "Yes—why not?" The editor made no answer, but continued staring.
 
 ===Chinese===
-"是的——怎么不是？"编辑没有回答，继续瞪着。
+“是的——怎么不是？”编辑没有回答，继续瞪着。
 
 ===Original===
 "I passed the night there—it seems," said Saylor.
 
 ===Chinese===
-"我在那里过了一夜——看起来是这样，"塞勒说。
+“我在那里过了一夜——看起来是这样，”塞勒说。
 
 ===Original===
 "They say that things were uncommonly quiet out there," the editor said, trifling with a paperweight upon which he had dropped his eyes, "did anything occur?"
 
 ===Chinese===
-"他们说那边异常安静，"编辑说，把玩着一个他垂眼盯着的镇纸，"发生什么事了吗？"
+“他们说那边异常安静，”编辑说，把玩着一个他垂眼盯着的镇纸，“发生什么事了吗？”
 
 ===Original===
 "Nothing whatever."
 
 ===Chinese===
-"什么也没发生。"
+“什么也没发生。”

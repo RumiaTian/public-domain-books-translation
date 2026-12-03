@@ -54,7 +54,7 @@ He looked quickly at Mead with a flash of groundless guilt in his eyes. “First
 Holliday shook his head quickly. “Oh, no﻿—nothing like that. The colonists and I got along fine. It wasn’t as though I hadn’t put the best land up for sale, or tried to make myself rich. Why, after I’d had to sell some of the remaining land, and I knew it wasn’t worth staying, any more, some of them offered to lend me enough money to keep fifty thousand square miles for myself.” He smiled warmly, his eyes blank while he focused on memory.
 
 ===Chinese===
-我不知道自己哪儿算错了。其实*没有*算错。只是……只是*事情*不尽如人意。我以为卖掉足够多的地块就能偿清分期付款，还能给自己留下大头，可就是没能成。
+「我不知道自己哪儿算错了。其实*没有*算错。只是……只是*事情*不尽如人意。我以为卖掉足够多的地块就能偿清分期付款，还能给自己留下大头，可就是没能成。」
 
 他飞快地瞟了米德一眼，眼底闪过一丝无端的心虚。「起初我不得不卖得比原打算的多，因为只好压低初始定价。有人期权了同一星系里的另一颗行星，我没料到会有竞争。后来，即便付清了期权款、缴足了分期付款的保证金，还是各式各样的开销不断。再后来，矿权居然租不出去——」他又看向米德，仿佛非得为自己辩白不可。「我不知道那笔买卖怎么就黄了。那家公司只是……只是突然*撤了*。」
 
@@ -387,7 +387,7 @@ Ud Klavan looked expectantly at Mead.
 ===Chinese===
 乌德·克拉万期待地望向米德。
 
-「克里斯托弗·米德，外务助理副外务秘书。」助理定了定神说道。
+「克里斯托弗·米德，外务助理副秘书。」助理定了定神说道。
 
 「能否请您赏脸，容我们起身——」马洛客气地问。
 
@@ -1020,7 +1020,7 @@ Mead bit his lip. “Yes, sir.”
 ===Chinese===
 「把他弄回来。」
 
-笑容顿时没了。「我做不到，马洛先生！他绝对受不了。您该看看我送他上班机时的样子。我们给他灌了「易安」（EasyRest），即便那样，他的潜意识还是能*感觉*到四壁的包围，睡着了也能。那种班机窄小，又没有舷窗。」
+笑容顿时没了。「我做不到，马洛先生！他绝对受不了。您该看看我送他上班机时的样子。我们给他灌了『易安』（EasyRest），即便那样，他的潜意识还是能*感觉*到四壁的包围，睡着了也能。那种班机窄小，又没有舷窗。」
 
 「那也顾不上了。我们需要他，而且我必须先跟他谈。当面谈。」
 
@@ -1220,7 +1220,7 @@ Holliday nodded out of painful politeness, not seeing the connection with himsel
 ===Chinese===
 「您了解我们这个自由放任的社会。您知道联邦政府几乎无能为力，联邦本身不过是一个松散的联盟，由一大批独立国家组成，把它们拴在一起的，除了我们都是地球人这一条，几乎再无别物。
 
-「面对多韦尼利德人这样的国家，我们几乎束手无策。尽管我们竭尽全力，他们已经斗了我们一着。没有任何迹象表明，他们不能随心所欲再来一次。
+「面对多韦尼利德人这样的国家，我们几乎束手无策。尽管我们竭尽全力，他们已经胜了我们一筹。没有任何迹象表明，他们不能随心所欲再来一次。
 
 「我们必须设法查明多韦尼利德人下一步的图谋。为此，我恳切地请求您接受我们的提议，换一颗行星，不是您已取得期权的那颗，而是一颗更靠近多韦尼利德星系的行星。在此非常情形之下，我们愿认定您的信用金足够直购半颗行星，这边这位巴萨德先生也会竭尽所能，尽快为另外半颗招来合适的殖民者。您愿帮助我们吗，霍利迪先生？」
 

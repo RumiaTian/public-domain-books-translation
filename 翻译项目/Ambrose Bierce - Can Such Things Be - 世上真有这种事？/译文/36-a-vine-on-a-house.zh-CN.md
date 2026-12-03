@@ -1,10 +1,10 @@
-## A Vine on a House / 房子上的藤蔓
+### A Vine on a House / 房子上的藤蔓
 
 ===Original===
 About three miles from the little town of Norton, in Missouri, on the road leading to Maysville, stands an old house that was last occupied by a family named Harding. Since 1886 no one has lived in it, nor is anyone likely to live in it again. Time and the disfavor of persons dwelling thereabout are converting it into a rather picturesque ruin. An observer unacquainted with its history would hardly put it into the category of "haunted houses," yet in all the region round such is its evil reputation. Its windows are without glass, its doorways without doors; there are wide breaches in the shingle roof, and for lack of paint the weatherboarding is a dun gray. But these unfailing signs of the supernatural are partly concealed and greatly softened by the abundant foliage of a large vine overrunning the entire structure. This vine—of a species which no botanist has ever been able to name—has an important part in the story of the house.
 
 ===Chinese===
-在密苏里州诺顿小镇（Norton）通往梅斯维尔（Maysville）的公路旁，大约三英里处，矗立着一座老房子，最后一个住在那里的是哈丁（Harding）一家。自1886年起，再没有人住在里面，以后大概也不会有人住了。岁月的侵蚀加上附近居民的嫌恶正在把它变成一座颇有几分破败美感的废墟。不了解其历史的观察者几乎不会把它归入"凶宅"一类，但在周围整个地区，它确实背负着如此恶名。窗户没有玻璃，门洞没有门扇；木瓦屋顶上豁开了大口子，护墙板因常年失漆而呈暗灰色。但这些超自然现象的典型标志被一棵覆盖了整栋建筑的大藤蔓的茂密枝叶部分遮挡、大大柔化了。这棵藤蔓——没有任何植物学家能确定其属种——在关于这座房子的故事中扮演着重要角色。
+在密苏里州诺顿小镇（Norton）通往梅斯维尔（Maysville）的公路旁，大约三英里处，矗立着一座老房子，最后一个住在那里的是哈丁（Harding）一家。自1886年起，再没有人住在里面，以后大概也不会有人住了。岁月的侵蚀加上附近居民的嫌恶正在把它变成一座颇有几分破败美感的废墟。不了解其历史的观察者几乎不会把它归入“凶宅”一类，但在周围整个地区，它确实背负着如此恶名。窗户没有玻璃，门洞没有门扇；木瓦屋顶上豁开了大口子，护墙板因常年失漆而呈暗灰色。但这些超自然现象的典型标志被一棵覆盖了整栋建筑的大藤蔓的茂密枝叶部分遮挡、大大柔化了。这棵藤蔓——没有任何植物学家能确定其属种——在关于这座房子的故事中扮演着重要角色。
 
 ===Original===
 The Harding family consisted of Robert Harding, his wife Matilda, Miss Julia Went, who was her sister, and two young children. Robert Harding was a silent, cold-mannered man who made no friends in the neighborhood and apparently cared to make none. He was about forty years old, frugal and industrious, and made a living from the little farm which is now overgrown with brush and brambles. He and his sister-in-law were rather tabooed by their neighbors, who seemed to think that they were seen too frequently together—not entirely their fault, for at these times they evidently did not challenge observation. The moral code of rural Missouri is stern and exacting.
@@ -22,7 +22,7 @@ Mrs. Harding was a gentle, sad-eyed woman, lacking a left foot.
 At some time in 1884 it became known that she had gone to visit her mother in Iowa. That was what her husband said in reply to inquiries, and his manner of saying it did not encourage further questioning. She never came back, and two years later, without selling his farm or anything that was his, or appointing an agent to look after his interests, or removing his household goods, Harding, with the rest of the family, left the country. Nobody knew whither he went; nobody at that time cared. Naturally, whatever was movable about the place soon disappeared and the deserted house became "haunted" in the manner of its kind.
 
 ===Chinese===
-1884年的某个时候，人们得知她去了爱荷华州探望母亲。这是她丈夫对询问的答复，而他说话的口气不鼓励进一步追问。她再也没有回来，两年后，哈丁没有卖掉农场或任何属于他的东西，也没有指定代理人照管他的财产，更没有搬走家什，便带着其余家人离开了此地。没人知道他去了哪里；那时候也没人在乎。自然，这地方一切能搬走的东西很快就没了，这座废弃的房子也像同类房屋一样变得"闹鬼"了。
+1884年的某个时候，人们得知她去了爱荷华州探望母亲。这是她丈夫对询问的答复，而他说话的口气不鼓励进一步追问。她再也没有回来，两年后，哈丁没有卖掉农场或任何属于他的东西，也没有指定代理人照管他的财产，更没有搬走家什，便带着其余家人离开了此地。没人知道他去了哪里；那时候也没人在乎。自然，这地方一切能搬走的东西很快就没了，这座废弃的房子也像同类房屋一样变得“闹鬼”了。
 
 ===Original===
 One summer evening, four or five years later, the Rev. J. Gruber, of Norton, and a Maysville attorney named Hyatt met on horseback in front of the Harding place. Having business matters to discuss, they hitched their animals and going to the house sat on the porch to talk. Some humorous reference to the somber reputation of the place was made and forgotten as soon as uttered, and they talked of their business affairs until it grew almost dark. The evening was oppressively warm, the air stagnant.
@@ -40,7 +40,7 @@ Presently both men started from their seats in surprise: a long vine that covere
 "We shall have a storm," Hyatt exclaimed.
 
 ===Chinese===
-"暴风雨要来了，"海厄特叫道。
+“暴风雨要来了，”海厄特叫道。
 
 ===Original===
 Gruber said nothing, but silently directed the other's attention to the foliage of adjacent trees, which showed no movement; even the delicate tips of the boughs silhouetted against the clear sky were motionless. They hastily passed down the steps to what had been a lawn and looked upward at the vine, whose entire length was now visible. It continued in violent agitation, yet they could discern no disturbing cause.
@@ -52,7 +52,7 @@ Gruber said nothing, but silently directed the other's attention to the foliage 
 "Let us leave," said the minister.
 
 ===Chinese===
-"我们走吧，"牧师说。
+“我们走吧，”牧师说。
 
 ===Original===
 And leave they did. Forgetting that they had been traveling in opposite directions, they rode away together. They went to Norton, where they related their strange experience to several discreet friends. The next evening, at about the same hour, accompanied by two others whose names are not recalled, they were again on the porch of the Harding house, and again the mysterious phenomenon occurred: the vine was violently agitated while under the closest scrutiny from root to tip, nor did their combined strength applied to the trunk serve to still it. After an hour's observation they retreated, no less wise, it is thought, than when they had came.
@@ -64,7 +64,7 @@ And leave they did. Forgetting that they had been traveling in opposite directio
 No great time was required for these singular facts to rouse the curiosity of the entire neighborhood. By day and by night crowds of persons assembled at the Harding house "seeking a sign." It does not appear that any found it, yet so credible were the witnesses mentioned that none doubted the reality of the "manifestations" to which they testified.
 
 ===Chinese===
-这些离奇的事实没过多久就激起了整个社区的好奇心。白天黑夜都有成群的人聚集在哈丁家门前"寻找征兆"。看起来没有人找到了，但上述证人的可信度是如此之高，以至于没有人怀疑他们所证实的那些"异象"的真实性。
+这些离奇的事实没过多久就激起了整个社区的好奇心。白天黑夜都有成群的人聚集在哈丁家门前“寻找征兆”。看起来没有人找到了，但上述证人的可信度是如此之高，以至于没有人怀疑他们所证实的那些“异象”的真实性。
 
 ===Original===
 By either a happy inspiration or some destructive design, it was one day proposed—nobody appeared to know from whom the suggestion came—to dig up the vine, and after a good deal of debate this was done. Nothing was found but the root, yet nothing could have been more strange!

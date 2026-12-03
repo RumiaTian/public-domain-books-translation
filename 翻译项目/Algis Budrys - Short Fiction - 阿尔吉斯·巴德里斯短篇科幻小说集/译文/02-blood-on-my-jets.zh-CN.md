@@ -346,7 +346,7 @@ Being a D.O. was one thing﻿—getting into something solo was another. I could
 
 「好。」她起身走了出去。
 
-「抱歉了，宝贝儿。」我在她身后喊道，声音大到人人听得见。一阵哄笑了起来。我朝吧台边排着的那些家伙扫了一眼，把笑声压了下去，然后接着喝我的酒。我不紧不慢地喝完，放下杯子，付了账，慢步走向门口。我让所有人都看清楚，我拐进的那条街，和帕特走的方向正好相反。
+「抱歉了，宝贝儿。」我在她身后喊道，声音大到人人听得见。周围响起一阵嗤笑。我朝吧台边排着的那些家伙扫了一眼，把笑声压了下去，然后接着喝我的酒。我不紧不慢地喝完，放下杯子，付了账，慢步走向门口。我让所有人都看清楚，我拐进的那条街，和帕特走的方向正好相反。
 
 我闪进第一条横街，快步绕到与帕特所在那条街平行的小巷里。一路上我都在盘算。
 
@@ -815,7 +815,7 @@ I hauled back and slapped her again. “And that’s for pointing a gun at me! T
 I pushed her away, and she slammed back against the wall. “One more thing,” I said. “Have you ever heard of the S.B.I. fooling around making deals with a guy that’s killed one of their men? Not on your life! They’re a tough crew, and a smart one. If they thought I had anything to do with that fracas last night, I’d be on my way to a Federal gas chamber right now, if I was lucky enough to live through the working-over they’d give me! Use your brains!”
 
 ===Chinese===
-「你要*原谅*我，为的是把我拖进一桩牵扯到枪杀 S.B.I. 人员的买卖。我猜，你还要原谅我，因为我害一个从前和我称兄道弟的家伙恨我入骨。你要原谅我打了我自己的耳光，而我呢，还要领你的恩赦，为的是今晚不得不在五支枪下为保命死拼。好得很！挨枪、挨砸、挨闷棍，这些就算都抵过了？」
+「你要*原谅*我，为的是把我拖进一桩牵扯到枪杀 S.B.I. 人员的买卖。我猜，你还要原谅我，因为我害一个从前和我称兄道弟的家伙恨我入骨。你要原谅你扇了我一巴掌，而我呢，还要领你的恩赦，为的是今晚不得不在五支枪下为保命死拼。好得很！挨枪、挨砸、挨闷棍，这些就算都抵过了？」
 
 我抡圆了又是一巴掌。「这是为你拿枪指我！两次。我靠枪吃饭，也料想早晚有一天死在枪下。但绝不是死在一个不敢跟男人当面锣对面鼓、把自己陷进烂事之后只会拿枪拦人的女人手里。好吧——你确实会用枪。可我发誓，你再敢拿那种玩意儿冲我晃，我就把它斜着塞进你的喉咙！」
 
@@ -1543,7 +1543,7 @@ I remembered him. The one who filled a practice football with water.
 
 「在这儿。」他连头都转不过来看我一眼。
 
-「我是福斯特——卢·福斯特（Lou Foster）。海军陆战队警卫分队，代理指挥。」
+「我是福斯特——卢·福斯特（Lou Foster）。海军陆战队警卫分队指挥官。」
 
 我想起了他。就是把训练用橄榄球灌满水的那个家伙。
 
@@ -1775,7 +1775,7 @@ There was a pause on the other transmitter. I was playing my cards right. Thorst
 
 「不，索斯滕，咱们按我的来——帕特你要出多少？」
 
-对面的发报机沉默了片刻。我的牌打对了。索斯滕攥着我和这艘船。可我攥着他的妻子，这一头正把秤压向我这边。他为什么偏偏现在要主动付钱？唬人？不——要唬人，船里那玩意儿更硬，发射器都备好了。那他为什么肯为这艘船讨价还价？因为她在这艘船上，就这么简单。我若不肯投降，他大可以把我从太空里轰掉，或者去冒那个凶险——击伤此船又不毁掉引擎。可他不会那么干。帕特对他太值钱了。
+对面的发报机沉默了片刻。我的牌打对了。索斯滕攥着我和这艘船。可我攥着他的妻子，这一头正把秤压向我这边。他为什么偏偏现在要主动付钱？唬人？不——要唬人，外面那些发射器蓄势待发的战舰才是更硬的筹码。那他为什么肯为这艘船讨价还价？因为她在这艘船上，就这么简单。我若不肯投降，他大可以把我从太空里轰掉，或者去冒那个凶险——击伤此船又不毁掉引擎。可他不会那么干。帕特对他太值钱了。
 
 「索斯滕！听见没有——你妻子值多少？」
 
@@ -2220,7 +2220,7 @@ He was staring intently into my face. I did him the favor of keeping my expressi
 But Thorsten was going on, and now he’d gotten to the part I wanted to know.
 
 ===Chinese===
-他的手掌啪地拍在桌上。「他们看不见地球已经烂到了畸形骨髓的髓心，看不见一个会把我遭受的那套加诸人身的制度，根基就是愚蠢的胡来！那场战争——霍尔科姆，你打过，你知道那是太阳系有史以来最无谓的一场帝国主义。」
+他的手掌啪地拍在桌上。「他们看不见地球已经烂到了畸形骨头的骨髓深处，看不见一个会把我遭受的那套加诸人身的制度，根基就是愚蠢的胡来！那场战争——霍尔科姆，你打过，你知道那是太阳系有史以来最无谓的一场帝国主义。」
 
 他目不转睛地盯着我的脸。我给了他一个人情，脸上不露任何表情，可他若指望我点头，那他有得等。我不由想起莫特·魏德曼。莫特把一条胳膊留在了火星；他没为此怨天怨地，也不认为那是场无谓的战争。那场战争本就是火星佬当太阳系的主子，还是我们当——而他们做起主子来，是不会温柔的。
 
@@ -2571,7 +2571,7 @@ She slid down the wall, and huddled on the floor.
 ===Chinese===
 「阿什——」
 
-索斯滕的枪已在我手里，但我没有还击。我猛地转身，看向帕特，她被钉在隧道墙上。
+索斯滕的枪已在我手里，但我没有还击。我猛地转身，看向帕特，她重重仰撞在隧道墙上。
 
 「帕特！」
 

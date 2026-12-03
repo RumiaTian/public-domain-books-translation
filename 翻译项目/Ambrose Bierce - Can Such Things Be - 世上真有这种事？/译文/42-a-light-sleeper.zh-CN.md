@@ -1,4 +1,4 @@
-## A Light Sleeper / 轻睡的人
+### A Light Sleeper / 轻睡的人
 
 ===Original===
 John Hoskin, living in San Francisco, had a beautiful wife, to whom he was devotedly attached. In the spring of 1871 Mrs. Hoskin went East to visit her relations in Springfield, Ill., where, a week after her arrival, she suddenly died of some disease of the heart; at least the physician said so. Mr. Hoskin was at once apprised of his loss, by telegraph, and he directed that the body be sent to San Francisco. On arrival there the metallic case containing the remains was opened. The body was lying on the right side, the right hand under the cheek, the other on the breast. The posture was the perfectly natural one of a sleeping child, and in a letter to the deceased lady's father, Mr. Martin L. Whitney of Spring field, Mr. Hoskin expressed a grateful sense of the thoughtfulness that had so composed the remains as to soften the suggestion of death. To his surprise he learned from the father that nothing of the kind had been done: the body had been put in the casket in the customary way, lying on the back, with the arms extended along the sides. In the meantime the casket had been deposited in the receiving vault at Laurel Hill Cemetery, awaiting the completion of a tomb.
@@ -22,4 +22,4 @@ Removal of the lid disclosed a new horror: the body now lay upon its *left* side
 A physician having been summoned, to assist in clearing up the mystery, viewed the body of the dead woman, pronounced life obviously extinct, and ordered the casket closed for the third and last time. "Obviously extinct," indeed: the corpse had, in fact, been embalmed at Springfield.
 
 ===Chinese===
-应召前来协助揭开谜团的一位医生查看了死去女人的尸体，宣布生命迹象显然已完全消失，并下令将棺木第三次也是最后一次合上。"显然已完全消失"——的确如此：事实上，那具尸体在斯普林菲尔德就已经被防腐处理过了。
+应召前来协助揭开谜团的一位医生查看了死去女人的尸体，宣布生命迹象显然已完全消失，并下令将棺木第三次也是最后一次合上。“显然已完全消失”——的确如此：事实上，那具尸体在斯普林菲尔德就已经被防腐处理过了。

@@ -28,7 +28,7 @@ Inconceivably horrified, the watchers stood a moment speechless; but finally, wi
 “Ah, but your eyes deceived you,” said he to whom the reverend gentleman related the occurrence. “The arm was disturbed by the efforts of the cat, which, taking sudden fright, leaped blindly against the wall.”
 
 ===Chinese===
-“啊，但你的眼睛欺骗了你，”那位绅士牧师向他叙述这件事时，听者说道。“那只手臂是被猫的挣扎弄动的，猫突然受惊，盲目地跳向墙壁。”
+“啊，但你的眼睛欺骗了你，”听这位可敬的牧师讲述此事的人说道。“那只手臂是被猫的挣扎弄动的，猫突然受惊，盲目地跳向墙壁。”
 
 ===Original===
 “No,” he answered, “the clenched right hand, with its long nails, was full of black fur.”

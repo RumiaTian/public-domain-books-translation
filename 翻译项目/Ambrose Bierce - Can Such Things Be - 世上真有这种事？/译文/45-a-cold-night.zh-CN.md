@@ -16,7 +16,7 @@ Among the dead in the boulders lay one whom nobody seemed to know—a Federal se
 With the exception of our pickets, who had been posted well out in front of the embankment, every man lay silent. Conversation was forbidden; to have made a fire, or even struck a match to light a pipe would have been a grave offense. Stamping horses, moaning wounded—everything that made a noise had been sent to the rear; the silence was absolute. Those whom the chill prevented from sleeping nevertheless reclined as they shivered, or sat with their hands on their arms, suffering but making no sign. Everyone had lost friends, and all expected death on the morrow. These matters are mentioned to show the improbability of anyone going about during those solemn hours to commit a ghastly practical joke.
 
 ===Chinese===
-除了部署在路基前方远处的哨兵外，每个人都沉默地躺着。禁止交谈；生火，甚至划根火柴点烟斗，都会是严重的过失。踩踏的马匹、呻吟的伤员——所有会发出声响的东西都被送到了后方；寂静是绝对的。那些因寒冷而无法入睡的人仍然躺着发抖，或双手抱着膝盖坐着，默默忍受着痛苦。每个人都失去了朋友，所有人都预期明天会死。提到这些是为了表明，在那些肃穆的时刻，不可能有人四处走动去开一个可怕的玩笑。
+除了部署在路基前方远处的哨兵外，每个人都沉默地躺着。禁止交谈；生火，甚至划根火柴点烟斗，都会是严重的过失。踩踏的马匹、呻吟的伤员——所有会发出声响的东西都被送到了后方；寂静是绝对的。那些因寒冷而无法入睡的人仍然躺着发抖，或手按着武器坐着，默默忍受着痛苦。每个人都失去了朋友，所有人都预期明天会死。提到这些是为了表明，在那些肃穆的时刻，不可能有人四处走动去开一个可怕的玩笑。
 
 ===Original===
 When the dawn broke the sky was still clear. "We shall have a warm day," the writer's companion whispered as we rose in the gray light; "let's give back the poor devil his blanket."

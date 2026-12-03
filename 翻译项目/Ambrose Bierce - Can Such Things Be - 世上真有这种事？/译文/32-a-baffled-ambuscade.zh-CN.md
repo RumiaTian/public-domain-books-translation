@@ -22,13 +22,13 @@ Passing the infantry pickets, the detachment soon afterward approached two caval
 
 通过步兵岗哨后，分队不久便接近了两名骑兵侦察兵，他们正紧张地盯着前方的黑暗。本应有三个人。
 
-"你们的另一个人在哪？"少校问道。"我命令邓宁（Dunning）今晚在这里。"
+“你们的另一个人在哪？”少校问道。“我命令邓宁（Dunning）今晚在这里。”
 
-"他骑马往前去了，长官，"那人回答。"之后有点枪声，但在很远的前方。"
+“他骑马往前去了，长官，”那人回答。“之后有点枪声，但在很远的前方。”
 
-"邓宁那样做既违反命令也不明智，"军官显然恼火地说。"他为什么往前骑？"
+“邓宁那样做既违反命令也不明智，”军官显然恼火地说。“他为什么往前骑？”
 
-"不知道，长官；他好像很不安。我猜他是吓坏了。"
+“不知道，长官；他好像很不安。我猜他是吓坏了。”
 
 ===Original===
 When this remarkable reasoner and his companion had been absorbed into the expeditionary force, it resumed its advance. Conversation was forbidden; arms and accouterments were denied the right to rattle. The horses' tramping was all that could be heard and the movement was slow in order to have as little as possible of that. It was after midnight and pretty dark, although there was a bit of moon somewhere behind the masses of cloud.
@@ -42,11 +42,11 @@ Some dark object was dimly discernible at the man's feet; the officer could not 
 ===Chinese===
 当这位非凡的推理者和他的同伴被吸收进远征部队后，队伍继续前进。禁止交谈；武器和装备不得发出声响。唯一能听到的是马蹄声，队伍行进缓慢，以尽量减少这种声响。已是午夜，天很黑，尽管云层后某处隐约有月光。
 
-沿着公路走了两三英里，纵队前端接近了一片茂密的雪松林，道路两旁都是。少校仅通过停下马来命令停止前进，并且，显然自己也有些"害怕"，独自骑马上前侦察。然而，他的副官和三名骑兵跟在他后面，保持一段距离，未被他察觉，看到了发生的一切。
+沿着公路走了两三英里，纵队前端接近了一片茂密的雪松林，道路两旁都是。少校仅通过停下马来命令停止前进，并且，显然自己也有些“害怕”，独自骑马上前侦察。然而，他的副官和三名骑兵跟在他后面，保持一段距离，未被他察觉，看到了发生的一切。
 
 在向森林骑行约一百码后，少校突然猛地勒住马，一动不动地坐在马鞍上。在路边一小片空地上，不到十步远的地方，站着一个人影，隐约可见，和他一样一动不动。少校首先感到满意的是把他的骑兵队留在了后面；如果这是敌人并且逃脱了，他也没什么好报告的。这次远征尚未被发现。
 
-在那个男人的脚边，隐约可见一个深色物体；军官看不清楚。出于真正骑兵的本能，并且特别不愿意开枪，他拔出了军刀。步行的人没有对挑战做出任何反应。情况紧张，有些戏剧性。突然，月亮从云隙中迸发出来，骑手自己在几棵大橡树的阴影中，清晰地看到了步行者，在一片白光中。那是骑兵邓宁（Trooper Dunning），没有武器，也没有戴头盔。他脚边的物体原来是一匹死马，在马脖子上成直角躺着一个死人，脸朝上，在月光下。
+在那个男人的脚边，隐约可见一个深色物体；军官看不清楚。出于真正骑兵的本能，并且特别不愿意开枪，他拔出了军刀。步行的人没有对挑战做出任何反应。情况紧张，有些戏剧性。突然，月亮从云隙中迸发出来，骑手自己在几棵大橡树的阴影中，清晰地看到了步行者，在一片白光中。那是骑兵邓宁（Trooper Dunning），没有武器，也光着头。他脚边的物体原来是一匹死马，在马脖子上成直角躺着一个死人，脸朝上，在月光下。
 
 ===Original===
 "Dunning has had the fight of his life," thought the major, and was about to ride forward. Dunning raised his hand, motioning him back with a gesture of warning; then, lowering the arm, he pointed to the place where the road lost itself in the blackness of the cedar forest.
@@ -62,14 +62,14 @@ In the little open space off the road they found the fallen horse. At a right an
 Examination disclosed abundant evidence that within a half-hour the cedar forest had been occupied by a strong force of Confederate infantry﻿—an ambuscade.
 
 ===Chinese===
-"邓宁打了一生中最艰难的一仗，"少校想，并准备骑马上前。邓宁抬起手，用警告的手势示意他后退；然后，他放下手臂，指向道路消失在雪松林黑暗中的地方。
+“邓宁打了一生中最艰难的一仗，”少校想，并准备骑马上前。邓宁抬起手，用警告的手势示意他后退；然后，他放下手臂，指向道路消失在雪松林黑暗中的地方。
 
 少校明白了，调转马头，回到跟随他的那一小群人那里——他们因为害怕他不悦已经向后移动——于是回到了部队的前端。
 
-"邓宁就在前面那里，"他对前锋连的上尉说。"他杀了他的人，有情况要报告。"
+“邓宁就在前面那里，”他对前锋连的上尉说。“他杀了他的人，有情况要报告。”
 
 他们耐心地等待着，拔出了军刀，但邓宁没有来。一小时后，天亮了，整个部队小心翼翼地向前移动，指挥官对列兵邓宁的信任不完全满意。远征失败了，但还有事情要做。
 
 在路边的小片空地上，他们找到了倒下的马。在马脖子上成直角躺着，脸朝上，脑中弹，是骑兵邓宁的尸体，像雕像一样僵硬，已死去数小时。
 
-检查显示了充分的证据，表明在半小时内，雪松林曾被一支强大的邦联步兵部队占领——一次伏击。
+检查显示了充分的证据，表明就在半小时前，雪松林还被一支强大的邦联步兵部队占领——一次伏击。

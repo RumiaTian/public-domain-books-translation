@@ -11,13 +11,13 @@ One dark night in midsummer a man waking from a dreamless sleep in a forest lift
 The man was Halpin Frayser. He lived in St. Helena, but where he lives now is uncertain, for he is dead. One who practices sleeping in the woods with nothing under him but the dry leaves and the damp earth, and nothing over him but the branches from which the leaves have fallen and the sky from which the earth has fallen, cannot hope for great longevity, and Frayser had already attained the age of thirty-two. There are persons in this world, millions of persons, and far and away the best persons, who regard that as a very advanced age. They are the children. To those who view the voyage of life from the port of departure the bark that has accomplished any considerable distance appears already in close approach to the farther shore. However, it is not certain that Halpin Frayser came to his death by exposure.
 
 ===Chinese===
-那人是哈尔平·弗雷泽（Halpin Frayser）。他住在圣海伦娜（St. Helena），但如今他身在何处却不得而知，因为他已经死了。一个常年在树林里露宿的人，身下只有干枯的落叶和潮湿的土地，头上只有树叶凋零的枝条和从大地升起的天空，这样的人是不能指望长寿的，而弗雷泽已经活到三十二岁了。这世上有许许多多人，成千上万的人，其中绝大多数是世上最好的人，他们认为这已经是非常高龄了。他们是孩子。对于那些从生命航程的起点眺望人生的人来说，任何已经航行了一段距离的船只，都似乎已靠近了彼岸。然而，哈尔平·弗雷泽是否死于露宿，尚不确定。
+那人是哈尔平·弗雷泽（Halpin Frayser）。他住在圣海伦娜（St. Helena），但如今他身在何处却不得而知，因为他已经死了。一个常年在树林里露宿的人，身下只有干枯的落叶和潮湿的土地，头上只有树叶凋零的枝条和大地从中坠落的天空，这样的人是不能指望长寿的，而弗雷泽已经活到三十二岁了。这世上有许许多多人，成千上万的人，其中绝大多数是世上最好的人，他们认为这已经是非常高龄了。他们是孩子。对于那些从生命航程的起点眺望人生的人来说，任何已经航行了一段距离的船只，都似乎已靠近了彼岸。然而，哈尔平·弗雷泽是否死于露宿，尚不确定。
 
 ===Original===
 He had been all day in the hills west of the Napa Valley, looking for doves and such small game as was in season. Late in the afternoon it had come on to be cloudy, and he had lost his bearings; and although he had only to go always downhill—everywhere the way to safety when one is lost—the absence of trails had so impeded him that he was overtaken by night while still in the forest. Unable in the darkness to penetrate the thickets of manzanita and other undergrowth, utterly bewildered and overcome with fatigue, he had lain down near the root of a large madrone and fallen into a dreamless sleep. It was hours later, in the very middle of the night, that one of God’s mysterious messengers, gliding ahead of the incalculable host of his companions sweeping westward with the dawn line, pronounced the awakening word in the ear of the sleeper, who sat upright and spoke, he knew not why, a name, he knew not whose.
 
 ===Chinese===
-他在纳帕谷（Napa Valley）西边的山里转了一整天，寻找斑鸠和当季的小猎物。下午晚些时候天色转阴，他迷失了方向；虽然他只需一直往山下走——迷路时这是普天之下通向安全的路——但因没有小径可循，他步履维艰，天黑时还在树林深处。黑暗中他无法穿越茂密的曼赞尼塔和其他灌木丛，彻底迷失了方向，又精疲力竭，便在一棵大马德罗树根旁躺下，沉入无梦的睡眠。数小时后，时值午夜，上帝的一位神秘使者掠过浩浩荡荡、随黎明线向西扫荡的同伴大军之前，在沉睡者的耳边唤醒了他，他坐起身来，不知为何，说了一个名字，也不知那是谁的名字。
+他在纳帕谷（Napa Valley）西边的山里转了一整天，寻找斑鸠和当季的小猎物。下午晚些时候天色转阴，他迷失了方向；虽然他只需一直往山下走——迷路时这是普天之下通向安全的路——但因没有小径可循，他步履维艰，天黑时还在树林深处。黑暗中他无法穿越茂密的曼赞尼塔和其他灌木丛，彻底迷失了方向，又精疲力竭，便在一棵大马德罗树根旁躺下，沉入无梦的睡眠。数小时后，时值午夜，上帝的一位神秘使者掠过浩浩荡荡、随黎明线向西推进的同伴大军之前，在沉睡者耳边道出唤醒之语，他坐起身来，不知为何，说了一个名字，也不知那是谁的名字。
 
 ===Original===
 Halpin Frayser was not much of a philosopher, nor a scientist. The circumstance that, waking from a deep sleep at night in the midst of a forest, he had spoken aloud a name that he had not in memory and hardly had in mind did not arouse an enlightened curiosity to investigate the phenomenon. He thought it odd, and with a little perfunctory shiver, as if in deference to a seasonal presumption that the night was chill, he lay down again and went to sleep. But his sleep was no longer dreamless.
@@ -65,7 +65,7 @@ Taking from his clothing a small red-leather pocketbook, one-half of which was l
 A strange sensation began slowly to take possession of his body and his mind. He could not have said which, if any, of his senses was affected; he felt it rather as a consciousness—a mysterious mental assurance of some overpowering presence—some supernatural malevolence different in kind from the invisible existences that swarmed about him, and superior to them in power. He knew that it had uttered that hideous laugh. And now it seemed to be approaching him; from what direction he did not know—dared not conjecture. All his former fears were forgotten or merged in the gigantic terror that now held him in thrall. Apart from that, he had but one thought: to complete his written appeal to the benign powers who, traversing the haunted wood, might some time rescue him if he should be denied the blessing of annihilation. He wrote with terrible rapidity, the twig in his fingers rilling blood without renewal; but in the middle of a sentence his hands denied their service to his will, his arms fell to his sides, the book to the earth; and powerless to move or cry out, he found himself staring into the sharply drawn face and blank, dead eyes of his own mother, standing white and silent in the garments of the grave!
 
 ===Chinese===
-一种奇异的感觉开始缓慢地占据他的身体和心灵。他无法说出自己哪种感官受到了影响，或者说是否有任何感官受到影响；他更觉得那是一种意识——一种神秘的心灵感应，感知到某种压倒一切的存在——某种超自然的恶意，与他周围蜂拥的无形存在截然不同，且在力量上远胜于它们。他知道发出那声可怕笑声的就是这个存在。而现在，它似乎正在向他逼近；从哪个方向来的他不知道——不敢去猜。他先前所有的恐惧都已遗忘，或者说都融入了此刻将他俘获的巨大恐怖之中。除此之外，他只剩一个念头：完成那份写给仁慈力量的申诉，那些穿越闹鬼树林的善良力量，或许有朝一日能救他脱离此境，倘若他被剥夺了安息的恩赐的话。他以可怕的快速书写着，手中的嫩枝源源不断地蘸着血而无需再蘸；但写到一句话中间时，他的双手不听使唤了，手臂垂落到身体两侧，书本掉在地上；他既不能动弹，也无法呼喊，却发现自己正凝视着自己母亲那轮廓分明的脸庞和空洞、死寂的双眼——她穿着裹尸布，一身素白，寂静无声地站在那里！
+一种奇异的感觉开始缓慢地占据他的身体和心灵。他无法说出自己哪种感官受到了影响，或者说是否有任何感官受到影响；他更觉得那是一种意识——一种神秘的心灵感应，感知到某种压倒一切的存在——某种超自然的恶意，与他周围蜂拥的无形存在截然不同，且在力量上远胜于它们。他知道发出那声可怕笑声的就是这个存在。而现在，它似乎正在向他逼近；从哪个方向来的他不知道——不敢去猜。他先前所有的恐惧都已遗忘，或者说都融入了此刻将他俘获的巨大恐怖之中。除此之外，他只剩一个念头：完成那份写给仁慈力量的申诉，那些穿越闹鬼树林的善良力量，或许有朝一日能救他脱离此境，倘若他被剥夺了安息的恩赐的话。他以可怕的快速书写着，手中的嫩枝源源不断地淌出血来，无需再蘸；但写到一句话中间时，他的双手不听使唤了，手臂垂落到身体两侧，书本掉在地上；他既不能动弹，也无法呼喊，却发现自己正凝视着自己母亲那轮廓分明的脸庞和空洞、死寂的双眼——她穿着裹尸布，一身素白，寂静无声地站在那里！
 
 ## The Secret of Macarger's Gulch / 马卡杰峡谷的秘密
 
@@ -187,7 +187,7 @@ With a hand that shook a little, the other still grasping my gun, I restored my 
 Some years afterward I met in Sacramento a man named Morgan, to whom I had a note of introduction from a friend in San Francisco. Dining with him one evening at his home I observed various "trophies" upon the wall, indicating that he was fond of shooting. It turned out that he was, and in relating some of his feats he mentioned having been in the region of my adventure.
 
 ===Chinese===
-几年后，我在萨克拉门托（Sacramento）遇见一个叫摩根（Morgan）的人，一位旧金山的朋友给我写了一封介绍信。一天晚上在他家吃饭时，我注意到墙上挂着各种"战利品"，表明他喜欢打猎。果然如此，在讲述他的一些英勇事迹时，他提到曾去过我那次冒险的地区。
+几年后，我在萨克拉门托（Sacramento）遇见一个叫摩根（Morgan）的人，一位旧金山的朋友给我写了一封介绍信。一天晚上在他家吃饭时，我注意到墙上挂着各种“战利品”，表明他喜欢打猎。果然如此，在讲述他的一些英勇事迹时，他提到曾去过我那次冒险的地区。
 
 ===Original===
 "Mr. Morgan," I asked abruptly, "do you know a place up there called Macarger's Gulch?"
@@ -320,7 +320,7 @@ Outside the wall, at the part of the grounds farthest from the public road, were
 
 ===Chinese===
 但头顶上正发生着什么事。那是一个黑暗的夏夜，偶尔有闪电无声地划破低垂在西方、预示着暴风雨的乌云。这些短暂的、断断续续的光亮将墓地的纪念碑和墓石照得惨白分明，仿佛令它们跳起了舞。在这样的夜晚，不太可能有可信的目击者在墓地附近游荡，因此那三个正在挖亨利·阿姆斯特朗坟墓的人感到相当安全。
-其中两人是几英里外一所医学院的年轻学生；第三人是一个名叫杰斯（Jess）的高大黑人。多年来，杰斯一直在墓地做杂役，他最爱开的玩笑便是说他认识"这地方的每一个灵魂"。从他现在所做之事的性质可以推断，这地方的人口并不像登记簿上显示的那么多。
+其中两人是几英里外一所医学院的年轻学生；第三人是一个名叫杰斯（Jess）的高大黑人。多年来，杰斯一直在墓地做杂役，他最爱开的玩笑便是说他认识“这地方的每一个灵魂”。从他现在所做之事的性质可以推断，这地方的人口并不像登记簿上显示的那么多。
 围墙之外，在离公共道路最远的一处场地，有一匹马和一辆轻便马车，在等待着。
 
 ===Original===
@@ -335,10 +335,10 @@ Stretched naked on a long table lay the body of Henry Armstrong, the head defile
 ===Chinese===
 挖掘工作并不困难：几小时前被松散填回坟墓的泥土没费多少力气便被挖开了。将棺材从箱中取出就没那么容易了，但它还是被取了出来——这是杰斯应得的额外报酬。他小心翼翼地拧开棺盖放到一旁，露出了身穿黑裤白衫的遗体。就在那一刻，空气骤然燃起火焰，一声炸雷震撼了令人惊愕的世界，亨利·阿姆斯特朗平静地坐了起来。那些人发出语无伦次的喊叫，惊恐万状地四散逃去。无论如何，其中两人是绝不可能被说服返回的。但杰斯是个不同品种的人。
 清晨的微光中，那两个学生面色苍白、神情憔悴，焦虑和冒险带来的惊恐仍在血脉中激烈翻涌，在医学院会合了。
-"你看到了吗？"一人喊道。
-"上帝！看到了——我们怎么办？"
+“你看到了吗？”一人喊道。
+“上帝！看到了——我们怎么办？”
 他们绕到建筑后面，看见那匹马——套着一辆轻便马车——拴在解剖室门附近的门柱上。他们机械地走进了房间。昏暗中，黑人杰斯坐在一条长凳上。他站起身，咧嘴笑着，满眼是光、满口是牙。
-"我等着拿我的工钱，"他说。
+“我等着拿我的工钱，”他说。
 亨利·阿姆斯特朗的尸体赤裸地躺在一张长桌上，头部因被铁锹击中而沾满了血和泥土。
 
 ## The Moonlit Road / 月光之路
@@ -357,7 +357,7 @@ My father had gone to Nashville, intending to return the next afternoon. Somethi
 Nothing had been taken from the house, the servants had heard no sound, and excepting those terrible fingermarks upon the dead woman's throat﻿—dear God! that I might forget them!﻿—no trace of the assassin was ever found.
 
 ===Chinese===
-我是世界上最不幸的人。富有、受人尊敬、受过良好教育且身体健康——拥有许多通常被拥有者珍视而被无者觊觎的优势——我有时想，如果这些优势被剥夺给我，我也许会不那么不快乐，因为这样我外在与内在生活之间的对比就不会不断地要求痛苦的关注。在匮乏的压力和努力的需要中，我有时或许能忘记那个阴郁的秘密——它总是挫败着它所引发的猜想。
+我是世界上最不幸的人。富有、受人尊敬、受过良好教育且身体健康——拥有许多通常被拥有者珍视而被无者觊觎的优势——我有时想，如果这些优势统统被剥夺，我也许会不那么不快乐，因为这样我外在与内在生活之间的对比就不会不断地要求痛苦的关注。在匮乏的压力和努力的需要中，我有时或许能忘记那个阴郁的秘密——它总是挫败着它所引发的猜想。
 
 我是乔尔（Joel）和朱莉娅·赫特曼（Julia Hetman）的独子。前者是一位富裕的乡村绅士，后者是一位美丽而多才多艺的女性，他狂热地依恋着她，我现在知道那是一种嫉妒而苛刻的奉献。家庭住所位于田纳西州纳什维尔（Nashville, Tennessee）几英里外，一座巨大而不规则的住宅，没有特定的建筑风格，离大路不远，在树木和灌木丛生的公园里。
 
@@ -385,19 +385,19 @@ He had released my arm and was standing rigid and motionless in the center of th
 At that moment my attention was drawn to a light that suddenly streamed from an upper window of the house: one of the servants, awakened by what mysterious premonition of evil who can say, and in obedience to an impulse that she was never able to name, had lit a lamp. When I turned to look for my father he was gone, and in all the years that have passed no whisper of his fate has come across the borderland of conjecture from the realm of the unknown.
 
 ===Chinese===
-我放弃了学业，和父亲在一起，他自然变化很大。他向来是个沉稳、沉默寡言的人，现在陷入了极度的沮丧，没有什么能引起他的注意，但任何事情——脚步声、门的突然关上——都会引起他间歇性的兴趣；也许可以称之为一种忧虑。任何感官上的小惊吓都会让他明显地惊跳，有时脸色发白，然后陷入比之前更深的忧郁麻木。我想他就是所谓的"神经崩溃"。至于我，那时比现在年轻——这很重要。青春是基列（Gilead），那里有医治每一种创伤的香膏。啊，但愿我再次居住在那片魔幻的土地上！由于不熟悉悲伤，我不知道如何评估我的丧亲之痛；我无法正确估计这一打击的力量。
+我放弃了学业，和父亲在一起，他自然变化很大。他向来是个沉稳、沉默寡言的人，现在陷入了极度的沮丧，没有什么能引起他的注意，但任何事情——脚步声、门的突然关上——都会引起他间歇性的兴趣；也许可以称之为一种忧虑。任何感官上的小惊吓都会让他明显地惊跳，有时脸色发白，然后陷入比之前更深的忧郁麻木。我想他就是所谓的“神经崩溃”。至于我，那时比现在年轻——这很重要。青春是基列（Gilead），那里有医治每一种创伤的香膏。啊，但愿我再次居住在那片魔幻的土地上！由于不熟悉悲伤，我不知道如何评估我的丧亲之痛；我无法正确估计这一打击的力量。
 
-可怕的事件发生几个月后的一个晚上，我和父亲从城里走回家。满月在东方地平线上约三小时；整个乡村有着夏夜庄严的寂静；我们的脚步声和纺织娘不间断的鸣叫声是唯一高悬的声音。道路两旁树木的黑色阴影横跨道路，在树木之间的短距离路面上，闪烁着幽灵般的白色。当我们走近我们住所的大门——房子正面在阴影中，没有灯光亮起——我父亲突然停下，抓住我的胳膊，声音几乎低不可闻地说：
+可怕的事件发生几个月后的一个晚上，我和父亲从城里走回家。满月在东方地平线上约三小时；整个乡村有着夏夜庄严的寂静；我们的脚步声和纺织娘不间断的鸣叫声是除此之外再无别的声音。道路两旁树木的黑色阴影横跨道路，在树木之间的短距离路面上，闪烁着幽灵般的白色。当我们走近我们住所的大门——房子正面在阴影中，没有灯光亮起——我父亲突然停下，抓住我的胳膊，声音几乎低不可闻地说：
 
-"上帝！上帝！那是什么？"
+“上帝！上帝！那是什么？”
 
-"我什么也没听到，"我回答。
+“我什么也没听到，”我回答。
 
-"但看——看！"他说，沿着道路正前方指着。
+“但看——看！”他说，沿着道路正前方指着。
 
-我说："那里什么也没有。来吧，父亲，我们进去吧——你病了。"
+我说：“那里什么也没有。来吧，父亲，我们进去吧——你病了。”
 
-他松开了我的胳膊，僵硬地站在灯火通明的路中央，一动不动，像个失去知觉的人。他在月光下的脸色显示出难以言喻的苍白和凝固的痛苦。我轻轻拉了拉他的袖子，但他已经忘记了我。不久，他开始一步一步向后退去，眼睛一刻也没有离开他所看到的东西，或者他认为他看到的东西。我半转身想跟着他，但犹豫不决。我不记得有任何恐惧的感觉，除非一阵突然的寒意是它的生理表现。似乎有一股冰冷的风拂过我的脸，从头到脚包裹着我的身体；我能感觉到它在我头发中搅动。
+他松开了我的胳膊，僵硬地站在月光照亮的路中央，一动不动，像个失去知觉的人。他在月光下的脸色显示出难以言喻的苍白和凝固的痛苦。我轻轻拉了拉他的袖子，但他已经忘记了我。不久，他开始一步一步向后退去，眼睛一刻也没有离开他所看到的东西，或者他认为他看到的东西。我半转身想跟着他，但犹豫不决。我不记得有任何恐惧的感觉，除非一阵突然的寒意是它的生理表现。似乎有一股冰冷的风拂过我的脸，从头到脚包裹着我的身体；我能感觉到它在我头发中搅动。
 
 就在这时，我的注意力被房子上层窗户突然射出的光线吸引：一个仆人，被某种神秘的不祥预感唤醒——谁能说清是什么呢——并且服从于一种她从未能命名的冲动，点了一盏灯。当我转身寻找父亲时，他已经不见了，在过去的岁月里，关于他命运的任何消息都从未越过未知领域的边界，穿越到猜想的边缘地带。
 
@@ -449,7 +449,7 @@ The next day Hawver was found dead in his room, the violin at his neck, the bow 
 ===Chinese===
 “一天晚上，我提着灯——默里迪恩没有煤气——经过这个房间去我的卧室。我像往常一样在肖像前停下来，那幅画在灯光下似乎有了一种新的表情，难以名状，但明显怪异。它引起了我的兴趣，但并没有让我心烦。我把灯从一边移到另一边，观察光线变化的效果。正当我忙于此时，我感到一股转身的冲动。当我转过身时，我看到一个人正穿过房间径直朝我走来！他走近到灯光足以照亮他的脸时，我看出那正是曼纳林医生本人；就好像那幅肖像在走动！
 “‘请原谅，’我有些冷淡地说，‘但如果您敲过门，我没有听见。’
-“他从我身边经过，相距不到一臂之遥，抬起他的右手食指，像是警告，一言不发地继续走出了房间，不过我观察他的离开并不比观察他的进入更仔细。
+“他从我身边经过，相距不到一臂之遥，抬起他的右手食指，像是警告，一言不发地继续走出了房间，不过我既没看见他怎么进来的，也没看见他怎么出去的。
 “当然，我不必告诉你，这是你会称之为幻觉、而我称之为幽灵（apparition）的东西。那个房间只有两扇门，其中一扇锁着；另一扇通向一间卧室，从那里没有出口。我意识到这一点时的感受并不是这个事件的重要部分。
 “无疑，这在你看来是一个非常普通的‘鬼故事’——一个按照这门艺术的老大师们定下的常规路线构建的故事。如果是那样，我就不会讲它了，即使它是真的。那个人并没有死；我今天在联合街（Union street）遇见了他。他在人群中从我身边走过。”
 霍弗讲完了他的故事，两个人都沉默了。弗雷利医生心不在焉地用手指在桌子上敲着。
@@ -609,7 +609,7 @@ Two or three times after moving a piece the stranger slightly inclined his head,
 
 ===Chinese===
 下棋速度很快。莫克森几乎不看棋盘就走棋，在我这个外行人看来，他似乎在移动手边最方便的那枚棋子，动作迅速、紧张且缺乏精确。他的对手的回应，虽然同样迅捷，却是用一种缓慢、均匀、机械且我觉得有点戏剧化的手臂动作做出的，这对我的耐心是个严峻的考验。这一切都有些诡异，我不禁打了个寒颤。但我浑身又湿又冷。
-那个陌生人移动棋子后两三次，微微点了点头，每次都看到莫克森移动了他的王。突然间，一个念头闪过我的脑海：那个人是个哑巴。然后又想到他是一台机器——一台自动下棋机！这时我记起莫克森曾经跟我说过他发明了这样一种机械装置，虽然我并不明白它已经真的被造出来了。他所有关于机器的意识和智能的言论，难道只是为了最终展示这个装置而做的铺垫——仅仅是为了在他对我的秘密无知的情况下，增强它的机械动作对我的影响而耍的花招？
+那个陌生人移动棋子后两三次，微微点了点头，每次都看到莫克森移动了他的王。突然间，一个念头闪过我的脑海：那个人是个哑巴。然后又想到他是一台机器——一台自动下棋机！这时我记起莫克森曾经跟我说过他发明了这样一种机械装置，虽然我并不明白它已经真的被造出来了。他所有关于机器的意识和智能的言论，难道只是为了最终展示这个装置而做的铺垫——仅仅是为了在我不知其秘密的情况下，增强它的机械动作对我的影响而耍的花招？
 
 ===Original===
 A fine end, this, of all my intellectual transports—my “endless variety and excitement of philosophic thought!” I was about to retire in disgust when something occurred to hold my curiosity. I observed a shrug of the thing’s great shoulders, as if it were irritated: and so natural was this—so entirely human—that in my new view of the matter it startled me. Nor was that all, for a moment later it struck the table sharply with its clenched hand. At that gesture Moxon seemed even more startled than I: he pushed his chair a little backward, as in alarm.
@@ -619,7 +619,7 @@ The wind had now gone down, but I heard, at lessening intervals and progressivel
 ===Chinese===
 这就是我所有智识狂喜的结局——我那“哲学思想无尽的多样性和刺激性”！我正厌恶地准备离开时，发生了某件事留住了我的好奇心。我看到那个东西的宽肩膀耸了一下，好像很恼怒：这个动作如此自然——如此完全属于人类——以至于以我对此事新的看法，它让我吃了一惊。不仅如此，过了一会儿，它用紧握的拳头猛地敲了一下桌子。这个动作让莫克森似乎比我更吃惊：他把椅子稍微向后推了一下，像是很惊慌。
 不久，轮到莫克森走棋了，他把手高高举过棋盘，像雀鹰一样扑向他的一枚棋子，喊着“将死了！”迅速站起来，走到椅子后面。那台自动机一动不动地坐着。
-现在风已经停了，但我听到雷声在减缓的间隔中越来越响。在雷声的间隙中，我现在察觉到一种低沉的嗡嗡声或蜂鸣声，和雷声一样，越来越响亮清晰。它似乎来自自动机的身体，无疑是车轮的呼呼声。它让我感觉像是一个失控的机械装置，摆脱了某个控制部件的抑制和调节作用——就像一个棘爪从棘轮的齿槽中被撞开所可能产生的效果。但在我还没来得及推测它的性质之前，我的注意力就被自动机自身的奇怪动作吸引了。它似乎被一种轻微但持续的痉挛控制了。它的身体和头像得了麻痹或疟疾寒战的人一样颤抖，动作每分每秒都在加剧，直到整个身躯剧烈地躁动起来。突然，它跳了起来，以一种快得几乎让人看不清的动作冲过桌子和椅子，双臂完全伸直——那是潜水员的姿势和冲刺。莫克森试图向后仰身躲开，但为时已晚：我看到那可怕的东西的双手掐住了他的喉咙，他自己则抓住了它的手腕。接着桌子被掀翻，蜡烛掉到地上熄灭了，一切都陷入漆黑。但搏斗的声音清晰可闻，最可怕的是那个被掐住的人努力呼吸时发出的嘶哑、尖厉的声音。在这地狱般的喧闹声指引下，我冲过去救我的朋友，但在黑暗中刚迈出一步，整个房间突然被一道炫目的白光照亮，这光芒灼烧进我的大脑、心脏和记忆，留下一幅生动的画面：地上的搏斗者，莫克森在下面，他的喉咙仍然被那双铁手掐着，头被迫后仰，眼睛突出，嘴巴大张，舌头伸在外面；而——可怕的对比！——在他凶手那张涂漆的脸上，是一种平静而深思的表情，仿佛在解决一个棋局难题！我看到了这一切，然后一切又陷入黑暗与寂静。
+现在风已经停了，但我听到雷声在减缓的间隔中越来越响。在雷声的间隙中，我现在察觉到一种低沉的嗡嗡声或蜂鸣声，和雷声一样，越来越响亮清晰。它似乎来自自动机的身体，无疑是齿轮的呼呼声。它让我感觉像是一个失控的机械装置，摆脱了某个控制部件的抑制和调节作用——就像一个棘爪从棘轮的齿槽中被撞开所可能产生的效果。但在我还没来得及推测它的性质之前，我的注意力就被自动机自身的奇怪动作吸引了。它似乎被一种轻微但持续的痉挛控制了。它的身体和头像得了麻痹或疟疾寒战的人一样颤抖，动作每分每秒都在加剧，直到整个身躯剧烈地躁动起来。突然，它跳了起来，以一种快得几乎让人看不清的动作冲过桌子和椅子，双臂完全伸直——那是跳水者的姿势与猛扑。莫克森试图向后仰身躲开，但为时已晚：我看到那可怕的东西的双手掐住了他的喉咙，他自己则抓住了它的手腕。接着桌子被掀翻，蜡烛掉到地上熄灭了，一切都陷入漆黑。但搏斗的声音清晰可闻，最可怕的是那个被掐住的人努力呼吸时发出的嘶哑、尖厉的声音。在这地狱般的喧闹声指引下，我冲过去救我的朋友，但在黑暗中刚迈出一步，整个房间突然被一道炫目的白光照亮，这光芒灼烧进我的大脑、心脏和记忆，留下一幅生动的画面：地上的搏斗者，莫克森在下面，他的喉咙仍然被那双铁手掐着，头被迫后仰，眼睛突出，嘴巴大张，舌头伸在外面；而——可怕的对比！——在他凶手那张涂漆的脸上，是一种平静而深思的表情，仿佛在解决一个棋局难题！我看到了这一切，然后一切又陷入黑暗与寂静。
 
 ===Original===
 Three days later I recovered consciousness in a hospital. As the memory of that tragic night slowly evolved in my ailing brain recognized in my attendant Moxon’s confidential workman, Haley. Responding to a look he approached, smiling.
@@ -647,7 +647,7 @@ That was many years ago. If asked today I should answer less confidently.
 “嗯，如果你感兴趣的话——是我。”
 “谢谢你，哈利先生，愿上帝为此祝福你。你也救了那个你技艺的迷人产物，那台谋杀了其发明者的自动下棋机吗？”
 那人沉默了很久，把目光从我身上移开。过了一会儿，他转过身来，严肃地说道：
-“你知道吗？”
+“你居然知道？”
 “我知道，”我回答；“我亲眼看到的。”
 那是很多年前的事了。如果今天再被问起，我的回答可能不会那么肯定了。
 
@@ -717,7 +717,7 @@ Byring turned away his eyes and began humming a tune, but he broke off in the mi
 “I have inherited it,” he said to himself. “I suppose it will require a thousand ages—perhaps ten thousand—for humanity to outgrow this feeling. Where and when did it originate? Away back, probably, in what is called the cradle of the human race—the plains of Central Asia. What we inherit as a superstition our barbarous ancestors must have held as a reasonable conviction. Doubtless they believed themselves justified by facts whose nature we cannot even conjecture in thinking a dead body a malign thing endowed with some strange power of mischief, with perhaps a will and a purpose to exert it. Possibly they had some awful form of religion of which that was one of the chief doctrines, sedulously taught by their priesthood, as ours teach the immortality of the soul. As the Aryans moved slowly on, to and through the Caucasus passes, and spread over Europe, new conditions of life must have resulted in the formulation of new religions. The old belief in the malevolence of the dead body was lost from the creeds and even perished from tradition, but it left its heritage of terror, which is transmitted from generation to generation—is as much a part of us as are our blood and bones.”
 
 ===Chinese===
-“这是我继承来的，”他自言自语。“我想人类需要一千年——也许一万年——才能摆脱这种感觉。它是何时何地起源的？很可能追溯到所谓的种族摇篮——中亚平原。我们作为迷信继承下来的东西，我们的野蛮祖先一定曾视为合理的信念。他们无疑相信自己有理由认为，根据某些我们甚至无法推测其性质的事实，尸体是一种邪恶之物，拥有某种作祟的奇异力量，也许还有运用它的意志和目的。或许他们有过某种可怕的宗教形式，这是其主要教义之一，由他们的祭司悉心传授，如同我们的祭司教导灵魂不朽。随着雅利安人缓慢迁移，穿过高加索山口，遍布欧洲，新的生活条件必然导致新宗教的形成。尸体邪恶的古老信仰从教义中消失，甚至从传说中消亡，但它留下了恐惧的遗产，代代相传——它如同我们的血肉，是我们自身的一部分。”
+“这是我继承来的，”他自言自语。“我想人类需要一千个世代——也许一万个世代——才能摆脱这种感觉。它是何时何地起源的？很可能追溯到所谓的种族摇篮——中亚平原。我们作为迷信继承下来的东西，我们的野蛮祖先一定曾视为合理的信念。他们无疑相信自己有理由认为，根据某些我们甚至无法推测其性质的事实，尸体是一种邪恶之物，拥有某种作祟的奇异力量，也许还有运用它的意志和目的。或许他们有过某种可怕的宗教形式，这是其主要教义之一，由他们的祭司悉心传授，如同我们的祭司教导灵魂不朽。随着雅利安人缓慢迁移，穿过高加索山口，遍布欧洲，新的生活条件必然导致新宗教的形成。尸体邪恶的古老信仰从教义中消失，甚至从传说中消亡，但它留下了恐惧的遗产，代代相传——它如同我们的血肉，是我们自身的一部分。”
 
 ===Original===
 In following out his thought he had forgotten that which suggested it; but now his eye fell again upon the corpse. The shadow had now altogether uncovered it. He saw the sharp profile, the chin in the air, the whole face, ghastly white in the moonlight. The clothing was gray, the uniform of a Confederate soldier. The coat and waistcoat, unbuttoned, had fallen away on each side, exposing the white shirt. The chest seemed unnaturally prominent, but the abdomen had sunk in, leaving a sharp projection at the line of the lower ribs. The arms were extended, the left knee was thrust upward. The whole posture impressed Byring as having been studied with a view to the horrible.
@@ -777,13 +777,13 @@ One sole conviction now had the man in possession: that the body had moved. It l
 Shot after shot now came from the front. There were shoutings and confusion, hoof-beats and desultory cheers. Away to the rear, in the sleeping camp, were a singing of bugles and grumble of drums. Pushing through the thickets on either side the roads came the Federal pickets, in full retreat, firing backward at random as they ran. A straggling group that had followed back one of the roads, as instructed, suddenly sprang away into the bushes as half a hundred horsemen thundered by them, striking wildly with their sabres as they passed. At headlong speed these mounted madmen shot past the spot where Byring had sat, and vanished round an angle of the road, shouting and firing their pistols. A moment later there was a roar of musketry, followed by dropping shots—they had encountered the reserve-guard in line; and back they came in dire confusion, with here and there an empty saddle and many a maddened horse, bullet-stung, snorting and plunging with pain. It was all over—"an affair of outposts."
 
 ===Chinese===
-此刻，前方响起一阵又一阵枪声。有喊叫声、混乱声、马蹄声和零星的欢呼声。远处后方，沉睡的营地方向传来号角的鸣响和鼓的轰鸣。联邦军的前哨士兵从路两边的灌木丛中撤退，边跑边随意向后射击。一群原本按照指示沿着一条路撤回的散兵，突然在半百骑兵呼啸而过时跃入灌木丛，骑兵们经过时疯狂地挥舞马刀。这些骑马的疯子以全速冲过拜林刚才坐过的地方，消失在路的一个拐角处，边喊边开枪。片刻之后，响起一阵滑膛枪的齐射声，随后是零星的枪声——他们遭遇了列队的预备队；于是他们在可怕的混乱中溃退回来，沿途散落着空马鞍，许多受惊的马匹被子弹击中，痛苦地嘶鸣、腾跃。一切都结束了——"一次前哨冲突。"
+此刻，前方响起一阵又一阵枪声。有喊叫声、混乱声、马蹄声和零星的欢呼声。远处后方，沉睡的营地方向传来号角的鸣响和鼓的轰鸣。联邦军的前哨士兵从路两边的灌木丛中撤退，边跑边随意向后射击。一群原本按照指示沿着一条路撤回的散兵，突然在半百骑兵呼啸而过时跃入灌木丛，骑兵们经过时疯狂地挥舞马刀。这些骑马的疯子以全速冲过拜林刚才坐过的地方，消失在路的一个拐角处，边喊边开枪。片刻之后，响起一阵滑膛枪的齐射声，随后是零星的枪声——他们遭遇了列队的预备队；于是他们在可怕的混乱中溃退回来，沿途散落着空马鞍，许多受惊的马匹被子弹击中，痛苦地嘶鸣、腾跃。一切都结束了——“一次前哨冲突。”
 
 ===Original===
 The line was reestablished with fresh men, the roll called, the stragglers were reformed. The Federal commander with a part of his staff, imperfectly clad, appeared upon the scene, asked a few questions, looked exceedingly wise and retired. After standing at arms for an hour the brigade in camp "swore a prayer or two" and went to bed.
 
 ===Chinese===
-防线由生力军重新建立，点名集合，散兵被重新收拢。联邦指挥官带着部分参谋人员，衣衫不整地出现在现场，问了几个问题，显得非常睿智，然后退去了。在全副武装站了一个小时后，营地里的旅队"骂骂咧咧了几句"就上床睡觉了。
+防线由生力军重新建立，点名集合，散兵被重新收拢。联邦指挥官带着部分参谋人员，衣衫不整地出现在现场，问了几个问题，显得非常睿智，然后退去了。在全副武装站了一个小时后，营地里的旅队“骂骂咧咧了几句”就上床睡觉了。
 
 ===Original===
 Early the next morning a fatigue-party, commanded by a captain and accompanied by a surgeon, searched the ground for dead and wounded. At the fork of the road, a little to one side, they found two bodies lying close together—that of a Federal officer and that of a Confederate private. The officer had died of a sword-thrust through the heart, but not, apparently, until he had inflicted upon his enemy no fewer than five dreadful wounds. The dead officer lay on his face in a pool of blood, the weapon still in his breast. They turned him on his back and the surgeon removed it.
@@ -827,7 +827,7 @@ Soon after we had come to California, and settled at San Jose (where the only go
 ===Chinese===
 你问我，作为一对双胞胎中的一员，在我的经历中是否曾观察到任何无法用我们已知的自然法则解释的现象。对此，你来判断；或许我们所知的自然法则并不完全相同。你知道一些我不知道的，而对我来说难以解释的，对你来说也许再清楚不过。
 
-你认识我的兄弟约翰（John）——也就是说，当你知道我不在场时，你认识的是他；但是，我相信，你和任何人一样，只要我们愿意表现得一模一样，就无法区分他和我。我们的父母也无法区分；据我所知，我们是唯一如此相像的例子。我说的是我的兄弟约翰，但我完全不确定他的名字是不是亨利（Henry），而我的名字是不是约翰。我们受洗时都有正式的名字，但后来，在给我们刺上小纹身作为区分标记时，操作者搞混了；虽然我的前臂上刺了一个小小的*H*，而他刺了一个*J*，但完全有可能这两个字母本应调换。在我们的少年时代，父母试图通过服装和其他简单的方法更明显地区分我们，但我们经常交换衣服，用其他方式规避这种尝试，因此他们放弃了所有这些徒劳的努力。在我们同住家中的所有年头里，每个人都认识到这种情况的难处，并尽力适应，管我们都叫"杰亨利（Jehnry）"。我常常惊讶于父亲的忍耐力，他没有在我们不值一提的额头上烙上明显的标记，但因为我们还算好孩子，并且适度地运用我们令人尴尬和烦恼的能力，我们逃脱了烙铁。事实上，我父亲是个脾气极好的人，我想他默默地享受着大自然这个恶作剧。
+你认识我的兄弟约翰（John）——也就是说，当你知道我不在场时，你认识的是他；但是，我相信，你和任何人一样，只要我们愿意表现得一模一样，就无法区分他和我。我们的父母也无法区分；据我所知，我们是唯一如此相像的例子。我说的是我的兄弟约翰，但我完全不确定他的名字是不是亨利（Henry），而我的名字是不是约翰。我们受洗时都有正式的名字，但后来，在给我们刺上小纹身作为区分标记时，操作者搞混了；虽然我的前臂上刺了一个小小的*H*，而他刺了一个*J*，但完全有可能这两个字母本应调换。在我们的少年时代，父母试图通过服装和其他简单的方法更明显地区分我们，但我们经常交换衣服，用其他方式规避这种尝试，因此他们放弃了所有这些徒劳的努力。在我们同住家中的所有年头里，每个人都认识到这种情况的难处，并尽力适应，管我们都叫“杰亨利（Jehnry）”。我常常惊讶于父亲的忍耐力，他没有在我们不值一提的额头上烙上明显的标记，但因为我们还算好孩子，并且适度地运用我们令人尴尬和烦恼的能力，我们逃脱了烙铁。事实上，我父亲是个脾气极好的人，我想他默默地享受着大自然这个恶作剧。
 
 我们来到加利福尼亚，在圣何塞（San Jose）定居后不久——在那里，我们唯一的好运是遇到了像你这样仁慈的朋友——如你所知，我的父母在同一个星期内去世，家庭因此破碎。我的父亲去世时负债累累，祖宅被卖掉以偿还债务。我的姐妹们回到了东部的亲戚家，但多亏了你的仁慈，当时二十二岁的我和约翰在旧金山的不同地区找到了工作。环境不允许我们住在一起，我们很少见面，有时一周甚至见不上一次。由于我们几乎没有共同的朋友，我们惊人相似的事实鲜为人知。现在我来说说你询问的那件事。
 
@@ -843,15 +843,15 @@ The next morning I hastened to where my brother was employed and met him coming 
 "That's queer," he said thoughtfully. "Margovan is the only man in the office here whom I know well and like. When he came in this morning and we had passed the usual greetings some singular impulse prompted me to say: 'Oh, I beg your pardon, Mr. Margovan, but I neglected to ask your address.' I got the address, but what under the sun I was to do with it, I did not know until now. It's good of you to offer to take the consequence of your impudence, but I'll eat that dinner myself, if you please."
 
 ===Chinese===
-我们来到这座城市后不久的一天下午，我正沿着市场街（Market street）行走，这时一位衣着考究的中年男子拦住了我。他热情地打过招呼后说："史蒂文斯（Stevens），我知道你当然不常出门，但我跟我妻子谈起过你，她会很高兴在家里见到你。我也觉得我的女儿们值得结识。你明天六点过来和我们一起吃顿家庭便餐吧；如果之后女士们不能让你开心，我可以陪你打几局台球。"
+我们来到这座城市后不久的一天下午，我正沿着市场街（Market street）行走，这时一位衣着考究的中年男子拦住了我。他热情地打过招呼后说：“史蒂文斯（Stevens），我知道你当然不常出门，但我跟我妻子谈起过你，她会很高兴在家里见到你。我也觉得我的女儿们值得结识。你明天六点过来和我们一起吃顿家庭便餐吧；如果之后女士们不能让你开心，我可以陪你打几局台球。”
 
-他说这话时笑容灿烂，态度如此迷人，我无法拒绝。尽管我一生中从未见过这个人，我还是立刻回答："先生，您太客气了，我很高兴接受这个邀请。请向马尔戈万夫人（Mrs. Margovan）转达我的敬意，并请她等我。"
+他说这话时笑容灿烂，态度如此迷人，我无法拒绝。尽管我一生中从未见过这个人，我还是立刻回答：“先生，您太客气了，我很高兴接受这个邀请。请向马尔戈万夫人（Mrs. Margovan）转达我的敬意，并请她等我。”
 
 那人握了握手，愉快地告辞了。他显然把我误认成了我的兄弟。这是我习以为常的错误，通常我不去纠正，除非事情显得重要。但是，我怎么会知道这个人的名字是马尔戈万（Margovan）？这可不是一个可以随意用来称呼男人、并期望猜对的名字。事实上，这个名字对我来说和那个人一样陌生。
 
-第二天一早，我急忙赶到我兄弟工作的地方，正遇到他拿着一沓账单从办公室出来去收款。我告诉他我是如何"替他做了决定"的，并补充说，如果他不想履行这个约会，我很乐意继续扮演他。
+第二天一早，我急忙赶到我兄弟工作的地方，正遇到他拿着一沓账单从办公室出来去收款。我告诉他我是如何“替他做了决定”的，并补充说，如果他不想履行这个约会，我很乐意继续扮演他。
 
-"真奇怪，"他若有所思地说。"马尔戈万是这里办公室里我唯一熟识且喜欢的人。今天早上他进来时，我们照例打了招呼，一种奇怪的冲动促使我说：'哦，马尔戈万先生，请原谅，我忘了问您的地址。'我拿到了地址，但直到现在我才知道这地址能有什么用。你主动提出承担你鲁莽行为的后果，这很好，不过请允许我自己去赴这个晚宴。"
+“真奇怪，”他若有所思地说。“马尔戈万是这里办公室里我唯一熟识且喜欢的人。今天早上他进来时，我们照例打了招呼，一种奇怪的冲动促使我说：‘哦，马尔戈万先生，请原谅，我忘了问您的地址。’我拿到了地址，但直到现在我才知道这地址能有什么用。你主动提出承担你鲁莽行为的后果，这很好，不过请允许我自己去赴这个晚宴。”
 
 ===Original===
 He ate a number of dinners at the same place﻿—more than were good for him, I may add without disparaging their quality; for he fell in love with Miss Margovan, proposed marriage to her and was heartlessly accepted.
@@ -903,31 +903,31 @@ John decided to go with me. In the street he asked if I had observed anything si
 ===Chinese===
 约翰和我在那所房子里度过了那个晚上，以长期经验培养出的坚忍，忍受着因我们相貌相似而自然引起的那些极其微妙的打趣。当那位年轻女士和我独处几分钟时，我直视着她的脸，突然严肃地说：
 
-"马尔戈万小姐，你也有一个替身：上周二下午在联合广场，我看见了她。"
+“马尔戈万小姐，你也有一个替身：上周二下午在联合广场，我看见了她。”
 
 她那双灰色的大眼睛注视了我片刻，但她的目光比我自己的稍微有些不稳，她移开视线，盯在自己的鞋尖上。
 
-"她和我很像吗？"她问道，带着一种我认为有些过头的冷漠。
+“她和我很像吗？”她问道，带着一种我认为有些过头的冷漠。
 
-"非常像，"我说，"我非常欣赏她，并且不愿让她离开我的视线，我承认我跟踪了她，直到——马尔戈万小姐，你确定你明白我的意思吗？"
+“非常像，”我说，“我非常欣赏她，并且不愿让她离开我的视线，我承认我跟踪了她，直到——马尔戈万小姐，你确定你明白我的意思吗？”
 
 她现在脸色苍白，但完全镇定。她再次抬起眼睛看着我，目光毫不动摇。
 
-"你希望我怎么做？"她问道。"你不必害怕说出你的条件。我接受。"
+“你希望我怎么做？”她问道。“你不必害怕说出你的条件。我接受。”
 
 很明显，即使在这短暂的思考时间里，与这个女孩打交道，普通的方法是行不通的，而且普通的要挟也是不必要的。
 
-"马尔戈万小姐，"我说，声音里无疑带着我心中那种同情，"你不可能不是某种可怕强迫的受害者。与其让你陷入新的尴尬，我更愿意帮助你重获自由。"
+“马尔戈万小姐，”我说，声音里无疑带着我心中那种同情，“你不可能不是某种可怕强迫的受害者。与其让你陷入新的尴尬，我更愿意帮助你重获自由。”
 
 她悲伤而绝望地摇摇头，我情绪激动地继续说：
 
-"你的美丽让我心慌。你的坦率和你的苦恼让我放下了防备。如果你能凭良心自由行事，我相信你会做你认为最好的事；如果你不能——唉，上帝保佑我们所有人！你从我这里唯一需要担心的是，我会反对这桩婚事，并且我会尽力在——在其他理由上证明这种反对的正当性。"
+“你的美丽让我心慌。你的坦率和你的苦恼让我放下了防备。如果你能凭良心自由行事，我相信你会做你认为最好的事；如果你不能——唉，上帝保佑我们所有人！你从我这里唯一需要担心的是，我会反对这桩婚事，并且我会尽力在——在其他理由上证明这种反对的正当性。”
 
-这些不是我确切的话，但意思大致如此，我那突如其来、相互冲突的情绪允许我表达出来的就是这些。我起身离开了她，没有再看她一眼，当其他人回到房间时，我尽可能平静地说："我一直在向马尔戈万小姐道晚安；时间比我想象的要晚了。"
+这些不是我确切的话，但意思大致如此，我那突如其来、相互冲突的情绪允许我表达出来的就是这些。我起身离开了她，没有再看她一眼，当其他人回到房间时，我尽可能平静地说：“我一直在向马尔戈万小姐道晚安；时间比我想象的要晚了。”
 
 约翰决定和我一起走。在街上，他问我是否注意到朱莉娅（Julia）的举止有什么异常。
 
-"我觉得她病了，"我回答；"所以我离开了。"没有再说什么。
+“我觉得她病了，”我回答；“所以我离开了。”没有再说什么。
 
 ===Original===
 The next evening I came late to my lodgings. The events of the previous evening had made me nervous and ill; I had tried to cure myself and attain to clear thinking by walking in the open air, but I was oppressed with a horrible presentiment of evil﻿—a presentiment which I could not formulate. It was a chill, foggy night; my clothing and hair were damp and I shook with cold. In my dressing-gown and slippers before a blazing grate of coals I was even more uncomfortable. I no longer shivered but shuddered﻿—there is a difference. The dread of some impending calamity was so strong and dispiriting that I tried to drive it away by inviting a real sorrow﻿—tried to dispel the conception of a terrible future by substituting the memory of a painful past. I recalled the death of my parents and endeavored to fix my mind upon the last sad scenes at their bedsides and their graves. It all seemed vague and unreal, as having occurred ages ago and to another person. Suddenly, striking through my thought and parting it as a tense cord is parted by the stroke of steel﻿—I can think of no other comparison﻿—I heard a sharp cry as of one in mortal agony! The voice was that of my brother and seemed to come from the street outside my window. I sprang to the window and threw it open. A street lamp directly opposite threw a wan and ghastly light upon the wet pavement and the fronts of the houses. A single policeman, with upturned collar, was leaning against a gatepost, quietly smoking a cigar. No one else was in sight. I closed the window and pulled down the shade, seated myself before the fire and tried to fix my mind upon my surroundings. By way of assisting, by performance of some familiar act, I looked at my watch; it marked half-past eleven. Again I heard that awful cry! It seemed in the room﻿—at my side. I was frightened and for some moments had not the power to move. A few minutes later﻿—I have no recollection of the intermediate time﻿—I found myself hurrying along an unfamiliar street as fast as I could walk. I did not know where I was, nor whither I was going, but presently sprang up the steps of a house before which were two or three carriages and in which were moving lights and a subdued confusion of voices. It was the house of Mr. Margovan.
@@ -953,7 +953,7 @@ Somebody found him there, stone-dead. Nothing more is known of him, not even his
 ===Chinese===
 几年后一个月光明媚的夜晚，我正穿过联合广场。时间已晚，广场空无一人。当我来到那个曾目睹那场致命约会的地点时，过去的一些记忆自然地浮现在我的脑海中。带着那种驱使我们沉溺于最痛苦思绪中的难以解释的执拗，我坐在一条长椅上，任由思绪漫游。一个男人走进广场，沿着小路朝我走来。他的双手背在身后，低着头；他似乎什么也没注意。当他走近我所在的阴影时，我认出他就是多年前在那个地点与朱莉娅·马尔戈万会面的男人。但他变得极其可怕——头发灰白，憔悴不堪。放荡和恶习在他的一举一动中显而易见；疾病也同样明显。他的衣衫不整，头发散落在额前，乱蓬蓬的样子既怪异又别具一格。他看起来更适合被约束而不是自由——医院的约束。
 
-我毫无明确目的地上前与他面对面。他抬起头，直视着我的脸。我无法形容他脸上发生的可怕变化；那是一种难以言喻的恐惧——他以为自己与鬼魂面对面。但他是个勇敢的人。"该死的，约翰·史蒂文斯！"他喊道，抬起颤抖的手臂，虚弱地朝我的脸上挥了一拳，然后在我走开时一头栽倒在砾石地上。
+我毫无明确目的地上前与他面对面。他抬起头，直视着我的脸。我无法形容他脸上发生的可怕变化；那是一种难以言喻的恐惧——他以为自己与鬼魂面对面。但他是个勇敢的人。“该死的，约翰·史蒂文斯！”他喊道，抬起颤抖的手臂，虚弱地朝我的脸上挥了一拳，然后在我走开时一头栽倒在砾石地上。
 
 有人发现他死在那里，已经僵硬了。关于他再无人知晓，甚至连他的名字都不知道。知道一个人死了，应该就足够了。
 
@@ -976,7 +976,7 @@ It was said that Jo. had once undertaken to erect a cabin in some remote part of
 This Jo. Dunfer—or, as he was familiarly known in the neighborhood, Whisky Jo.—was a very important personage in those parts. He was apparently about forty years of age, a long, shock-headed fellow, with a corded face, a gnarled arm and a knotty hand like a bunch of prison-keys. He was a hairy man, with a stoop in his walk, like that of one who is about to spring upon something and rend it.
 
 ===Chinese===
-这个乔·邓弗——或者如邻里对他的昵称，"威士忌乔"（Whisky Jo.）——在当地可是个举足轻重的人物。他看上去大约四十岁，高个子，头发蓬乱，脸上皱纹纵横，手臂粗粝，双手关节突出，活像一串牢房钥匙。他毛发浓密，走路时弓着身子，像是随时准备扑向什么东西把它撕碎。
+这个乔·邓弗——或者如邻里对他的昵称，“威士忌乔”（Whisky Jo.）——在当地可是个举足轻重的人物。他看上去大约四十岁，高个子，头发蓬乱，脸上皱纹纵横，手臂粗粝，双手关节突出，活像一串牢房钥匙。他毛发浓密，走路时弓着身子，像是随时准备扑向什么东西把它撕碎。
 
 ===Original===
 Next to the peculiarity to which he owed his local appellation, Mr. Dunfer’s most obvious characteristic was a deep-seated antipathy to the Chinese. I saw him once in a towering rage because one of his herdsmen had permitted a travel-heated Asian to slake his thirst at the horse-trough in front of the saloon end of Jo.’s establishment. I ventured faintly to remonstrate with Jo. for his unchristian spirit, but he merely explained that there was nothing about Chinamen in the New Testament, and strode away to wreak his displeasure upon his dog, which also, I suppose, the inspired scribes had overlooked.
@@ -994,25 +994,25 @@ Some days afterward, finding him sitting alone in his barroom, I cautiously appr
 "You young Easterners," he said, "are a mile-and-a-half too good for this country, and you don't catch on to our play. People who don't know a Chileño from a Kanaka can afford to hang out liberal ideas about Chinese immigration, but a fellow that has to fight for his bone with a lot of mongrel coolies hasn't any time for foolishness."
 
 ===Chinese===
-"你们这些东部来的年轻人，"他说，"比这地方好上一英里半都不止，你们不懂我们的门道。那些分不清智利人和夏威夷人的人，大可以对中国移民高谈阔论什么自由理念，可一个得跟一群杂种苦力抢饭碗的家伙，可没工夫去搞什么蠢事。"
+“你们这些东部来的年轻人，”他说，“比这地方好上一英里半都不止，你们不懂我们的门道。那些分不清智利人和夏威夷人的人，大可以对中国移民高谈阔论什么自由理念，可一个得跟一群杂种苦力抢饭碗的家伙，可没工夫去搞什么蠢事。”
 
 ===Original===
 This long consumer, who had probably never done an honest day's-work in his life, sprung the lid of a Chinese tobacco-box and with thumb and forefinger forked out a wad like a small haycock. Holding this reinforcement within supporting distance he fired away with renewed confidence.
 
 ===Chinese===
-这个瘦长的消耗者——恐怕一辈子也没干过一天正经活儿——"咔"地弹开一个中国烟盒的盖子，用拇指和食指夹出一小团干草垛似的烟丝。把这支援弹药攥在够得着的距离内，他又信心十足地喷射起来。
+这个瘦长的消耗者——恐怕一辈子也没干过一天正经活儿——“咔”地弹开一个中国烟盒的盖子，用拇指和食指夹出一小团干草垛似的烟丝。把这支援弹药攥在够得着的距离内，他又信心十足地喷射起来。
 
 ===Original===
 "They're a flight of devouring locusts, and they're going for everything green in this God blest land, if you want to know."
 
 ===Chinese===
-"他们是一群贪婪的蝗虫，"他说，"他们要把这片上帝保佑的土地上所有绿油油的东西全啃光，你想知道的话。"
+“他们是一群贪婪的蝗虫，”他说，“他们要把这片上帝保佑的土地上所有绿油油的东西全啃光，你想知道的话。”
 
 ===Original===
 "I had one of them on this ranch five years ago, and I'll tell you about it, so that you can see the nub of this whole question. I didn't pan out particularly well those days—drank more whisky than was prescribed for me and didn't seem to care for my duty as a patriotic American citizen; so I took that pagan in, as a kind of cook. But when I got religion over at the Hill and they talked of running me for the Legislature it was given to me to see the light. But what was I to do? If I gave him the go somebody else would take him, and mightn't treat him white. What was I to do? What would any good Christian do, especially one new to the trade and full to the neck with the brotherhood of Man and the fatherhood of God?"
 
 ===Chinese===
-"五年前我雇过一个中国人在这牧场上，我给你讲讲这事，你就能明白整个问题的症结。那些日子我混得不太好——喝的威士忌超了量，好像也不在乎自己作为一个爱国美国公民的义务了；所以我收留了那个异教徒，让他当厨子。但自从我在山那边归了教，他们又张罗着要推我进州议会，我就看清了光。可我该怎么办呢？我要是辞了他，别人会收留他，还不一定好好待他。我该怎么办？任何一个好基督徒——尤其是刚入道、脑子里灌满了'四海之内皆兄弟、天父之下皆子民'的新手——该怎么做？"
+“五年前我雇过一个中国人在这牧场上，我给你讲讲这事，你就能明白整个问题的症结。那些日子我混得不太好——喝的威士忌超了量，好像也不在乎自己作为一个爱国美国公民的义务了；所以我收留了那个异教徒，让他当厨子。但自从我在山那边归了教，他们又张罗着要推我进州议会，我就看清了光。可我该怎么办呢？我要是辞了他，别人会收留他，还不一定好好待他。我该怎么办？任何一个好基督徒——尤其是刚入道、脑子里灌满了‘四海之内皆兄弟、天父之下皆子民’的新手——该怎么做？”
 
 ===Original===
 Jo. paused for a reply, with an expression of unstable satisfaction, as of one who has solved a problem by a distrusted method. Presently he rose and swallowed a glass of whisky from a full bottle on the counter, then resumed his story.
@@ -1024,7 +1024,7 @@ Jo. paused for a reply, with an expression of unstable satisfaction, as of one w
 "Besides, he didn't count for much—didn't know anything and gave himself airs. They all do that. I said him nay, but he muled it through on that line while he lasted; but after turning the other cheek seventy and seven times I doctored the dice so that he didn't last forever. And I'm almighty glad I had the sand to do it."
 
 ===Chinese===
-"再说了，他算不上什么——啥也不懂，还摆架子。他们全都那样。我反对过，可他在世的时候一直我行我素；但在我忍让了七十七次之后，我做了点手脚，让他没能撑到永远。我很庆幸自己有这个胆量干这事。"
+“再说了，他算不上什么——啥也不懂，还摆架子。他们全都那样。我反对过，可他在世的时候一直我行我素；但在我忍让了七十七次之后，我做了点手脚，让他没能撑到永远。我很庆幸自己有这个胆量干这事。”
 
 ===Original===
 Jo.'s gladness, which somehow did not impress me, was duly and ostentatiously celebrated at the bottle.
@@ -1036,7 +1036,7 @@ Jo.'s gladness, which somehow did not impress me, was duly and ostentatiously ce
 "About five years ago I started in to stick up a shack. That was before this one was built, and I put it in another place. I set Ah Wee and a little cuss named Gopher to cutting the timber. Of course I didn't expect Ah Wee to help much, for he had a face like a day in June and big black eyes—I guess maybe they were the damn'dest eyes in this neck o' woods."
 
 ===Chinese===
-"大约五年前，我着手搭一间棚子。那是这座棚子建起来之前，我把它搭在另一个地方。我派阿威（Ah Wee）和一个叫地鼠（Gopher）的小混蛋去砍木料。我当然没指望阿威帮多大忙，因为他长了一张六月晴天似的脸和一双大黑眼睛——我敢说那大概是这方圆一带最要命的眼睛。"
+“大约五年前，我着手搭一间棚子。那是这座棚子建起来之前，我把它搭在另一个地方。我派阿威（Ah Wee）和一个叫地鼠（Gopher）的小混蛋去砍木料。我当然没指望阿威帮多大忙，因为他长了一张六月晴天似的脸和一双大黑眼睛——我敢说那大概是这方圆一带最要命的眼睛。”
 
 ===Original===
 While delivering this trenchant thrust at common sense Mr. Dunfer absently regarded a knothole in the thin board partition separating the bar from the living-room, as if that were one of the eyes whose size and color had incapacitated his servant for good service.
@@ -1048,19 +1048,19 @@ While delivering this trenchant thrust at common sense Mr. Dunfer absently regar
 "Now you Eastern galoots won't believe anything against the yellow devils," he suddenly flamed out with an appearance of earnestness not altogether convincing, "but I tell you that Chink was the perversest scoundrel outside San Francisco. The miserable pigtail Mongolian went to hewing away at the saplings all round the stems, like a worm o' the dust gnawing a radish. I pointed out his error as patiently as I knew how, and showed him how to cut them on two sides, so as to make them fall right; but no sooner would I turn my back on him, like this"—and he turned it on me, amplifying the illustration by taking some more liquor—"than he was at it again. It was just this way: while I looked at him, so"—regarding me rather unsteadily and with evident complexity of vision—"he was all right; but when I looked away, so"—taking a long pull at the bottle—"he defied me. Then I'd gaze at him reproachfully, so, and butter wouldn't have melted in his mouth."
 
 ===Chinese===
-"你们这些东部来的笨蛋不会相信任何对中国佬不利的事，"他突然发作了，带着一种不完全令人信服的诚恳样子，"可我告诉你，那个中国佬是旧金山以西最顽固的无赖。那个可恶的、拖着辫子的蒙古人，就那么围着树干乱砍，像条土虫啃萝卜似的。我尽量耐心地指出他的错误，教他如何在两边下刀，好让树倒向正确方向；可我刚一转身，就像这样"——他转过身去，还喝了一口酒来加强示范——"他又故态复萌了。情况就是这样：我看着他的时候，像这样"——他用一种相当不稳定、明显有些迷离的目光看着我——"他就挺好的；可我一移开目光，像这样"——他从瓶子里大灌了一口——"他就跟我对着干。然后我就会责备地看着他，像这样，他嘴上乖得像含了黄油。"
+“你们这些东部来的笨蛋不会相信任何对中国佬不利的事，”他突然发作了，带着一种不完全令人信服的诚恳样子，“可我告诉你，那个中国佬是旧金山以外最顽固的无赖。那个可恶的、拖着辫子的蒙古人，就那么围着树干乱砍，像条土虫啃萝卜似的。我尽量耐心地指出他的错误，教他如何在两边下刀，好让树倒向正确方向；可我刚一转身，就像这样”——他转过身去，还喝了一口酒来加强示范——“他又故态复萌了。情况就是这样：我看着他的时候，像这样”——他用一种相当不稳定、明显有些迷离的目光看着我——“他就挺好的；可我一移开目光，像这样”——他从瓶子里大灌了一口——“他就跟我对着干。然后我就会责备地看着他，像这样，他嘴上乖得像含了黄油。”
 
 ===Original===
 Doubtless Mr. Dunfer honestly intended the look that he fixed upon me to be merely reproachful, but it was singularly fit to arouse the gravest apprehension in any unarmed person incurring it; and as I had lost all interest in his pointless and interminable narrative, I rose to go. Before I had fairly risen, he had again turned to the counter, and with a barely audible "so," had emptied the bottle at a gulp.
 
 ===Chinese===
-毫无疑问，邓弗先生真心实意地想把投向我的那一瞥表现为单纯的责备，但那眼神却异常适合激起任何手无寸铁的遭遇者心中最深的恐惧；而且我对这无聊冗长的叙述已经兴味索然，便起身告辞。我还没完全站起身，他又转向了柜台，低声嘟囔了一声"就这样"，一口气灌干了整瓶酒。
+毫无疑问，邓弗先生真心实意地想把投向我的那一瞥表现为单纯的责备，但那眼神却异常适合激起任何手无寸铁的遭遇者心中最深的恐惧；而且我对这无聊冗长的叙述已经兴味索然，便起身告辞。我还没完全站起身，他又转向了柜台，低声嘟囔了一声“就这样”，一口气灌干了整瓶酒。
 
 ===Original===
 Heavens! what a yell! It was like a Titan in his last, strong agony. Jo. staggered back after emitting it, as a cannon recoils from its own thunder, and then dropped into his chair, as if he had been "knocked in the head" like a beef—his eyes drawn sidewise toward the wall, with a stare of terror. Looking in the same direction, I saw that the knothole in the wall had indeed become a human eye—a full, black eye, that glared into my own with an entire lack of expression more awful than the most devilish glitter. I think I must have covered my face with my hands to shut out the horrible illusion, if such it was, and Jo.'s little white man-of-all-work coming into the room broke the spell, and I walked out of the house with a sort of dazed fear that delirium tremens might be infectious. My horse was hitched at the watering-trough, and untying him I mounted and gave him his head, too much troubled in mind to note whither he took me.
 
 ===Chinese===
-天哪！那声嚎叫！简直像一个巨人在临终前发出的最后、最强的痛苦呼号。乔发出这声嚎叫后踉跄后退，就像一门大炮被自己的雷声震退，然后跌坐到椅子里，仿佛像宰牛那样被"敲了闷棍"——他的眼睛斜向墙边，带着惊恐的凝视。我朝同一方向望去，发现墙上的节孔确实变成了一只人眼——一只浑圆的黑眼睛，正毫无表情地瞪着我，那种空洞比最邪恶的凶光还要骇人。我想我一定是用手捂住了脸，想挡住那可怕的幻象——如果那真是幻象的话——而乔的白人小杂工走进房间打破了这魔咒，我带着一种恍恍惚惚的恐惧走出屋子，生怕震颤性谵妄会传染。我的马拴在饮水槽边，我解开缰绳跨上马，任由它随意行走，心里纷乱得无暇注意它把我带向何方。
+天哪！那声嚎叫！简直像一个巨人在临终前发出的最后、最强的痛苦呼号。乔发出这声嚎叫后踉跄后退，就像一门大炮被自己的雷声震退，然后跌坐到椅子里，仿佛像宰牛那样被“敲了闷棍”——他的眼睛斜向墙边，带着惊恐的凝视。我朝同一方向望去，发现墙上的节孔确实变成了一只人眼——一只浑圆的黑眼睛，正毫无表情地瞪着我，那种空洞比最邪恶的凶光还要骇人。我想我一定是用手捂住了脸，想挡住那可怕的幻象——如果那真是幻象的话——而乔的白人小杂工走进房间打破了这魔咒，我带着一种恍恍惚惚的恐惧走出屋子，生怕震颤性谵妄会传染。我的马拴在饮水槽边，我解开缰绳跨上马，任由它随意行走，心里纷乱得无暇注意它把我带向何方。
 
 ===Original===
 I did not know what to think of all this, and like every one who does not know what to think I thought a great deal, and to little purpose. The only reflection that seemed at all satisfactory, was, that on the morrow I should be some miles away, with a strong probability of never returning.
@@ -1090,7 +1090,7 @@ The trees among which the path straggled were ordinary, well-behaved plants, a t
 I had not thought of connecting Jo. Dunfer’s drunken narrative with what I now sought, and only when I came into a clear space and stumbled over the level trunks of some small trees did I have the revelation. This was the site of the abandoned "shack." The discovery was verified by noting that some of the rotting stumps were hacked all round, in a most unwoodmanlike way, while others were cut straight across, and the butt ends of the corresponding trunks had the blunt wedge-form given by the axe of a master.
 
 ===Chinese===
-我没想到要把乔·邓弗的醉话和我此刻寻找的东西联系起来，直到我走进一片空地，被几棵小树平躺的树干绊了一下，这才恍然大悟。这里就是那间被遗弃的"棚子"的遗址。这一发现通过观察得到了证实：有些腐烂的树桩被砍得遍体鳞伤，手法完全不像行家所为；另一些则齐齐横断，对应的树干底部呈现出行家斧头劈出的那种钝楔形。
+我没想到要把乔·邓弗的醉话和我此刻寻找的东西联系起来，直到我走进一片空地，被几棵小树平躺的树干绊了一下，这才恍然大悟。这里就是那间被遗弃的“棚子”的遗址。这一发现通过观察得到了证实：有些腐烂的树桩被砍得遍体鳞伤，手法完全不像行家所为；另一些则齐齐横断，对应的树干底部呈现出行家斧头劈出的那种钝楔形。
 
 ===Original===
 The opening among the trees was not more than thirty paces across. At one side was a little knoll—a natural hillock, bare of shrubbery but covered with wild grass, and on this, standing out of the grass, the headstone of a grave!
@@ -1129,8 +1129,7 @@ The grave—a rather short one—was in somewhat better repair than was consiste
 I cannot adequately relate my astonishment at this uncommon inscription! The meagre but sufficient identification of the deceased; the impudent candor of confession; the brutal anathema; the ludicrous change of sex and sentiment—all marked this record as the work of one who must have been at least as much demented as bereaved. I felt that any further disclosure would be a paltry anticlimax, and with an unconscious regard for dramatic effect turned squarely about and walked away. Nor did I return to that part of the county for four years.
 
 ===Chinese===
-我无法充分描述自己对这段不同寻常的铭文的惊愕！死者那贫乏却充分的身份交代；那厚颜无耻的坦白；那野蛮的诅咒；那可笑的性别与情感错乱——这一切都表明这份记录出自一个至少与死者一样疯癫的人之手。我觉得任何进一步的披露都会是微不足道的虎头蛇尾，于是怀着对戏剧效果的无意识考虑，猛地转身离开了。此后四年里，我再也没有回到这个县的那片地方。
-A. B.
+我无法充分描述自己对这段不同寻常的铭文的惊愕！死者那贫乏却充分的身份交代；那厚颜无耻的坦白；那野蛮的诅咒；那可笑的性别与情感错乱——这一切都表明这份记录出自一个疯癫程度至少不亚于悲痛之情的人之手。我觉得任何进一步的披露都会是微不足道的虎头蛇尾，于是怀着对戏剧效果的无意识考虑，猛地转身离开了。此后四年里，我再也没有回到这个县的那片地方。
 
 ## A Jug of Syrup / 一罐糖浆
 
@@ -1138,19 +1137,19 @@ A. B.
 This narrative begins with the death of its hero. Silas Deemer died on the 16th day of July, 1863, and two days later his remains were buried. As he had been personally known to every man, woman and well-grown child in the village, the funeral, as the local newspaper phrased it, "was largely attended." In accordance with a custom of the time and place, the coffin was opened at the graveside and the entire assembly of friends and neighbors filed past, taking a last look at the face of the dead. And then, before the eyes of all, Silas Deemer was put into the ground. Some of the eyes were a trifle dim, but in a general way it may be said that at that interment there was lack of neither observance nor observation; Silas was indubitably dead, and none could have pointed out any ritual delinquency that would have justified him in coming back from the grave. Yet if human testimony is good for anything (and certainly it once put an end to witchcraft in and about Salem) he came back.
 
 ===Chinese===
-这篇故事从主人公的死亡讲起。塞拉斯·迪默（Silas Deemer）于1863年7月16日去世，两天后下葬。由于村里男女老少——连那些已经长成半大的孩子——都认得他，葬礼用当地报纸的话说，"参加者甚众"。按照当时当地的习俗，棺材在墓地旁打开，亲朋邻里依次走过，最后看一眼死者面容。然后，在众目睽睽之下，塞拉斯·迪默被埋入土中。有些眼睛略带湿润，但大体而言，那场葬礼既不缺礼数，也不缺注视；塞拉斯无疑是死了，没有任何仪式上的疏漏可以成为他重返人间的理由。然而，如果人类证词还有什么价值的话（它确实曾一度终结了塞勒姆及其周边的巫术），他确实回来了。
+这篇故事从主人公的死亡讲起。塞拉斯·迪默（Silas Deemer）于1863年7月16日去世，两天后下葬。由于村里男女老少——连那些已经长成半大的孩子——都认得他，葬礼用当地报纸的话说，“参加者甚众”。按照当时当地的习俗，棺材在墓地旁打开，亲朋邻里依次走过，最后看一眼死者面容。然后，在众目睽睽之下，塞拉斯·迪默被埋入土中。有些眼睛略带湿润，但大体而言，那场葬礼既不缺礼数，也不缺注视；塞拉斯无疑是死了，没有任何仪式上的疏漏可以成为他重返人间的理由。然而，如果人类证词还有什么价值的话（它确实曾一度终结了塞勒姆及其周边的巫术），他确实回来了。
 
 ===Original===
 I forgot to state that the death and burial of Silas Deemer occurred in the little village of Hillbrook, where he had lived for thirty-one years. He had been what is known in some parts of the Union (which is admittedly a free country) as a "merchant"; that is to say, he kept a retail shop for the sale of such things as are commonly sold in shops of that character. His honesty had never been questioned, so far as is known, and he was held in high esteem by all. The only thing that could be urged against him by the most censorious was a too close attention to business. It was not urged against him, though many another, who manifested it in no greater degree, was less leniently judged. The business to which Silas was devoted was mostly his own—that, possibly, may have made a difference.
 
 ===Chinese===
-我忘了说明，塞拉斯·迪默的死亡和安葬发生在希尔布鲁克（Hillbrook）小村，他在那里住了三十一年。他曾是某些联邦地区（诚然是个自由之邦）所谓的"商人"；也就是说，他经营一家零售店铺，售卖此类店铺常见的商品。据我们所知，从未有人质疑过他的诚实，所有人都对他十分敬重。即便最挑剔的人，能指责他的也不过是过于专注生意罢了。这一点从未被拿来攻击他，尽管不少表现出同样程度专注的人，受到的评判要严苛得多。塞拉斯所专注的生意大体是他自己的——这，或许就是差别所在。
+我忘了说明，塞拉斯·迪默的死亡和安葬发生在希尔布鲁克（Hillbrook）小村，他在那里住了三十一年。他曾是某些联邦地区（诚然是个自由之邦）所谓的“商人”；也就是说，他经营一家零售店铺，售卖此类店铺常见的商品。据我们所知，从未有人质疑过他的诚实，所有人都对他十分敬重。即便最挑剔的人，能指责他的也不过是过于专注生意罢了。这一点从未被拿来攻击他，尽管不少表现出同样程度专注的人，受到的评判要严苛得多。塞拉斯所专注的生意大体是他自己的——这，或许就是差别所在。
 
 ===Original===
 At the time of Deemer's death nobody could recollect a single day, Sundays excepted, that he had not passed in his "store," since he had opened it more than a quarter-century before. His health having been perfect during all that time, he had been unable to discern any validity in whatever may or might have been urged to lure him astray from his counter and it is related that once when he was summoned to the county seat as a witness in an important law case and did not attend, the lawyer who had the hardihood to move that he be "admonished" was solemnly informed that the Court regarded the proposal with "surprise." Judicial surprise being an emotion that attorneys are not commonly ambitious to arouse, the motion was hastily withdrawn and an agreement with the other side effected as to what Mr. Deemer would have said if he had been there—the other side pushing its advantage to the extreme and making the supposititious testimony distinctly damaging to the interests of its proponents. In brief, it was the general feeling in all that region that Silas Deemer was the one immobile verity of Hillbrook, and that his translation in space would precipitate some dismal public ill or strenuous calamity.
 
 ===Chinese===
-迪默去世时，没有人能想起他有哪一天——除了星期日——不是在"店铺"里度过的，而他开这家店已有四分之一个世纪了。由于这期间他的身体一直很好，他从未看出任何引诱他离开柜台的理由有什么道理。据说有一次，他被传唤到县城担任一起重要法律案件的证人却未出庭，那个胆敢动议对他"予以训诫"的律师被告知，法庭对这一提议感到"惊讶"。司法惊讶可不是律师们通常乐意激起的情绪，于是动议匆匆撤回，转而与对方达成协议，商定迪默先生若在场会说些什么——对方趁机大做文章，将假设证词说得对己方极为不利。总之，整个地区普遍的感觉是，塞拉斯·迪默是希尔布鲁克唯一不动如山的实在之物，而他一旦位移，必将引发某种凄惨的公共灾祸或剧烈的变故。
+迪默去世时，没有人能想起他有哪一天——除了星期日——不是在“店铺”里度过的，而他开这家店已有四分之一个世纪了。由于这期间他的身体一直很好，他从未看出任何引诱他离开柜台的理由有什么道理。据说有一次，他被传唤到县城担任一起重要法律案件的证人却未出庭，那个胆敢动议对他“予以训诫”的律师被告知，法庭对这一提议感到“惊讶”。司法惊讶可不是律师们通常乐意激起的情绪，于是动议匆匆撤回，转而与对方达成协议，商定迪默先生若在场会说些什么——对方趁机大做文章，使这份假设证词明显不利于提议一方的利益。总之，整个地区普遍的感觉是，塞拉斯·迪默是希尔布鲁克唯一不动如山的实在之物，而他一旦位移，必将引发某种凄惨的公共灾祸或剧烈的变故。
 
 ===Original===
 Mrs. Deemer and two grown daughters occupied the upper rooms of the building, but Silas had never been known to sleep elsewhere than on a cot behind the counter of the store. And there, quite by accident, he was found one night, dying, and passed away just before the time for taking down the shutters. Though speechless, he appeared conscious, and it was thought by those who knew him best that if the end had unfortunately been delayed beyond the usual hour for opening the store the effect upon him would have been deplorable.
@@ -1162,7 +1161,7 @@ Mrs. Deemer and two grown daughters occupied the upper rooms of the building, bu
 Such had been Silas Deemer—such the fixity and invariety of his life and habit, that the village humorist (who had once attended college) was moved to bestow upon him the sobriquet of "Old Ibidem," and, in the first issue of the local newspaper after the death, to explain without offence that Silas had taken "a day off." It was more than a day, but from the record it appears that well within a month Mr. Deemer made it plain that he had not the leisure to be dead.
 
 ===Chinese===
-塞拉斯·迪默就是这样一个人——他的生活和习惯如此固定、如此一成不变，以至于村里的幽默家（曾上过大学）灵感一动，送了他一个绰号"老同处"（Old Ibidem），并在死后第一期本地报纸上不带冒犯地解释说，塞拉斯"歇了一天"。这一天确实歇得久了点，但从记录来看，不出一个月，迪默先生就用行动表明他根本没有闲暇去死。
+塞拉斯·迪默就是这样一个人——他的生活和习惯如此固定、如此一成不变，以至于村里的幽默家（曾上过大学）灵感一动，送了他一个绰号“老同处”（Old Ibidem），并在死后第一期本地报纸上不带冒犯地解释说，塞拉斯“歇了一天”。这一天确实歇得久了点，但从记录来看，不出一个月，迪默先生就用行动表明他根本没有闲暇去死。
 
 ===Original===
 One of Hillbrook's most respected citizens was Alvan Creede, a banker. He lived in the finest house in town, kept a carriage and was a most estimable man variously. He knew something of the advantages of travel, too, having been frequently in Boston, and once, it was thought, in New York, though he modestly disclaimed that glittering distinction. The matter is mentioned here merely as a contribution to an understanding of Mr. Creede's worth, for either way it is creditable to him—to his intelligence if he had put himself, even temporarily, into contact with metropolitan culture; to his candor if he had not.
@@ -1183,10 +1182,10 @@ One pleasant summer evening at about the hour of ten Mr. Creede, entering at his
 "There, there, Alvan, please don't swear again," said the lady, interrupting. Hillbrook, by the way, is not the only place in Christendom where a vestigial polytheism forbids the taking in vain of the Evil One's name.
 
 ===Chinese===
-"哎呀！——那该死的，"他说，"罐子跑哪儿去了？"
-"什么罐子，阿尔文？"他妻子问道，语气并不十分关切。
-"一罐枫糖浆——我从店里带回来的，搁在这儿好腾手开门。那该死的——"
-"好了好了，阿尔文，别再说脏话了，"女士打断道。顺便一提，希尔布鲁克可不是基督教世界里唯一一处残留着多神教禁忌、不许人亵渎魔鬼名讳的地方。
+“哎呀！——那该死的，”他说，“罐子跑哪儿去了？”
+“什么罐子，阿尔文？”他妻子问道，语气并不十分关切。
+“一罐枫糖浆——我从店里带回来的，搁在这儿好腾手开门。那该死的——”
+“好了好了，阿尔文，别再说脏话了，”女士打断道。顺便一提，希尔布鲁克可不是基督教世界里唯一一处残留着多神教禁忌、不许人亵渎魔鬼名讳的地方。
 
 ===Original===
 The jug of maple syrup which the easy ways of village life had permitted Hillbrook's foremost citizen to carry home from the store was not there.
@@ -1200,8 +1199,8 @@ The jug of maple syrup which the easy ways of village life had permitted Hillbro
 The sentence remains to this day unfinished. Mr. Creede staggered into the house, entered the parlor and dropped into an armchair, trembling in every limb. He had suddenly remembered that Silas Deemer was three weeks dead.
 
 ===Chinese===
-"你确定吗，阿尔文？"
-"亲爱的，你以为一个人拿着个罐子会不知道吗？我路过迪默的店时买了那罐糖浆。迪默亲自舀的，把罐子借给我，然后我——"
+“你确定吗，阿尔文？”
+“亲爱的，你以为一个人拿着个罐子会不知道吗？我路过迪默的店时买了那罐糖浆。迪默亲自舀的，把罐子借给我，然后我——”
 这句话至今没有说完。克里德先生踉跄着走进屋子，进了客厅，跌坐在扶手椅上，浑身发抖。他忽然想起塞拉斯·迪默已经死了三个星期了。
 
 ===Original===
@@ -1211,14 +1210,14 @@ Mr. Creede's ailment having no obvious relation to the interests of the better l
 
 ===Chinese===
 克里德太太站在丈夫身旁，又惊又忧地看着他。
-"看在上帝份上，"她说，"你怎么了？"
+“看在上帝份上，”她说，“你怎么了？”
 克里德先生的毛病显然与彼岸的利益无甚关联，他似乎不觉得有必要在这种要求下加以解释；他什么也没说——只是呆望着。漫长的沉默中，只有钟声有节奏地滴答作响，比平时似乎慢了一些，仿佛在客气地给他们多一点时间恢复理智。
 
 ===Original===
 "Jane, I have gone mad—that is it." He spoke thickly and hurriedly. "You should have told me; you must have observed my symptoms before they became so pronounced that I have observed them myself. I thought I was passing Deemer's store; it was open and lit up—that is what I thought; of course it is never open now. Silas Deemer stood at his desk behind the counter. My God, Jane, I saw him as distinctly as I see you. Remembering that you had said you wanted some maple syrup, I went in and bought some—that is all—I bought two quarts of maple syrup from Silas Deemer, who is dead and underground, but nevertheless drew that syrup from a cask and handed it to me in a jug. He talked with me, too, rather gravely, I remember, even more so than was his way, but not a word of what he said can I now recall. But I saw him—good Lord, I saw and talked with him—and he is dead! So I thought, but I'm mad, Jane, I'm as crazy as a beetle; and you have kept it from me."
 
 ===Chinese===
-"简，我疯了——就是这样。"他说话含糊而急促。"你本该告诉我的；在症状明显到连我自己都发觉之前，你一定早就注意到了。我以为我在经过迪默的店；它开着灯，亮着——我是这么想的；当然它现在早不开了。塞拉斯·迪默站在柜台后面的写字台后面。天哪，简，我看见他了，清清楚楚，就像看见你一样。想起你说想要些枫糖浆，我就走进去买了——就这些——我从塞拉斯·迪默那儿买了两夸脱枫糖浆，他已经死了、入土了，可他还是从桶里舀出糖浆，用罐子递给我。他还跟我聊了几句，我记得，语气相当严肃，比平时更甚，但他具体说了什么我现在一句也想不起来了。但我看见他了——老天，我看见他了，还跟他说话了——而他已经死了！我也这么想，可我疯了，简，我像甲虫一样疯了；你一直瞒着我。"
+“简，我疯了——就是这样。”他说话含糊而急促。“你本该告诉我的；在症状明显到连我自己都发觉之前，你一定早就注意到了。我以为我在经过迪默的店；它开着灯，亮着——我是这么想的；当然它现在早不开了。塞拉斯·迪默站在柜台后面的写字台旁。天哪，简，我看见他了，清清楚楚，就像看见你一样。想起你说想要些枫糖浆，我就走进去买了——就这些——我从塞拉斯·迪默那儿买了两夸脱枫糖浆，他已经死了、入土了，可他还是从桶里舀出糖浆，用罐子递给我。他还跟我聊了几句，我记得，语气相当严肃，比平时更甚，但他具体说了什么我现在一句也想不起来了。但我看见他了——老天，我看见他了，还跟他说话了——而他已经死了！我也这么想，可我疯了，简，我像甲虫一样疯了；你一直瞒着我。”
 
 ===Original===
 This monologue gave the woman time to collect what faculties she had.
@@ -1226,7 +1225,7 @@ This monologue gave the woman time to collect what faculties she had.
 
 ===Chinese===
 这番独白给了这位女士时间来收拢她残存的几分镇定。
-"阿尔文，"她说，"你没有任何发疯的迹象，相信我。这无疑是一次幻觉——还能是什么呢？那也太可怕了！但你没有疯；你在银行工作太辛苦了。今晚你本不该去参加董事会的；谁都能看出你病了；我就知道会出事的。"
+“阿尔文，”她说，“你没有任何发疯的迹象，相信我。这无疑是一次幻觉——还能是什么呢？那也太可怕了！但你没有疯；你在银行工作太辛苦了。今晚你本不该去参加董事会的；谁都能看出你病了；我就知道会出事的。”
 
 ===Original===
 It may have seemed to him that the prophecy had lagged a bit, awaiting the event, but he said nothing of that, being concerned with his own condition. He was calm now, and could think coherently.
@@ -1238,13 +1237,13 @@ It may have seemed to him that the prophecy had lagged a bit, awaiting the event
 "Doubtless the phenomenon was subjective," he said, with a somewhat ludicrous transition to the slang of science. "Granting the possibility of spiritual apparition and even materialization, yet the apparition and materialization of a half-gallon brown clay jug—a piece of coarse, heavy pottery evolved from nothing—that is hardly thinkable."
 
 ===Chinese===
-"毫无疑问，这现象是主观的，"他说，笨拙地切换到了科学俚语。"即便承认幽灵显现乃至物质化的可能性，但一个半加仑棕色陶罐的显现和物质化——一件粗糙笨重的陶器凭空而生——这几乎无法想象。"
+“毫无疑问，这现象是主观的，”他说，笨拙地切换到了科学俚语。“即便承认幽灵显现乃至物质化的可能性，但一个半加仑棕色陶罐的显现和物质化——一件粗糙笨重的陶器凭空而生——这几乎无法想象。”
 
 ===Original===
 As he finished speaking, a child ran into the room—his little daughter. She was clad in a bedgown. Hastening to her father she threw her arms about his neck, saying: "You naughty papa, you forgot to come in and kiss me. We heard you open the gate and got up and looked out. And, papa dear, Eddy says mayn't he have the little jug when it is empty?"
 
 ===Chinese===
-他话音刚落，一个孩子跑进了房间——是他的小女儿。她穿着睡袍。她急忙扑向父亲，搂住他的脖子说："你这个坏爸爸，忘了进来亲亲我。我们听见你开大门的声音，就起来往外看了。还有，亲爱的爸爸，埃迪说罐子空了以后能不能给他那个小罐子？"
+他话音刚落，一个孩子跑进了房间——是他的小女儿。她穿着睡袍。她急忙扑向父亲，搂住他的脖子说：“你这个坏爸爸，忘了进来亲亲我。我们听见你开大门的声音，就起来往外看了。还有，亲爱的爸爸，埃迪说罐子空了以后能不能给他那个小罐子？”
 
 ===Original===
 As the full import of that revelation imparted itself to Alvan Creede's understanding he visibly shuddered. For the child could not have heard a word of the conversation.
@@ -1256,7 +1255,7 @@ As the full import of that revelation imparted itself to Alvan Creede's understa
 The estate of Silas Deemer being in the hands of an administrator who had thought it best to dispose of the "business" the store had been closed ever since the owner's death, the goods having been removed by another "merchant" who had purchased them en bloc. The rooms above were vacant as well, for the widow and daughters had gone to another town.
 
 ===Chinese===
-塞拉斯·迪默的遗产由一位管理人执掌，他认为最好处理掉这桩"生意"，于是店铺自店主去世后就关了门，货物被另一位"商人"整批买走。楼上的房间也空了，因为遗孀和女儿们已迁往另一个城镇。
+塞拉斯·迪默的遗产由一位管理人执掌，他认为最好处理掉这桩“生意”，于是店铺自店主去世后就关了门，货物被另一位“商人”整批买走。楼上的房间也空了，因为遗孀和女儿们已迁往另一个城镇。
 
 ===Original===
 On the evening immediately after Alvan Creede's adventure (which had somehow "got out") a crowd of men, women and children thronged the sidewalk opposite the store. That the place was haunted by the spirit of the late Silas Deemer was now well known to every resident of Hillbrook, though many affected disbelief. Of these the hardiest, and in a general way the youngest, threw stones against the front of the building, the only part accessible, but carefully missed the unshuttered windows. Incredulity had not grown to malice. A few venturesome souls crossed the street and rattled the door in its frame; struck matches and held them near the window; attempted to view the black interior. Some of the spectators invited attention to their wit by shouting and groaning and challenging the ghost to a footrace.
@@ -1298,7 +1297,7 @@ To the only spectator remaining on the other side of the street—Alvan Creede, 
 In the early morning a curious crowd had gathered about "Deemer's." It was composed partly of those who had run away the night before, but now had the courage of sunshine, partly of honest folk going to their daily toil. The door of the store stood open; the place was vacant, but on the walls, the floor, the furniture, were shreds of clothing and tangles of hair. Hillbrook militant had managed somehow to pull itself out and had gone home to medicine its injuries and swear that it had been all night in bed. On the dusty desk, behind the counter, was the sales-book. The entries in it, in Deemer's handwriting, had ceased on the 16th day of July, the last of his life. There was no record of a later sale to Alvan Creede.
 
 ===Chinese===
-清晨时分，一群好奇的人聚集在"迪默的店"周围。其中一部分是前一晚逃走的人，如今在阳光下恢复了勇气，另一部分是老实本分、照常劳作的乡亲。店铺的门敞开着；里面空无一人，但墙壁上、地板上、家具上到处是撕碎的衣片和散乱的头发。希尔布鲁克的好战之士们总算设法把自己拔了出来，回家疗伤并发誓说自己整夜都睡在床上。柜台后面那张积满灰尘的桌子上放着售货簿。上面用迪默笔迹所做的记录止于7月16日——他生命的最后一天。没有后来卖给阿尔文·克里德的任何记录。
+清晨时分，一群好奇的人聚集在“迪默的店”周围。其中一部分是前一晚逃走的人，如今在阳光下恢复了勇气，另一部分是老实本分、照常劳作的乡亲。店铺的门敞开着；里面空无一人，但墙壁上、地板上、家具上到处是撕碎的衣片和散乱的头发。希尔布鲁克的好战之士们总算设法把自己拔了出来，回家疗伤并发誓说自己整夜都睡在床上。柜台后面那张积满灰尘的桌子上放着售货簿。上面用迪默笔迹所做的记录止于7月16日——他生命的最后一天。没有后来卖给阿尔文·克里德的任何记录。
 
 ===Original===
 That is the entire story—except that men's passions having subsided and reason having resumed its immemorial sway, it was confessed in Hillbrook that, considering the harmless and honorable character of his first commercial transaction under the new conditions, Silas Deemer, deceased, might properly have been suffered to resume business at the old stand without mobbing. In that judgment the local historian from whose unpublished work these facts are compiled had the thoughtfulness to signify his concurrence.
@@ -1396,7 +1395,7 @@ The man could not rightly understand: he thought himself deaf; said so, and hear
 Then he remembered that there are natural phenomena to which someone has given the name "acoustic shadows." If you stand in an acoustic shadow there is one direction from which you will hear nothing. At the battle of Gaines's Mill, one of the fiercest conflicts of the Civil War, with a hundred guns in play, spectators a mile and a half away on the opposite side of the Chickahominy valley heard nothing of what they clearly saw. The bombardment of Port Royal, heard and felt at St. Augustine, a hundred and fifty miles to the south, was inaudible two miles to the north in a still atmosphere. A few days before the surrender at Appomattox a thunderous engagement between the commands of Sheridan and Pickett was unknown to the latter commander, a mile in the rear of his own line.
 
 ===Chinese===
-然后他想起了有些自然现象被人称为"声影（acoustic shadows）"。如果你站在声影区域内，就会有一个方向的声音你完全听不到。在盖恩斯磨坊之战——南北战争最激烈的战役之一——中，百炮齐鸣，一英里半之外切卡霍明尼河谷对岸的观者对自己清晰所见的一切充耳不闻。对皇家港的炮击在南边一百五十英里的圣奥古斯丁都能听到和感受到，在无风的大气中却在北边两英里外听不到任何声音。阿波马托克斯投降前几天，谢里登和皮克特部队之间一场震天动地的交锋，后者——距自己前线一英里之后——竟一无所知。
+然后他想起了有些自然现象被人称为“声影（acoustic shadows）”。如果你站在声影区域内，就会有一个方向的声音你完全听不到。在盖恩斯磨坊之战——南北战争最激烈的战役之一——中，百炮齐鸣，一英里半之外切卡霍明尼河谷对岸的观者对自己清晰所见的一切充耳不闻。对皇家港的炮击在南边一百五十英里的圣奥古斯丁都能听到和感受到，在无风的大气中却在北边两英里外听不到任何声音。阿波马托克斯投降前几天，谢里登和皮克特部队之间一场震天动地的交锋，后者——距自己前线一英里之后——竟一无所知。
 
 ===Original===
 These instances were not known to the man of whom we write, but less striking ones of the same character had not escaped his observation. He was profoundly disquieted, but for another reason than the uncanny silence of that moonlight march.
@@ -1408,7 +1407,7 @@ These instances were not known to the man of whom we write, but less striking on
 "Good Lord!" he said to himself—and again it was as if another had spoken his thought—"if those people are what I take them to be we have lost the battle and they are moving on Nashville!"
 
 ===Chinese===
-"天哪！"他自言自语——又是那种仿佛另一个人说出了他所想的话的感觉——"如果那些人是我以为的那些人，那我们已经战败了，他们正在向纳什维尔进军！"
+“天哪！”他自言自语——又是那种仿佛另一个人说出了他所想的话的感觉——“如果那些人是我以为的那些人，那我们已经战败了，他们正在向纳什维尔进军！”
 
 ===Original===
 Then came a thought of self—an apprehension—a strong sense of personal peril, such as in another we call fear. He stepped quickly into the shadow of a tree. And still the silent battalions moved slowly forward in the haze.
@@ -1426,7 +1425,7 @@ The chill of a sudden breeze upon the back of his neck drew his attention to the
 "I must get away from here," he thought, "or I shall be discovered and taken."
 
 ===Chinese===
-"我必须离开这里，"他想，"否则会被发现和抓走。"
+“我必须离开这里，”他想，“否则会被发现和抓走。”
 
 ===Original===
 He moved out of the shadow, walking rapidly toward the graying east. From the safer seclusion of a clump of cedars he looked back. The entire column had passed out of sight: the straight white road lay bare and desolate in the moonlight!
@@ -1444,7 +1443,7 @@ Puzzled before, he was now inexpressibly astonished. So swift a passing of so sl
 On every side lay cultivated fields showing no sign of war and war's ravages. From the chimneys of the farmhouses thin ascensions of blue smoke signaled preparations for a day's peaceful toil. Having stilled its immemorial allocution to the moon, the watchdog was assisting a negro who, prefixing a team of mules to the plow, was flatting and sharping contentedly at his task. The hero of this tale stared stupidly at the pastoral picture as if he had never seen such a thing in all his life; then he put his hand to his head, passed it through his hair and, withdrawing it, attentively considered the palm—a singular thing to do. Apparently reassured by the act, he walked confidently toward the road.
 
 ===Chinese===
-四周是耕作过的田野，看不到战争及其蹂躏的任何痕迹。农舍的烟囱中升起细细的蓝色烟柱，预示着一天安宁劳作的开始。看门狗已停止了对月亮的古老独白，正在帮助一个黑人，那黑人将一队骡子套在犁前，心满意足地来回犁地。这个故事的主人公呆呆地望着这幅田园景象，仿佛这辈子从未见过似的；然后他把手放在头上，手指穿过头发，抽回来，仔细审视着手掌——一个古怪的举动。这一举动似乎让他恢复了信心，他自信地向大路走去。
+四周是耕作过的田野，看不到战争及其蹂躏的任何痕迹。农舍的烟囱中升起细细的蓝色烟柱，预示着一天安宁劳作的开始。看门狗已停止了对月亮的古老独白，正在帮助一个黑人，那黑人一边将一队骡子套在犁前，一边心满意足地哼着走调的小曲。这个故事的主人公呆呆地望着这幅田园景象，仿佛这辈子从未见过似的；然后他把手放在头上，手指穿过头发，抽回来，仔细审视着手掌——一个古怪的举动。这一举动似乎让他恢复了信心，他自信地向大路走去。
 
 ## A Baby Tramp / 一个小流浪儿
 
@@ -1476,13 +1475,13 @@ And something did, for the next summer was made memorable by the prevalence of a
 Of quite another kind, though equally "out of the common," was the incident of Hetty Parlow's ghost. Hetty Parlow's maiden name had been Brownon, and in Blackburg that meant more than one would think.
 
 ===Chinese===
-还有一件截然不同、却同样"非同寻常"的事，那就是赫蒂·帕洛（Hetty Parlow）的鬼魂事件。赫蒂·帕洛娘家姓布朗农（Brownon），在布莱克堡，这个姓的分量比你想象的要重得多。
+还有一件截然不同、却同样“非同寻常”的事，那就是赫蒂·帕洛（Hetty Parlow）的鬼魂事件。赫蒂·帕洛娘家姓布朗农（Brownon），在布莱克堡，这个姓的分量比你想象的要重得多。
 
 ===Original===
 The Brownons had from time immemorial—from the very earliest of the old colonial days—been the leading family of the town. It was the richest and it was the best, and Blackburg would have shed the last drop of its plebeian blood in defense of the Brownon fair fame. As few of the family's members had ever been known to live permanently away from Blackburg, although most of them were educated elsewhere and nearly all had traveled, there was quite a number of them. The men held most of the public offices, and the women were foremost in all good works. Of these latter, Hetty was most beloved by reason of the sweetness of her disposition, the purity of her character and her singular personal beauty. She married in Boston a young scapegrace named Parlow, and like a good Brownon brought him to Blackburg forthwith and made a man and a town councilman of him. They had a child which they named Joseph and dearly loved, as was then the fashion among parents in all that region. Then they died of the mysterious disorder already mentioned, and at the age of one whole year Joseph set up as an orphan.
 
 ===Chinese===
-布朗农家族自古以来——从殖民时代最初的日子起——就是这个镇上首屈一指的家族。它是最富有的，也是最好的，布莱克堡会为自己平民营血的最后一滴来捍卫布朗农家族的美名。由于这个家族的成员很少有人被知道长期住在布莱克堡之外——尽管他们大多在别处受过教育，几乎所有人都旅行过——所以家族人数相当可观。男人们担任着大部分公职，女人们则在一切善举中名列前茅。在这些女眷中，赫蒂因其性情的甜美、品格的纯洁和非凡的美貌而最受爱戴。她在波士顿嫁给了一个叫帕洛的年轻浪荡子，随即像一个好布朗农家人那样把他带回了布莱克堡，把他培养成了一个男子汉和镇议员。他们有了一个孩子，取名约瑟夫（Joseph），像当时该地区所有父母一样疼爱有加。然后他们都死于前面提到的那场神秘瘟疫，刚满一岁的约瑟夫就此成了孤儿。
+布朗农家族自古以来——从殖民时代最初的日子起——就是这个镇上首屈一指的家族。它是最富有的，也是最好的，布莱克堡情愿流尽平民的最后一滴血，来捍卫布朗农家族的美名。由于这个家族的成员很少有人被知道长期住在布莱克堡之外——尽管他们大多在别处受过教育，几乎所有人都旅行过——所以家族人数相当可观。男人们担任着大部分公职，女人们则在一切善举中名列前茅。在这些女眷中，赫蒂因其性情的甜美、品格的纯洁和非凡的美貌而最受爱戴。她在波士顿嫁给了一个叫帕洛的年轻浪荡子，随即像一个好布朗农家人那样把他带回了布莱克堡，把他培养成了一个男子汉和镇议员。他们有了一个孩子，取名约瑟夫（Joseph），像当时该地区所有父母一样疼爱有加。然后他们都死于前面提到的那场神秘瘟疫，刚满一岁的约瑟夫就此成了孤儿。
 
 ===Original===
 Unfortunately for Joseph the disease which had cut off his parents did not stop at that; it went on and extirpated nearly the whole Brownon contingent and its allies by marriage; and those who fled did not return. The tradition was broken, the Brownon estates passed into alien hands and the only Brownons remaining in that place were underground in Oak Hill Cemetery, where, indeed, was a colony of them powerful enough to resist the encroachment of surrounding tribes and hold the best part of the grounds. But about the ghost:
@@ -1494,7 +1493,7 @@ Unfortunately for Joseph the disease which had cut off his parents did not stop 
 One night, about three years after the death of Hetty Parlow, a number of the young people of Blackburg were passing Oak Hill Cemetery in a wagon—if you have been there you will remember that the road to Greenton runs alongside it on the south. They had been attending a May Day festival at Greenton; and that serves to fix the date. Altogether there may have been a dozen, and a jolly party they were, considering the legacy of gloom left by the town's recent somber experiences. As they passed the cemetery the man driving suddenly reined in his team with an exclamation of surprise. It was sufficiently surprising, no doubt, for just ahead, and almost at the roadside, though inside the cemetery, stood the ghost of Hetty Parlow. There could be no doubt of it, for she had been personally known to every youth and maiden in the party. That established the thing's identity; its character as ghost was signified by all the customary signs—the shroud, the long, undone hair, the "faraway look"—everything. This disquieting apparition was stretching out its arms toward the west, as if in supplication for the evening star, which, certainly, was an alluring object, though obviously out of reach. As they all sat silent (so the story goes) every member of that party of merrymakers—they had merry-made on coffee and lemonade only—distinctly heard that ghost call the name "Joey, Joey!" A moment later nothing was there. Of course one does not have to believe all that.
 
 ===Chinese===
-赫蒂·帕洛死后大约三年的一个夜晚，布莱克堡的一群年轻人赶着一辆马车经过橡树山墓园——如果你去过那里，你会记得去格林顿（Greenton）的路就在墓园南边。他们刚在格林顿参加完一个五月节庆活动；这足以确定日期。算起来大约有十二个人，考虑到镇上近期阴郁经历留下的阴影，他们玩得算是相当开心了。当他们经过墓园时，赶车的人突然勒住缰绳，惊叫了一声。毫无疑问，这够让人吃惊的，因为就在前方，几乎就在路边——虽然在墓园里面——站着赫蒂·帕洛的鬼魂。对此毫无疑问，因为队伍中的每个少男少女都认识她本人。这就确定了它的身份；它的鬼魂特征则由所有常见的标志表明——寿衣、散乱的长发、"恍惚的眼神"——一应俱全。这个令人不安的幽灵正朝西方伸出双臂，仿佛在祈求长庚星，那确实是个诱人的目标，尽管显然够不着。据故事说，当他们全都沉默地坐着时——他们只喝了咖啡和柠檬水就狂欢了——队伍中的每个人清清楚楚地听到那鬼魂呼唤着名字"乔伊！乔伊！"（Joey, Joey!）片刻之后，那里便什么也没有了。当然，你大可不必相信这一切。
+赫蒂·帕洛死后大约三年的一个夜晚，布莱克堡的一群年轻人赶着一辆马车经过橡树山墓园——如果你去过那里，你会记得去格林顿（Greenton）的路就在墓园南边。他们刚在格林顿参加完一个五月节庆活动；这足以确定日期。算起来大约有十二个人，考虑到镇上近期阴郁经历留下的阴影，他们玩得算是相当开心了。当他们经过墓园时，赶车的人突然勒住缰绳，惊叫了一声。毫无疑问，这够让人吃惊的，因为就在前方，几乎就在路边——虽然在墓园里面——站着赫蒂·帕洛的鬼魂。对此毫无疑问，因为队伍中的每个少男少女都认识她本人。这就确定了它的身份；它的鬼魂特征则由所有常见的标志表明——寿衣、散乱的长发、“恍惚的眼神”——一应俱全。这个令人不安的幽灵正朝西方伸出双臂，仿佛在祈求长庚星，那确实是个诱人的目标，尽管显然够不着。据故事说，当他们全都沉默地坐着时——他们只喝了咖啡和柠檬水就狂欢了——队伍中的每个人清清楚楚地听到那鬼魂呼唤着名字“乔伊！乔伊！”（Joey, Joey!）片刻之后，那里便什么也没有了。当然，你大可不必相信这一切。
 
 ===Original===
 Now, at that moment, as was afterward ascertained, Joey was wandering about in the sagebrush on the opposite side of the continent, near Winnemucca, in the State of Nevada. He had been taken to that town by some good persons distantly related to his dead father, and by them adopted and tenderly cared for. But on that evening the poor child had strayed from home and was lost in the desert.
@@ -1512,7 +1511,7 @@ His after history is involved in obscurity and has gaps which conjecture alone c
 Mrs. Darnell, his newest mother, lived in Cleveland, Ohio. But her adopted son did not long remain with her. He was seen one afternoon by a policeman, new to that beat, deliberately toddling away from her house, and being questioned answered that he was "a doin' home." He must have traveled by rail, somehow, for three days later he was in the town of Whiteville, which, as you know, is a long way from Blackburg. His clothing was in pretty fair condition, but he was sinfully dirty. Unable to give any account of himself he was arrested as a vagrant and sentenced to imprisonment in the Infants' Sheltering Home—where he was washed.
 
 ===Chinese===
-他最新的养母达内尔太太（Mrs. Darnell）住在俄亥俄州的克利夫兰（Cleveland, Ohio）。但她的养子没跟她住多久。一天下午，一个刚上任的巡警看到他从容不迫地从小屋门口蹒跚走开，问他去哪里，他回答说"回家"（a doin' home）。他肯定是想办法乘了火车，因为三天后他到了怀特维尔镇（Whiteville），如你所知，那离布莱克堡很远。他的衣服状况还算过得去，但人却脏得不像话。由于无法说清自己的来历，他被当作流浪儿逮捕，判处关进"幼儿收容所"（Infants' Sheltering Home）——在那里他被洗了澡。
+他最新的养母达内尔太太（Mrs. Darnell）住在俄亥俄州的克利夫兰（Cleveland, Ohio）。但她的养子没跟她住多久。一天下午，一个刚上任的巡警看到他从容不迫地从小屋门口蹒跚走开，问他去哪里，他回答说“回家”（a doin' home）。他肯定是想办法乘了火车，因为三天后他到了怀特维尔镇（Whiteville），如你所知，那离布莱克堡很远。他的衣服状况还算过得去，但人却脏得不像话。由于无法说清自己的来历，他被当作流浪儿逮捕，判处关进“幼儿收容所”（Infants' Sheltering Home）——在那里他被洗了澡。
 
 ===Original===
 Jo ran away from the Infants' Sheltering Home at Whiteville—just took to the woods one day, and the Home knew him no more forever.
@@ -1544,7 +1543,7 @@ They found him there the next morning, very wet, very cold, but no longer hungry
 ===Chinese===
 第二天早上，人们在那里发现了他，浑身湿透，冻得发僵，但不再饥饿。他显然是进了墓园大门——或许希望那通向一栋没有狗的房子——然后在黑暗中跌跌撞撞，无疑摔过了许多座坟墓，直到他厌倦了一切，放弃了。小小的尸体侧躺着，一只肮脏的脸颊枕在一只肮脏的手上，另一只手蜷缩在破布堆里取暖，另一只脸颊终于被洗得干干净净、白白嫩嫩，仿佛等待着上帝某位大天使的亲吻。人们注意到——尽管当时没在意，因为尸体还没被认出来——这个小家伙正躺在赫蒂·帕洛的坟墓上。然而，坟墓并没有打开接纳他。这个情形，尽管不带任何不敬，却让人希望事情不是这样安排的。
 
-## The Night-Doings at "Deadman's": A Story That Is Untrue / "死人谷"夜事：一则不真实的故事
+## The Night-Doings at "Deadman's": A Story That Is Untrue / “死人谷”夜事：一则不真实的故事
 
 ===Original===
 It was a singularly sharp night, and clear as the heart of a diamond. Clear nights have a trick of being keen. In darkness you may be cold and not know it; when you see, you suffer. This night was bright enough to bite like a serpent. The moon was moving mysteriously along behind the giant pines crowning the South Mountain, striking a cold sparkle from the crusted snow, and bringing out against the black west the ghostly outlines of the Coast Range, beyond which lay the invisible Pacific. The snow had piled itself, in the open spaces along the bottom of the gulch, into long ridges that seemed to heave, and into hills that appeared to toss and scatter spray. The spray was sunlight, twice reflected: dashed once from the moon, once from the snow.
@@ -1556,7 +1555,7 @@ While putting on its armor against the assaults of the wind, this snow had negle
 ===Chinese===
 那是一个异常凛冽的夜晚，澄澈如钻石之心。晴夜总是带着一股寒意。在黑暗中你可能冻着了还不自知；而一旦看得见，你便切实地受苦。这一夜亮得足以像毒蛇般噬人。月亮正沿着南山顶上巨松的轮廓神秘地穿行，在结了壳的雪地上敲出冰冷的微光，将海岸山脉鬼魅般的轮廓映衬在漆黑的西方天幕上——山脉那边是看不见的太平洋。雪在峡谷底部的开阔地带堆积成长长的垄脊，似乎在起伏涌动，又堆成一座座小丘，仿佛在翻搅抛洒着飞沫。那飞沫是日光，经两次反射：一次从月亮弹来，一次从雪地弹来。
 
-在这片大雪中，废弃矿营的许多棚屋被掩没了——水手大概会说它们"沉了底"——而且雪在不规则的间隔处已经高过了那些曾经支撑一条名叫渡槽（flume）的河流的高大栈桥；因为"flume"当然就是拉丁语的 *flumen*（河流）。大山无法从淘金者手中剥夺的便利之一，便是说拉丁语的特权。他这样说起死去的邻居："他上了渡槽。"这话说得不赖，意思无非是"他的生命已回归生命之泉"。
+在这片大雪中，废弃矿营的许多棚屋被掩没了——水手大概会说它们“沉了底”——而且雪在不规则的间隔处已经高过了那些曾经支撑一条名叫渡槽（flume）的河流的高大栈桥；因为“flume”当然就是拉丁语的 *flumen*（河流）。大山无法从淘金者手中剥夺的便利之一，便是说拉丁语的特权。他这样说起死去的邻居：“他上了渡槽。”这话说得不赖，意思无非是“他的生命已回归生命之泉”。
 
 在披挂铠甲抵御寒风侵袭的过程中，这积雪没有放过任何一处有利地形。被风追逐的雪，与溃退的军队并非全无相似。在开阔地带，它排成列阵和方阵；在能站稳脚跟的地方，它便坚守；在能隐蔽的地方，它就隐蔽起来。你可以看到成排成排的雪蜷缩在一段断壁残垣后面。从山腰间凿出来的那条蜿蜒老路上满是积雪。一队又一队的雪曾试图沿这条线突围，而追兵忽然停止了追击。在冬夜午时，再没有比死人谷（Deadman's Gulch）更荒凉凄惨的地方了。然而海勒姆·比森（Hiram Beeson）先生偏要住在那里，是唯一的居民。
 
@@ -1568,7 +1567,7 @@ As Mr. Beeson sat there, with his ragged elbows on his ragged knees, his lean ja
 There was a sharp rapping at the door. A rap at that time of night and in that weather might have surprised an ordinary mortal who had dwelt two years in the gulch without seeing a human face, and could not fail to know that the country was impassable; but Mr. Beeson did not so much as pull his eyes out of the coals. And even when the door was pushed open he only shrugged a little more closely into himself, as one does who is expecting something that he would rather not see. You may observe this movement in women when, in a mortuary chapel, the coffin is borne up the aisle behind them.
 
 ===Chinese===
-在北山半山腰高处，他的小松木棚屋从唯一的玻璃窗里探出一道细长的光束，看上去活像一只黑色甲虫被一枚崭新的亮图钉钉在山坡上。棚屋里坐着比森先生本人，面对一堆熊熊炉火，凝视着火焰炽热的中心，仿佛这辈子从未见过这般东西。他算不上好看的人。灰白的头发，衣着邋遢邋遢，面容苍白憔悴，眼睛亮得过了头。至于他的年纪，倘若有人试图猜测，或许会说四十七岁，然后又改口说七十四。实际上他才二十八。他消瘦得很——大约是他敢消瘦的极限了，毕竟本特利平地（Bentley's Flat）有个饥肠辘辘的殡葬师，索诺拉（Sonora）又有个新上任且干劲十足的验尸官。贫穷和热忱是上下两块磨石，夹在中间当馅饼可不安全。
+在北山半山腰高处，他的小松木棚屋从唯一的玻璃窗里探出一道细长的光束，看上去活像一只黑色甲虫被一枚崭新的亮图钉钉在山坡上。棚屋里坐着比森先生本人，面对一堆熊熊炉火，凝视着火焰炽热的中心，仿佛这辈子从未见过这般东西。他算不上好看的人。灰白的头发，衣着邋遢破旧，面容苍白憔悴，眼睛亮得过了头。至于他的年纪，倘若有人试图猜测，或许会说四十七岁，然后又改口说七十四。实际上他才二十八。他消瘦得很——大约是他敢消瘦的极限了，毕竟本特利平地（Bentley's Flat）有个饥肠辘辘的殡葬师，索诺拉（Sonora）又有个新上任且干劲十足的验尸官。贫穷和热忱是上下两块磨石，夹在中间当馅饼可不安全。
 
 比森先生坐在那里，瘦骨嶙峋的肘部支在破烂的膝盖上，瘦削的下巴埋在瘦削的双手中，全无要去睡觉的样子，仿佛最轻微的动弹就能让他散了架。然而过去一个小时里，他眨眼的次数不下三次。
 
@@ -1590,15 +1589,15 @@ Mr. Beeson's elegance was not too refined; it had made reasonable concessions to
 ===Chinese===
 然而，当一个裹着毯子大衣的高瘦老头悄无声息地走进屋来，他头上裹着手帕，大半张脸藏在围巾里，戴着绿色护目镜，能看见的皮肤泛着刺眼的白光，一只戴着手套的硬手落在比森先生肩上时——后者竟大为失态，抬起头来，满脸掩不住的惊讶；无论他等的是什么人，显然没料到会碰上这样一位来客。不过，这位不速之客的出现却在比森先生心中按以下次序激起了反应：先是惊讶，继而欣喜，最后是一股深切的好感。他从座位上站起来，将那只疙疙瘩瘩的手从肩上拿下，上下热烈地摇晃着——这热情实在毫无来由；因为那老头的外表毫无吸引之处，倒是很有些令人排斥的。不过，吸引力是太过普遍的属性，连排斥力也概莫能外。世上最吸引人的东西，就是我们本能地用布遮盖住的那张脸。当它变得更加吸引人——令人着迷——我们便在它上面堆上七英尺深的泥土。
 
-"先生，"比森先生松开老人的手，那只手无声地垂落，啪嗒一声搭在老人的大腿上，"今晚真是糟透了。请坐，我非常高兴见到您。"
+“先生，”比森先生松开老人的手，那只手无声地垂落，啪嗒一声搭在老人的大腿上，“今晚真是糟透了。请坐，我非常高兴见到您。”
 
 考虑到种种情况，比森先生说话的腔调透着一种从容的教养，简直令人意想不到。事实上，他的外表和举止之间的反差之大，足以构成矿区最常见的一种社交奇观了。老人朝炉火迈了一步，绿色护目镜后面的眼窝深处闪烁着光芒。比森先生接着说：
 
-"那当然了！"
+“那当然了！”
 
 比森先生的优雅并不十分考究，他对当地的品味做了合理的让步。他停了一会儿，目光从客人裹得严严实实的头部往下移，掠过毯子大衣上那一排发霉的纽扣，落在沾着雪粉的绿色牛皮靴上——雪已开始融化，沿地板淌成细流。他把客人打量了一番，显得很满意。谁会不满意呢？接着他继续说道：
 
-"我能拿出的款待，遗憾得很，与这周围的环境相称；但如果您愿意享用，而不是去本特利平地寻更好的，那我将深感荣幸。"
+“我能拿出的款待，遗憾得很，与这周围的环境相称；但如果您愿意享用，而不是去本特利平地寻更好的，那我将深感荣幸。”
 
 ===Original===
 With a singular refinement of hospitable humility Mr. Beeson spoke as if a sojourn in his warm cabin on such a night, as compared with walking fourteen miles up to the throat in snow with a cutting crust, would be an intolerable hardship. By way of reply, his guest unbuttoned the blanket overcoat. The host laid fresh fuel on the fire, swept the hearth with the tail of a wolf, and added:
@@ -1614,17 +1613,17 @@ The old man nodded emphatically, as intimating not merely that he did, but that 
 "Two years ago," began Mr. Beeson, "I, with two companions, occupied this house; but when the rush to the Flat occurred we left, along with the rest. In ten hours the Gulch was deserted. That evening, however, I discovered I had left behind me a valuable pistol (that is it) and returned for it, passing the night here alone, as I have passed every night since. I must explain that a few days before we left, our Chinese domestic had the misfortune to die while the ground was frozen so hard that it was impossible to dig a grave in the usual way. So, on the day of our hasty departure, we cut through the floor there, and gave him such burial as we could. But before putting him down I had the extremely bad taste to cut off his pigtail and spike it to that beam above his grave, where you may see it at this moment, or, preferably, when warmth has given you leisure for observation."
 
 ===Chinese===
-比森先生以一种独特而谦恭的殷勤说道这番话，仿佛在这样一个夜晚在他温暖的小木屋里待上一晚——比起在没过喉咙、结着硬壳的雪地里跋涉十四英里——竟是一种无法忍受的苦差事。作为回应，客人解开了毯子大衣的纽扣。主人往炉火里添了些新柴，用狼尾巴扫了扫壁炉，又加了一句：
+比森先生以一种独特而谦恭的殷勤说出这番话，仿佛在这样一个夜晚在他温暖的小木屋里待上一晚——比起在没过喉咙、结着硬壳的雪地里跋涉十四英里——竟是一种无法忍受的苦差事。作为回应，客人解开了毯子大衣的纽扣。主人往炉火里添了些新柴，用狼尾巴扫了扫壁炉，又加了一句：
 
-"不过*我*觉得你最好还是赶紧走。"
+“不过*我*觉得你最好还是赶紧走。”
 
 老人在炉火旁坐下，把宽大的鞋底朝向火焰，帽子却没摘。在矿区，摘帽子和脱靴子通常是一起发生的。比森先生没再多说，也坐进了一把原先是桶的椅子，那椅子保留了大部分原来的模样，似乎是专门设计来装他的骨灰的——万一他乐意碎成齑粉的话。沉默了片刻，松林深处某个地方传来郊狼尖利的吠叫声；与此同时，门板在门框里格格作响。这两件事之间除了郊狼厌恶暴风雨、而风正在刮起来之外，并无其他关联；然而不知怎么的，两者之间似乎有种超自然的合谋，比森先生不禁打了个寒颤，隐隐感到恐惧。他很快回过神来，又对客人说道。
 
-"这里有些怪事。我把一切都告诉你，然后如果你决定离开，我希望能陪你走过最险的那一段——直到秃头彼得森（Baldy Peterson）打死本·海克（Ben Hike）的地方——我想你知道那个地方。"
+“这里有些怪事。我把一切都告诉你，然后如果你决定离开，我希望能陪你走过最险的那一段——直到秃头彼得森（Baldy Peterson）打死本·海克（Ben Hike）的地方——我想你知道那个地方。”
 
 老人用力点了点头，表示他不仅知道，而且确实知道。
 
-"两年前，"比森先生开口道，"我和两个同伴住在这间棚屋里；但当平地那边刮起淘金热时，我们跟着其他人一起离开了。不出十个小时，峡谷就空无一人了。不过那天傍晚，我发现落下了一把手枪——就是那一把——便回来取，在这里独自过了一夜，此后每个晚上都是如此。我必须说明，在我们离开前几天，我们家的中国佣人不幸去世了，而地面冻得太硬，无法按通常方式挖坟。所以在我们仓促离开的那天，我们切开了那边的地板，能怎么埋就怎么埋了。但在把他放下去之前，我做了一件极为不得体的事——剪掉了他的辫子，钉在他坟墓上方的那根横梁上，你现在就能看到它，或者最好等暖和了、有闲情时再看。"
+“两年前，”比森先生开口道，“我和两个同伴住在这间棚屋里；但当平地那边刮起淘金热时，我们跟着其他人一起离开了。不出十个小时，峡谷就空无一人了。不过那天傍晚，我发现落下了一把手枪——就是那一把——便回来取，在这里独自过了一夜，此后每个晚上都是如此。我必须说明，在我们离开前几天，我们家的中国佣人不幸去世了，而地面冻得太硬，无法按通常方式挖坟。所以在我们仓促离开的那天，我们切开了那边的地板，能怎么埋就怎么埋了。但在把他放下去之前，我做了一件极为不得体的事——剪掉了他的辫子，钉在他坟墓上方的那根横梁上，你现在就能看到它，或者最好等暖和了、有闲情时再看。”
 
 ===Original===
 "I stated, did I not, that the Chinaman came to his death from natural causes? I had, of course, nothing to do with that, and returned through no irresistible attraction, or morbid fascination, but only because I had forgotten a pistol. This is clear to you, is it not, sir?"
@@ -1650,27 +1649,27 @@ There was another long silence, during which both stared into the fire without t
 Nothing could exceed the sudden ferocity with which he thrust this indignant remonstrance into the ear of his guest. It was as if he had struck him on the side of the head with a steel gauntlet. It was a protest, but it was a challenge. To be mistaken for a coward—to be played for a Modoc: these two expressions are one. Sometimes it is a Chinaman. Do you play me for a Chinaman? is a question frequently addressed to the ear of the suddenly dead.
 
 ===Chinese===
-"我说过，对不对，那个中国人是死于自然原因？我与他的死当然毫无关系，我回来也不是什么不可抗拒的吸引力或病态的迷恋，仅仅是因为落了一把手枪。这一点你明白吧，先生？"
+“我说过，对不对，那个中国人是死于自然原因？我与他的死当然毫无关系，我回来也不是什么不可抗拒的吸引力或病态的迷恋，仅仅是因为落了一把手枪。这一点你明白吧，先生？”
 
 来客庄重地点了点头。他看上去是个寡言少语的人，如果还说话的话。比森先生继续说道：
 
-"按照中国人的信仰，人就像风筝——没有尾巴就上不了天堂。好吧，长话短说——虽然我觉得有义务讲完这个冗长的故事——那天晚上，我独自在这里，想的尽是些别的事，那个中国人回来取他的辫子了。
+“按照中国人的信仰，人就像风筝——没有尾巴就上不了天堂。好吧，长话短说——虽然我觉得有义务讲完这个冗长的故事——那天晚上，我独自在这里，想的尽是些别的事，那个中国人回来取他的辫子了。
 
-"他没拿到。"
+“他没拿到。”
 
 说到这里，比森先生陷入了茫然的沉默。也许是他不习惯说话，此刻感到疲惫了；也许是他唤起了某段记忆，需要全神贯注。风现在已经完全刮开了，山坡上的松树发出异常清晰的歌声。叙述者接着说：
 
-"你说这没什么大不了的，我承认我自己也看不出什么来。
+“你说这没什么大不了的，我承认我自己也看不出什么来。
 
-"可他一直来！"
+“可他一直来！”
 
 又是一阵长长的沉默，两人都一动不动地盯着炉火。然后比森先生几乎激烈地爆发了，目光紧紧盯住他能看见的那张面无表情的听者的脸：
 
-"把辫子给他？先生，在这件事上，我不打算向任何人征求建议。请原谅我"——这时他变得格外有说服力——"我已经冒险把那根辫子钉牢了，也承担起了看守它的沉重义务。所以按您体贴的建议行事是完全不可能的。
+“把辫子给他？先生，在这件事上，我不打算向任何人征求建议。请原谅我”——这时他变得格外有说服力——“我已经冒险把那根辫子钉牢了，也承担起了看守它的沉重义务。所以按您体贴的建议行事是完全不可能的。
 
-"你是不是把我当莫多克人（Modoc）了？"
+“你是不是把我当莫多克人（Modoc）了？”
 
-他把这愤怒的抗议猛地塞进客人的耳朵，那突然的凶狠劲无以复加。仿佛一记钢拳套砸在他太阳穴上。这既是抗议，也是挑战。被错认为懦夫——被当成了莫多克人：这两种说法是一回事。有时候说的则是中国人。"你是不是把我当中国人了？"——这是常常对突然死去的人问出的问题。
+他把这愤怒的抗议猛地塞进客人的耳朵，那突然的凶狠劲无以复加。仿佛一记钢拳套砸在他太阳穴上。这既是抗议，也是挑战。被错认为懦夫——被当成了莫多克人：这两种说法是一回事。有时候说的则是中国人。“你是不是把我当中国人了？”——这是常常对突然死去的人问出的问题。
 
 ===Original===
 Mr. Beeson's buffet produced no effect, and after a moment's pause, during which the wind thundered in the chimney like the sound of clods upon a coffin, he resumed:
@@ -1688,11 +1687,11 @@ In a few moments Mr. Beeson awoke, and seeing that his guest had retired he did 
 ===Chinese===
 比森先生的这番发作没有引起任何反应，沉默了片刻——风在烟囱里轰隆作响，像泥土落在棺材上的声音——他又接着说道：
 
-"不过，正如你说的，这正在把我耗尽。我觉得过去两年的生活是个错误——一个正在自我纠正的错误；你看怎么纠正。坟墓！不；没人来挖。地也冻着。不过你尽管来。你可以在本特利平地说起——不过那也不重要。辫子非常难剪：他们把丝绸编进了辫子里。*哇啊*。"
+“不过，正如你说的，这正在把我耗尽。我觉得过去两年的生活是个错误——一个正在自我纠正的错误；你看怎么纠正。坟墓！不；没人来挖。地也冻着。不过你尽管来。你可以在本特利平地说起——不过那也不重要。辫子非常难剪：他们把丝绸编进了辫子里。*哇啊*。”
 
 比森先生闭着眼睛说话，他开始语无伦次了。最后那个字是一声鼾。过了一会儿，他长吸一口气，费力地睁开眼睛，说了一句话，便沉沉睡去。他说的是：
 
-"他们在偷我的金粉！"
+“他们在偷我的金粉！”
 
 这时，那位到达后一个字也没说过的年迈陌生人从座位上站起身，从容不迫地脱去外衣，穿着法兰绒内衣的样子棱棱角角，活像已故的费斯托拉齐（Festorazzi）小姐——一个爱尔兰女人，身高六英尺，体重仅五十六磅，过去常穿着衬衣向旧金山的市民们展示自己的身段。然后他溜进一个铺位，先按当地的惯例将一把左轮手枪放在伸手可及的地方。这把枪是他从架子上拿的，正是比森先生提到的那把两年前他为它回到峡谷的手枪。
 
@@ -1716,7 +1715,7 @@ Bang!
 
 正是在其中一次间歇中，地板上的活板门开始升起。它缓慢而稳定地上升着，铺位上那位裹得严严实实的老人的头颅也同样缓慢而稳定地抬起，注视着这一切。紧接着，一声震得房屋地基发颤的巨响，活板门被猛地翻了过去，露出的丑陋尖钉朝上，威胁似的指向天花板。比森先生醒了，没有起身，只是用手指揉着眼睛。他浑身发抖，牙齿咯咯作响。他的客人此刻单肘撑着身子，戴着那副像灯一样发光的护目镜注视着眼前的一切。
 
-突然，一阵呼啸的狂风从烟囱里猛灌下来，灰烬和烟雾四散飞扬，一时间什么都看不见了。当炉火再次照亮房间时，只见一个皮肤黝黑的小个子男人小心翼翼地坐在壁炉边凳子的边缘，他容貌讨人喜欢，衣着品味无可挑剔，正以友好迷人的微笑朝老人点头致意。"显然来自旧金山，"比森先生想道。他已从惊吓中稍稍恢复过来，正摸索着试图理清今晚发生的事。
+突然，一阵呼啸的狂风从烟囱里猛灌下来，灰烬和烟雾四散飞扬，一时间什么都看不见了。当炉火再次照亮房间时，只见一个皮肤黝黑的小个子男人小心翼翼地坐在壁炉边凳子的边缘，他容貌讨人喜欢，衣着品味无可挑剔，正以友好迷人的微笑朝老人点头致意。“显然来自旧金山，”比森先生想道。他已从惊吓中稍稍恢复过来，正摸索着试图理清今晚发生的事。
 
 但此时又一位演员登场了。从地板中央那个黑洞里，探出了那个死去中国人的脑袋，他玻璃般的眼睛在狭长的眼缝中向上翻着，死死盯着上方悬垂的辫子，流露出难以言表的渴望。比森先生呻吟了一声，再次把双手捂在脸上。一股淡淡的鸦片气味弥漫开来。那个幽灵——只穿着一件蓝色的丝绵短袍，但沾满了坟土——像被一根微弱的弹簧推着似的缓缓升起。当它的膝盖与地板齐平时，它突然以一种无声的、火焰般的向上猛扑，双手抓住辫子，将身体拉上去，用可怕的黄色牙齿咬住了辫梢。它似乎陷入了疯狂，面目狰狞地扭曲着，左右剧烈地摇摆挣扎，试图将属于它的东西从横梁上解下来，却没有发出任何声音。那就像一具靠电池人工驱动痉挛的尸体。它那超乎常人的活力与它的死寂之间的反差，简直令人毛骨悚然！
 
@@ -1750,7 +1749,7 @@ I remembered Dampier as a handsome, strong young fellow of scholarly tastes, wit
 
 ===Chinese===
 多年前，我从香港启程前往纽约，途经旧金山时逗留了一周。距我上次来到这座城市已过去很久，其间我在东方的事业蒸蒸日上，远超我的期望；如今我颇有资财，足以重游故国，与那些依然健在、并以旧日情谊记挂我的青年时代故友叙叙旧谊。其中我最盼望见到的，当属莫恩·丹皮尔（Mohun Dampier），一位昔日同窗。我们曾断断续续通过信，但那种通信方式——男人们的通信嘛——早已中断。你或许注意过，人们不愿写一封纯属社交应酬的信，其意愿与写信人同收信人之间的距离平方成反比。这是条定律。
-在我记忆中，丹皮尔是个英俊、强壮的年轻人，有学者气质，厌恶工作，对世人在意的许多事物——包括财富——都明显漠不关心。不过，他继承的家产足以使他远离匮乏之忧。他的家族是本国最古老、最高贵的门第之一，在我看来，家族以此为荣：从未有人涉足商贸或政治，也从未遭受任何类型的特殊荣辱。丹皮尔略带多愁善感，性格中有一种奇特的迷信倾向，驱使他研究各类玄秘学说。不过，他健全的心智保护着他，使他免于陷入荒诞危险的信仰。他大胆闯入虚幻之境，同时又未曾放弃在我们称为"确信"的那片半勘测绘地区域中的居所。
+在我记忆中，丹皮尔是个英俊、强壮的年轻人，有学者气质，厌恶工作，对世人在意的许多事物——包括财富——都明显漠不关心。不过，他继承的家产足以使他远离匮乏之忧。他的家族是本国最古老、最高贵的门第之一，在我看来，家族以此为荣：从未有人涉足商贸或政治，也从未遭受任何类型的特殊荣辱。丹皮尔略带多愁善感，性格中有一种奇特的迷信倾向，驱使他研究各类玄秘学说。不过，他健全的心智保护着他，使他免于陷入荒诞危险的信仰。他大胆闯入虚幻之境，同时又未曾放弃在我们称为“确信”的那片半勘测绘地区域中的居所。
 
 ===Original===
 The night of my visit to him was stormy. The Californian winter was on, and the incessant rain plashed in the deserted streets, or, lifted by irregular gusts of wind, was hurled against the houses with incredible fury. With no small difficulty my cabman found the right place, away out toward the ocean beach, in a sparsely populated suburb. The dwelling, a rather ugly one, apparently, stood in the center of its grounds, which as nearly as I could make out in the gloom were destitute of either flowers or grass. Three or four trees, writhing and moaning in the torment of the tempest, appeared to be trying to escape from their dismal environment and take the chance of finding a better one out at sea. The house was a two-story brick structure with a tower, a story higher, at one corner. In a window of that was the only visible light. Something in the appearance of the place made me shudder, a performance that may have been assisted by a rill of rainwater down my back as I scuttled to cover in the doorway.
@@ -1758,7 +1757,7 @@ In answer to my note apprising him of my wish to call, Dampier had written, "Don
 
 ===Chinese===
 我拜访他的那个夜晚狂风暴雨。加利福尼亚的冬季降临了，绵绵不绝的雨水在空寂的街道上哗哗作响，或被阵阵狂风卷起，以惊人的猛烈势头砸向房屋。我的马车夫费了好大劲才找到那处住所，它远在海边，位于一个居民稀少的郊区。那宅子看起来相当难看，坐落在庭院中央，在昏暗的光线中，我几乎看不出那里有花或草。三四棵树在风暴的肆虐下扭曲呻吟，仿佛正试图逃离这片阴沉的环境，到海上去碰碰运气。那房子是一幢两层砖楼，一角有一座比楼高出一层的塔楼。塔楼的一扇窗里透出唯一的灯光。这地方的景象让我打了个寒颤，而这寒颤很可能还有一股雨水顺着我的脊背淌下、而我急匆匆逃进门廊躲雨的功劳。
-丹皮尔收到我告知拜访意愿的便条后回信说："别按门铃——直接推门上来。"我照做了。楼梯顶端第二段的楼梯口有一盏煤气灯，光线昏暗。我总算没出事地上了楼，穿过一扇敞开的门，进入了塔楼里那间亮着灯的方形房间。丹皮尔穿着睡袍和拖鞋迎上前来，给了我想要的问候；如果说我曾以为在前门口得到这样的迎接更为得体的话，那么第一眼看到他时，我对他的待客之道的任何不快便烟消云散了。
+丹皮尔收到我告知拜访意愿的便条后回信说：“别按门铃——直接推门上来。”我照做了。楼梯顶端第二段的楼梯口有一盏煤气灯，光线昏暗。我总算没出事地上了楼，穿过一扇敞开的门，进入了塔楼里那间亮着灯的方形房间。丹皮尔穿着睡袍和拖鞋迎上前来，给了我想要的问候；如果说我曾以为在前门口得到这样的迎接更为得体的话，那么第一眼看到他时，我对他的待客之道的任何不快便烟消云散了。
 
 ===Original===
 He was not the same. Hardly past middle age, he had gone gray and had acquired a pronounced stoop. His figure was thin and angular, his face deeply lined, his complexion dead-white, without a touch of color. His eyes, unnaturally large, glowd with a fire that was almost uncanny.
@@ -1769,9 +1768,9 @@ The smile faded as he spoke, and as he concluded he was looking into my eyes wit
 
 ===Chinese===
 他已判若两人。年仅中年，头发已灰白，背部明显佝偻。他的身形瘦削而棱角分明，脸上皱纹深刻，肤色苍白如死，毫无血色。他的眼睛大得异乎寻常，闪烁着一种近乎诡异的火焰。
-他请我坐下，递上一支雪茄，以严肃而诚恳的态度表达了与我相见的喜悦。我们聊了些无关紧要的事，但我始终被一种忧郁的情绪笼罩，为他身上巨大的变化而感伤。他一定察觉到了，因为他突然露出还算灿烂的微笑说道："你对我失望了——*non sum qualis eram*（我不再是当年的模样了）。"
-我一时不知如何作答，只勉强说道："这个嘛，说实话，我也不知道：你的拉丁语倒是没变。"
-他又高兴起来。"不，"他说，"拉丁语既已亡故，倒越发适用了。但请耐心等待：我去的地方或许有更好的语言。你想让我用那种语言捎句话吗？"
+他请我坐下，递上一支雪茄，以严肃而诚恳的态度表达了与我相见的喜悦。我们聊了些无关紧要的事，但我始终被一种忧郁的情绪笼罩，为他身上巨大的变化而感伤。他一定察觉到了，因为他突然露出还算灿烂的微笑说道：“你对我失望了——*non sum qualis eram*（我不再是当年的模样了）。”
+我一时不知如何作答，只勉强说道：“这个嘛，说实话，我也不知道：你的拉丁语倒是没变。”
+他又高兴起来。“不，”他说，“拉丁语既已亡故，倒越发适用了。但请耐心等待：我去的地方或许有更好的语言。你想让我用那种语言捎句话吗？”
 说话间微笑褪去，说完时他凝视我的双眼，那神情令我难过。但我不愿屈服于他的情绪，也不愿让他看出他对死亡的预感对我影响有多深。
 
 ===Original===
@@ -1779,7 +1778,7 @@ The smile faded as he spoke, and as he concluded he was looking into my eyes wit
 He made no reply, and I too was silent, for the talk had taken a dispiriting turn, yet I knew not how to give it a more agreeable character. Suddenly, in a pause of the storm, when the dead silence was almost startling by contrast with the previous uproar, I heard a gentle tapping, which appeared to come from the wall behind my chair. The sound was such as might have been made by a human hand, not as upon a door by one asking admittance, but rather, I thought, as an agreed signal, an assurance of someone's presence in an adjoining room; most of us, I fancy, have had more experience of such communications than we should care to relate. I glanced at Dampier. If possibly there was something of amusement in the look he did not observe it. He appeared to have forgotten my presence, and was staring at the wall behind me with an expression in his eyes that I am unable to name, although my memory of it is as vivid today as was my sense of it then. The situation was embarrassing; I rose to take my leave. At this he seemed to recover himself.
 
 ===Chinese===
-"我猜想，"我说，"人类语言还需要很久才会不再满足我们的需求；而到那时，这种需求及其服务的可能性也将消亡。"
+“我猜想，”我说，“人类语言还需要很久才会不再满足我们的需求；而到那时，这种需求及其服务的可能性也将消亡。”
 他没有回应，我也沉默了，因为话题已转向令人沮丧的方向，而我不知如何使它变得愉快些。突然，在暴风雨暂停的间隙，死寂与之前的喧嚣形成如此强烈的反差，几乎令人惊骇。这时我听到一阵轻柔的敲击声，似乎来自我椅子后面的墙壁。那声音听起来像是人手敲出的——不像有人敲门求入，我倒觉得像是约定好的暗号，确认隔壁房间里有人的存在；我想，我们大多数人都经历过这种交流，其频繁程度恐怕超出我们愿意坦白的程度。我瞥了一眼丹皮尔。他眼中或许有一丝笑意，但并未察觉到我的目光。他似乎忘了我的存在，正死死盯着我身后那面墙，眼神里的表情我无法形容，尽管今日我对那一幕的记忆仍如当时一样清晰。场面尴尬至极；我起身告辞。这时他仿佛回过神来。
 
 ===Original===
@@ -1792,11 +1791,11 @@ Dampier closed the window and signing me to my seat resumed his own.
 The incident was not in itself particularly mysterious; any one of a dozen explanations was possible (though none has occurred to me), yet it impressed me strangely, the more, perhaps, from my friend's effort to reassure me, which seemed to dignify it with a certain significance and importance. He had proved that no one was there, but in that fact lay all the interest; and he proffered no explanation. His silence was irritating and made me resentful.
 
 ===Chinese===
-"请坐，"他说，"没什么——那里没人。"
+“请坐，”他说，“没什么——那里没人。”
 但敲击声再次响起，轻柔、缓慢而执着，和之前一样。
-"请原谅，"我说，"时间不早了。我明天再来拜访可以吗？"
-他笑了笑——我觉得有点机械。"你真体贴，"他说，"但完全没必要。真的，这是塔楼里唯一的房间，里面没有人。至少——"他没说完这句话，站起身打开一扇窗户，那是墙上唯一一个似乎传来声音的开口。"你看。"
-我不知该做什么，便跟着他走到窗边向外望去。远处一盏街灯透过又变得倾盆而下的雨幕发出微弱的光亮，足以让人看清"那里确实没人"。实际上，那里只有塔楼光秃秃的墙壁。
+“请原谅，”我说，“时间不早了。我明天再来拜访可以吗？”
+他笑了笑——我觉得有点机械。“你真体贴，”他说，“但完全没必要。真的，这是塔楼里唯一的房间，里面没有人。至少——”他没说完这句话，站起身打开一扇窗户，那是墙上唯一一个似乎传来声音的开口。“你看。”
+我不知该做什么，便跟着他走到窗边向外望去。远处一盏街灯透过又变得倾盆而下的雨幕发出微弱的光亮，足以让人看清“那里确实没人”。实际上，那里只有塔楼光秃秃的墙壁。
 丹皮尔关上窗户，示意我坐下，自己也坐了回去。
 这件事本身并不特别神秘；十几种解释中的任何一种都成立（尽管我一种也想不出来），但它给我留下了奇异的印象，或许更因我朋友努力宽慰我的样子，似乎赋予了此事某种庄重的意义和重要性。他已证明那里没人，但恰恰是这个事实包含了一切意味；而他没有给出任何解释。他的沉默令人恼火，让我心生怨怼。
 
@@ -1806,8 +1805,8 @@ It was not a very civil speech, but he manifested no feeling about it. "Kindly r
 The rain was now falling more steadily, with a low, monotonous susurration, interrupted at long intervals by the sudden slashing of the boughs of the trees as the wind rose and failed. The night was well advanced, but both sympathy and curiosity held me a willing listener to my friend's monologue, which I did not interrupt by a single word from beginning to end.
 
 ===Chinese===
-"我亲爱的朋友，"我说道，语气中恐怕带着几分讽刺，"我无意质疑你收容多少幽灵的权利，只要它们合你的口味、符合你对伴侣的期望；那不关我的事。但我不过是个普通尘世中人，我发觉幽灵无助于我的安宁与舒适。我要回旅馆去了，那里的同住客还都是血肉之躯。"
-这话不太客气，但他并未流露出什么情绪。"请留下，"他说，"我很感激你今晚在这里。你刚才听到的声音，我相信我自己已听过两次。现在我*确信*那不是幻觉。这对我意义重大——远超你的想象。请换一支新雪茄，拿出足够的耐心，让我把故事讲完。"
+“我亲爱的朋友，”我说道，语气中恐怕带着几分讽刺，“我无意质疑你收容多少幽灵的权利，只要它们合你的口味、符合你对伴侣的期望；那不关我的事。但我不过是个普通尘世中人，我发觉幽灵无助于我的安宁与舒适。我要回旅馆去了，那里的同住客还都是血肉之躯。”
+这话不太客气，但他并未流露出什么情绪。“请留下，”他说，“我很感激你今晚在这里。你刚才听到的声音，我相信我自己已听过两次。现在我*确信*那不是幻觉。这对我意义重大——远超你的想象。请换一支新雪茄，拿出足够的耐心，让我把故事讲完。”
 雨势此刻更加稳定，伴随着低沉单调的淅沥声，间或被风起风落时树枝猛烈抽打的声响打断。夜已深沉，但同情与好奇心使我很乐意做朋友独白的听众，从头至尾我未用一个字打断。
 
 ===Original===
@@ -1815,8 +1814,8 @@ The rain was now falling more steadily, with a low, monotonous susurration, inte
 "One morning as I was leaving my lodging I observed a young girl entering the adjoining garden on the left. It was a warm day in June, and she was lightly gowned in white. From her shoulders hung a broad straw hat profusely decorated with flowers and wonderfully beribboned in the fashion of the time. My attention was not long held by the exquisite simplicity of her costume, for no one could look at her face and think of anything earthly. Do not fear; I shall not profane it by description; it was beautiful exceedingly. All that I had ever seen or dreamed of loveliness was in that matchless living picture by the hand of the Divine Artist. So deeply did it move me that, without a thought of the impropriety of the act, I unconsciously bared my head, as a devout Catholic or well-bred Protestant uncovers before an image of the Blessed Virgin. The maiden showed no displeasure; she merely turned her glorious dark eyes upon me with a look that made me catch my breath, and without other recognition of my act passed into the house. For a moment I stood motionless, hat in hand, painfully conscious of my rudeness, yet so dominated by the emotion inspired by that vision of incomparable beauty that my repentance was less poignant than it should have been. Then I went my way, leaving my heart behind. In the natural course of things I should probably have remained away until nightfall, but by the middle of the afternoon I was back in the little garden, affecting an interest in the few foolish flowers that I had never before observed. My hope was vain; she did not appear.
 
 ===Chinese===
-"十年前，"他说，"我住在镇子另一头一排一模一样的房屋中某户的底层公寓，那地方就是我们称为林孔山（Rincon Hill）的地方。这里曾是旧金山最好的街区，但已陷入荒废与衰败，部分原因是其住宅建筑的原始风格不再符合我们富裕市民日益成熟的品味，部分原因是某些公共建设将其毁坏殆尽。我住的那排房屋离街道有一段距离，每户有一个微型花园，以低矮的铁栅栏与邻家相隔，一条黄杨木镶边的砾石小路从大门到正门，分毫不差地将花园一分为二。
-"一天早晨我正要出门，看见一个年轻姑娘走进了左边紧邻的花园。那是六月里一个暖和的日子，她身着一袭素白的轻薄衣裙。宽边草帽从她肩上垂下，帽上缀满鲜花，还系着当时流行的精美丝带。我并未久注于她衣饰的简约雅致，因为谁要是看了她的脸，便不会去想任何尘世之物。不必担心；我不会用文字亵渎她；她美得无以复加。我所有见过或梦想过的可爱，都凝聚在那幅由神圣艺术家之手绘就的无与伦比的鲜活画作中。这景象如此深地触动了我，以至于我不假思索——未顾及此举的不妥——像虔诚的天主教徒或教养良好的新教徒在圣母像前脱帽一样，下意识地摘下了帽子。那少女并不恼怒；她只是用那双明亮的黑眸看了我一眼，那目光让我屏住了呼吸，随后未对我的举动作任何表示，便走进了房子。有那么一会儿我呆立着，手里拿着帽子，为自己的无礼感到难堪，然而被那无与伦比的美貌所激发的情感如此强烈，我的悔恨并不像本该有的那样深切。然后我走了，心却落在了那里。按常理我大概会一直待到天黑，但下午刚过一半，我就回到了小花园里，装作对几朵我以前从未注意过的傻乎乎的花很感兴趣。我的期望落空了；她没有出现。
+“十年前，”他说，“我住在镇子另一头一排一模一样的房屋中某户的底层公寓，那地方就是我们称为林孔山（Rincon Hill）的地方。这里曾是旧金山最好的街区，但已陷入荒废与衰败，部分原因是其住宅建筑的原始风格不再符合我们富裕市民日益成熟的品味，部分原因是某些公共建设将其毁坏殆尽。我住的那排房屋离街道有一段距离，每户有一个微型花园，以低矮的铁栅栏与邻家相隔，一条黄杨木镶边的砾石小路从大门到正门，分毫不差地将花园一分为二。
+“一天早晨我正要出门，看见一个年轻姑娘走进了左边紧邻的花园。那是六月里一个暖和的日子，她身着一袭素白的轻薄衣裙。宽边草帽从她肩上垂下，帽上缀满鲜花，还系着当时流行的精美丝带。我并未久注于她衣饰的简约雅致，因为谁要是看了她的脸，便不会去想任何尘世之物。不必担心；我不会用文字亵渎她；她美得无以复加。我所有见过或梦想过的可爱，都凝聚在那幅由神圣艺术家之手绘就的无与伦比的鲜活画作中。这景象如此深地触动了我，以至于我不假思索——未顾及此举的不妥——像虔诚的天主教徒或教养良好的新教徒在圣母像前脱帽一样，下意识地摘下了帽子。那少女并不恼怒；她只是用那双明亮的黑眸看了我一眼，那目光让我屏住了呼吸，随后未对我的举动作任何表示，便走进了房子。有那么一会儿我呆立着，手里拿着帽子，为自己的无礼感到难堪，然而被那无与伦比的美貌所激发的情感如此强烈，我的悔恨并不像本该有的那样深切。然后我走了，心却落在了那里。按常理我大概会一直待到天黑，但下午刚过一半，我就回到了小花园里，装作对几朵我以前从未注意过的傻乎乎的花很感兴趣。我的期望落空了；她没有出现。
 
 ===Original===
 "To a night of unrest succeeded a day of expectation and disappointment, but on the day after, as I wandered aimlessly about the neighborhood, I met her. Of course I did not repeat my folly of uncovering, nor venture by even so much as too long a look to manifest an interest in her; yet my heart was beating audibly. I trembled and consciously colored as she turned her big black eyes upon me with a look of obvious recognition entirely devoid of boldness or coquetry."
@@ -1824,9 +1823,9 @@ The rain was now falling more steadily, with a low, monotonous susurration, inte
 "I was what some foolish persons are pleased to call, and others, more foolish, are pleased to be called—an aristocrat; and despite her beauty, her charms and graces, the girl was not of my class. I had learned her name—which it is needless to speak—and something of her family. She was an orphan, a dependent niece of the impossible elderly fat woman in whose lodging-house she lived. My income was small and I lacked the talent for marrying; it is perhaps a gift. An alliance with that family would condemn me to its manner of life, part me from my books and studies, and in a social sense reduce me to the ranks. It is easy to deprecate such considerations as these and I have not retained myself for the defense. Let judgment be entered against me, but in strict justice all my ancestors for generations should be made co-defendants and I be permitted to plead in mitigation of punishment the imperious mandate of heredity. To a mésalliance of that kind every globule of my ancestral blood spoke in opposition. In brief, my tastes, habits, instinct, with whatever of reason my love had left me—all fought against it. Moreover, I was an irreclaimable sentimentalist, and found a subtle charm in an impersonal and spiritual relation which acquaintance might vulgarize and marriage would certainly dispel. No woman, I argued, is what this lovely creature seems. Love is a delicious dream; why should I bring about my own awakening?
 
 ===Chinese===
-经过一夜的不安，紧接着是满心期待与失望的一天，但到了第三天，我在附近漫无目的地闲逛时遇见了她。我当然没有重蹈脱帽致意的覆辙，甚至不敢用过多的目光流露出对她的兴趣；然而我的心却跳得震耳欲聋。当她将那双乌黑的大眼睛转向我，带着显而易见的认出我却没有丝毫大胆或卖弄的神情时，我浑身颤抖，脸也不由自主地红了。
-"我不想用细节烦你；此后我多次遇见那少女，但从未对她说过一句话，也未试图吸引她的注意。我也未采取任何行动去结识她。或许我的这种克制——需要付出极其巨大的自我牺牲——你未必能完全理解。我确实深深地坠入了爱河，但谁能克服自己的思维习惯，或重塑自己的性格呢？"
-"我属于那种某些愚人乐于称为——另一些更愚的人乐于被称为——贵族的人；尽管她美丽动人、魅力十足、仪态万方，但那姑娘与我并非同一阶层。我得知了她的名字——此时尚无须说出——以及她的一些家庭情况。她是个孤儿，寄居在那位令人不堪忍受的胖老妇人的出租屋中，是她的一个寄人篱下的侄女。我收入微薄，又缺乏成婚的才能——这或许也是一种天赋。与那个家庭联姻将迫使我接受他们的生活方式，使我疏离书籍与学业，在社会意义上令我沦入下层。轻率地否定此类考量固然容易，但我无意为自己辩护。就让判决不利于我吧；但严格说来，我历代祖先都应被列为共同被告，并允许我以遗传的专横律令作为减轻惩罚的申辩。对于那样一门门不当户不对的亲事，我血脉中的每一滴祖传之血都强烈反对。简言之，我的趣味、习惯、本能，以及爱情残存的一丝理性——所有这些都与之对抗。此外，我是个无可救药的多情之人，在一种非个人化、精神性的关系中发现了一种微妙的魅力，而相识会将其庸俗化，婚姻则必然将其消散。我断言，没有哪个女人真的像这个可爱的人儿所呈现的那样。爱情是美妙的梦；我何必亲手唤醒自己？
+“经过一夜的不安，紧接着是满心期待与失望的一天，但到了第三天，我在附近漫无目的地闲逛时遇见了她。我当然没有重蹈脱帽致意的覆辙，甚至不敢用过多的目光流露出对她的兴趣；然而我的心却跳得震耳欲聋。当她将那双乌黑的大眼睛转向我，带着显而易见的认出我却没有丝毫大胆或卖弄的神情时，我浑身颤抖，脸也不由自主地红了。
+“我不想用细节烦你；此后我多次遇见那少女，但从未对她说过一句话，也未试图吸引她的注意。我也未采取任何行动去结识她。或许我的这种克制——需要付出极其巨大的自我牺牲——你未必能完全理解。我确实深深地坠入了爱河，但谁能克服自己的思维习惯，或重塑自己的性格呢？”
+“我属于那种某些愚人乐于称为——另一些更愚的人乐于被称为——贵族的人；尽管她美丽动人、魅力十足、仪态万方，但那姑娘与我并非同一阶层。我得知了她的名字——此时尚无须说出——以及她的一些家庭情况。她是个孤儿，寄居在那位令人不堪忍受的胖老妇人的出租屋中，是她的一个寄人篱下的侄女。我收入微薄，又缺乏成婚的才能——这或许也是一种天赋。与那个家庭联姻将迫使我接受他们的生活方式，使我疏离书籍与学业，在社会意义上令我沦入下层。轻率地否定此类考量固然容易，但我无意为自己辩护。就让判决不利于我吧；但严格说来，我历代祖先都应被列为共同被告，并允许我以遗传的专横律令作为减轻惩罚的申辩。对于那样一门门不当户不对的亲事，我血脉中的每一滴祖传之血都强烈反对。简言之，我的趣味、习惯、本能，以及爱情残存的一丝理性——所有这些都与之对抗。此外，我是个无可救药的多情之人，在一种非个人化、精神性的关系中发现了一种微妙的魅力，而相识会将其庸俗化，婚姻则必然将其消散。我断言，没有哪个女人真的像这个可爱的人儿所呈现的那样。爱情是美妙的梦；我何必亲手唤醒自己？
 
 ===Original===
 "The course dictated by all this sense and sentiment was obvious. Honor, pride, prudence, preservation of my ideals—all commanded me to go away, but for that I was too weak. The utmost that I could do by a mighty effort of will was to cease meeting the girl, and that I did. I even avoided the chance encounters of the garden, leaving my lodging only when I knew that she had gone to her music lessons, and returning after nightfall. Yet all the while I was as one in a trance, indulging the most fascinating fancies and ordering my entire intellectual life in accordance with my dream. Ah, my friend, as one whose actions have a traceable relation to reason, you cannot know the fool's paradise in which I lived."
@@ -1834,17 +1833,17 @@ The rain was now falling more steadily, with a low, monotonous susurration, inte
 "An hour later, while absorbed in some of my infernal studies, I heard, or thought I heard, my signal answered. Flinging down my books I sprang to the wall and as steadily as my beating heart would permit gave three slow taps upon it. This time the response was distinct, unmistakable: one, two, three—an exact repetition of my signal. That was all I could elicit, but it was enough—too much.
 
 ===Chinese===
-"所有这些理智与情感所昭示的道路是明明白白的。荣誉、自尊、审慎、维护理想——全都命令我离开，但我太软弱了。凭借意志的强大努力，我所能做的极限就是不再与那姑娘相遇，这我做到了。我甚至避开了花园里偶然碰面的机会，只有在知道她已去上音乐课时才离开住所，天黑后才回来。然而在此期间，我始终如在梦中，沉溺于最迷人的幻想，以我的梦境安排我整个精神生活。啊，我的朋友，作为一个行为尚可追溯到理性的人，你无法体会我所身处的愚人天堂。"
-"一天晚上，魔鬼让我变成了一个不可名状的白痴。我装作漫不经心、毫无目的地闲聊，从那位爱嚼舌根的女房东口中得知，那位年轻女士的卧室与我毗邻，中间只有一堵隔墙。屈从于一种突如其来的粗鄙冲动，我轻轻敲了敲墙壁。自然没有回应，但我当时无心接受斥责。一种疯狂攫住了我，我重又犯下这桩蠢行、这番冒犯，但依然徒劳无功，我总算知趣地收了手。"
-"一个小时后，当我沉浸于那些地狱般的学问时，我听到——或者说我认为我听到了——我发出的信号有了回应。我扔下书本，跳到墙边，竭力抑制狂跳的心，缓慢而稳定地敲了三下。这一次回应清晰无误：一、二、三——我的信号被精确地重复了。这便是我能引出的全部，但已经够了——太多了。
+“所有这些理智与情感所昭示的道路是明明白白的。荣誉、自尊、审慎、维护理想——全都命令我离开，但我太软弱了。凭借意志的强大努力，我所能做的极限就是不再与那姑娘相遇，这我做到了。我甚至避开了花园里偶然碰面的机会，只有在知道她已去上音乐课时才离开住所，天黑后才回来。然而在此期间，我始终如在梦中，沉溺于最迷人的幻想，以我的梦境安排我整个精神生活。啊，我的朋友，作为一个行为尚可追溯到理性的人，你无法体会我所身处的愚人天堂。”
+“一天晚上，魔鬼让我变成了一个不可名状的白痴。我装作漫不经心、毫无目的地闲聊，从那位爱嚼舌根的女房东口中得知，那位年轻女士的卧室与我毗邻，中间只有一堵隔墙。屈从于一种突如其来的粗鄙冲动，我轻轻敲了敲墙壁。自然没有回应，但我当时无心接受斥责。一种疯狂攫住了我，我重又犯下这桩蠢行、这番冒犯，但依然徒劳无功，我总算知趣地收了手。”
+“一个小时后，当我沉浸于那些地狱般的学问时，我听到——或者说我认为我听到了——我发出的信号有了回应。我扔下书本，跳到墙边，竭力抑制狂跳的心，缓慢而稳定地敲了三下。这一次回应清晰无误：一、二、三——我的信号被精确地重复了。这便是我能引出的全部，但已经够了——太多了。
 
 ===Original===
 "The next evening, and for many evenings afterward, that folly went on, I always having 'the last word.' During the whole period I was deliriously happy, but with the perversity of my nature I persevered in my resolution not to see her. Then, as I should have expected, I got no further answers. 'She is disgusted,' I said to myself, 'with what she thinks my timidity in making no more definite advances'; and I resolved to seek her and make her acquaintance and—what? I did not know, nor do I now know, what might have come of it. I know only that I passed days and days trying to meet her, and all in vain; she was invisible as well as inaudible. I haunted the streets where we had met, but she did not come. From my window I watched the garden in front of her house, but she passed neither in nor out. I fell into the deepest dejection, believing that she had gone away, yet took no steps to resolve my doubt by inquiry of my landlady, to whom, indeed, I had taken an unconquerable aversion from her having once spoken of the girl with less of reverence than I thought befitting."
 "There came a fateful night. Worn out with emotion, irresolution and despondency, I had retired early and fallen into such sleep as was still possible to me. In the middle of the night something—some malign power bent upon the wrecking of my peace forever—caused me to open my eyes and sit up, wide awake and listening intently for I knew not what. Then I thought I heard a faint tapping on the wall—the mere ghost of the familiar signal. In a few moments it was repeated: one, two, three—no louder than before, but addressing a sense alert and strained to receive it. I was about to reply when the Adversary of Peace again intervened in my affairs with a rascally suggestion of retaliation. She had long and cruelly ignored me; now I would ignore her. Incredible fatuity—may God forgive it! All the rest of the night I lay awake, fortifying my obstinacy with shameless justifications and—listening.
 
 ===Chinese===
-"第二天晚上，此后又持续了许多个夜晚，那桩蠢事仍在继续，始终由我'占据主动'。整个期间我欣喜若狂，但出于天性的乖戾，我坚持不去见她的决定。然后，正如我本应预料到的，我再也收不到回应了。'她厌恶了，'我对自己说，'她以为我胆怯，不敢做出更明确的表示'；于是我去寻她、结识她的念头油然而生——然后呢？我不知道，至今也不知道，那会有什么结果。我只知道我花了数日去尝试与她相遇，全都徒劳；她既不可见，也不可闻。我流连在我们曾相遇的街道上，但她没有来。我在窗前注视着她房子前面的花园，但她既没进去也没出来。我陷入了极度的沮丧，相信她已离去，却没有去向女房东打听来消除我的疑虑——事实上，我已对她产生了一种不可克服的厌恶，只因她有一次提起那姑娘时，我觉得她不够尊重。
-"一个命定的夜晚来临了。精疲力竭于情感的消耗、犹豫不决和意志消沉，我早早睡下，进入了当时尚能进入的浅眠。半夜时分，某种东西——某种蓄意永远摧毁我安宁的邪恶力量——使我睁开眼睛坐了起来，彻底清醒，全神贯注地倾听某种不知为何物的东西。接着我以为听到墙上有一阵微弱的敲击——那熟悉的信号的幽灵般的余音。片刻之后，它再次响起：一、二、三——和之前一样轻柔，却足以让一个警觉、紧绷、准备接收的感官清晰地捕捉到。我正要回应，但那安宁之敌再次介入我的事务，提出了一个卑鄙的报复建议。她长久而残酷地无视我；现在我也要无视她。不可思议的愚蠢——愿上帝宽恕！整整一夜我无法入睡，用无耻的自我辩护来加固我的固执，并且——侧耳倾听着。
+“第二天晚上，此后又持续了许多个夜晚，那桩蠢事仍在继续，始终由我‘占据主动’。整个期间我欣喜若狂，但出于天性的乖戾，我坚持不去见她的决定。然后，正如我本应预料到的，我再也收不到回应了。‘她厌恶了，’我对自己说，‘她以为我胆怯，不敢做出更明确的表示’；于是我去寻她、结识她的念头油然而生——然后呢？我不知道，至今也不知道，那会有什么结果。我只知道我花了数日去尝试与她相遇，全都徒劳；她既不可见，也不可闻。我流连在我们曾相遇的街道上，但她没有来。我在窗前注视着她房子前面的花园，但她既没进去也没出来。我陷入了极度的沮丧，相信她已离去，却没有去向女房东打听来消除我的疑虑——事实上，我已对她产生了一种不可克服的厌恶，只因她有一次提起那姑娘时，我觉得她不够尊重。
+“一个命定的夜晚来临了。精疲力竭于情感的消耗、犹豫不决和意志消沉，我早早睡下，进入了当时尚能进入的浅眠。半夜时分，某种东西——某种蓄意永远摧毁我安宁的邪恶力量——使我睁开眼睛坐了起来，彻底清醒，全神贯注地倾听某种不知为何物的东西。接着我以为听到墙上有一阵微弱的敲击——那熟悉的信号的幽灵般的余音。片刻之后，它再次响起：一、二、三——和之前一样轻柔，却足以让一个警觉、紧绷、准备接收的感官清晰地捕捉到。我正要回应，但那安宁之敌再次介入我的事务，提出了一个卑鄙的报复建议。她长久而残酷地无视我；现在我也要无视她。不可思议的愚蠢——愿上帝宽恕！整整一夜我无法入睡，用无耻的自我辩护来加固我的固执，并且——侧耳倾听着。
 
 ===Original===
 "Late the next morning, as I was leaving the house, I met my landlady, entering."
@@ -1858,15 +1857,15 @@ The rain was now falling more steadily, with a low, monotonous susurration, inte
 "This is the third visitation. On the first occasion I was too skeptical to do more than verify by natural methods the character of the incident; on the second, I responded to the signal after it had been several times repeated, but without result. Tonight's recurrence completes the 'fatal triad' expounded by Parapelius Necromantius. There is no more to tell."
 
 ===Chinese===
-"第二天上午很晚的时候，我正要出门，遇见了正进来的女房东。
-"'早上好，丹皮尔先生，'她说，'您听到消息了吗？'
-"我嘴上回答说没听到什么消息；态度则表明我不想听任何消息。她没注意到我的态度。
-"'隔壁那位生病的年轻女士，'她絮絮叨叨地说，'哎呀！您不知道？她已经病了好几个星期了。现在——'
-"我几乎扑向她。'现在，'我喊道，'现在怎么了？'
-"'她死了。'
-"这还不是全部的故事。后来我得知，午夜时分，病人从一周谵妄之后的长久昏睡中醒来，提出了她最后的要求——将她的床移到房间的另一侧。照护她的人以为这是她谵妄中的异想天开，但还是照办了。可怜的逝去的灵魂就在那里，用它日渐衰竭的意志，试图恢复一段断裂的联结——一条在它的纯真与那盲目、残暴地效忠于自私法则的可怖卑劣之间的情感金线。
-"我能做什么来弥补？在这像今夜这样的夜晚，在外面游荡的灵魂——那些'被无形之风吹荡'的精灵——在暴风雨和黑暗中带着征兆与凶兆、记忆的暗示和厄运的预兆到来时，是否有安魂弥撒可以为它们的灵魂祈求安宁？
-"这是第三次显灵。第一次时我太过怀疑，除了用自然方法验证事件的性质外别无所为；第二次，我在信号被多次重复后回应了，但毫无结果。今夜的再现完成了帕拉佩利乌斯·涅克罗曼提乌斯（Parapelius Necromantius）阐述的'致命三位一体'。没有更多可说的了。"
+“第二天上午很晚的时候，我正要出门，遇见了正进来的女房东。
+“‘早上好，丹皮尔先生，’她说，‘您听到消息了吗？’
+“我嘴上回答说没听到什么消息；态度则表明我不想听任何消息。她没注意到我的态度。
+“‘隔壁那位生病的年轻女士，’她絮絮叨叨地说，‘哎呀！您不知道？她已经病了好几个星期了。现在——’
+“我几乎扑向她。‘现在，’我喊道，‘现在怎么了？’
+“‘她死了。’
+“这还不是全部的故事。后来我得知，午夜时分，病人从一周谵妄之后的长久昏睡中醒来，提出了她最后的要求——将她的床移到房间的另一侧。照护她的人以为这是她谵妄中的异想天开，但还是照办了。可怜的逝去的灵魂就在那里，用它日渐衰竭的意志，试图恢复一段断裂的联结——一条在它的纯真与那盲目、残暴地效忠于自私法则的可怖卑劣之间的情感金线。
+“我能做什么来弥补？在这像今夜这样的夜晚，在外面游荡的灵魂——那些‘被无形之风吹荡’的精灵——在暴风雨和黑暗中带着征兆与凶兆、记忆的暗示和厄运的预兆到来时，是否有安魂弥撒可以为它们的灵魂祈求安宁？
+“这是第三次显灵。第一次时我太过怀疑，除了用自然方法验证事件的性质外别无所为；第二次，我在信号被多次重复后回应了，但毫无结果。今夜的再现完成了帕拉佩利乌斯·涅克罗曼提乌斯（Parapelius Necromantius）阐述的‘致命三位一体’。没有更多可说的了。”
 
 ===Original===
 When Dampier had finished his story I could think of nothing relevant that I cared to say, and to question him would have been a hideous impertinence. I rose and bade him good night in a way to convey to him a sense of my sympathy, which he silently acknowledged by a pressure of the hand. That night, alone with his sorrow and remorse, he passed into the Unknown.
@@ -1886,31 +1885,31 @@ In the summer of 1874 I was in Liverpool, whither I had gone on business for the
 Having finished my business, and feeling the lassitude and exhaustion incident to its dispatch, I felt that a protracted sea voyage would be both agreeable and beneficial, so instead of embarking for my return on one of the many fine passenger steamers I booked for New York on the sailing vessel *Morrow*, upon which I had shipped a large and valuable invoice of the goods I had bought. The *Morrow* was an English ship with, of course, but little accommodation for passengers, of whom there were only myself, a young woman and her servant, who was a middle-aged negress. I thought it singular that a traveling English girl should be so attended, but she afterward explained to me that the woman had been left with her family by a man and his wife from South Carolina, both of whom had died on the same day at the house of the young lady's father in Devonshire—a circumstance in itself sufficiently uncommon to remain rather distinctly in my memory, even had it not afterward transpired in conversation with the young lady that the name of the man was William Jarrett, the same as my own. I knew that a branch of my family had settled in South Carolina, but of them and their history I was ignorant.
 
 ===Chinese===
-办完公事后，因旅途劳顿而倍感疲惫，我觉得一次漫长的海上航行既令人愉快又有益健康，于是没有乘坐众多豪华客轮中的一班返程，而是预订了帆船"莫罗号"（*Morrow*）的船票回纽约——我还把采购的大量贵重货物装上了这条船。"莫罗号"是一条英国船，乘客舱位自然很有限，乘客只有我、一位年轻女士和她的仆人——一个中年黑人妇女。一位英国姑娘出门旅行竟有这样一位随从，我觉得颇为稀奇，但她后来向我解释说，这个女人是南卡罗来纳州一对夫妇托付给她家的，夫妇俩同一天在德文郡那位年轻女士父亲家中去世了——这件事本身就足够不寻常，即使后来我在与那位年轻女士交谈中得知那个男人的名字也叫威廉·贾勒特，跟我同名，这件事依然在我记忆中留下了相当深刻的印象。我知道我家族有一支在南卡罗来纳州定居，但对他们及其历史我一无所知。
+办完公事后，因旅途劳顿而倍感疲惫，我觉得一次漫长的海上航行既令人愉快又有益健康，于是没有乘坐众多豪华客轮中的一班返程，而是预订了帆船“莫罗号”（*Morrow*）的船票回纽约——我还把采购的大量贵重货物装上了这条船。“莫罗号”是一条英国船，乘客舱位自然很有限，乘客只有我、一位年轻女士和她的仆人——一个中年黑人妇女。一位英国姑娘出门旅行竟有这样一位随从，我觉得颇为稀奇，但她后来向我解释说，这个女人是南卡罗来纳州一对夫妇托付给她家的，夫妇俩同一天在德文郡那位年轻女士父亲家中去世了——这件事本身就足够不寻常，即使后来我在与那位年轻女士交谈中得知那个男人的名字也叫威廉·贾勒特，跟我同名，这件事依然在我记忆中留下了相当深刻的印象。我知道我家族有一支在南卡罗来纳州定居，但对他们及其历史我一无所知。
 
 ===Original===
 The *Morrow* sailed from the mouth of the Mersey on the 15th of June and for several weeks we had fair breezes and unclouded skies. The skipper, an admirable seaman but nothing more, favored us with very little of his society, except at his table; and the young woman, Miss Janette Harford, and I became very well acquainted. We were, in truth, nearly always together, and being of an introspective turn of mind I often endeavored to analyze and define the novel feeling with which she inspired me—a secret, subtle, but powerful attraction which constantly impelled me to seek her; but the attempt was hopeless. I could only be sure that at least it was not love. Having assured myself of this and being certain that she was quite as wholehearted, I ventured one evening (I remember it was on the 3rd of July) as we sat on deck to ask her, laughingly, if she could assist me to resolve my psychological doubt.
 
 ===Chinese===
-"莫罗号"于6月15日驶出默西河口，此后数周一路顺风顺水，晴空万里。船长是个出色的海员，但也仅此而已，除了用餐时间他几乎不和我们打交道；而那位年轻女士——珍妮特·哈福德小姐（Miss Janette Harford）——和我则很快熟络起来。事实上我们几乎形影不离，加上我生性好内省，常常试图分析和界定她在我心中唤起的那种新奇感受——一种隐秘、微妙却强烈的吸引力，不断驱使我去寻找她；但这种尝试是徒劳的。我只能确定至少那不是爱情。确认了这一点，又确信她也一样坦荡无邪后，一天傍晚（我记得是7月3日），我们坐在甲板上，我便笑着问她是否能帮我解开这个心理学上的疑惑。
+“莫罗号”于6月15日驶出默西河口，此后数周一路顺风顺水，晴空万里。船长是个出色的海员，但也仅此而已，除了用餐时间他几乎不和我们打交道；而那位年轻女士——珍妮特·哈福德小姐（Miss Janette Harford）——和我则很快熟络起来。事实上我们几乎形影不离，加上我生性好内省，常常试图分析和界定她在我心中唤起的那种新奇感受——一种隐秘、微妙却强烈的吸引力，不断驱使我去寻找她；但这种尝试是徒劳的。我只能确定至少那不是爱情。确认了这一点，又确信她也一样坦荡无邪后，一天傍晚（我记得是7月3日），我们坐在甲板上，我便笑着问她是否能帮我解开这个心理学上的疑惑。
 
 ===Original===
 For a moment she was silent, with averted face, and I began to fear I had been extremely rude and indelicate; then she fixed her eyes gravely on my own. In an instant my mind was dominated by as strange a fancy as ever entered human consciousness. It seemed as if she were looking at me, not *with*, but *through*, those eyes—from an immeasurable distance behind them—and that a number of other persons, men, women and children, upon whose faces I caught strangely familiar evanescent expressions, clustered about her, struggling with gentle eagerness to look at me through the same orbs. Ship, ocean, sky—all had vanished. I was conscious of nothing but the figures in this extraordinary and fantastic scene. Then all at once darkness fell upon me, and anon from out of it, as to one who grows accustomed by degrees to a dimmer light, my former surroundings of deck and mast and cordage slowly resolved themselves. Miss Harford had closed her eyes and was leaning back in her chair, apparently asleep, the book she had been reading open in her lap. Impelled by surely I cannot say what motive, I glanced at the top of the page; it was a copy of that rare and curious work, "Denneker's Meditations," and the lady's index finger rested on this passage:
 
 ===Chinese===
-她沉默了片刻，侧过脸去，我开始担心自己是否极其粗鲁无礼了；然后她把目光庄重地固定在我的眼睛上。刹那间，我的意识被一个前所未有的奇异念头所占据。那感觉仿佛她不是*用*那双眼睛在看我，而是*透过*那双眼睛在看我——从它们背后那不可度量的远方看过来——还有许多其他人，男人、女人和孩子，他们的面容上闪过我莫名熟悉又转瞬即逝的表情，簇拥在她身边，带着温柔的急切争着要通过那同一双眼睛看我。船、海洋、天空——全都消失了。在这个离奇而光怪陆离的景象中，我只意识到那些人物。接着黑暗骤然降临于我，不久，就像一个人渐渐适应了更暗的光线那样，先前甲板、桅杆和索具的环境慢慢重新显现出来。哈福德小姐已经闭上了眼睛，靠在椅背上，似乎睡着了，膝上摊开着她刚才读的那本书。出于一种我实在说不清的动机，我瞥了一眼书页顶端；那是一本罕见而奇特的著作——"《登内克沉思录》"（"Denneker's Meditations"），那位女士的食指正好停在这段文字上：
+她沉默了片刻，侧过脸去，我开始担心自己是否极其粗鲁无礼了；然后她把目光庄重地固定在我的眼睛上。刹那间，我的意识被一个前所未有的奇异念头所占据。那感觉仿佛她不是*用*那双眼睛在看我，而是*透过*那双眼睛在看我——从它们背后那不可度量的远方看过来——还有许多其他人，男人、女人和孩子，他们的面容上闪过我莫名熟悉又转瞬即逝的表情，簇拥在她身边，带着温柔的急切争着要通过那同一双眼睛看我。船、海洋、天空——全都消失了。在这个离奇而光怪陆离的景象中，我只意识到那些人物。接着黑暗骤然降临于我，不久，就像一个人渐渐适应了更暗的光线那样，先前甲板、桅杆和索具的环境慢慢重新显现出来。哈福德小姐已经闭上了眼睛，靠在椅背上，似乎睡着了，膝上摊开着她刚才读的那本书。出于一种我实在说不清的动机，我瞥了一眼书页顶端；那是一本罕见而奇特的著作——《登内克沉思录》（Denneker's Meditations），那位女士的食指正好停在这段文字上：
 
 ===Original===
 "To sundry it is given to be drawn away, and to be apart from the body for a season; for, as concerning rills which would flow across each other the weaker is borne along by the stronger, so there be certain of kin whose paths intersecting, their souls do bear company, the while their bodies go fore-appointed ways, unknowing."
 
 ===Chinese===
-"有些人天生便能游离体外，暂时与肉身分离；因为，正如两条交汇的小溪中，弱者总是被强者裹挟而去，某些血脉相连之人，当他们的路径交错时，他们的灵魂便结伴同行，而他们的身体则懵然无知地走着各自既定的路。"
+“有些人天生便能游离体外，暂时与肉身分离；因为，正如两条交汇的小溪中，弱者总是被强者裹挟而去，某些血脉相连之人，当他们的路径交错时，他们的灵魂便结伴同行，而他们的身体则懵然无知地走着各自既定的路。”
 
 ===Original===
 Miss Harford arose, shuddering; the sun had sunk below the horizon, but it was not cold. There was not a breath of wind; there were no clouds in the sky, yet not a star was visible. A hurried tramping sounded on the deck; the captain, summoned from below, joined the first officer, who stood looking at the barometer. "Good God!" I heard him exclaim.
 
 ===Chinese===
-哈福德小姐站起身来，打了个寒噤；太阳已经落到地平线以下，但并不冷。没有一丝风；天空中没有云，却也看不见一颗星星。甲板上响起急促的脚步声；船长被从下面叫上来，和大副一起盯着气压计。"天哪！"我听到他惊叫道。
+哈福德小姐站起身来，打了个寒噤；太阳已经落到地平线以下，但并不冷。没有一丝风；天空中没有云，却也看不见一颗星星。甲板上响起急促的脚步声；船长被从下面叫上来，和大副一起盯着气压计。“天哪！”我听到他惊叫道。
 
 ===Original===
 An hour later the form of Janette Harford, invisible in the darkness and spray, was torn from my grasp by the cruel vortex of the sinking ship, and I fainted in the cordage of the floating mast to which I had lashed myself.
@@ -1922,19 +1921,19 @@ An hour later the form of Janette Harford, invisible in the darkness and spray, 
 It was by lamplight that I awoke. I lay in a berth amid the familiar surroundings of the stateroom of a steamer. On a couch opposite sat a man, half undressed for bed, reading a book. I recognized the face of my friend Gordon Doyle, whom I had met in Liverpool on the day of my embarkation, when he was himself about to sail on the steamer *City of Prague*, on which he had urged me to accompany him.
 
 ===Chinese===
-我在灯光下醒来。我躺在一艘汽轮客舱里的铺位上，周围的一切都很熟悉。对面沙发上坐着一个男人，半脱了衣服准备就寝，正在看书。我认出了那张脸——我的朋友戈登·多伊尔（Gordon Doyle），我在利物浦登船那天遇到过他，当时他自己正要乘"布拉格城号"（*City of Prague*）汽轮出海，还极力劝我跟他同船。
+我在灯光下醒来。我躺在一艘汽轮客舱里的铺位上，周围的一切都很熟悉。对面沙发上坐着一个男人，半脱了衣服准备就寝，正在看书。我认出了那张脸——我的朋友戈登·多伊尔（Gordon Doyle），我在利物浦登船那天遇到过他，当时他自己正要乘“布拉格城号”（*City of Prague*）汽轮出海，还极力劝我跟他同船。
 
 ===Original===
 After some moments I now spoke his name. He simply said, "Well," and turned a leaf in his book without removing his eyes from the page.
 
 ===Chinese===
-过了片刻，我叫了他的名字。他只是说了声"嗯"，翻了一页书，目光没有离开书页。
+过了片刻，我叫了他的名字。他只是说了声“嗯”，翻了一页书，目光没有离开书页。
 
 ===Original===
 "Doyle," I repeated, "did they save *her*?"
 
 ===Chinese===
-"多伊尔，"我重复道，"他们救下*她*了吗？"
+“多伊尔，”我重复道，“他们救下*她*了吗？”
 
 ===Original===
 He now deigned to look at me and smiled as if amused. He evidently thought me but half awake.
@@ -1946,13 +1945,13 @@ He now deigned to look at me and smiled as if amused. He evidently thought me bu
 "Her? Whom do you mean?"
 
 ===Chinese===
-"她？你说谁？"
+“她？你说谁？”
 
 ===Original===
 "Janette Harford."
 
 ===Chinese===
-"珍妮特·哈福德。"
+“珍妮特·哈福德。”
 
 ===Original===
 His amusement turned to amazement; he stared at me fixedly, saying nothing.
@@ -1964,61 +1963,61 @@ His amusement turned to amazement; he stared at me fixedly, saying nothing.
 "You will tell me after a while," I continued; "I suppose you will tell me after a while."
 
 ===Chinese===
-"你过一会儿会告诉我的，"我接着说；"我想你过一会儿会告诉我的。"
+“你过一会儿会告诉我的，”我接着说；“我想你过一会儿会告诉我的。”
 
 ===Original===
 A moment later I asked: "What ship is this?"
 
 ===Chinese===
-过了一会儿我又问："这是哪条船？"
+过了一会儿我又问：“这是哪条船？”
 
 ===Original===
 Doyle stared again. "The steamer *City of Prague*, bound from Liverpool to New York, three weeks out with a broken shaft. Principal passenger, Mr. Gordon Doyle; ditto lunatic, Mr. William Jarrett. These two distinguished travelers embarked together, but they are about to part, it being the resolute intention of the former to pitch the latter overboard."
 
 ===Chinese===
-多伊尔又瞪了我一眼。"这是'布拉格城号'汽轮，从利物浦开往纽约，已经出海三周，传动轴断了。主要乘客：戈登·多伊尔先生；同上，疯子：威廉·贾勒特先生。这两位杰出的旅伴一同登船，但马上就要分道扬镳了——因为前者的坚定打算是把后者扔下海去。"
+多伊尔又瞪了我一眼。“这是‘布拉格城号’汽轮，从利物浦开往纽约，已经出海三周，传动轴断了。主要乘客：戈登·多伊尔先生；同上，疯子：威廉·贾勒特先生。这两位杰出的旅伴一同登船，但马上就要分道扬镳了——因为前者的坚定打算是把后者扔下海去。”
 
 ===Original===
 I sat bolt upright. "Do you mean to say that I have been for three weeks a passenger on this steamer?"
 
 ===Chinese===
-我直挺挺地坐了起来。"你是说我在这条船上已经当了三周的乘客？"
+我直挺挺地坐了起来。“你是说我在这条船上已经当了三周的乘客？”
 
 ===Original===
 "Yes, pretty nearly; this is the 3rd of July."
 
 ===Chinese===
-"差不多；今天是7月3日。"
+“差不多；今天是7月3日。”
 
 ===Original===
 "Have I been ill?"
 
 ===Chinese===
-"我生病了吗？"
+“我生病了吗？”
 
 ===Original===
 "Right as a trivet all the time, and punctual at your meals."
 
 ===Chinese===
-"一直好好的，每顿饭都准时来吃。"
+“一直好好的，每顿饭都准时来吃。”
 
 ===Original===
 "My God! Doyle, there is some mystery here; do have the goodness to be serious. Was I not rescued from the wreck of the ship *Morrow*?"
 
 ===Chinese===
-"天哪！多伊尔，这里面有蹊跷；请你认真一点。我不是从'莫罗号'沉船里被救出来的吗？"
+“天哪！多伊尔，这里面有蹊跷；请你认真一点。我不是从‘莫罗号’沉船里被救出来的吗？”
 
 ===Original===
 Doyle changed color, and approaching me, laid his fingers on my wrist. A moment later, "What do you know of Janette Harford?" he asked very calmly.
 
 ===Chinese===
-多伊尔脸色一变，走近前来，把手指搭在我的手腕上。过了一会儿，他非常平静地问道："你对珍妮特·哈福德了解多少？"
+多伊尔脸色一变，走近前来，把手指搭在我的手腕上。过了一会儿，他非常平静地问道：“你对珍妮特·哈福德了解多少？”
 
 ===Original===
 "First tell me what *you* know of her?"
 
 ===Chinese===
-"先告诉我*你*对她了解多少？"
+“先告诉我*你*对她了解多少？”
 
 ===Original===
 Mr. Doyle gazed at me for some moments as if thinking what to do, then seating himself again on the couch, said:
@@ -2030,7 +2029,7 @@ Mr. Doyle gazed at me for some moments as if thinking what to do, then seating h
 "Why should I not? I am engaged to marry Janette Harford, whom I met a year ago in London. Her family, one of the wealthiest in Devonshire, cut up rough about it, and we eloped—are eloping rather, for on the day that you and I walked to the landing stage to go aboard this steamer she and her faithful servant, a negress, passed us, driving to the ship *Morrow*. She would not consent to go in the same vessel with me, and it had been deemed best that she take a sailing vessel in order to avoid observation and lessen the risk of detection. I am now alarmed lest this cursed breaking of our machinery may detain us so long that the *Morrow* will get to New York before us, and the poor girl will not know where to go."
 
 ===Chinese===
-"有什么不能说的呢？我已经和珍妮特·哈福德订了婚，一年前在伦敦认识的。她的家族是德文郡最富有的家族之一，对此强烈反对，于是我们就私奔了——准确说是正在私奔，因为就在你我走到码头登上这艘汽轮那天，她和她忠实的仆人——一个黑人妇女——正驱车经过我们身旁，赶往'莫罗号'。她不愿意和我同乘一条船，大家认为最好让她坐帆船，以免被人注意、降低被发现的风险。我现在很担心，这条该死的船传动轴出了故障，会耽搁太久，以致'莫罗号'比我们先到纽约，那可怜的姑娘就无处可去了。"
+“有什么不能说的呢？我已经和珍妮特·哈福德订了婚，一年前在伦敦认识的。她的家族是德文郡最富有的家族之一，对此强烈反对，于是我们就私奔了——准确说是正在私奔，因为就在你我走到码头登上这艘汽轮那天，她和她忠实的仆人——一个黑人妇女——正驱车经过我们身旁，赶往‘莫罗号’。她不愿意和我同乘一条船，大家认为最好让她坐帆船，以免被人注意、降低被发现的风险。我现在很担心，这条该死的船传动轴出了故障，会耽搁太久，以致‘莫罗号’比我们先到纽约，那可怜的姑娘就无处可去了。”
 
 ===Original===
 I lay still in my berth—so still I hardly breathed. But the subject was evidently not displeasing to Doyle, and after a short pause he resumed:
@@ -2042,19 +2041,19 @@ I lay still in my berth—so still I hardly breathed. But the subject was eviden
 "By the way, she is only an adopted daughter of the Harfords. Her mother was killed at their place by being thrown from a horse while hunting, and her father, mad with grief, made away with himself the same day. No one ever claimed the child, and after a reasonable time they adopted her. She has grown up in the belief that she is their daughter."
 
 ===Chinese===
-"顺便说一句，她只是哈福德家的养女。她母亲在他们家打猎时坠马身亡，她的父亲悲痛欲绝，当天就自杀了。没有人来认领这个孩子，过了一段合理的时间后他们就收养了她。她一直以为自己是他们的亲生女儿。"
+“顺便说一句，她只是哈福德家的养女。她母亲在他们家打猎时坠马身亡，她的父亲悲痛欲绝，当天就自杀了。没有人来认领这个孩子，过了一段合理的时间后他们就收养了她。她一直以为自己是他们的亲生女儿。”
 
 ===Original===
 "Doyle, what book are you reading?"
 
 ===Chinese===
-"多伊尔，你在读什么书？"
+“多伊尔，你在读什么书？”
 
 ===Original===
 "Oh, it's called 'Denneker's Meditations.' It's a rum lot, Janette gave it to me; she happened to have two copies. Want to see it?"
 
 ===Chinese===
-"哦，叫《登内克沉思录》。挺古怪的一本书，珍妮特给我的；她碰巧有两本。要看看吗？"
+“哦，叫《登内克沉思录》。挺古怪的一本书，珍妮特给我的；她碰巧有两本。要看看吗？”
 
 ===Original===
 He tossed me the volume, which opened as it fell. On one of the exposed pages was a marked passage:
@@ -2066,31 +2065,31 @@ He tossed me the volume, which opened as it fell. On one of the exposed pages wa
 "To sundry it is given to be drawn away, and to be apart from the body for a season; for, as concerning rills which would flow across each other the weaker is borne along by the stronger, so there be certain of kin whose paths intersecting, their souls do bear company, the while their bodies go fore-appointed ways, unknowing."
 
 ===Chinese===
-"有些人天生便能游离体外，暂时与肉身分离；因为，正如两条交汇的小溪中，弱者总是被强者裹挟而去，某些血脉相连之人，当他们的路径交错时，他们的灵魂便结伴同行，而他们的身体则懵然无知地走着各自既定的路。"
+“有些人天生便能游离体外，暂时与肉身分离；因为，正如两条交汇的小溪中，弱者总是被强者裹挟而去，某些血脉相连之人，当他们的路径交错时，他们的灵魂便结伴同行，而他们的身体则懵然无知地走着各自既定的路。”
 
 ===Original===
 "She had—she has—a singular taste in reading," I managed to say, mastering my agitation.
 
 ===Chinese===
-"她以前——她现在——阅读品味真是独特，"我竭力控制住自己的激动说道。
+“她以前——她现在——阅读品味真是独特，”我竭力控制住自己的激动说道。
 
 ===Original===
 "Yes. And now perhaps you will have the kindness to explain how you knew her name and that of the ship she sailed in."
 
 ===Chinese===
-"是啊。现在或许你可以好心地解释一下，你怎么会知道她的名字和她乘的那条船的名字。"
+“是啊。现在或许你可以好心地解释一下，你怎么会知道她的名字和她乘的那条船的名字。”
 
 ===Original===
 "You talked of her in your sleep," I said.
 
 ===Chinese===
-"你在睡梦中提到了她，"我说。
+“你在睡梦中提到了她，”我说。
 
 ===Original===
 A week later we were towed into the port of New York. But the *Morrow* was never heard from.
 
 ===Chinese===
-一周后，我们被拖进了纽约港。但"莫罗号"从此杳无音讯。
+一周后，我们被拖进了纽约港。但“莫罗号”从此杳无音讯。
 
 ## The Middle Toe of the Right Foot / 右脚中趾
 
@@ -2100,13 +2099,13 @@ A week later we were towed into the port of New York. But the *Morrow* was never
 It is well known that the old Manton house is haunted. In all the rural district near about, and even in the town of Marshall, a mile away, not one person of unbiased mind entertains a doubt of it; incredulity is confined to those opinionated persons who will be called "cranks" as soon as the useful word shall have penetrated the intellectual demesne of the Marshall *Advance*. The evidence that the house is haunted is of two kinds: the testimony of disinterested witnesses who have had ocular proof, and that of the house itself. The former may be disregarded and ruled out on any of the various grounds of objection which may be urged against it by the ingenious; but facts within the observation of all are material and controlling.
 
 ===Chinese===
-众所周知，曼顿老宅（Manton house）闹鬼。在附近整个乡村地区，甚至在一英里外的马歇尔镇（Marshall），没有任何一个头脑公正的人对此表示怀疑；怀疑论仅限于那些固执己见的人，一旦那个有用的词——"怪人"（cranks）——渗入马歇尔《前进报》（*Advance*）的知识领域，他们就会被称为怪人。房屋闹鬼的证据有两种：亲眼目睹的、无利害关系的证人证词，以及房屋本身的证据。前者可以被聪明人提出的各种反对理由所忽略和排除；但所有人均可观察到的事实才是实质性和决定性的。
+众所周知，曼顿老宅（Manton house）闹鬼。在附近整个乡村地区，甚至在一英里外的马歇尔镇（Marshall），没有任何一个头脑公正的人对此表示怀疑；怀疑论仅限于那些固执己见的人，一旦那个有用的词——“怪人”（cranks）——渗入马歇尔《前进报》（*Advance*）的知识领域，他们就会被称为怪人。房屋闹鬼的证据有两种：亲眼目睹的、无利害关系的证人证词，以及房屋本身的证据。前者可以被聪明人提出的各种反对理由所忽略和排除；但所有人均可观察到的事实才是实质性和决定性的。
 
 ===Original===
 In the first place, the Manton house has been unoccupied by mortals for more than ten years, and with its outbuildings is slowly falling into decay﻿—a circumstance which in itself the judicious will hardly venture to ignore. It stands a little way off the loneliest reach of the Marshall and Harriston road, in an opening which was once a farm and is still disfigured with strips of rotting fence and half covered with brambles overrunning a stony and sterile soil long unacquainted with the plow. The house itself is in tolerably good condition, though badly weather-stained and in dire need of attention from the glazier, the smaller male population of the region having attested in the manner of its kind its disapproval of dwelling without dwellers. It is two stories in height, nearly square, its front pierced by a single doorway flanked on each side by a window boarded up to the very top. Corresponding windows above, not protected, serve to admit light and rain to the rooms of the upper floor. Grass and weeds grow pretty rankly all about, and a few shade trees, somewhat the worse for wind, and leaning all in one direction, seem to be making a concerted effort to run away. In short, as the Marshall town humorist explained in the columns of the *Advance*, "the proposition that the Manton house is badly haunted is the only logical conclusion from the premises." The fact that in this dwelling Mr. Manton thought it expedient one night some ten years ago to rise and cut the throats of his wife and two small children, removing at once to another part of the country, has no doubt done its share in directing public attention to the fitness of the place for supernatural phenomena.
 
 ===Chinese===
-首先，曼顿老宅已有十多年无人居住，连同附属建筑正慢慢腐朽——这一情况本身，明智的人几乎不会忽视。它矗立在马歇尔-哈里斯顿公路（Marshall and Harriston road）最荒凉路段旁不远处的一片空地上，那里曾经是个农场，如今仍残留着腐烂的栅栏，半掩在荆棘丛中，荆棘蔓生在贫瘠多石、久未耕作的土壤上。房屋本身状况尚可，但风化严重，亟需玻璃匠修缮；该地区年轻男性居民已以其特有的方式证明了他们对无人居住房屋的不满。它是两层楼高，近乎方形，正面只有一个门洞，两侧各有一扇窗户，木板一直封到了顶部。上方对应的窗户没有防护，使得雨水和光线可以进入二楼的房间。房屋周围杂草丛生，几棵遮荫树被风吹得歪歪斜斜，全都朝一个方向倾斜，仿佛正合谋着逃跑。总之，正如马歇尔镇的那位幽默家在《前进报》专栏中解释的那样，"曼顿老宅严重闹鬼的命题是从事实前提得出的唯一逻辑结论。"大约十年前，曼顿先生认为在这个住宅里有必要在某个夜晚起身割断妻子和两个小孩子的喉咙，然后立刻搬到了该国的另一个地区——这一事实无疑在将公众注意力引向该地适合超自然现象方面发挥了作用。
+首先，曼顿老宅已有十多年无人居住，连同附属建筑正慢慢腐朽——这一情况本身，明智的人几乎不会忽视。它矗立在马歇尔-哈里斯顿公路（Marshall and Harriston road）最荒凉路段旁不远处的一片空地上，那里曾经是个农场，如今仍残留着腐烂的栅栏，半掩在荆棘丛中，荆棘蔓生在贫瘠多石、久未耕作的土壤上。房屋本身状况尚可，但风化严重，亟需玻璃匠修缮；该地区年轻男性居民已以其特有的方式证明了他们对无人居住房屋的不满。它是两层楼高，近乎方形，正面只有一个门洞，两侧各有一扇窗户，木板一直封到了顶部。上方对应的窗户没有防护，使得雨水和光线可以进入二楼的房间。房屋周围杂草丛生，几棵遮荫树被风吹得歪歪斜斜，全都朝一个方向倾斜，仿佛正合谋着逃跑。总之，正如马歇尔镇的那位幽默家在《前进报》专栏中解释的那样，“曼顿老宅严重闹鬼的命题是从事实前提得出的唯一逻辑结论。”大约十年前，曼顿先生认为在这个住宅里有必要在某个夜晚起身割断妻子和两个小孩子的喉咙，然后立刻搬到了该国的另一个地区——这一事实无疑在将公众注意力引向该地适合超自然现象方面发挥了作用。
 
 ===Original===
 To this house, one summer evening, came four men in a wagon. Three of them promptly alighted, and the one who had been driving hitched the team to the only remaining post of what had been a fence. The fourth remained seated in the wagon. "Come," said one of his companions, approaching him, while the others moved away in the direction of the dwelling﻿—"this is the place."
@@ -2118,13 +2117,13 @@ The man addressed did not move. "By God!" he said harshly, "this is a trick, and
 "I am afraid of nothing," the man interrupted with another oath, and sprang to the ground. The two then joined the others at the door, which one of them had already opened with some difficulty, caused by rust of lock and hinge. All entered. Inside it was dark, but the man who had unlocked the door produced a candle and matches and made a light. He then unlocked a door on their right as they stood in the passage. This gave them entrance to a large, square room that the candle but dimly lighted. The floor had a thick carpeting of dust, which partly muffled their footfalls. Cobwebs were in the angles of the walls and depended from the ceiling like strips of rotting lace, making undulatory movements in the disturbed air. The room had two windows in adjoining sides, but from neither could anything be seen except the rough inner surfaces of boards a few inches from the glass. There was no fireplace, no furniture; there was nothing: besides the cobwebs and the dust, the four men were the only objects there which were not a part of the structure.
 
 ===Chinese===
-一个夏日的傍晚，四个人乘着一辆马车来到这座房子。其中三人迅速下车，那个一直驾车的人将马拴在栅栏仅存的一根柱子上。第四个人仍留在车上。"来吧，"其中一位同伴走到他面前说，其他人则朝房子走去——"就是这里。"
+一个夏日的傍晚，四个人乘着一辆马车来到这座房子。其中三人迅速下车，那个一直驾车的人将马拴在栅栏仅存的一根柱子上。第四个人仍留在车上。“来吧，”其中一位同伴走到他面前说，其他人则朝房子走去——“就是这里。”
 
-被搭话的人没有动。"天哪！"他粗声说道，"这是个骗局，我觉得你也参与其中了。"
+被搭话的人没有动。“天哪！”他粗声说道，“这是个骗局，我觉得你也参与其中了。”
 
-"也许吧，"对方直视着他的脸，语气中带着几分轻蔑说道。"不过你要记住，地点的选择是经你自己同意交给对方的。当然，如果你怕鬼的话——"
+“也许吧，”对方直视着他的脸，语气中带着几分轻蔑说道。“不过你要记住，地点的选择是经你自己同意交给对方的。当然，如果你怕鬼的话——”
 
-"我什么都不怕，"那人又咒骂了一声，跳下车。两人随即与其他人在门口会合，其中一人已费了些劲打开门，锁和铰链都已生锈。所有人都走了进去。里面很暗，但开门的人拿出蜡烛和火柴，点燃了灯。然后，当他们站在过道里时，他打开了右边的一扇门。这扇门通向一个宽敞的方形房间，烛光只能照亮一小部分。地板上覆盖着厚厚的灰尘，部分掩盖了他们的脚步声。墙角结着蛛网，像腐烂的蕾丝条一样从天花板上垂下来，在扰动的空气中波动着。房间相邻的两面墙上各有一扇窗户，但除了几英寸外粗糙的木板内侧外，什么也看不见。没有壁炉，没有家具；什么也没有：除了蛛网和灰尘，四个男人是那里唯一不属于建筑结构的物体。
+“我什么都不怕，”那人又咒骂了一声，跳下车。两人随即与其他人在门口会合，其中一人已费了些劲打开门，锁和铰链都已生锈。所有人都走了进去。里面很暗，但开门的人拿出蜡烛和火柴，点燃了灯。然后，当他们站在过道里时，他打开了右边的一扇门。这扇门通向一个宽敞的方形房间，烛光只能照亮一小部分。地板上覆盖着厚厚的灰尘，部分掩盖了他们的脚步声。墙角结着蛛网，像腐烂的蕾丝条一样从天花板上垂下来，在扰动的空气中波动着。房间相邻的两面墙上各有一扇窗户，但除了几英寸外粗糙的木板内侧外，什么也看不见。没有壁炉，没有家具；什么也没有：除了蛛网和灰尘，四个男人是那里唯一不属于建筑结构的物体。
 
 ===Original===
 Strange enough they looked in the yellow light of the candle. The one who had so reluctantly alighted was especially spectacular﻿—he might have been called sensational. He was of middle age, heavily built, deep chested and broad shouldered. Looking at his figure, one would have said that he had a giant's strength; at his features, that he would use it like a giant. He was clean shaven, his hair rather closely cropped and gray. His low forehead was seamed with wrinkles above the eyes, and over the nose these became vertical. The heavy black brows followed the same law, saved from meeting only by an upward turn at what would otherwise have been the point of contact. Deeply sunken beneath these, glowed in the obscure light a pair of eyes of uncertain color, but obviously enough too small. There was something forbidding in their expression, which was not bettered by the cruel mouth and wide jaw. The nose was well enough, as noses go; one does not expect much of noses. All that was sinister in the man's face seemed accentuated by an unnatural pallor﻿—he appeared altogether bloodless.
@@ -2152,19 +2151,19 @@ Their hats, coats, waistcoats and neckwear were soon removed and thrown outside 
 ===Chinese===
 其他人的外表相当普通：就是那种人们遇到后就会忘记的人。他们都比描述的那人年轻，而那人与另外几人中站在一旁的年长者之间，显然没有任何友好感情。他们避免对视。
 
-"先生们，"拿着蜡烛和钥匙的人说，"我相信一切就绪。罗瑟先生（Mr. Rosser），你准备好了吗？"
+“先生们，”拿着蜡烛和钥匙的人说，“我相信一切就绪。罗瑟先生（Mr. Rosser），你准备好了吗？”
 
 站在人群之外的那人鞠躬微笑。
 
-"还有你，格罗史密斯先生（Mr. Grossmith）？"
+“还有你，格罗史密斯先生（Mr. Grossmith）？”
 
 魁梧的男人鞠躬并皱了皱眉。
 
-"请脱掉你们的外衣。"
+“请脱掉你们的外衣。”
 
 他们的帽子、外套、马甲和领饰很快被脱下，扔到门外的过道里。拿着蜡烛的人点了点头，第四个人——就是那个敦促格罗史密斯下车的人——从他的大衣口袋里掏出两把长而凶恶的鲍伊刀（bowie-knives），现在从皮鞘中抽了出来。
 
-"它们一模一样，"他说，将其中一把递给两位当事人——因为此时，即使是最迟钝的观察者也会明白这次会面的性质。这将是一场至死方休的决斗。
+“它们一模一样，”他说，将其中一把递给两位当事人——因为此时，即使是最迟钝的观察者也会明白这次会面的性质。这将是一场至死方休的决斗。
 
 ===Original===
 Each combatant took a knife, examined it critically near the candle and tested the strength of blade and handle across his lifted knee. Their persons were then searched in turn, each by the second of the other.
@@ -2180,11 +2179,11 @@ A sound of trampling ensued, then the closing of the inner door; and finally the
 ===Chinese===
 每位斗士拿起一把刀，在烛光旁仔细检查，并抬起膝盖测试刀刃和刀柄的强度。然后轮流搜身，由对方的助手执行。
 
-"格罗史密斯先生，"拿着灯的人说，"如果你不介意，请站到那个角落去。"
+“格罗史密斯先生，”拿着灯的人说，“如果你不介意，请站到那个角落去。”
 
 他指着房间离门最远的角落，格罗史密斯走了过去，他的助手与他握手告别，毫无热忱。罗瑟先生则站在离门最近的角落，经过一番低声商议后，他的助手离开了他，走到门边与另一人会合。就在这时，蜡烛突然熄灭，陷入一片漆黑。这可能是被开着的门吹进来的风吹灭的；无论原因如何，效果都是惊人的。
 
-"先生们，"一个声音在感官关系改变后显得异常陌生——"先生们，在听到外门关闭之前，你们不要动。"
+“先生们，”一个声音在感官关系改变后显得异常陌生——“先生们，在听到外门关闭之前，你们不要动。”
 
 接着是一阵踩踏声，然后是内门关闭的声音；最后是外门砰地一声关上，震动了整栋建筑。
 
@@ -2200,7 +2199,7 @@ A few minutes afterward a belated farmer's boy met a light wagon which was being
 John Mortonson was dead: his lines in "the tragedy 'Man'" had all been spoken and he had left the stage.
 
 ===Chinese===
-约翰·莫顿森（John Mortonson）死了：他在"人生这出悲剧"中的所有台词都已念完，他已经离开了舞台。
+约翰·莫顿森（John Mortonson）死了：他在“人生这出悲剧”中的所有台词都已念完，他已经离开了舞台。
 
 ===Original===
 The body rested in a fine mahogany coffin fitted with a plate of glass. All arrangements for the funeral had been so well attended to that had the deceased known he would doubtless have approved. The face, as it showed under the glass, was not disagreeable to look upon: it bore a faint smile, and as the death had been painless, had not been distorted beyond the repairing power of the undertaker. At two o'clock of the afternoon the friends were to assemble to pay their last tribute of respect to one who had no further need of friends and respect. The surviving members of the family came severally every few minutes to the casket and wept above the placid features beneath the glass. This did them no good; it did no good to John Mortonson; but in the presence of death reason and philosophy are silent.
@@ -2240,7 +2239,7 @@ From the opening crawled John Mortonson's cat, which lazily leapt to the floor, 
 
 ## The Realm of the Unreal / 虚幻之境
 
-### I
+### I / I
 
 ===Original===
 For a part of the distance between Auburn and Newcastle the road—first on one side of a creek and then on the other—occupies the whole bottom of the ravine, being partly cut out of the steep hillside, and partly built up with boulders removed from the creek-bed by the miners. The hills are wooded, the course of the ravine is sinuous. In a dark night careful driving is required in order not to go off into the water. The night that I have in memory was dark, the creek a torrent, swollen by a recent storm. I had driven up from Newcastle and was within about a mile of Auburn in the darkest and narrowest part of the ravine, looking intently ahead of my horse for the roadway. Suddenly I saw a man almost under the animal's nose, and reined in with a jerk that came near setting the creature upon its haunches.
@@ -2253,8 +2252,8 @@ For a part of the distance between Auburn and Newcastle the road—first on one 
 "You could hardly be expected to see me," the man replied, civilly, approaching the side of the vehicle; "and the noise of the creek prevented my hearing you."
 
 ===Chinese===
-"请原谅，"我说；"我没有看见您，先生。"
-"您不太可能看见我，"那人礼貌地回答，走近马车一侧；"溪水的声音也盖住了您的声音。"
+“请原谅，”我说；“我没有看见您，先生。”
+“您不太可能看见我，”那人礼貌地回答，走近马车一侧；“溪水的声音也盖住了您的声音。”
 
 ===Original===
 I at once recognized the voice, although five years had passed since I had heard it. I was not particularly well pleased to hear it now.
@@ -2263,15 +2262,15 @@ I at once recognized the voice, although five years had passed since I had heard
 
 ===Chinese===
 我立刻听出了那个声音，尽管我已有五年没听到它了。此刻听到它，我并不特别高兴。
-"我想您是多里莫尔博士（Dr. Dorrimore），"我说。
-"正是；而您是我好朋友曼里奇先生（Mr. Manrich）。见到您我非常高兴——这多出来的部分，"他轻笑一声补充道，"是因为我正走您的路，自然期望得到与您同车的邀请。"
+“我想您是多里莫尔博士（Dr. Dorrimore），”我说。
+“正是；而您是我好朋友曼里奇先生（Mr. Manrich）。见到您我非常高兴——这多出来的部分，”他轻笑一声补充道，“是因为我正走您的路，自然期望得到与您同车的邀请。”
 
 ===Original===
 "Which I extend with all my heart."
 That was not altogether true.
 
 ===Chinese===
-"我诚挚地发出这个邀请。"
+“我诚挚地发出这个邀请。”
 这并不全然是真话。
 
 ===Original===
@@ -2286,13 +2285,13 @@ Dr. Dorrimore thanked me as he seated himself beside me, and I drove cautiously 
 "The exact time? Good God! my friend, why do you insist? One would think﻿—but what does it matter; it is easily bedtime﻿—isn't that near enough? But, here, if you must set your watch, take mine and see for yourself."
 
 ===Chinese===
-"确切时间？天哪！朋友，你何必这么坚持？人家会以为——不过这有什么关系；马上就该就寝了——还不够接近吗？不过，既然你非要对表，就拿我这块自己看吧。"
+“确切时间？天哪！朋友，你何必这么坚持？人家会以为——不过这有什么关系；马上就该就寝了——还不够接近吗？不过，既然你非要对表，就拿我这块自己看吧。”
 
 ===Original===
 With that he detached his watch﻿—a tremendously heavy, old-fashioned one﻿—from the chain, and handed it to me; then turned away, and walking across the room to a shelf of books, began an examination of their backs. His agitation and evident distress surprised me; they appeared reasonless. Having set my watch by his, I stepped over to where he stood and said, "Thank you."
 
 ===Chinese===
-说着他从链子上解下那块沉甸甸的老式怀表递给我，然后转身走到房间另一头的书架前，开始端详书脊。他的激动与明显的不安令我惊讶——那似乎毫无道理。我按他的表对好时间，走到他站立的地方说了声"谢谢"。
+说着他从链子上解下那块沉甸甸的老式怀表递给我，然后转身走到房间另一头的书架前，开始端详书脊。他的激动与明显的不安令我惊讶——那似乎毫无道理。我按他的表对好时间，走到他站立的地方说了声“谢谢”。
 
 ===Original===
 As he took his timepiece and reattached it to the guard I observed that his hands were unsteady. With a tact upon which I greatly prided myself, I sauntered carelessly to the sideboard and took some brandy and water; then, begging his pardon for my thoughtlessness, asked him to have some and went back to my seat by the fire, leaving him to help himself, as was our custom. He did so and presently joined me at the hearth, as tranquil as ever.
@@ -2310,7 +2309,7 @@ This odd little incident occurred in my apartment, where John Bartine was passin
 "John Bartine," I said, "you must try to forgive me if I am wrong, but with the light that I have at present I cannot concede your right to go all to pieces when asked the time o' night. I cannot admit that it is proper to experience a mysterious reluctance to look your own watch in the face and to cherish in my presence, without explanation, painful emotions which are denied to me, and which are none of my business."
 
 ===Chinese===
-"约翰·巴廷，"我说，"我错了的话请你多多包涵，但以我目前的了解，我不能承认你有权在别人问个钟点时就崩溃成那样。我无法认同这样一种做法：莫名其妙地不肯面对自己的表，在我面前无端怀藏着某种我无从得知、也不关我事的痛苦情感。"
+“约翰·巴廷，”我说，“我错了的话请你多多包涵，但以我目前的了解，我不能承认你有权在别人问个钟点时就崩溃成那样。我无法认同这样一种做法：莫名其妙地不肯面对自己的表，在我面前无端怀藏着某种我无从得知、也不关我事的痛苦情感。”
 
 ===Original===
 To this ridiculous speech Bartine made no immediate reply, but sat looking gravely into the fire. Fearing that I had offended I was about to apologize and beg him to think no more about the matter, when looking me calmly in the eyes he said:
@@ -2322,13 +2321,13 @@ To this ridiculous speech Bartine made no immediate reply, but sat looking grave
 "My dear fellow, the levity of your manner does not at all disguise the hideous impudence of your demand; but happily I had already decided to tell you what you wish to know, and no manifestation of your unworthiness to hear it shall alter my decision. Be good enough to give me your attention and you shall hear all about the matter.
 
 ===Chinese===
-"亲爱的朋友，你那轻佻的态度丝毫掩饰不了你这个要求的厚颜无耻；不过幸好我已经决定告诉你你想知道的事，而你任何不配听此话的表现都不会改变我的决定。请你专心听好，我会把整件事讲给你听。
+“亲爱的朋友，你那轻佻的态度丝毫掩饰不了你这个要求的厚颜无耻；不过幸好我已经决定告诉你你想知道的事，而你任何不配听此话的表现都不会改变我的决定。请你专心听好，我会把整件事讲给你听。
 
 ===Original===
 "This watch," he said, "had been in my family for three generations before it fell to me. Its original owner, for whom it was made, was my great-grandfather, Bramwell Olcott Bartine, a wealthy planter of Colonial Virginia, and as stanch a Tory as ever lay awake nights contriving new kinds of maledictions for the head of Mr. Washington, and new methods of aiding and abetting good King George. One day this worthy gentleman had the deep misfortune to perform for his cause a service of capital importance which was not recognized as legitimate by those who suffered its disadvantages. It does not matter what it was, but among its minor consequences was my excellent ancestor's arrest one night in his own house by a party of Mr. Washington's rebels. He was permitted to say farewell to his weeping family, and was then marched away into the darkness which swallowed him up forever. Not the slenderest clue to his fate was ever found. After the war the most diligent inquiry and the offer of large rewards failed to turn up any of his captors or any fact concerning his disappearance. He had disappeared, and that was all."
 
 ===Chinese===
-"这块表，"他说，"在我家族中传了三代才到我手里。它的第一任主人——也是它最初的定制者——是我的曾祖父布兰韦尔·奥尔科特·巴廷（Bramwell Olcott Bartine），殖民地时期弗吉尼亚的一位富裕种植园主，也是最铁杆的保王党人之一，彻夜不眠地为华盛顿先生发明各种诅咒的新花样，为善良的乔治国王想出各种助纣为虐的新招。有一天，这位可敬的先生不幸为他的事业立下了一桩至关重要的功劳，而那些深受其害的人并不承认这功劳的正当性。具体做了什么无关紧要，但其若干后果之一便是：我这位优秀的曾祖父有天夜里在自己家中被华盛顿先生的一群叛军逮捕了。他被允许与哭泣的家人诀别，随后便被押入黑暗之中，永远消失了。关于他的下落，连最微小的线索都未能找到。战后最细致的调查和高额悬赏都未能找到任何一个俘虏他的人，或得知任何关于他失踪的事实。他消失了，仅此而已。"
+“这块表，”他说，“在我家族中传了三代才到我手里。它的第一任主人——也是它最初的定制者——是我的曾祖父布兰韦尔·奥尔科特·巴廷（Bramwell Olcott Bartine），殖民地时期弗吉尼亚的一位富裕种植园主，也是最铁杆的保王党人之一，彻夜不眠地为华盛顿先生发明各种诅咒的新花样，为善良的乔治国王想出各种助纣为虐的新招。有一天，这位可敬的先生不幸为他的事业立下了一桩至关重要的功劳，而那些深受其害的人并不承认这功劳的正当性。具体做了什么无关紧要，但其若干后果之一便是：我这位优秀的曾祖父有天夜里在自己家中被华盛顿先生的一群叛军逮捕了。他被允许与哭泣的家人诀别，随后便被押入黑暗之中，永远消失了。关于他的下落，连最微小的线索都未能找到。战后最细致的调查和高额悬赏都未能找到任何一个俘虏他的人，或得知任何关于他失踪的事实。他消失了，仅此而已。”
 
 ===Original===
 Something in Bartine's manner that was not in his words﻿—I hardly knew what it was﻿—prompted me to ask:
@@ -2340,13 +2339,13 @@ Something in Bartine's manner that was not in his words﻿—I hardly knew what 
 "What is your view of the matter﻿—of the justice of it?"
 
 ===Chinese===
-"你对此事怎么看——你觉得公道吗？"
+“你对此事怎么看——你觉得公道吗？”
 
 ===Original===
 "My view of it," he flamed out, bringing his clenched hand down upon the table as if he had been in a public house dicing with blackguards﻿—"my view of it is that it was a characteristically dastardly assassination by that damned traitor, Washington, and his ragamuffin rebels!"
 
 ===Chinese===
-"我的看法，"他猛然爆发，紧握的拳头砸在桌上，仿佛身处小酒馆里与无赖们掷骰子一般——"我的看法是，那正是那个该死的叛徒华盛顿和他那帮乌合之众叛匪的一贯做法——卑鄙无耻的暗杀！"
+“我的看法，”他猛然爆发，紧握的拳头砸在桌上，仿佛身处小酒馆里与无赖们掷骰子一般——“我的看法是，那正是那个该死的叛徒华盛顿和他那帮乌合之众叛匪的一贯做法——卑鄙无耻的暗杀！”
 
 ===Original===
 For some minutes nothing was said: Bartine was recovering his temper, and I waited. Then I said:
@@ -2358,13 +2357,13 @@ For some minutes nothing was said: Bartine was recovering his temper, and I wait
 "Was that all?"
 
 ===Chinese===
-"就这些吗？"
+“就这些吗？”
 
 ===Original===
 "No—there was something else. A few weeks after my great-grandfather's arrest his watch was found lying on the porch at the front door of his dwelling. It was wrapped in a sheet of letter paper bearing the name of Rupert Bartine, his only son, my grandfather. I am wearing that watch."
 
 ===Chinese===
-"不——还有别的情况。我曾祖父被捕几周后，他的表被发现搁在他家前门的门廊上。表用一张信纸包着，纸上写着鲁珀特·巴廷（Rupert Bartine）的名字——他是曾祖父唯一的儿子，也就是我的祖父。我戴的就是那块表。"
+“不——还有别的情况。我曾祖父被捕几周后，他的表被发现搁在他家前门的门廊上。表用一张信纸包着，纸上写着鲁珀特·巴廷（Rupert Bartine）的名字——他是曾祖父唯一的儿子，也就是我的祖父。我戴的就是那块表。”
 
 ===Original===
 Bartine paused. His usually restless black eyes were staring fixedly into the grate, a point of red light in each, reflected from the glowing coals. He seemed to have forgotten me. A sudden threshing of the branches of a tree outside one of the windows, and almost at the same instant a rattle of rain against the glass, recalled him to a sense of his surroundings. A storm had risen, heralded by a single gust of wind, and in a few moments the steady plash of the water on the pavement was distinctly heard. I hardly know why I relate this incident; it seemed somehow to have a certain significance and relevancy which I am unable now to discern. It at least added an element of seriousness, almost solemnity. Bartine resumed:
@@ -2376,13 +2375,13 @@ Bartine paused. His usually restless black eyes were staring fixedly into the gr
 "I have a singular feeling toward this watch﻿—a kind of affection for it; I like to have it about me, though partly from its weight, and partly for a reason I shall now explain, I seldom carry it. The reason is this: Every evening when I have it with me I feel an unaccountable desire to open and consult it, even if I can think of no reason for wishing to know the time. But if I yield to it, the moment my eyes rest upon the dial I am filled with a mysterious apprehension﻿—a sense of imminent calamity. And this is the more insupportable the nearer it is to eleven o'clock﻿—by this watch, no matter what the actual hour may be. After the hands have registered eleven the desire to look is gone; I am entirely indifferent. Then I can consult the thing as often as I like, with no more emotion than you feel in looking at your own. Naturally I have trained myself not to look at that watch in the evening before eleven; nothing could induce me. Your insistence this evening upset me a trifle. I felt very much as I suppose an opium-eater might feel if his yearning for his special and particular kind of hell were reinforced by opportunity and advice."
 
 ===Chinese===
-"我对这块表怀有一种奇特的感情——一种依恋；我喜欢把它带在身边，但部分是因为它的分量，部分是因为我现在要说明的原因，我很少随身携带它。原因是这样的：每天晚上带着它时，我都会产生一种难以解释的冲动，想打开它看看时间，即使我想不出有什么理由需要知道几点钟。但如果我顺从了这种冲动，一旦目光落到表盘上，我便会被一种莫名的恐惧攫住——一种大难临头的感觉。而且越接近十一点——以这块表为准，不论实际几点——这种感觉就越是难以忍受。时针走过十一点之后，看表的欲望便消失了；我完全无动于衷。那时我可以随意查看这块表，和你看自己的表时一样毫无波澜。自然，我已养成习惯在晚上十一点之前不去看那块表；什么也不能诱使我去看。今晚你的坚持让我多少有些不安。我觉得那种感觉就好比一个瘾君子，正渴望着属于他自己的那种特别的地狱，却偏偏被人递上了机会和建议。"
+“我对这块表怀有一种奇特的感情——一种依恋；我喜欢把它带在身边，但部分是因为它的分量，部分是因为我现在要说明的原因，我很少随身携带它。原因是这样的：每天晚上带着它时，我都会产生一种难以解释的冲动，想打开它看看时间，即使我想不出有什么理由需要知道几点钟。但如果我顺从了这种冲动，一旦目光落到表盘上，我便会被一种莫名的恐惧攫住——一种大难临头的感觉。而且越接近十一点——以这块表为准，不论实际几点——这种感觉就越是难以忍受。时针走过十一点之后，看表的欲望便消失了；我完全无动于衷。那时我可以随意查看这块表，和你看自己的表时一样毫无波澜。自然，我已养成习惯在晚上十一点之前不去看那块表；什么也不能诱使我去看。今晚你的坚持让我多少有些不安。我觉得那种感觉就好比一个瘾君子，正渴望着属于他自己的那种特别的地狱，却偏偏被人递上了机会和建议。”
 
 ===Original===
 "Now that is my story, and I have told it in the interest of your trumpery science; but if on any evening hereafter you observe me wearing this damnable watch, and you have the thoughtfulness to ask me the hour, I shall beg leave to put you to the inconvenience of being knocked down."
 
 ===Chinese===
-"这就是我的故事，我讲出来是为了你那微不足道的科学；不过今后若哪个晚上你看到我戴着这块该死的表，还好心地问我几点钟，我只好请你承受被打倒在地的不便了。"
+“这就是我的故事，我讲出来是为了你那微不足道的科学；不过今后若哪个晚上你看到我戴着这块该死的表，还好心地问我几点钟，我只好请你承受被打倒在地的不便了。”
 
 ===Original===
 His humor did not amuse me. I could see that in relating his delusion he was again somewhat disturbed. His concluding smile was positively ghastly, and his eyes had resumed something more than their old restlessness; they shifted hither and thither about the room with apparent aimlessness and I fancied had taken on a wild expression, such as is sometimes observed in cases of dementia. Perhaps this was my own imagination, but at any rate I was now persuaded that my friend was afflicted with a most singular and interesting monomania. Without, I trust, any abatement of my affectionate solicitude for him as a friend, I began to regard him as a patient, rich in possibilities of profitable study. Why not? Had he not described his delusion in the interest of science? Ah, poor fellow, he was doing more for science than he knew: not only his story but himself was in evidence. I should cure him if I could, of course, but first I should make a little experiment in psychology﻿—nay, the experiment itself might be a step in his restoration.
@@ -2394,7 +2393,7 @@ His humor did not amuse me. I could see that in relating his delusion he was aga
 "That is very frank and friendly of you, Bartine," I said cordially, "and I'm rather proud of your confidence. It is all very odd, certainly. Do you mind showing me the watch?"
 
 ===Chinese===
-"巴廷，你如此坦诚友好，我很欣慰，"我热忱地说，"而且我颇为你的信任感到自豪。这一切确实非常奇怪。你能让我看看那块表吗？"
+“巴廷，你如此坦诚友好，我很欣慰，”我热忱地说，“而且我颇为你的信任感到自豪。这一切确实非常奇怪。你能让我看看那块表吗？”
 
 ===Original===
 He detached it from his waistcoat, chain and all, and passed it to me without a word. The case was of gold, very thick and strong, and singularly engraved. After closely examining the dial and observing that it was nearly twelve o'clock, I opened it at the back and was interested to observe an inner case of ivory, upon which was painted a miniature portrait in that exquisite and delicate manner which was in vogue during the eighteenth century.
@@ -2406,19 +2405,19 @@ He detached it from his waistcoat, chain and all, and passed it to me without a 
 "Why, bless my soul!" I exclaimed, feeling a sharp artistic delight﻿—"how under the sun did you get that done? I thought miniature painting on ivory was a lost art."
 
 ===Chinese===
-"哎呀，天哪！"我惊叹道，感到一种强烈而锐利的艺术快感——"你到底是怎么弄到的？我以为象牙微型画已经失传了呢。"
+“哎呀，天哪！”我惊叹道，感到一种强烈而锐利的艺术快感——“你到底是怎么弄到的？我以为象牙微型画已经失传了呢。”
 
 ===Original===
 "That," he replied, gravely smiling, "is not I; it is my excellent great-grandfather, the late Bramwell Olcott Bartine, Esquire, of Virginia. He was younger then than later﻿—about my age, in fact. It is said to resemble me; do you think so?"
 
 ===Chinese===
-"那，"他微笑着，神情严肃地答道，"不是我；那是我优秀的曾祖父，已故弗吉尼亚的布兰韦尔·奥尔科特·巴廷先生。他那时比后来年轻——其实跟我现在差不多大。据说他跟我很像，你觉得呢？"
+“那，”他微笑着，神情严肃地答道，“不是我；那是我优秀的曾祖父，已故弗吉尼亚的布兰韦尔·奥尔科特·巴廷先生。他那时比后来年轻——其实跟我现在差不多大。据说他跟我很像，你觉得呢？”
 
 ===Original===
 "Resemble you? I should say so! Barring the costume, which I supposed you to have assumed out of compliment to the art﻿—or for *vraisemblance*, so to say﻿—and the no mustache, that portrait is you in every feature, line, and expression."
 
 ===Chinese===
-"跟你像？那还用说！除了那身衣裳——我想你穿它是为了向这门艺术致敬，或者说，为了求个*逼真*——还有没留胡子这一点，那幅画在每一个特征、每一条线条、每一种表情上都跟你一模一样。"
+“跟你像？那还用说！除了那身衣裳——我想你穿它是为了向这门艺术致敬，或者说，为了求个*逼真*——还有没留胡子这一点，那幅画在每一个特征、每一条线条、每一种表情上都跟你一模一样。”
 
 ===Original===
 No more was said at that time. Bartine took a book from the table and began reading. I heard outside the incessant plash of the rain in the street. There were occasional hurried footfalls on the sidewalks; and once a slower, heavier tread seemed to cease at my door﻿—a policeman, I thought, seeking shelter in the doorway. The boughs of the trees tapped significantly on the window panes, as if asking for admittance. I remember it all through these years and years of a wiser, graver life.
@@ -2436,7 +2435,7 @@ Seeing myself unobserved, I took the old-fashioned key that dangled from the cha
 "I think you said," I began, with assumed carelessness, "that after eleven the sight of the dial no longer affects you. As it is now nearly twelve"﻿—looking at my own timepiece﻿—"perhaps, if you don't resent my pursuit of proof, you will look at it now."
 
 ===Chinese===
-"我想你说过，"我故作漫不经心地开口道，"十一点过后表盘的景象就不会再影响你了。既然现在快十二点了"——我看了看自己的表——"或许，你不介意我求证一下的话，现在看一眼吧。"
+“我想你说过，”我故作漫不经心地开口道，“十一点过后表盘的景象就不会再影响你了。既然现在快十二点了”——我看了看自己的表——“或许，你不介意我求证一下的话，现在看一眼吧。”
 
 ===Original===
 He smiled good-humoredly, pulled out the watch again, opened it, and instantly sprang to his feet with a cry that Heaven has not had the mercy to permit me to forget! His eyes, their blackness strikingly intensified by the pallor of his face, were fixed upon the watch, which he clutched in both hands. For some time he remained in that attitude without uttering another sound; then, in a voice that I should not have recognized as his, he said:
@@ -2448,7 +2447,7 @@ He smiled good-humoredly, pulled out the watch again, opened it, and instantly s
 "Damn you! it is two minutes to eleven!"
 
 ===Chinese===
-"你这该死的！现在差两分十一点！"
+“你这该死的！现在差两分十一点！”
 
 ===Original===
 I was not unprepared for some such outbreak, and without rising replied, calmly enough:
@@ -2460,13 +2459,13 @@ I was not unprepared for some such outbreak, and without rising replied, calmly 
 "I beg your pardon; I must have misread your watch in setting my own by it."
 
 ===Chinese===
-"对不起；我刚才对表的时候一定是看错了你的表。"
+“对不起；我刚才对表的时候一定是看错了你的表。”
 
 ===Original===
 He shut the case with a sharp snap and put the watch in his pocket. He looked at me and made an attempt to smile, but his lower lip quivered and he seemed unable to close his mouth. His hands, also, were shaking, and he thrust them, clenched, into the pockets of his sack-coon. The courageous spirit was manifestly endeavoring to subdue the coward body. The effort was too great; he began to sway from side to side, as from vertigo, and before I could spring from my chair to support him his knees gave way and he pitched awkwardly forward and fell upon his face. I sprang to assist him to rise; but when John Bartine rises we shall all rise.
 
 ===Chinese===
-他"啪"地一声合上表壳，把表塞进衣袋。他看着我，试图挤出一个笑容，但下唇不停地颤抖，似乎合不拢嘴。他的手也在发抖，紧握着拳头插进了短外套的口袋。勇敢的灵魂显然在竭力压制怯懦的肉体。然而力不从心；他开始左右摇晃，仿佛眩晕，还没等我从椅子上跳起来扶他，他的膝盖便一软，笨拙地朝前栽倒在地。我赶紧上前去扶他起来；但约翰·巴廷再站起来的那天，就是我们所有人都要复活的日子。
+他“啪”地一声合上表壳，把表塞进衣袋。他看着我，试图挤出一个笑容，但下唇不停地颤抖，似乎合不拢嘴。他的手也在发抖，紧握着拳头插进了短外套的口袋。勇敢的灵魂显然在竭力压制怯懦的肉体。然而力不从心；他开始左右摇晃，仿佛眩晕，还没等我从椅子上跳起来扶他，他的膝盖便一软，笨拙地朝前栽倒在地。我赶紧上前去扶他起来；但约翰·巴廷再站起来的那天，就是我们所有人都要复活的日子。
 
 ===Original===
 The postmortem examination disclosed nothing; every organ was normal and sound. But when the body had been prepared for burial a faint dark circle was seen to have developed around the neck; at least I was so assured by several persons who said they saw it, but of my own knowledge I cannot say if that was true.
@@ -2488,7 +2487,7 @@ As to John Bartine, my friend, my patient for five minutes, and﻿—Heaven forg
 
 ## The Damned Thing / 该死的东西
 
-### I One Does Not Always Eat What Is on the Table / 一 人并非总是吃桌上的东西
+### I One Does Not Always Eat What Is on the Table / I 人并非总是吃桌上的东西
 
 ===Original===
 By the light of a tallow candle which had been placed on one end of a rough table a man was reading something written in a book. It was an old account book, greatly worn; and the writing was not, apparently, very legible, for the man sometimes held the page close to the flame of the candle to get a stronger light on it. The shadow of the book would then throw into obscurity a half of the room, darkening a number of faces and figures; for besides the reader, eight other men were present. Seven of them sat against the rough log walls, silent, motionless, and the room being small, not very far from the table. By extending a arm any one of them could have touched the eighth man, who lay on the table, face upward, partly covered by a sheet, his arms at his sides. He was dead.
@@ -2500,13 +2499,13 @@ By the light of a tallow candle which had been placed on one end of a rough tabl
 The man with the book was not reading aloud, and no one spoke; all seemed to be waiting for something to occur; the dead man only was without expectation. From the blank darkness outside came in, through the aperture that served for a window, all the ever unfamiliar noises of night in the wilderness—the long nameless note of a distant coyote; the stilly pulsing thrill of tireless insects in trees; strange cries of night birds, so different from those of the birds of day; the drone of great blundering beetles, and all that mysterious chorus of small sounds that seem always to have been but half heard when they have suddenly ceased, as if conscious of an indiscretion. But nothing of all this was noted in that company; its members were not overmuch addicted to idle interest in matters of no practical importance; that was obvious in every line of their rugged faces—obvious even in the dim light of the single candle. They were evidently men of the vicinity—farmers and woodsmen.
 
 ===Chinese===
-读书的人没有朗出声来，也没有人说话；所有人都似乎在等待某事发生；只有死者无所期待。从外面漆黑的虚空中，透过充当窗户的孔洞，传来荒野夜晚那始终令人陌生的声响——远处郊狼悠长而无名的嗥叫；树木中不知疲倦的昆虫那安静而脉动的颤鸣；夜鸟的怪异啼叫，与白日鸟儿的鸣叫截然不同；笨拙的大甲虫的嗡鸣，以及那神秘的小声音合唱——它们似乎总是在戛然而止时才被半意识地听到，仿佛意识到自己失了分寸。但在场的人没有注意到这些；他们对那些无关紧要的闲事并不太感兴趣；这在他们粗犷面孔的每一道线条中都显而易见——即便在一支蜡烛的昏暗光线下也是如此。他们显然是附近的居民——农夫和樵夫。
+读书的人没有读出声来，也没有人说话；所有人都似乎在等待某事发生；只有死者无所期待。从外面漆黑的虚空中，透过充当窗户的孔洞，传来荒野夜晚那始终令人陌生的声响——远处郊狼悠长而无名的嗥叫；树木中不知疲倦的昆虫那安静而脉动的颤鸣；夜鸟的怪异啼叫，与白日鸟儿的鸣叫截然不同；笨拙的大甲虫的嗡鸣，以及那神秘的小声音合唱——它们似乎总是在戛然而止时才被半意识地听到，仿佛意识到自己失了分寸。但在场的人没有注意到这些；他们对那些无关紧要的闲事并不太感兴趣；这在他们粗犷面孔的每一道线条中都显而易见——即便在一支蜡烛的昏暗光线下也是如此。他们显然是附近的居民——农夫和樵夫。
 
 ===Original===
 The person reading was a trifle different; one would have said of him that he was of the world, worldly, albeit there was that in his attire which attested a certain fellowship with the organisms of his environment. His coat would hardly have passed muster in San Francisco; his footgear was not of urban origin, and the hat that lay by him on the floor (he was the only one uncovered) was such that if one had considered it as an article of mere personal adornment he would have missed its meaning. In countenance the man was rather prepossessing, with just a hint of sternness; though that he may have assumed or cultivated, as appropriate to one in authority. For he was a coroner. It was by virtue of his office that he had possession of the book in which he was reading; it had been found among the dead man's effects—in his cabin, where the inquest was now taking place.
 
 ===Chinese===
-读书的人略有不同；人们会说他属于尘世、深谙世故，尽管他的衣着表明他与周遭的生物有着某种亲近。他的外套在旧金山恐怕过不了关；他的鞋履并非城市出身，躺在他身旁地板上的帽子（他是唯一没戴帽子的人）如果仅被视为个人装饰品，那便误解了它的意义。此人面相颇为令人好感，带着一丝威严；尽管那可能是他刻意摆出或培养的，以符合一个掌权者的身份。因为他是一名验尸官（coroner）。正是凭借他的职务之便，他才持有手中这本簿子；它是在死者遗物中找到的——就在他的小屋里，验尸审讯（inquest）正在进行。
+读书的人略有不同；人们会说他属于尘世、深谙世故，尽管他的衣着表明他与周遭的生物有着某种亲近。他的外套在旧金山恐怕过不了关；他的鞋履并非城市出身，躺在他身旁地板上的帽子（他是唯一没戴帽子的人）如果仅被视为个人装饰品，那便误解了它的意义。此人面相颇具亲和力，带着一丝威严；尽管那可能是他刻意摆出或培养的，以符合一个掌权者的身份。因为他是一名验尸官（coroner）。正是凭借他的职务之便，他才持有手中这本簿子；它是在死者遗物中找到的——就在他的小屋里，验尸审讯（inquest）正在进行。
 
 ===Original===
 When the coroner had finished reading he put the book into his breast pocket. At that moment the door was pushed open and a young man entered. He, clearly, was not of mountain birth and breeding: he was clad as those who dwell in cities. His clothing was dusty, however, as from travel. He had, in fact, been riding hard to attend the inquest.
@@ -2524,13 +2523,13 @@ The coroner nodded; no one else greeted him.
 "We have waited for you," said the coroner. "It is necessary to have done with this business tonight."
 
 ===Chinese===
-"我们一直在等你，"验尸官说，"今晚必须把这件事了结。"
+“我们一直在等你，”验尸官说，“今晚必须把这件事了结。”
 
 ===Original===
 The young man smiled. "I am sorry to have kept you," he said. "I went away, not to evade your summons, but to post to my newspaper an account of what I suppose I am called back to relate."
 
 ===Chinese===
-年轻人微微一笑。"很抱歉让你们久等了，"他说，"我离开不是为了躲避传唤，而是去向我的报社寄一篇关于我猜想自己被叫回来要讲述之事的报道。"
+年轻人微微一笑。“很抱歉让你们久等了，”他说，“我离开不是为了躲避传唤，而是去向我的报社寄一篇关于我猜想自己被叫回来要讲述之事的报道。”
 
 ===Original===
 The coroner smiled.
@@ -2542,31 +2541,31 @@ The coroner smiled.
 "The account that you posted to your newspaper," he said, "differs, probably, from that which you will give here under oath."
 
 ===Chinese===
-"你寄给报社的那篇报道，"他说，"大概与你在这里宣誓后要作的陈述有所不同。"
+“你寄给报社的那篇报道，”他说，“大概与你在这里宣誓后要作的陈述有所不同。”
 
 ===Original===
 "That," replied the other, rather hotly and with a visible flush, "is as you please. I used manifold paper and have a copy of what I sent. It was not written as news, for it is incredible, but as fiction. It may go as a part of my testimony under oath."
 
 ===Chinese===
-"那个，"对方略带激动地回答，脸涨得通红，"悉听尊便。我用的是复写纸，寄出的那份有底稿。我写的不是新闻，因为它令人难以置信，而是小说。它可以作为我宣誓证词的一部分。"
+“那个，”对方略带激动地回答，脸涨得通红，“悉听尊便。我用的是复写纸，寄出的那份有底稿。我写的不是新闻，因为它令人难以置信，而是小说。它可以作为我宣誓证词的一部分。”
 
 ===Original===
 "But you say it is incredible."
 
 ===Chinese===
-"但你说它令人难以置信。"
+“但你说它令人难以置信。”
 
 ===Original===
 "That is nothing to you, sir, if I also swear that it is true."
 
 ===Chinese===
-"先生，那与您无关，如果我也发誓它是真的话。"
+“先生，那与您无关，如果我也发誓它是真的话。”
 
 ===Original===
 The coroner was silent for a time, his eyes upon the floor. The men about the sides of the cabin talked in whispers, but seldom withdrew their gaze from the face of the corpse. Presently the coroner lifted his eyes and said: "We will resume the inquest."
 
 ===Chinese===
-验尸官沉默了一会儿，目光落在地板上。小屋两侧的人们低声交谈，但很少把目光从死者脸上移开。不久，验尸官抬起眼睛说："我们继续验尸审讯。"
+验尸官沉默了一会儿，目光落在地板上。小屋两侧的人们低声交谈，但很少把目光从死者脸上移开。不久，验尸官抬起眼睛说：“我们继续验尸审讯。”
 
 ===Original===
 The men removed their hats. The witness was sworn.
@@ -2578,79 +2577,79 @@ The men removed their hats. The witness was sworn.
 "What is your name?" the coroner asked.
 
 ===Chinese===
-"你叫什么名字？"验尸官问。
+“你叫什么名字？”验尸官问。
 
 ===Original===
 "William Harker."
 
 ===Chinese===
-"威廉·哈克（William Harker）。"
+“威廉·哈克（William Harker）。”
 
 ===Original===
 "Age?"
 
 ===Chinese===
-"年龄？"
+“年龄？”
 
 ===Original===
 "Twenty-seven."
 
 ===Chinese===
-"二十七岁。"
+“二十七岁。”
 
 ===Original===
 "You knew the deceased, Hugh Morgan?"
 
 ===Chinese===
-"你认识死者休·摩根（Hugh Morgan）？"
+“你认识死者休·摩根（Hugh Morgan）？”
 
 ===Original===
 "Yes."
 
 ===Chinese===
-"认识。"
+“认识。”
 
 ===Original===
 "You were with him when he died?"
 
 ===Chinese===
-"他死时你在场？"
+“他死时你在场？”
 
 ===Original===
 "Near him."
 
 ===Chinese===
-"在他附近。"
+“在他附近。”
 
 ===Original===
 "How did that happen—your presence, I mean?"
 
 ===Chinese===
-"那是怎么发生的——我是说你为何在场？"
+“那是怎么发生的——我是说你为何在场？”
 
 ===Original===
 "I was visiting him at this place to shoot and fish. A part of my purpose, however, was to study him and his odd, solitary way of life. He seemed a good model for a character in fiction. I sometimes write stories."
 
 ===Chinese===
-"我来这里拜访他，打猎钓鱼。不过我的部分目的是研究他以及他那古怪、孤独的生活方式。他似乎是小说人物的好素材。我有时写故事。"
+“我来这里拜访他，打猎钓鱼。不过我的部分目的是研究他以及他那古怪、孤独的生活方式。他似乎是小说人物的好素材。我有时写故事。”
 
 ===Original===
 "I sometimes read them."
 
 ===Chinese===
-"我有时读故事。"
+“我有时读故事。”
 
 ===Original===
 "Thank you."
 
 ===Chinese===
-"谢谢。"
+“谢谢。”
 
 ===Original===
 "Stories in general—not yours."
 
 ===Chinese===
-"读的是一般的故事——不是你的。"
+“读的是一般的故事——不是你的。”
 
 ===Original===
 Some of the jurors laughed. Against a sombre background humor shows high lights. Soldiers in the intervals of battle laugh easily, and a jest in the death chamber conquers by surprise.
@@ -2662,7 +2661,7 @@ Some of the jurors laughed. Against a sombre background humor shows high lights.
 "Relate the circumstances of this man's death," said the coroner. "You may use any notes or memoranda that you please."
 
 ===Chinese===
-"请讲述这个人死亡的经过，"验尸官说，"你可以使用任何你想要的笔记或备忘录。"
+“请讲述这个人死亡的经过，”验尸官说，“你可以使用任何你想要的笔记或备忘录。”
 
 ===Original===
 The witness understood. Pulling a manuscript from his breast pocket he held it near the candle and turning the leaves until he found the passage that he wanted began to read.
@@ -2838,7 +2837,7 @@ As he spoke, the maiden, clad in glittering garments, met him in the path with a
 “I am come again,” she said, “to dwell with thee if thou wilt now have me, for none else will. Thou mayest have learned wisdom, and art willing to take me as I am, nor care to know.”
 
 ===Chinese===
-“我又来了，”她说，“若你现在愿意接纳我，便与你同住，因为无人再会要你。你或许已学会了智慧，愿意接受我本来的样子，并且不追问来历。”
+“我又来了，”她说，“若你现在愿意接纳我，便与你同住，因为别人都不会接纳我。你或许已学会了智慧，愿意接受我本来的样子，并且不追问来历。”
 
 ===Original===
 Haïta threw himself at her feet. “Beautiful being,” he cried, “if thou wilt but deign to accept all the devotion of my heart and soul—after Hastur be served—it is thine forever. But, alas! thou art capricious and wayward. Before tomorrow’s sun I may lose thee again. Promise, I beseech thee, that however in my ignorance I may offend, thou wilt forgive and remain always with me.”
@@ -2914,7 +2913,7 @@ I observed in the herbage a number of weatherworn stones, evidently shaped with 
 Filled with these reflections, I was for some time heedless of the sequence of my own experiences, but soon I thought, "How came I hither?" A moment's reflection seemed to make this all clear and explain at the same time, though in a disquieting way, the singular character with which my fancy had invested all that I saw or heard. I was ill. I remembered now that I had been prostrated by a sudden fever, and that my family had told me that in my periods of delirium I had constantly cried out for liberty and air, and had been held in bed to prevent my escape out-of-doors. Now I had eluded the vigilance of my attendants and had wandered hither to—to where? I could not conjecture. Clearly I was at a considerable distance from the city where I dwelt—the ancient and famous city of Carcosa.
 
 ===Chinese===
-我沉浸在这些思绪中，一度忽略了自己的经历前后的关联，但不久我想到："我是怎么来到这里的？"片刻的思索似乎使一切都清楚了，同时也令人不安地解释了我所见所闻为何都带上了奇异的色彩。我病了。我想起来了，我曾因一场突如其来的高烧而倒下，家人告诉我，在我谵妄发作时，我不断呼喊要自由、要空气，他们不得不把我按在床上以防我跑出门外。如今我已躲开了看护者的看守，游荡到了这里——到了哪里？我无从猜测。显然，我离我所居住的城市——那座古老而著名的卡科萨城（Carcosa）——相距甚远。
+我沉浸在这些思绪中，一度忽略了自己的经历前后的关联，但不久我想到：“我是怎么来到这里的？”片刻的思索似乎使一切都清楚了，同时也令人不安地解释了我所见所闻为何都带上了奇异的色彩。我病了。我想起来了，我曾因一场突如其来的高烧而倒下，家人告诉我，在我谵妄发作时，我不断呼喊要自由、要空气，他们不得不把我按在床上以防我跑出门外。如今我已躲开了看护者的看守，游荡到了这里——到了哪里？我无从猜测。显然，我离我所居住的城市——那座古老而著名的卡科萨城（Carcosa）——相距甚远。
 
 ===Original===
 No signs of human life were anywhere visible nor audible; no rising smoke, no watchdog's bark, no lowing of cattle, no shouts of children at play—nothing but that dismal burial-place, with its air of mystery and dread, due to my own disordered brain. Was I not becoming again delirious, there beyond human aid? Was it not indeed *all* an illusion of my madness? I called aloud the names of my wives and sons, reached out my hands in search of theirs, even as I walked among the crumbling stones and in the withered grass.
@@ -2932,7 +2931,7 @@ A noise behind me caused me to turn about. A wild animal—a lynx—was approach
 A moment later a man's head appeared to rise out of the ground a short distance away. He was ascending the farther slope of a low hill whose crest was hardly to be distinguished from the general level. His whole figure soon came into view against the background of gray cloud. He was half naked, half clad in skins. His hair was unkempt, his beard long and ragged. In one hand he carried a bow and arrow; the other held a blazing torch with a long trail of black smoke. He walked slowly and with caution, as if he feared falling into some open grave concealed by the tall grass. This strange apparition surprised but did not alarm, and taking such a course as to intercept him I met him almost face to face, accosting him with the familiar salutation, "God keep you."
 
 ===Chinese===
-片刻之后，不远处一个男人的头仿佛从地面升起。他正攀上一座矮丘的远坡，那丘顶几乎与周围的地面难以区分。很快，他的整个身影在灰色云幕的衬托下显现出来。他半裸着身子，半穿着兽皮。头发蓬乱，胡须又长又乱。一只手握着弓箭；另一只手擎着一支燃烧的火炬，拖着长长的黑烟。他行走缓慢而谨慎，仿佛害怕掉进高草掩盖下的某个敞开的坟墓。这奇怪的出现令我惊讶但并不使我恐惧，我走上前去拦截他，几乎面对面地相遇了，便以惯常的问候向他打招呼："愿上帝保佑你。"
+片刻之后，不远处一个男人的头仿佛从地面升起。他正攀上一座矮丘的远坡，那丘顶几乎与周围的地面难以区分。很快，他的整个身影在灰色云幕的衬托下显现出来。他半裸着身子，半穿着兽皮。头发蓬乱，胡须又长又乱。一只手握着弓箭；另一只手擎着一支燃烧的火炬，拖着长长的黑烟。他行走缓慢而谨慎，仿佛害怕掉进高草掩盖下的某个敞开的坟墓。这奇怪的出现令我惊讶但并不使我恐惧，我走上前去拦截他，几乎面对面地相遇了，便以惯常的问候向他打招呼：“愿上帝保佑你。”
 
 ===Original===
 He gave no heed, nor did he arrest his pace.
@@ -2944,7 +2943,7 @@ The man broke into a barbarous chant in an unknown tongue, passing on and away.
 ===Chinese===
 他没有理会，也没有停下脚步。
 
-"好心的陌生人，"我接着说，"我病了，迷路了。求求你，给我指路去卡科萨。"
+“好心的陌生人，”我接着说，“我病了，迷路了。求求你，给我指路去卡科萨。”
 
 那人突然用一种陌生的语言唱起粗犷的歌谣，继续前行，走远了。
 
@@ -3012,13 +3011,13 @@ A man stepped out of the darkness into the little illuminated circle about our f
 Nobody controverted his statement; he was himself proof of its truth, for he was not of our party and must have been somewhere near when we camped. Moreover, he must have companions not far away; it was not a place where one would be living or traveling alone. For more than a week we had seen, besides ourselves and our animals, only such living things as rattlesnakes and horned toads. In an Arizona desert one does not long coexist with only such creatures as these: one must have pack animals, supplies, arms—"an outfit." And all these imply comrades. It was perhaps a doubt as to what manner of men this unceremonious stranger's comrades might be, together with something in his words interpretable as a challenge, that caused every man of our half-dozen "gentlemen adventurers" to rise to a sitting posture and lay his hand upon a weapon—an act signifying, in that time and place, a policy of expectation. The stranger gave the matter no attention and began again to speak in the same deliberate, uninflected monotone in which he had delivered his first sentence:
 
 ===Chinese===
-没有人反驳他的说法；他本身就是其真实性的证明，因为他不属于我们队伍，而且在我们扎营时一定就在附近某处。此外，他一定有同伴在不远处；这不是一个人会独自生活或旅行的地方。一个多星期以来，除了我们自己和我们的牲口，我们只见到响尾蛇和角蜥这类生物。在亚利桑那沙漠里，一个人无法长久地只与这类生物共存：必须有驮畜、补给、武器——一套完整的行装。而所有这些都意味着同伴。或许正是对这位不拘礼节的陌生人的同伴会是何等人物的疑虑，加上他话语中某种可解读为挑战的意味，使得我们这六位"绅士冒险家"中的每一个人都坐起身来，将手放在武器上——在当时当地，这个动作意味着一种戒备的姿态。陌生人对此毫不在意，继续以他讲述第一句话时那种从容、平淡的语调说下去：
+没有人反驳他的说法；他本身就是其真实性的证明，因为他不属于我们队伍，而且在我们扎营时一定就在附近某处。此外，他一定有同伴在不远处；这不是一个人会独自生活或旅行的地方。一个多星期以来，除了我们自己和我们的牲口，我们只见到响尾蛇和角蜥这类生物。在亚利桑那沙漠里，一个人无法长久地只与这类生物共存：必须有驮畜、补给、武器——一套完整的行装。而所有这些都意味着同伴。或许正是对这位不拘礼节的陌生人的同伴会是何等人物的疑虑，加上他话语中某种可解读为挑战的意味，使得我们这六位“绅士冒险家”中的每一个人都坐起身来，将手放在武器上——在当时当地，这个动作意味着一种戒备的姿态。陌生人对此毫不在意，继续以他讲述第一句话时那种从容、平淡的语调说下去：
 
 ===Original===
 "Thirty years ago Ramon Gallegos, William Shaw, George W. Kent and Berry Davis, all of Tucson, crossed the Santa Catalina mountains and traveled due west, as nearly as the configuration of the country permitted. We were prospecting and it was our intention, if we found nothing, to push through to the Gila river at some point near Big Bend, where we understood there was a settlement. We had a good outfit but no guide—just Ramon Gallegos, William Shaw, George W. Kent and Berry Davis."
 
 ===Chinese===
-"三十年前，拉蒙·加列戈斯（Ramon Gallegos）、威廉·肖（William Shaw）、乔治·W·肯特（George W. Kent）和贝里·戴维斯（Berry Davis），都是图森人，翻越了圣卡塔利娜山脉，尽可能向正西方向行进，受地形所限。我们是在勘探，打算如果什么也没找到，就推进到大弯附近的某个地方进入吉拉河，据我们所知那里有个定居点。我们有一套很好的行装，但没有向导——只有拉蒙·加列戈斯、威廉·肖、乔治·W·肯特和贝里·戴维斯。"
+“三十年前，拉蒙·加列戈斯（Ramon Gallegos）、威廉·肖（William Shaw）、乔治·W·肯特（George W. Kent）和贝里·戴维斯（Berry Davis），都是图森人，翻越了圣卡塔利娜山脉，尽可能向正西方向行进，受地形所限。我们是在勘探，打算如果什么也没找到，就推进到大弯附近的某个地方进入吉拉河，据我们所知那里有个定居点。我们有一套很好的行装，但没有向导——只有拉蒙·加列戈斯、威廉·肖、乔治·W·肯特和贝里·戴维斯。”
 
 ===Original===
 The man repeated the names slowly and distinctly, as if to fix them in the memories of his audience, every member of which was now attentively observing him, but with a slackened apprehension regarding his possible companions somewhere in the darkness that seemed to enclose us like a black wall; in the manner of this volunteer historian was no suggestion of an unfriendly purpose. His act was rather that of a harmless lunatic than an enemy. We were not so new to the country as not to know that the solitary life of many a plainsman had a tendency to develop eccentricities of conduct and character not always easily distinguishable from mental aberration. A man is like a tree: in a forest of his fellows he will grow as straight as his generic and individual nature permits; alone in the open, he yields to the deforming stresses and tortions that environ him. Some such thoughts were in my mind as I watched the man from the shadow of my hat, pulled low to shut out the firelight. A witless fellow, no doubt, but what could he be doing there in the heart of a desert?
@@ -3042,157 +3041,157 @@ Nobody having broken silence the visitor went on to say:
 "This country was not then what it is now. There was not a ranch between the Gila and the Gulf. There was a little game here and there in the mountains, and near the infrequent water-holes grass enough to keep our animals from starvation. If we should be so fortunate as to encounter no Indians we might get through. But within a week the purpose of the expedition had altered from discovery of wealth to preservation of life. We had gone too far to go back, for what was ahead could be no worse than what was behind; so we pushed on, riding by night to avoid Indians and the intolerable heat, and concealing ourselves by day as best we could. Sometimes, having exhausted our supply of wild meat and emptied our casks, we were days without food or drink; then a water-hole or a shallow pool in the bottom of an arroyo so restored our strength and sanity that we were able to shoot some of the wild animals that sought it also. Sometimes it was a bear, sometimes an antelope, a coyote, a cougar—that was as God pleased; all were food."
 
 ===Chinese===
-"那时这个国家可不是现在这个样子。在吉拉河和海湾之间没有一个牧场。山里零星有些小猎物，在稀少的水坑附近有足够的草料使我们的牲口不至于饿死。如果我们足够幸运没有遇到印第安人，或许能通过。但不到一周，探险的目的就从发现财富变成了保全生命。我们已走得太远而无法回头，因为前方不可能比身后更糟；于是我们继续前进，夜间骑行以避开印第安人和难以忍受的酷热，白天则尽可能地隐蔽自己。有时，在耗尽了我们的野味储备并喝干了水桶后，我们会连续几天没有食物或饮水；然后一个水坑或干河床底部的一处浅水塘会使我们的体力和理智恢复到足以射杀一些同样前来饮水的野生动物。有时是熊，有时是羚羊、郊狼、美洲狮——这全凭上帝的意愿；都是食物。"
+“那时这一带地方可不是现在这个样子。在吉拉河和海湾之间没有一个牧场。山里零星有些小猎物，在稀少的水坑附近有足够的草料使我们的牲口不至于饿死。如果我们足够幸运没有遇到印第安人，或许能通过。但不到一周，探险的目的就从发现财富变成了保全生命。我们已走得太远而无法回头，因为前方不可能比身后更糟；于是我们继续前进，夜间骑行以避开印第安人和难以忍受的酷热，白天则尽可能地隐蔽自己。有时，在耗尽了我们的野味储备并喝干了水桶后，我们会连续几天没有食物或饮水；然后一个水坑或干河床底部的一处浅水塘会使我们的体力和理智恢复到足以射杀一些同样前来饮水的野生动物。有时是熊，有时是羚羊、郊狼、美洲狮——这全凭上帝的意愿；都是食物。”
 
 ===Original===
 "One morning as we skirted a mountain range, seeking a practicable pass, we were attacked by a band of Apaches who had followed our trail up a gulch—it is not far from here. Knowing that they outnumbered us ten to one, they took none of their usual cowardly precautions, but dashed upon us at a gallop, firing and yelling. Fighting was out of the question: we urged our feeble animals up the gulch as far as there was footing for a hoof, then threw ourselves out of our saddles and took to the chaparral on one of the slopes, abandoning our entire outfit to the enemy. But we retained our rifles, every man—Ramon Gallegos, William Shaw, George W. Kent and Berry Davis."
 
 ===Chinese===
-"一天早上，当我们沿着一条山脉行进，寻找可行的隘口时，遭到了一群阿帕奇人的袭击，他们沿着足迹追踪我们来到一条峡谷——离这里不远。知道他们以十比一的人数优势压倒我们，他们没有采取惯常的怯懦预防措施，而是骑马向我们疾驰而来，一边开火一边呐喊。战斗是不可能的：我们驱赶着疲惫的牲口尽可能远地深入峡谷，直到无处落蹄，然后我们跃下马鞍，逃上其中一个山坡的灌木丛中，将整套行装都丢给了敌人。但我们保留了步枪，每个人都带着——拉蒙·加列戈斯、威廉·肖、乔治·W·肯特和贝里·戴维斯。"
+“一天早上，当我们沿着一条山脉行进，寻找可行的隘口时，遭到了一群阿帕奇人的袭击，他们沿着足迹追踪我们来到一条峡谷——离这里不远。知道他们以十比一的人数优势压倒我们，他们没有采取惯常的怯懦预防措施，而是骑马向我们疾驰而来，一边开火一边呐喊。战斗是不可能的：我们驱赶着疲惫的牲口尽可能远地深入峡谷，直到无处落蹄，然后我们跃下马鞍，逃上其中一个山坡的灌木丛中，将整套行装都丢给了敌人。但我们保留了步枪，每个人都带着——拉蒙·加列戈斯、威廉·肖、乔治·W·肯特和贝里·戴维斯。”
 
 ===Original===
 "Same old crowd," said the humorist of our party. He was an Eastern man, unfamiliar with the decent observances of social intercourse. A gesture of disapproval from our leader silenced him and the stranger proceeded with his tale:
 
 ===Chinese===
-"还是那帮老伙计，"我们队伍中的幽默家说道。他是个东部人，不熟悉社交礼仪的得体规范。我们队长一个不赞同的手势让他闭了嘴，陌生人继续讲述他的故事：
+“还是那帮老伙计，”我们队伍中的幽默家说道。他是个东部人，不熟悉社交礼仪的得体规范。我们队长一个不赞同的手势让他闭了嘴，陌生人继续讲述他的故事：
 
 ===Original===
 "The savages dismounted also, and some of them ran up the gulch beyond the point at which we had left it, cutting off further retreat in that direction and forcing us on up the side. Unfortunately the chaparral extended only a short distance up the slope, and as we came into the open ground above we took the fire of a dozen rifles; but Apaches shoot badly when in a hurry, and God so willed it that none of us fell. Twenty yards up the slope, beyond the edge of the brush, were vertical cliffs, in which, directly in front of us, was a narrow opening. Into that we ran, finding ourselves in a cavern about as large as an ordinary room in a house. Here for a time we were safe: a single man with a repeating rifle could defend the entrance against all the Apaches in the land. But against hunger and thirst we had no defense. Courage we still had, but hope was a memory.
 
 ===Chinese===
-"那些野蛮人也下了马，其中一些人沿着峡谷向上跑，超过了我们离开峡谷的地点，切断了我们向那个方向进一步撤退的可能，迫使我们向山上爬。不幸的是，灌木丛只延伸到山坡上很短的距离，当我们来到上面的开阔地时，遭到了十几支步枪的射击；但阿帕奇人在匆忙中射击不准，上帝的旨意使我们无人倒下。在山坡上方二十码处，灌木丛边缘之外，是垂直的悬崖，正对着我们的地方有一个狭窄的入口。我们跑了进去，发现自己在一个大约相当于普通房屋一个房间大小的洞穴里。在这里我们暂时是安全的：一个拿着连发步枪的人就能守住入口，抵挡该地区所有的阿帕奇人。但面对饥渴，我们无能为力。我们仍有勇气，但希望已成为回忆。
+“那些野蛮人也下了马，其中一些人沿着峡谷向上跑，超过了我们离开峡谷的地点，切断了我们向那个方向进一步撤退的可能，迫使我们向山上爬。不幸的是，灌木丛只延伸到山坡上很短的距离，当我们来到上面的开阔地时，遭到了十几支步枪的射击；但阿帕奇人在匆忙中射击不准，上帝的旨意使我们无人倒下。在山坡上方二十码处，灌木丛边缘之外，是垂直的悬崖，正对着我们的地方有一个狭窄的入口。我们跑了进去，发现自己在一个大约相当于普通房屋一个房间大小的洞穴里。在这里我们暂时是安全的：一个拿着连发步枪的人就能守住入口，抵挡该地区所有的阿帕奇人。但面对饥渴，我们无能为力。我们仍有勇气，但希望已成为回忆。
 
 ===Original===
 "Not one of those Indians did we afterward see, but by the smoke and glare of their fires in the gulch we knew that by day and by night they watched with ready rifles in the edge of the bush—knew that if we made a sortie not a man of us would live to take three steps into the open. For three days, watching in turn, we held out before our suffering became insupportable. Then—it was the morning of the fourth day—Ramon Gallegos said:
 
 ===Chinese===
-"此后我们再未见到那些印第安人，但通过峡谷中他们篝火的烟雾和火光，我们知道他们日夜在灌木丛边缘持枪监视——知道如果我们出击，我们中没有一个人能活着走出三步远到开阔地。我们轮流守望，坚持了三天，直到我们的痛苦变得无法忍受。然后——那是第四天的早晨——拉蒙·加列戈斯说：
+“此后我们再未见到那些印第安人，但通过峡谷中他们篝火的烟雾和火光，我们知道他们日夜在灌木丛边缘持枪监视——知道如果我们出击，我们中没有一个人能活着走出三步远到开阔地。我们轮流守望，坚持了三天，直到我们的痛苦变得无法忍受。然后——那是第四天的早晨——拉蒙·加列戈斯说：
 
 ===Original===
 "'Señores, I know not well of the good God and what please him. I have live without religion, and I am not acquaint with that of you. Pardon, señores, if I shock you, but for me the time is come to beat the game of the Apache.'
 
 ===Chinese===
-"'先生们，我不太了解仁慈的上帝以及什么能取悦他。我生活 without 宗教，也不熟悉你们的信仰。请原谅，先生们，如果我冒犯了你们，但对我来说，是时候打败阿帕奇人的游戏了。'
+“‘先生们，我不太了解仁慈的上帝以及什么能取悦他。我向来不信仰宗教，也不熟悉你们的信仰。请原谅，先生们，如果我冒犯了你们，但对我来说，是时候打败阿帕奇人的游戏了。’
 
 ===Original===
 "He knelt upon the rock floor of the cave and pressed his pistol against his temple. 'Madre de Dios,' he said, 'comes now the soul of Ramon Gallegos.'
 
 ===Chinese===
-"他跪在洞穴的岩石地面上，将手枪抵在太阳穴上。'天主圣母，'他说，'拉蒙·加列戈斯的灵魂现在来了。'
+“他跪在洞穴的岩石地面上，将手枪抵在太阳穴上。‘天主圣母，’他说，‘拉蒙·加列戈斯的灵魂现在来了。’
 
 ===Original===
 "And so he left us—William Shaw, George W. Kent and Berry Davis.
 
 ===Chinese===
-"就这样他离开了我们——威廉·肖、乔治·W·肯特和贝里·戴维斯。
+“就这样他离开了我们——威廉·肖、乔治·W·肯特和贝里·戴维斯。
 
 ===Original===
 "I was the leader: it was for me to speak.
 
 ===Chinese===
-"我是领队：该由我来说话。
+“我是领队：该由我来说话。
 
 ===Original===
 "'He was a brave man,' I said—'he knew when to die, and how. It is foolish to go mad from thirst and fall by Apache bullets, or be skinned alive—it is in bad taste. Let us join Ramon Gallegos.'
 
 ===Chinese===
-"'他是个勇敢的人，'我说——'他知道何时以及如何赴死。因饥渴发疯而倒在阿帕奇人的枪口下，或被活活剥皮——那是愚蠢的，而且很不体面。让我们去和拉蒙·加列戈斯作伴吧。'
+“‘他是个勇敢的人，’我说——‘他知道何时以及如何赴死。因饥渴发疯而倒在阿帕奇人的枪口下，或被活活剥皮——那是愚蠢的，而且很不体面。让我们去和拉蒙·加列戈斯作伴吧。’
 
 ===Original===
 "'That is right,' said William Shaw.
 
 ===Chinese===
-"'说得对，'威廉·肖说。
+“‘说得对，’威廉·肖说。
 
 ===Original===
 "'That is right,' said George W. Kent.
 
 ===Chinese===
-"'说得对，'乔治·W·肯特说。
+“‘说得对，’乔治·W·肯特说。
 
 ===Original===
 "I straightened the limbs of Ramon Gallegos and put a handkerchief over his face. Then William Shaw said: 'I should like to look like that—a little while.'
 
 ===Chinese===
-"我整理好拉蒙·加列戈斯的四肢，用手帕盖住他的脸。然后威廉·肖说：'我想看起来像那样——一会儿。'
+“我整理好拉蒙·加列戈斯的四肢，用手帕盖住他的脸。然后威廉·肖说：‘我想看起来像那样——一会儿。’
 
 ===Original===
 "And George W. Kent said that he felt that way, too.
 
 ===Chinese===
-"乔治·W·肯特说他也有同感。
+“乔治·W·肯特说他也有同感。
 
 ===Original===
 "'It shall be so,' I said: 'the red devils will wait a week. William Shaw and George W. Kent, draw and kneel.'
 
 ===Chinese===
-"'那就这样吧，'我说：'这些红鬼会等上一周。威廉·肖和乔治·W·肯特，拔枪跪下。'
+“‘那就这样吧，’我说：‘这些红鬼会等上一周。威廉·肖和乔治·W·肯特，拔枪跪下。’
 
 ===Original===
 "They did so and I stood before them.
 
 ===Chinese===
-"他们照做了，我站在他们面前。
+“他们照做了，我站在他们面前。
 
 ===Original===
 "'Almighty God, our Father,' said I.
 
 ===Chinese===
-"'全能的上帝，我们的天父，'我说。
+“‘全能的上帝，我们的天父，’我说。
 
 ===Original===
 "'Almighty God, our Father,' said William Shaw.
 
 ===Chinese===
-"'全能的上帝，我们的天父，'威廉·肖说。
+“‘全能的上帝，我们的天父，’威廉·肖说。
 
 ===Original===
 "'Almighty God, our Father,' said George W. Kent.
 
 ===Chinese===
-"'全能的上帝，我们的天父，'乔治·W·肯特说。
+“‘全能的上帝，我们的天父，’乔治·W·肯特说。
 
 ===Original===
 "'Forgive us our sins,' said I.
 
 ===Chinese===
-"'赦免我们的罪过，'我说。
+“‘赦免我们的罪过，’我说。
 
 ===Original===
 "'Forgive us our sins,' said they.
 
 ===Chinese===
-"'赦免我们的罪过，'他们说。
+“‘赦免我们的罪过，’他们说。
 
 ===Original===
 "'And receive our souls.'
 
 ===Chinese===
-"'并接纳我们的灵魂。'
+“‘并接纳我们的灵魂。’
 
 ===Original===
 "'And receive our souls.'
 
 ===Chinese===
-"'并接纳我们的灵魂。'
+“‘并接纳我们的灵魂。’
 
 ===Original===
 "'Amen!'
 
 ===Chinese===
-"'阿门！'
+“‘阿门！’
 
 ===Original===
 "'Amen!'
 
 ===Chinese===
-"'阿门！'
+“‘阿门！’
 
 ===Original===
 "I laid them beside Ramon Gallegos and covered their faces."
 
 ===Chinese===
-"我把他们放在拉蒙·加列戈斯身边，盖住了他们的脸。"
+“我把他们放在拉蒙·加列戈斯身边，盖住了他们的脸。”
 
 ===Original===
 There was a quick commotion on the opposite side of the campfire: one of our party had sprung to his feet, pistol in hand.
@@ -3204,13 +3203,13 @@ There was a quick commotion on the opposite side of the campfire: one of our par
 "And you!" he shouted—"you dared to escape?—you dare to be alive? You cowardly hound, I'll send you to join them if I hang for it!"
 
 ===Chinese===
-"而你！"他喊道——"你竟敢逃脱？——你还敢活着？你这懦弱的狗，哪怕为此被绞死，我也要送你去和他们作伴！"
+“而你！”他喊道——“你竟敢逃脱？——你还敢活着？你这懦弱的狗，哪怕为此被绞死，我也要送你去和他们作伴！”
 
 ===Original===
 But with the leap of a panther the captain was upon him, grasping his wrist. "Hold it in, Sam Yountsey, hold it in!"
 
 ===Chinese===
-但队长像豹子一样扑向他，抓住了他的手腕。"忍住，萨姆·扬齐（Sam Yountsey），忍住！"
+但队长像豹子一样扑向他，抓住了他的手腕。“忍住，萨姆·扬齐（Sam Yountsey），忍住！”
 
 ===Original===
 We were now all upon our feet—except the stranger, who sat motionless and apparently inattentive. Someone seized Yountsey's other arm.
@@ -3222,13 +3221,13 @@ We were now all upon our feet—except the stranger, who sat motionless and appa
 "Captain," I said, "there is something wrong here. This fellow is either a lunatic or merely a liar—just a plain, everyday liar whom Yountsey has no call to kill. If this man was of that party it had five members, one of whom—probably himself—he has not named."
 
 ===Chinese===
-"队长，"我说，"这里有些不对劲。这家伙要么是个疯子，要么只是个骗子——一个普普通通、随处可见的骗子，扬齐没理由杀他。如果这人是那支队伍的一员，那队伍就有五名成员，他没有提到其中一人——很可能就是他自己。"
+“队长，”我说，“这里有些不对劲。这家伙要么是个疯子，要么只是个骗子——一个普普通通、随处可见的骗子，扬齐没理由杀他。如果这人是那支队伍的一员，那队伍就有五名成员，他没有提到其中一人——很可能就是他自己。”
 
 ===Original===
 "Yes," said the captain, releasing the insurgent, who sat down, "there is something—unusual. Years ago four dead bodies of white men, scalped and shamefully mutilated, were found about the mouth of that cave. They are buried there; I have seen the graves—we shall all see them tomorrow."
 
 ===Chinese===
-"是的，"队长说着，放开了那个叛逆者，他坐了下来，"确实有些——不寻常。多年前，在那个洞穴入口附近发现了四具白人男子的尸体，头皮被剥，遭到可耻的肢解。他们被埋葬在那里；我见过那些坟墓——我们明天都会看到。"
+“是的，”队长说着，放开了那个叛逆者，他坐了下来，“确实有些——不寻常。多年前，在那个洞穴入口附近发现了四具白人男子的尸体，头皮被剥，遭到可耻的肢解。他们被埋葬在那里；我见过那些坟墓——我们明天都会看到。”
 
 ===Original===
 The stranger rose, standing tall in the light of the expiring fire, which in our breathless attention to his story we had neglected to keep going.
@@ -3240,7 +3239,7 @@ The stranger rose, standing tall in the light of the expiring fire, which in our
 "There were four," he said—"Ramon Gallegos, William Shaw, George W. Kent and Berry Davis."
 
 ===Chinese===
-"有四个人，"他说——"拉蒙·加列戈斯、威廉·肖、乔治·W·肯特和贝里·戴维斯。"
+“有四个人，”他说——“拉蒙·加列戈斯、威廉·肖、乔治·W·肯特和贝里·戴维斯。”
 
 ===Original===
 With this reiterated roll-call of the dead he walked into the darkness and we saw him no more.
@@ -3258,37 +3257,37 @@ At that moment one of our party, who had been on guard, strode in among us, rifl
 "Captain," he said, "for the last half-hour three men have been standing out there on the mesa." He pointed in the direction taken by the stranger. "I could see them distinctly, for the moon is up, but as they had no guns and I had them covered with mine I thought it was their move. They have made none, but, damn it! they have got on to my nerves."
 
 ===Chinese===
-"队长，"他说，"过去半小时里，有三个人一直站在外面的台地上。"他指着陌生人离开的方向。"我能清楚地看见他们，因为月亮出来了，但他们没有枪，而我用枪指着他们，我想该他们行动了。他们没有动，但是，见鬼！他们让我神经紧张。"
+“队长，”他说，“过去半小时里，有三个人一直站在外面的台地上。”他指着陌生人离开的方向。“我能清楚地看见他们，因为月亮出来了，但他们没有枪，而我用枪指着他们，我想该他们行动了。他们没有动，但是，见鬼！他们让我神经紧张。”
 
 ===Original===
 "Go back to your post, and stay till you see them again," said the captain. "The rest of you lie down again, or I'll kick you all into the fire."
 
 ===Chinese===
-"回到你的岗位去，待到再次看见他们，"队长说。"其余的人都躺下，否则我把你们全踢进火里。"
+“回到你的岗位去，待到再次看见他们，”队长说。“其余的人都躺下，否则我把你们全踢进火里。”
 
 ===Original===
 The sentinel obediently withdrew, swearing, and did not return. As we were arranging our blankets the fiery Yountsey said: "I beg your pardon, Captain, but who the devil do you take them to be?"
 
 ===Chinese===
-哨兵顺从地退下了，一路咒骂着，没有回来。当我们整理毯子时，暴躁的扬齐说："请原谅，队长，但你到底认为他们是谁？"
+哨兵顺从地退下了，一路咒骂着，没有回来。当我们整理毯子时，暴躁的扬齐说：“请原谅，队长，但你到底认为他们是谁？”
 
 ===Original===
 "Ramon Gallegos, William Shaw and George W. Kent."
 
 ===Chinese===
-"拉蒙·加列戈斯、威廉·肖和乔治·W·肯特。"
+“拉蒙·加列戈斯、威廉·肖和乔治·W·肯特。”
 
 ===Original===
 "But how about Berry Davis? I ought to have shot him."
 
 ===Chinese===
-"但贝里·戴维斯呢？我本该开枪打死他。"
+“但贝里·戴维斯呢？我本该开枪打死他。”
 
 ===Original===
 "Quite needless; you couldn't have made him any deader. Go to sleep."
 
 ===Chinese===
-"完全没必要；你不可能让他死得更透。睡觉吧。"
+“完全没必要；你不可能让他死得更透。睡觉吧。”
 
 ## The Ways of Ghosts / 鬼魂之道
 
@@ -3296,7 +3295,7 @@ The sentinel obediently withdrew, swearing, and did not return. As we were arran
 My peculiar relation to the writer of the following narratives is such that I must ask the reader to overlook the absence of explanation as to how they came into my possession. Withal, my knowledge of him is so meager that I should rather not undertake to say if he were himself persuaded of the truth of what he relates; certainly such inquiries as I have thought it worth while to set about have not in every instance tended to confirmation of the statements made. Yet his style, for the most part devoid alike of artifice and art, almost baldly simple and direct, seems hardly compatible with the disingenuousness of a merely literary intention; one would call it the manner of one more concerned for the fruits of research than for the flowers of expression. In transcribing his notes and fortifying their claim to attention by giving them something of an orderly arrangement, I have conscientiously refrained from embellishing them with such small ornaments of diction as I may have felt myself able to bestow, which would not only have been impertinent, even if pleasing, but would have given me a somewhat closer relation to the work than I should care to have and to avow.
 
 ===Chinese===
-我与以下叙事的作者有着特殊的关系，因此我必须请读者原谅，我无法解释这些文字如何落入我手。而且，我对他的了解如此之少，我宁愿不去断言他本人是否确信他所叙述之事的真实性；当然，我曾认为值得着手进行的调查，并非在每一个案例中都倾向于印证所陈述的内容。然而他的风格，大体上既无矫饰也无艺术加工，几乎质朴得近乎直白和坦率，似乎很难与纯粹文学意图的虚伪联系在一起；人们会说，这更像是一位更关心研究成果而非文字之花的人的笔法。在抄录他的笔记、并通过某种有序的编排来增强其引起关注的诉求时，我自觉地克制住了用我自认为能够赋予的小巧文采来修饰它们的冲动——这样做不仅即使令人愉悦也是不恰当的，而且会使我与这部作品的关系比我愿意承认的更为密切。
+我与以下叙事的作者有着特殊的关系，因此我必须请读者原谅，我无法解释这些文字如何落入我手。而且，我对他的了解如此之少，我宁愿不去断言他本人是否确信他所叙述之事的真实性；当然，我曾认为值得着手进行的调查，并非在每一个案例中都倾向于印证所陈述的内容。然而他的风格，大体上既无矫饰也无艺术加工，几乎质朴得近乎直白和坦率，似乎很难与纯粹文学意图的虚伪联系在一起；人们会说，这更像是一位更关心研究成果而非文字之花的人的笔法。在抄录他的笔记、并通过某种有序的编排来增强其引起关注的诉求时，我自觉地克制住了用我自认为能够赋予的小巧文采来修饰它们的冲动——即便读来悦目，那也只会是不合时宜的，而且会使我与这部作品的关系比我愿意承认的更为密切。
 
 ===Original===
 A. B.
@@ -3310,13 +3309,13 @@ A. B.
 An old man named Daniel Baker, living near Lebanon, Iowa, was suspected by his neighbors of having murdered a peddler who had obtained permission to pass the night at his house. This was in 1853, when peddling was more common in the Western country than it is now, and was attended with considerable danger. The peddler with his pack traversed the country by all manner of lonely roads, and was compelled to rely upon the country people for hospitality. This brought him into relation with queer characters, some of whom were not altogether scrupulous in their methods of making a living, murder being an acceptable means to that end. It occasionally occurred that a peddler with diminished pack and swollen purse would be traced to the lonely dwelling of some rough character and never could be traced beyond. This was so in the case of "old man Baker," as he was always called. (Such names are given in the western "settlements" only to elderly persons who are not esteemed; to the general disrepute of social unworth is affixed the special reproach of age.) A peddler came to his house and none went away—that is all that anybody knew.
 
 ===Chinese===
-一个名叫丹尼尔·贝克（Daniel Baker）的老人住在爱荷华州黎巴嫩附近，被邻居们怀疑谋杀了一个获准在他家借宿一晚的行商。那是1853年，当时行商在西部乡间比现在更为常见，也伴随着相当大的危险。行商背着货包，沿着各种荒僻的道路走村串户，不得不依靠乡民的款待。这使他与一些古怪的人物打交道，其中有些人谋生的手段并非全然正当，谋杀便是达成目的的可接受手段之一。偶尔会有行商——货包瘪了，钱袋鼓了——被人追踪到某个粗人的偏僻住处，然后就再也追踪不下去了。"贝克老头"——人们总是这样称呼他——的情况便是如此。（在西部"拓荒地"，这类称呼只给那些不受敬重的老年人；社会地位低下的普遍声名之上，又加上了年老这一特殊耻辱。）一个行商来到他家，没有人离开——大家所知仅此而已。
+一个名叫丹尼尔·贝克（Daniel Baker）的老人住在爱荷华州黎巴嫩附近，被邻居们怀疑谋杀了一个获准在他家借宿一晚的行商。那是1853年，当时行商在西部乡间比现在更为常见，也伴随着相当大的危险。行商背着货包，沿着各种荒僻的道路走村串户，不得不依靠乡民的款待。这使他与一些古怪的人物打交道，其中有些人谋生的手段并非全然正当，谋杀便是达成目的的可接受手段之一。偶尔会有行商——货包瘪了，钱袋鼓了——被人追踪到某个粗人的偏僻住处，然后就再也追踪不下去了。“贝克老头”——人们总是这样称呼他——的情况便是如此。（在西部“拓荒地”，这类称呼只给那些不受敬重的老年人；社会地位低下的普遍声名之上，又加上了年老这一特殊耻辱。）一个行商来到他家，没有人离开——大家所知仅此而已。
 
 ===Original===
 Seven years later the Rev. Mr. Cummings, a Baptist minister well known in that part of the country, was driving by Baker's farm one night. It was not very dark: there was a bit of moon somewhere above the light veil of mist that lay along the earth. Mr. Cummings, who was at all times a cheerful person, was whistling a tune, which he would occasionally interrupt to speak a word of friendly encouragement to his horse. As he came to a little bridge across a dry ravine he saw the figure of a man standing upon it, clearly outlined against the gray background of a misty forest. The man had something strapped on his back and carried a heavy stick—obviously an itinerant peddler. His attitude had in it a suggestion of abstraction, like that of a sleepwalker. Mr. Cummings reined in his horse when he arrived in front of him, gave him a pleasant salutation and invited him to a seat in the vehicle—"if you are going my way," he added. The man raised his head, looked him full in the face, but neither answered nor made any further movement. The minister, with good-natured persistence, repeated his invitation. At this the man threw his right hand forward from his side and pointed downward as he stood on the extreme edge of the bridge. Mr. Cummings looked past him, over into the ravine, saw nothing unusual and withdrew his eyes to address the man again. He had disappeared. The horse, which all this time had been uncommonly restless, gave at the same moment a snort of terror and started to run away. Before he had regained control of the animal the minister was at the crest of the hill a hundred yards along. He looked back and saw the figure again, at the same place and in the same姿态 as when he had first observed it. Then for the first time he was conscious of a sense of the supernatural and drove home as rapidly as his willing horse would go.
 
 ===Chinese===
-七年后的一天夜里，当地颇为知名的浸礼会牧师卡明斯先生（Rev. Mr. Cummings）驾车经过贝克的农场。天不算太暗：轻薄的雾霭之上某处悬着一弯残月。卡明斯先生一向是个开朗的人，吹着口哨，偶尔停下来友好地鼓励一下他的马。当他来到横跨一条干涸沟壑的小桥时，看见一个人影站在桥上，在雾蒙蒙的灰色树林背景前轮廓分明。那人背上绑着什么东西，手里拿着一根粗棍——显然是个流动行商。他的姿态有一种出神的味道，像是梦游者。卡明斯先生在那人面前勒住马，愉快地打了招呼，请他上车——"如果你跟我同路的话，"他补充道。那人抬起头，直视他的脸，既没有回答也没有进一步的动作。牧师和善而坚持地重复了他的邀请。这时那人将右手从身侧向前伸出，指向下方，同时站在桥的最边缘。卡明斯先生越过他看向沟壑深处，没发现什么异常，便收回目光准备再跟那人说话。那人已经消失了。马一直异常不安，此刻发出一声惊恐的嘶鸣，开始狂奔。等牧师重新控制住坐骑时，已在百码外的山丘顶上。他回头望去，又看到了那个人影，站在同一个地方，姿态和他第一次看到时一模一样。直到此刻，他才意识到一种超自然的感觉，于是拼命催马往家赶去。
+七年后的一天夜里，当地颇为知名的浸礼会牧师卡明斯先生（Rev. Mr. Cummings）驾车经过贝克的农场。天不算太暗：轻薄的雾霭之上某处悬着一弯残月。卡明斯先生一向是个开朗的人，吹着口哨，偶尔停下来友好地鼓励一下他的马。当他来到横跨一条干涸沟壑的小桥时，看见一个人影站在桥上，在雾蒙蒙的灰色树林背景前轮廓分明。那人背上绑着什么东西，手里拿着一根粗棍——显然是个流动行商。他的姿态有一种出神的味道，像是梦游者。卡明斯先生在那人面前勒住马，愉快地打了招呼，请他上车——“如果你跟我同路的话，”他补充道。那人抬起头，直视他的脸，既没有回答也没有进一步的动作。牧师和善而坚持地重复了他的邀请。这时那人将右手从身侧向前伸出，指向下方，同时站在桥的最边缘。卡明斯先生越过他看向沟壑深处，没发现什么异常，便收回目光准备再跟那人说话。那人已经消失了。马一直异常不安，此刻发出一声惊恐的嘶鸣，开始狂奔。等牧师重新控制住坐骑时，已在百码外的山丘顶上。他回头望去，又看到了那个人影，站在同一个地方，姿态和他第一次看到时一模一样。直到此刻，他才意识到一种超自然的感觉，于是拼命催马往家赶去。
 
 ===Original===
 On arriving at home he related his adventure to his family, and early the next morning, accompanied by two neighbors, John White Corwell and Abner Raiser, returned to the spot. They found the body of old man Baker hanging by the neck from one of the beams of the bridge, immediately beneath the spot where the apparition had stood. A thick coating of dust, slightly dampened by the mist, covered the floor of the bridge, but the only footprints were those of Mr. Cummings' horse.
@@ -3336,7 +3335,7 @@ A. B.
 ===Chinese===
 A. B.
 
-## A Cold Greeting / 冷淡的问候
+### A Cold Greeting / 冷淡的问候
 
 ===Original===
 This is a story told by the late Benson Foley of San Francisco:
@@ -3346,7 +3345,7 @@ This is a story told by the late Benson Foley of San Francisco:
 ===Chinese===
 这是已故旧金山人本森·福利（Benson Foley）讲述的一个故事：
 
-"1881年夏天，我遇到一个叫詹姆斯·H·康韦（James H. Conway）的人，他是田纳西州富兰克林的居民。他来旧金山养病——真是个糊涂人——并带来了劳伦斯·巴廷（Lawrence Barting）先生的引荐信。我在南北战争期间认识巴廷，当时他是联邦军的一名上尉。战争结束后他定居在富兰克林，后来我有理由认为他作为律师已小有名气。巴廷在我眼中一直是个诚实正直的人，他在信中对康韦先生表达的热烈友情，在我看来足以证明后者值得我的信任与敬重。有一天吃晚饭时，康韦告诉我，他和巴廷曾郑重约定，两人中谁先死，就要尽可能以某种确凿无误的方式从阴间给对方传信——至于具体怎么做，他们明智地留给了死者，让它根据死后境遇所提供的机会自行决定。
+“1881年夏天，我遇到一个叫詹姆斯·H·康韦（James H. Conway）的人，他是田纳西州富兰克林的居民。他来旧金山养病——真是个糊涂人——并带来了劳伦斯·巴廷（Lawrence Barting）先生的引荐信。我在南北战争期间认识巴廷，当时他是联邦军的一名上尉。战争结束后他定居在富兰克林，后来我有理由认为他作为律师已小有名气。巴廷在我眼中一直是个诚实正直的人，他在信中对康韦先生表达的热烈友情，在我看来足以证明后者值得我的信任与敬重。有一天吃晚饭时，康韦告诉我，他和巴廷曾郑重约定，两人中谁先死，就要尽可能以某种确凿无误的方式从阴间给对方传信——至于具体怎么做，他们明智地留给了死者，让它根据死后境遇所提供的机会自行决定。
 
 ===Original===
 "A few weeks after the conversation in which Mr. Conway spoke of this agreement, I met him one day, walking slowly down Montgomery street, apparently, from his abstracted air, in deep thought. He greeted me coldly with merely a movement of the head and passed on, leaving me standing on the walk, with half-proffered hand, surprised and naturally somewhat piqued. The next day I met him again in the office of the Palace Hotel, and seeing him about to repeat the disagreeable performance of the day before, intercepted him in a doorway, with a friendly salutation, and bluntly requested an explanation of his altered manner. He hesitated a moment; then, looking me frankly in the eyes, said:
@@ -3358,13 +3357,13 @@ This is a story told by the late Benson Foley of San Francisco:
 "'Heard from him!' he repeated, with apparent surprise. 'Why, he is here. I met him yesterday ten minutes before meeting you. I gave you exactly the same greeting that he gave me. I met him again not a quarter of an hour ago, and his manner was precisely the same: he merely bowed and passed on. I shall not soon forget your civility to me. Good morning, or—as it may please you—farewell.'
 
 ===Chinese===
-"康韦先生谈起这个约定后过了几个星期，有一天我在蒙哥马利街上遇见他，他缓缓走着，从他那恍惚的神态看，显然在沉思。他冷冷地朝我点了点头便走了过去，留我一个人站在人行道上，伸出一半的手僵在那里，既惊讶又多少有些不快。第二天我又在宫殿饭店（Palace Hotel）的大厅里碰到他，看到他正要重演前一天那令人不快的一幕，便在一个门廊里截住他，友好地打了个招呼，直截了当地请他解释态度为何变了。他犹豫了一下，然后坦然地直视着我的眼睛说：
+“康韦先生谈起这个约定后过了几个星期，有一天我在蒙哥马利街上遇见他，他缓缓走着，从他那恍惚的神态看，显然在沉思。他冷冷地朝我点了点头便走了过去，留我一个人站在人行道上，伸出一半的手僵在那里，既惊讶又多少有些不快。第二天我又在宫殿饭店（Palace Hotel）的大厅里碰到他，看到他正要重演前一天那令人不快的一幕，便在一个门廊里截住他，友好地打了个招呼，直截了当地请他解释态度为何变了。他犹豫了一下，然后坦然地直视着我的眼睛说：
 
-"'我觉得，福利先生，我不再有资格要求你的友谊了，因为巴廷先生似乎已经收回了他对我的友情——至于原因，我发誓我不知道。如果他还没有告诉你，恐怕他很快就会的。'
+“‘我觉得，福利先生，我不再有资格要求你的友谊了，因为巴廷先生似乎已经收回了他对我的友情——至于原因，我发誓我不知道。如果他还没有告诉你，恐怕他很快就会的。’
 
-"'可是，'我回答，'我没有收到巴廷先生的任何消息。'
+“‘可是，’我回答，‘我没有收到巴廷先生的任何消息。’
 
-"'没有他的消息！'他带着明显的惊讶重复道，'哎呀，他就在这里。我昨天遇到你之前十分钟碰到了他。我给你的问候和他给我的一模一样。不到一刻钟前我又遇到了他，他的态度完全一样：只是鞠了鞠躬就走了。我不会很快忘记你对我的礼遇。早安，或者——随你高兴——永别了。'
+“‘没有他的消息！’他带着明显的惊讶重复道，‘哎呀，他就在这里。我昨天遇到你之前十分钟碰到了他。我给你的问候和他给我的一模一样。不到一刻钟前我又遇到了他，他的态度完全一样：只是鞠了鞠躬就走了。我不会很快忘记你对我的礼遇。早安，或者——随你高兴——永别了。’
 
 ===Original===
 "All this seemed to me singularly considerate and delicate behavior on the part of Mr. Conway.
@@ -3376,21 +3375,21 @@ This is a story told by the late Benson Foley of San Francisco:
 "'Doubtless it was another man,' I assented; and the subject was never afterward mentioned between us. But I had in my pocket a photograph of Barting, which had been enclosed in the letter from his widow. It had been taken a week before his death, and was without a mustache."
 
 ===Chinese===
-"这一切在我看来，是康韦先生格外体贴而细腻的举动。
+“这一切在我看来，是康韦先生格外体贴而细腻的举动。
 
-"因为戏剧性的场面和文学效果非我本意，我这就直说——巴廷先生已经去世了。他在我们这次谈话前四天死于纳什维尔。我去拜访康韦先生，告知了他我们朋友的死讯，让他看了报丧的信。他的悲伤显而易见，我无法对他的真诚抱有任何怀疑。
+“因为戏剧性的场面和文学效果非我本意，我这就直说——巴廷先生已经去世了。他在我们这次谈话前四天死于纳什维尔。我去拜访康韦先生，告知了他我们朋友的死讯，让他看了报丧的信。他的悲伤显而易见，我无法对他的真诚抱有任何怀疑。
 
-"'这简直不可思议，'他沉思了片刻后说道，'我一定是把另一个人当成了巴廷，而那个人的冷淡不过是一个陌生人对我这等寻常问候的礼貌回应。我确实记得，那人没有巴廷的小胡子。'
+“‘这简直不可思议，’他沉思了片刻后说道，‘我一定是把另一个人当成了巴廷，而那个人的冷淡不过是一个陌生人对我这等寻常问候的礼貌回应。我确实记得，那人没有巴廷的小胡子。’
 
-"'毫无疑问是另一个人，'我表示赞同；此后我们再未提起这件事。但我口袋里装着一张巴廷的照片，是他寡妇随信附来的。那是他死前一个星期拍的，照片上也没有小胡子。"
+“‘毫无疑问是另一个人，’我表示赞同；此后我们再未提起这件事。但我口袋里装着一张巴廷的照片，是他寡妇随信附来的。那是他死前一个星期拍的，照片上也没有小胡子。”
 
-## A Wireless Message / 无线讯息
+### A Wireless Message / 无线讯息
 
 ===Original===
 In the summer of 1896 Mr. William Holt, a wealthy manufacturer of Chicago, was living temporarily in a little town of central New York, the name of which the writer's memory has not retained. Mr. Holt had had "trouble with his wife," from whom he had parted a year before. Whether the trouble was anything more serious than "incompatibility of temper," he is probably the only living person that knows: he is not addicted to the vice of confidences. Yet he has related the incident herein set down to at least one person without exacting a pledge of secrecy. He is now living in Europe.
 
 ===Chinese===
-1896年夏天，芝加哥富商威廉·霍尔特（Mr. William Holt）暂时住在纽约州中部一个小镇上，镇名作者已经记不清了。霍尔特先生与妻子"闹了矛盾"，一年前已与她分居。那矛盾是否比"性情不合"更严重，他大概是在世之人中唯一知道的：他没有向人倾诉的习惯。然而，他把本文所述的这件事告诉了至少一个人，并未要求对方严守秘密。他现在住在欧洲。
+1896年夏天，芝加哥富商威廉·霍尔特（Mr. William Holt）暂时住在纽约州中部一个小镇上，镇名作者已经记不清了。霍尔特先生与妻子“闹了矛盾”，一年前已与她分居。那矛盾是否比“性情不合”更严重，他大概是在世之人中唯一知道的：他没有向人倾诉的习惯。然而，他把本文所述的这件事告诉了至少一个人，并未要求对方严守秘密。他现在住在欧洲。
 
 ===Original===
 One evening he had left the house of a brother whom he was visiting, for a stroll in the country. It may be assumed—whatever the value of the assumption in connection with what is said to have occurred—that his mind was occupied with reflections on his domestic infelicities and the distressing changes that they had wrought in his life.
@@ -3402,19 +3401,19 @@ One evening he had left the house of a brother whom he was visiting, for a strol
 Whatever may have been his thoughts, they so possessed him that he observed neither the lapse of time nor whither his feet were carrying him; he knew only that he had passed far beyond the town limits and was traversing a lonely region by a road that bore no resemblance to the one by which he had left the village. In brief, he was "lost."
 
 ===Chinese===
-不论他在想什么，那些念头如此占据了他的脑海，以至于他既没有注意到时间的流逝，也没有发觉自己走到了哪里；他只知道已经远远走出了镇区，正沿着一条与出镇时截然不同的道路穿越一片荒凉的地带。简而言之，他"迷路"了。
+不论他在想什么，那些念头如此占据了他的脑海，以至于他既没有注意到时间的流逝，也没有发觉自己走到了哪里；他只知道已经远远走出了镇区，正沿着一条与出镇时截然不同的道路穿越一片荒凉的地带。简而言之，他“迷路”了。
 
 ===Original===
 Realizing his mischance, he smiled; central New York is not a region of perils, nor does one long remain lost in it. He turned about and went back the way that he had come. Before he had gone far he observed that the landscape was growing more distinct—was brightening. Everything was suffused with a soft, red glow in which he saw his shadow projected in the road before him. "The moon is rising," he said to himself. Then he remembered that it was about the time of the new moon, and if that tricksy orb was in one of its stages of visibility it had set long before. He stopped and faced about, seeking the source of the rapidly broadening light. As he did so, his shadow turned and lay along the road in front of him as before. The light still came from behind him. That was surprising; he could not understand. Again he turned, and again, facing successively to every point of the horizon. Always the shadow was before—always the light behind, "a still and awful red."
 
 ===Chinese===
-意识到自己的不幸后，他笑了笑；纽约州中部不是什么险象环生的地方，人也不会在那儿迷路太久。他转身原路往回走。没走多远，他发觉周围的景物正变得越来越清晰——越来越亮。万物笼罩在一层柔和的红光中，他看到自己的影子投射在前方的路上。"月亮在升起，"他自言自语道。接着他想起现在大约是新月时分，如果那颗调皮的星球正处于某个可见阶段，它早就落下去了。他停下脚步转过身来，寻找那迅速弥漫的光源。就在他转身的瞬间，他的影子也随之转了过来，像之前一样铺展在前方的路上。光依然来自身后。这很奇怪；他无法理解。他又转了一次身，再一次，依次面向地平线上的每一个方位。影子始终在前方——光始终在身后，"一种沉静而可怖的红色"。
+意识到自己的不幸后，他笑了笑；纽约州中部不是什么险象环生的地方，人也不会在那儿迷路太久。他转身原路往回走。没走多远，他发觉周围的景物正变得越来越清晰——越来越亮。万物笼罩在一层柔和的红光中，他看到自己的影子投射在前方的路上。“月亮在升起，”他自言自语道。接着他想起现在大约是新月时分，如果那颗调皮的星球正处于某个可见阶段，它早就落下去了。他停下脚步转过身来，寻找那迅速弥漫的光源。就在他转身的瞬间，他的影子也随之转了过来，像之前一样铺展在前方的路上。光依然来自身后。这很奇怪；他无法理解。他又转了一次身，再一次，依次面向地平线上的每一个方位。影子始终在前方——光始终在身后，“一种沉静而可怖的红色”。
 
 ===Original===
 Holt was astonished—"dumbfounded" is the word that he used in telling it—yet seems to have retained a certain intelligent curiosity. To test the intensity of the light whose nature and cause he could not determine, he took out his watch to see if he could make out the figures on the dial. They were plainly visible, and the hands indicated the hour of eleven o'clock and twenty-five minutes. At that moment the mysterious illumination suddenly flared to an intense, an almost blinding splendor, flushing the entire sky, extinguishing the stars and throwing the monstrous shadow of himself athwart the landscape. In that unearthly illumination he saw near him, but apparently in the air at a considerable elevation, the figure of his wife, clad in her night-clothing and holding to her breast the figure of his child. Her eyes were fixed upon his with an expression which he afterward professed himself unable to name or describe, further than that it was "not of this life."
 
 ===Chinese===
-霍尔特惊呆了——"目瞪口呆"是他讲述时使用的词——但他似乎仍保持着某种理性的好奇心。为了测试这道他无法判定其性质和来源的光线的强度，他掏出怀表，看看能否辨认表盘上的数字。数字清晰可见，指针指向十一点二十五分。就在那一刻，那神秘的光芒骤然闪耀出一种强烈的、几乎令人目眩的光辉，染红了整个天空，熄灭了星辰，把他自己巨大的影子投掷在大地上。在那非尘世的光照中，他看见离他不远、但显然悬浮在高处的半空中的妻子的身影——她穿着睡衣，怀中抱着孩子的身影。她的眼睛注视着他，表情是他后来声称自己无法命名或描述的，只说是"不属于此世的"。
+霍尔特惊呆了——“目瞪口呆”是他讲述时使用的词——但他似乎仍保持着某种理性的好奇心。为了测试这道他无法判定其性质和来源的光线的强度，他掏出怀表，看看能否辨认表盘上的数字。数字清晰可见，指针指向十一点二十五分。就在那一刻，那神秘的光芒骤然闪耀出一种强烈的、几乎令人目眩的光辉，染红了整个天空，熄灭了星辰，把他自己巨大的影子投掷在大地上。在那非尘世的光照中，他看见离他不远、但显然悬浮在高处的半空中的妻子的身影——她穿着睡衣，怀中抱着孩子的身影。她的眼睛注视着他，表情是他后来声称自己无法命名或描述的，只说是“不属于此世的”。
 
 ===Original===
 The flare was momentary, followed by black darkness, in which, however, the apparition still showed white and motionless; then by insensible degrees it faded and vanished, like a bright image on the retina after the closing of the eyes. A peculiarity of the apparition, hardly noted at the time, but afterward recalled, was that it showed only the upper half of the woman's figure: nothing was seen below the waist.
@@ -3438,7 +3437,7 @@ In the dawn of the morning Holt found himself entering the village at a point op
 "Go to bed, my poor fellow," said his brother, and—"wait. We shall hear more of this."
 
 ===Chinese===
-"上床休息吧，可怜的朋友，"他哥哥说，"——等着。这事还会有下文的。"
+“上床休息吧，可怜的朋友，”他哥哥说，“——等着。这事还会有下文的。”
 
 ===Original===
 An hour later came the predestined telegram. Holt's dwelling in one of the suburbs of Chicago had been destroyed by fire. Her escape cut off by the flames, his wife had appeared at an upper window, her child in her arms. There she had stood, motionless, apparently dazed. Just as the firemen had arrived with a ladder, the floor had given way, and she was seen no more.
@@ -3452,7 +3451,7 @@ The moment of this culminating horror was eleven o'clock and twenty-five minutes
 ===Chinese===
 这场终极惨剧发生的时刻是标准时间十一点二十五分。
 
-## An Arrest / 一次逮捕
+### An Arrest / 一次逮捕
 
 ===Original===
 Having murdered his brother-in-law, Orrin Brower of Kentucky was a fugitive from justice. From the county jail where he had been confined to await his trial he had escaped by knocking down his jailer with an iron bar, robbing him of his keys and, opening the outer door, walking out into the night. The jailer being unarmed, Brower got no weapon with which to defend his recovered liberty. As soon as he was out of the town he had the folly to enter a forest; this was many years ago, when that region was wilder than it is now.
@@ -3470,7 +3469,7 @@ The night was pretty dark, with neither moon nor stars visible, and as Brower ha
 Suddenly he emerged from the forest into an old road, and there before him saw, indistinctly, the figure of a man, motionless in the gloom. It was too late to retreat: the fugitive felt that at the first movement back toward the wood he would be, as he afterward explained, "filled with buckshot." So the two stood there like trees, Brower nearly suffocated by the activity of his own heart; the other—the emotions of the other are not recorded.
 
 ===Chinese===
-突然，他从森林中走出来，踏上一条旧路，隐约看到前方有一个人影，一动不动地伫立在幽暗中。撤退已经太晚了：逃犯觉得，只要他朝树林方向迈出第一步，就会如他后来解释的那样，"被塞满铅弹"。于是两人像树一样站在那里，布劳尔的心脏剧烈跳动几乎令他窒息；另一个人——另一个人的情感则未被记录。
+突然，他从森林中走出来，踏上一条旧路，隐约看到前方有一个人影，一动不动地伫立在幽暗中。撤退已经太晚了：逃犯觉得，只要他朝树林方向迈出第一步，就会如他后来解释的那样，“被塞满铅弹”。于是两人像树一样站在那里，布劳尔的心脏剧烈跳动几乎令他窒息；另一个人——另一个人的情感则未被记录。
 
 ===Original===
 A moment later—it may have been an hour—the moon sailed into a patch of unclouded sky and the hunted man saw that visible embodiment of Law lift an arm and point significantly toward and beyond him. He understood. Turning his back to his captor, he walked submissively away in the direction indicated, looking to neither the right nor the left; hardly daring to breathe, his head and back actually aching with a prophecy of buckshot.
@@ -3520,7 +3519,7 @@ Here is the queer story of David William Duck, related by himself. Duck is an ol
 “In the autumn of 1866 I was a private soldier of the Eighteenth Infantry. My company was one of those stationed at Fort Phil Kearney, commanded by Colonel Carrington. The country is more or less familiar with the history of that garrison, particularly with the slaughter by the Sioux of a detachment of eighty-one men and officers—not one escaping—through disobedience of orders by its commander, the brave but reckless Captain Fetterman. When that occurred, I was trying to make my way with important dispatches to Fort C. F. Smith, on the Big Horn. As the country swarmed with hostile Indians, I traveled by night and concealed myself as best I could before daybreak. The better to do so, I went afoot, armed with a Henry rifle and carrying three days’ rations in my haversack.
 
 ===Chinese===
-“1866年秋天，我是第十八步兵团的一名列兵。我的连队驻扎在菲尔·卡尼堡（Fort Phil Kearney），由卡林顿上校（Colonel Carrington）指挥。国人对这座驻军的历史或多或少都有所了解，尤其是苏族（Sioux）屠杀了八十一人和军官组成的支队——无一幸免——这一事件，其原因是指挥官、勇敢但鲁莽的费特曼上尉（Captain Fetterman）违抗命令。事件发生时，我正带着重要公文前往大角河（Big Horn）上的C. F. 史密斯堡（Fort C. F. Smith）。由于该地区到处都是充满敌意的印第安人，我夜间行进，黎明前尽力隐蔽自己。为了更好地隐蔽，我步行，装备一支亨利步枪（Henry rifle），行囊里带着三天的口粮。
+“1866年秋天，我是第十八步兵团的一名列兵。我的连队驻扎在菲尔·卡尼堡（Fort Phil Kearney），由卡林顿上校（Colonel Carrington）指挥。国人对这座驻军的历史或多或少都有所了解，尤其是苏族（Sioux）屠杀了八十一名官兵组成的支队——无一幸免——这一事件，其原因是指挥官、勇敢但鲁莽的费特曼上尉（Captain Fetterman）违抗命令。事件发生时，我正带着重要公文前往大角河（Big Horn）上的C. F. 史密斯堡（Fort C. F. Smith）。由于该地区到处都是充满敌意的印第安人，我夜间行进，黎明前尽力隐蔽自己。为了更好地隐蔽，我步行，装备一支亨利步枪（Henry rifle），行囊里带着三天的口粮。
 
 ===Original===
 “For my second place of concealment I chose what seemed in the darkness a narrow canyon leading through a range of rocky hills. It contained many large boulders, detached from the slopes of the hills. Behind one of these, in a clump of sagebrush, I made my bed for the day, and soon fell asleep. It seemed as if I had hardly closed my eyes, though in fact it was near midday, when I was awakened by the report of a rifle, the bullet striking the boulder just above my body. A band of Indians had tracked me and had me nearly surrounded; the shot had been fired with an execrable aim by a fellow who had caught sight of me from the hillside above. The smoke of his rifle betrayed him, and I was no sooner on my feet than he was off his and rolling down the declivity. Then I ran in a stooping posture, dodging among the clumps of sagebrush in a storm of bullets from invisible enemies. The rascals did not rise and pursue, which I thought rather queer, for they must have known by my trail that they had to deal with only one man. The reason for their inaction was soon made clear. I had not gone a hundred yards before I reached the limit of my run—the head of the gulch which I had mistaken for a canyon. It terminated in a concave breast of rock, nearly vertical and destitute of vegetation. In that cul-de-sac I was caught like a bear in a pen. Pursuit was needless; they had only to wait.
@@ -3604,7 +3603,7 @@ Here is the queer story of David William Duck, related by himself. Duck is an ol
 “A week later, I escaped from the guardhouse and got out of the country as fast as I could. Twice I have been back, seeking for that fateful spot in the hills, but unable to find it.”
 
 ===Chinese===
-“一周后，我从警卫室逃了出来，尽快离开了这个国家。我回去过两次，寻找山里那个命运攸关的地方，但再也找不到了。”
+“一周后，我从警卫室逃了出来，尽快离开了那一带地方。我回去过两次，寻找山里那个命运攸关的地方，但再也找不到了。”
 
 ### Three and One Are One / 三即是一，一即是三
 
@@ -3612,7 +3611,7 @@ Here is the queer story of David William Duck, related by himself. Duck is an ol
 In the year 1861 Barr Lassiter, a young man of twenty-two, lived with his parents and an elder sister near Carthage, Tennessee. The family were in somewhat humble circumstances, subsisting by cultivation of a small and not very fertile plantation. Owning no slaves, they were not rated among "the best people" of their neighborhood; but they were honest persons of good education, fairly well mannered and as respectable as any family could be if uncredentialed by personal dominion over the sons and daughters of Ham. The elder Lassiter had that severity of manner that so frequently affirms an uncompromising devotion to duty, and conceals a warm and affectionate disposition. He was of the iron of which martyrs are made, but in the heart of the matrix had lurked a nobler metal, fusible at a milder heat, yet never coloring nor softening the hard exterior. By both heredity and environment something of the man's inflexible character had touched the other members of the family; the Lassiter home, though not devoid of domestic affection, was a veritable citadel of duty, and duty—ah, duty is as cruel as death!
 
 ===Chinese===
-1861年，巴尔·拉西特（Barr Lassiter），一个二十二岁的年轻人，与父母和一个姐姐住在田纳西州卡斯奇（Carthage, Tennessee）附近。家境略显清苦，靠耕种一小块不算肥沃的种植园为生。因为不蓄奴隶，他们未被邻里视为"上等人家"；但他们是诚实、受过良好教育的人，举止得体，其受人尊敬的程度不亚于任何不凭个人对含子孙的统治权来获得身份证明的家庭。老拉西特有一种严厉的作风，常常宣告着一种毫不妥协的尽忠职守，同时隐藏着一副温暖深情的性格。他是用造就殉道者的铁铸成的，但在这铸模的深处，却潜藏着一种更贵重的金属，在较低的温度下即可熔化，却从不给那坚硬的外壳染上色彩或使之软化。由于遗传和环境的双重作用，这位一家之主不屈不挠的性格也影响了家庭的其他成员；拉西特家虽然不缺天伦之乐，却是一座名副其实的责任堡垒，而责任——啊，责任与死亡一样残酷！
+1861年，巴尔·拉西特（Barr Lassiter），一个二十二岁的年轻人，与父母和一个姐姐住在田纳西州卡斯奇（Carthage, Tennessee）附近。家境略显清苦，靠耕种一小块不算肥沃的种植园为生。因为不蓄奴隶，他们未被邻里视为“上等人家”；但他们是诚实、受过良好教育的人，举止得体，其受人尊敬的程度不亚于任何不凭个人对含子孙的统治权来获得身份证明的家庭。老拉西特有一种严厉的作风，常常宣告着一种毫不妥协的尽忠职守，同时隐藏着一副温暖深情的性格。他是用造就殉道者的铁铸成的，但在这铸模的深处，却潜藏着一种更贵重的金属，在较低的温度下即可熔化，却从不给那坚硬的外壳染上色彩或使之软化。由于遗传和环境的双重作用，这位一家之主不屈不挠的性格也影响了家庭的其他成员；拉西特家虽然不缺天伦之乐，却是一座名副其实的责任堡垒，而责任——啊，责任与死亡一样残酷！
 
 ===Original===
 When the war came on it found in the family, as in so many others in that State, a divided sentiment; the young man was loyal to the Union, the others savagely hostile. This unhappy division begot an insupportable domestic bitterness, and when the offending son and brother left home with the avowed purpose of joining the Federal army not a hand was laid in his, not a word of farewell was spoken, not a good wish followed him out into the world whither he went to meet with such spirit as he might whatever fate awaited him.
@@ -3654,19 +3653,19 @@ The house was unlighted, the door open. As he approached and paused to recover c
 "Father!" cried the young man, springing forward with outstretched hand—"Father!"
 
 ===Chinese===
-"父亲！"年轻人喊着，向前扑去，伸出双手——"父亲！"
+“父亲！”年轻人喊着，向前扑去，伸出双手——“父亲！”
 
 ===Original===
 The elder man looked him sternly in the face, stood a moment motionless and without a word withdrew into the house. Bitterly disappointed, humiliated, inexpressibly hurt and altogether unnerved, the soldier dropped upon a rustic seat in deep dejection, supporting his head upon his trembling hand. But he would not have it so: he was too good a soldier to accept repulse as defeat. He rose and entered the house, passing directly to the "sitting-room."
 
 ===Chinese===
-老人严厉地看着他的脸，站了一会儿，一言不发地退回了屋里。士兵感到极度失望、屈辱、难以言表的伤害，完全丧失了勇气，他颓然跌坐在一条乡间长凳上，用颤抖的手撑着头。但他不会就此罢休：他是个好士兵，不会把拒绝当作失败。他站起身，走进房子，径直走向"起居室"。
+老人严厉地看着他的脸，站了一会儿，一言不发地退回了屋里。士兵感到极度失望、屈辱、难以言表的伤害，完全丧失了勇气，他颓然跌坐在一条乡间长凳上，用颤抖的手撑着头。但他不会就此罢休：他是个好士兵，不会把拒绝当作失败。他站起身，走进房子，径直走向“起居室”。
 
 ===Original===
 It was dimly lighted by an uncurtained east window. On a low stool by the hearthside, the only article of furniture in the place, sat his mother, staring into a fireplace strewn with blackened embers and cold ashes. He spoke to her—tenderly, interrogatively, and with hesitation, but she neither answered, nor moved, nor seemed in any way surprised. True, there had been time for her husband to apprise her of their guilty son's return. He moved nearer and was about to lay his hand upon her arm, when his sister entered from an adjoining room, looked him full in the face, passed him without a sign of recognition and left the room by a door that was partly behind him. He had turned his head to watch her, but when she was gone his eyes again sought his mother. She too had left the place.
 
 ===Chinese===
-房间里只有一扇没挂窗帘的东窗透进微弱的光线。壁炉边的一张矮凳——房间里唯一的家具——上坐着他的母亲，呆呆地望着壁炉里散落的烧黑的余烬和冰冷的灰烬。他对她说话——温柔地、试探地、犹豫不决地，但她既没有回答，也没有动，似乎也没有表现出任何惊讶。确实，她丈夫有时间告诉她那个不孝儿子回来了。他靠得更近，正要伸手去碰她的手臂，这时他姐姐从隔壁房间进来，直直地看了他一眼，从他身边走过，毫无认出他的表示，从他身后半开的一扇门离开了房间。他转过头去看她，但她走后，他的目光又转向母亲。她也已经离开了那个地方。
+房间里只有一扇没挂窗帘的东窗透进微弱的光线。壁炉边的一张矮凳——房间里唯一的家具——上坐着他的母亲，呆呆地望着壁炉里散落的烧黑的余烬和冰冷的灰烬。他对她说话——温柔地、试探地、犹豫不决地，但她既没有回答，也没有动，似乎也没有表现出任何惊讶。确实，她丈夫有时间告诉她那个不孝儿子回来了。他靠得更近，正要伸手去碰她的手臂，这时他姐姐从隔壁房间进来，直直地看了他一眼，从他身边走过，毫无认出他的表示，从他斜后方的一扇门离开了房间。他转过头去看她，但她走后，他的目光又转向母亲。她也已经离开了那个地方。
 
 ===Original===
 Barr Lassiter strode to the door by which he had entered. The moonlight on the lawn was tremulous, as if the sward were a rippling sea. The trees and their black shadows shook as in a breeze. Blended with its borders, the gravel walk seemed unsteady and insecure to step on. This young soldier knew the optical illusions produced by tears. He felt them on his cheek, and saw them sparkle on the breast of his trooper's jacket. He left the house and made his way back to camp.
@@ -3684,7 +3683,7 @@ The next day, with no very definite intention, with no dominant feeling that he 
 "I am going to visit my home," said the soldier.
 
 ===Chinese===
-"我要回家看看，"士兵说。
+“我要回家看看，”士兵说。
 
 ===Original===
 The other looked at him rather sharply, but said nothing.
@@ -3696,13 +3695,13 @@ The other looked at him rather sharply, but said nothing.
 "I know," continued Lassiter, "that my folks have not changed, but—"
 
 ===Chinese===
-"我知道，"拉西特继续说，"我的家人没有变，但是——"
+“我知道，”拉西特继续说，“我的家人没有变，但是——”
 
 ===Original===
 "There have been changes," Albro interrupted—"everything changes. I'll go with you if you don't mind. We can talk as we go."
 
 ===Chinese===
-"情况已经变了，"阿尔布罗打断他——"一切都变了。如果你不介意，我陪你去。我们可以边走边聊。"
+“情况已经变了，”阿尔布罗打断他——“一切都变了。如果你不介意，我陪你去。我们可以边走边聊。”
 
 ===Original===
 But Albro did not talk.
@@ -3726,19 +3725,19 @@ Lassiter's astonishment was extreme.
 "I could not find the right way to tell you," said Albro. "In the fight a year ago your house was burned by a Federal shell."
 
 ===Chinese===
-"我不知道该怎么跟你说，"阿尔布罗说，"一年前的战斗中，你的房子被联邦军的炮弹烧毁了。"
+“我不知道该怎么跟你说，”阿尔布罗说，“一年前的战斗中，你的房子被联邦军的炮弹烧毁了。”
 
 ===Original===
 "And my family—where are they?"
 
 ===Chinese===
-"那我的家人——他们在哪里？"
+“那我的家人——他们在哪里？”
 
 ===Original===
 "In Heaven, I hope. All were killed by the shell."
 
 ===Chinese===
-"我希望在天堂。全家人都被炮弹炸死了。"
+“我希望在天堂。全家人都被炮弹炸死了。”
 
 ### A Baffled Ambuscade / 一次受挫的伏击
 
@@ -3764,13 +3763,13 @@ Passing the infantry pickets, the detachment soon afterward approached two caval
 
 通过步兵岗哨后，分队不久便接近了两名骑兵侦察兵，他们正紧张地盯着前方的黑暗。本应有三个人。
 
-"你们的另一个人在哪？"少校问道。"我命令邓宁（Dunning）今晚在这里。"
+“你们的另一个人在哪？”少校问道。“我命令邓宁（Dunning）今晚在这里。”
 
-"他骑马往前去了，长官，"那人回答。"之后有点枪声，但在很远的前方。"
+“他骑马往前去了，长官，”那人回答。“之后有点枪声，但在很远的前方。”
 
-"邓宁那样做既违反命令也不明智，"军官显然恼火地说。"他为什么往前骑？"
+“邓宁那样做既违反命令也不明智，”军官显然恼火地说。“他为什么往前骑？”
 
-"不知道，长官；他好像很不安。我猜他是吓坏了。"
+“不知道，长官；他好像很不安。我猜他是吓坏了。”
 
 ===Original===
 When this remarkable reasoner and his companion had been absorbed into the expeditionary force, it resumed its advance. Conversation was forbidden; arms and accouterments were denied the right to rattle. The horses' tramping was all that could be heard and the movement was slow in order to have as little as possible of that. It was after midnight and pretty dark, although there was a bit of moon somewhere behind the masses of cloud.
@@ -3784,11 +3783,11 @@ Some dark object was dimly discernible at the man's feet; the officer could not 
 ===Chinese===
 当这位非凡的推理者和他的同伴被吸收进远征部队后，队伍继续前进。禁止交谈；武器和装备不得发出声响。唯一能听到的是马蹄声，队伍行进缓慢，以尽量减少这种声响。已是午夜，天很黑，尽管云层后某处隐约有月光。
 
-沿着公路走了两三英里，纵队前端接近了一片茂密的雪松林，道路两旁都是。少校仅通过停下马来命令停止前进，并且，显然自己也有些"害怕"，独自骑马上前侦察。然而，他的副官和三名骑兵跟在他后面，保持一段距离，未被他察觉，看到了发生的一切。
+沿着公路走了两三英里，纵队前端接近了一片茂密的雪松林，道路两旁都是。少校仅通过停下马来命令停止前进，并且，显然自己也有些“害怕”，独自骑马上前侦察。然而，他的副官和三名骑兵跟在他后面，保持一段距离，未被他察觉，看到了发生的一切。
 
 在向森林骑行约一百码后，少校突然猛地勒住马，一动不动地坐在马鞍上。在路边一小片空地上，不到十步远的地方，站着一个人影，隐约可见，和他一样一动不动。少校首先感到满意的是把他的骑兵队留在了后面；如果这是敌人并且逃脱了，他也没什么好报告的。这次远征尚未被发现。
 
-在那个男人的脚边，隐约可见一个深色物体；军官看不清楚。出于真正骑兵的本能，并且特别不愿意开枪，他拔出了军刀。步行的人没有对挑战做出任何反应。情况紧张，有些戏剧性。突然，月亮从云隙中迸发出来，骑手自己在几棵大橡树的阴影中，清晰地看到了步行者，在一片白光中。那是骑兵邓宁（Trooper Dunning），没有武器，也没有戴头盔。他脚边的物体原来是一匹死马，在马脖子上成直角躺着一个死人，脸朝上，在月光下。
+在那个男人的脚边，隐约可见一个深色物体；军官看不清楚。出于真正骑兵的本能，并且特别不愿意开枪，他拔出了军刀。步行的人没有对挑战做出任何反应。情况紧张，有些戏剧性。突然，月亮从云隙中迸发出来，骑手自己在几棵大橡树的阴影中，清晰地看到了步行者，在一片白光中。那是骑兵邓宁（Trooper Dunning），没有武器，也光着头。他脚边的物体原来是一匹死马，在马脖子上成直角躺着一个死人，脸朝上，在月光下。
 
 ===Original===
 "Dunning has had the fight of his life," thought the major, and was about to ride forward. Dunning raised his hand, motioning him back with a gesture of warning; then, lowering the arm, he pointed to the place where the road lost itself in the blackness of the cedar forest.
@@ -3804,17 +3803,17 @@ In the little open space off the road they found the fallen horse. At a right an
 Examination disclosed abundant evidence that within a half-hour the cedar forest had been occupied by a strong force of Confederate infantry﻿—an ambuscade.
 
 ===Chinese===
-"邓宁打了一生中最艰难的一仗，"少校想，并准备骑马上前。邓宁抬起手，用警告的手势示意他后退；然后，他放下手臂，指向道路消失在雪松林黑暗中的地方。
+“邓宁打了一生中最艰难的一仗，”少校想，并准备骑马上前。邓宁抬起手，用警告的手势示意他后退；然后，他放下手臂，指向道路消失在雪松林黑暗中的地方。
 
 少校明白了，调转马头，回到跟随他的那一小群人那里——他们因为害怕他不悦已经向后移动——于是回到了部队的前端。
 
-"邓宁就在前面那里，"他对前锋连的上尉说。"他杀了他的人，有情况要报告。"
+“邓宁就在前面那里，”他对前锋连的上尉说。“他杀了他的人，有情况要报告。”
 
 他们耐心地等待着，拔出了军刀，但邓宁没有来。一小时后，天亮了，整个部队小心翼翼地向前移动，指挥官对列兵邓宁的信任不完全满意。远征失败了，但还有事情要做。
 
 在路边的小片空地上，他们找到了倒下的马。在马脖子上成直角躺着，脸朝上，脑中弹，是骑兵邓宁的尸体，像雕像一样僵硬，已死去数小时。
 
-检查显示了充分的证据，表明在半小时内，雪松林曾被一支强大的邦联步兵部队占领——一次伏击。
+检查显示了充分的证据，表明就在半小时前，雪松林还被一支强大的邦联步兵部队占领——一次伏击。
 
 ### Two Military Executions / 两场军事处决
 
@@ -3822,7 +3821,7 @@ Examination disclosed abundant evidence that within a half-hour the cedar forest
 In the spring of the year 1862 General Buell's big army lay in camp, licking itself into shape for the campaign which resulted in the victory at Shiloh. It was a raw, untrained army, although some of its fractions had seen hard enough service, with a good deal of fighting, in the mountains of Western Virginia, and in Kentucky. The war was young and soldiering a new industry, imperfectly understood by the young American of the period, who found some features of it not altogether to his liking. Chief among these was that essential part of discipline, subordination. To one imbued from infancy with the fascinating fallacy that all men are born equal, unquestioning submission to authority is not easily mastered, and the American volunteer soldier in his "green and salad days" is among the worst known. That is how it happened that one of Buell's men, Private Bennett Story Greene, committed the indiscretion of striking his officer. Later in the war he would not have done that; like Sir Andrew Aguecheek, he would have "seen him damned" first. But time for reformation of his military manners was denied him: he was promptly arrested on complaint of the officer, tried by court-martial and sentenced to be shot.
 
 ===Chinese===
-1862年春，比尔（Buell）将军的大军驻扎在营地，为即将到来的战役——最终在夏伊洛（Shiloh）取得胜利——整饬军队。这是一支未经训练的生疏之师，尽管其中部分部队在西弗吉尼亚山区和肯塔基州历经苦战，有相当丰富的战斗经验。战争尚属初期，当兵还是个新行当，当时的美国年轻人对其理解并不完全，发现其中有些特点不那么合乎心意。首要问题便是纪律的基本要素——服从。对于一个自幼便被灌输"人人生而平等"这一迷人谬论的人，对权威的无条件服从并非易事，而美国志愿兵在其"青涩岁月"中堪称最糟糕的兵员之一。正因如此，比尔将军麾下的一名列兵——贝内特·斯托里·格林（Bennett Story Greene）——犯了殴打长官的轻率之举。若是战争后期，他断不会这样做；就像安德鲁·艾古契克爵士（Sir Andrew Aguecheek）一样，他会先"见他见鬼去吧"。但命运没有给他重整军纪的时间：他因长官的投诉而被迅速逮捕，经军事法庭审判，判处枪决。
+1862年春，比尔（Buell）将军的大军驻扎在营地，为即将到来的战役——最终在夏伊洛（Shiloh）取得胜利——整饬军队。这是一支未经训练的生疏之师，尽管其中部分部队在西弗吉尼亚山区和肯塔基州历经苦战，有相当丰富的战斗经验。战争尚属初期，当兵还是个新行当，当时的美国年轻人对其理解并不完全，发现其中有些特点不那么合乎心意。首要问题便是纪律的基本要素——服从。对于一个自幼便被灌输“人人生而平等”这一迷人谬论的人，对权威的无条件服从并非易事，而美国志愿兵在其“青涩岁月”中堪称最糟糕的兵员之一。正因如此，比尔将军麾下的一名列兵——贝内特·斯托里·格林（Bennett Story Greene）——犯了殴打长官的轻率之举。若是战争后期，他断不会这样做；就像安德鲁·艾古契克爵士（Sir Andrew Aguecheek）一样，他宁可先“咒他下地狱”。但命运没有给他重整军纪的时间：他因长官的投诉而被迅速逮捕，经军事法庭审判，判处枪决。
 
 ===Original===
 "You might have thrashed me and let it go at that," said the condemned man to the complaining witness; "that is what you used to do at school, when you were plain Will Dudley and I was as good as you. Nobody saw me strike you; discipline would not have suffered much."
@@ -3830,8 +3829,8 @@ In the spring of the year 1862 General Buell's big army lay in camp, licking its
 There was no reply, and an officer putting his head in at the door of the guard-tent where the conversation had occurred, explained that the time allowed for the interview had expired. The next morning, when in the presence of the whole brigade Private Greene was shot to death by a squad of his comrades, Lieutenant Dudley turned his back upon the sorry performance and muttered a prayer for mercy, in which himself was included.
 
 ===Chinese===
-"你本可以揍我一顿了事，"死囚对控告他的证人说，"你上学时就是这么干的，那时你还是个普通的威尔·达德利（Will Dudley），我和你一样好。没人看见我打你；纪律也不会损失多少。"
-"本·格林，我想你是对的，"中尉说，"你能原谅我吗？我就是为此来见你的。"
+“你本可以揍我一顿了事，”死囚对控告他的证人说，“你上学时就是这么干的，那时你还是个普通的威尔·达德利（Will Dudley），我和你一样好。没人看见我打你；纪律也不会损失多少。”
+“本·格林，我想你是对的，”中尉说，“你能原谅我吗？我就是为此来见你的。”
 没有回答。一名军官将头探进谈话发生的卫兵帐篷，告知会面时间已到。次日上午，当着整个旅的面，格林列兵被一队战友枪决。达德利中尉转过身去，背对着这出可悲的戏码，低声祈求宽恕，其中也包括他自己。
 
 ===Original===
@@ -3862,23 +3861,23 @@ All faces turned in the direction of the familiar voice; the two men between who
 "Here!"
 
 ===Chinese===
-"戈勒姆（Gorham）。"
-"到！"
-"格雷罗克（Grayrock）。"
-"到！"
+“戈勒姆（Gorham）。”
+“到！”
+“格雷罗克（Grayrock）。”
+“到！”
 军士的好记性因习惯而奏效：
-"格林（Greene）。"
-"到！"
+“格林（Greene）。”
+“到！”
 回应清晰、明确、毋庸置疑！
 队列前缘一阵突然的骚动，如同受到电击一般，证实了这一事件的惊人性质。军士脸色发白，停顿下来。上尉快步走到他身旁，厉声说道：
-"再叫一次那个名字。"
+“再叫一次那个名字。”
 显然，灵异研究协会（Society for Psychical Research）并非第一个对未知之事产生好奇的组织。
-"贝内特·格林（Bennett Greene）。"
-"到！"
+“贝内特·格林（Bennett Greene）。”
+“到！”
 所有人脸都转向了那个熟悉声音传来的方向；在队列中，通常站在格林两侧——按身高排序的那两名士兵——转过身来，面对面站着。
-"再来一次，"这位铁面无私的调查者命令道。于是死人的名字再次传来——微微发颤：
-"贝内特·斯托里·格林（Bennett Story Greene）。"
-"到！"
+“再来一次，”这位铁面无私的调查者命令道。于是死人的名字再次传来——微微发颤：
+“贝内特·斯托里·格林（Bennett Story Greene）。”
+“到！”
 
 ===Original===
 At that instant a single rifle-shot was heard, away to the front, beyond the skirmish-line, followed, almost attended, by the savage hiss of an approaching bullet which passing through the line, struck audibly, punctuating as with a full stop the captain's exclamation, "What the devil does it mean?"
@@ -3887,9 +3886,9 @@ Lieutenant Dudley pushed through the ranks from his place in the rear.
 A little later the regiment was ordered out of line to relieve the congested front, and through some misplay in the game of battle was not again under fire. Nor did Bennett Greene, expert in military executions, ever again signify his presence at one.
 
 ===Chinese===
-就在此刻，前方散兵线外响起一声步枪射击，几乎同时伴以子弹飞来的凶狠呼啸声——子弹穿过队列，击中某处发出清晰的声响，如同为上尉的惊呼画上一个句号："这他妈到底是怎么回事？"
+就在此刻，前方散兵线外响起一声步枪射击，几乎同时伴以子弹飞来的凶狠呼啸声——子弹穿过队列，击中某处发出清晰的声响，如同为上尉的惊呼画上一个句号：“这他妈到底是怎么回事？”
 达德利中尉从队列后方挤到了前面。
-"意思是这个，"他说着，敞开外套，露出胸前正在明显扩大的殷红血迹。他的双腿发软，笨拙地倒下，死了。
+“意思是这个，”他说着，敞开外套，露出胸前正在明显扩大的殷红血迹。他的双腿发软，笨拙地倒下，死了。
 不久之后，该团奉命脱离阵线以缓解前线的拥堵，由于战斗中的一次调度失误，此后再未遭遇交火。而精通军事处决的贝内特·格林，也再未在任何一次行刑中现身。
 
 ### The Isle of Pines / 松树岛
@@ -3904,7 +3903,7 @@ For many years there lived near the town of Gallipolis, Ohio, an old man named H
 On the 9th of November, 1867, the old man died; at least his dead body was discovered on the 10th, and physicians testified that death had occurred about twenty-four hours previously—precisely how, they were unable to say; for the postmortem examination showed every organ to be absolutely healthy, with no indication of disorder or violence. According to them, death must have taken place about noonday, yet the body was found in bed. The verdict of the coroner's jury was that he "came to his death by a visitation of God." The body was buried and the public administrator took charge of the estate.
 
 ===Chinese===
-1867年11月9日，老人死了；至少他的尸体是在10日被发现的，医生证明死亡大约发生在二十四小时以前——具体死因他们无法断定；因为尸检显示每个器官都绝对健康，没有任何疾病或暴力的迹象。据他们判断，死亡应发生在正午前后，但尸体是在床上被发现的。验尸陪审团的裁决是"因上帝的召唤而死"。遗体被埋葬，公共管理人接管了遗产。
+1867年11月9日，老人死了；至少他的尸体是在10日被发现的，医生证明死亡大约发生在二十四小时以前——具体死因他们无法断定；因为尸检显示每个器官都绝对健康，没有任何疾病或暴力的迹象。据他们判断，死亡应发生在正午前后，但尸体是在床上被发现的。验尸陪审团的裁决是“因上帝的召唤而死”。遗体被埋葬，公共管理人接管了遗产。
 
 ===Original===
 A rigorous search disclosed nothing more than was already known about the dead man, and much patient excavation here and there about the premises by thoughtful and thrifty neighbors went unrewarded. The administrator locked up the house against the time when the property, real and personal, should be sold by law with a view to defraying, partly, the expenses of the sale.
@@ -3923,14 +3922,14 @@ The night of November 20 was boisterous. A furious gale stormed across the count
 "With old Deluse at the 'Isle of Pines,'" was the laughing reply; "and a glum enough time I had of it. He made no objection to my remaining, but not a word could I get out of him."
 
 ===Chinese===
-"那你昨晚在哪儿过的夜？"妻子听他简要叙述了遭遇后问道。
-"在老德卢斯家，'松树岛'那儿，"他笑着回答；"可把我闷坏了。他不反对我在那儿留宿，可我一个字也套不出来。"
+“那你昨晚在哪儿过的夜？”妻子听他简要叙述了遭遇后问道。
+“在老德卢斯家，‘松树岛’²那儿，”他笑着回答；“可把我闷坏了。他不反对我在那儿留宿，可我一个字也套不出来。”
 
 ===Original===
 Fortunately for the interests of truth there was present at this conversation Mr. Robert Mosely Maren, a lawyer and littérateur of Columbus, the same who wrote the delightful "Mellowcraft Papers." Noting, but apparently not sharing, the astonishment caused by Mr. Galbraith's answer this ready-witted person checked by a gesture the exclamations that would naturally have followed, and tranquilly inquired: "How came you to go in there?"
 
 ===Chinese===
-所幸这场谈话时在场的有罗伯特·莫西利·马伦先生（Robert Mosely Maren），他是哥伦布市的律师兼文人，正是那位写了妙趣横生的《醇酿录》（Mellowcraft Papers）的人。他注意到——但显然并未感受到——加尔布雷思先生的回答引起的震惊，这位机敏的人用手势止住了随之而来的惊呼，平静地问道："你是怎么跑到那儿去的？"
+所幸这场谈话时在场的有罗伯特·莫西利·马伦先生（Robert Mosely Maren），他是哥伦布市的律师兼文人，正是那位写了妙趣横生的《醇酿录》（Mellowcraft Papers）的人。他注意到——但显然并未感受到——加尔布雷思先生的回答引起的震惊，这位机敏的人用手势止住了随之而来的惊呼，平静地问道：“你是怎么跑到那儿去的？”
 
 ===Original===
 This is Mr. Maren's version of Mr. Galbraith's reply:
@@ -3942,7 +3941,7 @@ This is Mr. Maren's version of Mr. Galbraith's reply:
 "I saw a light moving about the house, and being nearly blinded by the sleet, and half frozen besides, drove in at the gate and put up my horse in the old rail stable, where it is now. I then rapped at the door, and getting no invitation went in without one. The room was dark, but having matches I found a candle and lit it. I tried to enter the adjoining room, but the door was fast, and although I heard the old man's heavy footsteps in there he made no response to my calls. There was no fire on the hearth, so I made one and laying down before it with my overcoat under my head, prepared myself for sleep. Pretty soon the door that I had tried silently opened and the old man came in, carrying a candle. I spoke to him pleasantly, apologizing for my intrusion, but he took no notice of me. He seemed to be searching for something, though his eyes were unmoved in their sockets. I wonder if he ever walks in his sleep. He took a circuit a part of the way round the room, and went out the same way he had come in. Twice more before I sleep he came back into the room, acting precisely the same way, and departing as at first. In the intervals I heard him tramping all over the house, his footsteps distinctly audible in the pauses of the storm. When I woke in the morning he had already gone out."
 
 ===Chinese===
-"我看见有灯光在房子周围移动，而且冻雨几乎让我睁不开眼，加上又冻得半死，就驾车进了大门，把马拴在旧木棚里，现在还在那儿。然后我敲了门，没人应声，就自己进去了。屋里很暗，但我带着火柴，找到一支蜡烛点上。我试着进隔壁房间，但门锁着，尽管我听见老人在里面沉重的脚步声，他却对我的呼喊毫无反应。壁炉里没有火，于是我自己生了火，把大衣垫在头下，躺在炉前，准备睡觉。不久，我试过的那扇门悄无声息地开了，老人拿着蜡烛走了进来。我友好地跟他说话，为我的闯入道歉，但他对我毫不理睬。他似乎在找什么东西，尽管他的眼珠一动不动。我怀疑他是不是在梦游。他在房间里绕了半圈，然后从进来的路出去了。在我入睡之前他又回来了两次，行为完全一样，走时也和第一次一样。间隙中我听到他在整栋房子里踱来踱去，风暴暂停时他的脚步声清晰可闻。等我早上醒来时，他已经出去了。"
+“我看见有灯光在房子周围移动，而且冻雨几乎让我睁不开眼，加上又冻得半死，就驾车进了大门，把马拴在旧木棚里，现在还在那儿。然后我敲了门，没人应声，就自己进去了。屋里很暗，但我带着火柴，找到一支蜡烛点上。我试着进隔壁房间，但门锁着，尽管我听见老人在里面沉重的脚步声，他却对我的呼喊毫无反应。壁炉里没有火，于是我自己生了火，把大衣垫在头下，躺在炉前，准备睡觉。不久，我试过的那扇门悄无声息地开了，老人拿着蜡烛走了进来。我友好地跟他说话，为我的闯入道歉，但他对我毫不理睬。他似乎在找什么东西，尽管他的眼珠一动不动。我怀疑他是不是在梦游。他在房间里绕了半圈，然后从进来的路出去了。在我入睡之前他又回来了两次，行为完全一样，走时也和第一次一样。间隙中我听到他在整栋房子里踱来踱去，风暴暂停时他的脚步声清晰可闻。等我早上醒来时，他已经出去了。”
 
 ===Original===
 Mr. Maren attempted some further questioning, but was unable longer to restrain the family's tongues; the story of Deluse's death and burial came out, greatly to the good minister's astonishment.
@@ -3954,7 +3953,7 @@ Mr. Maren attempted some further questioning, but was unable longer to restrain 
 "The explanation of your adventure is very simple," said Mr. Maren. "I don't believe old Deluse walks in his sleep—not in his present one; but you evidently dream in yours."
 
 ===Chinese===
-"你那番奇遇的解释很简单，"马伦先生说。"我不相信老德卢斯会梦游——至少在他现在这种状态下不会；但你显然在做梦。"
+“你那番奇遇的解释很简单，”马伦先生说。“我不相信老德卢斯会梦游——至少在他现在这种状态下不会；但你显然在做梦。”
 
 ===Original===
 And to this view of the matter Mr. Galbraith was compelled reluctantly to assent.
@@ -3972,13 +3971,13 @@ Nevertheless, a late hour of the next night found these two gentlemen, accompani
 Mr. Maren had provided himself with matches and a candle. With some difficulty, begotten of his excitement, he made a light, and they proceeded to explore the place, passing from room to room. Everything was in orderly arrangement, as it had been left by the sheriff; nothing had been disturbed. A light coating of dust was everywhere. A back door was partly open, as if by neglect, and their first thought was that the authors of the awful revelry might have escaped. The door was opened, and the light of the candle shone through upon the ground. The expiring effort of the previous night's storm had been a light fall of snow; there were no footprints; the white surface was unbroken. They closed the door and entered the last room of the four that the house contained—that farthest from the road, in an angle of the building. Here the candle in Mr. Maren's hand was suddenly extinguished as by a draught of air. Almost immediately followed the sound of a heavy fall. When the candle had been hastily relighted young Mr. Galbraith was seen prostrate on the floor at a little distance from the others. He was dead. In one hand the body grasped a heavy sack of coins, which later examination showed to be all of old Spanish mintage. Directly over the body as it lay, a board had been torn from its fastenings in the wall, and from the cavity so disclosed it was evident that the bag had been taken.
 
 ===Chinese===
-马伦先生备有火柴和蜡烛。由于激动，点火时费了些周折，随后他们开始逐室搜查。一切都整齐有序，保持着治安官离开时的样子；没有任何被动过。到处落着薄薄的灰尘。后门半开着，像是疏忽所致，他们首先想到的是那场可怕狂欢的制造者们可能已经逃走了。门被打开，烛光照到外面的地上。前夜风暴的余威带来了一场薄薄的降雪；没有脚印；洁白的地面完好无损。他们关上门，走进房屋四间房中最靠里的那间——离路最远，在建筑的一角。这时马伦先生手中的蜡烛突然被一阵气流吹灭了。紧接着传来一声沉重的倒地声。等蜡烛匆匆重新点亮时，年轻的加尔布雷思先生已被发现趴在离其他人不远的地板上。他死了。一只手紧紧攥着一个沉甸甸的钱袋，后来检查显示里面全是西班牙旧币。尸体正上方，一块木板从墙上的固定处被撕裂下来，从露出的洞穴可以明显看出，那个钱袋就是从那里取出的。
+马伦先生备有火柴和蜡烛。由于激动，点火时费了些周折，随后他们开始逐室搜查。一切都整齐有序，保持着治安官离开时的样子；没有任何被动过。到处落着薄薄的灰尘。后门半开着，像是疏忽所致，他们首先想到的是那场可怕狂欢的制造者们可能已经逃走了。门被打开，烛光照到外面的地上。前夜风暴的余威带来了一场薄薄的降雪；没有脚印；洁白的地面完好无损。他们关上门，走进房屋四间房中最靠里的那间——离路最远，在建筑的一角。这时马伦先生手中的蜡烛突然被一阵气流吹灭了。紧接着传来一声沉重的倒地声。等蜡烛匆匆重新点亮时，年轻的加尔布雷思先生已被发现趴在离其他人不远的地板上。他死了。一只手紧紧攥着一个沉甸甸的钱袋，后来检查显示里面全是西班牙旧币。尸体正上方，一块木板从墙上的固定处被撕裂下来，从露出的墙洞可以明显看出，那个钱袋就是从那里取出的。
 
 ===Original===
 Another inquest was held: another postmortem examination failed to reveal a probable cause of death. Another verdict of "the visitation of God" left all at liberty to form their own conclusions. Mr. Maren contended that the young man died of excitement.
 
 ===Chinese===
-又进行了一次验尸：又一次尸检未能发现可能的死因。又一份"上帝的召唤"的裁决，让所有人自行得出结论。马伦先生坚持认为，年轻人死于过度兴奋。
+又进行了一次验尸：又一次尸检未能发现可能的死因。又一份“上帝的召唤”的裁决，让所有人自行得出结论。马伦先生坚持认为，年轻人死于过度兴奋。
 
 ### A Fruitless Assignment / 一场徒劳的任务
 
@@ -3992,7 +3991,7 @@ Henry Saylor, who was killed in Covington, in a quarrel with Antonio Finch, was 
 One day during the prevalence of the excitement Saylor presented himself at the office of the *Commercial* for orders. He received a note from the city editor which read as follows: "Go and pass the night alone in the haunted house in Vine street and if anything occurs worth while make two columns." Saylor obeyed his superior; he could not afford to lose his position on the paper.
 
 ===Chinese===
-就在骚动最盛的一天，塞勒来到《商业报》办公室等候任务。他从城市版编辑那里收到一张字条，上面写着："去葡萄街的凶宅独自过夜，如果有值得报道的事情发生，写两栏报道。"塞勒服从了上司；他丢不起报社的工作。
+就在骚动最盛的一天，塞勒来到《商业报》办公室等候任务。他从城市版编辑那里收到一张字条，上面写着：“去葡萄街的凶宅独自过夜，如果有值得报道的事情发生，写两栏报道。”塞勒服从了上司；他丢不起报社的工作。
 
 ===Original===
 Apprising the police of his intention, he effected an entrance through a rear window before dark, walked through the deserted rooms, bare of furniture, dusty and desolate, and seating himself at last in the parlor on an old sofa which he had dragged in from another room watched the deepening of the gloom as night came on. Before it was altogether dark the curious crowd had collected in the street, silent, as a rule, and expectant, with here and there a scoffer uttering his incredulity and courage with scornful remarks or ribald cries. None knew of the anxious watcher inside. He feared to make a light; the uncurtained windows would have betrayed his presence, subjecting him to insult, possibly to injury. Moreover, he was too conscientious to do anything to enfeeble his impressions and unwilling to alter any of the customary conditions under which the manifestations were said to occur.
@@ -4016,51 +4015,51 @@ Saylor promptly drew his pistol, and groping his way up the stairs entered the c
 "Ladies and gentlemen," he said, coolly, "you see me under suspicious circumstances, but"—his voice was drowned in peals of laughter—such laughter as is heard in asylums for the insane. The persons about him pointed at the object in his hand and their merriment increased as he dropped it and it went rolling among their feet. They danced about it with gestures grotesque and attitudes obscene and indescribable. They struck it with their feet, urging it about the room from wall to wall; pushed and overthrew one another in their struggles to kick it; cursed and screamed and sang snatches of ribald songs as the battered head bounced about the room as if in terror and trying to escape. At last it shot out of the door into the hall, followed by all, with tumultuous haste. That moment the door closed with a sharp concussion. Saylor was alone, in dead silence.
 
 ===Chinese===
-"女士们，先生们，"他镇定地说，"你们看到我身处可疑的境地，但是"——他的声音被一阵阵大笑淹没——那种笑声仿佛出自疯人院。围着他的人指着那件东西，当他松手让它滚落在他们脚边时，他们的欢闹更甚。他们围着它跳舞，做出怪异而淫秽、难以形容的姿势。他们用脚踢它，在房间里从这面墙赶到那面墙；为了踢它而互相推挤、撞倒对方；当那颗被打烂的头颅在房间里弹来弹去，仿佛惊恐万状试图逃脱时，他们咒骂、尖叫，唱着粗俗歌曲的片段。最后，它猛地射出门外冲进走廊，所有人紧随其后，一片喧嚣匆忙。就在那一刻，门砰地一声关上了。塞勒独自一人，死寂一片。
+“女士们，先生们，”他镇定地说，“你们看到我身处可疑的境地，但是”——他的声音被一阵阵大笑淹没——那种笑声仿佛出自疯人院。围着他的人指着那件东西，当他松手让它滚落在他们脚边时，他们的欢闹更甚。他们围着它跳舞，做出怪异而淫秽、难以形容的姿势。他们用脚踢它，在房间里从这面墙赶到那面墙；为了踢它而互相推挤、撞倒对方；当那颗被打烂的头颅在房间里弹来弹去，仿佛惊恐万状试图逃脱时，他们咒骂、尖叫，唱着粗俗歌曲的片段。最后，它猛地射出门外冲进走廊，所有人紧随其后，一片喧嚣匆忙。就在那一刻，门砰地一声关上了。塞勒独自一人，死寂一片。
 
 ===Original===
 Carefully putting away his pistol, which all the time he had held in his hand, he went to a window and looked out. The street was deserted and silent; the lamps were extinguished; the roofs and chimneys of the houses were sharply outlined against the dawn-light in the east. He left the house, the door yielding easily to his hand, and walked to the *Commercial* office. The city editor was still in his office—asleep. Saylor waked him and said: "I have been at the haunted house."
 
 ===Chinese===
-他小心地收好一直握在手里的手枪，走到一扇窗前向外望去。街上空无一人，寂静无声；路灯已熄灭；房屋的屋顶和烟囱在东方曙光的映衬下轮廓分明。他离开了房子，门轻易地在他手下开启，步行前往《商业报》办公室。城市版编辑还在办公室里——睡着了。塞勒叫醒他说："我去过那栋凶宅了。"
+他小心地收好一直握在手里的手枪，走到一扇窗前向外望去。街上空无一人，寂静无声；路灯已熄灭；房屋的屋顶和烟囱在东方曙光的映衬下轮廓分明。他离开了房子，门轻易地在他手下开启，步行前往《商业报》办公室。城市版编辑还在办公室里——睡着了。塞勒叫醒他说：“我去过那栋凶宅了。”
 
 ===Original===
 The editor stared blankly as if not wholly awake. "Good God!" he cried, "are you Saylor?"
 
 ===Chinese===
-编辑茫然地瞪着他，仿佛还没完全清醒。"天哪！"他叫道，"你是塞勒？"
+编辑茫然地瞪着他，仿佛还没完全清醒。“天哪！”他叫道，“你是塞勒？”
 
 ===Original===
 "Yes—why not?" The editor made no answer, but continued staring.
 
 ===Chinese===
-"是的——怎么不是？"编辑没有回答，继续瞪着。
+“是的——怎么不是？”编辑没有回答，继续瞪着。
 
 ===Original===
 "I passed the night there—it seems," said Saylor.
 
 ===Chinese===
-"我在那里过了一夜——看起来是这样，"塞勒说。
+“我在那里过了一夜——看起来是这样，”塞勒说。
 
 ===Original===
 "They say that things were uncommonly quiet out there," the editor said, trifling with a paperweight upon which he had dropped his eyes, "did anything occur?"
 
 ===Chinese===
-"他们说那边异常安静，"编辑说，把玩着一个他垂眼盯着的镇纸，"发生什么事了吗？"
+“他们说那边异常安静，”编辑说，把玩着一个他垂眼盯着的镇纸，“发生什么事了吗？”
 
 ===Original===
 "Nothing whatever."
 
 ===Chinese===
-"什么也没发生。"
+“什么也没发生。”
 
-## A Vine on a House / 房子上的藤蔓
+### A Vine on a House / 房子上的藤蔓
 
 ===Original===
 About three miles from the little town of Norton, in Missouri, on the road leading to Maysville, stands an old house that was last occupied by a family named Harding. Since 1886 no one has lived in it, nor is anyone likely to live in it again. Time and the disfavor of persons dwelling thereabout are converting it into a rather picturesque ruin. An observer unacquainted with its history would hardly put it into the category of "haunted houses," yet in all the region round such is its evil reputation. Its windows are without glass, its doorways without doors; there are wide breaches in the shingle roof, and for lack of paint the weatherboarding is a dun gray. But these unfailing signs of the supernatural are partly concealed and greatly softened by the abundant foliage of a large vine overrunning the entire structure. This vine—of a species which no botanist has ever been able to name—has an important part in the story of the house.
 
 ===Chinese===
-在密苏里州诺顿小镇（Norton）通往梅斯维尔（Maysville）的公路旁，大约三英里处，矗立着一座老房子，最后一个住在那里的是哈丁（Harding）一家。自1886年起，再没有人住在里面，以后大概也不会有人住了。岁月的侵蚀加上附近居民的嫌恶正在把它变成一座颇有几分破败美感的废墟。不了解其历史的观察者几乎不会把它归入"凶宅"一类，但在周围整个地区，它确实背负着如此恶名。窗户没有玻璃，门洞没有门扇；木瓦屋顶上豁开了大口子，护墙板因常年失漆而呈暗灰色。但这些超自然现象的典型标志被一棵覆盖了整栋建筑的大藤蔓的茂密枝叶部分遮挡、大大柔化了。这棵藤蔓——没有任何植物学家能确定其属种——在关于这座房子的故事中扮演着重要角色。
+在密苏里州诺顿小镇（Norton）通往梅斯维尔（Maysville）的公路旁，大约三英里处，矗立着一座老房子，最后一个住在那里的是哈丁（Harding）一家。自1886年起，再没有人住在里面，以后大概也不会有人住了。岁月的侵蚀加上附近居民的嫌恶正在把它变成一座颇有几分破败美感的废墟。不了解其历史的观察者几乎不会把它归入“凶宅”一类，但在周围整个地区，它确实背负着如此恶名。窗户没有玻璃，门洞没有门扇；木瓦屋顶上豁开了大口子，护墙板因常年失漆而呈暗灰色。但这些超自然现象的典型标志被一棵覆盖了整栋建筑的大藤蔓的茂密枝叶部分遮挡、大大柔化了。这棵藤蔓——没有任何植物学家能确定其属种——在关于这座房子的故事中扮演着重要角色。
 
 ===Original===
 The Harding family consisted of Robert Harding, his wife Matilda, Miss Julia Went, who was her sister, and two young children. Robert Harding was a silent, cold-mannered man who made no friends in the neighborhood and apparently cared to make none. He was about forty years old, frugal and industrious, and made a living from the little farm which is now overgrown with brush and brambles. He and his sister-in-law were rather tabooed by their neighbors, who seemed to think that they were seen too frequently together—not entirely their fault, for at these times they evidently did not challenge observation. The moral code of rural Missouri is stern and exacting.
@@ -4078,7 +4077,7 @@ Mrs. Harding was a gentle, sad-eyed woman, lacking a left foot.
 At some time in 1884 it became known that she had gone to visit her mother in Iowa. That was what her husband said in reply to inquiries, and his manner of saying it did not encourage further questioning. She never came back, and two years later, without selling his farm or anything that was his, or appointing an agent to look after his interests, or removing his household goods, Harding, with the rest of the family, left the country. Nobody knew whither he went; nobody at that time cared. Naturally, whatever was movable about the place soon disappeared and the deserted house became "haunted" in the manner of its kind.
 
 ===Chinese===
-1884年的某个时候，人们得知她去了爱荷华州探望母亲。这是她丈夫对询问的答复，而他说话的口气不鼓励进一步追问。她再也没有回来，两年后，哈丁没有卖掉农场或任何属于他的东西，也没有指定代理人照管他的财产，更没有搬走家什，便带着其余家人离开了此地。没人知道他去了哪里；那时候也没人在乎。自然，这地方一切能搬走的东西很快就没了，这座废弃的房子也像同类房屋一样变得"闹鬼"了。
+1884年的某个时候，人们得知她去了爱荷华州探望母亲。这是她丈夫对询问的答复，而他说话的口气不鼓励进一步追问。她再也没有回来，两年后，哈丁没有卖掉农场或任何属于他的东西，也没有指定代理人照管他的财产，更没有搬走家什，便带着其余家人离开了此地。没人知道他去了哪里；那时候也没人在乎。自然，这地方一切能搬走的东西很快就没了，这座废弃的房子也像同类房屋一样变得“闹鬼”了。
 
 ===Original===
 One summer evening, four or five years later, the Rev. J. Gruber, of Norton, and a Maysville attorney named Hyatt met on horseback in front of the Harding place. Having business matters to discuss, they hitched their animals and going to the house sat on the porch to talk. Some humorous reference to the somber reputation of the place was made and forgotten as soon as uttered, and they talked of their business affairs until it grew almost dark. The evening was oppressively warm, the air stagnant.
@@ -4096,7 +4095,7 @@ Presently both men started from their seats in surprise: a long vine that covere
 "We shall have a storm," Hyatt exclaimed.
 
 ===Chinese===
-"暴风雨要来了，"海厄特叫道。
+“暴风雨要来了，”海厄特叫道。
 
 ===Original===
 Gruber said nothing, but silently directed the other's attention to the foliage of adjacent trees, which showed no movement; even the delicate tips of the boughs silhouetted against the clear sky were motionless. They hastily passed down the steps to what had been a lawn and looked upward at the vine, whose entire length was now visible. It continued in violent agitation, yet they could discern no disturbing cause.
@@ -4108,7 +4107,7 @@ Gruber said nothing, but silently directed the other's attention to the foliage 
 "Let us leave," said the minister.
 
 ===Chinese===
-"我们走吧，"牧师说。
+“我们走吧，”牧师说。
 
 ===Original===
 And leave they did. Forgetting that they had been traveling in opposite directions, they rode away together. They went to Norton, where they related their strange experience to several discreet friends. The next evening, at about the same hour, accompanied by two others whose names are not recalled, they were again on the porch of the Harding house, and again the mysterious phenomenon occurred: the vine was violently agitated while under the closest scrutiny from root to tip, nor did their combined strength applied to the trunk serve to still it. After an hour's observation they retreated, no less wise, it is thought, than when they had came.
@@ -4120,7 +4119,7 @@ And leave they did. Forgetting that they had been traveling in opposite directio
 No great time was required for these singular facts to rouse the curiosity of the entire neighborhood. By day and by night crowds of persons assembled at the Harding house "seeking a sign." It does not appear that any found it, yet so credible were the witnesses mentioned that none doubted the reality of the "manifestations" to which they testified.
 
 ===Chinese===
-这些离奇的事实没过多久就激起了整个社区的好奇心。白天黑夜都有成群的人聚集在哈丁家门前"寻找征兆"。看起来没有人找到了，但上述证人的可信度是如此之高，以至于没有人怀疑他们所证实的那些"异象"的真实性。
+这些离奇的事实没过多久就激起了整个社区的好奇心。白天黑夜都有成群的人聚集在哈丁家门前“寻找征兆”。看起来没有人找到了，但上述证人的可信度是如此之高，以至于没有人怀疑他们所证实的那些“异象”的真实性。
 
 ===Original===
 By either a happy inspiration or some destructive design, it was one day proposed—nobody appeared to know from whom the suggestion came—to dig up the vine, and after a good deal of debate this was done. Nothing was found but the root, yet nothing could have been more strange!
@@ -4222,21 +4221,21 @@ It was known as the "Spook House." That it was tenanted by evil spirits, visible
 
 ===Chinese===
 1862年，在肯塔基州东部从曼彻斯特通往二十英里外布恩维尔的公路旁，矗立着一座木制种植园宅邸，其质量略优于该地区大多数民居。次年这宅子毁于大火——大概出自乔治·W·摩根（George W. Morgan）将军溃退纵队中某些掉队士兵之手，当时柯比·史密斯（Kirby Smith）将军将摩根从坎伯兰隘口（Cumberland Gap）一路赶到了俄亥俄河。被焚毁时，这宅子已空置了四五年。周围的田野长满了荆棘，篱笆消失不见，连黑人住的棚屋和附属建筑也因疏于管理和掠夺而半数倾颓；因为附近的黑人和贫穷白人视此建筑和篱笆为取之不尽的燃料来源，他们毫不犹豫地公开在白天取用。仅限白天；天黑之后，除了路过的陌生人，再无人靠近此地。
-这地方被称为"幽灵宅（Spook House）"。在那一带，没人怀疑它被恶灵占据——那些恶灵可见、可闻且活跃——正如没人怀疑巡回牧师在星期天告诉他们的话。宅主人对此事的看法不得而知；他和他的家人一夜之间消失得无影无踪，从未留下任何痕迹。他们留下了一切——家具、衣物、食品、马厩里的马、田野里的牛、棚屋里的黑人——一切照旧；什么都没少——只少了一个男人、一个女人、三个女孩、一个男孩和一个婴儿！一个七口之家能在一夜之间被同时抹去而无人察觉，这地方因此蒙上些嫌疑，实在不足为奇。
+这地方被称为“幽灵宅（Spook House）”。在那一带，没人怀疑它被恶灵占据——那些恶灵可见、可闻且活跃——正如没人怀疑巡回牧师在星期天告诉他们的话。宅主人对此事的看法不得而知；他和他的家人一夜之间消失得无影无踪，从未留下任何痕迹。他们留下了一切——家具、衣物、食品、马厩里的马、田野里的牛、棚屋里的黑人——一切照旧；什么都没少——只少了一个男人、一个女人、三个女孩、一个男孩和一个婴儿！一个七口之家能在一夜之间被同时抹去而无人察觉，这地方因此蒙上些嫌疑，实在不足为奇。
 
 ===Original===
 One night in June, 1859, two citizens of Frankfort, Col. J. C. McArdle, a lawyer, and Judge Myron Veigh, of the State Militia, were driving from Booneville to Manchester. Their business was so important that they decided to push on, despite the darkness and the mutterings of an approaching storm, which eventually broke upon them just as they arrived opposite the "Spook House." The lightning was so incessant that they easily found their way through the gateway and into a shed, where they hitched and unharnessed their team. They then went to the house, through the rain, and knocked at all the doors without getting any response. Attributing this to the continuous uproar of the thunder they pushed at one of the doors, which yielded. They entered without further ceremony and closed the door. That instant they were in darkness and silence. Not a gleam of the lightning's unceasing blaze penetrated the windows or crevices; not a whisper of the awful tumult without reached them there. It was as if they had suddenly been stricken blind and deaf, and McArdle afterward said that for a moment he believed himself to have been killed by a stroke of lightning as he crossd the threshold. The rest of this adventure can as well be related in his own words, from the Frankfort *Advocate* of August 6, 1876:
 
 ===Chinese===
-1859年6月的一个夜晚，法兰克福（Frankfort）的两位市民——律师J·C·麦卡德尔上校（Col. J. C. McArdle）和州民兵法官迈伦·维格（Myron Veigh）——正驱车从布恩维尔赶往曼彻斯特。他们的事务如此重要，以至于他们决定不顾黑暗和迫近的风暴低鸣继续赶路，而那风暴最终在他们抵达"幽灵宅"对面时倾泻而下。闪电如此密集，他们轻松穿过大门进入一间棚屋，在那里拴好并卸下了马具。然后他们穿过雨幕走向宅子，敲遍了所有门窗，没有得到任何回应。他们将此归因于雷声的持续轰鸣，于是推了推其中一扇门，门应手而开。他们未再多礼便走了进去，随手关上了门。刹那间，他们陷入了黑暗与死寂。闪电不间断的光芒未能穿透窗户或缝隙；外面可怖的喧嚣连一丝也未能传入。仿佛他们突然失去了视觉和听觉。麦卡德尔后来回忆说，有那么一刻他以为自己在跨过门槛时被一道闪电劈死。这段冒险的余下部分最好用他本人的话来讲述，摘自1876年8月6日法兰克福《倡导者报》（*Advocate*）：
+1859年6月的一个夜晚，法兰克福（Frankfort）的两位市民——律师J·C·麦卡德尔上校（Col. J. C. McArdle）和州民兵队的迈伦·维格法官（Judge Myron Veigh）——正驱车从布恩维尔赶往曼彻斯特。他们的事务如此重要，以至于他们决定不顾黑暗和迫近的风暴低鸣继续赶路，而那风暴最终在他们抵达“幽灵宅”对面时倾泻而下。闪电如此密集，他们轻松穿过大门进入一间棚屋，在那里拴好并卸下了马具。然后他们穿过雨幕走向宅子，敲遍了所有门窗，没有得到任何回应。他们将此归因于雷声的持续轰鸣，于是推了推其中一扇门，门应手而开。他们未再多礼便走了进去，随手关上了门。刹那间，他们陷入了黑暗与死寂。闪电不间断的光芒未能穿透窗户或缝隙；外面可怖的喧嚣连一丝也未能传入。仿佛他们突然失去了视觉和听觉。麦卡德尔后来回忆说，有那么一刻他以为自己在跨过门槛时被一道闪电劈死。这段冒险的余下部分最好用他本人的话来讲述，摘自1876年8月6日法兰克福《倡导者报》（*Advocate*）：
 
 ===Original===
 "When I had somewhat recovered from the dazing effect of the transition from uproar to silence, my first impulse was to reopen the door which I had closed, and from the knob of which I was not conscious of having removed my hand; I felt it distinctly, still in the clasp of my fingers. My notion was to ascertain by stepping again into the storm whether I had been deprived of sight and hearing. I turned the doorknob and pulled open the door. It led into another room!
 "This apartment was suffused with a faint greenish light, the source of which I could not determine, making everything distinctly visible, though nothing was sharply defined. Everything, I say, but in truth the only objects within the blank stone walls of that room were human corpses. In number they were perhaps eight or ten﻿—it may well be understood that I did not truly count them. They were of different ages, or rather sizes, from infancy up, and of both sexes. All were prostrate on the floor, excepting one, apparently a young woman, who sat up, her back supported by an angle of the wall. A babe was clasped in the arms of another and older woman. A half-grown lad lay face downward across the legs of a full-bearded man. One or two were nearly naked, and the hand of a young girl held the fragment of a gown which she had torn open at the breast. The bodies were in various stages of decay, all greatly shrunken in face and figure. Some were but little more than skeletons.
 
 ===Chinese===
-"当我稍微从喧嚣转为寂静所带来的眩晕中恢复过来时，我第一个冲动是重新打开那扇我刚关上的门，我发觉自己的手并未从门把上移开——我能清楚地感到它仍握在我指间。我的想法是重新踏入暴风雨中，以确认自己是否丧失了视觉和听觉。我转了转门把手，拉开门。它通向另一个房间！
-"这间屋子弥漫着一种淡淡的绿光，其来源我无法确定，使一切都清晰可见，尽管没有什么轮廓分明。我说一切，但实际上那光秃秃的石墙内唯一的物体是人类尸体。数目或许有八到十具——可以理解，我并未真正去数。他们年龄各异，或者说体型各异，从婴儿到成人，男女都有。除了一人之外，全都倒在地上。那是一个显然很年轻的女子，她坐着，背部倚靠在墙角。另一名更年长的妇女怀中紧抱着一个婴儿。一个半大男孩俯面趴在一名蓄着浓密胡须的男人的腿上。一两个人几乎赤身裸体，一个年轻女孩的手握着她已从胸前扯开的裙衫的碎片。尸体处于不同的腐烂阶段，面部和身形全都大幅萎缩。有些几乎只剩骨架。
+“当我稍微从喧嚣转为寂静所带来的眩晕中恢复过来时，我第一个冲动是重新打开那扇我刚关上的门，我发觉自己的手并未从门把上移开——我能清楚地感到它仍握在我指间。我的想法是重新踏入暴风雨中，以确认自己是否丧失了视觉和听觉。我转了转门把手，拉开门。它通向另一个房间！
+“这间屋子弥漫着一种淡淡的绿光，其来源我无法确定，使一切都清晰可见，尽管没有什么轮廓分明。我说一切，但实际上那光秃秃的石墙内唯一的物体是人类尸体。数目或许有八到十具——可以理解，我并未真正去数。他们年龄各异，或者说体型各异，从婴儿到成人，男女都有。除了一人之外，全都倒在地上。那是一个显然很年轻的女子，她坐着，背部倚靠在墙角。另一名更年长的妇女怀中紧抱着一个婴儿。一个半大男孩俯面趴在一名蓄着浓密胡须的男人的腿上。一两个人几乎赤身裸体，一个年轻女孩的手握着她已从胸前扯开的裙衫的碎片。尸体处于不同的腐烂阶段，面部和身形全都大幅萎缩。有些几乎只剩骨架。
 
 ===Original===
 "While I stood stupefied with horror by this ghastly spectacle and still holding open the door, by some unaccountable perversity my attention was diverted from the shocking scene and concerned itself with trifles and details. Perhaps my mind, with an instinct of self-preservation, sought relief in matters which would relax its dangerous tension. Among other things, I observed that the door that I was holding open was of heavy iron plates, riveted. Equidistant from one another and from the top and bottom, three strong bolts protruded from the beveled edge. I turned the knob and they were retracted flush with the edge; released it, and they shot out. It was a spring lock. On the inside there was no knob, nor any kind of projection﻿—a smooth surface of iron.
@@ -4244,9 +4243,9 @@ One night in June, 1859, two citizens of Frankfort, Col. J. C. McArdle, a lawyer
 "He gave no heed to my entreaties, but (as fearless a gentleman as lived in all the South) walked quickly to the center of the room, knelt beside one of the bodies for a closer examination and tenderly raised its blackened and shriveled head in his hands. A strong disagreeable odor came through the doorway, completely overpowering me. My senses reeled; I felt myself falling, and in clutching at the edge of the door for support pushed it shut with a sharp click!
 
 ===Chinese===
-"当我因这恐怖景象而惊骇得呆若木鸡、仍握着门时，一种难以解释的乖僻使我的注意力从这骇人的场景转向了琐碎的细节。或许我的头脑出于自我保护的本能，在那些能松弛其危险紧张感的事物中寻求解脱。我注意到，我正握着的那扇门由铆接的厚铁板制成。三条坚固的门栓从斜边上等距突出，距顶部和底部也等距。我转了转门把手，它们便缩回与边沿齐平；一松手，它们便弹射出来。这是一个弹簧锁。里面没有把手，也没有任何突起——一片光滑的铁面。
-"当我带着如今回想起来仍令我自己吃惊的兴趣和专注观察这些细节时，我感到自己被推到了一边，维格法官——我在情感的剧烈波动中已完全忘记了他——从我身旁挤进了房间。'看在上帝的份上，'我喊道，'别进去！让我们离开这个可怕的地方！'
-"他没有理会我的恳求，而是（作为南方最无畏的绅士之一）快步走到房间中央，跪在一具尸体旁仔细查看，并温柔地将其焦黑、皱缩的头捧在手中。一股浓烈而难闻的气味从门口涌来，令我完全无法承受。我头晕目眩；我感到自己正在倒下，在抓住门边支撑自己时，砰的一声把门撞上了！
+“当我因这恐怖景象而惊骇得呆若木鸡、仍握着门时，一种难以解释的乖僻使我的注意力从这骇人的场景转向了琐碎的细节。或许我的头脑出于自我保护的本能，在那些能松弛其危险紧张感的事物中寻求解脱。我注意到，我正握着的那扇门由铆接的厚铁板制成。三条坚固的门栓从斜边上等距突出，距顶部和底部也等距。我转了转门把手，它们便缩回与边沿齐平；一松手，它们便弹射出来。这是一个弹簧锁。里面没有把手，也没有任何突起——一片光滑的铁面。
+“当我带着如今回想起来仍令我自己吃惊的兴趣和专注观察这些细节时，我感到自己被推到了一边，维格法官——我在情感的剧烈波动中已完全忘记了他——从我身旁挤进了房间。‘看在上帝的份上，’我喊道，‘别进去！让我们离开这个可怕的地方！’
+“他没有理会我的恳求，而是（作为南方最无畏的绅士之一）快步走到房间中央，跪在一具尸体旁仔细查看，并温柔地将其焦黑、皱缩的头捧在手中。一股浓烈而难闻的气味从门口涌来，令我完全无法承受。我头晕目眩；我感到自己正在倒下，在抓住门边支撑自己时，砰的一声把门撞上了！
 
 ===Original===
 "I remember no more: six weeks later I recovered my reason in a hotel at Manchester, whither I had been taken by strangers the next day. For all these weeks I had suffered from a nervous fever, attended with constant delirium. I had been found lying in the road several miles away from the house; but how I had escaped from it to get there I never knew. On recovery, or as soon as my physicians permitted me to talk, I inquired the fate of Judge Veigh, whom (to quiet me, as I now know) they represented as well and at home.
@@ -4254,9 +4253,9 @@ One night in June, 1859, two citizens of Frankfort, Col. J. C. McArdle, a lawyer
 "With all that afterward occurred﻿—the examination of the house; the failure to find any room corresponding to that which I have described; the attempt to have me adjudged insane, and my triumph over my accusers﻿—the readers of the *Advocate* are familiar. After all these years I am still confident that excavations which I have neither the legal right to undertake nor the wealth to make would disclose the secret of the disappearance of my unhappy friend, and possibly of the former occupants and owners of the deserted and now destroyed house. I do not despair of yet bringing about such a search, and it is a source of deep grief to me that it has been delayed by the undeserved hostility and unwise incredulity of the family and friends of the late Judge Veigh."
 
 ===Chinese===
-"此后我什么也不记得了：六周后我在曼彻斯特一家旅馆恢复了理智，我是前一天被陌生人带到那里的。这几个星期里我一直患有神经性热病，持续谵妄。人们在离那宅子几英里外的路上发现了我；但我是如何从那里逃出来的，我永远不得而知。康复后，或者说一旦医生允许我说话，我便询问维格法官的下落，而他们（如今我知道那是为了安抚我）说他安然无恙，已回到家中。
-"没有人相信我说的哪怕一个字，这又能怪谁呢？谁又能想象我两个月后回到法兰克福家中、得知维格法官自那夜起便杳无音讯时的悲痛？我那时痛悔自己自恢复理智最初几天起便滋生的骄傲，它使我拒绝重述那已遭嗤笑的故事，坚持其真实性。
-"此后发生的一切——对宅子的搜查；未能找到任何与我所描述的房间相符之处；试图将我判定为疯癫，以及我对指控者的胜利——《倡导者报》的读者们早已熟知。多年之后，我仍坚信，那些我既无合法权利也无财力进行的发掘，将会揭示我那位不幸朋友失踪的秘密，或许也能揭示这座如今已被焚毁的废弃宅邸此前的住户和主人失踪的秘密。我并未放弃促成此类搜寻的希望，而已故维格法官的家人和朋友因不应有的敌意和不明智的怀疑而使此事一再推迟，这令我深感痛心。"
+“此后我什么也不记得了：六周后我在曼彻斯特一家旅馆恢复了理智，我是前一天被陌生人带到那里的。这几个星期里我一直患有神经性热病，持续谵妄。人们在离那宅子几英里外的路上发现了我；但我是如何从那里逃出来的，我永远不得而知。康复后，或者说一旦医生允许我说话，我便询问维格法官的下落，而他们（如今我知道那是为了安抚我）说他安然无恙，已回到家中。
+“没有人相信我说的哪怕一个字，这又能怪谁呢？谁又能想象我两个月后回到法兰克福家中、得知维格法官自那夜起便杳无音讯时的悲痛？我那时痛悔自己自恢复理智最初几天起便滋生的骄傲，它使我拒绝重述那已遭嗤笑的故事，坚持其真实性。
+“此后发生的一切——对宅子的搜查；未能找到任何与我所描述的房间相符之处；试图将我判定为疯癫，以及我对指控者的胜利——《倡导者报》的读者们早已熟知。多年之后，我仍坚信，那些我既无合法权利也无财力进行的发掘，将会揭示我那位不幸朋友失踪的秘密，或许也能揭示这座如今已被焚毁的废弃宅邸此前的住户和主人失踪的秘密。我并未放弃促成此类搜寻的希望，而已故维格法官的家人和朋友因不应有的敌意和不明智的怀疑而使此事一再推迟，这令我深感痛心。”
 
 ===Original===
 Colonel McArdle died in Frankfort on the thirteenth day of December, in the year 1879.
@@ -4264,7 +4263,7 @@ Colonel McArdle died in Frankfort on the thirteenth day of December, in the year
 ===Chinese===
 麦卡德尔上校于1879年12月13日在法兰克福去世。
 
-## The Other Lodgers / 其他房客
+### The Other Lodgers / 其他房客
 
 ===Original===
 "In order to take that train," said Colonel Levering, sitting in the Waldorf-Astoria hotel, "you will have to remain nearly all night in Atlanta. That is a fine city, but I advise you not to put up at the Breathitt House, one of the principal hotels. It is an old wooden building in urgent need of repairs. There are breaches in the walls that you could throw a cat through. The bedrooms have no locks on the doors, no furniture but a single chair in each, and a bedstead without bedding—just a mattress. Even these meager accommodations you cannot be sure that you will have in monopoly; you must take your chance of being stowed in with a lot of others. Sir, it is a most abominable hotel.
@@ -4274,11 +4273,11 @@ Colonel McArdle died in Frankfort on the thirteenth day of December, in the year
 "Along toward morning I awoke. The moon had risen and was shining in at the uncurtained window, illuminating the room with a soft, bluish light which seemed, somehow, a bit spooky, though I dare say it had no uncommon quality; all moonlight is that way if you will observe it. Imagine my surprise and indignation when I saw the floor occupied by at least a dozen other lodgers! I sat up, earnestly damning the management of that unthinkable hotel, and was about to spring from the bed to go and make trouble for the night-clerk—him of the apologetic manner and the tallow candle—when something in the situation affected me with a strange indisposition to move. I suppose I was what a story-writer might call 'frozen with terror.' For those men were obviously all dead!
 
 ===Chinese===
-"要赶那趟火车的话，"莱弗林上校（Colonel Levering）坐在华尔道夫-阿斯托里亚酒店里说道，"你得在亚特兰大待上大半夜。那是个不错的城市，但我劝你别住布雷西特旅馆（Breathitt House），那是当地最主要的酒店之一。一幢急需修缮的老木楼，墙上的裂缝能塞进一只猫。卧室的门没有锁，除了每间一把椅子外没有任何家具，床架上没有被褥——只有一张床垫。就连这寒酸的配备你也未必能独享；你得碰运气，看会不会跟一堆人挤在一起。先生，那是一家令人发指的旅馆。
+“要赶那趟火车的话，”莱弗林上校（Colonel Levering）坐在华尔道夫-阿斯托里亚酒店里说道，“你得在亚特兰大待上大半夜。那是个不错的城市，但我劝你别住布雷西特旅馆（Breathitt House），那是当地最主要的酒店之一。一幢急需修缮的老木楼，墙上的裂缝能塞进一只猫。卧室的门没有锁，除了每间一把椅子外没有任何家具，床架上没有被褥——只有一张床垫。就连这寒酸的配备你也未必能独享；你得碰运气，看会不会跟一堆人挤在一起。先生，那是一家令人发指的旅馆。
 
-"我在那儿度过的那个晚上可不舒服。我到得很晚，一个满脸歉意的夜班接待员举着一支牛油蜡烛把我领到一楼的房间，还好心地把蜡烛留给了我。连续两天一夜的火车颠簸让我筋疲力尽，而且头上的枪伤——在一次争吵中挨的——还没完全好。我懒得再去找更好的住处，和衣躺在床垫上就睡着了。
+“我在那儿度过的那个晚上可不舒服。我到得很晚，一个满脸歉意的夜班接待员举着一支牛油蜡烛把我领到一楼的房间，还好心地把蜡烛留给了我。连续两天一夜的火车颠簸让我筋疲力尽，而且头上的枪伤——在一次争吵中挨的——还没完全好。我懒得再去找更好的住处，和衣躺在床垫上就睡着了。
 
-"快天亮的时候我醒了。月亮已经升起来了，透过没挂窗帘的窗户照进来，给房间蒙上一层柔和的、泛蓝的月光，不知怎的显得有点阴森——不过我敢说这光并无特别之处；你若仔细观察，所有月光都是那副模样。请想象我看到地板上至少躺了十几个其他房客时的震惊和愤怒！我坐起来，痛骂这家不可思议的旅馆的管理层，正要从床上跳起来去找那个夜班接待员算账——那个满脸歉意、拿着牛油蜡烛的家伙——这时某种情形让我突然莫名其妙地不想动弹了。我想这就是小说家所说的'吓得僵住了'。因为那些人显然全都已经死了！
+“快天亮的时候我醒了。月亮已经升起来了，透过没挂窗帘的窗户照进来，给房间蒙上一层柔和的、泛蓝的月光，不知怎的显得有点阴森——不过我敢说这光并无特别之处；你若仔细观察，所有月光都是那副模样。请想象我看到地板上至少躺了十几个其他房客时的震惊和愤怒！我坐起来，痛骂这家不可思议的旅馆的管理层，正要从床上跳起来去找那个夜班接待员算账——那个满脸歉意、拿着牛油蜡烛的家伙——这时某种情形让我突然莫名其妙地不想动弹了。我想这就是小说家所说的‘吓得僵住了’。因为那些人显然全都已经死了！
 
 ===Original===
 "They lay on their backs, disposed orderly along three sides of the room, their feet to the walls—against the other wall, farthest from the door, stood my bed and the chair. All the faces were covered, but under their white cloths the features of the two bodies that lay in the square patch of moonlight near the window showed in sharp profile as to nose and chin.
@@ -4294,17 +4293,17 @@ Colonel McArdle died in Frankfort on the thirteenth day of December, in the year
 "'What is the matter, my friend?'
 
 ===Chinese===
-"他们仰面朝天，整整齐齐地排列在房间三面，脚朝着墙壁——我的床和那把椅子靠在离门最远的那面墙边。所有的脸都被盖住了，但白布下面，躺在窗户旁那块方形月光中的两具尸体，鼻子和下巴的轮廓清晰可辨。
+“他们仰面朝天，整整齐齐地排列在房间三面，脚朝着墙壁——我的床和那把椅子靠在离门最远的那面墙边。所有的脸都被盖住了，但白布下面，躺在窗户旁那块方形月光中的两具尸体，鼻子和下巴的轮廓清晰可辨。
 
-"我以为这是一场噩梦，像在噩梦中那样试图喊叫，却发不出声音。最后，我拼尽全力把脚伸到地上，从两排蒙着布的面孔和那两具离门最近的尸体之间挤过去，逃离了那个地狱般的地方，跑到办公室。夜班接待员在那里，在柜台后面，坐在另一支牛油蜡烛的昏暗光线下——就那么坐着，两眼发直。他没有站起来：我突然闯入对他毫无影响，尽管我自己看起来也活脱脱像具尸体。这时我才想起以前从未真正注意过这家伙。他是个小个子，脸色苍白，眼睛是我见过的最白、最死白的颜色。他的表情和我的手背一样僵硬。衣服脏兮兮的，灰不溜秋。
+“我以为这是一场噩梦，像在噩梦中那样试图喊叫，却发不出声音。最后，我拼尽全力把脚伸到地上，从两排蒙着布的面孔和那两具离门最近的尸体之间挤过去，逃离了那个地狱般的地方，跑到办公室。夜班接待员在那里，在柜台后面，坐在另一支牛油蜡烛的昏暗光线下——就那么坐着，两眼发直。他没有站起来：我突然闯入对他毫无影响，尽管我自己看起来也活脱脱像具尸体。这时我才想起以前从未真正注意过这家伙。他是个小个子，脸色苍白，眼睛是我见过的最白、最死白的颜色。他的表情和我的手背一样僵硬。衣服脏兮兮的，灰不溜秋。
 
-"'你搞什么鬼！'我说，'你到底什么意思？'
+“‘你搞什么鬼！’我说，‘你到底什么意思？’
 
-"尽管如此，我还是像风中的树叶一样浑身发抖，连自己的声音都听不出来了。
+“尽管如此，我还是像风中的树叶一样浑身发抖，连自己的声音都听不出来了。
 
-"夜班接待员站起来，鞠了一躬（带着歉意），然后——他就不见了，就在这时，我感到一只手从后面搭上了我的肩膀。请你想象一下那是什么感觉！我吓得魂飞魄散，转过身来，看到一位和蔼可亲的胖绅士，他问道：
+“夜班接待员站起来，鞠了一躬（带着歉意），然后——他就不见了，就在这时，我感到一只手从后面搭上了我的肩膀。请你想象一下那是什么感觉！我吓得魂飞魄散，转过身来，看到一位和蔼可亲的胖绅士，他问道：
 
-"'怎么了，我的朋友？'
+“‘怎么了，我的朋友？’
 
 ===Original===
 "I was not long in telling him, but before I made an end of it he went pale himself. 'See here,' he said, 'are you telling the truth?'
@@ -4322,19 +4321,19 @@ Colonel McArdle died in Frankfort on the thirteenth day of December, in the year
 "Sir, that Breathitt House, in Atlanta, is a beastly place! Don't you stop there."
 
 ===Chinese===
-"我很快就跟他说完了，但还没等我说完，他自己也脸色发白了。'我说，'他说，'你说的是真的吗？'
+“我很快就跟他说完了，但还没等我说完，他自己也脸色发白了。‘我说，’他说，‘你说的是真的吗？’
 
-"我此时已经控制住了自己，恐惧让位给了愤怒。'你敢怀疑的话，'我说，'我就把你揍扁！'
+“我此时已经控制住了自己，恐惧让位给了愤怒。‘你敢怀疑的话，’我说，‘我就把你揍扁！’
 
-"'不，'他回答，'别那样；坐下来听我说。这里不是旅馆。它曾经是；后来成了医院。现在空着，等着租出去。你说的那个房间是停尸房——总有死人。你说的那个夜班接待员以前确实是干这个的，但后来也负责登记送进来的病人。我搞不懂他怎么会在这里。他死了有几个星期了。'
+“‘不，’他回答，‘别那样；坐下来听我说。这里不是旅馆。它曾经是；后来成了医院。现在空着，等着租出去。你说的那个房间是停尸房——总有死人。你说的那个夜班接待员以前确实是干这个的，但后来也负责登记送进来的病人。我搞不懂他怎么会在这里。他死了有几个星期了。’
 
-"'那你又是谁？'我脱口问道。
+“‘那你又是谁？’我脱口问道。
 
-"'噢，我负责照管这地方。我刚好路过，看到这里有灯就进来看看。咱们去那个房间瞧瞧，'他补了一句，从桌上拿起那支噼啪作响的蜡烛。
+“‘噢，我负责照管这地方。我刚好路过，看到这里有灯就进来看看。咱们去那个房间瞧瞧，’他补了一句，从桌上拿起那支噼啪作响的蜡烛。
 
-"'你先下地狱去吧！'我说完就冲出门跑到街上去了。
+“‘你先下地狱去吧！’我说完就冲出门跑到街上去了。
 
-"先生，亚特兰大的那个布雷西特旅馆是个可怕的鬼地方！你千万别在那儿落脚。"
+“先生，亚特兰大的那个布雷西特旅馆是个可怕的鬼地方！你千万别在那儿落脚。”
 
 ===Original===
 "God forbid! Your account of it certainly does not suggest comfort. By the way, Colonel, when did all that occur?"
@@ -4342,11 +4341,11 @@ Colonel McArdle died in Frankfort on the thirteenth day of December, in the year
 "In September, 1864—shortly after the siege."
 
 ===Chinese===
-"上帝保佑！你这番描述确实让人觉得不怎么舒适。对了，上校，这一切是什么时候发生的？"
+“上帝保佑！你这番描述确实让人觉得不怎么舒适。对了，上校，这一切是什么时候发生的？”
 
-"1864年9月——就在围城之后不久。"
+“1864年9月——就在围城之后不久。”
 
-## The Thing at Nolan / 诺兰镇的那个东西
+### The Thing at Nolan / 诺兰镇的那个东西
 
 ===Original===
 To the south of where the road between Leesville and Hardy, in the State of Missouri, crosses the east fork of May Creek stands an abandoned house. Nobody has lived in it since the summer of 1879, and it is fast going to pieces. For some three years before the date mentioned above, it was occupied by the family of Charles May, from one of whose ancestors the creek near which it stands took its name.
@@ -4370,7 +4369,7 @@ John May was of a morose and surly disposition, not easily moved to anger, but h
 One day a misunderstanding arose between father and son, harsh words ensued, and the father struck the son full in the face with his fist. John quietly wiped away the blood that followed the blow, fixed his eyes upon the already penitent offender and said with cold composure, "You will die for that."
 
 ===Chinese===
-一天，父子之间发生了误会，言语激烈起来，父亲一拳打在儿子脸上。约翰平静地擦去随之流出的鲜血，冷冷地盯着已经后悔的父亲，沉着地说："你会为此付出代价。"
+一天，父子之间发生了误会，言语激烈起来，父亲一拳打在儿子脸上。约翰平静地擦去随之流出的鲜血，冷冷地盯着已经后悔的父亲，沉着地说：“你会为此付出代价。”
 
 ===Original===
 The words were overheard by two brothers named Jackson, who were approaching the men at the moment; but seeing them engaged in a quarrel they retired, apparently unobserved. Charles May afterward related the unfortunate occurrence to his wife and explained that he had apologized to the son for the hasty blow, but without avail; the young man not only rejected his overtures, but refused to withdraw his terrible threat. Nevertheless, there was no open rupture of relations: John continued living with the family, and things went on very much as before.
@@ -4400,7 +4399,7 @@ May senior did not return. Later that evening the nearest neighbors were aroused
 On Wednesday all was changed. From the town of Nolan, eight miles away, came a story which put a quite different light on the matter. Nolan consisted of a school house, a blacksmith's shop, a "store" and a half-dozen dwellings. The store was kept by one Henry Odell, a cousin of the elder May. On the afternoon of the Sunday of May's disappearance Mr. Odell and four of his neighbors, men of credibility, were sitting in the store smoking and talking. It was a warm day; and both the front and the back door were open. At about three o'clock Charles May, who was well known to three of them, entered at the front door and passed out at the rear. He was without hat or coat. He did not look at them, nor return their greeting, a circumstance which did not surprise, for he was evidently seriously hurt. Above the left eyebrow was a wound—a deep gash from which the blood flowed, covering the whole left side of the face and neck and saturating his light-gray shirt. Oddly enough, the thought uppermost in the minds of all was that he had been fighting and was going to the brook directly at the back of the store, to wash himself.
 
 ===Chinese===
-星期三，一切发生了转变。来自八英里外诺兰镇（Nolan）的消息给这件事带来了截然不同的解释。诺兰镇有一所校舍、一家铁匠铺、一间"店铺"和半打住宅。店铺由亨利·奥德尔（Henry Odell）经营，他是老梅的表亲。梅失踪的那个星期天下午，奥德尔先生和四位信誉良好的邻居坐在店里抽烟聊天。天气很热，前后门都敞开着。大约三点钟，查尔斯·梅——他们中有三人认识他——从前门进来，从后门出去。他没戴帽子也没穿外套。他没有看他们，也没有回礼，这并不令人意外，因为他显然受了重伤。他的左眉上方有一道伤口——一道深深的裂口，鲜血直流，覆盖了整个左侧脸庞和脖颈，浸透了他那件浅灰色的衬衫。奇怪的是，所有人脑海中浮现的第一个念头是他刚才打了架，要去店铺后面的小溪洗一洗。
+星期三，一切发生了转变。来自八英里外诺兰镇（Nolan）的消息给这件事带来了截然不同的解释。诺兰镇有一所校舍、一家铁匠铺、一间“店铺”和半打住宅。店铺由亨利·奥德尔（Henry Odell）经营，他是老梅的表亲。梅失踪的那个星期天下午，奥德尔先生和四位信誉良好的邻居坐在店里抽烟聊天。天气很热，前后门都敞开着。大约三点钟，查尔斯·梅——他们中有三人认识他——从前门进来，从后门出去。他没戴帽子也没穿外套。他没有看他们，也没有回礼，这并不令人意外，因为他显然受了重伤。他的左眉上方有一道伤口——一道深深的裂口，鲜血直流，覆盖了整个左侧脸庞和脖颈，浸透了他那件浅灰色的衬衫。奇怪的是，所有人脑海中浮现的第一个念头是他刚才打了架，要去店铺后面的小溪洗一洗。
 
 ===Original===
 Perhaps there was a feeling of delicacy—a backwoods etiquette which restrained them from following him to offer assistance; the court records, from which, mainly, this narrative is drawn, are silent as to anything but the fact. They waited for him to return, but he did not return.
@@ -4424,7 +4423,7 @@ One of the strangest circumstances of this strange case is the formal indictment
 John May was acquitted, immediately left the country, and has never been heard of from that day. Shortly afterward his mother and sisters removed to St. Louis. The farm having passed into the possession of a man who owns the land adjoining, and has a dwelling of his own, the May house has ever since been vacant, and has the somber reputation of being haunted.
 
 ===Chinese===
-约翰·梅被判无罪，立即离开了这个国家，从此杳无音信。不久之后，他的母亲和姐妹们搬到了圣路易斯（St. Louis）。农场转入了一个拥有相邻土地并自有住宅的人手中，梅家的房子自此一直空着，有着闹鬼的阴森名声。
+约翰·梅被判无罪，立即离开了那一带地方，从此杳无音信。不久之后，他的母亲和姐妹们搬到了圣路易斯（St. Louis）。农场转入了一个拥有相邻土地并自有住宅的人手中，梅家的房子自此一直空着，有着闹鬼的阴森名声。
 
 ===Original===
 One day after the May family had left the country, some boys, playing in the woods along May Creek, found concealed under a mass of dead leaves, but partly exposed by the rooting of hogs, a spade, nearly new and bright, except for a spot on one edge, which was rusted and stained with blood. The implement had the initials C. M. cut into the handle.
@@ -4486,7 +4485,7 @@ Inconceivably horrified, the watchers stood a moment speechless; but finally, wi
 “Ah, but your eyes deceived you,” said he to whom the reverend gentleman related the occurrence. “The arm was disturbed by the efforts of the cat, which, taking sudden fright, leaped blindly against the wall.”
 
 ===Chinese===
-“啊，但你的眼睛欺骗了你，”那位绅士牧师向他叙述这件事时，听者说道。“那只手臂是被猫的挣扎弄动的，猫突然受惊，盲目地跳向墙壁。”
+“啊，但你的眼睛欺骗了你，”听这位可敬的牧师讲述此事的人说道。“那只手臂是被猫的挣扎弄动的，猫突然受惊，盲目地跳向墙壁。”
 
 ===Original===
 “No,” he answered, “the clenched right hand, with its long nails, was full of black fur.”
@@ -4494,7 +4493,7 @@ Inconceivably horrified, the watchers stood a moment speechless; but finally, wi
 ===Chinese===
 “不，”他回答道，“那只紧握的右手，留着长长的指甲，里面全是黑色的毛。”
 
-## A Light Sleeper / 轻睡的人
+### A Light Sleeper / 轻睡的人
 
 ===Original===
 John Hoskin, living in San Francisco, had a beautiful wife, to whom he was devotedly attached. In the spring of 1871 Mrs. Hoskin went East to visit her relations in Springfield, Ill., where, a week after her arrival, she suddenly died of some disease of the heart; at least the physician said so. Mr. Hoskin was at once apprised of his loss, by telegraph, and he directed that the body be sent to San Francisco. On arrival there the metallic case containing the remains was opened. The body was lying on the right side, the right hand under the cheek, the other on the breast. The posture was the perfectly natural one of a sleeping child, and in a letter to the deceased lady's father, Mr. Martin L. Whitney of Spring field, Mr. Hoskin expressed a grateful sense of the thoughtfulness that had so composed the remains as to soften the suggestion of death. To his surprise he learned from the father that nothing of the kind had been done: the body had been put in the casket in the customary way, lying on the back, with the arms extended along the sides. In the meantime the casket had been deposited in the receiving vault at Laurel Hill Cemetery, awaiting the completion of a tomb.
@@ -4518,7 +4517,7 @@ Removal of the lid disclosed a new horror: the body now lay upon its *left* side
 A physician having been summoned, to assist in clearing up the mystery, viewed the body of the dead woman, pronounced life obviously extinct, and ordered the casket closed for the third and last time. "Obviously extinct," indeed: the corpse had, in fact, been embalmed at Springfield.
 
 ===Chinese===
-应召前来协助揭开谜团的一位医生查看了死去女人的尸体，宣布生命迹象显然已完全消失，并下令将棺木第三次也是最后一次合上。"显然已完全消失"——的确如此：事实上，那具尸体在斯普林菲尔德就已经被防腐处理过了。
+应召前来协助揭开谜团的一位医生查看了死去女人的尸体，宣布生命迹象显然已完全消失，并下令将棺木第三次也是最后一次合上。“显然已完全消失”——的确如此：事实上，那具尸体在斯普林菲尔德就已经被防腐处理过了。
 
 ### The Mystery of Charles Farquharson / 查尔斯·法夸尔森之谜
 
@@ -4532,7 +4531,7 @@ Gordon was no coward, as he afterward proved by his gallant death upon the enemy
 Gordon was taken into custody and an inquest held, but what has been related was all that could be ascertained. The most diligent efforts on the part of the police and the press failed to identify the dead. Physicians testifying at the inquest agreed that death had occurred but a few hours before the discovery, but none was able to divine the cause; all the organs of the body were in an apparently healthy condition; there were no traces of either violence or poison.
 
 ===Chinese===
-1843年夏天的一个晚上，费城的威廉·海纳·戈登（William Hayner Gordon）躺在床上，借着烛光阅读戈德史密斯的《旅行者》（Goldsmith's "Traveler"）。大约十一点钟。房间在房子的三楼，有两扇窗户朝向栗树街（Chestnut Street）；没有阳台，窗户下方除了光滑砖墙上的其他窗外什么也没有。
+1843年夏天的一个晚上，费城的威廉·海纳·戈登（William Hayner Gordon）躺在床上，借着烛光阅读戈德史密斯的《旅行者》（Goldsmith's "Traveler"）。大约十一点钟。房间在房子的三楼，有两扇窗户朝向栗树街（Chestnut Street）；没有阳台，窗户下方除了光滑砖墙上的其他窗户外什么也没有。
 
 戈登感到困倦，便放下书，吹灭蜡烛，准备睡觉。过了一会儿（正如他后来断言的那样），他想起忘了把手表放在够得着的地方，于是在黑暗中起身，从他挂在房间对面靠近一扇窗户的椅子背上的马甲口袋里取手表。在穿过房间时，他的脚碰到了某个沉重的东西，被绊倒在地。他爬起来，划了一根火柴，点燃了蜡烛。房间中央躺着一具男人的尸体。
 
@@ -4550,7 +4549,7 @@ On some pretense Gordon and his friends obtained authority to open the dead man'
 ===Chinese===
 八到十个月后，戈登收到了查尔斯·里彻（Charles Ritcher）从孟买寄来的一封信，信中讲述了查尔斯·法夸尔森（Charles Farquharson）在该市去世的消息，戈登和里彻在年少时都认识他。信中附有一张死者的银版照片，在其遗物中发现。活人看上去与死者相像的程度有限，但这张照片与戈登卧室中发现的那具神秘尸体极为相似，戈登怀着一种奇怪的感觉注意到，考虑到时间差异，据说死亡发生在那个冒险之夜的同一天晚上。他写信询问更多细节，特别是关于法夸尔森尸体的处理情况。
 
-"你知道他改信了帕西教（Parsee），"里彻回信写道；"所以他的裸露遗体被陈列在静默之塔（Tower of Silence）的格栅上，就像所有虔诚的帕西教徒那样。我看到秃鹫为了他的遗体而争斗，贪婪地吞食他的碎片，直到自己动弹不得。"
+“你知道他改信了帕西教（Parsee），”里彻回信写道；“所以他的裸露遗体被陈列在静默之塔（Tower of Silence）的格栅上，就像所有虔诚的帕西教徒那样。我看到秃鹫为了他的遗体而争斗，贪婪地吞食他的碎片，直到自己动弹不得。”
 
 戈登和他的朋友们以某种借口获得了打开这座坟墓的许可。棺材显然未被打开过。他们拧开棺盖。裹尸布有点发霉。没有尸体，也没有任何痕迹。
 
@@ -4604,7 +4603,7 @@ Among the dead in the boulders lay one whom nobody seemed to know—a Federal se
 With the exception of our pickets, who had been posted well out in front of the embankment, every man lay silent. Conversation was forbidden; to have made a fire, or even struck a match to light a pipe would have been a grave offense. Stamping horses, moaning wounded—everything that made a noise had been sent to the rear; the silence was absolute. Those whom the chill prevented from sleeping nevertheless reclined as they shivered, or sat with their hands on their arms, suffering but making no sign. Everyone had lost friends, and all expected death on the morrow. These matters are mentioned to show the improbability of anyone going about during those solemn hours to commit a ghastly practical joke.
 
 ===Chinese===
-除了部署在路基前方远处的哨兵外，每个人都沉默地躺着。禁止交谈；生火，甚至划根火柴点烟斗，都会是严重的过失。踩踏的马匹、呻吟的伤员——所有会发出声响的东西都被送到了后方；寂静是绝对的。那些因寒冷而无法入睡的人仍然躺着发抖，或双手抱着膝盖坐着，默默忍受着痛苦。每个人都失去了朋友，所有人都预期明天会死。提到这些是为了表明，在那些肃穆的时刻，不可能有人四处走动去开一个可怕的玩笑。
+除了部署在路基前方远处的哨兵外，每个人都沉默地躺着。禁止交谈；生火，甚至划根火柴点烟斗，都会是严重的过失。踩踏的马匹、呻吟的伤员——所有会发出声响的东西都被送到了后方；寂静是绝对的。那些因寒冷而无法入睡的人仍然躺着发抖，或手按着武器坐着，默默忍受着痛苦。每个人都失去了朋友，所有人都预期明天会死。提到这些是为了表明，在那些肃穆的时刻，不可能有人四处走动去开一个可怕的玩笑。
 
 ===Original===
 When the dawn broke the sky was still clear. "We shall have a warm day," the writer's companion whispered as we rose in the gray light; "let's give back the poor devil his blanket."
@@ -4618,13 +4617,13 @@ The sergeant's body lay in the same place, two yards away. But not in the same a
 ===Chinese===
 中士的尸体躺在原处，两码开外。但姿势不同了。它侧卧着，右侧朝下。膝盖几乎蜷缩到胸前，双手手腕以下都插在外套的纽扣之间，衣领竖起，遮住了耳朵。肩膀耸起，头向后缩，下巴搁在锁骨上。这是一个遭受严寒折磨的人的姿势。若非先前观察到的情况——若非弹孔那骇人的证据——人们可能会以为这个人是冻死的。
 
-## A Creature of Habit / 习惯的产物
+### A Creature of Habit / 习惯的产物
 
 ===Original===
 At Hawley’s Bar, a mining camp near Virginia City, Mont., a gambler named Henry Graham, but commonly known as “Gray Hank,” met a miner named Dreyfuss one day, with whom he had had a dispute the previous night about a game of cards, and asked him into a barroom to have a drink. The unfortunate miner, taking this as an overture of peace, gladly accepted. They stood at the counter, and while Dreyfuss was in the act of drinking Graham shot him dead. This was in 1865. Within an hour after the murder Graham was in the hands of the vigilantes, and that evening at sunset, after a fair, if informal, trial, he was hanged to the limb of a tree which grew upon a little eminence within sight of the whole camp. The original intention had been to “string him up,” as is customary in such affairs; and with a view to that operation the long rope had been thrown over the limb, while a dozen pairs of hands were ready to hoist away. For some reason this plan was abandoned; the free end of the rope was made fast to a bush and the victim compelled to stand on the back of a horse, which at the cut of a whip sprang from under him, leaving him swinging. When steadied, his feet were about eighteen inches from the earth.
 
 ===Chinese===
-在蒙大拿州弗吉尼亚城附近的一个采矿营地霍利酒吧（Hawley's Bar），一个名叫亨利·格雷厄姆（Henry Graham）的赌徒，通常被称为“灰汉克（Gray Hank）”，有一天遇到了一个名叫德雷福斯（Dreyfuss）的矿工，他前一晚因一局纸牌游戏与这人发生过争执，便请他到酒吧间喝一杯。这位不幸的矿工把这当作和平的提议，欣然接受了。他们站在柜台边，当德雷福斯正在喝酒时，格雷厄姆开枪打死了他。这是在1865年。谋杀发生后不到一个小时，格雷厄姆就落入了治安维持会的手中，那天傍晚日落时分，在一次公正但非正式的审判后，他被吊在了一棵长在小山丘上的树枝上，整个营地都能看见。最初的意图是按这类事件的惯例“把他吊起来”；为了这个操作，长绳已经抛过了树枝，十几双手正准备拉起。但出于某种原因，这个计划被放弃了；绳子的自由端被拴在了一棵灌木上，受害者被迫站在一匹马的背上，马在鞭子的抽打下从他身下跳开，留他在空中摇晃。等稳定下来时，他的脚离地面大约十八英寸。
+在蒙大拿州弗吉尼亚城附近的一个采矿营地霍利沙洲（Hawley's Bar），一个名叫亨利·格雷厄姆（Henry Graham）的赌徒，通常被称为“灰汉克（Gray Hank）”，有一天遇到了一个名叫德雷福斯（Dreyfuss）的矿工，他前一晚因一局纸牌游戏与这人发生过争执，便请他到酒吧间喝一杯。这位不幸的矿工把这当作和平的提议，欣然接受了。他们站在柜台边，当德雷福斯正在喝酒时，格雷厄姆开枪打死了他。这是在1865年。谋杀发生后不到一个小时，格雷厄姆就落入了治安维持会的手中，那天傍晚日落时分，在一次公正但非正式的审判后，他被吊在了一棵长在小山丘上的树枝上，整个营地都能看见。最初的意图是按这类事件的惯例“把他吊起来”；为了这个操作，长绳已经抛过了树枝，十几双手正准备拉起。但出于某种原因，这个计划被放弃了；绳子的自由端被拴在了一棵灌木上，受害者被迫站在一匹马的背上，马在鞭子的抽打下从他身下跳开，留他在空中摇晃。等稳定下来时，他的脚离地面大约十八英寸。
 
 ===Original===
 The body remained suspended for exactly half an hour, the greater part of the crowd remaining about it: then the “judge” ordered it taken down. The rope was untied from the bush, and two men stood by to lower away. The moment the feet came squarely upon the ground the men engaged in lowering, thinking doubtless that those standing about the body had hold of it to support it, let go the rope. The body at once ran quickly forward toward the main part of the crowd, the rope paying out as it went. The head rolled from side to side, the eyes and tongue protruding, the face ghastly purple, the lips covered with bloody froth. With cries of horror the crowd ran hither and thither, stumbling, falling over one another, cursing. In and out among them—over the fallen, coming into collision with others, the horrible dead man “pranced,” his feet lifted so high at each step that his knees struck his breast, his tongue swinging like that of a panting dog, the foam flying in flakes from his swollen lips. The deepening twilight added its terror to the scene, and men fled from the spot, not daring to look behind.
@@ -4642,25 +4641,25 @@ Straight into this confusion from the outskirts of the crowd walked with rapid s
 One morning in July, 1854, a planter named Williamson, living six miles from Selma, Alabama, was sitting with his wife and a child on the veranda of his dwelling. Immediately in front of the house was a lawn, perhaps fifty yards in extent between the house and public road, or, as it was called, the "pike." Beyond this road lay a close-cropped pasture of some ten acres, level and without a tree, rock, or any natural or artificial object on its surface. At the time there was not even a domestic animal in the field. In another field, beyond the pasture, a dozen slaves were at work under an overseer.
 
 ===Chinese===
-1854年7月的一个早晨，一位名叫威廉森（Williamson）的种植园主，住在阿拉巴马州塞尔玛（Selma, Alabama）六英里外，正与妻子和一个孩子坐在自家门廊上。房子正前方是一片草坪，从房子到公共道路——或者像人们所说的那样，叫"大路"（pike）——之间约有五十码的距离。这条路那边是一片约十英亩的牧场，地势平坦，没有树木、岩石或任何天然或人工的物体。当时田里甚至没有一头牲畜。在牧场那边的另一块地里，十几个奴隶正在监工的监督下干活。
+1854年7月的一个早晨，一位名叫威廉森（Williamson）的种植园主，住在阿拉巴马州塞尔玛（Selma, Alabama）六英里外，正与妻子和一个孩子坐在自家门廊上。房子正前方是一片草坪，从房子到公共道路——或者像人们所说的那样，叫“大路”（pike）——之间约有五十码的距离。这条路那边是一片约十英亩的牧场，地势平坦，没有树木、岩石或任何天然或人工的物体。当时田里甚至没有一头牲畜。在牧场那边的另一块地里，十几个奴隶正在监工的监督下干活。
 
 ===Original===
 Throwing away the stump of a cigar, the planter rose, saying: "I forgot to tell Andrew about those horses." Andrew was the overseer.
 
 ===Chinese===
-种植园主扔掉雪茄烟头，站起身说："我忘了告诉安德鲁（Andrew）那几匹马的事。"安德鲁是监工。
+种植园主扔掉雪茄烟头，站起身说：“我忘了告诉安德鲁（Andrew）那几匹马的事。”安德鲁是监工。
 
 ===Original===
 Williamson strolled leisurely down the gravel walk, plucking a flower as he went, passed across the road and into the pasture, pausing a moment as he closed the gate leading into it, to greet a passing neighbour, Armour Wren, who lived on an adjoining plantation. Mr. Wren was in an open carriage with his son James, a lad of thirteen. When he had driven some two hundred yards from the point of meeting, Mr. Wren said to his son: "I forgot to tell Mr. Williamson about those horses."
 
 ===Chinese===
-威廉森悠闲地沿着碎石小路漫步，边走边摘了一朵花，穿过大路走进牧场，在关上通往牧场的大门时停了一下，向路过的一位邻居阿莫尔·雷恩（Armour Wren）打招呼，雷恩住在邻近的一个种植园里。雷恩先生坐在一辆敞篷马车里，和他十三岁的儿子詹姆斯（James）在一起。当马车驶离相遇点大约两百码时，雷恩先生对他儿子说："我忘了告诉威廉森先生那几匹马的事。"
+威廉森悠闲地沿着碎石小路漫步，边走边摘了一朵花，穿过大路走进牧场，在关上通往牧场的大门时停了一下，向路过的一位邻居阿莫尔·雷恩（Armour Wren）打招呼，雷恩住在邻近的一个种植园里。雷恩先生坐在一辆敞篷马车里，和他十三岁的儿子詹姆斯（James）在一起。当马车驶离相遇点大约两百码时，雷恩先生对他儿子说：“我忘了告诉威廉森先生那几匹马的事。”
 
 ===Original===
 Mr. Wren had sold to Mr. Williamson some horses, which were to have been sent for that day, but for some reason not now remembered it would be inconvenient to deliver them until the morrow. The coachman was directed to drive back, and as the vehicle turned Williamson was seen by all three, walking leisurely across the pasture. At that moment one of the coach horses stumbled and came near falling. It had no more than fairly recovered itself when James Wren cried: "Why, father, what has become of Mr. Williamson?"
 
 ===Chinese===
-雷恩先生曾卖给威廉森先生几匹马，原定那天来取，但出于某种现在记不清的原因，要到明天才能送来。车夫被吩咐掉头回去，当马车转弯时，他们三人都看到威廉森正悠闲地穿过牧场。就在这时，拉车的一匹马绊了一下，差点摔倒。它刚站稳脚跟，詹姆斯·雷恩就叫道："咦，爸爸，威廉森先生哪儿去了？"
+雷恩先生曾卖给威廉森先生几匹马，原定那天来取，但出于某种现在记不清的原因，要到明天才能送来。车夫被吩咐掉头回去，当马车转弯时，他们三人都看到威廉森正悠闲地穿过牧场。就在这时，拉车的一匹马绊了一下，差点摔倒。它刚站稳脚跟，詹姆斯·雷恩就叫道：“咦，爸爸，威廉森先生哪儿去了？”
 
 ===Original===
 It is not the purpose of this narrative to answer that question.
@@ -4678,7 +4677,7 @@ Mr. Wren's strange account of the matter, given under oath in the course of lega
 "My son's exclamation caused me to look toward the spot where I had seen the deceased [*sic*] an instant before, but he was not there, nor was he anywhere visible. I cannot say that at the moment I was greatly startled, or realized the gravity of the occurrence, though I thought it singular. My son, however, was greatly astonished and kept repeating his question in different forms until we arrived at the gate. My black boy Sam was similarly affected, even in a greater degree, but I reckon more by my son's manner than by anything he had himself observed. [This sentence in the testimony was stricken out.] As we got out of the carriage at the gate of the field, and while Sam was hanging [*sic*] the team to the fence, Mrs. Williamson, with her child in her arms and followed by several servants, came running down the walk in great excitement, crying: 'He is gone, he is gone! O God! what an awful thing!' and many other such exclamations, which I do not distinctly recollect. I got from them the impression that they related to something more than the mere disappearance of her husband, even if that had occurred before her eyes. Her manner was wild, but not more so, I think, than was natural under the circumstances. I have no reason to think she had at that time lost her mind. I have never since seen nor heard of Mr. Williamson."
 
 ===Chinese===
-"我儿子的惊叫使我朝我刚才看到死者（原文如此）的地方望去，但他不在那里，任何地方都看不见。我不能说那一刻我有多震惊，或者意识到这件事的严重性，虽然我觉得很奇怪。但我儿子却非常惊讶，一直用不同方式重复他的问题，直到我们到达大门口。我的黑人男孩萨姆（Sam）也同样受到影响，甚至更严重，但我猜想更多是被我儿子的态度所影响，而不是他自己观察到了什么。[证词中的这句话被删掉了。]当我们在牧场门口下车，萨姆正在（原文如此）把马拴到篱笆上时，威廉森夫人抱着孩子，在几个仆人的跟随下，非常激动地沿着小路跑来，哭喊着：'他不见了，他不见了！上帝啊！多么可怕的事啊！'以及许多其他类似的惊呼，我记不清了。我从他们那里得到的印象是，这些话所指的不仅仅是她丈夫的失踪，即使那是在她眼前发生的。她的举止狂乱，但我想，在那种情况下，这也很自然。我没有理由认为她那时已经疯了。我此后再也没有见过或听说过威廉森先生。"
+“我儿子的惊叫使我朝我刚才看到死者（原文如此）的地方望去，但他不在那里，任何地方都看不见。我不能说那一刻我有多震惊，或者意识到这件事的严重性，虽然我觉得很奇怪。但我儿子却非常惊讶，一直用不同方式重复他的问题，直到我们到达大门口。我的黑人男孩萨姆（Sam）也同样受到影响，甚至更严重，但我猜想更多是被我儿子的态度所影响，而不是他自己观察到了什么。[证词中的这句话被删掉了。]当我们在牧场门口下车，萨姆正在把马“挂”（原文如此）到篱笆上时，威廉森夫人抱着孩子，在几个仆人的跟随下，非常激动地沿着小路跑来，哭喊着：‘他不见了，他不见了！上帝啊！多么可怕的事啊！’以及许多其他类似的惊呼，我记不清了。我从他们那里得到的印象是，这些话所指的不仅仅是她丈夫的失踪，即使那是在她眼前发生的。她的举止狂乱，但我想，在那种情况下，这也很自然。我没有理由认为她那时已经疯了。我此后再也没有见过或听说过威廉森先生。”
 
 ===Original===
 This testimony, as might have been expected, was corroborated in almost every particular by the only other eyewitness (if that is a proper term)—the lad James. Mrs. Williamson had lost her reason and the servants were, of course, not competent to testify. The boy James Wren had declared at first that he *saw* the disappearance, but there is nothing of this in his testimony given in court. None of the field hands working in the field to which Williamson was going had seen him at all, and the most rigorous search of the entire plantation and adjoining country failed to supply a clue. The most monstrous and grotesque fictions, originating with the blacks, were current in that part of the State for many years, and probably are to this day; but what has been here related is all that is certainly known of the matter. The courts decided that Williamson was dead, and his estate was distributed according to law.
@@ -4692,7 +4691,7 @@ This testimony, as might have been expected, was corroborated in almost every pa
 James Burne Worson was a shoemaker who lived in Leamington, Warwickshire, England. He had a little shop in one of the byways leading off the road to Warwick. In his humble sphere he was esteemed an honest man, although like many of his class in English towns he was somewhat addicted to drink. When in liquor he would make foolish wagers. On one of these too frequent occasions he was boasting of his prowess as a pedestrian and athlete, and the outcome was a match against nature. For a stake of one sovereign he undertook to run all the way to Coventry and back, a distance of something more than forty miles. This was on the 3rd day of September in 1873. He set out at once, the man with whom he had made the bet﻿—whose name is not remembered﻿—accompanied by Barham Wise, a linen draper, and Hamerson Burns, a photographer, I think, following in a light cart or wagon.
 
 ===Chinese===
-詹姆斯·伯恩·沃森（James Burne Worson）是英格兰沃里克郡利明顿温泉镇（Leamington, Warwickshire）的一名鞋匠。他在通往沃里克（Warwick）的一条小巷旁开了一间小铺子。在他卑微的圈子里，他被视为一个诚实的人，尽管和英国城镇里许多同阶层的人一样，他有些嗜酒。喝了酒他就会打些愚蠢的赌。在这些频繁发生的事端中的一次，他吹嘘自己作为步行者和运动员的高超本领，最终演变成一场与自然的对决。他以一枚金畿尼为赌注，承诺从这里一直跑到考文垂（Coventry）再跑回来，来回超过四十英里。此事发生在1873年9月3日。他立即出发了，与他打赌的那个人——其名已不可考——由巴勒姆·怀斯（Barham Wise）——一位亚麻布商，以及我想是哈默森·伯恩斯（Hamerson Burns）——一位摄影师，陪同着，乘坐一辆轻便马车或货车跟随。
+詹姆斯·伯恩·沃森（James Burne Worson）是英格兰沃里克郡利明顿温泉镇（Leamington, Warwickshire）的一名鞋匠。他在通往沃里克（Warwick）的一条小巷旁开了一间小铺子。在他卑微的圈子里，他被视为一个诚实的人，尽管和英国城镇里许多同阶层的人一样，他有些嗜酒。喝了酒他就会打些愚蠢的赌。在这些频繁发生的事端中的一次，他吹嘘自己作为步行者和运动员的高超本领，最终演变成一场与自然的对决。他以一枚索维林金币为赌注，承诺从这里一直跑到考文垂（Coventry）再跑回来，来回超过四十英里。此事发生在1873年9月3日。他立即出发了，与他打赌的那个人——其名已不可考——由巴勒姆·怀斯（Barham Wise）——一位亚麻布商，以及我想是哈默森·伯恩斯（Hamerson Burns）——一位摄影师，陪同着，乘坐一辆轻便马车或货车跟随。
 
 ===Original===
 For several miles Worson went on very well, at an easy gait, without apparent fatigue, for he had really great powers of endurance and was not sufficiently intoxicated to enfeeble them. The three men in the wagon kept a short distance in the rear, giving him occasional friendly "chaff" or encouragement, as the spirit moved them. Suddenly﻿—in the very middle of the roadway, not a dozen yards from them, and with their eyes full upon him﻿—the man seemed to stumble, pitched headlong forward, uttered a terrible cry and vanished! He did not fall to the earth﻿—he vanished before touching it. No trace of him was ever discovered.
@@ -4702,7 +4701,7 @@ After remaining at and about the spot for some time, with aimless irresolution, 
 沃森行进了数英里，步履轻松，毫无疲惫之态，因为他确实有极强的耐力，而醉意也不足以削弱它。货车里的三个人在后面保持着不远的距离，时而友好地打趣几句，时而加以鼓励，全凭兴致而定。突然——就在路中央，距他们不到十几码，而且他们的眼睛正紧紧盯着他——那人似乎绊了一下，向前猛扑出去，发出一声可怕的尖叫，然后消失了！他并没有跌倒在地——他在触及地面之前就消失了。再未发现他的任何踪迹。
 在事发地点及其附近徘徊了一阵，茫然无措后，三人返回利明顿温泉镇，讲述了他们令人震惊的故事，随后被拘留。但他们是体面人，向来被视为诚实，事发时也并未醉酒，此后也没有任何事端能证实他们对那次非凡冒险的宣誓陈述有假，尽管如此，全英公众对事件真相的看法仍各执一词。如果他们有意隐瞒什么，那么他们选择的手段无疑是健全人类所做过的最令人惊异的事情之一。
 
-## Charles Ashmore's Trail / 查尔斯·阿什莫尔的足迹
+### Charles Ashmore's Trail / 查尔斯·阿什莫尔的足迹
 
 ===Original===
 The family of Christian Ashmore consisted of his wife, his mother, two grown daughters, and a son of sixteen years. They lived in Troy, New York, were well-to-do, respectable persons, and had many friends, some of whom, reading these lines, will doubtless learn for the first time the extraordinary fate of the young man. From Troy the Ashmores moved in 1871 or 1872 to Richmond, Indiana, and a year or two later to the vicinity of Quincy, Illinois, where Mr. Ashmore bought a farm and lived on it. At some little distance from the farmhouse was a spring with a constant flow of clear, cold water, whence the family derived its supply for domestic use at all seasons.
@@ -4720,13 +4719,13 @@ On the evening of the 9th of November in 1878, at about nine o'clock, young Char
 "What is the matter, father?" the girl asked.
 
 ===Chinese===
-"怎么了，爸爸？"女孩问。
+“怎么了，爸爸？”女孩问。
 
 ===Original===
 This was the matter: the trail of the young man had abruptly ended, and all beyond was smooth, unbroken snow. The last footprints were as conspicuous as any in the line; the very nail-marks were distinctly visible. Mr. Ashmore looked upward, shading his eyes with his hat held between them and the lantern. The stars were shining; there was not a cloud in the sky; he was denied the explanation which had suggested itself, doubtful as it would have been—a new snowfall with a limit so plainly defined. Taking a wide circuit round the ultimate tracks, so as to leave them undisturbed for further examination, the man proceeded to the spring, the girl following, weak and terrified. Neither had spoken a word of what both had observed. The spring was covered with ice, hours old.
 
 ===Chinese===
-情况是这样的：年轻人的足迹突然中断了，再往前是一片平整、未被踩踏的雪地。最后几个脚印与队伍中的任何一个同样清晰；连钉痕都清清楚楚。阿什莫尔先生抬起头，用帽子遮住灯光以便看清前方。星光闪烁，天空万里无云；他无法接受那个自己推想出的解释——尽管那也值得怀疑——一场新雪，边界却如此分明。他绕开最后几个脚印画了一个大弧，以便保存它们供进一步检查，然后朝泉眼走去，女孩紧随其后，虚弱而惊恐。两人都一言未发，尽管他们都看到了同样的事情。泉眼已经结了冰，结了好几个小时了。
+情况是这样的：年轻人的足迹突然中断了，再往前是一片平整、未被踩踏的雪地。最后几个脚印与这行足迹中的任何一个同样清晰；连钉痕都清清楚楚。阿什莫尔先生抬起头，用帽子遮住灯光以便看清前方。星光闪烁，天空万里无云；他无法接受那个自己推想出的解释——尽管那也值得怀疑——一场新雪，边界却如此分明。他绕开最后几个脚印画了一个大弧，以便保存它们供进一步检查，然后朝泉眼走去，女孩紧随其后，虚弱而惊恐。两人都一言未发，尽管他们都看到了同样的事情。泉眼已经结了冰，结了好几个小时了。
 
 ===Original===
 Returning to the house they noted the appearance of the snow on both sides of the trail its entire length. No tracks led away from it.
@@ -4764,25 +4763,25 @@ A. B.
 ===Chinese===
 A. B.
 
-## Science to the Front / 科学先行
+### Science to the Front / 科学先行
 
 ===Original===
 In connection with this subject of "mysterious disappearance"—of which every memory is stored with abundant example—it is pertinent to note the belief of Dr. Hern, of Leipzig; not by way of explanation, unless the reader may choose to take it so, but because of its intrinsic interest as a singular speculation. This distinguished scientist has expounded his views in a book entitled *Verschwinden und Seine Theorie*, which has attracted some attention, "particularly," says one writer, "among the followers of Hegel, and mathematicians who hold to the actual existence of a so-called non-Euclidean space—that is to say, of space which has more dimensions than length, breadth, and thickness—space in which it would be possible to tie a knot in an endless cord and to turn a rubber ball inside out without 'a solution of its continuity,' or in other words, without breaking or cracking it."
 
 ===Chinese===
-关于"神秘失踪"这一话题——每一段记忆中都储存着丰富的案例——有必要提一提莱比锡（Leipzig）的赫恩博士（Dr. Hern）的信念；并非为了解释，除非读者愿意这样看，而是因为它作为一种奇特的猜想具有内在的趣味。这位杰出的科学家在一本题为《消失及其理论》（*Verschwinden und Seine Theorie*）的书中阐述了自己的观点，这本书引起了一些关注，"尤其是，"一位作者说，"在黑格尔的追随者以及坚持所谓非欧空间（non-Euclidean space）实际存在的数学家中——也就是说，空间的维度不止长、宽、厚——在这样的空间里，可以在一根无尽的绳子上打一个结，可以把一个橡皮球翻转过来而不'破坏其连续性'，换句话说，不把它弄裂或弄碎。"
+关于“神秘失踪”这一话题——每一段记忆中都储存着丰富的案例——有必要提一提莱比锡（Leipzig）的赫恩博士（Dr. Hern）的信念；并非为了解释，除非读者愿意这样看，而是因为它作为一种奇特的猜想具有内在的趣味。这位杰出的科学家在一本题为《消失及其理论》（*Verschwinden und Seine Theorie*）的书中阐述了自己的观点，这本书引起了一些关注，“尤其是，”一位作者说，“在黑格尔的追随者以及坚持所谓非欧空间（non-Euclidean space）实际存在的数学家中——也就是说，空间的维度不止长、宽、厚——在这样的空间里，可以在一根无尽的绳子上打一个结，可以把一个橡皮球翻转过来而不‘破坏其连续性’，换句话说，不把它弄裂或弄碎。”
 
 ===Original===
 Dr. Hern believes that in the visible world there are void places—vacua, and something more—holes, as it were, through which animate and inanimate objects may fall into the invisible world and be seen and heard no more. The theory is something like this: Space is pervaded by luminiferous ether, which is a material thing—as much a substance as air or water, though almost infinitely more attenuated. All force, all forms of energy must be propagated in this; every process must take place in it which takes place at all. But let us suppose that cavities exist in this otherwise universal medium, as caverns exist in the earth, or cells in a Swiss cheese. In such a cavity there would be absolutely nothing. It would be such a vacuum as cannot be artificially produced; for if we pump the air from a receiver there remains the luminiferous ether. Through one of these cavities light could not pass, for there would be nothing to bear it. Sound could not come from it; nothing could be felt in it. It would not have a single one of the conditions necessary to the action of any of our senses. In such a void, in short, nothing whatever could occur. Now, in the words of the writer before quoted—the learned doctor himself nowhere puts it so concisely: "A man enclosed in such a closet could neither see nor be seen; neither hear nor be heard; neither feel nor be felt; neither live nor die, for both life and death are processes which can take place only where there is force, and in empty space no force could exist." Are these the awful conditions (some will ask) under which the friends of the lost are to think of them as existing, and doomed forever to exist?
 
 ===Chinese===
-赫恩博士相信，在可见世界中存在虚空地带——真空，而且不仅仅是真空——可以说是某种孔洞，有生命和无生命的物体都可能通过这些孔洞坠入不可见的世界，从此再无人能看见或听见。这一理论大致如下：空间充满了光以太（luminiferous ether），这是一种物质性的东西——如同空气或水一样是实体，只不过几乎无限稀薄。一切力、一切形式的能量都必须通过它来传播；凡是发生的过程，都必须在它之中进行。但让我们假设，在这本应无处不在的介质中存在着空洞，就像地球上有洞穴、瑞士奶酪中有气室一样。在这样一个空洞中，绝对空无一物。那将是一种人工无法制造的真空；因为即使我们从容器中抽出空气，光以太仍然存在。光无法穿过这样一个空洞，因为没有什么载体可以承载它。声音也传不出来；其中什么也感觉不到。它不具备我们任何一种感官运作所需的哪怕一个条件。简而言之，在这样的虚空中，什么也不会发生。现在，用前面那位作者的话说——博学的博士本人从未如此简洁地表述过："一个被关在这样一间密室中的人，既不能看见，也不能被看见；既不能听见，也不能被听见；既不能感觉，也不能被感觉；既不能活，也不能死，因为生与死都是只有在有力存在之处才能发生的过程，而在真空中不可能存在任何力。"（有人会问）这就是失踪者的亲友不得不想象他们身处其中、并注定永远身处其中的可怕处境吗？
+赫恩博士相信，在可见世界中存在虚空地带——真空，而且不仅仅是真空——可以说是某种孔洞，有生命和无生命的物体都可能通过这些孔洞坠入不可见的世界，从此再无人能看见或听见。这一理论大致如下：空间充满了光以太（luminiferous ether），这是一种物质性的东西——如同空气或水一样是实体，只不过几乎无限稀薄。一切力、一切形式的能量都必须通过它来传播；凡是发生的过程，都必须在它之中进行。但让我们假设，在这本应无处不在的介质中存在着空洞，就像地球上有洞穴、瑞士奶酪中有气室一样。在这样一个空洞中，绝对空无一物。那将是一种人工无法制造的真空；因为即使我们从容器中抽出空气，光以太仍然存在。光无法穿过这样一个空洞，因为没有什么载体可以承载它。声音也传不出来；其中什么也感觉不到。它不具备我们任何一种感官运作所需的哪怕一个条件。简而言之，在这样的虚空中，什么也不会发生。现在，用前面那位作者的话说——博学的博士本人从未如此简洁地表述过：“一个被关在这样一间密室中的人，既不能看见，也不能被看见；既不能听见，也不能被听见；既不能感觉，也不能被感觉；既不能活，也不能死，因为生与死都是只有在有力存在之处才能发生的过程，而在真空中不可能存在任何力。”（有人会问）这就是失踪者的亲友不得不想象他们身处其中、并注定永远身处其中的可怕处境吗？
 
 ===Original===
 Baldly and imperfectly as here stated, Dr. Hern's theory, in so far as it professes to be an adequate explanation of "mysterious disappearances," is open to many obvious objections; to fewer as he states it himself in the "spacious volubility" of his book. But even as expounded by its author it does not explain, and in truth is incompatible with some incidents of, the occurrences related in these memoranda: for example, the sound of Charles Ashmore's voice. It is not my duty to indue facts and theories with affinity.
 
 ===Chinese===
-尽管赫恩博士的理论在此表述得粗略而不完善，但就其自称足以解释"神秘失踪"而言，它存在许多明显的缺陷；这些缺陷在他自己书中那"洋洋洒洒的长篇大论"中倒是少了一些。然而即便是作者本人的阐述，也无法解释、而且事实上与这些记录中所述事件的某些情节相矛盾：例如查尔斯·阿什莫尔（Charles Ashmore）的声音。我没有义务去撮合事实与理论使之相容。
+尽管赫恩博士的理论在此表述得粗略而不完善，但就其自称足以解释“神秘失踪”而言，它存在许多明显的缺陷；这些缺陷在他自己书中那“洋洋洒洒的长篇大论”中倒是少了一些。然而即便是作者本人的阐述，也无法解释、而且事实上与这些记录中所述事件的某些情节相矛盾：例如查尔斯·阿什莫尔（Charles Ashmore）的声音。我没有义务去撮合事实与理论使之相容。
 
 ===Original===
 A. B.

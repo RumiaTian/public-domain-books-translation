@@ -10,7 +10,7 @@ Soon after we had come to California, and settled at San Jose (where the only go
 ===Chinese===
 你问我，作为一对双胞胎中的一员，在我的经历中是否曾观察到任何无法用我们已知的自然法则解释的现象。对此，你来判断；或许我们所知的自然法则并不完全相同。你知道一些我不知道的，而对我来说难以解释的，对你来说也许再清楚不过。
 
-你认识我的兄弟约翰（John）——也就是说，当你知道我不在场时，你认识的是他；但是，我相信，你和任何人一样，只要我们愿意表现得一模一样，就无法区分他和我。我们的父母也无法区分；据我所知，我们是唯一如此相像的例子。我说的是我的兄弟约翰，但我完全不确定他的名字是不是亨利（Henry），而我的名字是不是约翰。我们受洗时都有正式的名字，但后来，在给我们刺上小纹身作为区分标记时，操作者搞混了；虽然我的前臂上刺了一个小小的*H*，而他刺了一个*J*，但完全有可能这两个字母本应调换。在我们的少年时代，父母试图通过服装和其他简单的方法更明显地区分我们，但我们经常交换衣服，用其他方式规避这种尝试，因此他们放弃了所有这些徒劳的努力。在我们同住家中的所有年头里，每个人都认识到这种情况的难处，并尽力适应，管我们都叫"杰亨利（Jehnry）"。我常常惊讶于父亲的忍耐力，他没有在我们不值一提的额头上烙上明显的标记，但因为我们还算好孩子，并且适度地运用我们令人尴尬和烦恼的能力，我们逃脱了烙铁。事实上，我父亲是个脾气极好的人，我想他默默地享受着大自然这个恶作剧。
+你认识我的兄弟约翰（John）——也就是说，当你知道我不在场时，你认识的是他；但是，我相信，你和任何人一样，只要我们愿意表现得一模一样，就无法区分他和我。我们的父母也无法区分；据我所知，我们是唯一如此相像的例子。我说的是我的兄弟约翰，但我完全不确定他的名字是不是亨利（Henry），而我的名字是不是约翰。我们受洗时都有正式的名字，但后来，在给我们刺上小纹身作为区分标记时，操作者搞混了；虽然我的前臂上刺了一个小小的*H*，而他刺了一个*J*，但完全有可能这两个字母本应调换。在我们的少年时代，父母试图通过服装和其他简单的方法更明显地区分我们，但我们经常交换衣服，用其他方式规避这种尝试，因此他们放弃了所有这些徒劳的努力。在我们同住家中的所有年头里，每个人都认识到这种情况的难处，并尽力适应，管我们都叫“杰亨利（Jehnry）”。我常常惊讶于父亲的忍耐力，他没有在我们不值一提的额头上烙上明显的标记，但因为我们还算好孩子，并且适度地运用我们令人尴尬和烦恼的能力，我们逃脱了烙铁。事实上，我父亲是个脾气极好的人，我想他默默地享受着大自然这个恶作剧。
 
 我们来到加利福尼亚，在圣何塞（San Jose）定居后不久——在那里，我们唯一的好运是遇到了像你这样仁慈的朋友——如你所知，我的父母在同一个星期内去世，家庭因此破碎。我的父亲去世时负债累累，祖宅被卖掉以偿还债务。我的姐妹们回到了东部的亲戚家，但多亏了你的仁慈，当时二十二岁的我和约翰在旧金山的不同地区找到了工作。环境不允许我们住在一起，我们很少见面，有时一周甚至见不上一次。由于我们几乎没有共同的朋友，我们惊人相似的事实鲜为人知。现在我来说说你询问的那件事。
 
@@ -26,15 +26,15 @@ The next morning I hastened to where my brother was employed and met him coming 
 "That's queer," he said thoughtfully. "Margovan is the only man in the office here whom I know well and like. When he came in this morning and we had passed the usual greetings some singular impulse prompted me to say: 'Oh, I beg your pardon, Mr. Margovan, but I neglected to ask your address.' I got the address, but what under the sun I was to do with it, I did not know until now. It's good of you to offer to take the consequence of your impudence, but I'll eat that dinner myself, if you please."
 
 ===Chinese===
-我们来到这座城市后不久的一天下午，我正沿着市场街（Market street）行走，这时一位衣着考究的中年男子拦住了我。他热情地打过招呼后说："史蒂文斯（Stevens），我知道你当然不常出门，但我跟我妻子谈起过你，她会很高兴在家里见到你。我也觉得我的女儿们值得结识。你明天六点过来和我们一起吃顿家庭便餐吧；如果之后女士们不能让你开心，我可以陪你打几局台球。"
+我们来到这座城市后不久的一天下午，我正沿着市场街（Market street）行走，这时一位衣着考究的中年男子拦住了我。他热情地打过招呼后说：“史蒂文斯（Stevens），我知道你当然不常出门，但我跟我妻子谈起过你，她会很高兴在家里见到你。我也觉得我的女儿们值得结识。你明天六点过来和我们一起吃顿家庭便餐吧；如果之后女士们不能让你开心，我可以陪你打几局台球。”
 
-他说这话时笑容灿烂，态度如此迷人，我无法拒绝。尽管我一生中从未见过这个人，我还是立刻回答："先生，您太客气了，我很高兴接受这个邀请。请向马尔戈万夫人（Mrs. Margovan）转达我的敬意，并请她等我。"
+他说这话时笑容灿烂，态度如此迷人，我无法拒绝。尽管我一生中从未见过这个人，我还是立刻回答：“先生，您太客气了，我很高兴接受这个邀请。请向马尔戈万夫人（Mrs. Margovan）转达我的敬意，并请她等我。”
 
 那人握了握手，愉快地告辞了。他显然把我误认成了我的兄弟。这是我习以为常的错误，通常我不去纠正，除非事情显得重要。但是，我怎么会知道这个人的名字是马尔戈万（Margovan）？这可不是一个可以随意用来称呼男人、并期望猜对的名字。事实上，这个名字对我来说和那个人一样陌生。
 
-第二天一早，我急忙赶到我兄弟工作的地方，正遇到他拿着一沓账单从办公室出来去收款。我告诉他我是如何"替他做了决定"的，并补充说，如果他不想履行这个约会，我很乐意继续扮演他。
+第二天一早，我急忙赶到我兄弟工作的地方，正遇到他拿着一沓账单从办公室出来去收款。我告诉他我是如何“替他做了决定”的，并补充说，如果他不想履行这个约会，我很乐意继续扮演他。
 
-"真奇怪，"他若有所思地说。"马尔戈万是这里办公室里我唯一熟识且喜欢的人。今天早上他进来时，我们照例打了招呼，一种奇怪的冲动促使我说：'哦，马尔戈万先生，请原谅，我忘了问您的地址。'我拿到了地址，但直到现在我才知道这地址能有什么用。你主动提出承担你鲁莽行为的后果，这很好，不过请允许我自己去赴这个晚宴。"
+“真奇怪，”他若有所思地说。“马尔戈万是这里办公室里我唯一熟识且喜欢的人。今天早上他进来时，我们照例打了招呼，一种奇怪的冲动促使我说：‘哦，马尔戈万先生，请原谅，我忘了问您的地址。’我拿到了地址，但直到现在我才知道这地址能有什么用。你主动提出承担你鲁莽行为的后果，这很好，不过请允许我自己去赴这个晚宴。”
 
 ===Original===
 He ate a number of dinners at the same place﻿—more than were good for him, I may add without disparaging their quality; for he fell in love with Miss Margovan, proposed marriage to her and was heartlessly accepted.
@@ -86,31 +86,31 @@ John decided to go with me. In the street he asked if I had observed anything si
 ===Chinese===
 约翰和我在那所房子里度过了那个晚上，以长期经验培养出的坚忍，忍受着因我们相貌相似而自然引起的那些极其微妙的打趣。当那位年轻女士和我独处几分钟时，我直视着她的脸，突然严肃地说：
 
-"马尔戈万小姐，你也有一个替身：上周二下午在联合广场，我看见了她。"
+“马尔戈万小姐，你也有一个替身：上周二下午在联合广场，我看见了她。”
 
 她那双灰色的大眼睛注视了我片刻，但她的目光比我自己的稍微有些不稳，她移开视线，盯在自己的鞋尖上。
 
-"她和我很像吗？"她问道，带着一种我认为有些过头的冷漠。
+“她和我很像吗？”她问道，带着一种我认为有些过头的冷漠。
 
-"非常像，"我说，"我非常欣赏她，并且不愿让她离开我的视线，我承认我跟踪了她，直到——马尔戈万小姐，你确定你明白我的意思吗？"
+“非常像，”我说，“我非常欣赏她，并且不愿让她离开我的视线，我承认我跟踪了她，直到——马尔戈万小姐，你确定你明白我的意思吗？”
 
 她现在脸色苍白，但完全镇定。她再次抬起眼睛看着我，目光毫不动摇。
 
-"你希望我怎么做？"她问道。"你不必害怕说出你的条件。我接受。"
+“你希望我怎么做？”她问道。“你不必害怕说出你的条件。我接受。”
 
 很明显，即使在这短暂的思考时间里，与这个女孩打交道，普通的方法是行不通的，而且普通的要挟也是不必要的。
 
-"马尔戈万小姐，"我说，声音里无疑带着我心中那种同情，"你不可能不是某种可怕强迫的受害者。与其让你陷入新的尴尬，我更愿意帮助你重获自由。"
+“马尔戈万小姐，”我说，声音里无疑带着我心中那种同情，“你不可能不是某种可怕强迫的受害者。与其让你陷入新的尴尬，我更愿意帮助你重获自由。”
 
 她悲伤而绝望地摇摇头，我情绪激动地继续说：
 
-"你的美丽让我心慌。你的坦率和你的苦恼让我放下了防备。如果你能凭良心自由行事，我相信你会做你认为最好的事；如果你不能——唉，上帝保佑我们所有人！你从我这里唯一需要担心的是，我会反对这桩婚事，并且我会尽力在——在其他理由上证明这种反对的正当性。"
+“你的美丽让我心慌。你的坦率和你的苦恼让我放下了防备。如果你能凭良心自由行事，我相信你会做你认为最好的事；如果你不能——唉，上帝保佑我们所有人！你从我这里唯一需要担心的是，我会反对这桩婚事，并且我会尽力在——在其他理由上证明这种反对的正当性。”
 
-这些不是我确切的话，但意思大致如此，我那突如其来、相互冲突的情绪允许我表达出来的就是这些。我起身离开了她，没有再看她一眼，当其他人回到房间时，我尽可能平静地说："我一直在向马尔戈万小姐道晚安；时间比我想象的要晚了。"
+这些不是我确切的话，但意思大致如此，我那突如其来、相互冲突的情绪允许我表达出来的就是这些。我起身离开了她，没有再看她一眼，当其他人回到房间时，我尽可能平静地说：“我一直在向马尔戈万小姐道晚安；时间比我想象的要晚了。”
 
 约翰决定和我一起走。在街上，他问我是否注意到朱莉娅（Julia）的举止有什么异常。
 
-"我觉得她病了，"我回答；"所以我离开了。"没有再说什么。
+“我觉得她病了，”我回答；“所以我离开了。”没有再说什么。
 
 ===Original===
 The next evening I came late to my lodgings. The events of the previous evening had made me nervous and ill; I had tried to cure myself and attain to clear thinking by walking in the open air, but I was oppressed with a horrible presentiment of evil﻿—a presentiment which I could not formulate. It was a chill, foggy night; my clothing and hair were damp and I shook with cold. In my dressing-gown and slippers before a blazing grate of coals I was even more uncomfortable. I no longer shivered but shuddered﻿—there is a difference. The dread of some impending calamity was so strong and dispiriting that I tried to drive it away by inviting a real sorrow﻿—tried to dispel the conception of a terrible future by substituting the memory of a painful past. I recalled the death of my parents and endeavored to fix my mind upon the last sad scenes at their bedsides and their graves. It all seemed vague and unreal, as having occurred ages ago and to another person. Suddenly, striking through my thought and parting it as a tense cord is parted by the stroke of steel﻿—I can think of no other comparison﻿—I heard a sharp cry as of one in mortal agony! The voice was that of my brother and seemed to come from the street outside my window. I sprang to the window and threw it open. A street lamp directly opposite threw a wan and ghastly light upon the wet pavement and the fronts of the houses. A single policeman, with upturned collar, was leaning against a gatepost, quietly smoking a cigar. No one else was in sight. I closed the window and pulled down the shade, seated myself before the fire and tried to fix my mind upon my surroundings. By way of assisting, by performance of some familiar act, I looked at my watch; it marked half-past eleven. Again I heard that awful cry! It seemed in the room﻿—at my side. I was frightened and for some moments had not the power to move. A few minutes later﻿—I have no recollection of the intermediate time﻿—I found myself hurrying along an unfamiliar street as fast as I could walk. I did not know where I was, nor whither I was going, but presently sprang up the steps of a house before which were two or three carriages and in which were moving lights and a subdued confusion of voices. It was the house of Mr. Margovan.
@@ -136,6 +136,6 @@ Somebody found him there, stone-dead. Nothing more is known of him, not even his
 ===Chinese===
 几年后一个月光明媚的夜晚，我正穿过联合广场。时间已晚，广场空无一人。当我来到那个曾目睹那场致命约会的地点时，过去的一些记忆自然地浮现在我的脑海中。带着那种驱使我们沉溺于最痛苦思绪中的难以解释的执拗，我坐在一条长椅上，任由思绪漫游。一个男人走进广场，沿着小路朝我走来。他的双手背在身后，低着头；他似乎什么也没注意。当他走近我所在的阴影时，我认出他就是多年前在那个地点与朱莉娅·马尔戈万会面的男人。但他变得极其可怕——头发灰白，憔悴不堪。放荡和恶习在他的一举一动中显而易见；疾病也同样明显。他的衣衫不整，头发散落在额前，乱蓬蓬的样子既怪异又别具一格。他看起来更适合被约束而不是自由——医院的约束。
 
-我毫无明确目的地上前与他面对面。他抬起头，直视着我的脸。我无法形容他脸上发生的可怕变化；那是一种难以言喻的恐惧——他以为自己与鬼魂面对面。但他是个勇敢的人。"该死的，约翰·史蒂文斯！"他喊道，抬起颤抖的手臂，虚弱地朝我的脸上挥了一拳，然后在我走开时一头栽倒在砾石地上。
+我毫无明确目的地上前与他面对面。他抬起头，直视着我的脸。我无法形容他脸上发生的可怕变化；那是一种难以言喻的恐惧——他以为自己与鬼魂面对面。但他是个勇敢的人。“该死的，约翰·史蒂文斯！”他喊道，抬起颤抖的手臂，虚弱地朝我的脸上挥了一拳，然后在我走开时一头栽倒在砾石地上。
 
 有人发现他死在那里，已经僵硬了。关于他再无人知晓，甚至连他的名字都不知道。知道一个人死了，应该就足够了。

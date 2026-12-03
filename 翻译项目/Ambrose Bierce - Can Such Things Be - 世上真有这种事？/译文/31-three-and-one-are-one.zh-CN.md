@@ -4,7 +4,7 @@
 In the year 1861 Barr Lassiter, a young man of twenty-two, lived with his parents and an elder sister near Carthage, Tennessee. The family were in somewhat humble circumstances, subsisting by cultivation of a small and not very fertile plantation. Owning no slaves, they were not rated among "the best people" of their neighborhood; but they were honest persons of good education, fairly well mannered and as respectable as any family could be if uncredentialed by personal dominion over the sons and daughters of Ham. The elder Lassiter had that severity of manner that so frequently affirms an uncompromising devotion to duty, and conceals a warm and affectionate disposition. He was of the iron of which martyrs are made, but in the heart of the matrix had lurked a nobler metal, fusible at a milder heat, yet never coloring nor softening the hard exterior. By both heredity and environment something of the man's inflexible character had touched the other members of the family; the Lassiter home, though not devoid of domestic affection, was a veritable citadel of duty, and duty—ah, duty is as cruel as death!
 
 ===Chinese===
-1861年，巴尔·拉西特（Barr Lassiter），一个二十二岁的年轻人，与父母和一个姐姐住在田纳西州卡斯奇（Carthage, Tennessee）附近。家境略显清苦，靠耕种一小块不算肥沃的种植园为生。因为不蓄奴隶，他们未被邻里视为"上等人家"；但他们是诚实、受过良好教育的人，举止得体，其受人尊敬的程度不亚于任何不凭个人对含子孙的统治权来获得身份证明的家庭。老拉西特有一种严厉的作风，常常宣告着一种毫不妥协的尽忠职守，同时隐藏着一副温暖深情的性格。他是用造就殉道者的铁铸成的，但在这铸模的深处，却潜藏着一种更贵重的金属，在较低的温度下即可熔化，却从不给那坚硬的外壳染上色彩或使之软化。由于遗传和环境的双重作用，这位一家之主不屈不挠的性格也影响了家庭的其他成员；拉西特家虽然不缺天伦之乐，却是一座名副其实的责任堡垒，而责任——啊，责任与死亡一样残酷！
+1861年，巴尔·拉西特（Barr Lassiter），一个二十二岁的年轻人，与父母和一个姐姐住在田纳西州卡斯奇（Carthage, Tennessee）附近。家境略显清苦，靠耕种一小块不算肥沃的种植园为生。因为不蓄奴隶，他们未被邻里视为“上等人家”；但他们是诚实、受过良好教育的人，举止得体，其受人尊敬的程度不亚于任何不凭个人对含子孙的统治权来获得身份证明的家庭。老拉西特有一种严厉的作风，常常宣告着一种毫不妥协的尽忠职守，同时隐藏着一副温暖深情的性格。他是用造就殉道者的铁铸成的，但在这铸模的深处，却潜藏着一种更贵重的金属，在较低的温度下即可熔化，却从不给那坚硬的外壳染上色彩或使之软化。由于遗传和环境的双重作用，这位一家之主不屈不挠的性格也影响了家庭的其他成员；拉西特家虽然不缺天伦之乐，却是一座名副其实的责任堡垒，而责任——啊，责任与死亡一样残酷！
 
 ===Original===
 When the war came on it found in the family, as in so many others in that State, a divided sentiment; the young man was loyal to the Union, the others savagely hostile. This unhappy division begot an insupportable domestic bitterness, and when the offending son and brother left home with the avowed purpose of joining the Federal army not a hand was laid in his, not a word of farewell was spoken, not a good wish followed him out into the world whither he went to meet with such spirit as he might whatever fate awaited him.
@@ -46,19 +46,19 @@ The house was unlighted, the door open. As he approached and paused to recover c
 "Father!" cried the young man, springing forward with outstretched hand—"Father!"
 
 ===Chinese===
-"父亲！"年轻人喊着，向前扑去，伸出双手——"父亲！"
+“父亲！”年轻人喊着，向前扑去，伸出双手——“父亲！”
 
 ===Original===
 The elder man looked him sternly in the face, stood a moment motionless and without a word withdrew into the house. Bitterly disappointed, humiliated, inexpressibly hurt and altogether unnerved, the soldier dropped upon a rustic seat in deep dejection, supporting his head upon his trembling hand. But he would not have it so: he was too good a soldier to accept repulse as defeat. He rose and entered the house, passing directly to the "sitting-room."
 
 ===Chinese===
-老人严厉地看着他的脸，站了一会儿，一言不发地退回了屋里。士兵感到极度失望、屈辱、难以言表的伤害，完全丧失了勇气，他颓然跌坐在一条乡间长凳上，用颤抖的手撑着头。但他不会就此罢休：他是个好士兵，不会把拒绝当作失败。他站起身，走进房子，径直走向"起居室"。
+老人严厉地看着他的脸，站了一会儿，一言不发地退回了屋里。士兵感到极度失望、屈辱、难以言表的伤害，完全丧失了勇气，他颓然跌坐在一条乡间长凳上，用颤抖的手撑着头。但他不会就此罢休：他是个好士兵，不会把拒绝当作失败。他站起身，走进房子，径直走向“起居室”。
 
 ===Original===
 It was dimly lighted by an uncurtained east window. On a low stool by the hearthside, the only article of furniture in the place, sat his mother, staring into a fireplace strewn with blackened embers and cold ashes. He spoke to her—tenderly, interrogatively, and with hesitation, but she neither answered, nor moved, nor seemed in any way surprised. True, there had been time for her husband to apprise her of their guilty son's return. He moved nearer and was about to lay his hand upon her arm, when his sister entered from an adjoining room, looked him full in the face, passed him without a sign of recognition and left the room by a door that was partly behind him. He had turned his head to watch her, but when she was gone his eyes again sought his mother. She too had left the place.
 
 ===Chinese===
-房间里只有一扇没挂窗帘的东窗透进微弱的光线。壁炉边的一张矮凳——房间里唯一的家具——上坐着他的母亲，呆呆地望着壁炉里散落的烧黑的余烬和冰冷的灰烬。他对她说话——温柔地、试探地、犹豫不决地，但她既没有回答，也没有动，似乎也没有表现出任何惊讶。确实，她丈夫有时间告诉她那个不孝儿子回来了。他靠得更近，正要伸手去碰她的手臂，这时他姐姐从隔壁房间进来，直直地看了他一眼，从他身边走过，毫无认出他的表示，从他身后半开的一扇门离开了房间。他转过头去看她，但她走后，他的目光又转向母亲。她也已经离开了那个地方。
+房间里只有一扇没挂窗帘的东窗透进微弱的光线。壁炉边的一张矮凳——房间里唯一的家具——上坐着他的母亲，呆呆地望着壁炉里散落的烧黑的余烬和冰冷的灰烬。他对她说话——温柔地、试探地、犹豫不决地，但她既没有回答，也没有动，似乎也没有表现出任何惊讶。确实，她丈夫有时间告诉她那个不孝儿子回来了。他靠得更近，正要伸手去碰她的手臂，这时他姐姐从隔壁房间进来，直直地看了他一眼，从他身边走过，毫无认出他的表示，从他斜后方的一扇门离开了房间。他转过头去看她，但她走后，他的目光又转向母亲。她也已经离开了那个地方。
 
 ===Original===
 Barr Lassiter strode to the door by which he had entered. The moonlight on the lawn was tremulous, as if the sward were a rippling sea. The trees and their black shadows shook as in a breeze. Blended with its borders, the gravel walk seemed unsteady and insecure to step on. This young soldier knew the optical illusions produced by tears. He felt them on his cheek, and saw them sparkle on the breast of his trooper's jacket. He left the house and made his way back to camp.
@@ -76,7 +76,7 @@ The next day, with no very definite intention, with no dominant feeling that he 
 "I am going to visit my home," said the soldier.
 
 ===Chinese===
-"我要回家看看，"士兵说。
+“我要回家看看，”士兵说。
 
 ===Original===
 The other looked at him rather sharply, but said nothing.
@@ -88,13 +88,13 @@ The other looked at him rather sharply, but said nothing.
 "I know," continued Lassiter, "that my folks have not changed, but—"
 
 ===Chinese===
-"我知道，"拉西特继续说，"我的家人没有变，但是——"
+“我知道，”拉西特继续说，“我的家人没有变，但是——”
 
 ===Original===
 "There have been changes," Albro interrupted—"everything changes. I'll go with you if you don't mind. We can talk as we go."
 
 ===Chinese===
-"情况已经变了，"阿尔布罗打断他——"一切都变了。如果你不介意，我陪你去。我们可以边走边聊。"
+“情况已经变了，”阿尔布罗打断他——“一切都变了。如果你不介意，我陪你去。我们可以边走边聊。”
 
 ===Original===
 But Albro did not talk.
@@ -118,16 +118,16 @@ Lassiter's astonishment was extreme.
 "I could not find the right way to tell you," said Albro. "In the fight a year ago your house was burned by a Federal shell."
 
 ===Chinese===
-"我不知道该怎么跟你说，"阿尔布罗说，"一年前的战斗中，你的房子被联邦军的炮弹烧毁了。"
+“我不知道该怎么跟你说，”阿尔布罗说，“一年前的战斗中，你的房子被联邦军的炮弹烧毁了。”
 
 ===Original===
 "And my family—where are they?"
 
 ===Chinese===
-"那我的家人——他们在哪里？"
+“那我的家人——他们在哪里？”
 
 ===Original===
 "In Heaven, I hope. All were killed by the shell."
 
 ===Chinese===
-"我希望在天堂。全家人都被炮弹炸死了。"
+“我希望在天堂。全家人都被炮弹炸死了。”

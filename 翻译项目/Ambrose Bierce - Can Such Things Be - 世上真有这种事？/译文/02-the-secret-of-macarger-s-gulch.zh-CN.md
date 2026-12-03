@@ -118,7 +118,7 @@ With a hand that shook a little, the other still grasping my gun, I restored my 
 Some years afterward I met in Sacramento a man named Morgan, to whom I had a note of introduction from a friend in San Francisco. Dining with him one evening at his home I observed various "trophies" upon the wall, indicating that he was fond of shooting. It turned out that he was, and in relating some of his feats he mentioned having been in the region of my adventure.
 
 ===Chinese===
-几年后，我在萨克拉门托（Sacramento）遇见一个叫摩根（Morgan）的人，一位旧金山的朋友给我写了一封介绍信。一天晚上在他家吃饭时，我注意到墙上挂着各种"战利品"，表明他喜欢打猎。果然如此，在讲述他的一些英勇事迹时，他提到曾去过我那次冒险的地区。
+几年后，我在萨克拉门托（Sacramento）遇见一个叫摩根（Morgan）的人，一位旧金山的朋友给我写了一封介绍信。一天晚上在他家吃饭时，我注意到墙上挂着各种“战利品”，表明他喜欢打猎。果然如此，在讲述他的一些英勇事迹时，他提到曾去过我那次冒险的地区。
 
 ===Original===
 "Mr. Morgan," I asked abruptly, "do you know a place up there called Macarger's Gulch?"

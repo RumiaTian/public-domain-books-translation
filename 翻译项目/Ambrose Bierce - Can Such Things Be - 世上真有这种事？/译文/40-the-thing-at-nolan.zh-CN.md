@@ -1,4 +1,4 @@
-## The Thing at Nolan / 诺兰镇的那个东西
+### The Thing at Nolan / 诺兰镇的那个东西
 
 ===Original===
 To the south of where the road between Leesville and Hardy, in the State of Missouri, crosses the east fork of May Creek stands an abandoned house. Nobody has lived in it since the summer of 1879, and it is fast going to pieces. For some three years before the date mentioned above, it was occupied by the family of Charles May, from one of whose ancestors the creek near which it stands took its name.
@@ -22,7 +22,7 @@ John May was of a morose and surly disposition, not easily moved to anger, but h
 One day a misunderstanding arose between father and son, harsh words ensued, and the father struck the son full in the face with his fist. John quietly wiped away the blood that followed the blow, fixed his eyes upon the already penitent offender and said with cold composure, "You will die for that."
 
 ===Chinese===
-一天，父子之间发生了误会，言语激烈起来，父亲一拳打在儿子脸上。约翰平静地擦去随之流出的鲜血，冷冷地盯着已经后悔的父亲，沉着地说："你会为此付出代价。"
+一天，父子之间发生了误会，言语激烈起来，父亲一拳打在儿子脸上。约翰平静地擦去随之流出的鲜血，冷冷地盯着已经后悔的父亲，沉着地说：“你会为此付出代价。”
 
 ===Original===
 The words were overheard by two brothers named Jackson, who were approaching the men at the moment; but seeing them engaged in a quarrel they retired, apparently unobserved. Charles May afterward related the unfortunate occurrence to his wife and explained that he had apologized to the son for the hasty blow, but without avail; the young man not only rejected his overtures, but refused to withdraw his terrible threat. Nevertheless, there was no open rupture of relations: John continued living with the family, and things went on very much as before.
@@ -52,7 +52,7 @@ May senior did not return. Later that evening the nearest neighbors were aroused
 On Wednesday all was changed. From the town of Nolan, eight miles away, came a story which put a quite different light on the matter. Nolan consisted of a school house, a blacksmith's shop, a "store" and a half-dozen dwellings. The store was kept by one Henry Odell, a cousin of the elder May. On the afternoon of the Sunday of May's disappearance Mr. Odell and four of his neighbors, men of credibility, were sitting in the store smoking and talking. It was a warm day; and both the front and the back door were open. At about three o'clock Charles May, who was well known to three of them, entered at the front door and passed out at the rear. He was without hat or coat. He did not look at them, nor return their greeting, a circumstance which did not surprise, for he was evidently seriously hurt. Above the left eyebrow was a wound—a deep gash from which the blood flowed, covering the whole left side of the face and neck and saturating his light-gray shirt. Oddly enough, the thought uppermost in the minds of all was that he had been fighting and was going to the brook directly at the back of the store, to wash himself.
 
 ===Chinese===
-星期三，一切发生了转变。来自八英里外诺兰镇（Nolan）的消息给这件事带来了截然不同的解释。诺兰镇有一所校舍、一家铁匠铺、一间"店铺"和半打住宅。店铺由亨利·奥德尔（Henry Odell）经营，他是老梅的表亲。梅失踪的那个星期天下午，奥德尔先生和四位信誉良好的邻居坐在店里抽烟聊天。天气很热，前后门都敞开着。大约三点钟，查尔斯·梅——他们中有三人认识他——从前门进来，从后门出去。他没戴帽子也没穿外套。他没有看他们，也没有回礼，这并不令人意外，因为他显然受了重伤。他的左眉上方有一道伤口——一道深深的裂口，鲜血直流，覆盖了整个左侧脸庞和脖颈，浸透了他那件浅灰色的衬衫。奇怪的是，所有人脑海中浮现的第一个念头是他刚才打了架，要去店铺后面的小溪洗一洗。
+星期三，一切发生了转变。来自八英里外诺兰镇（Nolan）的消息给这件事带来了截然不同的解释。诺兰镇有一所校舍、一家铁匠铺、一间“店铺”和半打住宅。店铺由亨利·奥德尔（Henry Odell）经营，他是老梅的表亲。梅失踪的那个星期天下午，奥德尔先生和四位信誉良好的邻居坐在店里抽烟聊天。天气很热，前后门都敞开着。大约三点钟，查尔斯·梅——他们中有三人认识他——从前门进来，从后门出去。他没戴帽子也没穿外套。他没有看他们，也没有回礼，这并不令人意外，因为他显然受了重伤。他的左眉上方有一道伤口——一道深深的裂口，鲜血直流，覆盖了整个左侧脸庞和脖颈，浸透了他那件浅灰色的衬衫。奇怪的是，所有人脑海中浮现的第一个念头是他刚才打了架，要去店铺后面的小溪洗一洗。
 
 ===Original===
 Perhaps there was a feeling of delicacy—a backwoods etiquette which restrained them from following him to offer assistance; the court records, from which, mainly, this narrative is drawn, are silent as to anything but the fact. They waited for him to return, but he did not return.
@@ -76,7 +76,7 @@ One of the strangest circumstances of this strange case is the formal indictment
 John May was acquitted, immediately left the country, and has never been heard of from that day. Shortly afterward his mother and sisters removed to St. Louis. The farm having passed into the possession of a man who owns the land adjoining, and has a dwelling of his own, the May house has ever since been vacant, and has the somber reputation of being haunted.
 
 ===Chinese===
-约翰·梅被判无罪，立即离开了这个国家，从此杳无音信。不久之后，他的母亲和姐妹们搬到了圣路易斯（St. Louis）。农场转入了一个拥有相邻土地并自有住宅的人手中，梅家的房子自此一直空着，有着闹鬼的阴森名声。
+约翰·梅被判无罪，立即离开了那一带地方，从此杳无音信。不久之后，他的母亲和姐妹们搬到了圣路易斯（St. Louis）。农场转入了一个拥有相邻土地并自有住宅的人手中，梅家的房子自此一直空着，有着闹鬼的阴森名声。
 
 ===Original===
 One day after the May family had left the country, some boys, playing in the woods along May Creek, found concealed under a mass of dead leaves, but partly exposed by the rooting of hogs, a spade, nearly new and bright, except for a spot on one edge, which was rusted and stained with blood. The implement had the initials C. M. cut into the handle.

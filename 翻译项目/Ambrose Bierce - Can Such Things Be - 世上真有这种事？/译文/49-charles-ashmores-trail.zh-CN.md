@@ -1,4 +1,4 @@
-## Charles Ashmore's Trail / 查尔斯·阿什莫尔的足迹
+### Charles Ashmore's Trail / 查尔斯·阿什莫尔的足迹
 
 ===Original===
 The family of Christian Ashmore consisted of his wife, his mother, two grown daughters, and a son of sixteen years. They lived in Troy, New York, were well-to-do, respectable persons, and had many friends, some of whom, reading these lines, will doubtless learn for the first time the extraordinary fate of the young man. From Troy the Ashmores moved in 1871 or 1872 to Richmond, Indiana, and a year or two later to the vicinity of Quincy, Illinois, where Mr. Ashmore bought a farm and lived on it. At some little distance from the farmhouse was a spring with a constant flow of clear, cold water, whence the family derived its supply for domestic use at all seasons.
@@ -16,13 +16,13 @@ On the evening of the 9th of November in 1878, at about nine o'clock, young Char
 "What is the matter, father?" the girl asked.
 
 ===Chinese===
-"怎么了，爸爸？"女孩问。
+“怎么了，爸爸？”女孩问。
 
 ===Original===
 This was the matter: the trail of the young man had abruptly ended, and all beyond was smooth, unbroken snow. The last footprints were as conspicuous as any in the line; the very nail-marks were distinctly visible. Mr. Ashmore looked upward, shading his eyes with his hat held between them and the lantern. The stars were shining; there was not a cloud in the sky; he was denied the explanation which had suggested itself, doubtful as it would have been—a new snowfall with a limit so plainly defined. Taking a wide circuit round the ultimate tracks, so as to leave them undisturbed for further examination, the man proceeded to the spring, the girl following, weak and terrified. Neither had spoken a word of what both had observed. The spring was covered with ice, hours old.
 
 ===Chinese===
-情况是这样的：年轻人的足迹突然中断了，再往前是一片平整、未被踩踏的雪地。最后几个脚印与队伍中的任何一个同样清晰；连钉痕都清清楚楚。阿什莫尔先生抬起头，用帽子遮住灯光以便看清前方。星光闪烁，天空万里无云；他无法接受那个自己推想出的解释——尽管那也值得怀疑——一场新雪，边界却如此分明。他绕开最后几个脚印画了一个大弧，以便保存它们供进一步检查，然后朝泉眼走去，女孩紧随其后，虚弱而惊恐。两人都一言未发，尽管他们都看到了同样的事情。泉眼已经结了冰，结了好几个小时了。
+情况是这样的：年轻人的足迹突然中断了，再往前是一片平整、未被踩踏的雪地。最后几个脚印与这行足迹中的任何一个同样清晰；连钉痕都清清楚楚。阿什莫尔先生抬起头，用帽子遮住灯光以便看清前方。星光闪烁，天空万里无云；他无法接受那个自己推想出的解释——尽管那也值得怀疑——一场新雪，边界却如此分明。他绕开最后几个脚印画了一个大弧，以便保存它们供进一步检查，然后朝泉眼走去，女孩紧随其后，虚弱而惊恐。两人都一言未发，尽管他们都看到了同样的事情。泉眼已经结了冰，结了好几个小时了。
 
 ===Original===
 Returning to the house they noted the appearance of the snow on both sides of the trail its entire length. No tracks led away from it.

@@ -160,7 +160,7 @@ As he spoke, the maiden, clad in glittering garments, met him in the path with a
 “I am come again,” she said, “to dwell with thee if thou wilt now have me, for none else will. Thou mayest have learned wisdom, and art willing to take me as I am, nor care to know.”
 
 ===Chinese===
-“我又来了，”她说，“若你现在愿意接纳我，便与你同住，因为无人再会要你。你或许已学会了智慧，愿意接受我本来的样子，并且不追问来历。”
+“我又来了，”她说，“若你现在愿意接纳我，便与你同住，因为别人都不会接纳我。你或许已学会了智慧，愿意接受我本来的样子，并且不追问来历。”
 
 ===Original===
 Haïta threw himself at her feet. “Beautiful being,” he cried, “if thou wilt but deign to accept all the devotion of my heart and soul—after Hastur be served—it is thine forever. But, alas! thou art capricious and wayward. Before tomorrow’s sun I may lose thee again. Promise, I beseech thee, that however in my ignorance I may offend, thou wilt forgive and remain always with me.”

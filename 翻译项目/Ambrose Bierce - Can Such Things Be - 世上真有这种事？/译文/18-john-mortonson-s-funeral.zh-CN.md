@@ -4,7 +4,7 @@
 John Mortonson was dead: his lines in "the tragedy 'Man'" had all been spoken and he had left the stage.
 
 ===Chinese===
-约翰·莫顿森（John Mortonson）死了：他在"人生这出悲剧"中的所有台词都已念完，他已经离开了舞台。
+约翰·莫顿森（John Mortonson）死了：他在“人生这出悲剧”中的所有台词都已念完，他已经离开了舞台。
 
 ===Original===
 The body rested in a fine mahogany coffin fitted with a plate of glass. All arrangements for the funeral had been so well attended to that had the deceased known he would doubtless have approved. The face, as it showed under the glass, was not disagreeable to look upon: it bore a faint smile, and as the death had been painless, had not been distorted beyond the repairing power of the undertaker. At two o'clock of the afternoon the friends were to assemble to pay their last tribute of respect to one who had no further need of friends and respect. The surviving members of the family came severally every few minutes to the casket and wept above the placid features beneath the glass. This did them no good; it did no good to John Mortonson; but in the presence of death reason and philosophy are silent.

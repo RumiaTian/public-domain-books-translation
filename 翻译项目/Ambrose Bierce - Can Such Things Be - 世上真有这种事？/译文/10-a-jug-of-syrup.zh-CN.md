@@ -4,19 +4,19 @@
 This narrative begins with the death of its hero. Silas Deemer died on the 16th day of July, 1863, and two days later his remains were buried. As he had been personally known to every man, woman and well-grown child in the village, the funeral, as the local newspaper phrased it, "was largely attended." In accordance with a custom of the time and place, the coffin was opened at the graveside and the entire assembly of friends and neighbors filed past, taking a last look at the face of the dead. And then, before the eyes of all, Silas Deemer was put into the ground. Some of the eyes were a trifle dim, but in a general way it may be said that at that interment there was lack of neither observance nor observation; Silas was indubitably dead, and none could have pointed out any ritual delinquency that would have justified him in coming back from the grave. Yet if human testimony is good for anything (and certainly it once put an end to witchcraft in and about Salem) he came back.
 
 ===Chinese===
-这篇故事从主人公的死亡讲起。塞拉斯·迪默（Silas Deemer）于1863年7月16日去世，两天后下葬。由于村里男女老少——连那些已经长成半大的孩子——都认得他，葬礼用当地报纸的话说，"参加者甚众"。按照当时当地的习俗，棺材在墓地旁打开，亲朋邻里依次走过，最后看一眼死者面容。然后，在众目睽睽之下，塞拉斯·迪默被埋入土中。有些眼睛略带湿润，但大体而言，那场葬礼既不缺礼数，也不缺注视；塞拉斯无疑是死了，没有任何仪式上的疏漏可以成为他重返人间的理由。然而，如果人类证词还有什么价值的话（它确实曾一度终结了塞勒姆及其周边的巫术），他确实回来了。
+这篇故事从主人公的死亡讲起。塞拉斯·迪默（Silas Deemer）于1863年7月16日去世，两天后下葬。由于村里男女老少——连那些已经长成半大的孩子——都认得他，葬礼用当地报纸的话说，“参加者甚众”。按照当时当地的习俗，棺材在墓地旁打开，亲朋邻里依次走过，最后看一眼死者面容。然后，在众目睽睽之下，塞拉斯·迪默被埋入土中。有些眼睛略带湿润，但大体而言，那场葬礼既不缺礼数，也不缺注视；塞拉斯无疑是死了，没有任何仪式上的疏漏可以成为他重返人间的理由。然而，如果人类证词还有什么价值的话（它确实曾一度终结了塞勒姆及其周边的巫术），他确实回来了。
 
 ===Original===
 I forgot to state that the death and burial of Silas Deemer occurred in the little village of Hillbrook, where he had lived for thirty-one years. He had been what is known in some parts of the Union (which is admittedly a free country) as a "merchant"; that is to say, he kept a retail shop for the sale of such things as are commonly sold in shops of that character. His honesty had never been questioned, so far as is known, and he was held in high esteem by all. The only thing that could be urged against him by the most censorious was a too close attention to business. It was not urged against him, though many another, who manifested it in no greater degree, was less leniently judged. The business to which Silas was devoted was mostly his own—that, possibly, may have made a difference.
 
 ===Chinese===
-我忘了说明，塞拉斯·迪默的死亡和安葬发生在希尔布鲁克（Hillbrook）小村，他在那里住了三十一年。他曾是某些联邦地区（诚然是个自由之邦）所谓的"商人"；也就是说，他经营一家零售店铺，售卖此类店铺常见的商品。据我们所知，从未有人质疑过他的诚实，所有人都对他十分敬重。即便最挑剔的人，能指责他的也不过是过于专注生意罢了。这一点从未被拿来攻击他，尽管不少表现出同样程度专注的人，受到的评判要严苛得多。塞拉斯所专注的生意大体是他自己的——这，或许就是差别所在。
+我忘了说明，塞拉斯·迪默的死亡和安葬发生在希尔布鲁克（Hillbrook）小村，他在那里住了三十一年。他曾是某些联邦地区（诚然是个自由之邦）所谓的“商人”；也就是说，他经营一家零售店铺，售卖此类店铺常见的商品。据我们所知，从未有人质疑过他的诚实，所有人都对他十分敬重。即便最挑剔的人，能指责他的也不过是过于专注生意罢了。这一点从未被拿来攻击他，尽管不少表现出同样程度专注的人，受到的评判要严苛得多。塞拉斯所专注的生意大体是他自己的——这，或许就是差别所在。
 
 ===Original===
 At the time of Deemer's death nobody could recollect a single day, Sundays excepted, that he had not passed in his "store," since he had opened it more than a quarter-century before. His health having been perfect during all that time, he had been unable to discern any validity in whatever may or might have been urged to lure him astray from his counter and it is related that once when he was summoned to the county seat as a witness in an important law case and did not attend, the lawyer who had the hardihood to move that he be "admonished" was solemnly informed that the Court regarded the proposal with "surprise." Judicial surprise being an emotion that attorneys are not commonly ambitious to arouse, the motion was hastily withdrawn and an agreement with the other side effected as to what Mr. Deemer would have said if he had been there—the other side pushing its advantage to the extreme and making the supposititious testimony distinctly damaging to the interests of its proponents. In brief, it was the general feeling in all that region that Silas Deemer was the one immobile verity of Hillbrook, and that his translation in space would precipitate some dismal public ill or strenuous calamity.
 
 ===Chinese===
-迪默去世时，没有人能想起他有哪一天——除了星期日——不是在"店铺"里度过的，而他开这家店已有四分之一个世纪了。由于这期间他的身体一直很好，他从未看出任何引诱他离开柜台的理由有什么道理。据说有一次，他被传唤到县城担任一起重要法律案件的证人却未出庭，那个胆敢动议对他"予以训诫"的律师被告知，法庭对这一提议感到"惊讶"。司法惊讶可不是律师们通常乐意激起的情绪，于是动议匆匆撤回，转而与对方达成协议，商定迪默先生若在场会说些什么——对方趁机大做文章，将假设证词说得对己方极为不利。总之，整个地区普遍的感觉是，塞拉斯·迪默是希尔布鲁克唯一不动如山的实在之物，而他一旦位移，必将引发某种凄惨的公共灾祸或剧烈的变故。
+迪默去世时，没有人能想起他有哪一天——除了星期日——不是在“店铺”里度过的，而他开这家店已有四分之一个世纪了。由于这期间他的身体一直很好，他从未看出任何引诱他离开柜台的理由有什么道理。据说有一次，他被传唤到县城担任一起重要法律案件的证人却未出庭，那个胆敢动议对他“予以训诫”的律师被告知，法庭对这一提议感到“惊讶”。司法惊讶可不是律师们通常乐意激起的情绪，于是动议匆匆撤回，转而与对方达成协议，商定迪默先生若在场会说些什么——对方趁机大做文章，使这份假设证词明显不利于提议一方的利益。总之，整个地区普遍的感觉是，塞拉斯·迪默是希尔布鲁克唯一不动如山的实在之物，而他一旦位移，必将引发某种凄惨的公共灾祸或剧烈的变故。
 
 ===Original===
 Mrs. Deemer and two grown daughters occupied the upper rooms of the building, but Silas had never been known to sleep elsewhere than on a cot behind the counter of the store. And there, quite by accident, he was found one night, dying, and passed away just before the time for taking down the shutters. Though speechless, he appeared conscious, and it was thought by those who knew him best that if the end had unfortunately been delayed beyond the usual hour for opening the store the effect upon him would have been deplorable.
@@ -28,7 +28,7 @@ Mrs. Deemer and two grown daughters occupied the upper rooms of the building, bu
 Such had been Silas Deemer—such the fixity and invariety of his life and habit, that the village humorist (who had once attended college) was moved to bestow upon him the sobriquet of "Old Ibidem," and, in the first issue of the local newspaper after the death, to explain without offence that Silas had taken "a day off." It was more than a day, but from the record it appears that well within a month Mr. Deemer made it plain that he had not the leisure to be dead.
 
 ===Chinese===
-塞拉斯·迪默就是这样一个人——他的生活和习惯如此固定、如此一成不变，以至于村里的幽默家（曾上过大学）灵感一动，送了他一个绰号"老同处"（Old Ibidem），并在死后第一期本地报纸上不带冒犯地解释说，塞拉斯"歇了一天"。这一天确实歇得久了点，但从记录来看，不出一个月，迪默先生就用行动表明他根本没有闲暇去死。
+塞拉斯·迪默就是这样一个人——他的生活和习惯如此固定、如此一成不变，以至于村里的幽默家（曾上过大学）灵感一动，送了他一个绰号“老同处”（Old Ibidem），并在死后第一期本地报纸上不带冒犯地解释说，塞拉斯“歇了一天”。这一天确实歇得久了点，但从记录来看，不出一个月，迪默先生就用行动表明他根本没有闲暇去死。
 
 ===Original===
 One of Hillbrook's most respected citizens was Alvan Creede, a banker. He lived in the finest house in town, kept a carriage and was a most estimable man variously. He knew something of the advantages of travel, too, having been frequently in Boston, and once, it was thought, in New York, though he modestly disclaimed that glittering distinction. The matter is mentioned here merely as a contribution to an understanding of Mr. Creede's worth, for either way it is creditable to him—to his intelligence if he had put himself, even temporarily, into contact with metropolitan culture; to his candor if he had not.
@@ -49,10 +49,10 @@ One pleasant summer evening at about the hour of ten Mr. Creede, entering at his
 "There, there, Alvan, please don't swear again," said the lady, interrupting. Hillbrook, by the way, is not the only place in Christendom where a vestigial polytheism forbids the taking in vain of the Evil One's name.
 
 ===Chinese===
-"哎呀！——那该死的，"他说，"罐子跑哪儿去了？"
-"什么罐子，阿尔文？"他妻子问道，语气并不十分关切。
-"一罐枫糖浆——我从店里带回来的，搁在这儿好腾手开门。那该死的——"
-"好了好了，阿尔文，别再说脏话了，"女士打断道。顺便一提，希尔布鲁克可不是基督教世界里唯一一处残留着多神教禁忌、不许人亵渎魔鬼名讳的地方。
+“哎呀！——那该死的，”他说，“罐子跑哪儿去了？”
+“什么罐子，阿尔文？”他妻子问道，语气并不十分关切。
+“一罐枫糖浆——我从店里带回来的，搁在这儿好腾手开门。那该死的——”
+“好了好了，阿尔文，别再说脏话了，”女士打断道。顺便一提，希尔布鲁克可不是基督教世界里唯一一处残留着多神教禁忌、不许人亵渎魔鬼名讳的地方。
 
 ===Original===
 The jug of maple syrup which the easy ways of village life had permitted Hillbrook's foremost citizen to carry home from the store was not there.
@@ -66,8 +66,8 @@ The jug of maple syrup which the easy ways of village life had permitted Hillbro
 The sentence remains to this day unfinished. Mr. Creede staggered into the house, entered the parlor and dropped into an armchair, trembling in every limb. He had suddenly remembered that Silas Deemer was three weeks dead.
 
 ===Chinese===
-"你确定吗，阿尔文？"
-"亲爱的，你以为一个人拿着个罐子会不知道吗？我路过迪默的店时买了那罐糖浆。迪默亲自舀的，把罐子借给我，然后我——"
+“你确定吗，阿尔文？”
+“亲爱的，你以为一个人拿着个罐子会不知道吗？我路过迪默的店时买了那罐糖浆。迪默亲自舀的，把罐子借给我，然后我——”
 这句话至今没有说完。克里德先生踉跄着走进屋子，进了客厅，跌坐在扶手椅上，浑身发抖。他忽然想起塞拉斯·迪默已经死了三个星期了。
 
 ===Original===
@@ -77,14 +77,14 @@ Mr. Creede's ailment having no obvious relation to the interests of the better l
 
 ===Chinese===
 克里德太太站在丈夫身旁，又惊又忧地看着他。
-"看在上帝份上，"她说，"你怎么了？"
+“看在上帝份上，”她说，“你怎么了？”
 克里德先生的毛病显然与彼岸的利益无甚关联，他似乎不觉得有必要在这种要求下加以解释；他什么也没说——只是呆望着。漫长的沉默中，只有钟声有节奏地滴答作响，比平时似乎慢了一些，仿佛在客气地给他们多一点时间恢复理智。
 
 ===Original===
 "Jane, I have gone mad—that is it." He spoke thickly and hurriedly. "You should have told me; you must have observed my symptoms before they became so pronounced that I have observed them myself. I thought I was passing Deemer's store; it was open and lit up—that is what I thought; of course it is never open now. Silas Deemer stood at his desk behind the counter. My God, Jane, I saw him as distinctly as I see you. Remembering that you had said you wanted some maple syrup, I went in and bought some—that is all—I bought two quarts of maple syrup from Silas Deemer, who is dead and underground, but nevertheless drew that syrup from a cask and handed it to me in a jug. He talked with me, too, rather gravely, I remember, even more so than was his way, but not a word of what he said can I now recall. But I saw him—good Lord, I saw and talked with him—and he is dead! So I thought, but I'm mad, Jane, I'm as crazy as a beetle; and you have kept it from me."
 
 ===Chinese===
-"简，我疯了——就是这样。"他说话含糊而急促。"你本该告诉我的；在症状明显到连我自己都发觉之前，你一定早就注意到了。我以为我在经过迪默的店；它开着灯，亮着——我是这么想的；当然它现在早不开了。塞拉斯·迪默站在柜台后面的写字台后面。天哪，简，我看见他了，清清楚楚，就像看见你一样。想起你说想要些枫糖浆，我就走进去买了——就这些——我从塞拉斯·迪默那儿买了两夸脱枫糖浆，他已经死了、入土了，可他还是从桶里舀出糖浆，用罐子递给我。他还跟我聊了几句，我记得，语气相当严肃，比平时更甚，但他具体说了什么我现在一句也想不起来了。但我看见他了——老天，我看见他了，还跟他说话了——而他已经死了！我也这么想，可我疯了，简，我像甲虫一样疯了；你一直瞒着我。"
+“简，我疯了——就是这样。”他说话含糊而急促。“你本该告诉我的；在症状明显到连我自己都发觉之前，你一定早就注意到了。我以为我在经过迪默的店；它开着灯，亮着——我是这么想的；当然它现在早不开了。塞拉斯·迪默站在柜台后面的写字台旁。天哪，简，我看见他了，清清楚楚，就像看见你一样。想起你说想要些枫糖浆，我就走进去买了——就这些——我从塞拉斯·迪默那儿买了两夸脱枫糖浆，他已经死了、入土了，可他还是从桶里舀出糖浆，用罐子递给我。他还跟我聊了几句，我记得，语气相当严肃，比平时更甚，但他具体说了什么我现在一句也想不起来了。但我看见他了——老天，我看见他了，还跟他说话了——而他已经死了！我也这么想，可我疯了，简，我像甲虫一样疯了；你一直瞒着我。”
 
 ===Original===
 This monologue gave the woman time to collect what faculties she had.
@@ -92,7 +92,7 @@ This monologue gave the woman time to collect what faculties she had.
 
 ===Chinese===
 这番独白给了这位女士时间来收拢她残存的几分镇定。
-"阿尔文，"她说，"你没有任何发疯的迹象，相信我。这无疑是一次幻觉——还能是什么呢？那也太可怕了！但你没有疯；你在银行工作太辛苦了。今晚你本不该去参加董事会的；谁都能看出你病了；我就知道会出事的。"
+“阿尔文，”她说，“你没有任何发疯的迹象，相信我。这无疑是一次幻觉——还能是什么呢？那也太可怕了！但你没有疯；你在银行工作太辛苦了。今晚你本不该去参加董事会的；谁都能看出你病了；我就知道会出事的。”
 
 ===Original===
 It may have seemed to him that the prophecy had lagged a bit, awaiting the event, but he said nothing of that, being concerned with his own condition. He was calm now, and could think coherently.
@@ -104,13 +104,13 @@ It may have seemed to him that the prophecy had lagged a bit, awaiting the event
 "Doubtless the phenomenon was subjective," he said, with a somewhat ludicrous transition to the slang of science. "Granting the possibility of spiritual apparition and even materialization, yet the apparition and materialization of a half-gallon brown clay jug—a piece of coarse, heavy pottery evolved from nothing—that is hardly thinkable."
 
 ===Chinese===
-"毫无疑问，这现象是主观的，"他说，笨拙地切换到了科学俚语。"即便承认幽灵显现乃至物质化的可能性，但一个半加仑棕色陶罐的显现和物质化——一件粗糙笨重的陶器凭空而生——这几乎无法想象。"
+“毫无疑问，这现象是主观的，”他说，笨拙地切换到了科学俚语。“即便承认幽灵显现乃至物质化的可能性，但一个半加仑棕色陶罐的显现和物质化——一件粗糙笨重的陶器凭空而生——这几乎无法想象。”
 
 ===Original===
 As he finished speaking, a child ran into the room—his little daughter. She was clad in a bedgown. Hastening to her father she threw her arms about his neck, saying: "You naughty papa, you forgot to come in and kiss me. We heard you open the gate and got up and looked out. And, papa dear, Eddy says mayn't he have the little jug when it is empty?"
 
 ===Chinese===
-他话音刚落，一个孩子跑进了房间——是他的小女儿。她穿着睡袍。她急忙扑向父亲，搂住他的脖子说："你这个坏爸爸，忘了进来亲亲我。我们听见你开大门的声音，就起来往外看了。还有，亲爱的爸爸，埃迪说罐子空了以后能不能给他那个小罐子？"
+他话音刚落，一个孩子跑进了房间——是他的小女儿。她穿着睡袍。她急忙扑向父亲，搂住他的脖子说：“你这个坏爸爸，忘了进来亲亲我。我们听见你开大门的声音，就起来往外看了。还有，亲爱的爸爸，埃迪说罐子空了以后能不能给他那个小罐子？”
 
 ===Original===
 As the full import of that revelation imparted itself to Alvan Creede's understanding he visibly shuddered. For the child could not have heard a word of the conversation.
@@ -122,7 +122,7 @@ As the full import of that revelation imparted itself to Alvan Creede's understa
 The estate of Silas Deemer being in the hands of an administrator who had thought it best to dispose of the "business" the store had been closed ever since the owner's death, the goods having been removed by another "merchant" who had purchased them en bloc. The rooms above were vacant as well, for the widow and daughters had gone to another town.
 
 ===Chinese===
-塞拉斯·迪默的遗产由一位管理人执掌，他认为最好处理掉这桩"生意"，于是店铺自店主去世后就关了门，货物被另一位"商人"整批买走。楼上的房间也空了，因为遗孀和女儿们已迁往另一个城镇。
+塞拉斯·迪默的遗产由一位管理人执掌，他认为最好处理掉这桩“生意”，于是店铺自店主去世后就关了门，货物被另一位“商人”整批买走。楼上的房间也空了，因为遗孀和女儿们已迁往另一个城镇。
 
 ===Original===
 On the evening immediately after Alvan Creede's adventure (which had somehow "got out") a crowd of men, women and children thronged the sidewalk opposite the store. That the place was haunted by the spirit of the late Silas Deemer was now well known to every resident of Hillbrook, though many affected disbelief. Of these the hardiest, and in a general way the youngest, threw stones against the front of the building, the only part accessible, but carefully missed the unshuttered windows. Incredulity had not grown to malice. A few venturesome souls crossed the street and rattled the door in its frame; struck matches and held them near the window; attempted to view the black interior. Some of the spectators invited attention to their wit by shouting and groaning and challenging the ghost to a footrace.
@@ -164,7 +164,7 @@ To the only spectator remaining on the other side of the street—Alvan Creede, 
 In the early morning a curious crowd had gathered about "Deemer's." It was composed partly of those who had run away the night before, but now had the courage of sunshine, partly of honest folk going to their daily toil. The door of the store stood open; the place was vacant, but on the walls, the floor, the furniture, were shreds of clothing and tangles of hair. Hillbrook militant had managed somehow to pull itself out and had gone home to medicine its injuries and swear that it had been all night in bed. On the dusty desk, behind the counter, was the sales-book. The entries in it, in Deemer's handwriting, had ceased on the 16th day of July, the last of his life. There was no record of a later sale to Alvan Creede.
 
 ===Chinese===
-清晨时分，一群好奇的人聚集在"迪默的店"周围。其中一部分是前一晚逃走的人，如今在阳光下恢复了勇气，另一部分是老实本分、照常劳作的乡亲。店铺的门敞开着；里面空无一人，但墙壁上、地板上、家具上到处是撕碎的衣片和散乱的头发。希尔布鲁克的好战之士们总算设法把自己拔了出来，回家疗伤并发誓说自己整夜都睡在床上。柜台后面那张积满灰尘的桌子上放着售货簿。上面用迪默笔迹所做的记录止于7月16日——他生命的最后一天。没有后来卖给阿尔文·克里德的任何记录。
+清晨时分，一群好奇的人聚集在“迪默的店”周围。其中一部分是前一晚逃走的人，如今在阳光下恢复了勇气，另一部分是老实本分、照常劳作的乡亲。店铺的门敞开着；里面空无一人，但墙壁上、地板上、家具上到处是撕碎的衣片和散乱的头发。希尔布鲁克的好战之士们总算设法把自己拔了出来，回家疗伤并发誓说自己整夜都睡在床上。柜台后面那张积满灰尘的桌子上放着售货簿。上面用迪默笔迹所做的记录止于7月16日——他生命的最后一天。没有后来卖给阿尔文·克里德的任何记录。
 
 ===Original===
 That is the entire story—except that men's passions having subsided and reason having resumed its immemorial sway, it was confessed in Hillbrook that, considering the harmless and honorable character of his first commercial transaction under the new conditions, Silas Deemer, deceased, might properly have been suffered to resume business at the old stand without mobbing. In that judgment the local historian from whose unpublished work these facts are compiled had the thoughtfulness to signify his concurrence.

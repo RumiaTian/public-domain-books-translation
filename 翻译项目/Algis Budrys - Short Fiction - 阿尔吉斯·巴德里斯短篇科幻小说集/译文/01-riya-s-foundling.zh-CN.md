@@ -70,9 +70,9 @@ But﻿—and here Riya felt the shame pierce more strongly than ever﻿—they h
 She was not the first﻿—but that was meaningless. That other female people had been ugly or old, that the same unforgotten force that urged her up the mountain path had brought others here before her, meant only that she was incapable of accepting the verdict of the years that had thinned her pelt, dimmed her eyes, and broken the smooth rhythm of her gait.
 
 ===Chinese===
-岁月悠悠，人族的数目日渐增多；当满周岁的幼兽在冬牧地上渐渐长足膘时，这种稳步增长的压力便显露出来。每到冬末缓缓北移之时，总有些人族脱离大群，跑到灰山之外去游荡——那道灰山标出老领地的西界。这些流浪者多半最为任性倔强，因此被老牧地上更安分的族人看成半是弃民。
-可是——在这里，里娅感到羞耻刺得比以往任何时候都更深——他们偶尔也有他们的用处。她一心沉在羞耻里，不由自主地把头低了下去，生怕有哪个族人正讥诮地朝上盯着她，盯着她这一团蓬乱的棕色毛丘，正吃力地往小径上挪。
-她不是第一个——可这毫无意义。别的母族人从前也丑过、老过；那股同样难以忘怀的力量，也曾在她之前把她们引到这儿来。这一切只说明，她无法接受岁月作出的判决——那判决稀疏了她的皮毛，昏花了她的双眼，毁了她步态里原本流畅的节律。
+岁月悠悠，人族的数目日渐增多；当满周岁的幼兽在冬牧地上渐渐长足膘时，这种稳步增长的压力便显露出来。每到冬末缓缓北移之时，总有些人族脱离大群，跑到灰山之外去游荡——那道灰山标出老领地的西界。这些流浪者多半最为任性倔强，因此被老牧地上更安分的人族看成半是弃民。
+可是——在这里，里娅感到羞耻刺得比以往任何时候都更深——他们偶尔也有他们的用处。她一心沉在羞耻里，不由自主地把头低了下去，生怕有哪个人族正讥诮地朝上盯着她，盯着她这一团蓬乱的棕色毛丘，正吃力地往小径上挪。
+她不是第一个——可这毫无意义。别的人族母兽从前也丑过、老过；那股同样难以忘怀的力量，也曾在她之前把她们引到这儿来。这一切只说明，她无法接受岁月作出的判决——那判决稀疏了她的皮毛，昏花了她的双眼，毁了她步态里原本流畅的节律。
 
 ===Original===
 In short, it meant that Riya Sair, granddam times over, spurned by every male on the old range, was willing to cross the gray mountains and risk death from the resentful wild dams for the thin hope that there was a male among the wildlings who would sire her calf.
@@ -278,7 +278,7 @@ With the same unconcern, she nudged Phildee into the center of the group of peop
 ===Chinese===
 菲尔迪走在她身旁下了小径，一只拳头攥着她腰侧的毛，两条短腿抡得像风车。
 他们到了平原，里娅径直朝人族最密集的地方走去，头颅傲然扬起。她停了一回，故意满不在乎地啃了一口草，随后立刻又恢复了步子。
-带着同一样的满不在乎，她把菲尔迪拱进人群中央，全不理会众族，开始教她的幼崽进食。
+带着同一样的满不在乎，她把菲尔迪拱进人族群中，全不理会众族，开始教她的幼崽进食。
 
 ===Original===
 Eat. (Picture of Phildee/calf on all fours, cropping the plains grass.)
