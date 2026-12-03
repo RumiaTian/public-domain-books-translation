@@ -38,7 +38,7 @@ But there’s not a copper cent in it for us!
 ===Chinese===
 
 是啊，夏日姑娘正在海滩上调情，
-跟某个「他」。
+跟某个“他”。
 乡下的愣小子正爬上树枝
 去摘桃子；
 

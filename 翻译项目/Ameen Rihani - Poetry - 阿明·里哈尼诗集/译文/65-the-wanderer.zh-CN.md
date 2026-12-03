@@ -126,7 +126,7 @@ Of Beauty weeping where He once hath trod.
 
 我听见牧人的笛响，
 
-在我黎巴嫩的笃薂香（terebinth）与松树下方。
+在我黎巴嫩的笃薂香树（terebinth）与松树下方。
 
 这里虽听不见劳作的声息，
 

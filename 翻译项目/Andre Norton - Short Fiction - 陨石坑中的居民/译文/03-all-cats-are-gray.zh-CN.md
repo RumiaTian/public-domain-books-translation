@@ -100,7 +100,7 @@ He leaped from the bed and escorted something to the door, remaining a careful d
 Bat went straight on down the corridor, as intent as a hound on the warmest of scents. Steena strolled behind him, holding her pace to the unhurried gait of an explorer. What sped before them both was invisible to her but Bat was never baffled by it.
 
 ===Chinese===
-斯蒂娜摸索着伸出手，抓起手边最近的一只瓶子。她拔瓶塞的时候，眼睛盯着镜中的床。一只缀宝石的手镯从宝堆里升起，升到半空，叮叮咚咚奏起海妖的歌。仿佛有一只闲着的手在拨弄。……巴特几近无声地啐了一口。但他没有退。巴特还没打定主意。
+斯蒂娜摸索着伸出手，抓起手边最近的一只瓶子。她拔瓶塞的时候，眼睛盯着镜中的床。一只缀宝石的手镯从宝堆里升起，升到半空，叮叮咚咚奏起海妖的歌。仿佛有一只闲着的手在拨弄……巴特几近无声地啐了一口。但他没有退。巴特还没打定主意。
 
 她放下瓶子。接着她做了一件这些年来她听过他们说话的男人里恐怕没几个做得到的事。她不慌不忙、不动声色地在屋里绕起圈子来。虽然走近了床边，她却没碰那些珠宝。她没法逼自己做到那一步。她足足演了五分钟的天真与淡漠。然后，是巴特一锤定音。
 
@@ -160,7 +160,7 @@ Steena made a warning motion with her left hand. “*Wait!*”
 
 「站在原地别动！」她警告道。「回来，巴特，把它引回来！」
 
-巴特发出最后一声撕裂喉咙的狂怒尖啸，一拧身钻进她两靴之间脱了险。她拇指食指一压，朝那几件宇航连体服开火。那料子化作粉状的灰烬——只有零星几片还挂在烧焦的椅座上扑扇——仿佛有什么东西护着它们、没吃下爆能枪的力道。巴特嗖地笔直蹿上半空，一声尖叫震得他们耳朵发麻。
+巴特发出最后一声撕裂喉咙的狂怒尖啸，一拧身钻进她两靴之间脱了险。她拇指食指一压，朝那件宇航连体服开火。那料子化作粉状的灰烬——只有零星几片还挂在烧焦的椅座上扑扇——仿佛有什么东西护着它们、没吃下爆能枪的力道。巴特嗖地笔直蹿上半空，一声尖叫震得他们耳朵发麻。
 
 「什么……？」克利夫又开了腔。
 

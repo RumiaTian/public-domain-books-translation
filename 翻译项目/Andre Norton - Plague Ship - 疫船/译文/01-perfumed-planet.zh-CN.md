@@ -188,7 +188,7 @@ That question was answered almost as it flashed into Dane’s mind. But no Salar
 
 法什多安坐于位，随身物件一一铺排停当，戴恩不着痕迹地清点，确信议事人员已然到齐。按特拉斯特·卡姆的记录，七个氏族分治这片沿海疆土，此刻七位族长俱在——足见这场会议的分量，因为其中几个氏族，在盾徽和平的半径之外，眼下八成正打着凶狠的血仇。没错，七个都到了。可圈中还空着一张凳子，正与范·赖克隔圈相对。一张空凳——姗姗来迟者是谁？
 
-这个问题几乎在闪进戴恩脑海的同时就有了答案。进门的却不是哪位萨拉基小领主。即便辨出了来人外衣上那醒目徽记的含义，戴恩的自制仍把他钉在原地。商人——而且不止是商人，是公司的人！可为什么——又怎么来的？各大公司只猎大买卖——这颗星球是开放给自由商人的，也就是星航路上的独立户。论法论理，公司的人在此地没有半点立足资格。除非——在一张他竭力绷得与范同样无波的睑脸背后，戴恩思绪飞驰。特拉斯特·卡姆以自由商人身份竞得萨戈尔开发权时，这颗星球唯一可外销的产物还只有香水——在各家公司看来，不过桩不起眼的小生意。随后科罗斯宝石出土，在大人物眼里，萨戈尔的分量必定一飞冲天。巡逻队关于林博的报告一发回总部，他们多半就得了卡姆的死讯。各家公司在自家的情报与谍报网上从不吝啬。而特拉斯特·卡姆一死无嗣，他们便觑准时机，长驱而入。只可惜——戴恩咬紧了牙——如今他们连一丝机会的鬼影都没有了。依法而论，萨戈尔只有一位商人，那就是「太阳女王号」，杰利科船长手里有巡逻队签押的存档为凭。眼下这个星际太阳公司（Inter-Solar）的家伙唯一该做的，就是知趣告退，另觅地方偷猎去。
+这个问题几乎在闪进戴恩脑海的同时就有了答案。进门的却不是哪位萨拉基小领主。即便辨出了来人外衣上那醒目徽记的含义，戴恩的自制仍把他钉在原地。商人——而且不止是商人，是公司的人！可为什么——又怎么来的？各大公司只猎大买卖——这颗星球是开放给自由商人的，也就是星航路上的独立户。论法论理，公司的人在此地没有半点立足资格。除非——在一张他竭力绷得与范同样无波的脸孔背后，戴恩思绪飞驰。特拉斯特·卡姆以自由商人身份竞得萨戈尔开发权时，这颗星球唯一可外销的产物还只有香水——在各家公司看来，不过桩不起眼的小生意。随后科罗斯宝石出土，在大人物眼里，萨戈尔的分量必定一飞冲天。巡逻队关于林博的报告一发回总部，他们多半就得了卡姆的死讯。各家公司在自家的情报与谍报网上从不吝啬。而特拉斯特·卡姆一死无嗣，他们便觑准时机，长驱而入。只可惜——戴恩咬紧了牙——如今他们连一丝机会的鬼影都没有了。依法而论，萨戈尔只有一位商人，那就是「太阳女王号」，杰利科船长手里有巡逻队签押的存档为凭。眼下这个星际太阳公司（Inter-Solar）的家伙唯一该做的，就是知趣告退，另觅地方偷猎去。
 
 ===Original===
 But the I-S man appeared to be in no haste to follow that only possible course. He was seating himself with arrogant dignity on that unoccupied stool, and a younger man in I-S uniform was putting before him the same type of equipment Dane had produced for Van Rycke. The Cargo-master of the *Solar Queen* showed no surprise, if the Eysies’ appearance had been such to him.
@@ -226,7 +226,7 @@ It was Paft who broke in before Halfer’s spokesman could reply.
 A murmur approved that tart comment. “Until the shadow of the shield is not.” They had until noon. Van Rycke arose and Dane gathered up his chief’s possessions. With the same superiority to his surroundings he had shown upon entering, the Cargo-master left the enclosure, the Eysies following. But they were away from the clearing, out upon the road back to the *Queen* before the two from the Company caught up with them.
 
 ===Chinese===
-「女王号」的货管长没有答话。他隔着圆圈直勾勾盯住那公司的人。戴恩急切地等着。I-S 到底*究竟*打算怎么接这一招？
+「女王号」的货管长没有答话。他隔着圆圈直勾勾盯住那公司的人。戴恩急切地等着。I-S *究竟*打算怎么接这一招？
 
 可那家伙偏偏备好了现成的答词。「诸位氏族之父，此地确实有了两个声音，而依权利与惯例，本该只有一个。但此事可由我们两家自行裁断。请准许我们退出诸公眼前，私下相商。届时回到你们面前的那个声音，便是真声，从此再无分裂——」
 

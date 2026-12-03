@@ -256,7 +256,7 @@ But Van Rycke, his smile a brilliant stretch across his plump face, was nodding 
 “While I make one voyage to Sargol. You can spare me,” he dropped one of his big hands on Dane’s shoulder and gave the flesh beneath it a quick squeeze. “Seeing as how our juniors helped pull us out of this last mix-up we can trust them about an inch farther than we did before. Anyway—Cargo-master on a mail run is more or less a thumb-twiddling job at the best. And you can trust Thorson on stowage—that’s one thing he *does* know.” Which dubious ending left Dane wondering as to whether he had been complimented or warned. “I’ll be on board again before you know it—the Combine will ship me out to Trewsworld on your second trip across and I’ll join ship there. For once we won’t have to worry for awhile. Nothing can happen on a mail run.” He shook his head at the three youngest members of the crew. “You’re in for a very dull time—and it will serve you right. Give you a chance to learn your jobs so that when you come up for reassignment you can pick up some of those files you were just demoted. Now,” he started briskly for the door, “I’ll tranship to the Combine cruiser. I take it that you *don’t* want to meet the Video people?”
 
 ===Chinese===
-「每跑完一班结一次标准薪——按船上标准。」他挨个作答。「一等、二等、三等邮件全收——凡盖政府印信的一概收，而在那种地界，印信底下压着的没准*什么*都有！开工嘛，等你们一到谢克索、把守着邮路的那艘联合体侦察船替下来就开。」
+「每跑完一班结一次标准薪——按贸易法庭核定费率。」他挨个作答。「一等、二等、三等邮件全收——凡盖政府印信的一概收，而在那种地界，印信底下压着的没准*什么*都有！开工嘛，等你们一到谢克索、把守着邮路的那艘联合体侦察船替下来就开。」
 
 「而你这就去萨戈尔。」杰利科评了一句。
 

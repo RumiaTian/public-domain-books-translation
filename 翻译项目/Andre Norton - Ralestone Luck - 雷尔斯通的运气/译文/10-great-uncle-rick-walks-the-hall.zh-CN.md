@@ -362,7 +362,7 @@ But what Sam was, in the opinion of the swamper, Val never learned, for at that 
 
 “那是谁？”吉姆斯站起身，望着丽琪。
 
-“丽琪，”她弟弟说，“这是吉姆斯。我姐姐理查达。”
+“丽琪，”她哥哥说，“这是吉姆斯。我妹妹理查达。”
 
 “你是大宅那边的人？”他直截了当地问她。
 
@@ -422,7 +422,7 @@ Lucy departed after dinner that evening to bed down her family before returning 
 They followed the path which led around the side of the house until it neared the kitchen door. When they reached that point Ricky halted.
 
 ===Chinese===
-“去干什么？”她弟弟问，“专给蚊子摆免费宴席？不了，多谢，咱们还是待在屋里吧。”
+“去干什么？”她哥哥问，“专给蚊子摆免费宴席？不了，多谢，咱们还是待在屋里吧。”
 
 “你这是懒。”她反唇相讥。
 

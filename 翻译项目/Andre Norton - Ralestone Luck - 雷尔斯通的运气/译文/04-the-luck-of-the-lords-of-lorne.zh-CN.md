@@ -1,4 +1,4 @@
-## II The Luck of the Lords of Lorne / 洛恩领主们的家运
+## II The Luck of the Lords of Lorne / II 洛恩领主们的家运
 
 ===Original===
 “Nice of you to drop in, old man,” commented Rupert dryly as he shut the door. “But didn’t anyone ever mention to you that gentlemen wipe their feet before entering strange houses?” He surveyed a line of wet paw prints across the brick floor.
@@ -24,7 +24,7 @@ Half an hour later, fed and well content (even Satan, as the Ralestones had name
 “眼下嘛，”鲁珀特又伸手去翻碗柜，“先填肚子要紧。”
 半小时后，三人都吃饱喝足、心满意足（连撒旦——雷尔斯通家兄妹因这位来客的脾性而给它起的名字——也屈尊领受了几块煎得较透的培根），围坐在桌边瞪着那一堆盘子。众所周知，盘子是*不会*乖乖从桌上跳进皂水盆里，自己哗啦哗啦涮上几圈，再蹦出来麻利地把身子擦干的。可它们要是肯这么干，该有多好，瓦尔想。
 “这些盘子——”丽琪有气无力地起了个头。
-“总得有人洗。这我们心里有数。培根的油一凝，瞧着有多恶心。”她的弟弟愁眉苦脸却又不失兴味地端详着面前那只大盘。
+“总得有人洗。这我们心里有数。培根的油一凝，瞧着有多恶心。”她的哥哥愁眉苦脸却又不失兴味地端详着面前那只大盘。
 
 ===Original===
 “And the question before the house is, I presume, who’s going to wash them?” Rupert grinned. “This seems to be as good a time as any to put some sort of a working plan in force. There is a certain amount of so-called housework which has to be done. And there are three of us to do it. It’s up to us to apportion it fairly. Shall we say, let everyone care for his or her own room﻿—”
@@ -202,7 +202,7 @@ Ricky was studying the gray stone.
 “How,” Val grinned at his brother, “did Richard explain the little matter of the ghost which is supposed to walk at night?”
 “I don’t know. But when the Civil War broke out, Richard’s son Miles was the master of Pirate’s Haven. The once-great fortune of the family had shrunk. Business losses in the city, floods, a disaster at sea, had emptied the family purse﻿—”
 ===Chinese===
-“里克当时正站在门边，”鲁珀特接着讲。“待法莱斯奔到他弟弟身边，他踉踉跄跄地笑了一声，半举起剑，行了个剑客礼。随后他便没了踪影。可地上躺着两把剑。而那只壁龛，空了。
+“里克当时正站在门边，”鲁珀特接着讲。“待法莱斯奔到他哥哥身边，他踉踉跄跄地笑了一声，半举起剑，行了个剑客礼。随后他便没了踪影。可地上躺着两把剑。而那只壁龛，空了。
 “里克·雷尔斯通双手沾着兄弟的血，逃进夜里的风雨时，带走了他家族的家运。
 “理查德缠绵病榻将近一年之后康复了。他的美国美人，他终究没有娶到。不过1819年他续娶了一位夫人——一位因新奥尔良战役而守寡的年轻克里奥尔贵妇。至于里克，从此音信全无，尽管兄长勤勤恳恳寻了他三十多年。”
 “那么，”瓦尔冲哥哥龇牙一笑，“那位据说夜里在厅里游荡的鬼魂，理查德是怎么向人交代的？”
@@ -243,7 +243,7 @@ Rupert tapped out his pipe against one of the fire irons. “It’s nothing but 
 ===Chinese===
 “才不是呢！”丽琪激烈地反驳他。“不管怎么说，我们已经开了个好头。我们回来了。”
 “要是里克当年真把家运带走了，我看我们压根儿没什么机会再找回来。”瓦尔评论道。
-“它从前离开过我们一回，后来不是又回来了嘛。”姐姐提醒他。“我想这一回它也会回来的。至少，我要这么盼着。”
+“它从前离开过我们一回，后来不是又回来了嘛。”妹妹提醒他。“我想这一回它也会回来的。至少，我要这么盼着。”
 “就算撇开那迷信不谈，这东西本身也极值得寻回。历代家主与继承人的名字全都镌在剑身上，打罗德里克爵士一路往下。七百年的家史，就这么刻在钢上。”鲁珀特伸了个懒腰，又瞥一眼腕表。“十点差十分了，今天真是漫长的一天。谁去睡觉？”
 “我去，算一个。”瓦尔把双脚从沙发上放下来，惊动了撒旦，它懒洋洋睁开一只黄眼睛。
 

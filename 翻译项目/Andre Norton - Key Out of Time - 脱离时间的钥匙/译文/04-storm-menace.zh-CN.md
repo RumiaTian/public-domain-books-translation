@@ -56,7 +56,7 @@ Ross did not show his surprise. If Ashe was talking on those terms, then he was 
 
 「你先瞄准哪一段——城堡，还是塔柱？」
 
-「我想先奔城堡。要是抓不到线索，就往前跳几档，直到接上线。只是我们将处处受制。要是能在城堡里哪个角落先埋下一台分析器就好了。」
+「我想先奔城堡。要是抓不到线索，就往前跳几档，直到接上线。只是我们将处处受制。要是能在城堡里哪个角落先埋下一台分析仪就好了。」
 
 罗斯没有把惊讶露出来。阿什既然这么讲，那就是打算不止在门那头转悠转悠了；他是真要学外星语言的腔调，最终顶上一个外星特工的身份！
 
@@ -140,7 +140,7 @@ Ross comprehended that somehow he had been jerked through the gate, that he was 
 A rough surface loomed up before him, and he threw himself in that direction, embracing a rock, striving to cling through the backwash of the wave which had brought him there. His nails grated and broke on the stone, and then the fingers of his right hand caught in a hole, and he held with all the strength in his gasping, beaten body. He had had no preparation, no warning, and only the tough survival will which had been trained and bred into him saved his life.
 
 ===Chinese===
-一张网里堆着几只补给容器，是为探索行动备下的——多余的人工鳃背包、分析器、应急口粮、医药箱，一应基础物件。阿什这就打算试试吗？他已经启动了传送装置，两根柱棒微微发光，它们护着的那块板泛着一层森然的蓝辉。大概只是想确认它好使罢了。
+一张网里堆着几只补给容器，是为探索行动备下的——多余的人工鳃背包、分析仪、应急口粮、医药箱，一应基础物件。阿什这就打算试试吗？他已经启动了传送装置，两根柱棒微微发光，它们护着的那块板泛着一层森然的蓝辉。大概只是想确认它好使罢了。
 
 那一刻发生了什么，罗斯始终找不出贴切的字眼来形容，甚至不敢说还记得。穿门时的失位感他从前经历过；可这一回，他被卷进一个感觉的漩涡，身体、自我，都被从他身上撕开，他与一切稳定之物断了联系。
 

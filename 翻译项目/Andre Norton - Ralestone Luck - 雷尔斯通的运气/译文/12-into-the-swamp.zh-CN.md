@@ -7,7 +7,7 @@ Holmes was a perfect foil for his laboring friend. He lounged away his days drap
 
 Charity had finished the first illustration and had started another. This time Ricky and Val appeared polished and combed as if they had just stepped out of a ballroom of a governor’s palace﻿—which they had, according to the story. It was during her second morning’s work upon this that she threw down her brush with a snort of disgust.
 ===Chinese===
-尽管查丽蒂对他们不冷不热、没给多少鼓励，霍姆斯和克雷顿却还是在新奥尔良赖着不走。克雷顿先生几度想方设法要同吉姆斯搭上线，他似乎疑心这少年身上藏着堆积如山的文学珍宝。他还花了整整一个炎热的上午，翻检雷尔斯通姐弟在储藏室里发现的那一箱文件。丽琪点评说，做出版商的物色人，几乎同做古董商没两样。
+尽管查丽蒂对他们不冷不热、没给多少鼓励，霍姆斯和克雷顿却还是在新奥尔良赖着不走。克雷顿先生几度想方设法要同吉姆斯搭上线，他似乎疑心这少年身上藏着堆积如山的文学珍宝。他还花了整整一个炎热的上午，翻检雷尔斯通兄妹在储藏室里发现的那一箱文件。丽琪点评说，做出版商的物色人，几乎同做古董商没两样。
 
 霍姆斯同他那位埋头苦干的朋友恰成对照，一动一静，相映成趣。他整天懒洋洋地歪在查丽蒂游廊的长椅上，或是——在被她轰走之后——坐在河汊堤岸上往水里掷石子，就这么把日子消磨掉了。他对大家说，这是他的假期，五年来的头一个，非得过得十足尽兴不可。傍晚时分，他通常和克雷顿一道，挤进这家人的圈子里凑热闹。他讲起世界各个天涯角落的故事，同鲁珀特讲的一样狂野浪漫——只是他总少不了向听众保证：如今连西藏都太平得很，规规矩矩，一点儿不吓人。
 
@@ -108,7 +108,7 @@ Val picked up a scrap of paper which had fluttered to the floor. It was cheap st
 
 “Then he’s a fool!” her brother said promptly. “Nothing is worth﻿—” Val stopped abruptly. Five months before he had made a bargain with himself; he was not going to break it now.
 ===Chinese===
-“吉姆斯？可这是为什么？”她弟弟不以为然。
+“吉姆斯？可这是为什么？”她哥哥不以为然。
 
 “是这么回事。昨天我在堤岸下面，正碰上他往这边来，我知道克雷顿先生在家，就告诉了他。于是呢，”她微微红了脸，“他就带我过了河汊，我采到了那种一直想要的大沼泽百合。我们还聊了好久。瓦尔，吉姆斯知道的沼泽奇事可多啦。你知道吗，他们有时候还开巫毒聚会呢——就在很深很深的里头，”她朝南方一挥手。“还有那些捕毛皮的猎人，都住在住家船上，租下狩猎权。可吉姆斯有自己的地。眼下有些北方人在勘探石油，他们有一种怪模怪样的车，陆上能跑，水里也能行。还有，阿尔芒神父那里藏着教会档案，一直上溯到十八世纪中叶呢。还有——”
 
@@ -116,7 +116,7 @@ Val picked up a scrap of paper which had fluttered to the floor. It was cheap st
 
 “兴许会。他想知道你走路为什么总是那么小心，我就把那次车祸讲给他听了。然后他说了句顶怪的话——”她的目光越过瓦尔，怔怔地望着那片橡树。“他说，能飞上一回，摔坏了也值得，他还羡慕你。”
 
-“那他就是个傻瓜！”她弟弟立刻接话。“没有什么东西值得——”瓦尔猛地收住口。五个月前，他同自己订过一条约；现在他还不打算毁约。
+“那他就是个傻瓜！”她哥哥立刻接话。“没有什么东西值得——”瓦尔猛地收住口。五个月前，他同自己订过一条约；现在他还不打算毁约。
 
 ===Original===
 “Do you know,” Ricky said to Charity, “if you really need Jeems this morning, I think I can get him for you. He told me yesterday how to find his cabin.”
@@ -150,7 +150,7 @@ Val picked up a scrap of paper which had fluttered to the floor. It was cheap st
 
 Charity shook her head with a rueful smile. “Time is the only medicine for one of these. I’ll see you later.”
 ===Chinese===
-“鲁珀特或许是例外，”她弟弟附和道。
+“鲁珀特或许是例外，”她哥哥附和道。
 
 “反正，我的确知道吉姆斯住在哪儿。查丽蒂，要不要我帮你把他找来？”
 
@@ -177,7 +177,7 @@ Charity shook her head with a rueful smile. “Time is the only medicine for one
 
 “因为——嗯，就是不为什么，”她存心逗人地答道。“吉姆斯昨天怪得很。他说起话来，好像——好像有什么事威胁着我们，或是威胁着他。我在想，是不是出了什么岔子。”她皱起眉头。
 
-“当然不会！”她弟弟立刻答道。“他不过是又出门搞他那套神秘兮兮的旅行去了。”
+“当然不会！”她哥哥立刻答道。“他不过是又出门搞他那套神秘兮兮的旅行去了。”
 
 “话虽这么说，万一真出了事呢？咱们可以去瞧瞧呀。”
 
@@ -217,7 +217,7 @@ Lucy stood in the hall. The light from the round window was reflected from every
 
 还剩下什么？唔，他答应给丽琪的那份惊喜，兴许能把这个问题遮掩过去。他正伸手去拿某个黑皮笔记本，忽然有人敲门。
 
-“瓦尔少爷，理查达小姐在哪儿？她不在楼上，我想——”
+“瓦尔少爷，理查达小姐在哪儿？她不在楼上，俺想——”
 
 露西站在门厅里。圆窗透进的光，照在她那头费了大劲烫出的一道道波浪卷发上，道道波纹都闪着亮。肥大的花裙子外头，为省着穿罩了一条暗绿色围裙，时髦的拖鞋也换成了她屋里穿的那双灰不溜秋、走了形的旧鞋。这会儿她看上去又热又累。说到底，一手操持两处家务，对露西来说也委实不轻省。
 
@@ -259,7 +259,7 @@ Without a word of explanation to Lucy, he dashed out of the room and downstairs 
 
 “她没过河汊牵马去，”露西一边伸手够窗帘杆一边答话。“再说，萨姆把那畜生牵上路，钉掌去了。”
 
-“那她会——”可瓦尔对他这个姐姐丽琪，实在了解得再透不过。
+“那她会——”可瓦尔对他这个妹妹丽琪，实在了解得再透不过。
 
 她自有一股拗性子。有时候你越拦，越是把她往那件不许干的事上推。而沼泽恰恰是不许去的。可是丽琪再怎么着，也不至于傻成这样吧？过去的某些前科证明：她完全可能。可她是怎么去的呢？除非她把萨姆的船撑走了——
 
@@ -356,7 +356,7 @@ With that he turned and ran as if all the terrors of the night were on his trail
 
 He found the canoe behind the willows as Sam had said. Awkwardly he pushed off, hoping that Lucy would pry the whole story out of her son and put Rupert on their track as soon as possible.
 ===Chinese===
-萨姆瘦削的肩膀抖个不停，人直往后缩，像是怕被白人少爷一把抓住。“我不进那儿，”他执拗地又说一遍。“你们真要进去——听着，瓦尔少爷，路我告诉你们，你们自己去。”想出这个两全的法子，他顿时眉开眼笑。“你们可以划我爸的另一条船，就在下游那儿，柳树后头。然后往下去第二大丛柳树。后头有条小小的河汊往回拐。你们沿着它往上水去，走到有个毛皮架的地方。再往后，吉姆斯在树上做了记号，照着走就是。”
+小萨姆瘦削的肩膀抖个不停，人直往后缩，像是怕被白人少爷一把抓住。“我不进那儿，”他执拗地又说一遍。“你们真要进去——听着，瓦尔少爷，路我告诉你们，你们自己去。”想出这个两全的法子，他顿时眉开眼笑。“你们可以划我爸的另一条船，就在下游那儿，柳树后头。然后往下去第二大丛柳树。后头有条小小的河汊往回拐。你们沿着它往上水去，走到有个毛皮架的地方。再往后，吉姆斯在树上做了记号，照着走就是。”
 
 说完他转身就跑，好像夜里所有的恐怖都在身后追他。瓦尔别无他法，只得照他指的路走。动身前耽搁得越久，丽琪领先的就越多。
 

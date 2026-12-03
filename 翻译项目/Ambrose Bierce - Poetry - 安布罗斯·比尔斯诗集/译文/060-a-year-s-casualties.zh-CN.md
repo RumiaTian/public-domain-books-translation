@@ -1,4 +1,4 @@
-## A Year’s “Casualties” / 一年间的「伤亡」
+## A Year’s “Casualties” / 一年间的“伤亡”
 ===Original===
 
 Slain as they lay by the secret, slow,
@@ -27,7 +27,7 @@ From the horrors of peace, the horrors of peace!
 
 他们一个接一个地睡去，
 养老金代理人们醒来哭泣，
-成了孤儿的政客们嚎响哀号，
+成了孤儿的政客们高声哀号，
 目送灵魂随晚风掠过。
 
 哦，众战之父，求你解救我们

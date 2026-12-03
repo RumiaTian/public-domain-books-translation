@@ -106,7 +106,7 @@ Karara nodded and he could see that she understood, was aware of the importance 
 
 「不用，我先沿岸搜。昨晚阿什多半也试过上岸……八成跟我们一样被浪逼进来的。他会找地方猫起来。何况我有这个——」罗斯碰了碰腰上的声波通话器。「我调到他的呼号；你也把你的调好。这样只要距离够了，他就能收到我们。两小时后见——」
 
-「好。」卡拉拉蹬开海草，已经蹚下坡去，海豚正在洞潭里兜着圈等她。罗斯跟下去，一人三豚朝外海游去。
+「好。」卡拉拉蹬开海草，已经蹚下坡去，海豚正在洞潭里兜着圈等她。罗斯跟下去，两人两豚朝外海游去。
 
 ===Original===
 It could not be much after dawn, Ross thought, as he clung by one hand to a rock and watched Karara and the dolphins on their way. Then he paddled along the shore northward for his own survey of the coast. There was a rose cast in the sky, warming the silver along the far reaches of the horizon. And about him bobbed storm flotsam, so that he had to pick a careful way through floating debris.

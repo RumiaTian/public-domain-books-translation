@@ -90,7 +90,7 @@ Begone, the world today belongs to Spring.
 
 哦，别用你暗夜的恸哭将它淹没。
 
-五月的圣女们不会为你歌唱，
+五月展翅的圣女们不会为你歌唱，
 
 她们如今也不肯在你面前现身：
 

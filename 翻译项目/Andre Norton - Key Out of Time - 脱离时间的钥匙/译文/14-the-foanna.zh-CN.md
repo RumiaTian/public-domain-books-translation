@@ -20,7 +20,7 @@ Ross understood. Gordon Ashe must have feared that he was the only one swept thr
 
 「在这里——现在？」在城塞海湾这一团漆黑的碗里，阿什只是一道有声音、有双手的影子。
 
-「不，他们在外面，跟着掠海者的巡航舰。阿什，你知道秃头人到哈瓦伊卡了吗？这一切都是他们策划的——这里的进攻——还有各地的乱子。此刻他们就有一艘潜艇在外面，把那些快艇切碎的就是它。五天前，他们当中的五个就血洗了整整一场掠海者集会——区区五个人！」
+「不，他们在外面，跟着掠海者的巡航舰。阿什，你知道秃头人到哈瓦伊卡了吗？这一切都是他们策划的——这里的进攻——还有各地的乱子。此刻他们就有一艘潜艇在外面，把那些快艇切碎的就是它。五天前，他们当中的五个就血洗了整整一座掠海者站港——区区五个人！」
 
 ===Original===
 “Gordoon.” Unlike the hissing speech of the Hawaikans, this new voice made a singing, lilting call of Ashe’s name. “This is your swordsman in truth?” Another shadow drew near them, and Ross saw the flutter of cloak edge.
@@ -316,7 +316,7 @@ A startled exclamation from behind him﻿—then a shout. Ashe was here and beyo
 There was an odd expression on the Polynesian girl’s face, first of measurement with some fear, and then of dawning wonder. From beneath the cloak of the middle Foanna came the rod of office with its sparking knob. Karara dropped Ashe’s hands, took a tentative step forward and then another. The knob was directly before her, breast high. She brought up both hands, cupping them about the knob, but not touching it directly. The sparks it emitted could have been flashing against her flesh, but Karara displayed no awareness of that. Instead, she lifted both hands farther, palm up and cupped, as if she carried some invisible bounty, then flattened them, loosing what she held.
 
 ===Chinese===
-罗斯发出一声哽住的大叫。他不是在脑海里看见这些，他是用眼睛看见的！他的手下意识地一挥，想否认这一切，却痛地撞在木头上。他已经在巡航舰上了！
+罗斯发出一声哽住的大叫。他不是在脑海里看见这些，他是用眼睛看见的！他的手下意识地一挥，想否认这一切，却重重撞在木头上，撞得生疼。他已经在巡航舰上了！
 
 身后传来一声惊呼——接着是一声大喊。阿什在这里，他身后还有三个裹斗篷的身影，是福安娜。她们果然有自己的路，而且已经走过了。
 

@@ -5,4 +5,4 @@ Look far enough ahead and always thou shalt see the domes and spires of the City
 
 ===Chinese===
 
-只要向前望得够远，你总能望见「知足之城」的穹顶与尖塔。
+只要向前望得够远，你总能望见“知足之城”的穹顶与尖塔。

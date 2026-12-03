@@ -182,7 +182,7 @@ Ali stared at him and Rip, to Dane’s surprise, did not immediately repudiate t
 
 阿里瞪着他，而令戴恩吃惊的是，里普并没有立刻否掉这个念头。
 
-「麻醉枪是必带的，」副领航员顿了顿才说。「他们认出我们是谁的那一刻，我们总得有所防备。再说水培舱几分种内可重装不好，何况还得给昏迷的同伴续着氧。若能断掉氧、穿着宇宙服作业，活计就快得多——可以在降落前先清舱，落地后即刻重装。可眼下这条路，只能零敲碎打地干。至于有没有麻烦，全看站上驻的是什么人。」
+「麻醉枪是必带的，」副领航员顿了顿才说。「他们认出我们是谁的那一刻，我们总得有所防备。再说水培舱几分钟内可重装不好，何况还得给昏迷的同伴续着氧。若能断掉氧、穿着宇宙服作业，活计就快得多——可以在降落前先清舱，落地后即刻重装。可眼下这条路，只能零敲碎打地干。至于有没有麻烦，全看站上驻的是什么人。」
 
 ===Original===
 “We had better break out the suits now,” Ali added to Rip’s estimate of the situation. “If we set down and pile out wearing suits at once it will build up our tale of being poor wrecked spacemen—”
@@ -288,7 +288,7 @@ Rip’s lips were compressed, he made quick calculations. And Dane saw that, tho
 
 「报明身份——」嗡鸣拔高了调门。
 
-里普双唇紧抖，飞速心算。戴恩看在眼里：杰利科固然是一船之主，里普却也十足有本事踏着船长的靴印走下去了。
+里普双唇紧抿，飞速心算。戴恩看在眼里：杰利科固然是一船之主，里普却也十足有本事踏着船长的靴印走下去了。
 
 ===Original===
 There was a sudden silence in the cabin—the demand had stopped. The agents below must now have realized that the ship with the distress signals blazing on her nose was not going to reply. Dane found he could not watch the visa plate now, Rip’s hands about their task filled his whole range of sight.
@@ -320,7 +320,7 @@ Dane matched his smile. “Too bad we didn’t have someone out there with a tri
 
 「尾鳍着陆，兄弟！四点满分，一气到底！」
 
-里普抬头瞥了一眼，咧嘴一笑，又是平日的他了。「真该录下这一手，等我考晋级的时候放给贸易法庭看。」
+里普抬头瞥了一眼，咧嘴一笑，又是平日的他了。「真该录下这一手，等我参加晋级考核的时候放给贸易法庭看。」
 
 戴恩报以微笑。「可惜外头没人架一台三维摄录机（tri-dee）。」
 

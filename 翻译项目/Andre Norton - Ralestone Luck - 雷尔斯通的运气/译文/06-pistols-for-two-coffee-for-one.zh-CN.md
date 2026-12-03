@@ -7,7 +7,7 @@ But at last they won free from that place of cold and dank odors. Passing throug
 
 ===Chinese===
 瓦尔撑着敞篷车的座椅靠背，竭力把车稳在一条道上——那哪里算得上路，顶多是一条车辙道。自打他和丽琪离开海盗居，已经有两回险些陷进泥塘——泥浆从路面薄薄的碎石壳底下翻涌了上来。
-南边卧着古老的柏树沼泽，一片片幽暗的沟谷，朽木横陈，藤蔓蔓生。这片气味不堪的无主荒地探出一股岔尖，紧贴着大路延伸。朝里头望去，瓦尔想，人简直可以相信早期法国探险者传下的那些传说——据说在密西西比河口的沼泽荒滩上，出没着顶天立地的巨怪。要是瞧见一头雷龙支起二十来英尺的长脖子，羞答答地探头下来瞅他，他也不会有半分惊讶。这正是一头脑有自尊的雷龙乐于前来打滚的地方。
+南边卧着古老的柏树沼泽，一片片幽暗的沟谷，朽木横陈，藤蔓蔓生。这片气味不堪的无主荒地探出一股岔尖，紧贴着大路延伸。朝里头望去，瓦尔想，人简直可以相信早期法国探险者传下的那些传说——据说在密西西比河口的沼泽荒滩上，出没着顶天立地的巨怪。要是瞧见一头雷龙支起二十来英尺的长脖子，羞答答地探头下来瞅他，他也不会有半分惊讶。这正是一头有自尊的雷龙乐于前来打滚的地方。
 好在他们终于挣脱了那片寒凉腥湿之地。穿过沙尔梅特，他们上了干道，往后就简单了。圣伯纳德公路接进圣克劳德大道，大道又缓缓汇入北朗帕特街——老法国城的边界街之一。
 
 ===Original===
@@ -40,9 +40,9 @@ A long, narrow ell ran back from the main part of the house to form one side of 
 “But this is good of you!” René LeFleur beamed on them impartially. He was a small, plumpish, round-faced man in his early forties, who spoke in perpetual italics. His eyebrows, arched over-generously by Nature, gave him a look of never-ending astonishment at the world and all its works. But his genial smile was kindness itself. Unaccustomed as Val was to sudden enthusiasms, he found himself liking René LeFleur almost before his hand gripped Val’s.
 
 ===Chinese===
-一扇小小的木门在他们面前敞开，手工打制的铁铰链加固着门板，门内便是一座石板铺地的院落。院子正中一株大树荫蔽着树脚的花圃，把影子投上通往楼上的头几级台阶。雷尔斯通姐弟毫不客气地四下张望。这是他们亲眼见到的第一座法国区宅子——虽说凭他们的姓氏，原可以登门好几处门户森严的克里奥尔深宅。勒弗勒的宅子沿袭着老城通行的格局：临街的底层只用作铺面或货栈。早年间，每个店主都住在自家买卖的上头，三楼四楼则租给从种植园进城赶时髦季的贵族们。
-一条狭长的厢房从主楼往后延展，围出院子的一边。厢房底层是昔日的奴隶住房和厨房，二楼隔成一间间卧室，从前住着宅里的年轻子弟，好让他们随意进出，不打搅家中那些持重端庄的长辈。如今这些小房间就用作勒弗勒先生的办公室。每间屋都开门通向沿厢房延伸的露台，站在露台上可以俯瞰院子。姐弟俩向律师那位肤色黝黑、懒洋洋的年轻职员通报了姓名，律师便在这露台上伸出双手迎了上来。
-“哎呀，二位真是客气！”勒内·勒弗勒对姐弟俩不分彼此地笑逐颜开。他是个矮小丰润的圆脸先生，四十出头年纪，说起话来仿佛字字都用斜体。造化给他安的眉毛弧度未免过于慷慨，害得他看上去对这个世界和世间万事永远惊诧不已。但他那副和蔼的笑容，本身就是热心的化身。瓦尔素来不习惯这种劈头盖脸的热乎劲儿，却发觉不等对方的手握上自己的手，自己已经喜欢上勒内·勒弗勒了。
+一扇小小的木门在他们面前敞开，手工打制的铁铰链加固着门板，门内便是一座石板铺地的院落。院子正中一株大树荫蔽着树脚的花圃，把影子投上通往楼上的头几级台阶。雷尔斯通兄妹毫不客气地四下张望。这是他们亲眼见到的第一座法国区宅子——虽说凭他们的姓氏，原可以登门好几处门户森严的克里奥尔深宅。勒弗勒的宅子沿袭着老城通行的格局：临街的底层只用作铺面或货栈。早年间，每个店主都住在自家买卖的上头，三楼四楼则租给从种植园进城赶时髦季的贵族们。
+一条狭长的厢房从主楼往后延展，围出院子的一边。厢房底层是昔日的奴隶住房和厨房，二楼隔成一间间卧室，从前住着宅里的年轻子弟，好让他们随意进出，不打搅家中那些持重端庄的长辈。如今这些小房间就用作勒弗勒先生的办公室。每间屋都开门通向沿厢房延伸的露台，站在露台上可以俯瞰院子。兄妹俩向律师那位肤色黝黑、懒洋洋的年轻职员通报了姓名，律师便在这露台上伸出双手迎了上来。
+“哎呀，二位真是客气！”勒内·勒弗勒对兄妹俩不分彼此地笑逐颜开。他是个矮小丰润的圆脸先生，四十出头年纪，说起话来仿佛字字都用斜体。造化给他安的眉毛弧度未免过于慷慨，害得他看上去对这个世界和世间万事永远惊诧不已。但他那副和蔼的笑容，本身就是热心的化身。瓦尔素来不习惯这种劈头盖脸的热乎劲儿，却发觉不等对方的手握上自己的手，自己已经喜欢上勒内·勒弗勒了。
 
 ===Original===
 “Miss Ralestone, it is a pleasure, a very great pleasure, to see you here! And this,” he turned to Val, “this must be that brother Valerius both you and Mr. Ralestone spoke so much of during our meeting in New York. You have safely recovered from that most unfortunate accident, Mr. Ralestone? But of course, your presence here is my answer. And how do you like Louisiana, Miss Ralestone?” His eyes behind his gold-rimmed eyeglasses sparkled as he tilted his head a fraction toward Ricky as if to hear the clearer.
@@ -52,7 +52,7 @@ A long, narrow ell ran back from the main part of the house to form one side of 
 Mr. LeFleur hooted with laughter like a small boy. “He is droll, is that brother of yours. And has Sam been to see you?”
 
 ===Chinese===
-“雷尔斯通小姐，在这儿见到您，真是荣幸，莫大的荣幸！还有这位，”他转向瓦尔，“这位想必就是那回在纽约会面时，您和雷尔斯通先生都常常提起的弟弟瓦莱里乌斯了。您从那桩万分不幸的事故里安然康复了吧，雷尔斯通先生？啊，不必说，您人到了这儿，就是给我的答复了。那您觉得路易斯安那如何呀，雷尔斯通小姐？”他朝丽琪微微偏过头去，金丝眼镜后面那双眼睛闪闪发亮，仿佛要听得更真切些。
+“雷尔斯通小姐，在这儿见到您，真是荣幸，莫大的荣幸！还有这位，”他转向瓦尔，“这位想必就是那回在纽约会面时，您和雷尔斯通先生都常常提起的那位兄弟瓦莱里乌斯了。您从那桩万分不幸的事故里安然康复了吧，雷尔斯通先生？啊，不必说，您人到了这儿，就是给我的答复了。那您觉得路易斯安那如何呀，雷尔斯通小姐？”他朝丽琪微微偏过头去，金丝眼镜后面那双眼睛闪闪发亮，仿佛要听得更真切些。
 “还不错。只是到如今还没怎么见识过呢，勒弗勒先生。”
 “等您看过了海盗居，”他答道，“路易斯安那的种种，也就见得差不多了。”
 “瞧咱们，把礼数都忘了！”姑娘嚷道。“我们得谢谢您为我们张罗的一切。鲁珀特让我捎话说，他平素虽说不爱吃豆子，可我们在食橱里发现的那批豆子，实在是一等一的好豆子。”
@@ -68,7 +68,7 @@ At Ricky’s answer, Val held out the envelope he had carried. To their joint su
 “萨姆，还有——露西。”丽琪加重了语气回答。“露西打定主意要接管我们。她也不管我们怎么反对，硬把莱蒂-卢安插进了家。”
 小个子律师心满意足地点头。“没错，露西会把你们照管好的。她是理家的一把好手，烧饭更是一绝——啊！”他两眼朝上一翻。“那位雷尔斯通先生，他可好？”
 “他很好。今天下午他跟萨姆巡视农场去了。我们俩就是替他来跑这趟腿，给您送他同您说过的那些文件。”
-丽琪答话间，瓦尔把随身带来的信封递了出去。令姐弟俩一同吃惊的是，勒弗勒一把将信封抢了过去，退到那间他领他们进来的屋子的窗前，把信封里的四张发黄的纸摊了开来。
+丽琪答话间，瓦尔把随身带来的信封递了出去。令兄妹俩一同吃惊的是，勒弗勒一把将信封抢了过去，退到那间他领他们进来的屋子的窗前，把信封里的四张发黄的纸摊了开来。
 
 ===Original===
 “What were we carrying?” whispered Ricky. “Part of Rupert’s deep, dark secret?”
@@ -80,7 +80,7 @@ But a glance at Mr. LeFleur’s face as he turned away from the window put an e
 “咱们送的到底是什么？”丽琪悄声问。“是鲁珀特那桩高深莫测的机密的一部分？”
 “不是，”她哥哥压着嗓子嘶声回敬，“那是巴塔哥尼亚要塞的图纸，上礼拜叫一个化装成长绿胡子的美貌女间谍从俄国使馆偷了出来。你懂的，一部国际谍战惊险小说里像模像样的第一章。你就是那个又蠢又美的报社女记者，嗅住了线索，而我——”
 “就是那个更蠢的联邦探员，成天到晚只干一件事：抢在傅丘丘和他那伙东方妖魔前头三步狂奔。到第二章——”
-可勒弗勒先生从窗前转过身来，姐弟俩朝他脸上瞥了一眼，玩笑顿时收住了。他的笑容不见了，那副对世间万物满面生辉的好意也不见了。他显得有些倦怠，微微伛偻。“这么说，不在这儿。”他把文件塞回信封，缓缓地自言自语。
+可勒弗勒先生从窗前转过身来，兄妹俩朝他脸上瞥了一眼，玩笑顿时收住了。他的笑容不见了，那副对世间万物满面生辉的好意也不见了。他显得有些倦怠，微微伛偻。“这么说，不在这儿。”他把文件塞回信封，缓缓地自言自语。
 
 ===Original===
 “Mr. Valerius,” he looked up at the boy very seriously, “the LeFleurs have served the Ralestones, acting as their men of business, for over a hundred years. We owe your family a great debt. When young Denys LeFleur was shipped over here to New Orleans under false accusation of his enemies, the first Richard Ralestone became his patron. He helped the boy salvage something from the wreck of the LeFleur fortunes in France to start anew in a decent profession under tolerable surroundings, when others of his kind died miserably as beggars on the mud flats. Twice before have we been forced to be the bearers of ill news, but﻿—” he shrugged, “that was in the past. This lies in the future.”
@@ -151,7 +151,7 @@ Mr. LeFleur nodded. “That is perhaps the motive behind it all.”
 “For Pete’s sake﻿—” he began hotly and then he saw her hand making furious motions in his direction from behind the screen of her large purse. “Well, I suppose we are in a hole.” He managed to mend his tone a fraction. “Rupert will probably be in to see you tomorrow, Mr. LeFleur.”
 
 ===Chinese===
-“你不记得了吗，瓦尔，”她转向弟弟，“昨晚鲁珀特讲家运的那些话——历代继承人的名字就刻在它的剑刃上？咱们得把家运找回来！说什么也得找回来！”
+“你不记得了吗，瓦尔，”她转向哥哥，“昨晚鲁珀特讲家运的那些话——历代继承人的名字就刻在它的剑刃上？咱们得把家运找回来！说什么也得找回来！”
 “可是罗德里克把家运随身带走了呀。它要是还在这世上，如今就落在这个对头手里了。”她哥哥提醒她。
 “是啊，当然，我倒忘了——”她的声音渐渐低下去，没了声息，瓦尔张着嘴愣愣地盯着她。这般急转直下的态度，实在不像丽琪。“是啊，”她慢慢地、一字一顿地重复，“我想咱们是输家——”
 “老天爷——”他气冲冲地开口，却看见她的手藏在那只大手包后头，朝他这边狂打手势。“唉，我看咱们这回是真掉进坑里了。”他勉强把语气往回拢了一分。“鲁珀特明天多半会来见您，勒弗勒先生。”
@@ -177,7 +177,7 @@ Firmly Ricky broke away from more protracted farewells. As the Ralestones turned
 Val stopped short. “What do you mean?”
 
 ===Chinese===
-丽琪果断地挣脱了还要继续下去的道别。姐弟俩走出主人领他们进来的那座院子时，瓦尔放缓脚步，与她并肩而行。
+丽琪果断地挣脱了还要继续下去的道别。兄妹俩走出主人领他们进来的那座院子时，瓦尔放缓脚步，与她并肩而行。
 “怎么样？出什么事了？”他问。
 “刚才有人偷听。”
 瓦尔猛地站住。“你这话什么意思？”
@@ -237,10 +237,10 @@ The afternoon went quickly enough. They despatched the rest of their possessions
 “What if your feet do hurt,” his sister said wearily as she closed the bag and reached for another. “So do mine. These sidewalks feel like red-hot iron. I’ll bet I could do one of those fakir tricks where you’re supposed to walk over red-hot plowshares.”
 
 ===Chinese===
-“我答应。打这以后，就是咱们俩搭伙了。说真的，我这漂亮姐姐是怎么个人，我到如今还没好好机会认识认识呢。”
+“我答应。打这以后，就是咱们俩搭伙了。说真的，我这漂亮妹妹是怎么个人，我到如今还没好好机会认识认识呢。”
 她笑了。“坐在这车子里我也没法行屈膝礼，只好回一句：‘多谢您那些漂亮话儿啦，外乡人。’现在去快运站。然后你还得在东南新闻社总部停一停，取鲁珀特的一件东西，还有——”
 下午过得倒快。他们把余下的家当从快运站发往海盗居，又兜兜转转采买了一通零七八碎，到新闻社取了一只沉甸甸的箱子，五点钟上，落脚在新奥尔良的一项老名堂——咖啡馆——里。丽琪正专心致志地往她那十来只小提包里的一只里翻看。车已停妥，瓦尔抱怨自己沦落成了一头驮马，而且是头毫无耐性的驮马。
-“你脚疼又怎样，”姐姐关上一只包，又伸手去够另一只，有气无力地说。“我的脚也疼着呢。这些行人道踩上去跟烧红的铁板似的。我敢打赌，苦行僧赤脚踩烧红犁头的那些把戏，我也来得一手。”
+“你脚疼又怎样，”妹妹关上一只包，又伸手去够另一只，有气无力地说。“我的脚也疼着呢。这些行人道踩上去跟烧红的铁板似的。我敢打赌，苦行僧赤脚踩烧红犁头的那些把戏，我也来得一手。”
 
 ===Original===
 “Not only my feet but also my backbone is protesting. Whether you have reached the end of that *Anthony Adverse* of a shopping list or not, we’re going home! And what *are* you looking for? You’ve opened all those bags at least twice and dropped no less than three on the floor each time,” he snapped irritably.

@@ -9,4 +9,4 @@ In the Parliament of Otumwee the Chancellor of the Exchequer proposed a tax on f
 
 在奥图姆维（Otumwee）议会里，财政大臣提议开征愚人税。
 
-『这位尊贵而慷慨的阁下，』一位议员起身说道，『怕是忘了咱们早就有按人头收的人头税了。』
+“这位尊贵而慷慨的阁下，”一位议员起身说道，“怕是忘了咱们早就有按人头收的人头税了。”

@@ -12,7 +12,7 @@ The water was a dull, metallic gray, broken by great swaths of purple as if an a
 
 渐渐地，草树开始现出零落的缺口，丛簇之间露出空地，到最后林子只剩三三两两的树丛，特兰人随行的那队人走上一条小径，径上覆着齐膝高的黄红色蕨草。多数萨拉基人携着未点燃的火把，有的四五支捆作一束，仿佛猎戈尔普非得入夜之后才可进行。而他们登上一道高地、望见萨戈尔的一片海时，下午也确实已经相当晚了。
 
-海水是一种沉暗的金属灰，大绺大绺的紫色划破其间，仿佛哪位画家信手把蘸满颜色的画笔甩了上去。红色砂砾的海滩被阳光下闪烁的金屑提亮，一直铺到细浪的边缘——浪头只在地球的弧线上懒懒地碎开。远处，大群岛屿鳞次栉比地隆起——冠顶着草树，一齐在海风里翻涌如波。
+海水是一种沉暗的金属灰，大绺大绺的紫色划破其间，仿佛哪位画家信手把蘸满颜色的画笔甩了上去。红色砂砾的海滩被阳光下闪烁的金屑提亮，一直铺到细浪的边缘——浪头只在大地的弧线上懒懒地碎开。远处，大群岛屿鳞次栉比地隆起——冠顶着草树，一齐在海风里翻涌如波。
 
 ===Original===
 They came out upon the beach where one of the purple patches touched the shore and Dane noted that it left a scummy deposit there. The Terrans went on to the water’s edge. Where it was clear of the purple stuff they could get a murky glimpse of the bottom, but the scum hid long stretches of shoreline and outer wave, and Dane wondered if the gorp used it as a protective covering.
@@ -34,7 +34,7 @@ The native gazed somewhat indifferently at the branch. “Tansil,” he answered
 Weeks now went along the tide line on his own quest, Dane trailing him. At the end of a quarter hour when a hail summoned them back to the site of the now-lighted fire, they had some ten pieces of the tansil wood between them. The finds ranged from a three-foot section some four inches in diameter, to some slender twigs no larger than a writing steelo—but all with high polish, the warm flame coloring. Weeks lashed them together before he joined the group where Groft was outlining the technique of gorp hunting for the benefit of the Terrans.
 
 ===Chinese===
-加油工的眼睛一亮，弯腰把它拾起。别的枝条都是草树木料，这一根却另有来头。在漂白的柴堆里，它鲜亮得如一簇火焰——那是刺目的猩红。威克斯把它在手里翻来覆去，手指恋恋地抚过完美的纹理。即便这般未加工的形态，它也自有其美。他拦住一个刚又抱来一捆柴的萨拉基克。
+注油工的眼睛一亮，弯腰把它拾起。别的枝条都是草树木料，这一根却另有来头。在漂白的柴堆里，它鲜亮得如一簇火焰——那是刺目的猩红。威克斯把它在手里翻来覆去，手指恋恋地抚过完美的纹理。即便这般未加工的形态，它也自有其美。他拦住一个刚又抱来一捆柴的萨拉基克。
 
 「这是什么？」他结结巴巴地说着贸易语。
 
@@ -178,7 +178,7 @@ Ali ran and with a leap covered the last few feet, landing reckless knee deep in
 
 浪溅的礁石阵线上乱作一团，他根本无从判断战局如何。但到目前为止，戈尔普毫无罢手的意思。
 
-又一声尖叫把戴恩从凝神里震了出来。这一声，他敢肯定，不是出自任何萨拉基人的喉咙。他站起身。里普的位置在他隔四个人之外。没错，那高个子见习领航员在那儿，火光勾出他的轮廓。阿里？不在——那是轮机见习生。威克斯呢？威克斯正沿着礁石往岸边择路而回，浑身上下每一根线条都写着急切。尖叫第二度响起，把特兰人冻在了原地。
+又一声尖叫把戴恩从凝神里震了出来。这一声，他敢肯定，不是出自任何萨拉基人的喉咙。他站起身。里普的位置在他隔四个人之外。没错，那高个子见习领航员在那儿，火光勾出他的轮廓。阿里？不是他——轮机见习生就在那儿。威克斯呢？威克斯正沿着礁石往岸边择路而回，浑身上下每一根线条都写着急切。尖叫第二度响起，把特兰人冻在了原地。
 
 「回来——！」那是威克斯，朝岸上、朝礁石环护之内什么扑腾的东西猛烈打手势。先前添火的少年萨拉基人此刻都聚到了水边。
 

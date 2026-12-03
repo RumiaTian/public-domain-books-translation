@@ -12,7 +12,7 @@ Had she but fixed a wing upon his chin.
 
 ===Chinese===
 
-“让约翰·P·爱尔兰（John P. Irish）起来！”圣旨铿锿，
+“让约翰·P·爱尔兰（John P. Irish）起来！”圣旨铿锵，
 响如开天辟地万物初生！
 大自然没太听明白，便试着
 造一只能驾着空气翱翔的鸟。

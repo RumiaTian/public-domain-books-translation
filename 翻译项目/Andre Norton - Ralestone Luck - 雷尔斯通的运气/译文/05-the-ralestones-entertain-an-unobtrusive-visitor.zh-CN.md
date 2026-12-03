@@ -8,7 +8,7 @@ It was a fine one. Wisps of mist from the bayou still hung about the lower garde
 
 ===Chinese===
 瓦尔梦见自己被困在一处地下石穴里，被锁链拴在地上。一只看不见的怪物正顺着他僵卧的身体往上爬，他能感觉到它喷在自己脸颊上的热气。他拼尽全力挣断束缚，挥出双臂，想击退那个折磨他的家伙。
-清晨的阳光暖暖地铺在枕头上，晃得他直眨眼。撒旦站在他胸口，前爪揉弄着被子，喉咙里轻轻打着呼噜。一夹着雨后清气的微风，从敞开的窗口吹了进来。
+清晨的阳光暖暖地铺在枕头上，晃得他直眨眼。撒旦站在他胸口，前爪揉弄着被子，喉咙里轻轻打着呼噜。一阵夹着雨后清气的微风，从敞开的窗口吹了进来。
 唤醒了睡觉的人，撒旦便擅离职守，半个身子探出窗外，一心盯住下面树篱里几只鸟儿的持家营生。过了一会儿，瓦尔用胳膊肘把它挤开，自己探头去看这个清晨。
 这是个好天。河汊上升起的缕缕薄雾还萦绕在低处的园子里，砖铺的小径却已被太阳晒干。一只蜜蜂晕头转向地擦过瓦尔的鼻子，他这才想到，该把外头那扇百叶窗似的纱窗关上了。
 
@@ -51,7 +51,7 @@ But as Val stood speeding the departure of the uninvited guest, another canoe pu
 
 ===Chinese===
 “俺在这儿，跟你们一样有俺的份儿。”那男孩气冲冲地回了一句。说完他一转身，钻进谷地尽头的一条小径，没了踪影。
-这一下瓦尔被勾起了劲头，紧追出去，一直赶到河汊的堤岸。那个目标已经划到河中央，一杆独木舟桨使得又稳又快。瓦尔脱口朝他喊了一声，他却头也不回。一支步枪横在他膝上，那条单薄的小舟底里还搁着几只生锈的捕兽夹。瓦尔这才记起来，海盗居正坐落在大片麝鼠沼泽的边上，占沼而居的卡真人和美国垦户，至今还操着祖辈传下来的皮毛营生。
+这一下瓦尔被勾起了劲头，紧追出去，一直赶到河汊的堤岸。那个目标已经划到河中央，一杆独木舟桨使得又稳又快。瓦尔脱口朝他喊了一声，他却头也不回。一支步枪横在他膝上，那条单薄的小舟底里还搁着几只生锈的捕兽夹。瓦尔这才记起来，海盗居正坐落在大片麝鼠沼泽的边上，占沼而居的卡津人和美国垦户，至今还操着祖辈传下来的皮毛营生。
 瓦尔正站在那儿目送这位不请自来的客人远去，又一条独木舟从河汊对岸撑了出来，一路摇过水面，朝供庄园使用的粗木小码头划来。一个身强力壮的黑人上了岸，一张圆圆的棕脸朝瓦尔咧开直笑。
 
 ===Original===
@@ -109,7 +109,7 @@ Ricky was at the stove gingerly shifting a coffeepot as her brother stepped into
 ===Chinese===
 瓦尔走进厨房时，丽琪正小心翼翼地在炉子上挪一只咖啡壶。“哼，”见他进来，她没好气地开了腔，“你可算舍得露面了。我喊你喊得嗓子都喊劈了，鲁珀特都嚷嚷着要雇人把河汊捞一遍还是怎么的。你到底跑哪儿去了？”
 “正跟咱们的街坊认识认识呢。丽琪，”他请她注意门外那张堆满笑的脸，“这位是萨姆，往后替咱们照管田庄。他媳妇还是雷尔斯通家宅里旧人的后代。”
-“是这话，先生。咱们都是雷尔斯通家的人哪，丽琪小姐。俺家露西叫俺过河来瞧瞧，这宅子上下有啥要拾掇的。昨天你们还没到的时候，她先来过一趟，掸尘啦擦抹啦，都照应了一气——”
+“是这话，先生。咱们都是雷尔斯通家的人哪，理查达小姐。俺家露西叫俺过河来瞧瞧，这宅子上下有啥要拾掇的。昨天你们还没到的时候，她先来过一趟，掸尘啦擦抹啦，都照应了一气——”
 “怪不得处处都那么干净！她可真热心——”
 
 ===Original===
@@ -119,10 +119,10 @@ Ricky was at the stove gingerly shifting a coffeepot as her brother stepped into
 “Zat so?” Sam’s eyes went round. “Den Ah bettah be a-gittin’ out an’ see ’bout it. ’Scuse me, suh. ’Scuse me, Miss ’Chanda.” With a jerk of his head he left them. Val turned to Ricky.
 
 ===Chinese===
-“你们是雷尔斯通家的人，丽琪小姐。露西说了，雷尔斯通家的人回来，一进这宅子，就得是现现成成、样样妥帖的。”他一脸与有荣焉地朝他们笑。“露西把家里几个孩子安顿妥当，立马就过来。俺先来一步，好问问雷尔斯通先生，河边那几块田打算怎么个弄法——”
+“你们是雷尔斯通家的人，理查达小姐。露西说了，雷尔斯通家的人回来，一进这宅子，就得是现现成成、样样妥帖的。”他一脸与有荣焉地朝他们笑。“露西把家里几个孩子安顿妥当，立马就过来。俺先来一步，好问问雷尔斯通先生，河边那几块田打算怎么个弄法——”
 “鲁珀特呢？”瓦尔插进来问。
 “出去看车子去了。昨晚那场风暴把马车房的门给毁了——”
-“是吗？”萨姆的眼睛瞪圆了。“那俺得赶紧出去瞧瞧。失陪了，先生。失陪了，丽琪小姐。”他脑袋一摆，撂下他们走了。瓦尔转向丽琪。
+“是吗？”萨姆的眼睛瞪圆了。“那俺得赶紧出去瞧瞧。失陪了，先生。失陪了，理查达小姐。”他脑袋一摆，撂下他们走了。瓦尔转向丽琪。
 
 ===Original===
 “We seem to have fallen into good hands.”
@@ -180,7 +180,7 @@ Ricky was at the stove gingerly shifting a coffeepot as her brother stepped into
 
 ===Chinese===
 “看着是个好伙计。”
-“勒弗勒说他是数一数二的好手。有那么一点志气，也真下力气要把农场经营出个样子——这一带能这样的可没几个。都说他媳妇是个了不得的人物。拉斐尔（Rafael）家住着这宅子的时候，她就是这儿的厨娘兼管家。勒弗勒到现在还念叨他当年在这儿吃过的那两顿饭呢。萨姆跟我说，她正打算把咱们接手管起来。”
+“勒弗勒说他是数一数二的好手。有那么一点志气，也真下力气要把农场经营出个样子——这一带能这样的可没几个。都说他媳妇是个了不得的人物。拉斐尔家（the Rafaels）住着这宅子的时候，她就是这儿的厨娘兼管家。勒弗勒到现在还念叨他当年在这儿吃过的那两顿饭呢。萨姆跟我说，她正打算把咱们接手管起来。”
 “可我们雇不起——”丽琪开了腔。
 “我看出来了，这压根儿不是钱不钱的事。那位女士的性子可是说一不二。所以呢，丽琪，”他笑起来，“你们俩谁高谁低，就自己去争个明白吧。不过，露西兴许能给咱们寻个洗衣妇来。”
 ===Original===
@@ -289,7 +289,7 @@ Val nodded. Those bulging briefcases had apparently contained the dearest of his
 “嚯！”瓦尔感叹了一声。
 “可不是，我也是这个感觉。我就干脆问他在干什么，他却扯了句什么蓝胡子密室的浑话来打岔。反正他是打定主意要守住他那老秘密了——我还瞧见他偷偷把那把钥匙拴上了钥匙圈呢，他只当没人在看。”
 “这宅子可真不是个静养的好地方。”她哥哥一边动手刮摞碗碟，一边发表议论，“先是一位无名氏留下手帕当名片，接着鲁珀特又跟我们玩起了傅满洲。更别提还有那个浑身是刺、拒人千里的乡下小子，在本没有他什么事儿的园子里到处乱撞，偏偏叫我撞了个正着。”
-“那他到底长什么样？”姐姐一边往洗碗水里大手大脚地撒皂片，一边问。
+“那他到底长什么样？”妹妹一边往洗碗水里大手大脚地撒皂片，一边问。
 
 ===Original===
 “Oh, thin, and awfully brown. But not bad looking if it weren’t for his mouth and that scowl of his. And he very distinctly doesn’t like us. About my build, but quicker on his feet, tough looking. I wouldn’t care to try to stop him doing anything he wanted to do.”
@@ -309,9 +309,9 @@ He paused on the landing to pull back the tapestry curtain and open the windows 
 With an idea of escaping Ricky by joining his brother, Val hurried downstairs and headed kitchenward. But his sister was there before him looking over a collection of knives of various lengths.
 
 ===Chinese===
-接着他们上楼干活，瓦尔在姐姐极为严苛的调教之下，上了铺床这门手艺的头一课。照那规矩，床角必须方方正正，褶子要是不抚平，天就要塌下来似的。这项操练顺理成章地引出了下一桩——把随身行李里剩下的东西解开、归置好。等瓦尔拿丽琪三块抹布中的一块，倒退着下楼、边下边擦净身后的每一级台阶时，已经十点开外了。
+接着他们上楼干活，瓦尔在妹妹极为严苛的调教之下，上了铺床这门手艺的头一课。照那规矩，床角必须方方正正，褶子要是不抚平，天就要塌下来似的。这项操练顺理成章地引出了下一桩——把随身行李里剩下的东西解开、归置好。等瓦尔拿丽琪三块抹布中的一块，倒退着下楼、边下边擦净身后的每一级台阶时，已经十点开外了。
 他在楼梯平台上停了停，拉开绣帷，推开凹室座位上方的那几扇窗，放进清晨的新鲜空气，驱一驱长厅里的湿冷。他跪在那儿，望着鲁珀特从宅子那头绕过来。鲁珀特脱了外套，袖子几乎挽到肩头，脸颊上横着一道黑印，一道大口子差点把衬衫领子整个扯下来。他看上去又热又烦躁又疲惫，与其说像位祖祖辈辈素来“骑在马背上种地”的乡绅庄园主，不如说更像个打短工的。可他的步子里，却有一种前一天还缺着的轻快劲儿。
-瓦尔想躲开姐姐、到哥哥那儿搭把手，便匆匆下楼直奔厨房。不想姐姐又抢在他前头到了，正对着长短不一的一堆刀子挑挑拣拣。
+瓦尔想躲开妹妹、到大哥那儿搭把手，便匆匆下楼直奔厨房。不想妹妹又抢在他前头到了，正对着长短不一的一堆刀子挑挑拣拣。
 
 ===Original===
 “Preparing for a little murder or two?” Val asked casually.
@@ -323,7 +323,7 @@ She jumped and dropped a paring knife.
 “这是准备谋杀个把人吗？”瓦尔随口问道。
 她吓了一跳，削皮刀脱了手。
 “瓦尔，别这么吓人！你穿着网球鞋走来走去，好歹吹个口哨什么的。你一动我一点儿也听不见。我在找样剪花的东西。家里除了我那把剪刀，好像再没别的了，我才不拿它来干这个。”
-“用这个吧，丽琪小姐。”一只胖胖的黑手朝削皮刀那边比了比。
+“用这个吧，理查达小姐。”一只胖胖的黑手朝削皮刀那边比了比。
 
 ===Original===
 Just within the kitchen door stood a wide, a very wide, Negro woman. Her neat print dress was stiff with starch from a recent washing, and round gold hoops swung proudly from her ears. Her black hair, straightened by main force of arm, had been set again in stiff, corrugated waves of extreme fashion, but her broad placid face was both kind and serene.
@@ -333,9 +333,9 @@ Thus sternly admonished, Letty-Lou ducked her head shyly and murmured something 
 
 ===Chinese===
 厨房门里站着一位胖大、胖大得出奇的黑人妇人。她那身熨帖的印花布裙刚洗浆过，浆得硬挺挺的，两只耳朵上金圈环神气地晃来晃去。她的黑头发是靠着胳膊上的狠劲儿拉直的，又烫出一垄垄硬挺的波浪，时髦到了极点；可那张宽宽的、安详的脸盘，又和善，又平静。
-“俺是露西。”她自报家门，那份自在劲儿就别提了。“这个呢，”她一条胳膊伸到身后，拽出来一个姑娘——肤色起码浅了十成，身板薄了三十五成——“是俺妹子独一个的闺女，莱蒂-卢（Letty-Lou）。规矩点儿，莱蒂。你是想让丽琪小姐当你是沼泽里出来的、什么都不懂的傻丫头吗？”
+“俺是露西。”她自报家门，那份自在劲儿就别提了。“这个呢，”她一条胳膊伸到身后，拽出来一个姑娘——肤色起码浅了十成，身板薄了三十五成——“是俺妹子独一个的闺女，莱蒂-卢（Letty-Lou）。规矩点儿，莱蒂。你是想让理查达小姐当你是沼泽里出来的、什么都不懂的傻丫头吗？”
 被这么狠狠训了一通，莱蒂-卢羞答答地低下头，细声细气、有气无力地咕哝了一句什么。
-“莱蒂-卢，”她姨妈宣布道，“是来伺候你们一家的，丽琪小姐。伺候太太小姐们的活计，俺教得她足足的。擦啊洗啊这一套她拿手，都是俺一手调教出来的。”
+“莱蒂-卢，”她姨妈宣布道，“是来伺候你们一家的，理查达小姐。伺候太太小姐们的活计，俺教得她足足的。擦啊洗啊这一套她拿手，都是俺一手调教出来的。”
 
 ===Original===
 Letty-Lou looked at the floor and twisted her thin hands behind her back.
@@ -346,7 +346,7 @@ Letty-Lou looked at the floor and twisted her thin hands behind her back.
 ===Chinese===
 莱蒂-卢眼睛盯着地板，一双瘦手在背后绞来绞去。
 “可是，”丽琪不同意，“我们不打算雇人伺候，露西。”
-“这您就放心吧，丽琪小姐。您接的可不是个什么都不懂的外行。莱蒂-卢她懂活儿，做饭做得可不含糊。”
+“这您就放心吧，理查达小姐。您接的可不是个什么都不懂的外行。莱蒂-卢她懂活儿，做饭做得可不含糊。”
 “我们不能收下她。”瓦尔帮腔道，“露西，你一定得明白，我们没多少钱，付不起——”
 
 ===Original===
@@ -355,9 +355,9 @@ Letty-Lou looked at the floor and twisted her thin hands behind her back.
 “Miss ’Chanda, we’s Ralestone folks. Mah gran’ pappy Bob was own man to Massa Miles Ralestone. He fit in de wah longside o’ Massa Miles. An’ wen de wah was done finish’d, dem two com’ home to-gethah. Den Massa Miles, he call mah gran’pappy in an’ say, ‘Bob, yo’all is free an’ I’se a ruinated man. Heah is fiv’ dollahs gol’ money an’ yo’ kin hav’ youah hoss.’ An’ Bob, he say, ‘Cap’n Miles, dese heah Yankees done said I’se free but dey ain’t done said dat I ain’t a Ralestone man. W’at time does yo’all wan’ breakfas’ in de mornin’?’ An’ wen Massa Miles wen’ no’th to mak’ his fo’tune, he told Bob, ‘Bob, I’se leavin’ dis heah hous’ in youah keer.’ An’, Miss ’Chanda, we done look aftah Pirate’s Haven evah since, mah gran’pappy, mah pappy, Sam an’ me.”
 
 ===Chinese===
-“工钱！”露西愤愤地哼了一声，登时把他贬回了原形——一个无足轻重的小人物。“咱们说的可不是挣工钱的活计，雷尔斯通先生。莱蒂-卢不挣工钱，管她几顿饭吃食就是了。当然啦，丽琪小姐要是高兴，时不时赏她几件旧衣裳，她只管收下。莱蒂-卢也不是非得出去挣工钱，她爹的日子过得不赖。可丽琪小姐总不能就凭那双小手，一个人照管这么大座宅子吧？咱们是雷尔斯通家的人。莱蒂-卢，围裙系上，干活去。”
+“工钱！”露西愤愤地哼了一声，登时把他贬回了原形——一个无足轻重的小人物。“咱们说的可不是挣工钱的活计，雷尔斯通先生。莱蒂-卢不挣工钱，管她几顿饭吃食就是了。当然啦，理查达小姐要是高兴，时不时赏她几件旧衣裳，她只管收下。莱蒂-卢也不是非得出去挣工钱，她爹的日子过得不赖。可理查达小姐总不能就凭那双小手，一个人照管这么大座宅子吧？咱们是雷尔斯通家的人。莱蒂-卢，围裙系上，干活去。”
 “可我们不能就这么收下她。”丽琪做了最后一回抗议。
-“丽琪小姐，咱们是雷尔斯通家的人。俺爷爷鲍勃（Bob），当年就是迈尔斯·雷尔斯通老爷跟前贴身的自家人，跟着迈尔斯老爷一同当兵打仗。仗打完了，爷儿俩结伴回的家。后来迈尔斯老爷把俺爷爷叫进屋去，说：‘鲍勃，你们如今都自由了，我也成了个破了产的人。这儿是五块金币，你那匹马也归你了。’鲍勃就说：‘迈尔斯上尉，这帮北佬是说了俺自由了，可他们没说俺就不是雷尔斯通家的人了。明儿早上您几时用早饭？’后来迈尔斯老爷北上谋前程，临走吩咐鲍勃：‘鲍勃，这座宅子就托付给你照看了。’丽琪小姐，打那时起，俺们——俺爷爷、俺爹、萨姆和俺——就一直照看着海盗居，一天也没断过。”
+“理查达小姐，咱们是雷尔斯通家的人。俺爷爷鲍勃（Bob），当年就是迈尔斯·雷尔斯通老爷跟前贴身的自家人，跟着迈尔斯老爷一同当兵打仗。仗打完了，爷儿俩结伴回的家。后来迈尔斯老爷把俺爷爷叫进屋去，说：‘鲍勃，你们如今都自由了，我也成了个破了产的人。这儿是五块金币，你那匹马也归你了。’鲍勃就说：‘迈尔斯上尉，这帮北佬是说了俺自由了，可他们没说俺就不是雷尔斯通家的人了。明儿早上您几时用早饭？’后来迈尔斯老爷北上谋前程，临走吩咐鲍勃：‘鲍勃，这座宅子就托付给你照看了。’理查达小姐，打那时起，俺们——俺爷爷、俺爹、萨姆和俺——就一直照看着海盗居，一天也没断过。”
 
 ===Original===
 Ricky held out her hand. “I’m sorry, Lucy. You see, we don’t understand very well, we’ve been away so long.”
@@ -366,5 +366,5 @@ Letty-Lou stayed.
 
 ===Chinese===
 丽琪伸出手去。“对不起，露西。你知道，我们离开得太久，好多事都不懂了。”
-露西碰了碰丽琪的手，随后不顾那一身分量，屈膝行了个礼。“不打紧的，丽琪小姐，你们是自家人哪。”
+露西碰了碰丽琪的手，随后不顾那一身分量，屈膝行了个礼。“不打紧的，理查达小姐，你们是自家人哪。”
 莱蒂-卢留了下来。

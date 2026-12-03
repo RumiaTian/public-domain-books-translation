@@ -48,11 +48,11 @@ The Disentanglement of the Me / 自我之解缠
 
 「『这样的灵修我已行了整整一年，不久我便要离开我在松林里的那间修室了。』
 
-「『你说什么？你要离开我们这一带了？不，不；留下来罢，哈立德。来，与我同住在隐庐里。回到母会（Mother Church）来罢；莫再回到那邪恶的世间去。哈立德啊，我们必须承受真主（Allah）的国，可我们若是像林中那些游荡者那样做无政府主义者，便承受不了。你且默念人生的渺小与无常。』
+「『你说什么？你要离开我们这一带了？不，不；留下来罢，哈立德。来，与我同住在隐庐里。回到慈母教会（Mother Church）来罢；莫再回到那邪恶的世间去。哈立德啊，我们必须承受真主（Allah）的国，可我们若是像林中那些游荡者那样做无政府主义者，便承受不了。你且默念人生的渺小与无常。』
 
 「『可它正在我们之内，我的兄弟啊，可以使它变得重大而永恒。』
 
-「『是的，诚然，在母会的怀抱之中。回到你母亲那里来罢——到隐庐来罢——让我们一同度过此生。』
+「『是的，诚然，在慈母教会的怀抱之中。回到你母亲那里来罢——到隐庐来罢——让我们一同度过此生。』
 
 「『那么，倘若末了你发觉我是对的，你将如何？』
 
@@ -86,7 +86,7 @@ The Disentanglement of the Me / 自我之解缠
 
 「『可在修道院里——走近些，我要畅所欲言——修道院里也有修鞋匠与鞋匠之分。那里头也有许多不敬神的事，许多背信弃义，许多敷衍了事的修补活儿。哎呀，我不该这样说的。宽恕我罢，真主！可我答应过你，要把整件事的原委都讲出来。所以，我要畅所欲言。在修道院过了几年——那是些试炼与悲愁的年头——我染上了一场凶险的热病。院长见我痊愈之望甚微，便不肯去请医师。于是，我缠绵病榻数周，受尽口渴、灼痛与饥饿的折磨。我在谵妄之中胡言乱语。他们告诉我，我也把自己泄漏了出去。我那些修士兄弟们，竟在我受苦之时，把我所讲的那桩情事当作一桩丑闻。他们说我曾在圣母（the Holy Virgin）面前暴露我的伤口与我破碎的心，说我曾在临终的病榻上在心思与言语中犯了罪。真主饶恕他们罢。或许有之；因为我既不知自己说了什么，也不知自己做了什么。可待我痊愈之后，我便下定决心，既不留在修道院，也不回到世间去。那邪恶的世间，我已把它那染毒的罗网，从我身上彻底解开。我来到这隐庐，来到此地。而自第二次迁居以来，直至如今，我再不曾认识疾病，也不曾认识忧愁，更不曾认识那比这两者都更糟的背信弃义。真主当受赞美！一个人的族人、兄弟、情人、朋友，都是妨碍与烦扰。我们什么也不是，什么也不是：真主才是一切。真主是唯一的真实。唯在真主之中，才是我的避难所。这便是我故事的梗概。若不是喜欢你，我绝不会把它讲出来，更不会讲得这般畅快。你且把它，连同人生的渺小与无常，一同默念罢。这世上网罗一张，而且是一张坏的网罗。因为它不能把我们留住到足够久，久到学会喜欢它。那是一张修鞋匠的网罗。这世上满是修鞋匠，哈立德啊。离它远去罢；做一个理想的匠人——做一个走极端的人——做一个纯粹主义者——来与我同住罢。让我们的灵魂在虔诚中合一，让我们的心在爱中合一。来罢，让我们一同耕耘栽培这座葡萄园。』
 
-「说着他牵起我的手，领我看一间小室，里头陈设着一张毛毡垫、一方马斯纳德（*masnad*，即靠枕），和一把椅子。『这间小室，』他说，『是那位主教大人来这里做三周灵修时所住过的。你若肯来，它便是你的了；这是隐庐里最好的一间。如今，让我们去礼拜堂走走。』我随他进去，待我们要出来时，我孩气地向他讨一片圣饼。他随即取来了那只盒子，请我随心意取用，并把一只手搭在我肩上，用他那慈和的目光将我环视一周，说道：『真主光照你的心，哈立德啊。』『真主听允你的祷告，』我答道。我们便含泪而别。」
+「说着他牵起我的手，领我看一间小室，里头陈设着一张毛毡垫、一方马斯纳德（*masnad*，即倚枕），和一把椅子。『这间小室，』他说，『是那位主教大人来这里做三周灵修时所住过的。你若肯来，它便是你的了；这是隐庐里最好的一间。如今，让我们去礼拜堂走走。』我随他进去，待我们要出来时，我孩气地向他讨一片圣饼。他随即取来了那只盒子，请我随心意取用，并把一只手搭在我肩上，用他那慈和的目光将我环视一周，说道：『真主光照你的心，哈立德啊。』『真主听允你的祷告，』我答道。我们便含泪而别。」
 
 ===Original===
 Here Khalid bursts in ecstasy about the higher spiritual kingdom, and chops a little logic about the I and the not-I, the Reality and the non-Reality.—“God,” says the Hermit. “Thought,” says the Idealist, “that is the only Reality.” And what is Thought, and what is God, and what is Matter, and what is Spirit? They are the mysterious vessels of Life, which are always being filled by Love and emptied by Logic. “The external world,” says the Materialist—“Does not exist,” says the Idealist. “ ’Tis immaterial if it does or not,” says the Hermit. And what if the three are wrong? The Universe, knowable and unknowable, will it be affected a whit by it? If the German Professor’s Chair of Logic and Philosophy were set up in the Hermitage, would anything be gained or lost? Let the *I* deny the stars, and they will nevertheless roll in silence above it. Let the not-I crush this I, this “thinking reed,” and the higher universal I, rising above the stars and flooding the sidereal heavens with light, will warm, remold, and regenerate the world.

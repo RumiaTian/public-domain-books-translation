@@ -130,11 +130,11 @@ The astute Mrs. Gotfry might have added, And if you do not feel like walking, t
 On the following day they visit Sheikh Taleb, who is introduced to us by Shakib in these words:
 
 ===Chinese===
-「去罢，哈立德，试着睡一睡。要是睡不着，就试着写点东西。要是写不出来，就读书。要是既读不进、又写不出、又睡不着，那么——穿上鞋，出去散散步罢。晚安。好啦。晚安。可别忘了，我们明天还得去拜访塔利布长老（Sheikh Taleb）。」
+「去罢，哈立德，试着睡一睡。要是睡不着，就试着写点东西。要是写不出来，就读书。要是既读不进、又写不出、又睡不着，那么——穿上鞋，出去散散步罢。晚安。好啦。晚安。可别忘了，我们明天还得去拜访塔列布长老（Sheikh Taleb）。」
 
 精明的戈特弗里夫人满可以再加上一句：你若不想散步，不妨到巴拉达河（River Barada）里去泡一泡。不过她那番话，说实话，对哈立德已是够冷的一盆冷水了。话说回来，为了在我们的史书中做到公正而周全，我们必须在此记上一笔：那一夜，她自己也是没有、也不可能睡着的。哈立德会成为巴哈伊教的一位好使徒、顺便也成为一位好伴侣——这个念头，悄悄钻进了她正想读的那本书每一页的字里行间。
 
-次日，他们去拜访塔利布长老，关于此人，沙基布向我们作了如下介绍：
+次日，他们去拜访塔列布长老，关于此人，沙基布向我们作了如下介绍：
 
 ===Original===
 “A Muslim, like Socrates, who educates not by lesson, but by going about his business. He seldom deigns to write; and yet, his words are quoted by every writer of the day, and on every subject sacred and profane. His good is truly magnetic. He is a man who lives after his own mind and in his own robes; an Arab who prays after no Imam, but directly to Allah and his Apostle; a scholar who has more dryasdust knowledge on his finger ends than all the ulema of Cairo and Damascus; a philosopher who would not give an orange peel for the opinion of the world; an ascetic who flees celebrity as he would the plague; a sage who does not disdain to be a pedagogue; an eccentric withal to amuse even a Diogenes:﻿—this is the noted Sheikh Taleb of Damascus, whom Mrs. Gotfry once met at Abbas Effendi’s in Akka, and whom she was desirous of meeting again. When we first went to visit him, this charming lady and Khalid and I, we had to knock at the door until his neighbour peered from one of the windows above and told us that the Sheikh is asleep, and that if we would see him, we must come in the evening. I learned afterwards that he, reversing the habitual practice of mankind, works at night and sleeps during the day.
@@ -142,7 +142,7 @@ On the following day they visit Sheikh Taleb, who is introduced to us by Shakib 
 “We return in the evening. And the Sheikh, with a lamp in his hand, peers through a small square opening in the door to see who is knocking. He knew neither Khalid nor myself; but Mrs. Gotfry﻿—‘Eigh!’ he mused. And as he beheld her face in the lamplight he exclaimed ‘*Marhaba* (welcome)! *Marhaba!*’ and hastened to unbolt the door. We are shown through a dark, narrow hall, into a small court, up to his study. Which is a three-walled room﻿—a sort of stage﻿—opening on the court, and innocent of a divan or a settle or a chair. While he and Mrs. Gotfry were exchanging greetings in Persian, I was wondering why in Damascus, the city of seven rivers and of poetry and song, should there be a court guilty like this one of a dry and dilapidated fountain. I learned afterwards, however, that the Sheikh can not tolerate the noise of the water; and so, suffering from thirst and neglect, the fountain goes to ruin.
 
 ===Chinese===
-「一位穆斯林，宛如苏格拉底（Socrates），他不以说教来教导人，而是以自行其是来教导人。他很少肯动笔写；然而他的话，却被当今每一位作家所援引，不论题材是神圣还是世俗。他的善真正具有磁性般的吸引力。他是一个按自己的心思过活、穿自己那身长袍的人；一个阿拉伯人，他不随任何伊玛目（Imam）礼拜，而是径直向真主（Allah）及其使徒祷告；一位学者，他指尖上积存的故纸学问，比开罗（Cairo）与大马士革所有的乌里玛加起来还要多；一位哲人，别人对他有何看法，他连一个橘子皮都不肯换；一位苦行者，他躲避名声一如躲避瘟疫；一位圣贤，却不屑于做个教书匠；兼之又是个怪人，足以逗乐哪怕一个第欧根尼（Diogenes）：——这便是大名鼎鼎的大马士革塔利布长老，戈特弗里夫人曾在阿卡（Akka）的阿巴斯·埃芬迪处与他相识，并一直盼望能再与他相见。我们头一回登门拜访时——这位迷人的夫人、哈立德，还有我——我们在门外敲了又敲，直敲到他的邻居从楼上的一扇窗里探出头来，告诉我们长老正在睡觉，我们若想见他，须得傍晚再来。我后来才知道，他颠倒世人惯常的作息，夜里工作，白天睡觉。
+「一位穆斯林，宛如苏格拉底（Socrates），他不以说教来教导人，而是以自行其是来教导人。他很少肯动笔写；然而他的话，却被当今每一位作家所援引，不论题材是神圣还是世俗。他的善真正具有磁性般的吸引力。他是一个按自己的心思过活、穿自己那身长袍的人；一个阿拉伯人，他不随任何伊玛目（Imam）礼拜，而是径直向真主（Allah）及其使徒祷告；一位学者，他指尖上积存的故纸学问，比开罗（Cairo）与大马士革所有的乌里玛加起来还要多；一位哲人，别人对他有何看法，他连一个橘子皮都不肯换；一位苦行者，他躲避名声一如躲避瘟疫；一位圣贤，却不以做教书匠为耻；兼之又是个怪人，足以逗乐哪怕一个第欧根尼（Diogenes）：——这便是大名鼎鼎的大马士革塔列布长老，戈特弗里夫人曾在阿卡（Akka）的阿巴斯·埃芬迪处与他相识，并一直盼望能再与他相见。我们头一回登门拜访时——这位迷人的夫人、哈立德，还有我——我们在门外敲了又敲，直敲到他的邻居从楼上的一扇窗里探出头来，告诉我们长老正在睡觉，我们若想见他，须得傍晚再来。我后来才知道，他颠倒世人惯常的作息，夜里工作，白天睡觉。
 
 「我们傍晚再来。长老手执一盏灯，从门上一个小方孔里张望，看是谁在敲门。他既不认得哈立德，也不认得我；可戈特弗里夫人——『哎！』他沉吟道。待他在灯光下看清了她的脸，便喊道：『*Marhaba*（欢迎）！*Marhaba*！』赶忙去拔了门闩。我们被领着穿过一间昏暗狭窄的门厅，进入一个小小的庭院，再上楼到他的书房。那是一间只有三面墙的屋子——好比一个戏台——朝庭院敞开，既无长沙发，也无靠背椅，连一把椅子也没有。他与戈特弗里夫人用波斯语互致问候时，我却在纳闷：大马士革这座七河之城、诗与歌之城，何以会有这样一个庭院，犯了像眼前这般——干涸而破败的喷泉——的罪过？不过我后来才知道，长老不能忍受水声；于是那喷泉因干渴和冷落，遂日渐倾圮。
 
@@ -210,7 +210,7 @@ On the following day they visit Sheikh Taleb, who is introduced to us by Shakib 
 “This does not mean that he cares much if we do or not. But in our country, in the Orient, even a Diogenes does not disdain to handle the coin of affability. We are always meekly asked, even by the most supercilious, to overlook shortcomings, and condone.
 
 ===Chinese===
-「他表达了对哈立德的好感，并劝他在大马士革说话要小心，倘若他爱惜自己的性命的话。『我老了，』他接着说，『乌里玛们并不认为我的肉配作祭牲。可你年轻、又肥嫩——一只鲜嫩的周岁羔羊——啊，小心着些罢，哈立德长老。再者，我并不直接对众人讲话。我借圣徒与德尔维希（dervish）之口对他们讲。众人是不信一个哲学家的；可圣徒呢，哪怕他攻击信仰中最神圣的诚命，他们也会信。而大马士革正是头巾之窝——绿的，以及别的颜色的。所以，小心哪，我的孩子。』
+「他表达了对哈立德的好感，并劝他在大马士革说话要小心，倘若他爱惜自己的性命的话。『我老了，』他接着说，『乌里玛们并不认为我的肉配作祭牲。可你年轻、又肥嫩——一只鲜嫩的周岁羔羊——啊，小心着些罢，哈立德长老。再者，我并不直接对众人讲话。我借圣徒与德尔维希（dervish）之口对他们讲。众人是不信一个哲学家的；可圣徒呢，哪怕他攻击信仰中最神圣的诫命，他们也会信。而大马士革正是头巾之窝——绿的，以及别的颜色的。所以，小心哪，我的孩子。』
 
 「戈特弗里夫人随即请求与长老私下说一分钟话。他在与她一同退到庭院去之前，在一堆发霉的大部头里翻找，从底下抽出几本泛黄的小册子——一本论《闪语族字母之比较研究》，一本论《哈里发之权利》——其学问之博洽可见一斑——他把这些册子在膝盖上掸了掸灰，呈给我们，说道：『请勿严责我们。』
 

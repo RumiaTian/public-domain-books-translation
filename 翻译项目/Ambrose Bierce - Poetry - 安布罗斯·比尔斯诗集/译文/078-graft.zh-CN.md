@@ -1,4 +1,4 @@
-## “Graft” / 「贪黩」
+## “Graft” / “贪黩”
 ===Original===
 
 Cuba, our pupil, let thy glory shine﻿—

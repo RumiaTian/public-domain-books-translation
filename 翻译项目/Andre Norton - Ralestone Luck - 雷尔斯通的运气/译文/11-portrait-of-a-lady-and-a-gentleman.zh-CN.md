@@ -1,4 +1,4 @@
-## IX Portrait of a Lady and a Gentleman / 淑女与绅士的肖像
+## IX Portrait of a Lady and a Gentleman / IX 淑女与绅士的肖像
 
 ===Original===
 Rupert had dismissed Val’s story of what he had seen in the hall in a very lofty manner. When his brother had persisted in it, Rupert suggested that Val had better keep out of the sun in the morning. For no trace of the thing which had troubled the house remained.

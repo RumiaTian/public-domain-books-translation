@@ -5,4 +5,4 @@ The sky is a concave mirror in which Man sees his own distorted image and seeks 
 
 ===Chinese===
 
-苍穹是一面凹镜，「人」在里头照见自己扭曲的影像，便急着去讨好它。
+苍穹是一面凹镜，“人”在里头照见自己扭曲的影像，便急着去讨好它。

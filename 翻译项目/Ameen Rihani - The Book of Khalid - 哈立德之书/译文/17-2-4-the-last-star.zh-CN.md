@@ -6,7 +6,7 @@ The Last Star / 末星
 Is it not an ethnic phenomenon that a descendant of the ancient Phoenicians can not understand the meaning and purport of the Cash Register in America? Is it not strange that this son of Superstition and Trade can not find solace in the fact that in this Pyx of Business is the Host of the Demiurgic Dollar? Indeed, the omnipresence and omnipotence of it are not without divine significance. For can you not see that this Cash Register, this Pyx of Trade, is prominently set up on the altar of every institution, political, moral, social, and religious? Do you not meet with it everywhere, and foremost in the sanctuaries of the mind and the soul? In the Societies for the Diffusion of Knowledge; in the Social Reform Propagandas; in the Don’t Worry Circles of Metaphysical Gymnasiums; in Alliances, Philanthropic, Educational; in the Board of Foreign Missions; in the Sacrarium of Vaticinatress Eddy; in the Church of God itself;—is not the Cash Register a divine symbol of the credo, the faith, or the idea?
 
 ===Chinese===
-一个古代腓尼基人（Phoenicians）的后裔，竟领会不了美国那台「收银机」（Cash Register）的意义与用意，这难道不是一种种族学上的奇观么？这一个迷信与贸易之子，竟不能在这桩买卖的「圣体盒」（Pyx）里盛着「造化美元」（Demiurgic Dollar）的圣体一事之中找到慰藉，这岂不古怪？诚然，它的无所不在与无所不能，并非没有神圣的意味。因为难道你看不见——这台收银机，这台贸易的圣体盒，赫然被供在每一类机构——政治的、道德的、社会的、宗教的——的祭坛之上么？难道你不是处处遇见它，且 foremost 在心智与灵魂的圣所之内最先遇见它么？在「知识传播会」里；在「社会改革宣传团」里；在「玄学体操馆」的「莫愁圈」里；在种种慈善的、教育的「联合会」里；在「海外布道部」里；在女预言家艾迪夫人（Vaticinatress Eddy）的圣龛里；甚至在真主自己的教会里——难道这台收银机不正是那信条、那信仰、或那理念的神圣象征么？
+一个古代腓尼基人（Phoenicians）的后裔，竟领会不了美国那台「收银机」（Cash Register）的意义与用意，这难道不是一种种族学上的奇观么？这一个迷信与贸易之子，竟不能在这桩买卖的「圣体盒」（Pyx）里盛着「造化美元」（Demiurgic Dollar）的圣体一事之中找到慰藉，这岂不古怪？诚然，它的无所不在与无所不能，并非没有神圣的意味。因为难道你看不见——这台收银机，这台贸易的圣体盒，赫然被供在每一类机构——政治的、道德的、社会的、宗教的——的祭坛之上么？难道你不是处处遇见它，且首当其冲地在心智与灵魂的圣所之内遇见它么？在「知识传播会」里；在「社会改革宣传团」里；在「玄学体操馆」的「莫愁圈」里；在种种慈善的、教育的「联合会」里；在「海外布道部」里；在女预言家艾迪夫人（Vaticinatress Eddy）的圣龛里；甚至在真主自己的教会里——难道这台收银机不正是那信条、那信仰、或那理念的神圣象征么？
 
 ===Original===
 “To trade, or not to trade,” Hamlet-Khalid exclaims, “that is the question: whether ’tis nobler in the mind to suffer, etc., or to take arms against the Cash Registers of America, and by opposing end—” What? Sacrilegious wretch, would you set your face against the divinity in the Holy Pyx of Trade? And what will you end, and how will You end by it? An eternal problem, this, of opposing and ending. But before you set your face in earnest, we would ask you to consider if the vacancy or chaos which is sure to follow, be not more pernicious than what you would end. If you are sure it is not, go ahead, and we give you Godspeed. If you have the least doubt about it—but Khalid is incapable now of doubting anything. And whether he opposes his theory of immanent morality to the Cash Register, or to Democracy, or to the ruling powers of Flunkeydom, we hope He will end well. Such is the penalty of revolt against the dominating spirit of one’s people and ancestors, that only once in a generation is it attempted, and scarcely with much success. In fact, the first who revolts must perish, the second, too, and the third, and the fourth, until, in the course of time and by dint of repetition and resistance, the new species of the race can overcome the forces of environment and the crushing influence of conformity. This, we know, is the biological law, and Khalid must suffer under it. For, as far as our knowledge extends, he is the first Syrian, the ancient Lebanon monks excepted, who revolted against the ruling spirit of his people and the dominant tendencies of the times, both in his native and his adopted Countries.
@@ -68,23 +68,23 @@ Here be rhymed truth, at least, which can boast of not being poetry. Ay, in this
 ===Chinese===
 因为我们这位抄写人，乃是阿拉伯诗歌「现代派」的合唱长（choragus）。而他这一部「迪万」（Diwan，诗集）可说是一份押韵的清单，罗列着现代科学的一切发明与发现，以及美洲的一切奇观。他还出版过别的几部迪万，在其中，法兰西的病态被戴上《一千零一夜》（*Arabian Nights*）的桂冠。因为这现代派本有两片对立的羽翼，为两股对立之力所推动：科学是其一片的原动力，拜伦（Byron）与德·缪塞（De Musset）则是其另一片的灵感天才。我们若不在此给出这部迪万的几个明亮的样品，便既对不起我们这位编者的职分，也对不起我们的朋友。事实上，我们也颇替读者惋惜——限于篇幅，不能从其中给他们抄出几首完整的卡西达（*qasidas*，阿拉伯颂诗）。对于有幸能读能懂原文的人，我们且指出那首《咏留声机》（Ode to the Phonograph），它是这样开篇的：
 
-『哦，留声机啊，你这我们时代之奇观，
-　　　　你那蜡制的舌头，竟能如我一般押韵而歌。』
+「哦，留声机啊，你这我们时代之奇观，
+　　　　你那蜡制的舌头，竟能如我一般押韵而歌。」
 
 另有一首咏布鲁克林大桥（Brooklyn Bridge），其开篇几行如下：
 
-『哦，布鲁克林大桥，多少回我在你背上
-　　　　徒步踱过；也曾有一次，乘马车越你而过。』
+「哦，布鲁克林大桥，多少回我在你背上
+　　　　徒步踱过；也曾有一次，乘马车越你而过。」
 
 最后，是那首题作《论现代科学之德性与利益》的大诗，我们记得其中这几组对句：
 
-『气球与飞艇，自天而降，
+「气球与飞艇，自天而降，
 　　　　将如夏日苍蝇一般多见。
 
 　　　　⋮
 
-　　　　「电力、蒸汽，与压缩之空气，
-　　　　终将携我们升上天堂，我发誓。」』
+　　　　『电力、蒸汽，与压缩之空气，
+　　　　终将携我们升上天堂，我发誓。』」
 
 这里头至少有押韵的真理可言，可以自夸之处唯在不算是诗。是啊，沙基布此刻正把这部手稿——连同穆太奈比一起——压进他箱底，为的是躲过贝鲁特港口关员那「蛇怪之触」（Basilisk touch）；而现代派的全部希望，也都打包在其中了。装罢，沙基布，只管装罢；因为无论是在米娜宫（Mena House），还是在开罗的哈希什（hashish）烟寮里，「未来」都在向你举杯，都在做着它的鸦片之梦，梦见你、梦见你和你的学派。而哈立德这厢只木然坐在自己的箱子上，伊姆-汉娜在烧最后一顿穆贾达拉。
 
@@ -134,7 +134,7 @@ Here, then, with our young Seer and our Scribe, we bid New York farewell, and ea
 “These dealers in tin and amber, these manufacturers of glass and purple, these developers of a written language, first gave the impetus to man’s activity and courage and intelligence. And this activity of the industry and will is not dead in man. It may be dead in us Syrians, but not in the Americans. In their strenuous spirit it rises uppermost. After all, I must love the Americans, for they are my Phoenician ancestors incarnate. Ay, there is in the nature of things a mysterious recurrence which makes for a continuous, everlasting modernity. And I believe that the spirit which moved those brave sea-daring navigators of yore, is still working lustily, bravely, but alas, not joyously—bitterly, rather, selfishly, greedily—behind the steam engine, the electric motor, the plough, and in the clinic and the studio as in the Stock Exchange. That spirit in its real essence, however, is as young, as puissant today as it was when the native of Byblus first struck out to explore the seas, to circumnavigate Africa, to discover even America!”
 
 ===Chinese===
-「这些贩锡贩琥珀的商人，这些造玻璃、造紫红的工匠，这些书面语言的开拓者，头一个给了人类的活动、勇气与智慧以推动之力。而这股产业与意志的活动力，在人身上并未死去。它或许在我们叙利亚人身上已死，但在美国人身上并未死去。在他们那股奋发的精神里，它升到了最上面。说到底，我不得不爱美国人，因为他们正是我腓尼基祖宗的化身。是啊，事物的本性之中，有一种神秘的「复返」，由此成就了一种连绵不绝、永恒常新的「现代性」。并且我相信，那曾推动昔日那些勇悍无畏的航海家的精神，今日仍在卖力地、勇敢地——可唉，并不欢快地——倒毋宁说是辛酸地、自私地、贪婪地——在蒸汽机、电动机、犁铧的背后，在诊所与画室之中，一如在证券交易所里一样地运转着。然而这精神，论其真髓，今日仍是当年毕布罗斯（Byblus）土人头一回扬帆探海、环航非洲、甚至发现美洲之时那般年轻、那般强有力的！」
+「这些贩锡贩琥珀的商人，这些造玻璃、造紫红的工匠，这些书面语言的开拓者，头一个给了人类的活动、勇气与智慧以推动之力。而这股产业与意志的活动力，在人身上并未死去。它或许在我们叙利亚人身上已死，但在美国人身上并未死去。在他们那股奋发的精神里，它升到了最上面。说到底，我不得不爱美国人，因为他们正是我腓尼基祖宗的化身。是啊，事物的本性之中，有一种神秘的「复返」，由此成就了一种连绵不绝、永恒常新的「现代性」。并且我相信，那曾推动昔日那些勇悍无畏的航海家的精神，今日仍在卖力地、勇敢地——可唉，并不欢快地——倒毋宁说是辛酸地、自私地、贪婪地——在蒸汽机、电动机、犁铧的背后，在诊所与画室之中，一如在证券交易所里一样地运转着。然而这精神，论其真髓，今日仍是当年比布鲁斯（Byblus）土人头一回扬帆探海、环航非洲、甚至发现美洲之时那般年轻、那般强有力的！」
 
 ===Original===
 And what in the end might Khalid discover for us or for himself, at least, in his explorations of the Spirit-World? What Colony of the chosen sons of the young and puissant Spirit, on some distant isle beyond the seven seas, might he found? To what far, silent, undulating shore, where “a written language is the instrument only of the lofty expressions and aspirations of the soul” might he not bring us? What Cape of Truth in the great Sea of Mystery might we not be able to circumnavigate, if only this were possible of the language of man?

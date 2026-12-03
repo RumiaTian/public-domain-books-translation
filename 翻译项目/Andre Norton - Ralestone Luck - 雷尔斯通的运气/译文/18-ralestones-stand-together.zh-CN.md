@@ -1,4 +1,4 @@
-## XVI Ralestones Stand Together / 雷尔斯通人团结一心
+## XVI Ralestones Stand Together / XVI 雷尔斯通人团结一心
 
 ===Original===
 “I like Louisiana,” drawled Holmes lazily from his perch on the window-seat. “The most improbable things happen here. One finds secret passages under houses and medieval war swords stuck in drains. Then there are ‘things that go boomp in the night,’ too. It might be worth settling down here﻿—”
@@ -239,17 +239,17 @@ It was Lucy of all people who aided fortune to give him his opportunity.
 
 “Ah don’ know. But I’se a-goin’ to fin’ out!” she stated with ominous determination. “How’s Ah a-goin’ to git mah ironin’ done when dere ain’t no heat fo’ de iron? Ah asks yo’ dat!”
 ===Chinese===
-“瓦尔先生，”此时汽车驶出私家车道的声音宣告进城一行人已经动身，露西在门口通报，“灯又灭啦。”
+“瓦尔少爷，”此时汽车驶出私家车道的声音宣告进城一行人已经动身，露西在门口通报，“灯又灭啦。”
 
 “保险丝又烧了？这礼拜第二根了。又是谁在搞鬼？”他问。
 
-“全怪这个不成器的东西！”她从蓬蓬松松的裙子后头，把她二儿子从藏身处拖了出来——一个巧克力色的小娃娃，大名堂而皇之叫作古斯塔夫·阿道弗斯，平日里都喊他“道夫”。这会儿他抽抽噎噎哭得正响，眼睛直勾勾地盯着瓦尔，仿佛瓦尔是鞑靼国来的总监刑官。“你自己跟瓦尔先生招来，你干了啥好事！”当妈的下令，还使劲摇了他一把，好叫命令更有分量。
+“全怪这个不成器的东西！”她从蓬蓬松松的裙子后头，把她二儿子从藏身处拖了出来——一个巧克力色的小娃娃，大名堂而皇之叫作古斯塔夫·阿道弗斯，平日里都喊他“道夫”。这会儿他抽抽噎噎哭得正响，眼睛直勾勾地盯着瓦尔，仿佛瓦尔是鞑靼国来的总监刑官。“你自己跟瓦尔少爷招来，你干了啥好事！”当妈的下令，还使劲摇了他一把，好叫命令更有分量。
 
-“我啥也没干，”道夫哭嚎着。“是萨姆，他给了我那个铜子儿，说，‘咱来玩个乐儿。’我就把铜子儿塞进那小窟窿里，然后娘就把我逮住了。”
+“俺啥也没干，”道夫哭嚎着。“是萨姆，他给了俺那个铜子儿，说，‘咱来玩个乐儿。’俺就把铜子儿塞进那小窟窿里，然后娘就把俺逮住了。”
 
 “露西，看着倒像是道夫吃了亏，”瓦尔说。“萨姆上哪儿去了？”
 
-“我不知道。可我非把他揪出来不可！”她撂下话，口气凶得瘆人。“灯灭了熨斗没热气，我的烫衣活儿还怎么干？我问你呢！”
+“俺不知道。可俺非把他揪出来不可！”她撂下话，口气凶得瘆人。“灯灭了熨斗没热气，俺的烫衣活儿还怎么干？俺问你呢！”
 
 ===Original===
 “There are some fuses in the pantry and Jeems will put one in for you,” Val promised.

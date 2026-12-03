@@ -30,7 +30,7 @@ Revolutions Within and Without / 内在与外在的革命
 ===Chinese===
 「『没有宗教改革，便没有革命，』一位德国哲学家说。此言不虚。因为束缚我们的枷锁，在良心未得解放之前，是挣不脱的。一场政治革命，必先有一场精神革命为之先导，方能留下些许恒久的功效。否则，事物必将复归到先前的腐朽之态——此乃确凿，一如真主（Allah）活着。可是请注意，我并非叫你们去砍倒那些篱笆；去刈平那些荆棘之田；去拔除那些淫秽之草；不：我只求你们从中穿过去，再走出来，永不再回。把你在那儿的小小田产卖了吧，若有的话；随便什么价都卖：白送也行，任凭死人去埋葬他们的死人。莫再到那些荆棘之田里去劳作，余下的，自有真主与造化去料理。
 
-「我所主张的，是一场以迁徙来完成的改革。这件事，可以悄悄地、和平地办成。我不带火，亦不带剑：我只说一句话：立志且行之；决断且照你的决断去做。国家的革命之前，先有心灵的迁徙，我的兄弟们。灵魂必须自由，心智也必须自由，然后一个人方有资格去做一个自由政府的成员，方能正当享受其权利、尽其子民之义务。然而一个手握选票的奴隶，我的兄弟们哪，乃日头之下最可悲的一幕景象。并且要记得，那《宪法》、那统一派（Unionists）、那新闻界，都不能给你这种精神上的自由——除非你自己醒过来、迁徙出去。上高地来罢：这儿有你们每人的产业；这里有葡萄园可种。把荆棘之田与沼泽抛在身后；一无所憾。从教长（sheikhs）与乌里玛（ulema）的迷信之中走出来；从苏菲派（sufis）那些贫瘠的迷宫之中走出来；从神学家与祭司们那致命的沼泽之中走出来：迁徙罢！在这场道德的奋斗里，我们每一个人都该做一名尼亚齐（Niazi）；在这场精神的革命里，都该做一名恩维尔（Enver）。再加上一点点意志力、一点点英雄气概，加在我方才所举的、我们先人那些扎实的德行之上，东方便不再是商业欧洲所轻蔑、所盘剥的对象了。那时我们将与欧洲人并肩而立。是啊，凭着我们终将学会运用的科学遗产，再加上我们那除去蛛网、涤除一净的灵性，我们甚至要站得比美国人与欧洲人更高。」——
+「我所主张的，是一场以迁徙来完成的改革。这件事，可以悄悄地、和平地办成。我不带火，亦不带剑：我只说一句话：立志且行之；决断且照你的决断去做。国家的革命之前，先有心灵的迁徙，我的兄弟们。灵魂必须自由，心智也必须自由，然后一个人方有资格去做一个自由政府的成员，方能正当享受其权利、尽其子民之义务。然而一个手握选票的奴隶，我的兄弟们哪，乃日头之下最可悲的一幕景象。并且要记得，那《宪法》、那统一派（Unionists）、那新闻界，都不能给你这种精神上的自由——除非你自己醒过来、迁徙出去。上高地来罢：这儿有你们每人的产业；这里有葡萄园可种。把荆棘之田与沼泽抛在身后；一无所憾。从谢赫（sheikhs）与乌里玛（ulema）的迷信之中走出来；从苏菲派（sufis）那些贫瘠的迷宫之中走出来；从神学家与祭司们那致命的沼泽之中走出来：迁徙罢！在这场道德的奋斗里，我们每一个人都该做一名尼亚济（Niazi）；在这场精神的革命里，都该做一名恩维尔（Enver）。再加上一点点意志力、一点点英雄气概，加在我方才所举的、我们先人那些扎实的德行之上，东方便不再是商业欧洲所轻蔑、所盘剥的对象了。那时我们将与欧洲人并肩而立。是啊，凭着我们终将学会运用的科学遗产，再加上我们那除去蛛网、涤除一净的灵性，我们甚至要站得比美国人与欧洲人更高。」——
 
 ===Original===
 On the following day Damascus was simmering with excitement—Damascus, the stronghold of the ulema—the learned fanatics—whom Khalid has lightly pinched. But they scarcely felt it; they could not believe it. Now, the gentry of Islam, the sheikhs and ulema, would hear this lack-beard dervish, as he was called. But they disdain to stand with the rabble in the Midan or congregate with the *Mutafarnejin* (Europeanised) in the public Halls. Nowhere but at the Mosque, therefore, can they hear what this Khalid has to say. This was accordingly decided upon, and, being approved by all parties concerned—the Mufti, the *Vali*, the Deputies of the Holy Society and the speaker—a day was set for the great address at the great Mosque of Omaiyah.
@@ -38,7 +38,7 @@ On the following day Damascus was simmering with excitement—Damascus, the stro
 Meanwhile, the blatant Officer, the wheedling Politician, and the lack-beard Dervish, are feasted by the personages and functionaries of Damascus. The *Vali*, the Mufti, Abdallah Pasha—he who owns more than two score villages and has more than five thousand braves at his beck and call—these, and others of less standing, vie with each other in honouring the distinguished visitors. And after the banqueting, while Ahmed Bey retires to a private room with his host to discuss the political situation, Khalid, to escape the torturing curiosity of the bores and quidnuncs of the evening, goes out to the open court, and under an orange tree, around the gurgling fountain, breathes again of quietude and peace. Nay, breathes deeply of the heavy perfume of the white jasmines of his country, while musing of the scarlet salvias of a distant land.
 
 ===Chinese===
-次日，大马士革（Damascus）因之鼎沸——大马士革，乌里玛的大本营——那群博学的狂徒——哈立德不过是轻轻捏了他们一把。可他们几乎未曾觉察；他们不敢相信。如今，伊斯兰的体面人物，那些教长与乌里玛，倒要来听一听这位——人如此称呼他——乳臭未干的德尔维希（dervish）说些什么了。然而他们不屑与那群乌合之众同立于米丹（Midan）广场，亦不屑与那些「好新奇者」（Mutafarnejin，即欧化之辈）一同聚集于公共会堂之中。于是除了清真寺，他们再无处可听这位哈立德有何话说。此事遂如此定夺，并经各方——穆夫提（Mufti）、瓦利（Vali）、神圣协会的诸位代表，以及演说者本人——一致赞成，一日之期便这样定下：在那座宏伟的倭马亚清真寺（Mosque of Omaiyah）发表那场盛大演说。
+次日，大马士革（Damascus）因之鼎沸——大马士革，乌里玛的大本营——那群博学的狂徒——哈立德不过是轻轻捏了他们一把。可他们几乎未曾觉察；他们不敢相信。如今，伊斯兰的体面人物，那些谢赫与乌里玛，倒要来听一听这位——人如此称呼他——乳臭未干的德尔维希（dervish）说些什么了。然而他们不屑与那群乌合之众同立于米丹（Midan）广场，亦不屑与那些「好新奇者」（Mutafarnejin，即欧化之辈）一同聚集于公共会堂之中。于是除了清真寺，他们再无处可听这位哈立德有何话说。此事遂如此定夺，并经各方——穆夫提（Mufti）、瓦利（Vali）、神圣协会的诸位代表，以及演说者本人——一致赞成，一日之期便这样定下：在那座宏伟的倭马亚清真寺（Mosque of Omaiyah）发表那场盛大演说。
 
 其间，那位大言不惭的军官、那位巧言哄骗的政客，以及那位乳臭未干的德尔维希，都受到大马士革的显贵与官员们的盛宴款待。那位瓦利、那位穆夫提、阿卜杜拉帕夏（Abdallah Pasha）——此公坐拥四十余村，麾下五千悍勇呼之即来——这几位，连同其他地位稍次者，竞相礼遇这几位贵客。宴罢，艾哈迈德贝伊（Ahmed Bey）随其主人退入私室，商议时局；哈立德则为摆脱那群饶舌好事之徒彻夜的折磨性好奇，便踱到露天庭院里来，在一棵橘树下，绕着淙淙作响的泉水，重新呼吸起宁静与安宁。不，他深深地吸着故国那白色素馨浓重的幽香，心里却想念着远方那绯红的一串红。
 
@@ -134,7 +134,7 @@ Mrs. Gotfry turns from him exhausted. She looks into the water.
 ===Chinese===
 「看溪水里那些玫瑰花床；看那些可爱的卵石围着它们翩翩起舞。」
 
-「在你的眼睛里我什么都看得见，那双眼犹如垂柳荫下的清浅湖。我甚至听得见夜莺在你的眉宇间歌唱。——别把你的眼从我这里转开。它们映出你灵魂的珍珠与你肉体的花朵，一如那晶瑩的水映出水底的卵石与玫瑰花床。」
+「在你的眼睛里我什么都看得见，那双眼犹如垂柳荫下的清浅湖。我甚至听得见夜莺在你的眉宇间歌唱。——别把你的眼从我这里转开。它们映出你灵魂的珍珠与你肉体的花朵，一如那晶莹的水映出水底的卵石与玫瑰花床。」
 
 「你不是说，爱是神的光辉么？」
 

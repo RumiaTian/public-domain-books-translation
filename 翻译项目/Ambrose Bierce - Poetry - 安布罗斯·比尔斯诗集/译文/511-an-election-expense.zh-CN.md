@@ -51,7 +51,7 @@ Since you in statesmanship have been detected.
 
 ===Chinese===
 
-斯坦福，最近你给汤姆·Fitch（菲奇）
+斯坦福，最近你给汤姆·菲奇（Tom Fitch）
 一万金元，让他“巡回演讲全州”
 （这桩事无关紧要，可你却认为
 理应向大陪审团讲一讲）

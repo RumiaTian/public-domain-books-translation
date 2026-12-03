@@ -54,7 +54,7 @@ This lovely patch of terrace-ground the Hermit tills and cultivates alone. And s
 Father Abd’ul-Messiah might be a descendant of Simeon of the Pillar for all we know; but instead of perching on the top of it, he breaks it down and builds with its stones a wall of his vineyard. Here he comes with his serving-monk, and we resume the conversation under the almond tree.
 
 ===Chinese===
-阿卜杜勒·麦西哈神父，据我们所知，说不定还是柱头修士西面（Simeon of the Pillar）的后裔呢；只是他并不蹲在那柱头顶上，反倒把柱子推倒，用它的石头给自己的葡萄园砌了一道墙。他便带着那侍候的修士来到这里，我们在扁桃树下重新接起话头。
+阿卜杜勒·麦西哈神父，据我们所知，说不定还是柱顶修士西缅（Simeon of the Pillar）的后裔呢；只是他并不蹲在那柱头顶上，反倒把柱子推倒，用它的石头给自己的葡萄园砌了一道墙。他便带着那侍候的修士来到这里，我们在扁桃树下重新接起话头。
 
 ===Original===
 “You should come in the grape season to taste of my fruits,” says he.
@@ -100,7 +100,7 @@ In his vineyard the Hermit is most thorough, even scientific. One would think th
 But before we leave him to his devotion, we ask to be permitted to see his cell. Ah, that is against the monastic rules. We insist. And with a h’m, h’m, and a shake of the head, he rubs his hands caressingly and opens the door. Yes, the Reader shall peep into this eight by six cell, which is littered all around with rubbish, sacred and profane. In the corner is a broken stove with a broken pipe attached﻿—broken to let some of the smoke into the room, we are told. “For smoke,” quoth the Hermit, quoting the Doctor, “destroys the microbes﻿—and keeps the room warm after the fire goes out.”
 
 ===Chinese===
-但在把他留给他的祈祷之前，我们请求准许看一看他的静室。哎呀，那是犯了修院规矩的。我们一再坚持。他便「嗯，嗯」地应着，摇了摇头，爱抚地搓着双手，开了门。好罢，读者可以朝这间八尺见方、六尺宽的静室里窥上一眼——室内四处乱堆着杂物，神圣的与世俗的杂处一室。一个角落里有一只破炉子，连着一截破烟囱——据说破得恰到好处，好让一部分烟跑进屋里来。「因为烟，」隐修士引那位博士（the Doctor）的话说，「能杀微生物——而且炉火熄了之后，还能让屋子保温。」
+但在把他留给他的祈祷之前，我们请求准许看一看他的静室。哎呀，那是犯了修院规矩的。我们一再坚持。他便「嗯，嗯」地应着，摇了摇头，爱抚地搓着双手，开了门。好罢，读者可以朝这间八尺长、六尺宽的静室里窥上一眼——室内四处乱堆着杂物，神圣的与世俗的杂处一室。一个角落里有一只破炉子，连着一截破烟囱——据说破得恰到好处，好让一部分烟跑进屋里来。「因为烟，」隐修士引那位博士（the Doctor）的话说，「能杀微生物——而且炉火熄了之后，还能让屋子保温。」
 
 ===Original===
 In the corner opposite the stove is a little altar with the conventional icons and gewgaws and a number of prayer books lying pell-mell around. Nearby is an old pair of shoes, in which are stuck a few candles and St. Anthony’s Book of Contemplations. In the corner behind the door is a large cage, a pantry, suspended middleway between the floor and ceiling, containing a few earthen pots, an oil lamp, and a jar, covered with a cloth. Between the pantry and the altar, on a hair-mat spread on the floor, sleeps his Reverence. And his bed is not so hard as you might suppose, Reader; for, to serve your curiosity, we have been rude enough to lift up a corner of the cloth, and we found underneath a substantial mattress! On the bed is his book of accounts, which, being opened, when we entered, he hastened to close.
@@ -138,7 +138,7 @@ This, then, is the inventory of Abd’ul-Messiah’s cell. And we do not think w
 “In the past, these Larvae, not being cultivated for the market, continued their natural course of development and issued out of their silk prisons full fledged moths. But those who cultivate them today are in sore need. They have masses and indulgences to sell; they have big bills to pay. But whether left to grow their wings or not, their solitude is that of a cocoon larva, narrow, stale, unprofitable to the world. While that of a philosopher, a Thoreau, for instance, might be called Nature’s filter; and one, issuing therefrom benefited in every sense, morally, physically, spiritually, can be said to have been filtered through Solitude.”
 
 ===Chinese===
-「而且请记着，这蚕儿是不会腐坏的；一位圣徒并不像凡世的罪人那样在肉身上朽烂。我听说，其中一位，五十年前去世、如今已然封圣，至今仍可在北黎巴嫩的一座修院里见到，筋骨皮肉一一完好——是属天地经过了防腐处理的。常言道：一个善人所做的工永不朽；而这些皮革般的隐修士，在死后一如生前，仍继续为信众们出谋、慰解。
+「而且请记着，这蚕儿是不会腐坏的；一位圣徒并不像凡世的罪人那样在肉身上朽烂。我听说，其中一位，五十年前去世、如今已然封圣，至今仍可在北黎巴嫩的一座修院里见到，筋骨皮肉一一完好——犹如经属天之防腐处理。常言道：一个善人所做的工永不朽；而这些皮革般的隐修士，在死后一如生前，仍继续为信众们出谋、慰解。
 
 「从前，这些蚕儿并不为着市上的买卖而饲养，便顺其自然地发育下去，从它们那丝织的牢狱里钻出来，成了羽翼丰满的蛾。可今日养蚕的人却窘迫得很。他们有弥撒与赦罪券要卖；他们有大笔账单要付。但无论是否让它们长出翅膀，它们的孤独总归是茧中蚕的孤独——狭隘、陈腐、于世无益。而一位哲人——比如梭罗（Thoreau）——的孤独，倒不妨称之为大自然的过滤器；一个人从其中出来，道德、身体、灵性各方面都得了益处，便可以说：他是经过了孤独这一道过滤的。」
 
@@ -156,7 +156,7 @@ This, then, is the inventory of Abd’ul-Messiah’s cell. And we do not think w
 ===Chinese===
 「然而深加思量，这隐修的营生还有另一面。因为那位隐修士，借着他那祈祷与虔诚的艺术，岂不也是在追求一个理想么？他岂不是一个超验论者——至少在德文那种意义上？他的哲学岂不是凌驾于一切感官之上（一如其名所示），连常识也包括在内？因为借着母教会，闭上双眼，他将达到那理想；而我那位德国哲学家，透过逻辑的磨盘、睁着双眼，却几乎连一瞥也难得。
 
-「那些虔敬而富于诗意的灵魂，纵使他们行在人丛之中，他们一生大部分光阴仍是活在孤独里。他们借着忧愁之母、或幻想之母、或教会之母，永远在追寻那个理想——对他们而言，舍此别无他途可达。无论是一个为图拉布（Turabu）哀号的人，还是法兰西学院（French Academy）的一员，人处在这信仰与怀疑、迷信与想象的半明半暗之中，原是差不多的。『我们心中那些更高的力量，』诺瓦利斯（Novalis）说，『有朝一日将作为精灵（Genii）来成全我们的意志，而眼下它们还是缪斯（Muses），以甘美的回忆，在我们艰辛的途程上使我们苏醒振作。』而那些精灵（Jinn）、仙女、天使、缪斯，今日仍与当年阿拉伯与盖尔人的浪漫时代一样年轻、一样活泼。
+「那些虔敬而富于诗意的灵魂，纵使他们行在人丛之中，他们一生大部分光阴仍是活在孤独里。他们借着忧愁之母、或幻想之母、或教会之母，永远在追寻那个理想——对他们而言，舍此别无他途可达。无论是一个图拉布（Turabu）的呼号者，还是法兰西学院（French Academy）的一员，人处在这信仰与怀疑、迷信与想象的半明半暗之中，原是差不多的。『我们心中那些更高的力量，』诺瓦利斯（Novalis）说，『有朝一日将作为精灵（Genii）来成全我们的意志，而眼下它们还是缪斯（Muses），以甘美的回忆，在我们艰辛的途程上使我们苏醒振作。』而那些精灵（Jinn）、仙女、天使、缪斯，今日仍与当年阿拉伯与盖尔人的浪漫时代一样年轻、一样活泼。
 
 ===Original===
 “But whether Mother Church or Poetry or Philosophy or Music be the magic-medium, the result is much the same if the motive be not religiously sincere, sincerely religious, piously pure, lofty, and humane. Ay, my Larva-Hermit, with all his bigotry and straitness of soul, stands higher than most of your artists and poets and musicians of the present day. For a life sincerely spent between the Temple and the Vineyard, between devotion and honest labour, producing to one man of all mankind some positive good, is not to be compared with the life which oscillates continuously between egoism and vanity, quackery and cowardice, selfishness and pretence, and which never rises, do what it may, above the larva state.﻿ ﻿…

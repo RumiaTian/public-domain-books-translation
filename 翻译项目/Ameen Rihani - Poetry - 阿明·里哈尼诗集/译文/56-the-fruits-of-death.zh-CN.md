@@ -64,4 +64,4 @@ We are the Fruits of Death upon Life's tree."
 
 你们是风暴之花，而我们，
 
-我们是死神之果，结在生命之树。
+我们是死神之果，结在生命之树。」

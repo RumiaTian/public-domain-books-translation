@@ -15,6 +15,6 @@
 
 2. 《出埃及记》33:21–23
 
-3. 「猫咪要角落」（Pussy Wants a Corner）
+3. “猫咪要角落”（Pussy Wants a Corner）
 
-4. 「老师说：竖起大拇指」（Simon Says Thumbs Up）
+4. “老师说：竖起大拇指”（Simon Says Thumbs Up）

@@ -5,4 +5,4 @@ If Expediency and Righteousness are not father and son they are the most harmoni
 
 ===Chinese===
 
-「权宜」与「正义」倘若不是父子，便是世上见过最和睦的一对亲兄弟。
+“权宜”与“正义”倘若不是父子，便是世上见过最和睦的一对亲兄弟。

@@ -5,4 +5,4 @@ The gambling known as business looks with austere disfavor upon the business kno
 
 ===Chinese===
 
-人称「生意」的那场赌博，向来板着脸严厉鄙薄人称「赌博」的那门生意。
+人称“生意”的那场赌博，向来板着脸严厉鄙薄人称“赌博”的那门生意。

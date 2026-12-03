@@ -394,7 +394,7 @@ Yea, and waiting in his House of Light.
 
 一早便去探看它们的雏儿。
 
-不，他们正忙着张罗
+不，它们正忙着张罗
 
 迎接你的到来，渴望一睹你的容颜，
 

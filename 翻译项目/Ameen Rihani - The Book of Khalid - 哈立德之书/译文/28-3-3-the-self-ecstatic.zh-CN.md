@@ -32,7 +32,7 @@ This seems to be the gist of Khalid’s gospel. This, through the labyrinths of 
 And thus, if we did not often halloo, Khalid, like a huntsman pursuing his game, would lose himself in the pathless, lugubrious damp of the forest. If we did not prevent him at times, holding firmly to his coattail, he would desperately pursue the ghost of his thoughts even on such precipitous paths to those very depths in which Socrates and Montaigne always felt at home. But he, a feverish, clamorous, obstreperous stripling of a Bedouin, what chance has he in extricating his barbaric instincts from such thorny hedges of philosophy? And had he not quoted Socrates in that last paragraph, it would have been expunged. No, we are not utterly lost to the fine sense of propriety of this chaste and demure age. But no matter how etiolated and sickly the thought, it regains its colour and health when it breathes the literary air. Prudery can not but relish the tang of lubricity when flavoured with the classical. Moreover, if Socrates and Montaigne speak freely of these midnight matters, why not Khalid, if he has anything new to say, any good advice to offer. But how good and how new are his views let the Reader judge.
 
 ===Chinese===
-「我不信那些敷衍了事地被孕育出来的人——可以说，他们是循着一套实用主义的法子孕育出来的；其妻在床上接纳丈夫，一如在午后茶会上接待一位乏味的客人。唯有两团火焰相合，方能生出第三团火来；而一团火焰与一个虚名相合，或一团火焰与一块海绵相合，则只生出一缕烟气与一片虚无。啊，愿这种族的子女，都能如凤凰（phoenix）一般，在那高贵而神圣的激情之火中诞生——在那可以说是爱的炼狱之中诞生。我们将拥有怎样一个种族，怎样一个种族啊！怎样的男人，怎样的女人！是的，大地的子女就该这样被孕育——而不是循着一套实用主义的法子，以一种『管他结果如何』的态度去孕育。我所信的，是在肉身的合一之前，先唤起精神，先做一做关于奥林帕斯诸神的梦，也稍做一做关于深渊诸神的梦。我的兄弟啊，且让我们认真地这样做罢，尽管老苏格拉底（Socrates）曾谈及应以谨慎与庄重之态走近你的妻。……」
+「我不信那些敷衍了事地被孕育出来的人——可以说，他们是循着一套实用主义的法子孕育出来的；其妻在床上接纳丈夫，一如在午后茶会上接待一位乏味的客人。唯有两团火焰相合，方能生出第三团火来；而一团火焰与一个虚名相合，或一团火焰与一块海绵相合，则只生出一缕烟气与一片虚无。啊，愿这种族的子女，都能如凤凰（phoenix）一般，在那高贵而神圣的激情之火中诞生——在那可以说是爱的炼狱之中诞生。我们将拥有怎样一个种族，怎样一个种族啊！怎样的男人，怎样的女人！是的，大地的子女就该这样被孕育——而不是循着一套实用主义的法子，以一种『管他结果如何』的态度去孕育。我所信的，是在肉身的合一之前，先唤起精神，先做一做关于奥林匹斯诸神的梦，也稍做一做关于深渊诸神的梦。我的兄弟啊，且让我们认真地这样做罢，尽管老苏格拉底（Socrates）曾谈及应以谨慎与庄重之态走近你的妻。……」
 
 如此说来，倘若我们不常常大声呼唤，哈立德的情形便如同一猎人追猎他的猎物，会在那无径可循、阴湿凄迷的林中迷失了路。倘若我们不时而拦住他、紧紧拽住他的衣襟后摆，他便会不顾一切地追着他思想的幽灵，一直追到那样陡峭的路上、追到那样深的深处——而那深处，正是苏格拉底与蒙田（Montaigne）一向如归故里之处。但他，一个躁热、喧嚷、桀骜的贝都因少年，要从哲学这般荆棘丛中抽出他那蛮荒的本能，又有几分胜算呢？倘若他在上一段里不曾援引苏格拉底的话，那一段便要被删去了。不，对这个贞洁而端肃的时代那份雅正的分寸感，我们尚未全然麻木。然而无论一念如何苍白、如何病弱，一旦它呼吸到文学的空气，便能重获它的颜色与健康。假道学也无不乐于品尝那淫靡的滋味——只消它调和以古典的风味。再者，倘若苏格拉底与蒙田能对这些夜半之事畅所欲言，哈立德又何尝不可，只要他有什么新话可说、有什么良言可献。至于他的见解究竟有多好、有多新，且由读者自判罢。
 
@@ -92,7 +92,7 @@ Only by standing firmly in the centre can one preserve the equilibrium of one’
 “In thy public-squares, O my City, I would raise monuments to Nature; in thy theatres to Poesy and Thought; in thy bazaars to Art; in thy homes, to Health; in thy temples of worship, to universal Goodwill; in thy courts, to Power and Mercy; in thy schools, to Simplicity; in thy hospitals, to Faith; and in thy public-halls to Freedom and Culture. And all these, without Light, Love, and Will, are but hollow affairs, high-sounding inanities. Without Light, Love, and Will, even thy Nabobs in the end shall curse thee; and with these, thy hammals under their burdens shall thank the heavens under which thy domes and turrets and minarets arise.”
 
 ===Chinese===
-「光、爱、意志——我要以此三海之珊瑚与珍珠，为你加冕，我的城啊。我要在这些水流之中，为你的子女施洗，我的城啊。人的心智、人的心怀、人的灵魂，我要在这山间湖泊之中为之施洗——这高处的真理之约但河（Jordan），在科学与宗教那繁茂芬芳的两岸之上，在理性与信仰那神圣的*sidr*（sidr，圣莲）之下。
+「光、爱、意志——我要以此三海之珊瑚与珍珠，为你加冕，我的城啊。我要在这些水流之中，为你的子女施洗，我的城啊。人的心智、人的心怀、人的灵魂，我要在这山间湖泊之中为之施洗——这高处的真理之约但河（Jordan），在科学与宗教那繁茂芬芳的两岸之上，在理性与信仰那神圣的*sidr*（酸枣树）之下。
 
 「是啊，在光、爱、意志之诸湖中，我愿为全人类施洗。因为唯在此中，方有权柄与荣耀，我的欧洲兄弟啊；唯在此中，方有信仰与欢愉，我的亚洲兄弟啊。
 

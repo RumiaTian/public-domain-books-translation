@@ -23,7 +23,7 @@ Of the Mormons, and stood there and kissed my hand.
 
 ===Chinese===
 
-> 仿乔昆·米勒
+> 仿华金·米勒
 
 我说，我要挣脱身上的衣服，
 我要挽起袖子，往手心里啐一口唾沫
@@ -35,7 +35,7 @@ Of the Mormons, and stood there and kissed my hand.
 咒骂着、厌恶着，直到生命完结。
 我要去摩门人的地方：那地方
 野兔在赛跑中总是跑第一，
-土拨鼠莫明其妙地欢叫——
+土拨鼠莫名其妙地欢叫——
 叫着、扭动着它那张妙不可言的脸——
 扭着、叫着，看起来就像我。
 于是我以我力量中最强的力气站起，

@@ -15,7 +15,7 @@ But he did make the mouth of the swamp-stream. Switching on the strong searchlig
 The muddy water was whipped into foam where it tore around shrub and willow. There were no longer any confining banks, only a waste of water glittering through the dark foliage. The drear habitat of the vultures was being swept bare by the scouring of the incoming streams, but its moldy stench still arose stronger than ever, as if some foulness were being stirred up from its ancient bed.
 ===Chinese===
 顺流而下时，瓦尔一路轻快自在。可当他奋力横渡，想寻到那条隐秘沼泽溪的河口时，小船险些倾覆。就这样，他还得用掌心挡开一个在水中浮浮沉沉的黑影，那一撞之力，震得他骨头生疼。
-但他到底还是到了沼泽溪口。他打开船头那盏强光探照灯，继续前进。此刻是逆流而行，仿佛每挣进一尺，就得先退上两尺。
+但他到底还是到了沼泽溪口。他打开船头那盏强光探照灯，继续前进。此刻是逆流而行，仿佛每挣进一英尺，就得先退上两英尺。
 泥浆似的河水在灌木和柳树间横冲直撞，搅起团团白沫。两岸再也约束不住水势，只剩白茫茫一片大水，在黑黢黢的枝叶间闪着微光。秃鹫们那片阴森的栖居地正被奔涌而入的水流冲刷得精光，那股霉腐的恶臭反倒比往日更烈，仿佛有什么污秽之物，正从它古老的巢穴里被翻搅起来。
 
 ===Original===

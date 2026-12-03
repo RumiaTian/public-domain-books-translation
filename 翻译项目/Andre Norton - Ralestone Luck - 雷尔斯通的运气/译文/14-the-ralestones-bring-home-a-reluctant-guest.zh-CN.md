@@ -7,7 +7,7 @@ The swamper was lying on his back, his eyes closed. From a great purple welt acr
 ===Chinese===
 沼泽客仰面躺着，双目紧闭。额头上横着一道紫黑的肿痕，血正从里面慢慢地渗。瓦尔伸手一碰，他便低低呻吟了一声。
 “瓦尔！你受伤了没有？出什么事了？”丽琪像一阵旋风，从树丛里卷到了他们跟前。
-“吉姆斯结结实实挨了一记。”她弟弟喘着气说。
+“吉姆斯结结实实挨了一记。”她哥哥喘着气说。
 
 ===Original===
 “Is he﻿—” She dropped down in the dust beside them.
@@ -26,7 +26,7 @@ Her brother straightened. “Then we’ve got to get out of here﻿—fast. Thos
 “What about Jeems?”
 ===Chinese===
 丽琪摇头。“不是。那正是你所谓的‘声东击西’。谁知道呢，这会儿他们八成还在家里忙活。”
-她弟弟直起身来。“那咱们得赶紧离开这儿——越快越好。那两个是慌了神才跑的，可等他们缓过劲、定下神，就会折回来。”
+她哥哥直起身来。“那咱们得赶紧离开这儿——越快越好。那两个是慌了神才跑的，可等他们缓过劲、定下神，就会折回来。”
 “那吉姆斯怎么办？”
 
 ===Original===
@@ -36,7 +36,7 @@ Like the clearing, the interior of the one-room shack was neat, a place for ever
 ===Chinese===
 “当然是一块儿带走。独木舟咱们摆弄不了。可你把带外挂马达的船开来了，咱们就坐它走，拖着独木舟。总得找样东西把他的头包一包。”瓦尔疑虑重重地端详着那道流血的伤口。
 丽琪没有答话，俯下身去，有条不紊地翻起吉姆斯的口袋来。翻到第二只，她摸出了一把钥匙。瓦尔从她手里接过钥匙，一瘸一拐地踏上小屋的台阶。真是难得，他满心庆幸地想，这钥匙居然对得上号。锁咔哒一响，他走了进去。
-同外面的空地一样，这间只有一室的棚屋内部也收拾得干净利落，样样东西各有其所，件件各在其位。远墙的窗户底下，摆着一只小箱子，是某种深色的木头，磨得发亮。撇开尺寸不谈，它同雷尔斯通姐弟在自家储藏室里发现的那些箱子颇有几分相像。正对着它是一张简易木床，被褥铺得平平整整。一张凳子、一座熏黑的炉灶、一张结实的桌子，桌上立着一盏油灯——全部家当尽在于此。墙上挂着一排排捕兽夹，还有绷张晾晒兽皮用的木板；箱子顶上，搁着一只编了一半的草篮。
+同外面的空地一样，这间只有一室的棚屋内部也收拾得干净利落，样样东西各有其所，件件各在其位。远墙的窗户底下，摆着一只小箱子，是某种深色的木头，磨得发亮。撇开尺寸不谈，它同雷尔斯通兄妹在自家储藏室里发现的那些箱子颇有几分相像。正对着它是一张简易木床，被褥铺得平平整整。一张凳子、一座熏黑的炉灶、一张结实的桌子，桌上立着一盏油灯——全部家当尽在于此。墙上挂着一排排捕兽夹，还有绷张晾晒兽皮用的木板；箱子顶上，搁着一只编了一半的草篮。
 
 ===Original===
 Val hefted a stoneware jug. They had no time to hunt for a spring. And if this contained water, they would need it. At the resulting gurgle from within, he set it by the door and returned to rob the cot of pillow and the single coarse but clean sheet.
@@ -53,7 +53,7 @@ Ricky tore the sheet and made a creditable job of washing and bandaging the ugly
 “Just a little stiff,” he hastened to assure her. “Our late visitors play rather rough. We’ll manage all right. I’ll take his shoulders and you his feet.”
 ===Chinese===
 “抬过去。”
-“可是，瓦尔——”她头一回定定地望着弟弟，仿佛这才真正看见了他——“瓦尔，你受伤了！”
+“可是，瓦尔——”她头一回定定地望着哥哥，仿佛这才真正看见了他——“瓦尔，你受伤了！”
 “不过是有点儿发僵。”他赶忙叫她放心。“咱们那两位方才的客人，动手可不怎么斯文。咱们对付得了。我抬肩膀，你抬脚。”
 
 ===Original===
@@ -63,7 +63,7 @@ It was when Ricky had made their passenger as comfortable as she could in the bo
 ===Chinese===
 两人东倒西歪、踉踉跄跄地挪上小路。瓦尔两度绊趄，又都及时稳住了身子。丽琪把枕头搭在他们那件“重负”的脚上，声称到了船上她自有用处。瓦尔熬过了钻心的疼极——他一度以为再也挪不动一步——随后便进入了常听人说的“第二口气”。他死死盯住前方一两步外的一棵树、一丛灌木，一门心思只想先走过它，再走过那一处，再一处，就这样撑了下来，没有出丑。
 好容易挨到河汊边，两人笨手笨脚地把吉姆斯扭弄上船。瓦尔毫不怀疑，换一个熟识林子的汉子，花的工夫必定少得多，出的力气连他们的十分之一都不要，还能把这桩活计干得更漂亮。可他事后始终纳闷的只是：他们到底是怎么弄成的。
-直到丽琪让他们的“乘客”在船底尽量躺得舒服，把他的头稳稳扶在自己膝上，做弟弟的才松了半口气。
+直到丽琪让他们的“乘客”在船底尽量躺得舒服，把他的头稳稳扶在自己膝上，做哥哥的才松了半口气。
 
 ===Original===
 “Val, you run the engine,” she said without looking up.
@@ -98,7 +98,7 @@ At that, Jeems made a violent effort to sit up.
 “Yes,” Val replied firmly as Ricky pushed the swamper down. “Of course you’re coming with us. You’ve had a nasty knock on the head that needs attention.”
 ===Chinese===
 一听这话，吉姆斯猛挣着要坐起来。
-“Non（不）！”他的英语不翼而飞，激动地迸出一串法语。
+“不！”他的英语不翼而飞，激动地迸出一串法语。
 “要去。”瓦尔斩钉截铁地答，丽琪一边把沼泽客按了下去。“你当然得跟我们一块儿走。你脑袋上挨了狠狠的一下，得让人瞧瞧才行。”
 
 ===Original===
@@ -197,7 +197,7 @@ Then Val was alone, even Sam Two having edged upstairs to share in the excitemen
 Boot heels clicked on the stone flooring. Val turned his head cautiously and tried not to wince. Rupert was coming in with a bowl of water, from which steam still arose. Across his arm lay a towel and in his other hand was their small first-aid kit.
 ===Chinese===
 园中小径仿佛有几英里长。直到身下垫上了客厅长椅的软垫，瓦尔才觉得有力气讲述始末。偏在这时，那位矮墩墩的大夫一阵风卷进门来。小萨姆让他相信了这宅子里半数人都遭了谋杀。勒弗罗德医生起初朝瓦尔走来，慌得这孩子赶紧把双腿甩到地板上坐起身，挥手请他上楼——丽琪正候在楼梯口充向导。
-于是瓦尔独自留下了，连小萨姆也磨磨蹭蹭蹭上了楼去凑热闹。这孩子朝枕头里一沉，寻思着方才那两个行凶的这会儿在哪里，他们为什么非挖出吉姆斯的秘密不可。正如丽琪先前说过的，雷尔斯通姐弟像是被人塞了一团硕大无朋的乱麻，两头全无，只余中段几截，便被吩咐道：去，把它理出头绪来。
+于是瓦尔独自留下了，连小萨姆也磨磨蹭蹭蹭上了楼去凑热闹。这孩子朝枕头里一沉，寻思着方才那两个行凶的这会儿在哪里，他们为什么非挖出吉姆斯的秘密不可。正如丽琪先前说过的，雷尔斯通兄妹像是被人塞了一团硕大无朋的乱麻，两头全无，只余中段几截，便被吩咐道：去，把它理出头绪来。
 靴跟叩在石板上，橐橐作响。瓦尔小心地偏过头，竭力不皱眉。鲁珀特端着一盆水进来，水汽还在袅袅上腾。他臂弯里搭着毛巾，另一只手里是他们那只小小的急救箱。
 
 ===Original===

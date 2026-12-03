@@ -566,7 +566,7 @@ Varta stopped trying to follow the conversation—Lur was only explaining now ho
 The stranger was tall, taller than the men of Memphir and there was a certain hardness about him which those city dwellers in ease had never displayed. But Lur must be right, this was a man of her race. She smiled in sudden relief and he answered that smile. Lur’s soft laughter rang in both their heads.
 
 ===Chinese===
-瓦尔塔不再费力追随对话——勒尔此刻只是在解释他们如何发现星际人、如何把他从破船里弄出来。厄尔布上没有人类，那人是这么说的；可她自己的人民不就是吗，那些筑起门菲尔的人？还有蛮族呢？按门菲尔的标准看他们残忍无情，可他们确确实实是人啊。那么门菲尔之人与蛮族大群的祖先，究竟是从何而来？她的手抚过身上仍穿着的鳞皮衣，又抚过自己光洁的肌肤。一方可能出自另一方吗——她难道承的是勒尔的血胤与传承？
+瓦尔塔不再费力追随对话——勒尔此刻只是在解释他们如何发现星际人、如何把他从破船里弄出来。厄尔布上没有人类，那人是这么说的；可她自己的人民不就是吗，那些筑起门菲尔的人？还有蛮族呢？按门菲尔的标准看他们残忍无情，可他们确确实实是人啊。那么门菲尔之人与蛮族大群的祖先，究竟是从何而来？她的手抚过身上仍穿着的鳞皮服，又抚过自己光洁的肌肤。一方可能出自另一方吗——她难道承的是勒尔的血胤与传承？
 
 「不是这样！」勒尔的头脑和他闪烁的舌头一样快，立刻捉住了那个生于惶恐的念头。「你流的是这星际浪游者的血。被撕裂的殖民地想必有人逃到了安全之地。看看这个人，他难道不像门菲尔的人——像这座城市全盛之时他们的模样？」
 

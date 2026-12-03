@@ -60,7 +60,7 @@ She is alone; her father died some months ago; her husband, after the dethroneme
 But whether it be from you or from another, O Khalid, there is the ghost of it beckoning to you. Look at it. Are those the cheeks, those the eyes, this the body which a year ago was a model of rural charm and beauty and health? Is this the compensation of love? Is there anything like it dreamt of in your philosophy? There she is, who once in the ruined Temple of Venus mixed the pomegranate flower of her cheeks with the saffron of thy sickly lips. Wasted and dejected, broken in body and spirit, she sits by your bedside nursing her baby and coughing all the while. And that fixed expression of sadness, so habitual among the Arab women who carry their punks and their children on their backs and go a-begging, it seems as if it were an hundred autumns old, this sadness. But right there, only a year ago, the crimson poppies dallied with the laughing breeze; the melting rubies dilated of health and joy.
 
 ===Chinese===
-然而哈立德啊，无论它是从你而来、还是从别人而来，那鬼魂就在那里向你招手。且看它罢。这难道是一年前的那些脸颊、那些眼睛、那副身子么——一年前，它们还是乡野的风姿、之美、之康健的典范。难道这便是爱的报酬？你的哲学里可曾梦见过这等光景？她便是那个人——从前在维纳斯神庙（Temple of Venus）的废墟里，她曾把她双颊的石榴花，搀进你那病唇的藏红花里去。如今消瘦而颓丧，身与心俱已破碎，她坐在你床边哺着她的婴儿，一路咳个不住。而那一副凝定的愁容——在那些背着水烟壶、背着孩子沿门乞讨的阿拉伯妇人中间那么习见——这份愁情，竟仿佛已历过一百个秋天。可在那同一个地方，仅仅一年以前，绯红的罂粟还正与含笑的微风调笑；那融融的红玉里，还鼓胀着康健与欢欣。
+然而哈立德啊，无论它是从你而来、还是从别人而来，那鬼魂就在那里向你招手。且看它罢。这难道是一年前的那些脸颊、那些眼睛、那副身子么——一年前，它们还是乡野风姿、之美与康健的典范。难道这便是爱的报酬？你的哲学里可曾梦见过这等光景？她便是那个人——从前在维纳斯神庙（Temple of Venus）的废墟里，她曾把她双颊的石榴花，搀进你那病唇的藏红花里去。如今消瘦而颓丧，身与心俱已破碎，她坐在你床边哺着她的婴儿，一路咳个不住。而那一副凝定的愁容——在那些背着破包裹、背着孩子沿门乞讨的阿拉伯妇人中间那么习见——这份愁情，竟仿佛已历过一百个秋天。可在那同一个地方，仅仅一年以前，绯红的罂粟还正与含笑的微风调笑；那融融的红玉里，还鼓胀着康健与欢欣。
 
 ===Original===
 And now, deploring, imploring, she asks: “Will you not come to me, O Khalid? Will you not let me nurse you? Come; and your mother, too, will live with us. I am so lonesome, so miserable. And at night the boys cast stones at my door. My husband’s relatives put them to it because I would not give them the child. And they circulate all kinds of calumnies about me too.”
@@ -84,13 +84,13 @@ Please Allah, ill-luck is following. For on his way back to the Hotel, a knot of
 ===Chinese===
 关于哈立德的母亲与表妹，且说到此处。数日之后，当他能下床出门了，便去看望她们。表妹娜吉玛，他要带她一同去开罗（Cairo）。他不愿把她留下，让她沦为孤独与疾病那般残酷的猎物。他把这话告诉她。她喜出望外。他说何时走，她便何时成行。明日？托真主的福，可以的。可是——
 
-托真主的福，厄运却紧随而来。因为在他回旅馆的路上，一伙男孩子埋伏在一条小巷里，朝他投石子。他回头一看，一枚飞弹从他头顶嗖地飞过，另一枚正中他前额，险些把医生的活儿前功尽弃。唉，那道伤口！它可还有愈合的一天么？哈立德躲进一间铺子避难；一个赶骆驼的人把那群男孩子痛骂了一顿，赶散了他们。第二天的投石又重演了一次，而其中原委，据沙基布说，是昭然若揭的。因为巴勒贝克城里一经传开，说那个被逐出教门的哈立德，竟住在旅馆里，而且与一个美国女人同居！从前对他的种种旧偏见便被煽起，那些旧仇敌也骚动起来。神父们惊骇地高举双手；妇人们则在流言的泥潭里拖着她们长长的舌头；最狂热的那一伙尖声叫嚷着，咒骂、詈骂、甚至威胁起那位体面的沙基布来——他竟执意要与这个赶骡人之子交好。他既已被逐出教门，如今又带着这个「阿美利加尼娅」（Americaniyah，即美国女人）来腐蚀这地方的民风。可恨！我们还要比这群男孩的投石把戏更进一步。我们要向「卡伊马卡姆」（kaimakam，即县长）呈递请愿书，要求把这个哈立德从旅馆、从这座城里驱逐出去。
+托真主的福，厄运却紧随而来。因为在他回旅馆的路上，一伙男孩子埋伏在一条小巷里，朝他投石子。他回头一看，一枚飞弹从他头顶嗖地飞过，另一枚正中他前额，险些把医生的活儿前功尽弃。唉，那道伤口！它可还有愈合的一天么？哈立德躲进一间铺子避难；一个赶骆驼的人把那群男孩子痛骂了一顿，赶散了他们。第二天的投石又重演了一次，而其中原委，据沙基布说，是昭然若揭的。因为巴勒贝克城里一经传开，说那个被逐出教门的哈立德，竟住在旅馆里，而且与一个美国女人同居！从前对他的种种旧偏见便被煽起，那些旧仇敌也骚动起来。神父们惊骇地高举双手；妇人们则在流言的泥潭里拖着她们长长的舌头；最狂热的那一伙尖声叫嚷着，咒骂、詈骂、甚至威胁起那位体面的沙基布来——他竟执意要与这个赶骡人之子交好。他既已被逐出教门，如今又带着这个「阿美利加尼娅」（Americaniyah，即美国女人）来腐蚀这地方的民风。可恨！我们还要比这群男孩的投石把戏更进一步。我们要向「凯马卡姆」（kaimakam，即县长）呈递请愿书，要求把这个哈立德从旅馆、从这座城里驱逐出去。
 
 ===Original===
 From other quarters, however, come heavier charges against Khalid. The Government of Damascus has not been idle ever since the seditious lack-beard Sheikh disappeared. The telegraph wires, in all the principal cities of Syria, are vibrating with inquiries about him, with orders for his arrest. One such the *kaimakam* of Baalbek had just received when the petition of the “Guardians of the Morals of the Community” was presented to him. To this, the *kaimakam*, in a perfunctory manner, applies his seal, and assures his petitioners that it will promptly be turned over to the proper official. But Turk as Turks go, he “places it under the cushion,” when they leave. Which expression, translated into English means, he quashes it.
 
 ===Chinese===
-然而，从别的方向还传来对哈立德更重的指控。自那位煽惑人心的「缺须谢赫」（Sheikh）失踪以来，大马士革（Damascus）政府并未闲着。叙利亚各大城市的电报线，都因打探他下落的询电、因逮捕他的命令而嗡嗡震动。巴勒贝克的「卡伊马卡姆」刚刚接到这样一份电报，「民风守护者们」的请愿书便也递到了他面前。对此，那位「卡伊马卡姆」敷衍了事地盖了印，并向请愿人保证，定将迅速移交主管官署。可他到底是个地道的土耳其人——他们一离去，他便「把它塞到垫子底下」。这一句话译成英文，便是：他把它压下了、搁置了。
+然而，从别的方向还传来对哈立德更重的指控。自那位煽惑人心的「缺须谢赫」（Sheikh）失踪以来，大马士革（Damascus）政府并未闲着。叙利亚各大城市的电报线，都因打探他下落的询电、因逮捕他的命令而嗡嗡震动。巴勒贝克的「凯马卡姆」刚刚接到这样一份电报，「民风守护者们」的请愿书便也递到了他面前。对此，那位「凯马卡姆」敷衍了事地盖了印，并向请愿人保证，定将迅速移交主管官署。可他到底是个地道的土耳其人——他们一离去，他便「把它塞到垫子底下」。这一句话译成英文，便是：他把它压下了、搁置了。
 
 ===Original===
 Now, by good chance, this is the same *kaimakam* who sent Khalid a year ago to prison, maugre the efforts and importunities and other inducements of Shakib. And this time, he will do him and his friend a good turn. He was thinking of the many misfortunes of this Khalid, and nursing a little pity for him, when Shakib entered to offer a written complaint against a few of the more noted instigators of the assailants of his friend. His Excellency puts this in his pocket and withdraws with Shakib into another room. A few minutes after, Shakib was hurrying to the Hotel to confer with his brother Khalid and Mrs. Gotfry.
@@ -98,9 +98,9 @@ Now, by good chance, this is the same *kaimakam* who sent Khalid a year ago to p
 “I saw the Order with these very eyes,” said Shakib, almost poking his two forefingers into them. “The *kaimakam* showed it to me.”
 
 ===Chinese===
-巧得很，这位「卡伊马卡姆」，正是一年前不顾沙基布的种种奔走、苦求与其他打点，把哈立德投进牢狱的那一位。可这一回，他却要替他和他的朋友做一件好事了。他正想着这个哈立德所遭的种种不幸、心里对他生出一丝怜悯之时，沙基布进来了——递上一份书面诉状，控告几个带头袭击他朋友的首恶分子。大人把诉状揣进口袋，随沙基布退入另一间房里。几分钟后，沙基布便匆匆赶回旅馆，与他的兄弟哈立德及戈特弗里夫人密议。
+巧得很，这位「凯马卡姆」，正是一年前不顾沙基布的种种奔走、苦求与其他打点，把哈立德投进牢狱的那一位。可这一回，他却要替他和他的朋友做一件好事了。他正想着这个哈立德所遭的种种不幸、心里对他生出一丝怜悯之时，沙基布进来了——递上一份书面诉状，控告几个带头袭击他朋友的首恶分子。大人把诉状揣进口袋，随沙基布退入另一间房里。几分钟后，沙基布便匆匆赶回旅馆，与他的兄弟哈立德及戈特弗里夫人密议。
 
-「我亲眼看见那道命令的，」沙基布说着，几乎要把两个食指戳到自己眼睛里去。「是那位『卡伊马卡姆』亲口拿给我看的。」
+「我亲眼看见那道命令的，」沙基布说着，几乎要把两个食指戳到自己眼睛里去。「是那位『凯马卡姆』亲手拿给我看的。」
 
 ===Original===
 Hence, the secret preparations inside the Hotel and out of it for a second remove, for a final flight. Shakib packs up; Najma is all ready. And Khalid cuts his hair, doffs his jubbah, and appears again in the ordinary attire of civilised mortals. For how else can he get out of Beirut and the telegraph wires throughout Syria are flowing with orders for his arrest? In a hat and frock-coat, therefore (furnished by Shakib), he enters into the carriage with Mrs. Gotfry about two hours after midnight; and, with their whole retinue, make for Riak, and thence by train for Beirut. Here Shakib obtains passports for himself and Najma, and together with Mrs. Gotfry and her dragoman, they board in the afternoon the Austrian Liner for Port-Said; while, in the evening, walking at the side of one of the boatmen, Khalid, passportless, stealthily passes through the port, and rejoins his friends.

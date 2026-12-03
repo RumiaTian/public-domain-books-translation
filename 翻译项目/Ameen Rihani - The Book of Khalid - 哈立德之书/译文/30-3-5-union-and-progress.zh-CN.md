@@ -42,11 +42,11 @@ I have been in Beirut but a few days. And truly, I could not believe my eyes, wh
 
 我亲爱的兄弟沙基布：
 
-这头一句平安的话、这头一个复活的信号，我不先寄给你、还能寄给谁呢？寄给我母亲？寄给我表亲娜吉玛（Najma）？也罢，是该寄给她们。可我若写给她们，我的信末了还是要送到你那里，由你拆读、由你作复。所以我现在径直写给你，指望你把这份喜讯转告她们。我当初悄悄溜出巴勒贝克、把你们都蒙在鼓里，至今已一年有余。诚然，你们尽可用最刻毒的话来责罚我，我也罪有应得。可我又能如何？我所过的那种生活，其苛刻正在于此：与外间世界——尤其是与朋友和情人——的任何往来，都会坏了它。所以我不得不像我所栖身的那片松林一般沉默，直到我变得像那里的燕子——我的同伴们——一样健康。等我们相见之时，我再向你细述我独处之中、以及我在黎巴嫩神圣群山中行旅之际的种种奇遇。兄弟，我如今所有的健康、喜乐与智慧，皆拜这几座吉样之山所赐；你若肯想，这些也同样是你的。
+这头一句平安的话、这头一个复活的信号，我不先寄给你、还能寄给谁呢？寄给我母亲？寄给我表亲娜吉玛（Najma）？也罢，是该寄给她们。可我若写给她们，我的信末了还是要送到你那里，由你拆读、由你作复。所以我现在径直写给你，指望你把这份喜讯转告她们。我当初悄悄溜出巴勒贝克、把你们都蒙在鼓里，至今已一年有余。诚然，你们尽可用最刻毒的话来责罚我，我也罪有应得。可我又能如何？我所过的那种生活，其苛刻正在于此：与外间世界——尤其是与朋友和情人——的任何往来，都会坏了它。所以我不得不像我所栖身的那片松林一般沉默，直到我变得像那里的燕子——我的同伴们——一样健康。等我们相见之时，我再向你细述我独处之中、以及我在黎巴嫩神圣群山中行旅之际的种种奇遇。兄弟，我如今所有的健康、喜乐与智慧，皆拜这几座吉祥之山所赐；你若肯想，这些也同样是你的。
 
 岂不奇怪么？我一路行来，走过不少村庄，竟一点也没听闻帝国内这场巨大的政治动荡。大概黎巴嫩的百姓并不衷心拥护这场革命罢。我发觉，他们与凯尔特诸族颇多相通之处——后者在这种事上向来比国王还要保王党。我思忖，黎巴嫩山（Mt. Lebanon）怕是要成了土耳其人的旺代（Vendée）了。
 
-我到贝鲁特不过几天。说实话，我不能相信自己的眼睛——在协和广场（Place de la Concorde，但愿土耳其人不会事事都去学法国革命党），我不能相信自己的眼睛——就在这片泥泞的广场上、在那神圣的「自由树桩」（Stump of Liberty）之上，我竟看见我的老友那位「喷子」（Spouter），正给那群裹头巾的、戴塔布什帽的人群——其中还有赶骆驼的、赶骡子的，带着他们的骆驼和骡子——分发着一个多世纪前法兰西那套三重政治咒语所赐的福。自由、博爱、平等！——这出戏已经上演了六个月，我竟一无所知，真是憾事。我这个蠢驴，竟一开始还为协和广场上那群「喷子」鼓掌叫好。可我这份该死的冲动，叫我怎能始终站在理性的便道上？我这吮过自由之乳、又把奶瓶在奶娘头上砸碎了的人——我若纯粹出于欢喜，去为那些在粪堆上用马厩稻草编的花环给她加冕的人们喝彩，也不可全然怪我罢？这总比把奶瓶砸在她头上要好，*billah*（凭真主起誓），不是么？所以，让「喷子」们喷个够罢。让沙伊赫（sheikh）、让神父、让拉比在那同一根树桩上相拥言和罢。协和、和平与博爱的时代万岁！《宪法》万岁！联合与进步的英雄们万岁！你也到贝鲁特来，与你的同胞们一同呐喊一番罢。
+我到贝鲁特不过几天。说实话，我不能相信自己的眼睛——在协和广场（Place de la Concorde，但愿土耳其人不会事事都去学法国革命党），我不能相信自己的眼睛——就在这片泥泞的广场上、在那神圣的「自由树桩」（Stump of Liberty）之上，我竟看见我的老友那位「喷子」（Spouter），正给那群裹头巾的、戴塔布什帽的人群——其中还有赶骆驼的、赶骡子的，带着他们的骆驼和骡子——分发着一个多世纪前法兰西那套三重政治咒语所赐的福。自由、博爱、平等！——这出戏已经上演了六个月，我竟一无所知，真是憾事。我这个蠢驴，竟一开始还为协和广场上那群「喷子」鼓掌叫好。可我这份该死的冲动，叫我怎能始终站在理性的便道上？我这吮过自由之乳、又把奶瓶在奶娘头上砸碎了的人——我若纯粹出于欢喜，去为那些在粪堆上用马厩稻草编的花环给她加冕的人们喝彩，也不可全然怪我罢？这总比把奶瓶砸在她头上要好，*billah*（凭真主起誓），不是么？所以，让「喷子」们喷个够罢。让谢赫（sheikh）、让神父、让拉比在那同一根树桩上相拥言和罢。协和、和平与博爱的时代万岁！《宪法》万岁！联合与进步的英雄们万岁！你也到贝鲁特来，与你的同胞们一同呐喊一番罢。
 
 ===Original===
 Letter V
@@ -62,11 +62,11 @@ I am to lecture in the Public Hall of one of the Colleges here on the “Moral R
 ===Chinese===
 第五封信
 
-不；我并不赞同你那个与那位年轻的穆罕默德（Mohammed）裔编辑结交的主意。老虎身上的斑纹如何，你也知道那句老话。况且，另有一位基督教的老前辈向我招手；可你要我去做一个记者，无殊于叫我去做一个耶稣会士。上星期我写了一篇政论，在里面批评了陛下对议会的演说辞，并把那一群油腔滑调、满嘴空话、吞吞吐吐的代表们痛加挞伐——他们竟不敢指出其中的谎话。他们听见首席书记官念到「政府过去三十年来为教育利益所作的种种努力」，便鼓掌叫好；而在御宴之上，他们又你推我挤，争着去亲吻陛下礼服的下摆。这一群卑贱的奴才！
+不；我并不赞同你那个与那位年轻的穆斯林编辑结交的主意。老虎身上的斑纹如何，你也知道那句老话。况且，另有一位基督教的老前辈向我招手；可你要我去做一个记者，无殊于叫我去做一个耶稣会士。上星期我写了一篇政论，在里面批评了陛下对议会的演说辞，并把那一群油腔滑调、满嘴空话、吞吞吐吐的代表们痛加挞伐——他们竟不敢指出其中的谎话。他们听见首席书记官念到「政府过去三十年来为教育利益所作的种种努力」，便鼓掌叫好；而在御宴之上，他们又你推我挤，争着去亲吻陛下礼服的下摆。这一群卑贱的奴才！
 
 这篇文章被广泛引用、议论；许多人讥嘲我，少数人为我辩护，这些人质问：「阿卜杜勒·哈米德的政府，以教育之名犯下它一切的罪，难道我们之受书报检查（Censorship）与博斯普鲁斯恐怖（Bosphorus Terror）的调教，正是为了这部《宪法》么？」另一些人则嚷道：「可陛下的人身、哈里发之位的神圣呢。」其中有一位，在攻讦之中，竟否认哈立德的存在，说哈立德一年前就死了。然而，一个死人竟能搅动整座城池、能把生气吹进城中那些行走的幽灵的鼻孔里——这又有什么要紧呢？
 
-昨晚我在一家音乐厅里讲了话，把穆罕默德裔的人痛痛快快训了一顿。可怜的基督徒们啊！——他们在旧政权之下畏惧政府；如今在新政权之下，却要畏惧那些船夫。因为贝鲁特的船夫们并未失去他们的威风与权势。他们自成一种公社，至今仍雄踞其上。是的，他们向来是乘风驾雾、呼风唤雨。又有谁敢说他们半个不字？他们里头随便哪一个，在他那副昂首阔步、大呼小叫的派头上，都是一个阿卜杜勒·哈米德。唉，万事万物仍在一团混乱之中。船夫的一声尖叫，便能让报界噤声、叫那群「喷子」们发抖。
+昨晚我在一家音乐厅里讲了话，把穆斯林们痛痛快快训了一顿。可怜的基督徒们啊！——他们在旧政权之下畏惧政府；如今在新政权之下，却要畏惧那些船夫。因为贝鲁特的船夫们并未失去他们的威风与权势。他们自成一种公社，至今仍雄踞其上。是的，他们向来是乘风驾雾、呼风唤雨。又有谁敢说他们半个不字？他们里头随便哪一个，在他那副昂首阔步、大呼小叫的派头上，都是一个阿卜杜勒·哈米德。唉，万事万物仍在一团混乱之中。船夫的一声尖叫，便能让报界噤声、叫那群「喷子」们发抖。
 
 我要在此间一所学院的公共大厅里演讲，讲题是「道德革命」。请相信我，若非为势所迫，我半个字也不愿说、半行字也不愿写。而一旦有人在这片土地上挺身而出，为精神与道德的自由仗义执言，我便「退到后面，坐下来」。因为到那时我又何必自讨苦吃？况且，大众的喝彩，你听明白了，并不能给我带来一颗橄榄。
 
@@ -114,7 +114,7 @@ We now come to the last of this Series, in which Khalid speaks of a certain Amer
 By a devilish mischance she occupied the seat opposite to mine. And in this trap of Iblis was decoy enough for a poor mouse like me. It is an age since I beheld such an Oriental gem in an American setting; or such a strange Southern beauty in an exotic frame. For one would think her from the South, or further down from Mexico. Nay, of Andalusian, and consequently of Arabian, origin she must be. Her hair and her eyes are of the richest jet; her glance, voluptuous, mysterious; her complexion, neither white nor olive, but partakes of both﻿—a gauze-like shade of heliotrope, as it were, over a pink and straw surface, if you can imagine that; and her expression, a play between devotion and diabolism﻿—now a question mark to love, now an exclamation to sorrow, and at times a dash between both. By what mysterious medium of romance and adventure did America produce such a beauty, I can not tell. Perhaps she, too, can not. If you saw her, O Shakib, you’d do nothing for months but dedicate odes to her eyes﻿—to the deep, dark infinity of their luring, devouring beauty﻿—which seem to drop honey and poison from every arched hair of their fulsome lashes. Withal﻿—another devilish mischance﻿—she was dressed in black and wore a white silk ruffle, like myself. And her age? Well, she can not have passed her sixth lustrum. And really, as the Novelist would say in his Novel, she looks ten years younger.﻿ ﻿… To say we were attracted to each other were presumptuous: but *I was* taken.﻿ ﻿… Near her sat a Syrian gentleman of my acquaintance, with whom she was conversing when we entered. That is the lady whose beauty, when she was sitting, I described to you: but when she got up to leave the table﻿—alas, and *ay me*, and all the other expressions of regret and sorrow. That such a beautiful face should be denied a corresponding beauty of figure. And what is more pitiable about her, she is lame in the right leg. Poor dear Misfortune, I wish it were in my power to add an inch of my limb to hers.
 
 ===Chinese===
-我们现在来到这一系列的最后一封。在这一封里，哈立德谈起某位美国太太，一位古德弗里太太（Mrs. Goodfree，抑或 Gotfry），她是阿巴斯·埃芬迪（Abbas Effendi）的信徒——阿巴斯·埃芬迪便是海法（Haifa）巴布教（Babism）的教皇。古德弗里太太严格说来未必是个巴布派；但她确是巴布（the Bab）的信徒与崇拜者。在她看来，一个教义之中，「人」的要素比那个「主义」更要紧。故而她每年都要到海法去朝圣。她带着礼物与金子前来；而阿巴斯·埃芬迪——他对自家之外的其他诸神的影响也并非无动于衷——便准她进入内殿，在那里与她共享神圣启示之光，然后她便以本教女祭司的身份回到合众国去，为信众们祝福、抚慰。哈立德那日正与艾哈迈德·贝伊在大旅馆（Grand Hotel）用晚餐——但这里且看此信的一节：
+我们现在来到这一系列的最后一封。在这一封里，哈立德谈起某位美国太太，一位戈特弗里夫人（Mrs. Goodfree，亦称 Gotfry），她是阿巴斯·埃芬迪（Abbas Effendi）的信徒——阿巴斯·埃芬迪便是海法（Haifa）巴布教（Babism）的教皇。戈特弗里夫人严格说来未必是个巴布派；但她确是巴布（the Bab）的信徒与崇拜者。在她看来，一个教义之中，「人」的要素比那个「主义」更要紧。故而她每年都要到海法去朝圣。她带着礼物与金子前来；而阿巴斯·埃芬迪——他对自家之外的其他诸神的影响也并非无动于衷——便准她进入内殿，在那里与她共享神圣启示之光，然后她便以本教女祭司的身份回到合众国去，为信众们祝福、抚慰。哈立德那日正与艾哈迈德·贝伊在大旅馆（Grand Hotel）用晚餐——但这里且看此信的一节：
 
 由于一场魔鬼般的凑巧，她恰好坐在我对面的位子上。而伊布力斯（Iblis）这只捕鼠笼里的诱饵，于我这样一只可怜老鼠而言，已是绰绰有余。好久以来，我不曾见过这样一颗嵌在美式镶座里的东方宝石；也不曾见过这样一副镶在异国画框里的奇异南方美人。因为看她的模样，你会以为她来自南方，或者更南，来自墨西哥（Mexico）。不，她必是安达卢西亚（Andalusian）血统，因而也是阿拉伯血统。她的头发与眼睛是那种最浓的漆黑；她的目光，冶艳而神秘；她的肤色，既非纯白，亦非橄榄，而是两者兼而有之——仿佛在粉红与麦秆的底色之上，罩一层薄纱般的紫罗兰色阴影，你能想象那种样子么；而她的神情，在虔敬与魔性之间游移——忽而是向爱情提出的一个问号，忽而是向悲伤发出的一声惊叹，有时又是在两者之间的一道破折号。借由怎样神秘的浪漫与奇遇的媒介，美国竟造出这样一位美人，我说不上来。也许她自己亦说不上来。沙基布啊，你若见了她，怕是数月之内除了为她那双眼睛——为那双眼睛的诱人、吞噬一切的幽深黑暗之美——作颂诗之外，什么也别想做了；那双眼，仿佛从它那浓密睫毛的每一根弧线上，都要滴下蜜与毒来。况且——又一个魔鬼般的凑巧——她那一日也着一身黑，胸前一道白色丝褶，与我如出一辙。至于她的年纪？嗯，她总不超过她的第六个五年——便是说不满三十罢。说真的，倘使那位小说家在他的小说里来讲，她看上去要年轻十岁。……说我们彼此互相吸引，未免僭妄：可 *我* 确是被迷住了。……她身旁坐着一位我相识的叙利亚先生，我们进去时，她正与之攀谈。这位太太坐着的时候，她的美我已向你描摹过了：可待她起身离席之时——唉，*悲哉*，以及一切表示遗憾与伤恸的话。这样一张美丽的脸，竟不得一副与之相称的美妙身段。而更可悯的是，她的右腿微跛。可怜的亲爱的「苦命人」啊，但愿我能把我的一条腿分一寸给她。
 
@@ -124,6 +124,6 @@ And Khalid goes on limping, drooling, alassing, to the end. After dinner he is i
 Now, maugre the fact that, in a postscript to this Letter, Khalid closes with these words, “And what have I to do with priests and priestesses?” we can not but harbour a suspicion that his “Union and Progress” tour is bound to have more than a political significance. By ill or good hap those words are beginning to assume a double meaning; and maugre all efforts to the contrary, the days must soon unfold the twofold tendency and result of the “Union and Progress” ideas of Khalid.
 
 ===Chinese===
-哈立德就这样一路跛着、流着涎、叹着「唉」，一直写到末了。晚餐之后，经那位叙利亚朋友引见，他认识了他那位「可怜的亲爱的苦命人」。但因与艾哈迈德·贝伊同来，这一晚他不能多留。然而第二天，他受邀去吃午餐；在面海的那道露台上，他们消磨了一个下午，讨论种种话题。古德弗里太太大感诧异：像哈立德这样一位心思深邃的叙利亚人，竟看不出巴布教——如今也叫巴哈教（Bahaism）——之美，看不出巴布那崇高的灵性。但她宽恕了他的无信，给了他一张名片，并邀他若重返合众国，请务必到她府上拜访。
+哈立德就这样一路跛着、流着涎、叹着「唉」，一直写到末了。晚餐之后，经那位叙利亚朋友引见，他认识了他那位「可怜的亲爱的苦命人」。但因与艾哈迈德·贝伊同来，这一晚他不能多留。然而第二天，他受邀去吃午餐；在面海的那道露台上，他们消磨了一个下午，讨论种种话题。戈特弗里夫人大感诧异：像哈立德这样一位心思深邃的叙利亚人，竟看不出巴布教——如今也叫巴哈伊教（Bahaism）——之美，看不出巴布那崇高的灵性。但她宽恕了他的无信，给了他一张名片，并邀他若重返合众国，请务必到她府上拜访。
 
 如今，尽管哈立德在这封信的附言里，是这样收尾的：「我同那些男女祭司又有什么相干？」——我们却不能不心存一丝疑窦：他这趟「联合与进步」之旅，注定要有不止一层的政治意义。或吉或凶，这些字眼已开始显出双关之意；并且任凭怎样设法抵制，时日无多，终将彰显出哈立德那些「联合与进步」理念的双重趋向与双重结局。

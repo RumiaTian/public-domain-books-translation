@@ -228,7 +228,7 @@ At the first crack of its opening Queex turned with one of those bursts of astou
 The air was not as fresh as it had been when the plants were there. And the vats which had taken the places of the banked greenery were certainly nothing to look at. Queex humped itself into a clod of blue, immovable, halfway down the aisle.
 
 ===Chinese===
-两人一凑近，胡蝙蝠便扁平扁地贴向地板，尖声嘶起它的战吼，朝他们的靴子啐唾沫，利爪随即在那层结实的金属硬皮上刮出道道光痕。不过它虽摆好了拼斗的架势，却毫无退意，这一点戴恩暗暗庆幸。他赶紧按下开闩，拽开舱板。
+两人一凑近，胡蝙蝠便扁扁地贴向地板，尖声嘶起它的战吼，朝他们的靴子啐唾沫，利爪随即在那层结实的金属硬皮上刮出道道光痕。不过它虽摆好了拼斗的架势，却毫无退意，这一点戴恩暗暗庆幸。他赶紧按下开闩，拽开舱板。
 
 门缝才裂开一线，奎克斯便又爆出那种惊人的速度，转身抢进，对两个人的怨气忘了个精光。它从一道戴恩原以为塞不下它那臃肿身子的窄缝里挤了进去。两人贴着门边闪身跟入，把舱板关了个严实。
 
@@ -374,7 +374,7 @@ They followed Weeks’ order. The Hoobat was no longer lethargic. It was raising
 Tipped out of its cage the Hoobat scuttled forward, straight for the panel which opened on the large cargo space and there waited, as if for them to open the portal and admit the hunter to its hunting territory.
 
 ===Chinese===
-偏是在通往货舱层的梯子上，辛巴德犯了了犟。它四脚钉地，冲着再往下一步的方向嚎，直到戴恩靠挽具把它拽着走。
+偏是在通往货舱层的梯子上，辛巴德犯了犟。它四脚钉地，冲着再往下一步的方向嚎，直到戴恩靠挽具把它拽着走。
 
 「快看奎克斯！」
 

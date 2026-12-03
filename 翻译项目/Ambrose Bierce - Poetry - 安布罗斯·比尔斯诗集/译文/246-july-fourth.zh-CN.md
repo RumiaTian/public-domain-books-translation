@@ -6,5 +6,5 @@ Of Independence gilded every spire.
 
 ===Chinese===
 
-上帝说："要有喧嚣！"独立日破晓的火光，
+上帝说：“要有喧嚣！”独立日破晓的火光，
 便把每一座塔尖都镀得金亮。

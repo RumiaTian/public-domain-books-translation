@@ -5,4 +5,4 @@ Having no eyes in the back of the head, we see ourselves on the verge of the out
 
 ===Chinese===
 
-人后脑勺上没长眼睛，所以总把自己看在视野边上。唯有完成「转身」这一壮举的人，才晓得自己原是宇宙的中心人物。
+人后脑勺上没长眼睛，所以总把自己看在视野边上。唯有完成“转身”这一壮举的人，才晓得自己原是宇宙的中心人物。

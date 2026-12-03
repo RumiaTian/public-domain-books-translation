@@ -67,7 +67,6 @@ Ay, with a kiss this life destroy!
 我在这些唇上杀死了
 
 那本该存活的吻。」
-
 我怕那吻——
 
 那毒药，啊，那谎言，亲爱的。

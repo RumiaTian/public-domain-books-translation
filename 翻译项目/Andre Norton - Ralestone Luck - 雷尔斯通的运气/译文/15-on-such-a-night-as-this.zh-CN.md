@@ -77,7 +77,7 @@ He stared up at the stone mantel. “Kids feel things a lot more than they’re 
 “你是说我在那回摔伤了？对。鲁珀特没打一声招呼就回了家，发现局面一塌糊涂。我躺在医院里，而照罗杰斯姨婆那段日子里反复念叨的说法，我本该待在某个管教所里。丽琪也因为心里想什么嘴上就说什么而丢了脸——她时不时就会这样。更有趣的是，我们的监护人拿我们的本钱买石油股票给自己取乐。不巧得很，我们名下的油井里压根儿没有石油。是啊，雷尔斯通家这摊子事，鲁珀特有一千个理由高兴不起来。
 “然后他就把我们一股脑儿带到了这儿。而我相信，在这儿的我们，至今仍处在被察看管教之中。”
 “这么说，你们不喜欢这儿？”
-“不喜欢？女士，‘喜欢’这个词太苍白了。倘若有把你盼望过的一切都用粉红丝带扎好，堆在你家门口送上门来，你会作何反应？”
+“不喜欢？女士，‘喜欢’这个词太苍白了。倘若有人把你盼望过的一切都用粉红丝带扎好，堆在你家门口送上门来，你会作何反应？”
 
 ===Original===
 “So,” she was staring into the fire, “that’s the way of it?”
@@ -171,7 +171,7 @@ When Ricky’s eyes involuntarily swept about the room, Val joined in the laught
 “Which scenes”﻿—Ricky’s eyes shone in the firelight﻿—“are those Dr. Richardson believes real?”
 “Well, he was very certain that the duel of the twin brothers must have occurred﻿—Why, Mr. Ralestone,” he interrupted himself as the stick Val was about to place on the fire fell from his hands and rolled across the floor. “Mr. Ralestone, what is the matter?”
 ===Chinese===
-“可他对新奥尔良及其历史的了解，如今除了一些生于斯长于斯的名门旧户，很少有人比得上。杜兰大学（Tulane University）的汉利·理查森（Hanly Richardson）博士向我保证，书中用的材料大多确凿可靠——历史上每一处细节都经得起核对。而且，正是理查森博士提出，其中几个场面必定实有其事，只是随着时光流逝，变成了某个人贵族家庭口耳相传的家史掌故。
+“可他对新奥尔良及其历史的了解，如今除了一些生于斯长于斯的名门旧户，很少有人比得上。杜兰大学（Tulane University）的汉利·理查森（Hanly Richardson）博士向我保证，书中用的材料大多确凿可靠——历史上每一处细节都经得起核对。而且，正是理查森博士提出，其中几个场面必定实有其事，只是随着时光流逝，变成了某个贵族家庭口耳相传的家史掌故。
 “故事的年代，正是路易斯安那从西班牙转入法国之手、继而归美国管辖的过渡时期，写的是新奥尔良战役前夕那几年。不巧的是，那几年兵荒马乱、世事翻覆。有些事情本可以成为满城争传的话柄，被那些爱嚼舌根的回忆录记上一笔，却被举国瞩目的大事吞没了。我相信，只有在各家私密的家族记事里，才能找到我要找的线索。”
 “是哪几个场面”——丽琪的眼睛在火光里闪闪发亮——“是理查森博士认为确有其事的？”
 “嗯，他非常肯定，那对孪生兄弟的决斗必定实有其事——哎呀，雷尔斯通先生，”瓦尔正要添进火里的那根柴从手中脱落，滚过地板，他连忙刹住话头。“雷尔斯通先生，您这是怎么了？”
@@ -195,7 +195,7 @@ Val kept his eyes upon the hearthstone. There was no stain there, but his vivid 
 Ricky stood up. “There is no need to ask, Mr. Creighton. My brother and I will be most willing to help you. Unfortunately, Rupert is very much immersed in a business matter just now, but Val and I will go through the papers we have.”
 ===Chinese===
 查丽蒂点点头。“奴隶们会把消息传开的，”她附和道，“还有发现那个受伤孪生兄弟的人。”
-瓦尔两眼盯着炉石。石上并没有血迹，可他活跃的想象力把那片灰色涂成了红色，就像那个寒冷的夜晚——女奴找来时，主人正躺在那里，兄弟的剑横在他身上。有人动用了失踪的雷尔斯通的那段故事。可时至今日，除了他们姐弟三人、查丽蒂、勒弗勒先生和几个黑人，还有谁知道那段往事？
+瓦尔两眼盯着炉石。石上并没有血迹，可他活跃的想象力把那片灰色涂成了红色，就像那个寒冷的夜晚——女奴找来时，主人正躺在那里，兄弟的剑横在他身上。有人动用了失踪的雷尔斯通的那段故事。可时至今日，除了他们兄妹三人、查丽蒂、勒弗勒先生和几个黑人，还有谁知道那段往事？
 “那您觉得，这样一桩事，也许能在当事人家族的文书里找到些记载？”丽琪问。她在椅子里探身向前，双唇微张，急切得很。
 “或者在记着同一时期的别家文书里。”克雷顿补充道。“我知道我这样问有失冒昧，只是不知道，这样一段记载会不会就藏在贵宅自家的档案之中。就我所见所闻，贵府当年在本城的事务中可是显赫得很——”
 丽琪站起身来。“不必多问了，克雷顿先生。我和我哥哥非常乐意帮您的忙。不巧鲁珀特眼下正埋头一件商务，不过瓦尔和我会把我们手头的文书翻检一遍。”

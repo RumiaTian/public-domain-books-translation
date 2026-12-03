@@ -14,7 +14,7 @@ There’ll be no more; there’s much to kill, but﻿—well,
 
 ===Chinese===
 
-"阿特里德斯之前自有勇士"，有人说得在理
+“阿特里德斯之前自有勇士”，有人说得在理
 （这些人多半死在了他身后）；早在你
 出生之前许多个世代，就有
 阿克泰翁、宁录（Nimrod）和巴赫拉姆·古尔（Bahram-Gur）。

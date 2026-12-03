@@ -5,4 +5,4 @@ Seated in his den, in the chill gloom of a winter twilight, comforting his stoma
 
 ===Chinese===
 
-冬天的黄昏，寒气沉沉，格赖尔先生坐在自己的斗室里，用积攒下来的干酪碎和粗面饼干安慰着肚子，心中泛起如下这些念头：
+冬天的黄昏，寒气沉沉，格莱尔先生坐在自己的斗室里，用积攒下来的干酪碎和粗面饼干安慰着肚子，心中泛起如下这些念头：

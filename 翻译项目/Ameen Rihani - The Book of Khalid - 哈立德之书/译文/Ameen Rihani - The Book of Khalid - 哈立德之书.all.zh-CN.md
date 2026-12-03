@@ -20,7 +20,7 @@ With supreme indifference to the classic Arabic proem, he begins by saying that 
 
 「东方人，」他说，「很少闯进那片虚饰与编造的地带——那地带对欧美作家可是诱人得很；因为我们的虚荣，一如天园美女（houris）的眼波，是轻柔的、端穆的。那么，这便是一部游记，记的是在一个无形之国的游历——一个着了魔的国度，我们都从那里升起来，此刻仍朝着它升起来。它，不妨说，是灵魂那一个小小王国的舆图与史乘——一个既是哲人、又是诗人、又是罪人的灵魂。这三者我皆是，我起誓，因为我既过过荒野的生活，也过过群居的生活。我在沙漠里渴过，在城里也渴过：前者的泉眼是干的；后者的水冻在管子里。正因如此，为了活命，我有时不得不做纵火者，有时不得不做强人。而无论是在知识的长街，还是在爱情的敞庭，在自由的园林，还是在思想与虔诚的地窖和阁楼里，那唯一不用我开口讨、便会给我一口水喝的斟酒人（saki），只有那位自称「忍耐」的。……
 
-「于是，《哈立德之书》就这样写成了。这是我在这个世上写的唯一一本书——如我所说，我不过在它的文明地带小住过一阵。如今我把它留在写它的地方，而我希望到别的世界去写别的书。现在你要明白——愿真主（Allah）保佑你、指引你——我把它留在这里，并非仅仅当作一张生卒证明。我竖起它，既不是作墓志铭，不是作幌子，也不是任何其他虚名与财利的标记；它实在是一道前门，我的种族——以及高于我的种族、低于我的种族的众人——都被邀请穿过它，走进那更高的心灵与精神的神殿。因为在某种意义上，我们都是游客，而这世界是最古老的一处遗迹。我们走过人生，正如那些被扒光了、戴着遮阳帽的欧洲人走过埃及一样。我们被各色各样、各等各品的向导和通译（dragoman）纠缠作弄、搅扰不休；——社会的和政治的向导，道德的和宗教的通译：这里一个托尔斯泰（Tolstoy），那里一个易卜生（Ibsen），上头一个斯宾塞（Spencer），下头一个尼采（Nietzsche）。于是你便被丢在无休无止的迷惘与绝望之中。你要往哪里去？你要跟随哪一位？」
+「于是，《哈立德之书》就这样写成了。这是我在这个世上写的唯一一本书——如我所说，我不过在它的文明地带小住过一阵。如今我把它留在写它的地方，而我希望到别的世界去写别的书。现在你要明白——愿真主（Allah）保佑你、指引你——我把它留在这里，并非仅仅当作一张生卒证明。我竖起它，既不是作墓志铭，不是作幌子，也不是任何其他虚名与财利的标记；它实在是一道前门，我的种族——以及高于我的种族、低于我的种族的众人——都被邀请穿过它，走进那更高的心灵与精神的神殿。因为在某种意义上，我们都是游客，而这世界是最古老的一处遗迹。我们走过人生，正如那些头缠遮阳巾、戴着遮阳盔的欧洲人走过埃及一样。我们被各色各样、各等各品的向导和通译（dragoman）纠缠作弄、搅扰不休；——社会的和政治的向导，道德的和宗教的通译：这里一个托尔斯泰（Tolstoy），那里一个易卜生（Ibsen），上头一个斯宾塞（Spencer），下头一个尼采（Nietzsche）。于是你便被丢在无休无止的迷惘与绝望之中。你要往哪里去？你要跟随哪一位？」
 
 ===Original===
 "Or wilt thou tarry to see the work of redemption accomplished? For Society must be redeemed, and many are the redeemers. The Cross, however, is out of fashion, and so is the Dona Dulcinea motive. Howbeit, what an array of Masters and Knights have we, and what a variety! The work can be done, and speedily, if we could but choose. Wagner can do it with music; Bakunin, with dynamite; Karl Marx, with the levelling rod; Haeckel, with an injection of protoplasmic logic; the Pope, with a pinch of salt and chrism; and the Packer-Kings of America, with pork and beef. What wilt thou have? Whom wilt thou employ? Many are the applicants, many are the guides. But if they are all going the way of Jahannam, the Beef-packer I would choose. For verily, a gobbet of beef on the way were better than canned protoplasmic logic or bottled salt and chrism.…
@@ -30,7 +30,7 @@ With supreme indifference to the classic Arabic proem, he begins by saying that 
 "No; the time will come, I tell thee, when everyone will be his own guide and dragoman. The time will come when it will not be necessary to write books for others, or to legislate for others, or to make religions for others: the time will come when everyone will write his own Book in the Life he lives, and that Book will be his code and his creed;—that Life-Book will be the palace and cathedral of his Soul in all the Worlds."
 
 ===Chinese===
-「——或者，你愿留步，看着那救赎的工程告成？因为社会必须被救赎，而救赎者多的是。只不过，十字架如今已经不时兴了，托娜·杜尔西内娅（Dona Dulcinea）的动机也已不时兴了。话虽如此，我们拥有何等壮观的一队宗师与骑士，品种又何等繁多！这工程是可以办成的，而且很快便能办成——只要我们能定得下心来挑选。瓦格纳（Wagner）能用音乐来办；巴枯宁（Bakunin），用炸药；卡尔·马克思（Karl Marx），用那根丈量平齐的标尺；海克尔（Haeckel），用一针原生质式的逻辑；教皇，用一撮盐和一点圣膏；而美洲的那些包装业大王，用猪肉和牛肉。你要哪一样？你要雇哪一位？应征者多的是，向导多的是。可他们若是都往火狱（Jahannam）那条路上去，那我倒宁愿选那位牛肉包装商。因为说真的，路上有一块牛肉垫垫肚子，总胜过罐装的原生质逻辑，或瓶装的盐与圣膏。……
+「——或者，你愿留步，看着那救赎的工程告成？因为社会必须被救赎，而救赎者多的是。只不过，十字架如今已经不时兴了，堂娜·杜尔西内娅（Dona Dulcinea）的动机也已不时兴了。话虽如此，我们拥有何等壮观的一队宗师与骑士，品种又何等繁多！这工程是可以办成的，而且很快便能办成——只要我们能定得下心来挑选。瓦格纳（Wagner）能用音乐来办；巴枯宁（Bakunin），用炸药；卡尔·马克思（Karl Marx），用那根丈量平齐的标尺；海克尔（Haeckel），用一针原生质式的逻辑；教皇，用一撮盐和一点圣膏；而美洲的那些包装业大王，用猪肉和牛肉。你要哪一样？你要雇哪一位？应征者多的是，向导多的是。可他们若是都往火狱（Jahannam）那条路上去，那我倒宁愿选那位牛肉包装商。因为说真的，路上有一块牛肉垫垫肚子，总胜过罐装的原生质逻辑，或瓶装的盐与圣膏。……
 
 「不；莫要坐库克旅行社（Cook's）的票去旅行；躲开那些向导。拄起你的杖，慢悠悠、从容容地走着；你心里要在哪里歇脚，便在哪里歇脚。不必赶路，我的兄弟，无论那边等候我们的是永恒的火狱，还是永恒的天园（Jannat）。来；你若没有杖，我有两根。我干粮袋里的东西，也与你共享。可是，把你的背朝着那些向导罢；因为说真的，我们看见他们的时间，比看见那些遗迹和古迹的时间还多。说真的，我们从那些通译嘴里受的，比从那景致本身得的多。那么，又何必一味听凭他们的号令搬来移去？——把你的导游手册拿在手里，我来告诉你那里面写着什么。
 
@@ -276,7 +276,7 @@ Hidden in the grove of silver-tufted poplars is the little Temple of Venus, doom
 An Arab Prophet with the goddess, this time—but the River flows between the Temple and the Mosque. In the city, life is one such picturesque languid stream. The shopkeepers sit on their rugs in their stalls, counting their beads, smoking their narghiles, waiting indifferently for Allah’s bounties. And the hawkers shuffle along crying their wares in beautiful poetic illusions—the flower-seller singing, “Reconcile your mother-in-law! Perfume your spirit! Buy a jasmine for your soul!” the seller of loaves, his tray on his head, his arms swinging to a measured step, intoning in pious thankfulness, “O thou Eternal, O thou Bountiful!” The *sakka* of licorice-juice, clicking his brass cups calls out to the thirsty one, “Come, drink and live! Come, drink and live!” And ere you exclaim, How quaint! How picturesque! a train of laden camels drives you to the wall, rudely shaking your illusion. And the mules and donkeys, tottering under their heavy burdens, upsetting a tray of sweetmeats here, a counter of spices there, must share the narrow street with you and compel you to move along slowly, languidly like themselves. They seem to take Time by the sleeve and say to it, “What’s your hurry?” “These donkeys,” Shakib writes, quoting Khalid, “can teach the strenuous Europeans and hustling Americans a lesson.”
 
 ===Chinese===
-这回是阿拉伯的先知与那位女神——只是，那条河正流过神庙与清真寺之间。在这座城里，生活本身就是这样一条如画而慵懒的溪流。店主们坐在自家摊位的地毯上，数着念珠，吸着水烟壶（narghile），漠然地等候真主（Allah）的恩赐。而小贩们拖着脚步沿街叫卖，用一种美丽的诗意幻象来兜售货品——卖花人唱着：「与你岳母重归于好罢！给你的灵魂熏一熏香罢！为你的灵魂买一朵素馨花罢！」卖面包的人，头顶托盘，两臂随着从容的步子摆动，以虔诚感恩的语调吟诵着：「永恒的主啊，博施的主啊！」那位卖甘草汁的*沙卡*（sakka），把铜杯敲得叮当作响，向口渴的人高声吆喝：「来罢，喝了便能活！来罢，喝了便能活！」而你尚来不及惊呼，多别致啊！多如画啊！——一队满载的骆驼便把你挤到墙根，粗暴地把你那点幻觉摇晃得粉碎。那些骡子和驴子，在沉重的驮负下摇摇晃晃，这边撞翻一盘甜食，那边掀翻一柜香料，却非得与你在窄街上挤一条道不可，逼着你像它们一样慢吞吞、懒洋洋地往前挪。它们仿佛一把拽住「时间」的衣袖，对它说：「你急什么？」沙基布（Shakib）引述哈立德（Khalid）的话写道：「这些驴子，足以给那些急功近利的欧洲人和忙忙碌碌的美国人上一课。」
+这回是阿拉伯的先知与那位女神——只是，那条河正流过神庙与清真寺之间。在这座城里，生活本身就是这样一条如画而慵懒的溪流。店主们坐在自家摊位的地毯上，数着念珠，吸着水烟壶（narghile），漠然地等候真主（Allah）的恩赐。而小贩们拖着脚步沿街叫卖，用一种美丽的诗意幻象来兜售货品——卖花人唱着：「与你岳母重归于好罢！给你的灵魂熏一熏香罢！为你的灵魂买一朵素馨花罢！」卖面包的人，头顶托盘，两臂随着从容的步子摆动，以虔诚感恩的语调吟诵着：「永恒的主啊，博施的主啊！」那位卖甘草汁的*沙卡*（sakka），把铜杯敲得叮当作响，向口渴的人高声吆喝：「来罢，喝了便能活！来罢，喝了便能活！」而你尚来不及惊呼，多别致啊！多如画啊！——一队满载的骆驼便把你挤到墙根，粗暴地把你那点幻觉摇晃得粉碎。那些骡子和驴子，在沉重的驮负下摇摇晃晃，这边撞翻一盘甜食，那边掀翻一柜香料，却非得与你在窄街上挤一条道不可，逼着你像它们一样慢吞吞、懒洋洋地往前挪。它们仿佛一把拽住「时间」的衣袖，对它说：「你急什么？」沙基布（Shakib）引述哈立德（Khalid）的话写道：「这些驴子，足以给那些奔忙不息的欧洲人和忙忙碌碌的美国人上一课。」
 
 ===Original===
 In the City Square, as we issue from the congested windings of the Bazaar, we are greeted by one of those scrub monuments that are found in almost every city of the Ottoman Empire. And in most cases, they are erected to commemorate the benevolence and public zeal of some wali or pasha who must have made a handsome fortune in the promotion of a public enterprise. Be this as it may. It is not our business here to probe the corruption of any particular Government. But we observe that this miserable botch of a monument is to the ruins of the Acropolis, what this modern absolutism, this effete Turkey is to the magnificent tyrannies of yore. Indeed, nothing is duller, more stupid, more prosaic than a modern absolutism as compared with an ancient one. But why concern ourselves with like comparisons? The world is better today in spite of its public monuments. These little flights or frights in marble are as snug in their little squares, in front of their little halls, as are the majestic ruins in their poplar groves. In both instances, Nature and Circumstance have harmonised between the subject and the background. Come along. And let the rhymsters chisel on the monument whatever they like about sculptures and the wali. To condemn in this case is to praise.
@@ -334,11 +334,11 @@ We need not dwell too much with our Scribe, on the repulsive details of the stor
 The second day at sea, when the two Baalbekian lads are snug on deck, their rugs spread out not far from the stalls in which Syrian cattle are shipped to Egypt and Arab horses to Europe or America, they rummage in their bags—and behold, a treat! Shakib takes out his favourite poet al-Mutanabbi, and Khalid, his favourite bottle, the choicest of the Ksarah distillery of the Jesuits. For this whilom donkey-boy will begin by drinking the wine of these good Fathers and then their—blood! His lute is also with him; and he will continue to practise the few lessons which the bulbuls of the poplar groves have taught him. No, he cares not for books. And so, he uncorks the bottle, hands it to Shakib his senior, then takes a nip himself, and, thrumming his lute strings, trolls a few doleful pieces of Arabic song. “In these,” he would say to Shakib, pointing to the bottle and the lute, “is real poetry, and not in that book with which you would kill me.” And Shakib, in stingless sarcasm, would insist that the music in al-Mutanabbi’s lines is just a little more musical than Khalid’s thrumming. They quarrel about this. And in justice to both, we give the following from the *Histoire Intime*.
 
 ===Chinese===
-沙基布与哈立德，穿着那宽大飘垂的裤子和深红色的圆帽，腋下各夹着一只包袱、一条毡毯，夜里被人从贝鲁特（Beirut）港偷渡出境，安然地由小艇送到了轮船旁。说到底，我们是身处那样一个国度：人在此间旅行，离不了通行证，离不了口令，也离不了一点点买路钱。而奥斯曼帝国（Ottoman Empire）的船夫与官吏们，比起通行证来，倒更看得懂一枚金币。于是，沙基布和哈立德既没有后者，便塞过去几枚前者，便被偷渡过去了。再向身后投去一瞥依恋难舍的目光，黎巴嫩群山那黝暗的峰峦——他们的故乡巴勒城（Baal）就在那山后安然沉睡——便退出了视野。他们航行在希望与欢乐的汪洋之上；「在热情的法伏尼乌斯风（Favonian wind）之下，在少年之梦的友善波涛之上」颠簸前行。是啊，他们因欢喜而放声歌唱。一路向前，向着远方那金光漫卷的海岸，向着西方那些慷慨的城邑与丰饶的田野，向着这人世间的乐园——美利坚。
+沙基布与哈立德，穿着那宽大飘垂的裤子和深红色的圆帽，腋下各夹着一只包袱、一条毡毯，夜里被人从贝鲁特（Beirut）港偷渡出境，安然地由小艇送到了轮船旁。说到底，我们是身处那样一个国度：人在此间旅行，离不了通行证，离不了口令，也离不了一点点买路钱。而奥斯曼帝国（Ottoman Empire）的船夫与官吏们，比起通行证来，倒更看得懂一枚金币。于是，沙基布和哈立德既没有后者，便塞过去几枚前者，便被偷渡过去了。再向身后投去一瞥依恋难舍的目光，黎巴嫩群山那黝暗的峰峦——他们的故乡巴力之城（City of Baal）就在那山后安然沉睡——便退出了视野。他们航行在希望与欢乐的汪洋之上；「在热情的法伏尼乌斯风（Favonian wind）之下，在少年之梦的友善波涛之上」颠簸前行。是啊，他们因欢喜而放声歌唱。一路向前，向着远方那金光漫卷的海岸，向着西方那些慷慨的城邑与丰饶的田野，向着这人世间的乐园——美利坚。
 
 关于航程之中那些令人憎厌的细故，我们实在不必同我们的书记官过多纠缠。移居者在抵达那东方人想象中的西方乐园之前所必经的种种苦难与辛酸，我们自己也曾略知一二。从贝鲁特到马赛（Marseilles），他们如何像羊群一般被驱赶堆挤在甲板上；横渡大西洋时又如何像牲口一般被塞进舱盖之下；那些粗鄙倨傲的侍者如何欺凌喝叱他们；又如何逼着他们掏钱，去换一块皮鞣般的牛肉和一片黑燧石似的面包：这一切我们都深知。然而那新世界的乐园，确是值得忍受这些一时的困厄的。
 
-出海第二日，两个巴勒贝克的小伙子在甲板上舒舒服服地坐着，毡毯铺开，离那些装运牲口的隔栏不远——叙利亚的牛马正是从那里运往埃及，阿拉伯的骏马则从那里运往欧洲或美洲——他们在各自的包袱里翻找起来，且看，妙事来了！沙基布掏出他最钟爱的诗人穆太奈比（al-Mutanabbi），而哈立德则掏出他最钟爱的那瓶酒——耶稣会士（Jesuits）在克萨拉（Ksarah）酒窖所酿的极品。因为这个昔日的赶驴娃，将先饮这些好神父的酒，而后还要饮他们的——血！他的琵琶也带在身边；他还要继续温习白杨林里的夜莺（bulbuls）教给他的那几手。不，他才不把书放在心上。于是他拔去瓶塞，先递给年长的沙基布，自己也呷上一口，一面拨着琴弦，一面哼唱起几支哀婉的阿拉伯歌调。「这里面，」他会指着那瓶酒和那把琴对沙基布说，「才有真正的诗，而你那本要把我憋死的书里可没有。」而沙基布则以不带刺的讥诮反驳道：穆太奈比诗行中的音乐，确比哈立德的拨弦要稍稍悦耳一些。他们为此争执不下。为持平起见，我们从《私密史》（Histoire Intime）中引录如下。
+出海第二日，两个巴勒贝克的小伙子在甲板上舒舒服服地坐着，毡毯铺开，离那些装运牲口的隔栏不远——叙利亚的牛正是从那里运往埃及，阿拉伯的骏马则从那里运往欧洲或美洲——他们在各自的包袱里翻找起来，且看，妙事来了！沙基布掏出他最钟爱的诗人穆太奈比（al-Mutanabbi），而哈立德则掏出他最钟爱的那瓶酒——耶稣会士（Jesuits）在克萨拉（Ksarah）酒窖所酿的极品。因为这个昔日的赶驴娃，将先饮这些好神父的酒，而后还要饮他们的——血！他的琵琶也带在身边；他还要继续温习白杨林里的夜莺（bulbuls）教给他的那几手。不，他才不把书放在心上。于是他拔去瓶塞，先递给年长的沙基布，自己也呷上一口，一面拨着琴弦，一面哼唱起几支哀婉的阿拉伯歌调。「这里面，」他会指着那瓶酒和那把琴对沙基布说，「才有真正的诗，而你那本要把我憋死的书里可没有。」而沙基布则以不带刺的讥诮反驳道：穆太奈比诗行中的音乐，确比哈立德的拨弦要稍稍悦耳一些。他们为此争执不下。为持平起见，我们从《私密史》（Histoire Intime）中引录如下。
 
 ===Original===
 “When we left our native land,” Shakib writes, “my literary bent was not shared in the least by Khalid. I had gone through the higher studies which, in our hedge-schools and clerical institutions, do not reach a very remarkable height. Enough of French to understand the authors tabooed by our Jesuit professors—the Voltaires, the Rousseaus, the Diderots; enough of Arabic to enable one to parse and analyse the verse of al-Mutanabbi; enough of Church History to show us, not how the Church wielded the sword of persecution, but how she was persecuted herself by the pagans and barbarians of the earth;—of these and suchlike consists the edifying curriculum. Now, of this high phase of education, Khalid was thoroughly immune. But his intuitive sagacity was often remarkable, and his humour, sweet and pathetic. Once when I was reading aloud some of the Homeric effusions of al-Mutanabbi, he said to me, as he was playing his lute, ‘In the heart of this,’ pointing to the lute, ‘and in the heart of me, there be more poetry than in that book with which you would kill me.’ And one day, after wandering clandestinely through the steamer, he comes to me with a gesture of surprise and this: ‘Do you know, there are passengers who sleep in bunks below, over and across each other? I saw them, *billah*! And I was told they pay more than we do for such a low passage—the fools! Think on it. I peeped into a little room, a dingy, smelling box, which had in it six berths placed across and above each other like the shelves of the reed *manchons* we build for our silkworms at home. I wouldn’t sleep in one of them, *billah*! even though they bribe me. This bovine fragrance, the sight of these fine horses, the rioting of the wind above us, should make us forget the brutality of the stewards. Indeed, I am as content, as comfortable here, as are their Excellencies in what is called the Salon. Surely, we are above them—at least, in the night. What matters it, then, if ours is called the Fourth Class and theirs the Primo. Wherever one is happy, Shakib, there is the Primo.’”
@@ -360,7 +360,7 @@ Now, Khalid and Shakib, after passing a fortnight in Marseilles, and going throu
 ===Chinese===
 是啊，连哈立德那滑稽的兴致与那股木然，也被这些骗子那食尸鬼般的贪婪、那凶残的不人道所撼动、所惊醒。而沙基布则从他那想象的樊笼里，放出他讽刺的鬣狗，扑向这些人。在一首揶揄那些蝙蝠与航程的讽刺小品里，他写道：「赴美的航程，便是移民的苦路（Via Dolorosa）；而贝鲁特港、马赛那些虱蚤丛生的客栈、纽约的埃利斯岛（Ellis Island），便是这条苦路上的三处驿站。倘若你的希望未曾在第三处、也是最后一处驿站被钉上十字架，你便得以步入你梦中的乐园。倘若它们被钉上了，唉！那座乐园的大门便将对你紧闭；那些客栈的门扇将砰然当面关上；你便怀着一份慰藉、一份决绝，纵身投到大海的脚下，而在大海的怀抱里，某位发善心的约拿（Jonah）会把你带回你出生的海岸。」
 
-而当一个移民金子尚有盈余，当他的本钱多到一套劣等衣裳、半个月客栈、一张大西洋船票所挥霍不完的时候，那班机巧之人便进而上演《打开你的钱包》的第四幕。「与其到了纽约从头做货郎，」他们一边在他面前摊开一桩诱人的营生，一边说，「何不做个商人呢？」于是那移民在某个法国制造商的办事处里，第四次打开了他的钱包，买下几箱小杂货——肩胛牌、念珠、十字架、首饰、华而不实的小玩意，诸如此类——据说一概产自圣地。他便把这些当作本钱，随身带了过去。
+而当一个移民金子尚有盈余，当他的本钱多到一套劣等衣裳、半个月客栈、一张大西洋船票所挥霍不完的时候，那班机巧之人便进而上演《打开你的钱包》的第四幕。「与其到了纽约从头做货郎，」他们一边在他面前摊开一桩诱人的营生，一边说，「何不做个商人呢？」于是那移民在某个法国制造商的办事处里，第四次打开了他的钱包，买下几箱小杂货——圣衣（scapulars）、念珠、十字架、首饰、华而不实的小玩意，诸如此类——据说一概产自圣地。他便把这些当作本钱，随身带了过去。
 
 话说哈立德和沙基布在马赛过了半个月，又走完了这出滑稽戏的第四幕之后，却发觉自己身为商人的尊严，被大西洋轮船的舱盖粗暴地碾在底下。因为在这里，连在甲板上睡觉这点乐趣都不许他们享有了。大西洋容不得这个。说真的，人人都只得钻进那闷热的床铺，好躲过它节节高升的怒火。然而只要心中仍珍藏着方才所提的那座乐园，半个月这般难以言喻的苦楚倒也熬得住。可是在统舱这个又黑又骚臭的窟窿里，连诗人也不再做梦了。贝鲁特的船夫、马赛的骗子，我们尚可忘怀；可在这座坟墓里——这样的一百多座铺位上下相叠、横七竖八的坟墓里——无论是那把琴，还是克萨拉那瓶里所剩无几的酒，都再不能给我们一丝慰藉。
 
@@ -468,7 +468,7 @@ We now note the following, which pertains to their business. We learn that they 
 
 现在我们记下如下一段，关涉他们的营生。我们得知，他们在货物一通关之后便在叙利亚区（Syrian Quarter）落了脚。而在踏入他们的地下室之前，据我们所知，他们已洗净了手上的种种阴谋，并由殖民地的马龙派（Maronite）神父赦免了罪过。因为他们在那些日子里是虔诚的，是地地道道的天主教徒。《私密史》中尚有如下记载：
 
-「我们租了一间地下室，要多深、多暗、多潮，便有多深、多暗、多潮。我们的房东是个蒂格（Teague）——不，是个心肠好的爱尔兰老翁，他帮我们搭起货架，从不在月初头一天的清晨来催租。这地下室的前半截是我们的店铺；后半截是我们的家。我们把褥垫铺在地上，把货品摆在架上。我们从未停下来想想，这种情形下究竟谁过得更好。我们把货品的安全置于自身的安全之前。可是在我们安顿下来十天之后，水便从地下涌出，淹没了我们的店铺和家。水涨得那样高，毁掉我们一半的本钱和几乎全部的家具。然而我们仍继续住在地下室里，因为——也许——我们每一位同胞商人都是如此。在冬季，我们都同样要遭受这样的水患。我记得水头一次在我们的店里涌上来时，哈立德窘迫焦急得不得了，连帽子也顾不上戴，只穿着衬衣袖子便跑出去，跑到隔壁那条街去查找水患的源头。又有一日，我们正往外泵水，他问我，我是不是觉得这活儿比在巴勒贝克（Baalbek）滚压自家屋顶还要轻松。因为说实话，那铺路的石碾子比起这台水泵来，简直就是小孩子的把戏。一间漏雨的屋顶，毕竟胜过一间被水淹没的地下室。」
+「我们租了一间地下室，要多深、多暗、多潮，便有多深、多暗、多潮。我们的房东是个蒂格（Teague）——不，是个心肠好的爱尔兰老翁，他帮我们搭起货架，从不在月初头一天的清晨来催租。这地下室的前半截是我们的店铺；后半截是我们的家。我们把褥垫铺在地上，把货品摆在架上。我们从未停下来想想，这种情形下究竟谁过得更好。我们把货品的安全置于自身的安全之前。可是在我们安顿下来十天之后，水便从地下涌出，淹没了我们的店铺和家。水涨得那样高，毁掉我们一半的本钱和几乎全部的家具。然而我们仍继续住在地下室里，因为——也许——我们每一位同胞商人都是如此。在冬季，我们都同样要遭受这样的水患。我记得水头一次在我们的店里涌上来时，哈立德窘迫焦急得不得了，连帽子也顾不上戴，只穿一件衬衫便跑出去，跑到隔壁那条街去查找水患的源头。又有一日，我们正往外泵水，他问我，我是不是觉得这活儿比在巴勒贝克（Baalbek）滚压自家屋顶还要轻松。因为说实话，那铺路的石碾子比起这台水泵来，简直就是小孩子的把戏。一间漏雨的屋顶，毕竟胜过一间被水淹没的地下室。」
 
 ===Original===
 However, this is not the time for brooding. They have to pump ahead to save what remained of their capital stock. But Khalid, nevertheless, would brood and jabber. And what an inundation of ideas, and what questions!
@@ -534,7 +534,7 @@ Heretofore, Khalid and Shakib have been inseparable as the Pointers. They always
 In the Khedivial Library MS. we find nothing which this Battery Park might have inspired. And yet, we can not believe that Khalid here was only attracted by that vague something which, in his spiritual enceinteship, he seemed to relish. Nothing? Not even the does and kangaroos that adorn the Park distracted or detained him? We doubt it; and Khalid’s lute sustains us in our doubt. Ay, and so does our Scribe; for in his *Histoire Intime* we read the following, which we faithfully transcribe.
 
 ===Chinese===
-此前，哈立德与沙基布一如指极双星（the Pointers），形影不离。他们总是一同现身，一同走完那货郎巡回的轨道，也一同受制于相同的境遇与约束。而这些约束，正是他们在友谊的祭坛上所作的一种献祭。比方说，其中一人绝不容许自己独享那另一人无从染指的好处，也不肯沉溺于那另一人无从分尝的欢愉。我们得知，他们甚至同盖一条毯子，同食一盘，同抽一杆水烟壶（narghile）——那是沙基布从巴勒贝克带来的——甚至还合起伙来给同一个情人写信！这是一种空前绝后的友谊，一种浑然合一的境地。用阿拉伯人的话说，他们俩是从同一匹布上栽下衣裳来的。而在礼拜日下午，两人身着光鲜齐整的衣裳，到巴特利公园（Battery Park）去散步透气；其中一位会向自由女神像（Statue of Liberty）祈一个念头，或向百老汇那些镀金的穹顶讨一个比喻，而另一位则在搜索地平线，寻觅那「无」——在世故者那套晦涩的行话里，这被称作一种模糊的「有」。
+此前，哈立德与沙基布一如指极双星（the Pointers），形影不离。他们总是一同现身，一同走完那货郎巡回的轨道，也一同受制于相同的境遇与约束。而这些约束，正是他们在友谊的祭坛上所作的一种献祭。比方说，其中一人绝不容许自己独享那另一人无从染指的好处，也不肯沉溺于那另一人无从分尝的欢愉。我们得知，他们甚至同盖一条毯子，同食一盘，同抽一杆水烟壶（narghile）——那是沙基布从巴勒贝克带来的——甚至还合起伙来给同一个情人写信！这是一种空前绝后的友谊，一种浑然合一的境地。用阿拉伯人的话说，他们俩是从同一匹布上裁下衣裳来的。而在礼拜日下午，两人身着光鲜齐整的衣裳，到巴特利公园（Battery Park）去散步透气；其中一位会向自由女神像（Statue of Liberty）祈一个念头，或向百老汇那些镀金的穹顶讨一个比喻，而另一位则在搜索地平线，寻觅那「无」——在世故者那套晦涩的行话里，这被称作一种模糊的「有」。
 
 在赫迪夫图书馆手稿里，我们找不到任何由这座巴特利公园所激发出来的东西。然而我们无法相信，哈立德在此地竟只被那种模糊的「有」所吸引——在他那灵性孕育的状态中，他似乎颇为享受这种「有」。一无所得？难道连点缀着这座公园的雌鹿与袋鼠，都不曾分他的心、不曾留住他的脚步？我们深表怀疑；而哈立德的诗琴也印证了我们的疑心。是啊，我们的这位书记者亦复如此；因为在《私密史》（Histoire Intime）中我们读到下面这一段，我们忠实地迻录于此。
 
@@ -548,7 +548,7 @@ In the Khedivial Library MS. we find nothing which this Battery Park might have 
 ===Chinese===
 「在巴特利公园那许多诱人之处当中，姑娘们与大海是我的最爱。因为成群的姑娘对于我有一种魅力，唯有浴中的姑娘才能胜过。我爱在人群中迷失自己，可以说，去和它的波浪搏击，去依偎在它们如羽的浪尖之下。因为那翻滚的生命之浪、那跌宕的大海之浪、以及穆太奈比（al-Mutanabbi）诗中那炽烈的浪，一向是我的欢愉。在巴特利公园，我尤其乐于把我的诗句朗诵给哈立德听——其实不如说是朗诵给大海听，因为哈立德从不肯听。
 
-「有一次，我为那位卖奶姑娘作了几个诗节，她站在草坪旁自己的篷车里，把一杯杯奶露丁当作响地递给小伙子们。她是个标致的姑娘，初入姐妹会般的鲜活气，有一双明媚的蓝眼睛，一头如天泉般倾泻的赭色秀发，两颊则让人联想到她摇给我的那杯中牛奶与樱桃的颜色。我正高声朗诵她所激发的那些诗节，哈立德却并不在听，只指着一位身形与曲线都颇惹人注目的妇人给我看。『岂不奇怪，』他说，『这里的女人怎么都把肚子往里收、把臀部往外挺？这岂不与我们那边女人所培养的体态恰好相反？』
+「有一次，我为那位卖奶姑娘作了几个诗节，她站在草坪旁自己的篷车里，把一杯杯奶露丁当作响地递给小伙子们。她是个标致的姑娘，正是豆蔻初绽的鲜活模样，有一双明媚的蓝眼睛，一头如天泉般倾泻的赭色秀发，两颊则让人联想到她摇给我的那杯中牛奶与樱桃的颜色。我正高声朗诵她所激发的那些诗节，哈立德却并不在听，只指着一位身形与曲线都颇惹人注目的妇人给我看。『岂不奇怪，』他说，『这里的女人怎么都把肚子往里收、把臀部往外挺？这岂不与我们那边女人所培养的体态恰好相反？』
 
 「是啊，在黎巴嫩女人身上，腰下那道凸起的曲线是朝前，不是朝后的。可我想，这不过是口味的问题罢了，而两种凸起，男人都得负一部分责任。不过我常纳闷，我们那里的女人何以培养出那种体态，而美国的女人又何以培养出与之相反的体态？不必说，两种都带着撩人的肉欲之痒——两般鼓胀都该死地惹人遐思，简直要命。我听说，美国女人出于一种细腻的羞耻心，在身怀六甲时极少或从不出门。可在这袋鼠般的体态里，重负稍稍挪了位，便一切无恙。啊，此地所展露的这般臀，倒叫人想起我们亚细亚绵羊的肥尾（aliat）来。」
 
@@ -686,7 +686,7 @@ Of my own land.
 
 一个比最高的白杨还要高的小妖精，把我驮在他脖颈上，带到遥远纽约的那座公园。
 
-这里的女人，步履轻盈、臀丰沉重，在旗石上以优雅的步态走来走去。
+这里的女人，步履轻盈、臀丰沉重，在石板路上以优雅的步态走来走去。
 
 这些是我的玫瑰，我喊道，还有我的橙花。
 
@@ -796,7 +796,7 @@ Thus would the master discourse, and the neophite, sitting on the steps of the c
 ===Chinese===
 两年多的光景，哈立德那颗年轻的心灵，从这一架秋千跃向那一架秋千，从这一座旋转木马或滑雪槽奔向下一座，眼前并无什么特别的目标，也不知其所以然、不知其何所为。他甚至闯入了那样幽深的哲学迷宫、那样盘曲的神秘主义回廊，相形之下，连那些阿拉伯咬文嚼字之徒的迷阵也要黯然失色。在他看来，求学问是一桩游戏，以自由的精神、依着自己一时的兴致去追逐，既无法度，也无约束。两年多的光景，他几乎别无所为，只这样四处漫游，一面支取他在银行里的存款，一面焚毁小册子。
 
-一日，他路过一家旧书店，那店正开在城中的金融蜂巢里，紧挨着一座教堂，距证券交易所不过一掷之遥。店主是一位衣衫寒素的耆宿，口中衔着烟斗，站在一摞摞小册子与一座座小小的书山之间——这副模样吸引了哈立德。此人同样栖身于一间地下室。况且他酷肖那幅曾与汤姆·潘恩（Tom Paine）的《理性时代》（*Age of Reason*）一同被焚毁的画里的那位先知。至少在面容上，没有什么不妥帖之处：一部飘逸、参差、乳白的长须，唇边略染一抹金黄；一只鹰钩鼻；两只深陷的蓝眼睛，上覆蓬乱的浓眉；额头宽阔高耸；头顶那圆穹虽略显蓬乱，却并不曾短缺一根毛发——正是先知耶利米（Jeremiah）！唯有一件物事——一只黏土烟斗，他极少从口中取下，除非是为了倒尽烟灰、重新装填——似乎夺去了那张脸上先知般的庄严。除此之外，他正如那位先知一般冷峻阴郁。然而他的嗓音里，却有一种柔韧的甘美，是他脸上那几道硬朗的线条所不曾流露的。哈立德给他起了个绰号叫「二手杰瑞」（secondhand Jerry），向他殷勤致意、结为朋友，一连数月每日都来探望他。他每每拎着水桶前来——用他自己的话说——到杰瑞的井边打水。因为这一老一少、一长一幼，这地下室的老者与年轻的后生，这初入道者与大师，一谈文学及其造就者们便是好几个钟头。而在那蓬乱的圆穹之下，藏着一整片信息的汪洋。况且，二手杰瑞是个心怀理想与抽象之物的人，时不时会显出一股异端的曲折来，一如桃花心木上那蜿蜒的花纹，颇惹人喜。「我们这些现代人，」他有一次对哈立德说，「是彻头彻尾地偏于一端的。譬如，这里是我的书店，那边是教堂，再那边是证券交易所。而常常出入这些地方的人，虽说手肘相触，彼此却陌生得如同跳鼠之于白熊。上教堂的人不上证券交易所；整日在证券交易所里消磨的人很少上教堂；而常来我这地下室的人，两处都不去。正因如此，我们的文明才造出这许多的狂信徒、这许多的庸人、这许多的学究与道学先生。证券交易所之于社会，其必要一如教堂；而教堂之于社会精神上的福祉，其重要、其不可缺，又一如我的书店。唯有待人将其心智、精神、体魄诸般官能，都发展到马修·阿诺德（Matthew Arnold）所谓『一种和谐之完美』的境界，他方能登临那理想主义向他招手的高处。」
+一日，他路过一家旧书店，那店正开在城中的金融蜂巢里，紧挨着一座教堂，距证券交易所不过一掷之遥。店主是一位衣衫寒素的耆宿，口中衔着烟斗，站在一摞摞小册子与一座座小小的书山之间——这副模样吸引了哈立德。此人同样栖身于一间地下室。况且他酷肖那幅曾与汤姆·潘恩（Tom Paine）的《理性时代》（*Age of Reason*）一同被焚毁的画里的那位先知。至少在面容上，没有什么不妥帖之处：一部飘逸、参差、乳白的长须，唇边略染一抹金黄；一只鹰钩鼻；两只深陷的蓝眼睛，上覆蓬乱的浓眉；额头宽阔高耸；头顶那圆穹虽略显沧桑，却连一根毛发也无——正是先知耶利米（Jeremiah）！唯有一件物事——一只黏土烟斗，他极少从口中取下，除非是为了倒尽烟灰、重新装填——似乎夺去了那张脸上先知般的庄严。除此之外，他正如那位先知一般冷峻阴郁。然而他的嗓音里，却有一种柔韧的甘美，是他脸上那几道硬朗的线条所不曾流露的。哈立德给他起了个绰号叫「二手杰瑞」（secondhand Jerry），向他殷勤致意、结为朋友，一连数月每日都来探望他。他每每拎着水桶前来——用他自己的话说——到杰瑞的井边打水。因为这一老一少、一长一幼，这地下室的老者与年轻的后生，这初入道者与大师，一谈文学及其造就者们便是好几个钟头。而在那蓬乱的圆穹之下，藏着一整片信息的汪洋。况且，二手杰瑞是个心怀理想与抽象之物的人，时不时会显出一股异端的曲折来，一如桃花心木上那蜿蜒的花纹，颇惹人喜。「我们这些现代人，」他有一次对哈立德说，「是彻头彻尾地偏于一端的。譬如，这里是我的书店，那边是教堂，再那边是证券交易所。而常常出入这些地方的人，虽说手肘相触，彼此却陌生得如同跳鼠之于白熊。上教堂的人不上证券交易所；整日在证券交易所里消磨的人很少上教堂；而常来我这地下室的人，两处都不去。正因如此，我们的文明才造出这许多的狂信徒、这许多的庸人、这许多的学究与道学先生。证券交易所之于社会，其必要一如教堂；而教堂之于社会精神上的福祉，其重要、其不可缺，又一如我的书店。唯有待人将其心智、精神、体魄诸般官能，都发展到马修·阿诺德（Matthew Arnold）所谓『一种和谐之完美』的境界，他方能登临那理想主义向他招手的高处。」
 
 大师每每如此高谈阔论，而那初入道者，坐在地下室的台阶上，衔着纸烟，一边听，一边赞叹，一边沉吟。每次他提着桶前来，杰瑞总已立在那里，站在他那几座小小的书山之间，口中衔烟斗，双手插在口袋里，预备开讲。凡有闲暇又有此雅兴的人，他也愿领其穿行于他那地下世界。不过于哈立德倒是幸事：这一区的人要么太阔气，不屑买旧书；要么太势利，不肯在这家文学的奇货铺前驻足。故而大师从不致太忙；他总是随时准备开讲。
 
@@ -840,7 +840,7 @@ And so are all atheists. For at bottom, atheism is either a fad or a trade or a 
 “Ever since we quarrelled about Sibawayh, Khalid and I have seldom been together. And he had become so opinionated that I was glad it was so. Even on Sunday I would leave him alone with Im-Hanna, and returning in the evening, I would find him either reading or burning a pamphlet. Once I consented to accompany him to one of the lectures he was so fond of attending. And I was really surprised that one had to pay money for such masquerades of eloquence as were exhibited that night on the platform. Yes, it occurred to me that if one had not a dollar one could not become an atheist. *Billah!* I was scandalized. For no matter how irreverent one likes to pose, one ought to reverence at least his Maker. I am a Christian by the grace of Allah, and my ancestors are counted among the martyrs of the Church. And thanks to my parents, I have been duly baptized and confirmed. For which I respect them the more, and love them. Now, is it not absurd that I should come here and pay a hard dollar to hear this heretical speechifier insult my parents and my God? Better the ring of al-Mutanabbi’s scimitars and spears than the clatter of these atheistical bones!”
 
 ===Chinese===
-「自从我们为西伯威（Sibawayh）争吵过一回之后，哈立德和我便很少在一起了。他变得那样固执己见，我倒庆幸彼此疏远了。即便礼拜天，我也由他独自和伊姆-汉娜（Im-Hanna）待在一起，晚上回来时，我总看见他不是在读小册子，便是在烧小册子。有一次我答应陪他去听一场他最爱赴的那种演讲。而我当真大为诧异：那一夜讲坛上所表演的那番雄辩的化装舞会，竟要人掏钱去看。是的，我忽然想到：人若没有一块钱，是当不成无神论者的。凭真主起誓（billah）！我简直骇然。因为不论人爱怎样摆出大不敬的姿态，至少也当敬重造他的主。我托真主（Allah）之恩是一名基督徒，我的先祖也算在教会的殉道者之列。而多亏了我的双亲，我曾 duly 受洗，也曾行过坚振礼。正因如此，我才格外敬重他们、爱他们。那么，我岂不是荒唐至极——竟跑到这里来，掏一块辛辛苦苦挣来的钱，听这个异端的鼓簧之徒辱骂我的父母、辱骂我的上帝？穆太奈比的弯刀与长枪相击的铿锵，胜过这些无神论的枯骨相磕的咔嚓！」
+「自从我们为西伯威（Sibawayh）争吵过一回之后，哈立德和我便很少在一起了。他变得那样固执己见，我倒庆幸彼此疏远了。即便礼拜天，我也由他独自和伊姆-汉娜（Im-Hanna）待在一起，晚上回来时，我总看见他不是在读小册子，便是在烧小册子。有一次我答应陪他去听一场他最爱赴的那种演讲。而我当真大为诧异：那一夜讲坛上所表演的那番雄辩的化装舞会，竟要人掏钱去看。是的，我忽然想到：人若没有一块钱，是当不成无神论者的。凭真主起誓（billah）！我简直骇然。因为不论人爱怎样摆出大不敬的姿态，至少也当敬重造他的主。我托真主（Allah）之恩是一名基督徒，我的先祖也算在教会的殉道者之列。而多亏了我的双亲，我曾正式受洗，也曾行过坚振礼。正因如此，我才格外敬重他们、爱他们。那么，我岂不是荒唐至极——竟跑到这里来，掏一块辛辛苦苦挣来的钱，听这个异端的鼓簧之徒辱骂我的父母、辱骂我的上帝？穆太奈比的弯刀与长枪相击的铿锵，胜过这些无神论的枯骨相磕的咔嚓！」
 
 ===Original===
 From which we infer that Shakib was not open to reason on the subject. He would draw his friend away from the verge of the abyss at any cost. “And this,” continues he, “did not require much effort. For Khalid like myself is constitutionally incapable of denying God. We are from the land in which God has always spoken to our ancestors.”
@@ -914,7 +914,7 @@ And to what extent did this fantastic mystic son of a Phoenician acquaint himsel
 ===Chinese===
 这位腓尼基人（Phoenicians）的奇幻神秘主义之子，究竟在何等程度上熟悉了大自然的法则，我们不得而知。但确实，他早已在纽约这座大都会里撒起了野。他从他那闷窒的地窖里钻出，投身于城市生活那奔涌、回荡的人潮之中。然而在这样做之前，他先卸下了所有货郎什物的累赘——那些东西向来是他赖以为生的唯一手段。他那一点小小的存货——十字架、念珠、圣衣（scapulars）、假首饰、珠贝小玩意儿以及诸如此类，原本摆在地窖里的小架上——某天早晨他把它们一一取下——但我们还是让我们的抄写人来讲这个故事罢。
 
-「我对哈立德的爱，」他写道，「受到了严峻的考验。我们在任何事情上都无法再达成一致。他已变成了一个如此好唱反调的人，常常明明一个问题错在他那边，他偏要站过去，只为跟我抬杠。诚然，他不再去光顾那个二道贩子杰里的地窖了，那些不信者的讲座他也不再出席。所以在无神论这一点上我们倒是投契，但在许多别的事情上却闹得不可开交，其中首要的一桩，便是：该不该、有没有必要做点什么，去补一补他在银行家那里的户头结余。因为他这时已是身无分文，却又缠人不已。说真的，我所有的我向来乐意与他分享；但为着他好，我还是劝他重拾货郎箱。我提醒他，他曾说过：『货郎这营生，既养身，又得利。』『出来罢，』我坚持道，『哪怕只是为了活动活动筋骨。走路，是思想的磨刀石。』
+「我对哈立德的爱，」他写道，「受到了严峻的考验。我们在任何事情上都无法再达成一致。他已变成了一个如此好唱反调的人，常常明明一个问题错在他那边，他偏要站过去，只为跟我抬杠。诚然，他不再去光顾那个二手杰瑞的地窖了，那些不信者的讲座他也不再出席。所以在无神论这一点上我们倒是投契，但在许多别的事情上却闹得不可开交，其中首要的一桩，便是：该不该、有没有必要做点什么，去补一补他在银行家那里的户头结余。因为他这时已是身无分文，却又缠人不已。说真的，我所有的我向来乐意与他分享；但为着他好，我还是劝他重拾货郎箱。我提醒他，他曾说过：『货郎这营生，既养身，又得利。』『出来罢，』我坚持道，『哪怕只是为了活动活动筋骨。走路，是思想的磨刀石。』
 
 「某天傍晚我们就这事吵了一架，伊姆-汉娜（Im-Hanna）站在了我这边。她把哈立德数落了一顿，说道：『你这个没出息的懒汉，你吃的那口穆贾达拉（mujaddara）都不配。』我记得那天傍晚她怎样把我拉到一旁，悄悄说了些关于书、关于哈立德的脑袋、关于马尔-基扎亚（Mar-Kizhayiah）的话。原来，伊姆-汉娜当真相信哈立德该被送去马尔-基扎亚。她不知道纽约到处都是这类机构。不过，她的责骂似乎比我的讲理对哈立德更奏效。他答应同我一起出去，于是第二天一早起身，从架上把他的存货全部取下——每一件小物什，一件不留——统统塞进他的货郎箱。接着他又把那个瓶子里尚余一点「那东西」的酒瓶，硬塞进那已装满圣衣的底层抽屉。因为在这点上我们倒是一致：在纽约，威士忌胜过阿拉克酒（arak）。我们俩都时不时抿上一小口。所以我以为那瓶子原也合情合理。但他为什么把自己那本早已一文不值的银行存折也放进那只底层抽屉，我却猜不透。就这样，一切准备停当，我们扛起各自的箱子，一个钟头后便到了郊外。我们一路步行，直到一排离火车站不远的小屋前。『你去敲其中一家的门罢，』我说。他却道：『今早我没有讨价还价的兴致。』『那你出来做什么？』我催他。他一脸淡然地答道：『只为散步。』于是我们继续在布朗克斯（the Bronx）前行，直到一处我们钟爱的所在，那里一棵梧桐树仿佛在邀请我们到它浓密的荫凉下去。
 
@@ -968,9 +968,9 @@ Khalid was always glad to come to this Register’s Office. For though the searc
 ===Chinese===
 哈立德一向乐于到这座登记处来。因为查地契虽是一桩要命的差事，可工作时间的「闲荡余地」却能在这里不知不觉地拉长，而于他本人或他雇主的利益都无妨害。下面这一段思辨的奇想与洞见，想必正是他本该查地契的时候想出来的。
 
-「这座登记处，」赫迪夫图书馆手稿中写道，「正是社会的中流砥柱。它是托拉斯公司、法院与监狱赖以耸立的根基。你们的法典若无此处的神奇火把照亮，便全是盲目的。你们的法官若无这些发霉、发臭、残破不堪的对开巨册相助，便无法宣讲『洛』——请恕我，我是说法律。是的，这些才是这国度真正的治安吏，没有它们便没有国度，没有立法者，也没有法官。这些利伯氏（Liebers），是手执警棍、强壮有力的治安吏，立于地界之上，在兄弟与邻里之间维持着和平。
+「这座登记处，」赫迪夫图书馆手稿中写道，「正是社会的中流砥柱。它是托拉斯公司、法院与监狱赖以耸立的根基。你们的法典若无此处的神奇火把照亮，便全是盲目的。你们的法官若无这些发霉、发臭、残破不堪的对开巨册相助，便无法宣讲『洛』——请恕我，我是说法律。是的，这些才是这国度真正的治安吏，没有它们便没有国度，没有立法者，也没有法官。这些地契册（Liebers），是手执警棍、强壮有力的治安吏，立于地界之上，在兄弟与邻里之间维持着和平。
 
-「在这些利伯之中，是一种永不失效、永不枯竭的权威——一种我们不问情愿与否都得服从、并对之寄予无限信任的权威。在随便哪一册登记簿（Registers）里，都潜藏着一种力量，它总能胜过律师们的诡辞与玄谈，挡开法律那套可悲的技术细节。它们之中随便哪一册，一旦被援引，便能上堂去对诉讼两造与律师、对陪审团与法官发号施令。它们便是死而复生的证人。没有它们，法官们一筹莫展，法警与县治安官亦然。唉，若没有它们，我们的不动产利益又将处于何等境地？即便废除了你们的治安队，废除了你们的警察队，只要凭借这些权力的凭证、这些哑口却目光深远的权威与智识的代理人，你们仍可维持和平与秩序。可你若把这座登记处付之一炬，那么，在最后一册利伯化作灰烬之前，在这场大火的最后一簇火焰熄灭之前，你便不得不调动的，不仅是你的消防队，还有你的警察队，甚至你的军队，去扑灭另一些性质不同、却更加贪噬的火焰——其数目之多，正如这国土地界之数。」
+「在这些地契册之中，是一种永不失效、永不枯竭的权威——一种我们不问情愿与否都得服从、并对之寄予无限信任的权威。在随便哪一册登记簿（Registers）里，都潜藏着一种力量，它总能胜过律师们的诡辞与玄谈，挡开法律那套可悲的技术细节。它们之中随便哪一册，一旦被援引，便能上堂去对诉讼两造与律师、对陪审团与法官发号施令。它们便是死而复生的证人。没有它们，法官们一筹莫展，法警与县治安官亦然。唉，若没有它们，我们的不动产利益又将处于何等境地？即便废除了你们的治安队，废除了你们的警察队，只要凭借这些权力的凭证、这些哑口却目光深远的权威与智识的代理人，你们仍可维持和平与秩序。可你若把这座登记处付之一炬，那么，在最后一册地契册化作灰烬之前，在这场大火的最后一簇火焰熄灭之前，你便不得不调动的，不仅是你的消防队，还有你的警察队，甚至你的军队，去扑灭另一些性质不同、却更加贪噬的火焰——其数目之多，正如这国土地界之数。」
 
 ===Original===
 And we now come to the gist of the matter.
@@ -984,11 +984,11 @@ Are we then to look upon Khalid as having come out of that Office with soiled fi
 
 「我们在这些油污、发霉的书页里，」他接着写道，「所见到的道德真理，何等丰饶。当一个人立契让渡一块地产时，他连同它一道让渡了某种更可贵、更经久的东西。他连同它一道让渡了一种不朽的人类智识，它传诸后世，说道：尊重我的意志；信我；并把这份尊重、这份信，也转达给你的子孙。是的，不朽的灵魂在一纸契约里呼吸，一如在一本伟大的书里。而我们置于一张发霉羊皮纸上的那份默然之信，正是我们的祖先对后代道德与智识所抱的那种盲目之信——不如说，远见之信——所结出的神秘果实。因为他们的契约若不受尊重，又有何用？……所以，我们之所以受惠于先人，并非为了他们遗下给我们的那可怜的一块地产，而是为了他们对我们内在的、或说内在固有的道德与智识所怀的那份信赖与信托、那份信心与希望。逝者之意志，即生者之法律。」
 
-那么，我们难道要据此把哈立德看作只是带着一双沾污的手指，从那处 Office 里走出来？抑或，这位年轻的哲士在他的书记差事中，已缓和了他那套道德观的峻烈？他难道不曾协助他的雇主，玩过那套「了结产权」的法律把戏？他难道不曾沾上一点律师们那骗人的圆滑？这些问题，沙基布并未提供任何线索。我们只知道，那段书记生涯——或者毋宁说学徒生涯——只维持了一季。的确，哈立德想必是对这一行径退缩了的。否则，以他那股孟浪——不说僭妄了——他必是在那位可敬的律师的事务所里、或其邻近之处，放肆地就钻营打官司之类的事发表了一番见解，以至于那位可敬的律师不得不痛苦地请他留在家里别来了。不，应当说，这位年轻的叙利亚人被解雇了。或者用一种足以与此事发生的情形相配的词来说，他被「炒了」（fired）。如今，哈立德回到了他的地窖，一边拨弄着他的鲁特琴弦，一边以阿拉伯的歌与乐，照亮那压人的阴翳。
+那么，我们难道要据此把哈立德看作只是带着一双沾污的手指，从那处登记处里走出来？抑或，这位年轻的哲士在他的书记差事中，已缓和了他那套道德观的峻烈？他难道不曾协助他的雇主，玩过那套「了结产权」的法律把戏？他难道不曾沾上一点律师们那骗人的圆滑？这些问题，沙基布并未提供任何线索。我们只知道，那段书记生涯——或者毋宁说学徒生涯——只维持了一季。的确，哈立德想必是对这一行径退缩了的。否则，以他那股孟浪——不说僭妄了——他必是在那位可敬的律师的事务所里、或其邻近之处，放肆地就钻营打官司之类的事发表了一番见解，以至于那位可敬的律师不得不痛苦地请他留在家里别来了。不，应当说，这位年轻的叙利亚人被解雇了。或者用一种足以与此事发生的情形相配的词来说，他被「炒了」（fired）。如今，哈立德回到了他的地窖，一边拨弄着他的鲁特琴弦，一边以阿拉伯的歌与乐，照亮那压人的阴翳。
 
 ## VIII / VIII
 
-With the Houris / 与呼丽们在一起
+With the Houris / 与天园美女在一起
 
 ===Original===
 From the house of law the dervish Khalid wends his way to that of science, and from the house of science he passes on to that of metaphysics. His staff in hand, his wallet hung on his shoulder, his silver cigarette case in his pocket, patient, confident, content, he makes his way from one place to another. Unlike his brother dervishes, he is clean and proud of it, too. He knocks at this or that door, makes his wish known to the servant or the mistress, takes the crumbs given him, and not infrequently gives his prod to the dogs. In the vestibule of one of the houses of spiritism, he tarries a spell and parleys with the servant. The Mistress, a fair-looking, fair-spoken dame of seven lustrums or more, issues suddenly from her studio, in a curiously designed black velvet dressing-gown; she is drawn to the door by the accent of the foreigner’s speech and the peculiar cadence of his voice. They meet: and magnetic currents from his dark eyes and her eyes of blue, flow and fuse. They speak: and the lady asks the stranger if he would not serve instead of begging. And he protests, “I am a Dervish at the door of Allah.” “And I am a Spirit in Allah’s house,” she rejoins. They enter: and the parley in the vestibule is followed by a tête-à-tête in the parlour and another in the dining-room. They agree: and the stranger is made a member of the Spiritual Household, which now consists of her and him, the Medium and the Dervish.
@@ -1054,7 +1054,7 @@ Henceforth, the situation shall be trying even to the Dervish who can eat live c
 Now, the horizon of the Enchantress is unobstructed. Khalid is there alone; and her free love can freely pass on from him to another. And such messages they exchange! Such evaporations of the insipidities of free love! Khalid again takes up with Shakib, from whom he does not conceal anything. The epistles are read by both, and sometimes replied to by both! And she, in an effort to seem Oriental, calls the Dervish, “My Syrian Rose,” “My Desert Flower,” “My Bedouin Boy,” et cetera, always closing her message with either a strip of Syrian sky or a camel load of the narcissus. Ah, but not thus will the play close. True, Khalid alone adorns her studio for a time, or rather adores in it; he alone accompanies her to Bohemia. But the Dervish, who was always going wrong in Bohemia﻿—always at the door of the Devil﻿—ventures one night to escort another woman to her studio. Ah, those studios! The Enchantress on hearing of the crime lights the fire under her cauldron. “Double, double, toil and trouble!” She then goes to the telephone﻿—g‑r‑r‑r‑r you swine﻿—you Phoenician murex﻿—she hangs up the receiver, and stirs the cauldron. “Double, double, toil and trouble!” But the Dervish writes her an extraordinary letter, in which we suspect the pen of our Scribe, and from which we can but transcribe the following:
 
 ===Chinese===
-如今，女妖那方地平线再无遮拦。哈立德独自在那里；她的自由之爱，大可从他身上自由地转向另一个。瞧他们交换的那些书信！瞧那些自由之爱的寡淡无味，如何蒸发而出！哈立德重又与沙基布搅在一起，对他什么都不隐瞒。那些情书两人都读，有时还两人都回！而她，为着装出一副东方做派，唤那德尔维希作「我的叙利亚玫瑰」、「我的沙漠之花」、「我的贝都因少年」云云，每封信末总少不了一绺叙利亚的天，或一骆驼的水仙。啊，可这出戏不会就此收场。诚然，哈立德曾一度独自点缀她的工作室——或者毋宁说，独自在其中膜拜；曾一度独自伴她去波希米亚。可这位在波希米亚总要走错路——总站在魔鬼门前的德尔维希，竟有一晚斗胆护送了另一个女子去她工作室。啊，那些工作室！女妖一听见这桩罪状，便在她那口大釜底下点起了火。「不惮不劳，鼎沸镬熬！」（Double, double, toil and trouble!）她接着走到电话机前——咕——噜——噜——噜——你这不洁之物——你这腓尼基（Phoenician）的紫贝——她挂上话筒，去搅那口大釜。「不惮不劳，鼎沸镬熬！」可那德尔维希给她写了一封非同寻常的信，我们疑心其中有我们这位抄写人的笔意，从中我们只能迻译如下一段：
+如今，女妖那方地平线再无遮拦。哈立德独自在那里；她的自由之爱，大可从他身上自由地转向另一个。瞧他们交换的那些书信！瞧那些自由之爱的寡淡无味，如何蒸发而出！哈立德重又与沙基布搅在一起，对他什么都不隐瞒。那些情书两人都读，有时还两人都回！而她，为着装出一副东方做派，唤那德尔维希作「我的叙利亚玫瑰」、「我的沙漠之花」、「我的贝都因少年」云云，每封信末总少不了一绺叙利亚的天，或一骆驼的水仙。啊，可这出戏不会就此收场。诚然，哈立德曾一度独自点缀她的工作室——或者毋宁说，独自在其中膜拜；曾一度独自伴她去波希米亚。可这位在波希米亚总要走错路——总站在魔鬼门前的德尔维希，竟有一晚斗胆护送了另一个女子去她工作室。啊，那些工作室！女妖一听见这桩罪状，便在她那口大釜底下点起了火。「不惮不劳，鼎沸镬熬！」（Double, double, toil and trouble!）她接着走到电话机前——咕——噜——噜——噜——你这猪猡——你这腓尼基（Phoenician）的紫贝——她挂上话筒，去搅那口大釜。「不惮不劳，鼎沸镬熬！」可那德尔维希给她写了一封非同寻常的信，我们疑心其中有我们这位抄写人的笔意，从中我们只能迻译如下一段：
 
 ===Original===
 “You found in me a vacant heart,” he pleads, “and you occupied it. The divan therein is yours, yours alone. Nor shall I ever permit a chance caller, an intruder, to exasperate you.﻿ ﻿… My breast is a stronghold in which you are well fortified. How then can anyone disturb you?﻿ ﻿… How can I turn from myself against myself? Somewhat of you, the best of you, circulates with my blood; you are my breath of life. How can I then overcome you? How can I turn to another for the sustenance which you alone can give?﻿ ﻿… If I be thirst personified, you are the living, flowing brook, the everlasting fountain. O for a drink﻿—”
@@ -1084,7 +1084,7 @@ And the Medium, Shakib tells us, is delighted to welcome back her prodigal child
 And here, he is neither shy nor slow nor visionary. Nor shall his theory of immanent morality trouble him for the while. Reality is met with reality on solid, though sometimes slippery, ground. His animalism, long leashed and starved, is eager for prey. His Phoenician passion is awake. And fortunately, Khalid finds himself in Bohemia where the poison and the antidote are frequently offered together. Here the spell of one sorceress can straightway be offset by that of her sister. And we have our Scribe’s word for it, that the Dervish went as far and as deep with the houris, as the doctors eventually would permit him. That is why, we believe, in commenting upon his adventures there, he often quotes the couplet,
 
 ===Chinese===
-在这里，他既不羞怯、也不迟钝、更不好玄想。他那套内在道德论，暂时也不会来为难他。现实与真身在坚实的——虽然有时也打滑的——地面上短兵相接。他那久被拴着、久被饿着的兽性，正急不可耐地要攫取猎物。他那腓尼基式的欲火已经醒来。而所幸的是，哈立德发觉自己身处波希米亚，在这里，毒与解毒之剂常常一并奉上。在这里，一个女巫的咒，可以马上由她姊妹的咒来抵消。而我们这位抄写人担保，德尔维希与那些天园美女（houris）之间，走得之远、之深，直到了大夫们最终所容许的极限。正因如此，我们相信，他在评述自己在那里的艳遇时，才常常援引那两句诗：
+在这里，他既不羞怯、也不迟钝、更不好玄想。他那套内在道德论，暂时也不会来为难他。现实与实情在坚实的——虽然有时也打滑的——地面上正面相迎。他那久被拴着、久被饿着的兽性，正急不可耐地要攫取猎物。他那腓尼基式的欲火已经醒来。而所幸的是，哈立德发觉自己身处波希米亚，在这里，毒与解毒之剂常常一并奉上。在这里，一个女巫的咒，可以马上由她姊妹的咒来抵消。而我们这位抄写人担保，德尔维希与那些天园美女（houris）之间，走得之远、之深，直到了大夫们最终所容许的极限。正因如此，我们相信，他在评述自己在那里的艳遇时，才常常援引那两句诗：
 
 ===Original===
 “In my sublunar paradise
@@ -1144,7 +1144,7 @@ Old Arabic books, printed in Bulaq, generally have a broad margin wherein a sepa
 Al-Hamazani used to say that in Jorajan the man from Khorasan must open thrice his purse: first, to pay for the rent; second, for the food; and third, for his coffin. And so, in Khalid’s case, at least, is Bohemia. For though the purse be not his own, he was paying dear, and even in advance, in what is dearer than gold, for his experience. “O, that the Devil did not take such interest in the marginal work of our life! Why should we write it then, and for whom? And how will it fare with us when, chapfallen in the end and mortified, we stand before the great Taskmaster like delinquent school boys with a blank text in our hands?” (Thus Shakib, who has caught the moralising evil from his Master.) And that we must stand, and fall, for thus standing, he is quite certain. At least, Khalid is. For he would not return to the Text to make up for the blank pages therein, if he were not.
 
 ===Chinese===
-在布拉格（Bulaq）印行的老阿拉伯古籍，大都留有宽阔的页边，其中另有一部与正文无关的著作，为书页添上一层阴翳。我们面前便有这样一部对开巨册，正文论的是人生与宗教的伦理，而页边的空白处却被某些奇遇染得晦暗——那些奇遇，山鲁佐德（Shahrazad）原也可以补进她那部著名的《一千零一夜》（Arabian Nights）里去。哈立德此时阶段的人生与这样一部书相似，不言自明。不，应该说，他写那部「页边之作」写得如此勤勉，以至于自从他一把火烧了自己的货郎箱之后，我们几乎再无可堪抄录的「正文」。事实上，一无所有；往前连翻数页，皆空白如也，正合波希米亚（Bohemia）那邪灵之所愿。一个身负玛拉（mara，即梦魇之魔）的人，又怎能写得下人生与宗教的伦理呢？
+在布拉克（Bulaq）印行的老阿拉伯古籍，大都留有宽阔的页边，其中另有一部与正文无关的著作，为书页添上一层阴翳。我们面前便有这样一部对开巨册，正文论的是人生与宗教的伦理，而页边的空白处却被某些奇遇染得晦暗——那些奇遇，山鲁佐德（Shahrazad）原也可以补进她那部著名的《一千零一夜》（Arabian Nights）里去。哈立德此时阶段的人生与这样一部书相似，不言自明。不，应该说，他写那部「页边之作」写得如此勤勉，以至于自从他一把火烧了自己的货郎箱之后，我们几乎再无可堪抄录的「正文」。事实上，一无所有；往前连翻数页，皆空白如也，正合波希米亚（Bohemia）那邪灵之所愿。一个身负玛拉（mara，即梦魇之魔）的人，又怎能写得下人生与宗教的伦理呢？
 
 哈马扎尼（al-Hamazani）常说，在戈尔甘（Jorajan），一个呼罗珊（Khorasan）人非得打开三次钱袋不可：头一次付房租，第二次付饭钱，第三次付棺材本。波希米亚之于哈立德，至少，也是如此。因为钱袋虽非他自己所有，他却付出惨重——甚至预付——以比黄金更昂贵的东西，去换他的阅历。「啊，愿魔鬼莫要对我们人生的『页边之作』如此关切！那我们又何必去写它，又为谁而写？待到末了，垂头丧气、羞愧难当，我们如负疚的学童一般，两手空空地捧着一册空白正文，站在那位大监工面前时，又将如何是好？」（沙基布之语，他已从其师那里染上了好发议论的痼疾。）而我们必须如此站着，又因如此站着而跌倒——这一点他是深信不疑的。至少，哈立德深信不疑。否则，他便不会回到「正文」之中，去补那里头的空白页了。
 
@@ -1219,7 +1219,7 @@ But see what big profits Khalid draws from these small shares in the Reality Sto
 ===Chinese===
 那么，哈立德啊，倘若你在弄清「游说」与「操纵」的确切含义之前，在穿上那双吱吱作响的靴子、戴上软檐帽、把手与心一并许给塔马尼之女及其岳丈奥格拉夫之前，先去请教一下你那位字典朋友，岂不更明智？然而字典也常常不能尽人情之万一；便是奥多诺休先生，至多也只能对塔马尼政治信条里这些秘传术语的含义略作暗示罢了。这些含义，你须得一边走下去、一边自行下定义；并且随着你在那「神圣等级」中或升或降，不断加以变更与修订。因为「游说」在此处也许意味着口才，在彼处也许意味着精明；再往下，是恐吓与胁迫；再往深处，则是人的怠惰与苦楚。这不过是马市上一桩寻常买卖。是啊，在塔马尼之地，这本质上就是一桩买卖，老老实实地照着那条众所周知的供需原则在做。这些道理——你说——你不得不亲自去发现；因为无论是字典，还是你那位在波希米亚的同路旅人胡利汉先生，都既不能把他们的知识、也不能把他们的良心，拉伸到那样的范围之内。而你竟不后悔有此一发现？你能想着那「嫁妆」、再说出这话吗？我们倒真替你难过。我们很想在字典的字母 D 之下，添上一条新释义：即 嫁妆（dowry），名词。（塔马尼之地俚语。）那些芳香的飞弹——诸如鸡蛋与番茄——由民众雨点般投掷在一位演说家新郎身上的东西。
 
-但是且看，哈立德从「现实股份有限公司」（Reality Stock Company）这几股小小的股份里，抽出了多大的红利。好读者，你该记得，他是怎样从无神论之庙（Temple of Atheism）的门口被一脚踢开的。按那位受灵感的守门人的看法，他脚上那双廉价雪茄式的靴子（stogies）原是神圣的，因为在那特定的一刻，那正是真主自家的靴子。是啊——哈立德常常重复——正是真主，把他从仇敌的庙门口踢开的。如今，他又发觉这「民主的嫁妆」，连同其一切奇妙的启示，其结局之有利、其用意之神圣，亦与之相去无几。为证此言不虚，我们在此附上他写给奥格拉夫老板的信件一份——此信以他那一代人特有的直率口吻写成，其英文原件，我们是从《私密史》中找出。
+但是且看，哈立德从「现实股份有限公司」（Reality Stock Company）这几股小小的股份里，抽出了多大的红利。好读者，你该记得，他是怎样从无神论之庙（Temple of Atheism）的门口被一脚踢开的。按那位受灵感的守门人的看法，他脚上那双粗重皮靴（stogies）原是神圣的，因为在那特定的一刻，那正是真主自家的靴子。是啊——哈立德常常重复——正是真主，把他从仇敌的庙门口踢开的。如今，他又发觉这「民主的嫁妆」，连同其一切奇妙的启示，其结局之有利、其用意之神圣，亦与之相去无几。为证此言不虚，我们在此附上他写给奥格拉夫老板的信件一份——此信以他那一代人特有的直率口吻写成，其英文原件，我们是从《私密史》中找出。
 
 ===Original===
 “From Khalid to Boss O’Graft.
@@ -1233,7 +1233,7 @@ But see what big profits Khalid draws from these small shares in the Reality Sto
 
 「『不』可敬的老板大鉴：
 
-「我刚刚收到贵司库一张支票，这笔钱我绝无半点权利可领，因为我的效劳早已由那一位付过报酬了——他比我应得什么、比你和贵司库所知的更清楚。民众的声音，连同民众的鸡蛋和番茄，诚然，都是真主的。这一点你理应知晓，你竟敢用连那些飞弹一半都不如的东西来酬报我。然而，我并不把那张具侮辱性的支票退还给你；我只是设法为贵邦略尽绵薄，购下数箱肥皂，现已发往会所。我知道，你和你的可敬死党们——或可敬剁肉党们——还需要更多。再者，与其为民主党的辉煌候选人与那崇高事业去游说、去演说，*Mashallah*（真主所欲）！倒不如在民主党的领袖、攀附权贵者、政治投机客以及诸如此类的人物中间，稍微为「诚实」与「真理」做一点游说。啊，但愿有一座更高的树桩，我的老板，好让我向那些正在支持又正在糟蹋这共和国内的树桩与树桩演说家的人，宣讲一番！」
+「我刚刚收到贵司库一张支票，这笔钱我绝无半点权利可领，因为我的效劳早已由那一位付过报酬了——他比你和贵司库更清楚我应得什么。民众的声音，连同民众的鸡蛋和番茄，诚然，都是真主的。这一点你理应知晓，你竟敢用连那些飞弹一半都不如的东西来酬报我。然而，我并不把那张具侮辱性的支票退还给你；我只是设法为贵邦略尽绵薄，购下数箱肥皂，现已发往会所。我知道，你和你的可敬死党们——或可敬剁肉党们——还需要更多。再者，与其为民主党的辉煌候选人与那崇高事业去游说、去演说，*Mashallah*（真主所欲）！倒不如在民主党的领袖、攀附权贵者、政治投机客以及诸如此类的人物中间，稍微为「诚实」与「真理」做一点游说。啊，但愿有一座更高的树桩，我的老板，好让我向那些正在支持又正在糟蹋这共和国内的树桩与树桩演说家的人，宣讲一番！」
 
 ===Original===
 And is it come to this, you poor phantom-like dreamer? Think you a Tammany Boss is like your atheists and attorneys and women of the studio, at whom you could vent your ire without let or hindrance? These harmless humans have no constables at their command. But his Shamrag Majesty—O wretched Khalid, must we bring one of his myrmidons to your cellar to prove to you that, even in this Tammany Land, you can not with immunity give free and honest expression to your thoughts? Now, were you not summoned to the Shamrag’s presence to answer for the crime of lèse-majesté? And were you not, for your audacity, left to brood ten days and nights in gaol? And what tedium we have in Shakib’s History about the charge on which he was arrested. It is unconscionable that Khalid should misappropriate Party funds. Indeed, he never even touched or saw any of it, excepting, of course, that check which he returned. But the Boss was still in power. And what could Shakib do to exonerate his friend? He did much, and he tells as much about it. With check-boot in his pocket, he makes his way through aldermen, placemen, henchmen, and other questionable political species of humanity, up to the Seat of Justice—but such detail, though of the veracity of the writer nothing doubting, we gladly set aside, since we believe with Khalid that his ten days in gaol were akin to the Boots and the Dowry in their motive and effect.
@@ -1241,7 +1241,7 @@ And is it come to this, you poor phantom-like dreamer? Think you a Tammany Boss 
 But our Scribe, though never remiss when Khalid is in a pickle, finds much amiss in Khalid’s thoughts and sentiments. And as a further illustration of the limpid shallows of the one and the often opaque depths of the other, we give space to the following:
 
 ===Chinese===
-事情竟至如此地步了么，你这个形如幻影的可怜梦者？你以为一位塔马尼老板，也像你所识的那些无神论者、律师、画室里的女人们一样，你可以肆无忌惮地对他们发泄怒火？这些无害的人手下并没有警察听其调遣。可那位沙姆拉格陛下——唉，苦命的哈立德，难道非得把他的一名爪牙带到你地窖里来，才能向你证明：便是在这塔马尼之地，你也休想安然无恙地把自己心里的话自由而诚实地讲出来么？话说回来，你难道不是被传到沙姆拉格陛下面前，去为大不敬之罪（lèse-majesté）听候发落的吗？你难道不是因你那番放肆，被关在监牢里闷坐了十个日夜么？而沙基布的史著里，关于他被捕的罪名所写的那一段，又是何等冗繁。说哈立德挪用党款，未免太不讲理。事实上，他根本连碰都没碰、见都没见过那笔款子——当然，除了那张被他退回去的支票。可老板仍然大权在握。沙基布又能做什么来替朋友洗刷呢？他做了许多，也讲了同样多。他口袋里揣着那张支票的靴子，从市参议员、有禄位之人、死党以及其他形形色色可疑的政治人种之间穿过，一路走到那正义之座前——但这类细节，虽我们对执笔者的诚实毫无怀疑，仍乐于搁置一旁；因为我们与哈立德所见一致：他那十天的牢狱之灾，在其动机与效果上，与「靴子」、与「嫁妆」原是一脉相通的。
+事情竟至如此地步了么，你这个形如幻影的可怜梦者？你以为一位塔马尼老板，也像你所识的那些无神论者、律师、画室里的女人们一样，你可以肆无忌惮地对他们发泄怒火？这些无害的人手下并没有警察听其调遣。可那位沙姆拉格陛下——唉，苦命的哈立德，难道非得把他的一名爪牙带到你地窖里来，才能向你证明：便是在这塔马尼之地，你也休想安然无恙地把自己心里的话自由而诚实地讲出来么？话说回来，你难道不是被传到沙姆拉格陛下面前，去为大不敬之罪（lèse-majesté）听候发落的吗？你难道不是因你那番放肆，被关在监牢里闷坐了十个日夜么？而沙基布的史著里，关于他被捕的罪名所写的那一段，又是何等冗繁。说哈立德挪用党款，未免太不讲理。事实上，他根本连碰都没碰、见都没见过那笔款子——当然，除了那张被他退回去的支票。可老板仍然大权在握。沙基布又能做什么来替朋友洗刷呢？他做了许多，也讲了同样多。他口袋里揣着支票簿，从市参议员、有禄位之人、死党以及其他形形色色可疑的政治人种之间穿过，一路走到那正义之座前——但这类细节，虽我们对执笔者的诚实毫无怀疑，仍乐于搁置一旁；因为我们与哈立德所见一致：他那十天的牢狱之灾，在其动机与效果上，与「靴子」、与「嫁妆」原是一脉相通的。
 
 然而我们的抄写人，虽在哈立德落难之时从不怠慢，却在他这回的心思与情感里发觉许多不对头之处。为了进一步说明前者那清澈见底的浅滩、与后者那往往不透明的深潭，我们留出篇幅，抄录如下：
 
@@ -1251,7 +1251,7 @@ But our Scribe, though never remiss when Khalid is in a pickle, finds much amiss
 Here follows a little philosophising, unbecoming of our Scribe, on men and names and how they act and react upon each other. Also, a page about his misgivings and the effort he made to persuade Khalid not to appear before the Boss. But skipping over these, “we reach the Tammany Wigwam and are conducted by a thickset, heavy-jowled, heavy-booted citizen through the long corridor into a little square room occupied by a little square-faced clerk. Here we wait a half hour and more, during which the young gentleman, with his bell before him and his orders to minor clerks who come and go, poses as somebody of some importance. We are then asked to follow him from one room into another, until we reach the one adjoining the private office of the Boss. A knock or two are executed on the door of Greatness with a nauseous sense of awe, and ‘Come in,’ Greatness within huskily replies. The square-faced clerk enters, shuts the door after him, returns in a trice, and conducts us into the awful Presence. Ye gods of Baalbek, the like of this I never saw before. Here is a room sumptuously furnished with sofas and fauteuils, and rugs from Isfahan. On the walls are pictures of Washington, Jefferson, and the great Boss Tweed; and right under the last named, behind that preciously carved mahogany desk, in that soft rolling mahogany chair, is the squat figure of the big Boss. On the desk before him, besides a plethora of documents, lay many things pell-mell, among which I noticed a box of cigars, the Criminal Code, and, most prominent of all, the Boss’ feet, raised there either to bid us welcome, or to remind us of his power. And the rich Isfahan rug, the cuspidor being small and overfull, receives the richly coloured matter which he spurts forth every time he takes the cigar out of his mouth. O, the vulgarity, the bestiality of it! Think of those poor patient Persian weavers who weave the tissues of their hearts into such beautiful work, and of this proud and paltry Boss, whose office should have been furnished with straw. Yes, with straw; and the souls of those poor artist-weavers will sleep in peace. O, the ignominy of having such precious pieces of workmanship under the feet and spittle of such vulgar specimens of humanity. But if the Boss had purchased these rugs himself, with money earned by his own brow-sweat, I am sure he would appreciate them better. He would then know, if not their intrinsic worth, at least their market value. Yes, and they were presented to him by someone *needing, I suppose, police connivance and protection*. The first half of this statement I had from the Boss himself; the second, I base on Khalid’s knowingness and suspicion. Be this, however, as it may.
 
 ===Chinese===
-「哈立德被传到老板面前听训时，」沙基布写道，「我当时所感到的那份好奇与焦虑，使我决意陪他同去。因为我既为哈立德担心，又好奇想一睹这位伟人的领袖风采。于是我们一道动身，我一路上想着一桩发生在巴勒贝克（Baalbek）的旧事——当年我们出去迎见黎巴嫩的帕夏（pasha），一个滑稽的老农头一回见着他，便嚷了起来：『我原以为帕夏是帕夏，可他也不过是个人哪。』遗憾的是，见了这位老板之后，我连这句话都不能照样奉送给它。」
+「哈立德被传到老板面前听训时，」沙基布写道，「我当时所感到的那份好奇与焦虑，使我决意陪他同去。因为我既为哈立德担心，又好奇想一睹这位伟人的领袖风采。于是我们一道动身，我一路上想着一桩发生在巴勒贝克（Baalbek）的旧事——当年我们出去迎见黎巴嫩的帕夏（pasha），一个滑稽的老农头一回见着他，便嚷了起来：『我原以为帕夏是帕夏，可他也不过是个人哪。』遗憾的是，见了这位老板之后，我连这句话都不能照样奉送给他。」
 
 接下来是我们的抄写人一段不合身份的、关于「人」与「名」如何相互作用的玄谈；又有一页讲他心里的种种不安，以及他怎样力劝哈立德不要到老板面前去。但这些且略过不提——「我们到了塔马尼会所，由一个敦实、阔腮、穿着厚重靴子的公民领着，穿过那条长廊，进了一间小小的四方形房间，里头坐着一个身材矮小、长着一张方脸的小书记。我们在这里候了半个钟头有余，其间那位年轻先生，面前的铃，对着进进出出的下级书记们发号施令，装出一副是个什么要人的派头。随后他让我们跟着他，从一间房走到另一间房，最后到了紧邻老板私室的那一间。在『伟大』的门外，怀着一种令人作呕的敬畏，叩上一两下，里头那位『伟大』便沙哑着嗓子应一声：『进来。』方脸书记进去，随手带上门，转眼又出来，把我们引到那可畏的『御前』。巴勒贝克的诸神啊，这等场面我可是头一回见。这是一间陈设豪华的屋子——沙发、安乐椅、还有来自伊斯法罕（Isfahan）的地毯。墙上挂着华盛顿、杰斐逊（Jefferson），以及大老板特威德（Boss Tweed）的画像；就在最后这一位的画像正下方，那张雕工考究的桃花心木写字台后面，那张柔软的、卷沿的桃花心木椅上，坐着大老板那矮墩墩的身子。他面前的桌上，除了一堆文书之外，还乱七八糟摊着许多东西，我留意到其中有一匣雪茄、一本《刑法典》，而最为显眼的，是老板那一双脚——抬起来搁在桌上，要么是表示欢迎我们，要么是提醒我们别忘了他的权势。那块贵重的伊斯法罕地毯，因为痰盂太小又太满，便承接了他每一次把雪茄从嘴里抽出时所喷出来的、五颜六色的东西。啊，这等粗鄙，这等兽性！想想那些可怜而耐心的波斯织工，他们把心头的纤维织成了如此美丽的成品；再想想这位傲慢而鄙陋的老板——他的办公室本该用稻草来布置才对。是的，用稻草；那样，那些可怜的织工艺术家们的灵魂才能安息。啊，这样珍贵的工艺品，竟被踩在一个如此粗鄙的人物的脚下、唾沫之下，是何等的耻辱。但倘若这位老板是亲手挣来血汗钱、自己去买下这些地毯的，我相信他一定会更懂得欣赏。那样他至少会知道它们的市场价值，哪怕仍不知其内在价值。是的，而且——这些地毯还是别人『想必是需要警察的纵容与保护』才送上门来的。这句话的前半截，是我从老板本人那里听来的；后半截，则是我根据哈立德的精明与疑心所作的揣测。然而，姑作如是观罢。
 
@@ -1297,7 +1297,7 @@ But we must make allowance for these girds and gibes at Democracy, of which we h
 
 不过，对于哈立德这些讥刺民主的话——我们已摘出一种样品——我们必须略加宽待。哈立德的反讽有时咬得深得触及真理的骨头。而此处便是其中的骨髓。我们把他结束《在狱中》那一章时所写下的预言迻译如下，并以此结束我们这一章。
 
-「但我对人的信心，」他发誓道，「一如我对真主（God）的信心。或许，我对合众国未来那个统治世界的命运，也同样深信不疑。世上万国，终有一日要转向这些合众国，来寻觅最佳良政的典范；在这些合众国里，灵魂更高抱负的诸泉源，将为每一个在解放的大道上跋涉的旅人解渴；从这些合众国里，一种大信仰、一种大艺术的日月，将升起照耀人类。我相信这一点，*billah*！我愿走上证人席，对此发誓。是啊，在这片新大陆之上，那位更高的『超人』（Superman）将兴起。他并不属于当今这个超人们（Overmen）的部族——不属于查拉图斯特拉（Zarathustra）那头美丽的金发野兽，那要把人类像麦子或面粉一样放在筛子里筛的人；也不属于那些要把世界当作一个教区来改良的政治道德家。
+「但我对人的信心，」他发誓道，「一如我对真主（God）的信心。或许，我对合众国未来那个统治世界的命运，也同样深信不疑。世上万国，终有一日要转向这些合众国，来寻觅最佳良政的典范；在这些合众国里，灵魂更高抱负的诸泉源，将为每一个在解放的大道上跋涉的旅人解渴；从这些合众国里，一种大信仰、一种大艺术的日月，将升起照耀人类。我相信这一点，凭真主起誓（billah）！我愿走上证人席，对此发誓。是啊，在这片新大陆之上，那位更高的『超人』（Superman）将兴起。他并不属于当今这个超人们（Overmen）的部族——不属于查拉图斯特拉（Zarathustra）那头美丽的金发野兽，那要把人类像麦子或面粉一样放在筛子里筛的人；也不属于那些要把世界当作一个教区来改良的政治道德家。
 
 ===Original===
 “From his transcendental height, the Superman of America shall ray forth in every direction the divine light, which shall mellow and purify the spirit of Nations and strengthen and sweeten the spirit of men, in this New World, I tell you, he shall be born, but he shall not be an American in the Democratic sense. He shall be nor of the Old World nor of the New; he shall be, my Brothers, of both. In him shall be reincarnated the Asiatic spirit of origination, of Poesy and Prophecy, and the European spirit of Art, and the American spirit of Invention. Ay, the Nation that leads the world today in material progress shall lead it, too, in the future, in the higher things of the mind and soul. And when you reach that height, O beloved America, you will be far from the majority-rule, and Iblis, and Jahannam. And you will then conquer those ‘enormous mud Megatheriums’ of which Carlyle makes loud mention.”
@@ -1337,7 +1337,7 @@ But the dwelling, too, of that soul is sorely undermined. And so, his leal and l
 ===Chinese===
 我们的诠释者所说这一切，清楚得如同《天佑国王》（God Save the King）。我们也希望读者由此推知，哈立德那些迸发、那些眼泪、那些狂想，确乎有所指。它们所指的——甚至当我们初近他的囚室之时——是他内心正有所进行：一场革命，一场精神上的政变（coup d'état），可以这样说。因为一位衣衫褴褛——却不负债、不失节——的王子，终将扼死那只至今统治并辱没他灵魂的鹰身女妖（Harpy）。
 
-然而，那灵魂的居所也已可悲地颓败。于是，他那忠诚而多情的朋友沙基布后来便带他去见城中最好的医师。医师一番叩诊听诊之后，摇了摇头，开了方子，劝哈立德尽量待在户外，更好的则是回到他的祖国去。然而这后半段劝告，哈立德此时却无法听从。因为：要么他靠自己的盘缠返乡，要么便死在纽约。『万一我不能及时攒够给轮船公司的船资，』他对沙基布说，『至少我能留下足够的钱去结清殡葬人的账。无论哪一种情形，我都已自付船资，离开了这个新世界。而我立在我的造物主（Maker）面前时，至少能裹着一件我称得起我自己的寿衣。』
+然而，那灵魂的居所也已可悲地颓败。于是，他那忠诚而多情的朋友沙基布后来便带他去见城中最好的医师。医师一番叩诊听诊之后，摇了摇头，开了方子，劝哈立德尽量待在户外，更好的则是回到他的祖国去。然而这后半段劝告，哈立德此时却无法听从。因为：要么他靠自己的盘缠返乡，要么便死在纽约。「万一我不能及时攒够给轮船公司的船资，」他对沙基布说，「至少我能留下足够的钱去结清殡葬人的账。无论哪一种情形，我都已自付船资，离开了这个新世界。而我立在我的造物主（Maker）面前时，至少能裹着一件我称得起我自己的寿衣。」
 
 ===Original===
 To which Shakib replies by going to the druggist with the prescriptions. And when he returns to the cellar with a package of four or five medicine bottles for rubbing and smelling and drinking, he finds Khalid sitting near the stove—we are now in the last month of Winter—warming his hands on the flames of the two last books he read. *Emile* and *Hero-Worship* go the way of all the rest. And there he sits, meditating over Carlyle’s crepitating fire and Rousseau’s writhing, sibilating flame. And it may be he thought of neither. Perhaps he was brooding over the resolution he had made, and the ominous shaking of the doctor’s head. Ah, but his tutelar deities are better physicians, he thought. And having made his choice, he will pitch the medicine bottles into the street, and only follow the doctor’s advice by keeping in the open air.
@@ -1347,7 +1347,7 @@ Behold him, therefore, with a note in hand, applying to Shakib, in a formal and 
 ===Chinese===
 对此，沙基布的回答是拿着方子去了药铺。待他带着一包四五瓶外擦、嗅吸、内服的药水回到地窖，却见哈立德坐在炉子旁——此时已是冬季最后一个月——正用他读过的最后两本书的火焰烘手。《爱弥儿》与《英雄崇拜》亦步了其余一切的后尘。他便坐在那里，对着卡莱尔那毕毕剥剥的火、卢梭那扭曲嘶啸的焰，冥然凝思。也许他两者都未想及。也许他正琢磨着自己所下的决心，与医师那不祥的摇头。啊，但他的守护神祇是更好的医者，他想。既已作出抉择，他便把那几只药瓶尽数掷到街上，只遵从医师一项劝告：待在户外。
 
-那么且看他罢：手执一张借据，一本正经、公事公办地向沙基布求贷；再看那位高尚的恩主与朋友，慷慨解囊之后，把那张借据掷入炉火。至此，哈立德既非德尔维希（dervish），亦非哲士，而是一个口袋里揣着二十五块本钱的生意人。他以这本钱的五分之一，向他的希腊邻居买了一辆二手手推车，推着它走向集市，在那里购入几箱橘子，把它们在车里分成三等——『天地间原无平等，』他一边分一边说——在每一等前面插上标价的纸牌，便奉真主（Allah）之名，开了张。这便是他如何一天在户外待上十二个钟头的法子。
+那么且看他罢：手执一张借据，一本正经、公事公办地向沙基布求贷；再看那位高尚的恩主与朋友，慷慨解囊之后，把那张借据掷入炉火。至此，哈立德既非德尔维希（dervish），亦非哲士，而是一个口袋里揣着二十五块本钱的生意人。他以这本钱的五分之一，向他的希腊邻居买了一辆二手手推车，推着它走向集市，在那里购入几箱橘子，把它们在车里分成三等——「天地间原无平等，」他一边分一边说——在每一等前面插上标价的纸牌，便奉真主（Allah）之名，开了张。这便是他如何一天在户外待上十二个钟头的法子。
 
 ===Original===
 But in the district where he is known he does not long remain. The sympathy of his compatriots is to him worse than the doctor’s medicines, and those who had often heard him speechifying exchanged significant looks when he passed. Moreover, the police would not let him set up his stand anywhere. “There comes the pushcart orator,” they would say to each other; and before our poor Syrian stops to breathe, one of them grumpishly cries out, “Move on there! Move on!” Once Khalid ventures to ask, “But why are others allowed to set up their stands here?” And the “copper” (we beg the Critic’s pardon again) coming forward twirling his club, lays his hand on Khalid’s shoulder and calmly this: “Don’t you think I know you? Move on, I say.” O Khalid, have you forgotten that these “coppers” are the minions of Tammany? Why tarry, therefore, and ask questions? Yes, make a big move at once—out of the district entirely.
@@ -1355,9 +1355,9 @@ But in the district where he is known he does not long remain. The sympathy of h
 Now, to the East Side, into the Jewish Quarter, Khalid directs his cart. And there, he falls in with Jewish fellow pushcart peddlers and puts up with them in a cellar similar to his in the Syrian Quarter. But only for a month could he suffer what the Jew has suffered for centuries. Why? There is this difference between the cellar of the Semite Syrian and that of the Semite Jew: in the first we eat *mujaddara*, in the second, kosher but stinking flesh; in the first we read poetry and play the lute, in the second we fight about the rent and the division of the profits of the day; in the first we sleep in linen “as white as the wings of the dove,” in the second on pieces of smelly blankets; the first is redolent of attar of roses, Shakib’s favourite perfume, the second is especially made insufferable by that stench which is peculiar to every Hebrew hive. For these and other reasons, Khalid separates himself from his Semite fellow peddlers, and makes this time a bigger move than the first.
 
 ===Chinese===
-但在他为人所知的那个区里，他待不长。同胞们的同情，对他而言比医师的药还难熬；往日常听他演说的人们，在他经过时彼此交换着意味深长的眼色。况且，警察也不准他在任何地方摆摊。他们会彼此说道：『那个手推车演说家来了。』于是，不等我们可怜的叙利亚人停下喘口气，其中之一便恶声吆喝：『往前走！往前走！』哈立德有一回壮胆问：『可为何别人可以在这里摆摊？』那「铜徽」（copper，我们再次请批评家见谅）上前旋着警棍，一手按在哈立德肩上，从容说道：『你以为我不认得你？往前走，我说。』啊，哈立德，你莫非忘了这些「铜徽」是坦慕尼（Tammany）的爪牙？那你又何必逗留、又何必发问？是的，赶紧来一个大挪步——完全挪出这个区。
+但在他为人所知的那个区里，他待不长。同胞们的同情，对他而言比医师的药还难熬；往日常听他演说的人们，在他经过时彼此交换着意味深长的眼色。况且，警察也不准他在任何地方摆摊。他们会彼此说道：「那个手推车演说家来了。」于是，不等我们可怜的叙利亚人停下喘口气，其中之一便恶声吆喝：「往前走！往前走！」哈立德有一回壮胆问：「可为何别人可以在这里摆摊？」那「铜徽」（copper，我们再次请批评家见谅）上前旋着警棍，一手按在哈立德肩上，从容说道：「你以为我不认得你？往前走，我说。」啊，哈立德，你莫非忘了这些「铜徽」是塔马尼（Tammany）的爪牙？那你又何必逗留、又何必发问？是的，赶紧来一个大挪步——完全挪出这个区。
 
-于是，哈立德把他的车推向东区，推入犹太区（Jewish Quarter）。在那里，他与犹太籍的手推车同行们搭上了伙，与他们一同挤在一间与他在叙利亚区（Syrian Quarter）的地窖相仿的地窖里。可犹太人受了几百年的苦，他连一个月也忍不下来。缘故何在？闪族叙利亚人的地窖与闪族犹太人的地窖，有此一别：在第一类地窖里我们吃穆贾达拉（mujaddara），在第二类里吃的是合于教规（kosher）却发臭的肉；在第一类里我们读诗、弹鲁特琴，在第二类里我们为房租、为当日盈利的分割而争吵；在第一类里我们睡在『白如鸽翼』的亚麻布上，在第二类里睡在一片片发臭的毯子碎块上；第一类地窖洋溢着沙基布心爱的玫瑰精油（attar of roses）之香，第二类则因那种每一个希伯来人聚居处所特有的恶臭，而尤其叫人难以忍受。因这些以及别样缘故，哈立德脱离了他的闪族同行，这一次挪了一个比头一回更大的步子。
+于是，哈立德把他的车推向东区，推入犹太区（Jewish Quarter）。在那里，他与犹太籍的手推车同行们搭上了伙，与他们一同挤在一间与他在叙利亚区（Syrian Quarter）的地窖相仿的地窖里。可犹太人受了几百年的苦，他连一个月也忍不下来。缘故何在？闪族叙利亚人的地窖与闪族犹太人的地窖，有此一别：在第一类地窖里我们吃穆贾达拉（mujaddara），在第二类里吃的是合于教规（kosher）却发臭的肉；在第一类里我们读诗、弹鲁特琴，在第二类里我们为房租、为当日盈利的分割而争吵；在第一类里我们睡在「白如鸽翼」的亚麻布上，在第二类里睡在一片片发臭的毯子碎块上；第一类地窖洋溢着沙基布心爱的玫瑰精油（attar of roses）之香，第二类则因那种每一个希伯来人聚居处所特有的恶臭，而尤其叫人难以忍受。因这些以及别样缘故，哈立德脱离了他的闪族同行，这一次挪了一个比头一回更大的步子。
 
 ===Original===
 Ay, even to the Bronx, where often in former days, shouldering the peddling-box, he tramped, will he now push his orange-cart and his hopes. There, between City and Country, nearer to Nature, and not far from the traffic of life, he fares better both in health and purse. It is much to his liking, this upper end of the City. Here the atmosphere is more peaceful and soothing, and the police are more agreeable. No, they do not nickname and bully him in the Bronx. And never was he ordered to move on, even though he set up his stand for months at the same corner. “Ah, how much kinder and more humane people become,” he says, “even when they are not altogether out of the City, but only on the outskirts of the country expanse.”
@@ -1365,7 +1365,7 @@ Ay, even to the Bronx, where often in former days, shouldering the peddling-box,
 Khalid passes the Spring and Summer in the Bronx and keeps in the open air, not only in the day, but also in the night. How he does this, is told in a letter which he writes to Shakib. But does he sleep at all, you ask, and how, and where? Reader, we thank you for your anxiety about Khalid’s health. And we would fain show you the Magic Carpet which he carries in the lockbox of his pushcart. But see for yourself, here be neither Magic Carpet, nor Magic Ring. Only his papers, a few towels, a blanket, some underwear, and his coffee utensils, are here. For Khalid could forego his *mujaddara*, but never his coffee, the Arab that he is. But an Arab on the wayfare, if he finds himself at night far from the camp, will dig him a ditch in the sands and lie there to sleep under the living stars. Khalid could not do thus, neither in the City nor out of it. And yet, he did not lodge within doors. He hired a place only for his pushcart; and this, a small padlock-booth where he deposits his stock in trade. But how he lived in the Bronx is described in the following letter:
 
 ===Chinese===
-是啊，哪怕到了布朗克斯（the Bronx）——往日他常扛着货郎箱在那儿长途跋涉——他如今也要推着他的橘子车、推着他的希望前去。在那里，在城市与乡野之间，更近自然，又离人间的往来不远，他的身体与钱袋都过得更好些。这座城市的这一上端，甚合他的意。这里的空气更为宁静、更为宜人，警察也较为和气。不，他们在布朗克斯并不给他起绰号、并不欺侮他。即便他在同一个街角一连摆了几个月的摊，他也从未被勒令『往前走』。『啊，人是变得多么更仁慈、更人道，』他说，『哪怕他们并非完全出了城，只不过是在辽阔乡野的边上。』
+是啊，哪怕到了布朗克斯（the Bronx）——往日他常扛着货郎箱在那儿长途跋涉——他如今也要推着他的橘子车、推着他的希望前去。在那里，在城市与乡野之间，更近自然，又离人间的往来不远，他的身体与钱袋都过得更好些。这座城市的这一上端，甚合他的意。这里的空气更为宁静、更为宜人，警察也较为和气。不，他们在布朗克斯并不给他起绰号、并不欺侮他。即便他在同一个街角一连摆了几个月的摊，他也从未被勒令「往前走」。「啊，人是变得多么更仁慈、更人道，」他说，「哪怕他们并非完全出了城，只不过是在辽阔乡野的边上。」
 
 哈立德在布朗克斯度过了春夏两季，且始终待在户外——不但白日里，夜里也是。他怎样做到的，记在他写给沙基布的一封信里。可他到底睡不睡觉呢，你要问，又怎么睡，睡在哪里？读者啊，我们感谢你对哈立德健康的关切。我们也乐意把他在手推车锁箱里随身带着的那张魔毯（Magic Carpet）指给你看。可你自己瞧罢，这里既无魔毯，也无魔戒（Magic Ring）。只有他的文件、几条毛巾、一条毯子、一些内衣，以及他的煮咖啡器具。因为哈立德可以舍弃他的穆贾达拉，却绝不能舍弃他的咖啡——他到底是个阿拉伯人。可一个阿拉伯人行路之人，若夜里发觉自己远离营地，便会在沙里挖一道沟，躺下去在活生生的星辰之下安眠。哈立德却做不到这般——无论在城里还是城外。然而，他也并不下榻于户内。他只为他的手推车租了一个安身处：那是一间小小的挂锁棚屋，他在那里存放他那点买卖家什。至于他在布朗克斯是怎样过活的，详见下面这封信：
 
@@ -1391,7 +1391,7 @@ Khalid passes the Spring and Summer in the Bronx and keeps in the open air, not 
 And during his five months in the Bronx he did not sleep five nights within doors, we are told, nor did he once dine out of the Hermitage. Even his hair, a fantastic fatuity behind a pushcart, he did not take the trouble to cut or trim. It must have helped his business. But this constancy, never before sustained to such a degree, must soon cease, having laid up, thanks to his pushcart and the people of the Bronx, enough to carry him, not only to Baalbek, but to *Aymakanenkan*.
 
 ===Chinese===
-而他在布朗克斯的那五个月里，据说他没有五个晚上睡在户内，也未曾有一次在『隐庐』以外的地方用晚餐。连他那头蓬发——推着手推车的一桩荒唐怪诞——他也懒得去剪、去修。想必它倒帮了他的生意。然而这份恒心，先前从未持续到这般地步，不久便要告终：多亏了他的手推车和布朗克斯的人们，他已攒下了足够的钱，足以送他到的地方，不只是巴勒贝克，还有阿伊玛卡能坎（Aymakanenkan）。
+而他在布朗克斯的那五个月里，据说他没有五个晚上睡在户内，也未曾有一次在「隐庐」以外的地方用晚餐。连他那头蓬发——推着手推车的一桩荒唐怪诞——他也懒得去剪、去修。想必它倒帮了他的生意。然而这份恒心，先前从未持续到这般地步，不久便要告终：多亏了他的手推车和布朗克斯的人们，他已攒下了足够的钱，足以送他到的地方，不只是巴勒贝克，还有阿伊玛卡能坎（Aymakanenkan）。
 
 ## III / III
 
@@ -1425,7 +1425,7 @@ Now Shakib, who is more faithful in his narration than we first thought—who sp
 ===Chinese===
 「我亲爱的兄弟：
 
-「今夜雨下得这样大，我只得在屋里睡觉——或者说，呆着。你信不信？我已不再习惯软弹簧床那种奢华，可我连地板上也睡不着——我已把褥子搬到了地板上。我浑身酸痛，身心俱碎。连那片铁杉林、连那条河的忧郁死寂，也开始惹我烦了。唉，这里的一切我都厌倦了，连鸡尾酒也厌倦了，连货郎车也厌倦了，连一天能挣五块钱也厌倦了。下个星期日，是我那固定水果摊的开张大吉之日；可我不觉得它能在那儿站得足够久，久到配得上一场香槟洗礼。所以你若上来，我们便到「隐士居」（the Hermitage）去喝上两大杯啤酒，就算扯平了。——啊，我恨不得把一根拨火棍捅进自己的气管，好与那些医生们算清这笔账：那样我也许倒能喘得畅快些。我且停笔，咒一咒我的命运。——咒它，这火狱（Jahannam）里生出来的东西，咒它！——
+「今夜雨下得这样大，我只得在屋里睡觉——或者说，呆着。你信不信？我已不再习惯软弹簧床那种奢华，可我连地板上也睡不着——我已把褥子搬到了地板上。我浑身酸痛，身心俱碎。连那片铁杉林、连那条河的忧郁死寂，也开始惹我烦了。唉，这里的一切我都厌倦了，连鸡尾酒也厌倦了，连货郎车也厌倦了，连一天能挣五块钱也厌倦了。下个星期日，是我那固定水果摊的开张大吉之日；可我不觉得它能在那儿站得足够久，久到配得上一场香槟洗礼。所以你若上来，我们便到『隐庐』（the Hermitage）去喝上两大杯啤酒，就算扯平了。——啊，我恨不得把一根拨火棍捅进自己的气管，好与那些医生们算清这笔账：那样我也许倒能喘得畅快些。我且停笔，咒一咒我的命运。——咒它，这火狱（Jahannam）里生出来的东西，咒它！——
 
 ===Original===
 “I can not sleep, nor on the spring-bed, nor on the floor. It is two hours past midnight now, and I shall try to while away the time by scrawling this to you. My brother, I can not long support this sort of life, being no more fit for rough, ignominious labor. ‘But why,’ you will ask, ‘did you undertake it?’ Yes, why? Strictly speaking, I made a mistake. But it’s a noble mistake, believe me—a mistake which everybody in my condition ought to make, if but once in their lifetime. Is it not something to be able to make an honest resolution and carry it out? I have heard strange voices in prison; I have hearkened to them; but I find that one must have sound lungs, at least, to be able to do the will of the immortal gods. And even if he had, I doubt if he could do much to suit them in America. O, my greatest enemy and benefactor in the whole world is this dumb-hearted mother, this America, in whose iron loins I have been spiritually conceived. Paradoxical, this? But is it not true? Was not the Khalid, now writing to you, born in the cellar? Down there, in the very loins of New York? But alas, our spiritual Mother devours, like a cat, her own children. How then can we live with her in the same house?
@@ -1467,7 +1467,7 @@ The Last Star / 末星
 Is it not an ethnic phenomenon that a descendant of the ancient Phoenicians can not understand the meaning and purport of the Cash Register in America? Is it not strange that this son of Superstition and Trade can not find solace in the fact that in this Pyx of Business is the Host of the Demiurgic Dollar? Indeed, the omnipresence and omnipotence of it are not without divine significance. For can you not see that this Cash Register, this Pyx of Trade, is prominently set up on the altar of every institution, political, moral, social, and religious? Do you not meet with it everywhere, and foremost in the sanctuaries of the mind and the soul? In the Societies for the Diffusion of Knowledge; in the Social Reform Propagandas; in the Don’t Worry Circles of Metaphysical Gymnasiums; in Alliances, Philanthropic, Educational; in the Board of Foreign Missions; in the Sacrarium of Vaticinatress Eddy; in the Church of God itself;—is not the Cash Register a divine symbol of the credo, the faith, or the idea?
 
 ===Chinese===
-一个古代腓尼基人（Phoenicians）的后裔，竟领会不了美国那台「收银机」（Cash Register）的意义与用意，这难道不是一种种族学上的奇观么？这一个迷信与贸易之子，竟不能在这桩买卖的「圣体盒」（Pyx）里盛着「造化美元」（Demiurgic Dollar）的圣体一事之中找到慰藉，这岂不古怪？诚然，它的无所不在与无所不能，并非没有神圣的意味。因为难道你看不见——这台收银机，这台贸易的圣体盒，赫然被供在每一类机构——政治的、道德的、社会的、宗教的——的祭坛之上么？难道你不是处处遇见它，且 foremost 在心智与灵魂的圣所之内最先遇见它么？在「知识传播会」里；在「社会改革宣传团」里；在「玄学体操馆」的「莫愁圈」里；在种种慈善的、教育的「联合会」里；在「海外布道部」里；在女预言家艾迪夫人（Vaticinatress Eddy）的圣龛里；甚至在真主自己的教会里——难道这台收银机不正是那信条、那信仰、或那理念的神圣象征么？
+一个古代腓尼基人（Phoenicians）的后裔，竟领会不了美国那台「收银机」（Cash Register）的意义与用意，这难道不是一种种族学上的奇观么？这一个迷信与贸易之子，竟不能在这桩买卖的「圣体盒」（Pyx）里盛着「造化美元」（Demiurgic Dollar）的圣体一事之中找到慰藉，这岂不古怪？诚然，它的无所不在与无所不能，并非没有神圣的意味。因为难道你看不见——这台收银机，这台贸易的圣体盒，赫然被供在每一类机构——政治的、道德的、社会的、宗教的——的祭坛之上么？难道你不是处处遇见它，且首当其冲地在心智与灵魂的圣所之内遇见它么？在「知识传播会」里；在「社会改革宣传团」里；在「玄学体操馆」的「莫愁圈」里；在种种慈善的、教育的「联合会」里；在「海外布道部」里；在女预言家艾迪夫人（Vaticinatress Eddy）的圣龛里；甚至在真主自己的教会里——难道这台收银机不正是那信条、那信仰、或那理念的神圣象征么？
 
 ===Original===
 “To trade, or not to trade,” Hamlet-Khalid exclaims, “that is the question: whether ’tis nobler in the mind to suffer, etc., or to take arms against the Cash Registers of America, and by opposing end—” What? Sacrilegious wretch, would you set your face against the divinity in the Holy Pyx of Trade? And what will you end, and how will You end by it? An eternal problem, this, of opposing and ending. But before you set your face in earnest, we would ask you to consider if the vacancy or chaos which is sure to follow, be not more pernicious than what you would end. If you are sure it is not, go ahead, and we give you Godspeed. If you have the least doubt about it—but Khalid is incapable now of doubting anything. And whether he opposes his theory of immanent morality to the Cash Register, or to Democracy, or to the ruling powers of Flunkeydom, we hope He will end well. Such is the penalty of revolt against the dominating spirit of one’s people and ancestors, that only once in a generation is it attempted, and scarcely with much success. In fact, the first who revolts must perish, the second, too, and the third, and the fourth, until, in the course of time and by dint of repetition and resistance, the new species of the race can overcome the forces of environment and the crushing influence of conformity. This, we know, is the biological law, and Khalid must suffer under it. For, as far as our knowledge extends, he is the first Syrian, the ancient Lebanon monks excepted, who revolted against the ruling spirit of his people and the dominant tendencies of the times, both in his native and his adopted Countries.
@@ -1529,23 +1529,23 @@ Here be rhymed truth, at least, which can boast of not being poetry. Ay, in this
 ===Chinese===
 因为我们这位抄写人，乃是阿拉伯诗歌「现代派」的合唱长（choragus）。而他这一部「迪万」（Diwan，诗集）可说是一份押韵的清单，罗列着现代科学的一切发明与发现，以及美洲的一切奇观。他还出版过别的几部迪万，在其中，法兰西的病态被戴上《一千零一夜》（*Arabian Nights*）的桂冠。因为这现代派本有两片对立的羽翼，为两股对立之力所推动：科学是其一片的原动力，拜伦（Byron）与德·缪塞（De Musset）则是其另一片的灵感天才。我们若不在此给出这部迪万的几个明亮的样品，便既对不起我们这位编者的职分，也对不起我们的朋友。事实上，我们也颇替读者惋惜——限于篇幅，不能从其中给他们抄出几首完整的卡西达（*qasidas*，阿拉伯颂诗）。对于有幸能读能懂原文的人，我们且指出那首《咏留声机》（Ode to the Phonograph），它是这样开篇的：
 
-『哦，留声机啊，你这我们时代之奇观，
-　　　　你那蜡制的舌头，竟能如我一般押韵而歌。』
+「哦，留声机啊，你这我们时代之奇观，
+　　　　你那蜡制的舌头，竟能如我一般押韵而歌。」
 
 另有一首咏布鲁克林大桥（Brooklyn Bridge），其开篇几行如下：
 
-『哦，布鲁克林大桥，多少回我在你背上
-　　　　徒步踱过；也曾有一次，乘马车越你而过。』
+「哦，布鲁克林大桥，多少回我在你背上
+　　　　徒步踱过；也曾有一次，乘马车越你而过。」
 
 最后，是那首题作《论现代科学之德性与利益》的大诗，我们记得其中这几组对句：
 
-『气球与飞艇，自天而降，
+「气球与飞艇，自天而降，
 　　　　将如夏日苍蝇一般多见。
 
 　　　　⋮
 
-　　　　「电力、蒸汽，与压缩之空气，
-　　　　终将携我们升上天堂，我发誓。」』
+　　　　『电力、蒸汽，与压缩之空气，
+　　　　终将携我们升上天堂，我发誓。』」
 
 这里头至少有押韵的真理可言，可以自夸之处唯在不算是诗。是啊，沙基布此刻正把这部手稿——连同穆太奈比一起——压进他箱底，为的是躲过贝鲁特港口关员那「蛇怪之触」（Basilisk touch）；而现代派的全部希望，也都打包在其中了。装罢，沙基布，只管装罢；因为无论是在米娜宫（Mena House），还是在开罗的哈希什（hashish）烟寮里，「未来」都在向你举杯，都在做着它的鸦片之梦，梦见你、梦见你和你的学派。而哈立德这厢只木然坐在自己的箱子上，伊姆-汉娜在烧最后一顿穆贾达拉。
 
@@ -1595,7 +1595,7 @@ Here, then, with our young Seer and our Scribe, we bid New York farewell, and ea
 “These dealers in tin and amber, these manufacturers of glass and purple, these developers of a written language, first gave the impetus to man’s activity and courage and intelligence. And this activity of the industry and will is not dead in man. It may be dead in us Syrians, but not in the Americans. In their strenuous spirit it rises uppermost. After all, I must love the Americans, for they are my Phoenician ancestors incarnate. Ay, there is in the nature of things a mysterious recurrence which makes for a continuous, everlasting modernity. And I believe that the spirit which moved those brave sea-daring navigators of yore, is still working lustily, bravely, but alas, not joyously—bitterly, rather, selfishly, greedily—behind the steam engine, the electric motor, the plough, and in the clinic and the studio as in the Stock Exchange. That spirit in its real essence, however, is as young, as puissant today as it was when the native of Byblus first struck out to explore the seas, to circumnavigate Africa, to discover even America!”
 
 ===Chinese===
-「这些贩锡贩琥珀的商人，这些造玻璃、造紫红的工匠，这些书面语言的开拓者，头一个给了人类的活动、勇气与智慧以推动之力。而这股产业与意志的活动力，在人身上并未死去。它或许在我们叙利亚人身上已死，但在美国人身上并未死去。在他们那股奋发的精神里，它升到了最上面。说到底，我不得不爱美国人，因为他们正是我腓尼基祖宗的化身。是啊，事物的本性之中，有一种神秘的「复返」，由此成就了一种连绵不绝、永恒常新的「现代性」。并且我相信，那曾推动昔日那些勇悍无畏的航海家的精神，今日仍在卖力地、勇敢地——可唉，并不欢快地——倒毋宁说是辛酸地、自私地、贪婪地——在蒸汽机、电动机、犁铧的背后，在诊所与画室之中，一如在证券交易所里一样地运转着。然而这精神，论其真髓，今日仍是当年毕布罗斯（Byblus）土人头一回扬帆探海、环航非洲、甚至发现美洲之时那般年轻、那般强有力的！」
+「这些贩锡贩琥珀的商人，这些造玻璃、造紫红的工匠，这些书面语言的开拓者，头一个给了人类的活动、勇气与智慧以推动之力。而这股产业与意志的活动力，在人身上并未死去。它或许在我们叙利亚人身上已死，但在美国人身上并未死去。在他们那股奋发的精神里，它升到了最上面。说到底，我不得不爱美国人，因为他们正是我腓尼基祖宗的化身。是啊，事物的本性之中，有一种神秘的「复返」，由此成就了一种连绵不绝、永恒常新的「现代性」。并且我相信，那曾推动昔日那些勇悍无畏的航海家的精神，今日仍在卖力地、勇敢地——可唉，并不欢快地——倒毋宁说是辛酸地、自私地、贪婪地——在蒸汽机、电动机、犁铧的背后，在诊所与画室之中，一如在证券交易所里一样地运转着。然而这精神，论其真髓，今日仍是当年比布鲁斯（Byblus）土人头一回扬帆探海、环航非洲、甚至发现美洲之时那般年轻、那般强有力的！」
 
 ===Original===
 And what in the end might Khalid discover for us or for himself, at least, in his explorations of the Spirit-World? What Colony of the chosen sons of the young and puissant Spirit, on some distant isle beyond the seven seas, might he found? To what far, silent, undulating shore, where “a written language is the instrument only of the lofty expressions and aspirations of the soul” might he not bring us? What Cape of Truth in the great Sea of Mystery might we not be able to circumnavigate, if only this were possible of the language of man?
@@ -1817,7 +1817,7 @@ Finally, to show to what degree of ecstasy they had soared without searing their
 ===Chinese===
 如今，耶稣会（Jesuits）那套阴谋诡计既已暂告平息，我们不妨翻上那么一两页沙基布所记哈立德的求亲始末。看样子，样样皆是顺风顺水。命运之神，至少在一开始，并不刻薄。因为哈立德之父与其叔父之间的那场宿怨，如今反倒要为哈立德的这桩情事推波助澜了。娜吉玛的父亲，为着怄他的兄弟，竟把门向这位被放逐的侄子敞开，对随之而来的种种卿卿我我，也只作不见。我们的抄写人就此所抽出来的那根丝，长得没完没了，叫哈立德与娜吉玛俨然成了天底下最痴傻、最柔肠百转的一对情侣。然而我们从这番叙述里所抽绎出来的东西，于读者诸君或别有一段新奇而陌生的意趣。
 
-那么，这里便是沙基布那串浪漫念珠上的几颗珠子。他说，娜吉玛为父亲做穆贾达拉（mujaddara）时，总不忘端上一大盘，送到那松枝搭成的小棚里来。这在哈立德，简直如天降吗哪。因为只要就着这一味菜下饭，他便绝不会去想念 Bronx Park 那座「隐庐」（Hermitage）里餐桌与厨房的种种奢靡。事实上，他从不羡慕吃猪肉的美国人，吃牛肉的英国人，或那饕餮成性的法国人。「这一盘扁豆，」他会说，「正配飨神享用。」……
+那么，这里便是沙基布那串浪漫念珠上的几颗珠子。他说，娜吉玛为父亲做穆贾达拉（mujaddara）时，总不忘端上一大盘，送到那松枝搭成的小棚里来。这在哈立德，简直如天降吗哪。因为只要就着这一味菜下饭，他便绝不会去想念 布朗克斯公园那座「隐庐」（Hermitage）里餐桌与厨房的种种奢靡。事实上，他从不羡慕吃猪肉的美国人，吃牛肉的英国人，或那饕餮成性的法国人。「这一盘扁豆，」他会说，「正配飨神享用。」……
 
 娜吉玛到泉边去打水时，哈立德若凑巧撞见，便从她肩上接过水罐，说：「你且回家去；水我替你打来。」说罢便径直奔到泉边；那里聚着的妇人们，一边替他灌水，一边叽叽喳喳、问东问西地在他耳边聒噪。「我要是娜吉玛就好了，」他扛着水罐走过时，其中一个说道。「你若是她，怕要把他那脑瓜子糊得更牢罢？」另一个插嘴。每逢哈立德扛着娜吉玛的水罐到泉边来，她们总要这般打趣取笑一番。……
 
@@ -1955,7 +1955,7 @@ But being so far away now from the Hermitage in the Bronx, what has the “cherr
 ===Chinese===
 坚决不要了，我们答道。因为哈立德既已成了一个为褶裥发狂的狂人，我们怎能还与他同行？而这一段奇幻莫测、如走马灯一般的狂想，竟全是被娜吉玛对他头发的一句随口议论所引出的么？女人啊，你的话何其多产！
 
-可如今既然离 Bronx 那座「隐庐」已如此之远，那「鸡尾酒里的樱桃」、「蚝馅饼里的橄榄」，与此事又有何相干？然而，下面这一段，作为他那篇《狂想》的收尾荷边，倒也值得一录。
+可如今既然离布朗克斯那座「隐庐」已如此之远，那「鸡尾酒里的樱桃」、「蚝馅饼里的橄榄」，与此事又有何相干？然而，下面这一段，作为他那篇《狂想》的收尾荷边，倒也值得一录。
 
 ---
 
@@ -2153,7 +2153,7 @@ And here endeth our stichometrics of the Battle of the Bull.
 Now, Shakib may wear out his shoes this time, his tongue, too, and his purse, but to no purpose. Behold, your friend the *kaimakam* is gloomy and impassive as a camel; what can you do? Whisper in his ear? The Padres have done that before you. Slip a purse into his pocket? They have done that, too, and overdone it long since. Yes, the City Hall of every city in the Empire is an epitome of Yildiz Kiosk. And your *kaimakams*, and *valis*, and viziers, have all been taught in the same Textbook, at the same Political School, and by the same Professor. Let Khalid rest, therefore and ponder these matters in silence. For in the City Hall and during the month he passes in the prison of Damascus, we are told, he does not utter a word. His partisans in prison ask to be taught his creed, and among these are some Mohammadans: "We'll burn the priests and their church yet and follow you. By our Prophet Mohammad we will…" Khalid makes no reply. Even Shakib, when he comes to visit him, finds him dumb as a stone, slain by adversity and disease. Nothing can be done now. The giant excommunicated, incommunicative soul, struggling in a prison of sore flesh, we must leave, alas, with his friends and partisans to pass his thirty days and nights in the second prison of stone.
 
 ===Chinese===
-这一回，沙基布就是把鞋底磨穿、把舌头说烂、把钱袋掏空，也是枉然。瞧瞧，你那位卡伊马卡姆（kaimakam，县长）朋友阴沉着脸，冷若冰霜，像一头骆驼；你能拿他怎样？在他耳边吹风？那些神父早你之前便吹过了。往他兜里塞钱袋？他们也早塞过了，而且早就塞得过了头。是的，帝国之内每一座城市的市政府，都是伊尔迪兹宫（Yildiz Kiosk）的缩影。而你们那些卡伊马卡姆、瓦利（vali，省督）、维齐尔（vizier，大臣），都是在同一本教科书里、同一所政治学堂之中、受教于同一位教授门下。所以，且让哈立德静静地待着，在沉默之中思量这些事罢。因为据说在市政府里、在他路过大马士革监狱那整整一个月里，他一语不发。狱中他的同道求他传授他的信条，其中也有一些穆罕默德之民（Mohammadans）：「我们要把这些神父连同他们的教堂烧个干净，然后追随你。凭我们的先知穆罕默德（Mohammad）起誓，我们必……」哈立德一言不发。便是沙基布前来探望时，也见他哑如顽石——已被厄难与疾病所击杀。如今再无可为了。这颗被逐出教门、封闭自我的伟大灵魂，在一具病肉牢狱之中挣扎——唉，我们只能把他留给他的朋友与同道，让他在那第二座石头监狱里熬过他的三十个日夜。
+这一回，沙基布就是把鞋底磨穿、把舌头说烂、把钱袋掏空，也是枉然。瞧瞧，你那位凯马卡姆（kaimakam，县长）朋友阴沉着脸，冷若冰霜，像一头骆驼；你能拿他怎样？在他耳边吹风？那些神父早你之前便吹过了。往他兜里塞钱袋？他们也早塞过了，而且早就塞得过了头。是的，帝国之内每一座城市的市政府，都是伊尔迪兹宫（Yildiz Kiosk）的缩影。而你们那些凯马卡姆、瓦利（vali，省督）、维齐尔（vizier，大臣），都是在同一本教科书里、同一所政治学堂之中、受教于同一位教授门下。所以，且让哈立德静静地待着，在沉默之中思量这些事罢。因为据说在市政府里、在他度过大马士革监狱那整整一个月里，他一语不发。狱中他的同道求他传授他的信条，其中也有一些穆罕默德之民（Mohammadans）：「我们要把这些神父连同他们的教堂烧个干净，然后追随你。凭我们的先知穆罕默德（Mohammad）起誓，我们必……」哈立德一言不发。便是沙基布前来探望时，也见他哑如顽石——已被厄难与疾病所击杀。如今再无可为了。这颗被逐出教门、封闭自我的伟大灵魂，在一具病肉牢狱之中挣扎——唉，我们只能把他留给他的朋友与同道，让他在那第二座石头监狱里熬过他的三十个日夜。
 
 ===Original===
 Now, let us return to the Jesuits, who, having worsted Khalid, or the Devil in Khalid, as they charitably put it, will also endeavour to do somewhat in the interest of his intended bride. For the Padres, in addition to their many crafts and trades, are matrimonial brokers of honourable repute. And in their meddling and making, their baiting and mating, they are as serviceable as the Column Personal of an American newspaper. Whoso is matrimonially disposed shall whisper his mind at the Confessional or drop his advertisement in the pocket of the visiting Columns of their Bride-Dealer, and he shall prosper. She as well as he shall prosper.
@@ -2163,7 +2163,7 @@ Now, Father Farouche is commissioned to come all the way from Zahleh to visit th
 ===Chinese===
 现在，让我们回到那些耶稣会士身上。他们既已击败了哈立德——或者如他们仁慈所言，击败了哈立德体内的魔鬼——便还要为他那位准新娘稍尽一番心力。因为那些神父，除了他们种种手艺行当之外，还是声名清白的做媒经纪人。在他们这般穿插撮合、这般张罗配对之间，其功用之广，不下于一张美国报纸的征婚专栏。凡有结缡之意者，只须在告解室里低声吐露心意，或把广告一则投进他们那位「新娘经纪」的拜访栏口袋里，便可称心如意。男称心，女亦如意。
 
-于是，法鲁什神父（Father Farouche）奉差从扎赫莱（Zahleh）远道而来，拜访他们那位看门人阿布·哈立德（Abu-Khalid）的兄弟，为着他女儿的事进言。他们要竭尽一切说服之能事，为娜吉玛效劳。务必不计代价把她救出来。所以他们自告奋勇。趁着哈立德还滞留在大马士革狱中，他们便利用这个机会，为那个跳梁小丑式的（pickle-herring）求婚人——那位觊觎娜吉玛之爱的人——推波助澜。
+于是，法鲁什神父（Father Farouche）奉差从扎赫勒（Zahleh）远道而来，拜访他们那位看门人阿布·哈立德（Abu-Khalid）的兄弟，为着他女儿的事进言。他们要竭尽一切说服之能事，为娜吉玛效劳。务必不计代价把她救出来。所以他们自告奋勇。趁着哈立德还滞留在大马士革狱中，他们便利用这个机会，为那个跳梁小丑式的（pickle-herring）求婚人——那位觊觎娜吉玛之爱的人——推波助澜。
 
 ===Original===
 The Reverend Farouche, therefore, holds a secret conference with her father.
@@ -2211,7 +2211,7 @@ For hereafter, when the Dodo comes decorated, **she** has to offer him the cushi
 "Allah, in the mysterious working of his Providence," says Shakib, "preordained it thus: Khalid, having served his turn in prison, Najma begins her own; for a few days after he was set free, she was placed in bonds forged for her by the Jesuits. Now, when Khalid returned from Damascus, he came straightway to me and asked that we go to see Najma and try to prevail upon her, to persuade her to go with him, to run away. They would leave on the night-train to Hama this time, and thence set forth towards Palmyra. I myself did not know what had happened, and so I approved of his plan. But alas! as we were coming down the main Street to Najma's house, we heard the sound of tomtoms in the distance and the shrill ulluluing of women. We continued apace until we reached the byway through which we had to pass, and lo, we find it choked by the *zeffah* (wedding procession) of none but she and the third-class Medjidi.…"
 
 ===Chinese===
-「真主以其冥冥之中的神旨，」沙基布说，「早已如此前定：哈立德在狱中服满了他的刑期，娜吉玛便开始服她自己的刑期；因为自他获释之后不出几日，她便被耶稣会士为她锻成的锁链锁了起来。哈立德从大马士革回来时，径直来找我，要我们一同去看娜吉玛，试着打动她、劝她随他走、与他私奔。这一回他们要乘夜车去哈马（Hama），再从那里动身往巴尔米拉（Palmyra）。我当时还不知发生了什么事，便赞成他的计划。可叹啊！我们正顺着大街往娜吉玛家走，便远远听见手鼓之声，和女人们那尖厉的颤舌欢呼（ulluluing）。我们加快脚步，一直走到那条必经的小巷口，一看——竟被迎亲的泽法（zeffah，婚礼游行）堵得水泄不通；那不是别人，正是她与那位三级梅吉迪的婚礼。……」
+「真主以其冥冥之中的神旨，」沙基布说，「早已如此前定：哈立德在狱中服满了他的刑期，娜吉玛便开始服她自己的刑期；因为自他获释之后不出几日，她便被耶稣会士为她锻成的锁链锁了起来。哈立德从大马士革回来时，径直来找我，要我们一同去看娜吉玛，试着打动她、劝她随他走、与他私奔。这一回他们要乘夜车去哈马（Hama），再从那里动身往帕尔米拉（Palmyra）。我当时还不知发生了什么事，便赞成他的计划。可叹啊！我们正顺着大街往娜吉玛家走，便远远听见手鼓之声，和女人们那尖厉的颤舌欢呼（ulluluing）。我们加快脚步，一直走到那条必经的小巷口，一看——竟被迎亲的泽法（zeffah，婚礼游行）堵得水泄不通；那不是别人，正是她与那位三级梅吉迪的婚礼。……」
 
 ===Original===
 But we'll no more of this! Too tragic, too much like fiction it sounds, that here abruptly we must end this Chapter.
@@ -2317,14 +2317,14 @@ Disappointed, distraught, diseased—worsted by the Jesuits, excommunicated, cro
 
 「可让我们从这条道上荡开去罢。来，自然的藩篱并不像人为的藩篱那样不可逾越。穿过这些矮橡与野梨，钻过这片纠结的灌木丛，越过这些铁线莲与黑莓丛——我们便到了松林之下，到了那些高耸而庄严的松树之下。这些野生野长、乱中生序的天然藩篱，与我的邻居们用以圈禁他们的家园、甚至圈禁他们的灵魂的那种丑陋的仙人掌篱笆，有何等不同。但我此刻要说的不是他们。那边又有我的小朋友们，在捡拾去年夏天的松针，好为蚕房生火。而沿着那条窄窄的、绕过巨石、隐没于灌木丛中的小径，看哪，有好大一捆一捆的柴薪正朝我们这边移动。它们底下，是我那些黝黑而强健的农人，汗流浃背、口渴难当地向山上跋涉。我头一次下到那旱谷（wadi）时，有那样一大捆柴薪忽然从一座悬崖背后转出来，倒把我吓了一跳。但随即我便想起了《麦克白》（*Macbeth*）里那座移动的森林。那压在重担之下、弓着身子的汉子完全看不见，紧随其后的男孩，所背的担子与他父亲的一般大，也是大汗淋漓。『*Awafy!*（真主赐你力量！）』我这样向他们招呼道。『愿你康健日增。』他们答道。我于是问那男孩，他们要下到多远的地方才能打到柴；他把担子搁在一块石头上歇息，朝下面一指，说：『这儿，靠河那块儿。』然而这『这儿，靠河那块儿』，离村子足有四个多钟头的脚程。——真主在你们的力量中保佑你们，我的兄弟们。他们就这样缓缓地，在笼罩头顶的重担之下，向前跋涉而去。一位铁石心肠的博物学家，钻研自然钻得那样深，以至于远离了生机之核——与那半吊子并无二致——在这种场合或许并无同情可掷。但那种只由分类与解剖所构成的对自然的爱，又有何益处？我下旱谷或下田野时，并不携带笔记本。我若能带回几则关于某种令人宽慰的信心实例的印象、几幅图景、以及一抱野花与芳香的灌木，便已知足。让那位博学的「手册编纂者」去操心那些事实罢；他满足于在笔记本里草草记下每一只虫、每一株草的名字与谱系。
 
-「可是人呢？在这些科学的博物学家眼中，人又算什么？倘若他们在路上遇见一个陌生人，他们径自走过，眼睛死盯着他们那本大自然的日课经——倒颇有几分像我的那些神父，他们喜欢在日落时的露天之下祈祷。不，我无须向我那班兄弟们证明：我对自然之爱，仅次于我对生命之爱。我对同类的兴趣，一如我对同类树木花朵的兴趣。『自然之美，』又是爱默生之言，『在风景里有了与之同样美好的人物之前，必定始终显得虚幻而嘲弄。』而倘若它们能有那一半的好，也就很好了。于我而言，在旱谷里发现一个樵夫，其乐正与发现一只旱獭、一只林燕、或一株忍冬相同。因为我冥想着，在那樵夫的灵魂里，藏着一支歌，倘若能被唤起，其甜美一如金雀那富有节奏的鸣啭。然而那在沉重的、笼罩头顶的重担之下向山上跋涉的灵魂，哪里还有气息留给了歌唱？那弓身于重担之下的，是人；而弓身于此人之下的，是灵魂！可叹，在我的国度里，我所见的似乎只是会移动的重担。然而我那些黝黑干瘦、却筋骨坚韧的人民，仍这般地跋涉向前——知足、忍耐、柔顺；待他们扛着那压死人的重担攀上山巅之时，他们竟还有足够的气息，高歌一支心爱的小调，或向黑夜献上一支小夜曲——
+「可是人呢？在这些科学的博物学家眼中，人又算什么？倘若他们在路上遇见一个陌生人，他们径自走过，眼睛死盯着他们那本大自然的日课经——倒颇有几分像我的那些神父，他们喜欢在日落时的露天之下祈祷。不，我无须向我那班兄弟们证明：我对自然之爱，仅次于我对生命之爱。我对同类的兴趣，一如我对同类树木花朵的兴趣。『自然之美，』又是爱默生之言，『在风景里有了与之同样美好的人物之前，必定始终显得虚幻而嘲弄。』而倘若它们能有那一半的好，也就很好了。于我而言，在旱谷里发现一个樵夫，其乐正与发现一只旱獭、一只林燕、或一株忍冬相同。因为我冥想着，在那樵夫的灵魂里，藏着一支歌，倘若能被唤起，其甜美一如金翅雀那富有节奏的鸣啭。然而那在沉重的、笼罩头顶的重担之下向山上跋涉的灵魂，哪里还有气息留给了歌唱？那弓身于重担之下的，是人；而弓身于此人之下的，是灵魂！可叹，在我的国度里，我所见的似乎只是会移动的重担。然而我那些黝黑干瘦、却筋骨坚韧的人民，仍这般地跋涉向前——知足、忍耐、柔顺；待他们扛着那压死人的重担攀上山巅之时，他们竟还有足够的气息，高歌一支心爱的小调，或向黑夜献上一支小夜曲——
 
 『我来到你这里，啊，黑夜，
 　　　　我在你脚前；
 　　　　我看不见，啊，黑夜，
 　　　　但你的气息甘甜。』
 
-「而松树的气息也是如此。此处，空气中饱含着香气。许多花的芳香之魂漂浮其中。然而那松树的香魂，似乎凌驾于众香之上，正如同它那有形之躯，把它的艺术之头，昂然地举在橡树、紫荆（cercis）与笃薷香（terabinth）之上。尽管我乡的松树高大庄严，却并不拒人。它们被修剪得那些残桩恰好成了一架最为便利的梯子。我当年之乐，便是攀缘其上去摘那绿色的松果，那盐渍的松子可谓美味。但我得承认，它们似乎粘在胃里，一如松果上的松脂粘在手上。然而这后者，虽能存留数日，却并无大碍；至于前者——松子之于胃，胃之于神经——那便另当别论了。
+「而松树的气息也是如此。此处，空气中饱含着香气。许多花的芳香之魂漂浮其中。然而那松树的香魂，似乎凌驾于众香之上，正如同它那有形之躯，把它的艺术之头，昂然地举在橡树、紫荆（cercis）与笃耨香（terabinth）之上。尽管我乡的松树高大庄严，却并不拒人。它们被修剪得那些残桩恰好成了一架最为便利的梯子。我当年之乐，便是攀缘其上去摘那绿色的松果，那盐渍的松子可谓美味。但我得承认，它们似乎粘在胃里，一如松果上的松脂粘在手上。然而这后者，虽能存留数日，却并无大碍；至于前者——松子之于胃，胃之于神经——那便另当别论了。
 
 「我在合众国所见过的唯一的松树，乃是康科德（Concord）爱默生宅前的那几棵；但与我乡的树相比，它们既矮小又寒酸。我如今所卧的这些松树华盖之下，宽恕着、忘却着，它们简直配得上诸神。它们虽种得密，却无须怎样照料便生长繁茂。我见过不过几百平方英尺的一块地，竟能容下三十余株，且株株粗壮、茁壮、高耸。诚然，这座「帐篷」之地有时对其济济的宾客而言似乎过于狭窄；然而地面之下，每一条根都有它的余地，而地面之上，那片天空也足够为众株所共。
 
@@ -2518,7 +2518,7 @@ This lovely patch of terrace-ground the Hermit tills and cultivates alone. And s
 Father Abd’ul-Messiah might be a descendant of Simeon of the Pillar for all we know; but instead of perching on the top of it, he breaks it down and builds with its stones a wall of his vineyard. Here he comes with his serving-monk, and we resume the conversation under the almond tree.
 
 ===Chinese===
-阿卜杜勒·麦西哈神父，据我们所知，说不定还是柱头修士西面（Simeon of the Pillar）的后裔呢；只是他并不蹲在那柱头顶上，反倒把柱子推倒，用它的石头给自己的葡萄园砌了一道墙。他便带着那侍候的修士来到这里，我们在扁桃树下重新接起话头。
+阿卜杜勒·麦西哈神父，据我们所知，说不定还是柱顶修士西缅（Simeon of the Pillar）的后裔呢；只是他并不蹲在那柱头顶上，反倒把柱子推倒，用它的石头给自己的葡萄园砌了一道墙。他便带着那侍候的修士来到这里，我们在扁桃树下重新接起话头。
 
 ===Original===
 “You should come in the grape season to taste of my fruits,” says he.
@@ -2564,7 +2564,7 @@ In his vineyard the Hermit is most thorough, even scientific. One would think th
 But before we leave him to his devotion, we ask to be permitted to see his cell. Ah, that is against the monastic rules. We insist. And with a h’m, h’m, and a shake of the head, he rubs his hands caressingly and opens the door. Yes, the Reader shall peep into this eight by six cell, which is littered all around with rubbish, sacred and profane. In the corner is a broken stove with a broken pipe attached﻿—broken to let some of the smoke into the room, we are told. “For smoke,” quoth the Hermit, quoting the Doctor, “destroys the microbes﻿—and keeps the room warm after the fire goes out.”
 
 ===Chinese===
-但在把他留给他的祈祷之前，我们请求准许看一看他的静室。哎呀，那是犯了修院规矩的。我们一再坚持。他便「嗯，嗯」地应着，摇了摇头，爱抚地搓着双手，开了门。好罢，读者可以朝这间八尺见方、六尺宽的静室里窥上一眼——室内四处乱堆着杂物，神圣的与世俗的杂处一室。一个角落里有一只破炉子，连着一截破烟囱——据说破得恰到好处，好让一部分烟跑进屋里来。「因为烟，」隐修士引那位博士（the Doctor）的话说，「能杀微生物——而且炉火熄了之后，还能让屋子保温。」
+但在把他留给他的祈祷之前，我们请求准许看一看他的静室。哎呀，那是犯了修院规矩的。我们一再坚持。他便「嗯，嗯」地应着，摇了摇头，爱抚地搓着双手，开了门。好罢，读者可以朝这间八尺长、六尺宽的静室里窥上一眼——室内四处乱堆着杂物，神圣的与世俗的杂处一室。一个角落里有一只破炉子，连着一截破烟囱——据说破得恰到好处，好让一部分烟跑进屋里来。「因为烟，」隐修士引那位博士（the Doctor）的话说，「能杀微生物——而且炉火熄了之后，还能让屋子保温。」
 
 ===Original===
 In the corner opposite the stove is a little altar with the conventional icons and gewgaws and a number of prayer books lying pell-mell around. Nearby is an old pair of shoes, in which are stuck a few candles and St. Anthony’s Book of Contemplations. In the corner behind the door is a large cage, a pantry, suspended middleway between the floor and ceiling, containing a few earthen pots, an oil lamp, and a jar, covered with a cloth. Between the pantry and the altar, on a hair-mat spread on the floor, sleeps his Reverence. And his bed is not so hard as you might suppose, Reader; for, to serve your curiosity, we have been rude enough to lift up a corner of the cloth, and we found underneath a substantial mattress! On the bed is his book of accounts, which, being opened, when we entered, he hastened to close.
@@ -2602,7 +2602,7 @@ This, then, is the inventory of Abd’ul-Messiah’s cell. And we do not think w
 “In the past, these Larvae, not being cultivated for the market, continued their natural course of development and issued out of their silk prisons full fledged moths. But those who cultivate them today are in sore need. They have masses and indulgences to sell; they have big bills to pay. But whether left to grow their wings or not, their solitude is that of a cocoon larva, narrow, stale, unprofitable to the world. While that of a philosopher, a Thoreau, for instance, might be called Nature’s filter; and one, issuing therefrom benefited in every sense, morally, physically, spiritually, can be said to have been filtered through Solitude.”
 
 ===Chinese===
-「而且请记着，这蚕儿是不会腐坏的；一位圣徒并不像凡世的罪人那样在肉身上朽烂。我听说，其中一位，五十年前去世、如今已然封圣，至今仍可在北黎巴嫩的一座修院里见到，筋骨皮肉一一完好——是属天地经过了防腐处理的。常言道：一个善人所做的工永不朽；而这些皮革般的隐修士，在死后一如生前，仍继续为信众们出谋、慰解。
+「而且请记着，这蚕儿是不会腐坏的；一位圣徒并不像凡世的罪人那样在肉身上朽烂。我听说，其中一位，五十年前去世、如今已然封圣，至今仍可在北黎巴嫩的一座修院里见到，筋骨皮肉一一完好——犹如经属天之防腐处理。常言道：一个善人所做的工永不朽；而这些皮革般的隐修士，在死后一如生前，仍继续为信众们出谋、慰解。
 
 「从前，这些蚕儿并不为着市上的买卖而饲养，便顺其自然地发育下去，从它们那丝织的牢狱里钻出来，成了羽翼丰满的蛾。可今日养蚕的人却窘迫得很。他们有弥撒与赦罪券要卖；他们有大笔账单要付。但无论是否让它们长出翅膀，它们的孤独总归是茧中蚕的孤独——狭隘、陈腐、于世无益。而一位哲人——比如梭罗（Thoreau）——的孤独，倒不妨称之为大自然的过滤器；一个人从其中出来，道德、身体、灵性各方面都得了益处，便可以说：他是经过了孤独这一道过滤的。」
 
@@ -2620,7 +2620,7 @@ This, then, is the inventory of Abd’ul-Messiah’s cell. And we do not think w
 ===Chinese===
 「然而深加思量，这隐修的营生还有另一面。因为那位隐修士，借着他那祈祷与虔诚的艺术，岂不也是在追求一个理想么？他岂不是一个超验论者——至少在德文那种意义上？他的哲学岂不是凌驾于一切感官之上（一如其名所示），连常识也包括在内？因为借着母教会，闭上双眼，他将达到那理想；而我那位德国哲学家，透过逻辑的磨盘、睁着双眼，却几乎连一瞥也难得。
 
-「那些虔敬而富于诗意的灵魂，纵使他们行在人丛之中，他们一生大部分光阴仍是活在孤独里。他们借着忧愁之母、或幻想之母、或教会之母，永远在追寻那个理想——对他们而言，舍此别无他途可达。无论是一个为图拉布（Turabu）哀号的人，还是法兰西学院（French Academy）的一员，人处在这信仰与怀疑、迷信与想象的半明半暗之中，原是差不多的。『我们心中那些更高的力量，』诺瓦利斯（Novalis）说，『有朝一日将作为精灵（Genii）来成全我们的意志，而眼下它们还是缪斯（Muses），以甘美的回忆，在我们艰辛的途程上使我们苏醒振作。』而那些精灵（Jinn）、仙女、天使、缪斯，今日仍与当年阿拉伯与盖尔人的浪漫时代一样年轻、一样活泼。
+「那些虔敬而富于诗意的灵魂，纵使他们行在人丛之中，他们一生大部分光阴仍是活在孤独里。他们借着忧愁之母、或幻想之母、或教会之母，永远在追寻那个理想——对他们而言，舍此别无他途可达。无论是一个图拉布（Turabu）的呼号者，还是法兰西学院（French Academy）的一员，人处在这信仰与怀疑、迷信与想象的半明半暗之中，原是差不多的。『我们心中那些更高的力量，』诺瓦利斯（Novalis）说，『有朝一日将作为精灵（Genii）来成全我们的意志，而眼下它们还是缪斯（Muses），以甘美的回忆，在我们艰辛的途程上使我们苏醒振作。』而那些精灵（Jinn）、仙女、天使、缪斯，今日仍与当年阿拉伯与盖尔人的浪漫时代一样年轻、一样活泼。
 
 ===Original===
 “But whether Mother Church or Poetry or Philosophy or Music be the magic-medium, the result is much the same if the motive be not religiously sincere, sincerely religious, piously pure, lofty, and humane. Ay, my Larva-Hermit, with all his bigotry and straitness of soul, stands higher than most of your artists and poets and musicians of the present day. For a life sincerely spent between the Temple and the Vineyard, between devotion and honest labour, producing to one man of all mankind some positive good, is not to be compared with the life which oscillates continuously between egoism and vanity, quackery and cowardice, selfishness and pretence, and which never rises, do what it may, above the larva state.﻿ ﻿…
@@ -2702,11 +2702,11 @@ The Disentanglement of the Me / 自我之解缠
 
 「『这样的灵修我已行了整整一年，不久我便要离开我在松林里的那间修室了。』
 
-「『你说什么？你要离开我们这一带了？不，不；留下来罢，哈立德。来，与我同住在隐庐里。回到母会（Mother Church）来罢；莫再回到那邪恶的世间去。哈立德啊，我们必须承受真主（Allah）的国，可我们若是像林中那些游荡者那样做无政府主义者，便承受不了。你且默念人生的渺小与无常。』
+「『你说什么？你要离开我们这一带了？不，不；留下来罢，哈立德。来，与我同住在隐庐里。回到慈母教会（Mother Church）来罢；莫再回到那邪恶的世间去。哈立德啊，我们必须承受真主（Allah）的国，可我们若是像林中那些游荡者那样做无政府主义者，便承受不了。你且默念人生的渺小与无常。』
 
 「『可它正在我们之内，我的兄弟啊，可以使它变得重大而永恒。』
 
-「『是的，诚然，在母会的怀抱之中。回到你母亲那里来罢——到隐庐来罢——让我们一同度过此生。』
+「『是的，诚然，在慈母教会的怀抱之中。回到你母亲那里来罢——到隐庐来罢——让我们一同度过此生。』
 
 「『那么，倘若末了你发觉我是对的，你将如何？』
 
@@ -2740,7 +2740,7 @@ The Disentanglement of the Me / 自我之解缠
 
 「『可在修道院里——走近些，我要畅所欲言——修道院里也有修鞋匠与鞋匠之分。那里头也有许多不敬神的事，许多背信弃义，许多敷衍了事的修补活儿。哎呀，我不该这样说的。宽恕我罢，真主！可我答应过你，要把整件事的原委都讲出来。所以，我要畅所欲言。在修道院过了几年——那是些试炼与悲愁的年头——我染上了一场凶险的热病。院长见我痊愈之望甚微，便不肯去请医师。于是，我缠绵病榻数周，受尽口渴、灼痛与饥饿的折磨。我在谵妄之中胡言乱语。他们告诉我，我也把自己泄漏了出去。我那些修士兄弟们，竟在我受苦之时，把我所讲的那桩情事当作一桩丑闻。他们说我曾在圣母（the Holy Virgin）面前暴露我的伤口与我破碎的心，说我曾在临终的病榻上在心思与言语中犯了罪。真主饶恕他们罢。或许有之；因为我既不知自己说了什么，也不知自己做了什么。可待我痊愈之后，我便下定决心，既不留在修道院，也不回到世间去。那邪恶的世间，我已把它那染毒的罗网，从我身上彻底解开。我来到这隐庐，来到此地。而自第二次迁居以来，直至如今，我再不曾认识疾病，也不曾认识忧愁，更不曾认识那比这两者都更糟的背信弃义。真主当受赞美！一个人的族人、兄弟、情人、朋友，都是妨碍与烦扰。我们什么也不是，什么也不是：真主才是一切。真主是唯一的真实。唯在真主之中，才是我的避难所。这便是我故事的梗概。若不是喜欢你，我绝不会把它讲出来，更不会讲得这般畅快。你且把它，连同人生的渺小与无常，一同默念罢。这世上网罗一张，而且是一张坏的网罗。因为它不能把我们留住到足够久，久到学会喜欢它。那是一张修鞋匠的网罗。这世上满是修鞋匠，哈立德啊。离它远去罢；做一个理想的匠人——做一个走极端的人——做一个纯粹主义者——来与我同住罢。让我们的灵魂在虔诚中合一，让我们的心在爱中合一。来罢，让我们一同耕耘栽培这座葡萄园。』
 
-「说着他牵起我的手，领我看一间小室，里头陈设着一张毛毡垫、一方马斯纳德（*masnad*，即靠枕），和一把椅子。『这间小室，』他说，『是那位主教大人来这里做三周灵修时所住过的。你若肯来，它便是你的了；这是隐庐里最好的一间。如今，让我们去礼拜堂走走。』我随他进去，待我们要出来时，我孩气地向他讨一片圣饼。他随即取来了那只盒子，请我随心意取用，并把一只手搭在我肩上，用他那慈和的目光将我环视一周，说道：『真主光照你的心，哈立德啊。』『真主听允你的祷告，』我答道。我们便含泪而别。」
+「说着他牵起我的手，领我看一间小室，里头陈设着一张毛毡垫、一方马斯纳德（*masnad*，即倚枕），和一把椅子。『这间小室，』他说，『是那位主教大人来这里做三周灵修时所住过的。你若肯来，它便是你的了；这是隐庐里最好的一间。如今，让我们去礼拜堂走走。』我随他进去，待我们要出来时，我孩气地向他讨一片圣饼。他随即取来了那只盒子，请我随心意取用，并把一只手搭在我肩上，用他那慈和的目光将我环视一周，说道：『真主光照你的心，哈立德啊。』『真主听允你的祷告，』我答道。我们便含泪而别。」
 
 ===Original===
 Here Khalid bursts in ecstasy about the higher spiritual kingdom, and chops a little logic about the I and the not-I, the Reality and the non-Reality.—“God,” says the Hermit. “Thought,” says the Idealist, “that is the only Reality.” And what is Thought, and what is God, and what is Matter, and what is Spirit? They are the mysterious vessels of Life, which are always being filled by Love and emptied by Logic. “The external world,” says the Materialist—“Does not exist,” says the Idealist. “ ’Tis immaterial if it does or not,” says the Hermit. And what if the three are wrong? The Universe, knowable and unknowable, will it be affected a whit by it? If the German Professor’s Chair of Logic and Philosophy were set up in the Hermitage, would anything be gained or lost? Let the *I* deny the stars, and they will nevertheless roll in silence above it. Let the not-I crush this I, this “thinking reed,” and the higher universal I, rising above the stars and flooding the sidereal heavens with light, will warm, remold, and regenerate the world.
@@ -2845,7 +2845,7 @@ On the morning of his last day in the pines, meanwhile, we behold him in the cha
 
 「那是新生命的黎明，是一个更善、更纯、更健、更高的属灵国度的黎明。我愿它的殿宇，与那庞大的财富与物质福祉之帝国的殿宇并肩而立。是啊，我甚至愿在唯物主义（Materialism）之庙里，为灵魂立一座坛；又在灵魂之庙里，为唯物主义立一座坛。各得其所，各以其生命之神圣的纯洁与力量为荣；各自发育、舒展，却永不以对方的牺牲为代价。我所不取的，是那种以哲学或神学的美名来粉饰、终归沦为某种白痴的弃世；我所不取的，也是那种沦为兽性的世俗。我是两个世界的公民——是宇宙的公民；我效忠于两个国度。我心里有那些星辰、那轮太阳，也有那些星辰、那轮太阳的**光**。
 
-「是的，我对物质与属灵两者，等同地倾心。当二者在我之内彼此对立、冲突、相仇、相持不下之时，我对它们的态度，既不取我那位隐士朋友的态度，亦不取我那位欧洲超人的态度。我坐下来，闭上眼，平心静气，把心念凝注于万物的流动之上。倘若云在移，哎，我尽可坐着，由它移去便是。此际我便让我的「不意志」（No-will）凌驾我的意志，这正合我意。说真的，凡一切扰我们的难题，倘若我们不是一味地狂躁、癫狂地冲将进去，僭称那般足以叫奥林匹斯（Olympus）笑得发颤的权柄与知识，那些难题自会顺遂地化解——至少也会淡然地了之。灵性的顺服与无为，与意志之可怖的奋争，理当公允地交替而行。因为那旋舞入一种口吐白沫的虔诚之狂的德尔维希（dervish），与那拼命工作至汗流浃背的获利之狂的健美美国人，乃是同一种荒谬的两极，同一种邪恶的两端。诚然，照我想来，证券交易所里的人、树桩上的煽动家——举例而言——都是那喧嚣的科律班特（corybant，即疯狂祭司）的兄弟。」
+「是的，我对物质与属灵两者，等同地倾心。当二者在我之内彼此对立、冲突、相仇、相持不下之时，我对它们的态度，既不取我那位隐士朋友的态度，亦不取我那位欧洲超人的态度。我坐下来，闭上眼，平心静气，把心念凝注于万物的流动之上。倘若云在移，哎，我尽可坐着，由它移去便是。此际我便让我的「不意志」（No-will）凌驾我的意志，这正合我意。说真的，凡一切扰我们的难题，倘若我们不是一味地狂躁、癫狂地冲将进去，僭称那般足以叫奥林匹斯（Olympus）笑得发颤的权柄与知识，那些难题自会顺遂地化解——至少也会淡然地了之。灵性的顺服与无为，与意志之可怖的奋争，理当公允地交替而行。因为那旋舞入一种口吐白沫的虔诚之狂的德尔维希（dervish），与那拼命工作至汗流浃背的获利之狂的奔忙美国人，乃是同一种荒谬的两极，同一种邪恶的两端。诚然，照我想来，证券交易所里的人、树桩上的煽动家——举例而言——都是那喧嚣的科律班特（corybant，即疯狂祭司）的兄弟。」
 
 ## III / III
 
@@ -2881,7 +2881,7 @@ This seems to be the gist of Khalid’s gospel. This, through the labyrinths of 
 And thus, if we did not often halloo, Khalid, like a huntsman pursuing his game, would lose himself in the pathless, lugubrious damp of the forest. If we did not prevent him at times, holding firmly to his coattail, he would desperately pursue the ghost of his thoughts even on such precipitous paths to those very depths in which Socrates and Montaigne always felt at home. But he, a feverish, clamorous, obstreperous stripling of a Bedouin, what chance has he in extricating his barbaric instincts from such thorny hedges of philosophy? And had he not quoted Socrates in that last paragraph, it would have been expunged. No, we are not utterly lost to the fine sense of propriety of this chaste and demure age. But no matter how etiolated and sickly the thought, it regains its colour and health when it breathes the literary air. Prudery can not but relish the tang of lubricity when flavoured with the classical. Moreover, if Socrates and Montaigne speak freely of these midnight matters, why not Khalid, if he has anything new to say, any good advice to offer. But how good and how new are his views let the Reader judge.
 
 ===Chinese===
-「我不信那些敷衍了事地被孕育出来的人——可以说，他们是循着一套实用主义的法子孕育出来的；其妻在床上接纳丈夫，一如在午后茶会上接待一位乏味的客人。唯有两团火焰相合，方能生出第三团火来；而一团火焰与一个虚名相合，或一团火焰与一块海绵相合，则只生出一缕烟气与一片虚无。啊，愿这种族的子女，都能如凤凰（phoenix）一般，在那高贵而神圣的激情之火中诞生——在那可以说是爱的炼狱之中诞生。我们将拥有怎样一个种族，怎样一个种族啊！怎样的男人，怎样的女人！是的，大地的子女就该这样被孕育——而不是循着一套实用主义的法子，以一种『管他结果如何』的态度去孕育。我所信的，是在肉身的合一之前，先唤起精神，先做一做关于奥林帕斯诸神的梦，也稍做一做关于深渊诸神的梦。我的兄弟啊，且让我们认真地这样做罢，尽管老苏格拉底（Socrates）曾谈及应以谨慎与庄重之态走近你的妻。……」
+「我不信那些敷衍了事地被孕育出来的人——可以说，他们是循着一套实用主义的法子孕育出来的；其妻在床上接纳丈夫，一如在午后茶会上接待一位乏味的客人。唯有两团火焰相合，方能生出第三团火来；而一团火焰与一个虚名相合，或一团火焰与一块海绵相合，则只生出一缕烟气与一片虚无。啊，愿这种族的子女，都能如凤凰（phoenix）一般，在那高贵而神圣的激情之火中诞生——在那可以说是爱的炼狱之中诞生。我们将拥有怎样一个种族，怎样一个种族啊！怎样的男人，怎样的女人！是的，大地的子女就该这样被孕育——而不是循着一套实用主义的法子，以一种『管他结果如何』的态度去孕育。我所信的，是在肉身的合一之前，先唤起精神，先做一做关于奥林匹斯诸神的梦，也稍做一做关于深渊诸神的梦。我的兄弟啊，且让我们认真地这样做罢，尽管老苏格拉底（Socrates）曾谈及应以谨慎与庄重之态走近你的妻。……」
 
 如此说来，倘若我们不常常大声呼唤，哈立德的情形便如同一猎人追猎他的猎物，会在那无径可循、阴湿凄迷的林中迷失了路。倘若我们不时而拦住他、紧紧拽住他的衣襟后摆，他便会不顾一切地追着他思想的幽灵，一直追到那样陡峭的路上、追到那样深的深处——而那深处，正是苏格拉底与蒙田（Montaigne）一向如归故里之处。但他，一个躁热、喧嚷、桀骜的贝都因少年，要从哲学这般荆棘丛中抽出他那蛮荒的本能，又有几分胜算呢？倘若他在上一段里不曾援引苏格拉底的话，那一段便要被删去了。不，对这个贞洁而端肃的时代那份雅正的分寸感，我们尚未全然麻木。然而无论一念如何苍白、如何病弱，一旦它呼吸到文学的空气，便能重获它的颜色与健康。假道学也无不乐于品尝那淫靡的滋味——只消它调和以古典的风味。再者，倘若苏格拉底与蒙田能对这些夜半之事畅所欲言，哈立德又何尝不可，只要他有什么新话可说、有什么良言可献。至于他的见解究竟有多好、有多新，且由读者自判罢。
 
@@ -2941,7 +2941,7 @@ Only by standing firmly in the centre can one preserve the equilibrium of one’
 “In thy public-squares, O my City, I would raise monuments to Nature; in thy theatres to Poesy and Thought; in thy bazaars to Art; in thy homes, to Health; in thy temples of worship, to universal Goodwill; in thy courts, to Power and Mercy; in thy schools, to Simplicity; in thy hospitals, to Faith; and in thy public-halls to Freedom and Culture. And all these, without Light, Love, and Will, are but hollow affairs, high-sounding inanities. Without Light, Love, and Will, even thy Nabobs in the end shall curse thee; and with these, thy hammals under their burdens shall thank the heavens under which thy domes and turrets and minarets arise.”
 
 ===Chinese===
-「光、爱、意志——我要以此三海之珊瑚与珍珠，为你加冕，我的城啊。我要在这些水流之中，为你的子女施洗，我的城啊。人的心智、人的心怀、人的灵魂，我要在这山间湖泊之中为之施洗——这高处的真理之约但河（Jordan），在科学与宗教那繁茂芬芳的两岸之上，在理性与信仰那神圣的*sidr*（sidr，圣莲）之下。
+「光、爱、意志——我要以此三海之珊瑚与珍珠，为你加冕，我的城啊。我要在这些水流之中，为你的子女施洗，我的城啊。人的心智、人的心怀、人的灵魂，我要在这山间湖泊之中为之施洗——这高处的真理之约但河（Jordan），在科学与宗教那繁茂芬芳的两岸之上，在理性与信仰那神圣的*sidr*（酸枣树）之下。
 
 「是啊，在光、爱、意志之诸湖中，我愿为全人类施洗。因为唯在此中，方有权柄与荣耀，我的欧洲兄弟啊；唯在此中，方有信仰与欢愉，我的亚洲兄弟啊。
 
@@ -2983,7 +2983,7 @@ And Khalid, packing his few worldly belongings in one of his reed baskets, gives
 ===Chinese===
 「我亲爱的母亲啊，自我上次见你以来已有多久，自我上次想起你以来已有多久。我慈爱的母亲，便是一个赶骡夫那粗莽的灵魂，也能在那看不见的世界里，看出你这般奉献之美与善。这大路之子黝黑的话语，如经启示的号角一般传来责备我，深深沉入我的心，从我眼中引出泪来。因为你不正是在为我这个令你愁苦的儿子、为他的得救而不息地祷告么？你每夜拨过多少念珠，你在圣母（the Virgin）面前俯伏多少时辰，抽泣、哀求、捶胸？而这一切，全是为了那一个——自从离开巴勒贝克（Baalbek）以来，直到此刻才想起你的人。——让我吻你罢，我的兄弟，为你这温和的责备。让我吻你，因为你使我想起了我的母亲。——不，我不能再与你同行了；我走得累了；我得在这棵松树下坐一会儿——哭一哭。哈立德啊，你这苦命的人，这个赶骡夫那朴素的灵魂，难道会比你的更好么？在那件条纹阿巴（aba，斗篷）之下，难道能有比你的斗篷之内更健全的直觉、更康健的爱、更博大的同情么？当一个陌生人虔敬地想起你的母亲——比你想起得更早——你难道不该羞愧地拍打自己的双颊么？无论她在属灵的等阶上低到何地，无论你升到何高，她的祷告和她的爱永远与你同在。她若不能沿着理性的阶梯升到你那里，她也能乘着情感的翅膀翱翔。是的，我俯伏在这棵松树之下，把额头埋进它的尘土里，感谢真主（Allah）赐我这母亲。啊，我虽走得累了，却是喜乐的。赶骡夫照亮了你啊，哈立德。——
 
-「瞧，雪雀正飞过，向低地而去。天色阴沉下来；风也停了。听哪，我听见牧人的芦笛和阉羊的铃铛。那边便是他的羊群；他便坐在一块石头上，吹着他那哀婉的笛管。我口渴得几乎要昏死过去。我向他走去，他乐呵呵地为我挤了奶。我想当年利百加（Rebekah）在亚伯拉罕（Abraham）的仆人眼中，也不会比这个汉子在我眼中更温良、更甘美。『你睡在哪里？』我问。『在这块石头底下。』他答。他便引我进它下面的洞穴，里面陈设着一张羊皮、一张「马斯纳德」（masnad，坐垫），还有一个小小的祭台，供着圣母的画像。我被告知，画像前有一盏油灯，长明不熄。『这座祭台，』牧人说，『是我母亲的。她去世时把它遗赠给我。我在荒野中带着它，让那盏油灯为她而常燃不熄。』说罢他便落下泪来。便是这牧人，哈立德啊，也是被遣来责备你的。我谢过他，又上路了。
+「瞧，雪雀正飞过，向低地而去。天色阴沉下来；风也停了。听哪，我听见牧人的芦笛和阉羊的铃铛。那边便是他的羊群；他便坐在一块石头上，吹着他那哀婉的笛管。我口渴得几乎要昏死过去。我向他走去，他乐呵呵地为我挤了奶。我想当年利百加（Rebekah）在亚伯拉罕（Abraham）的仆人眼中，也不会比这个汉子在我眼中更温良、更甘美。『你睡在哪里？』我问。『在这块石头底下。』他答。他便引我进它下面的洞穴，里面陈设着一张羊皮、一张「马斯纳德」（masnad，倚枕），还有一个小小的祭台，供着圣母的画像。我被告知，画像前有一盏油灯，长明不熄。『这座祭台，』牧人说，『是我母亲的。她去世时把它遗赠给我。我在荒野中带着它，让那盏油灯为她而常燃不熄。』说罢他便落下泪来。便是这牧人，哈立德啊，也是被遣来责备你的。我谢过他，又上路了。
 
 ===Original===
 “At eventide, descending from one hilltop to another, I reach a village of no mean size. It occupies a broad deep steep, in which the walnut and poplar relieve the monotony of the mulberries. I hate the mulberry, which is so suggestive of worms; and I hate worms, and though they be of the silk-making kind. I hate them the more, because the Lebanon peasant seems to live for the silkworms, which he tends and cultivates better than he does his children.
@@ -3035,7 +3035,7 @@ And Khalid, packing his few worldly belongings in one of his reed baskets, gives
 “I visit the Statue for the love of my mother, and mounting to the top of the pedestal, I look up and behold my mother before me. The spectre of her, standing before the monument, looks down upon me, reproachfully, piteously, affectionately. I sit down at the feet of the Virgin Mary and bury my face in my hands and weep. I love what thou lovest, O my mother, but I can see no more what thou seest. For thy love, O my mother, these kisses and tears. For thy love, I stand here like a child, and look up to this inanimate figure as I did when I was an acolyte. My intellect, O my mother, I would drown in my tears, and thy faith I would stifle with my kisses. Only thus is reconciliation possible.
 
 ===Chinese===
-「我下到瓦迪里，来到古人所称的利科斯河（River Lykos）；过了石桥，一个钟头的攀登便把我带到凯斯鲁万（Kisrawan）的一个村落。在那边灰色的地平线上，是圣母玛利亚（Mary the Virgin）那青铜抹灰的雕像，立在她那漆黑的台座上，从这远处看去，宛如一支插在青铜烛台上的蜡烛。那座雕像，五十年后，黎巴嫩的人将重新给它施洗，称之为「自由女神像」（Statue of Liberty）。共济会（Masonry）便在今日，也正举着它的权杖围着它营造。但在这雕像的治下，这些神圣的群山会不会更幸福、更兴旺，我说不准。共济会士与马龙派（Maronite）的宗主教，则更加确信不疑。我只知道这一桩：在上不着天、下不着地之际，圣母玛利亚终归能自全其身。因为名字虽改、奉献箱（alm-box）虽被抛入海中，她仍将永远为人所敬拜。它将被称为「自由圣母像」（Statue of the Holy Virgin of Liberty），而耶稣会士（Jesuits）与神父们只好出门行乞。与此同时，宗主教将发出他的训谕，耶稣会士将发出他们的小册子，痛斥理性主义、无神论、共济会，以及他们那位「有福的圣母」（Blessed Virgin）的种种所谓仇敌，并将他们指为阿卜杜勒·哈米德（Abdul Hamid）的仇敌。奥斯曼苏丹竟能为圣母的事业效力，岂非奇事！
+「我下到瓦迪里，来到古人所称的利科斯河（River Lykos）；过了石桥，一个钟头的攀登便把我带到基斯鲁万（Kisrawan）的一个村落。在那边灰色的地平线上，是圣母玛利亚（Mary the Virgin）那青铜抹灰的雕像，立在她那漆黑的台座上，从这远处看去，宛如一支插在青铜烛台上的蜡烛。那座雕像，五十年后，黎巴嫩的人将重新给它施洗，称之为「自由女神像」（Statue of Liberty）。共济会（Masonry）便在今日，也正举着它的权杖围着它营造。但在这雕像的治下，这些神圣的群山会不会更幸福、更兴旺，我说不准。共济会士与马龙派（Maronite）的宗主教，则更加确信不疑。我只知道这一桩：在上不着天、下不着地之际，圣母玛利亚终归能自全其身。因为名字虽改、奉献箱（alm-box）虽被抛入海中，她仍将永远为人所敬拜。它将被称为「自由圣母像」（Statue of the Holy Virgin of Liberty），而耶稣会士（Jesuits）与神父们只好出门行乞。与此同时，宗主教将发出他的训谕，耶稣会士将发出他们的小册子，痛斥理性主义、无神论、共济会，以及他们那位「有福的圣母」（Blessed Virgin）的种种所谓仇敌，并将他们指为阿卜杜勒·哈米德（Abdul Hamid）的仇敌。奥斯曼苏丹竟能为圣母的事业效力，岂非奇事！
 
 「我为着我母亲的爱而去拜那座雕像，登上台座之巅，抬头一看，看哪，我母亲便在我眼前。她的幽魂立在纪念碑前，俯视着我——责备地、怜悯地、深情地。我在圣母玛利亚的脚下坐下，把脸埋进双手里，哭了。我爱你所爱的，我的母亲啊，可我再也不能看见你所看见的了。为着你的爱，我的母亲啊，这些亲吻和眼泪。为着你的爱，我像个孩童一样立在这里，抬头仰望这尊无生命的偶像，一如我昔日做辅祭童之时。我的母亲啊，我愿把我的理智淹死在我的泪里，把你的信仰闷死在我的吻里。唯有如此，和解才是可能的。
 
@@ -3091,7 +3091,7 @@ And Khalid, packing his few worldly belongings in one of his reed baskets, gives
 ===Chinese===
 「清晨，我向她们道别，继续前往阿姆希特（Amsheet）的路——勒南（Renan）的姐姐亨丽埃特便葬在那里。走了一个钟头，那囚禁般的瓦迪和它的居民便被抛在了身后。我又呼吸到山间广阔的旷野之气；我又看见地平线上那一带翡翠色的水面，远处的「巴加拉」（baggalas，商船）和「赛克斯」（saics，帆船），从这远处看去，犹如在晨光中晒羽的鸽子。我跨过最后一条细流，登上旅途中最后一座山顶，看哪，在那缓缓倾斜的荒原脚下，是阿姆希特的果园与棕榈。再往下便是杰拜勒（Jbail），即古时的比布鲁斯，远远看去像是岸边一堆嶙峋的悬崖。别了，山的高处、干旱的荒野！欢迎这肥沃的平原、这充满希望的滨海。半个钟头，我便来到一座巨大的建筑——是此村的第一家，也是最后一家，全看你的方向——方才我从山顶上望，还以为是一座要塞。这是一座庞大的建筑，仍在建造之中，其建筑风格与黎巴嫩寻常的式样迥然不同。不是那种朴素的方块屋子，正面开三个尖拱、顶着一个粉红瓦的山墙；这里有的是隅石、凸窗、射箭口、弧形拱，以及种种建筑上的奢华。在这些荒野里，它不合时宜，全然不合时宜。旁边紧挨着两座原始的平顶「拜特」，阴沉地立在那里，像是在责备这个时代的奢靡之风。我去那里，原想买点奶酪和鸡蛋，却看见一位神情冷峻的美妇人在抽着水烟壶，正向一个仆人发号施令。她坐在椅子上回了我的色兰，待我说明来意，便一脸不悦地告诉我，鸡蛋和奶酪店里都有得卖。
 
-「『你可以进来吃早饭，』她又说；她拍手唤来仆人，吩咐他为我摆桌子。我进到「拜特」里，里面隔成厨房、饭厅、客厅三间。桌上摆着富裕的黎巴嫩人寻常的早饭：奶酪、蜂蜜、无花果酱、青橄榄。那仆人很好奇我的名字、我的宗教、我的目的地等等，事后告诉我，夫人是「卡伊马坎」（kaimakam，副县长）的太太，而那座正在兴建的城堡，便是他们的新居。
+「『你可以进来吃早饭，』她又说；她拍手唤来仆人，吩咐他为我摆桌子。我进到「拜特」里，里面隔成厨房、饭厅、客厅三间。桌上摆着富裕的黎巴嫩人寻常的早饭：奶酪、蜂蜜、无花果酱、青橄榄。那仆人很好奇我的名字、我的宗教、我的目的地等等，事后告诉我，夫人是「凯马卡姆」（kaimakam，县长）的太太，而那座正在兴建的城堡，便是他们的新居。
 
 ===Original===
 “Coming out, I thank Madame, and ask her about the grave of Renan’s sister. She pauses amazed, blows her narghile smoke in my face, surveys me from top to toe, and puts to me those same questions with which I was tormented by her servant. Indeed, I had answered ten of hers, before I got this answer to mine: ‘The sister of whom, thou sayst? That Frenchman who came here in the sixties for antiquities? Yes; his sister died and was buried here, but no Christian remembers her for good. She must have been a bad one like her brother, who was an infidel, they say, and did not know or fear God.—What wouldst thou see there? Art like the idiot *Franje* (Europeans) who come here and carry away from around the grave some stones and dust? Go thou with him—(this to the servant) and show him the vault of the Toubeiyahs, where she was buried.’ This, in a supercilious air, while she drew from the narghile the smoke, which I could not relish.
@@ -3121,7 +3121,7 @@ And Khalid, packing his few worldly belongings in one of his reed baskets, gives
 ===Chinese===
 「门口那个穿着「祖阿夫」（zouave，苏阿夫式）制服的「扎布蒂」（zabtie，警卫），要我在外面的走廊里站着等；因为阁下正在用饭。而那位阁下——与他的「扎布蒂」一般和蔼——听见外面的争执，在帘后咆哮起来，粗声粗气地吩咐我到庭院里去。『这不是告状的地方，』他补一句。可是，宽宏的阁下啊，站在你门前的这个陌生人，并不在这世上告任何人；即便他要告，请放心，他也不会到这世上的官府来告。「祖阿夫」把这话——或者类似的几句直言的愠怒——传给棉帘后头的主子，主子随即走了出来，怒气已稍息，把我当作一个僧侣——我那件「朱巴」造成了这误会——便请我到城堡那扇巨大的「箭眼」（loophole，射击窗）里的客厅落座。他自己正要抱怨那些在他家中纠缠不休的诉讼者、为他的坏脾气道歉，忽然看见我「朱巴」下面的长裤，登时明白过来，便对我加以寻常的盘问。我忍不住想：他既见我不属于那「蒙头」（cowled）的一类，大约后悔方才屈尊对我致歉了。
 
-「但对这位朝圣的陌生人略有所知之后——尤其是得知他曾到过美洲——阁下的神情便缓和下来，并流露出一种讨喜的好奇。他想知道那远方的许多事；尤其是一桩「金矿辛迪加」（Gold-Mining Syndicate），或者说是「金矿骗局」（Gold-Mining Fake）的事——他在其中投了他家产里好几百镑。我答道：『我对金矿和辛迪加一无所知，阁下；但我想，倘若这种勾当里真有金子，那班只顾扒拉、只顾抓取的美国人，也不会让它流到叙利亚来。』『的确如此，』他喃喃道，若有所思；『的确如此。』他拍手唤来伺候的「扎布蒂」——黎巴嫩的「穆迪尔」和「卡伊马坎」们豢养着这些「扎布蒂」，他们的差事本是送传票，可也得在他们家中伺候——吩咐为我煮一杯咖啡。他又向我抱怨了一番，咒骂美洲抢走了本国的人丁和劳力。——『我们再难为我们的田产找到佃户了，尽管他们拿走的进项比我们还多。「什里克」（shreek，合伙人），或佃户，这名字真是再贴切不过。因为比方说一块能出五十镑进项的田产，主人到头来勉强拿到一半；而那「什里克」——那个耕地种地的人——却拿走另一半，一面还哼哼唧唧、骂骂咧咧。说实话，哪儿也找不着比这更舒服的佃户了。倘若那地能多产出一点，任何一个只要有那美国人几粒精力的人，都宁可做「什里克」，也不做田主。』这便是这位阁下，抱怨时局、痛惜亏损、咒骂美洲与它的金矿；说完，便把水烟壶的管子从手里一松，在长榻上打起盹来。
+「但对这位朝圣的陌生人略有所知之后——尤其是得知他曾到过美洲——阁下的神情便缓和下来，并流露出一种讨喜的好奇。他想知道那远方的许多事；尤其是一桩「金矿辛迪加」（Gold-Mining Syndicate），或者说是「金矿骗局」（Gold-Mining Fake）的事——他在其中投了他家产里好几百镑。我答道：『我对金矿和辛迪加一无所知，阁下；但我想，倘若这种勾当里真有金子，那班只顾扒拉、只顾抓取的美国人，也不会让它流到叙利亚来。』『的确如此，』他喃喃道，若有所思；『的确如此。』他拍手唤来伺候的「扎布蒂」——黎巴嫩的「穆迪尔」和「凯马卡姆」们豢养着这些「扎布蒂」，他们的差事本是送传票，可也得在他们家中伺候——吩咐为我煮一杯咖啡。他又向我抱怨了一番，咒骂美洲抢走了本国的人丁和劳力。——『我们再难为我们的田产找到佃户了，尽管他们拿走的进项比我们还多。「什里克」（shreek，合伙人），或佃户，这名字真是再贴切不过。因为比方说一块能出五十镑进项的田产，主人到头来勉强拿到一半；而那「什里克」——那个耕地种地的人——却拿走另一半，一面还哼哼唧唧、骂骂咧咧。说实话，哪儿也找不着比这更舒服的佃户了。倘若那地能多产出一点，任何一个只要有那美国人几粒精力的人，都宁可做「什里克」，也不做田主。』这便是这位阁下，抱怨时局、痛惜亏损、咒骂美洲与它的金矿；说完，便把水烟壶的管子从手里一松，在长榻上打起盹来。
 
 ===Original===
 “I muse meanwhile on Time, who sees in a citadel of the ancient Phoenicians, after many thousand years, that same propensity for gold, that same instinct for trade. The Phoenicians worked gold mines in Thrace, and the Syrians, their descendants, are working gold mines in America. But are we as daring, as independent, as honest? I am not certain, however, if those Phoenicians had anything to do with bubbles. My friend Sanchuniathon writes nothing on the subject. History records not a single instance of a goldmine bubble in Thrace, or a silver ditto in Africa. Apart from this, have we, the descendants of those honest Phoenicians, any of their inventive skill and bold initiative? They taught other nations the art of shipbuilding; we can not as much as learn from other nations the art of building a gig. They transmitted to the people of the West a knowledge of mathematics, weights, and measures; we can not as much as weigh or measure the little good Europe is transmitting to us. They always fought bravely against their conquerors, always gave evidence of their love of independence; and we dare not raise a finger or whisper a word against the red Tyrant by whom we are degraded and enslaved. We are content in paying tribute to a criminal Government for pressing upon our necks the yoke and fettering hopelessly our minds and souls—and my brave Phoenicians, ah, how bravely they thought and fought. What daring deeds they accomplished! what mysteries of art and science they unveiled!
@@ -3131,7 +3131,7 @@ And Khalid, packing his few worldly belongings in one of his reed baskets, gives
 “In this mammoth loophole, measuring about ten yards in length—this the thickness of the wall—I muse of another people skilled in the art of building. But between the helots who built the pyramids and the freemen who built this massive citadel, what a contrast! The Egyptian mind could only invent fables; the Phoenician was the vehicle of commerce and the useful arts. The Egyptians would protect their dead from the tyranny of Time; the Phoenicians would protect themselves, the living, from the invading enemy: those based their lives on the vagaries of the future; these built it on the solid rock of the present.…”
 
 ===Chinese===
-「我在一旁冥想着时间——他在一座古腓尼基人的城堡里，几千年后，看见的竟是同一种对金的癖好、同一种做买卖的本能。腓尼基人在色雷斯（Thrace）开采金矿，而叙利亚人——他们的子孙——则在美洲开采金矿。但我们可像他们那样敢闯、那样独立、那样诚实么？不过我不大确定，那些腓尼基人是否也曾与泡沫（bubbles）有染。我的朋友萨洪尼亚通（Sanchuniathon）对此一字未提。历史上不曾有一桩色雷斯金矿泡沫的记载，也不曾有一桩非洲银矿泡沫的同类。撇开此节不论，我们——那些诚实腓尼基人的子孙——可还有他们那种发明的巧思、那种敢为先的魄力么？他们教会别国造船之术；我们却连从别国那里学会造一只小船也学不来。他们把数学、度量衡的知识传给西方的人；我们却连度量欧洲所传给我们的那一点好处也度量不来。他们总是英勇地反抗他们的征服者，总是显示出他们对独立的热爱；我们却不敢对那个压榨我们、奴役我们的「红色暴君」动一根指头、低语一个字。我们甘心向一个犯罪的政府纳贡，任它把枷锁套上我们的脖颈、把我们的心智和灵魂无望地锁住——而我的那些英勇的腓尼基人啊，啊，他们思想和战斗得何等英勇！他们成就了何等大胆的功业！揭开了何等艺术与科学的奥秘！
+「我在一旁冥想着时间——他在一座古腓尼基人的城堡里，几千年后，看见的竟是同一种对金的癖好、同一种做买卖的本能。腓尼基人在色雷斯（Thrace）开采金矿，而叙利亚人——他们的子孙——则在美洲开采金矿。但我们可像他们那样敢闯、那样独立、那样诚实么？不过我不大确定，那些腓尼基人是否也曾与泡沫（bubbles）有染。我的朋友桑楚尼阿松（Sanchuniathon）对此一字未提。历史上不曾有一桩色雷斯金矿泡沫的记载，也不曾有一桩非洲银矿泡沫的同类。撇开此节不论，我们——那些诚实腓尼基人的子孙——可还有他们那种发明的巧思、那种敢为先的魄力么？他们教会别国造船之术；我们却连从别国那里学会造一只小船也学不来。他们把数学、度量衡的知识传给西方的人；我们却连度量欧洲所传给我们的那一点好处也度量不来。他们总是英勇地反抗他们的征服者，总是显示出他们对独立的热爱；我们却不敢对那个压榨我们、奴役我们的「红色暴君」动一根指头、低语一个字。我们甘心向一个犯罪的政府纳贡，任它把枷锁套上我们的脖颈、把我们的心智和灵魂无望地锁住——而我的那些英勇的腓尼基人啊，啊，他们思想和战斗得何等英勇！他们成就了何等大胆的功业！揭开了何等艺术与科学的奥秘！
 
 「在这些海岸上，他们敲响了发明之门，既入，便向世人昭示玻璃是怎样造成的；颜料是怎样从染料中提取出来的；怎样去度量、去计数、去传达人的思想。那永恒波涛的黝黑之子们，他们是何等避开群山，何等钟情大海！因为群山——这话确已说过——分民族，而大海连民族。而我的腓尼基人，请你记住了，从来是求相连的。他们处处住在海岸上，时时准备扬帆。
 
@@ -3189,11 +3189,11 @@ I have been in Beirut but a few days. And truly, I could not believe my eyes, wh
 
 我亲爱的兄弟沙基布：
 
-这头一句平安的话、这头一个复活的信号，我不先寄给你、还能寄给谁呢？寄给我母亲？寄给我表亲娜吉玛（Najma）？也罢，是该寄给她们。可我若写给她们，我的信末了还是要送到你那里，由你拆读、由你作复。所以我现在径直写给你，指望你把这份喜讯转告她们。我当初悄悄溜出巴勒贝克、把你们都蒙在鼓里，至今已一年有余。诚然，你们尽可用最刻毒的话来责罚我，我也罪有应得。可我又能如何？我所过的那种生活，其苛刻正在于此：与外间世界——尤其是与朋友和情人——的任何往来，都会坏了它。所以我不得不像我所栖身的那片松林一般沉默，直到我变得像那里的燕子——我的同伴们——一样健康。等我们相见之时，我再向你细述我独处之中、以及我在黎巴嫩神圣群山中行旅之际的种种奇遇。兄弟，我如今所有的健康、喜乐与智慧，皆拜这几座吉样之山所赐；你若肯想，这些也同样是你的。
+这头一句平安的话、这头一个复活的信号，我不先寄给你、还能寄给谁呢？寄给我母亲？寄给我表亲娜吉玛（Najma）？也罢，是该寄给她们。可我若写给她们，我的信末了还是要送到你那里，由你拆读、由你作复。所以我现在径直写给你，指望你把这份喜讯转告她们。我当初悄悄溜出巴勒贝克、把你们都蒙在鼓里，至今已一年有余。诚然，你们尽可用最刻毒的话来责罚我，我也罪有应得。可我又能如何？我所过的那种生活，其苛刻正在于此：与外间世界——尤其是与朋友和情人——的任何往来，都会坏了它。所以我不得不像我所栖身的那片松林一般沉默，直到我变得像那里的燕子——我的同伴们——一样健康。等我们相见之时，我再向你细述我独处之中、以及我在黎巴嫩神圣群山中行旅之际的种种奇遇。兄弟，我如今所有的健康、喜乐与智慧，皆拜这几座吉祥之山所赐；你若肯想，这些也同样是你的。
 
 岂不奇怪么？我一路行来，走过不少村庄，竟一点也没听闻帝国内这场巨大的政治动荡。大概黎巴嫩的百姓并不衷心拥护这场革命罢。我发觉，他们与凯尔特诸族颇多相通之处——后者在这种事上向来比国王还要保王党。我思忖，黎巴嫩山（Mt. Lebanon）怕是要成了土耳其人的旺代（Vendée）了。
 
-我到贝鲁特不过几天。说实话，我不能相信自己的眼睛——在协和广场（Place de la Concorde，但愿土耳其人不会事事都去学法国革命党），我不能相信自己的眼睛——就在这片泥泞的广场上、在那神圣的「自由树桩」（Stump of Liberty）之上，我竟看见我的老友那位「喷子」（Spouter），正给那群裹头巾的、戴塔布什帽的人群——其中还有赶骆驼的、赶骡子的，带着他们的骆驼和骡子——分发着一个多世纪前法兰西那套三重政治咒语所赐的福。自由、博爱、平等！——这出戏已经上演了六个月，我竟一无所知，真是憾事。我这个蠢驴，竟一开始还为协和广场上那群「喷子」鼓掌叫好。可我这份该死的冲动，叫我怎能始终站在理性的便道上？我这吮过自由之乳、又把奶瓶在奶娘头上砸碎了的人——我若纯粹出于欢喜，去为那些在粪堆上用马厩稻草编的花环给她加冕的人们喝彩，也不可全然怪我罢？这总比把奶瓶砸在她头上要好，*billah*（凭真主起誓），不是么？所以，让「喷子」们喷个够罢。让沙伊赫（sheikh）、让神父、让拉比在那同一根树桩上相拥言和罢。协和、和平与博爱的时代万岁！《宪法》万岁！联合与进步的英雄们万岁！你也到贝鲁特来，与你的同胞们一同呐喊一番罢。
+我到贝鲁特不过几天。说实话，我不能相信自己的眼睛——在协和广场（Place de la Concorde，但愿土耳其人不会事事都去学法国革命党），我不能相信自己的眼睛——就在这片泥泞的广场上、在那神圣的「自由树桩」（Stump of Liberty）之上，我竟看见我的老友那位「喷子」（Spouter），正给那群裹头巾的、戴塔布什帽的人群——其中还有赶骆驼的、赶骡子的，带着他们的骆驼和骡子——分发着一个多世纪前法兰西那套三重政治咒语所赐的福。自由、博爱、平等！——这出戏已经上演了六个月，我竟一无所知，真是憾事。我这个蠢驴，竟一开始还为协和广场上那群「喷子」鼓掌叫好。可我这份该死的冲动，叫我怎能始终站在理性的便道上？我这吮过自由之乳、又把奶瓶在奶娘头上砸碎了的人——我若纯粹出于欢喜，去为那些在粪堆上用马厩稻草编的花环给她加冕的人们喝彩，也不可全然怪我罢？这总比把奶瓶砸在她头上要好，*billah*（凭真主起誓），不是么？所以，让「喷子」们喷个够罢。让谢赫（sheikh）、让神父、让拉比在那同一根树桩上相拥言和罢。协和、和平与博爱的时代万岁！《宪法》万岁！联合与进步的英雄们万岁！你也到贝鲁特来，与你的同胞们一同呐喊一番罢。
 
 ===Original===
 Letter V
@@ -3209,11 +3209,11 @@ I am to lecture in the Public Hall of one of the Colleges here on the “Moral R
 ===Chinese===
 第五封信
 
-不；我并不赞同你那个与那位年轻的穆罕默德（Mohammed）裔编辑结交的主意。老虎身上的斑纹如何，你也知道那句老话。况且，另有一位基督教的老前辈向我招手；可你要我去做一个记者，无殊于叫我去做一个耶稣会士。上星期我写了一篇政论，在里面批评了陛下对议会的演说辞，并把那一群油腔滑调、满嘴空话、吞吞吐吐的代表们痛加挞伐——他们竟不敢指出其中的谎话。他们听见首席书记官念到「政府过去三十年来为教育利益所作的种种努力」，便鼓掌叫好；而在御宴之上，他们又你推我挤，争着去亲吻陛下礼服的下摆。这一群卑贱的奴才！
+不；我并不赞同你那个与那位年轻的穆斯林编辑结交的主意。老虎身上的斑纹如何，你也知道那句老话。况且，另有一位基督教的老前辈向我招手；可你要我去做一个记者，无殊于叫我去做一个耶稣会士。上星期我写了一篇政论，在里面批评了陛下对议会的演说辞，并把那一群油腔滑调、满嘴空话、吞吞吐吐的代表们痛加挞伐——他们竟不敢指出其中的谎话。他们听见首席书记官念到「政府过去三十年来为教育利益所作的种种努力」，便鼓掌叫好；而在御宴之上，他们又你推我挤，争着去亲吻陛下礼服的下摆。这一群卑贱的奴才！
 
 这篇文章被广泛引用、议论；许多人讥嘲我，少数人为我辩护，这些人质问：「阿卜杜勒·哈米德的政府，以教育之名犯下它一切的罪，难道我们之受书报检查（Censorship）与博斯普鲁斯恐怖（Bosphorus Terror）的调教，正是为了这部《宪法》么？」另一些人则嚷道：「可陛下的人身、哈里发之位的神圣呢。」其中有一位，在攻讦之中，竟否认哈立德的存在，说哈立德一年前就死了。然而，一个死人竟能搅动整座城池、能把生气吹进城中那些行走的幽灵的鼻孔里——这又有什么要紧呢？
 
-昨晚我在一家音乐厅里讲了话，把穆罕默德裔的人痛痛快快训了一顿。可怜的基督徒们啊！——他们在旧政权之下畏惧政府；如今在新政权之下，却要畏惧那些船夫。因为贝鲁特的船夫们并未失去他们的威风与权势。他们自成一种公社，至今仍雄踞其上。是的，他们向来是乘风驾雾、呼风唤雨。又有谁敢说他们半个不字？他们里头随便哪一个，在他那副昂首阔步、大呼小叫的派头上，都是一个阿卜杜勒·哈米德。唉，万事万物仍在一团混乱之中。船夫的一声尖叫，便能让报界噤声、叫那群「喷子」们发抖。
+昨晚我在一家音乐厅里讲了话，把穆斯林们痛痛快快训了一顿。可怜的基督徒们啊！——他们在旧政权之下畏惧政府；如今在新政权之下，却要畏惧那些船夫。因为贝鲁特的船夫们并未失去他们的威风与权势。他们自成一种公社，至今仍雄踞其上。是的，他们向来是乘风驾雾、呼风唤雨。又有谁敢说他们半个不字？他们里头随便哪一个，在他那副昂首阔步、大呼小叫的派头上，都是一个阿卜杜勒·哈米德。唉，万事万物仍在一团混乱之中。船夫的一声尖叫，便能让报界噤声、叫那群「喷子」们发抖。
 
 我要在此间一所学院的公共大厅里演讲，讲题是「道德革命」。请相信我，若非为势所迫，我半个字也不愿说、半行字也不愿写。而一旦有人在这片土地上挺身而出，为精神与道德的自由仗义执言，我便「退到后面，坐下来」。因为到那时我又何必自讨苦吃？况且，大众的喝彩，你听明白了，并不能给我带来一颗橄榄。
 
@@ -3261,7 +3261,7 @@ We now come to the last of this Series, in which Khalid speaks of a certain Amer
 By a devilish mischance she occupied the seat opposite to mine. And in this trap of Iblis was decoy enough for a poor mouse like me. It is an age since I beheld such an Oriental gem in an American setting; or such a strange Southern beauty in an exotic frame. For one would think her from the South, or further down from Mexico. Nay, of Andalusian, and consequently of Arabian, origin she must be. Her hair and her eyes are of the richest jet; her glance, voluptuous, mysterious; her complexion, neither white nor olive, but partakes of both﻿—a gauze-like shade of heliotrope, as it were, over a pink and straw surface, if you can imagine that; and her expression, a play between devotion and diabolism﻿—now a question mark to love, now an exclamation to sorrow, and at times a dash between both. By what mysterious medium of romance and adventure did America produce such a beauty, I can not tell. Perhaps she, too, can not. If you saw her, O Shakib, you’d do nothing for months but dedicate odes to her eyes﻿—to the deep, dark infinity of their luring, devouring beauty﻿—which seem to drop honey and poison from every arched hair of their fulsome lashes. Withal﻿—another devilish mischance﻿—she was dressed in black and wore a white silk ruffle, like myself. And her age? Well, she can not have passed her sixth lustrum. And really, as the Novelist would say in his Novel, she looks ten years younger.﻿ ﻿… To say we were attracted to each other were presumptuous: but *I was* taken.﻿ ﻿… Near her sat a Syrian gentleman of my acquaintance, with whom she was conversing when we entered. That is the lady whose beauty, when she was sitting, I described to you: but when she got up to leave the table﻿—alas, and *ay me*, and all the other expressions of regret and sorrow. That such a beautiful face should be denied a corresponding beauty of figure. And what is more pitiable about her, she is lame in the right leg. Poor dear Misfortune, I wish it were in my power to add an inch of my limb to hers.
 
 ===Chinese===
-我们现在来到这一系列的最后一封。在这一封里，哈立德谈起某位美国太太，一位古德弗里太太（Mrs. Goodfree，抑或 Gotfry），她是阿巴斯·埃芬迪（Abbas Effendi）的信徒——阿巴斯·埃芬迪便是海法（Haifa）巴布教（Babism）的教皇。古德弗里太太严格说来未必是个巴布派；但她确是巴布（the Bab）的信徒与崇拜者。在她看来，一个教义之中，「人」的要素比那个「主义」更要紧。故而她每年都要到海法去朝圣。她带着礼物与金子前来；而阿巴斯·埃芬迪——他对自家之外的其他诸神的影响也并非无动于衷——便准她进入内殿，在那里与她共享神圣启示之光，然后她便以本教女祭司的身份回到合众国去，为信众们祝福、抚慰。哈立德那日正与艾哈迈德·贝伊在大旅馆（Grand Hotel）用晚餐——但这里且看此信的一节：
+我们现在来到这一系列的最后一封。在这一封里，哈立德谈起某位美国太太，一位戈特弗里夫人（Mrs. Goodfree，亦称 Gotfry），她是阿巴斯·埃芬迪（Abbas Effendi）的信徒——阿巴斯·埃芬迪便是海法（Haifa）巴布教（Babism）的教皇。戈特弗里夫人严格说来未必是个巴布派；但她确是巴布（the Bab）的信徒与崇拜者。在她看来，一个教义之中，「人」的要素比那个「主义」更要紧。故而她每年都要到海法去朝圣。她带着礼物与金子前来；而阿巴斯·埃芬迪——他对自家之外的其他诸神的影响也并非无动于衷——便准她进入内殿，在那里与她共享神圣启示之光，然后她便以本教女祭司的身份回到合众国去，为信众们祝福、抚慰。哈立德那日正与艾哈迈德·贝伊在大旅馆（Grand Hotel）用晚餐——但这里且看此信的一节：
 
 由于一场魔鬼般的凑巧，她恰好坐在我对面的位子上。而伊布力斯（Iblis）这只捕鼠笼里的诱饵，于我这样一只可怜老鼠而言，已是绰绰有余。好久以来，我不曾见过这样一颗嵌在美式镶座里的东方宝石；也不曾见过这样一副镶在异国画框里的奇异南方美人。因为看她的模样，你会以为她来自南方，或者更南，来自墨西哥（Mexico）。不，她必是安达卢西亚（Andalusian）血统，因而也是阿拉伯血统。她的头发与眼睛是那种最浓的漆黑；她的目光，冶艳而神秘；她的肤色，既非纯白，亦非橄榄，而是两者兼而有之——仿佛在粉红与麦秆的底色之上，罩一层薄纱般的紫罗兰色阴影，你能想象那种样子么；而她的神情，在虔敬与魔性之间游移——忽而是向爱情提出的一个问号，忽而是向悲伤发出的一声惊叹，有时又是在两者之间的一道破折号。借由怎样神秘的浪漫与奇遇的媒介，美国竟造出这样一位美人，我说不上来。也许她自己亦说不上来。沙基布啊，你若见了她，怕是数月之内除了为她那双眼睛——为那双眼睛的诱人、吞噬一切的幽深黑暗之美——作颂诗之外，什么也别想做了；那双眼，仿佛从它那浓密睫毛的每一根弧线上，都要滴下蜜与毒来。况且——又一个魔鬼般的凑巧——她那一日也着一身黑，胸前一道白色丝褶，与我如出一辙。至于她的年纪？嗯，她总不超过她的第六个五年——便是说不满三十罢。说真的，倘使那位小说家在他的小说里来讲，她看上去要年轻十岁。……说我们彼此互相吸引，未免僭妄：可 *我* 确是被迷住了。……她身旁坐着一位我相识的叙利亚先生，我们进去时，她正与之攀谈。这位太太坐着的时候，她的美我已向你描摹过了：可待她起身离席之时——唉，*悲哉*，以及一切表示遗憾与伤恸的话。这样一张美丽的脸，竟不得一副与之相称的美妙身段。而更可悯的是，她的右腿微跛。可怜的亲爱的「苦命人」啊，但愿我能把我的一条腿分一寸给她。
 
@@ -3271,7 +3271,7 @@ And Khalid goes on limping, drooling, alassing, to the end. After dinner he is i
 Now, maugre the fact that, in a postscript to this Letter, Khalid closes with these words, “And what have I to do with priests and priestesses?” we can not but harbour a suspicion that his “Union and Progress” tour is bound to have more than a political significance. By ill or good hap those words are beginning to assume a double meaning; and maugre all efforts to the contrary, the days must soon unfold the twofold tendency and result of the “Union and Progress” ideas of Khalid.
 
 ===Chinese===
-哈立德就这样一路跛着、流着涎、叹着「唉」，一直写到末了。晚餐之后，经那位叙利亚朋友引见，他认识了他那位「可怜的亲爱的苦命人」。但因与艾哈迈德·贝伊同来，这一晚他不能多留。然而第二天，他受邀去吃午餐；在面海的那道露台上，他们消磨了一个下午，讨论种种话题。古德弗里太太大感诧异：像哈立德这样一位心思深邃的叙利亚人，竟看不出巴布教——如今也叫巴哈教（Bahaism）——之美，看不出巴布那崇高的灵性。但她宽恕了他的无信，给了他一张名片，并邀他若重返合众国，请务必到她府上拜访。
+哈立德就这样一路跛着、流着涎、叹着「唉」，一直写到末了。晚餐之后，经那位叙利亚朋友引见，他认识了他那位「可怜的亲爱的苦命人」。但因与艾哈迈德·贝伊同来，这一晚他不能多留。然而第二天，他受邀去吃午餐；在面海的那道露台上，他们消磨了一个下午，讨论种种话题。戈特弗里夫人大感诧异：像哈立德这样一位心思深邃的叙利亚人，竟看不出巴布教——如今也叫巴哈伊教（Bahaism）——之美，看不出巴布那崇高的灵性。但她宽恕了他的无信，给了他一张名片，并邀他若重返合众国，请务必到她府上拜访。
 
 如今，尽管哈立德在这封信的附言里，是这样收尾的：「我同那些男女祭司又有什么相干？」——我们却不能不心存一丝疑窦：他这趟「联合与进步」之旅，注定要有不止一层的政治意义。或吉或凶，这些字眼已开始显出双关之意；并且任凭怎样设法抵制，时日无多，终将彰显出哈立德那些「联合与进步」理念的双重趋向与双重结局。
 
@@ -3307,7 +3307,7 @@ Revolutions Within and Without / 内在与外在的革命
 ===Chinese===
 「『没有宗教改革，便没有革命，』一位德国哲学家说。此言不虚。因为束缚我们的枷锁，在良心未得解放之前，是挣不脱的。一场政治革命，必先有一场精神革命为之先导，方能留下些许恒久的功效。否则，事物必将复归到先前的腐朽之态——此乃确凿，一如真主（Allah）活着。可是请注意，我并非叫你们去砍倒那些篱笆；去刈平那些荆棘之田；去拔除那些淫秽之草；不：我只求你们从中穿过去，再走出来，永不再回。把你在那儿的小小田产卖了吧，若有的话；随便什么价都卖：白送也行，任凭死人去埋葬他们的死人。莫再到那些荆棘之田里去劳作，余下的，自有真主与造化去料理。
 
-「我所主张的，是一场以迁徙来完成的改革。这件事，可以悄悄地、和平地办成。我不带火，亦不带剑：我只说一句话：立志且行之；决断且照你的决断去做。国家的革命之前，先有心灵的迁徙，我的兄弟们。灵魂必须自由，心智也必须自由，然后一个人方有资格去做一个自由政府的成员，方能正当享受其权利、尽其子民之义务。然而一个手握选票的奴隶，我的兄弟们哪，乃日头之下最可悲的一幕景象。并且要记得，那《宪法》、那统一派（Unionists）、那新闻界，都不能给你这种精神上的自由——除非你自己醒过来、迁徙出去。上高地来罢：这儿有你们每人的产业；这里有葡萄园可种。把荆棘之田与沼泽抛在身后；一无所憾。从教长（sheikhs）与乌里玛（ulema）的迷信之中走出来；从苏菲派（sufis）那些贫瘠的迷宫之中走出来；从神学家与祭司们那致命的沼泽之中走出来：迁徙罢！在这场道德的奋斗里，我们每一个人都该做一名尼亚齐（Niazi）；在这场精神的革命里，都该做一名恩维尔（Enver）。再加上一点点意志力、一点点英雄气概，加在我方才所举的、我们先人那些扎实的德行之上，东方便不再是商业欧洲所轻蔑、所盘剥的对象了。那时我们将与欧洲人并肩而立。是啊，凭着我们终将学会运用的科学遗产，再加上我们那除去蛛网、涤除一净的灵性，我们甚至要站得比美国人与欧洲人更高。」——
+「我所主张的，是一场以迁徙来完成的改革。这件事，可以悄悄地、和平地办成。我不带火，亦不带剑：我只说一句话：立志且行之；决断且照你的决断去做。国家的革命之前，先有心灵的迁徙，我的兄弟们。灵魂必须自由，心智也必须自由，然后一个人方有资格去做一个自由政府的成员，方能正当享受其权利、尽其子民之义务。然而一个手握选票的奴隶，我的兄弟们哪，乃日头之下最可悲的一幕景象。并且要记得，那《宪法》、那统一派（Unionists）、那新闻界，都不能给你这种精神上的自由——除非你自己醒过来、迁徙出去。上高地来罢：这儿有你们每人的产业；这里有葡萄园可种。把荆棘之田与沼泽抛在身后；一无所憾。从谢赫（sheikhs）与乌里玛（ulema）的迷信之中走出来；从苏菲派（sufis）那些贫瘠的迷宫之中走出来；从神学家与祭司们那致命的沼泽之中走出来：迁徙罢！在这场道德的奋斗里，我们每一个人都该做一名尼亚济（Niazi）；在这场精神的革命里，都该做一名恩维尔（Enver）。再加上一点点意志力、一点点英雄气概，加在我方才所举的、我们先人那些扎实的德行之上，东方便不再是商业欧洲所轻蔑、所盘剥的对象了。那时我们将与欧洲人并肩而立。是啊，凭着我们终将学会运用的科学遗产，再加上我们那除去蛛网、涤除一净的灵性，我们甚至要站得比美国人与欧洲人更高。」——
 
 ===Original===
 On the following day Damascus was simmering with excitement—Damascus, the stronghold of the ulema—the learned fanatics—whom Khalid has lightly pinched. But they scarcely felt it; they could not believe it. Now, the gentry of Islam, the sheikhs and ulema, would hear this lack-beard dervish, as he was called. But they disdain to stand with the rabble in the Midan or congregate with the *Mutafarnejin* (Europeanised) in the public Halls. Nowhere but at the Mosque, therefore, can they hear what this Khalid has to say. This was accordingly decided upon, and, being approved by all parties concerned—the Mufti, the *Vali*, the Deputies of the Holy Society and the speaker—a day was set for the great address at the great Mosque of Omaiyah.
@@ -3315,7 +3315,7 @@ On the following day Damascus was simmering with excitement—Damascus, the stro
 Meanwhile, the blatant Officer, the wheedling Politician, and the lack-beard Dervish, are feasted by the personages and functionaries of Damascus. The *Vali*, the Mufti, Abdallah Pasha—he who owns more than two score villages and has more than five thousand braves at his beck and call—these, and others of less standing, vie with each other in honouring the distinguished visitors. And after the banqueting, while Ahmed Bey retires to a private room with his host to discuss the political situation, Khalid, to escape the torturing curiosity of the bores and quidnuncs of the evening, goes out to the open court, and under an orange tree, around the gurgling fountain, breathes again of quietude and peace. Nay, breathes deeply of the heavy perfume of the white jasmines of his country, while musing of the scarlet salvias of a distant land.
 
 ===Chinese===
-次日，大马士革（Damascus）因之鼎沸——大马士革，乌里玛的大本营——那群博学的狂徒——哈立德不过是轻轻捏了他们一把。可他们几乎未曾觉察；他们不敢相信。如今，伊斯兰的体面人物，那些教长与乌里玛，倒要来听一听这位——人如此称呼他——乳臭未干的德尔维希（dervish）说些什么了。然而他们不屑与那群乌合之众同立于米丹（Midan）广场，亦不屑与那些「好新奇者」（Mutafarnejin，即欧化之辈）一同聚集于公共会堂之中。于是除了清真寺，他们再无处可听这位哈立德有何话说。此事遂如此定夺，并经各方——穆夫提（Mufti）、瓦利（Vali）、神圣协会的诸位代表，以及演说者本人——一致赞成，一日之期便这样定下：在那座宏伟的倭马亚清真寺（Mosque of Omaiyah）发表那场盛大演说。
+次日，大马士革（Damascus）因之鼎沸——大马士革，乌里玛的大本营——那群博学的狂徒——哈立德不过是轻轻捏了他们一把。可他们几乎未曾觉察；他们不敢相信。如今，伊斯兰的体面人物，那些谢赫与乌里玛，倒要来听一听这位——人如此称呼他——乳臭未干的德尔维希（dervish）说些什么了。然而他们不屑与那群乌合之众同立于米丹（Midan）广场，亦不屑与那些「好新奇者」（Mutafarnejin，即欧化之辈）一同聚集于公共会堂之中。于是除了清真寺，他们再无处可听这位哈立德有何话说。此事遂如此定夺，并经各方——穆夫提（Mufti）、瓦利（Vali）、神圣协会的诸位代表，以及演说者本人——一致赞成，一日之期便这样定下：在那座宏伟的倭马亚清真寺（Mosque of Omaiyah）发表那场盛大演说。
 
 其间，那位大言不惭的军官、那位巧言哄骗的政客，以及那位乳臭未干的德尔维希，都受到大马士革的显贵与官员们的盛宴款待。那位瓦利、那位穆夫提、阿卜杜拉帕夏（Abdallah Pasha）——此公坐拥四十余村，麾下五千悍勇呼之即来——这几位，连同其他地位稍次者，竞相礼遇这几位贵客。宴罢，艾哈迈德贝伊（Ahmed Bey）随其主人退入私室，商议时局；哈立德则为摆脱那群饶舌好事之徒彻夜的折磨性好奇，便踱到露天庭院里来，在一棵橘树下，绕着淙淙作响的泉水，重新呼吸起宁静与安宁。不，他深深地吸着故国那白色素馨浓重的幽香，心里却想念着远方那绯红的一串红。
 
@@ -3411,7 +3411,7 @@ Mrs. Gotfry turns from him exhausted. She looks into the water.
 ===Chinese===
 「看溪水里那些玫瑰花床；看那些可爱的卵石围着它们翩翩起舞。」
 
-「在你的眼睛里我什么都看得见，那双眼犹如垂柳荫下的清浅湖。我甚至听得见夜莺在你的眉宇间歌唱。——别把你的眼从我这里转开。它们映出你灵魂的珍珠与你肉体的花朵，一如那晶瑩的水映出水底的卵石与玫瑰花床。」
+「在你的眼睛里我什么都看得见，那双眼犹如垂柳荫下的清浅湖。我甚至听得见夜莺在你的眉宇间歌唱。——别把你的眼从我这里转开。它们映出你灵魂的珍珠与你肉体的花朵，一如那晶莹的水映出水底的卵石与玫瑰花床。」
 
 「你不是说，爱是神的光辉么？」
 
@@ -3581,11 +3581,11 @@ The astute Mrs. Gotfry might have added, And if you do not feel like walking, t
 On the following day they visit Sheikh Taleb, who is introduced to us by Shakib in these words:
 
 ===Chinese===
-「去罢，哈立德，试着睡一睡。要是睡不着，就试着写点东西。要是写不出来，就读书。要是既读不进、又写不出、又睡不着，那么——穿上鞋，出去散散步罢。晚安。好啦。晚安。可别忘了，我们明天还得去拜访塔利布长老（Sheikh Taleb）。」
+「去罢，哈立德，试着睡一睡。要是睡不着，就试着写点东西。要是写不出来，就读书。要是既读不进、又写不出、又睡不着，那么——穿上鞋，出去散散步罢。晚安。好啦。晚安。可别忘了，我们明天还得去拜访塔列布长老（Sheikh Taleb）。」
 
 精明的戈特弗里夫人满可以再加上一句：你若不想散步，不妨到巴拉达河（River Barada）里去泡一泡。不过她那番话，说实话，对哈立德已是够冷的一盆冷水了。话说回来，为了在我们的史书中做到公正而周全，我们必须在此记上一笔：那一夜，她自己也是没有、也不可能睡着的。哈立德会成为巴哈伊教的一位好使徒、顺便也成为一位好伴侣——这个念头，悄悄钻进了她正想读的那本书每一页的字里行间。
 
-次日，他们去拜访塔利布长老，关于此人，沙基布向我们作了如下介绍：
+次日，他们去拜访塔列布长老，关于此人，沙基布向我们作了如下介绍：
 
 ===Original===
 “A Muslim, like Socrates, who educates not by lesson, but by going about his business. He seldom deigns to write; and yet, his words are quoted by every writer of the day, and on every subject sacred and profane. His good is truly magnetic. He is a man who lives after his own mind and in his own robes; an Arab who prays after no Imam, but directly to Allah and his Apostle; a scholar who has more dryasdust knowledge on his finger ends than all the ulema of Cairo and Damascus; a philosopher who would not give an orange peel for the opinion of the world; an ascetic who flees celebrity as he would the plague; a sage who does not disdain to be a pedagogue; an eccentric withal to amuse even a Diogenes:﻿—this is the noted Sheikh Taleb of Damascus, whom Mrs. Gotfry once met at Abbas Effendi’s in Akka, and whom she was desirous of meeting again. When we first went to visit him, this charming lady and Khalid and I, we had to knock at the door until his neighbour peered from one of the windows above and told us that the Sheikh is asleep, and that if we would see him, we must come in the evening. I learned afterwards that he, reversing the habitual practice of mankind, works at night and sleeps during the day.
@@ -3593,7 +3593,7 @@ On the following day they visit Sheikh Taleb, who is introduced to us by Shakib 
 “We return in the evening. And the Sheikh, with a lamp in his hand, peers through a small square opening in the door to see who is knocking. He knew neither Khalid nor myself; but Mrs. Gotfry﻿—‘Eigh!’ he mused. And as he beheld her face in the lamplight he exclaimed ‘*Marhaba* (welcome)! *Marhaba!*’ and hastened to unbolt the door. We are shown through a dark, narrow hall, into a small court, up to his study. Which is a three-walled room﻿—a sort of stage﻿—opening on the court, and innocent of a divan or a settle or a chair. While he and Mrs. Gotfry were exchanging greetings in Persian, I was wondering why in Damascus, the city of seven rivers and of poetry and song, should there be a court guilty like this one of a dry and dilapidated fountain. I learned afterwards, however, that the Sheikh can not tolerate the noise of the water; and so, suffering from thirst and neglect, the fountain goes to ruin.
 
 ===Chinese===
-「一位穆斯林，宛如苏格拉底（Socrates），他不以说教来教导人，而是以自行其是来教导人。他很少肯动笔写；然而他的话，却被当今每一位作家所援引，不论题材是神圣还是世俗。他的善真正具有磁性般的吸引力。他是一个按自己的心思过活、穿自己那身长袍的人；一个阿拉伯人，他不随任何伊玛目（Imam）礼拜，而是径直向真主（Allah）及其使徒祷告；一位学者，他指尖上积存的故纸学问，比开罗（Cairo）与大马士革所有的乌里玛加起来还要多；一位哲人，别人对他有何看法，他连一个橘子皮都不肯换；一位苦行者，他躲避名声一如躲避瘟疫；一位圣贤，却不屑于做个教书匠；兼之又是个怪人，足以逗乐哪怕一个第欧根尼（Diogenes）：——这便是大名鼎鼎的大马士革塔利布长老，戈特弗里夫人曾在阿卡（Akka）的阿巴斯·埃芬迪处与他相识，并一直盼望能再与他相见。我们头一回登门拜访时——这位迷人的夫人、哈立德，还有我——我们在门外敲了又敲，直敲到他的邻居从楼上的一扇窗里探出头来，告诉我们长老正在睡觉，我们若想见他，须得傍晚再来。我后来才知道，他颠倒世人惯常的作息，夜里工作，白天睡觉。
+「一位穆斯林，宛如苏格拉底（Socrates），他不以说教来教导人，而是以自行其是来教导人。他很少肯动笔写；然而他的话，却被当今每一位作家所援引，不论题材是神圣还是世俗。他的善真正具有磁性般的吸引力。他是一个按自己的心思过活、穿自己那身长袍的人；一个阿拉伯人，他不随任何伊玛目（Imam）礼拜，而是径直向真主（Allah）及其使徒祷告；一位学者，他指尖上积存的故纸学问，比开罗（Cairo）与大马士革所有的乌里玛加起来还要多；一位哲人，别人对他有何看法，他连一个橘子皮都不肯换；一位苦行者，他躲避名声一如躲避瘟疫；一位圣贤，却不以做教书匠为耻；兼之又是个怪人，足以逗乐哪怕一个第欧根尼（Diogenes）：——这便是大名鼎鼎的大马士革塔列布长老，戈特弗里夫人曾在阿卡（Akka）的阿巴斯·埃芬迪处与他相识，并一直盼望能再与他相见。我们头一回登门拜访时——这位迷人的夫人、哈立德，还有我——我们在门外敲了又敲，直敲到他的邻居从楼上的一扇窗里探出头来，告诉我们长老正在睡觉，我们若想见他，须得傍晚再来。我后来才知道，他颠倒世人惯常的作息，夜里工作，白天睡觉。
 
 「我们傍晚再来。长老手执一盏灯，从门上一个小方孔里张望，看是谁在敲门。他既不认得哈立德，也不认得我；可戈特弗里夫人——『哎！』他沉吟道。待他在灯光下看清了她的脸，便喊道：『*Marhaba*（欢迎）！*Marhaba*！』赶忙去拔了门闩。我们被领着穿过一间昏暗狭窄的门厅，进入一个小小的庭院，再上楼到他的书房。那是一间只有三面墙的屋子——好比一个戏台——朝庭院敞开，既无长沙发，也无靠背椅，连一把椅子也没有。他与戈特弗里夫人用波斯语互致问候时，我却在纳闷：大马士革这座七河之城、诗与歌之城，何以会有这样一个庭院，犯了像眼前这般——干涸而破败的喷泉——的罪过？不过我后来才知道，长老不能忍受水声；于是那喷泉因干渴和冷落，遂日渐倾圮。
 
@@ -3661,7 +3661,7 @@ On the following day they visit Sheikh Taleb, who is introduced to us by Shakib 
 “This does not mean that he cares much if we do or not. But in our country, in the Orient, even a Diogenes does not disdain to handle the coin of affability. We are always meekly asked, even by the most supercilious, to overlook shortcomings, and condone.
 
 ===Chinese===
-「他表达了对哈立德的好感，并劝他在大马士革说话要小心，倘若他爱惜自己的性命的话。『我老了，』他接着说，『乌里玛们并不认为我的肉配作祭牲。可你年轻、又肥嫩——一只鲜嫩的周岁羔羊——啊，小心着些罢，哈立德长老。再者，我并不直接对众人讲话。我借圣徒与德尔维希（dervish）之口对他们讲。众人是不信一个哲学家的；可圣徒呢，哪怕他攻击信仰中最神圣的诚命，他们也会信。而大马士革正是头巾之窝——绿的，以及别的颜色的。所以，小心哪，我的孩子。』
+「他表达了对哈立德的好感，并劝他在大马士革说话要小心，倘若他爱惜自己的性命的话。『我老了，』他接着说，『乌里玛们并不认为我的肉配作祭牲。可你年轻、又肥嫩——一只鲜嫩的周岁羔羊——啊，小心着些罢，哈立德长老。再者，我并不直接对众人讲话。我借圣徒与德尔维希（dervish）之口对他们讲。众人是不信一个哲学家的；可圣徒呢，哪怕他攻击信仰中最神圣的诫命，他们也会信。而大马士革正是头巾之窝——绿的，以及别的颜色的。所以，小心哪，我的孩子。』
 
 「戈特弗里夫人随即请求与长老私下说一分钟话。他在与她一同退到庭院去之前，在一堆发霉的大部头里翻找，从底下抽出几本泛黄的小册子——一本论《闪语族字母之比较研究》，一本论《哈里发之权利》——其学问之博洽可见一斑——他把这些册子在膝盖上掸了掸灰，呈给我们，说道：『请勿严责我们。』
 
@@ -3749,7 +3749,7 @@ And here we are in the carriage on the right of the green-turbaned Sheikh. We lo
 We elbow our way through the pressing, distressing multitudes, following Ahmed Bey into the Mosque, while the Army Officer mounts a platform in the court and dispenses to the crowd there of his Turkish blatherskite. We stand in the Mosque near the heavy tapestried square which is said to be the sarcophagus of St. John. Already a Sheikh is in the pulpit preaching on the excellences of liberty, chopping out definitions of equality, and quoting from al-Hadith to prove that all men are Allah’s children and that the most favoured in Allah’s sight is he who is most loving to his brother man. He then winds up with an encomium on the heroes of the day, curses vehemently the reactionaries and those who curse them not (the Mosque resounds with “Curse the reactionists, curse them all!”), tramples beneath his heel every spy and informer of the New Era, invokes the great Allah and his Apostle to watch over the patriots and friends of the Ottoman nation, to visit with grievous punishment its enemies, and﻿—descends.
 
 ===Chinese===
-此时我们已在马车里，坐在那位缠绿头巾的长老右边。我们冷眼睥睨着那支军队、那铜管乐队，还有引领游行队伍的那一帮不伦不类的人众。我们越过桥，过了市政厅，拐进一条呻吟着有机电车的窄街，便来到那条宏伟的拱廊——两侧的群众被蛮横的龙骑兵挤压着，紧贴墙壁、挤进店摊之中。我们驱车穿过，直至那座拱门之下——昔日伍麦叶（Umayyas）的某位哈里发（Caliph）曾在那里纳凉。下了车，我们在两排书店之间走几步，便到了宏伟的伍麦叶大清真寺（Mosque Umayya）的庭院之中。
+此时我们已在马车里，坐在那位缠绿头巾的长老右边。我们冷眼睥睨着那支军队、那铜管乐队，还有引领游行队伍的那一帮不伦不类的人众。我们越过桥，过了市政厅，拐进一条呻吟着有机电车的窄街，便来到那条宏伟的拱廊——两侧的群众被蛮横的龙骑兵挤压着，紧贴墙壁、挤进店摊之中。我们驱车穿过，直至那座拱门之下——昔日倭马亚（Umayyas）的某位哈里发（Caliph）曾在那里纳凉。下了车，我们在两排书店之间走几步，便到了宏伟的倭马亚大清真寺（Mosque Umayya）的庭院之中。
 
 我们随着艾哈迈德·贝伊，从那推挤难行、令人窒息的人潮里挤进清真寺；与此同时，那位军官登上庭院里的一座高台，向那里的群众布施他那套土耳其式的胡言乱语。我们站在清真寺里，挨着那方覆着厚重帷幔的石椁——据说那便是圣约翰（St. John）之墓。已有一位长老在讲坛上宣讲自由之德，三两下切出「平等」的定义，又引证《圣训》（al-Hadith），证明众生皆真主（Allah）之子，而在真主眼中最为蒙恩者，乃是最爱其兄弟之人。随即他以对当日英雄们的一番颂词收束，痛斥反动派及其不与同声唾骂之人（清真寺里「咒死反动派，把他们一个个咒死！」之声四起），将新纪元的每一个暗探、每一个告密者都踏在脚下，并祈求伟大的真主及其使者眷顾奥斯曼国（Ottoman nation）的爱国者与友人，重惩其仇敌，然后——下了讲坛。
 
@@ -3761,7 +3761,7 @@ But after the first contact and the vibrations of enthusiasm and flattery that f
 ===Chinese===
 期待之静默随之而来。清真寺里挤得水泄不通；缠头巾者之多，若自上抛下一粒豌豆，也落不到地上。从讲坛上望去，那广大的穆斯林听众，戴着红色毡帽、缠着绿色与白色的头巾，在哈立德看来，宛若一片长满雏菊与罂粟的青葱田野。「这是阿拉伯之春的开端，是伊斯兰荣光的复苏」，如此云云；他便这样以一串谀辞开场，一如他所严厉讥评的那些夸夸其谈的骗子。那我们又该如何说他呢？遽然定罪、开口便把他喝倒，未免有失公允。许是这场庄严的大会给了他这般灵感；许是他一时怯了，以为暂且听从友人之言方为明智。「两者皆非，」我们的抄写人道，「因为他站在讲坛上之时，那雏菊与罂粟的田野之景，自然引出了春天之景。一个演说家并不总得为自己的想象之戏负责。何况，约五千之众的听众，全都凝神贯注于讲坛上这个不透明、神秘的『实体』，势必会直抵它的心；试想五千道光线聚焦于一块感光板上，能做何等事。」我们的抄写人如此为之辩解。
 
-然而在那最初的接触、以及随之而来的热情与谀辞的震荡过后，哈立德重又恢复了平衡与理性，转入了他所钟爱的主题。他先控诉欧洲的功利主义精神，控诉那正在侵入我们崇拜之所的浓重物质主义。上帝、真理、美德，在他们那里，已不再因其自身之价值而受尊崇，反倒因其能产出多少人生必需品与奢侈品而被看重。他们竟要带着这套愤世嫉俗的物质主义秽行，连东方也要凌驾；他们要以其盛气凌人的贸易精神，扑灭灵魂里一切高贵的德行。然而他们却妄自尊大，要以「仁慈的同化」之名来引入文明——倒不如说是「掩饰」。因为便是一句英国人，在我们国里，也与他本国时的自己判若两人。那高声鼓噪民主与卷袖外交的美国人，也与我们最狡黠的帕夏（pasha）一样善于阿谀奉迎。他进而呼道：
+然而在那最初的接触、以及随之而来的热情与谀辞的震荡过后，哈立德重又恢复了平衡与理性，转入了他所钟爱的主题。他先控诉欧洲的功利主义精神，控诉那正在侵入我们崇拜之所的浓重物质主义。上帝、真理、美德，在他们那里，已不再因其自身之价值而受尊崇，反倒因其能产出多少人生必需品与奢侈品而被看重。他们竟要带着这套愤世嫉俗的物质主义秽行，连东方也要凌驾；他们要以其盛气凌人的贸易精神，扑灭灵魂里一切高贵的德行。然而他们却妄自尊大，要以「仁慈的同化」之名来引入文明——倒不如说是「掩饰」。因为便是一个英国人，在我们国里，也与他本国时的自己判若两人。那高声鼓噪民主与卷袖外交的美国人，也与我们最狡黠的帕夏（pasha）一样善于阿谀奉迎。他进而呼道：
 
 ===Original===
 “Not to Christian Europe as represented by the State, therefore, or by the industrial powers of wealth, or by the alluring charms of decadence in art and literature, or by missionary and educational institutions, would I have you turn for light and guidance. No: from these plagues of civilisation protect us, Allah! No: let us have nothing to do with that practical Christianity which is become a sort of divine key to Colonisation; a mint, as it were, which continually replenishes the treasuries of Christendom. Let us have nothing to do with their propagandas for the propagation of supreme Fakes. No, no. Not this Europe, O my Brothers, should we take for our model or emulate: not the Europe which is being dereligionised by Material Science; disorganised by Communion and Anarchy; befuddled by Alcoholism; enervated by Debauch. To another Europe indeed, would I direct you﻿—a Europe, high, noble, healthy, pure, and withal progressive. To the deep and inexhaustible sources of genius there, of reason and wisdom and truth, would I have you advert the mind. The divine idealism of German philosophy, the lofty purity of true French art, the strength and sterling worth of English freedom﻿—these we should try to emulate; these we should introduce into the gorgeous besottedness of Oriental life, and literature, and religion.﻿ ﻿…”
@@ -3769,7 +3769,7 @@ But after the first contact and the vibrations of enthusiasm and flattery that f
 And thus, until he reaches the heart of his subject; while the field of daisies and poppies before him gently sways as under a soft morning breeze; nods, as it were, its approbation.
 
 ===Chinese===
-「所以，切莫向那以国家、以财富的工业势力、以艺术文学衰败之诱人芳华、以传教与教育机构自居的基督教欧洲，去寻觅光明与指引。不：真主啊，从这些文明的瘟疫中护佑我们罢！不：那种种已沦为殖民之神圣钥匙的『实用的基督教』，我们与之无关；那是一座造币厂，源源不绝地充实着基督教世界的金库。他们为推销那至高无上的『假冒货』而作的种种宣传，我们与之无关。不，不。我的弟兄们，我们不应以这一座欧洲为楷模、去与之争胜：不是那正在被物质科学褫夺信仰的欧洲；不是那被圣餐与无政府主义搅得分崩离析的欧洲；不是那被酒精主义灌得烂醉的欧洲；不是那被纵欲淘空了元气的欧洲。我愿引你们去往另一座欧洲——一座高远、高贵、健康、纯净而又与时俱进欧洲。我愿你们把心转向那里那深邃而不竭的天才之泉，那理性、智慧与真理之泉。德国哲学那种属天的唯心论，真正法兰西艺术那种崇高的纯净，英格兰自由那种力量与真金之美——这些才是我们当努力仿效的；这些才是我们当引入东方的生活、文学与宗教那华美而沉醉的泥沼之中的。……」
+「所以，切莫向那以国家、以财富的工业势力、以艺术文学衰败之诱人芳华、以传教与教育机构自居的基督教欧洲，去寻觅光明与指引。不：真主啊，从这些文明的瘟疫中护佑我们罢！不：那种种已沦为殖民之神圣钥匙的『实用的基督教』，我们与之无关；那是一座造币厂，源源不绝地充实着基督教世界的金库。他们为推销那至高无上的『假冒货』而作的种种宣传，我们与之无关。不，不。我的弟兄们，我们不应以这一座欧洲为楷模、去与之争胜：不是那正在被物质科学褫夺信仰的欧洲；不是那被公社主义与无政府主义搅得分崩离析的欧洲；不是那被酒精主义灌得烂醉的欧洲；不是那被纵欲淘空了元气的欧洲。我愿引你们去往另一座欧洲——一座高远、高贵、健康、纯净而又与时俱进的欧洲。我愿你们把心转向那里那深邃而不竭的天才之泉，那理性、智慧与真理之泉。德国哲学那种属天的唯心论，真正法兰西艺术那种崇高的纯净，英格兰自由那种力量与真金之美——这些才是我们当努力仿效的；这些才是我们当引入东方的生活、文学与宗教那华美而沉醉的泥沼之中的。……」
 
 如此，直至他触及主题之核心；而眼前那片雏菊与罂粟的田野，便如沐着晨间一阵柔风，轻轻地摇曳；仿佛点头，以示赞许。
 
@@ -3925,7 +3925,7 @@ She is alone; her father died some months ago; her husband, after the dethroneme
 But whether it be from you or from another, O Khalid, there is the ghost of it beckoning to you. Look at it. Are those the cheeks, those the eyes, this the body which a year ago was a model of rural charm and beauty and health? Is this the compensation of love? Is there anything like it dreamt of in your philosophy? There she is, who once in the ruined Temple of Venus mixed the pomegranate flower of her cheeks with the saffron of thy sickly lips. Wasted and dejected, broken in body and spirit, she sits by your bedside nursing her baby and coughing all the while. And that fixed expression of sadness, so habitual among the Arab women who carry their punks and their children on their backs and go a-begging, it seems as if it were an hundred autumns old, this sadness. But right there, only a year ago, the crimson poppies dallied with the laughing breeze; the melting rubies dilated of health and joy.
 
 ===Chinese===
-然而哈立德啊，无论它是从你而来、还是从别人而来，那鬼魂就在那里向你招手。且看它罢。这难道是一年前的那些脸颊、那些眼睛、那副身子么——一年前，它们还是乡野的风姿、之美、之康健的典范。难道这便是爱的报酬？你的哲学里可曾梦见过这等光景？她便是那个人——从前在维纳斯神庙（Temple of Venus）的废墟里，她曾把她双颊的石榴花，搀进你那病唇的藏红花里去。如今消瘦而颓丧，身与心俱已破碎，她坐在你床边哺着她的婴儿，一路咳个不住。而那一副凝定的愁容——在那些背着水烟壶、背着孩子沿门乞讨的阿拉伯妇人中间那么习见——这份愁情，竟仿佛已历过一百个秋天。可在那同一个地方，仅仅一年以前，绯红的罂粟还正与含笑的微风调笑；那融融的红玉里，还鼓胀着康健与欢欣。
+然而哈立德啊，无论它是从你而来、还是从别人而来，那鬼魂就在那里向你招手。且看它罢。这难道是一年前的那些脸颊、那些眼睛、那副身子么——一年前，它们还是乡野风姿、之美与康健的典范。难道这便是爱的报酬？你的哲学里可曾梦见过这等光景？她便是那个人——从前在维纳斯神庙（Temple of Venus）的废墟里，她曾把她双颊的石榴花，搀进你那病唇的藏红花里去。如今消瘦而颓丧，身与心俱已破碎，她坐在你床边哺着她的婴儿，一路咳个不住。而那一副凝定的愁容——在那些背着破包裹、背着孩子沿门乞讨的阿拉伯妇人中间那么习见——这份愁情，竟仿佛已历过一百个秋天。可在那同一个地方，仅仅一年以前，绯红的罂粟还正与含笑的微风调笑；那融融的红玉里，还鼓胀着康健与欢欣。
 
 ===Original===
 And now, deploring, imploring, she asks: “Will you not come to me, O Khalid? Will you not let me nurse you? Come; and your mother, too, will live with us. I am so lonesome, so miserable. And at night the boys cast stones at my door. My husband’s relatives put them to it because I would not give them the child. And they circulate all kinds of calumnies about me too.”
@@ -3949,13 +3949,13 @@ Please Allah, ill-luck is following. For on his way back to the Hotel, a knot of
 ===Chinese===
 关于哈立德的母亲与表妹，且说到此处。数日之后，当他能下床出门了，便去看望她们。表妹娜吉玛，他要带她一同去开罗（Cairo）。他不愿把她留下，让她沦为孤独与疾病那般残酷的猎物。他把这话告诉她。她喜出望外。他说何时走，她便何时成行。明日？托真主的福，可以的。可是——
 
-托真主的福，厄运却紧随而来。因为在他回旅馆的路上，一伙男孩子埋伏在一条小巷里，朝他投石子。他回头一看，一枚飞弹从他头顶嗖地飞过，另一枚正中他前额，险些把医生的活儿前功尽弃。唉，那道伤口！它可还有愈合的一天么？哈立德躲进一间铺子避难；一个赶骆驼的人把那群男孩子痛骂了一顿，赶散了他们。第二天的投石又重演了一次，而其中原委，据沙基布说，是昭然若揭的。因为巴勒贝克城里一经传开，说那个被逐出教门的哈立德，竟住在旅馆里，而且与一个美国女人同居！从前对他的种种旧偏见便被煽起，那些旧仇敌也骚动起来。神父们惊骇地高举双手；妇人们则在流言的泥潭里拖着她们长长的舌头；最狂热的那一伙尖声叫嚷着，咒骂、詈骂、甚至威胁起那位体面的沙基布来——他竟执意要与这个赶骡人之子交好。他既已被逐出教门，如今又带着这个「阿美利加尼娅」（Americaniyah，即美国女人）来腐蚀这地方的民风。可恨！我们还要比这群男孩的投石把戏更进一步。我们要向「卡伊马卡姆」（kaimakam，即县长）呈递请愿书，要求把这个哈立德从旅馆、从这座城里驱逐出去。
+托真主的福，厄运却紧随而来。因为在他回旅馆的路上，一伙男孩子埋伏在一条小巷里，朝他投石子。他回头一看，一枚飞弹从他头顶嗖地飞过，另一枚正中他前额，险些把医生的活儿前功尽弃。唉，那道伤口！它可还有愈合的一天么？哈立德躲进一间铺子避难；一个赶骆驼的人把那群男孩子痛骂了一顿，赶散了他们。第二天的投石又重演了一次，而其中原委，据沙基布说，是昭然若揭的。因为巴勒贝克城里一经传开，说那个被逐出教门的哈立德，竟住在旅馆里，而且与一个美国女人同居！从前对他的种种旧偏见便被煽起，那些旧仇敌也骚动起来。神父们惊骇地高举双手；妇人们则在流言的泥潭里拖着她们长长的舌头；最狂热的那一伙尖声叫嚷着，咒骂、詈骂、甚至威胁起那位体面的沙基布来——他竟执意要与这个赶骡人之子交好。他既已被逐出教门，如今又带着这个「阿美利加尼娅」（Americaniyah，即美国女人）来腐蚀这地方的民风。可恨！我们还要比这群男孩的投石把戏更进一步。我们要向「凯马卡姆」（kaimakam，即县长）呈递请愿书，要求把这个哈立德从旅馆、从这座城里驱逐出去。
 
 ===Original===
 From other quarters, however, come heavier charges against Khalid. The Government of Damascus has not been idle ever since the seditious lack-beard Sheikh disappeared. The telegraph wires, in all the principal cities of Syria, are vibrating with inquiries about him, with orders for his arrest. One such the *kaimakam* of Baalbek had just received when the petition of the “Guardians of the Morals of the Community” was presented to him. To this, the *kaimakam*, in a perfunctory manner, applies his seal, and assures his petitioners that it will promptly be turned over to the proper official. But Turk as Turks go, he “places it under the cushion,” when they leave. Which expression, translated into English means, he quashes it.
 
 ===Chinese===
-然而，从别的方向还传来对哈立德更重的指控。自那位煽惑人心的「缺须谢赫」（Sheikh）失踪以来，大马士革（Damascus）政府并未闲着。叙利亚各大城市的电报线，都因打探他下落的询电、因逮捕他的命令而嗡嗡震动。巴勒贝克的「卡伊马卡姆」刚刚接到这样一份电报，「民风守护者们」的请愿书便也递到了他面前。对此，那位「卡伊马卡姆」敷衍了事地盖了印，并向请愿人保证，定将迅速移交主管官署。可他到底是个地道的土耳其人——他们一离去，他便「把它塞到垫子底下」。这一句话译成英文，便是：他把它压下了、搁置了。
+然而，从别的方向还传来对哈立德更重的指控。自那位煽惑人心的「缺须谢赫」（Sheikh）失踪以来，大马士革（Damascus）政府并未闲着。叙利亚各大城市的电报线，都因打探他下落的询电、因逮捕他的命令而嗡嗡震动。巴勒贝克的「凯马卡姆」刚刚接到这样一份电报，「民风守护者们」的请愿书便也递到了他面前。对此，那位「凯马卡姆」敷衍了事地盖了印，并向请愿人保证，定将迅速移交主管官署。可他到底是个地道的土耳其人——他们一离去，他便「把它塞到垫子底下」。这一句话译成英文，便是：他把它压下了、搁置了。
 
 ===Original===
 Now, by good chance, this is the same *kaimakam* who sent Khalid a year ago to prison, maugre the efforts and importunities and other inducements of Shakib. And this time, he will do him and his friend a good turn. He was thinking of the many misfortunes of this Khalid, and nursing a little pity for him, when Shakib entered to offer a written complaint against a few of the more noted instigators of the assailants of his friend. His Excellency puts this in his pocket and withdraws with Shakib into another room. A few minutes after, Shakib was hurrying to the Hotel to confer with his brother Khalid and Mrs. Gotfry.
@@ -3963,9 +3963,9 @@ Now, by good chance, this is the same *kaimakam* who sent Khalid a year ago to p
 “I saw the Order with these very eyes,” said Shakib, almost poking his two forefingers into them. “The *kaimakam* showed it to me.”
 
 ===Chinese===
-巧得很，这位「卡伊马卡姆」，正是一年前不顾沙基布的种种奔走、苦求与其他打点，把哈立德投进牢狱的那一位。可这一回，他却要替他和他的朋友做一件好事了。他正想着这个哈立德所遭的种种不幸、心里对他生出一丝怜悯之时，沙基布进来了——递上一份书面诉状，控告几个带头袭击他朋友的首恶分子。大人把诉状揣进口袋，随沙基布退入另一间房里。几分钟后，沙基布便匆匆赶回旅馆，与他的兄弟哈立德及戈特弗里夫人密议。
+巧得很，这位「凯马卡姆」，正是一年前不顾沙基布的种种奔走、苦求与其他打点，把哈立德投进牢狱的那一位。可这一回，他却要替他和他的朋友做一件好事了。他正想着这个哈立德所遭的种种不幸、心里对他生出一丝怜悯之时，沙基布进来了——递上一份书面诉状，控告几个带头袭击他朋友的首恶分子。大人把诉状揣进口袋，随沙基布退入另一间房里。几分钟后，沙基布便匆匆赶回旅馆，与他的兄弟哈立德及戈特弗里夫人密议。
 
-「我亲眼看见那道命令的，」沙基布说着，几乎要把两个食指戳到自己眼睛里去。「是那位『卡伊马卡姆』亲口拿给我看的。」
+「我亲眼看见那道命令的，」沙基布说着，几乎要把两个食指戳到自己眼睛里去。「是那位『凯马卡姆』亲手拿给我看的。」
 
 ===Original===
 Hence, the secret preparations inside the Hotel and out of it for a second remove, for a final flight. Shakib packs up; Najma is all ready. And Khalid cuts his hair, doffs his jubbah, and appears again in the ordinary attire of civilised mortals. For how else can he get out of Beirut and the telegraph wires throughout Syria are flowing with orders for his arrest? In a hat and frock-coat, therefore (furnished by Shakib), he enters into the carriage with Mrs. Gotfry about two hours after midnight; and, with their whole retinue, make for Riak, and thence by train for Beirut. Here Shakib obtains passports for himself and Najma, and together with Mrs. Gotfry and her dragoman, they board in the afternoon the Austrian Liner for Port-Said; while, in the evening, walking at the side of one of the boatmen, Khalid, passportless, stealthily passes through the port, and rejoins his friends.
@@ -3985,11 +3985,11 @@ Indeed, this legend of the Turkish angels of Fraternity and Equality, pursuing t
 Look at our French-swearing, whiskey-drinking Tataric angels of the *Dustur*! Indeed, we rejoice that our poor little Devil is now beyond the reach of their dripping steel and rickety secondhand gibbets. And yet, not very far; for if the British Government consent or blink, Khalid and many real reactionists whom Cairo harbours, would have to seek an asylum elsewhere. And the third flight might not be as successful as the others. But none such is necessary. On the sands of the Libyan desert, not far from Cairo and within wind of Helwan, they pitch their tents. And Mrs. Gotfry is staying at al-Hayat, which is a stone’s throw from their evening fire. She would have Khalid live there too, but he refuses. He will live with his cousin and Shakib for a while. He is captivated, we are told, by that little cherub of a babe. But this does not prevent him from visiting his friend the Bahaist Priestess every day and dining often with her at the Hotel.
 
 ===Chinese===
-我们记得曾见过一幅石版画，画的是中世纪的一则圣诞传说：一队天军——那些高大、丑陋、面目狰狞的天使——正挥着刀剑与长矛，追赶一群吓破了胆的小魔鬼。这幅画的立意给人留下的印象如此之深，以至于人巴不得让那些无助而可怜的小鬼们升入天堂，却把那些执兵甲、生羽翼的怒灵——他们的追赶者——打发到「那另一个所在」去。如今，当我们翻阅沙基布那一卷又一卷的篇幅——他在其中铺陈哈立德种种的厄运、逼迫与逃亡，而这些我们在前数章已做过提要，虽极简略却颇赅备——我们不禁为其中某种意义上的相似而触动：他的「杜斯图尔（Dustur）」传说，不妨这样说，竟与我们方才所提及的那则中世纪传说颇为相近。两幅画里的魔鬼都那般凄苦可怜；而那些生着翅膀的追逼者，却又肌肉暴突得骇人，且全副武装、凶焰万丈。
+我们记得曾见过一幅石版画，画的是中世纪的一则圣诞传说：一队天军——那些高大、丑陋、面目狰狞的天使——正挥着刀剑与长矛，追赶一群吓破了胆的小魔鬼。这幅画的立意给人留下的印象如此之深，以至于人巴不得让那些无助而可怜的小鬼们升入天堂，却把那些执兵甲、生羽翼的怒灵——他们的追赶者——打发到「那另一个所在」去。如今，当我们翻阅沙基布那一卷又一卷的篇幅——他在其中铺陈哈立德种种的厄运、逼迫与逃亡，而这些我们在前数章已做过提要，虽极简略却颇赅备——我们不禁为其中某种意义上的相似而触动：他的《宪法》（Dustur）传说，不妨这样说，竟与我们方才所提及的那则中世纪传说颇为相近。两幅画里的魔鬼都那般凄苦可怜；而那些生着翅膀的追逼者，却又肌肉暴突得骇人，且全副武装、凶焰万丈。
 
-诚然，这则所谓「博爱」与「平等」的土耳其天使、追逼着所谓「反动派」的土耳其小魔鬼的传说，最是令人发噱。然而我们看不出，雅库特（Yakut）与塞尔柱汗（Seljuk Khan）的子孙——无论其为追赶者抑或被赶者，无论其为杜斯图尔的生翼怒灵，抑或哈米德式的魔鬼——在那条迟早必将追上他们的凶龙面前，将如何自存。那头笨重、行动迟缓、心思迟钝的巨怪——而它从北方来、抑或从西方来，并无多大分别——会一直候着，等到相争的双方力竭之时，然后……但这并非我们的题目。我们但愿这追赶的营生能从四面八方一并止息，而所有党派的所有人，宁可掉头去追赶、去扑灭各自心中那头又大又强的魔鬼。传道者如是说。而这一回，我们亦如是说。因为那些「平等」的怒焰天使——无论在君士坦丁堡、在柏林、在巴黎、在伦敦、抑或在纽约——岂不一朝大权在握，便都坐到自己的双翼之上、露出本来的犄角么？我们早已厌倦了那些不过是犄角、却畸形而错位的翅膀了。
+诚然，这则所谓「博爱」与「平等」的土耳其天使、追逼着所谓「反动派」的土耳其小魔鬼的传说，最是令人发噱。然而我们看不出，雅库特（Yakut）与塞尔柱汗（Seljuk Khan）的子孙——无论其为追赶者抑或被赶者，无论其为《宪法》的生翼怒灵，抑或哈米德式的魔鬼——在那条迟早必将追上他们的凶龙面前，将如何自存。那头笨重、行动迟缓、心思迟钝的巨怪——而它从北方来、抑或从西方来，并无多大分别——会一直候着，等到相争的双方力竭之时，然后……但这并非我们的题目。我们但愿这追赶的营生能从四面八方一并止息，而所有党派的所有人，宁可掉头去追赶、去扑灭各自心中那头又大又强的魔鬼。传道者如是说。而这一回，我们亦如是说。因为那些「平等」的怒焰天使——无论在君士坦丁堡、在柏林、在巴黎、在伦敦、抑或在纽约——岂不一朝大权在握，便都坐到自己的双翼之上、露出本来的犄角么？我们早已厌倦了那些不过是犄角、却畸形而错位的翅膀了。
 
-且看我们那些满口法文脏话、豪饮威士忌的杜斯图尔的鞑靼式天使罢！诚然，我们庆幸我们那可怜的小魔鬼如今已逃出他们那淋漓的刀锋与那些摇摇欲坠的二手绞架所能及之处。然而也并不很远；因为一旦英国政府首肯、抑或睁一只眼闭一只眼，哈立德以及开罗所庇护的许多真正的反动派，便不得不到别处去另觅避难之所。而这第三度的逃亡，未必能像前几回那般顺遂。但这样的逃亡已无必要。在利比亚沙漠的沙地上，离开罗不远、在赫尔万（Helwan）的风声可闻之处，他们扎下了营。而戈特弗里夫人（Mrs. Gotfry）正下榻于海亚特（al-Hayat）——那儿离他们夜炊之火不过一箭之遥。她本要哈立德也住到那里去，可他不肯。他要与他的表妹以及沙基布同住一阵子。据我们所知，他已被那个小天使般的婴孩迷住了心窍。但这并不妨碍他每日去探访他的朋友那位巴哈伊女祭司（Bahaist Priestess），并常常与她在旅邸共进晚餐。
+且看我们那些满口法文脏话、豪饮威士忌的《宪法》的鞑靼式天使罢！诚然，我们庆幸我们那可怜的小魔鬼如今已逃出他们那淋漓的刀锋与那些摇摇欲坠的二手绞架所能及之处。然而也并不很远；因为一旦英国政府首肯、抑或睁一只眼闭一只眼，哈立德以及开罗所庇护的许多真正的反动派，便不得不到别处去另觅避难之所。而这第三度的逃亡，未必能像前几回那般顺遂。但这样的逃亡已无必要。在利比亚沙漠的沙地上，离开罗不远、在赫尔万（Helwan）的风声可闻之处，他们扎下了营。而戈特弗里夫人（Mrs. Gotfry）正下榻于海亚特（al-Hayat）——那儿离他们夜炊之火不过一箭之遥。她本要哈立德也住到那里去，可他不肯。他要与他的表妹以及沙基布同住一阵子。据我们所知，他已被那个小天使般的婴孩迷住了心窍。但这并不妨碍他每日去探访他的朋友那位巴哈伊女祭司（Bahaist Priestess），并常常与她在旅邸共进晚餐。
 
 ===Original===
 She, too, not infrequently comes to the camp. Indeed, finding the solitude agreeable she has a tent pitched near theirs. And as a relief from the noise and bustle of tourists and the fatiguing formalities of Hotel life, she repairs thither for a few days every week.
@@ -4191,4 +4191,4 @@ In Freike which is in Mount Lebanon Syria on the twelfth day of January 1910 Ann
 
 那么，读者，无论结局如何，就此*别过*了。我们结伴同行的这段时光，无论花得值或不值，都不必为此争执。至于我们这一边，我们只把大马士革的塔列布长老（Sheikh Taleb of Damascus）那句道别的话再说一遍：「切莫苛责我们。」倘若我们不曾像别的抄写人那样，用心来取悦于你，那是因为，亲爱的好读者，我们把你看得比我们这点微薄家底所能供上的消遣更高，*愿平安归于你*（Wassalmu aleik）！
 
-于叙利亚黎巴嫩山之弗里凯（Freike），基督纪元一九一〇年一月十二日、回历一三二八年穆哈兰月（Muharram）初一，《哈立德之书》告竣
+于叙利亚黎巴嫩山之弗里凯（Freike），基督纪元 1910 年一月十二日、回历 1328 年穆哈兰月（Muharram）初一，《哈立德之书》告竣

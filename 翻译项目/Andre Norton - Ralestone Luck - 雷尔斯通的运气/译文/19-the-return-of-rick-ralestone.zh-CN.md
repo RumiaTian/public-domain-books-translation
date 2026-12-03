@@ -1,4 +1,4 @@
-## XVII The Return of Rick Ralestone / 第十七章 里克·雷尔斯通的归来
+## XVII The Return of Rick Ralestone / XVII 里克·雷尔斯通的归来
 
 ===Original===
 Val ventured to break the sudden silence which resulted from Creighton’s astonishing statement.
@@ -172,7 +172,7 @@ With the impatience of one who has a good earthshaking shock ready to administer
 “An addition to the family,” puzzled Ricky. “What do you mean?”
 ===Chinese===
 “你出去兜风的工夫，我把祖业老宅保住了。今天下午，我们有过几位客人。”
-“客人？谁？”他刚开口，哥哥一皱眉，把他止住了。
+“客人？谁？”他刚开口，弟弟一皱眉，把他止住了。
 “哦，那事现在先不提，”瓦尔急忙说，“有更要紧的事得商量。今天下午你走之后，我们家添了一口人。”
 “添了一口人？”丽琪一头雾水。“什么意思？”
 
@@ -183,6 +183,6 @@ With the impatience of one who has a good earthshaking shock ready to administer
 With an impish grin Val had never seen on his face before, Jeems clicked his heels in a creditable imitation of a court bow.
 ===Chinese===
 “里克·雷尔斯通回来了，”瓦尔宣布。
-“瓦尔，你还是回床上去吧？”姐姐提议道。
+“瓦尔，你还是回床上去吧？”妹妹提议道。
 “先不忙，”他冲她一咧嘴。“我还没疯，也不说胡话。女士们，先生们，”瓦尔准备把一小时前克雷顿的那番话原样再演一遍，“请允许我介绍——罗德里克·圣让·德罗什·雷尔斯通，失踪的继承人！”
 吉姆斯咧嘴一笑，露出瓦尔从未见过的一副顽皮神情，咔的一声并拢脚跟，学了个挺像样的宫廷礼。

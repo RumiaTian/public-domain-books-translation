@@ -11,7 +11,7 @@ Ricky’s mouth lost its laughing curve and her eyes seemed to narrow. She was, 
 “追你来的。老天爷，你这丫头，”他勃然大怒，“你就没点儿见识么？怎么能这样往沼泽里闯？”
 丽琪嘴边的笑弧不见了，眼睛似乎眯了起来。种种迹象都表明，她是当真恼了。
 “这儿再安全不过。我知道自己在干什么。”
-“是么？那好，等鲁珀特追上来，听他就这个题目发表高见，我一定洗耳恭听。”她弟弟没好气地说。
+“是么？那好，等鲁珀特追上来，听他就这个题目发表高见，我一定洗耳恭听。”她哥哥没好气地说。
 
 ===Original===
 “Val!” She lost something of her defiant attitude. He guessed that for all her boasted independence his sister was slightly afraid of Mr. Rupert Ralestone. “Val, he isn’t coming, too, is he?”
@@ -20,7 +20,7 @@ Ricky’s mouth lost its laughing curve and her eyes seemed to narrow. She was, 
 Val chose to ignore this, being hot, tired, and in no mood for one of those long arguments such as Ricky enjoyed. “By the way, where is Jeems?” He looked about him as if he expected the swamper to materialize out of thin air.
 Ricky sat down on the edge of the platform and dangled her booted feet. “Don’t know. But he’ll be here sooner or later. And I don’t feel like going back through the swamp just yet. The flies are awful. And did you see those dreadful vultures on that dead tree? What a place! But the flowers are wonderful and I saw a real live alligator, even if it was a small one.” She rubbed her scarf across her forehead. “Whew! It seems hotter here than it does at home.”
 ===Chinese===
-“瓦尔！”她那副天不怕地不怕的架势塌了几分。他心里有数：姐姐纵然把自立自强吹上了天，对鲁珀特·雷尔斯通先生却终归有几分怯意。“瓦尔，他不会也跟来吧？”
+“瓦尔！”她那副天不怕地不怕的架势塌了几分。他心里有数：妹妹纵然把自立自强吹上了天，对鲁珀特·雷尔斯通先生却终归有几分怯意。“瓦尔，他不会也跟来吧？”
 “只要他收到了我的口信，就会来。”瓦尔小心地伸了伸那条腿。痉挛正从肌肉里慢慢退去，他觉得剩下的那点疼，忍住不皱眉还是办得到的。“我让小萨姆（Sam Two）回去告诉鲁珀特，他一家子‘私奔’到了哪儿。说实在的，丽琪，这一手可不怎么高明。查丽蒂怎么说的沼泽，你不是没听过。我就见了这么一小块，心里已经直犯嘀咕。”
 “可这一路压根儿没什么呀。”她抗议道，“吉姆斯把怎么走跟我交代得清清楚楚，我不过是照着指示来罢了。”
 瓦尔存心不理这个话茬——他又热又累，实在没心思陪丽琪玩她最热衷的那种没完没了的抬杠。“对了，吉姆斯人呢？”他四下里张望，仿佛指望那位沼泽客能凭空现出身来。
@@ -48,7 +48,7 @@ Not knowing just why he obeyed, Val scrambled up on the tiny platform and scuttl
 ===Chinese===
 “好地方。”他喃喃道，环顾四周的目光里，添了十分钟前断不肯给这片空地的嘉许。
 “是啊，”丽琪应道，“住在这儿一定很快活。”
-瓦尔正要说句什么“没有浴缸”之类的煞风景话，一个声响把两人从倦怠中惊醒。有人正顺小路走来。丽琪的手落在了弟弟肩上。
+瓦尔正要说句什么“没有浴缸”之类的煞风景话，一个声响把两人从倦怠中惊醒。有人正顺小路走来。丽琪的手落在了哥哥肩上。
 “快！上来，绕到屋子后头去。”她催促道。
 瓦尔自己也不明白为什么就这样听了话，手脚并用爬上那座小小的平台，猫着腰蹿到小屋背后。吉姆斯把路径指给了丽琪，又是他请她来的，他们干吗要这样躲他？瓦尔百思不解。可他心头有一丝说不清道不明的不安与疑忌，仿佛他们在紧要关头被人打了个措手不及。
 
@@ -62,7 +62,7 @@ Not knowing just why he obeyed, Val scrambled up on the tiny platform and scuttl
 “就是这儿吧，红毛（Red）？”这句短促的问话，清清楚楚地压过了沼泽与树林间一片生机的低语。
 “可不是。够寒碜的破地方，是吧？这帮家伙没脑子，偏就爱这么个活法。”第二个人话里的轻蔑，还压不过他那尖利刺耳的嗓门。
 “那小子呢？”头一个人问。
-“傻小子一个。还没弄清谁是他朋友呢。”说话人一屁股坐上瓦尔方才才让出来的台阶，满意地哼了一声。丽琪往弟弟身边贴得更紧了。
+“傻小子一个。还没弄清谁是他朋友呢。”说话人一屁股坐上瓦尔方才才让出来的台阶，满意地哼了一声。丽琪往哥哥身边贴得更紧了。
 “那小屋呢？”
 
 ===Original===
@@ -141,7 +141,7 @@ Ricky must get away at once, her brother decided. Stubbornness or no stubbornnes
 “硬角色咱们又不是没会过。”另一个意味深长地答。
 红毛又动了动，仿佛在活动筋骨。
 “一个小子，还是个小不点儿，犯得上让你这般如临大敌？”老大拿话激他。
-丽琪必须立刻脱身，她弟弟拿定了主意。倔也好，不倔也好，这一回她非走不可。至于他自己为什么没有想到亲自走，瓦尔事后始终不明白。也许他骨子里也有一点儿雷尔斯通家爱冒险的火种，但更要紧的，他还是为那句最后的威胁才钉在原地。吉姆斯是什么人、干过什么勾当且不论，他孤身一人，势单力薄。多一个上场的人，他没准儿还求之不得。可丽琪必须走。
+丽琪必须立刻脱身，她哥哥拿定了主意。倔也好，不倔也好，这一回她非走不可。至于他自己为什么没有想到亲自走，瓦尔事后始终不明白。也许他骨子里也有一点儿雷尔斯通家爱冒险的火种，但更要紧的，他还是为那句最后的威胁才钉在原地。吉姆斯是什么人、干过什么勾当且不论，他孤身一人，势单力薄。多一个上场的人，他没准儿还求之不得。可丽琪必须走。
 
 ===Original===
 He said as much in a fierce whisper, only to have her grin recklessly back at him. In pantomime she gestured that he might try to make her. Val decided that he should have known the result of his efforts. Ricky was a Ralestone, too. And short of throwing her off the platform and so unmasking themselves completely, he could not move her against her will.
@@ -165,7 +165,7 @@ Someone was walking along the path among the bushes bordering the back of the cl
 ===Chinese===
 丽琪摇头。“他不是那种人。就算他真装过神弄过鬼，我也不在乎。”
 有人正沿着空地后缘灌木丛间的小径走来。两人虽听不见足音，却能凭枝叶的簌簌声辨出一条人影的行迹。瓦尔脸朝下趴在平台上，伸手去够底下一根木棍。不知怎么，他就是不愿意去想：一旦闹起来，自己两手空空可怎么好。
-“嘿，你好啊。”是红毛，忽然一团和气。那笑容想必正咧满他一张脸，雷尔斯通姐弟几乎能觉出它四下放出的光。
+“嘿，你好啊。”是红毛，忽然一团和气。那笑容想必正咧满他一张脸，雷尔斯通兄妹几乎能觉出它四下放出的光。
 “你在这儿干啥？”这是吉姆斯，问话里满是咄咄逼人的敌意。
 “嗐，老弟，别误会。”这是红毛，还是那团和气，“我知道我那伙计今儿早上是有点儿失了分寸。可那全是闹着玩，懂吧？所以我们才想让你在这儿多待一会儿，等他来了再走，别跟我们玩不辞而别呀。如今老大亲自下来了，咱们正好客客气气谈桩买卖。”
 
@@ -218,7 +218,7 @@ The Boss’ impatience colored his tone. “How much do you want for this inform
 “原来如此。也许我一向用错了法子。”老大不动声色地说，“你是靠干活糊口的，对吧？”
 “是。”
 “那你就懂得钱的价值。你要什么价？来吧，我们绝不还价。”
-老大（the Boss）的不耐烦浸透了语气。“这个消息，你讨什么价？”
+老大的不耐烦浸透了语气。“这个消息，你讨什么价？”
 “不要钱！”
 
 ===Original===
@@ -241,7 +241,7 @@ There was no immediate answer from the swamper, but Ricky touched Val’s arm an
 “Three minutes, swamper!”
 Ricky was gone, free from whatever might develop. Val edged forward and for the first time peered around the corner of the cabin. The two assailants were still only voices, but he could see Jeems. The swamper’s face was bruised and there was a smear of dried blood across one cheek as if he had already been roughly handled. But he stood at ease, facing the cabin. His hands were hanging loosely at his sides and he was seemingly unconcerned by what confronted him. Suddenly his eyes flickered to the bushes at one side. Had Ricky betrayed herself, Val wondered breathlessly.
 ===Chinese===
-这话一出，瓦尔的指头在木棍上攥得紧紧的；丽琪眼看弟弟朝小屋墙角摸去，硬是把一声惊叫咽了回去。他们这出传奇戏，正飞快地染上悲剧的颜色。
+这话一出，瓦尔的指头在木棍上攥得紧紧的；丽琪眼看哥哥朝小屋墙角摸去，硬是把一声惊叫咽了回去。他们这出传奇戏，正飞快地染上悲剧的颜色。
 “所以你最好识相些，快说。”红毛还在给吉姆斯“打气”。
 沼泽客没有立刻答话，丽琪却碰了碰瓦尔的胳膊，朝树丛那边点头——她断定自己该动身了。他求之不得，连忙应承。她轻轻跳到地上，他望着她爬着远去；前头那两个人正一门心思逗弄他们的猎物，谁也没有察觉。
 “三分钟，沼泽客！”
@@ -271,7 +271,7 @@ So he agreed with the listener. Val was to take the Boss on his left. He gathere
 “都对你讲过几遍了。”老大答话，火气眼见压不住了，“进那座宅子的门道是什么？”
 “这个嘛，”吉姆斯抬手揉了揉耳朵，“你往左拐——”
 他这话分明是应答着那个偷听的人。瓦尔要从左首扑向老大。他把双脚收到身下，蓄势要跳，只求这一扑能把来犯者结结实实压在底下。
-“后来呢？”吉姆斯故意迟迟，那人等得火起，催促道。就在这一刻，瓦尔扑了出去。
+“后来呢？”吉姆斯故意迟疑，那人等得火起，催促道。就在这一刻，瓦尔扑了出去。
 
 ===Original===
 But his game leg betrayed him again. Instead of landing cleanly upon the other, he came down draggingly across the Boss’ shoulders. The gun roared and then the attacked man lashed back a vicious blow which split the skin over Val’s cheekbone.

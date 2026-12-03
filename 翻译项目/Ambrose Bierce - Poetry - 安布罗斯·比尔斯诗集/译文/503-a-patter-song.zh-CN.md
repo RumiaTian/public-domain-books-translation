@@ -38,7 +38,7 @@ The high-rolling, sky-rolling, hurtling hallelujah lad of peerless volatility!
 有一位脾气古怪的州长——
 他的名字不叫沃特曼。
 他对官位的热望，比
-任何情人的爱火都炽烈，博鲁克
+任何情人的爱火都炽烈，博拉克
 扬言要助他一臂之力，
 也没能劝阻得了他——
 这个猪脑袋、大头颅、自我膨胀得非同一般的非沃特曼州长。

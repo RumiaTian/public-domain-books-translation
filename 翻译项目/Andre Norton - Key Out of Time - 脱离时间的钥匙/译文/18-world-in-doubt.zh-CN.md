@@ -88,7 +88,7 @@ No more wind and gloom, he stood directly behind the pilot’s web-sling, facing
 
 罗斯闭上眼，在脑海里描出操纵舱的样子。那些并非真正座椅、而是悬在成排按钮和操纵杆前的网吊座；还有其余种种装置，他看过、琢磨过，直到它们像他睡过的下层舱室的钢板舱壁一样熟悉。那段记忆鲜明无比。他觉出福安娜微凉的手指落在额头上——随后离开了。他睁开眼。
 
-风和阴霾都不见了，他正站在驾驶员网吊座的正后方，面前是观景屏和一排排操纵台，就像他从前在那艘弃船里站过无数次的一样。成了！这就是星船的操纵舱。而它是活着的——空气里有低低的嗡鸣，仪表板上光影流转。
+风和阴霾都不见了，他正站在驾驶员网吊座的正后方，面前是视像屏和一排排操纵台，就像他从前在那艘弃船里站过无数次的一样。成了！这就是星船的操纵舱。而它是活着的——空气里有低低的嗡鸣，仪表板上光影流转。
 
 ===Original===
 Ross pulled the cowl of his Foanna cloak up over his head. He had had days to accustom himself to the bulk of the robe, but still its swathings were sometimes a hindrance rather than a help. Slowly he turned. There were no Baldies here, but the well door to the lower levels was open, and from it came small sounds echoing up the communication ladder. The ship was occupied.
@@ -318,7 +318,7 @@ One of the Baldies had slithered down to the floor and another was aiming strang
 
 他已腾身而起，长袍拢在臂弯里，张开如两幅蝠翼。随即他们绞作一团撞在一起，齐齐砸向操纵台。罗斯拼命用袍子罩缠他们，借身体的压力把他们统统摁向台上的按钮和操纵杆。这样一顿乱砸能不能奏效，他说不上。但他明白，自己只有这几秒钟——从时间里硬生生撕出来的几秒——他决意把它们用到极致。
 
-一个秃头人已滑脱到地板上，另一个正朝他挥着不知为何全无吃劲的拳头。可第三个挣出了身，端起一具致瘫筒。罗斯猛地侧转，把手里攥住的那个外星人横拖到身前，恰在对方击发的刹那。那名打手在罗斯手中瘫软沉重下去，可特兰人自己的右臂垂落身侧，上半边胸膛一片麻木，脑袋像挨了一记掠海人的登船斧。罗斯踉跄着仰面栽倒，左手在倒下时顺势扫落操纵台。他躺在舱室地板上，看见指挥官扭曲的脸俯在上方，一具致瘫筒正对着他的小腹。
+一个秃头人已滑脱到地板上，另一个正朝他挥着不知为何全无吃劲的拳头。可第三个挣出了身，端起一具致瘫筒。罗斯猛地侧转，把手里攥住的那个外星人横拖到身前，恰在对方击发的刹那。那名打手在罗斯手中瘫软沉重下去，可特兰人自己的右臂垂落身侧，上半边胸膛一片麻木，脑袋像挨了一记掠海者的登船斧。罗斯踉跄着仰面栽倒，左手在倒下时顺势扫落操纵台。他躺在舱室地板上，看见指挥官扭曲的脸俯在上方，一具致瘫筒正对着他的小腹。
 
 ===Original===
 To breathe was an effort Ross found torture to endure. The red haze in his head filled all the world. Pain﻿—he strove to flee the pain but was held captive in it. And always the pressure on him kept that agony steady.
@@ -350,7 +350,7 @@ But not until the sun reached the canyon hours later and they sat in council, di
 “So I did help﻿—that much.” Ross grinned wryly. What had he proven by his sortie? Nothing much. But he was not sorry he had made it. For the very fact he had done it on his own had eased in part that small ache which was in him now when he looked at Ashe and remembered how it had once been. Ashe might be﻿—always would be﻿—his friend, but the old tight-locking comradeship of the Project was behind them, vanished like the time gate.
 
 ===Chinese===
-可直到几小时后太阳照进峡谷、众人坐下来议事时，罗斯才听全了这段始末。正如他为登上星船定下过自己的计划，阿什、卡拉拉和两只海豚也一直在筹备一场类似的尝试。深藏在那些山峡里的河流为海豚们铺了一条路，他们在河面之下找到了一个入口，可以绕过力障。
+可直到几小时后太阳照进峡谷、众人坐下来议事时，罗斯才听全了这段始末。正如他为登上星船定下过自己的计划，阿什、卡拉拉和两只海豚也一直在筹备一场类似的尝试。深藏在那些山峡里的河流为海豚们铺了一条路，它们在河面之下找到了一个入口，可以绕过力障。
 
 「秃头人太笃信自己在这原始世界的优势，除了那道力场，连岗哨都没设一个。」阿什解释道。「我们放五名泳手潜过去，摸到了船边。然后力场垮了——多亏了你。」
 
@@ -370,7 +370,7 @@ The Rovers at that council nodded vigorously, all save Torgul and Jazia. The Rov
 
 「我们等着，」伊恩瓦尔达说，「等掠海者船上押的那几个解到这儿。按我们的律法，他们死有余辜。」
 
-议事席上的掠海人纷纷用力点头，唯独托尔古尔和贾齐娅例外。那位掠海者女子先开了口。
+议事席上的掠海者纷纷用力点头，唯独托尔古尔和贾齐娅例外。那位掠海者女子先开了口。
 
 「他们身上沉甸甸压着普特卡的诅咒。活在这样一道诅咒下，比干干净净、痛痛快快一死还惨。听着，我忽然悟到：这诅咒最好不只把他们吞噬殆尽，还要由他们随身带走，去腐蚀那些派他们来的人——」
 
@@ -384,7 +384,7 @@ So it was decided.
 ===Chinese===
 福安娜们一齐颔首。「杀戮已经够多了。」伊恩兰说。「不，勇士们，我们这样说，并非畏于正当的处决。但贾齐娅在这件事上说的是实情。放他们走吧。或许他们会随身带走一样东西，让他们的首领们相信：这不是一个能攥在掌心里、像捏碎一只熟透的奎亚（quaya）吮食其籽那样随意捏碎的世界。掠海者们，你们既笃信自己的诅咒，那就让它的果实在群星之外显明于世吧！」
 
-要不要趁这时候说出调包磁带的事，罗斯暗自琢磨。不。他并不真信掠海人的诅咒、或是他们对俘虏的处置，真能打动那些星人的首领。可倘若入侵者回不了基地，他们的失踪同样可能让另一支远征队不敢再犯哈瓦伊卡的天空。且把它交给运气、交给一道诅咒、交给时间。……
+要不要趁这时候说出调包磁带的事，罗斯暗自琢磨。不。他并不真信掠海者的诅咒、或是他们对俘虏的处置，真能打动那些星人的首领。可倘若入侵者回不了基地，他们的失踪同样可能让另一支远征队不敢再犯哈瓦伊卡的天空。且把它交给运气、交给一道诅咒、交给时间。……
 
 事情就此定了。
 

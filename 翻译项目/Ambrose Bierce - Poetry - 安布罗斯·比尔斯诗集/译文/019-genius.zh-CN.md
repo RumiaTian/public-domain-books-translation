@@ -85,4 +85,4 @@ Unsavory words. You must be stout, George Ade.
 自称光明与先导之骄子，他们公然宣称
 用不堪称范的言辞换取油脂——
 拿不堪入耳的文字做交易，换来层层
-压制的牛腰油。你必须发福，乔治·阿德（George Ade）。
+压制的牛腰油。你准是个大胖子，乔治·阿德（George Ade）。

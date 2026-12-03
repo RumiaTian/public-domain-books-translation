@@ -5,4 +5,4 @@ The angel with a flaming sword slept at his post, and Eve slipped back into the 
 
 ===Chinese===
 
-执掌烈焰剑的天使在岗哨上打起瞌睡，夏娃趁机溜回伊甸园。『谢天谢地！我又回到乐园了，』亚当说道。
+执掌烈焰剑的天使在岗哨上打起瞌睡，夏娃趁机溜回伊甸园。“谢天谢地！我又回到乐园了，”亚当说道。

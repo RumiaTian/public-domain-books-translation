@@ -77,7 +77,7 @@ D. B. N.
 
 以我家运，守我洛恩！
 
-## I The Ralestones Come Home / 雷尔斯通一家回家了
+## I The Ralestones Come Home / I 雷尔斯通一家回家了
 
 ===Original===
 
@@ -89,7 +89,7 @@ Her brother Val watched the gas gage on the instrument board of the roadster flu
 
 “从前，有两位勇敢的王子和一位美丽的公主，动身去闯家业——”敞篷车旁那个黑发黑眼的男孩开了腔。
 “王族已经不时兴了。”丽琪·雷尔斯通（Ricky Ralestone）纠正道，语气颇为心不在焉。“你就不能编个像样点的？”她没好气地扯了扯那顶俏皮的小帽，把这片并无过错的碗状白毡正回右眉上方的应有位置。“鲁珀特不过问一句简简单单的话，怎么就要费这么大工夫？”
-她弟弟瓦尔盯着敞篷车仪表盘上的油表，看指针剧烈摆动——加油站的伙计正抖着油管，好让最后几滴油快些流完。五加仑——一块一毛。他凑得出这个数吗？他开始把散落在各个口袋里的一小堆一小堆零钱归拢起来。
+她哥哥瓦尔盯着敞篷车仪表盘上的油表，看指针剧烈摆动——加油站的伙计正抖着油管，好让最后几滴油快些流完。五加仑——一块一毛。他凑得出这个数吗？他开始把散落在各个口袋里的一小堆一小堆零钱归拢起来。
 
 ===Original===
 
@@ -101,7 +101,7 @@ Her brother Val watched the gas gage on the instrument board of the roadster flu
 
 “你说，咱们会喜欢这儿吗？”丽琪含糊地挥了挥手，把一座破破烂烂的热狗摊，连同一段在毒日头持续炙烤下白得晃眼的公路，统统划进了这道手势里。
 “这个嘛，我想海盗居（Pirate's Haven）跟咱们眼下这环境总归略有不同。你那份应有的傲气上哪儿去了？可不是人人都有资格列入‘新贫阶级’的。”瓦尔一本正经地发表高见。
-“排队领面包的贵族。”姐姐哼了一声，那副气派，她自以为颇有范·阿斯特（Van Astor）家老夫人的神韵。
+“排队领面包的贵族。”妹妹哼了一声，那副气派，她自以为颇有范·阿斯特（Van Astor）家老夫人的神韵。
 
 ===Original===
 
@@ -184,7 +184,7 @@ Her brother Val watched the gas gage on the instrument board of the roadster flu
 
 ===Chinese===
 
-“你就没有半点敬意吗？”姐姐诘问。“再说，幽灵只在夜里出没。”
+“你就没有半点敬意吗？”妹妹诘问。“再说，幽灵只在夜里出没。”
 “这倒是个必须调查研究的问题。”瓦尔打断她。“幽灵有工会规章吗？我是说，我可不愿意看见里克老叔祖举着一块‘雷尔斯通家虐待幽灵’的牌子，在宅前车道上踱来踱去，或是闹出诸如此类的名堂。”
 “长厅我们自然要用。”鲁珀特插进来，照例不去理会他们的胡话。“还有那间旧夏日客厅。不过饭厅和舞厅可以封起来。我们就在厨房开饭，再一人一间卧室——”
 “我猜总有几间浴室，或者至少一间吧。”他弟弟插嘴道。“因为每逢我把脸弄脏，我可不乐意一路冲到河汊里，去痛痛快快扑腾一个凉水澡。”
@@ -285,7 +285,7 @@ A leather-covered lounge was directly before this, flanked by two square chairs.
 
 ===Chinese===
 
-雷尔斯通三姐弟一同穿过露台，来到正门前。门上还留着当年印第安战斧劈下的浅浅疤痕。鲁珀特却俯下身，把一把极新式的钥匙插进一把极新式的锁里。咔哒一响，门便应着他的推力向内荡开。
+雷尔斯通三兄妹一同穿过露台，来到正门前。门上还留着当年印第安战斧劈下的浅浅疤痕。鲁珀特却俯下身，把一把极新式的钥匙插进一把极新式的锁里。咔哒一响，门便应着他的推力向内荡开。
 “长厅！”他们略显迟疑地挤作一小堆，站在一间铺石长厅的尽头。厅堂中段，一道木梯通往二楼；与楼梯遥遥相对的，是一座大壁炉，黑黢黢、光秃秃，威风凛凛地大张着口。
 壁炉正前方摆着一张皮面长榻，两侧各陪衬着一把方背椅。楼梯旁立着一只橡木嫁妆箱。除却两张兽皮地毯，这便是全部的家当。
 
@@ -397,7 +397,7 @@ Her brothers answered her together:
 ===Chinese===
 
 “等等，这儿墙上嵌着一块饰板。看！”她的手指抚过一方罩着玻璃的铭牌。
-“要么是宾客须知，要么是张平面图，标着怎样最快走到饭厅。”她弟弟猜道。
+“要么是宾客须知，要么是张平面图，标着怎样最快走到饭厅。”她哥哥猜道。
 “都不是。”她缓缓地朗读道：
 
 > “‘此室曾由安德鲁·杰克逊将军占用，
@@ -470,7 +470,7 @@ The damp, unpleasant scent of mold and wet grew stronger as they descended, and 
 “手电还在你手里吧？干脆下到底下去，把灯打开。”
 他们穿过长厅，经过另一间大家具都蜷在防尘罩下的大屋，再走进一条两侧排满柜橱的小过道。过道尽头是一处黑洞洞、洞穴也似的所在，瓦尔走过去时，手背结结实实刮上了桌面，疼得钻心。随后鲁珀特找到了通往地窖的门，两人一路向下、再向下，走进墨一样的黑暗，手电那一线光投进去，几乎留不下痕迹。
 越往下走，潮气与霉湿的难闻气味越浓，他们的指尖一路擦过黏滑的墙壁。
-“嚯！这底下可不太舒坦。”瓦尔特提出抗议，鲁珀特已把手电光掷向最近的墙面。他如释重负地咕哝一声，上前拉开了小黑闸箱的门。“这就成了。”他一边扳上开关一边说。“再回上头去，吃点晚饭吧。”
+“嚯！这底下可不太舒坦。”瓦尔提出抗议，鲁珀特已把手电光掷向最近的墙面。他如释重负地咕哝一声，上前拉开了小黑闸箱的门。“这就成了。”他一边扳上开关一边说。“再回上头去，吃点晚饭吧。”
 
 ===Original===
 
@@ -540,7 +540,7 @@ In the center of the neat kitchen, spitting angrily at the wet, stood a ruffled 
 “看！”丽琪颤声笑着，松开了瓦尔的胳膊。
 整洁的厨房正中央，站着一只毛被淋得炸起、块头超乎寻常的黑公猫，正气冲冲地朝着身上的湿毛嘶嘶哈气。
 
-## II The Luck of the Lords of Lorne / 洛恩领主们的家运
+## II The Luck of the Lords of Lorne / II 洛恩领主们的家运
 
 ===Original===
 “Nice of you to drop in, old man,” commented Rupert dryly as he shut the door. “But didn’t anyone ever mention to you that gentlemen wipe their feet before entering strange houses?” He surveyed a line of wet paw prints across the brick floor.
@@ -566,7 +566,7 @@ Half an hour later, fed and well content (even Satan, as the Ralestones had name
 “眼下嘛，”鲁珀特又伸手去翻碗柜，“先填肚子要紧。”
 半小时后，三人都吃饱喝足、心满意足（连撒旦——雷尔斯通家兄妹因这位来客的脾性而给它起的名字——也屈尊领受了几块煎得较透的培根），围坐在桌边瞪着那一堆盘子。众所周知，盘子是*不会*乖乖从桌上跳进皂水盆里，自己哗啦哗啦涮上几圈，再蹦出来麻利地把身子擦干的。可它们要是肯这么干，该有多好，瓦尔想。
 “这些盘子——”丽琪有气无力地起了个头。
-“总得有人洗。这我们心里有数。培根的油一凝，瞧着有多恶心。”她的弟弟愁眉苦脸却又不失兴味地端详着面前那只大盘。
+“总得有人洗。这我们心里有数。培根的油一凝，瞧着有多恶心。”她的哥哥愁眉苦脸却又不失兴味地端详着面前那只大盘。
 
 ===Original===
 “And the question before the house is, I presume, who’s going to wash them?” Rupert grinned. “This seems to be as good a time as any to put some sort of a working plan in force. There is a certain amount of so-called housework which has to be done. And there are three of us to do it. It’s up to us to apportion it fairly. Shall we say, let everyone care for his or her own room﻿—”
@@ -744,7 +744,7 @@ Ricky was studying the gray stone.
 “How,” Val grinned at his brother, “did Richard explain the little matter of the ghost which is supposed to walk at night?”
 “I don’t know. But when the Civil War broke out, Richard’s son Miles was the master of Pirate’s Haven. The once-great fortune of the family had shrunk. Business losses in the city, floods, a disaster at sea, had emptied the family purse﻿—”
 ===Chinese===
-“里克当时正站在门边，”鲁珀特接着讲。“待法莱斯奔到他弟弟身边，他踉踉跄跄地笑了一声，半举起剑，行了个剑客礼。随后他便没了踪影。可地上躺着两把剑。而那只壁龛，空了。
+“里克当时正站在门边，”鲁珀特接着讲。“待法莱斯奔到他哥哥身边，他踉踉跄跄地笑了一声，半举起剑，行了个剑客礼。随后他便没了踪影。可地上躺着两把剑。而那只壁龛，空了。
 “里克·雷尔斯通双手沾着兄弟的血，逃进夜里的风雨时，带走了他家族的家运。
 “理查德缠绵病榻将近一年之后康复了。他的美国美人，他终究没有娶到。不过1819年他续娶了一位夫人——一位因新奥尔良战役而守寡的年轻克里奥尔贵妇。至于里克，从此音信全无，尽管兄长勤勤恳恳寻了他三十多年。”
 “那么，”瓦尔冲哥哥龇牙一笑，“那位据说夜里在厅里游荡的鬼魂，理查德是怎么向人交代的？”
@@ -785,7 +785,7 @@ Rupert tapped out his pipe against one of the fire irons. “It’s nothing but 
 ===Chinese===
 “才不是呢！”丽琪激烈地反驳他。“不管怎么说，我们已经开了个好头。我们回来了。”
 “要是里克当年真把家运带走了，我看我们压根儿没什么机会再找回来。”瓦尔评论道。
-“它从前离开过我们一回，后来不是又回来了嘛。”姐姐提醒他。“我想这一回它也会回来的。至少，我要这么盼着。”
+“它从前离开过我们一回，后来不是又回来了嘛。”妹妹提醒他。“我想这一回它也会回来的。至少，我要这么盼着。”
 “就算撇开那迷信不谈，这东西本身也极值得寻回。历代家主与继承人的名字全都镌在剑身上，打罗德里克爵士一路往下。七百年的家史，就这么刻在钢上。”鲁珀特伸了个懒腰，又瞥一眼腕表。“十点差十分了，今天真是漫长的一天。谁去睡觉？”
 “我去，算一个。”瓦尔把双脚从沙发上放下来，惊动了撒旦，它懒洋洋睁开一只黄眼睛。
 
@@ -812,7 +812,7 @@ It was a fine one. Wisps of mist from the bayou still hung about the lower garde
 
 ===Chinese===
 瓦尔梦见自己被困在一处地下石穴里，被锁链拴在地上。一只看不见的怪物正顺着他僵卧的身体往上爬，他能感觉到它喷在自己脸颊上的热气。他拼尽全力挣断束缚，挥出双臂，想击退那个折磨他的家伙。
-清晨的阳光暖暖地铺在枕头上，晃得他直眨眼。撒旦站在他胸口，前爪揉弄着被子，喉咙里轻轻打着呼噜。一夹着雨后清气的微风，从敞开的窗口吹了进来。
+清晨的阳光暖暖地铺在枕头上，晃得他直眨眼。撒旦站在他胸口，前爪揉弄着被子，喉咙里轻轻打着呼噜。一阵夹着雨后清气的微风，从敞开的窗口吹了进来。
 唤醒了睡觉的人，撒旦便擅离职守，半个身子探出窗外，一心盯住下面树篱里几只鸟儿的持家营生。过了一会儿，瓦尔用胳膊肘把它挤开，自己探头去看这个清晨。
 这是个好天。河汊上升起的缕缕薄雾还萦绕在低处的园子里，砖铺的小径却已被太阳晒干。一只蜜蜂晕头转向地擦过瓦尔的鼻子，他这才想到，该把外头那扇百叶窗似的纱窗关上了。
 
@@ -855,7 +855,7 @@ But as Val stood speeding the departure of the uninvited guest, another canoe pu
 
 ===Chinese===
 “俺在这儿，跟你们一样有俺的份儿。”那男孩气冲冲地回了一句。说完他一转身，钻进谷地尽头的一条小径，没了踪影。
-这一下瓦尔被勾起了劲头，紧追出去，一直赶到河汊的堤岸。那个目标已经划到河中央，一杆独木舟桨使得又稳又快。瓦尔脱口朝他喊了一声，他却头也不回。一支步枪横在他膝上，那条单薄的小舟底里还搁着几只生锈的捕兽夹。瓦尔这才记起来，海盗居正坐落在大片麝鼠沼泽的边上，占沼而居的卡真人和美国垦户，至今还操着祖辈传下来的皮毛营生。
+这一下瓦尔被勾起了劲头，紧追出去，一直赶到河汊的堤岸。那个目标已经划到河中央，一杆独木舟桨使得又稳又快。瓦尔脱口朝他喊了一声，他却头也不回。一支步枪横在他膝上，那条单薄的小舟底里还搁着几只生锈的捕兽夹。瓦尔这才记起来，海盗居正坐落在大片麝鼠沼泽的边上，占沼而居的卡津人和美国垦户，至今还操着祖辈传下来的皮毛营生。
 瓦尔正站在那儿目送这位不请自来的客人远去，又一条独木舟从河汊对岸撑了出来，一路摇过水面，朝供庄园使用的粗木小码头划来。一个身强力壮的黑人上了岸，一张圆圆的棕脸朝瓦尔咧开直笑。
 
 ===Original===
@@ -913,7 +913,7 @@ Ricky was at the stove gingerly shifting a coffeepot as her brother stepped into
 ===Chinese===
 瓦尔走进厨房时，丽琪正小心翼翼地在炉子上挪一只咖啡壶。“哼，”见他进来，她没好气地开了腔，“你可算舍得露面了。我喊你喊得嗓子都喊劈了，鲁珀特都嚷嚷着要雇人把河汊捞一遍还是怎么的。你到底跑哪儿去了？”
 “正跟咱们的街坊认识认识呢。丽琪，”他请她注意门外那张堆满笑的脸，“这位是萨姆，往后替咱们照管田庄。他媳妇还是雷尔斯通家宅里旧人的后代。”
-“是这话，先生。咱们都是雷尔斯通家的人哪，丽琪小姐。俺家露西叫俺过河来瞧瞧，这宅子上下有啥要拾掇的。昨天你们还没到的时候，她先来过一趟，掸尘啦擦抹啦，都照应了一气——”
+“是这话，先生。咱们都是雷尔斯通家的人哪，理查达小姐。俺家露西叫俺过河来瞧瞧，这宅子上下有啥要拾掇的。昨天你们还没到的时候，她先来过一趟，掸尘啦擦抹啦，都照应了一气——”
 “怪不得处处都那么干净！她可真热心——”
 
 ===Original===
@@ -923,10 +923,10 @@ Ricky was at the stove gingerly shifting a coffeepot as her brother stepped into
 “Zat so?” Sam’s eyes went round. “Den Ah bettah be a-gittin’ out an’ see ’bout it. ’Scuse me, suh. ’Scuse me, Miss ’Chanda.” With a jerk of his head he left them. Val turned to Ricky.
 
 ===Chinese===
-“你们是雷尔斯通家的人，丽琪小姐。露西说了，雷尔斯通家的人回来，一进这宅子，就得是现现成成、样样妥帖的。”他一脸与有荣焉地朝他们笑。“露西把家里几个孩子安顿妥当，立马就过来。俺先来一步，好问问雷尔斯通先生，河边那几块田打算怎么个弄法——”
+“你们是雷尔斯通家的人，理查达小姐。露西说了，雷尔斯通家的人回来，一进这宅子，就得是现现成成、样样妥帖的。”他一脸与有荣焉地朝他们笑。“露西把家里几个孩子安顿妥当，立马就过来。俺先来一步，好问问雷尔斯通先生，河边那几块田打算怎么个弄法——”
 “鲁珀特呢？”瓦尔插进来问。
 “出去看车子去了。昨晚那场风暴把马车房的门给毁了——”
-“是吗？”萨姆的眼睛瞪圆了。“那俺得赶紧出去瞧瞧。失陪了，先生。失陪了，丽琪小姐。”他脑袋一摆，撂下他们走了。瓦尔转向丽琪。
+“是吗？”萨姆的眼睛瞪圆了。“那俺得赶紧出去瞧瞧。失陪了，先生。失陪了，理查达小姐。”他脑袋一摆，撂下他们走了。瓦尔转向丽琪。
 
 ===Original===
 “We seem to have fallen into good hands.”
@@ -984,7 +984,7 @@ Ricky was at the stove gingerly shifting a coffeepot as her brother stepped into
 
 ===Chinese===
 “看着是个好伙计。”
-“勒弗勒说他是数一数二的好手。有那么一点志气，也真下力气要把农场经营出个样子——这一带能这样的可没几个。都说他媳妇是个了不得的人物。拉斐尔（Rafael）家住着这宅子的时候，她就是这儿的厨娘兼管家。勒弗勒到现在还念叨他当年在这儿吃过的那两顿饭呢。萨姆跟我说，她正打算把咱们接手管起来。”
+“勒弗勒说他是数一数二的好手。有那么一点志气，也真下力气要把农场经营出个样子——这一带能这样的可没几个。都说他媳妇是个了不得的人物。拉斐尔家（the Rafaels）住着这宅子的时候，她就是这儿的厨娘兼管家。勒弗勒到现在还念叨他当年在这儿吃过的那两顿饭呢。萨姆跟我说，她正打算把咱们接手管起来。”
 “可我们雇不起——”丽琪开了腔。
 “我看出来了，这压根儿不是钱不钱的事。那位女士的性子可是说一不二。所以呢，丽琪，”他笑起来，“你们俩谁高谁低，就自己去争个明白吧。不过，露西兴许能给咱们寻个洗衣妇来。”
 ===Original===
@@ -1093,7 +1093,7 @@ Val nodded. Those bulging briefcases had apparently contained the dearest of his
 “嚯！”瓦尔感叹了一声。
 “可不是，我也是这个感觉。我就干脆问他在干什么，他却扯了句什么蓝胡子密室的浑话来打岔。反正他是打定主意要守住他那老秘密了——我还瞧见他偷偷把那把钥匙拴上了钥匙圈呢，他只当没人在看。”
 “这宅子可真不是个静养的好地方。”她哥哥一边动手刮摞碗碟，一边发表议论，“先是一位无名氏留下手帕当名片，接着鲁珀特又跟我们玩起了傅满洲。更别提还有那个浑身是刺、拒人千里的乡下小子，在本没有他什么事儿的园子里到处乱撞，偏偏叫我撞了个正着。”
-“那他到底长什么样？”姐姐一边往洗碗水里大手大脚地撒皂片，一边问。
+“那他到底长什么样？”妹妹一边往洗碗水里大手大脚地撒皂片，一边问。
 
 ===Original===
 “Oh, thin, and awfully brown. But not bad looking if it weren’t for his mouth and that scowl of his. And he very distinctly doesn’t like us. About my build, but quicker on his feet, tough looking. I wouldn’t care to try to stop him doing anything he wanted to do.”
@@ -1113,9 +1113,9 @@ He paused on the landing to pull back the tapestry curtain and open the windows 
 With an idea of escaping Ricky by joining his brother, Val hurried downstairs and headed kitchenward. But his sister was there before him looking over a collection of knives of various lengths.
 
 ===Chinese===
-接着他们上楼干活，瓦尔在姐姐极为严苛的调教之下，上了铺床这门手艺的头一课。照那规矩，床角必须方方正正，褶子要是不抚平，天就要塌下来似的。这项操练顺理成章地引出了下一桩——把随身行李里剩下的东西解开、归置好。等瓦尔拿丽琪三块抹布中的一块，倒退着下楼、边下边擦净身后的每一级台阶时，已经十点开外了。
+接着他们上楼干活，瓦尔在妹妹极为严苛的调教之下，上了铺床这门手艺的头一课。照那规矩，床角必须方方正正，褶子要是不抚平，天就要塌下来似的。这项操练顺理成章地引出了下一桩——把随身行李里剩下的东西解开、归置好。等瓦尔拿丽琪三块抹布中的一块，倒退着下楼、边下边擦净身后的每一级台阶时，已经十点开外了。
 他在楼梯平台上停了停，拉开绣帷，推开凹室座位上方的那几扇窗，放进清晨的新鲜空气，驱一驱长厅里的湿冷。他跪在那儿，望着鲁珀特从宅子那头绕过来。鲁珀特脱了外套，袖子几乎挽到肩头，脸颊上横着一道黑印，一道大口子差点把衬衫领子整个扯下来。他看上去又热又烦躁又疲惫，与其说像位祖祖辈辈素来“骑在马背上种地”的乡绅庄园主，不如说更像个打短工的。可他的步子里，却有一种前一天还缺着的轻快劲儿。
-瓦尔想躲开姐姐、到哥哥那儿搭把手，便匆匆下楼直奔厨房。不想姐姐又抢在他前头到了，正对着长短不一的一堆刀子挑挑拣拣。
+瓦尔想躲开妹妹、到大哥那儿搭把手，便匆匆下楼直奔厨房。不想妹妹又抢在他前头到了，正对着长短不一的一堆刀子挑挑拣拣。
 
 ===Original===
 “Preparing for a little murder or two?” Val asked casually.
@@ -1127,7 +1127,7 @@ She jumped and dropped a paring knife.
 “这是准备谋杀个把人吗？”瓦尔随口问道。
 她吓了一跳，削皮刀脱了手。
 “瓦尔，别这么吓人！你穿着网球鞋走来走去，好歹吹个口哨什么的。你一动我一点儿也听不见。我在找样剪花的东西。家里除了我那把剪刀，好像再没别的了，我才不拿它来干这个。”
-“用这个吧，丽琪小姐。”一只胖胖的黑手朝削皮刀那边比了比。
+“用这个吧，理查达小姐。”一只胖胖的黑手朝削皮刀那边比了比。
 
 ===Original===
 Just within the kitchen door stood a wide, a very wide, Negro woman. Her neat print dress was stiff with starch from a recent washing, and round gold hoops swung proudly from her ears. Her black hair, straightened by main force of arm, had been set again in stiff, corrugated waves of extreme fashion, but her broad placid face was both kind and serene.
@@ -1137,9 +1137,9 @@ Thus sternly admonished, Letty-Lou ducked her head shyly and murmured something 
 
 ===Chinese===
 厨房门里站着一位胖大、胖大得出奇的黑人妇人。她那身熨帖的印花布裙刚洗浆过，浆得硬挺挺的，两只耳朵上金圈环神气地晃来晃去。她的黑头发是靠着胳膊上的狠劲儿拉直的，又烫出一垄垄硬挺的波浪，时髦到了极点；可那张宽宽的、安详的脸盘，又和善，又平静。
-“俺是露西。”她自报家门，那份自在劲儿就别提了。“这个呢，”她一条胳膊伸到身后，拽出来一个姑娘——肤色起码浅了十成，身板薄了三十五成——“是俺妹子独一个的闺女，莱蒂-卢（Letty-Lou）。规矩点儿，莱蒂。你是想让丽琪小姐当你是沼泽里出来的、什么都不懂的傻丫头吗？”
+“俺是露西。”她自报家门，那份自在劲儿就别提了。“这个呢，”她一条胳膊伸到身后，拽出来一个姑娘——肤色起码浅了十成，身板薄了三十五成——“是俺妹子独一个的闺女，莱蒂-卢（Letty-Lou）。规矩点儿，莱蒂。你是想让理查达小姐当你是沼泽里出来的、什么都不懂的傻丫头吗？”
 被这么狠狠训了一通，莱蒂-卢羞答答地低下头，细声细气、有气无力地咕哝了一句什么。
-“莱蒂-卢，”她姨妈宣布道，“是来伺候你们一家的，丽琪小姐。伺候太太小姐们的活计，俺教得她足足的。擦啊洗啊这一套她拿手，都是俺一手调教出来的。”
+“莱蒂-卢，”她姨妈宣布道，“是来伺候你们一家的，理查达小姐。伺候太太小姐们的活计，俺教得她足足的。擦啊洗啊这一套她拿手，都是俺一手调教出来的。”
 
 ===Original===
 Letty-Lou looked at the floor and twisted her thin hands behind her back.
@@ -1150,7 +1150,7 @@ Letty-Lou looked at the floor and twisted her thin hands behind her back.
 ===Chinese===
 莱蒂-卢眼睛盯着地板，一双瘦手在背后绞来绞去。
 “可是，”丽琪不同意，“我们不打算雇人伺候，露西。”
-“这您就放心吧，丽琪小姐。您接的可不是个什么都不懂的外行。莱蒂-卢她懂活儿，做饭做得可不含糊。”
+“这您就放心吧，理查达小姐。您接的可不是个什么都不懂的外行。莱蒂-卢她懂活儿，做饭做得可不含糊。”
 “我们不能收下她。”瓦尔帮腔道，“露西，你一定得明白，我们没多少钱，付不起——”
 
 ===Original===
@@ -1159,9 +1159,9 @@ Letty-Lou looked at the floor and twisted her thin hands behind her back.
 “Miss ’Chanda, we’s Ralestone folks. Mah gran’ pappy Bob was own man to Massa Miles Ralestone. He fit in de wah longside o’ Massa Miles. An’ wen de wah was done finish’d, dem two com’ home to-gethah. Den Massa Miles, he call mah gran’pappy in an’ say, ‘Bob, yo’all is free an’ I’se a ruinated man. Heah is fiv’ dollahs gol’ money an’ yo’ kin hav’ youah hoss.’ An’ Bob, he say, ‘Cap’n Miles, dese heah Yankees done said I’se free but dey ain’t done said dat I ain’t a Ralestone man. W’at time does yo’all wan’ breakfas’ in de mornin’?’ An’ wen Massa Miles wen’ no’th to mak’ his fo’tune, he told Bob, ‘Bob, I’se leavin’ dis heah hous’ in youah keer.’ An’, Miss ’Chanda, we done look aftah Pirate’s Haven evah since, mah gran’pappy, mah pappy, Sam an’ me.”
 
 ===Chinese===
-“工钱！”露西愤愤地哼了一声，登时把他贬回了原形——一个无足轻重的小人物。“咱们说的可不是挣工钱的活计，雷尔斯通先生。莱蒂-卢不挣工钱，管她几顿饭吃食就是了。当然啦，丽琪小姐要是高兴，时不时赏她几件旧衣裳，她只管收下。莱蒂-卢也不是非得出去挣工钱，她爹的日子过得不赖。可丽琪小姐总不能就凭那双小手，一个人照管这么大座宅子吧？咱们是雷尔斯通家的人。莱蒂-卢，围裙系上，干活去。”
+“工钱！”露西愤愤地哼了一声，登时把他贬回了原形——一个无足轻重的小人物。“咱们说的可不是挣工钱的活计，雷尔斯通先生。莱蒂-卢不挣工钱，管她几顿饭吃食就是了。当然啦，理查达小姐要是高兴，时不时赏她几件旧衣裳，她只管收下。莱蒂-卢也不是非得出去挣工钱，她爹的日子过得不赖。可理查达小姐总不能就凭那双小手，一个人照管这么大座宅子吧？咱们是雷尔斯通家的人。莱蒂-卢，围裙系上，干活去。”
 “可我们不能就这么收下她。”丽琪做了最后一回抗议。
-“丽琪小姐，咱们是雷尔斯通家的人。俺爷爷鲍勃（Bob），当年就是迈尔斯·雷尔斯通老爷跟前贴身的自家人，跟着迈尔斯老爷一同当兵打仗。仗打完了，爷儿俩结伴回的家。后来迈尔斯老爷把俺爷爷叫进屋去，说：‘鲍勃，你们如今都自由了，我也成了个破了产的人。这儿是五块金币，你那匹马也归你了。’鲍勃就说：‘迈尔斯上尉，这帮北佬是说了俺自由了，可他们没说俺就不是雷尔斯通家的人了。明儿早上您几时用早饭？’后来迈尔斯老爷北上谋前程，临走吩咐鲍勃：‘鲍勃，这座宅子就托付给你照看了。’丽琪小姐，打那时起，俺们——俺爷爷、俺爹、萨姆和俺——就一直照看着海盗居，一天也没断过。”
+“理查达小姐，咱们是雷尔斯通家的人。俺爷爷鲍勃（Bob），当年就是迈尔斯·雷尔斯通老爷跟前贴身的自家人，跟着迈尔斯老爷一同当兵打仗。仗打完了，爷儿俩结伴回的家。后来迈尔斯老爷把俺爷爷叫进屋去，说：‘鲍勃，你们如今都自由了，我也成了个破了产的人。这儿是五块金币，你那匹马也归你了。’鲍勃就说：‘迈尔斯上尉，这帮北佬是说了俺自由了，可他们没说俺就不是雷尔斯通家的人了。明儿早上您几时用早饭？’后来迈尔斯老爷北上谋前程，临走吩咐鲍勃：‘鲍勃，这座宅子就托付给你照看了。’理查达小姐，打那时起，俺们——俺爷爷、俺爹、萨姆和俺——就一直照看着海盗居，一天也没断过。”
 
 ===Original===
 Ricky held out her hand. “I’m sorry, Lucy. You see, we don’t understand very well, we’ve been away so long.”
@@ -1170,7 +1170,7 @@ Letty-Lou stayed.
 
 ===Chinese===
 丽琪伸出手去。“对不起，露西。你知道，我们离开得太久，好多事都不懂了。”
-露西碰了碰丽琪的手，随后不顾那一身分量，屈膝行了个礼。“不打紧的，丽琪小姐，你们是自家人哪。”
+露西碰了碰丽琪的手，随后不顾那一身分量，屈膝行了个礼。“不打紧的，理查达小姐，你们是自家人哪。”
 莱蒂-卢留了下来。
 
 ## IV Pistols for Two﻿—Coffee for One / IV 两支手枪——一杯咖啡
@@ -1182,7 +1182,7 @@ But at last they won free from that place of cold and dank odors. Passing throug
 
 ===Chinese===
 瓦尔撑着敞篷车的座椅靠背，竭力把车稳在一条道上——那哪里算得上路，顶多是一条车辙道。自打他和丽琪离开海盗居，已经有两回险些陷进泥塘——泥浆从路面薄薄的碎石壳底下翻涌了上来。
-南边卧着古老的柏树沼泽，一片片幽暗的沟谷，朽木横陈，藤蔓蔓生。这片气味不堪的无主荒地探出一股岔尖，紧贴着大路延伸。朝里头望去，瓦尔想，人简直可以相信早期法国探险者传下的那些传说——据说在密西西比河口的沼泽荒滩上，出没着顶天立地的巨怪。要是瞧见一头雷龙支起二十来英尺的长脖子，羞答答地探头下来瞅他，他也不会有半分惊讶。这正是一头脑有自尊的雷龙乐于前来打滚的地方。
+南边卧着古老的柏树沼泽，一片片幽暗的沟谷，朽木横陈，藤蔓蔓生。这片气味不堪的无主荒地探出一股岔尖，紧贴着大路延伸。朝里头望去，瓦尔想，人简直可以相信早期法国探险者传下的那些传说——据说在密西西比河口的沼泽荒滩上，出没着顶天立地的巨怪。要是瞧见一头雷龙支起二十来英尺的长脖子，羞答答地探头下来瞅他，他也不会有半分惊讶。这正是一头有自尊的雷龙乐于前来打滚的地方。
 好在他们终于挣脱了那片寒凉腥湿之地。穿过沙尔梅特，他们上了干道，往后就简单了。圣伯纳德公路接进圣克劳德大道，大道又缓缓汇入北朗帕特街——老法国城的边界街之一。
 
 ===Original===
@@ -1215,9 +1215,9 @@ A long, narrow ell ran back from the main part of the house to form one side of 
 “But this is good of you!” René LeFleur beamed on them impartially. He was a small, plumpish, round-faced man in his early forties, who spoke in perpetual italics. His eyebrows, arched over-generously by Nature, gave him a look of never-ending astonishment at the world and all its works. But his genial smile was kindness itself. Unaccustomed as Val was to sudden enthusiasms, he found himself liking René LeFleur almost before his hand gripped Val’s.
 
 ===Chinese===
-一扇小小的木门在他们面前敞开，手工打制的铁铰链加固着门板，门内便是一座石板铺地的院落。院子正中一株大树荫蔽着树脚的花圃，把影子投上通往楼上的头几级台阶。雷尔斯通姐弟毫不客气地四下张望。这是他们亲眼见到的第一座法国区宅子——虽说凭他们的姓氏，原可以登门好几处门户森严的克里奥尔深宅。勒弗勒的宅子沿袭着老城通行的格局：临街的底层只用作铺面或货栈。早年间，每个店主都住在自家买卖的上头，三楼四楼则租给从种植园进城赶时髦季的贵族们。
-一条狭长的厢房从主楼往后延展，围出院子的一边。厢房底层是昔日的奴隶住房和厨房，二楼隔成一间间卧室，从前住着宅里的年轻子弟，好让他们随意进出，不打搅家中那些持重端庄的长辈。如今这些小房间就用作勒弗勒先生的办公室。每间屋都开门通向沿厢房延伸的露台，站在露台上可以俯瞰院子。姐弟俩向律师那位肤色黝黑、懒洋洋的年轻职员通报了姓名，律师便在这露台上伸出双手迎了上来。
-“哎呀，二位真是客气！”勒内·勒弗勒对姐弟俩不分彼此地笑逐颜开。他是个矮小丰润的圆脸先生，四十出头年纪，说起话来仿佛字字都用斜体。造化给他安的眉毛弧度未免过于慷慨，害得他看上去对这个世界和世间万事永远惊诧不已。但他那副和蔼的笑容，本身就是热心的化身。瓦尔素来不习惯这种劈头盖脸的热乎劲儿，却发觉不等对方的手握上自己的手，自己已经喜欢上勒内·勒弗勒了。
+一扇小小的木门在他们面前敞开，手工打制的铁铰链加固着门板，门内便是一座石板铺地的院落。院子正中一株大树荫蔽着树脚的花圃，把影子投上通往楼上的头几级台阶。雷尔斯通兄妹毫不客气地四下张望。这是他们亲眼见到的第一座法国区宅子——虽说凭他们的姓氏，原可以登门好几处门户森严的克里奥尔深宅。勒弗勒的宅子沿袭着老城通行的格局：临街的底层只用作铺面或货栈。早年间，每个店主都住在自家买卖的上头，三楼四楼则租给从种植园进城赶时髦季的贵族们。
+一条狭长的厢房从主楼往后延展，围出院子的一边。厢房底层是昔日的奴隶住房和厨房，二楼隔成一间间卧室，从前住着宅里的年轻子弟，好让他们随意进出，不打搅家中那些持重端庄的长辈。如今这些小房间就用作勒弗勒先生的办公室。每间屋都开门通向沿厢房延伸的露台，站在露台上可以俯瞰院子。兄妹俩向律师那位肤色黝黑、懒洋洋的年轻职员通报了姓名，律师便在这露台上伸出双手迎了上来。
+“哎呀，二位真是客气！”勒内·勒弗勒对兄妹俩不分彼此地笑逐颜开。他是个矮小丰润的圆脸先生，四十出头年纪，说起话来仿佛字字都用斜体。造化给他安的眉毛弧度未免过于慷慨，害得他看上去对这个世界和世间万事永远惊诧不已。但他那副和蔼的笑容，本身就是热心的化身。瓦尔素来不习惯这种劈头盖脸的热乎劲儿，却发觉不等对方的手握上自己的手，自己已经喜欢上勒内·勒弗勒了。
 
 ===Original===
 “Miss Ralestone, it is a pleasure, a very great pleasure, to see you here! And this,” he turned to Val, “this must be that brother Valerius both you and Mr. Ralestone spoke so much of during our meeting in New York. You have safely recovered from that most unfortunate accident, Mr. Ralestone? But of course, your presence here is my answer. And how do you like Louisiana, Miss Ralestone?” His eyes behind his gold-rimmed eyeglasses sparkled as he tilted his head a fraction toward Ricky as if to hear the clearer.
@@ -1227,7 +1227,7 @@ A long, narrow ell ran back from the main part of the house to form one side of 
 Mr. LeFleur hooted with laughter like a small boy. “He is droll, is that brother of yours. And has Sam been to see you?”
 
 ===Chinese===
-“雷尔斯通小姐，在这儿见到您，真是荣幸，莫大的荣幸！还有这位，”他转向瓦尔，“这位想必就是那回在纽约会面时，您和雷尔斯通先生都常常提起的弟弟瓦莱里乌斯了。您从那桩万分不幸的事故里安然康复了吧，雷尔斯通先生？啊，不必说，您人到了这儿，就是给我的答复了。那您觉得路易斯安那如何呀，雷尔斯通小姐？”他朝丽琪微微偏过头去，金丝眼镜后面那双眼睛闪闪发亮，仿佛要听得更真切些。
+“雷尔斯通小姐，在这儿见到您，真是荣幸，莫大的荣幸！还有这位，”他转向瓦尔，“这位想必就是那回在纽约会面时，您和雷尔斯通先生都常常提起的那位兄弟瓦莱里乌斯了。您从那桩万分不幸的事故里安然康复了吧，雷尔斯通先生？啊，不必说，您人到了这儿，就是给我的答复了。那您觉得路易斯安那如何呀，雷尔斯通小姐？”他朝丽琪微微偏过头去，金丝眼镜后面那双眼睛闪闪发亮，仿佛要听得更真切些。
 “还不错。只是到如今还没怎么见识过呢，勒弗勒先生。”
 “等您看过了海盗居，”他答道，“路易斯安那的种种，也就见得差不多了。”
 “瞧咱们，把礼数都忘了！”姑娘嚷道。“我们得谢谢您为我们张罗的一切。鲁珀特让我捎话说，他平素虽说不爱吃豆子，可我们在食橱里发现的那批豆子，实在是一等一的好豆子。”
@@ -1243,7 +1243,7 @@ At Ricky’s answer, Val held out the envelope he had carried. To their joint su
 “萨姆，还有——露西。”丽琪加重了语气回答。“露西打定主意要接管我们。她也不管我们怎么反对，硬把莱蒂-卢安插进了家。”
 小个子律师心满意足地点头。“没错，露西会把你们照管好的。她是理家的一把好手，烧饭更是一绝——啊！”他两眼朝上一翻。“那位雷尔斯通先生，他可好？”
 “他很好。今天下午他跟萨姆巡视农场去了。我们俩就是替他来跑这趟腿，给您送他同您说过的那些文件。”
-丽琪答话间，瓦尔把随身带来的信封递了出去。令姐弟俩一同吃惊的是，勒弗勒一把将信封抢了过去，退到那间他领他们进来的屋子的窗前，把信封里的四张发黄的纸摊了开来。
+丽琪答话间，瓦尔把随身带来的信封递了出去。令兄妹俩一同吃惊的是，勒弗勒一把将信封抢了过去，退到那间他领他们进来的屋子的窗前，把信封里的四张发黄的纸摊了开来。
 
 ===Original===
 “What were we carrying?” whispered Ricky. “Part of Rupert’s deep, dark secret?”
@@ -1255,7 +1255,7 @@ But a glance at Mr. LeFleur’s face as he turned away from the window put an e
 “咱们送的到底是什么？”丽琪悄声问。“是鲁珀特那桩高深莫测的机密的一部分？”
 “不是，”她哥哥压着嗓子嘶声回敬，“那是巴塔哥尼亚要塞的图纸，上礼拜叫一个化装成长绿胡子的美貌女间谍从俄国使馆偷了出来。你懂的，一部国际谍战惊险小说里像模像样的第一章。你就是那个又蠢又美的报社女记者，嗅住了线索，而我——”
 “就是那个更蠢的联邦探员，成天到晚只干一件事：抢在傅丘丘和他那伙东方妖魔前头三步狂奔。到第二章——”
-可勒弗勒先生从窗前转过身来，姐弟俩朝他脸上瞥了一眼，玩笑顿时收住了。他的笑容不见了，那副对世间万物满面生辉的好意也不见了。他显得有些倦怠，微微伛偻。“这么说，不在这儿。”他把文件塞回信封，缓缓地自言自语。
+可勒弗勒先生从窗前转过身来，兄妹俩朝他脸上瞥了一眼，玩笑顿时收住了。他的笑容不见了，那副对世间万物满面生辉的好意也不见了。他显得有些倦怠，微微伛偻。“这么说，不在这儿。”他把文件塞回信封，缓缓地自言自语。
 
 ===Original===
 “Mr. Valerius,” he looked up at the boy very seriously, “the LeFleurs have served the Ralestones, acting as their men of business, for over a hundred years. We owe your family a great debt. When young Denys LeFleur was shipped over here to New Orleans under false accusation of his enemies, the first Richard Ralestone became his patron. He helped the boy salvage something from the wreck of the LeFleur fortunes in France to start anew in a decent profession under tolerable surroundings, when others of his kind died miserably as beggars on the mud flats. Twice before have we been forced to be the bearers of ill news, but﻿—” he shrugged, “that was in the past. This lies in the future.”
@@ -1326,7 +1326,7 @@ Mr. LeFleur nodded. “That is perhaps the motive behind it all.”
 “For Pete’s sake﻿—” he began hotly and then he saw her hand making furious motions in his direction from behind the screen of her large purse. “Well, I suppose we are in a hole.” He managed to mend his tone a fraction. “Rupert will probably be in to see you tomorrow, Mr. LeFleur.”
 
 ===Chinese===
-“你不记得了吗，瓦尔，”她转向弟弟，“昨晚鲁珀特讲家运的那些话——历代继承人的名字就刻在它的剑刃上？咱们得把家运找回来！说什么也得找回来！”
+“你不记得了吗，瓦尔，”她转向哥哥，“昨晚鲁珀特讲家运的那些话——历代继承人的名字就刻在它的剑刃上？咱们得把家运找回来！说什么也得找回来！”
 “可是罗德里克把家运随身带走了呀。它要是还在这世上，如今就落在这个对头手里了。”她哥哥提醒她。
 “是啊，当然，我倒忘了——”她的声音渐渐低下去，没了声息，瓦尔张着嘴愣愣地盯着她。这般急转直下的态度，实在不像丽琪。“是啊，”她慢慢地、一字一顿地重复，“我想咱们是输家——”
 “老天爷——”他气冲冲地开口，却看见她的手藏在那只大手包后头，朝他这边狂打手势。“唉，我看咱们这回是真掉进坑里了。”他勉强把语气往回拢了一分。“鲁珀特明天多半会来见您，勒弗勒先生。”
@@ -1352,7 +1352,7 @@ Firmly Ricky broke away from more protracted farewells. As the Ralestones turned
 Val stopped short. “What do you mean?”
 
 ===Chinese===
-丽琪果断地挣脱了还要继续下去的道别。姐弟俩走出主人领他们进来的那座院子时，瓦尔放缓脚步，与她并肩而行。
+丽琪果断地挣脱了还要继续下去的道别。兄妹俩走出主人领他们进来的那座院子时，瓦尔放缓脚步，与她并肩而行。
 “怎么样？出什么事了？”他问。
 “刚才有人偷听。”
 瓦尔猛地站住。“你这话什么意思？”
@@ -1412,10 +1412,10 @@ The afternoon went quickly enough. They despatched the rest of their possessions
 “What if your feet do hurt,” his sister said wearily as she closed the bag and reached for another. “So do mine. These sidewalks feel like red-hot iron. I’ll bet I could do one of those fakir tricks where you’re supposed to walk over red-hot plowshares.”
 
 ===Chinese===
-“我答应。打这以后，就是咱们俩搭伙了。说真的，我这漂亮姐姐是怎么个人，我到如今还没好好机会认识认识呢。”
+“我答应。打这以后，就是咱们俩搭伙了。说真的，我这漂亮妹妹是怎么个人，我到如今还没好好机会认识认识呢。”
 她笑了。“坐在这车子里我也没法行屈膝礼，只好回一句：‘多谢您那些漂亮话儿啦，外乡人。’现在去快运站。然后你还得在东南新闻社总部停一停，取鲁珀特的一件东西，还有——”
 下午过得倒快。他们把余下的家当从快运站发往海盗居，又兜兜转转采买了一通零七八碎，到新闻社取了一只沉甸甸的箱子，五点钟上，落脚在新奥尔良的一项老名堂——咖啡馆——里。丽琪正专心致志地往她那十来只小提包里的一只里翻看。车已停妥，瓦尔抱怨自己沦落成了一头驮马，而且是头毫无耐性的驮马。
-“你脚疼又怎样，”姐姐关上一只包，又伸手去够另一只，有气无力地说。“我的脚也疼着呢。这些行人道踩上去跟烧红的铁板似的。我敢打赌，苦行僧赤脚踩烧红犁头的那些把戏，我也来得一手。”
+“你脚疼又怎样，”妹妹关上一只包，又伸手去够另一只，有气无力地说。“我的脚也疼着呢。这些行人道踩上去跟烧红的铁板似的。我敢打赌，苦行僧赤脚踩烧红犁头的那些把戏，我也来得一手。”
 
 ===Original===
 “Not only my feet but also my backbone is protesting. Whether you have reached the end of that *Anthony Adverse* of a shopping list or not, we’re going home! And what *are* you looking for? You’ve opened all those bags at least twice and dropped no less than three on the floor each time,” he snapped irritably.
@@ -1469,8 +1469,8 @@ Val stood on the small ornamental bridge pitching twigs down into the tiny garde
 瓦尔站在那座小小的装饰桥上，把细枝一根根抛进园中的细流。眉心拧着一股郁气。脚边搁着一副从萨姆那儿借来的修枝剪，本想拿来整治整治将海盗居三面包围的那片莽丛。说得确切些，他原本是打算动手的，可这会儿嘛——
 “一个铜板买你的心事，卖不卖？”
 “小姐，”他头也不回，蔫蔫地答道，“不必破费那么多，一蒲式耳全归你。”
-“有个现成的好词儿，把你此刻这副模样形容得再妙不过，”丽琪走到弟弟身旁说道。“你可听说过什么叫‘臭脸猫’？”
-“听过好几回了。唉，说这些有什么用！”瓦尔一脚踢向一根长树枝。温热的风里挟着花树浓重的香气。衬衫潮乎乎地贴在他肩头。连橡树的荫凉里也是热的。鲁珀特进城找勒弗勒听最坏的消息去了，于是海盗居里除了他们姐弟和莱蒂-卢，便空无一人。
+“有个现成的好词儿，把你此刻这副模样形容得再妙不过，”丽琪走到哥哥身旁说道。“你可听说过什么叫‘臭脸猫’？”
+“听过好几回了。唉，说这些有什么用！”瓦尔一脚踢向一根长树枝。温热的风里挟着花树浓重的香气。衬衫潮乎乎地贴在他肩头。连橡树的荫凉里也是热的。鲁珀特进城找勒弗勒听最坏的消息去了，于是海盗居里除了他们兄妹和莱蒂-卢，便空无一人。
 “走吧，”丽琪的胳膊挽上他的手臂，“咱们去探探险。你想想——咱们来了都整整两天了，还不知道自家后院长什么模样。鲁珀特说，咱们的地一直延伸进沼泽。去瞧瞧吧。”
 
 ===Original===
@@ -1530,7 +1530,7 @@ Miss Biglow grinned cheerfully at Val. “That won’t do, you know; too romanti
 ===Chinese===
 “怎么会——？哎呀，我们一点儿都不知道这事。”
 “我租了你们家的老监工宅，拿来当画室。对了，我想咱们该彼此引见一下了。我叫查丽蒂·比格洛，听口音你们也猜得到，波士顿人。论波士顿味儿，能压过比格洛家的，也只有烤豆和邦克山纪念碑了。”
-“我是理查达·雷尔斯通，这是我弟弟瓦莱里乌斯。”
+“我是理查达·雷尔斯通，这是我哥哥瓦莱里乌斯。”
 比格洛小姐朝瓦尔欢快地一咧嘴。“这可不行，你知道；太浪漫了，浪漫得没边儿。我从前读过一部刀剑斗篷的传奇小说，书里的男主角就叫瓦莱里乌斯。”
 “我没有斗篷也没有剑，朋友们一向叫我瓦尔，所以希望我还合格。”他也咧嘴朝她一笑。
 “你们合格得很——你们俩都是。你们现在这是在干什么呢？”
@@ -1546,7 +1546,7 @@ As they reached the balcony she pulled off her hat and threw it in the general d
 ===Chinese===
 “正要找一座叫马车房的屋子。我都开始相信它纯属虚构了。”瓦尔回答。
 “就在那边，离你们走的方向不过几步远。不过不如改上我这儿来做客。说真的，你们也是半个房东，理该来查看查看自家出租房产的状况。”
-她利落地左拐上一条小路，奴隶小屋就坐落在这条路旁。她领着雷尔斯通姐弟沿一条砖铺小径走进一片空地，空地上立着一座典型庄园式样的小楼。底层是石头砌的，陡峭的台阶直通一圈环抱整个二楼的阳台。
+她利落地左拐上一条小路，奴隶小屋就坐落在这条路旁。她领着雷尔斯通兄妹沿一条砖铺小径走进一片空地，空地上立着一座典型庄园式样的小楼。底层是石头砌的，陡峭的台阶直通一圈环抱整个二楼的阳台。
 一上阳台，她就摘下帽子，朝藤条长椅的大致方向一扔。甩掉那顶破烂帽子，长长的波波头鬈发自由披散下来，她一下子年轻了好几岁。
 “别拘束，就当在自己家一样。说到底，这是你们的房子呢。”
 “可我们原先不知道呀，”丽琪抗议。“勒弗勒先生半个字也没跟我们提过您。”
@@ -1563,7 +1563,7 @@ After staring round-eyed at both of them, the cat crossed casually to the settee
 “也许他不知道。”查丽蒂·比格洛正把鬈发往耳后别。“我是从哈里森手里租的。”
 “就跟浴室一个道理，”瓦尔喃喃了一句，一抬头，正撞上两人盯着他瞧。“哦，我只是想说，您也是他添置的又一项改良，”他结结巴巴地说。比格洛小姐满意地点了点头。“这才像一位真正的南方绅士说的话，不过我想，搁在老辈子里，恭维女士的话里可塞不进浴室这种名堂。对了，我那儿确实还有柠檬水——失陪片刻。”说完她就进了屋。
 丽琪笑了。“我喜欢咱们的房客。”她轻声说。
-“你总不至于指望我反驳这句吧？”弟弟刚来得及问上这么一句，女主人便又出现了，托盘、杯子一应俱全，还有满满一壶柠檬水，冰块叮当作响，听着就凉快。跟在她身后神气活现进场的，是他们的一位老朋友，尾巴傲然竖立。“咱们的猫在那儿！”丽琪喊道。
+“你总不至于指望我反驳这句吧？”哥哥刚来得及问上这么一句，女主人便又出现了，托盘、杯子一应俱全，还有满满一壶柠檬水，冰块叮当作响，听着就凉快。跟在她身后神气活现进场的，是他们的一位老朋友，尾巴傲然竖立。“咱们的猫在那儿！”丽琪喊道。
 瓦尔打了个响指。“过来，撒旦。”
 那猫睁圆了眼睛把他们俩打量一番，慢条斯理地踱到长椅那边，自顾自磨起爪子来。
 
@@ -1684,8 +1684,8 @@ Charity listened closely, absentmindedly sucking the wooden shaft of one of her 
 ===Chinese===
 “多半是吉姆斯，”男孩说。“他好像挺中意这地方。”
 “不，不是吉姆斯。我们俩听见罗丝尖叫的时候，他正坐在那道栏杆上呢。”
-“瓦尔，那块手帕！”丽琪的手抬向缝死的口袋。“那么那天夜里，屋里*确实*有人。可为什么——除非他们图的是那批财宝！”
-“要想弄个水落石出，”弟弟从方才坐着的桌沿上站起身，“最快的法子，就是咱们自己也去探一探。离午饭还有足足两个钟头。你愿意一起来吗？”他问查丽蒂。
+“瓦尔，那块手帕！”丽琪的手抬向扣着扣子的口袋。“那么那天夜里，屋里*确实*有人。可为什么——除非他们图的是那批财宝！”
+“要想弄个水落石出，”哥哥从方才坐着的桌沿上站起身，“最快的法子，就是咱们自己也去探一探。离午饭还有足足两个钟头。你愿意一起来吗？”他问查丽蒂。
 “真叫人心动，可我得抓紧在这上头多画几笔。”她指了指画布。“再说吉姆斯就算来晚了，也可能还是会来。所以我的良心说‘不行’。不巧的是，我这颗良心，可是铁骨铮铮、如假包换的新英格兰良心。”
 “鲁珀特四点前就回来，”丽琪说。“到那时你的良心总肯放你过来，跟我们一起喝杯咖啡了吧？瞧瞧，咱们多快就随了本地的乡俗——四点钟喝咖啡。”
 
@@ -1698,7 +1698,7 @@ But their explorations resulted in nothing except slightly frayed tempers. Val h
 Ricky broke two fingernails pressing the carving about the fireplace and sat down on the couch to state in no uncertain terms what she thought of the house, and of their ancestor who had been so misguided as to get himself shot after hiding the stuff. She ended with a brilliant but short description of Val’s present habits and vices﻿—which she added because he happened to have said meekly enough that if she would only trim her nails to a reasonable length, such accidents could be avoided.
 
 ===Chinese===
-“丽琪，”弟弟解释道，“立志要做浪漫传奇里的那种人物——南方美人儿。”
+“丽琪，”哥哥解释道，“立志要做浪漫传奇里的那种人物——南方美人儿。”
 “那咱们就得尽力帮她把相称的氛围营造起来，”查丽蒂一本正经地怂恿。
 “连维多利亚敞篷马车和跟车猎犬也要？”瓦尔苦着脸问。
 “呃，那倒未必到那份上，”她笑了。“不管怎样，你们的盛情邀请我欣然接受。四点我准到——只要我能翻出一身见得了人的裙子。行了，你们俩这就走吧，看看午饭前能翻出些什么往日的秘密来。”
@@ -1713,7 +1713,7 @@ When she had done, her brother sat back on the lowest step of the stairs and wip
 She did not answer, and he got stiffly to his feet. He was hot and more tired than he had been since he had left the hospital. Because he was just as sure as Ricky that the key to their riddle must be directly before them at that moment, he was thoroughly disgusted.
 
 ===Chinese===
-她数落完了，弟弟往楼梯最低一级上一坐，用手帕擦了擦手。
+她数落完了，哥哥往楼梯最低一级上一坐，用手帕擦了擦手。
 “既然我一路也趴在地上、手脚并用地查看了地板缝，依我看，你有多大的资格发脾气，我就有多大的。除非把宅子整个拆掉，不然手里没有指点，我看咱们什么也找不着。而拆宅子这样的大动作，我眼下*可是*不赞成的。”
 “它就在这附近什么地方，我知道！”她赌气地踢了踢炉床石。
 “这句话可真是帮了大忙，”瓦尔评道。“方圆好几码，上上下下不知多少层——你就知道它‘在这儿某处’。好吧，你要按只管按下去，直到把手指头按秃，我可现在就收工了。”
@@ -1728,7 +1728,7 @@ A strange sound from his sister brought him around. Ricky was not pretty when sh
 “Ricky! For goodness sake, pull yourself together!”
 
 ===Chinese===
-姐姐那边传来一阵奇怪的声响，让他回过头去。丽琪哭起来可不好看。没有珍珠般的泪珠滑下白皙的脸颊。她的鼻头红得发亮，一个劲儿抽鼻子。不过丽琪不常哭。只有在灰心的时候，或是真正受了伤的时候。
+妹妹那边传来一阵奇怪的声响，让他回过头去。丽琪哭起来可不好看。没有珍珠般的泪珠滑下白皙的脸颊。她的鼻头红得发亮，一个劲儿抽鼻子。不过丽琪不常哭。只有在灰心的时候，或是真正受了伤的时候。
 “哎呀，丽琪——”瓦尔没把握地开了口。
 “走开，”她打着嗝说。“你不在乎——你什么都不在乎。要是咱们非失去这儿不可——”
 “不会的！咱们会有法子的！”他急急地宽慰她。“对不起，我不该冲你嚷。我只是又累又热，你也一样。咱们上楼去清爽清爽。午饭快好了——”
@@ -1762,7 +1762,7 @@ Her brother put aside his notebook and got up from the couch with a lazy stretch
 
 ===Chinese===
 “瓦尔，那猫是不是上楼去了？”丽琪站在门厅楼梯脚下，烦躁地皱着眉。“要是上去了，你就得上去把它抱下来。我可不能由着它踩着一脚泥去踩床单。家里要干的活儿已经够多了，可没工夫再伺候一只懒猫。鲁珀特呢？”
-她弟弟放下笔记本，懒洋洋伸了个懒腰，从躺椅上起了身。丽琪一大早的这股劲头总有点叫人消受不起，何况瓦尔这一夜本就没睡好。人躺着仰面盯着天花板的时候，有时会听见些怪声，那是风声和地板的吱呀所解释不了的。
+她哥哥放下笔记本，懒洋洋伸了个懒腰，从躺椅上起了身。丽琪一大早的这股劲头总有点叫人消受不起，何况瓦尔这一夜本就没睡好。人躺着仰面盯着天花板的时候，有时会听见些怪声，那是风声和地板的吱呀所解释不了的。
 “他一吃过早饭就缩进蓝胡子密室去了，到现在还没露过面。”
 “照我看，听了昨天那些话，他怎么也该有点动静吧。”她抗议道。
 “他能有什么动静？昨天咱们查出了个什么结果，你不是亲眼看见的。你乐意就去敲敲他的门，把他惊动起来。不过我看，他给你的见面礼未必热络。”
@@ -1794,7 +1794,7 @@ Her brother crouched and lifted the edge of the brocaded cover which swept to th
 “咱们还是上楼去逮那只猫吧。”她说。
 撒旦正端坐在楼梯顶上，一双眼睛盯着楼梯平台的窗。瓦尔伸出双手去抱，可就在那一瞬，撒旦没了踪影。一条黑尾巴闪进了杰克逊房（the Jackson room）的门后。
 “哎呀，老天，可别让他蹦上那张床。”丽琪把门推大了些。“没，他是往床底下钻，不是往床上跳。你看得见他吗，瓦尔？”
-她弟弟蹲下身，掀起那幅一直垂到地上的织锦床罩的边。令瓦尔吃惊的是，床头一侧的墙缝里竟透出一线细细的光。
+她哥哥蹲下身，掀起那幅一直垂到地上的织锦床罩的边。令瓦尔吃惊的是，床头一侧的墙缝里竟透出一线细细的光。
 “丽琪，看看床头的后头！它是紧贴着墙的吗？”
 
 ===Original===
@@ -1819,7 +1819,7 @@ They crawled into a small room lighted by two round windows set like eyes in the
 ===Chinese===
 手电筒照出一块能向上滑动的宽板。岁月和潮气把木头涨变了形，它再不能像当年工匠所期望的那样严丝合缝地贴住地板。可也正是这变形，叫他们无论如何也没法把门板再抬高一星半点。末了又撬又砸，总算把它抬到离地约莫一码。撒旦一溜身钻了进去，他们也手脚并用地跟了进去。
 他们爬进一间小屋，侧墙上开着两扇圆窗，像一双眼睛似的嵌在那里。屋里十之七八的地方堆满了家具，还有一只只裹着油帆布的箱子。这间尘封已久的屋子里呛人的灰尘和扑鼻的霉味，逼得瓦尔去琢磨窗闩，把窗子推开，放进清晨的空气。
-“别处准还有一扇门。”他说着，把丽琪从一只箱子跟前唤开——她正抠着捆箱绳上的结。
+“别处准还有一扇门。”他说着，把丽琪从一只箱子跟前唤开——她正抠着捆箱绳上的结。“这些东西绝不可能都是从床后头那个洞里搬进来的。”
 “在这儿呢。”过了一会儿她说，指着一扇嵌得与墙面齐平的长方门。“这边上了闩。”
 “让我打开它，看看咱们这是到了哪儿。”瓦尔摸着那锈死的闩，可他不得不从墙角一副废弃的火炉架上取来一根铁拨火棍，才把闩砸了回去。那扇门又抵死不肯开，直到瓦尔把全身的分量撞上去，才“咔”的一声脆响荡开了，他一个趔趄，扑进了前头一条短短的走廊。这条走廊原先通往宅子的花园侧翼——那道侧翼在一八一五年间被四处流窜的英国劫掠兵毁掉，是全宅唯一纯木造的部分，烧塌之后从未重建。
 
@@ -1945,7 +1945,7 @@ Rupert’s hand fell upon his shoulder. “Val, be careful of that. Charity, he�
 “十七世纪那会儿，这种箱子先当写字台用，后来又用来收各家那部大开本的家传《圣经》。可在博物馆门外，我还是头一回见着实物。盖子上这个是什么？”她描着一个磨得浅淡的轮廓。瓦尔端详那图样。
 “咦，这不就是乔嘛！就是那个呲着牙笑的骷髅头，咱们满宅子上上下下到处都戳着，好撑起咱们家那点优越感的。有它作证，这箱子准是咱们家的，错不了。”
 “说不定——”丽琪兴奋得两眼发圆，“说不定它是海盗迪克本人的东西！”
-“说不定真是。”她弟弟附和道。
+“说不定真是。”她哥哥附和道。
 “掀开盖子呀。”她急得差不多要单脚蹦起来了。“看看里头有什么。”
 “保管没有金子宝石，我敢打赌。这玩意儿怎么个开法？”
 
@@ -2057,7 +2057,7 @@ When Val emerged from the bathroom he found the hall deserted. Sounds from below
 ===Chinese===
 “好嘞，理查达小姐，早就添上喽。你们这就下来吗？”
 “瞧见了吧，咱们就是这么被呼来喝去的。”丽琪向查丽蒂告状。“你当然得留下。”她把对方的推辞一股脑儿扫到一旁。“吃的不就是给朋友吃的？瓦尔，去洗手；你那两只手吓死人。洗过一回也当没洗，去——”
-“她这是当上‘全家的小妈妈’了。”她弟弟向查丽蒂解释。“别理会，过一阵子自己就消停了。不过洗呢，我还是洗的。”他看看自己那双手，“看样子也确实需要。”
+“她这是当上‘全家的小妈妈’了。”她哥哥向查丽蒂解释。“别理会，过一阵子自己就消停了。不过洗呢，我还是洗的。”他看看自己那双手，“看样子也确实需要。”
 “还有，别用客人专用的毛巾。”丽琪在他背后喊。“你知道那种玩意儿是摆着看的。”
 瓦尔从浴室里出来，只见走廊上空无一人。楼下的动静表明，一家人竟没义气地撇下他吃饭去了。他顺着过道往前走。离楼梯不远，是鲁珀特搁下的那只圣经箱。瓦尔把它拿起来，心想索性顺手捎下楼去。
 
@@ -2372,7 +2372,7 @@ Rupert rubbed his palm across his chin. “Of course. I had almost forgotten tha
 ===Chinese===
 鲁珀特咧嘴一笑。“这话该不是在抗议丽琪几分钟前的提议吧。不过这一回我免你一场实打实的苦工，瓦尔——今天下午我就把它运进城。”
 丽琪轻轻地笑出了声。
-“笑什么呢？”她弟弟狐疑地问。
+“笑什么呢？”她哥哥狐疑地问。
 “我只是在想，那位在这儿掉了手帕的访客，回头发现橱柜已经空空如也，那份惊奇该有多大，”她解释道。
 鲁珀特用手掌抹了抹下巴。“说的是。我险些忘了这一茬。”
 “我可没忘！而且我在想，咱们翻出来的这些，会不会正是他——或者他们——一直在搜寻的东西，”瓦尔沉吟着，一面帮鲁珀特把那批财物重新包扎起来。
@@ -2741,7 +2741,7 @@ But what Sam was, in the opinion of the swamper, Val never learned, for at that 
 
 “那是谁？”吉姆斯站起身，望着丽琪。
 
-“丽琪，”她弟弟说，“这是吉姆斯。我姐姐理查达。”
+“丽琪，”她哥哥说，“这是吉姆斯。我妹妹理查达。”
 
 “你是大宅那边的人？”他直截了当地问她。
 
@@ -2801,7 +2801,7 @@ Lucy departed after dinner that evening to bed down her family before returning 
 They followed the path which led around the side of the house until it neared the kitchen door. When they reached that point Ricky halted.
 
 ===Chinese===
-“去干什么？”她弟弟问，“专给蚊子摆免费宴席？不了，多谢，咱们还是待在屋里吧。”
+“去干什么？”她哥哥问，“专给蚊子摆免费宴席？不了，多谢，咱们还是待在屋里吧。”
 
 “你这是懒。”她反唇相讥。
 
@@ -2899,7 +2899,7 @@ With a startled cry he lunged forward, clutching at the banister to steady his b
 
 他惊叫一声，猛扑下楼，一把抓住栏杆，才稳住自己跌跌撞撞的冲势。那东西向后退去，已经渐渐隐入楼梯旁的黑暗里。等瓦尔的双脚落到长厅地面，他最后瞥了它一眼——楼梯宽阔侧面的实心嵌板上，贴着薄薄一片白。随后它就不见了。几分钟后鲁珀特和丽琪进来打开灯，瓦尔还直勾勾地盯着那面空墙，撒旦正一个劲儿蹭着他的脚踝。
 
-## IX Portrait of a Lady and a Gentleman / 淑女与绅士的肖像
+## IX Portrait of a Lady and a Gentleman / IX 淑女与绅士的肖像
 
 ===Original===
 Rupert had dismissed Val’s story of what he had seen in the hall in a very lofty manner. When his brother had persisted in it, Rupert suggested that Val had better keep out of the sun in the morning. For no trace of the thing which had troubled the house remained.
@@ -3170,7 +3170,7 @@ Holmes was a perfect foil for his laboring friend. He lounged away his days drap
 
 Charity had finished the first illustration and had started another. This time Ricky and Val appeared polished and combed as if they had just stepped out of a ballroom of a governor’s palace﻿—which they had, according to the story. It was during her second morning’s work upon this that she threw down her brush with a snort of disgust.
 ===Chinese===
-尽管查丽蒂对他们不冷不热、没给多少鼓励，霍姆斯和克雷顿却还是在新奥尔良赖着不走。克雷顿先生几度想方设法要同吉姆斯搭上线，他似乎疑心这少年身上藏着堆积如山的文学珍宝。他还花了整整一个炎热的上午，翻检雷尔斯通姐弟在储藏室里发现的那一箱文件。丽琪点评说，做出版商的物色人，几乎同做古董商没两样。
+尽管查丽蒂对他们不冷不热、没给多少鼓励，霍姆斯和克雷顿却还是在新奥尔良赖着不走。克雷顿先生几度想方设法要同吉姆斯搭上线，他似乎疑心这少年身上藏着堆积如山的文学珍宝。他还花了整整一个炎热的上午，翻检雷尔斯通兄妹在储藏室里发现的那一箱文件。丽琪点评说，做出版商的物色人，几乎同做古董商没两样。
 
 霍姆斯同他那位埋头苦干的朋友恰成对照，一动一静，相映成趣。他整天懒洋洋地歪在查丽蒂游廊的长椅上，或是——在被她轰走之后——坐在河汊堤岸上往水里掷石子，就这么把日子消磨掉了。他对大家说，这是他的假期，五年来的头一个，非得过得十足尽兴不可。傍晚时分，他通常和克雷顿一道，挤进这家人的圈子里凑热闹。他讲起世界各个天涯角落的故事，同鲁珀特讲的一样狂野浪漫——只是他总少不了向听众保证：如今连西藏都太平得很，规规矩矩，一点儿不吓人。
 
@@ -3271,7 +3271,7 @@ Val picked up a scrap of paper which had fluttered to the floor. It was cheap st
 
 “Then he’s a fool!” her brother said promptly. “Nothing is worth﻿—” Val stopped abruptly. Five months before he had made a bargain with himself; he was not going to break it now.
 ===Chinese===
-“吉姆斯？可这是为什么？”她弟弟不以为然。
+“吉姆斯？可这是为什么？”她哥哥不以为然。
 
 “是这么回事。昨天我在堤岸下面，正碰上他往这边来，我知道克雷顿先生在家，就告诉了他。于是呢，”她微微红了脸，“他就带我过了河汊，我采到了那种一直想要的大沼泽百合。我们还聊了好久。瓦尔，吉姆斯知道的沼泽奇事可多啦。你知道吗，他们有时候还开巫毒聚会呢——就在很深很深的里头，”她朝南方一挥手。“还有那些捕毛皮的猎人，都住在住家船上，租下狩猎权。可吉姆斯有自己的地。眼下有些北方人在勘探石油，他们有一种怪模怪样的车，陆上能跑，水里也能行。还有，阿尔芒神父那里藏着教会档案，一直上溯到十八世纪中叶呢。还有——”
 
@@ -3279,7 +3279,7 @@ Val picked up a scrap of paper which had fluttered to the floor. It was cheap st
 
 “兴许会。他想知道你走路为什么总是那么小心，我就把那次车祸讲给他听了。然后他说了句顶怪的话——”她的目光越过瓦尔，怔怔地望着那片橡树。“他说，能飞上一回，摔坏了也值得，他还羡慕你。”
 
-“那他就是个傻瓜！”她弟弟立刻接话。“没有什么东西值得——”瓦尔猛地收住口。五个月前，他同自己订过一条约；现在他还不打算毁约。
+“那他就是个傻瓜！”她哥哥立刻接话。“没有什么东西值得——”瓦尔猛地收住口。五个月前，他同自己订过一条约；现在他还不打算毁约。
 
 ===Original===
 “Do you know,” Ricky said to Charity, “if you really need Jeems this morning, I think I can get him for you. He told me yesterday how to find his cabin.”
@@ -3313,7 +3313,7 @@ Val picked up a scrap of paper which had fluttered to the floor. It was cheap st
 
 Charity shook her head with a rueful smile. “Time is the only medicine for one of these. I’ll see you later.”
 ===Chinese===
-“鲁珀特或许是例外，”她弟弟附和道。
+“鲁珀特或许是例外，”她哥哥附和道。
 
 “反正，我的确知道吉姆斯住在哪儿。查丽蒂，要不要我帮你把他找来？”
 
@@ -3340,7 +3340,7 @@ Charity shook her head with a rueful smile. “Time is the only medicine for one
 
 “因为——嗯，就是不为什么，”她存心逗人地答道。“吉姆斯昨天怪得很。他说起话来，好像——好像有什么事威胁着我们，或是威胁着他。我在想，是不是出了什么岔子。”她皱起眉头。
 
-“当然不会！”她弟弟立刻答道。“他不过是又出门搞他那套神秘兮兮的旅行去了。”
+“当然不会！”她哥哥立刻答道。“他不过是又出门搞他那套神秘兮兮的旅行去了。”
 
 “话虽这么说，万一真出了事呢？咱们可以去瞧瞧呀。”
 
@@ -3380,7 +3380,7 @@ Lucy stood in the hall. The light from the round window was reflected from every
 
 还剩下什么？唔，他答应给丽琪的那份惊喜，兴许能把这个问题遮掩过去。他正伸手去拿某个黑皮笔记本，忽然有人敲门。
 
-“瓦尔少爷，理查达小姐在哪儿？她不在楼上，我想——”
+“瓦尔少爷，理查达小姐在哪儿？她不在楼上，俺想——”
 
 露西站在门厅里。圆窗透进的光，照在她那头费了大劲烫出的一道道波浪卷发上，道道波纹都闪着亮。肥大的花裙子外头，为省着穿罩了一条暗绿色围裙，时髦的拖鞋也换成了她屋里穿的那双灰不溜秋、走了形的旧鞋。这会儿她看上去又热又累。说到底，一手操持两处家务，对露西来说也委实不轻省。
 
@@ -3422,7 +3422,7 @@ Without a word of explanation to Lucy, he dashed out of the room and downstairs 
 
 “她没过河汊牵马去，”露西一边伸手够窗帘杆一边答话。“再说，萨姆把那畜生牵上路，钉掌去了。”
 
-“那她会——”可瓦尔对他这个姐姐丽琪，实在了解得再透不过。
+“那她会——”可瓦尔对他这个妹妹丽琪，实在了解得再透不过。
 
 她自有一股拗性子。有时候你越拦，越是把她往那件不许干的事上推。而沼泽恰恰是不许去的。可是丽琪再怎么着，也不至于傻成这样吧？过去的某些前科证明：她完全可能。可她是怎么去的呢？除非她把萨姆的船撑走了——
 
@@ -3519,7 +3519,7 @@ With that he turned and ran as if all the terrors of the night were on his trail
 
 He found the canoe behind the willows as Sam had said. Awkwardly he pushed off, hoping that Lucy would pry the whole story out of her son and put Rupert on their track as soon as possible.
 ===Chinese===
-萨姆瘦削的肩膀抖个不停，人直往后缩，像是怕被白人少爷一把抓住。“我不进那儿，”他执拗地又说一遍。“你们真要进去——听着，瓦尔少爷，路我告诉你们，你们自己去。”想出这个两全的法子，他顿时眉开眼笑。“你们可以划我爸的另一条船，就在下游那儿，柳树后头。然后往下去第二大丛柳树。后头有条小小的河汊往回拐。你们沿着它往上水去，走到有个毛皮架的地方。再往后，吉姆斯在树上做了记号，照着走就是。”
+小萨姆瘦削的肩膀抖个不停，人直往后缩，像是怕被白人少爷一把抓住。“我不进那儿，”他执拗地又说一遍。“你们真要进去——听着，瓦尔少爷，路我告诉你们，你们自己去。”想出这个两全的法子，他顿时眉开眼笑。“你们可以划我爸的另一条船，就在下游那儿，柳树后头。然后往下去第二大丛柳树。后头有条小小的河汊往回拐。你们沿着它往上水去，走到有个毛皮架的地方。再往后，吉姆斯在树上做了记号，照着走就是。”
 
 说完他转身就跑，好像夜里所有的恐怖都在身后追他。瓦尔别无他法，只得照他指的路走。动身前耽搁得越久，丽琪领先的就越多。
 
@@ -3603,7 +3603,7 @@ Ricky’s mouth lost its laughing curve and her eyes seemed to narrow. She was, 
 “追你来的。老天爷，你这丫头，”他勃然大怒，“你就没点儿见识么？怎么能这样往沼泽里闯？”
 丽琪嘴边的笑弧不见了，眼睛似乎眯了起来。种种迹象都表明，她是当真恼了。
 “这儿再安全不过。我知道自己在干什么。”
-“是么？那好，等鲁珀特追上来，听他就这个题目发表高见，我一定洗耳恭听。”她弟弟没好气地说。
+“是么？那好，等鲁珀特追上来，听他就这个题目发表高见，我一定洗耳恭听。”她哥哥没好气地说。
 
 ===Original===
 “Val!” She lost something of her defiant attitude. He guessed that for all her boasted independence his sister was slightly afraid of Mr. Rupert Ralestone. “Val, he isn’t coming, too, is he?”
@@ -3612,7 +3612,7 @@ Ricky’s mouth lost its laughing curve and her eyes seemed to narrow. She was, 
 Val chose to ignore this, being hot, tired, and in no mood for one of those long arguments such as Ricky enjoyed. “By the way, where is Jeems?” He looked about him as if he expected the swamper to materialize out of thin air.
 Ricky sat down on the edge of the platform and dangled her booted feet. “Don’t know. But he’ll be here sooner or later. And I don’t feel like going back through the swamp just yet. The flies are awful. And did you see those dreadful vultures on that dead tree? What a place! But the flowers are wonderful and I saw a real live alligator, even if it was a small one.” She rubbed her scarf across her forehead. “Whew! It seems hotter here than it does at home.”
 ===Chinese===
-“瓦尔！”她那副天不怕地不怕的架势塌了几分。他心里有数：姐姐纵然把自立自强吹上了天，对鲁珀特·雷尔斯通先生却终归有几分怯意。“瓦尔，他不会也跟来吧？”
+“瓦尔！”她那副天不怕地不怕的架势塌了几分。他心里有数：妹妹纵然把自立自强吹上了天，对鲁珀特·雷尔斯通先生却终归有几分怯意。“瓦尔，他不会也跟来吧？”
 “只要他收到了我的口信，就会来。”瓦尔小心地伸了伸那条腿。痉挛正从肌肉里慢慢退去，他觉得剩下的那点疼，忍住不皱眉还是办得到的。“我让小萨姆（Sam Two）回去告诉鲁珀特，他一家子‘私奔’到了哪儿。说实在的，丽琪，这一手可不怎么高明。查丽蒂怎么说的沼泽，你不是没听过。我就见了这么一小块，心里已经直犯嘀咕。”
 “可这一路压根儿没什么呀。”她抗议道，“吉姆斯把怎么走跟我交代得清清楚楚，我不过是照着指示来罢了。”
 瓦尔存心不理这个话茬——他又热又累，实在没心思陪丽琪玩她最热衷的那种没完没了的抬杠。“对了，吉姆斯人呢？”他四下里张望，仿佛指望那位沼泽客能凭空现出身来。
@@ -3640,7 +3640,7 @@ Not knowing just why he obeyed, Val scrambled up on the tiny platform and scuttl
 ===Chinese===
 “好地方。”他喃喃道，环顾四周的目光里，添了十分钟前断不肯给这片空地的嘉许。
 “是啊，”丽琪应道，“住在这儿一定很快活。”
-瓦尔正要说句什么“没有浴缸”之类的煞风景话，一个声响把两人从倦怠中惊醒。有人正顺小路走来。丽琪的手落在了弟弟肩上。
+瓦尔正要说句什么“没有浴缸”之类的煞风景话，一个声响把两人从倦怠中惊醒。有人正顺小路走来。丽琪的手落在了哥哥肩上。
 “快！上来，绕到屋子后头去。”她催促道。
 瓦尔自己也不明白为什么就这样听了话，手脚并用爬上那座小小的平台，猫着腰蹿到小屋背后。吉姆斯把路径指给了丽琪，又是他请她来的，他们干吗要这样躲他？瓦尔百思不解。可他心头有一丝说不清道不明的不安与疑忌，仿佛他们在紧要关头被人打了个措手不及。
 
@@ -3654,7 +3654,7 @@ Not knowing just why he obeyed, Val scrambled up on the tiny platform and scuttl
 “就是这儿吧，红毛（Red）？”这句短促的问话，清清楚楚地压过了沼泽与树林间一片生机的低语。
 “可不是。够寒碜的破地方，是吧？这帮家伙没脑子，偏就爱这么个活法。”第二个人话里的轻蔑，还压不过他那尖利刺耳的嗓门。
 “那小子呢？”头一个人问。
-“傻小子一个。还没弄清谁是他朋友呢。”说话人一屁股坐上瓦尔方才才让出来的台阶，满意地哼了一声。丽琪往弟弟身边贴得更紧了。
+“傻小子一个。还没弄清谁是他朋友呢。”说话人一屁股坐上瓦尔方才才让出来的台阶，满意地哼了一声。丽琪往哥哥身边贴得更紧了。
 “那小屋呢？”
 
 ===Original===
@@ -3733,7 +3733,7 @@ Ricky must get away at once, her brother decided. Stubbornness or no stubbornnes
 “硬角色咱们又不是没会过。”另一个意味深长地答。
 红毛又动了动，仿佛在活动筋骨。
 “一个小子，还是个小不点儿，犯得上让你这般如临大敌？”老大拿话激他。
-丽琪必须立刻脱身，她弟弟拿定了主意。倔也好，不倔也好，这一回她非走不可。至于他自己为什么没有想到亲自走，瓦尔事后始终不明白。也许他骨子里也有一点儿雷尔斯通家爱冒险的火种，但更要紧的，他还是为那句最后的威胁才钉在原地。吉姆斯是什么人、干过什么勾当且不论，他孤身一人，势单力薄。多一个上场的人，他没准儿还求之不得。可丽琪必须走。
+丽琪必须立刻脱身，她哥哥拿定了主意。倔也好，不倔也好，这一回她非走不可。至于他自己为什么没有想到亲自走，瓦尔事后始终不明白。也许他骨子里也有一点儿雷尔斯通家爱冒险的火种，但更要紧的，他还是为那句最后的威胁才钉在原地。吉姆斯是什么人、干过什么勾当且不论，他孤身一人，势单力薄。多一个上场的人，他没准儿还求之不得。可丽琪必须走。
 
 ===Original===
 He said as much in a fierce whisper, only to have her grin recklessly back at him. In pantomime she gestured that he might try to make her. Val decided that he should have known the result of his efforts. Ricky was a Ralestone, too. And short of throwing her off the platform and so unmasking themselves completely, he could not move her against her will.
@@ -3757,7 +3757,7 @@ Someone was walking along the path among the bushes bordering the back of the cl
 ===Chinese===
 丽琪摇头。“他不是那种人。就算他真装过神弄过鬼，我也不在乎。”
 有人正沿着空地后缘灌木丛间的小径走来。两人虽听不见足音，却能凭枝叶的簌簌声辨出一条人影的行迹。瓦尔脸朝下趴在平台上，伸手去够底下一根木棍。不知怎么，他就是不愿意去想：一旦闹起来，自己两手空空可怎么好。
-“嘿，你好啊。”是红毛，忽然一团和气。那笑容想必正咧满他一张脸，雷尔斯通姐弟几乎能觉出它四下放出的光。
+“嘿，你好啊。”是红毛，忽然一团和气。那笑容想必正咧满他一张脸，雷尔斯通兄妹几乎能觉出它四下放出的光。
 “你在这儿干啥？”这是吉姆斯，问话里满是咄咄逼人的敌意。
 “嗐，老弟，别误会。”这是红毛，还是那团和气，“我知道我那伙计今儿早上是有点儿失了分寸。可那全是闹着玩，懂吧？所以我们才想让你在这儿多待一会儿，等他来了再走，别跟我们玩不辞而别呀。如今老大亲自下来了，咱们正好客客气气谈桩买卖。”
 
@@ -3810,7 +3810,7 @@ The Boss’ impatience colored his tone. “How much do you want for this inform
 “原来如此。也许我一向用错了法子。”老大不动声色地说，“你是靠干活糊口的，对吧？”
 “是。”
 “那你就懂得钱的价值。你要什么价？来吧，我们绝不还价。”
-老大（the Boss）的不耐烦浸透了语气。“这个消息，你讨什么价？”
+老大的不耐烦浸透了语气。“这个消息，你讨什么价？”
 “不要钱！”
 
 ===Original===
@@ -3833,7 +3833,7 @@ There was no immediate answer from the swamper, but Ricky touched Val’s arm an
 “Three minutes, swamper!”
 Ricky was gone, free from whatever might develop. Val edged forward and for the first time peered around the corner of the cabin. The two assailants were still only voices, but he could see Jeems. The swamper’s face was bruised and there was a smear of dried blood across one cheek as if he had already been roughly handled. But he stood at ease, facing the cabin. His hands were hanging loosely at his sides and he was seemingly unconcerned by what confronted him. Suddenly his eyes flickered to the bushes at one side. Had Ricky betrayed herself, Val wondered breathlessly.
 ===Chinese===
-这话一出，瓦尔的指头在木棍上攥得紧紧的；丽琪眼看弟弟朝小屋墙角摸去，硬是把一声惊叫咽了回去。他们这出传奇戏，正飞快地染上悲剧的颜色。
+这话一出，瓦尔的指头在木棍上攥得紧紧的；丽琪眼看哥哥朝小屋墙角摸去，硬是把一声惊叫咽了回去。他们这出传奇戏，正飞快地染上悲剧的颜色。
 “所以你最好识相些，快说。”红毛还在给吉姆斯“打气”。
 沼泽客没有立刻答话，丽琪却碰了碰瓦尔的胳膊，朝树丛那边点头——她断定自己该动身了。他求之不得，连忙应承。她轻轻跳到地上，他望着她爬着远去；前头那两个人正一门心思逗弄他们的猎物，谁也没有察觉。
 “三分钟，沼泽客！”
@@ -3863,7 +3863,7 @@ So he agreed with the listener. Val was to take the Boss on his left. He gathere
 “都对你讲过几遍了。”老大答话，火气眼见压不住了，“进那座宅子的门道是什么？”
 “这个嘛，”吉姆斯抬手揉了揉耳朵，“你往左拐——”
 他这话分明是应答着那个偷听的人。瓦尔要从左首扑向老大。他把双脚收到身下，蓄势要跳，只求这一扑能把来犯者结结实实压在底下。
-“后来呢？”吉姆斯故意迟迟，那人等得火起，催促道。就在这一刻，瓦尔扑了出去。
+“后来呢？”吉姆斯故意迟疑，那人等得火起，催促道。就在这一刻，瓦尔扑了出去。
 
 ===Original===
 But his game leg betrayed him again. Instead of landing cleanly upon the other, he came down draggingly across the Boss’ shoulders. The gun roared and then the attacked man lashed back a vicious blow which split the skin over Val’s cheekbone.
@@ -3889,7 +3889,7 @@ The swamper was lying on his back, his eyes closed. From a great purple welt acr
 ===Chinese===
 沼泽客仰面躺着，双目紧闭。额头上横着一道紫黑的肿痕，血正从里面慢慢地渗。瓦尔伸手一碰，他便低低呻吟了一声。
 “瓦尔！你受伤了没有？出什么事了？”丽琪像一阵旋风，从树丛里卷到了他们跟前。
-“吉姆斯结结实实挨了一记。”她弟弟喘着气说。
+“吉姆斯结结实实挨了一记。”她哥哥喘着气说。
 
 ===Original===
 “Is he﻿—” She dropped down in the dust beside them.
@@ -3908,7 +3908,7 @@ Her brother straightened. “Then we’ve got to get out of here﻿—fast. Thos
 “What about Jeems?”
 ===Chinese===
 丽琪摇头。“不是。那正是你所谓的‘声东击西’。谁知道呢，这会儿他们八成还在家里忙活。”
-她弟弟直起身来。“那咱们得赶紧离开这儿——越快越好。那两个是慌了神才跑的，可等他们缓过劲、定下神，就会折回来。”
+她哥哥直起身来。“那咱们得赶紧离开这儿——越快越好。那两个是慌了神才跑的，可等他们缓过劲、定下神，就会折回来。”
 “那吉姆斯怎么办？”
 
 ===Original===
@@ -3918,7 +3918,7 @@ Like the clearing, the interior of the one-room shack was neat, a place for ever
 ===Chinese===
 “当然是一块儿带走。独木舟咱们摆弄不了。可你把带外挂马达的船开来了，咱们就坐它走，拖着独木舟。总得找样东西把他的头包一包。”瓦尔疑虑重重地端详着那道流血的伤口。
 丽琪没有答话，俯下身去，有条不紊地翻起吉姆斯的口袋来。翻到第二只，她摸出了一把钥匙。瓦尔从她手里接过钥匙，一瘸一拐地踏上小屋的台阶。真是难得，他满心庆幸地想，这钥匙居然对得上号。锁咔哒一响，他走了进去。
-同外面的空地一样，这间只有一室的棚屋内部也收拾得干净利落，样样东西各有其所，件件各在其位。远墙的窗户底下，摆着一只小箱子，是某种深色的木头，磨得发亮。撇开尺寸不谈，它同雷尔斯通姐弟在自家储藏室里发现的那些箱子颇有几分相像。正对着它是一张简易木床，被褥铺得平平整整。一张凳子、一座熏黑的炉灶、一张结实的桌子，桌上立着一盏油灯——全部家当尽在于此。墙上挂着一排排捕兽夹，还有绷张晾晒兽皮用的木板；箱子顶上，搁着一只编了一半的草篮。
+同外面的空地一样，这间只有一室的棚屋内部也收拾得干净利落，样样东西各有其所，件件各在其位。远墙的窗户底下，摆着一只小箱子，是某种深色的木头，磨得发亮。撇开尺寸不谈，它同雷尔斯通兄妹在自家储藏室里发现的那些箱子颇有几分相像。正对着它是一张简易木床，被褥铺得平平整整。一张凳子、一座熏黑的炉灶、一张结实的桌子，桌上立着一盏油灯——全部家当尽在于此。墙上挂着一排排捕兽夹，还有绷张晾晒兽皮用的木板；箱子顶上，搁着一只编了一半的草篮。
 
 ===Original===
 Val hefted a stoneware jug. They had no time to hunt for a spring. And if this contained water, they would need it. At the resulting gurgle from within, he set it by the door and returned to rob the cot of pillow and the single coarse but clean sheet.
@@ -3935,7 +3935,7 @@ Ricky tore the sheet and made a creditable job of washing and bandaging the ugly
 “Just a little stiff,” he hastened to assure her. “Our late visitors play rather rough. We’ll manage all right. I’ll take his shoulders and you his feet.”
 ===Chinese===
 “抬过去。”
-“可是，瓦尔——”她头一回定定地望着弟弟，仿佛这才真正看见了他——“瓦尔，你受伤了！”
+“可是，瓦尔——”她头一回定定地望着哥哥，仿佛这才真正看见了他——“瓦尔，你受伤了！”
 “不过是有点儿发僵。”他赶忙叫她放心。“咱们那两位方才的客人，动手可不怎么斯文。咱们对付得了。我抬肩膀，你抬脚。”
 
 ===Original===
@@ -3945,7 +3945,7 @@ It was when Ricky had made their passenger as comfortable as she could in the bo
 ===Chinese===
 两人东倒西歪、踉踉跄跄地挪上小路。瓦尔两度绊趄，又都及时稳住了身子。丽琪把枕头搭在他们那件“重负”的脚上，声称到了船上她自有用处。瓦尔熬过了钻心的疼极——他一度以为再也挪不动一步——随后便进入了常听人说的“第二口气”。他死死盯住前方一两步外的一棵树、一丛灌木，一门心思只想先走过它，再走过那一处，再一处，就这样撑了下来，没有出丑。
 好容易挨到河汊边，两人笨手笨脚地把吉姆斯扭弄上船。瓦尔毫不怀疑，换一个熟识林子的汉子，花的工夫必定少得多，出的力气连他们的十分之一都不要，还能把这桩活计干得更漂亮。可他事后始终纳闷的只是：他们到底是怎么弄成的。
-直到丽琪让他们的“乘客”在船底尽量躺得舒服，把他的头稳稳扶在自己膝上，做弟弟的才松了半口气。
+直到丽琪让他们的“乘客”在船底尽量躺得舒服，把他的头稳稳扶在自己膝上，做哥哥的才松了半口气。
 
 ===Original===
 “Val, you run the engine,” she said without looking up.
@@ -3980,7 +3980,7 @@ At that, Jeems made a violent effort to sit up.
 “Yes,” Val replied firmly as Ricky pushed the swamper down. “Of course you’re coming with us. You’ve had a nasty knock on the head that needs attention.”
 ===Chinese===
 一听这话，吉姆斯猛挣着要坐起来。
-“Non（不）！”他的英语不翼而飞，激动地迸出一串法语。
+“不！”他的英语不翼而飞，激动地迸出一串法语。
 “要去。”瓦尔斩钉截铁地答，丽琪一边把沼泽客按了下去。“你当然得跟我们一块儿走。你脑袋上挨了狠狠的一下，得让人瞧瞧才行。”
 
 ===Original===
@@ -4079,7 +4079,7 @@ Then Val was alone, even Sam Two having edged upstairs to share in the excitemen
 Boot heels clicked on the stone flooring. Val turned his head cautiously and tried not to wince. Rupert was coming in with a bowl of water, from which steam still arose. Across his arm lay a towel and in his other hand was their small first-aid kit.
 ===Chinese===
 园中小径仿佛有几英里长。直到身下垫上了客厅长椅的软垫，瓦尔才觉得有力气讲述始末。偏在这时，那位矮墩墩的大夫一阵风卷进门来。小萨姆让他相信了这宅子里半数人都遭了谋杀。勒弗罗德医生起初朝瓦尔走来，慌得这孩子赶紧把双腿甩到地板上坐起身，挥手请他上楼——丽琪正候在楼梯口充向导。
-于是瓦尔独自留下了，连小萨姆也磨磨蹭蹭蹭上了楼去凑热闹。这孩子朝枕头里一沉，寻思着方才那两个行凶的这会儿在哪里，他们为什么非挖出吉姆斯的秘密不可。正如丽琪先前说过的，雷尔斯通姐弟像是被人塞了一团硕大无朋的乱麻，两头全无，只余中段几截，便被吩咐道：去，把它理出头绪来。
+于是瓦尔独自留下了，连小萨姆也磨磨蹭蹭蹭上了楼去凑热闹。这孩子朝枕头里一沉，寻思着方才那两个行凶的这会儿在哪里，他们为什么非挖出吉姆斯的秘密不可。正如丽琪先前说过的，雷尔斯通兄妹像是被人塞了一团硕大无朋的乱麻，两头全无，只余中段几截，便被吩咐道：去，把它理出头绪来。
 靴跟叩在石板上，橐橐作响。瓦尔小心地偏过头，竭力不皱眉。鲁珀特端着一盆水进来，水汽还在袅袅上腾。他臂弯里搭着毛巾，另一只手里是他们那只小小的急救箱。
 
 ===Original===
@@ -4334,7 +4334,7 @@ He stared up at the stone mantel. “Kids feel things a lot more than they’re 
 “你是说我在那回摔伤了？对。鲁珀特没打一声招呼就回了家，发现局面一塌糊涂。我躺在医院里，而照罗杰斯姨婆那段日子里反复念叨的说法，我本该待在某个管教所里。丽琪也因为心里想什么嘴上就说什么而丢了脸——她时不时就会这样。更有趣的是，我们的监护人拿我们的本钱买石油股票给自己取乐。不巧得很，我们名下的油井里压根儿没有石油。是啊，雷尔斯通家这摊子事，鲁珀特有一千个理由高兴不起来。
 “然后他就把我们一股脑儿带到了这儿。而我相信，在这儿的我们，至今仍处在被察看管教之中。”
 “这么说，你们不喜欢这儿？”
-“不喜欢？女士，‘喜欢’这个词太苍白了。倘若有把你盼望过的一切都用粉红丝带扎好，堆在你家门口送上门来，你会作何反应？”
+“不喜欢？女士，‘喜欢’这个词太苍白了。倘若有人把你盼望过的一切都用粉红丝带扎好，堆在你家门口送上门来，你会作何反应？”
 
 ===Original===
 “So,” she was staring into the fire, “that’s the way of it?”
@@ -4428,7 +4428,7 @@ When Ricky’s eyes involuntarily swept about the room, Val joined in the laught
 “Which scenes”﻿—Ricky’s eyes shone in the firelight﻿—“are those Dr. Richardson believes real?”
 “Well, he was very certain that the duel of the twin brothers must have occurred﻿—Why, Mr. Ralestone,” he interrupted himself as the stick Val was about to place on the fire fell from his hands and rolled across the floor. “Mr. Ralestone, what is the matter?”
 ===Chinese===
-“可他对新奥尔良及其历史的了解，如今除了一些生于斯长于斯的名门旧户，很少有人比得上。杜兰大学（Tulane University）的汉利·理查森（Hanly Richardson）博士向我保证，书中用的材料大多确凿可靠——历史上每一处细节都经得起核对。而且，正是理查森博士提出，其中几个场面必定实有其事，只是随着时光流逝，变成了某个人贵族家庭口耳相传的家史掌故。
+“可他对新奥尔良及其历史的了解，如今除了一些生于斯长于斯的名门旧户，很少有人比得上。杜兰大学（Tulane University）的汉利·理查森（Hanly Richardson）博士向我保证，书中用的材料大多确凿可靠——历史上每一处细节都经得起核对。而且，正是理查森博士提出，其中几个场面必定实有其事，只是随着时光流逝，变成了某个贵族家庭口耳相传的家史掌故。
 “故事的年代，正是路易斯安那从西班牙转入法国之手、继而归美国管辖的过渡时期，写的是新奥尔良战役前夕那几年。不巧的是，那几年兵荒马乱、世事翻覆。有些事情本可以成为满城争传的话柄，被那些爱嚼舌根的回忆录记上一笔，却被举国瞩目的大事吞没了。我相信，只有在各家私密的家族记事里，才能找到我要找的线索。”
 “是哪几个场面”——丽琪的眼睛在火光里闪闪发亮——“是理查森博士认为确有其事的？”
 “嗯，他非常肯定，那对孪生兄弟的决斗必定实有其事——哎呀，雷尔斯通先生，”瓦尔正要添进火里的那根柴从手中脱落，滚过地板，他连忙刹住话头。“雷尔斯通先生，您这是怎么了？”
@@ -4452,7 +4452,7 @@ Val kept his eyes upon the hearthstone. There was no stain there, but his vivid 
 Ricky stood up. “There is no need to ask, Mr. Creighton. My brother and I will be most willing to help you. Unfortunately, Rupert is very much immersed in a business matter just now, but Val and I will go through the papers we have.”
 ===Chinese===
 查丽蒂点点头。“奴隶们会把消息传开的，”她附和道，“还有发现那个受伤孪生兄弟的人。”
-瓦尔两眼盯着炉石。石上并没有血迹，可他活跃的想象力把那片灰色涂成了红色，就像那个寒冷的夜晚——女奴找来时，主人正躺在那里，兄弟的剑横在他身上。有人动用了失踪的雷尔斯通的那段故事。可时至今日，除了他们姐弟三人、查丽蒂、勒弗勒先生和几个黑人，还有谁知道那段往事？
+瓦尔两眼盯着炉石。石上并没有血迹，可他活跃的想象力把那片灰色涂成了红色，就像那个寒冷的夜晚——女奴找来时，主人正躺在那里，兄弟的剑横在他身上。有人动用了失踪的雷尔斯通的那段故事。可时至今日，除了他们兄妹三人、查丽蒂、勒弗勒先生和几个黑人，还有谁知道那段往事？
 “那您觉得，这样一桩事，也许能在当事人家族的文书里找到些记载？”丽琪问。她在椅子里探身向前，双唇微张，急切得很。
 “或者在记着同一时期的别家文书里。”克雷顿补充道。“我知道我这样问有失冒昧，只是不知道，这样一段记载会不会就藏在贵宅自家的档案之中。就我所见所闻，贵府当年在本城的事务中可是显赫得很——”
 丽琪站起身来。“不必多问了，克雷顿先生。我和我哥哥非常乐意帮您的忙。不巧鲁珀特眼下正埋头一件商务，不过瓦尔和我会把我们手头的文书翻检一遍。”
@@ -4563,7 +4563,7 @@ But he did make the mouth of the swamp-stream. Switching on the strong searchlig
 The muddy water was whipped into foam where it tore around shrub and willow. There were no longer any confining banks, only a waste of water glittering through the dark foliage. The drear habitat of the vultures was being swept bare by the scouring of the incoming streams, but its moldy stench still arose stronger than ever, as if some foulness were being stirred up from its ancient bed.
 ===Chinese===
 顺流而下时，瓦尔一路轻快自在。可当他奋力横渡，想寻到那条隐秘沼泽溪的河口时，小船险些倾覆。就这样，他还得用掌心挡开一个在水中浮浮沉沉的黑影，那一撞之力，震得他骨头生疼。
-但他到底还是到了沼泽溪口。他打开船头那盏强光探照灯，继续前进。此刻是逆流而行，仿佛每挣进一尺，就得先退上两尺。
+但他到底还是到了沼泽溪口。他打开船头那盏强光探照灯，继续前进。此刻是逆流而行，仿佛每挣进一英尺，就得先退上两英尺。
 泥浆似的河水在灌木和柳树间横冲直撞，搅起团团白沫。两岸再也约束不住水势，只剩白茫茫一片大水，在黑黢黢的枝叶间闪着微光。秃鹫们那片阴森的栖居地正被奔涌而入的水流冲刷得精光，那股霉腐的恶臭反倒比往日更烈，仿佛有什么污秽之物，正从它古老的巢穴里被翻搅起来。
 
 ===Original===
@@ -4908,7 +4908,7 @@ Ricky’s hands slid along his arm to the thing he had found. He could hear her 
 “All good families have curses,” he reminded her.
 ===Chinese===
 “我猜，又是那段快活海盗岁月留下的旧物呗。”
-“这儿还有别的。是个袋子吧，我看。呸！难闻死了！上头有个洞——哦，摸着一张钱。至少摸着像钱。袋里还有不少。”她把一枚约莫半美元大小的圆片按进瓦尔掌心。
+“这儿还有别的。是个袋子吧，我看。呸！难闻死了！上头有个洞——哦，摸着一枚钱。至少摸着像钱。袋里还有不少。”她把一枚约莫半美元大小的圆片按进瓦尔掌心。
 “海盗的赃财——”他接了话头。只要能让他们不去想自己身在何处、遭了什么，什么都欢迎。
 “瓦尔”——他听得见她不安地挪动——“还记得那句老话吗：‘八里亚尔银币——雷尔斯通家的命运？’”
 “名门世家都有诅咒，”他提醒她。
@@ -5071,7 +5071,7 @@ His eyes closed in spite of his efforts. He was back in the darkness where he co
 “一切都会好起来，”丽琪回到他身边时，瓦尔翻来覆去地说。“你瞧着吧。一切——都——会——好——的。”
 他再怎么强撑，眼睛还是合上了。他又回到了那片黑暗之中，在那里，他只觉出丽琪的双手紧紧包住他的手，暖烘烘的。
 
-## XVI Ralestones Stand Together / 雷尔斯通人团结一心
+## XVI Ralestones Stand Together / XVI 雷尔斯通人团结一心
 
 ===Original===
 “I like Louisiana,” drawled Holmes lazily from his perch on the window-seat. “The most improbable things happen here. One finds secret passages under houses and medieval war swords stuck in drains. Then there are ‘things that go boomp in the night,’ too. It might be worth settling down here﻿—”
@@ -5312,17 +5312,17 @@ It was Lucy of all people who aided fortune to give him his opportunity.
 
 “Ah don’ know. But I’se a-goin’ to fin’ out!” she stated with ominous determination. “How’s Ah a-goin’ to git mah ironin’ done when dere ain’t no heat fo’ de iron? Ah asks yo’ dat!”
 ===Chinese===
-“瓦尔先生，”此时汽车驶出私家车道的声音宣告进城一行人已经动身，露西在门口通报，“灯又灭啦。”
+“瓦尔少爷，”此时汽车驶出私家车道的声音宣告进城一行人已经动身，露西在门口通报，“灯又灭啦。”
 
 “保险丝又烧了？这礼拜第二根了。又是谁在搞鬼？”他问。
 
-“全怪这个不成器的东西！”她从蓬蓬松松的裙子后头，把她二儿子从藏身处拖了出来——一个巧克力色的小娃娃，大名堂而皇之叫作古斯塔夫·阿道弗斯，平日里都喊他“道夫”。这会儿他抽抽噎噎哭得正响，眼睛直勾勾地盯着瓦尔，仿佛瓦尔是鞑靼国来的总监刑官。“你自己跟瓦尔先生招来，你干了啥好事！”当妈的下令，还使劲摇了他一把，好叫命令更有分量。
+“全怪这个不成器的东西！”她从蓬蓬松松的裙子后头，把她二儿子从藏身处拖了出来——一个巧克力色的小娃娃，大名堂而皇之叫作古斯塔夫·阿道弗斯，平日里都喊他“道夫”。这会儿他抽抽噎噎哭得正响，眼睛直勾勾地盯着瓦尔，仿佛瓦尔是鞑靼国来的总监刑官。“你自己跟瓦尔少爷招来，你干了啥好事！”当妈的下令，还使劲摇了他一把，好叫命令更有分量。
 
-“我啥也没干，”道夫哭嚎着。“是萨姆，他给了我那个铜子儿，说，‘咱来玩个乐儿。’我就把铜子儿塞进那小窟窿里，然后娘就把我逮住了。”
+“俺啥也没干，”道夫哭嚎着。“是萨姆，他给了俺那个铜子儿，说，‘咱来玩个乐儿。’俺就把铜子儿塞进那小窟窿里，然后娘就把俺逮住了。”
 
 “露西，看着倒像是道夫吃了亏，”瓦尔说。“萨姆上哪儿去了？”
 
-“我不知道。可我非把他揪出来不可！”她撂下话，口气凶得瘆人。“灯灭了熨斗没热气，我的烫衣活儿还怎么干？我问你呢！”
+“俺不知道。可俺非把他揪出来不可！”她撂下话，口气凶得瘆人。“灯灭了熨斗没热气，俺的烫衣活儿还怎么干？俺问你呢！”
 
 ===Original===
 “There are some fuses in the pantry and Jeems will put one in for you,” Val promised.
@@ -5554,7 +5554,7 @@ The person he turned to was Jeems!
 
 他转身面向的那个人，正是吉姆斯！
 
-## XVII The Return of Rick Ralestone / 第十七章 里克·雷尔斯通的归来
+## XVII The Return of Rick Ralestone / XVII 里克·雷尔斯通的归来
 
 ===Original===
 Val ventured to break the sudden silence which resulted from Creighton’s astonishing statement.
@@ -5728,7 +5728,7 @@ With the impatience of one who has a good earthshaking shock ready to administer
 “An addition to the family,” puzzled Ricky. “What do you mean?”
 ===Chinese===
 “你出去兜风的工夫，我把祖业老宅保住了。今天下午，我们有过几位客人。”
-“客人？谁？”他刚开口，哥哥一皱眉，把他止住了。
+“客人？谁？”他刚开口，弟弟一皱眉，把他止住了。
 “哦，那事现在先不提，”瓦尔急忙说，“有更要紧的事得商量。今天下午你走之后，我们家添了一口人。”
 “添了一口人？”丽琪一头雾水。“什么意思？”
 
@@ -5739,11 +5739,11 @@ With the impatience of one who has a good earthshaking shock ready to administer
 With an impish grin Val had never seen on his face before, Jeems clicked his heels in a creditable imitation of a court bow.
 ===Chinese===
 “里克·雷尔斯通回来了，”瓦尔宣布。
-“瓦尔，你还是回床上去吧？”姐姐提议道。
+“瓦尔，你还是回床上去吧？”妹妹提议道。
 “先不忙，”他冲她一咧嘴。“我还没疯，也不说胡话。女士们，先生们，”瓦尔准备把一小时前克雷顿的那番话原样再演一遍，“请允许我介绍——罗德里克·圣让·德罗什·雷尔斯通，失踪的继承人！”
 吉姆斯咧嘴一笑，露出瓦尔从未见过的一副顽皮神情，咔的一声并拢脚跟，学了个挺像样的宫廷礼。
 
-## XVIII Rupert Brings Home His Marchioness / 第十八章 鲁珀特迎回他的侯爵夫人
+## XVIII Rupert Brings Home His Marchioness / XVIII 鲁珀特迎回他的侯爵夫人
 
 ===Original===
 “Such a nice domestic scene,” Val observed.
@@ -5754,8 +5754,8 @@ Ricky looked up from the bowl into which she was shelling peas. “Now just what
 ===Chinese===
 “好一派温馨的居家景象，”瓦尔发话道。
 丽琪正往碗里剥着豌豆，闻言抬起头来。“你这话究竟是什么意思？”她满腹狐疑地问。
-“没什么，什么意思也没有。如今在这个家里，我简直一句话都说不得，一说你就疑心里头藏着圈套，”她弟弟抱怨道。他把罗德替他支好的画板挪动了一两英寸。瓦尔的胳膊虽然总算摘了吊带，可不到万不得已，仍是不许动用的。
-“哼，那天下午，你让失踪的继承人露了面，活像从帽子里变出只兔子来——”他姐姐起了个头。
+“没什么，什么意思也没有。如今在这个家里，我简直一句话都说不得，一说你就疑心里头藏着圈套，”她哥哥抱怨道。他把罗德替他支好的画板挪动了一两英寸。瓦尔的胳膊虽然总算摘了吊带，可不到万不得已，仍是不许动用的。
+“哼，那天下午，你让失踪的继承人露了面，活像从帽子里变出只兔子来——”他妹妹起了个头。
 
 ===Original===
 “Rod,” Val called down to where their cousin was busied over the stretching of the new badminton net, “did you hear that? She referred to you as a rabbit﻿—deliberately.”
@@ -5800,7 +5800,7 @@ Rod nodded and Ricky sat up. “Don’t be silly,” she said, “we’re comfor
 
 ===Chinese===
 “黄色，耳朵背后再簪上几朵百合，”他冲丽琪咧嘴一笑。“总得给他们点东西好瞪着眼睛瞧；反正他们横竖都要稀罕得不行的。”
-“可不是，‘失踪的子爵’嘛，”瓦尔附和道。“当然啦，你其实跟我一样，也不过是个勋爵，可说成‘失踪的子爵’要风光得多。反正你要跟鲁珀特和家运（the Luck）平分风头，最好还是把我那条还没怎么泛黄的法兰绒裤子拿去穿吧。”
+“可不是，‘失踪的子爵’嘛，”瓦尔附和道。“当然啦，你其实跟我一样，也不过是个勋爵，可说成‘失踪的子爵’要风光得多。反正你要跟鲁珀特和家运平分风头，最好还是把我那条还没怎么泛黄的法兰绒裤子拿去穿吧。”
 罗德摇了摇头。“这回我有自个儿的了。昨天我进城置办去了。也该轮到我添衣裳啦。你哥哥叫我给你捎几件衬衫，我就捎了。露西给搁在最上头那格抽屉里了。”
 “别告诉我，”瓦尔一听这消息顿时来了精神，“咱们居然又买得起新衣裳了？”
 罗德点了点头，丽琪一下子坐直了。“别犯傻啦，”她说，“咱们如今日子过得挺宽裕。鲁珀特在写书，沼泽里又有着石油什么的，哎呀，咱们还有什么可愁的？明年秋天罗德要上大学，我要去学服装设计的课程，鲁珀特要再写一本书，还有——还有——”霍姆斯走到露台上，她的即兴才情这才词穷。
@@ -5840,7 +5840,7 @@ Holmes got up abruptly. “Well, I’ll be drifting. When is this binge of yours
 ===Chinese===
 “我真不知道该怎么谢你才好，”男孩刚一开口，霍姆斯便半真半假地朝他皱起了眉头。“得了，别来这一套。其实我是在帮芬的忙，不过这话你犯不上说给他听。你可知道，查丽蒂跟你哥哥要出去多久？”
 “不知道。不过吃午饭的时候他们总会回来的，”丽琪说。“前提是他们还惦记着午饭——近来他俩啊，一个个都神思恍惚的。昨晚瓦尔出去叫他们吃晚饭，足足花了五分钟，才把人从花园里请出来。”
-“五分钟？只怕要往十分钟上数，”她弟弟嗤笑道。
+“五分钟？只怕要往十分钟上数，”她哥哥嗤笑道。
 霍姆斯蓦地站起身。“好了，我遛达去了。你们这场大宴几时开席？”
 
 ===Original===

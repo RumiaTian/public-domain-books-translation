@@ -188,7 +188,7 @@ That question was answered almost as it flashed into Dane’s mind. But no Salar
 
 法什多安坐于位，随身物件一一铺排停当，戴恩不着痕迹地清点，确信议事人员已然到齐。按特拉斯特·卡姆的记录，七个氏族分治这片沿海疆土，此刻七位族长俱在——足见这场会议的分量，因为其中几个氏族，在盾徽和平的半径之外，眼下八成正打着凶狠的血仇。没错，七个都到了。可圈中还空着一张凳子，正与范·赖克隔圈相对。一张空凳——姗姗来迟者是谁？
 
-这个问题几乎在闪进戴恩脑海的同时就有了答案。进门的却不是哪位萨拉基小领主。即便辨出了来人外衣上那醒目徽记的含义，戴恩的自制仍把他钉在原地。商人——而且不止是商人，是公司的人！可为什么——又怎么来的？各大公司只猎大买卖——这颗星球是开放给自由商人的，也就是星航路上的独立户。论法论理，公司的人在此地没有半点立足资格。除非——在一张他竭力绷得与范同样无波的睑脸背后，戴恩思绪飞驰。特拉斯特·卡姆以自由商人身份竞得萨戈尔开发权时，这颗星球唯一可外销的产物还只有香水——在各家公司看来，不过桩不起眼的小生意。随后科罗斯宝石出土，在大人物眼里，萨戈尔的分量必定一飞冲天。巡逻队关于林博的报告一发回总部，他们多半就得了卡姆的死讯。各家公司在自家的情报与谍报网上从不吝啬。而特拉斯特·卡姆一死无嗣，他们便觑准时机，长驱而入。只可惜——戴恩咬紧了牙——如今他们连一丝机会的鬼影都没有了。依法而论，萨戈尔只有一位商人，那就是「太阳女王号」，杰利科船长手里有巡逻队签押的存档为凭。眼下这个星际太阳公司（Inter-Solar）的家伙唯一该做的，就是知趣告退，另觅地方偷猎去。
+这个问题几乎在闪进戴恩脑海的同时就有了答案。进门的却不是哪位萨拉基小领主。即便辨出了来人外衣上那醒目徽记的含义，戴恩的自制仍把他钉在原地。商人——而且不止是商人，是公司的人！可为什么——又怎么来的？各大公司只猎大买卖——这颗星球是开放给自由商人的，也就是星航路上的独立户。论法论理，公司的人在此地没有半点立足资格。除非——在一张他竭力绷得与范同样无波的脸孔背后，戴恩思绪飞驰。特拉斯特·卡姆以自由商人身份竞得萨戈尔开发权时，这颗星球唯一可外销的产物还只有香水——在各家公司看来，不过桩不起眼的小生意。随后科罗斯宝石出土，在大人物眼里，萨戈尔的分量必定一飞冲天。巡逻队关于林博的报告一发回总部，他们多半就得了卡姆的死讯。各家公司在自家的情报与谍报网上从不吝啬。而特拉斯特·卡姆一死无嗣，他们便觑准时机，长驱而入。只可惜——戴恩咬紧了牙——如今他们连一丝机会的鬼影都没有了。依法而论，萨戈尔只有一位商人，那就是「太阳女王号」，杰利科船长手里有巡逻队签押的存档为凭。眼下这个星际太阳公司（Inter-Solar）的家伙唯一该做的，就是知趣告退，另觅地方偷猎去。
 
 ===Original===
 But the I-S man appeared to be in no haste to follow that only possible course. He was seating himself with arrogant dignity on that unoccupied stool, and a younger man in I-S uniform was putting before him the same type of equipment Dane had produced for Van Rycke. The Cargo-master of the *Solar Queen* showed no surprise, if the Eysies’ appearance had been such to him.
@@ -226,7 +226,7 @@ It was Paft who broke in before Halfer’s spokesman could reply.
 A murmur approved that tart comment. “Until the shadow of the shield is not.” They had until noon. Van Rycke arose and Dane gathered up his chief’s possessions. With the same superiority to his surroundings he had shown upon entering, the Cargo-master left the enclosure, the Eysies following. But they were away from the clearing, out upon the road back to the *Queen* before the two from the Company caught up with them.
 
 ===Chinese===
-「女王号」的货管长没有答话。他隔着圆圈直勾勾盯住那公司的人。戴恩急切地等着。I-S 到底*究竟*打算怎么接这一招？
+「女王号」的货管长没有答话。他隔着圆圈直勾勾盯住那公司的人。戴恩急切地等着。I-S *究竟*打算怎么接这一招？
 
 可那家伙偏偏备好了现成的答词。「诸位氏族之父，此地确实有了两个声音，而依权利与惯例，本该只有一个。但此事可由我们两家自行裁断。请准许我们退出诸公眼前，私下相商。届时回到你们面前的那个声音，便是真声，从此再无分裂——」
 
@@ -340,7 +340,7 @@ But the scents of Sargol had apparently intoxicated him, shearing away his solid
 
 「怎么说？」（莫非这是每位船长词汇表里的主题词？）
 
-「您稍等。」戴恩答道，全无向这位伊西佬军官献上敬称的意思。在「太阳女王号」上近一个特拉年的历练，早已给他种下了对自家这一脉体系的自豪。自由商人只听命于自己的长官——在地上也好，在群里也罢——对谁都不必俯首，任凭各大公司用多少纪律和官样礼数去装点他们的权势。
+「您稍等。」戴恩答道，全无向这位伊西佬军官献上敬称的意思。在「太阳女王号」上近一个特拉年的历练，早已给他种下了对自家这一脉体系的自豪。自由商人只听命于自己的长官——在地上也好，在群星里也罢——对谁都不必俯首，任凭各大公司用多少纪律和官样礼数去装点他们的权势。
 
 他料想 I-S 的军官们听了这样的回答多半会掉头就走。让一位公司船长干等自由商人的方便，必定窝火到了极点。而这一位偏偏就这么等着——这表明「女王号」的船员们在接下来的任何交易里，没准还真占着上风。与此同时，伊西佬一行在下面干冒火，阿里倚着出舱口吹口哨，手里摆弄着麻醉枪，戴恩则观察起草林来。他的靴尖碰到出舱口内沿的一个小包，便询问地看了看它，又看看阿里。
 
@@ -1150,7 +1150,7 @@ So they made plans and then separated to sleep out the rest of the night. Dane k
 
 船长指间转着一尊造型优美的阿斯特拉双角兽（Astran duocorn）。「在这儿把这些换掉可惜了。」他出声沉吟。「帕夫特也好，哈尔弗也好，赏识得了香气以外的东西吗？」
 
-威克斯腼腆地笑了。「这箱子我已经装满了，长官。本来打算冒险呈给范·赖克先生碰碰运气。我再雕一套就是了。眼下嘛——它们是香木雕的，对「女王号」说不定比对别处值钱得多。至少伊西佬可拿不出这样的东西来显摆！」他末了迸出一句实心实意的自豪。
+威克斯腼腆地笑了。「这箱子我已经装满了，长官。本来打算冒险呈给范·赖克先生碰碰运气。我再雕一套就是了。眼下嘛——它们是香木雕的，对『女王号』说不定比对别处值钱得多。至少伊西佬可拿不出这样的东西来显摆！」他末了迸出一句实心实意的自豪。
 
 「他们确实拿不出！」范·赖克当仁不让地给了这份荣誉。
 
@@ -1166,7 +1166,7 @@ A loss of a certain number of miners or fishers had been preseen as the price on
 ===Chinese===
 可清晨只捎来三三两两的低阶氏族族人，做的买卖寥寥，带来的倒是消息。风暴祭司以中立仲裁者的身份，把科罗斯采场瓜分了。氏族族人在各自族长亲自督阵下，正忙着猎采宝石。特兰人从零星口信里拼凑出：这般大规模的寻宝，此前从未有过先例。
 
-入夜之前，又来了别样的消息，寒得多人。帕夫特——本地区萨戈尔两大族长之一——在督率封臣于一段新发现的、宝石遍陈的浅滩水域作业时，遭戈尔普袭击身亡。萨拉基人在浅水里反常的频繁活动，反过来把一队队聪明而凶恶的爬虫引到了现场；它们先无声而有效地干掉了陆地居民的哨卫，再扑向苦干的采宝主力，重击一记，杀完便遁，萨拉基人连像样的防御都来不及组织。
+入夜之前，又来了别样的消息，寒人得多。帕夫特——本地区萨戈尔两大族长之一——在督率封臣于一段新发现的、宝石遍陈的浅滩水域作业时，遭戈尔普袭击身亡。萨拉基人在浅水里反常的频繁活动，反过来把一队队聪明而凶恶的爬虫引到了现场；它们先无声而有效地干掉了陆地居民的哨卫，再扑向苦干的采宝主力，重击一记，杀完便遁，萨拉基人连像样的防御都来不及组织。
 
 折损若干采宝者或渔人，原在预料之中，是大宗收购科罗斯必付的代价。可一位族长之死完全是另一回事，余波远远超出死亡本身。消息传到「女王号」周围的萨拉基人耳中，他们便悄然融进草林，特兰人头一回感到摆脱了窥伺的目光。
 
@@ -1242,7 +1242,7 @@ Ali was grinning and little Weeks tightened his weapon belt with a touch of swag
 ===Chinese===
 年少的准族长忙不迭禀明货管长：此事无须劳烦资深的天空领主们。事实上那将逾越习俗——这样的狩猎，理当留给年少武士，好让他们挣得荣光，来日能在「命名礼」的火堆前以男子汉的身份站立。因此——格罗夫特的拇指利爪伸到极长，用它一个个点定他早已相中的特兰人——让这一个、那一个、那一个，再加第四个，今日午后一小时整备齐，与萨拉基猎队会合，管教深水里那些黏滑奸诈的潜伏者，受一顿早就该受的教训。
 
-萨拉基克的选择无一失手地落在全船最年少的一批成员身上——阿里、里普、戴恩，依次点到——只一处例外：他的第四人补的是贾斯珀·威克斯。也许因为这加油工天生的苍白肤色和单薄身量，在异族人眼里显得比实际年龄更轻。无论如何，格罗夫特已把话挑明，他选的就是这几人，而戴恩知道，「女王号」的军官们不会提出任何可能搅乱这层微妙有利关系的异议。
+萨拉基克的选择无一失手地落在全船最年少的一批成员身上——阿里、里普、戴恩，依次点到——只一处例外：他的第四人补的是贾斯珀·威克斯。也许因为这注油工天生的苍白肤色和单薄身量，在异族人眼里显得比实际年龄更轻。无论如何，格罗夫特已把话挑明，他选的就是这几人，而戴恩知道，「女王号」的军官们不会提出任何可能搅乱这层微妙有利关系的异议。
 
 范·赖克确实讨了一项让步，对方勉强应允。他获准船员携带麻醉枪。尽管萨拉基人——显然是出于某种根深蒂固的古老公约——坚决反对用网与爪刀这对决斗兵器之外的任何东西，猎杀他们宿古的仇敌。
 
@@ -1264,7 +1264,7 @@ The water was a dull, metallic gray, broken by great swaths of purple as if an a
 
 渐渐地，草树开始现出零落的缺口，丛簇之间露出空地，到最后林子只剩三三两两的树丛，特兰人随行的那队人走上一条小径，径上覆着齐膝高的黄红色蕨草。多数萨拉基人携着未点燃的火把，有的四五支捆作一束，仿佛猎戈尔普非得入夜之后才可进行。而他们登上一道高地、望见萨戈尔的一片海时，下午也确实已经相当晚了。
 
-海水是一种沉暗的金属灰，大绺大绺的紫色划破其间，仿佛哪位画家信手把蘸满颜色的画笔甩了上去。红色砂砾的海滩被阳光下闪烁的金屑提亮，一直铺到细浪的边缘——浪头只在地球的弧线上懒懒地碎开。远处，大群岛屿鳞次栉比地隆起——冠顶着草树，一齐在海风里翻涌如波。
+海水是一种沉暗的金属灰，大绺大绺的紫色划破其间，仿佛哪位画家信手把蘸满颜色的画笔甩了上去。红色砂砾的海滩被阳光下闪烁的金屑提亮，一直铺到细浪的边缘——浪头只在大地的弧线上懒懒地碎开。远处，大群岛屿鳞次栉比地隆起——冠顶着草树，一齐在海风里翻涌如波。
 
 ===Original===
 They came out upon the beach where one of the purple patches touched the shore and Dane noted that it left a scummy deposit there. The Terrans went on to the water’s edge. Where it was clear of the purple stuff they could get a murky glimpse of the bottom, but the scum hid long stretches of shoreline and outer wave, and Dane wondered if the gorp used it as a protective covering.
@@ -1286,7 +1286,7 @@ The native gazed somewhat indifferently at the branch. “Tansil,” he answered
 Weeks now went along the tide line on his own quest, Dane trailing him. At the end of a quarter hour when a hail summoned them back to the site of the now-lighted fire, they had some ten pieces of the tansil wood between them. The finds ranged from a three-foot section some four inches in diameter, to some slender twigs no larger than a writing steelo—but all with high polish, the warm flame coloring. Weeks lashed them together before he joined the group where Groft was outlining the technique of gorp hunting for the benefit of the Terrans.
 
 ===Chinese===
-加油工的眼睛一亮，弯腰把它拾起。别的枝条都是草树木料，这一根却另有来头。在漂白的柴堆里，它鲜亮得如一簇火焰——那是刺目的猩红。威克斯把它在手里翻来覆去，手指恋恋地抚过完美的纹理。即便这般未加工的形态，它也自有其美。他拦住一个刚又抱来一捆柴的萨拉基克。
+注油工的眼睛一亮，弯腰把它拾起。别的枝条都是草树木料，这一根却另有来头。在漂白的柴堆里，它鲜亮得如一簇火焰——那是刺目的猩红。威克斯把它在手里翻来覆去，手指恋恋地抚过完美的纹理。即便这般未加工的形态，它也自有其美。他拦住一个刚又抱来一捆柴的萨拉基克。
 
 「这是什么？」他结结巴巴地说着贸易语。
 
@@ -1430,7 +1430,7 @@ Ali ran and with a leap covered the last few feet, landing reckless knee deep in
 
 浪溅的礁石阵线上乱作一团，他根本无从判断战局如何。但到目前为止，戈尔普毫无罢手的意思。
 
-又一声尖叫把戴恩从凝神里震了出来。这一声，他敢肯定，不是出自任何萨拉基人的喉咙。他站起身。里普的位置在他隔四个人之外。没错，那高个子见习领航员在那儿，火光勾出他的轮廓。阿里？不在——那是轮机见习生。威克斯呢？威克斯正沿着礁石往岸边择路而回，浑身上下每一根线条都写着急切。尖叫第二度响起，把特兰人冻在了原地。
+又一声尖叫把戴恩从凝神里震了出来。这一声，他敢肯定，不是出自任何萨拉基人的喉咙。他站起身。里普的位置在他隔四个人之外。没错，那高个子见习领航员在那儿，火光勾出他的轮廓。阿里？不是他——轮机见习生就在那儿。威克斯呢？威克斯正沿着礁石往岸边择路而回，浑身上下每一根线条都写着急切。尖叫第二度响起，把特兰人冻在了原地。
 
 「回来——！」那是威克斯，朝岸上、朝礁石环护之内什么扑腾的东西猛烈打手势。先前添火的少年萨拉基人此刻都聚到了水边。
 
@@ -1694,7 +1694,7 @@ Dane, his queasiness growing every second, was not attending until he heard a bi
 
 那一口火烧火燎，险些把戴恩呛出来，但他硬汉似的咽了下去，听天由命——酒像酸液一样烧过喉咙、落进肚腹，同他吃下的菜肴煎熬地搅在一处。威克斯的瘦脸煞白，而戴恩带着一丝幸灾乐祸注意到，阿里不声不响地抠住了案板，指节顶得一粒粒发亮——证明世上*确有*能搅乱泰山崩于前不改色的卡米尔的东西。
 
-所幸他们*无须*像格罗夫特那样一口饮干那流碗。礼节性的一口即算数，戴恩感激地坐下——心里却对未来悬着一块不安。
+所幸他们*无须*像格罗夫特那样一口饮干那满斟的酒杯。礼节性的一口即算数，戴恩感激地坐下——心里却对未来悬着一块不安。
 
 格罗夫特正要返回高座，来了一个谁也没料到的岔子。一名信使在仆役间穿行而至，对族长低语，族长朝特兰人瞥了一眼，点了点头。
 
@@ -1946,7 +1946,7 @@ Rip’s sunniness clouded. “Supplies have given out. Weeks had an idea—but i
 
 「买卖怎么样了？」
 
-里普的晴朗蒙上了云。「货都出清了。威克斯出了个主意——可那换不来科罗斯。他着迷的那种红木，他说动了范往货舱里装了一批，反正科罗斯宝石已够抵这趟航程。幸而氏族族人肯拿普通贸易货换那木头，威克斯认为它在特拉卖得动。它硬得能车出钢刀刀刃，可一经固化又轻巧顺手。古怪的料子，颜色也惹眼。围着格罗夫特城的那圈栅寨立了快一百年，一根木头都不见朽痕！」
+里普的晴朗蒙上了云。「货都出清了。威克斯出了个主意——可那换不来科罗斯。他着迷的那种红木，他说动了范往货舱里装了一批，反正科罗斯宝石已够抵这趟航程。幸而氏族族人肯拿普通贸易货换那木头，威克斯认为它在特拉卖得动。它坚韧得能让钢刀卷刃，可一经固化又轻巧顺手。古怪的料子，颜色也惹眼。围着格罗夫特城的那圈栅寨立了快一百年，一根木头都不见朽痕！」
 
 「范在哪儿？」
 
@@ -1976,7 +1976,7 @@ The Terran Traders were protesting some course of action that the Salariki were 
 ===Chinese===
 他们按积载规则把下层货舱塞得严严实实，锁上舱盖，范·赖克才从风暴祭司的会上回来。货管长回来时，身后跟着两名仆役，两人抬着一只箱子。
 
-可在范·赖克的态度里，最熟悉他的人一眼便读出：他对上午这桩差事并不痛快。为免随行的风暴祭司们对飞船内部的腌臜有所不快，杰利科船长和斯廷·威尔科克斯到空地上去迎接。戴恩从舱口望过去，心里明白，以他眼下这贱民身份，凑近了去并不明智。
+可在范·赖克的态度里，最熟悉他的人一眼便读出：他对上午这桩差事并不痛快。为免随行的风暴祭司们对飞船的气味有所不快，杰利科船长和斯廷·威尔科克斯到空地上去迎接。戴恩从舱口望过去，心里明白，以他眼下这贱民身份，凑近了去并不明智。
 
 特兰商人们正抗辩着一桩萨拉基人执意要行的举措。到头来土著赢了，科斯蒂被唤来，把仆役抬来的那只箱子搬上船。眼看箱子安全进了飞船，异族人们才离去；可范·赖克眉头紧锁，上坡道时，杰利科的手指在腰带上敲着一串急鼓。
 
@@ -2366,7 +2366,7 @@ Yet the cat was nowhere in the tiny cabin and it had no concealed hiding place. 
 
 「我说了他敲门不应。我没开门——」话音未落，阿里已经折回走廊原路而去，戴恩紧随其后，两人心里都揣着同一个不受欢迎的解释。行至门板附近，他们听见的动静更坐实了恐惧——一声低沉的呻吟，从难以忍受的疼痛里绞出来。戴恩一把推开滑动门。
 
-陶已从凳上滑落到地板。他双手抱着头，头颅左右翻滚，仿佛想按住某种剧痛。戴恩扒下医生的贴身衣。无须细查——克雷格·陶喉底的小窝里，那洩密的红斑赫然在目。
+陶已从凳上滑落到地板。他双手抱着头，头颅左右翻滚，仿佛想按住某种剧痛。戴恩扒下医生的贴身衣。无须细查——克雷格·陶喉底的小窝里，那泄密的红斑赫然在目。
 
 「辛巴德！」戴恩环视舱室。「辛巴德是不是从你身边溜出去了？」他冲一脸茫然的阿里质问。
 
@@ -2980,7 +2980,7 @@ Ali stared at him and Rip, to Dane’s surprise, did not immediately repudiate t
 
 阿里瞪着他，而令戴恩吃惊的是，里普并没有立刻否掉这个念头。
 
-「麻醉枪是必带的，」副领航员顿了顿才说。「他们认出我们是谁的那一刻，我们总得有所防备。再说水培舱几分种内可重装不好，何况还得给昏迷的同伴续着氧。若能断掉氧、穿着宇宙服作业，活计就快得多——可以在降落前先清舱，落地后即刻重装。可眼下这条路，只能零敲碎打地干。至于有没有麻烦，全看站上驻的是什么人。」
+「麻醉枪是必带的，」副领航员顿了顿才说。「他们认出我们是谁的那一刻，我们总得有所防备。再说水培舱几分钟内可重装不好，何况还得给昏迷的同伴续着氧。若能断掉氧、穿着宇宙服作业，活计就快得多——可以在降落前先清舱，落地后即刻重装。可眼下这条路，只能零敲碎打地干。至于有没有麻烦，全看站上驻的是什么人。」
 
 ===Original===
 “We had better break out the suits now,” Ali added to Rip’s estimate of the situation. “If we set down and pile out wearing suits at once it will build up our tale of being poor wrecked spacemen—”
@@ -3086,7 +3086,7 @@ Rip’s lips were compressed, he made quick calculations. And Dane saw that, tho
 
 「报明身份——」嗡鸣拔高了调门。
 
-里普双唇紧抖，飞速心算。戴恩看在眼里：杰利科固然是一船之主，里普却也十足有本事踏着船长的靴印走下去了。
+里普双唇紧抿，飞速心算。戴恩看在眼里：杰利科固然是一船之主，里普却也十足有本事踏着船长的靴印走下去了。
 
 ===Original===
 There was a sudden silence in the cabin—the demand had stopped. The agents below must now have realized that the ship with the distress signals blazing on her nose was not going to reply. Dane found he could not watch the visa plate now, Rip’s hands about their task filled his whole range of sight.
@@ -3118,7 +3118,7 @@ Dane matched his smile. “Too bad we didn’t have someone out there with a tri
 
 「尾鳍着陆，兄弟！四点满分，一气到底！」
 
-里普抬头瞥了一眼，咧嘴一笑，又是平日的他了。「真该录下这一手，等我考晋级的时候放给贸易法庭看。」
+里普抬头瞥了一眼，咧嘴一笑，又是平日的他了。「真该录下这一手，等我参加晋级考核的时候放给贸易法庭看。」
 
 戴恩报以微笑。「可惜外头没人架一台三维摄录机（tri-dee）。」
 
@@ -3374,7 +3374,7 @@ Not knowing just how many of the supply tins were needed, he worked on transferr
 ===Chinese===
 可里普和阿里一走，年轻的货管见习生便开始觉得这圆罩成了个闹鬼的地方。他把密封容器从储存架上一格格搬下，码上小手推车，推到楼梯脚下，再两个一组、一组组往上扛。
 
-气流在窄廊里穿梭，沙沙地响成一片低鸣，他却竖着耳朵在搜寻别的什么——搜寻不是自己的脚步声，搜寻衣料蹭过舱壁那露馅的沙沙——甚至一声耳语。他一次又一次猛地顿住细听——总觉得那类声音里最细的一丝曾飘进耳中。等欢迎信号从野战头盔的通信器里传来时，他面前已排好了一打容器。把圆罐转运进闸室、退出来、再开外门，费不了多少工夫。可守在那儿的当口，他仍在等一个迟迟不来的声音——那证明：站里除他之外，还有人能自由走动。
+气流在窄廊里穿梭，沙沙地响成一片低鸣，他却竖着耳朵在搜寻别的什么——搜寻不是自己的脚步声，搜寻衣料蹭过舱壁那露馅的沙沙——甚至一声耳语。他一次又一次猛地顿住细听——总觉得那类声音里最细的一丝曾飘进耳中。等期盼已久的信号从野战头盔的通信器里传来时，他面前已排好了一打容器。把圆罐转运进闸室、退出来、再开外门，费不了多少工夫。可守在那儿的当口，他仍在等一个迟迟不来的声音——那证明：站里除他之外，还有人能自由走动。
 
 吃不准究竟要用多少供应罐，他索性把储存架上的存货全数转运到上层走廊和闸室。还剩六罐没倒腾完，里普捎来话，说这就进来。
 
@@ -3816,7 +3816,7 @@ At the first crack of its opening Queex turned with one of those bursts of astou
 The air was not as fresh as it had been when the plants were there. And the vats which had taken the places of the banked greenery were certainly nothing to look at. Queex humped itself into a clod of blue, immovable, halfway down the aisle.
 
 ===Chinese===
-两人一凑近，胡蝙蝠便扁平扁地贴向地板，尖声嘶起它的战吼，朝他们的靴子啐唾沫，利爪随即在那层结实的金属硬皮上刮出道道光痕。不过它虽摆好了拼斗的架势，却毫无退意，这一点戴恩暗暗庆幸。他赶紧按下开闩，拽开舱板。
+两人一凑近，胡蝙蝠便扁扁地贴向地板，尖声嘶起它的战吼，朝他们的靴子啐唾沫，利爪随即在那层结实的金属硬皮上刮出道道光痕。不过它虽摆好了拼斗的架势，却毫无退意，这一点戴恩暗暗庆幸。他赶紧按下开闩，拽开舱板。
 
 门缝才裂开一线，奎克斯便又爆出那种惊人的速度，转身抢进，对两个人的怨气忘了个精光。它从一道戴恩原以为塞不下它那臃肿身子的窄缝里挤了进去。两人贴着门边闪身跟入，把舱板关了个严实。
 
@@ -3962,7 +3962,7 @@ They followed Weeks’ order. The Hoobat was no longer lethargic. It was raising
 Tipped out of its cage the Hoobat scuttled forward, straight for the panel which opened on the large cargo space and there waited, as if for them to open the portal and admit the hunter to its hunting territory.
 
 ===Chinese===
-偏是在通往货舱层的梯子上，辛巴德犯了了犟。它四脚钉地，冲着再往下一步的方向嚎，直到戴恩靠挽具把它拽着走。
+偏是在通往货舱层的梯子上，辛巴德犯了犟。它四脚钉地，冲着再往下一步的方向嚎，直到戴恩靠挽具把它拽着走。
 
 「快看奎克斯！」
 
@@ -4192,7 +4192,7 @@ It was the ship’s intercom bringing Ali’s voice from the engine room which b
 
 他们那份罪状清单的机械复读早已成了旧闻，大多下了以太。从他拾到的种种蛛丝马迹看，在当局眼里他们已经失踪。可反过来，巡逻队也许真如其宣传所言料事如神，「女王号」正在一头扎进陷阱。只是他们别无选择。
 
-打破控制舱里这份凝专注的，是船上内线里从轮机舱传来的阿里的声音。
+打破控制舱里这份凝神专注的，是船上内线里从轮机舱传来的阿里的声音。
 
 ===Original===
 “Weeks down!”
@@ -5134,7 +5134,7 @@ Having seen that Ali and Rip appeared to have the situation in hand, Dane turned
 ===Chinese===
 走廊尽头，是被困在楼里、听到爬行车撞门而逃难似的一窝蜂躲过来的工作人员和访客。一见两名宇宙服商人架着昏迷的医生稳步进逼，这些人纷纷扑倒在地——那两位借着腰带上的低功率反重力装置分担了医生大半体重，各腾出一只手握一支麻醉枪。而且他们毫不迟疑地用了——对着塔楼的合法主人们一路喷洒，直到人人横陈不动。
 
-眼见阿里和里普控制住了局面，戴恩转身干起他自封的活计。他挂上倒挡，凭着在林博崎岖地面上练出的熟巧一路倒腾，直到大门被他重新顶拢。随后他调转车身，让这堆钢铁结结实实堵死门洞，为接下来那段千金难买的时光上一道门闩。除非用喷焰器开足功率切进来，此刻谁也别想破门。
+眼见阿里和里普控制住了局面，戴恩转身干起他自封的活计。他挂上倒挡，凭着在林博崎岖地面上练出的熟巧一路倒腾，直到大门被他重新顶拢。随后他调转车身，让这堆钢铁结结实实堵死门洞，为接下来那段千金难买的时光上一道门闩。除非用喷焰切割器开足功率切进来，此刻谁也别想破门。
 
 ===Original===
 He climbed out of the machine, to discover, when he turned, that the trio from the *Queen* had disappeared—leaving all possible opposition asleep on the floor. Dane clanked on to join them, carrying in plated fingers their most important weapon to awake public opinion—an improvised cage in which was housed one of the pests from the cargo hold—the proof of their plague-free state which they intended Hovan to present, via the telecast, to the whole system.
@@ -5160,7 +5160,7 @@ Dane did not answer. For he was very much occupied with another problem. On the 
 Afraid of overbalancing in the bulky suit Dane did not lean forward to stare up into the shaft. But, as his uncertainty reached a fever pitch, the platform descended and he took two steps forward into temporary safety, still clutching the cage. At the first try the thick fingers of his gloved hand slipped from the lever and he hit it again, harder than he intended, so that he found himself being wafted upward with a speed which did not agree with a stomach, even one long accustomed to space flight. And he almost lost his balance when it came to a stop many floors above.
 
 ===Chinese===
-戴恩没有答话。他正被另一个问题占满。在他方才费尽力气封死的那两扇铜门上，一个暗红的圆圈正洇开，飞速化作一圈灼目跳动的白炽。他们*果真*把喷焰器架上来了！警察破门的工夫不会太长。那升降台——
+戴恩没有答话。他正被另一个问题占满。在他方才费尽力气封死的那两扇铜门上，一个暗红的圆圈正洇开，飞速化作一圈灼目跳动的白炽。他们*果真*把喷焰切割器架上来了！警察破门的工夫不会太长。那升降台——
 
 生怕一身笨重失了平衡，戴恩没敢探身往井里张望。可就在他的忐忑烧到顶点时，平台降了下来，他抢前两步踏进暂时的安全，笼子仍攥在手里。第一下，手套的厚手指从操纵杆上打了滑；他再一记砸下去，力道猛过了头，整个人便被托着往上飘，那速度，连一副早已惯于宇航的胃都消受不起。到得几十层楼上骤停，他险些栽出去。
 
@@ -5248,7 +5248,7 @@ Ali made an abrupt gesture. “Make sure,” he ordered, following the man into 
 Ali appeared in the doorway. “Bring Hovan in here.” Together Rip and Dane carried the Medic into a smaller chamber where they found Ali and the tech busy lashing a small, lightweight tube chair to a machine which, to their untutored eyes, had the semblance of a collection of bars. Obeying instructions they seated Hovan in that chair, fastening him in, while the Medic continued to slumber peacefully. Uncomprehendingly Rip and Dane stepped back while, under Ali’s watchful eye, the Com-tech made adjustments and finally snapped some hidden switch.
 
 ===Chinese===
-「比方说，一对翅膀？」戴恩忍不住刻薄。二十来层楼下、门上那圈白炽的记忆还烙在他脑子里。商人们为拖延他们布下这重重路障，警察和巡逻队一路打将过来，脾气只会更坏。倘若歹人们在得到公正听证之前就被追上，对「女王号」的人而言，结局绝不会美妙。
+「比方说，一对翅膀？」戴恩忍不住刻薄。二十来层楼下、门上那圈白炽的记忆还烙在他脑子里。商人们为拖延他们布下这重重路障，警察和巡逻队一路打将过来，脾气只会更坏。倘若这伙亡命徒在得到公正听证之前就被追上，对「女王号」的人而言，结局绝不会美妙。
 
 阿里出现在门口。「把霍万抬进来。」里普和戴恩合力把医生抬进一间小些的屋子——只见阿里正和那技术员忙着把一张轻巧的管椅捆上一台机器。在他们外行眼里，那机器就是一堆铁条的集合。依着指点，他们把霍万安置进椅子、扣牢，医生兀自酣睡。里普和戴恩一头雾水地退开，阿里虎视眈眈地盯着，通信员调了又调，最后啪地扳下一枚藏着的开关。
 
@@ -5478,7 +5478,7 @@ Privately Dane agreed with that. He hoped that Weeks would decide to hold out—
 ===Chinese===
 「限时五分钟，开舱。你们的人已被拿下。五分钟内开舱投降。」
 
-阿里嗤笑。「他打算怎么兑现这句大话？」他问空气，顺带问正在三人四周围成方阵的卫兵。「老太太要是不赏脸，光凭一门喷焰器可撬不开她的门闩。」
+阿里嗤笑。「他打算怎么兑现这句大话？」他问空气，顺带问正在三人四周围成方阵的卫兵。「老太太要是不赏脸，光凭一具喷焰切割器可撬不开她的门闩。」
 
 戴恩私下深以为然。他巴不得威克斯决定坚守——至少撑到他们对前程多几分底。环阵中他见到的任何工具武器，没有一样啃得动「女王号」的壳。船上的补给，足够威克斯带着他照料的病人撑上至少一个星期。陶既已显出脱离昏迷的迹象，说不定就在这几日，船员们便会自行醒来捍卫自己的船。全看威克斯眼下的决断了。
 
@@ -5932,7 +5932,7 @@ But Van Rycke, his smile a brilliant stretch across his plump face, was nodding 
 “While I make one voyage to Sargol. You can spare me,” he dropped one of his big hands on Dane’s shoulder and gave the flesh beneath it a quick squeeze. “Seeing as how our juniors helped pull us out of this last mix-up we can trust them about an inch farther than we did before. Anyway—Cargo-master on a mail run is more or less a thumb-twiddling job at the best. And you can trust Thorson on stowage—that’s one thing he *does* know.” Which dubious ending left Dane wondering as to whether he had been complimented or warned. “I’ll be on board again before you know it—the Combine will ship me out to Trewsworld on your second trip across and I’ll join ship there. For once we won’t have to worry for awhile. Nothing can happen on a mail run.” He shook his head at the three youngest members of the crew. “You’re in for a very dull time—and it will serve you right. Give you a chance to learn your jobs so that when you come up for reassignment you can pick up some of those files you were just demoted. Now,” he started briskly for the door, “I’ll tranship to the Combine cruiser. I take it that you *don’t* want to meet the Video people?”
 
 ===Chinese===
-「每跑完一班结一次标准薪——按船上标准。」他挨个作答。「一等、二等、三等邮件全收——凡盖政府印信的一概收，而在那种地界，印信底下压着的没准*什么*都有！开工嘛，等你们一到谢克索、把守着邮路的那艘联合体侦察船替下来就开。」
+「每跑完一班结一次标准薪——按贸易法庭核定费率。」他挨个作答。「一等、二等、三等邮件全收——凡盖政府印信的一概收，而在那种地界，印信底下压着的没准*什么*都有！开工嘛，等你们一到谢克索、把守着邮路的那艘联合体侦察船替下来就开。」
 
 「而你这就去萨戈尔。」杰利科评了一句。
 

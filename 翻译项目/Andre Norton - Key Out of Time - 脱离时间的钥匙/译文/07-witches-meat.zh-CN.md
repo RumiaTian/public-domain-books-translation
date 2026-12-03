@@ -7,7 +7,7 @@ Because her question was just. With the gate gone the Terrans were committed to 
 ===Chinese===
 罗斯心里明白，这样做可能是在不顾一切地拿所有人的性命冒险。可如果阿什真被囚禁在头顶上那堆岩石的某处，那么信任洛凯斯（Loketh）所冒的险就值得了。不过，罗斯自己豁出脖颈是一回事，并不意味着卡拉拉（Karara）也非得被拖进迫在眉睫的危险之中。有听她指挥的海豚，还有那些补给——尽管少得可怜——她大有机会安全地藏身于此。
 
-等罗斯把这番道理细说了一遍，她只静静地问了一句：“这样撑下去，又是为了什么？”这一问竟叫他哑口无言。
+等罗斯把这番道理细说了一遍，她只静静地问了一句：「这样撑下去，又是为了什么？」这一问竟叫他哑口无言。
 
 因为她问得有理。时间之门既已消失，特兰人就已注定属于这个时代，正如当初他们在母星登上宇宙飞船准备起飞时，就已注定属于哈瓦伊卡（Hawaika）一样。过去已成为他们的现在，无从逃离。
 
@@ -16,33 +16,33 @@ Because her question was just. With the gate gone the Terrans were committed to 
 Taua nosed the ledge behind the girl, squeaked a demand for attention. Karara looked around at Loketh; her look was as searching as the one the native had earlier turned on her and Ross.
 “He”﻿—the girl nodded at the Hawaikan﻿—“wishes to know if you trust him. And he says to tell you this: Because the Shades chose to inflict upon him a twisted leg he is not one with those of the castle, but to them a broken, useless thing. Ross, I gather he thinks we have powers like the Foanna, and that we may be supernatural. But because we did not kill him out of hand and have fed him, he considers himself bound to us.”
 ===Chinese===
-“福安娜（Foanna），”她接着说，“还有这些海难匪（Wreckers）、海洋子民——彼此全都势不两立。我们无论投靠哪一方，他们的恩怨就得变成我们的恩怨。”
+「福安娜（Foanna），」她接着说，「还有这些海难匪（Wreckers）、海洋子民——彼此全都势不两立。我们无论投靠哪一方，他们的恩怨就得变成我们的恩怨。」
 
 塔乌亚（Taua）用鼻尖拱了拱姑娘身后的岩台，吱吱叫着讨要关注。卡拉拉回头望向洛凯斯；她的目光，一如先前这个土著打量她和罗斯时那般审视。
 
-“他”——姑娘朝那哈瓦伊卡人点了点头——“想知道你是否信任他。他还让我转告你：神灵（the Shades）既然降给他一条扭曲的腿，他就与城堡里那些人格格不入，在他们眼中只是个残破的无用之物。罗斯，我猜他认为我们拥有福安娜那样的力量，说不定还是超自然的存在。但因为我们没有当场杀他，还给他东西吃，他认定自己已经与我们结下了绑缚。”
+「他」——姑娘朝那哈瓦伊卡人点了点头——「想知道你是否信任他。他还让我转告你：神灵（the Shades）既然降给他一条扭曲的腿，他就与城堡里那些人格格不入，在他们眼中只是个残破的无用之物。罗斯，我猜他认为我们拥有福安娜那样的力量，说不定还是超自然的存在。但因为我们没有当场杀他，还给他东西吃，他认定自己已经与我们结下了绑缚。」
 
 ===Original===
 “Ritual of bread and salt﻿ ﻿… could be.” Though it might be folly to match alien customs to Terran, Ross thought of that very ancient pact on his own world. Eat a man’s food, become his friend, or at least declare a truce between you. Stiff taboos and codes of behavior marked nations on Terra, especially warrior societies, and the same might be true here.
 “Ask him,” Ross told Karara, “what is the rule for food and drink between friends or enemies!” The more he could learn of such customs the better protection he might be able to weave for them.
 Long moments for the relay of that message, and then Loketh spoke into the micro-disk of the analyzer, slowly, with pauses, as if trying to make sure Ross understood every word.
 ===Chinese===
-“面包与盐的仪式……也许是吧。”把异星习俗与特兰人的习俗硬扯到一起或许愚蠢，罗斯却想起了自己星球上那个极为古老的盟约：吃了谁的食物，就做谁的朋友，至少也缔结停战。特拉上各个民族都有森严的禁忌与行为准则，尚武的社会尤其如此，这里恐怕也不例外。
+「面包与盐的仪式……也许是吧。」把异星习俗与特兰人的习俗硬扯到一起或许愚蠢，罗斯却想起了自己星球上那个极为古老的盟约：吃了谁的食物，就做谁的朋友，至少也缔结停战。特拉上各个民族都有森严的禁忌与行为准则，尚武的社会尤其如此，这里恐怕也不例外。
 
-“问他，”罗斯对卡拉拉说，“朋友之间、仇敌之间，饮食往来有什么规矩！”这类习俗知道得越多，他能为他们织起的护身之网就越密。
+「问他，」罗斯对卡拉拉说，「朋友之间、仇敌之间，饮食往来有什么规矩！」这类习俗知道得越多，他能为他们织起的护身之网就越密。
 
-这句话辗转传递了许久，洛凯斯才对着分析器的微型圆盘开口，说得缓慢，时时停顿，仿佛要确保罗斯听懂每一个词。
+这句话辗转传递了许久，洛凯斯才对着分析仪的微型磁盘开口，说得缓慢，时时停顿，仿佛要确保罗斯听懂每一个词。
 
 ===Original===
 “To give bread into the hands of one you have taken in battle, makes him your man﻿—not as a slave to labor, but as one who draws sword at your bidding. When I took your bread I accepted you as cup-lord. Between such there is no betrayal, for how may a man betray his lord? I, Loketh, am now a sword in your hands, a man in your service. And to me this is doubly good, for as a useless one I have never had a lord, nor one to swear to. Also, with this Sea Maid and her followers to listen to thoughts, how could any man speak with a double tongue were he one who consorted with the Shadow and wore the Cloak of Evil?”
 “He’s right,” Karara added. “His mind is open; he couldn’t hide his thoughts from Taua and Tino-rau even if he wished.”
 “All right, I’ll accept that.” Ross glanced about the ledge. They had piled the containers at the far end. For Karara to move might be safe. He said so.
 ===Chinese===
-“把面包交到你在战场上擒获之人的手里，他便成为你的人——不是做苦工的奴隶，而是听你号令拔剑的战士。我吃了你的面包，便是奉你为杯主（cup-lord）。这等关系之间没有背叛，因为人岂能背叛自己的主君？我，洛凯斯，如今是你手中的一柄剑，是供你驱使的人。这于我更是加倍的好事，因为我这样的无用之人从来不曾有过主君，也不曾有效忠的对象。再者，有这位海之少女（Sea Maid）和她的随从倾听心声，谁若与阴影为伍、身披邪袍，又怎敢口是心非？”
+「把面包交到你在战场上擒获之人的手里，他便成为你的人——不是做苦工的奴隶，而是听你号令拔剑的战士。我吃了你的面包，便是奉你为杯主（cup-lord）。这等关系之间没有背叛，因为人岂能背叛自己的主君？我，洛凯斯，如今是你手中的一柄剑，是供你驱使的人。这于我更是加倍的好事，因为我这样的无用之人从来不曾有过主君，也不曾有效忠的对象。再者，有这位海之少女（Sea Maid）和她的随从倾听心声，谁若与阴影为伍、身披邪袍，又怎敢口是心非？」
 
-“他说的是实话，”卡拉拉补充道，“他的心是敞开的；就算他想，也无法在塔乌亚和蒂诺-劳（Tino-rau）面前隐藏念头。”
+「他说的是实话，」卡拉拉补充道，「他的心是敞开的；就算他想，也无法在塔乌亚和蒂诺-劳（Tino-rau）面前隐藏念头。」
 
-“好吧，我认了。”罗斯环视岩台。他们已把容器堆在一端。让卡拉拉转移也许更安全。他这么说了。
+「好吧，我认了。」罗斯环视岩台。他们已把容器堆在一端。让卡拉拉转移也许更安全。他这么说了。
 
 ===Original===
 “Move where?” she asked flatly. “Those men from the castle are still hunting drift out there. I don’t think anyone knows of this cave.”
@@ -50,11 +50,11 @@ Ross nodded to Loketh. “He did, didn’t he? I wouldn’t want you trapped her
 “We can sink those over by the wall, weight them down in a net. Then, if we have to move, they will be ready. Do not worry﻿—that is my department.” She smiled at him with a slightly mocking lift of lips.
 Ross subsided, though he was irritated because she was right. The management of the dolphin team and sea matters were her department. And while he resented her reminder of that point he could not deny the justice of her retort.
 ===Chinese===
-“转移到哪儿？”她直截了当地问，“城堡来的那些人还在外面搜寻漂流物呢。我想没人知道这个洞。”
+「转移到哪儿？」她直截了当地问，「城堡来的那些人还在外面搜寻漂流物呢。我想没人知道这个洞。」
 
-罗斯朝洛凯斯点头。“他不就知道了吗？我可不想把你困在这儿。我也不想丢了那些补给。容器里装的东西，说不定就是救我们大家命的东西。”
+罗斯朝洛凯斯点头。「他不就知道了吗？我可不想把你困在这儿。我也不想丢了那些补给。容器里装的东西，说不定就是救我们大家命的东西。」
 
-“我们可以把它们沉到那面石壁旁，装进网里压上重物。这样一旦要转移，随时都能取用。别担心——这是我的分内事。”她朝他微微一笑，唇角带着几分揶揄。
+「我们可以把它们沉到那面石壁旁，装进网里压上重物。这样一旦要转移，随时都能取用。别担心——这是我的分内事。」她朝他微微一笑，唇角带着几分揶揄。
 
 罗斯不再言语，尽管她有理有据，让他有些恼火。管理海豚队伍、打点海洋事务本来就是她的分内事。虽然她点破这一点让他心里不痛快，他却无法否认她回敬得在理。
 
@@ -144,7 +144,7 @@ Ross could read their reluctance to make that concession in the slowness of thei
 
 从他们迟缓的动作里，罗斯读出了万般不情愿。他们显然是被迫致意，心中却巴不得拒绝。随后城堡领主中居中的那个先开了口。
 
-“扎胡尔（Zahur）——”洛凯斯在罗斯耳边低声道，手指指向说话之人。
+「扎胡尔（Zahur）——」洛凯斯在罗斯耳边低声道，手指指向说话之人。
 
 ===Original===
 Ross longed vainly for the ability to ask questions, a chance to know what was in progress. That the meeting of the two Hawaikan factions was important he did not doubt.
@@ -197,31 +197,31 @@ Ross deduced that the captives had been transferred from the lord of the castle 
 ===Chinese===
 罗斯推断，俘虏已从城堡领主之手移交给了福安娜。这意味着阿什正被押往另一处地方。特兰人翻身而起往回走，一心要赶回海洞，尽快动身追踪阿什。
 
-“你找到戈登了！”卡拉拉从他的脸上读出了消息。
+「你找到戈登了！」卡拉拉从他的脸上读出了消息。
 
-“海难匪一直囚着他。现在他们把他交给了福安娜——”
+「海难匪一直囚着他。现在他们把他交给了福安娜——」
 
 ===Original===
 “What will *they* do with him?” the girl demanded of Loketh.
 His answer came roundabout as usual as the native squatted by the analyzer and clicked his answer into it.
 “They have claimed the wreck survivors for tribute. Your companion will be witches’ meat.”
 ===Chinese===
-“*他们*会拿他怎么样？”姑娘向洛凯斯追问。
+「*他们*会拿他怎么样？」姑娘向洛凯斯追问。
 
-回答照例绕了几个弯，土著蹲在分析器旁，咔嗒咔嗒地把答案输进去。
+回答照例绕了几个弯，土著蹲在分析仪旁，咔嗒咔嗒地把答案输进去。
 
-“他们已索要海难幸存者作为贡品。你的同伴将成为女巫之肉（witches’ meat）。”
+「他们已索要海难幸存者作为贡品。你的同伴将成为女巫之肉（witches’ meat）。」
 
 ===Original===
 “Witches’ meat?” repeated Ross, uncomprehending.
 Then Karara drew a gagged breath which was a gasp of horror.
 “Sacrifice! Ross, he must mean they are going to use Gordon for a sacrifice.”
 ===Chinese===
-“女巫之肉？”罗斯重复了一遍，不明所以。
+「女巫之肉？」罗斯重复了一遍，不明所以。
 
 卡拉拉猛地倒吸一口气，堵在喉头，化成一声惊骇的抽气。
 
-“献祭！罗斯，他一定是说，他们要拿戈登做祭品。”
+「献祭！罗斯，他一定是说，他们要拿戈登做祭品。」
 
 ===Original===
 Ross stiffened and then whirled to catch Loketh by the shoulders. The inability to question the native directly was an added disaster now.
@@ -230,7 +230,7 @@ Karara’s eyes were half closed, her head back; she was manifestly aiming that 
 ===Chinese===
 罗斯浑身一僵，旋即猛转身抓住洛凯斯的双肩。无法直接向土著发问，此刻更成了雪上加霜的灾难。
 
-“他们要把他带到哪儿？哪儿？”他开头问得凶狠，随即强自按捺住。
+「他们要把他带到哪儿？哪儿？」他开头问得凶狠，随即强自按捺住。
 
 卡拉拉双眼半阖，头向后仰；她显然正把这个问题投向海豚，再由它们转达给洛凯斯。
 
@@ -239,9 +239,9 @@ Symbols burned on the analyzer screen.
 “The Foanna have their own fortress. It can be entered best by sea. There is a boat﻿ ﻿… I can show you, for it is my own secret.”
 “Tell him﻿—yes, as soon as we can!” Ross broke out. The old feeling that time was all-important worried at him. Witches’ meat﻿ ﻿… witches’ meat﻿ ﻿… the words were sharp as a lash.
 ===Chinese===
-符号在分析器的屏幕上灼灼闪现。
+符号在分析仪的屏幕上灼灼闪现。
 
-“福安娜有自己的堡垒。从海上进去最为便利。有一条船……我可以带你们去，那是我自己的秘密。”
+「福安娜有自己的堡垒。从海上进去最为便利。有一条船……我可以带你们去，那是我自己的秘密。」
 
-“告诉他——好，越快越好！”罗斯脱口而出。时间至上、分秒必争的旧日直觉又啃噬起他来。女巫之肉……女巫之肉……这几个字锋利如鞭。
+「告诉他——好，越快越好！」罗斯脱口而出。时间至上、分秒必争的旧日直觉又啃噬起他来。女巫之肉……女巫之肉……这几个字锋利如鞭。
 

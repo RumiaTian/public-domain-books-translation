@@ -760,7 +760,7 @@ The past two days had wiped half the shadows from his lean, tanned face. He had 
 ===Chinese===
 「这话怎么说？」
 
-「哼，在特拉那会儿，可不像你想的那么轻巧。」他不无讥诮地开了腔，「我们不是随便穿过一道那样的门，就能在某处开张营业的——比如说，尼禄的罗马，或者蒙提祖马的墨西哥。特工必须从体格到心理都贴合他要探索的时代。然后是训练，那叫一个训练法！罗斯记得那些疲惫不堪的时辰：学怎么使一柄青铜剑，学比克人的生意经，再在催眠中学习一门语言——那语言在他自己的国家立国之前几百年就死了。「你得学会语言、风俗，把你的时代和身份底细能学的全学到家。连试跑一趟之前，都得做到一字不差！」」
+「哼，在特拉那会儿，可不像你想的那么轻巧。」他不无讥诮地开了腔，「我们不是随便穿过一道那样的门，就能在某处开张营业的——比如说，尼禄的罗马，或者蒙提祖马的墨西哥。特工必须从体格到心理都贴合他要探索的时代。然后是训练，那叫一个训练法！」罗斯记得那些疲惫不堪的时辰：学怎么使一柄青铜剑，学比克人的生意经，再在催眠中学习一门语言——那语言在他自己的国家立国之前几百年就死了。「你得学会语言、风俗，把你的时代和身份底细能学的全学到家。连试跑一趟之前，都得做到一字不差！」
 
 「而在这里你们没有向导。」卡拉拉点点头，「是，我看得出难处了。那你们就只能用窥视探头了？」
 
@@ -784,7 +784,7 @@ The setting of the sun deepened rose to red, made a dripping wine-hued banner of
 
 罗斯哼了一声，学着阿什的样子伸展四肢躺下。可他合上的眼皮后面，脑子转个不停，养不出他需要的那份耐心。窥视探头不是不行，可卡拉拉说得有理。面对一个谜，你不会满足于一扇小小的窗户，你要的是亲手解谜的一份。
 
-落日把玫瑰色加深成了红，把大半天空调成一面淋漓的酒色大纛，于是他们在一派绛红的海里游动，回头望向一座岛，岛上的阴影是余烬，不是死灰。三个人类、两只海豚，还有一台架在礁盘上的机器——在他们要搜寻的那个年代，这礁盘兴许还不存在。阿什做完最后的调校，手指按下一个按钮，他们便盯住了那块不比两只手掌大的全景屏。
+落日把玫瑰色加深成了红，把大半天空调成一面淋漓的酒色大纛，于是他们在一派绛红的海里游动，回头望向一座岛，岛上的阴影是余烬，不是死灰。三个人类、两只海豚，还有一台架在礁盘上的机器——在他们要搜寻的那个年代，这礁盘兴许还不存在。阿什做完最后的调校，手指按下一个按钮，他们便盯住了那块不比两只手掌大的视像屏。
 
 ===Original===
 Nothing, a dull gray nothing! Something must have gone wrong with their assembly work. Ross touched Ashe’s shoulder. But now there were shadows gathering on the plate, thickening, to sharpen into a distinct picture.
@@ -998,7 +998,7 @@ Ross did not show his surprise. If Ashe was talking on those terms, then he was 
 
 「你先瞄准哪一段——城堡，还是塔柱？」
 
-「我想先奔城堡。要是抓不到线索，就往前跳几档，直到接上线。只是我们将处处受制。要是能在城堡里哪个角落先埋下一台分析器就好了。」
+「我想先奔城堡。要是抓不到线索，就往前跳几档，直到接上线。只是我们将处处受制。要是能在城堡里哪个角落先埋下一台分析仪就好了。」
 
 罗斯没有把惊讶露出来。阿什既然这么讲，那就是打算不止在门那头转悠转悠了；他是真要学外星语言的腔调，最终顶上一个外星特工的身份！
 
@@ -1082,7 +1082,7 @@ Ross comprehended that somehow he had been jerked through the gate, that he was 
 A rough surface loomed up before him, and he threw himself in that direction, embracing a rock, striving to cling through the backwash of the wave which had brought him there. His nails grated and broke on the stone, and then the fingers of his right hand caught in a hole, and he held with all the strength in his gasping, beaten body. He had had no preparation, no warning, and only the tough survival will which had been trained and bred into him saved his life.
 
 ===Chinese===
-一张网里堆着几只补给容器，是为探索行动备下的——多余的人工鳃背包、分析器、应急口粮、医药箱，一应基础物件。阿什这就打算试试吗？他已经启动了传送装置，两根柱棒微微发光，它们护着的那块板泛着一层森然的蓝辉。大概只是想确认它好使罢了。
+一张网里堆着几只补给容器，是为探索行动备下的——多余的人工鳃背包、分析仪、应急口粮、医药箱，一应基础物件。阿什这就打算试试吗？他已经启动了传送装置，两根柱棒微微发光，它们护着的那块板泛着一层森然的蓝辉。大概只是想确认它好使罢了。
 
 那一刻发生了什么，罗斯始终找不出贴切的字眼来形容，甚至不敢说还记得。穿门时的失位感他从前经历过；可这一回，他被卷进一个感觉的漩涡，身体、自我，都被从他身上撕开，他与一切稳定之物断了联系。
 
@@ -1402,7 +1402,7 @@ Karara nodded and he could see that she understood, was aware of the importance 
 
 「不用，我先沿岸搜。昨晚阿什多半也试过上岸……八成跟我们一样被浪逼进来的。他会找地方猫起来。何况我有这个——」罗斯碰了碰腰上的声波通话器。「我调到他的呼号；你也把你的调好。这样只要距离够了，他就能收到我们。两小时后见——」
 
-「好。」卡拉拉蹬开海草，已经蹚下坡去，海豚正在洞潭里兜着圈等她。罗斯跟下去，一人三豚朝外海游去。
+「好。」卡拉拉蹬开海草，已经蹚下坡去，海豚正在洞潭里兜着圈等她。罗斯跟下去，两人两豚朝外海游去。
 
 ===Original===
 It could not be much after dawn, Ross thought, as he clung by one hand to a rock and watched Karara and the dolphins on their way. Then he paddled along the shore northward for his own survey of the coast. There was a rose cast in the sky, warming the silver along the far reaches of the horizon. And about him bobbed storm flotsam, so that he had to pick a careful way through floating debris.
@@ -1977,7 +1977,7 @@ Because her question was just. With the gate gone the Terrans were committed to 
 ===Chinese===
 罗斯心里明白，这样做可能是在不顾一切地拿所有人的性命冒险。可如果阿什真被囚禁在头顶上那堆岩石的某处，那么信任洛凯斯（Loketh）所冒的险就值得了。不过，罗斯自己豁出脖颈是一回事，并不意味着卡拉拉（Karara）也非得被拖进迫在眉睫的危险之中。有听她指挥的海豚，还有那些补给——尽管少得可怜——她大有机会安全地藏身于此。
 
-等罗斯把这番道理细说了一遍，她只静静地问了一句：“这样撑下去，又是为了什么？”这一问竟叫他哑口无言。
+等罗斯把这番道理细说了一遍，她只静静地问了一句：「这样撑下去，又是为了什么？」这一问竟叫他哑口无言。
 
 因为她问得有理。时间之门既已消失，特兰人就已注定属于这个时代，正如当初他们在母星登上宇宙飞船准备起飞时，就已注定属于哈瓦伊卡（Hawaika）一样。过去已成为他们的现在，无从逃离。
 
@@ -1986,33 +1986,33 @@ Because her question was just. With the gate gone the Terrans were committed to 
 Taua nosed the ledge behind the girl, squeaked a demand for attention. Karara looked around at Loketh; her look was as searching as the one the native had earlier turned on her and Ross.
 “He”﻿—the girl nodded at the Hawaikan﻿—“wishes to know if you trust him. And he says to tell you this: Because the Shades chose to inflict upon him a twisted leg he is not one with those of the castle, but to them a broken, useless thing. Ross, I gather he thinks we have powers like the Foanna, and that we may be supernatural. But because we did not kill him out of hand and have fed him, he considers himself bound to us.”
 ===Chinese===
-“福安娜（Foanna），”她接着说，“还有这些海难匪（Wreckers）、海洋子民——彼此全都势不两立。我们无论投靠哪一方，他们的恩怨就得变成我们的恩怨。”
+「福安娜（Foanna），」她接着说，「还有这些海难匪（Wreckers）、海洋子民——彼此全都势不两立。我们无论投靠哪一方，他们的恩怨就得变成我们的恩怨。」
 
 塔乌亚（Taua）用鼻尖拱了拱姑娘身后的岩台，吱吱叫着讨要关注。卡拉拉回头望向洛凯斯；她的目光，一如先前这个土著打量她和罗斯时那般审视。
 
-“他”——姑娘朝那哈瓦伊卡人点了点头——“想知道你是否信任他。他还让我转告你：神灵（the Shades）既然降给他一条扭曲的腿，他就与城堡里那些人格格不入，在他们眼中只是个残破的无用之物。罗斯，我猜他认为我们拥有福安娜那样的力量，说不定还是超自然的存在。但因为我们没有当场杀他，还给他东西吃，他认定自己已经与我们结下了绑缚。”
+「他」——姑娘朝那哈瓦伊卡人点了点头——「想知道你是否信任他。他还让我转告你：神灵（the Shades）既然降给他一条扭曲的腿，他就与城堡里那些人格格不入，在他们眼中只是个残破的无用之物。罗斯，我猜他认为我们拥有福安娜那样的力量，说不定还是超自然的存在。但因为我们没有当场杀他，还给他东西吃，他认定自己已经与我们结下了绑缚。」
 
 ===Original===
 “Ritual of bread and salt﻿ ﻿… could be.” Though it might be folly to match alien customs to Terran, Ross thought of that very ancient pact on his own world. Eat a man’s food, become his friend, or at least declare a truce between you. Stiff taboos and codes of behavior marked nations on Terra, especially warrior societies, and the same might be true here.
 “Ask him,” Ross told Karara, “what is the rule for food and drink between friends or enemies!” The more he could learn of such customs the better protection he might be able to weave for them.
 Long moments for the relay of that message, and then Loketh spoke into the micro-disk of the analyzer, slowly, with pauses, as if trying to make sure Ross understood every word.
 ===Chinese===
-“面包与盐的仪式……也许是吧。”把异星习俗与特兰人的习俗硬扯到一起或许愚蠢，罗斯却想起了自己星球上那个极为古老的盟约：吃了谁的食物，就做谁的朋友，至少也缔结停战。特拉上各个民族都有森严的禁忌与行为准则，尚武的社会尤其如此，这里恐怕也不例外。
+「面包与盐的仪式……也许是吧。」把异星习俗与特兰人的习俗硬扯到一起或许愚蠢，罗斯却想起了自己星球上那个极为古老的盟约：吃了谁的食物，就做谁的朋友，至少也缔结停战。特拉上各个民族都有森严的禁忌与行为准则，尚武的社会尤其如此，这里恐怕也不例外。
 
-“问他，”罗斯对卡拉拉说，“朋友之间、仇敌之间，饮食往来有什么规矩！”这类习俗知道得越多，他能为他们织起的护身之网就越密。
+「问他，」罗斯对卡拉拉说，「朋友之间、仇敌之间，饮食往来有什么规矩！」这类习俗知道得越多，他能为他们织起的护身之网就越密。
 
-这句话辗转传递了许久，洛凯斯才对着分析器的微型圆盘开口，说得缓慢，时时停顿，仿佛要确保罗斯听懂每一个词。
+这句话辗转传递了许久，洛凯斯才对着分析仪的微型磁盘开口，说得缓慢，时时停顿，仿佛要确保罗斯听懂每一个词。
 
 ===Original===
 “To give bread into the hands of one you have taken in battle, makes him your man﻿—not as a slave to labor, but as one who draws sword at your bidding. When I took your bread I accepted you as cup-lord. Between such there is no betrayal, for how may a man betray his lord? I, Loketh, am now a sword in your hands, a man in your service. And to me this is doubly good, for as a useless one I have never had a lord, nor one to swear to. Also, with this Sea Maid and her followers to listen to thoughts, how could any man speak with a double tongue were he one who consorted with the Shadow and wore the Cloak of Evil?”
 “He’s right,” Karara added. “His mind is open; he couldn’t hide his thoughts from Taua and Tino-rau even if he wished.”
 “All right, I’ll accept that.” Ross glanced about the ledge. They had piled the containers at the far end. For Karara to move might be safe. He said so.
 ===Chinese===
-“把面包交到你在战场上擒获之人的手里，他便成为你的人——不是做苦工的奴隶，而是听你号令拔剑的战士。我吃了你的面包，便是奉你为杯主（cup-lord）。这等关系之间没有背叛，因为人岂能背叛自己的主君？我，洛凯斯，如今是你手中的一柄剑，是供你驱使的人。这于我更是加倍的好事，因为我这样的无用之人从来不曾有过主君，也不曾有效忠的对象。再者，有这位海之少女（Sea Maid）和她的随从倾听心声，谁若与阴影为伍、身披邪袍，又怎敢口是心非？”
+「把面包交到你在战场上擒获之人的手里，他便成为你的人——不是做苦工的奴隶，而是听你号令拔剑的战士。我吃了你的面包，便是奉你为杯主（cup-lord）。这等关系之间没有背叛，因为人岂能背叛自己的主君？我，洛凯斯，如今是你手中的一柄剑，是供你驱使的人。这于我更是加倍的好事，因为我这样的无用之人从来不曾有过主君，也不曾有效忠的对象。再者，有这位海之少女（Sea Maid）和她的随从倾听心声，谁若与阴影为伍、身披邪袍，又怎敢口是心非？」
 
-“他说的是实话，”卡拉拉补充道，“他的心是敞开的；就算他想，也无法在塔乌亚和蒂诺-劳（Tino-rau）面前隐藏念头。”
+「他说的是实话，」卡拉拉补充道，「他的心是敞开的；就算他想，也无法在塔乌亚和蒂诺-劳（Tino-rau）面前隐藏念头。」
 
-“好吧，我认了。”罗斯环视岩台。他们已把容器堆在一端。让卡拉拉转移也许更安全。他这么说了。
+「好吧，我认了。」罗斯环视岩台。他们已把容器堆在一端。让卡拉拉转移也许更安全。他这么说了。
 
 ===Original===
 “Move where?” she asked flatly. “Those men from the castle are still hunting drift out there. I don’t think anyone knows of this cave.”
@@ -2020,11 +2020,11 @@ Ross nodded to Loketh. “He did, didn’t he? I wouldn’t want you trapped her
 “We can sink those over by the wall, weight them down in a net. Then, if we have to move, they will be ready. Do not worry﻿—that is my department.” She smiled at him with a slightly mocking lift of lips.
 Ross subsided, though he was irritated because she was right. The management of the dolphin team and sea matters were her department. And while he resented her reminder of that point he could not deny the justice of her retort.
 ===Chinese===
-“转移到哪儿？”她直截了当地问，“城堡来的那些人还在外面搜寻漂流物呢。我想没人知道这个洞。”
+「转移到哪儿？」她直截了当地问，「城堡来的那些人还在外面搜寻漂流物呢。我想没人知道这个洞。」
 
-罗斯朝洛凯斯点头。“他不就知道了吗？我可不想把你困在这儿。我也不想丢了那些补给。容器里装的东西，说不定就是救我们大家命的东西。”
+罗斯朝洛凯斯点头。「他不就知道了吗？我可不想把你困在这儿。我也不想丢了那些补给。容器里装的东西，说不定就是救我们大家命的东西。」
 
-“我们可以把它们沉到那面石壁旁，装进网里压上重物。这样一旦要转移，随时都能取用。别担心——这是我的分内事。”她朝他微微一笑，唇角带着几分揶揄。
+「我们可以把它们沉到那面石壁旁，装进网里压上重物。这样一旦要转移，随时都能取用。别担心——这是我的分内事。」她朝他微微一笑，唇角带着几分揶揄。
 
 罗斯不再言语，尽管她有理有据，让他有些恼火。管理海豚队伍、打点海洋事务本来就是她的分内事。虽然她点破这一点让他心里不痛快，他却无法否认她回敬得在理。
 
@@ -2114,7 +2114,7 @@ Ross could read their reluctance to make that concession in the slowness of thei
 
 从他们迟缓的动作里，罗斯读出了万般不情愿。他们显然是被迫致意，心中却巴不得拒绝。随后城堡领主中居中的那个先开了口。
 
-“扎胡尔（Zahur）——”洛凯斯在罗斯耳边低声道，手指指向说话之人。
+「扎胡尔（Zahur）——」洛凯斯在罗斯耳边低声道，手指指向说话之人。
 
 ===Original===
 Ross longed vainly for the ability to ask questions, a chance to know what was in progress. That the meeting of the two Hawaikan factions was important he did not doubt.
@@ -2167,31 +2167,31 @@ Ross deduced that the captives had been transferred from the lord of the castle 
 ===Chinese===
 罗斯推断，俘虏已从城堡领主之手移交给了福安娜。这意味着阿什正被押往另一处地方。特兰人翻身而起往回走，一心要赶回海洞，尽快动身追踪阿什。
 
-“你找到戈登了！”卡拉拉从他的脸上读出了消息。
+「你找到戈登了！」卡拉拉从他的脸上读出了消息。
 
-“海难匪一直囚着他。现在他们把他交给了福安娜——”
+「海难匪一直囚着他。现在他们把他交给了福安娜——」
 
 ===Original===
 “What will *they* do with him?” the girl demanded of Loketh.
 His answer came roundabout as usual as the native squatted by the analyzer and clicked his answer into it.
 “They have claimed the wreck survivors for tribute. Your companion will be witches’ meat.”
 ===Chinese===
-“*他们*会拿他怎么样？”姑娘向洛凯斯追问。
+「*他们*会拿他怎么样？」姑娘向洛凯斯追问。
 
-回答照例绕了几个弯，土著蹲在分析器旁，咔嗒咔嗒地把答案输进去。
+回答照例绕了几个弯，土著蹲在分析仪旁，咔嗒咔嗒地把答案输进去。
 
-“他们已索要海难幸存者作为贡品。你的同伴将成为女巫之肉（witches’ meat）。”
+「他们已索要海难幸存者作为贡品。你的同伴将成为女巫之肉（witches’ meat）。」
 
 ===Original===
 “Witches’ meat?” repeated Ross, uncomprehending.
 Then Karara drew a gagged breath which was a gasp of horror.
 “Sacrifice! Ross, he must mean they are going to use Gordon for a sacrifice.”
 ===Chinese===
-“女巫之肉？”罗斯重复了一遍，不明所以。
+「女巫之肉？」罗斯重复了一遍，不明所以。
 
 卡拉拉猛地倒吸一口气，堵在喉头，化成一声惊骇的抽气。
 
-“献祭！罗斯，他一定是说，他们要拿戈登做祭品。”
+「献祭！罗斯，他一定是说，他们要拿戈登做祭品。」
 
 ===Original===
 Ross stiffened and then whirled to catch Loketh by the shoulders. The inability to question the native directly was an added disaster now.
@@ -2200,7 +2200,7 @@ Karara’s eyes were half closed, her head back; she was manifestly aiming that 
 ===Chinese===
 罗斯浑身一僵，旋即猛转身抓住洛凯斯的双肩。无法直接向土著发问，此刻更成了雪上加霜的灾难。
 
-“他们要把他带到哪儿？哪儿？”他开头问得凶狠，随即强自按捺住。
+「他们要把他带到哪儿？哪儿？」他开头问得凶狠，随即强自按捺住。
 
 卡拉拉双眼半阖，头向后仰；她显然正把这个问题投向海豚，再由它们转达给洛凯斯。
 
@@ -2209,11 +2209,11 @@ Symbols burned on the analyzer screen.
 “The Foanna have their own fortress. It can be entered best by sea. There is a boat﻿ ﻿… I can show you, for it is my own secret.”
 “Tell him﻿—yes, as soon as we can!” Ross broke out. The old feeling that time was all-important worried at him. Witches’ meat﻿ ﻿… witches’ meat﻿ ﻿… the words were sharp as a lash.
 ===Chinese===
-符号在分析器的屏幕上灼灼闪现。
+符号在分析仪的屏幕上灼灼闪现。
 
-“福安娜有自己的堡垒。从海上进去最为便利。有一条船……我可以带你们去，那是我自己的秘密。”
+「福安娜有自己的堡垒。从海上进去最为便利。有一条船……我可以带你们去，那是我自己的秘密。」
 
-“告诉他——好，越快越好！”罗斯脱口而出。时间至上、分秒必争的旧日直觉又啃噬起他来。女巫之肉……女巫之肉……这几个字锋利如鞭。
+「告诉他——好，越快越好！」罗斯脱口而出。时间至上、分秒必争的旧日直觉又啃噬起他来。女巫之肉……女巫之肉……这几个字锋利如鞭。
 
 ## VIII The Free Rovers / VIII 自由掠海者
 
@@ -2226,7 +2226,7 @@ Smothering his feeling of helplessness and the slow anger that roused in him, th
 
 小艇在堡礁内的涌浪中一路颠簸，罗斯居中稳着身子。在他看来，这条载着他们三人和一网补给的船未免太单薄，吃水也太浅。可船头划桨的卡拉拉和船尾的洛凯斯似乎都安然自得，罗斯碍于颜面，不便质疑他们的本事。他自我宽慰：再厉害的特工也不可能样样原始技能精通，何况卡拉拉的族人当年就是驾着几乎不比眼前这条船更稳的舷外支架独木舟，凭洋流与星辰导航，探索了整片太平洋。
 
-特兰人压下心底的无力感和缓缓窜起的火气，给自己找了一门功课。他们在洞里耗掉了大半个白天，洛凯斯才同意冒险离开藏身之处向南划。罗斯借助分析器，在洛凯斯的帮助下着手学习土话，能学多少是多少。
+特兰人压下心底的无力感和缓缓窜起的火气，给自己找了一门功课。他们在洞里耗掉了大半个白天，洛凯斯才同意冒险离开藏身之处向南划。罗斯借助分析仪，在洛凯斯的帮助下着手学习土话，能学多少是多少。
 
 ===Original===
 Now possessed of a working vocabulary of clicked words, he was able to follow Loketh’s speech so that translation through the dolphins was not necessary except for complicated directions. Also, he had a more detailed briefing of the present situation on Hawaika.
@@ -2235,9 +2235,9 @@ Enough to know that they might be embarking on a mad venture. The citadel of the
 ===Chinese===
 如今他已掌握了一批堪用的咔嗒词汇，听得懂洛凯斯的话，除了复杂的指令之外，不必再劳海豚转译。他还对哈瓦伊卡的当前局势有了更详细的了解。
 
-了解得足以让他明白，他们此行也许是一桩疯狂之举。福安娜的城塞分明是禁地，不仅对洛凯斯的族人是禁区，就连福安娜麾下的哈瓦伊卡信众也不例外——那些人居住劳作在城塞外围一圈半堡垒半村落的环带里。罗斯了解到，那些土著是一个世袭的仆役与武士集团，生来便是这个身份，并非从普通族众中招募。正因如此，他们有主人的“魔法”护体。
+了解得足以让他明白，他们此行也许是一桩疯狂之举。福安娜的城塞分明是禁地，不仅对洛凯斯的族人是禁区，就连福安娜麾下的哈瓦伊卡信众也不例外——那些人居住劳作在城塞外围一圈半堡垒半村落的环带里。罗斯了解到，那些土著是一个世袭的仆役与武士集团，生来便是这个身份，并非从普通族众中招募。正因如此，他们有主人的「魔法」护体。
 
-“要是福安娜真有那么强大，”罗斯当时质问，“你为什么还要随我们去对付他们？”如此重重依赖这个土著，让他心里不踏实。
+「要是福安娜真有那么强大，」罗斯当时质问，「你为什么还要随我们去对付他们？」如此重重依赖这个土著，让他心里不踏实。
 
 ===Original===
 The Hawaikan looked to Karara. One of his hands raised; his fingers sketched a sign toward the girl.
@@ -2246,9 +2246,9 @@ There was such bitter fire, not only in the sputtering rush of Loketh’s words,
 ===Chinese===
 哈瓦伊卡人望向卡拉拉。他抬起一只手，手指朝姑娘虚画了一个手势。
 
-“有海之少女和她的魔法在，我无所畏惧。”他顿了顿，又接着说，“人们从来都这么说我说到我头上——我是个无用之人，只配做女人的活计。任何吟游诗人都不会在扎胡尔的大厅里传唱我的战功。我身为扎胡尔的亲生儿子，却不能在任何领主的麾下佩剑随行。可如今你们给了我一场足以名留后世的伟大远征。我若同行，便能证明我是个男子汉，哪怕我是瘸着腿去的。福安娜再能把我怎样，也不会比阴影已加诸我的更惨。选择追随你们，我便能昂首站到扎胡尔自家的大厅里与他当面对峙，让他看看，纵然我走路歪斜，他家族的血可没有从我的血管里流干！”
+「有海之少女和她的魔法在，我无所畏惧。」他顿了顿，又接着说，「人们从来都这么说我说到我头上——我是个无用之人，只配做女人的活计。任何吟游诗人都不会在扎胡尔的大厅里传唱我的战功。我身为扎胡尔的亲生儿子，却不能在任何领主的麾下佩剑随行。可如今你们给了我一场足以名留后世的伟大远征。我若同行，便能证明我是个男子汉，哪怕我是瘸着腿去的。福安娜再能把我怎样，也不会比阴影已加诸我的更惨。选择追随你们，我便能昂首站到扎胡尔自家的大厅里与他当面对峙，让他看看，纵然我走路歪斜，他家族的血可没有从我的血管里流干！」
 
-洛凯斯的话像爆豆一般倾泻而出，眼里、脸上、扭曲的唇角，处处燃着苦涩的烈焰，罗斯信了他。特兰人再无怀疑：这个被城堡放逐的人甘愿去闯福安娜堡垒未知的恐怖，不只是为了援助罗斯——按他族人的习俗，他认定自己有効死之责——更是因为他在这场冒险中看到了一个赢取毕生未得之物的机会：在他尚武的族群中挣得一席之地。
+洛凯斯的话像爆豆一般倾泻而出，眼里、脸上、扭曲的唇角，处处燃着苦涩的烈焰，罗斯信了他。特兰人再无怀疑：这个被城堡放逐的人甘愿去闯福安娜堡垒未知的恐怖，不只是为了援助罗斯——按他族人的习俗，他认定自己有效死之责——更是因为他在这场冒险中看到了一个赢取毕生未得之物的机会：在他尚武的族群中挣得一席之地。
 
 ===Original===
 Shut off from the normal life of his people, he had early turned to the sea. His twisted leg had not proved a handicap in the water, and he stated with confidence that he was the best swimmer in the castle. Not that the men of his father’s following had taken greatly to the sea, which they looked upon merely as a way of preying upon the true sea rovers.
@@ -2259,7 +2259,7 @@ The reef on which the ships had been wrecked was a snare of sorts﻿—first by 
 
 商船失事的那片礁石本就是某种陷阱——起初是造化的随心所欲，风与洋流把商船堆积到那里。可当洛凯斯细说这陷阱后来的演变时，罗斯吃了一惊。
 
-“于是扎胡尔从那场会面回来后，依照传授给他的咒法，在礁石间布下了一个强大的魔法。如今船只被引到那里，失事的越来越多，扎胡尔成了更了不起的大领主，许多人前来向他行剑誓（sword oath）效忠。”
+「于是扎胡尔从那场会面回来后，依照传授给他的咒法，在礁石间布下了一个强大的魔法。如今船只被引到那里，失事的越来越多，扎胡尔成了更了不起的大领主，许多人前来向他行剑誓（sword oath）效忠。」
 
 ===Original===
 “This magic,” asked Ross, “of what manner is it and where did Zahur obtain it?”
@@ -2267,35 +2267,35 @@ The reef on which the ships had been wrecked was a snare of sorts﻿—first by 
 “A man of Glicmas?”
 “Glicmas is now the high lord of the Iccio. He is blood kin to Zahur, yet Zahur must take sword oath to send to Glicmas a fourth of all his sea-gleanings for a year in payment for this magic.”
 ===Chinese===
-“这个魔法，”罗斯问，“是个什么名堂，扎胡尔又是从哪儿弄来的？”
+「这个魔法，」罗斯问，「是个什么名堂，扎胡尔又是从哪儿弄来的？」
 
-“它的样子是这样——”洛凯斯在空中比出两道直线，“不像剑那样弯曲。颜色如同风暴天下的海水，两根杆子都有一人高。安置它们时煞费苦心，那是由格利克马斯（Glicmas）手下的一个人操办的。”
+「它的样子是这样——」洛凯斯在空中比出两道直线，「不像剑那样弯曲。颜色如同风暴天下的海水，两根杆子都有一人高。安置它们时煞费苦心，那是由格利克马斯（Glicmas）手下的一个人操办的。」
 
-“格利克马斯的人？”
+「格利克马斯的人？」
 
-“格利克马斯如今是伊西奥人（the Iccio）的高阶领主。他是扎胡尔的血亲，可扎胡尔仍须立下剑誓，把一整年海上捞获的四分之一送去给格利克马斯，作为这魔法的报酬。”
+「格利克马斯如今是伊西奥人（the Iccio）的高阶领主。他是扎胡尔的血亲，可扎胡尔仍须立下剑誓，把一整年海上捞获的四分之一送去给格利克马斯，作为这魔法的报酬。」
 
 ===Original===
 “And Glicmas, where did he get it? From the Foanna?”
 Loketh made an emphatic denial of that. “No, the Foanna have spoken out against their use, making even greater ill feeling between the Old Ones and the coast people. It is said that Glicmas saw a great wonder in the sky and followed it to a high place of his own country. A mountain broke in twain and a voice issued forth from the rent, calling that the lord of the country come and stand to hear it. When Glicmas did so he was told that the magic would be his. Then the mountain closed again and he found many strange things upon the ground. As he uses them they make him akin to the Foanna in power. Some he gives to those who are his blood kin, and together they will be great until they close their fists not only upon the sea rovers, but upon the Foanna also. This they have come to believe.”
 “But you do not?” Karara asked then.
 ===Chinese===
-“那格利克马斯又是从哪儿得来的？福安娜？”
+「那格利克马斯又是从哪儿得来的？福安娜？」
 
-洛凯斯断然否认。“不，福安娜曾公开反对使用此物，这使古老者（the Old Ones）与海岸居民之间的嫌隙愈发深重。据说格利克马斯看见天上一大奇象，便循迹追到自己国土中的一处高地。一座大山裂成两半，裂缝中发出一个声音，召该国领主前来站定听谕。格利克马斯依言而行，便被告知这魔法归他所有。随后大山重新闭合，他发现地上有许多奇异之物。他一使用起来，那些东西便使他的力量堪与福安娜比肩。有些他分给了自己的血亲，他们合力将会壮大，直到把拳头不仅攥向海上游民，也攥向福安娜。这是他们渐渐生出的信念。”
+洛凯斯断然否认。「不，福安娜曾公开反对使用此物，这使古老者（the Old Ones）与海岸居民之间的嫌隙愈发深重。据说格利克马斯看见天上一大奇象，便循迹追到自己国土中的一处高地。一座大山裂成两半，裂缝中发出一个声音，召该国领主前来站定听谕。格利克马斯依言而行，便被告知这魔法归他所有。随后大山重新闭合，他发现地上有许多奇异之物。他一使用起来，那些东西便使他的力量堪与福安娜比肩。有些他分给了自己的血亲，他们合力将会壮大，直到把拳头不仅攥向海上游民，也攥向福安娜。这是他们渐渐生出的信念。」
 
-“可你并不这么想？”卡拉拉当时问道。
+「可你并不这么想？」卡拉拉当时问道。
 
 ===Original===
 “I do not know, Sea Maid. The time is coming when perhaps they shall have their chance to prove how strong is their magic. Already the Rovers gather in fleets as they never did before. And it seems that they, too, have found a new magic, for their ships fly through the water, depending no longer on wind-filling sails, or upon strong arms of men at long paddles. There is a struggle before us. But that you must know, being who and what you are, Sea Maid.”
 “And what do you think I am? What do you think Ross is?”
 “If the Foanna dwell on land and hold old knowledge and power beyond our reckoning in their two hands,” he replied, “then it is possible that the same could have roots in the sea. It is my belief that you are of the Shades, but not the Shadow. And this warrior is also of your kind﻿—but perhaps in different degree, putting into action your desires and wishes. Thus, if you go up against the Foanna, you shall be well matched, kind to kind.”
 ===Chinese===
-“我不知道，海之少女。时候快到了，他们或许会有机会证明自己的魔法有多强大。掠海者已经在结成舰队，规模空前。而他们似乎也找到了一种新魔法，因为他们的船在水里飞驰，不再倚仗兜风的船帆，也不靠长桨汉子的臂力。一场大争斗就在我们眼前。这一点您必定知晓，以您的身份和来历，海之少女。”
+「我不知道，海之少女。时候快到了，他们或许会有机会证明自己的魔法有多强大。掠海者已经在结成舰队，规模空前。而他们似乎也找到了一种新魔法，因为他们的船在水里飞驰，不再倚仗兜风的船帆，也不靠长桨汉子的臂力。一场大争斗就在我们眼前。这一点您必定知晓，以您的身份和来历，海之少女。」
 
-“那你认为我是什么？认为罗斯是什么？”
+「那你认为我是什么？认为罗斯是什么？」
 
-“倘若福安娜居于陆地，双手握有远非我们所能度量的古老知识与力量，”他答道，“那么同样的力量也可能植根于海洋。我相信您属于神灵一系，而非阴影。这位武士也是您的同类——只是等第或有不同，他将您的意愿和期许付诸行动。如此，您若与福安娜对上，必是旗鼓相当，同类对同类。”
+「倘若福安娜居于陆地，双手握有远非我们所能度量的古老知识与力量，」他答道，「那么同样的力量也可能植根于海洋。我相信您属于神灵一系，而非阴影。这位武士也是您的同类——只是等第或有不同，他将您的意愿和期许付诸行动。如此，您若与福安娜对上，必是旗鼓相当，同类对同类。」
 
 ===Original===
 Nice to be so certain of that, Ross thought. He did not share Loketh’s confidence on that subject.
@@ -2304,20 +2304,20 @@ An odd expression crossed the Hawaikan’s face. “Are those not known to you, 
 ===Chinese===
 要是真有这么有把握就好了，罗斯心想。在这个问题上，他可没有洛凯斯那样的信心。
 
-“神灵……阴影……”卡拉拉追问，“这些都是什么，洛凯斯？”
+「神灵……阴影……」卡拉拉追问，「这些都是什么，洛凯斯？」
 
-一种古怪的神情掠过哈瓦伊卡人的脸。“您竟不知这些么，海之少女？如此说来，您当真与陆地之人血胤有别。神灵是那些有力量的存在，若他们愿意干预未来，便会来援助世人。而阴影……阴影便是那终结一切者——人、希望、善。对它无从申辩，它对一切有生命有实体之物怀着深广而绵长的憎恨。”
+一种古怪的神情掠过哈瓦伊卡人的脸。「您竟不知这些么，海之少女？如此说来，您当真与陆地之人血胤有别。神灵是那些有力量的存在，若他们愿意干预未来，便会来援助世人。而阴影……阴影便是那终结一切者——人、希望、善。对它无从申辩，它对一切有生命有实体之物怀着深广而绵长的憎恨。」
 
 ===Original===
 “So Zahur has this new magic. Is it the gift of Shades or Shadow?” Ross brought them back to the subject which had sparked in him a small warning signal.
 “Zahur prospers mightily.” Loketh’s answer was ambiguous.
 “And so the Shadow could not provide such magic?” The Terran pushed.
 ===Chinese===
-“这么说扎胡尔得到了这新魔法。它是神灵所赐，还是阴影所赐？”罗斯把话题拉了回来，这个问题已在他心里敲响了一记小小的警钟。
+「这么说扎胡尔得到了这新魔法。它是神灵所赐，还是阴影所赐？」罗斯把话题拉了回来，这个问题已在他心里敲响了一记小小的警钟。
 
-“扎胡尔兴旺得很哪。”洛凯斯的回答模棱两可。
+「扎胡尔兴旺得很哪。」洛凯斯的回答模棱两可。
 
-“那么阴影给不出这样的魔法？”特兰人紧追不舍。
+「那么阴影给不出这样的魔法？」特兰人紧追不舍。
 
 ===Original===
 But before the Hawaikan had a chance to answer, Karara added another question:
@@ -2327,11 +2327,11 @@ But before the Hawaikan had a chance to answer, Karara added another question:
 ===Chinese===
 可哈瓦伊卡人还没来得及作答，卡拉拉又添了一问：
 
-“可你相信那魔法是阴影给的？”
+「可你相信那魔法是阴影给的？」
 
-“我不知道。只是这魔法已使扎胡尔成了格利克马斯的一部分，而格利克马斯如今或许又成了山中之言的一部分。接受把一个人与另一个人拴在一起的赠礼，若非从头便言明这纽带会深到几许，终究不是好事。”
+「我不知道。只是这魔法已使扎胡尔成了格利克马斯的一部分，而格利克马斯如今或许又成了山中之言的一部分。接受把一个人与另一个人拴在一起的赠礼，若非从头便言明这纽带会深到几许，终究不是好事。」
 
-“在这件事上，我认为你看得明白，洛凯斯。”卡拉拉说。
+「在这件事上，我认为你看得明白，洛凯斯。」卡拉拉说。
 
 ===Original===
 But the uneasiness had grown in Ross. Alien powers, out of a mountain heart, passed from one lord to another. And on the other hand the Rovers’ sudden magic in turn, lending their ships wings. The two facts balanced in an odd way. Back on Terra there had been those sudden and unaccountable jumps in technical knowledge on the part of the enemy, jumps which had set in action the whole Time Travel service of which he had become a part. And these jumps had not been the result of normal research; they had come from the looting of derelict spaceships wrecked on his world in the far past.
@@ -2354,11 +2354,11 @@ And he could not set aside that memory of this very coast as he had seen it thro
 The haze he had been only half conscious of when they had put out from the tiny secret bay where Loketh kept his boat, was truly a fog, piling up in soft billows and cutting down visibility with speed.
 “The Foanna!” Loketh’s answer was sharp, a recognition of danger. “Their magic﻿—they hide their place so! There is trouble, trouble on the move!”
 ===Chinese===
-“这雾不对劲。”卡拉拉的话惊得罗斯回过神来。
+「这雾不对劲。」卡拉拉的话惊得罗斯回过神来。
 
 他们从洛凯斯泊船的隐秘小湾驶出时，他对那团雾霭只算半知觉；此刻它已成真正的浓雾，软浪般层层堆起，迅速吞没了视野。
 
-“福安娜！”洛凯斯的回答尖利，是觉察到危险的反应。“他们的魔法——他们就是这样遮掩居所的！有麻烦了，麻烦正在逼近！”
+「福安娜！」洛凯斯的回答尖利，是觉察到危险的反应。「他们的魔法——他们就是这样遮掩居所的！有麻烦了，麻烦正在逼近！」
 
 ===Original===
 “Do we land then?” Ross did not ascribe the present blotting out of the landscape to any real manipulation of nature on the part of the all-powerful Foanna. Too many times the reputations of “medicine men” had been so enhanced by coincidence. But he did doubt the wisdom of trying to bore ahead blindly in this murk.
@@ -2366,9 +2366,9 @@ The haze he had been only half conscious of when they had put out from the tiny 
 He moved cautiously, striving to adapt his actions to the swing of the boat. The line was ready coiled to hand and he tossed the loose end overboard, to feel the cord jerk taut as one of the dolphins caught it up.
 They were being towed now, though both paddlers reinforced the forward tug with their efforts. The curtain gathering above the surface of the water did not hamper the swimmers beneath its surface, and Ross felt relief. He turned his head to speak to Loketh.
 ===Chinese===
-“那我们靠岸吗？”罗斯并不认为眼前这吞天没地是无所不能的福安娜真在拨弄自然。多少回，“巫医”的名声都是这样被巧合抬起来的。但他确实怀疑，在这片昏蒙里闷头硬闯是否明智。
+「那我们靠岸吗？」罗斯并不认为眼前这吞天没地是无所不能的福安娜真在拨弄自然。多少回，「巫医」的名声都是这样被巧合抬起来的。但他确实怀疑，在这片昏蒙里闷头硬闯是否明智。
 
-“塔乌亚和蒂诺-劳能给我们领路，”卡拉拉提醒他，“把绳索抛出去，罗斯。水面上这点花样迷惑不了它们。”
+「塔乌亚和蒂诺-劳能给我们领路，」卡拉拉提醒他，「把绳索抛出去，罗斯。水面上这点花样迷惑不了它们。」
 
 他小心地挪动，尽力让动作顺应船身的摇摆。绳索早盘好搁在手边，他把松着的一端抛出船外，随即感到绳子猛地绷紧——一只海豚咬住了它。
 
@@ -2380,13 +2380,13 @@ The mist had thickened to the point that, close as the native was, the lines of 
 “Maybe very soon now. We must see the sea gate before we are sure.”
 “And if we aren’t able to see that?” challenged Ross.
 ===Chinese===
-“我们离那儿还有多远？”
+「我们离那儿还有多远？」
 
 雾已浓到这般地步：土著明明近在咫尺，身形轮廓却糊成一片。他那咔嗒作答的嗓音也仿佛走了样，倒好像这雾不仅改变了他的形貌，还改变了他的脾性。
 
-“也许很快就到了。须得亲眼见到海上之门，才能作准。”
+「也许很快就到了。须得亲眼见到海上之门，才能作准。」
 
-“要是看不见呢？”罗斯反将一军。
+「要是看不见呢？」罗斯反将一军。
 
 ===Original===
 “The sea gate is above and below the water. Those who obey the Sea Maid, who are able to speak thought to thought, will find it if we can not.”
@@ -2394,13 +2394,13 @@ But they were never to reach that goal. Karara gave warning: “There are ships 
 Ross knew that the dolphins had told her. He demanded in turn: “What kind?”
 “Larger, much larger than this.”
 ===Chinese===
-“海上之门水上有、水下也有。听从海之少女的那些生灵，能够以念传念，我们找不到，它们找得到。”
+「海上之门水上有、水下也有。听从海之少女的那些生灵，能够以念传念，我们找不到，它们找得到。」
 
-但他们终究没能抵达那个目标。卡拉拉发出警报：“周围有船。”
+但他们终究没能抵达那个目标。卡拉拉发出警报：「周围有船。」
 
-罗斯知道是海豚告知她的。他随即追问：“什么样的船？”
+罗斯知道是海豚告知她的。他随即追问：「什么样的船？」
 
-“比这条大，大得多。”
+「比这条大，大得多。」
 
 ===Original===
 Then Loketh broke in: “A Rover Raider﻿—three of them!”
@@ -2408,30 +2408,30 @@ Ross frowned. He was the cripple here. The other two, with their ability to comm
 Once on land, even in the fog, he felt that they had the advantage in any hide-and-seek which might ensue with this superior enemy force. But afloat he was helpless and vulnerable, a state Ross did not accept easily.
 “No,” Loketh returned as sharply. “There is no place to land along the cliff.”
 ===Chinese===
-洛凯斯忽然插话：“掠海者的突袭舰——有三艘！”
+洛凯斯忽然插话：「掠海者的突袭舰——有三艘！」
 
-罗斯皱起眉头。在这里，他才是那个残废。另外两位能与海豚沟通，是明眼人，他却是瞎子。一股苦涩的怨愤涌起，想是连嗓音都染上了火气，他下令：“朝岸去——马上！”
+罗斯皱起眉头。在这里，他才是那个残废。另外两位能与海豚沟通，是明眼人，他却是瞎子。一股苦涩的怨愤涌起，想是连嗓音都染上了火气，他下令：「朝岸去——马上！」
 
 一旦上了岸，哪怕在雾里，他也觉得面对这支占优的敌军，无论玩怎样的捉迷藏他们都占上风。可漂在水上，他就既无措又脆弱——这种处境，罗斯可不容易咽下。
 
-“不行，”洛凯斯同样尖利地回敬，“这一带崖壁根本没有落脚的地方。”
+「不行，」洛凯斯同样尖利地回敬，「这一带崖壁根本没有落脚的地方。」
 
 ===Original===
 “We are between two of the ships,” Karara reported.
 “Your paddles﻿—” Ross schooled his voice to a whisper, “hold them﻿—don’t use them. Let the dolphins take us on. In the fog, if we make no sound, we may get by the ships.”
 “Right!” Karara agreed, and he heard an assenting grunt from Loketh.
 ===Chinese===
-“我们夹在两艘船中间了。”卡拉拉报告。
+「我们夹在两艘船中间了。」卡拉拉报告。
 
-“你们的桨——”罗斯把嗓音压成耳语，“收住——别划。让海豚拖我们走。雾里只要不出声，或许能从船边溜过去。”
+「你们的桨——」罗斯把嗓音压成耳语，「收住——别划。让海豚拖我们走。雾里只要不出声，或许能从船边溜过去。」
 
-“对！”卡拉拉表示赞同，他还听见洛凯斯哼了一声作为应许。
+「对！」卡拉拉表示赞同，他还听见洛凯斯哼了一声作为应许。
 
 ===Original===
 They were moving very slowly. Strong as the dolphins were, they dared not expend all their strength on towing the skiff too fast. Ross thought furiously. Perhaps the sea could be their way of escape if the need arose. He had no idea why raiding ships were moving under the cover of fog into the vicinity of the Foanna citadel. But the Terran’s knowledge of tactics led him to guess that this impending visit was not anticipated by the Foanna, nor was it a friendly one. And, as veteran seamen who should normally be wary of fog as thick as this, the Rovers themselves must have a driving reason, or some safeguard which led them here now.
 But dared the three spill out of their boat, trust to their swimming ability and that of the dolphins, and invade the Foanna sea gate so? Could they use the coming Rover attack as a cover for their own invasion of the hold? Ross considered that the odds in their favor were beginning to look better.
 ===Chinese===
-他们行进得极慢。海豚再强壮，也不敢把力气尽数耗在把小艇拖得太快上。罗斯的脑子飞速运转。若到万不得已，海路兴许就是他们的生路。他不明白突袭舰为何借着雾的掩护驶向福安娜城塞左近。但凭特兰人的战术素养，他猜测这场即将临门的造访既不出福安娜所料，也绝非善意。再者，掠海者个个是老练的海上人，寻常对这样的大雾理应避之不及，他们此刻前来，必有一个迫切的因由，或是有某种倚仗。
+他们行进得极慢。海豚再强壮，也不敢把力气尽数耗在把小艇拖得太快上。罗斯的脑子飞速运转。若到万不得已，海路兴许就是他们的生路。他不明白突袭舰为何借着雾的掩护驶向福安娜城塞左近。但凭特兰人的战术素养，他猜测这场即将临门的造访既出乎福安娜意料，也绝非善意。再者，掠海者个个是老练的海上人，寻常对这样的大雾理应避之不及，他们此刻前来，必有一个迫切的因由，或是有某种倚仗。
 
 可他们三个敢不敢翻出船外，凭着自身和海豚的泳技，就这样闯福安娜的海上之门？能不能借掠海者即将发动的一场进攻作掩护，混进那座堡垒？罗斯觉得，天平正向他们这边倾斜。
 
@@ -2444,7 +2444,7 @@ Before leaving the cave and beginning this voyage they had introduced Loketh to 
 
 离开海洞启程之前，他们已让洛凯斯学会了鳃包（gill-pack）的用法，叫他背着补给中多带的一只，在海洞深潭里练过。如今三人都配上了这件水中利器，陷阱合拢之前，他们尽可遁入大海。
 
-“补给网——”罗斯提醒卡拉拉。片刻之后，小艇左侧轻轻碰了一下。他小心托起那一兜容器，把这负担子缓缓送入水中，知道自会有海豚接管它。
+「补给网——」罗斯提醒卡拉拉。片刻之后，小艇左侧轻轻碰了一下。他小心托起那一兜容器，把这负担子缓缓送入水中，知道自会有海豚接管它。
 
 ===Original===
 However, he was not prepared for what happened next. Under him the boat lurched first one way and then the other in sharp jerks as if the dolphins were trying to spill them into the sea. Ross heard Karara call out, her voice thin and frightened:
@@ -2453,7 +2453,7 @@ The boat raced in a zigag path. Loketh clutched at Ross, striving to steady him,
 ===Chinese===
 然而接下来的一幕出乎他的意料。船身在他底下猛地一顿一顿，先是歪向一边，又歪向另一边，仿佛海豚存心要把他们掀进海里。罗斯听见卡拉拉叫出声来，嗓音又细又惊惶：
 
-“塔乌亚！蒂诺-劳！它们疯了！它们不听话了！”
+「塔乌亚！蒂诺-劳！它们疯了！它们不听话了！」
 
 小艇沿着之字路线狂奔。洛凯斯死死抓住罗斯，拼命想稳住他，稳住船身。
 
@@ -2462,7 +2462,7 @@ The boat raced in a zigag path. Loketh clutched at Ross, striving to steady him,
 And then the craft whirled about, smashed side against side with a dark bulk looming out of the fog. Above, Ross heard cries, knew that they had crashed against one of the raiders. He fought to retain his balance, but he had been knocked to the bottom of the boat against Loketh and they struggled together, unable to move during a precious second or two.
 Out of the air over their heads dropped a mass of waving strands which enveloped both of them. The stuff was adhesive, slimy. Ross let out a choked cry as the lines tightened about his arms and body, pinioning him.
 ===Chinese===
-“福安娜——！”洛凯斯刚喊出声，卡拉拉便一头扎过了船头，是有意还是失足，罗斯无从知晓。
+「福安娜——！」洛凯斯刚喊出声，卡拉拉便一头扎过了船头，是有意还是失足，罗斯无从知晓。
 
 紧接着船身猛地打旋，侧舷重重撞上雾中逼出的一团黑色巨物。头顶传来喊叫，罗斯知道他们撞上了其中一艘突袭舰。他竭力稳住平衡，却已被掀到船底，压在洛凯斯身上，两人纠缠着，在千钧一发的一两秒里动弹不得。
 
@@ -2491,7 +2491,7 @@ The only answer was a low moan, a mutter from the dark. Ross began to inch his w
 ===Chinese===
 说话声、叫喊声在罗斯听来闷闷的，在甲板上汇成一阵越来越响的喧哗。突袭舰被人登船夺舱了吗？此刻正遭攻击？他顶着头痛和茫然，竭力去听、去想。
 
-“洛凯斯？”他确信那哈瓦伊卡人也被丢进了同一个货舱。
+「洛凯斯？」他确信那哈瓦伊卡人也被丢进了同一个货舱。
 
 唯一的应答是一声低低的呻吟、一阵来自黑暗的含糊咕哝。罗斯开始朝那个方向一寸寸挪动。他不是水手，可就在这段虫子般的爬行中，他察觉船本身变了。原本顺着躺着的船板传来的震动停了。某种发动机熄火了；他脑子的一角把它翻译成熟悉的字眼。此刻船身随浪摇摆，不再破浪钻行。
 
@@ -2504,13 +2504,13 @@ The rocking of the ship rolled Ross away from his fellow prisoner toward the opp
 ===Chinese===
 罗斯撞上了另一具身体。
 
-“洛凯斯！”
+「洛凯斯！」
 
-“啊……火……火——！”这半通不通的回答对特兰人来说毫无意义。“它在我脑子里烧……火——”
+「啊……火……火——！」这半通不通的回答对特兰人来说毫无意义。「它在我脑子里烧……火——」
 
 船身一摇，把罗斯从狱友身边滚向货舱另一侧。一声暴喝响起，公牛般雄浑，压过甲板上的嘈杂，接着是上面来回奔踏的脚步声。
 
-“火……啊——”洛凯斯的嗓音拔高成一声尖叫。
+「火……啊——」洛凯斯的嗓音拔高成一声尖叫。
 
 ===Original===
 Ross was now wedged between two abutments he could not see and from which his best efforts could not free him. The pitching of the ship was more pronounced. Remembering the two vessels he had seen pounded to bits on the reef, Ross wondered if the same doom loomed for this one. But that disaster had occurred during a storm. And, save for the fog, this had been a calm night, the sea untroubled.
@@ -2522,7 +2522,7 @@ More sounds from the upper deck. Now the ship was answering to direction again. 
 
 除非——也许方才这一顿颠簸反倒磨利了他的思维——除非是福安娜在海上之门自有护身的手段，而眼前这一切正是其结果。海豚……是什么让蒂诺-劳和塔乌亚有那样的反应？倘若掠海者的船已失控，那正是脱身的良机。
 
-“洛凯斯！”罗斯壮着胆子提高了嗓门。“洛凯斯！”他挣动着那从肩到腿根捆住他、正在风干的绳索。绳索纹丝不松。
+「洛凯斯！」罗斯壮着胆子提高了嗓门。「洛凯斯！」他挣动着那从肩到腿根捆住他、正在风干的绳索。绳索纹丝不松。
 
 上层甲板又传来声响。船重新听从了操舵。特兰人听见几种他叫不出名堂的声音，船身也不再摇晃得那么剧烈。洛凯斯呻吟着。
 
@@ -2534,11 +2534,11 @@ As far as Ross could judge, they were heading out to sea.
 ===Chinese===
 据罗斯判断，他们正朝外海驶去。
 
-“洛凯斯！”他想要情报；他必须得到情报！对正在发生的一切如此一无所知，是一种难以忍受的煎熬。如果他们此刻是被囚在一条正把岛屿抛在身后的船上……这威胁足以让罗斯拼死挣扎绳缚，直到力竭躺倒、气喘吁吁。
+「洛凯斯！」他想要情报；他必须得到情报！对正在发生的一切如此一无所知，是一种难以忍受的煎熬。如果他们此刻是被囚在一条正把岛屿抛在身后的船上……这威胁足以让罗斯拼死挣扎绳缚，直到力竭躺倒、气喘吁吁。
 
-“罗……斯斯斯？”只有哈瓦伊卡人能把这个名字念出一串嘶嘶的尾音。
+「罗……斯斯斯？」只有哈瓦伊卡人能把这个名字念出一串嘶嘶的尾音。
 
-“在这儿！洛凯斯？”当然，只能是洛凯斯。
+「在这儿！洛凯斯？」当然，只能是洛凯斯。
 
 ===Original===
 “I am here.” The other’s voice sounded oddly weak as if it issued from a man drained by a long illness.
@@ -2546,11 +2546,11 @@ As far as Ross could judge, they were heading out to sea.
 “The fire﻿ ﻿… the fire in my head﻿—eating﻿ ﻿… eating.﻿ ﻿…” Loketh’s reply came with long pauses between the words.
 The Terran was puzzled. What fire? Loketh had certainly reacted to something beyond the unceremonious handling they had received as captives. This whole ship had reacted. And the dolphins.﻿ ﻿… But what fire was Loketh talking about?
 ===Chinese===
-“我在这儿。”对方的嗓音弱得出奇，仿佛出自一个久病亏空了元气的人。
+「我在这儿。」对方的嗓音弱得出奇，仿佛出自一个久病亏空了元气的人。
 
-“你怎么了？”罗斯追问。
+「你怎么了？」罗斯追问。
 
-“火……我脑子里的火——在吞……在吞……”洛凯斯的回答字字之间隔着长长的停顿。
+「火……我脑子里的火——在吞……在吞……」洛凯斯的回答字字之间隔着长长的停顿。
 
 特兰人满腹疑惑。什么火？洛凯斯的反应，显然不只是因为他们被俘时受的那顿粗鲁对待。整条船都有反应。还有海豚……可洛凯斯说的是什么火？
 
@@ -2560,13 +2560,13 @@ The Terran was puzzled. What fire? Loketh had certainly reacted to something bey
 “No.”
 “It must have been the Foanna magic. Fire eating so that a man is nothing, only that which fire feeds upon!”
 ===Chinese===
-“我什么也没觉着。”这话一半说给自己，一半说给那哈瓦伊卡人。
+「我什么也没觉着。」这话一半说给自己，一半说给那哈瓦伊卡人。
 
-“你脑子里没有东西在烧？没有烧得你没法思考——”
+「你脑子里没有东西在烧？没有烧得你没法思考——」
 
-“没有。”
+「没有。」
 
-“那必是福安娜的魔法。火在吞吃，把人吃得一无所有，只剩下喂养火的东西！”
+「那必是福安娜的魔法。火在吞吃，把人吃得一无所有，只剩下喂养火的东西！」
 
 ===Original===
 Karara! Ross’s thoughts flashed back to those few seconds when the dolphins had seemed to go crazy. Karara had then called out something about the Foanna. So the dolphins must have felt this, and Karara, and Loketh. Whatever *it* was. But why not Ross Murdock?
@@ -2577,13 +2577,13 @@ At first that realization carried with it a feeling of shame and loss. That he d
 
 卡拉拉天生多出一种无从界定的感官，使她能与海豚相通。洛凯斯的心智，海豚反过来也能读取。这样的沟通，对罗斯却是关死的门。
 
-起初，这一领悟夹着羞愧与失落。自己不具备旁人所有的东西——一种超乎肉身的微妙力量、心智的一部分——令他自惭。正如先前他不得不靠分析器代替别人的感应、自觉被排斥在外、像个残废一样，此刻他又受着同样的煎熬。
+起初，这一领悟夹着羞愧与失落。自己不具备旁人所有的东西——一种超乎肉身的微妙力量、心智的一部分——令他自惭。正如先前他不得不靠分析仪代替别人的感应、自觉被排斥在外、像个残废一样，此刻他又受着同样的煎熬。
 
 ===Original===
 Then Ross laughed shortly. All right, sometimes insensitivity could be a defense as it had at the sea gate. Suppose his lack could also be a weapon? He had not been knocked out as the others appeared to be. But for the bad luck of having been captured before the raiders had succumbed, Ross could, perhaps, have been master of this ship by now. He did not laugh now; he smiled sardonically at his own grandiose reaction. No use thinking about what might have been, just file this fact for future reference.
 A creaking overhead heralded the opening of the hatch. Light lanced down into the cubby, and a figure swung over and down a side ladder, coming to stand over Ross, feet apart for balancing, accommodating to the swing of the vessel with the ease of long practice.
 ===Chinese===
-随即罗斯短促地笑了一声。好吧，有时候麻木也可以是护身之盾，海上之门那回就是。那他这份缺失，何尝不能当一件武器使？他不像旁人那样被撂倒。若不是倒霉，在突袭者屈服之前就被擒了，此刻这条船的主人说不定已是罗斯。这会儿他不笑了，只讥诮地牵了牵嘴角，笑自己这番豪情。想“要是当初”毫无用处，把这个事实记下，日后备用便是。
+随即罗斯短促地笑了一声。好吧，有时候麻木也可以是护身之盾，海上之门那回就是。那他这份缺失，何尝不能当一件武器使？他不像旁人那样被撂倒。若不是倒霉，在突袭者屈服之前就被擒了，此刻这条船的主人说不定已是罗斯。这会儿他不笑了，只讥诮地牵了牵嘴角，笑自己这番豪情。想「要是当初」毫无用处，把这个事实记下，日后备用便是。
 
 头顶一声吱呀，宣告舱盖开启。光线长矛般刺进小舱，一条身影翻过舱口、顺侧梯而下，站到罗斯上方，两脚分开保持平衡，以久经操练的从容顺应着船身的摇摆。
 
@@ -2607,7 +2607,7 @@ On Terra in the past more than one adventurer’s life had been saved simply bec
 
 在往日的特拉，不止一个冒险者的性命，全凭他有足够的意志和胆量，面对俘获他的人而不露半分惶惑，才得以保全。这份虚张声势在此时此地未必管用，但这是罗斯手头唯一的武器，他便用了。
 
-“你——”掠海者先打破沉默，“你不是福安娜的人——”他顿了顿，仿佛在等一个回答——否认也好，抗议也罢。罗斯两样都没给。
+「你——」掠海者先打破沉默，「你不是福安娜的人——」他顿了顿，仿佛在等一个回答——否认也好，抗议也罢。罗斯两样都没给。
 
 ===Original===
 “No, not of the Foanna, nor of the scum of the coast either.” Again a pause.
@@ -2615,13 +2615,13 @@ On Terra in the past more than one adventurer’s life had been saved simply bec
 Loketh and Ross were jerked up to the outer deck, dumped into the midst of a crowd of seamen. The Hawaikan was left to lie but, at a gesture from the officer, Ross was set on his feet. He could see the nature of his bonds now, a network of dull gray strands, shriveled and stinking, but not giving in the least when he made another try at moving his arms.
 “Ho﻿—” The officer grinned. “This fish does not like the net! You have teeth, fish. Use them, slash yourself free.”
 ===Chinese===
-“不错，不是福安娜的人，也不是海岸上那帮渣滓。”又是一顿。
+「不错，不是福安娜的人，也不是海岸上那帮渣滓。」又是一顿。
 
-“那么，是条什么样的鱼，落进了托尔古尔（Torgul）的网？”他朝上面喝了一令。“拿绳来！把这条鱼和它的同伴弄上去——”
+「那么，是条什么样的鱼，落进了托尔古尔（Torgul）的网？」他朝上面喝了一令。「拿绳来！把这条鱼和它的同伴弄上去——」
 
-洛凯斯和罗斯被拽上外面的甲板，丢进一群水手中间。哈瓦伊卡人任其躺着，而军官一挥手，罗斯被扶了起来。他这才看清捆自己的东西：一张暗灰色绳索织的网，干瘪发臭，可他再试着手臂时，它仍旧纹丝不让。
+洛凯斯和罗斯被拽上外面的甲板，丢进一群水手中间。哈瓦伊卡人任其躺着，而军官一挥手，罗斯被扶了起来。他这才看清捆自己的东西：一张暗灰色绳索织的网，干瘪发臭，可他再试着活动手臂时，它仍旧纹丝不让。
 
-“嚯——”军官咧嘴一笑。“这条鱼不喜欢网呐！你有牙，鱼。用牙咬，把自己咬脱身。”
+「嚯——」军官咧嘴一笑。「这条鱼不喜欢网呐！你有牙，鱼。用牙咬，把自己咬脱身。」
 
 ===Original===
 A murmur of applause from the crew answered that mild taunt. Ross thought it time for a countermove.
@@ -2631,11 +2631,11 @@ There was a moment of silence, and then the officer clapped his hands together w
 ===Chinese===
 水手们一阵低低的哄笑，应和这句不轻不重的讥嘲。罗斯觉得该反击了。
 
-“我看你们也不敢凑近这口牙。”他用他有限的哈瓦伊卡词汇里最挑衅的词句说道。
+「我看你们也不敢凑近这口牙。」他用他有限的哈瓦伊卡词汇里最挑衅的词句说道。
 
 片刻的静默，随后军官双掌一击，啪的一声脆响。
 
-“你想用牙，鱼？”他问道，语气里带着警告的意味。
+「你想用牙，鱼？」他问道，语气里带着警告的意味。
 
 ===Original===
 This was going it blind with a vengeance, but Ross took the next leap in the dark. He had the feeling, which often came to him in tight quarters, that he was being supplied from some hard core of endurance and determination far within him with the right words, the fortunate guess.
@@ -2645,9 +2645,9 @@ One of the crew took a step or two forward. Like Torgul, he was tall and heavy, 
 ===Chinese===
 这简直是闭着眼睛玩命，可罗斯又朝黑暗里纵身一跃。他常有这种感觉——每身处险境便是——仿佛自己体内深处的某个坚忍果决的内核，正为他供上恰当的言辞、碰巧的赌注。
 
-“咬你们哪一个？”他绷紧嘴唇，亮出那口牙，有一瞬还真是心头一跳，寻思要不要把掠海者那句话当真。
+「咬你们哪一个？」他绷紧嘴唇，亮出那口牙，有一瞬还真是心头一跳，寻思要不要把掠海者那句话当真。
 
-“维斯图尔！维斯图尔！”不止一个声音在喊。
+「维斯图尔！维斯图尔！」不止一个声音在喊。
 
 一名水手上前一两步。他和托尔古尔一样高大魁梧，过长的手臂肌肉虬结。他的前臂上疤痕累累，一道旧痕直划上腮边。他生就一副硬汉打手的模样，同伴们也公认他老练而危险。
 
@@ -2657,13 +2657,13 @@ One of the crew took a step or two forward. Like Torgul, he was tall and heavy, 
 Now he had another reaction from them. There were some jeers, a sprinkling of threats as to Vistur’s intentions. But Ross caught also the fact that two or three of them had gone silent and were eyeing him in a new and more searching fashion and that Torgul was one of those.
 Vistur laughed. “Well said, fish. So shall it be.”
 ===Chinese===
-“你可愿在维斯图尔（Vistur）身上验证你的话，鱼？”军官的问话又带上了正式的腔调，仿佛这一切全是某种仪式的一部分。
+「你可愿在维斯图尔（Vistur）身上验证你的话，鱼？」军官的问话又带上了正式的腔调，仿佛这一切全是某种仪式的一部分。
 
-“只要他就这样跟我对上——不用别的兵器。”罗斯针锋相对。
+「只要他就这样跟我对上——不用别的兵器。」罗斯针锋相对。
 
 这一回他得到了另一种反应。有人发出嘲弄，零星几句撂着维斯图尔将要如何如何的狠话。但罗斯也察觉，有两三个人静了下来，正以一种全新的、更具审视意味的目光打量他——托尔古尔便是其中之一。
 
-维斯图尔朗声大笑。“说得好，鱼。就这么办。”
+维斯图尔朗声大笑。「说得好，鱼。就这么办。」
 
 ===Original===
 Torgul’s hand came out, palm up, facing Ross. In its hollow was a small object the Terran could not see clearly. A new weapon? Only the officer made no move to touch it to Ross, the hand merely moved in a series of waves in midair. Then the Rover spoke.
@@ -2673,9 +2673,9 @@ Again the yells of his supporters arose in hearty answer. The statement held mor
 ===Chinese===
 托尔古尔伸出手来，掌心向上，对着罗斯。掌窝里有个小物件，特兰人看不真切。新式武器？可军官并没有把它往罗斯身上碰的意思，那只手只在半空连连划了几道弧。随后掠海者开口了。
 
-“他身上没有违禁的魔法。”
+「他身上没有违禁的魔法。」
 
-维斯图尔点头。“他不是福安娜。我何必怕一个海岸爬虫的法术？我是维斯图尔！”
+维斯图尔点头。「他不是福安娜。我何必怕一个海岸爬虫的法术？我是维斯图尔！」
 
 拥护者的吼声再度轰然响起。这句宣言里的自信完满而沉静，胜过任何滔滔的自夸。
 
@@ -2683,7 +2683,7 @@ Again the yells of his supporters arose in hearty answer. The statement held mor
 “And I am Ross Murdock!” The Terran matched the Rover tone for tone. “But does a fish swim with its fins bound to its sides? Or does Vistur fear a free fish too greatly to face one?”
 His taunt brought the result Ross wanted. The ties were cut from behind, to flutter down as withered, useless strings. Ross flexed his arms. Tight as those thongs had been they had not constricted circulation, and he was ready to meet Vistur. The Terran did not doubt that the Rover champion was a formidable fighter, but he had not had the advantage of going through one of the Agent training courses. Every trick of unarmed fighting known on his own world had been pounded into Ross long ago. His hands and feet could be as deadly weapons as any crook-bladed sword﻿—or gun﻿—provided he could get close enough to use them properly.
 ===Chinese===
-“我是罗斯·默多克！”特兰人以同样分量的声调回敬。“可有一条鱼是被捆住鳍游泳的吗？还是维斯图尔太怕一条自由的鱼，不敢与它照面？”
+「我是罗斯·默多克！」特兰人以同样分量的声调回敬。「可有一条鱼是被捆住鳍游泳的吗？还是维斯图尔太怕一条自由的鱼，不敢与它照面？」
 
 他的讥嘲奏了效。绳缚从背后被割断，枯萎的废绳飘飘落地。罗斯活动着手臂。那些索子捆得虽紧，却没勒住血脉，他已准备好迎战维斯图尔。特兰人不怀疑这位掠海者的好汉是员猛将，可他没有福气受过特工训练课程的锤打。他自己那个世界上一切徒手搏斗的门道，早就一寸寸砸进罗斯的骨血。他的手脚足以充当致命的兵器，不逊任何弯刃刀——或者枪——只要他能够得着距离、使得得当。
 
@@ -2692,7 +2692,7 @@ Vistur stripped off his weapon belt, put to one side his helmet, showing that un
 Ross had dropped his belt and gill-pack. He moved into the circle the crew had made. From above came a strong light, centering from a point on the mainmast and giving him good sight of his opponent.
 Vistur was being urged to make a quick end of the reckless challenger, his supporters shouting directions and encouragement. But if the Rover had confidence, he also possessed the more intelligent and valuable trait of caution in the face of the unknown. He outweighed, apparently outmatched Ross, but he did not rush in rashly as his backers wished him to.
 ===Chinese===
-维斯图尔解下兵器腰带，把头盔搁到一旁，露出盔下的头发——编成一条辫子盘在头顶，想必是给那顶样式奇窄的盔添一层衬垫。接着他剥掉甲胄，真是字面意义上的“剥”：双手抠住鳞甲下缘，像褪毛衣一样把它整个拽过头顶和肩膀。此刻他面对罗斯站着，身上穿的，比特兰人的游泳裤多不了多少。
+维斯图尔解下兵器腰带，把头盔搁到一旁，露出盔下的头发——编成一条辫子盘在头顶，想必是给那顶样式奇窄的盔添一层衬垫。接着他剥掉甲胄，真是字面意义上的「剥」：双手抠住鳞甲下缘，像褪毛衣一样把它整个拽过头顶和肩膀。此刻他面对罗斯站着，身上穿的，比特兰人的游泳裤多不了多少。
 
 罗斯已解下腰带和鳃包。他走进水手们围出的圈。头顶一束强光从主桅上的一点打下来，让他把对手看得清清楚楚。
 
@@ -2714,7 +2714,7 @@ Ross ducked so that a hammer blow merely grazed him. But the Terran’s stiffene
 The Terran swung around, setting his back to the foot of the mast. Had he guessed wrong? With their chosen champion down, would the crew now rush him? He had gambled on the element of fair play which existed in a primitive Terran warrior society after a man-to-man challenge. But he could be wrong. Ross waited, tense. Just let one of them pull a weapon, and it could be his end.
 Two of them were aiding Vistur to his feet. The Rover’s breath whistled in and out of him with that same whooping, and both of his hands rose unsteadily to his chest. The majority of his fellows stared from him to the slighter Terran as if unable to believe the evidence of their eyes.
 ===Chinese===
-“啊——”
+「啊——」
 
 特兰人霍然转身，背靠桅杆根。他赌错了吗？他们选中的好汉倒下了，水手们会不会一拥而上？他赌的是原始的特兰武士社会里那条公平竞技的规矩——单挑之后不群起而攻。但他可能赌错。罗斯紧张地等着。只要他们中有谁拔出兵器，那就是他的死期。
 
@@ -2728,44 +2728,44 @@ Torgul gathered up from the deck the belt and gill-pack Ross had shed in prepara
 ===Chinese===
 托尔古尔从甲板上拾起罗斯备战时解下的腰带和鳃包。他把腰带在小臂上翻过来，直到空着的刀鞘朝上。一名水手走上前，把罗斯被俘时插在那里的长潜水刀啪地插回原位。随后掠海者把腰带和鳃包奉还给罗斯。特兰人松了口气。他赌赢了；从眼前的种种迹象看，他赢得了自由。
 
-“那我的剑士呢？”罗斯扣腰带时，朝开打之初被推到一边、仍被捆着躺着的洛凯斯点了点头。
+「那我的剑士呢？」罗斯扣腰带时，朝开打之初被推到一边、仍被捆着躺着的洛凯斯点了点头。
 
-“他向你宣过誓？”托尔古尔问。
+「他向你宣过誓？」托尔古尔问。
 
-“宣过。”
+「宣过。」
 
 ===Original===
 “Loose the coast rat then,” the Rover ordered. “Now﻿—tell me, stranger, what manner of man are you? Do you come from the Foanna, after all? You have a magic which is not our magic, since the Stone of Phutka did not reveal it on you. Are you from the Shades?”
 His fingers moved in the same sign Loketh had once made before Karara. Ross gave his chosen explanation.
 “I am from the sea, Captain. As for the Foanna, they are no friend to me, since they hold captive in their keep one who is my brother-kin.”
 ===Chinese===
-“那就把那只海岸鼠放了，”掠海者下令。“现在——告诉我，外乡人，你是什么人？你到底是不是福安娜那边来的？你有一样不是我们魔法的魔法，普特卡之石（Stone of Phutka）都没能在你身上照出来。你是神灵那边的吗？”
+「那就把那只海岸鼠放了，」掠海者下令。「现在——告诉我，外乡人，你是什么人？你到底是不是福安娜那边来的？你有一样不是我们魔法的魔法，普特卡之石（Stone of Phutka）都没能在你身上照出来。你是神灵那边的吗？」
 
 他的手指比出洛凯斯当年在卡拉拉面前做过的那个手势。罗斯给出了他选定的解释。
 
-“我来自海上，船长。至于福安娜，他们绝非我的朋友，因为他们的堡垒里囚着一个我的手足至亲。”
+「我来自海上，船长。至于福安娜，他们绝非我的朋友，因为他们的堡垒里囚着一个我的手足至亲。」
 
 ===Original===
 Torgul stared him up and down. “You say you are from the sea. I have been a Rover since I was able to stumble on my two feet across a deck, after the manner and custom of my people, yet I have never seen your like before. Perhaps your coming means ill to me and mine, but by the Law of Battle, you have won your freedom on this ship. I swear to you, however, stranger, that if ill comes from you, then the Law will not hold, and you shall match your magic against the Strength of Phutka. That you shall discover is another thing altogether.”
 “I will swear any oath you desire of me, Captain, that I have no ill toward you and yours. There is only one wish I hold: to bring him whom I seek out from the Foanna hold before they make him witches’ meat.”
 “That will be a task worthy of any magic you may be able to summon, stranger. We have tasted this night of the power of the sea gate. Though we went in under the Will of Phutka, we were as weeds whirled about on the waves. Who enters that gate must have more force than any we now know.”
 ===Chinese===
-托尔古尔上上下下打量他。“你说你来自海上。我自从能在甲板上蹒跚学步起便做了掠海者，循着我族的传统，可我从未见过你这样的。也许你的到来对我和我的人意味着灾祸，但凭战斗法则（Law of Battle），你已在这条船上赢得了自由。不过我警告你，外乡人，倘若灾祸由你而起，法则便不再作数，你将拿你的魔法去对普特卡神力。届时你会发现，那完全是另一回事。”
+托尔古尔上上下下打量他。「你说你来自海上。我自从能在甲板上蹒跚学步起便做了掠海者，循着我族的传统，可我从未见过你这样的。也许你的到来对我和我的人意味着灾祸，但凭战斗法则（Law of Battle），你已在这条船上赢得了自由。不过我警告你，外乡人，倘若灾祸由你而起，法则便不再作数，你将拿你的魔法去对普特卡神力。届时你会发现，那完全是另一回事。」
 
-“你要我立什么誓我都立，船长，我对你们和你们的人绝无恶意。我只有一个心愿：赶在福安娜把我找的那人变成女巫之肉以前，把他从他们的堡垒里救出来。”
+「你要我立什么誓我都立，船长，我对你们和你们的人绝无恶意。我只有一个心愿：赶在福安娜把我找的那人变成女巫之肉以前，把他从他们的堡垒里救出来。」
 
-“那可是桩配得上你召唤得来的任何魔法的重任，外乡人。今夜我们已尝过海上之门的厉害。我们虽在普特卡之意（Will of Phutka）的护持下进去，仍旧像水草一样被浪头卷得团团转。想进那道门的人，必须拥有比我们如今所知的一切更强大的力量。”
+「那可是桩配得上你召唤得来的任何魔法的重任，外乡人。今夜我们已尝过海上之门的厉害。我们虽在普特卡之意（Will of Phutka）的护持下进去，仍旧像水草一样被浪头卷得团团转。想进那道门的人，必须拥有比我们如今所知的一切更强大的力量。」
 
 ===Original===
 “And you, too, then have a score to settle with the Foanna?”
 “We have a score against the Foanna, or against their magic,” Torgul admitted. “Three ships﻿—one island fairing﻿—are gone as if they never were! And those who went with them are of our fleet-clan. There is the work of the Shadow stretching dark and heavy across the sea, new come into these waters. But there remains nothing we can do this night. We have been lucky to win to sea again. Now, stranger, what shall we do with you? Or will you take to the sea again since you name it as home?”
 “Not here,” Ross countered swiftly. He must gain some idea of where they might be in relation to the island, how far from its shore. Karara and the dolphins﻿—what had happened to them?
 ===Chinese===
-“这么说，你们也和福安娜有一笔账要算？”
+「这么说，你们也和福安娜有一笔账要算？」
 
-“我们同福安娜有账要算，或者同他们的魔法，”托尔古尔承认，“三艘船——整整一趟岛航——就这么没了，仿佛从未存在过！随船而去的是我们舰队氏族的族人。这是阴影的作为，黑沉沉、沉甸甸地横过海面，新近才来到这片水域。但今夜我们已无计可施。能重新赢得出海已是万幸。现在，外乡人，我们该怎么处置你？还是说，既然你称大海为家，你要重新回到海里去？”
+「我们同福安娜有账要算，或者同他们的魔法，」托尔古尔承认，「三艘船——一整座岛屿站港——就这么没了，仿佛从未存在过！随船而去的是我们舰队氏族的族人。这是阴影的作为，黑沉沉、沉甸甸地横过海面，新近才来到这片水域。但今夜我们已无计可施。能重新赢得出海已是万幸。现在，外乡人，我们该怎么处置你？还是说，既然你称大海为家，你要重新回到海里去？」
 
-“不是这儿，”罗斯迅速回绝。他必须摸清他们眼下与岛屿的相对位置，离岸多远。卡拉拉和海豚——她们怎么样了？
+「不是这儿，」罗斯迅速回绝。他必须摸清他们眼下与岛屿的相对位置，离岸多远。卡拉拉和海豚——她们怎么样了？
 
 ===Original===
 “You took no other prisoners?” Ross had to ask.
@@ -2773,13 +2773,13 @@ Torgul stared him up and down. “You say you are from the sea. I have been a Ro
 “Yes.” No need to say how many, Ross decided.
 “We saw no others. You﻿ ﻿… all of you﻿—” the Captain rounded on the still-clustered crew, “get about your work! We must raise Kyn Add by morning and report to the council.”
 ===Chinese===
-“你们没抓到别的俘虏？”罗斯不得不问。
+「你们没抓到别的俘虏？」罗斯不得不问。
 
-“你们还有别人？”托尔古尔反问。
+「你们还有别人？」托尔古尔反问。
 
-“有。”不必说有几个，罗斯拿定主意。
+「有。」不必说有几个，罗斯拿定主意。
 
-“我们没见到别人。你们……你们全都——”船长猛地转身冲着还扎堆看热闹的船员，“各干各的活去！明早必须抵达基恩-阿德（Kyn Add），向议事会禀报。”
+「我们没见到别人。你们……你们全都——」船长猛地转身冲着还扎堆看热闹的船员，「各干各的活去！明早必须抵达基恩-阿德（Kyn Add），向议事会禀报。」
 
 ===Original===
 He walked away and Ross, determined to learn all he could, followed him into the stern cabin. Here again the Terran was faced with barbaric splendor in carvings, hangings, a wealth of plate and furnishing not too different from the display he had seen in the Wreckers’ castle. As Ross hesitated just within the doorway Torgul glanced back at him.
@@ -2788,9 +2788,9 @@ He walked away and Ross, determined to learn all he could, followed him into the
 ===Chinese===
 他径自走开，罗斯打定主意能探多少是多少，跟着他进了船尾舱室。在这里，特兰人又一次面对蛮荒式的富丽：雕饰、垂幔、满目的器皿陈设，与他在海难匪城堡所见相去不远。罗斯在门槛内踌躇，托尔古尔回头瞥了他一眼。
 
-“你保住了你的命和你手下的命，外乡人。莫要再向我索取什么，除非你手里有逼我就范的本钱。”
+「你保住了你的命和你手下的命，外乡人。莫要再向我索取什么，除非你手里有逼我就范的本钱。」
 
-“我什么都不要，只求你把我放回你抓到我的地方，船长。”
+「我什么都不要，只求你把我放回你抓到我的地方，船长。」
 
 ===Original===
 Torgul smiled grimly. “You are the sea, you yourself said that. The sea is wide, but it is all one. Through it you must have your own paths. Take any you choose. But I do not risk my ship again into what lies in wait before the gates of the Foanna.”
@@ -2799,15 +2799,15 @@ Torgul smiled grimly. “You are the sea, you yourself said that. The sea is wid
 There would be no way of changing the Rover’s decision, Ross thought. And even with the gill-pack he could not swim back to where he had been taken. There were no guideposts in the sea. But a longer acquaintance with Torgul might be helpful.
 “Kyn Add then, Captain.” He made the next move to prove equality and establish himself with this Rover, seating himself at the table as one who had the right to share the Captain’s quarters.
 ===Chinese===
-托尔古尔冷冷一笑。“你属于大海，这话是你自己说的。海虽辽阔，却终究浑然一体。你在其中必有自家走的路。随你挑哪条。但我绝不再拿我的船，去闯福安娜门前埋伏着的那些东西。”
+托尔古尔冷冷一笑。「你属于大海，这话是你自己说的。海虽辽阔，却终究浑然一体。你在其中必有自家走的路。随你挑哪条。但我绝不再拿我的船，去闯福安娜门前埋伏着的那些东西。」
 
-“那你们去哪儿，船长？”
+「那你们去哪儿，船长？」
 
-“去基恩-阿德。你自己选，外乡人——下海，还是随我们的航程。”
+「去基恩-阿德。你自己选，外乡人——下海，还是随我们的航程。」
 
 这掠海者的决定是无法更改的了，罗斯想。就算有鳃包，他也游不回被掳的地方。海里可没有路标。不过，与托尔古尔多相处些时日，或许不无益处。
 
-“那就基恩-阿德，船长。”他走出了下一步棋，以证明身份对等、在这位掠海者跟前站住脚跟——他在桌旁坐了下来，俨然有权共享船长舱室的人。
+「那就基恩-阿德，船长。」他走出了下一步棋，以证明身份对等、在这位掠海者跟前站住脚跟——他在桌旁坐了下来，俨然有权共享船长舱室的人。
 
 ## X Death at Kyn Add / X 基恩-阿德之死
 
@@ -2818,7 +2818,7 @@ And here was such a ship, taut, well kept, larger than the Viking longboats Ross
 ===Chinese===
 时辰又近黎明，瞌睡沉沉压着罗斯的眼皮，那渴求强烈得不下于饥饿。可烦躁还是把他赶上了甲板，让他来回踱步，留意着这条船和它的船员。
 
-他见过特拉青铜时代商人的船——比起他自己时代的船只只能算小玩意，风帆失灵时全靠桨手，宁可贴着海岸缓缓爬行也不敢深入凶险的大洋太远，有时甚至夜夜靠岸系泊。也有另一些船，更精瘦，更耐风浪。那些船一头扎进未知，触及海雾之外的陆地，船上扬帆执桨的，是被“地平线外有什么”这一念头缠得坐立不安的人。
+他见过特拉青铜时代商人的船——比起他自己时代的船只只能算小玩意，风帆失灵时全靠桨手，宁可贴着海岸缓缓爬行也不敢深入凶险的大洋太远，有时甚至夜夜靠岸系泊。也有另一些船，更精瘦，更耐风浪。那些船一头扎进未知，触及海雾之外的陆地，船上扬帆执桨的，是被「地平线外有什么」这一念头缠得坐立不安的人。
 
 而眼前正是这样一条船：紧实、保养精良，比罗斯在项目资料磁带里看过的维京长船还要大，却与那些远航的特拉船只最为神似。船首高高弯起一道雄伟的船首斜桅，桅端雕着罗斯在自己时代的哈瓦伊卡搏斗过的那种海龙的形象。那怪物的双眼以规律的节律闪烁着光，特兰人看不明白。那是信号，还是专门唬吓潜在敌人的玩意？
 
@@ -2838,22 +2838,22 @@ Spaced at regular intervals on deck were boxlike objects fronting what resembled
 Vistur rubbed his chest reminiscently. “You have big magic, sea man. But then you serve the Maid, do you not? Your swordsman has told us that even the great fish understand and obey her.”
 “Some fish,” qualified Ross.
 ===Chinese===
-“罗斯斯——”他的名字被念出了洛凯斯惯用的那种嘶音，但此刻到船尾来与他并肩的并不是那个海难匪少年。“嚯……好厉害的魔法，你那身打架的本事！”
+「罗斯斯——」他的名字被念出了洛凯斯惯用的那种嘶音，但此刻到船尾来与他并肩的并不是那个海难匪少年。「嚯……好厉害的魔法，你那身打架的本事！」
 
-维斯图尔若有所思地揉着胸口。“你有大魔法，海上人。毕竟你是侍奉那位少女的，不是吗？你的剑士告诉我们，连大鱼也听得懂她的话、听她的号令。”
+维斯图尔若有所思地揉着胸口。「你有大魔法，海上人。毕竟你是侍奉那位少女的，不是吗？你的剑士告诉我们，连大鱼也听得懂她的话、听她的号令。」
 
-“一些鱼而已。”罗斯限定道。
+「一些鱼而已。」罗斯限定道。
 
 ===Original===
 “Such fish as that, perhaps?” Vistur pointed to the curling wake of foam.
 Startled, Ross stared in that direction. Torgul’s command was the centermost in a trio of ships, and those cruised in a line, leaving three trails of troubled wave behind them. Coming up now to port in the comparative calm between two wakes was a dark object. In the limited light Ross could be sure of nothing save that it trailed the ships, appeared to rest on or only lightly in the water, and that its speed was less than that of the vessels it doggedly pursued.
 “A fish﻿—that?” Ross asked.
 ===Chinese===
-“比方说，那样的鱼？”维斯图尔指向卷起泡沫的尾流。
+「比方说，那样的鱼？」维斯图尔指向卷起泡沫的尾流。
 
 罗斯一惊，朝那个方向望去。托尔古尔的座舰是三舰编队的居中一艘，三舰成列巡航，身后拖下三道翻腾的浪迹。此刻从左舷、在两条尾流之间相对平静的水域里，一个黑色的物体正赶上来。光线微弱，罗斯唯一能确定的是：它尾随着船队，似乎浮在水面或仅浅浅没入水中，速度不及它锲而不舍追赶的这几艘船。
 
-“一条鱼——那个？”罗斯问。
+「一条鱼——那个？」罗斯问。
 
 ===Original===
 “Watch!” Vistur ordered.
@@ -2861,13 +2861,13 @@ But the Hawaikan’s sight must have been keener than the Terran’s. Had there 
 “What happened?” He turned to Vistur for enlightenment.
 “As a salkar it leaps now and then above the surface. But that is no salkar. Unless, Ross, you who say you are from the sea have servants unlike any finned one we have drawn in by net or line before this day.”
 ===Chinese===
-“看着！”维斯图尔吩咐。
+「看着！」维斯图尔吩咐。
 
 但哈瓦伊卡人的眼力想必比特兰人锐利。那边刚才是不是有什么东西疾动了一下？罗斯拿不准。
 
-“怎么了？”他转向维斯图尔求个明白。
+「怎么了？」他转向维斯图尔求个明白。
 
-“萨尔卡（salkar）时不时也会跃出水面。可那不是萨尔卡。除非，罗斯，你这位自称来自海上的人，手下的仆从与我们今日之前网里捞的、钩上钓的任何带鳍的都不同。”
+「萨尔卡（salkar）时不时也会跃出水面。可那不是萨尔卡。除非，罗斯，你这位自称来自海上的人，手下的仆从与我们今日之前网里捞的、钩上钓的任何带鳍的都不同。」
 
 ===Original===
 The dolphins! Could Tino-rau or Taua or both be in steady pursuit of the ships? But Karara﻿ ﻿… Ross leaned against the rail, stared until his eyes began to water from the strain of trying to make out the nature of the black blot. No use, the distance was too great. He brought his fist down against the wood, trying to control his impatience. More than half of him wanted to burst into Torgul’s quarters, demand that the Captain bring the ship about to pick up or contact that trailer or trailers.
@@ -2876,15 +2876,15 @@ Ross had tight rein on himself now. “I do not know. It could well be.”
 ===Chinese===
 海豚！会不会是蒂诺-劳或塔乌亚，或者两个都在，一路紧追着船队？可是卡拉拉……罗斯倚着栏杆，死盯着那团黑影想看出个究竟，盯得眼睛都开始发酸流泪。没用，距离太远。他一拳砸在船板上，强按住焦躁。他多半个心都想冲进托尔古尔的舱室，要求船长调头去接应、去联络那一个或那些尾随者。
 
-“是你们的？”维斯图尔又问。
+「是你们的？」维斯图尔又问。
 
-罗斯这会儿把缰绳收得紧紧的。“我不知道。很可能是。”
+罗斯这会儿把缰绳收得紧紧的。「我不知道。很可能是。」
 
 ===Original===
 It could well be also that the smart thing would be to encourage the Rovers to believe that he had a force of sea dwellers much larger than the four Time castaways. The leader of an army﻿—or a navy﻿—had more prestige in any truce discussion than a member of a lost scouting party. But the thought that the dolphins could be trailing held both promise and worry﻿—promise of allies, and worry over what had happened to Karara. Had she, too, disappeared after Ashe into the hold of the Foanna?
 The day did not continue to lighten. Though there was no cottony mist as had enclosed them the night before, there was an odd muting of sea and sky, limiting vision. Shortly Ross was unable to sight the follower or followers. Even Vistur admitted he had lost visual contact. Had the blot been hopelessly outdistanced, or was it still dogging the wakes of the Rover ships?
 ===Chinese===
-聪明的做法，或许恰恰是让掠海者相信，他手底下有一支远不止四个时间流落者的海上生力军。一支军队——或一支舰队——的首领，在任何休止谈判里都比一个迷途侦察队的小卒更有分量。可海豚可能正在尾随这一念头，既藏着希望也缠着忧愁——希望的是多了盟友，忧愁的是卡拉拉下落如何。她会不会也步了阿什的后尘，消失在福安娜的堡垒里？
+聪明的做法，或许恰恰是让掠海者相信，他手底下有一支远不止四个时间流落者的海上生力军。一支军队——或一支舰队——的首领，在任何停战谈判里都比一个迷途侦察队的小卒更有分量。可海豚可能正在尾随这一念头，既藏着希望也缠着忧愁——希望的是多了盟友，忧愁的是卡拉拉下落如何。她会不会也步了阿什的后尘，消失在福安娜的堡垒里？
 
 天没有继续亮起来。虽然没有昨夜那种棉絮般裹人的雾，海与天之间却有一种古怪的晦暗，限制了视野。不多时罗斯便望不见那尾随者了。连维斯图尔也承认跟丢了。是那团黑影被远远甩掉再也赶不上，还是它仍咬着掠海者船队的浪迹不放？
 
@@ -2900,7 +2900,7 @@ The Terran had no idea how far he might question the Hawaikan, yet the fuller hi
 Living on and by the sea the Rovers were quick-witted, adaptive, with a highly flexible if loose-knit organization of fleet-clans. Each of these had control over certain islands which served them as “fairings,” ports for refitting and anchorage between voyages, usually ruggedly wooded where the sea people could find the raw material for their ships. Colonies of clans took to the sea, not in the slim, swift cruisers like the ship Ross was now on, but in larger, deeper vessels providing living quarters and warehouses afloat. They lived by trade and raiding, spending only a portion of the year ashore to grow fast-sprouting crops on their fairing islands and indulge in some manufacture of articles the inhabitants of the larger and more heavily populated islands were not able to duplicate.
 Their main article of commerce was, however, a sea-dwelling creature whose supple and well-tanned hide formed their defensive armor and served manifold other uses. This could only be hunted by men trained and fearless enough to brave more than one danger Torgul did not explain in detail. And a cargo of such skins brought enough in trade to keep a normal-sized fleet-clan for a year.
 ===Chinese===
-掠海者以海为生、依海过活，机敏善变，结成一种松散却极灵活的舰队氏族组织。每个氏族控制着若干岛屿，充作他们的“站港”——航程之间修整泊船的口岸，通常林木粗生，海上人可以在那里找到造船的原料。氏族的部众也下海，坐的不是罗斯眼下这条细长迅捷的巡洋舰，而是更大更深的船，提供浮在水上的居所和货栈。他们靠贸易和劫掠为生，一年只花一部分时间上岸，在站港岛上种些速生的庄稼，捎带制些大岛稠密人口造不出的物件。
+掠海者以海为生、依海过活，机敏善变，结成一种松散却极灵活的舰队氏族组织。每个氏族控制着若干岛屿，充作他们的「站港」——航程之间修整泊船的口岸，通常林木粗生，海上人可以在那里找到造船的原料。氏族的部众也下海，坐的不是罗斯眼下这条细长迅捷的巡洋舰，而是更大更深的船，提供浮在水上的居所和货栈。他们靠贸易和劫掠为生，一年只花一部分时间上岸，在站港岛上种些速生的庄稼，捎带制些大岛稠密人口造不出的物件。
 
 不过他们的头号商品，是一种栖息海中的生物，它柔韧鞣制精良的皮构成他们的护身甲胄，还有种种别的用途。猎它的人必须训练有素、胆气过人，足以闯过不止一种凶险——托尔古尔没有细说。一船这样的皮货，换来的东西便够一个寻常规模的舰队氏族支撑一年。
 
@@ -2917,11 +2917,11 @@ The shore-side Wrecker lords were always considered fair game, and there was no 
 Torgul’s hand, its long, slender fingers spidery to Terran eyes, rubbed back and forth across his chin before he answered:
 “It is very hard for one who has fought them long to believe that suddenly those shore rats are entrusting themselves to the waves, venturing out to stir us with their swords. One does not descend into the depths to kick a salkar in the rump; not if one still has his wits safely encased under his skull braid. As for a rogue fleet﻿ ﻿… what would turn brother against brother to the extent of slaying children and women? Raiding for a wife, yes, that is common among our youth. And there have been killings over such matters. But not the killing of a woman﻿—never of a child! We are a people who have never as many women as there are men who wish to bring them into the home cabin. And no clan has as many children as they hope the Shades will send them.”
 ===Chinese===
-“那你怎么看？”托尔古尔说完其族人新临的种种凶险，罗斯问道。
+「那你怎么看？」托尔古尔说完其族人新临的种种凶险，罗斯问道。
 
 托尔古尔那只手——修长的手指在特兰人看来蛛腿一般——在下巴上来回摩挲，然后才作答：
 
-“与那些岸鼠厮杀了这么多年，实在难以相信他们突然肯把身家性命托付给海浪，敢驶出来用剑撩拨我们。谁也不会潜到海底去踹萨尔卡的屁股——只要脑子还稳稳当当盘在发辫底下，就不会。至于黑舰队……什么仇什么怨，能叫兄弟阋墙到屠戮妇孺的地步？抢个妻子回来，倒是常有的事，我们的小伙子都这么干。为此流血死人也有过。可从不杀女人——更从不杀孩子！我们这个族群，女人从来没有盼着迎她们进家园舱的男人多。哪个氏族的孩子，也没有他们盼着神灵赐下的多。”
+「与那些岸鼠厮杀了这么多年，实在难以相信他们突然肯把身家性命托付给海浪，敢驶出来用剑撩拨我们。谁也不会潜到海底去踹萨尔卡的屁股——只要脑子还稳稳当当盘在发辫底下，就不会。至于黑舰队……什么仇什么怨，能叫兄弟阋墙到屠戮妇孺的地步？抢个妻子回来，倒是常有的事，我们的小伙子都这么干。为此流血死人也有过。可从不杀女人——更从不杀孩子！我们这个族群，女人从来没有盼着迎她们进家园舱的男人多。哪个氏族的孩子，也没有他们盼着神灵赐下的多。」
 
 ===Original===
 “Then who?”
@@ -2929,24 +2929,24 @@ When Torgul did not answer at once Ross glanced at the Captain, and what the Ter
 “You think that I﻿—we﻿—”
 “You have named yourself of the sea, stranger, and you have magic which is not ours. Tell me this in truth: Could you not have killed Vistur easily with those two blows if you had wished it?”
 ===Chinese===
-“那会是谁？”
+「那会是谁？」
 
 托尔古尔没有立刻回答，罗斯瞥了船长一眼，而特兰人自觉在那双眼眸里一闪而过的，是凶险的昭示。他竟至于脱口而出：
 
-“你认为是我——我们——”
+「你认为是我——我们——」
 
-“你自称来自海上，外乡人，你又有一样不属于我们的魔法。老实告诉我：那两下，你若存心要维斯图尔的命，是不是轻而易举？”
+「你自称来自海上，外乡人，你又有一样不属于我们的魔法。老实告诉我：那两下，你若存心要维斯图尔的命，是不是轻而易举？」
 
 ===Original===
 Ross took the bold course. “Yes, but I did not. My people kill no more wantonly than yours.”
 “The coast rats I know, and the Foanna, as well as any man may know their kind and ways, and my people﻿—But you I do not know, sea stranger. And I say to you as I have said before, make me regret that I suffered you to claim battle rights and I shall speedily correct that mistake!”
 “Captain!”
 ===Chinese===
-罗斯索性走了步险棋。“是，但我没有。我族人滥杀的程度，不比你们的高。”
+罗斯索性走了步险棋。「是，但我没有。我族人滥杀的程度，不比你们的高。」
 
-“岸鼠，我了解；福安娜，只要是人能摸清的那一副面目和路数，我也了解；还有我的族人——可你，我不了解，海上外乡人。我再说一遍先前说过的话：若是让我后悔容忍你索要战斗之权，我会飞快地纠正这个错误！”
+「岸鼠，我了解；福安娜，只要是人能摸清的那一副面目和路数，我也了解；还有我的族人——可你，我不了解，海上外乡人。我再说一遍先前说过的话：若是让我后悔容忍你索要战斗之权，我会飞快地纠正这个错误！」
 
-“船长！”
+「船长！」
 
 ===Original===
 That cry had come from the cabin door behind Ross. Torgul was on his feet with the swift movements of a man called many times in the past for an instant response to emergency.
@@ -2966,9 +2966,9 @@ Torgul took up a great curved shell hanging by a thong on the mainmast. Setting 
 ===Chinese===
 托尔古尔取下挂在主桅皮绳上的一只大号弯曲海螺。他把尖端抵在唇上吹响。一声怪异的低鸣，像海中巨兽的咳嗽，传过波涛。可漂着的小艇没有回应，也没有半点载人的迹象。
 
-“呜，呜，呜——”托尔古尔的号音得到另外两艘巡洋舰的螺声回应。
+「呜，呜，呜——」托尔古尔的号音得到另外两艘巡洋舰的螺声回应。
 
-“停车！”船长下令。“瓦克蒂、齐蒙、约阿纳——下去，把它弄回来！”
+「停车！」船长下令。「瓦克蒂、齐蒙、约阿纳——下去，把它弄回来！」
 
 ===Original===
 Three of the crew leaped to the railing, poised there for a moment, and then dived almost as one into the water. A rope end was thrown, caught by one of them. And then they swam with powerful strokes toward the drifting boat. Once the rope was made fast the small craft was drawn toward Torgul’s command, the crewmen swimming beside it. Ross longed to know the reason for the tense expectancy of the men around him. It was apparent the skiff had some ominous meaning for them.
@@ -2987,7 +2987,7 @@ A slight sound behind sent Ross leaping to the right, wanting to get his back ag
 
 身后一声轻响，罗斯纵身跳向右侧，想把背后交给牢靠的东西。上来的是洛凯斯，跛脚让他踉踉跄跄，只得抓住栏杆借力。他另一只手里提着一柄出鞘的弯钩剑，蓄势待发。
 
-“抓住凶手！”聚拢的船员后排有人尖声喊道。
+「抓住凶手！」聚拢的船员后排有人尖声喊道。
 
 ===Original===
 Ross drew his diver’s knife. Shaken at this sudden change in the crew’s attitude, he was warily on the defensive. Loketh was beside him now and the Hawaikan nodded to the sea.
@@ -2996,31 +2996,31 @@ Ross drew his diver’s knife. Shaken at this sudden change in the crew’s atti
 ===Chinese===
 罗斯拔出潜水刀。船员态度陡变让他心头发震，他谨慎地摆开守势。洛凯斯已到他身边，哈瓦伊卡人朝大海点了点头。
 
-“最好去那儿，”他喊道。“趁他们还没想开你的膛，翻过去！”
+「最好去那儿，」他喊道。「趁他们还没想开你的膛，翻过去！」
 
-“杀了他们！”这一声从掠海者口中拔成怒吼。他们沿甲板朝罗斯和洛凯斯逼来。忽然有人纵身拦在中间，维斯图尔直面起了自己的弟兄。
+「杀了他们！」这一声从掠海者口中拔成怒吼。他们沿甲板朝罗斯和洛凯斯逼来。忽然有人纵身拦在中间，维斯图尔直面起了自己的弟兄。
 
 ===Original===
 “Stand away﻿—” One of the others ran forward, thrusting at the tall Rover with a stiffened out-held arm to fend him out of their path.
 Vistur rolled a shoulder, sending the fellow shunting away. He went down while two more, unable to halt, thudded on him. Vistur stamped on an outstretched hand and sent a sword spinning.
 “What goes here!” Torgul’s demand was loud enough to be heard. It stopped a few of the crew and two more went down as the Captain struck out with his fists. Then he was facing Ross, and the chill in his eyes was the threat the others had voiced.
 ===Chinese===
-“让开——”另一人冲上前来，直挺挺伸出手臂去推搡那高大的掠海者，要把他拨出道来。
+「让开——」另一人冲上前来，直挺挺伸出手臂去推搡那高大的掠海者，要把他拨出道来。
 
 维斯图尔一沉肩膀一转，把那人甩了出去。他摔倒了，后面两个收不住脚，咚咚撞在他身上。维斯图尔一脚跺住一只摊开的手，一柄剑打着旋飞了出去。
 
-“这里出的什么事！”托尔古尔的喝问响得人人听见。几个船员被止住，又有两个挨了船长的老拳栽倒在地。随后他站到罗斯面前，眼中的寒意正是旁人喊出来的那种威胁。
+「这里出的什么事！」托尔古尔的喝问响得人人听见。几个船员被止住，又有两个挨了船长的老拳栽倒在地。随后他站到罗斯面前，眼中的寒意正是旁人喊出来的那种威胁。
 
 ===Original===
 “I told you, sea stranger, that if I found you were a danger to me or mine, you would meet the Justice of Phutka!”
 “You did,” Ross returned. “And in what way am I now a danger, Captain?”
 “Kyn Add has been taken by those who are not Wreckers, not Rovers, not those who serve the Foanna﻿—but strangers out of the sea!”
 ===Chinese===
-“我说过，海上外乡人，一旦发现你于我或我族有险，你就得受普特卡的神裁（Justice of Phutka）！”
+「我说过，海上外乡人，一旦发现你于我或我族有险，你就得受普特卡的神裁（Justice of Phutka）！」
 
-“你是说过，”罗斯回道，“可我现在怎么就有险了，船长？”
+「你是说过，」罗斯回道，「可我现在怎么就有险了，船长？」
 
-“基恩-阿德被人占了。占它的不是海难匪，不是掠海者，不是福安娜的仆从——是从海里来的外乡人！”
+「基恩-阿德被人占了。占它的不是海难匪，不是掠海者，不是福安娜的仆从——是从海里来的外乡人！」
 
 ===Original===
 Ross could only stare back, confused. And then the full force of his danger struck home. Who those raiding sea strangers could be, he had no idea, but that he was now condemned out of his own mouth was true and he realized that these men were not going to listen to any argument from him in their present state of mind.
@@ -3034,7 +3034,7 @@ But his time for choice had passed. Out of nowhere whirled a lacy gray-white net
 
 可他选择的时机已经过去了。一张花边似的灰白网凭空旋来，把他拍在舱壁上粘了个结实。罗斯奋力扭动想脱身，好不容易回过头，正看见洛凯斯爬上栏杆顶，转过身，仿佛要朝那些扑向动弹不得的特兰人的人扑去。可哈瓦伊卡人那条残腿辜负了他，他一个倒栽翻出了船外。
 
-“不许！”托尔古尔又是一声断喝，止住船员。“他去见阴影时，须带上黑诅——而这诅咒只有一个人能念。把他带上来！”
+「不许！」托尔古尔又是一声断喝，止住船员。「他去见阴影时，须带上黑诅——而这诅咒只有一个人能念。把他带上来！」
 
 ===Original===
 Helpless, reeling under their blows, dragged along, Ross was thrown into the Captain’s cabin, confronted by a figure braced up by coverings and cushions in Torgul’s own chair.
@@ -3045,7 +3045,7 @@ A woman, her face a drawn death’s head of skin pulled tight upon bone, yet a f
 
 一个女人，那张脸瘦得皮肉紧绷在骨上，宛如一颗骷髅头，但一股炽烈的内在力量把她的心神撑在肉体苦楚之上，正眯着眼打量特兰人。她怀里护着一条缠了绷带的手臂，嘴角不时抽动，仿佛压不住某种情绪，又或是肉体的疼痛。
 
-“念咒的事归您，贾齐娅贵女（Lady Jazia）。把咒念重些，让他背不动——就像他那一族把痛苦与记忆的重负压到我们所有人身上一样。”
+「念咒的事归您，贾齐娅贵女（Lady Jazia）。把咒念重些，让他背不动——就像他那一族把痛苦与记忆的重负压到我们所有人身上一样。」
 
 ===Original===
 She brought her good hand up to her mouth, wiping its back across her lips as if to temper their quiver. And all the time her eyes held upon Ross.
@@ -3055,31 +3055,31 @@ She nodded. “Yes, they made very sure that only the dead remained. But I had g
 ===Chinese===
 她抬起那只完好的手，用手背抹了抹嘴唇，像是要压住唇上的颤动。她的目光自始至终钉在罗斯身上。
 
-“你们为什么把这个人带来给我？”她的嗓音紧绷而尖亢。“他不是把阴影带进基恩-阿德的那些人。”
+「你们为什么把这个人带来给我？」她的嗓音紧绷而尖亢。「他不是把阴影带进基恩-阿德的那些人。」
 
-“什么——？”托尔古尔刚起头，随即把嗓音捋回平常的调子。“那些人是海上来的？”他问得很轻。“他们从海里出来，用的兵器叫我们无从抵挡？”
+「什么——？」托尔古尔刚起头，随即把嗓音捋回平常的调子。「那些人是海上来的？」他问得很轻。「他们从海里出来，用的兵器叫我们无从抵挡？」
 
-她点头。“是，他们办得很干净，只留下死人。可那天轮到我当值，我去了普特卡圣祠（Shrine of Phutka），普特卡的神力把它的荫翳罩住了我。所以我没死，可我看见了——是的，我看见了！”
+她点头。「是，他们办得很干净，只留下死人。可那天轮到我当值，我去了普特卡圣祠（Shrine of Phutka），普特卡的神力把它的荫翳罩住了我。所以我没死，可我看见了——是的，我看见了！」
 
 ===Original===
 “Not those like me?” Ross dared to speak to her directly.
 “No, not those like you. There were few﻿ ﻿… only so many﻿—” She spread out her five fingers. “And they were all of one like as if born in one birth. They had no hair on their heads, and their bodies were of this hue﻿—” She plucked at one of the coverings they had heaped around her; it was a lavender-blue mixture.
 Ross sucked in his breath, and Torgul was fast to pounce upon the understanding he read in the Terran’s face.
 ===Chinese===
-“不像我这样的人？”罗斯斗胆直接开口。
+「不像我这样的人？」罗斯斗胆直接开口。
 
-“不，不像你这样的。人不多……只有这么多——”她摊开五指。“而且他们长得一模一样，像一胎所生。他们头上没有头发，身体是这个颜色——”她扯了扯众人堆在她身上的毯子之一；那是一种薰衣草般的蓝色混纺。
+「不，不像你这样的。人不多……只有这么多——」她摊开五指。「而且他们长得一模一样，像一胎所生。他们头上没有头发，身体是这个颜色——」她扯了扯众人堆在她身上的毯子之一；那是一种薰衣草般的蓝色混纺。
 
-罗斯猛抽一口气，托尔古尔立刻扑抓住他从特兰人脸上读出的那点了然。
+罗斯猛抽一口气，托尔古尔立刻抓住他从特兰人脸上读出的那点了然。
 
 ===Original===
 “Not your kind﻿—but still you know them!”
 “I know them,” Ross agreed. “They are the enemy!”
 The Baldies from the ancient spaceships, that wholly alien race with whom he had once fought a desperate encounter on the edge of an unnamed sea in the far past of his own world. The galactic voyagers were here﻿—and in active, if secret, conflict with the natives!
 ===Chinese===
-“不是你的族人——可你认识他们！”
+「不是你的族人——可你认识他们！」
 
-“我认识，”罗斯承认，“他们是敌人！”
+「我认识，」罗斯承认，「他们是敌人！」
 
 是那些远古宇宙飞船里的秃头人，那个全然异质的外星种族——他曾在自己世界遥远往昔一片无名之海的边缘，与他们殊死交过一回手。银河旅人已到此处——而且正在与土著明里无事、暗里交锋！
 
@@ -3107,11 +3107,11 @@ Rovers were not fearful or easily cowed, but in the end they had fled from the f
 “If they are still there, that we can put to the test,” Torgul replied grimly, and a murmur from his officers bore out his determination.
 
 ===Chinese===
-“他们还留在岛上？”罗斯问。她故事里的这一点让他费解。倘若那场屠杀的目的只是挑起哈瓦伊卡掠海者之间的祸乱，比方说让一个氏族仇视另一个氏族——他听托尔古尔讲类似事件时正是这样推断的——那么星海来客在使命完成后就该撤走，让死者把复仇的呼声引向错误的方向才对。逗留不走、冒着暴露真实身份的风险，毫无道理。
+「他们还留在岛上？」罗斯问。她故事里的这一点让他费解。倘若那场屠杀的目的只是挑起哈瓦伊卡掠海者之间的祸乱，比方说让一个氏族仇视另一个氏族——他听托尔古尔讲类似事件时正是这样推断的——那么星海来客在使命完成后就该撤走，让死者把复仇的呼声引向错误的方向才对。逗留不走、冒着暴露真实身份的风险，毫无道理。
 
-“小艇下海的时候，站港大厅那边还有灯火，那不是我们的灯，死人也不会举着灯，”她缓缓地说，“那些家伙有什么可怕的？他们杀不死！”
+「小艇下海的时候，站港大厅那边还有灯火，那不是我们的灯，死人也不会举着灯，」她缓缓地说，「那些家伙有什么可怕的？他们杀不死！」
 
-“他们若还在那里，我们可以验上一验。”托尔古尔回答得森然，军官们一阵低语，印证了他的决心。
+「他们若还在那里，我们可以验上一验。」托尔古尔回答得森然，军官们一阵低语，印证了他的决心。
 
 ===Original===
 “And lose all the rest of you?” Ross retorted coldly. “I have met these before; they can will a man to obey them. Look you—” He slammed his left hand flat on the table. The ridges of scar tissue were plain against his tanned skin. He knew no better way of driving home the dangers of dealing with the star men than providing this graphic example. “I held my own hand in fire so that the hurt of it would work against their pull upon my thoughts, against their willing that I come and be easy meat for their butchering.”
@@ -3121,11 +3121,11 @@ Jazia’s fingers flickered out, smoothed across his old scars lightly as she ga
 “This, too, is true,” she said slowly. “For it was also pain of body which kept me from their last snare. They stood by the hall and I saw Prahad, Okun, Mosaji, come out to them to be killed as if they were in a hold net and were drawn. And there was that which called me also so that I would go to them though I called upon the Power of Phutka to save. And the answer to that plea came in a strange way, for I fell as I went from the shrine and cut my arm on the rocks. The pain of that hurt was as a knife severing the net. Then I crawled for the wood and that calling did not come again—”
 
 ===Chinese===
-“还要把你们其余的人也全赔进去？”罗斯冷冷回敬。“我跟这些家伙交过手；他们能用意志驱使人服从。你看——”他左手啪地拍在桌上。晒黑的皮肤上，疤痕的棱线历历分明。他深知要让这些星海来客的危险入木三分，没有比活例子更好的办法。“我把自己的手按进火里，好让那份疼痛对抗他们对我念头的牵引，对抗他们要我走过去、乖乖做他们刀下肉的意旨。”
+「还要把你们其余的人也全赔进去？」罗斯冷冷回敬。「我跟这些家伙交过手；他们能用意志驱使人服从。你看——」他左手啪地拍在桌上。晒黑的皮肤上，疤痕的棱线历历分明。他深知要让这些星海来客的危险入木三分，没有比活例子更好的办法。「我把自己的手按进火里，好让那份疼痛对抗他们对我念头的牵引，对抗他们要我走过去、乖乖做他们刀下肉的意旨。」
 
 贾齐娅的手指探出，轻轻抚过他的旧疤，目光直望进他的眼睛。
 
-“这个，也是真的，”她缓缓地说。“让我避开他们最后那张罗网的，同样是肉体的疼痛。他们站在大厅旁边，我眼看着普拉德、奥昆、莫萨吉走出来，走向他们去送死，仿佛陷在网里被拖着走。也有什么东西在召唤我，要我过去，任凭我呼求普特卡神力搭救也不管用。而那祈求的回应来得离奇——我离开圣祠时跌了一跤，手臂划在岩石上破了。那份伤痛就像一把刀，割断了网。随后我爬向树林，那召唤再没有来过——”
+「这个，也是真的，」她缓缓地说。「让我避开他们最后那张罗网的，同样是肉体的疼痛。他们站在大厅旁边，我眼看着普拉德、奥昆、莫萨吉走出来，走向他们去送死，仿佛陷在网里被拖着走。也有什么东西在召唤我，要我过去，任凭我呼求普特卡神力搭救也不管用。而那祈求的回应来得离奇——我离开圣祠时跌了一跤，手臂划在岩石上破了。那份伤痛就像一把刀，割断了网。随后我爬向树林，那召唤再没有来过——」
 
 ===Original===
 “If you know so much about them, tell us what weapons we may use to pull them down!” That demand came from Vistur.
@@ -3137,13 +3137,13 @@ Ross shook his head. “I do not know.”
 “They came from the sea—by a ship, then?” Ross asked. She shook her head.
 
 ===Chinese===
-“你对他们知道得这么多，那就告诉我们，用什么兵器能把他们放倒！”这要求出自维斯图尔。
+「你对他们知道得这么多，那就告诉我们，用什么兵器能把他们放倒！」这要求出自维斯图尔。
 
-罗斯摇头。“我不知道。”
+罗斯摇头。「我不知道。」
 
-“不过，”贾齐娅沉吟道，“凡活物迟早都有一死。我心里总觉得，这些家伙也有他们又惧又怕的命门。说不定我们能找到它，加以利用。”
+「不过，」贾齐娅沉吟道，「凡活物迟早都有一死。我心里总觉得，这些家伙也有他们又惧又怕的命门。说不定我们能找到它，加以利用。」
 
-“他们从海里来——那么，是坐船来的？”罗斯问。她摇头。
+「他们从海里来——那么，是坐船来的？」罗斯问。她摇头。
 
 ===Original===
 “No, there was no ship; they came walking through the breaking waves as if they had followed some road across the sea bottom.”
@@ -3155,13 +3155,13 @@ Ross shook his head. “I do not know.”
 “A type of ship which goes under the waves, not through them, carrying air within its hull for the breathing of the crew.”
 
 ===Chinese===
-“不，没有船；他们是踏着碎浪走来的，仿佛沿着海底的某条大路走过来的。”
+「不，没有船；他们是踏着碎浪走来的，仿佛沿着海底的某条大路走过来的。」
 
-“潜艇！”
+「潜艇！」
 
-“那是什么？”托尔古尔追问。
+「那是什么？」托尔古尔追问。
 
-“一种在水下航行而不是在水面上破浪的船，壳里带着空气，供船员呼吸。”
+「一种在水下航行而不是在水面上破浪的船，壳里带着空气，供船员呼吸。」
 
 ===Original===
 Torgul’s eyes narrowed. One of the other captains who had been summoned from the two companion cruisers gave a snort of disbelief.
@@ -3175,9 +3175,9 @@ The Terran hesitated. To describe to men who knew nothing of explosives the clas
 ===Chinese===
 托尔古尔眯起眼。从两艘僚舰上召来的另一位船长不信地哼了一声。
 
-“天下没有这样的船——”他刚开口，就被托尔古尔一个手势止住。
+「天下没有这样的船——」他刚开口，就被托尔古尔一个手势止住。
 
-“是我们没听说过这样的船，”对方改口道，“可我们同样没见过贾齐娅亲眼看着运作的那些器械。要跟这种海底船开战，该怎么打，罗斯？”
+「是我们没听说过这样的船，」对方改口道，「可我们同样没见过贾齐娅亲眼看着运作的那些器械。要跟这种海底船开战，该怎么打，罗斯？」
 
 特兰人迟疑了。要向一群对炸药一无所知的人描述用深水炸弹对付潜艇的经典战法，几乎不可能。但他尽力了。
 
@@ -3191,13 +3191,13 @@ The Terran hesitated. To describe to men who knew nothing of explosives the clas
 “Yet the making of such containers and the imprisoning of the power within them,” Torgul said, “this is the result of a knowledge which is greater than any save the Foanna may possess. You do not have it?” His conclusion was half statement, half question.
 
 ===Chinese===
-“在我族人那里，人们把一种巨大的力量囚进容器。然后容器投到潜艇近旁，接着——”
+「在我族人那里，人们把一种巨大的力量囚进容器。然后容器投到潜艇近旁，接着——」
 
-“那你怎么，”那位多疑的船长插话，“知道那船在哪儿？隔着水你能看见它？”
+「那你怎么，」那位多疑的船长插话，「知道那船在哪儿？隔着水你能看见它？」
 
-“某种意义上——不是看，是听。有一种机器，能给水面船的船长绘出一幅潜艇位置和动向的图景，好让他追踪其航线。等靠得够近，他投下容器，力量破壳而出——把潜艇也一并炸碎。”
+「某种意义上——不是看，是听。有一种机器，能给水面船的船长绘出一幅潜艇位置和动向的图景，好让他追踪其航线。等靠得够近，他投下容器，力量破壳而出——把潜艇也一并炸碎。」
 
-“然而造出这样的容器、把力量囚进其中，”托尔古尔说，“这门学问之大，除了福安娜无人能及。你没有这个本事？”他的结语半是陈述，半是疑问。
+「然而造出这样的容器、把力量囚进其中，」托尔古尔说，「这门学问之大，除了福安娜无人能及。你没有这个本事？」他的结语半是陈述，半是疑问。
 
 ===Original===
 “No. It took many years and the combined knowledge of many men among my people to make such containers, such a listening device. I do not have it.”
@@ -3207,9 +3207,9 @@ The Terran hesitated. To describe to men who knew nothing of explosives the clas
 Ross’s head came up. He was listening, not to anything in that cabin, but to a sound which had come through the port just behind his head. There—it had come again! He was on his feet.
 
 ===Chinese===
-“没有。造出这样的容器、这样的听音器，费了我族人许多年和许多人的学识合力。我没有这个。”
+「没有。造出这样的容器、这样的听音器，费了我族人许多年和许多人的学识合力。我没有这个。」
 
-“那何必去想我们没有的东西？”托尔古尔的回应斩钉截铁。“我们*有*什么？”
+「那何必去想我们没有的东西？」托尔古尔的回应斩钉截铁。「我们*有*什么？」
 
 罗斯霍然抬头。他在听的，不是舱里的任何动静，而是从他脑后舷窗外传来的一种声响。听——又来了！他一跃而起。
 
@@ -3223,9 +3223,9 @@ He hurried to the rail and whistled, the thin, shrill summons he had practiced f
 A sleek dark body broke water and the dolphin grin was exposed as Tino-rau answered his call. Though Ross’s communication powers with the two finned scouts was very far from Karara’s, he caught the message in part and swung around to face the Rovers who had crowded after him.
 
 ===Chinese===
-“怎么——？”维斯图尔的手悬在腰间的斧柄上。罗斯发觉众人的目光都聚在自己身上。
+「怎么——？」维斯图尔的手悬在腰间的斧柄上。罗斯发觉众人的目光都聚在自己身上。
 
-“我们可能有援军了！”特兰人已经直奔甲板而去。
+「我们可能有援军了！」特兰人已经直奔甲板而去。
 
 他奔到栏杆边吹起哨音——那细而尖的召唤，早在踏上这场离奇冒险之前，他就练了好几个星期。
 
@@ -3241,13 +3241,13 @@ Ross waved vigorously, but no hand replied from the skiff. Though it came steadi
 “Karara!” Ross called.
 
 ===Chinese===
-“现在我们有了法子，可以进一步摸清你们敌人的底细。”
+「现在我们有了法子，可以进一步摸清你们敌人的底细。」
 
-“一条船——没帆没桨地过来了！”一名船员指着说。
+「一条船——没帆没桨地过来了！」一名船员指着说。
 
 罗斯使劲挥手，小艇上却没有手回应。它虽一路稳稳驶来，目标显然是这三艘巡洋舰。
 
-“卡拉拉！”罗斯喊道。
+「卡拉拉！」罗斯喊道。
 
 ===Original===
 Then side by side with Tino-rau were two wet heads, two masked faces showing as the swimmers trod water—Karara and Loketh.
@@ -3259,7 +3259,7 @@ Loketh came out of the sea first and as he scrambled over the rail he had his sw
 ===Chinese===
 随即，蒂诺-劳旁边冒出两个湿漉漉的脑袋，两张戴面具的脸在踩水的泳者之间显露出来——卡拉拉和洛凯斯。
 
-“抛绳！”罗斯下达这道命令，俨然发号施令的是他而不是托尔古尔。而船长本人也正是上前听命的人之一。
+「抛绳！」罗斯下达这道命令，俨然发号施令的是他而不是托尔古尔。而船长本人也正是上前听命的人之一。
 
 洛凯斯先出了水，翻过栏杆时剑已握在手里，目光在罗斯和托尔古尔之间来回。特兰人举起空空的双手，笑了。
 
@@ -3271,11 +3271,11 @@ Loketh snapped up his mask. “So the Sea Maid said the finned ones reported. Ye
 “None. Just the truth has been discovered.” Ross reached for Karara’s hand as she came nimbly up the rope, swung her across the rail to the deck where she stood unmasked, brushing back her hair and looking around with a lively curiosity.
 
 ===Chinese===
-“现在没麻烦了。”
+「现在没麻烦了。」
 
-洛凯斯把面罩往上一掀。“海之少女也这么说，带鳍的报的信。可先前，这些人还巴不得刀刃上饮你的血。你使了什么魔法？”
+洛凯斯把面罩往上一掀。「海之少女也这么说，带鳍的报的信。可先前，这些人还巴不得刀刃上饮你的血。你使了什么魔法？」
 
-“没使魔法。只是真相大白了。”卡拉拉正敏捷地攀绳而上，罗斯伸手拉她，把她荡过栏杆送上甲板。她站在那里揭了面罩，拢了拢头发，带着鲜活的好奇环顾四周。
+「没使魔法。只是真相大白了。」卡拉拉正敏捷地攀绳而上，罗斯伸手拉她，把她荡过栏杆送上甲板。她站在那里揭了面罩，拢了拢头发，带着鲜活的好奇环顾四周。
 
 ===Original===
 “Karara, this is Captain Torgul,” Ross introduced the Rover commander who was staring round-eyed at the girl. “Karara is she who swims with the finned ones, and they obey her.” Ross gestured to Tino-rau. “It is Taua who brings the skiff?” he asked the Polynesian.
@@ -3285,11 +3285,11 @@ She nodded. “We followed from the gate. Then Loketh came and said that … tha
 “Much. Listen—this is important. There is trouble at an island ahead. The Baldies were there; they murdered the kin of these men. The odds are they reached there by some form of sub. Send one of the dolphins to see what is happening and if they are still there. …”
 
 ===Chinese===
-“卡拉拉，这位是托尔古尔船长。”罗斯介绍那位圆睁双眼盯着姑娘的掠海者统帅。“卡拉拉就是与带鳍者同游的人，它们听她的号令。”罗斯朝蒂诺-劳比了比。“是小艇由塔乌亚送来的吗？”他问那位波利尼西亚姑娘。
+「卡拉拉，这位是托尔古尔船长。」罗斯介绍那位圆睁双眼盯着姑娘的掠海者统帅。「卡拉拉就是与带鳍者同游的人，它们听她的号令。」罗斯朝蒂诺-劳比了比。「小艇是塔乌亚送来的吗？」他问那位波利尼西亚姑娘。
 
-她点头。“我们从那道门一路跟来。后来洛凯斯来了，说……说那些。”她顿了顿，又补上一句，“可你看上去并没有身处险境。出什么事了？”
+她点头。「我们从那道门一路跟来。后来洛凯斯来了，说……说那些。」她顿了顿，又补上一句，「可你看上去并没有身处险境。出什么事了？」
 
-“出了不少事。听着——这很重要。前方一座岛上出了乱子。秃头人去过那里；他们杀害了这些人的亲族。十有八九，他们是坐某种潜艇到的。派一只海豚去看看动静，看看他们还在不在……”
+「出了不少事。听着——这很重要。前方一座岛上出了乱子。秃头人去过那里；他们杀害了这些人的亲族。十有八九，他们是坐某种潜艇到的。派一只海豚去看看动静，看看他们还在不在……」
 
 ===Original===
 Karara asked no more questions, but whistled to the dolphin. With a flip of tail Tino-rau took off.
@@ -3303,7 +3303,7 @@ Since they could make no concrete plan of action, the cruiser captains agreed to
 
 既然拿不出具体的行动计划，几位巡洋舰船长商定等蒂诺-劳的报告，在此之前远远兜圈子，保持在站港港口的视界之外。
 
-“这种对魔法的信仰，”罗斯对卡拉拉说，“倒有一样好处。海豚要替我们侦察，这档子事土著们似乎能处之泰然。”
+「这种对魔法的信仰，」罗斯对卡拉拉说，「倒有一样好处。海豚要替我们侦察，这档子事土著们似乎能处之泰然。」
 
 ===Original===
 “They have lived their lives on the sea; for it they must have a vast respect. Perhaps they know, as did my people, that the ocean has many secrets, some of which are never revealed except to the forms of life which claim their homes there. But, even if you discover this Baldy sub, what will the Rovers be able to do about it?”
@@ -3311,9 +3311,9 @@ Since they could make no concrete plan of action, the cruiser captains agreed to
 “I don’t know—yet.” Ross could not tell why he clung to the idea that they could do anything to strike back at the superior alien force. He only knew that he was not yet willing to relinquish the thought that in some way they could.
 
 ===Chinese===
-“他们一辈子泡在海上；对海洋必怀深深的敬畏。也许他们和我族人一样明白，大洋藏着许多秘密，其中一些，只向以海为家的那些生灵显露。不过，就算你找到这艘秃头人的潜艇，掠海者们又能拿它怎么样？”
+「他们一辈子泡在海上；对海洋必怀深深的敬畏。也许他们和我族人一样明白，大洋藏着许多秘密，其中一些，只向以海为家的那些生灵显露。不过，就算你找到这艘秃头人的潜艇，掠海者们又能拿它怎么样？」
 
-“我不知道——现在还不知道。”罗斯说不清自己为什么死抱着一个念头：他们总能为回击那支占尽优势的外星力量做点什么。他只知道，自己还不肯放弃这个念头——总有某种办法。
+「我不知道——现在还不知道。」罗斯说不清自己为什么死抱着一个念头：他们总能为回击那支占尽优势的外星力量做点什么。他只知道，自己还不肯放弃这个念头——总有某种办法。
 
 ===Original===
 “And Ashe?”
@@ -3325,13 +3325,13 @@ Yes, Ashe. …
 “Back there, what really happened at the gate?” he asked Karara. “All at once the dolphins seemed to go crazy.”
 
 ===Chinese===
-“那阿什呢？”
+「那阿什呢？」
 
 是啊，阿什……
 
-“我不知道。”承认这一点，罗斯心里发疼。
+「我不知道。」承认这一点，罗斯心里发疼。
 
-“回到先前——那道门那儿到底出了什么事？”他问卡拉拉。“海豚们怎么突然像疯了一样。”
+「回到先前——那道门那儿到底出了什么事？」他问卡拉拉。「海豚们怎么突然像疯了一样。」
 
 ===Original===
 “I think for a moment or two they did. You felt nothing?”
@@ -3343,11 +3343,11 @@ Yes, Ashe. …
 A mental defense to which he was not sensitive. Which meant that he might be able to breach that gate if none of the others could. But he had to be there first. Suppose, just suppose Torgul could be persuaded that this attack on the gutted Kyn Add was useless. Would the Rover commander take them back to the Foanna keep? Or with the dolphins and the skiff could Ross himself return to make the try?
 
 ===Chinese===
-“我想有那么一两刻，它们确实疯了。你什么都没觉着？”
+「我想有那么一两刻，它们确实疯了。你什么都没觉着？」
 
-“没有。”
+「没有。」
 
-“那感觉像一把火横着劈过脑袋。我想，是福安娜的某种护门装置。”
+「那感觉像一把火横着劈过脑袋。我想，是福安娜的某种护门装置。」
 
 一种他不受影响的心智防御。这意味着，如果旁人都过不去，他或许能攻破那道门。可他得先到那里才行。设想一下——仅仅是设想——倘若能说动托尔古尔，让他相信对已被血洗的基恩-阿德兴师动众毫无用处，这位掠海者统帅会不会送他们回福安娜的堡垒？或者，靠着海豚和小艇，罗斯自己能不能回去试上一试？
 
@@ -3359,11 +3359,11 @@ Voices argued somewhere beyond, the force of that argument carried more by tone 
 “—four—five—six—” she was counting, and Ross found himself joining in:
 
 ===Chinese===
-单枪匹马能不能成，罗斯心里没底。过去哈瓦伊卡的一昼一夜，亢奋和意志力一直托着他。此刻疲惫合围过来，越过了他的体能训练，也越过了特拉口粮里内置的提神剂，把他裹进一层晕沉的雾里。这种反应他早被告诫过，可那不过是又被他挤出意识的又一桩事。他记得的最后一幕，是卡拉拉的身影在毛茸茸的云雾里晃动。
+单枪匹马能不能成，罗斯心里没底。过去哈瓦伊卡的一昼一夜，亢奋和意志力一直托着他。此刻疲惫合围过来，越过了他的体能训练，也越过了特拉口粮里内置的提神剂，把他裹进一层晕沉的雾里。这种反应他早被告诫过，可那不过是被他挤出意识的又一桩事。他记得的最后一幕，是卡拉拉的身影在毛茸茸的云雾里晃动。
 
 什么地方有人在争吵，那争吵的分量多半在腔调里，而不在罗斯听得懂的任何字眼里。他被慢吞吞地拽出一场深得连梦都搅不动的酣睡，抬起沉重的眼皮，又看见了卡拉拉。手臂上有一记刺痛——还是说，那也只是周遭虚幻的一部分？
 
-“——四——五——六——”她在数着数，罗斯发觉自己也跟着数了起来：
+「——四——五——六——」她在数着数，罗斯发觉自己也跟着数了起来：
 
 ===Original===
 “—seven—eight—nine—ten!”
@@ -3373,9 +3373,9 @@ On reaching “ten” he was fully awake and knew that she had applied the emerg
 Ross swung his feet to the deck. A pep-shot headache was already beginning, but would wear off soon. There was, however, a concentration of tension in the cabin, and something must have driven Karara to use the drug.
 
 ===Chinese===
-“——七——八——九——十！”
+「——七——八——九——十！」
 
-数到“十”，他彻底醒了，明白她使的是他们演练过的紧急处置——给他打了一针提振剂。罗斯在狭窄的铺位上坐起身，舱里有灯，舷窗外不见天光。托尔古尔、维斯图尔、另外两位巡洋舰船长，全都在……还有贾齐娅。
+数到「十」，他彻底醒了，明白她使的是他们演练过的紧急处置——给他打了一针提振剂。罗斯在狭窄的铺位上坐起身，舱里有灯，舷窗外不见天光。托尔古尔、维斯图尔、另外两位巡洋舰船长，全都在……还有贾齐娅。
 
 罗斯把脚放到甲板上。提神针的头痛已经冒头，不过很快会散。然而舱里凝着一团紧张，必是出了什么事，才逼得卡拉拉用上了针剂。
 
@@ -3389,13 +3389,13 @@ Karara fitted the medical kit into the compact carrying case.
 “Then they are still there.” Ross accepted the dolphin’s report without question. Neither of the scouts would make a mistake in those matters. Energy waves beamed shoreward—power for some type of unit the Baldies were using? Suppose the Rovers could find a way of cutting off the power.
 
 ===Chinese===
-“怎么了？”
+「怎么了？」
 
 卡拉拉把医疗包收进便携的匣子。
 
-“蒂诺-劳回来了。湾里*确实*有一艘潜艇。它朝岸上定向发射能量波。”
+「蒂诺-劳回来了。湾里*确实*有一艘潜艇。它朝岸上定向发射能量波。」
 
-“那他们还在。”罗斯对海豚的报告照单全收。两位斥候在这种事情上绝不会出错。能量波定向朝岸——是供给秃头人使用的某种装置的能源？假如掠海者能找到切断这能源的法子。
+「那他们还在。」罗斯对海豚的报告照单全收。两位斥候在这种事情上绝不会出错。能量波定向朝岸——是供给秃头人使用的某种装置的能源？假如掠海者能找到切断这能源的法子。
 
 ===Original===
 “The Sea Maid has told us that this ship sits on the bottom of the harbor. If we could board it—” began Torgul.
@@ -3405,9 +3405,9 @@ Karara fitted the medical kit into the compact carrying case.
 There was an eagerness in all Rover faces. For that was a game the Hawaikan seafarers understood: Take an enemy ship and turn its armament against its companions in a fleet. But that plan would not work out. Ross had a healthy respect for the technical knowledge of the galactic invaders. Of course he, Karara, even Loketh might be able to reach the sub. Whether they could then board her was an entirely different matter.
 
 ===Chinese===
-“海之少女告诉我们，那船就坐在港底。要是我们能登上去——”托尔古尔开了个头。
+「海之少女告诉我们，那船就坐在港底。要是我们能登上去——」托尔古尔开了个头。
 
-“对！”维斯图尔一拳砸在特兰人还坐着的那张铺位尾端，震得罗斯脑中那阵药力带来的钝痛直晃。“夺下它——再调转矛头打它的船员！”
+「对！」维斯图尔一拳砸在特兰人还坐着的那张铺位尾端，震得罗斯脑中那阵药力带来的钝痛直晃。「夺下它——再调转矛头打它的船员！」
 
 所有掠海者的脸上都烧着热望。因为那是哈瓦伊卡海上人玩得转的把戏：夺下敌舰，把它的火力调头轰击舰队里的同伙。但这计划行不通。罗斯对银河入侵者的技术功底怀有清醒的敬意。他、卡拉拉、甚至洛凯斯，或许真能摸到潜艇边上。可登不登得上去，就完全是另一回事了。
 
@@ -3419,11 +3419,11 @@ Now the Polynesian girl shook her head. “The broadcast there—Tino-rau rates 
 “You have thought of something?”
 
 ===Chinese===
-这时波利尼西亚姑娘摇头。“那边的辐射——蒂诺-劳判定是致命的。湾里漂着死鱼。它在礁口就收到了警告。没有护盾，根本进不去。”
+这时波利尼西亚姑娘摇头。「那边的辐射——蒂诺-劳判定是致命的。湾里漂着死鱼。它在礁口就收到了警告。没有护盾，根本进不去。」
 
-“那还不如指望天上掉下一颗深水炸弹。”罗斯刚说到一半，停住了。
+「那还不如指望天上掉下一颗深水炸弹。」罗斯刚说到一半，停住了。
 
-“你想到什么了？”
+「你想到什么了？」
 
 ===Original===
 “A shield—” Ross repeated her words. It was so wild this thought of his, and one which might have no chance of working. He knew almost nothing about the resources of the invaders. Could that broadcast which protected the sub and perhaps activated the weapons of the invaders ashore be destroyed? A wall of fish—sea life herded in there as a shield … wild, yes, even so wild it might work. Ross outlined the idea, speaking more to Karara than to the Rovers.
@@ -3435,13 +3435,13 @@ Now the Polynesian girl shook her head. “The broadcast there—Tino-rau rates 
 “Salkars?”
 
 ===Chinese===
-“护盾——”罗斯重复她的话。他这个念头荒唐透顶，而且未必有一线成功的可能。他对入侵者的家底几乎一无所知。那道护住潜艇、说不定还为岸上的入侵者兵器供能的辐射，能被摧毁吗？一道鱼墙——把海中生灵驱赶到那里充当护盾……荒唐，是荒唐，可荒唐到没准真能成。罗斯把这个主意讲了一遍，话多半是说给卡拉拉，不是说给掠海者听的。
+「护盾——」罗斯重复她的话。他这个念头荒唐透顶，而且未必有一线成功的可能。他对入侵者的家底几乎一无所知。那道护住潜艇、说不定还为岸上的入侵者兵器供能的辐射，能被摧毁吗？一道鱼墙——把海中生灵驱赶到那里充当护盾……荒唐，是荒唐，可荒唐到没准真能成。罗斯把这个主意讲了一遍，话多半是说给卡拉拉，不是说给掠海者听的。
 
-“我不知道，”她将信将疑。“那得要好多鱼，多得赶不过来、驱不动——”
+「我不知道，」她将信将疑。「那得要好多鱼，多得赶不过来、驱不动——」
 
-“不要鱼，”托尔古尔插进来，“要萨尔卡！”
+「不要鱼，」托尔古尔插进来，「要萨尔卡！」
 
-“萨尔卡？”
+「萨尔卡？」
 
 ===Original===
 “You have seen the bow carving on this ship. That is a salkar. Such are larger than a hundred fish! Salkars driven in … they might even wreck this undersea ship with their weight and anger.”
@@ -3451,11 +3451,11 @@ Now the Polynesian girl shook her head. “The broadcast there—Tino-rau rates 
 “At the spawning reefs. We do not hunt at this season which is the time of the taking of mates. Now, too, they are easily angered so they will even attack a cruiser. To slay them at present is a loss, for their skins are not good. But they would be ripe for battle were they to be disturbed.”
 
 ===Chinese===
-“你见过这条船船首的雕像。那就是萨尔卡。这种东西比一百条鱼加起来还大！把萨尔卡群驱进去……凭它们的分量和怒火，没准能把这艘水下船撞个稀烂。”
+「你见过这条船船首的雕像。那就是萨尔卡。这种东西比一百条鱼加起来还大！把萨尔卡群驱进去……凭它们的分量和怒火，没准能把这艘水下船撞个稀烂。」
 
-“附近找得到这些萨尔卡？”罗斯的心火也烧了起来。那头猎杀过他的龙——那家伙的块头，远超他在这里见过的任何海中生灵。它的凶悍，他可以出面作证。
+「附近找得到这些萨尔卡？」罗斯的心火也烧了起来。那头猎杀过他的龙——那家伙的块头，远超他在这里见过的任何海中生灵。它的凶悍，他可以出面作证。
 
-“在产卵礁。这个季节我们不猎它们，眼下正是它们求偶的时候。这时候它们也最易被激怒，甚至会主动攻击巡洋舰。此时杀它们是亏本的，皮子不好。可只要惊扰一下，它们便正是一触即战的火药。”
+「在产卵礁。这个季节我们不猎它们，眼下正是它们求偶的时候。这时候它们也最易被激怒，甚至会主动攻击巡洋舰。此时杀它们是亏本的，皮子不好。可只要惊扰一下，它们便正是一触即战的火药。」
 
 ===Original===
 “And how would you get them from the spawning reefs to Kyn Add?”
@@ -3465,9 +3465,9 @@ Now the Polynesian girl shook her head. “The broadcast there—Tino-rau rates 
 There were a great many holes in the plan which had only a halfway chance of working. But the Rovers seized upon it with enthusiasm, and so it was set up.
 
 ===Chinese===
-“那你们怎么把它们从产卵礁弄到基恩-阿德去？”
+「那你们怎么把它们从产卵礁弄到基恩-阿德去？」
 
-“这不难；礁在这里。”托尔古尔用剑尖在桌面上划线。“这里是基恩-阿德。萨尔卡这时候胃口极大。给它们看饵，它们就会追；尤其是活的、游着的饵，追得更紧。”
+「这不难；礁在这里。」托尔古尔用剑尖在桌面上划线。「这里是基恩-阿德。萨尔卡这时候胃口极大。给它们看饵，它们就会追；尤其是活的、游着的饵，追得更紧。」
 
 这计划破绽百出，成功的把握顶多一半。但掠海者们满腔热忱地抓住了它，于是便这么定了下来。
 
@@ -3489,11 +3489,11 @@ Karara moved a little to his right, Taua between them, the dolphin’s super sen
 “A one-in-a-million chance!” Ross commented as he put up his mask.
 
 ===Chinese===
-“不能再进了！”罗斯身上的声波器贴着皮肤刺出警示。透过那道警示他又挨了一记震荡，直把他推了回去，退出湾口。
+「不能再进了！」罗斯身上的声波器贴着皮肤刺出警示。透过那道警示他又挨了一记震荡，直把他推了回去，退出湾口。
 
-“上礁石。”卡拉拉敲出的暗号把他引上新路线。片刻之后两人都出了水，脚蹼上浪花不断冲刷。他们蹲伏的乱石是一处粗陋的栖身地，从那里能望见岸上黑黢黢的一团。但他们离礁上那道裂口远远的——倘若这个异想天开的计划得逞，萨尔卡群便会从那里进来。
+「上礁石。」卡拉拉敲出的暗号把他引上新路线。片刻之后两人都出了水，脚蹼上浪花不断冲刷。他们蹲伏的乱石是一处粗陋的栖身地，从那里能望见岸上黑黢黢的一团。但他们离礁上那道裂口远远的——倘若这个异想天开的计划得逞，萨尔卡群便会从那里进来。
 
-“百万分之一的胜算！”罗斯掀起面罩，评了一句。
+「百万分之一的胜算！」罗斯掀起面罩，评了一句。
 
 ===Original===
 “Was not the whole Time Agent project founded on just such chances?” Karara asked the right question. This was Ross’s kind of venture. Yes, one-in-a-million chances had been pulled off by the Time Agents. Why, it had been close to those odds against their ever finding what they had first sought along the back trails of time—the wrecked spaceships.
@@ -3503,11 +3503,11 @@ Just suppose this could be a rehearsal for another attack? If the salkars could 
 “They come!” Karara’s fingers gripped Ross’s shoulder. Her hand was hard, bar rigid. He could see nothing, hear nothing. That warning must have come from the dolphins. But so far their plan was working; the monsters of the Hawaikan sea were on their way.
 
 ===Chinese===
-“整个时间特工计划，难道不正是建立在这样的胜算之上？”卡拉拉问到了点子上。这正是罗斯那种买卖。是啊，时间特工们曾把一个个百万分之一变成了现实。可不是嘛，当初他们沿时间的来路去寻最初要找的东西——那些失事飞船——胜算之渺茫，与此几乎不相上下。
+「整个时间特工计划，难道不正是建立在这样的胜算之上？」卡拉拉问到了点子上。这正是罗斯那种买卖。是啊，时间特工们曾把一个个百万分之一变成了现实。可不是嘛，当初他们沿时间的来路去寻最初要找的东西——那些失事飞船——胜算之渺茫，与此几乎不相上下。
 
 设想一下，这能不能当作另一场进攻的预演？如果萨尔卡群能被用来砸开秃头人的守卫，那它们能不能同样用来对付福安娜的门？也许……但一场仗一场仗地打。
 
-“它们来了！”卡拉拉的手指扣住罗斯的肩膀。那只手硬得像一根铁棍。他什么也看不见，什么也听不见。那警报必定来自海豚。但到目前为止，他们的计划正在生效；哈瓦伊卡海洋的巨怪，已经上路了。
+「它们来了！」卡拉拉的手指扣住罗斯的肩膀。那只手硬得像一根铁棍。他什么也看不见，什么也听不见。那警报必定来自海豚。但到目前为止，他们的计划正在生效；哈瓦伊卡海洋的巨怪，已经上路了。
 
 ## XII Baldies / XII 秃头人
 
@@ -3521,7 +3521,7 @@ Lights gleamed along the shore where the alien invaders must have been drawn by 
 Tino-rau and Taua in the waters to the seaward of the reef, the two Terrans on that barrier itself, and between them and the shore the wild melee of maddened salkars. Ross started. The sonic warning which had been pulsing steadily against his skin cut off sharply. The broadcast in the bay had been silenced! This was the time to move, but no swimmer could last in the lagoon itself.
 
 ===Chinese===
-“噢——！”卡拉拉一把抓住罗斯，呼吸一抽一抽地急促，宣泄着她的恐惧与惊骇。他们原本并不知道这计划会引出什么，眼下潟湖里这场大乱，两人谁都不曾料到。
+「噢——！」卡拉拉一把抓住罗斯，呼吸一抽一抽地急促，宣泄着她的恐惧与惊骇。他们原本并不知道这计划会引出什么，眼下潟湖里这场大乱，两人谁都不曾料到。
 
 也许是敌人的辐射能量，把本就凶性天成的萨尔卡激成了这般疯狂怒焰。此刻月光下的水面被打成一片白沫，那些家伙在其中自相厮杀，那份凶狠暴烈，两个特兰人都不曾亲眼见过。
 
@@ -3539,11 +3539,11 @@ That would be the long way round, Ross knew, but the only one possible. He studi
 The Terran waded in the shallows, stripping off his flippers and snapping them to his belt, letting his mask swing free on his chest. He angled toward the beach where the aliens had been. At least he was better armed for this than he had been when he had fronted the Rovers with only a diver’s knife. From the Time Agent supplies he had taken the single hand weapon he had long ago found in the armory of the derelict spaceship. This could only be used sparingly, since they did not know how it could be recharged, and the secret of its beam still remained secret as far as Terran technicians were concerned.
 
 ===Chinese===
-“沿着礁石走。”卡拉拉说。
+「沿着礁石走。」卡拉拉说。
 
 罗斯知道这要绕远路，却是唯一走得通的一条。他细看岸上那簇灯火。有两三个人影在移动。异星人的注意力似乎全拴在潟湖里仍在进行的战斗上。
 
-“你待在这儿！”他命令姑娘。罗斯整好面罩，翻身入水，先斜刺里游离礁石，再转身与它平行游进。蒂诺-劳与他并驾齐游，一路把罗斯引向礁石的第二道裂口，朝岸上而去——那地方离萨尔卡厮杀声仍在夜里响成一片骇人喧嚣的所在，还隔着一段路。
+「你待在这儿！」他命令姑娘。罗斯整好面罩，翻身入水，先斜刺里游离礁石，再转身与它平行游进。蒂诺-劳与他并驾齐游，一路把罗斯引向礁石的第二道裂口，朝岸上而去——那地方离萨尔卡厮杀声仍在夜里响成一片骇人喧嚣的所在，还隔着一段路。
 
 特兰人在浅水里蹚行，剥下脚蹼别上腰带，任面罩荡在胸前。他斜斜朝异星人先前所在的那片海滩进发。至少这一趟，他的武装比当初只凭一把潜水刀面对掠海者时强得多了。他从时间特工的补给里取来了那件手兵器——多年前他在失事飞船兵器库里找到的独一件。这东西只能省着用，因为他们不知道如何为它补充能量，而它那道光束的秘密，在特兰技师看来至今仍是秘密。
 
@@ -3595,7 +3595,7 @@ Hawaika’s moon, triple in size to Terra’s companion, was up, and the landsca
 ===Chinese===
 三个秃头人是朝这边逃的。可贾齐娅报告过，从海里出来攻取基恩-阿德的有五个。少了两个。人在哪儿？留在站港里了？此刻正在潜艇里？还有那艘潜艇——它出了什么事？辐射中断了；武器失灵、岸上灯火熄灭，他都看在眼里。潜艇会不会也遭了萨尔卡的袭击？尽管罗斯很难相信这些巨兽能毁了它。
 
-特兰人摸黑前行，尽量借一切可借的灌木藏身，只知道自己必须朝内陆去。脚下地势渐高，他记起托尔古尔和贾齐娅向他描绘过的这一带地貌。这里必是谷地岭墙的一段，站港的房舍便坐落在谷中。这片高地上有一座普特卡圣祠，贾齐娅当年就藏身其间。此刻掠海者的村落在西面，所以他得靠左、往低处下探，才能摸到秃头人藏身的那处巢穴。罗斯以受训斥候的潜行功夫，一步步推进。
+特兰人摸黑前行，尽量借一切可借的灌木藏身，只知道自己必须朝内陆去。脚下地势渐高，他记起托尔古尔和贾齐娅向他描绘过的这一带地貌。这里必是谷地岭墙的一段，站港的房舍便坐落在谷中。这片高地上有一座普特卡圣祠，贾齐娅先前就藏身其间。此刻掠海者的村落在西面，所以他得靠左、往低处下探，才能摸到秃头人藏身的那处巢穴。罗斯以受训斥候的潜行功夫，一步步推进。
 
 哈瓦伊卡的月亮升在半空，足有特拉那轮的三倍大，景物清晰锋利，阴影轮廓分明。那光华在特兰人眼中透着诡谲，更添了几分行走在梦魇里的错觉，而搁浅萨尔卡的吼啸连绵不绝，唱着一支魔鬼的合唱。
 
@@ -3627,17 +3627,17 @@ This was the party from the opposite side of the island, gone expertly to earth.
 “Now—” An urgent exclamation drew their attention.
 
 ===Chinese===
-“罗斯斯——”
+「罗斯斯——」
 
-“洛凯斯！”
+「洛凯斯！」
 
-“还有托尔古尔和维斯图尔。”
+「还有托尔古尔和维斯图尔。」
 
 这正是从岛另一侧过来的那支队伍，行家手段地遁进了地皮。月光下罗斯探不出他们半点踪影，人声却几乎贴着他的耳边响起。
 
-“他们在里面，在站港大厅里。”那是托尔古尔的声音。“只是里头再没有灯火。”
+「他们在里面，在站港大厅里。」那是托尔古尔的声音。「只是里头再没有灯火。」
 
-“快看——”一声急促的低呼引去了众人的注意。
+「快看——」一声急促的低呼引去了众人的注意。
 
 ===Original===
 Light below. But not the glow of the rods Ross had seen on the beach. This was the warm yellow-red of honest fire, bursting up, the flames growing higher as if being fed with frantic haste.
@@ -3651,7 +3651,7 @@ Three figures were moving down there. Ross began to believe that there were only
 
 下方有三条人影在动。罗斯开始相信，上岸的只有这三个人。他望不见他们手里有兵器，但这未必等于他们手无寸铁。不过那条溪恰好贴着一座建筑的后墙流过，罗斯认为，对一个懂行的人，溪床足以藏身。他把这层意思指给了托尔古尔。
 
-“要是他们的魔法灵验，把你勾出去送死呢？”掠海者船长一针见血。
+「要是他们的魔法灵验，把你勾出去送死呢？」掠海者船长一针见血。
 
 ===Original===
 “That is a chance to be taken. But remember … the magic of the Foanna at the sea gate did not work against me. Perhaps this won’t either. Once, earlier, I won against it.”
@@ -3663,11 +3663,11 @@ Three figures were moving down there. Ross began to believe that there were only
 He slid down into the stream bed. Approaching from this angle, the structures of the fairing were between him and the fire. So screened he reached a log wall, got to his feet, and edged along it. Then he witnessed a wild scene. The fire raged in great, sky-touching tongues. And already the roof of one of the Rover buildings smoldered. Why the aliens had built up such a conflagration, Ross could not guess. A signal designed to reach some distance?
 
 ===Chinese===
-“这个险非冒不可。但记住……福安娜在海门的魔法对我不起作用。说不定这个也一样。早先，我就赢过它一回。”
+「这个险非冒不可。但记住……福安娜在海门的魔法对我不起作用。说不定这个也一样。早先，我就赢过它一回。」
 
-“那你还有另一只手，可以再交给火当护身之物吗？”那是维斯图尔。“不过，谁也没有权利命令别人应战。”
+「那你还有另一只手，可以再交给火当护身之物吗？」那是维斯图尔。「不过，谁也没有权利命令别人应战。」
 
-“正是如此，”罗斯干脆地回敬，“何况这是我受训多年、份内当为之事。”
+「正是如此，」罗斯干脆地回敬，「何况这是我受训多年、分内当为之事。」
 
 他滑下溪床。从这个角度逼近，站港的建筑正好隔在他与火堆之间。借着这重遮蔽，他摸到一面原木墙，起身，贴墙挪行。随后他目睹了一幕狂乱的景象。大火烈焰翻卷，直舔天际。一座掠海者建筑的屋顶已经冒起烟来。异星人为何堆起这样一场大火，罗斯猜不透。是为了传到远方的信号？
 
@@ -3683,7 +3683,7 @@ There was one satisfaction. The Baldies were so intent upon this destruction tha
 
 唯有一件事令人快意。秃头人们一心扑在这场破坏上，全不设岗守望，只是偶尔有一人跑到通往潟湖的小径尽头去听动静，仿佛在提防哪条萨尔卡轰隆隆冲上坡来。
 
-“他们……他们慌神了！”罗斯几乎不敢相信。在他心里和记忆里一向约等于无敌超人的秃头人，此刻的做派竟像吓破了胆的蛮子！敌人阵脚一乱，你就得推——狠狠地推。
+「他们……他们慌神了！」罗斯几乎不敢相信。在他心里和记忆里一向约等于无敌超人的秃头人，此刻的做派竟像吓破了胆的蛮子！敌人阵脚一乱，你就得推——狠狠地推。
 
 ===Original===
 Ross thumbed the button on the grip of the strange weapon. He sighted with deliberation and fired. The blue figure at the top of the path wilted, and for a long moment neither of his companions noted his collapse. Then one of them whirled and started for the limp body, his colleague running after him. Ross allowed them to reach his first victim before he fired the second and third time.
@@ -3713,17 +3713,17 @@ More of the Rovers appeared from between the buildings, bearing down on the limp
 The Hawaikan covered the last few feet in a dive which carried him into Ross and the Rover. “Hold him,” the Terran ordered and had just time enough to throw himself between the Baldies and the rest of the crew. There was a snarling from the Rovers; and Ross, knowing their temper, was afraid he could not save the captives which they considered, fairly, their legitimate prey. He must depend upon the hope that there were one or two cooler heads among them with enough authority to restrain the would-be avengers. Otherwise he would have to beam them into helplessness.
 
 ===Chinese===
-“杀！”
+「杀！」
 
 罗斯单膝犹屈，霍地转身，迎上一个掠海者的冲锋。火光里，那哈瓦伊卡人的双眼燃烧着狂热的仇恨。他弯刀已然举起，就要补上致命一击。特兰人用肩膀迎向对方的膝盖，把他掀了回去。接着罗斯压上这个厮打不休的船员，一边竭力把人摁在地上，一边躲着那把不管不顾乱劈的刀。
 
-“洛凯斯！维斯图尔！”罗斯边搏斗边吼。
+「洛凯斯！维斯图尔！」罗斯边搏斗边吼。
 
 更多掠海者从建筑间涌出，直扑那几个瘫软的异星人和缠斗的两人。罗斯认出了洛凯斯那跛行的步态——他拄着一根树枝，撑着自己疾窜着越过开阔地。
 
-“洛凯斯——这边！”
+「洛凯斯——这边！」
 
-那哈瓦伊卡人一个鱼跃扑完最后几英尺，连人带势撞进罗斯和那掠海者中间。“摁住他。”特兰人下令，随即抢身，堪堪来得及把自己挡在秃头人与其余船员之间。掠海者中响起一片咆哮；罗斯深知他们的火性，生怕保不住那几个俘虏——在他们眼里，那本就是名正言顺属于他们的猎物。他只能指望人群里有一两个头脑冷静、又有足够威望的人，能约束住这些一心复仇的人。否则他就只好用光束把他们也撂倒。
+那哈瓦伊卡人一个鱼跃扑完最后几英尺，连人带势撞进罗斯和那掠海者中间。「摁住他。」特兰人下令，随即抢身，堪堪来得及把自己挡在秃头人与其余船员之间。掠海者中响起一片咆哮；罗斯深知他们的火性，生怕保不住那几个俘虏——在他们眼里，那本就是名正言顺属于他们的猎物。他只能指望人群里有一两个头脑冷静、又有足够威望的人，能约束住这些一心复仇的人。否则他就只好用光束把他们也撂倒。
 
 ===Original===
 “Torgul!” he shouted.
@@ -3733,7 +3733,7 @@ There was a break in the line of runners speeding for him. The big man lunging s
 Vistur used the flat side of his war ax, clapping it against the foremost runners, setting his own bulk to impose a barrier. And now Torgul’s orders appeared to be getting through, more and more of the men slacked, leaving a trio of hotheads, two of whom Vistur sent reeling with his fists.
 
 ===Chinese===
-“托尔古尔！”他吼道。
+「托尔古尔！」他吼道。
 
 朝他猛冲的人链上破开了一道口子。径直横撞过去的那个大块头只能是维斯图尔；另一个扬声喝令的，是托尔古尔。成败就看船长对部下还有几分约束力了。罗斯一跃而起。他已把光束枪（beamer）拨到最低频率。这一挡不取性命，却能让中招者暂时瘫痪；这状态会持续多久，罗斯无从知晓。在特兰实验动物身上试过，短则数日，长则数周。
 
@@ -3749,13 +3749,13 @@ The Captain came up to Ross. “They are alive then?” He leaned over to inspec
 “They are worth more alive than dead, Captain. Do you not wish to know why they have carried war to your people, how many of them there may yet be to attack—and other things? Also—” Ross nodded at the fire now catching the second building, “why have they built up that blaze? Is it a signal to others of their kind?”
 
 ===Chinese===
-船长走到罗斯跟前。“那么，他们还活着？”他俯身察看那具被特兰人翻成仰面的秃头人，掂量着那异星人凝滞的目光，若有所思。
+船长走到罗斯跟前。「那么，他们还活着？」他俯身察看那具被特兰人翻成仰面的秃头人，掂量着那异星人凝滞的目光，若有所思。
 
-“活着，只是动弹不得。”
+「活着，只是动弹不得。」
 
-“那就好。”托尔古尔点头。“他们将依律受普特卡的审判。我想，到时候他们宁愿当初就被愤怒之人的接舷斧了断。”
+「那就好。」托尔古尔点头。「他们将依律受普特卡的审判。我想，到时候他们宁愿当初就被愤怒之人的接舷斧了断。」
 
-“他们活着比死了值钱，船长。你难道不想知道他们为什么把战火引到你的族人头上、还会有多少人马前来进攻——还有旁的事？另外——”罗斯朝此刻已烧着第二座建筑的大火点点头，“他们为什么堆起这场大火？是不是打给他们同类的信号？”
+「他们活着比死了值钱，船长。你难道不想知道他们为什么把战火引到你的族人头上、还会有多少人马前来进攻——还有旁的事？另外——」罗斯朝此刻已烧着第二座建筑的大火点点头，「他们为什么堆起这场大火？是不是打给他们同类的信号？」
 
 ===Original===
 “Very well said. Yes, it would be well for us to learn such things. Nor will Phutka be jealous of the time we take to ask questions and get answers, many answers.” He prodded the Baldy with the toe of his sea boot.
@@ -3765,11 +3765,11 @@ The Captain came up to Ross. “They are alive then?” He leaned over to inspec
 Ross smiled. “Not my magic, Captain. This weapon was taken from one of their own ships. As to how long they will remain so—that I do not know.”
 
 ===Chinese===
-“说得在理。是啊，这些事我们弄明白了好。普特卡也不会见怪我们多花些工夫，问出口供，问出许许多多答案。”他用海上靴的靴尖戳了戳那秃头人。
+「说得在理。是啊，这些事我们弄明白了好。普特卡也不会见怪我们多花些工夫，问出口供，问出许许多多答案。」他用海上靴的靴尖戳了戳那秃头人。
 
-“他们这副样子会维持多久？你那魔法咬人得很。”
+「他们这副样子会维持多久？你那魔法咬人得很。」
 
-罗斯微微一笑。“这不是我的魔法，船长。这件兵器是从他们自己人的一艘船上取来的。至于他们会这样多久——那我不知道。”
+罗斯微微一笑。「这不是我的魔法，船长。这件兵器是从他们自己人的一艘船上取来的。至于他们会这样多久——那我不知道。」
 
 ===Original===
 “Very well, we can take precautions.” Under Torgul’s orders the aliens were draped with capture nets like those Ross and Loketh had worn. The sea-grown plant adhered instantly, wet strands knitting in perfect restrainers as long as it was uncut.
@@ -3779,11 +3779,11 @@ Having seen to that, Torgul ordered the excavation of Kyn Add.
 “As you say,” he remarked to Ross, “that fire may well be a signal to bring down more of their kind. I think we have had the Favor of Phutka in this matter, but the prudent man stretches no favor of that kind too far. Also,” he looked about him—“we have given to Phutka and the Shades our dead; there is nothing for us here now but hate and sorrow. In one day we have been broken from a clan of pride and ships to a handful of standardless men.”
 
 ===Chinese===
-“很好，那我们可以早作防备。”托尔古尔一声令下，几个异星人被罩上了捕网——就是罗斯和洛凯斯当初穿戴过的那种。那海生植物一搭上身子便即刻贴附，湿淋淋的网丝绞结成天衣无缝的束缚，只要不剪断，便一直有效。
+「很好，那我们可以早作防备。」托尔古尔一声令下，几个异星人被罩上了捕网——就是罗斯和洛凯斯当初穿戴过的那种。那海生植物一搭上身子便即刻贴附，湿淋淋的网丝绞结成天衣无缝的束缚，只要不剪断，便一直有效。
 
 料理完这一桩，托尔古尔下令搜掘基恩-阿德。
 
-“正如你所说，”他对罗斯道，“那场火很可能是个信号，会招来更多他们的同类。我想这件事里我们已得了普特卡的眷顾，可谨慎之人不会把这种眷顾逼得太狠。还有，”他环顾四周——“我们已把死者交给了普特卡与众神灵；此刻此地留给我们的，只剩仇恨与悲哀。一天之间，我们从一个拥有骄傲与船舰的氏族，散成了一小撮无旗之人。”
+「正如你所说，」他对罗斯道，「那场火很可能是个信号，会招来更多他们的同类。我想这件事里我们已得了普特卡的眷顾，可谨慎之人不会把这种眷顾逼得太狠。还有，」他环顾四周——「我们已把死者交给了普特卡与众神灵；此刻此地留给我们的，只剩仇恨与悲哀。一天之间，我们从一个拥有骄傲与船舰的氏族，散成了一小撮无旗之人。」
 
 ===Original===
 “You will join some other clan?” Karara had come with Jazia to stand on the stone ledge chipped to form a base for a column bearing a strange, brooding-eyed head looking seaward. The Rover woman was superintending the freeing of the head from the column.
@@ -3795,13 +3795,13 @@ At the Terran girl’s question the Captain gazed down into the dreadful chaos o
 “There … now … so. …” Jazia stepped back. The head which had faced the sea was lowered carefully to a wide strip of crimson-and-gold stuff she had brought from Torgul’s ship. With her one usable hand the Rover woman drew the fabric about the carving, muffling it except for the eyes. Those were large ovals deeply carved, and in them Ross saw a glitter. Jewels set there? Yet, he had a queer, shivery feeling that something more than gems occupied those sockets—that he had actually been regarded for an instant of time, assessed and dismissed.
 
 ===Chinese===
-“你们会去投别的氏族吗？”卡拉拉随贾齐娅一道来了，站在一方凿出的石台基上——台基上原立着一根柱子，顶着颗奇异的石首，一双沉郁的眼睛望向大海。那位掠海者妇人正督着人把石首从柱上卸下来。
+「你们会去投别的氏族吗？」卡拉拉随贾齐娅一道来了，站在一方凿出的石台基上——台基上原立着一根柱子，顶着颗奇异的石首，一双沉郁的眼睛望向大海。那位掠海者妇人正督着人把石首从柱上卸下来。
 
 听了特兰姑娘这一问，船长俯瞰谷中那可怕的劫乱。垂死的萨尔卡的吼声仍隐约可闻。上了岸的爬虫们没有退走，仍旧躺着，有的已经死了，有的还摇着脖颈朝内陆探伸。整座站港陷在一片火海之中。
 
-“我们如今是歃血立誓之人了，海之少女。这样的人不再有氏族。有的只是狩猎与诛杀。有普特卡的神力相助，或许我们会有一场短短的狩猎、一次漂亮的诛杀。”
+「我们如今是歃血立誓之人了，海之少女。这样的人不再有氏族。有的只是狩猎与诛杀。有普特卡的神力相助，或许我们会有一场短短的狩猎、一次漂亮的诛杀。」
 
-“好了……这下……成了。……”贾齐娅退后一步。那颗面朝大海的石首被小心翼翼地放落到一条红金相间的宽幅织料上，那是她从托尔古尔船上取来的。那位掠海者妇人用她仅剩的可用之手，把织物裹上雕像，只露出双眼。那是两只深深镌刻的大椭圆，罗斯看见里面有微光闪动。是镶在那里的宝石？然而他有一种奇异的、令脊背发凉的感觉：占据那两个眼窝的不止是宝石——有一瞬间，那东西确确实实打量过他，掂量过他，又弃之不顾。
+「好了……这下……成了。……」贾齐娅退后一步。那颗面朝大海的石首被小心翼翼地放落到一条红金相间的宽幅织料上，那是她从托尔古尔船上取来的。那位掠海者妇人用她仅剩的可用之手，把织物裹上雕像，只露出双眼。那是两只深深镌刻的大椭圆，罗斯看见里面有微光闪动。是镶在那里的宝石？然而他有一种奇异的、令脊背发凉的感觉：占据那两个眼窝的不止是宝石——有一瞬间，那东西确确实实打量过他，掂量过他，又弃之不顾。
 
 ===Original===
 “We go now.” Jazia waved and Torgul sent men forward. They lifted the wrapped carving to a board carried between them and started downslope.
@@ -3811,7 +3811,7 @@ Karara cried out and Ross looked around.
 The pillar which had supported the head was crumbling away, breaking into a rubble which cascaded across the stone ledge. Ross blinked—this must be an illusion, but he was too tired to be more than dully amazed as he became one of the procession returning to the ships.
 
 ===Chinese===
-“我们这就走。”贾齐娅一挥手，托尔古尔遣人上前。众人抬起裹好的雕像，放上一条两人合抬的木板，动身下坡。
+「我们这就走。」贾齐娅一挥手，托尔古尔遣人上前。众人抬起裹好的雕像，放上一条两人合抬的木板，动身下坡。
 
 卡拉拉惊呼出声，罗斯循声望去。
 
@@ -3831,7 +3831,7 @@ The Terran had come too far afield from his own purpose﻿—to reach Ashe in th
 
 这个特兰人已经偏离自己的目标太远——他的目标，是到福安娜的要塞去找到阿什。而要推进自己的计划，实在是他怀疑自己有没有能力完成的任务。他袭击秃头人一事，让他在掠海者心中变得太重要了，他们绝不肯心甘情愿地放他离开队伍去追寻自己的目标。
 
-「这些星人」——罗斯放下杯子，尽力从自己有限的哈瓦伊卡语词汇里挑出最有分量的话——「拥有你们做梦也想不到的武器和力量，你们根本无从防御。在基恩-阿德那时我们是走运。巨鲨攻击了他们的潜艇，中断了给他们喷焰器供能的广播波。否则我们根本抓不到他们，哪怕我们人多、他们人少。现在你们却谈论要到他们自己的地盘上去猎杀他们——上陆地、进山里，他们的基地就设在那里。那种行为愚蠢得就像赤手空拳游去迎击一头巨鲨。」
+「这些星人」——罗斯放下杯子，尽力从自己有限的哈瓦伊卡语词汇里挑出最有分量的话——「拥有你们做梦也想不到的武器和力量，你们根本无从防御。在基恩-阿德那时我们是走运。萨尔卡攻击了他们的潜艇，中断了给他们喷焰器供能的广播波。否则我们根本抓不到他们，哪怕我们人多、他们人少。现在你们却谈论要到他们自己的地盘上去猎杀他们——上陆地、进山里，他们的基地就设在那里。那种行为愚蠢得就像赤手空拳游去迎击一头萨尔卡。」
 
 ===Original===
 “So﻿—then we must sit and wait for them to eat us up?” flared Ongal. “I say it is better to die fighting with one’s blade wet!”
@@ -3861,13 +3861,13 @@ Ross studied the Captain. That Torgul was groping for a plan and that it had to 
 The Hawaikan force needed a key which would open the Baldy base as the salkars had opened the lagoon. And all they had to aid them was a handful of facts gained from their prisoners.
 
 ===Chinese===
-「是巨鲨为我们打开了通路——」说话的是托尔古尔。
+「是萨尔卡为我们打开了通路——」说话的是托尔古尔。
 
-「可我们没办法把一群巨鲨搬过陆地、运进山里啊。」维斯图尔有理有据地指出。
+「可我们没办法把一群萨尔卡搬过陆地、运进山里啊。」维斯图尔有理有据地指出。
 
 罗斯打量着这位舰长。特兰人猜得到，托尔古尔正在摸索一个方案，而且这方案必须极为精明。自初次见面以来，他对这位掠海者指挥官的敬意一直在稳步增长。出海劫掠的巡航舰向来由掠海者各氏族中最胆大的人统率。但罗斯同样确信，一个屡屡得手的巡航舰指挥官必须兼备冷静清醒的头脑和过人的谋略，得是个有两下子的战略家。
 
-哈瓦伊卡人的队伍需要一把钥匙，一把能像巨鲨攻破礁湖那样撬开秃头人基地的钥匙。而他们手里能派上用场的，只有从俘虏身上得到的一丁点情报。
+哈瓦伊卡人的队伍需要一把钥匙，一把能像萨尔卡攻破礁湖那样撬开秃头人基地的钥匙。而他们手里能派上用场的，只有从俘虏身上得到的一丁点情报。
 
 ===Original===
 Oddly enough the picklock to the captives’ minds had been produced by the dolphins. Just as Tino-rau and Taua had formed a bridge of communication between the Terran and Loketh, so did they read and translate the thoughts of the galactic invaders. For the Baldies, among their own kind, were telepathic, vocalizing only to give orders to inferiors.
@@ -3917,11 +3917,11 @@ Torgul smiled again. “That is what they believe we will say, kinsman, and so u
 ===Chinese===
 舰长的回答只是静静的一丝浅笑。
 
-「不是正面下手，你也听到了。他们的全盘计划就是让我们自相残杀，让我们打许多场小仗，耗光我们的人手，而他们自己毫发无险。他们等着我们筋疲力尽的那一天，再到亮出真面目，索要他们想要的一切。所以今天他们在海难匪和福安娜之间挑起事端，因为他们知道福安娜人少。他们又轮番袭掠来激怒我们，让我们以为袭击出自海难匪或福安娜之手。这样——」他竖起左手拇指，用右手拇指和食指圈成一个钳形夹住它，「他们就想把福安娜夹在海难匪和掠海者中间。正因为福安娜是他们眼中最大的威胁，他们现在才对福安娜动手，借我们之手行事，还顺带消耗我们的兵力。这计划确实高明，却是那种不肯亲自拔剑之人的计划。」
+「不是正面下手，你也听到了。他们的全盘计划就是让我们自相残杀，让我们打许多场小仗，耗光我们的人手，而他们自己毫发无险。他们等着我们筋疲力尽的那一天，再亮出真面目，索要他们想要的一切。所以今天他们在海难匪和福安娜之间挑起事端，因为他们知道福安娜人少。他们又轮番袭掠来激怒我们，让我们以为袭击出自海难匪或福安娜之手。这样——」他竖起左手拇指，用右手拇指和食指圈成一个钳形夹住它，「他们就想把福安娜夹在海难匪和掠海者中间。正因为福安娜是他们眼中最大的威胁，他们现在才对福安娜动手，借我们之手行事，还顺带消耗我们的兵力。这计划确实高明，却是那种不肯亲自拔剑之人的计划。」
 
 「这些懦夫，比海岸上的渣滓还不如！」翁加尔啐了一口。
 
-托尔古尔又笑了。「亲族，这正是他们料定我们会说的话，而我们也就因此小看了他们。按我们的规矩，他们确实是懦夫。可他们在乎我们的评判吗？我们驱使巨鲨攻破礁湖的时候，可曾把巨鲨放在眼里？没有，它们不过是供我们驱使的畜生。如今轮到我们，处境一样——只除了我们已经知道他们的图谋。而我们不会做那么听话的工具。如果福安娜就是我们的答案，那么——」他顿住了，凝视着杯中，仿佛能从里面读出某种朦胧的未来。
+托尔古尔又笑了。「亲族，这正是他们料定我们会说的话，而我们也就因此小看了他们。按我们的规矩，他们确实是懦夫。可他们在乎我们的评判吗？我们驱使萨尔卡攻破礁湖的时候，可曾把萨尔卡放在眼里？没有，它们不过是供我们驱使的畜生。如今轮到我们，处境一样——只除了我们已经知道他们的图谋。而我们不会做那么听话的工具。如果福安娜就是我们的答案，那么——」他顿住了，凝视着杯中，仿佛能从里面读出某种朦胧的未来。
 
 ===Original===
 “If the Foanna are the answer, then what?” Ross pushed.
@@ -3933,7 +3933,7 @@ Torgul smiled again. “That is what they believe we will say, kinsman, and so u
 ===Chinese===
 「如果福安娜是答案，那又怎样？」罗斯追问。
 
-「与其同福安娜为敌，我们必须去温暖他们、珍视他们，设法与他们结盟。而且要趁我们还来得及的时候把这一切做成！」
+「与其同福安娜为敌，我们必须去警示他们、珍视他们，设法与他们结盟。而且要趁我们还来得及的时候把这一切做成！」
 
 「那这些事究竟怎么办得到？」翁加尔质问道。「你要去警示、去珍视、要结为盟友的福安娜，早就是我们的敌人了。几天前我们不正是在开往他们海门的路上吗？现在再求和平，绝无可能。再说，有鳍的伙伴们不是已从那些杀女人的凶手口中得知，有一支海难匪大军正围着城塞扎营，而这些阴影之子还打算给他们送去某些武器？我们要把仅剩的三艘巡航舰——我们的全部家当——扔进一场毫无希望的战斗里吗？这是失心疯才想得出的主意。」
 
@@ -4053,7 +4053,7 @@ Light﻿ … along with the cold, there was a phosphorescence on the water﻿—
 
 那张装着备用装具、为阿什脱身预备的网兜坠得特兰人直往下沉，可他就是不肯扔下它，手脚并用地摸索着从一个支点挪向下一个支点。下方浪涛散发着酷寒的气息，冻得他抖个不停。他知道，只要这种效应还在，他就绝不敢再下海。
 
-光……伴随着寒气，水面上泛起了磷光——一块块白色光斑漂浮着、沉浮着、随浪起伏。有几团聚到码头底下，簇拥在桩柱周围。它们一来，雾就变薄了，仿佛那些形状不规则的光斑正在吸食雾气、以雾为食。特兰人这才看清，自己已到了栈桥的岸端。他把脚蹼别进腰带，套上托尔古尔给的巨鲨皮鞋套。
+光……伴随着寒气，水面上泛起了磷光——一块块白色光斑漂浮着、沉浮着、随浪起伏。有几团聚到码头底下，簇拥在桩柱周围。它们一来，雾就变薄了，仿佛那些形状不规则的光斑正在吸食雾气、以雾为食。特兰人这才看清，自己已到了栈桥的岸端。他把脚蹼别进腰带，套上托尔古尔给的萨尔卡皮鞋套。
 
 ===Original===
 Save for his belt, his trunks, and the gill-pack, Ross’s body was bare and the cold caught at him. But, slinging the carry net over his shoulder, he dropped to the damp sand and stood listening.
@@ -4171,7 +4171,7 @@ Ross understood. Gordon Ashe must have feared that he was the only one swept thr
 
 「在这里——现在？」在城塞海湾这一团漆黑的碗里，阿什只是一道有声音、有双手的影子。
 
-「不，他们在外面，跟着掠海者的巡航舰。阿什，你知道秃头人到哈瓦伊卡了吗？这一切都是他们策划的——这里的进攻——还有各地的乱子。此刻他们就有一艘潜艇在外面，把那些快艇切碎的就是它。五天前，他们当中的五个就血洗了整整一场掠海者集会——区区五个人！」
+「不，他们在外面，跟着掠海者的巡航舰。阿什，你知道秃头人到哈瓦伊卡了吗？这一切都是他们策划的——这里的进攻——还有各地的乱子。此刻他们就有一艘潜艇在外面，把那些快艇切碎的就是它。五天前，他们当中的五个就血洗了整整一座掠海者站港——区区五个人！」
 
 ===Original===
 “Gordoon.” Unlike the hissing speech of the Hawaikans, this new voice made a singing, lilting call of Ashe’s name. “This is your swordsman in truth?” Another shadow drew near them, and Ross saw the flutter of cloak edge.
@@ -4467,7 +4467,7 @@ A startled exclamation from behind him﻿—then a shout. Ashe was here and beyo
 There was an odd expression on the Polynesian girl’s face, first of measurement with some fear, and then of dawning wonder. From beneath the cloak of the middle Foanna came the rod of office with its sparking knob. Karara dropped Ashe’s hands, took a tentative step forward and then another. The knob was directly before her, breast high. She brought up both hands, cupping them about the knob, but not touching it directly. The sparks it emitted could have been flashing against her flesh, but Karara displayed no awareness of that. Instead, she lifted both hands farther, palm up and cupped, as if she carried some invisible bounty, then flattened them, loosing what she held.
 
 ===Chinese===
-罗斯发出一声哽住的大叫。他不是在脑海里看见这些，他是用眼睛看见的！他的手下意识地一挥，想否认这一切，却痛地撞在木头上。他已经在巡航舰上了！
+罗斯发出一声哽住的大叫。他不是在脑海里看见这些，他是用眼睛看见的！他的手下意识地一挥，想否认这一切，却重重撞在木头上，撞得生疼。他已经在巡航舰上了！
 
 身后传来一声惊呼——接着是一声大喊。阿什在这里，他身后还有三个裹斗篷的身影，是福安娜。她们果然有自己的路，而且已经走过了。
 
@@ -4569,7 +4569,7 @@ Ross had a moment of warmth and comfort; he knew that tone of old. Ashe was stud
 
 「你是说像扎胡尔城堡外礁石上装的那种诱航器？」罗斯想起洛凯斯讲过的事。
 
-「那种，还有别的。比如这些船上动力装置添加的种种改进。……托尔古尔说，这些东西在掠海者各支船队间传开；谁也说不清源头在哪。秃头人起初慢条斯理，如今却提速了——那几场针对集会的袭击都发生在最近。而这场对福安娜城塞的进攻，几乎一夜之间就凭一个站不住脚的借口炸开了锅。开头慢吞吞，为什么突然猛推？」
+「那种，还有别的。比如这些船上动力装置添加的种种改进。……托尔古尔说，这些东西在掠海者各支船队间传开；谁也说不清源头在哪。秃头人起初慢条斯理，如今却提速了——那几场针对站港的袭击都发生在最近。而这场对福安娜城塞的进攻，几乎一夜之间就凭一个站不住脚的借口炸开了锅。开头慢吞吞，为什么突然猛推？」
 
 「也许他们断定土著不堪一击，再也用不着担心任何像样的抵抗了。」罗斯推测道。
 
@@ -4727,7 +4727,7 @@ Ross frowned. He did not feel the touch-go-touch of mental communication which t
 
 「你们也有你们的武器。」阿什答道。
 
-「是的，我们有我们的武器，但长久以来它们只循着一种格局使用，而且是与另一个种族调谐的。戈尔杜恩，当你竭力证明自己名实相符时，我们的防御拦住你了吗？弟弟冒险闯海门时，另一位又拦住他了吗？那么换了这些脑子不同的陌生来客，我们还敢信任这些武器吗？唯有试过才知道，而在这样的求知中，或许我们也将被迫吞下失败的苦涩。孤注一掷，可能满盘皆输。」
+「是的，我们有我们的武器，但长久以来它们只循着一种格局使用，而且是与另一个种族调谐的。戈尔杜恩，当你竭力证明自己名实相符时，我们的防御拦住你了吗？弟弟冒险闯海门时，另一道防御又拦住他了吗？那么换了这些脑子不同的陌生来客，我们还敢信任这些武器吗？唯有试过才知道，而在这样的求知中，或许我们也将被迫吞下失败的苦涩。孤注一掷，可能满盘皆输。」
 
 「可能是这样。」阿什表示同意。
 
@@ -5097,7 +5097,7 @@ And this was not really his fight at all. What did it matter to Terrans ten thou
 Again a lengthening moment of silence before the Foanna replied:
 
 ===Chinese===
-「改变。……
+「改变。……」
 
 这个字回荡着，或许不在他们站立的地方，而在罗斯的脑海里。这是他从未冒过的一种险。从前他赌的胜算全是行动之事，凭自己的力量和机敏去解难。而在这里，他要向一股他和他的同类都不该遭遇的力量打开一扇门——把自己暴露在一种危险面前，那危险不存在于武器与臂力可以决胜负的层面。
 
@@ -5249,7 +5249,7 @@ Ross looked from the girl to Ashe with searching intensity. No, he could see no 
 ===Chinese===
 「来！有许多事要做。」
 
-他不会听错；她的嗓音里带着福安娜那种歌吟般的悠扬。她以某种方式跨过了一道屏障，成了三位异族人的一个更浅淡、也许更弱小、却仍维妙维肖的复本。这莫非就是她们警告中所说的改变——凡随她们踏入此地仪式的人，都可能招来的改变？
+他不会听错；她的嗓音里带着福安娜那种歌吟般的悠扬。她以某种方式跨过了一道屏障，成了三位异族人的一个更浅淡、也许更弱小、却仍惟妙维肖的复本。这莫非就是她们警告中所说的改变——凡随她们踏入此地仪式的人，都可能招来的改变？
 
 罗斯目光灼灼地看看姑娘，又看看阿什。不，他看不出戈登外表有任何变化。他自己内心也毫无异样。
 
@@ -5301,7 +5301,7 @@ Ross left his vantage point, ready to follow Karara. But he could not blot from 
 ===Chinese===
 罗斯离开瞭望的位置，准备跟上卡拉拉。但他抹不去脑中那些队列的画面，也忘不掉那种可怕的茫然——正是它，使那些面孔比福安娜的面孔更不像人、更骇人地异样。
 
-## XVII Shades Against Shadow / XVII 幽影对阴影
+## XVII Shades Against Shadow / XVII 神灵对阴影
 
 ===Original===
 The corridor ended in a narrow slit of room, and the wall before them was not the worked stone of the citadel but a single slab of what appeared to be glass curdled into creamy ridges and depressions.
@@ -5521,9 +5521,9 @@ Ashe shook his head. “Evil has been wrought here, Ynlan, but not by your seeki
 “Lady, Great One﻿—” Baleku struggled to sit up and Ross slipped an arm behind him in aid. “She for whom I made a bride-cup was meat for them at Kyn Add, along with many others. If these slayers are not put to the sword’s edge, there will be other fairings so used. And these Shadow ones possess a magic to draw men to them helplessly to be killed. Great One, you have powers; all men know that wind and wave obey your call. Do you now use your magic! It is better to fall with a power we know, than answer such spells as those killers have netted about the men here!”
 
 ===Chinese===
-阿什摇了摇头。「恶业是在这里造下了，伊恩兰，但不是你们求来的。而且在这里无助死去的人，也许只是日后将被献祭者中的一小部分。你忘了基恩-阿德的那场屠杀，忘了其他几场集会吗？在那里，连妇孺也被砍倒，去服务于某种我们至今不明之目的。」
+阿什摇了摇头。「恶业是在这里造下了，伊恩兰，但不是你们求来的。而且在这里无助死去的人，也许只是日后将被献祭者中的一小部分。你忘了基恩-阿德的那场屠杀，忘了其他几座站港吗？在那里，连妇孺也被砍倒，去服务于某种我们至今不明之目的。」
 
-「女士，尊者——」巴莱库挣扎着想坐起来，罗斯伸手到背后扶了他一把。「我为她捧过新娘杯的那个人，在基恩-阿德成了他们的鱼肉，还有许多别人也一样。若不把这些杀手送上剑锋，还会有别的集会遭同样的毒手。而这些阴影之徒还握着一种魔法，能把人身不由己地引过去宰杀。尊者，您们有神力；人人皆知风浪听凭您的号令。求您们现在就施展法术！宁可随我们所熟知的力量一同赴死，也强过应了那些杀手网住这里众人的邪咒！」
+「女士，尊者——」巴莱库挣扎着想坐起来，罗斯伸手到背后扶了他一把。「我为她捧过新娘杯的那个人，在基恩-阿德成了他们的鱼肉，还有许多别人也一样。若不把这些杀手送上剑锋，还会有别的站港遭同样的毒手。而这些阴影之徒还握着一种魔法，能把人身不由己地引过去宰杀。尊者，诸位有神力；人人皆知风浪听凭诸位的号令。求诸位现在就施展法术！宁可随我们所熟知的力量一同赴死，也强过应了那些杀手网住这里众人的邪咒！」
 
 ===Original===
 “This is one weapon which they shall not use again.” Ynvalda rose from a stone block where she had been sitting. “And perhaps in its way it was one of the most dangerous. But in defeating it we have by so much weakened ourselves also. And the strong place of these star men lies not on the coast, but inland. They will be warned by those who fled this place. Wind and wave, yes, those have served our purpose in the past. But now perhaps we have found that which our power will not best! Only﻿—for this”﻿—her gesture was for the ruins of the citadel and the dead﻿—“there shall be a payment exacted﻿—to the height of our desire!”
@@ -5549,7 +5549,7 @@ Karara disappeared with the Foanna into the surviving inner cliff-burrows below 
 ===Chinese===
 一支小小的队伍，装备简陋，怎么也算不上秃头人的对手。城塞里发现了约莫五具星人的尸体，可那艘飞船已飞去给基地报信。在罗斯看来，优势仍在入侵者一边。
 
-但哈瓦伊卡人拒不接受胜算不在他们一边的说法。风暴一歇劲，翁加尔的巡航舰便朝西北驶去，前往掠海者可以攀上亲缘的其他氏族集会；阿夫鲁克塔则领了同样的差事南下。还有一些海难匪被放回去向他们的领主传警。靠这些法子究竟能聚起多大的队伍、又能顶多大用，是个让特兰人心里发虚的问题。
+但哈瓦伊卡人拒不接受胜算不在他们一边的说法。风暴一歇劲，翁加尔的巡航舰便朝西北驶去，前往掠海者可以攀上亲缘的其他氏族站港；阿夫鲁克塔则领了同样的差事南下。还有一些海难匪被放回去向他们的领主传警。靠这些法子究竟能聚起多大的队伍、又能顶多大用，是个让特兰人心里发虚的问题。
 
 卡拉拉随福安娜进了城塞下方崖体内尚存的洞窟深处。阿什和罗斯则留在托尔古尔和他的军官们身边，竭力在周遭的乱局中理出个章法来。
 
@@ -5619,7 +5619,7 @@ Torgul smiled thinly. “We live in perilous times when the Shades require our s
 
 阿什点头。「我同意。我们就是他们如今必须解开的未知数。而且有一点我很确定——这个世界和她的人民的未来，正悬在一条极窄的抉择之线上。我只希望，这样的抉择还有得可选。」
 
-托尔古尔淡淡一笑。「我们活在凶险的时代——幽影也要借我们的剑，去对抗阴影了！」
+托尔古尔淡淡一笑。「我们活在凶险的时代——神灵也要借我们的剑，去对抗阴影了！」
 
 ## XVIII World in Doubt? / XVIII 悬而未决的世界？
 
@@ -5711,7 +5711,7 @@ No more wind and gloom, he stood directly behind the pilot’s web-sling, facing
 
 罗斯闭上眼，在脑海里描出操纵舱的样子。那些并非真正座椅、而是悬在成排按钮和操纵杆前的网吊座；还有其余种种装置，他看过、琢磨过，直到它们像他睡过的下层舱室的钢板舱壁一样熟悉。那段记忆鲜明无比。他觉出福安娜微凉的手指落在额头上——随后离开了。他睁开眼。
 
-风和阴霾都不见了，他正站在驾驶员网吊座的正后方，面前是观景屏和一排排操纵台，就像他从前在那艘弃船里站过无数次的一样。成了！这就是星船的操纵舱。而它是活着的——空气里有低低的嗡鸣，仪表板上光影流转。
+风和阴霾都不见了，他正站在驾驶员网吊座的正后方，面前是视像屏和一排排操纵台，就像他从前在那艘弃船里站过无数次的一样。成了！这就是星船的操纵舱。而它是活着的——空气里有低低的嗡鸣，仪表板上光影流转。
 
 ===Original===
 Ross pulled the cowl of his Foanna cloak up over his head. He had had days to accustom himself to the bulk of the robe, but still its swathings were sometimes a hindrance rather than a help. Slowly he turned. There were no Baldies here, but the well door to the lower levels was open, and from it came small sounds echoing up the communication ladder. The ship was occupied.
@@ -5941,7 +5941,7 @@ One of the Baldies had slithered down to the floor and another was aiming strang
 
 他已腾身而起，长袍拢在臂弯里，张开如两幅蝠翼。随即他们绞作一团撞在一起，齐齐砸向操纵台。罗斯拼命用袍子罩缠他们，借身体的压力把他们统统摁向台上的按钮和操纵杆。这样一顿乱砸能不能奏效，他说不上。但他明白，自己只有这几秒钟——从时间里硬生生撕出来的几秒——他决意把它们用到极致。
 
-一个秃头人已滑脱到地板上，另一个正朝他挥着不知为何全无吃劲的拳头。可第三个挣出了身，端起一具致瘫筒。罗斯猛地侧转，把手里攥住的那个外星人横拖到身前，恰在对方击发的刹那。那名打手在罗斯手中瘫软沉重下去，可特兰人自己的右臂垂落身侧，上半边胸膛一片麻木，脑袋像挨了一记掠海人的登船斧。罗斯踉跄着仰面栽倒，左手在倒下时顺势扫落操纵台。他躺在舱室地板上，看见指挥官扭曲的脸俯在上方，一具致瘫筒正对着他的小腹。
+一个秃头人已滑脱到地板上，另一个正朝他挥着不知为何全无吃劲的拳头。可第三个挣出了身，端起一具致瘫筒。罗斯猛地侧转，把手里攥住的那个外星人横拖到身前，恰在对方击发的刹那。那名打手在罗斯手中瘫软沉重下去，可特兰人自己的右臂垂落身侧，上半边胸膛一片麻木，脑袋像挨了一记掠海者的登船斧。罗斯踉跄着仰面栽倒，左手在倒下时顺势扫落操纵台。他躺在舱室地板上，看见指挥官扭曲的脸俯在上方，一具致瘫筒正对着他的小腹。
 
 ===Original===
 To breathe was an effort Ross found torture to endure. The red haze in his head filled all the world. Pain﻿—he strove to flee the pain but was held captive in it. And always the pressure on him kept that agony steady.
@@ -5973,7 +5973,7 @@ But not until the sun reached the canyon hours later and they sat in council, di
 “So I did help﻿—that much.” Ross grinned wryly. What had he proven by his sortie? Nothing much. But he was not sorry he had made it. For the very fact he had done it on his own had eased in part that small ache which was in him now when he looked at Ashe and remembered how it had once been. Ashe might be﻿—always would be﻿—his friend, but the old tight-locking comradeship of the Project was behind them, vanished like the time gate.
 
 ===Chinese===
-可直到几小时后太阳照进峡谷、众人坐下来议事时，罗斯才听全了这段始末。正如他为登上星船定下过自己的计划，阿什、卡拉拉和两只海豚也一直在筹备一场类似的尝试。深藏在那些山峡里的河流为海豚们铺了一条路，他们在河面之下找到了一个入口，可以绕过力障。
+可直到几小时后太阳照进峡谷、众人坐下来议事时，罗斯才听全了这段始末。正如他为登上星船定下过自己的计划，阿什、卡拉拉和两只海豚也一直在筹备一场类似的尝试。深藏在那些山峡里的河流为海豚们铺了一条路，它们在河面之下找到了一个入口，可以绕过力障。
 
 「秃头人太笃信自己在这原始世界的优势，除了那道力场，连岗哨都没设一个。」阿什解释道。「我们放五名泳手潜过去，摸到了船边。然后力场垮了——多亏了你。」
 
@@ -5993,7 +5993,7 @@ The Rovers at that council nodded vigorously, all save Torgul and Jazia. The Rov
 
 「我们等着，」伊恩瓦尔达说，「等掠海者船上押的那几个解到这儿。按我们的律法，他们死有余辜。」
 
-议事席上的掠海人纷纷用力点头，唯独托尔古尔和贾齐娅例外。那位掠海者女子先开了口。
+议事席上的掠海者纷纷用力点头，唯独托尔古尔和贾齐娅例外。那位掠海者女子先开了口。
 
 「他们身上沉甸甸压着普特卡的诅咒。活在这样一道诅咒下，比干干净净、痛痛快快一死还惨。听着，我忽然悟到：这诅咒最好不只把他们吞噬殆尽，还要由他们随身带走，去腐蚀那些派他们来的人——」
 
@@ -6007,7 +6007,7 @@ So it was decided.
 ===Chinese===
 福安娜们一齐颔首。「杀戮已经够多了。」伊恩兰说。「不，勇士们，我们这样说，并非畏于正当的处决。但贾齐娅在这件事上说的是实情。放他们走吧。或许他们会随身带走一样东西，让他们的首领们相信：这不是一个能攥在掌心里、像捏碎一只熟透的奎亚（quaya）吮食其籽那样随意捏碎的世界。掠海者们，你们既笃信自己的诅咒，那就让它的果实在群星之外显明于世吧！」
 
-要不要趁这时候说出调包磁带的事，罗斯暗自琢磨。不。他并不真信掠海人的诅咒、或是他们对俘虏的处置，真能打动那些星人的首领。可倘若入侵者回不了基地，他们的失踪同样可能让另一支远征队不敢再犯哈瓦伊卡的天空。且把它交给运气、交给一道诅咒、交给时间。……
+要不要趁这时候说出调包磁带的事，罗斯暗自琢磨。不。他并不真信掠海者的诅咒、或是他们对俘虏的处置，真能打动那些星人的首领。可倘若入侵者回不了基地，他们的失踪同样可能让另一支远征队不敢再犯哈瓦伊卡的天空。且把它交给运气、交给一道诅咒、交给时间。……
 
 事情就此定了。
 

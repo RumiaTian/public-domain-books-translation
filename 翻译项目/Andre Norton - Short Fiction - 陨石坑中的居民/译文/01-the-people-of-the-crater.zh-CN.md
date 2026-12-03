@@ -734,7 +734,7 @@ The man on the couch had red-gold hair and on his upper arm was a heavy band of 
 
 「看，异乡人，这一位便是从你们的世界召唤来的。光之族的玛雷娜（Marena）垂青于他，他们的幸福岁月绵长。」
 
-榻上的男子有一头红金色的头发，上臂箍着一只沉重的金环——加林曾在博物馆里见过与之成对的一只。这是个前诺曼时代爱尔兰人的后裔。厄格用一根弯弯的手指，描着卧榻石座上镌刻的古体铭文。
+榻上的男子有一头红金色的头发，上臂箍着一只沉重的金环——加林曾在博物馆里见过与之成对的一只。这是个前诺曼时代的爱尔兰人。厄格用一根弯弯的手指，描着卧榻石座上镌刻的古体铭文。
 
 「光中的爱侣睡得香甜。光将在约定的日子归来。」
 
@@ -1150,7 +1150,7 @@ Garin drew the rod from his belt. The green light-motes gathered and clung about
 
 「那就看命运怎么安排了。眼下，你们几个好好叙叙旧吧。」他一闪身出了门，砰地关上。他们听见门闩推进槽里的刺耳声响，随后脚步声远去，消失不见。
 
-「邪恶走了。」思拉拉轻声喃喃。「方才加林若真下了手，也许倒好些。我们必须出去。……」
+「邪恶走了。」思拉拉轻声喃喃。「方才加林若真下了手，也许倒好些。我们必须出去……」
 
 加林从腰间抽出小杖。绿色光尘聚拢过来，附在杖身光洁的表面上。
 
@@ -1200,7 +1200,7 @@ Garin was already busy with the rod. Within five minutes their way was clear aga
 “It will lead us out.”
 
 ===Chinese===
-「莫格尔，还有——别的东西。」丹德坦解释道。「黑族撤走了，这条路如今只有死神经过。而莫格尔在黑暗中看得见。……
+「莫格尔，还有——别的东西。」丹德坦解释道。「黑族撤走了，这条路如今只有死神经过。而莫格尔在黑暗中看得见……」
 
 「阿纳也看得见。」
 
@@ -1252,7 +1252,7 @@ The Ana stopped short, dropping back against Garin’s thigh. In the blackness a
 
 「你要做什么？」她问。
 
-「我去开路。天太黑，没法用杖对付会动的东西。……」他一边朝那双一眨不眨的眼睛走去，一边把话头抛过肩头。
+「我去开路。天太黑，没法用杖对付会动的东西……」他一边朝那双一眨不眨的眼睛走去，一边把话头抛过肩头。
 ### VIII Escape from the Caves / VIII 逃出洞穴
 
 ===Original===
@@ -1285,7 +1285,7 @@ In a moment he was back. “It is open,” he whispered.
 ===Chinese===
 思拉拉的手指在他臂上流连了片刻，此刻她走在他身边，斗篷拂过墙壁与地面，发出窸窸窣窣的轻响。
 
-「等等，」她突然警觉，「莫格尔深坑。……
+「等等，」她突然警觉，「莫格尔深坑……」
 
 丹德坦从他们身边掠过。「我去试试门。」
 
@@ -1568,7 +1568,7 @@ Together they went to the Hall of Thrones where, when he saw Dandtan, Trar arose
 
 两人一同来到王座厅。特拉尔一见丹德坦便起身，捧出他那柄碧玉顶的权杖。远古族之子触了触杖首。
 
-「万福！光之居者，还有成全了思兰之诺的异乡人。思拉拉已重回巨窟。现在，去把这黑玉王座送去化为尘埃吧。……
+「万福！光之居者，还有成全了思兰之诺的异乡人。思拉拉已重回巨窟。现在，去把这黑玉王座送去化为尘埃吧……」
 
 ===Original===
 Garin, nothing loath, drew the destroying rod from his belt, but Dandtan shook his head. “The time is not yet, Trar. Kepta must finish the pattern he began. Forty days have we and then the Black Ones come.”
@@ -1582,7 +1582,7 @@ Trar straightened as if some burden had rolled from his thin shoulders. “Well 
 ===Chinese===
 加林正求之不得，从腰间抽出毁灭之杖，丹德坦却摇了摇头。「时机未到，特拉尔。凯普塔还得把他开局的花样走完。我们还有四十天，之后黑族就来了。」
 
-特拉尔沉吟。「原来如此。思兰没有预见又一场战争。……
+特拉尔沉吟。「原来如此。思兰没有预见又一场战争……」
 
 「可他预见到了凯普塔的末路！」
 
@@ -1602,7 +1602,7 @@ His cry was echoed by the gathering of the Folk.
 
 「那么，大人——」他恭谨地转向丹德坦——「您有何吩咐？」
 
-「这一觉的工夫，我要同这位异乡人进更新之室（the Chamber of Renewing）——他已不再是异乡人，而是依律法为光之女所接纳的加林。我们歇息之时，让一切准备停当。……
+「这一觉的工夫，我要同这位异乡人进更新之室（the Chamber of Renewing）——他已不再是异乡人，而是依律法为光之女所接纳的加林。我们歇息之时，让一切准备停当……」
 
 「光之居者已经发话！」特拉尔亲自送他们出殿。
 
@@ -1630,7 +1630,7 @@ The Hall of Women was deserted. And the corridor beyond, roofed and walled with 
 A semicircular dais of the clearest crystal, heaped with rose and gold cushions, faced them. Before it, a fountain, in the form of a flower nodding on a curved stem, sent a spray of water into a shallow basin. The walls of the room were divided into alcoves by marble pillars, each one curved in semblance of a fern frond.
 
 ===Chinese===
-「有人想同加林大人说话。……
+「有人想同加林大人说话……」
 
 丹德坦笑了。「去吧。」他向美国人下令，「思拉拉之命不可怠慢。」
 
@@ -1684,7 +1684,7 @@ Her robe seemed to hiss across the floor as she turned upon him. “Then go!” 
 
 「是的。」她语声里的冷淡，无异于一纸放逐令。「我想知道你近况如何，伤是不是还在作痛。」
 
-他低头看看自己光洁的皮肤——蜥蜴民的智慧已让伤口利利落落地愈合了。「我已复原，巴不得丹德坦给我派点活干。……
+他低头看看自己光洁的皮肤——蜥蜴民的智慧已让伤口利利落落地愈合了。「我已复原，巴不得丹德坦给我派点活干……」
 
 她霍地转身，长袍拖过地面，仿佛发出嘶声。「那就去呀！」她喝道，「快去！」
 
@@ -1728,7 +1728,7 @@ The Cavern dwellers were depending upon two defenses: an evil green liquid, to b
 
 巨窟居民倚仗两样防御：一种装在易碎玻璃球里投掷的歹毒绿色液体，和一面充盈着能量的屏障。大雾消散前不久，这些武器被运到洞口安装就位。丹德坦和加林做了最后一次检查。
 
-「凯普塔错在低估了自己的敌人。」丹德坦若有所思，爱惜地抚着屏障的边缘。「我被俘那天——我族覆灭的那天——我被送进黑族的实验室，好让那些求知若渴的家伙挖出远古族的秘密。可事实证明，我这个学生比老师更出色，我找到了抵御黑火（the Black Fire）的办法。此事一成，凯普塔便对我装出来的愚钝失了耐性，想拿我要挟思拉拉就范。这一笔，连同别的账，他都要偿——而且不是用他自己铸的钱币来偿。我们记着这个。……”他转身迎接厄格、特拉尔和蜥蜴民的其他首领——他们已悄然来到近旁。
+「凯普塔错在低估了自己的敌人。」丹德坦若有所思，爱惜地抚着屏障的边缘。「我被俘那天——我族覆灭的那天——我被送进黑族的实验室，好让那些求知若渴的家伙挖出远古族的秘密。可事实证明，我这个学生比老师更出色，我找到了抵御黑火（the Black Fire）的办法。此事一成，凯普塔便对我装出来的愚钝失了耐性，想拿我要挟思拉拉就范。这一笔，连同别的账，他都要偿——而且不是用他自己铸的钱币来偿。我们记着这个……」他转身迎接厄格、特拉尔和蜥蜴民的其他首领——他们已悄然来到近旁。
 
 ===Original===
 Among them stood Thrala, her gaze fixed upon the crystal wall between them and the thinning Mist. She noticed Garin no more than she did the Anas playing with her train and the women whispering behind her. But Garin stepped back into the shadows—and what he saw was not weapons of war, but cloudy black hair and graceful white limbs veiled in splendor.
@@ -1807,9 +1807,9 @@ Dandtan edged around the screen, Garin a pace behind.
 
 「我看见你了，凯普塔。」
 
-「很好。但愿你的耳朵跟你的眼睛一样好使。这是我的条件：把思拉拉给我，住进我的居室；把异乡人交给我的队长们取乐。不许抵抗，敞开巨窟，让我在王座厅登上我名正言顺的宝座。照办，我们就相安无事。……
+「很好。但愿你的耳朵跟你的眼睛一样好使。这是我的条件：把思拉拉给我，住进我的居室；把异乡人交给我的队长们取乐。不许抵抗，敞开巨窟，让我在王座厅登上我名正言顺的宝座。照办，我们就相安无事……」
 
-「这是我们的答复：」——丹德坦在屏障前纹丝不动——「退回洞穴去；拆掉你们与我们的土地之间的那座桥。任何黑族，永远不得再来。……
+「这是我们的答复：」——丹德坦在屏障前纹丝不动——「退回洞穴去；拆掉你们与我们的土地之间的那座桥。任何黑族，永远不得再来……」
 
 ===Original===
 Kepta laughed. “So, that be the way of it! Then this shall we do: take Thrala, to be mine for a space, and then to go to my captains—”
@@ -2070,7 +2070,7 @@ In the shining surface Garin saw pictured a break in Tav’s wall. At its foot s
 The calm brutality of that statement aroused Garin’s anger. “Rather would I die that way than linger in this den,” he cried hotly. “You, who owe your life to me, would send me to such a death without even telling me of what I am accused. Little is there to choose between you and Kepta, after all—except that he was an open enemy!”
 
 ===Chinese===
-光洁的镜面上，加林看到塔夫坑壁裂开一道的豁口。豁口脚下立着一群远古族男子，中间一个囚徒在挣扎。他们逼着他往坑壁上爬。加林看着那个人攀上坑沿、翻了过去，踉踉跄跄走过蒸汽腾腾的岩石，躲闪着热泉灼人的蒸汽，最后一头栽进黏滑的泥沼里，脸朝下再没起来。
+光洁的镜面上，加林看到塔夫坑壁裂开一道豁口。豁口脚下立着一群远古族男子，中间一个囚徒在挣扎。他们逼着他往坑壁上爬。加林看着那个人攀上坑沿、翻了过去，踉踉跄跄走过蒸汽腾腾的岩石，躲闪着热泉灼人的蒸汽，最后一头栽进黏滑的泥沼里，脸朝下再没起来。
 
 「那便是他的结局，你也将如此收场——」
 
@@ -2112,7 +2112,7 @@ Dandtan’s face was livid, and his hands, resting on the table, trembled. One b
 
 「你若爱她，就去求娶她。那是你的权利。」
 
-「我岂会不知，」加林转向他，「她是丹德坦的人。思兰对她施加遗命时，根本想不到丹德坦还活着。难道要我用下作手段，把她捆在一桩她并不情愿的婚约里？让她去到她爱的人身边吧。……
+「我岂会不知，」加林转向他，「她是丹德坦的人。思兰对她施加遗命时，根本想不到丹德坦还活着。难道要我用下作手段，把她捆在一桩她并不情愿的婚约里？让她去到她爱的人身边吧……」
 
 丹德坦脸色铁青，搭在桌上的双手直颤。蜥蜴民的领主们一个个悄悄溜走，只剩两人面对面站着。
 

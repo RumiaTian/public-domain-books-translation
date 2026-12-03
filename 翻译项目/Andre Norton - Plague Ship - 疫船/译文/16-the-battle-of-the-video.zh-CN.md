@@ -102,7 +102,7 @@ Having seen that Ali and Rip appeared to have the situation in hand, Dane turned
 ===Chinese===
 走廊尽头，是被困在楼里、听到爬行车撞门而逃难似的一窝蜂躲过来的工作人员和访客。一见两名宇宙服商人架着昏迷的医生稳步进逼，这些人纷纷扑倒在地——那两位借着腰带上的低功率反重力装置分担了医生大半体重，各腾出一只手握一支麻醉枪。而且他们毫不迟疑地用了——对着塔楼的合法主人们一路喷洒，直到人人横陈不动。
 
-眼见阿里和里普控制住了局面，戴恩转身干起他自封的活计。他挂上倒挡，凭着在林博崎岖地面上练出的熟巧一路倒腾，直到大门被他重新顶拢。随后他调转车身，让这堆钢铁结结实实堵死门洞，为接下来那段千金难买的时光上一道门闩。除非用喷焰器开足功率切进来，此刻谁也别想破门。
+眼见阿里和里普控制住了局面，戴恩转身干起他自封的活计。他挂上倒挡，凭着在林博崎岖地面上练出的熟巧一路倒腾，直到大门被他重新顶拢。随后他调转车身，让这堆钢铁结结实实堵死门洞，为接下来那段千金难买的时光上一道门闩。除非用喷焰切割器开足功率切进来，此刻谁也别想破门。
 
 ===Original===
 He climbed out of the machine, to discover, when he turned, that the trio from the *Queen* had disappeared—leaving all possible opposition asleep on the floor. Dane clanked on to join them, carrying in plated fingers their most important weapon to awake public opinion—an improvised cage in which was housed one of the pests from the cargo hold—the proof of their plague-free state which they intended Hovan to present, via the telecast, to the whole system.
@@ -128,7 +128,7 @@ Dane did not answer. For he was very much occupied with another problem. On the 
 Afraid of overbalancing in the bulky suit Dane did not lean forward to stare up into the shaft. But, as his uncertainty reached a fever pitch, the platform descended and he took two steps forward into temporary safety, still clutching the cage. At the first try the thick fingers of his gloved hand slipped from the lever and he hit it again, harder than he intended, so that he found himself being wafted upward with a speed which did not agree with a stomach, even one long accustomed to space flight. And he almost lost his balance when it came to a stop many floors above.
 
 ===Chinese===
-戴恩没有答话。他正被另一个问题占满。在他方才费尽力气封死的那两扇铜门上，一个暗红的圆圈正洇开，飞速化作一圈灼目跳动的白炽。他们*果真*把喷焰器架上来了！警察破门的工夫不会太长。那升降台——
+戴恩没有答话。他正被另一个问题占满。在他方才费尽力气封死的那两扇铜门上，一个暗红的圆圈正洇开，飞速化作一圈灼目跳动的白炽。他们*果真*把喷焰切割器架上来了！警察破门的工夫不会太长。那升降台——
 
 生怕一身笨重失了平衡，戴恩没敢探身往井里张望。可就在他的忐忑烧到顶点时，平台降了下来，他抢前两步踏进暂时的安全，笼子仍攥在手里。第一下，手套的厚手指从操纵杆上打了滑；他再一记砸下去，力道猛过了头，整个人便被托着往上飘，那速度，连一副早已惯于宇航的胃都消受不起。到得几十层楼上骤停，他险些栽出去。
 
@@ -216,7 +216,7 @@ Ali made an abrupt gesture. “Make sure,” he ordered, following the man into 
 Ali appeared in the doorway. “Bring Hovan in here.” Together Rip and Dane carried the Medic into a smaller chamber where they found Ali and the tech busy lashing a small, lightweight tube chair to a machine which, to their untutored eyes, had the semblance of a collection of bars. Obeying instructions they seated Hovan in that chair, fastening him in, while the Medic continued to slumber peacefully. Uncomprehendingly Rip and Dane stepped back while, under Ali’s watchful eye, the Com-tech made adjustments and finally snapped some hidden switch.
 
 ===Chinese===
-「比方说，一对翅膀？」戴恩忍不住刻薄。二十来层楼下、门上那圈白炽的记忆还烙在他脑子里。商人们为拖延他们布下这重重路障，警察和巡逻队一路打将过来，脾气只会更坏。倘若歹人们在得到公正听证之前就被追上，对「女王号」的人而言，结局绝不会美妙。
+「比方说，一对翅膀？」戴恩忍不住刻薄。二十来层楼下、门上那圈白炽的记忆还烙在他脑子里。商人们为拖延他们布下这重重路障，警察和巡逻队一路打将过来，脾气只会更坏。倘若这伙亡命徒在得到公正听证之前就被追上，对「女王号」的人而言，结局绝不会美妙。
 
 阿里出现在门口。「把霍万抬进来。」里普和戴恩合力把医生抬进一间小些的屋子——只见阿里正和那技术员忙着把一张轻巧的管椅捆上一台机器。在他们外行眼里，那机器就是一堆铁条的集合。依着指点，他们把霍万安置进椅子、扣牢，医生兀自酣睡。里普和戴恩一头雾水地退开，阿里虎视眈眈地盯着，通信员调了又调，最后啪地扳下一枚藏着的开关。
 

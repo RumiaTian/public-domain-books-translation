@@ -1,4 +1,4 @@
-## XVII Shades Against Shadow / XVII 幽影对阴影
+## XVII Shades Against Shadow / XVII 神灵对阴影
 
 ===Original===
 The corridor ended in a narrow slit of room, and the wall before them was not the worked stone of the citadel but a single slab of what appeared to be glass curdled into creamy ridges and depressions.
@@ -218,9 +218,9 @@ Ashe shook his head. “Evil has been wrought here, Ynlan, but not by your seeki
 “Lady, Great One﻿—” Baleku struggled to sit up and Ross slipped an arm behind him in aid. “She for whom I made a bride-cup was meat for them at Kyn Add, along with many others. If these slayers are not put to the sword’s edge, there will be other fairings so used. And these Shadow ones possess a magic to draw men to them helplessly to be killed. Great One, you have powers; all men know that wind and wave obey your call. Do you now use your magic! It is better to fall with a power we know, than answer such spells as those killers have netted about the men here!”
 
 ===Chinese===
-阿什摇了摇头。「恶业是在这里造下了，伊恩兰，但不是你们求来的。而且在这里无助死去的人，也许只是日后将被献祭者中的一小部分。你忘了基恩-阿德的那场屠杀，忘了其他几场集会吗？在那里，连妇孺也被砍倒，去服务于某种我们至今不明之目的。」
+阿什摇了摇头。「恶业是在这里造下了，伊恩兰，但不是你们求来的。而且在这里无助死去的人，也许只是日后将被献祭者中的一小部分。你忘了基恩-阿德的那场屠杀，忘了其他几座站港吗？在那里，连妇孺也被砍倒，去服务于某种我们至今不明之目的。」
 
-「女士，尊者——」巴莱库挣扎着想坐起来，罗斯伸手到背后扶了他一把。「我为她捧过新娘杯的那个人，在基恩-阿德成了他们的鱼肉，还有许多别人也一样。若不把这些杀手送上剑锋，还会有别的集会遭同样的毒手。而这些阴影之徒还握着一种魔法，能把人身不由己地引过去宰杀。尊者，您们有神力；人人皆知风浪听凭您的号令。求您们现在就施展法术！宁可随我们所熟知的力量一同赴死，也强过应了那些杀手网住这里众人的邪咒！」
+「女士，尊者——」巴莱库挣扎着想坐起来，罗斯伸手到背后扶了他一把。「我为她捧过新娘杯的那个人，在基恩-阿德成了他们的鱼肉，还有许多别人也一样。若不把这些杀手送上剑锋，还会有别的站港遭同样的毒手。而这些阴影之徒还握着一种魔法，能把人身不由己地引过去宰杀。尊者，诸位有神力；人人皆知风浪听凭诸位的号令。求诸位现在就施展法术！宁可随我们所熟知的力量一同赴死，也强过应了那些杀手网住这里众人的邪咒！」
 
 ===Original===
 “This is one weapon which they shall not use again.” Ynvalda rose from a stone block where she had been sitting. “And perhaps in its way it was one of the most dangerous. But in defeating it we have by so much weakened ourselves also. And the strong place of these star men lies not on the coast, but inland. They will be warned by those who fled this place. Wind and wave, yes, those have served our purpose in the past. But now perhaps we have found that which our power will not best! Only﻿—for this”﻿—her gesture was for the ruins of the citadel and the dead﻿—“there shall be a payment exacted﻿—to the height of our desire!”
@@ -246,7 +246,7 @@ Karara disappeared with the Foanna into the surviving inner cliff-burrows below 
 ===Chinese===
 一支小小的队伍，装备简陋，怎么也算不上秃头人的对手。城塞里发现了约莫五具星人的尸体，可那艘飞船已飞去给基地报信。在罗斯看来，优势仍在入侵者一边。
 
-但哈瓦伊卡人拒不接受胜算不在他们一边的说法。风暴一歇劲，翁加尔的巡航舰便朝西北驶去，前往掠海者可以攀上亲缘的其他氏族集会；阿夫鲁克塔则领了同样的差事南下。还有一些海难匪被放回去向他们的领主传警。靠这些法子究竟能聚起多大的队伍、又能顶多大用，是个让特兰人心里发虚的问题。
+但哈瓦伊卡人拒不接受胜算不在他们一边的说法。风暴一歇劲，翁加尔的巡航舰便朝西北驶去，前往掠海者可以攀上亲缘的其他氏族站港；阿夫鲁克塔则领了同样的差事南下。还有一些海难匪被放回去向他们的领主传警。靠这些法子究竟能聚起多大的队伍、又能顶多大用，是个让特兰人心里发虚的问题。
 
 卡拉拉随福安娜进了城塞下方崖体内尚存的洞窟深处。阿什和罗斯则留在托尔古尔和他的军官们身边，竭力在周遭的乱局中理出个章法来。
 
@@ -316,4 +316,4 @@ Torgul smiled thinly. “We live in perilous times when the Shades require our s
 
 阿什点头。「我同意。我们就是他们如今必须解开的未知数。而且有一点我很确定——这个世界和她的人民的未来，正悬在一条极窄的抉择之线上。我只希望，这样的抉择还有得可选。」
 
-托尔古尔淡淡一笑。「我们活在凶险的时代——幽影也要借我们的剑，去对抗阴影了！」
+托尔古尔淡淡一笑。「我们活在凶险的时代——神灵也要借我们的剑，去对抗阴影了！」

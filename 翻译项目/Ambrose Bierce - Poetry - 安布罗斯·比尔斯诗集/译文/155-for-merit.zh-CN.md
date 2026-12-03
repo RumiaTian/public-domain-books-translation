@@ -23,7 +23,7 @@ Shall bear the palm﻿—*de terre*.
 他把土豆做出五十种做法，
 却从没带兵打过一仗。
 
-「让有功者得棕榈」（*Palmam qui meruit*）——后半句
+“让有功者得棕榈”（*Palmam qui meruit*）——后半句
 你我都背得出；
 而这条格言用在最配的人身上，
 才最是恰如其分。
