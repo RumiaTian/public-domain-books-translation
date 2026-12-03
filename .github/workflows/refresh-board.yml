@@ -1,12 +1,7 @@
 name: 📊 Merge 自动刷新全库看板与打包 (Auto-Package & Refresh Board on Merge)
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - '翻译项目/**'
-      - 'scripts/**'
+  workflow_dispatch:
 
 permissions:
   contents: write
