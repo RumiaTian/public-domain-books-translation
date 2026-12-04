@@ -1,4 +1,4 @@
-## XLIV Showing What Happened Off Heligoland / 黑尔戈兰岛外海发生的事
+## XLIV Showing What Happened Off Heligoland / 四十四 黑尔戈兰岛外海发生的事
 ===Original===
 
 During the six weeks after this, Harry Clavering settled down to his work at the chambers in the Adelphi with exemplary diligence. Florence, having remained a fortnight in town after Harry’s return to the sheepfold, and having accepted Lady Ongar’s present﻿—not without a long and anxious consultation with her sister-in-law on the subject﻿—had returned in fully restored happiness to Stratton. Mrs. Burton was at Ramsgate with the children, and Mr. Burton was in Russia with reference to a line of railway which was being projected from Moscow to Astracan. It was now September, and Harry, in his letters home, declared that he was the only person left in London. It was hard upon him﻿—much harder than it was upon the Wallikers and other young men whom fate retained in town, for Harry was a man given to shooting﻿—a man accustomed to pass the autumnal months in a country house. And then, if things had chanced to go one way instead of another, he would have had his own shooting down at Ongar Park with his own friends﻿—admiring him at his heels; or if not so this year, he would have been shooting elsewhere with the prospect of these rich joys for years to come. As it was, he had promised to stick to the shop, and was sticking to it manfully. Nor do I think that he allowed his mind to revert to those privileges which might have been his at all more frequently than any of my readers would have done in his place. He was sticking to the shop, and though he greatly disliked the hot desolation of London in those days, being absolutely afraid to frequent his club at such a period of the year﻿—and though he hated Walliker mortally﻿—he was fully resolved to go on with his work. Who could tell what might be his fate? Perhaps in another ten years he might be carrying that Russian railway on through the deserts of Siberia. Then there came to him suddenly tidings which disturbed all his resolutions, and changed the whole current of his life.
@@ -6,7 +6,7 @@ At first there came a telegram to him from the country, desiring him to go down 
 
 ===Chinese===
 
-此后六个星期，哈里·克莱弗林在阿德尔菲的事务所里安顿下来，勤勤恳恳，堪为楷模。哈里回到羊圈后，弗洛伦斯在城里又待了两个礼拜，收下了昂加尔伯爵夫人的赠礼——此事同她嫂子反反复复焦心地计议了许久——随后带着完完全全修复的幸福回了斯特拉顿。伯顿太太带着孩子们在拉姆斯盖特；伯顿先生在俄国，为一条规划中从莫斯科到阿斯特拉罕的铁路。这时已是九月；哈里在家信里声言：全伦敦只剩下他一个人。这于他难熬——比沃利克们和别的被命运扣在城里的年轻人难熬得多，因为哈里是惯于打猎的人——惯于在乡间宅邸消磨秋日的人。再说，事情若换了另一个走向，他本可以在昂加尔庄园打自家的猎，带着自家的朋友——一群敬佩者跟在脚后；今年不行，往后的岁月里他也满可以在别处打猎，指望这份丰盛的乐趣年年不绝。如今呢，他许下了守着铺子的诺言，也就守得像条汉子。他心里回不回想那些本可以归他的特权——我想也不比读者哪一位处在他那位置回想得更勤。他守着铺子；虽说那些日子他极厌恶伦敦炎热中的空寂——一年里这个时节他实在怕进俱乐部——虽说他对沃利克恨之入骨——他还是铁了心干下去。谁说得准他命里有什么？也许再过十年，他会把那条俄国铁路一路修过西伯利亚的荒原。这时，一个消息突然来到，搜乱了地全部的盘算，改了他一生整个的流向。
+此后六个星期，哈里·克莱弗林在阿德尔菲的事务所里安顿下来，勤勤恳恳，堪为楷模。哈里回到羊圈后，弗洛伦斯在城里又待了两个礼拜，收下了昂加尔伯爵夫人的赠礼——此事同她嫂子反反复复焦心地计议了许久——随后带着完完全全修复的幸福回了斯特拉顿。伯顿太太带着孩子们在拉姆斯盖特；伯顿先生在俄国，为一条规划中从莫斯科到阿斯特拉罕的铁路。这时已是九月；哈里在家信里声言：全伦敦只剩下他一个人。这于他难熬——比沃利克们和别的被命运扣在城里的年轻人难熬得多，因为哈里是惯于打猎的人——惯于在乡间宅邸消磨秋日的人。再说，事情若换了另一个走向，他本可以在昂加尔庄园打自家的猎，带着自家的朋友——一群敬佩者跟在脚后；今年不行，往后的岁月里他也满可以在别处打猎，指望这份丰盛的乐趣年年不绝。如今呢，他许下了守着铺子的诺言，也就守得像条汉子。他心里回不回想那些本可以归他的特权——我想也不比读者哪一位处在他那位置回想得更勤。他守着铺子；虽说那些日子他极厌恶伦敦炎热中的空寂——一年里这个时节他实在怕进俱乐部——虽说他对沃利克恨之入骨——他还是铁了心干下去。谁说得准他命里有什么？也许再过十年，他会把那条俄国铁路一路修过西伯利亚的荒原。这时，一个消息突然来到，搅乱了他全部的盘算，改了他一生整个的流向。
 先是从乡下来了一封电报，叫他立刻下去克莱弗林，却不给缘由。电文后又添了一句——“教区长宅全家都好；”——显然是体贴地加上的。可他还没离开事务所，他堂兄休开户的那家银行派来的一个年轻人已经到了那里，把电报所指的消息告诉了他。
 
 ===Original===
@@ -44,7 +44,7 @@ Even Mrs. Clavering could not deny that this would be so, and then they reverte
 
 ===Chinese===
 
-只是人上了年纪，宽厚的观念会变；教区长的年纪，已够他放胆对自己说：这件既成的事，于他不可能是多大的悲哀。他从不曾爱过他那两位侄子，也没有装作爱过。侄子的妻子他倒有几分爱；可同自己的太太谈起这场惨剧将怎样落在赫迈厄尼身上时，他不避讳，径直把她的孀居说成一段将临的幸福。
+只是人上了年纪，宽厚的观念会变；教区长的年纪，已够他放胆对自己说：这件既成的事，于他不可能是多大的悲哀。他从不曾爱过他那两位侄子，也没有装作爱过。侄子的妻子他倒有几分爱；可同自己的太太谈起这场惨剧将怎样落在赫迈欧尼身上时，他不避讳，径直把她的孀居说成一段将临的幸福。
 “她会碎了的。”克莱弗林太太说。“她依恋他，依恋得那样切，就仿佛他一向待她好似的。”
 “我相信；可不知不觉间，她一样会觉出解脱；她那一直凄惨的日子，会渐渐松快起来。”
 连克莱弗林太太也不能否认会是如此；随后他们回到更贴己的事情上。“我想哈里这下要立刻结婚了。”做母亲的说。
@@ -96,17 +96,17 @@ That day at the rectory was very sombre, if it was not actually sad. The greater
 
 ===Chinese===
 
-——先生一到宅子，仆人已候着，领他上楼，去克莱弗林夫人独处时惯用的那间起居室。她在那里候他，已候了半个钟头。
+一到宅子，仆人已候着，领他上楼，去克莱弗林夫人独处时惯用的那间起居室。她在那里候他，已候了半个钟头。
 “克莱弗林先生，什么事？”见他一脸死讯走进来，她喊道。“看老天份上，什么事？你有关于休的话要告诉我。”
-“亲爱的赫迈厄尼。”他说着，拉住她的手。
+“亲爱的赫迈欧尼。”他说着，拉住她的手。
 “什么事？快说。他还活着么？”
 教区长还握着她的手，却一个字也说不出。穿过庄园来的一路，他一直在编排讲这个故事用的字句；可如今，故事不用他开口，自己讲完了。
 “他死了。你为什么不说话？你怎么这样狠？”
-“最亲爱的赫迈厄尼，我说什么才能安慰你呢？”
+“最亲爱的赫迈欧尼，我说什么才能安慰你呢？”
 这以后他说什么已无关紧要：她晕过去了。他摇了铃；仆人们来了——老管家妇同克莱弗林夫人的贴身女仆——他把主人的遭遇讲给了她们，而不是讲给她。
 “阿奇上尉呢？”管家妇问。
 教区长摇了摇头；管家妇便知道：教区长如今是从男爵了。她们把那可怜的寡妇扶回她自己房里——若容我斗胆说句实话，我不如叫她得了释放的奴隶，还贴切过可怜的寡妇？——教区长拿起帽子，应承把太太送过宅来陪她们的主母。他清晨这桩差事苦是苦，办得倒利落。穿行在克莱弗林庄园的橡树间走回家时，他心里无疑对自己说：这一切如今都归他了。
-教区长宅这一天，即便不算当真悲戚，也是一片昏沉。上午的大半，克莱弗林太太陪着寡妇度过；坐在她沙发近旁，替她给家族的亲故写了几封信。最长的一封是写给昂加尔伯爵夫人的——她如今在滕比；信里有赫迈厄尼恳切的请求，求妹妹到克莱弗林庄园来陪她。“告诉她，”克莱弗林夫人说，“她的气如今总该消了。”可克莱弗林太太没有提朱莉娅的气。她只恳切劝请朱莉娅来陪她姐姐。“她一定会来。”克莱弗林太太说。“这一头你尽管放心。”
+教区长宅这一天，即便不算当真悲戚，也是一片昏沉。上午的大半，克莱弗林太太陪着寡妇度过；坐在她沙发近旁，替她给家族的亲故写了几封信。最长的一封是写给昂加尔伯爵夫人的——她如今在滕比；信里有赫迈欧尼恳切的请求，求妹妹到克莱弗林庄园来陪她。“告诉她，”克莱弗林夫人说，“她的气如今总该消了。”可克莱弗林太太没有提朱莉娅的气。她只恳切劝请朱莉娅来陪她姐姐。“她一定会来。”克莱弗林太太说。“这一头你尽管放心。”
 “可这宅子已不归我，我怎能请她来？”
 
 ===Original===
@@ -130,7 +130,7 @@ Twice in the day Mrs. Clavering went over to the big house, and on her second r
 
 ===Chinese===
 
-“千万别这样说话，赫迈厄尼。你要住多久，这宅子就归你多久。你丈夫的亲族都是你的亲人；是不是？”可这一提她丈夫，又引出她一阵歇斯底里的泪。“两个都去了，”她说。“两个都去了！”克莱弗林太太心里明白：她说的不是兄弟两个，是她的丈夫同她的婴儿。可怜的阿奇，除了管家妇那一句话，再没有谁提起过。为着她，倒有必要让她知道：如今克莱弗林庄园的主人是谁。
+“千万别这样说话，赫迈欧尼。你要住多久，这宅子就归你多久。你丈夫的亲族都是你的亲人；是不是？”可这一提她丈夫，又引出她一阵歇斯底里的泪。“两个都去了，”她说。“两个都去了！”克莱弗林太太心里明白：她说的不是兄弟两个，是她的丈夫同她的婴儿。可怜的阿奇，除了管家妇那一句话，再没有谁提起过。为着她，倒有必要让她知道：如今克莱弗林庄园的主人是谁。
 这一天克莱弗林太太两趟过去大宅；第二趟回来已是深夜，见到了儿子。她到时，父子之间已经为这事略谈过几句。
 “听说了吧，哈里？”
 “是；银行里一个文书来找了我。”
@@ -138,7 +138,7 @@ Twice in the day Mrs. Clavering went over to the big house, and on her second r
 “实在可怕，先生。我一辈子没这样震惊过。”
 “他偏要上那条该死的船，虽然我知道人家劝过他。”父亲说着，举起双手，摇着头。“如今两个都没了；——一下都没了！”
 “她挺得住么？”
-“你母亲此刻陪着她。早晨我去时——我已掠过信，她料到是坏消息——她晕过去了。我自然什么也做不了。我几乎不能说是我告诉她的。她一问，再看我脸色，就知道她的怕有根有据。说实在的，她晕过去时我倒高兴；——那于她最好。”
+“你母亲此刻陪着她。早晨我去时——我已写过信，她料到是坏消息——她晕过去了。我自然什么也做不了。我几乎不能说是我告诉她的。她一问，再看我脸色，就知道她的怕有根有据。说实在的，她晕过去时我倒高兴；——那于她最好。”
 “那于您一定很苦。”
 “苦极了；——苦极了。”教区长摇着头。“你的前程，哈里，这一来要大变了。”
 “您的生活也要变，先生！论起来，您同我一样算年轻人。”
@@ -174,7 +174,7 @@ Harry of course began his letter by telling her of the catastrophe, with the usu
 
 船上的人都抢着登游艇的小艇；登上去的那些，反而沉了。艇主亲眼看着兄弟两个没顶。得救的几个，是抱着桅桁被捞起的。新从男爵面前，既无疑义，也无难处。
 休爵士同他兄弟，谁也没有留下遗嘱。可怜的阿奇无产可遗，没留遗嘱不足为奇。可休爵士名下能遗赠的，本也没有多少；他也没有立遗嘱的大缘故。他若留下儿子，儿子承继一切。他死时无嗣；妻子自有赡养产照拂。结婚时他把那份产定得小到妻子亲友肯接受的最小数；认识此人的，也没有谁指望他死后把数目加大。在城里待了三天，教区长回来了——爵位至此全然在手；只是直到送来噩耗的电报之后的第二个礼拜日过完，他才正式启用。
-这期间哈里给弗洛伦斯写了信——这消息于她，同于任何一个当事人一样要紧。她离开伦敦时凯旋一般——全然自信：如今昂加尔伯爵夫人和任何活着的女人，她都不必怕了；她不但饳恕了哈里的罪，还成功说服了自己：根本没有罪可饶——为这个，同她哥哥吵了半打回架，怪他不肯接受她这套道理。他也愿意饶哈里——已经饶了；也全然愿意此事不再多提；只是弗洛伦斯逼急了，他仍不肯承认她的阿波罗全然是神。弗洛伦斯就这样得胜离开伦敦；可她也带着一个定见走：她同哈里必须分开一段无定的时日，多半要以年计。“两年之后再说。”她说过；哈里也只得认了。如今她会怎样呢？
+这期间哈里给弗洛伦斯写了信——这消息于她，同于任何一个当事人一样要紧。她离开伦敦时凯旋一般——全然自信：如今昂加尔伯爵夫人和任何活着的女人，她都不必怕了；她不但宽恕了哈里的罪，还成功说服了自己：根本没有罪可饶——为这个，同她哥哥吵了半打回架，怪他不肯接受她这套道理。他也愿意饶哈里——已经饶了；也全然愿意此事不再多提；只是弗洛伦斯逼急了，他仍不肯承认她的阿波罗全然是神。弗洛伦斯就这样得胜离开伦敦；可她也带着一个定见走：她同哈里必须分开一段无定的时日，多半要以年计。“两年之后再说。”她说过；哈里也只得认了。如今她会怎样呢？
 哈里的信，照例从这场大祸写起，形容词也用了惯常的分量。可怕呀，骇人呀，惊心呀——天下未有之惨事！
 
 ===Original===

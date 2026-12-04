@@ -1,4 +1,4 @@
-## XXXI Harry Clavering’s Confession / 哈里·克莱弗林的忏悔
+## XXXI Harry Clavering’s Confession / 三十一 哈里·克莱弗林的忏悔
 ===Original===
 
 Harry Clavering, when he went away from Onslow Crescent, after his interview with Cecilia Burton, was a wretched, pitiable man. He had told the truth of himself, as far as he was able to tell it, to a woman whom he thoroughly esteemed, and having done so was convinced that she could no longer entertain any respect for him. He had laid bare to her all his weakness, and for a moment she had spurned him. It was true that she had again reconciled herself to him, struggling to save both him and her sister from future misery﻿—that she had even condescended to implore him to be gracious to Florence, taking that which to her mind seemed then to be the surest path to her object; but not the less did he feel that she must despise him. Having promised his hand to one woman﻿—to a woman whom he still professed that he loved dearly﻿—he had allowed himself to be cheated into offering it to another. And he knew that the cheating had been his own. It was he who had done the evil. Julia, in showing her affection for him, had tendered her love to a man whom she believed to be free. He had intended to walk straight. He had not allowed himself to be enamoured of the wealth possessed by this woman who had thrown herself at his feet. But he had been so weak that he had fallen in his own despite.
@@ -44,7 +44,7 @@ At last the words came. I can hardly say that they were the product of any fixed
 ===Chinese===
 
 “最亲爱的伯顿太太——我说过明天写信，可我现在就写，一到家就写。不论您对我还有怎样的想法，只求您信这一条：我极盼叫您把我的处境知道得、领会得至少同我自己一样清楚。今晚在您那里，我试着解释过，只怕没有讲成；伯顿先生进来后，就更说不下去了。
-“我知道我对您妹妹的行径坏得很——坏得很，哪怕她永远不知道我坏。虽然那不可能：她明天若做了我的妻子，我会把一切告诉她。可是不论您把我看得多坏，我从来没有过一刻存心骗她的预谋。我想您知道婚前我同比拉巴宗小姐的那一段；她出嫁时，不论我心里怎样，我并没有自责。那以后直到昂加尔伯爵的寡妻回国，弗洛伦斯同我之间的事您全知道。到那时为止，我们之间样样光明。我把先前那段情告诉过弗洛伦斯，她多半也没有放在心上。这种事男人身上太多了！谁都会遇到我这样的变故，而男人的第二次爱往往比第一次更深厚，也更有资格被女人接受。至少她知道了，这一节也就了了。您也明白，我是怎样急切地不愿拖延我们的婚事。这一点没有人比您更清楚——连弗洛伦斯也不及——因为我同您商量过多少回；您还记得我怎样求您帮我。我不怪我亲爱的弗洛伦斯。她做的是她认为最好的；可是，唉，她若听了您那回对她说的话，该多好！
+“我知道我对您妹妹的行径坏得很——坏得很，哪怕她永远不知道我坏。虽然那不可能：她明天若做了我的妻子，我会把一切告诉她。可是不论您把我看得多坏，我从来没有过一刻存心骗她的预谋。我想您知道婚前我同布拉巴宗小姐的那一段；她出嫁时，不论我心里怎样，我并没有自责。那以后直到昂加尔伯爵的寡妻回国，弗洛伦斯同我之间的事您全知道。到那时为止，我们之间样样光明。我把先前那段情告诉过弗洛伦斯，她多半也没有放在心上。这种事男人身上太多了！谁都会遇到我这样的变故，而男人的第二次爱往往比第一次更深厚，也更有资格被女人接受。至少她知道了，这一节也就了了。您也明白，我是怎样急切地不愿拖延我们的婚事。这一点没有人比您更清楚——连弗洛伦斯也不及——因为我同您商量过多少回；您还记得我怎样求您帮我。我不怪我亲爱的弗洛伦斯。她做的是她认为最好的；可是，唉，她若听了您那回对她说的话，该多好！
 “后来昂加尔伯爵的寡妻回来了。亲爱的伯顿太太，您虽然怕是把她想得很坏，可您必须记得：就您我所知，她婚后没有做过一件错事，没有一处的虚妄。至于她早年对我的行径，她做的是许多女人做过的事，却是任何女人都不该做的事。可我知道自己的软弱何等可怕，又怎么骂得出口！至于她婚后的行径，我恳求您同我一样相信：她是深深地被人负了，而她不曾负人。好；您知道，我遇见了她。
 
 ===Original===
@@ -81,7 +81,7 @@ Harry’s letter﻿—the former and longer letter, Cecilia had read over, till 
 ===Chinese===
 
 第二天早晨，他亲自把这封信送到昂斯洛新月街门口，留神挨到西奥多·伯顿离家之后才去。他还留下了一张名片，好叫人知道：信不光是他亲自送来的，而且他有意叫伯顿太太知道这一点。随后他走开去游荡，凄凄惶惶过了一天——对自己行径彻底不满的人，都是这样过的。这个礼拜六，正是昂加尔伯爵夫人带着她的索菲从怀特岛回来那天；可这次提前回来哈里一无所知，于是任凭礼拜天过去，没有去博尔顿街。礼拜一早晨，他收到家信，信里的事使他有必要——或者说使他觉得有必要——回克莱弗林一趟，哪怕只一天。礼拜一他去了，给伯顿太太捎了张便条，说自己去了哪里，礼拜三夜里或礼拜四早晨准回——又求她代他向弗洛伦斯致意，如果她敢捎的话。伯顿太太会知道他回伦敦后头一件要办的事是什么；她也尽可放心，那件事一了，他立刻就到昂斯洛新月街来，或是送信来。
-哈里那封信——先前那封长信，塞西莉亚在丈夫回家前读了一遍又一遍，几乎背得出。她深深懂得，他对哈里会非常严厉。哈里没招认他的罪之前，那些懈怠之处他是原想宽宥的——不写信、不来事务所、对妻子失敬，这些都肯宽宥；——可他的妹妹竟去求一个自己声言不知要不要娶她的男人的手，或是旁人瞒着她一切真相替她去求，这个他受不了。他妻子呢，一心只看弗洛伦斯的安乐和幸福。弗洛伦斯不受那被骗、被弃的刺痛，在塞西莉亚就是一切。“当然，早晚她总得知道，”妻子向丈夫恳求。“他不是摀得住事的人。可若等到他回到她身边、好好待她的时候再让她知道，回来的欢喜自会医好那一份苦。”伯顿却不肯依。“眼下舒服并不是一切，”他说。
+哈里那封信——先前那封长信，塞西莉亚在丈夫回家前读了一遍又一遍，几乎背得出。她深深懂得，他对哈里会非常严厉。哈里没招认他的罪之前，那些懈怠之处他是原想宽宥的——不写信、不来事务所、对妻子失敬，这些都肯宽宥；——可他的妹妹竟去求一个自己声言不知要不要娶她的男人的手，或是旁人瞒着她一切真相替她去求，这个他受不了。他妻子呢，一心只看弗洛伦斯的安乐和幸福。弗洛伦斯不受那被骗、被弃的刺痛，在塞西莉亚就是一切。“当然，早晚她总得知道，”妻子向丈夫恳求。“他不是捂得住事的人。可若等到他回到她身边、好好待她的时候再让她知道，回来的欢喜自会医好那一份苦。”伯顿却不肯依。“眼下舒服并不是一切，”他说。
 
 ===Original===
 
@@ -100,7 +100,7 @@ The letter came before the twenty-four hours were expired, and Burton, on his re
 ===Chinese===
 
 “这人若软弱得这样可怜，到如今还不知道自己的心思，弗洛伦斯不如领了这一场责罚，同他一刀两断。”
-他独自坐在饭厅里时楼上发生的事，塞西莉亚大致不差地讲给了他。只有两桩小节她没有告诉丈夫：她一时盛怒唾弃过哈里·克莱弗林，下一刻又跪下求他回到弗洛伦斯身边。哈里同比爵夫人之间的种种，就她所知的部分，她讲得准确。“我没法替他开脱；怎么也开脱不了。”伯顿说。“倘若我知道男人在这种事上行为恶劣、虚伪、像个无赖是什么样子，他现在就是这个样子。”西奥多·伯顿端起蜡烛走开去干他的事时，这样说着；可他妻子已劝得他应承：哈里许诺的信没等到二十四小时，他不写信去斯特拉顿，也不在这件事上走任何一步。
+他独自坐在饭厅里时楼上发生的事，塞西莉亚大致不差地讲给了他。只有两桩小节她没有告诉丈夫：她一时盛怒唾弃过哈里·克莱弗林，下一刻又跪下求他回到弗洛伦斯身边。哈里同伯爵夫人之间的种种，就她所知的部分，她讲得准确。“我没法替他开脱；怎么也开脱不了。”伯顿说。“倘若我知道男人在这种事上行为恶劣、虚伪、像个无赖是什么样子，他现在就是这个样子。”西奥多·伯顿端起蜡烛走开去干他的事时，这样说着；可他妻子已劝得他应承：哈里许诺的信没等到二十四小时，他不写信去斯特拉顿，也不在这件事上走任何一步。
 二十四小时未满，信到了。礼拜六伯顿回到家，发现自己不得不读哈里的忏悔书，并对它下判词。“他自己招认着无赖行径，还有什么权利叫她‘我亲爱的弗洛伦斯’？”他叫起来。
 “可她若真是他的心肝呢——？”妻子分辩。
 “废话！这样一封信里出自他口的这几个字，只是又添一层侮辱。至于回来的这个女人，他知道些什么？他替她打包票，可他能知道她什么？无非她告诉他什么他信什么。他简直是傻瓜。”

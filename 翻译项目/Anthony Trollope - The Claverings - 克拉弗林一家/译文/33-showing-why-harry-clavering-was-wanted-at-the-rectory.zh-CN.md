@@ -1,4 +1,4 @@
-## XXXIII Showing Why Harry Clavering Was Wanted at the Rectory / 教区长宅为何需要哈里·克莱弗林
+## XXXIII Showing Why Harry Clavering Was Wanted at the Rectory / 三十三 教区长宅为何需要哈里·克莱弗林
 ===Original===
 
 The letter which had summoned Harry to the parsonage had been from his mother, and had begged him to come to Clavering at once, as trouble had come upon them from an unexpected source. His father had quarrelled with Mr. Saul. The rector and the curate had had an interview, in which there had been high words, and Mr. Clavering had refused to see Mr. Saul again. Fanny also was in great trouble﻿—and the parish was, as it were, in hot water. Mrs. Clavering thought that Harry had better run down to Clavering, and see Mr. Saul. Harry, not unwillingly, acceded to his mother’s request, much wondering at the source of this new misfortune. As to Fanny, she, as he believed, had held out no encouragement to Mr. Saul’s overtures. When Mr. Saul had proposed to her﻿—making that first offer of which Harry had been aware﻿—nothing could have been more steadfast than her rejection of the gentleman’s hand. Harry had regarded Mr. Saul as little less than mad to think of such a thing, but, thinking of him as a man very different in his ways and feelings from other men, had believed that he might go on at Clavering comfortably as curate in spite of that little accident. It appeared, however, that he was not going on comfortably; but Harry, when he left London, could not quite imagine how such violent discomfort should have arisen that the rector and the curate should be unable to meet each other. If the reader will allow me, I will go back a little and explain this.
@@ -19,7 +19,7 @@ They had been together as usual during the intervening time. It was, indeed, imp
 
 ===Chinese===
 
-先生撂在了悬心里，没有给他答复；他说过几天再来问她，他的命该是怎样。她几乎不知道怎样把这事告诉母亲——在她自己还没对自已讲清自己的心愿之前。她一心想叫母亲同她共这份心事，也打定了主意：赶在索尔先生重提婚事之前办到。他是个做事从不急、从不躁的人。可范妮把同母亲的那一席话拖下了——把她自己的最后决断拖下了，一直拖过了头；等索尔先生再度临到她面前时，她几乎毫无防备。
+先生撂在了悬心里，没有给他答复；他说过几天再来问她，他的命该是怎样。她几乎不知道怎样把这事告诉母亲——在她自己还没对自己讲清自己的心愿之前。她一心想叫母亲同她共这份心事，也打定了主意：赶在索尔先生重提婚事之前办到。他是个做事从不急、从不躁的人。可范妮把同母亲的那一席话拖下了——把她自己的最后决断拖下了，一直拖过了头；等索尔先生再度临到她面前时，她几乎毫无防备。
 一个女人，当她怀疑自己爱还是不爱时，十个心思里倒有六七分偏向她想着的那个男人。愤世者说：女人一起疑心，就完了。我不是愤世者，我只断言：女人一起疑心，就已经被赢得了。范妮越想索尔先生，越觉得他不是她起初认定的那种人——论气魄、论丈夫气、论心胸，他都更宽；论女人的爱，他更有资格领受。她不肯对自己承认爱上了他；可她心里一切驳倒他的争辩，立脚点几乎只剩一条：他一年只有七十镑。随后，那场扬言要来的进攻——定局的一战——在她还毫无准备时，临到了她头上！
 这段时间里，他们照旧在一起。说真的，要他们不见面也不可能。自打她开始怀疑索尔先生起，她探贫问苦、照管学堂，比先前更勤了，仿佛在预习那份职分——嫁了他这样的人就将特别归她的那份职分。这样，两人反倒聚得比以往更多。这一切母亲都看在眼里，看着，心里发颤；可她觉得，等范妮自己开口之前，多说不如少说。范妮很乖，很慎重。这门婚事何等不可能，范妮断无不知道之理。至于教区长，这事他毫无察觉。索尔蠢过一回，也就完了。索尔当副牧师是无价之宝，因此蠢过一回这一条，也就宽免了。教区长看这事，就是这样一个看法。
 
@@ -52,7 +52,7 @@ Fanny did not quite see the thing in this light, and yet she did not wish to con
 “您问过他？”
 “哎呀，没有。”
 “那，问过克莱弗林太太？”
-范妮想起自己怎样放任日子一天天过去、没有请教母亲，脸红了。“没有；我谁也没对谁讲。明明知道不可能，何必讲？”
+范妮想起自己怎样放任日子一天天过去、没有请教母亲，脸红了。“没有；我谁也没讲。明明知道不可能，何必讲？”
 “我可以同克莱弗林先生谈么？”范妮没有立刻回答；索尔先生又追问了一遍。“我可以同您父亲谈么？”
 范妮觉得自己等于是应允了——单凭她没有立刻回绝这一点，她就已经应允了；可她本没有应允的意思。“克莱弗林小姐，”他说，“您若心上有我，就没有权利拒绝我这个请求。我斗胆这样说。您若对我怀有那种爱——能叫您接受我做丈夫的爱——那就该告诉我——这是您的本分：对我、对您自己、对您的上帝的本分。”
 范妮不大能从这个角度看这件事，可她又不愿驳他。
@@ -154,7 +154,7 @@ It was then as Mrs. Clavering had feared. Indeed from the first word that Fanny
 “这他自己就该明白。”
 “可我看他从来不想这一类事，妈妈。他说的我不能句句学给你，总之那意思是他全不把钱放在心上。”
 “可那是昏话；是不是，范妮？”
-“他的意思不是相爱的人一贫如洗就该立刻结婚；是相爱的人该彼此说明，然后安心地等。我猜他想着，有朝一日他或许能得一一份圣职。”
+“他的意思不是相爱的人一贫如洗就该立刻结婚；是相爱的人该彼此说明，然后安心地等。我猜他想着，有朝一日他或许能得一份圣职。”
 “可是，范妮，你喜欢他么；——你可曾对他这样说过？”
 “我从不曾对他说过，妈妈。”
 “可你喜欢他？”这一问题范妮没有回答；克莱弗林太太这下全知道了。她不想数落女儿，甚至不想用重话指明：范妮容许一个男人仅仅靠开口一求就拴住了她的心，何等糊涂。事已如此，是一桩不幸；当初他头一回吐露爱情之后，本该打发他离了教区，也就免了。为了教区长的安逸，容他留了下来；如今只好往好里处。那位
@@ -198,7 +198,7 @@ He got up when the curate entered, and greeted his curate, as though he were una
 
 ===Chinese===
 
-这一回他按了铃，指名要见克莱弗林先生，被引进教区长那间所谓的书房——女仆只觉这一套不寻常。教区长也不自在地坐着候这一场来访，早饭后那支雪茄都没有抽。他被劝得声明了：他不生范妮的气，也不会生；至于该有的义愤，就都留给索尔先生领受，教区长自认理当表一表。照他看，这门婚事不可能——不光因为没有钱，还因为索尔先生就是索尔先生，范妮·克莱弗林就是范妮·克莱弗林。索尔先生是位绅士；可他身上的话，也就这一句了。英格兰有一类乡下牧师，克莱弗林先生是一个，他女婿菲尔丁先生是另一个；这一类同比尔乡绅阶层亲得难分，几乎身兼两重身份。这样的牧师不光是牧师，还是乡绅。克莱弗林先生把本阶级的牧师——乡绅阶级的牧师——看作同所有其余的人截然两途，还可以说，不论钱多钱少，高其余的人一大截。同牧师同行们相见，他说话的腔调全看对方属于本阶级还是别的阶级，各有不同。这中间没有开罪人的意味。牧师乡绅们彼此全懂，仿佛他们之间有一道暗号、一句切口；圈外的人也不骂他们傲慢，不觉得自己受了亏待。圈外人几乎不知道还有一个他们进不去的牧师内圈。可如今，圈外来了个年轻副牧师，口袋里没有一个先令，开口求娶克莱弗林先生的女儿，克莱弗林先生觉得，非得叫这冒犯者睁开眼睛不可。麻烦于他大得很；可叫索尔先生开眼这件事，是他逃避不得的本分。
+这一回他按了铃，指名要见克莱弗林先生，被引进教区长那间所谓的书房——女仆只觉这一套不寻常。教区长也不自在地坐着候这一场来访，早饭后那支雪茄都没有抽。他被劝得声明了：他不生范妮的气，也不会生；至于该有的义愤，就都留给索尔先生领受，教区长自认理当表一表。照他看，这门婚事不可能——不光因为没有钱，还因为索尔先生就是索尔先生，范妮·克莱弗林就是范妮·克莱弗林。索尔先生是位绅士；可他身上的话，也就这一句了。英格兰有一类乡下牧师，克莱弗林先生是一个，他女婿菲尔丁先生是另一个；这一类同乡绅阶层亲得难分，几乎身兼两重身份。这样的牧师不光是牧师，还是乡绅。克莱弗林先生把本阶级的牧师——乡绅阶级的牧师——看作同所有其余的人截然两途，还可以说，不论钱多钱少，高其余的人一大截。同牧师同行们相见，他说话的腔调全看对方属于本阶级还是别的阶级，各有不同。这中间没有开罪人的意味。牧师乡绅们彼此全懂，仿佛他们之间有一道暗号、一句切口；圈外的人也不骂他们傲慢，不觉得自己受了亏待。圈外人几乎不知道还有一个他们进不去的牧师内圈。可如今，圈外来了个年轻副牧师，口袋里没有一个先令，开口求娶克莱弗林先生的女儿，克莱弗林先生觉得，非得叫这冒犯者睁开眼睛不可。麻烦于他大得很；可叫索尔先生开眼这件事，是他逃避不得的本分。
 副牧师进来时他站起身，招呼他的副牧师，仿佛不知道这一来访的来意。故事的担子打算整个压到索尔先生身上。可那位先生不消一刻就把担子从肩上卸了。“克莱弗林先生，”他说，“我来求您许可，做您女儿之手的求婚人。”
 
 ===Original===

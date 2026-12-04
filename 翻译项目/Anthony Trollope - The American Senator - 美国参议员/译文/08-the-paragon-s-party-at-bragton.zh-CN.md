@@ -1,4 +1,4 @@
-## VIII The Paragon’s Party at Bragton / 八 模范在布拉格顿的宾客
+## VIII The Paragon’s Party at Bragton / 八 完人在布拉格顿的宾客
 ===Original===
 
 There was certainly a great deal of fuss made about John Morton’s return to the home of his ancestors﻿—made altogether by himself and those about him, and not by those who were to receive him. On the Thursday in the week following that of which we have been speaking, two carriages from the Bush met the party at the Railway Station and took them to Bragton. Mr. Runciman, after due consideration, put up with the inconsiderate nature of the order given, and supplied the coaches and horses as required﻿—consoling himself no doubt with the reflection that he could charge for the unreasonableness of the demand in the bill. The coachman and butler had come down two days before their master, so that things might be in order. Mrs. Hopkins learned from the butler that though the party would at first consist only of three, two other very august persons were to follow on the Saturday﻿—no less than Lady Augustus Trefoil and her daughter Arabella. And Mrs. Hopkins was soon led to imagine, though no positive information was given to her on the subject, that Miss Trefoil was engaged to be married to their master. “Will he live here altogether, Mr. Tankard?” Mrs. Hopkins asked. To this question Mr. Tankard was able to give a very definite answer. He was quite sure that Mr. Morton would not live anywhere altogether. According to Mr. Tankard’s ideas, the whole foreign policy of England depended on Mr. John Morton’s presence in some capital, either in Europe, Asia, or America﻿—upon Mr. Morton’s presence, and of course upon his own also. Mr. Tankard thought it not improbable that they might soon be wanted at Hong Kong, or some very distant place﻿—but in the meantime they were bound to be back at Washington very shortly. Tankard had himself been at Washington, and also before that at Lisbon, and could tell Mrs. Hopkins how utterly unimportant had been the actual ministers at those places, and how the welfare of England had depended altogether on the discretion and general omniscience of his young master﻿—and of himself. He, Tankard, had been the only person in Washington who had really known in what order Americans should go out to dinner one after another. Mr. Elias Gotobed, who was coming, was perhaps the most distinguished American of the day, and was Senator for Mickewa.
@@ -6,7 +6,7 @@ There was certainly a great deal of fuss made about John Morton’s return to th
 
 ===Chinese===
 
-约翰·莫顿回祖宗的老家，动静确实闹得不小——全是他自己同他身边的人闹的，不是迎他的人们闹的。我们说过那个礼拜之后的礼拜四，丛树的两辆马车到火车站接了这一行人，送往布拉格顿。朗西曼先生斟酌再三，咽下了这道不通人情的吩咐的闷气，照单备了车马——多半自己宽慰自己：这份不近情理，账单上总有得算。车夫同管家比主人早下来两天，好叫诸事就绪。霍普金斯太太从管家口中得知：一行起初虽然只有三位，礼拜六还要来两位顶尊贵的人物——不是别人，正是奥古斯塔斯·特雷福伊尔夫人同她的女儿阿拉贝拉。霍普金斯太太很快便想象出——虽没谁对她正面说过——特雷福伊尔小姐同老爷订了婚。「他要长住在这儿么，坦卡德先生？」霍普金斯太太问。这个问题坦卡德先生答得斩钉截铁。他十拿九稳：莫顿先生哪儿也不会长住。照坦卡德先生的想法，英格兰的全部外交，就系在约翰·莫顿先生驻节哪座京城上——欧洲、亚洲或美洲——系在莫顿先生身上，自然也系在他自己身上。坦卡德先生认为，他们说不定很快就用得着去香港或什么顶远的地方——但眼下他们反正不日就要回华盛顿。坦卡德本人去过华盛顿，更早还在里斯本待过；他能告诉霍普金斯太太：那些地方的正任公使们其实怎样无关紧要，英格兰的福祉全仗他这位年轻主人——连同他自己——的审慎同无所不晓。在华盛顿，真正懂得美国人赴宴该按什么次序鱼贯而入的，只有他坦卡德一人。要来的伊莱亚斯·戈托贝德先生，怕是当今顶显赫的美国人，米基瓦州的参议员。
+约翰·莫顿回祖宗的老家，动静确实闹得不小——全是他自己同他身边的人闹的，不是迎他的人们闹的。我们说过那个礼拜之后的礼拜四，丛树的两辆马车到火车站接了这一行人，送往布拉格顿。朗西曼先生斟酌再三，咽下了这道不通人情的吩咐的闷气，照单备了车马——多半自己宽慰自己：这份不近情理，账单上总有得算。车夫同管家比主人早下来两天，好叫诸事就绪。霍普金斯太太从管家口中得知：一行起初虽然只有三位，礼拜六还要来两位顶尊贵的人物——不是别人，正是奥古斯塔斯·特雷福尔夫人同她的女儿阿拉贝拉。霍普金斯太太很快便想象出——虽没谁对她正面说过——特雷福尔小姐同老爷订了婚。「他要长住在这儿么，坦卡德先生？」霍普金斯太太问。这个问题坦卡德先生答得斩钉截铁。他十拿九稳：莫顿先生哪儿也不会长住。照坦卡德先生的想法，英格兰的全部外交，就系在约翰·莫顿先生驻节哪座京城上——欧洲、亚洲或美洲——系在莫顿先生身上，自然也系在他自己身上。坦卡德先生认为，他们说不定很快就用得着去香港或什么顶远的地方——但眼下他们反正不日就要回华盛顿。坦卡德本人去过华盛顿，更早还在里斯本待过；他能告诉霍普金斯太太：那些地方的正任公使们其实怎样无关紧要，英格兰的福祉全仗他这位年轻主人——连同他自己——的审慎同无所不晓。在华盛顿，真正懂得美国人赴宴该按什么次序鱼贯而入的，只有他坦卡德一人。要来的以利亚·戈托贝德先生，怕是当今顶显赫的美国人，米奇瓦州的参议员。
 「米基打仗！」可怜的霍普金斯太太说——「那准是咱们从前听说的那几场可怕的美国仗里的一场。」
 
 ===Original===
@@ -17,9 +17,9 @@ John Morton had come over to England on leave of absence for four months, and ha
 
 ===Chinese===
 
-坦卡德于是给她讲明白：米基瓦是西部的一州，伊莱亚斯·戈托贝德先生是位大共和党人，对政府、自由同一般公共制度，自有一套顶激进的见解。同莫顿先生、参议员一起来的，还有可敬的莫顿太太。老太太带着她的贴身女仆——莫顿先生也带着他的亲随；于是人马要大举涌入了。
+坦卡德于是给她讲明白：米奇瓦是西部的一州，以利亚·戈托贝德先生是位大共和党人，对政府、自由同一般公共制度，自有一套顶激进的见解。同莫顿先生、参议员一起来的，还有可敬的莫顿太太。老太太带着她的贴身女仆——莫顿先生也带着他的亲随；于是人马要大举涌入了。
 人心自然大大地慌乱。霍普金斯太太自打头一封信——内容她已告诉了雷金纳德·莫顿——之后，又收到几道急件、几番盘问。她寻得着厨娘么？寻得着两个女仆么？而这些人又都只用一阵子。她急了，去求朗西曼太太，真得了接济。「我看他是打算把我厨房里的厨娘端走吧？」朗西曼说。可是总算寻着一个自称会做饭的，两个自称会铺床的姑娘。就这样，公使馆秘书同伟大的美国参议员驾到之前，家班子算齐了。酒、银器、菜蔬那几桩难题，无疑也照某种样子凑合过去了。
-约翰·莫顿告了四个月的假回国，随身带来了米基瓦的参议员。参议员从未来过英格兰，一心要研究不列颠宪法，亲眼看一看不列颠人的做派。到伦敦才两个礼拜，下乡的行程就排定了。戈托贝德先生要看看英国的乡间生活，觉得初来乍到，再没有比这更好的机会。还得说明一句：这趟英国乡居还有另一层缘故。奥古斯塔斯·特雷福伊尔夫人生性爱闯荡，带着女儿在美国游历，在那里遇上了约翰·莫顿先生。阿拉贝拉·特雷福伊尔是个美人，又是时新人物，把那位模范迷住了。婚约订下了，附带种种条款；头一条是奥古斯塔斯勋爵的同意——这一层，只懂外交的约翰·莫顿并不知道：若他住在英国，便会知道，奥古斯塔斯勋爵什么也不是。
+约翰·莫顿告了四个月的假回国，随身带来了米奇瓦的参议员。参议员从未来过英格兰，一心要研究不列颠宪法，亲眼看一看不列颠人的做派。到伦敦才两个礼拜，下乡的行程就排定了。戈托贝德先生要看看英国的乡间生活，觉得初来乍到，再没有比这更好的机会。还得说明一句：这趟英国乡居还有另一层缘故。奥古斯塔斯·特雷福尔夫人生性爱闯荡，带着女儿在美国游历，在那里遇上了约翰·莫顿先生。阿拉贝拉·特雷福尔是个美人，又是时新人物，把那位完人迷住了。婚约订下了，附带种种条款；头一条是奥古斯塔斯勋爵的同意——这一层，只懂外交的约翰·莫顿并不知道：若他住在英国，便会知道，奥古斯塔斯勋爵什么也不是。
 
 ===Original===
 
@@ -39,8 +39,8 @@ When Mrs. Hopkins had taken the old lady up to her room Mr. Morton asked the S
 
 ===Chinese===
 
-除这以外，行善上她一文不出，从未有过例外。本分——她不止一次说过——要她出力，修补老家绅荒唐挥霍在次子、以及次子那——孩子身上给莫顿产业造成的窟窿。她恨急了，不止一回脱口骂如今的雷金纳德是私生子，尽管这话是万恶的诽谤，没有任何可原谅之处。不借她一分力，莫顿产业自己缓过来了。空过十三四年不成丁的年月；打那以后，如今这位业主没花光他的进项。约翰·莫顿自己也不嫌钱，一向当心同祖母和好。如今请她下布拉格顿来，就是要她——可能的话——相一相那位拟议中的太太。要她全然相中什么，本无指望；可订婚不先禀她一声，那笔钱就要飞进她娘家那几个穷堂兄弟的手里去了。阿拉贝拉·特雷福伊尔是公爵的外孙女，方向上总算对了一步。可莫顿太太知道：奥古斯塔斯勋爵什么也不是；钱不会有；奥古斯塔斯夫人原是银行家的女儿，家私也快荡尽了。
-那位模范一点不怕他的美国客人；论宅子里的舒服，也不怕祖母。美人和她母亲，他才发怛；——好在她们来之前，他还有两天料理。火车三点半到迪尔斯伯勒站，两辆马车早候在那里。「您要体谅，戈托贝德先生，」老太太说，「我孙儿在这里自己还没有安顿出个家业来。」这一小小的托词，是马车坐垫同衬里上几处补丁同破口引出来的。戈托贝德先生含笑一躬，说样样都「安排得挺方便」。随后参议员随老太太上了一辆车；莫顿先生独自上了另一辆；一路驶往布拉格顿去了。
+除这以外，行善上她一文不出，从未有过例外。本分——她不止一次说过——要她出力，修补老乡绅荒唐挥霍在次子、以及次子那——孩子身上给莫顿产业造成的窟窿。她恨急了，不止一回脱口骂如今的雷金纳德是私生子，尽管这话是万恶的诽谤，没有任何可原谅之处。不借她一分力，莫顿产业自己缓过来了。空过十三四年不成丁的年月；打那以后，如今这位业主没花光他的进项。约翰·莫顿自己也不嫌钱，一向当心同祖母和好。如今请她下布拉格顿来，就是要她——可能的话——相一相那位拟议中的太太。要她全然相中什么，本无指望；可订婚不先禀她一声，那笔钱就要飞进她娘家那几个穷堂兄弟的手里去了。阿拉贝拉·特雷福尔是公爵的孙女，方向上总算对了一步。可莫顿太太知道：奥古斯塔斯勋爵什么也不是；钱不会有；奥古斯塔斯夫人原是银行家的女儿，家私也快荡尽了。
+那位完人一点不怕他的美国客人；论宅子里的舒服，也不怕祖母。美人和她母亲，他才发怵；——好在她们来之前，他还有两天料理。火车三点半到迪尔斯伯勒站，两辆马车早候在那里。「您要体谅，戈托贝德先生，」老太太说，「我孙儿在这里自己还没有安顿出个家业来。」这一小小的托词，是马车坐垫同衬里上几处补丁同破口引出来的。戈托贝德先生含笑一躬，说样样都「安排得挺方便」。随后参议员随老太太上了一辆车；莫顿先生独自上了另一辆；一路驶往布拉格顿去了。
 霍普金斯太太把老太太送上楼，莫顿先生便请参议员到园子里走走。戈托
 
 ===Original===
@@ -69,7 +69,7 @@ Mr. Morton explained that at present he knew very little about it himself, then
 
 ===Chinese===
 
-贝德先生点起一支顶大的雪茄——半截直插进喉咙里，好消化得更快——踱到车道正中，回头端详宅子。「好大一堆房子，」他说，同时注意到杂房边房往左边拖出去老远，差不多接上了带马房车房的那几排屋子。
+贝德先生点起一支顶大的雪茄——半截直插进喉咙里，好消受得更快——踱到车道正中，回头端详宅子。「好大一堆房子，」他说，同时注意到杂房边房往左边拖出去老远，差不多接上了带马房车房的那几排屋子。
 「房子不算小，」主人说——「照如今的造法，也没什么特别。」
 「潮；我猜是吧？」
 「我想不潮。我自己没怎么住过；可没听说它有名潮。」
@@ -82,7 +82,7 @@ Mr. Morton explained that at present he knew very little about it himself, then
 「大概五十对。」
 「一百条狗！难怪你们英国乡绅动不动就破产。养六条不也一样——除了摆场面？」
 「六条猎犬追不了狐狸，戈托贝德先生。」
-「我看六条尽够了，就为摆场面也够了。我到你们这古国一看，感触最深的就是：样样都做给人家看。」
+「我看六条尽够了，无非是为了摆场面。我到你们这古国一看，感触最深的就是：样样都做给人家看。」
 「您觉得纽约如何，戈托贝德先生？」
 「纽约确有二百来个傻瓜，钱比脑子多，拿模仿欧洲的傻事当消遣。可全美国您就找不着这个，莫顿先生。美国庄园主家里，十来条够用的狗，您找不到一百条。」
 「打猎不在你们的消遣里。」
@@ -113,14 +113,14 @@ John Morton passed by the calumny which he had heard before, and which he knew t
 ===Chinese===
 
 「那么眼下这一带没人猎狐狸了？」莫顿于是说明：礼拜六，尤拉联合猎会的猎犬——那位大名鼎鼎的运动家格洛麦克斯上尉统领的——十一点整，就在他们此刻站的地方集会；戈托贝德先生饭后肯踱出来，就能看到全套行头，连「狗」约莫半百条，马背上的人兴许二百位。「贵国任何一种制度我都乐意见识，」戈托贝德先生说，「不论它同我对效用或理性娱乐的看法多么相左。」说完，一支雪茄几乎吃尽，他又点起一支预备接着吃，信步踱回宅子去了。
-那天晚饭前，模范同祖母之间有几句话。「我怕您不喜欢我这位美国朋友，」他说。
+那天晚饭前，完人同祖母之间有几句话。「我怕您不喜欢我这位美国朋友，」他说。
 「人也罢了，约翰。美国的国会议员，自然做不成英国绅士。像你这样地位的人，对这号人不能不客气。我同戈托贝德先生想必处得来。」
 「我总得找两个人陪他。」
 「奥古斯塔斯夫人同她女儿要来。」
 「他们在华盛顿就认识。再说女客也太多了。」
 「你可以请马林厄姆的库珀家。」老太太提说。
 「我看他们不肯出门赴宴。他年纪很大了。」
-「听说迪尔斯伯勒的梅恩沃林家是很好的人家，」莫顿太太说；她知道梅恩沃林先生至少出身好人家。
+「听说迪尔斯伯勒的梅因沃林家是很好的人家，」莫顿太太说；她知道梅因沃林先生至少出身好人家。
 「按理该他们先来拜。我生平没见过他们。您知道，雷金纳德·莫顿就住在迪尔斯伯勒的霍皮特府。」
 「你总不是说，你要请他进这座宅子？」
 「我想我该请。一个我自孩提以后再没见过的人、一个明明白白是我堂叔的人，我凭什么替自己结这个仇？」
