@@ -42,3 +42,9 @@ mcp/活动日志.txt
 # Worker scratch files (translation session leftovers)
 _tmp_*
 .tmp_*
+
+# 原书与翻译结果 EPUB 独立存放（本地保留，不纳入 Git 追踪）
+原书EPUB/
+翻译结果EPUB/
+翻译项目/*/校审认领.md
+

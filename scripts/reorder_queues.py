@@ -104,22 +104,17 @@ def load_raw_queue(qpath):
 
 def spine_order_for(proj_path):
     """拼接各卷 spine 条目；返回 (entries, None) 或 (None, 错误原因)。"""
-    epub_dir = os.path.join(proj_path, "原书&翻译后")
-    if not os.path.isdir(epub_dir):
-        epub_dir = os.path.join(proj_path, "原书")
+    from epub_paths import find_orig_epubs
     pname = os.path.basename(proj_path)
-    epubs = [
-        f for f in sorted(os.listdir(epub_dir), key=natural_key)
-        if f.endswith(".epub") and f != f"{pname}.epub" and not any("\u4e00" <= c <= "\u9fff" for c in f)
-    ] if os.path.isdir(epub_dir) else []
+    epubs = sorted(find_orig_epubs(pname, proj_path), key=lambda p: natural_key(os.path.basename(p)))
     if not epubs:
-        return None, "原书&翻译后/ 无原书 EPUB，无法确定阅读序"
+        return None, "原书EPUB/ 无对应原书 EPUB，无法确定阅读序"
     entries = []
     for ep in epubs:
         try:
-            entries += spine_entries(os.path.join(epub_dir, ep))
+            entries += spine_entries(ep)
         except Exception as e:
-            return None, f"EPUB 解析失败 {ep}: {e}"
+            return None, f"EPUB 解析失败 {os.path.basename(ep)}: {e}"
     if not entries:
         return None, "spine 为空（全部条目被过滤）"
     return entries, None

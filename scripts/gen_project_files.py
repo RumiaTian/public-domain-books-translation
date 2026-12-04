@@ -45,21 +45,14 @@ def natural_key(name):
 
 def epub_reading_order(proj_dir, src_files):
     """EPUB spine 顺序 → 原文文件名列表。返回 (order, warn) 或 None（无 EPUB）。"""
-    epub_dir = os.path.join(proj_dir, "原书&翻译后")
-    if not os.path.isdir(epub_dir):
-        epub_dir = os.path.join(proj_dir, "原书")
-    if not os.path.isdir(epub_dir):
-        return None
+    from epub_paths import find_orig_epubs
     pname = os.path.basename(os.path.abspath(proj_dir))
-    epubs = [
-        f for f in sorted(os.listdir(epub_dir), key=natural_key)
-        if f.endswith(".epub") and f != f"{pname}.epub" and not any("\u4e00" <= c <= "\u9fff" for c in f)
-    ]
+    epubs = sorted(find_orig_epubs(pname, proj_dir), key=lambda p: natural_key(os.path.basename(p)))
     if not epubs:
         return None
     expected = []
     for ep in epubs:
-        expected += [e["file"] for e in spine_entries(os.path.join(epub_dir, ep))]
+        expected += [e["file"] for e in spine_entries(ep)]
     existing = set(src_files)
     order = [f for f in expected if f in existing]
     rest = sorted(set(src_files) - set(order), key=natural_key)

@@ -54,14 +54,10 @@ def spine_order(epub_path):
 
 
 def main(argv):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from epub_paths import find_orig_epubs
     for p in argv:
-        d = os.path.join(PROJ, p, '原书&翻译后')
-        if not os.path.isdir(d):
-            d = os.path.join(PROJ, p, '原书')
-        eps = [
-            ep for ep in sorted(glob.glob(os.path.join(d, '*.epub')))
-            if os.path.basename(ep) != f'{p}.epub' and not any('\u4e00' <= c <= '\u9fff' for c in os.path.basename(ep))
-        ]
+        eps = find_orig_epubs(p)
         if not eps:
             print("### %s  <NO EPUB>" % p)
             continue

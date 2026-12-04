@@ -32,6 +32,7 @@ PROJECTS_DIR = os.path.join(ROOT, "翻译项目")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bilingual_to_epub import EPUB_CSS, PANDOC_INPUT_FORMAT, process_markdown
+from epub_paths import find_orig_epub, find_trans_epubs, trans_epub_path
 
 manual_zh_titles = {
     "alexander-mackenzie_journals": "亚历山大·麦肯齐探险日志",
@@ -44,25 +45,9 @@ manual_zh_titles = {
 }
 
 
-def get_epub_dir(pdir):
-    new_dir = os.path.join(pdir, "原书&翻译后")
-    if os.path.isdir(new_dir):
-        return new_dir
-    return os.path.join(pdir, "原书")
-
-
 def _find_raw_epub(pname, pdir):
-    """定位原书英文 EPUB 路径，未找到返回 None"""
-    orig_epub_dir = get_epub_dir(pdir)
-    if not os.path.isdir(orig_epub_dir):
-        return None
-    raw_epubs = [
-        f for f in sorted(os.listdir(orig_epub_dir))
-        if f.endswith(".epub") and f != f"{pname}.epub" and not any("\u4e00" <= c <= "\u9fff" for c in f)
-    ]
-    if not raw_epubs:
-        return None
-    return os.path.join(orig_epub_dir, raw_epubs[0])
+    """定位原书英文 EPUB 路径（优先 原书EPUB/ + 索引，兼容旧目录），未找到返回 None"""
+    return find_orig_epub(pname, pdir)
 
 
 def extract_cover_image(pname, pdir, tmp_dir):
@@ -626,16 +611,11 @@ def package_project(pname, force=False):
         return False, pname, "目录不存在"
 
     meta = extract_metadata(pname, pdir)
-    out_dir = os.path.join(pdir, "原书&翻译后")
-    old_orig_dir = os.path.join(pdir, "原书")
-    if not os.path.isdir(out_dir) and os.path.isdir(old_orig_dir):
-        os.rename(old_orig_dir, out_dir)
-    os.makedirs(out_dir, exist_ok=True)
-    out_epub = os.path.join(out_dir, meta["filename"])
+    out_epub = trans_epub_path(pname, meta["filename"])
 
     # 检查是否已存在译后 EPUB
     if os.path.isfile(out_epub) and not force:
-        return True, pname, f"已存在 EPUB: 原书&翻译后/{meta['filename']} (跳过)"
+        return True, pname, f"已存在 EPUB: 翻译结果EPUB/{meta['filename']} (跳过)"
 
     all_md, err = assemble_chapters(pname, pdir)
     if err:
@@ -756,10 +736,7 @@ def main():
         to_build = []
         for pname in finished:
             pdir = os.path.join(PROJECTS_DIR, pname)
-            out_dir = os.path.join(pdir, "原书&翻译后")
-            has_epub = os.path.isfile(os.path.join(out_dir, f"{pname}.epub")) or any(
-                f.endswith(".epub") for f in os.listdir(pdir)
-            )
+            has_epub = bool(find_trans_epubs(pname, pdir))
             if not has_epub or args.force:
                 to_build.append(pname)
 

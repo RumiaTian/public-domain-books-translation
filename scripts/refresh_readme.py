@@ -10,6 +10,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import refresh_progress
+from epub_paths import find_orig_epub
 
 manual_zh_titles = {
     "alexander-mackenzie_journals": "亚历山大·麦肯齐探险日志",
@@ -45,7 +46,7 @@ def generate_index_table(projects, reviews):
         elif p["todo"] == 0 and p["doing"] == 0:
             if p.get("epub_files"):
                 ep_url = p["epub_files"][0][0].replace(" ", "%20")
-                epub_rel = f"翻译项目/{pname_url}/原书&翻译后/{ep_url}"
+                epub_rel = f"翻译结果EPUB/{ep_url}"
                 t_str = f"[✅ 100%]({trans_dir_link}) · [📦 下载]({epub_rel})"
             else:
                 t_str = f"[✅ 100%]({trans_dir_link})"
@@ -70,18 +71,12 @@ def generate_index_table(projects, reviews):
 
         status_cell = f"{t_str} · {r_str}" if r_str != "—" else t_str
 
-        # 2. EPUB 原文与作者（优先读 原书&翻译后，排除译后产物）
-        epub_dir = os.path.join(ROOT, "翻译项目", pname, "原书&翻译后")
-        if not os.path.exists(epub_dir):
-            epub_dir = os.path.join(ROOT, "翻译项目", pname, "原书")
-        epubs = [
-            f for f in sorted(os.listdir(epub_dir))
-            if f.endswith(".epub") and f != f"{pname}.epub" and not any("\u4e00" <= c <= "\u9fff" for c in f)
-        ] if os.path.exists(epub_dir) else []
+        # 2. EPUB 原文与作者（优先读 原书EPUB/ + 索引，兼容旧目录）
+        orig_epub = find_orig_epub(pname)
         title, author, orig_desc = "", "", ""
-        if epubs:
+        if orig_epub:
             try:
-                with zipfile.ZipFile(os.path.join(epub_dir, epubs[0])) as z:
+                with zipfile.ZipFile(orig_epub) as z:
                     opf = [n for n in z.namelist() if n.endswith(".opf")][0]
                     tree = ET.fromstring(z.read(opf))
                     ns = {"dc": "http://purl.org/dc/elements/1.1/"}

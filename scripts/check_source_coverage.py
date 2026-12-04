@@ -74,13 +74,9 @@ def epub_paras(epub_path):
 
 def check(book, min_chars):
     pdir = os.path.join(ROOT, book)
-    epub_dir = os.path.join(pdir, '原书&翻译后')
-    if not os.path.isdir(epub_dir):
-        epub_dir = os.path.join(pdir, '原书')
-    eps = [
-        p for p in sorted(glob.glob(os.path.join(epub_dir, '*.epub')))
-        if os.path.basename(p) != f'{book}.epub' and not any('\u4e00' <= c <= '\u9fff' for c in os.path.basename(p))
-    ]
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from epub_paths import find_orig_epubs
+    eps = find_orig_epubs(book, pdir)
     if not eps:
         print("### %s  <NO EPUB>" % book)
         return

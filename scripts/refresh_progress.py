@@ -29,6 +29,8 @@ from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROJ_DIR = os.path.join(ROOT, "翻译项目")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from epub_paths import find_trans_epubs
 ROOT_CSV = os.path.join(ROOT, "translation_queue.csv")
 PLAN_MD = os.path.join(ROOT, "Plan.md")
 REVIEW_MD = os.path.join(ROOT, "审核记录.md")
@@ -249,23 +251,9 @@ def extract_project_info(name, proj_path, catalog_map):
     has_spec = os.path.isfile(os.path.join(proj_path, "项目说明.md"))
 
     epub_files = []
-    trans_epub_dir = os.path.join(proj_path, "原书&翻译后")
     try:
-        if os.path.isdir(trans_epub_dir):
-            expected_epub = f"{name}.epub"
-            expected_fp = os.path.join(trans_epub_dir, expected_epub)
-            if os.path.isfile(expected_fp):
-                epub_files.append((expected_epub, os.path.getsize(expected_fp) / 1024))
-            else:
-                for f in sorted(os.listdir(trans_epub_dir)):
-                    if f.endswith(".epub") and any("\u4e00" <= c <= "\u9fff" for c in f):
-                        fp = os.path.join(trans_epub_dir, f)
-                        epub_files.append((f, os.path.getsize(fp) / 1024))
-        if not epub_files:
-            for f in sorted(os.listdir(proj_path)):
-                if f.endswith(".epub"):
-                    fp = os.path.join(proj_path, f)
-                    epub_files.append((f, os.path.getsize(fp) / 1024))
+        for fn, sz_kb, _rel in find_trans_epubs(name, proj_path):
+            epub_files.append((fn, sz_kb))
     except Exception:
         pass
 
@@ -458,7 +446,7 @@ def generate_plan_markdown(projects, catalog_map, reviews_meta, epubs_meta, snap
         f"| **阶段三：独立审校 (Review & Audit)** | **{len(reviewed_projects)}** 本已审 / **{len(p_100) - len(reviewed_projects)}** 本待审 | 覆盖精读 **{len(reviewed_projects)}** 本（**{len(reviewed_projects)/len(p_100)*100 if p_100 else 0:.1f}%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |"
     )
     lines.append(
-        f"| **阶段四：出版打包 (EPUB Packaging)** | **{len(epub_projects)}** 本已打包 / **{len(p_100) - len(epub_projects)}** 本待打包 | 交付标准双语 EPUB **{len(epub_projects)}** 本（**{len(epub_projects)/len(p_100)*100 if p_100 else 0:.1f}%** 基于已译完） | 最终出版：`翻译项目/<项目>/原书&翻译后/<项目>.epub` |"
+        f"| **阶段四：出版打包 (EPUB Packaging)** | **{len(epub_projects)}** 本已打包 / **{len(p_100) - len(epub_projects)}** 本待打包 | 交付标准双语 EPUB **{len(epub_projects)}** 本（**{len(epub_projects)/len(p_100)*100 if p_100 else 0:.1f}%** 基于已译完） | 最终出版：`翻译结果EPUB/<项目>.epub` |"
     )
     lines.append("")
     lines.append(
@@ -513,7 +501,7 @@ def generate_plan_markdown(projects, catalog_map, reviews_meta, epubs_meta, snap
         if p["epub_files"]:
             ep_name, ep_size = p["epub_files"][0]
             ep_name_url = ep_name.replace(" ", "%20")
-            epub_link = f"翻译项目/{pname_url}/原书&翻译后/{ep_name_url}"
+            epub_link = f"翻译结果EPUB/{ep_name_url}"
             epub_st = f"[📦 {ep_size:.0f}KB]({epub_link})"
         elif epub_info:
             ep_path = epub_info.get("path", "")
@@ -606,7 +594,7 @@ def generate_plan_markdown(projects, catalog_map, reviews_meta, epubs_meta, snap
 
     for pname, ep in sorted(all_epubs.items()):
         ep_file = ep.get("filename", f"{pname}.epub")
-        epub_rel = f"翻译项目/{pname.replace(' ', '%20')}/原书&翻译后/{ep_file.replace(' ', '%20')}"
+        epub_rel = f"翻译结果EPUB/{ep_file.replace(' ', '%20')}"
         lines.append(
             f"| {ep.get('title', '-')} | {ep.get('author', '-')} | `{pname}` | {ep.get('size', '-')} | {ep.get('blocks', '-')} | [`{ep_file}`]({epub_rel}) |"
         )
