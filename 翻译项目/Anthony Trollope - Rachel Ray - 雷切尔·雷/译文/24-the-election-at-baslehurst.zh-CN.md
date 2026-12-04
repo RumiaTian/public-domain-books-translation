@@ -274,7 +274,7 @@ Then he altered the form of his hands, and taking them from the table he dashed 
 Then, without assistance at the front door she made her way out into the street, and as she stepped along the pavement, she formed a resolve—which no eloquence from Mr. Prong could ever overcome—that she would remain a widow for the rest of her days.
 
 ===Chinese===
-“想来想去，”她又开口说，“我们还是拿定主意散了吧。”说罢她站起身来，觉得这样逼他答复，分量会重些。
+“想来想去，”她又开口说，“我们还是拿定主意散了吧。”说罢她站起身来，觉得这样逼他答复，分量会重些。他必定从他死死闭着的眼皮缝里瞧见了她的动作，因为他也跟着从自己的椅子上站起身，两只手牢牢按在桌面上；可他依旧没有睁开眼睛——除非只睁出那条小缝的宽窄。
 
 “再见，普朗先生。”她说。
 

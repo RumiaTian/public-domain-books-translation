@@ -69,7 +69,7 @@ Mr. Peacocke did his best to go on with the work as though nothing had occurred 
 
 “So do I—with all my heart. I wish you knew; I wish you knew. I would that all the world knew. But we shall live through it, no doubt. And if we do not, what matter. ‘Nil conscire sibi—nulla pallescere culpa.’ That is all that is necessary to a man. I have done nothing of which I repent;—nothing that I would not do again; nothing of which I am ashamed to speak as far as the judgment of other men is concerned. Go, now. They are making up sides for cricket. Perhaps I can tell you more before the evening is over.”
 
-Both Mr. and Mrs. Peacocke were accustomed to dine with the boys at one, when Carstairs, being a private pupil, only had his lunch. But on this occasion she did not come into the dining-room. “I don’t think I can today,” she said, when he bade her to take courage, and not be altered more than she could help, in her outward carriage, by the misery of her present circumstances.
+Both Mr. and Mrs. Peacocke were accustomed to dine with the boys at one, when Carstairs, being a private pupil, only had his lunch. But on this occasion she did not come into the dining-room. “I don’t think I can today,” she said, when he bade her to take courage, and not be altered more than she could help, in her outward carriage, by the misery of her present circumstances. “I could not eat if I were there, and then they would look at me.”
 
 ===Chinese===
 “没有，感谢上帝；不是那样。我不落在任何人的掌握里。他加不了什么实质的祸害给我。无论他来与不来，该发生的事情总归要发生。只是我心里难受。”
@@ -78,7 +78,7 @@ Both Mr. and Mrs. Peacocke were accustomed to dine with the boys at one, when Ca
 
 “我也是——打心底里这样盼。但愿你知道；但愿你知道。但愿普天下都知道。可是我们总能熬过去的，这一层毫无疑问。即便熬不过去，又有什么要紧。‘问心无所愧，闻罪不改色’（Nil conscire sibi—nulla pallescere culpa）——一个人立身处世，有此足矣。我不曾做过叫我悔恨的事——不曾做过我不肯重做一遍的事；就旁人的评断而论，也不曾做过叫我羞于启齿的事。去吧，这会儿就去。他们正分着板球的边儿呢。也许趁今晚还没过完，我还能多告诉你一些。”
 
-皮科克先生和皮科克太太素来习惯在一点钟同学生们一道用正餐；卡斯泰尔斯既是私人授业的弟子，那时节便只算用一顿午餐。可这一回，她没有进餐室来。他劝她鼓起勇气，叫她尽己所能，莫让眼前处境的悲苦过多改了外表的仪态；她说道：“我想我今天去不成。”
+皮科克先生和皮科克太太素来习惯在一点钟同学生们一道用正餐；卡斯泰尔斯既是私人授业的弟子，那时节便只算用一顿午餐。可这一回，她没有进餐室来。他劝她鼓起勇气，叫她尽己所能，莫让眼前处境的悲苦过多改了外表的仪态；她说道：“我想我今天去不成。我要是去了，也吃不下东西，而且他们还会盯着我看。”
 
 ===Original===
 “If it be so, do not attempt it. There is no necessity. What I mean is, that the less one shrinks the less will be the suffering. It is the man who shivers on the brink that is cold, and not he who plunges into the water. If it were over—if the first brunt of it were over, I could find means to comfort you.”
@@ -90,7 +90,7 @@ It was his chief resolve to hold his own before the Doctor. The Doctor, who coul
 ===Chinese===
 “既然如此，就不必勉强。这并不是非此不可。我的意思是，一个人退缩得越少，受的苦也就越少。冷的是在岸边瑟瑟发抖的人，不是纵身入水的人。倘若这一切已然过去——倘若头一阵冲击已然过去，我总能寻出法子来宽慰你。”
 
-他把这顿饭挨了过去，一如方才应付凯撒：烤羊肉吃了，烤土豆吃了，端给他的满满一大盘葡萄干馅饼也吃下了肚。他无疑是吃饱了，也滋养了；可他对自己吃下的东西究竟尝出多少滋味，却大可怀疑。然而晚饭还没有吃完——还没等他念那篇向来自是他职责的谢恩祷文——牧师宅便捎来了口信：“博士希望饭一吃完就见他。”他极其平静地等到了该念祷文的那个时辰；然后，同样极其平静地，他动身朝那所宅子走去。这下他确信，勒弗罗伊已经见过博士了，因为传召他的时辰，比原定会面的时间早出了好大一截。
+他把这顿饭挨了过去，一如方才应付凯撒：烤羊肉吃了，烤土豆吃了，端给他的满满一大盘葡萄干馅饼也吃下了肚。他无疑是吃饱了，也滋养了；可他对自己吃下的东西究竟尝出多少滋味，却大可怀疑。然而正餐还没有吃完——还没等他念那篇照例由他来念的谢恩祷文——牧师宅便捎来了口信：“博士希望饭一吃完就见他。”他极其平静地等到了该念祷文的那个时辰；然后，同样极其平静地，他动身朝那所宅子走去。这下他确信，勒弗罗伊已经见过博士了，因为传召他的时辰，比原定会面的时间早出了好大一截。
 
 他此刻头等的决心，便是在博士面前撑住自己的阵脚。博士是善于品读人性的人，他对皮科克先生的性子早有品读，从最初便心里有数：这段宾主之谊若要维持下去，责难与吹求便无从谈起。别的助教、别的副牧师，他偶或也训斥过；唯独对皮科克先生，他向来小心翼翼，连貌似训斥的样子也从不肯有。皮科克先生对此同样心里有数——他知道自己忍受不得这个，也知道博士一直避开任何尝试。他也明白，由此带来的结果是：他必须分外勤谨，履行各项职守，不容有失。一个不肯受责难的人，就得当心自己不配受责难。这个人素来的挣扎便系于此，而且是全然成功的。两人彼此了解，彼此敬重。如今，两人的位置却非变不可了。皮科克先生跨进那所宅子的时候心想：博士以极严的口吻训他一场，几乎是免不了的；而要他咽下任何训斥，却是万万不可能的。
 

@@ -28,7 +28,7 @@ A snake-devil, with its nervous system controlled not from the tiny, brainless h
 ===Chinese===
 苏苏里执叉在手，沿着铺石巷道小跑，昂着头，以意念四下探询生命的征兆。达尔加德努力循着他的引导。但他知道，先一步警觉他们的，必是苏苏里更强的能力。
 
-他们从登陆处向东搜去，一处一处细察园圃的泥土，寻觅那巨蜤断无可疑的踪迹。不出几分钟便找到了，达尔加德用指尖一探，泥还是湿的。与此同时，苏苏里意味深长地转起手中鱼叉。前方巷道在两堵高墙之间延伸，没有一处豁口。达尔加德抽出长弓上弦，又从箭筒里拣出一支重箭——箭镞罩着护帽，用前不启。
+他们从登陆处向东搜去，一处一处细察园圃的泥土，寻觅那巨蜥断无可疑的踪迹。不出几分钟便找到了，达尔加德用指尖一探，泥还是湿的。与此同时，苏苏里意味深长地转起手中鱼叉。前方巷道在两堵高墙之间延伸，没有一处豁口。达尔加德抽出长弓上弦，又从箭筒里拣出一支重箭——箭镞罩着护帽，用前不启。
 
 蛇魔的神经系统并不由那颗细小无脑的头颅掌控，而是由纵贯强健脊柱的一串辅助「脑节」分掌，因此即便头颅被斩落，它也照样能战、照样会战——首批殖民者当年倚仗那种对地球生物一概致命的射线枪时，便已领教过。而达尔加德此刻手中这支毒箭，他信得过它的十足效力，几分钟内便能瘫痪、一刻钟内便能宰掉一头披鳞的巨怪。
 
@@ -190,7 +190,7 @@ Dalgard sent an arrow after it. Only to see the shaft scrape along the heavy sca
 
 「它必定有了智性。」侦察员这话，大半是抗议。
 
-「但凡与『他们』相干的事，什么样的邪异奇迹都指望着会出现。」
+「但凡与『他们』相干的事，什么邪异的奇迹都可能发生。」
 
 ===Original===
 “We've got to get that devil!” Dalgard was determined on that. Though to run down, through this maze of deserted city, an enraged snake-devil﻿—above all, a snake-devil which appeared to have some reasoning powers﻿—was not a prospect to arouse any emotion except grim devotion to duty.

@@ -66,7 +66,7 @@ Instantly he drew rein. "Do I behold Miss Stuyvesant among the nymphs!" cried he
 
 他随即勒住缰绳。「我竟在众仙女之间瞧见了斯泰弗森特小姐！」他喊道，嗓音清亮悦耳——这样的嗓音，一入耳便叫你对它的主人先存了好感。
 
-「倘若您所指的就是我这朋友费尔柴尔德（Fairchild）小姐，那您确实瞧见了，恩赛恩（Ensign）先生。」这位促狭的小姐回道，一改平日的客套，倒叫宝拉吃了一惊。
+「倘若您所指的就是我这朋友费尔柴尔德（Fairchild）小姐，那您确实瞧见了，恩赛（Ensign）先生。」这位促狭的小姐回道，一改平日的客套，倒叫宝拉吃了一惊。
 
 ===Original===
 Mr. Ensign bestowed upon them his most courtly bow, but the flush that mounted to his brow—making his face one red, as certain of his friends were malicious enough to observe on similar occasions—indicated that he had been taken a little more at his word than perhaps suited even one of his easy and proverbially careless temperament. "Miss Fairchild will understand that I am not a Harvey Williams—at least before an introduction," said he with something like seriousness.
@@ -80,7 +80,7 @@ But at this allusion to the gentleman whose name had been upon their lips but a 
 Miss Stuyvesant perceived this look and a curious smile disturbed the corners of her rosy lips. "What a fortunate man to be able to do the right thing at the right time," laughed she, gaily touching up her horse that was beginning to show symptoms of restlessness.
 
 ===Chinese===
-恩赛恩先生朝她们施了一个最为殷勤的礼，可涌上额头的红潮——直把他的脸涨得通红，正如他的几位朋友在某些类似场合恶意津津乐道的那样——却表明他这话被人在字面上当得太真了些，纵然以他那随和、出了名的大大咧咧脾气而论，怕也有些不大自在。「费尔柴尔德小姐当会明白，我可不是哈维·威廉姆斯（Harvey Williams）那号人——至少，在尚未经人引见之前不是。」他说这话时带着几分认真的意味。
+恩赛先生朝她们施了一个最为殷勤的礼，可涌上额头的红潮——直把他的脸涨得通红，正如他的几位朋友在某些类似场合恶意津津乐道的那样——却表明他这话被人在字面上当得太真了些，纵然以他那随和、出了名的大大咧咧脾气而论，怕也有些不大自在。「费尔柴尔德小姐当会明白，我可不是哈维·威廉姆斯（Harvey Williams）那号人——至少，在尚未经人引见之前不是。」他说这话时带着几分认真的意味。
 
 可这一提到方才还挂在两人嘴边的那位绅士的名字，两位女士竟都纵声大笑起来。
 
@@ -112,7 +112,7 @@ Cicely's eyes flashed wide with surprise and her face grew serious in earnest. "
 
 「啊，今早的生命太亮了，亮得不耐烦作什么预言。眼前这一刻，便已足够。」
 
-「这位是费尔柴尔德小姐吗？」恩赛恩先生回头问道。
+「这位是费尔柴尔德小姐吗？」恩赛先生回头问道。
 
 她把半边脸颊略略转向他。「斯泰弗森特小姐既说这是真的，那我自然只得信了。」她说着，伴着极轻极轻的一声笑，策马而去。
 
@@ -120,7 +120,7 @@ Cicely's eyes flashed wide with surprise and her face grew serious in earnest. "
 
 宝拉猛地一惊，向同伴投去一道嗔怪的目光。「开初一两个字之后，我便没再留意他的络腮鬓了。」她说，把目光定在前面路的一个拐弯处。「这种快活是会传染的。我本来就已经很高兴了，可这会儿我觉得自己像是浸在阳光里沐浴过了一样。」
 
-西塞莉的眼睛惊得大大地一闪，脸色当真严肃了起来。「恩赛恩先生是个极讨人喜欢的伴儿，」她评道，「只要有他一进门，屋里总要亮上几分；何况他还是我所认识的年轻人里头唯一一个——既然得了偌大一份家财，竟还能对身处之位感到几分责任的人。那份阳光，是一颗好心与一段清白日子的结果，我想，这也正是它之所以会传染的缘故。」
+西塞莉的眼睛惊得大大地一闪，脸色当真严肃了起来。「恩赛先生是个极讨人喜欢的伴儿，」她评道，「只要有他一进门，屋里总要亮上几分；何况他还是我所认识的年轻人里头唯一一个——既然得了偌大一份家财，竟还能对身处之位感到几分责任的人。那份阳光，是一颗好心与一段清白日子的结果，我想，这也正是它之所以会传染的缘故。」
 
 「我们快跑吧。」宝拉说。于是这两个快活的年轻人一路驰骋而去，生命在她们四周化作泡沫迸裂，又荡漾开去，至少在她们某一颗纯洁的心里，淌入了无底的深井。
 

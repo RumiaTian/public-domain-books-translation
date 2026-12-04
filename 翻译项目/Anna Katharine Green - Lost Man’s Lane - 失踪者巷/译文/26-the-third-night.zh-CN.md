@@ -124,7 +124,7 @@ That it could be in the room itself was too improbable for consideration. Yet if
 
 这样露出来的洞口，被那座小小的旋转楼梯占满了——前一天我斗胆探查时，便曾沿着它登上去过半截。此刻它黑着，比那时更黑；可我明白我必须由它下去，因为透过橱门上的缝隙——那扇橱门仿佛天生有个半开半掩的脾气——如今已分明听得见六名抬送人抬着担子走进下面厅堂时的沉重脚步；那担子究竟落到何处去，我正急欲知晓。
 
-要说它就葬在这间厅堂里，那太不可能，想都不必想。然而他们若在这厅堂里站定脚跟，必是有目的的；那目的是什么，我打定了主意要知道。他们的脚踏在光秃秃的地板上闹出的声响，加上我此刻听得的几句低语——威廉那副木然嗓音里的、露塞塔那副音乐般高音里的——叫我相信，我自己的轻脚步断乎不会被人听见，正如我这一身不声不响的深色呢裙，决计不会透过我正要凑上去窥探的那道窄缝被人瞧见。然而，要我举足踏上这座旋转楼梯，几乎可以说是下到那样一个地方的正中央——一个我必须视作一桩最怯懦、最残暴的凶杀案临了的恶行的所在——这所需的，用我父亲生前惯常的话说，可不是小量的『胆气』。
+要说它就葬在这间厅堂里，那太不可能，想都不必想。然而他们若在这厅堂里站定脚跟，必是有目的的；那目的是什么，我打定了主意要知道。他们的脚踏在光秃秃的地板上闹出的声响，加上我此刻听得的几句低语——威廉那副木然嗓音里的、露塞塔那副音乐般高音里的——叫我相信，我自己的轻脚步断乎不会被人听见，正如我这一身不声不响的深色呢裙，决计不会透过我正要凑上去窥探的那道窄缝被人瞧见。然而，要我举足踏上这座旋转楼梯，几乎可以说是下到那样一个地方的正中央——一个我必须视作一桩最怯懦、最残暴的凶杀案临了的恶行的所在——这所需的，用我父亲生前惯常的话说，可不是小量的「胆气」。
 
 ===Original===
 I did it, however, and after a short but grim communion with my own heart, which would persist in beating somewhat noisily, I leaned forward with all the precaution possible and let my gaze traverse the chamber in which I had previously seen such horrors as should have prepared me for this last and greatest one.

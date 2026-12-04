@@ -18,7 +18,7 @@ By the disk’s action, they deduced that their guide had drawn them to this fea
 ===Chinese===
 “就是这儿了。”托尔瓦德凑近了些。
 
-从圆盘的举动推断，那位向导把他们引到这块毫无特征的黑色钢材跟前，精准得不亚于一艘波束制导的飞船。可此行的用意依旧叫人捉摸不透。他们本来盼着能寻到「幻象之幕」领地的某个出口，迎面撞上的却是一整块严丝合缝的暗色石板——他们绕着底座转了一圈，证明它既非寻常的出口，也非入口。靴底是那片亘古如斯的沙地，四周还是雾。
+从圆盘的举动推断，那位向导把他们引到这块毫无特征的黑色钢材跟前，精准得不亚于一艘波束制导的飞船。可此行的用意依旧叫人捉摸不透。他们本来盼着能寻到“幻象之幕”领地的某个出口，迎面撞上的却是一整块严丝合缝的暗色石板——他们绕着底座转了一圈，证明它既非寻常的出口，也非入口。靴底是那片亘古如斯的沙地，四周还是雾。
 
 “现在怎么办？”沙恩问。两人已绕着石板走过一遭，又回到了原地——那只圆盘仍在一蓬翡翠色的火花里劲头不减地回旋。
 
@@ -146,7 +146,7 @@ In the end he was ejected into blazing, blinding light, into a suffocation of wi
 
 His first coherent thought was that his speculation concerning the reality of this experience was at last resolved. This could not possibly be an hallucination; at least this particular sequence of events was not. And he was still hazily considering that when a hand fell on his shoulder, fingers biting into his raw flesh.
 ===Chinese===
-到最后，他被抛进一片灼目炫神的光里，抛进一汪憋闷的狂澜——就像老式地球步枪里射出的一颗子弹，本没有射向什么确定的目标。沙恩喘息着、溃败着、淹得半死，被浪头一记记捶打，硬生生推上一片岩石的表面，那岩石毫不留情地磨他的皮肉。他躺在那里，手臂软弱地划动，好不容易才撑起身子，来得及凄凄惨惨地呕吐了一场。他不知打哪儿又挤出一股劲，往前爬了几步，才重新瘫倒下去——光晃得他睁不开眼，身下岩石的烫灼得他直抽缩，可他再也无力多照管自己一分了。
+到最后，他被抛进一片灼目炫神的光里，抛进一汪憋闷的狂澜——就像老式地球步枪里射出的一颗子弹，本没有射向什么确定的目标。沙恩喘息着、溃败着、淹得半死，被浪头一记记捶打，硬生生推上一片岩石的表面，那岩石毫不留情地磨破了他的皮肉。他躺在那里，手臂软弱地划动，好不容易才撑起身子，来得及凄凄惨惨地呕吐了一场。他不知打哪儿又挤出一股劲，往前爬了几步，才重新瘫倒下去——光晃得他睁不开眼，身下岩石的烫灼得他直抽缩，可他再也无力多照管自己一分了。
 
 他第一个成形的念头是：关于这段经历是真是幻的揣测，总算有了答案。这不可能是幻觉；至少眼下这一连串变故不是。他还恍恍惚惚地想着这个，一只手落上了他的肩头，指头抠进他破了皮的肉里。
 
@@ -225,7 +225,7 @@ Their outer covering was more like tough membrane than true shell, and the Terra
 
 More than a little heartened by this piece of luck, they kept on, though the ledge changed from a reasonably level surface to a series of rising, unequal steps, drawing them away from the water. At long last they came to the end of that path. Shann leaned back against a convenient spur of rock.
 ===Chinese===
-蛋的外壳与其说是真正的蛋壳，不如说更像一层坚韧的膜，两个地球人费了好大的劲才把它撕开。沙恩闭起眼睛，一面吮干自己那一份，一面竭力不去想嘴里含的是什么。至少那半流质的东西在他肚里安安分分待住了，尽管他原指望这场实验准会闹出什么灾祸性的结果来。
+蛋的外壳与其说是真正的蛋壳，不如说更像一层坚韧的膜，两个地球人费了好大的劲才把它撕开。沙恩闭起眼睛，一面吮干自己那一份，一面竭力不去想嘴里含的是什么。至少那半流质的东西在他肚里安安分分待住了，尽管他本以为这场实验准会闹出什么灾祸性的结果来。
 
 这一下运气叫他们大为振奋，两人接着前行，尽管那道石台从还算平整的路面渐渐变成一连串步步上升、高高低低的台阶，把他们带离水边。好容易，他们走到了那条道的尽头。沙恩往后一靠，正靠上一处现成的岩角。
 

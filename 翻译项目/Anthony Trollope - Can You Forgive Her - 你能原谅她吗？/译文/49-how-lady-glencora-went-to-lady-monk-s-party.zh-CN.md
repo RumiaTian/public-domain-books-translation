@@ -1,4 +1,4 @@
-## XLIX How Lady Glencora Went to Lady Monk’s Party / 四十九 格伦科拉夫人怎样赴蒙克夫人的晚会
+## XLIX How Lady Glencora Went to Lady Monk’s Party / XLIX 格伦科拉夫人怎样赴蒙克夫人的晚会
 ===Original===
 
 Lady Monk’s house in Gloucester Square was admirably well adapted for the giving of parties. It was a large house, and seemed to the eyes of guests to be much larger than it was. The hall was spacious, and the stairs went up in the centre, facing you as you entered the inner hall. Round the top of the stairs there was a broad gallery, with an ornamented railing, and from this opened the doors into the three reception-rooms. There were two on the right, the larger of which looked out backwards, and these two were connected by an archway, as though made for folding-doors; but the doors, I believe, never were there. Fronting the top of the staircase there was a smaller room, looking out backwards, very prettily furnished, and much used by Lady Monk when alone. It was here that Burgo had held that conference with his aunt of which mention has been made. Below stairs there was the great dining-room, on which, on these occasions, a huge buffet was erected for refreshments﻿—what I may call a masculine buffet, as it was attended by butlers and men in livery﻿—and there was a smaller room looking out into the square, in which there was a feminine battery for the dispensing of tea and suchlike smaller good things, and from which female aid could be attained for the arrangement or mending of dresses in a further sanctum within it. For such purposes as that now on foot the house was most commodious. Lady Monk, on these occasions, was moved by a noble ambition to do something different from that done by her neighbours in similar circumstances, and therefore she never came forward to receive her guests. She ensconced herself, early in the evening, in that room at the head of the stairs, and there they who chose to see her made their way up to her, and spoke their little speeches. They who thought her to be a great woman﻿—and many people did think her to be great﻿—were wont to declare that she never forgot those who did come, or those who did not. And even they who desired to describe her as little﻿—for even Lady Monk had enemies﻿—would hint that though she never came out of the room, she would rise from her chair and make a step towards the door whenever any name very high in fashionable life greeted her ears.
@@ -44,14 +44,14 @@ There was something in this﻿—a tone of loudness, a touch of what he called t
 
 「这笔钱是借给你办一桩正事的，万一你用得着。」她郑重地说。「我这会儿倒真用得着，用得很。」他答。她不敢再多说；可侄儿转身走开时，步子轻快得几乎是欢天喜地，她几乎觉得自家已经受骗了。任凭伯戈的烦恼重到什么地步，现钱一上手，自有一样东西叫他飘飘欲仙，一时把烦恼全治好了。
 蒙克夫人晚会那天早上，帕利泽先生同他太太之间过了几句很不好受的话。
-「你堂姐不去了？」他说。
+「你表姐不去了？」他说。
 「爱丽丝不去。」
 「那你车上可以让马沙姆太太坐一个位子？」
-「办不到，普兰塔根特。我不是同你说过了么，我应承了简夫人。」
+「办不到，金雀花。我不是同你说过了么，我应承了简夫人。」
 「可你坐得下三个人。」
 「我实在坐不下——除非你乐意我爬出去同车夫并排坐。」
 这话里有点什么——一种嚷嚷的调门，一点他自家称作粗俗的气味——叫他大怒。于是他扭头走开，脸色阴得像雷雨云。
-「你该知道，普兰塔根特，」她接着说，「三个穿了出门衣裳的女人挤一辆车是办不到的。我担保，我若是她们里头的一个，事完之后你就不愿再瞧我了。」
+「你该知道，金雀花，」她接着说，「三个穿了出门衣裳的女人挤一辆车是办不到的。我担保，我若是她们里头的一个，事完之后你就不愿再瞧我了。」
 「瓦瓦索尔小姐回绝之后，你原不必再对简夫人说什么。我先前问过你。」
 「我也先前告诉过你，我爱同年轻女人做伴，不同老年的。总而言之，就是这么回事。」
 「格伦科拉，我望你不要用这样的字眼。」
@@ -59,7 +59,7 @@ There was something in this﻿—a tone of loudness, a touch of what he called t
 「我不是生你的气。说这话，你像个孩子。那么我想，车送了你之后，再去接马沙姆太太罢？」
 「先去接。简夫人不忙，我呢，我担保也不忙。」
 「她要觉得你没规矩，仅此而已。我听说瓦瓦索尔小姐不去，就告诉她可以同你一起去。」
-「那么，普兰塔根特，你原不该这样告诉她，总而言——；可这话我不许自个儿说。实情是这样：你若给我下命令，我服从——尽我做得到的。做不到我就明说。
+「那么，金雀花，你原不该这样告诉她，总而言——；可这话我不许自个儿说。实情是这样：你若给我下命令，我服从——尽我做得到的。做不到我就明说。
 
 ===Original===
 
@@ -78,13 +78,14 @@ It ended in his making her a long speech, in which he said a good deal of his ow
 
 ===Chinese===
 
+可若任凭我自家判断，事后再数落我，就不公道了。」
 「我从没数落过你。」
 「数落过。你说我没规矩。」
 「我说的是她会觉得你没规矩。」
 「那么，既不过是她怎么想，我才不在乎两根草呢。她乐意，车尽可以归她一个人坐，可她休想我也坐进去——除非下命令叫我去。我不喜欢她，也不假装喜欢她。依我看，她整天跟着我，为的是我若做错了什么，好去告诉你。」
 「格伦科拉！」
 「还有那个红鬃毛的讨厌狒狒，干的是同一桩事——只不过他不敢直接到你那儿去，便到她那儿去。」
-普兰塔根特·帕利泽惊得几乎发狂。他明白妻子描画的是谁；可她竟把一个男人叫作红鬃毛的狒狒，这在他心里是可怕的！他开始觉得，他简直不知该怎样驾驭他的妻子了。她画出的那幅图画也令他大为痛心。她没有母亲；他也没有；他原指望马沙姆太太能给她一点做母亲的对年轻出嫁的女儿该有的照拂与指点。也确然不错，他知道，居家社交上有那么一两句话，从马钦隐修院（Matching Priory）的博特先生那里一层层渗到他耳中；但那不过叫他看出，该由他来出什么样的忠告。至于对妻子的侦察——没有人比他更瞧不起了！没有人比他更不肯用到它了！如今他的妻子竟指控他豢养男女两种密探。
+金雀花·帕利泽惊得几乎发狂。他明白妻子描画的是谁；可她竟把一个男人叫作红鬃毛的狒狒，这在他心里是可怕的！他开始觉得，他简直不知该怎样驾驭他的妻子了。她画出的那幅图画也令他大为痛心。她没有母亲；他也没有；他原指望马沙姆太太能给她一点做母亲的对年轻出嫁的女儿该有的照拂与指点。也确然不错，他知道，居家社交上有那么一两句话，从马钦修道院（Matching Priory）的博特先生那里一层层渗到他耳中；但那不过叫他看出，该由他来出什么样的忠告。至于对妻子的侦察——没有人比他更瞧不起了！没有人比他更不肯用到它了！如今他的妻子竟指控他豢养男女两种密探。
 「格伦科拉！」他又说；随后便停住，不知对她说什么好。
 「听我说，亲爱的，我对这件事的心思，还是叫你一下知道的好。我不自夸我多好；实在的，我多半够坏的；可我身边这些人也未必能叫我好一点。那些陪媪也没把西班牙的贵妇们陪出多大名堂来。」
 「陪媪！」随后，格伦科拉夫人坐了下来，帕利泽先生站着对她望了好一会儿。
@@ -110,7 +111,7 @@ It was past eleven before Lady Glencora arrived, and Burgo Fitzgerald had begun 
 ===Chinese===
 
 她知道格伦科拉夫人一口回绝了她的陪伴；她若决意报复，这份决心于她也属自然。到了蒙克夫人的宅子，她只好独自一个上楼。仆人们称她马沙太太，凭这个名字她被一路递进前面那间客厅。她在那里坐下，不曾见着蒙克夫人，把自家的委屈细细咀嚼。
-过了十一点格伦科拉夫人才到，伯戈·菲茨杰拉德已开始疑心他的灾星有意叫他从今再也见不着她了。在蒙克舍德，他叫人狠狠地搅了局，凭的什么势力，他至今不曾探明；如今他想，必是这同一股势力又在作祟，要把她再次挡在他姑母门外。他心里没有定下什么周密的作战方略；脑中也没有什么固定的安排，好教他做成他图谋的那件事。他试过定这样一个计划；可是，正如一切不惯动脑子的人一样，末了他断定还是听凭事态自行发展的好。只是，事态要替他出力，总得先见着格伦科拉夫人才行。他给她写过信，措辞大胆地陈明了他的提议；他觉得，她若断然回绝了他，她的恼怒，至少她的拒绝，总要以某种方式让他知道。沉默并不就等于应承，可它似乎表明应承并非无望。从十点到十一点过，他一直站在姑母宅子的楼梯边，等那个他巴望听见、又几乎怕听见的名字。男人们同他搭话，女人们也同他搭话，他几乎不答。姑母把他叫进屋里去过一趟，额上带着警告的皱眉，叫他跳舞去。「别做出那副魂不守舍的样子，」她低声对他说。可他朝她摇头，几乎狂野地，走开了，不跳。跳舞！心里压着这样一桩大事，教他怎样跳舞？便是伯戈·菲茨杰拉德，私奔人家的太太这样一桩差事，里头也自有一样东西，教人跳不进舞里去。蒙克夫人上了年纪，能把感情调理得精确些。伯戈呢，舞虽跳不成，却下到餐厅里喝酒去了。
+过了十一点格伦科拉夫人才到，伯戈·菲茨杰拉德已开始疑心他的灾星有意叫他从今再也见不着她了。在蒙克谢德，他叫人狠狠地搅了局，凭的什么势力，他至今不曾探明；如今他想，必是这同一股势力又在作祟，要把她再次挡在他姑母门外。他心里没有定下什么周密的作战方略；脑中也没有什么固定的安排，好教他做成他图谋的那件事。他试过定这样一个计划；可是，正如一切不惯动脑子的人一样，末了他断定还是听凭事态自行发展的好。只是，事态要替他出力，总得先见着格伦科拉夫人才行。他给她写过信，措辞大胆地陈明了他的提议；他觉得，她若断然回绝了他，她的恼怒，至少她的拒绝，总要以某种方式让他知道。沉默并不就等于应承，可它似乎表明应承并非无望。从十点到十一点过，他一直站在姑母宅子的楼梯边，等那个他巴望听见、又几乎怕听见的名字。男人们同他搭话，女人们也同他搭话，他几乎不答。姑母把他叫进屋里去过一趟，额上带着警告的皱眉，叫他跳舞去。「别做出那副魂不守舍的样子，」她低声对他说。可他朝她摇头，几乎狂野地，走开了，不跳。跳舞！心里压着这样一桩大事，教他怎样跳舞？便是伯戈·菲茨杰拉德，私奔人家的太太这样一桩差事，里头也自有一样东西，教人跳不进舞里去。蒙克夫人上了年纪，能把感情调理得精确些。伯戈呢，舞虽跳不成，却下到餐厅里喝酒去了。
 
 ===Original===
 
@@ -147,7 +148,7 @@ Just within the dancing-room Lady Glencora found her husband, standing in a corn
 
 ===Chinese===
 
-蒙克舍德没请你来，我们真过意不去。你的身子，我们听了好些可怕的话。」格伦科拉夫人说不过是感冒——一场重感冒。「哦，是了；我们听说——什么月光同废墟的。真是你的做派，你知道。这种事我比谁都爱；只是行不通，是不是？世情这样紧。哈特尔托普夫人我想你认识；——那位是圣邦盖公爵夫人。帕利泽先生五分钟前还在这儿。」随后蒙克夫人不得不再回到门口去，格伦科拉夫人便发现自家紧挨着哈特尔托普夫人站着。
+蒙克谢德没请你来，我们真过意不去。你的身子，我们听了好些可怕的话。」格伦科拉夫人说不过是感冒——一场重感冒。「哦，是了；我们听说——什么月光同废墟的。真是你的做派，你知道。这种事我比谁都爱；只是行不通，是不是？世情这样紧。哈特尔托普夫人我想你认识；——那位是圣邦盖公爵夫人。帕利泽先生五分钟前还在这儿。」随后蒙克夫人不得不再回到门口去，格伦科拉夫人便发现自家紧挨着哈特尔托普夫人站着。
 「我们刚瞧帕利泽先生穿过去，」哈特尔托普夫人说；那个胆敢向她献爱的人，她能够见面就谈，毫不动声色。
 「是；他说他要来的，」格伦科拉夫人说。
 「人真多，」哈特尔托普夫人说。「我没想到伦敦这样满。」

@@ -12,7 +12,7 @@ Water﻿—the lake! For a moment he was back in time, feeling for the water bul
 
 他居然做到了：把药包从装它的袋囊里拽出来，用还听使唤的那只手的指头，一点一点撕开封口的包皮。里面的药片撒了出去，好在他手里还攥住了三四粒。他费力地把手举到嘴边，一股脑塞进去，嚼着那份苦，没水，硬往下咽。
 
-水——湖！有一瞬他又回到了从前，摸着身上本该带着的水球。随即，探路的指头一个不留神，激起一阵生生的、火红的剧痛，他呻吟出声。
+水——湖！有一瞬他又回到了从前，摸着身上本该带着的水囊。随即，探路的指头一个不留神，激起一阵生生的、火红的剧痛，他呻吟出声。
 
 ===Original===
 The tablets worked. But he did not slide back into unconsciousness again as the throbbing torture became something remote and untroubling. With his good arm he braced himself against the cliff, managed to sit up.
@@ -136,7 +136,7 @@ A scream, filled with all the agony of a man in torment, caught up on the echoes
 ===Chinese===
 那声兽嚎——他们在山谷里听过的！从林子某处传来。维伊掉转针枪，让准星对准那个方向。那里也许正有死亡在行猎，可他无能为力。
 
-一声惨叫，饱含受刑之人全部的苦痛，追着先前那声嚎的回音而起。维伊望见灌木一阵狂乱地摇动。一个小小的、远远的身影手脚并用地爬进开阔地，随即瘫成一团暗影，伏在苔地上。
+一声惨叫，饱含受刑之人全部的苦痛，追着先前那声嚎的回音而起。维伊望见灌木一阵狂乱地摇动。一个小小的、远远的身影手脚并用地爬进开阔地，随即瘫成一团暗影，伏在苔地上。又是一声兽嚎，夹着一阵喊叫！
 
 ===Original===
 Vye watched a second man back out of the trees, still facing whatever pursued him. He caught the glint of sun on what must be a ray tube. Leaves crisped into a black hole, curls of smoke arose along the path of that blast.
@@ -150,7 +150,7 @@ Back two strides, three. Then he turned, made a quick dash, again facing around 
 
 那人继续倒退，经过同伴那具不动弹的身体，不时回头瞄一眼身后的坡——他正沿着那道坡，缓慢却扎实地往上挪。他不再朝灌木放枪了，可一小蓬火的噼啪声，还在给那道光束豁出的豁口描着边。
 
-又退两步，三步。然后他转身，疾冲一阵，在空地里抢出几码后，又回身面对后方。
+又退两步，三步。然后他转身，疾冲一阵，在空地里抢出几码后，又回身面对后方。维伊此刻看清了：那是瓦斯。
 
 ===Original===
 Another dash and an about face. But this time to confront the enemy. There were three of them, as monstrous as those Vye and Hume had fought in the same place. And one of them was wounded, swinging a charred forepaw before it, and giving voice to a wild frenzy of roars.
@@ -171,8 +171,6 @@ Wass hit the invisible barrier full force, was hurled back, to lie gasping on th
 维伊把针枪架在膝上稳住，开火。他看见毒镖扎进那兽的上臂，颤了颤；它停下来去拔那枚淬着剧毒的细金属，拔出来，一把攥拧成死结。维伊不停射击，从不敢说打准了，只看见那些细镖一枚枚扎实——扎进粗腿，扎进扑伸的前肢，扎进宽大下垂的肚腹。随后，在那人径直奔向豁口的背影后面，坡上躺下了三具蓝色的身影。
 
 瓦斯结结实实撞上那道看不见的屏障，被弹了回来，仰倒在草地上喘，却已经撑起身子，再朝那道他明明看见、无法相信已经封死的门爬去。维伊闭上了眼。他现在累极了——又累又困——也许止疼药正带来第二重解脱。可他还听得见，就在不远处，那人捶打着那道看不见的帷幔，起初是又怒又怕，后来只剩怕，最后那怕成了一声孤零零的哭嚎，一声连着一声，直到连那最后一记对屏障的软弱捶打也停了。
-
----
 
 ===Original===
 “We have here the tape report of Ras Hume, Out-Hunter of the Guild.”
@@ -274,7 +272,7 @@ But Vye began to guess. Life in the Starfall, or as port-drift, either sharpened
 ===Chinese===
 可维伊已经猜出几分了。星陨酒馆里的日子，或者港口流浪的日子，要么把人磨得锋利，要么把人磨得麻木。维伊的脑子，走的是磨快那一路。「一个局？」
 
-「一个局。」休姆认了。随即他略带防备地看了巡逻队军官一眼。「不妨把底全交了吧——这事起初可不算站在法律正确的一边。我有我的缘由想给科根家的遗产捣乱，只是图的不是那笔信用币。」他动了动那只塑肉手。「我找到《拉戈漂流号》那艘救生艇、看出其中的可能性时，做了一场小小的白日梦——盘出了这套方案。可我是公会的人，而且碰巧，我想继续是。所以我向一位元老报备，把全部原委讲给了他——为什么我没把在朱马拉的发现在档案里录带备案。
+「一个局。」休姆认了。随即他略带防备地看了巡逻队军官一眼。「不妨把底全交了吧——这事起初可不算站在法律正确的一边。我有我的缘由想给科根家的遗产捣乱，只是图的不是那笔信用币。」他动了动那只塑肉手。「我找到《拉戈漂流号》那艘救生艇、看出其中的可能性时，做了一场小小的白日梦——盘出了这套方案。可我是公会的人，而且碰巧，我想继续是。所以我向一位元老报备，把全部原委讲给了他——为什么我没把在朱马拉的发现录带归档。
 
 ===Original===
 “When he passed along the news of the L-B to the Patrol, he also suggested that there might be room for fraud along the way I had thought it out. That started a chain reaction. It happened that the Patrol wanted Wass. But he was too big and slick to be caught in a case which couldn’t be broken in court. They thought that here was just the bait he might snap at, and I was the one to offer it to him. He could check on me, learn that I had excellent reason to do what I said I was doing. So I went to him with my story and he liked it. We made the plan work just as I had outlined it. And he planted Rovald on me as a check. But I didn’t know Yactisi was a plant, also.”

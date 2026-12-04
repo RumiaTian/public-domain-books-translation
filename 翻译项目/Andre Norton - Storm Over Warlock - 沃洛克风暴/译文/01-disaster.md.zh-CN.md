@@ -106,7 +106,7 @@ Shann hesitated. He was driven by the urge to put as much distance between him a
 A patch of dust, sheltered by a tooth-shaped projection of rock, gave the Terran his first proof that Taggi and his mate had preceded him, for printed firmly there was the familiar paw mark of a wolverine. Shann began to hope that both animals had taken to cover in the wilderness ahead.
 
 ===Chinese===
-沙恩犹豫了。一股冲动催着他尽量远离正在降落的斯罗格飞船。可是惹起好事的克拉克鸟的注意，无异于自找麻烦。也许最好还是沿着崖顶继续走，而不是冒险下到谷中藏身——飞行器正在那道山谷上空巡逻。
+沙恩犹豫了。一股冲动催着他尽量远离正在降落的斯罗格飞船。可是惹起好事的克拉克鸟的注意，无异于自找麻烦。也许最好还是沿着崖顶继续走，而不是冒险下到谷中藏身——克拉克鸟正在那道山谷里巡逻。
 
 一处被牙齿状岩突遮蔽的沙地上，让沙恩第一次拿到了证据：塔吉和它的伴侣走在他前头。那儿清晰地印着一枚熟悉的狼獾爪印。沙恩开始期望，两只动物都已在前方的荒野里找到了藏身之处。
 

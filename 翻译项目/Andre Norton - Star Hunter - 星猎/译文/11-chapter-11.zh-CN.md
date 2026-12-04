@@ -32,7 +32,7 @@ Then those gray eyes opened, focused on Vye.
 
 维伊不慌不忙举起右手，五指攥成拳，又不慌不忙一拳打实，端端正正落在那毫无防备的下巴尖上。休姆一软，若不是维伊双手及时插进他腋下，人就要顺着岩面滑下去。
 
-他再没有剩不下背着这么个分量站起来的力气，只好爬，拖着猎人一动不动的身躯。这一次，正如他所指望，豁口没有半点阻拦。昏迷中的休姆，过了屏障。维伊把他在地上尽量摊放平整，拿一部分水泼在他脸上，直到他呻吟出声、含含糊糊、有气无力地抬手摸头。
+他已不剩背着这么个分量站起来的力气，只好爬，拖着猎人一动不动的身躯。这一次，正如他所指望，豁口没有半点阻拦。昏迷中的休姆，过了屏障。维伊把他在地上尽量摊放平整，拿一部分水泼在他脸上，直到他呻吟出声、含含糊糊、有气无力地抬手摸头。
 
 随后那双灰眼睛睁开，对准了维伊。
 
@@ -56,7 +56,7 @@ Then those gray eyes opened, focused on Vye.
 
 「我把你打晕了，就这么简单。」维伊答。
 
-「把我打晕了？我昏迷着倒过去了！」休姆的嗓音稳了，也亮了。「让我试试！」他侧身一滚，手臂甩出，这一回，手没碰上墙。对他来说，屏障也撤了。
+「把我打晕了？我昏迷着就过去了！」休姆的嗓音稳了，也亮了。「让我试试！」他侧身一滚，手臂甩出，这一回，手没碰上墙。对他来说，屏障也撤了。
 
 ===Original===
 “Once through, you are free,” he added wonderingly. “Maybe they never foresaw any escapes.” He struggled up, sitting with his hands hanging loosely between his knees.
@@ -160,7 +160,7 @@ Vye shook his head. “I didn’t feel that way. Just thickheaded﻿—as if I w
 
 「这么说，它整个拿住了我，对你却没做绝。为什么？又给我们的问题清单添一条。」
 
-「也许——也许瓦斯的技术师动过手脚，所以我没法被『掏脑子』，按你的说法。」维伊献上一解。
+「也许——也许瓦斯的技师动过手脚，所以我没法被『掏脑子』，按你的说法。」维伊献上一解。
 
 ===Original===
 Hume nodded. “Could be﻿—would well be. Come on.” He pressed the pace now.

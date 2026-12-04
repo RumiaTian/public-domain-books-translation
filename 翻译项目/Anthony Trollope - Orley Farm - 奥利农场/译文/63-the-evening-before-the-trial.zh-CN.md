@@ -61,7 +61,7 @@ She was now left alone, and according to her daily custom would remain there til
 
 可他终究让步了；克利夫宅里人人都知道：审判时奥姆夫人要守在梅森夫人身旁。在宅子里众人看来，这毫无可怪。他们只知有旧日的交谊。她有罪无罪，在他们还是悬案。旁人既起了疑，他们也起了疑；可那时没人敢想佩里格林爵士或奥姆夫人也会有疑。他们笃定她清白——这是全汉姆沃斯同四乡的公论。
 
-“他的话从不算数的，你知道么？”奥姆夫人说过；随后吻了梅森夫人，走了。自那天秘密在佩里格林爵士书房里说破之后，她不曾一次离开不吻她，不曾一次相见不紧紧握她的手。这份情谊于梅森夫人价值多大，无从描摹；几乎可以说，是它保住了她的命。她自己不大说起，道谢的话寥寥；可人家为她做的一切值多少，她无一刻不识得。她同奥姆夫人往来反而更放开了——说话更敞亮了——更以平等之礼待她的朋友了，只因两人之间再无隐瞒。从前梅森夫人常觉得、也偶尔说过：她不配同奥姆夫人平等来往；如今全无这一套——如今两人一连钟点对坐，说话、论理、过日子，彼此像是对等的人。可是，若能用什么大功劳显出这份爱，为奥姆夫人，梅森夫人没有不肯做的事。
+“他说话从来算数，你知道的。”奥姆夫人说过；随后吻了梅森夫人，走了。自那天秘密在佩里格林爵士书房里说破之后，她不曾一次离开不吻她，不曾一次相见不紧紧握她的手。这份情谊于梅森夫人价值多大，无从描摹；几乎可以说，是它保住了她的命。她自己不大说起，道谢的话寥寥；可人家为她做的一切值多少，她无一刻不识得。她同奥姆夫人往来反而更放开了——说话更敞亮了——更以平等之礼待她的朋友了，只因两人之间再无隐瞒。从前梅森夫人常觉得、也偶尔说过：她不配同奥姆夫人平等来往；如今全无这一套——如今两人一连钟点对坐，说话、论理、过日子，彼此像是对等的人。可是，若能用什么大功劳显出这份爱，为奥姆夫人，梅森夫人没有不肯做的事。
 
 此刻她独自留下；照她每日的惯例，她要这样待到仆人来报：卢修斯先生在饭厅等她。
 
@@ -76,8 +76,6 @@ It would be wrong to say that she was in any degree a hypocrite. A man is no mor
 
 若说她有半分虚伪，那是冤枉她。一个人独处时的举止步态同待人接物时不同，并不比他早晨穿晨衣、晚上换黑外衣更多虚饰。梅森夫人在这场人生大关节上，待奥姆夫人事事求真；可奥姆夫人终究不曾读透她的为人。此刻她坐着，想着明天要临到她头上的——想着多克拉斯那人的歹毒给她招来的一切——她拿定主意：仍旧昂起头，挣扎下去。她已被迫认清：他，她的儿子，那个她为之赔上灵魂、断送了此生全部指望的人——必须知道母亲的罪与耻。那就让他知道；趁他的痛楚同羞耻还烧得正热，由他离开她。倘若审判过后她还是自由之身，她立刻自己走开，再让他知道。可到底还是好——为他好——母亲不被法律判罪。这挣扎于她仍值得。
 
-这世界于她太硬，处处把她硌到骨髓里，不给她指望，渴极了也不递她一滴凉水。可他还有前程；那前程也许未必被母亲之罪的公论涂脏。她仍要同仇家斗——仍要在那法庭上、在那时要盯着她看的世人面前，摆出一副罪不曾落下半只狰狞毁容之手的面容。
-
 ===Original===
 
 The world was very hard to her, bruising her to the very soul at every turn, allowing her no hope, offering to her no drop of cool water in her thirst. But still for him there was some future career; and that career perhaps need not be blotted by the public notice of his mother’s guilt. She would still fight against her foes﻿—still show to that court, and to the world that would then gaze at her, a front on which guilt should not seem to have laid its hideous, defacing hand.
@@ -85,6 +83,8 @@ There was much that was wonderful about this woman. While she was with those who
 Yes; she would still bear up, as she had borne up at that other trial. She would dress herself with care, and go down into the court with a smooth brow. Men, as they looked at her, should not at once say, “Behold the face of a guilty woman!” There was still a chance in the battle, though the odds were so tremendously against her. It might be that there was but little to which she could look forward, even though the verdict of the jury should be in her favour; but all that she regarded as removed from her by a great interval. She had promised that Lucius should know all after the trial﻿—that he should know all, so that the property might be restored to its rightful owner; and she was fully resolved that this promise should be kept.
 
 ===Chinese===
+
+这世界于她太硬，处处把她硌到骨髓里，不给她指望，渴极了也不递她一滴凉水。可他还有前程；那前程也许未必被母亲之罪的公论涂脏。她仍要同仇家斗——仍要在那法庭上、在那时要盯着她看的世人面前，摆出一副罪不曾落下半只狰狞毁容之手的面容。
 
 这女人身上多有可惊之处。同待她好的人在一处，她能那样温柔、那样女人；独自一人时，又能那样冷硬！还可以说，她可怜自己可怜得极少。她虽认清了自己苦有多深，却不去抱怨。便在最内心的念想里，她的哀叹也只这一句：他，她的儿子，竟要为她的罪受这样深的苦！有时她也对那另一位母亲——奥姆夫人——吐半句哀音，怨他不肯对她软；可连那也不是真怨他。她心底的底知道，自己无权指望那份软。她知道眼下这样倒好。他若从早到晚守着她、对她说温存话，她还能瞒得住他么？病中不许我们喝那口凉快的饮料，我们难免心痒；可头脑清醒的人，谁肯甘愿咽下要命的东西？她就是这样看她的儿子，看他的爱于她可能是什么。
 
@@ -126,7 +126,7 @@ What could she say to him?
 
 “可爱还是一样爱的。”她说。
 
- “可爱该生出亲密的往来，患难时更该生出贴心的信任。你我之间没有过这个。”
+“可爱该生出亲密的往来，患难时更该生出贴心的信任。你我之间没有过这个。”
 
 她能对他说什么呢？
 
@@ -175,7 +175,7 @@ Then again there came a black frown upon his brow﻿—a frown such as there had
 
 “卢修斯！”她双手举起，求他开恩——虽然无法向他说明他的话有多狠多重。
 
-“且等一等，母亲。在我，查芬布拉斯那号人同他的同伙，可憎。我不信、也不肯信你用得着他们——”
+“且等一等，母亲。在我，沙凡布拉斯那号人同他的同伙，可憎。我不信、也不肯信你用得着他们——”
 
 “可是卢修斯，弗尼瓦尔先生——”
 
@@ -244,7 +244,9 @@ After that Lucius left his mother, and took himself out into the dark night, wal
 
 “等这一切过去，母亲，我们就走，”他说。“你若愿意住到别处，我就把产业卖了。经过了这一切，兴许这样倒好。我们先出国住一阵。”
 
-这话她只能握他的手作答。啊，他若已经知道——她若容奥姆夫人替她做了那件好事，此刻于她该多好！卖产业！唉！这话在她耳中，声音多可怕——分量多重？“是，就这样吧，”她说，把他末了的提议轻轻搁开。“明天我们一同去。亚拉姆先生说他坐我旁边；你我夹在中间，他总不便说什么的。”亚拉姆先生的名字在卢修斯·梅森听来可憎；贴近他坐着更可憎。可如今这安排已成必需，他觉得无从反对。亚拉姆先生连同他那全部的巧辩既已请定，这场审判就只好照亚拉姆的兵法打完。
+这话她只能握他的手作答。啊，他若已经知道——她若容奥姆夫人替她做了那件好事，此刻于她该多好！卖产业！唉！这话在她耳中，声音多可怕——分量多重？
+
+“是，就这样吧，”她说，把他末了的提议轻轻搁开。“明天我们一同去。亚拉姆先生说他坐我旁边；你我夹在中间，他总不便说什么的。”亚拉姆先生的名字在卢修斯·梅森听来可憎；贴近他坐着更可憎。可如今这安排已成必需，他觉得无从反对。亚拉姆先生连同他那全部的巧辩既已请定，这场审判就只好照亚拉姆的兵法打完。
 
 此后卢修斯辞了母亲，独自走进黑夜里，在自家宅子同外门之间的路上来回踱着，想弄明白母亲何以那样灰心。审判的结果，他想，她必然是怕的；可他自己怎么也怕不起来。
 

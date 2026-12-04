@@ -23,15 +23,15 @@ Mr. Sylvester frowned, then sighed, but in a few minutes Paula observed him appr
 "The fates have surely forgotten their usual role of unpropitiousness. I did not dare hope to meet you here tonight, Miss Fairchild. Was the ride all that your fancy painted?"
 
 ===Chinese===
-「跟斯泰弗森小姐（Miss Stuyvesant）说话的是谁？」西尔维斯特先生（Mr. Sylvester）问道。趁盛大聚会中偶有的那种片刻沉寂，他走到妻子身边。
+「跟斯泰弗森特小姐（Miss Stuyvesant）说话的是谁？」西尔维斯特先生（Mr. Sylvester）问道。趁盛大聚会中偶有的那种片刻沉寂，他走到妻子身边。
 
-西尔维斯特夫人顺着他目光的方向望去，随即答道：「哦，那是恩赛恩先生（Mr. Ensign），今季最出色的*良配*（partis）之一。他显然懂得该往何处献殷勤。」
+西尔维斯特夫人顺着他目光的方向望去，随即答道：「哦，那是恩赛先生（Mr. Ensign），今季最出色的*良配*（partis）之一。他显然懂得该往何处献殷勤。」
 
 「我问起来，是因为他刚刚请我给他一个面子，正式引荐他与宝拉（Paula）认识。」
 
 「当真！那就务必成全他吧；这对她可是门极好的亲事。且不说他的家产，他可是*上流社会*（haut ton）中人，他那两撇红胡子搁在宝拉的黑发旁边，也不会显得难看。」
 
-西尔维斯特先生皱了皱眉，又叹了口气，但几分钟后宝拉便看见他带着恩赛恩先生走了过来。她原本苍白的双颊顿时飞起一阵红晕，可那位年轻绅士似乎并不以此为忤，及至他所求的正式引荐礼毕，他便以自己那种明亮清越的嗓音开口道：
+西尔维斯特先生皱了皱眉，又叹了口气，但几分钟后宝拉便看见他带着恩赛先生走了过来。她原本苍白的双颊顿时飞起一阵红晕，可那位年轻绅士似乎并不以此为忤，及至他所求的正式引荐礼毕，他便以自己那种明亮清越的嗓音开口道：
 
 「命神们定是把平日那副作梗的脾性抛到脑后了。今夜能在此处见到您，我原是不敢奢望的，费尔柴尔德小姐（Miss Fairchild）。那一程骑行，可如您想象中那般美好？」
 
@@ -55,7 +55,7 @@ He gave her a short quick look grave enough in its way, but responded with his u
 
 「一场意外！身边又没有护花的人！要是我早知道就好了！竟有那么严重吗？」见她神色凝重，他即刻追问道。
 
-「去问斯泰弗森小姐吧，」她说，「今夜我再也说不了那件事了。况且这音乐把人的心思都带走了。它像一阵欢快的风，不管蓟花绒愿不愿意，都把它卷了去。」
+「去问斯泰弗森特小姐吧，」她说，「今夜我再也说不了那件事了。况且这音乐把人的心思都带走了。它像一阵欢快的风，不管蓟花绒愿不愿意，都把它卷了去。」
 
 他投来一道短促而锐利的目光，目光本身也颇为凝重，嘴上却以他惯常那优雅的风趣答道：「蓟花绒可是个太刁钻的小精怪，没那么容易就被哄走。若让我就此事发表意见，我倒要说它那疯劲儿里头自有它的章法。倘若您果真如我据您这话所猜、是在乡间长大的，那您想必知道，那个白色的飘浮小球并不像它装出来的那般无害。它是个爱管闲事的小人物，就是这么回事，而且就像我所认识的某些乡下长舌妇一样，纯粹出于恶作剧的嗜好四处出击，非要把自己浑身的刺扎进邻家的田地里。」
 
@@ -97,7 +97,7 @@ And here both being young and without a care in the world, they laughed again. A
 
 「那是只夜鹰。」
 
-「可我的名字是克拉伦斯（Clarence）？」*
+「可我的名字是克拉伦斯（Clarence）？」
 
 两人都还年轻，又无忧无虑，于是又笑了起来。那间挤满人、香气氤氲的厅堂，仿佛一阵山间的气息拂过，顿时清爽了几分。
 
@@ -193,7 +193,7 @@ The other, a rich man, connected heavily with the mining business in Colorado, s
 
 「他们便四散零落了——嗯？」他那肥胖的朋友答道，笑意又添了几分，那笑意却并不全然令人愉快。「这么说西尔维斯特是离开华尔街了？」
 
-「他在就任麦迪逊银行（Madison Bank）总裁之前两周，了结了最后一桩事业。斯泰弗森对投机深恶痛绝，嗯——你知道，这看上去体面些；麦迪逊银行是家老字号，而西尔维斯特是有野心的人。在那里头，资金是不会有乱来的*处置*的。」
+「他在就任麦迪逊银行（Madison Bank）总裁之前两周，了结了最后一桩事业。斯泰弗森特对投机深恶痛绝，嗯——你知道，这看上去体面些；麦迪逊银行是家老字号，而西尔维斯特是有野心的人。在那里头，资金是不会有乱来的*处置*的。」
 
 「不会！」那一句*不会*里有什么，竟叫对方抬起了头？「我本人与西尔维斯特并不相识。他家眷多吗？」
 
@@ -305,7 +305,7 @@ And having made his joke, he yielded to the other's apparent restlessness, and t
 
 「要叫我去做糊住裂缝的腻子活儿、想瞒过您，我可不敢接。」
 
-「哼！那好，您记着。从今日起不出两个月，您便会看见西尔维斯特先生把宅子租出去，以养身为名南下；要么那边那位美人便会嫁给您所说的浪子中的一个，那人给这位*不再涉足任何冒险营生*的先生所借的钱，可不止一两万之数。」
+「哼！那好，您记着。从今日起不出两个月，您便会看见西尔维斯特先生把宅子租出去，以养身为名南下；要么那边那位美人便会嫁给您所说的浪子中的一个，那人给这位*不再涉足任何冒险营生*的先生所借的钱，可不止一二十万美元。」
 
 「哈，您是知道些什么。」
 
@@ -325,7 +325,7 @@ Rising with a decision that gave a very attractive color to her cheeks, she hast
 But in another instant her eyes had again sought the countenance that had so moved her, and finding it bent upon her own, faltered a little and unconsciously allowed the lilies she was carrying to drop from her hand. Before she realized her loss, the face before her had vanished, and with it something of her hesitation and alarm.
 
 ===Chinese===
-他们不曾留意到近处坐着的一位苍白、娴静的小个子女士，正心不在焉地对身旁一个淡色连鬓胡子青年的话频频点着她那秀气的脑袋；也未察觉她待两人离去时蓦然起身时那副情急之态，以及她怎样借口临时差遣，把喋喋不休的同伴打发开去。她不过是寻常舞客中的一员，一个衣饰素净的漂亮姑娘，可她的姓氏是斯泰弗森。
+他们不曾留意到近处坐着的一位苍白、娴静的小个子女士，正心不在焉地对身旁一个淡色连鬓胡子青年的话频频点着她那秀气的脑袋；也未察觉她待两人离去时蓦然起身时那副情急之态，以及她怎样借口临时差遣，把喋喋不休的同伴打发开去。她不过是寻常舞客中的一员，一个衣饰素净的漂亮姑娘，可她的姓氏是斯泰弗森特。
 
 她以一种决断之态站起身来，那决断给她双颊添了一种分外动人的红晕，匆匆四下一顾。三位年轻绅士朝她走来，她却毫无鼓励之意；她的眼已在不几步外捕捉到西尔维斯特先生那高挑的身影，她要与之说话的正是他。可她刚一抬脚朝他那边走，目光便撞上了另一张脸，于是便如一缕细流汇入奔涌的急湍，她的决心似乎刹那间消融，只剩下她为新一阵生动逼真的情绪所震颤，不由自主地四下张望，想寻一个藏身之处。
 
@@ -349,13 +349,13 @@ She shook her head with a confused movement, and led him up before a stand of fl
 ===Chinese===
 她匆匆走上前，挨近西尔维斯特先生。「能借您的臂膀给我片刻吗？」她问，她惯常那副恳求之态，因方才那一刹那的遭遇而更显有力。
 
-「斯泰弗森小姐！很高兴见到您。」
+「斯泰弗森特小姐！很高兴见到您。」
 
 她心想，他的脸从没有这般明朗过，他的微笑从没有这般令她愉悦过。
 
 「同一个小姑娘稍谈片刻，不会太妨碍您吧？」她问道，斜眼瞥了瞥她走来时便退到一旁的那群绅士。
 
-「晚间的招待会上能不必听人 quotations 银行股票的行情，您把这称作妨碍？」
+「晚间的招待会上能不必听人 银行股票的行情报价，您把这称作妨碍？」
 
 她神色慌乱地摇了摇头，把他领到一盆盆盛放的奇花异草跟前。
 
@@ -407,7 +407,7 @@ He understood the implied promise in this remark and gave the hand on his arm a 
 
 他像被触及痛处似的瑟缩了一下，却还是躬了躬身，以一丝平日微笑的影子回应她目光中那恳切的请求，随即转过身，朝那两人消失的那扇门望去，做了一个仿佛要追上去的动作。但他旋即记起自己，把她送回座位上，边走边说道：
 
-「您真是太好了，斯泰弗森小姐；请不要把这件事告诉宝拉。」
+「您真是太好了，斯泰弗森特小姐；请不要把这件事告诉宝拉。」
 
 她躬了躬身，一抹飞逝的微笑掠过她那张仰起的小脸。「我算不上多嘴多舌的人，西尔维斯特先生，否则我便禁不住要把这消息带给父亲，而不是带给您了。」
 
@@ -428,7 +428,7 @@ But when they were alone, the gentleman having departed on some of the innumerab
 "With perhaps a dash of red in some cases," murmured a voice over their shoulders.
 
 ===Chinese===
-转眼之间，宝拉挽着一位黑色连鬓胡须的绅士走了过来，那人浑身上下尽是衬衫前襟和眼镜。「哦，西塞利（Cicely），」她叫道（她如今管斯泰弗森小姐叫西塞利了），「今晚岂不是个令人愉悦的夜晚？」
+转眼之间，宝拉挽着一位黑色连鬓胡须的绅士走了过来，那人浑身上下尽是衬衫前襟和眼镜。「哦，西塞莉（Cicely），」她叫道（她如今管斯泰弗森特小姐叫西塞莉了），「今晚岂不是个令人愉悦的夜晚？」
 
 「您竟这般快活吗？」那位方才还有些激动的小个子女士问道，朝她朋友那陪伴者的脸瞥了一眼。
 
@@ -436,9 +436,9 @@ But when they were alone, the gentleman having departed on some of the innumerab
 
 可等到两人独处，那位绅士已被支去办那无数件差使——女士们似乎格外乐于在舞会或招待会上用这种差使折磨陪伴她们的骑士——她便以一番话为方才那一瞥赎了罪：
 
-「在这种招待会上落到人头上的寻常舞伴，并不全如想象所描绘的那般好。」说着，她发觉自己重复了恩赛恩先生的一句话，不由涨红了脸，尽管身旁除西塞利之外并无他人。
+「在这种招待会上落到人头上的寻常舞伴，并不全如想象所描绘的那般好。」说着，她发觉自己重复了恩赛先生的一句话，不由涨红了脸，尽管身旁除西塞莉之外并无他人。
 
-「想象的画笔只需蘸两种颜色，便可把这一干人等呈现在我们眼前，」西塞利笑着答道，「一抹黑给外套，一涂白给衬衫前襟。如此而已（Voila tout）。」
+「想象的画笔只需蘸两种颜色，便可把这一干人等呈现在我们眼前，」西塞莉笑着答道，「一抹黑给外套，一涂白给衬衫前襟。如此而已（Voila tout）。」
 
 「有些情形下，或许还得加上一笔红。」一个声音从她们肩头低语道。
 
@@ -460,21 +460,21 @@ The manner in which he imitated the usual languid drawl of certain of the young 
 Mr. Ensign gave her a quick look, and while he laughed at the paradox, straightened himself like one who could be a man if the occasion called. She saw the action and blushed.
 
 ===Chinese===
-两人都红着脸急忙转过身去。「啊，恩赛恩先生，」西塞利以毫不窘迫的欢快之态说道，「我们把红色留给例外之人。我们并不打算把我们公认的朋友也算进这未免一概而论的断言里。」
+两人都红着脸急忙转过身去。「啊，恩赛先生，」西塞莉以毫不窘迫的欢快之态说道，「我们把红色留给例外之人。我们并不打算把我们公认的朋友也算进这未免一概而论的断言里。」
 
-「啊，我明白了，那道黑痕和那涂白，所象征的乃是：『呃——斯泰弗森小姐——今儿晚上真热呀！来点冰激凌吧，务必。*我*跳完舞总要来一份冰激凌；您知道，提神得很呢。』」
+「啊，我明白了，那道黑痕和那涂白，所象征的乃是：『呃——斯泰弗森特小姐——今儿晚上真热呀！来点冰激凌吧，务必。*我*跳完舞总要来一份冰激凌；您知道，提神得很呢。』」
 
 他模仿前文所说的某些年轻浪子惯常那种有气无力的拖腔，那模样叫人无法招架。宝拉在一阵欢悦之中忘却了自己的窘态。
 
-「您真是得天独厚，一身兼具扮演两种角色的才能，」西塞利以一种少有的放纵叫道。「嗯，这倒方便，没有什么比能屈能伸更妙的了。」
+「您真是得天独厚，一身兼具扮演两种角色的才能，」西塞莉以一种少有的放纵叫道。「嗯，这倒方便，没有什么比能屈能伸更妙的了。」
 
-「除非是怀抱希望。」恩赛恩先生低声耳语，声音低得只有宝拉听得见。
+「除非是怀抱希望。」恩赛先生低声耳语，声音低得只有宝拉听得见。
 
-「可我警告您，」西塞利接着说，发出一声甜美柔和的笑，那笑声仿佛把她的心远远地送入了过往的人流之中，「我们对本季的模范纨绔毫无好感。一盘牛奶算得上一顿很好的晚餐，可搁在正餐桌上未免显得太素了。」
+「可我警告您，」西塞莉接着说，发出一声甜美柔和的笑，那笑声仿佛把她的心远远地送入了过往的人流之中，「我们对本季的模范纨绔毫无好感。一盘牛奶算得上一顿很好的晚餐，可搁在正餐桌上未免显得太素了。」
 
 「是啊，」宝拉说，打量着在他们面前鱼贯而过的各色年轻男子，有的苍白，有的黝黑，有的俊美，有的平庸，但个个面带微笑，即便谈不上风度翩翩，至少衣冠楚楚，「有些男人本还勉强受得住，要不是他们是*男人*的话。」
 
-恩赛恩先生飞快地瞟了她一眼，一边因这悖论发笑，一边挺直了身板，活像那种只要场合需要便作得一个男子汉的人。她看见了这举动，脸又红了。
+恩赛先生飞快地瞟了她一眼，一边因这悖论发笑，一边挺直了身板，活像那种只要场合需要便作得一个男子汉的人。她看见了这举动，脸又红了。
 
 ===Original===
 But their conversation was soon interrupted. Mr. Sylvester was seen returning from the supper-room, looking decidedly anxious, and while Paula was ignorant of what had transpired to annoy him, her ready spirit caught the alarm, and she was about to rush up to him and address him, when one of the waiters approached, and murmuring a few words she did not hear, handed him a card upon which she descried nothing but a simple circle. Instantly a change crossed his already agitated countenance, and advancing to the ladies with a word or two that while seemingly cheerful, struck Paula as somewhat forced, excused himself with the information that a business friend had been so inconsiderate as to importune him for an interview in the hall. And with just a nod towards Mr. Ensign, who had drawn back at his advance, left them and disappeared in the crowd about the door.
@@ -490,17 +490,17 @@ But their conversation was soon interrupted. Mr. Sylvester was seen returning fr
 "Your papa is sometimes hard, is he not, Cicely?"
 
 ===Chinese===
-但她们的谈话很快便被打断了。只见西尔维斯特先生从晚餐厅那边走回来，神色之间分明带着焦急，宝拉虽不知是何事惹恼了他，她那敏感的天性却已先一步警觉起来，正要冲上前去与他搭话，一名侍者却走上前来，低声说了几句她没听清的话，递给他一张卡片，那卡片上她只隐约辨出一个简单的圆圈。顷刻之间，他那张本已激动的脸上掠过一层变化，他向两位女士走来，说了几句看似欢快、却让宝拉觉得颇为勉强的话，随后告罪一声，说是有位生意上的朋友竟如此不知趣，非要在前厅里求见他。他只朝退后一步的恩赛恩先生略一点头，便撇下她们，消失在门口那群人之中。
+但她们的谈话很快便被打断了。只见西尔维斯特先生从晚餐厅那边走回来，神色之间分明带着焦急，宝拉虽不知是何事惹恼了他，她那敏感的天性却已先一步警觉起来，正要冲上前去与他搭话，一名侍者却走上前来，低声说了几句她没听清的话，递给他一张卡片，那卡片上她只隐约辨出一个简单的圆圈。顷刻之间，他那张本已激动的脸上掠过一层变化，他向两位女士走来，说了几句看似欢快、却让宝拉觉得颇为勉强的话，随后告罪一声，说是有位生意上的朋友竟如此不知趣，非要在前厅里求见他。他只朝退后一步的恩赛先生略一点头，便撇下她们，消失在门口那群人之中。
 
-「我不喜欢在寻欢作乐之时，被生意上的朋友这样打断，」宝拉叫道，焦虑的目光追随着他。「您可注意到他像是受了很大的惊动，西塞利？半个钟头前，他还一幅悠然自得的样子呢。」
+「我不喜欢在寻欢作乐之时，被生意上的朋友这样打断，」宝拉叫道，焦虑的目光追随着他。「您可注意到他像是受了很大的惊动，西塞莉？半个钟头前，他还一副悠然自得的样子呢。」
 
-「生意上的事我们无从理解，宝拉，」她的朋友闪闪烁烁地答道。「那东西有点像神经痛的发作，在人最料不到的时候把他攫住。您把我们那场意外告诉恩赛恩先生了吗？」
+「生意上的事我们无从理解，宝拉，」她的朋友闪闪烁烁地答道。「那东西有点像神经痛的发作，在人最料不到的时候把他攫住。您把我们那场意外告诉恩赛先生了吗？」
 
-「没有，可我禀告了西尔维斯特先生，他对我说了一番多么善良、多么真挚的话呀，西塞利。我永远也忘不了。」
+「没有，可我禀告了西尔维斯特先生，他对我说了一番多么善良、多么真挚的话呀，西塞莉。我永远也忘不了。」
 
 「我也告诉了爸爸；可他只是皱了皱眉，发表了一通议论，说这是世风日下，说那些靠现代手段暴富起来的无赖之徒，有那么多都被推到了顶层。」
 
-「您的爸爸有时未免太严苛了，是吧，西塞利？」
+「您的爸爸有时未免太严苛了，是吧，西塞莉？」
 
 ===Original===
 With a flush Miss Stuyvesant allowed her eye to rest for a moment on the crowd shifting before her. "He was dug from a quarry of granite, Paula. He is both hard and substantial; capable of being hewn but not of being moulded. Of such stuff are formed monuments of enduring beauty and solidity. You must do papa justice."
@@ -518,9 +518,9 @@ Before she could again reply, Mr. Sylvester returned. His face was still pale, b
 "But I am not going home at present," said he; and she ventured upon no further remonstrance.
 
 ===Chinese===
-斯泰弗森小姐脸上泛起一阵红晕，让目光在面前流动的人群上停留了片刻。「他可是从花岗岩的采石场里凿出来的，宝拉。他又坚硬又结实；只可雕凿，不可塑造。历久不衰、坚固美观的纪念碑，都是用这种材料做成的。您得当公道地评价爸爸。」
+斯泰弗森特小姐脸上泛起一阵红晕，让目光在面前流动的人群上停留了片刻。「他可是从花岗岩的采石场里凿出来的，宝拉。他又坚硬又结实；只可雕凿，不可塑造。历久不衰、坚固美观的纪念碑，都是用这种材料做成的。您应当公道地评价爸爸。」
 
-「我自是公道的，可我有时却有一种感觉，仿佛那根花岗岩的柱子会倒下来把我压碎似的，西塞利。」
+「我自是公道的，可我有时却有一种感觉，仿佛那根花岗岩的柱子会倒下来把我压碎似的，西塞莉。」
 
 「您，宝拉？」
 
@@ -546,17 +546,17 @@ Mrs. Sylvester was not easily wooed away from a circle in which she found hersel
 "By Jove! I didn't know the fellow was so handsome!" thought the former, and frowned he hardly knew why. Bertram was not handsome, but then Clarence Ensign was plain, which Bertram certainly was not.
 
 ===Chinese===
-可她的兴致到底是被蒙上了一层阴影；那张脸上受苦或焦虑的神情，是她所不堪承受的；不久她便向西塞利道了晚安，又挽着从未离她很远的恩赛恩先生的手臂，动身去寻她的表姐。
+可她的兴致到底是被蒙上了一层阴影；那张脸上受苦或焦虑的神情，是她所不堪承受的；不久她便向西塞莉道了晚安，又挽着从未离她很远的恩赛先生的手臂，动身去寻她的表姐。
 
 她看见她正立在一群艳羡的看客当中，对那群人而言，她的钻石——若不是她的微笑——无疑是令他们大感兴趣的对象。她正滔滔不绝地说着一篇她最长、最漫无边际的闲话，而宝拉心头怀着那一阵焦虑，眼前所见的是一幅志得意满的自满之态，叫她不禁垂下了眼帘。
 
-「西尔维斯特夫人与她的丈夫共享荣光。」她们走近时，恩赛恩先生说道。
+「西尔维斯特夫人与她的丈夫共享荣光。」她们走近时，恩赛先生说道。
 
 「却不共享那些磨难、那些痛楚、那些忧烦吧？」这是宝拉心里的暗语。
 
-西尔维斯特夫人（Mrs. Sylvester）是不易从这样一个她自觉大出风头的圈子里被劝走的，但终于她拗不过宝拉的苦求，答应让小西尔维斯特先生（Mr. Sylvester）护送她们回家。接下来便是去找伯特兰。恩赛恩先生主动承揽此事。他把宝拉留在她表姐身边——她表姐对这个突然多出来的同伴心里究竟是喜是恼，就不得而知了——自己去寻那位年轻人；那人作为曼德维尔先生（Mr. Mandeville），在时下时髦的男男女女之中并非无名之辈。这并非易事，他也不易寻见，但终归看见他正探身窗外，凝视着手中的一枝白百合。恩赛恩先生开门见山，将来意说明，伯特兰当即准备随他回到两位女士那里。
+西尔维斯特夫人（Mrs. Sylvester）是不易从这样一个她自觉大出风头的圈子里被劝走的，但终于她拗不过宝拉的苦求，答应让小西尔维斯特先生（Mr. Sylvester）护送她们回家。接下来便是去找伯特兰。恩赛先生主动承揽此事。他把宝拉留在她表姐身边——她表姐对这个突然多出来的同伴心里究竟是喜是恼，就不得而知了——自己去寻那位年轻人；那人作为曼德维尔先生（Mr. Mandeville），在时下时髦的男男女女之中并非无名之辈。这并非易事，他也不易寻见，但终归看见他正探身窗外，凝视着手中的一枝白百合。恩赛先生开门见山，将来意说明，伯特兰当即准备随他回到两位女士那里。
 
-「天哪！我竟不知这小子生得这般俊！」前者暗想，又几乎不知为何地皱起了眉。伯特兰算不上俊美，可克拉伦斯·恩赛恩却相貌平庸，而伯特兰却绝非如此。
+「天哪！我竟不知这小子生得这般俊！」前者暗想，又几乎不知为何地皱起了眉。伯特兰算不上俊美，可克拉伦斯·恩赛却相貌平庸，而伯特兰却绝非如此。
 
 ===Original===
 It was to Mr. Ensign's face however that Paula's eyes turned as the two came up, and he with the ready vivacity of his natural temperament observed it, and took courage.
@@ -566,7 +566,7 @@ It was to Mr. Ensign's face however that Paula's eyes turned as the two came up,
 And the soft look in her large dark eye as she responded, "It is always open to friends," filled up the measure of his cup of happiness; a cup which unlike hers, had not been darkened that day by the falling of earth's most dismal shadows.
 
 ===Chinese===
-然而两人走近之时，宝拉的目光却投向了恩赛恩先生的脸，他凭着天性中那种敏捷的活泼察觉到了，便壮起了胆。
+然而两人走近之时，宝拉的目光却投向了恩赛先生的脸，他凭着天性中那种敏捷的活泼察觉到了，便壮起了胆。
 
 「我不久便要量一量我所说的那扇窥窗了。」他说。
 

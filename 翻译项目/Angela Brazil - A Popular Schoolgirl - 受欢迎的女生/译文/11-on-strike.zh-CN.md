@@ -1,4 +1,4 @@
-## XI On Strike / 十一 罢课
+## XI On Strike / 第十一章 罢课
 
 ===Original===
 It was about this time that a general spirit of trouble and dissatisfaction seemed to creep into the school. How and where it started nobody knew, any more than one can trace the origin of influenza germs. There is no epidemic more catching than grumbling, however, and the complaint spread rapidly. It had the unfortunate effect of reacting upon itself. The fact that the girls were restive made the teachers more strict, and that in its turn produced fresh complaints. Miss Burd, careful for the cause of discipline, made a new rule that any form showing a record of a single cross for conduct would be debarred for a week from the use of the asphalt tennis-courts, a decidedly drastic measure, but one that in her opinion was necessary to meet the emergency.

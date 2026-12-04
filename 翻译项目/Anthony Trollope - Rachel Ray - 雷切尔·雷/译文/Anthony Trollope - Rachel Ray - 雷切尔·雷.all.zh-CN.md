@@ -191,7 +191,7 @@ Mrs. Ray and Rachel were left sitting at the open window, looking out upon the m
 
 “可是我不喜欢上那儿去，妈妈。我不喜欢那个帕克小姐。去了就断不能不留下来用茶，我又不喜欢在那里用茶。”接着是短短的一阵沉默。“你并不想叫我去——是不是，妈妈？家里这些活儿谁来干呢？再说，你总不高兴一个人孤零零用茶吧。”
 
-“是啊，那样我可一点儿也不喜欢。”雷太太说。可她几乎没有留意自己在说什么。她的心思早已飞走了，正忙着琢磨那位年轻人的事。她觉得有责任跟雷切尔说点什么，却又不知道该说什么。难道要她搬出帕克小姐的话来做凭据么？何况，眼下母女俩正当欢欢喜喜的时光，要她拿一句败兴的话来搅扰这份安乐，实在大大有违她的本性。这世间给她的好处，再没有赛过雷切尔独自陪着她、照料她、宽慰她的那些时辰了。那个邪恶而空虚的话题，固然一字不曾提起，可是雷太太心里明白，五点半钟，她的晚膳便会端上来，是一场小小的盛宴——倘若普赖姆太太留在家里，这场盛宴是决计摆不出来的。到五点钟，雷切尔便会悄悄溜开，去烤热腾腾的吐司，再穿过绿地，一溜小跑到农场主斯特特（Mr. Sturt）家的太太那儿讨一点稠奶油，于是便有一块面糊饼，于是便成了一场盛宴。置办这样的筵席，雷切尔是顶好的手脚：她懂得怎么哄那把茶壶，哄得它好性子大发、浓浓地出茶，种种小的舒适安逸上她又做得十分精巧；她还会绕着母亲转来转去，那副光景叫这位老太太看着说不出的受用，叫这位寡妇一时只觉得，患难的幽谷里也漏进了一线阳光。只要她一提帕克小姐和那位年轻人，今天下午这一切便全完了。是啊；岂止今天下午，往后的许许多多个下午，岂不也都要完了？倘若她和雷切尔中间生出猜嫌来，她这条命还值得个什么？
+“是啊，那样我可一点儿也不喜欢。”雷太太说。可她几乎没有留意自己在说什么。她的心思早已飞走了，正忙着琢磨那位年轻人的事。她觉得有责任跟雷切尔说点什么，却又不知道该说什么。难道要她搬出帕克小姐的话来做凭据么？何况，眼下母女俩正当欢欢喜喜的时光，要她拿一句败兴的话来搅扰这份安乐，实在大大有违她的本性。这世间给她的好处，再没有赛过雷切尔独自陪着她、照料她、宽慰她的那些时辰了。那个邪恶而空虚的话题，固然一字不曾提起，可是雷太太心里明白，五点半钟，她的晚膳便会端上来，是一场小小的盛宴——倘若普赖姆太太留在家里，这场盛宴是决计摆不出来的。到五点钟，雷切尔便会悄悄溜开，去烤热腾腾的吐司，再穿过绿地，一溜小跑到农场主斯特特（Farmer Sturt）家的太太那儿讨一点稠奶油，于是便有一块面糊饼，于是便成了一场盛宴。置办这样的筵席，雷切尔是顶好的手脚：她懂得怎么哄那把茶壶，哄得它好性子大发、浓浓地出茶，种种小的舒适安逸上她又做得十分精巧；她还会绕着母亲转来转去，那副光景叫这位老太太看着说不出的受用，叫这位寡妇一时只觉得，患难的幽谷里也漏进了一线阳光。只要她一提帕克小姐和那位年轻人，今天下午这一切便全完了。是啊；岂止今天下午，往后的许许多多个下午，岂不也都要完了？倘若她和雷切尔中间生出猜嫌来，她这条命还值得个什么？
 
 ===Original===
 But yet there was her duty! As she sat there looking out into the garden indistinct ideas of what were a mother’s duties to her child lay heavy on her mind—ideas which were very indistinct, but which were not on that account the less powerful in their operation. She knew that it behoved her to sacrifice everything to her child’s welfare, but she did not know what special sacrifice she was at this moment called upon to make. Would it be well that she should leave this matter altogether in the hands of Mrs. Prime, and thus, as it were, abdicate her own authority? Mrs. Prime would undertake such a task with much more skill and power of language than she could use. But then would this be fair to Rachel, and would Rachel obey her sister? Any explicit direction from herself—if only she could bring herself to give any—Rachel would, she thought, obey. In this way she resolved that she would break the ice and do her duty.
@@ -923,7 +923,7 @@ Mrs. Ray shuddered; and then some thought, some shadow perhaps of a remembrance,
 ===Chinese===
 “照你的意思，她跟他在那儿——孤零零两个人——也是身不由己？母亲，换了别人家的姑娘，你听说这种事，又会怎么看？”
 
-雷太太打了个寒噤；随后有个念头，也许不过是某段往事的一抹影子，从心头掠过，似乎真能替孩子的罪过开脱几分。“要是——”她说。“要是怎样？”普赖姆太太厉声问。可雷太太不敢把假设说下去。她不敢暗示说，罗恩先生也许正是个规规矩矩的年轻人，两个年轻人也许正在规规矩矩地互相生出情意。这样的规矩体面，她自己都不大信，她也知道，女儿准会把这种说法嗤笑到九霄云外。“要是怎样？”普赖姆太太又问，比先前更严厉了。“要是那几个姑娘没丢下她、自己上酿酒厂去了，兴许她当时也是身不由己，”雷太太说。
+雷太太打了个寒噤；随后有个念头，也许不过是某段往事的一抹影子，从心头掠过，似乎真能替孩子的罪过开脱几分。“要是——”她说。“要是怎样？”普赖姆太太厉声问。可雷太太不敢把假设说下去。她不敢暗示说，罗恩先生也许正是个规规矩矩的年轻人，两个年轻人也许正在规规矩矩地互相生出情意。这样的规矩体面，她自己都不大信，她也知道，女儿准会把这种说法嗤笑到九霄云外。“要是怎样？”普赖姆太太又问，比先前更严厉了。“要是那几个姑娘丢下她、自己上酿酒厂去了，兴许她当时也是身不由己，”雷太太说。
 
 “可她并非在同他散步。她连脸都没有朝回家的方向。两人一起站在树下，照我到家的时间推算，那以后他们必然还在一处待了将近半个钟头。而对方是个彻头彻尾的陌生人啊，母亲——一个她从来没跟我们提起过姓名的人，直到有人告诉她，帕克小姐（Miss Pucker）撞见了他们俩在一起！你总不至于以为，我要把她往坏里描补。她是您的孩子，也是我的妹妹；无论祸福，我们都是拴在一起的。”
 
@@ -2509,7 +2509,7 @@ That flitting had been a very dismal affair. An old man out of Baslehurst had co
 It was Dorcas-day at Miss Pucker’s, and as the work of the meeting began soon after Mrs. Prime had unpacked her boxes in the front bedroom and had made her little domestic arrangements with her friend, that first day passed by without much tedium. Mrs. Prime was used to Miss Pucker, and was not therefore grievously troubled by the ways and habits of that lady, much as they were unlike those to which she had been accustomed at Bragg’s End; but on the next morning, as she was sitting with her companion after breakfast, an idea did come into her head that Miss Pucker would not be a pleasant companion for life. She would talk incessantly of the wickednesses of the cottage, and ask repeated questions about Rachel and the young man. Mrs. Prime was undoubtedly very angry with her mother, and much shocked at her sister, but she did not relish the outspoken sympathy of her confidential friend. “He’ll never marry her, you know. He don’t think of such a thing,” said Miss Pucker over and over again. Mrs. Prime did not find this pleasant when spoken of her sister. “And the young men I’m told goes on anyhow, as they pleases at them dances,” said Miss Pucker, who in the warmth of her intimacy forgot some of those little restrictions in speech with which she had burdened herself when first striving to acquire the friendship of Mrs. Prime. Before dinner was over Mrs. Prime had made up her mind that she must soon move her staff again, and establish herself somewhere in solitude.
 
 ===Chinese===
-塔皮特太太（Mrs. Tappitt）的舞会定在星期二举行；就在此前的星期一，普赖姆太太（Mrs. Prime）连人带行李，搬进了帕克小姐（Miss Pucker）的寓所。这桩提议头一回向帕克小姐提出来的时候，她心头涌起的是一种阴郁的狂喜。“哦，可不是嘛；这事太不像话了。让她做什么都行；——楼上前头的卧室自然让给普赖姆太太，她自己到后面那间小屋里支一张行军床，那屋子正对着格里格斯先生（Mr. Griggs）糖仓的瓦顶。她原以为这样的事断无可能；真的，断无可能。跳舞会！普赖姆太太不能不躲出来；——自然躲。铺子后面那间小屋放她的箱子，绰绰有余。雷太太（Mrs. Ray）的女儿竟去跳舞！”接着还说了些恶人下场如何的狠话，此处便不复述了。
+塔皮特太太（Mrs. Tappitt）的舞会定在星期二举行；就在此前的星期一，普赖姆太太（Mrs. Prime）连人带行李，搬进了帕克小姐（Miss Pucker）的寓所。这桩提议头一回向帕克小姐提出来的时候，她心头涌起的是一种阴郁的狂喜。“哦，可不是嘛；这事太不像话了。让她做什么都行；——楼上前头的卧室自然让给普赖姆太太，她自己到后面那间小屋里支一张行军床，那屋子正对着格里格斯（Griggs）糖仓的瓦顶。她原以为这样的事断无可能；真的，断无可能。跳舞会！普赖姆太太不能不躲出来；——自然躲。铺子后面那间小屋放她的箱子，绰绰有余。雷太太（Mrs. Ray）的女儿竟去跳舞！”接着还说了些恶人下场如何的狠话，此处便不复述了。
 
 那一场搬家，实在凄惶。巴斯尔赫斯特（Baslehurst）来了个老头儿，赶着一辆毛驴车来拉普赖姆太太的什物，老头儿帮着那小丫头，两下一齐把东西抬了出去。雷切尔（Rachel）一直躲在母亲房里，没有露面。姐妹俩早饭时同桌而坐，对着各自的茶和面包黄油，却一句话也没讲。雷切尔收拾桌布的时候，普赖姆太太神色凛然地问她，是否还执意要把自己和母亲一并拖进沉沦。“你没有权利问我这样的问题，”雷切尔答道，说罢便上楼把自己关了起来，直到那赶驴的老头儿——后头跟着普赖姆太太——离开了布拉格斯恩德（Bragg’s End）。大女儿动身的时候，雷太太站在自家门口，手绢按着眼睛。“这叫我心里难受得很，多萝西娅（Dorothea）；实在难受。”“我也难受，妈妈。这件事上，我的伤心也许比你还深。可我必须尽我的本分。”随后两个寡妇彼此亲了亲，那一吻又冷又无情，普赖姆太太便辞别了布拉格斯恩德村舍。“家里的开销可要大变样了，”雷太太对雷切尔说；说罢便低头做她那本小小的家用账去了。
 
@@ -3017,7 +3017,7 @@ For a minute or two Mr. Tappitt sat in silence collecting his thoughts, and then
 
 “资本！”塔皮特先生说，“你带来过什么资本，我可不知道。”
 
-“邦格尔带来了，我如今就是他的代表。不过这一层，眼下最好先搁一搁。只要买卖的经营方钟能谈拢，股份分成这件事上你会发现我并不难说话。”听到这里，塔皮特挠了挠头，努力想了想。“可经营这一层，我看咱们谈不拢，”他接着说，“你谁的话都不听。”
+“邦格尔带来了，我如今就是他的代表。不过这一层，眼下最好先搁一搁。只要买卖的经营方针能谈拢，股份分成这件事上你会发现我并不难说话。”听到这里，塔皮特挠了挠头，努力想了想。“可经营这一层，我看咱们谈不拢，”他接着说，“你谁的话都不听。”
 
 ===Original===
 
@@ -3336,7 +3336,7 @@ Rachel said at once that if her absence were desirable she would find whither to
 
 ===Chinese===
 
-“他准会知道的，”雷太太说（按：原文此处误作“罗恩太太”，显系笔误，据文意译作雷太太）——口气里把那个年轻男人说得煞是可怕；事实上她也当真怕他怕得厉害。
+“他准会知道的，”雷太太说——口气里把那个年轻男人说得煞是可怕；事实上她也当真怕他怕得厉害。（校注：原文此处误作罗恩太太，据文意改作雷太太。）
 “既然您也不觉得我该躲出去，那我留下兴许倒最好，”雷切尔末了说道，声音放得很低，话里却仍有几分拿得稳的劲儿。
 “我可真不知道到时候拿什么话对付他，”雷太太说。
 “那得看他拿什么话来对付您呀，妈妈，”雷切尔说。
@@ -6215,7 +6215,7 @@ Dr. Harford of course intended to vote for Mr. Cornbury, but he would not join l
 
 哈福德医生当然打算投康伯里先生的票，但他不肯高声附和众人对塔皮特先生的声讨。凡属有关那片新划地界的堂区争斗，塔皮特无一不坚定地站在他一边。塔皮特处处与普朗一派作对。塔皮特当教堂执事（churchwarden）的时候，对医生是俯首听命的。酿酒厂向来恪守英国国教的原则，而老邦格尔（Bungall）也向来深得哈福德医生前任的欢心。
 
-“他自称自由党人，一向如此，”医生说。
+“他自称自由党人，一向如此，”医生说。“你总不能指望他背弃自己的党吧。”
 
 “可他是个犹太人啊！”老康福特先生（old Mr. Comfort）说。
 
@@ -6785,7 +6785,7 @@ Rachel’s voice was hard, and there was no comfort in it. It was so hard that M
 
 这样一个时刻，身边竟没有一个丈夫可以倚靠，这对雷太太是何等的难！读者可还记得，本故事开篇便交代过，雷太太是个特别需要一处立得住的墙角、一根桩子、一副承得住她分量的结实倚托的女人——需要一种能为她引路的夫权威仪？这样一副倚托、这样一层引路，她从未像此刻这样切切地需要过。开口之前，她仰头望着雷切尔的脸，心里发怯。“他来过了，我亲爱的，”她说，“又走了。”
 
-“嗯，妈妈，我知道的，”雷切尔说。“我看见他那辆轻便马车赶走了，所以才从斯特特太太家过来。”
+“嗯，妈妈，我知道的，”雷切尔说。“我看见他那辆敞篷轻便马车（phaeton）赶走了，所以才从斯特特太太家过来。”
 
 雷切尔的声音硬邦邦的，里头听不出一点温软。硬得叫雷太太觉得近乎无情。雷切尔自然痛苦；可她自己难道就不痛苦么？为了从那位教士顾问嘴里讨来一句能宽慰孩子的判词，她难道不肯像哺雏的母鹈鹕那样（古传鹈鹕啄胸沥血以饲幼雏），从自己胸前取血么？为了这样一句判词，她难道不肯牺牲一切，哪怕这样换来的结果，是她自己被撇下，孤零零一个人给丢在世上？既然如此，雷切尔干吗还要这样板着脸对她？倘若苦难注定要落到娘儿俩头上，那也不是她造的孽。
 
@@ -6968,7 +6968,7 @@ At tea Mrs. Ray asked her whether she did not think that a walk would do her goo
 于是雷太太低低地做了谢恩祷告，像是挨了训斥似的，母女俩便一同坐下用饭。
 那个下午过得极慢，几乎一言不发。卢克·罗恩（Luke Rowan）这个名字，如今两人谁也不肯提；而除此之外的话，两人眼下又都说不出口。这几个钟头里，只有一句话沾着这个题目。“喝过茶，你就没工夫写你的信了，”雷太太说。
 “我要到明天才写，”雷切尔回答，“事到如今，多等一天也无妨了。”
-吃茶的时候，雷太太问她，出去走走是不是于她有益，还提出要陪她同去；雷切尔接受了散步这个提议，却说自己要一个人去。“我这么说很不好，是不是？你还这么好心，要陪我一块儿去。”雷太太却吻了她，说了许多话，表示这样她就称心了。“你想独自想想心事，我知道，”做母亲的说。雷切尔微微一点头，承认自己确是想想想心事，过后不久便动身了。
+吃茶的时候，雷太太问她，出去走走是不是于她有益，还提出要陪她同去；雷切尔接受了散步这个提议，却说自己要一个人去。“我这么说很不好，是不是？你还这么好心，要陪我一块儿去。”雷太太却吻了她，说了许多话，表示这样她就称心了。“你想独自想想心事，我知道，”做母亲的说。雷切尔微微一点头，承认自己确是想独自想想心事，过后不久便动身了。
 “我想我去看看多莉（Dolly）吧，”她说。“同她闹别扭总不好；再说，说不定这会儿她肯搬回来跟我们一起住了；——只是我忘了普朗先生（Mr. Prong）那一茬。”不过两人还是说定，她去看看姐姐，请她第二天到村舍来吃饭。
 
 ===Original===
@@ -8875,7 +8875,7 @@ Then he altered the form of his hands, and taking them from the table he dashed 
 Then, without assistance at the front door she made her way out into the street, and as she stepped along the pavement, she formed a resolve—which no eloquence from Mr. Prong could ever overcome—that she would remain a widow for the rest of her days.
 
 ===Chinese===
-“想来想去，”她又开口说，“我们还是拿定主意散了吧。”说罢她站起身来，觉得这样逼他答复，分量会重些。
+“想来想去，”她又开口说，“我们还是拿定主意散了吧。”说罢她站起身来，觉得这样逼他答复，分量会重些。他必定从他死死闭着的眼皮缝里瞧见了她的动作，因为他也跟着从自己的椅子上站起身，两只手牢牢按在桌面上；可他依旧没有睁开眼睛——除非只睁出那条小缝的宽窄。
 
 “再见，普朗先生。”她说。
 
@@ -9887,7 +9887,7 @@ But while the body of the liberal electors was peeping into the stables and drin
 The dinner itself was decidedly bad, and the company undoubtedly dull. I am inclined to think that every individual there would have dined more comfortably at home. A horrid mess concocted of old gravy, catsup, and bad wine was distributed under the name of soup. Then there came upon the table half a huge hake—the very worst fish that swims, a fish with which Devonshire is peculiarly invested. Some hard dark brown mysterious balls were handed round, which on being opened with a knife were found to contain sausage-meat, very greasy and by no means cooked through. Even the *dura ilia* of the liberal electors of Baslehurst declined to make acquaintance with these dainties. After that came the dinner, consisting of a piece of roast beef very raw, and a leg of parboiled mutton, absolutely blue in its state of rawness. When the gory mess was seen which displayed itself on the first incision made into these lumps of meat, the vice-president and one or two of his friends spoke out aloud. That hard and greasy sausage-meat might have been all right for anything they knew to the contrary, and the soup they had swallowed without complaint. But they did know what should be the state of a joint of meat when brought to the table, and therefore they spoke out in their anger. Tappitt himself said nothing that was intended to be carried beyond the waiter, seeing that beer from his own brewery was consumed in the tap of the Dragon; but the vice-president was a hardware dealer with whom the Dragon had but small connection of trade, and he sent terrible messages down to the landlady, threatening her with the Blue Boar, the Mitre, and even with that nasty little pothouse the Chequers. “What is it they expects for their three-and-sixpence?” said the landlady, in her wrath; for it must be understood that Sharpit knew well that he was dealing with one who understood the value of money, and that he did not feel quite sure of passing the dinner in Mr. Hart’s bill. Then came a pie with crust an inch thick, which nobody could eat, and a cabinet pudding, so called, full of lumps of suet. I venture to assert that each liberal elector there would have got a better dinner at home, and would have been served with greater comfort; but a public dinner at an inn is the recognized relaxation of a middle-class Englishman in the provinces. Did he not attend such banquets his neighbours would conceive him to be constrained by domestic tyranny. Others go to them, and therefore he goes also. He is bored frightfully by every speech to which he listens. He is driven to the lowest depths of dismay by every speech which he is called upon to make. He is thoroughly disgusted when he is called on to make no speech. He has no point of sympathy with the neighbours between whom he sits. The wine is bad. The hot water is brought to him cold. His seat is hard and crowded. No attempt is made at the pleasures of conversation. He is continually called upon to stand up that he may pretend to drink a toast in honour of some person or institution for which he cares nothing; for the hero of the evening, as to whom he is probably indifferent; for the church, which perhaps he never enters; the army, which he regards as a hotbed of aristocratic insolence; or for the Queen, whom he reveres and loves by reason of his nature as an Englishman, but against whose fulsome praises as repeated to him *ad nauseam* in the chairman’s speech his very soul unconsciously revolts. It is all a bore, trouble, ennui, nastiness, and discomfort. But yet he goes again and again—because it is the relaxation natural to an Englishman. The Frenchman who sits for three hours tilted on the hind legs of a little chair with his back against the windowsill of the café, with first a cup of coffee before him and then a glass of sugar and water, is perhaps as much to be pitied as regards his immediate misery; but the liquids which he imbibes are not so injurious to him.
 
 ===Chinese===
-这顿饭本身是断然坏的，在座诸公也无疑闷得慌。我颇疑心，在场的每一个人若在家里吃，都会吃得舒服些。先端上来一样可怕的糊糊，拿隔宿的肉汁、番茄酱和坏酒调制品成，冒名为汤。随后桌上摆上半条好大的狗鳕——游在水里的鱼中顶坏的一种，又是德文郡独多的一种。又有几团硬邦邦、深棕色、来历不明的圆子传递上来，用刀切开一看，里头是香肠肉馅，油腻之极，远没有煮透。就连巴斯尔赫斯特自由党选民们的 *dura ilia*——铁打的肚肠——也不肯同这些美味相交。再往后才是正经的大菜：一块生得透生透生的烤牛肉，一条焯得半熟、生得简直发蓝的羊腿。头一刀切进这两大块肉、露出里头血糊糊的一摊时，副主席和他一两位朋友便高声开了腔。那又硬又腻的香肠馅，兴许原是没有毛病的——他们说不出个所以然来；那汤他们也吞下去了，不曾抱怨。可大块肉端上桌来该是什么成色，这个他们却是懂的，于是便怒气冲冲地说了出来。塔皮特本人一句也没说让话头传到侍者耳后头去的话，因为龙客栈的吧台上卖着的，正是他自己酿酒厂的啤酒；可那位副主席是个五金商，龙客栈同他的买卖来往无多，他便往下边给老板娘捎去了可怕的话，扬言往后要去光顾蓝野猪客栈（the Blue Boar）、主教冠客栈（the Mitre），甚至还要去那家寒碜的小酒馆棋盘客栈（the Chequers）。“他们那三先令六便士，还想吃出个什么名堂来？”老板娘怒冲冲地说；须知夏皮特心里清楚，他打交道的是一位识得金钱斤两的人物，这顿饭能不能记进哈特先生的账，他原没多大把握。随后上来一张馅饼，面皮足有一英寸厚，谁也吃不下去；又是一道号称“内阁布丁”的甜点，满口尽是板油疙瘩。我敢断言，在场的每一位自由党选民若在家里吃，都会吃得更好，受用得更自在；然而客栈里的公众晚餐，是外省中不溜儿英国人公认的一种消遣。他若不去赴这类宴会，邻人便要疑心他是叫家里的雌威拘束住了。旁人都去，所以他也就去。听人家演说，每一篇都叫他厌烦得要死；轮到他演说，每一篇都把他驱赶到丧胆的最深处；不请他演说，他又浑身不痛快。同他坐在一条板凳上的近邻，他找不到一丝共鸣之处。酒是坏的。热水端到他面前已经凉了。座位又硬又挤。谁也不打算从谈话里找乐趣。人家又不断地请他起立，装模作样地为这个人那个人、这个机构那个机构举杯祝酒，其实他一个也不放在心上：为今晚的主角——那主角他多半根本无动于衷；为教会——那教会他只怕从未跨进去过；为军队——在他眼里那不外乎贵族傲慢的温床；或者为女王——女王他本着英格兰人的天性是敬爱有加的，可主席演说里那套谀词翻来覆去（*ad nauseam*）地灌到他耳朵里，他的灵魂深处却在不知不觉地起反感。这一切统统是无聊、受罪、倦怠、腌臜和不自在。可他还是要一趟一趟地去——因为这是英格兰人天生的消遣。那位法国人，在小咖啡馆里把一把小椅子翘起后腿、背靠窗台坐着，一坐三个钟头，面前先是一杯咖啡，后来是一杯糖水，就眼前受的罪而论，或许同样值得怜悯；只是他灌下肚去的那些液体，害处没有那么大罢了。
+这顿饭本身是断然坏的，在座诸公也无疑闷得慌。我颇疑心，在场的每一个人若在家里吃，都会吃得舒服些。先端上来一样可怕的糊糊，拿隔宿的肉汁、番茄酱和坏酒调制而成，冒名为汤。随后桌上摆上半条好大的狗鳕——游在水里的鱼中顶坏的一种，又是德文郡独多的一种。又有几团硬邦邦、深棕色、来历不明的圆子传递上来，用刀切开一看，里头是香肠肉馅，油腻之极，远没有煮透。就连巴斯尔赫斯特自由党选民们的 *dura ilia*——铁打的肚肠——也不肯同这些美味相交。再往后才是正经的大菜：一块生得透生透生的烤牛肉，一条焯得半熟、生得简直发蓝的羊腿。头一刀切进这两大块肉、露出里头血糊糊的一摊时，副主席和他一两位朋友便高声开了腔。那又硬又腻的香肠馅，兴许原是没有毛病的——他们说不出个所以然来；那汤他们也吞下去了，不曾抱怨。可大块肉端上桌来该是什么成色，这个他们却是懂的，于是便怒气冲冲地说了出来。塔皮特本人一句也没说让话头传到侍者耳后头去的话，因为龙客栈的吧台上卖着的，正是他自己酿酒厂的啤酒；可那位副主席是个五金商，龙客栈同他的买卖来往无多，他便往下边给老板娘捎去了可怕的话，扬言往后要去光顾蓝野猪客栈（the Blue Boar）、主教冠客栈（the Mitre），甚至还要去那家寒碜的小酒馆棋盘客栈（the Chequers）。“他们那三先令六便士，还想吃出个什么名堂来？”老板娘怒冲冲地说；须知夏皮特心里清楚，他打交道的是一位识得金钱斤两的人物，这顿饭能不能记进哈特先生的账，他原没多大把握。随后上来一张馅饼，面皮足有一英寸厚，谁也吃不下去；又是一道号称“内阁布丁”的甜点，满口尽是板油疙瘩。我敢断言，在场的每一位自由党选民若在家里吃，都会吃得更好，受用得更自在；然而客栈里的公众晚餐，是外省中不溜儿英国人公认的一种消遣。他若不去赴这类宴会，邻人便要疑心他是叫家里的雌威拘束住了。旁人都去，所以他也就去。听人家演说，每一篇都叫他厌烦得要死；轮到他演说，每一篇都把他驱赶到丧胆的最深处；不请他演说，他又浑身不痛快。同他坐在一条板凳上的近邻，他找不到一丝共鸣之处。酒是坏的。热水端到他面前已经凉了。座位又硬又挤。谁也不打算从谈话里找乐趣。人家又不断地请他起立，装模作样地为这个人那个人、这个机构那个机构举杯祝酒，其实他一个也不放在心上：为今晚的主角——那主角他多半根本无动于衷；为教会——那教会他只怕从未跨进去过；为军队——在他眼里那不外乎贵族傲慢的温床；或者为女王——女王他本着英格兰人的天性是敬爱有加的，可主席演说里那套谀词翻来覆去（*ad nauseam*）地灌到他耳朵里，他的灵魂深处却在不知不觉地起反感。这一切统统是无聊、受罪、倦怠、腌臜和不自在。可他还是要一趟一趟地去——因为这是英格兰人天生的消遣。那位法国人，在小咖啡馆里把一把小椅子翘起后腿、背靠窗台坐着，一坐三个钟头，面前先是一杯咖啡，后来是一杯糖水，就眼前受的罪而论，或许同样值得怜悯；只是他灌下肚去的那些液体，害处没有那么大罢了。
 
 ===Original===
 Mr. Tappitt with the eleven other liberal electors of Baslehurst went through the ceremony of their dinner in the usual way. They drank the health of the Queen, and of the volunteers of the county because there was present a podgy little grocer who had enrolled himself in the corps and who was thus enabled to make a speech; and then they drank the health of Mr. Hart, whose ultimate return for the borough they pledged themselves to effect. Having done so much for business, and having thus brought to a conclusion the political work of the evening, they adjourned their meeting to a cosy little parlour near the bar, and then they began to be happy. Some few of the number, including the angry vice-president, who sold hardware, took themselves home to their wives. “Mrs. Tongs keeps him sharp enough by the ears,” said Sharpit, winking to Tappitt. “Come along, old fellow, and we’ll get a drop of something really hot.” Tappitt winked back again and shook his head with an affected laugh; but as he did so he thought of Mrs. T. at home, and the terrible words she had spoken to him;—and at the same moment an idea came across him that Mr. Sharpit was a very dangerous companion.
@@ -10961,7 +10961,7 @@ It may be well that I should declare here that there was no scrutiny as to the r
 ===Chinese===
 “妈妈，”她说，“我真喜欢那个女人。为什么喜欢，我也说不上来，可我就是这么喜欢她。”
 “帕蒂·康福特（Patty Comfort）从前也是这样，”雷太太说。“她天生有法子叫人喜欢她。人家都说，庄园里那位老先生，她要怎样就能怎样。”
-这里不妨由我来交代一句：巴特勒·康伯里重返国会一事，并没有闹到逐票复查（scrutiny）的地步——这于老康伯里先生（old Mr. Cornbury）、于老康福特先生（old Mr. Comfort），都是一桩天大的称心事。他们两人都已被逼着应承下来：撑这场复查要用的款子，到时候是少不了要拿出来的；这话应得心情沉重，所以哈特先生（Mr. Hart）息事宁人、偃旗息鼓的消息一传到，康伯里家和考斯顿（Cawston）两边，都是感激不尽地收下了。
+这里不妨由我来交代一句：巴特勒·康伯里重返国会一事，并没有闹到逐票复查（scrutiny）的地步——这于老康伯里先生（old Mr. Cornbury）、于老康福特先生（old Mr. Comfort），都是一桩天大的称心事。他们两人都已被逼着应承下来：撑这场逐票复查要用的款子，到时候是少不了要拿出来的；这话应得心情沉重，所以哈特先生（Mr. Hart）息事宁人、偃旗息鼓的消息一传到，康伯里家和考斯顿（Cawston）两边，都是感激不尽地收下了。
 
 ===Original===
 Luke and Rachel were married on New Year’s Day at Cawston church, and afterwards made a short marriage trip to Penzance and the Land’s End. It was cold weather for pleasure-travelling; but snow and winds and rain affect young married people less, I think, than they do other folk. Rachel when she returned could not bear to be told that it had been cold. There was no winter, she said, at Penzance—and so she continued to say ever afterwards.

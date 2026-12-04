@@ -110,7 +110,7 @@ It may be well that I should declare here that there was no scrutiny as to the r
 ===Chinese===
 “妈妈，”她说，“我真喜欢那个女人。为什么喜欢，我也说不上来，可我就是这么喜欢她。”
 “帕蒂·康福特（Patty Comfort）从前也是这样，”雷太太说。“她天生有法子叫人喜欢她。人家都说，庄园里那位老先生，她要怎样就能怎样。”
-这里不妨由我来交代一句：巴特勒·康伯里重返国会一事，并没有闹到逐票复查（scrutiny）的地步——这于老康伯里先生（old Mr. Cornbury）、于老康福特先生（old Mr. Comfort），都是一桩天大的称心事。他们两人都已被逼着应承下来：撑这场复查要用的款子，到时候是少不了要拿出来的；这话应得心情沉重，所以哈特先生（Mr. Hart）息事宁人、偃旗息鼓的消息一传到，康伯里家和考斯顿（Cawston）两边，都是感激不尽地收下了。
+这里不妨由我来交代一句：巴特勒·康伯里重返国会一事，并没有闹到逐票复查（scrutiny）的地步——这于老康伯里先生（old Mr. Cornbury）、于老康福特先生（old Mr. Comfort），都是一桩天大的称心事。他们两人都已被逼着应承下来：撑这场逐票复查要用的款子，到时候是少不了要拿出来的；这话应得心情沉重，所以哈特先生（Mr. Hart）息事宁人、偃旗息鼓的消息一传到，康伯里家和考斯顿（Cawston）两边，都是感激不尽地收下了。
 
 ===Original===
 Luke and Rachel were married on New Year’s Day at Cawston church, and afterwards made a short marriage trip to Penzance and the Land’s End. It was cold weather for pleasure-travelling; but snow and winds and rain affect young married people less, I think, than they do other folk. Rachel when she returned could not bear to be told that it had been cold. There was no winter, she said, at Penzance—and so she continued to say ever afterwards.

@@ -1,6 +1,5 @@
 ## XXVI A Third Party Is So Objectionable / 第二十六章 第三者实在碍事
 ===Original===
-
 Hugh Stanbury went in search of Trevelyan immediately on his return to London, and found his friend at his rooms in Lincoln’s Inn.
 “I have executed my commission,” said Hugh, endeavouring to speak of what he had done in a cheery voice.
 “I am much obliged to you, Stanbury; very much;﻿—but I do not know that I need trouble you to tell me anything about it.”
@@ -24,7 +23,6 @@ Hugh Stanbury went in search of Trevelyan immediately on his return to London, a
 “Always!”
 
 ===Chinese===
-
 休·斯坦伯里一回到伦敦，立刻去找特雷维廉，在林肯律师学院他的房间里找到了这位朋友。
 “我把差事办完了，”休说，尽量用轻快的声气谈自己办的事。
 “多谢你了，斯坦伯里；多谢；——不过我想不必劳你告诉我什么了。”
@@ -48,7 +46,6 @@ Hugh Stanbury went in search of Trevelyan immediately on his return to London, a
 “从来都问！”
 
 ===Original===
-
 “Consult them now then, and bid her come back to you.”
 “No;﻿—never! As far as I can see, I will never do so. The moment she is away from me this man goes to her, and she receives him. She must have known that she was wrong﻿—and you must know it.”
 “I do not think that she is half so wrong as you yourself,” said Stanbury. To this Trevelyan made no answer, and they both remained silent some minutes. Stanbury had a communication to make before he went, but it was one which he wished to delay as long as there was a chance that his friend’s heart might be softened;﻿—one which he need not make if Trevelyan would consent to receive his wife back to his house. There was the day’s paper lying on the table, and Stanbury had taken it up and was reading it﻿—or pretending to read it.
@@ -67,7 +64,6 @@ Hugh Stanbury went in search of Trevelyan immediately on his return to London, a
 “I dare say you do﻿—when applied to another man’s wife. But there will be no severity in my first proposition.
 
 ===Chinese===
-
 “那就现在问问吧，叫她回到你身边来。”
 “不；——绝不！照我看，我绝不会。她一离开我，这个人就去找她，她就接待他。她不可能不知道自己错了——你也不可能不知道。”
 “我看她的错还不及你的一半，”斯坦伯里说。特雷维廉对这话没有回答，两人沉默了好几分钟。斯坦伯里临走前还有一件事要说，但他想拖延——只要还有一线指望他朋友的心能软下来；——倘若特雷维廉肯把妻子接回家，这件事就不必说了。桌上摊着当天的报纸，斯坦伯里拿起来读着——或者装作读着。
@@ -86,7 +82,6 @@ Hugh Stanbury went in search of Trevelyan immediately on his return to London, a
 “我料想你恶心——用到别人老婆身上的时候。可我的头一步提议里没有半点严厉。”
 
 ===Original===
-
 As for the child﻿—if I approve of the place in which she lives, as I do at present﻿—he shall remain with her for nine months in the year till he is six years old. Then he must come to me. And he shall come to me altogether if she sees or hears from that man. I believe that £800 a year will enable her to live with all comfort under your mother’s roof.”
 “As to that,” said Stanbury, slowly, “I suppose I had better tell you at once, that the Nuncombe Putney arrangement cannot be considered as permanent.”
 “Why not?”
@@ -102,7 +97,6 @@ Stanbury jumped from his seat with an oath. “I tell you what it is, Trevelyan;
 “That is very fine.
 
 ===Chinese===
-
 “至于孩子——只要我认可她住的地方——眼下我是认可的——每年九个月留在他母亲身边，直到满六岁。然后他必须归我。她若见那个人，或同那个人通信，他就干脆整个儿归我。我相信，一年八百镑足够让你母亲屋檐下的她过得舒舒服服。”
 “说到这个，”斯坦伯里慢吞吞地说，“我想我还是立刻告诉你为好：农库姆·普特尼那个安排，不能当作长久之计。”
 “为什么不能？”
@@ -118,7 +112,6 @@ Stanbury jumped from his seat with an oath. “I tell you what it is, Trevelyan;
 “漂亮话。”
 
 ===Original===
-
 It may be chivalrous in you to tell me on her behalf that I am a liar﻿—and that I am not a man.”
 “You drive me to it.”
 “But what am I to think when you are forced to declare that this unfortunate woman can not be allowed to remain at your mother’s house﻿—a house which has been especially taken with reference to a shelter for her? She has been received﻿—with the idea that she would be discreet. She has been indiscreet, past belief, and she is to be turned out﻿—most deservedly. Heaven and earth! Where shall I find a roof for her head?” Trevelyan as he said this was walking about the room with his hands stretched up towards the ceiling; and as his friend was attempting to make him comprehend that there was no intention on the part of anyone to banish Mrs. Trevelyan from the Clock House, at least for some months to come﻿—not even till after Christmas unless some satisfactory arrangement could be sooner made﻿—the door of the room was opened by the boy, who called himself a clerk, and who acted as Trevelyan’s servant in the chambers, and a third person was shown into the room. That third person was Mr. Bozzle. As no name was given, Stanbury did not at first know Mr. Bozzle, but he had not had his eye on Mr. Bozzle for half a minute before he recognised the ex-policeman by the outward attributes and signs of his profession. “Oh, is that you, Mr. Bozzle?” said Trevelyan, as soon as the great man had made his bow of salutation. “Well;﻿—what is it?”
@@ -138,7 +131,7 @@ It may be chivalrous in you to tell me on her behalf that I am a liar﻿—and t
 
 “你替她骂我撒谎——骂我不算个男人，倒显得你侠气。”
 “是你逼的。”
-“可你自己被迫声明，这个不幸的女人不能留在我母亲家——那所宅子本是特意为她租下的栖身之处，我又该怎么想？人家收留她——是指望她行事有分寸。她行事无分寸，无分寸得叫人不敢相信，于是她要被撵出去——撵得再应该不过。天哪地哪！我上哪儿给她找个屋顶遮头？”特雷维廉说这话时在屋里走来走去，两手朝天举着；他的朋友正竭力让他明白，眼下谁也没有意思要把特雷维廉太太从时钟房撵走，至少几个月内不会——不到圣诞节以后不会，除非能更早谈妥满意的安排——这时房门被那个自称书记员、在套房里给特雷维廉当仆人的小子推开，第三个人被引进屋来。那第三位正是博泽尔先生。因为没通报姓名，斯坦伯里起先不知道这位是博泽尔先生，可他打量博泽尔先生不到半分钟，便从那身外在的行头做派上认出这是个干过警察的。“哦，是你呀，博泽尔先生？”大人物鞠躬致意刚完，特雷维廉便说。“好；——什么事？”
+“可你自己被迫声明，这个不幸的女人不能留在你母亲家——那所宅子本是特意为她租下的栖身之处，我又该怎么想？人家收留她——是指望她行事有分寸。她行事无分寸，无分寸得叫人不敢相信，于是她要被撵出去——撵得再应该不过。天哪地哪！我上哪儿给她找个屋顶遮头？”特雷维廉说这话时在屋里走来走去，两手朝天举着；他的朋友正竭力让他明白，眼下谁也没有意思要把特雷维廉太太从时钟房撵走，至少几个月内不会——不到圣诞节以后不会，除非能更早谈妥满意的安排——这时房门被那个自称书记员、在套房里给特雷维廉当仆人的小子推开，第三个人被引进屋来。那第三位正是博泽尔先生。因为没通报姓名，斯坦伯里起先不知道这位是博泽尔先生，可他打量博泽尔先生不到半分钟，便从那身外在的行头做派上认出这是个干过警察的。“哦，是你呀，博泽尔先生？”大人物鞠躬致意刚完，特雷维廉便说。“好；——什么事？”
 “休·斯坦伯里先生，我想是，”博泽尔说着，又给这位年轻大律师鞠了一躬。
 “正是我，”斯坦伯里说。
 “一点儿不错，斯先生。这个身份，我能对着英格兰任何一家法庭起誓证明。礼拜六您在埃克塞特的火车站月台上，那会儿我们正等十二点的特快车——是不是，斯先生？”
@@ -149,10 +142,9 @@ It may be chivalrous in you to tell me on her behalf that I am a liar﻿—and t
 “你有话要对我讲么，博泽尔先生？”特雷维廉问。
 “呃；——有；就一句话。”
 “讲你下德文郡那趟差？”
-“呃；——也算讲我那趟德文郡的差。都是一码子事，特雷维里安先生。”
+“呃；——也算讲我那趟德文郡的差。
 
 ===Original===
-
 It’s all along of the same job, Mr. Trewillian.”
 “You can speak before my friend here,” said Trevelyan. Bozzle had taken a great dislike to Hugh Stanbury, regarding the barrister with a correct instinct as one who was engaged for the time in the same service with himself, and who was his rival in that service. When thus instigated to make as it were a party of three in this delicate and most confidential matter, and to take his rival into his confidence, he shook his head slowly and looked Trevelyan hard in the face﻿—“Mr. Stanbury is my particular friend,” said Trevelyan, “and knows well the circumstances of this unfortunate affair. You can say anything before him.”
 Bozzle shook his head again. “I’d rayther not, Mr. Trewillian,” said he. “Indeed I’d rayther not. It’s something very particular.”
@@ -173,6 +165,7 @@ Bozzle shook his head again. “I’d rayther not, Mr. Trewillian,” said he. 
 
 ===Chinese===
 
+都是一码子事，特雷维里安先生。”
 “你可以当着我这位朋友讲，”特雷维廉说。博泽尔对休·斯坦伯里早就憋了一肚子嫌弃；凭着一副准确的直觉，他把这位大律师看作眼下同自己受雇于同一桩差使的人，也就是这桩差使里的对头。此刻人家竟撺掇他在这件又微妙又机密的事情上凑成三个人，还要他把自己的对头引为心腹，他慢慢摇着头，直勾勾盯着特雷维廉的脸。“斯坦伯里先生是我的至交，”特雷维廉说，“这件不幸的事，来龙去脉他全清楚。当着他什么都能说。”
 博泽尔又摇头。“我还是不说好，特雷维里安先生，”他说。“实在还是不说好。这事非同小可。”
 “你要听我的劝，”斯坦伯里说，“你自己也别听他讲。”
@@ -184,14 +177,13 @@ Bozzle shook his head again. “I’d rayther not, Mr. Trewillian,” said he. 
 “不要紧。那是我的事。”
 “是您的事，特雷维里安先生。这没跑儿。那位太太是您的太太。”
 “该死！”特雷维廉吼起来。
-“可这功劳，先生，”博泽尔说，“功劳是我的。这位斯先生倒好，跑下这儿来搅我的局，半点正经用处没有——这话等事情了结，我拿证据给您证明。”
+“可这功劳，先生，”博泽尔说，“功劳是我的。这位斯先生倒好，跑下乡去搅我的局，半点正经用处没有——这话等事情了结，我拿证据给您证明。”
 “事情已经了结了，”斯坦伯里说。
 “那是您那么想，斯先生。您的消息到头也就到这儿了，斯先生。我的消息可还要往前去一截，斯先生。我有您做梦也想不到的路子，斯先生。我火里插着好几把钳子，您对它们两眼一抹黑，跟没出娘胎的娃娃一样。”
 “那不消说，博泽尔先生，”斯坦伯里说。
 “我有。这会儿既然非得当着第三者说，特雷维里安先生，我也说得。倒不是我这个人有什么见不得人的。我尽了本分，也懂得怎么尽。随哪位出庭律师多么尖刻，还从没有一回问倒过我，我回回都站得住、顶得住。上校，特雷维里安先生，今儿早上——收到了——您太太——一封信。”
 
 ===Original===
-
 “I don’t believe it,” said Stanbury, sharply.
 “Very likely not, Mr. S. It ain’t in my power to say anything whatever about you believing or not believing. But Mr. T.’s lady has wrote the letter; and the Colonel﻿—he has received it. You don’t look after these things, Mr. S. You don’t know the ways of ’em. But it’s my business. The lady has wrote the letter, and the Colonel﻿—why, he has received it.” Trevelyan had become white with rage when Bozzle first mentioned this continued correspondence between his wife and Colonel Osborne. It never occurred to him to doubt the correctness of the policeman’s information, and he regarded Stanbury’s assertion of incredulity as being simply of a piece with his general obstinacy in the matter. At this moment he began to regret that he had called in the assistance of his friend, and that he had not left the affair altogether in the hands of that much more satisfactory, but still more painful, agent, Mr. Bozzle. He had again seated himself, and for a moment or two remained silent on his chair. “It ain’t my fault, Mr. Trewillian,” continued Bozzle, “if this little matter oughtn’t never to have been mentioned before a third party.”
 “It is of no moment,” said Trevelyan, in a low voice. “What does it signify who knows it now?”
@@ -205,7 +197,6 @@ Bozzle shook his head again. “I’d rayther not, Mr. Trewillian,” said he. 
 “That’s all very well for you, Mr. S.,” said Bozzle.
 
 ===Chinese===
-
 “我不信，”斯坦伯里厉声说。
 “很可能不信，斯先生。您信不信，我管不着，也没那个能耐。可特先生的太太写了信；上校呢——收到了。这些事您不留心，斯先生。您不懂他们的路数。可这是我的营生。太太写了信，上校呢，喏，收到了。”博泽尔刚一提起他妻子同奥斯本上校还在通信，特雷维廉的脸就气得发白。他压根不曾想到去怀疑这警察的情报，只把斯坦伯里的不信看作他在这桩事上一贯死心眼的又一回发作。这时他开始后悔，后悔不该请朋友来帮忙，后悔没把事情整个儿托给那位称心得多、却也难受得多的代理人博泽尔先生。他重新坐下，在椅子上沉默了一两分钟。“这桩小事本不该当着第三者提，”博泽尔接着说，“那可怪不得我，特雷维里安先生。”
 “不要紧，”特雷维廉低声说。“事到如今，谁知道了又算什么？”
@@ -219,7 +210,6 @@ Bozzle shook his head again. “I’d rayther not, Mr. Trewillian,” said he. 
 “那是您的好算盘，斯先生，”博泽尔说。
 
 ===Original===
-
 “The lady ain’t your wife.”
 “Can you imagine anything more disgraceful than all this?” said Stanbury.
 “Nothing; nothing; nothing!” answered Trevelyan.
@@ -236,7 +226,6 @@ Stanbury endeavoured with all his eloquence to prove that this latter piece of i
 “And I say that it is nonsense. If you had never sent that wretched blackguard down to fabricate lies at Nuncombe Putney, my mother’s repose would have been all right. As it is, Mrs.
 
 ===Chinese===
-
 “那位太太又不是您的太太。”
 “你想想，还有比这整套把戏更丢人的么？”斯坦伯里说。
 “没有；没有；没有！”特雷维廉答道。
@@ -253,13 +242,11 @@ Stanbury endeavoured with all his eloquence to prove that this latter piece of i
 “我说这是胡说。你要是从来没派那个下流恶棍下农库姆·普特尼去编造谎话，我母亲的安宁本来好好的。如今这样，
 
 ===Original===
-
 Trevelyan can remain where she is till after Christmas. There is not the least necessity for removing her at once. I only meant to say that the arrangement should not be regarded as altogether permanent. I must go to my work now. Goodbye.”
 “Goodbye, Stanbury.”
 Stanbury paused at the door, and then once more turned round. “I suppose it is of no use my saying anything further; but I wish you to understand fully that I regard your wife as a woman much ill-used, and I think you are punishing her, and yourself, too, with a cruel severity for an indiscretion of the very slightest kind.”
 
 ===Chinese===
-
 特雷维廉太太照样可以住过圣诞节。丝毫没有必要马上挪动她。我的意思不过是说，这个安排不能看作全然长久。我这就得干活去了。再见。”
 “再见，斯坦伯里。”
 斯坦伯里在门口顿了顿，又回过身来。“我想我再说什么也无用了；可我要你彻底明白：我把你妻子看作一个深受亏待的女人；你为了一桩轻得不能再轻的失检，正在用一种狠辣惩罚她——也惩罚你自己。”

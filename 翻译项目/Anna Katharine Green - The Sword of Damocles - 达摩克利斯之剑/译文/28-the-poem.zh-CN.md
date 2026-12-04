@@ -41,13 +41,13 @@ Not so the various neighbors and friends to whom the lengthened sojourn of one o
 And now could those who loved her, discern that with the lapse of time and the daily breathings of her native air, the sad white look had faded from her face, leaving it a marvel of freshness and positive, if somewhat spiritualized, beauty. The print of deeper thoughts and holier yearnings was there, but no sign of blighted hopes or uncomprehended passions. A passing wind had blown the froth from off the cup, but had not disturbed the sparkle of the wine. She had looked in the face of grief, but had not as yet been clasped in her relentless arms. Only two things could vitally disturb her; a letter from Cicely, or a sudden meeting in the village streets with that elderly lady who haunted the Japha mansion. The former because it recalled a life around which her fancies still played with dangerous persistency, and the latter because it aroused vain and inexplicable conjectures as to that person's strange and lingering look in her direction. Otherwise she was happy; finding in this simple village-life a meaning and a purpose which her short but passionate outlook on a broader field, had taught her, perhaps, both to detect and comprehend. She no longer walked solitary with nature. The woods, the mountains with all their varying panoply of exuberant verdure, had acquired a human significance. At her side went the memories of beloved faces, the thoughts of trusted friends. From the clouds looked forth a living eye, and in the sound of rustling leaf and singing streamlet, spake the voices of human longing and human joy.
 
 ===Chinese===
-到了这时，爱她的人才能看出：随着日复一日、故土空气的吹拂，那张脸上的凄白愁容已渐褪去，留下一种清新得令人赞叹的、实实在在的——纵也略带几分空灵的——美。更深沉的思想、更圣洁的向往所印下的痕迹尚在，却不见有什么破灭的希望、什么无从索解的激情的影子。一阵过路的风把杯口的浮沫吹去了，却没有搅扰那酒的光华。她曾与忧愁照过面，却尚未被她那无情的双臂紧紧搂住。只有两件事还能当真搅动她的心：一封西塞莉的来信，或在村中街上一时撞见那位盘桓在雅法（Japha）旧宅的老夫人。前者是因为它唤回了一段生活，而她的遐思至今仍以一种危险的执拗在那段生活上盘桓不去；后者是因为那人投向她那个方向的那种古怪而缠绵的目光，每每惹起她种种徒然的、难以索解的揣度。除此之外，她是快活的；她在这质朴的村居岁月里，寻得了一种意味、一种旨趣，而这，或许是她在一片更广阔的天地间那短促却热烈的远望，已教她既能识得、也能领会的了。她不再孤零零地独自与自然同行。那林木、那山峦——连同它们那变幻无穷、葱茏丰茂的全副盛装——已带上了一种人事的意味。走在她身畔的，是挚爱容颜的回忆，是良朋益友的思念。云间有一只活的眼向下张望；在飒飒叶声与潺潺溪响之间，诉说的，正是人间的渴慕与人间的欢悦。
+到了这时，爱她的人才能看出：随着日复一日、故土空气的吹拂，那张脸上的凄白愁容已渐褪去，留下一种清新得令人赞叹的、实实在在的——纵也略带几分空灵的——美。更深沉的思想、更圣洁的向往所印下的痕迹尚在，却不见有什么破灭的希望、什么无从索解的激情的影子。一阵过路的风把杯口的浮沫吹去了，却没有搅扰那酒的光华。她曾与忧愁照过面，却尚未被她那无情的双臂紧紧搂住。只有两件事还能当真搅动她的心：一封西塞莉的来信，或在村中街上一时撞见那位盘桓在杰法（Japha）旧宅的老夫人。前者是因为它唤回了一段生活，而她的遐思至今仍以一种危险的执拗在那段生活上盘桓不去；后者是因为那人投向她那个方向的那种古怪而缠绵的目光，每每惹起她种种徒然的、难以索解的揣度。除此之外，她是快活的；她在这质朴的村居岁月里，寻得了一种意味、一种旨趣，而这，或许是她在一片更广阔的天地间那短促却热烈的远望，已教她既能识得、也能领会的了。她不再孤零零地独自与自然同行。那林木、那山峦——连同它们那变幻无穷、葱茏丰茂的全副盛装——已带上了一种人事的意味。走在她身畔的，是挚爱容颜的回忆，是良朋益友的思念。云间有一只活的眼向下张望；在飒飒叶声与潺潺溪响之间，诉说的，正是人间的渴慕与人间的欢悦。
 
 ===Original===
 Her aunts had explained their position to Paula and she had responded by expressing her determination to be a teacher. But they would not hear of that at present, and while she waited their pleasure in the matter, she did what she could to assist them in their simple home-life and daily duties, lending her beauty to tasks that would have made the eyes of some of her quondam admirers open with surprise, if only they could have followed the action of her hands, after having once caught a glimpse of the face that brightened above them. And so the summer months went by and September came.
 
 ===Chinese===
-两位姨母已向宝拉说明了自己的境况，宝拉的回应是表明了自己要做一名教师的决心。可她们当下不肯依。在她等候她们就此拿主意的那段日子里，她尽其所能地，帮着她们操持那简单的家计和日常的活计，把那份容貌也借给那些活计去——那些活计，倘若她从前的几位爱慕者，只消瞥见那双在这些活计上头亮起来的脸，便能跟踪这双手的一举一动，定要叫他们看得瞠目结舌。夏季的几个月就这样过去，九月来了。
+两位姨母已向宝拉说明了自己的境况，宝拉的回应是表明了自己要做一名教师的决心。可她们当下不肯依。在她等候她们就此拿主意的那段日子里，她尽其所能地，帮着她们操持那简单的家计和日常的活计，把那份容貌也借给那些活计去——那些活计，倘若她从前的几位爱慕者，只消瞥见那张在这些活计上头亮起来的脸，便能跟踪这双手的一举一动，定要叫他们看得瞠目结舌。夏季的几个月就这样过去，九月来了。
 
 ===Original===
 There was to be an entertainment in the village and Paula was to assist. The idea had come from her aunt and was not to be rejected. In one of the strange incomprehensible moods which sometimes came upon her at this time, she had written a poem, and nothing would do but that she must read it before the assembled company of neighbors and friends, that were to be gathered at the Squire's house on this gala evening. She did not wish to do it. The sacred sense of possession passes when we uncover our treasure to another's eyes, giving way to a lower feeling not to be courted by one of Paula's sensitive nature. Besides she would rather have poured this first outburst of secret enthusiasm into other ears than these; but she had given her word and the ordeal must be submitted to. There are many who remember how she looked on that night. She had arrayed herself for the occasion, in the prettiest of her dresses, and mindful of Ona's injunction, did not mar the effect of its soft and uniform gray with any hint of extraneous color. The result was that they saw only her beauty; and what beauty! A very old man, an early settler in the village, who had tottered out to enjoy a last glimpse of life before turning his aged face to the wall, said it made the thought of heaven a little more real. "I can go home and think how the angels look," said he in his simple, half-childish way. And no one contradicted him, for there was a still light on her face that was less of earth than heaven, though why it should rest there tonight she least of all could have told, for her poem had to do with earth and its deepest passions and its wildest unrest. It was a clarion blast, not a dreaming rhapsody, that lay coiled up in the paper she held in her hand.
@@ -234,7 +234,7 @@ My readers must pardon me if I give them Paula's poem, for without it they would
 > 那古堡粗砺的城堞，仍死死抵住来犯之敌，
 > 如同一道完好的堤堰，抵住那滔天巨浪的奔涌。
 > 然而次日清晨，日头辉光万丈地升起之时，
-> 雄强的休却在城头的岗位上，一伤心重之创而倒了下去；
+> 雄强的休却在城头的岗位上，心口受了重创而倒了下去；
 > 到了正午，那眼波灵动、心性快活的勇者拉乌尔（Raoul），
 > 把他的俊美与他的诙谐，一并给了敌人妒恨的飞镝。
 > 英勇的莫里斯（Maurice）随后也踉跄着倒下，鬓发之下是致命一伤，
@@ -330,7 +330,7 @@ The trembling eagerness of her tone it would be impossible to describe. Paula wa
 ===Chinese===
 这话里——又是以那种压抑着激切的声调说出来的——颇有某种东西，叫宝拉既惊且动。她往前探了探身，想看清这个如此强有力地向她搭话的女人的脸，可光线实在太暗。她所能辨认的，不过是一道额角的轮廓，上头罩着一顶紧紧的头巾之类的物事。
 「你说得恳切，」宝拉说，「我正喜欢这个。对一桩事业的忠贞，或对一桩所托的忠贞，原该唤起一切正直慷慨之心的同情与钦慕。倘若有一日，我竟被唤去要为这两者之中的任一个出力，我希望我的那一腔热忱，不至于全耗费在字句上头。」
-「你叫我欢喜，」那女人喃喃道，「你叫我欢喜；你可肯到我这儿来，让我讲一个故事给你听，与我今夜你给我们的这首诗相配？」
+「你叫我欢喜，」那女人喃喃道，「你叫我欢喜；你可肯到我这儿来，让我讲一个故事给你听，与你今夜给我们的这首诗相配？」
 她那语调里那种颤动的急切，简直无从描摹。宝拉为之震动。「倘若你肯告诉我你是谁，」宝拉说，「我必当设法前来。凡你愿意对我讲的，我都乐于一听。」
 「我原以为人人都晓得我是谁。」那女人答道；她把宝拉拉回前厅，把脸朝她转了过来。「随便哪一位都能告诉你，玛乔丽·哈姆林（Margery Hamlin）住在哪儿。」她说，「可别叫我失望，也别叫我等得太久。」说罢，她颔一颔首，露出一抹深沉而古怪的笑——那一笑，竟叫她那张苍老的脸近乎年轻了起来——便步入人群，从宝拉的视野中消失了。
 
@@ -338,4 +338,4 @@ The trembling eagerness of her tone it would be impossible to describe. Paula wa
 It was the woman whose nightly visits to the deserted home of the Japhas had once been the talk and was still the unsolved mystery of the town.
 
 ===Chinese===
-这正是那个女人——她夜夜探访雅法家那座空宅的举动，曾经是满城物议的话题，至今仍是这镇上一桩悬而未决的疑团。
+这正是那个女人——她夜夜探访杰法家那座空宅的举动，曾经是满城物议的话题，至今仍是这镇上一桩悬而未决的疑团。

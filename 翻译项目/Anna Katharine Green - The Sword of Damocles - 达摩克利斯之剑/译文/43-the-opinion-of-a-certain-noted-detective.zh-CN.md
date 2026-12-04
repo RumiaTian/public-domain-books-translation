@@ -19,7 +19,7 @@ Meanwhile Mr. Stuyvesant hasted on his way downtown and ere long made his appear
 "A detective, sir," explained Mr. Sylvester rising with forced composure; "a man upon whose judgment I have been told we may rely. Mr. Gryce, Mr. Stuyvesant."
 
 ===Chinese===
-与此同时，斯泰弗森特先生匆匆往城下赶去，不多时便出现在银行里。他看见西尔维斯特先生与伯特兰坐在董事会议室里，旁边还有一个体态丰盈、面庞光洁的男人，其面貌既觉陌生，又依稀叫人觉得在哪里见过。
+与此同时，斯泰弗森特先生匆匆往下城赶去，不多时便出现在银行里。他看见西尔维斯特先生与伯特兰坐在董事会议室里，旁边还有一个体态丰盈、面庞光洁的男人，其面貌既觉陌生，又依稀叫人觉得在哪里见过。
 
 「一位侦探，先生。」西尔维斯特先生强自镇定地站起身来解释道，「此人，据我所闻，其判断是可以信赖的。格莱斯先生（Mr. Gryce）——斯泰弗森特先生。」
 
@@ -115,7 +115,7 @@ Mr. Stuyvesant bowed, every wrinkle in his face manifesting itself with startlin
 "I should be loth to conclude that the robbery was committed by anyone but a stranger," remarked Mr. Stuyvesant; "but if these gentlemen concur in the statement you have just made, I am bound to acknowledge that I do not myself see how the theft could have been perpetrated by an outsider. Had the box itself been missing, it would be different. I remember my old friend Mr. A—, the president of the police department, telling me of a case where a box containing securities to the amount of two hundred thousand dollars, was abstracted in full daylight from the vaults of one of our largest banks; an act requiring such daring, the directors for a long time refused to believe it possible, until a detective one day showed them another box of theirs which he had succeeded in abstracting in the same way.1 But the vaults in that instance were in a less conspicuous portion of the bank than ours, besides to approach an open vault, snatch a box from it and escape, is a much simpler matter than to remain long enough to open a box and choose from its contents such papers as appeared most marketable. If a regular thief could do such a thing, it does not seem probable that he would. Nevertheless the most acute judgment is often at fault in these matters, and I do not pretend to have formed an opinion."
 
 ===Chinese===
-「我不愿遽然断定这桩窃案非外人所作。」斯泰弗森特先生说道，「可若这两位先生都赞同您方才所言，那我便不得不承认：我自己也看不出这窃案怎能由一个外人下手。倘或失窃的乃是匣子本身，自当别论。我记得老友警察局长 A—先生曾同我讲过一桩案子：一只装有二十万元有价证券的匣子，竟在大白天从本市一家最大银行的保险库里被取走；此举所需胆量之大，使诸位董事久久不信其可行，直到后来某日，一位侦探把另一只属于他们的匣子——他以同样手法成功窃出的匣子——摆到了他们眼前。1可那一桩案子里的保险库，所处位置原不似我们这间这般显眼；况且，走近一只大开的库、从里头抓走一只匣子再脱身，与久久停留、去打开一只匣子、再从其所盛中挑出最易脱手的票据——前者比之后者，实在是简单得多的事。纵然一个惯窃能做出这种事来，似也不致当真去做。然而此等事，再敏锐的判断也常常失手，我不敢妄称已有了定见。」
+「我不愿遽然断定这桩窃案非外人所作。」斯泰弗森特先生说道，「可若这两位先生都赞同您方才所言，那我便不得不承认：我自己也看不出这窃案怎能由一个外人下手。倘或失窃的乃是匣子本身，自当别论。我记得老友警察局长 A—先生曾同我讲过一桩案子：一只装有二十万元有价证券的匣子，竟在大白天从本市一家最大银行的保险库里被取走；此举所需胆量之大，使诸位董事久久不信其可行，直到后来某日，一位侦探把另一只属于他们的匣子——他以同样手法成功窃出的匣子——摆到了他们眼前。可那一桩案子里的保险库，所处位置原不似我们这间这般显眼；况且，走近一只大开的库、从里头抓走一只匣子再脱身，与久久停留、去打开一只匣子、再从其所盛中挑出最易脱手的票据——前者比之后者，实在是简单得多的事。纵然一个惯窃能做出这种事来，似也不致当真去做。然而此等事，再敏锐的判断也常常失手，我不敢妄称已有了定见。」
 
 ===Original===
 The detective who had listened to these words with marked attention, bowed his concurrence and asked if the bonds mentioned by Mr. Stuyvesant were all that had been found missing from the bank. If any of the other boxes had been opened, or if the contents of the safe itself had ever been tampered with.
@@ -305,7 +305,7 @@ The detective looked thoughtful. "I should like to see this Hopgood," said he.
 
 「可是在银行闭门与开门之间，必有那么一段时辰，看门人是独自与保险库相处的？」
 
-「早上七点之后，有两小时的工夫，他大概便是唯一留守之人。守夜人回家去了，霍普古德便忙着打扫银行，为之开市那一日的营生做准备。」
+「早上七点之后，有两小时的工夫，他大概便是唯一留守之人。守夜人回家去了，霍普古德便忙着打扫银行，为当日的营生做准备。」
 
 「守夜人与看门人彼此交情如何？」
 
@@ -421,7 +421,7 @@ With the disappearance of the last mentioned individual, Mr. Gryce peeped from b
 
 「您若要他来，立刻便可传他。」西尔维斯特先生说，「我之所以迟迟没叫，只是为着能从容地就其本职、就这桩窃案本身盘问他。前提是——您认为我独自一人插手此事是得当的？」
 
-「若有必要，您那位舍侄可以帮您。」那位处变不惊的侦探答道。「我倒想听听那个名叫霍普古德的人有何话为自己辩白。」说着，他又悄然滑回原来的位置。
+「若有必要，您那位侄儿可以帮您。」那位处变不惊的侦探答道。「我倒想听听那个名叫霍普古德的人有何话为自己辩白。」说着，他又悄然滑回原来的位置。
 
 ===Original===
 But Mr. Sylvester had scarcely reached out his hand to ring the bell by which he usually summoned the janitor, when the agent of Hicks, Saltzer & Co. came in. It was an interruption that demanded instant attention. Saluting the gentleman with his usual proud reserve, he drew his attention to the box lying upon the table.
@@ -617,7 +617,7 @@ And Hopgood unused to sarcasm from those lips, drew himself together, and with o
 ===Chinese===
 那人一惊，瞧了瞧西尔维斯特先生那张煞白却强自镇定的脸，似乎被所见之色触到了什么，便不再作声。
 
-「您现在把这件事看得太重，正如您当年也把它看得太重——可这件事唯一的根由，原不过是一桩误会，如我所说，是极易解释清楚的。眼下冒出来的这桩事，便没那么明白了。三只匣子被人开过，其中一只少了若干值钱之物。你可有丝毫线索，能助我们追查那罪魁？」
+「你现在把这件事看得太重，正如你当年也把它看得太重——可这件事唯一的根由，原不过是一桩误会，如我所说，是极易解释清楚的。眼下冒出来的这桩事，便没那么明白了。三只匣子被人开过，其中一只少了若干值钱之物。你可有丝毫线索，能助我们追查那罪魁？」
 
 「没有，先生。」口吻十分谦卑，霍普古德下意识朝门口退去。
 
@@ -715,7 +715,7 @@ The director paused, looked a trifle astonished, but held out his hand not only 
 
 「那是，那是，自然。」那位董事忙忙地张罗起自己的外套和礼帽。
 
-西尔维斯特先生目送他，神情越发哀戚。「斯泰弗森特先生，」当对方已穿戴整齐、立在他面前预备上街时，他开口道，「你我向来交情深厚，彼此之间除了最为融洽的情谊，再无别物。你能否恕我冒昧——临别之际，与你握一握手，道一声好走？」
+西尔维斯特先生目送他，神情越发哀戚。「斯泰弗森特先生，」当对方已穿戴整齐、立在他面前预备上街时，他开口道，「您我向来交情深厚，彼此之间除了最为融洽的情谊，再无别物。您能否恕我冒昧——临别之际，与您握一握手，道一声好走？」
 
 那位董事一怔，似有几分诧异，可伸出手来时，不仅热忱，还带着显而易见的情谊。
 

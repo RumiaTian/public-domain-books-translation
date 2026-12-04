@@ -30,7 +30,7 @@ The Circe system, of which Warlock was the second of three planets, had first be
 
 So an alarming one concerning Circe (a yellow sun such as Sol) and her three planets was not so rare. Witch, the world nearest in orbit to Circe, was too hot for human occupancy without drastic and too costly world-changing. Wizard, the third out from the sun, was mostly bare rock and highly poisonous water. But Warlock, swinging through space between two forbidding neighbors, seemed to be just what the settlement board ordered.
 ===Chinese===
-再有就是那些「梦」——营地里讨论和争执的头号题目。沙恩拍掉靴子上的粗沙，琢磨起这些梦来。它们到底存不存在？只要你斩钉截铁地表示赞成或反对那头一位降船踏上此星的侦察员报告过的那种怪梦，随时都能挑起一场争论。
+再有就是那些“梦”——营地里讨论和争执的头号题目。沙恩拍掉靴子上的粗沙，琢磨起这些梦来。它们到底存不存在？只要你斩钉截铁地表示赞成或反对那头一位降船踏上此星的侦察员报告过的那种怪梦，随时都能挑起一场争论。
 
 喀耳刻星系共有三颗行星，沃洛克位居第二。四年前，受勘测队差遣、单枪匹马独自远航的探险者之一初次勘测了这里。谁都知道，先遣侦察员是一帮怪人，几乎算是地球人种里的一支变种——他们的报告里尽是些离奇的见闻。
 
@@ -75,14 +75,14 @@ Garth Thorvald, a far less impressive﻿—one could say “smudged”﻿—copy
 ===Chinese===
 当然，那一两分钟里生出的那些狂想，在随后的几个月里一桩也没有成真。它们八成从头起，就跟头一位侦察员在沃洛克报告的那些梦一样狂乱。此刻沙恩想起自己那段孩子气的指望、那股自许能成大事的半吊子信心，不由得咧嘴苦笑。勘测营地里只有一个托尔瓦德留意过沙恩的存在——那就是加斯。
 
-加斯·托尔瓦德活脱是他哥哥的一份翻版，只是逊色得多——简直可以说是「走了样」。拉格纳从不摆架子，加斯却昂首阔步、骄横逼人；他是头一回出任务的见习生，一门心思想让沙恩明白：一个卖苦力的帮工与一名未来的军官之间，横着一道永远跨不过去的鸿沟。仿佛从两人初次见面起，他就摸透了窍门，知道怎样才能把沙恩的日子变成煎熬。
+加斯·托尔瓦德活脱是他哥哥的一份翻版，只是逊色得多——简直可以说是“走了样”。拉格纳从不摆架子，加斯却昂首阔步、骄横逼人；他是头一回出任务的见习生，一门心思想让沙恩明白：一个卖苦力的帮工与一名未来的军官之间，横着一道永远跨不过去的鸿沟。仿佛从两人初次见面起，他就摸透了窍门，知道怎样才能把沙恩的日子变成煎熬。
 
 ===Original===
 Now, in this slit of valley well away from the domes, Shann’s fists balled. He pounded them against the earth in a way he had so often hoped to plant them on Garth’s smoothly handsome face, his well-muscled body. One didn’t survive the Dumps of Tyr without learning how to use fists, and boots, and a list of tricks they didn’t teach in any academy. He had always been sure that he could take Garth if they mixed it up. But if he had loosed the tight rein he had kept on his temper and offered that challenge, he would have lost his chance with Survey. Garth had proved himself able to talk his way out of any scrape, even minor derelictions of duty, and he far outranked Shann. The laborer from Tyr had had to swallow all that the other could dish out and hope that on his next assignment he would not be a member of young Thorvald’s team. Though, because of Garth Thorvald, Shann’s toll of black record marks had mounted dangerously high and each day the chance for any more duty tours had grown dimmer.
 
 Shann laughed, and the sound was ugly. That was one thing he didn’t have to worry about any longer. There would be no other assignments for him, the Throgs had seen to that. And Garth﻿ ﻿… well, there would never be a showdown between them now. He stood up. The Throg ship had disappeared; they could push on.
 ===Chinese===
-此刻，在这条远离穹顶群、狭如缝隙的山谷里，沙恩的双拳攥紧了。他把拳头往地上一擂又一擂，那股劲头，正是他多少回盼着砸在加斯那张光洁俊脸上、那副结实身坯上的。在提尔的垃圾场活不下来的人，必定学会了使拳脚、用靴尖，外加一串任何学府都不教的损招。他一直自信，真要混战一场，他能收拾了加斯。可只要他松开一直勒紧脾气的缰绳、递出那封战书，他在勘测队的机会就算完了。加斯早证明过，多大的乱子他都能凭一张嘴滑过去，连小小的玩忽职守也不在话下，何况他的级别远在沙恩之上。这个提尔来的劳工只有全盘咽下对方端上来的一切，只盼下一回派差，别再编进小托尔瓦德的队里。尽管因为加斯·托尔瓦德，沙恩记过簿上的黑账已经涨到了危险的高度，再出勤任差的日子也一天比一天黯淡。
+此刻，在这条远离穹顶群、狭如缝隙的山谷里，沙恩的双拳攥紧了。他把拳头往地上一擂又一擂，那股劲头，正是他多少回盼着砸在加斯那张光洁俊脸上、那副结实身坯上的。在提尔的垃圾场活下来的人，无一不学会了使拳脚、用靴尖，外加一串任何学府都不教的损招。他一直自信，真要混战一场，他能收拾了加斯。可只要他松开一直勒紧脾气的缰绳、递出那封战书，他在勘测队的机会就算完了。加斯早证明过，多大的乱子他都能凭一张嘴滑过去，连小小的玩忽职守也不在话下，何况他的级别远在沙恩之上。这个提尔来的劳工只有全盘咽下对方端上来的一切，只盼下一回派差，别再编进小托尔瓦德的队里。尽管因为加斯·托尔瓦德，沙恩记过簿上的黑账已经涨到了危险的高度，再出勤任差的日子也一天比一天黯淡。
 
 沙恩笑了，那笑声很难听。至少有一桩事，他再不用操心了。他不会再有别的派差了——斯罗格人替他把这条路断得干干净净。至于加斯……唉，他们之间那场迟早要来的摊牌，如今是永远等不到了。他站起身。斯罗格飞船已经无影无踪，可以继续赶路了。
 
@@ -116,7 +116,7 @@ A sharp sting on the back of one hand made that purpose only too clear to Shann,
 ===Original===
 Shann faced the problem of his own breakfast. He had had the immunity shots given to all members of the team, and he had eaten game brought in by exploring parties and labeled “safe.” But how long he could keep to the varieties of native food he knew was uncertain. Sooner or later he must experiment for himself. Already he drank the stream water without the aid of purifiers, and so far there had been no ill results from that necessary recklessness. Now the stream suggested fish. But instead he chanced upon another water inhabitant which had crawled up on land for some obscure purpose of its own. It was a sluggish scaled thing, an easy victim to his club, with thin, weak legs it could project at will from a finned and armor-plated body.
 ===Chinese===
-沙恩面对起自己的早餐问题。全队成员都打过的免疫针他也打了，勘探分队带回、贴着「安全」标签的野味他也吃过。可他叫得出名目的这几样土产食物能撑多久，实在没个准数。早晚他得亲自试验。他已经不用净化剂、直接喝上了溪水，到如今，这番必要的莽撞尚未招来任何恶果。眼下，溪水让他想到了鱼。不想他却撞上了另一位水族——它为了某种只有它自己才清楚的缘故爬上了岸。那是个披鳞的迟钝家伙，一对细弱的小腿能随意从带鳍的装甲躯体里探出来，一棒下去便轻松毙命。
+沙恩面对起自己的早餐问题。全队成员都打过的免疫针他也打了，勘探分队带回、贴着“安全”标签的野味他也吃过。可他叫得出名目的这几样土产食物能撑多久，实在没个准数。早晚他得亲自试验。他已经不用净化剂、直接喝上了溪水，到如今，这番必要的莽撞尚未招来任何恶果。眼下，溪水让他想到了鱼。不想他却撞上了另一位水族——它为了某种只有它自己才清楚的缘故爬上了岸。那是个披鳞的迟钝家伙，一对细弱的小腿能随意从带鳍的装甲躯体里探出来，一棒下去便轻松毙命。
 
 ===Original===
 Shann offered the head and guts to Togi, who had abandoned the wasp nest. She sniffed in careful investigation and then gulped. Shann built a small fire and seared the firm greenish flesh. The taste was flat, lacking salt, but the food eased his emptiness. Enheartened, he started south, hoping to find water sometime during the morning.
@@ -134,7 +134,7 @@ He crept on his hands and knees to nearby brush cover, heading toward the source
 
 Lying flat, with branches forming a screen over him, the Terran gazed out on a stretch of grassland which sloped at a fairly steep angle to the south and which must lead to a portion of countryside well below the level he was now traversing.
 ===Chinese===
-就在沙恩跪在泉池边洗漱时，他听见了克拉克鸟的喧噪。离开湖谷以来，飞行器的动静他再没见过、也没听见过。可此刻那噪声越涨越高、震耳欲聋，他料想附近有一片不小的聚居地，而住户们已经全然惊起了。
+就在沙恩跪在泉池边洗漱时，他听见了克拉克鸟的喧噪。离开湖谷以来，这些飞兽的动静他再没见过、也没听见过。可此刻那噪声越涨越高、震耳欲聋，他料想附近有一片不小的聚居地，而住户们已经全然惊起了。
 
 他手脚并用，爬进附近的灌木丛，朝那阵骚动的源头挪去。要是克拉克鸟通报的是一支斯罗格侦察队，他非得知道不可。
 
@@ -163,7 +163,7 @@ The Throg ship came up in a burst of speed, and Shann waited tensely for some co
 
 Shann felt sick inside. Now the Terran scout had lost any advantage and perhaps all hope. The Throgs could box the other in, cut the downed ship to pieces with their energy beams. He wanted to crawl away and not witness this last disaster for his kind. But some stubborn core of will kept him where he was.
 ===Chinese===
-斯罗格飞船猛然加速逼近，沙恩紧张地等着侦察船的回手。那种小巧神速的地球飞船，向来谨慎地配着武器，就体型而论杀伤力足有三倍之多。他确信那艘地球飞船足可同斯罗格人分庭抗礼，甚至能把敌人送终。可那支铅笔般斜倚的侦察船身上，没有半点火光。斯罗格飞机警惕地兜着圈，显然在提防一个陷阱。它两次朝来路疾退。待它第二回退罢归来时，又一架同类现身了，衬着琥珀色的天空，像一枚小小的黑色钱币。
+斯罗格飞船猛然加速逼近，沙恩紧张地等着侦察船的回手。那种小巧神速的地球飞船，向来谨慎地配着武器，就体型而论杀伤力足有三倍之多。他确信那艘地球飞船足可同斯罗格人分庭抗礼，甚至能把敌人送终。可那支铅笔般斜倚的侦察船身上，没有半点火光。斯罗格飞行器警惕地兜着圈，显然在提防一个陷阱。它两次朝来路疾退。待它第二回退罢归来时，又一架同类现身了，衬着琥珀色的天空，像一枚小小的黑色钱币。
 
 沙恩心里一阵发呕。此刻地球侦察船已尽失优势，或许也失尽了一切指望。斯罗格人能把它围死，用能量束把这艘跌落的飞船切成碎片。他想爬开，不去目睹本种族的这最后一场灾难。可意志深处某个固执的核，把他钉在了原地。
 
@@ -181,7 +181,7 @@ Through watery blurs he made out the Throg ship, not swinging now in serene indi
 
 The Terran had taken one Throg with him. Shann rubbed again at his eyes, just barely able to catch a glimpse of the second ship flashing away westward. Perhaps it was only his impaired sight, but it appeared to him that the Throg followed an erratic path, either as if the pilot feared to be caught by a second shot, or because that ship had also suffered some injury.
 ===Chinese===
-透过水汪汪的泪光，他辨出了那艘斯罗格飞船——它再不能那般安然无视沃洛克的重力、从容摆动了，而是像狂风里卷起的一片落叶，头尾翻滚着横过天空。它的边缘磕在铁锈红的崖壁上，弹起来，随即皱缩变形。然后它栽落下来，砸在离那个冒烟的弹坑约半英里远处——坑里躺着地球飞船血肉模糊的残骸。那艘残废侦察船的驾驶员，临了必定下了一着孤注一掷的险棋，把自己的船做了饵，布下陷阱。
+透过水汪汪的泪光，他辨出了那艘斯罗格飞船——它再不能那般安然无视沃洛克的重力、从容摆动了，而是像狂风里卷起的一片落叶，头尾翻滚着横过天空。它的边缘磕在铁锈红的崖壁上，弹起来，随即皱缩变形。然后它栽落下来，砸在离那个冒烟的弹坑约半英里远处——坑里躺着地球飞船支离破碎的残骸。那艘残废侦察船的驾驶员，临了必定下了一着孤注一掷的险棋，把自己的船做了饵，布下陷阱。
 
 那个地球人临走拉上了一个斯罗格人垫背。沙恩又揉了揉眼睛，恰好来得及瞥见第二架飞船向西面闪电般遁走。或许只是他的视力受了损，可在他看来，那斯罗格飞船飞得歪歪斜斜，要么是驾驶员生怕再挨上一发，要么就是那艘船也挂了彩。
 

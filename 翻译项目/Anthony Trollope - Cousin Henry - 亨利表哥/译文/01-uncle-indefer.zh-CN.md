@@ -206,7 +206,7 @@ Mr. Indefer Jones, who was now between seventy and eighty years old, was a gentl
 Isabel had so endeared herself to him that before she had been two years in the house she was the young mistress of the place. Everything that she did was right in his eyes. She might have anything that she would ask, only that she would ask for nothing. At this time the cousin had been taken into an office in London, and had become—so it was said of him—a steady young man of business. But still, when allowed to show himself at Llanfeare, he was unpalatable to them all—unless it might be to the old Squire. It was certainly the case that in his office in London he made himself useful, and it seemed that he had abandoned that practice of running into debt and having the bills sent down to Llanfeare which he had adopted early in his career.
 
 ===Chinese===
-因德弗·琼斯先生（Mr. Indefer Jones）如今已是七十开外、将近八十的年纪。他这一辈子都为一桩事搅得心神不宁：那分他生于其上、长于其中、也注定要守着它终老的祖传产业——而它的日后归宿，偏偏命定要由他一人全权做主。在他出生之前，他祖父在世的时候，正当他父亲将娶未娶之际，这份产业便限定承继到了他的名下。可是这限定没有再往下续。这位因德弗·琼斯始终没有等来将娶的时辰，而先前那位老人家挥霍成性，手头常年短缺，觉得没有限定继承倒更自在些。他儿子也时时被他劝动，同他一道筹款押借。这样，不但在他自己成了产业的主人之后，甚至在他父亲去世之前，兰菲尔该归何处的问题就已经逼上他的心头。到五十岁上，他发觉自己尚无妻室，看光景也不会娶了。他弟弟亨利那时还在世；可是亨利早已羞辱了门楣——他同一个有夫之妇私奔，待那女人离婚之后娶了她，从此流连于赛马场与台球房，在他哥哥因德弗眼里面目可憎到了极点。尽管如此，这桩婚事生下的那个男孩——又一个小亨利——受教育的费用却是由他出的，偶尔也被接来兰菲尔住住。这孩子在宅里讨不到一个人的欢喜，人们看出他是个狡黠的孩子，惯会撒谎，连宅子上的仆人们都说，这孩子不像兰菲尔的琼斯家的人。后来便到了伊莎贝尔被送来兰菲尔的年月。那之前，亨利已经为一桩并非无足轻重的过失被牛津打发走了，乡绅便对自己也对旁人放出话来：兰菲尔永远不落进他的手掌。
+因德弗·琼斯先生（Mr. Indefer Jones）如今已是七十开外、将近八十的年纪。他这一辈子都为一桩事搅得心神不宁：那份他生于其上、长于其中、也注定要守着它终老的祖传产业——而它的日后归宿，偏偏命定要由他一人全权做主。在他出生之前，他祖父在世的时候，正当他父亲将娶未娶之际，这份产业便限定承继到了他的名下。可是这限定没有再往下续。这位因德弗·琼斯始终没有等来将娶的时辰，而先前那位老人家挥霍成性，手头常年短缺，觉得没有限定继承倒更自在些。他儿子也时时被他劝动，同他一道筹款押借。这样，不但在他自己成了产业的主人之后，甚至在他父亲去世之前，兰菲尔该归何处的问题就已经逼上他的心头。到五十岁上，他发觉自己尚无妻室，看光景也不会娶了。他弟弟亨利那时还在世；可是亨利早已羞辱了门楣——他同一个有夫之妇私奔，待那女人离婚之后娶了她，从此流连于赛马场与台球房，在他哥哥因德弗眼里面目可憎到了极点。尽管如此，这桩婚事生下的那个男孩——又一个小亨利——受教育的费用却是由他出的，偶尔也被接来兰菲尔住住。这孩子在宅里讨不到一个人的欢喜，人们看出他是个狡黠的孩子，惯会撒谎，连宅子上的仆人们都说，这孩子不像兰菲尔的琼斯家的人。后来便到了伊莎贝尔被送来兰菲尔的年月。那之前，亨利已经为一桩并非无足轻重的过失被牛津打发走了，乡绅便对自己也对旁人放出话来：兰菲尔永远不落进他的手掌。
 
 伊莎贝尔把他哄得疼爱到了这般地步：进这宅子还不满两年，她已是这地方年轻的主妇。她做的事样样在他眼里都对。她要什么本都可以有，只可惜她什么也不肯要。这时候那位表哥已经被送进伦敦一家办事处做事，据人们说他已经成了个安分踏实的办事年轻人。可即便容他到兰菲尔来露面，他仍然叫人人看着倒胃口——老乡绅或许算个例外。他在伦敦的办事处里确实还顶用，这也是实情；而且看来他早年那套赊欠成风、把账单一路寄到兰菲尔来兑付的做派，如今也撇下了。
 
@@ -254,4 +254,4 @@ But his anger with her was never enduring; and, indeed, before the time at which
 
 “你想想，我能为你办的这样少，这叫我思量起来难道不心惊？我说不定还能活两年，一年能省下六七百镑。我已经在田庄上设定了一笔四千镑的抵押。这份产业说到底只是个小东西；——一年还到不了一千五百镑。”
 
-“卖马的事，我听也不要听，这话就到此为止。二十年来，您天天由人陪着在庄子上转一圈，叫我眼看着变了样，我会受不了的。您能尽的心力都尽到了，如今就把一切交在上帝手里吧。求您——求您别再谈这个了。您哪里知道，他得了它该有多么乐意呢！”
+“卖马的事，我听也不要听，这话就到此为止。二十年来，您天天由人陪着在庄子上转一圈，叫我眼看着变了样，我会受不了的。您能尽的心力都尽到了，如今就把一切交在上帝手里吧。求您——求您别再谈这个了。您哪里知道，我有多乐意让给他呢！”

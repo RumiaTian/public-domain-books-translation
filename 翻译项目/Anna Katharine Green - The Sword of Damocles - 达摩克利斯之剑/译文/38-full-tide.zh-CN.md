@@ -12,7 +12,7 @@ Man thinks he is strong, and lays his foundations, raises his walls, and dreams 
 
 人总以为自己是坚强的，便奠定根基、砌起墙垣、梦想着塔楼落成之日的样子，却不曾计算狂风的力量，也不曾提防那暗中漫上来的水——它们往往在那节节高升的建筑未及竣工之前，便把它夷为平地。西尔维斯特先生以一只坚定的手，把全世界所能给予、而那一刻在他看来也最为珍贵、最为美好的那一桩欢乐，从自己心头推开去的时候，他以为这场挣扎已经结束，胜利已经赢到手了。其实它甚至还未开始。待到下一次他与宝拉见面，他便被这一事实猛然惊醒。她刚从斯泰弗森特小姐那里过来，朋友那份自己都未全然领悟的喜悦，映在她脸上，与此同时，还有一种他无法理解的神情——这神情搅动着他、缠住他不放，直到他觉得不能不问一声：在她这短短的拜访里，可还遇见了别的什么旧日相知。
 
-「是的，」她说着，窘迫地红了脸。「恩赛恩先生也在那里，出人意料。」
+「是的，」她说着，窘迫地红了脸。「恩赛先生也在那里，出人意料。」
 
 ===Original===
 It is comparatively easy to restrain your own hand from snatching at a treasure you greatly covet, but it is much more difficult to behold another and a lesser one grasp and carry it away before your eyes. He succeeded in hiding the shadow that oppressed him, but he was constrained to recognize the sharpness of the conflict that was about to be waged in the recesses of his own breast. A conflict, because he knew that a lift of his finger, or a glance of his eye would decide the matter then, while in a week, perhaps, the glamour of a young sunshiny love, would have worked its inevitable result, and the happiness that had so unexpectedly startled upon him in his monotonous and sombre path, would have wandered forever out of his reach.
@@ -36,7 +36,7 @@ With this glorious woman at his side, life would be new indeed, and if new why n
 Meanwhile, society with its innumerable demands, had drawn the beautiful young girl within its controlling grasp. She must go here, she must go there; she must lend her talents to this, her beauty to that. Before she had decided whether she ought to remain in the city a week, two had flown by, and in all this time Mr. Ensign had been ever at her side, brightening in her own despite, hours which might else have been sad, and surrounding her difficult path with proofs of his silent and wary devotion. A golden net seemed to be closing around her, and, though as yet, she had given no token of a special recognition of her position, Miss Belinda betrayed by the uniform complacence of her demeanor, that she for one regarded the matter as effectually settled.
 
 ===Chinese===
-与此同时，社交界那无数的召唤，已把这个美丽的少女攥进了它无所不在的掌心。她得到这里去，她得到那里去；她的才华要借给这一桩，她的美貌要借给那一桩。她还未拿定主意自己究竟要不要在城里再留一周，两周便已飞逝而过；而在所有这段日子里，恩赛恩先生始终伴随在她身侧，将她那些本可能愁闷的时辰——纵然她并不情愿——一一照得亮堂堂的，又以他那无声而警觉的殷勤，处处为她艰难的路途铺下凭据。一张金色的网似乎正在她四周合拢；而贝琳达小姐呢，虽然宝拉至今未对她这份处境有丝毫特别的首肯表示，却以一种始终如一的怡然神色，泄露了她至少是把这事看作已经定下了的。
+与此同时，社交界那无数的召唤，已把这个美丽的少女攥进了它无所不在的掌心。她得到这里去，她得到那里去；她的才华要借给这一桩，她的美貌要借给那一桩。她还未拿定主意自己究竟要不要在城里再留一周，两周便已飞逝而过；而在所有这段日子里，恩赛先生始终伴随在她身侧，将她那些本可能愁闷的时辰——纵然她并不情愿——一一照得亮堂堂的，又以他那无声而警觉的殷勤，处处为她艰难的路途铺下凭据。一张金色的网似乎正在她四周合拢；而贝琳达小姐呢，虽然宝拉至今未对她这份处境有丝毫特别的首肯表示，却以一种始终如一的怡然神色，泄露了她至少是把这事看作已经定下了的。
 
 ===Original===
 The success which Bertram had met in his first visit at Mr. Stuyvesant's, was not the least agitating factor in this fortnight's secret history. He was too much a part of the home life at Mr. Sylvester's, not to make the lightest thrill of his frank and sensitive nature felt by all who invaded its precincts. And he was in a state of repressed expectancy at this time, that unconsciously created an atmosphere about him of vague but restless excitement. The hearts of all who encountered his look of concentrated delight, must unconsciously beat with his. A strain sweeter than his old-time music was in his voice. When he played upon the piano, which was but seldom, it was as if he breathed out his soul before the holy images. When he walked, he seemed to tread on air. His every glance was a question as to whether this great joy, for which he had so long and patiently waited, was to be his?
@@ -60,7 +60,7 @@ Suddenly there came an evening when the force of the spell that held all these v
 "The wealth of the Indies is slipping from my grasp," was his passionate exclamation, as he rode through the lighted streets. "I cannot see it go; if she can care more for me than for this sleek, merry-hearted young fellow, she shall. I know that my love is to his, what the mighty ocean is to a placid lake, and with such love one ought to be panoplied as with resisting steel."
 
 ===Chinese===
-忽然间，到了这样一个夜晚：那把所有这些各各不同的心都锁住的咒语之力，终于绷断。那是斯泰弗森特小姐一位女友家中将要举办的一场极雅致的私家晚会的夜晚。伯特兰已正式取得西塞莉父亲的允准，充任女儿的伴护，这件事一下子把他从一个满怀指望的梦中人，变成了一个下定决心要开口、要当场知晓自己命运的男人。宝拉也已应承在晚会里出演一个节目；眼看她那装束得纤巧动人的身影，与恩赛恩先生一同出门而去，这便是西尔维斯特先生心胸之中那暗暗涨起、缓缓汇集的潮水里，最后落下的一滴。于是，借着他整个决断天性的一朝倾泻，他迈步上楼，换上晚装，从容地跟着他们，往他们前去的地方去了。
+忽然间，到了这样一个夜晚：那把所有这些各各不同的心都锁住的咒语之力，终于绷断。那是斯泰弗森特小姐一位女友家中将要举办的一场极雅致的私家晚会的夜晚。伯特兰已正式取得西塞莉父亲的允准，充任女儿的伴护，这件事一下子把他从一个满怀指望的梦中人，变成了一个下定决心要开口、要当场知晓自己命运的男人。宝拉也已应承在晚会里出演一个节目；眼看她那装束得纤巧动人的身影，与恩赛先生一同出门而去，这便是西尔维斯特先生心胸之中那暗暗涨起、缓缓汇集的潮水里，最后落下的一滴。于是，借着他整个决断天性的一朝倾泻，他迈步上楼，换上晚装，从容地跟着他们，往他们前去的地方去了。
 
 「印度的全部财富正从我手里溜走。」马车驶过灯火辉煌的街道时，他这样激情难抑地喊出声来。「我不能眼睁睁看着它走；只要她对我的情意能胜过对这个油头滑脑、心思快活的年轻人的，她便会是我的。我知道我的爱比起他的爱，正如浩瀚的大洋比起一泓平静的湖水；既有这般的爱相护，一个人便该如披着一身拒敌的钢甲。」
 
@@ -120,13 +120,13 @@ Well, for a smile it certainly does credit to his wit, but one cannot live upon 
 Mr. Sylvester drew a deep breath and let his eyes fall, when suddenly a hum ran through the audience about him, and looking quickly up, he beheld Mr. Ensign dressed in full cavalier costume, standing behind the musing maiden with a half merry, half tender gleam upon his face, that made the thickly beating heart of his rival shrink as if clutched in an iron vise. What followed, he heard as we do the words of a sentence read to us from the judge's seat. The cavalier spoke first and a thousand dancing colors seemed to flash in the merry banter that followed.
 
 ===Chinese===
-西尔维斯特先生深深吸了一口气，垂下了眼帘，忽然一阵嗡嗡的低语从他四围的听众里传开，他急忙抬眼一望，只见恩赛恩先生一身十足的骑士装束，立在那位出神的少女身后，脸上带着一抹半是戏谑、半是柔情的微光，这微光直叫他这位对手怦怦急跳的心紧缩起来，仿佛被一只铁钳攥住了。其后所发生的一切，他听在耳中，正如我们听法官座上宣读给我们听的一句判词。那骑士先开了口，接着那一番俏皮的打趣里，似乎闪过一千种跳动的色彩。
+西尔维斯特先生深深吸了一口气，垂下了眼帘，忽然一阵嗡嗡的低语从他四围的听众里传开，他急忙抬眼一望，只见恩赛先生一身十足的骑士装束，立在那位出神的少女身后，脸上带着一抹半是戏谑、半是柔情的微光，这微光直叫他这位对手怦怦急跳的心紧缩起来，仿佛被一只铁钳攥住了。其后所发生的一切，他听在耳中，正如我们听法官座上宣读给我们听的一句判词。那骑士先开了口，接着那一番俏皮的打趣里，似乎闪过一千种跳动的色彩。
 
 ===Original===
 That was not all, but it was all that Mr. Sylvester heard. Hastily retreating, he went out into the corridor and ere long found himself in the conservatory. He felt shaken; felt that he could not face all this unmoved. He knew he had been gazing at a play; that because this Florentine maiden looked at her lover with coyness, gentleness, tenderness perhaps, it did not follow that she, his Paula, loved the real man behind this dashing cavalier. But the possibility was there, and in his present frame of mind could not be encountered without pain. He dared not stay where men's eyes could follow him, or women's delicate glances note the heaving of his chest.
 
 ===Chinese===
-那还并不是全部，可那已是西尔维斯特先生所听见的全部了。他匆匆退了出来，走到走廊上，不久便发现自己已身在花房之中。他觉得自己在发抖；觉得自己无法心如止水地面对这一切。他明白自己方才凝望的不过是一出戏；这位佛罗伦萨少女以含羞、温柔、也许是柔情的眼光看向她的恋人，并不就等于——他的宝拉——会爱上这位神气活现的骑士背后那个真实的男子。可那种可能性毕竟摆在那里，而以他此刻的心境，要去面对它，便不能不痛。他不敢再留在那种地方，让男人们的目光追着他、让女人们那细腻的瞥视留意到他胸口的起伏。
+那还并不是全部，可那已是西尔维斯特先生所听见的全部了。他匆匆退了出来，走到走廊上，不久便发现自己已身在花房之中。他觉得自己在发抖；觉得自己无法心如止水地面对这一切。他明白自己方才凝望的不过是一出戏；这位佛罗伦萨少女以含羞、温柔、也许是柔情的眼光看向她的恋人，并不就等于她——他的宝拉——会爱上这位神气活现的骑士背后那个真实的男子。可那种可能性毕竟摆在那里，而以他此刻的心境，要去面对它，便不能不痛。他不敢再留在那种地方，让男人们的目光追着他、让女人们那细腻的瞥视留意到他胸口的起伏。
 
 ===Original===
 He had in the last three hours given himself over so completely to hope. He realized it now though he would not have believed it before. With man's usual egotism he had felt that it was only necessary for him to come to a decision, to behold all else fall out according to his mind. He had forgotten for the nonce the power of a youthful lover, eager to serve, ready to wait, careful to press his way at every advantage. He could have cursed himself for the folly of his delay, as he strode up and down among the flowering shrubs in the solitude which the attractions of the play created.
@@ -148,7 +148,7 @@ A vigorous clapping, followed by a low gush of music, woke him at last to the re
 Bertram was speaking ordinary words no doubt, words suited to the occasion and the time, but his voice was attuned to the beatings of his long repressed heart, while the bend of his proud young head and the glance of his yearning eye were more eloquent than speech, of the leaning of his whole nature in love and protection towards the dainty, flushing creature at his side. It was a sight to make old hearts young and a less happy lover sick with envy. In spite of his gratification at his nephew's success, Mr. Sylvester's brow contracted, and it was with difficulty he could subdue himself into the appearance of calm benevolence necessary to pass them with propriety. Had it been Paula and Mr. Ensign!
 
 ===Chinese===
-伯特兰所说的无疑都是些寻常话语，与此时此地相称的话；可他的嗓音，已调到了他那颗久受压抑的心的搏动之上，而他那只肯俯就的年轻的头颅一弯、那渴盼的目光一转，都比言语更有雄辩之力，道尽了他整个天性朝着爱与守护、朝着他身边那个纤巧而涨红了脸的可人儿那一面的倾侧。这是一幅叫老迈之心返老还童、叫不那么如意恋人妒得心头发酸的情景。纵然他为侄儿的得手而感到欣慰，西尔维斯特先生的眉头还是皱了起来；他费了好大的劲，才把自己强压下去，强压出那副要得体地从他们身旁走过所必需的、平静而慈和的神色。倘若那是宝拉和恩赛恩先生呢！
+伯特兰所说的无疑都是些寻常话语，与此时此地相称的话；可他的嗓音，已调到了他那颗久受压抑的心的搏动之上，而他那只肯俯就的年轻的头颅一弯、那渴盼的目光一转，都比言语更有雄辩之力，道尽了他整个天性朝着爱与守护、朝着他身边那个纤巧而涨红了脸的可人儿那一面的倾侧。这是一幅叫老迈之心返老还童、叫不那么如意恋人妒得心头发酸的情景。纵然他为侄儿的得手而感到欣慰，西尔维斯特先生的眉头还是皱了起来；他费了好大的劲，才把自己强压下去，强压出那副要得体地从他们身旁走过所必需的、平静而慈和的神色。倘若那是宝拉和恩赛先生呢！
 
 ===Original===
 He did not know how it was that he managed to find her at last. But just as he was beginning to realize that wisdom demanded his departure from this scene, he suddenly came upon her sitting with her face turned toward the crowd and waiting—for whom? He had never seen her look so beautiful, possibly because he had never before allowed himself to gaze upon her with a lover's eyes. She had exchanged her piquant Roman costume for the pearl gray satin in which Ona had delighted to array her, and its rich substance and delicate neutral tint harmonized well with the amber brocade of the curtain against which she sat.
@@ -180,7 +180,7 @@ But he had not taken two steps before he paused. Mr. Ensign was approaching.
 "You utter a deeper truth than you realize," returned that gentleman, with a grave emphasis meant rather for her ears than his. "It is the curse of mortals to overrate their strength in the face of great temptations. I am no exception to the rule." And with a second bow that included this apparently triumphant lover within its dignified sweep, he calmly proceeded upon his way, and in a few moments had left the house.
 
 ===Chinese===
-可他还没走上两步，便停住了脚。恩赛恩先生正朝这边走来。
+可他还没走上两步，便停住了脚。恩赛先生正朝这边走来。
 
 「西尔维斯特先生！您比故事里那位老婆子还糟——她口口声声说自己不肯、说什么也不会有人劝得动她去——结果*去*了。」
 
@@ -190,4 +190,4 @@ But he had not taken two steps before he paused. Mr. Ensign was approaching.
 Mr. Ensign, who for all his careless disposition, was quick to recognize depths in others, stared after his commanding figure until he had disappeared, then turned and looked at Paula. Why did his heart sink, and the lights and joy and promise of the evening seem to turn dark and shrivel to nothing before his eyes!
 
 ===Chinese===
-恩赛恩先生虽说性情随和，却素来机敏，最善于识别旁人身上那种深邃之处；他目送那威严的身影，直至其消失不见，才转过头来看着宝拉。为什么他的心为之一沉，为什么今夜那一片灯火、那一片欢欣、那一片应许，在他眼前竟仿佛一下子暗下去、缩成乌有！
+恩赛先生虽说性情随和，却素来机敏，最善于识别旁人身上那种深邃之处；他目送那威严的身影，直至其消失不见，才转过头来看着宝拉。为什么他的心为之一沉，为什么今夜那一片灯火、那一片欢欣、那一片应许，在他眼前竟仿佛一下子暗下去、缩成乌有！

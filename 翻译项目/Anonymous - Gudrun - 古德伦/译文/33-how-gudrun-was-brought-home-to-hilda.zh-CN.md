@@ -829,7 +829,7 @@ Then Ortwin went with his sister
  never this forget﻿—
 
 ===Chinese===
-随后奥特温与妹妹一同
+随后奥特温与姐姐一同
 来到希尔达的座前。
 她说道：「我最亲爱的母亲，
 这一点永莫忘记——
@@ -1382,7 +1382,7 @@ Ortwin, lord of Ortland,
 
 ===Chinese===
 奥特兰之主奥特温
-匆匆赶往妹妹的闺阁：
+匆匆赶往姐姐的闺阁：
 许多少女正陪她坐在那里，
 一齐向他表示欢迎。
 

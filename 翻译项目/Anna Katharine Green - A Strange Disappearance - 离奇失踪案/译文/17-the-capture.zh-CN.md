@@ -16,11 +16,11 @@ The murmur of suspicion behind her, warned her to throw wide open the door. “C
 
 门里一声惊怒的咆哮，接着两脚一阵急促的蹭动——那两个人想必原是躺着的，此刻一跃而起——这提醒我做好准备，迎接的纵不是绝望的狂怒，也得是顽抗；我屏住心头那一点自然的发虚——我这副身量的人，站在一桩吉凶未卜的冒险门槛上，免不了要虚一虚——竭力装出满不在乎的样子，等待那双轻捷的脚步快步前来。这双脚似乎已惯于听凭那两个狠毒恶棍的差遣，尽管它多么畏缩，不肯追随他们走上那条无耻的路。
 
-「啊，小姐，」门开了，门缝里露出她那张白脸，罩着一层新起的、突如其来的惊惶，我说道，「恕我冒昧。我是个上了年纪的人，今天收到一封信，可我的眼睛做活计做得发了花，认不得字了。这是我一个亲近人的来信，可否劳驾您念给我听听，也免得我这老头子悬着心。」
+“啊，小姐，”门开了，门缝里露出她那张白脸，罩着一层新起的、突如其来的惊惶，我说道，“恕我冒昧。我是个上了年纪的人，今天收到一封信，可我的眼睛做活计做得发了花，认不得字了。这是我一个亲近人的来信，可否劳驾您念给我听听，也免得我这老头子悬着心。”
 
-她背后一阵嘀嘀咕咕的疑声，催得她把门整个敞开。「当然可以，」她说，「只要我念得来。」说着把纸接在手里。
+她背后一阵嘀嘀咕咕的疑声，催得她把门整个敞开。“当然可以，”她说，“只要我念得来。”说着把纸接在手里。
 
-「先让我瞅一眼。」她身后一个瓮声瓮气的声音说；舍恩马克父子中年轻的那一个抢上前来，一把将那纸从她手里夺了过去。
+“先让我瞅一眼。”她身后一个瓮声瓮气的声音说；舍恩马克父子中年轻的那一个抢上前来，一把将那纸从她手里夺了过去。
 
 ===Original===
 “You are too suspicious,” murmured she, looking after him with the first assumption of that air of power and determination which I had heard so eloquently described by the man who loved her. “There is nothing in those lines which concerns us; let me have them back.”
@@ -34,15 +34,15 @@ The murmur of suspicion behind her, warned her to throw wide open the door. “C
 “Read me the French words first, miss,” said I. “It is my letter and I want to know what my friend has to say to me.”
 
 ===Chinese===
-「你疑心太重了。」她低声道，目送着他，头一回摆出那副威严决断的气派——爱她的那个男人，曾向我绘声绘色地描述过这气派。「这几行字与我们无干；还给我。」
+“你疑心太重了。”她低声道，目送着他，头一回摆出那副威严决断的气派——爱她的那个男人，曾向我绘声绘色地描述过这气派。“这几行字与我们无干；还给我。”
 
-「闭上你的嘴。」这是粗暴的回答；那粗汉展开折起的信纸，读着、或试图读着里面写的字。「见鬼！是法文。」他这样折腾了半晌，才慢吞吞地冒出这一句。「瞧。」他把信朝几步外沉眉立着的父亲那边一戳。
+“闭上你的嘴。”这是粗暴的回答；那粗汉展开折起的信纸，读着、或试图读着里面写的字。“见鬼！是法文。”他这样折腾了半晌，才慢吞吞地冒出这一句。“瞧。”他把信朝几步外沉眉立着的父亲那边一戳。
 
-「当然是法文。」姑娘叫道，「不然，人家会给那边那位老人家写英文信么？那人的朋友同他一样是法国人，自然要用他们自己的文字写。」
+“当然是法文。”姑娘叫道，“不然，人家会给那边那位老人家写英文信么？那人的朋友同他一样是法国人，自然要用他们自己的文字写。”
 
-「拿去，念出来。」她父亲喝道，「记住，得告诉我们它是什么意思。这里头不许有一样我不明白的事。」
+“拿去，念出来。”她父亲喝道，“记住，得告诉我们它是什么意思。这里头不许有一样我不明白的事。”
 
-「先给我念念那些法国字吧，小姐。」我说，「信是我的，我总该知道我的朋友要对我说什么。」
+“先给我念念那些法国字吧，小姐。”我说，“信是我的，我总该知道我的朋友要对我说什么。”
 
 ===Original===
 Nodding at me with a gentle look, she cast her eyes on the paper and began to read:
@@ -58,13 +58,13 @@ Nodding at me with a gentle look, she cast her eyes on the paper and began to re
 ===Chinese===
 她朝我温存地点了点头，垂眼看着信纸，念了起来：
 
-> 「定下心来，我的朋友，他爱着你，他正寻访你。四个钟头之后，你就要得到幸福了。鼓起勇气，尤其要守住你自己。」
+> “定下心来，我的朋友，他爱着你，他正寻访你。四个钟头之后，你就要得到幸福了。鼓起勇气，尤其要守住你自己。”
 
-「多谢！」我平静地、就事论事地喊了一声；我已看见她认出笔迹、明白这些话原是为她而写时，蓦地攫住她的那一阵战栗。「我的朋友说，他替我付这一礼拜的房钱，还叫我守在家里等他。」我说着，掉头迎向那两张从她肩后逼视过来的凶脸，眼中一副温顺不疑的神气——这副神气若摆在戏台上，管教满堂喝彩。
+“多谢！”我平静地、就事论事地喊了一声；我已看见她认出笔迹、明白这些话原是为她而写时，蓦地攫住她的那一阵战栗。“我的朋友说，他替我付这一礼拜的房钱，还叫我守在家里等他。”我说着，掉头迎向那两张从她肩后逼视过来的凶脸，眼中一副温顺不疑的神气——这副神气若摆在戏台上，管教满堂喝彩。
 
-「那些话是这么说的么，你？」父亲指着纸问，手指越过她的肩头。
+“那些话是这么说的么，你？”父亲指着纸问，手指越过她的肩头。
 
-「我给你们一字一句地译出来。」她答道，鼓足了劲应付这场关头，脸白得像大理石；可我仍看得出，那阵掠过她的隐秘的狂喜，还是一阵一阵在她脸上发亮。「*Calmez vous, mon amie*。定下心来，我的朋友。*Il vous aime et il vous cherche*。他爱着你，他正寻访你。*Dans quatre heures vous serez heureuse*。四个钟头之后，你就要得到幸福了。*Allons du courage, et surtout soyez maitre de vous même*。那么鼓起勇气，尤其要守住你自己。这是法国人表达意思的惯路。」她议论了一句，随后把信还给我，带着一个微笑。「您这位朋友肯帮您，我很高兴。」她接着说，「我怕您正需要人帮呢。」
+“我给你们一字一句地译出来。”她答道，鼓足了劲应付这场关头，脸白得像大理石；可我仍看得出，那阵掠过她的隐秘的狂喜，还是一阵一阵在她脸上发亮。“*Calmez vous, mon amie*。定下心来，我的朋友。*Il vous aime et il vous cherche*。他爱着你，他正寻访你。*Dans quatre heures vous serez heureuse*。四个钟头之后，你就要得到幸福了。*Allons du courage, et surtout soyez maitre de vous même*。那么鼓起勇气，尤其要守住你自己。这是法国人表达意思的惯路。”她议论了一句，随后把信还给我，带着一个微笑。“您这位朋友肯帮您，我很高兴。”她接着说，“我怕您正需要人帮呢。”
 
 ===Original===
 In a sort of maze I folded up the letter, bowed my very humble thanks to her and shuffled slowly back. The fact is I had no words; I was utterly dumbfounded. Halfway through that letter, with whose contents you must remember I was unacquainted, I would have given my whole chance of expected reward to have stopped her. Read out such words as those before these men! Was she crazy? But how naturally at the conclusion did she with a word make its language seem consistent with the meaning I had given it. With a fresh sense of my obligation to her, I hurried to my room, there to count out the minutes of another long hour in anxious expectation of her making that endeavor to communicate with me, which her new hopes and fears must force her to feel almost necessary to her existence. At length, my confidence in her was rewarded. Coming out into the hall, she hurried past my door, her finger on her lip. I immediately rose and stood on the threshold with another paper in my hand, which I had prepared against this opportunity. As she glided back, I put it in her hand, and warning her with a look not to speak, resumed my usual occupation. The words I had written were as follows:
@@ -80,7 +80,7 @@ All was now ready and waiting for the departure of the youngest Schoenmaker. Wou
 ===Chinese===
 我恍恍惚惚地把信折好，向她深深弓身道了谢，一步一蹭地退了回去。实情是我无话可说；我完全怔住了。那封信念到一半——您总记得，信里写的什么我原不知道——那一刻叫我拿预期酬金的全部指望去换她停口，我也肯。当着这两个男人的面，念出这样的一些话来！她疯了么？可是到了末尾，她只用一个巧妙的说法，便教信上的言语同我方才编的意思严丝合缝，何等自然。我怀着对她新添的一重感激，赶紧回到自己房中，在那里掰着指头，数又一个漫长钟头的分分秒秒，焦灼地盼她来作那一次同我通消息的尝试——她那新生的希望与恐惧，必定逼得她觉得此举几乎性命交关。终于，我对她的信心得了报偿。她走进楼道，匆匆掠过我的门前，一根手指抵在唇上。我立刻起身，手里拿着另一张纸，站在门槛上——那纸我早已备下，就等这个机会。她滑回来的当口，我把它塞进她手里，并用眼色警告她莫开口，随后照旧做我的活计。我写的是这样几句话：
 
-> 「趁你兄弟出门的时候，或尽量贴近那个时辰，你要披上一条多余的裙子、头上搭着披巾，到这间屋里来。把裙子和披巾留下，即刻退到楼梯顶头的那间屋里去。不许开口，也不许更改这样定下的步骤。你的兄弟和父亲横竖要被捉拿；但你若照这纸条所吩咐的做，他们被拿时便可以不见血，也可以不给*你知道的那个人*丢脸。」
+> “趁你兄弟出门的时候，或尽量贴近那个时辰，你要披上一条多余的裙子、头上搭着披巾，到这间屋里来。把裙子和披巾留下，即刻退到楼梯顶头的那间屋里去。不许开口，也不许更改这样定下的步骤。你的兄弟和父亲横竖要被捉拿；但你若照这纸条所吩咐的做，他们被拿时便可以不见血，也可以不给*你知道的那个人*丢脸。”
 
 她读这几行字时，那张脸真够人研玩的；可我不敢对它软下心肠。她让纸从手里落下去，给了我一记探询的眼色。我却决然指着地上字迹朝上的那张纸，什么哀求也不理。我的决绝见了效。她黯然低下头，把一只手按在胸口，抬眼一望，悄然滑出了房间。我拾起那张纸，撕成了碎片。
 
@@ -102,13 +102,13 @@ His fears at once took alarm. Bounding up with a curse, he strode towards me, mu
 ===Chinese===
 末了一切归于寂静。我敞开房门，自己退进与我屋子相通的一间小壁橱，怀着难以形容的急躁，等候布莱克太太现身。不几分钟她来了，待了一瞬，又去了，照我的嘱咐，把她离开父亲时穿的那条裙子和那方披巾留了下来。我立刻把这几样衣装穿戴到自己身上——留意把披巾严严地罩上头顶——又拿一块手帕掩住脸（这时我恰如其分地让自己打了个喷嚏，这动作便显得再自然不过），大摇大摆地走回她方才出来的那间屋去。
 
-门自然是虚掩的；我尽量模仿着她的姿态推门进去，眼前她那强壮的父亲正歪在一条长凳上——这景象落在我眼里，实在说不上叫人鼓舞。可我把身子几乎对折起来，从我这男性的鼻子里挤出一声尽量斯文的*阿嚏*，总算关上了门，挪到窗边一只矮凳上坐下，没引出他比一句烦躁话更凶的反应：「我指望你可别也要叫唤。」
+门自然是虚掩的；我尽量模仿着她的姿态推门进去，眼前她那强壮的父亲正歪在一条长凳上——这景象落在我眼里，实在说不上叫人鼓舞。可我把身子几乎对折起来，从我这男性的鼻子里挤出一声尽量斯文的*阿嚏*，总算关上了门，挪到窗边一只矮凳上坐下，没引出他比一句烦躁话更凶的反应：“我指望你可别也要叫唤。”
 
 这话我自然不答，只把脸朝着大街坐着，摆出一个姿势，指望能勾起他的注意，教他起身走到我这边来。因为他坐着时脸朝着门，要出其不意地拿他，是办不到的；如今亲眼见了这彪形大汉的身量筋肉，我更明白出其不意是我们面前唯一稳妥的法子。可是，不知是他性子里那股乖戾，还是眼下那明摆着的懒怠，他毫无起身的意思；我听见——或者自以为听见——格赖斯先生一行人悄悄沿楼道逼进，便由着自己发出一声压住的惊呼，身子前倾，把额头抵在面前的玻璃窗上，仿佛楼底下街上刚出了什么煞是好看的事。
 
 他的疑心立刻炸了。他咒骂着一跃而起，朝我大步走来，嘴里咕哝着：
 
-「又怎么了？你瞧什么呢？」话音刚到我跟前，格赖斯先生和他的两个人已轻轻推开了门，一跃而上，几条臂膀把他箍住，合围之力叫他无从抵拒——任凭他如何亡命，任凭他那副异乎寻常的筋骨里蕴着怎样洪荒的巨力。
+“又怎么了？你瞧什么呢？”话音刚到我跟前，格赖斯先生和他的两个人已轻轻推开了门，一跃而上，几条臂膀把他箍住，合围之力叫他无从抵拒——任凭他如何亡命，任凭他那副异乎寻常的筋骨里蕴着怎样洪荒的巨力。
 
 ===Original===
 “You, you girl there, are to blame for this!” came mingled with curses from his lips, as with one huge pant he submitted to his captors. “Only let me get my hand well upon you once﻿—Damn it!” he suddenly exclaimed, dragging the whole three men forward in his effort to get his mouth down to my ear, “go and rub that sign out on the door or I’ll﻿—you know what I’ll do well enough. Do you hear?”
@@ -122,7 +122,7 @@ I did not shrink. With that brave woman’s garments drawn about me, something o
 A half hour passed; he had never lingered away so long before, or so it seemed, and I was beginning to wonder if we should have to keep up this strain of nerve for hours, when the heavy tread was again heard in the hall, and with a blow of the fist that argued anger or a brutal impatience, he flung open the door and came in, I did not turn my head.
 
 ===Chinese===
-「你，你这家的丫头，这事都怪你！」咒骂声里滚出他这样一句，他长喘一口，任凭捉他的人摆布。「只消叫我这只手好好逮着你一回——该死！」他忽然叫起来，拖着那三条大汉往前挣，只为把嘴凑到我耳边，「去，把门上那个记号擦掉，不然我要——你知道我要干什么，清楚得很。听见没有？」
+“你，你这家的丫头，这事都怪你！”咒骂声里滚出他这样一句，他长喘一口，任凭捉他的人摆布。“只消叫我这只手好好逮着你一回——该死！”他忽然叫起来，拖着那三条大汉往前挣，只为把嘴凑到我耳边，“去，把门上那个记号擦掉，不然我要——你知道我要干什么，清楚得很。听见没有？”
 
 我站起来，仍侧着脸，依言去做了。可转眼见他已被结结实实地捆住、堵住了嘴，我便掏出一直揣在口袋里的那段红粉笔，慢条斯理地把那记号又画了上去；这道工序完事，我踱回来，照旧在窗边那只矮凳上坐下。
 
@@ -144,11 +144,11 @@ Still I made no reply.
 Provoked beyond endurance, yet held in check by that vague sense of danger in the air﻿—which while not amounting to apprehension is often sufficient to hold back from advance the most daring foot﻿—he stood glaring at me in what I felt to be a very ferocious attitude, but made no offer to move. Instantly I rose and still looking out of the window, made with my hand what appeared to be a signal to someone on the opposite side of the way. The ruse was effective. With an oath that rings in my ears yet, he lifted his heavy cane and advanced upon me with a bound, only to meet the same fate as his father at the hands of the watchful detectives. Not, however, before that heavy cane came down upon my head in a way to lay me in a heap at his feet and to sow the seeds of that blinding headache, which has afflicted me by spells ever since. But this termination of the affair was no more than I had feared from the beginning; and indeed it was as much to protect Mrs. Blake from the wrath of these men, as from any requirements of the situation I had assumed the disguise I then wore. I therefore did not allow this mishap to greatly trouble me, unpleasant as it was at the time, but, as soon as ever I could do so, rose from the floor and throwing off my strange habiliments, proceeded to finish up to my satisfaction, the work already so successfully begun.
 
 ===Chinese===
-「父亲呢？」他吼道，在离门一步远的地方站住。
+“父亲呢？”他吼道，在离门一步远的地方站住。
 
 我微微摇了摇头，仍旧望着窗外。
 
-他拿手杖往地板上咚地一捣。「你坐在那儿对着窗外发愣，像个疯子，问你一句正经话也不答，你这是什么意思？」
+他拿手杖往地板上咚地一捣。“你坐在那儿对着窗外发愣，像个疯子，问你一句正经话也不答，你这是什么意思？”
 
 我仍旧不答。
 

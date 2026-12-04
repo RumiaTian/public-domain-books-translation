@@ -186,8 +186,6 @@ It was in the big parcel in the hall—how had he ever gotten it home in the ste
 
 “不——给咱们的小儿子。”
 
----
-
 ===Original===
 They all went out on the lawn to see Papa try the new mare. The sky was full of ragged clouds, streaming and free, and the river was covered with whitecaps. How the wind blew! It sent the water from the iron calla lilies streaming to one side in thin veils, it banged the shutters, it blew the little girl’s skirts so that you could see their drawers up to their waists. They jumped up and down, wild with excitement, and they could feel their new lockets jumping too, tap, tap.
 

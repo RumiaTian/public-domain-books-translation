@@ -334,8 +334,6 @@ In her spreading white muslin and rose-colored ribbons, she seemed to him like a
 ===Chinese===
 “瞧，这儿有只萤火虫。”他说，把它举在指尖上给她看，那一点小小的绿光明了又暗，明了又暗。她俯身去看，一绺绺卷发像帘幕似的，纷纷垂落在漂亮脸蛋的两侧。天上的暗玫瑰色越来越浓，小小的白蛾在花间扑扇。他们脚下的小山谷里，白雾正在升起，青蛙叫起来了。两人依旧紧紧挨着站在一起，头低垂着，凑向萤火虫那盏小小的绿灯；可他们早把它忘了，把一切都忘了，只知道她的整个生命在无声地呼喊：“明天我们就要分开了！”而他的整个生命在回答：“今夜我们还在一起。”
 
----
-
 ===Original===
 The night before her wedding Margaret spent in weeping. In the first place, the Southmayds were dreadfully poor, and, instead of lace, her wedding-veil beneath its orange buds would be plain illusion. And then Mrs. Southmayd had had “a little talk” with her daughter that was as terrifying as it was unilluminating; and, after vague wide circlings about some secret so sinister that it could not be mentioned, it had ended in floods of tears on both sides.
 Her trembling voice and ice-cold fingers, when they were being married, filled Victor with an anguish of love. But presently, tying on her white silk going-away bonnet, an artless advertisement with its lace veil and orange-blossoms, while her bridesmaids fluttered about her, envious and excited, and her tall, dark lover waited for her below, she grew more calm, became, in fact, complacent. And although his passionate love never seemed to her “quite nice,” she returned it with placid affection.
@@ -666,8 +664,6 @@ It was in the big parcel in the hall—how had he ever gotten it home in the ste
 
 “不——给咱们的小儿子。”
 
----
-
 ===Original===
 They all went out on the lawn to see Papa try the new mare. The sky was full of ragged clouds, streaming and free, and the river was covered with whitecaps. How the wind blew! It sent the water from the iron calla lilies streaming to one side in thin veils, it banged the shutters, it blew the little girl’s skirts so that you could see their drawers up to their waists. They jumped up and down, wild with excitement, and they could feel their new lockets jumping too, tap, tap.
 
@@ -926,7 +922,7 @@ The war was like distant thunder; threatening, warning, although the sun shone o
 
 Aunt Priscilla bought one of the new green-grey Rogers’ groups, and put it in the bay window along with the draggled lace curtains, the hanging baskets of sick ferns, and the parrot in his dirty cage; and Maggie would steal in to look at it, aflame with pity for the wounded scout, wandering in the swamp supported by a ragged negro. So sick, so sick, the veins standing out terribly on his arm under a tourniquet. Once, when no one was near, she touched her lips softly, quickly to that tortured hand, while a wordless passion flooded her to help﻿—she didn’t know how, she didn’t know who﻿—just to help. It was only her adoration of her little brother that kept her from running away and trying to enter the army disguised as a drummer boy.
 ===Chinese===
-“感谢上帝，维克托还是个小娃娃！”妈妈听着教堂敲响的丧钟，哭喊道。“这个孩子已经惹来这许多苦楚，往后肯定、肯定再不会有另一场战争了！”
+“感谢上帝，维克托还是个小娃娃！”妈妈听着教堂敲响的丧钟，哭喊道。“这场战争已经带来这许多苦楚，往后肯定、肯定再不会有另一场战争了！”
 
 战争像远方的雷声，虽有太阳照着静谧的花园，它仍旧威胁着、警告着。可这雷声在心里回响得最响的，是玛吉。
 
@@ -1101,7 +1097,7 @@ The little Campions saw their carriage go lurching and rocking past the Sunday s
 ===Chinese===
 小坎皮恩家的孩子们望着自家的马车一歪一晃，驶过主日学校门口，顺着那条通向大车棚的、满是辙印的陡巷溜下去。凯撒（Caesar）送妈妈上教堂，总要提早一点，好让她有工夫给圣坛上的铜瓶换水插花——那铜瓶供在坛上，是为纪念祖母的。教堂是祖父当年盖的；它蹲在陡坡上，远远看去像一只棕红色的大母鸡，孵着主日学校教室这颗蛋。圣坛后壁是奉祀他的，坛上的十字架是纪念爸爸的。读经台叫人别忘了克莱门蒂娜姑婆（Great-Aunt Clementina），坛边那把大椅子——椅背上嵌着用橄榄山（Mount of Olives）来的橄榄木珠子缀成的十字架——则提醒人人记得曾祖父。
 
-“擦擦鼻子，宝贝。”玛吉悄悄对小组克托说。“擦！”她用手帕轻轻捏住他的鼻子，他乖乖一擤，失神的眼睛还盯着外头那片白晃晃的雏菊。梅和莉莉在普丽西拉婶婶的班里；维克托本该坐在最小的那群孩子中间，听铺子老板娘特雷惠特太太（Mrs. Trewhitt）恳恳切切地讲婴儿摩西，只是头一个礼拜天他哭得太凶，从此便获准坐在玛吉身边。
+“擦擦鼻子，宝贝。”玛吉悄悄对小维克托说。“擦！”她用手帕轻轻捏住他的鼻子，他乖乖一擤，失神的眼睛还盯着外头那片白晃晃的雏菊。梅和莉莉在普丽西拉婶婶的班里；维克托本该坐在最小的那群孩子中间，听铺子老板娘特雷惠特太太（Mrs. Trewhitt）恳恳切切地讲婴儿摩西，只是头一个礼拜天他哭得太凶，从此便获准坐在玛吉身边。
 
 ===Original===
 The three girls had on plaid silk dresses of blue and cream and brown, and little straw hats tilted over their eyes, with blue streamers hanging down behind; they each carried a prayerbook with a sprig of shrub and a clean handkerchief between the leaves; their handkerchiefs for use were in their pockets. Victor’s light blue jacket had white silk braid all around the edges, laid on in loops, as if someone had been practicing writing letter *l*’s.
@@ -1121,7 +1117,7 @@ They couldn’t have stood it, if they hadn’t had their own private diversions
 When church was over, they couldn’t get into the carriage and drive right home, for Mamma had to talk with people like Miss Hessie Farley and Mr. and Mrs. Almond, and speak pleasantly to people like Mrs. Trewhitt and Miss Perry, the seamstress. They told each other what a lovely day it was, but how hot—quite unseasonable. Mrs. Almond said Mamma’s lilac bonnet, with its white crushed roses under the brim, was sweetly becoming; Miss Hessie said she was having a new postillion-coat made of that very shade, but couldn’t decide on the shape of the buttons—did they think the Egyptian fashion was going to take? Because if so, she would have triangular buttons, like the Pyramids, but one didn’t want to be extreme. Mr. Almond said it was a fine year for cherries, if the robins didn’t get them all. Miss Martin, the organist, hurried out of church with her music under her arm, small and grey and whiskered like a mouse, and squeaked “good mornings.” And Mrs. Almond, and Mrs. Trewhitt, and Miss Perry, and Miss Martin, and all the other ladies, spoke to little Victor in the small, lilting voices children endure with such patient disdain.
 
 ===Chinese===
-教堂散了会，他们不能立刻钻进马车回家，妈妈还得同赫西·法利小姐、阿尔蒙德先生和太太（Mr. and Mrs. Almond）这一类人攀谈，还得客客气气地招呼特雷惠特太太、做针线的佩里小姐（Miss Perry）那一类人。太太们彼此称道今天天气多好，又多么热——热得不合时令。阿尔蒙德太太说，妈妈那顶丁香色软帽，帽檐下缀着一簇白皱玫瑰，戴着又甜又衬人；赫西小姐说，她正叫人做一件不偏不倚正是这个颜色的新骑手外套（postillion-coat），只是定不下纽扣的式样——她们看埃及风会不会时兴起来？若当真时兴，她就打三角纽扣，像金字塔；可谁也不想太出格。阿尔蒙德先生说，今年樱桃是好年成，只怕知更鸟要吃个精光。弹风琴的马丁小姐（Miss Martin）胳膊底下夹着乐谱，匆匆走出教堂，小小的、灰灰的、腮边挂着须，活像一只耗子，尖声尖气地道了几声“早上好”。于是阿尔蒙德太太、特雷惠特太太、佩里小姐、马丁小姐，连同其余各位太太，都用那又细又拖腔的小嗓门跟小组克托说话——这种嗓门，孩子们向来是怀着十足的耐心与轻蔑受着的。
+教堂散了会，他们不能立刻钻进马车回家，妈妈还得同赫西·法利小姐、阿尔蒙德先生和太太（Mr. and Mrs. Almond）这一类人攀谈，还得客客气气地招呼特雷惠特太太、做针线的佩里小姐（Miss Perry）那一类人。太太们彼此称道今天天气多好，又多么热——热得不合时令。阿尔蒙德太太说，妈妈那顶丁香色软帽，帽檐下缀着一簇白皱玫瑰，戴着又甜又衬人；赫西小姐说，她正叫人做一件不偏不倚正是这个颜色的新骑手外套（postillion-coat），只是定不下纽扣的式样——她们看埃及风会不会时兴起来？若当真时兴，她就打三角纽扣，像金字塔；可谁也不想太出格。阿尔蒙德先生说，今年樱桃是好年成，只怕知更鸟要吃个精光。弹风琴的马丁小姐（Miss Martin）胳膊底下夹着乐谱，匆匆走出教堂，小小的、灰灰的、腮边挂着须，活像一只耗子，尖声尖气地道了几声“早上好”。于是阿尔蒙德太太、特雷惠特太太、佩里小姐、马丁小姐，连同其余各位太太，都用那又细又拖腔的小嗓门跟小维克托说话——这种嗓门，孩子们向来是怀着十足的耐心与轻蔑受着的。
 
 ===Original===
 Lunch on Sundays was cold, to save the servants. There was Saturday’s roast-beef, and bread and butter, and then a great tin pan of solidified sour milk, slippy and pale, called “bonny-clabber,” and eaten unenthusiastically with cream and sugar. The little girls didn’t like it, but Mamma said, “Eat it up,” so they ate it up. But Victor wouldn’t, so he had apple jelly. Mamma said he was delicate and his appetite must be tempted.
@@ -1163,8 +1159,6 @@ The children went tearing over the lawn, and Trusty circled yelping around them,
 
 孩子们撒开腿冲过草坪，特拉斯蒂绕着他们一圈圈打转、狂吠，乐得发了疯。
 
----
-
 ===Original===
 The Circus had passed in the night—there were the elephant’s footprints in the dust of the road! Little Victor, hands on knees, squatted to look at them in solemn rapture.
 
@@ -1183,7 +1177,7 @@ But, when he was elephant, he didn’t know what to do. He just stood still. So 
 Chloe had let them bake on Saturday, so there was real food to put on the heavy little china plates today, four baked dough mice with currant eyes, grimy grey and hard as rock. They resisted the children’s teeth and put up a brave fight when hammered between two stones. And Maggie had a candle and a match in her pocket, to bake a winter pear over. It was horrid, all smoky and black, but she made them eat it.
 
 ===Chinese===
-马戏班夜里过境了——大路的尘土里印着大象的脚印！小组克托两手按着膝盖蹲下去，怀着庄严的欣喜，一枚一枚端详起来。
+马戏班夜里过境了——大路的尘土里印着大象的脚印！小维克托两手按着膝盖蹲下去，怀着庄严的欣喜，一枚一枚端详起来。
 
 “咱们玩马戏！”玛吉喊道。“我要当大象！”
 
@@ -1437,7 +1431,7 @@ The other little boys were scandalized. To be sure, their mothers had brought th
 
 他是怎么了？他做了什么，把自己弄得显得这样小？她仿佛在拿观剧镜倒着看他。他这么小、这么嫩，她怎么能把他一个人撂下？她俯身吻了他，一路哭着坐车走了。
 
-其余的小男孩们全看不惯了。不错，他们的妈妈也送他们上过学——一回，很久以前了，那是他们还小的时候，去年。他们躲在地理书后头，咂嘴咂得山响，交头接耳：“再见喽，妈妈的心肝，甜甜的小女娃！”维克托只当没瞧见，可那双连丽齐·布洛表姐都要嫌弃的耳朵，红了个透，不多时，一滴眼泪顺着腮帮子滚下来。可他趁没人看见，伸手指一挥就抹掉了；一只玳瑁蝴蝶从窗口悠悠飘进来，又叫他了些许宽心。
+其余的小男孩们全看不惯了。不错，他们的妈妈也送他们上过学——一回，很久以前了，那是他们还小的时候，去年。他们躲在地理书后头，咂嘴咂得山响，交头接耳：“再见喽，妈妈的心肝，甜甜的小女娃！”维克托只当没瞧见，可那双连丽齐·布洛表姐都要嫌弃的耳朵，红了个透，不多时，一滴眼泪顺着腮帮子滚下来。可他趁没人看见，伸手指一挥就抹掉了；一只玳瑁蝴蝶从窗口悠悠飘进来，又叫他得了些许宽心。
 
 ===Original===
 When recess came, he followed the other boys out onto the lawn. He felt too shy to take the pear and the molasses cookies out of his satchel. He didn’t quite know what to do. Mamma, or Maggie, or May, or Lily, had always been there to tell him before.
@@ -1501,8 +1495,6 @@ He didn’t dare stop very long. He began to run again, clutching at his stockin
 
 他不敢多停。他又跑起来，一手攥着长袜，崭新的好鞋踢起一路尘土。
 
----
-
 ===Original===
 Martha was churning in the kitchen shed. Slap, slap! The butter was coming beautifully, in little yellow lumps. Albert came in to get a pail of water at the pump and said something polite to which she responded with a yell of lighthearted laughter. Then she gave another yell, a different one.
 
@@ -1552,8 +1544,6 @@ The world was flowing in on them—here a little trickle, there a rush. So many 
 可是，一旦坐马车去赴晚间的聚会，或是把自家客厅的地毯卷起来、往地板上撒满蜡烛刨花，她便如花绽放：腰垫（bustle）一垫，发髻（chignon）一盘，高跟舞鞋一蹬，长坠耳环一挂；这时她从头到脚、从里到外都是位年轻小姐——只除了心底里那点小小子的心性。
 
 外面的世界正朝他们涌进来——这边渗进一线细流，那边冲开一股急湍。人比从前多了那么多，要干的事也那么多！跳舞啦，野餐啦，活人画（tableaux）啦——哦，生活真有趣！
-
----
 
 ===Original===
 May tried to pull Mamma's gown together at the waist while Mamma looked Maggie and Lily over. She knew May would be all right, but the other two were so careless.
@@ -1797,7 +1787,7 @@ On the end of a branch hung a little silver glass bell, and when Victor set it r
 
 那树太高了，连客厅的高天花板都容不下。树顶弯了下来，仿佛正向他们躬身行礼，捧出它那墨绿夹银丝织成的裙裾，又低下那缀着一颗银星的头冠。
 
-树上有玻璃小篮、玻璃小铃，有镀金丝笼里的蜡鸟。有彩纸剪出的网兜，兜着糖果，还有更多糖果盛在小花边袋里。有金星星银星星，有涂了金粉的核桃，有一串串酸果蔓和爆米花。那只胖乎乎、虾粉色的蜡天使也在，正游向远处去，身子底下垫着一根绿枝当救生圈。每年圣诞她都在，那座纸板折起来的小教堂也在：窗户是彩玻璃似的纸做的，屋顶的积雪上撒满了亮晶晶的银霜。教堂门口立着一个穿白皮袄的纸板圣诞老人，把一篮子玩具和粉的黄的苹果，递给一对接纸板的小男孩小女孩。教堂前头的雪地上印着一首德文诗，坎皮恩家的孩子们总觉得，只要能读懂，那里面准藏着天大的秘密、天大的答案！可他们谁也读不懂，妈妈也一样读不懂。
+树上有玻璃小篮、玻璃小铃，有镀金丝笼里的蜡鸟。有彩纸剪出的网兜，兜着糖果，还有更多糖果盛在小花边袋里。有金星星银星星，有涂了金粉的核桃，有一串串酸果蔓和爆米花。那只胖乎乎、虾粉色的蜡天使也在，正游向远处去，身子底下垫着一根绿枝当救生圈。每年圣诞她都在，那座纸板折起来的小教堂也在：窗户是彩玻璃似的纸做的，屋顶的积雪上撒满了亮晶晶的银霜。教堂门口立着一个穿白皮袄的纸板圣诞老人，把一篮子玩具和粉的黄的苹果，递给一对纸板的小男孩小女孩。教堂前头的雪地上印着一首德文诗，坎皮恩家的孩子们总觉得，只要能读懂，那里面准藏着天大的秘密、天大的答案！可他们谁也读不懂，妈妈也一样读不懂。
 
 一根树枝梢上挂着一只小小的银玻璃铃，维克托用指尖轻轻把它碰响，仿佛自己心里也有另一只小铃，跟着叮铃地响了起来。
 
@@ -1915,7 +1905,7 @@ But Victor couldn’t tell him that, either.
 
 “长笛？”维克托没把握地试着说，随即被莱西先生的一阵阵大笑臊得满脸通红。
 
-“长笛！妙极了，我凭名誉说！这个我可得记住！不对，小伙子，看来只好我告诉你了。就是在她们有了钢琴——a piano（钢琴）——拿来——配茶——for tea（当茶点）——的时候呀！”他的笑声又轰然响起，维克托那副严肃的小脸却纹丝不动。
+“长笛！妙极了，我凭名誉说！这个我可得记住！不对，小伙子，看来只好我告诉你了。就是在她们有了钢琴——「钢琴配茶」（a piano—for—tea，谐音 pianoforte「钢琴」）——的时候呀！”他的笑声又轰然响起，维克托那副严肃的小脸却纹丝不动。
 
 “好啦，别泄气！也许这个你能答上，小板脸爵士（Sir Sobersides）！邮票和坏小子有什么分别？”
 
@@ -1943,7 +1933,7 @@ The snowy twilight deepened, and the room was dark except for the firelight. The
 Oh, why didn’t he go home, so that they could light the candles? Victor could hardly stand it. He tried to comfort himself by ringing the little silver bell, but he couldn’t hear it through Mr. Lacey’s voice.
 
 ===Chinese===
-雪天的暮色深了，屋里除了炉火一片昏暗。一幅幅油画上——《第一个宝贝》（The First Babe）啦，《幽会》（The Rendezvous）啦，系着粉缎带的母猫和小猫啦，还有那些仿佛把整副光阴都消磨在泉水边的意大利乡民啦——那几束冬青，连同画本身，都融进了客厅墙纸幽暗的底色里：墙纸是暗的灰绿色，浮着影影绰绰的花草藤蔓和几绺金色涡卷。往常到了这个时辰，圣诞树上的蜡蜡烛早该点起来了，可妈妈偏偏歪在椅子里，怀里搂着布朗尼，仿佛今天是平常日子，天底下再没有一件事要做，只有听莱西先生抱怨如今的女流越来越男人气。
+雪天的暮色深了，屋里除了炉火一片昏暗。一幅幅油画上——《第一个宝贝》（The First Babe）啦，《幽会》（The Rendezvous）啦，系着粉缎带的母猫和小猫啦，还有那些仿佛把整副光阴都消磨在泉水边的意大利乡民啦——那几束冬青，连同画本身，都融进了客厅墙纸幽暗的底色里：墙纸是暗的灰绿色，浮着影影绰绰的花草藤蔓和几绺金色涡卷。往常到了这个时辰，圣诞树上的蜡烛早该点起来了，可妈妈偏偏歪在椅子里，怀里搂着布朗尼，仿佛今天是平常日子，天底下再没有一件事要做，只有听莱西先生抱怨如今的女流越来越男人气。
 
 “领带呀，袖口呀，衬衫领子呀、衬衫前襟呀——我凭名誉说，今儿早上我妹妹埃姆穿的那件马甲，我起初还当是我自己的呢，只除了它是绸缎做的。你们尽管说我老派——”
 
@@ -2103,7 +2093,7 @@ Mr. Lacey—no, the pictures grew too intimate. Mamma, diffused with a warmth no
 Bowls of roses on little tables of papier maché inlaid with mother of pearl, perfumed the darkened parlor in honor of Mr. Lacey. Other roses, artificial, adorned the ornament like the skirt of a lady’s ballgown that filled the empty fireplace, looking as if the lady’s head were stuck up the chimney, looking for swallows, perhaps, or stars. Under the bronze Arabs and camels standing beneath palm trees from which wax candles rose, the chilly marble mantelpiece had been put into a red flannel petticoat embroidered in yellow chain-stitch; and the chairs were dressed decently in tatted tidies. Everything in the room was well covered except the Venus de Milo in the darkest corner, that had been a Christmas present from the Blows. Was the statue *quite* nice, Mamma wondered? But it would have been so embarrassing explaining to Sam and Lizzie, if she had hidden it, and she remembered that Papa had said there were ever so much worse ones abroad.
 
 ===Chinese===
-一碗碗玫瑰，摆在镶螺钿的纸胎小桌上，熏香了放下帘子、暗沉沉的客厅，为的是敬莱西先生。另一些玫瑰是假花，装点着那件填满空壁炉的摆饰，活像一位贵妇舞裙的裙幅；瞧那样子，仿佛这位贵妇的脑袋直挺挺地捅上了烟囱，在找燕子——找星星也未可知。青铜的阿拉伯人和骆驼立在棕榈树下，树梢间升起蜡蜡烛；在这底下，冷冰冰的大理石壁炉台裹上了一条绣黄色链式花边的红法兰绒衬裙，椅子们也体体面面地罩上了梭结花边的小罩巾。满屋的东西都遮盖得妥妥帖帖，只有最暗角落里那尊米洛的维纳斯（Venus de Milo）光着——那是布洛家（the Blows）送的圣诞礼物。这尊像究竟算不算体面，妈妈暗自纳闷。可要是把它藏起来，又得跟萨姆和丽齐解释，那多尴尬；何况她记得爸爸说过，国外比这不像样的多得是。
+一碗碗玫瑰，摆在镶螺钿的纸胎小桌上，熏香了放下帘子、暗沉沉的客厅，为的是敬莱西先生。另一些玫瑰是假花，装点着那件填满空壁炉的摆饰，活像一位贵妇舞裙的裙幅；瞧那样子，仿佛这位贵妇的脑袋直挺挺地捅上了烟囱，在找燕子——找星星也未可知。青铜的阿拉伯人和骆驼立在棕榈树下，树梢间升起蜡烛；在这底下，冷冰冰的大理石壁炉台裹上了一条绣黄色链式花边的红法兰绒衬裙，椅子们也体体面面地罩上了梭结花边的小罩巾。满屋的东西都遮盖得妥妥帖帖，只有最暗角落里那尊米洛的维纳斯（Venus de Milo）光着——那是布洛家（the Blows）送的圣诞礼物。这尊像究竟算不算体面，妈妈暗自纳闷。可要是把它藏起来，又得跟萨姆和丽齐解释，那多尴尬；何况她记得爸爸说过，国外比这不像样的多得是。
 
 ===Original===
 The parlor windows had new terra-cotta curtains, and lace ones as well. The old crimson curtains had been hung upstairs in the schoolroom. Their folds concealed Victor curled up in a corner of the window seat, sleepy from his morning of fishing on the glaring river. Neither May or Lily knew he was there.
@@ -2197,8 +2187,6 @@ They went off together, just in time, for Victor could no longer hold in his sob
 ===Chinese===
 她们一道走了，走得正是时候，因为维克托再也憋不住了，哭声炸响在空荡荡的课室里。妈妈要嫁给莱西先生了！这个念头他从来没有往脑子里想过，这一惊非同小可。一边是生命的力量，它像一道浪，把妈妈和莱西先生高高地掀起来，再哗地翻倒过去，把像他这样碍事的小东西卷进水底；一边是仲夏太阳的威力，一上午都倾泻在他光着的脑袋上——夹在这两股力量中间，他抖得受不住了。他抽抽噎噎地探身出窗，朝底下老远的蕨草圃里吐了。
 
----
-
 ===Original===
 Out in the steaming heat of the “truck patch” Maggie was picking raspberries. It was so hot. The grape leaves, green on one side, pale grey suede on the other, that she had just picked to line the raspberry baskets, were already limp. There was a singing sound in her ears, and now and then blackness and a bursting of bloodred stars floated before her eyes.
 
@@ -2238,8 +2226,6 @@ No, his eyes are not sky-blue paint, but the real sky itself, and those are real
 准是一位崭新的莱西先生！这一位莱西先生太一尘不染、太不见一道褶子、太闪闪发亮地齐整了，先前断断没有被使用过。他从来没有跑过步，没有坐过冒烟的火车，没有上床睡过觉，没有烫过嘴，没有摔过跤，也没有掉过泪。他是刚刚才造出来的——他本人，连同他那身银灰色的衣裤、那双擦得像黑玻璃一般亮的鞋、那白得叫你直眨眼的亚麻衬衫，还有纽扣眼里那一簇深色天竺葵。再不然，他就是刚从头到脚翻修过一遍：换了一副崭新的假发和栗棕色亮绸一样的连鬓胡子，脸上新刷了一层粉红油漆，眼睛里新刷了一层天蓝油漆。
 
 不对，他的眼睛不是天蓝的油漆，而是真正的天空本身，里头亮着的，是真正的星星。
-
----
 
 ===Original===
 “My prediction is that in a hundred years we will all be going about in balloons,” said Mr. Lacey.
@@ -2321,7 +2307,7 @@ No need to tell them what had happened, her face was so beautiful and radiant. S
 
 “真不知道，给三位活泼的小姐加一位有望头的小子当一家之长（Paterfamilias），会是怎样一番滋味！”
 
-莉莉还没来得及把双手捂上嘴，一声神经质的咯咯已经漏了出去，那话音低成了咕哝，脚步退远了。不多时，她们听见他的马车碾出院子；妈妈正站在灯亮的门口喊：“孩子们！我要你们来！”
+莉莉还没来得及把双手捂上嘴，一声神经质的咯咯笑已经漏了出去，那话音低成了咕哝，脚步退远了。不多时，她们听见他的马车碾出院子；妈妈正站在灯亮的门口喊：“孩子们！我要你们来！”
 
 出了什么事，用不着谁来告诉她们，她那张脸那么美，那么光彩焕发。她像一朵大白睡莲，轻轻开放，露出金色的心；又像一大朵白云，映着太阳的金。飘着，飘着，离地远远的。就连玛吉（Maggie）胸口那团硬硬的痛，搂着妈妈的时候也化开了。
 
@@ -2478,8 +2464,6 @@ But she couldn’t get him to sound as if he had when she tried, ever so hard, a
 艾伦太太（Mrs. Allen）念得声情并茂；梅美得叫莉莉抑制不住地直流泪，爱德华·波斯特低头凝望她，仿佛真心爱着她。
 
 只是事后任凭她怎样苦苦地试，也没法叫他的口吻听上去真像那么回事；这当儿，韦伯斯特太太和贝茨先生以一支《眼泪，无端的眼泪》（Tears, Idle Tears）的二重唱收了场，玛吉则帮着可怜的普丽西拉婶婶，找那双她一时松快下来踢脱了的拖鞋。
-
----
 
 ===Original===
 “What were you thinking about while our tableau was going on?”
@@ -2673,7 +2657,7 @@ And Mamma, as she answered, “That will be very nice, pet,” was holding her f
 
 “唉，我知道，妈妈疼我，多好呀。可他会觉得，咱们太把他来不来当回事啦！”
 
-“你才不当回事呢！哦，天哪，才不呢！哦，想也不当吧！”维克托讥笑道。
+“你才不当回事呢！哦，天哪，才不呢！哦，我看才不呢！”维克托讥笑道。
 
 ===Original===
 > “May’s got a beau,
@@ -2690,8 +2674,6 @@ And Mamma, as she answered, “That will be very nice, pet,” was holding her f
 > 嗷，嗷，嗷！」
 
 “妈妈！叫他住口！他还当自己多逗呢！”梅哭喊着，眼泪泼洒成一场暴风雨。
-
----
 
 ===Original===
 Old Major ambled along. It was late, so late that the tollgate was lifted for the night, and Lily was fast asleep in the back of the carriage. Maggie was driving. They didn’t like to keep Albert up now that he had all the work to do.
@@ -2874,8 +2856,6 @@ What is happening? What is this feeling that floods them both? Two drops of wate
 “再见。”爱德华对玛吉说，朝她微笑着，把她的手握进自己手里。
 
 这是怎么了？这是漫过他们两个身心的，是一种什么样的感觉？两滴水珠一碰，便成了一滴。
-
----
 
 ===Original===
 It was the most wonderful summer. The Sun said, “Lift up your hearts,” and the flowers answered, “We lift them up unto the Lord.” The big creamy roses had never been so fragrant, the river had never been so blue, the nights had never held such swarms of stars.
@@ -3066,8 +3046,6 @@ A blue-black curtain of clouds rolled over the sky, the wind turned the river to
 “你看，玛吉。”爱德华说，话音慢慢的，像个半睡半醒的人。一只蝴蝶，太阳地里是蓝的，影子地里是黑的，飘过那片热气，落在一小摊压烂的梨上。她应了他一声——也许并没有？她心里盛满了对他的爱，沉甸甸的，正像树上的黄梨盛满了甜。他把她搂进怀里时，她软得没有他扶着就站立不住。他的嘴唇缓缓地摩挲过她的脸。
 
 蓝黑色的云幕滚滚卷过天空，风把河水刮成一片铅色，把田里的草压伏在地，把梨子噼里啪啦打落下来。屋子那头百叶窗乒乓乱响，人们奔向窗口，赶在暴雨砸下来之前把窗子关严。风点燃了玛吉的双颊，把她单薄的藏青裙衫向后绷得紧紧的，绷得她整个人成了一尊振翅欲飞的胜利女神。这一下她又全活了过来，轻快得像一蓬腾起的火苗，爱德华也在熊熊燃烧——
-
----
 
 ===Original===
 > “ ‘Je-ru-sa-lem the go-ol-den,’ ”
@@ -3287,8 +3265,6 @@ And just as she gave up, came the feeling of soft little hands on her heart, lig
 
 恰在她要撒手放弃的当口，一双柔软的小手轻轻搭上了她的心口，轻得像雪的抚触。隔着这中间的年年岁岁，她看见挂在拉特太太墙上的那一幅：一圈蓝钟花似的蓝，一圈天堂，还有那雪白的婴孩，两臂张得开开的——等着她，伸出小手，等她去牵。
 
----
-
 ===Original===
 One evening at the supper table Maggie said, too casually, too airily:
 
@@ -3499,8 +3475,6 @@ And then she thought, why not stop and ask Margaret to lunch? Because she loved 
 
 接着她想，何不顺路请玛格丽特留下吃午饭呢？她爱吃蘑菇，蘑菇这不是现成的么，家里又有科比娜来做。
 
----
-
 ===Original===
 “Really, Priscilla, she’s a treasure!”
 
@@ -3539,15 +3513,11 @@ And then she thought, why not stop and ask Margaret to lunch? Because she loved 
 
 “是吗？”她又高兴起来，往一片涂了黄油的面包上厚厚撒了一层糖，安安稳稳受用起来。“你知道吗，我今天早上正想着我结婚那年的那条绿丝绒裙子——我看拿去蒸一蒸，给玛吉改一件怪漂亮的宽松短上衣还成。威利和我还想把她太外婆那几把银茶匙送给她。丽齐送过她什么没有？”
 
----
-
 ===Original===
 Beautiful, lonely, and white, the Angel of Death. Whiter than fire, whiter than snow, the great wings curve above Mamma, their shadow covers her. The flies buzz, the parrot says “Oh dear!” and scratches its head, Aunt Priscilla scratches her head, too, and takes a half moon bite of bread and sugar.
 
 ===Chinese===
 美丽，孤单，洁白，死亡的天使。比火更白，比雪更白，巨大的双翅在妈妈头顶弯拱下来，翅影罩住了她。苍蝇嗡嗡，鹦鹉叫着“哎呀老天！”挠挠头；普丽西拉婶婶也挠挠头，咬了半月形的一口蘸糖面包。
-
----
 
 ===Original===
 Mamma strolled home﻿—the shortcut through the cornfield. The river had never been so blue. Over the stile and up through the garden﻿—two or three more days and the asters would be lovely﻿—oh, such a fine plant broken! That was Victor’s new puppy Bundle, bad little thing.
@@ -3559,7 +3529,7 @@ She paused to eat a peach, looking thoughtful and thinking of nothing. Then acro
 Stop and look at your flowers, little child, and I will wait for you. Eat your peach, there is no hurry. No need to hurry now, we are nearly there.
 
 ===Chinese===
-妈妈缓步溜达着回家——抄玉米地里的近路。河从没这么蓝过。跨过栅栏踏蹬，上坡穿过花园——再过两三天，紫菀就开得好看了一哦，这么好的一棵花，折断了！准是维克托（Victor）的新小狗邦德尔（Bundle），坏东西。
+妈妈缓步溜达着回家——抄玉米地里的近路。河从没这么蓝过。跨过栅栏踏蹬，上坡穿过花园——再过两三天，紫菀就开得好看了——哦，这么好的一棵花，折断了！准是维克托（Victor）的新小狗邦德尔（Bundle），坏东西。
 
 她停下来摘了几朵旱金莲，心里盘算：“我看普丽西拉那块绿丝绒，做成敞襟的，底下衬条缎子衬裙，够给玛吉做一整条裙子。”可怜的普丽西拉！这么个糊涂人，心肠又这么好。她连一只苍蝇都不肯伤害。
 
@@ -3585,8 +3555,6 @@ The great wings drooped above her, closer, closer. “Go to sleep, little child.
 
 巨大的双翅在她头顶垂落下来，越来越近，越来越近。“睡吧，小孩子。你醒来的时候，我就在这儿。”
 
----
-
 ===Original===
 Every night Maggie almost prayed that Edward would come to her in her dreams. Praying was done on your knees, in churches and by bedsides, beginning properly, “Our Father” or “O Blessed Lord,” and dealing in stately language with reformation or protection. Almost praying was the quick warm gush of gratitude or pleading: “Oh, *thank* you!”, when Edward’s letter was extra long, or “Please *please* let me dream of him,” every night as she fell asleep.
 
@@ -3595,9 +3563,7 @@ But she dreamed of Mamma and the girls, of old Benny Brown with his beard in a b
 ===Chinese===
 每天夜里，玛吉都近乎祷告似的祈求爱德华（Edward）到她梦里来。祷告是正经事，要跪着做，在教堂里，在床边，规规矩矩以“我们在天上的父”或“哦，蒙福的主”开头，拿庄重的辞令求悔改、求庇佑。而近乎祷告，是那一股又急又暖的感激或恳求：“哦，谢谢！”——当爱德华的信格外长的时候；或者“求你了，求你让我梦见他”——每天夜里入睡的时候。
 
-可是她梦见的偏偏是妈妈和姑娘们，是胡子编成辫子的老本尼·布朗（Benny Brown），是罗西（Lossie）家的黑娃娃，是维克托的新小狗——什么人、什么事都有，独独没有爱德华。
-
----
+可是她梦见的偏偏是妈妈和姑娘们，是胡子编成辫子的老本尼·布朗（Benny Brown），是洛西（Lossie）家的黑娃娃，是维克托的新小狗——什么人、什么事都有，独独没有爱德华。
 
 ===Original===
 The long-nosed market-woman who always had the nice cheese and the tight bunches of marigolds and red bee-balm was sitting up in a pine tree on the drive. Knock! Knock! Knock! Maggie could see the long sharp nose sticking out from her sunbonnet as she struck it against the tree trunk like a giant woodpecker. Knock! Knock!
@@ -4079,8 +4045,6 @@ The shell of ice closed about her heart again.
 
 “要维克托还是要我，玛吉。”
 
----
-
 ===Original===
 The baby lay in the big wash-basket under the wistaria vine wailing until she came to comfort him, the child ran to her from imagined terrors, the boy lifted his wet face and swollen eyes to her as she came out of the room where Mamma was dying. They held out their hands to her as the Child had held out his hands on the day of scillas and snow.
 
@@ -4090,8 +4054,6 @@ The baby lay in the big wash-basket under the wistaria vine wailing until she ca
 婴儿躺在大洗衣篮里，在紫藤架下啼哭，直到她来安抚他；小孩子从凭空想象的恐怖里朝她奔来；少年在她走出妈妈弥留的那间屋子时，仰起湿漉漉的脸和哭肿的眼睛望着她。他们一个个朝她伸出手来，就像那个雪白的婴孩，在蓝钟花与落雪的那一天，向她伸出的双手一样。
 
 “是维克托呀，爱德华。”
-
----
 
 ===Original===
 Carefully, as if she were made of thinnest glass, she moved about the room. Nothing of Edward must be left, now that Edward himself was gone. The dent he had made in the sofa cushion, the hearthrug corner that his foot turned up. Carefully, so as not to break her fragile glass fingers, she tidied them. Then she sat in the window-seat, her eyes on the falling snow, her hands lying lightly in her lap.
@@ -4315,7 +4277,7 @@ And he answered, pretending to yawn, so that she shouldn’t guess that he was w
 “Aw righ’, thank you—g’nigh’—”
 
 ===Chinese===
-那是还在家里的时候，他正在自己房里上床。样样东西都还是老样子，只有那套预备明天穿的新衣裳在一旁等着；旅行袋还敞着口，等他的发刷、梳子和牙刷放进去；墙纸上那两块深橄榄绿的叶子、朱红浆果拼成的长方块还鲜亮着——别处的墙纸，早就褪成了深深浅浅的麦秸色。妈妈那张照片——穿着海豹皮短袄，陷在照相师布景的一场的风雪里——和爸爸那张一手插在衣襟前的照片，原先就挂在那面墙上，如今都打好包，要跟他一道去剑桥（Cambridge）了。
+那是还在家里的时候，他正在自己房里上床。样样东西都还是老样子，只有那套预备明天穿的新衣裳在一旁等着；旅行袋还敞着口，等他的发刷、梳子和牙刷放进去；墙纸上那两块深橄榄绿的叶子、朱红浆果拼成的长方块还鲜亮着——别处的墙纸，早就褪成了深深浅浅的麦秸色。妈妈那张照片——穿着海豹皮短袄，陷在照相师布景的一场风雪里——和爸爸那张一手插在衣襟前的照片，原先就挂在那面墙上，如今都打好包，要跟他一道去剑桥（Cambridge）了。
 
 门上响起轻轻的叩击，还有玛吉的声音，压得低低的，怕吵醒旁人。
 
@@ -4599,7 +4561,7 @@ The ball bounced gently from tiny racquet to tiny racquet across the casual sagg
 
 “哦，那你还要回去念完！”
 
-“呃，说实在的，我看明年是不回去了。实话对你说吧，我总觉得应当留在家里，照顾妹妹们，照管家里的田产，你知道的。”
+“呃，说实在的，我看明年是不回去了。实话对你说吧，我总觉得应当留在家里，照顾姐姐们，照管家里的田产，你知道的。”
 
 “哦，我觉得这真是了不起！”露西那软软的声音说；露西那双勿忘我似的眼睛说：“你多么高尚呀！多么高尚！”
 
@@ -4749,7 +4711,7 @@ Fat Lily, scarlet and streaming, hurled herself up the terraces with the lawnmow
 The day was like an accordion. First it stretched out for ever so long, and then﻿—swish!﻿—it was folded up to almost nothing. If he didn’t hurry, he wouldn’t be dressed by the time they came! Even if he did hurry, it was too late now. And he tried to decide whether to wear his blue tie that really was the color of his eyes, or the raspberry-red one that stood for a passionate nature and Harvard. With shaking fingers he tied the blue, took it off, tried the red, half untied it, tied it again, looked at himself severely in the glass, took it off in a frantic hurry. He couldn’t decide, he simply couldn’t! In a panic he saw himself changing his tie all night﻿—all his life﻿—forever and ever, red, blue, red, blue, red, blue﻿—
 
 ===Chinese===
-平生头一遭，他真正看见了自己的家，因为露西就要来看它了。他差点儿把妹妹们逼疯。
+平生头一遭，他真正看见了自己的家，因为露西就要来看它了。他差点儿把姐姐们逼疯。
 
 “玛吉！玛吉！喷泉上有一朵马蹄莲折了！”
 
@@ -4800,8 +4762,6 @@ Oh, what a relief!
 “快着点儿呀！”
 
 “这就来！”说罢他在床沿上坐下，十指交叉的两手夹在膝盖当中，一头坠进了关于露西的迷梦。
-
----
 
 ===Original===
 “Goodnight﻿—we’ve had a lovely time! Goodnight!”
@@ -4856,8 +4816,6 @@ Victor, floating up the stairs, came out of his trance with a start.
 “哦——晚安！”
 
 “你可看得出，他干吗对露西这样痴痴迷迷？说真的，她快回家去倒是件好事。她是个顶不错的小东西，可惜呀，那点见识，见了鹅也不敢‘呸’一声。”
-
----
 
 ===Original===
 The clouds washed over the moon like thin waves, the whole sky was flowing. In the few clear patches the stars were pale in the flood of silver light. Feathery dark clouds, clouds thin as gauze, streaming over the moon.
@@ -4995,7 +4953,7 @@ He would much rather have let them stay at the hotel, much much rather. But he t
 ===Chinese===
 哦，她多盼着他玩得痛快！她心里还为他疼得慌呢，因为他没能回哈佛去。整个冬天她都替他受着罪——一个大男人成天在家里晃荡，多难熬啊。她常常看着他站在窗前望下雪，打着呼哨，脚尖点地脚跟落地地来回摇晃，或是守着炉火打哈欠，面前摊着《赫丝之女》（“A Daughter of Heth”），要么是《我今如此》（“Just As I Am”），心里想，他真去做点儿什么事，兴许倒快活些。可维克托觉得，非得等到恰好合适的位子自己送上门来不可——这才是顶要紧的。
 
-玛吉找到一只装铃兰再好不过的盒子，可就因为盒盖上印着“1 pr. Corsets, extra heavy boning”（紧身胸衣一副，特别加骨），维克托就嫌它寒碜，哪怕她主动提出拿一张素纸把那几个不像话的字糊上也不成。结果只好另换一只盒子，差得远了。
+玛吉找到一只装铃兰再好不过的盒子，可就因为盒盖上印着「紧身胸衣一副，特别加骨」（1 pr. Corsets, extra heavy boning），维克托就嫌它寒碜，哪怕她主动提出拿一张素纸把那几个不像话的字糊上也不成。结果只好另换一只盒子，差得远了。
 
 他宁可把花留在旅馆里，非常非常宁可。可他想起昨天晚上玛吉洗完碗碟后还出门去——洗碗的活儿她不让梅沾手，为着她那双好看的手；也不让莉莉，为着她打碎的盘子太多——采下一大捧铃兰，一捧银钟，浸透了晚间的凉气，捧进屋来给他看、给他闻，脸庞放着光。
 
@@ -5075,15 +5033,13 @@ Her flower-blue eyes filled with tears as she thought of his lonely dinner at th
 
 露西睡得两颊绯红，拖拖拉拉地下楼来，裹一件镶天鹅绒边的淡蓝绸晨衣，像夏日天空里一团团毛茸茸的白云，自己动手从桌上碟子里拣了颗糖渍梨。
 
-“你那位乡下爱慕者来过了。”她母亲说。“就是坎皮恩家那个小伙子。他把一盒什么玩意儿撂在哪儿给你了，还盼着我们多多包涵，体谅他的妹妹们为什么没能来。露西·霍桑，那批加的椅子到这会儿*还*没到呢！”
+“你那位乡下爱慕者来过了。”她母亲说。“就是坎皮恩家那个小伙子。他把一盒什么玩意儿撂在哪儿给你了，还盼着我们多多包涵，体谅他的姐姐们为什么没能来。露西·霍桑，那批加的椅子到这会儿*还*没到呢！”
 
 “哦，妈妈！想想看，维克托大老远地赶到这儿来，就为了我的舞会！哦，咱们*不能*请他来吃顿晚饭吗？”
 
 想到他将孤零零一个人在旅馆里吃晚饭，她那双花儿般蓝的眼睛盈满了泪水；她那只手却又伸出去，摸了一块糖霜菠萝。
 
 “不能，就是不能——真匀不出他的位子了。我很抱歉，可是老天爷！谁*想*得到这只呆鹅会跑那么老远的路？好了露西，别哭了，要把眼睛哭坏的；也别再吃糖渍果子了，要把这一桌的体面吃坏的。”
-
----
 
 ===Original===
 Should he dress before dinner, or after? He couldn’t decide, and this time he couldn’t call over the stairs and ask one of the girls. If he could only go down and look first, to see what other people did. Perhaps, if he got dressed up, he’d be too conspicuous.
@@ -5103,7 +5059,7 @@ How purposeful and efficient the other diners looked, how perfectly clear about 
 He waited and waited. Other people who had come in after him finished their dinner and went. He wouldn’t stand it! He frowned, drumming on the table, and looked at his watch. Well, he had a long, long time before he need leave the hotel, but still he wasn’t going to sit there and be ignored. He tried to see his waiter among those who skated past with bowls of salad or tureens of soup, who set down the dishes with a flourish that was almost a caress.
 
 ===Chinese===
-礼服该在晚饭前换，还是晚饭后换？他拿不定主意，这一回又没法隔着楼梯喊哪个妹妹来问。要是能先下去瞧一瞧别人怎么做就好了。若是穿戴得齐齐整整地下去，兴许太扎眼了。
+礼服该在晚饭前换，还是晚饭后换？他拿不定主意，这一回又没法隔着楼梯喊哪个姐姐来问。要是能先下去瞧一瞧别人怎么做就好了。若是穿戴得齐齐整整地下去，兴许太扎眼了。
 
 有那么一个没出息的瞬间，他想：“我看晚饭也不用吃了。霍桑家肯定备着茶点呢。”可他到底还是下去了。
 
@@ -5197,7 +5153,7 @@ Her hand poised above his flowers among the laces at her bosom, touched them lig
 ===Chinese===
 *撞！*
 
-“这儿挤死了，咱们去花房吧。”露西略带气喘地提议。“那喷泉听着多凉快呀？哦，维克托，多谢你送来这*漂*亮*的花儿——瞧，我身上别了一小束呢，它们比花店里来的那些，朵儿大得多，也香得多！”
+“这儿挤死了，咱们去花房吧。”露西略带气喘地提议。“那喷泉听着多凉快呀？哦，维克托，多谢你送来这*漂亮*的花儿——瞧，我身上别了一小束呢，它们比花店里来的那些，朵儿大得多，也香得多！”
 
 她的手抬起来，悬在他送的花上——那花正别在她胸口的花边里——像一只盘旋的白蝴蝶，轻轻一点。心肝儿！心肝儿！他的心涨满了感激和爱。
 
@@ -5254,8 +5210,6 @@ He squeezed his hands in their new white kid gloves between his knees. “The fo
 他这辈子从没这么凄惶、这么想家过。音乐哀哀地起了又落——这一回是一支华尔兹。留在我身边吧，我的爱人，我的爱人！不，我不能停留。
 
 他把戴着崭新白羊皮手套的两只手夹在膝盖中间，使劲夹着。“这喷泉听着是挺凉快的，是不是？”他问。
-
----
 
 ===Original===
 Maggie had said, “Don’t come home the day after the dance﻿—stay two nights. As long as you’re in New York you might as well really see it. And if the Hawthorns ask you to spend a few days, just you do it!”
@@ -5361,8 +5315,6 @@ Victor wrote to her.
 
 维克托给她写了信。
 
----
-
 ===Original===
 > I wanted to tell you something while you were here, but I couldn’t. But now I can’t hold in any longer. I love you. I love you so much. Darling, darling Lucy, do you think you can ever love me? I come to you stained and scarred﻿—I’m not worthy of you, but no man could be that, for you are like an angel, so lovely and innocent and good, I want to cry when I think about you.
 > It means asking you to wait for me, Lucy. I haven’t anything to offer you except all my love, but I have accepted a position in Wilmington with a real estate company﻿—it is rather a small beginning, but it is my belief there is a big future in it, and I’ll work so hard for you, Lucy! Perhaps, I ought to have written to Mr. Hawthorn first, but I couldn’t until I knew whether you could care for me a little. How I will watch the mail for your answer! It nearly kills me when I think that soon the ocean will be between us, but I can stand anything if you send me word before you go that there is any hope for me.
@@ -5382,8 +5334,6 @@ Victor wrote to her.
  
 
  **维克托。**
-
----
 
 ===Original===
 Lucy wrote to Victor.
@@ -5409,8 +5359,8 @@ Lucy wrote to Victor.
 > 开船之前没能回复你那封好意的信，你务必原谅我——说真的，我连*一分钟*也腾不出来。凡是*女人*都懂得，打点这样一趟出门是怎样一番鸡飞狗跳、人仰马翻：一趟趟跑*女裁缝*（*modiste*）铺子和女帽店——妈妈和我都发现，我们简直连一件能穿出门的行头也没有——还要跟朋友们道别，等等，等等，等等！不过我想，*区区一个男子*是懂不了的！
 > 一路上愉快极了，只是起初我想家、想朋友，害了一阵*思乡病*（*mal-du-pays*）——望着水上的灯火，也许还格外想着某一位朋友，想着在利夫家最后一晚月光照在河上的模样。可我打定主意要「快活透顶」——船上一位汤普森先生（Mr. Thompson）成天把这话挂在嘴上——还打定主意一滴眼泪也不掉（这一条决心我不算*完全*守住！），一路上也结识了许多讨人喜欢的朋友。
 > 嗯，起初*可怕*极了！船一颠一颠，颠得那么厉害！可过了两天就美了。我穿上了我那身新的蓝水手装，我们还看见了一头鲸鱼和一艘返航回国的船（望着*那艘船*，我忍不住轻轻叹了口气，不知你猜不猜得出为什么！），一朵朵小小的白浪花，像围着我们那条气派大船的船头嬉戏——有一天风实在大，水手们还得爬上桅索去收帆。（听我这口气，是不是很有几分航海气派？）我发现在海上过日子人人都饿得快，船上的*四*顿饭顿顿都吃到十分尽兴：八点半早饭，十二点午饭，四点正餐，八点宵夜。
-> 船上自然少不了几场火热朝天的调情。大家都说，汤普森先生该改名叫「*情种*」先生才对，不过他满肚子玩笑，是全船的开心果。还有一位巴伦先生（Mr. Baron），一位懒洋洋的时髦青年，我在纽约的几场舞会上见过他，于是不消说，他觉得自己义不容辞，凡不睡着的当口就得活转过来对我大献殷勤——而那种当口*通常*寥寥。他母亲和妹妹随他同行，只是巴伦太太（Mrs. Baron）被*晕船*（*mal-du-mer*）折磨得露不了面，至于巴伦小姐嘛，我*可*不喜欢：她是个十足的调情好手，而且看样子也不大喜欢太太小姐们的圈子。我看船上的先生们比太太小姐们可爱多了；等航程结束的时候，大家已经好得像相识多年——因为我们那条船走得慢，正如汤普森先生说的：「一头老驴也走得比它快。」日子却魔法似的溜走了，虽然我们一个个闲得很——说真的，先生们像是把生意上的心思统统留在了岸上，太太小姐们撒起欢来更是*毫无保留*。有时晚上大家玩「路得与雅各」（“Ruth and Jacob”）的游戏，人人上阵，好不热闹；有时就干脆坐到船头去，望着浪花，试着望进未来。我那些同伴要是知道我的心思正飘到哪儿去，准会大吃一惊的，维克托！
-> 如今我们到了伦敦，住进一处挺舒服、只是相当阴暗的寓所！想想看！我简直不敢相信。这地方看上去脏得很，我知道上了街我准会吓得要命，而且街上想必满都是狄更斯笔下那些可怕的人物。这会儿地板还在一上一下地晃，就跟「海华沙号」（Hiawatha）好船的甲板一个样——但愿它今晚之前消停下来才好，妈妈和我今晚要跟汤普森先生去看戏，看热纳维耶芙·沃德（Geneviéve Ward）主演的一出戏，剧名我*想*是《勿忘我》（“Forget-me-not”）。巴伦先生也来过了，戴着一双淡紫色羊皮手套，抱着一大束花（*这就*献起花来了！）请我们明晚去听歌剧，听帕蒂（Patti）唱歌。人们多热心呀，这不是有趣极了么？
+> 船上自然少不了几场火热朝天的调情。大家都说，汤普森先生该改名叫「*情种*」先生才对，不过他满肚子玩笑，是全船的开心果。还有一位巴伦先生（Mr. Baron），一位懒洋洋的时髦青年，我在纽约的几场舞会上见过他，于是不消说，他觉得自己义不容辞，凡不睡着的当口就得活转过来对我大献殷勤——而那种当口*通常*寥寥。他母亲和妹妹随他同行，只是巴伦太太（Mrs. Baron）被*晕船*（*mal-du-mer*）折磨得露不了面，至于巴伦小姐嘛，我*可*不喜欢：她是个十足的调情好手，而且看样子也不大喜欢太太小姐们的圈子。我看船上的先生们比太太小姐们可爱多了；等航程结束的时候，大家已经好得像相识多年——因为我们那条船走得慢，正如汤普森先生说的：「一头老驴也走得比它快。」日子却魔法似的溜走了，虽然我们一个个闲得很——说真的，先生们像是把生意上的心思统统留在了岸上，太太小姐们撒起欢来更是*毫无保留*。有时晚上大家玩「路得与雅各」（Ruth and Jacob）的游戏，人人上阵，好不热闹；有时就干脆坐到船头去，望着浪花，试着望进未来。我那些同伴要是知道我的心思正飘到哪儿去，准会大吃一惊的，维克托！
+> 如今我们到了伦敦，住进一处挺舒服、只是相当阴暗的寓所！想想看！我简直不敢相信。这地方看上去脏得很，我知道上了街我准会吓得要命，而且街上想必满都是狄更斯笔下那些可怕的人物。这会儿地板还在一上一下地晃，就跟「海华沙号」（Hiawatha）好船的甲板一个样——但愿它今晚之前消停下来才好，妈妈和我今晚要跟汤普森先生去看戏，看热纳维耶芙·沃德（Geneviéve Ward）主演的一出戏，剧名我*想*是《勿忘我》（Forget-me-not）。巴伦先生也来过了，戴着一双淡紫色羊皮手套，抱着一大束花（*这就*献起花来了！）请我们明晚去听歌剧，听帕蒂（Patti）唱歌。人们多热心呀，这不是有趣极了么？
 > 这是我这辈子写过的最长的一封信。你寄给我的那枝铃兰，我夹进了祈祷书里，你猜它*偏偏*落在哪儿了——正落在婚礼仪文上，落在新娘说「我愿意」的那一句上！！！
 > 爱你的
  
@@ -5496,7 +5446,7 @@ Lucy wrote to Victor.
 > P.S.﻿—I enclose a gorse flower﻿—it is *gloriously beautiful* growing, golden yellow and a fragrance all its own, but with lots of thorns. The Honorable Ronald (ahem!) taught me a saying the English have about it﻿—“When the gorse is out of bloom, then kissing’s out of fashion.” Can you guess why I am sending you a piece?
 
 ===Chinese===
-> 隔了*这么久*没写信，我羞愧得很，可我们一路奔波得太厉害了。倘若我每*想*你一回就写一封信，你怕是要被信件淹没；再说，眼前这些又美、又古雅、又奇妙的事物，我*实在*写不出能传达其可爱之万一的文字。「美丽的苏格兰」（“Bonny Scotland”），沃尔特·司各特爵士（Sir Walter Scott）早就写得比我好得多；再说这边许许多多东西，除了古怪之外也别无可取。可我多么常常地盼着你也在，陪我一道看这一切啊！
+> 隔了*这么久*没写信，我羞愧得很，可我们一路奔波得太厉害了。倘若我每*想*你一回就写一封信，你怕是要被信件淹没；再说，眼前这些又美、又古雅、又奇妙的事物，我*实在*写不出能传达其可爱之万一的文字。「美丽的苏格兰」（Bonny Scotland），沃尔特·司各特爵士（Sir Walter Scott）早就写得比我好得多；再说这边许许多多东西，除了古怪之外也别无可取。可我多么常常地盼着你也在，陪我一道看这一切啊！
 > 我们观光的机缘*再好不过*：一位*非常*讨人喜欢的年轻人，尊贵的罗纳德·马西-普林斯（the Honorable Ronald Marcy-Prince），正带着他的私人导师旅行，如今几乎是寸步不离地跟定了我们；每逢老爸（the Pater）宁可打盹的当口（我得承认，这*多半*是常态），他总*十分*热心地护送老妈（the Mater）和我出去游览。尊贵的罗纳德，您猜怎么着，正是巴克特勋爵（Lord Burketter）的公子！因此我们走到哪儿都受到*顶顶*隆重的礼遇！不得不说，英国人这样看重*头衔*，实在把我*乐坏了*！
 > 苏格兰*可爱极了*，只是雾气太重，刘海怎么也梳不出个样子；这两天，我们一直在*享受*（？）一场倾盆大雨。我困得眼睛再也睁不开了，回头很快给你写封*正经的信*。
 > 爱你的朋友，
@@ -5524,7 +5474,7 @@ All his daily life was a blur, a confused murmur, through which came sweet and c
 Down went Victor’s heart.
 
 ===Chinese===
-「我们在阿姆斯特丹结识了一位迷人的美国青年，姓邓肯（Mr. Duncan），满肚子风趣，只是恐怕人有点*轻浮*，」露西写道，「他总有最逗乐的话。前几天他说：『你可曾留意，这儿差不多样样东西，开头或结尾都嵌着个「dam」？我得说，听上去*未免*有几分咒骂的味道！』我想这话在一位*小姐*面前说未必得体，可他板着那么一副严肃的面孔，我实在忍不住放声大笑！」
+「我们在阿姆斯特丹结识了一位迷人的美国青年，姓邓肯（Mr. Duncan），满肚子风趣，只是恐怕人有点*轻浮*，」露西写道，「他总有最逗乐的话。前几天他说：『你可曾留意，这儿差不多样样东西，开头或结尾都嵌着个「坝」（dam）字？我得说，听上去*未免*有几分咒骂的味道！』我想这话在一位*小姐*面前说未必得体，可他板着那么一副严肃的面孔，我实在忍不住放声大笑！」
 
 维克托的心往下一沉。
 
@@ -5568,7 +5518,7 @@ Then a long, long silence, no answer to all his letters, and just as he was gett
 It was too precious to leave out for the girls to see every time they made his bed and filled his pitcher. He kissed it and hid it in a bureau-drawer under his silk muffler, a birthday present from Aunt Priscilla. There were other treasures there, all speaking to him of Lucy﻿—bits of dried vegetation, a slipper bow, a lace pocket-handkerchief, an embossed picture of clasped hands and forget-me-nots from a Christmas cracker, and all her letters.
 
 ===Chinese===
-这照片太珍贵了，不能摆在外头，让女仆们每回来铺床、灌水壶时都看见。他吻了吻它，把它藏进五斗橱抽屉里，压在真丝围巾底下——那围巾是普丽西拉婶婶送的生日礼物。抽屉里还有旁的宝贝，件件都在向他诉说露西——几段干枯的花草、一只鞋上的蝴蝶结、一方花边手帕、一枚圣诞彩包爆竹里的压花画片（紧握的双手和勿忘我），还有她所有的信。
+这照片太珍贵了，不能摆在外头，让姐姐们每回来铺床、灌水壶时都看见。他吻了吻它，把它藏进五斗橱抽屉里，压在真丝围巾底下——那围巾是普丽西拉婶婶送的生日礼物。抽屉里还有旁的宝贝，件件都在向他诉说露西——几段干枯的花草、一只鞋上的蝴蝶结、一方花边手帕、一枚圣诞彩包爆竹里的压花画片（紧握的双手和勿忘我），还有她所有的信。
 
 ===Original===
 And then, two years after she had sailed away, and just before she was to sail for home, another letter came.
@@ -5630,7 +5580,7 @@ Maggie ran up the stairs after him. “Why, I thought she was engaged to you!”
 ===Chinese===
 「没人懂！没人*能*懂——」
 
-「在楼梯上坐一会儿吧——不碍事，我不喊，女仆们不会进来的，她们在菜园里摘醋栗呢。来，用我的，这条难得还干净——」
+「在楼梯上坐一会儿吧——不碍事，我不喊，姑娘们不会进来的，她们在菜园里摘醋栗呢。来，用我的，这条难得还干净——」
 
 「我恨不得死了才好。」
 
@@ -5748,7 +5698,7 @@ Squeak, squeak, squeak, went the pump-handle, out gushed the water. Clash! went 
 
 「梅——！热水多得很，要用就来舀！*去*——边儿去喽，猫咪，不然我可要踩着你啦！
 
-> 「『嘘，苍蝇！别来烦我！
+> 『嘘，苍蝇！别来烦我！
  
 
  因为我属于G连！』」
@@ -5766,7 +5716,7 @@ Squeak, squeak, squeak, went the pump-handle, out gushed the water. Clash! went 
 「玛吉！我胳肢窝底下绽线了！」那是莉莉的哭腔。
 「等一下——我就来给你缝上。
 
-> 「『嘘，苍蝇！别来烦我！
+> 『嘘，苍蝇！别来烦我！
  
 
  嘘，苍蝇——』」
@@ -5897,6 +5847,8 @@ The organ agreed. Ta *dar*dy *da*! Ta *dar*dy *da*! The river of white silk and 
 
 「是——太太。」
 
+「我找不到我的手绢了——」
+
 人们相视而笑，会意地点着小小的头。不管这是什么情由，他们全懂。管风琴高高地、颤颤地啭鸣。绸衣窸窣掠过，引宾员们把一位位女士沿通道引上前去。
 
 「什么，梅？」
@@ -5931,7 +5883,7 @@ For two pins she’d slide down the banisters! Clatter, scream, a little thread 
 
 「哦，扎着你啦？这就好了。走吧，姑娘们！」
 
-只消有半分借口，她都想顺着楼梯扶手哧溜滑下去！一路哐啷作响、尖声欢叫，从楼梯底下的乐队旁慢慢挤过去时，还飘来一缕《吻》（Il Bacio）的曲调。梅跟两个妹妹谈笑风生，仿佛才刚经人引见认识她们，一双眼睛却焦急地四处张望。
+只消有半分借口，她都想顺着楼梯扶手哧溜滑下去！一路哐啷作响、尖声欢叫，从楼梯底下的乐队旁慢慢挤过去时，还飘来一缕《吻》（Il Bacio）的曲调。梅跟姐妹俩谈笑风生，仿佛才刚经人引见认识她们，一双眼睛却焦急地四处张望。
 
 ===Original===
 “What a lovely wedding!”
@@ -6038,15 +5990,11 @@ Maggie went upstairs to the bedroom, empty except for heaps of cloaks, drifts of
 ===Chinese===
 玛吉上楼进了卧室——屋里空荡荡的，只剩一堆堆外套、雪堆似的绒头巾、小丘般的套靴——她蜷缩在一个黑暗的角落里。腰间的天竺葵落下来，躺在她身旁的地板上，红得像一汪血。她觉得自己仿佛在流血，快要流尽而死。在心里，她从来没有真正同爱德华道过别。可现在她知道了：她听了这么多年的那串脚步声，永远不会走到她跟前来了。
 
----
-
 ===Original===
 > “ ‘Goodnight, ladies! I’m going to leave you now!’ ”
 
 ===Chinese===
 > 「『晚安，女士们！我这就告辞啦！』」
-
----
 
 ===Original===
 “I don’t feel a bit sleepy. Didn’t Victor look wonderful? I don’t think it’s prejudice, I think he really *was* far and away the best looking usher, don’t you? Just imagine the way we’ll be feeling when he’s the bridegroom!”
@@ -6093,13 +6041,13 @@ The Campions were so poor that they were all trying to earn a little extra money
 She was trying to earn something, too, by giving music lessons. She wasn’t very accurate, but her four pupils were all beginners, and she could play over their pieces, “Joy and Frolic Galop,” “The Little Penitent,” “The Brooklet,” or “Dolly’s Funeral,” with a great deal of ripple and expression. She had Sissie and Mary Holly, Stewy Grant’s little boy, and Miss Taylor, the postmaster’s daughter; and most of the lesson times were taken up in cozy chats, telling her troubles, offering freshly baked cookies and having one or two herself, or taking her pupils into the garden to see Maggie’s Oriental poppies.
 
 ===Chinese===
-她也在教音乐挣钱。她弹得算不上顶准，好在四个学生全是初学，那些曲子她都能弹给他们听：《欢乐嬉戏加洛普》（"Joy and Frolic Galop"）、《小小的忏悔者》（"The Little Penitent"）、《小溪》（"The Brooklet"），还有《多莉的葬礼》（"Dolly's Funeral"）——弹得珠圆玉润，感情充沛。学生是西西（Sissie）、玛丽·霍利（Mary Holly）、斯图伊·格兰特（Stewy Grant）家的小男孩，还有邮政局长的女儿泰勒小姐（Miss Taylor）；而上课的大半光阴，都消磨在暖融融的闲谈里：讲讲她的烦恼，端出刚出炉的小甜饼请人尝，自己也吃上一两块，要不就领着学生进花园，去看玛吉的东方罂粟。
+她也在教音乐挣钱。她弹得算不上顶准，好在四个学生全是初学，那些曲子她都能弹给他们听：《欢乐嬉戏加洛普》（Joy and Frolic Galop）、《小小的忏悔者》（The Little Penitent）、《小溪》（The Brooklet），还有《多莉的葬礼》（Dolly's Funeral）——弹得珠圆玉润，感情充沛。学生是西西（Sissie）、玛丽·霍利（Mary Holly）、斯图伊·格兰特（Stewy Grant）家的小男孩，还有邮政局长的女儿泰勒小姐（Miss Taylor）；而上课的大半光阴，都消磨在暖融融的闲谈里：讲讲她的烦恼，端出刚出炉的小甜饼请人尝，自己也吃上一两块，要不就领着学生进花园，去看玛吉的东方罂粟。
 
 ===Original===
 “Music seems to mean so much to me!” Lily often said, and she was a trifle complacent at not being able to listen without tears to “Ten thousand times ten thousand,” that had been sung at Mamma’s funeral. “It’s funny, music always makes me feel like praying.” But everything made Lily feel like praying. Her bedtime prayers were so long and elaborate that, over and over again, she fell asleep in the midst of them, waking up later cold and stiff and drenched with moonlight. She had become very High Church, and while she hadn’t quite the courage to call Mr. Nelson “Father Nelson,” especially as he had a large family, her genuflections, and crossings, and flopping down on her knees in the middle of the Nicene Creed, provided much material for conversation at the Sunday dinner tables of the rest of the congregation. “Regular Roman Catholic!” was the general opinion. It was a dreadful nuisance having to have an egg or sardines for her on Fridays, and Maggie was always forgetting. Once they had had chicken salad for Friday supper, and Lily hadn’t been able to keep from crying.
 
 ===Chinese===
-「音乐对我来说，意味有多深哪！」莉莉常说；连《万万千千》（"Ten thousand times ten thousand"）——妈妈葬礼上唱过的那首——她都不能无泪听完，还为此隐隐自得。「真奇怪，音乐总叫我觉得想做祷告。」其实什么事都叫莉莉觉得想做祷告。她的睡前祷告又长又讲究，多少回念着念着就睡着了，待到醒来，浑身冰冷僵硬，浸透了一身月光。她变得十分尊崇高教会派（High Church），虽然还没勇气管尼尔森先生（Mr. Nelson）叫「尼尔森神父」——何况他家儿女一大帮——可她那套屈膝礼、画十字、诵《尼西亚信经》诵到一半扑通跪倒的做派，为会众里其余人家的礼拜日餐桌提供了不少谈资。「十足的罗马天主教徒！」是众口一词的评断。每逢星期五得单给她备一个鸡蛋或几条沙丁鱼，烦煞人，玛吉又老是忘。有一回星期五晚饭上了鸡肉沙拉，莉莉忍了又忍，到底还是哭了。
+「音乐对我来说，意味有多深哪！」莉莉常说；连《万万千千》（Ten thousand times ten thousand）——妈妈葬礼上唱过的那首——她都不能无泪听完，还为此隐隐自得。「真奇怪，音乐总叫我觉得想做祷告。」其实什么事都叫莉莉觉得想做祷告。她的睡前祷告又长又讲究，多少回念着念着就睡着了，待到醒来，浑身冰冷僵硬，浸透了一身月光。她变得十分尊崇高教会派（High Church），虽然还没勇气管尼尔森先生（Mr. Nelson）叫「尼尔森神父」——何况他家儿女一大帮——可她那套屈膝礼、画十字、诵《尼西亚信经》诵到一半扑通跪倒的做派，为会众里其余人家的礼拜日餐桌提供了不少谈资。「十足的罗马天主教徒！」是众口一词的评断。每逢星期五得单给她备一个鸡蛋或几条沙丁鱼，烦煞人，玛吉又老是忘。有一回星期五晚饭上了鸡肉沙拉，莉莉忍了又忍，到底还是哭了。
 
 ===Original===
 She thought of Lord Jesus so much, Gentle Jesus, who had loved her﻿—and all mankind, of course﻿—so much that he had died for her; and thinking of him her blue eyes swam with tears, her whole body seemed to melt into tears, tender and warm as spring rain.
@@ -6258,7 +6206,7 @@ In the train the windows were all steamy. Her cheeks were glowing, her eyes felt
 
 「*嗬！*我岔气了！我从没——见过——*嗬！*——这么亮的星星！」
 
-车厢里，车窗上蒙满水汽。她双颊烧得绯红，眼睛自觉又大又亮。人们都在看她。维克托低声吹起口哨，吹的是《永远念你》（"Ever of Thee"）；她裙下的双脚便悄悄踏起一小段华尔兹。她能看见自己走进舞厅，略停一停，浑然不觉自己引起了怎样的轰动。乐队正奏着《永远念你》，乐声将她轻轻托起，她踏着乐声的波浪漫舞，轻盈如海浪上镀着阳光的泡沫。
+车厢里，车窗上蒙满水汽。她双颊烧得绯红，眼睛自觉又大又亮。人们都在看她。维克托低声吹起口哨，吹的是《永远念你》（Ever of Thee）；她裙下的双脚便悄悄踏起一小段华尔兹。她能看见自己走进舞厅，略停一停，浑然不觉自己引起了怎样的轰动。乐队正奏着《永远念你》，乐声将她轻轻托起，她踏着乐声的波浪漫舞，轻盈如海浪上镀着阳光的泡沫。
 
 ===Original===
 “*Gad, what a narrow escape! I almost didn’t come tonight﻿—and I might never have met you!*”
@@ -6323,8 +6271,6 @@ And then in her natural voice, a voice quivering with joy, singing with the know
 
 「亲爱的！你倒瞧瞧这些花把我新裙子洇成什么样了，真是的！我简直心碎透了！」
 
----
-
 ===Original===
 Maggie slept lightly, dozing, waking, until she was sure “the children” were safely home. And after she heard their doors shut, she began to wonder if they had remembered to put out the hall lamp. Oh, it was much too cold to get up! But still, she wouldn’t be able to go to sleep until she was sure.
 In the hall she thought she heard the sound of sobbing from May’s room, but, when she called softly through the crack of the door, “May! Are you all right?” there was silence. She must have heard the wind that had risen and was crying around the house.
@@ -6381,7 +6327,7 @@ And there it was, as full as could be, every waltz and barn dance and *pas de qu
 
 「哦，烤牡蛎和沙拉——*你*知道的。」
 
-「梅·坎皮恩！A. J.是谁？*每一支*华尔兹都跟A. J.！《爱之吻》（'Love's Kiss'），A. J.；《我爱你》（'Je T'Aime'），A. J.；《我亲爱的》（'Mia Cara'），A. J.；《爱的告白》（'Love's Confession'），A. J.——哎呀，*梅*！你可真叫人倾倒——这A. J.到底是谁？我认识他吗？」
+「梅·坎皮恩！A. J.是谁？*每一支*华尔兹都跟A. J.！《爱之吻》（Love's Kiss），A. J.；《我爱你》（Je T'Aime），A. J.；《我亲爱的》（Mia Cara），A. J.；《爱的告白》（Love's Confession），A. J.——哎呀，*梅*！你可真叫人倾倒——这A. J.到底是谁？我认识他吗？」
 
 「不认识。他不住在威尔明顿，是从很远很远的地方来的。」
 
@@ -6540,11 +6486,11 @@ They sat making conversation together and taking little nibbles and sips of cake
 「我今晚正好打那儿过，我给她捎去。」维克托说。他把那方手绢揣进兜里，两步并一步跑上楼去，扯开嗓门放声唱起来：
 
 > 「『黛西，黛西，
->
+
 > 给我一个真心的答复，
->
+
 > 我已经半疯，
->
+
 > 全是为了对你的爱——』」
 
 ===Original===
@@ -6555,8 +6501,6 @@ Maggie and Aunt Priscilla looked at each other.
 玛吉和普丽西拉婶婶面面相觑。
 
 「*乖乖！*」普丽西拉婶婶说。
-
----
 
 ===Original===
 On Saturday afternoons Victor taught Daisy to ride a bicycle. He rolled her round and round the drive at “Meadowbrook,” while she, in a balloon-sleeved pink shirtwaist with a stiff white linen collar, and a small grey Fedora hat, leaned against him shrieking at the top of her lungs. And Daisy in a white silk tea-gown with lace frills and a Watteau pleat, with red silk stockings and slippers, taught Victor to make Welsh rarebits in the chafing dish.
@@ -6580,7 +6524,7 @@ Or Victor took snap photographs of Daisy with her French poodle.
 His sisters decided to give a party for Victor. Maggie said it was only polite when he’d gone to so many, and paid no attention to his protests. He didn’t want a party. The girls didn’t realize how elaborate parties were nowadays, and he couldn’t imagine his friends from town in the shabby dining-room, with Papa’s old desk and Mamma’s oil paintings, and the stains on the ceiling where the pipes had burst. But what could he feel but embarrassed gratitude, looking at his sisters’ glowing faces as they planned his party for him?
 
 ===Chinese===
-他的姐妹们决定为维克托办一场聚会。玛吉说，人家请了他这么多回，不回请一场未免失礼，对他的抗议只当耳旁风。他并不想要什么聚会。姑娘们不明白如今的聚会多讲究；他也想象不出城里的朋友们坐进这间寒碜的饭厅——爸爸的旧书桌、妈妈的油画、水管爆裂在天花板上洇出的一块块渍痕。可是望着姐妹们为他筹划聚会时红光满面的一张张脸，他除了又窘又感激，还能有什么别的心思呢？
+他的姐姐们决定为维克托办一场聚会。玛吉说，人家请了他这么多回，不回请一场未免失礼，对他的抗议只当耳旁风。他并不想要什么聚会。姑娘们不明白如今的聚会多讲究；他也想象不出城里的朋友们坐进这间寒碜的饭厅——爸爸的旧书桌、妈妈的油画、水管爆裂在天花板上洇出的一块块渍痕。可是望着姐妹们为他筹划聚会时红光满面的一张张脸，他除了又窘又感激，还能有什么别的心思呢？
 
 ===Original===
 The supper table was really lovely﻿—May arranged it, humming to herself, happy and light, seeing herself as Wadsworth Robinson saw her. The centerpiece was a mass of pansies tumbling from a torn straw garden hat, glistening here and there with touches of gold paint. And over the pansies flights of yellow and violet butterflies trembled on finest wires from the new lampshade of violet crêpe paper.
@@ -6635,7 +6579,7 @@ The butterflies that had been quivering in a delicate living cloud turned back i
 “Don’t let it get away,” said Lily, feeling daring. That was what Victor always said. It was exciting, to see all this pink and silver glowing and gleaming around their old dining-room﻿—horrid, if May minded, but exciting.
 
 ===Chinese===
-「这难道不是一场*梦*？*真的*不介意？瞧这些小粉绸烛罩——瞧呀！我在纽约花了老大老大的价钱买的。一个个泡泡皱皱的，活脱是顶大顶大的『大人灯罩』，是不是呀，蓬蓬？蓬蓬说：『是呀，*一式一样*』我还捎来了一盒粉、银两色的糖珠（*dragées*），恰好手边有——吃着不怎么样，其实是几回晚宴剩下的，可正好配这些蜡烛烛台。那些蝴蝶嘛——嗯。它们是我这辈子见过的顶顶可爱的小玩意儿，就是跟粉色不大登对，是不是？我有个主意——」
+「这难道不是一场*梦*？*真的*不介意？瞧这些小粉绸烛罩——瞧呀！我在纽约花了老大老大的价钱买的。一个个泡泡皱皱的，活脱是顶大顶大的『大人灯罩』，是不是呀，蓬蓬？蓬蓬说：『是呀，*一式一样*。』我还捎来了一盒粉、银两色的糖珠（*dragées*），恰好手边有——吃着不怎么样，其实是几回晚宴剩下的，可正好配这些蜡烛烛台。那些蝴蝶嘛——嗯。它们是我这辈子见过的顶顶可爱的小玩意儿，就是跟粉色不大登对，是不是？我有个主意——」
 
 「可别叫它跑了。」莉莉说，自觉胆大包天。这是维克托挂在嘴边的话。看着这一片粉与银，在他们那间旧饭厅四周流光漾彩，真叫人兴奋——要是梅在意，就糟心了，可真叫人兴奋。
 
@@ -6718,7 +6662,7 @@ Lily joined Maggie in gazing out from behind a pinch back of bedroom window curt
 ===Chinese===
 「你记住我的话，莉莉——沃兹沃思·罗宾逊要向梅求婚了；不但如此，我看她还会点头应下他。你瞧——他其实长得不赖——算不上*英俊*，可有几分耐看——」
 
-莉莉凑到玛吉身旁，跟她一道从卧室窗帘捏拢的褶裥后面朝外张望。罗宾逊先生把自行车靠树支好，解下把白网球裤裤脚绷紧在脚踝上的小夹子，在那张郑重的红棕色脸孔上端端了端正那顶白色小帽，又从车把上挂着的网兜里取出一只盒子。「巧克力。」莉莉说。
+莉莉凑到玛吉身旁，跟她一道从卧室窗帘捏拢的褶裥后面朝外张望。罗宾逊先生把自行车靠树支好，解下把白网球裤裤脚绷紧在脚踝上的小夹子，在那张郑重的红棕色脸孔上端正了那顶白色小帽，又从车把上挂着的网兜里取出一只盒子。「巧克力。」莉莉说。
 
 ===Original===
 May had been watching, too, with a feeling of fingers closing around her heart, squeezing it lightly. Her knees trembled and she felt suddenly weak, and had to sit down on her bed a moment﻿—had to fling herself down with her face in the pillow.
@@ -6826,8 +6770,6 @@ The moon turned the river to silver silk and showed frills of white flowers edgi
 ===Chinese===
 月亮把河水织成一匹银绸，照亮了花园小径两旁镶的白色花边。空气里浸透了月光和芬芳。一晚上，梅在花园里寸步不离维克托和黛西，尽管他们俩必定不情愿。可她才不要跟那件又傻气又一本正经的东西单独待在一处——
 
----
-
 ===Original===
 Maggie could stop worrying about Daisy, for she had gone away﻿—gone away forever. Cousin Sam doubled up groaning one day on his old leather sofa, said to her, trying to smile, “Don’t you worry, honey,” and died. And Daisy cried as if her heart were broken, and, covered with crêpe, yards and yards and yards of crêpe, went back to New York as fast as she could go, hardly stopping long enough to say goodbye, even to Victor. Meadowbrook was sold to strangers now.
 
@@ -6836,7 +6778,7 @@ A year later they saw her picture in “Types of Fair Women” in *Munsey’s Ma
 ===Chinese===
 玛吉不必再为黛西操心了，因为她走了——一去不回头地走了。一天，萨姆表哥在那张旧皮沙发上苦哼着蜷成一团，朝她强作笑容：「你别担心，宝贝儿。」说完就去了。黛西哭得肝肠寸断，浑身裹着黑纱（crêpe）——一码又一码又一码的黑纱——便火速赶回纽约去了，几乎没停下来好好道个别，连跟维克托也没有。草溪庄园如今卖给了外人。
 
-一年后，她们在《芒西杂志》（*Munsey's Magazine*）的「美人典型」（Types of Fair Women）里看到她的照片，得知她又嫁了人。他的姐妹们怕维克托心里难受，想把这话婉婉地透给他，他却早已听说，而且仿佛全不在意。
+一年后，她们在《芒西杂志》（*Munsey's Magazine*）的「美人典型」（Types of Fair Women）里看到她的照片，得知她又嫁了人。他的姐姐们怕维克托心里难受，想把这话婉婉地透给他，他却早已听说，而且仿佛全不在意。
 
 ===Original===
 “Well, *that’s* a relief!” thought Maggie, and yet﻿—how could he be so cheerful, when he had seemed really to love Daisy? “Victor’s unselfish,” she told herself. “When he’s unhappy he keeps it to himself.”
@@ -6881,21 +6823,21 @@ For the second time the thunder of war came to the Campions﻿—more distant no
 战争的雷声第二次滚到坎皮恩家头顶——这回远了一些，在古巴。四月底，对西班牙宣了战——这么美的时节，哪是叫人打仗的日子，玛吉想，一边拉下一枝苹果树的枝条，嗅着那红色的花苞和玫瑰色、银白色的花朵。话虽如此，「缅因号」（Maine）总归不能忘。维克托总拿它唱个不停。
 
 > 「『西班牙，西班牙，西班牙，
->
+
 > 你怎么就不知羞？
->
+
 > 为什么呀为什么，
->
+
 > 炸沉了缅因号还不肯罢休？
->
+
 > 一，二，三，
->
+
 > 古巴就要得自由，
->
+
 > 今夜的老城
->
+
 > 将有一场
->
+
 > 火热的热闹！』」
 
 ===Original===
@@ -6974,7 +6916,7 @@ and to an Uncle Josh Whitcomb monologue that they couldn’t understand very wel
 可怜的普丽西拉婶婶去世了，河景宅卖给了一户马库斯胡克（Marcus Hook）来的人家。人想必不坏，却不是上教堂的人家；*她*嘛——呃，顶客气地说，相貌平常。不过他们有的是钱。去拜望过的梅和莉莉回来报告说：青铜牌上铸着皇帝们的头像，挂在葡萄棚花纹的墙纸跟前；盥洗盆是蒂芙尼玻璃（Tiffany）的，缘上镶着锻铁镂空花边，用沉重的链子悬吊着，盆里还托着电灯；土耳其小圆凳嵌着螺钿；靠垫蒙着一方方织锦，织的是赌钱的骑士和喝酒的修士，垫子又肥又瓷实，把椅子占得没剩多少坐处；还有一张鹿皮，连犄角原样留着，挂在楼梯口平台的栏杆上。德特韦勒太太（Mrs. Detweiler）还给她们放了留声机——那可真开眼。她们赶上的是个什么样的时代啊——真的，仿佛再没有什么留给人发明了。想想维克托给她们讲过的那些活动电影吧——《裁缝的梦》（*The Tailor's Dream*），剪刀自己裁衣裳，裤子自己逃走；《打沙包能手》（*Expert Bag Punching*）；《道森城的阿拉斯加雪橇队》（*Alaska Dog Teams at Dawson City*）；《挪威冬季运动》（*Winter Sports in Norway*）；《爱尔兰滑稽演员利维与科恩》（*Levi and Cohen, the Irish Comedians*）——这最后一个曾让莉莉犯了好一阵嘀咕，直到维克托解释说那是句玩笑。姐妹们多想亲眼看看啊！可是，太太小姐们当然看不得；走进那种黑洞洞、神神秘秘的地方，成什么体统——虽说玛吉放话，说哪天她就要蒙上一幅厚面纱去一趟。而这会儿，她们竟坐在这里，听着苏萨（Sousa）的乐队奏《星条旗永不落》（Stars and Stripes Forever），听有人唱一支说纹身人的滑稽歌——
 
 > 「『千真万确，你尽管敲得出一片急鼓，
->
+
 > 可你敲不倒那纹身的人——』」
 
 还有一段乔什·惠特科姆叔叔（Uncle Josh Whitcomb）的独白，她们听不大明白。可尽管如此，那情形就仿佛乔什叔叔当真千真万确地把嘴凑在那朵大锡牵牛花（喇叭口）的另一头。德特韦勒太太笑得那样厉害，圆鼓鼓的两腮上凝起亮晶晶的小泪珠，钻石耳坠直打颤。
@@ -7115,8 +7057,6 @@ Victor was hardly ever at home in the evening any more. He couldn’t stand the 
 ===Chinese===
 「你受的苦才更深呢。」维克托说，突然用嘴唇飞快地、羞怯地碰了碰她的脸颊，便跑上楼去。她鼻子一酸，眼泪涌上眼眶。「老犯傻！」她重重吸了一下鼻子，严厉地对自己说，随后把这一刻收拢起来，跟她与维克托之间所有那些格外温存的时刻收在一处——那样的时刻，要用金箔包好，永远藏进她的心里。
 
----
-
 ===Original===
 “Ain’t it cold?” complained old Mrs. Hopper. “I hope I haven’t caught a cold; these ceilings are so high seems as if the heat all went up to the top, and I believe I had a draught on my back at dinner. I guess maybe I better take some camphor, I don’t want to get a cold﻿—”
 
@@ -7183,7 +7123,7 @@ Mr. Neff was perfectly killing when he sang “Any Ra-a-ags!” working Teddy�
 「泰迪说他也要唱呢，真的要唱！」斯奈思小姐喊着，手脚并用地爬起来。*哎哟！*崩开了几道褶子！霍珀小姐摘下她的戒指——那枚像一小块红醋栗冻的、那四粒排成一排的碎钻，还有那朵绿松石勿忘我——都放进摇摆的烛台里。不多时，他们便唱了起来：
 
 > 「『破布、骨头、瓶子，今天有卖的没？
->
+
 > 老故事还是老样子，老调子还是老唱法——』」
 
 内夫先生唱到「有——破——烂——儿——吗！」那一声时，真是笑煞人也：他捏着泰迪的小熊掌一上一下地挥动，活像一位歌剧大明星。太太小姐们如痴如狂。霍珀先生用一只厚底、擦得锃亮的旧靴子踏着音乐的拍子；霍珀太太打着呵欠鼓掌；米滕多夫太太坐着，昏昏欲睡地朝炉火微笑，舒服得懒得挪动，捧着她那心肝胃。
@@ -7257,8 +7197,6 @@ And at last only Miss Snaith was left, poor Miss Snaith and her Theodore bear.
 
 ===Chinese===
 到头来，只剩下斯奈思小姐一个人了——可怜的斯奈思小姐，和她的西奥多熊。
-
----
 
 ===Original===
 May was in the garden, cutting the big solid mauve-pink roses, dew-cool and sweet. She felt happy and young, she whistled to herself. He certainly wasn’t an ordinary plumber, anyone could see that. So handsome, with those thick lashes, curling back from bright blue eyes, those strong brown hands﻿—And the way he looked at her, the way he blushed when she spoke to him﻿—*oh!*
@@ -7341,8 +7279,6 @@ She pressed her shaking hands against her mouth, she looked at Maggie with despe
 她把发抖的双手紧紧压在嘴上，用一双湿漉漉、红通通的绝望眼睛望着玛吉。
 
 「哦，玛吉，我太苦了——我恨不得死了才好——」
-
----
 
 ===Original===
 Miss Snaith couldn’t decide whether or not to send Mr. Campion a valentine. Would he think it was funny of her? Of course, he might not guess who it came from﻿—but in that case there wouldn’t be much point in sending it.
@@ -7468,8 +7404,6 @@ She pinned a crescent of “rat” on the top of her head, and turned her hair b
 
 「嗒，嗒，嗒，」楼梯上的钟说。哎呀，这么着，晚饭前连洗手洗脸都来不及了，更别说搓洗几块手绢、一两双长袜了。她踮起脚尖走到浴室门口，侧耳听了听——一点声儿也没有！好吧，那就隔着锁孔说句得体的话。她把门钮轻轻嗒嗒一转，打趣地喊道：「里头没人淹死吧？」
 
----
-
 ===Original===
 Victor had stayed in town for a rehearsal at the Century Club, and was having a pleasant time with a pair of pretty Chicago ears, in Wilmington on a visit. The Maples was becoming an old plantation as it entered their sympathetic pinkness, Jake and Ida were turning into any number of old family servants, speaking in anecdotes and full of devotion for “Mr. Victor.” Things grew more Southern every minute, and Mrs. Jenkins’ voice shattered through an atmosphere of magnolia trees and mocking birds.
 
@@ -7547,7 +7481,7 @@ Victor sank into a Morris chair before “the firelight’s glow,” lit his pip
 ===Chinese===
 > 「『仿佛又重新望见
 > 那小小的——』」
->
+
 > 「『那小小的旧红校舍，
 > 在小巷的尽头。』」
 
@@ -7625,8 +7559,6 @@ Maggie heard him singing “Hello, Mah Baby” as he climbed the porch steps, an
 
 「梅——梅把自己淹死了——在浴缸里——」
 
----
-
 ===Original===
 “Maggie﻿—Mrs. Detweiler sent all these lilies﻿—I wish I’d never made fun of her﻿—”
 
@@ -7637,7 +7569,7 @@ She looked from Victor’s red swollen eyes to her sister’s lovely tranquil fa
 ===Chinese===
 「玛吉——德特韦勒太太送来这些百合——但愿我当初没笑话过她——」
 
-「拿进来吧，维克托。她看着是不是又娇甜又年轻？我总想起她扮『夏洛女郎』（Lady of Shalott）的那一回——你还记得吗？那时她也是百合。」
+「拿进来吧，维克托。她看着是不是又娇甜又年轻？我总想起她扮『夏洛女郎』（Lady of Shalott）的那一回——你还记得吗？那时她身边也摆着百合。」
 
 她看看维克托哭红肿起的眼睛，又看看妹妹那张可爱安宁的脸；有一刹那，仿佛人生一切疑问的答案都已来到她眼前，还没等她攥住、据为己有，又消逝了。梅看起来又那么年轻，那么幸福。她躺着的屋里是一片暮色，屋外却是阳光照雪，白得像一道白焰，亮得叫凡人的眼睛不敢逼视。
 
@@ -7704,7 +7636,7 @@ Mothballs rattled to the floor and rolled into corners with the rolling beads, a
 
 「瞧，玛吉，妈妈的珠绣活计！还记得咱们总替她穿珠子吗？她还肯匀给咱们够每个娃娃做一条项链的珠子——哎呀，可不是嘛，我偏偏把它们打翻了！」
 
-玛吉往外拽祖父的旧披肩，樟脑丸哗啦啦滚落一地，跟着四下乱滚的珠子一起滚进了墙角。这儿还有一卷一卷的墙纸：妈妈那色的苔蔷薇花蕾，姐妹几个小时候睡的那间卧室里的浅橙黄菱形格，还有淡紫缎带交叉编成的菱形花纹，玛吉恍惚还记得是客厅里的。这里有一匣子绉纱丧纱，唤起一幕幕伤心的旧景。
+玛吉往外拽祖父的旧披肩，樟脑丸哗啦啦滚落一地，跟着四下乱滚的珠子一起滚进了墙角。这儿还有一卷一卷的墙纸：妈妈的苔蔷薇花蕾，姐妹几个小时候睡的那间卧室里的浅橙黄菱形格，还有淡紫缎带交叉编成的菱形花纹，玛吉恍惚还记得是客厅里的。这里有一匣子绉纱丧纱，唤起一幕幕伤心的旧景。
 
 ===Original===
 “*Oh*﻿—”
@@ -7806,7 +7738,7 @@ Mothballs rattled to the floor and rolled into corners with the rolling beads, a
 
 「贝西·施马尔施维登（Bessie Schmalsweiden）！好个姓氏！她*是*谁呀？我*这辈子*从没听说过这个人！这儿还有一首：
 
-> 「『你可以梦想诗人的声名，
+> 『你可以梦想诗人的声名，
 > 可你的心愿未必能够如愿，
 > 要把自己的名字传给后世，
 > 维克托，最好的法子是成亲。
@@ -7831,7 +7763,7 @@ Mothballs rattled to the floor and rolled into corners with the rolling beads, a
 ===Chinese===
 「M. C. 是谁？莉莉！
 
-> 「『我只求一份*记得*，
+> 『我只求一份*记得*，
 > 倘若记得成了苦差，
 > *那就忘了我吧！*
 > 你忠实的朋友，露西·霍桑。』」
@@ -7876,19 +7808,17 @@ But what did it make her think of? What was it? And then she was back through th
 ===Chinese===
 「玛吉小姐！玛吉小姐！」
 
-「我明明叫罗西到了午饭时候喊我一声，可现在*绝*还没到点儿。什么事，罗西？」
+「我明明叫洛西到了午饭时候喊我一声，可现在*绝*还没到点儿。什么事，洛西？」
 
 「午饭啥也没有啦，就剩我给杰克的几块猪排。」
 
-「那只好煎番茄将就了。我出去买几个，你把这盒针头线脑翻一翻，莉莉——有一大堆不值得搬的东西，罗西保管喜欢——不过那几颗黑玉鞋扣倒怪好看的。」
+「那只好煎番茄将就了。我出去摘几个，你把这盒针头线脑翻一翻，莉莉——有一大堆不值得搬的东西，洛西保管喜欢——不过那几颗黑玉鞋扣倒怪好看的。」
 
 她从菜地里摘了番茄回来，看见一只蝴蝶落在厨房台阶边的砖上，正慢慢开合它颤动的翅膀，阳光下蓝莹莹，阴影里黑沉沉。她站在那儿望着它出了神。
 
 「*天哪！*我可没工夫站在这儿看蝴蝶！」
 
 可它让她想起了什么呢？是什么来着？接着她便穿过岁月回去了，回到梨树下爱德华身边，望着另一只蝴蝶。番茄跌落在地，摔裂了。
-
----
 
 ===Original===
 After all it was a relief when they were finally in the new house. It was a plain little place, and they couldn’t see the river; but there was a sunny bay-window for Maggie’s geraniums, and the card dish was full of calling-cards, with the grandest surreptitiously put on top by Lily. And just having a clean empty kitchen to go into was luxury. To know there wouldn’t be a slimy mass of tea-leaves and orange seeds and bits of string to be picked out of the sink drain, or a tipped-over bottle of sticky black “tonic” oozing among the tea-towels: to be able to relax from the mental pushing and shoving at the dark sisters of that long procession that strolled through the kitchen of The Maples while the Campions were keeping boarders.
@@ -8009,7 +7939,7 @@ Fannie Page tilted the side of her face to her husband’s casual kiss, as she w
 “ ‘I had something aged but sprightly on one side of me, named Mr. Victor Campion. When I say sprightly, I mean he’s the kind that’s still begging for a rosebud; and one of the other men told me at the dance that after dinner he told them the world’s mildest limerick about a split skirt that he evidently considered absolutely devilish. He was pretty old for the party, but Betty says everybody uses him for filling in, though the debutantes groan when they get next him; and, of course, he’s *not* exactly thrilling. She says he’s a regular town institution, you haven’t properly come out until Mr. Campion comes to your tea and says ‘What charming blossoms and what still more charming buds!’ You’ll see he really *is* old when I tell you he says he knew you when you were a girl﻿—*Well!*”
 
 ===Chinese===
-「唉，实话跟你说吧，普伦蒂斯（Prentice），我方才没在听，我在读玛杰丽（Margery）的信——*猜猜*她碰上谁了！维克托·坎皮恩（Victor Campion）！你说稀奇不稀奇？听着——
+「唉，实话跟你说吧，普伦蒂斯（Prentice），我方才没在听，我在读玛杰丽（Margery）的信——*猜猜*她碰上谁了！维克托·坎皮恩（Victor Campion）！你说稀奇不稀奇？听着——」
 
 「『贝蒂（Betty）和我去世纪俱乐部（the Century Club）赴宴，完了跳舞，我穿了我那条烛罩色（candleshade）——』」
 
@@ -8029,7 +7959,7 @@ Fannie Page tilted the side of her face to her husband’s casual kiss, as she w
 ===Chinese===
 「你养的好一位懂礼貌的女儿！」
 
-「好了，普伦蒂斯，在那些年轻东西眼里，咱们可不就跟一千岁的人似的——你下巴上沾了小小*一丁点儿*鸡蛋，亲爱的！
+「好了，普伦蒂斯，在那些年轻东西眼里，咱们可不就跟一千岁的人似的——你下巴上沾了小小*一丁点儿*鸡蛋，亲爱的！」
 
 「『舞会上他倒像有几分要追我的意思——还有，哦，妈妈，他心里那个波士顿舞哟！岂是「蹦跶」二字了得！比爸爸*还*要糟。亏得我另一边坐了位普林斯顿来的十足*可人儿*，救了我——』」
 
@@ -8041,7 +7971,7 @@ Fannie Page tilted the side of her face to her husband’s casual kiss, as she w
 ===Chinese===
 「普伦蒂斯，你说维克托·坎皮恩怎么会一直没结婚？」
 
-「哦，我说不上来。我想他是太给惯坏了，十足一个娇宝贝，起先是他母亲，后来是他妹妹们，总护着他、夸着他，把他护得太娇嫩，真有什么事儿落到他头上，他只会往家里跑、往里头躲。再说，当初他为露西·霍桑（Lucy Hawthorn）不是也伤得不轻么？」
+「哦，我说不上来。我想他是太给惯坏了，十足一个娇宝贝，起先是他母亲，后来是他姐姐们，总护着他、夸着他，把他护得太娇嫩，真有什么事儿落到他头上，他只会往家里跑、往里头躲。再说，当初他为露西·霍桑（Lucy Hawthorn）不是也伤得不轻么？」
 
 「是啊，我想是伤着来着；可是老天，那是八百年前的事了，她也绝不是海滩上独一份的卵石。再说了，一个女人反正够不着边儿，没有哪个男人会对她守一辈子——这你不用跟我说！女人守得住，男人守不住——不是他们的天性。不，我想他天生就不是结婚的那号人，要不就像你说的，家里人把他伺候得太舒坦了。」
 
@@ -8092,8 +8022,6 @@ Her thoughts floated from the Campions to little Francie in her wild rose costum
 可怜的玛吉！可怜的莉莉！可怜的维克托！一辈子不结婚，一辈子没有儿孙——多可怕呀！没有个可疼爱的人。就算她真如伊丽莎白说的，花谢结籽了，又有什么打紧？她身边这么鲜嫩水灵的年轻花朵，正密密匝匝一个劲儿往上冒呢。
 
 她的思绪从坎皮恩家飘开去，飘到穿野玫瑰戏装的小弗朗西——飘到她正给伊丽莎白的宝宝绣的那条小裙子——今天的三餐——普伦要带邦斯家的男孩们回家吃晚饭——博比明天从安多弗（Andover）回来——阳光把她的一双脚裹在软乎乎、暖烘烘的金子里——早餐桌上一盆三色堇。有一朵已经谢了，她在心里伸出手去，想把它掐掉，可身子实在舒服，懒得动弹。她沉进了一种适意的昏沉里。
-
----
 
 ===Original===
 Victor lay in his bath, dreamily blowing bubbles. Nice to sleep late and dawdle over dressing on Sunday morning. “ ‘Oh, waltz me around again, Willie.’ ” he sang, making a beautiful lather.
@@ -8187,7 +8115,7 @@ He went happily into the living-room, to the sunshine and the Sunday papers. Las
 He hunted out the funny papers, and lit a fresh cigarette. She had been as pretty as a picture, with all those yellow curls. Perhaps, she had just been shy with an older man, “A man of the world,” he thought rather complacently. He hadn’t anything especial to do today﻿—he might go in to Wilmington after lunch and call on her. It would be polite, and she would be pleased.
 
 ===Chinese===
-他欢欢喜喜走进起居室，走到阳光和星期天的报纸跟前。昨儿夜里，玛杰丽·佩奇（Margery Page）那副四处飘忽的心思、含含糊糊的答话，还有频频绷紧的腮帮子——那是强忍住的呵欠——都叫他心里受伤。她跟她另一边那位普林斯顿的大二学生倒有的是话说，有的是可笑着意的玩意儿。虽说她跟维克托俩一块儿跳舞时委实也没跳到来，可他分明瞧见她跟别的舞伴回旋俯仰，几乎赶上行家里手。不过，任凭外头的世界怎样悄悄叫他疑心——疑心自己不如从前年轻了、不如自己指望的那么招人喜欢了——一回到家里，回到这人人都疼他、人人夸他的地方，他便寻见了青春之泉。
+他欢欢喜喜走进起居室，走到阳光和星期天的报纸跟前。昨儿夜里，玛杰丽·佩奇（Margery Page）那副四处飘忽的心思、含含糊糊的答话，还有频频绷紧的腮帮子——那是强忍住的呵欠——都叫他心里受伤。她跟她另一边那位普林斯顿的大二学生倒有的是话说，有的是可嬉笑打趣的玩意儿。虽说她跟维克托俩一块儿跳舞时委实也没跳到来，可他分明瞧见她跟别的舞伴回旋俯仰，几乎赶上行家里手。不过，任凭外头的世界怎样悄悄叫他疑心——疑心自己不如从前年轻了、不如自己指望的那么招人喜欢了——一回到家里，回到这人人都疼他、人人夸他的地方，他便寻见了青春之泉。
 
 他翻出滑稽连环画版，点上一支新烟。她那满头黄鬈发，俊得跟画儿上下来似的。兴许她不过是跟上了年纪的男人坐在一起，害臊罢了，「到底是位见过世面的男人嘛」，他颇为自得地想道。他今天没什么特别要紧的事——午饭后不妨进城去威尔明顿（Wilmington）走一趟，拜望拜望她。这是礼貌，她也一定欢喜。
 
@@ -8226,8 +8154,6 @@ Victor was on committees for raising money, for giving patriotic balls, for arra
 「我看这支歌不怎么样——要不，兴许是你唱的那味儿不行？」
 
 维克托挂上了一连串委员的头衔——筹款的委员会，举办爱国舞会的委员会，张罗义演的委员会。他有生以来从没这么举足轻重、这么忙碌过；等和平一到，他成了只泄了气的气球。
-
----
 
 ===Original===
 Saturday Market in Wilmington! The farmers’ wagons were pulled up along the curb, chickens and eggs, butter, and boxes of blackberries, and tight bunches of red and yellow flowers were spread out for sale. Women with baskets on their arms priced, bargained, tasted, stopped to gossip in midstream.
@@ -8307,8 +8233,6 @@ And then it was her turn﻿—too soon, after all! Too soon! She picked up her m
 
 接着就轮到她了——到底是太快了！太快了！她拎起菜篮子，走进亨德森医生的诊室。
 
----
-
 ===Original===
 Lily had a sore throat and had spent the night with a stocking-compress around it. But she was still as hoarse as a crow in the morning, and dreadfully dejected griddlecakes for breakfast, and it hurt her too much to swallow them! So Maggie told her to stay home from church, and she would put the flowers on the altar.
 
@@ -8317,7 +8241,7 @@ She walked along the road to the church, the great sheaf of white cosmos jutting
 She had cancer, and it was too late to operate. That was his verdict, stripped of the kindness and encouragement he had wrapped it in. Cancer﻿—too late to operate﻿—
 
 ===Chinese===
-莉莉嗓子疼，脖子上箍着长袜扎的敷布熬了一夜。可早晨起来还是哑得像只乌鸦，早餐的软饼也烙得垂头丧气，她咽一口都疼得受不了！于是玛吉叫她待在家里别上教堂，鲜花由她来摆上圣坛。
+莉莉嗓子疼，脖子上箍着长袜扎的敷布熬了一夜。可早晨起来还是哑得像只乌鸦，而且沮丧极了——早饭烙的是软饼，她咽一口都疼得受不了！于是玛吉叫她待在家里别上教堂，鲜花由她来摆上圣坛。
 
 她顺着大路往教堂走，一大捧白波斯菊从身侧戳出来，一步一晃。
 
@@ -8396,7 +8320,7 @@ And the answer came﻿—did her ears hear it, or her heart? She didn’t know.
 > 灵魂的酒，怜悯中倾流，
 > 生命之言凭他启口，
 > 我众罪愆随他命休。
->
+
 > 「垂顾这忧伤破碎的心，
 > 垂顾罪人洒落的泪；——」
 
@@ -8499,8 +8423,6 @@ Maggie hurried up the lawn, straining towards escape. The beech tree was the sam
 她只想赶快脱身。「这个怪老婆子到底是怎么了？」薇奥莱特·斯皮尔（Violet Spear）心里直纳闷。一走十二年不登门，来了又是这么个做派。人家这么些改良，她一句好话也没有。半点不像她弟弟——弟弟来吃饭、来打桥牌，客气得几乎叫人吃不消。不过她瞧着的确像有病——那样一副脸色，瘦得衣服挂在身上，活像挂在木头衣架那两条肩膀上。她险些开口留她喝茶——转念又没好气地想：「不留！她这么急着要走，由她去！」她本是位好心肠的太太，只是新买的橡胶减肥紧身褡穿在身上，全然不是她指望的那场舒舒服服的美梦，缎面便鞋叫湿草浸了个透湿，太阳穴里又一下一下闷闷地跳——那是她的偏头风又要发作了。
 
 玛吉匆匆走上草坪，一门心思只想着逃出去。好在那棵山毛榉还是老样子。她望着它，那层陌生感的薄雾升起来、飘散了，她又看见了自己的家。其实什么都没有变。什么都不曾失去。童年的天空从童年的河上拱起，妥帖得叫人心安。小朵小朵敦实的晚霞云挤满了西天，像金街上的鹅卵石。红叶忽然一阵急雨，洒落在她四周——那是酒的红、祭血的红。它们正落回自己所从出的泥土，为冬天的死亡做着安排——然而没有谁真会死，没有！到了春天，芽苞自会再鼓起来。
-
----
 
 ===Original===
 
@@ -8654,15 +8576,15 @@ It turned nice and hard﻿—a pleasant surprise, so often her candy had to be e
 
 ===Chinese===
 
-> 「 ‘耶稣，温柔的牧人，求你垂听；
+> 「『耶稣，温柔的牧人，求你垂听；
 
 > 今夜赐福你的小羊；
 
-> 黑暗中求你与我相亲相近——’ 」
+> 黑暗中求你与我相亲相近——』」
 
 屋子重新变得亲热起来。「滴答滴答！」时钟说，又爽利，又欢畅。她听得见墙里老鼠窸窸窣窣——听着倒像它们正一处玩得快活。滚沸的巧克力咕嘟咕嘟冒着稠密的泡，香喷喷的。
 
-「 ‘熬到放进冷水里能团成软球，’ 」她大声念道。乖巧的小软球！她一连吃了五六个，才猛然想起该把糖倒出来了，而汤盘竟忘了抹油。
+「『熬到放进冷水里能团成软球，』」她大声念道。乖巧的小软球！她一连吃了五六个，才猛然想起该把糖倒出来了，而汤盘竟忘了抹油。
 
 糖凝得又好又硬——真是桩叫人欢喜的意外，往常她的糖，多半得用汤匙舀着吃。她把它划成一小方一小方，一路试吃了好些。算法奇糖呢，还是算焦糖？她拿不定主意。她装了满满一碟，端进客厅，在那儿玩起心爱的弹码游戏（Tiddley-winks）——一局，又一局，又一局。星期天玩弹码游戏到底妥不妥，她心里也不大有底，可是晚上没有了玛吉，她实在孤单，总得做点什么。只*再*来一局。玩着玩着，她那只手便不知不觉从碟子边游到了嘴边。
 
@@ -8694,8 +8616,6 @@ She could have cried, if she hadn’t remembered her other surprise.
 「猜什么？」
 
 「这个嘛——露西·霍桑回纽约啦——哦，我谦卑地请她恕罪，本该称她一声德·拉·维尔布朗什伯爵夫人殿下——」
-
----
 
 ===Original===
 
@@ -8839,8 +8759,6 @@ There weren’t as many invitations as there used to be. People weren’t entert
 
 请柬也不似从前那么多了。如今人们不像战前那样兴师动众地请客了，他这样宽慰自己。不过凡有相请，他无处不到，还登门拜了许多客。
 
----
-
 ===Original===
 
 Four members of Dorothy Spear’s house party were playing mah-jongg at the top of their lungs, four more were dancing to “It Ain’t Goin’ to Rain No More,” played by the gramophone. Dorothy herself lay stretched on the sofa, slender legs in flesh-colored silk stockings showing to the knees, waving a cigarette in a long holder at Gregory Hart to emphasize a few remarks on suppressed desires.
@@ -8855,7 +8773,7 @@ Two more friends appeared in the doorway, the girl slender and straight as a pen
 
 多萝西·斯皮尔（Dorothy Spear）家乡居聚会的客人里，四位正扯开嗓子打麻将，另有四位正和着留声机里放的《再也不会下雨了》（It Ain’t Goin’ to Rain No More）跳舞。多萝西本人直挺挺躺在沙发上，一双肉色丝袜裹着的纤腿直露到膝盖，朝格雷戈里·哈特（Gregory Hart）挥着长烟嘴上的香烟，给她那几句论「被压抑的欲望」的话加重语气。
 
-「你这烟嘴儿真叫人爱，多特！」邦妮·坦佩斯特（Bunny Tempest）跳着狐步舞打旁边过，扬声喊道。
+「你这烟嘴儿真叫人爱，多蒂！」邦妮·坦佩斯特（Bunny Tempest）跳着狐步舞打旁边过，扬声喊道。
 
 「你该瞧瞧埃德温娜的那支才好——那支长得只好拿笛子盒来装。再扔给我们一包『幸运牌』，汤米！」
 
@@ -8913,7 +8831,7 @@ Mrs. Spear paused at the door on the way upstairs for a nap, and said resignedl
 
 「换一张别的片子吧——《杜瓦奇杜》（Doo Wacky Doo）什么的。」
 
-「来跳个舞吧，多特。」
+「来跳个舞吧，多蒂。」
 
 
 ===Original===
@@ -8951,7 +8869,7 @@ She watched him turn away, and an unexpected pang of pity stirred in her heart.
 
 她望着他转身走开，心里意外地掠过一阵怜惜的刺痛。
 
-「这宅子从前就是他的家——如今换了我们住着，他心里必定怪别扭的。他从前和三个当老姑娘的妹妹住在这儿。有一个竟因为性压抑，脑子憋出了毛病——正跟咱们方才谈的一样，格雷格。可惜没请人给她做过精神分析。如今只剩下一个了，她真是甜甜圈正当中那个洞。好啦——音乐还是照旧开起来吧。」
+「这宅子从前就是他的家——如今换了我们住着，他心里必定怪别扭的。他从前和三个当老姑娘的姐姐住在这儿。有一个竟因为性压抑，脑子憋出了毛病——正跟咱们方才谈的一样，格雷格。可惜没请人给她做过精神分析。如今只剩下一个了，她真是甜甜圈正当中那个洞。好啦——音乐还是照旧开起来吧。」
 
 
 ===Original===

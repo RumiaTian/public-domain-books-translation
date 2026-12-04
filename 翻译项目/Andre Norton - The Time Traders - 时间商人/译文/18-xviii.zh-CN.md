@@ -42,7 +42,7 @@ He stood tense, a second torch now kindled in his hand. The sharp vise of anothe
 The brand in his hand—Ross's second line of defense—was a weapon he was loath to use, but would use if he were forced to it. He kept his hand mercilessly flat against the rock as a reminder and a spur.
 
 ===Chinese===
-"来抓我啊！"
+“来抓我啊！”
 
 他猛力一挥，火把腾地燃起，然后径直扔向沙丘间的浮木堆。第一支火把的燃烧端还没落入一棵枯树纠结泛白的根部，他就已经在抓第二根木棒了。
 
@@ -78,7 +78,7 @@ The fire was being driven by the wind along the crisscross lines of bone-white w
 Again Ross leaned against the rock, studying the length of beach. Had he been wrong in thinking that they were within the range of his voice? The power they had used might carry over a greater distance.
 
 ===Chinese===
-"来抓我啊！"他再次朝荒凉的海岸线呐喊，那里火焰吞噬着浮木，一切静止不动，但某种极其鲜活且有意识的东西隐藏其中。这一次，罗斯的叫喊中不只有单纯的挑衅——还多了一丝胜利的意味。
+“来抓我啊！”他再次朝荒凉的海岸线呐喊，那里火焰吞噬着浮木，一切静止不动，但某种极其鲜活且有意识的东西隐藏其中。这一次，罗斯的叫喊中不只有单纯的挑衅——还多了一丝胜利的意味。
 
 水沫抽打着他，扑向他的火、他手中的木棒。让海水把两者都浇灭好了！他会找到另一种战斗方式。他对此确信不疑，而且他感觉到那些隐藏者也知道这一点，正因此而困扰。
 
@@ -96,9 +96,9 @@ It was then that he saw those who had tracked him. Two tall thin figures, wearin
 Ross halted. Though they were separated by yards of sand and rock and a burning barrier, he could feel the force they wielded. The nature of that force had changed, however. Once it had struck with a vigorous spear point; now it formed a shield of protection. Ross could not break through that shield, and they dared not drop it. A stalemate existed between them in this strange battle, the like of which Ross's world had not known before.
 
 ===Chinese===
-"呀啊——"他不再发出质问，而是发出一声嘲弄的呐喊，尖叫着表达自己的反叛。某种狂野的疯狂已通过风、咆哮的海洋、他自身的痛楚传递给了他。准备好面对他们能派出的最恶劣的攻击，他试图将这个念头像他们曾用联合意志打击他那样反弹回去。没有回应他的挑衅，没有人起身反击。
+“呀啊——“他不再发出质问，而是发出一声嘲弄的呐喊，尖叫着表达自己的反叛。某种狂野的疯狂已通过风、咆哮的海洋、他自身的痛楚传递给了他。准备好面对他们能派出的最恶劣的攻击，他试图将这个念头像他们曾用联合意志打击他那样反弹回去。没有回应他的挑衅，没有人起身反击。
 
-罗斯离开岩石，开始朝燃烧的浮木走去，火把握在手中。"我在这里！"他朝风中喊道。"出来——面对我！"
+罗斯离开岩石，开始朝燃烧的浮木走去，火把握在手中。”我在这里！“他朝风中喊道。”出来——面对我！”
 
 就在那时，他看到了追踪他的人。两个高瘦的身影，穿着深色衣服，正安静地站着注视他，他们白色面庞上的眼睛是两个黑洞。
 
@@ -118,9 +118,9 @@ Sensing a movement behind him, Ross wheeled about as one of the alien figures le
 ===Chinese===
 他注视着那些毫无表情的白色面孔，试图找到打破僵局的办法。一个确信闪过他的脑海：只要他还在活着、在行动，他们也还在活着、在行动，这场角力，这场无尽的追逐，就会持续下去。出于某种神秘的原因，他们想把他置于控制之下，但如果他们所有人都得留在这条被海水冲刷的沙地上直到饿死，那他们永远办不到！罗斯试图把这个念头推送给他们。
 
-"默多克——！"那声从海上被风送来的嘶哑呼唤，简直像是海鸟喙中发出的。
+“默多克——！”那声从海上被风送来的嘶哑呼唤，简直像是海鸟喙中发出的。
 
-"默多克——！"
+“默多克——！”
 
 罗斯猛然转身。低垂的云层和飞溅的水沫极大地限制了能见度，但他能看到一个圆形的黑色物体在浪涛上起伏。是潜艇？还是筏子？
 
@@ -138,13 +138,13 @@ The blue-suited man sprinted back to the body of his fellow where it lay by the 
 A rubber raft rode in on the waves, two men aboard it. Ross got up, pulling at the studs of his suit with his right hand. He could believe in what he saw now—the sub had not left, after all. The two men running toward him through the dusk were of his own kind.
 
 ===Chinese===
-在外星人的躯体在罗斯的擒抱中显得脆弱，但那人动作流畅，罗斯拼力要掰开他握武器的手，将他按在沙地上。罗斯过于专注自己的搏斗，没有注意到头顶一声枪响和一声尖细的哀叫。他将对手的手狠狠砸向一块石头，那张距他仅几英寸的白色面孔无声地因痛苦而扭曲。
+外星人的躯体在罗斯的擒抱中显得脆弱，但那人动作流畅，罗斯拼力要掰开他握武器的手，将他按在沙地上。罗斯过于专注自己的搏斗，没有注意到头顶一声枪响和一声尖细的哀叫。他将对手的手狠狠砸向一块石头，那张距他仅几英寸的白色面孔无声地因痛苦而扭曲。
 
 罗斯摸索着寻找更好的把位时被甩了出去。他左手着地，力道之大令他双泪直流，也让他耽搁了片刻，足够对方重新站起来。
 
 那个穿蓝色衣服的人飞奔回同伴身旁——同伴倒在浮木边。他轻松地将昏迷的战友扛过屏障，轻松得令罗斯难以置信，然后自己也翻了过去。罗斯半蹲在沙地上，感到出奇的轻盈和空虚。那条曾将他与陌生人连结、束缚的奇异纽带已经断裂了。
 
-"默多克！"
+“默多克！”
 
 一只橡皮筏随浪涌来，上面载着两个人。罗斯站起身，用右手拉扯衣服上的纽扣。现在他可以相信自己看到的了——潜艇终究没有离开。暮色中朝他跑来的那两个人是他的同类。
 
@@ -162,17 +162,17 @@ The wind and spray were ice on his body as they dragged him down to the raft, bu
 "He needs a shot," the medic was saying as Ross blinked at the major.
 
 ===Chinese===
-"默多克！"
+“默多克！”
 
-凯尔加里斯少校（Kelgarries）第一个到达他身边，罗斯丝毫不觉得奇怪。沉浸在这如梦似幻的情境中，罗斯向少校求助解开纽扣。如果飞船上的那些陌生人能通过这套衣服追踪他，他们就不会跟着潜艇回到哨所（the post），像他们对付赤色分子那样利用项目。
+凯尔加里斯少校（Kelgarries）第一个到达他身边，罗斯丝毫不觉得奇怪。沉浸在这如梦似幻的情境中，罗斯向少校求助解开纽扣。如果飞船上的那些陌生人能通过这套衣服追踪他，他们就不会跟着潜艇回到哨所（the post），像他们收拾赤色分子那样收拾项目。
 
-"得——把——这——脱——掉——"他一个字一个字地往外挤，疯狂地拽着那些顽固的纽扣。"他们能追踪这个，跟着我们——"
+“得——把——这——脱——掉——“他一个字一个字地往外挤，疯狂地拽着那些顽固的纽扣。”他们能追踪这个，跟着我们——”
 
 凯尔加里斯不需要更多解释。他一把扯开扣件，将紧贴罗斯身体的织物拉了下来，左袖从年轻人手臂上褪下时的疼痛让罗斯踉跄了一下。
 
 风和水沫像冰一样打在他身上，他们把他拖上橡皮筏，塞了上去。他完全不记得是怎么回到潜艇上的。当他睁开眼睛时，他正躺在海底船震动的船舱深处，凯尔加里斯正专注地注视着他。阿什（Ashe）肩膀和胸部裹着厚厚的绷带，躺在旁边的铺位上。麦克尼尔（McNeil）站着看一个医护兵铺开医疗用品。
 
-"他需要打一针，"医护兵说道，罗斯朝少校眨了眨眼。
+“他需要打一针，“医护兵说道，罗斯朝少校眨了眨眼。
 
 ===Original===
 "You left the suit—back there?" Ross demanded.
@@ -184,13 +184,13 @@ The wind and spray were ice on his body as they dragged him down to the raft, bu
 "So that's how you got those burns," said the major slowly when Ross had finished his story. "Deliberately searing your hand in the fire to break their hold—" He crashed his fist against the wall of the tiny cabin and then, when Ross winced at the jar, he hurriedly uncurled those fingers to press Ross's shoulder with a surprisingly warm and gentle touch. "Put him to sleep," he ordered the medic. "He deserves about a month of it, I should judge. I think he has brought us a bigger slice of the future than we had hoped for…"
 
 ===Chinese===
-"你把那套衣服留下了——丢在后面了？"罗斯追问。
+“你把那套衣服留下了——丢在后面了？”罗斯追问。
 
-"留下了。你说他们能用那东西追踪你？谁在追踪你？"
+“留下了。你说他们能用那东西追踪你？谁在追踪你？”
 
-"飞船上来的人。他们肯定是靠那东西一路追踪我顺河而下的。"他发现说话很困难，抗议的医护兵一直在朝他挥舞针头，但罗斯还是断断续续、勉强拼凑地讲出了自己的经历——福斯卡的死、他自己从首领火葬柴堆上的逃脱、以及海滩上那场诡异的意志对决。即使在倾诉的过程中，他也觉得这一切听起来多么难以置信。然而凯尔加里斯似乎字字句句都接受了，阿什脸上也没有半点怀疑的神色。
+“飞船上来的人。他们肯定是靠那东西一路追踪我顺河而下的。”他发现说话很困难，抗议的医护兵一直在朝他挥舞针头，但罗斯还是断断续续、勉强拼凑地讲出了自己的经历——福斯卡的死、他自己从首领火葬柴堆上的逃脱、以及海滩上那场诡异的意志对决。即使在倾诉的过程中，他也觉得这一切听起来多么难以置信。然而凯尔加里斯似乎字字句句都接受了，阿什脸上也没有半点怀疑的神色。
 
-"所以你的烧伤就是这样来的，"少校在罗斯讲完后缓缓说道。"故意把手伸进火里灼烧，来挣脱他们的控制——"他一拳砸在小船舱的墙上，然后看到罗斯因震动而瑟缩了一下，他急忙松开拳头，以出奇温暖而轻柔的触感按了按罗斯的肩膀。"让他睡一觉，"他命令医护兵。"我估计他至少该睡上一个月。我觉得他给我们带回来的关于未来的消息，比我们期望的还要重大……"
+“所以你的烧伤就是这样来的，“少校在罗斯讲完后缓缓说道。”故意把手伸进火里灼烧，来挣脱他们的控制——“他一拳砸在小船舱的墙上，然后看到罗斯因震动而瑟缩了一下，他急忙松开拳头，以出奇温暖而轻柔的触感按了按罗斯的肩膀。”让他睡一觉，“他命令医护兵。”我估计他至少该睡上一个月。我觉得他给我们带回来的关于未来的消息，比我们期望的还要重大……”
 
 ===Original===
 Ross felt the prick of the needle and then nothing more. Even when he was carried ashore at the post and later when he was transported into his proper time, he did not awaken. He only approached a strange dreamy state in which he ate and drowsed, not caring for the world beyond his own bunk.
@@ -210,13 +210,13 @@ Ashe laughed. "Did Doc just wind you up to let you spin, Ross? Yes, this is home
 
 但有一天他在意了——他坐起来要吃的，带着往日那股不驯的劲头。医生给他做了检查，允许他下床试试腿脚。起初双腿极不配合，罗斯庆幸自己只试着从铺位挪到旁边等候的椅子。
 
-"欢迎访客吗？"
+“欢迎访客吗？”
 
 罗斯急切地抬起头，然后朝阿什微笑了一下，笑容里带着几分迟疑。年长者手臂吊在绷带里，但除此之外似乎还是往日那个沉着自若的阿什。
 
-"阿什，告诉我发生了什么。我们回到主基地了吗？赤色分子呢？飞船人没有追踪我们吧？"
+“阿什，告诉我发生了什么。我们回到主基地了吗？赤色分子呢？飞船人没有追踪我们吧？”
 
-阿什笑了。"是医生刚把你上好发条让你转起来的吗，罗斯？对，这里是家，甜蜜的家。至于其他的——嗯，说来话长，我们还在各处拼凑碎片。"
+阿什笑了。“是医生刚把你上好发条让你转起来的吗，罗斯？对，这里是家，甜蜜的家。至于其他的——嗯，说来话长，我们还在各处拼凑碎片。”
 
 ===Original===
 Ross pointed to the bunk in invitation. "Can you tell me what is known?" He was still somewhat at a loss, his old secret awe of Ashe tempering his outward show of eagerness. Ross still feared one of those snubs the other so well knew how to deliver to the bumptious. But Ashe did come in and sit down, none of his old formality now in evidence.
@@ -230,15 +230,15 @@ Ross's reply was a grimace. "You heard all about that!" He had no time for his o
 "And took you off." Ross experienced a fleeting return of that hollow feeling he had known on the shore when the still-warm coals of the signal fire had told him the story of his too-late arrival.
 
 ===Chinese===
-罗斯指了指铺位，示意阿什坐下。"能告诉我目前知道的情况吗？"他仍然有些茫然，对阿什旧日那种隐秘的敬畏抑制着他外露的急切。罗斯仍然害怕阿什那种擅长打消冒失鬼气焰的冷淡。但阿什确实走进来坐下了，全然没有了从前那种拘谨。
+罗斯指了指铺位，示意阿什坐下。“能告诉我目前知道的情况吗？”他仍然有些茫然，对阿什旧日那种隐秘的敬畏抑制着他外露的急切。罗斯仍然害怕阿什那种擅长打消冒失鬼气焰的冷淡。但阿什确实走进来坐下了，全然没有了从前那种拘谨。
 
-"你可真是个惊喜包啊，默多克。"他的评价带着几分旧日阿什的口吻，但话语后面没有丝毫疏离。"被扔进河里之后，你可真是忙得不轻，对吧？"
+“你可真是个惊喜包啊，默多克。”他的评价带着几分旧日阿什的口吻，但话语后面没有丝毫疏离。“被扔进河里之后，你可真是忙得不轻，对吧？”
 
-罗斯苦着脸回答。"你全听说了！"他没时间细说自己的冒险——它们已经退入过去，变得模糊而不重要了。"你后来怎么样——项目呢——还有——"
+罗斯苦着脸回答。“你全听说了！”他没时间细说自己的冒险——它们已经退入过去，变得模糊而不重要了。“你后来怎么样——项目呢——还有——”
 
-"一件一件来，别急着翻篱笆。"阿什带着一种罗斯无法理解的奇异专注打量着他。他继续用"教官"的口吻解释道。"我们顺河而下了——怎么做到的，别问我。那本身就算一个'项目'了，"他笑了。"筏子一块一块散了架，最后几英里我们大部分是趟过去的，我想。细节我也不太清楚；你得去问麦克尼尔，他当时还在场。除此之外，我们的经历没法跟你比。我们点了一堆求救信号火，坐在旁边烤了几天小腿，直到潜艇来接我们——"
+“一件一件来，别急着翻篱笆。”阿什带着一种罗斯无法理解的奇异专注打量着他。他继续用“教官”的口吻解释道。“我们顺河而下了——怎么做到的，别问我。那本身就算一个‘项目’了，“他笑了。”筏子一块一块散了架，最后几英里我们大部分是趟过去的，我想。细节我也不太清楚；你得去问麦克尼尔，他当时还在场。除此之外，我们的经历没法跟你比。我们点了一堆求救信号火，坐在旁边烤了几天小腿，直到潜艇来接我们——”
 
-"然后把你们带走了。"罗斯短暂地重温了那种空虚感——在岸上时，余温尚存的信号灰烬曾向他讲述了一个他到得太迟的故事。
+“然后把你们带走了。”罗斯短暂地重温了那种空虚感——在岸上时，余温尚存的信号灰烬曾向他讲述了一个他到得太迟的故事。
 
 ===Original===
 "And took us off. But Kelgarries agreed to spin out our waiting period for another twenty-four hours, in case you did manage to survive that toss you took into the river. Then we sighted your spectacular display of fireworks on the beach, and the rest was easy."
@@ -256,19 +256,19 @@ Ross's reply was a grimace. "You heard all about that!" He had no time for his o
 "Well, it does matter, and in some very important way. And we have to learn that reason."
 
 ===Chinese===
-"然后把我们接走了。但凯尔加里斯同意把等待时间再延长二十四小时，万一你确实活下来了呢——你被扔进河里那次。然后我们看到了你在海滩上那场壮观的焰火表演，剩下的就简单了。"
+“然后把我们接走了。但凯尔加里斯同意把等待时间再延长二十四小时，万一你确实活下来了呢——你被扔进河里那次。然后我们看到了你在海滩上那场壮观的焰火表演，剩下的就简单了。”
 
-"飞船人没有追踪我们回到哨所？"
+“飞船人没有追踪我们回到哨所？”
 
-"据我们所知没有。不管怎样，我们已经关闭了那个时间层上的哨所。你可能会对我们现代特工在铁幕（iron curtain）上下搜集到的一个非常离奇的故事感兴趣。这个时代波罗的海（Baltic）地区发生了一次爆炸，把某个设施从地图上彻底抹去了。赤色分子对爆炸的性质和确切地点一直讳莫如深。"
+“据我们所知没有。不管怎样，我们已经关闭了那个时间层上的哨所。你可能会对我们现代特工在铁幕（iron curtain）上下搜集到的一个非常离奇的故事感兴趣。这个时代波罗的海（Baltic）地区发生了一次爆炸，把某个设施从地图上彻底抹去了。赤色分子对爆炸的性质和确切地点一直讳莫如深。”
 
-"外星人一路追踪*他们*追到了这个时代！"——罗斯从椅子上半站起来——"可是为什么？他们为什么要追踪我？"
+“外星人一路追踪*他们*追到了这个时代！”——罗斯从椅子上半站起来——“可是为什么？他们为什么要追踪我？”
 
-"这只能猜测。但我不相信他们是出于对掠夺他们废弃飞船（derelict）的私人报复。一定有更紧迫的原因，使他们不想让我们找到或使用他们货物中的任何东西——"
+“这只能猜测。但我不相信他们是出于对掠夺他们废弃飞船（derelict）的私人报复。一定有更紧迫的原因，使他们不想让我们找到或使用他们货物中的任何东西——”
 
-"可他们是几千年前掌权的。也许他们和他们的世界现在已经消失了。我们今天做的事对他们有什么关系？"
+“可他们是几千年前掌权的。也许他们和他们的世界现在已经消失了。我们今天做的事对他们有什么关系？”
 
-"嗯，确实有关系，而且关系重大。我们必须弄清这个原因。"
+“嗯，确实有关系，而且关系重大。我们必须弄清这个原因。”
 
 ===Original===
 "How?" Ross looked down at his left hand, encased in a mitten of bandage under which he very gingerly tried to stretch a finger. Maybe he should have been eager to welcome another meeting with the ship people, but if he were truly honest, he had to admit that he did not. He glanced up, sure that Ashe had read all that hesitation and scorned him for it. But there was no sign that his discomfiture had been noticed.
@@ -282,15 +282,15 @@ Ross's reply was a grimace. "You heard all about that!" He had no time for his o
 Ross was reduced to a small boy who badly needed an alibi for some piece of juvenile mischief. "I didn't mean to." That excuse sounded so feeble that he was surprised into a laugh, only to see Ashe grinning back at him.
 
 ===Chinese===
-"怎么弄清？"罗斯低头看着自己的左手，裹在一只绷带手套里，他小心翼翼地试着伸展手指。也许他应该热切期待再次与飞船人相遇，但如果他真正诚实的话，他不得不承认他并不想。他抬眼看了看，确信阿什已经看出了他的犹豫并因此看不起他。但没有任何迹象表明他的窘态被人注意到了。
+“怎么弄清？”罗斯低头看着自己的左手，裹在一只绷带手套里，他小心翼翼地试着伸展手指。也许他应该热切期待再次与飞船人相遇，但如果他真正诚实的话，他不得不承认他并不想。他抬眼看了看，确信阿什已经看出了他的犹豫并因此看不起他。但没有任何迹象表明他的窘态被人注意到了。
 
-"通过我们自己的掠夺，"阿什回答。"我们带回来的那些记忆磁带（tapes）会大有帮助。不止一艘废弃飞船的位置已经确认。我们的推测是正确的——赤色分子最初在西伯利亚（Siberia）发现了一艘残骸，但那艘已经无法探索。他们已经有了时间旅行器的基本概念，于是将它应用于搜寻其他飞船，中途设了好几个中转站来迷惑像我们这样的人。所以他们找到了一艘完好的飞船，另外还有好几艘。至少三艘在大西洋（Atlantic）的*这一侧*，他们不太容易够到。那些我们现在可以对付——"
+“通过我们自己的掠夺，“阿什回答。”我们带回来的那些记忆磁带（tapes）会大有帮助。不止一艘废弃飞船的位置已经确认。我们的推测是正确的——赤色分子最初在西伯利亚（Siberia）发现了一艘残骸，但那艘已经无法探索。他们已经有了时间旅行器的基本概念，于是将它应用于搜寻其他飞船，中途设了好几个中转站来迷惑像我们这样的人。所以他们找到了一艘完好的飞船，另外还有好几艘。至少三艘在大西洋（Atlantic）的*这一侧*，他们不太容易够到。那些我们现在可以对付——”
 
-"外星人不会等着我们去尝试吗？"
+“外星人不会等着我们去尝试吗？”
 
-"据我们所知，他们不知道这些飞船坠落在哪里。要么没有幸存者，要么乘客和船员在太空中就乘救生艇离开了。如果你没有触发废弃飞船上的那台通讯器，他们可能永远不会知道赤色分子的活动。"
+“据我们所知，他们不知道这些飞船坠落在哪里。要么没有幸存者，要么乘客和船员在太空中就乘救生艇离开了。如果你没有触发废弃飞船上的那台通讯器，他们可能永远不会知道赤色分子的活动。”
 
-罗斯变成了一个急需不在场证明的淘气小男孩——为了某种少年式的恶作剧。"我不是故意的。"这个借口听起来如此无力，他自己都忍不住笑了，却看到阿什也朝他咧嘴笑了。
+罗斯变成了一个急需不在场证明的淘气小男孩——为了某种少年式的恶作剧。“我不是故意的。”这个借口听起来如此无力，他自己都忍不住笑了，却看到阿什也朝他咧嘴笑了。
 
 ===Original===
 "Seeing as how your action also put a very effective spike in the opposition's wheel, you are freely forgiven. Anyway, you have also provided us with a pretty good idea of what we may be up against with the aliens, and we'll be prepared for that next time."
@@ -312,23 +312,23 @@ Ross was reduced to a small boy who badly needed an alibi for some piece of juve
 "Can *we*?" Ashe was laughing at Ross again with his eyes, though his face remained sober. "Then *you* still want to be counted in on this game?"
 
 ===Chinese===
-"鉴于你的行动同时也给了对手一个漂亮的绊马索，你被无条件赦免了。总之，你还为我们提供了关于外星人底牌的相当清晰的情报，下次我们会做好准备。"
+“鉴于你的行动同时也给了对手一个漂亮的绊马索，你被无条件赦免了。总之，你还为我们提供了关于外星人底牌的相当清晰的情报，下次我们会做好准备。”
 
-"还会有下次吗？"
+“还会有下次吗？”
 
-"我们正在召回所有时间特工，将力量集中在正确的时间层上。是的，还会有下次。我们必须弄清楚他们在拼命保护的到底是什么。"
+“我们正在召回所有时间特工，将力量集中在正确的时间层上。是的，还会有下次。我们必须弄清楚他们在拼命保护的到底是什么。”
 
-"你觉得是什么？"
+“你觉得是什么？”
 
-"太空！"阿什轻声说出这个词，仿佛在品味它所蕴含的承诺。
+“太空！”阿什轻声说出这个词，仿佛在品味它所蕴含的承诺。
 
-"太空？"
+“太空？”
 
-"你探索的那艘船是一个银河舰队的废弃飞船，但它就是一艘船，运用了太空飞行的原理。你现在明白了吗？在这些失落的飞船中，隐藏着让我们摆脱所有星球束缚的秘密！我们必须得到它。"
+“你探索的那艘船是一个银河舰队的废弃飞船，但它就是一艘船，运用了太空飞行的原理。你现在明白了吗？在这些失落的飞船中，隐藏着让我们摆脱所有星球束缚的秘密！我们必须得到它。”
 
-"我们能吗——"
+“我们能吗——”
 
-"*我们*能吗？"阿什又用眼睛笑罗斯了，尽管脸上依然一本正经。"那么你还想加入这场游戏？"
+“*我们*能吗？”阿什又用眼睛笑罗斯了，尽管脸上依然一本正经。“那么你还想加入这场游戏？”
 
 ===Original===
 Ross looked down again at his bandaged hand and remembered swiftly so many things—the coast of Britain on a misty morning, the excitement of prowling the alien ship, the fight with Ennar, even the long nightmare of his flight down the river, and lastly, the exultation he had tasted when he had faced the alien and had locked wills—to hold steady. He knew that he could not, would not, give up what he had found here in the service of the project as long as it was in his power to cling to it.
@@ -338,4 +338,4 @@ Ross looked down again at his bandaged hand and remembered swiftly so many thing
 ===Chinese===
 罗斯再次低头看着自己裹着绷带的手，飞快地想起了那么多事——薄雾笼罩的清晨中不列颠（Britain）的海岸，潜入外星飞船时的兴奋，与恩纳尔（Ennar）的搏斗，甚至在河上逃亡的漫长噩梦，以及最后，面对外星人、意志交锋时他所品尝到的那种狂喜——要撑住。他知道，只要自己还有能力坚持，他就不会、也绝不会放弃在项目服务中所发现的这一切。
 
-"是的。"这是一个极其简单的回答，但当他的目光与阿什相遇时，罗斯知道，这比任何庄严的誓言都更管用。
+“是的。”这是一个极其简单的回答，但当他的目光与阿什相遇时，罗斯知道，这比任何庄严的誓言都更管用。

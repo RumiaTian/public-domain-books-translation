@@ -66,8 +66,6 @@ There weren’t as many invitations as there used to be. People weren’t entert
 
 请柬也不似从前那么多了。如今人们不像战前那样兴师动众地请客了，他这样宽慰自己。不过凡有相请，他无处不到，还登门拜了许多客。
 
----
-
 ===Original===
 
 Four members of Dorothy Spear’s house party were playing mah-jongg at the top of their lungs, four more were dancing to “It Ain’t Goin’ to Rain No More,” played by the gramophone. Dorothy herself lay stretched on the sofa, slender legs in flesh-colored silk stockings showing to the knees, waving a cigarette in a long holder at Gregory Hart to emphasize a few remarks on suppressed desires.
@@ -82,7 +80,7 @@ Two more friends appeared in the doorway, the girl slender and straight as a pen
 
 多萝西·斯皮尔（Dorothy Spear）家乡居聚会的客人里，四位正扯开嗓子打麻将，另有四位正和着留声机里放的《再也不会下雨了》（It Ain’t Goin’ to Rain No More）跳舞。多萝西本人直挺挺躺在沙发上，一双肉色丝袜裹着的纤腿直露到膝盖，朝格雷戈里·哈特（Gregory Hart）挥着长烟嘴上的香烟，给她那几句论「被压抑的欲望」的话加重语气。
 
-「你这烟嘴儿真叫人爱，多特！」邦妮·坦佩斯特（Bunny Tempest）跳着狐步舞打旁边过，扬声喊道。
+「你这烟嘴儿真叫人爱，多蒂！」邦妮·坦佩斯特（Bunny Tempest）跳着狐步舞打旁边过，扬声喊道。
 
 「你该瞧瞧埃德温娜的那支才好——那支长得只好拿笛子盒来装。再扔给我们一包『幸运牌』，汤米！」
 
@@ -140,7 +138,7 @@ Mrs. Spear paused at the door on the way upstairs for a nap, and said resignedl
 
 「换一张别的片子吧——《杜瓦奇杜》（Doo Wacky Doo）什么的。」
 
-「来跳个舞吧，多特。」
+「来跳个舞吧，多蒂。」
 
 
 ===Original===
@@ -178,7 +176,7 @@ She watched him turn away, and an unexpected pang of pity stirred in her heart.
 
 她望着他转身走开，心里意外地掠过一阵怜惜的刺痛。
 
-「这宅子从前就是他的家——如今换了我们住着，他心里必定怪别扭的。他从前和三个当老姑娘的妹妹住在这儿。有一个竟因为性压抑，脑子憋出了毛病——正跟咱们方才谈的一样，格雷格。可惜没请人给她做过精神分析。如今只剩下一个了，她真是甜甜圈正当中那个洞。好啦——音乐还是照旧开起来吧。」
+「这宅子从前就是他的家——如今换了我们住着，他心里必定怪别扭的。他从前和三个当老姑娘的姐姐住在这儿。有一个竟因为性压抑，脑子憋出了毛病——正跟咱们方才谈的一样，格雷格。可惜没请人给她做过精神分析。如今只剩下一个了，她真是甜甜圈正当中那个洞。好啦——音乐还是照旧开起来吧。」
 
 
 ===Original===

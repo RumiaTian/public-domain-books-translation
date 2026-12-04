@@ -1,4 +1,4 @@
-## XX Under the Lanterns / 灯笼之下
+## XX Under the Lanterns / 第二十章 灯笼之下
 
 ===Original===
 It is an ill wind that blows nobody good, and though Nora, Fil, Ingred, and Verity might chafe at being debarred from tennis for a whole week, their adventure in the garden had given them an idea. How it exactly originated could not be decided, for each fiercely claimed the full credit for it. Its evolution, however, was somewhat as follows:

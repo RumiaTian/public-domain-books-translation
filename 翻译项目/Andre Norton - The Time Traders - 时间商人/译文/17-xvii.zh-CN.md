@@ -1,4 +1,4 @@
-## XVII / XVII
+## XVII
 
 ===Original===
 The preparations for Foscar's funeral went on through the night. A wooden structure, made up of tied fagots dragged in from the woodland, grew taller beyond the big tribal camp. The constant crooning wail of the women in the tents produced a minor murmur of sound, enough to drive a man to the edge of madness. Ross had been left under guard where he could watch it all, a refinement of torture which he would earlier have believed too subtle for Ennar. Though the older men carried minor commands among the horsemen, because Ennar was the closest of blood kin among the adult males, he was in charge of the coming ceremony.
@@ -22,7 +22,7 @@ Groggily Ross blinked up. Fear? Sure, he was afraid. Fear, he realized with a cl
 ===Chinese===
 在这噩梦般的场景中，他不知何时睡着了，身体的疲惫压倒了他。他昏昏沉沉地醒来，发现一只手抓住了他那蓬乱的头发，把他的头拎了起来。
 
-"你竟睡着了——你不害怕吗，福斯卡的狗奴？"
+“你竟睡着了——你不害怕吗，福斯卡的狗奴？”
 
 罗斯迷迷糊糊地眨了眨眼。害怕？当然，他害怕。恐惧，他带着一种前所未有的清晰意识领悟到，一直潜伏在他身边，与他同床共枕。但他从未向它屈服，只要还能抗争，现在也不会。
 
@@ -34,11 +34,11 @@ Groggily Ross blinked up. Fear? Sure, he was afraid. Fear, he realized with a cl
 "When the fire bites…" That sang in Ross's head. There was something else—if he could only remember! Up to that moment he had kept a poor little shadow of hope. It is always impossible—he was conscious again with that strange clarity of mind—for a man to face his own death honestly. A man always continues to believe to the last moment of his life that something will intervene to save him.
 
 ===Chinese===
-"我不害怕！"他将这信条热切地吹嘘到恩纳尔面前。他*不会*害怕！
+“我不害怕！”他将这信条热切地吹嘘到恩纳尔面前。他*不会*害怕！
 
-"等火烧到你身上时，看你还能不能叫得这么大声！"对方啐了一口，但这咒骂中却带着一丝不情愿的承认，承认罗斯的勇气。
+“等火烧到你身上时，看你还能不能叫得这么大声！”对方啐了一口，但这咒骂中却带着一丝不情愿的承认，承认罗斯的勇气。
 
-"火烧到身上……"这句话在他脑海中回响。还有别的什么——要是他能想起来就好了！直到那一刻，他心中还残留着一丝微弱渺茫的希望。一个人要诚实地面对自己的死亡总是不可能的——他再次带着那种奇异的清明意识到这一点。人总会一直相信，直到生命的最后一刻，总会有某种力量介入来拯救他。
+“火烧到身上……”这句话在他脑海中回响。还有别的什么——要是他能想起来就好了！直到那一刻，他心中还残留着一丝微弱渺茫的希望。一个人要诚实地面对自己的死亡总是不可能的——他再次带着那种奇异的清明意识到这一点。人总会一直相信，直到生命的最后一刻，总会有某种力量介入来拯救他。
 
 ===Original===
 The men led the horse to the mound of fagots which was now crowned with Foscar's bier. The stallion went quietly, until a tall tribesman struck true with an ax, and the animal fell. The hounds were also killed and laid at their dead master's feet.
@@ -92,7 +92,7 @@ He kept his footing and stood facing that part of the tribal ring directly befor
 Now the wizard capered before him, shaking his rattle to make a deafening din. Ross struck out, slapping the sorcerer out of his path, and stooped to pick up the smoldering brand which had been thrown at him. Whirling it about his head, though every movement was torture to his scorched hands, he set it flaming once more. Holding it in front of him as a weapon, he stalked directly at the men and women before him.
 
 ===Chinese===
-"啊——！"
+“啊——！”
 
 现在，巫师在他面前蹦跳着，摇着雷鸣筒发出震耳欲聋的噪音。罗斯出手了，一巴掌将巫师扇到一边，然后弯腰捡起那支扔向他的、还在闷烧的火把。他将火把在头顶挥舞，尽管每一个动作都灼痛着他那被烧伤的双手，他让它再次熊熊燃烧起来。他将火把当作武器举在身前，径直走向面前的男人和女人们。
 
@@ -250,7 +250,7 @@ But he did not surrender to this first demand of his over-driven body for long. 
 So he found it, a hollow between two such windbreaks within which was a blackened circle of small stones holding charred wood, with some empty shells piled nearby. Here was unmistakable evidence of a camp! Ross plunged forward, thrusting a hand impetuously into the black mass of the dead fire. To his astonishment, he touched warmth!
 
 ===Chinese===
-就这样，他找到了它——两处这样的防风林之间的一个凹地，里面有一个被熏黑的、由小石头围成的圆圈，里面是烧焦的木头，旁边堆着一些空贝壳。这里有不容错辨的露营痕迹！罗斯冲上前去，鲁莽地将一只手插进那堆死火的黑色残骸中。令他惊讶的是，他触到了温暖！
+就这样，他找到了它——两处这样的挡风岩石之间的一个凹地，里面有一个被熏黑的、由小石头围成的圆圈，里面是烧焦的木头，旁边堆着一些空贝壳。这里有不容错辨的露营痕迹！罗斯冲上前去，鲁莽地将一只手插进那堆死火的黑色残骸中。令他惊讶的是，他触到了温暖！
 
 ===Original===
 Hardly daring to disturb those precious bits of charcoal, he dug around them, then carefully blew into what appeared to be dead ashes. There was an answering glow! He could not have just imagined it.
@@ -304,7 +304,7 @@ The pile of wood was getting low, but he decided that did not matter either. Eve
 Dragging the sun-dried, bleached limbs of long-dead trees to his half shelter, he piled them up, working until he laughed at the barricade he had built. "A siege!" For the first time in days he spoke aloud. "I might be ready for a siege…" He pulled over another branch, added it to his pile, and kneeled down once more by the flames.
 
 ===Chinese===
-他将那些早已死去、被阳光晒干漂白的树枝拖到他那半截的避难所旁，堆了起来，一直干到对着自己建起的路障笑出声来。"围攻！"几天来他第一次大声说话。"也许我已经准备好打一场围攻战了……"他又拽过来一根树枝，添进柴堆，然后再次跪在火焰旁。
+他将那些早已死去、被阳光晒干漂白的树枝拖到他那半截的避难所旁，堆了起来，一直干到对着自己建起的路障笑出声来。“围攻！”几天来他第一次大声说话。“也许我已经准备好打一场围攻战了……”他又拽过来一根树枝，添进柴堆，然后再次跪在火焰旁。
 
 ===Original===
 There were fisherfolk to be found along this coast, and tomorrow when he was rested he would strike south and try to find one of their primitive villages. Traders would be coming into this territory now that the Red-inspired raiders were gone. If he could contact them…

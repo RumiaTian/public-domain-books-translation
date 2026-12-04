@@ -116,7 +116,7 @@ The ball bounced gently from tiny racquet to tiny racquet across the casual sagg
 
 “哦，那你还要回去念完！”
 
-“呃，说实在的，我看明年是不回去了。实话对你说吧，我总觉得应当留在家里，照顾妹妹们，照管家里的田产，你知道的。”
+“呃，说实在的，我看明年是不回去了。实话对你说吧，我总觉得应当留在家里，照顾姐姐们，照管家里的田产，你知道的。”
 
 “哦，我觉得这真是了不起！”露西那软软的声音说；露西那双勿忘我似的眼睛说：“你多么高尚呀！多么高尚！”
 
@@ -266,7 +266,7 @@ Fat Lily, scarlet and streaming, hurled herself up the terraces with the lawnmow
 The day was like an accordion. First it stretched out for ever so long, and then﻿—swish!﻿—it was folded up to almost nothing. If he didn’t hurry, he wouldn’t be dressed by the time they came! Even if he did hurry, it was too late now. And he tried to decide whether to wear his blue tie that really was the color of his eyes, or the raspberry-red one that stood for a passionate nature and Harvard. With shaking fingers he tied the blue, took it off, tried the red, half untied it, tied it again, looked at himself severely in the glass, took it off in a frantic hurry. He couldn’t decide, he simply couldn’t! In a panic he saw himself changing his tie all night﻿—all his life﻿—forever and ever, red, blue, red, blue, red, blue﻿—
 
 ===Chinese===
-平生头一遭，他真正看见了自己的家，因为露西就要来看它了。他差点儿把妹妹们逼疯。
+平生头一遭，他真正看见了自己的家，因为露西就要来看它了。他差点儿把姐姐们逼疯。
 
 “玛吉！玛吉！喷泉上有一朵马蹄莲折了！”
 
@@ -317,8 +317,6 @@ Oh, what a relief!
 “快着点儿呀！”
 
 “这就来！”说罢他在床沿上坐下，十指交叉的两手夹在膝盖当中，一头坠进了关于露西的迷梦。
-
----
 
 ===Original===
 “Goodnight﻿—we’ve had a lovely time! Goodnight!”
@@ -373,8 +371,6 @@ Victor, floating up the stairs, came out of his trance with a start.
 “哦——晚安！”
 
 “你可看得出，他干吗对露西这样痴痴迷迷？说真的，她快回家去倒是件好事。她是个顶不错的小东西，可惜呀，那点见识，见了鹅也不敢‘呸’一声。”
-
----
 
 ===Original===
 The clouds washed over the moon like thin waves, the whole sky was flowing. In the few clear patches the stars were pale in the flood of silver light. Feathery dark clouds, clouds thin as gauze, streaming over the moon.

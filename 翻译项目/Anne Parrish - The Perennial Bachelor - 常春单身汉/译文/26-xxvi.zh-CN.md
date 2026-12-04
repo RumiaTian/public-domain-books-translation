@@ -20,7 +20,7 @@ and to an Uncle Josh Whitcomb monologue that they couldn’t understand very wel
 可怜的普丽西拉婶婶去世了，河景宅卖给了一户马库斯胡克（Marcus Hook）来的人家。人想必不坏，却不是上教堂的人家；*她*嘛——呃，顶客气地说，相貌平常。不过他们有的是钱。去拜望过的梅和莉莉回来报告说：青铜牌上铸着皇帝们的头像，挂在葡萄棚花纹的墙纸跟前；盥洗盆是蒂芙尼玻璃（Tiffany）的，缘上镶着锻铁镂空花边，用沉重的链子悬吊着，盆里还托着电灯；土耳其小圆凳嵌着螺钿；靠垫蒙着一方方织锦，织的是赌钱的骑士和喝酒的修士，垫子又肥又瓷实，把椅子占得没剩多少坐处；还有一张鹿皮，连犄角原样留着，挂在楼梯口平台的栏杆上。德特韦勒太太（Mrs. Detweiler）还给她们放了留声机——那可真开眼。她们赶上的是个什么样的时代啊——真的，仿佛再没有什么留给人发明了。想想维克托给她们讲过的那些活动电影吧——《裁缝的梦》（*The Tailor's Dream*），剪刀自己裁衣裳，裤子自己逃走；《打沙包能手》（*Expert Bag Punching*）；《道森城的阿拉斯加雪橇队》（*Alaska Dog Teams at Dawson City*）；《挪威冬季运动》（*Winter Sports in Norway*）；《爱尔兰滑稽演员利维与科恩》（*Levi and Cohen, the Irish Comedians*）——这最后一个曾让莉莉犯了好一阵嘀咕，直到维克托解释说那是句玩笑。姐妹们多想亲眼看看啊！可是，太太小姐们当然看不得；走进那种黑洞洞、神神秘秘的地方，成什么体统——虽说玛吉放话，说哪天她就要蒙上一幅厚面纱去一趟。而这会儿，她们竟坐在这里，听着苏萨（Sousa）的乐队奏《星条旗永不落》（Stars and Stripes Forever），听有人唱一支说纹身人的滑稽歌——
 
 > 「『千真万确，你尽管敲得出一片急鼓，
->
+
 > 可你敲不倒那纹身的人——』」
 
 还有一段乔什·惠特科姆叔叔（Uncle Josh Whitcomb）的独白，她们听不大明白。可尽管如此，那情形就仿佛乔什叔叔当真千真万确地把嘴凑在那朵大锡牵牛花（喇叭口）的另一头。德特韦勒太太笑得那样厉害，圆鼓鼓的两腮上凝起亮晶晶的小泪珠，钻石耳坠直打颤。
@@ -161,8 +161,6 @@ Victor was hardly ever at home in the evening any more. He couldn’t stand the 
 ===Chinese===
 「你受的苦才更深呢。」维克托说，突然用嘴唇飞快地、羞怯地碰了碰她的脸颊，便跑上楼去。她鼻子一酸，眼泪涌上眼眶。「老犯傻！」她重重吸了一下鼻子，严厉地对自己说，随后把这一刻收拢起来，跟她与维克托之间所有那些格外温存的时刻收在一处——那样的时刻，要用金箔包好，永远藏进她的心里。
 
----
-
 ===Original===
 “Ain’t it cold?” complained old Mrs. Hopper. “I hope I haven’t caught a cold; these ceilings are so high seems as if the heat all went up to the top, and I believe I had a draught on my back at dinner. I guess maybe I better take some camphor, I don’t want to get a cold﻿—”
 
@@ -229,7 +227,7 @@ Mr. Neff was perfectly killing when he sang “Any Ra-a-ags!” working Teddy�
 「泰迪说他也要唱呢，真的要唱！」斯奈思小姐喊着，手脚并用地爬起来。*哎哟！*崩开了几道褶子！霍珀小姐摘下她的戒指——那枚像一小块红醋栗冻的、那四粒排成一排的碎钻，还有那朵绿松石勿忘我——都放进摇摆的烛台里。不多时，他们便唱了起来：
 
 > 「『破布、骨头、瓶子，今天有卖的没？
->
+
 > 老故事还是老样子，老调子还是老唱法——』」
 
 内夫先生唱到「有——破——烂——儿——吗！」那一声时，真是笑煞人也：他捏着泰迪的小熊掌一上一下地挥动，活像一位歌剧大明星。太太小姐们如痴如狂。霍珀先生用一只厚底、擦得锃亮的旧靴子踏着音乐的拍子；霍珀太太打着呵欠鼓掌；米滕多夫太太坐着，昏昏欲睡地朝炉火微笑，舒服得懒得挪动，捧着她那心肝胃。

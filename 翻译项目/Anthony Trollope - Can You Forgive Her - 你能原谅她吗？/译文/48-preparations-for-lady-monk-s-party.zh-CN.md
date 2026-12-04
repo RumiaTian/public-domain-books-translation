@@ -1,4 +1,4 @@
-## XLVIII Preparations for Lady Monk’s Party / 四十八 蒙克夫人的晚会筹备
+## XLVIII Preparations for Lady Monk’s Party / XLVIII 蒙克夫人的晚会筹备
 ===Original===
 
 Early in April, the Easter recess being all over, Lady Monk gave a grand party in London. Lady Monk’s town house was in Gloucester Square. It was a large mansion, and Lady Monk’s parties in London were known to be very great affairs. She usually gave two or three in the season, and spent a large portion of her time and energy in so arranging matters that her parties should be successful. As this was her special line in life, a failure would have been very distressing to her;﻿—and we may also say very disgraceful, taking into consideration, as we should do in forming our judgement on the subject, the very large sums of Sir Cosmo’s money which she spent in this way. But she seldom did fail. She knew how to select her days, so as not to fall foul of other events. It seldom happened that people could not come to her because of a division which occupied all the Members of Parliament, or that they were drawn away by the superior magnitude of some other attraction in the world of fashion. This giving of parties was her business, and she had learned it thoroughly. She worked at it harder than most men work at their trades, and let us hope that the profits were consolatory.
@@ -18,7 +18,7 @@ It was very much desired by her that Lady Glencora should be there. “Burgo,”
 
 ===Chinese===
 
-让塔夫顿家四月来，也许五月再来；这样他们便不觉得被排除在那荣耀的七重天——七月里那个登峰造极的大集会——之外了。好几十位真心爱晚会的年轻小姐，都属于这一批。母亲们和姑姨们认得蒙克夫人的姐妹姑表。蒙克夫人肯赏她们多少好处，她们便受多少，且心怀感激。然后还有另一伙，尤其是在七月那个大场面上，照例成为三拨人里最众的一拨。这一伙包括一切钻营着要进她府上的人——为弄到一份请帖，几乎是连抓带咬地争夺的人。对这些人，蒙克夫人进行着一场歼灭战。她若不这样，早被他们淹了，她的成功也就完了；可她也从没想到要对他们全然闭门，或公然说这一类人休想挤满她的楼梯。她知道必得让步；她的功夫，全下在让步让得越少越好上。她那位总管事的人起初告诉她博特先生想来时，她一口回绝不要他。后来有人向她示意，圣邦盖公爵夫人特为点了这个卯，她冷笑那公爵夫人，仍旧不让。可到末了，她终于弄明白：帕利瑟先生有这个意思，而且他的意思若不遂，他本人多半就不来——她这才让了步。她特别巴望格伦科拉夫人到她的聚会来，也知道要请到格伦科拉夫人，就少不得帕利瑟先生。
+让塔夫顿家四月来，也许五月再来；这样他们便不觉得被排除在那荣耀的七重天——七月里那个登峰造极的大集会——之外了。好几十位真心爱晚会的年轻小姐，都属于这一批。母亲们和姑姨们认得蒙克夫人的姐妹姑表。蒙克夫人肯赏她们多少好处，她们便受多少，且心怀感激。然后还有另一伙，尤其是在七月那个大场面上，照例成为三拨人里最众的一拨。这一伙包括一切钻营着要进她府上的人——为弄到一份请帖，几乎是连抓带咬地争夺的人。对这些人，蒙克夫人进行着一场歼灭战。她若不这样，早被他们淹了，她的成功也就完了；可她也从没想到要对他们全然闭门，或公然说这一类人休想挤满她的楼梯。她知道必得让步；她的功夫，全下在让步让得越少越好上。她那位总管事的人起初告诉她博特先生想来时，她一口回绝不要他。后来有人向她示意，圣邦盖公爵夫人特为点了这个卯，她冷笑那公爵夫人，仍旧不让。可到末了，她终于弄明白：帕利泽先生有这个意思，而且他的意思若不遂，他本人多半就不来——她这才让了步。她特别巴望格伦科拉夫人到她的聚会来，也知道要请到格伦科拉夫人，就少不得帕利泽先生。
 格伦科拉夫人在场，正是她极想望的。一天早晨，她对侄儿说：「伯戈，你看这里。」伯戈那时正住在格洛斯特广场他姑母家，很惹科斯莫爵士的厌——他对这侄儿已经腻透了。姑母和侄儿近来密谈已不止一回，也许他们彼此的了解，如今比在蒙克谢德那时深了。姑母递给伯戈一张小字条，他读了，又扔回给她。「你看，她并不怕来，」蒙克夫人说。
 「我想她没把这事放在心上，」伯戈说。
 「你若真这样想，趁早罢手。」
@@ -51,8 +51,7 @@ Burgo looked at the fireplace, almost savagely, and his aunt looked at him very 
 「我怎么办得到？只要看我，我明天就办。谁也不能说我怕谁、怕什么。」
 「这事总有一半在她身上罢？」
 「我相信她爱我——你是这个意思么？」
-「听我说，伯戈，」这位体恤的姑母，便按她那套道理，能给她这穷困破落的侄儿什么忠告，就给了什么忠告。「我看那桩事里你大大吃了亏。有过先前那些情分，我本认为你有权讨格伦科拉夫人做妻子。帕利瑟先生在我眼里，那样插到你我——你和那样一份家财——中间来，行事很不对。他不能指望他的妻子对他还有什么情爱。世上再没有比我更憎恶已婚妇人失节的了，我向来做给人看。玛德琳·马德托普小姐离开丈夫那回，我再不许她进我家的门——虽然我毫不疑心他待她凶透了，她同格雷厄姆上校之间也从未证实过什么。这种事上，怎样苛刻都不为过。可这一回，你若——你若能成功，你知道，我总要看待格伦科拉一生里这一段帕利瑟插曲，是一场悲惨的意外。真要这样看。可怜的人儿！当初成事，同天主教国家把女孩子弄成修女一模一样；我不认为帮一个修女逃出修道院有什么坏处，如今也不认为帮她有什么坏处。
-「你若有什么话要同她说，我想晚会上你会有个机会。」
+「听我说，伯戈，」这位体恤的姑母，便按她那套道理，能给她这穷困破落的侄儿什么忠告，就给了什么忠告。「我看那桩事里你大大吃了亏。有过先前那些情分，我本认为你有权讨格伦科拉夫人做妻子。帕利泽先生在我眼里，那样插到你和——你和那样一份家财——中间来，行事很不对。他不能指望他的妻子对他还有什么情爱。世上再没有比我更憎恶已婚妇人失节的了，我向来做给人看。玛德琳·马德托普小姐离开丈夫那回，我再不许她进我家的门——虽然我毫不疑心他待她凶透了，她同格雷厄姆上校之间也从未证实过什么。这种事上，怎样苛刻都不为过。可这一回，你若——你若能成功，你知道，我总要看待格伦科拉一生里这一段帕利泽插曲，是一场悲惨的意外。真要这样看。可怜的人儿！当初成事，同天主教国家把女孩子弄成修女一模一样；我不认为帮一个修女逃出修道院有什么坏处，如今也不认为帮她有什么坏处。
 
 ===Original===
 
@@ -73,6 +72,7 @@ Lady Monk rose in a passion when the suggestion was first made, but before the i
 
 ===Chinese===
 
+「你若有什么话要同她说，我想晚会上你会有个机会。」
 伯戈仍旧望着壁炉；他坐着不动，望了又望，却一言不发。
 「你可以把我说的想一想，伯戈，」姑母接着说，意思是叫他起身走。可他不走。「你还有什么要同我说的么？」她问。
 「我一个钱也没有了，」伯戈说，眼睛仍旧望着壁炉。
@@ -131,7 +131,7 @@ Lady Glencora would not condescend to tell her friend in so many words that she 
 
 「我想他至少不至于咬我，」她说，脸上摆出那种孩子气的滑稽相——她有时会这样，几乎像做个鬼脸，却仍那样好看，见着的人没有一个会嫌。
 「你若不让他咬，他自然咬不着你。」
-「你可知道，爱丽丝，人人都说普兰塔尼特是伦敦顶有数的聪明人，我有时却想，他是顶大的傻瓜之一。我们进城里不久，我对他说，我们顶好别上那女人家去。他自然懂我的意思。他只说，他愿我去。『我恨一切越出常轨的事，』他说。『我妻子没有道理不去蒙克夫人家，同不去别人家一样。』你知道，凡我做得来的，到此就完了。可他那里不完。他定要我去，却打发我的陪护妈妈同我一道。亲爱的马沙姆太太要到那儿去哩！」
+「你可知道，爱丽丝，人人都说金雀花是伦敦顶有数的聪明人，我有时却想，他是顶大的傻瓜之一。我们进城里不久，我对他说，我们顶好别上那女人家去。他自然懂我的意思。他只说，他愿我去。『我恨一切越出常轨的事，』他说。『我妻子没有道理不去蒙克夫人家，同不去别人家一样。』你知道，凡我做得来的，到此就完了。可他那里不完。他定要我去，却打发我的陪护妈妈同我一道。亲爱的马沙姆太太要到那儿去哩！」
 「她害不着你罢，我想？」
 「这个我可拿不准，爱丽丝。第一，走到哪儿都有个警察跟着，总叫人不喜欢，哪怕你并不打算掏包。再说，我心里的魔鬼那样强，我倒想甩开那警察。我想得出，一个女人会单单为了叫她的警察瞧瞧她斗得过他，就给逼得做坏事。」
 「格伦科拉，你这样说话，叫我难受得很。」

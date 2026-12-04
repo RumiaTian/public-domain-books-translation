@@ -1,4 +1,4 @@
-## XXI The Abbey Recital / XXI 修道院独奏会
+## XXI The Abbey Recital / 第二十一章 修道院独奏会
 
 ===Original===
 Now that Ingred had at last made friends with Bess, she found they had innumerable subjects of interest in common. They were both keen tennis players, dabbled a little in art, pursued Nature study, liked acting, when they had any opportunity of showing their talents in that line, and were enthusiastic over music. Bess was making as good progress on the violin as Ingred on the piano, so there seemed great possibilities of playing together. Sometimes when Bess brought her instrument to school for her lesson, she and Ingred would try over a few pieces, and other girls who chanced to be near would collect and act audience.

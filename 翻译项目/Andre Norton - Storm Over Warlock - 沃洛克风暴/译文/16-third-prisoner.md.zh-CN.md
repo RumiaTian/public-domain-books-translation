@@ -33,9 +33,9 @@ They were lower now than the room in which he had nursed his wound, not far abov
 “Your dream.” Thorvald had not echoed that; the answer had come in his brain.
 
 ===Chinese===
-“我的「梦」——”沙恩说。
+“我的‘梦’——”沙恩说。
 
-“你的「梦」。”这话不是托尔瓦德的应和；那答案是径直来到他脑子里的。
+“你的‘梦’。”这话不是托尔瓦德的应和；那答案是径直来到他脑子里的。
 
 ===Original===
 Shann turned his head and surveyed the Wyvern awaiting them with a concentration which was close to the rudeness of an outright stare, a stare which held no friendship. For by her skin patterns he knew her for the one who had led that triumvir who had sent him into the cavern of the mist. And with her was the younger witch he had trapped on the night that all this baffling action had begun.

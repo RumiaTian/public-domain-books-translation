@@ -136,7 +136,7 @@ Then there was a pause before anything further was said.
 
 “他还问过我，他们怎么不再来搜一遍。”
 
-“是吗？这可怜的魔鬼若巴不得有人来替他把这一切解脱掉，我也毫不奇怪。里基茨，我跟你说说我打算怎么办。我写信给布罗德里克小姐（Miss Brodrick）的父亲，请他在开庭之前过这边来。这件事同他的干系比我大得多，该怎么办，他心里也应当一样有数。”
+“是吗？这可怜虫若巴不得有人来替他把这一切解脱掉，我也毫不奇怪。里基茨，我跟你说说我打算怎么办。我写信给布罗德里克小姐（Miss Brodrick）的父亲，请他在开庭之前过这边来。这件事同他的干系比我大得多，该怎么办，他心里也应当一样有数。”
 
 ===Original===
 The letter was written urging Mr. Brodrick to come at once. “I have no right to tell you,” Mr. Apjohn said in his letter, “that there is ground for believing that such a document as that I have described is still existing. I might too probably be raising false hope were I to do so. I can only tell you of my own suspicion, explaining to you at the same time on what ground it is founded. I think it would be well that you should come over and consult with me whether further steps should be taken. If so, come at once. The trial is fixed for Friday the 30th.” This was written on Thursday the 22nd. There was, therefore, not much more than a week’s interval.

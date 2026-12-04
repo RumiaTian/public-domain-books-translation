@@ -25,7 +25,7 @@ On the other hand, the awful nature of the circumstances which had brought her t
 And yet if the poor creature in the hospital might be moved to repentance by some word from Mrs. Hamlin, would it not be a kindness to the latter to allow her, though even at the risk of her life, to accomplish the end for which she indeed professed to live?
 
 ===Chinese===
-那是一个冬日下午的傍晚时分。宝拉（Paula）回到格罗特韦尔（Grotewell）准备过这几周就要成婚了，此刻正坐在她姑母那间古雅小客厅的窗前出神。她的目光落在眼前一片田野上，那田野被夕阳的余晖染得通红一片，可她的心思却飞到了远方。她的心飞向了她最爱的那个人；飞向了西塞莉（Cicely），她正耐心等待着那桩失窃债券之谜能够水落石出；飞向了伯特兰（Bertram），他正热切地——却至今徒劳地——四处寻找那个失踪的看门人；最后，也同样要紧的，飞向了那个可怜的、悲惨的人，那个正在纽约一家医院里哀吟着熬过余生的女子——因为那天散步时瞥见雅法家的宅子，又把她对雅克琳最为鲜活的记忆一并勾了起来。这个被遗弃之人所做过、所承受过的一切，像一块重石压在宝拉的心头。而自她回到格罗特韦尔以来，一直有一桩事在她心头萦绕不去——那便是：她究竟该不该把她已经见过、也曾与之说过话这件事，告知哈姆林夫人（Mrs. Hamlin）——这个她所爱、所日夜祈求的人。这个问题以一种非要得到一个答案的执拗，压迫着她的心思。这事说起来，赞成与反对的理由都有许多。哈姆林夫人身子不大爽快，虽说还能勉强继续她的守候，却已一日一日显出衰弱的样子。倘若让她知道，另有一双眼睛也曾凝视过她日日盼望其归来的那个憔悴身影；另一双嘴唇也曾吻过她渴望搂进怀里的那道疤痕斑斑、苍白惨淡的额头；她所爱、又对其命运一无所知的那个人，如今还活着，也有人好好照应着——尽管她栖身之处不过是一家医院，她的前景不过是坟墓——倘若让她知道这些，或许于她也是一种慰藉罢。
+那是一个冬日下午的傍晚时分。宝拉（Paula）回到格罗特韦尔（Grotewell）准备过这几周就要成婚了，此刻正坐在她姨母那间古雅小客厅的窗前出神。她的目光落在眼前一片田野上，那田野被夕阳的余晖染得通红一片，可她的心思却飞到了远方。她的心飞向了她最爱的那个人；飞向了西塞莉（Cicely），她正耐心等待着那桩失窃债券之谜能够水落石出；飞向了伯特兰（Bertram），他正热切地——却至今徒劳地——四处寻找那个失踪的看门人；最后，也同样要紧的，飞向了那个可怜的、悲惨的人，那个正在纽约一家医院里哀吟着熬过余生的女子——因为那天散步时瞥见杰法家的宅子，又把她对雅克琳最为鲜活的记忆一并勾了起来。这个被遗弃之人所做过、所承受过的一切，像一块重石压在宝拉的心头。而自她回到格罗特韦尔以来，一直有一桩事在她心头萦绕不去——那便是：她究竟该不该把她已经见过、也曾与之说过话这件事，告知哈姆林夫人（Mrs. Hamlin）——这个她所爱、所日夜祈求的人。这个问题以一种非要得到一个答案的执拗，压迫着她的心思。这事说起来，赞成与反对的理由都有许多。哈姆林夫人身子不大爽快，虽说还能勉强继续她的守候，却已一日一日显出衰弱的样子。倘若让她知道，另有一双眼睛也曾凝视过她日日盼望其归来的那个憔悴身影；另一双嘴唇也曾吻过她渴望搂进怀里的那道疤痕斑斑、苍白惨淡的额头；她所爱、又对其命运一无所知的那个人，如今还活着，也有人好好照应着——尽管她栖身之处不过是一家医院，她的前景不过是坟墓——倘若让她知道这些，或许于她也是一种慰藉罢。
 
 可在另一方面，把雅克琳弄到今日这般地步的那桩变故，其性质之可怕，又足以叫任何一个宽厚的心肠，在三思之后，仍不敢贸然用那一桩罪行的述说，去惊扰像哈姆林夫人这样一个人的爱心与信赖——须知正是那桩罪行，雅克琳才亲手害死了自己的孩子，也险些送了自己的性命。倒不如让这可怜的老太太怀着那一线渺茫的希望继续等下去，直到她沉沉地躺进坟墓里，也好过用一番披露，道出她那心头肉是怎样一意孤行、自甘堕落，从而一下子把她的性命和指望都一并毁掉。
 
@@ -37,9 +37,9 @@ The mind of Paula was as yet undecided, when a child from the village passed the
 Telling her aunts that she had a call to make in the village, she glided hurriedly away, and ere she realized all to which she was committed, found herself standing in the now darkened streets, before the grim door of that dread and mysterious mansion. Never had it looked more forbidding; never had the two gruesome poplars cast a deeper shadow, or rustled with a more woeful sound in the chill evening air. The very windows seemed to repel her with their darkened panes, behind which she could easily imagine the spirits of the dead, moving and peering. A chill not unlike that of terror, assailed her limbs, and it was with a really heroic action that she finally opened the gate and glided up the path made by the daily steps of her aged friend. To thrust the big key into the lock required another effort, but that once accomplished, she stilled every tumultuous beating of her heart, by crying under her breath, "She has done this for one whom she has not seen for fifteen years; shall I then hesitate, who know the real necessity of her for whom this hour is made sacred?"
 
 ===Chinese===
-宝拉的心思尚未拿定，村里一个孩童正打窗前过，一眼瞧见她坐在那儿，便递给她一个小包，只附了简简单单一句话：哈姆林夫人病得很重。包里装的，果如她所料，是那把雅法大宅的大钥匙。宝拉不必再要多言，便已明白要她做的是什么，于是着手去兑现她早先许给这位痴心之人的诺言。因为她虽然明知这桩守夜于事无补，却仍旧决意把它做完。到那昏暗的旧宅里坐上一个钟头，总比向哈姆林夫人分说缘由要容易些。况且这个时辰正宜祷告，而天知道，这一切牵挂与焦虑所系的那个可怜人，正需要有人为她献上一切所能献上的祈求。
+宝拉的心思尚未拿定，村里一个孩童正打窗前过，一眼瞧见她坐在那儿，便递给她一个小包，只附了简简单单一句话：哈姆林夫人病得很重。包里装的，果如她所料，是那把杰法大宅的大钥匙。宝拉不必再要多言，便已明白要她做的是什么，于是着手去兑现她早先许给这位痴心之人的诺言。因为她虽然明知这桩守夜于事无补，却仍旧决意把它做完。到那昏暗的旧宅里坐上一个钟头，总比向哈姆林夫人分说缘由要容易些。况且这个时辰正宜祷告，而天知道，这一切牵挂与焦虑所系的那个可怜人，正需要有人为她献上一切所能献上的祈求。
 
-她告诉几位姑母，说是村里有一处礼要拜访，便匆匆地溜了出去。等她恍然意识到自己已应承下的是怎样一件事时，她已立在如今已黑下来的街上了——正立在那座阴森可怖、神秘莫测的宅子那扇严峻的大门前。那宅子从来不曾显得这般拒人于千里之外；那两棵阴森的白杨树从来不曾投下这般浓重的阴影，也从来不曾在寒夜的冷风里簌簌作响得这般凄凉。便是那一扇扇窗户，也仿佛用它们那漆黑的玻璃在排斥她——在那黑玻璃背后，她很容易就想象出亡魂的鬼影在游移窥探。一阵近乎恐惧般的寒意袭上她的四肢，而她终于推开院门、沿着那条由她这位老友日日脚步踏出的小径走上去时，确乎是一种真正的英勇之举。要把那把大钥匙塞进锁孔，还须再使一把劲；可这一旦做成，她便用一句压在喉咙底下的低呼，按下了心头每一阵狂乱的跳动：「她为一个十五年来不曾见过的人尚且如此；我既深知这一个为她而定为神圣的时辰里，藏着怎样的迫切，难道反倒要犹豫么？」
+她告诉两位姨母，说是村里有一处礼要拜访，便匆匆地溜了出去。等她恍然意识到自己已应承下的是怎样一件事时，她已立在如今已黑下来的街上了——正立在那座阴森可怖、神秘莫测的宅子那扇严峻的大门前。那宅子从来不曾显得这般拒人于千里之外；那两棵阴森的白杨树从来不曾投下这般浓重的阴影，也从来不曾在寒夜的冷风里簌簌作响得这般凄凉。便是那一扇扇窗户，也仿佛用它们那漆黑的玻璃在排斥她——在那黑玻璃背后，她很容易就想象出亡魂的鬼影在游移窥探。一阵近乎恐惧般的寒意袭上她的四肢，而她终于推开院门、沿着那条由她这位老友日日脚步踏出的小径走上去时，确乎是一种真正的英勇之举。要把那把大钥匙塞进锁孔，还须再使一把劲；可这一旦做成，她便用一句压在喉咙底下的低呼，按下了心头每一阵狂乱的跳动：「她为一个十五年来不曾见过的人尚且如此；我既深知这一个为她而定为神圣的时辰里，藏着怎样的迫切，难道反倒要犹豫么？」
 
 ===Original===
 The slow swinging open of the door was like an ushering into the abode of ghosts, but she struck a light at once, and soon had the satisfaction of beholding the dismal room with its weird shadows, resolve into its old and well remembered aspect. The ancient cabinet and stiff haircloth sofa, Colonel Japha's chair by the table, together with all the other objects that had attracted her attention in her former visit, confronted her again with the same appearance of standing ready and waiting, which had previously so thrilled her. Only she was alone this time, and terror mingled with her awe. She scarcely dared to glance at the doors that led to other portions of the house. In her present mood it would seem so natural for them to swing open, and let upon her horrified gaze the stately phantom of the proud old colonel or the gentler shade of Jacqueline's mother. The moan of the wind in the chimney was dreadful to her, and the faint rumbling sounds of mice scampering in the walls, made her start as though a voice had spoken.
@@ -55,7 +55,7 @@ But presently the noise of a sleigh careering by the house recalled her to herse
 Suddenly she stood still; the noise she had just heard, was not made by the pattering of mice along the rafters, or even the creaking of the withered vines that clung against the walls! It was a human sound, a clicking as of the gate without, a crunching as of feet dragging slowly over the snow. Was Mrs. Hamlin coming after all, or—she could not formulate her fear; a real and palpable danger from the outside world had never crossed her fancy till now. What if some stranger should enter, some tramp, some—a step on the porch without made her hair rise on her forehead; she clasped her hands and stood trembling, when a sudden moan startled her ears, followed by the sound of a heavy fall on the threshold, and throwing aside all hesitation, she flung herself forward, and tearing open the door, saw—oh, angels that rejoice in heaven over one sinner that repenteth, let your voices go up in praise this night, for Jacqueline Japha has returned to the home of her fathers!
 
 ===Chinese===
-忽然她定住了脚步；她方才听见的那个声响，绝不是老鼠顺着椽子奔跑的窸窣声，也不是攀附在墙上的枯藤所发出的吱嘎声！那是人的声响，像是外头院门的搭扣响了一声，又像是脚拖着步子在雪地上慢慢碾过的咯吱声。莫非哈姆林夫人终究还是来了，抑或——她不敢把自己的恐惧想个明白；从外头世界而来的、真真切切的危险，直到此刻，竟从未掠过她的脑际。倘若有个陌生人闯进来，倘若是个流浪汉，倘若——门外廊上一记脚步声，惊得她额前的头发都竖了起来；她紧攥着双手，浑身颤抖地立在那里。忽然一声呻吟刺入她耳中，紧接着便是门槛上一声沉沉的倒地的声响。她一把抛开所有的犹豫，抢步上前，猛地拉开那扇门，只见——啊，在天上为着一个悔罪的罪人而欢喜的天使啊，让你们的歌声今夜都化作赞美罢，因为雅克琳·雅法（Jacqueline Japha）已经回到了她祖父亲的家中！
+忽然她定住了脚步；她方才听见的那个声响，绝不是老鼠顺着椽子奔跑的窸窣声，也不是攀附在墙上的枯藤所发出的吱嘎声！那是人的声响，像是外头院门的搭扣响了一声，又像是脚拖着步子在雪地上慢慢碾过的咯吱声。莫非哈姆林夫人终究还是来了，抑或——她不敢把自己的恐惧想个明白；从外头世界而来的、真真切切的危险，直到此刻，竟从未掠过她的脑际。倘若有个陌生人闯进来，倘若是个流浪汉，倘若——门外廊上一记脚步声，惊得她额前的头发都竖了起来；她紧攥着双手，浑身颤抖地立在那里。忽然一声呻吟刺入她耳中，紧接着便是门槛上一声沉沉的倒地的声响。她一把抛开所有的犹豫，抢步上前，猛地拉开那扇门，只见——啊，在天上为着一个悔罪的罪人而欢喜的天使啊，让你们的歌声今夜都化作赞美罢，因为雅克琳·杰法（Jacqueline Japha）已经回到了她先祖的家中！
 
 ===Original===
 She had fainted, and lay quite still on the threshold, but Paula, who was all energy now, soon had her in the centre of the sitting-room, and was applying to her such restoratives as had been provided against this very emergency. She was holding the poor weary head on her knee, when the wan eyes opened, and looking up, grew wild with a disappointment which Paula was quick to appreciate.
@@ -71,11 +71,11 @@ Paula stooped and kissed her. "I am going to get your bed ready," said she. And 
 ===Chinese===
 她已经晕了过去，一动不动地躺在门槛上。可此刻浑身是劲的宝拉，不多时便把她挪到了起居室正中，正为她施用那些专为这一桩意外而预备好的提神之物。她正把那颗可怜的、疲惫不堪的头捧在自己膝上，那双黯淡的眼睛忽然睁了开来，仰面望上去，随即因一股失望而变得狂乱——这失望，宝拉立刻便心领神会。
 
-「你在找玛吉丽（Margery），」她说。「玛吉丽随后就到；她今夜身上不好，我便是来替她的。可她一听说你回来了，要她躺在床上可就难了，再重的病也拴不住她。我是宝拉，我也爱你，也欢迎你——啊，这样高高兴兴地欢迎你回来。」
+「你在找玛乔丽（Margery），」她说。「玛乔丽随后就到；她今夜身上不好，我便是来替她的。可她一听说你回来了，要她躺在床上可就难了，再重的病也拴不住她。我是宝拉，我也爱你，也欢迎你——啊，这样高高兴兴地欢迎你回来。」
 
 那女子那双浑浊黯淡的眼里悄悄爬上来的那股渴慕之色，奇怪地变深了，也变柔了。
 
-「你便是那个告诉我玛吉丽之事的人，」她说，「便是那个叫我把我那孩子带到这儿来安葬的人。我记得的，虽说那时候我好像全没在意。日日夜夜里，穿过我所有的苦痛，我都记着；等我一旦能够下地走路了，我便从医院里偷偷溜了出来。这一来是要了我的命了，可我总算能死在我父亲家里了。」
+「你便是那个告诉我玛乔丽之事的人，」她说，「便是那个叫我把我那孩子带到这儿来安葬的人。我记得的，虽说那时候我好像全没在意。日日夜夜里，穿过我所有的苦痛，我都记着；等我一旦能够下地走路了，我便从医院里偷偷溜了出来。这一来是要了我的命了，可我总算能死在我父亲家里了。」
 
 宝拉俯下身去吻了她。「我去给你把床铺好。」她说。这一回她再不犹豫了，推开那扇通往那几处昏暗内室去的门——而几分钟之前，那里头还叫她怕得要命。
 
@@ -133,7 +133,7 @@ And the fire which had been kindled to welcome the prodigal back, burned on; and
 
 可那张苍老的脸迎上她的目光，却不是悲伤之色；宝拉不知为何猛地一惊，便侧身让开，哈姆林夫人穿过屋子，在心肝儿的床边静静地跪了下来。
 
-「玛吉丽！」
+「玛乔丽！」
 
 「雅克琳！」
 

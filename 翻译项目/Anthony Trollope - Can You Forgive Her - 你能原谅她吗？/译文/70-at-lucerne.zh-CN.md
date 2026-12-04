@@ -1,11 +1,11 @@
-## LXX At Lucerne / 七十 在卢塞恩
+## LXX At Lucerne / LXX 在卢塞恩
 ===Original===
 
 I am inclined to think that Mr. Palliser did not much enjoy this part of his tour abroad. When he first reached Lucerne there was no one there with whom he could associate pleasantly, nor had he any occupation capable of making his time run easily. He did not care for scenery. Close at his elbow was the finest to be had in Europe; but it was nothing to him. Had he been simply journeying through Lucerne at the proper time of the year for such a journey, when the business of the Session was over, and a little change of air needed, he could have enjoyed the thing in a moderate way, looking about him, passing on, and knowing that it was good for him to be there at that moment. But he had none of that passion for mountains and lakes, none of that positive joy in the heather, which would have compensated many another man for the loss of all that Mr. Palliser was losing. His mind was ever at home in the House of Commons, or in that august assembly which men call the Cabinet, and of the meetings of which he read from week to week the simple records. Therein were mentioned the names of those heroes to whom Fortune had been so much kinder than she had been to him; and he envied them. He took short, solitary walks, about the town, over the bridges, and along the rivers, making to himself the speeches which he would have made to full houses, had not his wife brought ruin upon all his hopes. And as he pictured to himself the glorious successes which probably never would have been his had he remained in London, so did he prophesy to himself an absolute and irremediable downfall from all political power as the result of his absence﻿—having, in truth, no sufficient cause for such despair. As yet, he was barely thirty, and had he been able to judge his own case as keenly as he could have judged the case of another, he would have known that a short absence might probably raise his value in the estimation of others rather than lower it. But his personal annoyance was too great to allow of his making such calculations aright. So he became fretful and unhappy; and though he spoke no word of rebuke to his wife, though he never hinted that she had robbed him of his glories, he made her conscious by his manner that she had brought him to this miserable condition.
 
 ===Chinese===
 
-我倾向于认为，帕利泽先生出国这一段游程，他受用得不多。初到卢塞恩时，那里没有一个他乐意结交的人，也没有一桩能叫时光轻快流过的营生。他不贪风景。全欧洲顶好的风景就偎在他肘边；于他却什么也不是。他若只是正当其时路过卢塞恩——会期已毕、需要换换空气的时节——他本可以中席地享受：四下看看，随即过去，知道此刻在这里于他有益。可他对山对湖没有那份痴，对石南没有那份实打实的欢喜；有那份痴欢喜的，许多旁人便能得到补偿，补上帕利泽先生正在丢失的一切。他的心，时时刻刻安在下议院，或安在人们称作内阁的那座尊贵集会里——集会的简报，他一礼拜一礼拜读着。报上登着那些英雄的名字——命运待他们比待他厚得多；他嫉妒他们。他在城里、桥上、河边作短短的独自散步，一边对自家演说：若不是妻子毁了他全部指望，他本可以对着满院人说这些话。他一面替自家描画那些光荣的成功——他即便留在伦敦也多半不会有的；一面又向自家预言：此番离开，必是政治权势的一场绝对的、不可救药的跌落——实在说，绝望得毫无道理。他还不满三十；他若能把自己家的案子判得同判别人家的一样准，便该知道：短短离开一阵，多半只会抬高旁人对他身价，不会贬低。可他心头的烦恼太重，容不得他把这笔账算对。于是他烦躁、不快活；虽则对妻子一句责备也没有，从不曾暗示她抢走了他的光荣，可他拿他的神气叫她明白：是他这场可怜田地，是她带他进来的。
+我倾向于认为，帕利泽先生出国这一段游程，他受用得不多。初到卢塞恩时，那里没有一个他乐意结交的人，也没有一桩能叫时光轻快流过的营生。他不贪风景。全欧洲顶好的风景就偎在他肘边；于他却什么也不是。他若只是正当其时路过卢塞恩——会期已毕、需要换换空气的时节——他本可以适度地享受：四下看看，随即过去，知道此刻在这里于他有益。可他对山对湖没有那份痴，对石南没有那份实打实的欢喜；有那份痴、那份欢喜的，许多旁人便能得到补偿，补上帕利泽先生正在丢失的一切。他的心，时时刻刻安在下议院，或安在人们称作内阁的那座尊贵集会里——集会的简报，他一礼拜一礼拜读着。报上登着那些英雄的名字——命运待他们比待他厚得多；他嫉妒他们。他在城里、桥上、河边作短短的独自散步，一边对自家演说：若不是妻子毁了他全部指望，他本可以对着满院人说这些话。他一面替自家描画那些光荣的成功——他即便留在伦敦也多半不会有的；一面又向自家预言：此番离开，必是政治权势的一场绝对的、不可救药的跌落——实在说，绝望得毫无道理。他还不满三十；他若能把自己家的案子判得同判别人家的一样准，便该知道：短短离开一阵，多半只会抬高旁人对他的身价，不会贬低。可他心头的烦恼太重，容不得他把这笔账算对。于是他烦躁、不快活；虽则对妻子一句责备也没有，从不曾暗示她抢走了他的光荣，可他拿他的神气叫她明白：他这场可怜田地，是她带他进来的。
 
 ===Original===
 
@@ -71,7 +71,7 @@ Alice was accustomed to Lady Glencora’s mode of talking, and therefore did not
 「我堂姐凯特，自然，」爱丽丝说。
 「那就不是你堂姐凯特。我也不信你的话；——不然你就是傻子。」
 格伦科拉夫人这套说话法，爱丽丝惯了，不以为意。「我许就是傻子，」她说。
-「偏我知道你不是。可你是不是个伪君子，我就不那么拿得稳了。我说的这个人自然是位先生。你怎么连一点兴奋也不显？普兰塔根特饭前告诉我时，我差点从鞋里跳出来。他本要饭后自家告诉你，用天底下顶客气的方式，多半还专等仆人们撒苹果的时候。我想顶好救你免这一遭；可说真的，我看当初原可以留给他去说；说了于你也白说。你猜来的是谁？」
+「偏我知道你不是。可你是不是个伪君子，我就不那么拿得稳了。我说的这个人自然是位先生。你怎么连一点兴奋也不显？金雀花饭前告诉我时，我差点从鞋里跳出来。他本要饭后自家告诉你，用天底下顶客气的方式，多半还专等仆人们撤苹果的时候。我想顶好救你免这一遭；可说真的，我看当初原可以留给他去说；说了于你也白说。你猜来的是谁？」
 「我自然现在知道了，」爱丽丝极平静地说，「是约翰·格雷先生来了。」
 「是，约翰·格雷先生来了。他此刻就在这座旅馆里；——或者更可能，在湖边候着，等你卧室里亮起灯。」随后格伦科拉夫人顿了顿，等爱丽丝说话。爱丽丝不说。「怎么？」格伦科拉夫人从椅上立起来。「怎么？」
 「怎么？」爱丽丝说。
@@ -104,7 +104,7 @@ It may be doubted whether Alice understood herself. As soon as her friend was go
 「他说过要来；我想还是不提的好。他也许变卦，也许出什么事。我劝过他不要来；他不来，本好得多。」
 「为什么；——为什么；——为什么好得多？」
 「因为他来了，于谁都没有好处。」
-「没有好处！依我看，它不可能没有天大的好处。听着，爱丽丝。明晚之前你不肯同他整个言归于好，我就信你全无心肝。我是你，这会儿早在他怀里了。我这就走，撂下你躺着去熬夜，照你自家说的。」说罢她出了房；可转眼又折回来问一句。「明早见你的事，普兰塔根特怎么回他？他自然求过许可，要来拜望。」
+「没有好处！依我看，它不可能没有天大的好处。听着，爱丽丝。明晚之前你不肯同他整个言归于好，我就信你全无心肝。我是你，这会儿早在他怀里了。我这就走，撂下你躺着去熬夜，照你自家说的。」说罢她出了房；可转眼又折回来问一句。「明早见你的事，金雀花怎么回他？他自然求过许可，要来拜望。」
 「他愿意就来。你总不至于想我同他吵翻了、要拒不见他！」
 「那可以请他同我们吃饭么？」
 「哦，可以。」
@@ -204,7 +204,7 @@ So great had been the desolation of Mr. Palliser’s life since his banishment 
 「我一向喜欢她，」帕利泽先生说，「虽说老实话，我恼过她两回。」
 「我从没有恼过她，」情人说。
 「我那两回恼得都不讲理。你可想见我对她的信重：这样一趟长途，处境又——又——；不必对你絮叨了。」
-自打被逐出伦敦，帕利泽先生的日子那样荒凉，他几乎动了念头，要把自家的烦恼也讲给这个全然的外路入。可他想起帕利泽家的血，忍住了。有一种安慰是王侯永不许领受的，有一种阔气是普兰塔根特·帕利泽这样人不许自家享的。
+自打被逐出伦敦，帕利泽先生的日子那样荒凉，他几乎动了念头，要把自家的烦恼也讲给这个全然的外路人。可他想起帕利泽家的血，忍住了。有一种安慰是王侯永不许领受的，有一种阔气是金雀花·帕利泽这样人不许自家享的。
 「关于她同她的品性，我毫无疑心，」格雷说。「她做的一切，我想我都看见了她的动机；动机我虽不赞成，却始终知道是干净的、不自私的。她没有做过一件我不曾当下便饶恕的事。她嫁了那个人，连那个我也饶——虽则我会知道她后半生毁了，我的也毁了大半。她肯嫁我，我想我能叫她快活；可先得教会她饶恕她自家。眼下她同你们、同你妻子住在一起，在这当口，你同你妻子对她的感化，许胜过我。」闻言，帕利泽先生应承尽力去办。
 
 ===Original===

@@ -9,7 +9,7 @@ Dalgard Nordis was a son of the Colony; his kind had not originated on this plan
 
 Thin and wiry, his skin was brown from the gentle toasting of the summer sun, making the fairness of his closely cropped hair even more noticeable. At his side was his long bow, carefully wrapped in water-resistant flying-dragon skin, and from the belt which supported his short breeches of tanned duocorn hide swung a two-foot blade﻿—half wood-knife, half sword. To the eyes of his Terran forefathers he would have presented a barbaric picture. In his own mind he was amply clad and armed for the man-journey which was both his duty and his heritage to make before he took his place as a full adult in the Council of Free Men.
 ===Chinese===
-两个旅人从海上便望见了那处小湾——一道窄窄的豁口咬进陆地，是悬崖峭壁围护大陆腹地、抵挡大洋拍击的第一处缺口。虽然才不过午后未半，达尔加德（Dalgard）已将悬臂独木舟（outrigger）驶向那片应许的庇护之所，他掌舵桨的起落，与船首苏苏里（Sssuri）手中那支的挥动合着同一个节拍，两人一叶窄舟，逐浪而行。
+两个旅人从海上便望见了那处小湾——一道窄窄的豁口咬进陆地，是悬崖峭壁围护大陆腹地、抵挡大洋拍击的第一处缺口。虽然还只是午后时分，达尔加德（Dalgard）已将悬臂独木舟（outrigger）驶向那片应许的庇护之所，他掌舵桨的起落，与船首苏苏里（Sssuri）手中那支的挥动合着同一个节拍，两人一叶窄舟，逐浪而行。
 
 这两名旅人既非同族，也非同种，却配合无言，仿佛彼此之间早有一条纽带，让他们的默契超越了言语的需要。
 
@@ -183,7 +183,7 @@ Sssuri turned his head. His round eyes which blinked so seldom stared into Dalga
 
 苏苏里回过头。他那双极少眨动的圆眼直直望进达尔加德眼里，仿佛要以目光的强度把话钉得更深。
 
-「北面的地方，在天火之前便受着防护。连『彼族』」——海人语中指代彼族的那个扭曲符号，被苏苏里全族的憎恨磨得锋利异常，自他们摆脱阿斯特拉昔日主人奴役、逃出生天以来的世代里，这份恨意从未褪色——「要进他们自己的某些私地，也须特准才行。我们寻的那座城，多半正是那种禁城之一，这片荒野便是它的界墙。」
+「北面的地方，在天火之前便受着防护。连『彼族』」——海人语中指代彼族的那个扭曲符号，被苏苏里全族的憎恨磨得锋利异常，自他们摆脱阿斯特拉旧主奴役、逃出生天以来的世代里，这份恨意从未褪色——「要进他们自己的某些私地，也须特准才行。我们寻的那座城，多半正是那种禁城之一，这片荒野便是它的界墙。」
 
 ===Original===
 Dalgard's pace slowed. To venture into a section of land which had been used as a barrier to protect some secret of Those Others was a highly risky affair. The first expedition sent out from Homeport after the landing of the Terran refugee ship had been shot down by robot-controlled guns still set against some long-dead invader. Would this territory be so guarded? If so they had better go carefully now﻿—
@@ -237,7 +237,7 @@ Danger had crossed the night, from east to west. And to the west lay what they h
 ===Chinese===
 ---
 
-一支火箭划过阿斯特拉夜空那口黑锅般的天穹。那光如此炫目，如此异样，激得他霍然起身，一股寒栗般的预感顺着脊背窜下。做侦察员与林中人这些年，家园港同伴与长老们的所有传说里——他从未见过、也从未听说过这样的东西！
+一支火矢划过阿斯特拉夜空那口黑锅般的天穹。那光如此炫目，如此异样，激得他霍然起身，一股寒栗般的预感顺着脊背窜下。做侦察员与林中人这些年，家园港同伴与长老们的所有传说里——他从未见过、也从未听说过这样的东西！
 
 穿过自己的惊疑与警觉，他又捕捉到苏苏里更添一层的困惑。
 

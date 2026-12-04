@@ -153,11 +153,11 @@ They sat making conversation together and taking little nibbles and sips of cake
 「我今晚正好打那儿过，我给她捎去。」维克托说。他把那方手绢揣进兜里，两步并一步跑上楼去，扯开嗓门放声唱起来：
 
 > 「『黛西，黛西，
->
+
 > 给我一个真心的答复，
->
+
 > 我已经半疯，
->
+
 > 全是为了对你的爱——』」
 
 ===Original===
@@ -168,8 +168,6 @@ Maggie and Aunt Priscilla looked at each other.
 玛吉和普丽西拉婶婶面面相觑。
 
 「*乖乖！*」普丽西拉婶婶说。
-
----
 
 ===Original===
 On Saturday afternoons Victor taught Daisy to ride a bicycle. He rolled her round and round the drive at “Meadowbrook,” while she, in a balloon-sleeved pink shirtwaist with a stiff white linen collar, and a small grey Fedora hat, leaned against him shrieking at the top of her lungs. And Daisy in a white silk tea-gown with lace frills and a Watteau pleat, with red silk stockings and slippers, taught Victor to make Welsh rarebits in the chafing dish.
@@ -193,7 +191,7 @@ Or Victor took snap photographs of Daisy with her French poodle.
 His sisters decided to give a party for Victor. Maggie said it was only polite when he’d gone to so many, and paid no attention to his protests. He didn’t want a party. The girls didn’t realize how elaborate parties were nowadays, and he couldn’t imagine his friends from town in the shabby dining-room, with Papa’s old desk and Mamma’s oil paintings, and the stains on the ceiling where the pipes had burst. But what could he feel but embarrassed gratitude, looking at his sisters’ glowing faces as they planned his party for him?
 
 ===Chinese===
-他的姐妹们决定为维克托办一场聚会。玛吉说，人家请了他这么多回，不回请一场未免失礼，对他的抗议只当耳旁风。他并不想要什么聚会。姑娘们不明白如今的聚会多讲究；他也想象不出城里的朋友们坐进这间寒碜的饭厅——爸爸的旧书桌、妈妈的油画、水管爆裂在天花板上洇出的一块块渍痕。可是望着姐妹们为他筹划聚会时红光满面的一张张脸，他除了又窘又感激，还能有什么别的心思呢？
+他的姐姐们决定为维克托办一场聚会。玛吉说，人家请了他这么多回，不回请一场未免失礼，对他的抗议只当耳旁风。他并不想要什么聚会。姑娘们不明白如今的聚会多讲究；他也想象不出城里的朋友们坐进这间寒碜的饭厅——爸爸的旧书桌、妈妈的油画、水管爆裂在天花板上洇出的一块块渍痕。可是望着姐妹们为他筹划聚会时红光满面的一张张脸，他除了又窘又感激，还能有什么别的心思呢？
 
 ===Original===
 The supper table was really lovely﻿—May arranged it, humming to herself, happy and light, seeing herself as Wadsworth Robinson saw her. The centerpiece was a mass of pansies tumbling from a torn straw garden hat, glistening here and there with touches of gold paint. And over the pansies flights of yellow and violet butterflies trembled on finest wires from the new lampshade of violet crêpe paper.
@@ -248,7 +246,7 @@ The butterflies that had been quivering in a delicate living cloud turned back i
 “Don’t let it get away,” said Lily, feeling daring. That was what Victor always said. It was exciting, to see all this pink and silver glowing and gleaming around their old dining-room﻿—horrid, if May minded, but exciting.
 
 ===Chinese===
-「这难道不是一场*梦*？*真的*不介意？瞧这些小粉绸烛罩——瞧呀！我在纽约花了老大老大的价钱买的。一个个泡泡皱皱的，活脱是顶大顶大的『大人灯罩』，是不是呀，蓬蓬？蓬蓬说：『是呀，*一式一样*』我还捎来了一盒粉、银两色的糖珠（*dragées*），恰好手边有——吃着不怎么样，其实是几回晚宴剩下的，可正好配这些蜡烛烛台。那些蝴蝶嘛——嗯。它们是我这辈子见过的顶顶可爱的小玩意儿，就是跟粉色不大登对，是不是？我有个主意——」
+「这难道不是一场*梦*？*真的*不介意？瞧这些小粉绸烛罩——瞧呀！我在纽约花了老大老大的价钱买的。一个个泡泡皱皱的，活脱是顶大顶大的『大人灯罩』，是不是呀，蓬蓬？蓬蓬说：『是呀，*一式一样*。』我还捎来了一盒粉、银两色的糖珠（*dragées*），恰好手边有——吃着不怎么样，其实是几回晚宴剩下的，可正好配这些蜡烛烛台。那些蝴蝶嘛——嗯。它们是我这辈子见过的顶顶可爱的小玩意儿，就是跟粉色不大登对，是不是？我有个主意——」
 
 「可别叫它跑了。」莉莉说，自觉胆大包天。这是维克托挂在嘴边的话。看着这一片粉与银，在他们那间旧饭厅四周流光漾彩，真叫人兴奋——要是梅在意，就糟心了，可真叫人兴奋。
 

@@ -100,7 +100,7 @@ Late in the evening﻿—so late that the boys had already gone to bed﻿—the 
 “I was sure of it. It may be taken for granted at once that there is no longer a secret to keep. I would wish you to act just as though all the facts were known to the entire diocese.” After this there was a pause, during which neither of them spoke for a few moments. The Doctor had not intended to declare any purpose of his own on that occasion, but it seemed to him now as though he were almost driven to do so. Then Mr. Peacocke seeing the difficulty at once relieved him from it. “I am quite prepared to leave Bowick,” he said, “at once. I know that it must be so. I have thought about it, and have perceived that there is no possible alternative. I should like to consult with you as to whither I had better go. Where shall I first take her?”
 
 ===Chinese===
-夜里很晚——晚到学生们都已经就寝——博士又把皮科克先生请了来。“今夜本不该来搅扰你，”他说，“只是我从普里奇特（Pritchett）那里听到了些风声。”普里奇特是牧师宅的园丁，兼管学校的房舍，在这所学堂里是个颇有分量的人物。他同博士一样敬重皮科克先生；要他讲有损校长名誉的闲话，他也会像博士本人一样地不情愿。“下面‘羔羊’酒馆里都传开了”——“羔羊”（the Lamb）是鲍威克的那家酒馆——“说勒弗罗伊昨天把一切都告诉他们了——”讲到这里，博士迟疑了一下，方才说得出口。
+夜里很晚——晚到学生们都已经就寝——博士又把皮科克先生请了来。“今夜本不该来搅扰你，”他说，“只是我从普里奇特（Pritchett）那里听到了些风声。”普里奇特是牧师宅的园丁，兼管学校的房舍，在这所学堂里是个颇有分量的人物。他同博士一样敬重皮科克先生；要他讲有损那位教师名誉的闲话，他也会像博士本人一样地不情愿。“下面‘羔羊’酒馆里都传开了”——“羔羊”（the Lamb）是鲍威克的那家酒馆——“说勒弗罗伊昨天把一切都告诉他们了——”讲到这里，博士迟疑了一下，方才说得出口。
 
 “说我太太不是我太太？”
 
@@ -198,7 +198,7 @@ During these two days there were various conversations at Broughton between the 
 
 星期二早晨，皮科克先生动身了；不过先在布劳顿盘桓了两天，期间博士同他见过面。勒弗罗伊声言，他哥哥的底细他一概不知——是活是死，全不晓得。他许是死了，因为他总是麻烦缠身，又总是烂醉如泥。总的说来，罗伯特也认为他多半是死了，可要他把这话亲口说出来，却怎么也办不到。只要给他一千美元，他就肯跑一趟密苏里，必要时再跑到得克萨斯，把真相查明；然后回来，拿出无可抵赖的证据。一面发着这番善心，他一面又满眼含泪地声明：他此来本是打定主意，要做他嫂子的一名称得起真兄弟的兄弟；只是皮科克先生疾言厉色，他那番好意才没能施展。跟着他又指天誓日：关于他哥哥费迪南德，他但凡知道点什么，必定和盘托出。博士和皮科克两人一致认定，这人的话一文不值；可此人的效劳，对查访真相或许有用。从他漏出口风的话里，两人都相信费迪南德·勒弗罗伊已死；可这若拿不到铁证，终究无济于事。
 
-这两天里，博士、皮科克先生和勒弗罗伊在布劳顿你来我往谈了好几场，行动章程到末尾总算议定。勒弗罗伊同这位校长一同前往美国，在那里尽力查访其兄生死的确证。无论查得生死的哪一头，只要铁证到手，一千美元便交付罗伯特·勒弗罗伊。不过议定的时候，也先叫这人明白：他自己那套话，没有旁证，分文不顶。
+这两天里，博士、皮科克先生和勒弗罗伊在布劳顿你来我往谈了好几场，行动章程到末尾总算议定。勒弗罗伊同这位教师一同前往美国，在那里尽力查访其兄生死的确证。无论查得生死的哪一头，只要铁证到手，一千美元便交付罗伯特·勒弗罗伊。不过议定的时候，也先叫这人明白：他自己那套话，没有旁证，分文不顶。
 
 ===Original===
 “Who is to say what is evidence, and whatnot?” asked the man, not unnaturally.

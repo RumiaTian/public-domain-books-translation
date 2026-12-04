@@ -120,7 +120,7 @@ Those nose horns had an ugly look; this thing might be a fighter rather than a r
 Again he received a message. Naginlta was on the opposite side of the clearing. If the creatures depended on speed, then Travis believed they could probably outrun not only him but the coyotes as well﻿—which left cunning and some sort of plan.
 
 ===Chinese===
-他的观察转上了更实际的方向。羚羊保命靠的是速度，尽管它那没个够的好奇心也会把它骗进猎程之内。这几只兽的细胞提示着同等程度的脚力，而特拉维斯手无寸铁。
+他的观察转上了更实际的方向。羚羊保命靠的是速度，尽管它那没个够的好奇心也会把它骗进猎程之内。这几只兽的细腿提示着同等程度的脚力，而特拉维斯手无寸铁。
 
 鼻上那对角瞧着凶险；这东西兴许是个斗士，而非善跑之辈。可从郊狼闪进他心里的那个念头已经扎了根。特拉维斯饿了，他是个猎手，眼前就是长着蹄子的肉——模样再怪也是肉。
 

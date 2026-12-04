@@ -1381,7 +1381,7 @@ Never will King Hettel dare for your harm to seek you
 Within my land and kingdom; it were a wrong to me from hence to take you.”
 
 ===Chinese===
-威严的哈根对流人们说道：
+威严的哈根对流亡者们说道：
 「照我吩咐的去做，你们便有了家。
 黑特尔王绝不敢为加害你们，
 而闯入我的国土与王国；若从我这儿把你们夺走，那便是对我的亏负。」

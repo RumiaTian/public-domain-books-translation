@@ -1,4 +1,4 @@
-## III “*Amo* in the Cool of the Evening” / III 晚凉时分*Amo*
+## III “*Amo* in the Cool of the Evening” / III “晚凉时分 *Amo*”
 
 ===Original===
 The Doctor went up to London, and was told by his lawyers that an action for damages probably would lie. “*Amo* in the cool of the evening,” certainly meant making love. There could be no doubt that allusion was made to Mrs. Peacocke. To accuse a clergyman of a parish, and a schoolmaster, of making love to a lady so circumstanced as Mrs. Peacocke, no doubt was libellous. Presuming that the libel could not be justified, he would probably succeed. “Justified!” said the Doctor, almost shrieking, to his lawyers; “I never said a word to the lady in my life except in pure kindness and charity. Every word might have been heard by all the world.” Nevertheless, had all the world been present, he would not have held her hand so tenderly or so long as he had done on a certain occasion which has been mentioned.
@@ -24,7 +24,7 @@ After this the Doctor returned home, just in time to open his school with his di
 ===Chinese===
 “申斥嘛，又伤不了筋骨。”律师说，“可你能拿出证明，说明它果真会叫学生们不敢来上你的学校吗？”
 “这很可能逼得我放弃圣俸。要我继续待在那儿、听凭主教指摘，我是断然不干的。说实话，我并不想要什么赔偿金，钱我是不会收的。我只是要在世人面前还自己一个清白。”随后商定，必要的交涉由律师向报馆东家们提出，好把这桩官司循正规安排妥当。
-此番过后，博士回到家里，恰好赶上要开学，只是班底已经缩减。临了又有一名学生告退，如今学生只剩二十名。十五年来，学校还不曾跌到这般田地。自斯坦蒂卢普太太头一回兴师问罪以来，学生人数从不曾少于二十八名。这叫他心都碎了。走进自己那所学校，他几乎都觉得脸上无光。吩咐管家娘子给各商家送去削减后的订单，他臊得无地自容；就重新分班的事给助教下指示，他又臊得无地自容。他巴不得世上根本没有这所学校；若不是咽不下认输这口气，他此刻本也甘心一概撒手，把玛丽的嫁资从£20,000缩到£10,000了事。孩子们自己也几乎都夹起了尾巴，仿佛连他们都替自己的学校害臊。倘若——这大有可能——圣诞节再来上六个人告退，那这摊子便只得撇下了。可那所可憎的空屋子，一辈子时时刻刻戳在他眼前，他又怎么做得了这个教区的牧师？
+此番过后，博士回到家里，恰好赶上要开学，只是班底已经缩减。临了又有一名学生告退，如今学生只剩二十名。十五年来，学校还不曾跌到这般田地。自斯坦蒂卢普太太头一回兴师问罪以来，学生人数从不曾少于二十八名。这叫他心都碎了。走进自己那所学校，他几乎都觉得脸上无光。吩咐管家娘子给各商家送去削减后的订单，他臊得无地自容；就重新分班的事给助教下指示，他又臊得无地自容。他巴不得世上根本没有这所学校；若不是咽不下认输这口气，他此刻本也甘心一概撒手，把玛丽的嫁资从两万镑缩到一万镑了事。孩子们自己也几乎都夹起了尾巴，仿佛连他们都替自己的学校害臊。倘若——这大有可能——圣诞节再来上六个人告退，那这摊子便只得撇下了。可那所可憎的空屋子，一辈子时时刻刻戳在他眼前，他又怎么做得了这个教区的牧师？
 “你该不是真要去打官司吧。”太太对他说。
 “我必须去，亲爱的。除此之外，我没有别的法子捍卫自己的名誉。”
 
@@ -83,7 +83,7 @@ And then what would his life be afterwards? His parish and his school had not be
 But did he really want to crush the Bishop? Had this man been so bitter an enemy to him that, having him on the hip, he wanted to strike him down altogether? In describing the man’s character to his wife, as he had done in the fury of his indignation, he had acquitted the man of malice. He was sure now, in his calmer moments, that the man had not intended to do him harm. If it were left in the Bishop’s bosom, his parish, his school, and his character would all be made safe to him. He was sure of that. There was none of the spirit of Mrs. Stantiloup in the feeling that had prevailed at the palace. The Bishop, who had never yet been able to be masterful over him, had desired in a mild way to become masterful. He had liked the opportunity of writing that affectionate letter. That reference to the “metropolitan press” had slipt from him unawares; and then, when badgered for his authority, when driven to give an instance from the London newspapers, he had sent the objectionable periodical. He had, in point of fact, made a mistake;﻿—a stupid, foolish mistake, into which a really well-bred man would hardly have fallen. “Ought I to take advantage of it?” said the Doctor to himself when he had wandered for an hour or more alone through the wood. He certainly did not wish to be crushed himself. Ought he to be anxious to crush the Bishop because of this error?
 
 ===Chinese===
-写下那一段文字的这位先生，断然不曾想到他的字句竟有这般效力。在他看来，这个小笑话拿来填一段新闻已尽够格，随手发了出去，过后再没往心里去。博士是何等人，那位太太是何等人，他脑子里连个影子也没有。是别人在什么地方说起：一位牧师把一位太太名义上的丈夫打发走，去替她另寻一位丈夫，自己却同那位太太两人厮守在一处。这笑话本算不得怎么高明，可也尽够了。它一经传扬出去，如今竟搅得布劳顿主教官邸阖府愁云惨雾，还险些把我们这位可敬的博士逼疯！“晚凉时分*Amo*！”这句话粘在他身上，如同涅索斯的毒衫（the shirt of Nessus），一寸寸撕裂着他的魂灵。这样的话，竟由他的主教带着庄重严肃的口吻寄到他手上！至于他自己接连独自去探望皮科克太太确有欠审慎——这一层，他可压根儿没想到过。
+写下那一段文字的这位先生，断然不曾想到他的字句竟有这般效力。在他看来，这个小笑话拿来填一段新闻已尽够格，随手发了出去，过后再没往心里去。博士是何等人，那位太太是何等人，他脑子里连个影子也没有。是别人在什么地方说起：一位牧师把一位太太名义上的丈夫打发走，去寻找她的另一位丈夫，自己却同那位太太两人厮守在一处。这笑话本算不得怎么高明，可也尽够了。它一经传扬出去，如今竟搅得布劳顿主教官邸阖府愁云惨雾，还险些把我们这位可敬的博士逼疯！“晚凉时分*Amo*！”这句话粘在他身上，如同涅索斯的毒衫（the shirt of Nessus），一寸寸撕裂着他的魂灵。这样的话，竟由他的主教带着庄重严肃的口吻寄到他手上！至于他自己接连独自去探望皮科克太太确有欠审慎——这一层，他可压根儿没想到过。
 天色已晚，他信步游荡，穿过一片树林的青葱马道往上走；林子的边沿，一路下临着牧师俸地的田畴。同太太说话的当儿，他满腔义愤，如火如沸。可一旦独个儿了，他便竭力——是有意竭力——要把这股怒气按下一阵。这件事于他干系至重，他心里明白，自己须得压住火气，把它的方方面面都察看一遍。他方才说过要放弃学校、放弃教区，而且当真有那么一阵子，几乎说服了自己：除非能让主教公开收回那道他觉得是冲他而发的申斥，否则便非如此不可。
 往后，他的日子又怎么过？教区和学校于他，从来不只是进项的来源。那份职守他也珍爱，而且大体上一直是尽心竭力地履行着。难道因为主教不公不明，这一切便都抛却，叫他往后的整个人生成了一片空白？他看得明白：这场争斗若一路打下去，多半果真会落到这一步。他的性子他最有数：越斗火气越旺，而一旦杀到阵中，于他便只剩两条路——要么全胜，要么全灭。他一旦当真把主教弄上法庭做证人，那就不是主教垮，就是他自己垮。必须叫主教说出，他为什么把那种下流浑话寄给自己教区里的一名牧师。必须问他，那浑话他自己信还是不信。必须叫他承认，其中暗含的影射没有一星半点的凭据；既招认至此，还须问他，为什么把那样一封信寄到鲍威克牧师宅来。那封信既属秽语又属虚妄，既属中伤又属卑俗，既怀恶毒又见下作，把它寄出去，算不算一位主教所能认可的主教与牧师之间的通讯之道？这一类问题必须当面问他；博士独自走着，把这些问话在心里一一摆布停当，给它们配上他能寻到的最重的字眼，几乎已叫自己相信：主教一答话，就得垮台。主教犯了一个大错。博士叫自己这样相信。他是受了恶劣谋士的摆布，掉进了坑里。他走错了路，迷失了自己。一经盘诘——博士在心里给自己导演着这场盘诘——主教便不得不一一承认；——到那时，他就垮了。
 可他当真想把主教压垮吗？这个人于他，竟算得如此狠毒的仇敌，以致一旦扭住他的要害，便要将他彻底打翻在地？方才他在义愤如焚之际向太太描摹此人的品性时，本已认定此人并无恶毒之心。此刻心气平复了些，他确信这个人本意并不想害他。倘若此事就闷在主教自己心里，他的教区、他的学校、他的名誉，便都能保全无虞。这一点他有把握。官邸之中占上风的那份情绪，并无半点斯坦蒂卢普太太的味道。这位至今奈何他不得的主教，是想用一种温和的方式逞一逞威风。得着机会写那封情词恳挚的信，他心里是受用的。那句“京师报界”是脱口滑出来的；及至被人追着要凭据、逼他从伦敦的报纸里举出个实例来，他便把那份招人非议的刊物寄了出去。说到底，他是出了一次错；——一次愚蠢、糊涂的错，一个真正有教养的人几乎不至于犯的错。“我该不该拿这个错处做文章？”博士独自在林中游荡了一个多钟头之后，这样问自己。他自己当然不愿被压垮。难道就该因为这一个错处，便一心想把主教压垮吗？
@@ -136,6 +136,6 @@ A Saturday was fixed on which he should again go up to London to see the lawyer.
 “你若愿意，他们可以把你的名字登进去，”律师说，“或者随你高兴怎么改都行——只要不必叫他们把泥巴吞得太多就好。”
 “用不着他们改。”博士说，坐着沉吟了一阵。“他们吞泥巴，于我毫无益处。他们算不得什么。要紧的是主教。”说罢，仿佛连自己做了什么都没有留意，他把那张纸撕了，把碎片扔在地板上。“他们算不得什么。”
 “您不打算接受他们的道歉了？”律师问。
-“哦，接受；——不如说，已无此必要。你可以告诉他们，我改了主意，不再要求什么道歉。至于那份报纸，随它自生自灭最好。倘若不是主教把它寄给我，我压根不会为它费神。说真的，主教寄来之前我就见过它，当时没怎么放在心上，甚至压根没放在心上。兽类各从其类。黄蜂螫人，鸡貂放臭，狮子撕裂猎物。那样一份报纸，自然是各随其性。只是谁想得到，一位主教竟也如此。”
+“哦，接受；——不如说，已无此必要。你可以告诉他们，我改了主意，不再要求什么道歉。至于那份报纸，随它自生自灭最好。倘若不是主教把它寄给我，我压根不会为它费神。说真的，主教寄来之前我就见过它，当时没怎么放在心上，甚至压根没放在心上。兽类各从其类。黄蜂螫人，鸡貂放臭，狮子撕裂猎物。那样一份报纸，自然是各随其性。人们原以为，一位主教也会照着自己的本分行事。”
 “那我可以告诉他们，诉讼撤回了。”
 “正是，正是。还请转告他们，他们若肯不登这道歉启事，便算成全了我。至于你的账单，我情愿自己付。我不会跟他们动怒。真正伤了我的，不是他们。”回家路上，他心中并不全然痛快——主教就要这么从他手底下滑脱了；可他把自己拿定的主意告诉了太太，倒叫太太满心欢喜。

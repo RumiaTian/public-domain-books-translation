@@ -60,8 +60,6 @@ A blue-black curtain of clouds rolled over the sky, the wind turned the river to
 
 蓝黑色的云幕滚滚卷过天空，风把河水刮成一片铅色，把田里的草压伏在地，把梨子噼里啪啦打落下来。屋子那头百叶窗乒乓乱响，人们奔向窗口，赶在暴雨砸下来之前把窗子关严。风点燃了玛吉的双颊，把她单薄的藏青裙衫向后绷得紧紧的，绷得她整个人成了一尊振翅欲飞的胜利女神。这一下她又全活了过来，轻快得像一蓬腾起的火苗，爱德华也在熊熊燃烧——
 
----
-
 ===Original===
 > “ ‘Je-ru-sa-lem the go-ol-den,’ ”
 
@@ -279,8 +277,6 @@ And just as she gave up, came the feeling of soft little hands on her heart, lig
 那是什么？她非想起来不可——千万不能丢。那是件对爱德华和她都了不得要紧的东西。
 
 恰在她要撒手放弃的当口，一双柔软的小手轻轻搭上了她的心口，轻得像雪的抚触。隔着这中间的年年岁岁，她看见挂在拉特太太墙上的那一幅：一圈蓝钟花似的蓝，一圈天堂，还有那雪白的婴孩，两臂张得开开的——等着她，伸出小手，等她去牵。
-
----
 
 ===Original===
 One evening at the supper table Maggie said, too casually, too airily:

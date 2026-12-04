@@ -268,7 +268,7 @@ The three alien weapons were lashed into a square of Mongol fabric, hidden from 
 Travis stared beyond the Tatar shaman to the men about the fire. His nightmare dragged into the open … What if a ship did come in, one with Ashe, Murdock, men he knew and liked, friends on board? What then of his guardianship of the towers and their knowledge? Could he be as sure of what to do then? He rubbed his hand across his forehead and said slowly:
 
 ===Chinese===
-三件异星武器已捆进一方蒙古织物里，藏住了形迹——尽管要把它们从心里关出去，没这么容易。其他人里，无论阿帕奇人还是蒙古人，见过的只有寥寥几个；必须赶它们的威力人尽皆知之前归还。
+三件异星武器已捆进一方蒙古织物里，藏住了形迹——尽管要把它们从心里关出去，没这么容易。其他人里，无论阿帕奇人还是蒙古人，见过的只有寥寥几个；必须赶在它们的威力人尽皆知之前归还。
 
 「我不知道往后的岁月里，」巴克沉吟道，「人们会不会传说，我们像斩雷者当年那样，从天上扯下闪电来相助。但这样做是对的。我们必须归还它们，让那道山谷和它所容纳的一切成为禁忌。」
 

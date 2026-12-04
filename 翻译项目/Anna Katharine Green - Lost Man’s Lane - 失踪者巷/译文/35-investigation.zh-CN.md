@@ -28,7 +28,7 @@ She did not answer. She had heard but one sentence of all this long speech.
 ===Chinese===
 「不，我比那还要近。这场下葬，我出过一把力气。倘若你们当时想到掀一掀简大妈头上的兜帽，就会看见一样足以把这番解释当场逼出来的东西。」
 「那么您——」
-「我当时权且充任了一回简大妈。并非出于自愿，小姐，实是出于必要。令弟上棚屋来的时候，我正扮着那老婆子。我不能因为推拒令弟派给我的差事，而把自己的计划败露出去。」
+「我当时权且充任了一回简大妈。并非出于自愿，小姐，实是出于必要。令兄上棚屋来的时候，我正扮着那老婆子。我不能因为推拒令兄派给我的差事，而把自己的计划败露出去。」
 
 ===Original===
 “It is well.” Lucetta had risen and was now standing by the side of Loreen. “Such a secret as ours defies concealment. Even Providence takes part against us. What you want to know we must tell, but I assure you it has nothing to do with the business you profess to be chiefly interested in—nothing at all.”
@@ -37,7 +37,7 @@ It was Loreen who answered this.
 
 ===Chinese===
 「也罢。」露塞塔已经站起身来，此刻正立在洛琳身旁。「我们这样的秘密，原就藏它不住。连天意也与我们作对。你们想知道的，我们只得说出来；可我向您担保，它与你们自称最关切的那桩事毫无干系——毫无干系。」
-「那么，或许您和您妹妹可以回避了，」他说。「你们正为家门之痛方寸撩乱，我不愿给你们的不安再添一星半点。这一位，你们对她或以朋友相看、或以亲眷相看，多少存着几分情分——就请她留下，看着令堂的遗骨不受半点亵渎。只是令堂的遗容我们必须看一看，露塞塔小姐，哪怕只为让你们等下无疑不能不作的种种解释，可以轻省一些。」
+「那么，或许您和您姐姐可以回避了，」他说。「你们正为家门之痛方寸撩乱，我不愿给你们的不安再添一星半点。这一位，你们对她或以朋友相看、或以亲眷相看，多少存着几分情分——就请她留下，看着令堂的遗骨不受半点亵渎。只是令堂的遗容我们必须看一看，露塞塔小姐，哪怕只为让你们等下无疑不能不作的种种解释，可以轻省一些。」
 接话的是洛琳。
 
 ===Original===

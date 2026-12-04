@@ -1,11 +1,11 @@
-## LXXX The Story Is Finished Within the Halls of the Duke of Omnium / 八十 故事在奥姆尼姆公爵的殿堂里收场
+## LXXX The Story Is Finished Within the Halls of the Duke of Omnium / LXXX 故事在奥姆尼姆公爵的殿堂里收场
 ===Original===
 
 Mr. Grey and wife were duly carried away from Matching Priory by post horses, and did their honeymoon, we may be quite sure, with much satisfaction. When Alice was first asked where she would go, she simply suggested that it should not be to Switzerland. They did, in truth, go by slow stages to Italy, to Venice, Florence, and on to Rome; but such had not been their intention when they first started on their journey. At that time Mr. Grey believed that he would be wanted again in England, down at Silverbridge in Barsetshire, very shortly. But before he had married a week he learned that all that was to be postponed. The cup of fruition had not yet reached Mr. Palliser’s lips. “There will be no vacancy either in the county or in the borough till Parliament meets.” That had been the message sent by Mr. Palliser to Mr. Grey. Lady Glencora’s message to Alice had been rather more full, having occupied three pages of note paper, the last of which had been crossed, but I do not know that it was more explicit. She had abused Lord Brock, had abused Mr. Finespun, and had abused all public things and institutions, because the arrangements as now proposed would be very comfortable to Alice, but would not, as she was pleased to think, be very comfortable to herself. “You can go to Rome and see everything and enjoy yourself, which I was not allowed to do; and all this noise and bother, and crowd of electioneering, will take place down in Barsetshire just when I am in the middle of all my trouble.” There were many very long letters came from Lady Glencora to Rome during the winter﻿—letters which Alice enjoyed thoroughly, but which she could not but regard as being very indiscreet. The Duke was at the Castle during the Christmas week, and the descriptions of the Duke and of his solicitude as to his heir were very comic. “He comes and bends over me on the sofa in the most stupendous way, as though a woman to be the mother of his heir must be a miracle in nature. He is quite awful when he says a word or two, and more awful in his silence. The devil prompted me the other day, and I said I hoped it would be a girl. There was a look came over his face which nearly frightened me. If it should be, I believe he will turn me out of the house; but how can I help it? I wish you were going to have a baby at the same time. Then, if yours was a boy and mine a girl, we’d make a change.”
 
 ===Chinese===
 
-格雷先生同夫人坐着驿车，如期从马钦隐修院接走了；他们的蜜月，我们大可拿稳，过得极其满意。起初问爱丽丝要往哪里去，她只提了一条：不要去瑞士。他们后来实在取道意大利慢慢行去——威尼斯、佛罗伦萨，再到罗马；可动身时并不是这个打算。那时格雷先生还以为不久就用得着回英国，下到巴塞特郡的银桥镇。可成婚不满一礼拜，他便听说这一切都要展期。那杯功名的酒，还没有沾到帕利泽先生的唇边。「郡里同选邑，到议会开会之前都不会出缺。」这便是帕利泽先生捎给格雷先生的话。格伦科拉夫人捎给爱丽丝的话长些，占了三页信纸，末一页还加了横批；可我看也不比这句更明白。她骂了布罗克勋爵，骂了范斯庞先生，把天下公众的事务同制度骂了个遍——因为如今这样安排，于爱丽丝很舒服，于她自家——照她高兴的想法——却很不舒服。「你可以去罗马，什么都看，痛快地玩，我当初就不许；还有这一场的聒噪、麻烦，这一场的选举热闹，偏偏下在巴塞特郡办，正当我顶难堪的关头。」整个冬天，格伦科拉夫人写给罗马的信很长很长——爱丽丝读得津津有味，却又不能不当它们太不知忌讳。圣诞那一周公爵在城堡里；信里描公爵、描他挂念继承人的那副样，很滑稽。「他过来俯在沙发上的我身上，那副架势浩大无比，仿佛能给他的继承人生妈妈的，必定是旷世的奇迹。他开口说一两句时怕人，不开口时更怕人。前几天魔鬼撺撙我，我说了句但愿生个女孩。他脸上当时罩下来的那层神色，几乎把我吓着。真生了女孩，我看他要把我从宅子里赶出去；可我有什么法子？我巴望你同时也养一个。那样，你的是男孩、我的是女孩，咱们换一换。」
+格雷先生同夫人坐着驿车，如期从马钦修道院接走了；他们的蜜月，我们大可拿稳，过得极其满意。起初问爱丽丝要往哪里去，她只提了一条：不要去瑞士。他们后来实在取道意大利慢慢行去——威尼斯、佛罗伦萨，再到罗马；可动身时并不是这个打算。那时格雷先生还以为不久就用得着回英国，下到巴塞特郡的银桥镇。可成婚不满一礼拜，他便听说这一切都要展期。那杯功名的酒，还没有沾到帕利泽先生的唇边。「郡里同选邑，到议会开会之前都不会出缺。」这便是帕利泽先生捎给格雷先生的话。格伦科拉夫人捎给爱丽丝的话长些，占了三页信纸，末一页还加了横批；可我看也不比这句更明白。她骂了布罗克勋爵，骂了范斯庞先生，把天下公众的事务同制度骂了个遍——因为如今这样安排，于爱丽丝很舒服，于她自家——照她高兴的想法——却很不舒服。「你可以去罗马，什么都看，痛快地玩，我当初就不许；还有这一场的聒噪、麻烦，这一场的选举热闹，偏偏下在巴塞特郡办，正当我顶难堪的关头。」整个冬天，格伦科拉夫人写给罗马的信很长很长——爱丽丝读得津津有味，却又不能不当它们太不知忌讳。圣诞那一周公爵在城堡里；信里描公爵、描他挂念继承人的那副样，很滑稽。「他过来俯在沙发上的我身上，那副架势浩大无比，仿佛能做他继承人母亲的，必定是旷世的奇迹。他开口说一两句时怕人，不开口时更怕人。前几天魔鬼撺掇我，我说了句但愿生个女孩。他脸上当时罩下来的那层神色，几乎把我吓着。真生了女孩，我看他要把我从宅子里赶出去；可我有什么法子？我巴望你同时也养一个。那样，你的是男孩、我的是女孩，咱们换一换。」
 
 ===Original===
 
@@ -16,8 +16,8 @@ Wondrous little baby﻿—*purpureo genitus*! What have the gods not done for th
 ===Chinese===
 
 这实在不知忌讳。格伦科拉夫人就爱写这样的信——爱丽丝拿给丈夫看不得的信。可惜，太可惜。
-可十二月同正月也挨过去了；格雷夫妇该回英国的日子到了。那桩议会野心的事，丈夫同妻子详详细细商量过，发觉她是一位极现成的听众。他既拿定要做这件事，便打定做到底；政治装了他一肚子，对糖也几乎上了心——几乎赶得上帕利泽先生本人。至少这一层他抱怨不得：妻子对他的事业不肯关心。归途上，格伦科拉夫人的信又追着来了——她的难关越近，信写得越急。公爵自然走了；可到指定的日子他还要到场。「哦，我多望他在伦敦害一场痛风——或者害到廷巴克图去，」格伦科拉夫人说。到了伦敦，他们头一个从瓦瓦索尔先生嘴里听到消息；这一回他屈尊到车站接了他们。「公爵得了位继承人，」车厢门还没有开他就说；——「今早生的！」听那口气，倒像孩子是公爵的，不是格伦科拉夫人同帕利泽先生的。帕利泽先生给格雷先生留着字条。「谢天谢地！」字条说，「格伦科拉夫人同这男孩」——那个「孩子」的字眼，帕利泽先生屣得不屑用——「格伦科拉夫人同这男孩，安好如常。两张新的选举令，昨晚都已动议了。」正如将见到的，帕利泽先生的名位，一时齐涌到他头上。
-神奇的小小婴儿——紫褓而生！只要你能活着，活到你的好东西全归你自家名下——活着穿过他们将裹在你身上的那一场场可怕的挂心——众神还有哪样不曾替你办到！等着你的，胜过王侯的位分，带着胜过王侯的势力，行动的权柄又不受王器的束缚。王侯级的财富，真真归你自家的，凭你相宜怎样处置便怎样处置。你将立在一个国度贵族的顶尖——在那国度里，贵族用不着衬硬麻布撑架子。
+可十二月同正月也挨过去了；格雷夫妇该回英国的日子到了。那桩议会野心的事，丈夫同妻子详详细细商量过，发觉她是一位极现成的听众。他既拿定要做这件事，便打定做到底；政治装了他一肚子，对糖也几乎上了心——几乎赶得上帕利泽先生本人。至少这一层他抱怨不得：妻子对他的事业不肯关心。归途上，格伦科拉夫人的信又追着来了——她的难关越近，信写得越急。公爵自然走了；可到指定的日子他还要到场。「哦，我多望他在伦敦害一场痛风——或者害到廷巴克图去，」格伦科拉夫人说。到了伦敦，他们头一个从瓦瓦索尔先生嘴里听到消息；这一回他屈尊到车站接了他们。「公爵得了位继承人，」车厢门还没有开他就说；——「今早生的！」听那口气，倒像孩子是公爵的，不是格伦科拉夫人同帕利泽先生的。帕利泽先生给格雷先生留着字条。「谢天谢地！」字条说，「格伦科拉夫人同这男孩」——那个「孩子」的字眼，帕利泽先生压根儿不屑用——「格伦科拉夫人同这男孩，安好如常。两张新的选举令，昨晚都已动议了。」正如将见到的，帕利泽先生的名位，一时齐涌到他头上。
+神奇的小小婴儿——紫褓而生！只要你能活着，活到你的好东西全归你自家名下——活着穿过他们将裹在你身上的那一场场可怕的挂心——众神还有哪样不曾替你办到！等着你的，胜过王侯的位分，带着胜过王侯的势力，行动的权柄又不受王位的束缚。王侯级的财富，真真归你自家的，凭你相宜怎样处置便怎样处置。你将立在一个国度贵族的顶尖——在那国度里，贵族用不着衬硬麻布撑架子。
 
 ===Original===
 
@@ -34,10 +34,10 @@ And now we will pay a little visit to the small one born in the purple, and the 
 ===Chinese===
 
 世人给得出的一切都将归你；可当我们拿宗教的、哲学的、或政治经济学的口吻谈起你，我们又惯于声言：你得到幸福的把握，不比——好不到哪里去，若不见得更坏——你那同日降生的邻家婴儿好，那躺在农家院摇篮里的一个。谁敢说他们的把握更好，或更坏？若更好，若更坏，这看去的不公，我们又怎样替自家解说？
-现在，让我们去探望探望这位生在紫褓里的小家伙；这一访，便做我们这部故事的收梢。这时是四月头上，四月很早的时节；格雷先生同太太都在加瑟勒姆城堡。写到这一刻时，格雷太太在；格雷先生却随帕利泽先生去了银桥镇。这天正是银桥镇选举的日子；格雷先生下到那座古老的选邑，向选民们自荐做候选人——替他撑腰的，是一位内阁里极有权势的成员的亲临同助力。格伦科拉夫人同爱丽丝坐在楼上，那生在紫褓里的小家伙也在跟前，正躺在爱丽丝膝上。
+现在，让我们去探望探望这位生在紫褓里的小家伙；这一访，便做我们这部故事的收梢。这时是四月头上，四月很早的时节；格雷先生同太太都在盖瑟伦堡。写到这一刻时，格雷太太在；格雷先生却随帕利泽先生去了银桥镇。这天正是银桥镇选举的日子；格雷先生下到那座古老的选邑，向选民们自荐做候选人——替他撑腰的，是一位内阁里极有权势的成员的亲临同助力。格伦科拉夫人同爱丽丝坐在楼上，那生在紫褓里的小家伙也在跟前，正躺在爱丽丝膝上。
 「这件事完了，真是一大安慰，」母亲说。
 「你是天下顶忘恩的女人。」
-「哦，爱丽丝——你哪里知道！你的孩子要来便来，随他高兴。你不会彻夜醒着发抖，怕万一那个下作的弱势性别来搅了你的主子老爷的指望，教你丢不起那个脸；——何况我头里还担着两回，那更狠了十倍。」
+「哦，爱丽丝——你哪里知道！你的孩子要来便来，随他高兴。你不会彻夜醒着发抖，怕万一那个下作的弱势性别来搅了你的主子老爷的指望，教你丢不起那个脸；——何况我头顶上还担着两位，那更狠了十倍。」
 「我拿得稳帕利泽先生一个字也不会说。」
 「是，他什么也不会说——公爵也不会。公爵只会立刻走掉，下一回机会来之前——若还有下一回——永不再见我。帕利泽先生呢，会温柔得像只鸽子；比他现在温柔得多——男人在得意时难得温柔。可他们两个想什么、觉什么，我会知道。」
 「如今全好了，亲爱的。」
@@ -54,7 +54,7 @@ On the evening of that day Mr. Palliser and Mr. Grey returned home from Silver
 ===Chinese===
 
 可是，爱丽丝，你若见过公爵那三天的长脸；若听过人们围着我窃窃私语时那些声口；若领教过那两位伦敦医生逼人而来的欢快——医生真是一等一的坏戏子——你会以为天下没有女人活得过那三天。有一层安慰；——我的小人儿活着，我就再不会有『第二个长子』了。看他样子活得成；——是不是，爱丽丝？」随后便是种种女人拜偶像的神秘典礼，行个不住；直到来了一位衣裳华贵的老太太，自称奶娘，把偶像抱了去。
-当天下午，格伦科拉夫人领着爱丽丝看遍了全宅。那是一座其大无比的城堡，簇新——现任主人手里建的——很冷，很好看，也很闷。「多大的地方！」爱丽丝立在那座正厅里四下张望，说。那厅除了顶隆重的场合，从不作入口用。「可不是？花了——哦，花掉多少我说不上。十万镑只多不少。也罢；——那不算什么，公爵当时口袋里无疑正揣着这笔钱，爱怎么花怎么花。可笑的是：谁也不想住在这里。能住上马钦那样舒坦的宅子，谁肯住这么一座大得发胀的地方？记得朗罗伊斯顿同那些热水管子么？我每次穿过这里，总想起那可怜的公爵夫人。这里没有人住，往后也永远不会有。公爵一年来住一个礼拜，普兰塔根特说他连那一个礼拜都怕。至于我，天底下什么也别想叫我住到这里来。前些天我全然在他们手心里，他们把我搬来这里，我拦不住；——因为我，可以说，丢过自家的脸。」
+当天下午，格伦科拉夫人领着爱丽丝看遍了全宅。那是一座其大无比的城堡，簇新——现任主人手里建的——很冷，很好看，也很闷。「多大的地方！」爱丽丝立在那座正厅里四下张望，说。那厅除了顶隆重的场合，从不作入口用。「可不是？花了——哦，花掉多少我说不上。十万镑只多不少。也罢；——那不算什么，公爵当时口袋里无疑正揣着这笔钱，爱怎么花怎么花。可笑的是：谁也不想住在这里。能住上马钦那样舒坦的宅子，谁肯住这么一座大得发胀的地方？记得朗罗伊斯顿同那些热水管子么？我每次穿过这里，总想起那可怜的公爵夫人。这里没有人住，往后也永远不会有。公爵一年来住一个礼拜，金雀花说他连那一个礼拜都怕。至于我，天底下什么也别想叫我住到这里来。前些天我全然在他们手心里，他们把我搬来这里，我拦不住；——因为我，可以说，丢过自家的脸。」
 「怎么丢了自家的脸？」
 「那样久——你知道——那位先生才肯出世。可这一套再哄不着第二个回合。如今我敢自家做主了。来——我们得避开。英国的公众又来瞻仰英国的胜景了。这也是这里的一乐。人得四处跑着躲参观客。管家太太告诉我，他们回回咕哝，怪不许他们上楼进我那间小屋。」
 当天傍晚，帕利泽先生同格雷先生一道从银桥镇回来了。

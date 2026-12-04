@@ -186,10 +186,30 @@ div.translation {
 /* 原文段无特殊样式，用阅读器默认字体 */
 /* 代码块保持等宽字体 */
 pre, code { font-family: monospace; }
+/* 原书扉页、卷首插画、正文插图与出版商徽标 */
+figure.se-titlepage, figure.se-frontispiece, figure.se-illustration, figure.se-logo {
+    text-align: center;
+    margin: 1.2em auto;
+    page-break-inside: avoid;
+}
+figure.se-titlepage img, figure.se-frontispiece img, figure.se-illustration img {
+    max-width: 100%;
+    height: auto;
+}
+figure.se-logo img {
+    max-width: 160px;
+    height: auto;
+}
+figure.se-illustration figcaption {
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 0.4em;
+    text-align: center;
+}
 """
 
 
-def build_epub(processed_md, css_path, out_epub, title, author, cover=None):
+def build_epub(processed_md, css_path, out_epub, title, author, cover=None, resource_path=None):
     cmd = [
         'pandoc',
         '-f', PANDOC_INPUT_FORMAT,
@@ -201,6 +221,8 @@ def build_epub(processed_md, css_path, out_epub, title, author, cover=None):
         '--metadata', f'author={author}',
         '--metadata', 'lang=zh-CN',
     ]
+    if resource_path:
+        cmd.extend(['--resource-path', resource_path])
     if cover:
         cmd.extend(['--epub-cover-image', cover])
     cmd.extend(['-o', out_epub])

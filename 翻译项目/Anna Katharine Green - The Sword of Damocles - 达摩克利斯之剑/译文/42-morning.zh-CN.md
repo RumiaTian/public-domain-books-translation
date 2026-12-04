@@ -49,7 +49,7 @@ He was always an awkward man at such matters, and it was her habit to afford him
 
 ===Chinese===
 「可有什么要紧的事么？」女儿问着，走进客厅，抬眼望着他的脸，神情里带着一种古怪的殷切，他不可能不察觉。
-斯泰弗森特先生飞快地瞟了她一眼，略带几分紧张地摇了摇头，匆匆把信塞进了口袋。「公事，」他含糊道，「公事。」他全不理会她唇间溢出的一声叹息，便着手张罗起来，要立刻动身往商业区去。
+斯泰弗森特先生飞快地瞟了她一眼，略带几分紧张地摇了摇头，匆匆把信塞进了口袋。「公事，」他含糊道，「公事。」他全不理会她唇间溢出的一声叹息，便着手张罗起来，要立刻动身往下城去。
 这类事情上他向来是笨手笨脚的，而她一向习惯尽力为他搭一把手。此刻她便这样做了：伸手帮他穿上大衣，踮起脚尖替他系好围巾，又低下那明亮的头去查看他的套鞋是否扣妥。她那张迷人的脸带着一种心不在焉的神情，在昏暗的门厅里泛出一种异乎寻常的柔和光彩，与他那张严厉而古板的面孔恰成对照。
 
 ===Original===
@@ -72,8 +72,8 @@ Her first glance into the dining-room brought her a disappointment. Mr. Sylveste
 Her look lingered on Paula as she said this, and if it had not been for the servants, she would doubtless have given utterance to some further expression on the matter, for she had been greatly struck by Mr. Sylvester's appearance and the sad, firm, almost lofty expression of his eye, as it met hers in their hurried conversation.
 
 ===Chinese===
-她朝餐室里头一望，头一眼便叫她失望。西尔维斯特先生已经用过早饭走了；桌前只坐着贝琳达姑妈（Aunt Belinda）一个人。宝拉眉间微蹙，走到自己在桌前的位子上坐下。
-「西尔维斯特先生今天有要紧事在身。」姑妈道。「我下来时正撞见他出去。」
+她朝餐室里头一望，头一眼便叫她失望。西尔维斯特先生已经用过早饭走了；桌前只坐着贝琳达姨母（Aunt Belinda）一个人。宝拉眉间微蹙，走到自己在桌前的位子上坐下。
+「西尔维斯特先生今天有要紧事在身。」姨母道。「我下来时正撞见他出去。」
 她说这话时，目光迟迟地停在宝拉身上；要不是有仆人在场，她定然还会就这事再多发表几句，因为她对西尔维斯特先生的神情印象深刻，对他匆匆交谈之际投向她的那一眼——那眼神里的哀戚、坚定、几乎可说是高傲的神情——印象尤为深刻。
 
 ===Original===

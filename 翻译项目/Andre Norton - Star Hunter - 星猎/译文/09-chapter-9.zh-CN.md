@@ -272,8 +272,6 @@ It was a giant of its species, a male, larger than any he had seen. But a second
 
 「五——六年前。可我给不出答案。我一个答案也没有。」
 
----
-
 ===Original===
 It began as a low hum, hardly to be distinguished from the distant howling of the wind. Then it slid up scale until the thin wail became an ululating scream torturing the ears, dragging out of hiding those fears of a man confronting the unknown in the dark.
 

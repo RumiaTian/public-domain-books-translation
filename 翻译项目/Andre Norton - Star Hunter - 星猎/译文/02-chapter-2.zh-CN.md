@@ -240,7 +240,7 @@ Ras Hume took the cup from the lax fingers of the young man. So far, very good. 
 ===Chinese===
 兰索喝了，一口气把杯中物灌了下去，突然觉出浑身的疲倦。他往后靠在墙上，合上了眼。
 
-拉斯·休姆从年轻人松垂的手指间拿走杯子。到目前为止，好得很。运气这颗骰子似乎一直朝他这一面落。三天前的夜里，正是运气把他引进了星陨酒馆，当时他正四处物色那个冒牌货。而维伊·兰索，比他敢指望的还要合适。这孩子发色对路，又被捶打得够了，足以吞下开头那套说辞，眼下正听话好塑。等瓦斯的技术师们在他身上做完手脚，他就会变成林奇·布罗迪——科根-博斯-瓦扎利茨三分之一产业的继承人！
+拉斯·休姆从年轻人松垂的手指间拿走杯子。到目前为止，好得很。运气这颗骰子似乎一直朝他这一面落。三天前的夜里，正是运气把他引进了星陨酒馆，当时他正四处物色那个冒牌货。而维伊·兰索，比他敢指望的还要合适。这孩子发色对路，又被捶打得够了，足以吞下开头那套说辞，眼下正听话好塑。等瓦斯的技师们在他身上做完手脚，他就会变成林奇·布罗迪——科根-博斯-瓦扎利茨三分之一产业的继承人！
 
 ===Original===
 “Come!” He touched Vye on the shoulder. The boy opened his eyes but his gaze did not focus as he got slowly to his feet. Hume glanced at his planet-time watch. It was still very early; the chance he must run in getting Lansor out of this building was small if they went at once. Guiding the younger man with a light hold above the elbow, he walked him out back to the flitter landing stage. The air-car was waiting. Hume’s sense of being a gambler facing a run of good luck grew as he shepherded the boy into the flitter, punched a cover destination and took off.

@@ -248,7 +248,7 @@ Wass’ expression did not change, there was no sign that Hume’s hint had stru
 Hume accepted that warning—both must keep any bargain. Wass was silent for a moment, as if to leave time for the thought to root itself, then he spoke again.
 
 ===Chinese===
-「这倒是实话。身为公会中人，小说底下埋着的事实根须，你自然有兴趣。」瓦斯承认道。「看来你自己也已筹划过一番。」
+「这倒是实话。身为公会中人，虚构底下埋着的事实根须，你自然有兴趣。」瓦斯承认道。「看来你自己也已筹划过一番。」
 
 「这样的机会，我等它、盯它，已经很久了。」休姆答。
 

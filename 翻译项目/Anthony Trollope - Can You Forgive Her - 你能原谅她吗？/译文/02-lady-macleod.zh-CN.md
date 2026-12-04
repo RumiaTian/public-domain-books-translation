@@ -1,4 +1,4 @@
-## II Lady Macleod / 二 麦克劳德夫人
+## II Lady Macleod / II 麦克劳德夫人
 ===Original===
 
 I cannot say that the house in Queen Anne Street was a pleasant house. I am now speaking of the material house, made up of the walls and furniture, and not of any pleasantness or unpleasantness supplied by the inmates. It was a small house on the south side of the street, squeezed in between two large mansions which seemed to crush it, and by which its fair proportion of doorstep and area was in truth curtailed. The stairs were narrow; the dining-room was dark, and possessed none of those appearances of plenteous hospitality which a dining-room should have. But all this would have been as nothing if the drawing-room had been pretty as it is the bounden duty of all drawing-rooms to be. But Alice Vavasor’s drawing-room was not pretty. Her father had had the care of furnishing the house, and he had entrusted the duty to a tradesman who had chosen green paper, a green carpet, green curtains, and green damask chairs. There was a green damask sofa, and two green armchairs opposite to each other at the two sides of the fireplace. The room was altogether green, and was not enticing. In shape it was nearly square, the very small back room on the same floor not having been, as is usual, added to it. This had been fitted up as a “study” for Mr. Vavasor, and was very rarely used for any purpose.
@@ -83,7 +83,7 @@ On these occasions she hired a little parlour and bedroom behind it in King Stre
 「谁也不能说我巴结贵人、巴结富人，这我敢保。碰巧我的至亲——简直可以说至亲——里有几位是身份很高的人；我不觉得为这个就该躲开自家的骨肉，何况他们又那样一心要维系这门亲情。」
 「我只说我自己，姨妈。你同我不一样。你同他们认识了一辈子。」
 「你不开始，又怎么认识他们呢？中洛锡安夫人昨天还对我说，听说你要结一门这样体面的亲，她很欢喜，随后——」
-「天晓得，我多谢她夫人。我只纳闷，她当年嫁中洛锡安勋爵的时候，算不算自己嫁得体面？」
+「天晓得，我多谢她夫人。
 
 ===Original===
 
@@ -96,6 +96,7 @@ Now Lady Midlothian had been unfortunate in her marriage, having united herself 
 
 ===Chinese===
 
+我只纳闷，她当年嫁中洛锡安勋爵的时候，算不算自己嫁得体面？」
 原来中洛锡安夫人的婚姻是不幸的：她嫁了个品行恶劣的男人，受了他的虐待，如今同他分居已经多年。对着这位夫人那样疼爱她的表亲，爱丽丝原可以免提这桩不幸，可「体面」这个可憎的字眼安到她自己头上，把她惹恼了；她之恼，或许还因为她自己也有一点觉得，这形容字安在她的地位上正合适。她的婚约，她有时对自己说，是很体面的；也同样常对自己说，它缺了些它本该有的别样动人处。她接受了约翰·格雷（John Grey），自己并不十分乐意——或者不如说，她爱上了他，自己并不十分甘心。在这题目上她想得很多，总承认自己接受他，纯粹因为她爱他；——他求得快，她应得快，纯粹因为他赢得了她的心。可她有时几乎生自己的气，气自己竟容心这样轻易被人拿去，还责备过自己的女孩子气的好说话。只是这桩婚事无论如何是体面的。格雷先生人品极高，家道殷实而不算豪富；他也受过良好教育，出身好，是位绅士，又有才具。谁也不能否认这桩婚事极其体面，她父亲已经不止于满意了。至于瓦瓦索尔小姐自己为什么不十分满意，我希望假以时日，自会明白。眼下只消明白一点：中洛锡安夫人的夸奖会刺痛她。
 「爱丽丝，别那样不厚道，」麦克劳德夫人厉声说。「中洛锡安夫人的遭遇无论怎样，谁也不能说是她自己的过错招来的。」
 「能说，姨妈，倘若她明知那是个浪子，只因他顶有钱、又是个伯爵，就嫁了他。」
@@ -140,7 +141,7 @@ Alice remained silent for a full minute before she answered this question, durin
 「哦！凯特同你们去？」
 「自然同去。我不能一个人去，也不能只带乔治一个人去。说起来，这一行还是凯特凑成的呢。」
 「你自然不能同乔治单独去，」麦克劳德夫人说，声气森然。乔治·瓦瓦索尔（George Vavasor）是凯特的哥哥，因此也是爱丽丝的嫡堂兄。他是威斯特摩兰那位老乡绅的继承人，凯特同乡绅一起过活——他们的父亲已故。看起来，再没有比爱丽丝同堂兄妹们同去瑞士更合理的事了；可麦克劳德夫人分明不作此想；她一提堂兄乔治，神色便森然，像是在给自己备战。
-「我正是这么说，」爱丽丝答。「不过说实在的，他去不过是给我和凯特作个护送，我们不愿当那没有保护的雌儿。他也是一片好意，他那工夫又排得那样满。」
+「我正是这么说，」爱丽丝答。「不过说实在的，他去不过是给我和凯特作个护送，我们不愿当那毫无护卫的女流。他也是一片好意，他那工夫又排得那样满。」
 「我还当他从来不做事呢。」
 「那是因为你不认识他，姨妈。」
 「是；自然是不认识。」她没有添说她无意认识乔治·瓦瓦索尔先生，可她那神色说了。「你父亲知道他去么？」

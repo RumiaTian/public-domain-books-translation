@@ -616,7 +616,7 @@ The time is ripe for action. Self-seeking and ambition must be laid on the altar
 Now, *How much owest thou, my Lord?* Will his account be overdrawn if he call for singleness of purpose and self-sacrificing labor for your brethren? Having passed through your drill school, will you refuse a general’s commission even if it entail responsibility, risk and anxiety, with possibly some adverse criticism? Is it too much to ask you to step forward and direct the work for your race along those lines which you know to be of first and vital importance?
 
 ===Chinese===
-如今，*主啊，你欠了多少？*他若向你索取一颗专一的心志、索取你为弟兄们甘愿牺牲的劳作，他的账上会因此透支吗？你既已从你的操练学校里结业，即使那意味着责任、风险与焦劳，也许还招来几分逆耳的批评，你还要拒绝一纸将军委任状吗？请你们挺身而出，把本种族的工作引到你们明知头等紧要的那几条线上去——这个要求，难道过分吗？
+如今，*你欠了我主多少？*他若向你索取一颗专一的心志、索取你为弟兄们甘愿牺牲的劳作，他的账上会因此透支吗？你既已从你的操练学校里结业，即使那意味着责任、风险与焦劳，也许还招来几分逆耳的批评，你还要拒绝一纸将军委任状吗？请你们挺身而出，把本种族的工作引到你们明知头等紧要的那几条线上去——这个要求，难道过分吗？
 
 
 ===Original===

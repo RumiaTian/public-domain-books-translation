@@ -1,14 +1,11 @@
 ## XCVII Mrs. Brooke Burgess / 第九十七章 布鲁克·伯吉斯太太
 ===Original===
-
 It may be doubted whether there was a happier young woman in England than Dorothy Stanbury when that September came which was to make her the wife of Mr. Brooke Burgess, the new partner in the firm of Cropper and Burgess. Her early aspirations in life had been so low, and of late there had come upon her such a succession of soft showers of success﻿—mingled now and then with slight threatenings of storms which had passed away﻿—that the Close at Exeter seemed to her to have become a very Paradise. Her aunt’s temper had sometimes been to her as the threat of a storm, and there had been the Gibson marriage treaty, and the short-lived opposition to the other marriage treaty which had seemed to her to be so very preferable; but everything had gone at last as though she had been Fortune’s favourite﻿—and now had come this beautiful arrangement about Cropper and Burgess, which would save her from being carried away to live among strangers in London! When she first became known to us on her coming to Exeter, in compliance with her aunt’s suggestion, she was timid, silent, and altogether without self-reliance. Even they who knew her best had never guessed that she possessed a keen sense of humour, a nice appreciation of character, and a quiet reticent wit of her own, under that staid and frightened demeanour. Since her engagement with Brooke Burgess it seemed to those who watched her that her character had become changed, as does that of a flower when it opens itself in its growth. The sweet gifts of nature within became visible, the petals sprang to view, and the leaves spread themselves, and the sweet scent was felt upon the air. Had she remained at Nuncombe, it is probable that none would ever have known her but her sister. It was necessary to this flower that it should be warmed by the sun of life, and strengthened by the breezes of opposition, and filled by the showers of companionship, before it could become aware of its own loveliness. Dorothy was one who, had she remained ever unseen in the retirement of her mother’s village cottage, would have lived and died ignorant of even her own capabilities for enjoyment. She had not dreamed that she could win a man’s love﻿—had hardly dreamed till she had lived at Exeter that she had love of her own to give back in return.
 
 ===Chinese===
-
 九月到来、要她做布鲁克·伯吉斯先生——克罗珀与伯吉斯商号的新合伙人——的妻子时，英格兰有没有比多萝西·斯坦伯里更幸福的年轻女子，很可怀疑。她早先对人生的想头那样低，近来又有一场接一场成功的软雨落在她身上——间或夹几阵要来的风雨，又都过去了——以致埃克塞特的教堂区，在她眼里已成了十足的乐园。姑妈的脾气，于她有时就是一阵风雨的预兆；加上吉布森那场婚约，加上对另一桩——她觉得中意得多的婚约——那场短命的反对；可到末了，事事顺遂，仿佛她是命运的爱宠——如今又来了克罗珀与伯吉斯这桩美妙的安排，救了她，不必被带到伦敦、住到陌生人中间去了！当初她依姑妈之议初来埃克塞特、同我们相识时，怯生、寡言、全无一点自立之志。连顶熟识她的人也不曾猜到，那副拘谨惶恐的做派底下，藏着一副敏锐的谐趣、一份对性情的精鉴、一种自家静默的机智。同布鲁克·伯吉斯订婚以来，留心她的人只觉她的性子变了，像一朵花在生长中绽开了自身。天生的甜质显出来了，花瓣跃然眼前，叶片舒展，甜香在空气里也闻得见了。她若留在农库姆，多半除了姐姐谁也不识得她。这朵花，须得让生活的太阳晒暖，让逆风的劲风壮骨，让相伴的雨露灌满，才知晓自己的可爱。多萝西是这样一种人：倘若一直藏在她母亲村舍的幽居里不为人见，生和死都不会知道自己的享受能力。她从不敢梦想自己能赢得一个男人的爱——直到住到埃克塞特，才敢梦想自己也有爱可以回奉。
 
 ===Original===
-
 She had not known that she could be firm in her own opinion, that she could laugh herself and cause others to laugh, that she could be a lady and know that other women were not so, that she had good looks of her own and could be very happy when told of them by lips that she loved. The flower that blows the quickest is never the sweetest. The fruit that ripens tardily has ever the finest flavour. It is often the same with men and women. The lad who talks at twenty as men should talk at thirty, has seldom much to say worth the hearing when he is forty; and the girl who at eighteen can shine in society with composure, has generally given over shining before she is a full-grown woman. With Dorothy the scent and beauty of the flower, and the flavour of the fruit, had come late; but the fruit will keep, and the flower will not fall to pieces with the heat of an evening.
 “How marvellously your bride has changed since she has been here,” said Mrs. MacHugh to Miss Stanbury. “We thought she couldn’t say boo to a goose at first; but she holds her own now among the best of ’em.”
 “Of course she does;﻿—why shouldn’t she? I never knew a Stanbury yet that was a fool.”
@@ -19,7 +16,6 @@ She had not known that she could be firm in her own opinion, that she could laug
 Early in September, Dorothy went to Nuncombe Putney to spend a week with her mother and sister at the cottage. She had insisted on this, though Priscilla had hinted, somewhat unnecessarily, that Dorothy, with her past comforts and her future prospects, would find the accommodation at the cottage very limited. “I suppose you and I, Pris, can sleep in the same bed, as we always did,” she said, with a tear in each eye. Then Priscilla had felt ashamed of herself, and had bade her come.
 
 ===Chinese===
-
 她不知道自己能在自家主张上站得定，不知道自己能笑、还能惹人笑，不知道自己能做一位淑女、还看得出别的女人算不上，不知道自己有几分姿色、从心爱的嘴里听人说起时会那样快活。开得最快的花从不最香。成熟得迟的果子，滋味向来最足。人也往往如此。二十岁说话就像三十岁男人那样的少年，到四十岁时多半没什么值得一听的话了；十八岁便能从容周旋于交际场的姑娘，长成十足的妇人之前，光彩多半已经收场。多萝西的花香花色、果味果香，都来得迟；可这果子耐存放，这花也不会叫一个傍晚的暑气就吹散。
 “你家新娘子自打来了这儿，变得神了，”麦克休太太对斯坦伯里小姐说。“起先我们当她连对鹅嘘一声都不敢；如今她在顶出色的人堆里也稳稳站得住。”
 “她自然站得住；——为什么不？我还从没见过哪个斯坦伯里是傻瓜。”
@@ -30,7 +26,6 @@ Early in September, Dorothy went to Nuncombe Putney to spend a week with her mot
 九月初，多萝西去农库姆·普特尼，到村舍同母亲和姐姐住一个星期。她执意要去；虽说普丽西拉旁敲侧击——其实大可不必——说多萝西享惯了眼前的安逸、又有着将来的前程，会觉得村舍的款待太简陋。“我想，普丽斯，你我还是可以睡一张床，像往常那样，”她说，两只眼里各含着一滴泪。普丽西拉随即自惭了，叫她来。
 
 ===Original===
-
 “The truth is, Dolly,” said the elder sister, “that we feel so unlike marrying and giving in marriage at Nuncombe, that I’m afraid you’ll lose your brightness and become dowdy, and grim, and misanthropic, as we are. When mamma and I sit down to what we call dinner, I always feel that there is a grace hovering in the air different to that which she says.”
 “And what is it, Pris?”
 “Pray, God, don’t quite starve us, and let everybody else have indigestion. We don’t say it out loud, but there it is; and the spirit of it might damp the orange blossoms.”
@@ -48,7 +43,6 @@ She went of course, and the orange blossoms were not damped. She had long walks 
 “Of course it is. You don’t suppose I really think it grand. I am morbid. But I am strong enough to live on, and not get killed by the morbidity.
 
 ===Chinese===
-
 “实情是，多莉，”姐姐说，“咱们在农库姆这边，同娶呀嫁呀实在隔膜得很，我只怕你那点光彩要磨没了，变得又邋遢、又乖戾、又厌世，跟我们一样。妈妈同我坐下吃我们叫做正餐的那顿饭时，我总觉得空中悬着一段同她念的不一样的恩典。”
 “是什么样的一段，普丽斯？”
 “‘求上帝，别把我们饿得太狠，也叫旁人个个消化不良。’我们没有念出声，可它就在那里；它的那股气，怕要把你的橙花打潮了。”
@@ -66,7 +60,6 @@ She went of course, and the orange blossoms were not damped. She had long walks 
 “自然是。你别当我真觉得它体面。我就是病态。可我这点力气，还够活下去，不至于叫病态害死。
 
 ===Original===
-
 Heaven knows how much more there may be of it;﻿—forty years, perhaps, and probably the greater portion of that absolutely alone;﻿—”
 “No;﻿—you’ll be with us then﻿—if it should come.”
 “I think not, Dolly. Not to have a hole of my own would be intolerable to me. But, as I was saying, I shall not be unhappy. To enjoy life, as you do, is I suppose out of the question for me. But I have a satisfaction when I get to the end of the quarter and find that there is not half-a-crown due to anyone. Things get dearer and dearer, but I have a comfort even in that. I have a feeling that I should like to bring myself to the straw a day.” Of course there were offers made of aid﻿—offers which were rather prayers﻿—and plans suggested of what might be done between Brooke and Hugh; but Priscilla declared that all such plans were odious to her. “Why should you be unhappy about us?” she continued. “We will come and see you﻿—at least I will﻿—perhaps once in six months, and you shall pay for the railway ticket; only I won’t stay, because of the gown.”
@@ -82,7 +75,6 @@ Heaven knows how much more there may be of it;﻿—forty years, perhaps, and pr
 “It will be your child;﻿—not mine. Do not suppose that I complain. I know that it is right. I know that you ought to be married and I ought not. I know that there is not a man in Devonshire who would take me, or a man in Devonshire whom I would accept. I know that I am quite unfit for any other kind of life than this.
 
 ===Chinese===
-
 天知道往后还有多少要熬；——兴许四十年，多半大半辈子是一个人过；——”
 “不；——到那时你同我们在一起——万一真到那一步。”
 “我想不会，多莉。没有一个自己的洞穴，我一日也捱不得。不过，我方才说了，我不会不幸福。像你那样享受人生，我想我无缘。可是一季度捱到头、发觉不欠任何人半个克朗，我自有我的满足。东西一样样涨，可连这个里头我也有我的安慰。我有一种感觉：恨不能把自己降到一天一把稻草。”援助自然有人提——那与其说是提议，不如说是恳求——布鲁克同休之间能帮什么忙，也起了些方案；可普丽西拉声言这一类方案她一概深恶。“你何必为我们不快活？”她接着说。“我们会来看你——至少我会来——兴许半年一回，火车票钱你出；只是我不留宿，为那条袍子。”
@@ -98,7 +90,6 @@ Heaven knows how much more there may be of it;﻿—forty years, perhaps, and pr
 “那是你的孩子；——不是我的。别以为我在抱怨。我知道这是对的。我知道你该嫁，我不该嫁。我知道德文郡没有一个男人肯要我，也没有一个我肯要。我知道，出了这样一种活法，我样样都不配。
 
 ===Original===
-
 I should make any man wretched, and any man would make me wretched. But why is it so? I believe that you would make any man happy.”
 “I hope to make Brooke happy.”
 “Of course you will, and therefore you deserve it. We’ll go home now, dear, and get mamma’s things ready for the great day.”
@@ -109,18 +100,16 @@ On the afternoon before the great day all the visitors were to come, and during 
 “What would it have been if he had taken you up to London, my pet?
 
 ===Chinese===
-
 我会叫任何一个男人痛苦，任何一个男人也会叫我痛苦。可为什么偏这样？我倒信，你会叫任何一个男人幸福。”
 “我盼着叫布鲁克幸福。”
 “你自然会的，所以你配。咱们这就回家吧，亲爱的，替妈妈把大日子要用的东西收拾好。”
-大日子前一天下午，客人们全要到；整个上午，老斯坦伯里小姐坐立不安。多萝西运气好，她自己的准备早已停当，可以整工夫陪着姑妈而不误自己的事。斯坦伯里小姐已把自己看成人生一切实际都过去了的人。她立下的决心，没有一条不曾破掉。她一生的大仇家巴蒂·伯吉斯，同她坐在了一座屋顶底下，还带着几分修好的意思，同她议定了家产分割的办法。她的妯娌——当年她势焰正盛时认作仇敌、至今也没和解过的——就要做她的客人，普丽西拉也一样——她对这位，向来是敬重几分、嫌恶几分。她同休彻底吵翻过——翻到再无半点转圜的地步——他也要来做客了。再说她选定的继承人：如今她正帮着他办的那件事，恰恰是她声明过“他若办了，就休想做她的继承人”的唯一一件事。她在宅子里走来走去，一心以为这样大队人马，非有超人的操持不能安顿喂饱；她想着这一切，不能不对自己承认：她这一生，虚掷得很。只有眼睛落到多萝西身上、看见她拢在心尖上的这一个人那样至足至乐时，她才觉得，自己到底做下了一件不该不做的事。“我想我这会儿该坐下了，多萝西，”她说，“不然明天陪不动你了。”
+大日子前一天下午，客人们全要到；整个上午，老斯坦伯里小姐坐立不安。多萝西运气好，她自己的准备早已停当，可以整工夫陪着姑妈而不误自己的事。斯坦伯里小姐已把自己看成人生一切实际都过去了的人。她立下的决心，没有一条不曾破掉。她一生的大仇家巴蒂·伯吉斯，同她坐在了一座屋顶底下，还带着几分修好的意思，同她议定了家产分割的办法。她的弟媳——当年她势焰正盛时认作仇敌、至今也没和解过的——就要做她的客人，普丽西拉也一样——她对这位，向来是敬重几分、嫌恶几分。她同休彻底吵翻过——翻到再无半点转圜的地步——他也要来做客了。再说她选定的继承人：如今她正帮着他办的那件事，恰恰是她声明过“他若办了，就休想做她的继承人”的唯一一件事。她在宅子里走来走去，一心以为这样大队人马，非有超人的操持不能安顿喂饱；她想着这一切，不能不对自己承认：她这一生，虚掷得很。只有眼睛落到多萝西身上、看见她拢在心尖上的这一个人那样至足至乐时，她才觉得，自己到底做下了一件不该不做的事。“我想我这会儿该坐下了，多萝西，”她说，“不然明天陪不动你了。”
 “坐吧，姑妈。样样齐备，客人一个钟头内还到不了。房间再好不过，这样体面的事从前也没办过。我只是在想：咱们走后，您多冷清。”
 “也不过六个星期。”
 “可六个星期好长啊。”
 “他若带你上伦敦去住，那又怎样呢，我的心肝？
 
 ===Original===
-
 Are you sure your mother wouldn’t like a fire in her room, Dorothy?”
 “A fire in September, aunt?”
 “People live so differently. One never knows.”
@@ -136,7 +125,6 @@ Then came Hugh and the bridegroom. The bridegroom, as a matter of course, was no
 “Aunt,” he said, “I am glad of any occasion that can get me an entrance once more into the dear old house. I am so pleased to see you.” She allowed her hand to remain in his a few moments, and murmured something which was intended to signify her satisfaction.
 
 ===Chinese===
-
 你敢保你妈妈屋里不要生个火么，多萝西？”
 “九月里生火，姑妈？”
 “各家过法不同。谁说得准。”
@@ -149,10 +137,9 @@ Then came Hugh and the bridegroom. The bridegroom, as a matter of course, was no
 “下一场就该轮到你自己了，亲爱的，”斯坦伯里小姐说。
 “我想不会，”普丽西拉说。“轮到您，倒差不多一样有可能，姑妈。”这一句，斯坦伯里小姐几乎当它侮辱，当场不再言语。
 随后休同新郎到了。新郎照例不宿在宅子里，茶点却准他来用。他同休一道来；休的卧房备下了一间。姑妈自他那回因行止不端被逐出宅子后没见过他，多萝西提起他们会面，先就提心。会面却比女眷们那场愉快得多。“休，”她硬邦邦地说，“这样的日子见到你，我高兴。”
-“姑妈，”他说，“凡能叫我重新进这亲爱的老宅门的因由，我都高兴。见着您，我真欢喜。”她容自己的手在他手里停了几息，咶哝了一句什么，算是表达满意。
+“姑妈，”他说，“凡能叫我重新进这亲爱的老宅门的因由，我都高兴。见着您，我真欢喜。”她容自己的手在他手里停了几息，嘟囔了一句什么，算是表达满意。
 
 ===Original===
-
 “I must tell you that I am going to be married myself, to one of the dearest, sweetest, and loveliest girls that ever were seen, and you must congratulate me.”
 “I do, I do; and I hope you may be happy.”
 “We mean to try to be; and some day you must let me bring her to you, and show her. I shall not be satisfied, if you do not know my wife.” She told Martha afterwards that she hoped that Mr. Hugh had sown his wild oats, and that matrimony would sober him. When, however, Martha remarked that she believed Mr. Hugh to be as hardworking a young man as any in London, Miss Stanbury shook her head sorrowfully. Things were being very much changed with her; but not even yet was she to be brought to approve of work done on behalf of a penny newspaper.
@@ -160,19 +147,16 @@ On the following morning, at ten o’clock, there was a procession from Miss Sta
 Everybody acknowledged that the bride was a winsome bride. Mrs. MacHugh was at the breakfast, and declared afterwards that Dorothy Burgess﻿—as she then was pleased to call her﻿—was a girl very hard to be understood. “She came here,” said Mrs. MacHugh, “two years ago, a plain, silent, shy, dowdy young woman, and we all said that Miss Stanbury would be tired of her in a week.
 
 ===Chinese===
-
 “我还得告诉您：我自己也要结婚了，娶一位顶亲爱、顶甜美、顶可爱的姑娘，人世间少有；您得贺我。”
 “贺，贺；但愿你们幸福。”
 “我们打算尽力幸福；往后您得容我把她带来见您，给她看看。您若不认得我的妻子，我心不甘。”她事后对玛莎说，但愿休先生的风流浪子做完了头，成了家会稳重些。可等玛莎说，休先生是伦敦顶勤勉的年轻人之一时，斯坦伯里小姐又凄凄地摇头。她的境况大变了；可就是到如今，她也还是不能赞成为一张便士报卖力做工。
 第二天早晨十点，一支队伍从斯坦伯里小姐宅子步行进大教堂——实实在在全凭步行；其实马车也无从效劳，因为大教堂有一道后门，在圣母堂近旁，正对着斯坦伯里小姐的宅子。教堂区许多居民到场观礼，大教堂的钟敲得欢畅。新郎布鲁克把胳膊递给斯坦伯里小姐——这自然很失体统——他本该在教堂里露面时像是从天下另一处来的。随后是新娘，挽着她哥哥；再是两位伴娘——多萝西的朋友，住在城里；末了是普丽西拉挽着她母亲，因为说什么也劝不动普丽西拉充任伴娘。“那不如请猫头鹰给您唱歌，”她说。“再说，那些花俏玩意儿到我身上全白糟蹋。”可她紧挨着多萝西立着；行完礼，布鲁克之后第一个吻她的，就是她。
-人人都认账，这新娘是位叫人怜爱的新娘。麦克休太太出席了喜宴，事后声言：多萝西·伯吉斯——她如今乐意这么叫她了——是个很难叫人琢幗透的姑娘。“她两年前来的时候，”麦克休太太说，“是个不起眼、不言语、怯生生、邋里邋遢的年轻女子，我们都断言斯坦伯里小姐不出一个星期就要腻了她。
+人人都认账，这新娘是位叫人怜爱的新娘。麦克休太太出席了喜宴，事后声言：多萝西·伯吉斯——她如今乐意这么叫她了——是个很难叫人琢磨透的姑娘。“她两年前来的时候，”麦克休太太说，“是个不起眼、不言语、怯生生、邋里邋遢的年轻女子，我们都断言斯坦伯里小姐不出一个星期就要腻了她。
 
 ===Original===
-
 There has never come a time in which there was any visible difference in her, and now she is one of our city beauties, with plenty to say to everybody, with a fortune in one pocket and her aunt in the other, and everybody is saying what a fortunate fellow Brooke Burgess is to get her. In a year or two she’ll be at the top of everything in the city, and will make her way in the county too.”
 The compiler of this history begs to add his opinion to that of “everybody,” as quoted above by Mrs. MacHugh. He thinks that Brooke Burgess was a very fortunate fellow to get his wife.
 
 ===Chinese===
-
 如今从没见她有一点看得出的变化，她却成了咱们城里的一位美人，见谁都有的说，一个口袋装着一份家私、另一个口袋装着她姑妈，人人都在说布鲁克·伯吉斯娶到她真是好福气。不出一两年，她要站到全城一切的最高处，连郡里也要闯出名堂来。”
 这部史书的编纂者，愿把己见附在麦克休太太上文引述的“人人”之后。他也认为：布鲁克·伯吉斯娶到他的妻子，真是好福气。

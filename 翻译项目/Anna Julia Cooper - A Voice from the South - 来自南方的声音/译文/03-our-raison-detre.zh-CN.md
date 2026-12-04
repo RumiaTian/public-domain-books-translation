@@ -4,7 +4,7 @@
 In the clash and clatter of our American Conflict, it has been said that the South remains Silent. Like the Sphinx she inspires vociferous disputation, but herself takes little part in the noisy controversy. One muffled strain in the Silent South, a jarring chord and a vague and uncomprehended cadenza has been and still is the Negro. And of that muffled chord, the one mute and voiceless note has been the sadly expectant Black Woman,
 
 ===Chinese===
-在我们美利坚这场冲突的铿锵交击与喧嚷嘈杂之中，人们曾说：南方依旧沉默。她一如斯芬克斯，激发起震耳的争辩，自己却很少参与这场沸沸扬扬的论战。在沉默的南方，那一段被捂住的乐音、那一记刺耳的和弦、那一支隐约而无人领会的华彩乐段（cadanza），向来是、至今也仍是黑人。而在那被捂住的和弦之中，唯一喑哑无声的一个音符，一直是满怀悲戚期待的黑人妇女，
+在我们美利坚这场冲突的铿锵交击与喧嚷嘈杂之中，人们曾说：南方依旧沉默。她一如斯芬克斯，激发起震耳的争辩，自己却很少参与这场沸沸扬扬的论战。在沉默的南方，那一段被捂住的乐音、那一记刺耳的和弦、那一支隐约而无人领会的华彩乐段（cadenza），向来是、至今也仍是黑人。而在那被捂住的和弦之中，唯一喑哑无声的一个音符，一直是满怀悲戚期待的黑人妇女，
 
 ===Original===
 > An infant crying in the night,

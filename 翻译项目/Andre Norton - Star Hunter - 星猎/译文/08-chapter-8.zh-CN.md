@@ -96,7 +96,7 @@ Wass smiled. “You see﻿—complications already. I do not wish to explain any
 ===Chinese===
 「不！」那一刻是什么鬼迷了他的心窍，让他顶了这一句？瓦斯目光一落，他立刻就明白了自己这声发作有多蠢。
 
-「这就有意思了。」帮主当时的话带着那种骗人的温文。「你是林奇·布罗迪，《拉戈漂流号》的流落者，不是吗？我相信外猎人休姆已经把我们对阁下福祉的关切说清楚了，布罗迪阁下。」
+「这就有意思了。」帮首当时的话带着那种骗人的温文。「你是林奇·布罗迪，《拉戈漂流号》的流落者，不是吗？我相信外猎人休姆已经把我们对阁下福祉的关切说清楚了，布罗迪阁下。」
 
 「我不是布罗迪。」既然已经跳进了真相这道险水，他就犟着劲一路游了下去。
 
@@ -128,11 +128,11 @@ Hume laughed, and there was a reckless edge to that sound. “Yes, Wass, your te
 Then Vye had been brought into the shop, supplied with a ration container, and left to himself within this bare-walled cabin to meditate upon the folly of talking too freely. Why had he been so utterly stupid? Veeps of Wass’ calibre did not swim through the murky channels of the Starfall, but their general breed had smaller but just as vicious representatives there, and he knew the man for what he was, ruthless, powerful and thorough.
 
 ===Chinese===
-休姆笑了，笑声里带着一股不管不顾的锋刃。「是啊，瓦斯，你的技术师没有他们自吹的那么高明。他没照他们给他编排的行动路子走。」
+休姆笑了，笑声里带着一股不管不顾的锋刃。「是啊，瓦斯，你的技师没有他们自吹的那么高明。他没照他们给他编排的行动路子走。」
 
 「可惜。不过凡涉及人的因素，总有误差。皮克（Peake）！」另外三人中的一个朝他们走来。「你把这位年轻人护送到飞船上，暂时妥善安顿。是啊，可惜。现在得看看，还能捞回多少。」
 
-然后维伊就被带进了「店里」，领到一只口粮盒，被独自撂在这间四壁精光的舱里，好好反省祸从口出的蠢处。他怎么就蠢到这个地步？瓦斯这种量级的帮首自然不会亲自泡在星陨酒馆那种浑水里，可那一号人在那儿自有形形色色的小号代表，一样歹毒。他认得那类人的本色：无情，有力，滴水不漏。
+然后维伊就被带进了船里，领到一只口粮盒，被独自撂在这间四壁精光的舱里，好好反省祸从口出的蠢处。他怎么就蠢到这个地步？瓦斯这种量级的帮首自然不会亲自泡在星陨酒馆那种浑水里，可那一号人在那儿自有形形色色的小号代表，一样歹毒。他认得那类人的本色：无情，有力，滴水不漏。
 
 ===Original===
 A sound, slight, but easily heard in the silent vacuum of the storage cabin, alerted him. The crack of the sliding panel door opened and Vye crouched, his hand cupping the only possible weapon, the ration container. Hume edged through, shut the door behind him. He stood there, his head turned so his ear rested against the wall; obviously he was listening.
@@ -142,7 +142,7 @@ A sound, slight, but easily heard in the silent vacuum of the storage cabin, ale
 “We?” Vye was startled into asking.
 
 ===Chinese===
-一声轻响——在这储物舱死寂的真空里听得分明——让他警觉。滑门「咔」地开了，维伊蹲低，手扣住唯一可能的武器：那只口粮盒。休姆侧身挤进来，随手掩上门。他站在那儿，头一偏，耳朵贴住墙壁——显然在听。
+一声轻响——在这储物舱死寂的真空里听得分明——让他警觉。滑门开了一道缝，维伊蹲低，手扣住唯一可能的武器：那只口粮盒。休姆侧身挤进来，随手掩上门。他站在那儿，头一偏，耳朵贴住墙壁——显然在听。
 
 「你这个脑子被抹平的蠢货！」猎人的声音低得像一根线。「昨晚你那张乱甩的嘴怎么就管不严？好了，仔细听，好好听。这一手胜算极小，可我们只能走这一步。」
 

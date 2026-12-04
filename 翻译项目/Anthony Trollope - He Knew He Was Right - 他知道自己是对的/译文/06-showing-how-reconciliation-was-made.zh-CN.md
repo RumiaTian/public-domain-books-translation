@@ -1,6 +1,5 @@
 ## VI Showing How Reconciliation Was Made / 第六章 讲和经过
 ===Original===
-
 “Look at that,” said Mrs. Trevelyan, when her sister came into her room about an hour before dinnertime. Nora read the letter, and then asked her sister what she meant to do. “I have written to Mrs. Peacock. I don’t know what else I can do. It is very hard upon you﻿—that you should have been kept at home. But I don’t suppose Mr. Glascock would have been at Mrs. Peacock’s.”
 “And what else will you do, Emily?”
 “Nothing;﻿—simply live deserted and forlorn till he shall choose to find his wits again. There is nothing else that a woman can do. If he chooses to dine at his club every day, I can’t help it. We must put off all the engagements, and that will be hard upon you.”
@@ -13,7 +12,6 @@
 On the day following, Nora again became a messenger between the husband and wife, and before dinnertime a reconciliation had been effected. Of course the wife gave way at last; and of course she gave way so cunningly that the husband received none of the gratification which he had expected in her surrender. “Tell him to come,” Nora had urged. “Of course he can come if he pleases,” Emily had replied. Then Nora had told Louis to come, and Louis had demanded whether, if he did so, the promise which he had exacted would be given. It is to be feared that Nora perverted the truth a little; but if ever such perversion may be forgiven, forgiveness was due to her. If they could only be brought together, she was sure that there would be a reconciliation.
 
 ===Chinese===
-
 “瞧这个。”特雷维廉太太说——晚饭前约莫一个钟头，妹妹来到她房里。诺拉读完信，问姐姐打算怎么办。“我已经给皮科克太太写了信。别的还能怎么办，我不知道。叫你待在家里，太委屈你了——不过我想格拉斯科克先生多半不会在皮科克太太家。”
 “那你还要做什么，艾米丽？”
 “什么都不做；——就这么被人撇下、冷冷清清地过，等他高兴重新找回理智。女人再没有别的可做。他愿意天天在俱乐部吃饭，我管不着。咱们只好把约会都推掉，这可苦了你了。”
@@ -26,7 +24,6 @@ On the day following, Nora again became a messenger between the husband and wife
 第二天，诺拉又在夫妻之间当起了信使，晚饭前，和解总算达成了。当然是妻子最后让了步；当然，她让步让得那样刁巧，丈夫原想在她屈服中尝到的满足，一丝一毫也没尝到。“叫他来吧。”诺拉劝过。“他愿意来当然可以来。”艾米丽答过。随后诺拉叫路易斯来，路易斯却问：他去的话，他要的那份保证给不给他。恐怕诺拉多少歪曲了一点实情；可这种歪曲若是能原谅的，那她当得起原谅。她认定，只要能把两人拉到一起，就一定能和好。
 
 ===Original===
-
 They were brought together, and there was a reconciliation.
 “Dearest Emily, I am so glad to come to you,” said the husband, walking up to his wife in their bedroom, and taking her in his arms.
 “I have been very unhappy, Louis, for the last two days,” said she, very gravely﻿—returning his kiss, but returning it somewhat coldly.
@@ -46,7 +43,6 @@ They were brought together, and there was a reconciliation.
 “Lady Milborough! No, she did not speak to me. She began to do so, but I was careful to silence her at once. From you, Louis, I am bound to hear whatever you may choose to say to me; but I will not hear from any other lips a single word that may be injurious to your honour.”
 
 ===Chinese===
-
 两人被拉到了一起，也当真和好了。
 “最亲爱的艾米丽，能到你这儿来我真高兴。”丈夫说着，走进卧室来到妻子跟前，把她搂进怀里。
 “这两天我一直很痛苦，路易斯。”她说，神色十分凝重——回了他一个吻，却回得有些冷。
@@ -66,7 +62,6 @@ They were brought together, and there was a reconciliation.
 “米尔伯勒夫人！不，她没对我说。她起过话头，我立刻堵住了。从你嘴里，路易斯，你愿意说什么我都得听；可从别人嘴里，凡是有损你体面的话，我一个字也不要听。”
 
 ===Original===
-
 This she said very quietly, with much dignity, and he felt that he had better not answer her. She had given him the promise which he had demanded, and he began to fear that if he pushed the matter further she might go back even from that amount of submission. So he kissed her again, and had the boy brought into the room, and by the time that he went to dress for dinner he was able, at any rate, to seem to be well pleased.
 “Richard,” he said to the servant, as soon as he was downstairs, “when Colonel Osborne calls again, say that your mistress is﻿—not at home.” He gave the order in the most indifferent tone of voice which he could assume; but as he gave it he felt thoroughly ashamed of it. Richard, who, with the other servants, had of course known that there had been a quarrel between his master and mistress for the last two days, no doubt understood all about it.
 While they were sitting at dinner on the next day, a Saturday, there came another note from Colonel Osborne. The servant brought it to his mistress, and she, when she had looked at it, put it down by her plate. Trevelyan knew immediately from whom the letter had come, and understood how impossible it was for his wife to give it up in the servant’s presence. The letter lay there till the man was out of the room, and then she handed it to Nora. “Will you give that to Louis?” she said. “It comes from the man whom he supposes to be my lover.”
@@ -76,7 +71,6 @@ While they were sitting at dinner on the next day, a Saturday, there came anothe
 Trevelyan, as he read this, cursed Colonel Osborne between his teeth.
 
 ===Chinese===
-
 这些话说得安安静静，极有身份；他觉得还是不答的好。她已经给了他要的保证，他又开始担心，这事再逼下去，连这点顺从她也要收回。于是他又吻了她，让人把孩子抱进屋来；到上楼更衣准备开饭时，他至少能装出一副满意的样子了。
 “理查德，”他一到楼下就对仆人说，“奥斯本上校再来，就说你家太太——不在家。”这道吩咐，他用尽可能随随便便的口气说出；可口一出口，他自己羞得满脸发烧。理查德连同别的仆人，当然早知道这两天主人主母吵了架，想必里里外外全明白了。
 第二天是个星期六，他们正坐着吃晚饭，奥斯本上校又来了张便条。仆人送到女主人面前，她看了看，把信搁在盘子旁边。特雷维廉立刻明白信是谁来的，也明白妻子当着仆人的面实在没法交出来。信一直搁到仆人出了屋，她才把它递给诺拉。“你把这个给路易斯，好吗？”她说，“写信的这个人，他当是我的情人呢。”
@@ -86,21 +80,18 @@ Trevelyan, as he read this, cursed Colonel Osborne between his teeth.
 特雷维廉读着这封信，从牙缝里咒骂奥斯本上校。
 
 ===Original===
-
 > Dear Emily,
 > I called this afternoon, but you were out. I am afraid you will be disappointed by what I have to tell you, but you should rather be glad of it. They say at the C.O. that Sir Marmaduke would not receive their letter if sent now till the middle of June, and that he could not be in London, let him do what he would, till the end of July. They hope to have the session over by that time, and therefore the committee is to be put off till next session. They mean to have Lord Bowles home from Canada, and they think that Bowles would like to be here in the winter. Sir Marmaduke will be summoned for February next, and will of course stretch his stay over the hot months. All this will, on the whole, be for the best. Lady Rowley could hardly have packed up her things and come away at a day’s notice, whatever your father might have done. I’ll call tomorrow at luncheon time.
 > Yours always,
 > F. O.
 
 ===Chinese===
-
 > 亲爱的艾米丽：
 > 今天下午我来拜访，你不在家。恐怕我要告诉你的消息会让你失望，不过你倒不如往好里想。殖民部说，马默杜克爵士就算现在发信，也要到六月中旬才收得到，而且无论他怎么赶，七月底以前到不了伦敦。他们指望那之前把会期结束掉，所以委员会推迟到下届议会再说。他们打算把加拿大的鲍尔斯勋爵召回，觉得鲍尔斯愿意冬天待在这儿。马默杜克爵士将改在明年二月传唤，当然会顺便住过那几个炎热的月份。从全局看，这样反倒最好。不论你父亲怎么办，罗利夫人反正来不及收拾行装、说走就走。明天午饭时分我再来。
 > 你永远的，
 > F. O.
 
 ===Original===
-
 There was nothing objectionable in this letter﻿—excepting always the “Dear Emily,”﻿—nothing which it was not imperative on Colonel Osborne to communicate to the person to whom it was addressed. Trevelyan must now go upstairs and tell the contents of the letter to his wife. But he felt that he had created for himself a terrible trouble. He must tell his wife what was in the letter, but the very telling of it would be a renewing of the soreness of his wound. And then what was to be done in reference to the threatened visit for the Sunday morning? Trevelyan knew very well that were his wife denied at that hour, Colonel Osborne would understand the whole matter. He had doubtless in his anger intended that Colonel Osborne should understand the whole matter; but he was calmer now than he had been then, and almost wished that the command given by him had not been so definite and imperious. He remained with his arm on the mantelpiece, thinking of it, for some ten minutes, and then went up into the drawing-room. “Emily,” he said, walking up to the table at which she was sitting, “you had better read that letter.”
 “I would so much rather not,” she replied haughtily.
 “Then Nora can read it. It concerns you both equally.”
@@ -117,7 +108,6 @@ Nora, with hesitating hand, took the letter and read it. “They are not to come
 “No, Louis, I shall not do that. You must not blow hot and cold too. Till the other day I should have thought that Colonel Osborne’s letters were as innocent as an old newspaper.
 
 ===Chinese===
-
 这封信本身挑不出毛病——除了那声“亲爱的艾米丽”——奥斯本上校信里的话，没有一句不是理当告诉收信人的。特雷维廉现在得上楼去，把信的内容告诉妻子。可他觉得自己惹来了一场可怕的麻烦。他必须告诉妻子信里写了什么，可这一告诉，等于把伤口重新撕痛一遍。再说，人家扬言星期日一早要来，这又怎么对付？特雷维廉心里雪亮：那个钟点若回说太太不见客，奥斯本上校就什么都明白了。他动怒的时候，无疑正是要让上校什么都明白；可如今他比那时冷静了，几乎后悔自己下的命令不该那样斩钉截铁、盛气凌人。他胳膊肘支在壁炉架上，把这事想了约莫十分钟，随后上楼进了客厅。“艾米丽，”他走到她坐着的桌前说，“这封信你最好读一读。”
 “我宁可不看。”她傲然答道。
 “那就叫诺拉读。这事你们俩同样相干。”
@@ -134,7 +124,6 @@ Nora, with hesitating hand, took the letter and read it. “They are not to come
 “不，路易斯，我不读。你不能一会儿吹热一会儿吹冷。前几天我还以为奥斯本上校的信同一张旧报纸一样干净呢。
 
 ===Original===
-
 As you have supposed them to be poisoned I will have nothing to do with them.”
 This speech made him very angry. It seemed that his wife, who had yielded to him, was determined to take out the value of her submission in the most disagreeable words which she could utter. Nora now closed the letter and handed it back to her brother-in-law. He laid it down on the table beside him, and sat for a while with his eyes fixed upon his book. At last he spoke again. “Colonel Osborne says that he will call tomorrow at luncheon time. You can admit him, if you please, and thank him for the trouble he has taken in this matter.”
 “I shall not remain in the room if he be admitted,” said Mrs. Trevelyan.
@@ -149,7 +138,6 @@ There was silence again for some minutes, and the cloud upon Trevelyan’s brow 
 “Because Louis has made me promise that I will never willingly be in his company again,” said Mrs. Trevelyan. “I would have given the world to avoid a promise so disgraceful to me; but it was exacted, and it shall be kept.”
 
 ===Chinese===
-
 你既然疑心信里有毒，我就一概不沾。”
 这话让他火冒三丈。妻子明明让了步，却偏要说尽最不受用的话，把屈服的本钱一文一文地收回去。诺拉这时把信折好，递还给她姐夫。他把信搁在手边的桌上，两眼盯着书坐了一阵。终于他又开口了。“奥斯本上校说他明天午饭时来。你愿意，就放他进来，谢谢他为这件事费的心。”
 “要是放他进来，我就不待在屋里。”特雷维廉太太说。
@@ -164,7 +152,6 @@ There was silence again for some minutes, and the cloud upon Trevelyan’s brow 
 “因为路易斯逼我答应了，再不有意同他相聚。”特雷维廉太太说，“要避开这样一份保证——丢我脸的保证——我拿全世界换也肯；可它既是被逼出来的，就一定做数。”
 
 ===Original===
-
 Having so spoken, she swept out of the room, and went upstairs to the nursery. Trevelyan sat for an hour with his book before him, reading or pretending to read, but his wife did not come downstairs. Then Nora went up to her, and he descended to his solitude below. So far he had hardly gained much by the enforced obedience of his wife.
 On the next morning the three went to church together, and as they were walking home Trevelyan’s heart was filled with returning gentleness towards his wife. He could not bear to be at wrath with her after the church service which they had just heard together. But he was softer-hearted than was she, and knowing this, was almost afraid to say anything that would again bring forth from her expressions of scorn. As soon as they were alone within the house he took her by the hand and led her apart. “Let all this be,” said he, “as though it had never been.”
 “That will hardly be possible, Louis,” she answered. “I cannot forget that I have been﻿—cautioned.”
@@ -174,7 +161,6 @@ It was almost on his tongue to beg her pardon, to acknowledge that he had made a
 “You must judge of that,” said Emily. “Perhaps, upon the whole, it will be best. I can only say that I will not be present. I will lunch upstairs with baby, and you can make what excuse for me you please.” This was all very bad, but it was in this way that things were allowed to arrange themselves. Richard was told that Colonel Osborne was coming to lunch, and when he came something was muttered to him about Mrs. Trevelyan being not quite well.
 
 ===Chinese===
-
 说完，她一甩身出了客厅，上楼到育儿室去了。特雷维廉把书摊在面前坐了一个钟头，读着，或者装作读着，妻子没有下楼。随后诺拉上楼去陪姐姐，他下了楼，独自待在楼下。妻子被逼出来的服从，到这一步几乎没给他换来什么好处。
 第二天上午，三个人一同去了教堂；回家的路上，特雷维廉心里重新涌起对妻子的柔情。刚一起听完礼拜，他实在不忍再同她怄气。可他心肠比她软，又深知这一点，几乎不敢开口，生怕再招来她一顿讥诮。一进家门只剩他们俩时，他拉起她的手，把她领到一旁。“这些事，”他说，“就当从来没有过吧。”
 “那恐怕办不到，路易斯。”她答道，“我忘不了我被人——告诫过。”
@@ -184,21 +170,18 @@ It was almost on his tongue to beg her pardon, to acknowledge that he had made a
 “这个你自己判断。”艾米丽说，“也许，从全局看，这样最好。我只能说，我不到场。我上楼同孩子吃，随你替我编个什么借口。”这一切都糟透了，可事情就这么听其自然地安排了下去。理查德得到通知，奥斯本上校要来吃午饭；上校来时，有人含含糊糊对他说了句特雷维廉太太身子不大舒服。
 
 ===Original===
-
 It was Nora who told the innocent fib, and though she did not tell it well, she did her very best. She felt that her brother-in-law was very wretched, and she was most anxious to relieve him. Colonel Osborne did not stay long, and then Nora went upstairs to her sister.
 Louis Trevelyan felt that he had disgraced himself. He had meant to have been strong, and he had, as he knew, been very weak. He had meant to have acted in a high-minded, honest, manly manner; but circumstances had been so untoward with him, that on looking at his own conduct, it seemed to him to have been mean, and almost false and cowardly. As the order for the exclusion of this hated man from his house had been given, he should at any rate have stuck to the order. At the moment of his vacillation he had simply intended to make things easy for his wife; but she had taken advantage of his vacillation, and had now clearly conquered him. Perhaps he respected her more than he had done when he was resolving, three or four days since, that he would be the master in his own house; but it may be feared that the tenderness of his love for her had been impaired.
 Late in the afternoon his wife and sister-in-law came down dressed for walking, and, finding Trevelyan in the library, they asked him to join them﻿—it was a custom with them to walk in the park on a Sunday afternoon﻿—and he at once assented, and went out with them. Emily, who had had her triumph, was very gracious. There should not be a word more said by her about Colonel Osborne. She would avoid that gentleman, never receiving him in Curzon Street, and having as little to say to him as possible elsewhere; but she would not throw his name in her husband’s teeth, or make any reference to the injury which had so manifestly been done to her. Unless Louis should be indiscreet, it should be as though it had been forgotten. As they walked by Chesterfield House and Stanhope Street into the park, she began to discuss the sermon they had heard that morning, and when she found that that subject was not alluring, she spoke of a dinner to which they were to go at Mrs. Fairfax’s house. Louis Trevelyan was quite aware that he was being treated as a naughty boy, who was to be forgiven.
 They went across Hyde Park into Kensington Gardens, and still the same thing was going on. Nora found it to be almost impossible to say a word.
 
 ===Chinese===
-
 撒这个无辜小谎的是诺拉；她撒得虽不高明，却是尽力了。她觉出姐夫苦不堪言，一心想替他解围。奥斯本上校没坐多久就走了，随后诺拉上楼去姐姐那里。
 路易斯·特雷维廉觉得自己丢尽了自己。他本想强硬来着，而正如他自己知道的，结果软弱得很。他本想行为高尚、磊落、有丈夫气；无奈事事同他作对，回头看看自己的行止，竟显得卑琐，几乎是虚伪加怯懦。既然已经下了逐客令，不许那个可恨的人进门，那他至少该把命令撑到底啊。动摇的那一刻，他无非想让妻子好下台；可她利用了他的动摇，如今分明是把他制伏了。比起三四天前打定主意要做自宅之主那会儿，他对她或许更敬重了几分；只怕他对她的柔情，已经淡了一层。
 傍晚时分，妻子和小姨子换好出门衣裳下来，见特雷维廉在书房里，便邀他同行——星期天傍晚去公园散步是他们的老习惯——他一口应承，一同出了门。得胜的艾米丽彬彬有礼。奥斯本上校，她再不提一个字。她会避开那位先生：在柯曾街永不接待他，在别处也尽量少同他搭话；可她不会拿那个名字戳丈夫的肺管子，也不提那桩明摆着加在她身上的伤害。只要路易斯不再失检，一切就当忘掉了。他们一路经切斯特菲尔德府和斯坦厄普街走进公园，她先谈起早上听的布道；见这题目引不起兴致，又说起要去费尔法克斯太太家赴宴的事。路易斯·特雷维廉心里明镜似的：自己正被当作一个顽童对待——一个该得饶恕的顽童。
 他们穿过海德公园进了肯辛顿花园，情形还是那样。诺拉发现几乎插不上一句话。
 
 ===Original===
-
 Trevelyan answered his wife’s questions, but was otherwise silent. Emily worked very hard at her mission of forgiveness, and hardly ceased in her efforts at conciliatory conversation. Women can work so much harder in this way than men find it possible to do! She never flagged, but continued to be fluent, conciliatory, and intolerably wearisome. On a sudden they came across two men together, who, as they all knew, were barely acquainted with each other. These were Colonel Osborne and Hugh Stanbury.
 “I am glad to find you are able to be out,” said the Colonel.
 “Thanks; yes. I think my seclusion just now was almost as much due to baby as to anything else. Mr. Stanbury, how is it we never see you now?”
@@ -212,7 +195,6 @@ Trevelyan answered his wife’s questions, but was otherwise silent. Emily worke
 Colonel Osborne was now between Mr. and Mrs. Trevelyan. She would have avoided the position had it been possible for her to do so. While they were falling into their present places, she had made a little mute appeal to her husband to take her away from the spot, to give her his arm and return with her, to save her in some way from remaining in company with the man to whose company for her he had objected; but he took no such step.
 
 ===Chinese===
-
 特雷维廉有问必答，此外一言不发。艾米丽在她的宽恕大业上苦下功夫，安抚人的话说个不停。女人在这种事上下的苦功，男人怎么也赶不上！她毫不松劲，滔滔不绝、处处圆转，也烦得人受不了。忽然，他们迎面碰上两个男人走在一起——而谁都知道，这两个人几乎不相识。那是奥斯本上校和休·斯坦伯里。
 “高兴看到你们能出来走走。”上校说。
 “谢谢；是啊。我想我这阵子闭门不出，一半也是为了孩子的缘故。斯坦伯里先生，怎么如今总见不着您了？”
@@ -226,7 +208,6 @@ Colonel Osborne was now between Mr. and Mrs. Trevelyan. She would have avoided
 奥斯本上校这时插在特雷维廉先生和太太中间。这位置若能避开，她原本要避开的。大家各就各位的那一刻，她无声地朝丈夫递了个眼色，求他把她带开，挽起她的胳膊往回走，总之救她一把，别让她留在那个人做伴——丈夫嫌弃她同他做伴的那个人；可他没有动。
 
 ===Original===
-
 It had seemed to him that he could take no such step without showing his hostility to Colonel Osborne.
 They walked on along the broad path together, and the Colonel was between them.
 “I hope you think it satisfactory﻿—about Sir Rowley,” he said.
@@ -243,7 +224,6 @@ The thing was done in such a manner that it was impossible that Colonel Osborne 
 “And it was requisite that he should be told,” said his wife. Then they walked home without interchanging another word. When they reached their house, Emily at once went up to her own room, and Trevelyan to his.
 
 ===Chinese===
-
 在他看来，一那样做，就是公开对奥斯本上校摆敌意。
 三个人沿着宽宽的甬道往前走，上校夹在夫妻当中。
 “关于罗利爵士的事，我想你觉得还算满意吧。”他说。
@@ -257,10 +237,9 @@ The thing was done in such a manner that it was impossible that Colonel Osborne 
 “你犯不着这样，艾米丽。”他说。
 “是你的疑心，”她说，“害得我没法行为得体。”
 “这下你什么都告诉他了。”特雷维廉说。
-“他本来就该如何道。”他妻子说。随后他们一路走回家，再没交换一句话。到了家门口，艾米丽径直上楼回自己房里，特雷维廉也回了自己房里。
+“他本来就该知道。”他妻子说。随后他们一路走回家，再没交换一句话。到了家门口，艾米丽径直上楼回自己房里，特雷维廉也回了自己房里。
 
 ===Original===
-
 They parted as though they had no common interest which was worthy of a moment’s conversation. And she by her step, and gait, and every movement of her body showed to him that she was not his wife now in any sense that could bring to him a feeling of domestic happiness. Her compliance with his command was of no use to him unless she could be brought to comply in spirit. Unless she would be soft to him he could not be happy. He walked about his room uneasily for half-an-hour, trying to shake off his sorrow, and then he went up to her room. “Emily,” he said, “for God’s sake let all this pass away.”
 “What is to pass away?”
 “This feeling of rancour between you and me. What is the world to us unless we can love one another? At any rate it will be nothing to me.”
@@ -271,7 +250,6 @@ He felt that he had nothing more to say, and then he left her; but he had gained
 Colonel Osborne, when he was left alone, stood for a few moments on the spot, and then with a whistle, a shake of the head, and a little low chuckle of laughter, rejoined the crowd.
 
 ===Chinese===
-
 两人分了手，仿佛彼此之间再没有一件值得谈上一分钟的事。她的一举一动、步态身姿，处处向他表明：无论在哪种能给他带来家庭幸福的意味上，她如今都不再是他的妻子。她人虽从了他的命，对他却毫无用处，除非她的心也能顺从。她不对他软，他就得不到幸福。他在房里不安地踱了半个钟头，想甩掉心头的愁苦，随后上楼到她房里去。“艾米丽，”他说，“看在上帝份上，让这一切都过去吧。”
 “什么过去？”
 “你我之间这份怨毒。咱们若不能彼此相爱，世界于咱们还有什么意思？至少于我是没有了。”

@@ -1,4 +1,4 @@
-## XII / XII
+## XII
 ===Original===
 Ross dropped from the web-slung chair to the floor and made himself as small as possible under the platform at the front of the cabin. Here, where there was a smaller control board and two seats placed closely together, the odd, unpleasant odor clung and became stronger to Ross’s senses as he waited tensely for the climbers to appear. Though he had searched, there was nothing in sight even faintly resembling a weapon. In a last desperate bid for freedom he crept back to the stairwell.
 
@@ -135,13 +135,13 @@ Ross recognized the leader as Ashe’s double, the man he had followed across ti
 “Ah…” Ross’s captors were staring at the screen and the unearthly man there. Then one flung himself at the control panel and his hands whipped back and forth, restoring to utter silence both screen and room.
 
 ===Chinese===
-“啊……”罗斯的俘虏们正盯着屏幕和那个非同寻常的人。接着其中一个扑向控制台，双手飞快地来回操作，屏幕和房间顿时陷入一片死寂。
+“啊……”抓获罗斯的人正盯着屏幕和那个非同寻常的人。接着其中一个扑向控制台，双手飞快地来回操作，屏幕和房间顿时陷入一片死寂。
 
 ===Original===
 “What are you?” The man who might have been Ashe spoke slowly in the Beaker tongue, drilling Ross with his stare as if by the force of his will alone he could pull the truth out of his prisoner.
 
 ===Chinese===
-“你是什么人？”那个可能是阿什的人用比克尔语（Beaker tongue）慢慢说道，用目光死死盯着罗斯，仿佛仅凭意志力就能从他的俘虏口中逼出真相。
+“你是什么人？”那个酷似阿什的人用比克尔语（Beaker tongue）慢慢说道，用目光死死盯着罗斯，仿佛仅凭意志力就能从他的俘虏口中逼出真相。
 
 ===Original===
 “What do you think I am?” Ross countered. He was wearing the uniform of Baldy, and he had clearly established contact with the time owners of this ship. Let that worry the Red!
@@ -165,7 +165,7 @@ He knew he was right when they covered him with a fur parka at the entrance to t
 So, they were taking him back to their post here. Well, in the post was the time transporter which could return him to his own kind. It would be, it must be possible to get to that! He gave his captors no more trouble but trudged, outwardly dispirited, along the rutted way through the snow up the slope and out of the valley.
 
 ===Chinese===
-那么，他们是要把他带回这里的哨所。好吧，哨所里有时间传送器，能把他送回自己人那里。到达那里是可能的，必须是可能的！他不再给俘虏们添麻烦，表面上垂头丧气地沿着雪地里车辙印出的道路，跋涉上坡，走出了山谷。
+那么，他们是要把他带回这里的哨所。好吧，哨所里有时间传送器，能把他送回自己人那里。到达那里是可能的，必须是可能的！他不再给看守们添麻烦，表面上垂头丧气地沿着雪地里车辙印出的道路，跋涉上坡，走出了山谷。
 
 ===Original===
 He did manage to catch a good look at the globe-ship. More than half of it, he judged, was below the surface of the ground. To be so buried it must either have lain there a long time or, if it were an air vessel, crashed hard enough to dig itself that partial grave. Yet Ross had established contact with another ship like it, and neither of the creatures he had seen were human, at least not human in any way he knew.

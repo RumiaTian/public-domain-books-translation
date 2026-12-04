@@ -16,13 +16,13 @@ Neatly and inconspicuously dressed, in this last quarter of the twentieth centur
 He was aware, though he gave no sign of it, that a guard was watching him. The cop on duty was an old hand﻿—he probably expected some reaction other than passive acceptance from the prisoner. But he was not going to get it. The law had Ross sewed up tight this time. Why didn't they get about the business of shipping him off? Why had he had that afternoon session with the skull thumper? Ross had been on the defensive then, and he had not liked it. He had given to the other's questions all the attention his shrewd mind could muster, but a faint, very faint, apprehension still clung to the memory of that meeting.
 
 ===Chinese===
-他察觉到有个警卫在盯着自己，尽管没有表露出来。当班的警察是个老手——他大概指望囚犯表现得不那么逆来顺受。但这次他要失望了。法律这次把罗斯（Ross）彻底攥死了。他们为什么不赶紧把他弄走？为什么要安排那天下午跟那个"敲脑壳"的会面？罗斯当时一直处于被动，他讨厌那种感觉。他调动起精明的头脑全力应对对方的问题，但那次会面的记忆中依然萦绕着一丝微弱却真实的不安。
+他察觉到有个警卫在盯着自己，尽管没有表露出来。当班的警察是个老手——他大概指望囚犯表现得不那么逆来顺受。但这次他要失望了。法律这次把罗斯（Ross）彻底攥死了。他们为什么不赶紧把他弄走？为什么要安排那天下午跟那个“敲脑壳”的会面？罗斯当时一直处于被动，他讨厌那种感觉。他调动起精明的头脑全力应对对方的问题，但那次会面的记忆中依然萦绕着一丝微弱却真实的不安。
 
 ===Original===
 The door of the detention room opened. Ross did not turn his head, but the guard cleared his throat as if their hour of mutual silence had dried his vocal cords. "On your feet, Murdock! The judge wants to see you."
 
 ===Chinese===
-拘留室的门开了。罗斯没有转头，但警卫清了清嗓子，仿佛一小时的沉默已经让他的嗓子发干。"站起来，默多克！法官要见你。"
+拘留室的门开了。罗斯没有转头，但警卫清了清嗓子，仿佛一小时的沉默已经让他的嗓子发干。“站起来，默多克！法官要见你。”
 
 ===Original===
 Ross rose smoothly, with every muscle under fluid control. It never paid to talk back, to allow any sign of defiance to show. He would go through the motions as if he were a bad little boy who had realized his errors. It was a meek-and-mild act that had paid off more than once in Ross's checkered past. So he faced the man seated behind the desk in the other room with an uncertain, diffident smile, standing with boyish awkwardness, respectfully waiting for the other to speak first.
@@ -34,13 +34,13 @@ Ross rose smoothly, with every muscle under fluid control. It never paid to talk
 Judge Ord Rawle. It was his rotten luck to pull old Eagle Beak on his case. Well, he would simply have to take it when the old boy dished it out. Not that he had to remain stuck with it later﻿ ﻿…
 
 ===Chinese===
-奥德·罗尔法官（Ord Rawle）。摊上这个老"鹰钩鼻"（Eagle Beak），真是他倒了八辈子霉。好吧，这老家伙要怎么判他就怎么接着，反正以后也未必就一直这样了……
+奥德·罗尔法官（Ord Rawle）。摊上这个老“鹰钩鼻”（Eagle Beak），真是他倒了八辈子霉。好吧，这老家伙要怎么判他就怎么接着，反正以后也未必就一直这样了……
 
 ===Original===
 "You have a bad record, young man."
 
 ===Chinese===
-"你的前科很不光彩，年轻人。"
+“你的前科很不光彩，年轻人。”
 
 ===Original===
 Ross allowed his smile to fade; his shoulders slumped. But under concealing lids his eyes showed an instant of cold defiance.
@@ -52,25 +52,25 @@ Ross allowed his smile to fade; his shoulders slumped. But under concealing lids
 "Yes, sir," he agreed in a voice carefully cultivated to shake convincingly about the edges. Then suddenly all Ross's pleasure in the skill of his act was wiped away. Judge Rawle was not alone; that blasted skull thumper was sitting there, watching the prisoner with the same keenness he had shown the other day.
 
 ===Chinese===
-"是的，先生。"他答道，声音经过精心拿捏，带着一丝令人信服的颤抖。突然间，罗斯对自己演技的得意被一扫而空——罗尔法官并非独自一人；那个该死的"敲脑壳"就坐在那里，用和那天一样的锐利目光注视着囚犯。
+“是的，先生。”他答道，声音经过精心拿捏，带着一丝令人信服的颤抖。突然间，罗斯对自己演技的得意被一扫而空——罗尔法官并非独自一人；那个该死的“敲脑壳”就坐在那里，用和那天一样的锐利目光注视着囚犯。
 
 ===Original===
 "A very bad record for the few years you have had to make it." Eagle Beak was staring at him, too, but without the same look of penetration, luckily for Ross. "By rights, you should be turned over to the new Rehabilitation Service﻿ ﻿…"
 
 ===Chinese===
-"在你短短几年里搞出这么烂的前科，可真不容易。"老鹰钩鼻也在盯着他，但没有那种穿透性的目光——罗斯暗暗庆幸。"按理说，你该被移交给新的改造局（Rehabilitation Service）……"
+“在你短短几年里搞出这么烂的前科，可真不容易。”老鹰钩鼻也在盯着他，但没有那种穿透性的目光——罗斯暗暗庆幸。“按理说，你该被移交给新的改造局（Rehabilitation Service）……”
 
 ===Original===
 Ross froze inside. That was the "treatment," icy rumors of which had spread throughout his particular world. For the second time since he had entered the room his self-confidence was jarred. Then he clung with a degree of hope to the phrasing of that last sentence.
 
 ===Chinese===
-罗斯内心一僵。那就是所谓的"治疗"，冰冷的流言早已在他那个圈子里传开了。自从进屋以来，他的自信心第二次被动摇。但他还是从那最后一句话的措辞中抓住了一线希望。
+罗斯内心一僵。那就是所谓的“治疗”，冰冷的流言早已在他那个圈子里传开了。自从进屋以来，他的自信心第二次被动摇。但他还是从那最后一句话的措辞中抓住了一线希望。
 
 ===Original===
 "Instead, I have been authorized to offer you a choice, Murdock. One which I shall state﻿—and on record﻿—I do not in the least approve."
 
 ===Chinese===
-"不过，我获授权给你一个选择，默多克。在此我要声明——并且记录在案——我本人对此一点都不赞同。"
+“不过，我获授权给你一个选择，默多克。在此我要声明——并且记录在案——我本人对此一点都不赞同。”
 
 ===Original===
 Ross's twinge of fear faded. If the judge didn't like it, there must be something in it to the advantage of Ross Murdock. He'd grab it for sure!
@@ -82,31 +82,31 @@ Ross's twinge of fear faded. If the judge didn't like it, there must be somethin
 "There is a government project in need of volunteers. It seems that you have tested out as possible material for this assignment. If you sign for it, the law will consider the time spent on it as part of your sentence. Thus you may aid the country which you have heretofore disgraced﻿—"
 
 ===Chinese===
-"有一个政府项目正在招募志愿者。看来你的测试结果显示你可能适合这项任务。如果你签字加入，法律将把你在项目中的时间视为刑期的一部分。这样，你就可以为这个你一直令其蒙羞的国家做些贡献——"
+“有一个政府项目正在招募志愿者。看来你的测试结果显示你可能适合这项任务。如果你签字加入，法律将把你在项目中的时间视为刑期的一部分。这样，你就可以为这个你一直令其蒙羞的国家做些贡献——”
 
 ===Original===
 "And if I refuse, I go to this rehabilitation. Is that right, sir?"
 
 ===Chinese===
-"如果我拒绝，就去接受这个改造，对吧，先生？"
+“如果我拒绝，就去接受这个改造，对吧，先生？”
 
 ===Original===
 "I certainly consider you a fit candidate for rehabilitation. Your record﻿—" He shuffled through the papers on his desk.
 
 ===Chinese===
-"我当然认为你是改造局的合适人选。你的前科——"他翻弄着桌上的文件。
+“我当然认为你是改造局的合适人选。你的前科——“他翻弄着桌上的文件。
 
 ===Original===
 "I choose to volunteer for the project, sir."
 
 ===Chinese===
-"我选择为这个项目做志愿者，先生。"
+“我选择为这个项目做志愿者，先生。”
 
 ===Original===
 The judge snorted and pushed all the papers into a folder. He spoke to a man waiting in the shadows. "Here then is your volunteer, Major."
 
 ===Chinese===
-法官哼了一声，把所有文件推进文件夹。他朝阴影中等待的一个人说道："那么，这就是你的志愿者了，少校。"
+法官哼了一声，把所有文件推进文件夹。他朝阴影中等待的一个人说道：“那么，这就是你的志愿者了，少校。”
 
 ===Original===
 Ross bottled in his relief. He was over the first hump. And since his luck had held so far, he might be about to win all the way﻿ ﻿…
@@ -118,13 +118,13 @@ Ross bottled in his relief. He was over the first hump. And since his luck had h
 The man Judge Rawle called "Major" moved into the light. At the first glance Ross, to his hidden annoyance, found himself uneasy. To face up to Eagle Beak was all part of the game. But somehow he sensed one did not play such games with this man.
 
 ===Chinese===
-罗尔法官口中的"少校"走进了光线之中。第一眼看到他，罗斯就暗暗恼火地发现自己有些心虚。对付老鹰钩鼻不过是逢场作戏，但不知为何，他感觉到和这个人没法玩这套把戏。
+罗尔法官口中的“少校”走进了光线之中。第一眼看到他，罗斯就暗暗恼火地发现自己有些心虚。对付老鹰钩鼻不过是逢场作戏，但不知为何，他感觉到和这个人没法玩这套把戏。
 
 ===Original===
 "Thank you, your honor. We will be on our way at once. This weather is not very promising."
 
 ===Chinese===
-"谢谢您，法官阁下。我们这就出发。这天气可不太妙。"
+“谢谢您，法官阁下。我们这就出发。这天气可不太妙。”
 
 ===Original===
 Before he realized what was happening, Ross found himself walking meekly to the door. He considered trying to give the major the slip when they left the building, losing himself in a storm-darkened city. But they did not take the elevator downstairs. Instead, they climbed two or three flights up the emergency stairs. And to his humiliation Ross found himself panting and slowing, while the other man, who must have been a good dozen years his senior, showed no signs of discomfort.
@@ -142,7 +142,7 @@ They came out into the snow on the roof, and the major flashed a torch skyward, 
 "On your way, Murdock!" The voice was impersonal enough, but that very impersonality got under one's skin.
 
 ===Chinese===
-"上飞机，默多克！"那声音冷漠得没有一丝人情味，而恰恰是这种冷漠最让人心里发毛。
+“上飞机，默多克！”那声音冷漠得没有一丝人情味，而恰恰是这种冷漠最让人心里发毛。
 
 ===Original===
 Bundled into the machine between the silent major and an equally quiet pilot in uniform, Ross was lifted over the city, whose ways he knew as well as he knew the lines on his own palm, into the unknown he was already beginning to regard dubiously. The lighted streets and buildings, their outlines softened by the soft wet snow, fell out of sight. Now they could mark the outer highways. Ross refused to ask any questions. He could take this silent treatment; he *had* taken a lot of tougher things in the past.
@@ -160,7 +160,7 @@ The patches of light disappeared, and the country opened out. The plane banked. 
 "Come on!"
 
 ===Chinese===
-"快下来！"
+“快下来！”
 
 ===Original===
 For the second time Ross obeyed. He stood shivering, engulfed in a miniature blizzard. His clothing, protection enough in the city, did little good against the push of the wind. A hand gripped his upper arm, and he was drawn forward to a low building. A door banged and Ross and his companion came into a region of light and very welcome heat.
@@ -172,7 +172,7 @@ For the second time Ross obeyed. He stood shivering, engulfed in a miniature bli
 "Sit down﻿—over there!"
 
 ===Chinese===
-"坐下——坐那边！"
+“坐下——坐那边！”
 
 ===Original===
 Too bewildered to resent orders, Ross sat. There were other men in the room. One, wearing a queer suit of padded clothing, a bulbous headgear hooked over his arm, was reading a paper. The major crossed to speak to him and after they conferred for a moment, the major beckoned Ross with a crooked finger. Ross trailed the officer into an inner room lined with lockers.
@@ -184,13 +184,13 @@ Too bewildered to resent orders, Ross sat. There were other men in the room. One
 From one of the lockers the major pulled a suit like the pilot's, and began to measure it against Ross. "All right," he snapped. "Climb into this! We haven't all night."
 
 ===Chinese===
-少校从其中一个柜子里取出一套和飞行员一样的连体服，在罗斯身上比量了一下。"好了，"他厉声说，"穿上这个！我们可没一整夜的时间。"
+少校从其中一个柜子里取出一套和飞行员一样的连体服，在罗斯身上比量了一下。“好了，“他厉声说，“穿上这个！我们可没一整夜的时间。”
 
 ===Original===
 Ross climbed into the suit. As soon as he fastened the last zipper his companion jammed one of the domed helmets on his head. The pilot looked in the door. "We'd better scramble, Kelgarries, or we may be grounded for the duration!"
 
 ===Chinese===
-罗斯穿上连体服。他刚拉上最后一条拉链，同伴就把一顶圆顶头盔扣在了他头上。飞行员探进门来："我们最好赶紧起飞，凯尔加里斯（Kelgarries），否则这场雪可能要让我们趴窝好一阵子！"
+罗斯穿上连体服。他刚拉上最后一条拉链，同伴就把一顶圆顶头盔扣在了他头上。飞行员探进门来：“我们最好赶紧起飞，凯尔加里斯（Kelgarries），否则这场雪可能要让我们趴窝好一阵子！”
 
 ===Original===
 They hurried back to the flying field. If the helicopter had been a surprising mode of travel, this new machine was something straight out of the future﻿—a needle-slim ship poised on fins, its sharp nose lifting vertically into the heavens. There was a scaffolding along one side, which the pilot scaled to enter the ship.
@@ -202,19 +202,19 @@ They hurried back to the flying field. If the helicopter had been a surprising m
 Unwillingly, Ross climbed the same ladder and found that he must wedge himself in on his back, his knees hunched up almost under his chin. To make it worse, cramped as those quarters were, he had to share them with the major. A transparent hood snapped down and was secured, sealing them in.
 
 ===Chinese===
-罗斯不情愿地爬上同一个梯子，发现自己必须仰面躺进去，膝盖几乎顶着下巴蜷缩着。更糟的是，这狭小的空间里他还得和少校挤在一起。一个透明的座舱盖"啪"地合上锁死，把他们密封在了里面。
+罗斯不情愿地爬上同一个梯子，发现自己必须仰面躺进去，膝盖几乎顶着下巴蜷缩着。更糟的是，这狭小的空间里他还得和少校挤在一起。一个透明的座舱盖“啪”地合上锁死，把他们密封在了里面。
 
 ===Original===
 During his short lifetime Ross had often been afraid, bitterly afraid. He had fought to toughen his mind and body against such fears. But what he experienced now was no ordinary fear; it was panic so strong that it made him feel sick. To be shut in this small place with the knowledge that he had no control over his immediate future brought him face to face with every terror he had ever known, all of them combined into one horrible whole.
 
 ===Chinese===
-在短暂的十七年人生中，罗斯常常感到害怕，而且是那种刻骨铭心的恐惧。他曾竭力锤炼自己的身心以抵御这种恐惧。但此刻他所经历的并非普通的害怕；这是一种强烈的恐慌，强烈到让他感到恶心。被困在这个狭小的空间里，明知自己对即将到来的命运毫无掌控力，这让他直面了此生所知的每一种恐惧，它们全部汇合成一个可怕的综合体。
+在他短暂的一生中，罗斯常常感到害怕，而且是那种刻骨铭心的恐惧。他曾竭力锤炼自己的身心以抵御这种恐惧。但此刻他所经历的并非普通的害怕；这是一种强烈的恐慌，强烈到让他感到恶心。被困在这个狭小的空间里，明知自己对即将到来的命运毫无掌控力，这让他直面了此生所知的每一种恐惧，它们全部汇合成一个可怕的综合体。
 
 ===Original===
 How long does a nightmare last? A moment? An hour? Ross could not time his. But at last the weight of a giant hand clamped down on his chest, and he fought for breath until the world exploded about him.
 
 ===Chinese===
-噩梦会持续多久？一刻钟？一个小时？罗斯无法衡量自己的噩梦。但最终，一只巨手的重量压在了他的胸膛上，他拼命挣扎着呼吸，直到整个世界在他周围炸裂开来。
+噩梦会持续多久？一瞬间？一个小时？罗斯无法衡量自己的噩梦。但最终，一只巨手的重量压在了他的胸膛上，他拼命挣扎着呼吸，直到整个世界在他周围炸裂开来。
 
 ===Original===
 He came back to consciousness slowly. For a second he thought he was blind. Then he began to sort out one shade of grayish light from another. Finally, Ross became aware that he no longer rested on his back, but was slumped in a seat. The world about him was wrung with a vibration that beat in turn through his body.
@@ -262,7 +262,7 @@ Now he tried to fit together the scattered facts he knew about his present situa
 At the rate they were shooting along they ought to be out of the country in a couple of hours. Didn't the Government have bases half over the world to keep the "cold peace"? Well, there was nothing for it. To be planted abroad someplace might interfere with plans for escape, but he'd handle that detail when he was forced to face it.
 
 ===Chinese===
-按照他们目前的速度，一两个小时内应该就能飞出国境。政府不是在世界各地都设有基地来维持所谓"冷和平"（cold peace）吗？好吧，没办法了。被安置在海外某个地方也许会妨碍他逃跑的计划，但真到了那一步再想办法吧。
+按照他们目前的速度，一两个小时内应该就能飞出国境。政府不是在世界各地都设有基地来维持所谓“冷和平”（cold peace）吗？好吧，没办法了。被安置在海外某个地方也许会妨碍他逃跑的计划，但真到了那一步再想办法吧。
 
 ===Original===
 Then suddenly Ross was on his back once more, the giant hand digging into his chest and middle. This time there were no lights on the ground to guide them in. Ross had no intimation that they had reached their destination until they set down with a jar which snapped his teeth together.
@@ -286,31 +286,31 @@ Below there were no lights, only an expanse of open snow. Men were moving across
 In the meantime he must learn where "here" was. If he had a chance to run, he wanted to know the surrounding territory. But that hand was on his arm, drawing him along toward a door that stood half-open. As far as Ross could see, it led to the interior of a hillock of snow. Either the storm or men had done a very good cover-up job, and somehow Ross knew the camouflage was intentional.
 
 ===Chinese===
-与此同时，他必须搞清楚"这里"是哪里。如果有机会逃跑，他得先熟悉周边的地形。但那只手已经抓住他的胳膊，拽着他朝一扇半掩的门走去。在罗斯看来，那扇门通向一个雪丘的内部。无论是暴风雪还是人工，这伪装做得相当到位，而罗斯不知为何就是知道这伪装是刻意为之。
+与此同时，他必须搞清楚“这里”是哪里。如果有机会逃跑，他得先熟悉周边的地形。但那只手已经抓住他的胳膊，拽着他朝一扇半掩的门走去。在罗斯看来，那扇门通向一个雪丘的内部。无论是暴风雪还是人工，这伪装做得相当到位，而罗斯不知为何就是知道这伪装是刻意为之。
 
 ===Original===
 That was Ross's introduction to the base, and after his arrival his view of the installation was extremely limited. One day was spent in undergoing the most searching physical he had ever experienced. And after the doctors had poked and pried he was faced by a series of other tests no one bothered to explain. Thereafter he was introduced to solitary, that is, confined to his own company in a cell-like room with a bunk that was more comfortable than it looked and an announcer in a corner of the ceiling. So far he had been told exactly nothing. And so far he had asked no questions, stubbornly keeping up his end of what he believed to be a tug of wills. At the moment, safely alone and lying flat on his bunk he eyed the announcer, a very dangerous young man and one who refused to yield an inch.
 
 ===Chinese===
-这就是罗斯与基地的初次见面。抵达之后，他对这个设施的了解极为有限。第一天就用来经历他有生以来最彻底的一次体检。医生们一番敲敲打打之后，他又面对了一系列没人费心解释的测试。此后他被"独处"——也就是说，被关进一间牢房般的房间里，独自与自己为伴。床铺比看上去舒服得多，天花板角落里安着一个广播器。到目前为止，没有一个人告诉过他任何事情。到目前为止，他也没有开口问过任何问题，固执地坚守着他自认为是一场意志较量的底线。此刻，他独自一人安全地躺在铺位上，盯着那个广播器，这是一个极其危险的年轻人，一个拒绝屈服让步的年轻人。
+这就是罗斯与基地的初次见面。抵达之后，他对这个设施的了解极为有限。第一天就用来经历他有生以来最彻底的一次体检。医生们一番敲敲打打之后，他又面对了一系列没人费心解释的测试。此后他被“独处”——也就是说，被关进一间牢房般的房间里，独自与自己为伴。床铺比看上去舒服得多，天花板角落里安着一个广播器。到目前为止，没有一个人告诉过他任何事情。到目前为止，他也没有开口问过任何问题，固执地坚守着他自认为是一场意志较量的底线。此刻，他独自一人安全地躺在铺位上，盯着那个广播器，这是一个极其危险的年轻人，一个拒绝屈服让步的年轻人。
 
 ===Original===
 "Now hear this﻿ ﻿…" The voice transmitted through that grill was metallic, but its rasp held overtones of Kelgarries' voice. Ross's lips tightened. He had explored every inch of the walls and knew that there was no trace of the door which had admitted him. With only his bare hands to work with he could not break out, and his only clothes were the shirt, sturdy slacks, and a pair of soft-soled moccasins that they had given him.
 
 ===Chinese===
-"现在请注意……"从那金属网栅里传出的声音带着机械的冷硬，但那沙哑的底色里有凯尔加里斯的声音。罗斯的嘴唇紧抿起来。他已经一寸一寸地摸索过所有的墙壁，知道当初带他进来的那扇门已经消失得无影无踪。赤手空拳他不可能逃出去，而他身上的全部家当就是那件衬衫、一条结实的裤子和他们给他的一双软底鹿皮鞋。
+“现在请注意……”从那金属网栅里传出的声音带着机械的冷硬，但那沙哑的底色里有凯尔加里斯的声音。罗斯的嘴唇紧抿起来。他已经一寸一寸地摸索过所有的墙壁，知道当初带他进来的那扇门已经消失得无影无踪。赤手空拳他不可能逃出去，而他身上的全部家当就是那件衬衫、一条结实的裤子和他们给他的一双软底鹿皮鞋。
 
 ===Original===
 "… to identify﻿ ﻿…" droned the voice. Ross realized that he must have missed something, not that it mattered. He was almost determined not to play along any more.
 
 ===Chinese===
-"……识别身份……"那个声音继续嗡嗡地响着。罗斯意识到自己刚才走神漏掉了一些内容，不过那无关紧要。他几乎已经下定决心不再配合了。
+“……识别身份……”那个声音继续嗡嗡地响着。罗斯意识到自己刚才走神漏掉了一些内容，不过那无关紧要。他几乎已经下定决心不再配合了。
 
 ===Original===
 There was a click, signifying that Kelgarries was through braying. But the customary silence did not close in again. Instead, Ross heard a clear, sweet trilling which he vaguely associated with a bird. His acquaintance with all feathered life was limited to city sparrows and plump park pigeons, neither of which raised their voices in song, but surely those sounds were bird notes. Ross glanced from the mike in the ceiling to the opposite wall and what he saw there made him sit up, with the instant response of an alerted fighter.
 
 ===Chinese===
-"咔哒"一声，凯尔加里斯的训话结束了。但惯常的沉默没有再次降临。取而代之的，罗斯听到一串清脆悦耳的啁啾声，他模模糊糊地联想到某种鸟。他对所有禽类的认知仅限于城市里的麻雀和公园里圆滚滚的鸽子，这两种都不会放声歌唱，但那声音确确实实是鸟鸣。罗斯的目光从天花板上的麦克风扫向对面的墙壁——他看到的景象让他猛地坐起来，如同一个进入战斗状态的战士。
+“咔哒”一声，凯尔加里斯的训话结束了。但惯常的沉默没有再次降临。取而代之的，罗斯听到一串清脆悦耳的啁啾声，他模模糊糊地联想到某种鸟。他对所有禽类的认知仅限于城市里的麻雀和公园里圆滚滚的鸽子，这两种都不会放声歌唱，但那声音确确实实是鸟鸣。罗斯的目光从天花板上的麦克风扫向对面的墙壁——他看到的景象让他猛地坐起来，如同一个进入战斗状态的战士。
 
 ===Original===
 For the wall was no longer there! Instead, there was a sharp slope of ground cutting down from peaks where the dark green of fir trees ran close to the snow line. Patches of snow clung to the earth in sheltered places, and the scent of those pines was in Ross's nostrils, real as the wind touching him with its chill.
@@ -322,7 +322,7 @@ For the wall was no longer there! Instead, there was a sharp slope of ground cut
 He shivered as a howl sounded loudly and echoed, bearing the age-old warning of a wolf pack, hungry and a-hunt. Ross had never heard that sound before, but his human heritage subconsciously recognized it for what it was﻿—death on four feet. Similarly, he was able to identify the gray shadows slinking about the nearest trees, and his hands balled into fists as he looked wildly around him for some weapon.
 
 ===Chinese===
-一声嚎叫响亮地传来，回荡着，携带着狼群古老而古老的警告——饥饿、猎杀。罗斯以前从未听过这种声音，但他的人类本能潜意识地认出了它是什么——四条腿的死亡。同样地，他辨认出了那些在最近的树木间潜行的灰色影子，双手不由得攥紧了拳头，疯狂地在四周搜寻着可以当武器的东西。
+一声嚎叫响亮地传来，回荡着，携带着狼群亘古的警告——饥饿、猎杀。罗斯以前从未听过这种声音，但他的人类本能潜意识地认出了它是什么——四条腿的死亡。同样地，他辨认出了那些在最近的树木间潜行的灰色影子，双手不由得攥紧了拳头，疯狂地在四周搜寻着可以当武器的东西。
 
 ===Original===
 The bunk was under him and three of the four walls of the room enclosed him like a cave. But one of those gray skulkers had raised its head and was looking directly at him, its reddish eyes alight. Ross ripped the top blanket off the bunk with a half-formed idea of snapping it at the animal when it sprang.
@@ -358,7 +358,7 @@ Puzzled, he thought a moment and then, finding an explanation that satisfied him
 The wolf was dead. Its pack mates had fled into the brush, but since the picture remained, Ross decided that the show was not yet over. He could still hear a click of sound, and he waited for the next bit of action. But the reason for his viewing it still eluded him.
 
 ===Chinese===
-狼死了。它的同伴逃进了灌木丛，但由于画面还在继续，罗斯断定这场"演出"尚未结束。他还能听到一声轻微的"咔哒"声，他等待着下一幕。但他仍然不明白自己为什么要看这些。
+狼死了。它的同伴逃进了灌木丛，但由于画面还在继续，罗斯断定这场“演出”尚未结束。他还能听到一声轻微的“咔哒”声，他等待着下一幕。但他仍然不明白自己为什么要看这些。
 
 ===Original===
 A man came into view, crossing before Ross. He stooped to examine the dead wolf, catching it by the tail and hoisting its hindquarters off the ground. Comparing the beast's size with the hunter's, Ross saw that he had not been wrong in his estimation of the animal's unusually large dimensions. The man shouted over his shoulder, his words distinct enough, but unintelligible to Ross.
@@ -384,7 +384,7 @@ Soon another man, dressed much like the first, but with a rust-brown cloak, came
 ===Chinese===
 不久，另一个穿着类似但披着锈棕色斗篷的男人走过来，身后拽着两头极不情愿的驴子，那两头畜生一看到死狼就惊恐地翻着白眼。两头驴的背上都用拧成绳的生皮捆扎着驮包。接着又来了一个男人，同样牵着两头驴。最后，一个穿着兽皮、脸颊和下巴上长着浓密胡须的男人出现了。他没有戴帽子，一头蓬乱的亚麻色头发在跪到死兽旁边时闪着灰白的光。他手里拿着一把刀刃灰暗的刀，开始以相当娴熟的技艺给狼剥皮。又有三对驮着沉重货物的驴子从现场走过，他才完成手头的活。最后，他把血淋淋的狼皮卷成一个捆包，踢了一脚被剥光皮的狼尸，然后轻快地跑着追上了正在远去的驮队。
 
-## II / II
+## II
 
 ===Original===
 Ross, absorbed in the scene before him, was not prepared for the sudden and complete darkness which blotted out not only the action but the light in his own room as well.
@@ -392,9 +392,9 @@ Ross, absorbed in the scene before him, was not prepared for the sudden and comp
 "What—?" His startled voice rang loudly in his ears, too loudly, for all sound had been wiped out with the light. The faint swish of the ventilating system, of which he had not been actively aware until it had disappeared, was also missing. A trace of the same panic he had known in the cockpit of the atomjet tingled along his nerves. But this time he could meet the unknown with action.
 
 ===Chinese===
-罗斯（Ross）正沉浸在眼前的景象中，毫无防备，突如其来的彻底黑暗不仅抹去了窗外的行动，也吞没了他自己房间的灯光。
+罗斯（Ross）正沉浸在眼前的景象中，毫无防备，突如其来的彻底黑暗不仅抹去了墙上的景象，也吞没了他自己房间的灯光。
 
-"什么——？"他惊愕的声音在耳中轰鸣，太大了，因为所有的声响都随光明一同消失。通风系统微弱的呼呼声——直到它消失，他才察觉到它一直存在——也听不见了。一丝曾在原子喷气机（atomjet）驾驶舱中体验过的恐慌，沿着他的神经蔓延。但这一次，他能用行动面对未知。
+“什么——？”他惊愕的声音在耳中轰鸣，太大了，因为所有的声响都随光明一同消失。通风系统微弱的呼呼声——直到它消失，他才察觉到它一直存在——也听不见了。一丝曾在原子喷气机（atomjet）驾驶舱中体验过的恐慌，沿着他的神经蔓延。但这一次，他能用行动面对未知。
 
 ===Original===
 Ross slowly moved through the dark, his hands outstretched before him to ward off contact with the wall. He was determined that somehow he would discover the hidden door, escape from this dark cell…
@@ -412,7 +412,7 @@ There! His palm struck flat against a smooth surface. He swept out his hand—an
 Nevertheless, Ross continued to move slowly, for the space beyond that open door was as deep and dark a pit as the room he left. To squeeze along one wall, using an outstretched arm as a guide, was the best procedure, he decided.
 
 ===Chinese===
-"真蠢！"他又一次大声说道。也正因为他感到不安，他反而动了起来。过去几小时积累的所有挫败感，在他心中凝聚成一股强烈的渴望——他想做点什么，任何事，只要是*他*自己想做的，而不是听从别人的命令。
+“真蠢！”他又一次大声说道。也正因为他感到不安，他反而动了起来。过去几小时积累的所有挫败感，在他心中凝聚成一股强烈的渴望——他想做点什么，任何事，只要是*他*自己想做的，而不是听从别人的命令。
 
 尽管如此，罗斯仍然缓慢移动，因为那扇开着的门后的空间，和他离开的房间一样，是个深不见底的黑暗深渊。他决定，最好的办法是贴着一面墙挤过去，用伸直的手臂作为引导。
 
@@ -460,7 +460,7 @@ One of the mittened hands moved slightly, raising the body from the ground so it
 ===Chinese===
 一只戴着手套的手微微动了动，将身体从地面稍微抬起，以便能向前蠕动一两英寸。罗斯还没来得及动，一个人就从走廊远端跑了过来。默多克（Murdock）认出那是凯尔加里斯少校（Major Kelgarries）。当少校跪在地上的那个人身边时，他舔了舔嘴唇。
 
-"哈迪！哈迪！"那声音，每当对罗斯说话时总是带着命令式的干脆，此刻却温暖而富有人情味。"哈迪，伙计！"少校的手放在绷带包裹的躯体上，将它扶起，让头部和肩膀轻轻靠在他的手臂上。"没事了，哈迪。你回来了——安全了。这里是基地，哈迪。"他缓慢地、安抚地说着，带着那种安慰受惊孩子时才有的沉稳。
+“哈迪！哈迪！”那声音，每当对罗斯说话时总是带着命令式的干脆，此刻却温暖而富有人情味。“哈迪，伙计！”少校的手放在绷带包裹的躯体上，将它扶起，让头部和肩膀轻轻靠在他的手臂上。“没事了，哈迪。你回来了——安全了。这里是基地，哈迪。”他缓慢地、安抚地说着，带着那种安慰受惊孩子时才有的沉稳。
 
 ===Original===
 Those mittened paws which had beat feebly into the air fell onto the bandage-wreathed chest. "Back—safe—" The voice from behind the face mask was a rusty croak.
@@ -472,13 +472,13 @@ Those mittened paws which had beat feebly into the air fell onto the bandage-wre
 "Just a power failure, man. Everything's all right now. We'll get you into bed."
 
 ===Chinese===
-那双戴着手套、无力地拍打着空气的爪子，落回了绷带缠绕的胸膛。"回来了——安全了——"面罩后的声音是嘶哑的嘎嘎声。
+那双戴着手套、无力地拍打着空气的爪子，落回了绷带缠绕的胸膛。“回来了——安全了——“面罩后的声音是嘶哑的嘎嘎声。
 
-"回来了，安全了，"少校向他保证。
+“回来了，安全了，“少校向他保证。
 
-"黑暗——到处又是黑暗——"那嘎嘎声抗议道。
+“黑暗——到处又是黑暗——“那嘎嘎声抗议道。
 
-"只是停电而已，伙计。现在一切都好了。我们会扶你上床休息。"
+“只是停电而已，伙计。现在一切都好了。我们会扶你上床休息。”
 
 ===Original===
 The mitten pawed again until it touched Kelgarries' arm; then it flexed a little as if the hand under it was trying to grip.
@@ -494,13 +494,13 @@ The mitten pawed again until it touched Kelgarries' arm; then it flexed a little
 ===Chinese===
 那只手套又摸索着，直到触碰到凯尔加里斯的手臂；然后它微微屈伸了一下，仿佛手套下的手正试图抓住什么。
 
-"安全——？"
+“安全——？”
 
-"你当然安全了！"少校的语气带着坚定的安慰。这时，凯尔加里斯抬头看向罗斯，仿佛他知道对方一直都在那里。
+“你当然安全了！”少校的语气带着坚定的安慰。这时，凯尔加里斯抬头看向罗斯，仿佛他知道对方一直都在那里。
 
-"默多克，去尽头那间屋子。叫法雷尔医生（Dr. Farrell）来！"
+“默多克，去尽头那间屋子。叫法雷尔医生（Dr. Farrell）来！”
 
-"是，长官！"那声"长官"脱口如此自然，罗斯已经走到尽头的房间，才意识到自己用了这个称呼。
+“是，长官！”那声“长官”脱口如此自然，罗斯已经走到尽头的房间，才意识到自己用了这个称呼。
 
 ===Original===
 Nobody explained matters to Ross Murdock. The bandaged Hardy was claimed by the doctor and two attendants and carried away, the major walking beside the stretcher, still holding one of the mittened hands in his. Ross hesitated, sure he was not supposed to follow, but not ready either to explore farther or return to his own room. The sight of Hardy, whoever he might be, had radically changed Ross's conception of the project he had too speedily volunteered to join.
@@ -520,7 +520,7 @@ Having heard no warning sound from behind, Ross whirled, ready to use his fists,
 Expressionless, the dark stranger stood quietly, his arms hanging loosely by his sides, studying Ross, as if the younger man was some problem he had been assigned to solve. When he spoke, his voice was a monotone lacking any modulation of feeling.
 
 ===Chinese===
-"默多克？"
+“默多克？”
 
 身后没有任何预警声，罗斯猛地转身，准备挥动拳头——他唯一的武器。但他面对的不是少校，也不是他认识的那些身居要职的沉默寡言的男人。新来者棕色的皮肤在墙壁中性的色调衬托下显得格外醒目。他的头发和眉毛只深了几个色调；但整体的单调色彩被他那双生动的蓝眼睛打破了。
 
@@ -536,13 +536,13 @@ But the other did not rise to the bait. He shrugged. "For the time being we have
 "Partnered for what?" demanded Ross, controlling his temper.
 
 ===Chinese===
-"我是阿什（Ashe）。"他直截了当地做了自我介绍；他可能就像在说"这是一张桌子，那是一把椅子"一样。
+“我是阿什（Ashe）。”他直截了当地做了自我介绍；他可能就像在说“这是一张桌子，那是一把椅子”一样。
 
-罗斯易怒的脾气被对方的冷漠点燃了。"好吧——所以你是阿什！"他试图让这句话带上挑战的意味。"那又怎样？"
+罗斯易怒的脾气被对方的冷漠点燃了。“好吧——所以你是阿什！”他试图让这句话带上挑战的意味。“那又怎样？”
 
-但对方并没有上钩。他耸了耸肩。"暂时我们被分成了搭档——"
+但对方并没有上钩。他耸了耸肩。“暂时我们被分成了搭档——”
 
-"搭档做什么？"罗斯强压着怒火问道。
+“搭档做什么？”罗斯强压着怒火问道。
 
 ===Original===
 "We work in pairs here. The machine sorts us…" he answered briefly and consulted his wrist watch. "Mess call soon."
@@ -554,13 +554,13 @@ Ashe had already turned away, and Ross could not stand the other's lack of inter
 The other glanced back over his shoulder. "Operation Retrograde."
 
 ===Chinese===
-"我们在这里两人一组工作。机器把我们分组……"他简短地回答，看了看腕表。"开饭快了。"
+“我们在这里两人一组工作。机器把我们分组……”他简短地回答，看了看腕表。“开饭快了。”
 
-阿什已经转身离开，罗斯受不了对方这副漠不关心的样子。默多克拒绝向少校或那一边的任何人提问，但他肯定能从一个同样是"志愿者"的家伙那里套出些信息。
+阿什已经转身离开，罗斯受不了对方这副漠不关心的样子。默多克拒绝向少校或那一边的任何人提问，但他肯定能从一个同样是“志愿者”的家伙那里套出些信息。
 
-"这到底是什么地方？"他问。
+“这到底是什么地方？”他问。
 
-对方回头瞥了一眼。"逆行行动（Operation Retrograde）。"
+对方回头瞥了一眼。“逆行行动（Operation Retrograde）。”
 
 ===Original===
 Ross swallowed his anger. "Okay, but what do they do here? Listen, I just saw a fellow who'd been banged up as if he'd been in a concrete mixer, creeping along this hall. What sort of work do they do here? And what do we have to do?"
@@ -572,13 +572,13 @@ To his amazement Ashe smiled, at least his lips quirked faintly. "Hardy got unde
 "Operation Retrograde."
 
 ===Chinese===
-罗斯咽下了怒火。"好吧，但他们在这里做什么？听着，我刚才看到一个家伙，像是在混凝土搅拌机里滚过一样，爬过这条走廊。他们在这里到底做什么工作？我们又得做什么？"
+罗斯咽下了怒火。“好吧，但他们在这里做什么？听着，我刚才看到一个家伙，像是在混凝土搅拌机里滚过一样，爬过这条走廊。他们在这里到底做什么工作？我们又得做什么？”
 
-令他惊讶的是，阿什笑了，至少他的嘴唇微微上扬了一下。"哈迪让你不安了，嗯？我们确实有一定比例的失败。他们已经把失败率降到人力所及的最低，并且为我们提供了所有能争取到的有利条件——"
+令他惊讶的是，阿什笑了，至少他的嘴唇微微上扬了一下。“哈迪让你不安了，嗯？我们确实有一定比例的失败。他们已经把失败率降到人力所及的最低，并且为我们提供了所有能争取到的有利条件——”
 
-"什么失败？"
+“什么失败？”
 
-"逆行行动。"
+“逆行行动。”
 
 ===Original===
 Somewhere down the hall a buzzer gave a muted whirr.
@@ -590,7 +590,7 @@ But Ross Murdock did exist, and to him that was an important fact. As he trailed
 ===Chinese===
 走廊远处某个地方，蜂鸣器发出了低沉的嗡嗡声。
 
-"开饭了。我很饿，就算你不饿。"阿什走开了，仿佛罗斯·默多克已经不存在了。
+“开饭了。我很饿，就算你不饿。”阿什走开了，仿佛罗斯·默多克已经不存在了。
 
 但罗斯·默多克确实存在，而且对他来说，这是个重要的事实。当他跟在阿什身后时，他下定决心，无论逆行行动也好，不逆行行动也好，他都要继续完整无损地存在下去。而且他要尽快从某人那里撬出几个有价值的答案。
 
@@ -604,7 +604,7 @@ The room was rather sparsely occupied. Five tables were empty, while the men gat
 ===Chinese===
 令他惊讶的是，他发现阿什在一间屋子门口等着他，屋里传来人声和餐盘餐具轻微的碰撞声。
 
-"今晚人不多，"阿什用一种爱来不来的语气说道。"这周很忙。"
+“今晚人不多，“阿什用一种爱来不来的语气说道。”这周很忙。”
 
 房间里人比较少。五张桌子空着，人们聚集在剩下的两张桌子旁。罗斯数了数，有十个人，有的已经在吃，有的端着满满的托盘从配餐口回来。他们都像他一样穿着休闲裤、衬衫和软皮鞋——这身行头似乎是某种非正式制服——其中六个人的外貌平平无奇。另外四个人则差异如此之大，罗斯几乎无法掩饰他的惊讶。
 
@@ -626,11 +626,11 @@ One of the Orientals laid down the spoon with which he had been vigorously stirr
 Ashe shook his head. "Just reassignment. Sandy's holding down Outpost Gog and doing well." He grinned and his face came to life with an expression of impish humor Ross would not have believed possible. "He'll end up with a million or two if he doesn't watch out. He takes to trade as if he were born with a beaker in his fist."
 
 ===Chinese===
-"戈登！"一个编着辫子的巨人从桌边转过半个身子，叫住了端着托盘走过来的阿什。"你什么时候回来的？桑福德（Sanford）呢？"
+“戈登！”一个编着辫子的巨人从桌边转过半个身子，叫住了端着托盘走过来的阿什。“你什么时候回来的？桑福德（Sanford）呢？”
 
-一个东方人放下他刚才一直在用力搅拌咖啡的勺子，关切地问道："又折了一个人？"
+一个东方人放下他刚才一直在用力搅拌咖啡的勺子，关切地问道：“又折了一个人？”
 
-阿什摇摇头。"只是调岗了。桑迪（Sandy）在哥格哨站（Outpost Gog）干得不错。"他咧嘴一笑，脸上浮现出一种顽皮的幽默表情，罗斯原本以为他不可能有这种表情。"如果他不注意，最后能攒个一两百万。他对做生意是把好手，简直像是天生手里就握着钟形杯（beaker）。"
+阿什摇摇头。“只是调岗了。桑迪（Sandy）在哥格哨站（Outpost Gog）干得不错。”他咧嘴一笑，脸上浮现出一种顽皮的幽默表情，罗斯原本以为他不可能有这种表情。“如果他不注意，最后能攒个一两百万。他对做生意是把好手，简直像是天生手里就握着钟形杯（beaker）。”
 
 ===Original===
 The Oriental laughed and then glanced at Ross. "Your new partner, Ashe?"
@@ -640,11 +640,11 @@ Some of the animation disappeared from Ashe's brown face; he was noncommittal ag
 "Ashe!" A man arose at the other table and came to stand beside theirs. Thin, with a dark, narrow face and restless eyes, he was much younger than the others, younger and not so well controlled. He might answer questions if there was something in it for him, Ross decided, and filed the thought away.
 
 ===Chinese===
-那个东方人笑了，然后瞥了罗斯一眼。"你的新搭档，阿什？"
+那个东方人笑了，然后瞥了罗斯一眼。“你的新搭档，阿什？”
 
-阿什棕色的脸上的些许神采消失了；他又变得不置可否。"临时分派。这是默多克。"这介绍平淡得让罗斯泄气。"霍达基（Hodaki），冯（Feng），"他放下托盘，朝两个东方人点了点头。"詹森（Jansen），范怀克（Van Wyke）。"这就是那两个金发的了。
+阿什棕色的脸上的些许神采消失了；他又变得不置可否。“临时分派。这是默多克。”这介绍平淡得让罗斯泄气。“霍达基（Hodaki），冯（Feng），“他放下托盘，朝两个东方人点了点头。”詹森（Jansen），范怀克（Van Wyke）。“这就是那两个金发的了。
 
-"阿什！"另一张桌子旁站起一个人，走了过来，站在他们桌边。他瘦削，脸窄而黑，眼睛焦躁不安，比其他人年轻得多，年轻且不那么善于自控。罗斯判断，如果有利可图，这人可能会回答问题，便将这想法记在了心里。
+“阿什！”另一张桌子旁站起一个人，走了过来，站在他们桌边。他瘦削，脸窄而黑，眼睛焦躁不安，比其他人年轻得多，年轻且不那么善于自控。罗斯判断，如果有利可图，这人可能会回答问题，便将这想法记在了心里。
 
 ===Original===
 "Well, Kurt?" Ashe's recognition was as dampening as it could be, and Ross's estimation of the younger man went up a fraction when the snub appeared to have no effect upon him.
@@ -654,11 +654,11 @@ Some of the animation disappeared from Ashe's brown face; he was noncommittal ag
 Feng looked as if he were about to speak, and Van Wyke frowned. Ashe made a deliberate process of chewing and swallowing before he replied. "Naturally." His tone reduced whatever had happened to Hardy to a matter-of-fact proceeding far removed from Kurt's implied melodrama.
 
 ===Chinese===
-"什么事，库尔特（Kurt）？"阿什的回应冷淡到了极点，而当这冷落似乎对库尔特毫无影响时，罗斯对这个年轻人的评价倒是略微提高了一点。
+“什么事，库尔特（Kurt）？”阿什的回应冷淡到了极点，而当这冷落似乎对库尔特毫无影响时，罗斯对这个年轻人的评价倒是略微提高了一点。
 
-"你听说哈迪的事了吗？"
+“你听说哈迪的事了吗？”
 
-冯看起来正要说话，范怀克则皱起了眉头。阿什刻意咀嚼、咽下食物后才回答。"当然。"他的语气将发生在哈迪身上的事淡化为一件平淡无奇的事实，完全不理会库尔特话里暗示的戏剧性。
+冯看起来正要说话，范怀克则皱起了眉头。阿什刻意咀嚼、咽下食物后才回答。“当然。”他的语气将发生在哈迪身上的事淡化为一件平淡无奇的事实，完全不理会库尔特话里暗示的戏剧性。
 
 ===Original===
 "He's smashed up… kaput…" Kurt's accent, slight in the beginning, was thickening. "Tortured…"
@@ -668,11 +668,11 @@ Ashe regarded him levelly. "You aren't on Hardy's run, are you?"
 Still Kurt refused to be quashed. "Of course, I'm not! You know the run I am in training for. But that is not saying that such can not happen as well on my run, or yours, or yours!" He pointed a stabbing finger at Feng and then at the blond men.
 
 ===Chinese===
-"他被打得稀巴烂……完蛋了……"库尔特起初轻微的口音变浓了。"被折磨……"
+“他被打得稀巴烂……完蛋了……”库尔特起初轻微的口音变浓了。“被折磨……”
 
-阿什平静地注视着他。"你没在哈迪那趟任务里，对吧？"
+阿什平静地注视着他。“你没在哈迪那趟任务里，对吧？”
 
-库尔特依然不肯罢休。"当然没有！你知道我正在训练哪一趟任务。但这并不意味着这种事就不会发生在我那趟，或者你那趟，你那趟！"他用戳刺般的手指指着冯，然后又指向那两个金发男人。
+库尔特依然不肯罢休。“当然没有！你知道我正在训练哪一趟任务。但这并不意味着这种事就不会发生在我那趟，或者你那趟，你那趟！”他用戳刺般的手指指着冯，然后又指向那两个金发男人。
 
 ===Original===
 "You can fall out of bed and break your neck, too, if your number comes up that way," observed Jansen. "Go cry on Millaird's shoulder if it hurts you that much. You were told the score at your briefing. You know why you were picked…"
@@ -680,7 +680,7 @@ Still Kurt refused to be quashed. "Of course, I'm not! You know the run I am in 
 Ross caught a faint glance aimed at him by Ashe. He was still totally in the dark, but he would not try to pry any information from this crowd. Maybe part of their training was this hush-hush business. He would wait and see, until he could get Kurt aside and do a little pumping. Meanwhile he ate stolidly and tried to cover up his interest in the conversation.
 
 ===Chinese===
-"如果命里注定，你也能从床上掉下来摔断脖子，"詹森说道。"去找米莱尔德（Millaird）哭诉吧，如果你真那么难受。你在简报时被告知了情况。你知道为什么选中了你……"
+“如果命里注定，你也能从床上掉下来摔断脖子，“詹森说道。”去找米莱尔德（Millaird）哭诉吧，如果你真那么难受。你在简报时被告知了情况。你知道为什么选中了你……”
 
 罗斯捕捉到阿什投向他的一个细微眼神。他仍然完全蒙在鼓里，但他不会试图从这群人这里套取任何信息。也许这种保密本身就是他们训练的一部分。他会等着瞧，直到能单独把库尔特拉到一边，套点话出来。与此同时，他不动声色地吃着，试图掩饰自己对谈话的兴趣。
 
@@ -692,11 +692,11 @@ Hodaki slammed his tattooed hand on the table. "Why this foolishness, Kurt? You 
 "Which is what I have been saying! Do you wish it to happen to you? Pretty games those tribesmen on your run play with their prisoners, do they not?"
 
 ===Chinese===
-"那你就打算对这里的每道命令都说'是，长官'、'不是，长官'吗？——"
+“那你就打算对这里的每道命令都说‘是，长官’、‘不是，长官’吗？——”
 
-霍达基猛地把纹了图案的手拍在桌上。"库尔特，犯什么傻？你很清楚我们是怎么被选中、为什么被选中去执行任务的。哈迪那次是运气不好，项目本身没有错。以前发生过；以后还会再发生——"
+霍达基猛地把纹了图案的手拍在桌上。“库尔特，犯什么傻？你很清楚我们是怎么被选中、为什么被选中去执行任务的。哈迪那次是运气不好，项目本身没有错。以前发生过；以后还会再发生——”
 
-"这正是我一直在说的！你希望这种事发生在你身上吗？你那趟任务里那些部落人对待俘虏的把戏，挺'漂亮'的，不是吗？"
+“这正是我一直在说的！你希望这种事发生在你身上吗？你那趟任务里那些部落人对待俘虏的把戏，挺‘漂亮’的，不是吗？”
 
 ===Original===
 "Oh, shut up!" Jansen got to his feet. Since he loomed at least five inches above Kurt and probably could have broken him in two over one massive knee, his order was one to be considered. "If you have any complaints, go make them to Millaird. And, little man"—he poked a massive forefinger into Kurt's chest—"wait until you make that first run of yours before you sound off so loudly. No one is sent out without every ounce of preparation he can take. But we can't set up luck in advance, and Hardy was unlucky. That's that. We got him back, and that was lucky for him. He'd be the first to tell you so." He stretched. "I'm for a game—Ashe? Hodaki?"
@@ -704,9 +704,9 @@ Hodaki slammed his tattooed hand on the table. "Why this foolishness, Kurt? You 
 "Always so energetic," murmured Ashe, but he nodded as did the small Oriental.
 
 ===Chinese===
-"噢，闭嘴！"詹森站了起来。既然他比库尔特足足高了五英寸，大概还能用他那粗壮的膝盖把库尔特折成两半，他的话自然有分量。"如果你有什么不满，去找米莱尔德提。而且，小个子"——他用粗大的食指戳了戳库尔特的胸口——"等你完成了你的第一次任务，再来这么大声嚷嚷也不迟。每个人出去之前都接受了所有能接受的准备训练。但我们没法预先安排运气，哈迪运气不好。就这样。我们把他弄回来了，对他来说这很幸运。他自己第一个会告诉你。"他伸了个懒腰。"我想玩一局——阿什？霍达基？"
+“噢，闭嘴！”詹森站了起来。既然他比库尔特足足高了五英寸，大概还能用他那粗壮的膝盖把库尔特折成两半，他的话自然有分量。“如果你有什么不满，去找米莱尔德提。而且，小个子”——他用粗大的食指戳了戳库尔特的胸口——“等你完成了你的第一次任务，再来这么大声嚷嚷也不迟。每个人出去之前都接受了所有能接受的准备训练。但我们没法预先安排运气，哈迪运气不好。就这样。我们把他弄回来了，对他来说这很幸运。他自己第一个会告诉你。”他伸了个懒腰。“我想玩一局——阿什？霍达基？”
 
-"总是这么精力充沛，"阿什喃喃道，但他点了点头，那个矮小的东方人也点了头。
+“总是这么精力充沛，“阿什喃喃道，但他点了点头，那个矮小的东方人也点了头。
 
 ===Original===
 Feng smiled at Ross. "Always these three try to beat each other, and so far all the contests are draws. But we hope… yes, we have hopes…"
@@ -714,7 +714,7 @@ Feng smiled at Ross. "Always these three try to beat each other, and so far all 
 So Ross had no chance to speak to Kurt. Instead, he was drawn into the knot of men who, having finished their meal, entered a small arena with a half circle of spectator seats at one side and a space for contestants at the other. What followed absorbed Ross as completely as the earlier scene of the wolf killing. This too was a fight, but not a physical struggle. All three contenders were not only unlike in body, but as Ross speedily came to understand, they were also unlike in their mental approach to any problem.
 
 ===Chinese===
-冯对罗斯微笑着说。"这三个人总是想分出高下，到目前为止所有比赛都是平局。但我们希望……是的，我们抱有希望……"
+冯对罗斯微笑着说。“这三个人总是想分出高下，到目前为止所有比赛都是平局。但我们希望……是的，我们抱有希望……”
 
 就这样，罗斯没机会和库尔特说话。相反，他被拉进了那群吃完饭的人中间，他们走进了一个小型竞技场，一侧是半圆形的观众席，另一侧是参赛者的空间。接下来发生的事像早先狼群捕猎的场景一样，完全吸引了罗斯。这也是一场搏斗，但不是肢体冲突。三位选手不仅体格各异，而且正如罗斯很快理解的那样，他们处理任何问题的思维方式也各不相同。
 
@@ -728,11 +728,11 @@ Ashe himself chuckled. "Trying to be smart tonight, boys?" he inquired. "All rig
 He brought his hand down on the floor before him, and to Ross's astonishment the area around the players darkened and the floor became a stretch of miniature countryside. Grassy plains rippled under the wind of a fair day.
 
 ===Chinese===
-他们盘腿坐在三角形的三个顶点上。然后阿什的目光从高个子金发人转向矮个子东方人。"区域？"他干脆地问道。
+他们盘腿坐在三角形的三个顶点上。然后阿什的目光从高个子金发人转向矮个子东方人。“区域？”他干脆地问道。
 
-"内陆平原！"这句话几乎是异口同声说出来的，每个人看着对手，都笑了起来。
+“内陆平原！”这句话几乎是异口同声说出来的，每个人看着对手，都笑了起来。
 
-阿什自己也轻声笑了。"今晚想耍小聪明，伙计们？"他问道。"好吧，就平原。"
+阿什自己也轻声笑了。“今晚想耍小聪明，伙计们？”他问道。“好吧，就平原。”
 
 他将手拍在面前的地板上，令罗斯惊讶的是，选手们周围的区域暗了下来，地板变成了一片微缩的乡村景观。青草萋萋的平原在晴朗日子的微风中荡漾着涟漪。
 
@@ -752,19 +752,19 @@ The choices came quickly from the dusk masking the players. And upon those order
 "Yellow—unknown factor."
 
 ===Chinese===
-"红方！"
+“红方！”
 
-"蓝方！"
+“蓝方！”
 
-"黄方！"
+“黄方！”
 
 选择从笼罩选手的幽暗中迅速传来。随着指令，指定颜色的点化作小小的光点显现出来。
 
-"红方——商队！"罗斯听出那是詹森浑厚的声音。
+“红方——商队！”罗斯听出那是詹森浑厚的声音。
 
-"蓝方——袭击者！"霍达基的选择只慢了片刻。
+“蓝方——袭击者！”霍达基的选择只慢了片刻。
 
-"黄方——未知因素。"
+“黄方——未知因素。”
 
 ===Original===
 Ross was sure that sigh came from Jansen. "Is the unknown factor a natural phenomenon?"
@@ -774,11 +774,11 @@ Ross was sure that sigh came from Jansen. "Is the unknown factor a natural pheno
 "Ah!" Hodaki was considering that. Ross could picture his shrug.
 
 ===Chinese===
-罗斯确信那声叹息来自詹森。"未知因素是自然现象吗？"
+罗斯确信那声叹息来自詹森。“未知因素是自然现象吗？”
 
-"不——一个正在迁徙的部落。"
+“不——一个正在迁徙的部落。”
 
-"啊！"霍达基在思考这个。罗斯能想象出他耸肩的样子。
+“啊！”霍达基在思考这个。罗斯能想象出他耸肩的样子。
 
 ===Original===
 The game began. Ross had heard of chess, of war games played with miniature armies or ships, of games on paper which demand from the players a quick wit and a trained memory. This game, however, was all those combined, and more. As his imagination came to life the moving points of light were transformed into the raiders, the merchants' caravan, the tribe on the march. There was ingenious deployment, a battle, a retreat, a small victory here, to be followed by a bigger defeat there. The game might have gone on for hours. The men about him muttered, taking sides and arguing heatedly in voices low enough not to drown out the moves called by the players. Ross was thrilled when the red traders avoided a very cleverly laid ambush, and indignant when the tribe was forced to withdraw or the caravan lost points. It was the most fascinating game he had ever seen, and he realized that the three men ordering those moves were all masters of strategy. Their respective skills checkmated each other so equally that an outright win was far away.
@@ -796,13 +796,13 @@ Then Jansen laughed, and the red line of the caravan gathered in a tight knot. "
 "Granted!"
 
 ===Chinese===
-接着詹森笑了，红色的商队线集结成紧密的一团。"在一处泉水边扎营了，"他宣布，"但派出了不少哨兵。"红色的光点在中心核心之外短暂地闪烁了一下。"他们就待在那儿，我无所谓。我们可以这样僵持到世界末日，谁也不会崩溃。"
+接着詹森笑了，红色的商队线集结成紧密的一团。“在一处泉水边扎营了，“他宣布，“但派出了不少哨兵。”红色的光点在中心核心之外短暂地闪烁了一下。“他们就待在那儿，我无所谓。我们可以这样僵持到世界末日，谁也不会崩溃。”
 
-"不，"霍达基反驳道，"总有一天你们中的某人会犯一个小错误，然后——"
+“不，“霍达基反驳道，“总有一天你们中的某人会犯一个小错误，然后——”
 
-"然后你手下的那些彪形大汉就会把我们痛扁一顿？"詹森问道。"等那一天吧！总之，现在休战。"
+“然后你手下的那些彪形大汉就会把我们痛扁一顿？”詹森问道。“等那一天吧！总之，现在休战。”
 
-"同意！"
+“同意！”
 
 ===Original===
 The lights of the arena went on and the plains vanished into a dark, tiled floor. "Any time you want a return engagement it'll be fine with me," said Ashe, getting up.
@@ -814,13 +814,13 @@ Ross, finding it difficult to shake off the illusion which had held him entrance
 "See you tonight." The boy's lips hardly moved, a trick Ross knew from his own past. Yes, he *would* see Kurt tonight, or whenever he could. He was going to learn what it was this odd company seemed determined to keep as their own private secret.
 
 ===Chinese===
-竞技场的灯光亮了起来，平原消失了，变回了铺着深色瓷砖的地板。"什么时候想再赛一场，我随时奉陪，"阿什边说边站了起来。
+竞技场的灯光亮了起来，平原消失了，变回了铺着深色瓷砖的地板。“什么时候想再赛一场，我随时奉陪，“阿什边说边站了起来。
 
-詹森咧嘴一笑。"把那推迟一个月左右吧，戈登。我们明天就要进入时间（push into time）了。你们俩多保重。我可不想回来时还得重新培养一拨选手。"
+詹森咧嘴一笑。”把那推迟一个月左右吧，戈登。我们明天就要进入时间（push into time）了。你们俩多保重。我可不想回来时还得重新培养一拨选手。”
 
 罗斯觉得很难摆脱那令他着迷的幻境，这时他感到肩膀被轻轻碰了一下，抬头一看。库尔特站在他身后，似乎正全神贯注地看着詹森和霍达基为游戏中的某个细节争论不休。
 
-"今晚见。"男孩的嘴唇几乎没动，这是罗斯自己过去也掌握的把戏。是的，他今晚*会*见库尔特，或者只要有机会就去见。他要弄清楚，这个古怪的团体似乎决心保守的私人秘密到底是什么。
+“今晚见。”男孩的嘴唇几乎没动，这是罗斯自己过去也掌握的把戏。是的，他今晚*会*见库尔特，或者只要有机会就去见。他要弄清楚，这个古怪的团体似乎决心保守的私人秘密到底是什么。
 
 ## III
 
@@ -842,17 +842,17 @@ There was a ragged breath, maybe two, then a little laugh out of the dark. "You 
 ===Chinese===
 罗斯（Ross）小心翼翼地靠着黑暗房间的墙壁，头转向半掩的房门。一阵轻微的拖步声惊醒了他，此刻他已像蓄势待扑的猫一般警觉。但他并未扑向那个正悄然推门的身影。他等到访客走近铺位，才沿墙滑动，关上门，用肩膀抵住门板。
 
-"怎么回事？"罗斯低声质问。
+“怎么回事？”罗斯低声质问。
 
-黑暗中传来两声粗重的呼吸，接着是一声轻笑。"你准备好了？"访客的口音毋庸置疑地表明了他的身份。库尔特（Kurt）如约前来找他了。
+黑暗中传来两声粗重的呼吸，接着是一声轻笑。“你准备好了？”访客的口音毋庸置疑地表明了他的身份。库尔特（Kurt）如约前来找他了。
 
-"你以为我没准备好？"
+“你以为我没准备好？”
 
-"没有。"昏暗中的人影未经邀请便坐在了铺位边缘。"不然我不会来这儿，默多克（Murdock）。你很行……很有本事。听说了你的事。跟我一样，你被骗进了这场游戏。告诉我，你今晚是不是见过哈迪（Hardy）了。"
+“没有。”昏暗中的人影未经邀请便坐在了铺位边缘。“不然我不会来这儿，默多克（Murdock）。你很行……很有本事。听说了你的事。跟我一样，你被骗进了这场游戏。告诉我，你今晚是不是见过哈迪（Hardy）了。”
 
-"你消息挺灵通啊？"罗斯不置可否。
+“你消息挺灵通啊？”罗斯不置可否。
 
-"我听得多，看得多，比那些大嘴巴懂得多——比如那位少校，满嘴的规矩。告诉你吧！你见过哈迪。*你*想成为哈迪那样的人吗？"
+“我听得多，看得多，比那些大嘴巴懂得多——比如那位少校，满嘴的规矩。告诉你吧！你见过哈迪。*你*想成为哈迪那样的人吗？”
 
 ===Original===
 "Is there any danger of that?"
@@ -866,13 +866,13 @@ Kurt’s laugh was full of anger, not amusement. "Oh, yes. They have many tricks
 Ross did not trust Kurt, but he was listening to him attentively. The other’s argument sounded convincing to one whose general ignorance of science led him to be as fearful of the whole field as his ancestors had been of black magic. As all his generation, he was conditioned to believe that all kinds of weird inventions were entirely possible and probable—usually to be produced in some dim future, but perhaps today.
 
 ===Chinese===
-"会有这种危险吗？"
+“会有这种危险吗？”
 
-"危险！"库尔特嗤之以鼻。"危险——你根本不懂什么叫危险，小子。直到现在你还没真正碰上过。我再问你，你想像哈迪那样收场吗？他们还没来得及用那些漂亮话把你绑住。所以我今晚才来。识相点，默多克，趁他们还没给你装上记忆磁带（tapes）——你赶紧逃吧——"
+“危险！”库尔特嗤之以鼻。“危险——你根本不懂什么叫危险，小子。直到现在你还没真正碰上过。我再问你，你想像哈迪那样收场吗？他们还没来得及用那些漂亮话把你绑住。所以我今晚才来。识相点，默多克，趁他们还没给你装上记忆磁带（tapes）——你赶紧逃吧——”
 
-"给我装记忆磁带？"
+“给我装记忆磁带？”
 
-库尔特的笑声里满是怒意，毫无愉悦。"哦，没错。他们有的是花招。都是些高智商、书呆子，人人爱摆弄那些高科技玩意儿。他们把你送进机器，在磁带上注册。然后，老弟，你连基地大门都出不去，警报器就会响个不停！够精明吧？所以想逃跑，就得在他们给你装磁带之前动手。"
+库尔特的笑声里满是怒意，毫无愉悦。“哦，没错。他们有的是花招。都是些高智商、书呆子，人人爱摆弄那些高科技玩意儿。他们把你送进机器，在磁带上注册。然后，老弟，你连基地大门都出不去，警报器就会响个不停！够精明吧？所以想逃跑，就得在他们给你装磁带之前动手。”
 
 罗斯并不信任库尔特，但听得很认真。对方的话在他听来颇有道理——他对科学一窍不通，对整个领域怀有敬畏，就像祖辈畏惧黑魔法一样。和他那一代人一样，他坚信各种离奇的发明完全可能而且很可能实现——通常要等到某个遥远的未来，但也许就在今天。
 
@@ -886,13 +886,13 @@ The longer Kurt talked, the more convincing he was. Ross lost a few of his suspi
 "Look here, Murdock, maybe you think it’s easy to break out of here. Do you know where we are, boy? We’re near enough to the North Pole as makes no difference! Are you going to leg it back some hundreds of miles through thick ice and snow? A nice jaunt if you make it. I do not think that you can—not without plans and a partner who knows what he is about."
 
 ===Chinese===
-"他们肯定已经给你装了磁带，"罗斯指出。
+“他们肯定已经给你装了磁带，“罗斯指出。
 
-库尔特再次大笑，这次是被逗乐了。"他们以为装好了。但他们没自己想的那么聪明——那位少校，还有其他人，包括米莱尔德（Millaird）！不，我有机会逃出去，只是一个人办不到。所以我一直等着，等他们带个新人进来，在他们彻底控制他之前接触。你很硬气，默多克。我看过你的档案，敢打赌你来这儿根本没打算久留。所以——跟着我走，跟着一个懂门道的人。这机会可不常有。"
+库尔特再次大笑，这次是被逗乐了。”他们以为装好了。但他们没自己想的那么聪明——那位少校，还有其他人，包括米莱尔德（Millaird）！不，我有机会逃出去，只是一个人办不到。所以我一直等着，等他们带个新人进来，在他们彻底控制他之前接触。你很硬气，默多克。我看过你的档案，敢打赌你来这儿根本没打算久留。所以——跟着我走，跟着一个懂门道的人。这机会可不常有。”
 
 库尔特越说越有说服力。罗斯的疑虑消减了几分。他确实早就准备一有机会就逃，如果库尔特什么都计划好了，那再好不过。当然，库尔特也可能是线人，故意引他上钩试探。但这险罗斯得冒。
 
-"听着，默多克，你也许觉得逃出这儿很容易。知道我们在哪儿吗，小子？离北极近得差不了多少！你打算徒步穿越几百英里的厚冰深雪吗？就算逃成了，那也算得上一趟不错的旅行。我看你不行——没有周密的计划、没有懂行的搭档，根本不行。"
+“听着，默多克，你也许觉得逃出这儿很容易。知道我们在哪儿吗，小子？离北极近得差不了多少！你打算徒步穿越几百英里的厚冰深雪吗？就算逃成了，那也算得上一趟不错的旅行。我看你不行——没有周密的计划、没有懂行的搭档，根本不行。”
 
 ===Original===
 "And how *do* we go? Steal one of those atomjets? I’m no pilot—are you?"
@@ -908,17 +908,17 @@ The longer Kurt talked, the more convincing he was. Ross lost a few of his suspi
 "Maybe only a hundred or so, boy. But I have more than one plan, and I’m willing to risk *my* neck. Do you think I intend to start out blind?"
 
 ===Chinese===
-"那我们*怎么*走？偷一架原子喷气机（atomjet）？我不会开飞机——你会吗？"
+“那我们*怎么*走？偷一架原子喷气机（atomjet）？我不会开飞机——你会吗？”
 
-"这地方不止有原子喷气机。这里绝密。原子喷气机也不会常降落，怕被雷达追踪。你到底哪儿来的，小子？不知道赤色分子（the Reds）在这一带转悠吗？这边的人盯着赤色分子的动向，赤色分子也盯着这边。两边都在暗中较劲。我们的物资靠履带雪橇（cat）陆运——"
+“这地方不止有原子喷气机。这里绝密。原子喷气机也不会常降落，怕被雷达追踪。你到底哪儿来的，小子？不知道赤色分子（the Reds）在这一带转悠吗？这边的人盯着赤色分子的动向，赤色分子也盯着这边。两边都在暗中较劲。我们的物资靠履带雪橇（cat）陆运——”
 
-"履带雪橇？"
+“履带雪橇？”
 
-"就是雪地履带车，跟拖拉机差不多，"对方不耐烦地答道。"物资卸在南边几百英里外，雪橇每月跑一趟运回来。这东西开起来不难，跑得飞快——"
+“就是雪地履带车，跟拖拉机差不多，“对方不耐烦地答道。”物资卸在南边许多英里外，雪橇每月跑一趟运回来。这东西开起来不难，跑得飞快——”
 
-"南边几百英里？"罗斯怀疑地问。就算库尔特说的是实话，在偷来的机器上穿越北极荒原也够冒险了，至少可以这么说。罗斯对极地只有模糊的概念，但清楚这种地方很容易让大意的人永远消失。
+“南边多少英里？”罗斯怀疑地问。就算库尔特说的是实话，在偷来的机器上穿越北极荒原也够冒险了，至少可以这么说。罗斯对极地只有模糊的概念，但清楚这种地方很容易让大意的人永远消失。
 
-"也许就一百来英里，小子。但我有不止一套计划，而且我愿意拿*我的*命去赌。你以为我会摸黑出发？"
+“也许就一百来英里，小子。但我有不止一套计划，而且我愿意拿*我的*命去赌。你以为我会摸黑出发？”
 
 ===Original===
 There was that, of course. Ross had early sized up his visitor as one who was first of all interested in his own welfare. He wouldn’t risk his neck without a definite plan in mind.
@@ -940,19 +940,19 @@ Kurt stood up. His last words were spoken matter-of-factly, and Ross believed he
 ===Chinese===
 这倒是事实。罗斯一开始就看出这位访客最在意的是自己的安危。没有周密的计划，他绝不会拿自己的脖子冒险。
 
-"怎样，默多克？跟不跟我走？"
+“怎样，默多克？跟不跟我走？”
 
-"我得考虑考虑——"
+“我得考虑考虑——”
 
-"你没时间考虑了，小子。明天他们就给你装磁带。到时候——墙你也别想翻出去了。"
+“你没时间考虑了，小子。明天他们就给你装磁带。到时候——墙你也别想翻出去了。”
 
-"不如你先告诉我，你怎么骗过磁带的？"罗斯反问。
+“不如你先告诉我，你怎么骗过磁带的？”罗斯反问。
 
-"这我办不到。因为我脑子里天生就这么构造的。你以为我能把脑袋撬开，掏一块给你吗？不行，今晚你跟我走，否则我就得等下一个到这里的人了。"
+“这我办不到。因为我脑子里天生就这么构造的。你以为我能把脑袋撬开，掏一块给你吗？不行，今晚你跟我走，否则我就得等下一个到这里的人了。”
 
 库尔特站起身。他最后几句话说得不动声色，罗斯相信他是认真的。但罗斯犹豫了。他渴望自由，这种渴望源于他对这里正在发生之事的疑虑。他不喜欢库尔特，也不信任他，但觉得自己比理解阿什（Ashe）或其他人更理解库尔特。而且，跟库尔特在一起他有把握不吃亏——那将是一场他以前经历过的较量。
 
-"今晚……"他缓缓重复道。
+“今晚……”他缓缓重复道。
 
 ===Original===
 "Yes, tonight!" There was new eagerness in Kurt’s voice, for he sensed that the other was wavering. "I have been preparing for a long time, but there must be two of us. We have to take turns driving the cat. There can be no rest until we are far to the south. I tell you it will be easy. There are food caches arranged along the route for emergencies. I have a map marked to show where they are. Are you coming?"
@@ -970,19 +970,19 @@ When Ross did not answer at once the other moved closer to him.
 "Yes? You saw those two big blond boys tonight, did you not? Why do you suppose they sport those braids? Because they are taking a little trip into the time when he-men wore braids, and carried axes big enough to crack a man open! And Hodaki and his partner… Ever hear of the Tartars? Maybe you have not, but once they nearly overran most of Europe."
 
 ===Chinese===
-"对，今晚！"库尔特的声音里多了几分急切，因为他感觉到对方在动摇了。"我准备了很长时间，但必须是两个人。我们得轮班开雪橇。不跑到南边远处就别想休息。我告诉你，这很容易。沿途设了应急食物储备点，我都标在地图上了。你来不来？"
+“对，今晚！”库尔特的声音里多了几分急切，因为他感觉到对方在动摇了。“我准备了很长时间，但必须是两个人。我们得轮班开雪橇。不跑到南边远处就别想休息。我告诉你，这很容易。沿途设了应急食物储备点，我都标在地图上了。你来不来？”
 
 罗斯没有立刻回答，库尔特又靠近了些。
 
-"记得哈迪吗？他不是第一个，也不会是最后一个。他们在这里消耗人命很快。所以才这么快把你弄来。我跟你说，跟我走，比去跑一趟（run）强多了。"
+“记得哈迪吗？他不是第一个，也不会是最后一个。他们在这里消耗人命很快。所以才这么快把你弄来。我跟你说，跟我走，比去跑一趟（run）强多了。”
 
-"跑一趟是什么意思？"
+“跑一趟是什么意思？”
 
-"他们还没给你讲过？好吧，跑一趟就是回历史里转一圈——可不是你小时候从书上读到的那种舒适安逸的历史。不，你会被扔回到历史之前某个蛮荒时代——"
+“他们还没给你讲过？好吧，跑一趟就是回历史里转一圈——可不是你小时候从书上读到的那种舒适安逸的历史。不，你会被扔回到历史之前某个蛮荒时代——”
 
-"这不可能！"
+“这不可能！”
 
-"是吗？今晚那两个金发大个子，你看见了吧？你知道他们为什么留辫子吗？因为他们要回到一个真正的男子汉都留辫子、提着能把人劈成两半的大斧头的时代走一趟！还有霍达基（Hodaki）和他的搭档……听说过鞑靼人（Tartars）吗？你可能没听过，但他们曾经差点征服大半个欧洲。"
+“是吗？今晚那两个金发大个子，你看见了吧？你知道他们为什么留辫子吗？因为他们要回到一个真正的男子汉都留辫子、提着能把人劈成两半的大斧头的时代走一趟！还有霍达基（Hodaki）和他的搭档……听说过鞑靼人（Tartars）吗？你可能没听过，但他们曾经差点征服大半个欧洲。”
 
 ===Original===
 Ross swallowed. He now knew where he had seen braids pictured on warriors—the Vikings! And Tartars, yes, that movie about someone named Khan, Genghis Khan! But to return into the past was impossible.
@@ -1002,11 +1002,11 @@ The urgency in Kurt’s protest carried Ross past the wavering point. He, too, w
 
 然而，他想起今天看的那幅画面——那个杀狼者，还有那个穿着兽皮、头发蓬乱的男人。这两个都不属于他的世界！库尔特说的是真的吗？罗斯对所见场景的鲜明记忆，让库尔特的叙述显得更加可信。
 
-"假如你被送到一个不欢迎陌生人的时代，"库尔特继续说，"那你就完蛋了。哈迪就是这样。那滋味可不好——一点也不好！"
+“假如你被送到一个不欢迎陌生人的时代，“库尔特继续说，“那你就完蛋了。哈迪就是这样。那滋味可不好——一点也不好！”
 
-"为什么？"
+“为什么？”
 
-库尔特哼了一声。"他们*直到*你要跑第一趟之前才会告诉你。我不想知道为什么。但我知道，我不会被送到某个蛮荒之地，让一个野人用长矛把我戳穿，就为了给约翰·凯尔加里斯少校（Major John Kelgarries）或者米莱尔德证明什么。我先试试我的计划。"
+库尔特哼了一声。“他们*直到*你要跑第一趟之前才会告诉你。我不想知道为什么。但我知道，我不会被送到某个蛮荒之地，让一个野人用长矛把我戳穿，就为了给约翰·凯尔加里斯少校（Major John Kelgarries）或者米莱尔德证明什么。我先试试我的计划。”
 
 库尔特抗议中的紧迫感让罗斯跨过了犹豫的界限。他也想试试雪橇。他只熟悉这个时代和这个世界，不想被送到另一个地方去。
 
@@ -1038,13 +1038,13 @@ Ross swallowed, but he refused to let Kurt know that he was rattled. "So it isn�
 ===Chinese===
 雪橇是一种奇怪的机器，但罗斯没有时间细看。他被推进驾驶舱，一个透明罩子落下，把他们封闭在里面，引擎在库尔特的操纵下轰然启动。罗斯觉得这雪橇一定在以最高速度行驶。但从积雪覆盖的基地驶出的这段路程，速度简直跟人徒步快不了多少。
 
-库尔特先是笔直驶离出发点，但罗斯很快听到他低声数数，像是在计时。数到二十时，雪橇向右转弯，画了一个大半圆，然后在下一个二十时又向相反方向扫出一个类似的弧线。如此重复了六次转向后，罗斯已经很难判断他们是否回到了最初的路线上。库尔特停下数数时，他问："为什么走这种舞步一样的路线？"
+库尔特先是笔直驶离出发点，但罗斯很快听到他低声数数，像是在计时。数到二十时，雪橇向右转弯，画了一个大半圆，然后在下一个二十时又向相反方向扫出一个类似的弧线。如此重复了六次转向后，罗斯已经很难判断他们是否回到了最初的路线上。库尔特停下数数时，他问：“为什么走这种舞步一样的路线？”
 
-"你宁愿被炸成碎片散落在这片荒原上吗？"对方厉声说。"基地根本不需要两英里的高墙来关住我们、拦住外面的人；他们另有防范措施。你能通过第一个雷区没被炸死就该谢天谢地了……"
+“你宁愿被炸成碎片散落在这片荒原上吗？”对方厉声说。“基地根本不需要两英里的高墙来关住我们、拦住外面的人；他们另有防范措施。你能通过第一个雷区没被炸死就该谢天谢地了……”
 
-罗斯咽了口唾沫，但不愿让库尔特知道自己吓坏了。"所以没你说的那么容易脱身？"
+罗斯咽了口唾沫，但不愿让库尔特知道自己吓坏了。“所以没你说的那么容易脱身？”
 
-"闭嘴！"库尔特又开始数数，罗斯则在寒冷与惶恐中度过了一阵子，反思仓促决定的愚蠢，黯然思忖为何在纵身一跃之前没有把事情想清楚。
+“闭嘴！”库尔特又开始数数，罗斯则在寒冷与惶恐中度过了一阵子，反思仓促决定的愚蠢，黯然思忖为何在纵身一跃之前没有把事情想清楚。
 
 ===Original===
 Again they sketched a weaving pattern in the snow, but this time the arcs formed acute angles. Ross glanced now and then at the intent man at the wheel. How had Kurt managed to memorize this route? His urge to escape the base must certainly be a strong one.
@@ -1064,13 +1064,13 @@ The cat crawled on. To Ross’s eyes there was no trail to follow, no guideposts
 
 他们来回迂回，每次向左或向右的锐角转向只前进几码。
 
-"幸好这些雪橇是原子动力的，"库尔特在一个雷区间隙评论道。"不然燃料早耗光了。"
+“幸好这些雪橇是原子动力的，“库尔特在一个雷区间隙评论道。”不然燃料早耗光了。”
 
 罗斯强忍着把脚从引擎可能接触的部位移开的冲动。这机器坐上去应该没问题，但辐射的幽灵令人不寒而栗。幸运的是，库尔特此刻已回到直线行驶，不再迂回。
 
-"我们出来了！"库尔特兴奋地说。但他仅止于这句脱险的宽慰。
+“我们出来了！”库尔特兴奋地说。但他仅止于这句脱险的宽慰。
 
-雪橇继续前行。在罗斯眼里没有路可循，没有路标，但库尔特稳稳地驾着车前进。过了一会儿，他停下来对罗斯说："我们得轮班开——该你了。"
+雪橇继续前行。在罗斯眼里没有路可循，没有路标，但库尔特稳稳地驾着车前进。过了一会儿，他停下来对罗斯说：“我们得轮班开——该你了。”
 
 ===Original===
 Ross was dubious. "Well, I can drive a car—but this—"
@@ -1084,13 +1084,13 @@ A light on the panel began to blink at a rate which increased rapidly as they ve
 It was hard to change places in the sealed cabin of the cat, but they were successful, and Ross took the wheel gingerly. Following Kurt’s directions, he started ahead, his eyes focused on the light rather than the white expanse before him. And after a few minutes of strain he caught the hang of it. As Kurt had promised, it was very simple. After watching him for a while, his instructor gave a grunt of satisfaction and settled down for a nap.
 
 ===Chinese===
-罗斯迟疑了。"我倒是会开车——但这——"
+罗斯迟疑了。“我倒是会开车——但这——”
 
-"傻瓜都会开。"库尔特打断他。"最难的雷区我们已经过了。看这里——"他的手在亮着的仪表盘上投下阴影，"这个能让你走直线。会开车就能开这东西。看着！"他再次启动雪橇，又向左转了个弯。
+“傻瓜都会开。”库尔特打断他。“最难的雷区我们已经过了。看这里——“他的手在亮着的仪表盘上投下阴影，“这个能让你走直线。会开车就能开这东西。看着！”他再次启动雪橇，又向左转了个弯。
 
 仪表盘上一个灯开始闪烁，偏离原路线越远，闪烁频率就越快。
 
-"看到了？保持那盏灯不闪，路线就对。开始闪了，就调整方向，直到它重新稳定。连小孩子都能学会。你来试试看。"
+“看到了？保持那盏灯不闪，路线就对。开始闪了，就调整方向，直到它重新稳定。连小孩子都能学会。你来试试看。”
 
 在封闭的雪橇座舱里换座很不容易，但他们成功了。罗斯小心翼翼地握住方向盘。按照库尔特的指示，他向前开去，眼睛盯着那盏灯，而不是面前白茫茫的荒原。紧绷了几分钟后，他摸到了窍门。正如库尔特承诺的，非常简单。库尔特看了一会儿，满意地哼了一声，随即躺下睡了。
 
@@ -1108,17 +1108,17 @@ Kurt had folded his arms across the wheel. "No. It is just that we are to wait h
 Kurt laughed. "The major? How I wish that he *would* arrive presently. What a surprise he would receive! Not two little mice to be put back into their cages, but the tiger cat, all claws and fangs!"
 
 ===Chinese===
-驱使雪橇的新鲜感一旦消退，这工作就变得单调起来。罗斯发现自己打了呵欠，但以顽强的固执坚守着岗位。到目前为止，这一直是库尔特的独角戏——他当然不会放弃第一个证明自己也有用的机会。如果无垠的雪原上哪怕出现一点变化、一道远方的灯光或目标，也不至于这么难熬。最后，罗斯不得不时不时故意偏一点航向，让警示灯的闪烁声提醒自己别睡着。他没发现库尔特在他搞这些小动作时已经醒了，直到对方开口："你自己的私人闹钟，默多克？行，我不跟动脑子的人计较。不过你最好也睡会儿，不然我们撑不下去。"
+驱使雪橇的新鲜感一旦消退，这工作就变得单调起来。罗斯发现自己打了呵欠，但以顽强的固执坚守着岗位。到目前为止，这一直是库尔特的独角戏——他当然不会放弃第一个证明自己也有用的机会。如果无垠的雪原上哪怕出现一点变化、一道远方的灯光或目标，也不至于这么难熬。最后，罗斯不得不时不时故意偏一点航向，让警示灯的闪烁提醒自己别睡着。他没发现库尔特在他搞这些小动作时已经醒了，直到对方开口：“你自己的私人闹钟，默多克？行，我不跟动脑子的人计较。不过你最好也睡会儿，不然我们撑不下去。”
 
 罗斯太累了，无力反驳。两人换了座，他蜷缩在自己那块狭小的座椅上。但此刻他可以睡了，却发现自己不想睡。库尔特大概以为罗斯已经睡着了，因为稳稳行驶了大约两英里后，他在方向盘后面小心地动了动手。罗斯借着仪表盘微弱的光线看见，同伴正把手伸进派克大衣的前襟，掏出一个小物件，一只手把它按在雪橇方向盘上，另一只手敲出不规则的节奏。
 
-罗斯看不懂这番操作。但他没有忽略库尔特把"宝贝"重新藏好后那声如释重负的叹息，仿佛某项艰难的任务刚刚完成。不久之后，雪橇嘎吱一声停了下来，罗斯坐起身揉了揉眼睛。"怎么了？引擎故障？"
+罗斯看不懂这番操作。但他没有忽略库尔特把“宝贝”重新藏好后那声如释重负的叹息，仿佛某项艰难的任务刚刚完成。不久之后，雪橇嘎吱一声停了下来，罗斯坐起身揉了揉眼睛。“怎么了？引擎故障？”
 
-库尔特把胳膊叠放在方向盘上。"没有。只是我们得在这里等——"
+库尔特把胳膊叠放在方向盘上。“没有。只是我们得在这里等——”
 
-"等什么？等凯尔加里斯少校来接我们？"
+“等什么？等凯尔加里斯少校来接我们？”
 
-库尔特笑了。"少校？我多希望他*能*现在出现。他一定会大吃一惊！等着他的不是两只可以塞回笼子的小老鼠，而是张牙舞爪的山猫！"
+库尔特笑了。“少校？我多希望他*能*现在出现。他一定会大吃一惊！等着他的不是两只可以塞回笼子的小老鼠，而是张牙舞爪的山猫！”
 
 ===Original===
 Ross sat up straighter. This now had the bad smell of a frame, a frame with himself planted right in the middle. He figured out the possibilities and came up with an answer which would smear Ross Murdock all over any map. If Kurt were waiting to meet friends out here, they could only be of one brand.
@@ -1138,13 +1138,13 @@ For most of his short life Ross had been engaged in a private war against the re
 
 罗斯短暂的一生中，大部分时间都在打一场私人战争，对抗那些由法律规则施加于他的束缚，而他内心深处的某些东西拒绝服从。在那些充满进攻、撤退和战略周旋的岁月里，他形成了一套属于自己的规则，用以玩这场危险的游戏。他没有犯过杀人罪，也绝不会走库尔特的路。对于一个极度厌恶束缚的人来说，库尔特雇主的手段和目标不仅荒唐离奇、不可理喻——更是必须以全部力量去抗争的。
 
-"你的朋友迟到了？"他故作轻松。
+“你的朋友迟到了？”他故作轻松。
 
-"还没呢。默多克，你要是现在打算充英雄，最好再想想！"库尔特的语气里带着命令的严厉——正是罗斯在少校声音里深恶痛绝的那种腔调。"这是一次精心策划的行动，事关重大。谁也别想现在坏事——"
+“还没呢。默多克，你要是现在打算充英雄，最好再想想！”库尔特的语气里带着命令的严厉——正是罗斯在少校声音里深恶痛绝的那种腔调。“这是一次精心策划的行动，事关重大。谁也别想现在坏事——”
 
-"赤色分子把你安插到项目里，对吧？"罗斯想让对方继续说下去，给自己留出思考的时间。这次他必须快速、清晰地思考。
+“赤色分子把你安插到项目里，对吧？”罗斯想让对方继续说下去，给自己留出思考的时间。这次他必须快速、清晰地思考。
 
-"我没必要跟你说我那悲惨的身世，默多克。你肯定会觉得大部分无聊透顶。如果你想继续活下去——至少活一阵子——就老老实实听话。"
+“我没必要跟你说我那悲惨的身世，默多克。你肯定会觉得大部分无聊透顶。如果你想继续活下去——至少活一阵子——就老老实实听话。”
 
 ===Original===
 Kurt must be armed, for he would not be so confident unless he had a weapon he could now turn on Ross. On the other hand, if what Ross guessed were true, this *was* the time to play the hero—when there was only Kurt to handle. Better to be a dead hero than a live captive in the hands of Kurt’s dear friends across the pole.
@@ -1158,7 +1158,7 @@ In the end Kurt aided in his own defeat. When Ross relaxed somewhat, the other p
 Ross made the most of the next few moments. He brought his belt from under his parka, twisting it around Kurt’s wrists with no gentleness. Then he wriggled about, changing places with the unconscious man.
 
 ===Chinese===
-库尔特一定带着武器，否则不会如此自信——除非他手里有件可以立即对付罗斯的家伙。另一方面，如果罗斯的猜测没错，现在*正是*当英雄的时候——眼前只有库尔特一个人要对付。与其被押过北极送到库尔特那些亲爱的"朋友"手里当活俘虏，不如当个死英雄。
+库尔特一定带着武器，否则不会如此自信——除非他手里有件可以立即对付罗斯的家伙。另一方面，如果罗斯的猜测没错，现在*正是*当英雄的时候——眼前只有库尔特一个人要对付。与其被押过北极送到库尔特那些亲爱的“朋友”手里当活俘虏，不如当个死英雄。
 
 毫无征兆地，罗斯猛地向左扑去，试图将库尔特压在驾驶舱一侧，双手抓住对方兜帽边缘的毛皮领圈，想掐住喉咙。也许是库尔特的过度自信让他疏于防备，吃了突袭的亏。他拼命想抬起胳膊，但两人的体重把他死死压住。罗斯抓住他的手腕，瞥见一道金属的寒光。
 
@@ -1188,7 +1188,7 @@ Ross did not know just how much it might count in his favor that he had been on 
 ===Chinese===
 罗斯又一次坐着等别人来决定他的命运。他外表镇定，与在奥德·罗尔法官（Judge Rawle）的法庭上别无二致，内心却远比那时更加忐忑不安。在极夜的荒野中，他根本无处可逃。他本想避开库尔特（Kurt）的接头地点，却一头撞上了基地派来的搜索队，还亲眼见识了库尔特曾经提过的、用来追踪逃犯的机械猎犬——那东西会一直追下去，直到它身上的金属锈成粉末。库尔特吹嘘自己对那台追踪器免疫，事实证明远不如他自己以为的那么管用，不过倒给他们争取到了一段先手。
 
-罗斯不知道自己当时正带着库尔特往回走——库尔特在"猫"里成了俘虏——这件事到底能给他加多少分。随着等待的时间越拖越长，他渐渐觉得那可能根本算不上什么。这一次牢房墙壁上没有表演可看，只剩下大把时间供他去想——想得太多——而能想的事没一件令人愉快。
+罗斯不知道自己当时正带着库尔特往回走——库尔特在雪橇里成了俘虏——这件事到底能给他加多少分。随着等待的时间越拖越长，他渐渐觉得那可能根本算不上什么。这一次牢房墙壁上没有表演可看，只剩下大把时间供他去想——想得太多——而能想的事没一件令人愉快。
 
 ===Original===
 But he had learned one valuable lesson on that cold expedition. Kelgarries and the others at the base were the most formidable opponents he had ever met, and all the balance of luck and equipment lay on their side of the scales. Ross was now convinced that there could be no escape from this base. He had been impressed by Kurt's preparations, knowing that some of them were far beyond anything he himself could have devised. He did not doubt that Kurt had come here fully prepared with every ingenious device the Reds could supply.
@@ -1198,7 +1198,7 @@ At least Kurt's friends had had a rude welcome when they did arrive at the meeti
 ===Chinese===
 但那次冰天雪地的远征至少让他学到了一个宝贵的教训：凯尔加里斯少校（Major Kelgarries）和基地里的其他人，是他有生以来遇到过的最强硬的对手，而运气和装备的天平完全倒向了他们那一边。罗斯现在确信，从这座基地逃跑是不可能的。库尔特的准备工作曾让他刮目相看，他知道其中有些手段远远超出他自己能想出的范围。他毫不怀疑库尔特来的时候，已经备齐了赤色分子（the Reds）所能提供的全套精巧装置。
 
-库尔特的同伙赶到接头地点时，至少受到了一番够劲的"欢迎"。凯尔加里斯听完了罗斯的陈述，便提前派了一支小队过去。罗斯一行还没抵达基地，一声爆炸便撕裂了北极的夜空。库尔特这时已经恢复了意识，当他明白那声响意味着什么时，脸上露出了他唯一一次情绪波动的痕迹。
+库尔特的同伙赶到接头地点时，至少受到了一番够劲的“欢迎”。凯尔加里斯听完了罗斯的陈述，便提前派了一支小队过去。罗斯一行还没抵达基地，一声爆炸便撕裂了北极的夜空。库尔特这时已经恢复了意识，当他明白那声响意味着什么时，脸上露出了他唯一一次情绪波动的痕迹。
 
 ===Original===
 The door to Ross's cell room clicked, and he swung his feet to the floor, sitting up on his bunk to face his future. This time he made no attempt to put on an act. He was not in the least sorry he had tried to get away. Had Kurt been on the level, it would have been a bright play. That Kurt was not, was just plain bad luck.
@@ -1212,7 +1212,7 @@ Kelgarries and Ashe entered, and at the sight of Ashe the taut feeling in Ross's
 
 凯尔加里斯和阿什（Ashe）走了进来。一看到阿什，罗斯心里绷紧的弦松了些许。少校完全可以一个人来宣判，但如果判罚真的很重，他是不会把阿什带来的。
 
-"默多克（Murdock），你在这儿的开局可不怎么样。"少校在充当桌子的壁架边上坐下来。"你会得到第二次机会，所以你该庆幸。我们知道你不是敌人安插进来的人，这条事实救了你的命。你还有什么要补充的吗？"
+“默多克（Murdock），你在这儿的开局可不怎么样。”少校在充当桌子的壁架边上坐下来。“你会得到第二次机会，所以你该庆幸。我们知道你不是敌人安插进来的人，这条事实救了你的命。你还有什么要补充的吗？”
 
 ===Original===
 "No, sir." He was not adding that "sir" to curry any favor; it came naturally when one answered Kelgarries.
@@ -1234,23 +1234,23 @@ Ross smiled thinly, an expression far removed and years older than his bashful b
 "Because I don't like the lineup on his side of the fence."
 
 ===Chinese===
-"没有，长官。"他加这声"长官"并非为了讨好——面对凯尔加里斯，这是自然而然的。
+“没有，长官。”他加这声“长官”并非为了讨好——面对凯尔加里斯，这是自然而然的。
 
-"但你有不少疑问吧？"
+“但你有不少疑问吧？”
 
-罗斯坦然承认："有一大堆。"
+罗斯坦然承认：“有一大堆。”
 
-"为什么不问？"
+“为什么不问？”
 
-罗斯淡淡地笑了一下，那笑容与他先前羞涩少年的腼腆表情相去甚远，仿佛苍老了好几年。"聪明人不会暴露自己的无知。他会用眼睛和耳朵，嘴巴闭得紧紧的——"
+罗斯淡淡地笑了一下，那笑容与他先前羞涩少年的腼腆表情相去甚远，仿佛苍老了好几年。“聪明人不会暴露自己的无知。他会用眼睛和耳朵，嘴巴闭得紧紧的——”
 
-"结果莽撞行事，"少校接过话头，"我想你不会喜欢跟库尔特的金主打交道的。"
+“结果莽撞行事，“少校接过话头，“我想你不会喜欢跟库尔特的金主打交道的。”
 
-"那时候我还不知道有这号人——我离开这儿的时候不知道。"
+“那时候我还不知道有这号人——我离开这儿的时候不知道。”
 
-"是的，等你发现真相之后，你采取了行动。为什么？"少校的声音里第一次带上了些许感情。
+“是的，等你发现真相之后，你采取了行动。为什么？”少校的声音里第一次带上了些许感情。
 
-"因为我不喜欢他那一边的阵营。"
+“因为我不喜欢他那一边的阵营。”
 
 ===Original===
 "That single fact has saved your neck this time, Murdock. Step out of line once more, and nothing will help you. But just so we won't have to worry about that, suppose you ask a few of those questions."
@@ -1264,15 +1264,15 @@ Ross smiled thinly, an expression far removed and years older than his bashful b
 "You have us on a spot, Murdock. Because of your little expedition, we have to tell you more now than we tell any of our men before the final briefing. Listen, and then forget all of it except what applies to the job at hand.
 
 ===Chinese===
-"默多克，正是这一点救了你的命。再出一次格，谁也保不住你。不过为了让我们双方都不必为此操心，你不妨问出那些疑问。"
+“默多克，正是这一点救了你的命。再出一次格，谁也保不住你。不过为了让我们双方都不必为此操心，你不妨问出那些疑问。”
 
-"库尔特灌给我的那些话，有多少是真的？"罗斯脱口而出，"我是说关于射回时间之类的东西。"
+“库尔特灌给我的那些话，有多少是真的？”罗斯脱口而出，“我是说关于送回过去之类的东西。”
 
-"全是。"少校说得极轻，语气却令人深信不疑。
+“全是。”少校说得极轻，语气却令人深信不疑。
 
-"可是为什么——怎么做到的——"
+“可是为什么——怎么做到的——”
 
-"默多克，你给我们出了道难题。因为你那次小小的远征，我们现在不得不向你透露的东西，比我们告诉任何一个人的都要多——甚至超过最终简报时才会说的话。听着，除了与你即将执行的任务有关的内容之外，其余的你全都忘掉。
+“默多克，你给我们出了道难题。因为你那次小小的远征，我们现在不得不向你透露的东西，比我们告诉任何一个人的都要多——甚至超过最终简报时才会说的话。听着，除了与你即将执行的任务有关的内容之外，其余的你全都忘掉。
 
 ===Original===
 "The Reds shot up Sputnik and then Muttnik… When—? Twenty-five years ago. We got up our answers a little later. There were a couple of spectacular crashes on the moon, then that space station that didn't stay in orbit, after that—stalemate. In the past quarter century we've had no voyages into space, nothing that was prophesied. Too many bugs, too many costly failures. Finally we began to get hints of something big, bigger than any football roaming the heavens.
@@ -1284,13 +1284,13 @@ Ross stared at the major. Although he didn't see what all this had to do with ti
 "Either that the steps were kept strictly secret," he said slowly, "or that the result didn't rightfully belong to the man who said he discovered it."
 
 ===Chinese===
-"赤色分子先发射了斯普特尼克（Sputnik），接着又发射了'卫星'（Muttnik）……什么时候的事？二十五年前。我们稍后才给出回应。月球上发生了几次壮观的坠毁，然后是那个没能留在轨道上的空间站，此后——陷入僵局。过去四分之一个世纪里，我们再也没有进行过太空航行，一切都与预言背道而驰。太多的技术缺陷，太多代价高昂的失败。最终我们开始捕捉到某种巨大事物的端倪——比那些在天上到处跑的足球大得多的东西。
+“赤色分子先发射了斯普特尼克（Sputnik），接着又发射了‘穆特尼克’（Muttnik，戏指载狗卫星）……什么时候的事？二十五年前。我们稍后才给出回应。月球上发生了几次壮观的坠毁，然后是那个没能留在轨道上的空间站，此后——陷入僵局。过去四分之一个世纪里，我们再也没有进行过太空航行，一切都与预言背道而驰。太多的技术缺陷，太多代价高昂的失败。最终我们开始捕捉到某种巨大事物的端倪——比那些在天上到处跑的足球大得多的东西。
 
-"科学上的任何发现都是循序渐进的。另一个科学家可以沿着那些步骤追溯回去。但假设你面对一项成果，它表面上看来完全没有任何前期准备就突然出现了。你会作何猜测？"
+“科学上的任何发现都是循序渐进的。另一个科学家可以沿着那些步骤追溯回去。但假设你面对一项成果，它表面上看来完全没有任何前期准备就突然出现了。你会作何猜测？”
 
 罗斯盯着少校。虽然他看不出这一切跟时间跳跃有什么关系，但他感觉到凯尔加里斯在等待一个认真的回答，他的回答在某种意义上将决定别人对他的评判。
 
-"要么这些步骤被严格保密了，"他缓缓说道，"要么这项成果根本不属于声称发现它的那个人。"
+“要么这些步骤被严格保密了，“他缓缓说道，“要么这项成果根本不属于声称发现它的那个人。”
 
 ===Original===
 For the first time the major regarded him with approval. "Suppose this discovery was vital to your life—what would you do?"
@@ -1302,13 +1302,13 @@ For the first time the major regarded him with approval. "Suppose this discovery
 "Where did they get them? From another world?" Ross's imagination came to life. Had a successful space voyage been kept secret? Had there been contact made with another intelligent race?
 
 ===Chinese===
-少校第一次用赞许的目光看着他。"假设这项发现对你的生命至关重要——你会怎么做？"
+少校第一次用赞许的目光看着他。“假设这项发现对你的生命至关重要——你会怎么做？”
 
-"找到它的源头！"
+“找到它的源头！”
 
-"正是如此！过去五年里，对面的朋友们拿出了三项这样的发现。其中一项我们成功追溯到了源头，加以复制并加以利用，还做了一些我们自己的改进。另外两项仍然没有根，但它们与第一项之间存在着关联。我们现在正试图解决这个问题，而时间越来越紧迫了。出于某种原因，尽管赤色分子现在拥有了超级、超级精密的装置，他们还没有准备好使用它们。有时这些东西能正常运转，有时则完全失灵。一切迹象都表明，赤色分子正在试验的发现，从根本上说并非出自他们自己——"
+“正是如此！过去五年里，对面的朋友们拿出了三项这样的发现。其中一项我们成功追溯到了源头，加以复制并加以利用，还做了一些我们自己的改进。另外两项仍然没有根，但它们与第一项之间存在着关联。我们现在正试图解决这个问题，而时间越来越紧迫了。出于某种原因，尽管赤色分子现在拥有了超级、超级精密的装置，他们还没有准备好使用它们。有时这些东西能正常运转，有时则完全失灵。一切迹象都表明，赤色分子正在试验的发现，从根本上说并非出自他们自己——”
 
-"他们是从哪里搞到的？从另一个世界？"罗斯的想象力被激活了。难道一次成功的太空航行被保密了？他们是否已经与另一个智慧种族取得了接触？
+“他们是从哪里搞到的？从另一个世界？”罗斯的想象力被激活了。难道一次成功的太空航行被保密了？他们是否已经与另一个智慧种族取得了接触？
 
 ===Original===
 "In a way it's another world, but the world of time—not space. Seven years ago we got a man out of East Berlin. He was almost dead, but he lived long enough to record on tape some amazing data, so wild it was almost dismissed as the ravings of delirium. But that was after Sputnik, and we didn't dare disregard any hints from the other side of the Iron Curtain. So the recording was turned over to our scientists, who proved it had a core of truth.
@@ -1320,13 +1320,13 @@ For the first time the major regarded him with approval. "Suppose this discovery
 The major shook his head. "Not the future, the past."
 
 ===Chinese===
-"从某种意义上说是另一个世界，不过是时间的世界——不是空间的。七年前我们从东柏林救出了一个人。他差不多已经死了，但勉强活了足够长的时间，在磁带上录下了一些惊人的数据——那些数据太过离奇，几乎被当作谵妄胡话而丢在一边。但那是在斯普特尼克之后，我们不敢忽视来自铁幕另一边的任何线索。于是录音被交给了我们的科学家，他们证明其中有一个核心是真实的。
+“从某种意义上说是另一个世界，不过是时间的世界——不是空间的。七年前我们从东柏林救出了一个人。他差不多已经死了，但勉强活了足够长的时间，在磁带上录下了一些惊人的数据——那些数据太过离奇，几乎被当作谵妄胡话而丢在一边。但那是在斯普特尼克之后，我们不敢忽视来自铁幕另一边的任何线索。于是录音被交给了我们的科学家，他们证明其中有一个核心是真实的。
 
-"时间旅行在小说里写过；在其他场合则被视为不可能之事。然后我们发现赤色分子已经把它变成了现实——"
+“时间旅行在小说里写过；在其他场合则被视为不可能之事。然后我们发现赤色分子已经把它变成了现实——”
 
-"你是说，他们穿越到未来，把机器带回来用？"
+“你是说，他们穿越到未来，把机器带回来用？”
 
-少校摇了摇头。"不是未来，是过去。"
+少校摇了摇头。“不是未来，是过去。”
 
 ===Original===
 Was this an elaborate joke? Somewhat heatedly Ross snapped out the answer to that. "Look here, I know I haven't the education of your big brains, but I do know that the farther back you go into history the simpler things are. We ride in cars; only a hundred years ago men drove horses. We have guns; go back a little and you'll find them waving swords and shooting guys with bows and arrows—those that don't wear tin plate on them to stop being punctured—"
@@ -1338,13 +1338,13 @@ Ross disregarded the interruption. "Anyway"—he stuck doggedly to his point—"
 "That is a point which has baffled us for several years now," the major returned. "Only it is not *how* they are going to find it, but *where*. Because somewhere in the past of this world they have contacted a civilization able to produce weapons and ideas so advanced as to baffle our experts. We have to find that source and either mine it ourselves or close it off. As yet we're still trying to find it."
 
 ===Chinese===
-这是一个精心编排的笑话吗？罗斯带着几分火气脱口反驳道："听好了，我知道我没你们那些聪明脑袋瓜受过那么多教育，但我知道一件事：你往历史越深处走，事物就越简单。我们坐汽车出行；一百年前人们还在骑马。我们有枪；再往前一点，你看到的是一帮人挥舞刀剑，用弓箭射人——那些没在身上裹铁皮的家伙——"
+这是一个精心编排的笑话吗？罗斯带着几分火气脱口反驳道：“听好了，我知道我没你们那些聪明脑袋瓜受过那么多教育，但我知道一件事：你往历史越深处走，事物就越简单。我们坐汽车出行；一百年前人们还在骑马。我们有枪；再往前一点，你看到的是一帮人挥舞刀剑，用弓箭射人——那些没在身上裹铁皮的家伙——”
 
-"可箭终究还是射穿了他们，"阿什插话道，"看看阿金库尔（Agincourt）吧，小老弟，记住箭对法国铠甲骑士造成了什么。"
+“可箭终究还是射穿了他们，“阿什插话道，“看看阿金库尔（Agincourt）吧，小老弟，记住箭对法国铠甲骑士造成了什么。”
 
-罗斯没有理会这个打断。"总之——"他固执地坚持自己的观点——"你往过去走，事物就越简单。赤色分子能在历史上找到什么我们今天比不了的东西？"
+罗斯没有理会这个打断。“总之——“他固执地坚持自己的观点——“你往过去走，事物就越简单。赤色分子能在历史上找到什么我们今天比不了的东西？”
 
-"这个问题困扰了我们好几年，"少校回答道，"不过问题不在于他们*怎样*找到它，而在于*哪里*。因为在人类历史的某个遥远过去，他们接触到了一个文明——那个文明制造的武器和理念如此先进，连我们的专家都看不懂。我们必须找到那个源头，要么自己开采它，要么把它封锁。目前我们还在寻找。"
+“这个问题困扰了我们好几年，“少校回答道，“不过问题不在于他们*怎样*找到它，而在于*哪里*。因为在人类历史的某个遥远过去，他们接触到了一个文明——那个文明制造的武器和理念如此先进，连我们的专家都看不懂。我们必须找到那个源头，要么自己开采它，要么把它封锁。目前我们还在寻找。”
 
 ===Original===
 Ross shook his head. "It must be a long way back. Those guys who discover tombs and dig up old cities—couldn't they give you some hints? Wouldn't a civilization like that have left something we could find today?"
@@ -1354,11 +1354,11 @@ Ross shook his head. "It must be a long way back. Those guys who discover tombs 
 "The Greeks built in stone, wrote their books, kept their history to bequeath it to their successors, and so did the Romans. And on this side of the ocean the Incas, the Mayas, the unknown races before them, and the Aztecs of Mexico all built in stone and worked in metal. And stone and metal survive. But what if there had been an early people who used plastics and brittle alloys, who had no desire to build permanent buildings, whose tools and artifacts were meant to wear out quickly, perhaps for economic reasons? What would they leave us—considering, perhaps, that an ice age had intervened between their time and ours, with glaciers to grind into dust what little they did possess?
 
 ===Chinese===
-罗斯摇了摇头。"那肯定是很遥远的过去。那些发掘墓穴、挖掘古城的家伙——他们不能给你点线索吗？那样的文明总会留下一些我们今天能找到的东西吧？"
+罗斯摇了摇头。“那肯定是很遥远的过去。那些发掘墓穴、挖掘古城的家伙——他们不能给你点线索吗？那样的文明总会留下一些我们今天能找到的东西吧？”
 
-"这取决于，"阿什说，"是什么样的文明。埃及人用石头建造，宏伟壮观。他们使用铜、青铜和石头制成的工具和武器，而且他们很体贴地选择了干燥的气候环境，使遗物得以完好保存。肥沃新月地带的城市用泥砖建造，使用石头、铜和青铜工具。他们同样选择了一片气候有利于保留记忆的世界角落。
+“这取决于，“阿什说，“是什么样的文明。埃及人用石头建造，宏伟壮观。他们使用铜、青铜和石头制成的工具和武器，而且他们很体贴地选择了干燥的气候环境，使遗物得以完好保存。肥沃新月地带的城市用泥砖建造，使用石头、铜和青铜工具。他们同样选择了一片气候有利于保留记忆的世界角落。
 
-"希腊人用石头建造，著书立说，保存历史留给后人，罗马人也是如此。大洋这边，印加人、玛雅人、他们之前的不知名种族，以及墨西哥的阿兹特克人，全部用石头建造、用金属劳作。石头和金属得以存续。但如果曾经有一个早期民族，他们使用塑料和脆性合金，没有建造永久性建筑的意愿，他们的工具和器物注定会迅速报废——也许是出于经济原因？在冰河时代降临、冰川将他们仅有的一点遗迹碾成齑粉之后，他们还会留下什么给我们？
+“希腊人用石头建造，著书立说，保存历史留给后人，罗马人也是如此。大洋这边，印加人、玛雅人、他们之前的不知名种族，以及墨西哥的阿兹特克人，全部用石头建造、用金属劳作。石头和金属得以存续。但如果曾经有一个早期民族，他们使用塑料和脆性合金，没有建造永久性建筑的意愿，他们的工具和器物注定会迅速报废——也许是出于经济原因？在冰河时代降临、冰川将他们仅有的一点遗迹碾成齑粉之后，他们还会留下什么给我们？
 
 ===Original===
 "There is evidence that the poles of our world have changed and that this northern region was once close to being tropical. Any catastrophe violent enough to bring about a switch in the poles of this planet might well have wiped out all traces of a civilization, no matter how superior. We have good reason to believe that such a people must have existed, but we must find them.
@@ -1370,13 +1370,13 @@ Ross shook his head. "It must be a long way back. Those guys who discover tombs 
 "That is a question to which our psychologists are still trying to find the answer, my young friend. It seems that the majority of the people of the several nations linked together in this project have become too civilized. The reactions of most men to given sets of circumstances have become set in regular patterns and they cannot break that conditioning, or if personal danger forces them to change those patterns, they are afterward so adrift they cannot function at their highest potential. Teach a man to kill, as in war, and then you have to recondition him later.
 
 ===Chinese===
-"有证据表明，我们这个世界的极点曾经发生过偏移，而北方这片区域一度接近热带。任何足以导致地球极点切换的灾难，都很可能抹去一切文明的痕迹——无论它多么先进。我们有充分的理由相信这样一个民族必定存在过，但我们必须找到他们。
+“有证据表明，我们这个世界的极点曾经发生过偏移，而北方这片区域一度接近热带。任何足以导致地球极点切换的灾难，都很可能抹去一切文明的痕迹——无论它多么先进。我们有充分的理由相信这样一个民族必定存在过，但我们必须找到他们。
 
-"而且阿什是从怀疑派转变过来的——"少校从壁架上滑下来——"他是考古学家，就是你们所熟悉的那种发掘古墓的人，而且知道自己在说什么。我们必须在第一个金字塔之前、在第一批定居在底格里斯河畔的农民之前的时代去搜寻。但我们需要敌人替我们引路。这就是你上场的时候了。"
+“而且阿什是从怀疑派转变过来的——“少校从壁架上滑下来——“他是考古学家，就是你说的那种发掘古墓的人，而且知道自己在说什么。我们必须在第一个金字塔之前、在第一批定居在底格里斯河畔的农民之前的时代去搜寻。但我们需要敌人替我们引路。这就是你上场的时候了。”
 
-"为什么是我？"
+“为什么是我？”
 
-"这是我们的心理学家至今仍在试图回答的问题，我的年轻朋友。参与这个项目的多个国家的大多数人，似乎都变得过于文明了。大多数人对特定环境条件的反应已经固化为固定的模式，他们无法打破这种制约；或者即使个人危险迫使他们改变了这些模式，他们事后也会陷入迷茫，无法发挥出最高潜能。教会一个人杀戮——就像战争中那样——然后你还得重新调教他。
+“这是我们的心理学家至今仍在试图回答的问题，我的年轻朋友。参与这个项目的多个国家的大多数人，似乎都变得过于文明了。大多数人对特定环境条件的反应已经固化为固定的模式，他们无法打破这种制约；或者即使个人危险迫使他们改变了这些模式，他们事后也会陷入迷茫，无法发挥出最高潜能。教会一个人杀戮——就像战争中那样——然后你还得重新调教他。
 
 ===Original===
 "But during these same wars we also develop another type. He is the born commando, the secret agent, the expendable man who lives on action. There are not many of this kind, and they are potent weapons. In peacetime that particular collection of emotions, nerve, and skills becomes a menace to the very society he has fought to preserve during a war. He is pressured by the peaceful environment into becoming a criminal or a misfit.
@@ -1384,9 +1384,9 @@ Ross shook his head. "It must be a long way back. Those guys who discover tombs 
 "The men we send out from here to explore the past are not only given the best training we can possibly supply for them, but they are all of the type once heralded as the frontiersman. History is sentimental about that type—when he is safely dead—but the present finds him difficult to live with. Our time agents are misfits in the modern world because their inherited abilities are born out of season now. They must be young enough and possess a certain brand of intelligence to take the stiff training and to adapt, and they must pass our tests. Do you understand?"
 
 ===Chinese===
-"但在同样的战争中，我们也造就了另一种人。他是天生的突击队员、秘密特工、靠行动活着的可消耗之人。这种人并不多，却是威力巨大的武器。在和平时期，那一整套情感、胆识和技能反而成了威胁——威胁到他在战争中曾为之奋斗的那个社会。和平环境的压力将他推向犯罪，或使他成为格格不入的人。
+“但在同样的战争中，我们也造就了另一种人。他是天生的突击队员、秘密特工、靠行动活着的可消耗之人。这种人并不多，却是威力巨大的武器。在和平时期，那一整套情感、胆识和技能反而成了威胁——威胁到他在战争中曾为之奋斗的那个社会。和平环境的压力将他推向犯罪，或使他成为格格不入的人。
 
-"我们从这里派出去探索过去的人，不仅接受了我们所能提供的最好的训练，而且他们全都属于曾经被歌颂为'拓荒者'的那一类人。历史对这种人满怀感伤——在他安然死去之后；但活着的时候，人们会觉得他难以相处。我们的时间特工在现代世界里是格格不入的人，因为他们与生俱来的能力如今已生不逢时。他们必须足够年轻，具备某种特殊的智力才能承受高强度训练并加以适应，而且必须通过我们的测试。你明白了吗？"
+“我们从这里派出去探索过去的人，不仅接受了我们所能提供的最好的训练，而且他们全都属于曾经被歌颂为‘拓荒者’的那一类人。历史对这种人满怀感伤——在他安然死去之后；但活着的时候，人们会觉得他难以相处。我们的时间特工在现代世界里是格格不入的人，因为他们与生俱来的能力如今已生不逢时。他们必须足够年轻，具备某种特殊的智力才能承受高强度训练并加以适应，而且必须通过我们的测试。你明白了吗？”
 
 ===Original===
 Ross nodded. "You want crooks because they are crooks—"
@@ -1402,17 +1402,17 @@ The major gazed into space. "There is no operation which is foolproof. We have n
 The major shrugged. "This may be a long-term operation. We hope not, but there is no way of telling now. You will be in exile until we either find what we want or fail entirely. That is the last card I have to lay on the table." He stretched. "You're slated for training tomorrow. Think it over and then let us know your answer when the time comes. Meanwhile, you are to be teamed with Ashe, who will see to putting you through the course."
 
 ===Chinese===
-罗斯点了点头。"你们要罪犯是因为他们是罪犯——"
+罗斯点了点头。“你们要罪犯是因为他们是罪犯——”
 
-"不，不是因为他们是罪犯，而是因为他们是自己所处时代和地方的格格不入之人。默多克，我求你别以为我们这里是什么劳改营。如果你的测试不合格，你绝不会被招募。但一个在自己的时代可能被标记为杀人犯的人，在另一个时代也许会被视为英雄——这是个极端的例子，但千真万确。我们训练一个人，不仅让他能在被派去的那个时代生存下去，而且让他看起来就像那个时代的本地人——"
+“不，不是因为他们是罪犯，而是因为他们是自己所处时代和地方的格格不入之人。默多克，我求你别以为我们这里是什么劳改营。如果你的测试不合格，你绝不会被招募。但一个在自己的时代可能被标记为杀人犯的人，在另一个时代也许会被视为英雄——这是个极端的例子，但千真万确。我们训练一个人，不仅让他能在被派去的那个时代生存下去，而且让他看起来就像那个时代的本地人——”
 
-"哈迪（Hardy）呢？"
+“哈迪（Hardy）呢？”
 
-少校目光望向远方。"没有任何行动是万无一失的。我们从没说过我们不会遇到麻烦，或者这件事毫无危险。我们必须应对不同时代的本地人，如果运气好、碰上一次激烈的行动，还得对付赤色分子。他们怀疑我们在四处搜寻、追踪他们的踪迹。他们设法把库尔特·沃格尔（Kurt Vogel）安插到了我们中间。他的掩护身份和心理适应几乎天衣无缝。现在你明白了吧，默多克。你通过了我们的测试，在你执行第一次任务之前，我们会给你机会说是或不是。如果你说不、拒绝执行任务，那就意味着你必须成为流放者，留在这里。没有任何一个受过我们训练的人能重返正常生活——他太有可能被对方抓去盘问了。"
+少校目光望向远方。“没有任何行动是万无一失的。我们从没说过我们不会遇到麻烦，或者这件事毫无危险。我们必须应对不同时代的本地人，如果运气好、碰上一次激烈的行动，还得对付赤色分子。他们怀疑我们在四处搜寻、追踪他们的踪迹。他们设法把库尔特·沃格尔（Kurt Vogel）安插到了我们中间。他的掩护身份和心理适应几乎天衣无缝。现在你明白了吧，默多克。你通过了我们的测试，在你执行第一次任务之前，我们会给你机会说是或不是。如果你说不、拒绝执行任务，那就意味着你必须成为流放者，留在这里。没有任何一个受过我们训练的人能重返正常生活——他太有可能被对方抓去盘问了。”
 
-"永远不能？"
+“永远不能？”
 
-少校耸了耸肩。"这可能是一次长期行动。我们希望不是，但现在无从判断。在我们找到想要的东西或彻底失败之前，你都将被流放。这是我摊出的最后一张牌。"他伸了个懒腰。"你明天开始训练。好好想想，到时候给我们答复。在此期间，你将与阿什搭档，由他负责带你完成训练课程。"
+少校耸了耸肩。“这可能是一次长期行动。我们希望不是，但现在无从判断。在我们找到想要的东西或彻底失败之前，你都将被流放。这是我摊出的最后一张牌。”他伸了个懒腰。“你明天开始训练。好好想想，到时候给我们答复。在此期间，你将与阿什搭档，由他负责带你完成训练课程。”
 
 ===Original===
 It was a big hunk to swallow, but once down, Ross found it digestible. The training opened up a whole new world to him. Judo and wrestling were easy enough to absorb, and he thoroughly enjoyed the workouts. But the patient hours of archery practice, the strict instruction in the use of a long-bladed bronze dagger were more demanding. The mastering of one new language and then another, the intensive drill in unfamiliar social customs, the memorizing of strict taboos and ethics were difficult. Ross learned to keep records in knots on hide thongs and was inducted into the art of primitive bargaining and trade. He came to understand the worth of a cross-shaped tin ingot compared to a string of amber beads and some well-cured white furs. He now understood why he had been shown a traders' caravan during that first encounter with the purpose behind Operation Retrograde.
@@ -1422,7 +1422,7 @@ During the training days his feeling toward Ashe changed materially. A man could
 ===Chinese===
 这是一大块难以下咽的东西，但一旦吞了下去，罗斯发现它还是消化得了的。训练为他打开了一个全新的世界。柔道和摔跤学起来很容易，他十分享受那些训练。但耐心磨练的射箭课时、对长刃青铜匕首使用的严格指导，则要吃力得多。掌握一门新语言之后再学一门，对陌生社会习俗的高强度操练，以及对严格禁忌和伦理规范的记忆，都相当艰难。罗斯学会了用兽皮条上的绳结来记录账目，并被引入原始交易和贸易的艺术。他开始理解一枚十字形锡锭与一串琥珀珠子以及一些鞣制精良的白色毛皮之间的价值对比。他现在明白了为什么在那次关于逆行行动（Operation Retrograde）目的的初次接触中，他被展示了一支商队的场景。
 
-在训练期间，他对阿什的态度发生了实质性的转变。一个人不可能与另一个人如此紧密地共事却继续对他的态度心怀怨恨；要么彻底爆发，要么学会调适。阿什拥有极为丰富的实践知识，并毫无保留地传授以弥补他的无知，这让他对这个人产生了一种敬意——如果阿什能放下那副不带个人感情的效率外壳，这种敬意本可能发展为友谊。罗斯并没有试图打破他们之间的隔阂，主要因为他确信那道屏障存在的原因在于他是一个"志愿者"。这给了他一种奇怪的、他不愿去分析的新感觉。他一直对自己的档案引以为豪；现在他有时开始希望，那是一份完全不同类型的档案。
+在训练期间，他对阿什的态度发生了实质性的转变。一个人不可能与另一个人如此紧密地共事却继续对他的态度心怀怨恨；要么彻底爆发，要么学会调适。阿什拥有极为丰富的实践知识，并毫无保留地传授以弥补他的无知，这让他对这个人产生了一种敬意——如果阿什能放下那副不带个人感情的效率外壳，这种敬意本可能发展为友谊。罗斯并没有试图打破他们之间的隔阂，主要因为他确信那道屏障存在的原因在于他是一个“志愿者”。这给了他一种奇怪的、他不愿去分析的新感觉。他一直对自己的档案引以为豪；现在他有时开始希望，那是一份完全不同类型的档案。
 
 ===Original===
 Men came and went. Hodaki and his partner disappeared, as did Jansen and his. One lost track of time within that underground warren which was the base. Ross gradually discovered that the whole establishment covered a large area under an external crust of ice and snow. There were laboratories, a well-appointed hospital, armories which stocked weapons usually seen only in museums, but which here were free of any signs of age, and ready for use. There were libraries with mile upon mile of tape recordings as well as films. Ross could not understand everything he heard and saw, but he soaked up all he could so that once or twice, when drifting off to sleep at night, he thought of himself as a sponge which had nearly reached its total limit of absorption.
@@ -1454,23 +1454,23 @@ Ashe rounded on him swiftly, and Ross knew him well enough now to realize that h
 "That is just what you don't do, Murdock, not from this base, as you well know by now. You take no weapon from here which is not designed for the period in which your run lies. Just as you do not become embroiled while on that run in any action which might influence the course of history."
 
 ===Chinese===
-"青铜。"阿什有一天把一柄匕首掂在手里。匕首的握柄由深色兽角制成，上面镶嵌着精密排列的细小金色钉头纹饰，其光泽与刀刃不相上下。"默多克，你知道吗，青铜其实可以比钢铁更坚韧？要不是铁更加丰富、更容易冶炼，我们也许永远走不出青铜时代。铁更便宜、更容易找到，当第一个铁匠学会加工铁的时候，一种生活方式便告终结，另一种生活方式开始了。
+“青铜。”阿什有一天把一柄匕首掂在手里。匕首的握柄由深色兽角制成，上面镶嵌着精密排列的细小金色钉头纹饰，其光泽与刀刃不相上下。“默多克，你知道吗，青铜其实可以比钢铁更坚韧？要不是铁更加丰富、更容易冶炼，我们也许永远走不出青铜时代。铁更便宜、更容易找到，当第一个铁匠学会加工铁的时候，一种生活方式便告终结，另一种生活方式开始了。
 
-"是的，青铜对我们在这里很重要，制造青铜的铁匠也同样重要。在古代，铁匠是神圣的。我们知道他们将自己的技艺视为秘密，超越了地区、部落和种族的界限。铁匠在任何村庄都受欢迎，他的身体在道路上是安全的。事实上，道路本身受到众神的庇护；所有旅人在路上都能享有和平。那时天地辽阔，人烟稀少。部落不多也不大，猎人、农民、商人都有足够的生存空间。人与人之间的争夺远没有后来那么激烈，人们面对的主要是人与自然的搏斗——"
+“是的，青铜对我们在这里很重要，制造青铜的铁匠也同样重要。在古代，铁匠是神圣的。我们知道他们将自己的技艺视为秘密，超越了地区、部落和种族的界限。铁匠在任何村庄都受欢迎，他的身体在道路上是安全的。事实上，道路本身受到众神的庇护；所有旅人在路上都能享有和平。那时天地辽阔，人烟稀少。部落不多也不大，猎人、农民、商人都有足够的生存空间。人与人之间的争夺远没有后来那么激烈，人们面对的主要是人与自然的搏斗——”
 
-"没有战争？"罗斯问道，"那为什么要练弓箭和匕首？"
+“没有战争？”罗斯问道，“那为什么要练弓箭和匕首？”
 
-"战争不过是小规模的冲突，家族部落之间的争端罢了。至于弓箭——森林里有令人生畏的东西——巨型野兽、狼群、野猪——"
+“战争不过是小规模的冲突，家族部落之间的争端罢了。至于弓箭——森林里有令人生畏的东西——巨型野兽、狼群、野猪——”
 
-"洞熊？"
+“洞熊？”
 
-阿什疲惫而不耐地叹了口气。"默多克，把这话塞进你脑子里：历史比你以为的要漫长得多。洞熊和青铜武器的时代并不重合。不行，你得往回再走几千年，然后如果愚蠢到要去试试的话，就拿着燧石尖的矛去猎熊。"
+阿什疲惫而不耐地叹了口气。“默多克，把这话塞进你脑子里：历史比你以为的要漫长得多。洞熊和青铜武器的时代并不重合。不行，你得往回再走几千年，然后如果愚蠢到要去试试的话，就拿着燧石尖的矛去猎熊。”
 
-"或者带一把步枪去。"罗斯提出了一个他酝酿已久的建议。
+“或者带一把步枪去。”罗斯提出了一个他酝酿已久的建议。
 
 阿什猛地转向他，罗斯现在对他已经足够了解，立刻意识到他是真的不高兴了。
 
-"正是因为你不能那么做，默多克——从这座基地出发不行，这一点你现在很清楚。你不能从这里带走任何不属于你任务所处时代的武器。同样，在任务期间，你也不能卷入任何可能改变历史进程的行动中。"
+“正是因为你不能那么做，默多克——从这座基地出发不行，这一点你现在很清楚。你不能从这里带走任何不属于你任务所处时代的武器。同样，在任务期间，你也不能卷入任何可能改变历史进程的行动中。”
 
 ===Original===
 Ross went on polishing the blade he held. "What would happen if someone did break that rule?"
@@ -1496,25 +1496,25 @@ Ross fitted the blade he had been polishing into the wooden sheath on the belt. 
 He caught that glance Ashe shot at him, but he could not read its meaning. Annoyance? Impatience? He was still puzzling over it when the other turned abruptly and left him alone.
 
 ===Chinese===
-罗斯继续打磨着手里的刀刃。"如果有人真的违反了那条规则，会怎样？"
+罗斯继续打磨着手里的刀刃。“如果有人真的违反了那条规则，会怎样？”
 
-阿什放下了他一直在把玩的匕首。"我们不知道——我们真的不知道。到目前为止，我们只在边缘地带行动，避开任何我们能准确追溯其历史的区域。也许有一天——"他的目光落在一面武器架的墙壁上，但他显然并没有在看——"也许有一天我们能亲眼观看金字塔的崛起，目睹亚历山大大帝军队的行军……但还不是现在。我们远离历史，而且我们确信赤色分子也在做同样的事。这就像原子弹最初带来的那个老问题。没有人愿意打破平衡、承担后果。让我们找到他们的前哨站，然后我们会立即从所有其他任务中撤回我们的人。"
+阿什放下了他一直在把玩的匕首。“我们不知道——我们真的不知道。到目前为止，我们只在边缘地带行动，避开任何我们能准确追溯其历史的区域。也许有一天——“他的目光落在一面武器架的墙壁上，但他显然并没有在看——“也许有一天我们能亲眼观看金字塔的崛起，目睹亚历山大大帝军队的行军……但还不是现在。我们远离历史，而且我们确信赤色分子也在做同样的事。这就像原子弹最初带来的那个老问题。没有人愿意打破平衡、承担后果。让我们找到他们的前哨站，然后我们会立即从所有其他任务中撤回我们的人。”
 
-"是什么让所有人都如此确信他们有一个前哨站？他们有没有可能直接在主要源头那里活动，长官？"
+“是什么让所有人都如此确信他们有一个前哨站？他们有没有可能直接在主要源头那里活动，长官？”
 
-"有可能，但出于某种原因他们并没有这么做。至于我们是怎么知道这些的，那是情报。"阿什淡淡一笑。"不，那个源头所在的时间远比他们的中转站要早得多。但如果我们找到那个源头，就能追踪到他们。所以我们在合适的年代部署人手，尽人事听天命。默多克，你手里那件武器不错。你愿意真心实意地佩戴它吗？"
+“有可能，但出于某种原因他们并没有这么做。至于我们是怎么知道这些的，那是情报。”阿什淡淡一笑。“不，那个源头所在的时间远比他们的中转站要早得多。但如果我们找到那个源头，就能追踪到他们。所以我们在合适的年代部署人手，尽人事听天命。默多克，你手里那件武器不错。你愿意真心实意地佩戴它吗？”
 
 这个问题的语气抓住了罗斯全部的注意力。他的灰色眼睛对上了那双蓝色的眼睛。就是这一刻——终于来了。
 
-"马上就去？"
+“马上就去？”
 
-阿什拿起一条由链子串连起来的青铜板腰带，与罗斯之前在那个杀狼人身上见过的一模一样。他把腰带递给年轻人。"你可以随时进行试航——明天就行。"
+阿什拿起一条由链子串连起来的青铜板腰带，与罗斯之前在那个杀狼人身上见过的一模一样。他把腰带递给年轻人。“你可以随时进行试航——明天就行。”
 
-罗斯深吸了一口气。"去哪里——去什么时代？"
+罗斯深吸了一口气。“去哪里——去什么时代？”
 
-"一座后来将成为不列颠（Britain）的岛屿。什么时候？大约公元前两千年。比克尔人（Beaker traders）正在那里开设他们的站点。默多克，这是你的毕业考试。"
+“一座后来将成为不列颠（Britain）的岛屿。什么时候？大约公元前两千年。比克尔人（Beaker traders）正在那里开设他们的站点。默多克，这是你的毕业考试。”
 
-罗斯将打磨好的刀刃插入腰带上的木质刀鞘。"既然你说我行，我愿意一试。"
+罗斯将打磨好的刀刃插入腰带上的木质刀鞘。“既然你说我行，我愿意一试。”
 
 他捕捉到了阿什投来的那一瞥，却读不懂其中的含义。是恼怒？是不耐烦？他还满心疑惑时，对方已经猛地转身，留他独自一人了。
 
@@ -1528,9 +1528,9 @@ The Beaker people were an excellent choice for infiltration. They were not a clo
 They did not depend only upon the taboo of the trade road for their safety, for the Beakermen were master bowmen. A roving people, they pushed into new territory to establish posts, living amicably among peoples with far different customs—the Downs farmers, horse herders, shore-side fisherfolk.
 
 ===Chinese===
-他或许答应了，但罗斯发现，这并不意味着他会被立即送往早期的不列颠。阿什（Gordon Ashe）所说的"明天"其实是几天之后。掩护身份是比克尔商人（Beaker trader），罗斯的伪装一次又一次被专家们检查，确保每一个细节都准确无误，绝不能因部落人的疑心或罗斯自身的疏忽而暴露。
+他或许答应了，但罗斯发现，这并不意味着他会被立即送往早期的不列颠。阿什（Gordon Ashe）所说的“明天”其实是几天之后。掩护身份是比克尔商人（Beaker trader），罗斯的伪装一次又一次被专家们检查，确保每一个细节都准确无误，绝不能因部落人的疑心或罗斯自身的疏忽而暴露。
 
-比克尔人（Beaker people）是绝佳的渗透对象。他们不像某些种族意识强烈的部落那样，是一个紧密团结、对外人充满戒备、对任何偏离常规之处都高度警觉的氏族。他们靠贸易为生，在罗斯所处的时代留下了他们辽阔"帝国"的印记——从莱茵兰到西班牙，从巴尔干到不列颠，散布在零星墓葬群中的钟形杯便是明证。
+比克尔人（Beaker people）是绝佳的渗透对象。他们不像某些种族意识强烈的部落那样，是一个紧密团结、对外人充满戒备、对任何偏离常规之处都高度警觉的氏族。他们靠贸易为生，在罗斯所处的时代留下了他们辽阔“帝国”的印记——从莱茵兰到西班牙，从巴尔干到不列颠，散布在零星墓葬群中的钟形杯便是明证。
 
 他们的安全并不全靠贸易通道的禁忌来维系，因为比克尔人是顶尖的弓箭手。作为一个游牧民族，他们深入新的疆域建立贸易站，与习俗迥异的居民和平共处——丘陵农民、牧马人、海岸渔民。
 
@@ -1542,7 +1542,7 @@ He had no idea how the time transition was to be made, nor how one might step fr
 The transition itself was a fairly simple, though disturbing, process. One walked a short corridor and stood for an instant on a plate while the light centered there curled about in a solid core, shutting one off from floor and wall. Ross gasped for breath as the air was sucked out of his lungs. He experienced a moment of deathly sickness with the sensation of being lost in nothingness. Then he breathed again and looked through the dying wall of light to where Ashe waited.
 
 ===Chinese===
-罗斯和阿什通过了最后的检查。他们的头发还没长到需要编辫子的地步，但已经可以用皮质头带束在脑后了。粗布做的褶裙式束腰外衣，复刻的是从过去带回来的样品，贴在皮肤上又糙又不合身。但他们的链片式青铜腰带做工精良，手腕上系着的光滑弓护，还有弓本身，都堪称艺术品。阿什的圆形斗篷是Master Trader的蓝色标志，他脖子上佩戴的狼牙与琥珀珠交替穿成的项链更是财富的象征。罗斯在部落中地位较低，这一点不仅体现在他的红棕色斗篷上，还体现在他唯一的饰物——一枚铜手镯和一枚黑色玛瑙头的斗篷别针上。
+罗斯和阿什通过了最后的检查。他们的头发还没长到需要编辫子的地步，但已经可以用皮质头带束在脑后了。粗布做的褶裙式束腰外衣，复刻的是从过去带回来的样品，贴在皮肤上又糙又不合身。但他们的链片式青铜腰带做工精良，手腕上系着的光滑弓护，还有弓本身，都堪称艺术品。阿什的圆形斗篷是大商人（Master Trader）的蓝色标志，他脖子上佩戴的狼牙与琥珀珠交替穿成的项链更是财富的象征。罗斯在部落中地位较低，这一点不仅体现在他的红棕色斗篷上，还体现在他唯一的饰物——一枚铜手镯和一枚煤精头的斗篷别针上。
 
 他完全不知道时间跃迁将如何进行，也不知道怎样才能从西半球的极地一步跨到东方的不列颠岛屿。事实证明，这是一件相当复杂的事。
 
@@ -1568,7 +1568,7 @@ There was no real dawn; the sky lightened somewhat, but the drizzle continued. G
 They drew the dugout well up onto the shore and ran it into a shallow depression in the bank, heaping stones and brush about for its concealment. Then Ashe intently surveyed the surrounding country, seeking a landmark.
 
 ===Chinese===
-没有真正的黎明；天空稍稍亮了一些，但细雨仍在继续。远离海滩的冬季落叶林间露出片片绿色，但眼前的乡野给人一种未被驯服的蛮荒之感。罗斯从简报中得知，整个不列颠此时仍只有稀疏的定居点。第一波在此建立村庄的渔猎者，后来又迎来了其他入侵者——他们修建了宏大的墓葬，信奉复杂的宗教。小型的村寨堡垒由丘陵间的小路相连。"工坊"批量生产精良的燧石武器和工具，一门蓬勃发展的产业正在运转，尚未被比克尔商人进口的金属所取代。青铜仍然极为稀有且昂贵，只有村寨首领才可能拥有一把长匕首。就连罗斯箭袋里的箭头也是用燧石打制的。
+没有真正的黎明；天空稍稍亮了一些，但细雨仍在继续。远离海滩的冬季落叶林间露出片片绿色，但眼前的乡野给人一种未被驯服的蛮荒之感。罗斯从简报中得知，整个不列颠此时仍只有稀疏的定居点。第一波在此建立村庄的渔猎者，后来又迎来了其他入侵者——他们修建了宏大的墓葬，信奉复杂的宗教。小型的村寨堡垒由丘陵间的小路相连。“工坊”批量生产精良的燧石武器和工具，一门蓬勃发展的产业正在运转，尚未被比克尔商人进口的金属所取代。青铜仍然极为稀有且昂贵，只有村寨首领才可能拥有一把长匕首。就连罗斯箭袋里的箭头也是用燧石打制的。
 
 他们把独木舟拖上岸，推进河岸的一个浅坑里，堆上石块和灌木丛来掩藏。随后阿什仔细观察四周，寻找地标。
 
@@ -1580,7 +1580,7 @@ The rain squished in their hide boots, made sodden strings of their cloaps, plas
 Here Ashe turned eastward, stepping up the pace to a ground-covering trot. The peace of the road held—at least by day. By night only the most hardened and desperate outlaws would brave the harmful spirits roving in the dark.
 
 ===Chinese===
-"从这里往内陆走……"阿什使用的是比克尔人的语言，罗斯明白从现在起他不仅必须像商人一样生活，还必须像商人一样思考。所有其他记忆都必须被他所学的虚假记忆所覆盖；他必须关心当前的汇率和盈利的机会。两人正前往哥格哨站（Outpost Gog），阿什的首位搭档——了不起的桑福德（Sanford）——正在那里出色地扮演着自己的角色。
+“从这里往内陆走……”阿什使用的是比克尔人的语言，罗斯明白从现在起他不仅必须像商人一样生活，还必须像商人一样思考。所有其他记忆都必须被他所学的虚假记忆所覆盖；他必须关心当前的汇率和盈利的机会。两人正前往哥格哨站（Outpost Gog），阿什的首位搭档——了不起的桑福德（Sanford）——正在那里出色地扮演着自己的角色。
 
 雨水在他们的皮靴里吱嘎作响，把斗篷浸成一条条湿漉漉的布带，把编织帽紧紧贴在他们浓密的头发上。然而阿什却坚定不移地穿越这片土地，像是在走一条熟悉的路。他的自信在半英里内就得到了回报——他们来到一条连通小路上，路面被踩踏得严实，说明经常有人行走。
 
@@ -1612,7 +1612,7 @@ The black patch left by the fire, which had come from a ruin above, had spread d
 
 从上方某处废墟蔓延而来的大火留下的黑色焦痕，沿着谷地对面的山坡向下扩散。烧焦的木桩仍像骷髅中孤零零的牙齿一样矗立着，标示着这里曾经是某座哨所栅栏墙的一部分。但如今它们守护的只有一片荒芜，那令人窒息的恶臭正是从那里散发出来的。
 
-"我们的哨所？"罗斯低声问道。
+“我们的哨所？”罗斯低声问道。
 
 ===Original===
 Ashe nodded. He was studying the scene with an intent absorption which, Ross knew, would impress every important detail upon his mind. That the place had been burned was clear from the first. But why and by whom was a problem vital to the two lurking in the brush.
@@ -1626,7 +1626,7 @@ It took them almost an hour to cross the valley—an hour of hiding, casting abo
 
 他们花了将近一个小时才穿越谷地——一个小时的躲藏、试探、搜索。他们绕着被毁的哨所完整转了一圈，阿什站在一小片树丛的阴影里，搓掉手上的泥块，皱眉望着那些焦黑的木桩。
 
-"他们没有匆忙行事。或者说，即便匆忙了，袭击者事后也把行踪掩盖了——"罗斯试探着说。
+“他们没有匆忙行事。或者说，即便匆忙了，袭击者事后也把行踪掩盖了——“罗斯试探着说。
 
 ===Original===
 The older man shook his head. "Tribesmen would not have muddled a trail if they had won. No, this was no regular attack. There have been no signs of a war party coming or leaving."
@@ -1640,15 +1640,15 @@ The older man shook his head. "Tribesmen would not have muddled a trail if they 
 "Or we have made contact with the Reds in the wrong way!"
 
 ===Chinese===
-年长同伴摇了摇头。"如果是部落人赢了，他们不会把痕迹弄乱。不，这不是一次常规袭击。没有任何战争队伍来过的迹象。"
+年长同伴摇了摇头。“如果是部落人赢了，他们不会把痕迹弄乱。不，这不是一次常规袭击。没有任何战争队伍来过的迹象。”
 
-"那是什么？"罗斯追问。
+“那是什么？”罗斯追问。
 
-"首先可能是雷电——我们最好希望如此。或者——"阿什的蓝眼睛冷冽而阴沉，就像周围的乡野一样冰冷荒凉。
+“首先可能是雷电——我们最好希望如此。或者——“阿什的蓝眼睛冷冽而阴沉，就像周围的乡野一样冰冷荒凉。
 
-"或者——？"罗斯壮着胆子追问。
+“或者——？”罗斯壮着胆子追问。
 
-"或者我们以错误的方式与赤色分子（the Reds）接上了火！"
+“或者我们以错误的方式与赤色分子（the Reds）接上了火！”
 
 ===Original===
 Ross’s hand instinctively went to the dagger at his belt. Little help a dagger would be in an unequal struggle like this! They were only two in a thin web of men strung out through centuries of time with orders to seek out that which did not fit properly into the pattern of the past: to locate the enemy wherever in history or prehistory he had gone to earth. Had the Reds been searching, too, and was this first disaster their victory?
@@ -1664,9 +1664,9 @@ The time traders had their evidence when they at last ventured into what had bee
 
 当两位时间旅行者终于冒险进入哥格哨站的核心地带时，他们找到了证据。罗斯虽然在这类事情上缺乏经验，却不可能认错爆炸的痕迹。山顶上有一个弹坑，阿什站在离它一段距离的地方，审视着周围的碎片——焦木、黑石。
 
-"赤色分子？"
+“赤色分子？”
 
-"肯定是。这种破坏是炸药造成的。"
+“肯定是。这种破坏是炸药造成的。”
 
 ===Original===
 It was clear why Outpost Gog could not report the disaster. The attack had destroyed their one link with the post on this time level; the concealed communicator had gone up with the blast.
@@ -1680,11 +1680,11 @@ Ross gazed at the mess. "Dig?" he asked.
 ===Chinese===
 现在很清楚哥格哨站为什么无法报告这场灾难了。袭击摧毁了他们与这个时间层哨所之间唯一的联络通道；隐藏的通讯器随着爆炸一同化为乌有。
 
-"十一——"阿什的手指点了点宽腰带上的华丽扣环。"我们大约还有十天时间撑下去，"他补充道，"而且看来我们可以更好地利用这段时间，而不只是让你体验一下在出生前四千多年的地方行走是什么感觉。我们必须弄清楚——如果可能的话——这里发生了什么，以及为什么！"
+“十一——“阿什的手指点了点宽腰带上的华丽扣环。”我们大约还有十天时间撑下去，“他补充道，“而且看来我们可以更好地利用这段时间，而不只是让你体验一下在出生前四千多年的地方行走是什么感觉。我们必须弄清楚——如果可能的话——这里发生了什么，以及为什么！”
 
-罗斯望着那片废墟。"挖掘？"他问。
+罗斯望着那片废墟。“挖掘？”他问。
 
-"看来得挖一挖。"
+“看来得挖一挖。”
 
 ===Original===
 So they dug. Finally, black with charcoal smudges and sick with the evidences of death they had chanced upon, they collapsed on the cleanest spot they could find.
@@ -1698,11 +1698,11 @@ All except two of them had been true Beaker traders, including women and childre
 ===Chinese===
 于是他们开始挖掘。最后，两人浑身沾满炭灰，又因偶然发现的死亡迹象而恶心不已，瘫倒在能找到的最干净的地方。
 
-"他们一定是趁夜里袭击的，"阿什缓缓说道。"只有在夜里才能把这里的人一网打尽。人们不信任充满鬼魂的黑夜，我们的特工也照例遵从当地习俗。夜里一颗炸弹就能把哨所里的人全部消灭。"
+“他们一定是趁夜里袭击的，“阿什缓缓说道。”只有在夜里才能把这里的人一网打尽。人们不信任充满鬼魂的黑夜，我们的特工也照例遵从当地习俗。夜里一颗炸弹就能把哨所里的人全部消灭。”
 
 除了他们两人，其余全是真正的比克尔商人，包括妇女和儿童。比克尔贸易站都不大，而这个尤其小。袭击者消灭了大约二十人，其中十八个是无辜的受害者。
 
-"多久之前？"罗斯想知道。
+“多久之前？”罗斯想知道。
 
 ===Original===
 "Maybe two days. And this attack came without any warning, or Sandy would have sent a message. He had no suspicions at all; his last reports were all routine, which means that if they were on to him—and they must have been, judging by the results—he was not even aware of it."
@@ -1714,11 +1714,11 @@ Ashe looked at him. "We wash—no—" he corrected himself—"we don't! We go to
 So, covered with dirt, they walked along the trackway toward the neighboring village with a weariness they did not have to counterfeit.
 
 ===Chinese===
-"大概两天前。而且这次袭击没有任何预警，否则桑迪（Sandy）会发出讯息的。他完全没有察觉；他最后的报告都是例行公事，这意味着如果他们已经盯上他了——从结果来看一定如此——他自己根本不知道。"
+“大概两天前。而且这次袭击没有任何预警，否则桑迪（Sandy）会发出讯息的。他完全没有察觉；他最后的报告都是例行公事，这意味着如果他们已经盯上他了——从结果来看一定如此——他自己根本不知道。”
 
-"我们现在怎么办？"
+“我们现在怎么办？”
 
-阿什看着他。"我们去洗——不——"他纠正自己，"不洗！我们去诺德伦（Nodren）的村子。我们惊恐万分、悲痛欲绝。我们发现了亲人在诡异的情况下死于非命。我作为一个与这里有过往来的人，要去向认识我的人打听情况。"
+阿什看着他。“我们去洗——不——“他纠正自己，“不洗！我们去诺德伦（Nodren）的村子。我们惊恐万分、悲痛欲绝。我们发现了亲人在诡异的情况下死于非命。我作为一个与这里有过往来的人，要去向认识我的人打听情况。”
 
 于是，浑身沾满泥土，他们沿着小路朝邻近的村子走去，疲惫不堪——这份疲惫倒不必伪装。
 
@@ -1734,11 +1734,11 @@ Only the dog snapped and snarled. Ashe rubbed his forearm across his face, the g
 ===Chinese===
 那条狗最先发现了他们，也许是嗅到了他们。它是一条毛发粗糙的猎犬，龇牙咧嘴，像狼一样凶猛。但它比狼小，警告性的低吼之间夹杂着吠声。阿什从斗篷下取出弓，握在手中待命。
 
-"喂，有人要见诺德伦——山丘之主诺德伦！"
+“喂，有人要见诺德伦——山丘之主诺德伦！”
 
 只有那条狗还在咬牙咆哮。阿什用前臂抹了一把脸，这是一个疲惫而悲痛之人的动作，把灰烬和污垢抹成了一副骇人的面具。
 
-"谁要见诺德伦——？"有些词的发音带了不同的腔调，但罗斯还是能听懂。
+“谁要见诺德伦——？”有些词的发音带了不同的腔调，但罗斯还是能听懂。
 
 ===Original===
 "One who has hunted with him and feasted with him. The one who gave into his hand the friendship gift of the ever-sharp knife. It is Assha of the traders—"
@@ -1750,13 +1750,13 @@ Ashe remained where he was, facing into the bushes which hid the tribesman.
 "Who speaks for Nodren yet not with the voice of Nodren?" he demanded. "This is Assha who asks. We have drunk blood together and faced the white wolf and the wild boar in their fury. Nodren lets not others speak for him, for Nodren is a man and a chief!"
 
 ===Chinese===
-"一个曾与他一同狩猎、一同宴饮的人。一个曾把那把永不卷刃的友谊之刀交到他手中的人。我是商人阿莎（Assha）——"
+“一个曾与他一同狩猎、一同宴饮的人。一个曾把那把永不卷刃的友谊之刀交到他手中的人。我是商人阿莎（Assha）——”
 
-"离我们远点，不祥之人。你这被邪灵追猎的人。"最后一句是一声尖利的喊叫。
+“离我们远点，不祥之人。你这被邪灵追猎的人。”最后一句是一声尖利的喊叫。
 
 阿什站在原地，面对着隐藏部落人的灌木丛。
 
-"谁在替诺德伦说话，却用的不是诺德伦的声音？"他质问道。"是阿莎在问。我们曾共饮血酒，曾共同面对白狼和暴怒的野猪。诺德伦不让别人替他说话，因为诺德伦是一个男子汉，是一个首领！"
+“谁在替诺德伦说话，却用的不是诺德伦的声音？”他质问道。“是阿莎在问。我们曾共饮血酒，曾共同面对白狼和暴怒的野猪。诺德伦不让别人替他说话，因为诺德伦是一个男子汉，是一个首领！”
 
 ===Original===
 "And you are cursed!" A stone flew through the air, striking a rain pool and spattering mud on Ashe's boots. "Go and take your evil with you!"
@@ -1766,11 +1766,11 @@ Ashe remained where he was, facing into the bushes which hid the tribesman.
 "No war arrows between us, trader. *We* do not provoke the spirits of the hills. No fire comes from the sky at night to eat us up with a noise of many thunders. Lurgha speaks in such thunders; Lurgha's hand smites with such fire. You have the Wrath of Lurgha upon you, trader! Keep away from us lest Lurgha's wrath fall upon us also."
 
 ===Chinese===
-"你被诅咒了！"一块石头飞过空中，击中一个水坑，泥浆溅在阿什的靴子上。"带着你的邪恶滚远点！"
+“你被诅咒了！”一块石头飞过空中，击中一个水坑，泥浆溅在阿什的靴子上。“带着你的邪恶滚远点！”
 
-"降临在我族人身上的灾祸，是从诺德伦或他年轻人的手中发出的吗？贸易站和诺德伦的村镇之间射过战箭吗？所以你才躲在暗处，让阿莎看不到一个敢放话、敢扔石头的人的脸？"
+“降临在我族人身上的灾祸，是从诺德伦或他年轻人的手中发出的吗？贸易站和诺德伦的村镇之间射过战箭吗？所以你才躲在暗处，让阿莎看不到一个敢放话、敢扔石头的人的脸？”
 
-"我们之间没有战箭，商人。*我们*不招惹山丘上的邪灵。夜里没有火焰伴随着轰鸣的雷霆从天而降吞噬我们。卢尔加（Lurgha）的言语就是那雷声；卢尔加的惩戒就是那火焰。你身负卢尔加的愤怒，商人！离我们远点，免得卢尔加的怒火也降临到我们头上。"
+“我们之间没有战箭，商人。*我们*不招惹山丘上的邪灵。夜里没有火焰伴随着轰鸣的雷霆从天而降吞噬我们。卢尔加（Lurgha）的言语就是那雷声；卢尔加的惩戒就是那火焰。你身负卢尔加之怒，商人！离我们远点，免得卢尔加之怒也降临到我们头上。”
 
 ===Original===
 Lurgha was the local storm god, Ross recalled. The sound of thunder and fire coming out of the sky at night—the bomb! Perhaps the very method of attack on the post would defeat Ashe's attempt to learn anything from these neighbors. The superstitions of the people would lead them to shun both the site of the post and Ashe himself as cursed and taboo.
@@ -1782,9 +1782,9 @@ Lurgha was the local storm god, Ross recalled. The sound of thunder and fire com
 ===Chinese===
 罗斯想起来，卢尔加是当地的风暴之神。夜里从天而降的雷声和火焰——那是炸弹！也许正是这种袭击方式，反而会让阿什无法从这些邻居口中打听到任何消息。人们的迷信会让他们既回避哨所旧址，也将阿什本人视为受诅咒的禁忌之物。
 
-"如果卢尔加的愤怒真的降临到了阿莎身上，阿莎还会活着站在这条路上吗？"阿什用弓梢戳了戳地面。"但阿莎活着，你们看到了；阿莎在说话，你们听到了。用小孩子的胡话来回应他，简直是可笑——"
+“如果卢尔加之怒真的降临到了阿莎身上，阿莎还会活着站在这条路上吗？”阿什用弓梢戳了戳地面。“但阿莎活着，你们看到了；阿莎在说话，你们听到了。用小孩子的胡话来回应他，简直是可笑——”
 
-"邪灵就是那样与不幸之人行走、交谈的，"灌木丛里的人反驳道。"现在站在那里的也许只是阿莎的魂魄——"
+“邪灵就是那样与不幸之人行走、交谈的，“灌木丛里的人反驳道。”现在站在那里的也许只是阿莎的魂魄——”
 
 ===Original===
 Ashe made a sudden leap. There was a flurry of action behind the bush screen and he reappeared, dragging into the gray light of the rainy day a wriggling captive, whom he bumped without ceremony onto the beaten earth of the road.
@@ -1798,7 +1798,7 @@ The man was bearded, wearing his thick mop of black hair in a round topknot secu
 
 那人留着胡子，浓密的黑发盘成一个圆髻，用皮绳固定。他穿着一件兽皮束腰外衣，此刻已经乱七八糟，靠一条编织的穗带腰带系着。
 
-"嗬，原来就是快嘴拉尔（Lal of the Quick Tongue），大谈什么邪灵和卢尔加的愤怒！"阿什审视着他的俘虏。"听着，拉尔，既然你替诺德伦说话——我相信这会让诺德伦大吃一惊——你就继续告诉我关于夜空中卢尔加的愤怒的事，还有桑弗拉（Sanfra）——我的兄弟——以及我其他族人遭遇了什么。我是阿莎，你知道阿莎的愤怒，知道它是怎样吞噬了那个叫扭牙的亡命之徒和他的恶党。卢尔加的怒火炽热，但阿莎的愤怒也同样炽热。"阿什把脸扭曲成一种可怕的表情，拉尔扭动着身子，移开了目光。当这个部落人再次开口时，先前所有的权威和虚张声势都消失了。
+“嗬，原来就是快嘴拉尔（Lal of the Quick Tongue），大谈什么邪灵和卢尔加之怒！”阿什审视着他的俘虏。“听着，拉尔，既然你替诺德伦说话——我相信这会让诺德伦大吃一惊——你就继续告诉我关于夜空中卢尔加之怒的事，还有桑弗拉（Sanfra）——我的兄弟——以及我其他族人遭遇了什么。我是阿莎，你知道阿莎的愤怒，知道它是怎样吞噬了那个叫扭牙的亡命之徒和他的恶党。卢尔加之怒炽热，但阿莎的愤怒也同样炽热。”阿什把脸扭曲成一种可怕的表情，拉尔扭动着身子，移开了目光。当这个部落人再次开口时，先前所有的权威和虚张声势都消失了。
 
 ===Original===
 "Assha knows that I am as his dog. Let him not turn upon me his swift-cutting big knife, nor the arrows from his lightning bow. It was the Wrath of Lurgha which smote the place on the hill, first the thunder of his fist meeting the earth, and then the fire which he breathed upon those whom he would slay—"
@@ -1810,13 +1810,13 @@ The shaggy head shook an emphatic negative. "Assha knows that Lal is no chief wh
 "And if Lurgha came in the night, when all men keep to their homes and leave the outer world to the restless spirits, how did Nodren see his coming?"
 
 ===Chinese===
-"阿莎知道我不过是他的狗。请不要对他用那把锋利的大刀，也不要对准他那闪电般的弓箭。是卢尔加的愤怒打击了山丘上的那个地方，先是他的拳头撞击大地的雷霆，然后是他呼向那些他要惩罚之人的火焰——"
+“阿莎知道我不过是他的狗。请不要对他用那把锋利的大刀，也不要对准他那闪电般的弓箭。是卢尔加之怒打击了山丘上的那个地方，先是他的拳头撞击大地的雷霆，然后是他呼向那些他要惩罚之人的火焰——”
 
-"这些你亲眼看到了吗，拉尔？"
+“这些你亲眼看到了吗，拉尔？”
 
-那颗蓬乱的脑袋用力摇了摇。"阿莎知道，拉尔不是那种能直视卢尔加神力奇迹而保住双眼的首领。诺德伦亲自看到了这个奇迹——"
+那颗蓬乱的脑袋用力摇了摇。“阿莎知道，拉尔不是那种能直视卢尔加神力奇迹而保住双眼的首领。诺德伦亲自看到了这个奇迹——”
 
-"如果卢尔加在夜里降临，那时所有人都留在家中，把外面的世界留给躁动的邪灵，诺德伦又怎么看到他的到来？"
+“如果卢尔加在夜里降临，那时所有人都留在家中，把外面的世界留给躁动的邪灵，诺德伦又怎么看到他的到来？”
 
 ===Original===
 Lal crouched lower to the ground, his eyes darting to the bushes and the freedom they promised, then back to Ashe's firmly planted boots.
@@ -1828,9 +1828,9 @@ Lal crouched lower to the ground, his eyes darting to the bushes and the freedom
 ===Chinese===
 拉尔蹲得更低了，眼睛飞快地瞟向灌木丛——那里有他渴望的自由——然后又回到阿什那双稳稳站定的靴子上。
 
-"我不是首领，阿莎。我怎么可能知道诺德伦是以什么方式、出于什么原因看到了卢尔加的降临——？"
+“我不是首领，阿莎。我怎么可能知道诺德伦是以什么方式、出于什么原因看到了卢尔加的降临——？”
 
-"蠢货！"一个女人的声音从路边的灌木丛中传来，尖利地吐出这个词。"用直话跟阿莎说。如果他是个鬼魂，他会知道你没有说实话。如果他被卢尔加放过了……"她倒吸一口凉气，表示惊叹。
+“蠢货！”一个女人的声音从路边的灌木丛中传来，尖利地吐出这个词。“用直话跟阿莎说。如果他是个鬼魂，他会知道你没有说实话。如果他被卢尔加放过了……”她倒吸一口凉气，表示惊叹。
 
 ===Original===
 So urged, Lal mumbled sullenly, "It is said that there came a message for one to witness the Wrath of Lurgha in its descent upon the outlanders so that Nodren and the men of Nodren would truly know that the traders were cursed, and should be put to the spear should they come here again—"
@@ -1840,11 +1840,11 @@ So urged, Lal mumbled sullenly, "It is said that there came a message for one to
 "Ahee!" Lal lay flat on the ground, his hands over his ears.
 
 ===Chinese===
-被这样一催促，拉尔闷闷不乐地嘟囔道："据说有一条讯息传来，让一个人亲眼见证卢尔加对外来者的愤怒降临，好让诺德伦和诺德伦手下的人真正相信商人是被诅咒的，如果他们再来这里就该用长矛刺穿他们——"
+被这样一催促，拉尔闷闷不乐地嘟囔道：“据说有一条讯息传来，让一个人亲眼见证卢尔加对外来者的愤怒降临，好让诺德伦和诺德伦手下的人真正相信商人是被诅咒的，如果他们再来这里就该用长矛刺穿他们——”
 
-"这条讯息——是怎么传来的？卢尔加的声音是只在诺德伦一个人耳边响起，还是经由某个人的舌头传来？"
+“这条讯息——是怎么传来的？卢尔加的声音是只在诺德伦一个人耳边响起，还是经由某个人的舌头传来？”
 
-"哎呀！"拉尔趴在地上，双手捂住了耳朵。
+“哎呀！”拉尔趴在地上，双手捂住了耳朵。
 
 ===Original===
 "Lal is a fool and fears his own shadow as it skips before him on a sunny day!" Out of the bushes stepped a young woman, obviously of some importance in her own group. Walking with a proud stride, her eyes boldly met Ashe's. A shining disk hung about her neck on a thong, and another decorated the woven belt of her cloth tunic. Her hair was bound in a thread net fastened with jet pins.
@@ -1854,11 +1854,11 @@ So urged, Lal mumbled sullenly, "It is said that there came a message for one to
 "There has been death on your hill, Assha—" she sniffed—"you smell of it now—Lurgha's death. Those who come from that hill may well be some who no longer walk in their bodies." Cassca placed her fingers momentarily on Ashe's outstretched palm before she nodded. "No spirit are you, Assha, for all know that a spirit is solid to the eye, but not to the touch. So it would seem that you were not burned up by Lurgha, after all."
 
 ===Chinese===
-"拉尔就是个蠢货，大晴天里连自己的影子都怕！"一个年轻女子从灌木丛中走出来，显然在自己的群体中颇有地位。她迈着骄傲的步伐走来，目光大胆地迎上阿什的眼睛。一个闪亮的圆盘用皮绳挂在她脖子上，另一个装饰着她布质束腰外衣的编织腰带。她的头发编在网状发套里，用玛瑙别针固定。
+“拉尔就是个蠢货，大晴天里连自己的影子都怕！”一个年轻女子从灌木丛中走出来，显然在自己的群体中颇有地位。她迈着骄傲的步伐走来，目光大胆地迎上阿什的眼睛。一个闪亮的圆盘用皮绳挂在她脖子上，另一个装饰着她布质束腰外衣的编织腰带。她的头发编在网状发套里，用煤精别针固定。
 
-"我向卡斯卡（Cassca）致意，你是第一播种者（First Sower）。"阿什的语气中带着一种正式的礼节。"但卡斯卡为什么要躲着阿莎？"
+“我向卡斯卡（Cassca）致意，你是第一播种者（First Sower）。”阿什的语气中带着一种正式的礼节。“但卡斯卡为什么要躲着阿莎？”
 
-"你的山丘上死过人，阿莎——"她嗅了嗅，"你身上现在还有那股味道——卢尔加的死亡气息。从那座山丘上来的人，很可能已经不再是行走于肉体之中的活人了。"卡斯卡将手指短暂地放在阿什伸出的掌心上，然后点了点头。"你不是鬼魂，阿莎，因为所有人都知道鬼魂看着是实的，但摸不到。所以看来你毕竟没有被卢尔加烧死。"
+“你的山丘上死过人，阿莎——“她嗅了嗅，“你身上现在还有那股味道——卢尔加的死亡气息。从那座山丘上来的人，很可能已经不再是行走于肉体之中的活人了。”卡斯卡将手指短暂地放在阿什伸出的掌心上，然后点了点头。“你不是鬼魂，阿莎，因为所有人都知道鬼魂看着是实的，但摸不到。所以看来你毕竟没有被卢尔加烧死。”
 
 ===Original===
 "This matter of a message from Lurgha—" he prompted.
@@ -1866,9 +1866,9 @@ So urged, Lal mumbled sullenly, "It is said that there came a message for one to
 "It came out of the empty air in the hearing not only of Nodren, but also of Hangor, Effar, and myself, Cassca. For we stood at that time near the Old Place…" She made a curious gesture with the fingers of her right hand. "It will soon be the time of sowing, and though Lurgha brings sun and rain to feed the grain, yet it is in the Great Mother that the seed lies. Upon her business only women may go into the Inner Circle." She gestured again. "But as we met to make the first sacrifice there came music out of the air such as we have never heard, voices singing like birds in a strange tongue." Her face assumed an awesome expression. "Afterward a voice said that Lurgha was angered with the hill of the men-from-afar and that in the night he would send his Wrath against them, and that Nodren must witness this thing so that he could see what Lurgha did to those he would punish. So it was done by Nodren. And there was a sound in the air—"
 
 ===Chinese===
-"关于卢尔加发来讯息的事——"他追问。
+“关于卢尔加发来讯息的事——“他追问。
 
-"它从虚空中传来，听到的不仅有诺德伦，还有汉戈尔（Hangor）、埃法尔（Effar）和我——卡斯卡。因为我们当时正在圣地附近……"她用右手做了一个奇特的手势。"播种时节就要到了，虽然卢尔加带来阳光和雨水滋养谷物，但种子孕育在大地之母（Great Mother）的体内。唯有女性才能为她的事务进入内圈。"她又做了一个手势。"但我们正要举行第一次献祭时，空气中传来了从未听过的音乐，像鸟儿一样歌唱的声音，说着一种陌生的语言。"她的脸上浮现出敬畏的神情。"随后一个声音说，卢尔加对外来者之丘上的居民感到愤怒，他将在夜里降下他的愤怒惩罚他们，诺德伦必须亲眼见证此事，以便看到卢尔加是如何惩罚他要惩治之人的。诺德伦照做了。空中传来一种声响——"
+“它从虚空中传来，听到的不仅有诺德伦，还有汉戈尔（Hangor）、埃法尔（Effar）和我——卡斯卡。因为我们当时正在圣地附近……”她用右手做了一个奇特的手势。“播种时节就要到了，虽然卢尔加带来阳光和雨水滋养谷物，但种子孕育在大地之母（Great Mother）的体内。唯有女性才能为她的事务进入内圈。”她又做了一个手势。“但我们正要举行第一次献祭时，空气中传来了从未听过的音乐，像鸟儿一样歌唱的声音，说着一种陌生的语言。”她的脸上浮现出敬畏的神情。“随后一个声音说，卢尔加对外来者之丘上的居民感到愤怒，他将在夜里降下他的愤怒惩罚他们，诺德伦必须亲眼见证此事，以便看到卢尔加是如何惩罚他要惩治之人的。诺德伦照做了。空中传来一种声响——”
 
 ===Original===
 "What kind of a sound?" Ashe asked quietly.
@@ -1884,15 +1884,15 @@ So urged, Lal mumbled sullenly, "It is said that there came a message for one to
 He turned back the way they had come, and Ross fell in beside him as the woman watched them out of sight.
 
 ===Chinese===
-"什么样的声响？"阿什平静地问。
+“什么样的声响？”阿什平静地问。
 
-"诺德伦说是一种嗡嗡声，卢尔加的飞鸟的黑色身影遮在他和星星之间。接着是雷霆闪电对山丘的打击，诺德伦逃走了，因为卢尔加的愤怒是可怖之物。如今人们带着丰厚的供奉来到大地之母的圣地，祈求她能挡在他们和那愤怒之间。"
+“诺德伦说是一种嗡嗡声，卢尔加的飞鸟的黑色身影遮在他和星星之间。接着是雷霆闪电对山丘的打击，诺德伦逃走了，因为卢尔加之怒是可怖之物。如今人们带着丰厚的供奉来到大地之母的圣地，祈求她能挡在他们和那愤怒之间。”
 
-"阿莎感谢卡斯卡，大地之母的侍女。愿今年播种顺利、丰收满仓！"阿什最终说道，不再理会仍在路上趴着的拉尔。
+“阿莎感谢卡斯卡，大地之母的侍女。愿今年播种顺利、丰收满仓！”阿什最终说道，不再理会仍在路上趴着的拉尔。
 
-"你要离开这里吗，阿莎？"她问道。"因为我站在大地之母的庇护之手下，所以不害怕，但会有其他人为了卢尔加的荣耀而对你举起长矛。"
+“你要离开这里吗，阿莎？”她问道。“因为我站在大地之母的庇护之手下，所以不害怕，但会有其他人为了卢尔加的荣耀而对你举起长矛。”
 
-"我们走，再次感谢你，卡斯卡。"
+“我们走，再次感谢你，卡斯卡。”
 
 他转身朝来时的路走去，罗斯跟在他身旁，那女人目送他们消失在视野中。
 
@@ -1908,13 +1908,13 @@ He turned back the way they had come, and Ross fell in beside him as the woman w
 "She is the closest thing to a priestess that this tribe knows, and she serves a goddess older and more powerful than Lurgha﻿—the Mother Earth, the Great Mother, goddess of fertility and growth. Nodren's people believe that unless Cassca performs her mysteries and sows part of the first field in the spring there won't be any harvest. Consequently, she is secure in her office and doesn't fear the Wrath of Lurgha too much. These people are now changing from one type of worship to another, but some of Cassca's beliefs will persist clear down to our day, taking on the coating of 'magic' and a lot of other enameling along the way."
 
 ===Chinese===
-"卢尔加那只鸟——"罗斯说，一旦卡斯卡（Cassca）和拉尔（Lal）的身影看不见了，"会不会是一架飞机？"
+“卢尔加那只鸟——“一等卡斯卡（Cassca）和拉尔（Lal）走出视线，罗斯便说道，“会不会是一架飞机？”
 
-"听起来像，"他的同伴厉声答道。"如果赤色分子（the Reds）办事效率够高——也没有理由不这么想——那么联系多尔塔的镇子或蒙加的镇子都没有用了。关于卢尔加之怒（the Wrath of Lurgha）的公告大概也已经在那边宣布过了——对他们有利，对我们无益。"
+“听起来像，“他的同伴厉声答道。”如果赤色分子（the Reds）办事效率够高——也没有理由不这么想——那么联系多尔塔的镇子或蒙加的镇子都没有用了。关于卢尔加之怒（the Wrath of Lurgha）的公告大概也已经在那边宣布过了——对他们有利，对我们无益。”
 
-"卡斯卡看起来对卢尔加的诅咒不怎么当回事，不像那个人那么当真。"
+“卡斯卡看起来对卢尔加的诅咒不怎么当回事，不像那个人那么当真。”
 
-"她是这个部落所知的最接近女祭司的人，侍奉的是一位比卢尔加更古老、更强大的女神——大地之母（the Great Mother），丰饶与生长的女神。诺德伦（Nodren）的人相信，除非卡斯卡执行她的神秘仪式并在春天播种第一块田地的一部分，否则就不会有收成。因此，她的地位稳如磐石，并不怎么惧怕卢尔加之怒。这些人正处于从一种信仰向另一种信仰过渡的阶段，但卡斯卡的部分信念会一直延续到我们那个时代，沿途披上'巫术'以及其他种种外衣。"
+“她是这个部落所知的最接近女祭司的人，侍奉的是一位比卢尔加更古老、更强大的女神——大地之母（the Great Mother），丰饶与生长的女神。诺德伦（Nodren）的人相信，除非卡斯卡执行她的神秘仪式并在春天播种第一块田地的一部分，否则就不会有收成。因此，她的地位稳如磐石，并不怎么惧怕卢尔加之怒。这些人正处于从一种信仰向另一种信仰过渡的阶段，但卡斯卡的部分信念会一直延续到我们那个时代，沿途披上‘巫术’以及其他种种外衣。”
 
 ===Original===
 Ashe had been talking as a man talks to cover up furious thinking. Now he paused again and turned toward the sea. "We have to stick it out somewhere until the sub comes to pick us up. We'll need shelter."
@@ -1924,11 +1924,11 @@ Ashe had been talking as a man talks to cover up furious thinking. Now he paused
 "They may well be. Let the right men get to talking up a holy extermination of those upon whom the Wrath of Lurgha has fallen and we could be in for plenty of trouble. Some of those men are trained hunters and trackers, and the Reds may have planted an agent to report the return of anyone to our post. Just now we're about the most important time travelers out, for we know the Reds have appeared on this line. They must have a large post here, too, or they couldn't have sent a plane on that raid. You can't build a time transport large enough to take through a considerable amount of material. Everything used by us in this age has to be assembled on this side, and the use of all machines is limited to where they can not be seen by any natives. Luckily large sections of this world are mostly wilderness and unpopulated in the areas where we operate the base posts. So if the Reds have a plane, it was put together here, and that means a big post somewhere."
 
 ===Chinese===
-阿什（Ashe）说话的样子，像是一个人用说话来掩盖激烈的思考。此刻他又停下来，转向大海。"我们得找个地方撑到潜艇来接我们。需要一个遮蔽处。"
+阿什（Ashe）说话的样子，像是一个人用说话来掩盖激烈的思考。此刻他又停下来，转向大海。“我们得找个地方撑到潜艇来接我们。需要一个遮蔽处。”
 
-"那些部落人会来追我们吗？"
+“那些部落人会来追我们吗？”
 
-"很有可能。只要几个说得上话的人鼓吹对卢尔加之怒降临的人来一场神圣的围剿，我们就会有大麻烦。其中有些人是训练有素的猎人和追踪者，赤色分子也可能安插了一个眼线来监视有谁回到我们的哨所。眼下我们大概是最重要的时间旅行者了，因为我们知道赤色分子已经出现在这条时间线上。他们在这里一定也有一个大型据点，否则派不出飞机去搞那次突袭。你不可能造出一台足够大的时间传送装置，一次性运送大量物资。我们在这个时代使用的一切都得在这边组装，而且所有机器的使用都限于不会被任何原住民看到的地方。幸好这个世界的大部分地区都是荒无人烟的蛮荒之地，我们运行基地哨所的区域人烟稀少。所以如果赤色分子有飞机，它是在这边组装的，这意味着某处有一个大型据点。"
+“很有可能。只要几个说得上话的人鼓吹对卢尔加之怒降临的人来一场神圣的围剿，我们就会有大麻烦。其中有些人是训练有素的猎人和追踪者，赤色分子也可能安插了一个眼线来监视有谁回到我们的哨所。眼下我们大概是最重要的时间旅行者了，因为我们知道赤色分子已经出现在这条时间线上。他们在这里一定也有一个大型据点，否则派不出飞机去搞那次突袭。你不可能造出一台足够大的时间传送装置，一次性运送大量物资。我们在这个时代使用的一切都得在这边组装，而且所有机器的使用都限于不会被任何原住民看到的地方。幸好这个世界的大部分地区都是荒无人烟的蛮荒之地，我们运行基地哨所的区域人烟稀少。所以如果赤色分子有飞机，它是在这边组装的，这意味着某处有一个大型据点。”
 
 ===Original===
 Again Ashe was thinking aloud as he pushed ahead of Ross into the fringes of a wood. "Sandy and I scouted this territory pretty well last spring. There is a cave about half a mile to the west; it will shelter us for tonight."
@@ -1936,7 +1936,7 @@ Again Ashe was thinking aloud as he pushed ahead of Ross into the fringes of a w
 Ashe's plans would probably have been easily accomplished if the cave had been unoccupied. Without incident they came down into a hollow through which trickled a small stream, its banks laced with a thin edging of ice. Under Ashe's direction Ross collected an armload of firewood. He was no woodsman and his prolonged exposure to the chilling drizzle made him eager for even the very rough shelter of a cave, so eager that he plunged forward carelessly. His foot came down on a slippery patch of mud, sending him sprawling on his face. There was a growl, and a white bulk rushed him. The cloak, rucked up about his throat and shoulders, then saved his life, for only stout cloth was caught between those fangs.
 
 ===Chinese===
-阿什又在自言自语了，他领着罗斯走进一片树林的边缘。"去年春天我和桑福德（Sandy）把这片区域侦察得相当透了。西边大约半英里处有个洞穴，今晚够我们栖身。"
+阿什又在自言自语了，他领着罗斯走进一片树林的边缘。“去年春天我和桑福德（Sandy）把这片区域侦察得相当透了。西边大约半英里处有个洞穴，今晚够我们栖身。”
 
 如果洞穴没有被占据的话，阿什的计划本该轻而易举地完成。他们一路无事地走下一道山沟，沟底淌着一条小溪，溪岸镶着一层薄薄的冰边。在阿什的指挥下，罗斯收集了一抱柴火。他不是什么林中好手，长时间浸泡在冰冷的毛毛雨里让他对哪怕再简陋的洞穴也心生渴望，渴望到他鲁莽地向前冲去。脚底踩上一块滑腻的泥巴，整个人向前扑倒。一声低吼，一个白色庞然大物朝他猛扑过来。裹在喉咙和肩膀上的斗篷此刻救了他的命，因为只有结实的布料被那些尖牙咬住了。
 
@@ -1960,13 +1960,13 @@ Ross strung his with the cord he had been keeping dry within the breast folds of
 Ashe pulled away the torn tunic and exposed a nasty looking gash on the outside of his hip. He pressed his palm against the gaping wound and motioned Ross to scout ahead. "See if the cave is clear. We can't do anything until we know that."
 
 ===Chinese===
-一道红色的细流顺着他的大腿淌下来，那里束腰外衣的下摆被撕裂到了链式腰带处。他呼吸沉重，但除此之外一如既往地镇定。"这个季节它们有时候会成对猎食，"他说道。"把弓准备好——"
+一道红色的细流顺着他的大腿淌下来，那里束腰外衣的下摆被撕裂到了链式腰带处。他呼吸沉重，但除此之外一如既往地镇定。“这个季节它们有时候会成对猎食，“他说道。”把弓准备好——”
 
-罗斯用一直藏在束腰外衣胸襟内侧保持干燥的绳子给弓上了弦。他搭上一支箭，庆幸自己枪法还算过得去。手臂上的伤口随着动作阵阵刺痛，他注意到阿什并没有试图站起来。
+罗斯用一直藏在束腰外衣胸襟内侧保持干燥的绳子给弓上了弦。他搭上一支箭，庆幸自己箭法还算过得去。手臂上的伤口随着动作阵阵刺痛，他注意到阿什并没有试图站起来。
 
-"伤得重不重？"罗斯指着正沿着阿什大腿汇聚成一道溪流的血迹问道。
+“伤得重不重？”罗斯指着正沿着阿什大腿汇聚成一道溪流的血迹问道。
 
-阿什扯开撕裂的束腰外衣，露出髋部外侧一道触目惊心的伤口。他用手掌按住裂开的创面，示意罗斯往前侦查。"去看看洞穴是不是安全的。确认之前我们什么也做不了。"
+阿什扯开撕裂的束腰外衣，露出髋部外侧一道触目惊心的伤口。他用手掌按住裂开的创面，示意罗斯往前侦查。“去看看洞穴是不是安全的。确认之前我们什么也做不了。”
 
 ===Original===
 Reluctantly Ross followed the stream until he found the cave, a snug-looking place with an overhang to keep it dry. The unpleasant smell of a lair hung about its mouth. He chose a stone from the stream, chucked it into the dark opening, and waited. The stone rattled as it struck an inner wall, but there was no other sound. A second stone from a different angle followed the first, with the same results. Ross was now certain that the cave was unoccupied. Once they were inside with a fire going at the entrance, they could hope to keep it free of intruders. A little heartened, he cast about a bit upstream and then turned back to where he had left Ashe.
@@ -1980,11 +1980,11 @@ Reluctantly Ross followed the stream until he found the cave, a snug-looking pla
 ===Chinese===
 罗斯不情愿地沿溪而行，直到找到了那个洞穴。这地方看起来挺舒适，有岩檐遮雨。洞口弥漫着一股巢穴特有的恶臭。他从溪里捡起一块石头，扔进黑暗的洞口，然后等着。石头撞上内壁发出咔嗒声，再没有别的声响。第二块石头从不同角度紧跟着扔了进去，结果一样。罗斯现在确定洞穴没有被占据。等他们在里面生起一堆火，堵住入口，就能指望它免受侵扰了。他稍微振作了一些，在上游搜寻了一圈，然后转身回到留下阿什的地方。
 
-"不是公狼？"对方迎接他道。"这是头母的，而且快下崽了——"他用脚趾推了推白狼。他的双手按着一块布垫压在髋部，脸上笼罩着痛苦的阴影。
+“不是公狼？”对方迎接他道。“这是头母的，而且快下崽了——“他用脚趾推了推白狼。他的双手按着一块布垫压在髋部，脸上笼罩着痛苦的阴影。
 
-"洞穴里反正什么也没有。来看看你的伤吧……"罗斯放下弓，跪下来查看阿什的大腿伤。他自己手臂上的伤更像是一道刺痛的擦伤，但这道撕裂又深又狰狞。
+“洞穴里反正什么也没有。来看看你的伤吧……”罗斯放下弓，跪下来查看阿什的大腿伤。他自己手臂上的伤更像是一道刺痛的擦伤，但这道撕裂又深又狰狞。
 
-"第二层——腰带——"阿什咬着牙挤出几个字，罗斯打开对方青铜腰带上的暗扣，取出一个小药包。阿什苦着脸吞下了三粒。罗斯把另一粒药丸碾碎敷在他准备好的绷带上，等到最后一层笨拙的裹扎固定妥当，阿什才放松下来。
+“第二层——腰带——“阿什咬着牙挤出几个字，罗斯打开对方青铜腰带上的暗扣，取出一个小药包。阿什苦着脸吞下了三粒。罗斯把另一粒药丸碾碎敷在他准备好的绷带上，等到最后一层笨拙的裹扎固定妥当，阿什才放松下来。
 
 ===Original===
 "Let us hope that works," he commented a little bleakly. "Now come here where I can get my hands on you and let me see your scratch. Animal bites can be a nasty business."
@@ -1996,7 +1996,7 @@ They had surely had bad luck, he thought, but they were now undercover, had a fi
 They ate the bird, saltless, and with their fingers. Ross savored each greasy bite, licking his hands clean afterward while Ashe lay back on the improvised bed, his face gaunt in the half light of the fire.
 
 ===Chinese===
-"但愿这药管用，"他语气有些凄凉地说。"过来，让我看看你的伤。动物咬伤可不是闹着玩的。"
+“但愿这药管用，“他语气有些凄凉地说。”过来，让我看看你的伤。动物咬伤可不是闹着玩的。”
 
 两人互相包扎完伤口，抗感染药丸的苦味还留在舌头上。罗斯搀着阿什一瘸一拐地沿溪上游走向洞穴。他让年长的同伴留在外面，自己清理了洞穴的地面，然后用蕨草铺成一张床，尽可能让同伴躺得舒服些。罗斯一直渴望的火生起来了。他们脱下湿透的衣服挂起来晾干。罗斯用粘土裹住一只射中的鸟，塞进热炭底下烤。
 
@@ -2016,15 +2016,15 @@ Ross accepted that valuation with a new humbleness. He was only too well aware t
 "It is being tied up here," Ross filled in for him with some daring. "But look here, I'll take orders. This is your territory, and I'm green at the game. You tell me what to do, and I'll do it the best that I can." He glanced up to find Ashe surveying him intently, but as usual there was no readable expression on the other's brown face.
 
 ===Chinese===
-"我们离大海大约五英里。桑福德的设施已经毁了，没法联系基地了。我必须躺下养伤，不能再失血了。而且你在林子里也不太行——"
+“我们离大海大约五英里。桑福德的设施已经毁了，没法联系基地了。我必须躺下养伤，不能再失血了。而且你在林子里也不太行——”
 
 罗斯带着一种新的谦卑接受了这个评价。他再清楚不过了，如果不是阿什，倒在山谷里死去的就会是他而不是那头白狼。然而一种莫名的羞怯让他无法把感谢说出口。他能为对方的伤势做出的唯一补偿，就是为那个知道该做什么、也知道怎么做的男人充当手、脚和气力。
 
-"我们得去打猎——"他试探着说。
+“我们得去打猎——“他试探着说。
 
-"鹿，"阿什立刻接上。"不过这条溪流入海口的沼泽比内陆有更好的猎场。那只狼如果在这儿筑巢很久了，大型猎物早被她吓跑了。让我头疼的不是食物问题——"
+“鹿，“阿什立刻接上。”不过这条溪流入海口的沼泽比内陆有更好的猎场。那只狼如果在这儿筑巢很久了，大型猎物早被她吓跑了。让我头疼的不是食物问题——”
 
-"是被困在这里，"罗斯有些大胆地替他说了出来。"不过你听我说，我服从命令。这是你的地盘，我是个新手。你告诉我怎么做，我就尽全力去做。"他抬头望去，发现阿什正专注地打量着他，但和往常一样，那张棕色的脸上读不出任何表情。
+“是被困在这里，“罗斯有些大胆地替他说了出来。”不过你听我说，我服从命令。这是你的地盘，我是个新手。你告诉我怎么做，我就尽全力去做。“他抬头望去，发现阿什正专注地打量着他，但和往常一样，那张棕色的脸上读不出任何表情。
 
 ===Original===
 "The first thing to do is get the wolf's hide," Ashe said briskly. "Then bury the carcass. You'd better drag it up here to work on it. If her mate is hanging around, he might try to jump you."
@@ -2038,13 +2038,13 @@ He must have fallen asleep, for when he roused it was to see Ashe crawl over to 
 Surprisingly, Ashe settled back without a word, leaving Ross to sit by the fire, a fire he was very glad to have a moment or so later when a wailing howl sounded downwind. If this was not the white wolf's mate, then it was another of her kin who prowled the upper reaches of the small valley.
 
 ===Chinese===
-"第一件事是把狼皮剥下来，"阿什干脆地说。"然后把尸体埋了。你最好把它拖到这儿来处理。如果她的配偶在附近晃悠，可能会扑你。"
+“第一件事是把狼皮剥下来，“阿什干脆地说。”然后把尸体埋了。你最好把它拖到这儿来处理。如果她的配偶在附近晃悠，可能会扑你。”
 
-阿什为什么觉得有必要弄到狼皮，罗斯想不通，但他没有多问。他的剥皮工作花了四倍的时间，远不像记忆磁带上那个头发蓬乱的人干得那么利落。罗斯不得不在溪流里把自己冲洗干净，然后在尸体上堆石头做临时掩埋。等他拖着血淋淋的"战利品"回到洞穴时，阿什正闭眼躺着。罗斯如释重负地在自己的蕨草堆上坐下来，尽量不去理会手臂阵阵搏动的疼痛。
+阿什为什么觉得有必要弄到狼皮，罗斯想不通，但他没有多问。他的剥皮工作花了四倍的时间，远不像记忆磁带上那个头发蓬乱的人干得那么利落。罗斯不得不在溪流里把自己冲洗干净，然后在尸体上堆石头做临时掩埋。等他拖着血淋淋的“战利品”回到洞穴时，阿什正闭眼躺着。罗斯如释重负地在自己的蕨草堆上坐下来，尽量不去理会手臂阵阵搏动的疼痛。
 
 他一定是睡着了，因为醒来时看见阿什正爬向木柴堆，拨弄快要熄灭的火。罗斯生自己的气，抢在对方前面完成了这项活计。
 
-"回去，"他粗声说。"这是我的活。我不是故意失职的。"
+“回去，“他粗声说。”这是我的活。我不是故意失职的。”
 
 出乎意料的是，阿什二话没说就退回去了，留下罗斯守在火堆旁。过了没多久，顺风处传来一声凄厉的嚎叫，他无比庆幸有这堆火。那如果不是白狼的配偶，就是她的另一个同类在小山谷的上游游荡。
 
@@ -2074,7 +2074,7 @@ Then he knocked over a hare﻿—a fat giant of its race﻿—that stared at him
 For a long minute gray eyes stared into brown ones, and then Ross noted the other's bedraggled and tattered dress. The kilt-tunic smudged with mud, scorched and charred along one edge, was styled like his own. The fellow wore his hair fastened back with a band, unlike the topknot of the local tribesman.
 
 ===Chinese===
-那天早上罗斯有理由为自己的枪法感到骄傲。他的箭袋里大约有五六支较轻的箭杆，专门用来射鸟。这些箭装着针尖般锋利的轻质骨制箭头，而不像对付大型猎物用的那种精心削制、带恶毒倒刺的燧石箭头。不到几分钟，他就用脚爪串起了四只鸟。因为鸟群最初受惊飞起之后，又纷纷落下来继续觅食。
+那天早上罗斯有理由为自己的箭法感到骄傲。他的箭袋里大约有五六支较轻的箭杆，专门用来射鸟。这些箭装着针尖般锋利的轻质骨制箭头，而不像对付大型猎物用的那种精心削制、带恶毒倒刺的燧石箭头。不到几分钟，他就用脚爪串起了四只鸟。因为鸟群最初受惊飞起之后，又纷纷落下来继续觅食。
 
 接着他射中了一只野兔——一只肥硕的大块头——它厚颜无耻地蹲在草丛中盯着他。然而野兔在垂死挣扎中踢进了水塘，罗斯被迫离开掩护去捞取尸体。不过他保持着警觉，站起身来，匕首出鞘严阵以待，迎接那个分开灌木丛注视着他的人。
 
@@ -2092,15 +2092,15 @@ Ross, his dagger still ready, broke the silence first. "I am a believer in the f
 Not "Assha" but "Ashe!" Ross, though sure of that pronunciation, was still cautious. "You are from the hill place, where Lurgha smote with thunder and fire?"
 
 ===Chinese===
-罗斯握着匕首仍然戒备着，率先打破了沉默。"我是火与锻造金属的信徒，是攀升的太阳和流动的水的信徒。"他重复了比克尔人（Beakermen）的认亲话语。
+罗斯握着匕首仍然戒备着，率先打破了沉默。“我是火与锻造金属的信徒，是攀升的太阳和流动的水的信徒。”他重复了比克尔人（Beakermen）的认亲话语。
 
-"火在图尔登（Tulden）的恩典下温暖，金属由铁匠的奥秘锻造，太阳在没有我们帮助的情况下升起，谁能阻止水流？"陌生人的声音沙哑。现在罗斯有时间仔细打量对方了，他看到裸露肩膀上的深色瘀伤，一道鲜红的烧伤印记横过那人宽阔的胸膛。他试探着说出自己的推测。
+“火在图尔登（Tulden）的恩典下温暖，金属由铁匠的奥秘锻造，太阳在没有我们帮助的情况下升起，谁能阻止水流？”陌生人的声音沙哑。现在罗斯有时间仔细打量对方了，他看到裸露肩膀上的深色瘀伤，一道鲜红的烧伤印记横过那人宽阔的胸膛。他试探着说出自己的推测。
 
-"我是阿莎（Assha）的族人。我们回到了山丘——"
+“我是阿莎（Assha）的族人。我们回到了山丘——”
 
-"阿什！"
+“阿什！”
 
-不是"阿莎"，而是"阿什"！罗斯虽然确信那个发音，仍然保持谨慎。"你来自山丘的地方，卢尔加以雷霆与火焰打击的地方？"
+不是“阿莎”，而是“阿什”！罗斯虽然确信那个发音，仍然保持谨慎。“你来自山丘的地方，卢尔加以雷霆与火焰打击的地方？”
 
 ===Original===
 The man slid his long legs across the log which had been his shelter. The burn across his chest was not his only brand, for Ross noticed another red stripe, puffed and fiery looking, which swelled the calf of one leg. The man studied Ross closely, and then his fingers moved in a sign which to the uninitiated native might have been one for the warding off of evil, but which to Ross was the "thumbs up" of his own age.
@@ -2114,15 +2114,15 @@ He might really be what he seemed, but on the other hand, he could be a Red spy.
 "Bomb. The Reds must have spotted us, and we didn't have a chance. We weren't expecting any trouble. I'd been down to see about a missing burden donkey and was about halfway back up the hill when she hit. When I came to I was all the way down the hill with part of the fort on top of me. The rest﻿ ﻿… Well, you saw the place, didn't you?"
 
 ===Chinese===
-那人把长腿从充当掩体的原木上滑了下来。横过胸口的烧伤并非他唯一的伤痕，因为罗斯注意到另一道红色条纹，肿胀而火辣辣的，使一条腿的小腿鼓胀起来。那人仔细打量着罗斯，然后他的手指做了一个手势——在不明就里的当地人看来或许是驱邪的手势，但在罗斯眼里，那分明是他那个时代的"竖起大拇指"。
+那人把长腿从充当掩体的原木上滑了下来。横过胸口的烧伤并非他唯一的伤痕，因为罗斯注意到另一道红色条纹，肿胀而火辣辣的，使一条腿的小腿鼓胀起来。那人仔细打量着罗斯，然后他的手指做了一个手势——在不明就里的当地人看来或许是驱邪的手势，但在罗斯眼里，那分明是他那个时代的“竖起大拇指”。
 
-"桑福德（Sanford）？"
+“桑福德（Sanford）？”
 
-听到这个名字，那人摇了摇头。"麦克尼尔（McNeil），"他自报家门。"阿什在哪儿？"
+听到这个名字，那人摇了摇头。“麦克尼尔（McNeil），“他自报家门。”阿什在哪儿？”
 
-他可能确实如其表面所是，但另一方面，也可能是赤色分子的间谍。罗斯没有忘记库尔特（Kurt）。"发生了什么事？"他用一个问题挡回另一个问题。
+他可能确实如其表面所是，但另一方面，也可能是赤色分子的间谍。罗斯没有忘记库尔特（Kurt）。“发生了什么事？”他用一个问题挡回另一个问题。
 
-"炸弹。赤色分子一定发现了我们，我们毫无机会。我们没料到会有麻烦。我当时下去查看一头走失的驮驴，正往山上走了一半的时候，炸弹就落下来了。等我醒过来，人已经在山脚下，要塞的一部分压在我身上。其余的……你看到那个地方了，对吧？"
+“炸弹。赤色分子一定发现了我们，我们毫无机会。我们没料到会有麻烦。我当时下去查看一头走失的驮驴，正往山上走了一半的时候，炸弹就落下来了。等我醒过来，人已经在山脚下，要塞的一部分压在我身上。其余的……你看到那个地方了，对吧？”
 
 ===Original===
 Ross nodded. "What are you doing here?"
@@ -2136,13 +2136,13 @@ It all sounded logical enough. Still, with Ashe injured, Ross was taking no chan
 Ross went on. He was sure that the stranger was in no shape to race after him, and he would lay a muddled trail before he returned to the cave valley. If this man was a Red plant, he would have to reckon with one who had already met Kurt Vogel.
 
 ===Chinese===
-罗斯点了点头。"你在这里做什么？"
+罗斯点了点头。“你在这里做什么？”
 
-麦克尼尔疲倦地摊开双手，做了一个小小的无奈手势。"我试着跟诺德伦交涉，但他们把我用石头赶走了。我知道阿什要过来，希望能在海滩上截住他，但我来晚了。然后我想他可能会经过这里去跟潜艇联络，所以我就一直等，直到看见你。阿什在哪儿？"
+麦克尼尔疲倦地摊开双手，做了一个小小的无奈手势。“我试着跟诺德伦交涉，但他们把我用石头赶走了。我知道阿什要过来，希望能在海滩上截住他，但我来晚了。然后我想他可能会经过这里去跟潜艇联络，所以我就一直等，直到看见你。阿什在哪儿？”
 
-这一切听起来合情合理。然而阿什受了伤，罗斯不愿冒任何风险。他把匕首插回鞘中，捡起野兔。"待在这儿，"他告诉麦克尼尔，"我一会儿就回来——"
+这一切听起来合情合理。然而阿什受了伤，罗斯不愿冒任何风险。他把匕首插回鞘中，捡起野兔。“待在这儿，“他告诉麦克尼尔，“我一会儿就回来——”
 
-"可是——等等！阿什在哪儿，你这小子？我们得会合。"
+“可是——等等！阿什在哪儿，你这小子？我们得会合。”
 
 罗斯径自走了。他确信那个陌生人没有体力追他，他会在回到洞穴山谷之前布下一条迷惑人的路线。如果这家伙是赤色分子的内线，他将要面对的，是一个已经领教过库尔特·沃格尔（Kurt Vogel）的人。
 
@@ -2164,17 +2164,17 @@ Again Ross nodded. "And what you said about the Reds' planting someone here to w
 ===Chinese===
 布下那条迷惑路线花了不少时间。等罗斯回到阿什身边时，已经过了正午。阿什正坐在洞口的火堆旁，用匕首把一段小树苗削成拐杖。他赞许地打量了一下罗斯带回来的猎物，但一听到罗斯报告沼泽中的遭遇，就对食物失去了兴趣。
 
-"麦克尼尔——棕色头发、棕色眼睛、右眉毛笑的时候会朝发际线翘起的那位？"
+“麦克尼尔——棕色头发、棕色眼睛、右眉毛笑的时候会朝发际线翘起的那位？”
 
-"棕色头发和眼睛，没错——而且他根本没笑。"
+“棕色头发和眼睛，没错——而且他根本没笑。”
 
-"右上门牙断了一小块？"
+“右上门牙断了一小块？”
 
 罗斯闭上眼睛回想那人的模样。是的，前牙上确实有一小处缺口。他点了点头。
 
-"那就是麦克尼尔了。不是说你在没把握的情况下不带他回来做得不对。是什么让你这么警觉？库尔特？"
+“那就是麦克尼尔了。不是说你在没把握的情况下不带他回来做得不对。是什么让你这么警觉？库尔特？”
 
-罗斯又点了点头。"还有你说的，赤色分子可能在这里安排了人等我们。"
+罗斯又点了点头。“还有你说的，赤色分子可能在这里安排了人等我们。”
 
 ===Original===
 Ashe scratched the bristles on his chin. "Never underrate them﻿—we don't dare do that. But the man you met is McNeil, and we'd better get him here. Can you bring him?"
@@ -2188,13 +2188,13 @@ Ross moved around the fire. "Might as well. He didn't look too comfortable. And 
 He took the direct route back to the marsh, but this time no thread of smoke spiraled into the air. Ross hesitated. That shelter on the small island was surely the place where McNeil had holed up. Should he try to work his way out to it now? Or had something happened to the man while he was gone?
 
 ===Chinese===
-阿什挠了挠下巴上的胡茬。"永远不要低估他们——我们不敢。但你遇到的那个人确实是麦克尼尔，我们最好把他接到这儿来。你能带他来吗？"
+阿什挠了挠下巴上的胡茬。“永远不要低估他们——我们不敢。但你遇到的那个人确实是麦克尼尔，我们最好把他接到这儿来。你能带他来吗？”
 
-"我觉得他能走动，尽管那条腿不行。从他的讲述来看，他一直在四处活动。"
+“我觉得他能走动，尽管那条腿不行。从他的讲述来看，他一直在四处活动。”
 
-阿什心不在焉地咬了一口野兔肉，烫了舌头，低声骂了一句。"奇怪卡斯卡没跟我们提起他。除非她觉得承认他们赶走了他会惹麻烦，没这个必要。你现在就去？"
+阿什心不在焉地咬了一口野兔肉，烫了舌头，低声骂了一句。“奇怪卡斯卡没跟我们提起他。除非她觉得承认他们赶走了他会惹麻烦，没这个必要。你现在就去？”
 
-罗斯绕过火堆。"不如就现在去。他看起来不太好过。而且我敢说他饿了。"
+罗斯绕过火堆。“不如就现在去。他看起来不太好过。而且我敢说他饿了。”
 
 他沿原路返回沼泽，但这次没有一缕烟丝飘向空中。罗斯犹豫了。小岛上那个庇护所一定是麦克尼尔的藏身之处。他现在应该想办法过去看看吗？还是在他离开期间那个人出了什么事？
 
@@ -2210,9 +2210,9 @@ The tribesman did not try to struggle against Ross's hold, and Ross, gripping hi
 ===Chinese===
 又是那种预感灾祸的第六感——也许是某些人骨子里天生就有的——警醒了罗斯。他为什么突然转身退靠在一棵枝叶茂密的柳树上，他自己也说不清。然而，正因如此，那条原本要套住他脖子的皮绳套无害地打在了他的肩膀上。绳圈落在地上，他一脚踩住，然后只用了几秒钟就抓住绳子猛力一拽。拽着另一端的那个人猝不及防，被拉得扑倒在空地上。
 
-罗斯以前见过那张圆脸。"诺德伦镇的拉尔（Lal）。"他找到话来问候那个拿绳子的人，同时膝盖已经顶上了对方的下巴，震得拉尔松手掉了一把燧石刀。罗斯一脚把它踢进了柳树丛。"你在这里猎什么，拉尔？"
+罗斯以前见过那张圆脸。“诺德伦镇的拉尔（Lal）。”他找到话来问候那个拿绳子的人，同时膝盖已经顶上了对方的下巴，震得拉尔松手掉了一把燧石刀。罗斯一脚把它踢进了柳树丛。“你在这里猎什么，拉尔？”
 
-"商人！"声音虽然微弱，但透着一股火气。
+“商人！”声音虽然微弱，但透着一股火气。
 
 部落人没有试图挣脱罗斯的控制。罗斯抓着他的后颈，穿过一道灌木屏风来到一处凹地。幸好那里没有积水，因为麦克尼尔就躺在那个洼地的底部，双臂被紧紧反绑在身后，脚踝也绑在了一起，丝毫不顾他那条烧伤的腿的疼痛。
 
@@ -2229,29 +2229,29 @@ Ross whirled the rope which had been meant to bring him down around Lal. He lash
 McNeil massaged his wrists, took a step or two, and grimaced with pain. "Our friend seeks to be an obedient servant of Lurgha."
 
 ===Chinese===
-"这到底是怎么回事？"他一边给麦克尼尔（McNeil）解绑扶他起身，一边问道。
-麦克尼尔揉着手腕，试着走了两步，疼得直皱眉头。"咱们这位朋友想给卢尔加（Lurgha）当一条忠犬。"
+“这到底是怎么回事？”他一边给麦克尼尔（McNeil）解绑扶他起身，一边问道。
+麦克尼尔揉着手腕，试着走了两步，疼得直皱眉头。“咱们这位朋友想给卢尔加（Lurgha）当一条忠犬。”
 
 ===Original===
 Ross picked up his bow. "The tribe is out to hunt us?"
 "Lurgha has ordered—out of thin air again—that any traders who escaped are to be brought in and introduced to him personally at the sacrifice for the enrichment of the fields!"
 
 ===Chinese===
-罗斯拾起弓。"全族人都在追捕我们？"
-"卢尔加又从凭空发号施令了——凡是逃掉的商人，都得抓回来，在献祭仪式上亲自呈给他，好让田地丰饶！"
+罗斯拾起弓。“全族人都在追捕我们？”
+“卢尔加又从凭空发号施令了——凡是逃掉的商人，都得抓回来，在献祭仪式上亲自呈给他，好让田地丰饶！”
 
 ===Original===
 The old, old gift of blood and life at the spring sowing. Ross recalled grisly details from his cram lessons. Any wandering stranger or enemy tribesman taken in a raid before that day would meet such a fate. On unlucky years when people were not available a deer or wolf might serve. But the best sacrifice of all was a man. So Lurgha had decreed—from the air—that traders were his meat? What of Ashe? Let any hunter from the village track him down.
 
 ===Chinese===
-春播时节，献上鲜血与生命的古老仪式。罗斯从突击课程中回忆起那些血腥的细节：在那日之前捕获的任何流浪异乡人或敌对部落成员，都会落得这样的下场。不走运的年份若凑不齐活人，一头鹿或一匹狼也能凑数。但最好的祭品终究是人。所以卢尔加从空中降下旨意，说商人是他的肉？阿什怎么办？让村里的猎手去找他吧。
+春播时节，献上鲜血与生命的古老仪式。罗斯从突击课程中回忆起那些血腥的细节：在那日之前捕获的任何流浪异乡人或敌对部落成员，都会落得这样的下场。不走运的年份若凑不齐活人，一头鹿或一匹狼也能凑数。但最好的祭品终究是人。所以卢尔加从空中降下旨意，说商人是他的肉？阿什怎么办？万一村里的猎手追踪到他呢？
 
 ===Original===
 "We have to move fast," Ross told McNeil as he took up the rope which made a leading cord for Lal. Ashe would want to question the tribesman about this second order from Lurgha.
 Impatient as Ross was, he had to mend his pace to accommodate McNeil. The man from the hill post was close to the end of his strength. He had started off bravely enough, but now he wavered. Ross sent Lal ahead with a sharp push, ordering him to stay there, while he went to McNeil's aid. It was well into the afternoon before they came up the stream and saw the fire before the cave.
 
 ===Chinese===
-"我们得快点走，"罗斯对麦克尼尔说，一边拿起绳子当作牵拉尔的缰绳。阿什会想审问这个部落人，搞清楚卢尔加第二道命令的来龙去脉。
+“我们得快点走，“罗斯对麦克尼尔说，一边拿起绳子当作牵拉尔的缰绳。阿什会想审问这个部落人，搞清楚卢尔加第二道命令的来龙去脉。
 罗斯再心急，也不得不放慢脚步迁就麦克尼尔。这个从山上哨所来的人已经快要撑不住了。他起初走得很硬气，现在却开始晃悠。罗斯猛推了拉尔一把，命他到前面待着，然后折回去搀扶麦克尼尔。直到午后很晚，他们才沿溪流走回山洞，看见洞口前生着火。
 
 ===Original===
@@ -2259,20 +2259,20 @@ Impatient as Ross was, he had to mend his pace to accommodate McNeil. The man fr
 "Mischief." Ross helped McNeil within the cave and to the pile of brush which was his own bed. "He was hunting traders as a present for Lurgha."
 
 ===Chinese===
-"麦克纳！"阿什（Ashe）用本地名字招呼罗斯的同伴。"还有拉尔（Lal）。可你在这儿做什么，诺德伦（Nodren）镇上的拉尔？"
-"惹了祸。"罗斯扶麦克尼尔走进山洞，把他送到那堆枯枝旁——那是他自己的铺位。"他在猎捕商人，想献给卢尔加当礼物。"
+“麦克纳！”阿什（Ashe）用本地名字招呼罗斯的同伴。“还有拉尔（Lal）。可你在这儿做什么，诺德伦（Nodren）镇上的拉尔？”
+“惹了祸。”罗斯扶麦克尼尔走进山洞，把他送到那堆枯枝旁——那是他自己的铺位。“他在猎捕商人，想献给卢尔加当礼物。”
 
 ===Original===
 "So—" Ashe turned upon the tribesman—"and by whose word did you go hunting my kinsman, Lal? Was it Nodren's? Has he forgotten the blood bond between us? For it was in the name of Lurgha himself that that bond was made—"
 
 ===Chinese===
-"那么——"阿什转向部落人——"是谁派你来猎杀我的亲族的，拉尔？诺德伦吗？他忘了我们之间的血誓吗？那血誓正是以卢尔加本人的名义立下的——"
+“那么——“阿什转向部落人——“是谁派你来猎杀我的亲族的，拉尔？诺德伦吗？他忘了我们之间的血誓吗？那血誓正是以卢尔加本人的名义立下的——”
 
 ===Original===
 "Aaaah—" The tribesman squatted down against the wall where Ross had shoved him. Unable to hide his head in his arms, he brought his face down upon his knees so that only his shaggy topknot of hair was exposed. Ross realized, with stupefaction, that the little man was crying like a child, his hunched shoulders rising and falling with the force of his sobs. "Aaaah—" he wailed.
 
 ===Chinese===
-"啊——"部落人蹲在罗斯推他去的墙根下，双臂遮不住头，就把脸埋在膝盖里，只露出一蓬乱糟糟的发髻。罗斯惊愕地发现，这个小个子男人竟像个孩子一样哭了起来，佝偻的肩膀随着抽泣剧烈起伏。"啊——"他哀号道。
+“啊——“部落人蹲在罗斯推他去的墙根下，双臂遮不住头，就把脸埋在膝盖里，只露出一蓬乱糟糟的发髻。罗斯惊愕地发现，这个小个子男人竟像个孩子一样哭了起来，佝偻的肩膀随着抽泣剧烈起伏。”啊——“他哀号道。
 
 ===Original===
 Ashe allowed him a moment or two of noisy grief and then limped over to grasp his topknot and pull up his head. Lal's eyes were screwed tightly shut, but there were tears on his cheeks, and his mouth twisted in another wail.
@@ -2284,7 +2284,7 @@ Ashe allowed him a moment or two of noisy grief and then limped over to grasp hi
 "Be quiet!" Ashe shook him, but not too harshly. "Have you yet felt the bite of my sharp knife? Has an arrow holed your skin? You are alive, and you could be dead. Show that you are glad you live and continue to breathe by telling us what you know, Lal."
 
 ===Chinese===
-"安静！"阿什摇晃他，但没有太用力。"你尝过我利刃的滋味吗？箭头射穿过你的皮肉吗？你还活着，本来可以死的。告诉我你知道的一切，拉尔，以此证明你庆幸自己还活着，还能呼吸。"
+“安静！”阿什摇晃他，但没有太用力。“你尝过我利刃的滋味吗？箭头射穿过你的皮肉吗？你还活着，本来可以死的。告诉我你知道的一切，拉尔，以此证明你庆幸自己还活着，还能呼吸。”
 
 ===Original===
 The woman Cassca had displayed a measure of intelligence and ease at their meeting upon the road. But it was very plain that Lal was of different stuff, a simple man in whose head few ideas could find house room at one time. And to him the present was all black. Little by little they dragged the story out of him.
@@ -2302,7 +2302,7 @@ Lal was poor, so poor that he had never dared dream of owning for himself some o
 So when Nodren reported the end of the hill post under the storm fist of Lurgha, Lal had been impressed only to a point. He was still convinced it was none of his concern, and instead he began thinking of the treasures which might lie hidden in the destroyed buildings. It occurred to him that Lurgha's Wrath had been laid upon the men who had owned them, but perhaps it would not stretch to the fine things themselves. So he had gone secretly to the hill to explore.
 
 ===Chinese===
-所以当诺德伦报告山上哨所被卢尔加的风暴之拳摧毁时，拉尔只被触动了一点点。他仍然确信这与自己无关，反而开始盘算那些毁坏建筑里可能埋藏的财宝。他想到卢尔加的怒火（Lurgha's Wrath）是降在拥有者身上的，也许不会殃及那些精美物件本身。于是他偷偷上了山去搜寻。
+所以当诺德伦报告山上哨所被卢尔加的风暴之拳摧毁时，拉尔只被触动了一点点。他仍然确信这与自己无关，反而开始盘算那些毁坏建筑里可能埋藏的财宝。他想到卢尔加之怒（Lurgha's Wrath）是降在拥有者身上的，也许不会殃及那些精美物件本身。于是他偷偷上了山去搜寻。
 
 ===Original===
 What he had seen there had utterly converted him to a belief in the fury of Lurgha and he had been frightened out of his simple wits, fleeing without making the search he had intended. But Lurgha had seen him there, had read his impious thoughts……
@@ -2336,7 +2336,7 @@ Then Lurgha had told him to hunt down one of the evil traders who was hiding in 
 "Yet," Ashe said even more gently, "have you not served the Great Mother all these years, giving to her a portion of the first fruits even when the yield of your one field was small?"
 
 ===Chinese===
-"可是，"阿什说得更加轻柔，"你这些年来难道不是一直侍奉大地之母吗？即便你那一小块田收成寥寥，你也总把第一茬果实的一部分献给她。"
+“可是，“阿什说得更加轻柔，“你这些年来难道不是一直侍奉大地之母吗？即便你那一小块田收成寥寥，你也总把第一茬果实的一部分献给她。”
 
 ===Original===
 Lal stared at him, his woebegone face still smeared with tears. It took a second or two for the question to penetrate his fear-clouded mind. Then he nodded timidly.
@@ -2348,25 +2348,25 @@ Lal stared at him, his woebegone face still smeared with tears. It took a second
 "Has she not dealt with you well in return, Lal? You are a poor man, that is true. But you are not gaunt of belly, even though this is the thin season when men fast before the coming of the new harvest. The Great Mother watches over her own. And it is she who has brought you to us now. For this I say to you, Lal, and I, Assha of the traders, speak with a straight tongue. The Lurgha who struck our post, who spoke to you from the air, means you no good—"
 
 ===Chinese===
-"她待你不好吗，拉尔？你是个穷人，这不假。可你并不骨瘦如柴，即便眼下正是青黄不接、人们挨饿等待新收成的苦日子。大地之母照看着自己的子民。正是她把你带到了我们面前。所以我要对你说，拉尔，我——商人阿莎（Assha）——说的是真心话。那个摧毁我们哨所、从空中对你说话的卢尔加，对你没安好心——"
+“她待你不好吗，拉尔？你是个穷人，这不假。可你并不骨瘦如柴，即便眼下正是青黄不接、人们挨饿等待新收成的苦日子。大地之母照看着自己的子民。正是她把你带到了我们面前。所以我要对你说，拉尔，我——商人阿莎（Assha）——说的是真心话。那个摧毁我们哨所、从空中对你说话的卢尔加，对你没安好心——”
 
 ===Original===
 "Aaaah!" wailed Lal. "So do I know, Assha. He is of the blackness and the wandering spirits of the dark!"
 
 ===Chinese===
-"啊——！"拉尔哀号道。"这我知道，阿莎。他属于黑暗，属于黑暗中游荡的幽灵！"
+“啊——！”拉尔哀号道。“这我知道，阿莎。他属于黑暗，属于黑暗中游荡的幽灵！”
 
 ===Original===
 "Just so. Thus he is no kin to the mother, for she is of the light and of good things, of the new grain, and the newborn lambs for your flocks, of the maids who wed with men and bring forth sons to lift their fathers' spears, daughters to spin by the hearth and sow the yellow grain in the furrows. Lurgha's quarrel lies with us, Lal, not with Nodren nor with you. And we take upon us that quarrel." He limped into the outer air where the shadows of evening were beginning to creep across the ground.
 
 ===Chinese===
-"正是如此。所以他不是地母的亲属，因为地母属于光明和美好之物——新粮、羊群里新生的羔羊、嫁给男人并生下儿子举起父辈长矛的少女，还有在炉旁纺线、在沟垄里播撒金谷的女儿们。卢尔加的争端针对的是我们，拉尔，不是诺德伦，也不是你。我们把这份争端揽在自己身上。"他一瘸一拐地走到外面，暮色正开始在地面蔓延。
+“正是如此。所以他不是地母的亲属，因为地母属于光明和美好之物——新粮、羊群里新生的羔羊、嫁给男人并生下儿子举起父辈长矛的少女，还有在炉旁纺线、在沟垄里播撒金谷的女儿们。卢尔加的争端针对的是我们，拉尔，不是诺德伦，也不是你。我们把这份争端揽在自己身上。”他一瘸一拐地走到外面，暮色正开始在地面蔓延。
 
 ===Original===
 "Hear me, Lurgha," he called into the coming night, "I am Assha of the traders, and upon myself I take your hate. Not upon Lal, nor upon Nodren, nor upon the people who live in Nodren's town, shall your wrath lie. Thus do I say it!"
 
 ===Chinese===
-"听我说，卢尔加，"他朝着降临的夜色喊道，"我是商人阿莎，我把你的仇恨揽到自己身上。拉尔、诺德伦、诺德伦镇上的居民——你的怒火不许落在他们头上。我就是这样说的！"
+“听我说，卢尔加，“他朝着降临的夜色喊道，“我是商人阿莎，我把你的仇恨揽到自己身上。拉尔、诺德伦、诺德伦镇上的居民——你的怒火不许落在他们头上。我就是这样说的！”
 
 ===Original===
 Ross, noticing that Ashe concealed from Lal a wave of his hand, was prepared for some display meant to impress the tribesman. It came in a spectacular burst of green fire beyond the stream. Lal wailed again, but when that fire was followed by no other manifestation he ventured to raise his head once more.
@@ -2378,39 +2378,39 @@ Ross, noticing that Ashe concealed from Lal a wave of his hand, was prepared for
 "You have seen how Lurgha answered me, Lal. Toward me only will his wrath be turned. Now—" Ashe limped back and dragged out the white wolf skin, dropping it before Lal—"this you will give to Cassca that she may make a curtain for the Mother's home. See, it is white and so rare that the Mother will be pleased with such a fine gift. And you will tell her all that has chanced and how you believe in her powers over the powers of Lurgha, and the Mother will be well pleased with you. But you shall say nothing to the men of the village, for this quarrel is between Lurgha and Assha now and not for the meddling of others."
 
 ===Chinese===
-"你已经看到卢尔加怎么回应我了，拉尔。他的怒火只会转向我。现在——"阿什一瘸一拐地走回来，拽出那张白狼皮，丢在拉尔面前——"你把它交给卡斯卡，让她给地母的居所做一道帘子。看，它是白色的，这样稀罕，地母会喜欢这件好礼物的。你把发生的一切告诉她，告诉她你相信地母的力量胜过卢尔加的力量，地母会对你非常满意。但你不要对村里的人说半个字，因为这场争端现在只关乎卢尔加和阿莎，旁人不得插手。"
+“你已经看到卢尔加怎么回应我了，拉尔。他的怒火只会转向我。现在——“阿什一瘸一拐地走回来，拽出那张白狼皮，丢在拉尔面前——“你把它交给卡斯卡，让她给地母的居所做一道帘子。看，它是白色的，这样稀罕，地母会喜欢这件好礼物的。你把发生的一切告诉她，告诉她你相信地母的力量胜过卢尔加的力量，地母会对你非常满意。但你不要对村里的人说半个字，因为这场争端现在只关乎卢尔加和阿莎，旁人不得插手。”
 
 ===Original===
 He unfastened the rope which bound Lal's arms. Lal reached out a hand to the wolf skin, his eyes filled with wonderment. "This is a fine thing you give me, Assha, and the Mother will be pleased, for in many years she has not had such a curtain for her secret place. Also, I am but a little man; the quarrels of great ones are not for me. Since Lurgha has accepted your words this is none of my affair. Yet I will not go back to the village for a while—with your permission, Assha. For I am a man of loose and wagging tongue and oftentimes I speak what I do not really wish to say. So if I am asked questions, I answer. If I am not there to be asked such questions, I cannot answer."
 
 ===Chinese===
-他解开了绑住拉尔手臂的绳子。拉尔伸手摸向狼皮，眼中满是惊奇。"你给了我一件好东西，阿莎，地母会高兴的，因为她已经好多年没有这样一道帘子来装点她的秘所了。而且我只是个小人物，大人物的争端轮不到我掺和。既然卢尔加接受了你的话，这事就与我无关了。不过我想暂时不回村子——请你允许，阿莎。因为我这个人管不住舌头，常常说些自己并不真想说的话。人家问我，我就答；我不在那里被问，就没法答。"
+他解开了绑住拉尔手臂的绳子。拉尔伸手摸向狼皮，眼中满是惊奇。“你给了我一件好东西，阿莎，地母会高兴的，因为她已经好多年没有这样一道帘子来装点她的秘所了。而且我只是个小人物，大人物的争端轮不到我掺和。既然卢尔加接受了你的话，这事就与我无关了。不过我想暂时不回村子——请你允许，阿莎。因为我这个人管不住舌头，常常说些自己并不真想说的话。人家问我，我就答；我不在那里被问，就没法答。”
 
 ===Original===
 McNeil laughed, and Ashe smiled. "Well enough, Lal. Perhaps you are a wiser man than you think. But also I do not believe you should stay here."
 
 ===Chinese===
-麦克尼尔笑了，阿什也笑了。"很好，拉尔。也许你比自己想的更聪明。不过我也不认为你应该留在这里。"
+麦克尼尔笑了，阿什也笑了。“很好，拉尔。也许你比自己想的更聪明。不过我也不认为你应该留在这里。”
 
 ===Original===
 The tribesman was already nodding. "That do I say, too, Assha. You are now facing the Wrath of Lurgha, and with that I wish no part. Thus I shall go into the marsh for a while. There are birds and hares to hunt, and I shall work upon this fine skin so that when I take it to the Mother it shall indeed be a gift worth her smiles. Now, Assha, I would go before the night comes if it pleases you."
 
 ===Chinese===
-部落人已经在点头了。"这也是我的想法，阿莎。你现在要面对卢尔加的怒火，我不想沾边。所以我去沼泽里躲一阵子。那里有鸟和野兔可猎，我还要好好处理这张好皮子，等把它献给地母时，它得是一件值得她展颜的好礼物。现在，阿莎，如果你不介意，我想在天黑之前就走。"
+部落人已经在点头了。“这也是我的想法，阿莎。你现在要面对卢尔加之怒，我不想沾边。所以我去沼泽里躲一阵子。那里有鸟和野兔可猎，我还要好好处理这张好皮子，等把它献给地母时，它得是一件值得她展颜的好礼物。现在，阿莎，如果你不介意，我想在天黑之前就走。”
 
 ===Original===
 "Go with good fortune, Lal." Ashe stood apart while the tribesman ducked his head in a shy, awkward farewell to the others, pattering out into the valley.
 
 ===Chinese===
-"一路平安，拉尔。"阿什站在一旁，部落人羞涩而笨拙地朝其他人低了低头，啪嗒啪嗒地跑进了山谷。
+“一路平安，拉尔。”阿什站在一旁，部落人羞涩而笨拙地朝其他人低了低头，啪嗒啪嗒地跑进了山谷。
 
 ===Original===
 "What if they pick him up?" McNeil asked wearily.
 "I don't think they can," Ashe returned. "And what would you do—keep him here? If we tried that, he'd scheme to escape and try to turn the tables on us. Now he'll keep away from Nodren's village and out of sight for the time being. Lal's not too bright in some ways, but he's a good hunter. If he has reason for hiding out, it'll take a better hunter to track him. At least we know now that the Reds are afraid they did not make a clean sweep here. What happened, McNeil?"
 
 ===Chinese===
-"要是他们抓到他怎么办？"麦克尼尔疲惫地问。
-"我觉得不会，"阿什答道。"而且你打算怎么办——留他在这儿？硬留的话他会想办法逃跑，还会反咬我们一口。眼下他会远离诺德伦的村子，暂时不露面。拉尔有些方面是不太灵光，但他是个好猎手。他既然有理由躲藏，就得有个更厉害的猎手才追得到他。至少我们现在知道赤色分子（the Reds）担心他们没有把这里清理干净。麦克尼尔，到底发生了什么？"
+“要是他们抓到他怎么办？”麦克尼尔疲惫地问。
+“我觉得不会，“阿什答道。”而且你打算怎么办——留他在这儿？硬留的话他会想办法逃跑，还会反咬我们一口。眼下他会远离诺德伦的村子，暂时不露面。拉尔有些方面是不太灵光，但他是个好猎手。他既然有理由躲藏，就得有个更厉害的猎手才追得到他。至少我们现在知道赤色分子（the Reds）担心他们没有把这里清理干净。麦克尼尔，到底发生了什么？”
 
 ===Original===
 While he was telling his story in more detail both Ashe and Ross worked on his burns, making him comfortable. Then Ashe sat back as Ross prepared food.
@@ -2420,69 +2420,69 @@ While he was telling his story in more detail both Ashe and Ross worked on his b
 
 ===Chinese===
 麦克尼尔讲述更详细的经过时，阿什和罗斯一边处理他的烧伤，帮他舒服些。然后阿什靠回去，罗斯去准备食物。
-"他们是怎么发现哨所的？"阿什搓着下巴，对着火堆皱眉。
-"我能想到的唯一可能是他们截获了我们的哨所信号，定位了来源。这意味着他们追踪我们已经有一阵子了。"
-"最近有陌生人来过吗？"
+“他们是怎么发现哨所的？”阿什搓着下巴，对着火堆皱眉。
+“我能想到的唯一可能是他们截获了我们的哨所信号，定位了来源。这意味着他们追踪我们已经有一阵子了。”
+“最近有陌生人来过吗？”
 
 ===Original===
 McNeil shook his head. "Our cover wasn't broken that way. Sanford was a wonder. If I hadn't known better, I would have sworn he was born one of the Beaker folk. He had a network of informants running all the way from here into Brittany. Amazing how he was able to work without arousing any suspicions. I suppose his being a member of the smiths' guild was a big help. He could pick up a lot of news from any village where there was one at work. And I tell you," McNeil propped himself up on his elbow to exclaim more vehemently—"there wasn't a whisper of trouble from here clear across the channel and pretty far to the north. We were already sure the south was clean before we ever took cover as Beakers, especially since their clans are thick in Spain."
 
 ===Chinese===
-麦克尼尔摇摇头。"我们不是那样暴露的。桑福德（Sanford）简直是个奇才。要不是我早就了解情况，我真会发誓他生来就是比克尔人（Beaker folk）。他的线人网络从这里一直延伸到布列塔尼（Brittany）。他竟然能行事这么久而不引起丝毫怀疑，实在令人惊叹。我想他身为铁匠行会的成员帮了大忙。任何一个有铁匠铺的村庄，他都能打听到大量消息。我跟你们说，"麦克尼尔用胳膊肘撑起身来，说得更加激动——"从这里一直到海峡对岸，甚至北边很远的地方，一点麻烦的迹象都没有。我们装扮成比克尔人之前就已经确定南方很安全了，何况他们的氏族在西班牙（Spain）遍地都是。"
+麦克尼尔摇摇头。“我们不是那样暴露的。桑福德（Sanford）简直是个奇才。要不是我早就了解情况，我真会发誓他生来就是比克尔人（Beaker folk）。他的线人网络从这里一直延伸到布列塔尼（Brittany）。他竟然能行事这么久而不引起丝毫怀疑，实在令人惊叹。我想他身为铁匠行会的成员帮了大忙。任何一个有铁匠铺的村庄，他都能打听到大量消息。我跟你们说，“麦克尼尔用胳膊肘撑起身来，说得更加激动——“从这里一直到海峡对岸，甚至北边很远的地方，一点麻烦的迹象都没有。我们装扮成比克尔人之前就已经确定南方很安全了，何况他们的氏族在西班牙（Spain）遍地都是。”
 
 ===Original===
 Ashe chewed a broiled wing reflectively. "Their permanent base with the transport has to be somewhere within the bounds of the territory they hold in our own time."
 
 ===Chinese===
-阿什若有所思地嚼着一只烤翅膀。"他们的永久基地和运输工具，必定设在他们自己时代所控制的领土范围之内。"
+阿什若有所思地嚼着一只烤翅膀。“他们的永久基地和运输工具，必定设在他们自己时代所控制的领土范围之内。”
 
 ===Original===
 "They could plant it in Siberia and laugh at us," McNeil exploded. "No hope of our getting in there—"
 
 ===Chinese===
-"他们大可以把基地设在西伯利亚（Siberia），然后嘲笑我们根本进不去——"麦克尼尔愤愤地说。
+“他们大可以把基地设在西伯利亚（Siberia），然后嘲笑我们根本进不去——“麦克尼尔愤愤地说。
 
 ===Original===
 "No." Ashe threw the stripped bone into the fire and licked grease from his fingers. "Then they would be faced with the old problem of distance. If what they are exploiting lay within their modern boundaries, we would never have tumbled to the thing in the first place. What the Reds want must lie outside their twentieth century holdings, a slender point in our favor. Therefore they will plant their shift point as close to it as they can. Our transportation problem is more difficult than theirs will ever be.
 
 ===Chinese===
-"不会。"阿什把啃干净的骨头扔进火里，舔掉手指上的油脂。"那样他们就逃不掉距离的老问题。如果他们利用的东西在他们现代疆域之内，我们一开始就不会发现它。赤色分子想要的东西一定在他们二十世纪的领土之外，这是对我们有利的一点。所以他们会把转移点设得尽可能靠近目标。我们的运输难题比他们的要棘手得多。
+“不会。”阿什把啃干净的骨头扔进火里，舔掉手指上的油脂。“那样他们就逃不掉距离的老问题。如果他们利用的东西在他们现代疆域之内，我们一开始就不会发现它。赤色分子想要的东西一定在他们二十世纪的领土之外，这是对我们有利的一点。所以他们会把转移点设得尽可能靠近目标。我们的运输难题比他们的要棘手得多。
 
 ===Original===
 "You know why we chose the arctic for our base; it lies in a section of the world never populated by other than roving hunters. But I'll wager anything you want to name that their point is somewhere in Europe where they have people to contend with. If they are using a plane, they can't risk its being seen—"
 
 ===Chinese===
-"你知道我们为什么选北极做基地；那里除了游猎民族，从未有人定居过。但我敢打赌，他们的转移点在欧洲某处，那里有当地人可以差遣。如果他们用的是飞机，他们绝不敢冒险让人看见——"
+“你知道我们为什么选北极做基地；那里除了游猎民族，从未有人定居过。但我敢打赌，他们的转移点在欧洲某处，那里有当地人需要应付。如果他们用的是飞机，他们绝不敢冒险让人看见——”
 
 ===Original===
 "I don't see why not," Ross broke in. "These people couldn't possibly know what it was—Lurgha's bird—magic—"
 
 ===Chinese===
-"为什么不敢？"罗斯插嘴道。"这些原始人根本不可能知道那是什么——卢尔加的神鸟——魔法——"
+“为什么不敢？”罗斯插嘴道。“这些原始人根本不可能知道那是什么——卢尔加的神鸟——魔法——”
 
 ===Original===
 Ashe shook his head. "They must have the interference-with-history worry as much as we have. Anything of our own time has to be hidden or disguised in such a way that the native who may stumble upon it will never know it is man-made. Our sub is a whale to all appearances. Possibly their plane is a bird, but neither can bear too close an examination. We don't know what could result from a leak of real knowledge in this or any primitive time……how it might change history……"
 
 ===Chinese===
-阿什摇摇头。"他们一定跟我们一样担心干扰历史。我们时代的一切都必须隐藏或伪装，让偶然发现的当地人永远看不出是人造的。我们的潜艇（sub）外表像鲸鱼。他们的飞机大概伪装成鸟，但两者都经不起仔细检查。我们不知道在任何原始时代泄露真实知识会导致什么后果……历史可能会被怎样改写……"
+阿什摇摇头。“他们一定跟我们一样担心干扰历史。我们时代的一切都必须隐藏或伪装，让偶然发现的当地人永远看不出是人造的。我们的潜艇（sub）外表像鲸鱼。他们的飞机大概伪装成鸟，但两者都经不起仔细检查。我们不知道在任何原始时代泄露真实知识会导致什么后果……历史可能会被怎样改写……”
 
 ===Original===
 "But," Ross advanced what he believed to be the best argument against that reasoning, "suppose I handed Lal a gun and taught him to use it. He couldn't duplicate the weapon—the technology required lies so far beyond this age. These people couldn't reproduce such a thing."
 
 ===Chinese===
-"但是，"罗斯提出了他认为最有力的反驳，"假如我给拉尔一把枪，教他怎么用。他不可能复制这种武器——制造它需要的技术远远超前于这个时代。这些原始人造不出这样的东西。"
+“但是，“罗斯提出了他认为最有力的反驳，“假如我给拉尔一把枪，教他怎么用。他不可能复制这种武器——制造它需要的技术远远超前于这个时代。这些原始人造不出这样的东西。”
 
 ===Original===
 "True enough. On the other hand, don't belittle the ingenuity of the smiths or the native intelligence of men in any era. These tribesmen might not be able to reproduce your gun, but it would set them thinking along new lines. We might find that they would think our time right out of being. No, we dare not play tricks with the past. This is the same situation we faced immediately after the discovery of the atom bomb. Everybody raced to produce that new weapon and then sat around and shivered for fear we'd be crazy enough to use it on each other.
 
 ===Chinese===
-"确实如此。但另一方面，别小看了铁匠的巧思，也别小看任何时代人类与生俱来的智慧。这些部落人也许造不出你的枪，但它会让他们沿着全新的思路去想。我们可能会发现，他们一想就把我们这个时代想没了。不行，我们不敢在历史上动手脚。这跟原子弹刚发明后我们面临的情况一模一样。各国争先恐后地造出那种新武器，然后坐下来发抖，生怕有人疯到往彼此头上扔。
+“确实如此。但另一方面，别小看了铁匠的巧思，也别小看任何时代人类与生俱来的智慧。这些部落人也许造不出你的枪，但它会让他们沿着全新的思路去想。我们可能会发现，他们一想就把我们这个时代想没了。不行，我们不敢在历史上动手脚。这跟原子弹刚发明后我们面临的情况一模一样。各国争先恐后地造出那种新武器，然后坐下来发抖，生怕有人疯到往彼此头上扔。
 
 ===Original===
 "The Reds have made new discoveries which we have to match, or we will go under. But back in time we have to be careful, both of us, or perhaps destroy the world we do live in."
 
 ===Chinese===
-"赤色分子有了新的发现，我们必须跟上，否则就会被淘汰。可回到过去，我们双方都必须小心，否则说不定会毁掉我们自己生活的世界。"
+“赤色分子有了新的发现，我们必须跟上，否则就会被淘汰。可回到过去，我们双方都必须小心，否则说不定会毁掉我们自己生活的世界。”
 
 ===Original===
 "What do we do now?" McNeil wanted to know.
@@ -2490,9 +2490,9 @@ Ashe shook his head. "They must have the interference-with-history worry as much
 "So if we sit tight—if we can sit tight—" McNeil lay down again—"they will take us out. Meanwhile we have nine days."
 
 ===Chinese===
-"我们现在怎么办？"麦克尼尔问。
-"默多克（Murdock）和我来这里只是试运行，是他的测试。潜艇大约九天后来接我们。"
-"所以我们只要按兵不动——如果我们能按兵不动的话——"麦克尼尔又躺了下去——"他们就会把我们接走。同时我们有九天时间。"
+“我们现在怎么办？”麦克尼尔问。
+“默多克（Murdock）和我来这里只是试运行，是他的测试。潜艇大约九天后来接我们。”
+“所以我们只要按兵不动——如果我们能按兵不动的话——“麦克尼尔又躺了下去——“他们就会把我们接走。同时我们有九天时间。”
 
 ===Original===
 They spent three more days in the cave. McNeil was on his feet and impatient to leave before Ashe was able to hobble well enough to travel. Though Ross and McNeil took turns at hunting and guard duty, they saw no signs that the tribesmen were tracking them. Apparently Lal had done as he promised, withdrawing to the marsh and hiding there apart from his people.
@@ -2528,7 +2528,7 @@ Through the fog Ross could sense the eerie strangeness of the valley beyond the 
 The older man gestured the other two into cover. Ross obeyed willingly, though the dank drops of condensing fog dripped on his cloak and wet his face as he brushed against prickly-leafed shrubs. Here were walls of evergreen plants and dwarfed pines almost as if this tunnel of year-round greenery had been planted with some purpose in mind. Once his companions had concealed themselves, Ashe called, shrill but sweetly, with a bird's rising notes. Three times he made that sound before a figure moved in the fog, the rough gray-white of its long cloak melting in the wisps of mist.
 
 ===Chinese===
-年长的手势示意另外两人躲藏。罗斯顺从地照做了，尽管凝结的雾水滴落在斗篷上，带刺的灌木刮过他的脸庞。这里有常绿灌木和矮松形成的屏障，仿佛这条四季常青的通道是出于某种目的而栽种的。同伴们藏好之后，阿什发出一声尖锐而悦耳的鸟鸣般的呼唤，音调上扬。他连唤三次，雾中才出现一个身影，长长的斗篷灰白粗粝，融入丝丝雾气之中。
+年长者打了个手势示意另外两人躲藏。罗斯顺从地照做了，尽管凝结的雾水滴落在斗篷上，带刺的灌木刮过他的脸庞。这里有常绿灌木和矮松形成的屏障，仿佛这条四季常青的通道是出于某种目的而栽种的。同伴们藏好之后，阿什发出一声尖锐而悦耳的鸟鸣般的呼唤，音调上扬。他连唤三次，雾中才出现一个身影，长长的斗篷灰白粗粝，融入丝丝雾气之中。
 
 ===Original===
 Down that green tunnel, out of the heart of the valley, the other came, a loop of cloak concealing the entire figure. It halted right in back of the arch and Ashe, making a gesture to the others to stay where they were, faced the muffled stranger.
@@ -2541,8 +2541,8 @@ Down that green tunnel, out of the heart of the valley, the other came, a loop o
 "Outland stranger who is under the Wrath of Lurgha," the other mocked him in the voice of Cassca. "What do you want, outlander, that you dare to come here where no man may enter?"
 
 ===Chinese===
-"地母的手与脚，播种可收获之物的人——"
-"蒙卢尔加怒火的异乡人，"对方用卡斯卡的声调嘲讽道。"你想要什么，异乡人，竟敢闯入此等无人可进之地？"
+“地母的手与脚，播种可收获之物的人——”
+“蒙卢尔加怒火的异乡人，“对方用卡斯卡的声调嘲讽道。”你想要什么，异乡人，竟敢闯入此等无人可进之地？”
 
 ===Original===
 "That which you know. For on the night when Lurgha came you also saw—"
@@ -2550,15 +2550,15 @@ Ross heard the hiss of a sharply drawn breath. "How knew you that, outlander?"
 "Because you serve the Mother and you are jealous for her and her service. If Lurgha is a mighty god, you wanted to see his acts with your own eyes."
 
 ===Chinese===
-"你知道的那件事。因为卢尔加降临的那夜，你也看见了——"
-罗斯听到一声急促的倒吸气。"你怎么知道的，异乡人？"
-"因为你侍奉地母，你为她和她的福祉而忧心。如果卢尔加是强大的神，你会想亲眼见证他的作为。"
+“你知道的那件事。因为卢尔加降临的那夜，你也看见了——”
+罗斯听到一声急促的倒吸气。“你怎么知道的，异乡人？”
+“因为你侍奉地母，你为她和她的福祉而忧心。如果卢尔加是强大的神，你会想亲眼见证他的作为。”
 
 ===Original===
 When she finally answered, there was anger as well as frustration in her voice. "And you know of my shame then, Assha. For Lurgha came—on a bird he came, and he did even as he said he would. So now the village will make offerings to Lurgha and beg his favor, and the Mother will no more have those to harken to her words and offer her the first fruits—"
 
 ===Chinese===
-当她终于回答时，声音里既有愤怒也有挫败。"那你知道我的耻辱了，阿莎。卢尔加来了——他乘着一只鸟来的，而且确实如他所说做了。如今村里人要向卢尔加献祭、乞求他的恩惠，地母将不再有人聆听她的话语、向她献上第一茬果实——"
+当她终于回答时，声音里既有愤怒也有挫败。“那你知道我的耻辱了，阿莎。卢尔加来了——他乘着一只鸟来的，而且确实如他所说做了。如今村里人要向卢尔加献祭、乞求他的恩惠，地母将不再有人聆听她的话语、向她献上第一茬果实——”
 
 ===Original===
 "But from whence came this bird which was Lurgha, can you tell me that, she who waits upon the Mother?"
@@ -2566,15 +2566,15 @@ When she finally answered, there was anger as well as frustration in her voice. 
 "Perhaps it does. Only tell me."
 
 ===Chinese===
-"可那只化身为卢尔加的鸟从哪个方向来，你能告诉我吗，侍奉地母的人？"
-"卢尔加从哪个方向来有什么区别？这不会增减他的力量。"卡斯卡移步到拱门下。"或者这在某种奇怪的意义上会有影响，阿莎？"
-"也许会。只管告诉我。"
+“可那只化身为卢尔加的鸟从哪个方向来，你能告诉我吗，侍奉地母的人？”
+“卢尔加从哪个方向来有什么区别？这不会增减他的力量。”卡斯卡移步到拱门下。“或者这在某种奇怪的意义上会有影响，阿莎？”
+“也许会。只管告诉我。”
 
 ===Original===
 She turned slowly and pointed over her right shoulder. "From that way he came, Assha. Well did I watch, knowing that I was the Mother's and that even Lurgha's thunderbolts could not eat me up. Does knowing that make Lurgha smaller in your eyes, Assha? When he has eaten up all that is yours and your kin with it?"
 
 ===Chinese===
-她慢慢转过身，右肩一扬指了个方向。"他从那个方向来，阿莎。我看得清清楚楚，因为我知道自己是地母的人，连卢尔加的雷电也吃不掉我。知道这个会让卢尔加在你眼里变小吗，阿莎？即便他已经吞掉了你的一切，连你的亲人也一并吞掉？"
+她慢慢转过身，右肩一扬指了个方向。“他从那个方向来，阿莎。我看得清清楚楚，因为我知道自己是地母的人，连卢尔加的雷电也吃不掉我。知道这个会让卢尔加在你眼里变小吗，阿莎？即便他已经吞掉了你的一切，连你的亲人也一并吞掉？”
 
 ===Original===
 "Perhaps," Assha repeated. "I do not think Lurgha will come so again."
@@ -2582,9 +2582,9 @@ She shrugged, and the heavy cloak flapped. "That shall be as it shall be, Assha.
 Cassca paced back into the heart of the green tunnel, and Ross and McNeil came out of concealment. McNeil faced in the direction she had pointed. "Northeast—" he commented thoughtfully, "the Baltic lies in that quarter."
 
 ===Chinese===
-"也许吧，"阿莎重复道。"我不认为卢尔加会再这样来了。"
-她耸了耸肩，厚重的斗篷随之翻动。"该怎样便怎样，阿莎。现在走吧，任何人来此都不好。"
-卡斯卡走回绿色隧道的深处，罗斯和麦克尼尔从隐蔽处走出来。麦克尼尔面向她所指的方向。"东北方——"他若有所思地说，"波罗的海（Baltic）就在那个方向。"
+“也许吧，“阿莎重复道。”我不认为卢尔加会再这样来了。”
+她耸了耸肩，厚重的斗篷随之翻动。“该怎样便怎样，阿莎。现在走吧，任何人来此都不好。”
+卡斯卡走回绿色隧道的深处，罗斯和麦克尼尔从隐蔽处走出来。麦克尼尔面向她所指的方向。“东北方——“他若有所思地说，“波罗的海（Baltic）就在那个方向。”
 
 ## VIII
 
@@ -2592,7 +2592,7 @@ Cassca paced back into the heart of the green tunnel, and Ross and McNeil came o
 "… and that is about all." Ten days later Ashe, a dressing on his leg and a few of the pain lines smoothed from his face, sat on a bunk in the arctic time post nursing a mug of coffee in his hands and smiling, a little crookedly, at Nelson Millaird.
 
 ===Chinese===
-"……大概就是这些了。"十天后，阿什（Gordon Ashe）——腿上缠着绷带，脸上的痛苦纹路消退了几分——坐在北极时间哨站的铺位上，双手捧着一杯咖啡，朝纳尔逊·米莱尔德（Nelson Millaird）微微歪嘴笑了笑。
+“……大概就是这些了。”十天后，阿什（Gordon Ashe）——腿上缠着绷带，脸上的痛苦纹路消退了几分——坐在北极时间哨站的铺位上，双手捧着一杯咖啡，朝纳尔逊·米莱尔德（Nelson Millaird）微微歪嘴笑了笑。
 
 ===Original===
 Millaird, Kelgarries, Dr. Webb, all the top brass of the project had not only come through the transfer point to meet the three from Britain but were now crammed into the room, nearly pushing Ross and McNeil through the wall. Because this was it! What they had hunted for months—years—now lay almost within their grasp.
@@ -2610,109 +2610,109 @@ Only Millaird, the director, did not seem so confident. A big man with a bushy t
 "So we have the first whiff of a trail," he commented without elation.
 
 ===Chinese===
-"这么说，我们嗅到了第一条线索，"他评论道，语气里并无多少振奋。
+“这么说，我们嗅到了第一条线索，“他评论道，语气里并无多少振奋。
 
 ===Original===
 "A pretty strong lead!" Kelgarries broke in. Too excited to sit still, the major stood with his back against the door, as alert as if he were about to turn and face the enemy. "The Reds wouldn't have moved against Gog if they did not consider it a menace to them. Their big base must be in this time sector!"
 
 ===Chinese===
-"一条相当强的线索！"凯尔加里斯少校（Major Kelgarries）插话道。他兴奋得坐不住，背靠门板站着，整个人警觉得像是随时要转身面对敌人。"赤色分子（the Reds）要是不觉得哥格哨站（Outpost Gog）对他们构成威胁，就不会对其动手。他们的大本营一定就在这个时间层！"
+“一条相当强的线索！”凯尔加里斯少校（Major Kelgarries）插话道。他兴奋得坐不住，背靠门板站着，整个人警觉得像是随时要转身面对敌人。“赤色分子（the Reds）要是不觉得哥格哨站（Outpost Gog）对他们构成威胁，就不会对其动手。他们的大本营一定就在这个时间层！”
 
 ===Original===
 "A big base," Millaird corrected. "The one we are after, no. And right now they may be switching times. Do you think they will sit here and wait for us to show up in force?" But Millaird's tone, intended to deflate, had no effect on the major.
 
 ===Chinese===
-"一个大本营，"米莱尔德纠正道。"但我们追查的那个——不是。此刻他们说不定正在转换时间层。你们以为他们会坐在这里等着我们大军压境？"但米莱尔德这番泄气的话对少校毫无作用。
+“一个大本营，“米莱尔德纠正道。”但我们追查的那个——不是。此刻他们说不定正在转换时间层。你们以为他们会坐在这里等着我们大军压境？“但米莱尔德这番泄气的话对少校毫无作用。
 
 ===Original===
 "And just how long would it take them to dismantle a big base?" that officer countered. "At least a month. If we shoot a team in there in a hurry—"
 
 ===Chinese===
-"拆除一个大本营需要多久？"那位军官反问道。"至少一个月。如果我们赶快派一支队伍进去——"
+“拆除一个大本营需要多久？”那位军官反问道。“至少一个月。如果我们赶快派一支队伍进去——”
 
 ===Original===
 Millaird folded his huge hands over his barrel-shaped body and laughed, without a trace of humor. "Just where do we send that team, Kelgarries? Northeast of a coastal point in Britain is a rather vague direction, to say the least. Not," he spoke to Ashe now, "that you didn't do all you could, Ashe. And you, McNeil, nothing to add?"
 
 ===Chinese===
-米莱尔德将那双大手交叉放在圆桶般的身躯上，干笑了两声，毫无幽默之意。"我们把队伍派往哪里，凯尔加里斯？不列颠某个海岸点的东北方——这方向未免太含糊了吧。我不是说，"他转向阿什说道，"你没尽力，阿什。麦克尼尔，你有什么要补充的吗？"
+米莱尔德将那双大手交叉放在圆桶般的身躯上，干笑了两声，毫无幽默之意。“我们把队伍派往哪里，凯尔加里斯？不列颠某个海岸点的东北方——这方向未免太含糊了吧。我不是说，“他转向阿什说道，“你没尽力，阿什。麦克尼尔，你有什么要补充的吗？”
 
 ===Original===
 "No, sir. They jumped us out of the blue when Sandy thought he had every possible line tapped, every safeguard working. I don't know how they caught on to us, unless they located our beam to this post. If so, they must have been deliberately hunting us for some time, because we only used the beam as scheduled—"
 
 ===Chinese===
-"没有，长官。桑迪（Sandy）以为所有线路都已监控、所有安全措施都在运转，他们却突然发动袭击。我不知道他们是怎么发现我们的，除非他们截获了我们发往本站的波束信号。如果真是这样，他们肯定蓄意追踪我们有一阵子了，因为我们只按规定时间使用波束——"
+“没有，长官。桑迪（Sandy）以为所有线路都已监控、所有安全措施都在运转，他们却突然发动袭击。我不知道他们是怎么发现我们的，除非他们截获了我们发往本站的波束信号。如果真是这样，他们肯定蓄意追踪我们有一阵子了，因为我们只按规定时间使用波束——”
 
 ===Original===
 "The Reds have patience and brains and probably some more of their surprise gadgets to help them. We have the patience and the brains, but not the gadgets. And time is against us. Get anything out of this, Webb?" Millaird asked the hitherto silent third member of his ruling committee.
 
 ===Chinese===
-"赤色分子有耐心、有头脑，可能还有更多他们那些出其不意的装置相助。我们有耐心，有头脑，但没有那些装置。而且时间对我们不利。韦布，你从中看出什么没有？"米莱尔德转向他领导委员会中一直沉默的第三位成员。
+“赤色分子有耐心、有头脑，可能还有更多他们那些出其不意的装置相助。我们有耐心，有头脑，但没有那些装置。而且时间对我们不利。韦布，你从中看出什么没有？”米莱尔德转向他领导委员会中一直沉默的第三位成员。
 
 ===Original===
 The quiet man adjusted his glasses on the bridge of his nose, a flattish nose which did not support them very well. "Just another point to add to our surmises. I would say that they are located somewhere near the Baltic Sea. There are old trade routes there, and in our own time it is a territory closed to us. We never did know too much about that section of Europe. Their installation may be close to the Finnish border. They could disguise their modern station under half a dozen covers; that is strange country."
 
 ===Chinese===
-这位安静的人推了推鼻梁上的眼镜——他鼻梁扁平，眼镜架不太稳。"只能说再给我们的推测添一个佐证。我认为他们的位置在波罗的海（Baltic）附近某处。那里有古老的贸易路线，在我们自己的时代属于禁区。我们对欧洲那一片从来知之甚少。他们的设施可能靠近芬兰边境。他们可以用好几种伪装来掩饰现代哨站——那是一片陌生的地带。"
+这位安静的人推了推鼻梁上的眼镜——他鼻梁扁平，眼镜架不太稳。“只能说再给我们的推测添一个佐证。我认为他们的位置在波罗的海（Baltic）附近某处。那里有古老的贸易路线，在我们自己的时代属于禁区。我们对欧洲那一片从来知之甚少。他们的设施可能靠近芬兰边境。他们可以用好几种伪装来掩饰现代哨站——那是一片陌生的地带。”
 
 ===Original===
 Millaird's hands unfolded and he produced a notebook and pen from a shirt pocket. "Won't hurt to stir up some of the present-day agents of the M.I. and the rest. They might just come up with a useful hint. So you'd say the Baltic. But that is a big slice of country."
 
 ===Chinese===
-米莱尔德展开双手，从衬衫口袋里掏出笔记本和笔。"不妨动用一些军情部门和别处的当代特工。他们说不定能提供有用的线索。那么你认为是波罗的海。但那片地域可不小。"
+米莱尔德展开双手，从衬衫口袋里掏出笔记本和笔。“不妨动用一些军情部门和别处的当代特工。他们说不定能提供有用的线索。那么你认为是波罗的海。但那片地域可不小。”
 
 ===Original===
 Webb nodded. "We have one advantage—the old trade routes. In the Beaker period they are pretty well marked. The major one into that section was established for the amber trade. The country is forested, but not so heavily as it was in an earlier period. The native tribes are mostly roving hunters, and fishermen along the coast. But they have had contact with traders." He shoved his glasses back into place with a nervous gesture. "The Reds may run into trouble themselves there at this time—"
 
 ===Chinese===
-韦布（Webb）点了点头。"我们有一个优势——古老的贸易路线。在比克尔时期（Beaker period），这些路线标识相当清晰。通往那一带的主路线是为琥珀贸易（amber trade）而开辟的。那地方有森林覆盖，但不像更早时期那么密。当地部落大多是流浪的猎人，海岸边还有渔民。不过他们跟商人有过接触。"他紧张地把眼镜推回原位。"赤色分子在那个时代那里可能也会遇上麻烦——"
+韦布（Webb）点了点头。“我们有一个优势——古老的贸易路线。在比克尔时期（Beaker period），这些路线标识相当清晰。通往那一带的主路线是为琥珀贸易（amber trade）而开辟的。那地方有森林覆盖，但不像更早时期那么密。当地部落大多是流浪的猎人，海岸边还有渔民。不过他们跟商人有过接触。”他紧张地把眼镜推回原位。“赤色分子在那个时代那里可能也会遇上麻烦——”
 
 ===Original===
 "How?" Kelgarries demanded.
 
 ===Chinese===
-"什么麻烦？"凯尔加里斯追问。
+“什么麻烦？”凯尔加里斯追问。
 
 ===Original===
 "Invasion of the ax people. If they have not yet arrived, they are due very soon. They formed one of the big waves of migratory people, who flooded the country, settled there. Eventually they became the Norse or Celtic stock. We don't know whether they stamped out the native tribes they found there or assimilated them."
 
 ===Chinese===
-"战斧人（ax people）的入侵。如果他们还没到，也快了。他们是迁徙大潮中的一支，涌入境内并定居下来。后来他们演化成了挪威人（Norse）或凯尔特人（Celtic）。我们不知道他们是消灭了当地原住民还是将其同化。"
+“战斧人（ax people）的入侵。如果他们还没到，也快了。他们是迁徙大潮中的一支，涌入境内并定居下来。后来他们演化成了挪威人（Norse）或凯尔特人（Celtic）。我们不知道他们是消灭了当地原住民还是将其同化。”
 
 ===Original===
 "That might be a nice point to have settled more definitely," McNeil commented. "It could mean the difference between getting your skull split and continuing to breathe."
 
 ===Chinese===
-"这个问题要是能弄清楚就好了，"麦克尼尔评论道。"搞不好就是脑袋开花和继续喘气的区别。"
+“这个问题要是能弄清楚就好了，“麦克尼尔评论道。”搞不好就是脑袋开花和继续喘气的区别。”
 
 ===Original===
 "I don't think they would tangle with the traders. Evidence found today suggests that the Beaker folk simply went on about their business in spite of a change in customers," Webb returned.
 
 ===Chinese===
-"我认为他们不会跟商人起冲突。今天的证据表明，比克尔人（Beaker folk）只是照常做他们的生意，顾客换了也不在意，"韦布答道。
+“我认为他们不会跟商人起冲突。今天的证据表明，比克尔人（Beaker folk）只是照常做他们的生意，顾客换了也不在意，“韦布答道。
 
 ===Original===
 "Unless they were pushed into violence." Ashe handed his empty mug to Ross. "Don't forget Lurgha's Wrath. From now on our enemies might take a very dim view of any Beaker trade posts near their property."
 
 ===Chinese===
-"除非他们被逼到动武。"阿什把空杯子递给罗斯。"别忘了卢尔加之怒（Lurgha's Wrath）。从现在起，我们的敌人可能会对任何靠近他们地盘的比克尔贸易据点极为不满。"
+“除非他们被逼到动武。”阿什把空杯子递给罗斯。“别忘了卢尔加之怒（Lurgha's Wrath）。从现在起，我们的敌人可能会对任何靠近他们地盘的比克尔贸易据点极为不满。”
 
 ===Original===
 Webb shook his head slowly. "A wholesale attack on Beaker establishments would constitute a shift in history. The Reds won't dare that, not just on general suspicion. Remember, they are not any more eager to tinker with history than we are. No, they will watch for us. We will have to stop communication by radio—"
 
 ===Chinese===
-韦布缓缓摇头。"对比克尔人据点发动全面攻击会改变历史进程。赤色分子不敢那样做，不会仅凭一般的怀疑就动手。记住，他们跟我们一样不愿篡改历史。不，他们会监视我们。我们必须停止无线电通讯——"
+韦布缓缓摇头。“对比克尔人据点发动全面攻击会改变历史进程。赤色分子不敢那样做，不会仅凭一般的怀疑就动手。记住，他们跟我们一样不愿篡改历史。不，他们会监视我们。我们必须停止无线电通讯——”
 
 ===Original===
 "We can't!" snapped Millaird vehemently. "We can cut it down, but I won't send the boys out without some means of quick communication. You lab boys put your brains to work and see what you can turn out in the way of talk boxes that they can't snoop. Time!" He drummed on his knee with his thick fingers. "It all comes back to a question of time."
 
 ===Chinese===
-"做不到！"米莱尔德激烈地反驳。"可以减少通讯量，但我不能让小伙子们出去后没有任何快速联络手段。你们实验室的人动动脑筋，看看能不能造出他们窃听不了的通话器。时间！"他用粗厚的手指敲着膝盖。"一切又回到了时间问题上。"
+“做不到！”米莱尔德激烈地反驳。“可以减少通讯量，但我不能让小伙子们出去后没有任何快速联络手段。你们实验室的人动动脑筋，看看能不能造出他们窃听不了的通话器。时间！”他用粗厚的手指敲着膝盖。“一切又回到了时间问题上。”
 
 ===Original===
 "Which we do not have," Ashe observed in his usual quiet voice. "If the Reds are afraid they have been spotted, they must be dismantling their post right now, working around the clock. We'll never again have such a good chance to nail them. We must move now."
 
 ===Chinese===
-"而我们恰恰没有时间，"阿什用他一贯平静的语气说道。"如果赤色分子担心暴露了，他们现在一定在没日没夜地拆卸据点。我们再也不会有这么好的机会抓住他们了。必须立刻行动。"
+“而我们恰恰没有时间，“阿什用他一贯平静的语气说道。”如果赤色分子担心暴露了，他们现在一定在没日没夜地拆卸据点。我们再也不会有这么好的机会抓住他们了。必须立刻行动。”
 
 ===Original===
 Millaird's lids drooped almost shut; he might have been napping. Kelgarries stirred restlessly by the door, and Webb's round face had settled into what looked like permanent lines of disapproval.
@@ -2724,73 +2724,73 @@ Millaird's lids drooped almost shut; he might have been napping. Kelgarries stir
 "Doc," Millaird spoke over his shoulder to the fourth man of his following, "what is your report?"
 
 ===Chinese===
-"医生，"米莱尔德扭头对随行的第四个人说，"你的报告呢？"
+“医生，“米莱尔德扭头对随行的第四个人说，“你的报告呢？”
 
 ===Original===
 "Ashe must be under treatment for at least five days. McNeil's burns aren't too bad, and Murdock's slash is almost healed."
 
 ===Chinese===
-"阿什至少还要治疗五天。麦克尼尔的烧伤不太严重，默多克（Murdock）的刀伤也快愈合了。"
+“阿什至少还要治疗五天。麦克尼尔的烧伤不太严重，默多克（Murdock）的刀伤也快愈合了。”
 
 ===Original===
 "Five days—" Millaird droned, and then flashed a glance at the major. "Personnel. We're tied down without any useful personnel. Who in processing could be switched without tangling them up entirely?"
 
 ===Chinese===
-"五天——"米莱尔德拉长了声调，随即瞥了少校一眼。"人手。没有可用的人手，我们被困住了。培训里有哪些人可以抽调，不会搞得一团糟？"
+“五天——“米莱尔德拉长了声调，随即瞥了少校一眼。”人手。没有可用的人手，我们被困住了。培训里有哪些人可以抽调，不会搞得一团糟？”
 
 ===Original===
 "No one. I can recall Jansen and Van Wyke. These ax people might be a good cover for them." The momentary light in Kelgarries' eyes faded. "No, we have no proper briefing and can't get it until the tribe does appear on the map. I won't send any men in cold. Their blunders would not only endanger them but might menace the whole project."
 
 ===Chinese===
-"没有。我可以召回詹森（Jansen）和范怀克（Van Wyke）。战斧人对他们来说或许是个好伪装。"凯尔加里斯眼中短暂闪过的光芒熄灭了。"不行，我们没有充分的情报简报，而且在那个部落真正出现在地图上之前也无法获取。我不会毫无准备地派人过去。他们的失误不仅会危及自身，还可能威胁整个项目。"
+“没有。我可以召回詹森（Jansen）和范怀克（Van Wyke）。战斧人对他们来说或许是个好伪装。”凯尔加里斯眼中短暂闪过的光芒熄灭了。“不行，我们没有充分的情报简报，而且在那个部落真正出现在地图上之前也无法获取。我不会毫无准备地派人过去。他们的失误不仅会危及自身，还可能威胁整个项目。”
 
 ===Original===
 "So that leaves us with you three," Millaird said. "We'll recall what men we can and brief them again as fast as possible. But you know how long that will take. In the meantime—"
 
 ===Chinese===
-"那就只剩你们三个了，"米莱尔德说。"我们会尽可能召回能用的人，尽快给他们重新做简报。但你们知道那要花多长时间。在此期间——"
+“那就只剩你们三个了，“米莱尔德说。”我们会尽可能召回能用的人，尽快给他们重新做简报。但你们知道那要花多长时间。在此期间——”
 
 ===Original===
 Ashe spoke directly to Webb. "You can't pinpoint the region closer than just the Baltic?"
 
 ===Chinese===
-阿什直接对韦布说："你就不能把区域锁定得更精确些，而不只是波罗的海？"
+阿什直接对韦布说：“你就不能把区域锁定得更精确些，而不只是波罗的海？”
 
 ===Original===
 "We can do this much," the other answered him slowly, and with obvious reluctance. "We can send the sub cruising offshore there for the next five days. If there is any radio activity—any communication—we should be able to trace the beams. It all depends upon whether the Reds have any parties operating from their post. Flimsy—"
 
 ===Chinese===
-"我们能做到这一点，"对方缓缓答道，明显不情愿。"我们可以派潜艇（the sub）在那片海域巡航五天。如果有任何无线电活动——任何通讯——我们应该能追踪到波束。就看赤色分子有没有队伍从他们的据点出发行动了。线索虽然脆弱——"
+“我们能做到这一点，“对方缓缓答道，明显不情愿。”我们可以派潜艇（the sub）在那片海域巡航五天。如果有任何无线电活动——任何通讯——我们应该能追踪到波束。就看赤色分子有没有队伍从他们的据点出发行动了。线索虽然脆弱——”
 
 ===Original===
 "But something!" Kelgarries seized upon it with the relief of one who needed action.
 
 ===Chinese===
-"但总比什么都没有强！"凯尔加里斯抓住了这点，就像一个急需行动的人终于找到了出口。
+“但总比什么都没有强！”凯尔加里斯抓住了这点，就像一个急需行动的人终于找到了出口。
 
 ===Original===
 "And they will be waiting for just such a move on our part," Webb continued deliberately.
 
 ===Chinese===
-"而他们正等着我们做出这种举动，"韦布慢条斯理地继续说。
+“而他们正等着我们做出这种举动，“韦布慢条斯理地继续说。
 
 ===Original===
 "All right, so they'll be watching!" the major said, about to lose his temper, "but it is about the only move we can make to back up the boys when they do go in."
 
 ===Chinese===
-"好吧，那他们就在监视！"少校快要发火了，"但这差不多是我们唯一能做的、好在小伙子们进去后接应他们的举动了。"
+“好吧，那他们就在监视！”少校快要发火了，“但这差不多是我们唯一能做的、好在小伙子们进去后接应他们的举动了。”
 
 ===Original===
 He whipped around the door and was gone. Webb got up slowly. "I will work over the maps again," he told Ashe. "We haven't scouted that area, and we don't dare send a photo-plane over it now. Any trip in will be a stab in the dark."
 
 ===Chinese===
-他猛地转身出了门。韦布慢慢站起来。"我再研究一下地图，"他告诉阿什。"我们从未侦察过那一带，现在也不敢派侦察机过去。任何行动都是在黑暗中摸索。"
+他猛地转身出了门。韦布慢慢站起来。“我再研究一下地图，“他告诉阿什。”我们从未侦察过那一带，现在也不敢派侦察机过去。任何行动都是在黑暗中摸索。”
 
 ===Original===
 "When you have only one road, you take it," Ashe replied. "I'll be glad to see anything you can show me, Miles."
 
 ===Chinese===
-"只有一条路的时候，就走这条路，"阿什回答。"迈尔斯（Miles），你能给我看的任何东西我都很想看。"
+“只有一条路的时候，就走这条路，“阿什回答。”迈尔斯（Miles），你能给我看的任何东西我都很想看。”
 
 ===Original===
 If Ross had believed that his pretrial-run cramming had been a rigorous business, he was soon to laugh at that estimation. Since the burden of the next jump would rest on only three of them—Ashe, McNeil, and himself—they were plunged into a whirlwind of instruction, until Ross, dazed and too tired to sleep on the third night, believed that he was more completely bewildered than indoctrinated. He said as much sourly to McNeil.
@@ -2802,19 +2802,19 @@ If Ross had believed that his pretrial-run cramming had been a rigorous business
 "Base has pulled back three other teams," McNeil replied. "But the men have to go to school again, and they won't be ready to come on for maybe three, four weeks. To change runs means unlearning stuff as well as learning it—"
 
 ===Chinese===
-"基地撤回了另外三组人，"麦克尼尔答道。"但那些人还得重新上课，大概三四个星期后才能准备好。转换任务意味着既要忘掉旧东西，又要学新东西——"
+“基地撤回了另外三组人，“麦克尼尔答道。”但那些人还得重新上课，大概三四个星期后才能准备好。转换任务意味着既要忘掉旧东西，又要学新东西——”
 
 ===Original===
 "What about new men?"
 
 ===Chinese===
-"新人呢？"
+“新人呢？”
 
 ===Original===
 "Don't think Kelgarries isn't out now beating the bushes for some! Only, we have to be fitted to the physical type we are supposed to represent. For instance, set a small, dark-headed pugnose among your Norse sea rovers, and he's going to be noticed—maybe remembered too well. We can't afford to take that chance. So Kelgarries had to discover men who not only look the part but are also temperamentally fitted for this job. You can't plant a fellow who thinks as a seaman—not a seaman, you understand, but one whose mind works in that pattern—among a wandering tribe of cattle herders. The protection for the man and the project lies in his being fitted into the right spot at the right time."
 
 ===Chinese===
-"你以为凯尔加里斯现在没在到处搜罗人才吗！只不过，我们必须符合我们要扮演的体貌特征。比方说，把一个小个子、黑头发、塌鼻子的人塞进你的挪威海盗队里，他立刻就会被注意到——也许还会被牢牢记住。我们冒不起这个险。所以凯尔加里斯不仅要找到长得像的人，还得找到性格气质也适合这份工作的人。你不能把一个满脑子水手思维的人——不是说他真的是水手，而是说他的思维方式是那一类——安插到一个游牧的牧牛部落里。保护个人和项目的关键，就是让他在正确的时间出现在正确的位置。"
+“你以为凯尔加里斯现在没在到处搜罗人才吗！只不过，我们必须符合我们要扮演的体貌特征。比方说，把一个小个子、黑头发、塌鼻子的人塞进你的挪威海盗队里，他立刻就会被注意到——也许还会被牢牢记住。我们冒不起这个险。所以凯尔加里斯不仅要找到长得像的人，还得找到性格气质也适合这份工作的人。你不能把一个满脑子水手思维的人——不是说他真的是水手，而是说他的思维方式是那一类——安插到一个游牧的牧牛部落里。保护个人和项目的关键，就是让他在正确的时间出现在正确的位置。”
 
 ===Original===
 Ross had never really thought of that point before. Now he realized that he and Ashe and McNeil were of a common mold. All about the same height, they shared brown hair and light eyes—Ashe's blue, his own gray, and McNeil's hazel—and they were of similar build, small-boned, lean, and quick-moving. He had not seen any of the true Beakermen except on the films. But now, recalling those, he could see that the three time traders were of the same general physical type as the far-roving people they used as a cover.
@@ -2832,13 +2832,13 @@ It was on the morning of the fifth day while the three were studying a map Webb 
 "We have it! This time we have the luck! The Reds slipped. Oh, how they slipped!"
 
 ===Chinese===
-"我们拿到了！这次运气在我们这边！赤色分子露了马脚。哦，他们露了多大的马脚啊！"
+“我们拿到了！这次运气在我们这边！赤色分子露了马脚。哦，他们露了多大的马脚啊！”
 
 ===Original===
 Webb watched the major, a thin little smile pulling at his pursed mouth. "Miracles sometimes do happen," he remarked. "I suppose the sub has a fix for us."
 
 ===Chinese===
-韦布看着少校，薄薄的嘴唇微微上扬。"奇迹有时候确实会发生，"他说。"想必潜艇给我们定位了。"
+韦布看着少校，薄薄的嘴唇微微上扬。“奇迹有时候确实会发生，“他说。”想必潜艇给我们定位了。”
 
 ===Original===
 Kelgarries passed over the flimsy strip of paper he had been waving as a banner of triumph. Webb read the notation on it and bent over the map, making a mark with one of those needle-sharp pencils which seemed to grow in his breast pocket, ready for use. Then he made a second mark.
@@ -2850,97 +2850,97 @@ Kelgarries passed over the flimsy strip of paper he had been waving as a banner 
 "Well, it narrows it a bit," he conceded. Ashe looked in turn and laughed.
 
 ===Chinese===
-"嗯，范围缩小了一些，"他承认。阿什依次看了看，笑了。
+“嗯，范围缩小了一些，“他承认。阿什依次看了看，笑了。
 
 ===Original===
 "I would like to hear your definition of 'narrow' sometime, Miles. Remember we have to cover this on foot, and a difference of twenty miles can mean a lot."
 
 ===Chinese===
-"迈尔斯，我倒想听听你对'缩小'的定义。别忘了我们得靠双脚走完这段路，差二十英里可不是小事。"
+“迈尔斯，我倒想听听你对‘缩小’的定义。别忘了我们得靠双脚走完这段路，差二十英里可不是小事。”
 
 ===Original===
 "That mark is quite a bit in from the sea." McNeil offered his own protest when he saw the marking. "We don't know that country—"
 
 ===Chinese===
-"那个标记离海岸可有不少距离。"麦克尼尔看到标记也提出了异议。"我们对那地方一无所知——"
+“那个标记离海岸可有不少距离。”麦克尼尔看到标记也提出了异议。“我们对那地方一无所知——”
 
 ===Original===
 Webb shoved his glasses back for the hundredth time that morning. "I suppose we could consider this critical, condition red," he said in such a dubious tone that he might have been begging someone to protest his statement. But no one did. Millaird was busy with the map.
 
 ===Chinese===
-韦布把眼镜推回原位——这天早上他已经做了上百次这个动作了。"我想我们可以把这视为危急情况，红色警报，"他用那种犹疑不决的语气说道，简直像是在求人反驳他的判断。但没人反驳。米莱尔德正忙着研究地图。
+韦布把眼镜推回原位——这天早上他已经做了上百次这个动作了。“我想我们可以把这视为危急情况，红色警报，“他用那种犹疑不决的语气说道，简直像是在求人反驳他的判断。但没人反驳。米莱尔德正忙着研究地图。
 
 ===Original===
 "I think we do, Miles!" He looked to Ashe. "You'll parachute in. The packs with which you will be equipped are special stuff. Once you have them off sprinkle them with a powder Miles will provide and in ten minutes there won't be enough of them left for anyone to identify. We haven't but a dozen of these, and we can't throw them away except in a crisis. Find the base and rig up the detector. Your fix in this time will be easy—but it is the other end of the line we must have. Until you locate that, stick to the job. Don't communicate with us until you have it!"
 
 ===Chinese===
-"我认为我们确实到了这一步，迈尔斯！"他转向阿什。"你们要空降。你们装备的背包是特制材料。取下来后撒上迈尔斯提供的粉末，十分钟之内就会毁得面目全非。这种背包我们只有十二个，除非紧急关头不能浪费。找到据点，架设探测器。你们在这个时间层的定位不难——但我们必须拿到另一端的坐标。在找到之前，专心执行任务。找到之前不要联系我们！"
+“我认为我们确实到了这一步，迈尔斯！”他转向阿什。“你们要空降。你们装备的背包是特制材料。取下来后撒上迈尔斯提供的粉末，十分钟之内就会毁得面目全非。这种背包我们只有十二个，除非紧急关头不能浪费。找到据点，架设探测器。你们在这个时间层的定位不难——但我们必须拿到另一端的坐标。在找到之前，专心执行任务。找到之前不要联系我们！”
 
 ===Original===
 "There is the possibility," Ashe pointed out, "the Reds may have more than one intermediate post. They probably have played it smart and set up a series of them to spoil a direct trace, as each would lead only to another farther back in time—"
 
 ===Chinese===
-"有这种可能，"阿什指出，"赤色分子可能不只一个中转站。他们大概耍了聪明，设了一系列中转站来阻断直接追踪，因为每一站只会引向更早时间层的另一站——"
+“有这种可能，“阿什指出，“赤色分子可能不只一个中转站。他们大概耍了聪明，设了一系列中转站来阻断直接追踪，因为每一站只会引向更早时间层的另一站——”
 
 ===Original===
 "All right. If that proves true, just get us the next one back," Millaird returned. "From that we can trace them along if we must send in some of the boys wearing dinosaur skins later. We have to find their primary base, and if that hunt goes the hard way, well, we do it the hard way."
 
 ===Chinese===
-"好吧。如果确实如此，就给我们找到下一个中转站，"米莱尔德回答。"从那里我们就能继续追踪，哪怕以后得派穿着恐龙皮的小伙子们进去。我们一定要找到他们的主基地，如果那趟搜寻走的是硬路——那就硬上。"
+“好吧。如果确实如此，就给我们找到下一个中转站，“米莱尔德回答。”从那里我们就能继续追踪，哪怕以后得派穿着恐龙皮的小伙子们进去。我们一定要找到他们的主基地，如果那趟搜寻走的是硬路——那就硬上。”
 
 ===Original===
 "How did you get the fix?" McNeil asked.
 
 ===Chinese===
-"你们怎么定位的？"麦克尼尔问。
+“你们怎么定位的？”麦克尼尔问。
 
 ===Original===
 "One of their field parties ran into trouble and yelled for help."
 
 ===Chinese===
-"他们的一支野外分队遇上了麻烦，发出了求救信号。"
+“他们的一支野外分队遇上了麻烦，发出了求救信号。”
 
 ===Original===
 "Did they get it?"
 
 ===Chinese===
-"他们得救了吗？"
+“他们得救了吗？”
 
 ===Original===
 The major grinned. "What do you think? You know the rules—and the ones the Reds play by are twice as tough on their own men."
 
 ===Chinese===
-少校咧嘴一笑。"你猜呢？你知道规矩——赤色分子对自己人执行的规矩比这严酷两倍。"
+少校咧嘴一笑。“你猜呢？你知道规矩——赤色分子对自己人执行的规矩比这严酷两倍。”
 
 ===Original===
 "What kind of trouble?" Ashe wanted to know.
 
 ===Chinese===
-"什么性质的麻烦？"阿什想知道。
+“什么性质的麻烦？”阿什想知道。
 
 ===Original===
 "Some kind of a local religious dispute. We do our best with their code, but we're not a hundred percent perfect in reading it. I gather they were playing with a local god and got their fingers burned."
 
 ===Chinese===
-"某种当地宗教纠纷。我们尽力破译他们的密码，但解读能力还达不到百分之百准确。我推测他们跟某个当地神祇搅在一起，结果引火烧身。"
+“某种当地宗教纠纷。我们尽力破译他们的密码，但解读能力还达不到百分之百准确。我推测他们跟某个当地神祇搅在一起，结果引火烧身。”
 
 ===Original===
 "Lurgha again, eh?" Ashe smiled.
 
 ===Chinese===
-"又是卢尔加（Lurgha），是吧？"阿什笑了。
+“又是卢尔加（Lurgha），是吧？”阿什笑了。
 
 ===Original===
 "Foolish," Webb said impatiently. "That is a silly thing to do. You were almost over the edge of prudence yourself, Gordon, with that Lurgha business. To use the Great Mother was a ticklish thing to try, and you were lucky to get out of it so easily."
 
 ===Chinese===
-"愚蠢，"韦布不耐烦地说。"这种事干得实在不明智。戈登，你自己在卢尔加那件事上也差点过了谨慎的底线。用地母（the Great Mother）是很冒险的尝试，你能那么轻易脱身纯属走运。"
+“愚蠢，“韦布不耐烦地说。”这种事干得实在不明智。戈登，你自己在卢尔加那件事上也差点过了谨慎的底线。用地母（the Great Mother）是很冒险的尝试，你能那么轻易脱身纯属走运。”
 
 ===Original===
 "Once was enough," Ashe agreed. "Though using it may have saved our lives. But I assure you I am not starting a holy war or setting up as a prophet."
 
 ===Chinese===
-"一次就够了，"阿什同意道。"虽说那次用它也许救了我们的命。但我保证我不会发动圣战，也不会自立为先知。"
+“一次就够了，“阿什同意道。”虽说那次用它也许救了我们的命。但我保证我不会发动圣战，也不会自立为先知。”
 
 ===Original===
 Ross had been taught something of map reading, but mentally he could not make what he saw on paper resemble the countryside. A few landmarks, if there were any outstanding ones, were all he could hope to impress upon his memory until he was actually on the ground.
@@ -2964,19 +2964,19 @@ Ross pulled loose his harness and chute, dragging them to what he judged to be t
 "Rossa—" The sound of his Beaker name called through the dark brought Ross facing in the other direction.
 
 ===Chinese===
-"罗萨（Rossa）——"黑暗中传来他比克尔化名的呼唤声，罗斯转身面向另一个方向。
+“罗萨（Rossa）——“黑暗中传来他比克尔化名的呼唤声，罗斯转身面向另一个方向。
 
 ===Original===
 "Here, and I have one of the donkeys."
 
 ===Chinese===
-"在，我牵着一头驴。"
+“在，我牵着一头驴。”
 
 ===Original===
 "And I the other!" That was McNeil.
 
 ===Chinese===
-"另一头在我这儿！"是麦克尼尔。
+“另一头在我这儿！”是麦克尼尔。
 
 ===Original===
 Their eyes adjusted to a gloom which was not as thick as it would be in the forest and they worked fast. Then they dragged the parachutes together in a pile. The rain would, Webb had assured them, add to the rapid destruction wrought by the chemical he had provided. Ashe shook it over the pile, and there was a faint greenish glow. Then they moved away to the woodland and made camp for the balance of the night.
@@ -3000,13 +3000,13 @@ The rest of their plan was elastic. Posing as traders who had come to open a new
 Along the seashore the fishermen had established more permanent holdings which were slowly becoming towns. There were perhaps a few hardy pioneer farmers on the southern fringes of the district, but the principal reason traders came to this region was to get amber and furs. The Beaker people dealt in both.
 
 ===Chinese===
-沿海岸线上，渔民们建立了更稳定的居住点，正在慢慢演变成城镇。这片区域的南缘可能有几个胆大的拓荒农民，但商人来此的主要目的是收购琥珀和毛皮。比克尔人两样都做。
+沿海岸线上，渔民们建立了更稳定的居住点，正在慢慢演变成城镇。这片区域的南缘可能有几个吃苦耐劳的拓荒农民，但商人来此的主要目的是收购琥珀和毛皮。比克尔人两样都做。
 
 ===Original===
 Now as the three sheltered under the wide branches of a towering pine Ashe fumbled with a pack and brought out the "beaker" which was the identifying mark of his adopted people. He measured into it a portion of the sour, stimulating drink which the traders introduced wherever they went. The cup passed from hand to hand, its taste unpleasant on the tongue, but comfortingly warm to one's middle.
 
 ===Chinese===
-此刻三人躲在一棵高耸松树的宽大树枝下，阿什从背包里翻出那只"钟形杯（beaker）"——他所冒充的那个民族的身份标志。他量了一份酸涩而提神的饮料倒进去，这种饮料是商人每到一处都大力推广的。杯子在手中传递，味道在舌头上并不好受，但入腹之后令人舒坦地温暖起来。
+此刻三人躲在一棵高耸松树的宽大树枝下，阿什从背包里翻出那只“钟形杯（beaker）”——他所冒充的那个民族的身份标志。他量了一份酸涩而提神的饮料倒进去，这种饮料是商人每到一处都大力推广的。杯子在手中传递，味道在舌头上并不好受，但入腹之后令人舒坦地温暖起来。
 
 ===Original===
 They took turns keeping the watch until the gray of false dawn became the clearer light of morning. After breakfasting on flat cakes of meal, they packed the donkeys, using the same knots and cross lashing which were the mark of real Beaker traders. Their bows protected from dampness under their cloaks, they set out to find the river and their path southward.
@@ -3024,7 +3024,7 @@ Ashe led, Ross towed the donkeys, and McNeil brought up the rear. In the absence
 "Woodsmoke," Ashe commented when they had completed two thirds of their journey. Ross sniffed and was able to smell it too. Nodding to Ashe, McNeil oozed into nothingness between the trees with an ease Murdock envied. As they waited for him to return, Ross became conscious of another life about them, one busy with its own concerns, which were in no way those of human beings, except that food and perhaps shelter were to be reckoned among them.
 
 ===Chinese===
-"柴烟，"行程走了大约三分之二时阿什说道。罗斯嗅了嗅，也闻到了。麦克尼尔朝阿什点了点头，像烟一样无声无息地融进了树林间，那身手令默多克暗自羡慕。等他回来的时候，罗斯开始觉察到周围还有其他生命在活动，忙碌于与人类毫不相干的营生——若说有什么共通之处，大概只有食物和栖身之所这两样。
+“柴烟，“行程走了大约三分之二时阿什说道。罗斯嗅了嗅，也闻到了。麦克尼尔朝阿什点了点头，像烟一样无声无息地融进了树林间，那身手令默多克暗自羡慕。等他回来的时候，罗斯开始觉察到周围还有其他生命在活动，忙碌于与人类毫不相干的营生——若说有什么共通之处，大概只有食物和栖身之所这两样。
 
 ===Original===
 In Britain, Ross had known there were others of his kind about, but this was different. Here, he could have believed it if he had been told he was the first man to walk this way.
@@ -3042,37 +3042,37 @@ A squirrel ran out on a tree limb and surveyed the two men with curious beady ey
 Perhaps because he was trying so hard, he noted the faint noise. His hand touched Ashe's arm and a slight movement of his head indicated the direction of the sound. Then, as fluidly as he had melted into the woods, McNeil returned. "Company," he said in a soft voice.
 
 ===Chinese===
-也许正因为他过于专注，他察觉到了那微弱的声响。他的手碰了碰阿什的胳膊，微微偏头示意声音的方向。接着，麦克尼尔像融进树林时一样悄无声息地回来了。"有人，"他压低声音说。
+也许正因为他过于专注，他察觉到了那微弱的声响。他的手碰了碰阿什的胳膊，微微偏头示意声音的方向。接着，麦克尼尔像融进树林时一样悄无声息地回来了。“有人，“他压低声音说。
 
 ===Original===
 "What kind?"
 
 ===Chinese===
-"什么人？"
+“什么人？”
 
 ===Original===
 "Tribesmen, but wilder than any I've seen, even on the tapes. We are certainly out on the fringes now. These people look about cave level. I don't think they've ever heard of traders."
 
 ===Chinese===
-"部落民，但比我见过的任何人都更原始，连记忆磁带（tapes）里的都没这么野。我们确实到了边缘地带。这些人看上去还在穴居文明的水平。我觉得他们从没听说过商人。"
+“部落民，但比我见过的任何人都更原始，连记忆磁带（tapes）里的都没这么野。我们确实到了边缘地带。这些人看上去还在穴居人的水平。我觉得他们从没听说过商人。”
 
 ===Original===
 "How many?"
 
 ===Chinese===
-"多少人？"
+“多少人？”
 
 ===Original===
 "Three, maybe four families. Most of the males must be out hunting, but there're about ten children and six or seven women. I don't think they've had good luck lately by the look of them."
 
 ===Chinese===
-"三四个家庭的样子。大部分成年男性应该都出去打猎了，但有大约十个孩子和六七个妇女。看他们的样子，我猜最近运气不太好。"
+“三四个家庭的样子。大部分成年男性应该都出去打猎了，但有大约十个孩子和六七个妇女。看他们的样子，我猜最近运气不太好。”
 
 ===Original===
 "Maybe their luck and ours are going to turn together," Ashe said, motioning Ross forward with the donkeys. "We will circle about them to the river and then try bartering later. But I do want to establish contact."
 
 ===Chinese===
-"也许他们的运气和我们的要一起转了，"阿什说，示意罗斯牵驴上前。"我们绕过他们到河边去，以后再设法交易。但我确实想跟他们建立接触。"
+“也许他们的运气和我们的要一起转了，“阿什说，示意罗斯牵驴上前。”我们绕过他们到河边去，以后再设法交易。但我确实想跟他们建立接触。”
 
 ## IX
 
@@ -3080,7 +3080,7 @@ Perhaps because he was trying so hard, he noted the faint noise. His hand touche
 "Not to be too hopeful—" McNeil rubbed his arm across his hot face—"so far, so good." After kicking from his path some of the branches Ross had lopped from the trees they had been felling, he went to help his companion roll another small log up to a shelter which was no longer temporary. If there had been any eyes other than the woodland hunters' to spy upon them, they would have seen only the usual procedure of the Beaker traders, busily constructing one of their posts.
 
 ===Chinese===
-"别高兴得太早——"麦克尼尔用胳膊抹了一把汗津津的脸——"眼下还算顺利。"他把罗斯从伐倒的树上砍下来的枝条踢到一边，走过去帮同伴把另一根小圆木滚到那个已不再是临时窝棚的住所前。如果除了林中猎手之外还有别的眼睛在窥探他们，看到的只会是比克尔商人（Beaker traders）的寻常营生——忙着搭建一处贸易哨站。
+“别高兴得太早——“麦克尼尔用胳膊抹了一把汗津津的脸——“眼下还算顺利。”他把罗斯从伐倒的树上砍下来的枝条踢到一边，走过去帮同伴把另一根小圆木滚到那个已不再是临时窝棚的住所前。如果除了林中猎手之外还有别的眼睛在窥探他们，看到的只会是比克尔商人（Beaker traders）的寻常营生——忙着搭建一处贸易哨站。
 
 ===Original===
 That they were being watched by the hunters, all three were certain. That there might be other spies in the forest, they had to assume for their own safety. They might prowl at night, but in the daytime all of the time agents kept within the bounds of the roles they were acting.
@@ -3104,181 +3104,181 @@ With the trade came news which the agents sifted and studied. Each of them had a
 Ross drank river water and mopped his own hot face. "If the Reds aren't traders," he mused aloud, "what is their cover?"
 
 ===Chinese===
-罗斯喝着河水，抹了一把汗湿的脸。"如果赤色分子不是商人，"他自言自语地琢磨，"那他们的伪装是什么？"
+罗斯喝着河水，抹了一把汗湿的脸。“如果赤色分子不是商人，“他自言自语地琢磨，“那他们的伪装是什么？”
 
 ===Original===
 McNeil shrugged. "A hunting tribe—fishermen—"
 
 ===Chinese===
-麦克尼尔耸耸肩。"狩猎部落——渔夫——"
+麦克尼尔耸耸肩。“狩猎部落——渔夫——”
 
 ===Original===
 "Where would they get the women and children?"
 
 ===Chinese===
-"女人和孩子从哪儿来？"
+“女人和孩子从哪儿来？”
 
 ===Original===
 "The same way they get their men—recruit them in our own time. Or in the way lots of tribes grew during periods of stress."
 
 ===Chinese===
-"跟招募男人一样——在我们自己的时代招募。或者像许多部落在动荡时期那样壮大。"
+“跟招募男人一样——在我们自己的时代招募。或者像许多部落在动荡时期那样壮大。”
 
 ===Original===
 Ross set down the water jug. "You mean, kill off the men, take over their families?" This was a cold-bloodedness he found sickening. Although he had always prided himself on his toughness, several times during his training at the project he had been confronted by things which shook his belief in his own strong stomach and nerve.
 
 ===Chinese===
-罗斯放下水罐。"你是说，杀光男人，接管他们的家庭？"这种冷血令他作呕。尽管他一直以自己的强硬自夸，但在项目训练期间好几次遇到的事情动摇了他对自己铁胆雄心的信心。
+罗斯放下水罐。“你是说，杀光男人，接管他们的家庭？”这种冷血令他作呕。尽管他一直以自己的强硬自夸，但在项目训练期间好几次遇到的事情动摇了他对自己铁胆雄心的信心。
 
 ===Original===
 "It has been done," McNeil remarked bleakly, "hundreds of times by invaders. In this setup—small family clans, widely scattered—that move would be very easy."
 
 ===Chinese===
-"这种事发生过，"麦克尼尔冷冷地说，"入侵者干过成百上千次。在这种环境下——小型家族氏族，分散居住——那招太容易得手了。"
+“这种事发生过，“麦克尼尔冷冷地说，“入侵者干过成百上千次。在这种环境下——小型家族氏族，分散居住——那招太容易得手了。”
 
 ===Original===
 "They would have to pose as farmers, not hunters," Ross pointed out. "They couldn't move a base around with them."
 
 ===Chinese===
-"他们得扮成农夫，而非猎人，"罗斯指出。"他们不能拖着一个基地四处走。"
+“他们得扮成农夫，而非猎人，“罗斯指出。”他们不能拖着一个基地四处走。”
 
 ===Original===
 "All right, so they set up a farming village. Oh, I see what you mean—there isn't any village around here. Yet they are here, maybe underground."
 
 ===Chinese===
-"好吧，那他们建一个农耕村落。哦，我明白你的意思了——这附近根本没有村落。可他们就在这里，也许在地下。"
+“好吧，那他们建一个农耕村落。哦，我明白你的意思了——这附近根本没有村落。可他们就在这里，也许在地下。”
 
 ===Original===
 How right their guesses were they learned that night when Ashe returned, a deer's haunch on his shoulder. Ross knew him well enough by now to sense his preoccupation. "You found something?"
 
 ===Chinese===
-他们的猜测有多准，当晚阿什扛着一条鹿腿回来时便见分晓。罗斯已经很了解阿什，立刻感觉到了他的心事重重。"发现了什么？"
+他们的猜测有多准，当晚阿什扛着一条鹿腿回来时便见分晓。罗斯已经很了解阿什，立刻感觉到了他的心事重重。“发现了什么？”
 
 ===Original===
 "A new set of ghosts," Ashe replied with a strange little smile.
 
 ===Chinese===
-"又一群鬼，"阿什带着一丝奇怪的微笑答道。
+“又一群鬼，“阿什带着一丝奇怪的微笑答道。
 
 ===Original===
 "Ghosts!" McNeil pounced upon that. "The Reds like to play the supernatural angle, don't they? First the voice of Lurgha and now ghosts. What do these ghosts do?"
 
 ===Chinese===
-"鬼！"麦克尼尔立刻抓住了这个字眼。"赤色分子喜欢玩弄超自然把戏，是不是？先是卢尔加的声音，现在又是鬼。这些鬼是干什么的？"
+“鬼！”麦克尼尔立刻抓住了这个字眼。“赤色分子喜欢玩弄超自然把戏，是不是？先是卢尔加的声音，现在又是鬼。这些鬼是干什么的？”
 
 ===Original===
 "They inhabit a bit of mountainous territory southeast of here, a stretch strictly taboo for all hunters. We were following a bison track until the beast headed for the ghost country. Then Ulffa called us off in a hurry. It seems that the hunter who goes in there after his quarry never reappears, or if he does, it's in a damaged condition, blown upon by ghosts and burned to death! That's one point."
 
 ===Chinese===
-"他们占据了这里东南方的一片山地，所有猎人一律禁入。我们原本在追踪一头野牛的足迹，直到那头牛朝鬼域跑去。乌尔法（Ulffa）急忙叫我们撤退。据说进去追猎的猎人再也没有出来过，即使出来，也是残破不堪——被鬼吹过，活活烧死！这是一点。"
+“他们占据了这里东南方的一片山地，所有猎人一律禁入。我们原本在追踪一头野牛的足迹，直到那头牛朝鬼域跑去。乌尔法（Ulffa）急忙叫我们撤退。据说进去追猎的猎人再也没有出来过，即使出来，也是残破不堪——被鬼吹过，活活烧死！这是一点。”
 
 ===Original===
 He sat down by the fire and stretched his arms wearily. "The second is a little more disturbing for us. A Beaker camp about twenty miles south of here, as far as I can judge, was exterminated just a week ago. The message was passed to me because I was thought to be a kinsman of the slain—"
 
 ===Chinese===
-他在火堆旁坐下，疲惫地伸了个懒腰。"第二点更令人不安。据我判断，大约二十英里南边的一处比克尔营地，在一周前被灭了。消息传到我这里，是因为他们以为我是死者的亲族——"
+他在火堆旁坐下，疲惫地伸了个懒腰。“第二点更令人不安。据我判断，大约二十英里南边的一处比克尔营地，在一周前被灭了。消息传到我这里，是因为他们以为我是死者的亲族——”
 
 ===Original===
 McNeil sat up. "Done because they were hunting us?"
 
 ===Chinese===
-麦克尼尔猛地坐起来。"是冲着追捕我们来的？"
+麦克尼尔猛地坐起来。“是冲着追捕我们来的？”
 
 ===Original===
 "Might well be. On the other hand, the affair may have been just one of general precaution."
 
 ===Chinese===
-"很可能。但换个角度看，也许只是一次预防性清洗。"
+“很可能。但换个角度看，也许只是一次预防性清洗。”
 
 ===Original===
 "The ghosts did it?" Ross wanted to know.
 
 ===Chinese===
-"那些鬼干的？"罗斯问。
+“那些鬼干的？”罗斯问。
 
 ===Original===
 "I asked that. No, it seems that strange tribesmen overran it at night."
 
 ===Chinese===
-"我问过了。不是，似乎是一群陌生的部落人在夜里袭击了那里。"
+“我问过了。不是，似乎是一群陌生的部落人在夜里袭击了那里。”
 
 ===Original===
 "At night?" McNeil whistled.
 
 ===Chinese===
-"夜里？"麦克尼尔吹了声口哨。
+“夜里？”麦克尼尔吹了声口哨。
 
 ===Original===
 "Just so." Ashe's tone was dry. "The tribes do not fight that way. Either someone slipped up in his briefing, or the Reds are overconfident and don't care about the rules. But it was the work of tribesmen, or their counterfeits. There is also a nasty rumor speeding about that the ghosts do not relish traders and that they might protest intrusions of such with penalties all around—"
 
 ===Chinese===
-"正是如此。"阿什语气干涩。"部落人不那样打仗。要么是谁的简报出了纰漏，要么是赤色分子过于自信，不在乎规矩。但干这事的是部落人，或者他们的冒牌货。还有一条恶毒的谣言在流传，说那些鬼不待见商人，可能会对入侵者施以惩罚，一个不留——"
+“正是如此。”阿什语气干涩。“部落人不那样打仗。要么是谁的简报出了纰漏，要么是赤色分子过于自信，不在乎规矩。但干这事的是部落人，或者他们的冒牌货。还有一条恶毒的谣言在流传，说那些鬼不待见商人，可能会对入侵者施以惩罚，一个不留——”
 
 ===Original===
 "Like the Wrath of Lurgha," supplied Ross.
 
 ===Chinese===
-"就像卢尔加的怒火（Lurgha's Wrath），"罗斯补充道。
+“就像卢尔加之怒（Lurgha's Wrath），“罗斯补充道。
 
 ===Original===
 "There is a certain repetition in this which suggests a lot to the suspicious mind," Ashe agreed.
 
 ===Chinese===
-"这里面有种重复的模式，"阿什赞同道，"多疑的人会觉得意味深长。"
+“这里面有种重复的模式，“阿什赞同道，“多疑的人会觉得意味深长。”
 
 ===Original===
 "I'd say no more hunting expeditions for the present," McNeil said. "It is too easy to mistake a friend for a deer and weep over his grave afterward."
 
 ===Chinese===
-"我说眼下别再出去打猎了，"麦克尼尔说。"太容易把朋友错当成鹿，事后对着他的坟哭。"
+“我说眼下别再出去打猎了，“麦克尼尔说。”太容易把朋友错当成鹿，事后对着他的坟哭。”
 
 ===Original===
 "That is a thought which entered my mind several times this afternoon," Ashe agreed. "These people are deceptively simple on the surface, but their minds do not work along the same patterns as ours. We try to outwit them, but it takes only one slip to make it fatal. In the meantime, I think we'd better make this place a little more snug, and it might be well to post sentries as unobtrusively as possible."
 
 ===Chinese===
-"这个想法今天下午在我脑子里转了好几回，"阿什同意道。"这些人表面上看似简单，但思维方式和我们不同。我们试图智胜他们，可只要一个闪失就是致命的。眼下，我觉得我们最好把这个地方弄舒服些，再尽可能不显眼地布置哨兵。"
+“这个想法今天下午在我脑子里转了好几回，“阿什同意道。”这些人表面上看似简单，但思维方式和我们不同。我们试图智胜他们，可只要一个闪失就是致命的。眼下，我觉得我们最好把这个地方再加固严密些，再尽可能不显眼地布置哨兵。”
 
 ===Original===
 "How about faking some signs of a ruined camp and heading into the blue ourselves?" McNeil asked. "We could strike for the ghost mountains, traveling by night, and Ulffa's crowd would think we were finished off."
 
 ===Chinese===
-"伪造一些营地被毁的迹象，我们自己远走高飞，怎么样？"麦克尼尔提议。"我们可以趁夜色直奔鬼山，乌尔法那帮人会以为我们完蛋了。"
+“伪造一些营地被毁的迹象，我们自己远走高飞，怎么样？”麦克尼尔提议。“我们可以趁夜色直奔鬼山，乌尔法那帮人会以为我们完蛋了。”
 
 ===Original===
 "An idea to keep in mind. The point against it would be the missing bodies. It seems that the tribesmen who raided the Beaker camp left some very distasteful evidence of what happened to the camp's personnel. And those we can't produce to cover our trail."
 
 ===Chinese===
-"值得记住的想法。但反对的理由是缺少尸体。袭击比克尔营地的部落人似乎留下了一些令人不快的证据，说明营地人员的下场。而那些东西我们可拿不出来掩护行踪。"
+“值得记住的想法。但反对的理由是缺少尸体。袭击比克尔营地的部落人似乎留下了一些令人不快的证据，说明营地人员的下场。而那些东西我们可拿不出来掩护行踪。”
 
 ===Original===
 McNeil was not yet convinced. "We might be able to fake something along that line too—"
 
 ===Chinese===
-麦克尼尔仍不服气。"我们也许也能伪造一些类似的——"
+麦克尼尔仍不服气。“我们也许也能伪造一些类似的——”
 
 ===Original===
 "We may have to fake nothing," Ross cut in softly. He was standing close to the edge of the clearing where they were building their hut, his hand on one of the saplings in the palisade they had set up so laboriously that day. Ashe was beside him in an instant.
 
 ===Chinese===
-"也许什么也不用伪造，"罗斯轻声打断道。他站在他们搭建小屋的林中空地边缘，手扶着那天费了好大劲竖起的栅栏中的一根小树。阿什瞬间就到了他身旁。
+“也许什么也不用伪造，“罗斯轻声打断道。他站在他们搭建小屋的林中空地边缘，手扶着那天费了好大劲竖起的栅栏中的一根小树。阿什瞬间就到了他身旁。
 
 ===Original===
 "What is it?"
 
 ===Chinese===
-"怎么了？"
+“怎么了？”
 
 ===Original===
 Ross's hours of listening to the sounds of the wilderness were his measuring gauge now. "That bird has never called from inland before. It is the blue one we've seen fishing for frogs along the river."
 
 ===Chinese===
-罗斯长时间聆听荒野声响的经验此刻成了他的标尺。"那种鸟从没在内陆叫过。是我们见过在河边捉青蛙的那种蓝色鸟。"
+罗斯长时间聆听荒野声响的经验此刻成了他的标尺。“那种鸟从没在内陆叫过。是我们见过在河边捉青蛙的那种蓝色鸟。”
 
 ===Original===
 Ashe, not even glancing at the forest, went for the water jug. "Get your trail supplies," he ordered.
 
 ===Chinese===
-阿什甚至没朝森林瞥一眼，径直走向水罐。"带上行装，"他命令道。
+阿什甚至没朝森林瞥一眼，径直走向水罐。“带上行装，“他命令道。
 
 ===Original===
 Their leather pouches which held enough iron rations to keep them going were always at hand. McNeil gathered them from behind the fur curtain fronting their half-finished cabin. Again the bird called, its cry piercing and covering a long distance. Ross could understand why a careless man would select it for the signal. He crossed the clearing to the donkeys' shelter, slashing through their nose halters. Probably the patient little beasts would swiftly fall victims to some forest prowlers, but at least they would have their chance to escape.
@@ -3302,13 +3302,13 @@ Ross plunged for the brush with McNeil. Lying flat on the half-frozen ground, th
 "Ashe?" he whispered and felt McNeil's warm breath on his cheek as he replied:
 
 ===Chinese===
-"阿什？"他低声问，感到麦克尼尔温热的气息喷在脸颊上，回答道：
+“阿什？”他低声问，感到麦克尼尔温热的气息喷在脸颊上，回答道：
 
 ===Original===
 "He'll make it the other way! He's the best we have for this sort of job."
 
 ===Chinese===
-"他会从另一条路走！他是我们当中最擅长这种事的。"
+“他会从另一条路走！他是我们当中最擅长这种事的。”
 
 ===Original===
 They made a worm's progress, twice lying, with dagger in hand, while they listened to a faint rustle which betrayed the passing of one of the attackers. Both times Ross was tempted to rise and try to cut off the stranger, but he fought down the impulse. He had learned a control of himself that would have been impossible for him a few months earlier.
@@ -3326,7 +3326,7 @@ The glimmer of the river was pale through the clumps of bushes which sometimes g
 "That was a donkey," whispered McNeil urgently. "Come on, let's go down to that ford we discovered!"
 
 ===Chinese===
-"那是驴子，"麦克尼尔急切地低语。"快走，去我们发现的那个浅滩！"
+“那是驴子，“麦克尼尔急切地低语。”快走，去我们发现的那个浅滩！”
 
 ===Original===
 They turned south, daring now to trot, half bent to the ground. The river was swollen with spring floods which were only now beginning to subside, but two days earlier they had noticed a sandbar at one spot. By crossing that shelf across the bed, they might hope to put water between them and the unknown enemy tonight. It would give them a breathing space, even though Ross privately shrank from the thought of plowing into the stream. He had seen good-sized trees swirling along in the current only yesterday. And to make such a dash in the dark……
@@ -3344,7 +3344,7 @@ From McNeil's throat burst a startling sound which Ross had last heard in Britai
 "Ashe!"
 
 ===Chinese===
-"阿什！"
+“阿什！”
 
 ===Original===
 They worked their way along the edge of the water with continued care, until they came upon Ashe at last, so much a part of his background that Ross started when the lump he had taken for a bush hunched forward to join them. Together they made the river crossing and turned south again to head for the mountains. It was then that disaster struck.
@@ -3368,7 +3368,7 @@ He was aware of a throb of pain which carried throughout his body and then local
 "Assha—" He believed he called that aloud, but he did not even hear his own voice. They were in a valley; a wolf had attacked him out of the bushes. Wolf? No, the wolf was dead, but then it came alive again to howl on a river bank.
 
 ===Chinese===
-"阿莎——"他觉得喊出了声，却连自己的声音都没听见。他们在山谷里；一头狼从灌木丛中扑向了他。狼？不，狼已经死了，但它又活了过来，在河岸上嚎叫。
+“阿莎——“他觉得喊出了声，却连自己的声音都没听见。他们在山谷里；一头狼从灌木丛中扑向了他。狼？不，狼已经死了，但它又活了过来，在河岸上嚎叫。
 
 ===Original===
 Ross forced his eyes open once more, enduring the pain of beams he recognized as sunshine. He turned his head to avoid the glare. It was hard to focus, but he fought to steady himself. There was some reason why it was necessary to move, to get away. But away from what and where? When Ross tried to think he could only see muddled pictures which had no connection.
@@ -3398,13 +3398,13 @@ Hands were laid on him and the roughness with which he was moved sent Ross spira
 "Assha—" Again he tried that name. But it was not Assha who came in answer to his feeble call. The woman who knelt beside him with a horn cup in her hand had neatly braided hair in which gray strands showed silver by firelight. Ross knew he had seen her before, but again where and when eluded him. She slipped a sturdy arm under his head and raised him while the world whirled about. The edge of the horn cup was pressed to his lips, and he drank bitter stuff which burned in his throat and lit a fire in his insides. Then he was left to himself once again and in spite of his pain and bewilderment he slept.
 
 ===Chinese===
-"阿莎——"他又试了一次这个名字。但应声而来的不是阿莎。跪在他身旁、手里拿着一只角杯的女人，头发编得整整齐齐，灰白的发丝在火光中泛着银光。罗斯知道自己见过她，可再一次想不起何时何地。她将一只粗壮的胳膊伸到他头下扶他坐起，整个世界天旋地转。角杯的边缘抵在他唇上，他喝下了苦涩的液体，那东西灼烧着他的喉咙，在体内点燃了一把火。然后他又被留给了自己，尽管疼痛和迷惘，还是睡着了。
+“阿莎——“他又试了一次这个名字。但应声而来的不是阿莎。跪在他身旁、手里拿着一只角杯的女人，头发编得整整齐齐，灰白的发丝在火光中泛着银光。罗斯知道自己见过她，可再一次想不起何时何地。她将一只粗壮的胳膊伸到他头下扶他坐起，整个世界天旋地转。角杯的边缘抵在他唇上，他喝下了苦涩的液体，那东西灼烧着他的喉咙，在体内点燃了一把火。然后他又被留给了自己，尽管疼痛和迷惘，还是睡着了。
 
 ===Original===
 How many days he lay in the camp of Ulffa, tended by the chief's head wife, Ross found it hard to reckon. It was Frigga who had argued the tribe into caring for a man they believed almost dead when they found him, and who nursed Ross back to life with knowledge acquired through half a hundred exchanges between those wise women who were the doctors and priestesses of these roaming peoples.
 
 ===Chinese===
-他在乌尔法的营地里躺了多少天，由首领的正妻照料，罗斯很难算清。是弗丽嘉（Frigga）说服部落收留了一个他们发现时以为已经奄奄一息的男人，用从那些游牧民族的智者——既是医者也是女祭司——之间上百次交流中积累的知识，把罗斯从死亡线上拉了回来。
+他在乌尔法的营地里躺了多少天，由首领的正妻照料，罗斯很难算清。是弗丽嘉（Frigga）说服部落收留了一个他们发现时以为已经奄奄一息的男人，用从那些游牧民族的智者——既是医者也是女祭司——之间五十次交流中积累的知识，把罗斯从死亡线上拉了回来。
 
 ===Original===
 Why Frigga had bothered with the injured stranger at all Ross learned when he was able to sit up and marshal his bewildered thoughts into some sort of order. The matriarch of the tribe thirsted for knowledge. That same urge which had led her to certain experiments with herbs, had made her consider Ross a challenge to her healing skill. When she knew that he would live she determined to learn from him all he had to give.
@@ -3434,13 +3434,13 @@ He gathered that the tribe had been living in fear of an attack from the same ra
 There was one change of which Ross was not aware but which might have startled both Ashe and McNeil. Ross Murdock had indeed died under that blow which had left him unconscious beside the river. The young man whom Frigga had drawn back to sense and a slow recovery was Rossa of the Beaker people. This same Rossa nursed a hot desire for vengeance against those who had struck him down and captured his kinsmen, a feeling which the family tribe who had rescued him could well understand.
 
 ===Chinese===
-有一个变化罗斯自己并未察觉，但足以令阿什和麦克尼尔大吃一惊。罗斯·默多克（Ross Murdock）确实在河边被击倒昏迷的那一击中"死去"了。被弗丽嘉从昏迷中救回并缓慢恢复知觉的年轻人，是比克尔人罗萨（Rossa of the Beaker people）。正是这个罗萨心中燃烧着复仇的渴望——向那些击倒他、掳走他亲族的人复仇——而救了他的家族部落对此深有共鸣。
+有一个变化罗斯自己并未察觉，但足以令阿什和麦克尼尔大吃一惊。罗斯·默多克（Ross Murdock）确实在河边被击倒昏迷的那一击中“死去”了。被弗丽嘉从昏迷中救回并缓慢恢复知觉的年轻人，是比克尔人罗萨（Rossa of the Beaker people）。正是这个罗萨心中燃烧着复仇的渴望——向那些击倒他、掳走他亲族的人复仇——而救了他的家族部落对此深有共鸣。
 
 ===Original===
 There was the same old urgency pushing him to try his strength now, to keep to his feet even when they were unsteady. His bow was gone, but Ross spent hours fashioning another, and he traded his copper bracelet for the best dozen arrows in Ulffa's camp. The jet pin from his cloak he presented to Frigga with all his gratitude.
 
 ===Chinese===
-那股古老的紧迫感驱使他现在就试探自己的力气，即使双腿发软也要站稳。他的弓丢了，但罗斯花了好几天工夫自制了一把新的，又用铜手镯换来了乌尔法营地里最好的十二支箭。斗篷上的黑曜石胸针他送给了弗丽嘉，连同全部的感激。
+那股古老的紧迫感驱使他现在就试探自己的力气，即使双腿发软也要站稳。他的弓丢了，但罗斯花了好几天工夫自制了一把新的，又用铜手镯换来了乌尔法营地里最好的十二支箭。斗篷上的煤精别针他送给了弗丽嘉，连同全部的感激。
 
 ===Original===
 Now that his strength was coming back he could not rest easy in the camp. He was ready to leave, even though the gashes on his head were still tender to the touch. Ulffa indulgently planned a hunt southward, and Rossa took the trail with the tribesmen.
@@ -3514,7 +3514,7 @@ Having been cuffed and battered into submission more quickly than would have bee
 "We do not play as children here." At last the man spoke words Ross could understand. "You will answer me or else others shall ask the questions, and less gently. I say to you now—who are you and from where do you come?"
 
 ===Chinese===
-"我们这里不跟小孩子玩游戏。"那人终于说出了罗斯能听懂的话。"你要么回答我，要么换别人来问，那可就不客气了。我现在问你——你是什么人，从哪里来？"
+“我们这里不跟小孩子玩游戏。”那人终于说出了罗斯能听懂的话。“你要么回答我，要么换别人来问，那可就不客气了。我现在问你——你是什么人，从哪里来？”
 
 ===Original===
 For a moment Ross glowered across the table at him, his inbred antagonism to authority aroused by that contemptuous demand, but then common sense cautioned. His initial introduction to this village had left him bruised and with one of his headaches. There was no reason to let them beat him until he was in no shape to make a break for freedom when and if there was an opportunity.
@@ -3526,7 +3526,7 @@ For a moment Ross glowered across the table at him, his inbred antagonism to aut
 "I am Rossa of the traders," he returned, eying the man with a carefully measured stare. "I came into this land in search of my kinsmen who were taken by raiders in the night."
 
 ===Chinese===
-"我是商人罗萨（Rossa），"他回敬道，用一种精心拿捏的目光盯着对方。"我来到这片土地，是为了寻找夜里被劫匪抓走的亲人。"
+“我是商人罗萨（Rossa），“他回敬道，用一种精心拿捏的目光盯着对方。”我来到这片土地，是为了寻找夜里被劫匪抓走的亲人。”
 
 ===Original===
 The man, who sat on a stool by the table, smiled slowly. Again he spoke in the strange tongue, and Ross merely stared stolidly back. His words were short and explosive sounding, and the man's smile faded; his annoyance grew as he continued to speak.
@@ -3538,13 +3538,13 @@ The man, who sat on a stool by the table, smiled slowly. Again he spoke in the s
 One of Ross's two guards ventured to interrupt, using the Beaker language. "From where did you come?" He was a quiet-faced, slender man, not like his companion, who had roped Murdock from behind and was of the bully breed, able to subdue Ross's wildcat resistance in a very short struggle.
 
 ===Chinese===
-罗斯的两个看守中有一个壮着胆子用比克尔语插了话。"你从哪里来？"他面容沉静，身材清瘦，不像他的同伴——那个从背后用绳索套住默多克的家伙，天生一副恶霸体格，在很短的搏斗中就把罗斯野猫般的反抗压制住了。
+罗斯的两个看守中有一个壮着胆子用比克尔语插了话。“你从哪里来？”他面容沉静，身材清瘦，不像他的同伴——那个从背后用绳索套住默多克的家伙，天生一副恶霸体格，在很短的搏斗中就把罗斯野猫般的反抗压制住了。
 
 ===Original===
 "I came to this land from the south," Ross answered, "after the manner of my people. This is a new land with furs and the golden tears of the sun to be gathered and bartered. The traders move in peace, and their hands are raised against no man. Yet in the darkness there came those who would slay without profit, for what reason I have no knowing."
 
 ===Chinese===
-"我从南方来到这片土地，"罗斯答道，"遵循我们民族的方式。这里有毛皮和太阳的金色泪珠——琥珀——可以采集和交易。商人们以和平方式行商，不对任何人举起武器。然而黑暗中来了那些无端杀戮之人，我不知他们意欲何为。"
+“我从南方来到这片土地，“罗斯答道，“遵循我们民族的方式。这里有毛皮和太阳的金色泪珠——琥珀——可以采集和交易。商人们以和平方式行商，不对任何人举起武器。然而黑暗中来了那些无端杀戮之人，我不知他们意欲何为。”
 
 ===Original===
 The quiet man continued the questioning and Ross answered fully with details of the past of one Rossa, a Beaker merchant. Yes, he was from the south. His father was Gurdi, who had a trading post in the warm lands along the big river. This was Rossa's first trip to open new territory. He had come with his father's blood brother, Assha, who was a noted far voyager, and it was an honor to be chosen as donkey-leader for such a one as Assha. With Assha had been Macna, one who was also a far trader, though not as noted as Assha.
@@ -3562,7 +3562,7 @@ Of a certainty, Assha was of his own race! Ross blinked at that question. One ne
 "It would seem"—the quiet man turned to the one behind the table—"that this is indeed one Rossa, a Beaker trader."
 
 ===Chinese===
-"看来，"沉静的男人转向桌子后面的那人说，"此人确实是罗萨，一个比克尔商人。"
+“看来，“沉静的男人转向桌子后面的那人说，“此人确实是罗萨，一个比克尔商人。”
 
 ===Original===
 But the man looked impatient, angry. He made a sign to the other guard, who turned Ross around roughly and sent him toward the door with a push. Once again the leader gave an order in his own language, adding a few words more with a stinging snap that might have been a threat or a warning.
@@ -3580,7 +3580,7 @@ Ross was thrust into a small room with a hard floor and not even a skin rug to s
 At the end of the day his captors opened the door only long enough to push inside a bowl and a small jug. He felt for those in the dusk, dipping his fingers into a lukewarm mush of meal and drinking the water from the jug avidly. His headache dulled, and from experience Ross knew that this bout was almost over. If he slept, he would waken with a clearer mind and no pain. Knowing he was very tired, he took the precaution of curling up directly in front of the door so that no one could enter without arousing him.
 
 ===Chinese===
-这一天结束时，看守只开了一下门，塞进一只碗和一个小水壶。他在暮色中摸索到那些东西，把手指伸进温热的面糊里，贪婪地喝着壶里的水。头痛缓和了些，凭经验罗斯知道这一轮快过去了。睡一觉的话，醒来时头脑会更清醒，疼痛也会消失。知道自已非常疲惫，他特意蜷缩在门前——这样谁要进来都得先惊动他。
+这一天结束时，看守只开了一下门，塞进一只碗和一个小水壶。他在暮色中摸索到那些东西，把手指伸进温热的面糊里，贪婪地喝着壶里的水。头痛缓和了些，凭经验罗斯知道这一轮快过去了。睡一觉的话，醒来时头脑会更清醒，疼痛也会消失。知道自己非常疲惫，他特意蜷缩在门前——这样谁要进来都得先惊动他。
 
 ===Original===
 It was still dark when he awoke with a curious urgency remaining from a dream he could not remember. Ross sat up, flexing his arms and shoulders to combat the stiffness which had come with his cramped sleep. He could not rid himself of a feeling that there was something to be done and that time was his enemy.
@@ -3598,7 +3598,7 @@ Assha! Gratefully he seized on that. He must find Assha and Macna, for the three
 He had been handled none too gently, and they were holding him a prisoner. But Ross believed that this was not the worst which could happen to him here, and he must be free before the worst did come. The question was, How could he escape? His bow and dagger were gone, and he did not even have his long cloak pin for a weapon, since he had given that to Frigga.
 
 ===Chinese===
-他被对待得一点也不客气，他们把他关了起来。但罗斯相信这还不是最坏的情况，在最坏的事发生之前他必须获得自由。问题是——他怎么逃跑？他的弓和匕首都不在了，连那根长斗篷别针也没有当武器，因为他把它送给了弗里嘉（Frigga）。
+他被对待得一点也不客气，他们把他关了起来。但罗斯相信这还不是最坏的情况，在最坏的事发生之前他必须获得自由。问题是——他怎么逃跑？他的弓和匕首都不在了，连那根长斗篷别针也没有当武器，因为他把它送给了弗丽嘉。
 
 ===Original===
 Running his hands over his body, Ross inventoried what remained of his clothing and possessions. He unfastened the bronze chain-belt still buckled in his kilt tunic, swinging the length speculatively in one hand. A masterpiece of craftsmanship, it consisted of patterned plates linked together with a series of five finely wrought chains and a front buckle in the form of a lion's head, its protruding tongue serving as a hook to support a dagger sheath. Its weight promised a weapon of sorts, which when added to the element of surprise might free him.
@@ -3634,7 +3634,7 @@ The door was opening inward, and a man stood silhouetted against the outer light
 There was a startled cry, cut off in the middle as the belt plates met flesh and bone in a crushing force. Luck was with him! Ross caught up his kilt and belted it around him after he had made a hurried examination of the body now lying at his feet. He was not sure that the man was dead, but at any rate he was completely unconscious. Ross stripped off the man's cloak, located his dagger, freed it from the belt hook, and snapped it on his own.
 
 ===Chinese===
-一声惊叫响起，中途戛然而止——腰带上的铜片以碾压般的力量砸中了皮肉和骨头。运气站在我这边！罗斯匆匆检查了一下倒在地上的身体，不确定那人是否已死，但至少完全失去了知觉。他捡起短裙系好，剥下那人的斗篷，找到他的匕首，从腰带钩上取下来，别到了自己身上。
+一声惊叫响起，中途戛然而止——腰带上的铜片以碾压般的力量砸中了皮肉和骨头。运气站在了他这边！罗斯匆匆检查了一下倒在地上的身体，不确定那人是否已死，但至少完全失去了知觉。他捡起短裙系好，剥下那人的斗篷，找到他的匕首，从腰带钩上取下来，别到了自己身上。
 
 ===Original===
 Then inch by inch Ross edged open the door, peering through the crack. As far as he could see, the hall was empty, so he jerked the portal open, and dagger in hand, sprang out, ready for attack. He closed the door, slipping the bar back into its brackets. If the man inside revived and pounded for attention, his own friends might think it was Ross and delay investigating.
@@ -3736,7 +3736,7 @@ The buzz grew shriller, almost demanding. Ross heard the tramp of heavy footgear
 The captive at Murdock's side tried to stir, but Ross's hand pinned him quiet. The shrill noise which had originally summoned the man at the lights was interrupted by a sharp pattern of long-and-short sounds, and his hands flew even more quickly while Ross took in every detail of the other's clothing and equipment. He was neither a shaggy tribesman nor a trader. He wore a dull-green outer garment cut in one piece to cover his arms and legs as well as his body, and his hair was so short that his round skull might have been shaven. Ross rubbed the back of his wrist across his eyes, experiencing again that dim other memory. Odd as this man looked, Murdock had seen his like before somewhere, yet the background had not been Gurdi's post on the southern river. Where and when had he, Rossa, ever been with such strange beings? And why could he not remember it all more clearly?
 
 ===Chinese===
-默多克身边的俘虏试图动弹，但罗斯的手牢牢按住了他。原本召唤板前那人的尖锐噪音被一阵长短交替的急促信号打断了，那人的手在灯光下移动得更快了。罗斯将对方的衣着和装备的每一个细节都看在眼里。他既不是蓬头散发的部落民，也不是商人。他穿着一件暗绿色的连体外衣，一体裁剪覆盖了手臂、腿和躯干；头发剃得极短，浑圆的脑袋看上去像是刮过的。罗斯用手腕背擦了擦眼睛，那种朦胧的"另一个记忆"再次袭来。尽管这人的样子很古怪，默多克以前在什么地方见过同类，但背景不是南方河边古尔迪的贸易站。他——罗萨——究竟在何时何地与这样奇怪的人打过交道？为什么他不能把这些记得更清楚些？
+默多克身边的俘虏试图动弹，但罗斯的手牢牢按住了他。原本召唤板前那人的尖锐噪音被一阵长短交替的急促信号打断了，那人的手在灯光下移动得更快了。罗斯将对方的衣着和装备的每一个细节都看在眼里。他既不是蓬头散发的部落民，也不是商人。他穿着一件暗绿色的连体外衣，一体裁剪覆盖了手臂、腿和躯干；头发剃得极短，浑圆的脑袋看上去像是刮过的。罗斯用手腕背擦了擦眼睛，那种朦胧的“另一个记忆”再次袭来。尽管这人的样子很古怪，默多克以前在什么地方见过同类，但背景不是南方河边古尔迪的贸易站。他——罗萨——究竟在何时何地与这样奇怪的人打过交道？为什么他不能把这些记得更清楚些？
 
 ===Original===
 Boots sounded once more in the hall, and another figure strode in. This one wore furs, but he, too, was no woods hunter, Ross realized as he studied the newcomer in detail. The loose overshirt of thick fur with its hood thrown back, the high boots, and all the rest were not of any primitive fashioning. And the man had four eyes! One pair were placed normally on either side of his nose, and the other two, black-rimmed and murky, were set above on his forehead.
@@ -3778,19 +3778,19 @@ All three men gathered over him, barking questions which he could not understand
 "You are the trader prisoner?" The man who looked like Assha leaned over Murdock, patches of red on his tanned skin where the gag and wrist bonds had been.
 
 ===Chinese===
-"你就是那个商人俘虏？"那个长得像阿莎的人俯视着默多克，被堵嘴和绑手腕的地方在晒黑的皮肤上留下了红印。
+“你就是那个商人俘虏？”那个长得像阿莎的人俯视着默多克，被堵嘴和绑手腕的地方在晒黑的皮肤上留下了红印。
 
 ===Original===
 "I am Rossa, son of Gurdi, of the traders," Ross returned, meeting what he read in the other's expression with a ready defiance. "I was a prisoner, yes. But you did not keep me one for long then, nor shall you now."
 
 ===Chinese===
-"我是古尔迪之子罗萨，商人，"罗斯回敬道，以现成的强硬态度迎上对方表情中读出的东西。"我以前是俘虏，没错。但你们当时没能关住我太久，现在也一样关不住。"
+“我是古尔迪之子罗萨，商人，“罗斯回敬道，以现成的强硬态度迎上对方表情中读出的东西。”我以前是俘虏，没错。但你们当时没能关住我太久，现在也一样关不住。”
 
 ===Original===
 The man's thin upper lip lifted. "You have done yourself ill, my young friend. We have a better prison here for you, one from which you shall not escape."
 
 ===Chinese===
-那人薄薄的上唇向上掀起。"你这是自讨苦吃，年轻人。我们这里有一座更好的牢房给你，你逃不出去的。"
+那人薄薄的上唇向上掀起。“你这是自讨苦吃，年轻人。我们这里有一座更好的牢房给你，你逃不出去的。”
 
 ===Original===
 He spoke to the other men, and there was the ring of an order in his voice. They pulled Ross to his feet, pushing him ahead of them. During the short march Ross used his eyes, noticing things he could not identify in the rooms through which they passed. Men called questions and at last they paused long enough, Ross firmly in the hold of the fur-clad guard, for the other two to put on similar garments.
@@ -3922,7 +3922,7 @@ The package contained a much folded article of fabric, compressed and sealed in 
 Ross experimented with a row of small, brilliant-green studs which made a transverse line from the right shoulder to the left hip, and they came apart. As he climbed into the suit the stuff modeled to his body in a tight but perfect fit. Across the shoulders were bands of green to match the studs, and the stockinglike tights were soled with a thick substance which formed a cushion for his feet.
 
 ===Chinese===
-罗斯刚把脚放到地板上，侧面传来"咔哒"一声，他立刻转身戒备。但声音来自一扇小储物柜的门。柜子里放着一个鼓鼓囊囊的包裹。显然，这是邀请他查看这件礼物。
+罗斯刚把脚放到地板上，侧面传来“咔哒”一声，他立刻转身戒备。但声音来自一扇小储物柜的门。柜子里放着一个鼓鼓囊囊的包裹。显然，这是邀请他查看这件礼物。
 
 包裹里是一件反复折叠的织物，压缩后密封在一个透明袋子里。他笨拙地摸索了两次才打开袋口。罗斯抖出一件他从未见过的衣物。它的光泽和缎子般光滑的表面让人联想到金属，但质地却像上等丝绸一样柔软。随着他每一次扭转，颜色在上面流转——深蓝渐变成淡紫，点缀着闪烁而惊艳的绿色条纹。
 
@@ -3954,7 +3954,7 @@ Ross got up to search the chamber. The bed-bath was folded against the wall, but
 ===Chinese===
 一具和他一样的身体……那凝胶浴或者床，或者不管它是什么……如此灵巧地适应他尺寸的衣物……
 
-罗斯俯身研究控制面板上的装置，证实了他的猜想。他完成了他们所有人最终的跳跃！他现在身处那支外星种族（alien race）的某座建筑中——米莱尔德（Millaird）和凯尔加里斯（Kelgarries）正是赌上了他们的存在才启动了整个项目。这里就是赤色分子获取那些不符合任何现代模式的知识的来源——或者说来源之一。
+罗斯俯身研究控制面板上的装置，证实了他的猜想。他完成了他们所有人最终的跳跃！他现在身处那支外星种族（alien race）的某座建筑中——米莱尔德（Millaird）和凯尔加里斯（Kelgarries）正是把整个项目都押在了这个外星种族的存在上。这里就是赤色分子获取那些不符合任何现代模式的知识的来源——或者说来源之一。
 
 一个被冰封的世界，一座装有奇异机器的建筑。这东西——一个带驾驶座和操控系统的圆柱体。它是一个外星构造吗？但凝胶浴——还有其他一切……他的出现激活了那个储物柜为他提供衣物？他进来时穿的那件束腰外衣去哪了？
 
@@ -3970,7 +3970,7 @@ Ross, stung by a sudden idea, glanced at the ceiling. It was low enough so that 
 ===Chinese===
 对此有两种可能的解释。一种是外星人仍然住在这里，出于某种原因来帮他。另一种是他身处一个只有机器自动运转的地方，尽管设置它的人早已不在。他很难将自己看到的半埋球体的记忆与当时的身体不适区分开来。但他确信自己曾攀爬穿过一片虚空，既没看见也没听见任何其他生命。现在罗斯焦躁地来回踱步，寻找他进来的那扇门，但连一道泄露入口的痕迹都没有。
 
-"我要出去，"他大声说，站在狭小房间的中央，双手叉腰，眼睛仍在搜寻消失的门。他敲过、推过，尝试了所有能找到它的方法。要是能记起自己是怎么进来的就好了！但他只记得靠着一堵向内移动的墙壁跌落下来。但他掉到了哪里？掉进了那凝胶浴？
+“我要出去，“他大声说，站在狭小房间的中央，双手叉腰，眼睛仍在搜寻消失的门。他敲过、推过，尝试了所有能找到它的方法。要是能记起自己是怎么进来的就好了！但他只记得靠着一堵向内移动的墙壁跌落下来。但他掉到了哪里？掉进了那凝胶浴？
 
 罗斯被一个突然的念头刺了一下，抬头看向天花板。天花板很低，踮起脚尖就能用手指敲到表面。他走到凝胶摇篮折叠起来之前所在位置的正上方。
 
@@ -4036,7 +4036,7 @@ Ross sat down in one of the uncomfortable seats to think and thus avoided immedi
 ===Chinese===
 罗斯在一张不舒服的座椅上坐下来思考，因此躲过了一场即刻的灾难，因为楼梯上传来靴子的敲击声，他被遮挡住了。一个攀爬者——也许两个——正在上行，而控制舱没有其他出口。
 
-## XII / XII
+## XII
 ===Original===
 Ross dropped from the web-slung chair to the floor and made himself as small as possible under the platform at the front of the cabin. Here, where there was a smaller control board and two seats placed closely together, the odd, unpleasant odor clung and became stronger to Ross’s senses as he waited tensely for the climbers to appear. Though he had searched, there was nothing in sight even faintly resembling a weapon. In a last desperate bid for freedom he crept back to the stairwell.
 
@@ -4173,13 +4173,13 @@ Ross recognized the leader as Ashe’s double, the man he had followed across ti
 “Ah…” Ross’s captors were staring at the screen and the unearthly man there. Then one flung himself at the control panel and his hands whipped back and forth, restoring to utter silence both screen and room.
 
 ===Chinese===
-“啊……”罗斯的俘虏们正盯着屏幕和那个非同寻常的人。接着其中一个扑向控制台，双手飞快地来回操作，屏幕和房间顿时陷入一片死寂。
+“啊……”抓获罗斯的人正盯着屏幕和那个非同寻常的人。接着其中一个扑向控制台，双手飞快地来回操作，屏幕和房间顿时陷入一片死寂。
 
 ===Original===
 “What are you?” The man who might have been Ashe spoke slowly in the Beaker tongue, drilling Ross with his stare as if by the force of his will alone he could pull the truth out of his prisoner.
 
 ===Chinese===
-“你是什么人？”那个可能是阿什的人用比克尔语（Beaker tongue）慢慢说道，用目光死死盯着罗斯，仿佛仅凭意志力就能从他的俘虏口中逼出真相。
+“你是什么人？”那个酷似阿什的人用比克尔语（Beaker tongue）慢慢说道，用目光死死盯着罗斯，仿佛仅凭意志力就能从他的俘虏口中逼出真相。
 
 ===Original===
 “What do you think I am?” Ross countered. He was wearing the uniform of Baldy, and he had clearly established contact with the time owners of this ship. Let that worry the Red!
@@ -4203,7 +4203,7 @@ He knew he was right when they covered him with a fur parka at the entrance to t
 So, they were taking him back to their post here. Well, in the post was the time transporter which could return him to his own kind. It would be, it must be possible to get to that! He gave his captors no more trouble but trudged, outwardly dispirited, along the rutted way through the snow up the slope and out of the valley.
 
 ===Chinese===
-那么，他们是要把他带回这里的哨所。好吧，哨所里有时间传送器，能把他送回自己人那里。到达那里是可能的，必须是可能的！他不再给俘虏们添麻烦，表面上垂头丧气地沿着雪地里车辙印出的道路，跋涉上坡，走出了山谷。
+那么，他们是要把他带回这里的哨所。好吧，哨所里有时间传送器，能把他送回自己人那里。到达那里是可能的，必须是可能的！他不再给看守们添麻烦，表面上垂头丧气地沿着雪地里车辙印出的道路，跋涉上坡，走出了山谷。
 
 ===Original===
 He did manage to catch a good look at the globe-ship. More than half of it, he judged, was below the surface of the ground. To be so buried it must either have lain there a long time or, if it were an air vessel, crashed hard enough to dig itself that partial grave. Yet Ross had established contact with another ship like it, and neither of the creatures he had seen were human, at least not human in any way he knew.
@@ -4381,7 +4381,7 @@ Ross wondered if he should catch that wrist, but the hope that the digger might 
 
 罗斯犹豫是否应该抓住那只手腕，但一想到挖掘者或许是盟友，他便按兵不动。那只握灯的手缩回墙后，一大片墙体塌了下来，一个弓着身子的人影爬了进来，后面紧跟着第二个。借着有限的光线，他看清了第一个掘进者的面孔。
 
-"阿莎（Assha）！"
+“阿莎（Assha）！”
 
 ===Original===
 Ross was unprepared for what followed his cry. The lean brown man moved with a panther's striking speed, and Ross was forced back. A hand like a steel ring on his throat shut the breath away from his bursting lungs; the other's muscular body held him flat in spite of his struggles. The light of the small flash glowed inches beyond his eyes as he fought to fill his lungs. Then the hand on his throat was gone and he gasped, a little dizzy.
@@ -4399,15 +4399,15 @@ He heard someone sigh and guessed it was McNeil. "Another digging party." There 
 ===Chinese===
 罗斯没料到自己这一声喊叫会招来什么后果。那个精瘦的棕肤男人以猎豹般的速度扑来，罗斯被推得连连后退。一只钢铁般的手扼住他的喉咙，令他爆满的肺无法呼吸；对方肌肉结实的身体死死将他按住，任凭他怎样挣扎都无济于事。小手电的光在他眼前几英寸处晃动，他拼命想吸一口气。随后那只扼住喉咙的手松开了，他大口喘着气，有些头晕。
 
-"默多克（Murdock）！你在干什么——？"阿什（Ashe）短促的嗓音被又一次突如其来的爆炸淹没了。这一次，地震般的摇撼不仅把他们掀翻在地，还仿佛沿着墙壁和天花板蔓延开来。罗斯把脸埋进臂弯，无法摆脱一个念头：这栋建筑正在被缓缓拧成废铁。震动过去后，他抬起了头。
+“默多克（Murdock）！你在干什么——？”阿什（Ashe）短促的嗓音被又一次突如其来的爆炸淹没了。这一次，地震般的摇撼不仅把他们掀翻在地，还仿佛沿着墙壁和天花板蔓延开来。罗斯把脸埋进臂弯，无法摆脱一个念头：这栋建筑正在被缓缓拧成废铁。震动过去后，他抬起了头。
 
-"怎么回事？"他听到麦克尼尔（McNeil）问。
+“怎么回事？”他听到麦克尼尔（McNeil）问。
 
-"袭击。"那是阿什的声音。"但为什么，被谁——别问我！你大概是被关起来了，默多克？"
+“袭击。”那是阿什的声音。“但为什么，被谁——别问我！你大概是被关起来了，默多克？”
 
-"是的，长官。"罗斯庆幸自己的声音听起来还算正常。
+“是的，长官。”罗斯庆幸自己的声音听起来还算正常。
 
-他听到有人叹了口气，猜是麦克尼尔。"又是一支掘进队。"语气中满是疲惫的厌恶。
+他听到有人叹了口气，猜是麦克尼尔。“又是一支掘进队。”语气中满是疲惫的厌恶。
 
 ===Original===
 "I don't understand," Ross appealed to that section of the dark where Ashe had been. "Have you been here all the time? Are you trying to dig your way out? I don't see how you can cut out of this glacier that we're parked under—"
@@ -4423,17 +4423,17 @@ He heard someone sigh and guessed it was McNeil. "Another digging party." There 
 "No," Ashe agreed, his voice even and cold, "they are not entrusted to first-run men. You might slip up and use them at the wrong moment. However, you appear to have done fairly well…"
 
 ===Chinese===
-"我不明白，"罗斯朝着黑暗中阿什先前所在的方向说。"你一直在这里吗？你们在挖地道逃出去？可我看不出你们怎么从这座冰川里凿出去——我们被压在冰川下面——"
+“我不明白，“罗斯朝着黑暗中阿什先前所在的方向说。”你一直在这里吗？你们在挖地道逃出去？可我看不出你们怎么从这座冰川里凿出去——我们被压在冰川下面——”
 
-"冰川！"阿什的惊呼和那些震动一样具有爆发力。"所以我们在冰川里面！这就说得通了。对，我们一直在这儿——"
+“冰川！”阿什的惊呼和那些震动一样具有爆发力。“所以我们在冰川里面！这就说得通了。对，我们一直在这儿——”
 
-"在冰上！"麦克尼尔接了一句，然后笑了一声。"冰川——冰——没错吧？"
+“在冰上！”麦克尼尔接了一句，然后笑了一声。“冰川——冰——没错吧？”
 
-"我们在合作，"阿什继续说道。"给我们亲爱的朋友们提供大量他们本来就知道的信息，外加一些他们做梦也想不到的异想天开。不过他们不知道我们还暗藏了一些惊喜包。项目基地的伙计们能塞进腰带里的东西、塞进靴子夹层里的东西，真是了不起。所以我们一直在做一些自己的研究——"
+“我们在合作，“阿什继续说道。”给我们亲爱的朋友们提供大量他们本来就知道的信息，外加一些他们做梦也想不到的异想天开。不过他们不知道我们还暗藏了一些惊喜包。项目基地的伙计们能塞进腰带里的东西、塞进靴子夹层里的东西，真是了不起。所以我们一直在做一些自己的研究——”
 
-"可我什么逃生装备都没有。"罗斯对此感到极不公平。
+“可我什么逃生装备都没有。”罗斯对此感到极不公平。
 
-"没错，"阿什语气平平冷冷地答道，"那些东西不会交给新手。你可能会搞砸，用错时候。不过你看起来干得还不错……"
+“没错，“阿什语气平平冷冷地答道，“那些东西不会交给新手。你可能会搞砸，用错时候。不过你看起来干得还不错……”
 
 ===Original===
 The heat of Ross's rising anger was chilled by the noise which cracked over their heads, ground to them through the walls, flattened and threatened them. He had thought those first shocks the end of this ice burrow and the world; he knew that this one was.
@@ -4451,7 +4451,7 @@ The room outside was clear, but not for long. As they lay watching, two men back
 
 随之而来的沉默，在某种意义上比喧嚣更令人恐惧。然后一声喊叫、一声尖叫响起。牢门附近的光亮在扩大，那扇门已经脱出锁扣，正在缓缓打开。被困的恐惧驱使所有人朝那个方向涌去。
 
-"出去！"
+“出去！”
 
 罗斯当然乐意执行这道命令，但一阵噼啪声拦住了他们——那只有一种可能：速射枪。在这座地堡的某个角落，战斗正在进行。罗斯想起那个秃头飞船军官傲慢的面孔，不禁怀疑这是不是一次大规模进攻——外星人对付那些掠夺的赤色分子。如果是这样，飞船人会区分在这里发现的人吗？他觉得不会。
 
@@ -4479,17 +4479,17 @@ No one followed, for outside there was a crescendo of noise—shouting, cries of
 
 没人追来，因为外面的嘈杂声在不断升高——喊叫声、痛苦的惨叫、辨不清来路的嘶嘶声。阿什冲进房间，以那具尸体为掩体。然后他回来，手里握着那人的枪，朝另外两人一摆头示意。他指向远离交战声音的方向。
 
-"搞不懂，"麦克尼尔走到下一条通道时说道。"到底怎么回事？兵变？还是我们的人打穿了？"
+“搞不懂，“麦克尼尔走到下一条通道时说道。”到底怎么回事？兵变？还是我们的人打穿了？”
 
-"一定是飞船人。"罗斯回答。
+“一定是飞船人。”罗斯回答。
 
-"什么飞船？"阿什立刻追问。
+“什么飞船？”阿什立刻追问。
 
-"赤色分子一直在洗劫的那艘大飞船——"
+“赤色分子一直在洗劫的那艘大飞船——”
 
-"飞船？"麦克尼尔应声说。"那你这身行头是哪儿弄来的？"光线明亮，罗斯那身异族装束一览无余。麦克尼尔不可思议地捏了捏那弹性材料。
+“飞船？”麦克尼尔应声说。“那你这身行头是哪儿弄来的？”光线明亮，罗斯那身异族装束一览无余。麦克尼尔不可思议地捏了捏那弹性材料。
 
-"从飞船上，"罗斯没好气地答道。"但如果飞船人正在进攻，我觉得他们不会区分我们和赤色分子有什么不同……"
+“从飞船上，“罗斯没好气地答道。”但如果飞船人正在进攻，我觉得他们不会区分我们和赤色分子有什么不同……”
 
 ===Original===
 There was a burst of earsplitting sound. For the third time Ross was thrown from his feet. This time the burrow lights flickered, dimmed, and went out.
@@ -4509,9 +4509,9 @@ On a table were three spools of tape which Ashe caught up avidly, thrusting two 
 ===Chinese===
 一阵震耳欲聋的巨响爆发了。罗斯第三次被掀翻在地。这一次，坑道里的灯光闪烁了几下，暗了下去，随即熄灭。
 
-"好极了，"麦克尼尔在黑暗中苦涩地嘲讽道。"我向来就讨厌捉瞎子游戏。"
+“好极了，“麦克尼尔在黑暗中苦涩地嘲讽道。”我向来就讨厌捉瞎子游戏。”
 
-"转移板——"罗斯紧抓着自己的逃生计划——"只要我们能到那里——"
+“转移板——“罗斯紧抓着自己的逃生计划——“只要我们能到那里——”
 
 阿什和麦克尼尔掘进时用的那盏手电亮了起来。既然地震似乎暂时告一段落，他们继续前进，阿什领头，麦克尼尔殿后。罗斯希望阿什认得路。打斗声已经停息，说明某一方必定已经胜出。他们可能只剩下几分钟时间不被发现就通过。
 
@@ -4519,7 +4519,7 @@ On a table were three spools of tape which Ashe caught up avidly, thrusting two 
 
 桌上放着三盘记忆磁带（tapes），阿什急切地一把抓起，将两盘塞进宽松束腰外衣的前胸，第三盘递给麦克尼尔。然后他飞快地试遍了墙上的所有柜子，但全都上了锁。他的手从最后一把锁扣上滑落，回到门口罗斯等待的地方。
 
-"去转移板！"罗斯催促道。
+“去转移板！”罗斯催促道。
 
 ===Original===
 Ashe surveyed the cupboards once more regretfully. "If we could have just ten minutes here—"
@@ -4531,9 +4531,9 @@ Once more Ashe took the lead and they wove through ghostly rooms to what must ha
 Neither Ashe nor McNeil wasted time in joining him there. As they clung together there was a cry from behind them, underlined by a shot. Ross, feeling Ashe sag against him, caught him in his arms. By the reflected glow of the plate he saw the Red leader of the post and behind him, his hairless face hanging oddly bodiless in the gloom, was the alien. Were those two now allies? Before Ross could be sure that he had really seen them, the wracking of space time caught him and the rest of the room faded away.
 
 ===Chinese===
-阿什恋恋不舍地又看了一眼柜子。"只要给我们十分钟——"
+阿什恋恋不舍地又看了一眼柜子。“只要给我们十分钟——”
 
-麦克尼尔哼了一声。"听着，你也许甘心当冰三明治的馅料，但我不！再来一次震动，我们就得被埋到钻头都够不着的地方。赶紧撤吧。那孩子说得对——如果我们还来得及的话。"
+麦克尼尔哼了一声。“听着，你也许甘心当冰三明治的馅料，但我不！再来一次震动，我们就得被埋到钻头都够不着的地方。赶紧撤吧。那孩子说得对——如果我们还来得及的话。”
 
 阿什再次领头，他们穿过一间间幽灵般的房间，走向哨所（the post）的核心——转移点。让罗斯暗暗松了一口气的是，转移板还在发光。他一直担心灯光熄灭时转移板也跟着失灵。他纵身跳上了转移板。
 
@@ -4555,19 +4555,19 @@ Working hurriedly with strips torn from McNeil's kilt, they managed to stop the 
 "Move!" The force of that order from Ashe sent them into the corridor beyond. "The plate…"
 
 ===Chinese===
-"……出来了。快走！"
+“……出来了。快走！”
 
 罗斯越过阿什低垂的肩膀，看到麦克尼尔兴奋的面孔。麦克尼尔正拽着半昏迷的阿什。阿什裸露的肩膀上有个弹孔，鲜血不断涌出，浸透了比克尔（Beaker）束腰外衣的上缘，但当他们左右搀扶稳住他时，他恢复了一些意识，被他们拉下转移板时也能迈步了。
 
 好吧，他们自由了，哪怕只是几秒钟，而且没有人等着接待他们。罗斯默默感谢这小小的两桩幸事。但他们如果回到了青铜时代的村庄，就仍在敌占区。阿什受了伤，他们的处境几乎绝望。
 
-他们匆忙用从麦克尼尔苏格兰短裙上撕下的布条，设法止住了阿什伤口的血。虽然他仍然晕乎乎的，但还在坚持，被一种所有人都感受到的恐惧驱动着——时间是他们最大的敌人之一。罗斯手持阿什的枪，盯着转移板，随时准备向出现的任何东西开火。
+他们匆忙用从麦克尼尔束腰外衣上撕下的布条，设法止住了阿什伤口的血。虽然他仍然晕乎乎的，但还在坚持，被一种所有人都感受到的恐惧驱动着——时间是他们最大的敌人之一。罗斯手持阿什的枪，盯着转移板，随时准备向出现的任何东西开火。
 
-"只能先这样了！"阿什挣脱了麦克尼尔。"我们必须走了。"他犹豫了一下，然后从血迹斑斑的束腰外衣里掏出那几盘记忆磁带，递给麦克尼尔。"你来带着这些。"
+“只能先这样了！”阿什挣脱了麦克尼尔。“我们必须走了。”他犹豫了一下，然后从血迹斑斑的束腰外衣里掏出那几盘记忆磁带，递给麦克尼尔。“你来带着这些。”
 
-"好的。"麦克尼尔几乎心不在焉地答道。
+“好的。”麦克尼尔几乎心不在焉地答道。
 
-"走！"阿什这一声命令的力量推着他们冲进了前方的走廊。"转移板……"
+“走！”阿什这一声命令的力量推着他们冲进了前方的走廊。“转移板……”
 
 ===Original===
 But the plate remained clear. And Ross noted that they must have returned to the proper time, for the walls about them were the logs and stone of the village he remembered.
@@ -4589,19 +4589,19 @@ Ashe stirred. "When it becomes too tough for me"—his voice was dry—"I shall 
 ===Chinese===
 但转移板依然清澈。罗斯注意到他们必定已经回到了正确的时间层，因为四周的墙壁正是他记忆中那个村庄的原木和石头。
 
-"有人跟过来吗？"
+“有人跟过来吗？”
 
-"应该有——快了。"
+“应该有——快了。”
 
 他们奔跑起来，另外两人的兽皮靴子发出微弱的窸窣声，而罗斯的泡沫鞋底则悄无声息。他自己找不到通往外界的门，但阿什再次带路，他们只躲藏了一次。终于，他们面对着一扇上了门栓的门。阿什靠在墙上，麦克尼尔扶着他，罗斯用力抽出门栓。他们走进了黑夜。
 
-"往哪走？"麦克尼尔问。
+“往哪走？”麦克尼尔问。
 
-令罗斯惊讶的是，阿什没有转向外围栅栏的大门，而是指向相反方向的山壁。"他们会料到我们走山谷隘口。所以我们最好从那边的山坡上去。"
+令罗斯惊讶的是，阿什没有转向外围栅栏的大门，而是指向相反方向的山壁。“他们会料到我们走山谷隘口。所以我们最好从那边的山坡上去。”
 
-"那看起来很难爬。"麦克尼尔试探地说。
+“那看起来很难爬。”麦克尼尔试探地说。
 
-阿什动了动。"等我实在爬不动的时候，"他的声音干涩，"我会说出来的，别担心。"
+阿什动了动。“等我实在爬不动的时候，“他的声音干涩，“我会说出来的，别担心。”
 
 ===Original===
 He started out with some of his old ease of movement, but his companions closed in on either side, ready to offer aid. Ross often wondered later if they could have won free of the village on their own efforts that night. He was sure their resolution would have been equal to the attempt, but their escape would have depended upon a fabulous run of luck such as men seldom encounter.
@@ -4617,7 +4617,7 @@ The three sprinted for the palisade, mingling with bewildered men who ran out of
 
 事实上，他们刚逃到离那间屋子大约两栋建筑远的一间小棚旁边的阴影里，焰火就炸响了。仿佛收到了信号，三个逃亡者同时扑倒在地。村子中央那栋建筑的屋顶上，一道亮绿色的光柱笔直射向天空，围绕着那支光矛，屋顶上窜出更自然的红黄色火焰。火舌舔下屋脊时，人影从各个门口窜了出来。
 
-"现在！"尽管嘈杂声越来越大，阿什的声音还是传到了两个同伴耳中。
+“现在！”尽管嘈杂声越来越大，阿什的声音还是传到了两个同伴耳中。
 
 三人朝栅栏冲去，混入从其他棚屋里惊惶跑出的人群。火焰的波浪继续蔓延，提供了照明，但光线太亮了。阿什和麦克尼尔可以混在人群中，但罗斯那身不寻常的装束很容易被辨认出来。
 
@@ -4671,11 +4671,11 @@ McNeil, showing a haggard face covered with several days' growth of rusty-brown 
 "It's not good." McNeil spoke jerkily, using Beaker speech. "Ashe is out of his head some of the time. That hole in his shoulder is worse than we thought it was, and there's always the threat of infection. This whole wood is full of people flushed out of that blasted village! Most of them—all I've seen—are natives. But they have it firmly planted in their minds now that there are devils after them. If they see you wearing that suit—"
 
 ===Chinese===
-他猛然惊醒，带着一个时刻警惕危险的战士特有的警觉。一只温暖而有力的手捂在他嘴上，他的目光越过手指与麦克尼尔的相遇了。看到罗斯醒了，麦克尼尔松开了手。温暖的晨光洒在他们周围。罗斯因为身体僵硬酸痛，笨拙地爬出凹洞。他四下张望，但只有麦克尼尔一个人站在那里。"阿什呢？"罗斯问他。
+他猛然惊醒，带着一个时刻警惕危险的战士特有的警觉。一只温暖而有力的手捂在他嘴上，他的目光越过手指与麦克尼尔的相遇了。看到罗斯醒了，麦克尼尔松开了手。温暖的晨光洒在他们周围。罗斯因为身体僵硬酸痛，笨拙地爬出凹洞。他四下张望，但只有麦克尼尔一个人站在那里。“阿什呢？”罗斯问他。
 
-麦克尼尔面容憔悴，几天没刮的铁锈色胡茬爬满脸庞，朝山坡方向点了点头。他在短裙里摸索了一阵，掏出攥在拳头里的什么东西递给罗斯。罗斯伸出手掌，麦克尼尔将一把粗磨谷粒倒在上面。光看着这东西就让罗斯渴望喝口水，但他还是把谷粒塞进嘴里嚼起来，起身跟着麦克尼尔走向树木稀疏的下坡。
+麦克尼尔面容憔悴，几天没刮的铁锈色胡茬爬满脸庞，朝山坡方向点了点头。他在短裙里摸索了一阵，掏出攥在拳头里的什么东西递给罗斯。罗斯伸出手掌，麦克尼尔将一把粗磨谷粒倒在上面。光看着这东西就让罗斯渴望喝口水，但他还是把谷粒塞进嘴里嚼起来，起身跟着麦克尼尔走向林木葱郁的下坡。
 
-"情况不好。"麦克尼尔断断续续地说，用的是比克尔语。"阿什时不时陷入昏迷。肩膀上的伤口比我们想的严重得多，而且随时有感染的危险。这片林子里到处都是从那个该死的村庄逃出来的人！大部分——我见到的全部——都是本地人。但他们现在死心塌地相信有恶魔在追他们。要是看到你穿着那身衣服——"
+“情况不好。”麦克尼尔断断续续地说，用的是比克尔语。“阿什时不时陷入昏迷。肩膀上的伤口比我们想的严重得多，而且随时有感染的危险。这片林子里到处都是从那个该死的村庄逃出来的人！大部分——我见到的全部——都是本地人。但他们现在死心塌地相信有恶魔在追他们。要是看到你穿着那身衣服——”
 
 ===Original===
 "I know, and I'd strip if I could," Ross agreed. "But I'll have to get other clothing first; I can't run bare in this cold."
@@ -4689,13 +4689,13 @@ Ross swallowed a very dry mouthful of grain and then stooped to scoop up some le
 The proposal sounded impossible to Ross, but so many impossible things had happened lately he was willing to go along with the idea—as long as he could. Gathering up more snow, he stuffed it into his mouth before he followed the already disappearing McNeil.
 
 ===Chinese===
-"我知道，如果能脱我早脱了，"罗斯说。"但我得先弄到别的衣服；这种天光着膀子跑不了。"
+“我知道，如果能脱我早脱了，“罗斯说。”但我得先弄到别的衣服；这种天光着膀子跑不了。”
 
-"光着可能还安全些，"麦克尼尔嘟囔道。"我不知道后面到底发生了什么，但肯定够热闹的！"
+“光着可能还安全些，“麦克尼尔嘟囔道。”我不知道后面到底发生了什么，但肯定够热闹的！”
 
-罗斯咽下一口干涩的谷粒，然后弯腰在树根的阴影里铲了些残留的雪。虽然不如真喝水解渴，但也聊胜于无。"你说阿什时不时昏迷。我们怎么照顾他，你有什么计划？"
+罗斯咽下一口干涩的谷粒，然后弯腰在树根的阴影里铲了些残留的雪。虽然不如真喝水解渴，但也聊胜于无。“你说阿什时不时昏迷。我们怎么照顾他，你有什么计划？”
 
-"我们无论如何得赶到河边。河流入海，河口处我们按计划要和潜艇（the sub）接头。"
+“我们无论如何得赶到河边。河流入海，河口处我们按计划要和潜艇（the sub）接头。”
 
 这个提议听起来不可能实现，但近来发生了太多不可能的事，罗斯愿意跟着这个念头走——只要他还走得动。他又抓了几把雪塞进嘴里，然后追上已经走远的麦克尼尔。
 
@@ -4711,13 +4711,13 @@ From across the handful of flames Ashe's eyes, too bright in a fever-flushed fac
 "I don't understand﻿—"
 
 ===Chinese===
-"……这就是我那一半的故事。剩下的你都知道了。"罗斯把手凑近藏在他们帮忙挖的坑里的小火堆，在暖意中活动着冻僵的手指。
+“……这就是我那一半的故事。剩下的你都知道了。”罗斯把手凑近藏在他们帮忙挖的坑里的小火堆，在暖意中活动着冻僵的手指。
 
 火堆对面，阿什的眼睛在发烧泛红的脸上显得异常明亮，正带着审视的神色注视着他。几个逃亡者藏身在一处由古老雪崩堆积物形成的洞穴里。麦克尼尔（McNeil）趁着白天灰蒙蒙的细雨出去侦察了，他们从村子逃出来已经大约四十八小时。
 
-"所以那些疯子终究是对的。只是他们把时间搞混了。"阿什在他们为他铺的灌木和树叶床上挪了挪身子。
+“所以那些疯子终究是对的。只是他们把时间搞混了。”阿什在他们为他铺的灌木和树叶床上挪了挪身子。
 
-"我不明白——"
+“我不明白——”
 
 ===Original===
 "Flying saucers," Ashe returned with an odd little laugh. "It was a wild possibility, but it was on the books from the start. This certainly will make Kelgarries turn red﻿—"
@@ -4729,13 +4729,13 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "That globe-ship was never built on this world. Use your head, Murdock. Think about your furry-faced friend and the baldy with him. Did either look like normal Terrans to you?"
 
 ===Chinese===
-"飞碟，"阿什回答，带着一声古怪的轻笑。"这是一个疯狂的可能性，但从一开始就列在了备忘录上。这事肯定会让凯尔加里斯（Kelgarries）脸红的——"
+“飞碟，“阿什回答，带着一声古怪的轻笑。”这是一个疯狂的可能性，但从一开始就列在了备忘录上。这事肯定会让凯尔加里斯（Kelgarries）脸红的——”
 
-"飞碟？"
+“飞碟？”
 
 阿什一定是烧糊涂了，罗斯心想。他盘算着如果阿什试图起身走开，自己该怎么办。他没法扑倒一个肩膀上有个大洞的人，也不确定在真正的搏斗中能否制伏阿什。
 
-"那个球形飞船从来就不是在这个世界上建造的。动动脑子，默多克（Murdock）。想想你那个毛脸朋友和跟他在一起的秃子。他们俩在你看来像正常的地球人吗？"
+“那个球形飞船从来就不是在这个世界上建造的。动动脑子，默多克（Murdock）。想想你那个毛脸朋友和跟他在一起的秃子。他们俩在你看来像正常的地球人吗？”
 
 ===Original===
 "But﻿—a spaceship!" It was something that had so long been laughed to scorn. When men had failed to break into space after the initial excitement of the satellite launchings, space flight had become a matter for jeers. On the other hand, there was the evidence collected by his own eyes and ears, his own experience. The services of the lifeboat had been techniques outside of his experience.
@@ -4743,9 +4743,9 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "This was insinuated once"﻿—Ashe was lying flat now, gazing speculatively up at the projection of logs and earth which made them a partial roof﻿—"along with a lot of other bright ideas, by a gentleman named Charles Fort, who took a lot of pleasure in pricking what he considered to be vastly over-inflated scientific pomposity. He gathered together four book loads of reported incidents of unexplainable happenings which he dared the scientists of his day to explain. And one of his bright suggestions was that such phenomena as the vast artificial earthworks found in Ohio and Indiana were originally thrown up by space castaways to serve as SOS signals. An intriguing idea, and now perhaps we may prove it true."
 
 ===Chinese===
-"可是——宇宙飞船！"那是一个被嘲笑了太久的东西。当人类在人造卫星发射的最初热潮之后未能冲破太空，太空飞行就变成了一个笑柄。然而另一方面，有他自己的眼睛和耳朵收集到的证据，有他自己的亲身经历。救生艇所运用的技术超出了他的认知范围。
+“可是——宇宙飞船！”那是一个被嘲笑了太久的东西。当人类在人造卫星发射的最初热潮之后未能冲破太空，太空飞行就变成了一个笑柄。然而另一方面，有他自己的眼睛和耳朵收集到的证据，有他自己的亲身经历。救生艇所运用的技术超出了他的认知范围。
 
-"曾经有人暗示过这一点——"阿什现在平躺着，若有所思地仰望着由原木和泥土构成的半截屋顶——"连同许多其他聪明的想法，提出者是一位名叫查尔斯·福特（Charles Fort）的绅士，他以戳穿那些他认为被严重吹嘘的科学傲慢为乐。他汇集了四大本书的未解事件报告，向他那个时代的科学家们发起挑战，要他们做出解释。他有一个聪明的推测：在俄亥俄和印第安纳发现的那些巨大人造土方工程，最初是太空遇难者用来作为求救信号的。一个耐人寻味的想法，现在我们也许可以证明它是对的。"
+“曾经有人暗示过这一点——“阿什现在平躺着，若有所思地仰望着由原木和泥土构成的半截屋顶——“连同许多其他聪明的想法，提出者是一位名叫查尔斯·福特（Charles Fort）的绅士，他以戳穿那些他认为被严重吹嘘的科学傲慢为乐。他汇集了四大本书的未解事件报告，向他那个时代的科学家们发起挑战，要他们做出解释。他有一个聪明的推测：在俄亥俄和印第安纳发现的那些巨大人造土方工程，最初是太空遇难者用来作为求救信号的。一个耐人寻味的想法，现在我们也许可以证明它是对的。”
 
 ===Original===
 "But if such spaceships were wrecked on this world, I still don't see why we didn't find traces of them in our own time."
@@ -4753,9 +4753,9 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "Because that wreck you explored was bedded in a glacial era. Do you have any idea how long ago that was, counting from our own time? There were at least three glacial periods﻿—and we don't know in which one the Reds went visiting. That age began about a million years before we were born, and the last of the ice ebbed out of New York State some thirty-eight thousand years ago, boy. That was the early Stone Age, reckoning it by the scale of human development, with an extremely thin population of the first real types of man clinging to a few warmer fringes of wilderness."
 
 ===Chinese===
-"但如果这样的飞船在这个世界上坠毁了，我还是不明白为什么我们在自己的时代没有找到它们的痕迹。"
+“但如果这样的飞船在这个世界上坠毁了，我还是不明白为什么我们在自己的时代没有找到它们的痕迹。”
 
-"因为你探索的那艘残骸埋在一个冰河时期里。你知道那是多久以前的事吗，从我们自己的时代算起？至少经历过三个冰河期——而且我们不知道赤色分子去的是哪一个。那个时代在我们出生之前大约一百万年就开始了，而纽约州最后一片冰层在大约三万八千年前才退去，伙计。按照人类发展的尺度来衡量，那是石器时代早期，极其稀少的最早期真正人类散布在少数几片温暖的荒野边缘。"
+“因为你探索的那艘残骸埋在一个冰河时期里。你知道那是多久以前的事吗，从我们自己的时代算起？至少经历过三个冰河期——而且我们不知道赤色分子去的是哪一个。那个时代在我们出生之前大约一百万年就开始了，而纽约州最后一片冰层在大约三万八千年前才退去，伙计。按照人类发展的尺度来衡量，那是石器时代早期，极其稀少的最早期真正人类散布在少数几片温暖的荒野边缘。”
 
 ===Original===
 "Climatic changes, geographical changes, all altered the face of our continents. There was a sea in Kansas; England was part of Europe. So, even though as many as fifty such ships were lost here, they could all have been ground to bits by the ice flow, buried miles deep in quakes, or rusted away generations before the first really intelligent man arrived to wonder at them. Certainly there couldn't be too many such wrecks to be found. What do you think this planet was, a flypaper to attract them?"
@@ -4765,11 +4765,11 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "For several reasons﻿—all of them possible and able to be fitted into the fabric of history as we know it on this world. Civilizations rise, exist, and fall, each taking with it into the limbo of forgotten things some of the discoveries which made it great. How did the Indian civilizations of the New World learn to harden gold into a useable point for a cutting weapon? What was the secret of building possessed by the ancient Egyptians? Today you will find plenty of men to argue these problems and half a hundred others."
 
 ===Chinese===
-"气候变化、地理变迁，改变了我们大陆的面貌。堪萨斯曾经有一片海；英格兰曾是欧洲的一部分。所以，即便多达五十艘这样的飞船在这里失事，它们也全都被冰流碾成碎片，被地震埋入数英里深处，或者在第一个真正有智慧的人到来并为之惊叹之前许多代就已经锈蚀殆尽。这种残骸不可能有太多留存至今。你以为这个星球是什么，引它们上钩的粘蝇纸吗？"
+“气候变化、地理变迁，改变了我们大陆的面貌。堪萨斯曾经有一片海；英格兰曾是欧洲的一部分。所以，即便多达五十艘这样的飞船在这里失事，它们也全都被冰流碾成碎片，被地震埋入数英里深处，或者在第一个真正有智慧的人到来并为之惊叹之前许多代就已经锈蚀殆尽。这种残骸不可能有太多留存至今。你以为这个星球是什么，引它们上钩的粘蝇纸吗？”
 
-"但如果飞船以前坠毁过一次，为什么后来人类更有能力理解它们的时候反而不再坠毁了？"罗斯反驳道。
+“但如果飞船以前坠毁过一次，为什么后来人类更有能力理解它们的时候反而不再坠毁了？”罗斯反驳道。
 
-"原因有几个——每一个都合情合理，都能融入我们所知的这个世界的历史脉络。文明兴起、存续、衰落，每一个都把使其伟大的某些发现一同带入被遗忘的深渊。新世界的印第安文明是怎么学会把黄金硬化成可用的切割武器尖端的？古埃及人掌握的建筑秘密是什么？今天你会找到很多人争论这些问题以及另外五十来个类似问题。"
+“原因有几个——每一个都合情合理，都能融入我们所知的这个世界的历史脉络。文明兴起、存续、衰落，每一个都把使其伟大的某些发现一同带入被遗忘的深渊。新世界的印第安文明是怎么学会把黄金硬化成可用的切割武器尖端的？古埃及人掌握的建筑秘密是什么？今天你会找到很多人争论这些问题以及另外五十来个类似问题。”
 
 ===Original===
 "The Egyptians once had a well-traveled trade route to India. Bronze Age traders opened up roads down into Africa. The Romans knew China. Then came an end to each of these empires, and those trade routes were forgotten. To our European ancestors of the Middle Ages, China was almost a legend, and the fact that the Egyptians had successfully sailed around the Cape of Good Hope was unknown. Suppose our space voyagers represented some star-born confederacy or empire which lived, rose to its highest point, and fell again into planet-bound barbarism all before the first of our species painted pictures on a cave wall?"
@@ -4777,9 +4777,9 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "Or take it that this world was an unlucky reef on which too many ships and cargoes were lost, so that our whole solar system was posted, and skippers of star ships thereafter avoided it? Or they might even have had some rule that when a planet developed a primitive race of its own, it was to be left strictly alone until it discovered space flight for itself."
 
 ===Chinese===
-"埃及人曾经有一条通往印度的繁忙贸易通道。青铜时代的商人们开辟了通往非洲腹地的道路。罗马人知道中国。然后这些帝国一个接一个终结，那些贸易路线被遗忘了。对中世纪我们的欧洲祖先来说，中国几乎是传说，而埃及人曾成功绕过好望角这件事不为人知。假想一下，我们的太空旅行者代表着某个星际联盟或帝国，它兴起、达到巅峰、然后再次跌入行星束缚的蛮荒——所有这一切都发生在我们物种中的第一个在洞穴墙壁上画画之前？"
+“埃及人曾经有一条通往印度的繁忙贸易通道。青铜时代的商人们开辟了通往非洲腹地的道路。罗马人知道中国。然后这些帝国一个接一个终结，那些贸易路线被遗忘了。对中世纪我们的欧洲祖先来说，中国几乎是传说，而埃及人曾成功绕过好望角这件事不为人知。假想一下，我们的太空旅行者代表着某个星际联盟或帝国，它兴起、达到巅峰、然后再次跌入行星束缚的蛮荒——所有这一切都发生在我们物种中的第一个在洞穴墙壁上画画之前？”
 
-"或者这样想：这个世界是一座不幸的暗礁，太多飞船和货物在这里损失了，以至于整个太阳系都被标注了禁区，星际飞船的船长们从此避之不及？又或者他们甚至有这样一条规矩：当一颗星球发展出自己的原始种族时，在它自行发现太空飞行之前，必须严格保持距离。"
+“或者这样想：这个世界是一座不幸的暗礁，太多飞船和货物在这里损失了，以至于整个太阳系都被标注了禁区，星际飞船的船长们从此避之不及？又或者他们甚至有这样一条规矩：当一颗星球发展出自己的原始种族时，在它自行发现太空飞行之前，必须严格保持距离。”
 
 ===Original===
 "Yes." Every one of Ashe's suppositions made good sense, and Ross was able to believe them. It was easier to think that both Furry-face and Baldy were inhabitants of another world than to think their kind existed on this planet before his own species was born. "But how did the Reds locate that ship?"
@@ -4791,13 +4791,13 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "No ship's officers ever thought gently of pirates." Ashe's eyes closed.
 
 ===Chinese===
-"是的。"阿什的每一种假设都说得通，罗斯能够接受。与其认为毛脸和秃子那样的生物在他自己的物种诞生之前就存在于这个星球上，倒不如认为他们来自另一个世界更容易接受。"但赤色分子是怎么找到那艘飞船的？"
+“是的。”阿什的每一种假设都说得通，罗斯能够接受。与其认为毛脸和秃子那样的生物在他自己的物种诞生之前就存在于这个星球上，倒不如认为他们来自另一个世界更容易接受。“但赤色分子是怎么找到那艘飞船的？”
 
-"除非那个信息在我们带出来的记忆磁带上，否则我们大概永远不会知道了，"阿什昏昏沉沉地说。"我可以猜一猜——赤色分子在过去一百年里一直在全力开发西伯利亚。在这个巨大国家的某些地区，远古时代曾发生过几乎一夜之间的剧烈气候变化。猛犸象被发现冻在冰里，胃里还有半消化的热带植物。就好像那些巨兽被瞬间进行了某种冷冻处理。如果赤色分子在挖掘中发现了飞船残骸，而且保存得足够完好让他们意识到自己发现了什么，他们可能会开始回溯时间，去寻找一艘更早期、更完好的飞船。这个理论符合我们现在所知的一切。"
+“除非那个信息在我们带出来的记忆磁带上，否则我们大概永远不会知道了，“阿什昏昏沉沉地说。”我可以猜一猜——赤色分子在过去一百年里一直在全力开发西伯利亚。在这个巨大国家的某些地区，远古时代曾发生过几乎一夜之间的剧烈气候变化。猛犸象被发现冻在冰里，胃里还有半消化的热带植物。就好像那些巨兽被瞬间进行了某种冷冻处理。如果赤色分子在挖掘中发现了飞船残骸，而且保存得足够完好让他们意识到自己发现了什么，他们可能会开始回溯时间，去寻找一艘更早期、更完好的飞船。这个理论符合我们现在所知的一切。”
 
-"但为什么外星人现在要攻击赤色分子？"
+“但为什么外星人现在要攻击赤色分子？”
 
-"从来没有哪个飞船的船长会对海盗心慈手软。"阿什闭上了眼睛。
+“从来没有哪个飞船的船长会对海盗心慈手软。”阿什闭上了眼睛。
 
 ===Original===
 There were questions, a flood of them, that Ross wanted to ask. He smoothed the fabric on his arm, that stuff which clung so tightly to his skin yet kept him warm without any need for more covering. If Ashe were right, on what world, what kind of world, had that material been woven, and how far had it been brought that he could wear it now?
@@ -4815,11 +4815,11 @@ Suddenly McNeil slid into their shelter and dropped two hares at the edge of the
 
 突然，麦克尼尔滑进了他们的藏身处，在火堆边扔下两只野兔。
 
-"情况怎么样？"他一边说，罗斯一边开始清理猎物。
+“情况怎么样？”他一边说，罗斯一边开始清理猎物。
 
-"还算可以，"阿什——眼睛仍然闭着——在罗斯开口之前先回答了。"我们离河边还有多远？有伴儿吗？"
+“还算可以，“阿什——眼睛仍然闭着——在罗斯开口之前先回答了。”我们离河边还有多远？有伴儿吗？”
 
-"大约五英里——如果我们有翅膀的话。"麦克尼尔干巴巴地回答。"而且我们确实有伴儿，一大堆！"
+“大约五英里——如果我们有翅膀的话。”麦克尼尔干巴巴地回答。“而且我们确实有伴儿，一大堆！”
 
 ===Original===
 That brought Ashe up, leaning forward on his good elbow. "What kind?"
@@ -4833,15 +4833,15 @@ That brought Ashe up, leaning forward on his good elbow. "What kind?"
 "And the high water should have plenty of raft material." Ashe lay back again. "We'll make those five miles tomorrow."
 
 ===Chinese===
-这下阿什坐起来了，用没受伤的手肘撑着身子。"什么人？"
+这下阿什坐起来了，用没受伤的手肘撑着身子。“什么人？”
 
-"不是村子的人。"麦克尼尔皱着眉头往火里添柴，每一把都精打细算。"山的这一侧正在发生什么事。看起来像是一场大规模的迁徙。我数到了五个家族部落往西走——光这个早上就有五个。"
+“不是村子的人。”麦克尼尔皱着眉头往火里添柴，每一把都精打细算。“山的这一侧正在发生什么事。看起来像是一场大规模的迁徙。我数到了五个家族部落往西走——光这个早上就有五个。”
 
-"村里难民讲的那些关于恶魔的故事也许把他们吓跑了，"阿什沉思着说。
+“村里难民讲的那些关于恶魔的故事也许把他们吓跑了，“阿什沉思着说。
 
-"也许吧。"但麦克尼尔的语气并不信服。"越快顺流而下越好。我希望弟兄们会按约定把潜艇等在那儿。我们倒是有一样东西对我们有利——春汛正在退去。"
+“也许吧。”但麦克尼尔的语气并不信服。“越快顺流而下越好。我希望弟兄们会按约定把潜艇等在那儿。我们倒是有一样东西对我们有利——春汛正在退去。”
 
-"而且高水位应该留下了充足的木筏材料。"阿什又躺了回去。"明天我们走完那五英里。"
+“而且高水位应该留下了充足的木筏材料。”阿什又躺了回去。“明天我们走完那五英里。”
 
 ===Original===
 McNeil stirred uneasily and Ross, having cleaned and spitted the hares, swung them over the flames to broil. "Five miles in this country," the younger man observed, "is a pretty good day's march"﻿—he did not add as he wanted to﻿—"for a well man."
@@ -4851,9 +4851,9 @@ McNeil stirred uneasily and Ross, having cleaned and spitted the hares, swung th
 Ashe proved to be a prophet to be honored on two counts. They did make the trek to the river the next day, and there was a wealth of raft material marking the high-water level of the spring flood. The migrations McNeil had reported were still in progress, and the three men hid twice to watch the passing of small family clans. Once a respectably sized tribe, including wounded men, marched across their route, seeking a ford at the river.
 
 ===Chinese===
-麦克尼尔不安地挪了挪，罗斯清理好野兔，串上烤架，架在火焰上炙烤。"五英里在这种地方，"年轻人说，"是相当不错的日行里程了"——他没有加上他想说的——"对一个健康人而言。"
+麦克尼尔不安地挪了挪，罗斯清理好野兔，串上烤架，架在火焰上炙烤。“五英里在这种地方，“年轻人说，“是相当不错的日行里程了”——他没有加上他想说的——“对一个健康人而言。”
 
-"我会走完的，"阿什保证道。两个听众都知道，只要他的身体还能听从他的意志，他就打算兑现这个承诺。他们也知道争辩是徒劳的。
+“我会走完的，“阿什保证道。两个听众都知道，只要他的身体还能听从他的意志，他就打算兑现这个承诺。他们也知道争辩是徒劳的。
 
 阿什证明了自己是一位值得尊敬的先知，而且有两点。第二天他们确实走到了河边，而且春汛高水位处留下了充足的木筏材料。麦克尼尔报告的迁徙仍在进行，三个人两次藏起来观察小家族部落的经过。一次是一个规模可观的部落，包括伤员，从他们面前走过，寻找河上的浅滩。
 
@@ -4867,13 +4867,13 @@ Ashe proved to be a prophet to be honored on two counts. They did make the trek 
 "Reds sweeping them out," Ross suggested. "Or could the ship people﻿—?"
 
 ===Chinese===
-"他们被打得很惨，"麦克尼尔低声说，他们看着那些人挤在水边，侦察兵上下游搜寻浅滩。当侦察兵回来报告找不到浅滩时，部落人闷闷不乐地开始用燧石斧和刀子制造木筏。
+“他们被打得很惨，“麦克尼尔低声说，他们看着那些人挤在水边，侦察兵上下游搜寻浅滩。当侦察兵回来报告找不到浅滩时，部落人闷闷不乐地开始用燧石斧和刀子制造木筏。
 
-"压力——他们在逃亡。"阿什把下巴搁在没受伤的前臂上，审视着眼前忙碌的景象。"这些人不是村里的人。注意他们的穿着和脸上的红色颜料。他们也不像乌尔法（Ulffa）的族人。我敢说他们根本不是本地人。"
+“压力——他们在逃亡。”阿什把下巴搁在没受伤的前臂上，审视着眼前忙碌的景象。“这些人不是村里的人。注意他们的穿着和脸上的红色颜料。他们也不像乌尔法（Ulffa）的族人。我敢说他们根本不是本地人。”
 
-"让我想起以前见过的一幕——动物在森林大火前奔逃。他们不可能全都在寻找新的猎场，"麦克尼尔回应道。
+“让我想起以前见过的一幕——动物在森林大火前奔逃。他们不可能全都在寻找新的猎场，“麦克尼尔回应道。
 
-"赤色分子把他们赶出来的，"罗斯推测道。"或者会不会是飞船人（the ship people）——？"
+“赤色分子把他们赶出来的，“罗斯推测道。”或者会不会是飞船人（the ship people）——？”
 
 ===Original===
 Ashe started to shake his head and then winced. "I wonder﻿ ﻿…" The crease between his level brows deepened. "The ax people!" His voice was still a whisper, but it carried a note of triumph as if he had fitted some stubborn jigsaw piece into its proper place.
@@ -4887,15 +4887,15 @@ Ashe started to shake his head and then winced. "I wonder﻿ ﻿…" The creas
 "Not Tartars, no. You needn't expect those to come boiling out of middle Asia for some thousands of years yet. We don't know too much about the ax people, save that they moved west from the interior plains. Eventually they crossed to Britain; perhaps they were the ancestors of the Celts who loved horses too. But in their time they were a tidal wave."
 
 ===Chinese===
-阿什刚要摇头就疼得皱起了眉头。"我在想……"他平直的眉头间那道皱纹加深了。"战斧人（ax people）！"他的声音仍然是低语，但带着一丝胜利的意味，仿佛他把一块顽固的拼图碎片嵌入了正确的位置。
+阿什刚要摇头就疼得皱起了眉头。“我在想……”他平直的眉头间那道皱纹加深了。“战斧人（ax people）！”他的声音仍然是低语，但带着一丝胜利的意味，仿佛他把一块顽固的拼图碎片嵌入了正确的位置。
 
-"战斧人？"
+“战斧人？”
 
-"来自东方的另一支民族的入侵。他们在史前这个时期出现过。记得吗，韦布（Webb）提到过他们。他们用斧头做武器，驯服了马。"
+“来自东方的另一支民族的入侵。他们在史前这个时期出现过。记得吗，韦布（Webb）提到过他们。他们用斧头做武器，驯服了马。”
 
-"鞑靼人——"麦克尼尔困惑了——"跑到这么西边来了？"
+“鞑靼人——“麦克尼尔困惑了——“跑到这么西边来了？”
 
-"不是鞑靼人，不。你不必指望那些人从中亚沸腾而出，那还要再过几千年。我们对战斧人了解不多，只知道他们从内陆平原向西迁移。最终他们渡海到了不列颠（Britain）；也许他们就是同样热爱马匹的凯尔特人（Celtic）的祖先。但在他们的时代，他们是一股浪潮。"
+“不是鞑靼人，不。你不必指望那些人从中亚沸腾而出，那还要再过几千年。我们对战斧人了解不多，只知道他们从内陆平原向西迁移。最终他们渡海到了不列颠（Britain）；也许他们就是同样热爱马匹的凯尔特人（Celtic）的祖先。但在他们的时代，他们是一股浪潮。”
 
 ===Original===
 "The sooner we head downstream, the better." McNeil stirred restlessly, but they knew that they must keep to cover until the tribesmen below were gone. So they lay in hiding another night, witnessing on the next morning the arrival of a smaller party of the red-painted men, again with wounded among them. At the coming of this rear guard the activity on the river bank rose close to frenzy.
@@ -4905,7 +4905,7 @@ The three men out of time were doubly uneasy. It was not for them to merely cros
 In fact, McNeil waited only until the last tribal raft was out of bow shot before he plunged down to the shore, Ross at his heels. Since they lacked even the stone tools of the tribesmen, they were at a disadvantage, and Ross found he was hands and feet for Ashe, working under the other's close direction. Before night closed in they had a good beginning and two sets of blistered hands, as well as aching backs.
 
 ===Chinese===
-"越快顺流而下越好。"麦克尼尔焦躁地挪动着，但他们知道必须隐蔽到下面的部落人离开为止。于是他们又躲藏了一个夜晚，第二天早上目睹了一小批红色涂面的人到来，其中同样有伤员。这支后卫部队的出现让河岸上的活动几近疯狂。
+“越快顺流而下越好。”麦克尼尔焦躁地挪动着，但他们知道必须隐蔽到下面的部落人离开为止。于是他们又躲藏了一个夜晚，第二天早上目睹了一小批红色涂面的人到来，其中同样有伤员。这支后卫部队的出现让河岸上的活动几近疯狂。
 
 三个穿越时间的人加倍不安。他们不能仅仅过河了事。他们必须造一只足够结实的木筏，载着他们顺流而下——运气好的话能到大海。而建造这样一艘坚固的木筏需要时间，他们现在没有的时间。
 
@@ -4927,15 +4927,15 @@ When it was too dark to work any longer, Ashe pointed back over the track they h
 ===Chinese===
 天黑得无法再干活时，阿什指向他们来时的路。山口处有一点亮光。看起来像火，如果确实是火，那一定是一团大火，才能从这个距离看到。
 
-"营地？"麦克尼尔猜测。
+“营地？”麦克尼尔猜测。
 
-"肯定是，"阿什同意。"点那么大篝火的人数多到不需要采取防范措施。"
+“肯定是，“阿什同意。”点那么大篝火的人数多到不需要采取防范措施。”
 
-"他们明天能到这儿吗？"
+“他们明天能到这儿吗？”
 
-"侦察兵也许能，但现在是初春，行军路上的牧草不会太好。如果我是那个部落的首领，我会转向昨天我们经过的那片草地，让畜群放牧一天，也许更久。另一方面，如果他们需要水——"
+“侦察兵也许能，但现在是初春，行军路上的牧草不会太好。如果我是那个部落的首领，我会转向昨天我们经过的那片草地，让畜群放牧一天，也许更久。另一方面，如果他们需要水——”
 
-"他们会径直朝这边来！"麦克尼尔阴沉地把话说完。"而他们到的时候我们不能在这里。"
+“他们会径直朝这边来！”麦克尼尔阴沉地把话说完。“而他们到的时候我们不能在这里。”
 
 ===Original===
 Ross stretched, grimacing at the twinge of pain in his shoulders. His hands smarted and throbbed, and this was just the beginning of their task. If Ashe had been fit, they might have trusted to logs for support and swum downstream to hunt a safer place for their shipbuilding project. But he knew that Ashe could not stand such an effort.
@@ -4969,7 +4969,7 @@ Half dazed by the shock, Ross struck out instinctively. The training at the base
 Ross had a half glimpse of a dark shadow. Was it the edge of the raft? He caught at it desperately, skinning his hands on rough bark, dragged on by it. The tree! He blinked his eyes to clear them of water, to try to see. But he could not pull his exhausted body high enough out of the water to see past the screen of roots; he could only cling to the small safety he had found and hope that he could rejoin the raft somewhere downstream.
 
 ===Chinese===
-"靠近岸边！"罗斯大声发出警告。那些巨大而扭曲的树根仿佛直直瞄准了木筏，他确信如果那一大团撞个正着，他们就完了。他急忙用撑杆撑底，但匆忙的一推没有碰到河底；手中的杆子插进了隐藏河床上的某个坑洞。他听到麦克尼尔一声惊叫，人已经翻进了水里，浑浊的河水灌进他的嘴里，他呛得无法呼吸。
+“靠近岸边！”罗斯大声发出警告。那些巨大而扭曲的树根仿佛直直瞄准了木筏，他确信如果那一大团撞个正着，他们就完了。他急忙用撑杆撑底，但匆忙的一推没有碰到河底；手中的杆子插进了隐藏河床上的某个坑洞。他听到麦克尼尔一声惊叫，人已经翻进了水里，浑浊的河水灌进他的嘴里，他呛得无法呼吸。
 
 冲击让他半眩晕，罗斯本能地划起水来。基地的训练包括游泳，但在受控条件下在水池里和水搏斗，与在冰冷的河水里、在已经吞入大量洪水之后与死亡搏斗，完全是两回事。
 
@@ -5029,7 +5029,7 @@ Ross heard a confused murmur of voices broken by the clamor of the dogs. Then th
 
 罗斯听到一片混乱的低语声，被狗的喧闹打断。接着火把被举高，离开了刺痛他双眼的视线。他看到上方一个模糊的身影打了一下狗，转身走开，叫猎犬跟上。狗不情愿地、仍然吠叫着跟着走了。罗斯轻轻抽泣了一声，无力地瘫倒在树根那不舒服的网中，仍然没有被发现。
 
-## XV / XV
+## XV
 ===Original===
 It was such a small thing, a tag of ragged stuff looped about a length of splintered sapling. Ross climbed stiffly over the welter of drift caught on the sand spit and pulled it loose, recognizing the string even before he touched it. That square knot was of McNeil’s tying, and as Murdock sat down weakly in the sand and mud, nervously fingering the twisted cord, staring vacantly at the river, his last small hope died. The raft must have broken up, and neither Ashe nor McNeil could have survived the ultimate disaster.
 
@@ -5142,7 +5142,7 @@ Murdock was tempted to make a sudden dash out on the point of the bank and dive 
 A sharp stone half buried in the ground changed the pattern of the day. Ross’s heel scraped against it, and the resulting pain triggered his rebellion into explosion. He threw himself backward, his bruised heel sliding between the feet of his captor, bringing them both to the ground with himself on top. The other expelled air from his lungs in a grunt of surprise, and Ross whipped over, one hand grasping the hilt of the tribesman’s dagger while the other, free of that prisoning wrist-lock, chopped at the fellow’s throat.
 
 ===Chinese===
-一块半埋在地里的尖锐石头改变了这一天的轨迹。罗斯的脚后跟擦过石头，随之而来的剧痛引爆了他的反抗。他向后猛扑，受伤的脚后跟滑到俘虏的双脚之间，将两人一起带倒在地，罗斯压在上面。那人惊讶地闷哼一声，肺里的空气被挤了出来，罗斯迅速翻身，一只手抓住部落人匕首的柄，另一只手摆脱了手腕的钳制，劈向那人的喉咙。
+一块半埋在地里的尖锐石头改变了这一天的轨迹。罗斯的脚后跟擦过石头，随之而来的剧痛引爆了他的反抗。他向后猛扑，受伤的脚后跟滑到看守的双脚之间，将两人一起带倒在地，罗斯压在上面。那人惊讶地闷哼一声，肺里的空气被挤了出来，罗斯迅速翻身，一只手抓住部落人匕首的柄，另一只手摆脱了手腕的钳制，劈向那人的喉咙。
 
 ===Original===
 Dagger out and ready, Ross faced the men in a half crouch as he had been drilled. They stared at him in open-mouthed amazement, then too late the spears went up. Ross placed the point of his looted weapon at the throat of the now quiet man by whom he knelt, and he spoke the language he had learned from Ulffa’s people.
@@ -5322,7 +5322,7 @@ Over his head passed the cackle of speech. He caught short glimpses of another h
 They had arrived at the camp of the horsemen, whose hide tents served as a backdrop for the fair long-haired giants and the tall women hovering about to view the captive. The circle about him then broke, and men stood aside for a newcomer. Ross had believed that his original captors were physically imposing, but this one was their master. Lying on the ground at the chieftain’s feet, Ross felt like a small and helpless child.
 
 ===Chinese===
-他们到达了骑兵的营地，兽皮帐篷为那些浅色长发的巨人们提供了背景，高大的女人们也围拢过来观看俘虏。围在他身边的人群散开了，男人们为一位新来者让路。罗斯原以为他最初的俘虏体格已经很魁梧，但这个人才是他们的主人。躺在首领脚边的地上，罗斯感觉自己像一个弱小无助的孩子。
+他们到达了骑兵的营地，兽皮帐篷为那些浅色长发的巨人们提供了背景，高大的女人们也围拢过来观看俘虏。围在他身边的人群散开了，男人们为一位新来者让路。罗斯原以为最初抓获他的那几个人体格已经很魁梧，但这个人才是他们的主人。躺在首领脚边的地上，罗斯感觉自己像一个弱小无助的孩子。
 
 ===Original===
 Foscar, if Foscar this was, could not yet have entered middle age, and the muscles which moved along his arms and across his shoulders as he leaned over to study Tulka’s prize made him bear-strong. Ross glared up at him, that same hot rage which had led to his attack on Tulka now urging him to the only defiance he had left—words.
@@ -5452,7 +5452,7 @@ His wrists were lashed over his head to a peg driven deeply into the ground; his
 
 他的手腕被反绑在头顶，拴在一根深深打入地面的木桩上；脚踝则绑在另一根桩子上。他只能左右转动头部，完全无法做其他动作。他只能靠一个奴隶脏兮兮的手指塞进嘴里的零星食物充饥——那个奴隶是个被俘的猎人，来自一支在骑手迁徙中被征服的部落。
 
-"嘿——夺斧者！"一只脚趾捅进他的肋骨，罗斯强忍住了疼痛的呻咽——那是对这粗鲁的召唤注意的本能反应。昏暗的光线下他看到了恩纳尔的脸，注意到右眼和下颌线上的淤青，那是他自己擦破皮的拳头留下的印记，他对此感到一种凶狠的快意。
+“嘿——夺斧者！”一只脚趾捅进他的肋骨，罗斯强忍住了疼痛的呻咽——那是对这粗鲁的召唤注意的本能反应。昏暗的光线下他看到了恩纳尔的脸，注意到右眼和下颌线上的淤青，那是他自己擦破皮的拳头留下的印记，他对此感到一种凶狠的快意。
 
 ===Original===
 "Ho—warrior!" Ross returned hoarsely, trying to lade that title with all the scorn he could summon.
@@ -5464,13 +5464,13 @@ Ross knew a thrill of fear worse than any pain. Ennar might be about to do just 
 "Up!"
 
 ===Chinese===
-"嘿——勇士！"罗斯嘶哑地回敬，试图将这个头衔灌入他能召唤出的全部蔑视。
+“嘿——勇士！”罗斯嘶哑地回敬，试图将这个头衔灌入他能召唤出的全部蔑视。
 
-恩纳尔拿着刀的手晃入他有限的视野。"剪掉一条利舌是件好事！"年轻的部落人咧嘴一笑，在无力反抗的囚徒身旁蹲了下来。
+恩纳尔拿着刀的手晃入他有限的视野。“剪掉一条利舌是件好事！”年轻的部落人咧嘴一笑，在无力反抗的囚徒身旁蹲了下来。
 
 罗斯感到了一种比任何疼痛都更强烈的恐惧。恩纳尔可能真的要做他暗示的事！然而，刀锋向上挥去，罗斯感到手腕上的绳索被锯割，粗糙的绳子在肉里磨出的伤口虽然疼痛，但他心存感激——恩纳尔来找他不是为了施以残害。他知道自己的胳膊已经自由了，但要把它们从头顶放下来几乎是他力所能及的极限，他静静躺着，等恩纳尔解开他的脚。
 
-"起来！"
+“起来！”
 
 ===Original===
 Without Ennar's hands pulling at him, Ross could not have reached his feet. Nor did he stay erect once he had been raised, crashing forward on his face as the other let him go, hot anger eating at him because of his own helplessness.
@@ -5498,13 +5498,13 @@ Ennar laughed. "You run from your chief. He will be happy with Foscar when you l
 He spent the rest of that night lying between the watchful Ennar and another guard, though they had the humanity not to bind him again. In the morning he was allowed to feed himself, and he fished chunks of venison out of a stew with his unwashed fingers. But in spite of the messiness, it was the best food he had eaten in days.
 
 ===Chinese===
-他不知道辩论持续了多久，但恩纳尔最终站到他面前，传达了一个消息。"你的首领——他愿出很多好东西换你。福斯卡要把你交给他。"
+他不知道辩论持续了多久，但恩纳尔最终站到他面前，传达了一个消息。“你的首领——他愿出很多好东西换你。福斯卡要把你交给他。”
 
-"我的首领不在这里，"罗斯疲惫地重复道，做着一个他知道无人理会的抗议。"我的首领坐在苦水边等着。如果我不回去，他会发怒的。让福斯卡畏惧他的怒火——"
+“我的首领不在这里，“罗斯疲惫地重复道，做着一个他知道无人理会的抗议。”我的首领坐在苦水边等着。如果我不回去，他会发怒的。让福斯卡畏惧他的怒火——”
 
-恩纳尔笑了。"你从你的首领那里逃跑了。当你再次落到他手里时，他会高兴地把你的头领捧着的。你不会喜欢那样——我敢肯定！"
+恩纳尔笑了。“你从你的首领那里逃跑了。等你再落回他手里，他会对福斯卡满意的。你不会喜欢那样——我敢肯定！”
 
-"我也这么想，"罗斯在心里默默同意。
+“我也这么想，“罗斯在心里默默同意。
 
 那一晚余下的时间，他躺在警觉的恩纳尔和另一个看守之间度过了——好在他们还算有人性，没有再绑他。早上他被允许自己进食，用没洗过的手从炖肉里捞出大块的鹿肉。尽管邋遢，这却是他好几天来吃到的最好的食物。
 
@@ -5520,7 +5520,7 @@ They headed northeast, with the mountains as a sharp green-and-white goal agains
 
 他们向东北方向行进，山脉在晨光映衬下呈现出鲜明的绿白相间的目标。虽然罗斯的方向感并不敏锐，但他确信他们正朝那座被他认为是飞船人摧毁的隐秘村落的大概方位进发。他试图打探外星人和骑手之间建立的接触的性质。
 
-"怎么找到另一个首领？"他问恩纳尔。
+“怎么找到另一个首领？”他问恩纳尔。
 
 ===Original===
 The young man tossed one of his braids back across his shoulder and turned his head to face Ross squarely. "Your chief come our camp. Talk with Foscar—two—four sleeps ago."
@@ -5534,15 +5534,15 @@ Ross was puzzled. How could the alien out of time speak the proper language of a
 "This chief—he look like me?"
 
 ===Chinese===
-年轻人把一条辫子甩回肩上，转过头正对着罗斯。"你的首领来过我们营地。和福斯卡谈过——两——四个觉之前的事。"
+年轻人把一条辫子甩回肩上，转过头正对着罗斯。“你的首领来过我们营地。和福斯卡谈过——两——四个觉之前的事。”
 
-"怎么和福斯卡谈的？用猎人的语言？"
+“怎么和福斯卡谈的？用猎人的语言？”
 
-恩纳尔第一次显得不那么确定了。他皱起眉头，厉声说："他说话——福斯卡，我们。我们听到了正确的话语——不是林间爬虫的话。他对我们说得好。"
+恩纳尔第一次显得不那么确定了。他皱起眉头，厉声说：“他说话——福斯卡，我们。我们听到了正确的话语——不是林间爬虫的话。他对我们说得好。”
 
 罗斯大惑不解。一个来自时间之外的外星人，怎么会说数千年前这个原始部落的恰当语言？飞船人也熟悉时间旅行？他们有自己的转移站？然而他们对赤色分子的愤怒又确实炽热。这完全是个谜。
 
-"这个首领——他长得像我？"
+“这个首领——他长得像我？”
 
 ===Original===
 Again Ennar appeared at a loss. "He wear covering like you."
@@ -5556,15 +5556,15 @@ Again Ennar appeared at a loss. "He wear covering like you."
 "I saw. I ride to camp—they come so. Stand on rock, call to Foscar. Make magic with fire—it jump up!" He pointed his arm stiffly at a bush before them on the trail. "They point little, little spear—fire come out of the ground and burn. They say burn our camp if we not have man. We say—not have man. Then they say many good things for us if we find and bring man—"
 
 ===Chinese===
-恩纳尔再次显得不知所措。"他穿得和你一样。"
+恩纳尔再次显得不知所措。“他穿得和你一样。”
 
-"但他像我吗？"罗斯追问。他不知道自己想打探什么，只知道在这一刻似乎非常重要的是，至少要让一个部落人确信他*与*那个悬赏要他脑袋、要把他卖去的那个人是不同的。
+“但他像我吗？”罗斯追问。他不知道自己想打探什么，只知道在这一刻似乎非常重要的是，至少要让一个部落人确信他*与*那个悬赏要他脑袋、要把他卖去的那个人是不同的。
 
-"不像！"图尔卡从肩头说。"你长得像猎人——头发、眼睛——那个怪异的首领头上没头发，眼睛也不像——"
+“不像！”图尔卡从肩头说。“你长得像猎人——头发、眼睛——那个怪异的首领头上没头发，眼睛也不像——”
 
-"你也见过他？"罗斯急切地追问。
+“你也见过他？”罗斯急切地追问。
 
-"见过。我骑马去营地——他们那样来了。站在岩石上，对福斯卡喊话。用火施展魔法——火就跳起来了！"他把手臂僵硬地指向前方小路旁的一丛灌木。"他们指着小小的、小小的矛——火从地里冒出来烧。他们说如果我们不交出那个人就烧我们的营地。我们说——没那个人。然后他们说如果我们找到并交出那个人就给我们很多好东西——"
+“见过。我骑马去营地——他们那样来了。站在岩石上，对福斯卡喊话。用火施展魔法——火就跳起来了！”他把手臂僵硬地指向前方小路旁的一丛灌木。“他们指着小小的、小小的矛——火从地里冒出来烧。他们说如果我们不交出那个人就烧我们的营地。我们说——没那个人。然后他们说如果我们找到并交出那个人就给我们很多好东西——”
 
 ===Original===
 "But they are not my people," Ross cut in. "You see, I have hair, I am not like them. They are bad—"
@@ -5576,13 +5576,13 @@ Again Ennar appeared at a loss. "He wear covering like you."
 Both tribesmen were amused. "Where bitter water?" asked Tulka.
 
 ===Chinese===
-"但他们不是我的族人，"罗斯插嘴道。"你看，我有头发，和他们不一样。他们是坏人——"
+“但他们不是我的族人，“罗斯插嘴道。”你看，我有头发，和他们不一样。他们是坏人——”
 
-"你也许是在战争中被他们俘虏的——首领的奴隶。"恩纳尔有一个按自己部落习俗完全合乎逻辑的回应。"他们想把奴隶要回来——就是这样。"
+“你也许是在战争中被他们俘虏的——首领的奴隶。”恩纳尔有一个按自己部落习俗完全合乎逻辑的回应。“他们想把奴隶要回来——就是这样。”
 
-"我的族人也很强，有很多魔法，"罗斯继续争取。"把我带到苦水边，他们会付很多——比那个陌生的首领出的还多！"
+“我的族人也很强，有很多魔法，“罗斯继续争取。”把我带到苦水边，他们会付很多——比那个陌生的首领出的还多！”
 
-两个部落人都被逗乐了。"苦水在哪里？"图尔卡问。
+两个部落人都被逗乐了。“苦水在哪里？”图尔卡问。
 
 ===Original===
 Ross jerked his head to the west. "Some sleeps away—"
@@ -5592,9 +5592,9 @@ Ross jerked his head to the west. "Some sleeps away—"
 What argument could Ross offer in rebuttal to the simple logic of his captors? For a moment he raged inwardly at his own helplessness. But long ago he had learned that giving way to hot fury was no good unless one did it deliberately to impress, and then only when one had the upper hand. Now Ross had no hand at all.
 
 ===Chinese===
-罗斯朝西边甩了甩头。"走几个觉的路——"
+罗斯朝西边甩了甩头。“走几个觉的路——”
 
-"几个觉！"恩纳尔嘲弄地重复道。"我们要骑几个觉，也许很多觉，那些路我们根本不熟——也许那里没人，也许没有苦水——全是你说的谎话，好让我们不把你交还给主人。我们走这条路不到一个觉就能找到首领，拿到好东西。能做容易的事为什么要做难的？"
+“几个觉！”恩纳尔嘲弄地重复道。“我们要骑几个觉，也许很多觉，那些路我们根本不熟——也许那里没人，也许没有苦水——全是你说的谎话，好让我们不把你交还给主人。我们走这条路不到一个觉就能找到首领，拿到好东西。能做容易的事为什么要做难的？”
 
 罗斯能用什么论据来反驳俘虏者简单而直白的逻辑？一时间他内心对自己的无助怒火中烧。但他早就明白，放任狂怒毫无益处，除非是刻意为之以震慑对方，而且前提还得自己占着上风。如今罗斯一点上风都没有了。
 
@@ -5624,11 +5624,11 @@ Foscar shrugged. "He say so. He give good things to get you back under his hand.
 ===Chinese===
 看来福斯卡并不急于赶路，因为吃完饭后众人继续悠闲地闲逛，有些人甚至打起了盹。罗斯数了数面孔，发现图尔卡和另一个人已经不见了，可能去联系并警告外星人他们要来了。
 
-直到午后过半，侦察兵才像离开时一样悄无声息地回来了。他们向福斯卡汇报，首领随即走到罗斯面前。"我们走。你的首领在等着——"
+直到午后过半，侦察兵才像离开时一样悄无声息地回来了。他们向福斯卡汇报，首领随即走到罗斯面前。“我们走。你的首领在等着——”
 
-罗斯抬起肿胀的、满是咬痕的脸，做出了惯常的抗议。"不是我的首领！"
+罗斯抬起肿胀的、满是咬痕的脸，做出了惯常的抗议。“不是我的首领！”
 
-福斯卡耸了耸肩。"他是这么说的。他出很多好东西要把你换回去。所以——他就是你的首领！"
+福斯卡耸了耸肩。“他是这么说的。他出很多好东西要把你换回去。所以——他就是你的首领！”
 
 ===Original===
 Once again Ross was boosted on his mount, and bound. But this time the party split into two groups as they rode off. He was with Ennar again, just behind Foscar, with two other guards bringing up the rear. The rest of the men, leading their mounts, melted into the trees. Ross watched that quiet withdrawal speculatively. It argued that Foscar did not trust those he was about to do business with, that he was taking certain precautions of his own. Only Ross could not see how that distrust, which might be only ordinary prudence on Foscar's part, could in any way be an advantage for him.
@@ -5738,11 +5738,11 @@ He did not touch Ross, but there was no doubt in Ross's mind that he meant every
 ===Chinese===
 恩纳尔把负担交给其他人，从疲惫的马背上滑下来，低着头站立了很长时间。然后他直直地看着罗斯，穿过那片小小的空地，站到这个来自后来时代的人面前。那个在福斯卡手下作战时还带着的少年气已经荡然无存。他的眼睛冷酷无情，俯下身来说话，一字一句地缓慢吐出，好让罗斯听清那个誓言——那个可怕的誓言：
 
-"林鼠，福斯卡要去他的焚尸火了。他要带走一个奴隶到天界侍奉他——一个听他号令奔跑、在他震怒时颤抖的奴隶。奴隶狗，你要为福斯卡在天界奔跑，他将永远踩着你，就像人踩在大地上一样。我，恩纳尔，发誓将以全部荣耀将福斯卡送到天界的首领们那里。而你，狗东西，将在那趟行程中躺在他的脚下！"
+“林鼠，福斯卡要去他的焚尸火了。他要带走一个奴隶到天界侍奉他——一个听他号令奔跑、在他震怒时颤抖的奴隶。奴隶狗，你要为福斯卡在天界奔跑，他将永远踩着你，就像人踩在大地上一样。我，恩纳尔，发誓将以全部荣耀将福斯卡送到天界的首领们那里。而你，狗东西，将在那趟行程中躺在他的脚下！”
 
 他没有碰罗斯，但罗斯心中毫不怀疑他说的每一个字都是认真的。
 
-## XVII / XVII
+## XVII
 
 ===Original===
 The preparations for Foscar's funeral went on through the night. A wooden structure, made up of tied fagots dragged in from the woodland, grew taller beyond the big tribal camp. The constant crooning wail of the women in the tents produced a minor murmur of sound, enough to drive a man to the edge of madness. Ross had been left under guard where he could watch it all, a refinement of torture which he would earlier have believed too subtle for Ennar. Though the older men carried minor commands among the horsemen, because Ennar was the closest of blood kin among the adult males, he was in charge of the coming ceremony.
@@ -5766,7 +5766,7 @@ Groggily Ross blinked up. Fear? Sure, he was afraid. Fear, he realized with a cl
 ===Chinese===
 在这噩梦般的场景中，他不知何时睡着了，身体的疲惫压倒了他。他昏昏沉沉地醒来，发现一只手抓住了他那蓬乱的头发，把他的头拎了起来。
 
-"你竟睡着了——你不害怕吗，福斯卡的狗奴？"
+“你竟睡着了——你不害怕吗，福斯卡的狗奴？”
 
 罗斯迷迷糊糊地眨了眨眼。害怕？当然，他害怕。恐惧，他带着一种前所未有的清晰意识领悟到，一直潜伏在他身边，与他同床共枕。但他从未向它屈服，只要还能抗争，现在也不会。
 
@@ -5778,11 +5778,11 @@ Groggily Ross blinked up. Fear? Sure, he was afraid. Fear, he realized with a cl
 "When the fire bites…" That sang in Ross's head. There was something else—if he could only remember! Up to that moment he had kept a poor little shadow of hope. It is always impossible—he was conscious again with that strange clarity of mind—for a man to face his own death honestly. A man always continues to believe to the last moment of his life that something will intervene to save him.
 
 ===Chinese===
-"我不害怕！"他将这信条热切地吹嘘到恩纳尔面前。他*不会*害怕！
+“我不害怕！”他将这信条热切地吹嘘到恩纳尔面前。他*不会*害怕！
 
-"等火烧到你身上时，看你还能不能叫得这么大声！"对方啐了一口，但这咒骂中却带着一丝不情愿的承认，承认罗斯的勇气。
+“等火烧到你身上时，看你还能不能叫得这么大声！”对方啐了一口，但这咒骂中却带着一丝不情愿的承认，承认罗斯的勇气。
 
-"火烧到身上……"这句话在他脑海中回响。还有别的什么——要是他能想起来就好了！直到那一刻，他心中还残留着一丝微弱渺茫的希望。一个人要诚实地面对自己的死亡总是不可能的——他再次带着那种奇异的清明意识到这一点。人总会一直相信，直到生命的最后一刻，总会有某种力量介入来拯救他。
+“火烧到身上……”这句话在他脑海中回响。还有别的什么——要是他能想起来就好了！直到那一刻，他心中还残留着一丝微弱渺茫的希望。一个人要诚实地面对自己的死亡总是不可能的——他再次带着那种奇异的清明意识到这一点。人总会一直相信，直到生命的最后一刻，总会有某种力量介入来拯救他。
 
 ===Original===
 The men led the horse to the mound of fagots which was now crowned with Foscar's bier. The stallion went quietly, until a tall tribesman struck true with an ax, and the animal fell. The hounds were also killed and laid at their dead master's feet.
@@ -5836,7 +5836,7 @@ He kept his footing and stood facing that part of the tribal ring directly befor
 Now the wizard capered before him, shaking his rattle to make a deafening din. Ross struck out, slapping the sorcerer out of his path, and stooped to pick up the smoldering brand which had been thrown at him. Whirling it about his head, though every movement was torture to his scorched hands, he set it flaming once more. Holding it in front of him as a weapon, he stalked directly at the men and women before him.
 
 ===Chinese===
-"啊——！"
+“啊——！”
 
 现在，巫师在他面前蹦跳着，摇着雷鸣筒发出震耳欲聋的噪音。罗斯出手了，一巴掌将巫师扇到一边，然后弯腰捡起那支扔向他的、还在闷烧的火把。他将火把在头顶挥舞，尽管每一个动作都灼痛着他那被烧伤的双手，他让它再次熊熊燃烧起来。他将火把当作武器举在身前，径直走向面前的男人和女人们。
 
@@ -5994,7 +5994,7 @@ But he did not surrender to this first demand of his over-driven body for long. 
 So he found it, a hollow between two such windbreaks within which was a blackened circle of small stones holding charred wood, with some empty shells piled nearby. Here was unmistakable evidence of a camp! Ross plunged forward, thrusting a hand impetuously into the black mass of the dead fire. To his astonishment, he touched warmth!
 
 ===Chinese===
-就这样，他找到了它——两处这样的防风林之间的一个凹地，里面有一个被熏黑的、由小石头围成的圆圈，里面是烧焦的木头，旁边堆着一些空贝壳。这里有不容错辨的露营痕迹！罗斯冲上前去，鲁莽地将一只手插进那堆死火的黑色残骸中。令他惊讶的是，他触到了温暖！
+就这样，他找到了它——两处这样的挡风岩石之间的一个凹地，里面有一个被熏黑的、由小石头围成的圆圈，里面是烧焦的木头，旁边堆着一些空贝壳。这里有不容错辨的露营痕迹！罗斯冲上前去，鲁莽地将一只手插进那堆死火的黑色残骸中。令他惊讶的是，他触到了温暖！
 
 ===Original===
 Hardly daring to disturb those precious bits of charcoal, he dug around them, then carefully blew into what appeared to be dead ashes. There was an answering glow! He could not have just imagined it.
@@ -6048,7 +6048,7 @@ The pile of wood was getting low, but he decided that did not matter either. Eve
 Dragging the sun-dried, bleached limbs of long-dead trees to his half shelter, he piled them up, working until he laughed at the barricade he had built. "A siege!" For the first time in days he spoke aloud. "I might be ready for a siege…" He pulled over another branch, added it to his pile, and kneeled down once more by the flames.
 
 ===Chinese===
-他将那些早已死去、被阳光晒干漂白的树枝拖到他那半截的避难所旁，堆了起来，一直干到对着自己建起的路障笑出声来。"围攻！"几天来他第一次大声说话。"也许我已经准备好打一场围攻战了……"他又拽过来一根树枝，添进柴堆，然后再次跪在火焰旁。
+他将那些早已死去、被阳光晒干漂白的树枝拖到他那半截的避难所旁，堆了起来，一直干到对着自己建起的路障笑出声来。“围攻！”几天来他第一次大声说话。“也许我已经准备好打一场围攻战了……”他又拽过来一根树枝，添进柴堆，然后再次跪在火焰旁。
 
 ===Original===
 There were fisherfolk to be found along this coast, and tomorrow when he was rested he would strike south and try to find one of their primitive villages. Traders would be coming into this territory now that the Red-inspired raiders were gone. If he could contact them…
@@ -6118,7 +6118,7 @@ He stood tense, a second torch now kindled in his hand. The sharp vise of anothe
 The brand in his hand—Ross's second line of defense—was a weapon he was loath to use, but would use if he were forced to it. He kept his hand mercilessly flat against the rock as a reminder and a spur.
 
 ===Chinese===
-"来抓我啊！"
+“来抓我啊！”
 
 他猛力一挥，火把腾地燃起，然后径直扔向沙丘间的浮木堆。第一支火把的燃烧端还没落入一棵枯树纠结泛白的根部，他就已经在抓第二根木棒了。
 
@@ -6154,7 +6154,7 @@ The fire was being driven by the wind along the crisscross lines of bone-white w
 Again Ross leaned against the rock, studying the length of beach. Had he been wrong in thinking that they were within the range of his voice? The power they had used might carry over a greater distance.
 
 ===Chinese===
-"来抓我啊！"他再次朝荒凉的海岸线呐喊，那里火焰吞噬着浮木，一切静止不动，但某种极其鲜活且有意识的东西隐藏其中。这一次，罗斯的叫喊中不只有单纯的挑衅——还多了一丝胜利的意味。
+“来抓我啊！”他再次朝荒凉的海岸线呐喊，那里火焰吞噬着浮木，一切静止不动，但某种极其鲜活且有意识的东西隐藏其中。这一次，罗斯的叫喊中不只有单纯的挑衅——还多了一丝胜利的意味。
 
 水沫抽打着他，扑向他的火、他手中的木棒。让海水把两者都浇灭好了！他会找到另一种战斗方式。他对此确信不疑，而且他感觉到那些隐藏者也知道这一点，正因此而困扰。
 
@@ -6172,9 +6172,9 @@ It was then that he saw those who had tracked him. Two tall thin figures, wearin
 Ross halted. Though they were separated by yards of sand and rock and a burning barrier, he could feel the force they wielded. The nature of that force had changed, however. Once it had struck with a vigorous spear point; now it formed a shield of protection. Ross could not break through that shield, and they dared not drop it. A stalemate existed between them in this strange battle, the like of which Ross's world had not known before.
 
 ===Chinese===
-"呀啊——"他不再发出质问，而是发出一声嘲弄的呐喊，尖叫着表达自己的反叛。某种狂野的疯狂已通过风、咆哮的海洋、他自身的痛楚传递给了他。准备好面对他们能派出的最恶劣的攻击，他试图将这个念头像他们曾用联合意志打击他那样反弹回去。没有回应他的挑衅，没有人起身反击。
+“呀啊——“他不再发出质问，而是发出一声嘲弄的呐喊，尖叫着表达自己的反叛。某种狂野的疯狂已通过风、咆哮的海洋、他自身的痛楚传递给了他。准备好面对他们能派出的最恶劣的攻击，他试图将这个念头像他们曾用联合意志打击他那样反弹回去。没有回应他的挑衅，没有人起身反击。
 
-罗斯离开岩石，开始朝燃烧的浮木走去，火把握在手中。"我在这里！"他朝风中喊道。"出来——面对我！"
+罗斯离开岩石，开始朝燃烧的浮木走去，火把握在手中。”我在这里！“他朝风中喊道。”出来——面对我！”
 
 就在那时，他看到了追踪他的人。两个高瘦的身影，穿着深色衣服，正安静地站着注视他，他们白色面庞上的眼睛是两个黑洞。
 
@@ -6194,9 +6194,9 @@ Sensing a movement behind him, Ross wheeled about as one of the alien figures le
 ===Chinese===
 他注视着那些毫无表情的白色面孔，试图找到打破僵局的办法。一个确信闪过他的脑海：只要他还在活着、在行动，他们也还在活着、在行动，这场角力，这场无尽的追逐，就会持续下去。出于某种神秘的原因，他们想把他置于控制之下，但如果他们所有人都得留在这条被海水冲刷的沙地上直到饿死，那他们永远办不到！罗斯试图把这个念头推送给他们。
 
-"默多克——！"那声从海上被风送来的嘶哑呼唤，简直像是海鸟喙中发出的。
+“默多克——！”那声从海上被风送来的嘶哑呼唤，简直像是海鸟喙中发出的。
 
-"默多克——！"
+“默多克——！”
 
 罗斯猛然转身。低垂的云层和飞溅的水沫极大地限制了能见度，但他能看到一个圆形的黑色物体在浪涛上起伏。是潜艇？还是筏子？
 
@@ -6214,13 +6214,13 @@ The blue-suited man sprinted back to the body of his fellow where it lay by the 
 A rubber raft rode in on the waves, two men aboard it. Ross got up, pulling at the studs of his suit with his right hand. He could believe in what he saw now—the sub had not left, after all. The two men running toward him through the dusk were of his own kind.
 
 ===Chinese===
-在外星人的躯体在罗斯的擒抱中显得脆弱，但那人动作流畅，罗斯拼力要掰开他握武器的手，将他按在沙地上。罗斯过于专注自己的搏斗，没有注意到头顶一声枪响和一声尖细的哀叫。他将对手的手狠狠砸向一块石头，那张距他仅几英寸的白色面孔无声地因痛苦而扭曲。
+外星人的躯体在罗斯的擒抱中显得脆弱，但那人动作流畅，罗斯拼力要掰开他握武器的手，将他按在沙地上。罗斯过于专注自己的搏斗，没有注意到头顶一声枪响和一声尖细的哀叫。他将对手的手狠狠砸向一块石头，那张距他仅几英寸的白色面孔无声地因痛苦而扭曲。
 
 罗斯摸索着寻找更好的把位时被甩了出去。他左手着地，力道之大令他双泪直流，也让他耽搁了片刻，足够对方重新站起来。
 
 那个穿蓝色衣服的人飞奔回同伴身旁——同伴倒在浮木边。他轻松地将昏迷的战友扛过屏障，轻松得令罗斯难以置信，然后自己也翻了过去。罗斯半蹲在沙地上，感到出奇的轻盈和空虚。那条曾将他与陌生人连结、束缚的奇异纽带已经断裂了。
 
-"默多克！"
+“默多克！”
 
 一只橡皮筏随浪涌来，上面载着两个人。罗斯站起身，用右手拉扯衣服上的纽扣。现在他可以相信自己看到的了——潜艇终究没有离开。暮色中朝他跑来的那两个人是他的同类。
 
@@ -6238,17 +6238,17 @@ The wind and spray were ice on his body as they dragged him down to the raft, bu
 "He needs a shot," the medic was saying as Ross blinked at the major.
 
 ===Chinese===
-"默多克！"
+“默多克！”
 
-凯尔加里斯少校（Kelgarries）第一个到达他身边，罗斯丝毫不觉得奇怪。沉浸在这如梦似幻的情境中，罗斯向少校求助解开纽扣。如果飞船上的那些陌生人能通过这套衣服追踪他，他们就不会跟着潜艇回到哨所（the post），像他们对付赤色分子那样利用项目。
+凯尔加里斯少校（Kelgarries）第一个到达他身边，罗斯丝毫不觉得奇怪。沉浸在这如梦似幻的情境中，罗斯向少校求助解开纽扣。如果飞船上的那些陌生人能通过这套衣服追踪他，他们就不会跟着潜艇回到哨所（the post），像他们收拾赤色分子那样收拾项目。
 
-"得——把——这——脱——掉——"他一个字一个字地往外挤，疯狂地拽着那些顽固的纽扣。"他们能追踪这个，跟着我们——"
+“得——把——这——脱——掉——“他一个字一个字地往外挤，疯狂地拽着那些顽固的纽扣。”他们能追踪这个，跟着我们——”
 
 凯尔加里斯不需要更多解释。他一把扯开扣件，将紧贴罗斯身体的织物拉了下来，左袖从年轻人手臂上褪下时的疼痛让罗斯踉跄了一下。
 
 风和水沫像冰一样打在他身上，他们把他拖上橡皮筏，塞了上去。他完全不记得是怎么回到潜艇上的。当他睁开眼睛时，他正躺在海底船震动的船舱深处，凯尔加里斯正专注地注视着他。阿什（Ashe）肩膀和胸部裹着厚厚的绷带，躺在旁边的铺位上。麦克尼尔（McNeil）站着看一个医护兵铺开医疗用品。
 
-"他需要打一针，"医护兵说道，罗斯朝少校眨了眨眼。
+“他需要打一针，“医护兵说道，罗斯朝少校眨了眨眼。
 
 ===Original===
 "You left the suit—back there?" Ross demanded.
@@ -6260,13 +6260,13 @@ The wind and spray were ice on his body as they dragged him down to the raft, bu
 "So that's how you got those burns," said the major slowly when Ross had finished his story. "Deliberately searing your hand in the fire to break their hold—" He crashed his fist against the wall of the tiny cabin and then, when Ross winced at the jar, he hurriedly uncurled those fingers to press Ross's shoulder with a surprisingly warm and gentle touch. "Put him to sleep," he ordered the medic. "He deserves about a month of it, I should judge. I think he has brought us a bigger slice of the future than we had hoped for…"
 
 ===Chinese===
-"你把那套衣服留下了——丢在后面了？"罗斯追问。
+“你把那套衣服留下了——丢在后面了？”罗斯追问。
 
-"留下了。你说他们能用那东西追踪你？谁在追踪你？"
+“留下了。你说他们能用那东西追踪你？谁在追踪你？”
 
-"飞船上来的人。他们肯定是靠那东西一路追踪我顺河而下的。"他发现说话很困难，抗议的医护兵一直在朝他挥舞针头，但罗斯还是断断续续、勉强拼凑地讲出了自己的经历——福斯卡的死、他自己从首领火葬柴堆上的逃脱、以及海滩上那场诡异的意志对决。即使在倾诉的过程中，他也觉得这一切听起来多么难以置信。然而凯尔加里斯似乎字字句句都接受了，阿什脸上也没有半点怀疑的神色。
+“飞船上来的人。他们肯定是靠那东西一路追踪我顺河而下的。”他发现说话很困难，抗议的医护兵一直在朝他挥舞针头，但罗斯还是断断续续、勉强拼凑地讲出了自己的经历——福斯卡的死、他自己从首领火葬柴堆上的逃脱、以及海滩上那场诡异的意志对决。即使在倾诉的过程中，他也觉得这一切听起来多么难以置信。然而凯尔加里斯似乎字字句句都接受了，阿什脸上也没有半点怀疑的神色。
 
-"所以你的烧伤就是这样来的，"少校在罗斯讲完后缓缓说道。"故意把手伸进火里灼烧，来挣脱他们的控制——"他一拳砸在小船舱的墙上，然后看到罗斯因震动而瑟缩了一下，他急忙松开拳头，以出奇温暖而轻柔的触感按了按罗斯的肩膀。"让他睡一觉，"他命令医护兵。"我估计他至少该睡上一个月。我觉得他给我们带回来的关于未来的消息，比我们期望的还要重大……"
+“所以你的烧伤就是这样来的，“少校在罗斯讲完后缓缓说道。”故意把手伸进火里灼烧，来挣脱他们的控制——“他一拳砸在小船舱的墙上，然后看到罗斯因震动而瑟缩了一下，他急忙松开拳头，以出奇温暖而轻柔的触感按了按罗斯的肩膀。”让他睡一觉，“他命令医护兵。”我估计他至少该睡上一个月。我觉得他给我们带回来的关于未来的消息，比我们期望的还要重大……”
 
 ===Original===
 Ross felt the prick of the needle and then nothing more. Even when he was carried ashore at the post and later when he was transported into his proper time, he did not awaken. He only approached a strange dreamy state in which he ate and drowsed, not caring for the world beyond his own bunk.
@@ -6286,13 +6286,13 @@ Ashe laughed. "Did Doc just wind you up to let you spin, Ross? Yes, this is home
 
 但有一天他在意了——他坐起来要吃的，带着往日那股不驯的劲头。医生给他做了检查，允许他下床试试腿脚。起初双腿极不配合，罗斯庆幸自己只试着从铺位挪到旁边等候的椅子。
 
-"欢迎访客吗？"
+“欢迎访客吗？”
 
 罗斯急切地抬起头，然后朝阿什微笑了一下，笑容里带着几分迟疑。年长者手臂吊在绷带里，但除此之外似乎还是往日那个沉着自若的阿什。
 
-"阿什，告诉我发生了什么。我们回到主基地了吗？赤色分子呢？飞船人没有追踪我们吧？"
+“阿什，告诉我发生了什么。我们回到主基地了吗？赤色分子呢？飞船人没有追踪我们吧？”
 
-阿什笑了。"是医生刚把你上好发条让你转起来的吗，罗斯？对，这里是家，甜蜜的家。至于其他的——嗯，说来话长，我们还在各处拼凑碎片。"
+阿什笑了。“是医生刚把你上好发条让你转起来的吗，罗斯？对，这里是家，甜蜜的家。至于其他的——嗯，说来话长，我们还在各处拼凑碎片。”
 
 ===Original===
 Ross pointed to the bunk in invitation. "Can you tell me what is known?" He was still somewhat at a loss, his old secret awe of Ashe tempering his outward show of eagerness. Ross still feared one of those snubs the other so well knew how to deliver to the bumptious. But Ashe did come in and sit down, none of his old formality now in evidence.
@@ -6306,15 +6306,15 @@ Ross's reply was a grimace. "You heard all about that!" He had no time for his o
 "And took you off." Ross experienced a fleeting return of that hollow feeling he had known on the shore when the still-warm coals of the signal fire had told him the story of his too-late arrival.
 
 ===Chinese===
-罗斯指了指铺位，示意阿什坐下。"能告诉我目前知道的情况吗？"他仍然有些茫然，对阿什旧日那种隐秘的敬畏抑制着他外露的急切。罗斯仍然害怕阿什那种擅长打消冒失鬼气焰的冷淡。但阿什确实走进来坐下了，全然没有了从前那种拘谨。
+罗斯指了指铺位，示意阿什坐下。“能告诉我目前知道的情况吗？”他仍然有些茫然，对阿什旧日那种隐秘的敬畏抑制着他外露的急切。罗斯仍然害怕阿什那种擅长打消冒失鬼气焰的冷淡。但阿什确实走进来坐下了，全然没有了从前那种拘谨。
 
-"你可真是个惊喜包啊，默多克。"他的评价带着几分旧日阿什的口吻，但话语后面没有丝毫疏离。"被扔进河里之后，你可真是忙得不轻，对吧？"
+“你可真是个惊喜包啊，默多克。”他的评价带着几分旧日阿什的口吻，但话语后面没有丝毫疏离。“被扔进河里之后，你可真是忙得不轻，对吧？”
 
-罗斯苦着脸回答。"你全听说了！"他没时间细说自己的冒险——它们已经退入过去，变得模糊而不重要了。"你后来怎么样——项目呢——还有——"
+罗斯苦着脸回答。“你全听说了！”他没时间细说自己的冒险——它们已经退入过去，变得模糊而不重要了。“你后来怎么样——项目呢——还有——”
 
-"一件一件来，别急着翻篱笆。"阿什带着一种罗斯无法理解的奇异专注打量着他。他继续用"教官"的口吻解释道。"我们顺河而下了——怎么做到的，别问我。那本身就算一个'项目'了，"他笑了。"筏子一块一块散了架，最后几英里我们大部分是趟过去的，我想。细节我也不太清楚；你得去问麦克尼尔，他当时还在场。除此之外，我们的经历没法跟你比。我们点了一堆求救信号火，坐在旁边烤了几天小腿，直到潜艇来接我们——"
+“一件一件来，别急着翻篱笆。”阿什带着一种罗斯无法理解的奇异专注打量着他。他继续用“教官”的口吻解释道。“我们顺河而下了——怎么做到的，别问我。那本身就算一个‘项目’了，“他笑了。”筏子一块一块散了架，最后几英里我们大部分是趟过去的，我想。细节我也不太清楚；你得去问麦克尼尔，他当时还在场。除此之外，我们的经历没法跟你比。我们点了一堆求救信号火，坐在旁边烤了几天小腿，直到潜艇来接我们——”
 
-"然后把你们带走了。"罗斯短暂地重温了那种空虚感——在岸上时，余温尚存的信号灰烬曾向他讲述了一个他到得太迟的故事。
+“然后把你们带走了。”罗斯短暂地重温了那种空虚感——在岸上时，余温尚存的信号灰烬曾向他讲述了一个他到得太迟的故事。
 
 ===Original===
 "And took us off. But Kelgarries agreed to spin out our waiting period for another twenty-four hours, in case you did manage to survive that toss you took into the river. Then we sighted your spectacular display of fireworks on the beach, and the rest was easy."
@@ -6332,19 +6332,19 @@ Ross's reply was a grimace. "You heard all about that!" He had no time for his o
 "Well, it does matter, and in some very important way. And we have to learn that reason."
 
 ===Chinese===
-"然后把我们接走了。但凯尔加里斯同意把等待时间再延长二十四小时，万一你确实活下来了呢——你被扔进河里那次。然后我们看到了你在海滩上那场壮观的焰火表演，剩下的就简单了。"
+“然后把我们接走了。但凯尔加里斯同意把等待时间再延长二十四小时，万一你确实活下来了呢——你被扔进河里那次。然后我们看到了你在海滩上那场壮观的焰火表演，剩下的就简单了。”
 
-"飞船人没有追踪我们回到哨所？"
+“飞船人没有追踪我们回到哨所？”
 
-"据我们所知没有。不管怎样，我们已经关闭了那个时间层上的哨所。你可能会对我们现代特工在铁幕（iron curtain）上下搜集到的一个非常离奇的故事感兴趣。这个时代波罗的海（Baltic）地区发生了一次爆炸，把某个设施从地图上彻底抹去了。赤色分子对爆炸的性质和确切地点一直讳莫如深。"
+“据我们所知没有。不管怎样，我们已经关闭了那个时间层上的哨所。你可能会对我们现代特工在铁幕（iron curtain）上下搜集到的一个非常离奇的故事感兴趣。这个时代波罗的海（Baltic）地区发生了一次爆炸，把某个设施从地图上彻底抹去了。赤色分子对爆炸的性质和确切地点一直讳莫如深。”
 
-"外星人一路追踪*他们*追到了这个时代！"——罗斯从椅子上半站起来——"可是为什么？他们为什么要追踪我？"
+“外星人一路追踪*他们*追到了这个时代！”——罗斯从椅子上半站起来——“可是为什么？他们为什么要追踪我？”
 
-"这只能猜测。但我不相信他们是出于对掠夺他们废弃飞船（derelict）的私人报复。一定有更紧迫的原因，使他们不想让我们找到或使用他们货物中的任何东西——"
+“这只能猜测。但我不相信他们是出于对掠夺他们废弃飞船（derelict）的私人报复。一定有更紧迫的原因，使他们不想让我们找到或使用他们货物中的任何东西——”
 
-"可他们是几千年前掌权的。也许他们和他们的世界现在已经消失了。我们今天做的事对他们有什么关系？"
+“可他们是几千年前掌权的。也许他们和他们的世界现在已经消失了。我们今天做的事对他们有什么关系？”
 
-"嗯，确实有关系，而且关系重大。我们必须弄清这个原因。"
+“嗯，确实有关系，而且关系重大。我们必须弄清这个原因。”
 
 ===Original===
 "How?" Ross looked down at his left hand, encased in a mitten of bandage under which he very gingerly tried to stretch a finger. Maybe he should have been eager to welcome another meeting with the ship people, but if he were truly honest, he had to admit that he did not. He glanced up, sure that Ashe had read all that hesitation and scorned him for it. But there was no sign that his discomfiture had been noticed.
@@ -6358,15 +6358,15 @@ Ross's reply was a grimace. "You heard all about that!" He had no time for his o
 Ross was reduced to a small boy who badly needed an alibi for some piece of juvenile mischief. "I didn't mean to." That excuse sounded so feeble that he was surprised into a laugh, only to see Ashe grinning back at him.
 
 ===Chinese===
-"怎么弄清？"罗斯低头看着自己的左手，裹在一只绷带手套里，他小心翼翼地试着伸展手指。也许他应该热切期待再次与飞船人相遇，但如果他真正诚实的话，他不得不承认他并不想。他抬眼看了看，确信阿什已经看出了他的犹豫并因此看不起他。但没有任何迹象表明他的窘态被人注意到了。
+“怎么弄清？”罗斯低头看着自己的左手，裹在一只绷带手套里，他小心翼翼地试着伸展手指。也许他应该热切期待再次与飞船人相遇，但如果他真正诚实的话，他不得不承认他并不想。他抬眼看了看，确信阿什已经看出了他的犹豫并因此看不起他。但没有任何迹象表明他的窘态被人注意到了。
 
-"通过我们自己的掠夺，"阿什回答。"我们带回来的那些记忆磁带（tapes）会大有帮助。不止一艘废弃飞船的位置已经确认。我们的推测是正确的——赤色分子最初在西伯利亚（Siberia）发现了一艘残骸，但那艘已经无法探索。他们已经有了时间旅行器的基本概念，于是将它应用于搜寻其他飞船，中途设了好几个中转站来迷惑像我们这样的人。所以他们找到了一艘完好的飞船，另外还有好几艘。至少三艘在大西洋（Atlantic）的*这一侧*，他们不太容易够到。那些我们现在可以对付——"
+“通过我们自己的掠夺，“阿什回答。”我们带回来的那些记忆磁带（tapes）会大有帮助。不止一艘废弃飞船的位置已经确认。我们的推测是正确的——赤色分子最初在西伯利亚（Siberia）发现了一艘残骸，但那艘已经无法探索。他们已经有了时间旅行器的基本概念，于是将它应用于搜寻其他飞船，中途设了好几个中转站来迷惑像我们这样的人。所以他们找到了一艘完好的飞船，另外还有好几艘。至少三艘在大西洋（Atlantic）的*这一侧*，他们不太容易够到。那些我们现在可以对付——”
 
-"外星人不会等着我们去尝试吗？"
+“外星人不会等着我们去尝试吗？”
 
-"据我们所知，他们不知道这些飞船坠落在哪里。要么没有幸存者，要么乘客和船员在太空中就乘救生艇离开了。如果你没有触发废弃飞船上的那台通讯器，他们可能永远不会知道赤色分子的活动。"
+“据我们所知，他们不知道这些飞船坠落在哪里。要么没有幸存者，要么乘客和船员在太空中就乘救生艇离开了。如果你没有触发废弃飞船上的那台通讯器，他们可能永远不会知道赤色分子的活动。”
 
-罗斯变成了一个急需不在场证明的淘气小男孩——为了某种少年式的恶作剧。"我不是故意的。"这个借口听起来如此无力，他自己都忍不住笑了，却看到阿什也朝他咧嘴笑了。
+罗斯变成了一个急需不在场证明的淘气小男孩——为了某种少年式的恶作剧。“我不是故意的。”这个借口听起来如此无力，他自己都忍不住笑了，却看到阿什也朝他咧嘴笑了。
 
 ===Original===
 "Seeing as how your action also put a very effective spike in the opposition's wheel, you are freely forgiven. Anyway, you have also provided us with a pretty good idea of what we may be up against with the aliens, and we'll be prepared for that next time."
@@ -6388,23 +6388,23 @@ Ross was reduced to a small boy who badly needed an alibi for some piece of juve
 "Can *we*?" Ashe was laughing at Ross again with his eyes, though his face remained sober. "Then *you* still want to be counted in on this game?"
 
 ===Chinese===
-"鉴于你的行动同时也给了对手一个漂亮的绊马索，你被无条件赦免了。总之，你还为我们提供了关于外星人底牌的相当清晰的情报，下次我们会做好准备。"
+“鉴于你的行动同时也给了对手一个漂亮的绊马索，你被无条件赦免了。总之，你还为我们提供了关于外星人底牌的相当清晰的情报，下次我们会做好准备。”
 
-"还会有下次吗？"
+“还会有下次吗？”
 
-"我们正在召回所有时间特工，将力量集中在正确的时间层上。是的，还会有下次。我们必须弄清楚他们在拼命保护的到底是什么。"
+“我们正在召回所有时间特工，将力量集中在正确的时间层上。是的，还会有下次。我们必须弄清楚他们在拼命保护的到底是什么。”
 
-"你觉得是什么？"
+“你觉得是什么？”
 
-"太空！"阿什轻声说出这个词，仿佛在品味它所蕴含的承诺。
+“太空！”阿什轻声说出这个词，仿佛在品味它所蕴含的承诺。
 
-"太空？"
+“太空？”
 
-"你探索的那艘船是一个银河舰队的废弃飞船，但它就是一艘船，运用了太空飞行的原理。你现在明白了吗？在这些失落的飞船中，隐藏着让我们摆脱所有星球束缚的秘密！我们必须得到它。"
+“你探索的那艘船是一个银河舰队的废弃飞船，但它就是一艘船，运用了太空飞行的原理。你现在明白了吗？在这些失落的飞船中，隐藏着让我们摆脱所有星球束缚的秘密！我们必须得到它。”
 
-"我们能吗——"
+“我们能吗——”
 
-"*我们*能吗？"阿什又用眼睛笑罗斯了，尽管脸上依然一本正经。"那么你还想加入这场游戏？"
+“*我们*能吗？”阿什又用眼睛笑罗斯了，尽管脸上依然一本正经。“那么你还想加入这场游戏？”
 
 ===Original===
 Ross looked down again at his bandaged hand and remembered swiftly so many things—the coast of Britain on a misty morning, the excitement of prowling the alien ship, the fight with Ennar, even the long nightmare of his flight down the river, and lastly, the exultation he had tasted when he had faced the alien and had locked wills—to hold steady. He knew that he could not, would not, give up what he had found here in the service of the project as long as it was in his power to cling to it.
@@ -6414,4 +6414,4 @@ Ross looked down again at his bandaged hand and remembered swiftly so many thing
 ===Chinese===
 罗斯再次低头看着自己裹着绷带的手，飞快地想起了那么多事——薄雾笼罩的清晨中不列颠（Britain）的海岸，潜入外星飞船时的兴奋，与恩纳尔（Ennar）的搏斗，甚至在河上逃亡的漫长噩梦，以及最后，面对外星人、意志交锋时他所品尝到的那种狂喜——要撑住。他知道，只要自己还有能力坚持，他就不会、也绝不会放弃在项目服务中所发现的这一切。
 
-"是的。"这是一个极其简单的回答，但当他的目光与阿什相遇时，罗斯知道，这比任何庄严的誓言都更管用。
+“是的。”这是一个极其简单的回答，但当他的目光与阿什相遇时，罗斯知道，这比任何庄严的誓言都更管用。

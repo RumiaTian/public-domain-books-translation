@@ -10,7 +10,7 @@ It may be said of him that he knew his own so well as to justify him in repudiat
 So, upon the whole, at the time with which we are dealing, did the diocese, the county, and that world of parents by whom the boys were sent to his school. But this had not come about without some hard fighting. He was over fifty years of age, and had been Rector of Bowick for nearly twenty. During that time there had been a succession of three bishops, and he had quarrelled more or less with all of them. It might be juster to say that they had all of them had more or less of occasion to find fault with him. Now Dr. Wortle—or Mr. Wortle, as he should be called in reference to that period—was a man who would bear censure from no human being. He had left his position at Eton because the Headmaster had required from him some slight change of practice. There had been no quarrel on that occasion, but Mr. Wortle had gone. He at once commenced his school at Bowick, taking half-a-dozen pupils into his own house. The bishop of that day suggested that the cure of the souls of the parishioners of Bowick was being subordinated to the Latin and Greek of the sons of the nobility. The bishop got a response which gave an additional satisfaction to his speedy translation to a more comfortable diocese. Between the next bishop and Mr. Wortle there was, unfortunately, misunderstanding, and almost feud for the entire ten years during which his lordship reigned in the Palace of Broughton. This Bishop of Broughton had been one of that large batch of Low Church prelates who were brought forward under Lord Palmerston. Among them there was none more low, more pious, more sincere, or more given to interference. To teach Mr. Wortle his duty as a parish clergyman was evidently a necessity to such a bishop. To repudiate any such teaching was evidently a necessity to Mr. Wortle. Consequently there were differences, in all of which Mr. Wortle carried his own. What the good bishop suffered no one probably knew except his wife and his domestic chaplain. What Mr. Wortle enjoyed—or Dr. Wortle, as he came to be called about this time—was patent to all the county and all the diocese. The sufferer died, not, let us hope, by means of the Doctor; and then came the third bishop. He, too, had found himself obliged to say a word. He was a man of the world—wise, prudent, not given to interference or faultfinding, friendly by nature, one who altogether hated a quarrel, a bishop beyond all things determined to be the friend of his clergymen;—and yet he thought himself obliged to say a word. There were matters in which Dr. Wortle affected a peculiarly anti-clerical mode of expression, if not of feeling. He had been foolish enough to declare openly that he was in search of a curate who should have none of the “grace of godliness” about him. He was wont to ridicule the piety of young men who devoted themselves entirely to their religious offices. In a letter which he wrote he spoke of one youthful divine as “a conceited ass who had preached for forty minutes.” He not only disliked, but openly ridiculed all signs of a special pietistic bearing. It was said of him that he had been heard to swear. There can be no doubt that he made himself wilfully distasteful to many of his stricter brethren. Then it came to pass that there was a correspondence between him and the bishop as to that outspoken desire of his for a curate without the grace of godliness. But even here Dr. Wortle was successful. The management of his parish was preeminently good. The parish school was a model. The farmers went to church. Dissenters there were none. The people of Bowick believed thoroughly in their parson, and knew the comfort of having an openhanded, well-to-do gentleman in the village. This third episcopal difficulty did not endure long. Dr. Wortle knew his man, and was willing enough to be on good terms with his bishop so long as he was allowed to be in all things his own master.
 
 ===Chinese===
-杰弗里·沃特尔（Jeffrey Wortle）牧师，神学博士（D.D.），是个深受旁人敬重的人——也深受他自己敬重。他一人兼操两业，两业都做得成功——过去成功，到了我们讲他的这个时候，依旧成功。我且用现在时态，把他引见给读者：他是鲍威克（Bowick）的教区牧师，又是村中那所学校的主人兼校长。鲍威克的这所“学园”（seminary）在他掌管之下，已经享了好一阵子名声——倒不是他本人提起自己的学校时，肯用这么个时新刺耳的字眼。鲍威克学校是他一手创办的，作为升入伊顿公学（Eton）的预备学校。沃特尔博士早年当选为牛津埃克塞特学院（Exeter）的研究员（Fellow）之后不久，便获选出任伊顿的助理教师；他在那里称职勤勉地干了十年，随后退了下来，领受鲍威克的教区圣俸。一到任，他便打定主意，要收几个学生住进自己家里，一则消磨闲暇，二则——如若可能——挣出一份家业。凭着要价高而伙食好——或许有一部分，也靠他传授的学问确属上乘——他的学堂渐渐名声鹊起，牧师宅已经容纳不下了。他于是得以买下紧贴着牧师俸地园圃的一两块田，在那里盖起了合用的校舍。如今他把名额限定在三十名学生，每名每年收费£200。他的朋友们说，他只要把价钱提到£250，学生人数尽可翻上一番，也才真正算得上发家致富。对此他答道：自己的生意自己最清楚——他声言，他开的价是唯一既不失对自己体面、又不失信于主顾的数目，并且一口咬定，他吃的辛苦已经够重了。事实上，凡来进言的人，他都奉劝他们还是多操心操心自家的事。
+杰弗里·沃特尔（Jeffrey Wortle）牧师，神学博士（D.D.），是个深受旁人敬重的人——也深受他自己敬重。他一人兼操两业，两业都做得成功——过去成功，到了我们讲他的这个时候，依旧成功。我且用现在时态，把他引见给读者：他是鲍威克（Bowick）的教区牧师，又是村中那所学校的主人兼校长。鲍威克的这所“学园”（seminary）在他掌管之下，已经享了好一阵子名声——倒不是他本人提起自己的学校时，肯用这么个时新刺耳的字眼。鲍威克学校是他一手创办的，作为升入伊顿公学（Eton）的预备学校。沃特尔博士早年当选为牛津埃克塞特学院（Exeter）的研究员（Fellow）之后不久，便获选出任伊顿的助理教师；他在那里称职勤勉地干了十年，随后退了下来，领受鲍威克的教区圣俸。一到任，他便打定主意，要收几个学生住进自己家里，一则消磨闲暇，二则——如若可能——挣出一份家业。凭着要价高而伙食好——或许有一部分，也靠他传授的学问确属上乘——他的学堂渐渐名声鹊起，牧师宅已经容纳不下了。他于是得以买下紧贴着牧师俸地园圃的一两块田，在那里盖起了合用的校舍。如今他把名额限定在三十名学生，每名每年收费二百镑。他的朋友们说，他只要把价钱提到二百五十镑，学生人数尽可翻上一番，也才真正算得上发家致富。对此他答道：自己的生意自己最清楚——他声言，他开的价是唯一既不失对自己体面、又不失信于主顾的数目，并且一口咬定，他吃的辛苦已经够重了。事实上，凡来进言的人，他都奉劝他们还是多操心操心自家的事。
 
 可以说，他对自家的事确实了如指掌，以致谢绝旁人的指点也自有道理。至于多少钱才算得上一笔“家财”，世人的观念大相径庭。沃特尔博士心中的准数究竟几何，倒不必细表；无疑这准数是随他一同水涨船高的，钱袋越鼓，指望越大。不过，外人都当他是个宽裕舒坦的人。他付账给现钱，出价从不吝啬。他乐意手下人日子红火——也乐意他们知道，这红火全托他的福。他喜欢当家做主，而且从来就是当家的。他行事公正，也乐于让人家承认他的公正。他也慷慨，同样乐于让人知道。他为太太备了一辆马车——她原是温莎（Windsor）一位穷牧师的女儿——看着她穿扮得不输郡里哪一位乡绅的太太，他好不得意。但他是个说一不二的丈夫。好在他的太太对他崇拜备至，把他看作人间的朱庇特（Jupiter），深信他一点头，便断无翻案之理、也不该有翻案之理，因此这点霸道倒也不曾酿出什么祸害。他纵然是个暴君，也是个深情的暴君。他的太太觉得他如此，他的仆人、他的教区、他的学校，也都觉得他如此。他们服从他，爱戴他，信服他。
 
@@ -24,7 +24,7 @@ No doubt he had suffered during these contests—suffered, that is, in mind. The
 It is chiefly in reference to one of these ushers that our story has to be told. But before we commence it, we must say a few more words as to the Doctor and his family. Of his wife I have already spoken. She was probably as happy a woman as you shall be likely to meet on a summer’s day. She had good health, easy temper, pleasant friends, abundant means, and no ambition. She went nowhere without the Doctor, and wherever he went she enjoyed her share of the respect which was always shown to him. She had little or nothing to do with the school, the Doctor having many years ago resolved that though it became him as a man to work for his bread, his wife should not be a slave. When the battles had been going on—those between the Doctor and the bishops, and the Doctor and Mrs. Stantiloup, and the Doctor and the newspapers—she had for a while been unhappy. It had grieved her to have it insinuated that her husband was an atheist, and asserted that her husband was a cormorant; but his courage had sustained her, and his continual victories had taught her to believe at last that he was indomitable.
 
 ===Chinese===
-围绕学校，沃特尔博士同世人之间也曾有过几番较量。我前面说过，他是个十足慷慨的人，可他自己也要求别人待他以慷慨。至于他做校长所收的费用，谁若质疑半个字，那是他万万容忍不得的。他向所有家长言明：每个学生的膳食、住宿与课业各费，一律按每年二百镑计收；凡寻常供给之外、为孩子的益处或舒适另需的用度，一概作为额外项目计账，价钱由沃特尔博士自定，他认为两抵便是两抵。他的学堂之所以受人欢迎，无疑大半系于他所供的那些世间好物既充足又舒适。啤酒是顶好的；孩子们从不被按着头吃肥肉；选哪几道肉，还照顾各人的口味。清晨的咖啡好极了。厨子做糕饼和布丁的手艺堪称一绝。倘若不是样样丰足、件件上乘，博士自己先就不能称心。哪个肉贩子若想拿低于常价的肉来勾引他省钱，他准得恨死那人。只是，凡按他自己的大方标准供给已足的，再多添一样，他也必得言明计费，断不白给。他的主顾中间，有过一位“可敬的”斯坦蒂卢普先生（the Honourable Mr. Stantiloup）；而更要紧的是，还有一位“可敬的”斯坦蒂卢普太太（the Honourable Mrs. Stantiloup）。斯坦蒂卢普太太是这样一位夫人：世间顶好的东西她样样想要，顶好的价钱却不大情愿出。沃特尔博士的学校，正是此类好物中间的顶尖货色；只是那价钱，也确乎是顶顶尖的。小斯坦蒂卢普那年才十一岁，而鲍威克还有大到十七岁的学生——因为学校已不十分保持它旧日那种纯粹预备学校的性质——斯坦蒂卢普太太便认定，她的宝贝儿子入学理应少缴些费。随之往来的书信，写得殊不愉快。后来小斯坦蒂卢普染上了流行性感冒，斯坦蒂卢普太太便把自己家的医生派了来。香槟吩咐下去了，乘车兜风的功课也开出来了。这几笔无可置疑的额外账目，斯坦蒂卢普先生架不住太太撺掇，硬着头皮拒付了。一个小娃娃坐车兜风，一天竟要十先令，在她看来未免太贵——至少斯坦蒂卢普太太觉得贵。博士太太家里自备马车，带着她的小宝贝出去遛一遛，难道还不该引以为荣吗？还有，给小娃娃喝香槟，一收便是£2 10先令！简直是岂有此理。斯坦蒂卢普先生出面抗辩。沃特尔博士说，这小娃娃还是趁早领走，账单即刻付清为好。小娃娃领走了，钱也送到了，只是短了£5。这桩事当即送进博士的律师手里，一场官司就此开场。博士自然是钱到手了；紧接着，*《泰晤士报》*和其他报纸上又展开了一场刀笔相向的恶战。斯坦蒂卢普太太竭尽全力要毁掉这所学校；为证明照管一个小娃娃、一年里四分之三的日子竟索价二百镑，实在远超公道之数，连篇累牍的雄文相继刊出——执笔者不仅有她本人和她专用的刀笔先生，还有一班接过话头、路见不平的旁人。可就在随后的十二个月里，沃特尔博士前后谢绝了十二名够格入学的小孩，只因实在腾不出位子。
+围绕学校，沃特尔博士同世人之间也曾有过几番较量。我前面说过，他是个十足慷慨的人，可他自己也要求别人待他以慷慨。至于他做校长所收的费用，谁若质疑半个字，那是他万万容忍不得的。他向所有家长言明：每个学生的膳食、住宿与课业各费，一律按每年二百镑计收；凡寻常供给之外、为孩子的益处或舒适另需的用度，一概作为额外项目计账，价钱由沃特尔博士自定，他认为两抵便是两抵。他的学堂之所以受人欢迎，无疑大半系于他所供的那些世间好物既充足又舒适。啤酒是顶好的；孩子们从不被按着头吃肥肉；选哪几道肉，还照顾各人的口味。清晨的咖啡好极了。厨子做糕饼和布丁的手艺堪称一绝。倘若不是样样丰足、件件上乘，博士自己先就不能称心。哪个肉贩子若想拿低于常价的肉来勾引他省钱，他准得恨死那人。只是，凡按他自己的大方标准供给已足的，再多添一样，他也必得言明计费，断不白给。他的主顾中间，有过一位“可敬的”斯坦蒂卢普先生（the Honourable Mr. Stantiloup）；而更要紧的是，还有一位“可敬的”斯坦蒂卢普太太（the Honourable Mrs. Stantiloup）。斯坦蒂卢普太太是这样一位夫人：世间顶好的东西她样样想要，顶好的价钱却不大情愿出。沃特尔博士的学校，正是此类好物中间的顶尖货色；只是那价钱，也确乎是顶顶尖的。小斯坦蒂卢普那年才十一岁，而鲍威克还有大到十七岁的学生——因为学校已不十分保持它旧日那种纯粹预备学校的性质——斯坦蒂卢普太太便认定，她的宝贝儿子入学理应少缴些费。随之往来的书信，写得殊不愉快。后来小斯坦蒂卢普染上了流行性感冒，斯坦蒂卢普太太便把自己家的医生派了来。香槟吩咐下去了，乘车兜风的功课也开出来了。这几笔无可置疑的额外账目，斯坦蒂卢普先生架不住太太撺掇，硬着头皮拒付了。一个小娃娃坐车兜风，一天竟要十先令，在她看来未免太贵——至少斯坦蒂卢普太太觉得贵。博士太太家里自备马车，带着她的小宝贝出去遛一遛，难道还不该引以为荣吗？还有，给小娃娃喝香槟，一收便是二镑十先令！简直是岂有此理。斯坦蒂卢普先生出面抗辩。沃特尔博士说，这小娃娃还是趁早领走，账单即刻付清为好。小娃娃领走了，钱也送到了，只是短了五镑。这桩事当即送进博士的律师手里，一场官司就此开场。博士自然是钱到手了；紧接着，《泰晤士报》和其他报纸上又展开了一场刀笔相向的恶战。斯坦蒂卢普太太竭尽全力要毁掉这所学校；为证明照管一个小娃娃、一年里四分之三的日子竟索价二百镑，实在远超公道之数，连篇累牍的雄文相继刊出——执笔者不仅有她本人和她专用的刀笔先生，还有一班接过话头、路见不平的旁人。可就在随后的十二个月里，沃特尔博士前后谢绝了十二名够格入学的小孩，只因实在腾不出位子。
 
 这些较量之中，他无疑也吃过苦头——苦在心里。有过那么几个关头，眼见胜利要落到对面手里：合围攻他的人马实在太多，他既不肯弯，怕就只得被折断。然而每一仗他都拼到了底，每一仗他都赢了。如今他是个兴旺顺遂的人：事事遂了己意，也叫凡与他相干的人都掂量明白，与其嫌恶他、同他斗，不如喜欢他、听他的。他的副牧师们尽量少拿“敬虔之恩”来搅扰他，并且竭力卸脱那股热忱——那热忱在年轻人心坎里金贵得很，在年长者眼里却往往只显得绵软疲沓。校里的助教们对博士的见解无不俯首遵行，也心安理得地拿他私人的客气周到当补偿。同博士共赏一个笑话，总好过硬挨他的重话。
 
@@ -402,7 +402,7 @@ But as he entered his own house he had determined that he would tell the Doctor 
 
 可当他走进自家家门时，他已经打定了主意：他要把一切都告诉博士。
 
-## V “Then We Must Go” / V 那我们只能走
+## V “Then We Must Go” / V “那我们只能走”
 
 ===Original===
 “I thought you were never going to have done with that old Jupiter,” said Mrs. Peacocke, as she began at that late hour of the evening to make tea for herself and her husband.
@@ -416,7 +416,7 @@ But as he entered his own house he had determined that he would tell the Doctor 
 ===Chinese===
 “我还当你同那个老朱庇特（Jupiter）有得磨蹭、没完没了呢。”夜已深了，皮科克太太（Mrs. Peacocke）这才动手替自己和丈夫沏茶，一面这样说道。
 
-“你们干吗还等着我？”
+“你干吗还等着我？”
 
 “因为我喜欢有人做伴。但凡有一线指望你能回来，你可曾见我不等你便独自用茶？朱庇特这一整晚都谈了些什么？”
 
@@ -474,7 +474,7 @@ But as he entered his own house he had determined that he would tell the Doctor 
 
 “那就让我走吧。”她说着从椅子里立起身来，几乎是尖声叫喊。
 
-“别这样，埃拉，别这样；倘若你我交谈，不能仿佛一体一身、几乎共有一魂，仿佛一人所行便是二人所行，无论祸福——倘若你我不能觉得自己同乘一舟，浮则同浮，沉则同沉——那么我想，这世上便再没有两个人能够照这样结合在一起了。‘你往哪里去，我也往那里去；你在哪里住宿，我也在那里住宿。愿耶和华重重地降罚与我，除非死能使你我相离。’”随后她从椅上立起，扑跪在他脚边，把脸埋进他的怀中。“埃拉，”他说，“你唯一能伤害我的，就是口口声声说要离开我。而这伤害实属不必，因为它至多是言语，你带不到言语以外去。好了，你若肯坐直了听我说，我便把我们同博士之间那一番往来，原原本本讲给你。”于是她从地上起来，在茶桌旁坐定，听他开始讲述，极有耐心。“郡里这里，人家已经在议论我们了。”
+“别这样，埃拉，别这样；倘若你我交谈，不能仿佛一体一身、几乎共有一魂，仿佛一人所行便是二人所行，无论祸福——倘若你我不能觉得自己同乘一舟，浮则同浮，沉则同沉——那么我想，这世上便再没有两个人能够照这样结合在一起了。‘你往哪里去，我也往那里去；你在哪里住宿，我也在那里住宿。愿耶和华重重地降罚与我，除非死能使你我相离。’”随后她从椅上立起，扑跪在他脚边，把脸埋进他的怀中。“埃拉，”他说，“你唯一能伤害我的，就是口口声声说要离开我。而这伤害实属不必，因为它至多是言语，你带不到言语以外去。好了，你若肯坐直了听我说，我便把我和博士之间那一番往来，原原本本讲给你。”于是她从地上起来，在茶桌旁坐定，听他开始讲述，极有耐心。“郡里这里，人家已经在议论我们了。”
 
 ===Original===
 “Who has found it necessary to talk about one so obscure as I?”
@@ -989,7 +989,7 @@ Ferdinand Lefroy, the man who had in truth been the woman’s husband, had, duri
 
 ===Chinese===
 费迪南德·勒弗罗伊（Ferdinand Lefroy）——真正做过这女人丈夫的，正是此人——当年皮科克回到圣路易斯（St. Louis）时，曾同他有过一次会面，也是仅有的一次；就在那次会面上，他一口咬定：自己的弟弟罗伯特已经死了。而罗伯特呢，皮科克在得克萨斯（Texas）撞见他的时候，也曾一口咬定费迪南德已经死了。皮科克深知，这两张嘴里休想指望吐出半句真话。然而，眼见为实。婚后，他在圣路易斯亲眼见到费迪南德还活着；也正因这一眼，他才被逼得抛下家园，逃回故国。如今他又亲眼见到了这另一个，并且明白：他的秘密，已不再由他自己保管了。
-“不错，这会儿我认出你了。哼，上回见你的时候，你为什么告诉我你弟弟死了？你为什么给你嫂子招来这么大的祸害？”
+“不错，这会儿我认出你了。哼，上回见你的时候，你为什么告诉我你哥哥死了？你为什么给你嫂子招来这么大的祸害？”
 “我从来就没说过那种话。”
 
 ===Original===
@@ -1011,7 +1011,7 @@ Ferdinand Lefroy, the man who had in truth been the woman’s husband, had, duri
 “You have got yourself up pretty tidy again, Peacocke,” said Lefroy.
 
 ===Chinese===
-“行，早饭我可以给你弄。”他停了半晌才说。随即他摇铃唤人，吩咐女仆尽快把早饭送到这位先生和他们此刻坐着的这间屋里来。这是一间小书房，他平日惯于在此用功，也在此给孩子们授课。他把这人领到此处，为的就是不让妻子撞见他。吩咐一毕，他便奔上楼去她的房间，好拦着她下楼。
+“行，早饭我可以给你弄。”他停了半晌才说。随即他摇铃唤人，吩咐女仆尽快把这位先生的早饭送到他们此刻坐着的这间屋里来。这是一间小书房，他平日惯于在此用功，也在此给孩子们授课。他把这人领到此处，为的就是不让妻子撞见他。吩咐一毕，他便奔上楼去她的房间，好拦着她下楼。
 “一个男人；——什么男人？”她问。
 “罗伯特·勒弗罗伊（Robert Lefroy）。我得立刻去见他。撑住了，拿出胆气来，我的宝贝儿。准是他，错不了。他要讲些什么，我还一无所知；不过可能的话，你还是避开他为好。等我听出了什么头绪，一五一十都告诉你。”说罢他匆匆下楼，只见那人正在那里端详书架。
 “你又把自己拾掇得挺体面了嘛，皮科克。”勒弗罗伊说。
@@ -1061,7 +1061,7 @@ Ferdinand Lefroy, the man who had in truth been the woman’s husband, had, duri
 ===Chinese===
 “我有好些话要讲，东一样西一样，”他接着说道。“皮科克，你我彼此算个什么关系，这话可不好讲。”
 “照你这说法，我看你我之间压根儿谈不上有什么关系。”
-“我是说亲戚这层关系。你到底算不算我的姐夫？”这个问题，说实话，叫这位教师实在难以作答。他索性一个字不答，只默然不语。“你到底算不算我的姐夫？你管她叫皮科克太太，呃？”
+“我是说亲戚这层关系。你到底算不算我的姻亲？”这个问题，说实话，叫这位教师实在难以作答。他索性一个字不答，只默然不语。“你到底算不算我的姻亲？你管她叫皮科克太太，呃？”
 “不错，我是管她叫皮科克太太。”
 
 ===Original===
@@ -1241,7 +1241,7 @@ Mr. Peacocke’s manner was so firm that the other man began to doubt whether i
 ===Chinese===
 “你要叫警察？”
 “不错，我要叫。我的时间由不得自己，总不能撂下功课不管，把你留在家里。跟我交好，你捞不着什么。去，看看跟我作对你能干出什么来。”
-“我会的，”上校说着从椅子上站起身来；“我会的。既受到这样的对待，我断不能白白受着。我可是以一个情深义重的姐夫的身份，向你伸出过友谊的右手。”
+“我会的，”上校说着从椅子上站起身来；“我会的。既受到这样的对待，我断不能白白受着。我可是以一个情深义重的姻亲的身份，向你伸出过友谊的右手。”
 “胡扯，”皮科克先生说。
 
 ===Original===
@@ -1363,7 +1363,7 @@ Mr. Peacocke did his best to go on with the work as though nothing had occurred 
 
 “So do I—with all my heart. I wish you knew; I wish you knew. I would that all the world knew. But we shall live through it, no doubt. And if we do not, what matter. ‘Nil conscire sibi—nulla pallescere culpa.’ That is all that is necessary to a man. I have done nothing of which I repent;—nothing that I would not do again; nothing of which I am ashamed to speak as far as the judgment of other men is concerned. Go, now. They are making up sides for cricket. Perhaps I can tell you more before the evening is over.”
 
-Both Mr. and Mrs. Peacocke were accustomed to dine with the boys at one, when Carstairs, being a private pupil, only had his lunch. But on this occasion she did not come into the dining-room. “I don’t think I can today,” she said, when he bade her to take courage, and not be altered more than she could help, in her outward carriage, by the misery of her present circumstances.
+Both Mr. and Mrs. Peacocke were accustomed to dine with the boys at one, when Carstairs, being a private pupil, only had his lunch. But on this occasion she did not come into the dining-room. “I don’t think I can today,” she said, when he bade her to take courage, and not be altered more than she could help, in her outward carriage, by the misery of her present circumstances. “I could not eat if I were there, and then they would look at me.”
 
 ===Chinese===
 “没有，感谢上帝；不是那样。我不落在任何人的掌握里。他加不了什么实质的祸害给我。无论他来与不来，该发生的事情总归要发生。只是我心里难受。”
@@ -1372,7 +1372,7 @@ Both Mr. and Mrs. Peacocke were accustomed to dine with the boys at one, when Ca
 
 “我也是——打心底里这样盼。但愿你知道；但愿你知道。但愿普天下都知道。可是我们总能熬过去的，这一层毫无疑问。即便熬不过去，又有什么要紧。‘问心无所愧，闻罪不改色’（Nil conscire sibi—nulla pallescere culpa）——一个人立身处世，有此足矣。我不曾做过叫我悔恨的事——不曾做过我不肯重做一遍的事；就旁人的评断而论，也不曾做过叫我羞于启齿的事。去吧，这会儿就去。他们正分着板球的边儿呢。也许趁今晚还没过完，我还能多告诉你一些。”
 
-皮科克先生和皮科克太太素来习惯在一点钟同学生们一道用正餐；卡斯泰尔斯既是私人授业的弟子，那时节便只算用一顿午餐。可这一回，她没有进餐室来。他劝她鼓起勇气，叫她尽己所能，莫让眼前处境的悲苦过多改了外表的仪态；她说道：“我想我今天去不成。”
+皮科克先生和皮科克太太素来习惯在一点钟同学生们一道用正餐；卡斯泰尔斯既是私人授业的弟子，那时节便只算用一顿午餐。可这一回，她没有进餐室来。他劝她鼓起勇气，叫她尽己所能，莫让眼前处境的悲苦过多改了外表的仪态；她说道：“我想我今天去不成。我要是去了，也吃不下东西，而且他们还会盯着我看。”
 
 ===Original===
 “If it be so, do not attempt it. There is no necessity. What I mean is, that the less one shrinks the less will be the suffering. It is the man who shivers on the brink that is cold, and not he who plunges into the water. If it were over—if the first brunt of it were over, I could find means to comfort you.”
@@ -1384,7 +1384,7 @@ It was his chief resolve to hold his own before the Doctor. The Doctor, who coul
 ===Chinese===
 “既然如此，就不必勉强。这并不是非此不可。我的意思是，一个人退缩得越少，受的苦也就越少。冷的是在岸边瑟瑟发抖的人，不是纵身入水的人。倘若这一切已然过去——倘若头一阵冲击已然过去，我总能寻出法子来宽慰你。”
 
-他把这顿饭挨了过去，一如方才应付凯撒：烤羊肉吃了，烤土豆吃了，端给他的满满一大盘葡萄干馅饼也吃下了肚。他无疑是吃饱了，也滋养了；可他对自己吃下的东西究竟尝出多少滋味，却大可怀疑。然而晚饭还没有吃完——还没等他念那篇向来自是他职责的谢恩祷文——牧师宅便捎来了口信：“博士希望饭一吃完就见他。”他极其平静地等到了该念祷文的那个时辰；然后，同样极其平静地，他动身朝那所宅子走去。这下他确信，勒弗罗伊已经见过博士了，因为传召他的时辰，比原定会面的时间早出了好大一截。
+他把这顿饭挨了过去，一如方才应付凯撒：烤羊肉吃了，烤土豆吃了，端给他的满满一大盘葡萄干馅饼也吃下了肚。他无疑是吃饱了，也滋养了；可他对自己吃下的东西究竟尝出多少滋味，却大可怀疑。然而正餐还没有吃完——还没等他念那篇照例由他来念的谢恩祷文——牧师宅便捎来了口信：“博士希望饭一吃完就见他。”他极其平静地等到了该念祷文的那个时辰；然后，同样极其平静地，他动身朝那所宅子走去。这下他确信，勒弗罗伊已经见过博士了，因为传召他的时辰，比原定会面的时间早出了好大一截。
 
 他此刻头等的决心，便是在博士面前撑住自己的阵脚。博士是善于品读人性的人，他对皮科克先生的性子早有品读，从最初便心里有数：这段宾主之谊若要维持下去，责难与吹求便无从谈起。别的助教、别的副牧师，他偶或也训斥过；唯独对皮科克先生，他向来小心翼翼，连貌似训斥的样子也从不肯有。皮科克先生对此同样心里有数——他知道自己忍受不得这个，也知道博士一直避开任何尝试。他也明白，由此带来的结果是：他必须分外勤谨，履行各项职守，不容有失。一个不肯受责难的人，就得当心自己不配受责难。这个人素来的挣扎便系于此，而且是全然成功的。两人彼此了解，彼此敬重。如今，两人的位置却非变不可了。皮科克先生跨进那所宅子的时候心想：博士以极严的口吻训他一场，几乎是免不了的；而要他咽下任何训斥，却是万万不可能的。
 
@@ -2012,7 +2012,7 @@ It is very clear to the Doctor that his wife's mind was made up on the subject; 
 
 “你就不能越过斯坦蒂卢普太太、越过主教，想一想公道要求的是什么吗？”
 
-“学生们全会给领走的。你若有个儿子，你可肯送他到这样一个地方去：那里的校长正同一个女人住——住——哦，你决计不肯的。”
+“学生们全会给领走的。你若有个儿子，你可肯送他到这样一个地方去：那里的一位教师正同一个女人住——住——哦，你决计不肯的。”
 
 博士看得很清楚，太太在这件事上已经拿定了主意；然而论心肠之软，全教区再找不出第二个沃特尔太太，论对邻人的宽厚，也再找不出第二个。她不但是个厚道温柔的女人，而且凡遇是非曲直的问题，一向都乐于依从丈夫的见解。可在这一桩上，她却认定了：他们必须走。
 
@@ -2244,7 +2244,7 @@ Late in the evening﻿—so late that the boys had already gone to bed﻿—the 
 “I was sure of it. It may be taken for granted at once that there is no longer a secret to keep. I would wish you to act just as though all the facts were known to the entire diocese.” After this there was a pause, during which neither of them spoke for a few moments. The Doctor had not intended to declare any purpose of his own on that occasion, but it seemed to him now as though he were almost driven to do so. Then Mr. Peacocke seeing the difficulty at once relieved him from it. “I am quite prepared to leave Bowick,” he said, “at once. I know that it must be so. I have thought about it, and have perceived that there is no possible alternative. I should like to consult with you as to whither I had better go. Where shall I first take her?”
 
 ===Chinese===
-夜里很晚——晚到学生们都已经就寝——博士又把皮科克先生请了来。“今夜本不该来搅扰你，”他说，“只是我从普里奇特（Pritchett）那里听到了些风声。”普里奇特是牧师宅的园丁，兼管学校的房舍，在这所学堂里是个颇有分量的人物。他同博士一样敬重皮科克先生；要他讲有损校长名誉的闲话，他也会像博士本人一样地不情愿。“下面‘羔羊’酒馆里都传开了”——“羔羊”（the Lamb）是鲍威克的那家酒馆——“说勒弗罗伊昨天把一切都告诉他们了——”讲到这里，博士迟疑了一下，方才说得出口。
+夜里很晚——晚到学生们都已经就寝——博士又把皮科克先生请了来。“今夜本不该来搅扰你，”他说，“只是我从普里奇特（Pritchett）那里听到了些风声。”普里奇特是牧师宅的园丁，兼管学校的房舍，在这所学堂里是个颇有分量的人物。他同博士一样敬重皮科克先生；要他讲有损那位教师名誉的闲话，他也会像博士本人一样地不情愿。“下面‘羔羊’酒馆里都传开了”——“羔羊”（the Lamb）是鲍威克的那家酒馆——“说勒弗罗伊昨天把一切都告诉他们了——”讲到这里，博士迟疑了一下，方才说得出口。
 
 “说我太太不是我太太？”
 
@@ -2342,7 +2342,7 @@ During these two days there were various conversations at Broughton between the 
 
 星期二早晨，皮科克先生动身了；不过先在布劳顿盘桓了两天，期间博士同他见过面。勒弗罗伊声言，他哥哥的底细他一概不知——是活是死，全不晓得。他许是死了，因为他总是麻烦缠身，又总是烂醉如泥。总的说来，罗伯特也认为他多半是死了，可要他把这话亲口说出来，却怎么也办不到。只要给他一千美元，他就肯跑一趟密苏里，必要时再跑到得克萨斯，把真相查明；然后回来，拿出无可抵赖的证据。一面发着这番善心，他一面又满眼含泪地声明：他此来本是打定主意，要做他嫂子的一名称得起真兄弟的兄弟；只是皮科克先生疾言厉色，他那番好意才没能施展。跟着他又指天誓日：关于他哥哥费迪南德，他但凡知道点什么，必定和盘托出。博士和皮科克两人一致认定，这人的话一文不值；可此人的效劳，对查访真相或许有用。从他漏出口风的话里，两人都相信费迪南德·勒弗罗伊已死；可这若拿不到铁证，终究无济于事。
 
-这两天里，博士、皮科克先生和勒弗罗伊在布劳顿你来我往谈了好几场，行动章程到末尾总算议定。勒弗罗伊同这位校长一同前往美国，在那里尽力查访其兄生死的确证。无论查得生死的哪一头，只要铁证到手，一千美元便交付罗伯特·勒弗罗伊。不过议定的时候，也先叫这人明白：他自己那套话，没有旁证，分文不顶。
+这两天里，博士、皮科克先生和勒弗罗伊在布劳顿你来我往谈了好几场，行动章程到末尾总算议定。勒弗罗伊同这位教师一同前往美国，在那里尽力查访其兄生死的确证。无论查得生死的哪一头，只要铁证到手，一千美元便交付罗伯特·勒弗罗伊。不过议定的时候，也先叫这人明白：他自己那套话，没有旁证，分文不顶。
 
 ===Original===
 “Who is to say what is evidence, and whatnot?” asked the man, not unnaturally.
@@ -2674,7 +2674,7 @@ But Lady Margaret was proud—especially at the present time. “What a romance 
 
 “呃——您明白我的意思，玛格丽特夫人。”
 
-“是，我明白您的意思。这事真是骇人听闻；可不是吗？于是那两个月人就结伴儿找那第三个人去了。天哪——他们若真碰上了，那一伙儿可够瞧的！您说他们会不会吵起来？”
+“是，我明白您的意思。这事真是骇人听闻；可不是吗？于是那两个男人就结伴儿找那第三个人去了。天哪——他们若真碰上了，那一伙儿可够瞧的！您说他们会不会吵起来？”
 
 “我不知道，玛格丽特夫人。”
 
@@ -2750,7 +2750,7 @@ When he was told of Lady Margaret’s hints, he said in his wrath that he would 
 ===Chinese===
 “他兴许正是这个意思，”玛格丽特夫人说，“要不然，他兴许也不会这么好性儿了。”说完她便告辞而去。
 
-客人一走，沃特尔太太好不难过。她一时气恼，竟说漏了嘴，把撇下学校不办的话吐了出来。她心里透亮，博士绝无此意。这话她自己从前也怯生生地提过不止一回，可博士只把她的进言看作一钱不值。他心里自有一番对玛丽的盘算，而玛丽无疑是个十分标致的姑娘。玛丽兴许能攀一门好亲，而£20,000，多半正能帮她把这门好亲攀成。
+客人一走，沃特尔太太好不难过。她一时气恼，竟说漏了嘴，把撇下学校不办的话吐了出来。她心里透亮，博士绝无此意。这话她自己从前也怯生生地提过不止一回，可博士只把她的进言看作一钱不值。他心里自有一番对玛丽的盘算，而玛丽无疑是个十分标致的姑娘。玛丽兴许能攀一门好亲，而两万镑，多半正能帮她把这门好亲攀成。
 
 玛格丽特夫人那些影射的话传到他耳朵里，他怒气冲冲地说：那孩子的妈妈只消敢来对他说半个字，他就立刻把小蒙森打发走。“自然，”他说，“这孩子日后若成了浪荡子——多半也免不了——那一定是因为皮科克太太有过两个丈夫。我常常疑心，世人这路宗教，是不是比世人没有宗教还要可憎。”对这样一句可怕的话，可怜的沃特尔太太连一个字也不敢答。
 
@@ -2770,7 +2770,7 @@ We will now pass for a moment out of Bowick parish, and go over to Buttercup. Th
 “真是这意思。当初奥古斯塔斯竟被送到那儿去，我本来就一直引为莫大的憾事，何况鲍勃还受了那样丢人的待遇。”鲍勃就是那个喝了香槟、还要求乘车兜风的小娃娃。
 “可我一直听说，那所学校名声挺不坏。”罗兰太太说。
 “我想你会发现，”斯坦蒂卢普太太接着说，“它那点名声如今剩不下多少了。竟把那个可恶的女人同孩子们放在一个屋顶底下！但凡有一个当校长的，不是叫傲气冲昏了头脑，断不会不经好好查问，就把皮科克夫妇这路人收下来。还有，竟容他上教堂里去讲道！我看，蒙森先生总该容你立刻把奥古斯塔斯接回来吧？”说着，她转向蒙森太太。
-“蒙森先生十分看重博士的学问。”做母亲的带着歉意说。“再说，加斯（Gus）日后进伊顿能不能念得好，咱们又是这样操心。”
+“蒙森先生十分看重博士的学问。”做母亲的带着歉意说。“再说，格斯（Gus）日后进伊顿能不能念得好，咱们又是这样操心。”
 
 ===Original===
 “What is Latin and Greek as compared to his soul?” asked Lady Margaret.
@@ -2785,7 +2785,7 @@ We will now pass for a moment out of Bowick parish, and go over to Buttercup. Th
 “可不是嘛。”罗兰太太说。她身为主教的夫人，觉得自己不得不附和这句明摆着的道理。她是个安静寡言的小个子妇人，主教在早年初获升擢的日子娶了她；她虽为自己跻身教区大人物之间的社交而欢喜不尽，却始终没能完全升到他们的圈子里去。对于主教太太该当如何，她自有她的一套想法，只是至今还未能完全照着做到。
 “我知道小塔尔博特是要走的。”斯坦蒂卢普太太说。“事情一出，我立刻就写信给塔尔博特太太，又听她的表亲格罗格拉姆夫人说，那孩子假期过后是不回去了。”这话碰巧纯属子虚。她大概的意思是：那孩子不该回去——只要她能够阻止得了。
 “我十分有把握，”玛格丽特夫人说，“安妮夫人一旦发觉博士情愿招留的是什么样的住客，是决计不会让她的两个儿子再待下去的。”这里说的安妮夫人，便是安妮·克利福德夫人——两个儿子的寡母，两个孩子都托付在博士的门下。
-“我望你对加斯这件事一定拿定主意，”斯坦蒂卢普太太对蒙森太太说。“这路事情倘若咱们不去把它压下去，那这个国家还要道德做什么用？咱们索性像异教徒那样过日子，干脆连婚礼也一并免了，就跟合众国许多地方的做法一样。”
+“我望你对格斯这件事一定拿定主意，”斯坦蒂卢普太太对蒙森太太说。“这路事情倘若咱们不去把它压下去，那这个国家还要道德做什么用？咱们索性像异教徒那样过日子，干脆连婚礼也一并免了，就跟合众国许多地方的做法一样。”
 “我倒想知道，主教对这事究竟是怎么个想法？”蒙森太太问主教夫人。
 
 ===Original===
@@ -2834,7 +2834,7 @@ Mr. Momson, who didn’t care a straw about the morals of the man whose duty it 
 教他小儿子拉丁文法的那位先生的品行也好，照管他小儿子背心裤子的那位太太的品行也好，蒙森先生原是一丝一毫也不放在心上的，当下只半哼半应了一声。“可您还得掏钱，”斯坦蒂卢普太太接着说，语气着实加重了——“为了这路人干下的这路事，您一年得掏二百五十镑！”
 “是二百镑。”乡绅提了一句；那笔钱他同那品行一样，全不在意。
 “二百五十——把那些额外账目算进去，一个先令也少不了。”
-“照我看，额外账目是一笔也没有的。不过话说回来，我的孩子结实康健，谢天谢地。”乡绅说，趁机会朝这位太太回敬了一枪。然而在这场口舌进行之际，他到底松口半应承了：加斯到仲夏就领回去。促动他的，一部分是博士的一封信，信上说他的孩子在学堂里于进益毫无好处。
+“照我看，额外账目是一笔也没有的。不过话说回来，我的孩子结实康健，谢天谢地。”乡绅说，趁机会朝这位太太回敬了一枪。然而在这场口舌进行之际，他到底松口半应承了：格斯到仲夏就领回去。促动他的，一部分是博士的一封信，信上说他的孩子在学堂里于进益毫无好处。
 
 ===Original===
 It was a week after that that Mrs. Stantiloup wrote the following letter to her friend Lady Grogram, after she had returned home from Buttercup Hall. Lady Grogram was a great friend of hers, and was first cousin to that Mrs. Talbot who had a son at the school. Lady Grogram was an old woman of strong mind but small means, who was supposed to be potential over those connected with her. Mrs. Stantiloup feared that she could not be efficacious herself, either with Mr. or Mrs. Talbot; but she hoped that she might carry her purpose through Lady Grogram. It may be remembered that she had declared at Buttercup Hall that young Talbot was not to go back to Bowick. But this had been a figure of speech, as has been already explained:—
@@ -2856,7 +2856,7 @@ It was a week after that that Mrs. Stantiloup wrote the following letter to her 
 > “Juliana Stantiloup.”
 
 ===Chinese===
-> “我很清楚，塔尔博特太太向来是乐意听您指教的。至于他呢，男人家对这类事情，往往不象他们应当的那样放在心上。可他总不愿意自己的儿子差不多成了学堂里剩下的独一个。眼下拿得准要留下来的学生，我还没有听说过一个。但凡有娘的孩子，怎么能够容他留在那样的地方呢？
+> “我很清楚，塔尔博特太太向来是乐意听您指教的。至于他呢，男人家对这类事情，往往不像他们应当的那样放在心上。可他总不愿意自己的儿子差不多成了学堂里剩下的独一个。眼下拿得准要留下来的学生，我还没有听说过一个。但凡有娘的孩子，怎么能够容他留在那样的地方呢？
 > “千万把这事放在心上，千万尽力而为。用不着我说，天下事没有一样该比高尚的道德情操更叫咱们宝贝的。——您最诚挚的，
 > “朱莉安娜·斯坦蒂卢普。”
 
@@ -2870,7 +2870,7 @@ I will give now a letter that was written by the Doctor to Mr. Momson in answer 
 
 ===Chinese===
 这封信我们不必再往下引了，只消交代一句：它后来到了塔尔博特先生手里——确实是由他太太转到他手里的——他谈起斯坦蒂卢普太太来，那份言辞叫他太太大为骇然，虽说丈夫口出重话，她原也不是没有领教过的。塔尔博特先生同博士从小同过学，后来又同在牛津念过书，两个人是朋友。
-现在我再录一封信，是博士写给蒙森先生的复函；蒙森先生曾去信声明，打算把小加斯从学堂里领走。
+现在我再录一封信，是博士写给蒙森先生的复函；蒙森先生曾去信声明，打算把小格斯从学堂里领走。
 
 > “**亲爱的蒙森先生**——您既已说了那样的话，假期过后，令郎自然不必再来了。请代我向他的妈妈致意，并告诉她：他的东西可以全部带回家去。照我的规矩，学生突然离校——不经预先告知，而又显然说不出个缘由——我是要预收一个季度学费的。但眼下这一回，无论对您，还是对任何要把儿子领走的家长，我都不照此办理。眼下出了一件事故，它固然损害不了我校的实用，也不该有损它的名声，却仍可能被有些人认作是冒犯。我不肯因为旁人对我抱有愚蠢的误解，就被逼着改了我的做法。可他们有权持有他们自己的见解，我也不肯因为他们良心上信守的信念，就罚扣他们的银钱。——您忠实的，
 > “杰弗里·沃特尔。”
@@ -2919,13 +2919,13 @@ The Doctor answered this at greater length than he had done in writing to Mr. Mo
 ===Original===
 > “In the meantime what was to become of her? ‘Let her go into lodgings,’ said the Bishop. Go to lodgings at Broughton! You know what sort of lodgings she would get there among psalm-singing greengrocers who would tell her of her misfortune every day of her life! I would not subject her to the misery of going and seeking for a home. I told him, when I persuaded him to go, that she should have the rooms they were then occupying while he was away. In settling this, of course I had to make arrangements for doing in our own establishment the work which had lately fallen to her share. I mention this for the sake of explaining that she has got nothing to do with the school. No doubt the boys are under the same roof with her. Will your boy’s morals be the worse? It seems that Gustavus Momson’s will. You know the father; do you not? I wonder whether anything will ever affect his morals?
 > “Now, I have told you everything. Not that I have doubted you; but, as you have been told so much, I have thought it well that you should have the whole story from myself. What effect it may have upon the school I do not know. The only boy of whose secession I have yet heard is young Momson. But probably there will be others. Four new boys were to have come, but I have already heard from the father of one that he has changed his mind. I think I can trace an acquaintance between him and Mother Shipton. If the body of the school should leave me I will let you know at once as you might not like to leave your boy under such circumstances.
-> “You may be sure of this, that here she remains until her husband returns. I am not going to be turned from my purpose at this time of day by anything that Mother Shipton may say or do.—Yours always,
+> “You may be sure of this, that here the lady remains until her husband returns. I am not going to be turned from my purpose at this time of day by anything that Mother Shipton may say or do.—Yours always,
 > “Jeffrey Wortle.”
 
 ===Chinese===
-> “那么在这期间，叫她怎么办？‘叫她去住客栈，’主教说。到布劳顿去住客栈！您知道她在那里会找着什么样的客栈——夹在一班唱圣诗的菜贩子中间，一辈子天天有人对着她数说她的不幸！我不肯叫她受那份流离觅居的苦楚。我劝他动身的时候，就对他言明：他不在的日子，他们眼下占着的屋子照旧归她住。安排这一层的时候，我自然得设法在我们自家的一摊子里，把近来落在她名下的活计接过来。我提起这一节，为的是说明：学校的事，她如今半点也沾不上了。无疑，孩子们同她还在一个屋顶底下。您孩子的品行会变坏么？照样子，古斯塔夫斯·蒙森（Gustavus Momson）的是要变坏的。那位父亲您是认得的，不是吗？我倒想知道，天底下有什么东西能影响得了他的品行？
+> “那么在这期间，叫她怎么办？‘叫她去住客栈，’主教说。到布劳顿去住客栈！您知道她在那里会找着什么样的客栈——夹在一班唱圣诗的菜贩子中间，一辈子天天有人对着她数说她的不幸！我不肯叫她受那份流离觅居的苦楚。我劝他动身的时候，就对他言明：他不在的日子，他们眼下占着的屋子照旧归她住。安排这一层的时候，我自然得设法在我们自家的一摊子里，把近来落在她名下的活计接过来。我提起这一节，为的是说明：学校的事，她如今半点也沾不上了。无疑，孩子们同她还在一个屋顶底下。您孩子的品行会变坏么？照样子，奥古斯塔斯·蒙森（原文作 Gustavus Momson）的是要变坏的。那位父亲您是认得的，不是吗？我倒想知道，天底下有什么东西能影响得了他的品行？
 > “如今我把一切都对您说了。倒不是我信不过您；而是既然外头传给您的已经这样多，我想这件事的原原本本，还是由我亲口告诉您为好。这事于学校会有什么影响，我不知道。至今我听说要走的学生，只有小蒙森一个。不过多半还会有人跟着走。原定要来的四个新生，其中一个的父亲我已经听说改了主意。我想我查得出他同希普顿老妈妈之间有那么一层交情。倘或学生的大队人马都弃我而去，我一定立刻告诉您，因为那样一个局面，您或许不愿再把令郎留在这里。
-> “这一层您尽管放心：她丈夫回来之前，她就在这里待下去。事到如今，无论希普顿老妈妈说什么、做什么，都休想叫我改了我的主意。——永远是您的，
+> “这一层您尽管放心：她丈夫回来之前，那位太太就在这里待下去。事到如今，无论希普顿老妈妈说什么、做什么，都休想叫我改了我的主意。——永远是您的，
 > “杰弗里·沃特尔。”
 
 # Part V / 第五部
@@ -2942,7 +2942,7 @@ There was a great deal in this that made the Doctor very angry—so angry that h
 “So was all this improbable—just as improbable. Nothing could be more improbable. Do we not all feel overcome with pity for the poor woman because she encountered trouble that was so improbable? How much more improbable was it that I should come across a clergyman who had encountered such improbabilities.” In answer to this Mrs. Wortle could only shake her head, not at all understanding the purport of her husband’s argument.
 
 ===Chinese===
-指望这桩事情不上郡里的报纸，甚至不进京城的报章，原是万万不能的。这个故事里离奇的成分太多，是一篇太好讲的新闻，容不得这样的奢望。那男人的既往与那女人的既往，她丈夫的失踪与其死讯传出之后的重新露面，这对夫妇之离开圣路易斯（St. Louis）与勒弗罗伊（Lefroy）之来到鲍威克（Bowick），合在一起，构成了一个最引人入胜的题目。然而要讲这故事，便免不得要牵连到沃特尔博士（Dr. Wortle）的学校，牵连到沃特尔博士身为本教区牧师的地位——还免不得牵连到一桩事实：在仇家看来，全部事实之中数它最是致命——皮科克先生（Mr. Peacocke）曾一度获准在本堂教堂里登坛讲道。*《布劳顿公报》*（Broughton Gazette）——一份被认为完全献身于教区利益的报纸——在这个题目上着实雄辩了一番。“我们并不想，”*《布劳顿公报》*写道，“就沃特尔博士学校的经营管理说长道短。那一切，我们留给他与送儿子去该校受教育的家长们自己去料理。我们十分清楚，沃特尔博士本人是位学者，他的学校办得成功也是名实相副。诚然，在这样一种机构里，不该雇用行止公开失德之人——不过这一点，如前所述，我们无意深究。家长们若自觉受了委屈，尽可领回儿子，以绝其害。但是，试想一区在职牧师手中的权柄是何等之大——他的布道坛仿佛握有一纸永久产权（freehold），他爱推举谁，便可让谁向他的教民宣讲福音，甚至在某种程度上与他的主教相抵牾——那么我们认为，提请世人注意这样一桩案子，不过是恪尽本分罢了。”接着，整桩故事又被冗长地复述了一遍，好让*《布劳顿公报》*的那位“我们”得以欣然趁此良机，把社论写得比平日不仅长得多，而且有趣得多。“我们必须说，”执笔者在叙述收束时接着写道，“此人当初是不该获准登上鲍威克的布道坛的。诚然他是英国国教的一位牧师，沃特尔博士请他相助，也在他的权限之内；然而教区牧师对他所雇用的人负有责任，如今这份责任便落在沃特尔博士的头上。”
+指望这桩事情不上郡里的报纸，甚至不进京城的报章，原是万万不能的。这个故事里离奇的成分太多，是一篇太好讲的新闻，容不得这样的奢望。那男人的既往与那女人的既往，她丈夫的失踪与其死讯传出之后的重新露面，这对夫妇之离开圣路易斯（St. Louis）与勒弗罗伊（Lefroy）之来到鲍威克（Bowick），合在一起，构成了一个最引人入胜的题目。然而要讲这故事，便免不得要牵连到沃特尔博士（Dr. Wortle）的学校，牵连到沃特尔博士身为本教区牧师的地位——还免不得牵连到一桩事实：在仇家看来，全部事实之中数它最是致命——皮科克先生（Mr. Peacocke）曾一度获准在本堂教堂里登坛讲道。《布劳顿公报》（Broughton Gazette）——一份被认为完全献身于教区利益的报纸——在这个题目上着实雄辩了一番。“我们并不想，”《布劳顿公报》写道，“就沃特尔博士学校的经营管理说长道短。那一切，我们留给他与送儿子去该校受教育的家长们自己去料理。我们十分清楚，沃特尔博士本人是位学者，他的学校办得成功也是名实相副。诚然，在这样一种机构里，不该雇用行止公开失德之人——不过这一点，如前所述，我们无意深究。家长们若自觉受了委屈，尽可领回儿子，以绝其害。但是，试想一区在职牧师手中的权柄是何等之大——他的布道坛仿佛握有一纸永久产权（freehold），他爱推举谁，便可让谁向他的教民宣讲福音，甚至在某种程度上与他的主教相抵牾——那么我们认为，提请世人注意这样一桩案子，不过是恪尽本分罢了。”接着，整桩故事又被冗长地复述了一遍，好让《布劳顿公报》的那位“我们”得以欣然趁此良机，把社论写得比平日不仅长得多，而且有趣得多。“我们必须说，”执笔者在叙述收束时接着写道，“此人当初是不该获准登上鲍威克的布道坛的。诚然他是英国国教的一位牧师，沃特尔博士请他相助，也在他的权限之内；然而教区牧师对他所雇用的人负有责任，如今这份责任便落在沃特尔博士的头上。”
 
 这番话里有的是叫博士怒火中烧的东西——怒得他简直不知如何按捺自己。文章的论法，倒好像他是先知道了那段历史，才把这位牧师雇进教堂里来似的。“谁知道呢，”他对沃特尔太太（Mrs. Wortle）说，“往后哪个来投奔我的副牧师，保不齐就有三个太太，个个都还活着。”
 
@@ -3140,7 +3140,7 @@ When he was shown up into the sitting-room he found Mrs. Peacocke with a newspap
 “But they have been writing about you.”
 
 ===Chinese===
-他被人引上楼，进了起居室，只见皮科克太太（Mrs. Peacocke）手里拿着一份报纸。他一眼就认出那是*《布劳顿公报》*，也一眼就看出他方才同帕迪科姆先生议论的那篇文章——篇幅之长、架势之大，赫然在目。“沃特尔博士，”她开口道，“您若不反对，我就要离开这儿了。”
+他被人引上楼，进了起居室，只见皮科克太太（Mrs. Peacocke）手里拿着一份报纸。他一眼就认出那是《布劳顿公报》，也一眼就看出他方才同帕迪科姆先生议论的那篇文章——篇幅之长、架势之大，赫然在目。“沃特尔博士，”她开口道，“您若不反对，我就要离开这儿了。”
 
 “可我偏要反对。您为什么要走？”
 
@@ -3188,7 +3188,7 @@ When he was shown up into the sitting-room he found Mrs. Peacocke with a newspap
 
 “那么您该待在哪儿呢？”他说，一心只想把玩笑接着开下去。
 
-“可不是！哪里都没有。只是随便哪儿，总得是我祸害无辜最浅的地方——祸害不到那些人：他们原走在人生的常路上，是风暴把他们刮出了常轨。这个地方，于我是格外不相宜的。”
+“可不是！哪里都没有。只是随便哪儿，总得是我祸害无辜最浅的地方——祸害不到那些未曾被风暴刮出人生常轨的人。这个地方，于我是格外不相宜的。”
 
 “您能找到一个地方，人家比这里更欢迎您？”
 
@@ -3260,7 +3260,7 @@ Then, just at the end of the holidays, some good-natured friend sent to him a co
 
 这一击着实沉重。此外还有两个学生也被召了回去，共计五名；他们早早离校，全由那条毒舌招来——舌头的主人，便是那个可哀的老巫婆希普顿老妈妈（Mother Shipton）。本来另有四名新生要来，顶替另外四个学生——那四个按人生常轨，正要去别处继续深造。这一类空额，素来老早便被雄心勃勃的家长们预订一空；这四个名额也早已订下，可如今一齐空了出来。假期过后学校再开学时，将有九张空床；而博士心里雪亮：九张床空着不补，用不了多久，便会引得别的床也一张张空出来。成功生出成功，衰败催生衰败。慢慢地衰败下去，他知道自己熬不住。他势必得关掉学校——撇下这份营生——完完全全退出活跃的人生。他自觉倘若当真落到这一步，那就只能转脸朝着墙壁，等死了。莫非——莫非真会落到那一步：在他同斯坦蒂卢普太太（Mrs. Stantiloup）骤然兴起的这场角斗里，叫斯坦蒂卢普太太把他彻底降服？
 
-然而他绝不撇下皮科克太太。实说得，以他眼下的处境，他也根本撇不下。他不但答应过她本人，还答应过她那出门在外的丈夫：在他归来之前，学校里永远有她一个安身之家。失信退缩便是懦怯，而懦怯同他的天性全然无缘分毫。他没法叫自己退出这场争斗，哪怕退出去便可以躲开那眼看迫在眉睫的、实实在在的最后屠戮。他满心想的只是向敌人发起新的进击，从不琢磨怎么躲避人家对他的进袭。好比一条狗，教另一条狗死死咬住了耳朵，它全不想自己的伤口，一门心思只盘算怎么咬住仇敌的嘴唇——博士之于斯坦蒂卢普太太，正是如此。克利福德家两个孩子被领走的时候，他倒也能自寻几分快意：想起斯坦蒂卢普先生的肉铺账，至今还付不出呢。
+然而他绝不撇下皮科克太太。说实在的，以他眼下的处境，他也根本撇不下。他不但答应过她本人，还答应过她那出门在外的丈夫：在他归来之前，学校里永远有她一个安身之家。失信退缩便是懦怯，而懦怯同他的天性全然无缘。他没法叫自己退出这场争斗，哪怕退出去便可以躲开那眼看迫在眉睫的、实实在在的最后屠戮。他满心想的只是向敌人发起新的进击，从不琢磨怎么躲避人家对他的进袭。好比一条狗，教另一条狗死死咬住了耳朵，它全不想自己的伤口，一门心思只盘算怎么咬住仇敌的嘴唇——博士之于斯坦蒂卢普太太，正是如此。克利福德家两个孩子被领走的时候，他倒也能自寻几分快意：想起斯坦蒂卢普先生的肉铺账，至今还付不出呢。
 
 就在假期将尽的当口，某位好心肠的朋友给他寄来一份《人人的事》。世人对自己负有的本分之中，没有哪一条比下面这条更明白无疑：凡事先未曾言明来意便寄到你手上的报纸，理应不翻检、甚至不拆封，径直扔进废纸篓。寄报的人，要么自己写了什么东西，存心硬要你读；要么便是成心拿几句不怀好意的批评来戳伤你。《人人的事》这份报纸，按常理论本是流不进鲍威克牧师宅来的；博士虽然无疑知道有这个名目，却连它的栏目都未曾瞧过一眼。这家刊物的宗旨，一如它的报名所宣示，是拿读者邻人们的私事来给众人取乐。它放手大干这营生，还自有辩白：琼斯（Jones）乐意让人谈论，正如史密斯（Smith）乐意听人谈论琼斯——凡说得出的，他都爱听。两边各得其所，还有什么可非议的？这份报纸大体心肠不坏，多半倒常常称了琼斯们的心意，同时给世上没精打采而人数众多的史密斯们平添不少消遣。你若读不懂琼斯在议会里的那篇演说，至少总还有这份心思去留心一桩事实：他在自家书房里一字一字斟酌那篇演说的时候，手指上没有一回不戴着戒指，钮孔里没有一回不插着鲜花。再知道诗人沃克（Walker）每天下午一点半准时吃一片羊排、喝两杯雪利酒，想必也是一桩快事。凡是爱好这类刺激的人，《人人的事》都一一伺候到了。然而，照这样打理人人的私事，任凭撰文人心肠再好，任凭“谁也不该受伤害”这条原则根基再牢，危险终究免不了。什么事伤人、什么事不伤人，并非处处都容易看清。况且有时还会来一阵诱惑——倒不是存心歹毒，而是想写得格外逗乐。危险势不可免，执笔的人也就难免一时失于轻率。人身琐闻写多了，便会滑成诽谤，哪怕执笔者全然出于无心。说不定那位可怜的诗人这辈子饭前从没沾过一滴雪利酒；说不定一小杯烤面包水，就着正餐咽下，便尽够他解乏提神；可要把“正午灌下两杯烈酒”安在他头上，听来便近乎指控他烂醉如泥了。可执笔的人呢，兴许早已惯把中午两杯酒看作不过一点寻常的滋养。这一位，若能让人体察出他见了漂亮女人个个都要钟情，便觉脸上大大有光；——换一位呢，就要认定这般暗示是泼在他身上的无耻污蔑。
 
@@ -3282,7 +3282,7 @@ In answer to this there came no written reply, but a copy of the *Everybody’s 
 
 于是，主教与博士之间来了一场锋棱相逼、步步进逼的通信战，前后拖了四五天。博士对主教信中其余的话一概不接，单要问明：主教所影射的“首都报纸”究竟是哪一家；因为，倘若当真有这么一家报纸，散布了有关他博士本人、牵涉那位夫人的诽谤之词，那么对该报提起诽谤之诉，便是他博士的本分。主教的回音是一纸短笺，比前信短得多，也远不那么多情，只说他不愿指名任何一家首都报纸。这样的答复，博士自然咽不下去。他如今下笔庄重之至——多情虽谈不上。“大人曾提及‘教区流言’一语，”博士写道，“这话包着一份至为严重的指控。我并非要说这指控出自主教本人；但伦敦各家报纸至少必有一家作过此种指控，否则主教落笔写这些话便属无凭。有鉴于此，他沃特尔博士自认为有权要求主教见告：所涉报纸是哪一家，那篇文章刊于何日。”
 
-对这一问，书面答复没有来，来的是一份《人人的事》——博士早已见识过的那一期。毫无疑问，他从一开始便知道，主教所指的正是那段拿 *τυπτω* 和 *amo* 打趣的文字。但他如今既要郑重其事地有所举动，便决意要主教亲手游交确凿的凭证。那份毒害人心的报纸虽非主教亲手经手寄发，可一旦被传到案，他无法否认它是由官邸奉他的命令寄出的。报纸收到，博士当即回信如下；——
+对这一问，书面答复没有来，来的是一份《人人的事》——博士早已见识过的那一期。毫无疑问，他从一开始便知道，主教所指的正是那段拿 *τυπτω* 和 *amo* 打趣的文字。但他如今既要郑重其事地有所举动，便决意要主教亲手交出确凿的凭证。那份毒害人心的报纸虽非主教亲手经手寄发，可一旦被传到案，他无法否认它是由官邸奉他的命令寄出的。报纸收到，博士当即回信如下；——
 
 > “**至可敬而亲爱的主教大人**——凡大人见赐的言语，在我无不事关重大；依我看，凡出于主教之口而达于其教士的言语，也都应作如是观；而这些言语若含申饬之意——无论申饬得当与否——便尤其事关重大。大人惠寄的那份报纸上，载有对我卑鄙粗俗的攻讦；这等文字本不值我郑重理会，只因大人亲手把它抬举得值了——竟以它为立据，给我写下了大人本月十二日那样的来信。如今经大人垂注，这桩公案已被抬举得如此郑重庄严，我自觉除以公开的诉讼为自己辩护而外，别无他途。
 > “我若确曾给教区授以正当的流言口实，我便辞去圣俸，也辞去学校。但在辞职之先，我要尽力证明：这两样我一样也不曾做。而要做到这一点，唯有诉诸法庭，把我与皮科克先生和太太交往的种种实情和盘公开。就我自己而言，此举虽属必要，却将痛苦万分。就他们夫妇而言，我倾向于认为：真相愈是大白，世人对他们处境的同情便愈普遍、愈宽厚。
@@ -3306,7 +3306,7 @@ But the Doctor was obdurate. “I seek no redress,” he said, “against my bis
 
 可博士寸步不让。“我讨公道，”他说，“不是冲我的主教来的。我讨公道，冲的是一家诽谤了我的报纸。大人，您的好评——您的好评或是恶评——才是我鼻中的气息。我不得不把您援引进来，为的是要表明：这份报纸，若非如此我本会不屑一顾，如今却竟有足够的分量，左右您的那份评断。”
 
-## III “*Amo* in the Cool of the Evening” / III 晚凉时分*Amo*
+## III “*Amo* in the Cool of the Evening” / III “晚凉时分 *Amo*”
 
 ===Original===
 The Doctor went up to London, and was told by his lawyers that an action for damages probably would lie. “*Amo* in the cool of the evening,” certainly meant making love. There could be no doubt that allusion was made to Mrs. Peacocke. To accuse a clergyman of a parish, and a schoolmaster, of making love to a lady so circumstanced as Mrs. Peacocke, no doubt was libellous. Presuming that the libel could not be justified, he would probably succeed. “Justified!” said the Doctor, almost shrieking, to his lawyers; “I never said a word to the lady in my life except in pure kindness and charity. Every word might have been heard by all the world.” Nevertheless, had all the world been present, he would not have held her hand so tenderly or so long as he had done on a certain occasion which has been mentioned.
@@ -3332,7 +3332,7 @@ After this the Doctor returned home, just in time to open his school with his di
 ===Chinese===
 “申斥嘛，又伤不了筋骨。”律师说，“可你能拿出证明，说明它果真会叫学生们不敢来上你的学校吗？”
 “这很可能逼得我放弃圣俸。要我继续待在那儿、听凭主教指摘，我是断然不干的。说实话，我并不想要什么赔偿金，钱我是不会收的。我只是要在世人面前还自己一个清白。”随后商定，必要的交涉由律师向报馆东家们提出，好把这桩官司循正规安排妥当。
-此番过后，博士回到家里，恰好赶上要开学，只是班底已经缩减。临了又有一名学生告退，如今学生只剩二十名。十五年来，学校还不曾跌到这般田地。自斯坦蒂卢普太太头一回兴师问罪以来，学生人数从不曾少于二十八名。这叫他心都碎了。走进自己那所学校，他几乎都觉得脸上无光。吩咐管家娘子给各商家送去削减后的订单，他臊得无地自容；就重新分班的事给助教下指示，他又臊得无地自容。他巴不得世上根本没有这所学校；若不是咽不下认输这口气，他此刻本也甘心一概撒手，把玛丽的嫁资从£20,000缩到£10,000了事。孩子们自己也几乎都夹起了尾巴，仿佛连他们都替自己的学校害臊。倘若——这大有可能——圣诞节再来上六个人告退，那这摊子便只得撇下了。可那所可憎的空屋子，一辈子时时刻刻戳在他眼前，他又怎么做得了这个教区的牧师？
+此番过后，博士回到家里，恰好赶上要开学，只是班底已经缩减。临了又有一名学生告退，如今学生只剩二十名。十五年来，学校还不曾跌到这般田地。自斯坦蒂卢普太太头一回兴师问罪以来，学生人数从不曾少于二十八名。这叫他心都碎了。走进自己那所学校，他几乎都觉得脸上无光。吩咐管家娘子给各商家送去削减后的订单，他臊得无地自容；就重新分班的事给助教下指示，他又臊得无地自容。他巴不得世上根本没有这所学校；若不是咽不下认输这口气，他此刻本也甘心一概撒手，把玛丽的嫁资从两万镑缩到一万镑了事。孩子们自己也几乎都夹起了尾巴，仿佛连他们都替自己的学校害臊。倘若——这大有可能——圣诞节再来上六个人告退，那这摊子便只得撇下了。可那所可憎的空屋子，一辈子时时刻刻戳在他眼前，他又怎么做得了这个教区的牧师？
 “你该不是真要去打官司吧。”太太对他说。
 “我必须去，亲爱的。除此之外，我没有别的法子捍卫自己的名誉。”
 
@@ -3391,7 +3391,7 @@ And then what would his life be afterwards? His parish and his school had not be
 But did he really want to crush the Bishop? Had this man been so bitter an enemy to him that, having him on the hip, he wanted to strike him down altogether? In describing the man’s character to his wife, as he had done in the fury of his indignation, he had acquitted the man of malice. He was sure now, in his calmer moments, that the man had not intended to do him harm. If it were left in the Bishop’s bosom, his parish, his school, and his character would all be made safe to him. He was sure of that. There was none of the spirit of Mrs. Stantiloup in the feeling that had prevailed at the palace. The Bishop, who had never yet been able to be masterful over him, had desired in a mild way to become masterful. He had liked the opportunity of writing that affectionate letter. That reference to the “metropolitan press” had slipt from him unawares; and then, when badgered for his authority, when driven to give an instance from the London newspapers, he had sent the objectionable periodical. He had, in point of fact, made a mistake;﻿—a stupid, foolish mistake, into which a really well-bred man would hardly have fallen. “Ought I to take advantage of it?” said the Doctor to himself when he had wandered for an hour or more alone through the wood. He certainly did not wish to be crushed himself. Ought he to be anxious to crush the Bishop because of this error?
 
 ===Chinese===
-写下那一段文字的这位先生，断然不曾想到他的字句竟有这般效力。在他看来，这个小笑话拿来填一段新闻已尽够格，随手发了出去，过后再没往心里去。博士是何等人，那位太太是何等人，他脑子里连个影子也没有。是别人在什么地方说起：一位牧师把一位太太名义上的丈夫打发走，去替她另寻一位丈夫，自己却同那位太太两人厮守在一处。这笑话本算不得怎么高明，可也尽够了。它一经传扬出去，如今竟搅得布劳顿主教官邸阖府愁云惨雾，还险些把我们这位可敬的博士逼疯！“晚凉时分*Amo*！”这句话粘在他身上，如同涅索斯的毒衫（the shirt of Nessus），一寸寸撕裂着他的魂灵。这样的话，竟由他的主教带着庄重严肃的口吻寄到他手上！至于他自己接连独自去探望皮科克太太确有欠审慎——这一层，他可压根儿没想到过。
+写下那一段文字的这位先生，断然不曾想到他的字句竟有这般效力。在他看来，这个小笑话拿来填一段新闻已尽够格，随手发了出去，过后再没往心里去。博士是何等人，那位太太是何等人，他脑子里连个影子也没有。是别人在什么地方说起：一位牧师把一位太太名义上的丈夫打发走，去寻找她的另一位丈夫，自己却同那位太太两人厮守在一处。这笑话本算不得怎么高明，可也尽够了。它一经传扬出去，如今竟搅得布劳顿主教官邸阖府愁云惨雾，还险些把我们这位可敬的博士逼疯！“晚凉时分*Amo*！”这句话粘在他身上，如同涅索斯的毒衫（the shirt of Nessus），一寸寸撕裂着他的魂灵。这样的话，竟由他的主教带着庄重严肃的口吻寄到他手上！至于他自己接连独自去探望皮科克太太确有欠审慎——这一层，他可压根儿没想到过。
 天色已晚，他信步游荡，穿过一片树林的青葱马道往上走；林子的边沿，一路下临着牧师俸地的田畴。同太太说话的当儿，他满腔义愤，如火如沸。可一旦独个儿了，他便竭力——是有意竭力——要把这股怒气按下一阵。这件事于他干系至重，他心里明白，自己须得压住火气，把它的方方面面都察看一遍。他方才说过要放弃学校、放弃教区，而且当真有那么一阵子，几乎说服了自己：除非能让主教公开收回那道他觉得是冲他而发的申斥，否则便非如此不可。
 往后，他的日子又怎么过？教区和学校于他，从来不只是进项的来源。那份职守他也珍爱，而且大体上一直是尽心竭力地履行着。难道因为主教不公不明，这一切便都抛却，叫他往后的整个人生成了一片空白？他看得明白：这场争斗若一路打下去，多半果真会落到这一步。他的性子他最有数：越斗火气越旺，而一旦杀到阵中，于他便只剩两条路——要么全胜，要么全灭。他一旦当真把主教弄上法庭做证人，那就不是主教垮，就是他自己垮。必须叫主教说出，他为什么把那种下流浑话寄给自己教区里的一名牧师。必须问他，那浑话他自己信还是不信。必须叫他承认，其中暗含的影射没有一星半点的凭据；既招认至此，还须问他，为什么把那样一封信寄到鲍威克牧师宅来。那封信既属秽语又属虚妄，既属中伤又属卑俗，既怀恶毒又见下作，把它寄出去，算不算一位主教所能认可的主教与牧师之间的通讯之道？这一类问题必须当面问他；博士独自走着，把这些问话在心里一一摆布停当，给它们配上他能寻到的最重的字眼，几乎已叫自己相信：主教一答话，就得垮台。主教犯了一个大错。博士叫自己这样相信。他是受了恶劣谋士的摆布，掉进了坑里。他走错了路，迷失了自己。一经盘诘——博士在心里给自己导演着这场盘诘——主教便不得不一一承认；——到那时，他就垮了。
 可他当真想把主教压垮吗？这个人于他，竟算得如此狠毒的仇敌，以致一旦扭住他的要害，便要将他彻底打翻在地？方才他在义愤如焚之际向太太描摹此人的品性时，本已认定此人并无恶毒之心。此刻心气平复了些，他确信这个人本意并不想害他。倘若此事就闷在主教自己心里，他的教区、他的学校、他的名誉，便都能保全无虞。这一点他有把握。官邸之中占上风的那份情绪，并无半点斯坦蒂卢普太太的味道。这位至今奈何他不得的主教，是想用一种温和的方式逞一逞威风。得着机会写那封情词恳挚的信，他心里是受用的。那句“京师报界”是脱口滑出来的；及至被人追着要凭据、逼他从伦敦的报纸里举出个实例来，他便把那份招人非议的刊物寄了出去。说到底，他是出了一次错；——一次愚蠢、糊涂的错，一个真正有教养的人几乎不至于犯的错。“我该不该拿这个错处做文章？”博士独自在林中游荡了一个多钟头之后，这样问自己。他自己当然不愿被压垮。难道就该因为这一个错处，便一心想把主教压垮吗？
@@ -3444,11 +3444,11 @@ A Saturday was fixed on which he should again go up to London to see the lawyer.
 “你若愿意，他们可以把你的名字登进去，”律师说，“或者随你高兴怎么改都行——只要不必叫他们把泥巴吞得太多就好。”
 “用不着他们改。”博士说，坐着沉吟了一阵。“他们吞泥巴，于我毫无益处。他们算不得什么。要紧的是主教。”说罢，仿佛连自己做了什么都没有留意，他把那张纸撕了，把碎片扔在地板上。“他们算不得什么。”
 “您不打算接受他们的道歉了？”律师问。
-“哦，接受；——不如说，已无此必要。你可以告诉他们，我改了主意，不再要求什么道歉。至于那份报纸，随它自生自灭最好。倘若不是主教把它寄给我，我压根不会为它费神。说真的，主教寄来之前我就见过它，当时没怎么放在心上，甚至压根没放在心上。兽类各从其类。黄蜂螫人，鸡貂放臭，狮子撕裂猎物。那样一份报纸，自然是各随其性。只是谁想得到，一位主教竟也如此。”
+“哦，接受；——不如说，已无此必要。你可以告诉他们，我改了主意，不再要求什么道歉。至于那份报纸，随它自生自灭最好。倘若不是主教把它寄给我，我压根不会为它费神。说真的，主教寄来之前我就见过它，当时没怎么放在心上，甚至压根没放在心上。兽类各从其类。黄蜂螫人，鸡貂放臭，狮子撕裂猎物。那样一份报纸，自然是各随其性。人们原以为，一位主教也会照着自己的本分行事。”
 “那我可以告诉他们，诉讼撤回了。”
 “正是，正是。还请转告他们，他们若肯不登这道歉启事，便算成全了我。至于你的账单，我情愿自己付。我不会跟他们动怒。真正伤了我的，不是他们。”回家路上，他心中并不全然痛快——主教就要这么从他手底下滑脱了；可他把自己拿定的主意告诉了太太，倒叫太太满心欢喜。
 
-## IV “It Is Impossible” / IV 这不可能
+## IV “It Is Impossible” / IV “这不可能”
 
 ===Original===
 The absence of Dr. and Mrs. Wortle was peculiarly unfortunate on that afternoon, as a visitor rode over from a distance to make a call—a visitor whom they both would have been very glad to welcome, but of whose coming Mrs. Wortle was not so delighted to hear when she was told by Mary that he had spent two or three hours at the Rectory. Mrs. Wortle began to think whether the visitor could have known of her intended absence and the Doctor’s. That Mary had not known that the visitor was coming she was quite certain. Indeed she did not really suspect the visitor, who was one too ingenuous in his nature to preconcert so subtle and so wicked a scheme. The visitor, of course, had been Lord Carstairs.
@@ -3708,7 +3708,7 @@ That night Mrs. Wortle felt herself constrained to tell the whole story to her h
 
 “我的心肝，”母亲搂住她说，“就算亲眼看了、亲耳听了，我也不会比此刻更信你了。”
 
-当天夜里，沃特尔太太觉得这件事非原原本本告诉丈夫不可。要她把什么事瞒着丈夫，实在是断断办不到的。玛丽小时候扯破了连衣裙，或是割破了手指，总要讲给博士听。哪个园丁偷闲躲懒了，哪个侍女同马夫打情骂俏了，那更是一定要讲给博士听的。做妻子的，倘若不许她同丈夫无话不谈，还能从丈夫身上得着什么安慰？当初头一回提议让卡斯泰尔斯勋爵进家里来做私人学生的时候，她就向博士道过自己的担心——为了玛丽。博士把她的担心奚落了一番，于是便有了今天这个结果。这件事她自然必须告诉博士。“哎呀，天哪，”她说，“你猜咱们上伦敦去的这几日，家里出了什么事？”
+当天夜里，沃特尔太太觉得这件事非原原本本告诉丈夫不可。要她把什么事瞒着丈夫，实在是断断办不到的。玛丽小时候扯破了连衣裙，或是割破了手指，总要讲给博士听。哪个园丁偷闲躲懒了，哪个侍女同马夫打情骂俏了，那更是一定要讲给博士听的。做妻子的，倘若不许她同丈夫无话不谈，还能从丈夫身上得着什么安慰？当初头一回提议让卡斯泰尔斯勋爵进家里来做私人学生的时候，她就向博士道过自己的担心——为了玛丽。博士把她的担心奚落了一番，于是便有了今天这个结果。这件事她自然必须告诉博士。“哎呀，天哪，”她说，“你猜咱们上伦敦去的工夫，家里出了什么事？”
 
 ===Original===
 “Carstairs was here.”
@@ -4272,7 +4272,7 @@ He was thus assured that at any rate the journey to San Francisco had not been a
 
 到了这会儿，皮科克先生已经明白，那个他为之生死悬心的人确乎是死了。这几个人众口一词的证言，事先并无串通，在他心里已算是凭证。可是没有一样证据，是他能带回英格兰、拿到法庭上充当实证的，甚至在主教与沃特尔博士面前也使不上。第二天一早，趁罗伯特·勒弗罗伊还没起身，他拽住了那个言之凿凿的人——那可怜的倒霉鬼断气的那个火车站，离旧金山还有两天的路程。倘若那人当真死在那里、葬在那里，旧金山城里便不会有人知道他的丝毫踪迹。旧金山之行就整个儿白跑了，他的处境照旧还是一筹莫展。
 
-“这个我可不敢把话说死，”那人被盘问时说。“我只是把你告诉我的话再告诉你。我打那儿过的时候，听有人说，费迪·勒弗罗伊是死在车厢里，被人抬到站台上来的。如今你知道的跟我一样多了。”
+“这个我可不敢把话说死，”那人被盘问时说。“我只是把人家告诉我的话再告诉你。我打那儿过的时候，听有人说，费迪·勒弗罗伊是死在车厢里，被人抬到站台上来的。如今你知道的跟我一样多了。”
 
 他由此确信，至少这趟旧金山之行总还不全是凭空虚构。那人的确如先前所说“西去”了，在圣路易斯再无从打听出更多的东西。他还得继续赶路，到了奥格登枢纽，能查访多少便查访多少。
 
@@ -4670,7 +4670,7 @@ Of course she told it all to the Doctor﻿—not indeed explaining the working o
 “What is the good of wishing? They came, and according to my way of thinking I did my duty by them. Much as I am grieved by this, I protest that I would do the same again were it again to be done. Do you think that I would be deterred from what I thought to be right by the machinations of a she-dragon such as that?”
 
 ===Chinese===
-“是有一桩；可那不是我平生精力所专注的那一桩。像这样一个教区的教务，一个人尽做得来；我一向是配有副牧师的。况且，谁要说男人最上心的不是他挣钱的那一摊，那是胡话。每年£2,000——如今要我撒手的就是这样一份进项；挣它的时候，我何尝当它是苦事，倒从来是乐事！这就像眼看着自己的一生走到了尽头。”
+“是有一桩；可那不是我平生精力所专注的那一桩。像这样一个教区的教务，一个人尽做得来；我一向是配有副牧师的。况且，谁要说男人最上心的不是他挣钱的那一摊，那是胡话。每年两千多镑——如今要我撒手的就是这样一份进项；挣它的时候，我何尝当它是苦事，倒从来是乐事！这就像眼看着自己的一生走到了尽头。”
 
 “唉，杰弗里！”
 
@@ -4761,12 +4761,12 @@ It was at this time that the Doctor received a letter which greatly affected his
 > “Bracy.”
 
 ===Chinese===
-“**我亲爱的沃特尔博士**。——卡斯泰尔斯昨天动身去牛津了；动身之前，他透露出来的一件事，把他母亲和我着实吓了一跳。他告诉我们，他没头没脑地热恋上了你的女儿。这话其实三天前就已同我们说了，只是我叫他容我花上一两天工夫想一想，再给你写信。他向我袒露的时候，急不可待，恨不得立刻奔鲍威克去，见你和你太太，自然还有那位小姐；——这层意思，被我行使了多少有些专断的父权给拦下了。随后他向我招认，他先前已经去过鲍威克，正赶上他的心上人在家——你和你太太那时碰巧都不在。看来他是向小姐吐露了衷情的，而小姐行事明智得体，转身跑开了，把他像根木桩似的撂在露台上。事情的经过据他自述如此，其中字字属实，我半点也不怀疑。但无论如何，从他自己的话里，有一层看得清清楚楚：小姐不曾给他半点鼓励。
-“事情既已如此，倘若不是卡斯泰尔斯缠住我不放，直到我答应写信，我想我原本会觉得根本没有必要给你去信。他说，只要我肯就这件事给你写信，他愿意不去鲍威克。这话里的意思是：倘若他不是十二分的认真，我原会认为，顶好的办法是让这桩事情像同类事情一样自生自灭，渐渐被人忘却。可他是十二分的认真。一个不到二十岁的小伙子堕入情网，无论这多么愚蠢——或者我顶好说不合常轨——我想总归是可能的。至少在他身上看来确乎如此，而且他已说服了他的母亲：对这样的事实置之不理，未免残忍。
-“我可以马上说定：单就你和你家姑娘而论，他若为自己择定这样一门婚事，我完全满意。爵位这东西值多少，我至少便看重多少；可这他生来就有，用不着靠同另一门格外古老的世家联姻来给它增色。就这一层而论，我心满意足。至于钱财，我不愿意他择偶时把它放在心上。倘或有之，那更好（*tant mieux*）；倘或没有，他自己的一份也已尽够。因此，我给你写这封信，就同你碰巧不是一位教士、而是与我同侪的一位贵族时我所要写的一模一样。
-“不过，我以为长期婚约是非常危险的；你大概也会同意我：这类婚约的害处，多半落在姑娘身上，比落在小伙子身上更重。也许，随着岁月流转、重重难处次第而生，他能够把这件事淡忘，她却不能。他有许多事情要想；她呢，或许只有这一件。她也许已经把这件事看得性命交关，压它不下，也胜它不过；而他呢，纵然毫无过错、也并非薄情，种种事务也早替他把这份心思克服掉了。果真如此，我怕这门婚约倘若缔结，便断断短不了。他若拿不到学位，我会引以为憾。再说，让一个小伙子背着‘自己已经订了亲’这样一副沉重心思进大学，我也不认为明智。
-“我把事情原原本本告诉了你；该怎么办才好，就留给你去明断了。他要我答应下来，一定劝你把他同我谈过的这番话告诉沃特尔小姐。他说，单是这一层要求，他有权利提出；还说，他眼下虽然不去鲍威克，却要给你写信。这位少爷看来颇有几分自己的主见——这一点我倒不能说我引以为憾。至于小姐那边你如何处置——我信里写的这些，你是告诉她，还是不告诉她——我只好一概留给你自己。你若是告诉了她，我当替布雷西夫人给她带个话：夫人非常乐意在这里见到她。不过她顶好拣那位煽风点火的年轻绅士去了牛津的时候前来。您忠实的，
-“布雷西”
+> “**我亲爱的沃特尔博士**。——卡斯泰尔斯昨天动身去牛津了；动身之前，他透露出来的一件事，把他母亲和我着实吓了一跳。他告诉我们，他没头没脑地热恋上了你的女儿。这话其实三天前就已同我们说了，只是我叫他容我花上一两天工夫想一想，再给你写信。他向我袒露的时候，急不可待，恨不得立刻奔鲍威克去，见你和你太太，自然还有那位小姐；——这层意思，被我行使了多少有些专断的父权给拦下了。随后他向我招认，他先前已经去过鲍威克，正赶上他的心上人在家——你和你太太那时碰巧都不在。看来他是向小姐吐露了衷情的，而小姐行事明智得体，转身跑开了，把他像根木桩似的撂在露台上。事情的经过据他自述如此，其中字字属实，我半点也不怀疑。但无论如何，从他自己的话里，有一层看得清清楚楚：小姐不曾给他半点鼓励。
+> “事情既已如此，倘若不是卡斯泰尔斯缠住我不放，直到我答应写信，我想我原本会觉得根本没有必要给你去信。他说，只要我肯就这件事给你写信，他愿意不去鲍威克。这话里的意思是：倘若他不是十二分的认真，我原会认为，顶好的办法是让这桩事情像同类事情一样自生自灭，渐渐被人忘却。可他是十二分的认真。一个不到二十岁的小伙子堕入情网，无论这多么愚蠢——或者我顶好说不合常轨——我想总归是可能的。至少在他身上看来确乎如此，而且他已说服了他的母亲：对这样的事实置之不理，未免残忍。
+> “我可以马上说定：单就你和你家姑娘而论，他若为自己择定这样一门婚事，我完全满意。爵位这东西值多少，我至少便看重多少；可这他生来就有，用不着靠同另一门格外古老的世家联姻来给它增色。就这一层而论，我心满意足。至于钱财，我不愿意他择偶时把它放在心上。倘或有之，那更好（*tant mieux*）；倘或没有，他自己的一份也已尽够。因此，我给你写这封信，就同你碰巧不是一位教士、而是与我同侪的一位贵族时我所要写的一模一样。
+> “不过，我以为长期婚约是非常危险的；你大概也会同意我：这类婚约的害处，多半落在姑娘身上，比落在小伙子身上更重。也许，随着岁月流转、重重难处次第而生，他能够把这件事淡忘，她却不能。他有许多事情要想；她呢，或许只有这一件。她也许已经把这件事看得性命交关，压它不下，也胜它不过；而他呢，纵然毫无过错、也并非薄情，种种事务也早替他把这份心思克服掉了。果真如此，我怕这门婚约倘若缔结，便断断短不了。他若拿不到学位，我会引以为憾。再说，让一个小伙子背着‘自己已经订了亲’这样一副沉重心思进大学，我也不认为明智。
+> “我把事情原原本本告诉了你；该怎么办才好，就留给你去明断了。他要我答应下来，一定劝你把他同我谈过的这番话告诉沃特尔小姐。他说，单是这一层要求，他有权利提出；还说，他眼下虽然不去鲍威克，却要给你写信。这位少爷看来颇有几分自己的主见——这一点我倒不能说我引以为憾。至于小姐那边你如何处置——我信里写的这些，你是告诉她，还是不告诉她——我只好一概留给你自己。你若是告诉了她，我当替布雷西夫人给她带个话：夫人非常乐意在这里见到她。不过她顶好拣那位煽风点火的年轻绅士去了牛津的时候前来。您忠实的，
+> “布雷西”
 
 ===Original===
 This letter certainly did a great deal to invigorate the Doctor, and to console him in his troubles. Even though the debated marriage might prove to be impossible, as it had been declared by the voices of all the Wortles one after another, still there was something in the tone in which it was discussed by the young man’s father which was in itself a relief. There was, at any rate, no contempt in the letter. “I may at once say that, as far as you and your girl are concerned, I shall be very well pleased.” That, at any rate, was satisfactory. And the more he looked at it the less he thought that it need be altogether impossible. If Lord Bracy liked it, and Lady Bracy liked it﻿—and young Carstairs, as to whose liking there seemed to be no reason for any doubt﻿—he did not see why it should be impossible. As to Mary﻿—he could not conceive that she should make objection if all the others were agreed. How could she possibly fail to love the young man if encouraged to do so? Suitors who are good-looking, rich, of high rank, sweet-tempered, and at the same time thoroughly devoted, are not wont to be discarded. All the difficulty lay in the lad’s youth. After all, how many noblemen have done well in the world without taking a degree? Degrees, too, have been taken by married men. And, again, young men have been persistent before now, even to the extent of waiting three years. Long engagements are bad﻿—no doubt. Everybody has always said so. But a long engagement may be better than none at all.
@@ -5768,7 +5768,7 @@ But though he held his tongue on the subject, Mrs. Wortle did not. She found it
 
 事情既已张罗到这一步，博士在这个题目上便几乎绝口不再提起，心思立刻转到皮科克先生夫妇那桩事上去了。在太太眼中——大约举世唯有她一人懂得他那股精神的轻扬，以及随之俱来的、等量齐观的消沉易感——他重又鼓起勇气，着手操办皮科克先生的事务了。皮科克先生一俟重行婚礼，便当复职；且看那时节斯坦蒂卢普太太或主教还敢说出什么话来！他想，做家长的总不至于蠢得像驴，竟会以为同这样一位如此忠贞、如此侠义、如此有丈夫气概的男子往来，会把自家孩子的品行带坏。这一阵子，他不再提弃办学校的半个字，倒仿佛认定那些空出的名额，会依着自然之道自行补满。他吃起饭来又像从前那样香甜，又骂开自由党人了，又操心起他的葡萄和水蜜桃来了——他诸事顺遂的时候，从来就是这副光景。凡此种种，照沃特尔太太看，都是玛丽那片锦绣前程的光辉照到他身上来的。
 
-不过，这个题目上他虽然闭口，沃特尔太太却闭不上。同玛丽单独相对也罢，同博士单独相对也罢，她觉得绝无可能不把这桩事故在嘴上。博士既叮嘱过她，别叫玛丽把这事情想得太多，那么两个人都在跟前的时候，她便只好屏息敛声；可只要同两人中间的哪一个单独在一处，她的话头总离不开它。对博士，她把满腹的忧惧、满腹的疑虑一股脑儿倒出来，把那份心思暴露得再明白不过：倘若有任何事情搅扰了她宝贝女儿那份荣华与福泽——那福泽看着已有一半在手边，却又未必全然到得了手——她是要彻底心碎的。倘若卡斯泰尔斯这孩子竟是个背信弃义的负心勋爵！倘若亚里士多德和苏格拉底竟把爱情从他心里挤了出去！倘若基督堂学院（Christ-Church）那班不成器的年轻勋爵竟开导他，说一位勋爵少爷在取得学位之前就同自己导师的女儿订亲，是天下顶愚蠢的事！倘若哪位出身更高的阔小姐恰好撞进他的路，把玛丽从他心里赶了出去！能做出这等事来的姑娘，天下再寻不出一个更可爱、更好的了；这一层她拿得稳。对后半句断语，博士倒也首肯，还对她说：既然如此，她就该对女儿的动人之处更多几分信心——又用较为严厉的声口叮嘱她，不许她让布雷西那顶冠冕的赫赫威势搅得方寸大乱。这中间，我看是有些虚伪的。博士若也像他太太袒露她自己的心那样，把心袒露出来，多半会发现：他对那顶冠冕的念念不忘，同她一般无二。
+不过，这个题目上他虽然闭口，沃特尔太太却闭不上。同玛丽单独相对也罢，同博士单独相对也罢，她觉得绝无可能不把这桩事挂在嘴上。博士既叮嘱过她，别叫玛丽把这事情想得太多，那么两个人都在跟前的时候，她便只好屏息敛声；可只要同两人中间的哪一个单独在一处，她的话头总离不开它。对博士，她把满腹的忧惧、满腹的疑虑一股脑儿倒出来，把那份心思暴露得再明白不过：倘若有任何事情搅扰了她宝贝女儿那份荣华与福泽——那福泽看着已有一半在手边，却又未必全然到得了手——她是要彻底心碎的。倘若卡斯泰尔斯这孩子竟是个背信弃义的负心勋爵！倘若亚里士多德和苏格拉底竟把爱情从他心里挤了出去！倘若基督堂学院（Christ-Church）那班不成器的年轻勋爵竟开导他，说一位勋爵少爷在取得学位之前就同自己导师的女儿订亲，是天下顶愚蠢的事！倘若哪位出身更高的阔小姐恰好撞进他的路，把玛丽从他心里赶了出去！能做出这等事来的姑娘，天下再寻不出一个更可爱、更好的了；这一层她拿得稳。对后半句断语，博士倒也首肯，还对她说：既然如此，她就该对女儿的动人之处更多几分信心——又用较为严厉的声口叮嘱她，不许她让布雷西那顶冠冕的赫赫威势搅得方寸大乱。这中间，我看是有些虚伪的。博士若也像他太太袒露她自己的心那样，把心袒露出来，多半会发现：他对那顶冠冕的念念不忘，同她一般无二。
 
 ===Original===
 Then Mrs. Wortle would carry the Doctor’s wisdom to her daughter. “Papa says, my dear, that you shouldn’t think of it too much.”
@@ -5784,7 +5784,7 @@ Then Mrs. Wortle would carry the Doctor’s wisdom to her daughter. “Papa say
 “I never did, mamma; but he is what he is, and I must think of him.”
 
 ===Chinese===
-于是，沃特尔太太便把博士的高见传给女儿。“爸爸说，亲爱的，你不该把这事故在心上想得太多。”
+于是，沃特尔太太便把博士的高见传给女儿。“爸爸说，亲爱的，你不该把这事挂在心上想得太多。”
 
 “我正是在想他呀，妈妈。我这会儿是真心爱他，自然要想他的。”
 
@@ -6264,6 +6264,6 @@ As to the school, it certainly suffered nothing by the Doctor’s generosity, an
 ===Chinese===
 她自然是在那儿过的圣诞节，要不然便回鲍威克住上一个星期，再回卡斯泰尔斯去，好把一切都讲给母亲听，也听听假期过后将有六名新学生入学的事。“爸爸没能把邦科姆家的两个都收下，”沃特尔太太得意洋洋地说，“有一个得等到仲夏。乔治·邦科姆爵士原本说定，要么两个都收，要么一个不收，可他到底让了步。我要爸爸在东屋里再加一张床，他连听都不听。”
 
-圣诞节玛丽回了鲍威克，卡斯泰尔斯也来了；宅子里住得满满的，订亲的事人人都知道了。她同他散步，同他骑马，同他跳舞，同他互诉衷肠——仿佛压根没有什么牛津，没有什么学位横在他前头。不用说，这是十分轻率的；可伯爵和伯爵夫人全都心知肚明。这般痴愚会有怎样的结局、将招来怎样的结局、或已经酿成怎样的结局，此处我不打算细说。我怕他们前头还有波折。不过，也未尝没有可能：为了爱情把学位抛却，卡斯泰尔斯勋爵娶了他的新娘——至少，一到他成年便举行婚礼。
+圣诞节玛丽回了卡斯泰尔斯，卡斯泰尔斯勋爵也来了；宅子里住得满满的，订亲的事人人都知道了。她同他散步，同他骑马，同他跳舞，同他互诉衷肠——仿佛压根没有什么牛津，没有什么学位横在他前头。不用说，这是十分轻率的；可伯爵和伯爵夫人全都心知肚明。这般痴愚会有怎样的结局、将招来怎样的结局、或已经酿成怎样的结局，此处我不打算细说。我怕他们前头还有波折。不过，也未尝没有可能：为了爱情把学位抛却，卡斯泰尔斯勋爵娶了他的新娘——至少，一到他成年便举行婚礼。
 
 至于学校，它确实没有因博士的慷慨而受半点损失；我上一回听到皮科克先生的消息时，主教已经表示愿意授予他出任副牧师职的许可。他接没接受，我至今还没有听说，不过我倾向于认为，在这件事上，他仍旧会坚守他从前打定的主意。

@@ -819,7 +819,7 @@ When now Gudrun, who listened,
 ===Chinese===
 因为倘若真有这般际遇，
 她确实会喜出望外，
-在他身上认出一位兄长，
+在他身上认出一位弟弟，
 那她的烦忧便会终止，愁苦也将了结。
 
 ===Original===
@@ -1132,7 +1132,7 @@ Then the youthful Ortwin
 他们竟容你独自一人
 在海滨洗衣？
 纵然他们在此称你为王后，
-这名号也带给你半点好处。」
+这名号也带不给你半点好处。」
 
 ===Original===
 Shedding tears, she answered:
@@ -1287,7 +1287,7 @@ Then said the downcast maiden:
 ===Chinese===
 沮丧的少女说道：
 「我究竟哪里对不住你，
-我最亲爱的兄长奥特温？
+我最亲爱的弟弟奥特温？
 在我身上可从未见过
 
 ===Original===
@@ -2643,7 +2643,7 @@ Then did Hartmut leave her.
 ===Chinese===
 出身高贵贵妇的心愿，
 他们都奉命妥善照应；
-她想要什么饮食：
+饮食一样也不短缺：
 众人忙不迭地把她所需的一切奉上。
 
 ===Original===

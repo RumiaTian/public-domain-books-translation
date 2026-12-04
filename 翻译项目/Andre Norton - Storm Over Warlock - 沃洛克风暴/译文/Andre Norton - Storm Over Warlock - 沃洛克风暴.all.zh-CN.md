@@ -106,7 +106,7 @@ Shann hesitated. He was driven by the urge to put as much distance between him a
 A patch of dust, sheltered by a tooth-shaped projection of rock, gave the Terran his first proof that Taggi and his mate had preceded him, for printed firmly there was the familiar paw mark of a wolverine. Shann began to hope that both animals had taken to cover in the wilderness ahead.
 
 ===Chinese===
-沙恩犹豫了。一股冲动催着他尽量远离正在降落的斯罗格飞船。可是惹起好事的克拉克鸟的注意，无异于自找麻烦。也许最好还是沿着崖顶继续走，而不是冒险下到谷中藏身——飞行器正在那道山谷上空巡逻。
+沙恩犹豫了。一股冲动催着他尽量远离正在降落的斯罗格飞船。可是惹起好事的克拉克鸟的注意，无异于自找麻烦。也许最好还是沿着崖顶继续走，而不是冒险下到谷中藏身——克拉克鸟正在那道山谷里巡逻。
 
 一处被牙齿状岩突遮蔽的沙地上，让沙恩第一次拿到了证据：塔吉和它的伴侣走在他前头。那儿清晰地印着一枚熟悉的狼獾爪印。沙恩开始期望，两只动物都已在前方的荒野里找到了藏身之处。
 
@@ -252,7 +252,7 @@ The Circe system, of which Warlock was the second of three planets, had first be
 
 So an alarming one concerning Circe (a yellow sun such as Sol) and her three planets was not so rare. Witch, the world nearest in orbit to Circe, was too hot for human occupancy without drastic and too costly world-changing. Wizard, the third out from the sun, was mostly bare rock and highly poisonous water. But Warlock, swinging through space between two forbidding neighbors, seemed to be just what the settlement board ordered.
 ===Chinese===
-再有就是那些「梦」——营地里讨论和争执的头号题目。沙恩拍掉靴子上的粗沙，琢磨起这些梦来。它们到底存不存在？只要你斩钉截铁地表示赞成或反对那头一位降船踏上此星的侦察员报告过的那种怪梦，随时都能挑起一场争论。
+再有就是那些“梦”——营地里讨论和争执的头号题目。沙恩拍掉靴子上的粗沙，琢磨起这些梦来。它们到底存不存在？只要你斩钉截铁地表示赞成或反对那头一位降船踏上此星的侦察员报告过的那种怪梦，随时都能挑起一场争论。
 
 喀耳刻星系共有三颗行星，沃洛克位居第二。四年前，受勘测队差遣、单枪匹马独自远航的探险者之一初次勘测了这里。谁都知道，先遣侦察员是一帮怪人，几乎算是地球人种里的一支变种——他们的报告里尽是些离奇的见闻。
 
@@ -297,14 +297,14 @@ Garth Thorvald, a far less impressive﻿—one could say “smudged”﻿—copy
 ===Chinese===
 当然，那一两分钟里生出的那些狂想，在随后的几个月里一桩也没有成真。它们八成从头起，就跟头一位侦察员在沃洛克报告的那些梦一样狂乱。此刻沙恩想起自己那段孩子气的指望、那股自许能成大事的半吊子信心，不由得咧嘴苦笑。勘测营地里只有一个托尔瓦德留意过沙恩的存在——那就是加斯。
 
-加斯·托尔瓦德活脱是他哥哥的一份翻版，只是逊色得多——简直可以说是「走了样」。拉格纳从不摆架子，加斯却昂首阔步、骄横逼人；他是头一回出任务的见习生，一门心思想让沙恩明白：一个卖苦力的帮工与一名未来的军官之间，横着一道永远跨不过去的鸿沟。仿佛从两人初次见面起，他就摸透了窍门，知道怎样才能把沙恩的日子变成煎熬。
+加斯·托尔瓦德活脱是他哥哥的一份翻版，只是逊色得多——简直可以说是“走了样”。拉格纳从不摆架子，加斯却昂首阔步、骄横逼人；他是头一回出任务的见习生，一门心思想让沙恩明白：一个卖苦力的帮工与一名未来的军官之间，横着一道永远跨不过去的鸿沟。仿佛从两人初次见面起，他就摸透了窍门，知道怎样才能把沙恩的日子变成煎熬。
 
 ===Original===
 Now, in this slit of valley well away from the domes, Shann’s fists balled. He pounded them against the earth in a way he had so often hoped to plant them on Garth’s smoothly handsome face, his well-muscled body. One didn’t survive the Dumps of Tyr without learning how to use fists, and boots, and a list of tricks they didn’t teach in any academy. He had always been sure that he could take Garth if they mixed it up. But if he had loosed the tight rein he had kept on his temper and offered that challenge, he would have lost his chance with Survey. Garth had proved himself able to talk his way out of any scrape, even minor derelictions of duty, and he far outranked Shann. The laborer from Tyr had had to swallow all that the other could dish out and hope that on his next assignment he would not be a member of young Thorvald’s team. Though, because of Garth Thorvald, Shann’s toll of black record marks had mounted dangerously high and each day the chance for any more duty tours had grown dimmer.
 
 Shann laughed, and the sound was ugly. That was one thing he didn’t have to worry about any longer. There would be no other assignments for him, the Throgs had seen to that. And Garth﻿ ﻿… well, there would never be a showdown between them now. He stood up. The Throg ship had disappeared; they could push on.
 ===Chinese===
-此刻，在这条远离穹顶群、狭如缝隙的山谷里，沙恩的双拳攥紧了。他把拳头往地上一擂又一擂，那股劲头，正是他多少回盼着砸在加斯那张光洁俊脸上、那副结实身坯上的。在提尔的垃圾场活不下来的人，必定学会了使拳脚、用靴尖，外加一串任何学府都不教的损招。他一直自信，真要混战一场，他能收拾了加斯。可只要他松开一直勒紧脾气的缰绳、递出那封战书，他在勘测队的机会就算完了。加斯早证明过，多大的乱子他都能凭一张嘴滑过去，连小小的玩忽职守也不在话下，何况他的级别远在沙恩之上。这个提尔来的劳工只有全盘咽下对方端上来的一切，只盼下一回派差，别再编进小托尔瓦德的队里。尽管因为加斯·托尔瓦德，沙恩记过簿上的黑账已经涨到了危险的高度，再出勤任差的日子也一天比一天黯淡。
+此刻，在这条远离穹顶群、狭如缝隙的山谷里，沙恩的双拳攥紧了。他把拳头往地上一擂又一擂，那股劲头，正是他多少回盼着砸在加斯那张光洁俊脸上、那副结实身坯上的。在提尔的垃圾场活下来的人，无一不学会了使拳脚、用靴尖，外加一串任何学府都不教的损招。他一直自信，真要混战一场，他能收拾了加斯。可只要他松开一直勒紧脾气的缰绳、递出那封战书，他在勘测队的机会就算完了。加斯早证明过，多大的乱子他都能凭一张嘴滑过去，连小小的玩忽职守也不在话下，何况他的级别远在沙恩之上。这个提尔来的劳工只有全盘咽下对方端上来的一切，只盼下一回派差，别再编进小托尔瓦德的队里。尽管因为加斯·托尔瓦德，沙恩记过簿上的黑账已经涨到了危险的高度，再出勤任差的日子也一天比一天黯淡。
 
 沙恩笑了，那笑声很难听。至少有一桩事，他再不用操心了。他不会再有别的派差了——斯罗格人替他把这条路断得干干净净。至于加斯……唉，他们之间那场迟早要来的摊牌，如今是永远等不到了。他站起身。斯罗格飞船已经无影无踪，可以继续赶路了。
 
@@ -338,7 +338,7 @@ A sharp sting on the back of one hand made that purpose only too clear to Shann,
 ===Original===
 Shann faced the problem of his own breakfast. He had had the immunity shots given to all members of the team, and he had eaten game brought in by exploring parties and labeled “safe.” But how long he could keep to the varieties of native food he knew was uncertain. Sooner or later he must experiment for himself. Already he drank the stream water without the aid of purifiers, and so far there had been no ill results from that necessary recklessness. Now the stream suggested fish. But instead he chanced upon another water inhabitant which had crawled up on land for some obscure purpose of its own. It was a sluggish scaled thing, an easy victim to his club, with thin, weak legs it could project at will from a finned and armor-plated body.
 ===Chinese===
-沙恩面对起自己的早餐问题。全队成员都打过的免疫针他也打了，勘探分队带回、贴着「安全」标签的野味他也吃过。可他叫得出名目的这几样土产食物能撑多久，实在没个准数。早晚他得亲自试验。他已经不用净化剂、直接喝上了溪水，到如今，这番必要的莽撞尚未招来任何恶果。眼下，溪水让他想到了鱼。不想他却撞上了另一位水族——它为了某种只有它自己才清楚的缘故爬上了岸。那是个披鳞的迟钝家伙，一对细弱的小腿能随意从带鳍的装甲躯体里探出来，一棒下去便轻松毙命。
+沙恩面对起自己的早餐问题。全队成员都打过的免疫针他也打了，勘探分队带回、贴着“安全”标签的野味他也吃过。可他叫得出名目的这几样土产食物能撑多久，实在没个准数。早晚他得亲自试验。他已经不用净化剂、直接喝上了溪水，到如今，这番必要的莽撞尚未招来任何恶果。眼下，溪水让他想到了鱼。不想他却撞上了另一位水族——它为了某种只有它自己才清楚的缘故爬上了岸。那是个披鳞的迟钝家伙，一对细弱的小腿能随意从带鳍的装甲躯体里探出来，一棒下去便轻松毙命。
 
 ===Original===
 Shann offered the head and guts to Togi, who had abandoned the wasp nest. She sniffed in careful investigation and then gulped. Shann built a small fire and seared the firm greenish flesh. The taste was flat, lacking salt, but the food eased his emptiness. Enheartened, he started south, hoping to find water sometime during the morning.
@@ -356,7 +356,7 @@ He crept on his hands and knees to nearby brush cover, heading toward the source
 
 Lying flat, with branches forming a screen over him, the Terran gazed out on a stretch of grassland which sloped at a fairly steep angle to the south and which must lead to a portion of countryside well below the level he was now traversing.
 ===Chinese===
-就在沙恩跪在泉池边洗漱时，他听见了克拉克鸟的喧噪。离开湖谷以来，飞行器的动静他再没见过、也没听见过。可此刻那噪声越涨越高、震耳欲聋，他料想附近有一片不小的聚居地，而住户们已经全然惊起了。
+就在沙恩跪在泉池边洗漱时，他听见了克拉克鸟的喧噪。离开湖谷以来，这些飞兽的动静他再没见过、也没听见过。可此刻那噪声越涨越高、震耳欲聋，他料想附近有一片不小的聚居地，而住户们已经全然惊起了。
 
 他手脚并用，爬进附近的灌木丛，朝那阵骚动的源头挪去。要是克拉克鸟通报的是一支斯罗格侦察队，他非得知道不可。
 
@@ -385,7 +385,7 @@ The Throg ship came up in a burst of speed, and Shann waited tensely for some co
 
 Shann felt sick inside. Now the Terran scout had lost any advantage and perhaps all hope. The Throgs could box the other in, cut the downed ship to pieces with their energy beams. He wanted to crawl away and not witness this last disaster for his kind. But some stubborn core of will kept him where he was.
 ===Chinese===
-斯罗格飞船猛然加速逼近，沙恩紧张地等着侦察船的回手。那种小巧神速的地球飞船，向来谨慎地配着武器，就体型而论杀伤力足有三倍之多。他确信那艘地球飞船足可同斯罗格人分庭抗礼，甚至能把敌人送终。可那支铅笔般斜倚的侦察船身上，没有半点火光。斯罗格飞机警惕地兜着圈，显然在提防一个陷阱。它两次朝来路疾退。待它第二回退罢归来时，又一架同类现身了，衬着琥珀色的天空，像一枚小小的黑色钱币。
+斯罗格飞船猛然加速逼近，沙恩紧张地等着侦察船的回手。那种小巧神速的地球飞船，向来谨慎地配着武器，就体型而论杀伤力足有三倍之多。他确信那艘地球飞船足可同斯罗格人分庭抗礼，甚至能把敌人送终。可那支铅笔般斜倚的侦察船身上，没有半点火光。斯罗格飞行器警惕地兜着圈，显然在提防一个陷阱。它两次朝来路疾退。待它第二回退罢归来时，又一架同类现身了，衬着琥珀色的天空，像一枚小小的黑色钱币。
 
 沙恩心里一阵发呕。此刻地球侦察船已尽失优势，或许也失尽了一切指望。斯罗格人能把它围死，用能量束把这艘跌落的飞船切成碎片。他想爬开，不去目睹本种族的这最后一场灾难。可意志深处某个固执的核，把他钉在了原地。
 
@@ -403,7 +403,7 @@ Through watery blurs he made out the Throg ship, not swinging now in serene indi
 
 The Terran had taken one Throg with him. Shann rubbed again at his eyes, just barely able to catch a glimpse of the second ship flashing away westward. Perhaps it was only his impaired sight, but it appeared to him that the Throg followed an erratic path, either as if the pilot feared to be caught by a second shot, or because that ship had also suffered some injury.
 ===Chinese===
-透过水汪汪的泪光，他辨出了那艘斯罗格飞船——它再不能那般安然无视沃洛克的重力、从容摆动了，而是像狂风里卷起的一片落叶，头尾翻滚着横过天空。它的边缘磕在铁锈红的崖壁上，弹起来，随即皱缩变形。然后它栽落下来，砸在离那个冒烟的弹坑约半英里远处——坑里躺着地球飞船血肉模糊的残骸。那艘残废侦察船的驾驶员，临了必定下了一着孤注一掷的险棋，把自己的船做了饵，布下陷阱。
+透过水汪汪的泪光，他辨出了那艘斯罗格飞船——它再不能那般安然无视沃洛克的重力、从容摆动了，而是像狂风里卷起的一片落叶，头尾翻滚着横过天空。它的边缘磕在铁锈红的崖壁上，弹起来，随即皱缩变形。然后它栽落下来，砸在离那个冒烟的弹坑约半英里远处——坑里躺着地球飞船支离破碎的残骸。那艘残废侦察船的驾驶员，临了必定下了一着孤注一掷的险棋，把自己的船做了饵，布下陷阱。
 
 那个地球人临走拉上了一个斯罗格人垫背。沙恩又揉了揉眼睛，恰好来得及瞥见第二架飞船向西面闪电般遁走。或许只是他的视力受了损，可在他看来，那斯罗格飞船飞得歪歪斜斜，要么是驾驶员生怕再挨上一发，要么就是那艘船也挂了彩。
 
@@ -449,7 +449,7 @@ The Terran’s lips tightened. He worked his hand under his prone body, feeling 
 Was it only his imagination, or had that stench grown stronger during the last few seconds? Could the Throg be creeping up on him? Shann strained his ears, trying to catch some sound he could interpret. The few clak-claks that had survived the blast about the ship were shrieking overhead, and Shann made one attempt at counterattack.
 
 ===Chinese===
-地球人抿紧了嘴唇。他把手探到伏地的身子底下，摸索刀柄。有了它，他就能干脆利落地摆脱「斯罗格俘虏」这个身份；倘若逃生无望，他会心甘情愿地这么做。那把爆能枪莫非只剩一发能量了？对方为何按兵不动，沙恩能猜出半打缘由；只是那一枪是从他背后打来的，他不敢回头，也不敢设法看清对方在做什么。
+地球人抿紧了嘴唇。他把手探到伏地的身子底下，摸索刀柄。有了它，他就能干脆利落地摆脱“斯罗格俘虏”这个身份；倘若逃生无望，他会心甘情愿地这么做。那把爆能枪莫非只剩一发能量了？对方为何按兵不动，沙恩能猜出半打缘由；只是那一枪是从他背后打来的，他不敢回头，也不敢设法看清对方在做什么。
 
 是错觉吗，还是那股恶臭在这最后几秒里愈发浓重了？斯罗格人会不会正悄悄向他潜近？沙恩竖起耳朵，想捕捉一丝他能判读的声响。飞船四周那场爆炸后幸存下来的几只克拉克鸟正在头顶尖啸。沙恩试着发起一次反击。
 
@@ -479,7 +479,7 @@ Under that impact that Throg sagged forward. But Taggi, outraged at the nature o
 That bolt, which would have shocked a mammal into insensibility, only slowed the Throg. Shann rolled again, gaining a temporary cover behind the wrecked ship. He squirmed under metal hot enough to scorch his jacket and saw the reflection of a second blaster shot which had been fired seconds late.
 
 ===Chinese===
-这一撞之下，斯罗格人向前瘫倒。可塔吉弄清自己攻击的是何等怪物之后，又惊又怒，尖叫着退了回来。沙恩得到了那宝贵的几秒分神之机。他开火了，击晕束的核心不偏不倚打进外星人那张扁平如盘的「脸」。
+这一撞之下，斯罗格人向前瘫倒。可塔吉弄清自己攻击的是何等怪物之后，又惊又怒，尖叫着退了回来。沙恩得到了那宝贵的几秒分神之机。他开火了，击晕束的核心不偏不倚打进外星人那张扁平如盘的“脸”。
 
 这一击若落在哺乳动物身上，早把它震得不省人事，却只是拖慢了斯罗格人。沙恩再次翻滚，躲到飞船残骸后面取得片刻掩护。他匍匐钻过烫得能烤焦外套的金属，瞥见了迟了几秒射出的第二发爆能枪弹光的反照。
 
@@ -527,7 +527,7 @@ Shann hurried forward. It had been when he caught his first sight of Thorvald th
 ===Chinese===
 沙恩快步迎上前去。正是在第一眼望见托尔瓦德的刹那，他才明白自己那从不肯承认的孤独咬得有多深。如今沃洛克上有两个地球人了，何须再问为什么。可托尔瓦德回望他的眼神却是一片空白，全无认出的意思。
 
-「你是谁？」这一句问话里带着近乎猜疑的意味。
+“你是谁？”这一句问话里带着近乎猜疑的意味。
 
 ===Original===
 That note in the other’s voice wiped away a measure of Shann’s confidence, threatened something which had flowered in him since he had struck into the wilderness on his own. Three words had reduced him again to Lantee, unskilled laborer.
@@ -537,7 +537,7 @@ That note in the other’s voice wiped away a measure of Shann’s confidence, t
 ===Chinese===
 对方嗓音里的那一点腔调，抹去了沙恩几分自信，也威胁着自他孤身闯入荒野以来在他心里开出的某种东西。短短三个字，就又把他打回了原形——兰蒂，无技艺的苦工。
 
-「兰蒂。我是营地来的……」
+“兰蒂。我是营地来的……”
 
 ===Original===
 Thorvald’s eagerness was plain in his next question: “How many of you got away? Where are the rest?” He gazed past Shann up the plateau slope as if he expected to see the personnel of the camp sprout out of the cloak of grass along the verge.
@@ -545,9 +545,9 @@ Thorvald’s eagerness was plain in his next question: “How many of you got aw
 “Just me and the wolverines,” Shann answered in a colorless voice. He cradled the blaster on his hip, turned a little away from the officer.
 
 ===Chinese===
-托尔瓦德的急切在下一个问题里表露无遗：「你们逃出来多少人？其余人在哪儿？」他的目光越过沙恩，投向高原的上坡，仿佛指望看见营地的人员从坡沿那一袭草色斗篷下破土而出。
+托尔瓦德的急切在下一个问题里表露无遗：“你们逃出来多少人？其余人在哪儿？”他的目光越过沙恩，投向高原的上坡，仿佛指望看见营地的人员从坡沿那一袭草色斗篷下破土而出。
 
-「就我和两只狼獾。」沙恩答道，声音平板无色。他把爆能枪挎上胯侧，微微侧身避开军官。
+“就我和两只狼獾。”沙恩答道，声音平板无色。他把爆能枪挎上胯侧，微微侧身避开军官。
 
 ===Original===
 “You﻿ ﻿… and the wolverines?” Thorvald was plainly startled. “But﻿ ﻿… where? How?”
@@ -555,9 +555,9 @@ Thorvald’s eagerness was plain in his next question: “How many of you got aw
 “The Throgs hit very early yesterday morning. They caught the rest in camp. The wolverines had escaped from their cage, and I was out hunting them﻿ ﻿…” He told his story baldly.
 
 ===Chinese===
-「你……和狼獾？」托尔瓦德分明吃了一惊。「可是……在哪儿？怎么回事？」
+“你……和狼獾？”托尔瓦德分明吃了一惊。“可是……在哪儿？怎么回事？”
 
-「斯罗格人昨天一大早动的手。其余人都被堵在了营地里。狼獾从笼子里跑了出去，我正在外面追它们……」他把经过干巴巴地讲了一遍。
+“斯罗格人昨天一大早动的手。其余人都被堵在了营地里。狼獾从笼子里跑了出去，我正在外面追它们……”他把经过干巴巴地讲了一遍。
 
 ===Original===
 “You’re sure about the rest?” Thorvald had a thin steel of rage edging his voice. Almost, Shann thought, as if he could turn that blade of rage against one Shann Lantee for being yet alive when more important men had not survived.
@@ -565,9 +565,9 @@ Thorvald’s eagerness was plain in his next question: “How many of you got aw
 “I saw the attack from an upper ridge,” the younger man said, having been put on the defensive. Yet he had a right to be alive, hadn’t he? Or did Thorvald believe that he should have gone running down to meet the beetle-heads with his useless stunner? “They used energy beams﻿ ﻿… didn’t land until it was all over.”
 
 ===Chinese===
-「其余的人，你确定？」托尔瓦德的声音里镶着一层薄钢似的怒意。沙恩几乎觉得，那道怒刃简直要调转来对付他沙恩·兰蒂——只因比他重要的人都没能活下来，他却还活着。
+“其余的人，你确定？”托尔瓦德的声音里镶着一层薄钢似的怒意。沙恩几乎觉得，那道怒刃简直要调转来对付他沙恩·兰蒂——只因比他重要的人都没能活下来，他却还活着。
 
-「我从上面一道山脊看见了那场袭击。」年轻人被逼出了守势，答道。可他有权活着，不是吗？还是说，托尔瓦德认为他本该拿着那把没用的击晕枪冲下去会一会甲虫脑袋？「他们用的是能量光束……直到一切都结束了才降落。」
+“我从上面一道山脊看见了那场袭击。”年轻人被逼出了守势，答道。可他有权活着，不是吗？还是说，托尔瓦德认为他本该拿着那把没用的击晕枪冲下去会一会甲虫脑袋？“他们用的是能量光束……直到一切都结束了才降落。”
 
 ===Original===
 “I knew there was something wrong when the camp didn’t answer our enter-atmosphere signal,” Thorvald said absently. “Then one of those platters jumped us on braking orbit, and my pilot was killed. When we set down on the automatics here I had just time to rig a surprise for any trackers before I took to the hills﻿—”
@@ -575,9 +575,9 @@ Thorvald’s eagerness was plain in his next question: “How many of you got aw
 “The blast got one of them,” Shann pointed out.
 
 ===Chinese===
-「营地不回应我们的入大气层信号时，我就知道出了事。」托尔瓦德心不在焉地说。「接着一艘那样的碟形飞船在制动轨道上伏击了我们，我的驾驶员阵亡了。靠自动系统在这里降落之后，我只来得及给可能的追踪者布下一份惊喜，便进了山——」
+“营地不回应我们的入大气层信号时，我就知道出了事。”托尔瓦德心不在焉地说。“接着一艘那样的碟形飞船在制动轨道上伏击了我们，我的驾驶员阵亡了。靠自动系统在这里降落之后，我只来得及给可能的追踪者布下一份惊喜，便进了山——”
 
-「那一炸报销了他们一个。」沙恩指出。
+“那一炸报销了他们一个。”沙恩指出。
 
 ===Original===
 “Yes, they’d nicked the booster rocket; she wouldn’t climb again. But they’ll be back here to pick over the remains.”
@@ -585,9 +585,9 @@ Thorvald’s eagerness was plain in his next question: “How many of you got aw
 Shann looked at the dead Throg. “Thanks for taking a hand.” His tone was as chill as the other’s this time. “I’m heading south﻿ ﻿…”
 
 ===Chinese===
-「是啊，他们击伤了助推火箭，她再也爬不上去了。不过他们还会回到这儿来翻检残骸的。」
+“是啊，他们击伤了助推火箭，她再也爬不上去了。不过他们还会回到这儿来翻检残骸的。”
 
-沙恩看了看那具斯罗格死尸。「多谢搭了把手。」这一次，他的口气跟对方的一样冷。「我要往南走……」
+沙恩看了看那具斯罗格死尸。“多谢搭了把手。”这一次，他的口气跟对方的一样冷。“我要往南走……”
 
 ===Original===
 And, he added silently, I intend to keep on that way. The Throg attack had dissolved the pattern of the Survey team. He didn’t owe Thorvald any allegiance. And he had been successfully on his own here since the camp had been overrun.
@@ -597,7 +597,7 @@ And, he added silently, I intend to keep on that way. The Throg attack had disso
 ===Chinese===
 而且，他默默补上一句，我打算就这么走下去。斯罗格人的袭击已经把勘测队的建制冲得烟消云散。他不欠托尔瓦德任何效忠。况且自营地陷落以来，他孤身一人在这里也一直应付得下来。
 
-「往南。」托尔瓦德重复道。「也好，眼下这个方向不比任何方向差。」
+“往南。”托尔瓦德重复道。“也好，眼下这个方向不比任何方向差。”
 
 ===Original===
 But they were not united. Shann found the wolverines and patiently coaxed and wheedled them into coming with him over a circuitous route which kept them away from both ships. Thorvald went up the cliff, swung down again, a supply bag slung over one shoulder. He stood watching as Shann brought the animals in.
@@ -615,9 +615,9 @@ Then Thorvald’s arm swept out, his fingers closing possessively about the barr
 “Why?” Shann supposed that because it had been the other’s well-aimed rock which had put the Throg out of commission permanently, the officer was going to claim their only spoils of war as personal booty, and a hot resentment flowered in the younger man.
 
 ===Chinese===
-「把那个给我——」
+“把那个给我——”
 
-「凭什么？」沙恩心想，只因把斯罗格人永久撂倒的那块好准头的石头是对方掷的，这位军官就要把他们唯一一件战利品收作私人缴获；一股火辣辣的怨愤在年轻人心里开了花。
+“凭什么？”沙恩心想，只因把斯罗格人永久撂倒的那块好准头的石头是对方掷的，这位军官就要把他们唯一一件战利品收作私人缴获；一股火辣辣的怨愤在年轻人心里开了花。
 
 ===Original===
 “We don’t take that away from here.” Thorvald made the weapon his with a quick twist.
@@ -625,9 +625,9 @@ Then Thorvald’s arm swept out, his fingers closing possessively about the barr
 To Shann’s utter astonishment, the Survey officer walked back to kneel beside the dead Throg. He worked the grip of the blaster under the alien’s lax claws and inspected the result with the care of one arranging a special and highly important display. Shann’s protest became vocal. “We’ll need that!”
 
 ===Chinese===
-「这东西不能从这儿带走。」托尔瓦德手腕一旋，利落地把武器归了自己。
+“这东西不能从这儿带走。”托尔瓦德手腕一旋，利落地把武器归了自己。
 
-令沙恩错愕不已的是，勘测军官竟走回去跪在那具斯罗格死尸旁边。他把爆能枪的握把塞进外星人松弛的爪子底下，又像布置一件特殊而极其要紧的展品似的，仔细检视成果。沙恩的抗议出了声：「我们会需要它的！」
+令沙恩错愕不已的是，勘测军官竟走回去跪在那具斯罗格死尸旁边。他把爆能枪的握把塞进外星人松弛的爪子底下，又像布置一件特殊而极其要紧的展品似的，仔细检视成果。沙恩的抗议出了声：“我们会需要它的！”
 
 ===Original===
 “It’ll do us far more good right where it is﻿ ﻿…” Thorvald paused and then added, with impatience roughening his voice as if he disliked the need for making any explanations, “There is no reason for us to advertise our being alive. If the Throgs found a blaster missing, they’d start thinking and looking around. I want to have a breathing spell before I have to play quarry in one of their hunts.”
@@ -635,7 +635,7 @@ To Shann’s utter astonishment, the Survey officer walked back to kneel beside 
 Put that way, his action did make sense. But Shann regretted the loss of an arm so superior to their own weapons. Now they could not loot the plateship either. In silence he turned and started to trudge southward, without waiting for Thorvald to catch up with him.
 
 ===Chinese===
-「它待在原地，对我们的用处大得多……」托尔瓦德顿了顿，又接着说了下去，不耐烦把嗓音磨得粗粝，仿佛他厌恶居然非解释不可，「我们没有任何理由昭告天下自己还活着。要是斯罗格人发现少了一支爆能枪，他们就会开始琢磨、开始四处搜查。我还想在被迫去当他们哪场围猎里的猎物之前，先喘上一口气。」
+“它待在原地，对我们的用处大得多……”托尔瓦德顿了顿，又接着说了下去，不耐烦把嗓音磨得粗粝，仿佛他厌恶居然非解释不可，“我们没有任何理由昭告天下自己还活着。要是斯罗格人发现少了一支爆能枪，他们就会开始琢磨、开始四处搜查。我还想在被迫去当他们哪场围猎里的猎物之前，先喘上一口气。”
 
 这么一说，他的做法倒确实有理。可沙恩仍为失去一件远胜他们现有装备的枪械而痛惜。这下连碟形飞船也没法打劫了。他默默转身，迈步向南跋涉而去，并不等托尔瓦德赶上。
 
@@ -655,7 +655,7 @@ As the hours advanced he began to cast about for a proper night camp. The woods 
 Shann knew that the other had knowledge, not only of the general countryside, but of exploring techniques which he himself did not possess, but to be reminded of that fact was an irritant rather than a reassurance. Without answering, the younger man bored on to locate the water promised.
 
 ===Chinese===
-「这是一片近水的树林。」托尔瓦德开口打破了沉默，这是他们离开残骸以来的头一回。
+“这是一片近水的树林。”托尔瓦德开口打破了沉默，这是他们离开残骸以来的头一回。
 
 沙恩知道对方不仅有这一带乡野的学识，还掌握他自己不具备的勘探技术；可被人在这一点上提醒，非但不是宽慰，反倒叫人窝火。年轻人一言不发，闷头往前赶，去找那话里许下的水源。
 
@@ -663,7 +663,7 @@ Shann knew that the other had knowledge, not only of the general countryside, bu
 The wolverines found the small lake first and were splashing along its shore when the Terrans caught up. Thorvald went to work, but to Shann’s surprise he did not unstrap the force-blade ax at his belt. Bending over a sapling, he pounded away with a stone at the green wood a few inches above the root line until he was able to break through the slender trunk. Shann drew his own knife and bent to tackle another treelet when Thorvald stopped him with an order: “Use a stone on that, the way I did.”
 
 ===Chinese===
-狼獾先找到了小湖，两个地球人赶上来时，它们正沿着湖岸蹚水戏浪。托尔瓦德动手干活了，可让沙恩意外的是，他并没有解下腰间那把力场斧（force ax）。他俯身对着一株幼树，抡起石头在根线上方几英寸处一个劲地捶砸那湿青的木身，直到把纤细的树干砸断。沙恩拔出自己的刀，正弯腰去对付另一棵小树，托尔瓦德一声喝止了他：「用石头砸，照我那样。」
+狼獾先找到了小湖，两个地球人赶上来时，它们正沿着湖岸蹚水戏浪。托尔瓦德动手干活了，可让沙恩意外的是，他并没有解下腰间那把力场斧（force ax）。他俯身对着一株幼树，抡起石头在根线上方几英寸处一个劲地捶砸那湿青的木身，直到把纤细的树干砸断。沙恩拔出自己的刀，正弯腰去对付另一棵小树，托尔瓦德一声喝止了他：“用石头砸，照我那样。”
 
 ===Original===
 Shann could see no reason for such a laborious process. If Thorvald did not want to use his ax, that was no reason that Shann could not put his heavy belt knife to work. He hesitated, ready to set the blade to the outer bark of the tree.
@@ -673,7 +673,7 @@ Shann could see no reason for such a laborious process. If Thorvald did not want
 ===Chinese===
 沙恩看不出有什么必要如此费事。托尔瓦德不想动用自己的斧头是一回事，但这并不等于沙恩就不能让他那把沉重的腰带刀上阵。他犹豫着，刀刃已经对准了树皮外层。
 
-「听着——」军官的语气里又带出那道不耐烦的锋刃，看样子解释的必要让他分外难受——「斯罗格人早晚有可能追踪到这儿，发现这座营地。真到那时，他们*绝不能*发现任何能把我们标记成地球人的痕迹——」
+“听着——”军官的语气里又带出那道不耐烦的锋刃，看样子解释的必要让他分外难受——“斯罗格人早晚有可能追踪到这儿，发现这座营地。真到那时，他们*绝不能*发现任何能把我们标记成地球人的痕迹——”
 
 ===Original===
 “But who else could we be?” protested Shann. “There is no native race on Warlock.”
@@ -681,7 +681,7 @@ Shann could see no reason for such a laborious process. If Thorvald did not want
 Thorvald tossed his improvised stone ax from hand to hand.
 
 ===Chinese===
-「可我们还能是谁？」沙恩抗辩道。「沃洛克上没有土著种族。」
+“可我们还能是谁？”沙恩抗辩道。“沃洛克上没有土著种族。”
 
 托尔瓦德把那柄临时凑合的石斧在两手之间抛来抛去。
 
@@ -691,7 +691,7 @@ Thorvald tossed his improvised stone ax from hand to hand.
 The implications, the possibilities, in that idea struck home to Shann. Now he began to understand what Thorvald might be planning.
 
 ===Chinese===
-「可斯罗格人知道吗？」
+“可斯罗格人知道吗？”
 
 这念头里的含义和种种可能，重重击中了沙恩。他开始明白托尔瓦德打的算盘了。
 
@@ -701,9 +701,9 @@ The implications, the possibilities, in that idea struck home to Shann. Now he b
 “There is going to be a native race,” Thorvald affirmed.
 
 ===Chinese===
-「现在就要有一个土著种族了。」沙恩说出的是陈述句，不是问句。他看见对方正以一种新的专注打量自己，仿佛他终于被承认是一个「人」，而非行伍中的一员——而且还是军衔顶低的那种——勘测队人员。
+“现在就要有一个土著种族了。”沙恩说出的是陈述句，不是问句。他看见对方正以一种新的专注打量自己，仿佛他终于被承认是一个“人”，而非行伍中的一员——而且还是军衔顶低的那种——勘测队人员。
 
-「就要有一个土著种族了。」托尔瓦德予以确认。
+“就要有一个土著种族了。”托尔瓦德予以确认。
 
 ===Original===
 Shann resheathed his knife and went to search the pond beach for a suitable stone to use in its place. Even so, he made harder work of the clumsy chopping than Thorvald had. He worried at one sapling after another until his hands were skinned and his breath came in painful gusts from under aching ribs. Thorvald had gone on to another task, ripping the end of a long tough vine from just under the powdery surface of the thick leaf masses fallen in other years.
@@ -723,9 +723,9 @@ With this the officer lashed together the tops of the poles, having planted thei
 “Are we going to stay here? Otherwise it is pretty heavy work for one night’s lodging.”
 
 ===Chinese===
-「一种古老的形制。」托尔瓦德答道，「是地球上一个原始种族的本土样式。甲虫脑袋们肯定从没见过这样的东西。」
+“一种古老的形制。”托尔瓦德答道，“是地球上一个原始种族的本土样式。甲虫脑袋们肯定从没见过这样的东西。”
 
-「我们要在这儿久待吗？不然的话，为一宿落脚，这活计也未免太重了。」
+“我们要在这儿久待吗？不然的话，为一宿落脚，这活计也未免太重了。”
 
 ===Original===
 Thorvald tested the shelter with a sharp shake. The matted leaves whispered, but the framework held.
@@ -735,7 +735,7 @@ Thorvald tested the shelter with a sharp shake. The matted leaves whispered, but
 ===Chinese===
 托尔瓦德猛地一摇，测试棚屋。缠结的叶片簌簌低语，骨架却稳稳当当。
 
-「布景罢了。不，我们不会在这儿逗留。但它是撑起我们这出戏的凭证。再蠢的斯罗格人也不至于相信，土著横穿旷野走上一遭，竟会不留半点过路的痕迹。」
+“布景罢了。不，我们不会在这儿逗留。但它是撑起我们这出戏的凭证。再蠢的斯罗格人也不至于相信，土著横穿旷野走上一遭，竟会不留半点过路的痕迹。”
 
 ===Original===
 Shann sat down with a sigh he made no effort to suppress. He had a vision of Thorvald traveling southward, methodically erecting these huts here and there to confound Throgs who might not ever chance upon them. But already the Survey officer was busy with a new problem.
@@ -745,7 +745,7 @@ Shann sat down with a sigh he made no effort to suppress. He had a vision of Tho
 ===Chinese===
 沙恩坐下来，发出一声怎么也懒得压制的叹息。他脑中浮出一幅图景：托尔瓦德一路南行，沿途有条不紊地竖起一座座这样的棚屋，去迷惑那些也许根本无缘撞见它们的斯罗格人。可勘测军官已经在忙着琢磨下一个难题了。
 
-「我们需要武器——」
+“我们需要武器——”
 
 ===Original===
 “We have our stunners, a force ax, and our knives,” Shann pointed out. He did not add, as he would have liked that they could have had a blaster.
@@ -753,9 +753,9 @@ Shann sat down with a sigh he made no effort to suppress. He had a vision of Tho
 “Native weapons,” Thorvald countered with his usual snap. He went back to the beach and crawled about there, choosing and rejecting stones picked out of the gravel.
 
 ===Chinese===
-「我们有击晕枪、一把力场斧，还有刀。」沙恩指出。他没有添上一句心里很想说的话——他们本来是能有一支爆能枪的。
+“我们有击晕枪、一把力场斧，还有刀。”沙恩指出。他没有添上一句心里很想说的话——他们本来是能有一支爆能枪的。
 
-「土著武器。」托尔瓦德惯常那般干脆地反驳。他回到湖滩，在砾石间爬来爬去，挑挑拣拣。
+“土著武器。”托尔瓦德惯常那般干脆地反驳。他回到湖滩，在砾石间爬来爬去，挑挑拣拣。
 
 ===Original===
 Shann scooped out a small pit just before their hut and set about the making of a pocket-sized fire. He was hungry and looked longingly now and again to the supply bag Thorvald had brought with him. Dared he rummage in that for rations? Surely the other would be carrying concentrates.
@@ -765,7 +765,7 @@ Shann scooped out a small pit just before their hut and set about the making of 
 ===Chinese===
 沙恩在棚屋跟前刨出一个小坑，动手拢起一小堆巴掌大的火。他饿了，不时眼巴巴地瞟向托尔瓦德带来的那只补给袋。敢去翻找吃食吗？对方总该带着浓缩口粮吧。
 
-「谁教你的这种生火法？」托尔瓦德从池边回来了，胸口与小臂之间兜着一捧挑好的、拳头大小的圆石。
+“谁教你的这种生火法？”托尔瓦德从池边回来了，胸口与小臂之间兜着一捧挑好的、拳头大小的圆石。
 
 ===Original===
 “It’s regulation, isn’t it?” Shann countered defensively.
@@ -773,9 +773,9 @@ Shann scooped out a small pit just before their hut and set about the making of 
 “It’s regulation,” Thorvald agreed. He set down his stones in a row and then tossed the supply bag over to his companion. “Too late to hunt tonight. But we’ll have to go easy on those rations until we can get more.”
 
 ===Chinese===
-「这是条例里有的，不是吗？」沙恩带着守势回了一句。
+“这是条例里有的，不是吗？”沙恩带着守势回了一句。
 
-「是条例里的。」托尔瓦德认了。他把圆石一排排码好，然后把补给袋抛给同伴。「今晚打猎是来不及了。可这些口粮得省着吃，直到我们能弄到更多。」
+“是条例里的。”托尔瓦德认了。他把圆石一排排码好，然后把补给袋抛给同伴。“今晚打猎是来不及了。可这些口粮得省着吃，直到我们能弄到更多。”
 
 ===Original===
 “Where?” Did Thorvald know of some supply cache they could raid?
@@ -783,9 +783,9 @@ Shann scooped out a small pit just before their hut and set about the making of 
 “From the Throgs,” the other answered matter of factly.
 
 ===Chinese===
-「从哪儿弄？」托尔瓦德是不是知道哪处藏着可供劫用的补给？
+“从哪儿弄？”托尔瓦德是不是知道哪处藏着可供劫用的补给？
 
-「从斯罗格人那儿。」对方答得平平常常。
+“从斯罗格人那儿。”对方答得平平常常。
 
 ===Original===
 “But they don’t eat our kind of food﻿ ﻿…”
@@ -793,9 +793,9 @@ Shann scooped out a small pit just before their hut and set about the making of 
 “All the more reason for them to leave the camp supplies untouched.”
 
 ===Chinese===
-「可他们不吃我们这路人吃的东西……」
+“可他们不吃我们这路人吃的东西……”
 
-「正因如此，营地的补给他们更会原封不动地留着。」
+“正因如此，营地的补给他们更会原封不动地留着。”
 
 ===Original===
 “The camp?”
@@ -803,9 +803,9 @@ Shann scooped out a small pit just before their hut and set about the making of 
 For the first time Thorvald’s lips curved in a shadow smile which was neither joyous nor warming. “A native raid on an invaders’ camp. What could be more natural? And we’d better make it soon.”
 
 ===Chinese===
-「营地？」
+“营地？”
 
-托尔瓦德的嘴角头一回弯起一个阴影般的微笑，既无欢喜，也无暖意。「土著袭击入侵者的营地。还有比这更顺理成章的吗？而且我们最好尽快动手。」
+托尔瓦德的嘴角头一回弯起一个阴影般的微笑，既无欢喜，也无暖意。“土著袭击入侵者的营地。还有比这更顺理成章的吗？而且我们最好尽快动手。”
 
 ===Original===
 “But how can we?” To Shann what the other proposed was sheer madness.
@@ -813,9 +813,9 @@ For the first time Thorvald’s lips curved in a shadow smile which was neither 
 “There was once an ancient service corps on Terra,” Thorvald answered, “which had a motto something like this: ‘The improbable we do at once; the impossible takes a little longer.’ What did you think we were going to do? Sulk around out here in the bush and let the Throgs claim Warlock for one of their pirate bases without opposition?”
 
 ===Chinese===
-「可我们怎么干得成？」在沙恩看来，对方的提议纯属疯狂。
+“可我们怎么干得成？”在沙恩看来，对方的提议纯属疯狂。
 
-「地球上从前有一支古老的勤务部队。」托尔瓦德答道，「他们的座右铭大意是这么说的：『不大可能的事，我们立刻去办；不可能的事，也只需多花一点时间。』你以为我们打算干什么？在这荒郊野岭里怄气干耗，任凭斯罗格人把沃洛克占作他们的一个海盗基地，而无人反抗？」
+“地球上从前有一支古老的勤务部队。”托尔瓦德答道，“他们的座右铭大意是这么说的：‘不大可能的事，我们立刻去办；不可能的事，也只需多花一点时间。’你以为我们打算干什么？在这荒郊野岭里怄气干耗，任凭斯罗格人把沃洛克占作他们的一个海盗基地，而无人反抗？”
 
 ===Original===
 Since that was the only future Shann had visualized, he was ready enough to admit the truth, only some shade of tone in the officer’s voice kept him from saying so aloud.
@@ -925,7 +925,7 @@ The Terran had no illusions concerning his own marksmanship. The most he could h
 Throgs were mute, or at least none of them had ever uttered a vocal sound to be reported by Terrans. This one did not cry out. But he staggered forward, forelimbs up, clawed digits pulling at the wooden pin transfixing his throat just under the mandible-equipped jaw, holding his head at an unnatural angle. Without seeming to notice the others of his kind, the Throg came on at a shambling run, straight at Shann as if he could actually see through the dark and had marked down the Terran for personal vengeance. There was something so uncanny about that forward dash that Shann retreated. As his hand groped for the knife at his belt his boot heel caught in a tangle of weed and he struggled for balance. The wounded Throg, still pulling at the spear shaft protruding above the swelling barrel of his chest, pounded on.
 
 ===Chinese===
-对自己的枪法，这个地球人从不存幻想。他想，最好的指望，也不过是让这件原始武器闷闷地砸在对方的装甲皮壳上，教它吃痛。运气再好些，或许能把对手从那双带爪的脚上掀翻。可任何战场上空都悬着的那点运气，这回偏向了沙恩。恰在那一瞬，那斯罗格人从惯常的弓伏姿态里探起了头——平日里，背甲覆着他宽阔的双肩，护住这种外星人寥寥几处弱点之一：喉头的软腹——而火中炙出尖锋的矛头，深深扎了进去。
+对自己的准头，这个地球人从不存幻想。他想，最好的指望，也不过是让这件原始武器闷闷地砸在对方的装甲皮壳上，教它吃痛。运气再好些，或许能把对手从那双带爪的脚上掀翻。可任何战场上空都悬着的那点运气，这回偏向了沙恩。恰在那一瞬，那斯罗格人从惯常的弓伏姿态里探起了头——平日里，背甲覆着他宽阔的双肩，护住这种外星人寥寥几处弱点之一：喉头的软腹——而火中炙出尖锋的矛头，深深扎了进去。
 
 斯罗格人是哑的，至少就地球人所报，从没有哪一个发出过一点嗓音。这一只也没有喊出声。他踉跄着向前，前肢高举，带爪的指头扯着那根洞穿喉咙的木楔——楔子正卡在生着大颚的颔下，把他的脑袋拗成一个不自然的角度。那斯罗格人仿佛全没理会自己的同类，一瘸一拐地跑着直冲过来，直取沙恩，倒像他真能看穿黑暗，已把这个地球人记下，要向他讨还个人的血债。这一路猛冲透着说不出的邪气，沙恩不由得退了。他伸手去摸腰间的刀，靴跟却绊进一团乱草，他趔趄着找平衡。那受伤的斯罗格人仍旧扯着从自己鼓凸的桶状胸膛上戳出来的矛杆，咚咚地步步逼近。
 
@@ -1294,7 +1294,7 @@ He knew that Thorvald would be reluctant to work the raft in shore, to spare tim
 ===Original===
 However, Thorvald did not protest. They poled the raft out of the main pull of the current, sending it in toward the southern shore in the lee of a clump of light-willows. Shann scrambled ashore, the wolverines after him, sniffling along at his heels while he overturned likely looking rocks to unroof some odd underwater dwellings. The fish with the rudimentary legs were present and not agile enough even in their native element to avoid well-clawed paws which scooped them neatly out of the river shallows. There was also a sleek furred creature with a broad flat head and paddle-equipped forepaws, rather like a miniature seal, which Taggi appropriated before Shann had a chance to examine it closely. In fact, the wolverines wrought havoc along a half-mile section of bank before the Terran could coax them back to the raft.
 ===Chinese===
-然而托尔瓦德没有反对。他们把木筏撑出主流，送它贴着南岸一丛光柳的背风处靠过去。沙恩爬上岸，狼獾跟在后面，抽着鼻子贴他的脚跟转；他把一块块看着有戏的石头翻开，掀掉一座座水下巢穴的顶。那种长着雏形腿的鱼果然在，即便在自家地界也够不机灵，躲不开那双利爪森森的脚掌，被干净利落地从河边浅水里捞了出来。还有一头皮毛油光水滑的兽，宽扁的脑袋，前爪带蹼，活像一头缩小版的海豹——沙恩还没来得及细看，就被塔吉占了去。事实上，在这个地球人把两只狼獾哄回筏上之前，它们已沿着半英里长的河岸大闹了一场。
+然而托尔瓦德没有反对。他们把木筏撑出主流，送它贴着南岸一丛光柳的背风处靠过去。沙恩爬上岸，狼獾跟在后面，抽着鼻子贴他的脚跟转；他把一块块看着有戏的石头翻开，掀掉一座座水下巢穴的顶。那种长着雏形腿的鱼果然在，即便在自家地界也不够机灵，躲不开那双利爪森森的脚掌，被干净利落地从河边浅水里捞了出来。还有一头皮毛油光水滑的兽，宽扁的脑袋，前爪带蹼，活像一头缩小版的海豹——沙恩还没来得及细看，就被塔吉占了去。事实上，在这个地球人把两只狼獾哄回筏上之前，它们已沿着半英里长的河岸大闹了一场。
 
 ===Original===
 As they hunted, Shann got a better idea of the land about the river. It was sere, the vegetation dwindling except for some rough spikes of things pushing through the parched ground like flayed fingers, their puffed redness in contrast to the usual amethystine coloring of Warlock’s growing things. Under the climbing sun that whole stretch of country was revealed in a stark bareness which at first repelled, and then began to interest him.
@@ -1548,7 +1548,7 @@ But what had happened? Thorvald had hurled him back just after that shadow had s
 ===Chinese===
 “塔吉？”
 
-狼獾听见自己的名字，用力一拱，几乎又把他钉回岩壁上，酸痛的肋骨被挤得一阵剧痛。另一侧顶来的第二天，准是托吉在讨他的关注。
+狼獾听见自己的名字，用力一拱，几乎又把他钉回岩壁上，酸痛的肋骨被挤得一阵剧痛。另一侧顶来的第二下，准是托吉在讨他的关注。
 
 可究竟出了什么事？那道影子掠过岩架之后，托尔瓦德立刻把他掼了回来。那道影子！沙恩竭力理清自己记得的一切，脑子飞快地转起来。一艘斯罗格飞船！那么，随后朝他们劈来的那道火鞭，只能是那种能量光束的产物——当初在营地里灭尽了他其余同类的，正是这种东西。可他居然还活着——！
 
@@ -1774,7 +1774,7 @@ Though he suffered a slash across the back of one hand, delivered by the overexc
 
 尽管兴奋过头的塔吉在他一只手背上划开一道口子，沙恩最终还是把两只野兽都带离了洞口——那淌着涎水的怪物此刻正严严实实地堵在洞里，活像个塞子。托尔瓦德望着年轻同伴这一番手脚，竟自放声笑了。
 
-「这总该拖住甲虫人们的脚步了！他们要是把自家小狗崽拽回去，它多半要拿他们撒气——他们围着它刨土的架势，我倒真想瞧瞧。」
+“这总该拖住甲虫人们的脚步了！他们要是把自家小狗崽拽回去，它多半要拿他们撒气——他们围着它刨土的架势，我倒真想瞧瞧。”
 
 ===Original===
 Considering that the monstrous head was swinging from side to side in a collar of what seemed to be immovable rocks, Shann thought Thorvald right. He went down on his knees beside the wolverines, soothing them with hand and voice, trying to get them to obey his orders willingly.
@@ -1786,7 +1786,7 @@ Shann scrambled up, swung out his bleeding hand in the simple motion which meant
 ===Chinese===
 想想那颗怪头正卡在一圈仿佛纹丝不动的岩石中间左摇右晃，沙恩觉得托尔瓦德说得在理。他跪到狼獾身旁，用手抚、用声音哄，想让它们心甘情愿听从号令。
 
-「哈！」托尔瓦德啪地一声拍响沾满泥污的双手，这清脆的一响把两只野兽的注意力都引了过去。
+“哈！”托尔瓦德啪地一声拍响沾满泥污的双手，这清脆的一响把两只野兽的注意力都引了过去。
 
 沙恩一跃而起，甩出那只流血的手，比出一个简单的手势——意思是去狩猎，同时小心地把方向指向西边的谷下游。塔吉朝“猎犬”不情愿地低吼了最后一声，换回一声撕磨耳朵的嚎叫，随后小跑着去了，托吉跟在后头。
 
@@ -1800,7 +1800,7 @@ The small paradise of the valley was no safe campsite. It could not be so long a
 ===Chinese===
 托尔瓦德捉过沙恩那只挨划的手，察看流血的伤口。他从腰间急救包里取出药粉和一条护创的普拉斯塔人造皮，把伤口清洗包扎好。
 
-「你还顶用。」他评了一句，「不过我们最好赶在天黑透之前离开这里。」
+“你还顶用。”他评了一句，“不过我们最好赶在天黑透之前离开这里。”
 
 这处小小的山谷天堂绝非安全的宿营地。只要身后山坡上那怪物还在朝渐暗的天空咆哮泄愤，它就安全不了。两人跟在狼獾后面赶路，追上它们时，它们正就着一眼小泉喝水，两人也感激地分享了几口。随后他们继续前行，心里始终不敢忘记：四周群峰间的什么地方，必定潜伏着那艘一被看见就会攻击的斯罗格飞行器。
 
@@ -1826,11 +1826,11 @@ Clak-claks were meat eaters, only they preferred their chosen prey weak and easy
 “There it is!” Thorvald, pulling himself to his feet by a rock handhold, gazed westward, his gaunt face eager.
 
 ===Chinese===
-「多半是去关照咱们留在山谷里的那位朋友了。」托尔瓦德干巴巴地说，他没看错沙恩投向头顶云天的目光。「够它们忙活的了。」
+“多半是去关照咱们留在山谷里的那位朋友了。”托尔瓦德干巴巴地说，他没看错沙恩投向头顶云天的目光。“够它们忙活的了。”
 
 克拉克鸟是食肉动物，只是它们偏爱挑软弱好欺的猎物下手。被困的“猎犬”必定招它们垂青。此刻回荡在群峰之间的声声尖啸，理该把方圆数英里内的每一只同类都招来。
 
-「在那儿！」托尔瓦德攀着一块凸岩站起身，朝西凝望，瘦削的脸上满是急切。
+“在那儿！”托尔瓦德攀着一块凸岩站起身，朝西凝望，瘦削的脸上满是急切。
 
 ===Original===
 Shann, expecting no less than a cruising Throg ship, searched for cover on their perch. Perhaps if they flattened themselves behind the fall of stones, they might be able to escape attention. Yet Thorvald made no move into hiding. And so Shann followed the line of the other’s fixed stare.
@@ -1856,7 +1856,7 @@ On the third day they came down to one of those fjords which tongued inland, fri
 ===Chinese===
 第三天，他们下到一条峡湾边——这样的峡湾探进内陆，沿海岸缀成一排。他们一路穿行的窄谷里猎物不缺，人和狼獾都吃得饱饱的。虽说兽皮也比两人如今褴褛的制服更经磨。
 
-「现在去哪儿？」沙恩问。
+“现在去哪儿？”沙恩问。
 
 ===Original===
 Would he now learn the purpose driving Thorvald on to this coastland? Certainly such broken country afforded good hiding, but no better concealment than the mountains of the interior.
@@ -1868,7 +1868,7 @@ Shann leaned against the trunk of a conical branched mountain tree, pulling abse
 ===Chinese===
 这回他能弄明白托尔瓦德执意奔向这片海岸的目的了吗？这样支离破碎的地界固然好藏身，可未必比内陆的群山更能掩蔽行踪。
 
-勘测队军官在砾石滩上缓缓转过身，端详他们身后的高峰，也端详这道水湾的走向——细浪几乎舔上他们那双破烂靴子的靴尖。他打开视若珍宝的地图盒，拿着随身携带的几幅条图，开始耐心地逐一核对地标。「我们得再往下走，走到真正的海岸去。」
+勘测队军官在砾石滩上缓缓转过身，端详他们身后的高峰，也端详这道水湾的走向——细浪几乎舔上他们那双破烂靴子的靴尖。他打开视若珍宝的地图盒，拿着随身携带的几幅条图，开始耐心地逐一核对地标。“我们得再往下走，走到真正的海岸去。”
 
 沙恩倚着一棵圆锥形分枝的山地树干，心不在焉地扯着一条条酒红色的树皮——正逢换季，树皮片片剥落。高谷里领教过的那股寒意，到这里已换作一阵潮润的暖意。春天正在变成这北方大陆惯有的那种夏天。就连从外海吹来的清风，也磨去了几分两天前含盐的水雾初初扑面时的那股凛冽。
 
@@ -1880,11 +1880,11 @@ Thorvald brought over the map, his black-rimmed nail tracing a route down one of
 “We head for these.”
 
 ===Chinese===
-「那到了那儿又做什么？」沙恩追问。
+“那到了那儿又做什么？”沙恩追问。
 
 托尔瓦德把地图拿过来，用乌黑的指甲沿一道峡湾描出一条路线，又斜斜指出去，点向一串岛屿——它们连成一线念珠横贯海面，宛如一条花边。
 
-「我们就奔这些岛去。」
+“我们就奔这些岛去。”
 
 ===Original===
 To Shann that made no sense at all. Those islands﻿ ﻿… why, they would offer less chance of establishing a safe base than the broken land in which they now stood. Even the survey scouts had given those spots of sea-encircled earth the most cursory examination from the air.
@@ -1896,9 +1896,9 @@ To Shann that made no sense at all. Those islands﻿ ﻿… why, they would of
 ===Chinese===
 在沙恩看来，这简直毫无道理可言。那些岛……嘿，在那上头建立安全营地的指望，还不如他们此刻立足的这片破碎高地。就连勘测队的侦察员，也不过从空中对那些四面环海的弹丸之地做过最粗略的查看。
 
-「为什么？」他问得直白。到如今他都服从命令，是因为那些命令大体上说得出道理。可他服从托尔瓦德，并不是单凭军阶。
+“为什么？”他问得直白。到如今他都服从命令，是因为那些命令大体上说得出道理。可他服从托尔瓦德，并不是单凭军阶。
 
-「因为那边有一样东西，一样眼下可能扭转全局的东西。沃洛克并不是一颗空荡荡的星球。」
+“因为那边有一样东西，一样眼下可能扭转全局的东西。沃洛克并不是一颗空荡荡的星球。”
 
 ===Original===
 Shann jerked free a long thong of loose bark, rolling it between his fingers. Had Thorvald cracked? He knew that the officer had disagreed with the findings of the team and had been an unconvinced minority of one who had refused to subscribe to the report that Warlock had no native intelligent life and therefore was ready and waiting for human settlement because it was technically an empty world. But to continue to cling to that belief without a single concrete proof was certainly a sign of mental imbalance.
@@ -1912,7 +1912,7 @@ And Thorvald was regarding him now with frowning impatience. You were supposed t
 
 而托尔瓦德此刻正皱着眉，不耐烦地打量他。人家犯了妄想，你不是该顺着哄吗？只是，一个兴许要你命的狂想，你也能俯首迁就吗？托尔瓦德要想跳岛碰运气，去找那从来不存在的东西，沙恩大可不必奉陪。军官若想动硬的，好啊，沙恩手里也有一支击晕枪，而且他自信更能号令那两只狼獾。要不，只对这个计划口头敷衍一番……只是，瞧着那双灰眼睛深处锁定自己的光，他不信这世上谁劝得动托尔瓦德放下这个执念。
 
-「你不信我，对不对？」那声逼问里腾起一股火气。
+“你不信我，对不对？”那声逼问里腾起一股火气。
 
 ===Original===
 “Why shouldn’t I?” Shann tried to temporize. “You’ve had a lot of exploration experience; you should know about such things. I don’t pretend to be any authority.”
@@ -1922,11 +1922,11 @@ Thorvald refolded the map and placed it in the case. Then he pulled at the seali
 On his palm lay a coin-shaped medallion, bone-white but possessing an odd luster which bone would not normally show. And it was carved. Shann put out a finger, though he had a strange reluctance to touch the object. When he did he experienced a sensation close to the tingle of a mild electric shock. And once he had made that contact, he was also impelled to pick up that disk and examine it more closely.
 
 ===Chinese===
-「我凭什么不信？」沙恩想拖一时是一时。「你勘探经验丰富，这种事该你懂。我可不敢冒充权威。」
+“我凭什么不信？”沙恩想拖一时是一时。“你勘探经验丰富，这种事该你懂。我可不敢冒充权威。”
 
 托尔瓦德把地图重新叠好，放回盒中。接着他扯开军上衣的封襟，往内里一个暗袋中摸索。他摊开手指，亮出他的珍藏。
 
-他掌心躺着一枚硬币形状的圆牌（medallion），骨白色，泛着一种骨头通常不会有的异样光泽。上面还镌着花纹。沙恩伸出一根手指，心里却莫名生出一股不愿触碰那物件的抵触。指尖一搭上去，他便感到一阵近似轻微电击的麻刺。而这一触之后，他又被一股冲动攫住，想把那圆盘拿起来细看。
+他掌心躺着一枚硬币形状的圆盘（medallion），骨白色，泛着一种骨头通常不会有的异样光泽。上面还镌着花纹。沙恩伸出一根手指，心里却莫名生出一股不愿触碰那物件的抵触。指尖一搭上去，他便感到一阵近似轻微电击的麻刺。而这一触之后，他又被一股冲动攫住，想把那圆盘拿起来细看。
 
 ===Original===
 The carved pattern was very intricate and had been done with great delicacy and skill, though the whorls, oddly shaped knobs, ribbon tracings, made no connected design he could determine. After a moment or two of study, Shann became aware that his eyes, following those twists and twirls, were “fixed,” that it required a distinct effort to look away from the thing. Feeling some of that same alarm as he had known when he first heard the wailing of the Throg hound, he let the disk fall back into Thorvald’s hold, even more disturbed when he discovered that to relinquish his grasp required some exercise of will.
@@ -1934,9 +1934,9 @@ The carved pattern was very intricate and had been done with great delicacy and 
 “What is it?”
 
 ===Chinese===
-镌纹繁复之极，刻工精巧娴熟，只是那些涡纹、形状古怪的圆突和缎带似的细线，拼不出一幅他能辨认的连贯图案。端详片刻之后，沙恩察觉自己的目光已被那些盘旋缭绕的纹路「定」住了——要把视线从那东西上挪开，竟得花一番实实在在的力气。他心里涌起初闻斯罗格“猎犬”哀嚎时那股警惧，赶紧让圆盘落回托尔瓦德手中；待发现自己连松开手指都须动用意志，他愈发惊惶不安了。
+镌纹繁复之极，刻工精巧娴熟，只是那些涡纹、形状古怪的圆突和缎带似的细线，拼不出一幅他能辨认的连贯图案。端详片刻之后，沙恩察觉自己的目光已被那些盘旋缭绕的纹路“定”住了——要把视线从那东西上挪开，竟得花一番实实在在的力气。他心里涌起初闻斯罗格“猎犬”哀嚎时那股警惧，赶紧让圆盘落回托尔瓦德手中；待发现自己连松开手指都须动用意志，他愈发惊惶不安了。
 
-「这是什么？」
+“这是什么？”
 
 ===Original===
 Thorvald restored the coin to his hiding place.
@@ -1946,11 +1946,11 @@ Thorvald restored the coin to his hiding place.
 Shann’s eyes widened. He absently rubbed the fingers which had held the bone coin﻿—if it was a coin﻿—back and forth across the torn front of his blouse. That tingle﻿ ﻿… did he still feel it? Or was his imagination at work again? But an object not listed in the exhaustive Survey Archives would mean some totally new civilization, a new stellar race.
 
 ===Chinese===
-托尔瓦德把那圆牌放回藏处。
+托尔瓦德把那圆盘放回藏处。
 
-「你来说吧。我只能告诉你一点：档案库（the Archives）里查不到任何与这东西有一丝近似之处的记录。」
+“你来说吧。我只能告诉你一点：档案库（the Archives）里查不到任何与这东西有一丝近似之处的记录。”
 
-沙恩睁大了眼睛。他怔怔地摩挲着捏过那枚骨圆牌的手指——倘若它当真算枚硬币的话——在撕破的军上衣前襟上来回蹭着。那阵麻刺……他还感觉得到么？还是又是想象力在作祟？可一件在包罗万象的勘测队档案库里都查不到的物件，便意味着某种全然陌生的文明，一个新的星际种族。
+沙恩睁大了眼睛。他怔怔地摩挲着捏过那枚骨圆盘的手指——倘若它当真算枚硬币的话——在撕破的军上衣前襟上来回蹭着。那阵麻刺……他还感觉得到么？还是又是想象力在作祟？可一件在包罗万象的勘测队档案库里都查不到的物件，便意味着某种全然陌生的文明，一个新的星际种族。
 
 ===Original===
 “It is definitely a created article,” the Survey officer continued. “And it was found on the beach of one of those sea islands.”
@@ -1960,11 +1960,11 @@ Shann’s eyes widened. He absently rubbed the fingers which had held the bone c
 “Throg work﻿—*this*?” Thorvald was openly scornful. “Throgs have no conception of such art. You must have seen their metal plates﻿—those are the beetle-heads’ idea of beauty. Have those the slightest resemblance to this?”
 
 ===Chinese===
-「这确凿是件人造物。」勘测队军官接着说，「而且，它是在其中一座海岛的海滩上发现的。」
+“这确凿是件人造物。”勘测队军官接着说，“而且，它是在其中一座海岛的海滩上发现的。”
 
-「斯罗格人的？」可沙恩心里早知道答案。
+“斯罗格人的？”可沙恩心里早知道答案。
 
-「斯罗格人的活计——*这个*？」托尔瓦德一脸毫不掩饰的讥诮。「斯罗格人对这种艺术毫无概念。他们的金属板面你总见过——那便是甲虫脑袋心目中的美。那玩意儿跟这个有半点相像吗？」
+“斯罗格人的活计——*这个*？”托尔瓦德一脸毫不掩饰的讥诮。“斯罗格人对这种艺术毫无概念。他们的金属板面你总见过——那便是甲虫脑袋心目中的美。那玩意儿跟这个有半点相像吗？”
 
 ===Original===
 “Then who made it?”
@@ -1974,11 +1974,11 @@ Shann’s eyes widened. He absently rubbed the fingers which had held the bone c
 “Why?”
 
 ===Chinese===
-「那是谁造的？」
+“那是谁造的？”
 
-「要么沃洛克现在有——或曾经有过——一个土著种族，文明形态成熟稳固，发达到了足以孕育这般精妙艺术的程度；要么便是在我们和斯罗格人之前，另有太空来客到过此地。而后一种可能，我不信——」
+“要么沃洛克现在有——或曾经有过——一个土著种族，文明形态成熟稳固，发达到了足以孕育这般精妙艺术的程度；要么便是在我们和斯罗格人之前，另有太空来客到过此地。而后一种可能，我不信——”
 
-「为什么？」
+“为什么？”
 
 ===Original===
 “Because this was carved of bone or an allied substance. We haven’t been quite able to identify it in the labs, but it is basically organic material. It was found exposed to the weather and yet it is in perfect condition, could have been carved any time within the past five years. It has been handled, yes, but not roughly. And we have come across evidences of no other star-cruising races or species save ourselves and the Throgs. No, I say this was made here on Warlock, not too long ago, and by intelligent beings of a very high grade of civilization.”
@@ -1988,11 +1988,11 @@ Shann’s eyes widened. He absently rubbed the fingers which had held the bone c
 “An old race, maybe,” Thorvald mused, “a very old race, perhaps in decline, reduced to a remnant in numbers with good reason to retire into hiding. No, we’ve discovered no cities, no evidence of a native culture past or present. But this﻿—” he touched the front of his blouse﻿—“was found on the shore of an island. We may have been looking in the wrong place for our natives.”
 
 ===Chinese===
-「因为这东西是用骨头或相近材质雕成的。我们在实验室里始终未能完全鉴定出来，但它基本上是有机材料。它被发现时暴露在风吹日晒之下，品相却完好无损，雕刻年代不出过去五年之内。它被人摆弄过，这不假，但动作并不粗鲁。而除我们和斯罗格人之外，我们从未撞见过任何其他星际航行种族或物种的踪迹。不，我说，这东西就是在沃洛克本地造的，为时不久，出自一种文明程度极高的智慧生命之手。」
+“因为这东西是用骨头或相近材质雕成的。我们在实验室里始终未能完全鉴定出来，但它基本上是有机材料。它被发现时暴露在风吹日晒之下，品相却完好无损，雕刻年代不出过去五年之内。它被人摆弄过，这不假，但动作并不粗鲁。而除我们和斯罗格人之外，我们从未撞见过任何其他星际航行种族或物种的踪迹。不，我说，这东西就是在沃洛克本地造的，为时不久，出自一种文明程度极高的智慧生命之手。”
 
-「可他们总该有城市吧。」沙恩提出异议。「我们在这儿待了好几个月，整个大陆都勘遍了。真有的话，我们总该见过他们本人，或者见过些痕迹。」
+“可他们总该有城市吧。”沙恩提出异议。“我们在这儿待了好几个月，整个大陆都勘遍了。真有的话，我们总该见过他们本人，或者见过些痕迹。”
 
-「也许是个古老的种族，」托尔瓦德沉吟道，「一个非常古老的种族，或许正在衰落，人口凋零成一脉残裔，自有一万个遁世藏匿的理由。不错，我们没发现过城市，没发现土著文化既往或现今的任何证据。可这个东西——」他碰了碰军上衣的前襟——「是在一座岛的海滩上找到的。我们找土著，也许一直找错了地方。」
+“也许是个古老的种族，”托尔瓦德沉吟道，“一个非常古老的种族，或许正在衰落，人口凋零成一脉残裔，自有一万个遁世藏匿的理由。不错，我们没发现过城市，没发现土著文化既往或现今的任何证据。可这个东西——”他碰了碰军上衣的前襟——“是在一座岛的海滩上找到的。我们找土著，也许一直找错了地方。”
 
 ===Original===
 “The sea﻿ ﻿…” Shann glanced with new interest at the green water surging in wavelets along the edge of the fjord.
@@ -2002,11 +2002,11 @@ Shann’s eyes widened. He absently rubbed the fingers which had held the bone c
 “But scouts have been here for more than a year, one team or another. And nobody saw anything or found any traces.”
 
 ===Chinese===
-「海……」沙恩重新来了兴致，望向峡湾边缘翻涌细浪的绿水。
+“海……”沙恩重新来了兴致，望向峡湾边缘翻涌细浪的绿水。
 
-「正是，海！」
+“正是，海！”
 
-「可侦察队一队接一队，在这儿待了一年多。谁也没见过什么，没找到过什么痕迹。」
+“可侦察队一队接一队，在这儿待了一年多。谁也没见过什么，没找到过什么痕迹。”
 
 ===Original===
 “All four of our base camps were set inland, our explorations along the coast were mainly carried out by flitter, except for one party﻿—the one which found this. And there may be excellent local reasons why any native never showed himself to us. For that matter, they may not be able to exist on land at all, any more than we could live without artificial aids in the sea.”
@@ -2016,11 +2016,11 @@ Shann’s eyes widened. He absently rubbed the fingers which had held the bone c
 “Now we must make a real attempt to find them if they do exist anywhere near here. A friendly native race could make all the difference in the world in any struggle with the Throgs.”
 
 ===Chinese===
-「我们的四座基地营地全设在内陆，沿海的勘察多半是乘飞梭进行的，只有一支小队是例外——找到这东西的正是他们。至于土著为何从不向我们露面，也许有着非常充分的本地缘由。说不定他们根本无法在陆地上生存，就像我们不用人工装备便活在海里一样。」
+“我们的四座基地营地全设在内陆，沿海的勘察多半是乘飞梭进行的，只有一支小队是例外——找到这东西的正是他们。至于土著为何从不向我们露面，也许有着非常充分的本地缘由。说不定他们根本无法在陆地上生存，就像我们不用人工装备便无法活在海里一样。”
 
-「现在——？」
+“现在——？”
 
-「现在，如果他们当真存在于这附近什么地方，我们就必须真正下一番功夫去找他们。在与斯罗格人的任何较量中，一个友好的土著种族都可能彻底扭转大局。」
+“现在，如果他们当真存在于这附近什么地方，我们就必须真正下一番功夫去找他们。在与斯罗格人的任何较量中，一个友好的土著种族都可能彻底扭转大局。”
 
 ===Original===
 “Then you did have more than the dreams to back you when you argued with Fenniston!” Shann cut in.
@@ -2030,11 +2030,11 @@ Thorvald’s eyes were on him again. “When did you hear that, Lantee?”
 To his great embarrassment, Shann found himself flushing. “I heard you, the day you left for Headquarters,” he admitted, and then added in his own defense, “Probably half the camp did, too.”
 
 ===Chinese===
-「这么说，你当年跟芬尼斯顿（Fenniston）争的时候，除了那些『梦』，手里还捏着别的凭据！」沙恩插嘴道。
+“这么说，你当年跟芬尼斯顿（Fenniston）争的时候，除了那些‘梦’，手里还捏着别的凭据！”沙恩插嘴道。
 
-托尔瓦德的目光又落回他身上。「你什么时候听说的，兰蒂？」
+托尔瓦德的目光又落回他身上。“你什么时候听说的，兰蒂？”
 
-沙恩发觉自己红了脸，窘得不行。「你动身去总部那天，我听见的。」他认了，随即又替自己辩上一句，「多半大半个营地也都听见了。」
+沙恩发觉自己红了脸，窘得不行。“你动身去总部那天，我听见的。”他认了，随即又替自己辩上一句，“多半大半个营地也都听见了。”
 
 ===Original===
 Thorvald’s gathering frown flickered away. He gave a snort of laughter. “Yes, I guess we did rather get to the bellowing point that morning. The dreams﻿—” he came back to the subject﻿—“Yes, the dreams were﻿—are﻿—important. We had their warning from the start. Lorry was the First-In Scout who charted Warlock, and he is a good man. I guess I can break secret now to tell you that his ship was equipped with a new experimental device which recorded﻿—well, you might call it an ‘emanation’﻿—a radiation so faint its source could not be traced. And it registered whenever Lorry had one of those dreams. Unfortunately, the machine was very new, very much in the untested stage, and its performance when checked later in the lab was erratic enough so the powers-that-be questioned all its readings. They produced a half dozen answers to account for that tape, and Lorry only caught the recording as long as he was on a big bay to the south.
@@ -2042,15 +2042,15 @@ Thorvald’s gathering frown flickered away. He gave a snort of laughter. “Yes
 “Then when two check flights came in later, carrying perfected machines and getting no recordings, it was all written off as a mistake in the first experiment. A planet such as Warlock is too big a find to throw away when there was no proof of occupancy. And the settlement boys rushed matters right along.”
 
 ===Chinese===
-托尔瓦德眉间聚起的怒意一闪而散。他噗地哼笑一声。「是啊，那天早上我们大概确实吵到咆哮的地步了。那些『梦』——」他回到正题——「不错，那些『梦』当时是——现在也是——要紧的。我们从一开始就得了它们的警告。为沃洛克绘制星图的先遣侦察员是洛里（Lorry），那人是个靠得住的角色。我想现在可以破例向你泄一回密：他的船上装了一台新式的实验性装置，能记录下——嗯，你可以称之为一种『散发』——一种微弱得无法追溯来源的辐射。每当洛里做那种梦，它就有反应。不幸的是，那台机器非常新，还完全处在未经检验的阶段，后来在实验室里复核性能时，表现又飘忽得可以，以致当权的那几位把它所有的读数都打上了问号。他们给那卷记录带编排出六种解释，而洛里也只是在南方一座大海湾上空时，才捕捉到过那段记录。
+托尔瓦德眉间聚起的怒意一闪而散。他噗地哼笑一声。“是啊，那天早上我们大概确实吵到咆哮的地步了。那些‘梦’——”他回到正题——“不错，那些‘梦’当时是——现在也是——要紧的。我们从一开始就得了它们的警告。为沃洛克绘制星图的先遣侦察员是洛里（Lorry），那人是个靠得住的角色。我想现在可以破例向你泄一回密：他的船上装了一台新式的实验性装置，能记录下——嗯，你可以称之为一种‘散发’——一种微弱得无法追溯来源的辐射。每当洛里做那种梦，它就有反应。不幸的是，那台机器非常新，还完全处在未经检验的阶段，后来在实验室里复核性能时，表现又飘忽得可以，以致当权的那几位把它所有的读数都打上了问号。他们给那卷记录带编排出六种解释，而洛里也只是在南方一座大海湾上空时，才捕捉到过那段记录。
 
-「后来两趟复核飞行抵达，装的是改良完善的机器，却什么也没录到，于是整桩事被一笔勾销，算作头一次实验出的错。像沃洛克这样的行星是个天大的发现，在对方的占据拿不出证据的情况下，谁也舍不得扔掉。于是搞定居事务的那伙人便急急忙忙把事情办了下去。」
+“后来两趟复核飞行抵达，装的是改良完善的机器，却什么也没录到，于是整桩事被一笔勾销，算作头一次实验出的错。像沃洛克这样的行星是个天大的发现，在对方的占据拿不出证据的情况下，谁也舍不得扔掉。于是搞定居事务的那伙人便急急忙忙把事情办了下去。”
 
 ===Original===
 Shann recalled his own vivid dream of the skull-rock set in the lap of water﻿—this sea? And another small point fell into place to furnish the beginning of a pattern. “I was asleep on the raft when I dreamed about that skull-mountain,” he said slowly, wondering if he were making sense.
 
 ===Chinese===
-沙恩回想自己那个鲜活的梦：一座骷髅山安卧在水的怀抱里——就是这片海么？又一个小点归了位，凑出一幅图案的开端。「我梦见那座骷髅山的时候，正在木筏上睡觉。」他缓缓说道，心里没底这话讲不讲得通。
+沙恩回想自己那个鲜活的梦：一座骷髅山安卧在水的怀抱里——就是这片海么？又一个小点归了位，凑出一幅图案的开端。“我梦见那座骷髅山的时候，正在木筏上睡觉。”他缓缓说道，心里没底这话讲不讲得通。
 
 ===Original===
 Thorvald’s head came up with the alert stance of Taggi on a strong game scent.
@@ -2060,7 +2060,7 @@ Thorvald’s head came up with the alert stance of Taggi on a strong game scent.
 ===Chinese===
 托尔瓦德霍地抬起头，那副警觉劲儿，活像塔吉嗅到浓烈猎物气息时的模样。
 
-「不错，你在木筏上梦见了骷髅山，我梦见的则是一座张着绿幕的洞窟。咱们俩都在水上——而那水，归根结底都与这片海相通。水会不会是种导体？我在想……」他的手又一次伸进军上衣。他穿过那条砾石沙滩，把手指浸进水里，再让水珠滴落到另一只手托着的那个刻纹圆盘上。
+“不错，你在木筏上梦见了骷髅山，我梦见的则是一座张着绿幕的洞窟。咱们俩都在水上——而那水，归根结底都与这片海相通。水会不会是种导体？我在想……”他的手又一次伸进军上衣。他穿过那条砾石沙滩，把手指浸进水里，再让水珠滴落到另一只手托着的那个刻纹圆盘上。
 
 ===Original===
 “What are you doing?” Shann could see no purpose in that.
@@ -2070,11 +2070,11 @@ Thorvald did not answer. He had pressed wet hand to dry now, palm to palm, the c
 “That way.” He spoke with a new odd tonelessness.
 
 ===Chinese===
-「你在干什么？」沙恩看不出这一手有什么名堂。
+“你在干什么？”沙恩看不出这一手有什么名堂。
 
-托尔瓦德没有答话。他两掌相合，湿掌对干掌，把那枚圆牌紧紧扣在当中。他转过四分之一个圆，面向依然遥远的外海。
+托尔瓦德没有答话。他两掌相合，湿掌对干掌，把那枚圆盘紧紧扣在当中。他转过四分之一个圆，面向依然遥远的外海。
 
-「那边。」他开口，声音里带着一种新异的平板，听不出丝毫起伏。
+“那边。”他开口，声音里带着一种新异的平板，听不出丝毫起伏。
 
 ===Original===
 Shann stared into the other’s face. All the eager alertness of only a moment earlier had been wiped away. Thorvald was no longer the man he had known, but in some frightening way a husk, holding a quite different personality. The younger Terran answered his fear with an attack from the old days of rough in-fighting in the Dumps of Tyr. He brought his right hand down hard in a sharp chop across the officer’s wrists. The bone coin spun to the sand and Thorvald stumbled, staggering forward a step or two. Before he could recover balance Shann had stamped on the medallion.
@@ -2082,7 +2082,7 @@ Shann stared into the other’s face. All the eager alertness of only a moment e
 Thorvald whirled, his stunner drawn with a speed for which Shann gave him high marks. But the younger man’s own weapon was already out and ready. And he talked﻿—fast.
 
 ===Chinese===
-沙恩直直盯进对方的脸。短短一刻之前还满面的急切警醒，已被抹得干干净净。托尔瓦德不再是他认识的那个人，而是以某种骇人的方式成了一具空壳，壳里装着一个截然不同的人格。年轻的地球人应付恐惧的法子，是使出当年在提尔垃圾场里粗野近身斗殴的老一套——抢先出手。他右手化作手刀，狠狠劈过军官的双腕。那枚骨圆牌旋着飞落沙地，托尔瓦德一个趔趄，踉跄着朝前抢出一两步。还没等他稳住身形，沙恩已一脚踩住了那枚圆牌。
+沙恩直直盯进对方的脸。短短一刻之前还满面的急切警醒，已被抹得干干净净。托尔瓦德不再是他认识的那个人，而是以某种骇人的方式成了一具空壳，壳里装着一个截然不同的人格。年轻的地球人应付恐惧的法子，是使出当年在提尔垃圾场里粗野近身斗殴的老一套——抢先出手。他右手化作手刀，狠狠劈过军官的双腕。那枚骨圆盘旋着飞落沙地，托尔瓦德一个趔趄，踉跄着朝前抢出一两步。还没等他稳住身形，沙恩已一脚踩住了那枚圆盘。
 
 托尔瓦德旋身回转，击晕枪出鞘之快，沙恩在心里给他打了个高分。但年轻人自己的枪也早已在手待发。同时他开了口——说得飞快。
 
@@ -2094,11 +2094,11 @@ His demand got through to a Thorvald who was himself again.
 “What was *I* doing?” came a counter demand.
 
 ===Chinese===
-「那东西危险！你刚才干了什么——它对你做了什么？」
+“那东西危险！你刚才干了什么——它对你做了什么？”
 
 这一连串逼问，钻进了已然回魂的托尔瓦德耳中。
 
-「*我*刚才在干什么？」对方反问。
+“*我*刚才在干什么？”对方反问。
 
 ===Original===
 “You were acting like a mind-controlled.”
@@ -2108,11 +2108,11 @@ Thorvald stared at him incredulously, then with a growing spark of interest.
 “The minute you dripped water on that thing you changed,” Shann continued.
 
 ===Chinese===
-「你那副样子，活像个精神受控者（mind-controlled）。」
+“你那副样子，活像个精神受控者（mind-controlled）。”
 
 托尔瓦德难以置信地瞪着他，随即眼中渐次燃起一星兴味。
 
-「你把水滴上那东西的一瞬间，人就变了。」沙恩接着说。
+“你把水滴上那东西的一瞬间，人就变了。”沙恩接着说。
 
 ===Original===
 Thorvald reholstered his stunner. “Yes,” he mused, “why *did* I want to drip water on it? Something prompted me﻿ ﻿…” He ran his still damp hand up the angle of his jaw, across his forehead as if to relieve some pain there. “What else did I do?”
@@ -2122,11 +2122,11 @@ Thorvald reholstered his stunner. “Yes,” he mused, “why *did* I want to dr
 “And why did you move in to stop me?”
 
 ===Chinese===
-托尔瓦德把击晕枪收回枪套。「是啊，」他若有所思，「*我*当时为什么偏偏想往上面滴水？有什么东西在撺掇我……」他抬手顺着下颌的棱角往上抹，抹过前额，那手还潮着，仿佛要压平那里的什么疼痛。「我还做了什么？」
+托尔瓦德把击晕枪收回枪套。“是啊，”他若有所思，“*我*当时为什么偏偏想往上面滴水？有什么东西在撺掇我……”他抬手顺着下颌的棱角往上抹，抹过前额，那手还潮着，仿佛要压平那里的什么疼痛。“我还做了什么？”
 
-「转过身朝着海，说了声『那边』。」沙恩应声答道。
+“转过身朝着海，说了声‘那边’。”沙恩应声答道。
 
-「那你又为什么要上来拦我？」
+“那你又为什么要上来拦我？”
 
 ===Original===
 Shann shrugged. “When I first touched that thing I felt a shock. And I’ve seen mind-controlled﻿—” He could have bitten his tongue for betraying that. The world of the mind-controlled was very far from the life Thorvald and his kind knew.
@@ -2136,9 +2136,9 @@ Shann shrugged. “When I first touched that thing I felt a shock. And I’ve se
 He proceeded to wrap the disk well in his bit of cloth, taking care not to touch it again with his bare fingers while he stowed it away.
 
 ===Chinese===
-沙恩耸耸肩。「我头一回碰那东西时，就挨过一下麻震。何况我见过精神受控者——」话一出口，他就恨不能咬掉自己的舌头。精神受控者的世界，与托尔瓦德和他那一类人所过的生活，相隔不知多少重天。
+沙恩耸耸肩。“我头一回碰那东西时，就挨过一下麻震。何况我见过精神受控者——”话一出口，他就恨不能咬掉自己的舌头。精神受控者的世界，与托尔瓦德和他那一类人所过的生活，相隔不知多少重天。
 
-「有意思。」对方评道。「年纪这么轻，见识倒不少啊，兰蒂——而且看样子大半还记得。不过这个小小玩物，我同意你的看法；它随身带着危险，远不像外表那样无害。」他扯下一条如今权当衣袖、正随风飘舞的破布条。「麻烦把脚挪开，咱们先叫它歇业。」
+“有意思。”对方评道。“年纪这么轻，见识倒不少啊，兰蒂——而且看样子大半还记得。不过这个小小玩物，我同意你的看法；它随身带着危险，远不像外表那样无害。”他扯下一条如今权当衣袖、正随风飘舞的破布条。“麻烦把脚挪开，咱们先叫它歇业。”
 
 他动手用那片布把圆盘裹了个严实，收起来的时候，小心翼翼不再让光手指碰它。
 
@@ -2148,7 +2148,7 @@ He proceeded to wrap the disk well in his bit of cloth, taking care not to touch
 Shann gazed down at the green water, opaque, not to be pierced to the depths by human sight. Anything might lurk there. Suddenly the Throgs became normal when balanced against an unknown living in the murky depths of an aquatic world. Another attack on the Throg-held camp could be well preferred to such exploration as Thorvald had in mind. Yet Shann did not voice any protest as the Survey officer faced again in the same direction as the disk had pointed him moments before.
 
 ===Chinese===
-「我不知道咱们手里这算个什么——一把能开某扇门的钥匙，还是一个专逮粗心人的陷阱。它怎么起作用、为何起作用，我猜不透。但有一点咱们大可放心：它总不会只是哪位无忧无虑的少女的项链坠盒，也不是一枚能拿去最近的酒吧花掉的信用币。这么说，它给我指了海的方向，是么？好吧，这一点我认账。也许咱们还能把它物归原主——*等*咱们弄清那位主是谁、或者是何物之后。」
+“我不知道咱们手里这算个什么——一把能开某扇门的钥匙，还是一个专逮粗心人的陷阱。它怎么起作用、为何起作用，我猜不透。但有一点咱们大可放心：它总不会只是哪位无忧无虑的少女的项链坠盒，也不是一枚能拿去最近的酒吧花掉的信用币。这么说，它给我指了海的方向，是么？好吧，这一点我认账。也许咱们还能把它物归原主——*等*咱们弄清那位主是谁、或者是何物之后。”
 
 沙恩俯视那片绿水，水色滞重不透，人眼望不进它的深处。那里头什么都可能潜伏着。同栖身于水世界幽暗深渊里的未知之物一比，斯罗格人忽然显得正常起来。比起托尔瓦德心里盘算的这种勘探，再去攻打一次斯罗格人盘踞的营地，倒不失为更好的差事。然而当勘测队军官重新朝方才圆盘指引的方向转过身去时，沙恩没有出声提出半句异议。
 
@@ -2973,7 +2973,7 @@ A trap﻿ ﻿… He revolved in his mind all the traps he knew which could be 
 ===Chinese===
 湿的！这也许意味着那位访客方才驾到，也可能不过是没多久前溅上去的一星浪沫。但沙恩心里已经认定：他找到了那暗探的入口。他能把它变成一座陷阱吗？他又往柴捆里添了一截浮木，再捡起两截，才回到前头的崖壁去。
 
-陷阱……他在心里把自知道的陷阱盘了一遍，拣出能在眼下用的。饵，他已经定了——就是他自己手上的活计。而只要他的计划成真——希望这东西，从来不是轻易死得掉的——那么这一回，他的力气也不会白费。
+陷阱……他在心里把自己知道的陷阱盘了一遍，拣出能在眼下用的。饵，他已经定了——就是他自己手上的活计。而只要他的计划成真——希望这东西，从来不是轻易死得掉的——那么这一回，他的力气也不会白费。
 
 ===Original===
 So he went back to the same job he had done the day before, making do with skin strips he had considered second-best before, smoothing, cutting. Only the trap occupied his mind, and close to sunset he knew just what he was going to do and how.
@@ -3038,7 +3038,7 @@ The canoe﻿ ﻿… his work on it had been a careless botching. Better to hav
 ===Original===
 Shann stood up and both wolverines moved uneasily, though neither made a sound. A picture in his mind! But this time he wasn’t asleep; he wasn’t dreaming a dream﻿—to be used for his own defeat. Only (that other could not know this) the pressure which had planted the idea of new work to be done in his mind﻿—an idea one part of him accepted as fact﻿—had not taken warning from his move. He was supposed to be under control; the Terran was sure of that. All right, so he would play that part. He must if he would entice the trapper into his trap.
 ===Chinese===
-沙恩站起身，两只狼獾都不安地动了动，却谁也没出声。一幅印在他脑子里的图！可这一回他没有睡着；他不是在做一场「梦」——不是要被拿来葬送自己。只是（那一位无从知道这一层）那股把「还有新活计要干」的念头栽进他心里的压力——他身上已有一部分把这个念头当作了事实——并未因他的举动而心生戒备。照理说，他该是处在控制之下的；这一点地球人确信不疑。好，那他就把这个角色扮下去。想把设陷人诱进他自己布下的罗网，他就非扮不可。
+沙恩站起身，两只狼獾都不安地动了动，却谁也没出声。一幅印在他脑子里的图！可这一回他没有睡着；他不是在做一场“梦”——不是要被拿来葬送自己。只是（那一位无从知道这一层）那股把“还有新活计要干”的念头栽进他心里的压力——他身上已有一部分把这个念头当作了事实——并未因他的举动而心生戒备。照理说，他该是处在控制之下的；这一点地球人确信不疑。好，那他就把这个角色扮下去。想把设陷人诱进他自己布下的罗网，他就非扮不可。
 
 ===Original===
 He holstered his stunner, walked out into the open, paying no heed now to the patches of light through which he must pass on his way to the path his own feet had already worn to the boat beach. As he went, Shann tried to counterfeit what he believed would be the gait of a man under compulsion.
@@ -3078,7 +3078,7 @@ Roughly the figure was more humanoid than the Throgs. The upper limbs were not t
 ===Original===
 The captive no longer struggled, but sat quietly in the tangle of the snare Shann had set, watching the Terran steadily as if there were no difficulty in seeing through the brilliance of the beam to the man who held it. And, oddly enough, Shann experienced no repulsion toward its reptilian appearance as he had upon first sighting the beetle-Throg. On impulse he put down his torch on a rock and walked into the light to face squarely the thing out of the sea.
 ===Chinese===
-俘虏不再挣扎，安静地坐在沙恩布下的罗网缠结里，定定地望着地球人，仿佛要透过来炬光的炫亮、看清持炬的人毫不费事。而说来也怪，面对这副爬虫般的形容，沙恩竟不像初见甲虫般的斯罗格人时那样心生憎恶。他一时冲动，把原子炬搁在一块岩石上，自己走进光里，正面直视这个从海里出来的东西。
+俘虏不再挣扎，安静地坐在沙恩布下的罗网缠结里，定定地望着地球人，仿佛要透过炬光的炫亮、看清持炬的人毫不费事。而说来也怪，面对这副爬虫般的形容，沙恩竟不像初见甲虫般的斯罗格人时那样心生憎恶。他一时冲动，把原子炬搁在一块岩石上，自己走进光里，正面直视这个从海里出来的东西。
 
 ===Original===
 Still eying Shann, the captive raised one limb and gave an absentminded tug to the belt it wore. Shann, noting that gesture, was struck by a wild surmise, leading him to study the prisoner more narrowly. Allowing for the alien structure of bone, the nonhuman skin; this creature was delicate, graceful, in its way beautiful, with a fragility of limb which backed up his suspicions. Moved by no pressure from the other, but by his own will and sense of fitness, Shann stooped to cut the control line of his snare.
@@ -3130,7 +3130,7 @@ The finger tips no longer made contact between them. Stepping back, her hands no
 ===Original===
 Her head came up. She might be dumb, but plainly she was not deaf. And she gazed down into the hollow as the wolverines answered his summons with growls. Her profile reminded Shann of something for an instant; but it should have been golden-yellow instead of silver with two jeweled patterns ringing the snout. Yes, that small plaque he had seen in the cabin of one of the ship’s officers. A very old Terran legend﻿—“Dragon,” the officer had named the creature. Only that one had possessed a serpent’s body, a lizard’s legs and wings.
 ===Chinese===
-她的头扬了起来。她也许不会说话，但显然并不聋。狼獾们应着他的呼哨发出咆哮，她便朝洼坑里望去。她的侧影让沙恩一时想起什么；只是她本该是金黄金黄的，而非这银白之色，吻部还环着两圈宝石纹样。对了，是他在一位飞船军官的舱室里见过的一块小饰板。一个非常古老的地球传说——那位军官管那生物叫「龙」（Dragon）。只不过那一条生着蛇的身躯、蜥蜴的腿和翅膀。
+她的头扬了起来。她也许不会说话，但显然并不聋。狼獾们应着他的呼哨发出咆哮，她便朝洼坑里望去。她的侧影让沙恩一时想起什么；只是她本该是金黄金黄的，而非这银白之色，吻部还环着两圈宝石纹样。对了，是他在一位飞船军官的舱室里见过的一块小饰板。一个非常古老的地球传说——那位军官管那生物叫“龙”（Dragon）。只不过那一条生着蛇的身躯、蜥蜴的腿和翅膀。
 
 ===Original===
 Shann gave a sudden start, aware his thoughts had made him careless, or had she in some way led him into that bypath of memory for her own purposes? Because now she held some object in the curve of her curled fingers, regarding him with those unblinking yellow eyes. Eyes﻿ ﻿… eyes﻿ ﻿… Shann dimly heard the alarm cry of the wolverines. He tried to snap draw his stunner, but it was too late.
@@ -3168,7 +3168,7 @@ And again there was the lightening of the pressure, the slight recoil, which cou
 ===Original===
 Dreams, these Warlockians dealt in and through dreams. And the opposite of dreams are facts! His name, his breed, his sex﻿—these were facts. And Warlock itself was a fact. The earth under his boots was a fact. The water which washed around the island was a fact. The air he breathed was a fact. Flesh, blood, bones﻿—facts, all of them. Now he was a struggling identity imprisoned in a rebel body. But that body was real. He tried to feel it. Blood pumped from his heart, his lungs filled and emptied; he struggled to feel those processes.
 ===Chinese===
-「梦」，这些沃洛克人凭着「梦」打交道、借着「梦」施展手段。而「梦」的对立面是事实！他的名字、他的血脉、他的性别——这些是事实。沃洛克本身就是事实。靴底的大地是事实。环着海岛冲刷的水是事实。他呼吸的空气是事实。血肉、血、骨——全是事实。此刻他是一个被囚禁在叛逆肉体里挣扎的自我。可那肉体是真实的。他努力去感觉它。血液从心脏里泵出，肺叶充盈又排空；他拼命去感觉这些过程。
+“梦”，这些沃洛克人凭着“梦”打交道、借着“梦”施展手段。而“梦”的对立面是事实！他的名字、他的血脉、他的性别——这些是事实。沃洛克本身就是事实。靴底的大地是事实。环着海岛冲刷的水是事实。他呼吸的空气是事实。血肉、血、骨——全是事实。此刻他是一个被囚禁在叛逆肉体里挣扎的自我。可那肉体是真实的。他努力去感觉它。血液从心脏里泵出，肺叶充盈又排空；他拼命去感觉这些过程。
 
 ===Original===
 With a terrifying shock, the envelope which had held him vanished. Shann was choking, struggling in water. He flailed out with his arms, kicked his legs. One hand grated painfully against stone. Hardly knowing what he did, but fighting for his life, Shann caught at that rock and drew his head out of water. Coughing and gasping, half drowned, he was weak with the panic of his close brush with death.
@@ -3283,7 +3283,7 @@ Fingers fell from his head to his right wrist, closing there with surprising str
 
 “来！”
 
-指头从他头上落到他的右腕，扣在那里，力道大得惊人；而那力道的一部分，连同一般新的活力，从指尖流进了他的身体，于是当对方把他拉起来时，他找到了脚跟，站稳了，没有再倒。
+指头从他头上落到他的右腕，扣在那里，力道大得惊人；而那力道的一部分，连同一股新的活力，从指尖流进了他的身体，于是当对方把他拉起来时，他找到了脚跟，站稳了，没有再倒。
 
 ## XII The Veil of Illusion / XII 幻象之幕
 
@@ -3654,14 +3654,14 @@ Those hands drawing the lash of a whip back into striking readiness﻿ ﻿… 
 ===Original===
 Other men﻿ ﻿… Shann shook his head dazedly. But he did not stand again in the Dump-size bar of the Big Strike. And he was no longer a terrorized youngster, fit meat for Logally’s amusement. Only the whip rose, the lash curled out, catching Shann just as it had that time years ago, delivering a red slash of pure agony. But Logally was dead, Shann’s mind screamed, fighting frantically against the evidence of his eyes, of that pain in his chest and shoulder. The Dump bully had been spaced by off-world miners, now also dead, whose claims he had tried to jump out in the Ajax system.
 ===Chinese===
-别的男人……沙恩昏沉沉地摇头。可他并没有重新站进「大矿脉」（Big Strike）那间垃圾场尺寸的酒馆。他也早已不是那个被吓破了胆、正好给洛加利当玩意儿的少年。只是那鞭子还是扬了起来，鞭梢窜出，一如多年前那一回般卷住沙恩，抽下一道纯粹的痛楚烙出的红痕。可洛加利死了，沙恩的头脑在尖叫，发疯似的对抗着眼见的证据，对抗着胸口的疼痛、肩头的疼痛。那个垃圾场的恶霸，早被外星来的矿工们抛进太空处死了；那伙矿工如今也都死了——当年在阿贾克斯星系（Ajax system），洛加利妄图侵占的正是他们的矿权。
+别的男人……沙恩昏沉沉地摇头。可他并没有重新站进“大矿脉”（Big Strike）那间垃圾场尺寸的酒馆。他也早已不是那个被吓破了胆、正好给洛加利当玩意儿的少年。只是那鞭子还是扬了起来，鞭梢窜出，一如多年前那一回般卷住沙恩，抽下一道纯粹的痛楚烙出的红痕。可洛加利死了，沙恩的头脑在尖叫，发疯似的对抗着眼见的证据，对抗着胸口的疼痛、肩头的疼痛。那个垃圾场的恶霸，早被外星来的矿工们抛进太空处死了；那伙矿工如今也都死了——当年在阿贾克斯星系（Ajax system），洛加利妄图侵占的正是他们的矿权。
 
 ===Original===
 Logally drew back the lash, preparing to strike again. Shann faced a man five years dead who walked and fought. Or, Shann bit hard upon his lower lip, holding desperately to sane reasoning﻿—did he indeed face anything? Logally was the ancient devil of his boyhood produced anew by the witchery of Warlock. Or had Shann himself been led to recreate both the man and the circumstances of their first meeting with fear as a weapon to pull the creator down? Dream true or false. Logally *was* dead; therefore, this dream was false, it had to be.
 
 The Terran began to walk toward that grinning ogre rising out of his old nightmares. His hand was no longer on the butt of his stunner, but swung loosely at his side. He saw the coming lash, the wicked promise in those small narrowed eyes. This was Logally at the acme of his strength, when he was most to be feared, as he had continued to exist over the years in the depths of a boy-child’s memory. But Logally was *not* alive; only in a dream could he be.
 ===Chinese===
-洛加利收鞭回抽，准备再打。沙恩面对的是一个死了五年、却还能走路还能动手的人。又或者——沙恩狠狠咬住下唇，拼命抓住清醒的推理不放——他当真面对着什么吗？洛加利是他少年时代的老魔鬼，被沃洛克的巫术重新造了出来。又或者，是沙恩自己受人引着，把这个人连同他们初次相遇的情景一并重塑出来，让恐惧充当武器，好把造物者拖垮？「梦」之真伪。洛加利*确实*死了；所以这场梦是假的，只能是假的。
+洛加利收鞭回抽，准备再打。沙恩面对的是一个死了五年、却还能走路还能动手的人。又或者——沙恩狠狠咬住下唇，拼命抓住清醒的推理不放——他当真面对着什么吗？洛加利是他少年时代的老魔鬼，被沃洛克的巫术重新造了出来。又或者，是沙恩自己受人引着，把这个人连同他们初次相遇的情景一并重塑出来，让恐惧充当武器，好把造物者拖垮？“梦”之真伪。洛加利*确实*死了；所以这场梦是假的，只能是假的。
 
 地球人朝那狞笑的食人魔走去——那东西正从他旧日的噩梦里拔身而起。他的手不再搭在击晕枪柄上，只松松垂在身侧。他看见抽来的鞭子，看见那双眯起的小眼里包藏的歹毒许诺。这是洛加利全盛气力时的样子，最令人胆寒的时候的样子，正如这些年来它在一个男孩记忆深处持续存活的那样。可洛加利*不*是活人；只有在梦里，他才能存在。
 
@@ -3684,16 +3684,16 @@ How did they know just what dreams to use in order to break him? Or did he himse
 
 Dream true﻿—was this progress through the mist also a dream? Dreams within dreams﻿ ﻿… Shann put his hand to his head, uncertain, badly shaken. But that stubborn core of determination within him was still holding. Next time he would be prepared at once to face down any resurrected memory.
 ===Chinese===
-她们怎么偏偏知道该用哪些「梦」来击垮他？又或者，是他自己供出了演员和戏码，像三维影像带（tri-dee tape）为观者放出一台三维故事那般，把旧日的恐怖投放在这片雾幕上？
+她们怎么偏偏知道该用哪些“梦”来击垮他？又或者，是他自己供出了演员和戏码，像三维影像带（tri-dee tape）为观者放出一台三维故事那般，把旧日的恐怖投放在这片雾幕上？
 
-真的「梦」——那他这一路穿雾，会不会也是一场梦？梦中之梦……沙恩抬手按住头，心神无主，震骇至深。但他体内那一粒倔强的决心之核还在撑持。下一回，他要立刻严阵以待，直面任何还魂的记忆并把它压下去。
+真的“梦”——那他这一路穿雾，会不会也是一场梦？梦中之梦……沙恩抬手按住头，心神无主，震骇至深。但他体内那一粒倔强的决心之核还在撑持。下一回，他要立刻严阵以待，直面任何还魂的记忆并把它压下去。
 
 ===Original===
 Walking slowly, pausing to listen for the slightest sound which might herald the coming of a new illusion, Shann tried to guess which of his nightmares might come to face him. But he was to learn that there was more than one kind of dream. Steeled against old fears, he was met by another emotion altogether.
 
 There was a fluttering in the air, a little crooning cry which pulled at his heart. Without any conscious thought, Shann held out his hands, whistling on two notes a call which his lips appeared to remember more quickly than his mind. The shape which winged through the fog came straight to his waiting hold, tore at long-walled-away hurt with its once familiar beauty. It flew with a list; one of the delicately tinted wings was injured, had never healed straight. But the seraph nestled into the hollow of Shann’s two palms and looked up at him with all the old liquid trust.
 ===Chinese===
-沙恩慢慢走着，不时驻足谛听，捕捉可能宣告又一重幻象来临的最轻的声息，一面猜想着自己的哪一桩噩梦会前来照面。可他即将明白，「梦」不止一种。他对旧日的恐惧披挂严整，迎头撞上的却是一种全然不同的情绪。
+沙恩慢慢走着，不时驻足谛听，捕捉可能宣告又一重幻象来临的最轻的声息，一面猜想着自己的哪一桩噩梦会前来照面。可他即将明白，“梦”不止一种。他对旧日的恐惧披挂严整，迎头撞上的却是一种全然不同的情绪。
 
 空中起了一阵扑翼的轻响，一声柔柔的咕鸣牵动了他的心。沙恩不假思索伸出双手，用两个音调吹出一声召唤——他的嘴唇忆起那声哨，似乎比他的头脑还快。那穿雾振翅而来的身影径直落进他等候的手掌，用它那久违而熟悉的美好，撕扯着他被高墙久久封存的旧痛。它飞得偏斜；一只着色淡雅的翅膀带着伤，从来没有长直。可这只炽鸟还是偎进沙恩双掌合成的窝里，抬眼望他，满含往日那种水盈盈的信任。
 
@@ -3948,7 +3948,7 @@ Shann shrugged. Long ago he had lost any idea of keeping a straight course throu
 
 “Why not flip that?” he asked. “Heads, we go that way﻿—” he indicated the direction in which they were facing﻿—“tails, we do a rightabout-face.”
 ===Chinese===
-“很可能！”托尔瓦德掏出那块布裹的骨圆牌。“我还带着呢。”但他没有动手去解缠在外头的那圈破布。“现在”——他凝望那道绿墙——“往哪边走？”
+“很可能！”托尔瓦德掏出那块布裹的骨圆盘。“我还带着呢。”但他没有动手去解缠在外头的那圈破布。“现在”——他凝望那道绿墙——“往哪边走？”
 
 沙恩耸耸肩。早在先前，他就丢掉了在这片昏蒙里走直线的任何盘算。自打头一回瞎闯进这地方，他兴许已经掉头过不知多少回。随后他指向托尔瓦德捧着的那个小包。
 
@@ -3961,11 +3961,11 @@ It spun, whirled, but﻿—to their open-jawed amazement﻿—it did not fall to
 
 With a muffled cry, Thorvald started in pursuit, Shann running beside him. They were in a tunnel of the fog now, and the pace set by the spinning coin was swift. The Terrans continued to follow it at the best pace they could summon, having no idea of where they were headed, but each with the hope that they finally did have a guide to lead them through this place of confusion and into a sane world where they could face on more equal terms those who had sent them there.
 ===Chinese===
-托尔瓦德唇上回了一笑。“在这儿能指望找着的向导里，这个不比哪个差。就这么办。”他扯掉缠布，手腕干脆一抖——那一抖，令人想起沃洛克女巫倾倒碗中细签的那一叩——把圆牌抛上了半空。
+托尔瓦德唇上回了一笑。“在这儿能指望找着的向导里，这个不比哪个差。就这么办。”他扯掉缠布，手腕干脆一抖——那一抖，令人想起沃洛克女巫倾倒碗中细签的那一叩——把圆盘抛上了半空。
 
 它旋转着、回旋着，可是——两人看得目瞪口呆——它没有落向沙地。它越转越急，直到看上去不再是圆盘，而成了一只小球。它褪去死白色，换上一团绿光。待那绿光亮得叫地球人眼花，这轮小太阳便荡了出去——不入轨道绕行，而是循着笔直的航线，朝他们右方飞去。
 
-托尔瓦德闷哼一声，拔脚就追，沙恩在他身侧并肩疾奔。此刻他们正走在雾的一条隧道里，那枚旋飞的圆牌定下的步子迅疾。两个地球人拿出全副脚力紧追不舍，全然不知前路何方，心里却各怀着同一个指望：他们总算有了一位向导，能领他们走出这片迷乱之地，进入一个神志清明的世界——在那里，同把她们送进这地方的那些角色对垒时，他们总算能争得几分势均力敌。
+托尔瓦德闷哼一声，拔脚就追，沙恩在他身侧并肩疾奔。此刻他们正走在雾的一条隧道里，那枚旋飞的圆盘定下的步子迅疾。两个地球人拿出全副脚力紧追不舍，全然不知前路何方，心里却各怀着同一个指望：他们总算有了一位向导，能领他们走出这片迷乱之地，进入一个神志清明的世界——在那里，同把他们送进这地方的那些角色对垒时，他们总算能争得几分势均力敌。
 
 ## XIV Escape / XIV 逃亡
 
@@ -3987,7 +3987,7 @@ By the disk’s action, they deduced that their guide had drawn them to this fea
 ===Chinese===
 “就是这儿了。”托尔瓦德凑近了些。
 
-从圆盘的举动推断，那位向导把他们引到这块毫无特征的黑色钢材跟前，精准得不亚于一艘波束制导的飞船。可此行的用意依旧叫人捉摸不透。他们本来盼着能寻到「幻象之幕」领地的某个出口，迎面撞上的却是一整块严丝合缝的暗色石板——他们绕着底座转了一圈，证明它既非寻常的出口，也非入口。靴底是那片亘古如斯的沙地，四周还是雾。
+从圆盘的举动推断，那位向导把他们引到这块毫无特征的黑色钢材跟前，精准得不亚于一艘波束制导的飞船。可此行的用意依旧叫人捉摸不透。他们本来盼着能寻到“幻象之幕”领地的某个出口，迎面撞上的却是一整块严丝合缝的暗色石板——他们绕着底座转了一圈，证明它既非寻常的出口，也非入口。靴底是那片亘古如斯的沙地，四周还是雾。
 
 “现在怎么办？”沙恩问。两人已绕着石板走过一遭，又回到了原地——那只圆盘仍在一蓬翡翠色的火花里劲头不减地回旋。
 
@@ -4115,7 +4115,7 @@ In the end he was ejected into blazing, blinding light, into a suffocation of wi
 
 His first coherent thought was that his speculation concerning the reality of this experience was at last resolved. This could not possibly be an hallucination; at least this particular sequence of events was not. And he was still hazily considering that when a hand fell on his shoulder, fingers biting into his raw flesh.
 ===Chinese===
-到最后，他被抛进一片灼目炫神的光里，抛进一汪憋闷的狂澜——就像老式地球步枪里射出的一颗子弹，本没有射向什么确定的目标。沙恩喘息着、溃败着、淹得半死，被浪头一记记捶打，硬生生推上一片岩石的表面，那岩石毫不留情地磨他的皮肉。他躺在那里，手臂软弱地划动，好不容易才撑起身子，来得及凄凄惨惨地呕吐了一场。他不知打哪儿又挤出一股劲，往前爬了几步，才重新瘫倒下去——光晃得他睁不开眼，身下岩石的烫灼得他直抽缩，可他再也无力多照管自己一分了。
+到最后，他被抛进一片灼目炫神的光里，抛进一汪憋闷的狂澜——就像老式地球步枪里射出的一颗子弹，本没有射向什么确定的目标。沙恩喘息着、溃败着、淹得半死，被浪头一记记捶打，硬生生推上一片岩石的表面，那岩石毫不留情地磨破了他的皮肉。他躺在那里，手臂软弱地划动，好不容易才撑起身子，来得及凄凄惨惨地呕吐了一场。他不知打哪儿又挤出一股劲，往前爬了几步，才重新瘫倒下去——光晃得他睁不开眼，身下岩石的烫灼得他直抽缩，可他再也无力多照管自己一分了。
 
 他第一个成形的念头是：关于这段经历是真是幻的揣测，总算有了答案。这不可能是幻觉；至少眼下这一连串变故不是。他还恍恍惚惚地想着这个，一只手落上了他的肩头，指头抠进他破了皮的肉里。
 
@@ -4194,7 +4194,7 @@ Their outer covering was more like tough membrane than true shell, and the Terra
 
 More than a little heartened by this piece of luck, they kept on, though the ledge changed from a reasonably level surface to a series of rising, unequal steps, drawing them away from the water. At long last they came to the end of that path. Shann leaned back against a convenient spur of rock.
 ===Chinese===
-蛋的外壳与其说是真正的蛋壳，不如说更像一层坚韧的膜，两个地球人费了好大的劲才把它撕开。沙恩闭起眼睛，一面吮干自己那一份，一面竭力不去想嘴里含的是什么。至少那半流质的东西在他肚里安安分分待住了，尽管他原指望这场实验准会闹出什么灾祸性的结果来。
+蛋的外壳与其说是真正的蛋壳，不如说更像一层坚韧的膜，两个地球人费了好大的劲才把它撕开。沙恩闭起眼睛，一面吮干自己那一份，一面竭力不去想嘴里含的是什么。至少那半流质的东西在他肚里安安分分待住了，尽管他本以为这场实验准会闹出什么灾祸性的结果来。
 
 这一下运气叫他们大为振奋，两人接着前行，尽管那道石台从还算平整的路面渐渐变成一连串步步上升、高高低低的台阶，把他们带离水边。好容易，他们走到了那条道的尽头。沙恩往后一靠，正靠上一处现成的岩角。
 
@@ -4724,9 +4724,9 @@ They were lower now than the room in which he had nursed his wound, not far abov
 “Your dream.” Thorvald had not echoed that; the answer had come in his brain.
 
 ===Chinese===
-“我的「梦」——”沙恩说。
+“我的‘梦’——”沙恩说。
 
-“你的「梦」。”这话不是托尔瓦德的应和；那答案是径直来到他脑子里的。
+“你的‘梦’。”这话不是托尔瓦德的应和；那答案是径直来到他脑子里的。
 
 ===Original===
 Shann turned his head and surveyed the Wyvern awaiting them with a concentration which was close to the rudeness of an outright stare, a stare which held no friendship. For by her skin patterns he knew her for the one who had led that triumvir who had sent him into the cavern of the mist. And with her was the younger witch he had trapped on the night that all this baffling action had begun.
@@ -5111,7 +5111,7 @@ Thorvald﻿—and the Wyverns! Could he hope for any help from them? Shann close
 
 Thorvald﻿ ﻿… Now Shann fought to build a mental picture of the Survey officer, making his stand at that window, grasping his disk, with the sun bringing gold to his hair and showing the bronze of his skin. Those gray eyes which could be ice, that jaw with the tight set of a trap upon occasion﻿ ﻿…
 ===Chinese===
-托尔瓦德——还有翼蜥族！他还指望得上他们的援手吗？沙恩顶着浓稠的黑暗合上眼，试着把心思放出去，去触碰某处的托尔瓦德和他的圆盘——又或者，那位谈起过特拉夫、同他分享过「梦」的翼蜥族。沙恩把思绪聚在那位年轻的翼蜥族女巫身上，竭力从记忆里唤出一切细节，再现她纤细手臂上、瘦薄手腕上那些鲜亮的纹样，还有覆在她眉眼之间的其余图案。他能在心里看见她，可她只是一具木偶，没有生命，更没有法力。
+托尔瓦德——还有翼蜥族！他还指望得上他们的援手吗？沙恩顶着浓稠的黑暗合上眼，试着把心思放出去，去触碰某处的托尔瓦德和他的圆盘——又或者，那位谈起过特拉夫、同他分享过“梦”的翼蜥族。沙恩把思绪聚在那位年轻的翼蜥族女巫身上，竭力从记忆里唤出一切细节，再现她纤细手臂上、瘦薄手腕上那些鲜亮的纹样，还有覆在她眉眼之间的其余图案。他能在心里看见她，可她只是一具木偶，没有生命，更没有法力。
 
 托尔瓦德……这一回沙恩奋力在脑中拼造那位勘测队军官的形象：他立在那扇窗前，手握圆盘，阳光给他的头发镀上金色，映出他皮肤的青铜色。那双能凝作寒冰的灰眼睛，那副偶尔绷得像扣紧的捕兽夹一样的下颌……
 
@@ -5696,7 +5696,7 @@ Thorvald smiled grimly. The ghostly light was fading as the fog retreated, but S
 ===Chinese===
 “可她们不肯去对付骷髅里的那一个。”
 
-“不肯。与斯罗格人的心智直接接触，似乎会叫她们短路。接触是我去做的，她们把我要的东西输送给我。如今，对付斯罗格人我们有了答案——一个答案。”托尔瓦德回头望了望那片田野，那些躯体躺在那里，那样安静。“我们能杀死斯罗格人。也许有朝一日，还能再学一招——如何同它们共处。”他陡然回到眼前的事上。“运输舰，你确实联络上了？”
+“不肯。与斯罗格人的心智直接接触，似乎会叫她们短路。接触是我去做的，她们把我要的东西输送给我。如今，对付斯罗格人我们有了答案——一个答案。”托尔瓦德回头望了望那片田野，那些躯体躺在那里，那样安静。“我们能杀死斯罗格人。也许有朝一日，还能再学一招——如何同他们共处。”他陡然回到眼前的事上。“运输舰，你确实联络上了？”
 
 ===Original===
 Shann explained what had happened in the com dome. “I think when the ship broke contact that way they understood.”

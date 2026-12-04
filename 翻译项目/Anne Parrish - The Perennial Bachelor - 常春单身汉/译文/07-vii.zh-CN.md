@@ -156,7 +156,7 @@ The other little boys were scandalized. To be sure, their mothers had brought th
 
 他是怎么了？他做了什么，把自己弄得显得这样小？她仿佛在拿观剧镜倒着看他。他这么小、这么嫩，她怎么能把他一个人撂下？她俯身吻了他，一路哭着坐车走了。
 
-其余的小男孩们全看不惯了。不错，他们的妈妈也送他们上过学——一回，很久以前了，那是他们还小的时候，去年。他们躲在地理书后头，咂嘴咂得山响，交头接耳：“再见喽，妈妈的心肝，甜甜的小女娃！”维克托只当没瞧见，可那双连丽齐·布洛表姐都要嫌弃的耳朵，红了个透，不多时，一滴眼泪顺着腮帮子滚下来。可他趁没人看见，伸手指一挥就抹掉了；一只玳瑁蝴蝶从窗口悠悠飘进来，又叫他了些许宽心。
+其余的小男孩们全看不惯了。不错，他们的妈妈也送他们上过学——一回，很久以前了，那是他们还小的时候，去年。他们躲在地理书后头，咂嘴咂得山响，交头接耳：“再见喽，妈妈的心肝，甜甜的小女娃！”维克托只当没瞧见，可那双连丽齐·布洛表姐都要嫌弃的耳朵，红了个透，不多时，一滴眼泪顺着腮帮子滚下来。可他趁没人看见，伸手指一挥就抹掉了；一只玳瑁蝴蝶从窗口悠悠飘进来，又叫他得了些许宽心。
 
 ===Original===
 When recess came, he followed the other boys out onto the lawn. He felt too shy to take the pear and the molasses cookies out of his satchel. He didn’t quite know what to do. Mamma, or Maggie, or May, or Lily, had always been there to tell him before.
@@ -219,8 +219,6 @@ He didn’t dare stop very long. He began to run again, clutching at his stockin
 可是，等他终于一步也跑不动了，身后并没有人。大路空空的；草地和野花田静悄悄，只有蚱蜢在唱；河水在阳光下蓝莹莹、平缓缓地流。
 
 他不敢多停。他又跑起来，一手攥着长袜，崭新的好鞋踢起一路尘土。
-
----
 
 ===Original===
 Martha was churning in the kitchen shed. Slap, slap! The butter was coming beautifully, in little yellow lumps. Albert came in to get a pail of water at the pump and said something polite to which she responded with a yell of lighthearted laughter. Then she gave another yell, a different one.

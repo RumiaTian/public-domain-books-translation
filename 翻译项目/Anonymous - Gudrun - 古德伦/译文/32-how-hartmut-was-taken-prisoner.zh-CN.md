@@ -3,7 +3,7 @@
 ===Original===
 The Hegelings obtain possession of the castle, and spare neither old nor young. Ortrun seeks refuge with Gudrun, and Gerlind also implores her protection, but she is recognized and killed by Wâ-te. The Hegeling army devastate the land: Hartmut and Ortrun are held captive.
 ===Chinese===
-@@@黑格林人（Hegeling）攻占了城堡，老幼一概不留。奥特龙（Ortrun）投奔古德伦（Gudrun）寻求庇护，格尔林德（Gerlind）也哀求她的保护，却被认了出来，死于瓦特（Wâ-te）之手。黑格林大军蹂躏全境：哈特穆特（Hartmut）与奥特龙沦为囚虏。
+黑格林人（Hegeling）攻占了城堡，老幼一概不留。奥特龙（Ortrun）投奔古德伦（Gudrun）寻求庇护，格尔林德（Gerlind）也哀求她的保护，却被认了出来，死于瓦特（Wâ-te）之手。黑格林大军蹂躏全境：哈特穆特（Hartmut）与奥特龙沦为囚虏。
 
 ===Original===
 Wâ-te loud was storming;
@@ -528,8 +528,8 @@ Gudrun in anger answered:
  Not much do I care either
  whether for you it now goes ill or rightly.
 ===Chinese===
-你们可曾为此流过几滴泪，
-可曾把这事放在心上。
+你几乎不曾为此流过泪，
+也几乎没把这事放在心上。
 如今我也不大在乎
 你的境遇是凶是吉。
 

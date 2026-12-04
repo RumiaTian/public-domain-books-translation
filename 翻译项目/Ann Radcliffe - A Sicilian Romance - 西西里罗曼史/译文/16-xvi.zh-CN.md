@@ -34,7 +34,7 @@ She revived. “My son!” said she, in a languid voice, as she pressed him to h
 ===Chinese===
 那团火焰始终为他指引着路径；走近了，他借它红色的火光，望见一道长长的光辉泻在下面的水面上——那是一座灯塔，坐落在一处俯临大海的礁石岬角上。他叩门求进，开门的是一位老人，向他道了声欢迎。
 
-屋内一炉旺火熊熊，燃得欢腾，火边坐着几个人，看去同他一样，是来躲避今夜这场风暴的。炉火的景象使他精神一振，他正朝火边走去，一声突兀的尖叫攫住了他的注意；满座的人慌乱地起身，同一瞬间，他认出了朱莉娅和希波利图斯（Hippolitus）。那一刻的欢喜无从描摹；但他的注意很快便从自身的境遇被引开，转到一位小姐身上——方才众人欢腾之际，她晕厥了过去。待得知她竟是自己的母亲，他心中激起的百般感受，更是非笔墨所能形容。
+屋内一炉旺火熊熊，燃得欢腾，火边坐着几个人，看去同他一样，是来躲避今夜这场风暴的。炉火的景象使他精神一振，他正朝火边走去，一声突兀的尖叫攫住了他的注意；满座的人慌乱地起身，同一瞬间，他认出了朱莉娅和希波利图斯（Hippolitus）。那一刻的欢喜无从描摹；但他的注意很快便从自身的境遇被引开，转到一位夫人身上——方才众人欢腾之际，她晕厥了过去。待得知她竟是自己的母亲，他心中激起的百般感受，更是非笔墨所能形容。
 
 她苏醒过来。“我的儿啊！”她把他搂在心口，声音微弱地说道。“伟大的上帝，我得到报偿了！单凭这一刻，便足以偿尽一生的苦难了！”他只能默默承受她的爱抚；但他眼中蓦然涌出的泪水，诉说着一种再明白不过、不容误解的语言。
 
@@ -60,7 +60,7 @@ On their arrival at Naples, Ferdinand presented to the king a clear and satisfac
 The marchioness, thus restored to the world, and to happiness, resided with her children in the palace at Naples, where, after time had somewhat mellowed the remembrance of the late calamity, the nuptials of Hippolitus and Julia were celebrated. The recollection of the difficulties they had encountered, and of the distress they had endured for each other, now served only to heighten by contrast the happiness of the present period.
 
 ===Chinese===
-自此时起，马齐尼城堡便遭废弃——这座城堡曾是一场骇人灾祸的舞台；城中种种情景，势必会在与它相关的几位主要人物心头，重新唤起痛苦而可怖的追忆。
+自此时起，马齐尼城堡便遭废弃——这座城堡曾是一场骇人灾祸的舞台；城堡中的种种情景，势必会在与它相关的几位主要人物心头，重新唤起痛苦而可怖的追忆。
 
 抵达那不勒斯后，小费迪南德向国王呈上一份明晰而妥帖的陈情，备述城堡中新近的种种变故；因此，侯爵夫人的身份品级得以确认，小费迪南德亦被迎为马齐尼第六代侯爵（the sixth Marquis de Mazzini）。
 

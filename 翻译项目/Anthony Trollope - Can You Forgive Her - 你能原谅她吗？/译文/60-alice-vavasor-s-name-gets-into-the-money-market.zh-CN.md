@@ -1,4 +1,4 @@
-## LX Alice Vavasor’s Name Gets Into the Money Market / 六十 爱丽丝·瓦瓦索尔的名字进了金融市场
+## LX Alice Vavasor’s Name Gets Into the Money Market / LX 爱丽丝·瓦瓦索尔的名字进了金融市场
 ===Original===
 
 Some ten or twelve days after George Vavasor’s return to London from Westmoreland he appeared at Mr. Scruby’s offices with four small slips of paper in his hand. Mr. Scruby, as usual, was pressing for money. The third election was coming on, and money was already being spent very freely among the men of the River Bank. So, at least, Mr. Scruby declared. Mr. Grimes, of the Handsome Man, had shown signs of returning allegiance. But Mr. Grimes could not afford to be loyal without money. He had his little family to protect. Mr. Scruby, too, had his little family, and was not ashamed to use it on this occasion. “I’m a family man, Mr. Vavasor, and therefore I never run any risks. I never go a yard further than I can see my way back.” This he had said in answer to a proposition that he should take George’s note of hand for the expenses of the next election, payable in three months’ time. “It is so very hard to realize,” said George, “immediately upon a death, when all the property left is real property.” “Very hard indeed,” said Mr. Scruby, who had heard with accuracy all the particulars of the old Squire’s will. Vavasor understood the lawyer, cursed him inwardly, and suggested to himself that some day he might murder Mr. Scruby as well as John Grey﻿—and perhaps also a few more of his enemies. Two days after the interview in which his own note of hand had been refused, he again called in Great Marlborough Street. Upon this occasion he tendered to Mr. Scruby for his approval the four slips of paper which have been mentioned. Mr. Scruby regarded them with attention, looking first at one side horizontally, and then at the other side perpendicularly. But before we learn the judgement pronounced by Mr. Scruby as to these four slips of paper, we must go back to their earlier history. As they were still in their infancy, we shall not have to go back far.
@@ -165,11 +165,10 @@ George Vavasor was in the City by times the next morning, but he found that the 
 他自家眼下正急着要现钱，斯克鲁比先生那提议——把四张票据存在自家银行、到期托收——不合他的用。他也十分疑心：十四天到期时，钱未必备得齐。爱丽丝将被逼着告诉父亲，好凑出这笔钱；约翰·瓦瓦索尔多半会横生阻拦，挡住支付。他只得把票据带进城，在那里尽力而为。这天来不及了，于是他回寓所，随后下议院去。在议院里，他帽子压着眼坐了一夜，做我上面说起的那些小盘算。
 「消息听说了罢？」博特先生凑他耳边低声说。
 「消息；没有。什么消息也没听说。」
-「法恩斯潘（Finespun）辞职了；这会儿帕利泽正同圣邦盖公爵在上院图书馆里。」
+「范斯庞辞职了；这会儿帕利泽正同圣邦盖公爵在上院图书馆里。」
 「他们两个这会儿沉在上院鱼塘底才好呢，与我什么相干，」瓦瓦索尔说。
 「这是胡话，你知道，」博特说。「不过你晓得，帕利泽这会儿已是财政大臣。你多运气——才一进去，这样的机会就撞上你。等他在下院一就位，我们自然跟着往上升。」
-「不出一个月又是一轮选举，」乔治说。
-「我稳得很，」博特说。「同政府拴得紧，选举里从来不吃亏。」
+「不出一个月又是一轮选举，」乔治说。「我稳得很，」博特说。「同政府拴得紧，选举里从来不吃亏。」
 第二天一早，乔治·瓦瓦索尔进了城；可他发觉，伦敦城看他那四张票据的眼光并不友好。
 
 ===Original===

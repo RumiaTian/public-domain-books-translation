@@ -1,4 +1,4 @@
-## LXIII Mr. John Grey in Queen Anne Street / 六十三 约翰·格雷在安妮女王街
+## LXIII Mr. John Grey in Queen Anne Street / LXIII 约翰·格雷在安妮女王街
 ===Original===
 
 Alice was resolved that she would keep her promise to Kate, and pay her visit to Westmoreland before she started with the Pallisers. Kate had written to her three lines with her left hand, begging her to come, and those three lines had been more eloquent than anything she could have written had her right arm been uninjured. Alice had learned something of the truth as to the accident from her father; or, rather, had heard her father’s surmises on the subject. She had heard, too, how her cousin George had borne himself when the will was read, and how he had afterwards disappeared, never showing himself again at the hall. After all that had passed she felt that she owed Kate some sympathy. Sympathy may, no doubt, be conveyed by letter; but there are things on which it is almost impossible for any writer to express himself with adequate feeling; and there are things, too, which can be spoken, but which cannot be written. Therefore, though the journey must be a hurried one, Alice sent word down to Westmoreland that she was to be expected there in a day or two. On her return she was to go at once to Park Lane, and sleep there for the two nights which would intervene before the departure of the Pallisers.
@@ -22,7 +22,7 @@ To this Mr. Vavasor made no reply, but stood for some minutes looking out of th
 爱丽丝拿定主意，要兑她对凯特的许诺，在随帕利泽一家动身之前，先去威斯特摩兰走一遭。凯特用左手给她写了三行字，求她来；那三行字，比她右臂无恙时写得出的一切都更有说服力。爱丽丝从父亲那里听到了那场意外的一点真相——或者不如说，听到了父亲在这件事上的猜测。她也听说了堂兄乔治开读遗嘱时的行止，以及他随后如何一去无踪、再不在庄园露面。经过这一切之后，她觉得她欠凯特一份同情。同情自然可以写信送达；可有些事，任凭谁写，也写不出足够的情分；也有些事，说得出，写不出。于是，尽管这一趟必得匆匆，爱丽丝还是捎话到威斯特摩兰：一两日内她便到。回程她则径去公园巷，在帕利泽一家启程前隔着的那两夜，就睡在那里。
 她动身去威斯特摩兰的前一天，日间父亲来到她这里，告诉她约翰·格雷当晚要来安妮女王街同他吃饭。
 「今天，爸爸？」她问。
-「是，今天。怎么不能？天下男人里，再没有比格雷不挑喫的了。」
+「是，今天。怎么不能？天下男人里，再没有比格雷不挑吃的了。」
 「我不是想那个，爸爸，」她说。
 这话瓦瓦索尔先生没有接，立了几分钟望着窗外。随后他预备出房，先把自家挪到桌边，拾起一本书，再挪到半路，爱丽丝叫住了他。
 「爸爸，也许您同格雷先生两个自家吃顶好。」
@@ -71,7 +71,7 @@ Alice, as she took her old lover’s arm, and walked down with him to dinner, th
 「这一类的计划，立起来容易，塌起来也容易，」她父亲说。「你做不得自家的主；我劝你别太拿得稳能走过巴登。」
 「帕利泽先生若改了主意，我自然回家，」爱丽丝说，勉强笑了笑。
 「我看他不像个爱改主意的人，」格雷说。「可这会儿全伦敦都在议论他改的这回主意。俱乐部里说，他本可以进内阁，偏偏在他被用得着的时候，起了出国的念头。」
-「我看是他太太的功劳，」瓦瓦索尔先生。
+「我看是他太太的功劳，」瓦瓦索尔先生说。
 「这就是进了议会的坏处，」格雷说。「一个人做什么，都得交个缘由。公众生活自然总得有人干；可是说真的，我想我们倒真该好好谢他们。」
 爱丽丝挽上旧情人的胳膊，随他下楼吃饭时，想起她同他在这个题目前番吵过的那一切架。她正是为这一条离他的。这件事他从不曾同她辩。他从不曾请她同他辩。他不屑到那个地步。他若屑，她想她早把自家劝到同他想的一样了。至少她肯努力。可要她变得无志气、恬静、爱隐居、达观，总得容她在这一条上辩一辩——哪怕容她得那点可怜的面子，认一句「被你说服了」。一个人把狗从乡下带进城，狗必得过城里的日子，不知道为的什么；——不过城里的日子，便是死城里的死。可女人不该当狗待。「他当年肯赏脸同我讨论讨论多好！」爱丽丝不知这样说过多少回。
 
@@ -90,7 +90,7 @@ Alice, as she took her old lover’s arm, and walked down with him to dinner, th
 「可是不；他只管读他的书，我呢，到那边给他取拖鞋、给他沏茶。」这些，随她走在他身边下楼，又一齐涌上心头；还添了一层知觉：正是这份待遇，把她逼进了同堂兄订下的那桩可怕的婚约。那一桩，如今自然是完了。她嫁乔治·瓦瓦索尔，再没有半点问题。可她竟然疯到想过、说过这样一门亲事——单这一件，已足够毁了她。「你们这一类的事，总是这样有始无终！」父亲对她说过这样一句之后，爱丽丝便对自家说：她再不能有什么「这一类的事」了。可她这场苦，根子全在那份对寻常世务的轻蔑的高蹈上——那份对世人的俯视。「依我看，」她把手还搭在他臂上时，极平静地说，「您那份怜悯用不着。我想，谁也不会比您叫作公众人物的那班人更快活。」
 「啊！」他说，「这是我们那桩老争吵。」他说这话的口气，仿佛那争吵不过是他俩之间的一场议论，或十几场议论——朋友之间自来有那样的议论；不像它曾把两个彼此深爱的人生生拆开一辈子。「还是城老鼠同乡老鼠的老故事——同山一样老。老鼠可以客气一阵，彼此恭维一阵；可等到各说各的心里话，各自还是爱各自的日子。」她当时没有再说；三个在那张小小的饭桌前坐下了。他竟能这样说话，能点出这样的事，能提到从前的心愿同眼下的处境，声音里不带一丝颤，胸口里——就她辨得出的——不带一点情。这份能耐，叫爱丽丝惊愕。
 「爱丽丝，」她父亲说，「你家厨娘的汤，我不敢恭维。」
-「您喫它的次数不够多，鼓励不了她，爸爸。再说您今天两点钟才告诉我。」
+「您吃它的次数不够多，鼓励不了她，爸爸。再说您今天两点钟才告诉我。」
 「厨娘两点到七点之间做不出汤来，一个礼拜也做不出来。」
 「望格雷先生包涵，」爱丽丝说。
 「不好么？」他说。「我不说好，因为那要装作有主见；可叫我自家，我是挑剔不出它来的。」
@@ -114,7 +114,7 @@ The little dinner went on quietly and very easily. Mr. Vavasor found fault with
 「你家厨子好得很，」瓦瓦索尔先生极庄重地说；「伦敦二流厨子里的顶尖。我们差点儿把他弄到手，你们抢先一步。我熟他得很。」
 「这可比我知道的多，也比我指望知道的多。公众生活里还有这一门，我全然干不来。叫我替俱乐部挑厨子，同叫我替国家挑首相一样。」
 「自然你干不来，」瓦瓦索尔先生说。「伦敦值得打听的厨子，许有一打；可能的首相，从不过两个。一个进一个出，我看不出有什么难处。再说，如今人们政治都自家办了，饭却指望人家做好端上来。」
-小宴安安静静、顺顺当当往下走。瓦瓦索尔先生几乎样样都挑剔。可这回，菜同酒、喫同喝的规矩，都不是难点；父亲的责难，爱丽丝全不放在心上。要紧的是：她同格雷先生该能同桌共餐，而不带出旧日情分的痕迹。爱丽丝替厨娘插进几句玩笑似的辩解时，觉得自家应付得平平。至于约翰·格雷，他应付得太好，好得几乎叫爱丽丝恼他。这件事上他要成功，一点不费力气。「他能把过去全忘了，倒也好，」爱丽丝上楼进客厅后对自家说。随后她在沙发上坐下，哭了。啊！她丢掉的何止这些！哪个女人曾像她这样疯、这样不管不顾、这样没心肝！而且她做下这一切时，明知道自家爱的是他！她哭得伤心；随后走开去洗眼睛，好等他上楼来时，端得上他的咖啡。
+小宴安安静静、顺顺当当往下走。瓦瓦索尔先生几乎样样都挑剔。可这回，菜同酒、吃同喝的规矩，都不是难点；父亲的责难，爱丽丝全不放在心上。要紧的是：她同格雷先生该能同桌共餐，而不带出旧日情分的痕迹。爱丽丝替厨娘插进几句玩笑似的辩解时，觉得自家应付得平平。至于约翰·格雷，他应付得太好，好得几乎叫爱丽丝恼他。这件事上他要成功，一点不费力气。「他能把过去全忘了，倒也好，」爱丽丝上楼进客厅后对自家说。随后她在沙发上坐下，哭了。啊！她丢掉的何止这些！哪个女人曾像她这样疯、这样不管不顾、这样没心肝！而且她做下这一切时，明知道自家爱的是他！她哭得伤心；随后走开去洗眼睛，好等他上楼来时，端得上他的咖啡。
 「她气色不好，」她一离屋，格雷便说。
 
 ===Original===
@@ -139,7 +139,7 @@ The little dinner went on quietly and very easily. Mr. Vavasor found fault with
 「唉；——可不：经过这一场，她气色怎么好得了？我有时想，我认得的人里头，数她顶傻。可自家孩子，我自然不便说什么；对你，更不能说。」
 「你说她什么，于我都一样。我有时觉得，我比你还懂她。」
 「你觉得她还会回心转意？」
-「我不能说我觉得会。她那样的伤治得好看不治得好，谁也不敢断。有的心、有的身子生来如此，重创便无救；另一些，什么伤都致命不了。可我能说一句：她若治不好，决不怪我这边少了坚忍。」
+「我不能说我觉得会。她那样的伤治得好治不好，谁也不敢断。有的心、有的身子生来如此，重创便无救；另一些，什么伤都致命不了。可我能说一句：她若治不好，决不怪我这边少了坚忍。」
 「说真的，格雷，我不知道怎样谢你才够。实在不知道。」
 「我看这不是个谢的案子。」
 「自然不是。这我懂。照世间的常例，谁家的父亲也不会想到去谢一个想娶他女儿的人。可事情把我们逼到这一步，天哪！我觉得自家不像个寻常的父亲了。你知道，我什么话都能对你说。那红酒不算顶好，可你不妨再来一杯。」

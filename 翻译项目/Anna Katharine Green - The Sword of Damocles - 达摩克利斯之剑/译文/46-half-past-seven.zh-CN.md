@@ -32,7 +32,7 @@ He eyed her with amazement, and a shudder seized his own strong frame. "No," cri
 ===Chinese===
 他惊愕地望着她，一阵战栗也攫住了他强健的身躯。「不，」他喊道，「我不能带你去；你不知道你在求什么；不过你若当真担心出了什么大事，我自己去。我还记得那地方在哪儿。那个地址我看得太仔细了，不会轻易就忘掉。」
 
-「你不带我去，我也不让你一个人去，」宝拉以沉定的决断回道。「如果那危险正是我所害怕的那种，除了我，再没人能救他。我必须去，」见他仍面露犹疑，她又以热烈的执拗加上一句，「较之于他的安危，黑暗与凶险于我都算不得什么。他把我的性命攥在他手里，」她低低地耳语，「而为了他的性命，又有哪一样是做不到的呢！」随即又急急说道：「你若不带我去，我便和贝琳达姑妈一同前往。今夜再没有什么能把我留在这屋子里。」
+「你不带我去，我也不让你一个人去，」宝拉以沉定的决断回道。「如果那危险正是我所害怕的那种，除了我，再没人能救他。我必须去，」见他仍面露犹疑，她又以热烈的执拗加上一句，「较之于他的安危，黑暗与凶险于我都算不得什么。他把我的性命攥在他手里，」她低低地耳语，「而为了他的性命，又有哪一样是做不到的呢！」随即又急急说道：「你若不带我去，我便和贝琳达姨母一同前往。今夜再没有什么能把我留在这屋子里。」
 
 ===Original===
 He felt the uselessness of further objection, yet he ventured to say, "The place where he has gone is one of the worst in the city; a spot which men hesitate to enter after dark. You don't know what you ask in begging me to take you there."

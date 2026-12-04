@@ -12,7 +12,7 @@ His wrists were lashed over his head to a peg driven deeply into the ground; his
 
 他的手腕被反绑在头顶，拴在一根深深打入地面的木桩上；脚踝则绑在另一根桩子上。他只能左右转动头部，完全无法做其他动作。他只能靠一个奴隶脏兮兮的手指塞进嘴里的零星食物充饥——那个奴隶是个被俘的猎人，来自一支在骑手迁徙中被征服的部落。
 
-"嘿——夺斧者！"一只脚趾捅进他的肋骨，罗斯强忍住了疼痛的呻咽——那是对这粗鲁的召唤注意的本能反应。昏暗的光线下他看到了恩纳尔的脸，注意到右眼和下颌线上的淤青，那是他自己擦破皮的拳头留下的印记，他对此感到一种凶狠的快意。
+“嘿——夺斧者！”一只脚趾捅进他的肋骨，罗斯强忍住了疼痛的呻咽——那是对这粗鲁的召唤注意的本能反应。昏暗的光线下他看到了恩纳尔的脸，注意到右眼和下颌线上的淤青，那是他自己擦破皮的拳头留下的印记，他对此感到一种凶狠的快意。
 
 ===Original===
 "Ho—warrior!" Ross returned hoarsely, trying to lade that title with all the scorn he could summon.
@@ -24,13 +24,13 @@ Ross knew a thrill of fear worse than any pain. Ennar might be about to do just 
 "Up!"
 
 ===Chinese===
-"嘿——勇士！"罗斯嘶哑地回敬，试图将这个头衔灌入他能召唤出的全部蔑视。
+“嘿——勇士！”罗斯嘶哑地回敬，试图将这个头衔灌入他能召唤出的全部蔑视。
 
-恩纳尔拿着刀的手晃入他有限的视野。"剪掉一条利舌是件好事！"年轻的部落人咧嘴一笑，在无力反抗的囚徒身旁蹲了下来。
+恩纳尔拿着刀的手晃入他有限的视野。“剪掉一条利舌是件好事！”年轻的部落人咧嘴一笑，在无力反抗的囚徒身旁蹲了下来。
 
 罗斯感到了一种比任何疼痛都更强烈的恐惧。恩纳尔可能真的要做他暗示的事！然而，刀锋向上挥去，罗斯感到手腕上的绳索被锯割，粗糙的绳子在肉里磨出的伤口虽然疼痛，但他心存感激——恩纳尔来找他不是为了施以残害。他知道自己的胳膊已经自由了，但要把它们从头顶放下来几乎是他力所能及的极限，他静静躺着，等恩纳尔解开他的脚。
 
-"起来！"
+“起来！”
 
 ===Original===
 Without Ennar's hands pulling at him, Ross could not have reached his feet. Nor did he stay erect once he had been raised, crashing forward on his face as the other let him go, hot anger eating at him because of his own helplessness.
@@ -58,13 +58,13 @@ Ennar laughed. "You run from your chief. He will be happy with Foscar when you l
 He spent the rest of that night lying between the watchful Ennar and another guard, though they had the humanity not to bind him again. In the morning he was allowed to feed himself, and he fished chunks of venison out of a stew with his unwashed fingers. But in spite of the messiness, it was the best food he had eaten in days.
 
 ===Chinese===
-他不知道辩论持续了多久，但恩纳尔最终站到他面前，传达了一个消息。"你的首领——他愿出很多好东西换你。福斯卡要把你交给他。"
+他不知道辩论持续了多久，但恩纳尔最终站到他面前，传达了一个消息。“你的首领——他愿出很多好东西换你。福斯卡要把你交给他。”
 
-"我的首领不在这里，"罗斯疲惫地重复道，做着一个他知道无人理会的抗议。"我的首领坐在苦水边等着。如果我不回去，他会发怒的。让福斯卡畏惧他的怒火——"
+“我的首领不在这里，“罗斯疲惫地重复道，做着一个他知道无人理会的抗议。”我的首领坐在苦水边等着。如果我不回去，他会发怒的。让福斯卡畏惧他的怒火——”
 
-恩纳尔笑了。"你从你的首领那里逃跑了。当你再次落到他手里时，他会高兴地把你的头领捧着的。你不会喜欢那样——我敢肯定！"
+恩纳尔笑了。“你从你的首领那里逃跑了。等你再落回他手里，他会对福斯卡满意的。你不会喜欢那样——我敢肯定！”
 
-"我也这么想，"罗斯在心里默默同意。
+“我也这么想，“罗斯在心里默默同意。
 
 那一晚余下的时间，他躺在警觉的恩纳尔和另一个看守之间度过了——好在他们还算有人性，没有再绑他。早上他被允许自己进食，用没洗过的手从炖肉里捞出大块的鹿肉。尽管邋遢，这却是他好几天来吃到的最好的食物。
 
@@ -80,7 +80,7 @@ They headed northeast, with the mountains as a sharp green-and-white goal agains
 
 他们向东北方向行进，山脉在晨光映衬下呈现出鲜明的绿白相间的目标。虽然罗斯的方向感并不敏锐，但他确信他们正朝那座被他认为是飞船人摧毁的隐秘村落的大概方位进发。他试图打探外星人和骑手之间建立的接触的性质。
 
-"怎么找到另一个首领？"他问恩纳尔。
+“怎么找到另一个首领？”他问恩纳尔。
 
 ===Original===
 The young man tossed one of his braids back across his shoulder and turned his head to face Ross squarely. "Your chief come our camp. Talk with Foscar—two—four sleeps ago."
@@ -94,15 +94,15 @@ Ross was puzzled. How could the alien out of time speak the proper language of a
 "This chief—he look like me?"
 
 ===Chinese===
-年轻人把一条辫子甩回肩上，转过头正对着罗斯。"你的首领来过我们营地。和福斯卡谈过——两——四个觉之前的事。"
+年轻人把一条辫子甩回肩上，转过头正对着罗斯。“你的首领来过我们营地。和福斯卡谈过——两——四个觉之前的事。”
 
-"怎么和福斯卡谈的？用猎人的语言？"
+“怎么和福斯卡谈的？用猎人的语言？”
 
-恩纳尔第一次显得不那么确定了。他皱起眉头，厉声说："他说话——福斯卡，我们。我们听到了正确的话语——不是林间爬虫的话。他对我们说得好。"
+恩纳尔第一次显得不那么确定了。他皱起眉头，厉声说：“他说话——福斯卡，我们。我们听到了正确的话语——不是林间爬虫的话。他对我们说得好。”
 
 罗斯大惑不解。一个来自时间之外的外星人，怎么会说数千年前这个原始部落的恰当语言？飞船人也熟悉时间旅行？他们有自己的转移站？然而他们对赤色分子的愤怒又确实炽热。这完全是个谜。
 
-"这个首领——他长得像我？"
+“这个首领——他长得像我？”
 
 ===Original===
 Again Ennar appeared at a loss. "He wear covering like you."
@@ -116,15 +116,15 @@ Again Ennar appeared at a loss. "He wear covering like you."
 "I saw. I ride to camp—they come so. Stand on rock, call to Foscar. Make magic with fire—it jump up!" He pointed his arm stiffly at a bush before them on the trail. "They point little, little spear—fire come out of the ground and burn. They say burn our camp if we not have man. We say—not have man. Then they say many good things for us if we find and bring man—"
 
 ===Chinese===
-恩纳尔再次显得不知所措。"他穿得和你一样。"
+恩纳尔再次显得不知所措。“他穿得和你一样。”
 
-"但他像我吗？"罗斯追问。他不知道自己想打探什么，只知道在这一刻似乎非常重要的是，至少要让一个部落人确信他*与*那个悬赏要他脑袋、要把他卖去的那个人是不同的。
+“但他像我吗？”罗斯追问。他不知道自己想打探什么，只知道在这一刻似乎非常重要的是，至少要让一个部落人确信他*与*那个悬赏要他脑袋、要把他卖去的那个人是不同的。
 
-"不像！"图尔卡从肩头说。"你长得像猎人——头发、眼睛——那个怪异的首领头上没头发，眼睛也不像——"
+“不像！”图尔卡从肩头说。“你长得像猎人——头发、眼睛——那个怪异的首领头上没头发，眼睛也不像——”
 
-"你也见过他？"罗斯急切地追问。
+“你也见过他？”罗斯急切地追问。
 
-"见过。我骑马去营地——他们那样来了。站在岩石上，对福斯卡喊话。用火施展魔法——火就跳起来了！"他把手臂僵硬地指向前方小路旁的一丛灌木。"他们指着小小的、小小的矛——火从地里冒出来烧。他们说如果我们不交出那个人就烧我们的营地。我们说——没那个人。然后他们说如果我们找到并交出那个人就给我们很多好东西——"
+“见过。我骑马去营地——他们那样来了。站在岩石上，对福斯卡喊话。用火施展魔法——火就跳起来了！”他把手臂僵硬地指向前方小路旁的一丛灌木。“他们指着小小的、小小的矛——火从地里冒出来烧。他们说如果我们不交出那个人就烧我们的营地。我们说——没那个人。然后他们说如果我们找到并交出那个人就给我们很多好东西——”
 
 ===Original===
 "But they are not my people," Ross cut in. "You see, I have hair, I am not like them. They are bad—"
@@ -136,13 +136,13 @@ Again Ennar appeared at a loss. "He wear covering like you."
 Both tribesmen were amused. "Where bitter water?" asked Tulka.
 
 ===Chinese===
-"但他们不是我的族人，"罗斯插嘴道。"你看，我有头发，和他们不一样。他们是坏人——"
+“但他们不是我的族人，“罗斯插嘴道。”你看，我有头发，和他们不一样。他们是坏人——”
 
-"你也许是在战争中被他们俘虏的——首领的奴隶。"恩纳尔有一个按自己部落习俗完全合乎逻辑的回应。"他们想把奴隶要回来——就是这样。"
+“你也许是在战争中被他们俘虏的——首领的奴隶。”恩纳尔有一个按自己部落习俗完全合乎逻辑的回应。“他们想把奴隶要回来——就是这样。”
 
-"我的族人也很强，有很多魔法，"罗斯继续争取。"把我带到苦水边，他们会付很多——比那个陌生的首领出的还多！"
+“我的族人也很强，有很多魔法，“罗斯继续争取。”把我带到苦水边，他们会付很多——比那个陌生的首领出的还多！”
 
-两个部落人都被逗乐了。"苦水在哪里？"图尔卡问。
+两个部落人都被逗乐了。“苦水在哪里？”图尔卡问。
 
 ===Original===
 Ross jerked his head to the west. "Some sleeps away—"
@@ -152,9 +152,9 @@ Ross jerked his head to the west. "Some sleeps away—"
 What argument could Ross offer in rebuttal to the simple logic of his captors? For a moment he raged inwardly at his own helplessness. But long ago he had learned that giving way to hot fury was no good unless one did it deliberately to impress, and then only when one had the upper hand. Now Ross had no hand at all.
 
 ===Chinese===
-罗斯朝西边甩了甩头。"走几个觉的路——"
+罗斯朝西边甩了甩头。“走几个觉的路——”
 
-"几个觉！"恩纳尔嘲弄地重复道。"我们要骑几个觉，也许很多觉，那些路我们根本不熟——也许那里没人，也许没有苦水——全是你说的谎话，好让我们不把你交还给主人。我们走这条路不到一个觉就能找到首领，拿到好东西。能做容易的事为什么要做难的？"
+“几个觉！”恩纳尔嘲弄地重复道。“我们要骑几个觉，也许很多觉，那些路我们根本不熟——也许那里没人，也许没有苦水——全是你说的谎话，好让我们不把你交还给主人。我们走这条路不到一个觉就能找到首领，拿到好东西。能做容易的事为什么要做难的？”
 
 罗斯能用什么论据来反驳俘虏者简单而直白的逻辑？一时间他内心对自己的无助怒火中烧。但他早就明白，放任狂怒毫无益处，除非是刻意为之以震慑对方，而且前提还得自己占着上风。如今罗斯一点上风都没有了。
 
@@ -184,11 +184,11 @@ Foscar shrugged. "He say so. He give good things to get you back under his hand.
 ===Chinese===
 看来福斯卡并不急于赶路，因为吃完饭后众人继续悠闲地闲逛，有些人甚至打起了盹。罗斯数了数面孔，发现图尔卡和另一个人已经不见了，可能去联系并警告外星人他们要来了。
 
-直到午后过半，侦察兵才像离开时一样悄无声息地回来了。他们向福斯卡汇报，首领随即走到罗斯面前。"我们走。你的首领在等着——"
+直到午后过半，侦察兵才像离开时一样悄无声息地回来了。他们向福斯卡汇报，首领随即走到罗斯面前。“我们走。你的首领在等着——”
 
-罗斯抬起肿胀的、满是咬痕的脸，做出了惯常的抗议。"不是我的首领！"
+罗斯抬起肿胀的、满是咬痕的脸，做出了惯常的抗议。“不是我的首领！”
 
-福斯卡耸了耸肩。"他是这么说的。他出很多好东西要把你换回去。所以——他就是你的首领！"
+福斯卡耸了耸肩。“他是这么说的。他出很多好东西要把你换回去。所以——他就是你的首领！”
 
 ===Original===
 Once again Ross was boosted on his mount, and bound. But this time the party split into two groups as they rode off. He was with Ennar again, just behind Foscar, with two other guards bringing up the rear. The rest of the men, leading their mounts, melted into the trees. Ross watched that quiet withdrawal speculatively. It argued that Foscar did not trust those he was about to do business with, that he was taking certain precautions of his own. Only Ross could not see how that distrust, which might be only ordinary prudence on Foscar's part, could in any way be an advantage for him.
@@ -298,6 +298,6 @@ He did not touch Ross, but there was no doubt in Ross's mind that he meant every
 ===Chinese===
 恩纳尔把负担交给其他人，从疲惫的马背上滑下来，低着头站立了很长时间。然后他直直地看着罗斯，穿过那片小小的空地，站到这个来自后来时代的人面前。那个在福斯卡手下作战时还带着的少年气已经荡然无存。他的眼睛冷酷无情，俯下身来说话，一字一句地缓慢吐出，好让罗斯听清那个誓言——那个可怕的誓言：
 
-"林鼠，福斯卡要去他的焚尸火了。他要带走一个奴隶到天界侍奉他——一个听他号令奔跑、在他震怒时颤抖的奴隶。奴隶狗，你要为福斯卡在天界奔跑，他将永远踩着你，就像人踩在大地上一样。我，恩纳尔，发誓将以全部荣耀将福斯卡送到天界的首领们那里。而你，狗东西，将在那趟行程中躺在他的脚下！"
+“林鼠，福斯卡要去他的焚尸火了。他要带走一个奴隶到天界侍奉他——一个听他号令奔跑、在他震怒时颤抖的奴隶。奴隶狗，你要为福斯卡在天界奔跑，他将永远踩着你，就像人踩在大地上一样。我，恩纳尔，发誓将以全部荣耀将福斯卡送到天界的首领们那里。而你，狗东西，将在那趟行程中躺在他的脚下！”
 
 他没有碰罗斯，但罗斯心中毫不怀疑他说的每一个字都是认真的。

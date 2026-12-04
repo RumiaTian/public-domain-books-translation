@@ -67,7 +67,7 @@ Squeak, squeak, squeak, went the pump-handle, out gushed the water. Clash! went 
 
 「梅——！热水多得很，要用就来舀！*去*——边儿去喽，猫咪，不然我可要踩着你啦！
 
-> 「『嘘，苍蝇！别来烦我！
+> 『嘘，苍蝇！别来烦我！
  
 
  因为我属于G连！』」
@@ -85,7 +85,7 @@ Squeak, squeak, squeak, went the pump-handle, out gushed the water. Clash! went 
 「玛吉！我胳肢窝底下绽线了！」那是莉莉的哭腔。
 「等一下——我就来给你缝上。
 
-> 「『嘘，苍蝇！别来烦我！
+> 『嘘，苍蝇！别来烦我！
  
 
  嘘，苍蝇——』」
@@ -216,6 +216,8 @@ The organ agreed. Ta *dar*dy *da*! Ta *dar*dy *da*! The river of white silk and 
 
 「是——太太。」
 
+「我找不到我的手绢了——」
+
 人们相视而笑，会意地点着小小的头。不管这是什么情由，他们全懂。管风琴高高地、颤颤地啭鸣。绸衣窸窣掠过，引宾员们把一位位女士沿通道引上前去。
 
 「什么，梅？」
@@ -250,7 +252,7 @@ For two pins she’d slide down the banisters! Clatter, scream, a little thread 
 
 「哦，扎着你啦？这就好了。走吧，姑娘们！」
 
-只消有半分借口，她都想顺着楼梯扶手哧溜滑下去！一路哐啷作响、尖声欢叫，从楼梯底下的乐队旁慢慢挤过去时，还飘来一缕《吻》（Il Bacio）的曲调。梅跟两个妹妹谈笑风生，仿佛才刚经人引见认识她们，一双眼睛却焦急地四处张望。
+只消有半分借口，她都想顺着楼梯扶手哧溜滑下去！一路哐啷作响、尖声欢叫，从楼梯底下的乐队旁慢慢挤过去时，还飘来一缕《吻》（Il Bacio）的曲调。梅跟姐妹俩谈笑风生，仿佛才刚经人引见认识她们，一双眼睛却焦急地四处张望。
 
 ===Original===
 “What a lovely wedding!”
@@ -357,15 +359,11 @@ Maggie went upstairs to the bedroom, empty except for heaps of cloaks, drifts of
 ===Chinese===
 玛吉上楼进了卧室——屋里空荡荡的，只剩一堆堆外套、雪堆似的绒头巾、小丘般的套靴——她蜷缩在一个黑暗的角落里。腰间的天竺葵落下来，躺在她身旁的地板上，红得像一汪血。她觉得自己仿佛在流血，快要流尽而死。在心里，她从来没有真正同爱德华道过别。可现在她知道了：她听了这么多年的那串脚步声，永远不会走到她跟前来了。
 
----
-
 ===Original===
 > “ ‘Goodnight, ladies! I’m going to leave you now!’ ”
 
 ===Chinese===
 > 「『晚安，女士们！我这就告辞啦！』」
-
----
 
 ===Original===
 “I don’t feel a bit sleepy. Didn’t Victor look wonderful? I don’t think it’s prejudice, I think he really *was* far and away the best looking usher, don’t you? Just imagine the way we’ll be feeling when he’s the bridegroom!”

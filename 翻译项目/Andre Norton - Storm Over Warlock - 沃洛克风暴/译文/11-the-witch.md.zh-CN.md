@@ -43,7 +43,7 @@ The canoe﻿ ﻿… his work on it had been a careless botching. Better to hav
 ===Original===
 Shann stood up and both wolverines moved uneasily, though neither made a sound. A picture in his mind! But this time he wasn’t asleep; he wasn’t dreaming a dream﻿—to be used for his own defeat. Only (that other could not know this) the pressure which had planted the idea of new work to be done in his mind﻿—an idea one part of him accepted as fact﻿—had not taken warning from his move. He was supposed to be under control; the Terran was sure of that. All right, so he would play that part. He must if he would entice the trapper into his trap.
 ===Chinese===
-沙恩站起身，两只狼獾都不安地动了动，却谁也没出声。一幅印在他脑子里的图！可这一回他没有睡着；他不是在做一场「梦」——不是要被拿来葬送自己。只是（那一位无从知道这一层）那股把「还有新活计要干」的念头栽进他心里的压力——他身上已有一部分把这个念头当作了事实——并未因他的举动而心生戒备。照理说，他该是处在控制之下的；这一点地球人确信不疑。好，那他就把这个角色扮下去。想把设陷人诱进他自己布下的罗网，他就非扮不可。
+沙恩站起身，两只狼獾都不安地动了动，却谁也没出声。一幅印在他脑子里的图！可这一回他没有睡着；他不是在做一场“梦”——不是要被拿来葬送自己。只是（那一位无从知道这一层）那股把“还有新活计要干”的念头栽进他心里的压力——他身上已有一部分把这个念头当作了事实——并未因他的举动而心生戒备。照理说，他该是处在控制之下的；这一点地球人确信不疑。好，那他就把这个角色扮下去。想把设陷人诱进他自己布下的罗网，他就非扮不可。
 
 ===Original===
 He holstered his stunner, walked out into the open, paying no heed now to the patches of light through which he must pass on his way to the path his own feet had already worn to the boat beach. As he went, Shann tried to counterfeit what he believed would be the gait of a man under compulsion.
@@ -83,7 +83,7 @@ Roughly the figure was more humanoid than the Throgs. The upper limbs were not t
 ===Original===
 The captive no longer struggled, but sat quietly in the tangle of the snare Shann had set, watching the Terran steadily as if there were no difficulty in seeing through the brilliance of the beam to the man who held it. And, oddly enough, Shann experienced no repulsion toward its reptilian appearance as he had upon first sighting the beetle-Throg. On impulse he put down his torch on a rock and walked into the light to face squarely the thing out of the sea.
 ===Chinese===
-俘虏不再挣扎，安静地坐在沙恩布下的罗网缠结里，定定地望着地球人，仿佛要透过来炬光的炫亮、看清持炬的人毫不费事。而说来也怪，面对这副爬虫般的形容，沙恩竟不像初见甲虫般的斯罗格人时那样心生憎恶。他一时冲动，把原子炬搁在一块岩石上，自己走进光里，正面直视这个从海里出来的东西。
+俘虏不再挣扎，安静地坐在沙恩布下的罗网缠结里，定定地望着地球人，仿佛要透过炬光的炫亮、看清持炬的人毫不费事。而说来也怪，面对这副爬虫般的形容，沙恩竟不像初见甲虫般的斯罗格人时那样心生憎恶。他一时冲动，把原子炬搁在一块岩石上，自己走进光里，正面直视这个从海里出来的东西。
 
 ===Original===
 Still eying Shann, the captive raised one limb and gave an absentminded tug to the belt it wore. Shann, noting that gesture, was struck by a wild surmise, leading him to study the prisoner more narrowly. Allowing for the alien structure of bone, the nonhuman skin; this creature was delicate, graceful, in its way beautiful, with a fragility of limb which backed up his suspicions. Moved by no pressure from the other, but by his own will and sense of fitness, Shann stooped to cut the control line of his snare.
@@ -135,7 +135,7 @@ The finger tips no longer made contact between them. Stepping back, her hands no
 ===Original===
 Her head came up. She might be dumb, but plainly she was not deaf. And she gazed down into the hollow as the wolverines answered his summons with growls. Her profile reminded Shann of something for an instant; but it should have been golden-yellow instead of silver with two jeweled patterns ringing the snout. Yes, that small plaque he had seen in the cabin of one of the ship’s officers. A very old Terran legend﻿—“Dragon,” the officer had named the creature. Only that one had possessed a serpent’s body, a lizard’s legs and wings.
 ===Chinese===
-她的头扬了起来。她也许不会说话，但显然并不聋。狼獾们应着他的呼哨发出咆哮，她便朝洼坑里望去。她的侧影让沙恩一时想起什么；只是她本该是金黄金黄的，而非这银白之色，吻部还环着两圈宝石纹样。对了，是他在一位飞船军官的舱室里见过的一块小饰板。一个非常古老的地球传说——那位军官管那生物叫「龙」（Dragon）。只不过那一条生着蛇的身躯、蜥蜴的腿和翅膀。
+她的头扬了起来。她也许不会说话，但显然并不聋。狼獾们应着他的呼哨发出咆哮，她便朝洼坑里望去。她的侧影让沙恩一时想起什么；只是她本该是金黄金黄的，而非这银白之色，吻部还环着两圈宝石纹样。对了，是他在一位飞船军官的舱室里见过的一块小饰板。一个非常古老的地球传说——那位军官管那生物叫“龙”（Dragon）。只不过那一条生着蛇的身躯、蜥蜴的腿和翅膀。
 
 ===Original===
 Shann gave a sudden start, aware his thoughts had made him careless, or had she in some way led him into that bypath of memory for her own purposes? Because now she held some object in the curve of her curled fingers, regarding him with those unblinking yellow eyes. Eyes﻿ ﻿… eyes﻿ ﻿… Shann dimly heard the alarm cry of the wolverines. He tried to snap draw his stunner, but it was too late.
@@ -173,7 +173,7 @@ And again there was the lightening of the pressure, the slight recoil, which cou
 ===Original===
 Dreams, these Warlockians dealt in and through dreams. And the opposite of dreams are facts! His name, his breed, his sex﻿—these were facts. And Warlock itself was a fact. The earth under his boots was a fact. The water which washed around the island was a fact. The air he breathed was a fact. Flesh, blood, bones﻿—facts, all of them. Now he was a struggling identity imprisoned in a rebel body. But that body was real. He tried to feel it. Blood pumped from his heart, his lungs filled and emptied; he struggled to feel those processes.
 ===Chinese===
-「梦」，这些沃洛克人凭着「梦」打交道、借着「梦」施展手段。而「梦」的对立面是事实！他的名字、他的血脉、他的性别——这些是事实。沃洛克本身就是事实。靴底的大地是事实。环着海岛冲刷的水是事实。他呼吸的空气是事实。血肉、血、骨——全是事实。此刻他是一个被囚禁在叛逆肉体里挣扎的自我。可那肉体是真实的。他努力去感觉它。血液从心脏里泵出，肺叶充盈又排空；他拼命去感觉这些过程。
+“梦”，这些沃洛克人凭着“梦”打交道、借着“梦”施展手段。而“梦”的对立面是事实！他的名字、他的血脉、他的性别——这些是事实。沃洛克本身就是事实。靴底的大地是事实。环着海岛冲刷的水是事实。他呼吸的空气是事实。血肉、血、骨——全是事实。此刻他是一个被囚禁在叛逆肉体里挣扎的自我。可那肉体是真实的。他努力去感觉它。血液从心脏里泵出，肺叶充盈又排空；他拼命去感觉这些过程。
 
 ===Original===
 With a terrifying shock, the envelope which had held him vanished. Shann was choking, struggling in water. He flailed out with his arms, kicked his legs. One hand grated painfully against stone. Hardly knowing what he did, but fighting for his life, Shann caught at that rock and drew his head out of water. Coughing and gasping, half drowned, he was weak with the panic of his close brush with death.
@@ -288,5 +288,5 @@ Fingers fell from his head to his right wrist, closing there with surprising str
 
 “来！”
 
-指头从他头上落到他的右腕，扣在那里，力道大得惊人；而那力道的一部分，连同一般新的活力，从指尖流进了他的身体，于是当对方把他拉起来时，他找到了脚跟，站稳了，没有再倒。
+指头从他头上落到他的右腕，扣在那里，力道大得惊人；而那力道的一部分，连同一股新的活力，从指尖流进了他的身体，于是当对方把他拉起来时，他找到了脚跟，站稳了，没有再倒。
 

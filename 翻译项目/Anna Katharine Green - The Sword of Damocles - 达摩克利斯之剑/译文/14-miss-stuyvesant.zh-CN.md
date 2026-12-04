@@ -107,7 +107,7 @@ With a sigh Mr. Sylvester turned to the window where he stood looking out at the
 "You are welcome to do what you please in such matters," was her husband's reply. He was thinking again of that same little Geraldine; a fall of snow like the present always made him think of her and her innocent query as to whether God threw down such big flakes to amuse little children. "I give you carte blanche," said he with sudden emphasis.
 
 ===Chinese===
-「就连菲茨杰拉德夫人那么有眼力的人，也不懂得怎么打扮她的孩子。」他的妻子接着说，又匆匆对笼子里那只聒噪的鸟儿喝了一声：「安静些，切丽（Cherry）！」但凡归我管的人，我打扮起来，就会像打扮自己一样上心地得意——只要这个对象的样子能为我的一番工夫增光。她见那鸟儿一味啁啾、实在无可救药，便走到笼子跟前，立在那里，把那根白手指头稳稳地伸出去任鸟儿啄着，嘴唇做出一种娇媚的爱抚样子——那一副神情，是那双怅惘蓝眼睛的小杰拉尔丁从未见过的。
+「就连菲茨杰拉德夫人那么有眼力的人，也不懂得怎么打扮她的孩子。」他的妻子接着说，又匆匆对笼子里那只聒噪的鸟儿喝了一声：「安静些，切丽（Cherry）！」「但凡归我管的人，我打扮起来，就会像打扮自己一样上心地得意——只要这个对象的样子能为我的一番工夫增光。」她见那鸟儿一味啁啾、实在无可救药，便走到笼子跟前，立在那里，把那根白手指头稳稳地伸出去任鸟儿啄着，嘴唇做出一种娇媚的爱抚样子——那一副神情，是那双怅惘蓝眼睛的小杰拉尔丁从未见过的。
 
 「这些事上头，你爱怎么办就怎么办吧。」她的丈夫这样回答。他心里又想到了那同一个小杰拉尔丁；像今儿这样一场雪，总叫他想起她，想起她那一句天真的问话——上帝是不是把这么大的雪片抛下来，给小孩子玩的呢。「我全权交给你。」他忽地加重了语气说。
 

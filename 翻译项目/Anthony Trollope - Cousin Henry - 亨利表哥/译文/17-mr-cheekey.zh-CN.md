@@ -191,22 +191,22 @@ A few days afterwards Mr. Apjohn was up in town and had an interview with Mr. 
 “正派，断断乎谈不上。你要明白，巴尔萨姆先生，我劝他控告报馆，唯一的用意就是把他弄上证人席。这我自然是对他明说了的。我向他讲清楚，他若不肯到那儿露面，就一辈子抬不起头来。”
 
 ===Original===
+“And he took your advice.”
+
 “Very unwillingly. He would have given his right hand to escape. But I gave him no alternative. I so put it before him that he could not refuse to do as I bade him without owning himself to be a rascal. Shall I tell you what I think will come of it?”
 
 “What will come of it?”
 
 “He will not appear. I feel certain that he will not have the courage to show himself in the court. When the day comes, or, perhaps, a day or two before, he will run away.”
 
-“What will you do then?”
-
 ===Chinese===
+“而他听从了你的劝告。”
+
 “是万分不情愿地听的。为求脱身，他就是把右手给出去也甘心。可我不给他留第二条路。我把话摆到他面前，摆得他若不照我吩咐的去办，便等于自认是个无赖。要不要我告诉你，我料定这事会有什么收场？”
 
 “会有什么收场？”
 
 “他不会出庭。我有十足的把握，他没有那份胆量站到法庭上去。到了那天，兴许提前一两天，他就会溜之大吉。”
-
-“那你们怎么办呢？”
 
 ===Original===
 “What will you do then?”

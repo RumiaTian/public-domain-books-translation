@@ -360,8 +360,6 @@ The shell of ice closed about her heart again.
 
 “要维克托还是要我，玛吉。”
 
----
-
 ===Original===
 The baby lay in the big wash-basket under the wistaria vine wailing until she came to comfort him, the child ran to her from imagined terrors, the boy lifted his wet face and swollen eyes to her as she came out of the room where Mamma was dying. They held out their hands to her as the Child had held out his hands on the day of scillas and snow.
 
@@ -371,8 +369,6 @@ The baby lay in the big wash-basket under the wistaria vine wailing until she ca
 婴儿躺在大洗衣篮里，在紫藤架下啼哭，直到她来安抚他；小孩子从凭空想象的恐怖里朝她奔来；少年在她走出妈妈弥留的那间屋子时，仰起湿漉漉的脸和哭肿的眼睛望着她。他们一个个朝她伸出手来，就像那个雪白的婴孩，在蓝钟花与落雪的那一天，向她伸出的双手一样。
 
 “是维克托呀，爱德华。”
-
----
 
 ===Original===
 Carefully, as if she were made of thinnest glass, she moved about the room. Nothing of Edward must be left, now that Edward himself was gone. The dent he had made in the sofa cushion, the hearthrug corner that his foot turned up. Carefully, so as not to break her fragile glass fingers, she tidied them. Then she sat in the window-seat, her eyes on the falling snow, her hands lying lightly in her lap.

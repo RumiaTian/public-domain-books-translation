@@ -30,7 +30,7 @@ Ross wondered if he should catch that wrist, but the hope that the digger might 
 
 罗斯犹豫是否应该抓住那只手腕，但一想到挖掘者或许是盟友，他便按兵不动。那只握灯的手缩回墙后，一大片墙体塌了下来，一个弓着身子的人影爬了进来，后面紧跟着第二个。借着有限的光线，他看清了第一个掘进者的面孔。
 
-"阿莎（Assha）！"
+“阿莎（Assha）！”
 
 ===Original===
 Ross was unprepared for what followed his cry. The lean brown man moved with a panther's striking speed, and Ross was forced back. A hand like a steel ring on his throat shut the breath away from his bursting lungs; the other's muscular body held him flat in spite of his struggles. The light of the small flash glowed inches beyond his eyes as he fought to fill his lungs. Then the hand on his throat was gone and he gasped, a little dizzy.
@@ -48,15 +48,15 @@ He heard someone sigh and guessed it was McNeil. "Another digging party." There 
 ===Chinese===
 罗斯没料到自己这一声喊叫会招来什么后果。那个精瘦的棕肤男人以猎豹般的速度扑来，罗斯被推得连连后退。一只钢铁般的手扼住他的喉咙，令他爆满的肺无法呼吸；对方肌肉结实的身体死死将他按住，任凭他怎样挣扎都无济于事。小手电的光在他眼前几英寸处晃动，他拼命想吸一口气。随后那只扼住喉咙的手松开了，他大口喘着气，有些头晕。
 
-"默多克（Murdock）！你在干什么——？"阿什（Ashe）短促的嗓音被又一次突如其来的爆炸淹没了。这一次，地震般的摇撼不仅把他们掀翻在地，还仿佛沿着墙壁和天花板蔓延开来。罗斯把脸埋进臂弯，无法摆脱一个念头：这栋建筑正在被缓缓拧成废铁。震动过去后，他抬起了头。
+“默多克（Murdock）！你在干什么——？”阿什（Ashe）短促的嗓音被又一次突如其来的爆炸淹没了。这一次，地震般的摇撼不仅把他们掀翻在地，还仿佛沿着墙壁和天花板蔓延开来。罗斯把脸埋进臂弯，无法摆脱一个念头：这栋建筑正在被缓缓拧成废铁。震动过去后，他抬起了头。
 
-"怎么回事？"他听到麦克尼尔（McNeil）问。
+“怎么回事？”他听到麦克尼尔（McNeil）问。
 
-"袭击。"那是阿什的声音。"但为什么，被谁——别问我！你大概是被关起来了，默多克？"
+“袭击。”那是阿什的声音。“但为什么，被谁——别问我！你大概是被关起来了，默多克？”
 
-"是的，长官。"罗斯庆幸自己的声音听起来还算正常。
+“是的，长官。”罗斯庆幸自己的声音听起来还算正常。
 
-他听到有人叹了口气，猜是麦克尼尔。"又是一支掘进队。"语气中满是疲惫的厌恶。
+他听到有人叹了口气，猜是麦克尼尔。“又是一支掘进队。”语气中满是疲惫的厌恶。
 
 ===Original===
 "I don't understand," Ross appealed to that section of the dark where Ashe had been. "Have you been here all the time? Are you trying to dig your way out? I don't see how you can cut out of this glacier that we're parked under—"
@@ -72,17 +72,17 @@ He heard someone sigh and guessed it was McNeil. "Another digging party." There 
 "No," Ashe agreed, his voice even and cold, "they are not entrusted to first-run men. You might slip up and use them at the wrong moment. However, you appear to have done fairly well…"
 
 ===Chinese===
-"我不明白，"罗斯朝着黑暗中阿什先前所在的方向说。"你一直在这里吗？你们在挖地道逃出去？可我看不出你们怎么从这座冰川里凿出去——我们被压在冰川下面——"
+“我不明白，“罗斯朝着黑暗中阿什先前所在的方向说。”你一直在这里吗？你们在挖地道逃出去？可我看不出你们怎么从这座冰川里凿出去——我们被压在冰川下面——”
 
-"冰川！"阿什的惊呼和那些震动一样具有爆发力。"所以我们在冰川里面！这就说得通了。对，我们一直在这儿——"
+“冰川！”阿什的惊呼和那些震动一样具有爆发力。“所以我们在冰川里面！这就说得通了。对，我们一直在这儿——”
 
-"在冰上！"麦克尼尔接了一句，然后笑了一声。"冰川——冰——没错吧？"
+“在冰上！”麦克尼尔接了一句，然后笑了一声。“冰川——冰——没错吧？”
 
-"我们在合作，"阿什继续说道。"给我们亲爱的朋友们提供大量他们本来就知道的信息，外加一些他们做梦也想不到的异想天开。不过他们不知道我们还暗藏了一些惊喜包。项目基地的伙计们能塞进腰带里的东西、塞进靴子夹层里的东西，真是了不起。所以我们一直在做一些自己的研究——"
+“我们在合作，“阿什继续说道。”给我们亲爱的朋友们提供大量他们本来就知道的信息，外加一些他们做梦也想不到的异想天开。不过他们不知道我们还暗藏了一些惊喜包。项目基地的伙计们能塞进腰带里的东西、塞进靴子夹层里的东西，真是了不起。所以我们一直在做一些自己的研究——”
 
-"可我什么逃生装备都没有。"罗斯对此感到极不公平。
+“可我什么逃生装备都没有。”罗斯对此感到极不公平。
 
-"没错，"阿什语气平平冷冷地答道，"那些东西不会交给新手。你可能会搞砸，用错时候。不过你看起来干得还不错……"
+“没错，“阿什语气平平冷冷地答道，“那些东西不会交给新手。你可能会搞砸，用错时候。不过你看起来干得还不错……”
 
 ===Original===
 The heat of Ross's rising anger was chilled by the noise which cracked over their heads, ground to them through the walls, flattened and threatened them. He had thought those first shocks the end of this ice burrow and the world; he knew that this one was.
@@ -100,7 +100,7 @@ The room outside was clear, but not for long. As they lay watching, two men back
 
 随之而来的沉默，在某种意义上比喧嚣更令人恐惧。然后一声喊叫、一声尖叫响起。牢门附近的光亮在扩大，那扇门已经脱出锁扣，正在缓缓打开。被困的恐惧驱使所有人朝那个方向涌去。
 
-"出去！"
+“出去！”
 
 罗斯当然乐意执行这道命令，但一阵噼啪声拦住了他们——那只有一种可能：速射枪。在这座地堡的某个角落，战斗正在进行。罗斯想起那个秃头飞船军官傲慢的面孔，不禁怀疑这是不是一次大规模进攻——外星人对付那些掠夺的赤色分子。如果是这样，飞船人会区分在这里发现的人吗？他觉得不会。
 
@@ -128,17 +128,17 @@ No one followed, for outside there was a crescendo of noise—shouting, cries of
 
 没人追来，因为外面的嘈杂声在不断升高——喊叫声、痛苦的惨叫、辨不清来路的嘶嘶声。阿什冲进房间，以那具尸体为掩体。然后他回来，手里握着那人的枪，朝另外两人一摆头示意。他指向远离交战声音的方向。
 
-"搞不懂，"麦克尼尔走到下一条通道时说道。"到底怎么回事？兵变？还是我们的人打穿了？"
+“搞不懂，“麦克尼尔走到下一条通道时说道。”到底怎么回事？兵变？还是我们的人打穿了？”
 
-"一定是飞船人。"罗斯回答。
+“一定是飞船人。”罗斯回答。
 
-"什么飞船？"阿什立刻追问。
+“什么飞船？”阿什立刻追问。
 
-"赤色分子一直在洗劫的那艘大飞船——"
+“赤色分子一直在洗劫的那艘大飞船——”
 
-"飞船？"麦克尼尔应声说。"那你这身行头是哪儿弄来的？"光线明亮，罗斯那身异族装束一览无余。麦克尼尔不可思议地捏了捏那弹性材料。
+“飞船？”麦克尼尔应声说。“那你这身行头是哪儿弄来的？”光线明亮，罗斯那身异族装束一览无余。麦克尼尔不可思议地捏了捏那弹性材料。
 
-"从飞船上，"罗斯没好气地答道。"但如果飞船人正在进攻，我觉得他们不会区分我们和赤色分子有什么不同……"
+“从飞船上，“罗斯没好气地答道。”但如果飞船人正在进攻，我觉得他们不会区分我们和赤色分子有什么不同……”
 
 ===Original===
 There was a burst of earsplitting sound. For the third time Ross was thrown from his feet. This time the burrow lights flickered, dimmed, and went out.
@@ -158,9 +158,9 @@ On a table were three spools of tape which Ashe caught up avidly, thrusting two 
 ===Chinese===
 一阵震耳欲聋的巨响爆发了。罗斯第三次被掀翻在地。这一次，坑道里的灯光闪烁了几下，暗了下去，随即熄灭。
 
-"好极了，"麦克尼尔在黑暗中苦涩地嘲讽道。"我向来就讨厌捉瞎子游戏。"
+“好极了，“麦克尼尔在黑暗中苦涩地嘲讽道。”我向来就讨厌捉瞎子游戏。”
 
-"转移板——"罗斯紧抓着自己的逃生计划——"只要我们能到那里——"
+“转移板——“罗斯紧抓着自己的逃生计划——“只要我们能到那里——”
 
 阿什和麦克尼尔掘进时用的那盏手电亮了起来。既然地震似乎暂时告一段落，他们继续前进，阿什领头，麦克尼尔殿后。罗斯希望阿什认得路。打斗声已经停息，说明某一方必定已经胜出。他们可能只剩下几分钟时间不被发现就通过。
 
@@ -168,7 +168,7 @@ On a table were three spools of tape which Ashe caught up avidly, thrusting two 
 
 桌上放着三盘记忆磁带（tapes），阿什急切地一把抓起，将两盘塞进宽松束腰外衣的前胸，第三盘递给麦克尼尔。然后他飞快地试遍了墙上的所有柜子，但全都上了锁。他的手从最后一把锁扣上滑落，回到门口罗斯等待的地方。
 
-"去转移板！"罗斯催促道。
+“去转移板！”罗斯催促道。
 
 ===Original===
 Ashe surveyed the cupboards once more regretfully. "If we could have just ten minutes here—"
@@ -180,9 +180,9 @@ Once more Ashe took the lead and they wove through ghostly rooms to what must ha
 Neither Ashe nor McNeil wasted time in joining him there. As they clung together there was a cry from behind them, underlined by a shot. Ross, feeling Ashe sag against him, caught him in his arms. By the reflected glow of the plate he saw the Red leader of the post and behind him, his hairless face hanging oddly bodiless in the gloom, was the alien. Were those two now allies? Before Ross could be sure that he had really seen them, the wracking of space time caught him and the rest of the room faded away.
 
 ===Chinese===
-阿什恋恋不舍地又看了一眼柜子。"只要给我们十分钟——"
+阿什恋恋不舍地又看了一眼柜子。“只要给我们十分钟——”
 
-麦克尼尔哼了一声。"听着，你也许甘心当冰三明治的馅料，但我不！再来一次震动，我们就得被埋到钻头都够不着的地方。赶紧撤吧。那孩子说得对——如果我们还来得及的话。"
+麦克尼尔哼了一声。“听着，你也许甘心当冰三明治的馅料，但我不！再来一次震动，我们就得被埋到钻头都够不着的地方。赶紧撤吧。那孩子说得对——如果我们还来得及的话。”
 
 阿什再次领头，他们穿过一间间幽灵般的房间，走向哨所（the post）的核心——转移点。让罗斯暗暗松了一口气的是，转移板还在发光。他一直担心灯光熄灭时转移板也跟着失灵。他纵身跳上了转移板。
 
@@ -204,19 +204,19 @@ Working hurriedly with strips torn from McNeil's kilt, they managed to stop the 
 "Move!" The force of that order from Ashe sent them into the corridor beyond. "The plate…"
 
 ===Chinese===
-"……出来了。快走！"
+“……出来了。快走！”
 
 罗斯越过阿什低垂的肩膀，看到麦克尼尔兴奋的面孔。麦克尼尔正拽着半昏迷的阿什。阿什裸露的肩膀上有个弹孔，鲜血不断涌出，浸透了比克尔（Beaker）束腰外衣的上缘，但当他们左右搀扶稳住他时，他恢复了一些意识，被他们拉下转移板时也能迈步了。
 
 好吧，他们自由了，哪怕只是几秒钟，而且没有人等着接待他们。罗斯默默感谢这小小的两桩幸事。但他们如果回到了青铜时代的村庄，就仍在敌占区。阿什受了伤，他们的处境几乎绝望。
 
-他们匆忙用从麦克尼尔苏格兰短裙上撕下的布条，设法止住了阿什伤口的血。虽然他仍然晕乎乎的，但还在坚持，被一种所有人都感受到的恐惧驱动着——时间是他们最大的敌人之一。罗斯手持阿什的枪，盯着转移板，随时准备向出现的任何东西开火。
+他们匆忙用从麦克尼尔束腰外衣上撕下的布条，设法止住了阿什伤口的血。虽然他仍然晕乎乎的，但还在坚持，被一种所有人都感受到的恐惧驱动着——时间是他们最大的敌人之一。罗斯手持阿什的枪，盯着转移板，随时准备向出现的任何东西开火。
 
-"只能先这样了！"阿什挣脱了麦克尼尔。"我们必须走了。"他犹豫了一下，然后从血迹斑斑的束腰外衣里掏出那几盘记忆磁带，递给麦克尼尔。"你来带着这些。"
+“只能先这样了！”阿什挣脱了麦克尼尔。“我们必须走了。”他犹豫了一下，然后从血迹斑斑的束腰外衣里掏出那几盘记忆磁带，递给麦克尼尔。“你来带着这些。”
 
-"好的。"麦克尼尔几乎心不在焉地答道。
+“好的。”麦克尼尔几乎心不在焉地答道。
 
-"走！"阿什这一声命令的力量推着他们冲进了前方的走廊。"转移板……"
+“走！”阿什这一声命令的力量推着他们冲进了前方的走廊。“转移板……”
 
 ===Original===
 But the plate remained clear. And Ross noted that they must have returned to the proper time, for the walls about them were the logs and stone of the village he remembered.
@@ -238,19 +238,19 @@ Ashe stirred. "When it becomes too tough for me"—his voice was dry—"I shall 
 ===Chinese===
 但转移板依然清澈。罗斯注意到他们必定已经回到了正确的时间层，因为四周的墙壁正是他记忆中那个村庄的原木和石头。
 
-"有人跟过来吗？"
+“有人跟过来吗？”
 
-"应该有——快了。"
+“应该有——快了。”
 
 他们奔跑起来，另外两人的兽皮靴子发出微弱的窸窣声，而罗斯的泡沫鞋底则悄无声息。他自己找不到通往外界的门，但阿什再次带路，他们只躲藏了一次。终于，他们面对着一扇上了门栓的门。阿什靠在墙上，麦克尼尔扶着他，罗斯用力抽出门栓。他们走进了黑夜。
 
-"往哪走？"麦克尼尔问。
+“往哪走？”麦克尼尔问。
 
-令罗斯惊讶的是，阿什没有转向外围栅栏的大门，而是指向相反方向的山壁。"他们会料到我们走山谷隘口。所以我们最好从那边的山坡上去。"
+令罗斯惊讶的是，阿什没有转向外围栅栏的大门，而是指向相反方向的山壁。“他们会料到我们走山谷隘口。所以我们最好从那边的山坡上去。”
 
-"那看起来很难爬。"麦克尼尔试探地说。
+“那看起来很难爬。”麦克尼尔试探地说。
 
-阿什动了动。"等我实在爬不动的时候，"他的声音干涩，"我会说出来的，别担心。"
+阿什动了动。“等我实在爬不动的时候，“他的声音干涩，“我会说出来的，别担心。”
 
 ===Original===
 He started out with some of his old ease of movement, but his companions closed in on either side, ready to offer aid. Ross often wondered later if they could have won free of the village on their own efforts that night. He was sure their resolution would have been equal to the attempt, but their escape would have depended upon a fabulous run of luck such as men seldom encounter.
@@ -266,7 +266,7 @@ The three sprinted for the palisade, mingling with bewildered men who ran out of
 
 事实上，他们刚逃到离那间屋子大约两栋建筑远的一间小棚旁边的阴影里，焰火就炸响了。仿佛收到了信号，三个逃亡者同时扑倒在地。村子中央那栋建筑的屋顶上，一道亮绿色的光柱笔直射向天空，围绕着那支光矛，屋顶上窜出更自然的红黄色火焰。火舌舔下屋脊时，人影从各个门口窜了出来。
 
-"现在！"尽管嘈杂声越来越大，阿什的声音还是传到了两个同伴耳中。
+“现在！”尽管嘈杂声越来越大，阿什的声音还是传到了两个同伴耳中。
 
 三人朝栅栏冲去，混入从其他棚屋里惊惶跑出的人群。火焰的波浪继续蔓延，提供了照明，但光线太亮了。阿什和麦克尼尔可以混在人群中，但罗斯那身不寻常的装束很容易被辨认出来。
 
@@ -320,11 +320,11 @@ McNeil, showing a haggard face covered with several days' growth of rusty-brown 
 "It's not good." McNeil spoke jerkily, using Beaker speech. "Ashe is out of his head some of the time. That hole in his shoulder is worse than we thought it was, and there's always the threat of infection. This whole wood is full of people flushed out of that blasted village! Most of them—all I've seen—are natives. But they have it firmly planted in their minds now that there are devils after them. If they see you wearing that suit—"
 
 ===Chinese===
-他猛然惊醒，带着一个时刻警惕危险的战士特有的警觉。一只温暖而有力的手捂在他嘴上，他的目光越过手指与麦克尼尔的相遇了。看到罗斯醒了，麦克尼尔松开了手。温暖的晨光洒在他们周围。罗斯因为身体僵硬酸痛，笨拙地爬出凹洞。他四下张望，但只有麦克尼尔一个人站在那里。"阿什呢？"罗斯问他。
+他猛然惊醒，带着一个时刻警惕危险的战士特有的警觉。一只温暖而有力的手捂在他嘴上，他的目光越过手指与麦克尼尔的相遇了。看到罗斯醒了，麦克尼尔松开了手。温暖的晨光洒在他们周围。罗斯因为身体僵硬酸痛，笨拙地爬出凹洞。他四下张望，但只有麦克尼尔一个人站在那里。“阿什呢？”罗斯问他。
 
-麦克尼尔面容憔悴，几天没刮的铁锈色胡茬爬满脸庞，朝山坡方向点了点头。他在短裙里摸索了一阵，掏出攥在拳头里的什么东西递给罗斯。罗斯伸出手掌，麦克尼尔将一把粗磨谷粒倒在上面。光看着这东西就让罗斯渴望喝口水，但他还是把谷粒塞进嘴里嚼起来，起身跟着麦克尼尔走向树木稀疏的下坡。
+麦克尼尔面容憔悴，几天没刮的铁锈色胡茬爬满脸庞，朝山坡方向点了点头。他在短裙里摸索了一阵，掏出攥在拳头里的什么东西递给罗斯。罗斯伸出手掌，麦克尼尔将一把粗磨谷粒倒在上面。光看着这东西就让罗斯渴望喝口水，但他还是把谷粒塞进嘴里嚼起来，起身跟着麦克尼尔走向林木葱郁的下坡。
 
-"情况不好。"麦克尼尔断断续续地说，用的是比克尔语。"阿什时不时陷入昏迷。肩膀上的伤口比我们想的严重得多，而且随时有感染的危险。这片林子里到处都是从那个该死的村庄逃出来的人！大部分——我见到的全部——都是本地人。但他们现在死心塌地相信有恶魔在追他们。要是看到你穿着那身衣服——"
+“情况不好。”麦克尼尔断断续续地说，用的是比克尔语。“阿什时不时陷入昏迷。肩膀上的伤口比我们想的严重得多，而且随时有感染的危险。这片林子里到处都是从那个该死的村庄逃出来的人！大部分——我见到的全部——都是本地人。但他们现在死心塌地相信有恶魔在追他们。要是看到你穿着那身衣服——”
 
 ===Original===
 "I know, and I'd strip if I could," Ross agreed. "But I'll have to get other clothing first; I can't run bare in this cold."
@@ -338,12 +338,12 @@ Ross swallowed a very dry mouthful of grain and then stooped to scoop up some le
 The proposal sounded impossible to Ross, but so many impossible things had happened lately he was willing to go along with the idea—as long as he could. Gathering up more snow, he stuffed it into his mouth before he followed the already disappearing McNeil.
 
 ===Chinese===
-"我知道，如果能脱我早脱了，"罗斯说。"但我得先弄到别的衣服；这种天光着膀子跑不了。"
+“我知道，如果能脱我早脱了，“罗斯说。”但我得先弄到别的衣服；这种天光着膀子跑不了。”
 
-"光着可能还安全些，"麦克尼尔嘟囔道。"我不知道后面到底发生了什么，但肯定够热闹的！"
+“光着可能还安全些，“麦克尼尔嘟囔道。”我不知道后面到底发生了什么，但肯定够热闹的！”
 
-罗斯咽下一口干涩的谷粒，然后弯腰在树根的阴影里铲了些残留的雪。虽然不如真喝水解渴，但也聊胜于无。"你说阿什时不时昏迷。我们怎么照顾他，你有什么计划？"
+罗斯咽下一口干涩的谷粒，然后弯腰在树根的阴影里铲了些残留的雪。虽然不如真喝水解渴，但也聊胜于无。“你说阿什时不时昏迷。我们怎么照顾他，你有什么计划？”
 
-"我们无论如何得赶到河边。河流入海，河口处我们按计划要和潜艇（the sub）接头。"
+“我们无论如何得赶到河边。河流入海，河口处我们按计划要和潜艇（the sub）接头。”
 
 这个提议听起来不可能实现，但近来发生了太多不可能的事，罗斯愿意跟着这个念头走——只要他还走得动。他又抓了几把雪塞进嘴里，然后追上已经走远的麦克尼尔。

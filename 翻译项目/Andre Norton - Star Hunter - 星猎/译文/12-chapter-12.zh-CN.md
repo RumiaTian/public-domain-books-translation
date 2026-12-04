@@ -8,7 +8,7 @@
 “Through a series of fortunate chances which might never occur again.” Hume was patient, too patient, Rovald seemed to think. His hand moved, he was holding a ray tube so that a simple movement of the wrist could send a crisping blast across all the rest of the party.
 
 ===Chinese===
-「他们只可能朝一个方向走——进山。」休姆站在泡泡帐篷间的空地上，营里其余四个人正对着他：三位平民客户，外加罗瓦尔德。「你们说，按行星时算，我离开这儿已经七天。他们在那条道上也许已经走了五天。只要还有可能，就得赶在他们进那座山谷之前拦下来。
+「他们只可能朝一个方向走——进山。」休姆站在泡泡帐篷间的空地上，营里其余四个人正对着他：三位平民客户，外加罗瓦尔德。「你们说，按行星时算，我离开这儿已经七天。他们在那条道上也许已经走了五天。只要还有可能，就得赶在他们进那座山谷之前拦下来。」
 
 「天方夜谭。」尚布里斯一脸受了冒犯的神气，好像谁都不许搅扰他的正事似的。随即他接住休姆的目光，又添了一句：「倒不是我们信不过你，猎人。证据就在外头候着的那群哑兽身上。不过，照你自己的说法，这个瓦斯是个法外帮首，为着犯罪的勾当偷偷摸上这颗星球。我们实在没有理由为他去冒身家的险。你敢肯定他当真有什么危险？照你们的证词，你跟这位年轻人进过敌方地界，不也都全身而退了。」
 

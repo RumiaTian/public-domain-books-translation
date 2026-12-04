@@ -23,7 +23,7 @@ Thorvald﻿—and the Wyverns! Could he hope for any help from them? Shann close
 
 Thorvald﻿ ﻿… Now Shann fought to build a mental picture of the Survey officer, making his stand at that window, grasping his disk, with the sun bringing gold to his hair and showing the bronze of his skin. Those gray eyes which could be ice, that jaw with the tight set of a trap upon occasion﻿ ﻿…
 ===Chinese===
-托尔瓦德——还有翼蜥族！他还指望得上他们的援手吗？沙恩顶着浓稠的黑暗合上眼，试着把心思放出去，去触碰某处的托尔瓦德和他的圆盘——又或者，那位谈起过特拉夫、同他分享过「梦」的翼蜥族。沙恩把思绪聚在那位年轻的翼蜥族女巫身上，竭力从记忆里唤出一切细节，再现她纤细手臂上、瘦薄手腕上那些鲜亮的纹样，还有覆在她眉眼之间的其余图案。他能在心里看见她，可她只是一具木偶，没有生命，更没有法力。
+托尔瓦德——还有翼蜥族！他还指望得上他们的援手吗？沙恩顶着浓稠的黑暗合上眼，试着把心思放出去，去触碰某处的托尔瓦德和他的圆盘——又或者，那位谈起过特拉夫、同他分享过“梦”的翼蜥族。沙恩把思绪聚在那位年轻的翼蜥族女巫身上，竭力从记忆里唤出一切细节，再现她纤细手臂上、瘦薄手腕上那些鲜亮的纹样，还有覆在她眉眼之间的其余图案。他能在心里看见她，可她只是一具木偶，没有生命，更没有法力。
 
 托尔瓦德……这一回沙恩奋力在脑中拼造那位勘测队军官的形象：他立在那扇窗前，手握圆盘，阳光给他的头发镀上金色，映出他皮肤的青铜色。那双能凝作寒冰的灰眼睛，那副偶尔绷得像扣紧的捕兽夹一样的下颌……
 

@@ -68,8 +68,6 @@ And at last only Miss Snaith was left, poor Miss Snaith and her Theodore bear.
 ===Chinese===
 到头来，只剩下斯奈思小姐一个人了——可怜的斯奈思小姐，和她的西奥多熊。
 
----
-
 ===Original===
 May was in the garden, cutting the big solid mauve-pink roses, dew-cool and sweet. She felt happy and young, she whistled to herself. He certainly wasn’t an ordinary plumber, anyone could see that. So handsome, with those thick lashes, curling back from bright blue eyes, those strong brown hands﻿—And the way he looked at her, the way he blushed when she spoke to him﻿—*oh!*
 
@@ -151,8 +149,6 @@ She pressed her shaking hands against her mouth, she looked at Maggie with despe
 她把发抖的双手紧紧压在嘴上，用一双湿漉漉、红通通的绝望眼睛望着玛吉。
 
 「哦，玛吉，我太苦了——我恨不得死了才好——」
-
----
 
 ===Original===
 Miss Snaith couldn’t decide whether or not to send Mr. Campion a valentine. Would he think it was funny of her? Of course, he might not guess who it came from﻿—but in that case there wouldn’t be much point in sending it.
@@ -278,8 +274,6 @@ She pinned a crescent of “rat” on the top of her head, and turned her hair b
 
 「嗒，嗒，嗒，」楼梯上的钟说。哎呀，这么着，晚饭前连洗手洗脸都来不及了，更别说搓洗几块手绢、一两双长袜了。她踮起脚尖走到浴室门口，侧耳听了听——一点声儿也没有！好吧，那就隔着锁孔说句得体的话。她把门钮轻轻嗒嗒一转，打趣地喊道：「里头没人淹死吧？」
 
----
-
 ===Original===
 Victor had stayed in town for a rehearsal at the Century Club, and was having a pleasant time with a pair of pretty Chicago ears, in Wilmington on a visit. The Maples was becoming an old plantation as it entered their sympathetic pinkness, Jake and Ida were turning into any number of old family servants, speaking in anecdotes and full of devotion for “Mr. Victor.” Things grew more Southern every minute, and Mrs. Jenkins’ voice shattered through an atmosphere of magnolia trees and mocking birds.
 
@@ -357,7 +351,7 @@ Victor sank into a Morris chair before “the firelight’s glow,” lit his pip
 ===Chinese===
 > 「『仿佛又重新望见
 > 那小小的——』」
->
+
 > 「『那小小的旧红校舍，
 > 在小巷的尽头。』」
 
@@ -435,8 +429,6 @@ Maggie heard him singing “Hello, Mah Baby” as he climbed the porch steps, an
 
 「梅——梅把自己淹死了——在浴缸里——」
 
----
-
 ===Original===
 “Maggie﻿—Mrs. Detweiler sent all these lilies﻿—I wish I’d never made fun of her﻿—”
 
@@ -447,6 +439,6 @@ She looked from Victor’s red swollen eyes to her sister’s lovely tranquil fa
 ===Chinese===
 「玛吉——德特韦勒太太送来这些百合——但愿我当初没笑话过她——」
 
-「拿进来吧，维克托。她看着是不是又娇甜又年轻？我总想起她扮『夏洛女郎』（Lady of Shalott）的那一回——你还记得吗？那时她也是百合。」
+「拿进来吧，维克托。她看着是不是又娇甜又年轻？我总想起她扮『夏洛女郎』（Lady of Shalott）的那一回——你还记得吗？那时她身边也摆着百合。」
 
 她看看维克托哭红肿起的眼睛，又看看妹妹那张可爱安宁的脸；有一刹那，仿佛人生一切疑问的答案都已来到她眼前，还没等她攥住、据为己有，又消逝了。梅看起来又那么年轻，那么幸福。她躺着的屋里是一片暮色，屋外却是阳光照雪，白得像一道白焰，亮得叫凡人的眼睛不敢逼视。

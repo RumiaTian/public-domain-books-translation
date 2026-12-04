@@ -18,9 +18,9 @@ There were too few candles in the house to make it bright, but Lucetta’s unear
 
 ===Chinese===
 > 亲爱的奥利夫：
-> 使旁人快乐，是忘掉我们自己不幸的最好法子。这座宅子里即将举办一场仓促的婚礼。请即刻替我到那几家你知道我惯常光顾的铺子，订办一件雅致的白色塔夫绸礼服（我这样吩咐，为的是免得叫她太痛心地想起我从前陪她买的那件嫁衣——你或许记得，那是奶油色的缎子），缀雪纺花边，再配一方薄纱新娘头纱。此外添一件宜于海上旅行的衣裳，另备半打适合南方气候的衣裙。样样都须合乎一位纤弱而又有生气的姑娘：她经受过磨难，如今只要些许关切、些许银钱，就能叫她快活起来。费用不必省，却也不可显出挥霍，因为她是一只羞怯的鸟，容易受惊。尺寸随函附上；另有另一位年轻小姐的尺寸，是她的妹妹，也须给她备一条白裙，只是那条料子，最好用绉纱。
+> 使旁人快乐，是忘掉我们自己不幸的最好法子。这座宅子里即将举办一场仓促的婚礼。请即刻替我到那几家你知道我惯常光顾的铺子，订办一件雅致的白色塔夫绸礼服（我这样吩咐，为的是免得叫她太痛心地想起我从前陪她买的那件嫁衣——你或许记得，那是奶油色的缎子），缀雪纺花边，再配一方薄纱新娘头纱。此外添一件宜于海上旅行的衣裳，另备半打适合南方气候的衣裙。样样都须合乎一位纤弱而又有生气的姑娘：她经受过磨难，如今只要些许关切、些许银钱，就能叫她快活起来。费用不必省，却也不可显出挥霍，因为她是一只羞怯的鸟，容易受惊。尺寸随函附上；另有另一位年轻小姐的尺寸，是她的姐姐，也须给她备一条白裙，只是那条料子，最好用绉纱。
 > 这一切务必在星期三晚上以前送到，连我自己那件最好的衣裳也包括在内。星期六晚间，你可以盼我回来。我将带着方才说起的那位小姐同行，你眼下的孤寂，也会在款待一位可意客人的乐趣中忘个干净。你忠实的，
-> **阿米莉亚·巴特沃斯**
+> 阿米莉亚·巴特沃斯
 
 ===Original===
 The second letter was a longer and more important one. It was directed to the president of the company which had proposed to send Mr. Ostrander to South America. In it I related enough of the circumstances which had kept Mr. Ostrander in X to interest him in the young couple personally, and then I told him that if he would forgive Mr. Ostrander this delay and allow him to sail with his young bride by the next steamer, I myself would undertake to advance whatever sums might have been lost by this change of arrangement.
@@ -86,9 +86,9 @@ The explanations came first. They were volunteered by Mr. Gryce, whom I met in 
 “The pigeons stalking near offered to his abnormally acute understanding the only solution which would leave him absolutely devoid of fear. He might have swung open the lid of the well once more and flung it after its owner, but this meant an aftermath of experience from which he shrank, his delight being in the thought that the victims he saw vanish before his eyes were so many encumbrances wiped off the face of the earth by a sweep of the hand. To see or hear them again would be destructive of this notion. He preferred the subtler way and to take advantage of old Mother Jane’s characteristics, so he caught one of the pigeons (he has always been able to lure birds into his hands), and tying the ring around the neck of the bird with a blade of grass plucked up from the highway, he let it fly, and so was rid of the bauble which to Mother Jane’s eyes, of course, was a direct gift from the heavens through which the bird had flown before lighting on her doorstep.”
 
 ===Chinese===
-有一天，一个一身远行装束的年轻人，在特罗姆先生园中那口出了名的井旁停下来讨一杯水喝；恰在那时，简大妈的鸽子们正啄食着谷粒——撒谷子喂它们的，正是这园子的主人。此君的雅好并不限于栽花种果，还泽及不会说话的牲灵，对它们他向来慈和。那年轻人戴着一枚戒指，心里发慌，一边同那位和气的老绅士说话——老绅士正替他把吊桶放下去——一边把戒指捻来捻去。捻弄之间，脚底下的地面塌陷了；头顶的天光一灭，戒指便从他扬起的手中飞脱，落在绿莹莹的草地上——就在片刻之前，他还用那双毫无疑心的脚踏过那片草地——成了他那转眼被抹去的存在仅存的凭证。它烧着——那颗红宝石在草丛里烧得像一滴血，就在那个恶魔回过神来的当口；而在一个从不许任何东西就这些事开口指证他的人眼里，这是一件会告发罪案的凭据；他直勾勾盯住它，仿佛盯住一件冲着他来的致命之物，必须立刻除掉，而且除掉的法子，无论如何也不能反过来落到他这个原主身上。
+「有一天，一个一身远行装束的年轻人，在特罗姆先生园中那口出了名的井旁停下来讨一杯水喝；恰在那时，简大妈的鸽子们正啄食着谷粒——撒谷子喂它们的，正是这园子的主人。此君的雅好并不限于栽花种果，还泽及不会说话的牲灵，对它们他向来慈和。那年轻人戴着一枚戒指，心里发慌，一边同那位和气的老绅士说话——老绅士正替他把吊桶放下去——一边把戒指捻来捻去。捻弄之间，脚底下的地面塌陷了；头顶的天光一灭，戒指便从他扬起的手中飞脱，落在绿莹莹的草地上——就在片刻之前，他还用那双毫无疑心的脚踏过那片草地——成了他那转眼被抹去的存在仅存的凭证。它烧着——那颗红宝石在草丛里烧得像一滴血，就在那个恶魔回过神来的当口；而在一个从不许任何东西就这些事开口指证他的人眼里，这是一件会告发罪案的凭据；他直勾勾盯住它，仿佛盯住一件冲着他来的致命之物，必须立刻除掉，而且除掉的法子，无论如何也不能反过来落到他这个原主身上。
 
-近旁昂首踱步的鸽子，向他那异样敏锐的心思提供了唯一一种能叫他全然无所畏惧的解决办法。他本可以再掀开井盖，把戒指扔下去还给它的主人，可那就意味着一场他畏缩不敢领教的事后经历——他的乐处，正在于默想那些当着他双眼消失的受害者，全是一挥手便从大地上拂去的累赘；再见着他们，再听到他们，都会毁了这份意趣。他宁取那条更精微的路子，利用起简大妈的脾性来。于是他捉住一只鸽子（他向来有本事把鸟儿哄进手里），用一根从大路上拔来的草，把戒指系上鸟颈，撒手放它飞去——就这样摆脱了那件小玩意儿；而这东西在简大妈眼里，自然成了一份上天直接赏下的礼物，由那鸟儿穿过长天、落到她门槛上之前一路携来。
+「近旁昂首踱步的鸽子，向他那异样敏锐的心思提供了唯一一种能叫他全然无所畏惧的解决办法。他本可以再掀开井盖，把戒指扔下去还给它的主人，可那就意味着一场他畏缩不敢领教的事后经历——他的乐处，正在于默想那些当着他双眼消失的受害者，全是一挥手便从大地上拂去的累赘；再见着他们，再听到他们，都会毁了这份意趣。他宁取那条更精微的路子，利用起简大妈的脾性来。于是他捉住一只鸽子（他向来有本事把鸟儿哄进手里），用一根从大路上拔来的草，把戒指系上鸟颈，撒手放它飞去——就这样摆脱了那件小玩意儿；而这东西在简大妈眼里，自然成了一份上天直接赏下的礼物，由那鸟儿穿过长天、落到她门槛上之前一路携来。」
 
 ===Original===
 “Wonderful!” I exclaimed, almost overwhelmed with humiliation, but preserving a brave front. “What invention and what audacity!—the invention and the audacity of a man totally irresponsible for his deeds, was it not?” I asked. “There is no doubt, is there, about his being an absolute maniac?”

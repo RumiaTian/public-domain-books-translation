@@ -143,7 +143,7 @@ Those who were not on flight duty crowded into the tiny central cabin, where the
 ===Chinese===
 情报不断从控制舱传下来——如今那里舷窗已向常规空间敞开，引擎交由星船（spacer）飞行员操控。他们的目标是第三颗行星，一颗显示有大气迹象、有水土正在静候的行星。
 
-不当飞更的人全挤进狭小的中央舱，在那台观测屏前你推我搡。那颗异星土球的影像从一粒微芒胀到橙子大小。他们看得忘了时间——心头无一人想过这景象真会出现在屏幕上。拉夫知道，控制舱里正把每一秒都记录在案，他们已开始切入减速轨道，运气够好的话，这条轨道会把他们送到新世界的表面。
+不当值飞行的人全挤进狭小的中央舱，在那台观测屏前你推我搡。那颗异星土球的影像从一粒微芒胀到橙子大小。他们看得忘了时间——心头无一人想过这景象真会出现在屏幕上。拉夫知道，控制舱里正把每一秒都记录在案，他们已开始切入减速轨道，运气够好的话，这条轨道会把他们送到新世界的表面。
 
 「城市——那些准是城市！」情报在船员间传开，舱中诸人对着屏幕惊叹不已地端详。他们的宇宙生物学家拉布莱特（Lablet）手指僵扣在显像屏的下缘，专注得没有任何东西能打断他的凝望；其余人则狂想纷纭。他们看到的真是城市吗？
 
@@ -184,7 +184,7 @@ After a while, when the wonder of this landing had somewhat worn away, Hobart su
 
 头顶那片辽阔的天并非纯蓝，他注意到。其中掺着一丝极淡的绿，银色的云朵横空缓渡。可是，除了草，他们简直置身于一个死寂空茫的世界。城市在哪儿？还是说，那不过是想象生出来的幻影？
 
-过了一阵，着陆的惊奇稍稍磨淡，霍巴特便把他们召回建营地的凡俗事务里。拉夫也投入自己那一摊。密封储藏室打开了，物资由吊索从船上缒下。那套为 此目的精简过的紧凑组件，已为翌日一切就绪。
+过了一阵，着陆的惊奇稍稍磨淡，霍巴特便把他们召回建营地的凡俗事务里。拉夫也投入自己那一摊。密封储藏室打开了，物资由吊索从船上缒下。那套为此目的精简过的紧凑组件，已为翌日一切就绪。
 
 ===Original===
 They spent the night within the ship, much against their will. After the taste of freedom they had been given, the cramped interior weighed upon them, closing like a prison. Raf lay on his pad unable to sleep. It seemed to him that he could hear, even through the heavy plates, the sigh of that refreshing wind, the call of the open world lying ready for them. Step by step in his mind, he went through the process for which he would be responsible the next day. The uncrating of the small flyer, the assembling of frame and motor. And sometime in the midst of that survey he did fall asleep, so deeply that Wonstead had to shake him awake in the morning.
@@ -251,7 +251,7 @@ But the thought of the cruise south, of venturing toward that sprawling splotch 
 ===Chinese===
 拉夫压下一个耸肩。新环境下机器会有什么表现，谁说得准呢？飞梭在母星世界经受过了能有的每一项测试。她在这里是否照样完美，是另一回事。
 
-「他们保证过没问题，长官。」他答道。「明天引擎装好后，我先带她试飞一圈。」
+「他们认为没问题，长官。」他答道。「明天引擎装好后，我先带她试飞一圈。」
 
 霍巴特队长点头放行，拉夫乐得又踩着梯子哐当哐当下到傍晚的清凉里去。高处有远处的鸟儿排成双列纵队飞着——至少他以为是鸟。但他没唤人注意，只目送它们消失在天边，独自流连，无意加入那群在离船不远处的篝火旁的船员。火光熟悉而欢快，不知怎的，像是从故土世界搬来新家的一角。
 

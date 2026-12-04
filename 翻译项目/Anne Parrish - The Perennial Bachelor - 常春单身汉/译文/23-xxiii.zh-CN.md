@@ -22,13 +22,13 @@ The Campions were so poor that they were all trying to earn a little extra money
 She was trying to earn something, too, by giving music lessons. She wasn’t very accurate, but her four pupils were all beginners, and she could play over their pieces, “Joy and Frolic Galop,” “The Little Penitent,” “The Brooklet,” or “Dolly’s Funeral,” with a great deal of ripple and expression. She had Sissie and Mary Holly, Stewy Grant’s little boy, and Miss Taylor, the postmaster’s daughter; and most of the lesson times were taken up in cozy chats, telling her troubles, offering freshly baked cookies and having one or two herself, or taking her pupils into the garden to see Maggie’s Oriental poppies.
 
 ===Chinese===
-她也在教音乐挣钱。她弹得算不上顶准，好在四个学生全是初学，那些曲子她都能弹给他们听：《欢乐嬉戏加洛普》（"Joy and Frolic Galop"）、《小小的忏悔者》（"The Little Penitent"）、《小溪》（"The Brooklet"），还有《多莉的葬礼》（"Dolly's Funeral"）——弹得珠圆玉润，感情充沛。学生是西西（Sissie）、玛丽·霍利（Mary Holly）、斯图伊·格兰特（Stewy Grant）家的小男孩，还有邮政局长的女儿泰勒小姐（Miss Taylor）；而上课的大半光阴，都消磨在暖融融的闲谈里：讲讲她的烦恼，端出刚出炉的小甜饼请人尝，自己也吃上一两块，要不就领着学生进花园，去看玛吉的东方罂粟。
+她也在教音乐挣钱。她弹得算不上顶准，好在四个学生全是初学，那些曲子她都能弹给他们听：《欢乐嬉戏加洛普》（Joy and Frolic Galop）、《小小的忏悔者》（The Little Penitent）、《小溪》（The Brooklet），还有《多莉的葬礼》（Dolly's Funeral）——弹得珠圆玉润，感情充沛。学生是西西（Sissie）、玛丽·霍利（Mary Holly）、斯图伊·格兰特（Stewy Grant）家的小男孩，还有邮政局长的女儿泰勒小姐（Miss Taylor）；而上课的大半光阴，都消磨在暖融融的闲谈里：讲讲她的烦恼，端出刚出炉的小甜饼请人尝，自己也吃上一两块，要不就领着学生进花园，去看玛吉的东方罂粟。
 
 ===Original===
 “Music seems to mean so much to me!” Lily often said, and she was a trifle complacent at not being able to listen without tears to “Ten thousand times ten thousand,” that had been sung at Mamma’s funeral. “It’s funny, music always makes me feel like praying.” But everything made Lily feel like praying. Her bedtime prayers were so long and elaborate that, over and over again, she fell asleep in the midst of them, waking up later cold and stiff and drenched with moonlight. She had become very High Church, and while she hadn’t quite the courage to call Mr. Nelson “Father Nelson,” especially as he had a large family, her genuflections, and crossings, and flopping down on her knees in the middle of the Nicene Creed, provided much material for conversation at the Sunday dinner tables of the rest of the congregation. “Regular Roman Catholic!” was the general opinion. It was a dreadful nuisance having to have an egg or sardines for her on Fridays, and Maggie was always forgetting. Once they had had chicken salad for Friday supper, and Lily hadn’t been able to keep from crying.
 
 ===Chinese===
-「音乐对我来说，意味有多深哪！」莉莉常说；连《万万千千》（"Ten thousand times ten thousand"）——妈妈葬礼上唱过的那首——她都不能无泪听完，还为此隐隐自得。「真奇怪，音乐总叫我觉得想做祷告。」其实什么事都叫莉莉觉得想做祷告。她的睡前祷告又长又讲究，多少回念着念着就睡着了，待到醒来，浑身冰冷僵硬，浸透了一身月光。她变得十分尊崇高教会派（High Church），虽然还没勇气管尼尔森先生（Mr. Nelson）叫「尼尔森神父」——何况他家儿女一大帮——可她那套屈膝礼、画十字、诵《尼西亚信经》诵到一半扑通跪倒的做派，为会众里其余人家的礼拜日餐桌提供了不少谈资。「十足的罗马天主教徒！」是众口一词的评断。每逢星期五得单给她备一个鸡蛋或几条沙丁鱼，烦煞人，玛吉又老是忘。有一回星期五晚饭上了鸡肉沙拉，莉莉忍了又忍，到底还是哭了。
+「音乐对我来说，意味有多深哪！」莉莉常说；连《万万千千》（Ten thousand times ten thousand）——妈妈葬礼上唱过的那首——她都不能无泪听完，还为此隐隐自得。「真奇怪，音乐总叫我觉得想做祷告。」其实什么事都叫莉莉觉得想做祷告。她的睡前祷告又长又讲究，多少回念着念着就睡着了，待到醒来，浑身冰冷僵硬，浸透了一身月光。她变得十分尊崇高教会派（High Church），虽然还没勇气管尼尔森先生（Mr. Nelson）叫「尼尔森神父」——何况他家儿女一大帮——可她那套屈膝礼、画十字、诵《尼西亚信经》诵到一半扑通跪倒的做派，为会众里其余人家的礼拜日餐桌提供了不少谈资。「十足的罗马天主教徒！」是众口一词的评断。每逢星期五得单给她备一个鸡蛋或几条沙丁鱼，烦煞人，玛吉又老是忘。有一回星期五晚饭上了鸡肉沙拉，莉莉忍了又忍，到底还是哭了。
 
 ===Original===
 She thought of Lord Jesus so much, Gentle Jesus, who had loved her﻿—and all mankind, of course﻿—so much that he had died for her; and thinking of him her blue eyes swam with tears, her whole body seemed to melt into tears, tender and warm as spring rain.
@@ -187,7 +187,7 @@ In the train the windows were all steamy. Her cheeks were glowing, her eyes felt
 
 「*嗬！*我岔气了！我从没——见过——*嗬！*——这么亮的星星！」
 
-车厢里，车窗上蒙满水汽。她双颊烧得绯红，眼睛自觉又大又亮。人们都在看她。维克托低声吹起口哨，吹的是《永远念你》（"Ever of Thee"）；她裙下的双脚便悄悄踏起一小段华尔兹。她能看见自己走进舞厅，略停一停，浑然不觉自己引起了怎样的轰动。乐队正奏着《永远念你》，乐声将她轻轻托起，她踏着乐声的波浪漫舞，轻盈如海浪上镀着阳光的泡沫。
+车厢里，车窗上蒙满水汽。她双颊烧得绯红，眼睛自觉又大又亮。人们都在看她。维克托低声吹起口哨，吹的是《永远念你》（Ever of Thee）；她裙下的双脚便悄悄踏起一小段华尔兹。她能看见自己走进舞厅，略停一停，浑然不觉自己引起了怎样的轰动。乐队正奏着《永远念你》，乐声将她轻轻托起，她踏着乐声的波浪漫舞，轻盈如海浪上镀着阳光的泡沫。
 
 ===Original===
 “*Gad, what a narrow escape! I almost didn’t come tonight﻿—and I might never have met you!*”
@@ -252,8 +252,6 @@ And then in her natural voice, a voice quivering with joy, singing with the know
 
 「亲爱的！你倒瞧瞧这些花把我新裙子洇成什么样了，真是的！我简直心碎透了！」
 
----
-
 ===Original===
 Maggie slept lightly, dozing, waking, until she was sure “the children” were safely home. And after she heard their doors shut, she began to wonder if they had remembered to put out the hall lamp. Oh, it was much too cold to get up! But still, she wouldn’t be able to go to sleep until she was sure.
 In the hall she thought she heard the sound of sobbing from May’s room, but, when she called softly through the crack of the door, “May! Are you all right?” there was silence. She must have heard the wind that had risen and was crying around the house.
@@ -310,6 +308,6 @@ And there it was, as full as could be, every waltz and barn dance and *pas de qu
 
 「哦，烤牡蛎和沙拉——*你*知道的。」
 
-「梅·坎皮恩！A. J.是谁？*每一支*华尔兹都跟A. J.！《爱之吻》（'Love's Kiss'），A. J.；《我爱你》（'Je T'Aime'），A. J.；《我亲爱的》（'Mia Cara'），A. J.；《爱的告白》（'Love's Confession'），A. J.——哎呀，*梅*！你可真叫人倾倒——这A. J.到底是谁？我认识他吗？」
+「梅·坎皮恩！A. J.是谁？*每一支*华尔兹都跟A. J.！《爱之吻》（Love's Kiss），A. J.；《我爱你》（Je T'Aime），A. J.；《我亲爱的》（Mia Cara），A. J.；《爱的告白》（Love's Confession），A. J.——哎呀，*梅*！你可真叫人倾倒——这A. J.到底是谁？我认识他吗？」
 
 「不认识。他不住在威尔明顿，是从很远很远的地方来的。」

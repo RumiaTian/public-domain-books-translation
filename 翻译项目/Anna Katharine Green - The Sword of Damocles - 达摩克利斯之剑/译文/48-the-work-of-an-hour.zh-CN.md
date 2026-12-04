@@ -16,7 +16,7 @@
 Mr. Sylvester upon leaving the bank, had taken his usual route up town. But after an aimless walk of a few blocks, he suddenly paused, and with a quiet look about him, drew from his pocket the small slip of paper which Bertram had laid on his table the night before, and hurriedly consulted its contents. Instantly an irrepressible exclamation escaped him, and he turned his face to the heavens with the look of one who recognizes the just providence of God. The name which he had just read, was that of the old lover of Jacqueline Japha, Roger Holt, and the address given, was 63 Baxter Street.
 
 ===Chinese===
-西尔维斯特先生离开银行后，便照往常的路线往上城走去。可漫无目的地走过几个街区之后，他忽地站住了，不动声色地朝四下里一望，从口袋里掏出那张伯特兰前一夜摆在他桌上的小纸条，匆匆又看了一遍上面的字。一声抑制不住的惊叹立刻从他唇间逸出，他抬起脸仰望长天，那神情正如一个认出了上帝公正安排的人。他方才读到的那个名字，正是雅克琳·雅法（Jacqueline Japha）昔日的情人罗杰·霍尔特（Roger Holt），所写的住址，是巴克斯特街（Baxter Street）六十三号。
+西尔维斯特先生离开银行后，便照往常的路线往上城走去。可漫无目的地走过几个街区之后，他忽地站住了，不动声色地朝四下里一望，从口袋里掏出那张伯特兰前一夜摆在他桌上的小纸条，匆匆又看了一遍上面的字。一声抑制不住的惊叹立刻从他唇间逸出，他抬起脸仰望长天，那神情正如一个认出了上帝公正安排的人。他方才读到的那个名字，正是雅克琳·杰法（Jacqueline Japha）昔日的情人罗杰·霍尔特（Roger Holt），所写的住址，是巴克斯特街（Baxter Street）63 号。
 
 ===Original===
 Twilight comes with different aspects to the broad avenues of the rich, and the narrow alleys of the poor. In the reeking slums of Baxter Street, poetry would have had to search long for the purple glamour that makes day's dying hour fair in open fields and perfumed chambers. Even the last dazzling gleam of the sun could awaken no sparkle from the bleared windows of the hideous tenement houses that reared their blank and disfigured walls toward the west. The chill of the night blast and the quick dread that follows in the steps of coming darkness, were all that could enter these regions, unless it was the stealthy shades of vice and disease.
@@ -28,7 +28,7 @@ Twilight comes with different aspects to the broad avenues of the rich, and the 
 Mr. Sylvester standing before the darkest and most threatening of the many dark and threatening houses that cumbered the street, was a sight to draw more than one head from the neighboring windows. Had it been earlier, he would have found himself surrounded by a dozen ragged and importunate children; had it been later, he would have run the risk of being garroted by some skulking assassin; as it was, he stood there unmolested, eying the structure that held within its gloomy recesses the once handsome and captivating lover of Jacqueline Japha. He was not the only man who would have hesitated before entering there. Low and insignificant as the building appeared—and its two stories certainly looked dwarfish enough in comparison with the two lofty tenement houses that pressed it upon either side—there was something in its quiet, almost uninhabited aspect that awakened a vague apprehension of lurking danger. A face at a window would have been a relief; even the sight of a customer in the noisome groggery that occupied the ground floor. From the dwellings about, came the hum of voices and now and then the sound of a shrill laugh or a smothered cry, but from this house came nothing, unless it was the slow ooze of a stream of half-melted snow that found its way from under the broken-down doorway to the gutter beyond.
 
 ===Chinese===
-西尔维斯特先生伫立在街上众多阴沉险恶的宅子中最阴沉、最险恶的一座跟前，这一副模样引得邻近窗口探出了不止一个脑袋。若来得早些，他早被十来个衣衫褴褛、缠人不休的孩童围住了；若来得晚些，他便要冒着被哪个潜伏的凶手从背后扼住喉咙的风险；眼下这个时辰，他安然无事地立在那里，端详着这座把雅克琳·雅法昔日那位俊美迷人的情人困在幽暗深处的屋宇。他并不是唯一一个在这样的门前会踟蹰的人。这房子瞧着又低矮又不起眼——它那两层楼在两旁两座高耸的公寓夹峙之下，确实显得矮小可怜——可它那副安静、几乎像无人居住的模样里，却有种说不清的东西，叫人隐隐觉出一种暗藏凶险的不安。要是有张脸从窗口露一露，倒还能叫人松一口气；哪怕是底层那家臭气熏天的酒铺里有位主顾也好。四下的住户里，传来一片嘈杂的人声，时而还有一声尖锐的笑、或一声压抑的喊叫；可这座房子里却什么声响也没有，若说有什么，那不过是半融的雪水从塌坏的门槛底下缓缓淌出，一直淌到外头的街沟里去的那一道细流。
+西尔维斯特先生伫立在街上众多阴沉险恶的宅子中最阴沉、最险恶的一座跟前，这一副模样引得邻近窗口探出了不止一个脑袋。若来得早些，他早被十来个衣衫褴褛、缠人不休的孩童围住了；若来得晚些，他便要冒着被哪个潜伏的凶手从背后扼住喉咙的风险；眼下这个时辰，他安然无事地立在那里，端详着这座把雅克琳·杰法昔日那位俊美迷人的情人困在幽暗深处的屋宇。他并不是唯一一个在这样的门前会踟蹰的人。这房子瞧着又低矮又不起眼——它那两层楼在两旁两座高耸的公寓夹峙之下，确实显得矮小可怜——可它那副安静、几乎像无人居住的模样里，却有种说不清的东西，叫人隐隐觉出一种暗藏凶险的不安。要是有张脸从窗口露一露，倒还能叫人松一口气；哪怕是底层那家臭气熏天的酒铺里有位主顾也好。四下的住户里，传来一片嘈杂的人声，时而还有一声尖锐的笑、或一声压抑的喊叫；可这座房子里却什么声响也没有，若说有什么，那不过是半融的雪水从塌坏的门槛底下缓缓淌出，一直淌到外头的街沟里去的那一道细流。
 
 ===Original===
 Stepping bravely forward, Mr. Sylvester entered the open door. A flight of bare and rickety steps met his eye. Ascending them, he found himself in a hall which must have been poorly lighted at any time, but which at this late hour was almost dark. It was not very encouraging, but pressing on, he stopped at a door and was about to knock, when his eyes becoming accustomed to the darkness, he detected standing at the foot of the stairs leading to the story above, the tall and silent figure of a woman. It was no common apparition. Like a sentinel at his post, or a spy on the outskirts of the enemy's camp, she stood drawn up against the wall, her whole wasted form quivering with eagerness or some other secret passion; darkness on her brow and uncertainty on her lip. She was listening, or waiting, or both, and that with an entire absorption that prevented her from heeding the approach of a stranger's step. Struck by so sinister a presence in a place so dark and desolate, Mr. Sylvester unconsciously drew back. As he did so, the woman thrilled and looked up, but not at him. A lame child's hesitating and uneven step was heard crossing the floor above, and it was towards it she turned, and for it she composed her whole form into a strange but evil calmness.
@@ -290,7 +290,7 @@ The force with which this was uttered, seemed to confound the man. For a moment 
 ===Chinese===
 罗杰·霍尔特咒骂一声，猛地往后一跳，失声喊道：「你是什么人，凭什么上这儿来，拿一桩老天在上、早埋了十二年的旧事来数落我？」
 
-「凭的是一个虽是外人、却深知你为人、也深知你所行之事的人的资格。杰法上校本人已经死了，可替他雪耻的人还活着！罗杰·霍尔特，*雅克琳·雅法在哪里*？」
+「凭的是一个虽是外人、却深知你为人、也深知你所行之事的人的资格。杰法上校本人已经死了，可替他雪耻的人还活着！罗杰·霍尔特，*雅克琳·杰法在哪里*？」
 
 这一句问出来的那股气概，似乎把那人镇住了。他默然立了一刻，眼睛盯着他的来客，随即脸上的神情起了微妙的变化；他缓缓地笑了起来，那笑里含着一种阴毒的意味，把头那么潇洒地一甩，轻飘飘地说道：
 
@@ -306,11 +306,11 @@ The force with which this was uttered, seemed to confound the man. For a moment 
 The excited stare with which the man received this announcement, slowly subsided into his former subtle look.
 
 ===Chinese===
-「那便能知道一切，当这女子是雅克琳·雅法，」西尔维斯特先生嚷道，一面逼上前去——那神情早叫大多数人胆寒，可眼前这个人的眼里，却只是烧得更急切了。「你或许巴不得甩脱她，她却不是那种肯把你忘了的人。她若还活着，你便知道她在哪里；那么说罢，让这一桩善举的价值，尽可能地抵偿你那一长串的罪过罢。」
+「那便能知道一切，当这女子是雅克琳·杰法，」西尔维斯特先生嚷道，一面逼上前去——那神情早叫大多数人胆寒，可眼前这个人的眼里，却只是烧得更急切了。「你或许巴不得甩脱她，她却不是那种肯把你忘了的人。她若还活着，你便知道她在哪里；那么说罢，让这一桩善举的价值，尽可能地抵偿你那一长串的罪过罢。」
 
 「这么说，你当真想见这女子；我是说，肯出钱来见？」
 
-「为打听雅克琳·雅法的下落或生死而悬赏的那一笔赏金，至今依然作数。」这便是西尔维斯特先生的回答。
+「为打听雅克琳·杰法的下落或生死而悬赏的那一笔赏金，至今依然作数。」这便是西尔维斯特先生的回答。
 
 那人听见这话，那一阵兴奋的瞪视，缓缓地又化作了先前那副阴鸷的神气。
 
@@ -336,7 +336,7 @@ And Mr. Sylvester with a sad smile, repeated in a slow and meaning tone, "It is 
 
 「他的叔父！」他失声道，「那岂不就是——老天爷在上！」他嚷着，直往后退，脸上的神情里夹着几分骇然，「你便是那个人，你来自首了！」紧接着又道，「你再说一遍；让我听听你的声音。」
 
-西尔维斯特先生带着一丝凄然的笑，以一种缓慢而意味深长的声调，又念了一遍：「这不过是再添一桩小小的*fuss*（折腾）罢了！」见对方缩了一下，又端然补了一句：「霍尔特先生，晚安。」便大步流星地穿过屋子，朝门口走去。
+西尔维斯特先生带着一丝凄然的笑，以一种缓慢而意味深长的声调，又念了一遍：「这不过是再添一桩小小的*折腾*（fuss）罢了！」见对方缩了一下，又端然补了一句：「霍尔特先生，晚安。」便大步流星地穿过屋子，朝门口走去。
 
 ===Original===
 What was it that stopped him halfway, and made him look back with such a startled glance at the man he had left behind him? A smell of smoke in the air, the faint yet unmistakable odor of burning wood, as though the house were on fire, or—
@@ -352,7 +352,7 @@ Ha! the man himself has discerned it, is on his feet, is at the window, has seen
 The sight which met his eyes, did not for the moment seem sufficient to account for the degree of emotion expressed by the other. To be sure, the lofty tenement-house which towered above them from the other side of the narrow yard upon which the window looked, was oozing with smoke, but there were no flames visible, and as yet no special manifestations of alarm on the part of its occupants. But in an instant, even while they stood there, arose the sudden and awful cry of "Fire!" and at the same moment they beheld the roof and casements before them, swarm with pallid faces, as men, women and children rushed to the first outlet that offered escape, only to shrink back in renewed terror from the deadly gulf that yawned beneath them.
 
 ===Chinese===
-他眼前所见的景象，一时之间似乎不足以解释对方那般剧烈的神情。诚然，从窗口望出去那片窄院子的对面、高耸在他们头顶之上的那座公寓楼，正往外国着烟，可还看不见火苗，住户们也尚无什么特别的惊扰。可就在一霎之间，便在他们立在那儿的时候，猛地响起了那突如其来、骇人的喊声：「着火啦！」同一刻，他们看见面前那座楼的屋顶和窗户，密密麻麻挤满了苍白的脸——男男女女、老老小小涌向第一个能逃命的出口，却只在重起的恐惧之下，又从他们脚下大张着的、深不见底的险渊前缩了回去。
+他眼前所见的景象，一时之间似乎不足以解释对方那般剧烈的神情。诚然，从窗口望出去那片窄院子的对面、高耸在他们头顶之上的那座公寓楼，正往外冒着烟，可还看不见火苗，住户们也尚无什么特别的惊扰。可就在一霎之间，便在他们立在那儿的时候，猛地响起了那突如其来、骇人的喊声：「着火啦！」同一刻，他们看见面前那座楼的屋顶和窗户，密密麻麻挤满了苍白的脸——男男女女、老老小小涌向第一个能逃命的出口，却只在重起的恐惧之下，又从他们脚下大张着的、深不见底的险渊前缩了回去。
 
 ===Original===
 It was horrible, all the more that the fire seem to be somewhere in the basement story, possibly at the foot of the stairs, for none of the poor shrieking wretches before them seemed to make any effort to escape downwards, but rather surged up towards the top of the building, waving their arms as they fled, and filling the dusk with cries that drowned the sound of the coming engines.
@@ -436,11 +436,11 @@ The man with a terrible recoil, looked in the direction of his child, saw the li
 
 「雅克琳！」他喊道，双手抬起来捂住脸，仿佛他的双眼撞见了一个复仇的恶鬼。
 
-「那便是雅克琳·雅法吗？」西尔维斯特先生问，一把拽下对方的双手，毫不容情地指着面前窗口那个不祥的身影。
+「那便是雅克琳·杰法吗？」西尔维斯特先生问，一把拽下对方的双手，毫不容情地指着面前窗口那个不祥的身影。
 
 「是她，要不便是她的鬼魂。」对方颤声嚷道，在一阵让他几乎不能自持的恐惧之下直哆嗦。
 
-「那么你的孩子没救了。」西尔维斯特先生喃喃道，脑海里鲜明地记起他当年无意中听见的那几句话。「她绝不会救她情敌的孩子，绝不会。」
+「那么你的孩子没救了。」西尔维斯特先生喃喃道，脑海里鲜明地记起他方才无意中听见的那几句话。「她绝不会救她情敌的孩子，绝不会。」
 
 ===Original===
 The man looked at him with dazed eyes. "She shall save him," he cried, and stretching far out of the window by which he stood, he pointed to the bridge and called out, "Drop him, Jacqueline, don't let him burn. He can still reach the next house if he runs. Save my darling, save him."

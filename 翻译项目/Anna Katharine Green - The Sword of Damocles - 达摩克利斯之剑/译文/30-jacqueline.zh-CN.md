@@ -19,13 +19,13 @@
 "There are some men that have the appearance of being devoid of family affection, who in reality cherish it in the deepest and most passionate degree. Such a man was Colonel Japha. You have doubtless heard from your cradle what the neighbors thought of this stately, old fashioned gentleman. He was too handsome in his youth, too proudly reticent in his manhood, too self-contained and unrelenting in his age, not to be the talk of any town that numbered him among its inhabitants. But only from myself, a relative of the family and his housekeeper for years, can you learn with what undeviating faith and love he clung to the few upon whom he allowed his heart to fasten in affection. When he married Miss Carey, the world said, ‘He has chosen a beauty, because fine manners and a pretty face look well behind the Japha coffee-urn!’ But we, that is, this same young wife and myself, knew that in marrying her he had taken unto himself his other half, the one sweet woman for whom his proud heart could beat and before whom his stately head could bow. When she died, the world exclaimed, ‘He will soon fill her place!’ But I who watched the last look that passed between them in the valley of the shadow of that death, knew that the years would come and the years would go without seeing Colonel Japha marry again.
 
 ===Chinese===
-「世上有那样一些男子，看去仿佛毫无骨肉之情，实则心里头把它藏得最深、爱得最烈。杰法上校（Colonel Japha）正是这样一个男子。这位庄重、守旧的老绅士，街坊邻里怎样看他，你一定自襁褓里便听人说过。他少时太英俊，壮年时太倨傲寡言，老来又太自持、太不肯通融，凡是收他做居民的小镇，没有不把他当作谈资的。可他究竟怀着怎样坚定不移的忠心与深情，依恋着那几个他容许自己的心去爱的人——这只有从我嘴里你才听得到；我是这家人的亲戚，又在他家做了多年的管家。他娶凯里小姐（Miss Carey）的那天，外头的人都说：『他挑了个美人，无非是因为仪态体面、脸蛋俏丽，衬得起雅法家那只咖啡壶罢！』可我们——也就是这位年轻夫人同我——心里明白：娶她，便是为自己娶来了另一半，那独一无二、叫他这颗骄傲的心肯为之跳动、叫他这颗高昂的头肯为之低下的女子。她死的时候，世人又叫起来：『他很快就会续弦的！』可我亲眼见过在那死亡的幽谷里，他们两人之间交换的最后那一眼；我知道，岁月来来去去，都再见不到杰法上校另娶了。
+「世上有那样一些男子，看去仿佛毫无骨肉之情，实则心里头把它藏得最深、爱得最烈。杰法上校（Colonel Japha）正是这样一个男子。这位庄重、守旧的老绅士，街坊邻里怎样看他，你一定自襁褓里便听人说过。他少时太英俊，壮年时太倨傲寡言，老来又太自持、太不肯通融，凡是收他做居民的小镇，没有不把他当作谈资的。可他究竟怀着怎样坚定不移的忠心与深情，依恋着那几个他容许自己的心去爱的人——这只有从我嘴里你才听得到；我是这家人的亲戚，又在他家做了多年的管家。他娶凯里小姐（Miss Carey）的那天，外头的人都说：『他挑了个美人，无非是因为仪态体面、脸蛋俏丽，衬得起杰法家那只咖啡壶罢！』可我们——也就是这位年轻夫人同我——心里明白：娶她，便是为自己娶来了另一半，那独一无二、叫他这颗骄傲的心肯为之跳动、叫他这颗高昂的头肯为之低下的女子。她死的时候，世人又叫起来：『他很快就会续弦的！』可我亲眼见过在那死亡的幽谷里，他们两人之间交换的最后那一眼；我知道，岁月来来去去，都再见不到杰法上校另娶了。
 
 ===Original===
 “The little babe whom she left to his care, took all the love which he had left. From the moment it began to speak, he centered in its tiny life all the hope and all the pride of his solitary heart. And the Japha pride was nearly as great as the Japha heart. She was a pretty child; not a beauty like her mother or like you, my dear, who however so nearly resemble her. But for all that, pretty enough to satisfy the eyes of her secretly doting father, and her openly doting nurse and cousin. I say secretly doting father. I do not mean by that that he regarded her with an affection which he never displayed, but that it was his way to lavish his caresses at home and in the privacy of her little nursery. He never made a parade of anything but his pride. If he loved her, it was enough for her to know it. In the street and the houses of their friends, he was the strict, somewhat severe father, to whom her childish eyes lifted at first with awe, but afterwards with a quiet defiance, that when I first saw it, made my heart stand still with unreasoning alarm.
 
 ===Chinese===
-「她撒手人寰，留给他的那个小婴儿，便把他所剩的爱一股脑儿全夺了去。从这孩子牙牙学语那天起，他便把那颗孤独之心里的全部希望、全部骄傲，都聚拢到她这条小小的命上来。而雅法家的骄傲，差不多和雅法家的心一样大。她是个俊俏的孩子；不像她母亲那样是个美人，也不像你，亲爱的——虽说你和她长得那么相像。可话虽如此，她已够俏丽，足以叫她那暗自溺爱的父亲、与她那毫不掩饰地疼她的保姆兼表姐看在眼里心满意足了。我说她父亲是暗自溺爱，并不是说他把这份情意藏在心底从不流露，而是说他的做派是：只在自家里头、只在她那间小小的育儿室里，才肯把满腔疼爱尽情倾吐。他从来不向人夸耀什么，除了他的骄傲。他若爱她，她自己知道便够了。到了街上、到了朋友家中，他便是那个严厉、甚至有些苛刻的父亲，孩子最初带着敬畏仰望他，后来却换成了一种静静的抗逆之色——我头一回瞧见的时候，一颗心直吓得定了住，涌起一阵毫无来由的惊慌。
+「她撒手人寰，留给他的那个小婴儿，便把他所剩的爱一股脑儿全夺了去。从这孩子牙牙学语那天起，他便把那颗孤独之心里的全部希望、全部骄傲，都聚拢到她这条小小的命上来。而杰法家的骄傲，差不多和杰法家的心一样大。她是个俊俏的孩子；不像她母亲那样是个美人，也不像你，亲爱的——虽说你和她长得那么相像。可话虽如此，她已够俏丽，足以叫她那暗自溺爱的父亲、与她那毫不掩饰地疼她的保姆兼表姐看在眼里心满意足了。我说她父亲是暗自溺爱，并不是说他把这份情意藏在心底从不流露，而是说他的做派是：只在自家里头、只在她那间小小的育儿室里，才肯把满腔疼爱尽情倾吐。他从来不向人夸耀什么，除了他的骄傲。他若爱她，她自己知道便够了。到了街上、到了朋友家中，他便是那个严厉、甚至有些苛刻的父亲，孩子最初带着敬畏仰望他，后来却换成了一种静静的抗逆之色——我头一回瞧见的时候，一颗心直吓得定了住，涌起一阵毫无来由的惊慌。
 
 ===Original===
 “She was so reserved a child and yet so deeply passionate. From the beginning I felt that I did not understand her. I loved her; I have never loved any mortal as I did her—and do; but I could not follow her impulses or judge of her feelings by her looks.
@@ -41,7 +41,7 @@
 “But with the glamour of her eighteen years upon me, I did not recognize this then, any more than he. I saw her through the magic glasses of my own absorbing love, and tremble as I frequently would in the still scorn of her unfathomable passion, I never dreamed she could do anything that would seriously offend her father’s affection or mortify his pride. The truth is, that Jacqueline did not love us. Say what you will of the claims of kindred, and the right of every father to his childrens’ regard, Jacqueline Japha accepted the devotion that was lavished upon her, but she gave none in return. She could not, perhaps. Her father was too cold in public and too warm in his home-bursts of affection. I was plain and a widow; no mate for her in age, condition or estate. She could neither look up to me nor lean upon me. I had been her nurse in childhood and though a relative, was still a dependent; what was there in all that to love! If her mother had lived—But we will not dwell on possibilities. Jacqueline had no mother and no friend that was dear enough to her, to teach her unwilling soul the great lesson of self-control and sacrifice.
 
 ===Chinese===
-「可她十八岁那年的光彩蒙住了我的眼，那时我同他一样，都看不出这一点。我透过自己那副忘我痴爱的魔镜看着她，纵使时时在她那深不可测的、静静带着轻蔑的炽情面前发抖，也从未梦到她会做出什么当真触怒父亲、伤他骄傲的事来。真相是——雅克琳并不爱我们。任你怎样讲血脉亲情的羁绊，任你怎样讲每一个父亲理应享有子女的敬爱，雅克琳·雅法（Jacqueline Japha）照单全收了别人倾注在她身上的那一片痴情，自己却丝毫不肯还报。也许她是不能罢。她父亲在外头过于冷淡，而在家中情之所至时又过于炽热。我相貌平平，又是个寡妇；论年纪、身份、家底，都配不上做她的伴。她既无从仰望我，也无从倚靠我。我自幼是她的保姆，虽说是亲戚，到底是个仰人鼻息的人；这一切里头，有什么可爱之处呢！倘若她的母亲还在——可我们不去说那些『倘若』了。雅克琳没有母亲，也没有哪个朋友能亲热到把她这颗不肯就范的灵魂，教会那门克制与牺牲的大功课。
+「可她十八岁那年的光彩蒙住了我的眼，那时我同他一样，都看不出这一点。我透过自己那副忘我痴爱的魔镜看着她，纵使时时在她那深不可测的、静静带着轻蔑的炽情面前发抖，也从未梦到她会做出什么当真触怒父亲、伤他骄傲的事来。真相是——雅克琳并不爱我们。任你怎样讲血脉亲情的羁绊，任你怎样讲每一个父亲理应享有子女的敬爱，雅克琳·杰法（Jacqueline Japha）照单全收了别人倾注在她身上的那一片痴情，自己却丝毫不肯还报。也许她是不能罢。她父亲在外头过于冷淡，而在家中情之所至时又过于炽热。我相貌平平，又是个寡妇；论年纪、身份、家底，都配不上做她的伴。她既无从仰望我，也无从倚靠我。我自幼是她的保姆，虽说是亲戚，到底是个仰人鼻息的人；这一切里头，有什么可爱之处呢！倘若她的母亲还在——可我们不去说那些『倘若』了。雅克琳没有母亲，也没有哪个朋友能亲热到把她这颗不肯就范的灵魂，教会那门克制与牺牲的大功课。
 
 ===Original===
 “You will say that is strange. That situated as she was, she ought to have found friends both dear and congenial; but that would be to declare that Jacqueline was like others of her age and class, whereas she was single and alone; a dark-browed girl, who allured the gaze of both men and women, but who cared but little for anyone till—But wait, child. I shall have to speak of matters that will cause your cheeks to blush. Lay your head down on my knee, for I cannot bear the sight of blushes upon a cheek more innocent than hers.”
@@ -129,13 +129,13 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 
 「一丝古怪的浅笑掠过她的唇边。她看了看自己手上——没有一枚戒指在闪光——便卖弄风情地把头一扬。『让那位先生自己替自己说话罢，』她说，『哪个男子挣不来这头衔，我便不把这称呼给他。』
 
-「她的父亲笑了。在他眼里，有情人并不是什么可怕的事，只要那人是当得起的。而雅克琳自然不会挑一个配不上的人——一个雅法家的人、他的女儿！『那好，』他说，『我们就瞧瞧他能不能挣来这头衔罢；霍尔特这名字不算难听，波士顿这地方也不是什么寒酸的来处。』说罢不再多话，他们便匆匆出了屋子。可她脸上的光彩已全然熄灭了！这是什么意思呢？
+「她的父亲笑了。在他眼里，有情人并不是什么可怕的事，只要那人是当得起的。而雅克琳自然不会挑一个配不上的人——一个杰法家的人、他的女儿！『那好，』他说，『我们就瞧瞧他能不能挣来这头衔罢；霍尔特这名字不算难听，波士顿这地方也不是什么寒酸的来处。』说罢不再多话，他们便匆匆出了屋子。可她脸上的光彩已全然熄灭了！这是什么意思呢？
 
 ===Original===
 “At tea time I met the gentleman. He had evidently made his title good. I was not only favorably impressed with him but actually struck. Of all the high-bred, clear-eyed, polished and kindly gentlemen who had sat about the board since I first came into the family in Mrs. Japha’s lifetime, here was surely the finest, the handsomest and the best; and surprised in more ways than one, I was giving full play to my relief and exhilaration, when I caught sight of Jacqueline’s eye, and felt again the cold shudders of secret doubt and apprehension. Smile upon him as she would, coquet with him as she did, the flame and the glory that drew her like an inspiration to her feet when his name was announced, had fled, and left not a shadow behind. Had he failed in his expressions of devotion? Was he hard or cold or severe, under all that pleasant and charming manner? Had the hot soul of our motherless child rushed upon ice, and in the shock of the dreadful chill, fallen inert? No, his looks bespake no coldness; they dwelt upon Jacqueline’s lovely but inscrutable face, with honest fervor and boundless regard. He evidently loved her most passionately, but she—if it had not been for that first moment of unconscious betrayal, I should have decided that she cared for him no more than she did for the few others who had adored her, in the short space of her incomprehensible life.
 
 ===Chinese===
-「喝茶的时候，我见到了那位先生。他显然已经把那头衔挣到手了。我对他的印象不仅是好而已，简直是被打动了。自打雅法夫人（Mrs. Japha）在世时我初入这个家以来，围在这张桌旁坐过的高贵、明眸、温文、和善的先生们也算得不少，可这一位无疑是其中最出色、最英俊、最上等的；我在不止一方面暗暗惊讶，正尽情地任自己宽心、欣慰，却一眼撞见了雅克琳的目光，于是又觉出了那阵暗暗怀疑、暗暗忧虑的冷颤。任她怎样对他微笑，任她怎样同他调笑，那像神启一般把她吸起来、叫她一听他名字便站起身的火焰与光彩，都已逃得无影无踪，连一丝痕迹也没留下。是他表达爱意时失了分寸？是他在那一副和悦迷人的风度之下，内里原是冷酷、严峻？是我们这无母的孩子那颗火热的心魂扑到了冰上，在那可怕的寒意里一撞，便委顿了？不，他的神色并无半分冷漠；他停留在雅克琳那张可爱却莫测的脸上，目光里满是恳切的炽情与无尽的顾惜。他显然是用了整副心魂在爱她，可她——若不是有方才那一瞬间的无心泄露，我定会断定：她对他的在意，并不比她在这短短一段叫人摸不透的生涯里，对那几个也曾倾慕过她的人多上分毫。
+「喝茶的时候，我见到了那位先生。他显然已经把那头衔挣到手了。我对他的印象不仅是好而已，简直是被打动了。自打杰法夫人（Mrs. Japha）在世时我初入这个家以来，围在这张桌旁坐过的高贵、明眸、温文、和善的先生们也算得不少，可这一位无疑是其中最出色、最英俊、最上等的；我在不止一方面暗暗惊讶，正尽情地任自己宽心、欣慰，却一眼撞见了雅克琳的目光，于是又觉出了那阵暗暗怀疑、暗暗忧虑的冷颤。任她怎样对他微笑，任她怎样同他调笑，那像神启一般把她吸起来、叫她一听他名字便站起身的火焰与光彩，都已逃得无影无踪，连一丝痕迹也没留下。是他表达爱意时失了分寸？是他在那一副和悦迷人的风度之下，内里原是冷酷、严峻？是我们这无母的孩子那颗火热的心魂扑到了冰上，在那可怕的寒意里一撞，便委顿了？不，他的神色并无半分冷漠；他停留在雅克琳那张可爱却莫测的脸上，目光里满是恳切的炽情与无尽的顾惜。他显然是用了整副心魂在爱她，可她——若不是有方才那一瞬间的无心泄露，我定会断定：她对他的在意，并不比她在这短短一段叫人摸不透的生涯里，对那几个也曾倾慕过她的人多上分毫。
 
 ===Original===
 “The mystery was not cleared up when she came to me that night with a short, ‘How do you like my lover, Margery?’ I was forty years her senior, but she always called me Margery.
@@ -149,7 +149,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 
 「『我觉得他是我所见过的最出色、最和悦的男子，』我说，『他是你的情人吗，雅克琳？你要嫁给他吗？』
 
-「她正把一只花瓶里的花一朵朵揪出来，听到这话便转过身，给了我一记斯芬克斯式的眼神。『你得去问爸爸，』她说，『雅法家人的命数都捏在他手里，不是吗？』
+「她正把一只花瓶里的花一朵朵揪出来，听到这话便转过身，给了我一记斯芬克斯式的眼神。『你得去问爸爸，』她说，『杰法家人的命数都捏在他手里，不是吗？』
 
 ===Original===
 “‘Does he?’ I involuntarily whispered to myself; following the steady poise of her head and the assured movements of her graceful form, with a glance of doubt, but loving her all the same, O loving her all and ever the same!
@@ -193,7 +193,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 
 『是，是，』我喃喃道，『可是——』
 
-她不等听那『可是』背后的话。捡起她那些花，她匆匆穿过屋子。『当年我父亲那几匹马沿着绍斯莫尔路（Southmore road）旁那道要命的悬崖失控狂奔时，我那年轻的母亲可曾因狂喜而尖叫过？能倚在所爱之人的胸膛上，挨过那几阵令人发狂的片刻——脚下的大地在打旋，头顶的天在打转——然后随着一声狂喜的呼喊，心贴心地坠入某道可怕深渊那可怖的裂口，唇边尚衔着那一声呼喊便被摔进了永恒——这，才叫我爱；而这，也正是我——』
+她不等听那『可是』背后的话。捡起她那些花，她匆匆穿过屋子。『当年我父亲那几匹马沿着绍斯莫尔路（Southmore road）旁那道要命的悬崖失控狂奔时，我那年轻的母亲可曾因狂喜而尖叫过？能倚在所爱之人的胸膛上，挨过那几阵令人发狂的片刻——脚下的大地在打旋，头顶的天在打转——然后随着一声狂喜的呼喊，心贴心地坠入某道可怕深渊那可怖的裂口，唇边尚衔着那一声呼喊便被摔进了永恒——这，才是我所说的爱；而这，也正是我——』
 
 她顿住，把她整张脸的全部光彩转向我，似乎这才猛然察觉，方才那股急切已把那一向用来裹紧她苦苦压抑的天性的帷幕，掀开了多深；她一个急促的动作镇静下来，朝我草草一膝一屈，行了个嘲弄的礼，便出了屋子。
 

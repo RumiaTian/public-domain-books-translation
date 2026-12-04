@@ -111,7 +111,7 @@ The word was told to others,
 ===Chinese===
 「且听听事情的经过，
 奇事如今开始了：
-古德伦，我那失散已久的妹妹，
+古德伦，我那失散已久的姐姐，
 我当真已经见到，
 
 ===Original===

@@ -11,9 +11,7 @@ Samuel had received his orders to admit Mr. Bertram Sylvester to his uncle's roo
 
 ===Chinese===
 > 「永别了，永别了，卡修斯。
->
 > 倘若我们还能再相见，那我们自会含笑；
->
 > 倘若不能，那么，这一场分别便算得当。」
 
 塞缪尔（Samuel）已得了吩咐：无论白昼还是深夜，只要伯特兰·西尔维斯特（Bertram Sylvester）先生前来，便立即领他进叔父的房间。然而直到傍晚过去，乃至夜色也尽了，那张熟悉的面孔才终于出现在门口。他径直走到西尔维斯特先生所住的房间前，焦灼地叩门。门随即开了。
@@ -90,7 +88,7 @@ Mr. Sylvester walked slowly to the window. It was raining drearily without, but 
 
 「斯泰弗森特先生！」
 
-「是的，先生。」伯特兰答道，在叔父那惊讶的目光下垂下了眼。「当时我从宽街（Broad Street）上一所房子里出来，他正路过，瞧见了我——至少我以为他瞧见了我。他这个人是谁也不会认错的，先生；况且据说他有个习惯，夜深各处货栈都关门之后，便爱在城里南头一带的街上闲步。我想他是喜欢那份清静，也好从我们这座大城沉睡时的模样里，寻些可资思量之物。」伯特兰的话音里透着阴郁；他叔父好奇地打量着他。
+「是的，先生。」伯特兰答道，在叔父那惊讶的目光下垂下了眼。「当时我从宽街（Broad Street）上一所房子里出来，他正路过，瞧见了我——至少我以为他瞧见了我。他这个人是谁也不会认错的，先生；况且据说他有个习惯，夜深各处货栈都关门之后，便爱在下城一带的街上闲步。我想他是喜欢那份清静，也好从我们这座大城沉睡时的模样里，寻些可资思量之物。」伯特兰的话音里透着阴郁；他叔父好奇地打量着他。
 
 ===Original===
 "What house was it from which you were coming when he passed you?"
@@ -212,7 +210,7 @@ Upon their return to the house, Mr. Sylvester withdrew with a few intimate frien
 And had she? As she paced through the silent halls and elaborately furnished rooms on her way to her solitary dinner, she asked herself if any place would ever seem like home after this. Not that she was infatuated by its elegance. The lofty walls might dwindle, the gorgeous furniture grow dim, the works of beauty disappear, the whole towering structure contract to the dimensions of a simple cottage or what was worse, a seedy downtown house, if only the something would remain, the something that made return to Grotewell seem like the bending back of a towering stalk to the ground from which it had taken its root. "If?" she cried—and stopped there, her heart swelling she knew not why. Then again, "I thought I had found a father!" Then after a longer pause, a wild uncontrollable; "Bless! bless! bless!" which seemed to reecho in the room long after her lingering step had left it.
 
 ===Chinese===
-那她可有家么？当她穿过那些寂无人声的厅堂、那些陈设精美的房间，往自己那顿凄清的晚饭走去时，她暗自诘问，经此一遭之后，世上可还有哪一处会让她觉得是家。倒不是她迷恋这里的华美。高耸的墙壁尽可低矮下去，华贵的家具尽可黯然失色，赏心悦目之物尽可一一不见，整座巍峨的宅邸大可缩成一座简朴的村舍那般大小，或者更糟些，缩成城南一所寒酸的旧宅——只要那一样东西还在便好；那一样使她回到格罗特韦尔（Grotewell）的归程，宛如把一根高耸的茎秆重新弯回它所自生的泥土中去的东西。「只要？」她喊了一声——便停在那里，心头一阵鼓胀，自己也说不出缘由。接着又是一句：「我本以为，我寻得了一位父亲！」再停了更长一会儿，便是一句遏制不住的、近乎狂乱的话：「祝福吧！祝福吧！祝福吧！」那声音仿佛在她那流连不去的脚步离开房间许久之后，仍在屋里回响不止。
+那她可有家么？当她穿过那些寂无人声的厅堂、那些陈设精美的房间，往自己那顿凄清的晚饭走去时，她暗自诘问，经此一遭之后，世上可还有哪一处会让她觉得是家。倒不是她迷恋这里的华美。高耸的墙壁尽可低矮下去，华贵的家具尽可黯然失色，赏心悦目之物尽可一一不见，整座巍峨的宅邸大可缩成一座简朴的村舍那般大小，或者更糟些，缩成下城一所寒酸的旧宅——只要那一样东西还在便好；那一样使她回到格罗特韦尔（Grotewell）的归程，宛如把一根高耸的茎秆重新弯回它所自生的泥土中去的东西。「只要？」她喊了一声——便停在那里，心头一阵鼓胀，自己也说不出缘由。接着又是一句：「我本以为，我寻得了一位父亲！」再停了更长一会儿，便是一句遏制不住的、近乎狂乱的话：「祝福吧！祝福吧！祝福吧！」那声音仿佛在她那流连不去的脚步离开房间许久之后，仍在屋里回响不止。
 
 ===Original===
 "Will he let me go without a word?"
@@ -230,9 +228,9 @@ Paula recoiled in horror. "Sarah!" said she, and could say no more. The vision o
 
 那是清晨，宝拉动身的时辰已到。她站在自己卧房的门槛上，两手紧握，目光在那空荡荡的厅堂里上下游移。「他竟要一字不语地让我走么？」
 
-「哎呀宝拉小姐，您猜怎么着？」萨拉（Sarah）嚷道，从昏暗一角那鬼影憧憧的深处慢慢向她挪过来。「简说西尔维斯特先生昨儿夜里也整夜没睡。她听见他半夜时分下了楼，像一个飘荡的游魂似的走遍了所有的房间，竟还进了*她的*屋子！」她怕兮兮地低声道；「他在里头做了什么谁也不知道，可他一出来就把门锁上了；今儿早上厨子听见他吩咐塞缪尔，叫人把西尔维斯特夫人房里那几口已经收拾好的箱子搬走。哎呀小姐，您想他莫不是要把那些个好看物件全都赏了您？」
+「哎呀宝拉小姐，您猜怎么着？」莎拉（Sarah）嚷道，从昏暗一角那鬼影憧憧的深处慢慢向她挪过来。「简说西尔维斯特先生昨儿夜里也整夜没睡。她听见他半夜时分下了楼，像一个飘荡的游魂似的走遍了所有的房间，竟还进了*她的*屋子！」她怕兮兮地低声道；「他在里头做了什么谁也不知道，可他一出来就把门锁上了；今儿早上厨子听见他吩咐塞缪尔，叫人把西尔维斯特夫人房里那几口已经收拾好的箱子搬走。哎呀小姐，您想他莫不是要把那些个好看物件全都赏了您？」
 
-宝拉骇然倒退一步。「萨拉！」她说，再也说不出别的话。那一袭高挑的身影，在午夜穿过空寂无人的宅子，俯身在他亡妻那已无魂灵的华服之上，或许正将它们一一收进箱匣——这一幅情景，带着太过强烈的暗示，涌上她心头。
+宝拉骇然倒退一步。「莎拉！」她说，再也说不出别的话。那一袭高挑的身影，在午夜穿过空寂无人的宅子，俯身在他亡妻那已无魂灵的华服之上，或许正将它们一一收进箱匣——这一幅情景，带着太过强烈的暗示，涌上她心头。
 
 「当真，我还当您会高兴呢。」那女佣低声咕哝着，又消失到那昏暗的深处去了。
 
@@ -276,11 +274,11 @@ With a strong effort she controlled herself, looked up and faintly smiled. "I am
 A spasm crossed his features, the hand he had lifted to lay upon her head fell at his side, he surveyed her with eyes whose despairing fondness told her that her love had been more than met by this desolate childless man. But he did not reply as seemed natural, "Be to me then as a child. I can offer you no mother to guide or watch over you, but one parent is better than none. Henceforth you shall be known as my daughter." Instead of that he shook his head mournfully, yearningly but irrevocably, and said, "To be your father would have been a dear position to occupy. I have sometimes hoped that I might be so blessed as to call it mine, but that is all past now. Your father I can never be. But I can bless you," he murmured brokenly, "not as I did that day in your aunt's little cottage, but silently and from afar as God always meant you should be blessed by me. Goodbye, Paula."
 
 ===Chinese===
-西尔维斯特先生望着她，宽阔的胸膛痉挛似地起伏着。「宝拉，」他说，那嗓音里有一种她连他也从未听见过的深沉，「这些泪，是为我流的么？」
+西尔维斯特先生望着她，宽阔的胸膛痉挛似地起伏着。「宝拉，」他说，那嗓音里有一种连她也从未听见过的深沉，「这些泪，是为我流的么？」
 
 她极力按捺住自己，抬起头，勉强一笑。「我是个孤儿，」她轻声道，「您对我厚道而温存，言语所不能尽；我便不由得把您当作父亲一般来爱了。」
 
-一阵痉挛掠过他的面容，那只抬起、本要落在她头顶的手，颓然垂到了身侧；他以一双满怀绝望柔情的眼睛打量着她，那眼神告诉她：她的这一份爱，已远胜过这位孤孑无嗣的男人所能相报。但他并没有照着情理那般答道：「那么，就做我的孩子吧。我无法给你一位母亲来指引你、照看你，可一个父亲总好过没有。从今往后，你便算作我的女儿。」相反，他悲哀地、渴慕地、却又不容更移地摇了摇头，说道：「做你的父亲，本是我乐于居之的一个位置。我有时还曾盼着，自己竟能蒙此福分，称它作我自己的；可如今这一切都已过去了。你的父亲，我是再也不能做了。但我能祝福你，」他断断续续地低声说，「不能像那一日在你姑母的小村舍里那般，而是默默地、远远地——一如上帝向来安排我祝福你的那般。再会了，宝拉。」
+一阵痉挛掠过他的面容，那只抬起、本要落在她头顶的手，颓然垂到了身侧；他以一双满怀绝望柔情的眼睛打量着她，那眼神告诉她：她的这一份爱，已远胜过这位孤孑无嗣的男人所能相报。但他并没有照着情理那般答道：「那么，就做我的孩子吧。我无法给你一位母亲来指引你、照看你，可一个父亲总好过没有。从今往后，你便算作我的女儿。」相反，他悲哀地、渴慕地、却又不容更移地摇了摇头，说道：「做你的父亲，本是我乐于居之的一个位置。我有时还曾盼着，自己竟能蒙此福分，称它作我自己的；可如今这一切都已过去了。你的父亲，我是再也不能做了。但我能祝福你，」他断断续续地低声说，「不能像那一日在你姨母的小村舍里那般，而是默默地、远远地——一如上帝向来安排我祝福你的那般。再会了，宝拉。」
 
 ===Original===
 Then all the deeps in her great nature broke up. She did not weep, but she looked at him with her large dark eyes and the cry in them smote his heart. With a struggle that blanched his face, he kept his arms at his side, but his lips worked in agony, and he slowly murmured, "If after a time your heart loves me like this, and you are willing to bear shadow as well as sunshine with me, come back with your aunt and sit at my hearthstone, not as my child but as a dear and honored guest. I will try and be worthy—" He paused, "Will you come, Paula?"
@@ -292,7 +290,7 @@ Then all the deeps in her great nature broke up. She did not weep, but she looke
 And with nothing but a look, without having touched her or so much as brushed her garments with his, he retired again into his room.
 
 ===Chinese===
-于是她天性里那些深藏的一切，全都翻涌上来。她并未哭泣，只拿那一双又大又黑的眼睛望着他，那眼里无声的呼喊直击他的心。他以一番令自己脸色发白的挣扎，硬将双臂按在身侧，可他的嘴唇痛楚地翕动着，缓缓低语道：「假以时日，倘若你的心仍这般爱我，你又愿意随我共担阴翳与晴光，那么，便同你的姑母一道回来，坐到我的炉边来——不是做我的孩子，而是做一位我所钟爱、所敬重的客人。我会尽力使自己配得上——」他顿了一顿，「你可愿意来，宝拉？」
+于是她天性里那些深藏的一切，全都翻涌上来。她并未哭泣，只拿那一双又大又黑的眼睛望着他，那眼里无声的呼喊直击他的心。他以一番令自己脸色发白的挣扎，硬将双臂按在身侧，可他的嘴唇痛楚地翕动着，缓缓低语道：「假以时日，倘若你的心仍这般爱我，你又愿意随我共担阴翳与晴光，那么，便同你的姨母一道回来，坐到我的炉边来——不是做我的孩子，而是做一位我所钟爱、所敬重的客人。我会尽力使自己配得上——」他顿了一顿，「你可愿意来，宝拉？」
 
 「愿意，愿意。」
 

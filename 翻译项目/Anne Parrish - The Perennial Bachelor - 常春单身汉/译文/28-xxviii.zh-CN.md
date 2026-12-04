@@ -61,7 +61,7 @@ Mothballs rattled to the floor and rolled into corners with the rolling beads, a
 
 「瞧，玛吉，妈妈的珠绣活计！还记得咱们总替她穿珠子吗？她还肯匀给咱们够每个娃娃做一条项链的珠子——哎呀，可不是嘛，我偏偏把它们打翻了！」
 
-玛吉往外拽祖父的旧披肩，樟脑丸哗啦啦滚落一地，跟着四下乱滚的珠子一起滚进了墙角。这儿还有一卷一卷的墙纸：妈妈那色的苔蔷薇花蕾，姐妹几个小时候睡的那间卧室里的浅橙黄菱形格，还有淡紫缎带交叉编成的菱形花纹，玛吉恍惚还记得是客厅里的。这里有一匣子绉纱丧纱，唤起一幕幕伤心的旧景。
+玛吉往外拽祖父的旧披肩，樟脑丸哗啦啦滚落一地，跟着四下乱滚的珠子一起滚进了墙角。这儿还有一卷一卷的墙纸：妈妈的苔蔷薇花蕾，姐妹几个小时候睡的那间卧室里的浅橙黄菱形格，还有淡紫缎带交叉编成的菱形花纹，玛吉恍惚还记得是客厅里的。这里有一匣子绉纱丧纱，唤起一幕幕伤心的旧景。
 
 ===Original===
 “*Oh*﻿—”
@@ -163,7 +163,7 @@ Mothballs rattled to the floor and rolled into corners with the rolling beads, a
 
 「贝西·施马尔施维登（Bessie Schmalsweiden）！好个姓氏！她*是*谁呀？我*这辈子*从没听说过这个人！这儿还有一首：
 
-> 「『你可以梦想诗人的声名，
+> 『你可以梦想诗人的声名，
 > 可你的心愿未必能够如愿，
 > 要把自己的名字传给后世，
 > 维克托，最好的法子是成亲。
@@ -188,7 +188,7 @@ Mothballs rattled to the floor and rolled into corners with the rolling beads, a
 ===Chinese===
 「M. C. 是谁？莉莉！
 
-> 「『我只求一份*记得*，
+> 『我只求一份*记得*，
 > 倘若记得成了苦差，
 > *那就忘了我吧！*
 > 你忠实的朋友，露西·霍桑。』」
@@ -233,19 +233,17 @@ But what did it make her think of? What was it? And then she was back through th
 ===Chinese===
 「玛吉小姐！玛吉小姐！」
 
-「我明明叫罗西到了午饭时候喊我一声，可现在*绝*还没到点儿。什么事，罗西？」
+「我明明叫洛西到了午饭时候喊我一声，可现在*绝*还没到点儿。什么事，洛西？」
 
 「午饭啥也没有啦，就剩我给杰克的几块猪排。」
 
-「那只好煎番茄将就了。我出去买几个，你把这盒针头线脑翻一翻，莉莉——有一大堆不值得搬的东西，罗西保管喜欢——不过那几颗黑玉鞋扣倒怪好看的。」
+「那只好煎番茄将就了。我出去摘几个，你把这盒针头线脑翻一翻，莉莉——有一大堆不值得搬的东西，洛西保管喜欢——不过那几颗黑玉鞋扣倒怪好看的。」
 
 她从菜地里摘了番茄回来，看见一只蝴蝶落在厨房台阶边的砖上，正慢慢开合它颤动的翅膀，阳光下蓝莹莹，阴影里黑沉沉。她站在那儿望着它出了神。
 
 「*天哪！*我可没工夫站在这儿看蝴蝶！」
 
 可它让她想起了什么呢？是什么来着？接着她便穿过岁月回去了，回到梨树下爱德华身边，望着另一只蝴蝶。番茄跌落在地，摔裂了。
-
----
 
 ===Original===
 After all it was a relief when they were finally in the new house. It was a plain little place, and they couldn’t see the river; but there was a sunny bay-window for Maggie’s geraniums, and the card dish was full of calling-cards, with the grandest surreptitiously put on top by Lily. And just having a clean empty kitchen to go into was luxury. To know there wouldn’t be a slimy mass of tea-leaves and orange seeds and bits of string to be picked out of the sink drain, or a tipped-over bottle of sticky black “tonic” oozing among the tea-towels: to be able to relax from the mental pushing and shoving at the dark sisters of that long procession that strolled through the kitchen of The Maples while the Campions were keeping boarders.

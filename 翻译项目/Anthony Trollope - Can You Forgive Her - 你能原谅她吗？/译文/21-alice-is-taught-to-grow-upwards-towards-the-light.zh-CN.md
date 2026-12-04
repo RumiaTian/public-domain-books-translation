@@ -1,4 +1,4 @@
-## XXI Alice Is Taught to Grow Upwards, Towards the Light / 二十一 爱丽丝受教向上生长，朝着光
+## XXI Alice Is Taught to Grow Upwards, Towards the Light / XXI 爱丽丝受教向上生长，朝着光
 ===Original===
 
 Before the day came on which Alice was to go to Matching Priory, she had often regretted that she had been induced to make the promise, and yet she had as often resolved that there was no possible reason why she should not go to Matching Priory. But she feared this commencement of a closer connection with her great relations. She had told herself so often that she was quite separated from them, that the slight accident of blood in no way tied her to them or them to her﻿—this lesson had been so thoroughly taught to her by the injudicious attempts of Lady Macleod to teach an opposite lesson, that she did not like the idea of putting aside the effect of that teaching. And perhaps she was a little afraid of the great folk whom she might probably meet at her cousin’s house. Lady Glencora herself she had liked﻿—and had loved too with that momentary love which certain circumstances of our life will sometimes produce, a love which is strong while it lasts, but which can be laid down when the need of it is passed. She had liked and loved Lady Glencora, and had in no degree been afraid of her during those strange visitings in Queen Anne Street;﻿—but she was by no means sure that she should like Lady Glencora in the midst of her grandeur and surrounded by the pomp of her rank. She would have no other friend or acquaintance in that house, and feared that she might find herself desolate, cold, and wounded in her pride. She had been tricked into the visit, too, or rather had tricked herself into it. She had been sure that there had been a joint scheme between her cousin and Lady Midlothian, and could not resist the temptation of repudiating it in her letter to Lady Glencora. But there had been no such scheme; she had wronged Lady Glencora, and had therefore been unable to resist her second request. But she felt unhappy, fearing that she would be out of her element, and more than once half made up her mind to excuse herself.
@@ -6,8 +6,8 @@ Her aunt had, from the first, thought well of her going, believing that it might
 
 ===Chinese===
 
-到爱丽丝该去马钦修道院（Matching Priory）的日子之前，她屡屡懊悔不该被劝下那个许诺，又屡屡拿定主意：没有一条理由叫她不该去。可她怕这同贵亲们拉近的一步。她太常对自家说，她同他们早断了——血统上那一点偶然，绝不把她拴给他们、也不把他们拴给她——这一课，麦克劳德夫人用心不良的授课替她教了个通透，如今要她掠下那教益，她不情愿。或许她还怕在她堂姊宅里可能遇上的大人物。格伦科拉夫人（Lady Glencora）本人，她喜欢过——也爱过，带着我们一生某些际偶有时生出的那种一时的爱，那爱在时极强，需要一过便掠得下。她喜欢过、爱过格伦科拉夫人，在安妮女王街那些奇异的过从里，也一点不怕她；——可格伦科拉夫人处在她的煊赫之中、四围簇拥着她品级的排场时，她还喜不喜欢，她就全然拿不准了。那宅子里她别无一个朋友故旧，怕自家落得孤零、寒落、伤了自尊。这趙拜访她也是被诓去的——不如说自家诓了自家。她先前拿得稳堂姊同中洛锡安夫人有一套合谋，忍不住在给格伦科拉夫人的信里把它揭了。其实并没有什么合谋；她冤枉了格伦科拉夫人，于是第二回相邀，她再也回绝不掉。可她心上不快，怕自家不得其所，不止一回半拿定主意要寻个推辞。
-她姨妈从头就赞许她去，信这一去多半能叫她同格雷先生言归于好。再者，这一步方向全然正确。格伦科拉夫人若活着，将来要做奥姆尼姆公爵夫人；她既是爱丽丝不折不扣的堂姊，得了邀请，爱丽丝自然该去她府上。须得承认，麦克劳德夫人崇拜品级，并不自私。
+到爱丽丝该去马钦修道院（Matching Priory）的日子之前，她屡屡懊悔不该被劝下那个许诺，又屡屡拿定主意：没有一条理由叫她不该去。可她怕这同贵亲们拉近的一步。她太常对自家说，她同他们早断了——血统上那一点偶然，绝不把她拴给他们、也不把他们拴给她——这一课，麦克劳德夫人用心不良的授课替她教了个通透，如今要她撂下那教益，她不情愿。或许她还怕在她表妹宅里可能遇上的大人物。格伦科拉夫人（Lady Glencora）本人，她喜欢过——也爱过，带着我们一生某些际偶有时生出的那种一时的爱，那爱在时极强，需要一过便撂得下。她喜欢过、爱过格伦科拉夫人，在安妮女王街那些奇异的过从里，也一点不怕她；——可格伦科拉夫人处在她的煊赫之中、四围簇拥着她品级的排场时，她还喜不喜欢，她就全然拿不准了。那宅子里她别无一个朋友故旧，怕自家落得孤零、寒落、伤了自尊。这趟拜访她也是被诓去的——不如说自家诓了自家。她先前拿得稳表妹同中洛锡安夫人有一套合谋，忍不住在给格伦科拉夫人的信里把它揭了。其实并没有什么合谋；她冤枉了格伦科拉夫人，于是第二回相邀，她再也回绝不掉。可她心上不快，怕自家不得其所，不止一回半拿定主意要寻个推辞。
+她姨妈从头就赞许她去，信这一去多半能叫她同格雷先生言归于好。再者，这一步方向全然正确。格伦科拉夫人若活着，将来要做奥姆尼姆公爵夫人；她既是爱丽丝不折不扣的表妹，得了邀请，爱丽丝自然该去她府上。须得承认，麦克劳德夫人崇拜品级，并不自私。
 
 ===Original===
 
@@ -24,7 +24,7 @@ Alice left Cheltenham about the middle of November on her road to Matching Prior
 
 ===Chinese===
 
-她一生的牌已打完，再无指望活到被一位奥姆尼姆公爵夫人唤一声堂妹。她叫爱丽丝去马钦修道院，单为疼侄女，因而愿她往她够得着的顶好、顶相宜的路上活。「我想你欠你家族一个本分，该去，」麦克劳德夫人说。
+她一生的牌已打完，再无指望活到被一位奥姆尼姆公爵夫人唤一声表亲。她叫爱丽丝去马钦修道院，单为疼侄女，因而愿她往她够得着的顶好、顶相宜的路上活。「我想你欠你家族一个本分，该去，」麦克劳德夫人说。
 麦克劳德夫人同中洛锡安夫人之间，为着她的事还通过些什么信，爱丽丝再没知道。人家劝她回伯爵夫人的信，她一概坚拒，末了还吓唬姨妈：再劝，她就要回——告诉中洛锡安夫人，说她放肆无礼得很。
 「我成了个很老的老太婆了，爱丽丝，」可怜的太太凄凄地说，「我想我还是不再管了罢。我说过的话，向来都是为你好。」于是爱丽丝起身，吻了姨妈，试着向她分辩：姨妈的过问她不怨，一言一行她都感念；只是她受不了不相识的人插手——那些人拿品级当插手的资格。
 「还因为他们也是表亲呢，」麦克劳德夫人说，声音软软的、带着歉意和愁。
@@ -48,9 +48,9 @@ On her table Alice found a note from her cousin George. “I hear you are going 
 
 品级和财富是便宜，随人怎么说反话。不然为什么人人想得到它们？」
 「可我去马钦修道院，得不着它们。」
-「你得分到它们的一份价值。通盘算，英格兰的贵族是宜于结交的相识。我自家不曾怎么追着他们跑，虽然我可以说，娶亲娶进了他们中间。偏偏是这一层，与其说帮了我，不如说挡了我。可这一点你尽管信：男人女人都该像草木一样，向上长。人人都该尽力在世上站得好些；叫我在一个制糖匠和一个贵族之间捾相识，我捾贵族——除非那制糖匠手里当真有什么顶硬的货色。我不把这个叫攀高枝，这也不必拍马屁。这不过是向上长，朝着光，同树一样。」
+「你得分到它们的一份价值。通盘算，英格兰的贵族是宜于结交的相识。我自家不曾怎么追着他们跑，虽然我可以说，娶亲娶进了他们中间。偏偏是这一层，与其说帮了我，不如说挡了我。可这一点你尽管信：男人女人都该像草木一样，向上长。人人都该尽力在世上站得好些；叫我在一个制糖匠和一个贵族之间拣相识，我拣贵族——除非那制糖匠手里当真有什么顶硬的货色。我不把这个叫攀高枝，这也不必拍马屁。这不过是向上长，朝着光，同树一样。」
 爱丽丝含笑听她父亲这一篇入世的学问，却不打算回嘴。他肯劳神教训她，实在难得；连今天这一点指教，也难得。「好吧，爸爸，我望我自家也朝着光长，」她下马车时说。他没有进宅，坐着马车往他俱乐部去了。
-桌上，爱丽丝寻见堂兄乔治一张条子。「听说你明天下马钦修道院去帕利瑟（Palliser）家；我有些话想在临行前对你说一句，今晚让我见见你——九点如何？——乔·瓦」她登时明白不能不见他，又深深懊悔这必要。她但愿自家从切尔滕纳姆径直去了北边——连此行该添置的行头都顾不得。随后她自家寻思起来。乔治怎么听说她去修道院？又怎么打听准她在伦敦过夜的那一晚？他为什么这样盯着她的一举一动，像是寸步不放？见他是没有第二条路的了，于是她在九点前赶完行装，在客厅里候他。
+桌上，爱丽丝寻见堂兄乔治一张条子。「听说你明天下马钦修道院去帕利泽（Palliser）家；我有些话想在临行前对你说一句，今晚让我见见你——九点如何？——乔·瓦」她登时明白不能不见他，又深深懊悔这必要。她但愿自家从切尔滕纳姆径直去了北边——连此行该添置的行头都顾不得。随后她自家寻思起来。乔治怎么听说她去修道院？又怎么打听准她在伦敦过夜的那一晚？他为什么这样盯着她的一举一动，像是寸步不放？见他是没有第二条路的了，于是她在九点前赶完行装，在客厅里候他。
 「你去马钦修道院，我太欢喜了，」这是他开头一句。
 
 ===Original===
@@ -81,13 +81,13 @@ Alice felt that she was blushing. The caution had been given to Kate because Kat
 「那不可能。」
 「是；正是，没疑问。我想她同伯戈的姐姐还走着亲密，兴许那样绕到了他耳朵里。」
 「那他还告诉你我明天走？他必是知道得一清二楚。」
-「不；那是我问了凯特，凯特告诉我你几时走。是；我知道。凯特错了，是不是？不用说，人家叮嘱过凯特：你的来去，不该说给我这样无关轻重的人听。可你别揪住凯特。直到我拿问话点破、她见我全知道你马钦之行，她才吐一个字。我承认，我不明白为什么必要瞞我瞞得这样死。」
+「不；那是我问了凯特，凯特告诉我你几时走。是；我知道。凯特错了，是不是？不用说，人家叮嘱过凯特：你的来去，不该说给我这样无关轻重的人听。可你别揪住凯特。直到我拿问话点破、她见我全知道你马钦之行，她才吐一个字。我承认，我不明白为什么必要瞒我瞒得这样死。」
 爱丽丝觉出自家红了脸。那叮嘱给凯特，是因为凯特信里仍旧犯禁，总要漏三两个说她哥哥的字眼。到这时爱丽丝也不信凯特负了她；只是看出自家失于不慎。
 「我不明白，」乔治接着说，眼睛不看她。「前儿我们还是那样的好朋友！你可记得巴塞尔的阳台？如今像是全然生分了；——不，比生分还坏；像是我在什么禁令底下。我有什么开罪你的地方么，爱丽丝？有就说出来，拿出你素来的那股气性。」
 「没有，」爱丽丝说。
 「那为什么禁我？前儿为什么有人告诉我：你幸福地解脱了，我不配道贺？我大胆说一句：这主意你若是在瑞士我们同处时拿定的，你会许我——当朋友、几乎当哥哥——同你商量商量。」
 「我想不会，乔治。」
-「我拿得稳你会。还有，为什么叮嘱凯特不告诉我这趙去帕利瑟家？我知道叮嘱过，虽说她不认。」
+「我拿得稳你会。还有，为什么叮嘱凯特不告诉我这趟去帕利泽家？我知道叮嘱过，虽说她不认。」
 
 ===Original===
 
@@ -150,12 +150,12 @@ She spoke doubtingly, with indecision in her voice, as though remembering at the
 她话说得迟疑，声气里带着游移，像是此刻才想起他并没有给她一句保票。「我自然很愿意，」他说；于是她把手给了他。
 「那么你新得的自由，如今可以谈了？」
 「不，」她说；「不。别提那个。一个女人做下我做下的这件事，不受大苦是不成的。我天天都得想它；可别叫我谈它。」
-「可另一个题目，这趙马钦之行，总可以谈了罢？」他嗓子里此刻有那样一股亮色，她也受了感染，欢欢地答：「我看你对它有什么可说的。」
-「可说的多着呢。你去，我太欢喜了。记着，同帕利瑟先生结一段紧密的交情。」
-「同帕利瑟先生？」
-「是；同帕利瑟先生。那些讲财政的蓝皮书，你务必全读。你乐意我就给你寄去。」
+「可另一个题目，这趟马钦之行，总可以谈了罢？」他嗓子里此刻有那样一股亮色，她也受了感染，欢欢地答：「我看你对它有什么可说的。」
+「可说的多着呢。你去，我太欢喜了。记着，同帕利泽先生结一段紧密的交情。」
+「同帕利泽先生？」
+「是；同帕利泽先生。那些讲财政的蓝皮书，你务必全读。你乐意我就给你寄去。」
 「哦，乔治！」
-「我是十足的认真。就是说，蓝皮书不算——你来不及；帕利瑟先生算。他必是新一任财政大臣，没有疑问。」
+「我是十足的认真。就是说，蓝皮书不算——你来不及；帕利泽先生算。他必是新一任财政大臣，没有疑问。」
 「当真？可我为什么该同财政大臣结心腹之交？我又不要公家的钱。」
 「我要啊，我的姑娘。你还不明白？」
 「不；我不明白。」
@@ -167,7 +167,7 @@ She spoke doubtingly, with indecision in her voice, as though remembering at the
 「我倒巴不得全换了。」
 「啊！那办不到。做梦罢了；你要的那号人——真从民间来的、顶得住高位的人——没有。一个人不会因为他是慈善家——不如说马慈善家——巴望赶车不伤着一匹马，就赶得动四驾。一个人也不会单凭他真心盼人被治得好，就把国家治得好。」
 「那样的人永远不会有么？」
-「我不说死。我不妨对你招认：自家做一个那样的人，正是我的野心。可小孩子先得会爬，才会走。我这样想在政治上做点事的人，一个机会也不能撒手。帕利瑟先生若同我哪位亲爱的朋友结了交——尤其是同一位同姓的亲爱的朋友——于我也就不算无益。」
+「我不说死。我不妨对你招认：自家做一个那样的人，正是我的野心。可小孩子先得会爬，才会走。我这样想在政治上做点事的人，一个机会也不能撒手。帕利泽
 
 ===Original===
 
@@ -180,6 +180,7 @@ George left her without saying a word more about her marriage prospects past or 
 
 ===Chinese===
 
+先生若同我哪位亲爱的朋友结了交——尤其是同一位同姓的亲爱的朋友——于我也就不算无益。」
 「我怕，乔治，你要发觉我不是结那种交的料。」
 「人家说他极听太太的话，说他太太顶精明。可我主要是指这一层，爱丽丝：我在政治上但凡有点前程，盼你全份的同情，也盼你全份的相助。」
 「同情，我想我担保得起。相助，怕是不值什么。」

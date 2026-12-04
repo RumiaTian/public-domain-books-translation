@@ -1,6 +1,5 @@
 ## XVI Dartmoor / 第十六章 达特穆尔
 ===Original===
-
 The well-weighed decision of Miss Stanbury respecting the Stanbury-Trevelyan arrangement at Nuncombe Putney had been communicated to Dorothy as the two walked home at night across the Close from Mrs. MacHugh’s house, and it was accepted by Dorothy as being wise and proper. It amounted to this. If Mrs. Trevelyan should behave herself with propriety in her retirement at the Clock House, no further blame in the matter should be attributed to Mrs. Stanbury for receiving her﻿—at any rate in Dorothy’s hearing. The existing scheme, whether wise or foolish, should be regarded as an accepted scheme. But if Mrs. Trevelyan should be indiscreet﻿—if, for instance, Colonel Osborne should show himself at Nuncombe Putney﻿—then, for the sake of the family, Miss Stanbury would speak out, and would speak out very loudly. All this Dorothy understood, and she could perceive that her aunt had strong suspicion that there would be indiscretion.
 “I never knew one like her,” said Miss Stanbury, “who, when she’d got away from one man, didn’t want to have another dangling after her.”
 A week had hardly passed after the party at Mrs. MacHugh’s, and Mrs. Trevelyan had hardly been three weeks at Nuncombe Putney, before the tidings which Miss Stanbury almost expected reached her ears.
@@ -17,7 +16,6 @@ Now, it was quite understood in the Close by this time that “the Colonel” me
 Miss Stanbury, however, was not so precipitate or uncharitable as to act strongly upon information such as this.
 
 ===Chinese===
-
 斯坦伯里小姐对农库姆·普特尼那桩斯坦伯里—特雷维廉安排的深思熟虑的裁断，是当夜她同多萝西从麦克休太太家穿过教堂区走回来时传达给多萝西的，多萝西也认为它明智而得体。裁断的要旨是：倘若特雷维廉太太在时钟房退居期间行止得体，斯坦伯里太太收留她一事便不再受指摘——至少当着多萝西的面不提。现行方案无论智愚，就算既定方案。可特雷维廉太太若行事失检——譬如奥斯本上校真在农库姆·普特尼露面——那么，为了这一家的名声，斯坦伯里小姐就要说话了，而且要大声说。这一切多萝西都懂，还看得出姑妈满心疑心会有失检之事。
 “她这种人我没见过第二个，”斯坦伯里小姐说，“刚摆脱了一个男人，就恨不得另一个吊在她裙后。”
 麦克休太太家那场聚会过后不出一个星期——特雷维廉太太到农库姆·普特尼还不满三个星期——斯坦伯里小姐几乎料定的消息就传进了她耳朵。
@@ -34,47 +32,38 @@ Miss Stanbury, however, was not so precipitate or uncharitable as to act strongl
 话虽如此，斯坦伯里小姐倒没有仓促或刻薄到一听这消息就大动干戈。
 
 ===Original===
-
 Before she even said a word to Dorothy, she made further inquiry. She made very minute inquiry, writing even to her very old and intimate friend Mrs. Ellison, of Lessboro’﻿—writing to that lady a most cautious and guarded letter. At last it became a fact proved to her mind that Colonel Osborne had been at the Clock House, had been received there, and had remained there for hours﻿—had been allowed access to Mrs. Trevelyan, and had slept the night at the inn at Lessboro’. The thing was so terrible to Miss Stanbury’s mind, that even false hair, Dr. Colenso, and penny newspapers did not account for it.
 “I shall begin to believe that the Evil One has been allowed to come among us in person because of our sins,” she said to Martha;﻿—and she meant it.
 In the meantime, Mrs. Trevelyan, as may be remembered, had hired Mrs. Crocket’s open carriage, and the three young women, Mrs. Trevelyan, Nora, and Priscilla, made a little excursion to Princetown, somewhat after the fashion of a picnic. At Princetown, in the middle of Dartmoor, about nine miles from Nuncombe Putney, is the prison establishment at which are kept convicts undergoing penal servitude. It is regarded by all the country round with great interest, chiefly because the prisoners now and again escape, and then there comes a period of interesting excitement until the escaped felon shall have been again taken. How can you tell where he may be, or whether it may not suit him to find his rest in your own cupboard, or under your own bed? And then, as escape without notice will of course be the felon’s object, to attain that he will probably cut your throat, and the throat of everybody belonging to you. All which considerations give an interest to Princetown, and excite in the hearts of the Devonians of these parts a strong affection for the Dartmoor prison. Of those who visit Princetown comparatively few effect an entrance within the walls of the gaol. They look at the gloomy place with a mysterious interest, feeling something akin to envy for the prisoners who have enjoyed the privilege of solving the mysteries of prison life, and who know how men feel when they have their hair cut short, and are free from moral responsibility for their own conduct, and are moved about in gangs, and treated like wild beasts.
 
 ===Chinese===
-
 她甚至没有先对多萝西说一个字，而是又打听了一番。她打听得极细，甚至写信给莱斯伯勒那位极老极熟的埃利森太太——写去的信措辞极其审慎。最后，她心里认定了这已是查实的事实：奥斯本上校到过时钟房，在那里受了接待，还一待好几个钟头——获准见了特雷维廉太太，当夜宿在莱斯伯勒的客栈。这事在斯坦伯里小姐心里可怕到这样的地步，连假头发、科伦索博士、便士报加在一起也解释不通。
 “我要开始相信，是咱们的罪孽招得魔鬼亲自到咱们中间来了。”她对玛莎说——而且是当真的。
-与此同时，读者想必记得，特雷维廉太太雇下了克罗基特太太的敞篷马车，三位年轻太太——特雷维廉太太、诺拉和普丽西拉——去普林斯敦做了一次小小的远足，颇有点野餐的意思。普林斯敦在达特穆尔中央，离农库姆·普特尼约九英里，那里设有监狱，关押服苦役的囚犯。四乡八里都对它怀着极大的关注，主要是因为囚犯不时越狱，随后便有一段扣人心弦的日子，直到逃犯重新落网。你怎么知道他会藏在哪里？说不定他看中了你的碗柜，或是你的床底下？再说，逃犯当然要图个悄无声息，为这个，他多半会割断你的喉咙，连同你全家人的喉咙。这许多考虑给普林斯敦添了意趣，也让这一带的德文郡人对达特穆尔监狱怀有深厚的感情。到普林斯敦游览的人，比较少有真进监狱大门的。他们带着一种神秘的兴味眺望那阴沉的去处，对囚犯们隐隐生出几分艳羡——那些人享过解开监狱生活之谜的特权，知道男人剃短头发是什么滋味、对自己的行为不再负道德责任是什么滋味、被人成串押来押去、当野兽一样对待又是什么滋味。
+与此同时，读者想必记得，特雷维廉太太雇下了克罗基特太太的敞篷马车，三位年轻女子——特雷维廉太太、诺拉和普丽西拉——去普林斯敦做了一次小小的远足，颇有点野餐的意思。普林斯敦在达特穆尔中央，离农库姆·普特尼约九英里，那里设有监狱，关押服苦役的囚犯。四乡八里都对它怀着极大的关注，主要是因为囚犯不时越狱，随后便有一段扣人心弦的日子，直到逃犯重新落网。你怎么知道他会藏在哪里？说不定他看中了你的碗柜，或是你的床底下？再说，逃犯当然要图个悄无声息，为这个，他多半会割断你的喉咙，连同你全家人的喉咙。这许多考虑给普林斯敦添了意趣，也让这一带的德文郡人对达特穆尔监狱怀有深厚的感情。到普林斯敦游览的人，比较少有真进监狱大门的。他们带着一种神秘的兴味眺望那阴沉的去处，对囚犯们隐隐生出几分艳羡——那些人享过解开监狱生活之谜的特权，知道男人剃短头发是什么滋味、对自己的行为不再负道德责任是什么滋味、被人成串押来押去、当野兽一样对待又是什么滋味。
 
 ===Original===
-
 But the journey to Princetown, from whatever side it is approached, has the charm of wild and beautiful scenery. The spot itself is ugly enough; but you can go not thither without breathing the sweetest, freshest air, and encountering that delightful sense of romance which moorland scenery always produces. The idea of our three friends was to see the Moor rather than the prison, to learn something of the country around, and to enjoy the excitement of eating a sandwich sitting on a hillock, in exchange for the ordinary comforts of a good dinner with chairs and tables. A bottle of sherry and water and a paper of sandwiches contained their whole banquet; for ladies, though they like good things at picnics, and, indeed, at other times, almost as well as men like them, very seldom prepare dainties for themselves alone. Men are wiser and more thoughtful, and are careful to have the good things, even if they are to be enjoyed without companionship.
 Mrs. Crocket’s boy, though he was only about three feet high, was a miracle of skill and discretion. He used the machine, as the patent drag is called, in going down the hills with the utmost care. He never forced the beast beyond a walk if there was the slightest rise in the ground; and as there was always a rise, the journey was slow. But the three ladies enjoyed it thoroughly, and Mrs. Trevelyan was in better spirits than she herself had thought to be possible for her in her present condition. Most of us have recognised the fact that a dram of spirits will create﻿—that a so-called nip of brandy will create hilarity, or, at least, alacrity, and that a glass of sherry will often “pick up” and set in order the prostrate animal and mental faculties of the drinker. But we are not sufficiently alive to the fact that copious draughts of fresh air﻿—of air fresh and unaccustomed﻿—will have precisely the same effect. We do know that now and again it is very essential to “change the air;” but we generally consider that to do that with any chance of advantage, it is necessary to go far afield; and we think also that such change of the air is only needful when sickness of the body has come upon us, or when it threatens to come.
 
 ===Chinese===
-
 而去普林斯敦的路上，无论从哪一头走，都有荒野美景的魅力。那地方本身够丑的；可你一去，不能不呼吸到最甜美、最清新的空气，尝到荒原风光总能唤起的那种妙不可言的浪漫感。我们三位朋友的打算，与其说是看监狱，不如说是看荒原，见识见识四野的乡间，再享受一番坐在小丘上吃三明治的兴奋——拿有桌有椅的一顿好饭的寻常舒适换这一番兴奋。一瓶掺水的雪利、一纸包三明治，便是她们的全部盛宴；因为太太小姐们虽然同男人们一样喜欢野餐上的好东西——别的场合也一样——却极少单为自己备下美味。男人们更精明、更想得周到，哪怕无人分享，也必把好东西备齐。
-克罗基特太太家那男孩虽然只有三英尺来高，却是技术与稳重兼具的奇迹。下坡时他用那器械——那专利煞车就叫这个名字——用得极其小心。地上稍有上坡，他绝不逼那牲口快过踱步；而路又总有上坡，行程便慢。可三位太太尽兴透了，特雷维廉太太的精神，好得连她自己都想不到眼下这处境里还可能这样好。我们多数人都有这个体会：一口烧酒——所谓一口白兰地——能造出欢腾，至少造出利落；一杯雪利常常能把饮酒人瘫倒的身心机能“提起来”、理顺。可我们对于大口大口的新鲜空气——不惯闻的、清冽的空气——功效完全相同这一点，认识得太不够了。我们固然知道，时不时“换换空气”极其要紧；可我们总以为，要换得有效，非得跑老远不可；又总以为只有身体已经病了、或眼看要病，才需要换空气。
+克罗基特太太家那男孩虽然只有三英尺来高，却是技术与稳重兼具的奇迹。下坡时他用那器械——那专利煞车就叫这个名字——用得极其小心。地上稍有上坡，他绝不逼那牲口快过踱步；而路又总有上坡，行程便慢。可三位女士尽兴透了，特雷维廉太太的精神，好得连她自己都想不到眼下这处境里还可能这样好。我们多数人都有这个体会：一口烧酒——所谓一口白兰地——能造出欢腾，至少造出利落；一杯雪利常常能把饮酒人瘫倒的身心机能“提起来”、理顺。可我们对于大口大口的新鲜空气——不惯闻的、清冽的空气——功效完全相同这一点，认识得太不够了。我们固然知道，时不时“换换空气”极其要紧；可我们总以为，要换得有效，非得跑老远不可；又总以为只有身体已经病了、或眼看要病，才需要换空气。
 
 ===Original===
-
 We are seldom aware that we may imbibe long potations of pleasure and healthy excitement without perhaps going out of our own county; that such potations are within a day’s journey of most of us; and that they are to be had for half-a-crown a head, all expenses told. Mrs. Trevelyan probably did not know that the cloud was lifted off her mind, and the load of her sorrow made light to her, by the special vigour of the air of the Moor; but she did know that she was enjoying herself, and that the world was pleasanter to her than it had been for months past.
 When they had sat upon their hillocks, and eaten their sandwiches﻿—regretting that the basket of provisions had not been bigger﻿—and had drunk their sherry and water out of the little horn mug which Mrs. Crocket had lent them, Nora started off across the moorland alone. The horse had been left to be fed in Princetown, and they had walked back to a bush under which they had rashly left their basket of provender concealed. It happened, however, that on that day there was no escaped felon about to watch what they had done, and the food and the drink had been found secure. Nora had gone off, and as her sister and Priscilla sat leaning against their hillocks with their backs to the road, she could be seen standing now on one little eminence and now on another, thinking, doubtless, as she stood on the one how good it would be to be Lady Peterborough, and, as she stood on the other, how much better to be Mrs. Hugh Stanbury. Only﻿—before she could be Mrs. Hugh Stanbury it would be necessary that Mr. Hugh Stanbury should share her opinion﻿—and necessary also that he should be able to maintain a wife. “I should never do to be a very poor man’s wife,” she said to herself; and remembered as she said it, that in reference to the prospect of her being Lady Peterborough, the man who was to be Lord Peterborough was at any rate ready to make her his wife, and on that side there were none of those difficulties about house, and money, and position which stood in the way of the Hugh Stanbury side of the question. She was not, she thought, fit to be the wife of a very poor man; but she conceived of herself that she would do very well as a future Lady Peterborough in the drawing-rooms of Monkhams.
 
 ===Chinese===
-
 我们很少意识到：不出本郡，也许就能痛饮快乐与健康兴奋的长饮；这样的长饮，离我们多数人不过一天的路程；连同全部开销，每人半克朗便可到手。特雷维廉太太多半并不知道自己心头的阴云已被吹开、愁苦的重担已被减轻，靠的正是荒原空气的伟力；可她确实知道自己玩得快活，知道这世界比过去几个月可爱了。
 她们在小丘上坐过，吃罢三明治——只嫌那篮子饭食不够大——用克罗基特太太借给她们的号角小杯喝过掺水雪利之后，诺拉独自一人跑开了，穿过荒原去了。马留在普林斯敦喂料，她们步行回来，走到一丛灌木底下——篮子先前冒失地藏在那儿。好在那天附近没有越狱的逃犯窥伺她们的行藏，食物和酒都安然无恙。诺拉走远了；姐姐和普丽西拉背朝着大路倚在小丘上坐着，看得见她忽而立在这个小高地、忽而立在那个小高地上——她站在这一处时，多半在想做彼得伯勒夫人该多好；站在那一处时，又在想：做休·斯坦伯里太太更不知好多少倍。只是——她要做休·斯坦伯里太太，先得休·斯坦伯里先生同她一个想法——还得他养得起妻子。“我这人，天生当不成穷得丁当响的男人的老婆。”她对自己说；说这话时又想起：论做彼得伯勒夫人的前景，那位未来的彼得伯勒勋爵至少随时肯娶她，那一头没有房子、钱财、身份的种种为难，休·斯坦伯里那一头的难处却一样一样全占。她想，她当不成特穷的男人之妻；可她给自己描画的形象是：在蒙克哈姆的客厅里，做一位未来的彼得伯勒夫人，她当得非常像样。
 
 ===Original===
-
 She was so far vain as to fancy that she could look, and speak, and move, and have her being after the fashion which is approved for the Lady Peterboroughs of the world. It was not clear to her that Nature had not expressly intended her to be a Lady Peterborough; whereas, as far as she could see, Nature had not intended her to be a Mrs. Hugh Stanbury, with a precarious income of perhaps ten guineas a week when journalism was doing well. So she moved on to another little eminence to think of it there. It was clear to her that if she should accept Mr. Glascock she would sell herself, and not give herself away; and she had told herself scores of times before this, that a young woman should give herself away, and not sell herself;﻿—should either give herself away, or keep herself to herself as circumstances might go. She had been quite sure that she would never sell herself. But this was a lesson which she had taught herself when she was very young, before she had come to understand the world and its hard necessities. Nothing, she now told herself, could be worse than to hang like a millstone round the neck of a poor man. It might be a very good thing to give herself away for love﻿—but it would not be a good thing to be the means of ruining the man she loved, even if that man were willing to be so ruined. And then she thought that she could also love that other man a little﻿—could love him sufficiently for comfortable domestic purposes. And it would undoubtedly be very pleasant to have all the troubles of her life settled for her. If she were Mrs. Glascock, known to the world as the future Lady Peterborough, would it not be within her power to bring her sister and her sister’s husband again together? The tribute of the Monkhams’ authority and influence to her sister’s side of the question would be most salutary. She tried to make herself believe that in this way she would be doing a good deed. Upon the whole, she thought that if Mr. Glascock should give her another chance she would accept him. And he had distinctly promised that he would give her another chance. It might be that this unfortunate quarrel in the Trevelyan family would deter him. People do not wish to ally themselves with family quarrels. But if the chance came in her way she would accept it.
 
 ===Chinese===
-
 她虚荣到这个地步：自信自己的神情、谈吐、举止、气派，样样配得上世上彼得伯勒夫人们该有的标准。她看不出造化有什么理由不是特意安排她做彼得伯勒夫人的；倒是照她看来，造化显然没打算让她做休·斯坦伯里太太——守着新闻业景气时也许一周十来几尼的不定收入。于是她又挪到另一处小高地，接着想。她心里明明白白：她若接受格拉斯科克先生，那便是卖掉自己，而不是把自己送出去；而她早已对自己讲过几十遍：年轻女人该把自己送出去，不该卖掉自己；——要么送出去，要么看情形留给自己。她一向断定自己决不卖。可这一课是她年幼、还不识世道艰难时教给自己的。此刻她对自己说：再没有比像个磨盘挂上穷汉脖颈更糟的了。为爱情把自己送出去也许很好——可若因此而毁了心爱的男人，那就不好，哪怕那男人甘愿被毁。再说她又想，另外那个人她也能爱一点——爱到居家过日子舒服够用的程度。而生活中的一切烦恼都替她料理妥帖，无疑也极惬意。她若是格拉斯科克太太、世人皆知的未来彼得伯勒夫人，把姐姐和姐夫重新拉到一起，岂不是她的力量做得到的？蒙克哈姆的威望和影响若都加在姐姐那一头，必有大益。她努力使自己相信：走这条路她是在行善。总的说来她想，格拉斯科克先生若再给她一次机会，她就接受。而他明白答应过再给她一次机会。也许特雷维廉家这场不幸的争吵会叫他退缩。人们不愿同家庭纠纷结亲。可机会一旦到手，她是会接受的。
 
 ===Original===
-
 She had made up her mind to that, when she turned round from off the last knoll on which she had stood, to return to her sister and Priscilla Stanbury.
 They two had sat still under the shade of a thorn bush, looking at Nora as she was wandering about, and talking together more freely than they had ever done before on the circumstances that had brought them together. “How pretty she looks,” Priscilla had said, as Nora was standing with her figure clearly marked by the light.
 “Yes; she is very pretty, and has been much admired. This terrible affair of mine is a cruel blow to her.”
@@ -91,7 +80,6 @@ They two had sat still under the shade of a thorn bush, looking at Nora as she w
 “I am not fit to marry.
 
 ===Chinese===
-
 她正打定这个主意，才从最后立足的小丘上转过身来，回到姐姐和普丽西拉·斯坦伯里那边。
 那两位一直坐在山楂树的荫下，望着诺拉四处游荡，就她们凑到一起的这番境遇，谈得比以往任何时候都放开。“她的身段多好看。”诺拉的身影清清楚楚映在亮处时，普丽西拉说。
 “是；她很好看，一向招人喜欢。我这场可怕的祸事，对她是狠命的一击。”
@@ -108,7 +96,6 @@ They two had sat still under the shade of a thorn bush, looking at Nora as she w
 “我不是块结婚的料。
 
 ===Original===
-
 I am often cross, and I like my own way, and I have a distaste for men. I never in my life saw a man whom I wished even to make my intimate friend. I should think any man an idiot who began to make soft speeches to me, and I should tell him so.”
 “Ah; you might find it different when he went on with it.”
 “But I think,” said Priscilla, “that when a woman is married there is nothing to which she should not submit on behalf of her husband.”
@@ -129,7 +116,6 @@ I am often cross, and I like my own way, and I have a distaste for men. I never 
 “How can I know? He did once.”
 
 ===Chinese===
-
 我脾气常常坏，喜欢自行其是，对男人有一种反感。我平生没见过哪个男人，想同他做知心朋友。哪个男人对我起腻歪的念头，我就当他是傻子，还要当面告诉他。”
 “啊；等他粘下去，你就知道滋味不同了。”
 “可我认为，”普丽西拉说，“女人既嫁了人，为丈夫就没有什么不该受的。”
@@ -150,7 +136,6 @@ I am often cross, and I like my own way, and I have a distaste for men. I never 
 “我怎么知道？从前是爱的。”
 
 ===Original===
-
 “And you love him?”
 “Yes. I love him certainly.”
 “I don’t see how you can have a doubt. Here is Jack with the carriage, and if we don’t mind he’ll pass us by without seeing us.”
@@ -161,12 +146,11 @@ It had been midday before they left home in the morning, and they were due to be
 Upon hearing this Nora sank speechless into the chair which stood in the passage.
 
 ===Chinese===
-
 “那你爱他？”
 “爱。我当然爱他。”
 “我看不出你还有什么可疑虑的。杰克同马车来了，咱们不留神，他要从旁边过去了。”
 于是特雷维廉太太站起来，趁她们的招呼分了杰克片刻的神，又去喊诺拉——她还在一个一个小丘间转悠，全没有丢下心头冥想的意思。
-那天她们上午过午才离的家，按说该赶回家吃茶——茶这个时辰，一般公认比别的时辰更富于弹性。斯坦伯里太太住村舍时，吃茶的钟点是六点；接了特雷维廉太太进时钟房，拉长到七点半；而杰克把她们搜在家门口时，已是八点半。一进门，她们几个都看出，开门姑娘的脸上带着一层神秘。她却一声不响，等大家全进了过道，才郑重其事地吐出几个字。“有位先生来了。”她说。
+那天她们上午过午才离的家，按说该赶回家吃茶——茶这个时辰，一般公认比别的时辰更富于弹性。斯坦伯里太太住村舍时，吃茶的钟点是六点；接了特雷维廉太太进时钟房，拉长到七点半；而杰克把她们撂在家门口时，已是八点半。一进门，她们几个都看出，开门姑娘的脸上带着一层神秘。她却一声不响，等大家全进了过道，才郑重其事地吐出几个字。“有位先生来了。”她说。
 “先生！”特雷维廉太太喊道——头一刻想到丈夫，第二刻想到奥斯本上校。
 “是找您的，小姐。”姑娘说着，朝诺拉点点头。
 一听这话，诺拉一言不发地跌坐在过道的那把椅子上。

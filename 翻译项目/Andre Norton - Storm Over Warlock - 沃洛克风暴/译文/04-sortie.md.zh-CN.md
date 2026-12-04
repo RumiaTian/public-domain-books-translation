@@ -100,7 +100,7 @@ The Terran had no illusions concerning his own marksmanship. The most he could h
 Throgs were mute, or at least none of them had ever uttered a vocal sound to be reported by Terrans. This one did not cry out. But he staggered forward, forelimbs up, clawed digits pulling at the wooden pin transfixing his throat just under the mandible-equipped jaw, holding his head at an unnatural angle. Without seeming to notice the others of his kind, the Throg came on at a shambling run, straight at Shann as if he could actually see through the dark and had marked down the Terran for personal vengeance. There was something so uncanny about that forward dash that Shann retreated. As his hand groped for the knife at his belt his boot heel caught in a tangle of weed and he struggled for balance. The wounded Throg, still pulling at the spear shaft protruding above the swelling barrel of his chest, pounded on.
 
 ===Chinese===
-对自己的枪法，这个地球人从不存幻想。他想，最好的指望，也不过是让这件原始武器闷闷地砸在对方的装甲皮壳上，教它吃痛。运气再好些，或许能把对手从那双带爪的脚上掀翻。可任何战场上空都悬着的那点运气，这回偏向了沙恩。恰在那一瞬，那斯罗格人从惯常的弓伏姿态里探起了头——平日里，背甲覆着他宽阔的双肩，护住这种外星人寥寥几处弱点之一：喉头的软腹——而火中炙出尖锋的矛头，深深扎了进去。
+对自己的准头，这个地球人从不存幻想。他想，最好的指望，也不过是让这件原始武器闷闷地砸在对方的装甲皮壳上，教它吃痛。运气再好些，或许能把对手从那双带爪的脚上掀翻。可任何战场上空都悬着的那点运气，这回偏向了沙恩。恰在那一瞬，那斯罗格人从惯常的弓伏姿态里探起了头——平日里，背甲覆着他宽阔的双肩，护住这种外星人寥寥几处弱点之一：喉头的软腹——而火中炙出尖锋的矛头，深深扎了进去。
 
 斯罗格人是哑的，至少就地球人所报，从没有哪一个发出过一点嗓音。这一只也没有喊出声。他踉跄着向前，前肢高举，带爪的指头扯着那根洞穿喉咙的木楔——楔子正卡在生着大颚的颔下，把他的脑袋拗成一个不自然的角度。那斯罗格人仿佛全没理会自己的同类，一瘸一拐地跑着直冲过来，直取沙恩，倒像他真能看穿黑暗，已把这个地球人记下，要向他讨还个人的血债。这一路猛冲透着说不出的邪气，沙恩不由得退了。他伸手去摸腰间的刀，靴跟却绊进一团乱草，他趔趄着找平衡。那受伤的斯罗格人仍旧扯着从自己鼓凸的桶状胸膛上戳出来的矛杆，咚咚地步步逼近。
 

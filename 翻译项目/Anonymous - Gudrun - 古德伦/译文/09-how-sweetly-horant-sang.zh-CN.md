@@ -267,7 +267,7 @@ Thanks to him were given
 ===Chinese===
 听他唱这样的歌。
 他这是要取悦何人？
-我这愚顽的侄子，
+我这愚顽的外甥，
 究竟执意为谁唱起这等无谓的晨歌？」
 
 ===Original===

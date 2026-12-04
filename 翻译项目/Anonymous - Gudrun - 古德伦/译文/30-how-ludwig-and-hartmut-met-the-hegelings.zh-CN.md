@@ -1012,7 +1012,7 @@ Down upon young Ortwin
 他的战马猛地前跃，
 直撞向勇猛的奥特温。
 两人的长矛同时压低；
-矛击之下，甲胄上进闪出火光。
+矛击之下，甲胄上迸闪出火光。
 
 ===Original===
 No thrust against the other

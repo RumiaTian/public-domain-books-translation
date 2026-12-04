@@ -144,7 +144,7 @@ The little lady shook her head with vivacity. "Belinda advised me to say nothing
 ===Chinese===
 「那么宝拉本人，可知道你们为她费了这番心思？」西尔维斯特先生得知这些情形后问道。
 
-那矮小的妇人活泼地摇头。「贝琳达嘱咐我什么也别说，」她道。「这孩子在家里过得心满意足，我们不愿凭空抬高她的盼头。您为她做的任何事，您日后决不会后悔的。」她匆匆往下说，一面不时朝门口瞟上一眼，仿佛一边享受着这一刻畅所欲言的快活，一边又生怕有什么人闯进来，把这桩乐趣半道打断。「宝拉是个知恩图报的孩子，自打她开始把一块块碎布拼成花样起，从未叫我们操过一刻的心。啊，贝琳达回来了，」她忽然叫道，带着左侧肩膀那一下习惯性的微微一耸一抽——每逢她被逗乐或激动起来，总免不了这样一下。「贝琳达，」她朝门口叫道，说着便语气郑重其事，「西尔维斯特先生在客厅里呢。」几乎转眼之间，一位身材高大的中年女士走了进来，那一张算不上秀美却极有分量的脸、那端庄凝重的举止，立时便显出她是与她妹妹截然不同的一类女子。
+那矮小的妇人活泼地摇头。「贝琳达嘱咐我什么也别说，」她道。「这孩子在家里过得心满意足，我们不愿凭空抬高她的盼头。您为她做的任何事，您日后决不会后悔的。」她匆匆往下说，一面不时朝门口瞟上一眼，仿佛一边享受着这一刻畅所欲言的快活，一边又生怕有什么人闯进来，把这桩乐趣半道打断。「宝拉是个知恩图报的孩子，自打她开始把一块块碎布拼成花样起，从未叫我们操过一刻的心。啊，贝琳达回来了，」她忽然叫道，带着左侧肩膀那一下习惯性的微微一耸一抽——每逢她被逗乐或激动起来，总免不了这样一下。「贝琳达，」她朝门口叫道，说着便语气郑重其事，「西尔维斯特先生在客厅里呢。」几乎转眼之间，一位身材高大的中年女士走了进来，那一张算不上秀美却极有分量的脸、那端庄凝重的举止，立时便显出她是与她姐姐截然不同的一类女子。
 
 ===Original===
 "I am very glad to see you sir," she exclaimed in a slow determined voice as dissimilar as possible from the piping tones of Miss Abby. "Is not Mrs. Sylvester with you?"
@@ -166,7 +166,7 @@ She gave him another quick look, settled some matter with herself and taking off
 
 「很好，只是不算太结实。」他平静地回道。
 
-她又飞快地看了他一眼，似乎在心里拿定了什么主意，便摘下软帽，挨着炉火坐下。她妹妹旋即不再在屋里团团打转，也跟着坐下，瞧着倒像成了她一个无声的影子。
+她又飞快地看了他一眼，似乎在心里拿定了什么主意，便摘下软帽，挨着炉火坐下。她姐姐旋即不再在屋里团团打转，也跟着坐下，瞧着倒像成了她一个无声的影子。
 
 ===Original===
 "Paula has gone upstairs to take off her bonnet," the younger woman said in a straightforward manner just short of being brusque. "She is a very remarkable girl, Mr. Sylvester, a genius I suppose some would call her, a child of nature I prefer to say. Whatever there is to be learned in this town she has learned. And in a place where nature speaks and good books abound that is not inconsiderable. I have taken pride in her talents I acknowledge, and have endeavored to do what I could to cultivate them to the best advantage. There is no girl in my school who can write so original a composition, nor is there one with a truer heart or more tractable disposition."
@@ -192,7 +192,7 @@ But what with Miss Belinda's secret anxiety and Mr. Sylvester's unconscious list
 ===Chinese===
 「她这个女子，倒是个值得研究的人。」他暗自思忖。但他随即顺着她的话题从容应对，那直截了当、明白朴素的答话，最能打动一副虽略欠修养却强健有力的头脑——她显然颇为满意；而那位温顺的小阿比小姐，只是从这一个望到那一个，目光里那份恭谨的敬畏，与其说是出于她对这些话题的了悟，倒不如说是出于她对两人高明之处的洞悉。
 
-可一则贝琳达小姐心头暗藏焦虑，二则西尔维斯特先生无意识地一直在倾听楼梯上一阵脚步声，这番开场时颇为热络的谈话，便渐渐冷了下来。没多久，阿比小姐仿佛凭一种心电般的灵犀，领会了姐姐的心意，便站起身，照旧耸一耸肩，离座去接宝拉。
+可一则贝琳达小姐心头暗藏焦虑，二则西尔维斯特先生无意识地一直在倾听楼梯上一阵脚步声，这番开场时颇为热络的谈话，便渐渐冷了下来。没多久，阿比小姐仿佛凭一种心电般的灵犀，领会了妹妹的心意，便站起身，照旧耸一耸肩，离座去接宝拉。
 
 「这孩子倒不是胆小，只是有种说不清的拗脾气，不爱独自走到生人跟前去。」贝琳达小姐解释道；可西尔维斯特先生并未听见她这话，因为就在这一刻，门又开了，阿比小姐领着那少女一同走了进来。
 

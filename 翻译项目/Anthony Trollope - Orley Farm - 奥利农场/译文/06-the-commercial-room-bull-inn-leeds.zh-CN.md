@@ -254,7 +254,7 @@ But his lady, Mrs. M.! Lord love you, Mr. Moulder, that is a woman!”
 
 可他那太太，M 太太！主啊疼你，莫尔德先生，那才叫女人！”
 
-“是么；是么？我呢，这种私底下成交的买卖，从来不来。跟我的账本完全不合适；也不是我惯走的路子。人是做批发的，就让他做批发。”这条高见发活得挺用力，说完他抄起白兰地加水，长长灌了一口。
+“是么；是么？我呢，这种私底下成交的买卖，从来不来。跟我的账本完全不合适；也不是我惯走的路子。人是做批发的，就让他做批发。”这条高见发表得挺用力，说完他抄起白兰地加水，长长灌了一口。
 
 “太老派了，莫尔德先生。”坎特怀斯说，斜眼瞟过来，随后闭上眼，摇起头。
 
@@ -301,7 +301,7 @@ Mr.
 
 “呃；不；不算。”
 
-“橡胶可不成，先生。您没法用印度橡胶做一张十四人的饭桌，折起来装进三英尺六长、二英尺四高、二英尺六宽的箱子。嘿，先生，十五镑十先令，我给您一套客厅家具，木头的出三倍价钱也做不出这个成色；——装点得要多雅有多雅，先生，任何太太的客厅、凉台都配得。如今有身份的太太们都赶着给凉台置办呢。三张桌子，八把椅子，一把逍遥摇椅，一个谱架，配脚的圆凳，一对立式屏风，全镀着真正的路易十四（Louey catorse）金；三口箱子装下——四英尺二乘二英尺一，加二英尺三。您琢磨琢磨，先生。十五镑十，箱子白送。”顿了一顿，坎特怀斯先生又添一句——“付现款，运费我出。”说完把头偏到一边，又狠狠回头盯着他指望的主顾。
+“橡胶可不成，先生。您没法用印度橡胶做一张十四人的饭桌，折起来装进三英尺六长、二英尺四高、二英尺六宽的箱子。嘿，先生，十五镑十先令，我给您一套客厅家具，木头的出三倍价钱也做不出这个成色；——装点得要多雅有多雅，先生，任何太太的客厅、闺房都配得。如今有身份的太太们都赶着给闺房置办呢。三张桌子，八把椅子，一把逍遥摇椅，一个谱架，配脚的圆凳，一对立式屏风，全镀着真正的路易十四（Louey catorse）金；三口箱子装下——四英尺二乘二英尺一，加二英尺三。您琢磨琢磨，先生。十五镑十，箱子白送。”顿了一顿，坎特怀斯先生又添一句——“付现款，运费我出。”说完把头偏到一边，又狠狠回头盯着他指望的主顾。
 
 “只怕这些东西不对我的行。”多克拉斯先生说。
 
@@ -311,6 +311,8 @@ Mr.
 
 “费不了什么事。”坎特怀斯先生说，“遇上识货的人，把这样的无上奢侈品亮出来，是我最大的乐事。”说着他一蹦出了屋，很快领着詹姆斯和擦鞋童回来了；三人一人肩上一口松木箱，口口几乎有棺材大，分头安放在屋里各处。这中间莫尔德先生鼾声大作，脑袋时不时垂到胸口上。可烟斗，他仍旧死死攥着。
 
+坎特怀斯
+
 ===Original===
 
 Kantwise skipped about the room with wonderful agility, unfastening the boxes, and taking out the contents, while Joe the boots and James the waiter stood by assisting. They had never yet seen the glories of these chairs and tables, and were therefore not unwilling to be present. It was singular to see how ready Mr. Kantwise was at the work, how recklessly he threw aside the whitey-brown paper in which the various pieces of painted iron were enveloped, and with what a practised hand he put together one article after another. First there was a round loo-table, not quite so large in its circumference as some people might think desirable, but, nevertheless, a round loo-table. The pedestal with its three claws was all together. With a knowing touch Mr. Kantwise separated the bottom of what looked like a yellow stick, and, lo! there were three legs, which he placed carefully on the ground. Then a small bar was screwed on to the top, and over the bar was screwed the leaf, or table itself, which consisted of three pieces unfolding with hinges. These, when the screw had been duly fastened in the centre, opened out upon the bar, and there was the table complete.
@@ -318,7 +320,7 @@ It was certainly a “tasty” article, and the pride with which Mr. Kantwise g
 
 ===Chinese===
 
-坎特怀斯在屋里跳来跳去，敏捷得惊人，开箱取货；擦鞋童乔和侍者詹姆斯站在一边搭手。这桌椅的荣光他们还不曾见过，因此也乐于在场。看坎特怀斯先生干这活有多利索，把裹着漆铁件的粗牛皮纸甩得多随手，一件一件拼装的手法多老到——真叫人称奇。头一件是一张圆牌桌，圆周比某些人巴望的略小些；可毕竟是张圆牌桌。带三只兽爪的底座连成一体。坎特怀斯先生内行地一掰，那根看似黄棍子的东西底下分了家——瞧！三条腿出来了，他小心把它们落地立好。再往顶上拧一根小横档，横档上拧桌面——桌面三折，带铰链。当中螺丝拧紧，三片往横档上一展开，桌子齐了。
+先生在屋里跳来跳去，敏捷得惊人，开箱取货；擦鞋童乔和侍者詹姆斯站在一边搭手。这桌椅的荣光他们还不曾见过，因此也乐于在场。看坎特怀斯先生干这活有多利索，把裹着漆铁件的粗牛皮纸甩得多随手，一件一件拼装的手法多老到——真叫人称奇。头一件是一张圆牌桌，圆周比某些人巴望的略小些；可毕竟是张圆牌桌。带三只兽爪的底座连成一体。坎特怀斯先生内行地一掰，那根看似黄棍子的东西底下分了家——瞧！三条腿出来了，他小心把它们落地立好。再往顶上拧一根小横档，横档上拧桌面——桌面三折，带铰链。当中螺丝拧紧，三片往横档上一展开，桌子齐了。
 
 确是一件“雅”物；坎特怀斯先生回头睨视它的那副得意，煞是可观。桌面蓝底，正中一只红极乐鸟；桌面边沿两英寸宽描黄。柱子也是黄的，三条腿也是。“真正的路易十四。”坎特怀斯先生说，弯腰去弄第二张桌子——照他的说法，那是一张“棋桌”，蓝粉两色的格子数目划得不差；这张的腿和边，也同样做成了路易十四。第三张是“沙发桌”，形状合规，只是尺寸略小。随后椅子、圆凳、各样屏风一件件取出、拧好；一刻钟不到，全套齐齐整整立了起来。红极乐鸟和蓝底张张都有，黄腿黄边也张张都有——正是它们特别的时新品格。“瞧。”坎特怀斯先生说，满眼怜爱地欣赏着，“我个人担保：这个价钱，英格兰没有，法兰西也没有，再找不出第二套。”
 
@@ -353,7 +355,7 @@ At that moment Mr. Moulder awoke. “So you’ve got your iron traps out, have 
 
 “全是胡扯。桌子椅子是胡扯，凳子屏风也是胡扯。”
 
-“莫尔德先生，我可用没说您的茶呀咖啡呀白兰地呀是胡扯。”
+“莫尔德先生，我可没说您的茶呀咖啡呀白兰地呀是胡扯。”
 
 “你也说不出口；说了也伤不着。哈布尔斯-格里斯在约克郡的名头，你撼不动。
 

@@ -186,7 +186,7 @@ So that was settled. Heathcote thought it odd that the man whom he regarded as h
 
 “那你要说什么？”
 
-“关于诺克斯那个人，你也许是不错的。”
+“关于诺克斯那个人，你也许是对的。”
 
 ===Original===
 
@@ -202,7 +202,7 @@ So that was settled. Heathcote thought it odd that the man whom he regarded as h
 
 ===Chinese===
 
-“不错也许是不错。我知道我就是对的。我问他去没去过我的棚子，他凭什么说自己夜里没去？我压根没提夜里。可那人正是夜里去的，不然他不会带出那个字眼。”
+“对也许是对。我知道我就是对的。我问他去没去过我的棚子，他凭什么说自己夜里没去？我压根没提夜里。可那人正是夜里去的，不然他不会带出那个字眼。”
 
 “我不敢说这算证据。”
 
@@ -466,4 +466,4 @@ Medlicot drove his mother home safely, and, after he had taken her into the hous
 
 事情就这样最终定了下来——哈里自己也大感惊异，他妻子则大喜过望。于是，凯特睁着眼躺着、想着说出口的那一句时，便知道还会有机会听到下一句。
 
-梅德利科特平平安安把母亲送回了家，安置她进屋之后，在归途中撞见了从布拉邦回来的诺克斯——这就是上一章结尾讲过的那一场。
+梅德利科特平平安安把母亲送回了家，送她进屋之后，便撞见了刚从布拉邦回来的诺克斯——这就是上一章结尾讲过的那一场。

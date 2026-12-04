@@ -1,4 +1,4 @@
-## XIV The Peephole / XIV 窥孔
+## XIV The Peephole / 第十四章 窥孔
 
 ===Original===
 The Foursome League met in Dormitory 2 after the holidays with much clattering of tongues. Each wanted to tell her own experience, and they all talked at once. Fil had a new way of doing her hair, and gave the others no peace till they had duly realized and appreciated it. Verity had been bridesmaid to a cousin, and wished to give full details of the wedding; Nora had played hockey in a Scotch team against a Ladies’ Club, and had been promised ten minutes in an aeroplane, but the weather had been too stormy for the flight; the disappointment﻿—when she happened to remember it﻿—quite weighed down her spirits.
@@ -53,7 +53,7 @@ The College was erected upon a plot of land which had originally been part of th
 “Why, no more do I, now you mention it.”
 “Perhaps he’s slipped across to his cottage to have his tea!”
 ===Chinese===
-学院建在一块地上，那地段原是修道院庭园的一部分。昔日圣比杜尔夫（St. Bidulph’s）修士们，连同毗邻的圣马利亚（St. Mary’s）女修道院里的修女们住过的那些古老屋宇，早就被一扫而空，只余几堵残墙标出旧址。所幸修道院的中殿逃过劫难，至今仍作教区教堂使用——尽管原本秀美的圣坛和耳堂，早叫亨利八世（Henry the Eighth）的专员们砸毁了。从学校到修道院不过几百码，伯德小姐一口应允，让她们替林顿医生把乐谱送过去，搁在管风琴上。两个人还都是头一回趁没有礼拜的当口走进这座教堂，便好奇地四下打量。管风琴上了锁，不然英格丽德说什么也抵不住诱惑，非要按按那迷人的音栓和踏板不可。她试着去掀罩着琴键的盖子，却没有掀动。
+学院建在一块地上，那地段原是修道院庭园的一部分。昔日圣比杜尔夫（St. Bidulph’s）修士们，连同毗邻的圣玛丽（St. Mary’s）女修道院里的修女们住过的那些古老屋宇，早就被一扫而空，只余几堵残墙标出旧址。所幸修道院的中殿逃过劫难，至今仍作教区教堂使用——尽管原本秀美的圣坛和耳堂，早叫亨利八世（Henry the Eighth）的专员们砸毁了。从学校到修道院不过几百码，伯德小姐一口应允，让她们替林顿医生把乐谱送过去，搁在管风琴上。两个人还都是头一回趁没有礼拜的当口走进这座教堂，便好奇地四下打量。管风琴上了锁，不然英格丽德说什么也抵不住诱惑，非要按按那迷人的音栓和踏板不可。她试着去掀罩着琴键的盖子，却没有掀动。
 “他怎么就不肯留着敞开呢！”她叹了口气。
 “可你琴声一响，司事立刻就会急匆匆赶过来的。”薇丽蒂说。
 “我怎么没瞧见司事的影儿。”

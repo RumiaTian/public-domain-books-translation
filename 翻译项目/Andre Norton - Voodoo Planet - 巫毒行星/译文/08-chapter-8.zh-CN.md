@@ -195,7 +195,7 @@ It took some time to get the facts of their triumph sorted out. Two of the off-w
 ===Chinese===
 杰利科跪下，手先去试心跳，再去碰医生那张疲惫脏污的脸。「对他再好没有了。」他利落地说。「他到头了。」
 
-把他们得胜的事实理清楚，花了一些时间。外星偷猎客中两名为自己陪了命。另外那个和那个宇航员成了俘虏，尼亚马尼另外还圈来了戴恩为救陶而灼伤的那个人。年轻宇航员把医生在棚子里安顿舒服后回来，只见阿萨基和杰利科正开着一庭临时讯问。
+把他们得胜的事实理清楚，花了一些时间。外星偷猎客中两名赔了命。另外那个和那个宇航员成了俘虏，尼亚马尼另外还圈来了戴恩为救陶而灼伤的那个人。年轻宇航员把医生在棚子里安顿舒服后回来，只见阿萨基和杰利科正开着一庭临时讯问。
 
 ===Original===
 The dazed native Hunters had been expertly looped together by Nymani and, a little apart from them, the off-worlders were under examination.
@@ -219,8 +219,6 @@ The dazed native Hunters had been expertly looped together by Nymani and, a litt
 His answer was lurid and uninformative. But the uniform tunic the other wore could not be so easily explained away. Dane, worn out, stretched his aching length on a pile of mats and lost all interest in the argument.
 ===Chinese===
 他的回答花哨得很，却什么也没交代。可那人身上那件制服上衣，就不是那么容易搪塞过去的了。戴恩精疲力竭，把酸痛的身子往一堆席垫上一摊，对这场争论再没了兴致。
-
----
 
 ===Original===
 Two days later they stood once more on the same terrace where Lumbrilo had wrought his magic and met his first defeat. This time no lightning played along the mountain ridges and the blaze of the sun was so bright and clear that one could hardly believe in the fantastic happenings of that swamp clearing where men had fought with weapons not made by hands. The three from the *Queen* moved away from the parapet to meet the Chief Ranger as he came down the stairs.
@@ -268,7 +266,7 @@ The captain of the *Queen* held up his hand. “Nothing would give me greater pl
 
 「可是，我的朋友，您还没看过保留区呢。我向您保证，*这*一回绝不会再出乱子。您回船之前，我们还有好几天——」
 
-「女王号」的船长举起一只手。「没有什么比参观佐博鲁保留区更让我高兴的了，长官——明年去。眼下，我的假期已经到头，「女王号」还在泽霍等我们。另外，请容我送您几卷介绍最新型飞梭的录像带——保证不会飞行故障。」
+「女王号」的船长举起一只手。「没有什么比参观佐博鲁保留区更让我高兴的了，长官——明年去。眼下，我的假期已经到头，『女王号』还在泽霍等我们。另外，请容我送您几卷介绍最新型飞梭的录像带——保证不会飞行故障。」
 
 ===Original===
 “Yes, guaranteed,” Tau added guilelessly, “not to break down, lose course, or otherwise disrupt a pleasant excursion.”

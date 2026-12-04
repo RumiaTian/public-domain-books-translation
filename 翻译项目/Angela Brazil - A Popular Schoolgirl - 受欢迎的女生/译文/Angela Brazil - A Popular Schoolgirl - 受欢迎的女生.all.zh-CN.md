@@ -1,4 +1,4 @@
-## I The End of the Holidays / 假期的尽头
+## I The End of the Holidays / 第一章 假期的尽头
 
 ===Original===
 “Ingred! Ingred, old girl! I say, Ingred! Wherever have you taken yourself off to?” shouted a boyish voice, as its owner, jumping an obstructing gooseberry bush, tore around the corner of the house from the kitchen garden on to the strip of rough lawn that faced the windows. “Hullo! Cuckoo! Coo-ee! *In*-gred!”
@@ -285,7 +285,7 @@ The hostel was a separate house, built at the opposite side of the school playgr
 寄宿舍是操场对面一座独立的房子，可容纳三十名女生，名册上已经登记了二十六个。三个姑娘对着引人喜爱的餐厅和同样清爽可人的寄宿生起居室匆匆一瞥，便上楼进了二号寝室。英格丽德已经在埋头拆行李：衣服收进抽屉，又把照片、书本和一应梳洗用品摆满充作梳妆台的搁板。她看上去蔫蔫的，可在诺拉和薇丽蒂这般生龙活虎的人跟前，谁也阴沉不起来；待开茶点的锣声敲响，她已经缓过劲来，坐在床上跟大家聊起学校的新鲜事了。
 “听我说！”薇丽蒂道，“咱们要想过个痛痛快快的学期，四个人就得抱成团。咱们来立个盟约：不论在学校里还是在寄宿舍里，都要同甘共苦、互为后盾。咱们就算是个共济会式的小团体。秘密我还没编出来呢，不过谁敢走漏，就逐出盟外！咱们就叫‘四人同盟’（The Foursome League）。来，把你们的右手都叠到我手上，跟我念：‘我以淑女的名誉起誓立愿：无论付出什么代价，都要力保二号寝室的伙伴。’这开头不错。等有了空，咱们再拟章程。会费？哎呀，麻烦！愿意的话每人交六便士，这笔钱拿去办一场巧克力盛宴。记住了，菲尔，对谁也不许走漏半个字！这事要绝对保密。锣响了。要是茶点配得上这寄宿舍其余的水准，我就没什么可挑剔的。幸好如今不限量配给了，我可真是饿得前胸贴后背。”
 
-## III Wynch-on-the-Wold / 三 沃尔德畔温奇
+## III Wynch-on-the-Wold / 第三章 沃尔德畔温奇
 
 ===Original===
 Though the College only opened on Tuesday afternoon, the short remainder of the week seemed enormously long to Ingred. Her form mates were the same, but everything else was absolutely changed; she might have been at a new school. She appreciated the convenient arrangements of the handsome building: the lecture-hall, with its stained-glass window and polished floor, the airy classrooms, the studio with its facilities for every kind of art work, the three music-rooms, the laboratory, the gymnasium, and, last but not least, the hostel. Ingred had never before been a boarder, and she had not expected to like the experience, but there is a subtle charm in community life that infects everybody with “the spirit of the hive,” and in spite of herself she began to be interested in the particular set of faces that met round the table for meals. The greater part of the girls were in the middle and lower school, but there were a few members of the Sixth, who sat next to Mrs. Best, the matron, and Nurse Warner, and looked with superior eyes on the crowd of intermediates and juniors. To have secured such congenial roommates was an asset for which she could not be sufficiently thankful. Whatever troubles might await her downstairs, it was a comfort to know that she had three allies ready to flock to her support. She had not known any of them well in the past, but as they seemed prepared to offer their friendship, she also was ready to act the part of chum. By exchanging desks with Linda Slater, she managed to secure a seat next to Verity in school, and entered into an arrangement with her that they should supply the missing gaps in each other’s notes, for Miss Strong often lectured so rapidly that it was impossible to keep up with her.
@@ -779,7 +779,7 @@ Once through the door, however, her ears were assailed by such an absolute din p
 “是**四乙班**（IVb）那帮小祸害，”她宣布道，“闹得不成体统——拿吃剩的小圆面包互相乱扔，还拿尺子击剑对打。她们居然好意思跟我说，她们闹出的响动不比我们唱歌弹琴的大！我当即打发她们回家了，依我看，咱们大家也最好散场。那帮中年级学生，但凡有一丝半毫的机会，就准要越界胡闹。我把她们狠狠数落了一顿。音乐会开得实在精彩，我也舍不得就这么散了，可你们明白的，是不是？”
 “那可不！”众人齐声应道，鱼贯而出，涌进楼道。
 
-## VI The School Parliament / 六　学校议会
+## VI The School Parliament / 第六章 学校议会
 
 ===Original===
 During the excitement of the concert Ingred had hardly time to realize the greatness of the honor thrust upon her in being chosen as warden to represent her form. All it stood for struck her afterwards.
@@ -831,7 +831,7 @@ The question of marks had been a much debated subject with Miss Burd. She had di
 > 布谷鸟队（The Cuckoos）。
 “你们可以每两星期比一比各班的分数，”伯德小姐说，“平均分最高的班，便可捧走我打算颁赠的一只奖杯。全班每个人的分数都算数，所以偷懒的人势必拖累自己那一队。哪个姑娘丢了一分，就害全班离奖杯远一分；反过来当然也一样，用功的人就是在帮全班的忙。”
 积分制度这个问题，伯德小姐素来反复斟酌。她曾在好几次教育会议上详加讨论，最终得出结论：总体而言，这套制度极为可取。
-“竞争的坏处啦，为做事而做事啦，这些话说说总是动听的，”她向斯特朗小姐（Miss Strong）吐露心声，“可你不能指望孩子们凡事都拿大人的眼光去看。我承认，我自己当学生的时候，为了争全班第一，下过天大的苦功。后来母校改了章程，不再逐项登记分数和名次，只分甲、乙、丙三等，我立刻懈怠了不少。我心里明白，功课背得不那么烂熟，练习里错上一两处，我照样稳稳落在甲等，那又何苦费那么大的劲？可要是每一点小错都可能断送我夺魁的机会，我就仔细得多了。当然，我知道大写‘**E**’的‘竞争’（Emulation）照时兴的说法一无是处，可依我看，人们实在小题大做。我上学那会儿，这全是友善的较量，同我争名次的姑娘个个是我最亲的伙伴。我相信我在这具新立的制度能兼收两法之长：每个姑娘为自己用功，她的分数同时也记在全班的账上；她若是偷懒，扯了全班的后腿，我希望同学们给她点厉害瞧瞧——就像板球场上大伙儿待‘黄油手’那样毫不留情，那可不是闹着玩的！”
+“竞争的坏处啦，为做事而做事啦，这些话说说总是动听的，”她向斯特朗小姐（Miss Strong）吐露心声，“可你不能指望孩子们凡事都拿大人的眼光去看。我承认，我自己当学生的时候，为了争全班第一，下过天大的苦功。后来母校改了章程，不再逐项登记分数和名次，只分甲、乙、丙三等，我立刻懈怠了不少。我心里明白，功课背得不那么烂熟，练习里错上一两处，我照样稳稳落在甲等，那又何苦费那么大的劲？可要是每一点小错都可能断送我夺魁的机会，我就仔细得多了。当然，我知道大写‘**E**’的‘竞争’（Emulation）照时兴的说法一无是处，可依我看，人们实在小题大做。我上学那会儿，这全是友善的较量，同我争名次的姑娘个个是我最亲的伙伴。我相信我这套新立的制度能兼收两法之长：每个姑娘为自己用功，她的分数同时也记在全班的账上；她若是偷懒，扯了全班的后腿，我希望同学们给她点厉害瞧瞧——就像板球场上大伙儿待‘黄油手’那样毫不留情，那可不是闹着玩的！”
 
 ===Original===
 The idea of each form constituting a club appealed to the school. It was far more interesting to be “Amazons” or “Cuckoos” than merely **Vb** or **IIIb**, and as awards were to be according to averages, it was thrilling to feel that girls of twelve could wrest away the silver cup from the hands of the very prefects themselves.
@@ -995,7 +995,7 @@ The girls were grateful for the latitude of the Handicraft class, for otherwise 
 “We must see that the old Coll. keeps up its reputation,” said Blossom Webster, the games captain. “Last year, when we had Lennie Peters and Sophy Aston, we did a thing or two, didn’t we? ‘What girl has done, girl can do!’ and we’ve just got to buck up and try.”
 “Rather!” agreed the team.
 ===Chinese===
-“那你就是个毛手毛脚的工人，老伙计，我帮不上什么忙，只能劝你去买‘Gresolvent’了。”
+“那你就是个毛手毛脚的工人，老伙计，我帮不上什么忙，只能劝你去买去污膏（Gresolvent）了。”
 姑娘们很感激手工课的这份宽松，不然她们几乎没有工夫来做玩具。学院的功课吃紧，有几项运动又是必修。曲棍球赛季已经开始，还同邻近几所学校约好了比赛。
 “咱们得守住老学院的名声，”运动队队长布洛瑟姆·韦伯斯特（Blossom Webster）说，“去年有莱妮·彼得斯（Lennie Peters）和索菲·阿斯顿（Sophy Aston）在，咱们好歹干出了点名堂，是不是？‘女生做到过的，女生就能做到！’咱们只消打起精神来，放手一搏。”
 “那还用说！”全队齐声应道。
@@ -1137,7 +1137,7 @@ Everything was now in perfect order; the teams were placed, and the umpire blew 
 > “爱你的表妹，
 > “诺拉·克利福德（Nora Clifford）。”
 
-## VIII An Unpleasant Experience / 八、一次不愉快的经历
+## VIII An Unpleasant Experience / 第八章 一次不愉快的经历
 
 
 ===Original===
@@ -1632,7 +1632,7 @@ Here was a situation! The four girls flew back to their dormitory in great haste
 “我知道圣诞节送护士小姐什么礼物了，”菲尔柔声嘀咕，“送一只体面的彩铁盒饼干，搁在她卧室里。可怜的人，夜里就再不会挨饿啦！”
 “*嘘！嘘——你们*倒是睡觉呀！”英格丽德加重了语气警告。
 
-## X The Whispering Stones / X 低语石
+## X The Whispering Stones / 第十章 低语石
 
 ===Original===
 The Saxon family had squeezed themselves and certain of their possessions into the little home at Wynch-on-the-Wold, and while flowers still bloomed in the garden and apples hung ripe on the trees it seemed a kind of continuation of their summer holiday; but as the novelty wore off, and stormy weather came on, their altered circumstances began to be more evident. Most of us can make a plucky fight against fate at first﻿—there had been something rather romantic about retiring to the bungalow﻿—but the plain prose of the proceeding was yet to come, and there were certainly many disadvantages to be faced. Mr. Saxon was worried about business affairs; he was a proud, sensitive man, and felt it a great “come down” to be obliged to resign Rotherwood, and the social position it had stood for, and confess himself to the world as one of the “newly poor.” It was humiliating to have to walk or take a tram where he had formerly used his car in fulfilling his professional engagements, hard not to be able to entertain his friends, and perhaps hardest of all to be obliged to refuse subscriptions to the numerous charities in the town where his name had always stood conspicuously upon the liberal list. His temper, never his strongest point, suffered under the test, and he would come home from Grovebury in the evenings tired out, moody and fretful, and inclined to find fault with everything and everybody.
@@ -1801,7 +1801,7 @@ The girls, aghast at the notion of a possible subsidence, made a hasty exit to t
 “你披着头发*好看*——真的，*真的*好看。”那天夜里，奎恩丽德坐在那儿抡着发刷梳睡前的头发，英格丽德对她说，“你也大可不必担心谁会把你错当成没长大的毛头丫头。嘿，前几天哈里·斯坎普顿（Harry Scampton）还当真问赫里沃德，你结了婚没有呢！对了，”她促狭地添了一句，“你可知道，我已经查明布劳顿先生的教名开头是‘*J*’。至于是‘约翰’（John）还是‘詹姆斯’（James），我可说不好！”
 “就算他叫约沙法（Jehosaphat），我也懒得管！”奎妮哼了一声，“我早就告诉过你，他一点儿也引不起我的兴趣！”
 
-## XI On Strike / 十一 罢课
+## XI On Strike / 第十一章 罢课
 
 ===Original===
 It was about this time that a general spirit of trouble and dissatisfaction seemed to creep into the school. How and where it started nobody knew, any more than one can trace the origin of influenza germs. There is no epidemic more catching than grumbling, however, and the complaint spread rapidly. It had the unfortunate effect of reacting upon itself. The fact that the girls were restive made the teachers more strict, and that in its turn produced fresh complaints. Miss Burd, careful for the cause of discipline, made a new rule that any form showing a record of a single cross for conduct would be debarred for a week from the use of the asphalt tennis-courts, a decidedly drastic measure, but one that in her opinion was necessary to meet the emergency.
@@ -2028,7 +2028,7 @@ All eyes were fixed on Lispeth as she ascended the platform. With her tall ample
 丽丝佩丝走上讲台时，所有的目光都聚在她身上。高挑丰润的身量，诚挚的蓝眼睛，浅色的头发，还有因肩负任务而兴奋得绯红的白皙面庞——她看上去是典型的英国姑娘，也作了一篇她心目中典型的英国式演讲。
 “我请你们大家来，”她开口时颇有几分腼腆，“是因为我想，近来学校里有了一些误会，我想尽可能把它们澄清。关于‘平等’的议论已经不少，你们中间还有人说，根本就不该设级长。我倒想弄清楚，你们所说的‘平等’究竟是什么意思？诚然，姑娘们的天资生来并不相等，然而每一个独立的心灵对群体都有自己的价值，绝不容白白浪费。检验一所学校的标准，不在于它培养出多少出挑的学生，而在于它*所有*的学生是否都准备好了去面对世界。我想，要做到这一点，唯有大家抱成团，尽力互相帮助。不过，无论哪个群体，总得有领头人。一支军队要是没有军官，很快就得散伙！级长和班代表正是被选出来做领头人的，维护她们的权威，理应是你们人人视为荣誉的事。我向你们保证，她们不是为自己谋好处，而是为学校谋好处。我听说低年级有一桩委屈：她们不能选举班代表进学校议会。唔——等她们年纪大些，自然就可以；那也是她们的一份盼头！不过有一项特权，我们现在就能够、也愿意交给她们。我们要成立彩虹联盟（Rainbow League）的低年级分部。我想，当她们全力以赴去帮助别人的时候，自会忘掉自己。卡莱尔说过：哪怕最木讷的苦工，一旦看见有机会去追求比幸福更高的东西，他身上也自藏着英雄的根苗。请别说我是在说教，因为我顶讨厌自命清高！只是我们大家原先都下了决心，要在‘战后的工作’里各尽一份力；倘若我们忘了，任凭学校的风气滑落——近来它确实*滑落*了——那就太可惜了。我相信，只要我们人人都把这事放在心上，就能把这股风气维持下去，高年级与低年级也能同心协力，不再有那些恶声恶气的口角。我们这些大姑娘也当过低年级，你们这些小不点儿有朝一日也会成为高年级——不妨这样想一想。我要说的就是这些了，只不过，愿意留下的低年级同学，现在就可以留下来，加入彩虹联盟低年级分部。我们想专门办一个剪贴簿联合会，伯德小姐说，她要为最好的剪贴簿设一个奖，也为最好的自制娃娃设一个奖。散学日那天，她还要办一个展览。”
 
-## XII The Rainbow League / 十二　彩虹联盟
+## XII The Rainbow League / 第十二章 彩虹联盟
 
 ===Original===
 Though Lispeth, in her agitation, had not said half the nice things she had intended to say, her little speech had good effect. It reminded the girls of some of the high ideals with which they had started the term, and which, like many high and beautiful things, were in danger of getting crowded out of the way by commoner interests. Everybody suddenly remembered the exhibition and sale which was to come off before Christmas, and made a spurt to send some adequate contribution. The juniors, flattered at having a special branch of their own of the Rainbow League, and time allotted in school to its work, dabbed away blissfully at scrapbook making, with gummy overalls and seccotiny fingers, but complacent faces. The prefects, with intent, dropped in when possible to admire the efforts.
@@ -2218,7 +2218,7 @@ There was a tremendous robing on the evening of January the ninth, with Mother a
 “你将来准是位顶呱呱的副牧师太太！”奎恩丽德笑着打包票，“我嘛，只好嫁个有钱人，衣裳什物全上伦敦置办。”
 “八成正好倒过来。”母亲断言，“站好，奎妮，你偏要这么扭来扭去，我可没法量准！”
 她嘴上说笑，其实正狠命按捺着不让自己发作。多少年来，她把“出道”的事盘算了一遍又一遍：早已认定要在罗瑟伍德开一场舞会，要专门从巴黎订做一件堪称杰作的礼服。那样从书房这茧壳里钻出来、蜕成社交界的一只蝴蝶，才叫风光。如今却在德斯蒙德太太的舞会上、穿着自家缝的裙子头一回以成人身份露面，与其说是“出道”，不如说是“渗出”。蝴蝶也分三六九等，她生怕自己这副模样，不像华贵的“红将军”（Red Admiral）或“彩装淑女”（Painted Lady），倒像那只平平无奇的“菜粉蝶”（Common White Cabbage）。若不是立过新年的决心，她的失落多少会漏出些痕迹来，可她硬是勇敢地把这桩心事锁在了自己肚里。家里人固然知道她不情愿去，却只当她害臊。母亲做梦也没猜到真正的缘由。
-一月九日晚上，家里上演了一场盛大的着装仪式，母亲和英格丽德充当贴身侍女，““孤儿””在旁边打转，一会儿要递针、一会儿要端热水，就盼着能偷看一眼。一切停当，萨克森太太退后一步端详成果，那神气俨然一位搁下画笔的画家。头一个小闺女长大成人、出落成小姐，是做母亲的生平一件大事。今晚，奎恩丽德就要下水启航，驶入社交的河流了。挑剔地看，她的模样也叫人满意：新裙子虽够不上时装图版的水准，却着实衬她，把白皙姣好的脸庞、莹洁的脖颈和一圈圈亮泽的亚麻色头发都托了出来。
+一月九日晚上，家里上演了一场盛大的着装仪式，母亲和英格丽德充当贴身侍女，“孤儿”在旁边打转，一会儿要递针、一会儿要端热水，就盼着能偷看一眼。一切停当，萨克森太太退后一步端详成果，那神气俨然一位搁下画笔的画家。头一个小闺女长大成人、出落成小姐，是做母亲的生平一件大事。今晚，奎恩丽德就要下水启航，驶入社交的河流了。挑剔地看，她的模样也叫人满意：新裙子虽够不上时装图版的水准，却着实衬她，把白皙姣好的脸庞、莹洁的脖颈和一圈圈亮泽的亚麻色头发都托了出来。
 
 ===Original===
 “Your gloves and shoes and stockings are all right, and you’ve got a nice handkerchief, and your fan,” reviewed Mother, wrapping an evening cloak round her handiwork. “Goodbye, my bird! Enjoy yourself, and don’t be silly and shy.”
@@ -2251,7 +2251,7 @@ If only she had known people better, and the atmosphere had not seemed so stiff 
 ===Chinese===
 “喂，可惜我的舞伴卡排满了！真想跟你跳上一支！”走出晚餐厅时，他怅然地低声说。
 倘若她认得的人多一些，气氛不那么僵硬拘谨，她自己又没这么可怜地怕生，奎恩丽德本可以玩得尽兴。眼下，她开始一个钟头一个钟头地数着熬。趁舞伴卡上一段没人理的空当，她信步踱进了花房。彩灯掩映在棕榈与花丛之间，望去俨然仙境。显然另有一人也在受用这番美景——听见动静，那人像被当场拿住似的，颇有几分心虚地转过身来；一见是她，才松了口气，绽开笑容。
-“我还当是哪位女主人来抓我回去尽义务呢，”他坦白道，“我跳舞笨得像头熊，便躲进这儿来了。看来你不记得我了，咱们从前见过——在红岭古冢（Red Ridge Barrow）。我叫布罗滕（Broughten）。”
+“我还当是哪位女主人来抓我回去尽义务呢，”他坦白道，“我跳舞笨得像头熊，便躲进这儿来了。看来你不记得我了，咱们从前见过——在红岭古冢（Red Ridge Barrow）。我叫布劳顿（Broughten）。”
 “哎呀，当然记得！你拿着一截蜡烛，领我们进了坟丘里头。我本该一眼认出你的，只是——你这模样变得太不一样了——”
 “穿上晚礼服了嘛！你也是；可我还是一眼就认出了你。哎，”他忽然过意不去，“我是不是耽误你赴舞伴的约了？”
 
@@ -2297,7 +2297,7 @@ When Quenrede, sometime about five o’clock in the morning, tried to creep stea
 “不管怎么说，你总算‘出道’了！”英格丽德心满意足地说着，缩回鸭绒被底下。
 “哦，是啊，我千真万确是‘出’了。”奎恩丽德喃喃道。
 
-## XIV The Peephole / XIV 窥孔
+## XIV The Peephole / 第十四章 窥孔
 
 ===Original===
 The Foursome League met in Dormitory 2 after the holidays with much clattering of tongues. Each wanted to tell her own experience, and they all talked at once. Fil had a new way of doing her hair, and gave the others no peace till they had duly realized and appreciated it. Verity had been bridesmaid to a cousin, and wished to give full details of the wedding; Nora had played hockey in a Scotch team against a Ladies’ Club, and had been promised ten minutes in an aeroplane, but the weather had been too stormy for the flight; the disappointment﻿—when she happened to remember it﻿—quite weighed down her spirits.
@@ -2352,7 +2352,7 @@ The College was erected upon a plot of land which had originally been part of th
 “Why, no more do I, now you mention it.”
 “Perhaps he’s slipped across to his cottage to have his tea!”
 ===Chinese===
-学院建在一块地上，那地段原是修道院庭园的一部分。昔日圣比杜尔夫（St. Bidulph’s）修士们，连同毗邻的圣马利亚（St. Mary’s）女修道院里的修女们住过的那些古老屋宇，早就被一扫而空，只余几堵残墙标出旧址。所幸修道院的中殿逃过劫难，至今仍作教区教堂使用——尽管原本秀美的圣坛和耳堂，早叫亨利八世（Henry the Eighth）的专员们砸毁了。从学校到修道院不过几百码，伯德小姐一口应允，让她们替林顿医生把乐谱送过去，搁在管风琴上。两个人还都是头一回趁没有礼拜的当口走进这座教堂，便好奇地四下打量。管风琴上了锁，不然英格丽德说什么也抵不住诱惑，非要按按那迷人的音栓和踏板不可。她试着去掀罩着琴键的盖子，却没有掀动。
+学院建在一块地上，那地段原是修道院庭园的一部分。昔日圣比杜尔夫（St. Bidulph’s）修士们，连同毗邻的圣玛丽（St. Mary’s）女修道院里的修女们住过的那些古老屋宇，早就被一扫而空，只余几堵残墙标出旧址。所幸修道院的中殿逃过劫难，至今仍作教区教堂使用——尽管原本秀美的圣坛和耳堂，早叫亨利八世（Henry the Eighth）的专员们砸毁了。从学校到修道院不过几百码，伯德小姐一口应允，让她们替林顿医生把乐谱送过去，搁在管风琴上。两个人还都是头一回趁没有礼拜的当口走进这座教堂，便好奇地四下打量。管风琴上了锁，不然英格丽德说什么也抵不住诱惑，非要按按那迷人的音栓和踏板不可。她试着去掀罩着琴键的盖子，却没有掀动。
 “他怎么就不肯留着敞开呢！”她叹了口气。
 “可你琴声一响，司事立刻就会急匆匆赶过来的。”薇丽蒂说。
 “我怎么没瞧见司事的影儿。”
@@ -2409,7 +2409,7 @@ The pair spying through the fretwork above also judged it expedient to beat a ha
 “可不是嘛！尤其是逮住了埃格伯特老兄。等我在全家面前把这桩抖搂出来，瞧他那份窘样！不过——我说不准要不要*说*呢！我想还是先按下不表，往后他招我惹我的时候，手里也好有个把柄。对，这样才更有意思，真的。我可以神神秘秘地暗示，说我知道他的一个秘密，保管让他猜得心痒难熬。要说他的眼光嘛，我可不敢恭维。奎妮就烦透了伯特兰家那几个姑娘。我同她们连话都没搭过一句，可也没什么好印象。瞧，你裙子上的灰简直*死活*掸不掉啊，薇丽蒂！”
 “那就先这样吧，回头我再用衣刷刷一刷。别再操心啦。听，修道院的钟敲五点了！幸好快了几分钟，可咱们也得撒腿就跑，不然吃茶点就要迟到啦！”
 
-## XV Brotherly Breezes / XV 兄长的和风
+## XV Brotherly Breezes / 第十五章 兄长的和风
 
 ===Original===
 There was no doubt that Egbert was the odd one in the Saxon family. He had inherited a testy strain of temper, and was frequently most obstinate and perverse. It was unfortunate that he was an articled pupil in his father’s office, for he fretted and tried Mr. Saxon far more than Athelstane would have done in the circumstances. Egbert’s saving quality was his intense love for his mother. Her influence held him steadily to his work, and smoothed over many difficult situations. He was apt to quarrel with Quenrede, but he had a soft corner for Ingred, and sometimes made rather a pet of her.
@@ -2418,9 +2418,9 @@ A few days after the incident at the Abbey he turned up at school, to her immens
 “Well, a fellow’s always got a decent sister to take about, anyway,” he replied enigmatically, a remark over which Ingred pondered, but could not fathom.
 ===Chinese===
 毫无疑问，埃格伯特（Egbert）是萨克森（Saxon）家最与众不同的一员。他身上承继了一脉急躁的性子，常常固执得近乎乖戾。不巧他正在父亲的事务所里当见习生，惹得萨克森先生烦心劳神，比换作阿特尔斯坦（Athelstane）处在同样境地要多得多。埃格伯特的可取之处，在于他对母亲一腔深切的爱恋。母亲的影响使他安守职分，也替他弥缝了多少为难的场面。他动不动就跟奎恩丽德（Quenrede）拌嘴，对英格丽德（Ingred）却存着一片偏爱，有时简直把她当小宝贝一般娇宠。
-修道院（the Abbey）事件过后没几天，他竟出现在学校里，让英格丽德惊诧不已——他向伯德（Burd）小姐请了假，要带她出去到一家咖啡馆吃茶点。自打英格丽德进了寄宿宿舍，这就是他许下的一桩旧诺，只是迟迟不见动静，拖得她渐渐把它当作家中长辈常许的那种"饼皮诺言"——随口一许，日后却永远腾不出方便的工夫来兑现。整个秋季学期，她隔三差五就要提醒埃格伯特一回，末了只得认作"没指望的事"，撒手不管了。如今竟看见他候在伯德小姐的书房里，只等领她去阿尔罕布拉（Alhambra）茶室，恍如童话成了真。她一溜烟跑开，就着眼前的条件把自己拾掇到十二分的妥帖，随即笑吟吟地重新露面。天天在同一张挤满姑娘的长桌旁吃茶，这顿饭难免吃得腻味；如今换到一间欢快的东方厅堂里——摩尔式的装潢、软和奢侈的扶手椅，角落里还搭着一方小台，乐师们正在台上献一场顶好的音乐会——真是叫人欢喜的新鲜调剂。英格丽德倚着绣花靠垫，吃着覆满粉红糖霜的小蛋糕，听完一支小提琴独奏，又听几支迷人的歌曲，一面望着邻座小桌旁满座谈笑的宾客。只同埃格伯特两个人出来，实在快活，让她觉得自己几乎长成了大人。何况他这天手面阔绰得出奇：蛋糕尽管点，不限份数；下楼时他还在柜台前驻足，给她买了一盒巧克力，外加一大包爱丁堡软糖。他甚至更进一步——两人绕着广场散步，往一家精品铺子的橱窗里张望时，他叫她自己挑一件生日礼物；她选中一只摩洛哥皮手提包，那正是她此刻梦想的极顶，他也和和气气地一口应承。在学院大门口同他分手时，她心里感激到了极点。这才真有几分哥哥的样子呢！
-"你实在太够意思啦！"她向他打包票。
-"唉，反正一个男人身边总得有个像样的妹妹，好带着出门。"他回答得没头没脑，这句话英格丽德琢磨了又琢磨，也没琢磨出个所以然来。
+修道院（the Abbey）事件过后没几天，他竟出现在学校里，让英格丽德惊诧不已——他向伯德（Burd）小姐请了假，要带她出去到一家咖啡馆吃茶点。自打英格丽德进了寄宿宿舍，这就是他许下的一桩旧诺，只是迟迟不见动静，拖得她渐渐把它当作家中长辈常许的那种“饼皮诺言”——随口一许，日后却永远腾不出方便的工夫来兑现。整个秋季学期，她隔三差五就要提醒埃格伯特一回，末了只得认作“没指望的事”，撒手不管了。如今竟看见他候在伯德小姐的书房里，只等领她去阿尔罕布拉（Alhambra）茶室，恍如童话成了真。她一溜烟跑开，就着眼前的条件把自己拾掇到十二分的妥帖，随即笑吟吟地重新露面。天天在同一张挤满姑娘的长桌旁吃茶，这顿饭难免吃得腻味；如今换到一间欢快的东方厅堂里——摩尔式的装潢、软和奢侈的扶手椅，角落里还搭着一方小台，乐师们正在台上献一场顶好的音乐会——真是叫人欢喜的新鲜调剂。英格丽德倚着绣花靠垫，吃着覆满粉红糖霜的小蛋糕，听完一支小提琴独奏，又听几支迷人的歌曲，一面望着邻座小桌旁满座谈笑的宾客。只同埃格伯特两个人出来，实在快活，让她觉得自己几乎长成了大人。何况他这天手面阔绰得出奇：蛋糕尽管点，不限份数；下楼时他还在柜台前驻足，给她买了一盒巧克力，外加一大包爱丁堡软糖。他甚至更进一步——两人绕着广场散步，往一家精品铺子的橱窗里张望时，他叫她自己挑一件生日礼物；她选中一只摩洛哥皮手提包，那正是她此刻梦想的极顶，他也和和气气地一口应承。在学院大门口同他分手时，她心里感激到了极点。这才真有几分哥哥的样子呢！
+“你实在太够意思啦！”她向他打包票。
+“唉，反正一个男人身边总得有个像样的妹妹，好带着出门。”他回答得没头没脑，这句话英格丽德琢磨了又琢磨，也没琢磨出个所以然来。
 
 ===Original===
 She mentioned the jaunt at the family supper-table on Friday evening. To her immense surprise her innocent remark had somewhat the effect of a bomb. Mr. Saxon turned to his son with a sudden keen expression, as if he had convicted him of a crime. Mrs. Saxon’s face also was full of suppressed meaning, while Egbert colored furiously, looked thunderous at his sister, and relapsed into sulky silence. Poor Ingred felt that she had, quite unconsciously, put her foot in it, though how or why she could not tell. She said no more at the time, and when, afterwards, she ventured to refer again to the subject, she was so tremendously shut up that she saw clearly it was discreet to make no further inquiry. Plainly there was some tremendous quarrel between Egbert and his father, for they were barely on speaking terms.
@@ -2430,8 +2430,8 @@ Mr. Saxon threw out occasional inuendoes that caused his son finally to stump f
 ===Chinese===
 星期五晚上，她在全家的晚餐桌上提起了这趟出游。想不到她一句无心之言，效果竟不啻一枚炸弹。萨克森先生猛地转向儿子，神色陡然一凛，仿佛当场拿住了他的罪状。萨克森太太脸上也布满欲言又止的深意，埃格伯特则涨得满脸通红，恶狠狠地瞪了妹妹一眼，随即绷着脸闷进一腔怒气里。可怜的英格丽德只觉得自己在浑然不觉中闯了祸，却又说不上怎么闯的、为何闯的。她当时便不再多言；事后等她壮着胆子重提这个话头，又被劈头盖脸地堵了回来，她这才看清，识趣莫问才是上策。明摆着，埃格伯特同父亲正闹着一场非同小可的争执，父子俩几乎连话都不交谈了。
 萨克森先生时不时甩出几句含沙射影的话，终于惹得儿子蹬蹬蹬地冲出房间。萨克森太太走到哪儿都罩着一脸愁云；英格丽德去向奎恩丽德讨个明白，她也立时话锋一转，避得干净利落。家里的气氛憋闷得叫人难受：父子俩活像两只蓄足了电的莱顿瓶，随时都会放出电来。全凭母亲的影响，才挡住了一场家庭大雷雨。阿特尔斯坦似乎也深陷愁城。不过他倒乐意把苦水倒出来。
-"我还缺一大摞医学书，"他向妹妹吐苦水，"可爸爸说他弄不来，叫我自己设法对付。没有书，我*怎么*设法对付？上大学连像样的教科书都没有，那还上个什么劲？总不能一年到头跟人借吧。我若是考试砸了，那得怪他，怪不着我。天底下再找不出第二个像他这样全无道理可讲的人。我当然知道书贵、家里银根紧，可这些书我横竖*非*到手不可，不然干脆撂下医学别学了！"
-"穷字当头，真是苦透了！"奎恩丽德叹道，心里想着战前在罗瑟伍德（Rotherwood）的快活岁月——那时事事来得毫不费力，从来不必为撑起门户苦苦挣扎。
+“我还缺一大摞医学书，”他向妹妹吐苦水，“可爸爸说他弄不来，叫我自己设法对付。没有书，我*怎么*设法对付？上大学连像样的教科书都没有，那还上个什么劲？总不能一年到头跟人借吧。我若是考试砸了，那得怪他，怪不着我。天底下再找不出第二个像他这样全无道理可讲的人。我当然知道书贵、家里银根紧，可这些书我横竖*非*到手不可，不然干脆撂下医学别学了！”
+“穷字当头，真是苦透了！”奎恩丽德叹道，心里想着战前在罗瑟伍德（Rotherwood）的快活岁月——那时事事来得毫不费力，从来不必为撑起门户苦苦挣扎。
 
 ===Original===
 She talked the matter over afterwards with Ingred.
@@ -2440,9 +2440,9 @@ Ingred shook her head sadly. Wild ideas surged through her mind of disguising he
 “Sell Derry!” the idea, though she hated it, had taken possession of Ingred’s brain. He was the only thing she had that was of marketable value. To part with the poor little fellow would be like selling her birthright, but, after all, brothers came first, and how could Athelstane study without books? Something Mother had said the other day clamored in her memory. “If we’ve lost our fortune we’ve got our family intact, and we must stick tight together, and be ready to make sacrifices for one another.” Ingred had quite made up her mind. She put on her hat, took Derry from his cozy place by the kitchen fire, kissed his nose, and, carrying him in her arms, walked to the next-door house, rang the bell, and asked to see Mr. Hardcastle.
 ===Chinese===
 事后，她同英格丽德细谈了这件事。
-"要是我能帮上一把就好了！"她哀声叹道，"我常常想，不如出门去挣几个钱，可妈妈身子骨不强，家里的事实在大半都落在我身上。我若一走了之，只把'孤儿'（The Orphan）留在她身边，不出两个星期她就得累倒在床上。如今她已经揽下太多的事了。咱们怎样才能给阿特尔斯坦弄出买书的钱来呢？宁死也开不了口向朋友们去借！"
-英格丽德黯然摇头。种种狂想在她脑海里翻腾：乔装改扮，上街去替人扫马路——传闻里可是有靠这行发了财的扫路人——或者登银幕同查理·卓别林（Charlie Chaplin）一较高下；只是对一个十六岁的姑娘家来说，这些主意怎么掂量都不大切实。于是奎恩丽德的问题，她终究没能作答。直到星期六傍晚时分，一个了不起的主意才翩然而至。了不起——却又沉重得让她单是想到那个念头，便不由得缩了一缩。仿佛有个心底的声音在对她说："把德里（Derry）卖掉！"要知道，猎狐㹴德里是她名实相副的私产，两年前由一位表哥当生日礼物送给了她。它出身获奖名种，还随身附来了血统证书。它是只伶俐神气的小家伙，在家中也大体得宠，只是有时管不住自己，爱往最好的椅子上一跳，把毛留在坐垫上，为此没少挨责备。英格丽德从来不曾特别觉得德里值钱，直到上星期哈德卡斯尔（Hardcastle）先生留意到它。同毗邻而居的那位一板一眼的老先生，两家的关系早已相当冷淡，起因是那桩不幸的插曲：赫里沃德（Hereward）一不留神，把浇花喷水器里的水一股脑儿喷了他一脸。此后一连数月，老先生刻意躲着他们：路上万一狭路相逢，他必定煞有介事地把牧羊犬唤开；若在园门附近撞见，他更是闪身遁入自家院子。可是大约圣诞节前后的一天，那条名叫萨姆（Sam）的牧羊犬——一条轻浮没脑、见了过路车辆就要无缘无故吠上几声的狗——把看守主人产业的职责发挥过了头，一头撞上了一辆疾驰而过的汽车。汽车懒得停车，等它驶出一百码开外，萨姆才自己爬起来，三条腿一瘸一拐，把流血的爪子递给心慌意乱的主人过目。所幸阿特尔斯坦从自家平房的花园里目睹了这场事故，好撒玛利亚人一般上前相助。他那点粗浅的外科知识正好派上用场，利利索索地把伤腿接好，用夹板和石膏包扎妥当。此后隔着树篱，关于病号病情的探问你来我往，等到绷带终于拆除，道贺也随之而来。老哈德卡斯尔先生道谢时言辞已颇见亲热，有一天在园门口撞见英格丽德带着德里，还主动搭话说："你家那只猎狐㹴是条好狗，错不了，落到懂狗的行家手里，还值得上几个钱呢！"
-"把德里卖掉！"这个念头虽令她憎恶，却已牢牢占住了英格丽德的头脑。她的东西里，唯有它是市面上拿得出手的值钱货。同这小可怜分手，无异于卖掉自己的生来权利；可是话说回来，哥哥们终究排在头里，没有书，阿特尔斯坦拿什么用功？母亲前几天说的一句话，此刻在她记忆里嗡嗡作响："家产虽然丢了，一家人却一个不缺，咱们必须紧紧抱成一团，随时甘愿为彼此牺牲。"英格丽德主意已定。她戴上帽子，把德里从厨房炉火边它那处舒舒服服的窝里抱出来，亲了亲它的鼻子，将它搂在怀中，走到隔壁那户人家，按了门铃，求见哈德卡斯尔先生。
+“要是我能帮上一把就好了！”她哀声叹道，“我常常想，不如出门去挣几个钱，可妈妈身子骨不强，家里的事实在大半都落在我身上。我若一走了之，只把‘孤儿’（The Orphan）留在她身边，不出两个星期她就得累倒在床上。如今她已经揽下太多的事了。咱们怎样才能给阿特尔斯坦弄出买书的钱来呢？宁死也开不了口向朋友们去借！”
+英格丽德黯然摇头。种种狂想在她脑海里翻腾：乔装改扮，上街去替人扫马路——传闻里可是有靠这行发了财的扫路人——或者登银幕同查理·卓别林（Charlie Chaplin）一较高下；只是对一个十六岁的姑娘家来说，这些主意怎么掂量都不大切实。于是奎恩丽德的问题，她终究没能作答。直到星期六傍晚时分，一个了不起的主意才翩然而至。了不起——却又沉重得让她单是想到那个念头，便不由得缩了一缩。仿佛有个心底的声音在对她说：“把德里（Derry）卖掉！”要知道，猎狐㹴德里是她名实相副的私产，两年前由一位表哥当生日礼物送给了她。它出身获奖名种，还随身附来了血统证书。它是只伶俐神气的小家伙，在家中也大体得宠，只是有时管不住自己，爱往最好的椅子上一跳，把毛留在坐垫上，为此没少挨责备。英格丽德从来不曾特别觉得德里值钱，直到上星期哈德卡斯尔（Hardcastle）先生留意到它。同毗邻而居的那位一板一眼的老先生，两家的关系早已相当冷淡，起因是那桩不幸的插曲：赫里沃德（Hereward）一不留神，把浇花喷水器里的水一股脑儿喷了他一脸。此后一连数月，老先生刻意躲着他们：路上万一狭路相逢，他必定煞有介事地把牧羊犬唤开；若在园门附近撞见，他更是闪身遁入自家院子。可是大约圣诞节前后的一天，那条名叫萨姆（Sam）的牧羊犬——一条轻浮没脑、见了过路车辆就要无缘无故吠上几声的狗——把看守主人产业的职责发挥过了头，一头撞上了一辆疾驰而过的汽车。汽车懒得停车，等它驶出一百码开外，萨姆才自己爬起来，三条腿一瘸一拐，把流血的爪子递给心慌意乱的主人过目。所幸阿特尔斯坦从自家平房的花园里目睹了这场事故，好撒玛利亚人一般上前相助。他那点粗浅的外科知识正好派上用场，利利索索地把伤腿接好，用夹板和石膏包扎妥当。此后隔着树篱，关于病号病情的探问你来我往，等到绷带终于拆除，道贺也随之而来。老哈德卡斯尔先生道谢时言辞已颇见亲热，有一天在园门口撞见英格丽德带着德里，还主动搭话说：“你家那只猎狐㹴是条好狗，错不了，落到懂狗的行家手里，还值得上几个钱呢！”
+“把德里卖掉！”这个念头虽令她憎恶，却已牢牢占住了英格丽德的头脑。她的东西里，唯有它是市面上拿得出手的值钱货。同这小可怜分手，无异于卖掉自己的生来权利；可是话说回来，哥哥们终究排在头里，没有书，阿特尔斯坦拿什么用功？母亲前几天说的一句话，此刻在她记忆里嗡嗡作响：“家产虽然丢了，一家人却一个不缺，咱们必须紧紧抱成一团，随时甘愿为彼此牺牲。”英格丽德主意已定。她戴上帽子，把德里从厨房炉火边它那处舒舒服服的窝里抱出来，亲了亲它的鼻子，将它搂在怀中，走到隔壁那户人家，按了门铃，求见哈德卡斯尔先生。
 
 ===Original===
 She found the old gentleman in a cozy dining-room, seated by a cheery fire, and reading the evening paper. He looked a little astonished when she was ushered in, but received her politely, as if it was quite a matter of course for a young lady, hugging a dog, to pay him an afternoon visit.
@@ -2452,7 +2452,7 @@ Mr. Hardcastle, evidently much electrified, knitted his bushy eyebrows in thoug
 ===Chinese===
 老先生正在一间暖融融的餐室里，坐在旺腾腾的炉火边读晚报。英格丽德被领进来时，他面露几分讶色，却仍彬彬有礼地接待了她，仿佛一位年轻小姐抱着一条狗来对他作午后拜访，本是天经地义、不足为奇的事。
 英格丽德把德里放到炉前地毯上，在让给她的扶手椅里落座，心头怦怦直跳，满脸红得灼热，开门见山便谈正事，打听有没有可能寻到一位有意购入纯种猎狐㹴的行家。
-"血统证书就在我手上，"她末了说，"它实在是个可心的小家伙。您要是知道有谁想买，劳驾告诉我一声，我就感激不尽了！"
+“血统证书就在我手上，”她末了说，“它实在是个可心的小家伙。您要是知道有谁想买，劳驾告诉我一声，我就感激不尽了！”
 哈德卡斯尔先生显然大大吃了一惊，浓密的眉毛拧作一团，嘴也抿得像粒纽扣。
 
 ===Original===
@@ -2461,8 +2461,8 @@ Mr. Hardcastle, evidently much electrified, knitted his bushy eyebrows in thoug
 And then to her extreme annoyance, her brimming eyes overflowed, and she burst into stifled sobs.
 The old gentleman shot his lips in and out in mingled consternation and sympathy.
 ===Chinese===
-"格罗夫伯里有位兽医，前些日子还同我说想弄一条，可我昨天见着他，他说刚买下一条，这条路走不通喽！你不妨去翻翻《集市》（The Bazaar）上的广告。它瞧着是条机灵的小家伙。你干吗这样火燎眉毛地要脱手？咬死人家鸡了？"
-"不，"英格丽德说着，脸红得更透了，"不是那回事——我自然不想卖它——只是——只是——"
+“格罗夫伯里有位兽医，前些日子还同我说想弄一条，可我昨天见着他，他说刚买下一条，这条路走不通喽！你不妨去翻翻《集市》（The Bazaar）上的广告。它瞧着是条机灵的小家伙。你干吗这样火燎眉毛地要脱手？咬死人家鸡了？”
+“不，”英格丽德说着，脸红得更透了，“不是那回事——我自然不想卖它——只是——只是——”
 接着，让她恼恨到了极点的是，她盈眶的泪水竟一涌而出，压低的呜咽顿时决了堤。
 老先生把嘴唇一嘬一咂，又是着慌，又是心疼。
 
@@ -2472,10 +2472,10 @@ It was, of course, a most unorthodox thing for Ingred to blurt out family affair
 “My dear little girl, you needn’t part with your dog. I believe I can lend your brother all the medical books he wants.”
 “You! But you’re not a doctor?” exclaimed Ingred.
 ===Chinese===
-"得啦！得啦！得啦！"他嚷道，"别哭！千万千万别哭！告诉我，这究竟是怎么一回事？"
+“得啦！得啦！得啦！”他嚷道，“别哭！千万千万别哭！告诉我，这究竟是怎么一回事？”
 话说回来，英格丽德这样口没遮拦地抖落家事，实在是桩大大不合规矩的事，爸爸妈妈若是得知，也自会名正言顺地动怒。怎奈她生性冲动，又没什么处世的心眼，况且哈德卡斯尔先生瞧着满面慈和，情急之下，她便把阿特尔斯坦如何急需书籍、自己又打算如何救急，一股脑儿说了出来。老先生静静地坐了片刻，凝视着炉火，然后才开口，语气极其温厚慈和：
-"亲爱的小姑娘，你用不着同你的狗分开。你哥哥要的那些医学书，我想我能尽数借给他。"
-"您！可您又不是大夫呀？"英格丽德失声惊呼。
+“亲爱的小姑娘，你用不着同你的狗分开。你哥哥要的那些医学书，我想我能尽数借给他。”
+“您！可您又不是大夫呀？”英格丽德失声惊呼。
 
 ===Original===
 “No, but my boy was studying medicine at Birkshaw. He had just passed his intermediate M.B. when he was called up. I’ve got all his books. He won’t want them again now. He was flying over the German lines, and his machine crashed down. One comfort, he was killed instantly! He had always hoped he’d never be taken prisoner. I think he’d have liked his books to be put to some use. I’ll hunt them out, and send them across to your brother, and the microscope, and any other things I can find. He may just as well have them.”
@@ -2483,10 +2483,10 @@ There was a huskiness in the old gentleman’s voice, but he coughed it away.
 “I don’t know how to thank you!” stammered Ingred.
 “I don’t want any thanks. It’s only a neighborly act. Take your dog home, and say nothing about all this. I’ll write to your brother. I wonder I never thought about it before!”
 ===Chinese===
-"不是，不过我的儿子从前在伯克肖（Birkshaw）攻读医学。他刚通过医学学士的中期考试，就奉召入伍了。他那些书全在我这里，往后他用不着了。他是在德军防线上空飞行时，飞机坠毁的。唯一堪以自慰的是，他当场就去了，没有受苦！他生前一直巴望着自己千万别被俘。我想，他也乐意让这些书派些用场。我把它们寻出来，连同一架显微镜，还有我翻检得到的别的物件，一齐给你哥哥送去。他只管拿去用好了。"
+“不是，不过我的儿子从前在伯克肖（Birkshaw）攻读医学。他刚通过医学学士的中期考试，就奉召入伍了。他那些书全在我这里，往后他用不着了。他是在德军防线上空飞行时，飞机坠毁的。唯一堪以自慰的是，他当场就去了，没有受苦！他生前一直巴望着自己千万别被俘。我想，他也乐意让这些书派些用场。我把它们寻出来，连同一架显微镜，还有我翻检得到的别的物件，一齐给你哥哥送去。他只管拿去用好了。”
 老先生的嗓音里带着一层沙哑，却被他一声咳嗽掩了过去。
-"我真不知道该怎样谢您才好！"英格丽德讷讷地说。
-"我不要任何答谢。这不过是街坊邻里的一点情分。把你的狗带回家去，这些事只字也别提。我会写信给你哥哥。真是奇了，我先前怎么就从没想起这层！"
+“我真不知道该怎样谢您才好！”英格丽德讷讷地说。
+“我不要任何答谢。这不过是街坊邻里的一点情分。把你的狗带回家去，这些事只字也别提。我会写信给你哥哥。真是奇了，我先前怎么就从没想起这层！”
 
 ===Original===
 Mr. Hardcastle was as good as his word, for next Monday evening quite a large consignment arrived for Athelstane, with a note offering the loan of books and microscope if they would be of any service in his medical studies.
@@ -2495,7 +2495,7 @@ But on that point none of the family could enlighten him, for only Ingred and De
 When the household was reunited for next weekend, the clouds had cleared from Athelstane’s horizon, but seemed to have settled more darkly than ever round Egbert. There was a horrible feeling of impending storm in the home atmosphere. It lent a constraint to conversation at meals, and put an effectual stopper on the fun which generally circulated round the fireside. It was all the more uncomfortable because nobody voiced the cause.
 ===Chinese===
 哈德卡斯尔先生言出必行。下星期一晚上，一批分量可观的邮包便送到了阿特尔斯坦手上，随附一纸便条，言明那批书籍与显微镜倘于医学研读有所裨益，悉听取用。
-"哎呀，这些恰恰就是我最想要的书啊！"那位青年喜不自胜地嚷道，"他多够意思啊！地道的大好人！我说，你们想想，他这可真是好到顶了！真不知道是哪阵风，把这个念头吹进了他的脑袋？"
+“哎呀，这些恰恰就是我最想要的书啊！”那位青年喜不自胜地嚷道，“他多够意思啊！地道的大好人！我说，你们想想，他这可真是好到顶了！真不知道是哪阵风，把这个念头吹进了他的脑袋？”
 可在这一点上，全家没有一个能替他解惑，因为只有英格丽德和德里知道底细；英格丽德人在学校，德里呢，身为哑口生灵，发表高见全凭汪汪两声。
 等到下一个周末全家重新团聚，阿特尔斯坦天边的阴云已经散尽，埃格伯特四周的乌云却仿佛聚得更浓更黑了。家宅的氛围里悬着一种大雷雨将临的可怕预感。饭桌上的谈话因此添了几分局促，往常围炉流转的欢笑也被结结实实地堵住了。尤其难受的是，这场祸事的根由，谁也不肯出口。
 
@@ -2505,9 +2505,9 @@ It had been wet, and, though a detachment of them had ventured to church in wate
 Ingred drew great breaths of sweet-scented wet air, and, with almost the same instinct as the thrush, broke into “Thank God for a Garden!” the song that Mother loved to hear Quenrede sing in the evenings when the day’s work was over.
 Delightful and refreshing and soothing as Nature may be, however, it is rather a wet business to stand admiring crocuses in the streaming rain, so Ingred made a dash through the dripping bushes to the cycle-shed. If she had calculated upon finding solitude here she was disappointed. It was occupied already. Egbert, looking as gloomy as Hamlet, was tinkering with the motor-bicycle. He greeted his sister with something between a sigh and a grunt, whistled monotonously for a moment or two, then burst into confidence.
 ===Chinese===
-"爸爸一脸说不出的阴郁，妈妈明摆着愁得要死，埃格伯特活脱脱是怄气二字成了精，奎妮（Queenie）死活不肯说，阿特尔斯坦和赫里沃德要么不知情、要么不当回事，可这事也惹得他们心烦。摊上这么一家人，叫人怎么办才好？"星期日下午，英格丽德暗自思忖。
+“爸爸一脸说不出的阴郁，妈妈明摆着愁得要死，埃格伯特活脱脱是怄气二字成了精，奎妮（Queenie）死活不肯说，阿特尔斯坦和赫里沃德要么不知情、要么不当回事，可这事也惹得他们心烦。摊上这么一家人，叫人怎么办才好？”星期日下午，英格丽德暗自思忖。
 那天下过雨，虽说有一小队人马披上雨衣，壮着胆子去了教堂，往常排遣闷气的安全阀——去荒原散步——却使不上了。星期日下午，七口人挤在一幢小房子里，似乎你碍着我、我绊着你。父亲在餐室里打盹；母亲、阿特尔斯坦和赫里沃德守在客厅里，不住从各自的书里挑出妙句互相念叨，你打断我、我打断你；英格丽德——她最不愿意读到兴头上，为着《小访客》（The Young Visiters）或《巴黎速写》（Parisian Sketches）的精彩段落，搁下手中的《红花侠》（The Scarlet Pimpernel）——便躲进卧室寻个清静，谁知卧室窗帘低垂，奎恩丽德正犯着厉害的头痛，想躺下歇歇。家里竟寻不出一个舒坦的角落，于是她套上厚外套，把书揣进口袋，沿着花园走下去，坐进了车棚。即便是雨天，户外也别有可喜之处：醋栗丛下探出一簇簇紫的黄的番红花；百合把绿莹莹的脑袋顶出土来；红花茶藨子正鼓胀起花蕾；一丛丛多花报春夸耀着淡紫与橙黄的花朵；背风的墙根下，居然还有几朵早开的紫罗兰，那股清新甜润的香气，恰似春天的第一口呼吸。光秃秃的梨树上，一只槲鸫冒着雨意气昂扬地放声歌唱；歌鸫嗓音更见婉转，时而啭出一两声呼哨；在园中盘桓了一整冬的知更鸟，正贴着墙上的常春藤起劲地刨虫子，她走近了都懒得振翅飞开。
-英格丽德深深吸着几口馥郁的湿润空气，凭着与鸫鸟如出一辙的本能，扬声唱起了《感谢上帝赐予花园！》（"Thank God for a Garden!"）——这首歌，正是母亲最爱在一天劳碌既毕的晚间，听奎恩丽德唱起的那一支。
+英格丽德深深吸着几口馥郁的湿润空气，凭着与鸫鸟如出一辙的本能，扬声唱起了《感谢上帝赐予花园！》（“Thank God for a Garden!”）——这首歌，正是母亲最爱在一天劳碌既毕的晚间，听奎恩丽德唱起的那一支。
 大自然尽管赏心、怡神、熨帖人心，可要顶着一倾如注的雨站在那儿赞叹番红花，终究是桩落汤的营生，于是英格丽德一个箭步穿过滴水的灌木，冲进了车棚。她若指望在这里寻得幽静，那可要失望了——棚里早有了主。埃格伯特正俯身修理他那辆摩托车，那副愁容活像哈姆雷特（Hamlet）再世。他迎接妹妹的那一声，介于叹息与闷哼之间，又单调地吹了一两声口哨，便豁然掏起了心窝子。
 
 ===Original===
@@ -2516,10 +2516,10 @@ Delightful and refreshing and soothing as Nature may be, however, it is rather a
 “Yes, I’m about fed up with life. If it weren’t for the little Mater I’d have cleared out before this. Perhaps she’ll miss me, but I don’t know that anybody else will, and I don’t care!”
 “How about Miss Bertrand?” asked Ingred, obeying a sudden impulse of mischief.
 ===Chinese===
-"听我说，英格丽德；这种日子我再也挨不下去了。真想回军队去！我满心想索性把这一摊子全撂下，重新入伍！"
-"当真糟到这个地步了？"英格丽德问。
-"当真，这日子我算是受够了。若不是为了亲爱的老妈，我早拂袖走人了。她兴许会惦记我；还有谁会惦记，我可不敢保，我也无所谓！"
-"那伯特兰（Bertrand）小姐呢？"英格丽德一阵顽皮心起，脱口问道。
+“听我说，英格丽德；这种日子我再也挨不下去了。真想回军队去！我满心想索性把这一摊子全撂下，重新入伍！”
+“当真糟到这个地步了？”英格丽德问。
+“当真，这日子我算是受够了。若不是为了亲爱的老妈，我早拂袖走人了。她兴许会惦记我；还有谁会惦记，我可不敢保，我也无所谓！”
+“那伯特兰（Bertrand）小姐呢？”英格丽德一阵顽皮心起，脱口问道。
 
 ===Original===
 Egbert flung down a spanner, and turned to her the most astonished face in the world.
@@ -2528,9 +2528,9 @@ Ingred chuckled delightedly. To use her own schoolgirl expression, she felt she 
 “More than you imagine! Who went into the Abbey Church, I should like to know, and sat in a pew for ever so long, and looked tender nothings? Oh yes! *I* saw you, and a pretty sight it was, too!” she teased.
 ===Chinese===
 埃格伯特摔下扳手，向她转过一张世上再惊讶不过的脸。
-"倒要问问*你*知道伯特兰小姐些什么？"他质问道。
-英格丽德乐得咯咯直笑。用她自己那句学生腔来说，她觉得自己这回是"把他拿捏得死死的"。
-"比你想的多得多！我倒想请问，是谁进了修道院教堂，在座位上坐了老半天，眉来眼去、脉脉含情？哦没错儿！*我*可看见你了，那情形还真有一看呢！"她打趣道。
+“倒要问问*你*知道伯特兰小姐些什么？”他质问道。
+英格丽德乐得咯咯直笑。用她自己那句学生腔来说，她觉得自己这回是“把他拿捏得死死的”。
+“比你想的多得多！我倒想请问，是谁进了修道院教堂，在座位上坐了老半天，眉来眼去、脉脉含情？哦没错儿！*我*可看见你了，那情形还真有一看呢！”她打趣道。
 
 ===Original===
 Egbert was gazing at her as if he could scarcely believe his senses.
@@ -2539,8 +2539,8 @@ Egbert was gazing at her as if he could scarcely believe his senses.
 Egbert drew a long breath.
 ===Chinese===
 埃格伯特直愣愣地望着她，几乎不敢相信自己的耳目。
-"可是——可是——你当时在哪儿？"他结结巴巴地问。
-"就在窥孔里！"英格丽德炸雷似的嚷了出来，"从那儿能一眼望到教堂底下，你们进来我全瞧见了！这一手我可是攒到现在才亮出来！"
+“可是——可是——你当时在哪儿？”他结结巴巴地问。
+“就在窥孔里！”英格丽德炸雷似的嚷了出来，“从那儿能一眼望到教堂底下，你们进来我全瞧见了！这一手我可是攒到现在才亮出来！”
 埃格伯特长长地吸了一口气。
 
 ===Original===
@@ -2549,9 +2549,9 @@ Egbert drew a long breath.
 “No, he isn’t, he’s the one it’s most important should hear about it from a reliable witness whom he can believe. I don’t mind telling you about it now” (as Ingred expressed her astonishment in her face), “I’d got myself into a jolly old mess, and you’ll be able to clear me! It was this way; I slipped out from the office one afternoon for an hour, and went into the Abbey as you saw. Well, when I got back, somebody had been into Dad’s room during his absence, and a small sum of money was missing. He taxed me with taking it!”
 “*You!* But why you?” exclaimed Ingred indignantly.
 ===Chinese===
-"早知道就好了！"他缓缓地说，"英格丽德，别笑了！你不懂这里头的利害。听着，你愿不愿意去告诉爸爸，就说你看见我在那儿，还有这事发生的准确日子和钟点。这些你都记得住么？"
-"咦，这种事，爸爸不是你最不愿让他知道的人么？"英格丽德敛住了笑，正色道。
-"不，恰恰相反，这件事最要紧的，正是让他从一个他信得过的可靠证人嘴里听去。如今我不妨对你明说了"（见英格丽德面露讶色）"我把自己陷进了一团天大的乱麻，而你正好能替我解开！事情是这样的：一天下午，我从事务所溜出去个把钟头，进了修道院，这你是看见的。谁知等我回来，有人趁爸爸不在进过他的屋子，一小笔钱不见了。他咬定是我拿的！"
+“早知道就好了！”他缓缓地说，“英格丽德，别笑了！你不懂这里头的利害。听着，你愿不愿意去告诉爸爸，就说你看见我在那儿，还有这事发生的准确日子和钟点。这些你都记得住么？”
+“咦，这种事，爸爸不是你最不愿让他知道的人么？”英格丽德敛住了笑，正色道。
+“不，恰恰相反，这件事最要紧的，正是让他从一个他信得过的可靠证人嘴里听去。如今我不妨对你明说了”（见英格丽德面露讶色）“我把自己陷进了一团天大的乱麻，而你正好能替我解开！事情是这样的：一天下午，我从事务所溜出去个把钟头，进了修道院，这你是看见的。谁知等我回来，有人趁爸爸不在进过他的屋子，一小笔钱不见了。他咬定是我拿的！”
 “*你*！可为什么偏偏是你？”英格丽德愤然叫道。
 
 ===Original===
@@ -2560,10 +2560,10 @@ Egbert drew a long breath.
 “Yes, the fact is I’d been writing a short story, and it had been accepted by a newspaper. It’s a poor enough thing, and I didn’t sign my own name to it. I didn’t want to tell them at home I was trying to write until I could do something better. Anyhow, I’d just cashed the check, and thought I’d give you a treat for once. I knew it was no use to explain to Father. Mother has stuck up for me, but I can tell you I’ve been having a time of it this last fortnight.”
 “But, Egbert,” said Ingred, frankly puzzled, “couldn’t you have got Miss Bertrand to tell Dad where you were? It would have been better after all than letting him think you took the money.”
 ===Chinese===
-"因为能进出他私人房间的只有我一个。我告诉爸爸我出去过——这话反倒火上浇油——可职员里偏偏没有一个人碰巧瞧见我出去或回来，我再找不出别的证人替自己的话作保。实情是，我比父亲先出的门，回来时他已到家，可他不肯信我一句话。他动起怒来是什么模样，你不是不知道——根本没法同他讲理！偏赶上你又冒冒失失，把去咖啡馆吃茶、买皮包的事抖搂出来，把局面弄得更僵。父亲狠狠瞪着眼，倒仿佛这就坐实了我花的是偷来的钱！"
-"你那天手头倒真是宽裕。"英格丽德点评了一句。
-"是啊，实情是，我写了一篇短篇小说，一家报纸采用了。写得实在够蹩脚，我也没署自己的名字。趁还没写出个像样的名堂之前，我不想让家里人知道我在试着笔耕。反正当时我刚把支票兑成现钱，就想请你乐呵一回。我也明白，同父亲解释是白费唇舌。母亲一直回护着我，可跟你说吧，这两个星期我过的算什么日子！"
-"可是，埃格伯特，"英格丽德满心纳罕，"你当时何不请伯特兰小姐告诉爸爸你在哪儿？总好过让他认定你拿了那笔钱呀。"
+“因为能进出他私人房间的只有我一个。我告诉爸爸我出去过——这话反倒火上浇油——可职员里偏偏没有一个人碰巧瞧见我出去或回来，我再找不出别的证人替自己的话作保。实情是，我比父亲先出的门，回来时他已到家，可他不肯信我一句话。他动起怒来是什么模样，你不是不知道——根本没法同他讲理！偏赶上你又冒冒失失，把去咖啡馆吃茶、买皮包的事抖搂出来，把局面弄得更僵。父亲狠狠瞪着眼，倒仿佛这就坐实了我花的是偷来的钱！”
+“你那天手头倒真是宽裕。”英格丽德点评了一句。
+“是啊，实情是，我写了一篇短篇小说，一家报纸采用了。写得实在够蹩脚，我也没署自己的名字。趁还没写出个像样的名堂之前，我不想让家里人知道我在试着笔耕。反正当时我刚把支票兑成现钱，就想请你乐呵一回。我也明白，同父亲解释是白费唇舌。母亲一直回护着我，可跟你说吧，这两个星期我过的算什么日子！”
+“可是，埃格伯特，”英格丽德满心纳罕，“你当时何不请伯特兰小姐告诉爸爸你在哪儿？总好过让他认定你拿了那笔钱呀。”
 
 ===Original===
 Egbert’s face darkened again tragically.
@@ -2572,9 +2572,9 @@ Ingred shook a sympathetic head. She had not much experience in love affairs, bu
 “You’ll get over it,” she consoled. “And she wasn’t a very nice girl, anyway. Queenie always loathed her. If Dad’s had his nap, I’ll go and tell him how I saw you in the Abbey. I know it was a Tuesday, because I’d had my music lesson, and was taking the books that Dr. Linton left behind him.”
 ===Chinese===
 埃格伯特的脸色又凄惨地阴沉下来。
-"哪怕这罪名是杀人，我也决不去求伯特兰小姐替我洗刷名声。要我先上绞刑架倒痛快些！我们一起去过修道院的第二天，我就撞见她了——她正跟哪个傻头傻脑的飞行员散步——她直勾勾盯着我的脸瞧，却把我晾在一边。姑娘这路人物，我算领教够了！她们全是一个模子！"这位阴郁的年轻厌世者说罢，拾起扳手，起劲地拧起摩托车上的螺母来。
+“哪怕这罪名是杀人，我也决不去求伯特兰小姐替我洗刷名声。要我先上绞刑架倒痛快些！我们一起去过修道院的第二天，我就撞见她了——她正跟哪个傻头傻脑的飞行员散步——她直勾勾盯着我的脸瞧，却把我晾在一边。姑娘这路人物，我算领教够了！她们全是一个模子！”这位阴郁的年轻厌世者说罢，拾起扳手，起劲地拧起摩托车上的螺母来。
 英格丽德同情地摇了摇头。情场之事她阅历寥寥，却也觉得这一段情，未必入得多深。
-"你会熬过去的，"她宽慰道，"再说，她本来也不算个好姑娘。奎妮就一向看她不顺眼。爸爸若是打完了盹，我就去告诉他，我在修道院看见你的经过。我记得那是个星期二，因为我那天刚上完音乐课，正要送还林顿（Linton）医生落下的那几本书。"
+“你会熬过去的，”她宽慰道，“再说，她本来也不算个好姑娘。奎妮就一向看她不顺眼。爸爸若是打完了盹，我就去告诉他，我在修道院看见你的经过。我记得那是个星期二，因为我那天刚上完音乐课，正要送还林顿（Linton）医生落下的那几本书。”
 
 ===Original===
 “Good! That’s what’s called proving an alibi. I don’t know who walked off with those notes, but as long as Dad’s satisfied I had nothing to do with it, that’s all I care. He can thrash it out with the clerks now, or leave it alone.”
@@ -2582,12 +2582,12 @@ Mr. Saxon questioned Ingred closely, but accepted her account of the matter, wh
 “I haven’t spent quite all that check I got from the *Harlow Weekly News*,” whispered Egbert to Ingred that evening, “and I’m going to buy you a box of chocolates on Monday. I’ll leave them for you at the Hostel. You deserve them!”
 “You mascot! I can’t quite see that I *do* deserve them, for I really meant to rag you about that Abbey business. But I won’t say ‘No, thank you!’ to chocks! Rather not! We’ll have a gorgeous little private feast in No. 2 tomorrow night.”
 ===Chinese===
-"好极了！这就叫作不在场证明。那笔钞票是谁顺手牵走的，我不知道，可只要爸爸相信这事与我无干，我就再无所求了。他如今尽可以同职员们把这笔账查个水落石出，或者索性搁下不问。"
+“好极了！这就叫作不在场证明。那笔钞票是谁顺手牵走的，我不知道，可只要爸爸相信这事与我无干，我就再无所求了。他如今尽可以同职员们把这笔账查个水落石出，或者索性搁下不问。”
 萨克森先生细细盘问了英格丽德一番，随即接受了她的陈述，对儿子的疑团就此冰释。全家人如释重负，那份轻松难以言表。母亲眉开眼笑，仿佛满天雷雨云已被吹散，太阳重新放出光来。这顿茶，是两周来全家共进的最为舒心的一顿。
-"我从《哈洛周报》（Harlow Weekly News）领到的那张支票还没花完，"当晚，埃格伯特凑在英格丽德耳边悄声说，"星期一我要给你买一盒巧克力，捎到宿舍给你。这是你应得的！"
-"你这个小福星！不过我实在看不出自己*凭什么*受之无愧——本来嘛，修道院那桩事，我是存心要好好取笑你一场的。可是白送的巧克力，我绝不会说'不用了，谢谢'！那可不行！明晚咱们就在二号寝室里，痛痛快快办一场小小的私人盛宴。"
+“我从《哈洛周报》（Harlow Weekly News）领到的那张支票还没花完，”当晚，埃格伯特凑在英格丽德耳边悄声说，“星期一我要给你买一盒巧克力，捎到宿舍给你。这是你应得的！”
+“你这个小福星！不过我实在看不出自己*凭什么*受之无愧——本来嘛，修道院那桩事，我是存心要好好取笑你一场的。可是白送的巧克力，我绝不会说‘不用了，谢谢’！那可不行！明晚咱们就在二号寝室里，痛痛快快办一场小小的私人盛宴。”
 
-## XVI An Easter Pilgrimage / XVI 复活节朝圣
+## XVI An Easter Pilgrimage / 第十六章 复活节朝圣
 
 
 ===Original===
@@ -2702,7 +2702,7 @@ Nora’s instincts were really quite dramatic. She photographed Bess crouching i
 诺拉的天性实在充满戏剧细胞。她拍下贝丝蜷缩在树洞里，扮一名仓皇的逃亡者，弗朗茜则装出一脸警觉，偷偷把干粮递给她。她让琳达直挺挺躺在池塘边，仿佛气绝多时，由凯蒂和薇丽蒂为她做人工呼吸。她用手帕裹住英格丽德的头，又用三角巾把她一条胳膊吊起来，充作一场子虚乌有的事故的后果；她还想布置一圈哭泣的女孩，环绕斯特朗小姐倒卧的“遗体”，无奈那位健壮的女士坚决不干，此事才作罢。
 “我绝不来这一套。收起相机，马上赶路。咱们耽搁的时间已经太多，再不加快脚步，就得摸黑走完剩下的路了。你们要是快些，我保准让大家在荒原畔赖顿喝上茶；可要是不拿出最快的脚程，连半小时也停不成——齐步，走！”
 
-## XVII The Rivals / XVII 对手
+## XVII The Rivals / 第十七章 对手
 
 ===Original===
 This book does not propose to extol an ideal heroine, only to chronicle the deeds and thoughts of a girl, who, like most other girls, had her pleasant and her disagreeable moods, her high aspirations and good intentions, and her occasional bursts of bad temper. Ingred had been very passionate as a child, and, though she had learnt to put on the curb, sometimes that uncomfortable lower self would take the bit between its teeth and gallop away with her. It is sad to have to confess that the enjoyment of her walking tour was entirely spoilt by an ugly little imp who kept her company. In plain words she was horribly jealous of Bess. Ingred liked to be popular. She was gratified to be warden of “The Pioneers” and a member of the School Parliament. She felt she had an acknowledged standing not only in her own form but throughout the college. Her official position, her cleverness in class, her aptitude for music, her skill at games, made her an all-round force and a referee on most subjects. There is no doubt that Ingred would have had the undivided post of favorite in her form had it not been for Bess Haselford. Not that Bess was in any way a self-constituted rival﻿—on the contrary she was rather shy and retiring, and made no particular bid for popularity. Perhaps that was one reason why the girls liked her. She was generous in lending her property, invited her form-mates to charming parties at Rotherwood, and often persuaded an indulgent father to include some of her special chums in motoring expeditions on Saturday afternoons. She had, indeed, taken up the exact role that Quenrede had played years ago, before the war, and which Ingred would have followed had Rotherwood and a car still been in the Saxons’ possession. In spite of several overtures from Bess, Ingred had thrust away all idea of friendship, and had steadily refused any invitations to her old home. The reports which the girls brought back of the renewed glories of Rotherwood made her feel like a disinherited princess. She considered it rough luck that her supplanter should be at the same school and in the same form as herself, and decided that Bess had ousted her from both house and favor. It made it only the more aggravating that Bess’s musical talent was quite equal, if not superior, to her own. Bess had improved immensely on the violin, and her performance at the end-of-term recital had received quite a little ovation.
@@ -2827,7 +2827,7 @@ She told Belle and Linda and Verity, who were near to the stile, and Linda passe
 “I’m not going to tear all that way after her!” thought Ingred crossly. “Verity will be sure to tell her. They seem inseparable today. Besides which nobody’s particularly likely to go into that other meadow. There are plenty of cowslips here.”
 It took Miss Strong a much longer time to write her postcards than she had originally intended, and while she was thus employed her girls spread themselves out in quest of flowers. It is always amazing when you start rambling in company with others how quickly you can find yourself alone. By the time Ingred had gathered a fragrant, sweet-smelling bunch and looked round for somebody to admire it, her schoolmates were gone. She hunted about for them, and noticed Verity’s green jersey and Kitty’s brown tam-o’-shanter in the wood above. Surely they must all be up there together.
 ===Chinese===
-斯特朗小姐买了几张罗马别墅的图画明信片，正用铁笔在上面写地址，没有随这股人流而去。不过，她招呼了落在最后的英格丽德。
+斯特朗小姐买了几张罗马别墅的图画明信片，正用自来水笔在上面写地址，没有随这股人流而去。不过，她招呼了落在最后的英格丽德。
 “去提醒姑娘们，”她说，“千万别进那块牧场，里面有匹带着小驹子的母马。农庄的导游说那牲口性子凶，会伤人。务必一个不落地全都告诉到！”
 “我这就去追她们。”英格丽德应道，喊了一声“布谷！”招引大家注意。
 她告诉了栅门近旁的贝尔（Belle）、琳达和薇丽蒂，琳达又把话传给弗朗茜和凯蒂。贝丝却在田野很远的那一头，正沿着树篱采黑刺李花。
@@ -2892,7 +2892,7 @@ Ingred paused, with her hand on the gate, and gazed with unaffected astonishment
 “你们这些丫头在哪儿哪？”斯特朗小姐在小路上喊。
 “来啦！”英格丽德扬声应着，闩上栅门，同贝丝一起匆匆赶回队伍里去。
 
-## XVIII Bess at Home / XVIII 贝丝在家
+## XVIII Bess at Home / 第十八章 贝丝在家
 
 ===Original===
 The Pilgrims, after a glorious tramp down the dale of Beechcombe, reached Pursborough without further adventure, and spent the night there. They gave an hour next morning to inspecting the glorious old church and the ruins of the castle, then once more resumed the Roman road. It was the last day of their tour, so they made the best of it. They explored some delightful woods, followed the course of a fascinating stream, ate their lunch in a picturesque quarry, had an early tea at a wayside inn which rivalled “The Pelican” in quaintness, and finally reached Ribstang in time to catch the 5:20 train to Grovebury. The conclusion of the excursion meant the close of the holiday, for school would begin again on the following Monday. Everybody had enjoyed it immensely, and everybody was only too sorry it was over. To Ingred it marked an epoch. She had suddenly made friends with Bess Haselford. Now she viewed Bess with unprejudiced eyes she realized what an exceedingly nice and attractive girl she really was. The adventure in the field had flung them together, and﻿—much to the astonishment of the others, who did not know their secret﻿—they had walked the whole way from Pursborough to Ribstang in each other’s company.
@@ -3024,7 +3024,7 @@ After which hint, Ingred, who had some acquaintance with the perversity of Quenr
 With Ingred, however, school matters were at present much more interesting than speculating about her sister’s possible future. It was an interesting term at the College. Cricket and tennis were in full swing, and she took an active part in both. The best of being at the hostel was that the boarders had the benefit of the tennis courts in the evening, and so secured an advantage in the matter of practice over any girls who did not possess a private court at home. So far the College had not competed in tournaments, but Blossom Webster was hopeful that later on in the term some champions might be chosen who would not disgrace the Games Club. Meantime she urged everybody to practice, and coached her favorites with the eye of an expert. Nora was particularly marked out for future distinction. She had made tremendous strides lately, and her swift serves were the terror of her opponents. The hostel felt justly proud of her achievements, and would collect in the evening, after prep., to watch her play a set of singles with Susie Wakefield, who, though older and taller, almost invariably lost.
 ===Chinese===
 得了这句提示，深知奎恩丽德女儿家心思之别扭的英格丽德，偏偏反其道而行之：她把篮子一撂，扔给布劳顿先生保管，任他陪着她姐姐采蓝铃花，自己拉着赫里沃德（Hereward）走开了。
-“这人还真不赖！”她笑吟吟地思忖道，“当然，算不得童话里的王子，连国会议员也算不上，可风哨石旁那汪水潭里冒的泡泡，分明数到了‘*J*’字，而他的名字正是‘约翰（John）’——这是我问过阿特尔斯坦的。这里头自有命运之手的拨弄，奎妮（Queenie）姑娘最好早点拿定主意。”
+“这人还真不赖！”她笑吟吟地思忖道，“当然，算不得童话里的王子，连国会议员也算不上，可低语石旁那汪水潭里冒的泡泡，分明数到了‘*J*’字，而他的名字正是‘约翰（John）’——这是我问过阿特尔斯坦的。这里头自有命运之手的拨弄，奎妮（Queenie）姑娘最好早点拿定主意。”
 不过对英格丽德来说，眼下学校里的事，可比揣测姐姐将来的归宿有意思得多。这个学期，学院里好戏连台。板球和网球都打得火热，两样她都是积极分子。住寄宿舍最大的好处，是寄宿生晚上可以独享网球场，比那些家里没有私人球场的姑娘多占了大把练习上的便宜。学院至今还没参加过锦标赛，不过布洛瑟姆·韦伯斯特（Blossom Webster）满怀希望，认为学期晚些时候总能选出几名不致辱没体育俱乐部（Games Club）名头的选手。眼下她催着大家勤加练习，又以行家的眼光调教她看中的人。诺拉（Nora）尤其被看好日后能崭露头角。她近来进步神速，那手迅雷般的发球成了对手们的噩梦。寄宿舍上下为她战绩自豪得理直气壮，每晚自习一结束，大家便聚拢来看她跟苏西·韦克菲尔德（Susie Wakefield）打一盘单打——苏西年纪更大、个子更高，却十有八九输球。
 
 ===Original===
@@ -3213,7 +3213,7 @@ In Dormitory 2, four girls got into bed at topmost speed.
 “她刚才那样子*真*像鬼！”薇丽蒂作证道。
 “一整个星期不准打网球！布洛瑟姆非气炸了不可！简直糟透了，没有比这更惨的了！”诺拉嘟嘟囔囔，“我巴不得咱们去找它之前，那讨厌的老鬼早就被发配到爪哇国去了！”
 
-## XX Under the Lanterns / 灯笼之下
+## XX Under the Lanterns / 第二十章 灯笼之下
 
 ===Original===
 It is an ill wind that blows nobody good, and though Nora, Fil, Ingred, and Verity might chafe at being debarred from tennis for a whole week, their adventure in the garden had given them an idea. How it exactly originated could not be decided, for each fiercely claimed the full credit for it. Its evolution, however, was somewhat as follows:
@@ -3370,7 +3370,7 @@ The explosive sounds issuing from under the shimmering veil of Queen Vashti cert
 “你这个没皮没脸的臭小子！想都别想。我可不敢冒这个险。瞧，斯特朗小姐正把灯搬出来，要放在日晷上，我看佩里小姐马上就要拍闪光照片了。你们要是想让我一辈子丢人现眼——”
 “我们这就走！”一个声音哀哀地叹道，“虽说这好比亚当和夏娃被逐出伊甸园。喂，弗兰克林，咱们费了这么大劲，人家还是不要咱们！我看咱们还是动身吧。请向那位女修道院院长转达我们最深的敬意。她要是知道就好了——今晚多亏她，咱们才过得这么愉快。往后什么时候，咱们还想再来。回见啦！”
 
-## XXI The Abbey Recital / XXI 修道院独奏会
+## XXI The Abbey Recital / 第二十一章 修道院独奏会
 
 ===Original===
 Now that Ingred had at last made friends with Bess, she found they had innumerable subjects of interest in common. They were both keen tennis players, dabbled a little in art, pursued Nature study, liked acting, when they had any opportunity of showing their talents in that line, and were enthusiastic over music. Bess was making as good progress on the violin as Ingred on the piano, so there seemed great possibilities of playing together. Sometimes when Bess brought her instrument to school for her lesson, she and Ingred would try over a few pieces, and other girls who chanced to be near would collect and act audience.

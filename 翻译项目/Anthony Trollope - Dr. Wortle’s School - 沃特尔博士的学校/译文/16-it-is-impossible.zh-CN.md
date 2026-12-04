@@ -1,4 +1,4 @@
-## IV “It Is Impossible” / IV 这不可能
+## IV “It Is Impossible” / IV “这不可能”
 
 ===Original===
 The absence of Dr. and Mrs. Wortle was peculiarly unfortunate on that afternoon, as a visitor rode over from a distance to make a call—a visitor whom they both would have been very glad to welcome, but of whose coming Mrs. Wortle was not so delighted to hear when she was told by Mary that he had spent two or three hours at the Rectory. Mrs. Wortle began to think whether the visitor could have known of her intended absence and the Doctor’s. That Mary had not known that the visitor was coming she was quite certain. Indeed she did not really suspect the visitor, who was one too ingenuous in his nature to preconcert so subtle and so wicked a scheme. The visitor, of course, had been Lord Carstairs.
@@ -258,7 +258,7 @@ That night Mrs. Wortle felt herself constrained to tell the whole story to her h
 
 “我的心肝，”母亲搂住她说，“就算亲眼看了、亲耳听了，我也不会比此刻更信你了。”
 
-当天夜里，沃特尔太太觉得这件事非原原本本告诉丈夫不可。要她把什么事瞒着丈夫，实在是断断办不到的。玛丽小时候扯破了连衣裙，或是割破了手指，总要讲给博士听。哪个园丁偷闲躲懒了，哪个侍女同马夫打情骂俏了，那更是一定要讲给博士听的。做妻子的，倘若不许她同丈夫无话不谈，还能从丈夫身上得着什么安慰？当初头一回提议让卡斯泰尔斯勋爵进家里来做私人学生的时候，她就向博士道过自己的担心——为了玛丽。博士把她的担心奚落了一番，于是便有了今天这个结果。这件事她自然必须告诉博士。“哎呀，天哪，”她说，“你猜咱们上伦敦去的这几日，家里出了什么事？”
+当天夜里，沃特尔太太觉得这件事非原原本本告诉丈夫不可。要她把什么事瞒着丈夫，实在是断断办不到的。玛丽小时候扯破了连衣裙，或是割破了手指，总要讲给博士听。哪个园丁偷闲躲懒了，哪个侍女同马夫打情骂俏了，那更是一定要讲给博士听的。做妻子的，倘若不许她同丈夫无话不谈，还能从丈夫身上得着什么安慰？当初头一回提议让卡斯泰尔斯勋爵进家里来做私人学生的时候，她就向博士道过自己的担心——为了玛丽。博士把她的担心奚落了一番，于是便有了今天这个结果。这件事她自然必须告诉博士。“哎呀，天哪，”她说，“你猜咱们上伦敦去的工夫，家里出了什么事？”
 
 ===Original===
 “Carstairs was here.”

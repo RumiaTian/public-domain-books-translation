@@ -14,7 +14,7 @@ We will now pass for a moment out of Bowick parish, and go over to Buttercup. Th
 “真是这意思。当初奥古斯塔斯竟被送到那儿去，我本来就一直引为莫大的憾事，何况鲍勃还受了那样丢人的待遇。”鲍勃就是那个喝了香槟、还要求乘车兜风的小娃娃。
 “可我一直听说，那所学校名声挺不坏。”罗兰太太说。
 “我想你会发现，”斯坦蒂卢普太太接着说，“它那点名声如今剩不下多少了。竟把那个可恶的女人同孩子们放在一个屋顶底下！但凡有一个当校长的，不是叫傲气冲昏了头脑，断不会不经好好查问，就把皮科克夫妇这路人收下来。还有，竟容他上教堂里去讲道！我看，蒙森先生总该容你立刻把奥古斯塔斯接回来吧？”说着，她转向蒙森太太。
-“蒙森先生十分看重博士的学问。”做母亲的带着歉意说。“再说，加斯（Gus）日后进伊顿能不能念得好，咱们又是这样操心。”
+“蒙森先生十分看重博士的学问。”做母亲的带着歉意说。“再说，格斯（Gus）日后进伊顿能不能念得好，咱们又是这样操心。”
 
 ===Original===
 “What is Latin and Greek as compared to his soul?” asked Lady Margaret.
@@ -29,7 +29,7 @@ We will now pass for a moment out of Bowick parish, and go over to Buttercup. Th
 “可不是嘛。”罗兰太太说。她身为主教的夫人，觉得自己不得不附和这句明摆着的道理。她是个安静寡言的小个子妇人，主教在早年初获升擢的日子娶了她；她虽为自己跻身教区大人物之间的社交而欢喜不尽，却始终没能完全升到他们的圈子里去。对于主教太太该当如何，她自有她的一套想法，只是至今还未能完全照着做到。
 “我知道小塔尔博特是要走的。”斯坦蒂卢普太太说。“事情一出，我立刻就写信给塔尔博特太太，又听她的表亲格罗格拉姆夫人说，那孩子假期过后是不回去了。”这话碰巧纯属子虚。她大概的意思是：那孩子不该回去——只要她能够阻止得了。
 “我十分有把握，”玛格丽特夫人说，“安妮夫人一旦发觉博士情愿招留的是什么样的住客，是决计不会让她的两个儿子再待下去的。”这里说的安妮夫人，便是安妮·克利福德夫人——两个儿子的寡母，两个孩子都托付在博士的门下。
-“我望你对加斯这件事一定拿定主意，”斯坦蒂卢普太太对蒙森太太说。“这路事情倘若咱们不去把它压下去，那这个国家还要道德做什么用？咱们索性像异教徒那样过日子，干脆连婚礼也一并免了，就跟合众国许多地方的做法一样。”
+“我望你对格斯这件事一定拿定主意，”斯坦蒂卢普太太对蒙森太太说。“这路事情倘若咱们不去把它压下去，那这个国家还要道德做什么用？咱们索性像异教徒那样过日子，干脆连婚礼也一并免了，就跟合众国许多地方的做法一样。”
 “我倒想知道，主教对这事究竟是怎么个想法？”蒙森太太问主教夫人。
 
 ===Original===
@@ -78,7 +78,7 @@ Mr. Momson, who didn’t care a straw about the morals of the man whose duty it 
 教他小儿子拉丁文法的那位先生的品行也好，照管他小儿子背心裤子的那位太太的品行也好，蒙森先生原是一丝一毫也不放在心上的，当下只半哼半应了一声。“可您还得掏钱，”斯坦蒂卢普太太接着说，语气着实加重了——“为了这路人干下的这路事，您一年得掏二百五十镑！”
 “是二百镑。”乡绅提了一句；那笔钱他同那品行一样，全不在意。
 “二百五十——把那些额外账目算进去，一个先令也少不了。”
-“照我看，额外账目是一笔也没有的。不过话说回来，我的孩子结实康健，谢天谢地。”乡绅说，趁机会朝这位太太回敬了一枪。然而在这场口舌进行之际，他到底松口半应承了：加斯到仲夏就领回去。促动他的，一部分是博士的一封信，信上说他的孩子在学堂里于进益毫无好处。
+“照我看，额外账目是一笔也没有的。不过话说回来，我的孩子结实康健，谢天谢地。”乡绅说，趁机会朝这位太太回敬了一枪。然而在这场口舌进行之际，他到底松口半应承了：格斯到仲夏就领回去。促动他的，一部分是博士的一封信，信上说他的孩子在学堂里于进益毫无好处。
 
 ===Original===
 It was a week after that that Mrs. Stantiloup wrote the following letter to her friend Lady Grogram, after she had returned home from Buttercup Hall. Lady Grogram was a great friend of hers, and was first cousin to that Mrs. Talbot who had a son at the school. Lady Grogram was an old woman of strong mind but small means, who was supposed to be potential over those connected with her. Mrs. Stantiloup feared that she could not be efficacious herself, either with Mr. or Mrs. Talbot; but she hoped that she might carry her purpose through Lady Grogram. It may be remembered that she had declared at Buttercup Hall that young Talbot was not to go back to Bowick. But this had been a figure of speech, as has been already explained:—
@@ -100,7 +100,7 @@ It was a week after that that Mrs. Stantiloup wrote the following letter to her 
 > “Juliana Stantiloup.”
 
 ===Chinese===
-> “我很清楚，塔尔博特太太向来是乐意听您指教的。至于他呢，男人家对这类事情，往往不象他们应当的那样放在心上。可他总不愿意自己的儿子差不多成了学堂里剩下的独一个。眼下拿得准要留下来的学生，我还没有听说过一个。但凡有娘的孩子，怎么能够容他留在那样的地方呢？
+> “我很清楚，塔尔博特太太向来是乐意听您指教的。至于他呢，男人家对这类事情，往往不像他们应当的那样放在心上。可他总不愿意自己的儿子差不多成了学堂里剩下的独一个。眼下拿得准要留下来的学生，我还没有听说过一个。但凡有娘的孩子，怎么能够容他留在那样的地方呢？
 > “千万把这事放在心上，千万尽力而为。用不着我说，天下事没有一样该比高尚的道德情操更叫咱们宝贝的。——您最诚挚的，
 > “朱莉安娜·斯坦蒂卢普。”
 
@@ -114,7 +114,7 @@ I will give now a letter that was written by the Doctor to Mr. Momson in answer 
 
 ===Chinese===
 这封信我们不必再往下引了，只消交代一句：它后来到了塔尔博特先生手里——确实是由他太太转到他手里的——他谈起斯坦蒂卢普太太来，那份言辞叫他太太大为骇然，虽说丈夫口出重话，她原也不是没有领教过的。塔尔博特先生同博士从小同过学，后来又同在牛津念过书，两个人是朋友。
-现在我再录一封信，是博士写给蒙森先生的复函；蒙森先生曾去信声明，打算把小加斯从学堂里领走。
+现在我再录一封信，是博士写给蒙森先生的复函；蒙森先生曾去信声明，打算把小格斯从学堂里领走。
 
 > “**亲爱的蒙森先生**——您既已说了那样的话，假期过后，令郎自然不必再来了。请代我向他的妈妈致意，并告诉她：他的东西可以全部带回家去。照我的规矩，学生突然离校——不经预先告知，而又显然说不出个缘由——我是要预收一个季度学费的。但眼下这一回，无论对您，还是对任何要把儿子领走的家长，我都不照此办理。眼下出了一件事故，它固然损害不了我校的实用，也不该有损它的名声，却仍可能被有些人认作是冒犯。我不肯因为旁人对我抱有愚蠢的误解，就被逼着改了我的做法。可他们有权持有他们自己的见解，我也不肯因为他们良心上信守的信念，就罚扣他们的银钱。——您忠实的，
 > “杰弗里·沃特尔。”
@@ -163,11 +163,11 @@ The Doctor answered this at greater length than he had done in writing to Mr. Mo
 ===Original===
 > “In the meantime what was to become of her? ‘Let her go into lodgings,’ said the Bishop. Go to lodgings at Broughton! You know what sort of lodgings she would get there among psalm-singing greengrocers who would tell her of her misfortune every day of her life! I would not subject her to the misery of going and seeking for a home. I told him, when I persuaded him to go, that she should have the rooms they were then occupying while he was away. In settling this, of course I had to make arrangements for doing in our own establishment the work which had lately fallen to her share. I mention this for the sake of explaining that she has got nothing to do with the school. No doubt the boys are under the same roof with her. Will your boy’s morals be the worse? It seems that Gustavus Momson’s will. You know the father; do you not? I wonder whether anything will ever affect his morals?
 > “Now, I have told you everything. Not that I have doubted you; but, as you have been told so much, I have thought it well that you should have the whole story from myself. What effect it may have upon the school I do not know. The only boy of whose secession I have yet heard is young Momson. But probably there will be others. Four new boys were to have come, but I have already heard from the father of one that he has changed his mind. I think I can trace an acquaintance between him and Mother Shipton. If the body of the school should leave me I will let you know at once as you might not like to leave your boy under such circumstances.
-> “You may be sure of this, that here she remains until her husband returns. I am not going to be turned from my purpose at this time of day by anything that Mother Shipton may say or do.—Yours always,
+> “You may be sure of this, that here the lady remains until her husband returns. I am not going to be turned from my purpose at this time of day by anything that Mother Shipton may say or do.—Yours always,
 > “Jeffrey Wortle.”
 
 ===Chinese===
-> “那么在这期间，叫她怎么办？‘叫她去住客栈，’主教说。到布劳顿去住客栈！您知道她在那里会找着什么样的客栈——夹在一班唱圣诗的菜贩子中间，一辈子天天有人对着她数说她的不幸！我不肯叫她受那份流离觅居的苦楚。我劝他动身的时候，就对他言明：他不在的日子，他们眼下占着的屋子照旧归她住。安排这一层的时候，我自然得设法在我们自家的一摊子里，把近来落在她名下的活计接过来。我提起这一节，为的是说明：学校的事，她如今半点也沾不上了。无疑，孩子们同她还在一个屋顶底下。您孩子的品行会变坏么？照样子，古斯塔夫斯·蒙森（Gustavus Momson）的是要变坏的。那位父亲您是认得的，不是吗？我倒想知道，天底下有什么东西能影响得了他的品行？
+> “那么在这期间，叫她怎么办？‘叫她去住客栈，’主教说。到布劳顿去住客栈！您知道她在那里会找着什么样的客栈——夹在一班唱圣诗的菜贩子中间，一辈子天天有人对着她数说她的不幸！我不肯叫她受那份流离觅居的苦楚。我劝他动身的时候，就对他言明：他不在的日子，他们眼下占着的屋子照旧归她住。安排这一层的时候，我自然得设法在我们自家的一摊子里，把近来落在她名下的活计接过来。我提起这一节，为的是说明：学校的事，她如今半点也沾不上了。无疑，孩子们同她还在一个屋顶底下。您孩子的品行会变坏么？照样子，奥古斯塔斯·蒙森（原文作 Gustavus Momson）的是要变坏的。那位父亲您是认得的，不是吗？我倒想知道，天底下有什么东西能影响得了他的品行？
 > “如今我把一切都对您说了。倒不是我信不过您；而是既然外头传给您的已经这样多，我想这件事的原原本本，还是由我亲口告诉您为好。这事于学校会有什么影响，我不知道。至今我听说要走的学生，只有小蒙森一个。不过多半还会有人跟着走。原定要来的四个新生，其中一个的父亲我已经听说改了主意。我想我查得出他同希普顿老妈妈之间有那么一层交情。倘或学生的大队人马都弃我而去，我一定立刻告诉您，因为那样一个局面，您或许不愿再把令郎留在这里。
-> “这一层您尽管放心：她丈夫回来之前，她就在这里待下去。事到如今，无论希普顿老妈妈说什么、做什么，都休想叫我改了我的主意。——永远是您的，
+> “这一层您尽管放心：她丈夫回来之前，那位太太就在这里待下去。事到如今，无论希普顿老妈妈说什么、做什么，都休想叫我改了我的主意。——永远是您的，
 > “杰弗里·沃特尔。”

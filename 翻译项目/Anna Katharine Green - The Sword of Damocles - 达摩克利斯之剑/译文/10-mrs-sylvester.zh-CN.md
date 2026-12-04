@@ -14,7 +14,7 @@
 Young Mandeville having finished his story, looked at his uncle. He found him sitting in an attitude of extreme absorption, his right arm stretched before him on the table, his face bent thoughtfully downwards and clouded with that deep melancholy that seemed its most natural expression, "He has not heard me," was the young man's first mortifying reflection. But catching his uncle's eye which at that moment raised itself, he perceived he was mistaken and that he had rather been listened to only too well.
 
 ===Chinese===
-小曼德维尔把他的故事讲究，便望着他的叔父。只见叔父正坐在那里，一副出神到了极点的姿态——右臂伸在面前的桌上，脸若有所思地俯着，笼着那一重仿佛才是它最自然神情的深深忧郁。「他根本没在听。」这是年轻人头一个叫人难堪的念头。可这当儿他撞上了叔父抬起的目光，这才明白自己错了，倒不如说是对方听得太过仔细了。
+小曼德维尔把他的故事讲完，便望着他的叔父。只见叔父正坐在那里，一副出神到了极点的姿态——右臂伸在面前的桌上，脸若有所思地俯着，笼着那一重仿佛才是它最自然神情的深深忧郁。「他根本没在听。」这是年轻人头一个叫人难堪的念头。可这当儿他撞上了叔父抬起的目光，这才明白自己错了，倒不如说是对方听得太过仔细了。
 
 ===Original===
 "You must forgive me if I have seemed to rhapsodize," the young man stammered. "You were so quiet I half forgot I had a listener and went on much as I would if I had been thinking aloud."
@@ -174,7 +174,7 @@ It was as if an atmosphere of worldliness had settled down upon this room sancti
 ===Chinese===
 这间屋子方才还被一番纯洁而高尚的爱情的言辞所圣化，此刻却仿佛落下了满满一层世俗的浊气。西尔维斯特先生面有不安之色，伯特兰则想找句话来说，却什么也找不出来。
 
-「我好像带来了一阵阴霾似的。」她忽而以一种从容的口气咕哝了一句，那口气与她那双沉甸甸的眼皮下射出来的、半含猜疑的一瞥，颇有几分不相称——她那一瞥先投向这位、又投向她跟前两位先生中的那一位。「不，我不坐，」她丈夫让了她一把椅子，她又补上一句。「我累得要死，这就想回房去了；可我方才打断了你们，记得你们正要说一句什么关于婚姻之道的高论来着。这个题目倒也有趣，我倒想听听，一位在这题目上如此够资格说话的人——」说到这里，她朝她丈夫慢条斯理、有几分慵懒地蹲了一礼，那一眼的神情，从卖弄到挑衅，什么意味都未尝不可——「对一位像曼德维尔先生这样的年轻人，到底要说些什么。」
+「我好像带来了一阵阴霾似的。」她忽而以一种从容的口气咕哝了一句，那口气与她那双沉甸甸的眼皮下射出来的、半含猜疑的一瞥，颇有几分不相称——她那一瞥先落到这一位、又落到她跟前两位先生中的另一位身上。「不，我不坐，」她丈夫让了她一把椅子，她又补上一句。「我累得要死，这就想回房去了；可我方才打断了你们，记得你们正要说一句什么关于婚姻之道的高论来着。这个题目倒也有趣，我倒想听听，一位在这题目上如此够资格说话的人——」说到这里，她朝她丈夫慢条斯理、有几分慵懒地蹲了一礼，那一眼的神情，从卖弄到挑衅，什么意味都未尝不可——「对一位像曼德维尔先生这样的年轻人，到底要说些什么。」
 
 ===Original===
 Edward Sylvester who was regarded as an autocrat among men, and who certainly was an acknowledged leader in any company he chose to enter, bowed his head before this anomalous glance with a gesture of something like submission.
@@ -196,7 +196,7 @@ Edward Sylvester who was regarded as an autocrat among men, and who certainly wa
 "Indeed!" and for once the delicate cheek flushed deeper than its rouge. "And why do you say this?" she inquired, dropping her coquettish manner and flashing upon them both, the haughty and implacable woman Bertram had always believed her to be, notwithstanding her vagaries and fashion.
 
 ===Chinese===
-「噢，你既要追根问底，」他轻描淡写地答道，「又愿意担下我那句倒霉话似乎加在贵性别身上的那种指摘，那我不过是对我侄子说：一个男子若把他全部指望都放在一个女子的信义上，便难免要尝失望的滋味。就算他终于娶到了她，为他这一番而作的任何大牺牲，他日后也仍有可能懊悔。」
+「噢，你既要追根问底，」他轻描淡写地答道，「又愿意担下我那句倒霉话似乎加在贵性别身上的那种指摘，那我不过是对我侄子说：一个男子若把他全部指望都放在一个女子的信义上，便难免要尝失望的滋味。就算他终于娶到了她，为她而作的任何大牺牲，他日后也仍有可能懊悔。」
 
 「当真！」这一回，那张精巧的脸颊竟涨得比方才胭脂还要深一层。「您又为什么说出这种话来？」她追问着，那副卖弄风情的做派一抛而尽，露出她那副倨傲而不可折辱的模样——这原是伯特兰一向所认定的她的真面目，任凭她再怎么行事乖张、再怎么趋时慕尚，都是改不了的。
 

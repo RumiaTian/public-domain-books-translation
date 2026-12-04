@@ -86,8 +86,8 @@ A burst of sobs from the agitated girl was her sole reply.
 "Jacqueline Japha!" Paula's hands unclosed from his arm.
 
 ===Chinese===
-「那是雅克琳·雅法（Jacqueline Japha）。」西尔维斯特先生低声说，「我们找见了她，只怕也只是来替她合上眼睛。」
-「雅克琳·雅法！」宝拉的手从他胳膊上松了开来。
+「那是雅克琳·杰法（Jacqueline Japha）。」西尔维斯特先生低声说，「我们找见了她，只怕也只是来替她合上眼睛。」
+「雅克琳·杰法！」宝拉的手从他胳膊上松了开来。
 
 ===Original===
 "She was in the large tenement house that burned first; that is her child whose loss she is mourning."
@@ -95,7 +95,7 @@ A burst of sobs from the agitated girl was her sole reply.
 
 ===Chinese===
 「她就在头一个起火的那座大出租楼里；她这样哀悼着其亡故的，便是她的孩子。」
-「雅克琳·雅法！」这几个字又以一种难以言传的语调从宝拉嘴里落了下来。「那一位是谁？」她转过身，指了指墙边那个沉默的身影，问道。
+「雅克琳·杰法！」这几个字又以一种难以言传的语调从宝拉嘴里落了下来。「那一位是谁？」她转过身，指了指墙边那个沉默的身影，问道。
 
 ===Original===
 "That is Roger Holt, the man who should have been her husband."
@@ -111,7 +111,7 @@ With a quick thrill Paula bounded forward. "Jacqueline Japha," she cried, fallin
 
 ===Chinese===
 「她自己也并不知情；是那男人骗了她。」
-宝拉心头一颤，纵身上前。「雅克琳·雅法，」她喊道，伸出双手，扑到那苦命人身旁；「谢天谢地，可算找见你了！」
+宝拉心头一颤，纵身上前。「雅克琳·杰法，」她喊道，伸出双手，扑到那苦命人身旁；「谢天谢地，可算找见你了！」
 
 ===Original===
 But the woman was as insensible to this cry as she had been to all others. "My baby," she wailed, "my baby, my own, own baby!"
@@ -189,7 +189,7 @@ Mr. Sylvester turned quietly upon the man who had been the cause of all this mis
 "What, you will do this!" cried Holt, a flush of real feeling for a moment disturbing the chalk-white pallor of his cheek. "Oh sir, this is Christian charity; and I beg your pardon for all that I may have meditated against you. It was done for the child," he went on wildly; "to get him the bread and butter he often lacked. I didn't care so much for myself. I hated to see him hungry and cold and ailing; I might have worked, but I detest work, and—But no matter about all that; enough that I am done with endeavoring to extort money from you. Whatever may have happened in the past, you are free from my persecutions in the future. Henceforth you and yours can rest in peace."
 
 ===Chinese===
-「什么，您肯做这件事！」霍尔特失声喊道，一股真情流露的红潮一时搅乱了他脸颊上那粉笔般的惨白。「哦，先生，这是基督徒的仁慈；方才我对你起过的一切歹念，我一并求您宽恕。那都是为着孩子，」他癫狂地往下说，「为着给他弄到他常常短缺的面包和黄油。我自己倒不打紧。我看不得他挨饿、受冻、闹病；我本可以去作工的，可我厌恶作工，于是——可这些都不打紧；只消说一句，我再也不打算从您身上榨取钱财了。无论过去发生过什么，今后您再不必受我的纠缠了。从今往后，您和您一家都可以安生了。」
+「什么，您肯做这件事！」霍尔特失声喊道，一股真情流露的红潮一时搅乱了他脸颊上那粉笔般的惨白。「哦，先生，这是基督徒的仁慈；方才我对您起过的一切歹念，我一并求您宽恕。那都是为着孩子，」他癫狂地往下说，「为着给他弄到他常常短缺的面包和黄油。我自己倒不打紧。我看不得他挨饿、受冻、闹病；我本可以去作工的，可我厌恶作工，于是——可这些都不打紧；只消说一句，我再也不打算从您身上榨取钱财了。无论过去发生过什么，今后您再不必受我的纠缠了。从今往后，您和您一家都可以安生了。」
 
 ===Original===
 "That is well," cried a voice over his shoulder, and Bertram with an air of relief stepped hastily forward. "You must be very tired," remarked he, turning to his uncle. "If you will take charge of Paula, I will do what I can to see that this injured woman and the dead child are properly cared for. I am so relieved, sir, at this result," he whispered, with a furtive wring of his uncle's hand, "that I must express my joy in some way."

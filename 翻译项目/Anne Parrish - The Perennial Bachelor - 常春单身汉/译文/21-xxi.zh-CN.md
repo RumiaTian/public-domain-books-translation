@@ -17,7 +17,7 @@ All his daily life was a blur, a confused murmur, through which came sweet and c
 Down went Victor’s heart.
 
 ===Chinese===
-「我们在阿姆斯特丹结识了一位迷人的美国青年，姓邓肯（Mr. Duncan），满肚子风趣，只是恐怕人有点*轻浮*，」露西写道，「他总有最逗乐的话。前几天他说：『你可曾留意，这儿差不多样样东西，开头或结尾都嵌着个「dam」？我得说，听上去*未免*有几分咒骂的味道！』我想这话在一位*小姐*面前说未必得体，可他板着那么一副严肃的面孔，我实在忍不住放声大笑！」
+「我们在阿姆斯特丹结识了一位迷人的美国青年，姓邓肯（Mr. Duncan），满肚子风趣，只是恐怕人有点*轻浮*，」露西写道，「他总有最逗乐的话。前几天他说：『你可曾留意，这儿差不多样样东西，开头或结尾都嵌着个「坝」（dam）字？我得说，听上去*未免*有几分咒骂的味道！』我想这话在一位*小姐*面前说未必得体，可他板着那么一副严肃的面孔，我实在忍不住放声大笑！」
 
 维克托的心往下一沉。
 
@@ -61,7 +61,7 @@ Then a long, long silence, no answer to all his letters, and just as he was gett
 It was too precious to leave out for the girls to see every time they made his bed and filled his pitcher. He kissed it and hid it in a bureau-drawer under his silk muffler, a birthday present from Aunt Priscilla. There were other treasures there, all speaking to him of Lucy﻿—bits of dried vegetation, a slipper bow, a lace pocket-handkerchief, an embossed picture of clasped hands and forget-me-nots from a Christmas cracker, and all her letters.
 
 ===Chinese===
-这照片太珍贵了，不能摆在外头，让女仆们每回来铺床、灌水壶时都看见。他吻了吻它，把它藏进五斗橱抽屉里，压在真丝围巾底下——那围巾是普丽西拉婶婶送的生日礼物。抽屉里还有旁的宝贝，件件都在向他诉说露西——几段干枯的花草、一只鞋上的蝴蝶结、一方花边手帕、一枚圣诞彩包爆竹里的压花画片（紧握的双手和勿忘我），还有她所有的信。
+这照片太珍贵了，不能摆在外头，让姐姐们每回来铺床、灌水壶时都看见。他吻了吻它，把它藏进五斗橱抽屉里，压在真丝围巾底下——那围巾是普丽西拉婶婶送的生日礼物。抽屉里还有旁的宝贝，件件都在向他诉说露西——几段干枯的花草、一只鞋上的蝴蝶结、一方花边手帕、一枚圣诞彩包爆竹里的压花画片（紧握的双手和勿忘我），还有她所有的信。
 
 ===Original===
 And then, two years after she had sailed away, and just before she was to sail for home, another letter came.
@@ -123,7 +123,7 @@ Maggie ran up the stairs after him. “Why, I thought she was engaged to you!”
 ===Chinese===
 「没人懂！没人*能*懂——」
 
-「在楼梯上坐一会儿吧——不碍事，我不喊，女仆们不会进来的，她们在菜园里摘醋栗呢。来，用我的，这条难得还干净——」
+「在楼梯上坐一会儿吧——不碍事，我不喊，姑娘们不会进来的，她们在菜园里摘醋栗呢。来，用我的，这条难得还干净——」
 
 「我恨不得死了才好。」
 

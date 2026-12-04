@@ -25,7 +25,7 @@ Now at Hartmut’s bidding
  her and her mother both it well might gladden.
 
 ===Chinese===
-他们向他母女传话：
+他们向她们母女传话：
 说若肯将少女许嫁、
 又看得上他这个人，
 母女二人尽可欢喜。
@@ -495,7 +495,7 @@ At those sent there by Hartmut
 ===Chinese===
 黑特尔的部众对着
 哈特穆特遣来的使者冷笑，
-说这些人对于他们的
+说他们对哈特穆特的
 轻蔑与怒火全不在乎：
 
 ===Original===

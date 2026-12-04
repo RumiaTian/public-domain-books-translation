@@ -13,7 +13,7 @@ At the other end of the room Lablet and Hobart were trying to communicate with t
 
 至少他们看不出敌意。他们来到地球人降落飞梭的屋顶时，双手空空，比出善意与欢迎的手势。他们不费吹灰之力便说动了探险队至少三人随他们去自家居所——至于拉夫之所以会与飞行器分开，全因霍巴特队长一道直接命令，一道他至今耿耿于怀、巴不得违抗的命令。
 
-地球人受了款待——有吃有喝。但深谙恒星探索第一守则，他们婉拒了；这倒不意味着主人也须斋戒。事实上，拉夫一边旁观四周的异族人一边想，他们吃得仿佛这样的盛宴还是头一遭。他左右两位邻座飞快地把他那份分而食之，那消失的速度，不比他们自己那小份的慢，甚至更快。
+地球人受了款待——有吃有喝。但深谙恒星探索第一守则，他们婉拒了；这倒不意味着主人也须斋戒。事实上，拉夫一边旁观四周的外星人一边想，他们吃得仿佛这样的盛宴还是头一遭。他左右两位邻座飞快地把他那份分而食之，那消失的速度，不比他们自己那小份的慢，甚至更快。
 
 屋子另一头，拉布莱特和霍巴特正设法同周围的贵人们沟通，索里基手里握着小小的掌上录音机，把这一切录成磁带。
 
@@ -26,7 +26,7 @@ His face paint was confined to a conservative set of bars on each cheek, those a
 ===Chinese===
 拉夫的目光从一位邻座移向另一位。右边那位选了一身折磨视觉的猩红，衣料一条条缠裹在身上，仿佛他被一圈没完没了的绷带吞没了。只有那双扑闪的手、三趾的脚和脑袋，才从这柔韧的层层缠卷中解放出来。衣裳既选了红，脸上的妆便挑了明黄，外行很难从那层厚涂之下辨出他本来的眉目——那涂料在他眼睛上横出一道面具似的条带，又在嘴边圈出一串圆环，圆环几乎盖满了他不长胡须的两颊。更多几缠织物盘成他的头巾，乳光流转，随他脑袋一动便变换颜色。
 
-屋里大多数异族人穿的皆是这绷带装、脸彩与头巾的种种变奏。一个例外——这样的例外共三人——是拉夫左手边的这位食客。
+屋里大多数外星人穿的皆是这绷带装、脸彩与头巾的种种变奏。一个例外——这样的例外共三人——是拉夫左手边的这位食客。
 
 他的脸彩只限于两颊各一道古板的杠纹，黑白分明。筋腱毕露的手臂裸到肩头，胸背罩着某种金属质地的甲壳，同拉夫故乡世界极古旧的护身甲颇有几分相像。其余身子裹的也是绷带条，却是死黑色，衬着他四肢天生的细瘦，让他活脱脱像只蜘蛛，看得人不舒服。黄蜂般的细腰上勒紧一条腰带，坠着大大小小的鞘与囊，头上扣着同款金属盔。是军人？拉夫确信自己猜得不错。
 
@@ -43,9 +43,9 @@ The wrinkleless, too smooth skin of the alien was a darkish yellow. His painted 
 
 飞行员点头。然后他指向那军官，竭力挤出一副尽量好奇的表情。
 
-回答比得又快又清楚：这异族人也是飞行员，或者至少对飞行器有几分统辖之权。进这栋楼以来头一回，拉夫觉出几分松弛。
+回答比得又快又清楚：这外星人也是飞行员，或者至少对飞行器有几分统辖之权。进这栋楼以来头一回，拉夫觉出几分松弛。
 
-这异族人那没有皱纹、过分光滑的皮肤是暗黄色。他那张彩绘的脸，足以吓哭任何懂事的地球小孩；通身的仪表谈不上讨喜。可他是开飞行器的，而且想谈谈行话——在没有共通语言的情况下尽量谈。既然拉夫右边那位红缠裹身的贵人全副心神都在盛宴上，追着盘里那几星碎屑团团转，地球人便把全副注意力交给了这位军官。
+这外星人那没有皱纹、过分光滑的皮肤是暗黄色。他那张彩绘的脸，足以吓哭任何懂事的地球小孩；通身的仪表谈不上讨喜。可他是开飞行器的，而且想谈谈行话——在没有共通语言的情况下尽量谈。既然拉夫右边那位红缠裹身的贵人全副心神都在盛宴上，追着盘里那几星碎屑团团转，地球人便把全副注意力交给了这位军官。
 
 ===Original===
 Twittering words poured in a stream from the warrior's lips. Raf shook his head regretfully, and the other jerked his shoulders in almost human impatience. Somehow that heartened Raf.
@@ -60,9 +60,9 @@ The officer was now urging him to go some place, and Raf, his dislike for being 
 
 靠着七拼八凑的猜测填补空隙——只怕多半是猜错的——拉夫弄明白了：这位军官是寥寥数人中的一位，仍掌握着那近乎失传的学问，会驾驶这座朽坏之城里还能上天的飞行器。去穹顶楼的一路上，拉夫已注意到种种迹象：这座大都会的居民拢共不过一小撮，且大半住在中央巨楼之内或左近。一群可悯的幸存者，在过去荣光的废墟间苟延。
 
-可此刻他丝毫不觉得这位热切试图沟通的军官，是一个垂死种族的退化分子。恰恰相反，拉夫环顾屋中诸异族人，觉出一种警醒，一股压抑的劲道，透着一个年轻而有活力的族群。
+可此刻他丝毫不觉得这位热切试图沟通的军官，是一个垂死种族的退化分子。恰恰相反，拉夫环顾屋中诸外星人，觉出一种警醒，一股压抑的劲道，透着一个年轻而有活力的族群。
 
-军官这时正撺掇他去个什么地方。拉夫对身处陌生人地盘腹心本就厌恶，此刻又翻涌上来，正要坚决摇头，第二个念头却拦住了他。他一直抗拒同飞梭分开。也许他可以说动这个异族人，借口看一台新奇的机器，把他带回飞行器那边。到了那儿他就赖着不走。他不知道霍巴特队长和拉布莱特自以为在这里能成什么事。至于他自己，拉夫确信，不飞过北面的山脉、不挨着 RS 10 落地，他这颗心是落不回原处的。
+军官这时正撺掇他去个什么地方。拉夫对身处陌生人地盘腹心本就厌恶，此刻又翻涌上来，正要坚决摇头，第二个念头却拦住了他。他一直抗拒同飞梭分开。也许他可以说动这个外星人，借口看一台新奇的机器，把他带回飞行器那边。到了那儿他就赖着不走。他不知道霍巴特队长和拉布莱特自以为在这里能成什么事。至于他自己，拉夫确信，不飞过北面的山脉、不挨着 RS 10 落地，他这颗心是落不回原处的。
 
 ===Original===
 It was as if the alien officer had read his thoughts, for the warrior uncrossed his black legs and got nimbly to his feet with a lithe movement, which Raf, cramped by sitting in the unfamiliar posture, could not emulate. No one appeared to notice their withdrawal. And when Raf hesitated, trying to catch Hobart's eye and make some explanation, the alien touched his arm lightly and motioned toward one of the curtained doorways. Conscious that he could not withdraw from the venture now, Raf reluctantly went out.
@@ -71,7 +71,7 @@ They were in a hall where bold bands of color interwove in patterns impossible f
 
 The hall gave upon a ramp leading down, and Raf recognized this. His confidence arose. They were on their way out of the building. Here the murals were missing so that he could look about him for reference points.
 ===Chinese===
-异族军官仿佛读懂了他的心思，武士分开盘着的黑腿，一个轻捷的翻身便立起身来——拉夫因久坐这陌生姿势而僵麻，可学不来。似乎无人留意他们的退席。拉夫还在迟疑，想瞅住霍巴特的目光解释一二，异族人已轻触他的手臂，朝一道垂帘门洞示意。明白自己已不能从这桩事里抽身，拉夫只得悻悻而出。
+外星军官仿佛读懂了他的心思，武士分开盘着的黑腿，一个轻捷的翻身便立起身来——拉夫因久坐这陌生姿势而僵麻，可学不来。似乎无人留意他们的退席。拉夫还在迟疑，想瞅住霍巴特的目光解释一二，外星人已轻触他的手臂，朝一道垂帘门洞示意。明白自己已不能从这桩事里抽身，拉夫只得悻悻而出。
 
 他们进了一条大厅，浓烈的色带交织成地球人的眼睛无从研读的纹样。拉夫慌忙垂目，盯着靴子底下的灰色地坪。他早先已领教过，想追那泼溅色纹的任何一线，都会让视觉出妖蛾子，还在他心里唤起一阵病态的惶恐。他的太空靴底嵌着金属磁板，踏在地面上咔咔作响；同伴一双赤足，却连一丝声息也无。
 
@@ -99,7 +99,7 @@ He followed the officer through a hatch at the bottom of the globe, only to be c
 ===Chinese===
 幸好要走的路不算长，抵达另一端的门口时，拉夫把一口如释重负的长气咽了回去。他们进了一座塔楼——不幸的是，这塔不过是又一程的中转，前方还有一道下斜的桥，又要凌空一荡！拉夫死死抓住扶栏——有这扶栏在，说明走这条路的人并非个个都像前面轻快踏行的军官那样满不在乎。这大约也解释了对方为何赤足——在这种路上，赤脚可比他那双靴子安全百倍。
 
-下斜的桥把他们送到一座方方正正的建筑前，它不知怎的透着一股有人气的模样，与周围那些楼不同。拉夫走到门口，便觉出一阵嗡鸣，他扶墙稳住身子，墙里的震颤透出来，暗示着楼内引擎的驱动、机器的搏动。进得楼内，军官穿过走廊上了一道坡，坡陡得拉夫爬得气喘，尽头正是屋顶。这里停的不是城里初见他们的那种舌头形飞行器，而是一艘光灿灿的球舰（globe ship）。军官停下，目光在地球人与机器之间来回，仿佛请拉夫分享他的得意。在飞行员看来，这东西同他在自己世界见识过的任何古今飞行器都少有相似之处。但他不怀疑这是异族工艺当下的极致，巴望着看它一显身手。
+下斜的桥把他们送到一座方方正正的建筑前，它不知怎的透着一股有人气的模样，与周围那些楼不同。拉夫走到门口，便觉出一阵嗡鸣，他扶墙稳住身子，墙里的震颤透出来，暗示着楼内引擎的驱动、机器的搏动。进得楼内，军官穿过走廊上了一道坡，坡陡得拉夫爬得气喘，尽头正是屋顶。这里停的不是城里初见他们的那种舌头形飞行器，而是一艘光灿灿的球舰（globe ship）。军官停下，目光在地球人与机器之间来回，仿佛请拉夫分享他的得意。在飞行员看来，这东西同他在自己世界见识过的任何古今飞行器都少有相似之处。但他不怀疑这是外星工艺当下的极致，巴望着看它一显身手。
 
 他跟着军官从圆球底部一道舱门钻进去，迎面却是一架他起初自认爬不上的梯子——梯级不过是些蹬脚窝，为乘员那双修长的赤足而设。拉夫啪地接通太空靴的磁力，总算上去了，只是速度远不及引路人。他们穿过好几层舱室，最后进了一间明摆着是这飞行器操纵舱的地方。
 
@@ -110,9 +110,9 @@ The Terran pilot squatted down on the small stool before the controls. Before hi
 
 Meanwhile he studied the scene on the visa plate, trying to find the roof on which they had left the flitter. But there was no point he was able to recognize.
 ===Chinese===
-那一排陌生的操纵杆与按钮对拉夫而言毫无意义，但他一丝不苟地盯着同伴的手势。他揣摩出，这不是艘太空船。他甚至怀疑这些异族人是否曾从自己的行星飞到过本星系的邻居那里。但这是艘远程飞船，巡航能力胜过他先前见的另一架飞行器。而且它此刻正在整备，要跑一趟不短的航程。
+那一排陌生的操纵杆与按钮对拉夫而言毫无意义，但他一丝不苟地盯着同伴的手势。他揣摩出，这不是艘太空船。他甚至怀疑这些外星人是否曾从自己的行星飞到过本星系的邻居那里。但这是艘远程飞船，巡航能力胜过他先前见的另一架飞行器。而且它此刻正在整备，要跑一趟不短的航程。
 
-地球飞行员在操纵台前的小凳上蹲坐下来。面前一块显像屏清清楚楚映着外面的天空和傍晚聚拢的云。拉夫不安地挪了挪身子。这时光流逝的信号，勾起了他急欲离开的心思——回 RS 10 去。他不想在这座城里过夜。无论如何，他得让军官送他回飞梭那儿——守着它，总好过被关在异族人的居所里。
+地球飞行员在操纵台前的小凳上蹲坐下来。面前一块显像屏清清楚楚映着外面的天空和傍晚聚拢的云。拉夫不安地挪了挪身子。这时光流逝的信号，勾起了他急欲离开的心思——回 RS 10 去。他不想在这座城里过夜。无论如何，他得让军官送他回飞梭那儿——守着它，总好过被关在外星人的居所里。
 
 与此同时，他研究着显像屏上的景象，想找出他们停放飞梭的那面屋顶。可找不出一个他认得的点。
 
@@ -123,11 +123,11 @@ In the end the Terran broke away and climbed down the thread of ladder to stand 
 
 The alien officer had watched him, and now a three-fingered hand was laid on Raf's sleeve while its owner looked into Raf's face and mouthed a trilling question.
 ===Chinese===
-拉夫转向军官，设法把回自己飞船去的念头比划明白。要么是他的手语不及对方灵光，要么是异族人不愿听懂。因为离开操纵舱之后，只是把圆球其余部分巡看了一遍，包括安置引擎的舱段——搁在别的时日，那地方能让拉夫着迷几个钟头。
+拉夫转向军官，设法把回自己飞船去的念头比划明白。要么是他的手语不及对方灵光，要么是外星人不愿听懂。因为离开操纵舱之后，只是把圆球其余部分巡看了一遍，包括安置引擎的舱段——搁在别的时日，那地方能让拉夫着迷几个钟头。
 
 末了，地球人摆脱了他，顺着那一线天梯爬下去，站到暮色下的屋顶上。他沿着开阔的平台缓缓兜圈，想找出点方位标记。城的中央巨楼高高耸峙，四周高塔林立。可哪一座塔，护着停放飞梭的那面屋顶呢？回到自己飞船身边的决心，是拉夫胸中一团不熄的火。
 
-异族军官一直在看他，此刻一只三指的手搭上拉夫的衣袖，它的主人望进拉夫的脸，啭出一串颤音般的问话。
+外星军官一直在看他，此刻一只三指的手搭上拉夫的衣袖，它的主人望进拉夫的脸，啭出一串颤音般的问话。
 
 ===Original===
 Without much hope the pilot sketched the set of gestures he had used before. And he was surprised when the other led the way down into the building. This time they did not go back to the bridge, which had brought them across the canyons of streets, but kept on down ramps within the building.
@@ -138,7 +138,7 @@ It was when they reached the street level that the officer did pause by one door
 ===Chinese===
 飞行员不抱什么希望地比出了先前那套手势。出乎意料，对方竟引路下楼。这一回他们没有折回那座带他们跨过街道峡谷的桥，而是顺着楼内的坡道一路向下。
 
-这地方一派忙碌的嗡嗡声。异族人个个裹着紧身的黑缠条、擦亮的金属胸甲，脸上画着黑白杠纹，或穿行大厅奔波差事，或埋头干着拉夫看不懂的活计。如今看来，倒像是他的向导急着送他走。
+这地方一派忙碌的嗡嗡声。外星人个个裹着紧身的黑缠条、擦亮的金属胸甲，脸上画着黑白杠纹，或穿行大厅奔波差事，或埋头干着拉夫看不懂的活计。如今看来，倒像是他的向导急着送他走。
 
 直到踏上街面层，军官才在一扇门前驻足，威严地招手命拉夫过来。地球人勉力从命——随即差点吐出来。
 
@@ -149,7 +149,7 @@ With a guttural sound which expressed his feelings as well as any words, the off
 
 This was the work of a deadly enemy, Raf gathered. And such a fate awaited any one of them who ventured beyond certain bounds of safety. Unless this enemy were destroyed, the city﻿—life itself﻿—was no longer theirs﻿—
 ===Chinese===
-他正低头望着一具尸体，一具死透了的尸体。从还黏在身上的污渍破布看，死者是个异族人，是个贵人，不是黑衣武士。那几乎把这不幸者撕成两半的豁开伤口，拉夫平生从未见过。
+他正低头望着一具尸体，一具死透了的尸体。从还黏在身上的污渍破布看，死者是个外星人，是个贵人，不是黑衣武士。那几乎把这不幸者撕成两半的豁开伤口，拉夫平生从未见过。
 
 军官喉咙里滚出一声粗音，把他的心绪表达得同言语一样到位，随即从地上拾起一杆断矛，带倒钩的矛头染着一种红黄色，同撕裂躯体上还在渗的血同色。他把那武器抡得离拉夫极近，逼得地球人退了一两步才不至碰上这件可怖的遗物，接着便爆出一段激愤的陈词。然后他回到手势上来——那对星航人好懂得多。
 
@@ -187,7 +187,7 @@ The alien officer made some comment in his slurred speech and faded away into th
 
 「是，长官。」这点他同意。摸黑翻山是送命的差事，换了他绝不去干。不过话说回来，在他心里，出了城睡觉才更安稳。他盘算着，敢不敢提议趁着暮色未尽赶到开阔地去，在乡间什么地方扎个营。
 
-异族军官含混地说了句什么，便隐入暗影不见了。拉夫看见其他人已拖出铺盖卷，摊在飞梭背风处，索里基则守着通讯器忙活，往 RS 10 回话。
+外星军官含混地说了句什么，便隐入暗影不见了。拉夫看见其他人已拖出铺盖卷，摊在飞梭背风处，索里基则守着通讯器忙活，往 RS 10 回话。
 
 ===Original===
 “… should not be too difficult to establish a common speech form,” Lablet was saying as Raf climbed into the flitter to tug loose his own roll. “Color and pitch both seem to carry meaning. But the basic pattern is there to study. And with the scanner to sort out those record strips﻿—did you adjust them, Soriki?”

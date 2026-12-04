@@ -154,8 +154,6 @@ With a quick, not undignified action, Cummins stepped back. "Gentlemen," said he
 
 「我的上司便在这里！」那人指着西尔维斯特先生说道，「我承认，他虽不自知，可到底是我的上司；至于我身为警员一节——那是五年前的事，今日却不是了。」说时，他一手抹下那副连鬓胡，一手摘去那副护目镜——那看门人霍普古德，便赫然立于众人之前！
 
----
-
 ===Original===
 It was a radiant figure that met Cicely, when she came downstairs with Paula, and a joyous group that soon surrounded the now blushing and embarrassed janitor, with questions and remarks concerning this great and unexpected development of affairs. But the fervor with which Mr. Stuyvesant clasped Bertram's hand, and the look with which Cicely turned from her young lover to bestow a final kiss upon the departing bride, was worth all the pains and self-denial of the last few weeks—or so the janitor thought, who with a quicker comprehension than usual, had divined the situation and rejoiced in the result. But the most curious thing of all was to observe how, with the taking off of his goggles, Hopgood had relapsed into his old shrinking, easily embarrassed self. The man who but a few minutes before had related in their hearing a clear and succinct narrative, now shrank if a question was put him, and stammered in quite his ancient fashion, when he answered Mr. Sylvester's shake of the hand, by a hurried:
 
@@ -181,8 +179,6 @@ Mr. Sylvester informed him; then added, "But look here, Hopgood, answer me one t
 「唉，先生，」对方摇着头答道，「一个人一辈子只会一副化装的本事，做职业侦探是没多大出息的。一副护目镜、一把红胡须，能蒙得住一个坏人，却蒙不住五十个。我这双眼睛是我命里的克星，先生，到头来叫我为它们丢了差事。只要能把它们遮起来，我便万事大吉。这不但使我像个像样的人，叫我放胆说话、放胆思虑，更把我化装得连我最好的朋友都认不出来；可时日一久，我这副护目镜太出名了，警务上便觉得我再无可大用之处，我也就不得不递上辞呈。这实在可惜，可我毫无变通的余地，先生。我若不是诸位一向认得的那副笨拙、口吃的模样，便是方才诸位所见的那位库明斯其人。」
 
 「无论哪一副模样，都是个诚实的人。」西尔维斯特先生答道，便放那看门人去了。
-
----
 
 ===Original===
 One more scene, and this in the house which Paula is henceforth to make a home for herself and its once melancholy owner. They have come back from their wedding-journey, and are standing in their old fashion, he at the foot, and she halfway up the stairs. Suddenly she turns and descends to his side.
@@ -220,7 +216,7 @@ It was only a line; but it made Mr. Sylvester's brow flush and his voice tremble
 ---
 
 ===Chinese===
-她抬起脸来，那一笑灿若星辰。「啊，上帝是慈悲的，」她喊道，「你必不至于少了那份十全十美的快乐；」说着，她从口袋里掏出一张小纸片，放进他手里。「这是我们去为雅克琳·雅法（Jacqueline Japha）入殓时，在她贴胸之处找到的。」
+她抬起脸来，那一笑灿若星辰。「啊，上帝是慈悲的，」她喊道，「你必不至于少了那份十全十美的快乐；」说着，她从口袋里掏出一张小纸片，放进他手里。「这是我们去为雅克琳·杰法（Jacqueline Japha）入殓时，在她贴胸之处找到的。」
 
 那不过区区一行字；却叫西尔维斯特先生热潮涌上额头，声音也为之颤抖。
 

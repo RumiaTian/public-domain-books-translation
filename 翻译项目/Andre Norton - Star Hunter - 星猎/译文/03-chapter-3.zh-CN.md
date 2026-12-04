@@ -160,7 +160,7 @@ Only—he did not find it. His mind had produced a detailed picture of that roun
 ===Chinese===
 林奇黎明醒来，缓缓地、懵懵地，梳理着声音、气味、念头。有过一间屋子，一个男人，麻烦与恐惧；然后有他，林奇·布罗迪，在这颗未测绘的边疆星球的荒野里活过了许多个季节。此刻那个世界就在他四周，他摸得到它的风，听得到它的声响，尝得出、嗅得着。它不是梦——那一个才是梦。必定如此！
 
-证明它。找到救生艇，沿着昨天的路线折回去，走过来事的源头——那一跤。那儿就是他滚下来的坡。坡上，他能找到出事时他正在探的那个兽穴。
+证明它。找到救生艇，沿着昨天的路线折回去，走过招来这一切的源头——那一跤。那儿就是他滚下来的坡。坡上，他能找到出事时他正在探的那个兽穴。
 
 只是——他没找到。他脑子里曾生成一幅细致入微的图景：一处浑圆的洼坑，坑底潜伏着强颚兽。可等他登上峭壁顶，放眼四望，哪里都没有坑缘该有的隆起土脊。他仔细搜寻了南南北北好长一段。没有兽穴——一点痕迹也没有。可记忆明明白白告诉他，昨天这里有一个。
 
@@ -202,8 +202,6 @@ For the present his own problem held him. That which beckoned was defeated, repu
 
 眼下他自己的难题占满了心神。那呼唤的东西败下阵去，被他的漠然击退。林奇迈开匀整的步子朝东小跑而去，与此同时，在遥远的地方，一个近似继电器的程序咔哒一声，切入第二套脉冲指令。
 
----
-
 ===Original===
 Well above the planet Hume spun a dial to bring in the image of the wide stretches of continents, the small patches of seas. They would set down on the western land mass. Its climate, geographical features and surface provided the best site. And he had the very important coordinates for their camp already taped in the directo.
 
@@ -242,6 +240,6 @@ They were down—right on the mark. Hume saw to the unpacking and activating of 
 ===Chinese===
 降落——分毫不差落在标点上。休姆监督着拆箱、启动那些保护和伺候平民客户的机器设备。他拍开最后一座泡泡帐篷的充气阀，挑剔地看着它从一小卷布料鼓胀成一座抗风雨、单间、冷暖空调俱全的居所。
 
-「收拾停当，就等您入住了，阁下（Gentlehomo）。」他向那个小个子男人汇报。那人正站在那里四下张望，带着孩童般对新奇事物的惊叹。
+「收拾停当，就等您入住了，阁下。」他向那个小个子男人汇报。那人正站在那里四下张望，带着孩童般对新奇事物的惊叹。
 
 「真是精巧，猎人。啊——那边那个是什么？」他的嗓音也透着急切，手指朝东一指。

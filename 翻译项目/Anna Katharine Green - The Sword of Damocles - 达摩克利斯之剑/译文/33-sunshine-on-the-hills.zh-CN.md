@@ -26,7 +26,7 @@ Thus it is with us. We slide in a groove and seem happy, when suddenly a book we
 In the full tide of this unrest, Paula went out for a solitary walk on the hills. Nature can soothe if she cannot satisfy. Then the day itself was one to make the soul glad and the heart rejoice. As the young girl trod the meadows, she wondered that she could be sad. Earth and air were so full of splendor. Nature seemed to be in league with the angels of light. September stood upon the earth like a goddess of might and glory. Every tint of green that variegated the mountainside, wooed the eye with suggestions of unfathomable beauty. A bough of scarlet flame lit here and there amid the verdure, served to illuminate the woods as for the passage of a king; and not Solomon in all his glory ever wore an aspect more sumptuous than the flowers that flecked the meadow and fringed the hardy roadside with imperial purple. A wind was blowing, a keen but kindly breeze, laden with sweetness and alert to awaken Aeolian airs from the boughs of whistling beech and alder. Even the low field grasses seemed to partake in the general cheer, and nodded to each other with a witching and irresistible abandon. Had a poet been at her side, or anyone capable of divining the hidden things of nature, what a commentary to all their united thoughts she would have found in the delicious tremble of the laughing leaves, in the restless music of the runaway brooks, in the lowly crickets with their single song, in the cloud-haunting birds with their trailing melodies, and in all the roll and rumble of earth's commingled noises. Alluring as was the book of nature, she could not read it alone. She felt the lack of a loving hand to turn the page. "Is it that I am lonely!" she murmured.
 
 ===Chinese===
-正是在这一腔不安涨满心头的时候，宝拉独自上了山，在山岗间散步。纵使大自然不能填满一颗心，至少也能抚慰它。况且这一日本身便是叫灵魂欢喜、叫心底雀跃的日子。少女踏过一片片草场，竟奇怪自己怎还能伤怀。大地与天空都盛满华彩。大自然仿佛与光明天使们结成一气。九月立于大地之上，宛如一位威严而辉煌的女神。山坡上深浅不一的每一抹绿，都向人眼递来深不可测之美的暗示。绿叶之间，这里那里亮起一枝猩红的火光，把树林照得如同迎一位国王的仪仗——便是所罗门（Solomon）极盛之时，也从未披戴得比这更华丽：那些撒在草场上、镶在坚韧路旁、把御紫铺成一道花边的野花，比他所穿戴的还要考究。一阵风吹着，凛冽而温厚，满载清甜，又灵敏地从不作响的山毛榉与桤木的枝头唤醒几缕风神之曲。连田里低矮的野草也似分享着这一片欢腾，彼此点着头，一副迷人而不可抗拒的忘情模样。倘若这时有位诗人伴在她身旁，或者哪怕只是一个能窥得大自然隐秘的人，那么，在那笑靥般的树叶那叫人销魂的轻颤里，在那夺路奔逃的小溪那不肯安歇的乐声里，在那卑微蟋蟀那单一的吟唱里，在那盘桓云端的飞鸟那拖长的啼啭里，在这一切大地众声交滚交响的翻腾轰鸣里，她该能替两人共有的种种思绪，寻见一段多么贴切的注脚啊。大自然这本书纵然迷人，她却读不下去。她觉出少了一只带着爱意的手来替她翻动书页。「莫不是我太孤单了罢！」她低声道。
+正是在这一腔不安涨满心头的时候，宝拉独自上了山，在山岗间散步。纵使大自然不能填满一颗心，至少也能抚慰它。况且这一日本身便是叫灵魂欢喜、叫心底雀跃的日子。少女踏过一片片草场，竟奇怪自己怎还能伤怀。大地与天空都盛满华彩。大自然仿佛与光明天使们结成一气。九月立于大地之上，宛如一位威严而辉煌的女神。山坡上深浅不一的每一抹绿，都向人眼递来深不可测之美的暗示。绿叶之间，这里那里亮起一枝猩红的火光，把树林照得如同迎一位国王的仪仗——便是所罗门（Solomon）极盛之时，也从未披戴得比这更华丽：那些撒在草场上、镶在坚韧路旁、把御紫铺成一道花边的野花，比他所穿戴的还要考究。一阵风吹着，凛冽而温厚，满载清甜，又灵敏地从低啸的山毛榉与桤木的枝头唤醒几缕风神之曲。连田里低矮的野草也似分享着这一片欢腾，彼此点着头，一副迷人而不可抗拒的忘情模样。倘若这时有位诗人伴在她身旁，或者哪怕只是一个能窥得大自然隐秘的人，那么，在那笑靥般的树叶那叫人销魂的轻颤里，在那夺路奔逃的小溪那不肯安歇的乐声里，在那卑微蟋蟀那单一的吟唱里，在那盘桓云端的飞鸟那拖长的啼啭里，在这一切大地众声交滚交响的翻腾轰鸣里，她该能替两人共有的种种思绪，寻见一段多么贴切的注脚啊。大自然这本书纵然迷人，她却读不下去。她觉出少了一只带着爱意的手来替她翻动书页。「莫不是我太孤单了罢！」她低声道。
 
 ===Original===
 The thought deepened her trouble. Coming down from the hillside, she entered a skirting of woods that ran along by the river. Here she had always found peace and some of her richest treasures of thought. Through this opaline archway she had walked with her fancies, like Saint Catherine with her lily. It was sacred to all that was sweet and deep and pure within her. "Lonely!" she whispered; "I will not be lonely. To some God gives years of happy companionship; to others but a day. Shall one complain because it has fallen to his portion to have the lesser share? I will remember my one day and be glad."
@@ -204,7 +204,7 @@ With a swelling of the heart which she could not understand, she leaned over the
 
 「这是来自城市的一份惦念！」恩赛先生风度翩翩地说，「我想，它或许能帮你想起几段快乐的时光来。」
 
-她俯身在那一大簇玫瑰与天芥菜紫的浅紫色花之上，心头一阵说不清的澎湃。她觉得自己简直想伸手把它们拥入怀中；那已不只是花，那是她这一切月来所失、所渴盼的一切的可见象征。
+她俯身在那一大簇玫瑰与天芥菜花之上，心头一阵说不清的澎湃。她觉得自己简直想伸手把它们拥入怀中；那已不只是花，那是她这一切月来所失、所渴盼的一切的可见象征。
 
 「我仿佛是在这一部分里，收到了整体。」她说。
 
@@ -238,7 +238,7 @@ With a proud stooping of his head, he took her hand and kissed it. The action be
 
 「你所求的这件事，我若踌躇着不肯应承，那是因为『朋友』这一个词所担的分量实在太重了。」她说，带着一种温柔的郑重，把她话里或会藏着的锋芒一概卸去了。
 
-「我知道，」他答道，「相知如此之浅便贸然相求，我是太冒昧了；可人生短促，真正的宝物又这般稀有。你不至于拒绝我罢，费尔柴尔德小姐？」说着见她垂下眼，便急忙接着道，「我相识的人以打计——自称是我朋友的人，也以打计；可我没有一个*朋友*。我要一个；我要你做那一个。你可愿？不过我可得先警告你，我会吃醋的，」他接着说，那乐天的性子又冒了头，「我若瞧见这个圈子漫无节制地往外扩张，是不乐意的。我要的是我自己的位子，谁也别想占我的位子。」
+「我知道，」他答道，「相知如此之浅便贸然相求，我是太冒昧了；可人生短促，真正的宝物又这般稀有。你不至于拒绝我罢，费尔柴尔德小姐？」说着见她垂下眼，便急忙接着道，「我相识的人动辄数十——自称是我朋友的人，也以打计；可我没有一个*朋友*。我要一个；我要你做那一个。你可愿？不过我可得先警告你，我会吃醋的，」他接着说，那乐天的性子又冒了头，「我若瞧见这个圈子漫无节制地往外扩张，是不乐意的。我要的是我自己的位子，谁也别想占我的位子。」
 
 「一个位子既已给了朋友，便谁也填不了。各人有各人自己的角落。」
 
@@ -249,8 +249,6 @@ With a proud stooping of his head, he took her hand and kissed it. The action be
 他矜持地俯下头，执起她的手，吻了一下。这个动作与他相宜；他身量高而匀称，由真情生发的殷勤，落在他身上是恰到好处的。她不由得想起那些古老传说里北欧骑士的旧事；他立得那样光彩照人，又俯得那样低。
 
 「我要按我这位朋友那女王般的身价去珍重她。」他说；不再多话，道了别，便告辞而去。
-
----
 
 ===Original===
 "Paula!"

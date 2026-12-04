@@ -524,7 +524,7 @@ If I had expected anything from the presence in the carriage of the woman who ha
 The mark which I had left on the curbstone behind me sufficiently showed the nature of my resolve, and when we made the first turn at the end of the block I leaned back in my seat and laying my finger on my wrist, began to count the pulsations of my blood. It was the only device that suggested itself, by which I might afterward gather some approximate notion of the distance we travelled in a straight course downtown. I had just arrived at the number seven hundred and sixty-two, and was inwardly congratulating myself upon this new method of reckoning distance, when the wheels gave a lurch and we passed over a car track. Instantly all my fine calculations fell to the ground. We were not in Madison Avenue, as I supposed; could not be, since no track crosses that avenue below Fifty-ninth Street, and we were proceeding on as we could not have done had we gained the terminus of the avenue at Twenty-third Street. Could it be that the carriage had not been turned around while I was in the house, and that we had come back by way of Fifth Avenue? I could not remember﻿—in fact, the more I tried to think which way the horses’ heads were directed when we went into the house, the more I was confused. But presently I considered that wherever we were, we certainly had not passed over the narrow strip of smooth pavement in front of the Worth monument, and therefore could not have reached Twenty-third Street by way of Fifth Avenue. We must be up town, and that track we crossed must have been at Fifty-ninth Street. And soon, as if to assure me of this, we took a turn, quickly followed at a block’s length by another, after which I had no difficulty in recognizing the smooth pavement of the entrance to the Park or the roll down Fifth Avenue afterwards. “They have thought to confuse me by an extra mile or so of travel,” thought I, with some complacency, “but the streets of New York are too simply laid out to lend themselves to any such easy mode of mystification.” Yet I have thought since then how, with a smarter man on the box, the affair might have been conducted so as to have baffled the oldest citizen in any attempt at calculation.
 
 ===Chinese===
-我留在身后路缘石上的那个记号，已足以表明我下定了怎样的决心。待到我们在街区尽头拐过第一个弯，我便向后靠在座背上，把一根手指搭到手腕上，开始数血液的搏动。这是我能想得出的唯一办法，日后好借此对我们一路朝城南直线驶过的距离，得出一个大致的概念。我刚好数到七百六十二下，正暗自为这测算距离的新法子得意，车轮忽然一颠，我们压过了一道有轨马车的轨道。顷刻间我那番精妙的盘算尽数落空。我们并不在我原以为的麦迪逊大道上；也不可能在——因为那条大道在五十九街以南并无轨道横穿，而我们仍在前行，若是已到了二十三街那端的大道尽头，便不可能如此。莫非我在屋里那会儿，马车并未掉头，我们其实是经第五大道返回的？我记不清了——其实，我越是回想进屋时马头朝着哪个方向，便越是糊涂。但随即我又转念：无论我们在哪儿，我们必定不曾从沃斯（Worth）纪念碑前那一段窄窄的平整路面上经过，故而断不会是由第五大道抵达二十三街的。我们必是在城北，方才压过的那道轨道也必是在五十九街。不多时，仿佛有意印证这一点，我们拐了一个弯，紧接着隔一个街区又拐了一个；此后我便毫不费力地认出了公园入口处那一段平整的路面，以及随之而来的沿第五大道而下的那段行程。「他们想多绕一两英里路来迷惑我，」我颇有些自得地想，「可纽约的街道布局太过规整，这一套简单的障眼法是行不通的。」然而事后我又曾想：若是车夫座上换一个更精明的人操办此事，本可安排得天衣无缝，任凭城里最老的居民怎样推算也无从看破。
+我留在身后路缘石上的那个记号，已足以表明我下定了怎样的决心。待到我们在街区尽头拐过第一个弯，我便向后靠在座背上，把一根手指搭到手腕上，开始数血液的搏动。这是我能想得出的唯一办法，日后好借此对我们一路朝下城直线驶过的距离，得出一个大致的概念。我刚好数到七百六十二下，正暗自为这测算距离的新法子得意，车轮忽然一颠，我们压过了一道有轨马车的轨道。顷刻间我那番精妙的盘算尽数落空。我们并不在我原以为的麦迪逊大道上；也不可能在——因为那条大道在五十九街以南并无轨道横穿，而我们仍在前行，若是已到了二十三街那端的大道尽头，便不可能如此。莫非我在屋里那会儿，马车并未掉头，我们其实是经第五大道返回的？我记不清了——其实，我越是回想进屋时马头朝着哪个方向，便越是糊涂。但随即我又转念：无论我们在哪儿，我们必定不曾从沃斯（Worth）纪念碑前那一段窄窄的平整路面上经过，故而断不会是由第五大道抵达二十三街的。我们必是在城北，方才压过的那道轨道也必是在五十九街。不多时，仿佛有意印证这一点，我们拐了一个弯，紧接着隔一个街区又拐了一个；此后我便毫不费力地认出了公园入口处那一段平整的路面，以及随之而来的沿第五大道而下的那段行程。「他们想多绕一两英里路来迷惑我，」我颇有些自得地想，「可纽约的街道布局太过规整，这一套简单的障眼法是行不通的。」然而事后我又曾想：若是车夫座上换一个更精明的人操办此事，本可安排得天衣无缝，任凭城里最老的居民怎样推算也无从看破。
 
 ===Original===
 When we stopped in front of the Albemarle I quietly thanked the woman who had conducted me, and stepped to the ground. Instantly the door shut behind me, the carriage drove off, and I was left standing there like a man suddenly awakened from a dream.
@@ -604,7 +604,7 @@ That last question sprung upon me unawares, and I am afraid I blushed. “No,”
 But the fates were against me, or the good angels perhaps, and at the next comer I met an old acquaintance, the very opposite of Farrar in character, who with a long love story of his own fired, my imagination to such an extent that in spite of myself I turned down —﻿—﻿— Street, and was proceeding to pass her house, when suddenly the thought struck me, “How do I know that this unapproachable daughter of one of our most prominent citizens is one and the same person with my dainty little charmer? Widowers with young daughters are not so rare in this great city that I need consider the question as decided, because by a half superstitious freak of my own I have settled upon this house as the one I was in the other night. My inamorata may be the offspring of a musician for all I know.” And inflamed at the thought of this possibility﻿—I remembered the piano, you see﻿—I gave to the winds all my fine resolutions and only asked how I could determine for once and all, whether I had ever crossed the threshold of the house before me. Some men would have run up the stoop, rung the bell and asked to see Mr. Preston on some pretended business he could easily conjure up to suit the occasion, but my face is too well known for me to risk any such attempt, besides I was too anxious to win the confidence of the young girl to shock her awakened sense of propriety by seeming to seek her where she did not wish to be found. And yet I must enter that house and see for myself if it was the one that held her on that memorable evening.
 
 ===Chinese===
-然而命运偏与我作对——或许是我的好天使罢。在下一个街角，我遇见了一位旧相识，性情与法拉尔恰是相反。他有一长串自己的恋爱故事，把我的想象点燃得那般炽烈，以至于身不由己地，我竟拐进了——街，正要从她那宅子的门前经过。忽然一个念头击中了我：「我怎么就知道，这位我们城里最显赫人物之一的那位高不可攀的女儿，便与那位娇美的小意中人是同一个人呢？在这偌大一座城里，带着年轻女儿的鳏夫并不稀罕，我大可不必只因自己凭着一半是迷信的兴致，便认定这宅子便是我那一夜所到之地，便把问题看作已然定局。我所倾心的那个人，说不定原是某位音乐家的女儿，也未可知。」这一可能性一旦在心头燃起——你看，我记得那架钢琴——我那些漂亮的决心便尽数付诸东霄，只剩下这一个问题：我怎能一劳永逸地弄清楚，我究竟曾否跨过眼前这座宅子的门槛？换作别人，怕是会三步并两步奔上门前的台阶，按响门铃，借口一桩他不难临时编出来对付这场合的生意，求见普雷斯顿先生。可我的脸太熟，不便冒这样的险；何况我太想赢得那少女的信任，不愿以这般她不愿被人寻见时却似乎硬要找上门来的样子，去惊扰她那已被唤醒的、对得体的顾惜。然而我毕竟非得踏进那宅子、亲眼看看它是否就是那个难忘的夜晚盛着她的那一座不可。
+然而命运偏与我作对——或许是我的好天使罢。在下一个街角，我遇见了一位旧相识，性情与法拉尔恰是相反。他有一长串自己的恋爱故事，把我的想象点燃得那般炽烈，以至于身不由己地，我竟拐进了——街，正要从她那宅子的门前经过。忽然一个念头击中了我：「我怎么就知道，这位我们城里最显赫人物之一的那位高不可攀的女儿，便与那位娇美的小意中人是同一个人呢？在这偌大一座城里，带着年轻女儿的鳏夫并不稀罕，我大可不必只因自己凭着一半是迷信的兴致，便认定这宅子便是我那一夜所到之地，便把问题看作已然定局。我所倾心的那个人，说不定原是某位音乐家的女儿，也未可知。」这一可能性一旦在心头燃起——你看，我记得那架钢琴——我那些漂亮的决心便尽数付诸东流，只剩下这一个问题：我怎能一劳永逸地弄清楚，我究竟曾否跨过眼前这座宅子的门槛？换作别人，怕是会三步并两步奔上门前的台阶，按响门铃，借口一桩他不难临时编出来对付这场合的生意，求见普雷斯顿先生。可我的脸太熟，不便冒这样的险；何况我太想赢得那少女的信任，不愿以这般她不愿被人寻见时却似乎硬要找上门来的样子，去惊扰她那已被唤醒的、对得体的顾惜。然而我毕竟非得踏进那宅子、亲眼看看它是否就是那个难忘的夜晚盛着她的那一座不可。
 
 ===Original===
 Pondering the question, I looked back at the door so obstinately closed against my curiosity, when to my satisfaction and delight it suddenly opened and a man stepped out, whom I instantly recognized as a business agent for one of the largest pianoforte manufactories in the city. “The heavens smile upon my enterprise,” thought I, and waited for the man to come up with me. He was not only a friend of mine but largely indebted to me in various ways, so that I knew I had only to urge a request for it to be immediately granted, and that, too, without any questions or gossip.
@@ -738,7 +738,7 @@ She turned and looked me gently in the eye, she did not need to speak. Regret, s
 But not to rest. With all the earnestness with which a man sets himself to decide upon the momentous question of life or death, I gave myself up to a night of reflection, and seated in my solitary bachelor apartment, debated with myself as to the resolution at which I had dimly hinted in my parting words to Miss Preston.
 
 ===Chinese===
-我试图帮她一把。「钢琴家贝特拉姆·曼德维尔，与撒迪厄斯·普雷斯顿（Thaddeus Preston）的女儿之间，差别实在太大了。」
+我试图帮她一把。「钢琴家伯特兰·曼德维尔，与撒迪厄斯·普雷斯顿（Thaddeus Preston）的女儿之间，差别实在太大了。」
 
 她转过脸来，温柔地看着我的眼睛，她不必开口。遗憾、羞愧、渴慕，一一在她沉静的目光中闪过。
 
@@ -756,7 +756,7 @@ That I am a musician by nature, my success with the public seems to indicate. Th
 Love, as you say, seems at first blush too insecure a joy, if not often too trivial a one, to unsettle a man in his career and change the bent of his whole after life; especially a love born of surprise and fed by the romance of distance and mystery. Had I met her in ordinary intercourse, surrounded by her friends and without the charm cast over her by unwonted circumstances, and then had felt as I did now that of all women I had seen, she alone would ever move the deep springs of my being, it would be different. But with this atmosphere of romance surrounding and hallowing her girl's form till it seemed almost as ethereal and unearthly as that of an angel's, was I safe in risking fame or fortune in an attempt to acquire what in the possession might prove as bare and commonplace as a sweep of mountain heather stripped of its sunshine. Curbing every erratic beat of my heart, I summoned up her image as it bloomed in my fancy, and surveying it with cruel eyes, asked what was real and what the fruit of my own imagination. The gentle eye, the trembling lip, the girlish form eloquent with the promise of coming womanhood—were these so rare, that beside them no other woman should seem to glance or smile or move? And her words! what had she said, that any simple-minded, modest yet loving girl might not have uttered under the circumstances. Surely my belief in her being the one, the best and the dearest was a delusion, and to no delusion was I willing to sacrifice my art.
 
 ===Chinese===
-爱，正如你所说，乍看之下是一种太不牢靠的快乐——若不是说常常太轻浮的一种——不足以搅乱一个男子的前程、改变他整个余生的心志所向；尤其是一种生于意外、靠距离与神秘的浪漫气氛滋养起来的爱。倘若我是在寻常的交往中遇见她，她置身于自己的朋友之间、没有那一反常态的境遇为她披上的魅力，然后我才感到如同现在这般——在我所见的一切女子中，唯有她能触动我生命深处的那几根弦——那就不同了。可是，有这一重浪漫的氛围环绕着、圣化着她那少女的身形，直到它看上去几乎如天使一般空灵出尘——我把名声与 fortune 一并押上，去争取一件也许一旦拥有便如一片被剥去了阳光的山坡石楠花一般寡淡平庸的东西，这样冒险稳妥吗？我压下心脏每一阵任性的跳动，唤出她在我幻想中绽放的模样，用冷酷的目光打量它，问自己什么是真实的、什么又是我自己想象的产物。那温柔的眼睛、那颤动的嘴唇、那少女的身姿——其中饱含着行将到来的成年女子之态的允诺——这些果真稀罕到，除她之外再没有别的女子看来能一顾、一笑、一动了吗？还有她说的话！她说过哪一句，是任何心地单纯、矜持却深情的姑娘在那样的情境下不会说出口的呢？我认定她是那唯一的一个、最好也最珍贵的那个，这无疑是一种妄想，而任何妄想我都不愿为之牺牲我的艺术。
+爱，正如你所说，乍看之下是一种太不牢靠的快乐——若不是说常常太轻浮的一种——不足以搅乱一个男子的前程、改变他整个余生的心志所向；尤其是一种生于意外、靠距离与神秘的浪漫气氛滋养起来的爱。倘若我是在寻常的交往中遇见她，她置身于自己的朋友之间、没有那一反常态的境遇为她披上的魅力，然后我才感到如同现在这般——在我所见的一切女子中，唯有她能触动我生命深处的那几根弦——那就不同了。可是，有这一重浪漫的氛围环绕着、圣化着她那少女的身形，直到它看上去几乎如天使一般空灵出尘——我把名声与家财一并押上，去争取一件也许一旦拥有便如一片被剥去了阳光的山坡石楠花一般寡淡平庸的东西，这样冒险稳妥吗？我压下心脏每一阵任性的跳动，唤出她在我幻想中绽放的模样，用冷酷的目光打量它，问自己什么是真实的、什么又是我自己想象的产物。那温柔的眼睛、那颤动的嘴唇、那少女的身姿——其中饱含着行将到来的成年女子之态的允诺——这些果真稀罕到，除她之外再没有别的女子看来能一顾、一笑、一动了吗？还有她说的话！她说过哪一句，是任何心地单纯、矜持却深情的姑娘在那样的情境下不会说出口的呢？我认定她是那唯一的一个、最好也最珍贵的那个，这无疑是一种妄想，而任何妄想我都不愿为之牺牲我的艺术。
 
 ===Original===
 But straight upon that conclusion came sweeping down a flood of counter-reasons. If not the wonder she seemed, she was at least a wonder to me. If I had seen her under romantic circumstances, and unconsciously been influenced by them, the influence had remained and nothing would ever rob her form of the halo thus acquired. Whether I ever won her to my fireside or not, she must always remain the fairy figure of my dreams, and being so, the gentle eye and tender lip acquired a value that made them what they seemed, the exponent of love and happiness. And lastly if love well or illy founded was an uncertain joy, and the passion for a woman a poor substitute for the natural incentive of talent or ambition, *this* love had within it the beginning of something deeper than joy, and in the passion thus cheaply characterized, dwelt a force and living fire that notwithstanding all I have hitherto achieved, has ever been lacking from my dreams of endeavor.
@@ -788,7 +788,7 @@ But the genius that watches over the affairs of true love was with me notwithsta
 ===Chinese===
 「我去就这种事接近他，简直比徒劳还不如，」我在心里脱口而出。「他纵然不因音乐家这一点而把我盯得无地自容，也会因我是个新起家的人而这么做。」我差一点就把整件事放弃了。
 
-然而，纵然我周遭的处境如此不利，那守护真爱之事的 Genius 仍与我同在。不多时我便如期得到了对普雷斯顿先生的引见，我发现，在他那拒人于千里之外的严峻神情之下，藏着一星对青年的善意之火，以及对一切男子气概之奋进的明确同情——只要那奋进的方向是他赞成的；此外，我这个人本身也合他的意，他也存着几分青眼看待我，直到站在我们之间的那位朋友，偶然而又十分自然地提及我的职业，他方才得知我是个音乐家——这时他脸上便掠过一层明显的变化，并以他那种不许人回嘴的生硬、决断的口吻嚷道：
+然而，纵然我周遭的处境如此不利，那守护真爱之事的守护之灵仍与我同在。不多时我便如期得到了对普雷斯顿先生的引见，我发现，在他那拒人于千里之外的严峻神情之下，藏着一星对青年的善意之火，以及对一切男子气概之奋进的明确同情——只要那奋进的方向是他赞成的；此外，我这个人本身也合他的意，他也存着几分青眼看待我，直到站在我们之间的那位朋友，偶然而又十分自然地提及我的职业，他方才得知我是个音乐家——这时他脸上便掠过一层明显的变化，并以他那种不许人回嘴的生硬、决断的口吻嚷道：
 
 「是个在钢琴上叮叮咚咚的，嗯？我说，把脑筋花在这上头，太没出息了，就连把指头花在这上头也是。听说我们做不成朋友了，真遗憾。」不等回答，他便挽起我那位引介人的胳膊，把他拉到一旁一两步。「你怎么不早说他是音乐家曼德维尔呢，」我听见他用几分埋怨的口气问。「你难道不知道我觉得这帮人全都是可憎之物吗？哪怕其中最了不起的人，哪怕他是鲁宾斯坦（Rubenstein）本人，我对自家银行里的小职员都比对他更尊重些。」随即，他换了一种更低、却分明清晰、几乎像是存心要我听见的声调：「我女儿偏偏也偏向这种花哨玩意儿，近来还请求我准许她结识几个搞音乐的人物，可我不久便使她明白：裹在小丑外套之下的男子气概对她不可能有什么吸引力；一个人，无论男女，一旦沦落到不过是个拨弄悦耳声响的，便已退化到了一种幼童阶段，与她那荷兰祖先的刚健精力与办事魄力没什么共通之处了。我女儿也从不肯屈尊去结交任何她不能请到她父亲餐桌上就座的人。」
 
@@ -812,7 +812,7 @@ And the Rubicon was passed.
 ===Chinese===
 「我原以为令嫒还是个孩子呢。」他的同伴大着胆子说了一句。
 
-「普雷斯顿小姐十六岁了，恰好是六十七年前我母亲把她的一只手交给我的令尊时的年纪。」随着这一滴滚烫的铅落进我本已激荡的胸怀，他们走过去了。
+「普雷斯顿小姐十六岁了，恰好是六十七年前我母亲把她的一只手交给家父时的年纪。」随着这一滴滚烫的铅落进我本已激荡的胸怀，他们走过去了。
 
 他对自家银行里的小职员还更尊重些！那么他那位银行小职员，或者更理想些，一个手头宽裕、在更合他所表露之趣味的实业中任职的青年，可有赢得他女儿的机会？我开始觉得也许有。「路子越来越清楚了！」我叫出声来。
 
@@ -894,7 +894,7 @@ And with the last lingering look natural to a parting for years, we separated th
 Young Mandeville having finished his story, looked at his uncle. He found him sitting in an attitude of extreme absorption, his right arm stretched before him on the table, his face bent thoughtfully downwards and clouded with that deep melancholy that seemed its most natural expression, "He has not heard me," was the young man's first mortifying reflection. But catching his uncle's eye which at that moment raised itself, he perceived he was mistaken and that he had rather been listened to only too well.
 
 ===Chinese===
-小曼德维尔把他的故事讲究，便望着他的叔父。只见叔父正坐在那里，一副出神到了极点的姿态——右臂伸在面前的桌上，脸若有所思地俯着，笼着那一重仿佛才是它最自然神情的深深忧郁。「他根本没在听。」这是年轻人头一个叫人难堪的念头。可这当儿他撞上了叔父抬起的目光，这才明白自己错了，倒不如说是对方听得太过仔细了。
+小曼德维尔把他的故事讲完，便望着他的叔父。只见叔父正坐在那里，一副出神到了极点的姿态——右臂伸在面前的桌上，脸若有所思地俯着，笼着那一重仿佛才是它最自然神情的深深忧郁。「他根本没在听。」这是年轻人头一个叫人难堪的念头。可这当儿他撞上了叔父抬起的目光，这才明白自己错了，倒不如说是对方听得太过仔细了。
 
 ===Original===
 "You must forgive me if I have seemed to rhapsodize," the young man stammered. "You were so quiet I half forgot I had a listener and went on much as I would if I had been thinking aloud."
@@ -1054,7 +1054,7 @@ It was as if an atmosphere of worldliness had settled down upon this room sancti
 ===Chinese===
 这间屋子方才还被一番纯洁而高尚的爱情的言辞所圣化，此刻却仿佛落下了满满一层世俗的浊气。西尔维斯特先生面有不安之色，伯特兰则想找句话来说，却什么也找不出来。
 
-「我好像带来了一阵阴霾似的。」她忽而以一种从容的口气咕哝了一句，那口气与她那双沉甸甸的眼皮下射出来的、半含猜疑的一瞥，颇有几分不相称——她那一瞥先投向这位、又投向她跟前两位先生中的那一位。「不，我不坐，」她丈夫让了她一把椅子，她又补上一句。「我累得要死，这就想回房去了；可我方才打断了你们，记得你们正要说一句什么关于婚姻之道的高论来着。这个题目倒也有趣，我倒想听听，一位在这题目上如此够资格说话的人——」说到这里，她朝她丈夫慢条斯理、有几分慵懒地蹲了一礼，那一眼的神情，从卖弄到挑衅，什么意味都未尝不可——「对一位像曼德维尔先生这样的年轻人，到底要说些什么。」
+「我好像带来了一阵阴霾似的。」她忽而以一种从容的口气咕哝了一句，那口气与她那双沉甸甸的眼皮下射出来的、半含猜疑的一瞥，颇有几分不相称——她那一瞥先落到这一位、又落到她跟前两位先生中的另一位身上。「不，我不坐，」她丈夫让了她一把椅子，她又补上一句。「我累得要死，这就想回房去了；可我方才打断了你们，记得你们正要说一句什么关于婚姻之道的高论来着。这个题目倒也有趣，我倒想听听，一位在这题目上如此够资格说话的人——」说到这里，她朝她丈夫慢条斯理、有几分慵懒地蹲了一礼，那一眼的神情，从卖弄到挑衅，什么意味都未尝不可——「对一位像曼德维尔先生这样的年轻人，到底要说些什么。」
 
 ===Original===
 Edward Sylvester who was regarded as an autocrat among men, and who certainly was an acknowledged leader in any company he chose to enter, bowed his head before this anomalous glance with a gesture of something like submission.
@@ -1076,7 +1076,7 @@ Edward Sylvester who was regarded as an autocrat among men, and who certainly wa
 "Indeed!" and for once the delicate cheek flushed deeper than its rouge. "And why do you say this?" she inquired, dropping her coquettish manner and flashing upon them both, the haughty and implacable woman Bertram had always believed her to be, notwithstanding her vagaries and fashion.
 
 ===Chinese===
-「噢，你既要追根问底，」他轻描淡写地答道，「又愿意担下我那句倒霉话似乎加在贵性别身上的那种指摘，那我不过是对我侄子说：一个男子若把他全部指望都放在一个女子的信义上，便难免要尝失望的滋味。就算他终于娶到了她，为他这一番而作的任何大牺牲，他日后也仍有可能懊悔。」
+「噢，你既要追根问底，」他轻描淡写地答道，「又愿意担下我那句倒霉话似乎加在贵性别身上的那种指摘，那我不过是对我侄子说：一个男子若把他全部指望都放在一个女子的信义上，便难免要尝失望的滋味。就算他终于娶到了她，为她而作的任何大牺牲，他日后也仍有可能懊悔。」
 
 「当真！」这一回，那张精巧的脸颊竟涨得比方才胭脂还要深一层。「您又为什么说出这种话来？」她追问着，那副卖弄风情的做派一抛而尽，露出她那副倨傲而不可折辱的模样——这原是伯特兰一向所认定的她的真面目，任凭她再怎么行事乖张、再怎么趋时慕尚，都是改不了的。
 
@@ -1148,7 +1148,7 @@ And the church up over the hills! and the long Sunday walk at mother's side with
 But the mother! She did not dread that day. Her eyes used to brighten when the bell began to ring from the old church steeple. Her eyes! how they mingled with every picture! They seemed to fill the night. What a sparkle they had, yet how they used to soften at his few hurried caresses. He was always too busy for kisses; there were the snares in the north woods to be looked after; the nest in the apple-tree to be inquired into; the skates to be ground before the river froze over; the nuts to be gathered and stored in that same old garret chamber under the eaves. But now how vividly her least look comes back to the tired man, from the glance of wistful sympathy with which she met his childish disappointments to the flash of joy that hailed his equally childish delights.
 
 ===Chinese===
-可母亲呢！她并不惧那个日子。那座老教堂钟楼上的钟声一响起来，她的眼睛便会亮上几分。她的眼睛！它们是怎样掺进了每一幅画面里去！仿佛把这一整夜都填满了。那眼里曾有何等的光彩，却又怎样在他那几匆匆爱抚之下柔下来。他从来都忙得顾不上亲吻她；北林子里下的套子要去照看，苹果树上那个鸟窝要去探个究竟，冰鞋要在河面结冰之前拿去磨好，坚果要拾掇起来，藏到屋檐下那同一间旧阁楼里去。可如今，这位疲倦已极的汉子，却怎样鲜明地想起她那最不经意的一瞥一顾——从她迎着他那孩童式失望时所投来的那一缕满含怜惜的目光，到她为着他那同样孩童式的欢愉而闪现的喜悦之色。
+可母亲呢！她并不惧那个日子。那座老教堂钟楼上的钟声一响起来，她的眼睛便会亮上几分。她的眼睛！它们是怎样掺进了每一幅画面里去！仿佛把这一整夜都填满了。那眼里曾有何等的光彩，却又怎样在他那几次匆匆爱抚之下柔下来。他从来都忙得顾不上亲吻她；北林子里下的套子要去照看，苹果树上那个鸟窝要去探个究竟，冰鞋要在河面结冰之前拿去磨好，坚果要拾掇起来，藏到屋檐下那同一间旧阁楼里去。可如今，这位疲倦已极的汉子，却怎样鲜明地想起她那最不经意的一瞥一顾——从她迎着他那孩童式失望时所投来的那一缕满含怜惜的目光，到她为着他那同样孩童式的欢愉而闪现的喜悦之色。
 
 ===Original===
 And another scene there is in the embers tonight; a remembrance of later days when the mother with her love and yearning was laid low in the grave, and manhood had learned its first lessons of passion and ambition from the glance of younger eyes and the smile of riper lips. Not the picture of a woman, however; that was already present beside him, shining from its panel with an insistence that not even the putting out of the lights could quite quench or subdue, but of a child young, pure and beautiful, sitting by the river in the glow of a June sunshine, gazing at the hills of his boyhood's home with a look on her face such as he had never before seen on that of child or woman. A simple picture with a simple villager's daughter for its centre, but as he mused upon it tonight, the success and triumph of the last ten years faded from his sight like the ashes that fell at his feet, and he found himself questioning in vain as to what better thing he had met in all the walks of his busy life than that young child's innocence and faith as they shone upon him that day from her soft uplifted eyes.
@@ -1360,7 +1360,7 @@ The little lady shook her head with vivacity. "Belinda advised me to say nothing
 ===Chinese===
 「那么宝拉本人，可知道你们为她费了这番心思？」西尔维斯特先生得知这些情形后问道。
 
-那矮小的妇人活泼地摇头。「贝琳达嘱咐我什么也别说，」她道。「这孩子在家里过得心满意足，我们不愿凭空抬高她的盼头。您为她做的任何事，您日后决不会后悔的。」她匆匆往下说，一面不时朝门口瞟上一眼，仿佛一边享受着这一刻畅所欲言的快活，一边又生怕有什么人闯进来，把这桩乐趣半道打断。「宝拉是个知恩图报的孩子，自打她开始把一块块碎布拼成花样起，从未叫我们操过一刻的心。啊，贝琳达回来了，」她忽然叫道，带着左侧肩膀那一下习惯性的微微一耸一抽——每逢她被逗乐或激动起来，总免不了这样一下。「贝琳达，」她朝门口叫道，说着便语气郑重其事，「西尔维斯特先生在客厅里呢。」几乎转眼之间，一位身材高大的中年女士走了进来，那一张算不上秀美却极有分量的脸、那端庄凝重的举止，立时便显出她是与她妹妹截然不同的一类女子。
+那矮小的妇人活泼地摇头。「贝琳达嘱咐我什么也别说，」她道。「这孩子在家里过得心满意足，我们不愿凭空抬高她的盼头。您为她做的任何事，您日后决不会后悔的。」她匆匆往下说，一面不时朝门口瞟上一眼，仿佛一边享受着这一刻畅所欲言的快活，一边又生怕有什么人闯进来，把这桩乐趣半道打断。「宝拉是个知恩图报的孩子，自打她开始把一块块碎布拼成花样起，从未叫我们操过一刻的心。啊，贝琳达回来了，」她忽然叫道，带着左侧肩膀那一下习惯性的微微一耸一抽——每逢她被逗乐或激动起来，总免不了这样一下。「贝琳达，」她朝门口叫道，说着便语气郑重其事，「西尔维斯特先生在客厅里呢。」几乎转眼之间，一位身材高大的中年女士走了进来，那一张算不上秀美却极有分量的脸、那端庄凝重的举止，立时便显出她是与她姐姐截然不同的一类女子。
 
 ===Original===
 "I am very glad to see you sir," she exclaimed in a slow determined voice as dissimilar as possible from the piping tones of Miss Abby. "Is not Mrs. Sylvester with you?"
@@ -1382,7 +1382,7 @@ She gave him another quick look, settled some matter with herself and taking off
 
 「很好，只是不算太结实。」他平静地回道。
 
-她又飞快地看了他一眼，似乎在心里拿定了什么主意，便摘下软帽，挨着炉火坐下。她妹妹旋即不再在屋里团团打转，也跟着坐下，瞧着倒像成了她一个无声的影子。
+她又飞快地看了他一眼，似乎在心里拿定了什么主意，便摘下软帽，挨着炉火坐下。她姐姐旋即不再在屋里团团打转，也跟着坐下，瞧着倒像成了她一个无声的影子。
 
 ===Original===
 "Paula has gone upstairs to take off her bonnet," the younger woman said in a straightforward manner just short of being brusque. "She is a very remarkable girl, Mr. Sylvester, a genius I suppose some would call her, a child of nature I prefer to say. Whatever there is to be learned in this town she has learned. And in a place where nature speaks and good books abound that is not inconsiderable. I have taken pride in her talents I acknowledge, and have endeavored to do what I could to cultivate them to the best advantage. There is no girl in my school who can write so original a composition, nor is there one with a truer heart or more tractable disposition."
@@ -1408,7 +1408,7 @@ But what with Miss Belinda's secret anxiety and Mr. Sylvester's unconscious list
 ===Chinese===
 「她这个女子，倒是个值得研究的人。」他暗自思忖。但他随即顺着她的话题从容应对，那直截了当、明白朴素的答话，最能打动一副虽略欠修养却强健有力的头脑——她显然颇为满意；而那位温顺的小阿比小姐，只是从这一个望到那一个，目光里那份恭谨的敬畏，与其说是出于她对这些话题的了悟，倒不如说是出于她对两人高明之处的洞悉。
 
-可一则贝琳达小姐心头暗藏焦虑，二则西尔维斯特先生无意识地一直在倾听楼梯上一阵脚步声，这番开场时颇为热络的谈话，便渐渐冷了下来。没多久，阿比小姐仿佛凭一种心电般的灵犀，领会了姐姐的心意，便站起身，照旧耸一耸肩，离座去接宝拉。
+可一则贝琳达小姐心头暗藏焦虑，二则西尔维斯特先生无意识地一直在倾听楼梯上一阵脚步声，这番开场时颇为热络的谈话，便渐渐冷了下来。没多久，阿比小姐仿佛凭一种心电般的灵犀，领会了妹妹的心意，便站起身，照旧耸一耸肩，离座去接宝拉。
 
 「这孩子倒不是胆小，只是有种说不清的拗脾气，不爱独自走到生人跟前去。」贝琳达小姐解释道；可西尔维斯特先生并未听见她这话，因为就在这一刻，门又开了，阿比小姐领着那少女一同走了进来。
 
@@ -1638,7 +1638,7 @@ And so it was that when he came to retrace his way through the village with its 
 
 「那么，*这孩子*，」正巧宝拉重新走进屋里来，他含笑喊道，「可肯赏脸，陪我走这一段去赶马车？」
 
-「当然肯，」那小姑娘还没来得及开口，她姑妈已先答道，「这一点的照应，我们总是欠您的。」
+「当然肯，」那小姑娘还没来得及开口，她姨母已先答道，「这一点的照应，我们总是欠您的。」
 
 于是，当他重又穿过那座承载着沉重记忆的村落时，身边便有了一个守护的精灵，将那些记忆叫人黯然、叫人窒息的力量，一并夺了去。
 
@@ -1740,7 +1740,7 @@ The set gaze with which Mr. Sylvester surveyed the landscape before him quavered
 ===Chinese===
 「您是叫这地方四下弥漫着的那股子虚幻气给染上了，」她说，「我并不觉得奇怪。」她带着一种温文的执拗——这种执拗有时也会攫住我们之中最深思熟虑的人——竟又把这不招人喜欢的话题接着讲下去。「我就知道有些人，一到夜里总宁可绕到街对面去走，也不肯从那守着这宅子的两株瘦骨嶙峋的白杨树影下穿过。可就我所知，那里头并没出过什么命案，也没犯过什么了不得的罪，除非一个女儿随她父亲所深恶痛绝的男人私奔了，这一桩忤逆，也能被冠上那样可怕的一个字眼。」
 
-西尔维斯特先生定定地望着眼前的景物，那道凝视的目光微微一颤，随即变得又冷又硬。「这么说来，」他用一种更像是说给自己听、而非说给她听的口吻道，「便连你这一双清白的耳朵，也叫雅法小姐（Miss Japha）的那些闲话给扰到了。」
+西尔维斯特先生定定地望着眼前的景物，那道凝视的目光微微一颤，随即变得又冷又硬。「这么说来，」他用一种更像是说给自己听、而非说给她听的口吻道，「便连你这一双清白的耳朵，也叫杰法小姐（Miss Japha）的那些闲话给扰到了。」
 
 ===Original===
 "Gossip! I have never thought of it as gossip," returned she, struck for the first time by the change in his appearance. "It all happened so long ago it seems more like some quaint and ancient tale than a story of one of our neighbors. Besides, the fact that a wilful girl ran away from the house of her father, with the man of her choice, is not such a dreadful one is it, though she never returned to its walls with her husband, and her father was so overwhelmed by the shock, he was never seen to smile again."
@@ -1752,7 +1752,7 @@ The set gaze with which Mr. Sylvester surveyed the landscape before him quavered
 ===Chinese===
 「闲话！我可从没把它当作闲话。」她答道，这是头一回察觉他神色里的变化。「那都是好久好久以前的事了，比起邻里间的一段传闻，倒更像一篇古拙的旧时故事。再说，一个任性的姑娘，跟着她自己所选中的人，从父亲家里私奔了——这事实本身总不见得有那么可怕吧，虽说她再没同丈夫回到过那宅子的墙里头来，她父亲又因这一桩打击而一蹶不振，从此再没人见他笑过。」
 
-「是啊，」他匆匆瞥了她一眼，像是松了口气，「我所奇怪的，不过是这些陈年旧事竟能这样长久地缠住众人的耳朵罢了。我原以为，连雅克琳·雅法（Jacqueline Japha）这名字，也会在那一次忤逆之后漫长的沉寂里，被人们一并忘却。」
+「是啊，」他匆匆瞥了她一眼，像是松了口气，「我所奇怪的，不过是这些陈年旧事竟能这样长久地缠住众人的耳朵罢了。我原以为，连雅克琳·杰法（Jacqueline Japha）这名字，也会在那一次忤逆之后漫长的沉寂里，被人们一并忘却。」
 
 「也本会如此，倘若不是那所紧闭着的宅子、和它正门上那一道阴森森的横木——它一边招惹着人们的好奇，一边又把一切探究都实实在在挡在门外。既有这一件死者那不共戴天之仇的物证，日日摆在我们眼前，我们又怎能不有时去揣想那位成了这仇念所指之人的下场呢。」
 
@@ -1764,7 +1764,7 @@ Paula bowed her head, amazed at the gloomy tone in which this emphatic assertion
 "And it is granted," said he with a sudden throwing off of the shadow that had enveloped him. "You must not mind my sudden lapses into gloom. I was never a cheerful man, that is, not since I—since my early youth I should say. And the shadows which are short at your time of life grow long and chilly at mine. One thing can illumine them though, and that is a child's happy smile. You are a child to me; do not deny me a smile, then, before I go."
 
 ===Chinese===
-「而在格罗特韦尔（Grotewell），关于她那下场，从来未曾有过半点音信。就人们所知而言，雅克琳·雅法说不定早已先她父亲一步入了土。」
+「而在格罗特韦尔（Grotewell），关于她那下场，从来未曾有过半点音信。就人们所知而言，雅克琳·杰法说不定早已先她父亲一步入了土。」
 
 宝拉低下了头，她原是要把所谓自己所不知的事讲给对方听，不料这一位竟用这般阴沉的语气，说出这般斩钉截铁的话来，她一时好生诧异。「那么说，您从前就知道她的故事了，」她说，「是我失敬了。」
 
@@ -1893,7 +1893,7 @@ With a sigh Mr. Sylvester turned to the window where he stood looking out at the
 "You are welcome to do what you please in such matters," was her husband's reply. He was thinking again of that same little Geraldine; a fall of snow like the present always made him think of her and her innocent query as to whether God threw down such big flakes to amuse little children. "I give you carte blanche," said he with sudden emphasis.
 
 ===Chinese===
-「就连菲茨杰拉德夫人那么有眼力的人，也不懂得怎么打扮她的孩子。」他的妻子接着说，又匆匆对笼子里那只聒噪的鸟儿喝了一声：「安静些，切丽（Cherry）！」但凡归我管的人，我打扮起来，就会像打扮自己一样上心地得意——只要这个对象的样子能为我的一番工夫增光。她见那鸟儿一味啁啾、实在无可救药，便走到笼子跟前，立在那里，把那根白手指头稳稳地伸出去任鸟儿啄着，嘴唇做出一种娇媚的爱抚样子——那一副神情，是那双怅惘蓝眼睛的小杰拉尔丁从未见过的。
+「就连菲茨杰拉德夫人那么有眼力的人，也不懂得怎么打扮她的孩子。」他的妻子接着说，又匆匆对笼子里那只聒噪的鸟儿喝了一声：「安静些，切丽（Cherry）！」「但凡归我管的人，我打扮起来，就会像打扮自己一样上心地得意——只要这个对象的样子能为我的一番工夫增光。」她见那鸟儿一味啁啾、实在无可救药，便走到笼子跟前，立在那里，把那根白手指头稳稳地伸出去任鸟儿啄着，嘴唇做出一种娇媚的爱抚样子——那一副神情，是那双怅惘蓝眼睛的小杰拉尔丁从未见过的。
 
 「这些事上头，你爱怎么办就怎么办吧。」她的丈夫这样回答。他心里又想到了那同一个小杰拉尔丁；像今儿这样一场雪，总叫他想起她，想起她那一句天真的问话——上帝是不是把这么大的雪片抛下来，给小孩子玩的呢。「我全权交给你。」他忽地加重了语气说。
 
@@ -2058,7 +2058,7 @@ Miss Belinda was somewhat taken aback at the proposal of Mr. Sylvester to receiv
 "We ought to think twice," she said to Miss Abby with some bitterness, who on the contrary never having thought once was full of the most childish hopes concerning a result which she considered with a certain secret complacency she would not have acknowledged for the world, had been very much furthered by her own wise recommendations to Mr. Sylvester in the beginning of his visit. Yet notwithstanding her doubts Miss Belinda allowed such preparations to be made as she considered necessary, and even lent her hand which was deft enough in its way, to the task of enlarging the child's small wardrobe. As for Paula, the thought of visiting the great city with the dear friend whose image had stood in her mind from early childhood as the impersonation of all that was noble, generous and protecting, was more than joyful; it was an inspiration. Not that she did not cling to the affectionate if somewhat quaint couple who had befriended her childhood and sacrificed their comfort to her culture and happiness. But the chord that lies deeper than gratitude had been struck, and fond as were her memories of the dear old home, the charm of that deep "My child," with its hint of fatherly affection, was more than her heart could stand; and no spot, no not the realms of fairyland itself, looked so attractive to her fancy as that far fireside in an unknown home where she might sit with cousin Ona and alternately with her exert her wit to beguile the smile to his melancholy lips.
 
 ===Chinese===
-「我们该三思而后行才是。」她带着几分苦涩对阿比小姐（Miss Abby）说道。偏生阿比小姐恰恰相反，素来不曾思量过一回，这会儿满心都是最孩子气的盼头；她怀着一种打死也不肯承认的、暗自得意的盘算，认定这桩结局之所以有今日，全仗她当初在西尔维斯特先生刚到访时那一番明智的进言所促成。然而贝琳达小姐尽管心存疑虑，还是依着自己认为妥当的方式，让该做的准备一一办了起来，甚至还亲自动手——她那一双手在这上头是颇有些灵巧的——帮着为那孩子少得可怜的几件衣裳添补扩充。至于宝拉，一想到要随那位亲爱的友人同赴那座大都会，而这位友人的形象，自她幼年记事起便在她心中立着，是高贵、慷慨与呵护的化身，她心中的欢喜已不止于欢喜；那简直是一种感召、一种启迪。这并非说她不舍得那一对慈爱却略带古怪的夫妻——是她童年的恩人，为了教养她、成全她的幸福，甘愿牺牲了自家的安逸。然而，那一根比感恩更深的心弦已被拨动；她对那可爱的旧家的记忆虽深，那深情的「我的孩子」三个字，以及字里行间隐然可辨的那一份如父之爱，却叫她的心再也无法招架。于是再没有一处地方——不，便是仙境本身也不行——在她眼中能如那一方远在异乡、尚未相识的炉火旁这般叫人心驰；在那里，她可以与奥娜表姐并肩而坐，与她轮番施展巧思，只为博得那个愁眉不展之人唇边的一笑。
+「我们该三思而后行才是。」她带着几分苦涩对阿比小姐（Miss Abby）说道。偏生阿比小姐恰恰相反，素来不曾思量过一回，这会儿满心都是最孩子气的盼头；她怀着一种打死也不肯承认的、暗自得意的盘算，认定这桩结局之所以有今日，全仗她当初在西尔维斯特先生刚到访时那一番明智的进言所促成。然而贝琳达小姐尽管心存疑虑，还是依着自己认为妥当的方式，让该做的准备一一办了起来，甚至还亲自动手——她那一双手在这上头是颇有些灵巧的——帮着为那孩子少得可怜的几件衣裳添补扩充。至于宝拉，一想到要随那位亲爱的友人同赴那座大都会，而这位友人的形象，自她幼年记事起便在她心中立着，是高贵、慷慨与呵护的化身，她心中的欢喜已不止于欢喜；那简直是一种感召、一种启迪。这并非说她不舍得那一对慈爱却略带古怪的姐妹——是她童年的恩人，为了教养她、成全她的幸福，甘愿牺牲了自家的安逸。然而，那一根比感恩更深的心弦已被拨动；她对那可爱的旧家的记忆虽深，那深情的「我的孩子」三个字，以及字里行间隐然可辨的那一份如父之爱，却叫她的心再也无法招架。于是再没有一处地方——不，便是仙境本身也不行——在她眼中能如那一方远在异乡、尚未相识的炉火旁这般叫人心驰；在那里，她可以与奥娜表姐并肩而坐，与她轮番施展巧思，只为博得那个愁眉不展之人唇边的一笑。
 
 ===Original===
 When therefore upon the stated day, Mr. Sylvester made his second appearance at the little cottage in Grotewell, it was to find Paula radiant, Miss Abby tearfully exultant and Miss Belinda—O anomaly of human nature—silent and severe. Attributing this however to her very natural regret at parting with Paula, he entered into all the arrangements for their departure on the following morning without a suspicion of the real state of her mind, nor was he undeceived until the day was nearly over and they sat down to have a few minutes of social conversation before the early tea.
@@ -2148,7 +2148,7 @@ Miss Belinda's eyes which were of a light grey, wholly without beauty but with s
 "I had no idea," said he, "that you cherished any such intention as that. If I had I might have worded my apprehensions differently. The yearning feeling of which you speak, I can easily understand, also the strength of the determination it must take on the part of a man like yourself, to give up a hope of this nature. Yet—" Seeing him pause in his hurried pacing and open his lips as if to speak, she deferentially stopped.
 
 ===Chinese===
-「我全然不知，」他说，「您心里竟藏着这样一番心意。若早知道，我的那些忧惧或会换一种说法。您所说的那一股渴慕之情，我自是容易体会；而像您这样一位男子，要舍弃这一类希望，又须拿出何等的决断，我也能想见。只是——」见他停下那匆匆的踱步、张口似要说话，她便知趣地止住了话头。
+「我全然不知，」她说，「您心里竟藏着这样一番心意。若早知道，我的那些忧惧或会换一种说法。您所说的那一股渴慕之情，我自是容易体会；而像您这样一位男子，要舍弃这一类希望，又须拿出何等的决断，我也能想见。只是——」见他停下那匆匆的踱步、张口似要说话，她便知趣地止住了话头。
 
 ===Original===
 "Miss Belinda," said he, in the firm and steadfast way more in keeping with his features than his agitated manner of a moment before, "I cannot give it up. The injury it would do me is greater than the harm, which one of Paula's lofty nature would be apt to acquire in any atmosphere into which she might chance to be introduced. She is not a child, Miss Belinda, though we allude to her as such. The texture of those principles which you have instilled into her breast, is of no such weak material as to give way to the first petty breeze that blows. Paula's house will stand, while mine—"
@@ -2160,7 +2160,7 @@ Miss Belinda's eyes which were of a light grey, wholly without beauty but with s
 He paused and gave way to a momentary struggle, but that over, he set his lips firmly together and the last vestige of irresolution vanished. Sitting down by her side, he turned his face upon her, and for the first time she realized the power which with one exception he had always exerted over the minds of others. "Miss Belinda," said he, "I am going to give you an evidence of my trust; I am going to leave with you the responsibility of Paula's future. She shall go with me, and learn, if she can, to love me and mine, but she shall also be under obligations to open her heart to you on all matters that concern her life and happiness in my house, and the day you see any falling off in her pure and upright spirit, you shall demand her return, and though it tears the heart from my breast, I will yield her up without question or parley as I am a gentleman and a Christian. Does that content you?"
 
 ===Chinese===
-他停下，任由自己经历了一阵短暂的挣扎；但那阵挣扎一过，他便紧紧抿住了双唇，最后一丝犹疑也消散殆尽。他在她身旁坐下，转过脸来对着她；这是她头一回真切地感受到，他一向施加于旁人心智之上的那股力量——除却一人之外。此人的力量，此刻正向她全然显出。「贝琳达小姐，」他说，「我要给您一个我信得过的凭据；我要把宝拉将来的那份责任，交托到您手里。她会随我同去，倘若她能，让她学着爱我、爱我的家人；但她同时也得受一重约束：凡是在我家中关乎她一生幸福的事，都要向您敞开心扉。哪一日您见她那纯洁正直的心性有了半点折损，您只管开口要她回去；便是这一要求如剜心一般，我也决不讨价还价，必把她交还给您——以一个君子、一个基督徒之名起誓。这样，您可满意？」
+他停下，任由自己经历了一阵短暂的挣扎；但那阵挣扎一过，他便紧紧抿住了双唇，最后一丝犹疑也消散殆尽。他在她身旁坐下，转过脸来对着她；这是她头一回真切地感受到，他一向施加于旁人心智之上的那股力量——那是除却一人之外、他一向施加于旁人心智之上的力量。「贝琳达小姐，」他说，「我要给您一个我信得过的凭据；我要把宝拉将来的那份责任，交托到您手里。她会随我同去，倘若她能，让她学着爱我、爱我的家人；但她同时也得受一重约束：凡是在我家中关乎她一生幸福的事，都要向您敞开心扉。哪一日您见她那纯洁正直的心性有了半点折损，您只管开口要她回去；便是这一要求如剜心一般，我也决不讨价还价，必把她交还给您——以一个君子、一个基督徒之名起誓。这样，您可满意？」
 
 ===Original===
 "It certainly ought to, sir. No one could ask more, I am sure," returned the other in a voice somewhat unsteady for her.
@@ -2348,7 +2348,7 @@ This was all very wife-like if somewhat unnecessary, and Bertram could have list
 "Welcome home, my dear."
 
 ===Chinese===
-这番话做妻子的说来原也颇为得体，虽说稍稍有些多余；伯特兰本可以听得很惬意——倘若她不曾频频朝那面镜子斜斜地瞟上几眼的话。那几瞟已足够泄露天机：她分明把自己也算进了这桩自得的结论里；而这一点，她大约也觉得自己名正言顺——夫妻原是一体嘛。话虽如此，他脸上仍是一副纹丝不动的神情，尽管他之钦佩叔父，并不亚于她之钦佩丈夫；谈话渐渐地也就懒散下来，直到夫人那双白皙犯困的眼皮又开始显出几分校下垂的先兆——忽然之间，门上一把弹簧钥匙那熟识的咔哒一声，把两人一同惊醒了；不一会儿，门厅里便传来了西尔维斯特先生的声音，那语调轻快而欢悦，叫他的妻子都吃惊地睁大了眼——
+这番话做妻子的说来原也颇为得体，虽说稍稍有些多余；伯特兰本可以听得很惬意——倘若她不曾频频朝那面镜子斜斜地瞟上几眼的话。那几瞟已足够泄露天机：她分明把自己也算进了这桩自得的结论里；而这一点，她大约也觉得自己名正言顺——夫妻原是一体嘛。话虽如此，他脸上仍是一副纹丝不动的神情，尽管他之钦佩叔父，并不亚于她之钦佩丈夫；谈话渐渐地也就懒散下来，直到夫人那双白皙犯困的眼皮又开始显出几分下垂的先兆——忽然之间，门上一把弹簧钥匙那熟识的咔哒一声，把两人一同惊醒了；不一会儿，门厅里便传来了西尔维斯特先生的声音，那语调轻快而欢悦，叫他的妻子都吃惊地睁大了眼——
 
 「欢迎回家，亲爱的。」
 
@@ -2374,7 +2374,7 @@ The young girl, lost in the sudden glamour of numerous lights, shining upon sple
 ===Chinese===
 小姑娘一时被那骤然亮起的无数灯火耀眼的辉煌弄得失了神——这般辉煌，她或许只在欧文（Irving）的《阿尔罕伯拉》（Alhambra）的字里行间梦见过，却断然未曾亲眼见过——不由得十分自然地窘红了脸，可到底还是把一声颇为得体的问候，送给了那位雍容的妇人和那位英俊的少年；而奥娜在一开头那近乎不由自主的一怔之后，便握住了这位小表妹那两只微微发抖的手，竟还当真亲了亲她的脸颊。
 
-「我向来不惯于这种亲热，你是知道的，」事后她以一种略带歉意的口吻向丈夫解释道，「小孩子或下属那一类求人爱抚的样子，我是顶厌恶的；可她那一种大大方方把手伸出来的模样，倒把我这一层武装解了去；况且那样一张脸，总该有它一份相当的敬意才是，不是么？」她丈夫吃了一惊，不禁暗自承认：自己虽说把这十年来把妻子的脾性揣摩得不能再细，其中竟也还有这样几处曲折拐角，是他连他都未曾窥透的。
+「我向来不惯于这种亲热，你是知道的，」事后她以一种略带歉意的口吻向丈夫解释道，「小孩子或下属那一类求人爱抚的样子，我是顶厌恶的；可她那一种大大方方把手伸出来的模样，倒把我这一层武装解了去；况且那样一张脸，总该有它一份相当的敬意才是，不是么？」她丈夫吃了一惊，不禁暗自承认：自己虽说这十年来把妻子的脾性揣摩得不能再细，其中竟也还有这样几处曲折拐角，是连他都未曾窥透的。
 
 ===Original===
 "You look dazzled," that lady exclaimed, gazing not unkindly into the young girl's face; "the sudden glare of so much gaslight has bewildered you."
@@ -2418,7 +2418,7 @@ A smile younger and more full of hope than any he had seen on his uncle's face f
 ===Chinese===
 「我也当真这样盼着。」年轻的伯特兰答道，「于您是财帛与名位的更上一层楼——虽说您这两样看起来早已绰绰有余；于我则是这新生活的一个开端，财帛和名位于我这样的人，可就是幸福本身了。」
 
-一缕比他多年来在叔父脸上所见都要年轻、都更满怀希望的微笑，回应了这一番热烈的倾吐。「伯特兰，」他说，「自打咱们两礼拜前那次谈话之后，出了一些事，叫我当时所表达的那一些见解，多少得有所改动了。你若能与自己的精力相称的那一份耐心，再有那一份不至于叫你对女人那毫无保留的信托蒙羞的自制之力，我想我便可以以一种颇为热切的心情，祝你这一桩正经的抱负，一路顺风了。女子并非尽是些轻浮糊涂之辈；这世上毕竟还留有几颗质朴的良善与信实的明珠。」
+一缕比他多年来在叔父脸上所见都要年轻、都更满怀希望的微笑，回应了这一番热烈的倾吐。「伯特兰，」他说，「自打咱们两礼拜前那次谈话之后，出了一些事，叫我当时所表达的那一些见解，多少得有所改动了。你若有与自己的精力相称的那一份耐心，再有那一份不至于叫你对女人那毫无保留的信托蒙羞的自制之力，我想我便可以以一种颇为热切的心情，祝你这一桩正经的抱负，一路顺风了。女子并非尽是些轻浮糊涂之辈；这世上毕竟还留有几颗质朴的良善与信实的明珠。」
 
 ===Original===
 "Thank God for your conversion," returned his nephew smiling, "and if this lovely girl whom you have just introduced to me, is the cause of it, then thank God for her also."
@@ -2686,7 +2686,7 @@ She ended with a smile, but unlike formerly he did not seem to catch the infecti
 
 她对他那嗓音还不够熟，听不出那和善之下所掩的一缕惋惜，便一无戒心地答道：「我从前倒不晓得自己是这样，可我怕是当真爱排场的。这头一眼是晃得我眼花，可这会儿我倒觉着，自己仿佛是到了一处我素来趱路要去的地方——可算到了家了。您那几间起居室里每一件小摆设跟前，我都够痴痴地消磨上好几个时辰。光是壁炉四周的那一圈花砖，少说也得叫我端详上一个礼拜。」
 
-她说着末了抿嘴一笑；可这一回他却像从前那样未能被她感染。「我倒宁愿你爱的少些。」他说，可话一出口便懊悔这像是责备了；因为她两眼立时盈满了泪水，话音也颤了起来，答道：
+她说着末了抿嘴一笑；可这一回他却不像从前那样被她感染。「我倒宁愿你爱的少些。」他说，可话一出口便懊悔这像是责备了；因为她两眼立时盈满了泪水，话音也颤了起来，答道：
 
 「您难道以为，我所瞧见的这番华美，已叫我忘怀了把我领到这里来的那一片好意？我是爱那些精美高贵之物，爱颜色之辉煌、形制之和谐；可这一概，我都远不及爱一颗宽宏的心来得深——一颗灵魂，其纯洁上无半点瑕疵，其正直上亦无一丝破绽。」
 
@@ -2828,7 +2828,7 @@ Suddenly with that energy which characterized all her movements, she rose from h
 "There is a word Mr. Sylvester uses in the most curious way; it is *fuss*. He calls everything a fuss that while insignificant in size or character has power either to irritate or please. A fly is a fuss; so is a dimple in a girl's cheek or a figure that goes wrong in accounts. I have even heard him call a child, 'That dear little fuss.' Bertram unconsciously imitates his uncle in this peculiar mannerism and is often heard alluding to this or that as a *fuss of fusses*. Indeed they say this use of the word is a peculiarity of the Sylvester family."
 
 ===Chinese===
-「有个词西尔维斯特先生用得奇巧得很，那便是 *fuss*（小折腾）。但凡一件东西，个头虽小、性质虽轻，却或能惹恼人、或能讨人欢心，他一概称之为一个 fuss。一只苍蝇是一个 fuss；姑娘颊上的一个酒涡是一个 fuss；账上一笔对不上的数也是一个 fuss。我甚至听他把一个孩子唤作『那个可爱的小 fuss』。伯特兰在这一古怪的习癖上不自觉地学他叔父，常听见他把这啦那啦地说成 *fuss of fusses*（折腾里的折腾）。据说他们西尔维斯特家把这个词这样用法，乃是这一族特有的做派。」
+「有个词西尔维斯特先生用得奇巧得很，那便是『小折腾』（*fuss*）。但凡一件东西，个头虽小、性质虽轻，却或能惹恼人、或能讨人欢心，他一概称之为一个『小折腾』。一只苍蝇是一个『小折腾』；姑娘颊上的一个酒涡是一个『小折腾』；账上一笔对不上的数也是一个『小折腾』。我甚至听他把一个孩子唤作『那个可爱的小折腾』。伯特兰在这一古怪的习癖上不自觉地学他叔父，常听见他把这啦那啦地说成『折腾里的折腾』（*fuss of fusses*）。据说他们西尔维斯特家把这个词这样用法，乃是这一族特有的做派。」
 
 ===Original===
 "I think from the way Mr. Sylvester spoke yesterday, that he must have experienced some dreadful trouble in his life. We were walking in the wards of a hospital—that is, Miss Stuyvesant, Mr. Sylvester and myself—when someone near us gave utterance to the trite expression, 'O it will heal, but the scar will always remain.' 'That is a common saying,' remarked Mr. Sylvester, 'but how true a one no one realizes but he who carries the scar.'"
@@ -2868,7 +2868,7 @@ Suddenly with that energy which characterized all her movements, she rose from h
 "I was told something the other day, of a nature so unpleasant that I should not think of repeating it, if you had not expressly commanded me to confide to you everything that for any reason produced an effect upon me in my new home. My informant was Sarah, the somewhat gossiping woman whom Ona has about her as seamstress and maid. She said—and she had spoken before I could prevent her—that the way Mrs. Sylvester took on about her mourning at the time of little Geraldine's death was enough to wear out the patience of Job. She even went so far as to tell the dressmaker that if she could not have her dress made to suit her she would not put on mourning at all! Aunty, can you wonder that Mr. Sylvester looks so bitterly sombre whenever mention is made of his child? He loved it, and its own mother could worry over the fit of a dress while his bereaved heart was breaking! I confess I can never feel the same indulgence towards what I considered the idiosyncrasies of a fashionable beauty again. Her smooth white skin makes me tremble; it has never flushed with delight over the innocent smiles of her firstborn."
 
 ===Chinese===
-「前几日有人对我讲了一桩事，性质甚是不堪，若非您曾明明白白地吩咐过我，凡在这新家之中因任何缘故对我有所触动的事，都要向您和盘托出，我原是不想转述的。讲给我听的，是萨拉（Sarah）——奥娜表姐跟前那位颇爱嚼舌的缝纫兼贴身女仆。她说——话已出口，我拦也拦不及——小杰拉尔丁（Geraldine）夭折之时，西尔维斯特夫人为自己那身丧服闹的那一场，足能把约伯（Job）那般的耐性都磨光。她甚至对裁缝说，若是她那身衣裳做的不称她的心，她索性不穿丧服！姨母，您还怪西尔维斯特先生每每一提到他的孩子便面容那样悲苦阴沉吗？他是爱那孩子的，而那孩子的亲生母亲，竟在他那颗丧亲的心正在破碎之时，为一件衣裳合不合身而犯愁！我承认，我再也不能像从前那样，宽容地看待我所谓的时髦美人的种种怪癖了。她那光洁白皙的皮肤叫我战栗；那皮肤从未因她头生骨肉那天真无邪的笑靥而喜悦地泛红过。」
+「前几日有人对我讲了一桩事，性质甚是不堪，若非您曾明明白白地吩咐过我，凡在这新家之中因任何缘故对我有所触动的事，都要向您和盘托出，我原是不想转述的。讲给我听的，是莎拉（Sarah）——奥娜表姐跟前那位颇爱嚼舌的缝纫兼贴身女仆。她说——话已出口，我拦也拦不及——小杰拉尔丁（Geraldine）夭折之时，西尔维斯特夫人为自己那身丧服闹的那一场，足能把约伯（Job）那般的耐性都磨光。她甚至对裁缝说，若是她那身衣裳做的不称她的心，她索性不穿丧服！姨母，您还怪西尔维斯特先生每每一提到他的孩子便面容那样悲苦阴沉吗？他是爱那孩子的，而那孩子的亲生母亲，竟在他那颗丧亲的心正在破碎之时，为一件衣裳合不合身而犯愁！我承认，我再也不能像从前那样，宽容地看待我所谓的时髦美人的种种怪癖了。她那光洁白皙的皮肤叫我战栗；那皮肤从未因她头生骨肉那天真无邪的笑靥而喜悦地泛红过。」
 
 ===Original===
 "Mr. Sylvester is very polite to Cousin Ona and seems to yield to her wishes in everything. But if I were she I think my heart would break over that very politeness. But then she is one who demands formality even from the persons of her household. I have never seen him stoop for a kiss or beheld her even so much as lay her hand on his shoulder. But I have observed him wait on her at moments when he was pale from weariness and she flushed with long twilight reclinings before her sleepy boudoir fire."
@@ -2904,7 +2904,7 @@ Suddenly with that energy which characterized all her movements, she rose from h
 "Would he be down to dinner? that was the next question. Ona thought not; I did not dare to think. Nevertheless it was a great relief to me when I saw him enter the dining-room with that set immovable look he sometimes wears when Ona begins one of her long and rambling streams of fashionable gossip. 'It is nothing,' flashed from his wife's eyes to mine, and she lapsed at once into her most graceful self, but she nevertheless hastened her meal and I was quite prepared to observe her follow him, as with the polite excuse of weariness, he left the table before desert. I could not hear what she asked him, but his answer came distinctly to my ears from the midst of the library to which they had withdrawn. 'It is nothing in which you have an interest, Ona. Thank heaven you do not always know the price with which the splendors you so love are bought.' And she did not cry out, 'O never pay such a price for any joy of mine! Sooner than cost you so dear I would live on crusts and dwell in a garret.' No, she kept silence, and when in a few minutes later I joined her in the library, it was to find on her usually placid lips, a thin cool smile that struck like ice to my heart, and made it impossible for me to speak.
 
 ===Chinese===
-「他会下来用饭么？这便是下一个问题。奥娜表姐以为不会；我却连想都不敢想。然而，当我看见他带着那一脸凝固不动、有时在奥娜表姐开始她那一长串东拉西扯的时髦闲话时所惯有的神情走进餐厅，我大大松了一口气。『没事的。』这一句从她妻子的眼里一闪传到我眼里，她随即又恢复了那最为优雅从容的自己；可她仍旧加快了用饭，而他先于甜点之前、以疲倦为由客气地离席之时，我一点也不意外地看见她跟了出去。我没听见她问了他什么，可他的答话从他们退入的那间书房里清清楚楚传到我耳中：『这事与你无干，奥娜。谢天谢地，你并不总能知道，你所钟爱的这些荣华，是以怎样的代价换来的。』而她竟没有喊出：『噢，切莫为我任何一点欢愉付这样的代价！与其叫你出这样大的代价，我宁愿啃干面包、住阁楼！』不，她默不作声；待几分钟后我走进书房与她同处，只见她那一向平和的唇上，挂着一丝薄薄的、冷冷的微笑，那笑像冰一样击中我的心，叫我再也说不出话来。
+「他会下来用饭么？这便是下一个问题。奥娜表姐以为不会；我却连想都不敢想。然而，当我看见他带着那一脸凝固不动、有时在奥娜表姐开始她那一长串东拉西扯的时髦闲话时所惯有的神情走进餐厅，我大大松了一口气。『没事的。』这一句从他妻子的眼里一闪传到我眼里，她随即又恢复了那最为优雅从容的自己；可她仍旧加快了用饭，而他先于甜点之前、以疲倦为由客气地离席之时，我一点也不意外地看见她跟了出去。我没听见她问了他什么，可他的答话从他们退入的那间书房里清清楚楚传到我耳中：『这事与你无干，奥娜。谢天谢地，你并不总能知道，你所钟爱的这些荣华，是以怎样的代价换来的。』而她竟没有喊出：『噢，切莫为我任何一点欢愉付这样的代价！与其叫你出这样大的代价，我宁愿啃干面包、住阁楼！』不，她默不作声；待几分钟后我走进书房与她同处，只见她那一向平和的唇上，挂着一丝薄薄的、冷冷的微笑，那笑像冰一样击中我的心，叫我再也说不出话来。
 
 ===Original===
 "But the hardest trial of the day was to hear Mr. Sylvester come in at eleven o'clock—he went out again immediately after dinner—and go upstairs without giving me my usual good night. It was such a grief to me I could not keep still, but hurried to the foot of the stairs in the hopes he would yet remember me and come back. But instead of that, he no sooner saw me than he threw out his hand almost as if he would push me back, and hastened on up the whole winding flight till he reached the refuge of that mysterious room of his at the top of the house.
@@ -3010,7 +3010,7 @@ Instantly he drew rein. "Do I behold Miss Stuyvesant among the nymphs!" cried he
 
 他随即勒住缰绳。「我竟在众仙女之间瞧见了斯泰弗森特小姐！」他喊道，嗓音清亮悦耳——这样的嗓音，一入耳便叫你对它的主人先存了好感。
 
-「倘若您所指的就是我这朋友费尔柴尔德（Fairchild）小姐，那您确实瞧见了，恩赛恩（Ensign）先生。」这位促狭的小姐回道，一改平日的客套，倒叫宝拉吃了一惊。
+「倘若您所指的就是我这朋友费尔柴尔德（Fairchild）小姐，那您确实瞧见了，恩赛（Ensign）先生。」这位促狭的小姐回道，一改平日的客套，倒叫宝拉吃了一惊。
 
 ===Original===
 Mr. Ensign bestowed upon them his most courtly bow, but the flush that mounted to his brow—making his face one red, as certain of his friends were malicious enough to observe on similar occasions—indicated that he had been taken a little more at his word than perhaps suited even one of his easy and proverbially careless temperament. "Miss Fairchild will understand that I am not a Harvey Williams—at least before an introduction," said he with something like seriousness.
@@ -3024,7 +3024,7 @@ But at this allusion to the gentleman whose name had been upon their lips but a 
 Miss Stuyvesant perceived this look and a curious smile disturbed the corners of her rosy lips. "What a fortunate man to be able to do the right thing at the right time," laughed she, gaily touching up her horse that was beginning to show symptoms of restlessness.
 
 ===Chinese===
-恩赛恩先生朝她们施了一个最为殷勤的礼，可涌上额头的红潮——直把他的脸涨得通红，正如他的几位朋友在某些类似场合恶意津津乐道的那样——却表明他这话被人在字面上当得太真了些，纵然以他那随和、出了名的大大咧咧脾气而论，怕也有些不大自在。「费尔柴尔德小姐当会明白，我可不是哈维·威廉姆斯（Harvey Williams）那号人——至少，在尚未经人引见之前不是。」他说这话时带着几分认真的意味。
+恩赛先生朝她们施了一个最为殷勤的礼，可涌上额头的红潮——直把他的脸涨得通红，正如他的几位朋友在某些类似场合恶意津津乐道的那样——却表明他这话被人在字面上当得太真了些，纵然以他那随和、出了名的大大咧咧脾气而论，怕也有些不大自在。「费尔柴尔德小姐当会明白，我可不是哈维·威廉姆斯（Harvey Williams）那号人——至少，在尚未经人引见之前不是。」他说这话时带着几分认真的意味。
 
 可这一提到方才还挂在两人嘴边的那位绅士的名字，两位女士竟都纵声大笑起来。
 
@@ -3056,7 +3056,7 @@ Cicely's eyes flashed wide with surprise and her face grew serious in earnest. "
 
 「啊，今早的生命太亮了，亮得不耐烦作什么预言。眼前这一刻，便已足够。」
 
-「这位是费尔柴尔德小姐吗？」恩赛恩先生回头问道。
+「这位是费尔柴尔德小姐吗？」恩赛先生回头问道。
 
 她把半边脸颊略略转向他。「斯泰弗森特小姐既说这是真的，那我自然只得信了。」她说着，伴着极轻极轻的一声笑，策马而去。
 
@@ -3064,7 +3064,7 @@ Cicely's eyes flashed wide with surprise and her face grew serious in earnest. "
 
 宝拉猛地一惊，向同伴投去一道嗔怪的目光。「开初一两个字之后，我便没再留意他的络腮鬓了。」她说，把目光定在前面路的一个拐弯处。「这种快活是会传染的。我本来就已经很高兴了，可这会儿我觉得自己像是浸在阳光里沐浴过了一样。」
 
-西塞莉的眼睛惊得大大地一闪，脸色当真严肃了起来。「恩赛恩先生是个极讨人喜欢的伴儿，」她评道，「只要有他一进门，屋里总要亮上几分；何况他还是我所认识的年轻人里头唯一一个——既然得了偌大一份家财，竟还能对身处之位感到几分责任的人。那份阳光，是一颗好心与一段清白日子的结果，我想，这也正是它之所以会传染的缘故。」
+西塞莉的眼睛惊得大大地一闪，脸色当真严肃了起来。「恩赛先生是个极讨人喜欢的伴儿，」她评道，「只要有他一进门，屋里总要亮上几分；何况他还是我所认识的年轻人里头唯一一个——既然得了偌大一份家财，竟还能对身处之位感到几分责任的人。那份阳光，是一颗好心与一段清白日子的结果，我想，这也正是它之所以会传染的缘故。」
 
 「我们快跑吧。」宝拉说。于是这两个快活的年轻人一路驰骋而去，生命在她们四周化作泡沫迸裂，又荡漾开去，至少在她们某一颗纯洁的心里，淌入了无底的深井。
 
@@ -3260,9 +3260,9 @@ But Mr. Sylvester coming home fatigued and harassed, cared little for Circassian
 > 「嗳，一切曾经存在的灵魂，都曾一度沦亡；
 > 却寻得了救赎之道。」
 
-四月午后斜斜的阳光里，西尔维斯特夫人（Mrs. Sylvester）斜倚在一张极淡的蓝色卧榻上，这一景本身就是画家一幅习作的好题材。倒不是她周身真有那样令人神往的美貌流溢——虽说那姿容确实以其浓艳而慵懒的风韵颇为惹眼——而是因为，她那一双丰腴而形态美好的肢体，无论作何姿态；那一双厚白的上眼睑，每当从双眸上抬起时——那眸子本来的明光，原已被一层漫无目的的幻想之雾遮蔽——所流露出的，都是那样一种雍容安逸的化身，叫人几乎以为自己正凝视着东方某座宫廷里最受宠的王后，或者，破例地像此情此景所要求的那样作一回诗人，把它比作一朵盛开的埃及莲花，在故土溪流那平缓的水面上悄然自得地随波浮荡。事实上，尽管她的美貌乃属金发碧眼一脉，这位命运的宠儿身形体格之中，确乎有几分东方气象。倘若她肌肤的色泽不是那副模样——叫人想起某位拿破仑（Napoleon）之妹肤色的那番形容，说它看上去活像隔着粉色玻璃看白缎子——而是再丰润些，润成木兰花开的那种颜色，那么她出现在东方任何一处市集上，都可作切爾克斯（Circassian）美人里罕见的一例而无人质疑。
+四月午后斜斜的阳光里，西尔维斯特夫人（Mrs. Sylvester）斜倚在一张极淡的蓝色卧榻上，这一景本身就是画家一幅习作的好题材。倒不是她周身真有那样令人神往的美貌流溢——虽说那姿容确实以其浓艳而慵懒的风韵颇为惹眼——而是因为，她那一双丰腴而形态美好的肢体，无论作何姿态；那一双厚白的上眼睑，每当从双眸上抬起时——那眸子本来的明光，原已被一层漫无目的的幻想之雾遮蔽——所流露出的，都是那样一种雍容安逸的化身，叫人几乎以为自己正凝视着东方某座宫廷里最受宠的苏丹王妃，或者，破例地像此情此景所要求的那样作一回诗人，把它比作一朵盛开的埃及莲花，在故土溪流那平缓的水面上悄然自得地随波浮荡。事实上，尽管她的美貌乃属金发碧眼一脉，这位命运的宠儿身形体格之中，确乎有几分东方气象。倘若她肌肤的色泽不是那副模样——叫人想起某位拿破仑（Napoleon）之妹肤色的那番形容，说它看上去活像隔着粉色玻璃看白缎子——而是再丰润些，润成木兰花开的那种颜色，那么她出现在东方任何一处市集上，都可作切尔克斯（Circassian）美人里罕见的一例而无人质疑。
 
-可西尔维斯特先生（Mr. Sylvester）一身疲惫、满腹烦乱地回了家，哪里还有什么心情怀想切爾克斯美人或东方宫嫔。他所盼望的，不过是一声相迎，是一双明眼与一只快手——在一颗柔情蜜意之心的指引下——所能给予的那一份慰藉；或者，警醒的宝拉（Paula）是这么想的——她在房中听见他在门厅里的脚步声，便悄然溜了出来，迎上他从奥娜（Ona）的卧榻旁走过来，神情疲惫、意气消沉。一瞧见她，他便即刻精神一振。
+可西尔维斯特先生（Mr. Sylvester）一身疲惫、满腹烦乱地回了家，哪里还有什么心情怀想切尔克斯美人或东方宫嫔。他所盼望的，不过是一声相迎，是一双明眼与一只快手——在一颗柔情蜜意之心的指引下——所能给予的那一份慰藉；或者，警醒的宝拉（Paula）是这么想的——她在房中听见他在门厅里的脚步声，便悄然溜了出来，迎上他从奥娜（Ona）的卧榻旁走过来，神情疲惫、意气消沉。一瞧见她，他便即刻精神一振。
 
 ===Original===
 "Well, little one, what have you been doing today?"
@@ -3304,7 +3304,7 @@ Ona gave a shrug with her white shoulders, that seemed to question this. "Did yo
 
 奥娜雪白的双肩微微一耸，似乎对此颇不以为然。「你伤着他了么？」她问道，做出一副关切的样子；可这点关切，尚不足以扰乱她对某一片指甲样式的琢磨之心。
 
-「我说不好；他那只小胳膊被撞着了，我过去把他抱起来时，他仰躺在我腿上，一声声哼个不停，我听着心都快要碎了。可那还不是最糟的事。我们匆匆顺着步道跑去找孩子的父亲，迎面却遇上一个女人，裹着一件黑色斗篷，那斗篷又长又油腻的褶皱，活像她那不曾道尽的堕落本身的象征。她撞见那孩子在我脚边痛得打滚，向她投去的那一道目光，叫我的心都凝住了。那不止是恶毒，简直是恶魔一般。『他伤着了么？』她问，问时那神情，倒像是在幸灾乐祸；她分明巴不得听见他伤着了，巴不得有人告诉她他就要死了；等我开口问她是不是这孩子的母亲，她竟爆出一串大笑，那笑声仿佛把天光都染暗了。『他的母亲！嗳，是呀，我们长得像，不是么！』她失声叫道，一边用一种叫人不寒而栗的嘲弄手势，先是指那孩子那一双极蓝极美的眼睛，又指她自己的那一双——那双眼乌黑得正如邪念所能染就的那般乌黑。我从没见过这样可怖的事。那样的恶毒！还是对着一个瘸了腿的小孩！还有什么比这更骇人的！」
+「我说不好；他那只小胳膊被撞着了，我过去把他抱起来时，他仰躺在我腿上，一声声哼个不停，我听着心都快要碎了。可那还不是最糟的事。我们匆匆顺着步道跑去找孩子的父亲，迎面却遇上一个女人，裹着一件黑色斗篷，那斗篷又长又油腻的褶皱，活像她那不曾道尽的堕落本身的象征。她撞见那孩子在我脚边痛得打滚，向他投去的那一道目光，叫我的心都凝住了。那不止是恶毒，简直是恶魔一般。『他伤着了么？』她问，问时那神情，倒像是在幸灾乐祸；她分明巴不得听见他伤着了，巴不得有人告诉她他就要死了；等我开口问她是不是这孩子的母亲，她竟爆出一串大笑，那笑声仿佛把天光都染暗了。『他的母亲！嗳，是呀，我们长得像，不是么！』她失声叫道，一边用一种叫人不寒而栗的嘲弄手势，先是指那孩子那一双极蓝极美的眼睛，又指她自己的那一双——那双眼乌黑得正如邪念所能染就的那般乌黑。我从没见过这样可怖的事。那样的恶毒！还是对着一个瘸了腿的小孩！还有什么比这更骇人的！」
 
 ===Original===
 Mr. Sylvester and his wife exchanged looks, then the former asked, "Did she follow you, Paula?"
@@ -3394,8 +3394,6 @@ Paula gave her a little wistful glance of disappointment and decided in favor of
 
 「今夜我定要打扮得好看，哪怕此后再不肯好好打扮一回也罢。」奥娜说。她们一家都要去出席一个公共招待会，据说有一位外邦贵人也将到场。「我多走运啊，自家就有这么一个十全十美的小梳头丫头，不必打发人去请那些多嘴多舌、大惊小怪的老夫人来，那些老婆子满肚子都是某某夫人当年盛装赴大公舞会时是何等模样、某某太太向来多给她赏钱、只因她卷那发卷儿卷得格外精巧之类的故事。」说着，她便停下来，帮这伶俐的姑娘把头发上的红玫瑰换成了淡紫色的羽毛——也便忘了再问什么。
 
----
-
 ===Original===
 "Ona," remarked her husband, coming into the room on his way down to dinner—Mrs. Sylvester never dined when she was going to any grand entertainment; it made her look flushed she said—"I am not in the habit of troubling you about your family matters, but have you heard from your father of late?"
 
@@ -3460,8 +3458,6 @@ His wife gave a little toss of her head and he left the room.
 
 「我原会很爱爱德华（Edward）的，」她忽然朝着镜中自己的倒影推心置腹地咕哝道，「只要他不那么为着那个讨厌的良心自寻烦恼就好。」
 
----
-
 ===Original===
 "You look unhappy," said Mr. Sylvester to Paula as they came from the dining-room. "Have the adventures of the day made such an impression upon you that you will not be able to enjoy the evening's festivities?"
 
@@ -3500,7 +3496,7 @@ With a sigh Mr. Sylvester dropped her hand and turned towards the mantelpiece. I
 ===Chinese===
 他牵起她的手，轻轻将她拉向自己。「我的宝拉，你整个儿身心竟这般地厌拒邪恶么？在这罪恶的世间，你又将如何自处？当你——你必然要——遇见罪人时，你又将对他说些什么？」
 
-「我不知道；这是我从被迫去想过的一个问题。我觉得自己仿佛被抛上了一片阴郁的海，手头既无海图也无罗盘。今天早上，人生于我还如此欢乐——」一阵红晕掠过她的脸颊，可他没留意到——「我手中端着，或者仿佛端着，一杯白葡萄酒，可我瞧着它时，它忽然变黑了，而且——」
+「我不知道；这是我从未被迫去想过的一个问题。我觉得自己仿佛被抛上了一片阴郁的海，手头既无海图也无罗盘。今天早上，人生于我还如此欢乐——」一阵红晕掠过她的脸颊，可他没留意到——「我手中端着，或者仿佛端着，一杯白葡萄酒，可我瞧着它时，它忽然变黑了，而且——」
 
 唉，那一个「而且」的停顿里所藏的——那向着无底深渊伸出去的、阴郁的脱缰之思！
 
@@ -3590,7 +3586,7 @@ She did not see the toss of his arm with which he threw off the burden that rest
 
 他笑了笑，她朝门口走去。「可是无论我们走到哪里，」她含笑回眸，从楼梯上回头望他，「我们都随身带着那一匣暗自珍藏的宝贝呀。」
 
-仿佛又重演了她初入这宅子那一夜的情景——他立在楼下，望着她轻轻地拾级而上，她那可爱的脸，在身后那座平台上方耸立的、那一架华美的古铜色装饰物的黝暗背景前，忽地闪亮了一瞬，随即随着他们之间的距离一点点拉开，发出越来越淡、越来越微弱的光，最终隐没在楼上的那一重天地里。
+仿佛又重演了她初入这宅子那一夜的情景——他立在楼下，望着她轻轻地拾级而上，她那可爱的脸，在身后那座平台上方耸立的、那一尊『奢华』铜像的黝暗背景前，忽地闪亮了一瞬，随即随着他们之间的距离一点点拉开，发出越来越淡、越来越微弱的光，最终隐没在楼上的那一重天地里。
 
 她没有瞧见，他挥臂一甩，把压在他心头的那个重担甩了开去。
 
@@ -3619,15 +3615,15 @@ Mr. Sylvester frowned, then sighed, but in a few minutes Paula observed him appr
 "The fates have surely forgotten their usual role of unpropitiousness. I did not dare hope to meet you here tonight, Miss Fairchild. Was the ride all that your fancy painted?"
 
 ===Chinese===
-「跟斯泰弗森小姐（Miss Stuyvesant）说话的是谁？」西尔维斯特先生（Mr. Sylvester）问道。趁盛大聚会中偶有的那种片刻沉寂，他走到妻子身边。
+「跟斯泰弗森特小姐（Miss Stuyvesant）说话的是谁？」西尔维斯特先生（Mr. Sylvester）问道。趁盛大聚会中偶有的那种片刻沉寂，他走到妻子身边。
 
-西尔维斯特夫人顺着他目光的方向望去，随即答道：「哦，那是恩赛恩先生（Mr. Ensign），今季最出色的*良配*（partis）之一。他显然懂得该往何处献殷勤。」
+西尔维斯特夫人顺着他目光的方向望去，随即答道：「哦，那是恩赛先生（Mr. Ensign），今季最出色的*良配*（partis）之一。他显然懂得该往何处献殷勤。」
 
 「我问起来，是因为他刚刚请我给他一个面子，正式引荐他与宝拉（Paula）认识。」
 
 「当真！那就务必成全他吧；这对她可是门极好的亲事。且不说他的家产，他可是*上流社会*（haut ton）中人，他那两撇红胡子搁在宝拉的黑发旁边，也不会显得难看。」
 
-西尔维斯特先生皱了皱眉，又叹了口气，但几分钟后宝拉便看见他带着恩赛恩先生走了过来。她原本苍白的双颊顿时飞起一阵红晕，可那位年轻绅士似乎并不以此为忤，及至他所求的正式引荐礼毕，他便以自己那种明亮清越的嗓音开口道：
+西尔维斯特先生皱了皱眉，又叹了口气，但几分钟后宝拉便看见他带着恩赛先生走了过来。她原本苍白的双颊顿时飞起一阵红晕，可那位年轻绅士似乎并不以此为忤，及至他所求的正式引荐礼毕，他便以自己那种明亮清越的嗓音开口道：
 
 「命神们定是把平日那副作梗的脾性抛到脑后了。今夜能在此处见到您，我原是不敢奢望的，费尔柴尔德小姐（Miss Fairchild）。那一程骑行，可如您想象中那般美好？」
 
@@ -3651,7 +3647,7 @@ He gave her a short quick look grave enough in its way, but responded with his u
 
 「一场意外！身边又没有护花的人！要是我早知道就好了！竟有那么严重吗？」见她神色凝重，他即刻追问道。
 
-「去问斯泰弗森小姐吧，」她说，「今夜我再也说不了那件事了。况且这音乐把人的心思都带走了。它像一阵欢快的风，不管蓟花绒愿不愿意，都把它卷了去。」
+「去问斯泰弗森特小姐吧，」她说，「今夜我再也说不了那件事了。况且这音乐把人的心思都带走了。它像一阵欢快的风，不管蓟花绒愿不愿意，都把它卷了去。」
 
 他投来一道短促而锐利的目光，目光本身也颇为凝重，嘴上却以他惯常那优雅的风趣答道：「蓟花绒可是个太刁钻的小精怪，没那么容易就被哄走。若让我就此事发表意见，我倒要说它那疯劲儿里头自有它的章法。倘若您果真如我据您这话所猜、是在乡间长大的，那您想必知道，那个白色的飘浮小球并不像它装出来的那般无害。它是个爱管闲事的小人物，就是这么回事，而且就像我所认识的某些乡下长舌妇一样，纯粹出于恶作剧的嗜好四处出击，非要把自己浑身的刺扎进邻家的田地里。」
 
@@ -3693,7 +3689,7 @@ And here both being young and without a care in the world, they laughed again. A
 
 「那是只夜鹰。」
 
-「可我的名字是克拉伦斯（Clarence）？」*
+「可我的名字是克拉伦斯（Clarence）？」
 
 两人都还年轻，又无忧无虑，于是又笑了起来。那间挤满人、香气氤氲的厅堂，仿佛一阵山间的气息拂过，顿时清爽了几分。
 
@@ -3789,7 +3785,7 @@ The other, a rich man, connected heavily with the mining business in Colorado, s
 
 「他们便四散零落了——嗯？」他那肥胖的朋友答道，笑意又添了几分，那笑意却并不全然令人愉快。「这么说西尔维斯特是离开华尔街了？」
 
-「他在就任麦迪逊银行（Madison Bank）总裁之前两周，了结了最后一桩事业。斯泰弗森对投机深恶痛绝，嗯——你知道，这看上去体面些；麦迪逊银行是家老字号，而西尔维斯特是有野心的人。在那里头，资金是不会有乱来的*处置*的。」
+「他在就任麦迪逊银行（Madison Bank）总裁之前两周，了结了最后一桩事业。斯泰弗森特对投机深恶痛绝，嗯——你知道，这看上去体面些；麦迪逊银行是家老字号，而西尔维斯特是有野心的人。在那里头，资金是不会有乱来的*处置*的。」
 
 「不会！」那一句*不会*里有什么，竟叫对方抬起了头？「我本人与西尔维斯特并不相识。他家眷多吗？」
 
@@ -3901,7 +3897,7 @@ And having made his joke, he yielded to the other's apparent restlessness, and t
 
 「要叫我去做糊住裂缝的腻子活儿、想瞒过您，我可不敢接。」
 
-「哼！那好，您记着。从今日起不出两个月，您便会看见西尔维斯特先生把宅子租出去，以养身为名南下；要么那边那位美人便会嫁给您所说的浪子中的一个，那人给这位*不再涉足任何冒险营生*的先生所借的钱，可不止一两万之数。」
+「哼！那好，您记着。从今日起不出两个月，您便会看见西尔维斯特先生把宅子租出去，以养身为名南下；要么那边那位美人便会嫁给您所说的浪子中的一个，那人给这位*不再涉足任何冒险营生*的先生所借的钱，可不止一二十万美元。」
 
 「哈，您是知道些什么。」
 
@@ -3921,7 +3917,7 @@ Rising with a decision that gave a very attractive color to her cheeks, she hast
 But in another instant her eyes had again sought the countenance that had so moved her, and finding it bent upon her own, faltered a little and unconsciously allowed the lilies she was carrying to drop from her hand. Before she realized her loss, the face before her had vanished, and with it something of her hesitation and alarm.
 
 ===Chinese===
-他们不曾留意到近处坐着的一位苍白、娴静的小个子女士，正心不在焉地对身旁一个淡色连鬓胡子青年的话频频点着她那秀气的脑袋；也未察觉她待两人离去时蓦然起身时那副情急之态，以及她怎样借口临时差遣，把喋喋不休的同伴打发开去。她不过是寻常舞客中的一员，一个衣饰素净的漂亮姑娘，可她的姓氏是斯泰弗森。
+他们不曾留意到近处坐着的一位苍白、娴静的小个子女士，正心不在焉地对身旁一个淡色连鬓胡子青年的话频频点着她那秀气的脑袋；也未察觉她待两人离去时蓦然起身时那副情急之态，以及她怎样借口临时差遣，把喋喋不休的同伴打发开去。她不过是寻常舞客中的一员，一个衣饰素净的漂亮姑娘，可她的姓氏是斯泰弗森特。
 
 她以一种决断之态站起身来，那决断给她双颊添了一种分外动人的红晕，匆匆四下一顾。三位年轻绅士朝她走来，她却毫无鼓励之意；她的眼已在不几步外捕捉到西尔维斯特先生那高挑的身影，她要与之说话的正是他。可她刚一抬脚朝他那边走，目光便撞上了另一张脸，于是便如一缕细流汇入奔涌的急湍，她的决心似乎刹那间消融，只剩下她为新一阵生动逼真的情绪所震颤，不由自主地四下张望，想寻一个藏身之处。
 
@@ -3945,13 +3941,13 @@ She shook her head with a confused movement, and led him up before a stand of fl
 ===Chinese===
 她匆匆走上前，挨近西尔维斯特先生。「能借您的臂膀给我片刻吗？」她问，她惯常那副恳求之态，因方才那一刹那的遭遇而更显有力。
 
-「斯泰弗森小姐！很高兴见到您。」
+「斯泰弗森特小姐！很高兴见到您。」
 
 她心想，他的脸从没有这般明朗过，他的微笑从没有这般令她愉悦过。
 
 「同一个小姑娘稍谈片刻，不会太妨碍您吧？」她问道，斜眼瞥了瞥她走来时便退到一旁的那群绅士。
 
-「晚间的招待会上能不必听人 quotations 银行股票的行情，您把这称作妨碍？」
+「晚间的招待会上能不必听人 银行股票的行情报价，您把这称作妨碍？」
 
 她神色慌乱地摇了摇头，把他领到一盆盆盛放的奇花异草跟前。
 
@@ -4003,7 +3999,7 @@ He understood the implied promise in this remark and gave the hand on his arm a 
 
 他像被触及痛处似的瑟缩了一下，却还是躬了躬身，以一丝平日微笑的影子回应她目光中那恳切的请求，随即转过身，朝那两人消失的那扇门望去，做了一个仿佛要追上去的动作。但他旋即记起自己，把她送回座位上，边走边说道：
 
-「您真是太好了，斯泰弗森小姐；请不要把这件事告诉宝拉。」
+「您真是太好了，斯泰弗森特小姐；请不要把这件事告诉宝拉。」
 
 她躬了躬身，一抹飞逝的微笑掠过她那张仰起的小脸。「我算不上多嘴多舌的人，西尔维斯特先生，否则我便禁不住要把这消息带给父亲，而不是带给您了。」
 
@@ -4024,7 +4020,7 @@ But when they were alone, the gentleman having departed on some of the innumerab
 "With perhaps a dash of red in some cases," murmured a voice over their shoulders.
 
 ===Chinese===
-转眼之间，宝拉挽着一位黑色连鬓胡须的绅士走了过来，那人浑身上下尽是衬衫前襟和眼镜。「哦，西塞利（Cicely），」她叫道（她如今管斯泰弗森小姐叫西塞利了），「今晚岂不是个令人愉悦的夜晚？」
+转眼之间，宝拉挽着一位黑色连鬓胡须的绅士走了过来，那人浑身上下尽是衬衫前襟和眼镜。「哦，西塞莉（Cicely），」她叫道（她如今管斯泰弗森特小姐叫西塞莉了），「今晚岂不是个令人愉悦的夜晚？」
 
 「您竟这般快活吗？」那位方才还有些激动的小个子女士问道，朝她朋友那陪伴者的脸瞥了一眼。
 
@@ -4032,9 +4028,9 @@ But when they were alone, the gentleman having departed on some of the innumerab
 
 可等到两人独处，那位绅士已被支去办那无数件差使——女士们似乎格外乐于在舞会或招待会上用这种差使折磨陪伴她们的骑士——她便以一番话为方才那一瞥赎了罪：
 
-「在这种招待会上落到人头上的寻常舞伴，并不全如想象所描绘的那般好。」说着，她发觉自己重复了恩赛恩先生的一句话，不由涨红了脸，尽管身旁除西塞利之外并无他人。
+「在这种招待会上落到人头上的寻常舞伴，并不全如想象所描绘的那般好。」说着，她发觉自己重复了恩赛先生的一句话，不由涨红了脸，尽管身旁除西塞莉之外并无他人。
 
-「想象的画笔只需蘸两种颜色，便可把这一干人等呈现在我们眼前，」西塞利笑着答道，「一抹黑给外套，一涂白给衬衫前襟。如此而已（Voila tout）。」
+「想象的画笔只需蘸两种颜色，便可把这一干人等呈现在我们眼前，」西塞莉笑着答道，「一抹黑给外套，一涂白给衬衫前襟。如此而已（Voila tout）。」
 
 「有些情形下，或许还得加上一笔红。」一个声音从她们肩头低语道。
 
@@ -4056,21 +4052,21 @@ The manner in which he imitated the usual languid drawl of certain of the young 
 Mr. Ensign gave her a quick look, and while he laughed at the paradox, straightened himself like one who could be a man if the occasion called. She saw the action and blushed.
 
 ===Chinese===
-两人都红着脸急忙转过身去。「啊，恩赛恩先生，」西塞利以毫不窘迫的欢快之态说道，「我们把红色留给例外之人。我们并不打算把我们公认的朋友也算进这未免一概而论的断言里。」
+两人都红着脸急忙转过身去。「啊，恩赛先生，」西塞莉以毫不窘迫的欢快之态说道，「我们把红色留给例外之人。我们并不打算把我们公认的朋友也算进这未免一概而论的断言里。」
 
-「啊，我明白了，那道黑痕和那涂白，所象征的乃是：『呃——斯泰弗森小姐——今儿晚上真热呀！来点冰激凌吧，务必。*我*跳完舞总要来一份冰激凌；您知道，提神得很呢。』」
+「啊，我明白了，那道黑痕和那涂白，所象征的乃是：『呃——斯泰弗森特小姐——今儿晚上真热呀！来点冰激凌吧，务必。*我*跳完舞总要来一份冰激凌；您知道，提神得很呢。』」
 
 他模仿前文所说的某些年轻浪子惯常那种有气无力的拖腔，那模样叫人无法招架。宝拉在一阵欢悦之中忘却了自己的窘态。
 
-「您真是得天独厚，一身兼具扮演两种角色的才能，」西塞利以一种少有的放纵叫道。「嗯，这倒方便，没有什么比能屈能伸更妙的了。」
+「您真是得天独厚，一身兼具扮演两种角色的才能，」西塞莉以一种少有的放纵叫道。「嗯，这倒方便，没有什么比能屈能伸更妙的了。」
 
-「除非是怀抱希望。」恩赛恩先生低声耳语，声音低得只有宝拉听得见。
+「除非是怀抱希望。」恩赛先生低声耳语，声音低得只有宝拉听得见。
 
-「可我警告您，」西塞利接着说，发出一声甜美柔和的笑，那笑声仿佛把她的心远远地送入了过往的人流之中，「我们对本季的模范纨绔毫无好感。一盘牛奶算得上一顿很好的晚餐，可搁在正餐桌上未免显得太素了。」
+「可我警告您，」西塞莉接着说，发出一声甜美柔和的笑，那笑声仿佛把她的心远远地送入了过往的人流之中，「我们对本季的模范纨绔毫无好感。一盘牛奶算得上一顿很好的晚餐，可搁在正餐桌上未免显得太素了。」
 
 「是啊，」宝拉说，打量着在他们面前鱼贯而过的各色年轻男子，有的苍白，有的黝黑，有的俊美，有的平庸，但个个面带微笑，即便谈不上风度翩翩，至少衣冠楚楚，「有些男人本还勉强受得住，要不是他们是*男人*的话。」
 
-恩赛恩先生飞快地瞟了她一眼，一边因这悖论发笑，一边挺直了身板，活像那种只要场合需要便作得一个男子汉的人。她看见了这举动，脸又红了。
+恩赛先生飞快地瞟了她一眼，一边因这悖论发笑，一边挺直了身板，活像那种只要场合需要便作得一个男子汉的人。她看见了这举动，脸又红了。
 
 ===Original===
 But their conversation was soon interrupted. Mr. Sylvester was seen returning from the supper-room, looking decidedly anxious, and while Paula was ignorant of what had transpired to annoy him, her ready spirit caught the alarm, and she was about to rush up to him and address him, when one of the waiters approached, and murmuring a few words she did not hear, handed him a card upon which she descried nothing but a simple circle. Instantly a change crossed his already agitated countenance, and advancing to the ladies with a word or two that while seemingly cheerful, struck Paula as somewhat forced, excused himself with the information that a business friend had been so inconsiderate as to importune him for an interview in the hall. And with just a nod towards Mr. Ensign, who had drawn back at his advance, left them and disappeared in the crowd about the door.
@@ -4086,17 +4082,17 @@ But their conversation was soon interrupted. Mr. Sylvester was seen returning fr
 "Your papa is sometimes hard, is he not, Cicely?"
 
 ===Chinese===
-但她们的谈话很快便被打断了。只见西尔维斯特先生从晚餐厅那边走回来，神色之间分明带着焦急，宝拉虽不知是何事惹恼了他，她那敏感的天性却已先一步警觉起来，正要冲上前去与他搭话，一名侍者却走上前来，低声说了几句她没听清的话，递给他一张卡片，那卡片上她只隐约辨出一个简单的圆圈。顷刻之间，他那张本已激动的脸上掠过一层变化，他向两位女士走来，说了几句看似欢快、却让宝拉觉得颇为勉强的话，随后告罪一声，说是有位生意上的朋友竟如此不知趣，非要在前厅里求见他。他只朝退后一步的恩赛恩先生略一点头，便撇下她们，消失在门口那群人之中。
+但她们的谈话很快便被打断了。只见西尔维斯特先生从晚餐厅那边走回来，神色之间分明带着焦急，宝拉虽不知是何事惹恼了他，她那敏感的天性却已先一步警觉起来，正要冲上前去与他搭话，一名侍者却走上前来，低声说了几句她没听清的话，递给他一张卡片，那卡片上她只隐约辨出一个简单的圆圈。顷刻之间，他那张本已激动的脸上掠过一层变化，他向两位女士走来，说了几句看似欢快、却让宝拉觉得颇为勉强的话，随后告罪一声，说是有位生意上的朋友竟如此不知趣，非要在前厅里求见他。他只朝退后一步的恩赛先生略一点头，便撇下她们，消失在门口那群人之中。
 
-「我不喜欢在寻欢作乐之时，被生意上的朋友这样打断，」宝拉叫道，焦虑的目光追随着他。「您可注意到他像是受了很大的惊动，西塞利？半个钟头前，他还一幅悠然自得的样子呢。」
+「我不喜欢在寻欢作乐之时，被生意上的朋友这样打断，」宝拉叫道，焦虑的目光追随着他。「您可注意到他像是受了很大的惊动，西塞莉？半个钟头前，他还一副悠然自得的样子呢。」
 
-「生意上的事我们无从理解，宝拉，」她的朋友闪闪烁烁地答道。「那东西有点像神经痛的发作，在人最料不到的时候把他攫住。您把我们那场意外告诉恩赛恩先生了吗？」
+「生意上的事我们无从理解，宝拉，」她的朋友闪闪烁烁地答道。「那东西有点像神经痛的发作，在人最料不到的时候把他攫住。您把我们那场意外告诉恩赛先生了吗？」
 
-「没有，可我禀告了西尔维斯特先生，他对我说了一番多么善良、多么真挚的话呀，西塞利。我永远也忘不了。」
+「没有，可我禀告了西尔维斯特先生，他对我说了一番多么善良、多么真挚的话呀，西塞莉。我永远也忘不了。」
 
 「我也告诉了爸爸；可他只是皱了皱眉，发表了一通议论，说这是世风日下，说那些靠现代手段暴富起来的无赖之徒，有那么多都被推到了顶层。」
 
-「您的爸爸有时未免太严苛了，是吧，西塞利？」
+「您的爸爸有时未免太严苛了，是吧，西塞莉？」
 
 ===Original===
 With a flush Miss Stuyvesant allowed her eye to rest for a moment on the crowd shifting before her. "He was dug from a quarry of granite, Paula. He is both hard and substantial; capable of being hewn but not of being moulded. Of such stuff are formed monuments of enduring beauty and solidity. You must do papa justice."
@@ -4114,9 +4110,9 @@ Before she could again reply, Mr. Sylvester returned. His face was still pale, b
 "But I am not going home at present," said he; and she ventured upon no further remonstrance.
 
 ===Chinese===
-斯泰弗森小姐脸上泛起一阵红晕，让目光在面前流动的人群上停留了片刻。「他可是从花岗岩的采石场里凿出来的，宝拉。他又坚硬又结实；只可雕凿，不可塑造。历久不衰、坚固美观的纪念碑，都是用这种材料做成的。您得当公道地评价爸爸。」
+斯泰弗森特小姐脸上泛起一阵红晕，让目光在面前流动的人群上停留了片刻。「他可是从花岗岩的采石场里凿出来的，宝拉。他又坚硬又结实；只可雕凿，不可塑造。历久不衰、坚固美观的纪念碑，都是用这种材料做成的。您应当公道地评价爸爸。」
 
-「我自是公道的，可我有时却有一种感觉，仿佛那根花岗岩的柱子会倒下来把我压碎似的，西塞利。」
+「我自是公道的，可我有时却有一种感觉，仿佛那根花岗岩的柱子会倒下来把我压碎似的，西塞莉。」
 
 「您，宝拉？」
 
@@ -4142,17 +4138,17 @@ Mrs. Sylvester was not easily wooed away from a circle in which she found hersel
 "By Jove! I didn't know the fellow was so handsome!" thought the former, and frowned he hardly knew why. Bertram was not handsome, but then Clarence Ensign was plain, which Bertram certainly was not.
 
 ===Chinese===
-可她的兴致到底是被蒙上了一层阴影；那张脸上受苦或焦虑的神情，是她所不堪承受的；不久她便向西塞利道了晚安，又挽着从未离她很远的恩赛恩先生的手臂，动身去寻她的表姐。
+可她的兴致到底是被蒙上了一层阴影；那张脸上受苦或焦虑的神情，是她所不堪承受的；不久她便向西塞莉道了晚安，又挽着从未离她很远的恩赛先生的手臂，动身去寻她的表姐。
 
 她看见她正立在一群艳羡的看客当中，对那群人而言，她的钻石——若不是她的微笑——无疑是令他们大感兴趣的对象。她正滔滔不绝地说着一篇她最长、最漫无边际的闲话，而宝拉心头怀着那一阵焦虑，眼前所见的是一幅志得意满的自满之态，叫她不禁垂下了眼帘。
 
-「西尔维斯特夫人与她的丈夫共享荣光。」她们走近时，恩赛恩先生说道。
+「西尔维斯特夫人与她的丈夫共享荣光。」她们走近时，恩赛先生说道。
 
 「却不共享那些磨难、那些痛楚、那些忧烦吧？」这是宝拉心里的暗语。
 
-西尔维斯特夫人（Mrs. Sylvester）是不易从这样一个她自觉大出风头的圈子里被劝走的，但终于她拗不过宝拉的苦求，答应让小西尔维斯特先生（Mr. Sylvester）护送她们回家。接下来便是去找伯特兰。恩赛恩先生主动承揽此事。他把宝拉留在她表姐身边——她表姐对这个突然多出来的同伴心里究竟是喜是恼，就不得而知了——自己去寻那位年轻人；那人作为曼德维尔先生（Mr. Mandeville），在时下时髦的男男女女之中并非无名之辈。这并非易事，他也不易寻见，但终归看见他正探身窗外，凝视着手中的一枝白百合。恩赛恩先生开门见山，将来意说明，伯特兰当即准备随他回到两位女士那里。
+西尔维斯特夫人（Mrs. Sylvester）是不易从这样一个她自觉大出风头的圈子里被劝走的，但终于她拗不过宝拉的苦求，答应让小西尔维斯特先生（Mr. Sylvester）护送她们回家。接下来便是去找伯特兰。恩赛先生主动承揽此事。他把宝拉留在她表姐身边——她表姐对这个突然多出来的同伴心里究竟是喜是恼，就不得而知了——自己去寻那位年轻人；那人作为曼德维尔先生（Mr. Mandeville），在时下时髦的男男女女之中并非无名之辈。这并非易事，他也不易寻见，但终归看见他正探身窗外，凝视着手中的一枝白百合。恩赛先生开门见山，将来意说明，伯特兰当即准备随他回到两位女士那里。
 
-「天哪！我竟不知这小子生得这般俊！」前者暗想，又几乎不知为何地皱起了眉。伯特兰算不上俊美，可克拉伦斯·恩赛恩却相貌平庸，而伯特兰却绝非如此。
+「天哪！我竟不知这小子生得这般俊！」前者暗想，又几乎不知为何地皱起了眉。伯特兰算不上俊美，可克拉伦斯·恩赛却相貌平庸，而伯特兰却绝非如此。
 
 ===Original===
 It was to Mr. Ensign's face however that Paula's eyes turned as the two came up, and he with the ready vivacity of his natural temperament observed it, and took courage.
@@ -4162,7 +4158,7 @@ It was to Mr. Ensign's face however that Paula's eyes turned as the two came up,
 And the soft look in her large dark eye as she responded, "It is always open to friends," filled up the measure of his cup of happiness; a cup which unlike hers, had not been darkened that day by the falling of earth's most dismal shadows.
 
 ===Chinese===
-然而两人走近之时，宝拉的目光却投向了恩赛恩先生的脸，他凭着天性中那种敏捷的活泼察觉到了，便壮起了胆。
+然而两人走近之时，宝拉的目光却投向了恩赛先生的脸，他凭着天性中那种敏捷的活泼察觉到了，便壮起了胆。
 
 「我不久便要量一量我所说的那扇窥窗了。」他说。
 
@@ -4184,7 +4180,7 @@ And the soft look in her large dark eye as she responded, "It is always open to 
 "It has been the most delightful evening I have ever passed," said Mrs. Sylvester, as she threw aside her rich white mantle in her ample boudoir. "Sarah, two loops on that dolman tomorrow; do you hear? I thought my arms would freeze. Such an elegant gentleman as the Count de Frassac is! He absolutely went wild over you, Paula, but not understanding a word of English—O there, if that horrid little wretch didn't drop his spoon on my dress after all! He swore it never touched a thread of it, but just look at that spot, right in the middle of a pleating too. Paula, your opinion in regard to the lavendar was correct. I heard Mrs. Forsyth Jones whisper behind my back that lavendar always made blondes look *fade*. Of course I needed no further evidence to convince me that I had entirely succeeded in eclipsing her pale-faced daughter. Her daughter!" and the lazy gurgle echoed softly through the room, "As if every white-haired girl in the city considered herself entitled to be called a blonde!" She stopped to listen, examining herself in the glass near by. "I thought I heard Edward. It was very provoking in him to leave us in the cavalier manner in which he did. I was just going to introduce him to the count, not that he would have esteemed it much of an honor, Edward I mean, but when one has a good-looking husband—Sarah, that curtain over there hangs crooked, pull it straight this instant. Did you try the oysters, Paula? They were perfection, I shall have to dismiss Lorenzo without ceremony and procure me a cook that can make an oyster fricassee. By the way did you notice—" and so on and on for five minutes additional. Presently she burst forth with—"I do believe I know what it is to be thoroughly satisfied at last. The consideration which one receives as the wife of the president of the Madison bank is certainly very gratifying. If I had known I would feel such a change in the social atmosphere, I would have advocated Edward's dropping speculation long ago. Beauty and wealth may help one up the social ladder, but only a settled position such as he has now obtained, can carry you safely over the top. I feel at last as if we had reached the pinnacle of my ambition and had seen the ladder by which we mounted thrown down behind us. If I get my costume from Worth in time, I shall give a German next month."
 
 ===Chinese===
-「这是我有生以来过得最惬意的一个晚上。」西尔维斯特夫人一边说，一边在她那间宽敞的闺房里把那件贵重的白色斗篷随手甩开。「莎拉（Sarah），明儿那件多尔曼外套要扣两道襻儿；听见没有？我这双胳膊都快冻僵了。德·弗拉萨克伯爵（Count de Frassac）真是位风度翩翩的先生！他简直为你神魂颠倒呢，宝拉，只可惜一句英文也听不懂——哎呀，瞧，那个可恶的小东西到底还是把他的调羹掉在我衣裳上了！他还赌咒说连一根纱都没碰着，可你瞧那一块污渍，偏偏落在褶裥正中。宝拉，你对那件淡紫色衣裳的见解果然不错。我听见福赛斯·琼斯夫人（Mrs. Forsyth Jones）在我背后咬耳朵，说淡紫色总叫金发人显*得暗淡*。这自然无须再有别的佐证，我便确信自己已把那个面色苍白的女儿彻底比下去了。她的女儿！」那懒洋洋的一串咯咯笑声在屋里轻轻地回荡着，「倒好像全城每个白头发的姑娘都自以为有资格被叫作金发美人似的！」她住了口侧耳一听，在近旁的镜前打量自己。「我方才好像听见爱德华（Edward）了。他那样把我们一丢、扬长而去，真是气人。我正要把他介绍给伯爵——虽说那也不见得能给他多大脸面，我说的是爱德华——可一个人既有个相貌堂堂的丈夫——莎拉，那边的帘子挂歪了，这便给我扯直。宝拉，那些牡蛎你尝了吗？做得无可挑剔，我只好不客气地把洛伦佐（Lorenzo）辞了，另觅一个会做奶汁牡蛎的厨子给我。对了，你可留意到——」如此这般又滔滔不绝地说了五分钟。忽然她又迸出一句——「我相信我这回可当真明白什么叫彻底心满意足了。身为麦迪逊银行（Madison bank）行长之妻所受的尊崇，实在叫人十分受用。早知道社交场上的气氛会起这么大的变化，我早就劝爱德华把那投机买卖丢开了。美貌和财富或许能助人爬上社交的梯子，可唯有像他眼下所得的这样稳固的地位，才能稳稳当当地把你送过顶去。我如今只觉得，我们到底攀上了我野心所求的绝顶，眼看着我们一路登上去的那架梯子已在身后被一脚踢倒。若是我那身从沃斯（Worth）那里订的衣裳能如期到手，下个月我便要办一场德国舞会（German）。」
+「这是我有生以来过得最惬意的一个晚上。」西尔维斯特夫人一边说，一边在她那间宽敞的闺房里把那件贵重的白色斗篷随手甩开。「莎拉（Sarah），明儿那件多尔曼外套要扣两道襻儿；听见没有？我这双胳膊都快冻僵了。德·弗拉萨克伯爵（Count de Frassac）真是位风度翩翩的先生！他简直为你神魂颠倒呢，宝拉，只可惜一句英文也听不懂——哎呀，瞧，那个可恶的小东西到底还是把他的调羹掉在我衣裳上了！他还赌咒说连一根纱都没碰着，可你瞧那一块污渍，偏偏落在褶裥正中。宝拉，你对那件淡紫色衣裳的见解果然不错。我听见福赛特·琼斯夫人（Mrs. Forsyth Jones）在我背后咬耳朵，说淡紫色总叫金发人*显得暗淡*。这自然无须再有别的佐证，我便确信自己已把那个面色苍白的女儿彻底比下去了。她的女儿！」那懒洋洋的一串咯咯笑声在屋里轻轻地回荡着，「倒好像全城每个白头发的姑娘都自以为有资格被叫作金发美人似的！」她住了口侧耳一听，在近旁的镜前打量自己。「我方才好像听见爱德华（Edward）了。他那样把我们一丢、扬长而去，真是气人。我正要把他介绍给伯爵——虽说那也不见得能给他多大脸面，我说的是爱德华——可一个人既有个相貌堂堂的丈夫——莎拉，那边的帘子挂歪了，这便给我扯直。宝拉，那些牡蛎你尝了吗？做得无可挑剔，我只好不客气地把洛伦佐（Lorenzo）辞了，另觅一个会做奶汁牡蛎的厨子给我。对了，你可留意到——」如此这般又滔滔不绝地说了五分钟。忽然她又迸出一句——「我相信我这回可当真明白什么叫彻底心满意足了。身为麦迪逊银行（Madison bank）行长之妻所受的尊崇，实在叫人十分受用。早知道社交场上的气氛会起这么大的变化，我早就劝爱德华把那投机买卖丢开了。美貌和财富或许能助人爬上社交的梯子，可唯有像他眼下所得的这样稳固的地位，才能稳稳当当地把你送过顶去。我如今只觉得，我们到底攀上了我野心所求的绝顶，眼看着我们一路登上去的那架梯子已在身后被一脚踢倒。若是我那身从沃斯（Worth）那里订的衣裳能如期到手，下个月我便要办一场德国舞会（German）。」
 
 ===Original===
 Paula from her stand at the door—for some minutes she had been endeavoring to escape to her room—surveyed her cousin in wonder. She had never seen her look as she did at that moment. Anyone who speaks from the heart, acquires a certain eloquence, and Ona for once was speaking from her heart. The unwonted emotion made her cheeks burn, and even her diamonds, ten thousand dollars worth as we have heard declared, were less brilliant than her eyes. Paula left her station on the doorsill and glided rapidly back to her side. "O Ona," said she, "if you would only look like that when—" she paused, what right had she to venture upon giving lessons to her benefactor.
@@ -4320,7 +4316,7 @@ Another half hour passed. "What can have detained Mr. Sylvester?" cried Mr. Whee
 
 「不必，没那个必要。况且福尔杰说，今早在百老汇还瞧见他来着。」
 
-「手里拎着一只旅行包，往南街上走。」那位先生不动声色地插了一句。福尔杰（Folger）便是那个出纳员。「他脸色瞧着很白，我冲他点头，他也没瞧见我。」
+「手里拎着一只旅行包，往南街上走。」那位先生不动声色地插了一句。福尔杰（Folger）便是那个柜员。「他脸色瞧着很白，我冲他点头，他也没瞧见我。」
 
 「那是几点的事？」伯特兰问。
 
@@ -4454,7 +4450,7 @@ A confused murmur at once arose, followed by a hurried rush; but of all the face
 > “O eloquent, just and mightie death! whom none could advise, thou hast persuaded; what none hath dared, thou hast done; and whom all the world hath flattered, thou only hast cast out of the world and despised: thou hast drawn together all the farre stretched greatnesses; all the pride, crueltie and ambition of man and covered it all over with these two narrow words, ‘Hic jacet’ ”
 
 ===Chinese===
-> 「啊，雄辩、公义而全能的死亡啊！无人能进言的，你却已将其劝服；无人敢为之的，你却已将其做成；普天之下人人所逢迎的，唯你将他抛出尘世、弃之如敝屣：你把一切纵极极远的尊荣，把人所有的骄傲、残忍与野心，一并收拢，又用『长眠于此』这两个局促的字眼，悉数掩盖。」
+> 「啊，雄辩、公义而全能的死亡啊！无人能进言的，你却已将其劝服；无人敢为之的，你却已将其做成；普天之下人人所逢迎的，唯你将他抛出尘世、弃之如敝屣：你把一切绵延极远的尊荣，把人所有的骄傲、残忍与野心，一并收拢，又用『长眠于此』这两个局促的字眼，悉数掩盖。」
 
 ===Original===
 Bertram’s hurried ring at his uncle’s door was answered by Samuel the butler.
@@ -4502,7 +4498,7 @@ Bertram’s hurried ring at his uncle’s door was answered by Samuel the butler
 The old servant bowed and Bertram hastened with hushed steps to ascend the stairs. At the first platform he paused. What is there in a house of death, of sudden death especially, that draws a veil of spectral unreality over each familiar object! Behind that door now inexorably closed before him, lay without doubt the shrouded form of her who but a few short hours before, had dazzled the eyes of men and made envious the hearts of women with her imposing beauty! No such quiet then reigned over the spot filled by her presence. As the vision of a dream returns, he saw her again in all her splendor. Never a brow in all the great hall shone more brightly beneath its sparkling diamonds; never a lip in the whole vast throng curled with more self-complacent pride, or melted into a more alluring smile, than that of her who now lay here, a marble image beneath the eye of day. It was as if a flowery field had split beneath the dancing foot of some laughing siren. One moment your gaze is upon the swaying voluptuous form, the half-shut beguiling eye, the white out-reaching arms upon whose satin surface a thousand loves seem perching; the next you stare horror-stricken upon the closing jaws of an awful pit, with the flash of something bright in your eyes, and the sense of a hideous noiseless rush in which earth and heaven appear to join, sink and be swallowed! Bertram felt his heart grow sick. Moving on, he passed the bronze image of Luxury lying half asleep on its bed of crumpled roses. Hideous mockery! What has luxury to do with death? She who was luxury itself has vanished from these halls. Shall the mute bronze go on smiling over its wine cup while she who was its prototype is carried by without a smile on the lips once so vermeil with pride and tropical languors!
 
 ===Chinese===
-老仆人一躬身，伯特兰便蹑着脚步，赶忙往楼上走去。上了第一段楼梯的平台，他停住了脚步。一所死过人的宅子——尤其是猝然丧命之所——究竟有什么魔力，竟能给每一样眼熟的物事都蒙上一层鬼魅般的虚幻！此刻，在那扇对他无情紧闭的房门背后，毫无疑义地躺着那个裹了尸衣的人；而不过短短几个钟头之前，正是她以那雍容的美貌，叫男人的眼睛为之目眩，叫女人的心为之嫉妒！彼时她所立之处，绝非如今这般沉寂。梦境般的幻象重又浮现，他仿佛又看见了她盛装时的全副光华。整座大厅里，再没有哪一尊额头能在那闪烁的钻石之下放出更亮的光来；在那济济一堂的人海里，再没有哪一张嘴唇，能比此刻躺在这里、化身为白日之下大理石像的她，卷起过更自满自得的骄矜，或是化作过更迷人的微笑。这情景，恰似一片繁花盛放的草野，在某一个欢笑的塞壬（siren）那踏着舞步的脚下訇然裂开。方才你目光所及的，还是那摇曳生姿、妖冶动人的身段，那半阖着、勾人魂魄的眼，那一双白皙伸出的胳膊——在那缎子般的肌肤上，仿佛栖着千千万万个小爱神；转眼之间，你便惊恐万状地瞪着一口正在合拢的骇人深渊的巨颚，眼里闪过一抹什么发亮的东西，耳际涌起一种可怖的、无声的坠落之感——天与地仿佛一齐在这坠落里合拢、下沉、被吞没！伯特兰只觉心里一阵发怵。他往前走，经过那尊青铜的「奢靡」之像——它半睡半醒地卧在它那铺满皱皱巴巴玫瑰花的榻上。可憎的嘲讽！奢靡与死亡何干？奢靡的化身本人，不是已从这些厅堂里消失无踪了吗。那本尊既已被人抬了出去——那一双嘴唇，曾因骄矜与热带般的慵懒而红艳无比，如今却再挂不上一丝笑意——难道这尊哑口无言的青铜，还能对着它的酒杯继续微笑下去吗！
+老仆人一躬身，伯特兰便蹑着脚步，赶忙往楼上走去。上了第一段楼梯的平台，他停住了脚步。一所死过人的宅子——尤其是猝然丧命之所——究竟有什么魔力，竟能给每一样眼熟的物事都蒙上一层鬼魅般的虚幻！此刻，在那扇对他无情紧闭的房门背后，毫无疑义地躺着那个裹了尸衣的人；而不过短短几个钟头之前，正是她以那雍容的美貌，叫男人的眼睛为之目眩，叫女人的心为之嫉妒！彼时她所立之处，绝非如今这般沉寂。梦境般的幻象重又浮现，他仿佛又看见了她盛装时的全副光华。整座大厅里，再没有哪一尊额头能在那闪烁的钻石之下放出更亮的光来；在那济济一堂的人海里，再没有哪一张嘴唇，能比此刻躺在这里、化身为白日之下大理石像的她，卷起过更自满自得的骄矜，或是化作过更迷人的微笑。这情景，恰似一片繁花盛放的草野，在某一个欢笑的塞壬（siren）那踏着舞步的脚下訇然裂开。方才你目光所及的，还是那摇曳生姿、妖冶动人的身段，那半阖着、勾人魂魄的眼，那一双白皙伸出的胳膊——在那缎子般的肌肤上，仿佛栖着千千万万个小爱神；转眼之间，你便惊恐万状地瞪着一口正在合拢的骇人深渊的巨颚，眼里闪过一抹什么发亮的东西，耳际涌起一种可怖的、无声的坠落之感——天与地仿佛一齐在这坠落里合拢、下沉、被吞没！伯特兰只觉心里一阵发怵。他往前走，经过那尊青铜的『奢华』铜像——它半睡半醒地卧在它那铺满皱皱巴巴玫瑰花的榻上。可憎的嘲讽！奢华与死亡何干？奢华的化身本人，不是已从这些厅堂里消失无踪了吗。那本尊既已被人抬了出去——那一双嘴唇，曾因骄矜与热带般的慵懒而红艳无比，如今却再挂不上一丝笑意——难道这尊哑口无言的青铜，还能对着它的酒杯继续微笑下去吗！
 
 ===Original===
 Arrived at the top of the house, Bertram knocked at the door with the strange lock, and uttering his own name, asked if there was anything he could do here or elsewhere to show his sympathy and desire to be of use in this great and sudden bereavement. There was no immediate reply and he began to fear he would be obliged to retire without seeing his uncle, when the door was slowly opened and Mr. Sylvester came out. Instantly Bertram understood the anxiety of the servant. Not only did Mr. Sylvester’s countenance exhibit the usual traces of grief and horror incident to a sudden and awful calamity, but there were visible upon it the tokens of another and still more unfathomable emotion, a wild and paralyzed look that altered the very contour of his features, and made his face almost like that of a stranger.
@@ -4677,9 +4673,7 @@ Samuel had received his orders to admit Mr. Bertram Sylvester to his uncle's roo
 
 ===Chinese===
 > 「永别了，永别了，卡修斯。
->
 > 倘若我们还能再相见，那我们自会含笑；
->
 > 倘若不能，那么，这一场分别便算得当。」
 
 塞缪尔（Samuel）已得了吩咐：无论白昼还是深夜，只要伯特兰·西尔维斯特（Bertram Sylvester）先生前来，便立即领他进叔父的房间。然而直到傍晚过去，乃至夜色也尽了，那张熟悉的面孔才终于出现在门口。他径直走到西尔维斯特先生所住的房间前，焦灼地叩门。门随即开了。
@@ -4756,7 +4750,7 @@ Mr. Sylvester walked slowly to the window. It was raining drearily without, but 
 
 「斯泰弗森特先生！」
 
-「是的，先生。」伯特兰答道，在叔父那惊讶的目光下垂下了眼。「当时我从宽街（Broad Street）上一所房子里出来，他正路过，瞧见了我——至少我以为他瞧见了我。他这个人是谁也不会认错的，先生；况且据说他有个习惯，夜深各处货栈都关门之后，便爱在城里南头一带的街上闲步。我想他是喜欢那份清静，也好从我们这座大城沉睡时的模样里，寻些可资思量之物。」伯特兰的话音里透着阴郁；他叔父好奇地打量着他。
+「是的，先生。」伯特兰答道，在叔父那惊讶的目光下垂下了眼。「当时我从宽街（Broad Street）上一所房子里出来，他正路过，瞧见了我——至少我以为他瞧见了我。他这个人是谁也不会认错的，先生；况且据说他有个习惯，夜深各处货栈都关门之后，便爱在下城一带的街上闲步。我想他是喜欢那份清静，也好从我们这座大城沉睡时的模样里，寻些可资思量之物。」伯特兰的话音里透着阴郁；他叔父好奇地打量着他。
 
 ===Original===
 "What house was it from which you were coming when he passed you?"
@@ -4878,7 +4872,7 @@ Upon their return to the house, Mr. Sylvester withdrew with a few intimate frien
 And had she? As she paced through the silent halls and elaborately furnished rooms on her way to her solitary dinner, she asked herself if any place would ever seem like home after this. Not that she was infatuated by its elegance. The lofty walls might dwindle, the gorgeous furniture grow dim, the works of beauty disappear, the whole towering structure contract to the dimensions of a simple cottage or what was worse, a seedy downtown house, if only the something would remain, the something that made return to Grotewell seem like the bending back of a towering stalk to the ground from which it had taken its root. "If?" she cried—and stopped there, her heart swelling she knew not why. Then again, "I thought I had found a father!" Then after a longer pause, a wild uncontrollable; "Bless! bless! bless!" which seemed to reecho in the room long after her lingering step had left it.
 
 ===Chinese===
-那她可有家么？当她穿过那些寂无人声的厅堂、那些陈设精美的房间，往自己那顿凄清的晚饭走去时，她暗自诘问，经此一遭之后，世上可还有哪一处会让她觉得是家。倒不是她迷恋这里的华美。高耸的墙壁尽可低矮下去，华贵的家具尽可黯然失色，赏心悦目之物尽可一一不见，整座巍峨的宅邸大可缩成一座简朴的村舍那般大小，或者更糟些，缩成城南一所寒酸的旧宅——只要那一样东西还在便好；那一样使她回到格罗特韦尔（Grotewell）的归程，宛如把一根高耸的茎秆重新弯回它所自生的泥土中去的东西。「只要？」她喊了一声——便停在那里，心头一阵鼓胀，自己也说不出缘由。接着又是一句：「我本以为，我寻得了一位父亲！」再停了更长一会儿，便是一句遏制不住的、近乎狂乱的话：「祝福吧！祝福吧！祝福吧！」那声音仿佛在她那流连不去的脚步离开房间许久之后，仍在屋里回响不止。
+那她可有家么？当她穿过那些寂无人声的厅堂、那些陈设精美的房间，往自己那顿凄清的晚饭走去时，她暗自诘问，经此一遭之后，世上可还有哪一处会让她觉得是家。倒不是她迷恋这里的华美。高耸的墙壁尽可低矮下去，华贵的家具尽可黯然失色，赏心悦目之物尽可一一不见，整座巍峨的宅邸大可缩成一座简朴的村舍那般大小，或者更糟些，缩成下城一所寒酸的旧宅——只要那一样东西还在便好；那一样使她回到格罗特韦尔（Grotewell）的归程，宛如把一根高耸的茎秆重新弯回它所自生的泥土中去的东西。「只要？」她喊了一声——便停在那里，心头一阵鼓胀，自己也说不出缘由。接着又是一句：「我本以为，我寻得了一位父亲！」再停了更长一会儿，便是一句遏制不住的、近乎狂乱的话：「祝福吧！祝福吧！祝福吧！」那声音仿佛在她那流连不去的脚步离开房间许久之后，仍在屋里回响不止。
 
 ===Original===
 "Will he let me go without a word?"
@@ -4896,9 +4890,9 @@ Paula recoiled in horror. "Sarah!" said she, and could say no more. The vision o
 
 那是清晨，宝拉动身的时辰已到。她站在自己卧房的门槛上，两手紧握，目光在那空荡荡的厅堂里上下游移。「他竟要一字不语地让我走么？」
 
-「哎呀宝拉小姐，您猜怎么着？」萨拉（Sarah）嚷道，从昏暗一角那鬼影憧憧的深处慢慢向她挪过来。「简说西尔维斯特先生昨儿夜里也整夜没睡。她听见他半夜时分下了楼，像一个飘荡的游魂似的走遍了所有的房间，竟还进了*她的*屋子！」她怕兮兮地低声道；「他在里头做了什么谁也不知道，可他一出来就把门锁上了；今儿早上厨子听见他吩咐塞缪尔，叫人把西尔维斯特夫人房里那几口已经收拾好的箱子搬走。哎呀小姐，您想他莫不是要把那些个好看物件全都赏了您？」
+「哎呀宝拉小姐，您猜怎么着？」莎拉（Sarah）嚷道，从昏暗一角那鬼影憧憧的深处慢慢向她挪过来。「简说西尔维斯特先生昨儿夜里也整夜没睡。她听见他半夜时分下了楼，像一个飘荡的游魂似的走遍了所有的房间，竟还进了*她的*屋子！」她怕兮兮地低声道；「他在里头做了什么谁也不知道，可他一出来就把门锁上了；今儿早上厨子听见他吩咐塞缪尔，叫人把西尔维斯特夫人房里那几口已经收拾好的箱子搬走。哎呀小姐，您想他莫不是要把那些个好看物件全都赏了您？」
 
-宝拉骇然倒退一步。「萨拉！」她说，再也说不出别的话。那一袭高挑的身影，在午夜穿过空寂无人的宅子，俯身在他亡妻那已无魂灵的华服之上，或许正将它们一一收进箱匣——这一幅情景，带着太过强烈的暗示，涌上她心头。
+宝拉骇然倒退一步。「莎拉！」她说，再也说不出别的话。那一袭高挑的身影，在午夜穿过空寂无人的宅子，俯身在他亡妻那已无魂灵的华服之上，或许正将它们一一收进箱匣——这一幅情景，带着太过强烈的暗示，涌上她心头。
 
 「当真，我还当您会高兴呢。」那女佣低声咕哝着，又消失到那昏暗的深处去了。
 
@@ -4942,11 +4936,11 @@ With a strong effort she controlled herself, looked up and faintly smiled. "I am
 A spasm crossed his features, the hand he had lifted to lay upon her head fell at his side, he surveyed her with eyes whose despairing fondness told her that her love had been more than met by this desolate childless man. But he did not reply as seemed natural, "Be to me then as a child. I can offer you no mother to guide or watch over you, but one parent is better than none. Henceforth you shall be known as my daughter." Instead of that he shook his head mournfully, yearningly but irrevocably, and said, "To be your father would have been a dear position to occupy. I have sometimes hoped that I might be so blessed as to call it mine, but that is all past now. Your father I can never be. But I can bless you," he murmured brokenly, "not as I did that day in your aunt's little cottage, but silently and from afar as God always meant you should be blessed by me. Goodbye, Paula."
 
 ===Chinese===
-西尔维斯特先生望着她，宽阔的胸膛痉挛似地起伏着。「宝拉，」他说，那嗓音里有一种她连他也从未听见过的深沉，「这些泪，是为我流的么？」
+西尔维斯特先生望着她，宽阔的胸膛痉挛似地起伏着。「宝拉，」他说，那嗓音里有一种连她也从未听见过的深沉，「这些泪，是为我流的么？」
 
 她极力按捺住自己，抬起头，勉强一笑。「我是个孤儿，」她轻声道，「您对我厚道而温存，言语所不能尽；我便不由得把您当作父亲一般来爱了。」
 
-一阵痉挛掠过他的面容，那只抬起、本要落在她头顶的手，颓然垂到了身侧；他以一双满怀绝望柔情的眼睛打量着她，那眼神告诉她：她的这一份爱，已远胜过这位孤孑无嗣的男人所能相报。但他并没有照着情理那般答道：「那么，就做我的孩子吧。我无法给你一位母亲来指引你、照看你，可一个父亲总好过没有。从今往后，你便算作我的女儿。」相反，他悲哀地、渴慕地、却又不容更移地摇了摇头，说道：「做你的父亲，本是我乐于居之的一个位置。我有时还曾盼着，自己竟能蒙此福分，称它作我自己的；可如今这一切都已过去了。你的父亲，我是再也不能做了。但我能祝福你，」他断断续续地低声说，「不能像那一日在你姑母的小村舍里那般，而是默默地、远远地——一如上帝向来安排我祝福你的那般。再会了，宝拉。」
+一阵痉挛掠过他的面容，那只抬起、本要落在她头顶的手，颓然垂到了身侧；他以一双满怀绝望柔情的眼睛打量着她，那眼神告诉她：她的这一份爱，已远胜过这位孤孑无嗣的男人所能相报。但他并没有照着情理那般答道：「那么，就做我的孩子吧。我无法给你一位母亲来指引你、照看你，可一个父亲总好过没有。从今往后，你便算作我的女儿。」相反，他悲哀地、渴慕地、却又不容更移地摇了摇头，说道：「做你的父亲，本是我乐于居之的一个位置。我有时还曾盼着，自己竟能蒙此福分，称它作我自己的；可如今这一切都已过去了。你的父亲，我是再也不能做了。但我能祝福你，」他断断续续地低声说，「不能像那一日在你姨母的小村舍里那般，而是默默地、远远地——一如上帝向来安排我祝福你的那般。再会了，宝拉。」
 
 ===Original===
 Then all the deeps in her great nature broke up. She did not weep, but she looked at him with her large dark eyes and the cry in them smote his heart. With a struggle that blanched his face, he kept his arms at his side, but his lips worked in agony, and he slowly murmured, "If after a time your heart loves me like this, and you are willing to bear shadow as well as sunshine with me, come back with your aunt and sit at my hearthstone, not as my child but as a dear and honored guest. I will try and be worthy—" He paused, "Will you come, Paula?"
@@ -4958,7 +4952,7 @@ Then all the deeps in her great nature broke up. She did not weep, but she looke
 And with nothing but a look, without having touched her or so much as brushed her garments with his, he retired again into his room.
 
 ===Chinese===
-于是她天性里那些深藏的一切，全都翻涌上来。她并未哭泣，只拿那一双又大又黑的眼睛望着他，那眼里无声的呼喊直击他的心。他以一番令自己脸色发白的挣扎，硬将双臂按在身侧，可他的嘴唇痛楚地翕动着，缓缓低语道：「假以时日，倘若你的心仍这般爱我，你又愿意随我共担阴翳与晴光，那么，便同你的姑母一道回来，坐到我的炉边来——不是做我的孩子，而是做一位我所钟爱、所敬重的客人。我会尽力使自己配得上——」他顿了一顿，「你可愿意来，宝拉？」
+于是她天性里那些深藏的一切，全都翻涌上来。她并未哭泣，只拿那一双又大又黑的眼睛望着他，那眼里无声的呼喊直击他的心。他以一番令自己脸色发白的挣扎，硬将双臂按在身侧，可他的嘴唇痛楚地翕动着，缓缓低语道：「假以时日，倘若你的心仍这般爱我，你又愿意随我共担阴翳与晴光，那么，便同你的姨母一道回来，坐到我的炉边来——不是做我的孩子，而是做一位我所钟爱、所敬重的客人。我会尽力使自己配得上——」他顿了一顿，「你可愿意来，宝拉？」
 
 「愿意，愿意。」
 
@@ -4988,7 +4982,7 @@ Which suggestion struck Mrs. Hopgood like a revelation, and for a day and night 
 ===Chinese===
 霍普古德太太就是这样跟她特别要好的密友、常来串门的沃特街（Water Street）的柯克肖太太（Mrs. Kirkshaw）说话的，说时抿着一张嘴——若给过它机会，那张嘴倒也显出几分和善。可柯克肖太太，虽说在街坊邻里间算个出了名的长舌妇，关起门来在自己家里却是个明事理的，并不信奉那种以牙还牙的路数。
 「哎呀！」她开口道，一面抹平围裙——这动作透出她干的是洗衣妇的营生，「让一条狗看出你想要它的骨头，你就永远甭想拿到手。丈夫就跟你方才编排的那口灶一个样。火弱的时候哗啦倒煤，反倒把火整个浇灭了；耐着点性子，一块一块往里添，哄着些，不知不觉你就有一炉旺火了。」
-这番话对霍普古德太太不啻天启，于是她照着这哄的法子试了一天一夜；结果是——霍普古德先生被逼得出了屋子坐到楼梯上，提心吊胆，生怕他那点好脾气压过了他的分寸。他年幼的小女儿康斯坦蒂娅·玛丽亚（Constantia Maria）——这名字取自两位外祖母，叫也这么叫，两位祖母论要面子同样不让人，论手头同样拮据——是他这漫长守夜里唯一的慰藉。她那稚气无邪的咿呀絮语几乎不打扰他的沉思，反倒抚平了他绷紧的神经；身边只有这一个全无所疑的孩子，他尽可以把那一双大眼睛随心所欲地乱转，不必怕她从中看出什么——除了她自己那颗小小的心里满满盛着的爱。
+这番话对霍普古德太太不啻天启，于是她照着这哄的法子试了一天一夜；结果是——霍普古德先生被逼得出了屋子坐到楼梯上，提心吊胆，生怕他那点好脾气压过了他的分寸。他年幼的小女儿康斯坦蒂娅·玛丽亚（Constantia Maria）——这名字取自两位祖母，叫也这么叫，两位祖母论要面子同样不让人，论手头同样拮据——是他这漫长守夜里唯一的慰藉。她那稚气无邪的咿呀絮语几乎不打扰他的沉思，反倒抚平了他绷紧的神经；身边只有这一个全无所疑的孩子，他尽可以把那一双大眼睛随心所欲地乱转，不必怕她从中看出什么——除了她自己那颗小小的心里满满盛着的爱。
 
 ===Original===
 On the morning after the funeral, however, Constantia Maria was restored to his wife's arms on the plea that she did not seem quite well, and Hopgood went out and sat alone. In a few minutes, however, he returned, and ambling restlessly up and down the room, stopped before his persistently smiling wife and said somewhat tremulously:
@@ -5048,7 +5042,7 @@ It was a pleasure to observe how the little thing brightened in her mother's arm
 And Mr. Sylvester? If anyone had seen the abandon with which he yielded to her caresses and returned them, he would have understood why this child should have loved him with such extraordinary affection. He kissed her forehead, he kissed her cheek, and seemed never weary of smoothing down her bright and silky curls. She reminded him of Geraldine. She had the same blue eyes and caressing ways. From the day he had come upon his old friend Hopgood in a condition of necessity almost of want, this blue-eyed baby had held its small sceptre over his lonely heart, and unbeknown to the rest of the world, had solaced many a spare five minutes with her innocent prattle. The Hopgoods understood the cause of his predilection and were silent. It was the one thing Mrs. Hopgood never alluded to in her gossips with Mrs. Kirkshaw. But today the attentions of Mr. Sylvester to the little one seemed to make the janitor restless. He walked up and down the narrow room uneasily surveying the pair out of the corner of his great glassy eyes, till even Mr. Sylvester noticed his unusual manner and put the child down, observing with a sigh, "You think she is not well enough for any excitement?"
 
 ===Chinese===
-至于西尔维斯特先生？倘若有人瞧见他是怎样毫无保留地听凭这孩子的爱抚、又怎样加以回报，便会明白这孩子为何会爱他爱得这样非同寻常。他吻她的额头，吻她的脸颊，仿佛永不厌倦地抚她那一头亮泽如丝的卷发。她让他想起杰拉尔丁（Geraldine）。一样的蓝眼睛，一样爱娇的脾性。自打他遇见老朋友霍普古德处于几乎难以为继的困境那一天起，这个蓝眼睛的婴孩就在他那颗孤寂的心上握起了小小的权杖，不为人知地，用她那无邪的咿呀絮语，抚慰了他许多一个半个钟头的闲暇。霍普古德夫妇明白他这份偏爱的缘由，便绝口不提。这是霍普古德太太与柯克肖太太东家长西家短时从不涉及的一桩。可今天，西尔维斯特先生对这个小东西的关切，似乎反而叫这位门房坐立难安。他在狭窄的屋里走来走去，不安地从那双玻璃般的大眼角斜睨着这一老一小，连西尔维斯特先生也觉察出他异样的神态，把孩子放下，叹一口气道：「你觉得她身体还受不住什么兴奋？」
+至于西尔维斯特先生？倘若有人瞧见他是怎样毫无保留地听凭这孩子的爱抚、又怎样加以回报，便会明白这孩子为何会爱他爱得这样非同寻常。他吻她的额头，吻她的脸颊，仿佛永不厌倦地抚她那一头亮泽如丝的卷发。她让他想起杰拉尔丁（Geraldine）。一样的蓝眼睛，一样爱娇的脾性。自打他遇见老朋友霍普古德处于几乎难以为继的困境那一天起，这个蓝眼睛的婴孩就在他那颗孤寂的心上握起了小小的权杖，不为人知地，用她那无邪的咿呀絮语，抚慰了他许多个五分钟的闲暇。霍普古德夫妇明白他这份偏爱的缘由，便绝口不提。这是霍普古德太太与柯克肖太太东家长西家短时从不涉及的一桩。可今天，西尔维斯特先生对这个小东西的关切，似乎反而叫这位门房坐立难安。他在狭窄的屋里走来走去，不安地从那双玻璃般的大眼角斜睨着这一老一小，连西尔维斯特先生也觉察出他异样的神态，把孩子放下，叹一口气道：「你觉得她身体还受不住什么兴奋？」
 
 ===Original===
 "No sir, it is not that," returned the other uneasily, with a hasty look around him. "The fact is, I have something to say to you, sir, about—a discovery—I made the other day." His words came very slowly, and he looked down with great embarrassment.
@@ -5182,7 +5176,7 @@ The proud man bowed, not with the severity however that might have been expected
 "You may be sure that Mr. Stuyvesant will never complain of anyone having tampered with his effects while you are the guardian of the vaults," exclaimed Mr. Sylvester in clear ringing tones. "As for his box being open, it is right that I should explain that it was the result of a mistake. I had occasion to go to a box of my own in a hurry that morning, and misled by the darkness and my own nervousness perhaps, took up his instead of my own. Not till I had opened it—with the toothpick, Hopgood, for I had been to a reception and did not have my keys with me—did I notice my mistake. I had intended to explain the matter to Mr. Stuyvesant, but you know what happened that day, and since then I have thought nothing of it."
 
 ===Chinese===
-「尽可放心，只要你看守着这些保险柜，斯泰弗森特先生绝不会抱怨有人动过他的东西，」西尔维斯特先生以清朗铿锵的声调说。「至于他的箱子开着，我理应解释一下：那是一个误会所致。那天早上我急匆匆要取自己的一只箱子，许是被黑暗和我自己的紧张所误，拿了它的而不是我自己的。直到打开它——是用那支牙签打开的，霍普古德，因为我刚赴过一个招待会，身上没带钥匙——我才发觉自己弄错了。我本打算把这事跟斯泰弗森特先生说明白，可你知道那天出了什么事，自那以后我就再没把它放在心上。」
+「尽可放心，只要你看守着这些保险柜，斯泰弗森特先生绝不会抱怨有人动过他的东西，」西尔维斯特先生以清朗铿锵的声调说。「至于他的箱子开着，我理应解释一下：那是一个误会所致。那天早上我急匆匆要取自己的一只箱子，许是被黑暗和我自己的紧张所误，拿了他的而不是我自己的。直到打开它——是用那支牙签打开的，霍普古德，因为我刚赴过一个招待会，身上没带钥匙——我才发觉自己弄错了。我本打算把这事跟斯泰弗森特先生说明白，可你知道那天出了什么事，自那以后我就再没把它放在心上。」
 
 ===Original===
 The janitor's face cleared to its natural expression. "You are very kind, sir, to explain yourself to me," said he; "it was not necessary." But his lightened face spoke volumes. "I have been on the police force and I know how to hold my tongue when it is my duty, but it is very hard work when the duty is on the other side. Have you any commands for me?"
@@ -5208,7 +5202,7 @@ The question did not answer itself, and indeed it was one to which time alone co
 霍普古德一脸惊愕，带着几分敬畏目送他出去。可等门完全合上，他近乎痴迷地把孩子一把抱进怀里，紧紧地贴上胸口，一面问，一面那双眼睛在这朴素的屋子里四处游移——在他眼里，就凭这份温暖与舒坦，这屋子便是宫殿：「他会趁头一个机会把我辞了，还是看在这可怜的小东西——他那样温柔地疼爱着——的份上，宽恕我这一时疑心的表露呢？」
 这问题并未自答，事实上，也只有时间才能回答。
 
-## Book III The Japha Mystery / 卷三 贾法之谜
+## Book III The Japha Mystery / 卷三 杰法之谜
 
 ## XXIII The Poem / 二十三 诗
 
@@ -5253,13 +5247,13 @@ Not so the various neighbors and friends to whom the lengthened sojourn of one o
 And now could those who loved her, discern that with the lapse of time and the daily breathings of her native air, the sad white look had faded from her face, leaving it a marvel of freshness and positive, if somewhat spiritualized, beauty. The print of deeper thoughts and holier yearnings was there, but no sign of blighted hopes or uncomprehended passions. A passing wind had blown the froth from off the cup, but had not disturbed the sparkle of the wine. She had looked in the face of grief, but had not as yet been clasped in her relentless arms. Only two things could vitally disturb her; a letter from Cicely, or a sudden meeting in the village streets with that elderly lady who haunted the Japha mansion. The former because it recalled a life around which her fancies still played with dangerous persistency, and the latter because it aroused vain and inexplicable conjectures as to that person's strange and lingering look in her direction. Otherwise she was happy; finding in this simple village-life a meaning and a purpose which her short but passionate outlook on a broader field, had taught her, perhaps, both to detect and comprehend. She no longer walked solitary with nature. The woods, the mountains with all their varying panoply of exuberant verdure, had acquired a human significance. At her side went the memories of beloved faces, the thoughts of trusted friends. From the clouds looked forth a living eye, and in the sound of rustling leaf and singing streamlet, spake the voices of human longing and human joy.
 
 ===Chinese===
-到了这时，爱她的人才能看出：随着日复一日、故土空气的吹拂，那张脸上的凄白愁容已渐褪去，留下一种清新得令人赞叹的、实实在在的——纵也略带几分空灵的——美。更深沉的思想、更圣洁的向往所印下的痕迹尚在，却不见有什么破灭的希望、什么无从索解的激情的影子。一阵过路的风把杯口的浮沫吹去了，却没有搅扰那酒的光华。她曾与忧愁照过面，却尚未被她那无情的双臂紧紧搂住。只有两件事还能当真搅动她的心：一封西塞莉的来信，或在村中街上一时撞见那位盘桓在雅法（Japha）旧宅的老夫人。前者是因为它唤回了一段生活，而她的遐思至今仍以一种危险的执拗在那段生活上盘桓不去；后者是因为那人投向她那个方向的那种古怪而缠绵的目光，每每惹起她种种徒然的、难以索解的揣度。除此之外，她是快活的；她在这质朴的村居岁月里，寻得了一种意味、一种旨趣，而这，或许是她在一片更广阔的天地间那短促却热烈的远望，已教她既能识得、也能领会的了。她不再孤零零地独自与自然同行。那林木、那山峦——连同它们那变幻无穷、葱茏丰茂的全副盛装——已带上了一种人事的意味。走在她身畔的，是挚爱容颜的回忆，是良朋益友的思念。云间有一只活的眼向下张望；在飒飒叶声与潺潺溪响之间，诉说的，正是人间的渴慕与人间的欢悦。
+到了这时，爱她的人才能看出：随着日复一日、故土空气的吹拂，那张脸上的凄白愁容已渐褪去，留下一种清新得令人赞叹的、实实在在的——纵也略带几分空灵的——美。更深沉的思想、更圣洁的向往所印下的痕迹尚在，却不见有什么破灭的希望、什么无从索解的激情的影子。一阵过路的风把杯口的浮沫吹去了，却没有搅扰那酒的光华。她曾与忧愁照过面，却尚未被她那无情的双臂紧紧搂住。只有两件事还能当真搅动她的心：一封西塞莉的来信，或在村中街上一时撞见那位盘桓在杰法（Japha）旧宅的老夫人。前者是因为它唤回了一段生活，而她的遐思至今仍以一种危险的执拗在那段生活上盘桓不去；后者是因为那人投向她那个方向的那种古怪而缠绵的目光，每每惹起她种种徒然的、难以索解的揣度。除此之外，她是快活的；她在这质朴的村居岁月里，寻得了一种意味、一种旨趣，而这，或许是她在一片更广阔的天地间那短促却热烈的远望，已教她既能识得、也能领会的了。她不再孤零零地独自与自然同行。那林木、那山峦——连同它们那变幻无穷、葱茏丰茂的全副盛装——已带上了一种人事的意味。走在她身畔的，是挚爱容颜的回忆，是良朋益友的思念。云间有一只活的眼向下张望；在飒飒叶声与潺潺溪响之间，诉说的，正是人间的渴慕与人间的欢悦。
 
 ===Original===
 Her aunts had explained their position to Paula and she had responded by expressing her determination to be a teacher. But they would not hear of that at present, and while she waited their pleasure in the matter, she did what she could to assist them in their simple home-life and daily duties, lending her beauty to tasks that would have made the eyes of some of her quondam admirers open with surprise, if only they could have followed the action of her hands, after having once caught a glimpse of the face that brightened above them. And so the summer months went by and September came.
 
 ===Chinese===
-两位姨母已向宝拉说明了自己的境况，宝拉的回应是表明了自己要做一名教师的决心。可她们当下不肯依。在她等候她们就此拿主意的那段日子里，她尽其所能地，帮着她们操持那简单的家计和日常的活计，把那份容貌也借给那些活计去——那些活计，倘若她从前的几位爱慕者，只消瞥见那双在这些活计上头亮起来的脸，便能跟踪这双手的一举一动，定要叫他们看得瞠目结舌。夏季的几个月就这样过去，九月来了。
+两位姨母已向宝拉说明了自己的境况，宝拉的回应是表明了自己要做一名教师的决心。可她们当下不肯依。在她等候她们就此拿主意的那段日子里，她尽其所能地，帮着她们操持那简单的家计和日常的活计，把那份容貌也借给那些活计去——那些活计，倘若她从前的几位爱慕者，只消瞥见那张在这些活计上头亮起来的脸，便能跟踪这双手的一举一动，定要叫他们看得瞠目结舌。夏季的几个月就这样过去，九月来了。
 
 ===Original===
 There was to be an entertainment in the village and Paula was to assist. The idea had come from her aunt and was not to be rejected. In one of the strange incomprehensible moods which sometimes came upon her at this time, she had written a poem, and nothing would do but that she must read it before the assembled company of neighbors and friends, that were to be gathered at the Squire's house on this gala evening. She did not wish to do it. The sacred sense of possession passes when we uncover our treasure to another's eyes, giving way to a lower feeling not to be courted by one of Paula's sensitive nature. Besides she would rather have poured this first outburst of secret enthusiasm into other ears than these; but she had given her word and the ordeal must be submitted to. There are many who remember how she looked on that night. She had arrayed herself for the occasion, in the prettiest of her dresses, and mindful of Ona's injunction, did not mar the effect of its soft and uniform gray with any hint of extraneous color. The result was that they saw only her beauty; and what beauty! A very old man, an early settler in the village, who had tottered out to enjoy a last glimpse of life before turning his aged face to the wall, said it made the thought of heaven a little more real. "I can go home and think how the angels look," said he in his simple, half-childish way. And no one contradicted him, for there was a still light on her face that was less of earth than heaven, though why it should rest there tonight she least of all could have told, for her poem had to do with earth and its deepest passions and its wildest unrest. It was a clarion blast, not a dreaming rhapsody, that lay coiled up in the paper she held in her hand.
@@ -5446,7 +5440,7 @@ My readers must pardon me if I give them Paula's poem, for without it they would
 > 那古堡粗砺的城堞，仍死死抵住来犯之敌，
 > 如同一道完好的堤堰，抵住那滔天巨浪的奔涌。
 > 然而次日清晨，日头辉光万丈地升起之时，
-> 雄强的休却在城头的岗位上，一伤心重之创而倒了下去；
+> 雄强的休却在城头的岗位上，心口受了重创而倒了下去；
 > 到了正午，那眼波灵动、心性快活的勇者拉乌尔（Raoul），
 > 把他的俊美与他的诙谐，一并给了敌人妒恨的飞镝。
 > 英勇的莫里斯（Maurice）随后也踉跄着倒下，鬓发之下是致命一伤，
@@ -5542,7 +5536,7 @@ The trembling eagerness of her tone it would be impossible to describe. Paula wa
 ===Chinese===
 这话里——又是以那种压抑着激切的声调说出来的——颇有某种东西，叫宝拉既惊且动。她往前探了探身，想看清这个如此强有力地向她搭话的女人的脸，可光线实在太暗。她所能辨认的，不过是一道额角的轮廓，上头罩着一顶紧紧的头巾之类的物事。
 「你说得恳切，」宝拉说，「我正喜欢这个。对一桩事业的忠贞，或对一桩所托的忠贞，原该唤起一切正直慷慨之心的同情与钦慕。倘若有一日，我竟被唤去要为这两者之中的任一个出力，我希望我的那一腔热忱，不至于全耗费在字句上头。」
-「你叫我欢喜，」那女人喃喃道，「你叫我欢喜；你可肯到我这儿来，让我讲一个故事给你听，与我今夜你给我们的这首诗相配？」
+「你叫我欢喜，」那女人喃喃道，「你叫我欢喜；你可肯到我这儿来，让我讲一个故事给你听，与你今夜给我们的这首诗相配？」
 她那语调里那种颤动的急切，简直无从描摹。宝拉为之震动。「倘若你肯告诉我你是谁，」宝拉说，「我必当设法前来。凡你愿意对我讲的，我都乐于一听。」
 「我原以为人人都晓得我是谁。」那女人答道；她把宝拉拉回前厅，把脸朝她转了过来。「随便哪一位都能告诉你，玛乔丽·哈姆林（Margery Hamlin）住在哪儿。」她说，「可别叫我失望，也别叫我等得太久。」说罢，她颔一颔首，露出一抹深沉而古怪的笑——那一笑，竟叫她那张苍老的脸近乎年轻了起来——便步入人群，从宝拉的视野中消失了。
 
@@ -5550,9 +5544,9 @@ The trembling eagerness of her tone it would be impossible to describe. Paula wa
 It was the woman whose nightly visits to the deserted home of the Japhas had once been the talk and was still the unsolved mystery of the town.
 
 ===Chinese===
-这正是那个女人——她夜夜探访雅法家那座空宅的举动，曾经是满城物议的话题，至今仍是这镇上一桩悬而未决的疑团。
+这正是那个女人——她夜夜探访杰法家那座空宅的举动，曾经是满城物议的话题，至今仍是这镇上一桩悬而未决的疑团。
 
-## XXIV The Japha Mansion / 二十四 雅法宅邸
+## XXIV The Japha Mansion / 二十四 杰法宅邸
 
 ===Original===
 > "Ah what a warning for a thoughtless man,
@@ -5572,25 +5566,25 @@ It was the woman whose nightly visits to the deserted home of the Japhas had onc
 Unexplained actions if long continued, lose after awhile their interest if not their mystery. The aged lady who now for many years had been seen at every nightfall to leave her home, traverse the village streets, enter the Japha mansion, remain there an hour and then reissue with tremulous steps and bowed head, had become so common a sight to the village eye, that even the children forgot to ask what her errand was, or why she held her head so hopefully when she entered, or looked so despondent when she came forth.
 
 ===Chinese===
-难以解释的举动若长久持续下去，久而久之便会失掉人们的兴致——纵然失不掉那份神秘。那位上了年纪的夫人，多年来人们每见她在薄暮时分离开家门，穿过村中街巷，走进那座雅法宅邸（Japha mansion），在那里盘桓一个钟头，再以颤抖的脚步、低垂的头颅重新走出来——这一幕在村人眼中早已成了司空见惯的光景，连孩子们都忘了去问她究竟所为何事，忘了问她何以进门时把头昂得那样满怀期冀，而出 来时却又那般垂头丧气。
+难以解释的举动若长久持续下去，久而久之便会失掉人们的兴致——纵然失不掉那份神秘。那位上了年纪的夫人，多年来人们每见她在薄暮时分离开家门，穿过村中街巷，走进那座杰法宅邸（Japha mansion），在那里盘桓一个钟头，再以颤抖的脚步、低垂的头颅重新走出来——这一幕在村人眼中早已成了司空见惯的光景，连孩子们都忘了去问她究竟所为何事，忘了问她何以进门时把头昂得那样满怀期冀，而出来时却又那般垂头丧气。
 
 ===Original===
 But to Paula, for reasons already mentioned, this secret and persistent vigil in a forsaken and mysterious dwelling, was fraught with a significance which had never lost its power either to excite her curiosity or to arouse her imagination. Many a time had she gone home from some late encounter with the aged lady, to brood by the hour upon the expression of that restless eye which in its wanderings never failed to turn upon her own youthful face and linger there in the manner I have already noted. She thought of it by night, she thought of it by day. She felt herself drawn to that woman's suffering heart as by invisible cords. To understand the feelings of this desolate being, she had even studied the face of that old house, until she knew it under its every aspect. Often in shutting her eyes at night, she would perceive as in a mirror a vision of its long gray front, barred door and sealed windows shining in the moon, save where the deep impenetrable shadows of its two guardian poplars lay black and dismal upon its ghostly surface. Again she would behold it as it reared itself dark and dripping in a blinding storm, its walls plastered with leaves from the immovable poplars, and its neglected garden lying sodden and forlorn under the flail of the ceaseless storm. Then its early morning face would strike her fancy. The slow looming of its chimney-tops against a brightening sky; the gradual coming out of its forsaken windows and solemn looking doors from the mystery of darkness into the no less mystery of day; the hint of roselight on its barren boards; the gleam of sunshine on its untrodden threshold; a sunshine as pure and sweet as if a bride stood there in her beauty, waiting for admission into the deserted halls beyond. All and everything that could tend to invest the house and its constant visitor with an atmosphere of awe and interest, had occurred to this young girl in her daily reveries and nightly dreams. It was therefore with a thrill deep as her expectation and vivid as her sympathy, that she recognized in her eager interlocutor and proposed confident, the woman about whose life and actions rested for her such a veil of impenetrable mystery. The thought moved her, excited her, and made the rest of the evening pass like a dream. She was anxious for the next day to come, that she might seek this Mrs. Hamlin in her home, and hear from her lips the tale of devotion that should mate her own simple but enthusiastic poem.
 
 ===Chinese===
-可对宝拉而言——出于前文已经提及的种种缘由——这场在一所被人遗弃、神秘莫测的宅子里暗暗地、执拗地守下去的夜夜守望，却始终承载着一种意义，那意义从未失去撩拨她好奇、触动她想象的力量。有许多回，她与那位老夫人不期而遇之后回到家中，便要整时整时地冥想那双不安的眼睛里的神情——那双眼睛在四处游移之时，总不会忘记转向她年轻的脸庞，并在那上面停留，正是我用前文已记述过的那一种停留方式。她夜里想着它，白天也想着它。她觉得自己像是被一条条看不见的绳索牵引着，走向那女人那颗受苦的心。为了能理解这个孤寂之人的情怀，她甚至研习过那座老宅的脸色，直到它每一种神情她都了如指掌。夜里常常一闭上眼，她便如对明镜般看见它那一长条灰色的正面、钉死的门和封死的窗在月光里闪闪发亮——唯有那两棵守护它的白杨树投下的深不可测的阴影，阴沉漆黑地压在它那鬼气森森的墙面上。她又看见它在一场叫人睁不开眼的暴风雨中黑压压、湿淋淋地矗立着，墙皮上贴满了从那两棵一动不动的白杨树上打落的树叶，那无人照管的园子在无休无止的风雨鞭笞之下，瘫软着、凄凉地伏在那里。再后来，它在清晨的那一副神情又会攫住她的想象：烟囱顶端在渐渐明亮的天空背景下缓缓显现；那些被弃的窗户、神情肃穆的门，从黑暗的神秘里一点点露出来，走进白日里那份同样深不可测的神秘；它光秃秃的木板上那一抹玫瑰色的晨曦的暗示；无人踏足的门槛上那一缕阳光的闪烁——那阳光纯净而甘美，仿佛有位新娘正以她的美貌立在那里，等着被迎进身后那些早已无人居住的厅堂。凡是一切能给这座宅子和它那位常客披上一层敬畏与兴味之氛围的事，都曾在这少女白日的遐想与夜里的梦境中一一浮现。正因如此，当她认出眼前那位热切的对话者、那位主动要来做她知己的人，便是那个其生平行事在她心头始终蒙着一层不可透视的神秘面纱的女人时，她心中那一阵震颤，便与她的期望一般深沉，与她的同情一般鲜明。这个念头打动她、激荡她，使那一晚余下的时光如一场梦般溜过。她巴不得次日立即到来，好去这位哈姆林夫人（Mrs. Hamlin）家中寻她，亲口听她讲出那份能与我这首质朴而热烈的诗作相匹敌的、奉献的故事。
+可对宝拉而言——出于前文已经提及的种种缘由——这场在一所被人遗弃、神秘莫测的宅子里暗暗地、执拗地守下去的夜夜守望，却始终承载着一种意义，那意义从未失去撩拨她好奇、触动她想象的力量。有许多回，她与那位老夫人不期而遇之后回到家中，便要整时整时地冥想那双不安的眼睛里的神情——那双眼睛在四处游移之时，总不会忘记转向她年轻的脸庞，并在那上面停留，正是我用前文已记述过的那一种停留方式。她夜里想着它，白天也想着它。她觉得自己像是被一条条看不见的绳索牵引着，走向那女人那颗受苦的心。为了能理解这个孤寂之人的情怀，她甚至研习过那座老宅的脸色，直到它每一种神情她都了如指掌。夜里常常一闭上眼，她便如对明镜般看见它那一长条灰色的正面、钉死的门和封死的窗在月光里闪闪发亮——唯有那两棵守护它的白杨树投下的深不可测的阴影，阴沉漆黑地压在它那鬼气森森的墙面上。她又看见它在一场叫人睁不开眼的暴风雨中黑压压、湿淋淋地矗立着，墙皮上贴满了从那两棵一动不动的白杨树上打落的树叶，那无人照管的园子在无休无止的风雨鞭笞之下，瘫软着、凄凉地伏在那里。再后来，它在清晨的那一副神情又会攫住她的想象：烟囱顶端在渐渐明亮的天空背景下缓缓显现；那些被弃的窗户、神情肃穆的门，从黑暗的神秘里一点点露出来，走进白日里那份同样深不可测的神秘；它光秃秃的木板上那一抹玫瑰色的晨曦的暗示；无人踏足的门槛上那一缕阳光的闪烁——那阳光纯净而甘美，仿佛有位新娘正以她的美貌立在那里，等着被迎进身后那些早已无人居住的厅堂。凡是一切能给这座宅子和它那位常客披上一层敬畏与兴味之氛围的事，都曾在这少女白日的遐想与夜里的梦境中一一浮现。正因如此，当她认出眼前那位热切的对话者、那位主动要来做她知己的人，便是那个其生平行事在她心头始终蒙着一层不可透视的神秘面纱的女人时，她心中那一阵震颤，便与她的期望一般深沉，与她的同情一般鲜明。这个念头打动她、激荡她，使那一晚余下的时光如一场梦般溜过。她巴不得次日立即到来，好去这位哈姆林夫人（Mrs. Hamlin）家中寻她，亲口听她讲出那份能与她自己那首质朴而热烈的诗作相匹敌的、奉献的故事。
 
 ===Original===
 When the next day did come, it rained, rained bitterly, persistent and with a steady drive from the north east, that made her going out impossible. The day following she was indisposed, and upon the succeeding afternoon, she was engaged in duties that precluded all thought of visiting. The next day was Sunday, and Monday had its own demands which she could not slight. It was therefore well nigh a week from the night of the entertainment, before the opportunity offered for which she was so anxious. Her curiosity and expectation had thus time to grow, and it was with a determination to allow nothing to stand in her way, that she set out from home in a flood of mild September sunshine, to visit Mrs. Hamlin. But alas, for resolutions made in a country village prior to the opening of a church fair! She had scarcely gone a dozen steps before she was accosted by one of the managers, a woman who neither observes your haste, nor pays any attention to your possible preoccupation. Do what she could, she found it impossible to escape from this persistent individual until she had satisfied her upon matters which it took a full half hour to discuss, and when at last she succeeded in doing so, it was only to fall into the hands of an aged deacon of the church, whose protecting friendship it were a sin to wound, while his garrulous tongue made it no ordinary trial of patience to stand and listen. In short the best part of the afternoon was gone before she found herself at the door of Mrs. Hamlin's house. But she was not to be deterred by further hesitation from the pursuit of her object. Rapping smartly on the door, she listened. No stir came from within. Again she rapped and again she listened. No response came to assure her that her summons had been heard. Surprised at this, for she had been told Mrs. Hamlin was always at home during the afternoon, she glanced up at the church clock in plain view from the doorstep, and blushed to observe that it was six o'clock, the hour at which this mysterious woman always left her house, to accomplish her vigil at the Japha mansion.
 
 ===Chinese===
-可次日真到来了，天却下起了雨，下得苦苦地、绵绵地，从东北方一阵稳劲地扑打着，叫她全无出门的可能。再下一天她又身体不适，到了再下一日的下午，她又忙于几桩脱不开身的差使，拜会一事全无暇念及。再下一天是礼拜天，而礼拜一又有它自家推不开的计较，她也不能等闲怠慢。如此一来，距离那场游艺会的那个晚上，竟已将近整整一个礼拜，方才等来了她苦盼的那个机会。她的好奇与期冀也因此有了滋长的时候；正是怀着一种不容任何事阻挡自己的决心，她踏出家门，浸在一派九月的暖阳里，去拜访哈姆林夫人。可叹呐，在乡间村里、在教堂游艺会（church fair）开办之前所下的决心！她走出去还不到十来步，便被一位主持人拦住了——那种女人既瞧不出你的匆忙，也不理会你心里可能装着的事。她费尽气力，竟也甩不开这位黏人的角色，非得把她那桩足足要花半个钟头来商议的事料理妥帖才成；好容易脱了身，却又落入了一位教堂老执事的手里——这位长者那一腔庇护之谊伤之有罪，可他那张絮叨的嘴，又教立着听完成了一桩非同小可的耐性试炼。简而言之，等她终于站到哈姆林夫人家的门前，一下午大好的辰光已去了大半。但她不肯再因迟疑而退出自己追寻的目标。她在门上清脆地敲了几下，侧耳倾听。屋里毫无动静。她又敲了一回，又听了一回。没有任何回应叫她确知她这召唤已被人听见。她不免诧异——因她曾听人说，哈姆林夫人下午总在家——便抬头望了望从门前一目了然的那座教堂钟，一看竟已是六点钟，登时臊红了脸：这个钟点，正是这位神秘女子每日离家、到雅法宅邸去完成她那一夕守望的时辰。
+可次日真到来了，天却下起了雨，下得苦苦地、绵绵地，从东北方一阵稳劲地扑打着，叫她全无出门的可能。再下一天她又身体不适，到了再下一日的下午，她又忙于几桩脱不开身的差使，拜会一事全无暇念及。再下一天是礼拜天，而礼拜一又有它自家推不开的计较，她也不能等闲怠慢。如此一来，距离那场游艺会的那个晚上，竟已将近整整一个礼拜，方才等来了她苦盼的那个机会。她的好奇与期冀也因此有了滋长的时候；正是怀着一种不容任何事阻挡自己的决心，她踏出家门，浸在一派九月的暖阳里，去拜访哈姆林夫人。可叹呐，在乡间村里、在教堂游艺会（church fair）开办之前所下的决心！她走出去还不到十来步，便被一位主持人拦住了——那种女人既瞧不出你的匆忙，也不理会你心里可能装着的事。她费尽气力，竟也甩不开这位黏人的角色，非得把她那桩足足要花半个钟头来商议的事料理妥帖才成；好容易脱了身，却又落入了一位教堂老执事的手里——这位长者那一腔庇护之谊伤之有罪，可他那张絮叨的嘴，又教立着听完成了一桩非同小可的耐性试炼。简而言之，等她终于站到哈姆林夫人家的门前，一下午大好的辰光已去了大半。但她不肯再因迟疑而退出自己追寻的目标。她在门上清脆地敲了几下，侧耳倾听。屋里毫无动静。她又敲了一回，又听了一回。没有任何回应叫她确知她这召唤已被人听见。她不免诧异——因她曾听人说，哈姆林夫人下午总在家——便抬头望了望从门前一目了然的那座教堂钟，一看竟已是六点钟，登时臊红了脸：这个钟点，正是这位神秘女子每日离家、到杰法宅邸去完成她那一夕守望的时辰。
 
 ===Original===
 "What have I done?" thought Paula, and felt a strange thrill as she realized that even at that moment, the woman with the eager but restless eyes, was shut within the precincts of that deserted dwelling, engaged in prayer, perhaps wet with tears, who knows? The secret of what she did in that long and quiet twilight hour had never been revealed. Leaving the little brown house behind, Paula found herself insensibly taking the road to the Japha mansion. If she could not enter it and share the watch of the devoted woman who had promised her her confidence, she could at least observe if the windows were open or the blinds raised. To be sure she ought to be at home, but Miss Belinda was indulgent and did not question her comings and goings too closely. An irresistible force drew her down the street, and she did not hesitate to follow the lead of her impulse. No one accosted her now, it was the tea hour in most of these houses and the streets were comparatively deserted. The only house whose chimneys lacked the rising smoke, was the one towards which her footsteps were tending. She could descry it from afar. Its gaunt walls from which the paint had long ago faded, stared uncompromisingly upon her in the autumn sunshine. There was no welcome in its close shutters with their broken slats from which hung tangled strips of old rags—the remnants of some boy's kite. The stiff and solemn poplars rose grim and forbidding at the gate once swung wide to the fashion and gallantry of proud ladies and stalwart gentlemen, but now pushed aside solely by the hand of a tremulous old woman, or the irreverent palm of some daring schoolboy. From the tangled garden looked forth neither flower nor blossoming shrub. Beauty and grace could not thrive in this wilderness of decay. A dandelion would have felt itself out of place beneath the eye of that ghostly door, with the sinister plank nailed across it, like the separating line between light and darkness, right and wrong, life and death. What loneliness! what a monument of buried passions outliving death itself!
 
 ===Chinese===
-「我这是做了什么？」宝拉心想，只觉心头掠过一阵奇异的震颤——她恍然意识到，便在此时此刻，那个眼里燃烧着殷切而又不安神色的女人，正把自己关在那座空宅的院墙之内，或正跪着祈祷，或已被泪水打湿，谁知道呢？在那漫长而寂静的暮色时辰里她究竟做些什么，这秘密从未被揭开过。宝拉把那栋棕色的小屋抛在身后，发觉自己不知不觉间已走上了通往雅法宅邸的那条路。她既不能走进去与那位应许了她一片信赖的痴心女子共守一夜，至少也能远远瞧瞧那些窗户是否开着、那些百叶是否吊起。论理她此刻原该在家，可贝琳达小姐（Miss Belinda）素来宽纵，并不曾把她的来去盯得太紧。一股不可抗拒的力量把她顺着街牵了过去，她也便毫不犹豫地顺从了这股冲动。这会儿再没有人来搭讪她了——这条街上的人家多半是用茶的时候，街上相当地空寂。唯一一座烟囱里不见炊烟升起的房子，便是她的脚步正趋向的那一座。她从老远便能望见它。它那一身瘦削的墙，油漆早已褪尽，在秋日的阳光下一毫不让地瞪着她。它那些紧闭的百叶窗毫无欢迎之意，破裂的窗板上挂着一绺绺纠缠不清的旧布条——是哪个男孩的风筝留下的残骸。那两棵笔挺肃穆的白杨，阴森而凛然地守在门口——这道门，曾经向那些骄傲淑女和魁梧绅士的排场与华丽大敞着，如今却只被一位颤巍巍的老妇人的手、或某个胆大包天的学童那只不敬的手掌推开了。从那一片蓬乱的园子里，望不见一朵花、一丛开花的灌木。美与雅是不能在这片衰败的荒野里滋长的。便是一棵蒲公英，在那扇鬼气森森、被一块阴森木板横钉死了的门下——那木板像一道分割明与暗、是与非、生与死的界线——也会觉得自己格格不入。何其孤寂啊！何等一座比死亡本身更经久、埋葬着一腔腔激情的丰碑！
+「我这是做了什么？」宝拉心想，只觉心头掠过一阵奇异的震颤——她恍然意识到，便在此时此刻，那个眼里燃烧着殷切而又不安神色的女人，正把自己关在那座空宅的院墙之内，或正跪着祈祷，或已被泪水打湿，谁知道呢？在那漫长而寂静的暮色时辰里她究竟做些什么，这秘密从未被揭开过。宝拉把那栋棕色的小屋抛在身后，发觉自己不知不觉间已走上了通往杰法宅邸的那条路。她既不能走进去与那位应许了她一片信赖的痴心女子共守一夜，至少也能远远瞧瞧那些窗户是否开着、那些百叶是否吊起。论理她此刻原该在家，可贝琳达小姐（Miss Belinda）素来宽纵，并不曾把她的来去盯得太紧。一股不可抗拒的力量把她顺着街牵了过去，她也便毫不犹豫地顺从了这股冲动。这会儿再没有人来搭讪她了——这条街上的人家多半是用茶的时候，街上相当地空寂。唯一一座烟囱里不见炊烟升起的房子，便是她的脚步正趋向的那一座。她从老远便能望见它。它那一身瘦削的墙，油漆早已褪尽，在秋日的阳光下一毫不让地瞪着她。它那些紧闭的百叶窗毫无欢迎之意，破裂的窗板上挂着一绺绺纠缠不清的旧布条——是哪个男孩的风筝留下的残骸。那两棵笔挺肃穆的白杨，阴森而凛然地守在门口——这道门，曾经向那些骄傲淑女和魁梧绅士的排场与华丽大敞着，如今却只被一位颤巍巍的老妇人的手、或某个胆大包天的学童那只不敬的手掌推开了。从那一片蓬乱的园子里，望不见一朵花、一丛开花的灌木。美与雅是不能在这片衰败的荒野里滋长的。便是一棵蒲公英，在那扇鬼气森森、被一块阴森木板横钉死了的门下——那木板像一道分割明与暗、是与非、生与死的界线——也会觉得自己格格不入。何其孤寂啊！何等一座比死亡本身更经久、埋葬着一腔腔激情的丰碑！
 
 ===Original===
 Paula paused as she reached the gate; but remembering that Mrs. Hamlin was accustomed to enter the house by a side door, hurried around the corner and carefully surveyed the windows from that quarter. One of the shutters was open, allowing the flame of the setting sun to gild the panes like gold. She did not know then nor has she been able to explain since, what it was that came over her at the sight, but almost before she realized it, she had returned to the gate, opened it, threaded the overgrown garden, reached the door which she had so frequently beheld the aged woman enter and knocked.
@@ -5650,7 +5644,7 @@ The woman shook her head, her lips moved and she struggled vainly to rise. Paula
 Seeing her so absorbed, Paula ventured to glance around her. She found herself in a large square room sparsely but comfortably furnished in a style that bespake it as the former sitting-room of the dead and buried Japhas. From the walls above hung a few ancient pictures. A large haircloth sofa of a heavy antique shape, confronted the eye from one side of the room, an equally ancient bookcase from the other. The carpet was faded and so were the curtains, but they had once been of an attractive hue and pattern. Conspicuous in the midst stood a large table with a well-trimmed lamp upon it, and close against it an easy chair with an upright back. This last as well as everything else in the room, was in a condition of neatness that would have surprised Paula if she had not been acquainted with the love and devotion of this woman, who in her daily visits to this house, probably took every pains to keep things freshened and in order.
 
 ===Chinese===
-见她如此出神，宝拉便大着胆子朝四下里扫了一眼。她发觉自己身处一间大方形屋子里，陈设虽简，却颇为舒坦，那一种式样显见得说明这原是那已长眠地下的雅法一家人的旧日起坐间。墙上方挂着几幅古画。屋子的这一面正对着一只笨重古旧的大马毛呢沙发，那一面则是一只同样古旧的书橱。地毯已经褪了色，窗帘也是一样，可它们一度也曾有过悦目的颜色与花式。屋子正中显眼地摆着一张大桌子，上面搁着一盏修剪得齐齐整整的灯，紧挨着它的是一张高背的安乐椅。这最后一件，也同屋里其余的一切物件一样，整洁得一丝不苟——若不是宝拉早已深知这女人的一片痴心与热忱，她每日到这座宅子里来，大概是煞费苦心地把这一切都收拾得清爽齐整，这份整洁本会叫她吃一惊的。
+见她如此出神，宝拉便大着胆子朝四下里扫了一眼。她发觉自己身处一间大方形屋子里，陈设虽简，却颇为舒坦，那一种式样显见得说明这原是那已长眠地下的杰法一家人的旧日起坐间。墙上方挂着几幅古画。屋子的这一面正对着一只笨重古旧的大马毛呢沙发，那一面则是一只同样古旧的书橱。地毯已经褪了色，窗帘也是一样，可它们一度也曾有过悦目的颜色与花式。屋子正中显眼地摆着一张大桌子，上面搁着一盏修剪得齐齐整整的灯，紧挨着它的是一张高背的安乐椅。这最后一件，也同屋里其余的一切物件一样，整洁得一丝不苟——若不是宝拉早已深知这女人的一片痴心与热忱，她每日到这座宅子里来，大概是煞费苦心地把这一切都收拾得清爽齐整，这份整洁本会叫她吃一惊的。
 
 ===Original===
 Satisfied with her survey, she again directed her attention to Mrs. Hamlin, and started to find that person's eyes fixed upon her own with an expression of deep, demanding interest.
@@ -5698,7 +5692,7 @@ The woman started, glanced hastily around, and let her eyes travel to Paula's fa
 Taking her through a dark passage, she threw wide another door, and the parlors of the vanished Japhas opened before them. It was a ghostly vision. A weird twilight scene of clustered shadows brooding above articles of musty grandeur. In spite of the self-command learned by her late experiences, Paula recoiled, saying,
 
 ===Chinese===
-她引她穿过一道黑暗的过道，把另一扇门大大地推开——那已逝的雅法一家人的客厅便在他们眼前展开了。这是一幅鬼气森森的景象。一种怪异的暮色之景：成簇的阴影盘踞在那些发霉的华丽物件之上。尽管宝拉已从近来的种种经历中学得几分自持，她仍不禁往后一缩，说道：
+她引她穿过一道黑暗的过道，把另一扇门大大地推开——那已逝的杰法一家人的客厅便在他们眼前展开了。这是一幅鬼气森森的景象。一种怪异的暮色之景：成簇的阴影盘踞在那些发霉的华丽物件之上。尽管宝拉已从近来的种种经历中学得几分自持，她仍不禁往后一缩，说道：
 
 ===Original===
 "It is too sad, too lonesome!" But the woman without heeding her, hurried her on over the worm-eaten carpet and between the timeworn chairs and heavy-browed cabinets, to the hall beyond.
@@ -5746,7 +5740,7 @@ There was an embroidery frame in one corner of the room, from which looked a pie
 "It is just as she left it! He never entered the room after she went and I would never let it be touched. It is just the same with the piano below. The last piece she played is still standing open on the rack. I loved her so, and I thought then that a few months would bring her back! See, here is her bible. She never used to read it, but she prized it because it was her mother's. I have placed it on the pillow where she will see it when she comes to lay her poor tired head down to rest." And with a reverent hand the aged matron drew the curtains back from the open bed, and disclosed the little bible lying thick with dust in the centre of the nearest pillow.
 
 ===Chinese===
-「这都还是她走时留下的样子！她走后他再没踏进过这间屋子，而我也从不许人动它一指头。楼下的钢琴也是一样。她弹过的最后一首曲子，至今还翻开搁在谱架上。我是那样爱她，那时还以为过不上几个月她就会回来！您瞧，这儿是她的圣经。她向来不读它的，可她把它看得很重，因为是母亲的遗物。我把它搁在枕头上，等她回来把她那可怜倦乏的头搁下歇息时，一眼便能瞧见。」这位老夫人怀着虔敬的手，把那张未挂帐子的床的帐子拉开，露出那一本积了厚厚一层灰的小圣经，正搁在离自己最近的那只枕头的正中央。
+「这都还是她走时留下的样子！她走后他再没踏进过这间屋子，而我也从不许人动它一指头。楼下的钢琴也是一样。她弹过的最后一首曲子，至今还翻开搁在谱架上。我是那样爱她，那时还以为过不上几个月她就会回来！您瞧，这儿是她的圣经。她向来不读它的，可她把它看得很重，因为是母亲的遗物。我把它搁在枕头上，等她回来把她那可怜倦乏的头搁下歇息时，一眼便能瞧见。」这位老夫人怀着虔敬的手，把那张铺开待寝的床的帐子拉开，露出那一本积了厚厚一层灰的小圣经，正搁在离自己最近的那只枕头的正中央。
 
 ===Original===
 "O who was this you loved so well? And why did she leave you?" cried Paula with the tears in her eyes, at sight of this humble token.
@@ -5781,13 +5775,13 @@ The aged lady seized her hand and hurried her back into the room below. "I will 
 "There are some men that have the appearance of being devoid of family affection, who in reality cherish it in the deepest and most passionate degree. Such a man was Colonel Japha. You have doubtless heard from your cradle what the neighbors thought of this stately, old fashioned gentleman. He was too handsome in his youth, too proudly reticent in his manhood, too self-contained and unrelenting in his age, not to be the talk of any town that numbered him among its inhabitants. But only from myself, a relative of the family and his housekeeper for years, can you learn with what undeviating faith and love he clung to the few upon whom he allowed his heart to fasten in affection. When he married Miss Carey, the world said, ‘He has chosen a beauty, because fine manners and a pretty face look well behind the Japha coffee-urn!’ But we, that is, this same young wife and myself, knew that in marrying her he had taken unto himself his other half, the one sweet woman for whom his proud heart could beat and before whom his stately head could bow. When she died, the world exclaimed, ‘He will soon fill her place!’ But I who watched the last look that passed between them in the valley of the shadow of that death, knew that the years would come and the years would go without seeing Colonel Japha marry again.
 
 ===Chinese===
-「世上有那样一些男子，看去仿佛毫无骨肉之情，实则心里头把它藏得最深、爱得最烈。杰法上校（Colonel Japha）正是这样一个男子。这位庄重、守旧的老绅士，街坊邻里怎样看他，你一定自襁褓里便听人说过。他少时太英俊，壮年时太倨傲寡言，老来又太自持、太不肯通融，凡是收他做居民的小镇，没有不把他当作谈资的。可他究竟怀着怎样坚定不移的忠心与深情，依恋着那几个他容许自己的心去爱的人——这只有从我嘴里你才听得到；我是这家人的亲戚，又在他家做了多年的管家。他娶凯里小姐（Miss Carey）的那天，外头的人都说：『他挑了个美人，无非是因为仪态体面、脸蛋俏丽，衬得起雅法家那只咖啡壶罢！』可我们——也就是这位年轻夫人同我——心里明白：娶她，便是为自己娶来了另一半，那独一无二、叫他这颗骄傲的心肯为之跳动、叫他这颗高昂的头肯为之低下的女子。她死的时候，世人又叫起来：『他很快就会续弦的！』可我亲眼见过在那死亡的幽谷里，他们两人之间交换的最后那一眼；我知道，岁月来来去去，都再见不到杰法上校另娶了。
+「世上有那样一些男子，看去仿佛毫无骨肉之情，实则心里头把它藏得最深、爱得最烈。杰法上校（Colonel Japha）正是这样一个男子。这位庄重、守旧的老绅士，街坊邻里怎样看他，你一定自襁褓里便听人说过。他少时太英俊，壮年时太倨傲寡言，老来又太自持、太不肯通融，凡是收他做居民的小镇，没有不把他当作谈资的。可他究竟怀着怎样坚定不移的忠心与深情，依恋着那几个他容许自己的心去爱的人——这只有从我嘴里你才听得到；我是这家人的亲戚，又在他家做了多年的管家。他娶凯里小姐（Miss Carey）的那天，外头的人都说：『他挑了个美人，无非是因为仪态体面、脸蛋俏丽，衬得起杰法家那只咖啡壶罢！』可我们——也就是这位年轻夫人同我——心里明白：娶她，便是为自己娶来了另一半，那独一无二、叫他这颗骄傲的心肯为之跳动、叫他这颗高昂的头肯为之低下的女子。她死的时候，世人又叫起来：『他很快就会续弦的！』可我亲眼见过在那死亡的幽谷里，他们两人之间交换的最后那一眼；我知道，岁月来来去去，都再见不到杰法上校另娶了。
 
 ===Original===
 “The little babe whom she left to his care, took all the love which he had left. From the moment it began to speak, he centered in its tiny life all the hope and all the pride of his solitary heart. And the Japha pride was nearly as great as the Japha heart. She was a pretty child; not a beauty like her mother or like you, my dear, who however so nearly resemble her. But for all that, pretty enough to satisfy the eyes of her secretly doting father, and her openly doting nurse and cousin. I say secretly doting father. I do not mean by that that he regarded her with an affection which he never displayed, but that it was his way to lavish his caresses at home and in the privacy of her little nursery. He never made a parade of anything but his pride. If he loved her, it was enough for her to know it. In the street and the houses of their friends, he was the strict, somewhat severe father, to whom her childish eyes lifted at first with awe, but afterwards with a quiet defiance, that when I first saw it, made my heart stand still with unreasoning alarm.
 
 ===Chinese===
-「她撒手人寰，留给他的那个小婴儿，便把他所剩的爱一股脑儿全夺了去。从这孩子牙牙学语那天起，他便把那颗孤独之心里的全部希望、全部骄傲，都聚拢到她这条小小的命上来。而雅法家的骄傲，差不多和雅法家的心一样大。她是个俊俏的孩子；不像她母亲那样是个美人，也不像你，亲爱的——虽说你和她长得那么相像。可话虽如此，她已够俏丽，足以叫她那暗自溺爱的父亲、与她那毫不掩饰地疼她的保姆兼表姐看在眼里心满意足了。我说她父亲是暗自溺爱，并不是说他把这份情意藏在心底从不流露，而是说他的做派是：只在自家里头、只在她那间小小的育儿室里，才肯把满腔疼爱尽情倾吐。他从来不向人夸耀什么，除了他的骄傲。他若爱她，她自己知道便够了。到了街上、到了朋友家中，他便是那个严厉、甚至有些苛刻的父亲，孩子最初带着敬畏仰望他，后来却换成了一种静静的抗逆之色——我头一回瞧见的时候，一颗心直吓得定了住，涌起一阵毫无来由的惊慌。
+「她撒手人寰，留给他的那个小婴儿，便把他所剩的爱一股脑儿全夺了去。从这孩子牙牙学语那天起，他便把那颗孤独之心里的全部希望、全部骄傲，都聚拢到她这条小小的命上来。而杰法家的骄傲，差不多和杰法家的心一样大。她是个俊俏的孩子；不像她母亲那样是个美人，也不像你，亲爱的——虽说你和她长得那么相像。可话虽如此，她已够俏丽，足以叫她那暗自溺爱的父亲、与她那毫不掩饰地疼她的保姆兼表姐看在眼里心满意足了。我说她父亲是暗自溺爱，并不是说他把这份情意藏在心底从不流露，而是说他的做派是：只在自家里头、只在她那间小小的育儿室里，才肯把满腔疼爱尽情倾吐。他从来不向人夸耀什么，除了他的骄傲。他若爱她，她自己知道便够了。到了街上、到了朋友家中，他便是那个严厉、甚至有些苛刻的父亲，孩子最初带着敬畏仰望他，后来却换成了一种静静的抗逆之色——我头一回瞧见的时候，一颗心直吓得定了住，涌起一阵毫无来由的惊慌。
 
 ===Original===
 “She was so reserved a child and yet so deeply passionate. From the beginning I felt that I did not understand her. I loved her; I have never loved any mortal as I did her—and do; but I could not follow her impulses or judge of her feelings by her looks.
@@ -5803,7 +5797,7 @@ The aged lady seized her hand and hurried her back into the room below. "I will 
 “But with the glamour of her eighteen years upon me, I did not recognize this then, any more than he. I saw her through the magic glasses of my own absorbing love, and tremble as I frequently would in the still scorn of her unfathomable passion, I never dreamed she could do anything that would seriously offend her father’s affection or mortify his pride. The truth is, that Jacqueline did not love us. Say what you will of the claims of kindred, and the right of every father to his childrens’ regard, Jacqueline Japha accepted the devotion that was lavished upon her, but she gave none in return. She could not, perhaps. Her father was too cold in public and too warm in his home-bursts of affection. I was plain and a widow; no mate for her in age, condition or estate. She could neither look up to me nor lean upon me. I had been her nurse in childhood and though a relative, was still a dependent; what was there in all that to love! If her mother had lived—But we will not dwell on possibilities. Jacqueline had no mother and no friend that was dear enough to her, to teach her unwilling soul the great lesson of self-control and sacrifice.
 
 ===Chinese===
-「可她十八岁那年的光彩蒙住了我的眼，那时我同他一样，都看不出这一点。我透过自己那副忘我痴爱的魔镜看着她，纵使时时在她那深不可测的、静静带着轻蔑的炽情面前发抖，也从未梦到她会做出什么当真触怒父亲、伤他骄傲的事来。真相是——雅克琳并不爱我们。任你怎样讲血脉亲情的羁绊，任你怎样讲每一个父亲理应享有子女的敬爱，雅克琳·雅法（Jacqueline Japha）照单全收了别人倾注在她身上的那一片痴情，自己却丝毫不肯还报。也许她是不能罢。她父亲在外头过于冷淡，而在家中情之所至时又过于炽热。我相貌平平，又是个寡妇；论年纪、身份、家底，都配不上做她的伴。她既无从仰望我，也无从倚靠我。我自幼是她的保姆，虽说是亲戚，到底是个仰人鼻息的人；这一切里头，有什么可爱之处呢！倘若她的母亲还在——可我们不去说那些『倘若』了。雅克琳没有母亲，也没有哪个朋友能亲热到把她这颗不肯就范的灵魂，教会那门克制与牺牲的大功课。
+「可她十八岁那年的光彩蒙住了我的眼，那时我同他一样，都看不出这一点。我透过自己那副忘我痴爱的魔镜看着她，纵使时时在她那深不可测的、静静带着轻蔑的炽情面前发抖，也从未梦到她会做出什么当真触怒父亲、伤他骄傲的事来。真相是——雅克琳并不爱我们。任你怎样讲血脉亲情的羁绊，任你怎样讲每一个父亲理应享有子女的敬爱，雅克琳·杰法（Jacqueline Japha）照单全收了别人倾注在她身上的那一片痴情，自己却丝毫不肯还报。也许她是不能罢。她父亲在外头过于冷淡，而在家中情之所至时又过于炽热。我相貌平平，又是个寡妇；论年纪、身份、家底，都配不上做她的伴。她既无从仰望我，也无从倚靠我。我自幼是她的保姆，虽说是亲戚，到底是个仰人鼻息的人；这一切里头，有什么可爱之处呢！倘若她的母亲还在——可我们不去说那些『倘若』了。雅克琳没有母亲，也没有哪个朋友能亲热到把她这颗不肯就范的灵魂，教会那门克制与牺牲的大功课。
 
 ===Original===
 “You will say that is strange. That situated as she was, she ought to have found friends both dear and congenial; but that would be to declare that Jacqueline was like others of her age and class, whereas she was single and alone; a dark-browed girl, who allured the gaze of both men and women, but who cared but little for anyone till—But wait, child. I shall have to speak of matters that will cause your cheeks to blush. Lay your head down on my knee, for I cannot bear the sight of blushes upon a cheek more innocent than hers.”
@@ -5891,13 +5885,13 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 
 「一丝古怪的浅笑掠过她的唇边。她看了看自己手上——没有一枚戒指在闪光——便卖弄风情地把头一扬。『让那位先生自己替自己说话罢，』她说，『哪个男子挣不来这头衔，我便不把这称呼给他。』
 
-「她的父亲笑了。在他眼里，有情人并不是什么可怕的事，只要那人是当得起的。而雅克琳自然不会挑一个配不上的人——一个雅法家的人、他的女儿！『那好，』他说，『我们就瞧瞧他能不能挣来这头衔罢；霍尔特这名字不算难听，波士顿这地方也不是什么寒酸的来处。』说罢不再多话，他们便匆匆出了屋子。可她脸上的光彩已全然熄灭了！这是什么意思呢？
+「她的父亲笑了。在他眼里，有情人并不是什么可怕的事，只要那人是当得起的。而雅克琳自然不会挑一个配不上的人——一个杰法家的人、他的女儿！『那好，』他说，『我们就瞧瞧他能不能挣来这头衔罢；霍尔特这名字不算难听，波士顿这地方也不是什么寒酸的来处。』说罢不再多话，他们便匆匆出了屋子。可她脸上的光彩已全然熄灭了！这是什么意思呢？
 
 ===Original===
 “At tea time I met the gentleman. He had evidently made his title good. I was not only favorably impressed with him but actually struck. Of all the high-bred, clear-eyed, polished and kindly gentlemen who had sat about the board since I first came into the family in Mrs. Japha’s lifetime, here was surely the finest, the handsomest and the best; and surprised in more ways than one, I was giving full play to my relief and exhilaration, when I caught sight of Jacqueline’s eye, and felt again the cold shudders of secret doubt and apprehension. Smile upon him as she would, coquet with him as she did, the flame and the glory that drew her like an inspiration to her feet when his name was announced, had fled, and left not a shadow behind. Had he failed in his expressions of devotion? Was he hard or cold or severe, under all that pleasant and charming manner? Had the hot soul of our motherless child rushed upon ice, and in the shock of the dreadful chill, fallen inert? No, his looks bespake no coldness; they dwelt upon Jacqueline’s lovely but inscrutable face, with honest fervor and boundless regard. He evidently loved her most passionately, but she—if it had not been for that first moment of unconscious betrayal, I should have decided that she cared for him no more than she did for the few others who had adored her, in the short space of her incomprehensible life.
 
 ===Chinese===
-「喝茶的时候，我见到了那位先生。他显然已经把那头衔挣到手了。我对他的印象不仅是好而已，简直是被打动了。自打雅法夫人（Mrs. Japha）在世时我初入这个家以来，围在这张桌旁坐过的高贵、明眸、温文、和善的先生们也算得不少，可这一位无疑是其中最出色、最英俊、最上等的；我在不止一方面暗暗惊讶，正尽情地任自己宽心、欣慰，却一眼撞见了雅克琳的目光，于是又觉出了那阵暗暗怀疑、暗暗忧虑的冷颤。任她怎样对他微笑，任她怎样同他调笑，那像神启一般把她吸起来、叫她一听他名字便站起身的火焰与光彩，都已逃得无影无踪，连一丝痕迹也没留下。是他表达爱意时失了分寸？是他在那一副和悦迷人的风度之下，内里原是冷酷、严峻？是我们这无母的孩子那颗火热的心魂扑到了冰上，在那可怕的寒意里一撞，便委顿了？不，他的神色并无半分冷漠；他停留在雅克琳那张可爱却莫测的脸上，目光里满是恳切的炽情与无尽的顾惜。他显然是用了整副心魂在爱她，可她——若不是有方才那一瞬间的无心泄露，我定会断定：她对他的在意，并不比她在这短短一段叫人摸不透的生涯里，对那几个也曾倾慕过她的人多上分毫。
+「喝茶的时候，我见到了那位先生。他显然已经把那头衔挣到手了。我对他的印象不仅是好而已，简直是被打动了。自打杰法夫人（Mrs. Japha）在世时我初入这个家以来，围在这张桌旁坐过的高贵、明眸、温文、和善的先生们也算得不少，可这一位无疑是其中最出色、最英俊、最上等的；我在不止一方面暗暗惊讶，正尽情地任自己宽心、欣慰，却一眼撞见了雅克琳的目光，于是又觉出了那阵暗暗怀疑、暗暗忧虑的冷颤。任她怎样对他微笑，任她怎样同他调笑，那像神启一般把她吸起来、叫她一听他名字便站起身的火焰与光彩，都已逃得无影无踪，连一丝痕迹也没留下。是他表达爱意时失了分寸？是他在那一副和悦迷人的风度之下，内里原是冷酷、严峻？是我们这无母的孩子那颗火热的心魂扑到了冰上，在那可怕的寒意里一撞，便委顿了？不，他的神色并无半分冷漠；他停留在雅克琳那张可爱却莫测的脸上，目光里满是恳切的炽情与无尽的顾惜。他显然是用了整副心魂在爱她，可她——若不是有方才那一瞬间的无心泄露，我定会断定：她对他的在意，并不比她在这短短一段叫人摸不透的生涯里，对那几个也曾倾慕过她的人多上分毫。
 
 ===Original===
 “The mystery was not cleared up when she came to me that night with a short, ‘How do you like my lover, Margery?’ I was forty years her senior, but she always called me Margery.
@@ -5911,7 +5905,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 
 「『我觉得他是我所见过的最出色、最和悦的男子，』我说，『他是你的情人吗，雅克琳？你要嫁给他吗？』
 
-「她正把一只花瓶里的花一朵朵揪出来，听到这话便转过身，给了我一记斯芬克斯式的眼神。『你得去问爸爸，』她说，『雅法家人的命数都捏在他手里，不是吗？』
+「她正把一只花瓶里的花一朵朵揪出来，听到这话便转过身，给了我一记斯芬克斯式的眼神。『你得去问爸爸，』她说，『杰法家人的命数都捏在他手里，不是吗？』
 
 ===Original===
 “‘Does he?’ I involuntarily whispered to myself; following the steady poise of her head and the assured movements of her graceful form, with a glance of doubt, but loving her all the same, O loving her all and ever the same!
@@ -5955,7 +5949,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 
 『是，是，』我喃喃道，『可是——』
 
-她不等听那『可是』背后的话。捡起她那些花，她匆匆穿过屋子。『当年我父亲那几匹马沿着绍斯莫尔路（Southmore road）旁那道要命的悬崖失控狂奔时，我那年轻的母亲可曾因狂喜而尖叫过？能倚在所爱之人的胸膛上，挨过那几阵令人发狂的片刻——脚下的大地在打旋，头顶的天在打转——然后随着一声狂喜的呼喊，心贴心地坠入某道可怕深渊那可怖的裂口，唇边尚衔着那一声呼喊便被摔进了永恒——这，才叫我爱；而这，也正是我——』
+她不等听那『可是』背后的话。捡起她那些花，她匆匆穿过屋子。『当年我父亲那几匹马沿着绍斯莫尔路（Southmore road）旁那道要命的悬崖失控狂奔时，我那年轻的母亲可曾因狂喜而尖叫过？能倚在所爱之人的胸膛上，挨过那几阵令人发狂的片刻——脚下的大地在打旋，头顶的天在打转——然后随着一声狂喜的呼喊，心贴心地坠入某道可怕深渊那可怖的裂口，唇边尚衔着那一声呼喊便被摔进了永恒——这，才是我所说的爱；而这，也正是我——』
 
 她顿住，把她整张脸的全部光彩转向我，似乎这才猛然察觉，方才那股急切已把那一向用来裹紧她苦苦压抑的天性的帷幕，掀开了多深；她一个急促的动作镇静下来，朝我草草一膝一屈，行了个嘲弄的礼，便出了屋子。
 
@@ -6095,7 +6089,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 "Even the Colonel felt the change in his daughter, though he never guessed the cause, and came and went during the evening that followed, with certain odd sighs that made my heart ache with strange forebodings. Only her lover was unconscious, or if he felt the new and wayward force and fire in her manner, attributed it to his own presence and unspeakable devotion. Mr. Roger Holt, on the contrary, thoroughly understood it. Though he was strangely calm, as calm now as he had previously been alert and fiery, he never lost a gleam of her eye in his direction, or a turn of her form towards the chair where he sat. But the smile with which he contemplated her was not pleasant to me. It was informed with self-consciousness, and a certain hard triumph, that made it almost sinister. 'She has given her hand to the true man,' I mused, 'wherever her heart may be. But had she given it?' I began to doubt as I began to muse. With that uncontrollable will of hers, she was capable of anything; did she intend to break with Robert, now that she had seen Roger? I detected no signs of it beyond the evident delight they took in each other's presence. They were guilty of no further conversation of a secret or intimate character, and when with the striking of the clock at ten, Mr. Robert Holt rose to leave, his brother followed without any demur, even preceding him in his departure and limiting his farewell to a short brotherly pressure of Jacqueline's fair hand.
 
 ===Chinese===
-「连上校也感觉到了女儿身上的变化，尽管他从未猜到缘由，在随后那个夜晚里进进出出时，他发出几声古怪的叹息，使我心中因莫名的预感而隐隐作痛。唯有她的心上人毫无察觉，或者即便他感觉得到她举止之中那股新奇而任性的力与火，也把它归因于自己的在场与那难以言喻的痴情。罗杰·霍尔特先生则恰恰相反，他对此洞若观火。他此刻异乎寻常地平静——正如方才他机警而炽烈，此刻他同样地平静——可她投向他的每一道眼波、她身形朝他所坐那张椅子的每一次转动，他一都不曾错过。只是他端详她时所带的那抹微笑，于我而言却并不愉快。那微笑里满是自知之明，以及一种冷硬的得意，几乎使之带上几分阴险。『她已把自己交给了那个对的人，』我暗自思忖，『无论她的心究竟归向何处。可她果真交出去了么？』我才开始细想，便也开始怀疑。以她那不可驾驭的意志，她什么事都做得出来；莫非她既已见到罗杰，便有意与罗伯特一刀两断？除了他们彼此相处时那份显而易见的欢愉之外，我窥不出别的端倪。他们再没有进行任何带有隐秘或亲昵性质的交谈，待到十点钟声敲响、罗伯特·霍尔特先生起身告辞时，他的兄弟毫无异议地随之告辞，甚至在离去时走在他前头，临别仅以短短的一下兄妹般的手上轻握，作别了雅克琳那白皙的手。
+「连上校也感觉到了女儿身上的变化，尽管他从未猜到缘由，在随后那个夜晚里进进出出时，他发出几声古怪的叹息，使我心中因莫名的预感而隐隐作痛。唯有她的心上人毫无察觉，或者即便他感觉得到她举止之中那股新奇而任性的力与火，也把它归因于自己的在场与那难以言喻的痴情。罗杰·霍尔特先生则恰恰相反，他对此洞若观火。他此刻异乎寻常地平静——正如方才他机警而炽烈，此刻他同样地平静——可她投向他的每一道眼波、她身形朝他所坐那张椅子的每一次转动，他一丝都不曾错过。只是他端详她时所带的那抹微笑，于我而言却并不愉快。那微笑里满是自知之明，以及一种冷硬的得意，几乎使之带上几分阴险。『她已把自己交给了那个对的人，』我暗自思忖，『无论她的心究竟归向何处。可她果真交出去了么？』我才开始细想，便也开始怀疑。以她那不可驾驭的意志，她什么事都做得出来；莫非她既已见到罗杰，便有意与罗伯特一刀两断？除了他们彼此相处时那份显而易见的欢愉之外，我窥不出别的端倪。他们再没有进行任何带有隐秘或亲昵性质的交谈，待到十点钟声敲响、罗伯特·霍尔特先生起身告辞时，他的兄弟毫无异议地随之告辞，甚至在离去时走在他前头，临别仅以短短的一下兄妹般的手上轻握，作别了雅克琳那白皙的手。
 
 ===Original===
 "But much may be conveyed in a pressure, or so I began to think as I heard the low laugh that rippled from Jacqueline's lips as she turned to go up to her room; and if I had been her mother—
@@ -6105,7 +6099,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 ===Chinese===
 「然而，一握之间可以传达许多——或者说，当我听见雅克琳转身回房时唇间漾起的那声低笑，我便开始这般想了；倘若我是她的母亲——
 
-「可那并非你想听的。说到底便是我没有跟随她去，我甚至未曾把我的忧虑告知雅法上校（Colonel Japha），事实上我什么也没做，只是彻夜未眠，一边祈祷一边自问该如何是好。他们说的话那样少；他们做的事那样少。只言片语、一两个句子在他们之间，几支歌彼此唱和，以及——此外还有什么，是我能向旁人转述的呢？
+「可那并非你想听的。说到底便是我没有跟随她去，我甚至未曾把我的忧虑告知杰法上校（Colonel Japha），事实上我什么也没做，只是彻夜未眠，一边祈祷一边自问该如何是好。他们说的话那样少；他们做的事那样少。只言片语、一两个句子在他们之间，几支歌彼此唱和，以及——此外还有什么，是我能向旁人转述的呢？
 
 ===Original===
 "A week, two weeks passed, and her look of wilful happiness did not fly. She was flooded with notes from her accepted lover, whose handwriting I had learned by this time to distinguish, but not one, so far as I could learn, from any other source; yet her feet tripped lightly through the house, and her form had a rich grace in its every movement, that bespoke a mind settled in some deep joy or quiet determination. I felt the impenetrability of a secretly cherished hope, whenever I looked at her. If I had not known to the contrary, I should have said that her prospective marriage had become to her a dream of unfathomable delight. Whence then came this rapture? Through what communication was born this secret hope? I could not guess, I could only watch and wait.
@@ -6115,7 +6109,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 ===Chinese===
 「一周过去了，两周过去了，她脸上那任性的欢愉之色并未消散。她那位名正言顺的心上人的便笺如雪片般飞来——他的笔迹此时我已能辨认——但据我所知，再没有一封来自任何别的来路；然而她的脚步轻盈地穿梭于宅中，她的身形在每一个动作里都带着一种丰盈的优雅，透出一颗安住于某种深沉喜悦或沉静决断之中的心。每次望向她，我都能感到一种暗自珍藏着希望之下的不可窥透。若非我所知另有隐情，我定会说，她那桩指日可待的婚事，于她已成了一场深不可测的欢愉之梦。那么，这份狂喜从何而来？这份隐秘的希望又是借由何种暗通款曲而生？我猜不透，只能留意，只能等待。
 
-「与此同时，邻居们对真相已有了些漫无边际的揣测。雅克琳有了一位心上人。那位心上人是个绅士；可上校眼高于顶；他不肯首肯，两个年轻人就此分开了。传言便是如此——这或许是因为雅克琳执意足不出户，也因为雅法上校走在自己故里街巷间时那副近乎严峻的神情，他不久便已感到，独女的离去将使这些街巷尽失其魅力。我几乎与雅克琳一样不敢外出；因为我驾驭不住自己的感情，倘若有人紧追不舍地拿问题盘问我，我不知道自己会做出什么来。
+「与此同时，邻居们对真相已有了些漫无边际的揣测。雅克琳有了一位心上人。那位心上人是个绅士；可上校眼高于顶；他不肯首肯，两个年轻人就此分开了。传言便是如此——这或许是因为雅克琳执意足不出户，也因为杰法上校走在自己故里街巷间时那副近乎严峻的神情，他不久便已感到，独女的离去将使这些街巷尽失其魅力。我几乎与雅克琳一样不敢外出；因为我驾驭不住自己的感情，倘若有人紧追不舍地拿问题盘问我，我不知道自己会做出什么来。
 
 ===Original===
 "The unexpected discovery that our pretty young servant girl was in the habit of stealing into Jacqueline's room late at night, was the first thing that startled me into asking whether or not my supposition was true, that Jacqueline received no messages from Mr. Robert Holt. And scarcely had I become certain that a clandestine correspondence was being carried on between them through the medium of this girl, then the climax came, and knowledge on my part and secrecy on hers availed no longer.
@@ -6153,7 +6147,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 "I could read no further. The living, burning truth had forced itself upon me, that Jacqueline, our darling, our pride, the soul of our life, stood tottering upon the brink of a gulf horrible as the mouth of hell. For I never doubted for an instant what her answer would be to this entreaty. In all her past life, God pity us, there had been no tokens of that immovable hold on virtue, that would save her in such an extremity as this. Nevertheless, to make all sure, I flew back to her room, and tearing open bureau drawers and closet doors, discovered that her prettiest things had been sent away. She was going, then, and on that very night! and her father did not even know she was untrue to her betrothed lover. The horror of the situation was too much for me; I faltered as I left her room, her dainty, maidenly room, and actually crouched against the wall like a guilty thing, as I heard the sound of her voice singing some maddening strain in the parlors below. What should I do? Appeal to her, or warn her father of the frightful peril in which his honor and happiness stood? Alas, any appeal to her would be useless. In the glare of this awful revelation I had come to a full comprehension of her nature. But her father was a man; he could command as well as entreat, could even force obedience if all other methods failed. To him, then, must I go; but I had rather have gone to the rack. He was so proud a man! Had owned to such undeviating trust in his daughter's honor, as a Japha and his child! The blow would kill him; or daze him so, he might better have been killed. My knees shook under me, as I traversed the hall to his little study over the parlor, and when I came to the door, I rather fell against it than knocked, so great was my own anguish, and so deep my terror of his. He was a ready man and he came to the door at once, but upon seeing me, drew back as if his eye had fallen upon a phantom.
 
 ===Chinese===
-「我再读不下去了。那活生生、火辣辣的真相已强加于我：雅克琳，我们的心肝、我们的骄傲、我们生命的灵魂，正摇摇欲坠地站在一道深渊的边上，那深渊犹如地狱之口一般可怖。因为我一刻也不曾怀疑，她对这一恳求将作何答复。在她过去的一生里，老天宽恕我们，从未有过任何迹象显示出那种对美德不可撼动的坚守，足以在此等绝境之中挽救她。尽管如此，为求万全，我飞奔回她的房间，一把拉开五斗橱的抽屉和衣橱的门，发现她那些最娇美的衣裳都已被送走。那么她是要走了，而且就在今夜！而她的父亲竟还不知她已背叛了未婚的心上人。这处境的恐怖叫我承受不住；我离开她的房间——她那精致、少女的房间——时步履踉跄，听见她从楼下客厅里传来唱着某段叫人发狂的曲调的声音，我竟像做贼心虚一般蜷缩着靠在了墙上。我该怎么办？是恳求她，还是去警告她的父亲，他的名誉与幸福正陷于何等可怖的危险之中？唉，对她作任何恳求都是徒劳。在这桩骇人真相的强光之下，我已彻底看清了她的本性。可她的父亲是个男子汉；他既会恳求也会命令，万一别的方法都不成，他甚至可以强行勒令服从。那么，我必须去找他；可我宁愿上刑架也不愿去。他是那样一个骄傲的人！他曾坦然表白过对女儿身为雅法家一员、身为他骨肉的名节有着何等坚定不移的信赖！这一击会要了他的命；或使他神志昏乱到还不如一死了之。我穿过走廊，走向他在客厅上方的那间小书房，双膝在我脚下打颤；走到门前时，我与其说是敲门，不如说是跌撞在门上——我自己的苦痛如此之深，我对他的苦痛之忧如此之切。他是个反应敏捷的人，当即来到门前，可一见到我，便猛地退了一步，仿佛目光撞见了一个鬼影。
+「我再读不下去了。那活生生、火辣辣的真相已强加于我：雅克琳，我们的心肝、我们的骄傲、我们生命的灵魂，正摇摇欲坠地站在一道深渊的边上，那深渊犹如地狱之口一般可怖。因为我一刻也不曾怀疑，她对这一恳求将作何答复。在她过去的一生里，老天宽恕我们，从未有过任何迹象显示出那种对美德不可撼动的坚守，足以在此等绝境之中挽救她。尽管如此，为求万全，我飞奔回她的房间，一把拉开五斗橱的抽屉和衣橱的门，发现她那些最娇美的衣裳都已被送走。那么她是要走了，而且就在今夜！而她的父亲竟还不知她已背叛了未婚的心上人。这处境的恐怖叫我承受不住；我离开她的房间——她那精致、少女的房间——时步履踉跄，听见她从楼下客厅里传来唱着某段叫人发狂的曲调的声音，我竟像做贼心虚一般蜷缩着靠在了墙上。我该怎么办？是恳求她，还是去警告她的父亲，他的名誉与幸福正陷于何等可怖的危险之中？唉，对她作任何恳求都是徒劳。在这桩骇人真相的强光之下，我已彻底看清了她的本性。可她的父亲是个男子汉；他既会恳求也会命令，万一别的方法都不成，他甚至可以强行勒令服从。那么，我必须去找他；可我宁愿上刑架也不愿去。他是那样一个骄傲的人！他曾坦然表白过对女儿身为杰法家一员、身为他骨肉的名节有着何等坚定不移的信赖！这一击会要了他的命；或使他神志昏乱到还不如一死了之。我穿过走廊，走向他在客厅上方的那间小书房，双膝在我脚下打颤；走到门前时，我与其说是敲门，不如说是跌撞在门上——我自己的苦痛如此之深，我对他的苦痛之忧如此之切。他是个反应敏捷的人，当即来到门前，可一见到我，便猛地退了一步，仿佛目光撞见了一个鬼影。
 
 ===Original===
 "'Hush!' said I, scarcely knowing what I uttered; and going in, I closed the door and latched it firmly behind me. 'I have come,' said I in a voice that made him start, 'to ask you to save your daughter. She is in deadly peril; she—' a strain of her song came in at that moment from the staircase. She was ascending to her room. He looked at me in a doubt of my sanity.
@@ -6225,7 +6219,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 "He gave me a terrible look and started for the door. I hurriedly picked up the scraps that had fallen to the floor, and rushed around by an inner passageway to my own little room, hiding my head and waiting as for the crash of a falling avalanche.
 
 ===Chinese===
-「『哦！』我尖叫道，既为他心如刀绞，又害怕我们说着话的当儿她便逃走了——『老天知道，我宁可死去，也不愿用我方才说出的话玷污了她。她于我宝贵如我的灵魂；于我比我的生命更宝贵。我对她怀着一位母亲的感情，先生。倘若从我一头栽出那扇窗，便能拖延她走下楼梯去会那罪孽情人的脚步，我甘愿如此。正是她的危险叫我开口。哦，先生，认清那危险吧，趁她还未来得及迈出那不可挽回的一步，赶紧去。』
+「『哦！』我尖叫道，既为他心如刀绞，又害怕我们说着话的当儿她便逃走了——『老天知道，我宁可死去，也不愿用我方才说出的话玷污了她。她于我宝贵如我的灵魂；于我比我的生命更宝贵。我对她怀着一位母亲的感情，先生。倘若我一头栽出那扇窗，便能拖延她走下楼梯去会那罪孽情人的脚步，我甘愿如此。正是她的危险叫我开口。哦，先生，认清那危险吧，趁她还未来得及迈出那不可挽回的一步，赶紧去。』
 
 「他猛地一震，仿佛被一支突如其来的飞镖刺中。『她要去——您相信她是要去会他？』
 
@@ -6241,7 +6235,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 ===Chinese===
 「忽然，一声喊从走廊里升起。
 
-「有些声音会让你不由自主地一跃而起。我冲出房间，瞥见我先前提过的那个女仆的脸，正从走廊那头她自己的房门里探出来张望。我急忙奔向她，骂了她几句多管闲事之类的话，把她推进屋里，反锁在房里。然后我拼尽全力朝宅子的前头赶去，刚一踏上那座大楼梯，便撞见一幅令我灵魂为之震颤的景象。你上过那楼梯；你知道它在将近顶端的那个平台处如何一分为二，向左向右各分出一段。那时左边那一段通向雅法上校的房间，右边则通向雅克琳和我所住的几间屋子。于是，我既从宅子我这一侧走上前来，便将对面那一路的景象尽收眼底：只见最上面一级台阶上立着雅法上校，姿态之间尽是骇人的声讨斥责之意；而在楼梯半道之上，我看见雅克琳的身影，正被那一声可怖的『站住！』拦住了朝前门飘然而去的去路——那一声的回响传到我的房里，正是它叫我战栗惊恐地冲到此地。我靠在墙上，恶心欲呕，惊骇欲绝。他的声音里毫无怜悯：他已彻底看清了处境，而雅法家族的骄傲已使他化作了一块顽铁。
+「有些声音会让你不由自主地一跃而起。我冲出房间，瞥见我先前提过的那个女仆的脸，正从走廊那头她自己的房门里探出来张望。我急忙奔向她，骂了她几句多管闲事之类的话，把她推进屋里，反锁在房里。然后我拼尽全力朝宅子的前头赶去，刚一踏上那座大楼梯，便撞见一幅令我灵魂为之震颤的景象。你上过那楼梯；你知道它在将近顶端的那个平台处如何一分为二，向左向右各分出一段。那时左边那一段通向杰法上校的房间，右边则通向雅克琳和我所住的几间屋子。于是，我既从宅子我这一侧走上前来，便将对面那一路的景象尽收眼底：只见最上面一级台阶上立着杰法上校，姿态之间尽是骇人的声讨斥责之意；而在楼梯半道之上，我看见雅克琳的身影，正被那一声可怖的『站住！』拦住了朝前门飘然而去的去路——那一声的回响传到我的房里，正是它叫我战栗惊恐地冲到此地。我靠在墙上，恶心欲呕，惊骇欲绝。他的声音里毫无怜悯：他已彻底看清了处境，而杰法家族的骄傲已使他化作了一块顽铁。
 
 ===Original===
 "'You are my child!' he was saying. 'I have loved you and do still; but proceed one step farther towards the man that awaits you at the gate, and the door that opens upon you, *shuts* never to open again!'
@@ -6255,7 +6249,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 
 「『上校！』我失声喊道，冲上前去；可他听不见我的声音，正如听不见一只苍蝇的嗡嗡或一只鸟儿的鸣叫。
 
-「『我巴不得它关上；我也无意再回来！』从我们下方那个姑娘紧抿的惨白嘴唇里吐出这样的话。『这沉闷乏味的宅子里，于我可没有什么 charm 珍贵到令我情愿以与我崇拜之人共度的人生，去换取这里这般嗡嗡作响、毫无生气的日子！』说着她抬起脚，便要继续往下走。
+「『我巴不得它关上；我也无意再回来！』从我们下方那个姑娘紧抿的惨白嘴唇里吐出这样的话。『这沉闷乏味的宅子里，于我可没有什么魅力值得我情愿以与我崇拜之人共度的人生，去换取这里这般嗡嗡作响、毫无生气的日子！』说着她抬起脚，便要继续往下走。
 
 ===Original===
 "'Jacqueline!' I shrieked, leaning forward in my turn, and holding her by my anguish, as I never believed she could be held by anything, 'Think, child, think what you do! It is not life you are going to but death. A man who can take a young girl from her father's house, from her lover's arms, from her mother's grave, from the shrine of all that is pure and holy, to dash her into a pit of all that is corrupt, loathsome and deadly, is not one with whom you can *live*. You say you adore him: can one adore falsehood, selfishness and depravity? Does hypocrisy win love? Can the embraces of a serpent bring peace? Jacqueline, Jacqueline, you are yet pure; come back to our love and our hearts, before we die here in our shame at the head of the stairs, where your mother was carried out to her grave!'
@@ -6287,7 +6281,7 @@ With a gentle movement she urged Paula to sit upon a little stool at her feet, p
 ===Chinese===
 「『那么，诅咒临到你头上吧，你这个家族名誉的扼杀者、父爱的扼杀者、母亲记忆的扼杀者！诅咒你，无论在家在外！在你初恋的欢愉之中，也在你最后绝望的苦痛之中！愿你终有一日把那扇门当作通向天堂的入口，却发现它已然紧闭！愿你的儿女——若你当真不幸有儿有女——有朝一日也背过脸去对你，正如此刻你背过脸去对我！愿上天的闪电作你的烛火，愿死亡的幽暗作你日日的粮食、夜夜的饮！』话音落下之时，他的神情之中，仿佛他所唤起的一切恐怖，都从他摇摇欲坠的脑海之中轰然坠落，砸在她那瑟缩的、因恐惧而蜷伏的头上——他猛地倒抽一口大气，朝后一仰，中风般倒在了地上。
 
-「『老天！』一声惊呼从她唇间迸出，她像一个被追到猎物前的猎物一般朝楼下那扇门扑去。我看见她那张苍白的脸，在从门缝里透进来的将尽天光之中如大理石般闪着惨白。我看见她那只发抖的手在门把上摸索；我从呆若木鸡之中惊醒，以一种心碎欲裂的力量朝楼下喊道：
+「『老天！』一声惊呼从她唇间迸出，她像一只被逼入绝境的猎物一般朝楼下那扇门扑去。我看见她那张苍白的脸，在从门缝里透进来的将尽天光之中如大理石般闪着惨白。我看见她那只发抖的手在门把上摸索；我从呆若木鸡之中惊醒，以一种心碎欲裂的力量朝楼下喊道：
 
 「『雅克琳，当心！』
 
@@ -6440,7 +6434,7 @@ Thus it is with us. We slide in a groove and seem happy, when suddenly a book we
 In the full tide of this unrest, Paula went out for a solitary walk on the hills. Nature can soothe if she cannot satisfy. Then the day itself was one to make the soul glad and the heart rejoice. As the young girl trod the meadows, she wondered that she could be sad. Earth and air were so full of splendor. Nature seemed to be in league with the angels of light. September stood upon the earth like a goddess of might and glory. Every tint of green that variegated the mountainside, wooed the eye with suggestions of unfathomable beauty. A bough of scarlet flame lit here and there amid the verdure, served to illuminate the woods as for the passage of a king; and not Solomon in all his glory ever wore an aspect more sumptuous than the flowers that flecked the meadow and fringed the hardy roadside with imperial purple. A wind was blowing, a keen but kindly breeze, laden with sweetness and alert to awaken Aeolian airs from the boughs of whistling beech and alder. Even the low field grasses seemed to partake in the general cheer, and nodded to each other with a witching and irresistible abandon. Had a poet been at her side, or anyone capable of divining the hidden things of nature, what a commentary to all their united thoughts she would have found in the delicious tremble of the laughing leaves, in the restless music of the runaway brooks, in the lowly crickets with their single song, in the cloud-haunting birds with their trailing melodies, and in all the roll and rumble of earth's commingled noises. Alluring as was the book of nature, she could not read it alone. She felt the lack of a loving hand to turn the page. "Is it that I am lonely!" she murmured.
 
 ===Chinese===
-正是在这一腔不安涨满心头的时候，宝拉独自上了山，在山岗间散步。纵使大自然不能填满一颗心，至少也能抚慰它。况且这一日本身便是叫灵魂欢喜、叫心底雀跃的日子。少女踏过一片片草场，竟奇怪自己怎还能伤怀。大地与天空都盛满华彩。大自然仿佛与光明天使们结成一气。九月立于大地之上，宛如一位威严而辉煌的女神。山坡上深浅不一的每一抹绿，都向人眼递来深不可测之美的暗示。绿叶之间，这里那里亮起一枝猩红的火光，把树林照得如同迎一位国王的仪仗——便是所罗门（Solomon）极盛之时，也从未披戴得比这更华丽：那些撒在草场上、镶在坚韧路旁、把御紫铺成一道花边的野花，比他所穿戴的还要考究。一阵风吹着，凛冽而温厚，满载清甜，又灵敏地从不作响的山毛榉与桤木的枝头唤醒几缕风神之曲。连田里低矮的野草也似分享着这一片欢腾，彼此点着头，一副迷人而不可抗拒的忘情模样。倘若这时有位诗人伴在她身旁，或者哪怕只是一个能窥得大自然隐秘的人，那么，在那笑靥般的树叶那叫人销魂的轻颤里，在那夺路奔逃的小溪那不肯安歇的乐声里，在那卑微蟋蟀那单一的吟唱里，在那盘桓云端的飞鸟那拖长的啼啭里，在这一切大地众声交滚交响的翻腾轰鸣里，她该能替两人共有的种种思绪，寻见一段多么贴切的注脚啊。大自然这本书纵然迷人，她却读不下去。她觉出少了一只带着爱意的手来替她翻动书页。「莫不是我太孤单了罢！」她低声道。
+正是在这一腔不安涨满心头的时候，宝拉独自上了山，在山岗间散步。纵使大自然不能填满一颗心，至少也能抚慰它。况且这一日本身便是叫灵魂欢喜、叫心底雀跃的日子。少女踏过一片片草场，竟奇怪自己怎还能伤怀。大地与天空都盛满华彩。大自然仿佛与光明天使们结成一气。九月立于大地之上，宛如一位威严而辉煌的女神。山坡上深浅不一的每一抹绿，都向人眼递来深不可测之美的暗示。绿叶之间，这里那里亮起一枝猩红的火光，把树林照得如同迎一位国王的仪仗——便是所罗门（Solomon）极盛之时，也从未披戴得比这更华丽：那些撒在草场上、镶在坚韧路旁、把御紫铺成一道花边的野花，比他所穿戴的还要考究。一阵风吹着，凛冽而温厚，满载清甜，又灵敏地从低啸的山毛榉与桤木的枝头唤醒几缕风神之曲。连田里低矮的野草也似分享着这一片欢腾，彼此点着头，一副迷人而不可抗拒的忘情模样。倘若这时有位诗人伴在她身旁，或者哪怕只是一个能窥得大自然隐秘的人，那么，在那笑靥般的树叶那叫人销魂的轻颤里，在那夺路奔逃的小溪那不肯安歇的乐声里，在那卑微蟋蟀那单一的吟唱里，在那盘桓云端的飞鸟那拖长的啼啭里，在这一切大地众声交滚交响的翻腾轰鸣里，她该能替两人共有的种种思绪，寻见一段多么贴切的注脚啊。大自然这本书纵然迷人，她却读不下去。她觉出少了一只带着爱意的手来替她翻动书页。「莫不是我太孤单了罢！」她低声道。
 
 ===Original===
 The thought deepened her trouble. Coming down from the hillside, she entered a skirting of woods that ran along by the river. Here she had always found peace and some of her richest treasures of thought. Through this opaline archway she had walked with her fancies, like Saint Catherine with her lily. It was sacred to all that was sweet and deep and pure within her. "Lonely!" she whispered; "I will not be lonely. To some God gives years of happy companionship; to others but a day. Shall one complain because it has fallen to his portion to have the lesser share? I will remember my one day and be glad."
@@ -6618,7 +6612,7 @@ With a swelling of the heart which she could not understand, she leaned over the
 
 「这是来自城市的一份惦念！」恩赛先生风度翩翩地说，「我想，它或许能帮你想起几段快乐的时光来。」
 
-她俯身在那一大簇玫瑰与天芥菜紫的浅紫色花之上，心头一阵说不清的澎湃。她觉得自己简直想伸手把它们拥入怀中；那已不只是花，那是她这一切月来所失、所渴盼的一切的可见象征。
+她俯身在那一大簇玫瑰与天芥菜花之上，心头一阵说不清的澎湃。她觉得自己简直想伸手把它们拥入怀中；那已不只是花，那是她这一切月来所失、所渴盼的一切的可见象征。
 
 「我仿佛是在这一部分里，收到了整体。」她说。
 
@@ -6652,7 +6646,7 @@ With a proud stooping of his head, he took her hand and kissed it. The action be
 
 「你所求的这件事，我若踌躇着不肯应承，那是因为『朋友』这一个词所担的分量实在太重了。」她说，带着一种温柔的郑重，把她话里或会藏着的锋芒一概卸去了。
 
-「我知道，」他答道，「相知如此之浅便贸然相求，我是太冒昧了；可人生短促，真正的宝物又这般稀有。你不至于拒绝我罢，费尔柴尔德小姐？」说着见她垂下眼，便急忙接着道，「我相识的人以打计——自称是我朋友的人，也以打计；可我没有一个*朋友*。我要一个；我要你做那一个。你可愿？不过我可得先警告你，我会吃醋的，」他接着说，那乐天的性子又冒了头，「我若瞧见这个圈子漫无节制地往外扩张，是不乐意的。我要的是我自己的位子，谁也别想占我的位子。」
+「我知道，」他答道，「相知如此之浅便贸然相求，我是太冒昧了；可人生短促，真正的宝物又这般稀有。你不至于拒绝我罢，费尔柴尔德小姐？」说着见她垂下眼，便急忙接着道，「我相识的人动辄数十——自称是我朋友的人，也以打计；可我没有一个*朋友*。我要一个；我要你做那一个。你可愿？不过我可得先警告你，我会吃醋的，」他接着说，那乐天的性子又冒了头，「我若瞧见这个圈子漫无节制地往外扩张，是不乐意的。我要的是我自己的位子，谁也别想占我的位子。」
 
 「一个位子既已给了朋友，便谁也填不了。各人有各人自己的角落。」
 
@@ -6663,8 +6657,6 @@ With a proud stooping of his head, he took her hand and kissed it. The action be
 他矜持地俯下头，执起她的手，吻了一下。这个动作与他相宜；他身量高而匀称，由真情生发的殷勤，落在他身上是恰到好处的。她不由得想起那些古老传说里北欧骑士的旧事；他立得那样光彩照人，又俯得那样低。
 
 「我要按我这位朋友那女王般的身价去珍重她。」他说；不再多话，道了别，便告辞而去。
-
----
 
 ===Original===
 "Paula!"
@@ -6772,7 +6764,7 @@ Mr. Ensign was not slow in developing his ideas of friendship. Though he did not
 Her aunt who watched her with secret but lynx-eyed scrutiny, saw no reason to alter the first judgment of that mysterious, "It is all coming right," with which she viewed the first symptoms of Paula's girlish appreciation of her lover. If eyes and lips could speak, Paula was happy. The mournful shadows which of late had flitted with more or less persistency over her face, had vanished in a living smile, which if not deep, was cloudlessly radiant; and her voice when not used in speech, was rippling away in song, as glad as a finch's on the mountain side.
 
 ===Chinese===
-她的姑母——那位不动声色却以山猫般锐利的眼光监视着她的人——看不出有任何缘由要更改她最初那一句神秘的判语：「一切都会有个好结果的。」当初宝拉那少女的目光头一次在她这位情人身上停留时，她便是用这句话来看待那最初端倪的。倘若眼睛与嘴唇能够言语，那么宝拉是幸福的。近来那些或浓或淡、带着几分执拗地从她脸上掠过的愁惨阴影，已然化作一个生气盈盈的微笑消散了——那微笑虽不算深沉，却晴朗得无一丝云翳；而她不说话时，那嗓音便潺潺地化作了歌，欢喜得正如山冈上一只燕雀的啼啭。
+她的姨母——那位不动声色却以山猫般锐利的眼光监视着她的人——看不出有任何缘由要更改她最初那一句神秘的判语：「一切都会有个好结果的。」当初宝拉那少女的目光头一次在她这位情人身上停留时，她便是用这句话来看待那最初端倪的。倘若眼睛与嘴唇能够言语，那么宝拉是幸福的。近来那些或浓或淡、带着几分执拗地从她脸上掠过的愁惨阴影，已然化作一个生气盈盈的微笑消散了——那微笑虽不算深沉，却晴朗得无一丝云翳；而她不说话时，那嗓音便潺潺地化作了歌，欢喜得正如山冈上一只燕雀的啼啭。
 
 ===Original===
 Miss Belinda was therefore very much astonished when one day Paula burst into her presence, and flinging herself down on her knees, threw her arms about her waist, crying,
@@ -6782,7 +6774,7 @@ Miss Belinda was therefore very much astonished when one day Paula burst into he
 ===Chinese===
 是以，那一日宝拉蓦地闯到她跟前，扑通一声跪下，伸出双臂搂住她的腰，失声喊出来时，贝琳达小姐（Miss Belinda）着实吃了一惊。
 
-「带我走吧，亲爱的姑母，我不能再留在这儿了，也不敢再留一日了。」
+「带我走吧，亲爱的姨母，我不能再留在这儿了，也不敢再留一日了。」
 
 ===Original===
 "Paula, what do you mean?" exclaimed Miss Belinda, holding her back and endeavoring to look into her face. But the young girl gently resisted.
@@ -6792,7 +6784,7 @@ Miss Belinda was therefore very much astonished when one day Paula burst into he
 ===Chinese===
 「宝拉，你这是怎么了？」贝琳达小姐失声呼道，一面扶住她，想看一看她的脸。可这少女却轻轻地挣着不肯抬头。
 
-「我方才收到了西塞莉（Cicely）的一封信，」她以低低的、闷闷的嗓音答道，「她见到了西尔维斯特先生，说他形容憔悴，又带着病。他还对她说，自己很孤独——这话是什么意思，我心里明白：他是想要他的孩子了。我该回去的时辰到了。他曾说过会有这一日的，还说这日子一到，我自会知晓。带我走吧，姑母，带我到西尔维斯特先生那儿去。」
+「我方才收到了西塞莉（Cicely）的一封信，」她以低低的、闷闷的嗓音答道，「她见到了西尔维斯特先生，说他形容憔悴，又带着病。他还对她说，自己很孤独——这话是什么意思，我心里明白：他是想要他的孩子了。我该回去的时辰到了。他曾说过会有这一日的，还说这日子一到，我自会知晓。带我走吧，姨母，带我到西尔维斯特先生那儿去。」
 
 ===Original===
 Miss Belinda, to whom self-control was one of the cardinal virtues, leaned back in her chair and contemplated the eager, tear-stained face that was now raised to hers, with silent scrutiny. "Paula," said she at last, "is that your only reason for desiring to return to New York?"
@@ -6804,7 +6796,7 @@ Miss Belinda, to whom self-control was one of the cardinal virtues, leaned back 
 A flush, delicate as it was fleeting, swept over the dew of Paula's cheek. She rose to her feet and met her aunt's eye, with a look of gentle dignity. "No," said she, "I wish to test myself. Birds that are prisoned will caress any hand that offers them freedom. I wish to see if the lure holds good when my wings are in mid-heaven."
 
 ===Chinese===
-一抹红晕，淡得恰如它来得一般转瞬即逝，从宝拉那凝着露色的双颊上掠过。她站起身来，迎上姑母的目光，神色间是一种温柔的端庄。「不，」她说，「我愿试一试我自己。被囚的鸟儿，会去爱抚任何一只向它递来自由的手。我要看看，待我的双翼已展到半天之上时，那一份诱惑是否仍然作数。」
+一抹红晕，淡得恰如它来得一般转瞬即逝，从宝拉那凝着露色的双颊上掠过。她站起身来，迎上姨母的目光，神色间是一种温柔的端庄。「不，」她说，「我愿试一试我自己。被囚的鸟儿，会去爱抚任何一只向它递来自由的手。我要看看，待我的双翼已展到半天之上时，那一份诱惑是否仍然作数。」
 
 ===Original===
 There was a dreamy cadence to her voice as she uttered that last phrase, that startled her aunt. "Paula," exclaimed she, "Paula, don't you know your own heart?"
@@ -6814,13 +6806,13 @@ There was a dreamy cadence to her voice as she uttered that last phrase, that st
 And Miss Belinda, as she smoothed back her darling's locks, was obliged to acknowledge to herself, that time has a way of opening, in the stream of life, unforeseen channels to whose current we perforce must yield, or else hopelessly strand upon the shoals.
 
 ===Chinese===
-她说最后那一句话时，嗓音里带着一种如梦似幻的抑扬顿挫，倒把她姑母吓了一跳。「宝拉，」她喊道，「宝拉，难道你不晓得自己的心么？」
+她说最后那一句话时，嗓音里带着一种如梦似幻的抑扬顿挫，倒把她姨母吓了一跳。「宝拉，」她喊道，「宝拉，难道你不晓得自己的心么？」
 
-「谁又晓得呢？」宝拉答道；随即一阵情感忽地涌上来，她又一下子扑到姑母身旁，说道：「正为要晓得它，我才求你带我走啊。」
+「谁又晓得呢？」宝拉答道；随即一阵情感忽地涌上来，她又一下子扑到姨母身旁，说道：「正为要晓得它，我才求你带我走啊。」
 
 贝琳达小姐一面抚着她心肝宝贝的鬓发，一面也不得不暗自承认：时光自有它的一套法子，在生命的河流里开辟出一条条始料未及的水道，那水流我们不是顺应着漂去，便只能无可奈何地在浅滩上搁浅。
 
-## Book IV From A. To Z. / 卷四 从甲到乙
+## Book IV From A. To Z. / 卷四 从始至终
 
 ## XXX Miss Belinda Presents Mr. Sylvester with a Christmas Gift / 三十 贝琳达小姐送给西尔维斯特先生一件圣诞礼物
 
@@ -6902,7 +6894,7 @@ In another moment, however, he was all cheerfulness. "You have brought me a Chri
 "I certainly should enjoy a glimpse of holiday cheer," assented Miss Belinda. And Paula recalled to herself by the sound of her aunt's voice, gayly reechoed her assertion.
 
 ===Chinese===
-可下一刻，他便又是一脸的轻快。「你给我带来了一件圣诞礼物，」他嚷道，「我们便索性把它过成一个真正的圣诞节日吧。这里是头一桩：」说着，他带着往日那种郑重而含笑的神气，把一封一直搁在书房桌上等他的短信递给了伯特兰。「可宝拉和贝琳达小姐也该有她们的乐子。宝拉，你可累得去不得城里了？我带你看看圣诞前夜的纽约。」他又转向沃尔顿小姐接着说，因为他看出宝拉的注意力，正全被伯特兰脸上那读完短信后骤然浮起的、动容的惊讶神色吸走了。「那是一番热闹景象。普天之下，再没有比这更叫人振奋的了——只要一个人有了家、有了要叫他们快活的孩子。」
+可下一刻，他便又是一脸的轻快。「你给我带来了一件圣诞礼物，」他嚷道，「我们便索性把它过成一个真正的圣诞节日吧。这里是头一桩：」说着，他带着往日那种郑重而含笑的神气，把一封一直搁在书房桌上等他的短信递给了伯特兰。「可宝拉和贝琳达小姐也该有她们的乐子。宝拉，你可累得去不得下城了？我带你看看圣诞前夜的纽约。」他又转向沃尔顿小姐接着说，因为他看出宝拉的注意力，正全被伯特兰脸上那读完短信后骤然浮起的、动容的惊讶神色吸走了。「那是一番热闹景象。普天之下，再没有比这更叫人振奋的了——只要一个人有了家、有了要叫他们快活的孩子。」
 
 「一睹过节的喜气，我自然是很愿意的。」贝琳达小姐应允道。宝拉被姨母的嗓音唤回了神，便也快活地附和了她的话。
 
@@ -6994,7 +6986,7 @@ The surprise in Paula's eyes made him smile again. "Will it be a great shock to 
 ===Chinese===
 「我相信您说得对。」宝拉说，「我如今想起来了，有一天我在西塞莉那里消磨一下午，他走进我所在的那个房间，见我那时正独自一人，便坐了下来，用他那古怪而老派的方式，极其突兀地问我：我觉得伯特兰·西尔维斯特这个人如何。我吃了一惊，但还是告诉他，在我认识的年轻人里，他算得最高尚的一个；我又说，倘若一颗良善的心智、一副好心肠、和一段清白的人生也值得看重，那么伯特兰完全有资格赢得他所有亲友同伴的敬重。这位老先生颇为好奇地打量了我一眼，却点了点头，像是颇为满意，只说了一句『我亲爱的，我们这番谈话，不必对任何人提起』，便站起身，缓缓地走出了房间。我那时只当他是对一个与他多少有些生意往来的年轻人，怀着一种并不算不自然的好奇罢了；可如今我才看出，那其中另有深意。」
 
-「他就是把全城翻个遍，怕也再找不出一个比你这般热心的小小的伯特兰的辩护人了。伯特兰欠你的情，只怕比他自己所知道的还多。他一向很有耐心，可他幸福的日子，已经近了。」
+「他就是把全城翻个遍，怕也再找不出一个比你更热心、更替伯特兰说话的小小辩护人了。伯特兰欠你的情，只怕比他自己所知道的还多。他一向很有耐心，可他幸福的日子，已经近了。」
 
 ===Original===
 "And Cicely's! I feel as if I could scarcely wait to see her with this new hope in her eyes. She has kept me without the door of her suspense, but she must let me across the threshold of her happiness."
@@ -7080,7 +7072,7 @@ With a pang of jealous surprise, that, however, failed to betray itself in his s
 次日上午，西尔维斯特先生下楼用早餐时，在书房桌上看见一只精美的匣子，与他前一夜赠给宝拉的那只相仿，却更大些，里面满满盛着花香最为醉人的鲜花。
 「费尔柴尔德（Fairchild）小姐的。」正穿过房间的塞缪尔（Samuel）解释道。
 一阵嫉恨的惊愕刺中西尔维斯特先生，然而那情绪并未在他那一贯沉稳从容的面容上露出来；他走到桌边，拈起系在那件美丽礼物上的名片。他读到的那名字似乎令他一惊；他走开了，拿起报纸，额上罩着一层阴沉的红潮——这红潮直到贝琳达小姐走进房间时仍未褪去。
-「哼！」她的目光一落在屋子正中那件显眼的馈赠上，便立即脱口喊了一声。可她随即记起了自己的身份，上前快活地道了声早安，然而这并不妨碍她的目光怀着不小的满足，频频飘向恩赛恩（Ensign）先生殷勤情意的这一新佐证。
+「哼！」她的目光一落在屋子正中那件显眼的馈赠上，便立即脱口喊了一声。可她随即记起了自己的身份，上前快活地道了声早安，然而这并不妨碍她的目光怀着不小的满足，频频飘向恩赛（Ensign）先生殷勤情意的这一新佐证。
 
 ===Original===
 "Paula is remembered by others than ourselves," remarked Mr. Sylvester, probably observing her glance.
@@ -7093,11 +7085,11 @@ The paper rustled in Mr. Sylvester's grasp, but his voice was composed if not fo
 
 ===Chinese===
 「除我们之外，惦记宝拉的还大有人在。」西尔维斯特先生说道，大概是留意到了她的目光。
-「是的；恩赛恩先生对她可是个十分殷勤的求婚者。」贝琳达小姐简短地回道。「是个模样讨人喜欢的年轻人，」她紧接着又冒出一句；「就许多方面而言，他配得上赢得这门亲事，我该这么说。」
+「是的；恩赛先生对她可是个十分殷勤的求婚者。」贝琳达小姐简短地回道。「是个模样讨人喜欢的年轻人，」她紧接着又冒出一句；「就许多方面而言，他配得上赢得这门亲事，我该这么说。」
 「他可——你是说，他到格罗特韦尔（Grotewell）看过你们？」西尔维斯特先生问道，眼睛盯着手里那张报纸。
 「当然；再会几次面，这事就能定下来了。」
 报纸在西尔维斯特先生手中簌簌作响，但他说话的声音却沉稳、近乎客套：「那么，她对他的殷勤是另眼相看的了？」
-「她把他送的花别在胸前，远远看见他走近，自己便也像一朵花似地亮了起来。倘若由着她不受妨碍地走下去，这件事会如何收场，我几乎毫无疑虑。恩赛恩先生算不上俊美，但听说除了相貌之外，凡是足以让宝拉这般温柔性情的女子幸福的条件，他一应俱全。」
+「她把他送的花别在胸前，远远看见他走近，自己便也像一朵花似地亮了起来。倘若由着她不受妨碍地走下去，这件事会如何收场，我几乎毫无疑虑。恩赛先生算不上俊美，但听说除了相貌之外，凡是足以让宝拉这般温柔性情的女子幸福的条件，他一应俱全。」
 「他是个好人。」西尔维斯特先生低声叹道。
 
 ===Original===
@@ -7124,7 +7116,7 @@ Paula followed her glance, saw the silver box with its wealth of blossoms, and f
 There was a short silence in the room, then Mr. Sylvester rose, and remarking with polite composure, "It is a very pretty remembrance," led the way into the dining-room. Paula with a slow drooping of her head quickly followed, while Miss Belinda brought up the rear, with the look of a successful diplomat.
 
 ===Chinese===
-「恩赛恩先生简直有千里眼。」贝琳达小姐从容地说道。「他怎么会知道你今日要进城，我可猜不透。」
+「恩赛先生简直有千里眼。」贝琳达小姐从容地说道。「他怎么会知道你今日要进城，我可猜不透。」
 「我在上一封信里告诉过他，我很可能会到西尔维斯特先生这里过节。」宝拉坦然地解释道，脸上却慢慢泛起一层越深越浓的红晕，相形之下，她所注目的那些玫瑰再没有什么可夸耀之处。「我那样写，是因为他提议圣诞节到格罗特韦尔来。」
 屋中静了片刻，随后西尔维斯特先生站起身来，以客套而从容的口吻说了一句「这番心意倒是十分可人」，便带头往餐厅走去。宝拉缓缓垂着头，紧随其后，贝琳达小姐殿在最后，一副得意外交家的神情。
 
@@ -7142,7 +7134,7 @@ The end of the meal was a relief to all parties. Miss Belinda went upstairs, tho
 She started, gave him a quick glance, and advanced hurriedly towards the table; but scarcely had she reached it when she paused, turned and hastened over to his side. He was still reading, or appearing to read, but she saw his hand tremble where it grasped the sheet, though his face with its clear cut profile, shone calm and cold against the dark background of the wall beyond.
 
 ===Chinese===
-这一餐的结束，对各方都是一种解脱。贝琳达小姐上了楼，若有所思地摇着她那坚定的脑袋；西尔维斯特先生重新坐下看报，宝拉则走向书房桌上那件等着她赏玩的精巧礼物。可走到一半，她停住了。一种莫名的羞怯攫住了她。有西尔维斯特先生坐在那里，她不敢去触碰这另一个人情意的如此 delicate 的信物。她甚至不知自己是否愿意去碰。她的眼光犹犹豫豫地偷落向地板。忽然，西尔维斯特先生开了口：
+这一餐的结束，对各方都是一种解脱。贝琳达小姐上了楼，若有所思地摇着她那坚定的脑袋；西尔维斯特先生重新坐下看报，宝拉则走向书房桌上那件等着她赏玩的精巧礼物。可走到一半，她停住了。一种莫名的羞怯攫住了她。有西尔维斯特先生坐在那里，她不敢去触碰这另一个人情意的如此精巧的信物。她甚至不知自己是否愿意去碰。她的眼光犹犹豫豫地偷落向地板。忽然，西尔维斯特先生开了口：
 「你怎么不看看你那件漂亮的礼物呢，宝拉？」
 她一惊，飞快地瞥了他一眼，匆匆朝桌子走去；可刚到桌前她又停住了，转过身，快步走到他身旁。他仍在读报，或装作在读，但她看见他握着报纸的手在发抖，尽管他那轮廓分明的侧脸，在身后幽暗墙壁的映衬下，显得冷静而冷淡。
 
@@ -7204,7 +7196,7 @@ Man thinks he is strong, and lays his foundations, raises his walls, and dreams 
 
 人总以为自己是坚强的，便奠定根基、砌起墙垣、梦想着塔楼落成之日的样子，却不曾计算狂风的力量，也不曾提防那暗中漫上来的水——它们往往在那节节高升的建筑未及竣工之前，便把它夷为平地。西尔维斯特先生以一只坚定的手，把全世界所能给予、而那一刻在他看来也最为珍贵、最为美好的那一桩欢乐，从自己心头推开去的时候，他以为这场挣扎已经结束，胜利已经赢到手了。其实它甚至还未开始。待到下一次他与宝拉见面，他便被这一事实猛然惊醒。她刚从斯泰弗森特小姐那里过来，朋友那份自己都未全然领悟的喜悦，映在她脸上，与此同时，还有一种他无法理解的神情——这神情搅动着他、缠住他不放，直到他觉得不能不问一声：在她这短短的拜访里，可还遇见了别的什么旧日相知。
 
-「是的，」她说着，窘迫地红了脸。「恩赛恩先生也在那里，出人意料。」
+「是的，」她说着，窘迫地红了脸。「恩赛先生也在那里，出人意料。」
 
 ===Original===
 It is comparatively easy to restrain your own hand from snatching at a treasure you greatly covet, but it is much more difficult to behold another and a lesser one grasp and carry it away before your eyes. He succeeded in hiding the shadow that oppressed him, but he was constrained to recognize the sharpness of the conflict that was about to be waged in the recesses of his own breast. A conflict, because he knew that a lift of his finger, or a glance of his eye would decide the matter then, while in a week, perhaps, the glamour of a young sunshiny love, would have worked its inevitable result, and the happiness that had so unexpectedly startled upon him in his monotonous and sombre path, would have wandered forever out of his reach.
@@ -7228,7 +7220,7 @@ With this glorious woman at his side, life would be new indeed, and if new why n
 Meanwhile, society with its innumerable demands, had drawn the beautiful young girl within its controlling grasp. She must go here, she must go there; she must lend her talents to this, her beauty to that. Before she had decided whether she ought to remain in the city a week, two had flown by, and in all this time Mr. Ensign had been ever at her side, brightening in her own despite, hours which might else have been sad, and surrounding her difficult path with proofs of his silent and wary devotion. A golden net seemed to be closing around her, and, though as yet, she had given no token of a special recognition of her position, Miss Belinda betrayed by the uniform complacence of her demeanor, that she for one regarded the matter as effectually settled.
 
 ===Chinese===
-与此同时，社交界那无数的召唤，已把这个美丽的少女攥进了它无所不在的掌心。她得到这里去，她得到那里去；她的才华要借给这一桩，她的美貌要借给那一桩。她还未拿定主意自己究竟要不要在城里再留一周，两周便已飞逝而过；而在所有这段日子里，恩赛恩先生始终伴随在她身侧，将她那些本可能愁闷的时辰——纵然她并不情愿——一一照得亮堂堂的，又以他那无声而警觉的殷勤，处处为她艰难的路途铺下凭据。一张金色的网似乎正在她四周合拢；而贝琳达小姐呢，虽然宝拉至今未对她这份处境有丝毫特别的首肯表示，却以一种始终如一的怡然神色，泄露了她至少是把这事看作已经定下了的。
+与此同时，社交界那无数的召唤，已把这个美丽的少女攥进了它无所不在的掌心。她得到这里去，她得到那里去；她的才华要借给这一桩，她的美貌要借给那一桩。她还未拿定主意自己究竟要不要在城里再留一周，两周便已飞逝而过；而在所有这段日子里，恩赛先生始终伴随在她身侧，将她那些本可能愁闷的时辰——纵然她并不情愿——一一照得亮堂堂的，又以他那无声而警觉的殷勤，处处为她艰难的路途铺下凭据。一张金色的网似乎正在她四周合拢；而贝琳达小姐呢，虽然宝拉至今未对她这份处境有丝毫特别的首肯表示，却以一种始终如一的怡然神色，泄露了她至少是把这事看作已经定下了的。
 
 ===Original===
 The success which Bertram had met in his first visit at Mr. Stuyvesant's, was not the least agitating factor in this fortnight's secret history. He was too much a part of the home life at Mr. Sylvester's, not to make the lightest thrill of his frank and sensitive nature felt by all who invaded its precincts. And he was in a state of repressed expectancy at this time, that unconsciously created an atmosphere about him of vague but restless excitement. The hearts of all who encountered his look of concentrated delight, must unconsciously beat with his. A strain sweeter than his old-time music was in his voice. When he played upon the piano, which was but seldom, it was as if he breathed out his soul before the holy images. When he walked, he seemed to tread on air. His every glance was a question as to whether this great joy, for which he had so long and patiently waited, was to be his?
@@ -7252,7 +7244,7 @@ Suddenly there came an evening when the force of the spell that held all these v
 "The wealth of the Indies is slipping from my grasp," was his passionate exclamation, as he rode through the lighted streets. "I cannot see it go; if she can care more for me than for this sleek, merry-hearted young fellow, she shall. I know that my love is to his, what the mighty ocean is to a placid lake, and with such love one ought to be panoplied as with resisting steel."
 
 ===Chinese===
-忽然间，到了这样一个夜晚：那把所有这些各各不同的心都锁住的咒语之力，终于绷断。那是斯泰弗森特小姐一位女友家中将要举办的一场极雅致的私家晚会的夜晚。伯特兰已正式取得西塞莉父亲的允准，充任女儿的伴护，这件事一下子把他从一个满怀指望的梦中人，变成了一个下定决心要开口、要当场知晓自己命运的男人。宝拉也已应承在晚会里出演一个节目；眼看她那装束得纤巧动人的身影，与恩赛恩先生一同出门而去，这便是西尔维斯特先生心胸之中那暗暗涨起、缓缓汇集的潮水里，最后落下的一滴。于是，借着他整个决断天性的一朝倾泻，他迈步上楼，换上晚装，从容地跟着他们，往他们前去的地方去了。
+忽然间，到了这样一个夜晚：那把所有这些各各不同的心都锁住的咒语之力，终于绷断。那是斯泰弗森特小姐一位女友家中将要举办的一场极雅致的私家晚会的夜晚。伯特兰已正式取得西塞莉父亲的允准，充任女儿的伴护，这件事一下子把他从一个满怀指望的梦中人，变成了一个下定决心要开口、要当场知晓自己命运的男人。宝拉也已应承在晚会里出演一个节目；眼看她那装束得纤巧动人的身影，与恩赛先生一同出门而去，这便是西尔维斯特先生心胸之中那暗暗涨起、缓缓汇集的潮水里，最后落下的一滴。于是，借着他整个决断天性的一朝倾泻，他迈步上楼，换上晚装，从容地跟着他们，往他们前去的地方去了。
 
 「印度的全部财富正从我手里溜走。」马车驶过灯火辉煌的街道时，他这样激情难抑地喊出声来。「我不能眼睁睁看着它走；只要她对我的情意能胜过对这个油头滑脑、心思快活的年轻人的，她便会是我的。我知道我的爱比起他的爱，正如浩瀚的大洋比起一泓平静的湖水；既有这般的爱相护，一个人便该如披着一身拒敌的钢甲。」
 
@@ -7312,13 +7304,13 @@ Well, for a smile it certainly does credit to his wit, but one cannot live upon 
 Mr. Sylvester drew a deep breath and let his eyes fall, when suddenly a hum ran through the audience about him, and looking quickly up, he beheld Mr. Ensign dressed in full cavalier costume, standing behind the musing maiden with a half merry, half tender gleam upon his face, that made the thickly beating heart of his rival shrink as if clutched in an iron vise. What followed, he heard as we do the words of a sentence read to us from the judge's seat. The cavalier spoke first and a thousand dancing colors seemed to flash in the merry banter that followed.
 
 ===Chinese===
-西尔维斯特先生深深吸了一口气，垂下了眼帘，忽然一阵嗡嗡的低语从他四围的听众里传开，他急忙抬眼一望，只见恩赛恩先生一身十足的骑士装束，立在那位出神的少女身后，脸上带着一抹半是戏谑、半是柔情的微光，这微光直叫他这位对手怦怦急跳的心紧缩起来，仿佛被一只铁钳攥住了。其后所发生的一切，他听在耳中，正如我们听法官座上宣读给我们听的一句判词。那骑士先开了口，接着那一番俏皮的打趣里，似乎闪过一千种跳动的色彩。
+西尔维斯特先生深深吸了一口气，垂下了眼帘，忽然一阵嗡嗡的低语从他四围的听众里传开，他急忙抬眼一望，只见恩赛先生一身十足的骑士装束，立在那位出神的少女身后，脸上带着一抹半是戏谑、半是柔情的微光，这微光直叫他这位对手怦怦急跳的心紧缩起来，仿佛被一只铁钳攥住了。其后所发生的一切，他听在耳中，正如我们听法官座上宣读给我们听的一句判词。那骑士先开了口，接着那一番俏皮的打趣里，似乎闪过一千种跳动的色彩。
 
 ===Original===
 That was not all, but it was all that Mr. Sylvester heard. Hastily retreating, he went out into the corridor and ere long found himself in the conservatory. He felt shaken; felt that he could not face all this unmoved. He knew he had been gazing at a play; that because this Florentine maiden looked at her lover with coyness, gentleness, tenderness perhaps, it did not follow that she, his Paula, loved the real man behind this dashing cavalier. But the possibility was there, and in his present frame of mind could not be encountered without pain. He dared not stay where men's eyes could follow him, or women's delicate glances note the heaving of his chest.
 
 ===Chinese===
-那还并不是全部，可那已是西尔维斯特先生所听见的全部了。他匆匆退了出来，走到走廊上，不久便发现自己已身在花房之中。他觉得自己在发抖；觉得自己无法心如止水地面对这一切。他明白自己方才凝望的不过是一出戏；这位佛罗伦萨少女以含羞、温柔、也许是柔情的眼光看向她的恋人，并不就等于——他的宝拉——会爱上这位神气活现的骑士背后那个真实的男子。可那种可能性毕竟摆在那里，而以他此刻的心境，要去面对它，便不能不痛。他不敢再留在那种地方，让男人们的目光追着他、让女人们那细腻的瞥视留意到他胸口的起伏。
+那还并不是全部，可那已是西尔维斯特先生所听见的全部了。他匆匆退了出来，走到走廊上，不久便发现自己已身在花房之中。他觉得自己在发抖；觉得自己无法心如止水地面对这一切。他明白自己方才凝望的不过是一出戏；这位佛罗伦萨少女以含羞、温柔、也许是柔情的眼光看向她的恋人，并不就等于她——他的宝拉——会爱上这位神气活现的骑士背后那个真实的男子。可那种可能性毕竟摆在那里，而以他此刻的心境，要去面对它，便不能不痛。他不敢再留在那种地方，让男人们的目光追着他、让女人们那细腻的瞥视留意到他胸口的起伏。
 
 ===Original===
 He had in the last three hours given himself over so completely to hope. He realized it now though he would not have believed it before. With man's usual egotism he had felt that it was only necessary for him to come to a decision, to behold all else fall out according to his mind. He had forgotten for the nonce the power of a youthful lover, eager to serve, ready to wait, careful to press his way at every advantage. He could have cursed himself for the folly of his delay, as he strode up and down among the flowering shrubs in the solitude which the attractions of the play created.
@@ -7340,7 +7332,7 @@ A vigorous clapping, followed by a low gush of music, woke him at last to the re
 Bertram was speaking ordinary words no doubt, words suited to the occasion and the time, but his voice was attuned to the beatings of his long repressed heart, while the bend of his proud young head and the glance of his yearning eye were more eloquent than speech, of the leaning of his whole nature in love and protection towards the dainty, flushing creature at his side. It was a sight to make old hearts young and a less happy lover sick with envy. In spite of his gratification at his nephew's success, Mr. Sylvester's brow contracted, and it was with difficulty he could subdue himself into the appearance of calm benevolence necessary to pass them with propriety. Had it been Paula and Mr. Ensign!
 
 ===Chinese===
-伯特兰所说的无疑都是些寻常话语，与此时此地相称的话；可他的嗓音，已调到了他那颗久受压抑的心的搏动之上，而他那只肯俯就的年轻的头颅一弯、那渴盼的目光一转，都比言语更有雄辩之力，道尽了他整个天性朝着爱与守护、朝着他身边那个纤巧而涨红了脸的可人儿那一面的倾侧。这是一幅叫老迈之心返老还童、叫不那么如意恋人妒得心头发酸的情景。纵然他为侄儿的得手而感到欣慰，西尔维斯特先生的眉头还是皱了起来；他费了好大的劲，才把自己强压下去，强压出那副要得体地从他们身旁走过所必需的、平静而慈和的神色。倘若那是宝拉和恩赛恩先生呢！
+伯特兰所说的无疑都是些寻常话语，与此时此地相称的话；可他的嗓音，已调到了他那颗久受压抑的心的搏动之上，而他那只肯俯就的年轻的头颅一弯、那渴盼的目光一转，都比言语更有雄辩之力，道尽了他整个天性朝着爱与守护、朝着他身边那个纤巧而涨红了脸的可人儿那一面的倾侧。这是一幅叫老迈之心返老还童、叫不那么如意恋人妒得心头发酸的情景。纵然他为侄儿的得手而感到欣慰，西尔维斯特先生的眉头还是皱了起来；他费了好大的劲，才把自己强压下去，强压出那副要得体地从他们身旁走过所必需的、平静而慈和的神色。倘若那是宝拉和恩赛先生呢！
 
 ===Original===
 He did not know how it was that he managed to find her at last. But just as he was beginning to realize that wisdom demanded his departure from this scene, he suddenly came upon her sitting with her face turned toward the crowd and waiting—for whom? He had never seen her look so beautiful, possibly because he had never before allowed himself to gaze upon her with a lover's eyes. She had exchanged her piquant Roman costume for the pearl gray satin in which Ona had delighted to array her, and its rich substance and delicate neutral tint harmonized well with the amber brocade of the curtain against which she sat.
@@ -7372,7 +7364,7 @@ But he had not taken two steps before he paused. Mr. Ensign was approaching.
 "You utter a deeper truth than you realize," returned that gentleman, with a grave emphasis meant rather for her ears than his. "It is the curse of mortals to overrate their strength in the face of great temptations. I am no exception to the rule." And with a second bow that included this apparently triumphant lover within its dignified sweep, he calmly proceeded upon his way, and in a few moments had left the house.
 
 ===Chinese===
-可他还没走上两步，便停住了脚。恩赛恩先生正朝这边走来。
+可他还没走上两步，便停住了脚。恩赛先生正朝这边走来。
 
 「西尔维斯特先生！您比故事里那位老婆子还糟——她口口声声说自己不肯、说什么也不会有人劝得动她去——结果*去*了。」
 
@@ -7382,7 +7374,7 @@ But he had not taken two steps before he paused. Mr. Ensign was approaching.
 Mr. Ensign, who for all his careless disposition, was quick to recognize depths in others, stared after his commanding figure until he had disappeared, then turned and looked at Paula. Why did his heart sink, and the lights and joy and promise of the evening seem to turn dark and shrivel to nothing before his eyes!
 
 ===Chinese===
-恩赛恩先生虽说性情随和，却素来机敏，最善于识别旁人身上那种深邃之处；他目送那威严的身影，直至其消失不见，才转过头来看着宝拉。为什么他的心为之一沉，为什么今夜那一片灯火、那一片欢欣、那一片应许，在他眼前竟仿佛一下子暗下去、缩成乌有！
+恩赛先生虽说性情随和，却素来机敏，最善于识别旁人身上那种深邃之处；他目送那威严的身影，直至其消失不见，才转过头来看着宝拉。为什么他的心为之一沉，为什么今夜那一片灯火、那一片欢欣、那一片应许，在他眼前竟仿佛一下子暗下去、缩成乌有！
 
 ## XXXIII Two Letters / 三十三 两封信
 
@@ -7443,7 +7435,7 @@ It was a compactly written note and ran thus:
 ===Chinese===
 那是一封字迹密密的短笺，写道：
 
-> 「人在极度紧张或激动的当口所作所为，并非总是难辞其咎。但若事后再三思量，发觉自己出言生硬，或行事失当，便有责任去补救自己的过错；我之所以写下这封短笺，正因如此。宝拉，我爱你；不再是从前那一种如父的渴念、护持的欣悦，而是炽烈的、渴切的、毫无保留的，倾尽我这份多历失意的一生之全力；是一个男人那般的爱——对这个男人，世间已消散净尽，只余其一物存焉，而那是一 个女子。今夜，我已将这一切表露得太露骨了。我无权惊吓或胁迫你那温柔的灵魂，去缔结一种日后或会拘束了你、教你不快的牵系；你若能自由地爱我，不再频频回望身后那一位更年轻的爱人，便请知悉：你所能赐予我的一切，皆比不上我渴望从我心的深处尽情倾注于你的那一片爱与情之海。但若另一个人已赢得了你过多的芳心，使你无力对我这一番恳求作一无二的回答，那么，凭你天性里那一切的纯洁与天真，便请忘却我曾以任何比父亲之言更热些的言语，惊扰了过往，搅动了眼前。
+> 「人在极度紧张或激动的当口所作所为，并非总是难辞其咎。但若事后再三思量，发觉自己出言生硬，或行事失当，便有责任去补救自己的过错；我之所以写下这封短笺，正因如此。宝拉，我爱你；不再是从前那一种如父的渴念、护持的欣悦，而是炽烈的、渴切的、毫无保留的，倾尽我这份多历失意的一生之全力；是一个男人那般的爱——对这个男人，世间已消散净尽，只余其一物存焉，而那是一个女子。今夜，我已将这一切表露得太露骨了。我无权惊吓或胁迫你那温柔的灵魂，去缔结一种日后或会拘束了你、教你不快的牵系；你若能自由地爱我，不再频频回望身后那一位更年轻的爱人，便请知悉：你所能赐予我的一切，皆比不上我渴望从我心的深处尽情倾注于你的那一片爱与情之海。但若另一个人已赢得了你过多的芳心，使你无力对我这一番恳求作一无二的回答，那么，凭你天性里那一切的纯洁与天真，便请忘却我曾以任何比父亲之言更热些的言语，惊扰了过往，搅动了眼前。
 
 ===Original===
 > "I shall not meet you at breakfast and possibly not at dinner tomorrow, but when evening comes I shall look for my soul's dearer and better half, or my childless manhood's nearest and most cherished friend, as God pleaseth and your own heart and conscience shall decree.
@@ -7541,7 +7533,7 @@ Miss Belinda shook her head, and pushing the girl gently away, hurriedly arose a
 
 「不晓得；但我有理由相信那是与生意上的事相关的，因为再没别的什么，能把奥娜表姐惹到哪怕半分不悦。」
 
-「我不喜欢那一个说法，*生意上的事*；它一如「慈善」，所能遮盖的，实在太多。你自己可曾对西尔维斯特先生有过什么疑虑么？」
+「我不喜欢那一个说法，*生意上的事*；它一如『慈善』，所能遮盖的，实在太多。你自己可曾对西尔维斯特先生有过什么疑虑么？」
 
 ===Original===
 "Ah, you touch me to the quick, aunt. I may have had my doubts, but when I look back on the past, I cannot see as they have any very substantial foundation. Supposing, aunt, that he has been merely unfortunate, and I should live to find that I had discarded one whose heart was darkened by nothing but sorrow? I should never forgive myself, nor could life yield me any recompense that would make amends for a sacrifice so unnecessary."
@@ -7585,7 +7577,7 @@ And Miss Belinda remembering his words on the occasion of his first proposal to 
 ===Chinese===
 「您去同西尔维斯特先生谈，又谈这样一个话题！噢，我可受不住。恕我直言，姨母，可我想，我对他心绪的顾惜，更甚于对我自己的。倘若他那桩秘密，能在半个钟头的谈话里被探听出来，那么除了我之外，再无旁人应当去听它。并且我相信是探得出的。」她虔敬地低声道；「他于我何等温柔，断不会任我蒙着眼走入任何一条我曾为之忧虑的小径。我若问他：无论在上帝面前、还是在人面前，可有任何正当的因由，使我不该将自己全部的信赖与倾心许给他——那么，他必会老老实实地回答我，哪怕如此一来，便毁了他的指望？」
 
-「你对身为他爱人、亦为你幸福守护者的他，其端正磊落，竟信得到这般地步？」
+「你对他身为爱人、亦为你幸福守护者的端正磊落，竟信得到这般地步？」
 
 「姨母您信不过么？」
 
@@ -7611,7 +7603,7 @@ Miss Belinda blushed, and drew her niece fondly towards her. "You are right," sa
 And with a final embrace, in which Miss Belinda allowed herself to let fall some few natural tears of disappointment, she dismissed the young girl to her task.
 
 ===Chinese===
-贝琳达小姐红了一下脸，怜爱地将侄女揽到怀里。「你说得对，」她说，「我一心盼你幸福的这份心切，竟把我引到了错处。坦诚是一切真爱之中最高贵的附丽，断不可为了一己权宜之计而牺牲。你所打算回绝恩赛先生的那一封信，必须即刻给他送去。」
+贝琳达小姐红了一下脸，怜爱地将外甥女揽到怀里。「你说得对，」她说，「我一心盼你幸福的这份心切，竟把我引到了错处。坦诚是一切真爱之中最高贵的附丽，断不可为了一己权宜之计而牺牲。你所打算回绝恩赛先生的那一封信，必须即刻给他送去。」
 
 说着，她又最后地拥了拥她，在这一抱之间，贝琳达小姐由不得自己，为着这一份失望，落下了几滴出于常情的泪来；随后便将这少女打发去办她那一桩差使了。
 
@@ -7902,7 +7894,7 @@ The expression which had made Mr. Sylvester's brow so terrible had vanished, but
 ===Chinese===
 西尔维斯特先生居高临下地逼视着他的侄子，面上一副神情，即便在他那张威严刚毅的脸上，也是极少有人见过的。
 「你这是什么意思？」他问道，嗓音如号角一般响彻整个房间。
-伯特兰浑身一颤，一时间惊愕地呆立当场，那动辄上涌的红潮以灼热的绯色漫过他的额头。「我的意思是，」他结结巴巴地说，好不容易才重新镇定下来，「今天斯泰弗森特先生到银行去开他那只私人保险箱时，不但发现箱锁已被人动过手脚，而且箱中所放的钱款与贵重物品，共计约有十二百元之数，不翼而飞了。」
+伯特兰浑身一颤，一时间惊愕地呆立当场，那动辄上涌的红潮以灼热的绯色漫过他的额头。「我的意思是，」他结结巴巴地说，好不容易才重新镇定下来，「今天斯泰弗森特先生到银行去开他那只私人保险箱时，不但发现箱锁已被人动过手脚，而且箱中所放的钱款与贵重物品，共计约有一千二百美元之数，不翼而飞了。」
 「什么？」
 方才令西尔维斯特先生额头那样可怖的神情已经褪去，可他的惊愕仍留存未消。
 「这不可能，」他断言道。「我们的金库看管得极为严密，绝不会发生这等事。是他弄错了；此类的盗窃若要得手而不被发觉，根本不可能。」
@@ -7961,10 +7953,10 @@ The tone in which this was uttered made Bertram look up. "You agree with me, the
 「不会。」
 「清晨时分，他与那只存放保险箱的金库独处一两个钟头！」
 「是的，三年来一直如此。霍普古德简直就是诚实本人的化身。」
-「福尔杰、杰瑟普和沃森也一样的诚实。」伯特兰着重地大声道。
+「福尔杰、杰萨普和沃森也一样的诚实。」伯特兰着重地大声道。
 「是的，」他的叔父以同样的着重承认道。
 「这是一桩奇事，」伯特兰断言道；「而且我怕，这是一桩会把我毁了的奇事。」
-「胡说！」西尔维斯特先生颇为不耐烦地脱口而出；「此刻毫无理由得出这等结论。银行里若是有贼，那贼总能查出来；倘若这案子是外人作的，他也仍有被揪出的可能。纵然揪不出来，纵然这桩疑案永远不得其解，你还有你的名声呢，伯特兰——你那名声与你那几位同僚一样毫无瑕疵，我们一向视他们为不容置疑之人。像斯泰弗森特先生这样一位善于识人的人，绝不会仅仅因为发生了一桩离奇的罪案——而他又仅仅因为职务所处之便有可能牵涉其中——便给一个人定罪。你大可以说，杰瑟普、福尔杰和沃森——是啊，或者我自己，在那种情形下也同样会失去他的信任。他们都在银行里，又是常常要到金库去的。」
+「胡说！」西尔维斯特先生颇为不耐烦地脱口而出；「此刻毫无理由得出这等结论。银行里若是有贼，那贼总能查出来；倘若这案子是外人作的，他也仍有被揪出的可能。纵然揪不出来，纵然这桩疑案永远不得其解，你还有你的名声呢，伯特兰——你那名声与你那几位同僚一样毫无瑕疵，我们一向视他们为不容置疑之人。像斯泰弗森特先生这样一位善于识人的人，绝不会仅仅因为发生了一桩离奇的罪案——而他又仅仅因为职务所处之便有可能牵涉其中——便给一个人定罪。你大可以说，杰萨普、福尔杰和沃森——是啊，或者我自己，在那种情形下也同样会失去他的信任。他们都在银行里，又是常常要到金库去的。」
 
 ===Original===
 "None of those gentlemen want to marry his daughter," murmured Bertram. "It is not the director I fear, but the father. I have so little to bring her. Only my character and my devotion."
@@ -7992,7 +7984,7 @@ The young man drew a deep breath and leaned back in his chair. Mr. Sylvester wat
 "I thought of the only business that seemed to concern me then, and starting still farther back, surveyed him with surprise. 'I don't know you,' said I; 'what business can you have with me?' 'Will you step into some place where it is warm and find out?' he asked, shivering in his thin cloak, but not abating a jot of his eagerness. 'Go on before me,' said I, 'and we will see.' He complied at once, and in this way we reached Beale's Coffee-Room, where we went in. 'Now,' said I, 'out with what you have to say and be quick about it. I have no time to listen to nonsense and no heart to attend to it.' His eye brightened; he did not cast a glance at the smoking victuals about him, though I knew he was hungry as a dog. 'It is no nonsense,' said he, 'that I have to communicate to you.' And then I saw he had once been a gentleman. 'For two years and a half have I been searching for you,' he went on, 'in order that I might recall to your mind a little incident. You remember the afternoon of February, the twenty-fifth, two years ago?'
 
 ===Chinese===
-「我登时想起唯一一桩看来与我切身相关的事来，便又向后退了几步，惊讶地打量着他。『我并不认得你，』我说；『你能与我有什么买卖？』「你愿不愿进一家暖和的地方去，再弄个明白？」他问，单薄的斗篷里冻得直打哆嗦，可那股急切之情却分毫未减。『你前面走，』我说，『我们再作计较。』他当即依言而行，就这样我们来到了比尔的咖啡室，走了进去。『好了，』我说，『把你要说的痛痛快快倒出来，越快越好。我没工夫听废话，也没心肠听。』他的眼睛一亮；他一眼也不曾向四周那些热气腾腾的吃食瞟去，尽管我知道他饿得像条狗一样。『我要告诉你的，』他说，『可绝不是废话。』就在那一刻我看出来，他从前也曾是个上流人。『两年半了，我一直在寻你，』他接着说，『好把一桩小小的旧事重新提到你的心头。你还记得两年前，二月二十五那天下午吗？』
+「我登时想起唯一一桩看来与我切身相关的事来，便又向后退了几步，惊讶地打量着他。『我并不认得你，』我说；『你能与我有什么买卖？』『你愿不愿进一家暖和的地方去，再弄个明白？』他问，单薄的斗篷里冻得直打哆嗦，可那股急切之情却分毫未减。『你前面走，』我说，『我们再作计较。』他当即依言而行，就这样我们来到了比尔的咖啡室，走了进去。『好了，』我说，『把你要说的痛痛快快倒出来，越快越好。我没工夫听废话，也没心肠听。』他的眼睛一亮；他一眼也不曾向四周那些热气腾腾的吃食瞟去，尽管我知道他饿得像条狗一样。『我要告诉你的，』他说，『可绝不是废话。』就在那一刻我看出来，他从前也曾是个上流人。『两年半了，我一直在寻你，』他接着说，『好把一桩小小的旧事重新提到你的心头。你还记得两年前，二月二十五那天下午吗？』
 
 ===Original===
 "'No,' said I, in great surprise, for his whole countenance was flushed with expectancy. 'What was there about that day that I should remember it?' He smiled and bent his face nearer to mine. 'Don't you recollect a little conversation you had in a small eating-house in Dey Street, with a gentleman of a high-sounding voice to whom you were obliged continually to say 'hush!'" I stared at the man, as you may believe, with some notion of his being a wandering lunatic. 'I have never taken a meal in any eating-house in Dey Street,' I declared, motioning to a waiter to approach us. The man observing it, turned swiftly upon me. 'Do you think I care for any such petty *fuss* as that?' asked he, indicating the rather slightly built man I had called to my rescue, while he covertly studied my face to observe the effect of his words.
@@ -8014,13 +8006,13 @@ The young man drew a deep breath and leaned back in his chair. Mr. Sylvester wat
 "My curiosity was roused by this time and I said yes. If this was a plot to extort money from me, it was undeniably better for me to know upon just what foundations it rested. I thought the man looked surprised, but with an aplomb difficult to believe assumed, he went on to say, 'The voices gave me my only means of judging of the age, character, or position of the men conversing, but I have a quick ear, and my memory is never at fault. From the slow, broken, nervously anxious tone of one of the men, I made up my mind that he was elderly, hard up, and not over scrupulous; the other voice was that of a gentleman, musical and yet pronounced, and not easily forgotten, as you see, sir. The first words I heard aroused me and convinced me it was worth while to listen. They were uttered by the gentleman.' 'You come to me with such a dirty piece of business! What right have you to suppose I would hearken to you for an instant!' 'The right,' returned the other, 'of knowing you have not been above doing dirty work in your life time.' The partition creaked at that, as though one of the two had started forward, but I didn't hear any reply made to this strange accusation. 'Do you think,' the same voice went on, 'that I do not know where the five thousand dollars came from which you gave me for that first speculation? I knew it when I took it, and if I hadn't been sure the operation would turn out fortunately, you would never have been the man you are today. It came out of funds entrusted to you, and was not the gift of a relative as you would have made me believe.' 'Good heaven!' exclaimed the other, after a silence that was very expressive just then and there, 'and you let me—' 'Oh we won't go into that,' interrupted the less cultivated voice. 'All you wanted was a start, to make you the successful man you have since become. I never worried much about morals, and I don't worry about them now, only when you say you won't do a thing likely to make my fortune, just because it is not entirely free from reproach, I say, remember what I know about you, and don't talk virtue to me.'
 
 ===Chinese===
-「到这时我的好奇心已被勾起，便答了声愿意。倘若这是冲着我来讹钱的圈套，那么弄清它究竟立在什么样的根基之上，对我而言无疑是更为有利的。我看那人的神色似乎有些诧异，可他却以一种令人难以置信的厚颜从容接着说道：『那两人的嗓音是我判断他们年岁、品性与身份的唯一依据，好在我耳力灵锐，记性也从不出错。从其中一人那缓慢、断续、神经质般焦灼的腔调，我断定他年事已高、手头拮据、行事也并非顶讲究；另一人的嗓音则是位绅士的嗓音，悦耳而又斩截，并不易于忘怀——这您也看得出来，先生。我所听到的头几句话便叫我警觉起来，也让我深信值得一听。那几句话是那位绅士说的。』「你带着这么一桩肮脏的买卖来找我！你凭什么以为我会听你哪怕片刻！」『凭的是，』另一位答道，『我知道你平生也并非不曾干过龌龊的勾当。』隔板在那里头嘎吱一响，仿佛两人之中有一人猛地向前一扑，可我没听见这一句古怪的指控有什么回音。『你以为，』仍是方才那个嗓音接着说，『我不知道你给我做头一桩投机的那五千块钱是从哪儿来的吗？我接那钱的时候便知道，要不是有把握这桩买卖能成事，你绝不会有今日这般的局面。那钱是从托付给你的款项里挪出来的，并非像你哄我相信的那样，是哪位亲戚的赠与。』『天哪！』另一位沉默了片刻才失声喊道——那阵沉默在彼时彼地颇有意谓——『你竟由着我——』『噢，这个我们不提了，』那个教养较差的嗓音打断道。『你想要的不过是个发家的由头，好叫你成为日后那样一个成功之人。我从不太把道德放在心上，如今也不放在心上，只是当你说你不肯做一桩能叫我发财的事、仅仅因为这事的并非全然无可指摘之时，我便要说，你且记着我知道你的那些底细，莫要跟我谈什么操守。』」
+「到这时我的好奇心已被勾起，便答了声愿意。倘若这是冲着我来讹钱的圈套，那么弄清它究竟立在什么样的根基之上，对我而言无疑是更为有利的。我看那人的神色似乎有些诧异，可他却以一种令人难以置信的厚颜从容接着说道：『那两人的嗓音是我判断他们年岁、品性与身份的唯一依据，好在我耳力灵锐，记性也从不出错。从其中一人那缓慢、断续、神经质般焦灼的腔调，我断定他年事已高、手头拮据、行事也并非顶讲究；另一人的嗓音则是位绅士的嗓音，悦耳而又斩截，并不易于忘怀——这您也看得出来，先生。我所听到的头几句话便叫我警觉起来，也让我深信值得一听。那几句话是那位绅士说的。』『你带着这么一桩肮脏的买卖来找我！你凭什么以为我会听你哪怕片刻！』『凭的是，』另一位答道，『我知道你平生也并非不曾干过龌龊的勾当。』隔板在那里头嘎吱一响，仿佛两人之中有一人猛地向前一扑，可我没听见这一句古怪的指控有什么回音。『你以为，』仍是方才那个嗓音接着说，『我不知道你给我做头一桩投机的那五千块钱是从哪儿来的吗？我接那钱的时候便知道，要不是有把握这桩买卖能成事，你绝不会有今日这般的局面。那钱是从托付给你的款项里挪出来的，并非像你哄我相信的那样，是哪位亲戚的赠与。』『天哪！』另一位沉默了片刻才失声喊道——那阵沉默在彼时彼地颇有意谓——『你竟由着我——』『噢，这个我们不提了，』那个教养较差的嗓音打断道。『你想要的不过是个发家的由头，好叫你成为日后那样一个成功之人。我从不太把道德放在心上，如今也不放在心上，只是当你说你不肯做一桩能叫我发财的事、仅仅因为这事并非全然无可指摘之时，我便要说，你且记着我知道你的那些底细，莫要跟我谈什么操守。』」
 
 ===Original===
 "'I am rightly punished,' came from the other, in a tone that proved him to be a man more ready to do a wrong thing than to face the accusation of it. 'If I ever did what you suppose, the repentance that has embittered all my success, and the position in which you have this day placed me, is surely an ample atonement.' 'Will you do what I request?' inquired the other, giving little heed to this expression of misery, of which I on the contrary took special heed. 'No,' was the energetic reply; 'because I am not spotless it is no sign that I will wade into filth. I will give you money as I have done scores of times before, but I will lend my hand to no scheme which is likely to throw discredit on me or mine. Were you not connected to me in the way in which you are—' 'You would pursue the scheme,' interrupted the other; 'it is because you know that I cannot talk, that you dare repudiate it. Well I will go to one—' 'You shall not,' came in short quick tones, just such tones as you used to me, sir, when we first entered this room. 'You shall leave the country before you do anything more, or say anything more, to compromise me or yourself. I may have done wrong in my day, but that is no reason why I should suffer for it at your hands, tempter of youth, and deceiver of your own flesh and blood! *You* shall never bring back those days to me again; they are buried, and have been stamped out of sight by many an honest dealing since, and many as I trust before God, good and sterling action. I have long since begun a new life; a life of honor, and pure, if successful, dealing. Not only my own happiness, but that of one who should be considered by you, depends upon my maintaining that life to the end, unshadowed by unholy remembrances, and unharrassed by any such proffers as you have presumed to make to me here today. If you want a few thousand dollars to leave the country, say so, but never again presume to offend my ears, or those of anyone else we may know, with any such words as you have made use of today.' And the spiritless creature subsided, sir, and said no more to that rich, honored, and successful man who was so sensitive to even the imputation of guilt.
 
 ===Chinese===
-「『我这是自作自受，』另一位说道，语调之中表明他这个人宁愿做下错事，也不愿直面别人对此的指斥。『若我果真做过你所揣度的那等事，那么令我一切成功都染上苦味的悔恨，再加上你今日把我逼入的境地，想来已是够充分的赎罪了。』「你愿不愿做我所求之事？」另一位追问道，对这一番痛苦之辞全不在意，我倒是恰恰相反，格外留了心。『不，』是斩钉截铁的回答；『我纵非白璧无瑕，也并不表示我便肯涉足污浊。我可以给你钱，正如我从前几十次所做的那样，但我绝不会把一只手伸进任何可能使我和我家人蒙羞的勾当里。要不是你与我有着如今这层关系——』「你便会着手那桩勾当，」另一位打断道；「正是因为你知道我开不得口，你才敢把它推个一干二净。好，我便去找一个——」「你休想，」几个短促而凌厉的字眼冲了过来，正是您，先生，初次进这间屋子之时用来对付我的那种字眼。「在做下任何更多之事、说出任何更多之话、连累我又或连累你自己之前，你得先离开这个国家。我平生或曾有过不是，可这并不是我便该在你手里为此吃苦头的理由，你这引诱少年入歧途的人，你这蒙骗自己亲骨肉的人！*你*休想再把那些日子重新带回我的眼前；它们早已埋葬，早已被此后的许多次清白交易，以及许多次——我在上帝面前敢说是——善良而敦实的行为踩入地下，不见天日。我早已开始了新的生活；一种体面的生活，纵然谈得上成功，也清清白白。不仅是我的幸福，还有一个——本也该被你记挂的人——的幸福，都系于我把这种生活维持到底，不为不洁的回忆投下阴影，也不受你今日在此竟敢向我提出的这等提议所滋扰。若是你想要几千块钱离开这个国家，你只管开口，可你休想再放肆地用你今日所说的这等话，来冒犯我的耳朵，或冒犯任何我们可能认识之人的耳朵。」那个毫无骨气的人便偃旗息鼓了，先生，再没对那个富有、受人敬重、功成名功、却连一丝罪名的影都忌惮万分的男人多说半个字。」
+「『我这是自作自受，』另一位说道，语调之中表明他这个人宁愿做下错事，也不愿直面别人对此的指斥。『若我果真做过你所揣度的那等事，那么令我一切成功都染上苦味的悔恨，再加上你今日把我逼入的境地，想来已是够充分的赎罪了。』『你愿不愿做我所求之事？』另一位追问道，对这一番痛苦之辞全不在意，我倒是恰恰相反，格外留了心。『不，』是斩钉截铁的回答；『我纵非白璧无瑕，也并不表示我便肯涉足污浊。我可以给你钱，正如我从前几十次所做的那样，但我绝不会把一只手伸进任何可能使我和我家人蒙羞的勾当里。要不是你与我有着如今这层关系——』『你便会着手那桩勾当，』另一位打断道；『正是因为你知道我开不得口，你才敢把它推个一干二净。好，我便去找一个——』『你休想，』几个短促而凌厉的字眼冲了过来，正是您，先生，初次进这间屋子之时用来对付我的那种字眼。『在做下任何更多之事、说出任何更多之话、连累我又或连累你自己之前，你得先离开这个国家。我平生或曾有过不是，可这并不是我便该在你手里为此吃苦头的理由，你这引诱少年入歧途的人，你这蒙骗自己亲骨肉的人！*你*休想再把那些日子重新带回我的眼前；它们早已埋葬，早已被此后的许多次清白交易，以及许多次——我在上帝面前敢说是——善良而敦实的行为踩入地下，不见天日。我早已开始了新的生活；一种体面的生活，纵然谈得上成功，也清清白白。不仅是我的幸福，还有一个——本也该被你记挂的人——的幸福，都系于我把这种生活维持到底，不为不洁的回忆投下阴影，也不受你今日在此竟敢向我提出的这等提议所滋扰。若是你想要几千块钱离开这个国家，你只管开口，可你休想再放肆地用你今日所说的这等话，来冒犯我的耳朵，或冒犯任何我们可能认识之人的耳朵。』那个毫无骨气的人便偃旗息鼓了，先生，再没对那个富有、受人敬重、功成名就、却连一丝罪名的影都忌惮万分的男人多说半个字。」
 
 ===Original===
 "But I am not spiritless and just where he dropped the affair, I took it up. 'Here is a chance for me to turn an honest penny,' thought I, and with a deliberation little to be expected of me, perhaps, set myself to spot that man and make the most out of the matter I could. Unfortunately I lost the opportunity of seeing his face. I was too anxious to catch every word they uttered, to quit my place of concealment till their conversation was concluded, and then I was too late to be sure which of the many men leaving the building before me was the one I was after. The waiters were too busy to talk, and the proprietor himself had taken no notice. Happily as I have before said, I never forget voices; moreover one of the two speakers had made use of a phrase peculiar enough to serve as a clue to his identity. It was in answer to some parting threat of the older man, and will remind you of an expression uttered by yourself an hour or so ago. 'Do you suppose I will let such a little fuss as that deter me?' It was the cue to his speech, by which I intended to hunt out my man from amongst the rich, the trusted and the influential persons of this city, and when found, to hold him.'
@@ -8034,13 +8026,13 @@ The young man drew a deep breath and leaned back in his chair. Mr. Sylvester wat
 
 ===Chinese===
 「『那么你以为你已经得手了？』我说，我对脚下或已布下的罗网太过清醒，已不能仅仅是发怒。『我晓得是得手了，』他说；『自我们到了这里，你所说的每一个字，都越发令我确信这一事实。我敢凭你的嗓音起誓，至于你用那句露了底的字眼——我是直到想起去向城里某个消息灵通的小子打听、问我们的商界人物里头是谁惯用这种说法，并被告知是麦迪逊银行的西尔维斯特先生之时，才得以循线追到你。我晓得我终于把手按到了我所要找的人身上，并且——』他低头看了看自己那件磨得露了线的旧外套，又环顾四周那些热气腾腾的菜肴，余下的话便让我自己去体会了。
-「叔叔，人这一生有些关口，是从前任何经历都未曾教会你如何应对的。我已到了这样的一个关口。也许你能体会我的意思——当我说我几乎惊惶失措之时。对我所被指称之事加以否认，也许是明智，也许不是。我只觉一条毒蛇已将身子盘绕在我身上，却不知挣扎的好，还是俯首听命的好。那人把他所造成的效果看在眼里，得意地把双臂抱了起来。他的神经质颇为敏锐，一双眼睛像饿狼一般，可他能等。『倒是一段好听的故事，』我终于说道，且我全然不予承认。『我是个诚实人，且一向如此；你休想从我身上捞到什么好处，这念头你只得打消。』「那么你甘愿，」他说，『让我把这故事去跟你那家银行的一位董事——我认识他——复述一遍了？』」
+「叔叔，人这一生有些关口，是从前任何经历都未曾教会你如何应对的。我已到了这样的一个关口。也许你能体会我的意思——当我说我几乎惊惶失措之时。对我所被指称之事加以否认，也许是明智，也许不是。我只觉一条毒蛇已将身子盘绕在我身上，却不知挣扎的好，还是俯首听命的好。那人把他所造成的效果看在眼里，得意地把双臂抱了起来。他的神经质颇为敏锐，一双眼睛像饿狼一般，可他能等。『倒是一段好听的故事，』我终于说道，且我全然不予承认。『我是个诚实人，且一向如此；你休想从我身上捞到什么好处，这念头你只得打消。』『那么你甘愿，』他说，『让我把这故事去跟你那家银行的一位董事——我认识他——复述一遍了？』」
 
 ===Original===
 "I looked at him; he returned my gaze with a cold nonchalence more suggestive of a deep laid purpose, than even his previous glance of feverish determination. I immediately let my eye run over his scanty clothing and loose flowing hair and beard. 'Yes,' said I, with as much sarcasm as I knew how to assume, 'if you dare risk the consequences, I think I may.' He at once drew himself up. 'You think,' said he, 'that you have a commonplace adventurer to deal with; that my appearance is going to testify in your favor; that you have but to deny any accusation which such a hungry-looking, tattered wretch as I, may make, and that I shall be ignominiously kicked out of the presence into which I have forced myself; that in short I have been building my castle in the-air. Mr. Sylvester, I am a poor devil but I am no fool. When I left Dey Street on the twenty-fifth of February two years ago, it was with a sealed paper in my pocket, in which was inscribed all that I had heard on that day. This I took to a lawyer's office, and not being, as I have before said, quite as impecunious in those days as at present, succeeded in getting the lawyer, whom I took care should be a most respectable man, to draw up a paper to the effect that I had entrusted him with this statement—of whose contents he however knew nothing—on such a day and hour, to which paper a gentleman then present, consented at my respectful solicitation to affix his name as witness, which gentleman, strange to say, has since proved to be a director of the bank of which you are the present cashier, and consequently the very man of all others best adapted to open the paper whose seal you profess to be so willing to see broken.'
 
 ===Chinese===
-「我看着他；他以一种冷冷的漫不经心回望我，那神情比他先前那热病般决绝的一眼，更暗示着一桩蓄谋已久的图谋。我随即让目光从他单薄的衣衫、蓬乱的长发与胡须上一路扫过。『是啊，』我说，尽量摆出我所能装出的讽刺之态，『倘若你敢冒那后果，我想我倒甘愿。』他当即挺直了身子。『你以为，』他说，『你所对付的不过是个寻常的冒险家；以为我这副尊容会替你作证；以为你只需否认这么个饿相毕露、衣衫褴褛的可怜虫所提出的任何指控，我便会被一脚踢出我硬闯进来的这间屋子；以为简而言之，我不过是在空中盖楼阁罢了。西尔维斯特先生，我是个穷光蛋，可我不是傻子。两年前的二月二十五日，我离开戴伊街之时，口袋里揣着一份封好的文件，里头记下了我那日所听见的全部内容。我把它带到了一家律师事务所以——而且我那时并不像如今这般一文不名——竟说动了那位律师——我特意挑了一位极有声望的人——草拟了一份文书，言明我曾于某日某时将这份陈述托付于他——至于其中写的是什么，他却一无所知——这份文书，又有一位当时在场的绅士，在我恭敬的恳求之下，同意签下他的名字作为见证；而这位绅士——说来也奇——后来竟被发现是您如今充任出纳主任的那家银行的一位董事，于是乎，在所有的人当中，他便恰恰是最适合拆开那份您口口声声那么乐于见其封印被毁的文件之人了。』」
+「我看着他；他以一种冷冷的漫不经心回望我，那神情比他先前那热病般决绝的一眼，更暗示着一桩蓄谋已久的图谋。我随即让目光从他单薄的衣衫、蓬乱的长发与胡须上一路扫过。『是啊，』我说，尽量摆出我所能装出的讽刺之态，『倘若你敢冒那后果，我想我倒甘愿。』他当即挺直了身子。『你以为，』他说，『你所对付的不过是个寻常的冒险家；以为我这副尊容会替你作证；以为你只需否认这么个饿相毕露、衣衫褴褛的可怜虫所提出的任何指控，我便会被一脚踢出我硬闯进来的这间屋子；以为简而言之，我不过是在空中盖楼阁罢了。西尔维斯特先生，我是个穷光蛋，可我不是傻子。两年前的二月二十五日，我离开戴伊街之时，口袋里揣着一份封好的文件，里头记下了我那日所听见的全部内容。我把它带到了一家律师事务所——而且我那时并不像如今这般一文不名——竟说动了那位律师——我特意挑了一位极有声望的人——草拟了一份文书，言明我曾于某日某时将这份陈述托付于他——至于其中写的是什么，他却一无所知——这份文书，又有一位当时在场的绅士，在我恭敬的恳求之下，同意签下他的名字作为见证；而这位绅士——说来也奇——后来竟被发现是您如今充任出纳主任的那家银行的一位董事，于是乎，在所有的人当中，他便恰恰是最适合拆开那份您口口声声那么乐于见其封印被毁的文件之人了。』」
 
 ===Original===
 "'His name!' It was all that I could say. 'Stuyvesant,' cried the man, fixing me with his eye in which I in vain sought for some signs of secret doubt or unconscious wavering. I rose; the position in which I found myself was too overwhelming for instant decision. I needed time for reflection, possibly advice—from you. A resolution to brave the devil must be founded on something more solid than impulse, to hold its own unmoved. I only stopped to utter one final word and ask one leading question. 'You are a smart man,' said I, 'and you are also a villain. Your smartness would give you food and drink, if you exercised it in a manner worthy of a man, but your villainy if persisted in, will eventually rob you of both, and bring you to the prison's cell or the hangman's gallows. As for myself, I persist in saying that I am now and always have been an honest man, whatever you may have overheard or find yourself capable of swearing to. Yet a lie is an inconvenient thing to have uttered against you at any time, and I may want to see you again; if I do, where shall I find you?' He thrust his hand into his pocket and drew out a small slip of folded paper, which he passed to me with a bow that Chesterfield would have admired. 'You will find it written within,' said he 'I shall look for you any time tomorrow, up to seven o'clock. At that hour the lawyer of whom I have spoken, sends the statement which he has in his possession to Mr. Stuyvesant.' I nodded my assent, and he moved slowly towards the door. As he did so, his eyes fell upon a roll of bread lying on a counter. I at once stepped forward and bought it. Vile as he was, and deadly as was the snare he contemplated drawing about me, I could not see that wolfish look of hunger, and not offer him something to ease it. He took the loaf from my hands and bit greedily into it but suddenly paused, and shook his head with a look like self-reproach, and thrusting the loaf under his arm, turned towards the door with the quick action of one escaping. Instantly, and before he was out of sight or hearing, I drew the attention of the proprietor to him. 'Do you see that man?' I asked. 'He has been attempting a system of blackmail upon me.' And satisfied with thus having provided a witness able of identifying the man, in case of an emergency, I left the building.
@@ -8053,8 +8045,6 @@ The young man drew a deep breath and leaned back in his chair. Mr. Sylvester wat
 
 ===Chinese===
 「如此，你便尽知了，」他收尾道；这句简简单单的话说罢，随之而来的是一阵寂静——一阵几乎能叫人觉察到的寂静。
-
----
 
 ===Original===
 "Bertram?"
@@ -8151,7 +8141,7 @@ He was always an awkward man at such matters, and it was her habit to afford him
 
 ===Chinese===
 「可有什么要紧的事么？」女儿问着，走进客厅，抬眼望着他的脸，神情里带着一种古怪的殷切，他不可能不察觉。
-斯泰弗森特先生飞快地瞟了她一眼，略带几分紧张地摇了摇头，匆匆把信塞进了口袋。「公事，」他含糊道，「公事。」他全不理会她唇间溢出的一声叹息，便着手张罗起来，要立刻动身往商业区去。
+斯泰弗森特先生飞快地瞟了她一眼，略带几分紧张地摇了摇头，匆匆把信塞进了口袋。「公事，」他含糊道，「公事。」他全不理会她唇间溢出的一声叹息，便着手张罗起来，要立刻动身往下城去。
 这类事情上他向来是笨手笨脚的，而她一向习惯尽力为他搭一把手。此刻她便这样做了：伸手帮他穿上大衣，踮起脚尖替他系好围巾，又低下那明亮的头去查看他的套鞋是否扣妥。她那张迷人的脸带着一种心不在焉的神情，在昏暗的门厅里泛出一种异乎寻常的柔和光彩，与他那张严厉而古板的面孔恰成对照。
 
 ===Original===
@@ -8174,8 +8164,8 @@ Her first glance into the dining-room brought her a disappointment. Mr. Sylveste
 Her look lingered on Paula as she said this, and if it had not been for the servants, she would doubtless have given utterance to some further expression on the matter, for she had been greatly struck by Mr. Sylvester's appearance and the sad, firm, almost lofty expression of his eye, as it met hers in their hurried conversation.
 
 ===Chinese===
-她朝餐室里头一望，头一眼便叫她失望。西尔维斯特先生已经用过早饭走了；桌前只坐着贝琳达姑妈（Aunt Belinda）一个人。宝拉眉间微蹙，走到自己在桌前的位子上坐下。
-「西尔维斯特先生今天有要紧事在身。」姑妈道。「我下来时正撞见他出去。」
+她朝餐室里头一望，头一眼便叫她失望。西尔维斯特先生已经用过早饭走了；桌前只坐着贝琳达姨母（Aunt Belinda）一个人。宝拉眉间微蹙，走到自己在桌前的位子上坐下。
+「西尔维斯特先生今天有要紧事在身。」姨母道。「我下来时正撞见他出去。」
 她说这话时，目光迟迟地停在宝拉身上；要不是有仆人在场，她定然还会就这事再多发表几句，因为她对西尔维斯特先生的神情印象深刻，对他匆匆交谈之际投向她的那一眼——那眼神里的哀戚、坚定、几乎可说是高傲的神情——印象尤为深刻。
 
 ===Original===
@@ -8205,7 +8195,7 @@ Meanwhile Mr. Stuyvesant hasted on his way downtown and ere long made his appear
 "A detective, sir," explained Mr. Sylvester rising with forced composure; "a man upon whose judgment I have been told we may rely. Mr. Gryce, Mr. Stuyvesant."
 
 ===Chinese===
-与此同时，斯泰弗森特先生匆匆往城下赶去，不多时便出现在银行里。他看见西尔维斯特先生与伯特兰坐在董事会议室里，旁边还有一个体态丰盈、面庞光洁的男人，其面貌既觉陌生，又依稀叫人觉得在哪里见过。
+与此同时，斯泰弗森特先生匆匆往下城赶去，不多时便出现在银行里。他看见西尔维斯特先生与伯特兰坐在董事会议室里，旁边还有一个体态丰盈、面庞光洁的男人，其面貌既觉陌生，又依稀叫人觉得在哪里见过。
 
 「一位侦探，先生。」西尔维斯特先生强自镇定地站起身来解释道，「此人，据我所闻，其判断是可以信赖的。格莱斯先生（Mr. Gryce）——斯泰弗森特先生。」
 
@@ -8301,7 +8291,7 @@ Mr. Stuyvesant bowed, every wrinkle in his face manifesting itself with startlin
 "I should be loth to conclude that the robbery was committed by anyone but a stranger," remarked Mr. Stuyvesant; "but if these gentlemen concur in the statement you have just made, I am bound to acknowledge that I do not myself see how the theft could have been perpetrated by an outsider. Had the box itself been missing, it would be different. I remember my old friend Mr. A—, the president of the police department, telling me of a case where a box containing securities to the amount of two hundred thousand dollars, was abstracted in full daylight from the vaults of one of our largest banks; an act requiring such daring, the directors for a long time refused to believe it possible, until a detective one day showed them another box of theirs which he had succeeded in abstracting in the same way.1 But the vaults in that instance were in a less conspicuous portion of the bank than ours, besides to approach an open vault, snatch a box from it and escape, is a much simpler matter than to remain long enough to open a box and choose from its contents such papers as appeared most marketable. If a regular thief could do such a thing, it does not seem probable that he would. Nevertheless the most acute judgment is often at fault in these matters, and I do not pretend to have formed an opinion."
 
 ===Chinese===
-「我不愿遽然断定这桩窃案非外人所作。」斯泰弗森特先生说道，「可若这两位先生都赞同您方才所言，那我便不得不承认：我自己也看不出这窃案怎能由一个外人下手。倘或失窃的乃是匣子本身，自当别论。我记得老友警察局长 A—先生曾同我讲过一桩案子：一只装有二十万元有价证券的匣子，竟在大白天从本市一家最大银行的保险库里被取走；此举所需胆量之大，使诸位董事久久不信其可行，直到后来某日，一位侦探把另一只属于他们的匣子——他以同样手法成功窃出的匣子——摆到了他们眼前。1可那一桩案子里的保险库，所处位置原不似我们这间这般显眼；况且，走近一只大开的库、从里头抓走一只匣子再脱身，与久久停留、去打开一只匣子、再从其所盛中挑出最易脱手的票据——前者比之后者，实在是简单得多的事。纵然一个惯窃能做出这种事来，似也不致当真去做。然而此等事，再敏锐的判断也常常失手，我不敢妄称已有了定见。」
+「我不愿遽然断定这桩窃案非外人所作。」斯泰弗森特先生说道，「可若这两位先生都赞同您方才所言，那我便不得不承认：我自己也看不出这窃案怎能由一个外人下手。倘或失窃的乃是匣子本身，自当别论。我记得老友警察局长 A—先生曾同我讲过一桩案子：一只装有二十万元有价证券的匣子，竟在大白天从本市一家最大银行的保险库里被取走；此举所需胆量之大，使诸位董事久久不信其可行，直到后来某日，一位侦探把另一只属于他们的匣子——他以同样手法成功窃出的匣子——摆到了他们眼前。可那一桩案子里的保险库，所处位置原不似我们这间这般显眼；况且，走近一只大开的库、从里头抓走一只匣子再脱身，与久久停留、去打开一只匣子、再从其所盛中挑出最易脱手的票据——前者比之后者，实在是简单得多的事。纵然一个惯窃能做出这种事来，似也不致当真去做。然而此等事，再敏锐的判断也常常失手，我不敢妄称已有了定见。」
 
 ===Original===
 The detective who had listened to these words with marked attention, bowed his concurrence and asked if the bonds mentioned by Mr. Stuyvesant were all that had been found missing from the bank. If any of the other boxes had been opened, or if the contents of the safe itself had ever been tampered with.
@@ -8491,7 +8481,7 @@ The detective looked thoughtful. "I should like to see this Hopgood," said he.
 
 「可是在银行闭门与开门之间，必有那么一段时辰，看门人是独自与保险库相处的？」
 
-「早上七点之后，有两小时的工夫，他大概便是唯一留守之人。守夜人回家去了，霍普古德便忙着打扫银行，为之开市那一日的营生做准备。」
+「早上七点之后，有两小时的工夫，他大概便是唯一留守之人。守夜人回家去了，霍普古德便忙着打扫银行，为当日的营生做准备。」
 
 「守夜人与看门人彼此交情如何？」
 
@@ -8607,7 +8597,7 @@ With the disappearance of the last mentioned individual, Mr. Gryce peeped from b
 
 「您若要他来，立刻便可传他。」西尔维斯特先生说，「我之所以迟迟没叫，只是为着能从容地就其本职、就这桩窃案本身盘问他。前提是——您认为我独自一人插手此事是得当的？」
 
-「若有必要，您那位舍侄可以帮您。」那位处变不惊的侦探答道。「我倒想听听那个名叫霍普古德的人有何话为自己辩白。」说着，他又悄然滑回原来的位置。
+「若有必要，您那位侄儿可以帮您。」那位处变不惊的侦探答道。「我倒想听听那个名叫霍普古德的人有何话为自己辩白。」说着，他又悄然滑回原来的位置。
 
 ===Original===
 But Mr. Sylvester had scarcely reached out his hand to ring the bell by which he usually summoned the janitor, when the agent of Hicks, Saltzer & Co. came in. It was an interruption that demanded instant attention. Saluting the gentleman with his usual proud reserve, he drew his attention to the box lying upon the table.
@@ -8803,7 +8793,7 @@ And Hopgood unused to sarcasm from those lips, drew himself together, and with o
 ===Chinese===
 那人一惊，瞧了瞧西尔维斯特先生那张煞白却强自镇定的脸，似乎被所见之色触到了什么，便不再作声。
 
-「您现在把这件事看得太重，正如您当年也把它看得太重——可这件事唯一的根由，原不过是一桩误会，如我所说，是极易解释清楚的。眼下冒出来的这桩事，便没那么明白了。三只匣子被人开过，其中一只少了若干值钱之物。你可有丝毫线索，能助我们追查那罪魁？」
+「你现在把这件事看得太重，正如你当年也把它看得太重——可这件事唯一的根由，原不过是一桩误会，如我所说，是极易解释清楚的。眼下冒出来的这桩事，便没那么明白了。三只匣子被人开过，其中一只少了若干值钱之物。你可有丝毫线索，能助我们追查那罪魁？」
 
 「没有，先生。」口吻十分谦卑，霍普古德下意识朝门口退去。
 
@@ -8901,7 +8891,7 @@ The director paused, looked a trifle astonished, but held out his hand not only 
 
 「那是，那是，自然。」那位董事忙忙地张罗起自己的外套和礼帽。
 
-西尔维斯特先生目送他，神情越发哀戚。「斯泰弗森特先生，」当对方已穿戴整齐、立在他面前预备上街时，他开口道，「你我向来交情深厚，彼此之间除了最为融洽的情谊，再无别物。你能否恕我冒昧——临别之际，与你握一握手，道一声好走？」
+西尔维斯特先生目送他，神情越发哀戚。「斯泰弗森特先生，」当对方已穿戴整齐、立在他面前预备上街时，他开口道，「您我向来交情深厚，彼此之间除了最为融洽的情谊，再无别物。您能否恕我冒昧——临别之际，与您握一握手，道一声好走？」
 
 那位董事一怔，似有几分诧异，可伸出手来时，不仅热忱，还带着显而易见的情谊。
 
@@ -8970,13 +8960,14 @@ It was not lifted by the sight of Hopgood stealing a few minutes later towards t
 > Are less than horrible imaginings."
 
 ===Chinese===
-> 「眼前的恐惧，远不及那可怕的想象。」
+> 「眼前的恐惧，
+> 远不及那可怕的想象。」
 
 ===Original===
 Clarence Ensign was not surprised at the refusal he received from Paula. He had realized from the first that the love of this beautiful woman would be difficult to obtain, even if no rival with more powerful inducements than his own, should chance to cross his path. She was one who could be won to give friendship, consideration, and sympathy without stint; but from the very fact that she could so easily be induced to grant these, he foresaw the improbability, or at least the difficulty of enticing her to yield more. A woman whose hand warms towards the other sex in ready friendship, is the last to succumb to the entreaties of love. The circle of her sympathies is so large, the man must do well, who of all his sex, pierces to the sacred centre. The appearance of Mr. Sylvester on the scene, settled his fate, or so he believed; but he was too much in earnest to yield his hopes without another effort; so upon the afternoon of this eventful day, he called upon Paula.
 
 ===Chinese===
-克拉伦斯·安辛（Clarence Ensign）对从宝拉那里得到的拒绝并不感到意外。他从一开始便明白，要赢得这位美丽女子的爱情将何等不易，即便并没有一个手中筹码比他更为雄厚的对手偶然闯到他人生的道上。她是一个不难争取来毫不吝惜地给予友谊、体恤与同情的人；但恰恰因为她如此轻易便能被引得付出这些，他早已预见到，要诱使她付出更多，几乎不可能，至少也是难上加难。一个对异性能随时热络地伸出友谊之手的女子，恰恰最不易在爱情的恳求前低头。她的同情之圈是如此辽阔，普天下男子之中，非得有真正出类拔萃者，方能穿透到那神圣的中心。西尔维斯特先生的出场，已经定了他的命运——至少他这样相信；然而他太过真心实意，不肯未曾再作一番努力便就此放弃希望；于是，在这多事之日的一个下午，他登门拜访了宝拉。
+克拉伦斯·恩赛（Clarence Ensign）对从宝拉那里得到的拒绝并不感到意外。他从一开始便明白，要赢得这位美丽女子的爱情将何等不易，即便并没有一个手中筹码比他更为雄厚的对手偶然闯到他人生的道上。她是一个不难争取来毫不吝惜地给予友谊、体恤与同情的人；但恰恰因为她如此轻易便能被引得付出这些，他早已预见到，要诱使她付出更多，几乎不可能，至少也是难上加难。一个对异性能随时热络地伸出友谊之手的女子，恰恰最不易在爱情的恳求前低头。她的同情之圈是如此辽阔，普天下男子之中，非得有真正出类拔萃者，方能穿透到那神圣的中心。西尔维斯特先生的出场，已经定了他的命运——至少他这样相信；然而他太过真心实意，不肯未曾再作一番努力便就此放弃希望；于是，在这多事之日的一个下午，他登门拜访了宝拉。
 
 ===Original===
 The first glimpse he obtained of her countenance, convinced him that he was indeed too late. Not for him that anxious pallor, giving way to a rosy tinge at the least sound in the streets without. Not for him that wandering glance, burning with questions to which nothing seemed able to grant reply. The very smile with which she greeted him, was a blow; it was so forgetful of the motive that had brought him there.
@@ -8994,7 +8985,7 @@ The first glimpse he obtained of her countenance, convinced him that he was inde
 She woke at once to a realization of his position. “Oh Mr. Ensign,” she murmured, “can you doubt my regard or the truth of my friendship? It is for me to doubt; I have caused you such pain, and as you may think, so ruthlessly and with such lack of consideration. I have been peculiarly placed,” she blushingly proceeded. “A woman does not always know her own heart, or if she does, sometimes hesitates to yield to its secret impulses. I have led you astray these last few weeks, but I first went astray myself. The real path in which I ought to tread, was only last night revealed to me. I can say no more, Mr. Ensign.”
 
 ===Chinese===
-她顿时醒悟到他的处境。「哦，安辛先生，」她低声道，「您怎么会怀疑我的看重，或我友谊的真心？该怀疑的是我；我给您造成了这样的痛楚，您也许还觉得，那样无情，那样欠缺体谅。我的处境有些特殊，」她红着脸继续说。「一个女人并不总能认清自己的心，即便认清了，有时也会犹豫着不肯顺从它那隐秘的冲动。这几个星期我把您引上了歧路，可我自己先走上了歧路。我真正应当走的那条路，直到昨夜才向我显明。我不能再多说了，安辛先生。」
+她顿时醒悟到他的处境。「哦，恩赛先生，」她低声道，「您怎么会怀疑我的看重，或我友谊的真心？该怀疑的是我；我给您造成了这样的痛楚，您也许还觉得，那样无情，那样欠缺体谅。我的处境有些特殊，」她红着脸继续说。「一个女人并不总能认清自己的心，即便认清了，有时也会犹豫着不肯顺从它那隐秘的冲动。这几个星期我把您引上了歧路，可我自己先走上了歧路。我真正应当走的那条路，直到昨夜才向我显明。我不能再多说了，恩赛先生。」
 
 ===Original===
 “Nor is it necessary,” replied he. “You have chosen the better path, and the better man. May life abound in joys for you, Miss Fairchild.”
@@ -9038,7 +9029,7 @@ For Paula’s heart was heavy. Fears too unsubstantial to be met and vanquished,
 With Bertram’s entrance, her fears took absolute shape. Mr. Sylvester was not coming home to dinner. Thenceforward till seven o’clock, she sat with her hand on her heart, waiting. At the stroke of the clock, she rose, and procuring a candle from her room, went slowly upstairs. “Watch for me,” she had said to Aunt Belinda, “for I fear I shall need your care when I come down.”
 
 ===Chinese===
-伯特兰一进门，她的恐惧便有了确切的形状。西尔维斯特先生不回家吃晚饭了。此后直到七点，她一直坐着，手按在心口，等待着。时钟敲响那一刻，她站起身，从自己房里取了一支蜡烛，缓缓上楼。「等着我，」她曾对贝琳达姨妈说，「因为我怕自己下楼时会需要您的照看。」
+伯特兰一进门，她的恐惧便有了确切的形状。西尔维斯特先生不回家吃晚饭了。此后直到七点，她一直坐着，手按在心口，等待着。时钟敲响那一刻，她站起身，从自己房里取了一支蜡烛，缓缓上楼。「等着我，」她曾对贝琳达姨母说，「因为我怕自己下楼时会需要您的照看。」
 
 ===Original===
 What is there about a mystery however trivial, that thrills the heart with vague expectancy at the least lift of the concealing curtain! As Paula paused before the door, which never to her knowledge had opened to the passage of any other form than that of Mr. Sylvester, she was conscious of an agitation wholly distinct from that which had hitherto afflicted her. All the past curiosity of Ona concerning this room, together with her devices for satisfying that curiosity, recurred to Paula with startling distinctness. It was as if the white hand of that dead wife had thrust itself forth from the shadows to pull her back. The candle trembled in her grasp, and she unconsciously recoiled. But the next moment the thought of Mr. Sylvester struck warmth and determination through her being, and hastily thrusting the key into the lock, she pushed open the door and stepped across the threshold.
@@ -9050,7 +9041,7 @@ What is there about a mystery however trivial, that thrills the heart with vague
 Her first movement was that of surprise. In all her dreams of the possible appearance of this room, she had never imagined it to be like this. Plain, rude and homely, its high walls unornamented, its floor uncovered, its furniture limited to a plain desk and two or three rather uncomfortable-looking chairs, it struck upon her fancy with the same sense of incongruity, as might the sight of a low-eaved cottage in the midst of stately palaces and lordly pleasure-grounds. Setting down her candle, she folded her hands to still their tremblings, and slowly looked around her. This was the spot, then, to which he was accustomed to flee when oppressed by any care or harassed by any difficulty; this cold, bare, uninviting apartment with its forbidding aspect unsoftened by the tokens of a woman’s care or presence! To this room, humbler than any in her aunt’s home in Grotewell, he had brought all his griefs, from the day his baby lay dead in the rooms below, to that awful hour which saw the wife and mother brought into his doors and laid a cold and pulseless form in the midst of his gorgeous parlors! Here he had met his own higher impulses face to face, and wrestled with them through the watches of the night! In this wilderness of seeming poverty, he had dreamed, perhaps, his first fond dream of her as a woman, and signed perhaps his final renunciation of her as the future companion of his life! What did it mean? Why a spot of so much desolation in the midst of so much that was lordly and luxurious? Her fears might give her a possible interpretation, but she would not listen to fears. Only his words should instruct her. Going to the desk, she opened it. A sealed envelope addressed to herself, immediately met her eyes. Taking it out with a slow and reverent touch, she began to read the long and closely written letter which it contained.
 
 ===Chinese===
-她的头一个反应是惊讶。在她对这个房间可能模样的种种想象之中，她从未想到它会是这样一副模样。朴素、粗陋、寒素，四面高墙毫无装饰，地面连一张地毯都没有，陈设仅止于一张素面书桌和两三把看上去颇不舒适的椅子——这一切撞入她心眼时所引起的格格不入之感，正如在一派巍峨宫室与华贵游乐场之间，忽然瞧见一幢低檐的茅舍。她放下蜡烛，交叠起双手好止住它们的颤抖，缓缓环顾四周。原来，这便是他在为任何心事所压、为任何难处所扰时所习惯逃遁至此的地方；这间寒冷、空荡、惹人不愿久留的屋子，它那冷峻的面目丝毫未被一个女人操持或驻留的痕迹所软化！在这间比她姨妈在格罗特韦尔（Grotewell）家中任何一间都更显寒素的屋子里，他把一切悲愁都带到了这里——从他那个婴儿僵冷地躺在楼下各房的那一日，直到那位妻子兼母亲被人抬进他的家门、在他那富丽堂皇的客厅中央被安放成一具冰冷无脉的躯壳的那个可怖时辰！在这里，他曾与自己心中更高尚的种种冲动面对面地相遇，在夜的守望里与之一一搏斗！在这片看似贫穷的荒原之上，他也许曾做过关于她——作为一个女子——的第一个柔情之梦，也许也曾在此签下对她作为其未来人生伴侣的最终弃绝！这意味着什么？为什么在如此多的华贵与奢靡之间，偏偏留着这么一方荒凉之地？她的恐惧或许能给她一个可能的解释，但她不愿听信恐惧。唯有他的亲笔之言才能指引她。她走到书桌前，把它打开。一封写明给她的、封着口的信封立刻映入眼帘。她缓缓地、怀着敬意将它取出，开始读里面那封密密匝匝写就的长信。
+她的头一个反应是惊讶。在她对这个房间可能模样的种种想象之中，她从未想到它会是这样一副模样。朴素、粗陋、寒素，四面高墙毫无装饰，地面连一张地毯都没有，陈设仅止于一张素面书桌和两三把看上去颇不舒适的椅子——这一切撞入她心眼时所引起的格格不入之感，正如在一派巍峨宫室与华贵游乐场之间，忽然瞧见一幢低檐的茅舍。她放下蜡烛，交叠起双手好止住它们的颤抖，缓缓环顾四周。原来，这便是他在为任何心事所压、为任何难处所扰时所习惯逃遁至此的地方；这间寒冷、空荡、惹人不愿久留的屋子，它那冷峻的面目丝毫未被一个女人操持或驻留的痕迹所软化！在这间比她姨母在格罗特韦尔（Grotewell）家中任何一间都更显寒素的屋子里，他把一切悲愁都带到了这里——从他那个婴儿僵冷地躺在楼下各房的那一日，直到那位妻子兼母亲被人抬进他的家门、在他那富丽堂皇的客厅中央被安放成一具冰冷无脉的躯壳的那个可怖时辰！在这里，他曾与自己心中更高尚的种种冲动面对面地相遇，在夜的守望里与之一一搏斗！在这片看似贫穷的荒原之上，他也许曾做过关于她——作为一个女子——的第一个柔情之梦，也许也曾在此签下对她作为其未来人生伴侣的最终弃绝！这意味着什么？为什么在如此多的华贵与奢靡之间，偏偏留着这么一方荒凉之地？她的恐惧或许能给她一个可能的解释，但她不愿听信恐惧。唯有他的亲笔之言才能指引她。她走到书桌前，把它打开。一封写明给她的、封着口的信封立刻映入眼帘。她缓缓地、怀着敬意将它取出，开始读里面那封密密匝匝写就的长信。
 
 ===Original===
 And the little candle burned on, shedding its rays over her bended head and upon the dismal walls about her, with a persistency that seemed to bring out, as in letters of fire, the hidden history of long ago, with its vanished days and its forgotten midnights.
@@ -9058,7 +9049,7 @@ And the little candle burned on, shedding its rays over her bended head and upon
 ===Chinese===
 那支小蜡烛继续燃着，把光洒在她低垂的头上，洒在她四周那些阴沉的墙壁上，那样一种执拗，仿佛要把许久以前那段隐秘的旧事——连同它那些消逝的日子、那些被遗忘的子夜——一一以火焰般的字迹显明出来。
 
-## XXXIX From A. To Z. / 三十九 从甲到乙
+## XXXIX From A. To Z. / 三十九 从始至终
 
 ===Original===
 > "A naked human heart."
@@ -9224,7 +9215,7 @@ And the little candle burned on, shedding its rays over her bended head and upon
 ===Chinese===
 > 「我也许红了脸，但纵然如此，他也未加留意。『我想怎样处置它们，』我答道，『便是眼下把它们存进银行去，至少要等奥娜成了我的妻子再说。』
 
-> 「『哦不，不，不，你才不会呢。』我面前那人以一种轻巧的、近乎哄诱的口吻答道。『你是要把它们放到一个两个月之内便能翻番的地方去。』我还未弄清他在诱我入何等之事，他便已把我按在他的书桌前，把一封封信件、一份份文书一一摊给我看——那是一项生财之计，只要人今日投进一块钱，年内『定定腾腾地能变出三块来。这是千载难逢的机会，』他说；『我若有五十万在手，今日便要尽数投进这桩生意。你若肯听我一句，把钱放进去，十年之内你便是富人。』
+> 「『哦不，不，不，你才不会呢。』我面前那人以一种轻巧的、近乎哄诱的口吻答道。『你是要把它们放到一个两个月之内便能翻番的地方去。』我还未弄清他在诱我入何等之事，他便已把我按在他的书桌前，把一封封信件、一份份文书一一摊给我看——那是一项生财之计，只要人今日投进一块钱，年内『稳稳当当地能变出三块来。这是千载难逢的机会，』他说；『我若有五十万在手，今日便要尽数投进这桩生意。你若肯听我一句，把钱放进去，十年之内你便是富人。』
 
 ===Original===
 > "I was dazzled. I knew enough of such matters to see that it was neither a hoax nor a chimera. He did have a good thing, and if the five thousand dollars had been my own—But I soon came to consider the question without that conditional. He was so specious in his manner of putting the affair before me, so masterful in the way he held on to the money, he gave me no time to think. 'Say the word,' cried he, 'and in two months I bring you back ten thousand for your five. Only two months,' he repeated, and then slowly, 'Ona was born for luxury.'
@@ -9302,7 +9293,7 @@ And the little candle burned on, shedding its rays over her bended head and upon
 > "My distaste for Grotewell culminated. It was too small for me. The money I had acquired through the use of my neighbor's funds burned in my pocket. I determined to move to New York, and with the few thousands I possessed, venture upon other speculations. But this time in all honesty. Yes, I swore it before God and my own soul, that never again would I run a risk similar to that from which I had just escaped. I would profit by the money I had acquired, oh yes, but henceforth all my operations should be legitimate and honorable. My wife, who was fast developing a taste for ease and splendor, seconded my plans with something like fervor, while Mr. Delafield actually went so far as to urge my departure. 'You are bound to make a rich man,' said he 'and must go where great fortunes are to be secured.' He never asked me what became of the five thousand dollars I returned to Colonel Japha upon his arrival from Europe.
 
 ===Chinese===
-> 「我对格罗特韦尔的厌恶达到了顶点。这地方对我来说太小了。我借邻居的钱所赚得的那笔钱，在我口袋里仿佛烧得滚烫。我决意迁往纽约（New York），凭自己手头那几千元，再试他一试投机。可这一回，要堂堂正正。是的，我对着上帝和我自己的灵魂发誓：从今往后，再不作那种与我所刚刚侥幸逃脱者相类的险事。我自要用我所获的钱生利，那是当然，但从今往后，我一切经营都将合乎法度、光明正大。我的妻子正飞速养成对安逸与排场的喜好，以一种近乎热切的态度附议我的打算，而迪拉菲尔德先生甚至力劝我成行。『你天生是发财的命，』他说，『得到能成大财的地方去。』至于我从欧洲归来的杰法上校手里收回了那五千元，他却从未问起。
+> 「我对格罗特韦尔的厌恶达到了顶点。这地方对我来说太小了。我借邻居的钱所赚得的那笔钱，在我口袋里仿佛烧得滚烫。我决意迁往纽约（New York），凭自己手头那几千元，再试他一试投机。可这一回，要堂堂正正。是的，我对着上帝和我自己的灵魂发誓：从今往后，再不作那种与我所刚刚侥幸逃脱者相类的险事。我自要用我所获的钱生利，那是当然，但从今往后，我一切经营都将合乎法度、光明正大。我的妻子正飞速养成对安逸与排场的喜好，以一种近乎热切的态度附议我的打算，而迪拉菲尔德先生甚至力劝我成行。『你天生是发财的命，』他说，『得到能成大财的地方去。』至于杰法上校从欧洲归来后我还给他的那五千元后来怎样了，他却从未问起。
 
 ===Original===
 > "So I came to New York.
@@ -9318,7 +9309,7 @@ And the little candle burned on, shedding its rays over her bended head and upon
 > "The birth of my only child was my first great consolation. With the opening of her blue eyes upon my face, a wellspring deep as my unfathomable longing, bubbled up within my breast. Alas, that very consolation brought a hideous grief; the mother did not love her child; and another strand of the regard with which I still endeavored to surround the wife of my youth, parted and floated away out of sight. To take my little one in my arms, to feel her delicate cheek press yearningly to mine, to behold her sweet infantile soul develop itself before my eyes, and yet to realize that that soul would never know the guidance or sympathy of a mother, was to me at once rapture and anguish. I sometimes forgot to follow up a fortunate speculation, in my indulgence of these feelings. I was passionately the father as I might have been passionately the husband and the friend. Geraldine died; how and with what attendant circumstances of pain and regret, I will not, dare not state. The blow struck to the core of my being. I stood shaken before God. The past, with its one grim remembrance—a remembrance that in the tide of business successes and the engrossing affection which had of late absorbed me, had been well-nigh swamped from sight—rose before me like an accusing spirit. I had sinned, and I had been punished; I had sown, and I had reaped.
 
 ===Chinese===
-> 「我那唯一孩子的降生，是我头一次大的慰藉。当她那双蓝眼睛朝我脸上睁开之时，一口深如我那深不可测之渴望的泉，便在我胸中汩汩涌起。可叹那一桩慰藉竟带来了可怖的悲痛：母亲不爱她的孩子；我至今仍竭力为青春时代之妻所编织的关切之中，又一根弦断了，飘走、隐没不见。把我的小人儿抱在怀里，感觉她娇嫩的小脸渴慕地贴上我的脸，看着她那甜美如婴儿般的灵魂在我眼前一一舒展，却又明白这灵魂将永不知晓母亲的引导与怜惜——这一切于我，既是狂喜，又是剧痛。我有时竟因沉溺于这些情感，而忘了去追跟进一笔幸运的投机。我做父亲之痴狂，一如我本可能做丈夫之痴狂、做朋友之痴狂。杰拉尔丁（Geraldine）夭折了；她是怎样死的，伴随着何等的苦痛与悔恨的情节，我不愿、也不敢陈述。那一击打在了我生命的最深处。我颤巍巍地立在上帝面前。那过去——连同它那一桩阴森的回忆；这回忆在事业的潮涨与我近来沉迷的痴爱之中，几乎已被淹没得看不见了——此刻如一个控诉之灵立在我眼前。我犯了罪，我也受了罚；我种下了，我也收下了。
+> 「我那唯一孩子的降生，是我头一次大的慰藉。当她那双蓝眼睛朝我脸上睁开之时，一口深如我那深不可测之渴望的泉，便在我胸中汩汩涌起。可叹那一桩慰藉竟带来了可怖的悲痛：母亲不爱她的孩子；我至今仍竭力为青春时代之妻所编织的关切之中，又一根弦断了，飘走、隐没不见。把我的小人儿抱在怀里，感觉她娇嫩的小脸渴慕地贴上我的脸，看着她那甜美如婴儿般的灵魂在我眼前一一舒展，却又明白这灵魂将永不知晓母亲的引导与怜惜——这一切于我，既是狂喜，又是剧痛。我有时竟因沉溺于这些情感，而忘了去跟进一笔幸运的投机。我做父亲之痴狂，一如我本可能做丈夫之痴狂、做朋友之痴狂。杰拉尔丁（Geraldine）夭折了；她是怎样死的，伴随着何等的苦痛与悔恨的情节，我不愿、也不敢陈述。那一击打在了我生命的最深处。我颤巍巍地立在上帝面前。那过去——连同它那一桩阴森的回忆；这回忆在事业的潮涨与我近来沉迷的痴爱之中，几乎已被淹没得看不见了——此刻如一个控诉之灵立在我眼前。我犯了罪，我也受了罚；我种下了，我也收下了。
 
 ===Original===
 > "More than that, I was sinning still. My very enjoyment of the position I had so doubtfully acquired, was unworthy of me. My very wealth was a disgrace. Had it not all been built upon another man's means? Could the very house I lived in be said to be my own, while a Japha existed in want? In the eyes of the world, perhaps, yes; in my own eyes, no. I became morbid on the subject. I asked myself what I could do to escape the sense of obligation that overwhelmed me. The few sums with which I had been secretly enabled to provide Colonel Japha during the final days of his ruined and impoverished life, were not sufficient. I desired to wipe out the past by some large and munificent return. Had the colonel been living, I should have gone to him, told him my tale and offered him the half of my fortune; but his death cut off all hopes of my righting myself in that way. Only his daughter remained, the poor, lost, reprobated being, whom he was willing to curse, but whom he could not bear to believe suffering. I determined that the debt due to my own peace of mind should be paid to her. But how? Where was I to find this wanderer? How was I to let her know that a comfortable living awaited her if she would only return to her friends and home? Consulting with a business associate, he advised me to advertise. I did so, but without success. I next resorted to the detectives, but all without avail. Jacqueline Japha was not to be found.
@@ -9342,7 +9333,7 @@ And the little candle burned on, shedding its rays over her bended head and upon
 > "A rude and bitter shock awoke me. Ona's father, who had followed us to New York, and of whose somewhat checkered career during the past few years, I have purposely forborne to speak, had not been above appealing to us for assistance at such times as his frequently unfortunate investments left him in a state of necessity. These appeals were usually made to Ona, and in a quiet way; but one day he met me on the street—it was during the second winter you spent in my home—and dragging me into a restaurant downtown, began a long tale, to the effect that he wanted a few thousands from me to put into a certain investment, which if somewhat shady in its character, was very promising as to its results; and gave as a reason why he applied to me for the money, that he knew I had not been above doing a wrongful act once, in order to compass my ends, and therefore would not be liable to hesitate now.
 
 ===Chinese===
-> 「一阵粗砺而苦涩的惊痛把我惊醒。奥娜的父亲已随我们迁来纽约，过去几年他那几番起伏跌宕的经历，我有意略过不提；可每逢他那屡屡不顺的投资把他推入窘境之时，他却并不耻于向我们求援。这些请求通常是向奥娜提出的，且方式隐秘；可有一日他在街上撞见了我——那是在你在我家度过的第二个冬天——他把我拽进闹市的一家餐馆，开始了一段长长的说辞，大意是：他要我拿几千元出来投到一桩生意里；这生意虽有些不大干净，却大有赚头；而他之所以向我开口，理由是：他知道我从前为了成全自己的目的，也不是没作过不规矩的事，故而如今也不会有所迟疑。
+> 「一阵粗砺而苦涩的惊痛把我惊醒。奥娜的父亲已随我们迁来纽约，过去几年他那几番起伏跌宕的经历，我有意略过不提；可每逢他那屡屡不顺的投资把他推入窘境之时，他却并不耻于向我们求援。这些请求通常是向奥娜提出的，且方式隐秘；可有一日他在街上撞见了我——那是在你在我家度过的第二个冬天——他把我拽进下城的一家餐馆，开始了一段长长的说辞，大意是：他要我拿几千元出来投到一桩生意里；这生意虽有些不大干净，却大有赚头；而他之所以向我开口，理由是：他知道我从前为了成全自己的目的，也不是没作过不规矩的事，故而如今也不会有所迟疑。
 
 ===Original===
 > "It was the thunderbolt of my life. My sin was not then buried. It had been known to this man from the start. With an insight for which I had never given him credit, he had read my countenance in the days of my early temptation, and guessed, if he did not know, where the five thousand dollars came from with which I began my career as speculator. Worse than that, he had led me on to the act by which he now sought to hold me. Having been the secret agent in losing my aunt's money, he knew at the time that I was cherishing empty hopes as regarded a legacy from her, yet he let me dally with my expectations, and ensnare myself with his daughter's fascinations, till driven mad by disappointment and longing, I was ready to resort to any means to gain my purpose. It was a frightful revelation to come to me in days when, if I were not a thoroughly honest man, I had at least acquired a deep and ineradicable dread of dishonor. Answering him I know not how, but in a way that while it repudiated his proposition, unfortunately acknowledged the truth of the suppositions upon which it was founded, I left him and went home, a crushed and disheartened man. Life which had been so long in acquiring cheerful hues, was sunk again in darkness; and for days I could not bear the sight of your innocent face, or the sound of your pure voice, or the tokens of your tender and unsuspecting presence in my home. But soon the very natural thought came to comfort me, that the sin I so deplored was as much dead now, as it was before I learned the fact of this man's knowledge of it. That having repented and put it away, I was as free to accept your gentle offices and the regard of all true men, as ever I had been; and beguiled by this plausible consideration, I turned again to my one visible source of consolation, and in the diversion it offered, let the remembrance of this last bitter experience pass slowly from my mind. The fact that Mr. Delafield left town shortly after his interview with me, and smitten by shame perhaps, forbore to acquaint us with his whereabouts or afflict us with his letters, may have aided me in this strange forgetfulness.
@@ -9432,13 +9423,13 @@ And the little candle burned on, shedding its rays over her bended head and upon
 > "Paula, had God in his righteous anger seen fit to strike me down that day, it would have been no more than my due and aroused in me, perhaps, no more than a natural repentence. But when I saw her for whose sake I had ostensibly committed this fresh abuse of trust, lying cold and dead before me, the sword of the Almighty pierced me to the soul, and I fell prostrate beneath a remorse to which any regret I had hitherto experienced, was as the playing of a child with shadows. Had I by the losing of my right arm been able to recall my action, I would have done it; indeed I made an effort to recover myself; had my agent followed up with an order to return me the bonds I had given him, but it was too late, the compromise had already been effected by telegraph and the money was out of our hands. The deed was done and I had made myself unworthy of your presence and your smile at the very hour when both would have been inestimable to me. You remember those days; remember our farewell. Let me believe you do not blame me now for what must have seemed harsh and unnecessary to you then.
 
 ===Chinese===
-> 「宝拉，倘若那一日上帝在他公义的震怒中决意将我一击殛倒，那也不过是我应得之分，也许只能在我心里激起一份自然而然的悔悟。可当那一眼看见她——我名义上正是为了她而犯下这一桩新的背信——冷冷地、了无生气地横陈在我面前，全能者之剑便刺透了我的灵魂；我俯伏在一种悔恨之下，那悔恨之沉重，使我此前所经历的任何悔恨都不过是小儿与影子戏耍罢了。倘若断去我右臂便能追回我所为，我宁愿断臂；事实上我也曾设法自救，曾要我的代理人追办，把所给的公债退还给我；可一切都已太迟，和解早已以电报达成，那笔钱已脱出我们的掌握。事已铸成，我便在你那笑靥、你那相伴于我比什么都珍贵之时，使自己再不配领受它们。那些日子你是记得的；记得我们那一场告别。让我相信，如今你已不再为当时必然显得冷硬而无谓的举动见责于我。
+> 「宝拉，倘若那一日上帝在他公义的震怒中决意将我一击殛倒，那也不过是我应得之分，也许只能在我心里激起一份自然而然的悔悟。可当那一眼看见她——我名义上正是为了她而犯下这一桩新的背信——冷冷地、了无生气地横陈在我面前，全能者之剑便刺透了我的灵魂；我俯伏在一种悔恨之下，那悔恨之沉重，使我此前所经历的任何悔恨都不过是小儿与影子戏耍罢了。倘若断去我右臂便能追回我所为，我宁愿断臂；事实上我也曾设法自救，曾派人追上我的代理人，命他把我交出去的公债退还给我；可一切都已太迟，和解早已以电报达成，那笔钱已脱出我们的掌握。事已铸成，我便在你那笑靥、你那相伴于我比什么都珍贵之时，使自己再不配领受它们。那些日子你是记得的；记得我们那一场告别。让我相信，如今你已不再为当时必然显得冷硬而无谓的举动见责于我。
 
 ===Original===
 > "There is but little more to write, but in that little is compressed the passion, longing, hope and despair of a lifetime. When I told you as I did a few hours ago that my sin was dead and its consequences at an end, I repeat that I fully and truly believed it. The hundred thousand dollars I had sent West, had been used to advantage, and only day before yesterday I was enabled to sell out my share in the mine, for a large sum that leaves me free and unembarrassed, to make the fortune of more than one Japha, should God ever see fit to send them across my pathway. More than that, Mr. Delafield, of whose discretion I had sometimes had my fears, was dead, having perished of a fever some months before in San Francisco; and of all men living, there were none as I believed, who knew anything to the discredit of my name. I was clear, or so I thought, in fortune and in fame; and being so, dreamed of taking to my empty and yearning arms, the loveliest and the purest of mortal women. But God watched over you and prevented an act whose consequences might have been so cruel. In an hour, Paula, in an hour, I had learned that the foul thing was not dead, that a witness had picked up the words I had allowed to fall in my interview with my father-in-law in the restaurant two years before; an unscrupulous witness who had been on my track ever since, and who now in his eagerness for a victim, had by mistake laid his clutch upon our Bertram. Yes, owing to the similarity of our voices and the fact that we both make use of a certain telltale word, this patient and upright nephew of mine stands at this moment under the charge of having acknowledged in the hearing of this person, to the committal of an act of dishonesty in the past. A foolish charge you will say, and one easily refuted. Alas, a fresh act of dishonesty lately perpetrated in the bank, complicates matters. A theft has been committed on some of Mr. Stuyvesant's effects, and that, too, under circumstances that involuntarily arouse suspicion against some one of the bank officials; and Bertram, if not sustained in his reputation, must suffer from the doubts which naturally have arisen in Mr. Stuyvesant's breast. The story which this man could tell, must of course shake the faith of anyone in the reputation of him against whom it is directed, and the man intends to repeat his story, and that, too, in the very ears of him upon whose favor Bertram depends for his life's happiness and the winning of the woman he adores. I adore you, Paula, but I cannot clasp you to my heart across another sin. If the detectives whom we shall call in tomorrow, cannot exonerate those connected with the bank from the theft lately committed there—and the fact that you have been allowed to read this letter, prove they have not—I must do what I can to relieve Bertram from his painful position, by taking upon myself the onus of that past transgression which of right belongs to my account; and this once done, let the result be for good or ill, any bond between you and me is cut loose forever. I have not learned to love at this late hour, to wrong the precious thing I cherish. Death as it is to me to say goodbye to the one last gleam of heavenly light that has shot across my darkened way, it must be done, dear heart, if only to hold myself worthy of the tender and generous love you have designed to bestow upon me. Bertram, who is all generosity, may guess but does not know, what I am about to do. Go down to him, dear; tell him that at this very moment, perhaps, I am clearing his name before the wretch who has so ruthlessly fastened his fang upon him; that his love and Cicely's shall prosper, as he has been loyal, and she trusting, all these years of effort and probation; that I give him my blessing, and that if we do not meet again, I delegate to him the trust of which I so poorly acquitted myself. But before you go, stop a moment and in this room, which has always symbolized to my eyes the poverty which was my rightful due, kneel and pray for my soul; for if God grants me the wish of my heart, he will strike me with sudden death after I have taken upon myself the disgrace of my past offences. Life without love can be borne, but life without honor never. To come and go amongst my fellow-men with a shadow on the fame they have always believed spotless! Do not ask me to attempt it! Pray for my soul, but pray too, that I may perish in some quick and sudden way before ever your dear eyes rest upon my face again.
 
 ===Chinese===
-> 「要写的，所余无几；然而这所余无几之中，却压缩着一生的激情、渴慕、希冀与绝望。几小时前我对你说，我的罪已死、其后果已尽，我再说一遍：我那时完完全全、真心真意地这样相信。我所送往西部的那十万元已派上了用场，仅在前日，我才得以将我在矿上的份额以一笔巨款卖出，使我得自由、得无累，足以使不止一位杰法家人致富——倘若上帝终究愿意打发他们路过我的道上。不仅如此，迪拉菲尔德先生——他的口风我有时还曾忧惧——已经死了，几个月前在旧金山（San Francisco）死于一场热病；而普天之下，我相信再无一人知道我有何辱没名声之事。我在财富与名望上都已经清白——至少我这样以为；既如此，便梦想将这世间最可爱、最纯洁的女子，拥入我空空而渴慕的怀抱。可上帝守护着你，阻止了一桩后果也许如此残酷的举动。不过一个钟头，宝拉，不过一个钟头，我便已知道那桩污秽之事并未死去：一个证人拾去了两年前我在那家餐馆里与岳父交谈时不慎漏出的话；一个无所顾忌的证人，从那以后一直盯我的梢，如今急于找一个替罪之人，竟错把我们的伯特兰攫住了。是的，只因我们嗓音相像，又都惯用一个容易露馅的字眼，我这位耐心而正直的侄儿，此刻竟被指控曾在这人听得的范围之内，承认自己从前作过一桩不规矩之事。你会说，这是一桩荒谬的指控，不难驳斥。可叹，近来银行里又发生了一桩新的不轨之事，使情形更趋复杂。斯泰弗森特先生的一些物件遭了窃，而那情形又不由自主地引人怀疑到银行的某位职员身上；伯特兰若不能在名声上得以洗刷，便必因斯泰弗森特先生心中自然生起的疑虑而受累。这个人所能讲述的故事，当然会动摇任何人对所指之人的名声的信任；而他打算重述他的故事——而且，就当着伯特兰所赖以维系一生幸福、赖以赢得他所爱之女子的那位恩主之面讲述。宝拉，我爱你，却不能隔着又一层罪孽把你拥进怀里。倘若我们明日所请的侦探不能为与银行相关之人洗刷近来所发生的盗窃之嫌——而你能读到这封信这一事实，便证明他们未能为之——我便必须尽力，把那本应记在我账上的过往罪过之责揽到自己身上，以此解伯特兰脱离他的窘境；既已如此，无论后果是好是坏，你我之间的一切羁绊就此永断。我在这般迟暮之时才学会爱，不会去玷辱我所珍爱的宝贵之物。亲爱的，与这一道横过我幽暗道途的最后一缕天光诀别，对我来说虽如死亡，却必须作下——哪怕只为使我自己仍配得上你所赐予的那一份温柔慷慨的爱。伯特兰一身全是慷慨，他也许会猜到，却并不知道，我将要作什么。亲爱的，下楼去他那里吧；告诉他，也许就在这一刻，我正在那无情以毒牙咬住他的恶人面前，为他洗刷名声；告诉他，他的爱与西塞莉（Cicely）的爱终将如愿以偿，正如他这些年一直忠贞，她这些年一直信任，度过这一切努力与考验的岁月；告诉他，我把祝福给他，倘若我们不能再相见，我便把那一桩我办得如此糟糕的信托，托付与他。但在你离去之前，请稍停片刻；在这间在我看来一向象征着那本是我应得之贫寒的屋子里，跪下，为我的灵魂祈祷；因为上帝若允我所愿，便会在让我承担起过往罪行的耻辱之后，以骤死将我击毙。无爱的生命尚可忍受，无名的生命却断断不能。在同胞中来来往往，我那素来被他们以为一尘不染的名声上却罩着一层阴影——别要我去做这种尝试！请为我的灵魂祈祷；但也请祈祷，让我在你那亲爱的双眸再落到我脸上之前，便以某种迅疾而突兀的方式离世。
+> 「要写的，所余无几；然而这所余无几之中，却压缩着一生的激情、渴慕、希冀与绝望。几小时前我对你说，我的罪已死、其后果已尽，我再说一遍：我那时完完全全、真心真意地这样相信。我所送往西部的那十万元已派上了用场，仅在前日，我才得以将我在矿上的份额以一笔巨款卖出，使我得自由、得无累，足以使不止一位杰法家人致富——倘若上帝终究愿意打发他们路过我的道上。不仅如此，迪拉菲尔德先生——他的口风我有时还曾忧惧——已经死了，几个月前在旧金山（San Francisco）死于一场热病；而普天之下，我相信再无一人知道我有何辱没名声之事。我在财富与名望上都已经清白——至少我这样以为；既如此，便梦想将这世间最可爱、最纯洁的女子，拥入我空空而渴慕的怀抱。可上帝守护着你，阻止了一桩后果也许如此残酷的举动。不过一个钟头，宝拉，不过一个钟头，我便已知道那桩污秽之事并未死去：一个证人拾去了两年前我在那家餐馆里与岳父交谈时不慎漏出的话；一个无所顾忌的证人，从那以后一直盯我的梢，如今急于找一个替罪之人，竟错把我们的伯特兰攫住了。是的，只因我们嗓音相像，又都惯用一个容易露馅的字眼，我这位耐心而正直的侄儿，此刻竟被指控曾在这人听得的范围之内，承认自己从前作过一桩不规矩之事。你会说，这是一桩荒谬的指控，不难驳斥。可叹，近来银行里又发生了一桩新的不轨之事，使情形更趋复杂。斯泰弗森特先生的一些物件遭了窃，而那情形又不由自主地引人怀疑到银行的某位职员身上；伯特兰若不能在名声上得以洗刷，便必因斯泰弗森特先生心中自然生起的疑虑而受累。这个人所能讲述的故事，当然会动摇任何人对所指之人的名声的信任；而他打算重述他的故事——而且，就当着伯特兰所赖以维系一生幸福、赖以赢得他所爱之女子的那位恩主之面讲述。宝拉，我爱你，却不能隔着又一层罪孽把你拥进怀里。倘若我们明日所请的侦探不能为与银行相关之人洗刷近来所发生的盗窃之嫌——而你能读到这封信这一事实，便证明他们未能为之——我便必须尽力，把那本应记在我账上的过往罪过之责揽到自己身上，以此解伯特兰脱离他的窘境；既已如此，无论后果是好是坏，你我之间的一切羁绊就此永断。我在这般迟暮之时才学会爱，不会去玷辱我所珍爱的宝贵之物。亲爱的，与这一道横过我幽暗道途的最后一缕天光诀别，对我来说虽如死亡，却必须作下——哪怕只为使我自己仍配得上你所赐予的那一份温柔慷慨的爱。伯特兰一身全是慷慨，他也许会猜到，却并不知道，我将要作什么。亲爱的，下楼去他那里吧；告诉他，也许就在这一刻，我正在那无情以毒牙咬住他的恶人面前，为他洗刷名声；告诉他，他的爱与西塞莉（Cicely）的爱终将如愿以偿，正如他这些年一直忠贞，她这些年一直信任，度过这一切努力与考验的岁月；告诉他，我把祝福给他，倘若我们不能再相见，我便把那一桩我办得如此糟糕的信托，托付与他。但在你离去之前，请稍停片刻；在这间在我看来一向象征着那本是我应得之贫寒的屋子里，跪下，为我的灵魂祈祷；因为上帝若允我所愿，便会在让我承担起过往罪行的耻辱之后，以骤死将我击毙。无爱的生命尚可忍受，失去名誉的生命却断断不能。在同胞中来来往往，我那素来被他们以为一尘不染的名声上却罩着一层阴影——别要我去做这种尝试！请为我的灵魂祈祷；但也请祈祷，让我在你那亲爱的双眸再落到我脸上之前，便以某种迅疾而突兀的方式离世。
 
 ===Original===
 > "And now, as though this were to be the end, let me take my last farewell of you. I have loved you, Paula, loved you with my heart, my mind and my soul. You have been my angel of inspiration and the source of all my comfort. I kneel before you in gratitude, and I stand above you in blessing. May every pang I suffer this hour, redound to you in some sweet happiness hereafter. I do not quarrel with my fate, I only ask God to spare you from its shadow. And He will. Love will flow back upon your young life, and in regions where our eye now fails to pierce, you will taste every joy which your generous heart once thought to bestow on
@@ -9486,7 +9477,7 @@ He eyed her with amazement, and a shudder seized his own strong frame. "No," cri
 ===Chinese===
 他惊愕地望着她，一阵战栗也攫住了他强健的身躯。「不，」他喊道，「我不能带你去；你不知道你在求什么；不过你若当真担心出了什么大事，我自己去。我还记得那地方在哪儿。那个地址我看得太仔细了，不会轻易就忘掉。」
 
-「你不带我去，我也不让你一个人去，」宝拉以沉定的决断回道。「如果那危险正是我所害怕的那种，除了我，再没人能救他。我必须去，」见他仍面露犹疑，她又以热烈的执拗加上一句，「较之于他的安危，黑暗与凶险于我都算不得什么。他把我的性命攥在他手里，」她低低地耳语，「而为了他的性命，又有哪一样是做不到的呢！」随即又急急说道：「你若不带我去，我便和贝琳达姑妈一同前往。今夜再没有什么能把我留在这屋子里。」
+「你不带我去，我也不让你一个人去，」宝拉以沉定的决断回道。「如果那危险正是我所害怕的那种，除了我，再没人能救他。我必须去，」见他仍面露犹疑，她又以热烈的执拗加上一句，「较之于他的安危，黑暗与凶险于我都算不得什么。他把我的性命攥在他手里，」她低低地耳语，「而为了他的性命，又有哪一样是做不到的呢！」随即又急急说道：「你若不带我去，我便和贝琳达姨母一同前往。今夜再没有什么能把我留在这屋子里。」
 
 ===Original===
 He felt the uselessness of further objection, yet he ventured to say, "The place where he has gone is one of the worst in the city; a spot which men hesitate to enter after dark. You don't know what you ask in begging me to take you there."
@@ -9532,7 +9523,7 @@ And with a last look about the room, as if some sensation of farewell were stirr
 Mr. Sylvester upon leaving the bank, had taken his usual route up town. But after an aimless walk of a few blocks, he suddenly paused, and with a quiet look about him, drew from his pocket the small slip of paper which Bertram had laid on his table the night before, and hurriedly consulted its contents. Instantly an irrepressible exclamation escaped him, and he turned his face to the heavens with the look of one who recognizes the just providence of God. The name which he had just read, was that of the old lover of Jacqueline Japha, Roger Holt, and the address given, was 63 Baxter Street.
 
 ===Chinese===
-西尔维斯特先生离开银行后，便照往常的路线往上城走去。可漫无目的地走过几个街区之后，他忽地站住了，不动声色地朝四下里一望，从口袋里掏出那张伯特兰前一夜摆在他桌上的小纸条，匆匆又看了一遍上面的字。一声抑制不住的惊叹立刻从他唇间逸出，他抬起脸仰望长天，那神情正如一个认出了上帝公正安排的人。他方才读到的那个名字，正是雅克琳·雅法（Jacqueline Japha）昔日的情人罗杰·霍尔特（Roger Holt），所写的住址，是巴克斯特街（Baxter Street）六十三号。
+西尔维斯特先生离开银行后，便照往常的路线往上城走去。可漫无目的地走过几个街区之后，他忽地站住了，不动声色地朝四下里一望，从口袋里掏出那张伯特兰前一夜摆在他桌上的小纸条，匆匆又看了一遍上面的字。一声抑制不住的惊叹立刻从他唇间逸出，他抬起脸仰望长天，那神情正如一个认出了上帝公正安排的人。他方才读到的那个名字，正是雅克琳·杰法（Jacqueline Japha）昔日的情人罗杰·霍尔特（Roger Holt），所写的住址，是巴克斯特街（Baxter Street）63 号。
 
 ===Original===
 Twilight comes with different aspects to the broad avenues of the rich, and the narrow alleys of the poor. In the reeking slums of Baxter Street, poetry would have had to search long for the purple glamour that makes day's dying hour fair in open fields and perfumed chambers. Even the last dazzling gleam of the sun could awaken no sparkle from the bleared windows of the hideous tenement houses that reared their blank and disfigured walls toward the west. The chill of the night blast and the quick dread that follows in the steps of coming darkness, were all that could enter these regions, unless it was the stealthy shades of vice and disease.
@@ -9544,7 +9535,7 @@ Twilight comes with different aspects to the broad avenues of the rich, and the 
 Mr. Sylvester standing before the darkest and most threatening of the many dark and threatening houses that cumbered the street, was a sight to draw more than one head from the neighboring windows. Had it been earlier, he would have found himself surrounded by a dozen ragged and importunate children; had it been later, he would have run the risk of being garroted by some skulking assassin; as it was, he stood there unmolested, eying the structure that held within its gloomy recesses the once handsome and captivating lover of Jacqueline Japha. He was not the only man who would have hesitated before entering there. Low and insignificant as the building appeared—and its two stories certainly looked dwarfish enough in comparison with the two lofty tenement houses that pressed it upon either side—there was something in its quiet, almost uninhabited aspect that awakened a vague apprehension of lurking danger. A face at a window would have been a relief; even the sight of a customer in the noisome groggery that occupied the ground floor. From the dwellings about, came the hum of voices and now and then the sound of a shrill laugh or a smothered cry, but from this house came nothing, unless it was the slow ooze of a stream of half-melted snow that found its way from under the broken-down doorway to the gutter beyond.
 
 ===Chinese===
-西尔维斯特先生伫立在街上众多阴沉险恶的宅子中最阴沉、最险恶的一座跟前，这一副模样引得邻近窗口探出了不止一个脑袋。若来得早些，他早被十来个衣衫褴褛、缠人不休的孩童围住了；若来得晚些，他便要冒着被哪个潜伏的凶手从背后扼住喉咙的风险；眼下这个时辰，他安然无事地立在那里，端详着这座把雅克琳·雅法昔日那位俊美迷人的情人困在幽暗深处的屋宇。他并不是唯一一个在这样的门前会踟蹰的人。这房子瞧着又低矮又不起眼——它那两层楼在两旁两座高耸的公寓夹峙之下，确实显得矮小可怜——可它那副安静、几乎像无人居住的模样里，却有种说不清的东西，叫人隐隐觉出一种暗藏凶险的不安。要是有张脸从窗口露一露，倒还能叫人松一口气；哪怕是底层那家臭气熏天的酒铺里有位主顾也好。四下的住户里，传来一片嘈杂的人声，时而还有一声尖锐的笑、或一声压抑的喊叫；可这座房子里却什么声响也没有，若说有什么，那不过是半融的雪水从塌坏的门槛底下缓缓淌出，一直淌到外头的街沟里去的那一道细流。
+西尔维斯特先生伫立在街上众多阴沉险恶的宅子中最阴沉、最险恶的一座跟前，这一副模样引得邻近窗口探出了不止一个脑袋。若来得早些，他早被十来个衣衫褴褛、缠人不休的孩童围住了；若来得晚些，他便要冒着被哪个潜伏的凶手从背后扼住喉咙的风险；眼下这个时辰，他安然无事地立在那里，端详着这座把雅克琳·杰法昔日那位俊美迷人的情人困在幽暗深处的屋宇。他并不是唯一一个在这样的门前会踟蹰的人。这房子瞧着又低矮又不起眼——它那两层楼在两旁两座高耸的公寓夹峙之下，确实显得矮小可怜——可它那副安静、几乎像无人居住的模样里，却有种说不清的东西，叫人隐隐觉出一种暗藏凶险的不安。要是有张脸从窗口露一露，倒还能叫人松一口气；哪怕是底层那家臭气熏天的酒铺里有位主顾也好。四下的住户里，传来一片嘈杂的人声，时而还有一声尖锐的笑、或一声压抑的喊叫；可这座房子里却什么声响也没有，若说有什么，那不过是半融的雪水从塌坏的门槛底下缓缓淌出，一直淌到外头的街沟里去的那一道细流。
 
 ===Original===
 Stepping bravely forward, Mr. Sylvester entered the open door. A flight of bare and rickety steps met his eye. Ascending them, he found himself in a hall which must have been poorly lighted at any time, but which at this late hour was almost dark. It was not very encouraging, but pressing on, he stopped at a door and was about to knock, when his eyes becoming accustomed to the darkness, he detected standing at the foot of the stairs leading to the story above, the tall and silent figure of a woman. It was no common apparition. Like a sentinel at his post, or a spy on the outskirts of the enemy's camp, she stood drawn up against the wall, her whole wasted form quivering with eagerness or some other secret passion; darkness on her brow and uncertainty on her lip. She was listening, or waiting, or both, and that with an entire absorption that prevented her from heeding the approach of a stranger's step. Struck by so sinister a presence in a place so dark and desolate, Mr. Sylvester unconsciously drew back. As he did so, the woman thrilled and looked up, but not at him. A lame child's hesitating and uneven step was heard crossing the floor above, and it was towards it she turned, and for it she composed her whole form into a strange but evil calmness.
@@ -9806,7 +9797,7 @@ The force with which this was uttered, seemed to confound the man. For a moment 
 ===Chinese===
 罗杰·霍尔特咒骂一声，猛地往后一跳，失声喊道：「你是什么人，凭什么上这儿来，拿一桩老天在上、早埋了十二年的旧事来数落我？」
 
-「凭的是一个虽是外人、却深知你为人、也深知你所行之事的人的资格。杰法上校本人已经死了，可替他雪耻的人还活着！罗杰·霍尔特，*雅克琳·雅法在哪里*？」
+「凭的是一个虽是外人、却深知你为人、也深知你所行之事的人的资格。杰法上校本人已经死了，可替他雪耻的人还活着！罗杰·霍尔特，*雅克琳·杰法在哪里*？」
 
 这一句问出来的那股气概，似乎把那人镇住了。他默然立了一刻，眼睛盯着他的来客，随即脸上的神情起了微妙的变化；他缓缓地笑了起来，那笑里含着一种阴毒的意味，把头那么潇洒地一甩，轻飘飘地说道：
 
@@ -9822,11 +9813,11 @@ The force with which this was uttered, seemed to confound the man. For a moment 
 The excited stare with which the man received this announcement, slowly subsided into his former subtle look.
 
 ===Chinese===
-「那便能知道一切，当这女子是雅克琳·雅法，」西尔维斯特先生嚷道，一面逼上前去——那神情早叫大多数人胆寒，可眼前这个人的眼里，却只是烧得更急切了。「你或许巴不得甩脱她，她却不是那种肯把你忘了的人。她若还活着，你便知道她在哪里；那么说罢，让这一桩善举的价值，尽可能地抵偿你那一长串的罪过罢。」
+「那便能知道一切，当这女子是雅克琳·杰法，」西尔维斯特先生嚷道，一面逼上前去——那神情早叫大多数人胆寒，可眼前这个人的眼里，却只是烧得更急切了。「你或许巴不得甩脱她，她却不是那种肯把你忘了的人。她若还活着，你便知道她在哪里；那么说罢，让这一桩善举的价值，尽可能地抵偿你那一长串的罪过罢。」
 
 「这么说，你当真想见这女子；我是说，肯出钱来见？」
 
-「为打听雅克琳·雅法的下落或生死而悬赏的那一笔赏金，至今依然作数。」这便是西尔维斯特先生的回答。
+「为打听雅克琳·杰法的下落或生死而悬赏的那一笔赏金，至今依然作数。」这便是西尔维斯特先生的回答。
 
 那人听见这话，那一阵兴奋的瞪视，缓缓地又化作了先前那副阴鸷的神气。
 
@@ -9852,7 +9843,7 @@ And Mr. Sylvester with a sad smile, repeated in a slow and meaning tone, "It is 
 
 「他的叔父！」他失声道，「那岂不就是——老天爷在上！」他嚷着，直往后退，脸上的神情里夹着几分骇然，「你便是那个人，你来自首了！」紧接着又道，「你再说一遍；让我听听你的声音。」
 
-西尔维斯特先生带着一丝凄然的笑，以一种缓慢而意味深长的声调，又念了一遍：「这不过是再添一桩小小的*fuss*（折腾）罢了！」见对方缩了一下，又端然补了一句：「霍尔特先生，晚安。」便大步流星地穿过屋子，朝门口走去。
+西尔维斯特先生带着一丝凄然的笑，以一种缓慢而意味深长的声调，又念了一遍：「这不过是再添一桩小小的*折腾*（fuss）罢了！」见对方缩了一下，又端然补了一句：「霍尔特先生，晚安。」便大步流星地穿过屋子，朝门口走去。
 
 ===Original===
 What was it that stopped him halfway, and made him look back with such a startled glance at the man he had left behind him? A smell of smoke in the air, the faint yet unmistakable odor of burning wood, as though the house were on fire, or—
@@ -9868,7 +9859,7 @@ Ha! the man himself has discerned it, is on his feet, is at the window, has seen
 The sight which met his eyes, did not for the moment seem sufficient to account for the degree of emotion expressed by the other. To be sure, the lofty tenement-house which towered above them from the other side of the narrow yard upon which the window looked, was oozing with smoke, but there were no flames visible, and as yet no special manifestations of alarm on the part of its occupants. But in an instant, even while they stood there, arose the sudden and awful cry of "Fire!" and at the same moment they beheld the roof and casements before them, swarm with pallid faces, as men, women and children rushed to the first outlet that offered escape, only to shrink back in renewed terror from the deadly gulf that yawned beneath them.
 
 ===Chinese===
-他眼前所见的景象，一时之间似乎不足以解释对方那般剧烈的神情。诚然，从窗口望出去那片窄院子的对面、高耸在他们头顶之上的那座公寓楼，正往外国着烟，可还看不见火苗，住户们也尚无什么特别的惊扰。可就在一霎之间，便在他们立在那儿的时候，猛地响起了那突如其来、骇人的喊声：「着火啦！」同一刻，他们看见面前那座楼的屋顶和窗户，密密麻麻挤满了苍白的脸——男男女女、老老小小涌向第一个能逃命的出口，却只在重起的恐惧之下，又从他们脚下大张着的、深不见底的险渊前缩了回去。
+他眼前所见的景象，一时之间似乎不足以解释对方那般剧烈的神情。诚然，从窗口望出去那片窄院子的对面、高耸在他们头顶之上的那座公寓楼，正往外冒着烟，可还看不见火苗，住户们也尚无什么特别的惊扰。可就在一霎之间，便在他们立在那儿的时候，猛地响起了那突如其来、骇人的喊声：「着火啦！」同一刻，他们看见面前那座楼的屋顶和窗户，密密麻麻挤满了苍白的脸——男男女女、老老小小涌向第一个能逃命的出口，却只在重起的恐惧之下，又从他们脚下大张着的、深不见底的险渊前缩了回去。
 
 ===Original===
 It was horrible, all the more that the fire seem to be somewhere in the basement story, possibly at the foot of the stairs, for none of the poor shrieking wretches before them seemed to make any effort to escape downwards, but rather surged up towards the top of the building, waving their arms as they fled, and filling the dusk with cries that drowned the sound of the coming engines.
@@ -9952,11 +9943,11 @@ The man with a terrible recoil, looked in the direction of his child, saw the li
 
 「雅克琳！」他喊道，双手抬起来捂住脸，仿佛他的双眼撞见了一个复仇的恶鬼。
 
-「那便是雅克琳·雅法吗？」西尔维斯特先生问，一把拽下对方的双手，毫不容情地指着面前窗口那个不祥的身影。
+「那便是雅克琳·杰法吗？」西尔维斯特先生问，一把拽下对方的双手，毫不容情地指着面前窗口那个不祥的身影。
 
 「是她，要不便是她的鬼魂。」对方颤声嚷道，在一阵让他几乎不能自持的恐惧之下直哆嗦。
 
-「那么你的孩子没救了。」西尔维斯特先生喃喃道，脑海里鲜明地记起他当年无意中听见的那几句话。「她绝不会救她情敌的孩子，绝不会。」
+「那么你的孩子没救了。」西尔维斯特先生喃喃道，脑海里鲜明地记起他方才无意中听见的那几句话。「她绝不会救她情敌的孩子，绝不会。」
 
 ===Original===
 The man looked at him with dazed eyes. "She shall save him," he cried, and stretching far out of the window by which he stood, he pointed to the bridge and called out, "Drop him, Jacqueline, don't let him burn. He can still reach the next house if he runs. Save my darling, save him."
@@ -10134,8 +10125,8 @@ A burst of sobs from the agitated girl was her sole reply.
 "Jacqueline Japha!" Paula's hands unclosed from his arm.
 
 ===Chinese===
-「那是雅克琳·雅法（Jacqueline Japha）。」西尔维斯特先生低声说，「我们找见了她，只怕也只是来替她合上眼睛。」
-「雅克琳·雅法！」宝拉的手从他胳膊上松了开来。
+「那是雅克琳·杰法（Jacqueline Japha）。」西尔维斯特先生低声说，「我们找见了她，只怕也只是来替她合上眼睛。」
+「雅克琳·杰法！」宝拉的手从他胳膊上松了开来。
 
 ===Original===
 "She was in the large tenement house that burned first; that is her child whose loss she is mourning."
@@ -10143,7 +10134,7 @@ A burst of sobs from the agitated girl was her sole reply.
 
 ===Chinese===
 「她就在头一个起火的那座大出租楼里；她这样哀悼着其亡故的，便是她的孩子。」
-「雅克琳·雅法！」这几个字又以一种难以言传的语调从宝拉嘴里落了下来。「那一位是谁？」她转过身，指了指墙边那个沉默的身影，问道。
+「雅克琳·杰法！」这几个字又以一种难以言传的语调从宝拉嘴里落了下来。「那一位是谁？」她转过身，指了指墙边那个沉默的身影，问道。
 
 ===Original===
 "That is Roger Holt, the man who should have been her husband."
@@ -10159,7 +10150,7 @@ With a quick thrill Paula bounded forward. "Jacqueline Japha," she cried, fallin
 
 ===Chinese===
 「她自己也并不知情；是那男人骗了她。」
-宝拉心头一颤，纵身上前。「雅克琳·雅法，」她喊道，伸出双手，扑到那苦命人身旁；「谢天谢地，可算找见你了！」
+宝拉心头一颤，纵身上前。「雅克琳·杰法，」她喊道，伸出双手，扑到那苦命人身旁；「谢天谢地，可算找见你了！」
 
 ===Original===
 But the woman was as insensible to this cry as she had been to all others. "My baby," she wailed, "my baby, my own, own baby!"
@@ -10237,7 +10228,7 @@ Mr. Sylvester turned quietly upon the man who had been the cause of all this mis
 "What, you will do this!" cried Holt, a flush of real feeling for a moment disturbing the chalk-white pallor of his cheek. "Oh sir, this is Christian charity; and I beg your pardon for all that I may have meditated against you. It was done for the child," he went on wildly; "to get him the bread and butter he often lacked. I didn't care so much for myself. I hated to see him hungry and cold and ailing; I might have worked, but I detest work, and—But no matter about all that; enough that I am done with endeavoring to extort money from you. Whatever may have happened in the past, you are free from my persecutions in the future. Henceforth you and yours can rest in peace."
 
 ===Chinese===
-「什么，您肯做这件事！」霍尔特失声喊道，一股真情流露的红潮一时搅乱了他脸颊上那粉笔般的惨白。「哦，先生，这是基督徒的仁慈；方才我对你起过的一切歹念，我一并求您宽恕。那都是为着孩子，」他癫狂地往下说，「为着给他弄到他常常短缺的面包和黄油。我自己倒不打紧。我看不得他挨饿、受冻、闹病；我本可以去作工的，可我厌恶作工，于是——可这些都不打紧；只消说一句，我再也不打算从您身上榨取钱财了。无论过去发生过什么，今后您再不必受我的纠缠了。从今往后，您和您一家都可以安生了。」
+「什么，您肯做这件事！」霍尔特失声喊道，一股真情流露的红潮一时搅乱了他脸颊上那粉笔般的惨白。「哦，先生，这是基督徒的仁慈；方才我对您起过的一切歹念，我一并求您宽恕。那都是为着孩子，」他癫狂地往下说，「为着给他弄到他常常短缺的面包和黄油。我自己倒不打紧。我看不得他挨饿、受冻、闹病；我本可以去作工的，可我厌恶作工，于是——可这些都不打紧；只消说一句，我再也不打算从您身上榨取钱财了。无论过去发生过什么，今后您再不必受我的纠缠了。从今往后，您和您一家都可以安生了。」
 
 ===Original===
 "That is well," cried a voice over his shoulder, and Bertram with an air of relief stepped hastily forward. "You must be very tired," remarked he, turning to his uncle. "If you will take charge of Paula, I will do what I can to see that this injured woman and the dead child are properly cared for. I am so relieved, sir, at this result," he whispered, with a furtive wring of his uncle's hand, "that I must express my joy in some way."
@@ -10376,7 +10367,8 @@ Turn forth her silver lining on the night?"
 "Yes."
 
 ===Chinese===
-> 「是我受了蒙蔽，还是那乌黑的云／真的在黑夜里翻出了它的银边？」
+> 「是我受了蒙蔽，还是那乌黑的云
+> 真的在黑夜里翻出了它的银边？」
 
 「不配？」
 
@@ -10626,7 +10618,7 @@ And as if in echo to her words the parlor door opened, and a messenger from the 
 "A note from Mr. Folger," said he, with a quick glance at Mr. Sylvester.
 
 ===Chinese===
-「令尊要说的，」西尔维斯特先生趁着这一时的停顿，替主人解围道，「无非是我的侄子太是个绅士，只要他的名姓上尚存一丝阴翳的可能，便不愿去强求任何他自以为对令嫐拥有的权利。」
+「令尊要说的，」西尔维斯特先生趁着这一时的停顿，替主人解围道，「无非是我的侄子太是个绅士，只要他的名姓上尚存一丝阴翳的可能，便不愿去强求任何他自以为对令爱拥有的权利。」
 
 「偷债券的人总会找到的。」西塞莉说。
 
@@ -10754,7 +10746,7 @@ Bertram bowed his head with irrepressible emotion, and for a moment the silence 
 ===Chinese===
 「是的，」父亲以一种突兀的决断宣布道，「她是你的了；这是你光明正大赢来的。」
 
-伯特兰情不能自禁地低下了头，有一瞬间，整个房间里弥漫着一种尽善尽美的宁静，若非敬畏，便是近乎敬畏的静默；可忽然，一声低沉而坚决的「不！」传来，伯特兰转向斯泰弗森特先生，喊道：「您太好了，而这一刻的欢欣，足以抵偿许许多多个钟头的忧伤与焦灼；可我尚未赢得她。霍普古德既承认与这桩盗窃有牵连，这一事实尚不足以将银行的诸位职员与本案的一切瓜葛洗刷干净，使我可以安然、光彩地，无条件领受令嫐垂青这一无可估量的恩赐。真正的罪犯一日未曾归案、这重重疑团一日不曾彻底廓清，我的焦灼便只得继续自抑。我太爱您的女儿，除了最清白的名誉，不能带给她任何别的东西。我说得可对，斯泰弗森特小姐？」
+伯特兰情不能自禁地低下了头，有一瞬间，整个房间里弥漫着一种尽善尽美的宁静，若非敬畏，便是近乎敬畏的静默；可忽然，一声低沉而坚决的「不！」传来，伯特兰转向斯泰弗森特先生，喊道：「您太好了，而这一刻的欢欣，足以抵偿许许多多个钟头的忧伤与焦灼；可我尚未赢得她。霍普古德既承认与这桩盗窃有牵连，这一事实尚不足以将银行的诸位职员与本案的一切瓜葛洗刷干净，使我可以安然、光彩地，无条件领受令爱垂青这一无可估量的恩赐。真正的罪犯一日未曾归案、这重重疑团一日不曾彻底廓清，我的焦灼便只得继续自抑。我太爱您的女儿，除了最清白的名誉，不能带给她任何别的东西。我说得可对，斯泰弗森特小姐？」
 
 ===Original===
 She cast a glance at her father, and bowed her head. "You are right," she repeated.
@@ -10797,7 +10789,7 @@ On the other hand, the awful nature of the circumstances which had brought her t
 And yet if the poor creature in the hospital might be moved to repentance by some word from Mrs. Hamlin, would it not be a kindness to the latter to allow her, though even at the risk of her life, to accomplish the end for which she indeed professed to live?
 
 ===Chinese===
-那是一个冬日下午的傍晚时分。宝拉（Paula）回到格罗特韦尔（Grotewell）准备过这几周就要成婚了，此刻正坐在她姑母那间古雅小客厅的窗前出神。她的目光落在眼前一片田野上，那田野被夕阳的余晖染得通红一片，可她的心思却飞到了远方。她的心飞向了她最爱的那个人；飞向了西塞莉（Cicely），她正耐心等待着那桩失窃债券之谜能够水落石出；飞向了伯特兰（Bertram），他正热切地——却至今徒劳地——四处寻找那个失踪的看门人；最后，也同样要紧的，飞向了那个可怜的、悲惨的人，那个正在纽约一家医院里哀吟着熬过余生的女子——因为那天散步时瞥见雅法家的宅子，又把她对雅克琳最为鲜活的记忆一并勾了起来。这个被遗弃之人所做过、所承受过的一切，像一块重石压在宝拉的心头。而自她回到格罗特韦尔以来，一直有一桩事在她心头萦绕不去——那便是：她究竟该不该把她已经见过、也曾与之说过话这件事，告知哈姆林夫人（Mrs. Hamlin）——这个她所爱、所日夜祈求的人。这个问题以一种非要得到一个答案的执拗，压迫着她的心思。这事说起来，赞成与反对的理由都有许多。哈姆林夫人身子不大爽快，虽说还能勉强继续她的守候，却已一日一日显出衰弱的样子。倘若让她知道，另有一双眼睛也曾凝视过她日日盼望其归来的那个憔悴身影；另一双嘴唇也曾吻过她渴望搂进怀里的那道疤痕斑斑、苍白惨淡的额头；她所爱、又对其命运一无所知的那个人，如今还活着，也有人好好照应着——尽管她栖身之处不过是一家医院，她的前景不过是坟墓——倘若让她知道这些，或许于她也是一种慰藉罢。
+那是一个冬日下午的傍晚时分。宝拉（Paula）回到格罗特韦尔（Grotewell）准备过这几周就要成婚了，此刻正坐在她姨母那间古雅小客厅的窗前出神。她的目光落在眼前一片田野上，那田野被夕阳的余晖染得通红一片，可她的心思却飞到了远方。她的心飞向了她最爱的那个人；飞向了西塞莉（Cicely），她正耐心等待着那桩失窃债券之谜能够水落石出；飞向了伯特兰（Bertram），他正热切地——却至今徒劳地——四处寻找那个失踪的看门人；最后，也同样要紧的，飞向了那个可怜的、悲惨的人，那个正在纽约一家医院里哀吟着熬过余生的女子——因为那天散步时瞥见杰法家的宅子，又把她对雅克琳最为鲜活的记忆一并勾了起来。这个被遗弃之人所做过、所承受过的一切，像一块重石压在宝拉的心头。而自她回到格罗特韦尔以来，一直有一桩事在她心头萦绕不去——那便是：她究竟该不该把她已经见过、也曾与之说过话这件事，告知哈姆林夫人（Mrs. Hamlin）——这个她所爱、所日夜祈求的人。这个问题以一种非要得到一个答案的执拗，压迫着她的心思。这事说起来，赞成与反对的理由都有许多。哈姆林夫人身子不大爽快，虽说还能勉强继续她的守候，却已一日一日显出衰弱的样子。倘若让她知道，另有一双眼睛也曾凝视过她日日盼望其归来的那个憔悴身影；另一双嘴唇也曾吻过她渴望搂进怀里的那道疤痕斑斑、苍白惨淡的额头；她所爱、又对其命运一无所知的那个人，如今还活着，也有人好好照应着——尽管她栖身之处不过是一家医院，她的前景不过是坟墓——倘若让她知道这些，或许于她也是一种慰藉罢。
 
 可在另一方面，把雅克琳弄到今日这般地步的那桩变故，其性质之可怕，又足以叫任何一个宽厚的心肠，在三思之后，仍不敢贸然用那一桩罪行的述说，去惊扰像哈姆林夫人这样一个人的爱心与信赖——须知正是那桩罪行，雅克琳才亲手害死了自己的孩子，也险些送了自己的性命。倒不如让这可怜的老太太怀着那一线渺茫的希望继续等下去，直到她沉沉地躺进坟墓里，也好过用一番披露，道出她那心头肉是怎样一意孤行、自甘堕落，从而一下子把她的性命和指望都一并毁掉。
 
@@ -10809,9 +10801,9 @@ The mind of Paula was as yet undecided, when a child from the village passed the
 Telling her aunts that she had a call to make in the village, she glided hurriedly away, and ere she realized all to which she was committed, found herself standing in the now darkened streets, before the grim door of that dread and mysterious mansion. Never had it looked more forbidding; never had the two gruesome poplars cast a deeper shadow, or rustled with a more woeful sound in the chill evening air. The very windows seemed to repel her with their darkened panes, behind which she could easily imagine the spirits of the dead, moving and peering. A chill not unlike that of terror, assailed her limbs, and it was with a really heroic action that she finally opened the gate and glided up the path made by the daily steps of her aged friend. To thrust the big key into the lock required another effort, but that once accomplished, she stilled every tumultuous beating of her heart, by crying under her breath, "She has done this for one whom she has not seen for fifteen years; shall I then hesitate, who know the real necessity of her for whom this hour is made sacred?"
 
 ===Chinese===
-宝拉的心思尚未拿定，村里一个孩童正打窗前过，一眼瞧见她坐在那儿，便递给她一个小包，只附了简简单单一句话：哈姆林夫人病得很重。包里装的，果如她所料，是那把雅法大宅的大钥匙。宝拉不必再要多言，便已明白要她做的是什么，于是着手去兑现她早先许给这位痴心之人的诺言。因为她虽然明知这桩守夜于事无补，却仍旧决意把它做完。到那昏暗的旧宅里坐上一个钟头，总比向哈姆林夫人分说缘由要容易些。况且这个时辰正宜祷告，而天知道，这一切牵挂与焦虑所系的那个可怜人，正需要有人为她献上一切所能献上的祈求。
+宝拉的心思尚未拿定，村里一个孩童正打窗前过，一眼瞧见她坐在那儿，便递给她一个小包，只附了简简单单一句话：哈姆林夫人病得很重。包里装的，果如她所料，是那把杰法大宅的大钥匙。宝拉不必再要多言，便已明白要她做的是什么，于是着手去兑现她早先许给这位痴心之人的诺言。因为她虽然明知这桩守夜于事无补，却仍旧决意把它做完。到那昏暗的旧宅里坐上一个钟头，总比向哈姆林夫人分说缘由要容易些。况且这个时辰正宜祷告，而天知道，这一切牵挂与焦虑所系的那个可怜人，正需要有人为她献上一切所能献上的祈求。
 
-她告诉几位姑母，说是村里有一处礼要拜访，便匆匆地溜了出去。等她恍然意识到自己已应承下的是怎样一件事时，她已立在如今已黑下来的街上了——正立在那座阴森可怖、神秘莫测的宅子那扇严峻的大门前。那宅子从来不曾显得这般拒人于千里之外；那两棵阴森的白杨树从来不曾投下这般浓重的阴影，也从来不曾在寒夜的冷风里簌簌作响得这般凄凉。便是那一扇扇窗户，也仿佛用它们那漆黑的玻璃在排斥她——在那黑玻璃背后，她很容易就想象出亡魂的鬼影在游移窥探。一阵近乎恐惧般的寒意袭上她的四肢，而她终于推开院门、沿着那条由她这位老友日日脚步踏出的小径走上去时，确乎是一种真正的英勇之举。要把那把大钥匙塞进锁孔，还须再使一把劲；可这一旦做成，她便用一句压在喉咙底下的低呼，按下了心头每一阵狂乱的跳动：「她为一个十五年来不曾见过的人尚且如此；我既深知这一个为她而定为神圣的时辰里，藏着怎样的迫切，难道反倒要犹豫么？」
+她告诉两位姨母，说是村里有一处礼要拜访，便匆匆地溜了出去。等她恍然意识到自己已应承下的是怎样一件事时，她已立在如今已黑下来的街上了——正立在那座阴森可怖、神秘莫测的宅子那扇严峻的大门前。那宅子从来不曾显得这般拒人于千里之外；那两棵阴森的白杨树从来不曾投下这般浓重的阴影，也从来不曾在寒夜的冷风里簌簌作响得这般凄凉。便是那一扇扇窗户，也仿佛用它们那漆黑的玻璃在排斥她——在那黑玻璃背后，她很容易就想象出亡魂的鬼影在游移窥探。一阵近乎恐惧般的寒意袭上她的四肢，而她终于推开院门、沿着那条由她这位老友日日脚步踏出的小径走上去时，确乎是一种真正的英勇之举。要把那把大钥匙塞进锁孔，还须再使一把劲；可这一旦做成，她便用一句压在喉咙底下的低呼，按下了心头每一阵狂乱的跳动：「她为一个十五年来不曾见过的人尚且如此；我既深知这一个为她而定为神圣的时辰里，藏着怎样的迫切，难道反倒要犹豫么？」
 
 ===Original===
 The slow swinging open of the door was like an ushering into the abode of ghosts, but she struck a light at once, and soon had the satisfaction of beholding the dismal room with its weird shadows, resolve into its old and well remembered aspect. The ancient cabinet and stiff haircloth sofa, Colonel Japha's chair by the table, together with all the other objects that had attracted her attention in her former visit, confronted her again with the same appearance of standing ready and waiting, which had previously so thrilled her. Only she was alone this time, and terror mingled with her awe. She scarcely dared to glance at the doors that led to other portions of the house. In her present mood it would seem so natural for them to swing open, and let upon her horrified gaze the stately phantom of the proud old colonel or the gentler shade of Jacqueline's mother. The moan of the wind in the chimney was dreadful to her, and the faint rumbling sounds of mice scampering in the walls, made her start as though a voice had spoken.
@@ -10827,7 +10819,7 @@ But presently the noise of a sleigh careering by the house recalled her to herse
 Suddenly she stood still; the noise she had just heard, was not made by the pattering of mice along the rafters, or even the creaking of the withered vines that clung against the walls! It was a human sound, a clicking as of the gate without, a crunching as of feet dragging slowly over the snow. Was Mrs. Hamlin coming after all, or—she could not formulate her fear; a real and palpable danger from the outside world had never crossed her fancy till now. What if some stranger should enter, some tramp, some—a step on the porch without made her hair rise on her forehead; she clasped her hands and stood trembling, when a sudden moan startled her ears, followed by the sound of a heavy fall on the threshold, and throwing aside all hesitation, she flung herself forward, and tearing open the door, saw—oh, angels that rejoice in heaven over one sinner that repenteth, let your voices go up in praise this night, for Jacqueline Japha has returned to the home of her fathers!
 
 ===Chinese===
-忽然她定住了脚步；她方才听见的那个声响，绝不是老鼠顺着椽子奔跑的窸窣声，也不是攀附在墙上的枯藤所发出的吱嘎声！那是人的声响，像是外头院门的搭扣响了一声，又像是脚拖着步子在雪地上慢慢碾过的咯吱声。莫非哈姆林夫人终究还是来了，抑或——她不敢把自己的恐惧想个明白；从外头世界而来的、真真切切的危险，直到此刻，竟从未掠过她的脑际。倘若有个陌生人闯进来，倘若是个流浪汉，倘若——门外廊上一记脚步声，惊得她额前的头发都竖了起来；她紧攥着双手，浑身颤抖地立在那里。忽然一声呻吟刺入她耳中，紧接着便是门槛上一声沉沉的倒地的声响。她一把抛开所有的犹豫，抢步上前，猛地拉开那扇门，只见——啊，在天上为着一个悔罪的罪人而欢喜的天使啊，让你们的歌声今夜都化作赞美罢，因为雅克琳·雅法（Jacqueline Japha）已经回到了她祖父亲的家中！
+忽然她定住了脚步；她方才听见的那个声响，绝不是老鼠顺着椽子奔跑的窸窣声，也不是攀附在墙上的枯藤所发出的吱嘎声！那是人的声响，像是外头院门的搭扣响了一声，又像是脚拖着步子在雪地上慢慢碾过的咯吱声。莫非哈姆林夫人终究还是来了，抑或——她不敢把自己的恐惧想个明白；从外头世界而来的、真真切切的危险，直到此刻，竟从未掠过她的脑际。倘若有个陌生人闯进来，倘若是个流浪汉，倘若——门外廊上一记脚步声，惊得她额前的头发都竖了起来；她紧攥着双手，浑身颤抖地立在那里。忽然一声呻吟刺入她耳中，紧接着便是门槛上一声沉沉的倒地的声响。她一把抛开所有的犹豫，抢步上前，猛地拉开那扇门，只见——啊，在天上为着一个悔罪的罪人而欢喜的天使啊，让你们的歌声今夜都化作赞美罢，因为雅克琳·杰法（Jacqueline Japha）已经回到了她先祖的家中！
 
 ===Original===
 She had fainted, and lay quite still on the threshold, but Paula, who was all energy now, soon had her in the centre of the sitting-room, and was applying to her such restoratives as had been provided against this very emergency. She was holding the poor weary head on her knee, when the wan eyes opened, and looking up, grew wild with a disappointment which Paula was quick to appreciate.
@@ -10843,11 +10835,11 @@ Paula stooped and kissed her. "I am going to get your bed ready," said she. And 
 ===Chinese===
 她已经晕了过去，一动不动地躺在门槛上。可此刻浑身是劲的宝拉，不多时便把她挪到了起居室正中，正为她施用那些专为这一桩意外而预备好的提神之物。她正把那颗可怜的、疲惫不堪的头捧在自己膝上，那双黯淡的眼睛忽然睁了开来，仰面望上去，随即因一股失望而变得狂乱——这失望，宝拉立刻便心领神会。
 
-「你在找玛吉丽（Margery），」她说。「玛吉丽随后就到；她今夜身上不好，我便是来替她的。可她一听说你回来了，要她躺在床上可就难了，再重的病也拴不住她。我是宝拉，我也爱你，也欢迎你——啊，这样高高兴兴地欢迎你回来。」
+「你在找玛乔丽（Margery），」她说。「玛乔丽随后就到；她今夜身上不好，我便是来替她的。可她一听说你回来了，要她躺在床上可就难了，再重的病也拴不住她。我是宝拉，我也爱你，也欢迎你——啊，这样高高兴兴地欢迎你回来。」
 
 那女子那双浑浊黯淡的眼里悄悄爬上来的那股渴慕之色，奇怪地变深了，也变柔了。
 
-「你便是那个告诉我玛吉丽之事的人，」她说，「便是那个叫我把我那孩子带到这儿来安葬的人。我记得的，虽说那时候我好像全没在意。日日夜夜里，穿过我所有的苦痛，我都记着；等我一旦能够下地走路了，我便从医院里偷偷溜了出来。这一来是要了我的命了，可我总算能死在我父亲家里了。」
+「你便是那个告诉我玛乔丽之事的人，」她说，「便是那个叫我把我那孩子带到这儿来安葬的人。我记得的，虽说那时候我好像全没在意。日日夜夜里，穿过我所有的苦痛，我都记着；等我一旦能够下地走路了，我便从医院里偷偷溜了出来。这一来是要了我的命了，可我总算能死在我父亲家里了。」
 
 宝拉俯下身去吻了她。「我去给你把床铺好。」她说。这一回她再不犹豫了，推开那扇通往那几处昏暗内室去的门——而几分钟之前，那里头还叫她怕得要命。
 
@@ -10905,7 +10897,7 @@ And the fire which had been kindled to welcome the prodigal back, burned on; and
 
 可那张苍老的脸迎上她的目光，却不是悲伤之色；宝拉不知为何猛地一惊，便侧身让开，哈姆林夫人穿过屋子，在心肝儿的床边静静地跪了下来。
 
-「玛吉丽！」
+「玛乔丽！」
 
 「雅克琳！」
 
@@ -11073,8 +11065,6 @@ With a quick, not undignified action, Cummins stepped back. "Gentlemen," said he
 
 「我的上司便在这里！」那人指着西尔维斯特先生说道，「我承认，他虽不自知，可到底是我的上司；至于我身为警员一节——那是五年前的事，今日却不是了。」说时，他一手抹下那副连鬓胡，一手摘去那副护目镜——那看门人霍普古德，便赫然立于众人之前！
 
----
-
 ===Original===
 It was a radiant figure that met Cicely, when she came downstairs with Paula, and a joyous group that soon surrounded the now blushing and embarrassed janitor, with questions and remarks concerning this great and unexpected development of affairs. But the fervor with which Mr. Stuyvesant clasped Bertram's hand, and the look with which Cicely turned from her young lover to bestow a final kiss upon the departing bride, was worth all the pains and self-denial of the last few weeks—or so the janitor thought, who with a quicker comprehension than usual, had divined the situation and rejoiced in the result. But the most curious thing of all was to observe how, with the taking off of his goggles, Hopgood had relapsed into his old shrinking, easily embarrassed self. The man who but a few minutes before had related in their hearing a clear and succinct narrative, now shrank if a question was put him, and stammered in quite his ancient fashion, when he answered Mr. Sylvester's shake of the hand, by a hurried:
 
@@ -11100,8 +11090,6 @@ Mr. Sylvester informed him; then added, "But look here, Hopgood, answer me one t
 「唉，先生，」对方摇着头答道，「一个人一辈子只会一副化装的本事，做职业侦探是没多大出息的。一副护目镜、一把红胡须，能蒙得住一个坏人，却蒙不住五十个。我这双眼睛是我命里的克星，先生，到头来叫我为它们丢了差事。只要能把它们遮起来，我便万事大吉。这不但使我像个像样的人，叫我放胆说话、放胆思虑，更把我化装得连我最好的朋友都认不出来；可时日一久，我这副护目镜太出名了，警务上便觉得我再无可大用之处，我也就不得不递上辞呈。这实在可惜，可我毫无变通的余地，先生。我若不是诸位一向认得的那副笨拙、口吃的模样，便是方才诸位所见的那位库明斯其人。」
 
 「无论哪一副模样，都是个诚实的人。」西尔维斯特先生答道，便放那看门人去了。
-
----
 
 ===Original===
 One more scene, and this in the house which Paula is henceforth to make a home for herself and its once melancholy owner. They have come back from their wedding-journey, and are standing in their old fashion, he at the foot, and she halfway up the stairs. Suddenly she turns and descends to his side.
@@ -11139,7 +11127,7 @@ It was only a line; but it made Mr. Sylvester's brow flush and his voice tremble
 ---
 
 ===Chinese===
-她抬起脸来，那一笑灿若星辰。「啊，上帝是慈悲的，」她喊道，「你必不至于少了那份十全十美的快乐；」说着，她从口袋里掏出一张小纸片，放进他手里。「这是我们去为雅克琳·雅法（Jacqueline Japha）入殓时，在她贴胸之处找到的。」
+她抬起脸来，那一笑灿若星辰。「啊，上帝是慈悲的，」她喊道，「你必不至于少了那份十全十美的快乐；」说着，她从口袋里掏出一张小纸片，放进他手里。「这是我们去为雅克琳·杰法（Jacqueline Japha）入殓时，在她贴胸之处找到的。」
 
 那不过区区一行字；却叫西尔维斯特先生热潮涌上额头，声音也为之颤抖。
 

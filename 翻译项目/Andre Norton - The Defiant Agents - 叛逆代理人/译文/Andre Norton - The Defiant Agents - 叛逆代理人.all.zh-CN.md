@@ -34,7 +34,7 @@ But fanciful imaginings did not cushion or veil cold, hard fact. Dr. Gordon Ashe
 His neighbor to the right, Colonel Kelgarries, leaned forward to ask harshly: “No chance of a mistake?”
 
 ===Chinese===
-办公室四面素墙无一开窗，桌面上也没有外界阳光聚落的光斑。然而陈列在桌面上的那五盘磁盘却似有微光流转——也许是它们可能闯下的、……已经闯下的祸患，那股热力正在盘中灼灼燃烧。
+办公室四面素墙无一开窗，桌面上也没有外界阳光汇聚的光斑。然而陈列在桌面上的那五盘磁盘却似有微光流转——也许是它们可能闯下的、……已经闯下的祸患，那股热力正在盘中灼灼燃烧。
 
 但再奇诡的想象，也无法缓冲或遮蔽冷硬的事实。戈登·阿什医生（Dr. Gordon Ashe）正满怀不快地凝视着这排磁盘，他微微摇头，像是要把脑子里这类蛛网般的杂念甩脱。
 
@@ -764,7 +764,7 @@ Those nose horns had an ugly look; this thing might be a fighter rather than a r
 Again he received a message. Naginlta was on the opposite side of the clearing. If the creatures depended on speed, then Travis believed they could probably outrun not only him but the coyotes as well﻿—which left cunning and some sort of plan.
 
 ===Chinese===
-他的观察转上了更实际的方向。羚羊保命靠的是速度，尽管它那没个够的好奇心也会把它骗进猎程之内。这几只兽的细胞提示着同等程度的脚力，而特拉维斯手无寸铁。
+他的观察转上了更实际的方向。羚羊保命靠的是速度，尽管它那没个够的好奇心也会把它骗进猎程之内。这几只兽的细腿提示着同等程度的脚力，而特拉维斯手无寸铁。
 
 鼻上那对角瞧着凶险；这东西兴许是个斗士，而非善跑之辈。可从郊狼闪进他心里的那个念头已经扎了根。特拉维斯饿了，他是个猎手，眼前就是长着蹄子的肉——模样再怪也是肉。
 
@@ -1606,7 +1606,7 @@ Still the stranger did not resume the struggle. They could not lie in this posit
 The younger man ran up with an extra bow cord, and in a moment they had bonds on the struggling captive. Travis rolled their catch over, reaching down for a fistful of hair to pull the head into a patch of clearer light.
 
 ===Chinese===
-他感到对手瘫软下去，却警惕着不肯松手，因为陌生人那粗重的喘息不是昏迷之人的喘息。两人就这般躺着，未知者仍被特拉维斯紧紧锁着，却不再挣扎。阿帕奇人听见索伊正用老练骑手那种抚慰的絮语安那匹马。
+他感到对手瘫软下去，却警惕着不肯松手，因为陌生人那粗重的喘息不是昏迷之人的喘息。两人就这般躺着，未知者仍被特拉维斯紧紧锁着，却不再挣扎。阿帕奇人听见索伊正用老练骑手那种抚慰的絮语安抚那匹马。
 
 陌生人仍没有恢复挣扎。总不能这么躺上一夜，特拉维斯苦中带谑地想着。他挪动了钳制，果然等来意料之中那闪电般的反扑。可它终究不够快——特拉维斯已把对方的双手别到背后，将那两只纤细得近乎秀气的手腕合拢扣住。
 
@@ -1838,7 +1838,7 @@ He chuckled with laughter at the prim tone of her voice. “And you see here Tso
 
 「印第安人——美洲印第安人。」他解释道。「可你还没回答我的问题，凯德莎。你为什么从自己的族人身边逃跑？」
 
-「不是从我的族人身边，」她说着，斩钉截铁地摇头，「是从那些人身边。事情是这样的——唉，怎么才能让你真正明白？」月光下她摊开湿手，袖上的湿痕贴着臂膀。「一边是我金帐汗国的族人——虽然我们从前是另一副样子，先前那种日子还能记起零零碎碎。另一边，是住在天船上的人，他们用那机器，叫我们只敢想他们要我们想的念头。可这是为什么，」她专注地望着特拉维斯——「为什么我竟想把这一切都告诉你？真怪。你说你是印第安人——美洲人——那我们就是敌人了？记忆里有一部分说我们是……曾是……
+「不是从我的族人身边，」她说着，斩钉截铁地摇头，「是从那些人身边。事情是这样的——唉，怎么才能让你真正明白？」月光下她摊开湿手，袖上的湿痕贴着臂膀。「一边是我金帐汗国的族人——虽然我们从前是另一副样子，先前那种日子还能记起零零碎碎。另一边，是住在天船上的人，他们用那机器，叫我们只敢想他们要我们想的念头。可这是为什么，」她专注地望着特拉维斯——「为什么我竟想把这一切都告诉你？真怪。你说你是印第安人——美洲人——那我们就是敌人了？记忆里有一部分说我们是……曾是……」
 
 ===Original===
 “Let us rather say,” he corrected her, “that the Apaches and the Horde are not enemies here and now, no matter what was before.” That was the truth, Travis recognized. By all accounts his people had come out of Asia in the very dim beginnings of migrating peoples. For all her dark-red hair and gray eyes, this girl who had been arbitrarily returned to a past just as they had been by Redax, could well be a distant clan-cousin.
@@ -1894,7 +1894,7 @@ Travis hesitated. He did not want to tell of the wrecked ship, the fact that his
 ===Chinese===
 「他们的控制机器有这么个门道——只对一定距离内的人起作用。初次着陆那阵子他们就发现了：猎手们放胆外出，许多一去不返。打那以后，再派猎手出去踏勘这片土地，他们就坐着飞行器带着机器一路跟着，好叫人再也逃不掉。可我们知道！」凯德莎的手指蜷成了小小的拳。「是的，我们知道，只要能跑到机器够不着的地方，自由就是我们的。我们盘算过——我们中许多人——都盘算过。后来，九、十个昼夜之前，那些人忽然异常亢奋。他们聚在船里，盯着他们的机器。然后出事了。有一阵子，那些机器全死了下来。
 
-「扎加泰（Jagatai）、库查尔（Kuchar）、我兄弟胡拉古尔（Hulagur）、门利克（Menlik）……」她扳着指头数名字。「他们袭了马群，冲了出去……」
+「察合台（Jagatai）、库查尔（Kuchar）、我兄弟胡拉古尔（Hulagur）、门利克（Menlik）……」她扳着指头数名字。「他们袭了马群，冲了出去……」
 
 「那你呢？」
 
@@ -2926,7 +2926,7 @@ Now even the ponies shuffled on with drooping heads, picking a way in a cut whic
 ===Chinese===
 「他们在前面等着。」特拉维斯证实。
 
-时近正午，暑气在乱石路上蒸腾积聚，空气本身都像坠着铅。鞑靼人脱掉了沉重的厚重外衣，把帽子的毛边高高卷起，露出汗珠密布的脸。每次歇脚，那只马奶酒皮囊都在各人手中传来传去。
+时近正午，暑气在乱石路上蒸腾积聚，空气本身都像坠着铅。鞑靼人脱掉了厚重的外衣，把帽子的毛边高高卷起，露出汗珠密布的脸。每次歇脚，那只马奶酒皮囊都在各人手中传来传去。
 
 如今连矮种马都耷拉着脑袋蹭步前行，在一条渐渐深陷成峡谷的冲沟里择路。特拉维斯留意着斥候的踪影。而且这已不是他头一回想起郊狼的不告而别。也不知怎的，在鞑靼营地那会儿，他一直笃定地指望：只要他动身翻山返回，两只动物自会来与他会合。
 
@@ -3278,7 +3278,7 @@ The result of the conference in the south had been this uneasy alliance. From th
 ===Chinese===
 他们清早穿过分隔山口，走过亡命徒们熟稔的那片地段，抵达了这个位置。从这里可以俯瞰那片争议之地——临时盟友们一口咬定，赤色分子在那里掌握着全盘控制。
 
-南边那场会谈的成果，便是这桩貌合神离的联盟。从一开始特拉维斯就明白，休想让氏族绑定任何既定方案；就连凑出这支侦察队、顶住德克雷和他那伙守旧派的顽固阻挠，已算得上一桩大功。就这样，六名阿帕奇人作为先锲子插进了北边。
+南边那场会谈的成果，便是这桩貌合神离的联盟。从一开始特拉维斯就明白，休想让氏族绑定任何既定方案；就连凑出这支侦察队、顶住德克雷和他那伙守旧派的顽固阻挠，已算得上一桩大功。就这样，六名阿帕奇人作为先头楔子插进了北边。
 
 ===Original===
 “Beyond this,” Menlik repeated, “they keep watch and can control us with the caller.”
@@ -4730,7 +4730,7 @@ Buck wet his lips. “I think—fear …” His voice dropped a little, almost a
 
 「不，起初我也这么想。后来我发现，最厉害的地方不在安放我们亡者的那间舱室附近，而在更高的地方——雷达克斯舱。我想那台机器兴许还在运转，只是运转的方式错了——如今它唤醒的不再是我们祖先的旧忆，而是催生出自古以来在黑暗中纠缠过我们的所有恐惧。我告诉你，特拉维斯，我从那地方出来的时候，是德克雷牵着我的手走的，仿佛我是个孩子。而他自己抖个不停，像一个再也暖不过来的人。那里面有一种超出我们理解的邪祟。我想，那个鞑靼姑娘哪怕只在那里待上一小会儿，也会被吓得够呛——吓到后来任何一个受过训练的科学家一检查她，就知道这里面有桩值得探究的蹊跷。」
 
-「那些猿怪——会不会是他们试着开动了雷达克斯？」特拉维斯暗想。把机器和那些生物扯到一起，表面上看纯属荒唐。可它们曾在这处古老文明的两颗行星上被发现，阿什也曾认为，它们或许是一种曾经拥有智慧的物种退化后的残余。
+「那些猿怪——会不会是它们试着开动了雷达克斯？」特拉维斯暗想。把机器和那些生物扯到一起，表面上看纯属荒唐。可它们曾在这处古老文明的两颗行星上被发现，阿什也曾认为，它们或许是一种曾经拥有智慧的物种退化后的残余。
 
 ===Original===
 “That is possible. If so, they raised a storm which drove them out and killed one of them. The ship is a haunted place now.”
@@ -6336,7 +6336,7 @@ The three alien weapons were lashed into a square of Mongol fabric, hidden from 
 Travis stared beyond the Tatar shaman to the men about the fire. His nightmare dragged into the open … What if a ship did come in, one with Ashe, Murdock, men he knew and liked, friends on board? What then of his guardianship of the towers and their knowledge? Could he be as sure of what to do then? He rubbed his hand across his forehead and said slowly:
 
 ===Chinese===
-三件异星武器已捆进一方蒙古织物里，藏住了形迹——尽管要把它们从心里关出去，没这么容易。其他人里，无论阿帕奇人还是蒙古人，见过的只有寥寥几个；必须赶它们的威力人尽皆知之前归还。
+三件异星武器已捆进一方蒙古织物里，藏住了形迹——尽管要把它们从心里关出去，没这么容易。其他人里，无论阿帕奇人还是蒙古人，见过的只有寥寥几个；必须赶在它们的威力人尽皆知之前归还。
 
 「我不知道往后的岁月里，」巴克沉吟道，「人们会不会传说，我们像斩雷者当年那样，从天上扯下闪电来相助。但这样做是对的。我们必须归还它们，让那道山谷和它所容纳的一切成为禁忌。」
 

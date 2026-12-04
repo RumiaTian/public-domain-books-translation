@@ -1076,7 +1076,7 @@ Asaki laughed. “Captain, I do not question your ability to flit from world to 
 ===Chinese===
 在那片绿色幽暗里，时间没什么意义。可当他们一路砍到重新碰上岩壁时，太阳说，一天已过到后半晌深处。他们在最后一棵树的垂枝下歇脚喘气。
 
-「神了！」杰利科撕裂的手臂用三角巾吊在胸前，正从高处下来——他刚才在那儿用望远镜。「我们一路笔直穿过，靠绕那段丛林抄了近十英里。长官，关于贵族人穿越荒野、从不丢掉体内自带『导航波束』的本事，人家怎么说我如今全信了。罗盘一失灵，不瞒您说，我心里一直养着好大的一窝疑影。」
+「神了！」杰利科撕裂的手臂用三角巾吊在胸前，正从高处下来——他刚才在那儿用望远镜。「我们一路笔直穿过，靠绕那段丛林抄了近十英里。长官，关于您族人穿越荒野、从不丢掉体内自带『导航波束』的本事，人家怎么说我如今全信了。罗盘一失灵，不瞒您说，我心里一直养着好大的一窝疑影。」
 
 阿萨基笑了。「船长，我并不怀疑您在世界之间穿梭的本事，也不怀疑您怎么学会同奇特的人类和非人类都做起了买卖。各家有各家的奥秘。在卡特卡，每个男孩成为男人之前，都必须学会在丛林里辨路，不许用任何仪器帮忙，只能凭这里头的东西。」他拇指点了点额头。「就这样，一代又一代，我们养出了归巢的本能。没养出来的，也没能活着生下同样缺这根弦的后代。我们是循着嗅迹也能奔跑的猎犬，是身体里揣着比罗盘更灵的东西的迁徙者。」
 
@@ -1202,7 +1202,7 @@ The apes came forward, partially erect, at a shambling run. The first two, bulls
 ===Chinese===
 一团烧红的火，比戴恩前夜受的任何木刺酷刑都狠，扎进他两肩之间。他翻过背，蹭着地往前挪，一面碾死火蜂（fire-wasp），一面给蜇处糊上凉泥。声声痛呼告诉他受苦的不止他一个——所有人都把手插进身下的黏泥，往脸上、头上拍。
 
-「猿来了。……」这半声喊惊醒了丛林地上的众人。岩猿本性不改，此刻正涌下山来，一路咳嗽似的叫阵，广而告之他们的进攻。也多亏他们这一族改不掉的毛病，才救了原本的猎物们。
+「猿来了。……」这半声喊惊醒了丛林地上的众人。岩猿本性不改，此刻正涌下山来，一路咳嗽似的叫阵，广而告之它们的进攻。也多亏它们这一族改不掉的毛病，才救了原本的猎物们。
 
 猿群半直立着冲来，跑得一颠一颠。头两只近六英尺的壮猿，在阿萨基的针枪火力下栽倒了。第三只不知怎么漏了网，向左一拐，斜刺里朝戴恩蹦来。那张猪吻豁然咧开，露出青绿的獠牙，那畜生身上可怕的恶臭呛得他倒抽一口气，特兰人一把抽出了力场刀。
 
@@ -1770,7 +1770,7 @@ Jellico agreed to that. “Come on!” he barked to Tau and Dane.
 ===Chinese===
 杰利科的爆能枪正中面门，第二头公兽竟发出一声近乎犬吠的哀鸣。瞎了眼的畜生晕头转向地往前撞，爬上了山坡。第三头挨了尼亚马尼针枪的一记射线。首席护林官却从藏身的岩石后跃到船长避难的那块岩石旁，一把将他拽到了开阔地。
 
-「不能让他们把我们堵死在这儿！」
+「不能让它们把我们堵死在这儿！」
 
 杰利科深以为然。「跟上！」他冲陶和戴恩吼道。
 
@@ -2512,7 +2512,7 @@ It took some time to get the facts of their triumph sorted out. Two of the off-w
 ===Chinese===
 杰利科跪下，手先去试心跳，再去碰医生那张疲惫脏污的脸。「对他再好没有了。」他利落地说。「他到头了。」
 
-把他们得胜的事实理清楚，花了一些时间。外星偷猎客中两名为自己陪了命。另外那个和那个宇航员成了俘虏，尼亚马尼另外还圈来了戴恩为救陶而灼伤的那个人。年轻宇航员把医生在棚子里安顿舒服后回来，只见阿萨基和杰利科正开着一庭临时讯问。
+把他们得胜的事实理清楚，花了一些时间。外星偷猎客中两名赔了命。另外那个和那个宇航员成了俘虏，尼亚马尼另外还圈来了戴恩为救陶而灼伤的那个人。年轻宇航员把医生在棚子里安顿舒服后回来，只见阿萨基和杰利科正开着一庭临时讯问。
 
 ===Original===
 The dazed native Hunters had been expertly looped together by Nymani and, a little apart from them, the off-worlders were under examination.
@@ -2536,8 +2536,6 @@ The dazed native Hunters had been expertly looped together by Nymani and, a litt
 His answer was lurid and uninformative. But the uniform tunic the other wore could not be so easily explained away. Dane, worn out, stretched his aching length on a pile of mats and lost all interest in the argument.
 ===Chinese===
 他的回答花哨得很，却什么也没交代。可那人身上那件制服上衣，就不是那么容易搪塞过去的了。戴恩精疲力竭，把酸痛的身子往一堆席垫上一摊，对这场争论再没了兴致。
-
----
 
 ===Original===
 Two days later they stood once more on the same terrace where Lumbrilo had wrought his magic and met his first defeat. This time no lightning played along the mountain ridges and the blaze of the sun was so bright and clear that one could hardly believe in the fantastic happenings of that swamp clearing where men had fought with weapons not made by hands. The three from the *Queen* moved away from the parapet to meet the Chief Ranger as he came down the stairs.
@@ -2585,7 +2583,7 @@ The captain of the *Queen* held up his hand. “Nothing would give me greater pl
 
 「可是，我的朋友，您还没看过保留区呢。我向您保证，*这*一回绝不会再出乱子。您回船之前，我们还有好几天——」
 
-「女王号」的船长举起一只手。「没有什么比参观佐博鲁保留区更让我高兴的了，长官——明年去。眼下，我的假期已经到头，「女王号」还在泽霍等我们。另外，请容我送您几卷介绍最新型飞梭的录像带——保证不会飞行故障。」
+「女王号」的船长举起一只手。「没有什么比参观佐博鲁保留区更让我高兴的了，长官——明年去。眼下，我的假期已经到头，『女王号』还在泽霍等我们。另外，请容我送您几卷介绍最新型飞梭的录像带——保证不会飞行故障。」
 
 ===Original===
 “Yes, guaranteed,” Tau added guilelessly, “not to break down, lose course, or otherwise disrupt a pleasant excursion.”

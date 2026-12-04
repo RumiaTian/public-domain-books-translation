@@ -1,4 +1,4 @@
-## X Nethercoats / 十 尼瑟科茨
+## X Nethercoats / X 尼瑟科茨
 ===Original===
 
 We will leave Mrs. Greenow with her niece and two sisters at Yarmouth, and returning by stages to London, will call upon Mr. Grey at his place in Cambridgeshire as we pass by. I believe it is conceded by all the other counties, that Cambridgeshire possesses fewer rural beauties than any other county in England. It is very flat; it is not well timbered; the rivers are merely dikes; and in a very large portion of the county the farms and fields are divided simply by ditches﻿—not by hedgerows. Such arrangements are, no doubt, well adapted for agricultural purposes, but are not conducive to rural beauty. Mr. Grey’s residence was situated in a part of Cambridgeshire in which the above-named characteristics are very much marked. It was in the Isle of Ely, some few miles distant from the Cathedral town, on the side of a long straight road, which ran through the fields for miles without even a bush to cheer it. The name of his place was Nethercoats, and here he lived generally throughout the year, and here he intended to live throughout his life.
@@ -29,7 +29,7 @@ His visits to London had generally been short and far between, occasioned probab
 
 ===Chinese===
 
-这便是尼瑟科茨，全产业约捫十二英亩。
+这便是尼瑟科茨，全产业约占十二英亩。
 这不是个宜于单身汉寻欢的地方——单身汉们通行的那种欢。可格雷先生离开学院至今七年，一直安住在这里。他到剑桥去来方便，这大概大大解了他生涯中本会太甚的沉闷；他又受早年情分的牵引，把大半交际安在伊利大教堂区里。可尽管有这两处可得之乐，他一生仍有许多独处的时辰，渐渐觉出：天下男子中，数他顶需要一个家里的人作伴。
 他上伦敦总是短，又隔得远，多半为书房里缺什么书，或同一份期刊的编辑、出版人有点轻微的文字交涉。其中一回，他遇见了爱丽丝·瓦瓦索尔，便留在城里——我不说留到爱丽丝应承分占他剑桥郡的家，只说留得够久：临走之前他拿定了主意要向她开口。他开了口，我们知道他成了。他得了她的许诺，从那一刻起，他的一生全变了。从前在尼瑟科茨，他小小吸烟室、他的书、他的花草，便是他的全部。如今他开始拿无穷无尽的女性什物环绕自家，许自家无穷无尽的女性福祉，还大大诧异，自家怎会甘愿把生平那样长的一段，消磨在他熬过的那种沉闷的幽居里。他天性不是个急性人；可他如今急了，巴望他幸福的新念头的实现——巴望把那样东西收为私有：他爱它胜过世上一切，或许，也素来只用完全平等的爱爱过它一件。可是虽急，也全然明白自家的急，他却承认：不能指望爱丽丝同他一样急。他如今谋划什么，不能不想着她一份；人生的乐趣，没有一样不指望她分享。可她那头还办不到。她有她在伦敦的宅子、她的都城交际、她的父亲。
 
@@ -64,7 +64,7 @@ This letter she found in her room on her return, and this she answered at once. 
 > 最亲爱的约翰——
 > 我们昨天到家，乏透了，从巴黎一路没停。简直可以说从斯特拉斯堡一路没停，因为我们只在巴黎睡了一夜。我不喜欢斯特拉斯堡。一座尖塔，毕竟算不得一切；搁下尖塔不谈，我也不觉得那式样好。可旅馆不舒服，这一项顶顶要紧；——何况我们先已饱餐了更好一类的美。
 > 我昨晚一进门就接了你的信，我想还是立刻下手的好。我原可以多么情愿地拖一拖，一路说些可爱的小话，若不是我知道那只是懦怯。无论出什么事，我不做懦怯的人，所以我这就告诉你：我不能让你指望我们今年成婚。你自然要问我为什么——你有这个权利——我自然也非答不可。我不知道我拿得出的答话，有哪一句你不至于有权抱怨。若果然如此，我只有求你饶恕我此刻加给你的损伤。
-> 婚姻是人生一大变——于我比于你大得多：你仍住你的旧宅，守你的旧业，仍做你自家的主人，什么都不改——除了添一个伴，那伴或者不是你期望的那样。我却必须样样都改。于我，这如同穿过一座坟走进一个新世界。惯看的一切我将看不见，素来行的路数我须尽数掠下。我本该在接受你之前想到这些；我也想到了。我拿定主意：我既真心爱你，就冒这个险；——为你也为我冒，盼我能给你的幸福添些什么，也盼我保得住自家的。亲爱的约翰，别当我绝望；可实在，你不许催我。我必得把自家调到那个变上。倘若同你过了六个月，哪个早晨我醒来对你说：你这宅子的安静要把我逼疯了——那怎么好？
+> 婚姻是人生一大变——于我比于你大得多：你仍住你的旧宅，守你的旧业，仍做你自家的主人，什么都不改——除了添一个伴，那伴或者不是你期望的那样。我却必须样样都改。于我，这如同穿过一座坟走进一个新世界。惯看的一切我将看不见，素来行的路数我须尽数撂下。我本该在接受你之前想到这些；我也想到了。我拿定主意：我既真心爱你，就冒这个险；——为你也为我冒，盼我能给你的幸福添些什么，也盼我保得住自家的。亲爱的约翰，别当我绝望；可实在，你不许催我。我必得把自家调到那个变上。倘若同你过了六个月，哪个早晨我醒来对你说：你这宅子的安静要把我逼疯了——那怎么好？
 > 你不许再开口，直到冬天过去。这期间我若发觉自家错了，我会谦卑认下我亏负了你，求你饶恕。我也痛快承认这一层。
 
 ===Original===
@@ -90,7 +90,7 @@ He knew, he thought he knew, that there was more in Alice’s mind than a mere w
 
 ===Chinese===
 
-尼瑟科茨的邮件是早饭时送进来的；格雷先生读爱丽丝这封信时，茶和鸡蛋还摆在面前。他读了两遍，才开始想他该怎样办，随后又取出瑞士来的另外一两封——也细细读了。然后他拾起方才在园里戴着的软帽，手里攒着信，踱到灌木和草坪中间去了。
+尼瑟科茨的邮件是早饭时送进来的；格雷先生读爱丽丝这封信时，茶和鸡蛋还摆在面前。他读了两遍，才开始想他该怎样办，随后又取出瑞士来的另外一两封——也细细读了。然后他拾起方才在园里戴着的软帽，手里攥着信，踱到灌木和草坪中间去了。
 他知道——他自以为知道——爱丽丝心里有的，不止是一个缓办的想头。不止是那种迟疑：不肯立刻迈出一步，其实渴望迈，只是不在今朝、便在稍后。他觉出她不快活，不快活是因为她不信她这桩婚事的结果；可他一刻也不曾想到，因此他们之间的婚约就该作废。第一，他爱她太深，容不得这样一个念头进心而不叫他万难痛楚。他是个恒心坚固的人，有些含蓄，不喜新交，因此尤其不喜拆散旧交。毫无疑问，倘他认定爱丽丝的幸福须他作这样的牺牲，他会牺牲，牺牲而不发一句怨言。那打击压不倒他，可那青伤会留在心上，不可磨灭，除了死没有药。他会顺受，也没有人会看出他受了伤。可他从没想到：他这样行事于爱丽丝会有益。他不自觉地拿自家当作两人中更高贵的一个，如今看她，如同看一个受了伤、需要医治的人。她身上落了些软弱，须从别人那里给她力量。他一点也不疑她的爱；可他知道，她近几星期同一两个人过从甚密，那两人的日常言语，最容易磨软她心神的调子。他之没有想到放弃她，正如一个人扭了筋，不会想到把腿锯掉。
 
 ===Original===

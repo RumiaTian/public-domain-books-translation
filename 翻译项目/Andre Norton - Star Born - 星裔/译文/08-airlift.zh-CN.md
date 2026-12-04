@@ -9,11 +9,11 @@ Yet Hobart and Lablet did not, as far as he could tell, share his suspicions. La
 
 The globe had been trailing along the coastline, and now it angled out to glide over a long finger of cape, rocky and waterworn, which pointed at almost a right angle into the sea. This dwindled into a reef of rock, like the nail on a finger. The sea ahead was no unbroken expanse. Instead there was a series of islands, some merely tops of reefs over which the waves broke, others more substantial, rising well above the threatening water, and one or two showing the green of vegetation.
 ===Chinese===
-他们再度升空，可拉夫高兴不起来。本该由霍巴特队长坐的那个位子上，此刻扭坐着一名异族武士，他显然在那椅状的凹座里浑身不自在——那同他惯用的矮凳实在两样。索里基还在第二个乘客位上，只是那位置也挤进了另一个城里来的人，瘦骨嶙峋的膝上横着一杆古怪的武器，颇像地球人的步枪。
+他们再度升空，可拉夫高兴不起来。本该由霍巴特队长坐的那个位子上，此刻扭坐着一名外星武士，他显然在那椅状的凹座里浑身不自在——那同他惯用的矮凳实在两样。索里基还在第二个乘客位上，只是那位置也挤进了另一个城里来的人，瘦骨嶙峋的膝上横着一杆古怪的武器，颇像地球人的步枪。
 
-不，星航人们不是俘虏。照官方说法，他们是盟友。可是，拉夫一面身不由己地跟着球舰朝东北飞，一面暗想：倘若他们不肯顺从异族人的任何提议，这套说辞还能撑多久？他不怀疑球舰上藏着什么惊喜，能一炮把飞梭从天上打下来——比方说，当他扳动面前的操纵杆、朝西边的山脉和星船的安全怀抱飞去的时候。他现在载着的两个异族人，随便哪个都能用那武器制住他，那武器什么都干得出来：或是用某种未知的射线把人活活煮了，或是用气体闷死。他没见识过那些家伙发作，也不想见识。
+不，星航人们不是俘虏。照官方说法，他们是盟友。可是，拉夫一面身不由己地跟着球舰朝东北飞，一面暗想：倘若他们不肯顺从外星人的任何提议，这套说辞还能撑多久？他不怀疑球舰上藏着什么惊喜，能一炮把飞梭从天上打下来——比方说，当他扳动面前的操纵杆、朝西边的山脉和星船的安全怀抱飞去的时候。他现在载着的两个外星人，随便哪个都能用那武器制住他，那武器什么都干得出来：或是用某种未知的射线把人活活煮了，或是用气体闷死。他没见识过那些家伙发作，也不想见识。
 
-然而就他观察，霍巴特和拉布莱特并不认同他的疑虑。拉布莱特一心想看那座神秘的储藏库，队长要么怀着同样的渴望，要么早已盘算明白：想脱身纯属愚蠢。于是他们此刻正向海而去——队长和拉布莱特在球舰上与远征队的首领们同舱，拉夫和通讯技师带着「同伴」——或者说看守——殿后。离开城市前，异族人甚至坚持把飞梭上的地球设备卸掉了大半，还指点说，腾出的储物空间，回程正好装战利品。
+然而就他观察，霍巴特和拉布莱特并不认同他的疑虑。拉布莱特一心想看那座神秘的储藏库，队长要么怀着同样的渴望，要么早已盘算明白：想脱身纯属愚蠢。于是他们此刻正向海而去——队长和拉布莱特在球舰上与远征队的首领们同舱，拉夫和通讯技师带着「同伴」——或者说看守——殿后。离开城市前，外星人甚至坚持把飞梭上的地球设备卸掉了大半，还指点说，腾出的储物空间，回程正好装战利品。
 
 球舰一直沿着海岸线逶迤，此刻斜切出去，滑过一根长长的海岬——岩石嶙峋、浪蚀水磨——几乎以直角戳进海里，末端渐细，收成一串礁石，像手指上的指甲。前方的大海并非浑然一片。那里列着一串岛屿，有的不过是浪花翻卷的礁顶，有的更见厚实，高高隆出凶险的水面，还有一两座透着草木的绿。
 
@@ -26,7 +26,7 @@ The rock had been smoothed off to a flat surface, and at its perimeter were seve
 ===Chinese===
 这串小岛向外延展得极远，飞梭掠过最后一座时，主大陆已没入天边看不见了。此刻他们脚下唯余汪洋。球舰一路疾掠，仿佛驾驶员又添了一把劲，拉夫也跟着加速——他可不想把向导丢了。但这趟横渡大洋之旅，并不打算一气飞完。
 
-正午时分，他又看见平滑如毯的波涛上一道缺口——又一座岛，也可能是北面一块大陆的南端，因为陆地朝那个方向铺展开去，一望无际。球舰盘旋而下，利落地落在一片平顶台地上，拉夫准备跟进。飞梭的起落架在岩石上轻轻一磕时，他看出了迹象：这是处经人手——或者说异族之手——修造的地方，在昔日他的新同伴们君临整个母星的混沌往昔，必曾派过大用场。
+正午时分，他又看见平滑如毯的波涛上一道缺口——又一座岛，也可能是北面一块大陆的南端，因为陆地朝那个方向铺展开去，一望无际。球舰盘旋而下，利落地落在一片平顶台地上，拉夫准备跟进。飞梭的起落架在岩石上轻轻一磕时，他看出了迹象：这是处经人手——或者说外星之手——修造的地方，在昔日他的新同伴们君临整个母星的混沌往昔，必曾派过大用场。
 
 岩石削磨得平平整整，四缘立着几座小小的圆顶屋。然而，正如乡野与城中（除了城的最核心）一样，此地笼罩着一股被弃置的气息。
 
@@ -37,7 +37,7 @@ Soriki got out and walked across the rock, stretching. But for a long moment Raf
 
 A half-dozen of the breastplated warriors filed out of the globe and went to the nearest dome, returning with heavy boxes. Fuel﻿—supplies﻿—Raf shrugged off the problem. The pilot was secretly relieved when Captain Hobart dropped out of the hatch in the globe and made his way over to the flitter.
 ===Chinese===
-他的两名异族乘客争先恐后跳下飞梭，仿佛巴不得从这地球飞行器里解脱。拉夫头一回从自己对异族人的厌恶里惊醒，转念琢磨：他们会不会也怀着对地球人的同类嫌恶？这问题当科学课题，拉布莱特或许有兴趣——飞行员只知道自己心里什么滋味，那滋味可不好受。
+他的两名外星乘客争先恐后跳下飞梭，仿佛巴不得从这地球飞行器里解脱。拉夫头一回从自己对外星人的厌恶里惊醒，转念琢磨：他们会不会也怀着对地球人的同类嫌恶？这问题当科学课题，拉布莱特或许有兴趣——飞行员只知道自己心里什么滋味，那滋味可不好受。
 
 索里基下机，在岩面上踱步舒展。拉夫却仍在原地、仍在操纵台后坐了好一阵。他同通讯技师一样被航程硌得腰酸腿乏，或许更甚——飞行的担子毕竟在他肩上。倘若降落的是开阔乡野，他真想往地上一躺，摘了头盔、解开衣领，任清风吹过头发、拂过皮肤。或许那还能吹散几个世纪的枯尘——在他的感觉里，城里那几个小时，那尘埃已经把他糊了个透。可这里没有开阔乡野，只有一片起降场，太像大都会那栋楼的屋顶，让人不得劲。
 
@@ -56,7 +56,7 @@ Hobart unbent a little. It was as if in that question he had read something whic
 
 “Yes, sir!” Some of the relief in Raf's tone came through, and he saw that the captain was watching him narrowly.
 ===Chinese===
-「一切运转正常？」他扫了一眼拉夫那两名异族乘客，问道。
+「一切运转正常？」他扫了一眼拉夫那两名外星乘客，问道。
 
 「正常，长官。知道还要飞多远吗——？」拉夫问。
 
@@ -83,13 +83,13 @@ Silently cursing his lack of judgment, Raf made a careful check of the flyer, wh
 ===Chinese===
 「你不喜欢这些人，库尔比？」
 
-飞行员以实话作答。「跟他们在一起我不踏实，长官。倒不是他们露过什么不善。也许，就因为他们是异族——」
+飞行员以实话作答。「跟他们在一起我不踏实，长官。倒不是他们露过什么不善。也许，就因为他们是外星人——」
 
 这话坏了事，他立刻便知道。
 
 「这听着像是偏见，库尔比！」霍巴特的话音带着训斥的爆响。
 
-「是，长官。」拉夫木然应道。在队长这头，这就算定了性。当年撑起帕克斯大厦的那几根种族与经济的偏执顶梁柱，在地球人的思想上投下了长影。如今一个人宁可被判谋杀，也别被判对他人怀有偏见——那是不可饶恕之罪。而在这句未加思量的话里，拉夫已让上峰认定：他日后被迫提交的任何关于异族人的报告，都不足为凭。
+「是，长官。」拉夫木然应道。在队长这头，这就算定了性。当年撑起帕克斯大厦的那几根种族与经济的偏执顶梁柱，在地球人的思想上投下了长影。如今一个人宁可被判谋杀，也别被判对他人怀有偏见——那是不可饶恕之罪。而在这句未加思量的话里，拉夫已让上峰认定：他日后被迫提交的任何关于外星人的报告，都不足为凭。
 
 拉夫暗骂自己失了分寸，把飞行器细细检视了一遍——未必必要，但把尽职的功夫做足，多少让他松快些。他一度起过念头，谎报个什么故障，好带大家回星船维修。可霍巴特自己就是一把机械好手，瞒不过他的眼。
 
@@ -100,11 +100,11 @@ The party spent the night there, the four spacemen wrapped in their sleeping rol
 
 They were aroused shortly after dawn. As far as Raf could see the island was barren of life, or else any creature native to it kept prudently out of the way while the flyers were there. They took off, the globe rising like a balloon into the morning sky, the flitter waiting until it was airborne before scaling after it.
 ===Chinese===
-第二程飞到傍晚，这回他们落在一座岛上——那岛上的一座中央大山不知凭了何等上古巨力的劳作，山顶被整个削平做了基地。一圈礁石把陆地同波浪的冲刷隔开。一小队异族人随即离开大队，下山沿岸逡巡。他们有了某种发现，拉夫看见他们围住一件从水里拖上沙滩的东西。那是什么、于他们有何意义，他们无意向地球人解释。
+第二程飞到傍晚，这回他们落在一座岛上——那岛上的一座中央大山不知凭了何等上古巨力的劳作，山顶被整个削平做了基地。一圈礁石把陆地同波浪的冲刷隔开。一小队外星人随即离开大队，下山沿岸逡巡。他们有了某种发现，拉夫看见他们围住一件从水里拖上沙滩的东西。那是什么、于他们有何意义，他们无意向地球人解释。
 
-一行人当夜宿在岛上，四个星航人裹着睡袋守在飞梭旁，异族人则进他们的球舰。地球人没有漏看：对方已在仅有的两处可登山之地，不动声色地布了哨。每个哨兵的臂弯里，都搂着一杆步枪模样的武器。
+一行人当夜宿在岛上，四个星航人裹着睡袋守在飞梭旁，外星人则进他们的球舰。地球人没有漏看：对方已在仅有的两处可登山之地，不动声色地布了哨。每个哨兵的臂弯里，都搂着一杆步枪模样的武器。
 
-天亮不久他们便被叫起。在拉夫看来，这岛上毫无生机，或者说，岛上原生的活物乘巧地避得远远的。他们起飞，球舰气球似的升入晨空，飞梭等它上了天，才拔高跟上。
+天亮不久他们便被叫起。在拉夫看来，这岛上毫无生机，或者说，岛上原生的活物乖巧地避得远远的。他们起飞，球舰气球似的升入晨空，飞梭等它上了天，才拔高跟上。
 
 ===Original===
 The mountainous island where they had based was the sea sentinel of an archipelago, which they saw spread out below them as if someone had flung a handful of pebbles into a shallow pool. Most of the islands were merely rocky crags. But there were two which showed the green of small open fields, and Raf thought he caught a glimpse of a dome house on the last.
@@ -117,7 +117,7 @@ The globe was hovering over a small island set a little apart from the others. A
 ===Chinese===
 他们扎营的那座山岛，是一片群岛的海上哨兵。群岛在机下铺展开来，仿佛有人朝一泓浅池里撒了一把石子。多数岛屿不过是嶙峋石峰。但有两座透着小块开阔田地的绿意，最后那座上，拉夫觉得还瞥见了一栋圆顶屋。
 
-此刻他们飞临一片岛屿稠密的海域，第一群岛让位给第二群，又让位给第三群。拉夫没料到前方的球舰会有什么突然动作，那异星飞船猛一个俯冲，吓了他一跳。与此同时，坐在旁边的武士扯扯他的衣袖，手指朝地面一戳，分明是命他跟进。拉夫收速缓降，打定主意：不知缘由的动作，谁也别想催他。
+此刻他们飞临一片岛屿稠密的海域，第一群岛让位给第二群，又让位给第三群。拉夫没料到前方的球舰会有什么突然动作，那外星飞船猛一个俯冲，吓了他一跳。与此同时，坐在旁边的武士扯扯他的衣袖，手指朝地面一戳，分明是命他跟进。拉夫收速缓降，打定主意：不知缘由的动作，谁也别想催他。
 
 球舰悬停在一座与其他岛略略分开的小岛上空。片刻后，索里基激动的声音把拉夫的注意力从操纵台上拽到了下方正在发生的事上。
 
@@ -132,9 +132,9 @@ This might be war. The aliens could have a very good reason for their deadly att
 ===Chinese===
 距离太远，那些灰棕色的东西是什么路数，看不真切——那颜色同浪刷过的岩石太近，只有动起来才寻得见。但它们分明是活的，而随着飞梭逼近，拉夫也确定了：它们用两条后腿奔跑，不是走兽的四爪。
 
-球舰的腹部舔出一道火舌。它带着鞭击之力横扫过岩面，所过之处如揽如抱，下方的生灵翻扭着、枯萎着，蜷成焦黑的一堆堆。在那有板有眼的轰击之下，它们全无机会。拉夫身旁的异族人又示意下降。他拍拍手中武器，比划着要拉夫打开挡风罩。飞行员断然摇头。
+球舰的腹部舔出一道火舌。它带着鞭击之力横扫过岩面，所过之处如揽如抱，下方的生灵翻扭着、枯萎着，蜷成焦黑的一堆堆。在那有板有眼的轰击之下，它们全无机会。拉夫身旁的外星人又示意下降。他拍拍手中武器，比划着要拉夫打开挡风罩。飞行员断然摇头。
 
-这也许是战争。异族人对猝然撞见的下方生灵下此毒手，兴许有十足的理由。但他不想沾边，也不想再凑近那屠场半步。他手势重重地比明：飞梭升空之际，挡风罩开不得。
+这也许是战争。外星人对猝然撞见的下方生灵下此毒手，兴许有十足的理由。但他不想沾边，也不想再凑近那屠场半步。他手势重重地比明：飞梭升空之际，挡风罩开不得。
 
 ===Original===
 But as he did so they glided down, and he caught a single good look at what was going on on the rock﻿—a look which remained to haunt his dreams for long years to come. For now he saw clearly the creatures who ran fruitlessly for safety. Some reached the edge of the cliff and leaped to what was an easier death in the sea. But too many others could not make it and died in flaming agony. And they were not all of one size!
@@ -147,7 +147,7 @@ For once the com-tech sounded subdued. “Yes,” he replied shortly.
 ===Chinese===
 可比划之间他们已滑降下来，他把岩面上的情形结结实实看了一眼——那一眼，此后多年仍来纠缠他的梦。因为此刻他看清了那些徒劳奔命的生灵。有的逃到崖边，纵身跃海，挑了个痛快的死法。可更多的逃不脱，在烈焰中痛苦地死去。而它们，并非一般大小！
 
-孩子！母亲怀里的婴孩错不了，还有那两个手拉手逃命的小家伙——一个绊倒了，另一个正拼命拉他起身，燃烧的鞭子已把两个一起卷住。拉夫一阵干呕。他猛推操纵杆，拉升而去，压着翻涌的胃，一把甩开那只不住扒拉他的手——那异族人还想凑这趟热闹。
+孩子！母亲怀里的婴孩错不了，还有那两个手拉手逃命的小家伙——一个绊倒了，另一个正拼命拉他起身，燃烧的鞭子已把两个一起卷住。拉夫一阵干呕。他猛推操纵杆，拉升而去，压着翻涌的胃，一把甩开那只不住扒拉他的手——那外星人还想凑这趟热闹。
 
 「看见了吗？」他质问索里基。
 
@@ -166,9 +166,9 @@ He did not even wonder why his emotions were so wholeheartedly enlisted upon the
 
 「反正是个头小的。」通讯技师让了步。「也许算不上是人。它们浑身是毛——」
 
-拉夫咧嘴一笑，全无笑意。现在是不是该轮到他指控索里基搞偏见了？一个会思考的生灵，套着太空服也好，裹着绸缎绷带也好，披着一身天生的毛也好——有什么要紧？会思考的生灵就是会思考的生灵。而他确信，方才眼睁睁被轰得毫无还手之力的，正是有灵的生灵。倘若这就是异族人所惧的敌人，那么城里给他看的那具尸身上那场毒手的狠戾，他便了然了。烈火对原始的长矛，本不对等；而一旦矛得了机会，它们也必须大索补偿，才配得上正义的天平。
+拉夫咧嘴一笑，全无笑意。现在是不是该轮到他指控索里基搞偏见了？一个会思考的生灵，套着太空服也好，裹着绸缎绷带也好，披着一身天生的毛也好——有什么要紧？会思考的生灵就是会思考的生灵。而他确信，方才眼睁睁被轰得毫无还手之力的，正是有灵的生灵。倘若这就是外星人所惧的敌人，那么城里给他看的那具尸身上那场毒手的狠戾，他便了然了。烈火对原始的长矛，本不对等；而一旦矛得了机会，它们也必须大索补偿，才配得上正义的天平。
 
-他甚至没有去想，自己的情感为何如此全心全意地站在毛民（the furred people）那一边。他也不想去剖析。他只确信一件事：他比任何时候都更想摆脱这些异族人，摆脱这整桩营生。
+他甚至没有去想，自己的情感为何如此全心全意地站在毛民（the furred people）那一边。他也不想去剖析。他只确信一件事：他比任何时候都更想摆脱这些外星人，摆脱这整桩营生。
 
 ===Original===
 The warrior sharing his seat was sulking now, twisting about to look back at the island as Raf circled in ever-widening glides to get away from the site and yet not lose track of the globe when it would have finished its dirty business and take once more to the air. But the alien ship was in no hurry to leave.
@@ -179,7 +179,7 @@ The warrior sharing his seat was sulking now, twisting about to look back at the
 
 But when, as if sated with killing, the globe rose again from its position over the island, moving almost sluggishly into the fresh sky, he had to follow it on. More islands were below, and he feared that each one might show some sign of life and tempt the killers to a second hunting.
 ===Chinese===
-同座的武士这会儿正闹着别扭，扭身回望那座岛——拉夫驾着越放越宽的盘旋渐渐脱开那片是非之地，又须盯住球舰，等它干完那桩肮脏勾当重新上天。可那异星飞船不急着走。
+同座的武士这会儿正闹着别扭，扭身回望那座岛——拉夫驾着越放越宽的盘旋渐渐脱开那片是非之地，又须盯住球舰，等它干完那桩肮脏勾当重新上天。可那外星飞船不急着走。
 
 「他们在确保干净。」索里基报告。「给全岛洗了个火澡。真不知道那是些什么玩意儿——」
 
@@ -198,7 +198,7 @@ Then they saw the bay, stretching out wide arms to engulf the sea. It could have
 
 随后他们望见了那处海湾，张开宽阔的臂弯拥抱大海。它容得下一整支舰队。而层层叠叠、宽阔如砥的建筑列队而下，直抵水滨——一道从海边通到崖顶的巨人阶梯。
 
-「他们在这儿得过手——！」
+「他们在这儿挨过那一下——！」
 
 ===Original===
 Raf saw what Soriki meant by that outburst. Destruction had struck. He had seen the atomic ruins of his own world, those which were free enough from radiation to explore. But he had never seen anything like these chilling scars. In long strips the very stone which provided foundation for the tiered city had been churned and boiled, had run in rivulets of lava down to the sea, enclosing narrow tongues of still untouched structures. The fire whip the globe had used, magnified to some infinitely greater extent﻿—? It could be.
@@ -209,9 +209,9 @@ But to his surprise the alien ship shot forward inland. The long day was almost 
 ===Chinese===
 拉夫明白了索里基这声惊呼的意思。毁灭曾在此降临。他见过自己世界的原子废墟——那些辐射淡得可以涉足的地方。可他从没见过这样令人齿冷的疮疤。为这座层叠之城奠基的岩石，被一条条长带搅沸翻滚，化作涓涓熔流泻入海中，把一窄条一窄条幸免于难的楼宇圈在中间。球舰使的那条火鞭，放大到无穷倍的模样——？多半便是。
 
-身旁的异族人紧紧贴着挡风罩，俯瞰废墟。此刻他嘴里涌出一串叽里咕噜，同索里基同座的那位也跟着应和。他们这般激动，必是抵达了目的地。拉夫收了速度，等球舰指一条降落的路。
+身旁的外星人紧紧贴着挡风罩，俯瞰废墟。此刻他嘴里涌出一串叽里咕噜，同索里基同座的那位也跟着应和。他们这般激动，必是抵达了目的地。拉夫收了速度，等球舰指一条降落的路。
 
-孰料那异星飞船竟向内陆疾进。漫长的一日将尽，他们来到第二座城，一条河如系带般从中打了个结。这里没有那场把海港砸成修罗场的狂怒的痕迹。这一片楼宇，看上去完好无损。
+孰料那外星飞船竟向内陆疾进。漫长的一日将尽，他们来到第二座城，一条河如系带般从中打了个结。这里没有那场把海港砸成修罗场的狂怒的痕迹。这一片楼宇，看上去完好无损。
 
 ===Original===
 There was, oddly enough, no landing strip within the city. The globe coasted over the rough oval and came down in open fields to the west. It was a maneuver which Raf copied, though he first dropped a flare as a precaution and brought the flier down in its red glare, with the warrior expressing shrill disapproval.
@@ -239,13 +239,13 @@ Soriki settled deeper in his seat. “He doesn't have to tell me to brake jets,�
 
 Raf did not need to echo that. He had a strong surmise that had he been tempted to roam away from the flitter the move would not have been encouraged by the alien guardsmen. If this was their treasure city, they would not welcome any independent investigation by strangers.
 ===Chinese===
-拉夫私心里对迄今所见的每一处异族聚落都是这个看法，当即附议。他一掀开罩壳，两位异族乘客便跳下了飞梭。他们立在地球飞行器旁，武器在手，面朝渐浓的暮色，仿佛隐隐料到会有麻烦。有了白天早先那一幕，拉夫对他们的戒备毫不奇怪。恐怖滋生恐怖，狠戾唤起同类报复。
+拉夫私心里对迄今所见的每一处外星聚落都是这个看法，当即附议。他一掀开罩壳，两位外星乘客便跳下了飞梭。他们立在地球飞行器旁，武器在手，面朝渐浓的暮色，仿佛隐隐料到会有麻烦。有了白天早先那一幕，拉夫对他们的戒备毫不奇怪。恐怖滋生恐怖，狠戾唤起同类报复。
 
 「库尔比！索里基！」霍巴特的声音从暗处传来。「眼下待在原地别动。」
 
 索里基往座位里又陷了陷。「刹车这事儿用不着他嘱咐，」他咕哝，「我在这儿挺好——」
 
-这话用不着拉夫复述。他有十足的把握：他若一时起意离开飞梭乱走，那几位异族卫兵绝不会客气的。这里若是他们的宝藏之城，就不会欢迎外人对什么自行其是地查探。
+这话用不着拉夫复述。他有十足的把握：他若一时起意离开飞梭乱走，那几位外星卫兵绝不会客气的。这里若是他们的宝藏之城，就不会欢迎外人对什么自行其是地查探。
 
 ===Original===
 When the captain joined them, he was accompanied by the officer who had first shown Raf the globe. And the warrior was either disturbed or angry, for he was talking in a steady stream and his hands were whirling in explanatory gestures.
@@ -272,7 +272,7 @@ So it wasn't too bad, thought Raf. But he didn't like it, even with that mitigat
 
 「拉布莱特呢？」索里基想知道。
 
-「他跟尤索兹（Yussoz）待在一起，就是那位异族指挥官。他觉得语言问题差不多解决了。」
+「他跟尤索兹（Yussoz）待在一起，就是那位外星指挥官。他觉得语言问题差不多解决了。」
 
 「那敢情好。」索里基拽出铺盖卷。「咱们跟船失联了——」
 
@@ -282,4 +282,4 @@ So it wasn't too bad, thought Raf. But he didn't like it, even with that mitigat
 
 「就在那帮裹绷带的英雄在那边玩火之前。之前我知道的，都发给弟兄们了。他们知道我们朝西来了，能追踪多久就追了多久。」
 
-所以还不算太糟，拉夫想。可饶是有这么层宽解，他还是不喜欢。究其实质，四个地球人如今身处未知之国，与全体同胞音讯断绝，四周围着约莫二十倍于己的异族人。这笔账，是可以算成一场大祸的。
+所以还不算太糟，拉夫想。可饶是有这么层宽解，他还是不喜欢。究其实质，四个地球人如今身处未知之国，与全体同胞音讯断绝，四周围着约莫二十倍于己的外星人。这笔账，是可以算成一场大祸的。

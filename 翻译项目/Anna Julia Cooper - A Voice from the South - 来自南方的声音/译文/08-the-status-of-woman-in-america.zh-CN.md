@@ -250,7 +250,7 @@ Said a European writer recently: “Except the Slavonic, the Negro is the only o
 Everything to this race is new and strange and inspiring. There is a quickening of its pulses and a glowing of its self-consciousness. Aha, I can rival that! I can aspire to that! I can honor my name and vindicate my race! Something like this, it strikes me, is the enthusiasm which stirs the genius of young Africa in America; and the memory of past oppression and the fact of present attempted repression only serve to gather momentum for its irrepressible powers. Then again, a race in such a stage of growth is peculiarly sensitive to impressions. Not the photographer’s sensitized plate is more delicately impressionable to outer influences than is this high strung people here on the threshold of a career.
 
 ===Chinese===
-对这个种族来说，一切都是崭新的、奇异的、鼓舞人心的。它的脉息在加速，它的自我意识在灼灼发光。啊哈，我能与之争胜！我能向那仰攀！我能光耀我的名字、昭雪我的种族！依我看，正是这样一种热忱，在搅动着美国土地上年轻非洲的天才；而对往昔压迫的记忆，加上今日压制之企图的事实，只会为它那不可遏抑的力量积聚更猛的势头。
+对这个种族来说，一切都是崭新的、奇异的、鼓舞人心的。它的脉息在加速，它的自我意识在灼灼发光。啊哈，我能与之争胜！我能向那仰攀！我能光耀我的名字、昭雪我的种族！依我看，正是这样一种热忱，在搅动着美国土地上年轻非洲的天才；而对往昔压迫的记忆，加上今日压制之企图的事实，只会为它那不可遏抑的力量积聚更猛的势头。再者，处于这样一个生长阶段的种族，对外界的印象格外敏感。即便是摄影师的感光底片，对外界影响的细腻感应，也不及这个正站在事业门槛上的敏感民族。
 
 ===Original===
 What a responsibility then to have the sole management of the primal lights and shadows! Such is the colored woman’s office. She must stamp weal or woe on the coming history of this people. May she see her opportunity and vindicate her high prerogative.

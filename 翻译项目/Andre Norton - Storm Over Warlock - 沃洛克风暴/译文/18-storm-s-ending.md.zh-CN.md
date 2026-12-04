@@ -274,7 +274,7 @@ Thorvald smiled grimly. The ghostly light was fading as the fog retreated, but S
 ===Chinese===
 “可她们不肯去对付骷髅里的那一个。”
 
-“不肯。与斯罗格人的心智直接接触，似乎会叫她们短路。接触是我去做的，她们把我要的东西输送给我。如今，对付斯罗格人我们有了答案——一个答案。”托尔瓦德回头望了望那片田野，那些躯体躺在那里，那样安静。“我们能杀死斯罗格人。也许有朝一日，还能再学一招——如何同它们共处。”他陡然回到眼前的事上。“运输舰，你确实联络上了？”
+“不肯。与斯罗格人的心智直接接触，似乎会叫她们短路。接触是我去做的，她们把我要的东西输送给我。如今，对付斯罗格人我们有了答案——一个答案。”托尔瓦德回头望了望那片田野，那些躯体躺在那里，那样安静。“我们能杀死斯罗格人。也许有朝一日，还能再学一招——如何同他们共处。”他陡然回到眼前的事上。“运输舰，你确实联络上了？”
 
 ===Original===
 Shann explained what had happened in the com dome. “I think when the ship broke contact that way they understood.”

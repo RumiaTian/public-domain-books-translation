@@ -94,7 +94,7 @@ When she came downstairs and took her seat, as she did by chance, in the old arm
 
 “他一向和颜悦色。”
 
-“可我说不动他。今天我在路上对您讲的那番道理，我也对他讲过，却在他身上不起丝毫作用。罢了，除了照他的吩咐办事，我别无他法；而我遵得万般不情愿。这件事叫我心口发疼，不只是为了您，我的孩子，也是为了那份产业，还因为您那位表哥的情形，我早有耳闻。后来，便起了这最后一纸遗嘱的风声。您前脚离了宅子，他后脚必定就着手去办了。”
+“可我说不动他。今天我在路上对你讲的那番道理，我也对他讲过，却在他身上不起丝毫作用。罢了，除了照他的吩咐办事，我别无他法；而我遵得万般不情愿。这件事叫我心口发疼，不只是为了你，我的孩子，也是为了那份产业，还因为你那位表哥的情形，我早有耳闻。后来，便起了这最后一纸遗嘱的风声。你前脚离了宅子，他后脚必定就着手去办了。”
 
 ===Original===
 “He never told me that he was going to do it.”
@@ -108,7 +108,7 @@ When she came downstairs and took her seat, as she did by chance, in the old arm
 ===Chinese===
 “他要办这件事，从没同我提过。”
 
-“他谁也没有告诉，这一点确凿无疑。可这也足见他的心思一直在转。也许我说的那些话，到头来终究起了些作用。随后我从坎托家（the Cantors）那里听说，人家请他们办的是什么差事。我那时心里的滋味，不必同您细表。他若是打发人来叫我，倒还好些。”
+“他谁也没有告诉，这一点确凿无疑。可这也足见他的心思一直在转。也许我说的那些话，到头来终究起了些作用。随后我从坎托家（the Cantors）那里听说，人家请他们办的是什么差事。我那时心里的滋味，不必同你细表。他若是打发人来叫我，倒还好些。”
 
 “可不是。”
 
@@ -126,7 +126,7 @@ When she came downstairs and took her seat, as she did by chance, in the old arm
 ===Chinese===
 “那时我就知道，他立过了。”
 
-“您知道的，只是他自以为立过了；可一个弥留老人的心思游移不定，谁能保得准？我们搜寻前一份遗嘱、宣读后一份遗嘱的那阵子，我就十分断定，坎托家是被请来见证他签字的。这一点谁敢疑心？然而，那文书立得如何隐秘，毁起来也可以一样隐秘。渐渐地，我心里滋长出一种确信：他没有毁掉它；它还在——不然，就是叫您那位表哥毁了。后一层，我从来不大肯信。他不是那种人——既没有那么大的胆，也没有那么坏的心。”
+“你知道的，只是他自以为立过了；可一个弥留老人的心思游移不定，谁能保得准？我们搜寻前一份遗嘱、宣读后一份遗嘱的那阵子，我就十分断定，坎托家是被请来见证他签字的。这一点谁敢疑心？然而，那文书立得如何隐秘，毁起来也可以一样隐秘。渐渐地，我心里滋长出一种确信：他没有毁掉它；它还在——不然，就是叫你那位表哥毁了。后一层，我从来不大肯信。他不是那种人——既没有那么大的胆，也没有那么坏的心。”
 
 “我想他也没有坏到那一步。”
 
@@ -156,11 +156,11 @@ When she came downstairs and took her seat, as she did by chance, in the old arm
 “By your means!”
 
 ===Chinese===
-“到头来我终于明白，是您伯父自己把它搁在了什么地方。接着，偶然想起他素日常读的那些布道文，那藏处便一分一分地在我心里显了形。到最后，他乐意让我们进他伯父的卧房去搜寻，却严禁我们碰书房里的任何东西——这一来我就笃定了。我只消顺着书架看过去，找到那一套，便差不多知道宝物已经到手。您父亲已经给您讲过，我抬手要去够那些书时，他怎样朝我扑过来。最后一线机会的痛楚，给了他一瞬间的胆气。随后，您父亲便把那份文书从书页里抖落了出来。”
+“到头来我终于明白，是你伯父自己把它搁在了什么地方。接着，偶然想起他素日常读的那些布道文，那藏处便一分一分地在我心里显了形。到最后，他乐意让我们进他伯父的卧房去搜寻，却严禁我们碰书房里的任何东西——这一来我就笃定了。我只消顺着书架看过去，找到那一套，便差不多知道宝物已经到手。你父亲已经给你讲过，我抬手要去够那些书时，他怎样朝我扑过来。最后一线机会的痛楚，给了他一瞬间的胆气。随后，你父亲便把那份文书从书页里抖落了出来。”
 
 “那一刻想必是您扬眉吐气的一刻。”
 
-“是啊——正是。我的成功确实叫我有些得意。如今看您坐在那里，知道公道已经伸张，我依旧得意。”
+“是啊——正是。我的成功确实叫我有些得意。如今看你坐在那里，知道公道已经伸张，我依旧得意。”
 
 “这全亏了您！”
 
@@ -174,7 +174,7 @@ For a few weeks Isabel remained alone at Llanfeare, during which all the tenants
 Then, after the days were past during which it was thought well that she should remain at Llanfeare to give orders, and sign papers, and make herself by very contact with her own property its mistress and owner, her father came for her and took her back to Hereford. Then she had incumbent upon her the other duty of surrendering herself and all that she possessed to another. As any little interest which this tale may possess has come rather from the heroine’s material interests than from her love—as it has not been, so to say, a love story—the reader need not follow the happy pair absolutely to the altar. But it may be said, in anticipation of the future, that in due time an eldest son was born, that Llanfeare was entailed upon him and his son, and that he was so christened as to have his somewhat grandiloquent name inscribed as William Apjohn Owen Indefer Jones.
 
 ===Chinese===
-“公道已经伸张，人人复得己有。律师这一行好讼逞强的脾性，我一身俱全，并不讳言。我就靠这样的争斗过活，而且喜欢它。可是一桩我自己都不信的官司，会把我压垮。惩治一桩不义，再把它踏踏实实踩在脚下——这才是我求的胜利。这样的机会落到一个律师头上的时候不多，而且我想，它也不会落到一个比我更能受用它的人手里。”终于，他在宅中盘桓够了，向她告别。“上帝保佑您，赐福你们在此安居——您和您的丈夫。您若肯听我的劝，就把这份产业限定继承下去。您无疑会有儿女，务要使它到时候传给长子。这样办的稳妥毋庸置疑。可您也亲眼见了，不让后继的人知道自己将指望什么，会酿成怎样可怕的大祸。”
+“公道已经伸张，人人复得己有。律师这一行好讼逞强的脾性，我一身俱全，并不讳言。我就靠这样的争斗过活，而且喜欢它。可是一桩我自己都不信的官司，会把我压垮。惩治一桩不义，再把它踏踏实实踩在脚下——这才是我求的胜利。这样的机会落到一个律师头上的时候不多，而且我想，它也不会落到一个比我更能受用它的人手里。”终于，他在宅中盘桓够了，向她告别。“上帝保佑你，赐福你们在此安居——你和你的丈夫。你若肯听我的劝，就把这份产业限定继承下去。你无疑会有儿女，务要使它到时候传给长子。这样办的稳妥毋庸置疑。可你也亲眼见了，不让后继的人知道自己将指望什么，会酿成怎样可怕的大祸。”
 
 伊莎贝尔又独自在兰菲尔住了几个星期，其间所有的佃户都来拜望她，四邻的乡绅也有许多登门。
 

@@ -1,4 +1,4 @@
-## XIII Mr. Grimes Gets His Odd Money / 十三 格里姆斯先生讨到他的零头钱
+## XIII Mr. Grimes Gets His Odd Money / XIII 格里姆斯先生讨到他的零头钱
 ===Original===
 
 The handmaiden at George Vavasor’s lodgings announced “another gent,” and then Mr. Scruby entered the room in which were seated George, and Mr. Grimes the publican from the Handsome Man on the Brompton Road. Mr. Scruby was an attorney from Great Marlborough Street, supposed to be very knowing in the ways of metropolitan elections; and he had now stepped round, as he called it, with the object of saying a few words to Mr. Grimes, partly on the subject of the forthcoming contest at Chelsea, and partly on that of the contest last past. These words were to be said in the presence of Mr. Vavasor, the person interested. That some other words had been spoken between Mr. Scruby and Mr. Grimes on the same subjects behind Mr. Vavasor’s back I think very probable. But even though this might have been so I am not prepared to say that Mr. Vavasor had been deceived by their combinations.
@@ -83,7 +83,7 @@ and the publican as he made this appeal looked at the attorney with an expressio
 「五年还是十五年，没有分别，」斯克鲁比说。「你办不到。」
 「我也不打算试。我今天这个吉利的礼拜天早晨跑来，不为这张票，瓦瓦索尔先生。打官司，亏你说得出口！可是斯克鲁比先生，我有一家老小啊。」
 「但愿不在汤顿谷，」乔治说。
-「他们在布朗普顿路美男子酒馆，瓦瓦索尔先生；我总觉得我头一层的本分是对他们的。一个人不为他的一家老小干，为他干？」
+「他们在布朗普顿路美男子酒馆，瓦瓦索尔先生；我总觉得我头一层的本分是对他们的。一个人不为他的一家老小干，为什么干？」
 「得了，得了，格里姆斯，」斯克鲁比先生说。「你到底要干什么？摊出来，别叫我们在这儿耗一天。」
 「我要干什么，斯克鲁比先生？说得好像你不知道我要干什么似的。我有那爿店；——切尔西各区地面上，论选举上头的百样用途，我那爿店比哪家公开营业的酒馆都齐全。那是尽着选举使的。」
 「往下呢？」斯克鲁比说。
@@ -174,8 +174,8 @@ It’s only lent; that’s all;﻿—it’s only lent.”
 「都城这些席位，想便宜也便宜不来；真便宜不来，瓦瓦索尔先生。新来的人更不行。等你像老邓科姆那样进过四五回，自然可以朝格里姆斯这路人弹弹手指头了。可切尔西各区不算贵。我断断不说它贵。马里尔波恩才贵——萨瑟克也贵。又贵又下作；那选区就是这样。幸亏我从不搬弄是非，不然我能给你讲一桩事，瓦瓦索尔先生，叫你头发根根倒竖；真能。」
 「啊！我看这买卖有点不值当。」
 「那看你从哪头看。一个要出头的人，议席是件大事；——天大的事；——尤其人还年轻，像你这样，瓦瓦索尔先生。」
-「年轻！」乔治说。「有时我倒像已经活了一百年。可这个我不拿烦你，斯克鲁比先生，我看也不必再留你了。」说着他起身，把律师送出房去——比送酒馆老板多添了那么一点点礼数。
-「年轻！」只剩下他一个人时，瓦瓦索尔自语道。「我那位伯父，还有老公绅——两个都比我年轻。一个惦着他的饭，一个惦着他的牛和他的树。可我惦着什么？——除非是别落到讨债官差的手里。」随后他从胸前口袋掏出一本小记事簿，把方才替酒馆老板承付的那张票据的数目和日期记上一笔，又把簿子里各项细数翻看了一遍。「很蓝；蓝得很，」他看罢自语道。
+「年轻！」乔治说。「有时我倒像已经活了一百年。可这个我不拿来烦你，斯克鲁比先生，我看也不必再留你了。」说着他起身，把律师送出房去——比送酒馆老板多添了那么一点点礼数。
+「年轻！」只剩下他一个人时，瓦瓦索尔自语道。「我那位伯父，还有老乡绅——两个都比我年轻。一个惦着他的饭，一个惦着他的牛和他的树。可我惦着什么？——除非是别落到讨债官差的手里。」随后他从胸前口袋掏出一本小记事簿，把方才替酒馆老板承付的那张票据的数目和日期记上一笔，又把簿子里各项细数翻看了一遍。「很糟；糟得很，」他看罢自语道。
 
 ===Original===
 

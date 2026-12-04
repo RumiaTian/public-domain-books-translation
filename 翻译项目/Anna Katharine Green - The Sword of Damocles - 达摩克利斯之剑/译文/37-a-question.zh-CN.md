@@ -14,7 +14,7 @@ With a pang of jealous surprise, that, however, failed to betray itself in his s
 次日上午，西尔维斯特先生下楼用早餐时，在书房桌上看见一只精美的匣子，与他前一夜赠给宝拉的那只相仿，却更大些，里面满满盛着花香最为醉人的鲜花。
 「费尔柴尔德（Fairchild）小姐的。」正穿过房间的塞缪尔（Samuel）解释道。
 一阵嫉恨的惊愕刺中西尔维斯特先生，然而那情绪并未在他那一贯沉稳从容的面容上露出来；他走到桌边，拈起系在那件美丽礼物上的名片。他读到的那名字似乎令他一惊；他走开了，拿起报纸，额上罩着一层阴沉的红潮——这红潮直到贝琳达小姐走进房间时仍未褪去。
-「哼！」她的目光一落在屋子正中那件显眼的馈赠上，便立即脱口喊了一声。可她随即记起了自己的身份，上前快活地道了声早安，然而这并不妨碍她的目光怀着不小的满足，频频飘向恩赛恩（Ensign）先生殷勤情意的这一新佐证。
+「哼！」她的目光一落在屋子正中那件显眼的馈赠上，便立即脱口喊了一声。可她随即记起了自己的身份，上前快活地道了声早安，然而这并不妨碍她的目光怀着不小的满足，频频飘向恩赛（Ensign）先生殷勤情意的这一新佐证。
 
 ===Original===
 "Paula is remembered by others than ourselves," remarked Mr. Sylvester, probably observing her glance.
@@ -27,11 +27,11 @@ The paper rustled in Mr. Sylvester's grasp, but his voice was composed if not fo
 
 ===Chinese===
 「除我们之外，惦记宝拉的还大有人在。」西尔维斯特先生说道，大概是留意到了她的目光。
-「是的；恩赛恩先生对她可是个十分殷勤的求婚者。」贝琳达小姐简短地回道。「是个模样讨人喜欢的年轻人，」她紧接着又冒出一句；「就许多方面而言，他配得上赢得这门亲事，我该这么说。」
+「是的；恩赛先生对她可是个十分殷勤的求婚者。」贝琳达小姐简短地回道。「是个模样讨人喜欢的年轻人，」她紧接着又冒出一句；「就许多方面而言，他配得上赢得这门亲事，我该这么说。」
 「他可——你是说，他到格罗特韦尔（Grotewell）看过你们？」西尔维斯特先生问道，眼睛盯着手里那张报纸。
 「当然；再会几次面，这事就能定下来了。」
 报纸在西尔维斯特先生手中簌簌作响，但他说话的声音却沉稳、近乎客套：「那么，她对他的殷勤是另眼相看的了？」
-「她把他送的花别在胸前，远远看见他走近，自己便也像一朵花似地亮了起来。倘若由着她不受妨碍地走下去，这件事会如何收场，我几乎毫无疑虑。恩赛恩先生算不上俊美，但听说除了相貌之外，凡是足以让宝拉这般温柔性情的女子幸福的条件，他一应俱全。」
+「她把他送的花别在胸前，远远看见他走近，自己便也像一朵花似地亮了起来。倘若由着她不受妨碍地走下去，这件事会如何收场，我几乎毫无疑虑。恩赛先生算不上俊美，但听说除了相貌之外，凡是足以让宝拉这般温柔性情的女子幸福的条件，他一应俱全。」
 「他是个好人。」西尔维斯特先生低声叹道。
 
 ===Original===
@@ -58,7 +58,7 @@ Paula followed her glance, saw the silver box with its wealth of blossoms, and f
 There was a short silence in the room, then Mr. Sylvester rose, and remarking with polite composure, "It is a very pretty remembrance," led the way into the dining-room. Paula with a slow drooping of her head quickly followed, while Miss Belinda brought up the rear, with the look of a successful diplomat.
 
 ===Chinese===
-「恩赛恩先生简直有千里眼。」贝琳达小姐从容地说道。「他怎么会知道你今日要进城，我可猜不透。」
+「恩赛先生简直有千里眼。」贝琳达小姐从容地说道。「他怎么会知道你今日要进城，我可猜不透。」
 「我在上一封信里告诉过他，我很可能会到西尔维斯特先生这里过节。」宝拉坦然地解释道，脸上却慢慢泛起一层越深越浓的红晕，相形之下，她所注目的那些玫瑰再没有什么可夸耀之处。「我那样写，是因为他提议圣诞节到格罗特韦尔来。」
 屋中静了片刻，随后西尔维斯特先生站起身来，以客套而从容的口吻说了一句「这番心意倒是十分可人」，便带头往餐厅走去。宝拉缓缓垂着头，紧随其后，贝琳达小姐殿在最后，一副得意外交家的神情。
 
@@ -76,7 +76,7 @@ The end of the meal was a relief to all parties. Miss Belinda went upstairs, tho
 She started, gave him a quick glance, and advanced hurriedly towards the table; but scarcely had she reached it when she paused, turned and hastened over to his side. He was still reading, or appearing to read, but she saw his hand tremble where it grasped the sheet, though his face with its clear cut profile, shone calm and cold against the dark background of the wall beyond.
 
 ===Chinese===
-这一餐的结束，对各方都是一种解脱。贝琳达小姐上了楼，若有所思地摇着她那坚定的脑袋；西尔维斯特先生重新坐下看报，宝拉则走向书房桌上那件等着她赏玩的精巧礼物。可走到一半，她停住了。一种莫名的羞怯攫住了她。有西尔维斯特先生坐在那里，她不敢去触碰这另一个人情意的如此 delicate 的信物。她甚至不知自己是否愿意去碰。她的眼光犹犹豫豫地偷落向地板。忽然，西尔维斯特先生开了口：
+这一餐的结束，对各方都是一种解脱。贝琳达小姐上了楼，若有所思地摇着她那坚定的脑袋；西尔维斯特先生重新坐下看报，宝拉则走向书房桌上那件等着她赏玩的精巧礼物。可走到一半，她停住了。一种莫名的羞怯攫住了她。有西尔维斯特先生坐在那里，她不敢去触碰这另一个人情意的如此精巧的信物。她甚至不知自己是否愿意去碰。她的眼光犹犹豫豫地偷落向地板。忽然，西尔维斯特先生开了口：
 「你怎么不看看你那件漂亮的礼物呢，宝拉？」
 她一惊，飞快地瞥了他一眼，匆匆朝桌子走去；可刚到桌前她又停住了，转过身，快步走到他身旁。他仍在读报，或装作在读，但她看见他握着报纸的手在发抖，尽管他那轮廓分明的侧脸，在身后幽暗墙壁的映衬下，显得冷静而冷淡。
 

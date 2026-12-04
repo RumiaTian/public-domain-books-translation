@@ -47,14 +47,14 @@ Those hands drawing the lash of a whip back into striking readiness﻿ ﻿… 
 ===Original===
 Other men﻿ ﻿… Shann shook his head dazedly. But he did not stand again in the Dump-size bar of the Big Strike. And he was no longer a terrorized youngster, fit meat for Logally’s amusement. Only the whip rose, the lash curled out, catching Shann just as it had that time years ago, delivering a red slash of pure agony. But Logally was dead, Shann’s mind screamed, fighting frantically against the evidence of his eyes, of that pain in his chest and shoulder. The Dump bully had been spaced by off-world miners, now also dead, whose claims he had tried to jump out in the Ajax system.
 ===Chinese===
-别的男人……沙恩昏沉沉地摇头。可他并没有重新站进「大矿脉」（Big Strike）那间垃圾场尺寸的酒馆。他也早已不是那个被吓破了胆、正好给洛加利当玩意儿的少年。只是那鞭子还是扬了起来，鞭梢窜出，一如多年前那一回般卷住沙恩，抽下一道纯粹的痛楚烙出的红痕。可洛加利死了，沙恩的头脑在尖叫，发疯似的对抗着眼见的证据，对抗着胸口的疼痛、肩头的疼痛。那个垃圾场的恶霸，早被外星来的矿工们抛进太空处死了；那伙矿工如今也都死了——当年在阿贾克斯星系（Ajax system），洛加利妄图侵占的正是他们的矿权。
+别的男人……沙恩昏沉沉地摇头。可他并没有重新站进“大矿脉”（Big Strike）那间垃圾场尺寸的酒馆。他也早已不是那个被吓破了胆、正好给洛加利当玩意儿的少年。只是那鞭子还是扬了起来，鞭梢窜出，一如多年前那一回般卷住沙恩，抽下一道纯粹的痛楚烙出的红痕。可洛加利死了，沙恩的头脑在尖叫，发疯似的对抗着眼见的证据，对抗着胸口的疼痛、肩头的疼痛。那个垃圾场的恶霸，早被外星来的矿工们抛进太空处死了；那伙矿工如今也都死了——当年在阿贾克斯星系（Ajax system），洛加利妄图侵占的正是他们的矿权。
 
 ===Original===
 Logally drew back the lash, preparing to strike again. Shann faced a man five years dead who walked and fought. Or, Shann bit hard upon his lower lip, holding desperately to sane reasoning﻿—did he indeed face anything? Logally was the ancient devil of his boyhood produced anew by the witchery of Warlock. Or had Shann himself been led to recreate both the man and the circumstances of their first meeting with fear as a weapon to pull the creator down? Dream true or false. Logally *was* dead; therefore, this dream was false, it had to be.
 
 The Terran began to walk toward that grinning ogre rising out of his old nightmares. His hand was no longer on the butt of his stunner, but swung loosely at his side. He saw the coming lash, the wicked promise in those small narrowed eyes. This was Logally at the acme of his strength, when he was most to be feared, as he had continued to exist over the years in the depths of a boy-child’s memory. But Logally was *not* alive; only in a dream could he be.
 ===Chinese===
-洛加利收鞭回抽，准备再打。沙恩面对的是一个死了五年、却还能走路还能动手的人。又或者——沙恩狠狠咬住下唇，拼命抓住清醒的推理不放——他当真面对着什么吗？洛加利是他少年时代的老魔鬼，被沃洛克的巫术重新造了出来。又或者，是沙恩自己受人引着，把这个人连同他们初次相遇的情景一并重塑出来，让恐惧充当武器，好把造物者拖垮？「梦」之真伪。洛加利*确实*死了；所以这场梦是假的，只能是假的。
+洛加利收鞭回抽，准备再打。沙恩面对的是一个死了五年、却还能走路还能动手的人。又或者——沙恩狠狠咬住下唇，拼命抓住清醒的推理不放——他当真面对着什么吗？洛加利是他少年时代的老魔鬼，被沃洛克的巫术重新造了出来。又或者，是沙恩自己受人引着，把这个人连同他们初次相遇的情景一并重塑出来，让恐惧充当武器，好把造物者拖垮？“梦”之真伪。洛加利*确实*死了；所以这场梦是假的，只能是假的。
 
 地球人朝那狞笑的食人魔走去——那东西正从他旧日的噩梦里拔身而起。他的手不再搭在击晕枪柄上，只松松垂在身侧。他看见抽来的鞭子，看见那双眯起的小眼里包藏的歹毒许诺。这是洛加利全盛气力时的样子，最令人胆寒的时候的样子，正如这些年来它在一个男孩记忆深处持续存活的那样。可洛加利*不*是活人；只有在梦里，他才能存在。
 
@@ -77,16 +77,16 @@ How did they know just what dreams to use in order to break him? Or did he himse
 
 Dream true﻿—was this progress through the mist also a dream? Dreams within dreams﻿ ﻿… Shann put his hand to his head, uncertain, badly shaken. But that stubborn core of determination within him was still holding. Next time he would be prepared at once to face down any resurrected memory.
 ===Chinese===
-她们怎么偏偏知道该用哪些「梦」来击垮他？又或者，是他自己供出了演员和戏码，像三维影像带（tri-dee tape）为观者放出一台三维故事那般，把旧日的恐怖投放在这片雾幕上？
+她们怎么偏偏知道该用哪些“梦”来击垮他？又或者，是他自己供出了演员和戏码，像三维影像带（tri-dee tape）为观者放出一台三维故事那般，把旧日的恐怖投放在这片雾幕上？
 
-真的「梦」——那他这一路穿雾，会不会也是一场梦？梦中之梦……沙恩抬手按住头，心神无主，震骇至深。但他体内那一粒倔强的决心之核还在撑持。下一回，他要立刻严阵以待，直面任何还魂的记忆并把它压下去。
+真的“梦”——那他这一路穿雾，会不会也是一场梦？梦中之梦……沙恩抬手按住头，心神无主，震骇至深。但他体内那一粒倔强的决心之核还在撑持。下一回，他要立刻严阵以待，直面任何还魂的记忆并把它压下去。
 
 ===Original===
 Walking slowly, pausing to listen for the slightest sound which might herald the coming of a new illusion, Shann tried to guess which of his nightmares might come to face him. But he was to learn that there was more than one kind of dream. Steeled against old fears, he was met by another emotion altogether.
 
 There was a fluttering in the air, a little crooning cry which pulled at his heart. Without any conscious thought, Shann held out his hands, whistling on two notes a call which his lips appeared to remember more quickly than his mind. The shape which winged through the fog came straight to his waiting hold, tore at long-walled-away hurt with its once familiar beauty. It flew with a list; one of the delicately tinted wings was injured, had never healed straight. But the seraph nestled into the hollow of Shann’s two palms and looked up at him with all the old liquid trust.
 ===Chinese===
-沙恩慢慢走着，不时驻足谛听，捕捉可能宣告又一重幻象来临的最轻的声息，一面猜想着自己的哪一桩噩梦会前来照面。可他即将明白，「梦」不止一种。他对旧日的恐惧披挂严整，迎头撞上的却是一种全然不同的情绪。
+沙恩慢慢走着，不时驻足谛听，捕捉可能宣告又一重幻象来临的最轻的声息，一面猜想着自己的哪一桩噩梦会前来照面。可他即将明白，“梦”不止一种。他对旧日的恐惧披挂严整，迎头撞上的却是一种全然不同的情绪。
 
 空中起了一阵扑翼的轻响，一声柔柔的咕鸣牵动了他的心。沙恩不假思索伸出双手，用两个音调吹出一声召唤——他的嘴唇忆起那声哨，似乎比他的头脑还快。那穿雾振翅而来的身影径直落进他等候的手掌，用它那久违而熟悉的美好，撕扯着他被高墙久久封存的旧痛。它飞得偏斜；一只着色淡雅的翅膀带着伤，从来没有长直。可这只炽鸟还是偎进沙恩双掌合成的窝里，抬眼望他，满含往日那种水盈盈的信任。
 
@@ -341,7 +341,7 @@ Shann shrugged. Long ago he had lost any idea of keeping a straight course throu
 
 “Why not flip that?” he asked. “Heads, we go that way﻿—” he indicated the direction in which they were facing﻿—“tails, we do a rightabout-face.”
 ===Chinese===
-“很可能！”托尔瓦德掏出那块布裹的骨圆牌。“我还带着呢。”但他没有动手去解缠在外头的那圈破布。“现在”——他凝望那道绿墙——“往哪边走？”
+“很可能！”托尔瓦德掏出那块布裹的骨圆盘。“我还带着呢。”但他没有动手去解缠在外头的那圈破布。“现在”——他凝望那道绿墙——“往哪边走？”
 
 沙恩耸耸肩。早在先前，他就丢掉了在这片昏蒙里走直线的任何盘算。自打头一回瞎闯进这地方，他兴许已经掉头过不知多少回。随后他指向托尔瓦德捧着的那个小包。
 
@@ -354,8 +354,8 @@ It spun, whirled, but﻿—to their open-jawed amazement﻿—it did not fall to
 
 With a muffled cry, Thorvald started in pursuit, Shann running beside him. They were in a tunnel of the fog now, and the pace set by the spinning coin was swift. The Terrans continued to follow it at the best pace they could summon, having no idea of where they were headed, but each with the hope that they finally did have a guide to lead them through this place of confusion and into a sane world where they could face on more equal terms those who had sent them there.
 ===Chinese===
-托尔瓦德唇上回了一笑。“在这儿能指望找着的向导里，这个不比哪个差。就这么办。”他扯掉缠布，手腕干脆一抖——那一抖，令人想起沃洛克女巫倾倒碗中细签的那一叩——把圆牌抛上了半空。
+托尔瓦德唇上回了一笑。“在这儿能指望找着的向导里，这个不比哪个差。就这么办。”他扯掉缠布，手腕干脆一抖——那一抖，令人想起沃洛克女巫倾倒碗中细签的那一叩——把圆盘抛上了半空。
 
 它旋转着、回旋着，可是——两人看得目瞪口呆——它没有落向沙地。它越转越急，直到看上去不再是圆盘，而成了一只小球。它褪去死白色，换上一团绿光。待那绿光亮得叫地球人眼花，这轮小太阳便荡了出去——不入轨道绕行，而是循着笔直的航线，朝他们右方飞去。
 
-托尔瓦德闷哼一声，拔脚就追，沙恩在他身侧并肩疾奔。此刻他们正走在雾的一条隧道里，那枚旋飞的圆牌定下的步子迅疾。两个地球人拿出全副脚力紧追不舍，全然不知前路何方，心里却各怀着同一个指望：他们总算有了一位向导，能领他们走出这片迷乱之地，进入一个神志清明的世界——在那里，同把她们送进这地方的那些角色对垒时，他们总算能争得几分势均力敌。
+托尔瓦德闷哼一声，拔脚就追，沙恩在他身侧并肩疾奔。此刻他们正走在雾的一条隧道里，那枚旋飞的圆盘定下的步子迅疾。两个地球人拿出全副脚力紧追不舍，全然不知前路何方，心里却各怀着同一个指望：他们总算有了一位向导，能领他们走出这片迷乱之地，进入一个神志清明的世界——在那里，同把他们送进这地方的那些角色对垒时，他们总算能争得几分势均力敌。

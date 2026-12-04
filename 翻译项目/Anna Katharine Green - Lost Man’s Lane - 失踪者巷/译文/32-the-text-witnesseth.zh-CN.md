@@ -68,7 +68,7 @@ Meanwhile I had laid aside my hat. I felt flurried and unhappy, and showed it. L
 
 她闻声转过身，顺着走廊朝威廉的房间匆匆去了——正中我下怀，悬着的心顿觉一宽；不多时她便回来了，捧来的恰是我急于查阅的那一册。
 
-趁这工夫，我已把帽子摘下放好。我心慌意乱、郁郁不乐，而且形诸神色。这天早晨，露塞塔那张凄婉的脸上透着一种奇异的甜柔；我从她手里接过圣书时确信，她的心整个儿都在她打发走的那位恋人身上，全然不在我身上，也不在我此刻心心念念的事情上。然而我此刻的心思所系，即便不是她那颗黯然而听天由命的心里正苦苦思念的恋人本身，也无疑是她此生最深的祸福。想明这一层，我不由自主地叹出一口气来，这似乎吓了她一跳——她正要悄悄溜开、到门厅那头忙着活计的妹妹那里去，闻声回过头来，飞快地看了我一眼。
+趁这工夫，我已把帽子摘下放好。我心慌意乱、郁郁不乐，而且形诸神色。这天早晨，露塞塔那张凄婉的脸上透着一种奇异的甜柔；我从她手里接过圣书时确信，她的心整个儿都在她打发走的那位恋人身上，全然不在我身上，也不在我此刻心心念念的事情上。然而我此刻的心思所系，即便不是她那颗黯然而听天由命的心里正苦苦思念的恋人本身，也无疑是她此生最深的祸福。想明这一层，我不由自主地叹出一口气来，这似乎吓了她一跳——她正要悄悄溜开、到门厅那头忙着活计的姐姐那里去，闻声回过头来，飞快地看了我一眼。
 
 ===Original===
 The Bible I held was an old one, of medium size and most excellent print. I had no difficulty in finding the text and settling the question which had been my ostensible reason for wanting the book, but it took me longer to discover the indentation which I had made in one of its pages; but when I did, you may imagine my awe and the turmoil into which my mind was cast, when I found that it marked those great verses in Corinthians which are so universally read at funerals:

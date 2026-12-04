@@ -106,9 +106,9 @@ His fatherly accents when he answered her were a great relief after the alternat
 ===Chinese===
 他答话时那副慈父般的口吻，比起她方才对他同伴和他自己那忽而冰冷、忽而火辣的语气来，实在令人如释重负。
 
-「我简直不知道该怎样回答，才不至于惹起您那份理所应有的怒气。倘若令弟此刻正在——」
+「我简直不知道该怎样回答，才不至于惹起您那份理所应有的怒气。倘若令兄此刻正在——」
 
-「我弟弟面对你们时的耐心，可不及我们。把您的来意说出来吧，格赖斯先生；只要我们还答得上您的问题、还满足得了您的要求，就休想去唤我弟弟。」
+「我哥哥面对你们时的耐心，可不及我们。把您的来意说出来吧，格赖斯先生；只要我们还答得上您的问题、还满足得了您的要求，就休想去唤我哥哥。」
 
 ===Original===
 “Very well,” said he. “The quickest explanation is the kindest in these cases. I merely wish, as a police officer whose business it is to locate the disappearances which have made this lane notorious, and who believes the surest way to do this is to find out once and for all where they did not and could not have taken place, to make an official search of these premises as I already have those of Mother Jane and of Deacon Spear.”

@@ -20,7 +20,7 @@ Which suggestion struck Mrs. Hopgood like a revelation, and for a day and night 
 ===Chinese===
 霍普古德太太就是这样跟她特别要好的密友、常来串门的沃特街（Water Street）的柯克肖太太（Mrs. Kirkshaw）说话的，说时抿着一张嘴——若给过它机会，那张嘴倒也显出几分和善。可柯克肖太太，虽说在街坊邻里间算个出了名的长舌妇，关起门来在自己家里却是个明事理的，并不信奉那种以牙还牙的路数。
 「哎呀！」她开口道，一面抹平围裙——这动作透出她干的是洗衣妇的营生，「让一条狗看出你想要它的骨头，你就永远甭想拿到手。丈夫就跟你方才编排的那口灶一个样。火弱的时候哗啦倒煤，反倒把火整个浇灭了；耐着点性子，一块一块往里添，哄着些，不知不觉你就有一炉旺火了。」
-这番话对霍普古德太太不啻天启，于是她照着这哄的法子试了一天一夜；结果是——霍普古德先生被逼得出了屋子坐到楼梯上，提心吊胆，生怕他那点好脾气压过了他的分寸。他年幼的小女儿康斯坦蒂娅·玛丽亚（Constantia Maria）——这名字取自两位外祖母，叫也这么叫，两位祖母论要面子同样不让人，论手头同样拮据——是他这漫长守夜里唯一的慰藉。她那稚气无邪的咿呀絮语几乎不打扰他的沉思，反倒抚平了他绷紧的神经；身边只有这一个全无所疑的孩子，他尽可以把那一双大眼睛随心所欲地乱转，不必怕她从中看出什么——除了她自己那颗小小的心里满满盛着的爱。
+这番话对霍普古德太太不啻天启，于是她照着这哄的法子试了一天一夜；结果是——霍普古德先生被逼得出了屋子坐到楼梯上，提心吊胆，生怕他那点好脾气压过了他的分寸。他年幼的小女儿康斯坦蒂娅·玛丽亚（Constantia Maria）——这名字取自两位祖母，叫也这么叫，两位祖母论要面子同样不让人，论手头同样拮据——是他这漫长守夜里唯一的慰藉。她那稚气无邪的咿呀絮语几乎不打扰他的沉思，反倒抚平了他绷紧的神经；身边只有这一个全无所疑的孩子，他尽可以把那一双大眼睛随心所欲地乱转，不必怕她从中看出什么——除了她自己那颗小小的心里满满盛着的爱。
 
 ===Original===
 On the morning after the funeral, however, Constantia Maria was restored to his wife's arms on the plea that she did not seem quite well, and Hopgood went out and sat alone. In a few minutes, however, he returned, and ambling restlessly up and down the room, stopped before his persistently smiling wife and said somewhat tremulously:
@@ -80,7 +80,7 @@ It was a pleasure to observe how the little thing brightened in her mother's arm
 And Mr. Sylvester? If anyone had seen the abandon with which he yielded to her caresses and returned them, he would have understood why this child should have loved him with such extraordinary affection. He kissed her forehead, he kissed her cheek, and seemed never weary of smoothing down her bright and silky curls. She reminded him of Geraldine. She had the same blue eyes and caressing ways. From the day he had come upon his old friend Hopgood in a condition of necessity almost of want, this blue-eyed baby had held its small sceptre over his lonely heart, and unbeknown to the rest of the world, had solaced many a spare five minutes with her innocent prattle. The Hopgoods understood the cause of his predilection and were silent. It was the one thing Mrs. Hopgood never alluded to in her gossips with Mrs. Kirkshaw. But today the attentions of Mr. Sylvester to the little one seemed to make the janitor restless. He walked up and down the narrow room uneasily surveying the pair out of the corner of his great glassy eyes, till even Mr. Sylvester noticed his unusual manner and put the child down, observing with a sigh, "You think she is not well enough for any excitement?"
 
 ===Chinese===
-至于西尔维斯特先生？倘若有人瞧见他是怎样毫无保留地听凭这孩子的爱抚、又怎样加以回报，便会明白这孩子为何会爱他爱得这样非同寻常。他吻她的额头，吻她的脸颊，仿佛永不厌倦地抚她那一头亮泽如丝的卷发。她让他想起杰拉尔丁（Geraldine）。一样的蓝眼睛，一样爱娇的脾性。自打他遇见老朋友霍普古德处于几乎难以为继的困境那一天起，这个蓝眼睛的婴孩就在他那颗孤寂的心上握起了小小的权杖，不为人知地，用她那无邪的咿呀絮语，抚慰了他许多一个半个钟头的闲暇。霍普古德夫妇明白他这份偏爱的缘由，便绝口不提。这是霍普古德太太与柯克肖太太东家长西家短时从不涉及的一桩。可今天，西尔维斯特先生对这个小东西的关切，似乎反而叫这位门房坐立难安。他在狭窄的屋里走来走去，不安地从那双玻璃般的大眼角斜睨着这一老一小，连西尔维斯特先生也觉察出他异样的神态，把孩子放下，叹一口气道：「你觉得她身体还受不住什么兴奋？」
+至于西尔维斯特先生？倘若有人瞧见他是怎样毫无保留地听凭这孩子的爱抚、又怎样加以回报，便会明白这孩子为何会爱他爱得这样非同寻常。他吻她的额头，吻她的脸颊，仿佛永不厌倦地抚她那一头亮泽如丝的卷发。她让他想起杰拉尔丁（Geraldine）。一样的蓝眼睛，一样爱娇的脾性。自打他遇见老朋友霍普古德处于几乎难以为继的困境那一天起，这个蓝眼睛的婴孩就在他那颗孤寂的心上握起了小小的权杖，不为人知地，用她那无邪的咿呀絮语，抚慰了他许多个五分钟的闲暇。霍普古德夫妇明白他这份偏爱的缘由，便绝口不提。这是霍普古德太太与柯克肖太太东家长西家短时从不涉及的一桩。可今天，西尔维斯特先生对这个小东西的关切，似乎反而叫这位门房坐立难安。他在狭窄的屋里走来走去，不安地从那双玻璃般的大眼角斜睨着这一老一小，连西尔维斯特先生也觉察出他异样的神态，把孩子放下，叹一口气道：「你觉得她身体还受不住什么兴奋？」
 
 ===Original===
 "No sir, it is not that," returned the other uneasily, with a hasty look around him. "The fact is, I have something to say to you, sir, about—a discovery—I made the other day." His words came very slowly, and he looked down with great embarrassment.
@@ -214,7 +214,7 @@ The proud man bowed, not with the severity however that might have been expected
 "You may be sure that Mr. Stuyvesant will never complain of anyone having tampered with his effects while you are the guardian of the vaults," exclaimed Mr. Sylvester in clear ringing tones. "As for his box being open, it is right that I should explain that it was the result of a mistake. I had occasion to go to a box of my own in a hurry that morning, and misled by the darkness and my own nervousness perhaps, took up his instead of my own. Not till I had opened it—with the toothpick, Hopgood, for I had been to a reception and did not have my keys with me—did I notice my mistake. I had intended to explain the matter to Mr. Stuyvesant, but you know what happened that day, and since then I have thought nothing of it."
 
 ===Chinese===
-「尽可放心，只要你看守着这些保险柜，斯泰弗森特先生绝不会抱怨有人动过他的东西，」西尔维斯特先生以清朗铿锵的声调说。「至于他的箱子开着，我理应解释一下：那是一个误会所致。那天早上我急匆匆要取自己的一只箱子，许是被黑暗和我自己的紧张所误，拿了它的而不是我自己的。直到打开它——是用那支牙签打开的，霍普古德，因为我刚赴过一个招待会，身上没带钥匙——我才发觉自己弄错了。我本打算把这事跟斯泰弗森特先生说明白，可你知道那天出了什么事，自那以后我就再没把它放在心上。」
+「尽可放心，只要你看守着这些保险柜，斯泰弗森特先生绝不会抱怨有人动过他的东西，」西尔维斯特先生以清朗铿锵的声调说。「至于他的箱子开着，我理应解释一下：那是一个误会所致。那天早上我急匆匆要取自己的一只箱子，许是被黑暗和我自己的紧张所误，拿了他的而不是我自己的。直到打开它——是用那支牙签打开的，霍普古德，因为我刚赴过一个招待会，身上没带钥匙——我才发觉自己弄错了。我本打算把这事跟斯泰弗森特先生说明白，可你知道那天出了什么事，自那以后我就再没把它放在心上。」
 
 ===Original===
 The janitor's face cleared to its natural expression. "You are very kind, sir, to explain yourself to me," said he; "it was not necessary." But his lightened face spoke volumes. "I have been on the police force and I know how to hold my tongue when it is my duty, but it is very hard work when the duty is on the other side. Have you any commands for me?"

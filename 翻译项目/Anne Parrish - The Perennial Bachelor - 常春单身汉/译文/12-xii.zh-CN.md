@@ -66,8 +66,6 @@ But she couldn’t get him to sound as if he had when she tried, ever so hard, a
 
 只是事后任凭她怎样苦苦地试，也没法叫他的口吻听上去真像那么回事；这当儿，韦伯斯特太太和贝茨先生以一支《眼泪，无端的眼泪》（Tears, Idle Tears）的二重唱收了场，玛吉则帮着可怜的普丽西拉婶婶，找那双她一时松快下来踢脱了的拖鞋。
 
----
-
 ===Original===
 “What were you thinking about while our tableau was going on?”
 
@@ -260,7 +258,7 @@ And Mamma, as she answered, “That will be very nice, pet,” was holding her f
 
 “唉，我知道，妈妈疼我，多好呀。可他会觉得，咱们太把他来不来当回事啦！”
 
-“你才不当回事呢！哦，天哪，才不呢！哦，想也不当吧！”维克托讥笑道。
+“你才不当回事呢！哦，天哪，才不呢！哦，我看才不呢！”维克托讥笑道。
 
 ===Original===
 > “May’s got a beau,
@@ -277,8 +275,6 @@ And Mamma, as she answered, “That will be very nice, pet,” was holding her f
 > 嗷，嗷，嗷！」
 
 “妈妈！叫他住口！他还当自己多逗呢！”梅哭喊着，眼泪泼洒成一场暴风雨。
-
----
 
 ===Original===
 Old Major ambled along. It was late, so late that the tollgate was lifted for the night, and Lily was fast asleep in the back of the carriage. Maggie was driving. They didn’t like to keep Albert up now that he had all the work to do.

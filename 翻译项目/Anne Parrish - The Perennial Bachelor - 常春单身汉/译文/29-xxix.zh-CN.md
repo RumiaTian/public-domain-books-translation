@@ -48,7 +48,7 @@ Fannie Page tilted the side of her face to her husband’s casual kiss, as she w
 “ ‘I had something aged but sprightly on one side of me, named Mr. Victor Campion. When I say sprightly, I mean he’s the kind that’s still begging for a rosebud; and one of the other men told me at the dance that after dinner he told them the world’s mildest limerick about a split skirt that he evidently considered absolutely devilish. He was pretty old for the party, but Betty says everybody uses him for filling in, though the debutantes groan when they get next him; and, of course, he’s *not* exactly thrilling. She says he’s a regular town institution, you haven’t properly come out until Mr. Campion comes to your tea and says ‘What charming blossoms and what still more charming buds!’ You’ll see he really *is* old when I tell you he says he knew you when you were a girl﻿—*Well!*”
 
 ===Chinese===
-「唉，实话跟你说吧，普伦蒂斯（Prentice），我方才没在听，我在读玛杰丽（Margery）的信——*猜猜*她碰上谁了！维克托·坎皮恩（Victor Campion）！你说稀奇不稀奇？听着——
+「唉，实话跟你说吧，普伦蒂斯（Prentice），我方才没在听，我在读玛杰丽（Margery）的信——*猜猜*她碰上谁了！维克托·坎皮恩（Victor Campion）！你说稀奇不稀奇？听着——」
 
 「『贝蒂（Betty）和我去世纪俱乐部（the Century Club）赴宴，完了跳舞，我穿了我那条烛罩色（candleshade）——』」
 
@@ -68,7 +68,7 @@ Fannie Page tilted the side of her face to her husband’s casual kiss, as she w
 ===Chinese===
 「你养的好一位懂礼貌的女儿！」
 
-「好了，普伦蒂斯，在那些年轻东西眼里，咱们可不就跟一千岁的人似的——你下巴上沾了小小*一丁点儿*鸡蛋，亲爱的！
+「好了，普伦蒂斯，在那些年轻东西眼里，咱们可不就跟一千岁的人似的——你下巴上沾了小小*一丁点儿*鸡蛋，亲爱的！」
 
 「『舞会上他倒像有几分要追我的意思——还有，哦，妈妈，他心里那个波士顿舞哟！岂是「蹦跶」二字了得！比爸爸*还*要糟。亏得我另一边坐了位普林斯顿来的十足*可人儿*，救了我——』」
 
@@ -80,7 +80,7 @@ Fannie Page tilted the side of her face to her husband’s casual kiss, as she w
 ===Chinese===
 「普伦蒂斯，你说维克托·坎皮恩怎么会一直没结婚？」
 
-「哦，我说不上来。我想他是太给惯坏了，十足一个娇宝贝，起先是他母亲，后来是他妹妹们，总护着他、夸着他，把他护得太娇嫩，真有什么事儿落到他头上，他只会往家里跑、往里头躲。再说，当初他为露西·霍桑（Lucy Hawthorn）不是也伤得不轻么？」
+「哦，我说不上来。我想他是太给惯坏了，十足一个娇宝贝，起先是他母亲，后来是他姐姐们，总护着他、夸着他，把他护得太娇嫩，真有什么事儿落到他头上，他只会往家里跑、往里头躲。再说，当初他为露西·霍桑（Lucy Hawthorn）不是也伤得不轻么？」
 
 「是啊，我想是伤着来着；可是老天，那是八百年前的事了，她也绝不是海滩上独一份的卵石。再说了，一个女人反正够不着边儿，没有哪个男人会对她守一辈子——这你不用跟我说！女人守得住，男人守不住——不是他们的天性。不，我想他天生就不是结婚的那号人，要不就像你说的，家里人把他伺候得太舒坦了。」
 
@@ -131,8 +131,6 @@ Her thoughts floated from the Campions to little Francie in her wild rose costum
 可怜的玛吉！可怜的莉莉！可怜的维克托！一辈子不结婚，一辈子没有儿孙——多可怕呀！没有个可疼爱的人。就算她真如伊丽莎白说的，花谢结籽了，又有什么打紧？她身边这么鲜嫩水灵的年轻花朵，正密密匝匝一个劲儿往上冒呢。
 
 她的思绪从坎皮恩家飘开去，飘到穿野玫瑰戏装的小弗朗西——飘到她正给伊丽莎白的宝宝绣的那条小裙子——今天的三餐——普伦要带邦斯家的男孩们回家吃晚饭——博比明天从安多弗（Andover）回来——阳光把她的一双脚裹在软乎乎、暖烘烘的金子里——早餐桌上一盆三色堇。有一朵已经谢了，她在心里伸出手去，想把它掐掉，可身子实在舒服，懒得动弹。她沉进了一种适意的昏沉里。
-
----
 
 ===Original===
 Victor lay in his bath, dreamily blowing bubbles. Nice to sleep late and dawdle over dressing on Sunday morning. “ ‘Oh, waltz me around again, Willie.’ ” he sang, making a beautiful lather.
@@ -226,6 +224,6 @@ He went happily into the living-room, to the sunshine and the Sunday papers. Las
 He hunted out the funny papers, and lit a fresh cigarette. She had been as pretty as a picture, with all those yellow curls. Perhaps, she had just been shy with an older man, “A man of the world,” he thought rather complacently. He hadn’t anything especial to do today﻿—he might go in to Wilmington after lunch and call on her. It would be polite, and she would be pleased.
 
 ===Chinese===
-他欢欢喜喜走进起居室，走到阳光和星期天的报纸跟前。昨儿夜里，玛杰丽·佩奇（Margery Page）那副四处飘忽的心思、含含糊糊的答话，还有频频绷紧的腮帮子——那是强忍住的呵欠——都叫他心里受伤。她跟她另一边那位普林斯顿的大二学生倒有的是话说，有的是可笑着意的玩意儿。虽说她跟维克托俩一块儿跳舞时委实也没跳到来，可他分明瞧见她跟别的舞伴回旋俯仰，几乎赶上行家里手。不过，任凭外头的世界怎样悄悄叫他疑心——疑心自己不如从前年轻了、不如自己指望的那么招人喜欢了——一回到家里，回到这人人都疼他、人人夸他的地方，他便寻见了青春之泉。
+他欢欢喜喜走进起居室，走到阳光和星期天的报纸跟前。昨儿夜里，玛杰丽·佩奇（Margery Page）那副四处飘忽的心思、含含糊糊的答话，还有频频绷紧的腮帮子——那是强忍住的呵欠——都叫他心里受伤。她跟她另一边那位普林斯顿的大二学生倒有的是话说，有的是可嬉笑打趣的玩意儿。虽说她跟维克托俩一块儿跳舞时委实也没跳到来，可他分明瞧见她跟别的舞伴回旋俯仰，几乎赶上行家里手。不过，任凭外头的世界怎样悄悄叫他疑心——疑心自己不如从前年轻了、不如自己指望的那么招人喜欢了——一回到家里，回到这人人都疼他、人人夸他的地方，他便寻见了青春之泉。
 
 他翻出滑稽连环画版，点上一支新烟。她那满头黄鬈发，俊得跟画儿上下来似的。兴许她不过是跟上了年纪的男人坐在一起，害臊罢了，「到底是位见过世面的男人嘛」，他颇为自得地想道。他今天没什么特别要紧的事——午饭后不妨进城去威尔明顿（Wilmington）走一趟，拜望拜望她。这是礼貌，她也一定欢喜。

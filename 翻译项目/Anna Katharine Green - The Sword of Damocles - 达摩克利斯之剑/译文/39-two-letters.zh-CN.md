@@ -57,7 +57,7 @@ It was a compactly written note and ran thus:
 ===Chinese===
 那是一封字迹密密的短笺，写道：
 
-> 「人在极度紧张或激动的当口所作所为，并非总是难辞其咎。但若事后再三思量，发觉自己出言生硬，或行事失当，便有责任去补救自己的过错；我之所以写下这封短笺，正因如此。宝拉，我爱你；不再是从前那一种如父的渴念、护持的欣悦，而是炽烈的、渴切的、毫无保留的，倾尽我这份多历失意的一生之全力；是一个男人那般的爱——对这个男人，世间已消散净尽，只余其一物存焉，而那是一 个女子。今夜，我已将这一切表露得太露骨了。我无权惊吓或胁迫你那温柔的灵魂，去缔结一种日后或会拘束了你、教你不快的牵系；你若能自由地爱我，不再频频回望身后那一位更年轻的爱人，便请知悉：你所能赐予我的一切，皆比不上我渴望从我心的深处尽情倾注于你的那一片爱与情之海。但若另一个人已赢得了你过多的芳心，使你无力对我这一番恳求作一无二的回答，那么，凭你天性里那一切的纯洁与天真，便请忘却我曾以任何比父亲之言更热些的言语，惊扰了过往，搅动了眼前。
+> 「人在极度紧张或激动的当口所作所为，并非总是难辞其咎。但若事后再三思量，发觉自己出言生硬，或行事失当，便有责任去补救自己的过错；我之所以写下这封短笺，正因如此。宝拉，我爱你；不再是从前那一种如父的渴念、护持的欣悦，而是炽烈的、渴切的、毫无保留的，倾尽我这份多历失意的一生之全力；是一个男人那般的爱——对这个男人，世间已消散净尽，只余其一物存焉，而那是一个女子。今夜，我已将这一切表露得太露骨了。我无权惊吓或胁迫你那温柔的灵魂，去缔结一种日后或会拘束了你、教你不快的牵系；你若能自由地爱我，不再频频回望身后那一位更年轻的爱人，便请知悉：你所能赐予我的一切，皆比不上我渴望从我心的深处尽情倾注于你的那一片爱与情之海。但若另一个人已赢得了你过多的芳心，使你无力对我这一番恳求作一无二的回答，那么，凭你天性里那一切的纯洁与天真，便请忘却我曾以任何比父亲之言更热些的言语，惊扰了过往，搅动了眼前。
 
 ===Original===
 > "I shall not meet you at breakfast and possibly not at dinner tomorrow, but when evening comes I shall look for my soul's dearer and better half, or my childless manhood's nearest and most cherished friend, as God pleaseth and your own heart and conscience shall decree.
@@ -155,7 +155,7 @@ Miss Belinda shook her head, and pushing the girl gently away, hurriedly arose a
 
 「不晓得；但我有理由相信那是与生意上的事相关的，因为再没别的什么，能把奥娜表姐惹到哪怕半分不悦。」
 
-「我不喜欢那一个说法，*生意上的事*；它一如「慈善」，所能遮盖的，实在太多。你自己可曾对西尔维斯特先生有过什么疑虑么？」
+「我不喜欢那一个说法，*生意上的事*；它一如『慈善』，所能遮盖的，实在太多。你自己可曾对西尔维斯特先生有过什么疑虑么？」
 
 ===Original===
 "Ah, you touch me to the quick, aunt. I may have had my doubts, but when I look back on the past, I cannot see as they have any very substantial foundation. Supposing, aunt, that he has been merely unfortunate, and I should live to find that I had discarded one whose heart was darkened by nothing but sorrow? I should never forgive myself, nor could life yield me any recompense that would make amends for a sacrifice so unnecessary."
@@ -199,7 +199,7 @@ And Miss Belinda remembering his words on the occasion of his first proposal to 
 ===Chinese===
 「您去同西尔维斯特先生谈，又谈这样一个话题！噢，我可受不住。恕我直言，姨母，可我想，我对他心绪的顾惜，更甚于对我自己的。倘若他那桩秘密，能在半个钟头的谈话里被探听出来，那么除了我之外，再无旁人应当去听它。并且我相信是探得出的。」她虔敬地低声道；「他于我何等温柔，断不会任我蒙着眼走入任何一条我曾为之忧虑的小径。我若问他：无论在上帝面前、还是在人面前，可有任何正当的因由，使我不该将自己全部的信赖与倾心许给他——那么，他必会老老实实地回答我，哪怕如此一来，便毁了他的指望？」
 
-「你对身为他爱人、亦为你幸福守护者的他，其端正磊落，竟信得到这般地步？」
+「你对他身为爱人、亦为你幸福守护者的端正磊落，竟信得到这般地步？」
 
 「姨母您信不过么？」
 
@@ -225,6 +225,6 @@ Miss Belinda blushed, and drew her niece fondly towards her. "You are right," sa
 And with a final embrace, in which Miss Belinda allowed herself to let fall some few natural tears of disappointment, she dismissed the young girl to her task.
 
 ===Chinese===
-贝琳达小姐红了一下脸，怜爱地将侄女揽到怀里。「你说得对，」她说，「我一心盼你幸福的这份心切，竟把我引到了错处。坦诚是一切真爱之中最高贵的附丽，断不可为了一己权宜之计而牺牲。你所打算回绝恩赛先生的那一封信，必须即刻给他送去。」
+贝琳达小姐红了一下脸，怜爱地将外甥女揽到怀里。「你说得对，」她说，「我一心盼你幸福的这份心切，竟把我引到了错处。坦诚是一切真爱之中最高贵的附丽，断不可为了一己权宜之计而牺牲。你所打算回绝恩赛先生的那一封信，必须即刻给他送去。」
 
 说着，她又最后地拥了拥她，在这一抱之间，贝琳达小姐由不得自己，为着这一份失望，落下了几滴出于常情的泪来；随后便将这少女打发去办她那一桩差使了。

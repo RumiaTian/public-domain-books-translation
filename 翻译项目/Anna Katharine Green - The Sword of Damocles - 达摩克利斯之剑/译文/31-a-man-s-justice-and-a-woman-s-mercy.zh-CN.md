@@ -66,7 +66,7 @@
 "Even the Colonel felt the change in his daughter, though he never guessed the cause, and came and went during the evening that followed, with certain odd sighs that made my heart ache with strange forebodings. Only her lover was unconscious, or if he felt the new and wayward force and fire in her manner, attributed it to his own presence and unspeakable devotion. Mr. Roger Holt, on the contrary, thoroughly understood it. Though he was strangely calm, as calm now as he had previously been alert and fiery, he never lost a gleam of her eye in his direction, or a turn of her form towards the chair where he sat. But the smile with which he contemplated her was not pleasant to me. It was informed with self-consciousness, and a certain hard triumph, that made it almost sinister. 'She has given her hand to the true man,' I mused, 'wherever her heart may be. But had she given it?' I began to doubt as I began to muse. With that uncontrollable will of hers, she was capable of anything; did she intend to break with Robert, now that she had seen Roger? I detected no signs of it beyond the evident delight they took in each other's presence. They were guilty of no further conversation of a secret or intimate character, and when with the striking of the clock at ten, Mr. Robert Holt rose to leave, his brother followed without any demur, even preceding him in his departure and limiting his farewell to a short brotherly pressure of Jacqueline's fair hand.
 
 ===Chinese===
-「连上校也感觉到了女儿身上的变化，尽管他从未猜到缘由，在随后那个夜晚里进进出出时，他发出几声古怪的叹息，使我心中因莫名的预感而隐隐作痛。唯有她的心上人毫无察觉，或者即便他感觉得到她举止之中那股新奇而任性的力与火，也把它归因于自己的在场与那难以言喻的痴情。罗杰·霍尔特先生则恰恰相反，他对此洞若观火。他此刻异乎寻常地平静——正如方才他机警而炽烈，此刻他同样地平静——可她投向他的每一道眼波、她身形朝他所坐那张椅子的每一次转动，他一都不曾错过。只是他端详她时所带的那抹微笑，于我而言却并不愉快。那微笑里满是自知之明，以及一种冷硬的得意，几乎使之带上几分阴险。『她已把自己交给了那个对的人，』我暗自思忖，『无论她的心究竟归向何处。可她果真交出去了么？』我才开始细想，便也开始怀疑。以她那不可驾驭的意志，她什么事都做得出来；莫非她既已见到罗杰，便有意与罗伯特一刀两断？除了他们彼此相处时那份显而易见的欢愉之外，我窥不出别的端倪。他们再没有进行任何带有隐秘或亲昵性质的交谈，待到十点钟声敲响、罗伯特·霍尔特先生起身告辞时，他的兄弟毫无异议地随之告辞，甚至在离去时走在他前头，临别仅以短短的一下兄妹般的手上轻握，作别了雅克琳那白皙的手。
+「连上校也感觉到了女儿身上的变化，尽管他从未猜到缘由，在随后那个夜晚里进进出出时，他发出几声古怪的叹息，使我心中因莫名的预感而隐隐作痛。唯有她的心上人毫无察觉，或者即便他感觉得到她举止之中那股新奇而任性的力与火，也把它归因于自己的在场与那难以言喻的痴情。罗杰·霍尔特先生则恰恰相反，他对此洞若观火。他此刻异乎寻常地平静——正如方才他机警而炽烈，此刻他同样地平静——可她投向他的每一道眼波、她身形朝他所坐那张椅子的每一次转动，他一丝都不曾错过。只是他端详她时所带的那抹微笑，于我而言却并不愉快。那微笑里满是自知之明，以及一种冷硬的得意，几乎使之带上几分阴险。『她已把自己交给了那个对的人，』我暗自思忖，『无论她的心究竟归向何处。可她果真交出去了么？』我才开始细想，便也开始怀疑。以她那不可驾驭的意志，她什么事都做得出来；莫非她既已见到罗杰，便有意与罗伯特一刀两断？除了他们彼此相处时那份显而易见的欢愉之外，我窥不出别的端倪。他们再没有进行任何带有隐秘或亲昵性质的交谈，待到十点钟声敲响、罗伯特·霍尔特先生起身告辞时，他的兄弟毫无异议地随之告辞，甚至在离去时走在他前头，临别仅以短短的一下兄妹般的手上轻握，作别了雅克琳那白皙的手。
 
 ===Original===
 "But much may be conveyed in a pressure, or so I began to think as I heard the low laugh that rippled from Jacqueline's lips as she turned to go up to her room; and if I had been her mother—
@@ -76,7 +76,7 @@
 ===Chinese===
 「然而，一握之间可以传达许多——或者说，当我听见雅克琳转身回房时唇间漾起的那声低笑，我便开始这般想了；倘若我是她的母亲——
 
-「可那并非你想听的。说到底便是我没有跟随她去，我甚至未曾把我的忧虑告知雅法上校（Colonel Japha），事实上我什么也没做，只是彻夜未眠，一边祈祷一边自问该如何是好。他们说的话那样少；他们做的事那样少。只言片语、一两个句子在他们之间，几支歌彼此唱和，以及——此外还有什么，是我能向旁人转述的呢？
+「可那并非你想听的。说到底便是我没有跟随她去，我甚至未曾把我的忧虑告知杰法上校（Colonel Japha），事实上我什么也没做，只是彻夜未眠，一边祈祷一边自问该如何是好。他们说的话那样少；他们做的事那样少。只言片语、一两个句子在他们之间，几支歌彼此唱和，以及——此外还有什么，是我能向旁人转述的呢？
 
 ===Original===
 "A week, two weeks passed, and her look of wilful happiness did not fly. She was flooded with notes from her accepted lover, whose handwriting I had learned by this time to distinguish, but not one, so far as I could learn, from any other source; yet her feet tripped lightly through the house, and her form had a rich grace in its every movement, that bespoke a mind settled in some deep joy or quiet determination. I felt the impenetrability of a secretly cherished hope, whenever I looked at her. If I had not known to the contrary, I should have said that her prospective marriage had become to her a dream of unfathomable delight. Whence then came this rapture? Through what communication was born this secret hope? I could not guess, I could only watch and wait.
@@ -86,7 +86,7 @@
 ===Chinese===
 「一周过去了，两周过去了，她脸上那任性的欢愉之色并未消散。她那位名正言顺的心上人的便笺如雪片般飞来——他的笔迹此时我已能辨认——但据我所知，再没有一封来自任何别的来路；然而她的脚步轻盈地穿梭于宅中，她的身形在每一个动作里都带着一种丰盈的优雅，透出一颗安住于某种深沉喜悦或沉静决断之中的心。每次望向她，我都能感到一种暗自珍藏着希望之下的不可窥透。若非我所知另有隐情，我定会说，她那桩指日可待的婚事，于她已成了一场深不可测的欢愉之梦。那么，这份狂喜从何而来？这份隐秘的希望又是借由何种暗通款曲而生？我猜不透，只能留意，只能等待。
 
-「与此同时，邻居们对真相已有了些漫无边际的揣测。雅克琳有了一位心上人。那位心上人是个绅士；可上校眼高于顶；他不肯首肯，两个年轻人就此分开了。传言便是如此——这或许是因为雅克琳执意足不出户，也因为雅法上校走在自己故里街巷间时那副近乎严峻的神情，他不久便已感到，独女的离去将使这些街巷尽失其魅力。我几乎与雅克琳一样不敢外出；因为我驾驭不住自己的感情，倘若有人紧追不舍地拿问题盘问我，我不知道自己会做出什么来。
+「与此同时，邻居们对真相已有了些漫无边际的揣测。雅克琳有了一位心上人。那位心上人是个绅士；可上校眼高于顶；他不肯首肯，两个年轻人就此分开了。传言便是如此——这或许是因为雅克琳执意足不出户，也因为杰法上校走在自己故里街巷间时那副近乎严峻的神情，他不久便已感到，独女的离去将使这些街巷尽失其魅力。我几乎与雅克琳一样不敢外出；因为我驾驭不住自己的感情，倘若有人紧追不舍地拿问题盘问我，我不知道自己会做出什么来。
 
 ===Original===
 "The unexpected discovery that our pretty young servant girl was in the habit of stealing into Jacqueline's room late at night, was the first thing that startled me into asking whether or not my supposition was true, that Jacqueline received no messages from Mr. Robert Holt. And scarcely had I become certain that a clandestine correspondence was being carried on between them through the medium of this girl, then the climax came, and knowledge on my part and secrecy on hers availed no longer.
@@ -124,7 +124,7 @@
 "I could read no further. The living, burning truth had forced itself upon me, that Jacqueline, our darling, our pride, the soul of our life, stood tottering upon the brink of a gulf horrible as the mouth of hell. For I never doubted for an instant what her answer would be to this entreaty. In all her past life, God pity us, there had been no tokens of that immovable hold on virtue, that would save her in such an extremity as this. Nevertheless, to make all sure, I flew back to her room, and tearing open bureau drawers and closet doors, discovered that her prettiest things had been sent away. She was going, then, and on that very night! and her father did not even know she was untrue to her betrothed lover. The horror of the situation was too much for me; I faltered as I left her room, her dainty, maidenly room, and actually crouched against the wall like a guilty thing, as I heard the sound of her voice singing some maddening strain in the parlors below. What should I do? Appeal to her, or warn her father of the frightful peril in which his honor and happiness stood? Alas, any appeal to her would be useless. In the glare of this awful revelation I had come to a full comprehension of her nature. But her father was a man; he could command as well as entreat, could even force obedience if all other methods failed. To him, then, must I go; but I had rather have gone to the rack. He was so proud a man! Had owned to such undeviating trust in his daughter's honor, as a Japha and his child! The blow would kill him; or daze him so, he might better have been killed. My knees shook under me, as I traversed the hall to his little study over the parlor, and when I came to the door, I rather fell against it than knocked, so great was my own anguish, and so deep my terror of his. He was a ready man and he came to the door at once, but upon seeing me, drew back as if his eye had fallen upon a phantom.
 
 ===Chinese===
-「我再读不下去了。那活生生、火辣辣的真相已强加于我：雅克琳，我们的心肝、我们的骄傲、我们生命的灵魂，正摇摇欲坠地站在一道深渊的边上，那深渊犹如地狱之口一般可怖。因为我一刻也不曾怀疑，她对这一恳求将作何答复。在她过去的一生里，老天宽恕我们，从未有过任何迹象显示出那种对美德不可撼动的坚守，足以在此等绝境之中挽救她。尽管如此，为求万全，我飞奔回她的房间，一把拉开五斗橱的抽屉和衣橱的门，发现她那些最娇美的衣裳都已被送走。那么她是要走了，而且就在今夜！而她的父亲竟还不知她已背叛了未婚的心上人。这处境的恐怖叫我承受不住；我离开她的房间——她那精致、少女的房间——时步履踉跄，听见她从楼下客厅里传来唱着某段叫人发狂的曲调的声音，我竟像做贼心虚一般蜷缩着靠在了墙上。我该怎么办？是恳求她，还是去警告她的父亲，他的名誉与幸福正陷于何等可怖的危险之中？唉，对她作任何恳求都是徒劳。在这桩骇人真相的强光之下，我已彻底看清了她的本性。可她的父亲是个男子汉；他既会恳求也会命令，万一别的方法都不成，他甚至可以强行勒令服从。那么，我必须去找他；可我宁愿上刑架也不愿去。他是那样一个骄傲的人！他曾坦然表白过对女儿身为雅法家一员、身为他骨肉的名节有着何等坚定不移的信赖！这一击会要了他的命；或使他神志昏乱到还不如一死了之。我穿过走廊，走向他在客厅上方的那间小书房，双膝在我脚下打颤；走到门前时，我与其说是敲门，不如说是跌撞在门上——我自己的苦痛如此之深，我对他的苦痛之忧如此之切。他是个反应敏捷的人，当即来到门前，可一见到我，便猛地退了一步，仿佛目光撞见了一个鬼影。
+「我再读不下去了。那活生生、火辣辣的真相已强加于我：雅克琳，我们的心肝、我们的骄傲、我们生命的灵魂，正摇摇欲坠地站在一道深渊的边上，那深渊犹如地狱之口一般可怖。因为我一刻也不曾怀疑，她对这一恳求将作何答复。在她过去的一生里，老天宽恕我们，从未有过任何迹象显示出那种对美德不可撼动的坚守，足以在此等绝境之中挽救她。尽管如此，为求万全，我飞奔回她的房间，一把拉开五斗橱的抽屉和衣橱的门，发现她那些最娇美的衣裳都已被送走。那么她是要走了，而且就在今夜！而她的父亲竟还不知她已背叛了未婚的心上人。这处境的恐怖叫我承受不住；我离开她的房间——她那精致、少女的房间——时步履踉跄，听见她从楼下客厅里传来唱着某段叫人发狂的曲调的声音，我竟像做贼心虚一般蜷缩着靠在了墙上。我该怎么办？是恳求她，还是去警告她的父亲，他的名誉与幸福正陷于何等可怖的危险之中？唉，对她作任何恳求都是徒劳。在这桩骇人真相的强光之下，我已彻底看清了她的本性。可她的父亲是个男子汉；他既会恳求也会命令，万一别的方法都不成，他甚至可以强行勒令服从。那么，我必须去找他；可我宁愿上刑架也不愿去。他是那样一个骄傲的人！他曾坦然表白过对女儿身为杰法家一员、身为他骨肉的名节有着何等坚定不移的信赖！这一击会要了他的命；或使他神志昏乱到还不如一死了之。我穿过走廊，走向他在客厅上方的那间小书房，双膝在我脚下打颤；走到门前时，我与其说是敲门，不如说是跌撞在门上——我自己的苦痛如此之深，我对他的苦痛之忧如此之切。他是个反应敏捷的人，当即来到门前，可一见到我，便猛地退了一步，仿佛目光撞见了一个鬼影。
 
 ===Original===
 "'Hush!' said I, scarcely knowing what I uttered; and going in, I closed the door and latched it firmly behind me. 'I have come,' said I in a voice that made him start, 'to ask you to save your daughter. She is in deadly peril; she—' a strain of her song came in at that moment from the staircase. She was ascending to her room. He looked at me in a doubt of my sanity.
@@ -196,7 +196,7 @@
 "He gave me a terrible look and started for the door. I hurriedly picked up the scraps that had fallen to the floor, and rushed around by an inner passageway to my own little room, hiding my head and waiting as for the crash of a falling avalanche.
 
 ===Chinese===
-「『哦！』我尖叫道，既为他心如刀绞，又害怕我们说着话的当儿她便逃走了——『老天知道，我宁可死去，也不愿用我方才说出的话玷污了她。她于我宝贵如我的灵魂；于我比我的生命更宝贵。我对她怀着一位母亲的感情，先生。倘若从我一头栽出那扇窗，便能拖延她走下楼梯去会那罪孽情人的脚步，我甘愿如此。正是她的危险叫我开口。哦，先生，认清那危险吧，趁她还未来得及迈出那不可挽回的一步，赶紧去。』
+「『哦！』我尖叫道，既为他心如刀绞，又害怕我们说着话的当儿她便逃走了——『老天知道，我宁可死去，也不愿用我方才说出的话玷污了她。她于我宝贵如我的灵魂；于我比我的生命更宝贵。我对她怀着一位母亲的感情，先生。倘若我一头栽出那扇窗，便能拖延她走下楼梯去会那罪孽情人的脚步，我甘愿如此。正是她的危险叫我开口。哦，先生，认清那危险吧，趁她还未来得及迈出那不可挽回的一步，赶紧去。』
 
 「他猛地一震，仿佛被一支突如其来的飞镖刺中。『她要去——您相信她是要去会他？』
 
@@ -212,7 +212,7 @@
 ===Chinese===
 「忽然，一声喊从走廊里升起。
 
-「有些声音会让你不由自主地一跃而起。我冲出房间，瞥见我先前提过的那个女仆的脸，正从走廊那头她自己的房门里探出来张望。我急忙奔向她，骂了她几句多管闲事之类的话，把她推进屋里，反锁在房里。然后我拼尽全力朝宅子的前头赶去，刚一踏上那座大楼梯，便撞见一幅令我灵魂为之震颤的景象。你上过那楼梯；你知道它在将近顶端的那个平台处如何一分为二，向左向右各分出一段。那时左边那一段通向雅法上校的房间，右边则通向雅克琳和我所住的几间屋子。于是，我既从宅子我这一侧走上前来，便将对面那一路的景象尽收眼底：只见最上面一级台阶上立着雅法上校，姿态之间尽是骇人的声讨斥责之意；而在楼梯半道之上，我看见雅克琳的身影，正被那一声可怖的『站住！』拦住了朝前门飘然而去的去路——那一声的回响传到我的房里，正是它叫我战栗惊恐地冲到此地。我靠在墙上，恶心欲呕，惊骇欲绝。他的声音里毫无怜悯：他已彻底看清了处境，而雅法家族的骄傲已使他化作了一块顽铁。
+「有些声音会让你不由自主地一跃而起。我冲出房间，瞥见我先前提过的那个女仆的脸，正从走廊那头她自己的房门里探出来张望。我急忙奔向她，骂了她几句多管闲事之类的话，把她推进屋里，反锁在房里。然后我拼尽全力朝宅子的前头赶去，刚一踏上那座大楼梯，便撞见一幅令我灵魂为之震颤的景象。你上过那楼梯；你知道它在将近顶端的那个平台处如何一分为二，向左向右各分出一段。那时左边那一段通向杰法上校的房间，右边则通向雅克琳和我所住的几间屋子。于是，我既从宅子我这一侧走上前来，便将对面那一路的景象尽收眼底：只见最上面一级台阶上立着杰法上校，姿态之间尽是骇人的声讨斥责之意；而在楼梯半道之上，我看见雅克琳的身影，正被那一声可怖的『站住！』拦住了朝前门飘然而去的去路——那一声的回响传到我的房里，正是它叫我战栗惊恐地冲到此地。我靠在墙上，恶心欲呕，惊骇欲绝。他的声音里毫无怜悯：他已彻底看清了处境，而杰法家族的骄傲已使他化作了一块顽铁。
 
 ===Original===
 "'You are my child!' he was saying. 'I have loved you and do still; but proceed one step farther towards the man that awaits you at the gate, and the door that opens upon you, *shuts* never to open again!'
@@ -226,7 +226,7 @@
 
 「『上校！』我失声喊道，冲上前去；可他听不见我的声音，正如听不见一只苍蝇的嗡嗡或一只鸟儿的鸣叫。
 
-「『我巴不得它关上；我也无意再回来！』从我们下方那个姑娘紧抿的惨白嘴唇里吐出这样的话。『这沉闷乏味的宅子里，于我可没有什么 charm 珍贵到令我情愿以与我崇拜之人共度的人生，去换取这里这般嗡嗡作响、毫无生气的日子！』说着她抬起脚，便要继续往下走。
+「『我巴不得它关上；我也无意再回来！』从我们下方那个姑娘紧抿的惨白嘴唇里吐出这样的话。『这沉闷乏味的宅子里，于我可没有什么魅力值得我情愿以与我崇拜之人共度的人生，去换取这里这般嗡嗡作响、毫无生气的日子！』说着她抬起脚，便要继续往下走。
 
 ===Original===
 "'Jacqueline!' I shrieked, leaning forward in my turn, and holding her by my anguish, as I never believed she could be held by anything, 'Think, child, think what you do! It is not life you are going to but death. A man who can take a young girl from her father's house, from her lover's arms, from her mother's grave, from the shrine of all that is pure and holy, to dash her into a pit of all that is corrupt, loathsome and deadly, is not one with whom you can *live*. You say you adore him: can one adore falsehood, selfishness and depravity? Does hypocrisy win love? Can the embraces of a serpent bring peace? Jacqueline, Jacqueline, you are yet pure; come back to our love and our hearts, before we die here in our shame at the head of the stairs, where your mother was carried out to her grave!'
@@ -258,7 +258,7 @@
 ===Chinese===
 「『那么，诅咒临到你头上吧，你这个家族名誉的扼杀者、父爱的扼杀者、母亲记忆的扼杀者！诅咒你，无论在家在外！在你初恋的欢愉之中，也在你最后绝望的苦痛之中！愿你终有一日把那扇门当作通向天堂的入口，却发现它已然紧闭！愿你的儿女——若你当真不幸有儿有女——有朝一日也背过脸去对你，正如此刻你背过脸去对我！愿上天的闪电作你的烛火，愿死亡的幽暗作你日日的粮食、夜夜的饮！』话音落下之时，他的神情之中，仿佛他所唤起的一切恐怖，都从他摇摇欲坠的脑海之中轰然坠落，砸在她那瑟缩的、因恐惧而蜷伏的头上——他猛地倒抽一口大气，朝后一仰，中风般倒在了地上。
 
-「『老天！』一声惊呼从她唇间迸出，她像一个被追到猎物前的猎物一般朝楼下那扇门扑去。我看见她那张苍白的脸，在从门缝里透进来的将尽天光之中如大理石般闪着惨白。我看见她那只发抖的手在门把上摸索；我从呆若木鸡之中惊醒，以一种心碎欲裂的力量朝楼下喊道：
+「『老天！』一声惊呼从她唇间迸出，她像一只被逼入绝境的猎物一般朝楼下那扇门扑去。我看见她那张苍白的脸，在从门缝里透进来的将尽天光之中如大理石般闪着惨白。我看见她那只发抖的手在门把上摸索；我从呆若木鸡之中惊醒，以一种心碎欲裂的力量朝楼下喊道：
 
 「『雅克琳，当心！』
 

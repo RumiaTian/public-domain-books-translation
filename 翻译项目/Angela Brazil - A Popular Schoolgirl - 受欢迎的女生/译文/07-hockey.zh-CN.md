@@ -28,7 +28,7 @@ The girls were grateful for the latitude of the Handicraft class, for otherwise 
 “We must see that the old Coll. keeps up its reputation,” said Blossom Webster, the games captain. “Last year, when we had Lennie Peters and Sophy Aston, we did a thing or two, didn’t we? ‘What girl has done, girl can do!’ and we’ve just got to buck up and try.”
 “Rather!” agreed the team.
 ===Chinese===
-“那你就是个毛手毛脚的工人，老伙计，我帮不上什么忙，只能劝你去买‘Gresolvent’了。”
+“那你就是个毛手毛脚的工人，老伙计，我帮不上什么忙，只能劝你去买去污膏（Gresolvent）了。”
 姑娘们很感激手工课的这份宽松，不然她们几乎没有工夫来做玩具。学院的功课吃紧，有几项运动又是必修。曲棍球赛季已经开始，还同邻近几所学校约好了比赛。
 “咱们得守住老学院的名声，”运动队队长布洛瑟姆·韦伯斯特（Blossom Webster）说，“去年有莱妮·彼得斯（Lennie Peters）和索菲·阿斯顿（Sophy Aston）在，咱们好歹干出了点名堂，是不是？‘女生做到过的，女生就能做到！’咱们只消打起精神来，放手一搏。”
 “那还用说！”全队齐声应道。

@@ -162,8 +162,6 @@ What is happening? What is this feeling that floods them both? Two drops of wate
 
 这是怎么了？这是漫过他们两个身心的，是一种什么样的感觉？两滴水珠一碰，便成了一滴。
 
----
-
 ===Original===
 It was the most wonderful summer. The Sun said, “Lift up your hearts,” and the flowers answered, “We lift them up unto the Lord.” The big creamy roses had never been so fragrant, the river had never been so blue, the nights had never held such swarms of stars.
 

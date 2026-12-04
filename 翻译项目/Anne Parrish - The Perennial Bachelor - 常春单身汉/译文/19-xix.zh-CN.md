@@ -62,7 +62,7 @@ He would much rather have let them stay at the hotel, much much rather. But he t
 ===Chinese===
 哦，她多盼着他玩得痛快！她心里还为他疼得慌呢，因为他没能回哈佛去。整个冬天她都替他受着罪——一个大男人成天在家里晃荡，多难熬啊。她常常看着他站在窗前望下雪，打着呼哨，脚尖点地脚跟落地地来回摇晃，或是守着炉火打哈欠，面前摊着《赫丝之女》（“A Daughter of Heth”），要么是《我今如此》（“Just As I Am”），心里想，他真去做点儿什么事，兴许倒快活些。可维克托觉得，非得等到恰好合适的位子自己送上门来不可——这才是顶要紧的。
 
-玛吉找到一只装铃兰再好不过的盒子，可就因为盒盖上印着“1 pr. Corsets, extra heavy boning”（紧身胸衣一副，特别加骨），维克托就嫌它寒碜，哪怕她主动提出拿一张素纸把那几个不像话的字糊上也不成。结果只好另换一只盒子，差得远了。
+玛吉找到一只装铃兰再好不过的盒子，可就因为盒盖上印着「紧身胸衣一副，特别加骨」（1 pr. Corsets, extra heavy boning），维克托就嫌它寒碜，哪怕她主动提出拿一张素纸把那几个不像话的字糊上也不成。结果只好另换一只盒子，差得远了。
 
 他宁可把花留在旅馆里，非常非常宁可。可他想起昨天晚上玛吉洗完碗碟后还出门去——洗碗的活儿她不让梅沾手，为着她那双好看的手；也不让莉莉，为着她打碎的盘子太多——采下一大捧铃兰，一捧银钟，浸透了晚间的凉气，捧进屋来给他看、给他闻，脸庞放着光。
 
@@ -142,15 +142,13 @@ Her flower-blue eyes filled with tears as she thought of his lonely dinner at th
 
 露西睡得两颊绯红，拖拖拉拉地下楼来，裹一件镶天鹅绒边的淡蓝绸晨衣，像夏日天空里一团团毛茸茸的白云，自己动手从桌上碟子里拣了颗糖渍梨。
 
-“你那位乡下爱慕者来过了。”她母亲说。“就是坎皮恩家那个小伙子。他把一盒什么玩意儿撂在哪儿给你了，还盼着我们多多包涵，体谅他的妹妹们为什么没能来。露西·霍桑，那批加的椅子到这会儿*还*没到呢！”
+“你那位乡下爱慕者来过了。”她母亲说。“就是坎皮恩家那个小伙子。他把一盒什么玩意儿撂在哪儿给你了，还盼着我们多多包涵，体谅他的姐姐们为什么没能来。露西·霍桑，那批加的椅子到这会儿*还*没到呢！”
 
 “哦，妈妈！想想看，维克托大老远地赶到这儿来，就为了我的舞会！哦，咱们*不能*请他来吃顿晚饭吗？”
 
 想到他将孤零零一个人在旅馆里吃晚饭，她那双花儿般蓝的眼睛盈满了泪水；她那只手却又伸出去，摸了一块糖霜菠萝。
 
 “不能，就是不能——真匀不出他的位子了。我很抱歉，可是老天爷！谁*想*得到这只呆鹅会跑那么老远的路？好了露西，别哭了，要把眼睛哭坏的；也别再吃糖渍果子了，要把这一桌的体面吃坏的。”
-
----
 
 ===Original===
 Should he dress before dinner, or after? He couldn’t decide, and this time he couldn’t call over the stairs and ask one of the girls. If he could only go down and look first, to see what other people did. Perhaps, if he got dressed up, he’d be too conspicuous.
@@ -170,7 +168,7 @@ How purposeful and efficient the other diners looked, how perfectly clear about 
 He waited and waited. Other people who had come in after him finished their dinner and went. He wouldn’t stand it! He frowned, drumming on the table, and looked at his watch. Well, he had a long, long time before he need leave the hotel, but still he wasn’t going to sit there and be ignored. He tried to see his waiter among those who skated past with bowls of salad or tureens of soup, who set down the dishes with a flourish that was almost a caress.
 
 ===Chinese===
-礼服该在晚饭前换，还是晚饭后换？他拿不定主意，这一回又没法隔着楼梯喊哪个妹妹来问。要是能先下去瞧一瞧别人怎么做就好了。若是穿戴得齐齐整整地下去，兴许太扎眼了。
+礼服该在晚饭前换，还是晚饭后换？他拿不定主意，这一回又没法隔着楼梯喊哪个姐姐来问。要是能先下去瞧一瞧别人怎么做就好了。若是穿戴得齐齐整整地下去，兴许太扎眼了。
 
 有那么一个没出息的瞬间，他想：“我看晚饭也不用吃了。霍桑家肯定备着茶点呢。”可他到底还是下去了。
 
@@ -264,7 +262,7 @@ Her hand poised above his flowers among the laces at her bosom, touched them lig
 ===Chinese===
 *撞！*
 
-“这儿挤死了，咱们去花房吧。”露西略带气喘地提议。“那喷泉听着多凉快呀？哦，维克托，多谢你送来这*漂*亮*的花儿——瞧，我身上别了一小束呢，它们比花店里来的那些，朵儿大得多，也香得多！”
+“这儿挤死了，咱们去花房吧。”露西略带气喘地提议。“那喷泉听着多凉快呀？哦，维克托，多谢你送来这*漂亮*的花儿——瞧，我身上别了一小束呢，它们比花店里来的那些，朵儿大得多，也香得多！”
 
 她的手抬起来，悬在他送的花上——那花正别在她胸口的花边里——像一只盘旋的白蝴蝶，轻轻一点。心肝儿！心肝儿！他的心涨满了感激和爱。
 
@@ -321,8 +319,6 @@ He squeezed his hands in their new white kid gloves between his knees. “The fo
 他这辈子从没这么凄惶、这么想家过。音乐哀哀地起了又落——这一回是一支华尔兹。留在我身边吧，我的爱人，我的爱人！不，我不能停留。
 
 他把戴着崭新白羊皮手套的两只手夹在膝盖中间，使劲夹着。“这喷泉听着是挺凉快的，是不是？”他问。
-
----
 
 ===Original===
 Maggie had said, “Don’t come home the day after the dance﻿—stay two nights. As long as you’re in New York you might as well really see it. And if the Hawthorns ask you to spend a few days, just you do it!”

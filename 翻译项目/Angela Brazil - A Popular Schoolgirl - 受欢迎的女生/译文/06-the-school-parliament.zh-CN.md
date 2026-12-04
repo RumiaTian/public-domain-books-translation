@@ -1,4 +1,4 @@
-## VI The School Parliament / 六　学校议会
+## VI The School Parliament / 第六章 学校议会
 
 ===Original===
 During the excitement of the concert Ingred had hardly time to realize the greatness of the honor thrust upon her in being chosen as warden to represent her form. All it stood for struck her afterwards.
@@ -50,7 +50,7 @@ The question of marks had been a much debated subject with Miss Burd. She had di
 > 布谷鸟队（The Cuckoos）。
 “你们可以每两星期比一比各班的分数，”伯德小姐说，“平均分最高的班，便可捧走我打算颁赠的一只奖杯。全班每个人的分数都算数，所以偷懒的人势必拖累自己那一队。哪个姑娘丢了一分，就害全班离奖杯远一分；反过来当然也一样，用功的人就是在帮全班的忙。”
 积分制度这个问题，伯德小姐素来反复斟酌。她曾在好几次教育会议上详加讨论，最终得出结论：总体而言，这套制度极为可取。
-“竞争的坏处啦，为做事而做事啦，这些话说说总是动听的，”她向斯特朗小姐（Miss Strong）吐露心声，“可你不能指望孩子们凡事都拿大人的眼光去看。我承认，我自己当学生的时候，为了争全班第一，下过天大的苦功。后来母校改了章程，不再逐项登记分数和名次，只分甲、乙、丙三等，我立刻懈怠了不少。我心里明白，功课背得不那么烂熟，练习里错上一两处，我照样稳稳落在甲等，那又何苦费那么大的劲？可要是每一点小错都可能断送我夺魁的机会，我就仔细得多了。当然，我知道大写‘**E**’的‘竞争’（Emulation）照时兴的说法一无是处，可依我看，人们实在小题大做。我上学那会儿，这全是友善的较量，同我争名次的姑娘个个是我最亲的伙伴。我相信我在这具新立的制度能兼收两法之长：每个姑娘为自己用功，她的分数同时也记在全班的账上；她若是偷懒，扯了全班的后腿，我希望同学们给她点厉害瞧瞧——就像板球场上大伙儿待‘黄油手’那样毫不留情，那可不是闹着玩的！”
+“竞争的坏处啦，为做事而做事啦，这些话说说总是动听的，”她向斯特朗小姐（Miss Strong）吐露心声，“可你不能指望孩子们凡事都拿大人的眼光去看。我承认，我自己当学生的时候，为了争全班第一，下过天大的苦功。后来母校改了章程，不再逐项登记分数和名次，只分甲、乙、丙三等，我立刻懈怠了不少。我心里明白，功课背得不那么烂熟，练习里错上一两处，我照样稳稳落在甲等，那又何苦费那么大的劲？可要是每一点小错都可能断送我夺魁的机会，我就仔细得多了。当然，我知道大写‘**E**’的‘竞争’（Emulation）照时兴的说法一无是处，可依我看，人们实在小题大做。我上学那会儿，这全是友善的较量，同我争名次的姑娘个个是我最亲的伙伴。我相信我这套新立的制度能兼收两法之长：每个姑娘为自己用功，她的分数同时也记在全班的账上；她若是偷懒，扯了全班的后腿，我希望同学们给她点厉害瞧瞧——就像板球场上大伙儿待‘黄油手’那样毫不留情，那可不是闹着玩的！”
 
 ===Original===
 The idea of each form constituting a club appealed to the school. It was far more interesting to be “Amazons” or “Cuckoos” than merely **Vb** or **IIIb**, and as awards were to be according to averages, it was thrilling to feel that girls of twelve could wrest away the silver cup from the hands of the very prefects themselves.

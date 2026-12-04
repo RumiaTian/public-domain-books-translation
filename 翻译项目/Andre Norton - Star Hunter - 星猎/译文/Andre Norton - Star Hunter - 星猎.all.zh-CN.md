@@ -248,7 +248,7 @@ Wass’ expression did not change, there was no sign that Hume’s hint had stru
 Hume accepted that warning—both must keep any bargain. Wass was silent for a moment, as if to leave time for the thought to root itself, then he spoke again.
 
 ===Chinese===
-「这倒是实话。身为公会中人，小说底下埋着的事实根须，你自然有兴趣。」瓦斯承认道。「看来你自己也已筹划过一番。」
+「这倒是实话。身为公会中人，虚构底下埋着的事实根须，你自然有兴趣。」瓦斯承认道。「看来你自己也已筹划过一番。」
 
 「这样的机会，我等它、盯它，已经很久了。」休姆答。
 
@@ -604,7 +604,7 @@ Ras Hume took the cup from the lax fingers of the young man. So far, very good. 
 ===Chinese===
 兰索喝了，一口气把杯中物灌了下去，突然觉出浑身的疲倦。他往后靠在墙上，合上了眼。
 
-拉斯·休姆从年轻人松垂的手指间拿走杯子。到目前为止，好得很。运气这颗骰子似乎一直朝他这一面落。三天前的夜里，正是运气把他引进了星陨酒馆，当时他正四处物色那个冒牌货。而维伊·兰索，比他敢指望的还要合适。这孩子发色对路，又被捶打得够了，足以吞下开头那套说辞，眼下正听话好塑。等瓦斯的技术师们在他身上做完手脚，他就会变成林奇·布罗迪——科根-博斯-瓦扎利茨三分之一产业的继承人！
+拉斯·休姆从年轻人松垂的手指间拿走杯子。到目前为止，好得很。运气这颗骰子似乎一直朝他这一面落。三天前的夜里，正是运气把他引进了星陨酒馆，当时他正四处物色那个冒牌货。而维伊·兰索，比他敢指望的还要合适。这孩子发色对路，又被捶打得够了，足以吞下开头那套说辞，眼下正听话好塑。等瓦斯的技师们在他身上做完手脚，他就会变成林奇·布罗迪——科根-博斯-瓦扎利茨三分之一产业的继承人！
 
 ===Original===
 “Come!” He touched Vye on the shoulder. The boy opened his eyes but his gaze did not focus as he got slowly to his feet. Hume glanced at his planet-time watch. It was still very early; the chance he must run in getting Lansor out of this building was small if they went at once. Guiding the younger man with a light hold above the elbow, he walked him out back to the flitter landing stage. The air-car was waiting. Hume’s sense of being a gambler facing a run of good luck grew as he shepherded the boy into the flitter, punched a cover destination and took off.
@@ -796,7 +796,7 @@ Only—he did not find it. His mind had produced a detailed picture of that roun
 ===Chinese===
 林奇黎明醒来，缓缓地、懵懵地，梳理着声音、气味、念头。有过一间屋子，一个男人，麻烦与恐惧；然后有他，林奇·布罗迪，在这颗未测绘的边疆星球的荒野里活过了许多个季节。此刻那个世界就在他四周，他摸得到它的风，听得到它的声响，尝得出、嗅得着。它不是梦——那一个才是梦。必定如此！
 
-证明它。找到救生艇，沿着昨天的路线折回去，走过来事的源头——那一跤。那儿就是他滚下来的坡。坡上，他能找到出事时他正在探的那个兽穴。
+证明它。找到救生艇，沿着昨天的路线折回去，走过招来这一切的源头——那一跤。那儿就是他滚下来的坡。坡上，他能找到出事时他正在探的那个兽穴。
 
 只是——他没找到。他脑子里曾生成一幅细致入微的图景：一处浑圆的洼坑，坑底潜伏着强颚兽。可等他登上峭壁顶，放眼四望，哪里都没有坑缘该有的隆起土脊。他仔细搜寻了南南北北好长一段。没有兽穴——一点痕迹也没有。可记忆明明白白告诉他，昨天这里有一个。
 
@@ -838,8 +838,6 @@ For the present his own problem held him. That which beckoned was defeated, repu
 
 眼下他自己的难题占满了心神。那呼唤的东西败下阵去，被他的漠然击退。林奇迈开匀整的步子朝东小跑而去，与此同时，在遥远的地方，一个近似继电器的程序咔哒一声，切入第二套脉冲指令。
 
----
-
 ===Original===
 Well above the planet Hume spun a dial to bring in the image of the wide stretches of continents, the small patches of seas. They would set down on the western land mass. Its climate, geographical features and surface provided the best site. And he had the very important coordinates for their camp already taped in the directo.
 
@@ -878,7 +876,7 @@ They were down—right on the mark. Hume saw to the unpacking and activating of 
 ===Chinese===
 降落——分毫不差落在标点上。休姆监督着拆箱、启动那些保护和伺候平民客户的机器设备。他拍开最后一座泡泡帐篷的充气阀，挑剔地看着它从一小卷布料鼓胀成一座抗风雨、单间、冷暖空调俱全的居所。
 
-「收拾停当，就等您入住了，阁下（Gentlehomo）。」他向那个小个子男人汇报。那人正站在那里四下张望，带着孩童般对新奇事物的惊叹。
+「收拾停当，就等您入住了，阁下。」他向那个小个子男人汇报。那人正站在那里四下张望，带着孩童般对新奇事物的惊叹。
 
 「真是精巧，猎人。啊——那边那个是什么？」他的嗓音也透着急切，手指朝东一指。
 
@@ -1084,7 +1082,7 @@ What had Starns seen? The glint of sun on the tail of the L-B, tilted now to the
 
 他伫立良久，隔着那道看不见的屏障朝林子的方向凝望。夜色浓黑，乱云飞渡遮了星星——多半天亮前要下雨。偏偏赶这种时候，让变幻不定的天气来添乱。
 
-那外面的什么地方，布罗迪正藏身蛰伏。他指望那孩子早已抵达那处精心搭好、专等他去住的「营地」。救生艇，还有那座覆着石块、显出几年居住痕迹的「坟墓」，样样都布置到了最后一处细节。比这粗陋得多的布置，也足以骗过这次远征的平民客户。可他们的发现一经走漏，现场便会涌来另一些人——受过专训、专会评估流落者求生挣扎之痕迹的人。他自己的公会训练，加上瓦斯手下那些叛门技术师的本事，应当能带他们闯过那一关。
+那外面的什么地方，布罗迪正藏身蛰伏。他指望那孩子早已抵达那处精心搭好、专等他去住的「营地」。救生艇，还有那座覆着石块、显出几年居住痕迹的「坟墓」，样样都布置到了最后一处细节。比这粗陋得多的布置，也足以骗过这次远征的平民客户。可他们的发现一经走漏，现场便会涌来另一些人——受过专训、专会评估流落者求生挣扎之痕迹的人。他自己的公会训练，加上瓦斯手下那些叛门技师的本事，应当能带他们闯过那一关。
 
 斯塔恩斯到底看见了什么？是救生艇翘向天空的尾翼上那一点日光？休姆慢慢踱回火边，正好看见罗瓦尔德登上舷梯进了飞船。他笑了。瓦斯莫非当他蠢到猜不出帮首的人自会与雇主保持着通讯？罗瓦尔德这是要去走暗界的某条线路汇报：人已落地，戏就要开场了。休姆漫不经心地想，这条消息上路之后，要传多远、经过多少道中继，才能抵达它的终点。
 
@@ -2176,7 +2174,7 @@ Wass smiled. “You see﻿—complications already. I do not wish to explain any
 ===Chinese===
 「不！」那一刻是什么鬼迷了他的心窍，让他顶了这一句？瓦斯目光一落，他立刻就明白了自己这声发作有多蠢。
 
-「这就有意思了。」帮主当时的话带着那种骗人的温文。「你是林奇·布罗迪，《拉戈漂流号》的流落者，不是吗？我相信外猎人休姆已经把我们对阁下福祉的关切说清楚了，布罗迪阁下。」
+「这就有意思了。」帮首当时的话带着那种骗人的温文。「你是林奇·布罗迪，《拉戈漂流号》的流落者，不是吗？我相信外猎人休姆已经把我们对阁下福祉的关切说清楚了，布罗迪阁下。」
 
 「我不是布罗迪。」既然已经跳进了真相这道险水，他就犟着劲一路游了下去。
 
@@ -2208,11 +2206,11 @@ Hume laughed, and there was a reckless edge to that sound. “Yes, Wass, your te
 Then Vye had been brought into the shop, supplied with a ration container, and left to himself within this bare-walled cabin to meditate upon the folly of talking too freely. Why had he been so utterly stupid? Veeps of Wass’ calibre did not swim through the murky channels of the Starfall, but their general breed had smaller but just as vicious representatives there, and he knew the man for what he was, ruthless, powerful and thorough.
 
 ===Chinese===
-休姆笑了，笑声里带着一股不管不顾的锋刃。「是啊，瓦斯，你的技术师没有他们自吹的那么高明。他没照他们给他编排的行动路子走。」
+休姆笑了，笑声里带着一股不管不顾的锋刃。「是啊，瓦斯，你的技师没有他们自吹的那么高明。他没照他们给他编排的行动路子走。」
 
 「可惜。不过凡涉及人的因素，总有误差。皮克（Peake）！」另外三人中的一个朝他们走来。「你把这位年轻人护送到飞船上，暂时妥善安顿。是啊，可惜。现在得看看，还能捞回多少。」
 
-然后维伊就被带进了「店里」，领到一只口粮盒，被独自撂在这间四壁精光的舱里，好好反省祸从口出的蠢处。他怎么就蠢到这个地步？瓦斯这种量级的帮首自然不会亲自泡在星陨酒馆那种浑水里，可那一号人在那儿自有形形色色的小号代表，一样歹毒。他认得那类人的本色：无情，有力，滴水不漏。
+然后维伊就被带进了船里，领到一只口粮盒，被独自撂在这间四壁精光的舱里，好好反省祸从口出的蠢处。他怎么就蠢到这个地步？瓦斯这种量级的帮首自然不会亲自泡在星陨酒馆那种浑水里，可那一号人在那儿自有形形色色的小号代表，一样歹毒。他认得那类人的本色：无情，有力，滴水不漏。
 
 ===Original===
 A sound, slight, but easily heard in the silent vacuum of the storage cabin, alerted him. The crack of the sliding panel door opened and Vye crouched, his hand cupping the only possible weapon, the ration container. Hume edged through, shut the door behind him. He stood there, his head turned so his ear rested against the wall; obviously he was listening.
@@ -2222,7 +2220,7 @@ A sound, slight, but easily heard in the silent vacuum of the storage cabin, ale
 “We?” Vye was startled into asking.
 
 ===Chinese===
-一声轻响——在这储物舱死寂的真空里听得分明——让他警觉。滑门「咔」地开了，维伊蹲低，手扣住唯一可能的武器：那只口粮盒。休姆侧身挤进来，随手掩上门。他站在那儿，头一偏，耳朵贴住墙壁——显然在听。
+一声轻响——在这储物舱死寂的真空里听得分明——让他警觉。滑门开了一道缝，维伊蹲低，手扣住唯一可能的武器：那只口粮盒。休姆侧身挤进来，随手掩上门。他站在那儿，头一偏，耳朵贴住墙壁——显然在听。
 
 「你这个脑子被抹平的蠢货！」猎人的声音低得像一根线。「昨晚你那张乱甩的嘴怎么就管不严？好了，仔细听，好好听。这一手胜算极小，可我们只能走这一步。」
 
@@ -2742,8 +2740,6 @@ It was a giant of its species, a male, larger than any he had seen. But a second
 
 「五——六年前。可我给不出答案。我一个答案也没有。」
 
----
-
 ===Original===
 It began as a low hum, hardly to be distinguished from the distant howling of the wind. Then it slid up scale until the thin wail became an ululating scream torturing the ears, dragging out of hiding those fears of a man confronting the unknown in the dark.
 
@@ -2948,7 +2944,7 @@ Vye hated to lose a single precious drop. Once he might have the luck to make th
 ===Chinese===
 维伊灌着水囊，手上飞快，眼睛还在研究湖底那座怪造物看得见的部分。他发觉它奇异地不沾淤泥；颜色就他分辨所及、扣除水色的深暗——是浅灰，兴许还是白的。他垂下最后一只水囊。
 
-在枯枝的白森森林里，离那神秘墙壁远远偏一侧的地方，有动静——一团影子慢慢翻滚，搅起的底泥正好掩住它的真形，维伊看不真切。可它在朝着水囊上升。
+在枯枝发白的林子里，离那神秘墙壁远远偏一侧的地方，有动静——一团影子慢慢翻滚，搅起的底泥正好掩住它的真形，维伊看不真切。可它在朝着水囊上升。
 
 维伊舍不得损失一滴贵重的水。这一趟或许侥幸无人阻拦，再跑第二趟，赌注就太大了。
 
@@ -2976,7 +2972,7 @@ The spear was jerked from Vye’s hold as both those taloned paws closed on it. 
 ===Chinese===
 那张大嘴咧开来，一副威吓的狞笑。维伊注意到它肩肌出卖性地一紧——它就要扑上来了，两只带爪的前掌张开，等着撕。
 
-坐等就是取祸。维伊大吼一声，战吼划破湖与林的死寂。他纵身而起，矛尖直取那兽凸出的肚腹，刀锋咬进去的刹那向侧一拧，顺势一豁，豁开一道大开的心口。
+坐等就是取祸。维伊大吼一声，战吼划破湖与林的死寂。他纵身而起，矛尖直取那兽凸出的肚腹，刀锋咬进去的刹那向侧一拧，顺势一豁，豁开一道大豁口。
 
 两只利爪同时合拢，把矛从维伊手里硬生生夺走。那兽把矛拔出，一折两段。趁它还没回身，维伊用射线管枪打了个短点射，看见它毛绒绒的头脸烧起来，一面朝那棵树狂奔。
 
@@ -3168,7 +3164,7 @@ Then those gray eyes opened, focused on Vye.
 
 维伊不慌不忙举起右手，五指攥成拳，又不慌不忙一拳打实，端端正正落在那毫无防备的下巴尖上。休姆一软，若不是维伊双手及时插进他腋下，人就要顺着岩面滑下去。
 
-他再没有剩不下背着这么个分量站起来的力气，只好爬，拖着猎人一动不动的身躯。这一次，正如他所指望，豁口没有半点阻拦。昏迷中的休姆，过了屏障。维伊把他在地上尽量摊放平整，拿一部分水泼在他脸上，直到他呻吟出声、含含糊糊、有气无力地抬手摸头。
+他已不剩背着这么个分量站起来的力气，只好爬，拖着猎人一动不动的身躯。这一次，正如他所指望，豁口没有半点阻拦。昏迷中的休姆，过了屏障。维伊把他在地上尽量摊放平整，拿一部分水泼在他脸上，直到他呻吟出声、含含糊糊、有气无力地抬手摸头。
 
 随后那双灰眼睛睁开，对准了维伊。
 
@@ -3192,7 +3188,7 @@ Then those gray eyes opened, focused on Vye.
 
 「我把你打晕了，就这么简单。」维伊答。
 
-「把我打晕了？我昏迷着倒过去了！」休姆的嗓音稳了，也亮了。「让我试试！」他侧身一滚，手臂甩出，这一回，手没碰上墙。对他来说，屏障也撤了。
+「把我打晕了？我昏迷着就过去了！」休姆的嗓音稳了，也亮了。「让我试试！」他侧身一滚，手臂甩出，这一回，手没碰上墙。对他来说，屏障也撤了。
 
 ===Original===
 “Once through, you are free,” he added wonderingly. “Maybe they never foresaw any escapes.” He struggled up, sitting with his hands hanging loosely between his knees.
@@ -3296,7 +3292,7 @@ Vye shook his head. “I didn’t feel that way. Just thickheaded﻿—as if I w
 
 「这么说，它整个拿住了我，对你却没做绝。为什么？又给我们的问题清单添一条。」
 
-「也许——也许瓦斯的技术师动过手脚，所以我没法被『掏脑子』，按你的说法。」维伊献上一解。
+「也许——也许瓦斯的技师动过手脚，所以我没法被『掏脑子』，按你的说法。」维伊献上一解。
 
 ===Original===
 Hume nodded. “Could be﻿—would well be. Come on.” He pressed the pace now.
@@ -3556,7 +3552,7 @@ Hume aimed straight for them and this time the bobbing circle split wide open, b
 “Through a series of fortunate chances which might never occur again.” Hume was patient, too patient, Rovald seemed to think. His hand moved, he was holding a ray tube so that a simple movement of the wrist could send a crisping blast across all the rest of the party.
 
 ===Chinese===
-「他们只可能朝一个方向走——进山。」休姆站在泡泡帐篷间的空地上，营里其余四个人正对着他：三位平民客户，外加罗瓦尔德。「你们说，按行星时算，我离开这儿已经七天。他们在那条道上也许已经走了五天。只要还有可能，就得赶在他们进那座山谷之前拦下来。
+「他们只可能朝一个方向走——进山。」休姆站在泡泡帐篷间的空地上，营里其余四个人正对着他：三位平民客户，外加罗瓦尔德。「你们说，按行星时算，我离开这儿已经七天。他们在那条道上也许已经走了五天。只要还有可能，就得赶在他们进那座山谷之前拦下来。」
 
 「天方夜谭。」尚布里斯一脸受了冒犯的神气，好像谁都不许搅扰他的正事似的。随即他接住休姆的目光，又添了一句：「倒不是我们信不过你，猎人。证据就在外头候着的那群哑兽身上。不过，照你自己的说法，这个瓦斯是个法外帮首，为着犯罪的勾当偷偷摸上这颗星球。我们实在没有理由为他去冒身家的险。你敢肯定他当真有什么危险？照你们的证词，你跟这位年轻人进过敌方地界，不也都全身而退了。」
 
@@ -3984,7 +3980,7 @@ Water﻿—the lake! For a moment he was back in time, feeling for the water bul
 
 他居然做到了：把药包从装它的袋囊里拽出来，用还听使唤的那只手的指头，一点一点撕开封口的包皮。里面的药片撒了出去，好在他手里还攥住了三四粒。他费力地把手举到嘴边，一股脑塞进去，嚼着那份苦，没水，硬往下咽。
 
-水——湖！有一瞬他又回到了从前，摸着身上本该带着的水球。随即，探路的指头一个不留神，激起一阵生生的、火红的剧痛，他呻吟出声。
+水——湖！有一瞬他又回到了从前，摸着身上本该带着的水囊。随即，探路的指头一个不留神，激起一阵生生的、火红的剧痛，他呻吟出声。
 
 ===Original===
 The tablets worked. But he did not slide back into unconsciousness again as the throbbing torture became something remote and untroubling. With his good arm he braced himself against the cliff, managed to sit up.
@@ -4108,7 +4104,7 @@ A scream, filled with all the agony of a man in torment, caught up on the echoes
 ===Chinese===
 那声兽嚎——他们在山谷里听过的！从林子某处传来。维伊掉转针枪，让准星对准那个方向。那里也许正有死亡在行猎，可他无能为力。
 
-一声惨叫，饱含受刑之人全部的苦痛，追着先前那声嚎的回音而起。维伊望见灌木一阵狂乱地摇动。一个小小的、远远的身影手脚并用地爬进开阔地，随即瘫成一团暗影，伏在苔地上。
+一声惨叫，饱含受刑之人全部的苦痛，追着先前那声嚎的回音而起。维伊望见灌木一阵狂乱地摇动。一个小小的、远远的身影手脚并用地爬进开阔地，随即瘫成一团暗影，伏在苔地上。又是一声兽嚎，夹着一阵喊叫！
 
 ===Original===
 Vye watched a second man back out of the trees, still facing whatever pursued him. He caught the glint of sun on what must be a ray tube. Leaves crisped into a black hole, curls of smoke arose along the path of that blast.
@@ -4122,7 +4118,7 @@ Back two strides, three. Then he turned, made a quick dash, again facing around 
 
 那人继续倒退，经过同伴那具不动弹的身体，不时回头瞄一眼身后的坡——他正沿着那道坡，缓慢却扎实地往上挪。他不再朝灌木放枪了，可一小蓬火的噼啪声，还在给那道光束豁出的豁口描着边。
 
-又退两步，三步。然后他转身，疾冲一阵，在空地里抢出几码后，又回身面对后方。
+又退两步，三步。然后他转身，疾冲一阵，在空地里抢出几码后，又回身面对后方。维伊此刻看清了：那是瓦斯。
 
 ===Original===
 Another dash and an about face. But this time to confront the enemy. There were three of them, as monstrous as those Vye and Hume had fought in the same place. And one of them was wounded, swinging a charred forepaw before it, and giving voice to a wild frenzy of roars.
@@ -4143,8 +4139,6 @@ Wass hit the invisible barrier full force, was hurled back, to lie gasping on th
 维伊把针枪架在膝上稳住，开火。他看见毒镖扎进那兽的上臂，颤了颤；它停下来去拔那枚淬着剧毒的细金属，拔出来，一把攥拧成死结。维伊不停射击，从不敢说打准了，只看见那些细镖一枚枚扎实——扎进粗腿，扎进扑伸的前肢，扎进宽大下垂的肚腹。随后，在那人径直奔向豁口的背影后面，坡上躺下了三具蓝色的身影。
 
 瓦斯结结实实撞上那道看不见的屏障，被弹了回来，仰倒在草地上喘，却已经撑起身子，再朝那道他明明看见、无法相信已经封死的门爬去。维伊闭上了眼。他现在累极了——又累又困——也许止疼药正带来第二重解脱。可他还听得见，就在不远处，那人捶打着那道看不见的帷幔，起初是又怒又怕，后来只剩怕，最后那怕成了一声孤零零的哭嚎，一声连着一声，直到连那最后一记对屏障的软弱捶打也停了。
-
----
 
 ===Original===
 “We have here the tape report of Ras Hume, Out-Hunter of the Guild.”
@@ -4246,7 +4240,7 @@ But Vye began to guess. Life in the Starfall, or as port-drift, either sharpened
 ===Chinese===
 可维伊已经猜出几分了。星陨酒馆里的日子，或者港口流浪的日子，要么把人磨得锋利，要么把人磨得麻木。维伊的脑子，走的是磨快那一路。「一个局？」
 
-「一个局。」休姆认了。随即他略带防备地看了巡逻队军官一眼。「不妨把底全交了吧——这事起初可不算站在法律正确的一边。我有我的缘由想给科根家的遗产捣乱，只是图的不是那笔信用币。」他动了动那只塑肉手。「我找到《拉戈漂流号》那艘救生艇、看出其中的可能性时，做了一场小小的白日梦——盘出了这套方案。可我是公会的人，而且碰巧，我想继续是。所以我向一位元老报备，把全部原委讲给了他——为什么我没把在朱马拉的发现在档案里录带备案。
+「一个局。」休姆认了。随即他略带防备地看了巡逻队军官一眼。「不妨把底全交了吧——这事起初可不算站在法律正确的一边。我有我的缘由想给科根家的遗产捣乱，只是图的不是那笔信用币。」他动了动那只塑肉手。「我找到《拉戈漂流号》那艘救生艇、看出其中的可能性时，做了一场小小的白日梦——盘出了这套方案。可我是公会的人，而且碰巧，我想继续是。所以我向一位元老报备，把全部原委讲给了他——为什么我没把在朱马拉的发现录带归档。
 
 ===Original===
 “When he passed along the news of the L-B to the Patrol, he also suggested that there might be room for fraud along the way I had thought it out. That started a chain reaction. It happened that the Patrol wanted Wass. But he was too big and slick to be caught in a case which couldn’t be broken in court. They thought that here was just the bait he might snap at, and I was the one to offer it to him. He could check on me, learn that I had excellent reason to do what I said I was doing. So I went to him with my story and he liked it. We made the plan work just as I had outlined it. And he planted Rovald on me as a check. But I didn’t know Yactisi was a plant, also.”

@@ -40,7 +40,7 @@ For Sssuri who would face and had faced up to a snake-devil with a spear his sol
 
 「我们逃的是什么？」待海人脚步放缓，达尔加德发出这一问。
 
-「有族类栖身于这片黑暗。单来一只，或两只，我们都能速速送它们超生。但它们成群出猎，杀性之贪，不逊于嗅到肉腥的蛇魔。而且它们有智性。很久以前，还在焚天之劫以前，它们曾为彼族充作猎兽的猎犬。彼族又着力把它们调教得愈发聪明狡黠，好放出猎场无须猎人随行。到头来，它们精明过了主人。彼族觉出这层威胁，便设阱施计要把它们斩尽杀绝。可只有最蠢最迟钝的着了道。其余的退进这样的地下暗道，只在夜色最深处才敢露头。」
+「有族类栖身于这片黑暗。单来一只，或两只，我们都能速速送它们超生。但它们成群出猎，杀性之贪，不逊于嗅到肉腥的蛇魔。而且它们有智性。很久以前，还在天火之劫以前，它们曾为彼族充作猎兽的猎犬。彼族又着力把它们调教得愈发聪明狡黠，好放出猎场无须猎人随行。到头来，它们精明过了主人。彼族觉出这层威胁，便设阱施计要把它们斩尽杀绝。可只有最蠢最迟钝的着了道。其余的退进这样的地下暗道，只在夜色最深处才敢露头。」
 
 ===Original===
 “But if they are intelligent,” countered the scout, “why can they not be reached by the mind touch?”
@@ -87,7 +87,7 @@ He drifted off into a troubled sleep in which he fled beneath a sky which was a 
 
 “It is always so where Those Others have been. They leave behind them the thoughts which breed such dreams to trouble the sleep of those who are not of their kind. Let us go. I would like to be out of this place under the clean sky, where no ancient wickedness hangs to poison the air and thought.”
 ===Chinese===
-他们再度歇脚，拣了一段还算干燥的路面，嚼着干粮，省着喝腰间双角角壶里的水。达尔加德想，人非得渴到快死，才会捧起通道死水洼里的积水。
+他们再度歇脚，拣了一段还算干燥的路面，嚼着干粮，省着喝腰间双角兽角壶里的水。达尔加德想，人非得渴到快死，才会捧起通道死水洼里的积水。
 
 他昏昏沉沉坠入一场不安的睡眠，梦里他在一片天穹下奔逃——那穹顶是看不见的敌人掌中的一只巨盖，正缓缓压下，要把他碾成齑粉。他猛然惊醒，发觉苏苏里凉凉的、带鳞的手指正抚着他的肩。
 
@@ -257,7 +257,7 @@ Dalgard slid his knife back into its sheath. So the sea lay beyond. He did not w
 
 “There is no hope that they will go now,” Sssuri answered his vague question. “They are stubborn. And hours﻿—or even days﻿—will mean nothing. Also they can leave a guard there and rove at will, to return upon signal. That is their way.”
 ===Chinese===
-海人闩下门杠，让久不动的金属又发出一声抗议的尖啸；趁这工夫，达尔加德得以环顾四周。他们在一间八九英尺长的屋里，紫光把墙上挂钧悬着的一团团器具照得分明，地上堆着一摞小圆罐。屋子尽头还有一道舱门，用的门杠同苏苏里刚刚落下封内门的那种如出一辙。海人朝它点头。
+海人闩下门杠，让久不动的金属又发出一声抗议的尖啸；趁这工夫，达尔加德得以环顾四周。他们在一间八九英尺长的屋里，紫光把墙上挂钩悬着的一团团器具照得分明，地上堆着一摞小圆罐。屋子尽头还有一道舱门，用的门杠同苏苏里刚刚落下封内门的那种如出一辙。海人朝它点头。
 
 「海——」
 

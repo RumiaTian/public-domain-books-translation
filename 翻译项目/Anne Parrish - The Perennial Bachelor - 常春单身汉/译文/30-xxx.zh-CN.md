@@ -34,8 +34,6 @@ Victor was on committees for raising money, for giving patriotic balls, for arra
 
 维克托挂上了一连串委员的头衔——筹款的委员会，举办爱国舞会的委员会，张罗义演的委员会。他有生以来从没这么举足轻重、这么忙碌过；等和平一到，他成了只泄了气的气球。
 
----
-
 ===Original===
 Saturday Market in Wilmington! The farmers’ wagons were pulled up along the curb, chickens and eggs, butter, and boxes of blackberries, and tight bunches of red and yellow flowers were spread out for sale. Women with baskets on their arms priced, bargained, tasted, stopped to gossip in midstream.
 
@@ -114,8 +112,6 @@ And then it was her turn﻿—too soon, after all! Too soon! She picked up her m
 
 接着就轮到她了——到底是太快了！太快了！她拎起菜篮子，走进亨德森医生的诊室。
 
----
-
 ===Original===
 Lily had a sore throat and had spent the night with a stocking-compress around it. But she was still as hoarse as a crow in the morning, and dreadfully dejected griddlecakes for breakfast, and it hurt her too much to swallow them! So Maggie told her to stay home from church, and she would put the flowers on the altar.
 
@@ -124,7 +120,7 @@ She walked along the road to the church, the great sheaf of white cosmos jutting
 She had cancer, and it was too late to operate. That was his verdict, stripped of the kindness and encouragement he had wrapped it in. Cancer﻿—too late to operate﻿—
 
 ===Chinese===
-莉莉嗓子疼，脖子上箍着长袜扎的敷布熬了一夜。可早晨起来还是哑得像只乌鸦，早餐的软饼也烙得垂头丧气，她咽一口都疼得受不了！于是玛吉叫她待在家里别上教堂，鲜花由她来摆上圣坛。
+莉莉嗓子疼，脖子上箍着长袜扎的敷布熬了一夜。可早晨起来还是哑得像只乌鸦，而且沮丧极了——早饭烙的是软饼，她咽一口都疼得受不了！于是玛吉叫她待在家里别上教堂，鲜花由她来摆上圣坛。
 
 她顺着大路往教堂走，一大捧白波斯菊从身侧戳出来，一步一晃。
 
@@ -203,7 +199,7 @@ And the answer came﻿—did her ears hear it, or her heart? She didn’t know.
 > 灵魂的酒，怜悯中倾流，
 > 生命之言凭他启口，
 > 我众罪愆随他命休。
->
+
 > 「垂顾这忧伤破碎的心，
 > 垂顾罪人洒落的泪；——」
 

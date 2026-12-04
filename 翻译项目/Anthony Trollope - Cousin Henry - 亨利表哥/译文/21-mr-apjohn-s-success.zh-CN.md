@@ -20,7 +20,7 @@ Cousin Henry’s breakfast was frugal. All his meals had been frugal since he ha
 
 亨利表哥的早饭十分俭省。自从当上兰菲尔的主人，他的每顿饭都这样俭省。倒不是他不爱享用佳肴、不如旁人有口福，而是他太怕自己的仆人，不敢把自己的口味说出来。再说，他处境中种种说不出的别扭积在一起，也决非精美菜肴所能纾解。桌上摆着一把茶壶，一只孤零零的茶杯，黄油面包，还有一块冷羊肉，骨头已快剔得见了白。这些东西也不按殷实体面人家的餐桌样式陈设，倒像三等伦敦寄宿公寓里的摆法：桌布皱皱巴巴，碟子、盘子、杯子彼此无一件相配。
 
-“琼斯先生，”卡马森来的律师说道，“这位是您伯父，赫里福德来的布罗德里克先生。”于是这两位血肉相连、却素未谋面的人握了握手。“自然，这件事，”阿普约翰先生接着说，“非同小可，布罗德里克先生正是为他女儿的利益才特地赶来的。”
+“琼斯先生，”卡马森来的律师说道，“这位是您姑父，赫里福德来的布罗德里克先生。”于是这两位血肉相连、却素未谋面的人握了握手。“自然，这件事，”阿普约翰先生接着说，“非同小可，布罗德里克先生正是为他女儿的利益才特地赶来的。”
 
 ===Original===
 “I am very glad to see my uncle,” said Cousin Henry, turning his eye involuntarily towards the shelf on which the volume of sermons was resting. “I am afraid I can’t offer you much in the way of breakfast.”
@@ -34,7 +34,7 @@ Cousin Henry’s breakfast was frugal. All his meals had been frugal since he ha
 As he said this, he looked into Cousin Henry’s face, and thought that he discerned something of satisfaction. When he made the suggestion, he understood well how great was the temptation offered in the prospect of not having to encounter Mr. Cheekey.
 
 ===Chinese===
-“伯父光临，我高兴得很。”亨利表哥说着，眼睛不由自主地瞟向那格书架，那卷布道文集就搁在上面。“只怕早饭没什么好招待二位的。”
+“姑父光临，我高兴得很。”亨利表哥说着，眼睛不由自主地瞟向那格书架，那卷布道文集就搁在上面。“只怕早饭没什么好招待二位的。”
 
 “我们离开卡马森之前就吃过早饭了。”阿普约翰先生说。“你若不介意继续吃，我们就在你用饭的时候跟你谈。”亨利表哥说不介意，却发现自己一口也咽不下去。这场会面里他所做的事、所受的罪，全都得空着肚子来完成、来忍受。“我看最好马上告诉你，”阿普约翰先生接着道，“我们这回来想做什么。”
 
@@ -86,7 +86,7 @@ As he said this, he looked into Cousin Henry’s face, and thought that he disce
 
 “谁也没有说你知情。”
 
-“我看你们若不是这么想，也不会跑到这里来，还把我伯父布罗德里克搬来压我——招呼也不打一个，偏挑我用早饭的时候闯进我家，跟谁都不吐一个字。我实在看不出你们凭什么待在这里！”
+“我看你们若不是这么想，也不会跑到这里来，还把我姑父布罗德里克搬来压我——招呼也不打一个，偏挑我用早饭的时候闯进我家，跟谁都不吐一个字。我实在看不出你们凭什么待在这里！”
 
 ===Original===
 He was trying to pluck up his spirit in order that he might get rid of them. Why, oh! why had he not destroyed that document when, on the previous night, it had been brought out from its hiding-place, purposely in order that it might be burned?
@@ -130,7 +130,7 @@ Upon this Mr. Brodrick allowed his eyes to wander round the room. And Cousin Hen
 
 “你们想到哪里找？”他问。
 
-听了这话，布罗德里克先生的目光在屋里四下游移。亨利表哥的眼睛紧随着他伯父的目光，在他看来，那目光仿佛恰恰落定了在那一格书架上。
+听了这话，布罗德里克先生的目光在屋里四下游移。亨利表哥的眼睛紧随着他姑父的目光，在他看来，那目光仿佛恰恰落定了在那一格书架上。
 
 “把宅子各处都搜一搜；比如说，你伯父的卧室。”阿普约翰先生说。
 
@@ -186,7 +186,7 @@ If they were to find it—as certainly they would—then surely they would not a
 ===Chinese===
 “我不容我的宅子被搜来搜去，好像我是个骗子、是个贼。只因为你是律师，就可以随便闯进什么人的家里想搜就搜吗？”
 
-“前两天你对我说的人讲过，”阿普约翰先生说，“只要我们愿意，尽可以重新再搜。”
+“前两天你对我手下的人讲过，”阿普约翰先生说，“只要我们愿意，尽可以重新再搜。”
 
 “那是可以；可你们得先从什么人手里讨一道命令来。你们什么都不是。”
 
@@ -232,7 +232,7 @@ Mr. Apjohn fixed the man’s eye for a moment. He was the smaller man of the two
 
 “没有正式的命令，一本书你也休想碰。”亨利表哥说。
 
-阿普约翰把此人的目光逼定了一瞬。两个人里他身量小些，年岁也大得多，却精瘦结实、体格匀整、筋骨有力；另一个则绵软无力，素来不惯多耗体力。真要动起手来谁占上风，毫无疑义。他霍地转过身，一把抓住那套书中的一卷，却抓的卷数不对。亨利表哥朝他扑了上去，扭打之间，那卷书跌落在地。律师随即使一把扼住他的喉咙，硬把他拖回桌边。“把它们一本一本全抽出来抖一抖，”他对另一位律师说——“照地上那一卷那样的一套。我按住他，你来抖。”
+阿普约翰把此人的目光逼定了一瞬。两个人里他身量小些，年岁也大得多，却精瘦结实、体格匀整、筋骨有力；另一个则绵软无力，素来不惯多耗体力。真要动起手来谁占上风，毫无疑义。他霍地转过身，一把抓住那套书中的一卷，却抓的卷数不对。亨利表哥朝他扑了上去，扭打之间，那卷书跌落在地。律师随即一把扼住他的喉咙，硬把他拖回桌边。“把它们一本一本全抽出来抖一抖，”他对另一位律师说——“照地上那一卷那样的一套。我按住他，你来抖。”
 
 ===Original===
 Mr. Brodrick did as he was told, and, one by one, beginning from the last volume, he shook them all till he came to volume 4. Out of that fell the document.

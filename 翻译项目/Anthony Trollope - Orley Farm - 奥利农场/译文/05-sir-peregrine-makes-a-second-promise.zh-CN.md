@@ -26,7 +26,7 @@ Sir Peregrine was not given to close observation of those around him, or he migh
 
 “什么；老约瑟夫爵士遗嘱那桩？记得；记得清楚。”
 
-“我知道，您待我的那些恩情，我一辈子忘不了。”她说。“没有您和亲爱的奥姆太太，我真不知道那日子怎么熬过来。”
+“我知道，您待我的那些恩情，我一辈子忘不了。”她说。“没有您和亲爱的奥姆夫人，我真不知道那日子怎么熬过来。”
 
 “可如今又怎么了？”
 
@@ -44,7 +44,7 @@ Sir Peregrine was not given to close observation of those around him, or he migh
 
 “多克拉斯先生的租倒是照缴的，确实；如今我怕他是铁了心，能伤我们多少就伤多少。”
 
-“可多克拉斯先生又能
+“可多克拉斯先生又能伤您
 
 ===Original===
 
@@ -66,7 +66,7 @@ To this Sir Peregrine made no direct answer. He could not quite say that he thou
 
 ===Chinese===
 
-怎么样呢？”
+什么呢？”
 
 “我不知道；可他去约克郡了——去梅森先生那里；这我知道；动身前他翻检过老厄斯贝奇先生的一些文件。说实在的，我可以当事实讲：他是抱着让那场官司再开起来的指望，去找梅森先生的。”
 
@@ -121,7 +121,7 @@ I regard him as a person entirely beneath your notice, and if I were you I shoul
 
 “可是佩里格林爵士，这些年他又弄到什么文书，谁说得准呢。”
 
-“什么文书能伤得了您；——除非，真找出一份后立的遗嘱，立在你儿子承产的那份之后？”
+“什么文书能伤得了您；——除非，真找出一份后立的遗嘱，立在您儿子承产的那份之后？”
 
 “哦，不；没有后立的遗嘱。”
 

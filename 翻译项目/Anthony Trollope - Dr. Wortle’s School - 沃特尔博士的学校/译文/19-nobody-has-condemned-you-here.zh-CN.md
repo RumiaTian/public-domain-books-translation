@@ -236,7 +236,7 @@ Of course she told it all to the Doctor﻿—not indeed explaining the working o
 “What is the good of wishing? They came, and according to my way of thinking I did my duty by them. Much as I am grieved by this, I protest that I would do the same again were it again to be done. Do you think that I would be deterred from what I thought to be right by the machinations of a she-dragon such as that?”
 
 ===Chinese===
-“是有一桩；可那不是我平生精力所专注的那一桩。像这样一个教区的教务，一个人尽做得来；我一向是配有副牧师的。况且，谁要说男人最上心的不是他挣钱的那一摊，那是胡话。每年£2,000——如今要我撒手的就是这样一份进项；挣它的时候，我何尝当它是苦事，倒从来是乐事！这就像眼看着自己的一生走到了尽头。”
+“是有一桩；可那不是我平生精力所专注的那一桩。像这样一个教区的教务，一个人尽做得来；我一向是配有副牧师的。况且，谁要说男人最上心的不是他挣钱的那一摊，那是胡话。每年两千多镑——如今要我撒手的就是这样一份进项；挣它的时候，我何尝当它是苦事，倒从来是乐事！这就像眼看着自己的一生走到了尽头。”
 
 “唉，杰弗里！”
 

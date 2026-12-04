@@ -216,7 +216,7 @@ A trap﻿ ﻿… He revolved in his mind all the traps he knew which could be 
 ===Chinese===
 湿的！这也许意味着那位访客方才驾到，也可能不过是没多久前溅上去的一星浪沫。但沙恩心里已经认定：他找到了那暗探的入口。他能把它变成一座陷阱吗？他又往柴捆里添了一截浮木，再捡起两截，才回到前头的崖壁去。
 
-陷阱……他在心里把自知道的陷阱盘了一遍，拣出能在眼下用的。饵，他已经定了——就是他自己手上的活计。而只要他的计划成真——希望这东西，从来不是轻易死得掉的——那么这一回，他的力气也不会白费。
+陷阱……他在心里把自己知道的陷阱盘了一遍，拣出能在眼下用的。饵，他已经定了——就是他自己手上的活计。而只要他的计划成真——希望这东西，从来不是轻易死得掉的——那么这一回，他的力气也不会白费。
 
 ===Original===
 So he went back to the same job he had done the day before, making do with skin strips he had considered second-best before, smoothing, cutting. Only the trap occupied his mind, and close to sunset he knew just what he was going to do and how.

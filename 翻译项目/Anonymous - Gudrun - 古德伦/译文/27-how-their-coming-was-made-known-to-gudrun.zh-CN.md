@@ -913,9 +913,9 @@ Then said Gudrun, in sorrow:
  to stand without our shoes will us be killing.”
 
 ===Chinese===
-除非您现在肯开恩，
-我们都要被死亡击倒；
-请别派我们去洗衣；
+除非您存心要我们
+被死亡击倒，
+否则请别派我们去洗衣；
 赤着脚立在那里，会要了我们的命。」
 
 ===Original===

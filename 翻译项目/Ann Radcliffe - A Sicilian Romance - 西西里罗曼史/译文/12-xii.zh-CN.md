@@ -20,7 +20,7 @@ They followed him through the church to the cloisters, at the extremity of which
 “无礼的孩子！”神父以平静的声音答道，“收起这样的话吧，莫在青春的荒唐之外，再添杀害或恐吓一位手无寸铁的老人的罪愆。你的强横本要逼我与你为敌，怎奈先已有心要做你的朋友。我怜惜朱莉娅小姐的危难——我与她并非素不相识——甘愿竭尽我的所能，给她一切援助。”
 这几句话使朱莉娅回过神来；小费迪南德受神父宽宏气度的责勉，又自愧弗如，退缩了。“我没有言语能感谢您，”他说，“也没有言语能求您宽恕我这般鲁莽；您既知我的处境，自会替我辩解。”——“正是，”神父答道，“可我们一刻也耽搁不得；——跟我来。”
 他们随他穿过教堂，来到回廊；回廊尽头有一扇小门，修士开了锁。门外便是树林。
-“这条小径，”他说，“穿过林中一片盘错的地方，通到修道院右手边耸起的那片岩石；你们可以藏身岩穴深处，待备妥了再作长途的跋涉。但要灭掉你们的灯；它会把你泄露给侯爵的手下——他们正四散在这一带。别了，我的孩子们，愿上帝的祝福与你们同在。”
+“这条小径，”他说，“穿过林中一片盘错的地方，通到修道院右手边耸起的那片岩石；你们可以藏身岩穴深处，待备妥了再作长途的跋涉。但要灭掉你们的灯；它会把你们泄露给侯爵的手下——他们正四散在这一带。别了，我的孩子们，愿上帝的祝福与你们同在。”
 
 ===Original===
 Julia’s tears declared her gratitude; she had no time for words. They stepped into the path, and the father closed the door. They were now liberated from the monastery, but danger awaited them without, which it required all their caution to avoid. Ferdinand knew the path which the friar had pointed out to be the same that led to the rocks where his horses were stationed, and he pursued it with quick and silent steps. Julia, whose fears conspired with the gloom of night to magnify and transform every object around her, imagined at each step that she took, she perceived the figures of men, and fancied every whisper of the breeze the sound of pursuit.

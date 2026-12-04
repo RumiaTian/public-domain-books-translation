@@ -1,4 +1,4 @@
-## LI Bold Speculations on Murder / 五十一 关于谋杀的大胆玄想
+## LI Bold Speculations on Murder / LI 关于谋杀的大胆玄想
 ===Original===
 
 George Vavasor was not in a very happy mood when he left Queen Anne Street, after having flung his gift ring under the grate. Indeed there was much in his condition, as connected with the house which he was leaving, which could not but make him unhappy. Alice was engaged to be his wife, and had as yet said nothing to show that she meditated any breach of that engagement, but she had treated him in a way which made him long to throw her promise in her teeth. He was a man to whom any personal slight from a woman was unendurable. To slights from men, unless they were of a nature to provoke offence, he was indifferent. There was no man living for whose liking or disliking George Vavasor cared anything. But he did care much for the good opinion, or rather for the personal favour, of any woman to whom he had endeavoured to make himself agreeable. “I will marry you,” Alice had said to him﻿—not in words, but in acts and looks, which were plainer than words﻿—“I will marry you for certain reasons of my own, which in my present condition make it seem that that arrangement will be more convenient to me than any other that I can make; but pray understand that there is no love mixed up with this. There is another man whom I love;﻿—only, for those reasons above hinted, I do not care to marry him.” It was thus that he read Alice’s present treatment of him, and he was a man who could not endure this treatment with ease.
@@ -6,7 +6,7 @@ But though he could throw his ring under the grate in his passion, he could not 
 
 ===Chinese===
 
-乔治·瓦瓦索尔把赠礼的戒指摔进炉栅底下、离开安妮女王街（Queen Anne Street）时，心境很不快活。的确，他此刻的处境，同他正离开的这所宅子牵连着的种种，都免不了叫他难受。爱丽丝订了婚要做他的妻子，至今没有一句话露出要毁约的意思；可她待他的那副样子，叫他恨不能把她的许诺当面摔回给她。他这个人，凡女人加给他的人身轻慢，一概受不住。男人加的轻慢，只要不到挑衅冒犯的地步，他倒满不在乎。世上不论哪个男人喜欢他、不喜欢他，乔治·瓦瓦索尔全不放在心上。可凡是他曾刻意讨好的女人，那女人对他的好意——不如说对他的恩宠——他却在得很重。「我肯嫁你，」爱丽丝对他说过——不用言语，用的是行动同眼色，比言语更明白——「我肯嫁你，为着我自家的一番道理；照我眼下的处境，这样的安排于我比什么别的安排都更方便；可请明白，这里头没有搀半点爱。另有一个男人，是我爱的；——只为一上文里暗示的那些道理，我不愿嫁他罢了。」他就是这样读解爱丽丝眼下待他的态度的；而他这个人，受不住这样的态度，受不住还面不改色。
+乔治·瓦瓦索尔把赠礼的戒指摔进炉栅底下、离开安妮女王街（Queen Anne Street）时，心境很不快活。的确，他此刻的处境，同他正离开的这所宅子牵连着的种种，都免不了叫他难受。爱丽丝订了婚要做他的妻子，至今没有一句话露出要毁约的意思；可她待他的那副样子，叫他恨不能把她的许诺当面摔回给她。他这个人，凡女人加给他的人身轻慢，一概受不住。男人加的轻慢，只要不到挑衅冒犯的地步，他倒满不在乎。世上不论哪个男人喜欢他、不喜欢他，乔治·瓦瓦索尔全不放在心上。可凡是他曾刻意讨好的女人，那女人对他的好意——不如说对他的恩宠——他却在得很重。「我肯嫁你，」爱丽丝对他说过——不用言语，用的是行动同眼色，比言语更明白——「我肯嫁你，为着我自家的一番道理；照我眼下的处境，这样的安排于我比什么别的安排都更方便；可请明白，这里头没有搀半点爱。另有一个男人，是我爱的；——只为上文里暗示的那些道理，我不愿嫁他罢了。」他就是这样读解爱丽丝眼下待他的态度的；而他这个人，受不住这样的态度，受不住还面不改色。
 可是戒指他能在火头上摔进炉栅，她本人却处置不得这样爽利。他的手若得自由，他会不会照样把她摔开，我们不必怀疑。他还会够精明，挑一个对爱丽丝至为惨痛的方式来做，哪怕她一心只想脱身这婚约。可他不能这样待一个女人——她的钱他借了、还她不出；——更不能待一个他还打算立刻再借钱的女人。至于后一半，他确也对自家反复说过：就此打住，再不干了。这一回从安妮女王街的宅子里出来，他还赌过咒：无论怎样，再不欠她一个先令。可是不等走到大马尔伯勒街——他的脚步正往那里去——他已想起了一切都要靠再支一笔。
 
 ===Original===
@@ -17,7 +17,7 @@ Vavasor walked round Hanover Square, nursing his hatred against the old Squire. 
 ===Chinese===
 
 他进了议会，可议会三个月内就要解散。为了这个地位他牺牲了那么多，如今——成功眼看够得着的时候——难道任它从手里整个掉下去？威斯特摩兰那个可厌的老头儿，简直像得了不死之身——他怎么就不肯死，把那几亩薄田让给一个用得着它们的人？他从摄政街折进汉诺威广场，再穿到大马尔伯勒街去；一路与其说是在整理思绪，不如说是在发泄火气。他绕着广场走了四面，一路思量：那老头儿若遭个什么意外，该多好。明天一早若听说「那该死的地方」有一棵树倒在「那顽梗的老糊涂」身上，结果了他，他要怎样欢忭！我不肯说他是在筹划谋害他的祖父。他想着这一切时，心里有一条坚实的信念：那样一桩事，决不会落到他头上来。可他对自家说，他若当真要试，他有本事干得滴水不漏。于是他想起拉什同帕尔默（Rush and Palmer）——一个明火执仗的凶徒，一个暗地下毒的毒手。在瓦瓦索尔的掂量里，这两位都是伟人。他在人前常常这样说。他声言过，拉什的胆量空前未有。「想想他，」他赞叹着说，「提着足够把满屋子人撂倒的手枪，走进人家屋里去，那副从容，就像宰几只耗子！纳尔逊在特拉法尔加算得了什么？纳尔逊又没有什么可怕的！」至于帕尔默，他宣称那是个既有胆量又有天才的人。他「把整桩事情的正面对着眼睛瞧过了」，瓦瓦索尔这样说，「对自家说：什么顾忌、什么恶心，全是胡话——哄小孩子的故事。本来也是。谁活着像怕天国或地狱似的？既然我们活着并无这份怕惧或敬意，那又何必对自家撒谎？像帕尔默那样，把这一套整个扔给狗，才算有男子气。」「然后上绞架，」哪个听过乔治这套道理的人应一句。「是，然后上绞架——倘若这是你的命数。可是上绞架的那一个你听见了，没上的那二十个，你一个也听不见。」
-瓦瓦索尔绕着汉诺威广场走，一路餵着他对老乡绅的恨。他没对自家说要杀他的祖父。
+瓦瓦索尔绕着汉诺威广场走，一路喂着他对老乡绅的恨。他没对自家说要杀他的祖父。
 
 ===Original===
 
@@ -103,7 +103,7 @@ Vavasor found himself sitting for an apparently interminable number of minutes i
 「叫您的书记这样麻烦，对不住，」瓦瓦索尔说，声音带着怒气；「我想这麻烦大可不必。格雷先生有没有委托你们替我付款，您总该知道罢？」
 「我们的事情多得很哪，瓦瓦索尔先生；主顾也多得很。实在多。您知道，管的不止一位先生的事务。可我想是办过一桩什么事的。实在是办过。」
 「约翰·格雷先生住在哪儿？」瓦瓦索尔问，问得极尖利。
-「蓓尔美尔街东头萨福克街五号，」汤姆比先生说。这一句，汤姆比先生把自家交了出去几分。他的主顾格雷先
+「帕尔马尔街东头萨福克街五号，」汤姆比先生说。这一句，汤姆比先生把自家交了出去几分。他的主顾格雷先
 
 ===Original===
 

@@ -100,7 +100,7 @@ So finally there was another loud knock on the door so we heard him rush to the 
 So then his son said to his papa, “Why do we not ask the charming ladies to go out to Fountainblo today.” So his papa said it would be charming. So then I said, “How are we going to tell you gentlemen apart, because if it is the same in Paris as it is in America, you would both seem to be Monshure Broussard.” So then we got the idea to call them by their first name. So it seems that his son’s name is Louie so Dorothy spoke up and said, “I hear that they number all of you Louies over here in Paris.” Because a girl is always hearing someone talk about Louie the sixteenth who seemed to be in the anteek furniture business. I mean I was surprised to hear Dorothy get so historical so she may really be getting educated in spite of everything. But Dorothy told Louie he need not try to figure out his number because she got it the minute she looked at him. So it seems his papa’s name is Robber, which means Robert in French. So Dorothy started in to think about her 25 francs and she said to Robber, “Your mother certainly knew her grammer when she called you that.”
 
 ===Chinese===
-于是他儿子对他爸爸说：「咱们何不请这两位迷人的女士今天去枫丹白露（Fountainblo）呢？」他爸爸说那太迷人了。于是我说：「我们可怎么把你们两位先生分清楚呢，因为要是巴黎跟美国一个规矩，你们两位岂不都成了布鲁萨尔先生。」于是我们想出了个主意，直接叫他们的名字。原来他儿子叫路易（Louie），多萝西便开腔道：「我听说你们巴黎这边的路易个个都编着号呢。」因为一个姑娘总能听见人说起路易十六，他好像是做古董家具生意的。我是说，多萝西居然这么有历史头脑，真叫我吃惊，看来她不管怎么着，可能真在长学问。不过多萝西告诉路易，他用不着费心算自己是几号，因为她一看见他，号码就有了。原来他爸爸的名字叫「罗贝尔」（Robber），照法国话讲，就是罗伯特。于是多萝西想起了她那 25 法郎，对罗贝尔说：「你妈妈给你起这个名字的时候，肯定把文法琢磨到家了。」
+于是他儿子对他爸爸说：「咱们何不请这两位迷人的女士今天去枫丹白露（Fountainblo）呢？」他爸爸说那太迷人了。于是我说：「我们可怎么把你们两位先生分清楚呢，因为要是巴黎跟美国一个规矩，你们两位岂不都成了布鲁萨尔先生。」于是我们想出了个主意，直接叫他们的名字。原来他儿子叫路易（Louie），多萝西便开腔道：「我听说你们巴黎这边的路易个个都编着号呢。」因为一个姑娘总能听见人说起路易十六，他好像是做古董家具生意的。我是说，多萝西居然这么有历史头脑，真叫我吃惊，看来她不管怎么着，可能真在长学问。不过多萝西告诉路易，他用不着费心算自己是几号，因为她一看见他，号码就有了。原来他爸爸的名字叫「罗贝尔」（Robber，谐音「强盗」），照法国话讲，就是罗伯特。于是多萝西想起了她那 25 法郎，对罗贝尔说：「你妈妈给你起这个名字的时候，肯定把文法琢磨到家了。」
 
 ===Original===
 So Dorothy said we might as well go out to Fountainblo with Louie and Robber if Louie would take off his yellow spats that were made out of yellow shammy skin with pink pearl buttons. Because Dorothy said, “Fun is fun but no girl wants to laugh all of the time.” So Louie is really always anxious to please, so he took off his spats but when he took off his spats, we saw his socks and when we saw his socks we saw that they were Scotch plaid with small size rainbows running through them. So Dorothy looked at them a little while and she really became quite discouraged and she said, “Well Louie, I think you had better put your spats back on.”
@@ -138,7 +138,7 @@ So then Louie called us up so Dorothy told him that we thought it would be delig
 So I really think that everything always works out for the best. Because after all, we really need some gentlemen to take us around until Mr. Eisman gets to Paris and we could not go around with any really attractive gentlemen because Mr. Eisman only wants me to go out with gentlemen that have brains. So I said to Dorothy that, even if Louie and Robber do not look so full of brains, we could tell Mr. Eisman that all we were learning from them was French. So even if I have not seemed to learn French yet, I have really almost learned to understand Robbers english so when Robber talks in front of Mr. Eisman and I seem to understand what he is saying, Mr. Eisman will probably think I know French.
 
 ===Chinese===
-等我把想好的这番话对多萝西讲完，多萝西看了我又看我，当真说了一句，她觉得我的头脑是个奇迹。我是说，她说我的头脑让她想起收音机，你一天又一天听它，越听越泄气，正要把砸了，它忽然蹦出个绝世杰作来。
+等我把想好的这番话对多萝西讲完，多萝西看了我又看我，当真说了一句，她觉得我的头脑是个奇迹。我是说，她说我的头脑让她想起收音机，你一天又一天听它，越听越泄气，正要把它砸了，它忽然蹦出个绝世杰作来。
 
 后来路易来电话，多萝西便对他说，要是他跟罗贝尔明天上午带我们出门买东西，那真是再愉快不过了。于是路易问了他爸爸，他爸爸说好。于是他们问我们今晚愿不愿意去看一出叫《福利贝热尔》（Foley Bergere）的戏。他说，凡是住在巴黎的法国人，一有美国人来就高兴得很，因为正好有借口去福利贝热尔。于是我们说去。这会儿多萝西和我正要出门，去买那顶假钻头冠，还要沿街逛逛橱窗，挑好明天想让路易和罗贝尔带我们去买东西的地方。
 
@@ -162,7 +162,7 @@ So now I must join the others and I will put the diamond tiara in my hand bag so
 
 今天早上我们整装待发要去买东西，罗贝尔一大早就到了，正在起居室陪多萝西，我们等路易。我把那顶钻石头冠留在了起居室的桌上，好让罗贝尔瞧瞧我对什么都不当心，不过多萝西一直盯着罗贝尔。刚才我听见路易进来了，因为我听见他在吻罗贝尔。我是说，路易老是吻罗贝尔，多萝西告诉过路易，他要是再这样吻个不停地吻罗贝尔，人家会以为他是画蜡染的。
 
-这会儿我该去跟大伙儿会合了，我要把钻石头冠装进手提包，好让路易和罗贝尔觉得它始终在跟前，然后我们就全员出动买东西。一想起弗朗西斯·比克曼夫人，我几乎要笑出声来。
+这会儿我该去跟大伙儿会合了，我要把钻石头冠装进手提包，好让路易和罗贝尔觉得它始终在跟前，然后我们就一起出门买东西。一想起弗朗西斯·比克曼夫人，我几乎要笑出声来。
 
 ===Original===
 May 3rd:

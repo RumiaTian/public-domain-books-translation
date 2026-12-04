@@ -40,7 +40,7 @@ And so it was that when he came to retrace his way through the village with its 
 
 「那么，*这孩子*，」正巧宝拉重新走进屋里来，他含笑喊道，「可肯赏脸，陪我走这一段去赶马车？」
 
-「当然肯，」那小姑娘还没来得及开口，她姑妈已先答道，「这一点的照应，我们总是欠您的。」
+「当然肯，」那小姑娘还没来得及开口，她姨母已先答道，「这一点的照应，我们总是欠您的。」
 
 于是，当他重又穿过那座承载着沉重记忆的村落时，身边便有了一个守护的精灵，将那些记忆叫人黯然、叫人窒息的力量，一并夺了去。
 
@@ -142,7 +142,7 @@ The set gaze with which Mr. Sylvester surveyed the landscape before him quavered
 ===Chinese===
 「您是叫这地方四下弥漫着的那股子虚幻气给染上了，」她说，「我并不觉得奇怪。」她带着一种温文的执拗——这种执拗有时也会攫住我们之中最深思熟虑的人——竟又把这不招人喜欢的话题接着讲下去。「我就知道有些人，一到夜里总宁可绕到街对面去走，也不肯从那守着这宅子的两株瘦骨嶙峋的白杨树影下穿过。可就我所知，那里头并没出过什么命案，也没犯过什么了不得的罪，除非一个女儿随她父亲所深恶痛绝的男人私奔了，这一桩忤逆，也能被冠上那样可怕的一个字眼。」
 
-西尔维斯特先生定定地望着眼前的景物，那道凝视的目光微微一颤，随即变得又冷又硬。「这么说来，」他用一种更像是说给自己听、而非说给她听的口吻道，「便连你这一双清白的耳朵，也叫雅法小姐（Miss Japha）的那些闲话给扰到了。」
+西尔维斯特先生定定地望着眼前的景物，那道凝视的目光微微一颤，随即变得又冷又硬。「这么说来，」他用一种更像是说给自己听、而非说给她听的口吻道，「便连你这一双清白的耳朵，也叫杰法小姐（Miss Japha）的那些闲话给扰到了。」
 
 ===Original===
 "Gossip! I have never thought of it as gossip," returned she, struck for the first time by the change in his appearance. "It all happened so long ago it seems more like some quaint and ancient tale than a story of one of our neighbors. Besides, the fact that a wilful girl ran away from the house of her father, with the man of her choice, is not such a dreadful one is it, though she never returned to its walls with her husband, and her father was so overwhelmed by the shock, he was never seen to smile again."
@@ -154,7 +154,7 @@ The set gaze with which Mr. Sylvester surveyed the landscape before him quavered
 ===Chinese===
 「闲话！我可从没把它当作闲话。」她答道，这是头一回察觉他神色里的变化。「那都是好久好久以前的事了，比起邻里间的一段传闻，倒更像一篇古拙的旧时故事。再说，一个任性的姑娘，跟着她自己所选中的人，从父亲家里私奔了——这事实本身总不见得有那么可怕吧，虽说她再没同丈夫回到过那宅子的墙里头来，她父亲又因这一桩打击而一蹶不振，从此再没人见他笑过。」
 
-「是啊，」他匆匆瞥了她一眼，像是松了口气，「我所奇怪的，不过是这些陈年旧事竟能这样长久地缠住众人的耳朵罢了。我原以为，连雅克琳·雅法（Jacqueline Japha）这名字，也会在那一次忤逆之后漫长的沉寂里，被人们一并忘却。」
+「是啊，」他匆匆瞥了她一眼，像是松了口气，「我所奇怪的，不过是这些陈年旧事竟能这样长久地缠住众人的耳朵罢了。我原以为，连雅克琳·杰法（Jacqueline Japha）这名字，也会在那一次忤逆之后漫长的沉寂里，被人们一并忘却。」
 
 「也本会如此，倘若不是那所紧闭着的宅子、和它正门上那一道阴森森的横木——它一边招惹着人们的好奇，一边又把一切探究都实实在在挡在门外。既有这一件死者那不共戴天之仇的物证，日日摆在我们眼前，我们又怎能不有时去揣想那位成了这仇念所指之人的下场呢。」
 
@@ -166,7 +166,7 @@ Paula bowed her head, amazed at the gloomy tone in which this emphatic assertion
 "And it is granted," said he with a sudden throwing off of the shadow that had enveloped him. "You must not mind my sudden lapses into gloom. I was never a cheerful man, that is, not since I—since my early youth I should say. And the shadows which are short at your time of life grow long and chilly at mine. One thing can illumine them though, and that is a child's happy smile. You are a child to me; do not deny me a smile, then, before I go."
 
 ===Chinese===
-「而在格罗特韦尔（Grotewell），关于她那下场，从来未曾有过半点音信。就人们所知而言，雅克琳·雅法说不定早已先她父亲一步入了土。」
+「而在格罗特韦尔（Grotewell），关于她那下场，从来未曾有过半点音信。就人们所知而言，雅克琳·杰法说不定早已先她父亲一步入了土。」
 
 宝拉低下了头，她原是要把所谓自己所不知的事讲给对方听，不料这一位竟用这般阴沉的语气，说出这般斩钉截铁的话来，她一时好生诧异。「那么说，您从前就知道她的故事了，」她说，「是我失敬了。」
 

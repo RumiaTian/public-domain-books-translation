@@ -1,6 +1,5 @@
 ## LXXXI Mr. Glascock Is Master / 第八十一章 格拉斯科克先生当家
 ===Original===
-
 Caroline Spalding, when she received Nora’s letter, was not disposed to give much weight to it. She declared to herself that the girl’s unpremeditated expression of opinion was worth more than her studied words. But she was not the less grateful or the less loving towards her new friend. She thought how nice it would be to have Nora at that splendid abode in England of which she had heard so much﻿—but she thought also that in that splendid abode she herself ought never to have part or share. If it were the case that this were an unfitting match, it was clearly her duty to decide that there should be no marriage. Nora had been quite right in bidding her speak to Mr. Glascock himself, and to Mr. Glascock she would go. But it was very difficult for her to determine on the manner in which she would discuss the subject with him. She thought that she could be firm if her mind were once made up. She believed that perhaps she was by nature more firm than he. In all their intercourse together he had ever yielded to her; and though she had been always pleased and grateful, there had grown upon her an idea that he was perhaps too easy﻿—that he was a man as to whom it was necessary that they who loved him should see that he was not led away by weakness into folly. But she would want to learn something from him before her decision was finally reached, and in this she foresaw a great difficulty. In her trouble she went to her usual counsellor﻿—the Republican Browning. In such an emergency she could hardly have done worse. “Wally,” she said, “we talk about England, and Italy, and France, as though we knew all about them; but how hard it is to realise the difference between one’s own country and others.”
 “We can at least learn a great deal that is satisfactory,” said Wallachia. “About one out of every five Italians can read a book, about two out of every five Englishmen can read a book. Out of every five New Englanders four and four-fifths can read a book. I guess that is knowing a good deal.”
 “I don’t mean in statistics.”
@@ -8,7 +7,6 @@ Caroline Spalding, when she received Nora’s letter, was not disposed to give m
 “Oh, Wally, I can’t talk about that﻿—not now at least. What I cannot realise is this﻿—what sort of a life it is that they will lead at Monkhams.”
 
 ===Chinese===
-
 卡罗琳·斯波尔丁收到诺拉的来信，本不打算把它看得很重。她心里认定：这姑娘随口道出的看法，比她字斟句酌的话更值钱。可她对这位新朋友，感激不减，情意也不减。她想，把诺拉接到英格兰那座她听了许久的华宅里去，该多好——可她又想，那座华宅里，本就不该有她的份儿。这门亲事若果真不般配，那么断定这门婚事不成，分明就是她的本分。诺拉让她去找格拉斯科克先生本人谈，这话一点不错；她也真要去找格拉斯科克先生。可拿什么方式同他谈这个题目，她实在难以拿定。她想，主意一旦拿定，她也能硬得起来。她甚至信，论天生，她兴许比他还硬些。两人相处的往来里，回回都是他让着她；她虽然一直又欢喜又感激，心里却渐渐生出一个念头：他兴许太随和了——这个人，爱他的人得留神，别让他叫软弱牵着头走进糊涂里去。可下定决心之前，她还须从他那里探明些事，而这一层，她料到极难。烦难里，她照例去寻她的军师——那位共和派的勃朗宁。这样的急难当口，她去找这位，简直是找得不能再坏了。“瓦莉，”她说，“咱们谈英国、谈意大利、谈法国，好像咱们什么都懂；可要体会自己的祖国同别国的分别，有多难啊。”
 “至少能学到许多叫人满意的东西，”瓦拉奇娅说。“意大利人里，约五个里有一个能读书；英国人里，约五个里有两个能读书。新英格兰人里，每五个有四个又五分之四个能读书。我猜这就算懂得不少了。”
 “我不是说统计。”
@@ -16,7 +14,6 @@ Caroline Spalding, when she received Nora’s letter, was not disposed to give m
 “哦，瓦莉，这个我谈不来——至少现在谈不来。我体会不了的是这个——他们在蒙克哈姆过的，将是怎样一种日子。”
 
 ===Original===
-
 “Plenty to eat and drink, I guess; and you’ll always have to go round in fine clothes.”
 “And that will be all?”
 “No;﻿—not all. There will be carriages and horses, and all manner of people there who won’t care much about you. If he is firm﻿—very firm;﻿—if he have that firmness which one does not often meet, even in an American man, he will be able, after a while, to give you a position as an English woman of rank.” It is to be feared that Wallachia Petrie had been made aware of Caroline’s idea as to Mr. Glascock’s want of purpose.
@@ -51,9 +48,9 @@ The idea of Mr.
 “比别人的分量轻些，因为他不激烈。他兴许是——死气沉沉。”
 “不，瓦莉，他不死气沉沉。”
 “你问我，我就得说。这会磨死某些男人；磨不死他。他说不定把离开故土、住进你们同胞中间，当作顶大的幸福呢。”
+格拉斯科克
 
 ===Original===
-
 Glascock﻿—the future Lord Peterborough﻿—leaving England, abandoning Monkhams, deserting his duty in the House of Lords, and going away to live in an American town, in order that he might escape the miseries which his wife had brought upon him in his own country, was more than Caroline could bear. She knew that, at any rate, it would not come to that. The lord of Monkhams would live at Monkhams, though the heavens should fall﻿—in regard to domestic comforts. It was clear to Caroline that Wallachia Petrie had in truth never brought home to her own imagination the position of an English peer. “I don’t think you understand the people at all,” she said angrily.
 “You think that you can understand them better because you are engaged to this man!” said Miss Petrie, with well-pronounced irony. “You have found generally that when the sun shines in your eyes your sight is improved by it! You think that the love-talk of a few weeks gives clearer instruction than the laborious reading of many volumes and thoughtful converse with thinking persons! I hope that you may find it so, Caroline.” So saying Wallachia Petrie walked off in great dudgeon.
 Miss Petrie, not having learned from her many volumes and her much converse with thoughtful persons to read human nature aright, was convinced by this conversation that her friend Caroline was blind to all results, and was determined to go on with this dangerous marriage, having the rays of that sun of Monkhams so full upon her eyes that she could not see at all. She was specially indignant at finding that her own words had no effect. But, unfortunately, her words had had much effect; and Caroline, though she had contested her points, had done so only with the intention of producing her Mentor’s admonitions. Of course it was out of the question that Mr. Glascock should go and live in Providence, Rhode Island, from which thriving town Caroline Spalding had come; but, because that was impossible, it was not the less probable that he might be degraded and made miserable in his own home. That suggested jury of British matrons was a frightful conclave to contemplate, and Caroline was disposed to believe that the verdict given in reference to herself would be adverse to her. So she sat and meditated, and spoke not a word further to anyone on the subject till she was alone with the man that she loved.
@@ -61,13 +58,12 @@ Mr.
 
 ===Chinese===
 
-格拉斯科克先生——日后的彼得伯勒勋爵——离开英国，抛下蒙克哈姆，撂下上议院里的职分，跑到一座美国城镇去住，只为躲开妻子在他自己国家里给他招来的苦楚：这情景卡罗琳可想不下去。她知道，无论如何不至于到那一步。蒙克哈姆的主人就要住在蒙克哈姆，天塌下来也一样——居家舒服这一节上如此。卡罗琳看得分明：瓦拉奇娅·佩特里其实从来没把她自己的想象，带到一位英国贵族的位置上去过。“我看你压根儿不了解这些人。”她生气地说。
+先生——日后的彼得伯勒勋爵——离开英国，抛下蒙克哈姆，撂下上议院里的职分，跑到一座美国城镇去住，只为躲开妻子在他自己国家里给他招来的苦楚：这情景卡罗琳可想不下去。她知道，无论如何不至于到那一步。蒙克哈姆的主人就要住在蒙克哈姆，天塌下来也一样——居家舒服这一节上如此。卡罗琳看得分明：瓦拉奇娅·佩特里其实从来没把她自己的想象，带到一位英国贵族的位置上去过。“我看你压根儿不了解这些人。”她生气地说。
 “你因为同这个人订了婚，就以为自己能更了解他们！”佩特里小姐说，字字咬得清楚，句句带刺。“你一向发现，太阳照进你眼睛里，你的目力就变好了！你以为几个星期的情话，比苦读许多卷书、同有头脑的人恳谈，教益更清楚！但愿你能如愿，卡罗琳。”说着，瓦拉奇娅·佩特里悻悻地走了。
 佩特里小姐书读了千卷、同有头脑的人谈了万句，却没学会把人性读对；这场谈话叫她认定：她的朋友卡罗琳对一切后果全瞎了眼，铁了心要把这门危险的婚事进行到底——蒙克哈姆那轮太阳照满她两眼，叫她什么都看不见了。发现自己的话全不奏效，她格外气恼。可惜呀，她的话偏偏大有成效；卡罗琳虽然条条争辩，却正是存心要引出她这位良师的训诫来。格拉斯科克先生跑去住罗得岛的普罗维登斯——卡罗琳·斯波尔丁就是从那座兴旺的城里来的——这当然想都不用想；可那一层办不到，并不减掉另一层的可能：他在自己家里跌身价、受糟践。设想中的那一队英国主妇的陪审团，想想都吓人；卡罗琳倾向于相信，对她的裁决必是有罪的。于是她坐着想，在这件事上再不同任何人多讲一个字，直到同她爱的那个人独处。
 斯波尔丁
 
 ===Original===
-
 Spalding at this time inhabited the ground floor of a large palace in the city, from which there was access to a garden which at this period of the year was green, bright, and shady, and which as being in the centre of a city was large and luxurious. From one end of the house there projected a covered terrace, or loggia, in which there were chairs and tables, sculptured ornaments, busts, and old monumental relics let into the wall in profusion. It was half chamber and half garden﻿—such an adjunct to a house as in our climate would give only an idea of cold, rheumatism, and a false romance, but under an Italian sky, is a luxury daily to be enjoyed during most months of the year. Here Mr. Glascock and Caroline had passed many hours﻿—and here they were now seated, late in the evening, while all others of the family were away. As far as regarded the rooms occupied by the American Minister, they had the house and garden to themselves, and there never could come a time more appropriate for the saying of a thing difficult to be said. Mr. Glascock had heard from his father’s physician, and had said that it was nearly certain now that he need not go down to Naples again before his marriage. Caroline was trembling, not knowing how to speak, not knowing how to begin;﻿—but resolved that the thing should be done. “He will never know you, Carry,” said Mr. Glascock. “It is, perhaps, hardly a sorrow to me, but it is a regret.”
 “It would have been a sorrow perhaps to him had he been able to know me,” said she, taking the opportunity of rushing at her subject.
 “Why so? Of all human beings he was the softest-hearted.”
@@ -81,7 +77,6 @@ Spalding at this time inhabited the ground floor of a large palace in the city, 
 “I don’t think anybody escapes, as far as I can see.
 
 ===Chinese===
-
 先生这时住着城里一座大宅殿的底层，从宅里通出一座园子，一年的这个时节里，园中青翠、明艳、多荫，又因为是城中心的地界，宽大而奢华。宅子一头伸出一道带顶的露台，或者说廊子，摆着桌椅、雕饰、胸像，墙上密密嵌着古老的碑刻。它半是屋，半是园——这样的附属地界，在我们那种气候里，只会叫人想到寒冷、风湿和虚假的浪漫；可在意大利的天空底下，却是一年里多数月份天天受用的奢侈。格拉斯科克先生同卡罗琳在这里消磨过许多时辰——此刻他们又坐在这里，夜已深了，家里其余的人都不在。就美国公使占用的这些屋子而言，宅子和园子全归他们两个，再没有比这更合适的时机，说一句难于出口的话了。格拉斯科克先生接到他父亲医生的信，说过不了多久就十拿九稳，婚前不必再下那不勒斯去了。卡罗琳浑身发颤，不知怎么开口，不知从哪里起头；——可拿定了主意，这事非办不可。“他永远认不得你了，卡丽，”格拉斯科克先生说。“这于我，恐怕算不得悲伤，可是一桩遗憾。”
 “他若认得我，说不定倒是一桩悲伤呢，”她说，抓住机会一头扎进正题。
 “为什么？天下人的心数他最软。”
@@ -95,7 +90,6 @@ Spalding at this time inhabited the ground floor of a large palace in the city, 
 “照我看，谁都逃不脱。
 
 ===Original===
-
 But that won’t prevent their becoming your bosom friends in a few weeks time.”
 “No one will say that you have been wrong to marry an American girl?”
 “Now, Carry, what is the meaning of all this?”
@@ -106,7 +100,6 @@ She felt that at the rate she was now progressing she would only run from one li
 “We have made a mistake, and let us unmake it,” she continued. “I will always be your friend.
 
 ===Chinese===
-
 可那也碍不着她们不出几个星期就同你成了知心朋友。”
 “没有人会说，你娶一位美国姑娘娶错了？”
 “嗳，卡丽，这一切到底是什么意思？”
@@ -117,7 +110,6 @@ She felt that at the rate she was now progressing she would only run from one li
 “咱们错了这门亲，就解除它吧，”她接着说。“我永远做你的朋友。
 
 ===Original===
-
 I will correspond with you. I will come and see your wife.”
 “That will be very kind!”
 “Charles, if you laugh at me, I shall be angry with you. It is right that you should look to your future life, as it is right that I should do so also. Do you think that I am joking? Do you suppose that I do not mean it?”
@@ -139,7 +131,6 @@ I will correspond with you. I will come and see your wife.”
 “It is not done at all,” said Caroline.
 
 ===Chinese===
-
 我同你通信。我来看望你的太太。”
 “那可真客气！”
 “查尔斯，你若笑话我，我就对你恼了。你该当照看你的前程，正如我该当照看我的。你以为我在说笑？你以为我不当真？”
@@ -161,7 +152,6 @@ I will correspond with you. I will come and see your wife.”
 “根本没钉，”卡罗琳说。
 
 ===Original===
-
 “I feel quite satisfied you will not jilt me, and as I shall insist on having the ceremony performed, I choose to regard it as a certainty. Passing that by, then, I will go on to the results. My uncles, and aunts, and cousins, and the people you talk of, were very reasonable folk when I last saw them, and quite sufficiently alive to the fact that they had to regard me as the head of their family. I do not doubt that we shall find them equally reasonable when we get home; but should they be changed, should there be any sign shown that my choice of a wife had occasioned displeasure﻿—such displeasure would not affect you.”
 “But it would affect you.”
 “Not at all. In my own house I am master﻿—and I mean to continue to be so. You will be mistress there, and the only fear touching such a position is that it may be recognised by others too strongly. You have nothing to fear, Carry.”
@@ -171,7 +161,6 @@ I will correspond with you. I will come and see your wife.”
 “And I know that you can prove nothing of the kind. Dearest, it is fixed between us now, and do not let us be so silly as to raise imaginary difficulties. Of course you would have to marry me, even if there were cause for such fears. If there were any great cause, still the game would be worth the candle.
 
 ===Chinese===
-
 “我完全信得过你不会甩我；既然成礼的事我一定要办，我就情愿把它当作定局。这一层撇开，我讲结果。我的伯叔、姑婶、堂表亲，还有你讲的那些人，我上回见时都是顶讲理的人，也相当明白：他们得把我当作一家之主。我不怀疑，我们回家时还会发现他们一样讲理；可他们纵然变了，纵然露出一点意思，说我挑的太太惹了不快——这份不快也落不到你身上。”
 “可要落到你身上。”
 “一点也不。在我自己的宅子里，我是主人——我还打算一直做主人。你在那里做主妇；这样的位置，唯一可虑的是别人认它认得太过。你什么都不用怕，卡丽。”
@@ -181,7 +170,6 @@ I will correspond with you. I will come and see your wife.”
 “我知道，你什么也证明不了。最亲爱的，这事如今在你我之间定下了，咱们别傻到凭空生些难题。就算真有那些可怕的，你当然也得嫁我。真有天大的缘故，这局牌也还是值得下注的。
 
 ===Original===
-
 There could be no going back, let the fear be what it might. But there need be no fear if you will only love me.” She felt that he was altogether too strong for her﻿—that she had mistaken his character in supposing that she could be more firm than he. He was so strong that he treated her almost as a child;﻿—and yet she loved him infinitely the better for so treating her. Of course, she knew now that her objection, whether true or unsubstantial, could not avail. As he stood with his arm round her, she was powerless to contradict him in anything. She had so far acknowledged this that she no longer struggled with him, but allowed her hand to remain quietly within his. If there was no going back from this bargain that had been made﻿—why, then, there was no need for combating. And when he stooped over and kissed her lips, she had not a word to say. “Be good to me,” he said, “and tell me that I am right.”
 “You must be master, I suppose, whether you are right or wrong. A man always thinks himself entitled to his own way.”
 “Why, yes. When he has won the battle, he claims his captive. Now, the truth is this, I have won the battle, and your friend, Miss Petrie, has lost it. I hope she will understand that she has been beaten at last out of the field.” As he said this, he heard a step behind them, and turning round saw Wallachia there almost before he could drop his arm.
@@ -195,7 +183,6 @@ There could be no going back, let the fear be what it might. But there need be n
 A couple of days after this Miss Spalding found that it was absolutely necessary that she should explain the circumstances of her position to Nora.
 
 ===Chinese===
-
 怕就怕也罢，退是退不回去了。可只要你还爱我，就用不着怕。”她觉出，他对她实在是强得过了头——她把自己的性子看错了，原以为自己能比他硬。他强到把她几乎当个孩子待；——而他这般待她，她反倒爱他爱得没个底。她如今自然明白了：她的反对，无论是实是虚，都不顶事了。他搂着她站在那里，她什么事也驳不动他了。这层她已经认到了这地步：不再同他挣扎，只让自己的手安安静静留在他手里。这桩买卖既退不回去——那么，也就用不着再斗。等他俯身吻她的嘴唇，她一个字也没有。“好好待我，”他说，“告诉我，我是对的。”
 “对也罢，错也罢，你总归要当家的。男人永远认为自己有权任性。”
 “正是。打胜了仗，就要认领他的俘虏。如今实情是：我打胜了，你的朋友佩特里小姐败了。我希望她明白，这一回她是给彻底逐出阵地了。”话音未落，他听得身后有脚步声，回头一看，瓦拉奇娅已站在那里，他那条胳膊几乎来不及放下。
@@ -209,7 +196,6 @@ A couple of days after this Miss Spalding found that it was absolutely necessary
 这之后两三天，斯波尔丁小姐发现，她非得把自己的处境向诺拉说明白不可了。
 
 ===Original===
-
 She had left Nora with the purpose of performing a very high-minded action, of sacrificing herself for the sake of her lover, of giving up all her golden prospects, and of becoming once again the bosom friend of Wallachia Petrie, with this simple consolation for her future life﻿—that she had refused to marry an English nobleman because the English nobleman’s condition was unsuited to her. It would have been an episode in female life in which pride might be taken;﻿—but all that was now changed. She had made her little attempt﻿—had made it, as she felt, in a very languid manner, and had found herself treated as a child for doing so. Of course she was happy in her ill success; of course she would have been brokenhearted had she succeeded. But, nevertheless, she was somewhat lowered in her own esteem, and it was necessary that she should acknowledge the truth to the friend whom she had consulted. A day or two had passed before she found herself alone with Nora, but when she did so she confessed her failure at once.
 “You told him all, then?” said Nora.
 “Oh yes, I told him all. That is, I could not really tell him. When the moment came I had no words.”
@@ -225,7 +211,6 @@ She had left Nora with the purpose of performing a very high-minded action, of s
 “Poor Wally! She says nothing, but she thinks that I am a castaway and a recreant. I am a recreant, I know;﻿—but yet I think that I was right. I know I could not help myself.”
 
 ===Chinese===
-
 她离开诺拉时，原是要去办一件极高尚的事，为情人牺牲自己，撇下满眼黄金的前程，重新做回瓦拉奇娅·佩特里的知心朋友，往后余生只揣着一味安慰——她拒绝嫁一位英国贵族，因为那英国贵族的身份于她不合。这本可以成为女性生涯里一桩足以自豪的插曲；——如今全变了。她小小地试了一回——照她自己的感觉，试得有气无力——却发现自己被当孩子打发了。她败得当然快活；她若胜了，心早碎了。话虽如此，她对自己的看重到底矮了一截，非得向她请教过的那位朋友承认实情不可。过了一两天她才得同诺拉独处；一得着机会，她当即认了输。
 “那你把话都说了？”诺拉说。
 “哦，说了，全说了。或者说，实在没说出口。时辰一到，我没了词儿。”
@@ -241,7 +226,6 @@ She had left Nora with the purpose of performing a very high-minded action, of s
 “可怜的瓦莉！她不说什么，只当我是个堕落的人、一个叛徒。叛徒，我是的，我知道；——可我仍旧想，我没有错。我知道，我由不得自己。”
 
 ===Original===
-
 “Of course you were right, my dear,” said the sage Nora. “If you had the notion in your head, it was wise to get rid of it; but I knew how it would be when you spoke to him.”
 “You were not so weak when he came to you.”
 “That was altogether another thing. It was not arranged in heaven that I was to become his captive.”
@@ -250,7 +234,6 @@ After that Wallachia Petrie never again tried her influence on her former friend
 “There I am sure you wrong her,” said Caroline.
 
 ===Chinese===
-
 “你当然没有错，亲爱的，”睿智的诺拉说。“你脑子里既有那个念头，把它除掉就是明智；可你同他一开口，我就料到会是这个结局。”
 “他找上你的时候，你可不这么软弱。”
 “那完全是另一回事。上天没安排我做他的俘虏。”

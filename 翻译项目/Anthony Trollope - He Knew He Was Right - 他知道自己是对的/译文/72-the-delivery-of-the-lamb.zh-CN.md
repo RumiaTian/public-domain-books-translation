@@ -1,16 +1,13 @@
 ## LXXII The Delivery of the Lamb / 第七十二章 送羊腿
 ===Original===
-
 It is hoped that a certain quarter of lamb will not have been forgotten﻿—a quarter of lamb that was sent as a peace-offering from Exeter to Nuncombe Putney by the hands of Miss Stanbury’s Martha, not with purposes of corruption, not intended to buy back the allegiance of Dorothy﻿—folded delicately and temptingly in one of the best table napkins, with no idea of bribery, but sent as presents used to be sent of old in the trains of great ambassadors as signs of friendship and marks of true respect. Miss Stanbury was, no doubt, most anxious that her niece should return to her, but was not, herself, low spirited enough to conceive that a quarter of lamb could be efficacious in procuring such return. If it might be that Dorothy’s heart could be touched by mention of the weariness of her aunt’s solitary life; and if, therefore, she would return, it would be very well; but it could not be well so, unless the offer should come from Dorothy herself. All of which Martha had been made to understand by her mistress, considerable ingenuity having been exercised in the matter on each side.
 On her arrival at Lessboro’, Martha had hired a fly, and been driven out to Nuncombe Putney; but she felt, she knew not why, a dislike to be taken in her carriage to the door of the cottage; and was put down in the middle of the village, from whence she walked out to Mrs. Stanbury’s abode, with the basket upon her arm. It was a good half mile, and the lamb was heavy, for Miss Stanbury had suggested that a bottle of sherry should be put in under the napkin﻿—and Martha was becoming tired of her burden, when﻿—whom should she see on the road before her but Brooke Burgess! As she said herself afterwards, it immediately occurred to her, “that all the fat was in the fire.” Here had this young man come down, passing through Exeter without even a visit to Miss Stanbury, and had clandestinely sought out the young woman whom he wasn’t to marry; and here was the young woman herself flying in her aunt’s face, when one scratch of a pen might ruin them both! Martha entertained a sacred, awful, overcoming feeling about her mistress’s will.
 
 ===Chinese===
-
 但愿有一腿羊羔肉不曾被忘掉——那腿由斯坦伯里小姐的玛莎亲手从埃克塞特送到农库姆·普特尼的羔羊肉：不带收买的用意，不为赎回多萝西的归心——用一条上好的餐巾精致而诱人地包着，绝无贿赂之念，只是照古时大使出行随驾赠礼的老例，作友谊的凭证、真敬重的记号。斯坦伯里小姐无疑极盼侄女回到身边；可她自己还没有灰心到那个地步，会以为一腿羔羊肉便请得动那场回归。倘若提一提姑妈独居的冷清能动多萝西的心，她因此肯回来，很好；可若不是多萝西自己情愿，好也成不了好。这一切，玛莎都叫女主人给讲明白了；这上头两边的机巧都费了不少。
-到了莱斯伯罗，玛莎雇了一辆单马马车，坐到农库姆·普特尼；可她说不上为什么，不愿叫车把她赶到村舍门前，便在村子当中下了车，捥着篮子步行往斯坦伯里太太的住处去。足有半英里好走，羊腿又沉——斯坦伯里小姐嘱咐在餐巾底下再塞一瓶雪利——玛莎正对这份重担生倦，偏偏——路上迎面叫她看见了谁？布鲁克·伯吉斯！照她事后自己的说法，她当场想到的就是：“满锅的油全下火里了。”这位青年下来了，过埃克塞特连斯坦伯里小姐的门都不叩，偷偷摸摸来寻那位不许他娶的年轻小姐；而这位年轻小姐本人也正顶着姑妈干，一笔一划就够断送他们两个！玛莎对女主人的遗嘱，怀着一种神圣的、可畏的、压倒一切的感情。
+到了莱斯伯罗，玛莎雇了一辆单马马车，坐到农库姆·普特尼；可她说不上为什么，不愿叫车把她赶到村舍门前，便在村子当中下了车，挎着篮子步行往斯坦伯里太太的住处去。足有半英里好走，羊腿又沉——斯坦伯里小姐嘱咐在餐巾底下再塞一瓶雪利——玛莎正对这份重担生倦，偏偏——路上迎面叫她看见了谁？布鲁克·伯吉斯！照她事后自己的说法，她当场想到的就是：“满锅的油全下火里了。”这位青年下来了，过埃克塞特连斯坦伯里小姐的门都不叩，偷偷摸摸来寻那位不许他娶的年轻小姐；而这位年轻小姐本人也正顶着姑妈干，一笔一划就够断送他们两个！玛莎对女主人的遗嘱，怀着一种神圣的、可畏的、压倒一切的感情。
 
 ===Original===
-
 That she was to have something herself she supposed, and her anxiety was not on that score; but she had heard so much about it, had realised so fully the great power which Miss Stanbury possessed, and had had her own feelings so rudely invaded by alterations in Miss Stanbury’s plans, that she had come to entertain an idea that all persons around her should continually bear that will in their memory. Hugh had undoubtedly been her favourite, and, could Martha have dictated the will herself, she would still have made Hugh the heir; but she had realised the resolution of her mistress so far as to confess that the bulk of the property was to go back to a Burgess. But there were very many Burgesses; and here was the one who had been selected flying in the very face of the testatrix! What was to be done? Were she to go back and not tell her mistress that she had seen Brooke Burgess at Nuncombe then﻿—should the fact be found out﻿—would the devoted anger of Miss Stanbury fall upon her own head? It would be absolutely necessary that she should tell the story, let the consequences be what they might;﻿—but the consequences, probably, would be very dreadful. “Mr. Brooke, that is not you?” she said, as she came up to him, putting her basket down in the middle of the dusty road.
 “Then who can it be?” said Brooke, giving her his hand to shake.
 “But what do bring you here, Mr. Brooke? Goodness me, what will missus say?”
@@ -18,7 +15,6 @@ That she was to have something herself she supposed, and her anxiety was not on 
 “But I ain’t﻿—the least in the world,” said Brooke.
 
 ===Chinese===
-
 她自己分得一份，这她想得到；她的焦虑不在这一头。可关于那份遗嘱她听得太多，斯坦伯里小姐手中的大权她体味得太透，她自己的一颗心又曾被斯坦伯里小姐改计划的专断粗暴地犯过，以至于她形成一个观念：凡她周围的人，都该把那份遗嘱时时放在心上。休一向是她心尖上的人；倘若遗嘱能由玛莎口授，她仍旧立休做继承人；可女主人的决心她体味得够透，早已承认：产业的主体要回到一个伯吉斯手里。可伯吉斯多着呢；而被选中的这一位，偏偏正顶着立遗嘱人的面干！怎么办？她若回去不提在农库姆·普特尼见了布鲁克·伯吉斯——日后事情露了——斯坦伯里小姐那股腾腾的怒火，岂不落到她自己头上？看来这故事非讲不可，管它后果如何；——而后果多半可怕得很。“布鲁克先生，那不是您么？”她走到他跟前，把篮子撇在满是尘土的路当间。
 “不然能是谁？”布鲁克伸出手来同她握。
 “可您跑这儿来干什么，布鲁克先生？老天爷，太太会怎么说？”
@@ -26,7 +22,6 @@ That she was to have something herself she supposed, and her anxiety was not on 
 “可我一点也不——顶小的一点也不。”布鲁克说。
 
 ===Original===
-
 Then Martha took up her basket, and went on to the cottage, which had been close in sight during their conversation in the road. She felt angry with Dorothy. In such matters a woman is always angry with the woman﻿—who has probably been quite passive, and rarely with the man, who is ever the real transgressor. Having a man down after her at Nuncombe Putney! It had never struck Martha as very horrible that Brooke Burgess should fall in love with Dorothy in the city;﻿—but this meeting, in the remoteness of the country, out of sight even of the village, was almost indecent; and all, too, with Miss Stanbury’s will just, as one might say, on the balance! Dorothy ought to have buried herself rather than have allowed Brooke to see her at Nuncombe Putney; and Dorothy’s mother and Priscilla must be worse. She trudged on, however, with her lamb, and soon found herself in the presence of the three ladies.
 “What﻿—Martha!” said Dorothy.
 “Yes, miss﻿—here I am. I’d have been here half-an-hour ago amost, if I hadn’t been stopped on the road.”
@@ -39,7 +34,6 @@ Martha perceived at once that Dorothy was quite radiant. She told her mistress t
 Martha, when she was thus asked directly for congratulation, hardly knew at once how to express herself. Being fully aware of Miss Stanbury’s objection to the marriage, she could not venture to express her approbation of it. It was very improper, in Martha’s mind, that any young woman should have a follower, when the “missus” didn’t approve of it. She understood well enough that, in that matter of followers, privileges are allowed to young ladies which are not accorded to maid servants.
 
 ===Chinese===
-
 随后玛莎提起篮子，往村舍去；两人路上说话时，村舍一直望得见。她生多萝西的气。这类事上，女人总是生女人的气——那多半全然被动的女人——难得生男人的气，尽管男人才是真罪人。弄个男人追到农库姆·普特尼来！布鲁克·伯吉斯在城里爱上多萝西，玛莎从不觉得怎样了不得；——可这乡野的相逢，连村子都望不见，几乎有失体统；何况——不妨说——斯坦伯里小姐的遗嘱正悬在天平上！多萝西宁可把自己埋了，也不该容布鲁克在农库姆·普特尼见着她；多萝西的母亲同普丽西拉更是不堪。可她挎着羊腿还是往前走，不多时就站到三位女士面前了。
 “怎么——玛莎！”多萝西说。
 “是，小姐——我来了。要不是路上叫人拦住，半点钟前就到了。”
@@ -52,35 +46,30 @@ Martha, when she was thus asked directly for congratulation, hardly knew at once
 玛莎被人当面讨喜，一时竟不知怎么开口。斯坦伯里小姐既反对这桩婚事，她就不敢露一点赞成。在玛莎心里，“太太”不点头的相好，哪家年轻小姐也不该有。这个她懂得透彻：相好这一门，年轻小姐享受的特权，女仆是沾不着的。
 
 ===Original===
-
 A young lady may do things﻿—have young men to walk and talk with them, to dance with them and embrace them, and perhaps even more than this﻿—when for half so much a young woman would be turned into the streets without a character. Martha knew all this, and knew also that Miss Dorothy, though her mother lived in a very little cottage, was not altogether debarred, in the matter of followers, from the privileges of a lady. But yet Miss Dorothy’s position was so very peculiar! Look at that will﻿—or, rather, at that embryo will, which might be made any day, which now probably would be made, and which might affect them both so terribly! People who have not got money should not fly in the face of those who have. Such at least was Martha’s opinion very strongly. How could she congratulate Miss Dorothy under the existing circumstances? “I do hope you will be happy, miss;﻿—that you knows,” said Martha, in her difficulty. “And now, ma’am;﻿—miss, I mean,” she added, correcting herself, in obedience to Miss Stanbury’s direct orders about the present﻿—“missus has just sent me over with a bit of lamb, and a letter as is here in the basket, and to ask how you is﻿—and the other ladies.”
 “We are very much obliged,” said Mrs. Stanbury, who had not understood the point of Martha’s speech.
 “My sister is, I’m sure,” said Priscilla, who had understood it.
 Dorothy had taken the letter, and had gone aside with it, and was reading it very carefully. It touched her nearly, and there had come tears into both her eyes, as she dwelt upon it. There was something in her aunt’s allusion to the condition of unmarried women which came home to her especially. She knew her aunt’s past history, and now she knew, or hoped that she knew, something of her own future destiny. Her aunt was desolate, whereas upon her the world smiled most benignly. Brooke had just informed her that he intended to make her his wife as speedily as possible﻿—with her aunt’s consent if possible, but if not, then without it. He had ridiculed the idea of his being stopped by Miss Stanbury’s threats, and had said all this in such fashion that even Priscilla herself had only listened and obeyed. He had spoken not a word of his own income, and none of them had dreamed even of asking him a question. He had been as a god in the little cottage, and all of them had been ready to fall down and worship him. Mrs.
 
 ===Chinese===
-
-年轻小姐可以行事——同青年男子散步谈天，同他们跳舞、搂抱，兴许还不止——搁在女仆身上，一半也就攍出大门、坏了名声。玛莎全懂；也懂得多萝西小姐虽住着一所顶小的村舍，论相好的特权，到底没被取消小姐的份。可多萝西小姐的处境又太特别！想想那份遗嘱——不如说那份随时可以立的胚胎遗嘱，如今多半真会立下，又会那样可怕地牵动她们两个！没钱的人不该顶撞有钱的人。至少玛莎的见解顶死这一条。眼下的局面，她怎么给多萝西小姐道喜？“我一心盼您快活，小姐；——这是实心话。”玛莎临着难处说。“如今，太太——小姐，我是说，”她改口道，遵着斯坦伯里小姐关于称呼的明令——“太太打发我送一腿羊肉过来，篮子里还有封信，问您好——还有各位女士好。”
+年轻小姐可以行事——同青年男子散步谈天，同他们跳舞、搂抱，兴许还不止——搁在女仆身上，一半也就撵出大门、坏了名声。玛莎全懂；也懂得多萝西小姐虽住着一所顶小的村舍，论相好的特权，到底没被取消小姐的份。可多萝西小姐的处境又太特别！想想那份遗嘱——不如说那份随时可以立的胚胎遗嘱，如今多半真会立下，又会那样可怕地牵动她们两个！没钱的人不该顶撞有钱的人。至少玛莎的见解顶死这一条。眼下的局面，她怎么给多萝西小姐道喜？“我一心盼您快活，小姐；——这是实心话。”玛莎临着难处说。“如今，太太——小姐，我是说，”她改口道，遵着斯坦伯里小姐关于称呼的明令——“太太打发我送一腿羊肉过来，篮子里还有封信，问您好——还有各位女士好。”
 “多谢了。”斯坦伯里太太说；玛莎话里的机关她没听出来。
-“我姐姐才要多谢呢。”普丽西拉说；她听出来了。
+“我妹妹才要多谢呢。”普丽西拉说；她听出来了。
 多萝西拿了信，走开去，一字一字细读。信贴着她的心；读到细处，两眼都含了泪。姑妈提到老姑娘境况的那一段，于她格外切肤。姑妈的往事她知道；如今，自己的来日她也知道——或自以为知道——了。姑妈凄凉孤零；而这个世界，对她多萝西笑得正慈。布鲁克刚向她宣布：他要尽早娶她——姑妈肯，顶好；不肯，也没有姑妈的肯。他嘲笑斯坦伯里小姐的恐吓拦得住他这个念头；他讲这一切的气派，连普丽西拉都只有听着照办的份。他自己进项多少，一字未提；她们里头，连做梦也没人问他一句。他在小村舍里俨然一尊神，个个都预备伏下去拜。斯
 
 ===Original===
-
 Stanbury had not known how to treat him with sufficient deference, and, at the same time, with sufficient affection. He had kissed them all round, and Priscilla had felt an elation which was hardly intelligible to herself. Dorothy, who was so much honoured, had come to enjoy a status in her mother’s estimation very different from that which she had previously possessed, and had grown to be quite beautiful in her mother’s eyes.
 There was once a family of three ancient maiden ladies, much respected and loved in the town in which they lived. Their manners of life were well known among their friends, and excited no surprise; but a stranger to the locality once asked of the elder why Miss Matilda, the younger, always went first out of the room? “Matilda once had an offer of marriage,” said the dear simple old lady, who had never been so graced, and who felt that such an episode in life was quite sufficient to bestow brevet rank. It was believed by Mrs. Stanbury that Dorothy’s honours would be carried further than those of Miss Matilda, but there was much of the same feeling in the bosom of the mother towards the fortunate daughter, who, in the eyes of a man, had seemed goodly enough to be his wife.
 With this swelling happiness round her heart, Dorothy read her aunt’s letter, and was infinitely softened. “I had gotten somehow to love to see your pretty face.” Dorothy had thought little enough of her own beauty, but she liked being told by her aunt that her face had been found to be pretty. “I am very desolate and solitary here,” her aunt said; and then had come those words about the state of maiden women;﻿—and then those other words, about women’s duties, and her aunt’s prayer on her behalf. “Dear Dorothy, be not such an one.” She held the letter to her lips and to her bosom, and could hardly continue its perusal because of her tears. Such prayers from the aged addressed to the young are generally held in light esteem, but this adjuration was valued by the girl to whom it was addressed. She put together the invitation﻿—or rather the permission accorded to her, to make a visit to Exeter﻿—and the intimation in the postscript that Martha knew her mistress’s mind; and then she returned to the sitting-room, in which Martha was still seated with her mother, and took the old servant apart. “Martha,” she said, “is my aunt happy now?”
 “Well﻿—miss.”
 
 ===Chinese===
-
 坦伯里太太简直不知怎样待他才又够敬、又够亲。他把她们挨个儿亲了个遍；普丽西拉心头升起一阵自己都说不清的得意。这样受抬举的多萝西，在母亲眼里挣下的身份同从前大不相同，出落得简直美了。
 从前有一家三位老小姐，在所居的镇上极受敬爱。她们的生活做派，朋友们烂熟，无人诧异；可有个外乡人一次问那位大姐：小的那位玛蒂尔达小姐，为什么出屋总走在头里？“玛蒂尔达受过一回求婚。”那位可爱的老实老太太说——她自己不曾享过这份荣耀，觉得人生有这样一段经历，尽够挣一个荣誉加衔。斯坦伯里太太相信多萝西的荣衔会比玛蒂尔达小姐的更进一层；可做母亲的胸中，对那在男人眼里标致得配做他妻子的幸运女儿，怀的正是同一种情。
 胸中涨满这一团幸福，多萝西读着姑妈的信，软到了十分。“我不知怎么竟爱看你那张俏脸了。”自己的相貌，多萝西一向少想；可姑妈说她那张脸被看着俏，她爱听。“我在这儿冷清孤零得很。”姑妈说；随后是关于老姑娘境况的那些话；——再随后，是关于女人本分的话，和姑妈替她做的祷告。“亲爱的多萝西，别做那样的人。”她把信贴上嘴唇、贴上胸口，泪眼迷离，几乎读不下去。年长者对年轻人的这等祷告，世人向来看得轻；可这一番叮嘱，收信的姑娘视若珍宝。她把信中的邀请——不如说准她去埃克塞特小住的许可——同附言里“玛莎知道太太的心思”那句暗示并在一处想；随后她回到客厅——玛莎还陪母亲坐在那里——把老仆人拉到一边。“玛莎，”她说，“我姑妈如今快活么？”
 “呃——小姐。”
 
 ===Original===
-
 “She is strong again; is she not?”
 “Sir Peter says she is getting well; and Mr. Martin﻿—; but Mr. Martin isn’t much account.”
 “She eats and drinks again?”
@@ -105,7 +94,6 @@ With this swelling happiness round her heart, Dorothy read her aunt’s letter, 
 Martha’s reserve was at last broken down, and she expressed herself in strong language. There was nothing on earth her mistress wanted so much as to have her favourite niece back again. Martha acknowledged that there were great difficulties about Brooke Burgess, and she did not see her way clearly through them. Dorothy declared her purpose of telling her aunt boldly﻿—at once. Martha shook her head, admiring the honesty and courage, but doubting the result.
 
 ===Chinese===
-
 “她又硬朗了；是不是？”
 “彼得爵士说她见好；马丁先生也——；可马丁先生算不得什么。”
 “她又吃又喝了？”
@@ -130,7 +118,6 @@ Martha’s reserve was at last broken down, and she expressed herself in strong 
 玛莎的保留终于垮了，话说得斩钉截铁。天底下她太太最想要的，就是把心疼的侄女接回去。玛莎承认：布鲁克·伯吉斯这一节难处很大，她也看不出一条明路。多萝西宣布她的主意：大胆告诉姑妈——立刻。玛莎摇头，佩服这份诚实和胆量，不信这个结果。
 
 ===Original===
-
 She understood better than did anyone else the peculiarity of mind which made her mistress specially anxious that none of the Stanbury family should enjoy any portion of the Burgess money, beyond that which she herself had saved out of the income. There had been moments in which Martha had hoped that this prejudice might be overcome in favour of Hugh; but it had become stronger as the old woman grew to be older and more feeble﻿—and it was believed now to be settled as Fate. “She’d sooner give it all to old Barty over the way,” Martha had once said, “than let it go to her own kith and kin. And if she do hate any human creature, she do hate Barty Burgess.” She assented, however, to Dorothy’s proposal; and, though Mrs. Stanbury and Priscilla were astounded by the precipitancy of the measure they did not attempt to oppose it.
 “And what am I to do?” said Brooke, when he was told.
 “You’ll come tomorrow, of course,” said Dorothy.
@@ -148,7 +135,6 @@ She understood better than did anyone else the peculiarity of mind which made he
 “You are such a goose, Brooke. It will be May almost tomorrow. I shall be such a poor wife for you, Brooke. As for getting my things ready, I shall not bring hardly any things at all.
 
 ===Chinese===
-
 天下没有人比她更懂得她太太那副心性的特别之处：她一心要叫斯坦伯里家任何人不得沾伯吉斯家钱财的一丝一毫——她自己从进项里省下的除外。有过一些时刻，玛莎指望这份偏见会为休网开一面；可老妇人越老越衰，这偏见也越铸越硬——如今公认已铸得同命数一样。“她宁可把一切都给了对门的巴蒂老先生，”玛莎有一回说，“也不给自己的亲骨肉。她当真恨哪个人，恨的就是巴蒂·伯吉斯。”可她还是赞许多萝西的提议；斯坦伯里太太同普丽西拉虽被这措施的急惊吓了一跳，却不曾拦。
 “那我干什么呢？”布鲁克听说后问。
 “你明天自然来。”多萝西说。
@@ -166,7 +152,6 @@ She understood better than did anyone else the peculiarity of mind which made he
 “你这只呆鹅，布鲁克。明天差不多就是五月了。我做你的太太，怕要多寒碜有多寒碜。置嫁妆什么的，我几乎一件也带不来。
 
 ===Original===
-
 Have you thought what it is to take a body so very poor?”
 “I own I haven’t thought as much about it, Dolly﻿—as I ought to have done, perhaps.”
 “It is too late now, Brooke.”
@@ -177,7 +162,6 @@ In the afternoon Martha and Dorothy started together for Exeter, Brooke and Pris
 “Yes;﻿—at once. As soon after I get there as possible.”
 
 ===Chinese===
-
 你想过娶一个这么穷的人是什么滋味么？”
 “我承认没想到那么多，多莉——兴许本该多想想。”
 “如今也晚了，布鲁克。”

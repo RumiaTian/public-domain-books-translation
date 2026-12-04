@@ -6053,7 +6053,7 @@ Never will King Hettel dare for your harm to seek you
 Within my land and kingdom; it were a wrong to me from hence to take you.”
 
 ===Chinese===
-威严的哈根对流人们说道：
+威严的哈根对流亡者们说道：
 「照我吩咐的去做，你们便有了家。
 黑特尔王绝不敢为加害你们，
 而闯入我的国土与王国；若从我这儿把你们夺走，那便是对我的亏负。」
@@ -6963,7 +6963,7 @@ Thanks to him were given
 ===Chinese===
 听他唱这样的歌。
 他这是要取悦何人？
-我这愚顽的侄子，
+我这愚顽的外甥，
 究竟执意为谁唱起这等无谓的晨歌？」
 
 ===Original===
@@ -14184,7 +14184,7 @@ Before they yet had spoken
 他们还未及向那
 美丽年轻的少女开口，
 她的忧伤，
-友们早已看在眼里。
+友人们早已看在眼里。
 
 ===Original===
  The lady had been longing
@@ -15937,7 +15937,7 @@ Now at Hartmut’s bidding
  her and her mother both it well might gladden.
 
 ===Chinese===
-他们向他母女传话：
+他们向她们母女传话：
 说若肯将少女许嫁、
 又看得上他这个人，
 母女二人尽可欢喜。
@@ -16407,7 +16407,7 @@ At those sent there by Hartmut
 ===Chinese===
 黑特尔的部众对着
 哈特穆特遣来的使者冷笑，
-说这些人对于他们的
+说他们对哈特穆特的
 轻蔑与怒火全不在乎：
 
 ===Original===
@@ -20002,7 +20002,7 @@ Wâ-te, fearing sorely,
 
 ===Chinese===
 在那风暴般的鏖战中，
-他曾以勇力护佑她的儿郎；
+他的勇力未能护好她的儿郎；
 可这般守护她夫君的人，
 不敢指望轻易求得她的宽谅。
 
@@ -21618,7 +21618,7 @@ Then spake the mother, Gerlind,
 
 ===Chinese===
 我们这般高贵的年轻王子，
-将她搂入臂弯？
+将他搂入臂弯？
 论身份他配得上她，
 她拥这位夫君为伴，永不会懊悔。」
 
@@ -26785,9 +26785,9 @@ Then said Gudrun, in sorrow:
  to stand without our shoes will us be killing.”
 
 ===Chinese===
-除非您现在肯开恩，
-我们都要被死亡击倒；
-请别派我们去洗衣；
+除非您存心要我们
+被死亡击倒，
+否则请别派我们去洗衣；
 赤着脚立在那里，会要了我们的命。」
 
 ===Original===
@@ -27707,7 +27707,7 @@ When now Gudrun, who listened,
 ===Chinese===
 因为倘若真有这般际遇，
 她确实会喜出望外，
-在他身上认出一位兄长，
+在他身上认出一位弟弟，
 那她的烦忧便会终止，愁苦也将了结。
 
 ===Original===
@@ -28020,7 +28020,7 @@ Then the youthful Ortwin
 他们竟容你独自一人
 在海滨洗衣？
 纵然他们在此称你为王后，
-这名号也带给你半点好处。」
+这名号也带不给你半点好处。」
 
 ===Original===
 Shedding tears, she answered:
@@ -28175,7 +28175,7 @@ Then said the downcast maiden:
 ===Chinese===
 沮丧的少女说道：
 「我究竟哪里对不住你，
-我最亲爱的兄长奥特温？
+我最亲爱的弟弟奥特温？
 在我身上可从未见过
 
 ===Original===
@@ -29531,7 +29531,7 @@ Then did Hartmut leave her.
 ===Chinese===
 出身高贵贵妇的心愿，
 他们都奉命妥善照应；
-她想要什么饮食：
+饮食一样也不短缺：
 众人忙不迭地把她所需的一切奉上。
 
 ===Original===
@@ -30079,7 +30079,7 @@ The word was told to others,
 ===Chinese===
 「且听听事情的经过，
 奇事如今开始了：
-古德伦，我那失散已久的妹妹，
+古德伦，我那失散已久的姐姐，
 我当真已经见到，
 
 ===Original===
@@ -31732,7 +31732,7 @@ Down upon young Ortwin
 他的战马猛地前跃，
 直撞向勇猛的奥特温。
 两人的长矛同时压低；
-矛击之下，甲胄上进闪出火光。
+矛击之下，甲胄上迸闪出火光。
 
 ===Original===
 No thrust against the other
@@ -33811,7 +33811,7 @@ Then he smote King Herwic
 ===Original===
 The Hegelings obtain possession of the castle, and spare neither old nor young. Ortrun seeks refuge with Gudrun, and Gerlind also implores her protection, but she is recognized and killed by Wâ-te. The Hegeling army devastate the land: Hartmut and Ortrun are held captive.
 ===Chinese===
-@@@黑格林人（Hegeling）攻占了城堡，老幼一概不留。奥特龙（Ortrun）投奔古德伦（Gudrun）寻求庇护，格尔林德（Gerlind）也哀求她的保护，却被认了出来，死于瓦特（Wâ-te）之手。黑格林大军蹂躏全境：哈特穆特（Hartmut）与奥特龙沦为囚虏。
+黑格林人（Hegeling）攻占了城堡，老幼一概不留。奥特龙（Ortrun）投奔古德伦（Gudrun）寻求庇护，格尔林德（Gerlind）也哀求她的保护，却被认了出来，死于瓦特（Wâ-te）之手。黑格林大军蹂躏全境：哈特穆特（Hartmut）与奥特龙沦为囚虏。
 
 ===Original===
 Wâ-te loud was storming;
@@ -34336,8 +34336,8 @@ Gudrun in anger answered:
  Not much do I care either
  whether for you it now goes ill or rightly.
 ===Chinese===
-你们可曾为此流过几滴泪，
-可曾把这事放在心上。
+你几乎不曾为此流过泪，
+也几乎没把这事放在心上。
 如今我也不大在乎
 你的境遇是凶是吉。
 
@@ -36118,7 +36118,7 @@ Then Ortwin went with his sister
  never this forget﻿—
 
 ===Chinese===
-随后奥特温与妹妹一同
+随后奥特温与姐姐一同
 来到希尔达的座前。
 她说道：「我最亲爱的母亲，
 这一点永莫忘记——
@@ -36671,7 +36671,7 @@ Ortwin, lord of Ortland,
 
 ===Chinese===
 奥特兰之主奥特温
-匆匆赶往妹妹的闺阁：
+匆匆赶往姐姐的闺阁：
 许多少女正陪她坐在那里，
 一齐向他表示欢迎。
 

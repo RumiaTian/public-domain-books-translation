@@ -60,7 +60,7 @@ All the agony, the hopelessness, the love, the passion of those last few months 
 ===Chinese===
 “‘曾经是’？”他的手抓住自己的胸口，像被一阵致命的痉挛攫住。“你为什么说‘曾经是’？”
 
-因为我刚从陈尸所来，她躺在那里，死了。
+“因为我刚从陈尸所来，她躺在那里，死了。”
 
 “不，不，”他唇间发出一声低低的哀号，“那不是她；那是另一个女人，也许像她，可不是她。”
 

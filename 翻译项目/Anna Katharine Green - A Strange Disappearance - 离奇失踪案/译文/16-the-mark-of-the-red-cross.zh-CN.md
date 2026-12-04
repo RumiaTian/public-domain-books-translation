@@ -20,7 +20,7 @@ I don’t remember now whether in my account of the visit I paid to the Schoenma
 
 这么简单的一件事，里头到底有什么，竟能叫我悚然一惊，急急记起一两桩早已淡忘的旧事；而这几桩事一旦回到心头，又牵出一串思绪，直通到那两个亡命窃贼的查获与就擒？我这就讲给您听。
 
-我如今记不清了：先前讲述我去佛蒙特舍恩马克家造访的那一段时，可曾告诉过您，我曾在他们一扇门的门板上，注意到一个用笔涂画的红十字。当时这似乎是桩小事，在我心里几乎没留下什么印象；若不是恰在满脑子都是舍恩马克一家的时候撞见了方才那段粉笔，我多半一辈子再想不起它来。可是此刻它连同另一桩淡忘的事实——几天前，我寓所的女主人曾告诉我，说住在我头顶上的那几口人（我记得她说的是两个男人和一个姑娘）颇叫她头疼，只是他们给钱爽快，她不忍撵他们走——一起想了起来，便在我心头唤起一团模糊的疑云，引着我走回方才恍恍惚惚想去开的那扇门前，细细端详。
+我如今记不清了：先前讲述我去佛蒙特舍恩马克家造访的那一段时，可曾告诉过您，我曾在他们一扇门的门板上，注意到一个用粉笔涂画的红十字。当时这似乎是桩小事，在我心里几乎没留下什么印象；若不是恰在满脑子都是舍恩马克一家的时候撞见了方才那段粉笔，我多半一辈子再想不起它来。可是此刻它连同另一桩淡忘的事实——几天前，我寓所的女主人曾告诉我，说住在我头顶上的那几口人（我记得她说的是两个男人和一个姑娘）颇叫她头疼，只是他们给钱爽快，她不忍撵他们走——一起想了起来，便在我心头唤起一团模糊的疑云，引着我走回方才恍恍惚惚想去开的那扇门前，细细端详。
 
 ===Original===
 It was plain and white, rather ruder of make than those below, but offering no inducements for prolonged scrutiny. But not so with the one that stood at right angles to it on the left. Full in the centre of that, I beheld distinctly scrawled, probably with the very piece of chalk I then held, a red cross precisely similar in outline to the one I had seen a few days before on the panel of the Schoenmakers’ door at Granby.
@@ -42,7 +42,7 @@ With the breaking of day I was upon my feet. A rude step had gone up the stairs 
 
 天方破晓我便下了床。几分钟前有一阵沉重的脚步上了楼，我浑身警醒，正要跟上；转念一想，最稳妥的办法还是先去探探房东太太的口风，弄清楚我打交道的是什么路数的人物。清晨时分她已在厨房里忙起家务，我把她从厨房里请出来，引到一个僻静角落，问了我的话。她回答起来毫无遮拦。我住她这里的短短日子，她已对我生出一片天真的好感——这份软弱，我自己恐怕也得担一半不是——正巴不得把她的一肚子苦水倒进我这只同情的耳朵。原来那两个男人在她就是一桩苦恼，尽管他们仔细供给的钱财颇可人心。他们不光成天守在屋里——总有那么一个，叼着他的旧烟斗，把墙壁熏得乌黑——而且模样寒酸，又把那姑娘拘得那么紧；偶或出门，回来的时辰又荒唐得闻所未闻。这足够把她逼疯；可是那钱，那*钱*——
 
-「是了，」我说，「我明白；有这钱，您就该把您说的这些小小不痛快都看开才是。做房东太太的，没有耐性还成什么。」我劝她千万莫撵他们走。
+“是了，”我说，“我明白；有这钱，您就该把您说的这些小小不痛快都看开才是。做房东太太的，没有耐性还成什么。”我劝她千万莫撵他们走。
 
 ===Original===
 “But the girl,” she went on, “so nice, so quiet, so sick-looking! I cannot stand it to see her cooped up in that small room, always watched over by one or both of those burly wretches. The old man says she is his daughter and she does not deny it, but I would as soon think of that little rosy child you see cooing in the window over the way, belonging to the beggar going in at the gate, as of her with her ladylike ways having any connection with him and his rough-acting son. You ought to see her﻿—”
@@ -56,9 +56,9 @@ She was duly impressed and easily persuaded to second all my operations as far a
 Behold me, then, by noon of that same day domiciled in an apartment next to the one whose door bore that scarlet sign which had aroused within me such feverish hopes the night before. Clad in the seedy garments of a broken down French artist whose acquaintance I had once made, with something of his air and general appearance and with a few of his wretched daubs hung about on the whitewashed wall, I commenced with every prospect of success as I thought, that quiet espionage of the hall and its inhabitants which I considered necessary to a proper attainment of the end I had in view.
 
 ===Chinese===
-「可那姑娘，」她接着说，「那样好，那样安静，那副病容！眼见她关在那间小屋里，日日夜夜由那两个恶棍中的一个或两个守着，我实在看不下去。老头子说她是他的女儿，她也不否认；可要我信她那副大家闺秀的气派同他和他那粗野的儿子有什么干系，还不如叫我相信街对面窗口里咿呀逗人的那个红喷喷的小娃娃，是正进门去的那个叫花子的种呢。您真该去看看她——」
+“可那姑娘，”她接着说，“那样好，那样安静，那副病容！眼见她关在那间小屋里，日日夜夜由那两个恶棍中的一个或两个守着，我实在看不下去。老头子说她是他的女儿，她也不否认；可要我信她那副大家闺秀的气派同他和他那粗野的儿子有什么干系，还不如叫我相信街对面窗口里咿呀逗人的那个红喷喷的小娃娃，是正进门去的那个叫花子的种呢。您真该去看看她——”
 
-「这正是我要做的。」我插嘴道。「倒不是因为您把她的好处数说得动了我的心，」我忙着补上一句，「而是因为，倘若我没有弄错，她是一位悬了重赏寻访搭救的女子。」
+“这正是我要做的。”我插嘴道。“倒不是因为您把她的好处数说得动了我的心，”我忙着补上一句，“而是因为，倘若我没有弄错，她是一位悬了重赏寻访搭救的女子。”
 
 我也不再遮掩，径直向眼前这位大吃一惊的太太挑明：我并非她一向认定的那个失了业、每日出门寻差事的文书，而是本市警察中的一员。
 
@@ -82,9 +82,9 @@ I was yet bent over my work when she paused before me. The fact is I did not dar
 
 果然不出所料，我才咳足了三轮，隔壁的门猛地拉开，一个粗嗓子吼道：
 
-「是谁在这儿穷折腾？你要不赶快收了那要命的动静——」
+“是谁在这儿穷折腾？你要不赶快收了那要命的动静——”
 
-一个柔和的声音拦住了他，他缩了回去。「我去看看。」那温存的嗓音说道。走出来的正是卢特拉·布莱克——不等她裙裾挪出门槛，我已认出是她——她走进楼道，站到了我跟前。
+一个柔和的声音拦住了他，他缩了回去。“我去看看。”那温存的嗓音说道。走出来的正是卢特拉·布莱克——不等她裙裾挪出门槛，我已认出是她——她走进楼道，站到了我跟前。
 
 她在我面前停下时，我还弓身做着我的活计。实情是我不敢抬头；这一刻于我干系太大。
 
@@ -100,15 +100,15 @@ What is there in some women’s look, some women’s touch that more than all be
 “You are veree kind, veree good,” I murmured, half ashamed of my disguise, though it was assumed for the purpose of rescuing her. “Your sympathy goes to my heart.” Then as a deep growl of impatience rose from the room at my side, I motioned her to go and not irritate the man who seemed to have such control over her.
 
 ===Chinese===
-「您咳得好凶。」她说，嗓音里带着那一种低低的同情，不由分说直透人心。「就没个法子治么？」
+“您咳得好凶。”她说，嗓音里带着那一种低低的同情，不由分说直透人心。“就没个法子治么？”
 
-我推开活计，一只手抹过眼睛（不必装，它自己就在抖），抬眼一望。「没有法子。」我摇着头说，「不过也不总这样凶。小姐，若搅扰了您，我告罪。」
+我推开活计，一只手抹过眼睛（不必装，它自己就在抖），抬眼一望。“没有法子。”我摇着头说，“不过也不总这样凶。小姐，若搅扰了您，我告罪。”
 
-她把紧紧裹在头上的一方披巾向后一掀，迈着从容轻滑的步子挨到我身旁。「我倒不嫌*扰*，是我父亲——他呢，有时脾气坏些；他若偶尔说话冲了您，您千万别放在心上。您病成这样，我心里难受。」
+她把紧紧裹在头上的一方披巾向后一掀，迈着从容轻滑的步子挨到我身旁。“我倒不嫌*扰*，是我父亲——他呢，有时脾气坏些；他若偶尔说话冲了您，您千万别放在心上。您病成这样，我心里难受。”
 
 有些女子的眼色、有些女子的触碰里，究竟藏着什么，竟能越过一切美貌，直取人心，把人心收伏。她立在我面前，一身深色粗呢衣裙，一条粗披巾，发辫编得素朴，通身上下不见妆点、不假雕饰；单凭那表情的力量、那举止里的魔力，她已是我生平所见最可爱的女子。
 
-「您客气得很，好得很。」我喃喃道，对自己的乔装几乎生出愧意，虽然这乔装原是为搭救她而设。「您的体恤，暖到我心窝里了。」这时我身旁那间屋里升起一声不耐烦的深吼，我便作势请她走开，别去招惹那个似乎把她辖制得死死的人。
+“您客气得很，好得很。”我喃喃道，对自己的乔装几乎生出愧意，虽然这乔装原是为搭救她而设。“您的体恤，暖到我心窝里了。”这时我身旁那间屋里升起一声不耐烦的深吼，我便作势请她走开，别去招惹那个似乎把她辖制得死死的人。
 
 ===Original===
 “In a minute,” answered she, “first tell me what you are making.”
@@ -122,11 +122,11 @@ And the lips which seemed to have grown stiff and cold with her misery, actually
 The nod which I gave her in return had the solemnity of a vow in it.
 
 ===Chinese===
-「再待一刻。」她答道，「先告诉我，您做的是什么。」
+“再待一刻。”她答道，“先告诉我，您做的是什么。”
 
 我便告诉了她；趁着讲述的工夫，又把我想让她知道、并想借她的口传到她父亲耳朵里的那些我那虚构身世的零碎，一点点漏了出来。她听得一脸温存的关切，不止一次朝我转过那只我所久闻的黑眼睛，眼里噙着泪——那泪一半是为我这个无赖，一半也是为她自己的隐痛。可那一声声吼越来越不耐烦，她只得赶快转身要走，临走还叮嘱了一句：
 
-「记着我的话：他们若说话冲撞了您，您不要烦恼。他们自己有时也闹得天响，今儿夜里您保准能见识到。」
+“记着我的话：他们若说话冲撞了您，您不要烦恼。他们自己有时也闹得天响，今儿夜里您保准能见识到。”
 
 那两片似乎已被苦难冻僵的唇，竟真软化成了一点近乎微笑的样子。
 
@@ -170,9 +170,9 @@ A smile that went through me like the cut of a knife, flashed for a moment on he
 
 如何把这些事实用起来，搭成一套成熟的行动计划，便成了课题。到某一天的正午，我自信课题已经解出；虽则我舍不得离开侦查的岗位，哪怕只是去一趟总部所需的那一两个钟头，也觉得难舍，却终究不得不去。我把连日来制成的小玩意收进一只备下的提篮，又发出一阵最后的咳嗽，那咳声空空洞洞，如出墓穴，激得隔壁房间咒骂了一声，深沉得像野兽的低吼；咳声还不肯罢休，终于把卢特拉引到了门口，她脸上带着那副怜悯的神情——无论我愿不愿意，那神情总要唤起我颊上的一阵发烧。
 
-「啊，先生，我怕您今天咳得厉害。哦，我明白了；您这是收拾好了要出门——」
+“啊，先生，我怕您今天咳得厉害。哦，我明白了；您这是收拾好了要出门——”
 
-「回来！」她离开的那间屋里，一个沉浊的声音横插进来。「那老流氓一开他那一门子破咳嗽，你就跑过去跟他啰嗦，你是什么意思？」
+“回来！”她离开的那间屋里，一个沉浊的声音横插进来。“那老流氓一开他那一门子破咳嗽，你就跑过去跟他啰嗦，你是什么意思？”
 
 一个微笑在她脸上一闪，却像一刀似的穿过我的身子。
 
@@ -188,15 +188,15 @@ A smile that went through me like the cut of a knife, flashed for a moment on he
 “What are you two talking about?” said he; “and what have you got in your basket there?” he continued with a stride forward that shook the floor.
 
 ===Chinese===
-「我父亲又犯他那烦躁性子了，」她说，「您还是走吧。愿您顺利。」她望着我那提篮，低声喃喃，眼里满是盼望。
+“我父亲又犯他那烦躁性子了，”她说，“您还是走吧。愿您顺利。”她望着我那提篮，低声喃喃，眼里满是盼望。
 
-「那是什么？」又一声雷似地灌进我们耳朵。「顺利？你们两个捣什么鬼？」我们听见一阵粗重的脚步逼来。
+“那是什么？”又一声雷似地灌进我们耳朵。“顺利？你们两个捣什么鬼？”我们听见一阵粗重的脚步逼来。
 
-「走吧，」她说，「您又弱又老；回来的时候，千万忍着些，别咳嗽。」她朝门口轻轻推了我一把。
+“走吧，”她说，“您又弱又老；回来的时候，千万忍着些，别咳嗽。”她朝门口轻轻推了我一把。
 
-「等我回来——」我刚开口，却不得不顿住；老舍恩马克这时已走到敞开的门口，站在那里朝我们皱眉而视，那副模样，叫我的心为她悬在了半空。
+“等我回来——”我刚开口，却不得不顿住；老舍恩马克这时已走到敞开的门口，站在那里朝我们皱眉而视，那副模样，叫我的心为她悬在了半空。
 
-「你们两个讲什么？」他说，「你篮子里装的又是什么？」他跨前一步，地板都震了震。
+“你们两个讲什么？”他说，“你篮子里装的又是什么？”他跨前一步，地板都震了震。
 
 ===Original===
 “Only some little toys that he has been making, and is now going out to sell,” was her low answer given with a quick deprecatory gesture such as I doubt if she ever used for herself.
@@ -210,13 +210,13 @@ He gave a deep growl and turned away. “If there was,” said he, “you know w
 I waited no longer than was necessary to carry my feeble and faltering steps appropriately down the stairs, to reach the floor below and gain the landlady’s presence.
 
 ===Chinese===
-「不过是他做的一些小玩意，如今要拿出去卖。」她低声答道，飞快地做了一个告罪的姿势——那样的姿势，我疑心她为自己也未必肯用。
+“不过是他做的一些小玩意，如今要拿出去卖。”她低声答道，飞快地做了一个告罪的姿势——那样的姿势，我疑心她为自己也未必肯用。
 
-「没有别的了么？」他用德语问，转向她的那只眼睛里燃着一团红光。
+“没有别的了么？”他用德语问，转向她的那只眼睛里燃着一团红光。
 
-「没有别的了。」她用同样的语言答道，「你可以信我。」
+“没有别的了。”她用同样的语言答道，“你可以信我。”
 
-他低吼一声，转过身去。「若有别的，」他说，「你知道会怎样。」那两个字一出，一阵狂乱的剧颤攫住了她，使她一时对身外的一切都浑然不觉；他却浑不理会，把一只沉重的手搭上她纤瘦的肩头，领着她出了房间。
+他低吼一声，转过身去。“若有别的，”他说，“你知道会怎样。”那两个字一出，一阵狂乱的剧颤攫住了她，使她一时对身外的一切都浑然不觉；他却浑不理会，把一只沉重的手搭上她纤瘦的肩头，领着她出了房间。
 
 我也只等了必要的工夫，便提着我那衰朽蹒跚的步子，像模像样地挪下楼梯，下到下面一层，来到房东太太跟前。
 
@@ -232,15 +232,15 @@ I found the latter in his own home and more than enthusiastic upon the subject.
 “Well,” said he after I had informed him of the discoveries I had made, “the fates seem to prosper you in this. *I* have not received an inkling of light upon the matter since I parted from you at Mr. Blake’s house. By the way I saw that gentleman this morning and I tell you we will find him a grateful man if this affair can be resolved satisfactorily.”
 
 ===Chinese===
-「你上楼去，」我说，「坐在楼梯口等我回来。若听见那年轻姑娘房里有一点痛呼、一丝挣扎的声响，你就立刻喊人救助。我会叫一名警察守在下头的街角。」
+“你上楼去，”我说，“坐在楼梯口等我回来。若听见那年轻姑娘房里有一点痛呼、一丝挣扎的声响，你就立刻喊人救助。我会叫一名警察守在下头的街角。”
 
-好心的女人点点头，立刻起身去收拾她的针线篮。「幸亏上头有个窗户，我还看得见，」我听见她咕哝，「连行善的工夫，我也一丝丢不起呢。」
+好心的女人点点头，立刻起身去收拾她的针线篮。“幸亏上头有个窗户，我还看得见，”我听见她咕哝，“连行善的工夫，我也一丝丢不起呢。”
 
-尽管有这一道防范，我人不在，心却始终悬着；这一趟也不得不多耽搁——我得停下向总监禀明情由，还得寻着格赖斯先生，求得他肯襄助这场迫在眉睫的逮捕。
+尽管有这一道防范，我人不在，心却始终悬着；这一趟也不得不多耽搁——我得停下向局长禀明情由，还得寻着格赖斯先生，求得他肯襄助这场迫在眉睫的逮捕。
 
 我在格赖斯先生自己家里寻着了他；提起这件事，他岂止热心而已。
 
-「好啊，」我向他讲明我的种种发现之后，他说道，「这一回，命运女神像是偏要成全你。自从在布莱克先生府上与你分手，*我*在这案子上可没得到半点亮。对了，今早我见过那位先生；我告诉你，这桩事若能妥帖了结，我们会发现他是个知恩图报的人。」
+“好啊，”我向他讲明我的种种发现之后，他说道，“这一回，命运女神像是偏要成全你。自从在布莱克先生府上与你分手，*我*在这案子上可没得到半点亮。对了，今早我见过那位先生；我告诉你，这桩事若能妥帖了结，我们会发现他是个知恩图报的人。”
 
 ===Original===
 “That is good,” said I, “gratitude is what we want.” Then shortly, “Perhaps it is no more than our duty to let him know that his wife is safe and under my eye; though I would by no means advocate his knowing just how near him she is, till the moment comes when he is wanted, or we shall have a lover’s impetuosity to deal with as well as all the rest.” Then with a hurried remembrance of a possible contingency, went on to say, “But, by the way, in case we should need the cooperation of Mrs. Blake in what we have before us, you had better get a line written in French from Mrs. Daniels, expressive of her belief in Mr. Blake’s present affection for his wife. The latter will not otherwise trust us, or understand that we are to be obeyed in whatever we may demand. Let it be unsigned and without names in case of accident; and if the housekeeper don’t understand French, tell her to get someone to help her that does, only be sure that the handwriting employed is her own.”
@@ -254,15 +254,15 @@ Mr. Gryce seemed to perceive the wisdom of this precaution and promised to proc
 “But you won’t fail,” exclaimed he. “I myself am resolved to see you through this matter with credit.”
 
 ===Chinese===
-「那好，」我说，「我们要的正是知恩图报。」随后又简短地说：「他太太平安、在我眼皮底下，让他知道这一点，或许不过是我们分内的事；只是我决不主张他此刻就知道她离他这样近——非得等到用得着他的时刻不可，不然，我们除了眼前这一切，还得应付一个情人的性急。」接着忽然记起一件可能的意外，又说道：「不过，对了，万一往下的步骤里需要布莱克太太合作，你最好从丹尼尔斯太太那里讨一行法文的字条，写明她相信布莱克先生如今是爱着他太太的。不然，布莱克太太便不会信我们，也不会明白：凡我们有所要求，都须照办。字条不要署名，也不要写名字，以防万一；那位管家若不懂法文，叫她寻个懂的人帮忙，只消务必是她亲笔。」
+“那好，”我说，“我们要的正是知恩图报。”随后又简短地说：“他太太平安、在我眼皮底下，让他知道这一点，或许不过是我们分内的事；只是我决不主张他此刻就知道她离他这样近——非得等到用得着他的时刻不可，不然，我们除了眼前这一切，还得应付一个情人的性急。”接着忽然记起一件可能的意外，又说道：“不过，对了，万一往下的步骤里需要布莱克太太合作，你最好从丹尼尔斯太太那里讨一行法文的字条，写明她相信布莱克先生如今是爱着他太太的。不然，布莱克太太便不会信我们，也不会明白：凡我们有所要求，都须照办。字条不要署名，也不要写名字，以防万一；那位管家若不懂法文，叫她寻个懂的人帮忙，只消务必是她亲笔。”
 
 格赖斯先生似乎看出了这层谨慎里的道理，答应在指定时刻之前替我把这样一封短信弄来。随后我又向他讲了逮捕的其余各项细节，全照我拟定的那样；他听后毫无保留地一律赞成——这暗暗满足了我的快意，也大大抚平了本案之初他给我的自尊所受的那一处伤。
 
-「一切照你定的去办吧，我们必能办成一桩想起来便终身快慰的事。」他说，「不过你还得防着什么料想不到的节外生枝。我生平只知道事事都照人预料的路子走，那可从来没有过——除了一回，」他若有所思地补上一句，「而且那一回还附着一场意外，任凭我有万全的预备，也险些把我掀了个跟头。」
+“一切照你定的去办吧，我们必能办成一桩想起来便终身快慰的事。”他说，“不过你还得防着什么料想不到的节外生枝。我生平只知道事事都照人预料的路子走，那可从来没有过——除了一回，”他若有所思地补上一句，“而且那一回还附着一场意外，任凭我有万全的预备，也险些把我掀了个跟头。”
 
-「那一回您可是大获全胜。」我说，「但愿明天命运女神也这样眷顾我。此刻若是失败，我的心都要碎了。」
+“那一回您可是大获全胜。”我说，“但愿明天命运女神也这样眷顾我。此刻若是失败，我的心都要碎了。”
 
-「你不会失败的。」他叫道，「这一回，我亲自打定主意，要看着你有头有脸地把它办成。」
+“你不会失败的。”他叫道，“这一回，我亲自打定主意，要看着你有头有脸地把它办成。”
 
 ===Original===
 And in this assurance I returned to my lodgings where I found the landlady sitting where I had left her, darning her twenty-third sock.
@@ -278,10 +278,10 @@ I gave her a pat on the chin scarcely consistent with my aged and tottering mien
 ===Chinese===
 怀着这句话，我回到寓所，见房东太太还坐在我离开时的老地方，织补她的第二十三只袜子。
 
-「我得给十二个男人、三个男孩缝补，」她说，「男孩的袜子破得才叫厉害。你瞧瞧这个，」她举起一处连着半片袜子的补丁，「*那个*洞，是打曲棍球打出来的。」
+“我得给十二个男人、三个男孩缝补，”她说，“男孩的袜子破得才叫厉害。你瞧瞧这个，”她举起一处连着半片袜子的补丁，“*那个*洞，是打曲棍球打出来的。”
 
 我道了几句慰问，问她可曾听见头顶上有什么声响或骚动。
 
-「嗐，没有，上头一切都好；你走了以后，我连一句人语都没听见。」
+“嗐，没有，上头一切都好；你走了以后，我连一句人语都没听见。”
 
 我在她的下巴上轻轻拍了一下——这同我那老态龙钟、步履摇摇的身份颇不相称——随后便一步一拖、苦着脸挪回自己房里去了。

@@ -10,13 +10,13 @@ From across the handful of flames Ashe's eyes, too bright in a fever-flushed fac
 "I don't understand﻿—"
 
 ===Chinese===
-"……这就是我那一半的故事。剩下的你都知道了。"罗斯把手凑近藏在他们帮忙挖的坑里的小火堆，在暖意中活动着冻僵的手指。
+“……这就是我那一半的故事。剩下的你都知道了。”罗斯把手凑近藏在他们帮忙挖的坑里的小火堆，在暖意中活动着冻僵的手指。
 
 火堆对面，阿什的眼睛在发烧泛红的脸上显得异常明亮，正带着审视的神色注视着他。几个逃亡者藏身在一处由古老雪崩堆积物形成的洞穴里。麦克尼尔（McNeil）趁着白天灰蒙蒙的细雨出去侦察了，他们从村子逃出来已经大约四十八小时。
 
-"所以那些疯子终究是对的。只是他们把时间搞混了。"阿什在他们为他铺的灌木和树叶床上挪了挪身子。
+“所以那些疯子终究是对的。只是他们把时间搞混了。”阿什在他们为他铺的灌木和树叶床上挪了挪身子。
 
-"我不明白——"
+“我不明白——”
 
 ===Original===
 "Flying saucers," Ashe returned with an odd little laugh. "It was a wild possibility, but it was on the books from the start. This certainly will make Kelgarries turn red﻿—"
@@ -28,13 +28,13 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "That globe-ship was never built on this world. Use your head, Murdock. Think about your furry-faced friend and the baldy with him. Did either look like normal Terrans to you?"
 
 ===Chinese===
-"飞碟，"阿什回答，带着一声古怪的轻笑。"这是一个疯狂的可能性，但从一开始就列在了备忘录上。这事肯定会让凯尔加里斯（Kelgarries）脸红的——"
+“飞碟，“阿什回答，带着一声古怪的轻笑。”这是一个疯狂的可能性，但从一开始就列在了备忘录上。这事肯定会让凯尔加里斯（Kelgarries）脸红的——”
 
-"飞碟？"
+“飞碟？”
 
 阿什一定是烧糊涂了，罗斯心想。他盘算着如果阿什试图起身走开，自己该怎么办。他没法扑倒一个肩膀上有个大洞的人，也不确定在真正的搏斗中能否制伏阿什。
 
-"那个球形飞船从来就不是在这个世界上建造的。动动脑子，默多克（Murdock）。想想你那个毛脸朋友和跟他在一起的秃子。他们俩在你看来像正常的地球人吗？"
+“那个球形飞船从来就不是在这个世界上建造的。动动脑子，默多克（Murdock）。想想你那个毛脸朋友和跟他在一起的秃子。他们俩在你看来像正常的地球人吗？”
 
 ===Original===
 "But﻿—a spaceship!" It was something that had so long been laughed to scorn. When men had failed to break into space after the initial excitement of the satellite launchings, space flight had become a matter for jeers. On the other hand, there was the evidence collected by his own eyes and ears, his own experience. The services of the lifeboat had been techniques outside of his experience.
@@ -42,9 +42,9 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "This was insinuated once"﻿—Ashe was lying flat now, gazing speculatively up at the projection of logs and earth which made them a partial roof﻿—"along with a lot of other bright ideas, by a gentleman named Charles Fort, who took a lot of pleasure in pricking what he considered to be vastly over-inflated scientific pomposity. He gathered together four book loads of reported incidents of unexplainable happenings which he dared the scientists of his day to explain. And one of his bright suggestions was that such phenomena as the vast artificial earthworks found in Ohio and Indiana were originally thrown up by space castaways to serve as SOS signals. An intriguing idea, and now perhaps we may prove it true."
 
 ===Chinese===
-"可是——宇宙飞船！"那是一个被嘲笑了太久的东西。当人类在人造卫星发射的最初热潮之后未能冲破太空，太空飞行就变成了一个笑柄。然而另一方面，有他自己的眼睛和耳朵收集到的证据，有他自己的亲身经历。救生艇所运用的技术超出了他的认知范围。
+“可是——宇宙飞船！”那是一个被嘲笑了太久的东西。当人类在人造卫星发射的最初热潮之后未能冲破太空，太空飞行就变成了一个笑柄。然而另一方面，有他自己的眼睛和耳朵收集到的证据，有他自己的亲身经历。救生艇所运用的技术超出了他的认知范围。
 
-"曾经有人暗示过这一点——"阿什现在平躺着，若有所思地仰望着由原木和泥土构成的半截屋顶——"连同许多其他聪明的想法，提出者是一位名叫查尔斯·福特（Charles Fort）的绅士，他以戳穿那些他认为被严重吹嘘的科学傲慢为乐。他汇集了四大本书的未解事件报告，向他那个时代的科学家们发起挑战，要他们做出解释。他有一个聪明的推测：在俄亥俄和印第安纳发现的那些巨大人造土方工程，最初是太空遇难者用来作为求救信号的。一个耐人寻味的想法，现在我们也许可以证明它是对的。"
+“曾经有人暗示过这一点——“阿什现在平躺着，若有所思地仰望着由原木和泥土构成的半截屋顶——“连同许多其他聪明的想法，提出者是一位名叫查尔斯·福特（Charles Fort）的绅士，他以戳穿那些他认为被严重吹嘘的科学傲慢为乐。他汇集了四大本书的未解事件报告，向他那个时代的科学家们发起挑战，要他们做出解释。他有一个聪明的推测：在俄亥俄和印第安纳发现的那些巨大人造土方工程，最初是太空遇难者用来作为求救信号的。一个耐人寻味的想法，现在我们也许可以证明它是对的。”
 
 ===Original===
 "But if such spaceships were wrecked on this world, I still don't see why we didn't find traces of them in our own time."
@@ -52,9 +52,9 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "Because that wreck you explored was bedded in a glacial era. Do you have any idea how long ago that was, counting from our own time? There were at least three glacial periods﻿—and we don't know in which one the Reds went visiting. That age began about a million years before we were born, and the last of the ice ebbed out of New York State some thirty-eight thousand years ago, boy. That was the early Stone Age, reckoning it by the scale of human development, with an extremely thin population of the first real types of man clinging to a few warmer fringes of wilderness."
 
 ===Chinese===
-"但如果这样的飞船在这个世界上坠毁了，我还是不明白为什么我们在自己的时代没有找到它们的痕迹。"
+“但如果这样的飞船在这个世界上坠毁了，我还是不明白为什么我们在自己的时代没有找到它们的痕迹。”
 
-"因为你探索的那艘残骸埋在一个冰河时期里。你知道那是多久以前的事吗，从我们自己的时代算起？至少经历过三个冰河期——而且我们不知道赤色分子去的是哪一个。那个时代在我们出生之前大约一百万年就开始了，而纽约州最后一片冰层在大约三万八千年前才退去，伙计。按照人类发展的尺度来衡量，那是石器时代早期，极其稀少的最早期真正人类散布在少数几片温暖的荒野边缘。"
+“因为你探索的那艘残骸埋在一个冰河时期里。你知道那是多久以前的事吗，从我们自己的时代算起？至少经历过三个冰河期——而且我们不知道赤色分子去的是哪一个。那个时代在我们出生之前大约一百万年就开始了，而纽约州最后一片冰层在大约三万八千年前才退去，伙计。按照人类发展的尺度来衡量，那是石器时代早期，极其稀少的最早期真正人类散布在少数几片温暖的荒野边缘。”
 
 ===Original===
 "Climatic changes, geographical changes, all altered the face of our continents. There was a sea in Kansas; England was part of Europe. So, even though as many as fifty such ships were lost here, they could all have been ground to bits by the ice flow, buried miles deep in quakes, or rusted away generations before the first really intelligent man arrived to wonder at them. Certainly there couldn't be too many such wrecks to be found. What do you think this planet was, a flypaper to attract them?"
@@ -64,11 +64,11 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "For several reasons﻿—all of them possible and able to be fitted into the fabric of history as we know it on this world. Civilizations rise, exist, and fall, each taking with it into the limbo of forgotten things some of the discoveries which made it great. How did the Indian civilizations of the New World learn to harden gold into a useable point for a cutting weapon? What was the secret of building possessed by the ancient Egyptians? Today you will find plenty of men to argue these problems and half a hundred others."
 
 ===Chinese===
-"气候变化、地理变迁，改变了我们大陆的面貌。堪萨斯曾经有一片海；英格兰曾是欧洲的一部分。所以，即便多达五十艘这样的飞船在这里失事，它们也全都被冰流碾成碎片，被地震埋入数英里深处，或者在第一个真正有智慧的人到来并为之惊叹之前许多代就已经锈蚀殆尽。这种残骸不可能有太多留存至今。你以为这个星球是什么，引它们上钩的粘蝇纸吗？"
+“气候变化、地理变迁，改变了我们大陆的面貌。堪萨斯曾经有一片海；英格兰曾是欧洲的一部分。所以，即便多达五十艘这样的飞船在这里失事，它们也全都被冰流碾成碎片，被地震埋入数英里深处，或者在第一个真正有智慧的人到来并为之惊叹之前许多代就已经锈蚀殆尽。这种残骸不可能有太多留存至今。你以为这个星球是什么，引它们上钩的粘蝇纸吗？”
 
-"但如果飞船以前坠毁过一次，为什么后来人类更有能力理解它们的时候反而不再坠毁了？"罗斯反驳道。
+“但如果飞船以前坠毁过一次，为什么后来人类更有能力理解它们的时候反而不再坠毁了？”罗斯反驳道。
 
-"原因有几个——每一个都合情合理，都能融入我们所知的这个世界的历史脉络。文明兴起、存续、衰落，每一个都把使其伟大的某些发现一同带入被遗忘的深渊。新世界的印第安文明是怎么学会把黄金硬化成可用的切割武器尖端的？古埃及人掌握的建筑秘密是什么？今天你会找到很多人争论这些问题以及另外五十来个类似问题。"
+“原因有几个——每一个都合情合理，都能融入我们所知的这个世界的历史脉络。文明兴起、存续、衰落，每一个都把使其伟大的某些发现一同带入被遗忘的深渊。新世界的印第安文明是怎么学会把黄金硬化成可用的切割武器尖端的？古埃及人掌握的建筑秘密是什么？今天你会找到很多人争论这些问题以及另外五十来个类似问题。”
 
 ===Original===
 "The Egyptians once had a well-traveled trade route to India. Bronze Age traders opened up roads down into Africa. The Romans knew China. Then came an end to each of these empires, and those trade routes were forgotten. To our European ancestors of the Middle Ages, China was almost a legend, and the fact that the Egyptians had successfully sailed around the Cape of Good Hope was unknown. Suppose our space voyagers represented some star-born confederacy or empire which lived, rose to its highest point, and fell again into planet-bound barbarism all before the first of our species painted pictures on a cave wall?"
@@ -76,9 +76,9 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "Or take it that this world was an unlucky reef on which too many ships and cargoes were lost, so that our whole solar system was posted, and skippers of star ships thereafter avoided it? Or they might even have had some rule that when a planet developed a primitive race of its own, it was to be left strictly alone until it discovered space flight for itself."
 
 ===Chinese===
-"埃及人曾经有一条通往印度的繁忙贸易通道。青铜时代的商人们开辟了通往非洲腹地的道路。罗马人知道中国。然后这些帝国一个接一个终结，那些贸易路线被遗忘了。对中世纪我们的欧洲祖先来说，中国几乎是传说，而埃及人曾成功绕过好望角这件事不为人知。假想一下，我们的太空旅行者代表着某个星际联盟或帝国，它兴起、达到巅峰、然后再次跌入行星束缚的蛮荒——所有这一切都发生在我们物种中的第一个在洞穴墙壁上画画之前？"
+“埃及人曾经有一条通往印度的繁忙贸易通道。青铜时代的商人们开辟了通往非洲腹地的道路。罗马人知道中国。然后这些帝国一个接一个终结，那些贸易路线被遗忘了。对中世纪我们的欧洲祖先来说，中国几乎是传说，而埃及人曾成功绕过好望角这件事不为人知。假想一下，我们的太空旅行者代表着某个星际联盟或帝国，它兴起、达到巅峰、然后再次跌入行星束缚的蛮荒——所有这一切都发生在我们物种中的第一个在洞穴墙壁上画画之前？”
 
-"或者这样想：这个世界是一座不幸的暗礁，太多飞船和货物在这里损失了，以至于整个太阳系都被标注了禁区，星际飞船的船长们从此避之不及？又或者他们甚至有这样一条规矩：当一颗星球发展出自己的原始种族时，在它自行发现太空飞行之前，必须严格保持距离。"
+“或者这样想：这个世界是一座不幸的暗礁，太多飞船和货物在这里损失了，以至于整个太阳系都被标注了禁区，星际飞船的船长们从此避之不及？又或者他们甚至有这样一条规矩：当一颗星球发展出自己的原始种族时，在它自行发现太空飞行之前，必须严格保持距离。”
 
 ===Original===
 "Yes." Every one of Ashe's suppositions made good sense, and Ross was able to believe them. It was easier to think that both Furry-face and Baldy were inhabitants of another world than to think their kind existed on this planet before his own species was born. "But how did the Reds locate that ship?"
@@ -90,13 +90,13 @@ Ashe must be out of his head from the fever, Ross supposed. He wondered what he 
 "No ship's officers ever thought gently of pirates." Ashe's eyes closed.
 
 ===Chinese===
-"是的。"阿什的每一种假设都说得通，罗斯能够接受。与其认为毛脸和秃子那样的生物在他自己的物种诞生之前就存在于这个星球上，倒不如认为他们来自另一个世界更容易接受。"但赤色分子是怎么找到那艘飞船的？"
+“是的。”阿什的每一种假设都说得通，罗斯能够接受。与其认为毛脸和秃子那样的生物在他自己的物种诞生之前就存在于这个星球上，倒不如认为他们来自另一个世界更容易接受。“但赤色分子是怎么找到那艘飞船的？”
 
-"除非那个信息在我们带出来的记忆磁带上，否则我们大概永远不会知道了，"阿什昏昏沉沉地说。"我可以猜一猜——赤色分子在过去一百年里一直在全力开发西伯利亚。在这个巨大国家的某些地区，远古时代曾发生过几乎一夜之间的剧烈气候变化。猛犸象被发现冻在冰里，胃里还有半消化的热带植物。就好像那些巨兽被瞬间进行了某种冷冻处理。如果赤色分子在挖掘中发现了飞船残骸，而且保存得足够完好让他们意识到自己发现了什么，他们可能会开始回溯时间，去寻找一艘更早期、更完好的飞船。这个理论符合我们现在所知的一切。"
+“除非那个信息在我们带出来的记忆磁带上，否则我们大概永远不会知道了，“阿什昏昏沉沉地说。”我可以猜一猜——赤色分子在过去一百年里一直在全力开发西伯利亚。在这个巨大国家的某些地区，远古时代曾发生过几乎一夜之间的剧烈气候变化。猛犸象被发现冻在冰里，胃里还有半消化的热带植物。就好像那些巨兽被瞬间进行了某种冷冻处理。如果赤色分子在挖掘中发现了飞船残骸，而且保存得足够完好让他们意识到自己发现了什么，他们可能会开始回溯时间，去寻找一艘更早期、更完好的飞船。这个理论符合我们现在所知的一切。”
 
-"但为什么外星人现在要攻击赤色分子？"
+“但为什么外星人现在要攻击赤色分子？”
 
-"从来没有哪个飞船的船长会对海盗心慈手软。"阿什闭上了眼睛。
+“从来没有哪个飞船的船长会对海盗心慈手软。”阿什闭上了眼睛。
 
 ===Original===
 There were questions, a flood of them, that Ross wanted to ask. He smoothed the fabric on his arm, that stuff which clung so tightly to his skin yet kept him warm without any need for more covering. If Ashe were right, on what world, what kind of world, had that material been woven, and how far had it been brought that he could wear it now?
@@ -114,11 +114,11 @@ Suddenly McNeil slid into their shelter and dropped two hares at the edge of the
 
 突然，麦克尼尔滑进了他们的藏身处，在火堆边扔下两只野兔。
 
-"情况怎么样？"他一边说，罗斯一边开始清理猎物。
+“情况怎么样？”他一边说，罗斯一边开始清理猎物。
 
-"还算可以，"阿什——眼睛仍然闭着——在罗斯开口之前先回答了。"我们离河边还有多远？有伴儿吗？"
+“还算可以，“阿什——眼睛仍然闭着——在罗斯开口之前先回答了。”我们离河边还有多远？有伴儿吗？”
 
-"大约五英里——如果我们有翅膀的话。"麦克尼尔干巴巴地回答。"而且我们确实有伴儿，一大堆！"
+“大约五英里——如果我们有翅膀的话。”麦克尼尔干巴巴地回答。“而且我们确实有伴儿，一大堆！”
 
 ===Original===
 That brought Ashe up, leaning forward on his good elbow. "What kind?"
@@ -132,15 +132,15 @@ That brought Ashe up, leaning forward on his good elbow. "What kind?"
 "And the high water should have plenty of raft material." Ashe lay back again. "We'll make those five miles tomorrow."
 
 ===Chinese===
-这下阿什坐起来了，用没受伤的手肘撑着身子。"什么人？"
+这下阿什坐起来了，用没受伤的手肘撑着身子。“什么人？”
 
-"不是村子的人。"麦克尼尔皱着眉头往火里添柴，每一把都精打细算。"山的这一侧正在发生什么事。看起来像是一场大规模的迁徙。我数到了五个家族部落往西走——光这个早上就有五个。"
+“不是村子的人。”麦克尼尔皱着眉头往火里添柴，每一把都精打细算。“山的这一侧正在发生什么事。看起来像是一场大规模的迁徙。我数到了五个家族部落往西走——光这个早上就有五个。”
 
-"村里难民讲的那些关于恶魔的故事也许把他们吓跑了，"阿什沉思着说。
+“村里难民讲的那些关于恶魔的故事也许把他们吓跑了，“阿什沉思着说。
 
-"也许吧。"但麦克尼尔的语气并不信服。"越快顺流而下越好。我希望弟兄们会按约定把潜艇等在那儿。我们倒是有一样东西对我们有利——春汛正在退去。"
+“也许吧。”但麦克尼尔的语气并不信服。“越快顺流而下越好。我希望弟兄们会按约定把潜艇等在那儿。我们倒是有一样东西对我们有利——春汛正在退去。”
 
-"而且高水位应该留下了充足的木筏材料。"阿什又躺了回去。"明天我们走完那五英里。"
+“而且高水位应该留下了充足的木筏材料。”阿什又躺了回去。“明天我们走完那五英里。”
 
 ===Original===
 McNeil stirred uneasily and Ross, having cleaned and spitted the hares, swung them over the flames to broil. "Five miles in this country," the younger man observed, "is a pretty good day's march"﻿—he did not add as he wanted to﻿—"for a well man."
@@ -150,9 +150,9 @@ McNeil stirred uneasily and Ross, having cleaned and spitted the hares, swung th
 Ashe proved to be a prophet to be honored on two counts. They did make the trek to the river the next day, and there was a wealth of raft material marking the high-water level of the spring flood. The migrations McNeil had reported were still in progress, and the three men hid twice to watch the passing of small family clans. Once a respectably sized tribe, including wounded men, marched across their route, seeking a ford at the river.
 
 ===Chinese===
-麦克尼尔不安地挪了挪，罗斯清理好野兔，串上烤架，架在火焰上炙烤。"五英里在这种地方，"年轻人说，"是相当不错的日行里程了"——他没有加上他想说的——"对一个健康人而言。"
+麦克尼尔不安地挪了挪，罗斯清理好野兔，串上烤架，架在火焰上炙烤。“五英里在这种地方，“年轻人说，“是相当不错的日行里程了”——他没有加上他想说的——“对一个健康人而言。”
 
-"我会走完的，"阿什保证道。两个听众都知道，只要他的身体还能听从他的意志，他就打算兑现这个承诺。他们也知道争辩是徒劳的。
+“我会走完的，“阿什保证道。两个听众都知道，只要他的身体还能听从他的意志，他就打算兑现这个承诺。他们也知道争辩是徒劳的。
 
 阿什证明了自己是一位值得尊敬的先知，而且有两点。第二天他们确实走到了河边，而且春汛高水位处留下了充足的木筏材料。麦克尼尔报告的迁徙仍在进行，三个人两次藏起来观察小家族部落的经过。一次是一个规模可观的部落，包括伤员，从他们面前走过，寻找河上的浅滩。
 
@@ -166,13 +166,13 @@ Ashe proved to be a prophet to be honored on two counts. They did make the trek 
 "Reds sweeping them out," Ross suggested. "Or could the ship people﻿—?"
 
 ===Chinese===
-"他们被打得很惨，"麦克尼尔低声说，他们看着那些人挤在水边，侦察兵上下游搜寻浅滩。当侦察兵回来报告找不到浅滩时，部落人闷闷不乐地开始用燧石斧和刀子制造木筏。
+“他们被打得很惨，“麦克尼尔低声说，他们看着那些人挤在水边，侦察兵上下游搜寻浅滩。当侦察兵回来报告找不到浅滩时，部落人闷闷不乐地开始用燧石斧和刀子制造木筏。
 
-"压力——他们在逃亡。"阿什把下巴搁在没受伤的前臂上，审视着眼前忙碌的景象。"这些人不是村里的人。注意他们的穿着和脸上的红色颜料。他们也不像乌尔法（Ulffa）的族人。我敢说他们根本不是本地人。"
+“压力——他们在逃亡。”阿什把下巴搁在没受伤的前臂上，审视着眼前忙碌的景象。“这些人不是村里的人。注意他们的穿着和脸上的红色颜料。他们也不像乌尔法（Ulffa）的族人。我敢说他们根本不是本地人。”
 
-"让我想起以前见过的一幕——动物在森林大火前奔逃。他们不可能全都在寻找新的猎场，"麦克尼尔回应道。
+“让我想起以前见过的一幕——动物在森林大火前奔逃。他们不可能全都在寻找新的猎场，“麦克尼尔回应道。
 
-"赤色分子把他们赶出来的，"罗斯推测道。"或者会不会是飞船人（the ship people）——？"
+“赤色分子把他们赶出来的，“罗斯推测道。”或者会不会是飞船人（the ship people）——？”
 
 ===Original===
 Ashe started to shake his head and then winced. "I wonder﻿ ﻿…" The crease between his level brows deepened. "The ax people!" His voice was still a whisper, but it carried a note of triumph as if he had fitted some stubborn jigsaw piece into its proper place.
@@ -186,15 +186,15 @@ Ashe started to shake his head and then winced. "I wonder﻿ ﻿…" The creas
 "Not Tartars, no. You needn't expect those to come boiling out of middle Asia for some thousands of years yet. We don't know too much about the ax people, save that they moved west from the interior plains. Eventually they crossed to Britain; perhaps they were the ancestors of the Celts who loved horses too. But in their time they were a tidal wave."
 
 ===Chinese===
-阿什刚要摇头就疼得皱起了眉头。"我在想……"他平直的眉头间那道皱纹加深了。"战斧人（ax people）！"他的声音仍然是低语，但带着一丝胜利的意味，仿佛他把一块顽固的拼图碎片嵌入了正确的位置。
+阿什刚要摇头就疼得皱起了眉头。“我在想……”他平直的眉头间那道皱纹加深了。“战斧人（ax people）！”他的声音仍然是低语，但带着一丝胜利的意味，仿佛他把一块顽固的拼图碎片嵌入了正确的位置。
 
-"战斧人？"
+“战斧人？”
 
-"来自东方的另一支民族的入侵。他们在史前这个时期出现过。记得吗，韦布（Webb）提到过他们。他们用斧头做武器，驯服了马。"
+“来自东方的另一支民族的入侵。他们在史前这个时期出现过。记得吗，韦布（Webb）提到过他们。他们用斧头做武器，驯服了马。”
 
-"鞑靼人——"麦克尼尔困惑了——"跑到这么西边来了？"
+“鞑靼人——“麦克尼尔困惑了——“跑到这么西边来了？”
 
-"不是鞑靼人，不。你不必指望那些人从中亚沸腾而出，那还要再过几千年。我们对战斧人了解不多，只知道他们从内陆平原向西迁移。最终他们渡海到了不列颠（Britain）；也许他们就是同样热爱马匹的凯尔特人（Celtic）的祖先。但在他们的时代，他们是一股浪潮。"
+“不是鞑靼人，不。你不必指望那些人从中亚沸腾而出，那还要再过几千年。我们对战斧人了解不多，只知道他们从内陆平原向西迁移。最终他们渡海到了不列颠（Britain）；也许他们就是同样热爱马匹的凯尔特人（Celtic）的祖先。但在他们的时代，他们是一股浪潮。”
 
 ===Original===
 "The sooner we head downstream, the better." McNeil stirred restlessly, but they knew that they must keep to cover until the tribesmen below were gone. So they lay in hiding another night, witnessing on the next morning the arrival of a smaller party of the red-painted men, again with wounded among them. At the coming of this rear guard the activity on the river bank rose close to frenzy.
@@ -204,7 +204,7 @@ The three men out of time were doubly uneasy. It was not for them to merely cros
 In fact, McNeil waited only until the last tribal raft was out of bow shot before he plunged down to the shore, Ross at his heels. Since they lacked even the stone tools of the tribesmen, they were at a disadvantage, and Ross found he was hands and feet for Ashe, working under the other's close direction. Before night closed in they had a good beginning and two sets of blistered hands, as well as aching backs.
 
 ===Chinese===
-"越快顺流而下越好。"麦克尼尔焦躁地挪动着，但他们知道必须隐蔽到下面的部落人离开为止。于是他们又躲藏了一个夜晚，第二天早上目睹了一小批红色涂面的人到来，其中同样有伤员。这支后卫部队的出现让河岸上的活动几近疯狂。
+“越快顺流而下越好。”麦克尼尔焦躁地挪动着，但他们知道必须隐蔽到下面的部落人离开为止。于是他们又躲藏了一个夜晚，第二天早上目睹了一小批红色涂面的人到来，其中同样有伤员。这支后卫部队的出现让河岸上的活动几近疯狂。
 
 三个穿越时间的人加倍不安。他们不能仅仅过河了事。他们必须造一只足够结实的木筏，载着他们顺流而下——运气好的话能到大海。而建造这样一艘坚固的木筏需要时间，他们现在没有的时间。
 
@@ -226,15 +226,15 @@ When it was too dark to work any longer, Ashe pointed back over the track they h
 ===Chinese===
 天黑得无法再干活时，阿什指向他们来时的路。山口处有一点亮光。看起来像火，如果确实是火，那一定是一团大火，才能从这个距离看到。
 
-"营地？"麦克尼尔猜测。
+“营地？”麦克尼尔猜测。
 
-"肯定是，"阿什同意。"点那么大篝火的人数多到不需要采取防范措施。"
+“肯定是，“阿什同意。”点那么大篝火的人数多到不需要采取防范措施。”
 
-"他们明天能到这儿吗？"
+“他们明天能到这儿吗？”
 
-"侦察兵也许能，但现在是初春，行军路上的牧草不会太好。如果我是那个部落的首领，我会转向昨天我们经过的那片草地，让畜群放牧一天，也许更久。另一方面，如果他们需要水——"
+“侦察兵也许能，但现在是初春，行军路上的牧草不会太好。如果我是那个部落的首领，我会转向昨天我们经过的那片草地，让畜群放牧一天，也许更久。另一方面，如果他们需要水——”
 
-"他们会径直朝这边来！"麦克尼尔阴沉地把话说完。"而他们到的时候我们不能在这里。"
+“他们会径直朝这边来！”麦克尼尔阴沉地把话说完。“而他们到的时候我们不能在这里。”
 
 ===Original===
 Ross stretched, grimacing at the twinge of pain in his shoulders. His hands smarted and throbbed, and this was just the beginning of their task. If Ashe had been fit, they might have trusted to logs for support and swum downstream to hunt a safer place for their shipbuilding project. But he knew that Ashe could not stand such an effort.
@@ -268,7 +268,7 @@ Half dazed by the shock, Ross struck out instinctively. The training at the base
 Ross had a half glimpse of a dark shadow. Was it the edge of the raft? He caught at it desperately, skinning his hands on rough bark, dragged on by it. The tree! He blinked his eyes to clear them of water, to try to see. But he could not pull his exhausted body high enough out of the water to see past the screen of roots; he could only cling to the small safety he had found and hope that he could rejoin the raft somewhere downstream.
 
 ===Chinese===
-"靠近岸边！"罗斯大声发出警告。那些巨大而扭曲的树根仿佛直直瞄准了木筏，他确信如果那一大团撞个正着，他们就完了。他急忙用撑杆撑底，但匆忙的一推没有碰到河底；手中的杆子插进了隐藏河床上的某个坑洞。他听到麦克尼尔一声惊叫，人已经翻进了水里，浑浊的河水灌进他的嘴里，他呛得无法呼吸。
+“靠近岸边！”罗斯大声发出警告。那些巨大而扭曲的树根仿佛直直瞄准了木筏，他确信如果那一大团撞个正着，他们就完了。他急忙用撑杆撑底，但匆忙的一推没有碰到河底；手中的杆子插进了隐藏河床上的某个坑洞。他听到麦克尼尔一声惊叫，人已经翻进了水里，浑浊的河水灌进他的嘴里，他呛得无法呼吸。
 
 冲击让他半眩晕，罗斯本能地划起水来。基地的训练包括游泳，但在受控条件下在水池里和水搏斗，与在冰冷的河水里、在已经吞入大量洪水之后与死亡搏斗，完全是两回事。
 

@@ -328,7 +328,7 @@ Before they yet had spoken
 他们还未及向那
 美丽年轻的少女开口，
 她的忧伤，
-友们早已看在眼里。
+友人们早已看在眼里。
 
 ===Original===
  The lady had been longing

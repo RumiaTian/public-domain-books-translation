@@ -1,6 +1,5 @@
 ## XII Miss Stanbury’s Generosity / 第十二章 斯坦伯里小姐的慷慨
 ===Original===
-
 On one Wednesday morning early in June, great preparations were being made at the brick house in the Close at Exeter for an event which can hardly be said to have required any preparation at all. Mrs. Stanbury and her elder daughter were coming into Exeter from Nuncombe Putney to visit Dorothy. The reader may perhaps remember that when Miss Stanbury’s invitation was sent to her niece, she was pleased to promise that such visits should be permitted on a Wednesday morning. Such a visit was now to be made, and old Miss Stanbury was quite moved by the occasion. “I shall not see them, you know, Martha,” she had said, on the afternoon of the preceding day.
 “I suppose not, ma’am.”
 “Certainly not. Why should I? It would do no good.”
@@ -18,7 +17,6 @@ On one Wednesday morning early in June, great preparations were being made at th
 “I could go with you, aunt, and be back very nearly in time.
 
 ===Chinese===
-
 六月初的一个星期三早晨，埃克塞特教堂区那座砖宅里正大张旗鼓地预备一桩其实几乎无须预备的事：斯坦伯里太太和大女儿要从农库姆·普特尼进城来看多萝西。读者也许记得，斯坦伯里小姐当初给侄女下请帖时，曾恩准这样的探望每星期三上午进行。如今这样一场探望就要成行，老斯坦伯里小姐为此颇不平静。“你是知道的，玛莎，我不见她们。”前一天下午她说过。
 “我想也是，小姐。”
 “当然不见。为什么要见？见了没好处。”
@@ -36,7 +34,6 @@ On one Wednesday morning early in June, great preparations were being made at th
 “我可以陪您去，回来也差不多正是时候。
 
 ===Original===
-
 They won’t mind waiting a quarter of an hour.”
 “What; and have them here all alone! I wouldn’t think of such a thing. I shall go upstairs. You had better come to me when they are gone. Don’t hurry them. I don’t want you to hurry them at all; and if you require anything, Martha will wait upon you. I have told the girls to keep out of the way. They are so giddy, there’s no knowing what they might be after. Besides﻿—they’ve got their work to mind.”
 All this was very terrible to poor Dorothy, who had not as yet quite recovered from the original fear with which her aunt had inspired her﻿—so terrible that she was almost sorry that her mother and sister were coming to her. When the knock was heard at the door, precisely as the cathedral clock was striking half-past ten﻿—to secure which punctuality, and thereby not to offend the owner of the mansion, Mrs. Stanbury and Priscilla had been walking about the Close for the last ten minutes﻿—Miss Stanbury was still in the parlour.
@@ -53,24 +50,22 @@ All this was very terrible to poor Dorothy, who had not as yet quite recovered f
 “I don’t mean to go home yet, at any rate,” said Dorothy. Then there was a knock at the door, and Martha entered with the cake and wine. “Miss Stanbury’s compliments, ladies, and she hopes you’ll take a glass of sherry.” Whereupon she filled out the glasses and carried them round.
 
 ===Chinese===
-
 她们等一刻钟不会介意的。”
-“什么；让她们独自待在这儿！这种事我想都不想。我上楼去。她们走了你再过来。别催她们。我一点也不想让你催她们；你们要什么，玛莎会伺候。我已经吩咐那些女仆躲开。她们疯疯癴癴的，谁知道会闹出什么名堂。再说——她们还有自己的活计要看管。”
-这一切对可怜的多萝西十分可怕，姑妈最初灌给她的那份敬畏，她至今还没完全缓过来——可怕得她几乎后悔母亲和姐姐要来看她。叨门声响起时——正好是大教堂的钟敲十点半的那一刻，为的是保住这份准时、免得开罪宅子的主人，斯坦伯里太太和普莉希拉先前十分钟就在教堂区里踱来踱去等着——斯坦伯里小姐还在客厅里。
+“什么；让她们独自待在这儿！这种事我想都不想。我上楼去。她们走了你再过来。别催她们。我一点也不想让你催她们；你们要什么，玛莎会伺候。我已经吩咐那些女仆躲开。她们疯疯癫癫的，谁知道会闹出什么名堂。再说——她们还有自己的活计要看管。”
+这一切对可怜的多萝西十分可怕，姑妈最初灌给她的那份敬畏，她至今还没完全缓过来——可怕得她几乎后悔母亲和姐姐要来看她。叩门声响起时——正好是大教堂的钟敲十点半的那一刻，为的是保住这份准时、免得开罪宅子的主人，斯坦伯里太太和普丽西拉先前十分钟就在教堂区里踱来踱去等着——斯坦伯里小姐还在客厅里。
 “她们来了！”她跳起来喊道，“也没容人多大会儿工夫逃走，是吧，亲爱的？半分钟，玛莎——就半分钟！”说着她收拾起自己的东西，仿佛被人逼得这样仓皇撤退，是天大的委屈。等女主人的裙裾最后一角在楼梯上消失，玛莎才给来客开了门。
-“你是说，你喜欢这儿？”到了约莫一刻钟，普莉希拉说。
+“你是说，你喜欢这儿？”到了约莫一刻钟，普丽西拉说。
 “嘘——”斯坦伯里太太低声说。
-“我看她不至于贴着门偷听。”普莉希拉说。
+“我看她不至于贴着门偷听。”普丽西拉说。
 “她真不偷听。”多萝西说，“再找不出比斯坦伯里姑妈更真、更实的人了。”
 “可她待你好吗，多莉？”母亲问。
 “很好；好过了头。只是我不大摸得透她，一摸不透她就冲我发火。我知道她当我是傻子，这最糟。”
-“那我要是你，就回家。”普莉希拉说。
+“那我要是你，就回家。”普丽西拉说。
 “你这样做，她永远不饶你。”斯坦伯里太太说。
-“她的饶不饶，谁稀罕？”普莉希拉说。
-“反正我还不打算回家。”多萝西说。这时门上响起叨门声，玛莎端着糕点和酒进来。“斯坦伯里小姐向各位太太小姐致意，请赏光喝杯雪利酒。”说着她斟满酒杯，挨个儿端过去。
+“她的饶不饶，谁稀罕？”普丽西拉说。
+“反正我还不打算回家。”多萝西说。这时门上响起叩门声，玛莎端着糕点和酒进来。“斯坦伯里小姐向各位太太小姐致意，请赏光喝杯雪利酒。”说着她斟满酒杯，挨个儿端过去。
 
 ===Original===
-
 “Pray give my compliments and thanks to my sister Stanbury,” said Dorothy’s mother. But Priscilla put down the glass of wine without touching it, and looked her sternest at the maid.
 Altogether, the visit was not very successful, and poor Dorothy almost felt that if she chose to remain in the Close she must lose her mother and sister, and that without really making a friend of her aunt. There had as yet been no quarrel﻿—nothing that had been plainly recognised as disagreeable; but there had not as yet come to be any sympathy, or assured signs of comfortable love. Miss Stanbury had declared more than once that it would do, but had not succeeded in showing in what the success consisted. When she was told that the two ladies were gone, she desired that Dorothy might be sent to her, and immediately began to make anxious inquiries.
 “Well, my dear, and what do they think of it?”
@@ -85,13 +80,12 @@ Altogether, the visit was not very successful, and poor Dorothy almost felt that
 For a couple of minutes Dorothy remained quite silent, and Miss Stanbury did not herself say anything further. Nor during that time did she observe her niece, or she would probably have seen that the subject was not to be dropped.
 
 ===Chinese===
-
-“请替我向斯坦伯里妹妹转达谢意。”多萝西的母亲说。可普莉希拉碰也没碰那杯酒就放下了，还朝女仆板起她最严厉的脸。
+“请替我向斯坦伯里妹妹转达谢意。”多萝西的母亲说。可普丽西拉碰也没碰那杯酒就放下了，还朝女仆板起她最严厉的脸。
 总的说来，这趟探望不算成功，可怜的多萝西几乎觉得，她若想留在教堂区，就得失去母亲和姐姐，而姑妈那边又算不上真交上了朋友。至今没有吵过——还没有什么被公认为不愉快的事；可也还没有生出什么同情，或任何暖心之爱的可靠迹象。斯坦伯里小姐已经不止一次宣布“行得通”，却始终没让人看出这成功到底成在哪里。听说两位太太走了，她吩咐把多萝西叫来，立刻开始急切的盘问。
 “怎么样，亲爱的，她们怎么看这件事？”
 “我看不出她们怎么看，姑妈。”
 “那她们怎么说？”
-“说得不多，姑妈。见到妈妈和普莉希拉我很高兴。也许我该告诉您，妈妈把我寄去的钱退回来了。”
+“说得不多，姑妈。见到妈妈和普丽西拉我很高兴。也许我该告诉您，妈妈把我寄去的钱退回来了。”
 “她退钱做什么？”斯坦伯里小姐问得很尖。
 “因为她说，如今休寄给她的钱够用了。”斯坦伯里小姐一听，脸色很酸。“我想最好还是告诉您。”
 “那么弄来的钱，永远不会有好下场——永远。”
@@ -100,7 +94,6 @@ For a couple of minutes Dorothy remained quite silent, and Miss Stanbury did not
 有两分钟，多萝西一言不发，斯坦伯里小姐自己也没再说什么。那两分钟里她也没留意侄女，否则多半会看出，这个话题压不下去。
 
 ===Original===
-
 Dorothy, though she was silent, was not calm, and was preparing herself for a crusade in her brother’s defence.
 “Aunt Stanbury, he’s my brother, you know.”
 “Of course he’s your brother. I wish he were not.”
@@ -119,7 +112,6 @@ Dorothy was in dismay, and began to think that there was nothing for her to do b
 “Why didn’t you say so before it was poured out? And why not today?
 
 ===Chinese===
-
 多萝西虽沉默，心里却不平静，正酝酿着一场为哥哥辩护的圣战。
 “斯坦伯里姑妈，他是我的哥哥，您知道的。”
 “他当然是你哥哥。我倒愿意他不是。”
@@ -138,7 +130,6 @@ Dorothy was in dismay, and began to think that there was nothing for her to do b
 “斟都斟了，你怎么不早说？再说，为什么今天就喝不下？
 
 ===Original===
-
 Come, drink it. Do as I bid you.” And she stood over her niece, as a tragedy queen in a play with a bowl of poison. Dorothy took it and sipped it from mere force of obedience. “You make as many bones about a glass of port wine as though it were senna and salts,” said Miss Stanbury. “Now I’ve got something to say to you.” By this time the servant was gone, and the two were seated alone together in the parlour. Dorothy, who had not as yet swallowed above half her wine, at once put the glass down. There was an importance in her aunt’s tone which frightened her, and made her feel that some evil was coming. And yet, as she had made up her mind that she must return home, there was no further evil that she need dread. “You didn’t write any of those horrid articles?” said Miss Stanbury.
 “No, aunt; I didn’t write them. I shouldn’t know how.”
 “And I hope you’ll never learn. They say women are to vote, and become doctors, and if so, there’s no knowing what devil’s tricks they mayn’t do. But it isn’t your fault about that filthy newspaper. How he can let himself down to write stuff that is to be printed on straw is what I can’t understand.”
@@ -156,7 +147,6 @@ Come, drink it. Do as I bid you.” And she stood over her niece, as a tragedy q
 “Out in the street! No, my dear.
 
 ===Chinese===
-
 来，把它喝了。照我吩咐的做。”她站在侄女上首，活像戏文里捧着毒酒碗的悲剧王后。多萝西出于纯粹的服从，接过来呷了一口。“一杯波尔图酒，你推三阻四，倒好像它是番泻叶加泻盐。”斯坦伯里小姐说，“现在我有话同你说。”这时仆人已经出去，客厅里只剩她们两人。多萝西那杯酒还剩大半，立刻放下了杯子。姑妈话音里有一种分量，让她害怕，觉得有什么祸事要来。可她既已拿定主意必须回家，再大的祸事也不必怕了。“那些乌七八糟的文章，不是你写的吧？”斯坦伯里小姐问。
 “不是，姑妈；我没写。我也不会写。”
 “但愿你永远学不会。听人说，女人要投票啦，要当大夫啦；真那样的话，天晓得她们还会耍出什么鬼花招。可那份肮脏报纸的事不怪你。他怎么能作践自己，写那些要印在稻草纸上的东西，我不明白。”
@@ -169,12 +159,11 @@ Come, drink it. Do as I bid you.” And she stood over her niece, as a tragedy q
 “他能上这儿来，斯坦伯里姑妈？”
 “他愿意就来。”
 “哦，斯坦伯里姑妈！”
-“他上回来的时候，嘴上总叼着烟斗，如今恐怕一刻也放不下了。这种东西在年轻人身上长得飞快。可他要是能把它搜在门槛上再进来，我就承他的情。”
+“他上回来的时候，嘴上总叼着烟斗，如今恐怕一刻也放不下了。这种东西在年轻人身上长得飞快。可他要是能把它搁在门槛上再进来，我就承他的情。”
 “可是，好姑妈，我不能到街上去见他吗？”
 “大街上！不行，亲爱的。
 
 ===Original===
-
 All the world is not to know that he’s your brother; and he is dressed in such a rapscallion manner that the people would think you were talking to a housebreaker.” Dorothy’s face became again red as she heard this, and the angry words were very nearly spoken. “The last time I saw him,” continued Miss Stanbury, “he had on a short, rough jacket, with enormous buttons, and one of those flipperty-flopperty things on his head, that the butcher-boys wear. And, oh, the smell of tobacco! As he had been up in London I suppose he thought Exeter was no better than a village, and he might do just as he pleased. But he knew that if I’m particular about anything, it is about a gentleman’s hat in the streets. And he wanted me﻿—me!﻿—to walk with him across to Mrs. MacHugh’s! We should have been hooted about the Close like a pair of mad dogs;﻿—and so I told him.”
 “All the young men seem to dress like that now, Aunt Stanbury.”
 “No, they don’t. Mr. Gibson doesn’t dress like that.”
@@ -184,17 +173,15 @@ All the world is not to know that he’s your brother; and he is dressed in such
 “Then you can’t see him that night. That’s out of the question. No doubt he’ll sleep at the Nag’s Head, as that’s the lowest radical public-house in the city. Martha shall try to find him. She knows more about his doings than I do. If he chooses to come here the following morning before he goes down to Nuncombe Putney, well and good. I shall wait up till Martha comes back from the train on Tuesday night, and hear.” Dorothy was of course full of gratitude and thanks; but yet she felt almost disappointed by the result of her aunt’s clemency on the matter. She had desired to take her brother’s part, and it had seemed to her as though she had done so in a very lukewarm manner.
 
 ===Chinese===
-
-总不能让全世界都知道他是你哥哥；再说他穿得那么一副流氓相，人家还当你在同搜门贼说话呢。”多萝西听到这里脸又红了，气话几乎出口。“我上回见他，”斯坦伯里小姐接着说，“他穿着件粗呢短上衣，钉着老大的扣子，头上扣着屠户小子们戴的那种软塌塌的玩意儿。唉，还有那股烟草味！他大概是伦敦待惯了，只当埃克塞特还不如个村子，可以为所欲为。可他明明知道，我在乎什么都不如在乎绅士在街上的那顶帽子。他还想叫我——叫我！——陪他一路走到麦克休太太家！咱们俩准得让人围着教堂区轰，当一对疯狗；——这话我当时就对他直说了。”
+总不能让全世界都知道他是你哥哥；再说他穿得那么一副流氓相，人家还当你在同撬门贼说话呢。”多萝西听到这里脸又红了，气话几乎出口。“我上回见他，”斯坦伯里小姐接着说，“他穿着件粗呢短上衣，钉着老大的扣子，头上扣着屠户小子们戴的那种软塌塌的玩意儿。唉，还有那股烟草味！他大概是伦敦待惯了，只当埃克塞特还不如个村子，可以为所欲为。可他明明知道，我在乎什么都不如在乎绅士在街上的那顶帽子。他还想叫我——叫我！——陪他一路走到麦克休太太家！咱们俩准得让人围着教堂区轰，当一对疯狗；——这话我当时就对他直说了。”
 “如今的年轻人好像都那样穿戴，斯坦伯里姑妈。”
 “不，才不。吉布森先生就不那样穿戴。”
 “可他是牧师，姑妈。”
-“兴许我是个老糊涂。多半是的；你们的意思自然就是这个。反正我老得改不动了，也不打算改。绅士同搜门贼之间有个分别，我喜欢看见这个分别。说起来人家还告诉我如今确实有个分别——搜门贼个个都长得像绅士了。也许把咱们个个都头顶地、脚朝天倒立起来才算时新；可我头一个不稀罕颠倒，也不打算试。他什么时候到埃克塞特？”
+“兴许我是个老糊涂。多半是的；你们的意思自然就是这个。反正我老得改不动了，也不打算改。绅士同撬门贼之间有个分别，我喜欢看见这个分别。说起来人家还告诉我如今确实有个分别——撬门贼个个都长得像绅士了。也许把咱们个个都头顶地、脚朝天倒立起来才算时新；可我头一个不稀罕颠倒，也不打算试。他什么时候到埃克塞特？”
 “下星期二，坐末班车。”
 “那当晚你们见不成了。想也别想。他准睡在马头客栈，那是全城最下等的激进酒馆。叫玛莎去接接看。他的行踪玛莎比我知道得多。他若肯第二天早上下农库姆·普特尼之前上这儿来一趟，那也很好。星期二晚上我等玛莎从车站回来听信儿。”多萝西自然满心感激，千恩万谢；可对姑妈在这件事上的宽恩，她心里反倒几乎有点失望。她本想挺身替哥哥出头，如今看来，这头出得实在温吞。
 
 ===Original===
-
 She had listened to an immense number of accusations against him, and had been unable to reply to them because she had been conquered by the promise of a visit. And now it was out of the question that she should speak of going. Her aunt had given way to her, and of course had conquered her.
 Late on the Tuesday evening, after ten o’clock, Hugh Stanbury was walking round the Close with his aunt’s old servant. He had not put up at that dreadfully radical establishment of which Miss Stanbury was so much afraid, but had taken a bedroom at the Railway Inn. From there he had walked up to the Close with Martha, and now was having a few last words with her before he would allow her to return to the house.
 “I suppose she’d as soon see the devil as see me,” said Hugh.
@@ -210,7 +197,6 @@ Late on the Tuesday evening, after ten o’clock, Hugh Stanbury was walking roun
 “Good night, Martha. My love to them both, and say I’ll be there tomorrow exactly at half-past nine. You’d better take it. It won’t turn to slate-stone. It hasn’t come from the old gentleman.”
 
 ===Chinese===
-
 她听了一大篇对他的指摘，却一句也没能回——只因为人家用一次探望就把她收买了。事到如今，回家的话再也提不得。姑妈让了她这一步，自然也就把她制伏了。
 星期二夜里，十点过后，休·斯坦伯里正同姑妈的老仆人在教堂区里绕圈走。他没有住进斯坦伯里小姐深恶痛绝的那家要命的激进客店，而是在铁路客栈开了间卧室。他从那里同玛莎一路走到教堂区，此刻正同她最后交代几句，才肯放她回宅子去。
 “我猜她见我还不如见魔鬼。”休说。
@@ -226,7 +212,6 @@ Late on the Tuesday evening, after ten o’clock, Hugh Stanbury was walking roun
 “晚安，玛莎。替我向她们两个问好，说我明天九点半整到。你还是收下吧。它不会变成石板的，又不是那位老先生给的。”
 
 ===Original===
-
 “I don’t want anything of that kind, Mr. Hugh;﻿—indeed I don’t.”
 “Nonsense. If you don’t take it you’ll offend me. I believe you think I’m not much better than a schoolboy still.”
 “I don’t think you’re half so good, Mr. Hugh,” said the old servant, sticking the sovereign which Hugh had given her in under her glove as she spoke.
@@ -236,17 +221,15 @@ Hugh Stanbury had great news for his sister. The cottage in which Mrs. Stanbury
 “Well, yes.
 
 ===Chinese===
-
 “这种东西我不要，休先生；——真的不要。”
 “胡说。你不收就是得罪我。我看你还当我是半个学童呢。”
 “连一半也赶不上，休先生。”老仆人说着，把休塞给她的那枚金镑掖进了手套底下。
-第二天早晨，砖宅里进行了另一场会面，斯坦伯里小姐又忙乱起来。不过这一回她的兴致比上回好得多，关于这场“降临”的性质，满口都是小玩笑。当然，她本人不见侄子；她那边不许传话，他那边也不许给她带话。可是关于他的仪表，要向她提交一份准确的报告；他走后，多萝西要能回答关于他的一连串问题。“我当然不想打听他的钱，”斯坦伯里小姐说，“只想知道那些人出得起多少钱，买他们那份便士垃圾。”这一回，叨门声还没响，她就先离屋上了楼；可她还是借阳台探头一瞥，看见了侄子这回头上确实扣着的那顶“软塌塌”的帽子。
+第二天早晨，砖宅里进行了另一场会面，斯坦伯里小姐又忙乱起来。不过这一回她的兴致比上回好得多，关于这场“降临”的性质，满口都是小玩笑。当然，她本人不见侄子；她那边不许传话，他那边也不许给她带话。可是关于他的仪表，要向她提交一份准确的报告；他走后，多萝西要能回答关于他的一连串问题。“我当然不想打听他的钱，”斯坦伯里小姐说，“只想知道那些人出得起多少钱，买他们那份便士垃圾。”这一回，叩门声还没响，她就先离屋上了楼；可她还是借阳台探头一瞥，看见了侄子这回头上确实扣着的那顶“软塌塌”的帽子。
 休·斯坦伯里给妹妹带来了大新闻。斯坦伯里太太在农库姆·普特尼住的那所村舍，是太太带着两个女儿遮身的最小最小的居处。客厅倒是有一间，卧室两间，厨房一间；可间间都小，那村舍同窝棚差不了多少。可村里另有一座房子——不算大，却极体面，三层，爬满常春藤，屋后有花园，一般称作“时钟房”（the Clock House），因为从前墙上装过一座钟。这房子新近空了出来，休告诉妹妹，他正打算租下来给母亲住。要知道，时钟房从前的住户，是每年五六百镑的人家。别的条件若也相称，这房子几乎够他们自居为郡里人家了。那里常年雇着园丁——还养着一头奶牛！
 “把时钟房给妈妈住！”
 “嗯，是。
 
 ===Original===
-
 Don’t say a word about it as yet to Aunt Stanbury, as she’ll think that I’ve sold myself altogether to the old gentleman.”
 “But, Hugh, how can mamma live there?”
 “The fact is, Dorothy, there is a secret. I can’t tell you quite yet. Of course, you’ll know it, and everybody will know it, if the thing comes about. But as you won’t talk, I will tell you what most concerns ourselves.”
@@ -255,10 +238,9 @@ Don’t say a word about it as yet to Aunt Stanbury, as she’ll think that I’
 Now Hugh Stanbury’s secret was this;﻿—that Louis Trevelyan’s wife and sister-in-law were to leave the house in Curzon Street, and come and live at Nuncombe Putney, with Mrs. Stanbury and Priscilla. Such, at least, was the plan to be carried out, if Hugh Stanbury should be successful in his present negotiations.
 
 ===Chinese===
-
 先别对斯坦伯里姑妈提一个字，免得她以为我整个人都卖给那位老先生了。”
 “可是，休，妈妈怎么住得起？”
 “实情是，多萝西，这里有个秘密。眼下还不能全告诉你。这事若成，你自然会知道，人人都会知道。可你嘴紧，我就把同咱们最要紧的先告诉你。”
 “那我呢，回不回去？”
 “当然不回——你要肯听我的。守住你姑妈。你又不想抽烟斗、戴汤姆-杰瑞帽、给便士报写稿。”
-休·斯坦伯里的秘密是这样的：路易斯·特雷维廉的妻子和小姨子将搬出柯曾街的宅子，到农库姆·普特尼来，同斯坦伯里太太和普莉希拉住在一起。至少方案是这么定的——只要休·斯坦伯里眼下的这场商谈成功。
+休·斯坦伯里的秘密是这样的：路易斯·特雷维廉的妻子和小姨子将搬出柯曾街的宅子，到农库姆·普特尼来，同斯坦伯里太太和普丽西拉住在一起。至少方案是这么定的——只要休·斯坦伯里眼下的这场商谈成功。

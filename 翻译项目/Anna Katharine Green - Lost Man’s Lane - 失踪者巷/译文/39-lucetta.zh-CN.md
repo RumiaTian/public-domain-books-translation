@@ -10,7 +10,7 @@ The fact that Saracen was loose in the yard gave me some slight concern as I ope
 It was not yet eight, and the grass was still heavy with dew. At the gate I paused. I wished to go farther, but Mr. Gryce’s injunction had been imperative about venturing into the lane alone. Besides—No, that was not a horse’s hoof. There could be no one on the road so early as this. I was alarming myself unnecessarily, yet—Well, I held my place, a little awkwardly, perhaps. Self-consciousness is always awkward, and I could not help being a trifle self-conscious at a meeting so unexpected and—But the more I attempt to explain, the more confused my expressions become, so I will just say that, by this very strange chance, I was leaning over the gate when Mr. Trohm rode up for the second time and found me there.
 
 ===Chinese===
-第二天早晨，我同云雀一道起了身。一夜安睡，旧日的精力全都回到了身上。一个新的难题摆在我面前；如今诺利斯家既已从警方嫌疑名单上勾去，这难题便格外引人入胜。简大妈和那几件首饰，将是格赖斯先生下一步查探的起点。它们该不该也成为我的起点呢？在这一点上，我的决断踌躇不前；想着呼吸一口新鲜空气或许有助于拿定主意，我便决意趁早出去走走一趟，权当是了结这桩重大问题的一个法子。
+第二天早晨，我同云雀一道起了身。一夜安睡，旧日的精力全都回到了身上。一个新的难题摆在我面前；如今诺利斯家既已从警方嫌疑名单上勾去，这难题便格外引人入胜。简大妈和那几件首饰，将是格赖斯先生下一步查探的起点。它们该不该也成为我的起点呢？在这一点上，我的决断踌躇不前；想着呼吸一口新鲜空气或许有助于拿定主意，我便决意趁早出去走一趟，权当是了结这桩重大问题的一个法子。
 
 我穿过宅子往前门去时，屋里一片寂静。但这寂静已失了它的可怖，这座老宅也失了它那摄人心魄的神秘。然而它并未因此丢了意趣。待我想到阿尔西娅·诺利斯——我青春岁月里的那个阿尔西娅——刚刚在这些墙壁之内咽了气，她不知我近在咫尺，正如我先前不知她就在此间，我便觉得，任凭怎样的旧日传奇，任凭掠过的幽灵、逼人的鬼影带来怎样的恐怖，都比不上这番归来之奇，比不上伴随它而来的种种离奇骇人的情事。而且事情还没有到头。眼下一切看上去固然太平，我却仍觉得，结局尚未到来。
 
@@ -30,7 +30,7 @@ That we were engaged more than five minutes in this conversation I cannot believ
 
 不过就算有什么可说的，我也不会开口，因为他见我这个时辰正在赏玩自然，一脸的心满意足，我再多说一句都是多余。他没有下马——下马便显出存心——但他勒住了马，然后——唉，我们两个都早过了谈情说爱的年纪，他说了些什么，谅也不会引起公众的兴趣，尤其那些话与失踪案无关，与前一天诺利斯宅中的发现无关，也与我们至今倾注心神的种种问题无关。
 
-要说这场交谈超过了五分钟，我是不能信的。我一向把时辰掐得极准，可那天早晨，我实实在在丢了足足半个钟头，至今说不明白它的去向。
+要说这场交谈超过了五分钟，我是不能信的。我一向把时辰掐得极准，可那天早晨，我实实在在丢了足足半个钟头，至今说不明白它的去向。也许这半个钟头全花在了收尾那场简短的讨论上——这场讨论您或许会感兴趣，因为它谈的是警方的举措。
 
 ===Original===
 “Nothing came of the investigations made by Mr. Gryce yesterday, I perceive,” Mr. Trohm had remarked, with some reluctance, as he gathered up his reins to depart. “Well, that is not strange. How could he have hoped to find any clue to such a mystery as he is engaged to unearth, in a house presided over by Miss Knollys?”
@@ -452,5 +452,5 @@ And without another glance at any of us she turned and fled toward the house.
 
 「洛琳！洛琳！他离开我们的时候，就是顺着那边走的！」姑娘尖声叫道，像一道幽魂似的腾起身来，指向东边斯皮尔执事家的方向。「他没了！他失踪了！可他的下场决不能就这样成一桩谜。我偏要去揭这个底。我——我——今夜，你们自会再得到我的音信。」
 
-她不再看我们中任何一眼，转过身，朝宅子飞奔而去。
+她不再看我们中任何人一眼，转过身，朝宅子飞奔而去。
 

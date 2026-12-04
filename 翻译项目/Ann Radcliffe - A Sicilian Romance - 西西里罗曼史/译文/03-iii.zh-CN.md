@@ -59,7 +59,8 @@ The interest which these mysterious circumstances excited in the mind of Julia, 
  Beneath her sober, chasten’d reign.
 
 ===Chinese===
-> 薄暮罩着露湿的暗影，缓缓沉向海面；  
+> 薄暮罩着露湿的暗影，  
+> 缓缓沉向海面；  
 > 看那绛紫的辉光渐隐，  
 > 归于她静穆清肃的治权。
 
@@ -315,7 +316,7 @@ Ferdinand in passing from the marquis met Hippolitus. He was pacing the gallery 
 
 侯爵正要离开，费迪南德觉得此刻必须言明：那些声响是他亲身所闻。“恕我直言，大人，”他说，“方才这件事上，我一直谨遵您的教诲——我只信了自己感官作证。那些声响我亲耳听见，不容置疑。”侯爵似为之一震。费迪南德察觉了他神色的变化，便愈发恳切地力陈此事，侯爵终于换上一副凝重而事关紧要的面容，命他晚间到自己的密室觐见。
 
-费迪南德从侯爵那里出来，遇见了希波利图斯。他正在画廊里踱步，神情大为不宁；一见费迪南德，他便迎上前来。“我心里烦乱得很，”他语调忧郁地说，“请你为我出出主意。我们到那间屋里去，好不受打扰地一谈.
+费迪南德从侯爵那里出来，遇见了希波利图斯。他正在画廊里踱步，神情大为不宁；一见费迪南德，他便迎上前来。“我心里烦乱得很，”他语调忧郁地说，“请你为我出出主意。我们到那间屋里去，好不受打扰地一谈。
 
 ===Original===
 “You are not ignorant,” said he, throwing himself into a chair, “of the tender sentiments which your sister Julia has inspired. I entreat you by that sacred friendship which has so long united us, to afford me an opportunity of pleading my passion. Her heart, which is so susceptible of other impressions, is, I fear, insensible to love. Procure me, however, the satisfaction of certainty upon a point where the tortures of suspence are surely the most intolerable.”
@@ -327,13 +328,13 @@ Ferdinand in passing from the marquis met Hippolitus. He was pacing the gallery 
 “The very reverse,” replied Ferdinand; “ ’tis you who deceive yourself, or rather it is the delicacy of the passion which animates you, and which will ever operate against your clear perception of a truth in which your happiness is so deeply involved. Believe me, I speak not without reason:﻿—she loves you.”
 
 ===Chinese===
-“你并非不知，”他一屁股坐进椅子里，说道，“令妹朱莉娅在我心中唤起了怎样的柔情。凭着我们多年缔结的神圣友谊，我恳求你，给我一个求诉衷情的机会。她的心对别的一切印象都那样敏感，我却恐怕它偏偏对爱情无动于衷。但无论如何，请让我得到一个确定的答案——在这样的事情上，悬而未决的煎熬实在最难忍受。”
+“你并非不知，”他坐进椅子里，说道，“令妹朱莉娅在我心中唤起了怎样的柔情。凭着我们多年缔结的神圣友谊，我恳求你，给我一个求诉衷情的机会。她的心对别的一切印象都那样敏感，我却恐怕它偏偏对爱情无动于衷。但无论如何，请让我得到一个确定的答案——在这样的事情上，悬而未决的煎熬实在最难忍受。”
 
 “你的洞察力，”费迪南德答道，“这一回可是失灵了；不然，你眼下也就免了这份你抱怨着的煎熬，因为你会发现我早已看在眼里的事——朱莉娅看你的目光，藏着偏爱。”
 
 “别这样，”希波利图斯说，“别用奉承使失望更加可怕；也别让友情的偏爱护住你的判断。你的知觉被感情的炽热蒙蔽了；因为你以为我配得上她的青眼，便相信我已然得到。唉！你骗得了你自己，骗不了我！”
 
-“恰恰相反，”费迪南德答道，“如今是你自己在骗自己；或者说，是那份充盈于你的爱情的细腻在作祟——它永远会遮蔽你的眼，使你辨不清那个与你的幸福休戚相关的真相。相信我，我这话不是无凭无据：她爱你。
+“恰恰相反，”费迪南德答道，“如今是你自己在骗自己；或者说，是那份充盈于你的爱情的细腻在作祟——它永远会遮蔽你的眼，使你辨不清那个与你的幸福休戚相关的真相。相信我，我这话不是无凭无据：她爱你。”
 
 ===Original===
 At these words Hippolitus started from his seat, and clasping his hands in fervent joy, “Enchanting sounds!” cried he, in a voice tenderly impassioned; “*could* I but believe ye!﻿—could I *but* believe ye-this world were paradise!”
@@ -401,7 +402,7 @@ This speech fell like the dart of death upon the heart of Julia. She sat motionl
 
 朱莉娅虽然因心迹被人撞破的那番情由而羞窘万端，但最初的震动平息之后，尝到的却是欢喜多于苦涩。方才那场谈话，把恋人的深情描画得淋漓尽致。他的不自信——他对自己美德之效力的后知后觉——及至确信终于逼入心中时他那迸发的狂喜，还有他发现朱莉娅之后的举止，一并向她证明了他的爱情既细腻又深挚；她便任自己的心沉入纯粹而无杂质的欢悦之中。侯爵召她去藏书室，把她从这种幻梦般的幸福中唤醒。这样的事非同寻常，她又是惊讶，又怀着战战兢兢的好奇前去。她见他正在屋中踱步，凝神深思，直到她关上门他才察觉。他脸上那股威严的冷峻令她心惊，也使她预感到将有要事。他在她身边坐下，默然了片刻。终于，他目光紧盯着她：“我的孩子，”他说，“我派人叫你来，是要告知等着你的尊荣。卢奥沃公爵（the Duke de Luovo）已向你求婚。这样一门光彩的联姻，出乎我的期望。你会怀着它应得的感激领受这份抬举，并着手筹备婚典。”
 
-这番话像死亡的飞镖，直扎进朱莉娅的心。她坐着动弹不得——呆若木雕，连话都说不出来。侯爵看见她的惊愕，却错会了缘由：“我承认，”他说，“这件事是有些仓促；可这样一份你自己全然不配的抬举所带来的喜悦，理应压倒你本可以纵容的那一点点女儿家的软弱。退下吧，定定神；还要记住，”他接着说，声音严厉，“现在不是耍小性子的时候。”这几句话把朱莉娅从可怕的木然中惊醒。“啊！父亲，”她扑倒在他脚下，说道，“请别在这样的的事上强用您的威权——顺从您，比死还可怕；倘若顺从您果真还有可能的话。”——“住口，”侯爵说，“别再装模作样，拿出你应有的样子来。”——“恕我直言，大人，”她答道，“我的苦楚，唉！不是装的。我无法爱那位公爵。”——“去！”侯爵打断她，“别拿这样幼稚荒唐的借口来撩拨我的怒火。”——“可是请听我说，大人，”朱莉娅说着，眼里涌起泪水，“怜悯怜悯一个孩子的苦楚吧，直到此刻之前，她从不敢违逆您的命令。”
+这番话像死亡的飞镖，直扎进朱莉娅的心。她坐着动弹不得——呆若木雕，连话都说不出来。侯爵看见她的惊愕，却错会了缘由：“我承认，”他说，“这件事是有些仓促；可这样一份你自己全然不配的抬举所带来的喜悦，理应压倒你本可以纵容的那一点点女儿家的软弱。退下吧，定定神；还要记住，”他接着说，声音严厉，“现在不是耍小性子的时候。”这几句话把朱莉娅从可怕的木然中惊醒。“啊！父亲，”她扑倒在他脚下，说道，“请别在这样的事上强用您的威权——顺从您，比死还可怕；倘若顺从您果真还有可能的话。”——“住口，”侯爵说，“别再装模作样，拿出你应有的样子来。”——“恕我直言，大人，”她答道，“我的苦楚，唉！不是装的。我无法爱那位公爵。”——“去！”侯爵打断她，“别拿这样幼稚荒唐的借口来撩拨我的怒火。”——“可是请听我说，大人，”朱莉娅说着，眼里涌起泪水，“怜悯怜悯一个孩子的苦楚吧，直到此刻之前，她从不敢违逆您的命令。”
 
 ===Original===
 “Nor shall she now,” said the marquis. “What﻿—when wealth, honor, and distinction, are laid at my feet, shall they be refused, because a foolish girl﻿—a very baby, who knows not good from evil, cries, and says she cannot love! Let me not think of it﻿—My just anger may, perhaps, outrun discretion, and tempt me to chastise your folly.﻿—Attend to what I say﻿—accept the duke, or quit this castle forever, and wander where you will.” Saying this, he burst away, and Julia, who had hung weeping upon his knees, fell prostrate upon the floor. The violence of the fall completed the effect of her distress, and she fainted. In this state she remained a considerable time. When she recovered her senses, the recollection of her calamity burst upon her mind with a force that almost again overwhelmed her. She at length raised herself from the ground, and moved towards her own apartment, but had scarcely reached the great gallery, when Hippolitus entered it. Her trembling limbs would no longer support her; she caught at a bannister to save herself; and Hippolitus, with all his speed, was scarcely in time to prevent her falling. The pale distress exhibited in her countenance terrified him, and he anxiously enquired concerning it. She could answer him only with her tears, which she found it impossible to suppress; and gently disengaging herself, tottered to her closet. Hippolitus followed her to the door, but desisted from further importunity. He pressed her hand to his lips in tender silence, and withdrew, surprised and alarmed.

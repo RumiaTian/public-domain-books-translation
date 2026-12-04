@@ -14,8 +14,6 @@ The world was flowing in on them—here a little trickle, there a rush. So many 
 
 外面的世界正朝他们涌进来——这边渗进一线细流，那边冲开一股急湍。人比从前多了那么多，要干的事也那么多！跳舞啦，野餐啦，活人画（tableaux）啦——哦，生活真有趣！
 
----
-
 ===Original===
 May tried to pull Mamma's gown together at the waist while Mamma looked Maggie and Lily over. She knew May would be all right, but the other two were so careless.
 

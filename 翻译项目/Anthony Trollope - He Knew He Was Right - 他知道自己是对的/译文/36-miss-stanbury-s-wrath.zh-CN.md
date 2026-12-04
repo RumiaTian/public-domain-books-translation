@@ -1,14 +1,11 @@
 ## XXXVI Miss Stanbury’s Wrath / 第三十六章 斯坦伯里小姐之怒
 ===Original===
-
 Punctually at eleven o’clock on the Friday morning Mr. Gibson knocked at the door of the house in the Close. The reader must not imagine that he had ever wavered in his intention with regard to Dorothy Stanbury, because he had been driven into a corner by the pertinacious ingenuity of Miss French. He never for a moment thought of being false to Miss Stanbury the elder. Falseness of that nature would have been ruinous to him﻿—would have made him a marked man in the city all his days, and would probably have reached even to the bishop’s ears. He was neither bad enough, nor audacious enough, nor foolish enough, for such perjury as that. And, moreover, though the wiles of Arabella had been potent with him, he very much preferred Dorothy Stanbury. Seven years of flirtation with a young lady is more trying to the affection than any duration of matrimony. Arabella had managed to awaken something of the old glow, but Mr. Gibson, as soon as he was alone, turned from her mentally in disgust. No! Whatever little trouble there might be in his way, it was clearly his duty to marry Dorothy Stanbury. She had the sweetest temper in the world, and blushed with the prettiest blush! She would have, moreover, two thousand pounds on the day she married, and there was no saying what other and greater pecuniary advantages might follow. His mind was quite made up; and during the whole morning he had been endeavouring to drive all disagreeable reminiscences of Miss French from his memory, and to arrange the words with which he would make his offer to Dorothy. He was aware that he need not be very particular about his words, as Dorothy, from the bashfulness of her nature, would be no judge of eloquence at such a time. But still, for his own sake, there should be some form of expression, some propriety of diction. Before eleven o’clock he had it all by heart, and had nearly freed himself from the uneasiness of his falsehood to Arabella. He had given much serious thought to the matter, and had quite resolved that he was right in his purpose, and that he could marry Dorothy with a pure conscience, and with a true promise of a husband’s love. “Dear Dolly!” he said to himself, with something of enthusiasm as he walked across the Close. And he looked up to the house as he came to it. There was to be his future home. There was not one of the prebends who had a better house.
 
 ===Chinese===
-
 礼拜五早晨十一点整，吉布森先生敲响了教堂区那所宅子的门。读者切不可因为他在弗伦奇小姐锲而不舍的手段逼迫下落荒而逃过，就以为他在多萝西·斯坦伯里这件事上的主意动摇过。他一刻也不曾想过对老斯坦伯里小姐失信。那种失信于他是毁灭性的——会叫他一辈子在全城抬不起头，多半还会传到主教耳朵里。那样的背誓，他没有坏到那个份上，没有胆大到那个份上，也没有蠢到那个份上。再说，虽然阿拉贝拉的狐媚手段在他身上见效，他还是远为喜欢多萝西·斯坦伯里。同一位年轻小姐调情调上七年，对感情的磨蚀比多少年的婚姻都狠。阿拉贝拉确实唤醒了几分旧日的热焰；可吉布森先生一独处，心里便带着腻烦把她撇开了。不！路上无论有多少小小不痛快，娶多萝西·斯坦伯里明明白白是他的本分。她有天下最甜的脾气，红起脸来红得最好看！再说，她成婚那天就有两千镑，往后还有多少更大的钱财好处，谁说得准。他的主意打定了；一整个早晨，他都在竭力把弗伦奇小姐那些不痛快的回忆从脑子里赶出去，斟酌向多萝西求婚的词句。他知道词句不必太讲究——多萝西天生害臊，那种时刻评不了口才的高下。可为了他自己，总得有个格式，有个措辞的分寸。十一点之前，他把一切都背熟了，对阿拉贝拉撒的那个谎带来的不安也几乎排遣干净了。这事他反复正经想过，完全断定自己的打算没错，娶多萝西可以娶得良心干干净净，丈夫的爱的许诺也许得实心实意。“亲爱的多莉！”他穿过教堂区时，带着几分热情自语。走到宅前，他抬头仰望。那将是他将来的家。名誉牧师里没有谁的房子比这更好。
 
 ===Original===
-
 And there was a dove-like softness about Dorothy’s eyes, and a winning obedience in her manner, that were charming. His lines had fallen to him in very pleasant places. Yes;﻿—he would go up to her, and take her at once by the hand, and ask her whether she would be his, now and forever. He would not let go her hand till he had brought her so close to him that she could hide her blushes on his shoulder. The whole thing had been so well conceived, had become so clear to his mind, that he felt no hesitation or embarrassment as he knocked at the door. Arabella French would, no doubt, hear of it soon. Well;﻿—she must hear of it. After all she could do him no injury.
 He was shown up at once into the drawing-room, and there he found﻿—Miss Stanbury the elder. “Oh, Mr. Gibson!” she said at once.
 “Is anything the matter with﻿—dear Dorothy?”
@@ -25,10 +22,9 @@ He was shown up at once into the drawing-room, and there he found﻿—Miss Stan
 “How can I say what such a young woman will do?
 
 ===Chinese===
-
 多莉的眼睛里有一种鸽子似的温柔，举止里有一种招人怜的顺从，都是迷人的。他的签落在了上好的地方。是；——他要走上前去，一把拉住她的手，问她可愿意从今往后、直到永远都属于他。他不放开她的手，直到把她拉得贴近身边，近得可以把红脸藏上他的肩头。这一整套他设想得这样周全，心里这样清楚，敲门时竟无半点迟疑或局促。阿拉贝拉·弗伦奇不久自会听说。听说了也好；——她总得听说。归根到底，她伤不着他。
 他立刻被引进客厅，在那里见到的是——老斯坦伯里小姐。“哎呀，吉布森先生！”她劈头就说。
-“亲爱……多萝西出什么事了？”
+“亲爱的——多萝西出什么事了？”
 “她是我开天辟地以来见过的最犟、最死心眼儿的年轻女人。”
 “不会吧！到底怎么了，斯坦伯里小姐？”
 “怎么了？就是这么回事。我说破了嘴皮，她也不肯下楼来同您说话。”
@@ -42,7 +38,6 @@ He was shown up at once into the drawing-room, and there he found﻿—Miss Stan
 “这样的年轻女人要干什么，我怎么说得准？
 
 ===Original===
-
 I’m never allowed a way of my own for a moment. There’s Brooke Burgess been scolding me at that rate I didn’t know whether I stood on my head or my heels. And I don’t know now.”
 Then there was a pause, while Mr. Gibson was endeavouring to decide what would now be his best course of action. “Don’t you think she’ll ever come round, Miss Stanbury?”
 “I don’t think she’ll ever come any way that anybody wants her to come, Mr. Gibson.”
@@ -57,7 +52,6 @@ Mr. Gibson was silent for a minute or two, during which he walked up and down t
 This was very ill-natured, and was felt by Mr. Gibson to be so rude, that he almost turned upon his patroness in anger. He had known Dolly for not more than three months, and had devoted himself to her, to the great anger of his older friends. He had come this morning true to his appointment, expecting that others would keep their promises to him, as he was ready to keep those which he had made;﻿—and now he was told that it was his fault! “I do think that’s rather hard, Miss Stanbury,” he said.
 
 ===Chinese===
-
 我从来就没一刻按过自己的主意。布鲁克·伯吉斯又把我骂了个昏天黑地，弄得我头朝下还是脚朝下都分不清。如今也还没分清。”
 随后是一阵沉默，吉布森先生正努力判断眼下怎样行动最好。“您看她永远不肯回心转意么，斯坦伯里小姐？”
 “我看她永远不会照任何人指望的路子走，吉布森先生。”
@@ -72,7 +66,6 @@ This was very ill-natured, and was felt by Mr. Gibson to be so rude, that he al
 这话刻毒之至，吉布森先生听着无礼到那样，几乎要朝这位恩主发作起来。他认识多莉不过三个月，倾心于她，把老朋友们得罪了个遍。今天早晨他守信赴约，指望旁人像他守约一样守他们对他的许诺；——如今倒被告知是他的错！“我看这未免太冤了，斯坦伯里小姐，”他说。
 
 ===Original===
-
 “So you have,” said she;﻿—“nasty, slatternly girls, without an idea inside their noddles. But it’s no use your scolding me.”
 “I didn’t mean to scold, Miss Stanbury.”
 “I’ve done all that I could.”
@@ -82,27 +75,23 @@ This was very ill-natured, and was felt by Mr. Gibson to be so rude, that he al
 In the meantime, there was an uncomfortable scene in progress between Dorothy and her aunt.
 
 ===Chinese===
-
 “本来就是，”她说；“两个邋遢货丫头，脑袋壳里连个主意都没有。可你骂我也没用。”
 “我不是要骂，斯坦伯里小姐。”
 “能做的我全做了。”
 “您说她连见我一分钟也不肯？”
 “她说不肯。我总不能叫玛莎把她背下楼。”
-“那么，暂且我还是告辞的好，”吉布森先生说，又顿了顿。他就这样走了，一个愁苦的、遭了霜打的男人。出了教堂区，他穿进南草场，沿新街朝海维特里路走去。走这条路他本无存心，却一路走到望见弗伦奇太太的宅子。慢慢走过时，他抬头望了望窗子，心头掠过一丝罗曼史的情味。他年轻的爱情埋在那里了，还是没有？若埋了，是埋在那两位俏姑娘哪一位身上？直到昨夜为止的这两年，得势的自然是卡米拉。可阿拉贝拉也是位甜人儿；而且曾有那么一段——那些温存段落正进行的时候——他觉得天下的年轻女人没有比她更甜的。他年轻时也曾有过一段罗曼史的岁月、一个热情的时代、一场短促而美妙的、舌头滚烫的疯狂假日；——可这一切如今都完了。然而他如今还张着三张弓——他这样对自己说——而人生婚嫁的大事，竟还没办。他一路走，一路倾向于认定：这一生他要独行到底，做一个勤勉、有用、然而愁苦的男人。经过他这样的历练，他还怎么能再向一个女人谈起自己的心？这一路，他的心思频频回到多萝西·斯坦伯里身上；而且，毫无疑问，他觉得自己向她谈起过许多回心了。三点前他回到寓所，吃了顿提早的午饭，四点去大教堂主持晚祷。晚上他在家消磨，想着早年那些罗曼史。斯坦伯里小姐若看见他陷在安乐椅里、面前挡着一份《埃克塞特守卫报》——嘴里还叼着烟斗，她会说什么？
+“那么，暂且我还是告辞的好，”吉布森先生说，又顿了顿。他就这样走了，一个愁苦的、遭了霜打的男人。出了教堂区，他穿进南草场，沿新街朝海维特里路走去。走这条路他本无存心，却一路走到望见弗伦奇太太的宅子。慢慢走过时，他抬头望了望窗子，心头掠过一丝罗曼史的情味。他年轻的爱情埋在那里了，还是没有？若埋了，是埋在那两位俏姑娘哪一位身上？直到昨夜为止的这两年，得势的自然是卡米拉。可阿拉贝拉也是位甜人儿；而且曾有那么一段——那些温存段落正进行的时候——他觉得天下的年轻女人没有比她更甜的。他年轻时也曾有过一段罗曼史的岁月、一个热情的时代、一场短促而美妙的、舌头滚烫的疯狂假日；——可这一切如今都完了。然而他如今弓上还备着三根弦——他这样对自己说——而人生婚嫁的大事，竟还没办。他一路走，一路倾向于认定：这一生他要独行到底，做一个勤勉、有用、然而愁苦的男人。经过他这样的历练，他还怎么能再向一个女人谈起自己的心？这一路，他的心思频频回到多萝西·斯坦伯里身上；而且，毫无疑问，他觉得自己向她谈起过许多回心了。三点前他回到寓所，吃了顿提早的午饭，四点去大教堂主持晚祷。晚上他在家消磨，想着早年那些罗曼史。斯坦伯里小姐若看见他陷在安乐椅里、面前挡着一份《埃克塞特守卫报》——嘴里还叼着烟斗，她会说什么？
 这其间，多萝西同姑妈之间一场难受的戏正演着。
 
 ===Original===
-
 Brooke Burgess, as desired, had left the house before eleven, having taken upon himself, when consulted, to say in the mildest terms, that he thought that, in general, young women should not be asked to marry if they did not like to;﻿—which opinion had been so galling to Miss Stanbury that she had declared that he had so scolded her, that she did not know whether she was standing on her head or her heels. As soon as Mr. Gibson left her, she sat herself down, and fairly cried. She had ardently desired this thing, and had allowed herself to think of her desire as of one that would certainly be accomplished. Dorothy would have been so happy as the wife of a clergyman! Miss Stanbury’s standard for men and women was not high. She did not expect others to be as self-sacrificing, as charitable, and as good as herself. It was not that she gave to herself credit for such virtues; but she thought of herself as one who, from the peculiar circumstances of life, was bound to do much for others. There was no end to her doing good for others﻿—if only the others would allow themselves to be governed by her. She did not think that Mr. Gibson was a great divine; but she perceived that he was a clergyman, living decently﻿—of that secret pipe Miss Stanbury knew nothing﻿—doing his duty punctually, and, as she thought, very much in want of a wife. Then there was her niece, Dolly﻿—soft, pretty, feminine, without a shilling, and much in want of someone to comfort and take care of her. What could be better than such a marriage! And the overthrow to the girls with the big chignons would be so complete! She had set her mind upon it, and now Dorothy said that it couldn’t, and it wouldn’t, and it shouldn’t be accomplished! She was to be thrown over by this chit of a girl, as she had been thrown over by the girl’s brother! And, when she complained, the girl simply offered to go away!
 At about twelve Dorothy came creeping down into the room in which her aunt was sitting, and pretended to occupy herself on some piece of work. For a considerable time﻿—for three minutes perhaps﻿—Miss Stanbury did not speak. She had resolved that she would not speak to her niece again﻿—at least, not for that day. She would let the ungrateful girl know how miserable she had been made. But at the close of the three minutes her patience was exhausted. “What are you doing there?” she said.
 
 ===Chinese===
-
 布鲁克·伯吉斯遵嘱十一点前出了门；被请教时，他用最温和的字句说了自己的见解：照一般的道理，年轻姑娘不愿意，就不该强求她们嫁人；——这个意见把斯坦伯里小姐刺得那样痛，以致她逢人就说被他骂了个昏天黑地、头脚颠倒。吉布森先生一走，她坐下来，索性哭了。她热切巴望过这件事，也放任自己把这巴望当成必成之事。多萝西做牧师的太太该多幸福！斯坦伯里小姐对世人的标准不高。她并不指望旁人像她自己这样肯牺牲、这样宽厚、这样好。倒不是她自居这些美德；她是把自己看作一个因处境特殊而注定要为旁人多做事的人。为旁人做好事，她做起来没有个完——只要旁人肯由她做主。她不认为吉布森先生是什么大神学家；可她看得出他是位教士，日子过得体面——那杆秘密的烟斗，斯坦伯里小姐一无所知——尽职守时，而且照她看，非常需要一位太太。再说她侄女多莉——温柔、俏丽、有女人味，身无分文，非常需要有人疼、有人照管。这样的婚姻还有什么更好的！而且盘大发髻那两个姑娘从此一败涂地，又是多么彻底！她一心认定了这件事，如今多萝西却说不能、不肯、不应成！她要被这个黄毛丫头甩了，像先前被这丫头的哥哥甩了一样！而且她一诉苦，这丫头干脆提出要走！
 十二点光景，多萝西蹑手蹑脚下到姑妈坐着的屋里，装作忙一件针线。有好一阵——约莫三分钟——斯坦伯里小姐一言不发。她原打定主意不再同侄女说话——至少当天不说。她要叫这忘恩负义的丫头知道，她被弄得多苦。可三分钟一到，她的耐性用尽了。“你在那儿做什么？”她说。
 
 ===Original===
-
 “I am quilting your cap, Aunt Stanbury.”
 “Put it down. You shan’t do anything for me. I won’t have you touch my things any more. I don’t like pretended service.”
 “It is not pretended, Aunt Stanbury.”
@@ -129,7 +118,6 @@ But Dorothy had been very busy. She had been making up her mind, and had determi
 “Bother!” exclaimed Miss Stanbury.
 
 ===Chinese===
-
 “我在给您绗软帽，斯坦伯里姑妈。”
 “放下。不许你替我做任何事。不许你再碰我的东西。我不喜欢假惺惺的伺候。”
 “不是假惺惺，斯坦伯里姑妈。”
@@ -156,7 +144,6 @@ But Dorothy had been very busy. She had been making up her mind, and had determi
 “去她的！”斯坦伯里小姐喊起来。
 
 ===Original===
-
 “I have﻿—and I do love you, though you won’t believe it. But I am sure I oughtn’t to remain to make you unhappy. I shall never forget all that you have done for me; and though you call me ungrateful, I am not. But I know that I ought not to stay, as I cannot do what you wish. So, if you please, I will go back to Nuncombe.”
 “You’ll not do anything of the kind,” said Miss Stanbury.
 “But it will be better.”
@@ -164,7 +151,6 @@ But Dorothy had been very busy. She had been making up her mind, and had determi
 “It is not that I’m tired, Aunt Stanbury. It isn’t that at all.” Dorothy had now become red up to the roots of her hair, and her eyes were full of tears. “But I cannot stay where people think that I am ungrateful. If you please, Aunt Stanbury, I will go.” Then, of course, there was a compromise. Dorothy did at last consent to remain in the Close, but only on condition that she should be forgiven for her sin in reference to Mr. Gibson, and be permitted to go on with her aunt’s cap.
 
 ===Chinese===
-
 “快活过——而且我爱您，尽管您不信。可我断乎不该留下来叫您不痛快。您为我做的一切，我一辈子忘不了；您尽管骂我忘恩负义，我不是。可我不能照您的心愿做，就知道不该留下。所以，您若允许，我回农库姆去。”
 “你哪儿也不许去，”斯坦伯里小姐说。
 “可那样更好。”

@@ -8,7 +8,7 @@ Lily joined Maggie in gazing out from behind a pinch back of bedroom window curt
 ===Chinese===
 「你记住我的话，莉莉——沃兹沃思·罗宾逊要向梅求婚了；不但如此，我看她还会点头应下他。你瞧——他其实长得不赖——算不上*英俊*，可有几分耐看——」
 
-莉莉凑到玛吉身旁，跟她一道从卧室窗帘捏拢的褶裥后面朝外张望。罗宾逊先生把自行车靠树支好，解下把白网球裤裤脚绷紧在脚踝上的小夹子，在那张郑重的红棕色脸孔上端端了端正那顶白色小帽，又从车把上挂着的网兜里取出一只盒子。「巧克力。」莉莉说。
+莉莉凑到玛吉身旁，跟她一道从卧室窗帘捏拢的褶裥后面朝外张望。罗宾逊先生把自行车靠树支好，解下把白网球裤裤脚绷紧在脚踝上的小夹子，在那张郑重的红棕色脸孔上端正了那顶白色小帽，又从车把上挂着的网兜里取出一只盒子。「巧克力。」莉莉说。
 
 ===Original===
 May had been watching, too, with a feeling of fingers closing around her heart, squeezing it lightly. Her knees trembled and she felt suddenly weak, and had to sit down on her bed a moment﻿—had to fling herself down with her face in the pillow.
@@ -116,8 +116,6 @@ The moon turned the river to silver silk and showed frills of white flowers edgi
 ===Chinese===
 月亮把河水织成一匹银绸，照亮了花园小径两旁镶的白色花边。空气里浸透了月光和芬芳。一晚上，梅在花园里寸步不离维克托和黛西，尽管他们俩必定不情愿。可她才不要跟那件又傻气又一本正经的东西单独待在一处——
 
----
-
 ===Original===
 Maggie could stop worrying about Daisy, for she had gone away﻿—gone away forever. Cousin Sam doubled up groaning one day on his old leather sofa, said to her, trying to smile, “Don’t you worry, honey,” and died. And Daisy cried as if her heart were broken, and, covered with crêpe, yards and yards and yards of crêpe, went back to New York as fast as she could go, hardly stopping long enough to say goodbye, even to Victor. Meadowbrook was sold to strangers now.
 
@@ -126,7 +124,7 @@ A year later they saw her picture in “Types of Fair Women” in *Munsey’s Ma
 ===Chinese===
 玛吉不必再为黛西操心了，因为她走了——一去不回头地走了。一天，萨姆表哥在那张旧皮沙发上苦哼着蜷成一团，朝她强作笑容：「你别担心，宝贝儿。」说完就去了。黛西哭得肝肠寸断，浑身裹着黑纱（crêpe）——一码又一码又一码的黑纱——便火速赶回纽约去了，几乎没停下来好好道个别，连跟维克托也没有。草溪庄园如今卖给了外人。
 
-一年后，她们在《芒西杂志》（*Munsey's Magazine*）的「美人典型」（Types of Fair Women）里看到她的照片，得知她又嫁了人。他的姐妹们怕维克托心里难受，想把这话婉婉地透给他，他却早已听说，而且仿佛全不在意。
+一年后，她们在《芒西杂志》（*Munsey's Magazine*）的「美人典型」（Types of Fair Women）里看到她的照片，得知她又嫁了人。他的姐姐们怕维克托心里难受，想把这话婉婉地透给他，他却早已听说，而且仿佛全不在意。
 
 ===Original===
 “Well, *that’s* a relief!” thought Maggie, and yet﻿—how could he be so cheerful, when he had seemed really to love Daisy? “Victor’s unselfish,” she told herself. “When he’s unhappy he keeps it to himself.”
@@ -171,21 +169,21 @@ For the second time the thunder of war came to the Campions﻿—more distant no
 战争的雷声第二次滚到坎皮恩家头顶——这回远了一些，在古巴。四月底，对西班牙宣了战——这么美的时节，哪是叫人打仗的日子，玛吉想，一边拉下一枝苹果树的枝条，嗅着那红色的花苞和玫瑰色、银白色的花朵。话虽如此，「缅因号」（Maine）总归不能忘。维克托总拿它唱个不停。
 
 > 「『西班牙，西班牙，西班牙，
->
+
 > 你怎么就不知羞？
->
+
 > 为什么呀为什么，
->
+
 > 炸沉了缅因号还不肯罢休？
->
+
 > 一，二，三，
->
+
 > 古巴就要得自由，
->
+
 > 今夜的老城
->
+
 > 将有一场
->
+
 > 火热的热闹！』」
 
 ===Original===

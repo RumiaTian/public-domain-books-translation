@@ -24,7 +24,7 @@ Every carpet was taken up, every piece of furniture was moved, every trunk and b
 ===Chinese===
 别人纵然受害，旁人纵然吃亏，横竖没有谁受的委屈比他更重。他心里就是这么看的。哪怕那遗嘱永远找不出来，落在他头上的不义又是何其残忍！这份产业的继承人，又不是他自己讨来的！那不是他干的。是他被请了来，好让他以继承人的身份受接纳；可他既来了，这地方上下人等就没有一个不亏待他。佃户们拿白眼看他；连仆人们也傲慢无礼；他表妹伊莎贝尔（Isabel），当他提出愿把一切与她分享的时候，竟说她恨他恨得咬牙；他伯父本人，更是在伤害之上再堆羞辱，在不义之外又加轻蔑。
 
-「不错，我原是要你做我的继承人，也是为这个才把你唤了来。如今我看你竟是这样一个不成器的东西，我便改了主意。」——他伯父对他说的话、为他做的事，说到底便是这一句。事既如此，谁还能指望他特地委屈自己，去修那种格外的宽宏大量？他们要遗嘱，让他们自己找去！纵使他打定主意同这份产业再不相干，纵使他肯把一切于他有利的遗嘱一概不认，他也决不告诉他们这份遗嘱上哪儿去找。他们有难处，凭什么要他帮衬？
+“不错，我原是要你做我的继承人，也是为这个才把你唤了来。如今我看你竟是这样一个不成器的东西，我便改了主意。”——他伯父对他说的话、为他做的事，说到底便是这一句。事既如此，谁还能指望他特地委屈自己，去修那种格外的宽宏大量？他们要遗嘱，让他们自己找去！纵使他打定主意同这份产业再不相干，纵使他肯把一切于他有利的遗嘱一概不认，他也决不告诉他们这份遗嘱上哪儿去找。他们有难处，凭什么要他帮衬？
 
 地毯一块块掀了起来，家具一件件挪了窝，宅子里大大小小的箱匣都翻检过了，可就没有一个人想到把每本书都打开来看看。那时还是七月，白昼正长。从清早六点直到夜里九点，他们不停地搜，到了晚上便宣称，庄上每一处角落都搜遍了。
 
@@ -36,7 +36,7 @@ Isabel was sure that it was not so, but said nothing in reply.
 If she could only get away from Llanfeare and have done with it, she would be satisfied. Llanfeare had become odious to her and terrible! She would get away, and wash her hands of it. And yet she was aware how sad would be her condition. Mr. Apjohn had already explained to her that the Squire had so managed his affairs as to have left no funds from which could be paid the legacy which had nominally been left to her. She had told her father when at Hereford that her uncle had taken such care of her that she would not become a burden upon him. Now it seemed that she would have to return home without a shilling of her own. For one so utterly penniless to think of marrying a man who had little but his moderate professional income would, she felt, be mean as well as wrong. There must be an end to everything between her and Mr. Owen. If her father could not support her, she must become a governess or, failing that, a housemaid. But even the poorhouse would be better than Llanfeare, if Llanfeare were to be the property of Cousin Henry.
 
 ===Chinese===
-「小姐，我看老乡绅当真把它毁了。他临了那阵子，脑筋已有些糊涂了。」格里菲斯太太就是这样向伊莎贝尔说出她的看法的。
+“小姐，我看老乡绅当真把它毁了。他临了那阵子，脑筋已有些糊涂了。”格里菲斯太太就是这样向伊莎贝尔说出她的看法的。
 
 伊莎贝尔确信决不是这样，却没有答话。
 
@@ -56,13 +56,13 @@ Then he asked her whether she could not remain until the beginning of next week,
 ===Chinese===
 阿普约翰先生告诉过她，她不能照原定的打算在星期三就动身离开。到了星期三，他又一次来到兰菲尔，她在他着手办事之前先见了他。他如今的意思，是把已经找到的那份最后遗嘱宣读一遍，并向听读的人说明：他准备同鲍威尔医生（Dr. Powell）一道，作为共同的遗嘱执行人，即以这一份为最后遗嘱而行事；——但仍附一项但书：另一份遗嘱也兴许还会出现。他为立这份遗嘱的事，同老乡绅多少有过一番争执；然而遗嘱里指名的执行人依旧是他，先前历次所立遗嘱也都是如此。这些他都在她楼上的房间里一一向她说明，并且依了她，不再要她在宣读遗嘱的时候到场。
 
-「我做不到，」她说，「再说听了又有什么用处？里面的每一个字我都知道。那也太叫人受罪了。」
+“我做不到，”她说，“再说听了又有什么用处？里面的每一个字我都知道。那也太叫人受罪了。”
 
 他想到里面遗给她本人的那笔赠款不过有名无实，又想到届时他势必还得说明并无现款可以支付，便没有再请她到场。
 
-「我明天就走。」她说。
+“我明天就走。”她说。
 
-于是他劝她能不能待到下星期开头，就这样把兰菲尔终局交割出去一事力陈种种异议；可她主意已定，劝不回头。「到那时兰菲尔已经交出去了，」她说，「宅子就归了他，他高兴撵我，随时可以撵。」
+于是他劝她能不能待到下星期开头，就这样把兰菲尔终局交割出去一事力陈种种异议；可她主意已定，劝不回头。“到那时兰菲尔已经交出去了，”她说，“宅子就归了他，他高兴撵我，随时可以撵。”
 
 ===Original===
 “He would not do that.”
@@ -76,13 +76,13 @@ Then he asked her whether she could not remain until the beginning of next week,
 And so it was settled.
 
 ===Chinese===
-「他不会那么做的。」
+“他不会那么做的。”
 
-「可我不能给他这个机会。我即便想瞒，也瞒不过您。他和我，彼此谁也不喜欢谁。他来了以后，我一直怀着厌恶躲着他。他不会不恨我，我也不愿在他家里做客人。何况，我又能怎样呢？」
+“可我不能给他这个机会。我即便想瞒，也瞒不过您。他和我，彼此谁也不喜欢谁。他来了以后，我一直怀着厌恶躲着他。他不会不恨我，我也不愿在他家里做客人。何况，我又能怎样呢？”
 
-「要知道，遗嘱到那时候还没经过查验呢。」
+“要知道，遗嘱到那时候还没经过查验呢。”
 
-「那又有什么两样？查验马上就会办的。钥匙自然归他，一切自然归他做主。喏，钥匙都在这儿。」说着她把几串钥匙都递到他手里。「您宣读完遗嘱，最好亲自把钥匙交给他，那样我用不着同他说一句话。我有一些书，是伯父给我的。格里菲斯太太会替我装好，寄到赫里福德去——只要他不阻拦。其余属于我的东西，我随身带走就行。劳驾您叫他们及时打发一辆出租马车来接我，好赶上早班火车。」
+“那又有什么两样？查验马上就会办的。钥匙自然归他，一切自然归他做主。喏，钥匙都在这儿。”说着她把几串钥匙都递到他手里。“您宣读完遗嘱，最好亲自把钥匙交给他，那样我用不着同他说一句话。我有一些书，是伯父给我的。格里菲斯太太会替我装好，寄到赫里福德去——只要他不阻拦。其余属于我的东西，我随身带走就行。劳驾您叫他们及时打发一辆出租马车来接我，好赶上早班火车。”
 
 事情就这样定了下来。
 
@@ -98,9 +98,9 @@ Upon this Cousin Henry, who had not as yet spoken a word throughout the ceremony
 ===Chinese===
 于是那份遗嘱便宣读了——那份我们明知并非最后遗嘱的遗嘱——亨利表哥在场，又随阿普约翰先生一道前来的鲍威尔医生在场，还照前次的样子，把佃户们也召集了来。
 
-那是一份冗长沉闷的文书，立遗嘱人在里面把处置产业的种种理由原原本本说了一遍。他对此事思虑再三，认为产业应当传给男嗣，即便并无正式的限定继承契据，也当如此。因此，尽管他对他最亲爱的侄女伊莎贝尔·布罗德里克（Isabel Brodrick）的疼爱分毫未减，对她的信任一如既往地完满，他仍然认为，把这份传了世代的祖业留给侄儿亨利·琼斯（Henry Jones）才是正理。接着，便以一切应有的名目文辞，把这份遗赠郑重落在侄儿名下。此外还有别项遗赠：给阿普约翰先生本人一小笔款子，酬他身为执行人所费的一场辛劳；给每个仆人一年的工钱；还有诸如此类的款项。遗给伊莎贝尔的，便是前文提过的那四千英镑。律师读毕文书，随即声明：据他所知，这样一笔钱并不存在。立遗嘱人想必以为，这样立下的遗赠自会从产业里开销支付；殊不知，除非以一份正式文书为此在产业上设定负担，产业是不能受人这样追索的。
+那是一份冗长沉闷的文书，立遗嘱人在里面把处置产业的种种理由原原本本说了一遍。他对此事思虑再三，认为产业应当传给男嗣，即便并无正式的限定继承契据，也当如此。因此，尽管他对他最亲爱的侄女伊莎贝尔·布罗德里克（Isabel Brodrick）的疼爱分毫未减，对她的信任一如既往地完满，他仍然认为，把这份传了世代的祖业留给侄儿亨利·琼斯（Henry Jones）才是正理。接着，便以一切应有的名目文辞，把这份遗赠郑重落在侄儿名下。此外还有别项遗赠：给阿普约翰先生本人一小笔款子，酬他身为执行人所费的一场辛劳；给每个仆人一年的工钱；还有诸如此类的款项。遗给伊莎贝尔的，便是前文提过的那四千镑。律师读毕文书，随即声明：据他所知，这样一笔钱并不存在。立遗嘱人想必以为，这样立下的遗赠自会从产业里开销支付；殊不知，除非以一份正式文书为此在产业上设定负担，产业是不能受人这样追索的。
 
-「不过，」他说，「亨利·琼斯先生接了产业之后，想必会觉得自己有责任把这件事料理妥当，成全他伯父的遗愿。」
+“不过，”他说，“亨利·琼斯先生接了产业之后，想必会觉得自己有责任把这件事料理妥当，成全他伯父的遗愿。”
 
 听到这里，全场仪式上还没开过口的亨利表哥满口应承下来。产业一旦归他，他必定办到：关于他亲爱的表妹，伯父的心愿一定照办不误。阿普约翰先生听罢，便接着把余下该说的话说完。他此刻宣读的这份遗嘱，固然要当作死者的最后遗嘱与遗命来遵行——既然枉费搜寻的那一份并无下落，这一份自然便是它自称的那份——然而，他星期一陈述过的那些理由，即认为已故老乡绅另立过一份遗嘱的理由，依然完完全全成立。说到这里，小约瑟夫·坎托（Joseph Cantor, junior）分明又露出要重翻那桩公案的架势，却让他父亲和律师合力按了下去。那样的文书倘若有一日真的找了出来，那才是真正的遗嘱，而不是他此刻宣读的这一份。这之后，一切应有的手续履行完毕，他便告辞回卡马森（Carmarthen）去了。
 
@@ -136,17 +136,17 @@ It was necessary that he should see her on that afternoon, if only that he might
 “There need be no question about the four thousand pounds. There is not a word to be said about it—at any rate between you and me.”
 
 ===Chinese===
-「遗嘱宣读的时候，你没在场。」他对她说。
+“遗嘱宣读的时候，你没在场。”他对她说。
 
-「没有。」她冲口答道。
+“没有。”她冲口答道。
 
-「不过内容有人告诉你了吧？」
+“不过内容有人告诉你了吧？”
 
-「我想是吧。」
+“我想是吧。”
 
-「四千英镑的事呢？」
+“四千镑的事呢？”
 
-「四千英镑用不着再提。那是一句也不必说了——至少在你我之间。」
+“四千镑用不着再提。那是一句也不必说了——至少在你我之间。”
 
 ===Original===
 “I have come to tell you,” said he—not understanding her feeling in the least, and evidently showing by the altered tone of his voice that he thought that his communication would be received with favour—“I have come to tell you that the legacy shall be paid in full. I will see to that myself as soon as I am able to raise a penny on the property.”
@@ -162,17 +162,17 @@ It was necessary that he should see her on that afternoon, if only that he might
 “We take presents from those whom we love and esteem, not from those we despise.”
 
 ===Chinese===
-「我是来告诉你的，」他说——她这点心思他半点也没懂得，话音一变，明明白白露出他自以为这番知会必受欢迎——「我是来告诉你，那笔遗赠一定如数照付。只要我能从这份产业上筹出一个子儿，这事我就亲自去办。」
+“我是来告诉你的，”他说——她这点心思他半点也没懂得，话音一变，明明白白露出他自以为这番知会必受欢迎——“我是来告诉你，那笔遗赠一定如数照付。只要我能从这份产业上筹出一个子儿，这事我就亲自去办。”
 
-「千万不必劳您费心，亨利表哥。」
+“千万不必劳您费心，亨利表哥。”
 
-「哦，我是一定要费的。」
+“哦，我是一定要费的。”
 
-「不必劳您的费心。您把这一点记牢：天底下无论什么好处，也换不动我从您手里拿一个子儿。」
+“不必劳您的费心。您把这一点记牢：天底下无论什么好处，也换不动我从您手里拿一个子儿。”
 
-「为什么不？」
+“为什么不？”
 
-「礼物，我们只受我们所爱、所敬重的人的，不受我们所鄙夷的人的。」
+“礼物，我们只受我们所爱、所敬重的人的，不受我们所鄙夷的人的。”
 
 ===Original===
 “Why should you despise me?” he asked.
@@ -182,8 +182,8 @@ It was necessary that he should see her on that afternoon, if only that he might
 Then she got up, and, retiring into the inner room, left him alone. It was clear to him then that he could not divide the property with her in the manner that he had suggested to himself.
 
 ===Chinese===
-「您凭什么鄙夷我？」他问。
+“你凭什么鄙夷我？”他问。
 
-「这留给您自己判断去；只有一句话您记住：我就是饿死，也不会从您手里拿一样东西。」
+“这留给您自己判断去；只有一句话您记住：我就是饿死，也不会从您手里拿一样东西。”
 
 说罢她站起身来，退进里间去了，把他一个人撂在那儿。到这时他才看明白：照他心里盘算的那个法子，这份产业是没法同她分的。

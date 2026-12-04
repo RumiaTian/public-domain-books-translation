@@ -136,7 +136,7 @@ print('合并完成')
 - 提示用户安装 pandoc（`winget install pandoc` / `choco install pandoc` / 官网下载），装完再继续；
 - 不要尝试用别的方式绕过（脚本写死了 pandoc 调用）。
 
-书名 / 作者从 `项目说明.md` 取（内容简述里有书名和作者）。打包：
+书名 / 作者从 `项目说明.md` 取（内容简述里有书名和作者）。**本项目硬性要求**：优先使用 `scripts/package_finished_books.py --project "<项目名>" --force` 打包至 `原书&翻译后/<项目名>.epub`，脚本会自动从英文原书 EPUB 提取封面、扉页（`titlepage`）、卷首插画（`frontispiece`）、全部正文与附录插图（优先 2x 高清版）及出版商徽标（`logo`），按原书位置精准嵌回双语 EPUB。单文件手工打包命令为：
 
 ```
 python scripts/bilingual_to_epub.py 译文/<书名>.all.zh-CN.md <书名>.epub --title "中文书名" --author "作者"

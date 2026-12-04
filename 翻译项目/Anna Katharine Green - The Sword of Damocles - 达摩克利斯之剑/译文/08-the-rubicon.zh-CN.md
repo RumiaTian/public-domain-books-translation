@@ -104,7 +104,7 @@ She turned and looked me gently in the eye, she did not need to speak. Regret, s
 But not to rest. With all the earnestness with which a man sets himself to decide upon the momentous question of life or death, I gave myself up to a night of reflection, and seated in my solitary bachelor apartment, debated with myself as to the resolution at which I had dimly hinted in my parting words to Miss Preston.
 
 ===Chinese===
-我试图帮她一把。「钢琴家贝特拉姆·曼德维尔，与撒迪厄斯·普雷斯顿（Thaddeus Preston）的女儿之间，差别实在太大了。」
+我试图帮她一把。「钢琴家伯特兰·曼德维尔，与撒迪厄斯·普雷斯顿（Thaddeus Preston）的女儿之间，差别实在太大了。」
 
 她转过脸来，温柔地看着我的眼睛，她不必开口。遗憾、羞愧、渴慕，一一在她沉静的目光中闪过。
 
@@ -122,7 +122,7 @@ That I am a musician by nature, my success with the public seems to indicate. Th
 Love, as you say, seems at first blush too insecure a joy, if not often too trivial a one, to unsettle a man in his career and change the bent of his whole after life; especially a love born of surprise and fed by the romance of distance and mystery. Had I met her in ordinary intercourse, surrounded by her friends and without the charm cast over her by unwonted circumstances, and then had felt as I did now that of all women I had seen, she alone would ever move the deep springs of my being, it would be different. But with this atmosphere of romance surrounding and hallowing her girl's form till it seemed almost as ethereal and unearthly as that of an angel's, was I safe in risking fame or fortune in an attempt to acquire what in the possession might prove as bare and commonplace as a sweep of mountain heather stripped of its sunshine. Curbing every erratic beat of my heart, I summoned up her image as it bloomed in my fancy, and surveying it with cruel eyes, asked what was real and what the fruit of my own imagination. The gentle eye, the trembling lip, the girlish form eloquent with the promise of coming womanhood—were these so rare, that beside them no other woman should seem to glance or smile or move? And her words! what had she said, that any simple-minded, modest yet loving girl might not have uttered under the circumstances. Surely my belief in her being the one, the best and the dearest was a delusion, and to no delusion was I willing to sacrifice my art.
 
 ===Chinese===
-爱，正如你所说，乍看之下是一种太不牢靠的快乐——若不是说常常太轻浮的一种——不足以搅乱一个男子的前程、改变他整个余生的心志所向；尤其是一种生于意外、靠距离与神秘的浪漫气氛滋养起来的爱。倘若我是在寻常的交往中遇见她，她置身于自己的朋友之间、没有那一反常态的境遇为她披上的魅力，然后我才感到如同现在这般——在我所见的一切女子中，唯有她能触动我生命深处的那几根弦——那就不同了。可是，有这一重浪漫的氛围环绕着、圣化着她那少女的身形，直到它看上去几乎如天使一般空灵出尘——我把名声与 fortune 一并押上，去争取一件也许一旦拥有便如一片被剥去了阳光的山坡石楠花一般寡淡平庸的东西，这样冒险稳妥吗？我压下心脏每一阵任性的跳动，唤出她在我幻想中绽放的模样，用冷酷的目光打量它，问自己什么是真实的、什么又是我自己想象的产物。那温柔的眼睛、那颤动的嘴唇、那少女的身姿——其中饱含着行将到来的成年女子之态的允诺——这些果真稀罕到，除她之外再没有别的女子看来能一顾、一笑、一动了吗？还有她说的话！她说过哪一句，是任何心地单纯、矜持却深情的姑娘在那样的情境下不会说出口的呢？我认定她是那唯一的一个、最好也最珍贵的那个，这无疑是一种妄想，而任何妄想我都不愿为之牺牲我的艺术。
+爱，正如你所说，乍看之下是一种太不牢靠的快乐——若不是说常常太轻浮的一种——不足以搅乱一个男子的前程、改变他整个余生的心志所向；尤其是一种生于意外、靠距离与神秘的浪漫气氛滋养起来的爱。倘若我是在寻常的交往中遇见她，她置身于自己的朋友之间、没有那一反常态的境遇为她披上的魅力，然后我才感到如同现在这般——在我所见的一切女子中，唯有她能触动我生命深处的那几根弦——那就不同了。可是，有这一重浪漫的氛围环绕着、圣化着她那少女的身形，直到它看上去几乎如天使一般空灵出尘——我把名声与家财一并押上，去争取一件也许一旦拥有便如一片被剥去了阳光的山坡石楠花一般寡淡平庸的东西，这样冒险稳妥吗？我压下心脏每一阵任性的跳动，唤出她在我幻想中绽放的模样，用冷酷的目光打量它，问自己什么是真实的、什么又是我自己想象的产物。那温柔的眼睛、那颤动的嘴唇、那少女的身姿——其中饱含着行将到来的成年女子之态的允诺——这些果真稀罕到，除她之外再没有别的女子看来能一顾、一笑、一动了吗？还有她说的话！她说过哪一句，是任何心地单纯、矜持却深情的姑娘在那样的情境下不会说出口的呢？我认定她是那唯一的一个、最好也最珍贵的那个，这无疑是一种妄想，而任何妄想我都不愿为之牺牲我的艺术。
 
 ===Original===
 But straight upon that conclusion came sweeping down a flood of counter-reasons. If not the wonder she seemed, she was at least a wonder to me. If I had seen her under romantic circumstances, and unconsciously been influenced by them, the influence had remained and nothing would ever rob her form of the halo thus acquired. Whether I ever won her to my fireside or not, she must always remain the fairy figure of my dreams, and being so, the gentle eye and tender lip acquired a value that made them what they seemed, the exponent of love and happiness. And lastly if love well or illy founded was an uncertain joy, and the passion for a woman a poor substitute for the natural incentive of talent or ambition, *this* love had within it the beginning of something deeper than joy, and in the passion thus cheaply characterized, dwelt a force and living fire that notwithstanding all I have hitherto achieved, has ever been lacking from my dreams of endeavor.
@@ -154,7 +154,7 @@ But the genius that watches over the affairs of true love was with me notwithsta
 ===Chinese===
 「我去就这种事接近他，简直比徒劳还不如，」我在心里脱口而出。「他纵然不因音乐家这一点而把我盯得无地自容，也会因我是个新起家的人而这么做。」我差一点就把整件事放弃了。
 
-然而，纵然我周遭的处境如此不利，那守护真爱之事的 Genius 仍与我同在。不多时我便如期得到了对普雷斯顿先生的引见，我发现，在他那拒人于千里之外的严峻神情之下，藏着一星对青年的善意之火，以及对一切男子气概之奋进的明确同情——只要那奋进的方向是他赞成的；此外，我这个人本身也合他的意，他也存着几分青眼看待我，直到站在我们之间的那位朋友，偶然而又十分自然地提及我的职业，他方才得知我是个音乐家——这时他脸上便掠过一层明显的变化，并以他那种不许人回嘴的生硬、决断的口吻嚷道：
+然而，纵然我周遭的处境如此不利，那守护真爱之事的守护之灵仍与我同在。不多时我便如期得到了对普雷斯顿先生的引见，我发现，在他那拒人于千里之外的严峻神情之下，藏着一星对青年的善意之火，以及对一切男子气概之奋进的明确同情——只要那奋进的方向是他赞成的；此外，我这个人本身也合他的意，他也存着几分青眼看待我，直到站在我们之间的那位朋友，偶然而又十分自然地提及我的职业，他方才得知我是个音乐家——这时他脸上便掠过一层明显的变化，并以他那种不许人回嘴的生硬、决断的口吻嚷道：
 
 「是个在钢琴上叮叮咚咚的，嗯？我说，把脑筋花在这上头，太没出息了，就连把指头花在这上头也是。听说我们做不成朋友了，真遗憾。」不等回答，他便挽起我那位引介人的胳膊，把他拉到一旁一两步。「你怎么不早说他是音乐家曼德维尔呢，」我听见他用几分埋怨的口气问。「你难道不知道我觉得这帮人全都是可憎之物吗？哪怕其中最了不起的人，哪怕他是鲁宾斯坦（Rubenstein）本人，我对自家银行里的小职员都比对他更尊重些。」随即，他换了一种更低、却分明清晰、几乎像是存心要我听见的声调：「我女儿偏偏也偏向这种花哨玩意儿，近来还请求我准许她结识几个搞音乐的人物，可我不久便使她明白：裹在小丑外套之下的男子气概对她不可能有什么吸引力；一个人，无论男女，一旦沦落到不过是个拨弄悦耳声响的，便已退化到了一种幼童阶段，与她那荷兰祖先的刚健精力与办事魄力没什么共通之处了。我女儿也从不肯屈尊去结交任何她不能请到她父亲餐桌上就座的人。」
 
@@ -178,7 +178,7 @@ And the Rubicon was passed.
 ===Chinese===
 「我原以为令嫒还是个孩子呢。」他的同伴大着胆子说了一句。
 
-「普雷斯顿小姐十六岁了，恰好是六十七年前我母亲把她的一只手交给我的令尊时的年纪。」随着这一滴滚烫的铅落进我本已激荡的胸怀，他们走过去了。
+「普雷斯顿小姐十六岁了，恰好是六十七年前我母亲把她的一只手交给家父时的年纪。」随着这一滴滚烫的铅落进我本已激荡的胸怀，他们走过去了。
 
 他对自家银行里的小职员还更尊重些！那么他那位银行小职员，或者更理想些，一个手头宽裕、在更合他所表露之趣味的实业中任职的青年，可有赢得他女儿的机会？我开始觉得也许有。「路子越来越清楚了！」我叫出声来。
 

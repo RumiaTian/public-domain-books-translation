@@ -1,4 +1,4 @@
-## XLI A Noble Lord Dies / 四十一 一位贵勋爵死了
+## XLI A Noble Lord Dies / XLI 一位贵勋爵死了
 ===Original===
 
 George Vavasor remained about four days beneath his grandfather’s roof; but he was not happy there himself, nor did he contribute to the happiness of anyone else. He remained there in great discomfort so long, being unwilling to leave till an answer had been received to the request made to Aunt Greenow, in order that he might insist on Kate’s performance of her promise with reference to Alice, if that answer should be unfavourable. During these five days Kate did all in her power to induce her brother to be, at any rate, kind in his manner towards his grandfather, but it was in vain. The Squire would not be the first to be gracious; and George, quite as obstinate as the old man, would take no steps in that direction till encouraged to do so by graciousness from the other side. Poor Kate entreated each of them to begin, but her entreaties were of no avail. “He is an ill-mannered cub,” the old man said, “and I was a fool to let him into the house. Don’t mention his name to me again.” George argued the matter more at length. Kate spoke to him of his own interest in the matter, urging upon him that he might, by such conduct, drive the Squire to exclude him altogether from the property.
@@ -11,7 +11,7 @@ George Vavasor remained about four days beneath his grandfather’s roof; but he
 ===Chinese===
 
 乔治·瓦瓦索尔在祖父屋顶底下住了约四天；他自家在那里不快活，也没给谁添快活。他所以那样不舒服地赖着，是不肯在给格里诺姑妈的请求没有得到回音之前走——万一回音不利，他还可以逼凯特履行她对爱丽丝的许诺。这五天里，凯特使尽力气劝哥哥对祖父至少和气些，全属枉然。乡绅不肯先低头；乔治同老头一样犟，那头不先垂青，他一步也不挪。可怜的凯特两头劝，一个先开口罢，劝不动。「他是个没规矩的崽子，」老人说，「我糊涂，放他进门。别再向我提他的名字。」乔治那一头，道理辩得更长。凯特同他讲他自家的利害，说这样的行止，怕要把乡绅逼得把他整个摈出产业。
-「他爱怎样怎样，」乔治惺惺地说。
+「他爱怎样怎样，」乔治闷闷地说。
 「可看爱丽丝的分上！」凯特答。
 「要我为钱受无理的作践，爱丽丝顶不肯指望这个。至于我自家，我认：我很爱钱，也不很讲究。为弄到钱，男人做得出的事我都做得出。唯独这件做不出。我没有伤过他，也没有求他伤他自家。我从不曾想向他借钱。我从没费过他一个先令。我干酒行那时，他只消把身后才归我的产业、那时就指定给我，就够我挣一份大家业。他愚顽得不肯打听，偏挑我一生真正干得好的那一阵，想成我是败家。」
 「可他有权利照他的意思办，」凯特争。
@@ -26,7 +26,7 @@ On the fourth day, about noon, came Aunt Greenow’s reply. “Dearest Kate,” 
 ===Chinese===
 
 可要我跪在泥里讨他的好，只为我讨过一样合理的东西——办不到。」
-祖孙两个彼此几乎没有话。除了饭后该喝酒的那半个钟头，他们从不曾单独相处。老乡绅那半个钟头照例三杯波尔图，指望孙儿陪他三杯。可乔治一滴不喝。「我戒了饭后喝酒了，」祖父把酒瓶推过去时他说。「你大概是说，除了红酒什么都不喝，」乡绅说，那声气断说不上缓和。「我就是我说的意思，」乔治说——「我戒了饭后喝酒。」这样的题目，老人不好公然同他的继承人吵。连瓦瓦索尔先生也不能对孙子说：他戒了酒，所以他在毁。可那里头自有触犯；乔治又坐得死样死气，看着炉火，明摆着不打算找一句话，那触犯就长起来，长硬了。「你酒也不喝、话也不讲，坐在那里做什么？」老人说。「我看一点用处没有，」乔治说；「可我一走，你又骂我。」「你多早晚走，我不在乎，」乡绅说。由此可知，乔治·瓦瓦索尔这趙祖先门第之行，很不称心。
+祖孙两个彼此几乎没有话。除了饭后该喝酒的那半个钟头，他们从不曾单独相处。老乡绅那半个钟头照例三杯波尔图，指望孙儿陪他三杯。可乔治一滴不喝。「我戒了饭后喝酒了，」祖父把酒瓶推过去时他说。「你大概是说，除了红酒什么都不喝，」乡绅说，那声气断说不上缓和。「我就是我说的意思，」乔治说——「我戒了饭后喝酒。」这样的题目，老人不好公然同他的继承人吵。连瓦瓦索尔先生也不能对孙子说：他戒了酒，所以他在毁。可那里头自有触犯；乔治又坐得死样死气，看着炉火，明摆着不打算找一句话，那触犯就长起来，长硬了。「你酒也不喝、话也不讲，坐在那里做什么？」老人说。「我看一点用处没有，」乔治说；「可我一走，你又骂我。」「你多早晚走，我不在乎，」乡绅说。由此可知，乔治·瓦瓦索尔这趟祖先门第之行，很不称心。
 第四天晌午，格里诺姑妈的回信到了。「最亲爱的凯特，」她说，「你求我的事，我不打算办」——就这样一头扎进题目的正中。
 
 ===Original===
@@ -38,7 +38,7 @@ On the fourth day, about noon, came Aunt Greenow’s reply. “Dearest Kate,” 
 
 ===Chinese===
 
-> 你知道，我不认得我这位内侄，也没有什么理由巴望他进议会。瓦瓦索尔门第的光荣，我半个草茎也不放在心上。我自家若从没为自家做过什么，瓦瓦索尔家也几乎没为我做过什么。你们说的「血统」，我不大在乎。我喜欢喜欢我的人、我认得的人。我很疼你；因为你待我好，你自家要用，一千镑我也肯给；可我不明白，为什么要把钱给我不认得的人。倘若必得告诉你内侄，千万告诉他：我没有半点冒犯的意思。
+> 你知道，我不认得我这位侄子，也没有什么理由巴望他进议会。瓦瓦索尔门第的光荣，我半个草茎也不放在心上。我自家若从没为自家做过什么，瓦瓦索尔家也几乎没为我做过什么。你们说的「血统」，我不大在乎。我喜欢喜欢我的人、我认得的人。我很疼你；因为你待我好，你自家要用，一千镑我也肯给；可我不明白，为什么要把钱给我不认得的人。倘若必得告诉你侄子，千万告诉他：我没有半点冒犯的意思。
 > 你的朋友 C. 还在等——等——等，耐心地等；可耐心也有熬尽的时候。
 > 爱你的姑妈
 > 阿拉贝拉·格里诺
@@ -97,7 +97,7 @@ Then the scar on his face opened itself, and his sister stood before him in fear
 「怎么是胡话？同我，你总不必拘泥。我若要接济，同你也一样不拘。」
 「听着，凯特；我不要，这就完了。你世上所有的全数，也拖不动这场选举；那样的借款比没用还糟。」
 「那要我去向她讨比两千镑还多？」
-「你只向她讨一千。这是眼下我要的、少不得的。她也知道我要、知道由她供；只是不知道我要得这样急。这个由你去说明。
+「你只向她讨一千。这是眼下我要的、少不得的。她也知道我要、知道由她供；只是不知道我要得这样急。这个由你去说明。」
 
 ===Original===
 
@@ -109,11 +109,10 @@ George returned to town at the end of those four days, and found that the thousa
 
 ===Chinese===
 
-」
 「我宁可烧了我的手，乔治！」
 「可惜烧手无济于事。听着，凯特；这件事我非要你办。你不办，我自家自然去办；可我要把你的回绝，看作你一桩说不过去的背信，往后必定不再见你。眼下的缘故你全明白：此刻无论什么题目，我都不愿自家写信给爱丽丝。我这就讨你许下的那句话；你若回绝，我自有办法。」
-她自然没有坚拒。揣着一颗悲苦的心，手指几乎捏不拢要写的字，她果真给堂妹写了一封信，说明事实——乔治·瓦瓦索尔的选举需用，即刻要一千镑。那是一封生硬的、别扭的信，措辞全不自然，字字写着愁和羞。爱丽丝十分明白它是在怎样的情形下写的，立刻回了凯特的话，应承款项必到；一月底前她又写了一封，说那笔款子已经照乔治的名目，付进了他自家的银行。
-凯特先前为堂兄堂妹重续前缘，得意到了极处，把它当作自家的大功，欢庆过。那份得意那份欢喜，如今全完了。她再写不出得意的短简给爱丽丝——张口闭口把乔治称作她们共同的英雄、预言他议会前程的远大、说他那份持恒的爱的软话。如今再提乔治一个字也不行了，对爱丽丝也同样不行。当真，那一番钱信往来之后，整个冬天她们之间再没有通过一封信。凯特守在威斯特摩兰，凄惶不安，听着祖父骂哥哥的硬话，又觉出自家再不能照旧替哥哥回护。
+她自然没有坚拒。揣着一颗悲苦的心，手指几乎捏不拢要写的字，她果真给堂姐写了一封信，说明事实——乔治·瓦瓦索尔的选举需用，即刻要一千镑。那是一封生硬的、别扭的信，措辞全不自然，字字写着愁和羞。爱丽丝十分明白它是在怎样的情形下写的，立刻回了凯特的话，应承款项必到；一月底前她又写了一封，说那笔款子已经照乔治的名目，付进了他自家的银行。
+凯特先前为哥哥同堂姐重续前缘，得意到了极处，把它当作自家的大功，欢庆过。那份得意那份欢喜，如今全完了。她再写不出得意的短简给爱丽丝——张口闭口把乔治称作她们共同的英雄、预言他议会前程的远大、说他那份持恒的爱的软话。如今再提乔治一个字也不行了，对爱丽丝也同样不行。当真，那一番钱信往来之后，整个冬天她们之间再没有通过一封信。凯特守在威斯特摩兰，凄惶不安，听着祖父骂哥哥的硬话，又觉出自家再不能照旧替哥哥回护。
 乔治四天头上回城，月底前那一千镑如数进了他的户头。不必告诉读者：这笔钱出自汤姆比先生的库，汤姆比先生如数记在了格雷先生的借方。
 
 ===Original===

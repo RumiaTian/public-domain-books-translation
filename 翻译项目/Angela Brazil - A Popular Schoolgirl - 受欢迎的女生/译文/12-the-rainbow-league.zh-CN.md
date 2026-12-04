@@ -1,4 +1,4 @@
-## XII The Rainbow League / 十二　彩虹联盟
+## XII The Rainbow League / 第十二章 彩虹联盟
 
 ===Original===
 Though Lispeth, in her agitation, had not said half the nice things she had intended to say, her little speech had good effect. It reminded the girls of some of the high ideals with which they had started the term, and which, like many high and beautiful things, were in danger of getting crowded out of the way by commoner interests. Everybody suddenly remembered the exhibition and sale which was to come off before Christmas, and made a spurt to send some adequate contribution. The juniors, flattered at having a special branch of their own of the Rainbow League, and time allotted in school to its work, dabbed away blissfully at scrapbook making, with gummy overalls and seccotiny fingers, but complacent faces. The prefects, with intent, dropped in when possible to admire the efforts.
