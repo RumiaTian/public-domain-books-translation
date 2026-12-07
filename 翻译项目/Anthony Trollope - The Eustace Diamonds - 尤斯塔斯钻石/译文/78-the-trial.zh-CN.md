@@ -28,7 +28,7 @@ The matter was very pressing indeed. It was considered that the trial could not 
 
 莉齐收到信，手里早备好了两手打算。埃尔镇上的一名苏格兰代书已告诉她，那张传票对苏格兰常住居民而言简直一文不值，连印传票那张纸都不值；——况且她还在邻近请来了一位大夫，那大夫一口咬定她病体沉重，断经不起长途跋涉赴伦敦。照诊断，她患的是肺部衰弱症，伴以五脏六腑生机萎顿、周身百骸机能滞涩，单是动一动去伦敦的念头，便足够立时要了她的命。这样的一份医生证明一式开了三份。一份寄给公诉律师，一份寄给弗兰克，还有一份她自己留底。
 
-事情实在火烧眉毛。这桩案子断不能拖到刑事法院下一次开庭，因为事关钻石的几名关键证人已花重金从汉堡和维也纳请了出来；莉齐的第二封信寄到时，那几名证人早已动身在赶往伦敦的路上。坎珀当先生仍死心不改，一心要追回钻石，总盼着能把它们重新交还加尼特商号保管，哪怕再原封不动地锁上个二十年也好。那批钻石的行踪先是追到了汉堡，接着追到了维也纳；——而且眼看就要当庭证实，它们此刻正佩戴在某位富可敌国的俄国公主胸前。要想从俄国公主的攥握里把钻石抢回来，已然是不可能的事了；但原先指望能助坎珀当先生一臂之力的那些证人，还是要在庭上受审讯的。
+事情实在火烧眉毛。这桩案子断不能拖到刑事法院下一次开庭，因为事关钻石的几名关键证人已花重金从汉堡和维也纳请了出来；莉齐的第二封信寄到时，那几名证人早已动身在赶往伦敦的路上。
 
 ===Original===
 
@@ -37,6 +37,8 @@ A confidential clerk was sent down to Portray, but the confidential clerk altoge
 The anger felt by many persons as to Lizzie’s fraudulent obstinacy was intense. Mr. Camperdown thought that she ought to be dragged up to London by cart ropes. The attorneys engaged for the prosecution were almost beside themselves. They did send down a doctor of their own, but Lizzie would not see the doctor﻿—would not see the doctor though threats of most frightful consequences were conveyed to her. She would be exposed, fined thousands of pounds, committed to gaol for contempt of court, and prosecuted for perjury into the bargain. But she was firm. She wrote one scrap of a note to the doctor who came from London, “I shall not live to satisfy their rabid vengeance.” Even Frank Greystock felt almost more annoyed than gratified that she should be able thus to escape.
 
 ===Chinese===
+
+坎珀当先生仍死心不改，一心要追回钻石，总盼着能把它们重新交还加尼特商号保管，哪怕再原封不动地锁上个二十年也好。那批钻石的行踪先是追到了汉堡，接着追到了维也纳；——而且眼看就要当庭证实，它们此刻正佩戴在某位富可敌国的俄国公主胸前。要想从俄国公主的攥握里把钻石抢回来，已然是不可能的事了；但原先指望能助坎珀当先生一臂之力的那些证人，还是要在庭上受审讯的。
 
 公诉方派了一名机密书记官赶赴波特雷，可这名机密书记官压根没能见着莉齐的面。里头传出话来，说除非动用武力，否则休想把尤斯塔斯夫人抬出卧房；而且真要硬抬出去，抬出来的只怕也是具死尸，绝不可能是活人。不过他倒是去打听了那位大夫的底细，查明那人确有行医执照。既然真大夫肯出证明说一位贵妇垂死，法官也好，陪审团也好，又能奈何得了？世上偏有这么些话，明明假得像地狱一般，表面上却必须拿它当福音书一般信着。那书记官回伦敦复命时禀告说：照他看，尤斯塔斯夫人眼下身体康健得很；——但有一节他敢打十成十的保票，那便是开庭时她绝不会出庭作证。
 
@@ -103,7 +105,7 @@ Of Lizzie, and her future career, something further must be said in the concludi
 
 ===Chinese===
 
-兴许在伟大的盖杰先生心头，这番遗憾多少被佩兴斯·克拉布斯蒂克的娇媚丰姿冲淡了几分；他果然践诺娶了她为妻。这桩事实——或者说当时尚在酝酿中的喜讯——竟也传到了那位资深大律师耳朵里，借着他一张利嘴，平添了庭审上又一桩谈资。盖杰先生被传唤作证、问及此事时，倒也坦坦荡荡毫不讳言，还振振有词地断言：克拉布斯蒂克小姐虽一度受了那犹太佬的蛊惑一时糊涂，日后必定会成为一名本分贤淑的好妻子。但愿他这一回的眼力，千万别叫人看错了才好。
+兴许在伟大的盖格先生心头，这番遗憾多少被佩兴斯·克拉布斯蒂克的娇媚丰姿冲淡了几分；他果然践诺娶了她为妻。这桩事实——或者说当时尚在酝酿中的喜讯——竟也传到了那位资深大律师耳朵里，借着他一张利嘴，平添了庭审上又一桩谈资。盖格先生被传唤作证、问及此事时，倒也坦坦荡荡毫不讳言，还振振有词地断言：克拉布斯蒂克小姐虽一度受了那犹太佬的蛊惑一时糊涂，日后必定会成为一名本分贤淑的好妻子。但愿他这一回的眼力，千万别叫人看错了才好。
 
 本来众人还指望着另一路人马出庭添些乐子，结果却落了空。卡邦克尔太太和乔治勋爵都接到了传票；可传票还没送到，这二位早已双双离京远走。坊间风传卡邦克尔太太已带着外甥女漂洋过海，去纽约投奔她的丈夫了。不管怎么说，她确乎从伦敦彻底销声匿迹了，身后留下一屁股债，倒叫人见识了伦敦那些大商号有时在赊账上究竟能宽宏大量到什么地步。女帽商的账单竟一连拖欠了三年，马贩子更是一年又一年地给她记账赊马，尽管压根没怎么见过她银子的影子。不过，有一笔账她倒是老老实实结清了。阿尔伯马尔街那家旅馆老板拿到了全数房钱，原本摆出来准备充作喜宴排场的所有贺礼，也全都打点打包，从拟议中的喜堂里运了个精光。此后半年间乔治勋爵究竟去了何处，谁也说不清；直到当年十一月，他才重新现身梅尔顿猎场；我想大概也没谁敢壮着胆子凑上去问他尤斯塔斯钻石的事。
 

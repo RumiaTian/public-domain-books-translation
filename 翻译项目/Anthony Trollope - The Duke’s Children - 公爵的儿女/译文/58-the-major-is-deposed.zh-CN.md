@@ -27,7 +27,7 @@ Up in town Silverbridge spent two or three days pleasantly enough, while a thund
 “就算是吧——也算一种交情。她倒许会等你。”
 “我想她会的——倘使我去得了。”
 “你同她比我从前亲厚得多。你去格雷克斯看过她——别的人一个都不在。”
-“卡斯沃里小姐算不上人么？”
+“卡斯瓦里小姐算不上人么？”
 “差不离。”西尔弗布里奇说，对特里格尔受的那份青睐，心里半是嫉妒。
 “我原以为，”特里格尔说，“你同她之间会更亲近些。”
 “我不懂你凭什么这么想。”
@@ -67,7 +67,7 @@ Juniper Lodge, Staines.
 > 您最恭顺的仆人
 > 杰里迈亚·佐斯托克
 
-> 斯泰恩斯，杜松庄（Juniper Lodge）。
+> 斯泰恩斯，杜松庄。
 
 ===Original===
 
@@ -100,8 +100,6 @@ Your Lordship’s most dutiful Servant,
 > 勋爵大人最恭谨的仆人
 > 蒂·蒂夫托
 
-> 塔利霍庄。
-
 ===Original===
 
 There was something in this letter which the Major himself did not quite approve. There was an absence of familiarity about it which annoyed him. He would have liked to call upon his late partner to declare that a more honourable man than Major Tifto had never been known on the turf. But he felt himself to be so far down in the world that it was not safe for him to hold an opinion of his own, even against the livery-stable keeper!
@@ -129,7 +127,8 @@ Tallyho Lodge.
 > 您恭顺的仆人
 > 西尔弗布里奇
 
-> 致蒂·蒂夫托先生，塔利霍庄。
+> 致蒂·蒂夫托先生，
+塔利霍庄。
 
 ===Original===
 

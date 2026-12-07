@@ -1,4 +1,4 @@
-## XXVIII Mrs. Montacute Jones’s Garden-Party / 第二十八章 蒙塔克尤·琼斯太太的游园会
+## XXVIII Mrs. Montacute Jones’s Garden-Party / 第二十八章 蒙塔丘特·琼斯太太的游园会
 ===Original===
 
 It was known to all the world that Mrs. Montacute Jones’s first great garden-party was to come off on Wednesday, 16th June, at Roehampton. Mrs. Montacute Jones, who lived in Grosvenor Place and had a country house in Gloucestershire, and a place for young men to shoot at in Scotland, also kept a suburban elysium at Roehampton, in order that she might give two garden-parties every year. When it is said that all these costly luxuries appertained to Mrs. Montacute Jones, it is to be understood that they did in truth belong to Mr. Jones, of whom nobody heard much. But of Mrs. Jones﻿—that is, Mrs. Montacute Jones﻿—everybody heard a great deal. She was an old lady who devoted her life to the amusement of﻿—not only her friends, but very many who were not her friends. No doubt she was fond of Lords and Countesses, and worked very hard to get round her all the rank and fashion of the day. It must be acknowledged that she was a worldly old woman. But no more good-natured old woman lived in London, and everybody liked to be asked to her garden-parties. On this occasion there was to be a considerable infusion of royal blood﻿—German, Belgian, French, Spanish, and of native growth. Everybody who was asked would go, and everybody had been asked﻿—who was anybody. Lord Silverbridge had been asked, and Lord Silverbridge intended to be there. Lady Mary, his sister, could not even be asked, because her mother was hardly more than three months dead; but it is understood in the world that women mourn longer than men.
@@ -8,10 +8,10 @@ Entering through the house into the lawn he encountered Mrs. Montacute Jones, w
 
 ===Chinese===
 
-天下无人不知，蒙塔克尤·琼斯太太（Mrs. Montacute Jones）头一场大游园会定在六月十六日星期三，于罗汉普顿举行。蒙塔克尤·琼斯太太住在格罗夫纳坊，在格洛斯特郡有一所乡间宅子，在苏格兰有一处供年轻人们打猎的庄子，此外还在罗汉普顿置了一座城郊乐土，为的是年年好开两场游园会。说这一切靡费的家业都属于蒙塔克尤·琼斯太太，须知它们其实尽归琼斯先生所有——琼斯先生其人，没人听说过多少。至于琼斯太太——就是说，蒙塔克尤·琼斯太太——人人都听得很多。她是一位老太太，把一生都奉献给消遣事业——受用的不仅是她的朋友，还有许许多多不是她朋友的人。无疑她喜爱勋爵和伯爵夫人，殚精竭力要把当代的门第和时尚都聚拢到自己身边。得承认她是个俗世的老妇人。可伦敦再没有一位脾气更好的老太太，人人也乐意受她的游园会之邀。这一回，还掺杂了不少王室的血胤——德国的、比利时的、法国的、西班牙的，也有本国土产的。凡是接到请帖的都会来，而凡是有点头脸的都接到了请帖。西尔弗布里奇勋爵接到了请帖，西尔弗布里奇勋爵也打算到场。他的妹妹玛丽小姐，连请都不能请，因为她母亲去世才不过三个多月；不过社交界向来有个默契：女人服丧比男人久。
+天下无人不知，蒙塔丘特·琼斯太太（Mrs. Montacute Jones）头一场大游园会定在六月十六日星期三，于罗汉普顿举行。蒙塔丘特·琼斯太太住在格罗夫纳坊，在格洛斯特郡有一所乡间宅子，在苏格兰有一处供年轻人们打猎的庄子，此外还在罗汉普顿置了一座城郊乐土，为的是年年好开两场游园会。说这一切靡费的家业都属于蒙塔丘特·琼斯太太，须知它们其实尽归琼斯先生所有——琼斯先生其人，没人听说过多少。至于琼斯太太——就是说，蒙塔丘特·琼斯太太——人人都听得很多。她是一位老太太，把一生都奉献给消遣事业——受用的不仅是她的朋友，还有许许多多不是她朋友的人。无疑她喜爱勋爵和伯爵夫人，殚精竭力要把当代的门第和时尚都聚拢到自己身边。得承认她是个俗世的老妇人。可伦敦再没有一位脾气更好的老太太，人人也乐意受她的游园会之邀。这一回，还掺杂了不少王室的血胤——德国的、比利时的、法国的、西班牙的，也有本国土产的。凡是接到请帖的都会来，而凡是有点头脸的都接到了请帖。西尔弗布里奇勋爵接到了请帖，西尔弗布里奇勋爵也打算到场。他的妹妹玛丽小姐，连请都不能请，因为她母亲去世才不过三个多月；不过社交界向来有个默契：女人服丧比男人久。
 西尔弗布里奇雇了一辆专用的双轮马车，坐着它可以四处飞驰——照他自己的说法，还不至于像被钉进棺材里。他坐着这辆车到罗汉普顿来，名义上一石二鸟。妹妹到了坎特里普夫人那里之后，他还没有见过她。这一天他要顺路回程经过霍恩斯府。
 他心里明白，梅布小姐会来游园会。还有什么地方比这里更宜于提出他必须问的那句话？他可远远不像拥有这许多好东西的继承人该有的那样自信——他的自信未免欠账欠得久了些。
-他穿过宅子走进草坪，迎面撞上蒙塔克尤·琼斯太太——她在露台上身后设着座位，四周围着鲜花，正干着接待宾客这项浩大的工程。
+他穿过宅子走进草坪，迎面撞上蒙塔丘特·琼斯太太——她在露台上身后设着座位，四周围着鲜花，正干着接待宾客这项浩大的工程。
 
 ===Original===
 
@@ -37,7 +37,7 @@ Isabel Boncassen was certainly a very pretty girl. I wish that my reader would b
 “断然不会；我忠诚得像块钢。”
 “她说，她想看看奥姆尼姆公爵的长子是不是当真同旁人长得一个样。”
 “那我可不想见她，”西尔弗布里奇说，一脸恼色。
-“这你可错了，她说这话的时候，骨子里有真真确确的妙趣。他们就在那儿，我来给你引见。”于是蒙塔克尤·琼斯太太当真离岗了一两分钟，领着年轻的勋爵走下露台的台阶，把他引见给正站在人群当中的邦卡森（Boncassen）先生，还有女儿邦卡森小姐。
+“这你可错了，她说这话的时候，骨子里有真真确确的妙趣。他们就在那儿，我来给你引见。”于是蒙塔丘特·琼斯太太当真离岗了一两分钟，领着年轻的勋爵走下露台的台阶，把他引见给正站在人群当中的邦卡森（Boncassen）先生，还有女儿邦卡森小姐。
 邦卡森先生是一位美国人，新近来到英国，打算在大英博物馆里继续他正在从事的某些文学事业。这是一位同政治无涉、同买卖无干的美国人。他有钱，又是个文人。他还有个女儿，据说当今之世，无论欧洲还是美洲，顶漂亮的年轻姑娘就是她。
 伊莎贝尔·邦卡森确乎是个非常漂亮的姑娘。但愿我的读者肯相信我这一句直白的保证。可从来没有一句这样直白的保证被人相信过，我甚至疑心，任凭我怎么描写，也未必能从读者那里讨得我所渴望的那份信。但我总得试一试。一般的舆论大抵以为邦卡森小姐个子小，其实她比英国妇女的平均身高还略高些。她苗条，却没有姑娘家——尤其是美国姑娘——常见的那种清瘦之相。她体态之完美，读者须信我的话，因为把她手臂、双足、胸脯、腰身细细描摹一通，终究全然无济于事。她的头发深棕色，浓密丰盛；可这对她的妩媚所添无多，她的妩媚别有所在。或许头一样叫观者动心的，是她肤色那种过人的明艳。
 
@@ -167,7 +167,7 @@ But this was not what he wanted. He could not say what he had to say in the pres
 
 “弗兰克一口咬定，”梅布小姐说，“这些干草是专为本场游园会租来的。不知是真是假。”
 “谁都看得出来，”特里格尔说，“这草不是就地从它站的草皮上割下来的。”
-“要是我能寻着蒙塔克尤·琼斯太太，我倒要问问她这草是哪儿弄来的，”梅布小姐说。
+“要是我能寻着蒙塔丘特·琼斯太太，我倒要问问她这草是哪儿弄来的，”梅布小姐说。
 “你去不去？”西尔弗布里奇不耐烦地问。
 “我想不去了。干草垛我绕了一圈又一圈，已经腻了。”
 “那么换个地方？”

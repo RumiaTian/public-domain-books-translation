@@ -1,4 +1,4 @@
-## XIV The New Member for Silverbridge / 第十四章 银桥镇的新议员
+## XIV The New Member for Silverbridge / 第十四章 西尔弗布里奇的新议员
 ===Original===
 
 Lord Silverbridge was informed that it would be right that he should go down to Silverbridge a few days before the election, to make himself known to the electors. As the day for the election drew near it was understood that there would be no other candidate. The Conservative side was the popular side among the tradesmen of Silverbridge. Silverbridge had been proud to be honoured by the services of the heir of the house of Omnium, even while that heir had been a Liberal﻿—had regarded it as so much a matter of course that the borough should be at his disposal that no question as to politics had ever arisen while he retained the seat. And had the Duke chosen to continue to send them Liberals, one after another, when he went into the House of Lords, there would have been no question as to the fitness of the man or men so sent. Silverbridge had been supposed to be a Liberal as a matter of course﻿—because the Pallisers were Liberals. But when the matter was remitted to themselves﻿—when the Duke declared that he would not interfere any more, for it was thus that the borough had obtained its freedom﻿—then the borough began to feel Conservative predilections. “If his Grace really does mean us to do just what we please ourselves, which is a thing we never thought of asking from his Grace, then we find, having turned the matter over among ourselves, that we are upon the whole Conservative.” In this spirit the borough had elected a certain Mr. Fletcher; but in doing so the borough had still a shade of fear that it would offend the Duke. The house of Palliser, Gatherum Castle, the Duke of Omnium, and this special Duke himself, were all so great in the eyes of the borough, that the first and only strong feeling in the borough was the one of duty. The borough did not altogether enjoy being enfranchised. But when the Duke had spoken once, twice, and thrice, then with a hesitating heart the borough returned Mr. Fletcher. Now Mr. Fletcher was wanted elsewhere, having been persuaded to stand for the county, and it was a comfort to the borough that it could resettle itself beneath the warmth of the wings of the Pallisers.
@@ -6,8 +6,8 @@ So the matter stood when Lord Silverbridge was told that his presence in the bor
 
 ===Chinese===
 
-西尔弗布里奇勋爵得到晓谕：选举前几天该下银桥镇去一趟，让选民们见见自己。选举之日渐近，人们已经明白，再不会有别的候选人。银桥镇的商民中间，保守党是得人心的一边。奥姆尼姆家的继承人肯屈尊效力，银桥镇引以为荣——哪怕那位继承人做的是自由党；市镇归他一手支配，被看作天经地义，他保着议席的年月里，政治上的问题从不曾起过。而公爵进了上议院之后，若愿意继续一个接一个给他们送自由党人来，那些被送来的人合不合适，也决不会成为问题。银桥镇是自由党选区，本也被视作理所当然——因为帕利泽家是自由党。可一旦事情交还到他们自己手里——公爵声明从此不再干预，市镇的自由便由此得来——这市镇便渐渐觉出保守党的偏爱来。“大人当真许我们爱怎样就怎样——这份恩典，我们从来没敢向大人讨过——那么我们大伙私下把事情翻来覆去想过之后，发现自己骨子里还是保守党。”怀着这副心肠，市镇选过一位弗莱彻先生（Mr. Fletcher）；但选举之时，市镇心里仍存着一丝惶恐，怕开罪了公爵。帕利泽家的门庭、加瑟姆城堡、奥姆尼姆公爵的爵位、还有这位公爵本人——在市镇眼里无不巍巍乎大哉，以致市镇头一根也是最重的一根心弦，便是尽责二字。得了选举权，市镇却并不全然受用。但公爵的话说了一遍、两遍、三遍之后，市镇方才怀着一颗踌躇的心，把弗莱彻先生选进了议会。如今别处要弗莱彻先生，已被说动去竞选郡里的议席；市镇得能重新安顿到帕利泽家翅膀的暖荫之下，倒也宽心。
-情势便是如此，这时才有人告诉西尔弗布里奇勋爵：他肯屈尊到镇上盘桓几个钟头，镇上必当作天大的面子。直到此时，银桥镇还没有一个人认得他。
+西尔弗布里奇勋爵得到晓谕：选举前几天该下西尔弗布里奇去一趟，让选民们见见自己。选举之日渐近，人们已经明白，再不会有别的候选人。西尔弗布里奇的商民中间，保守党是得人心的一边。奥姆尼姆家的继承人肯屈尊效力，西尔弗布里奇引以为荣——哪怕那位继承人做的是自由党；市镇归他一手支配，被看作天经地义，他保着议席的年月里，政治上的问题从不曾起过。而公爵进了上议院之后，若愿意继续一个接一个给他们送自由党人来，那些被送来的人合不合适，也决不会成为问题。西尔弗布里奇是自由党选区，本也被视作理所当然——因为帕利泽家是自由党。可一旦事情交还到他们自己手里——公爵声明从此不再干预，市镇的自由便由此得来——这市镇便渐渐觉出保守党的偏爱来。“大人当真许我们爱怎样就怎样——这份恩典，我们从来没敢向大人讨过——那么我们大伙私下把事情翻来覆去想过之后，发现自己骨子里还是保守党。”怀着这副心肠，市镇选过一位弗莱彻先生（Mr. Fletcher）；但选举之时，市镇心里仍存着一丝惶恐，怕开罪了公爵。帕利泽家的门庭、加瑟姆城堡、奥姆尼姆公爵的爵位、还有这位公爵本人——在市镇眼里无不巍巍乎大哉，以致市镇头一根也是最重的一根心弦，便是尽责二字。得了选举权，市镇却并不全然受用。但公爵的话说了一遍、两遍、三遍之后，市镇方才怀着一颗踌躇的心，把弗莱彻先生选进了议会。如今别处要弗莱彻先生，已被说动去竞选郡里的议席；市镇得能重新安顿到帕利泽家翅膀的暖荫之下，倒也宽心。
+情势便是如此，这时才有人告诉西尔弗布里奇勋爵：他肯屈尊到镇上盘桓几个钟头，镇上必当作天大的面子。直到此时，西尔弗布里奇还没有一个人认得他。
 
 ===Original===
 
@@ -18,7 +18,8 @@ But no sooner had the offer been made by Lord Silverbridge than he saw his own i
 
 ===Chinese===
 
-孩提时代他在加瑟姆城堡待得不多；不再做孩子之后，那地方更是避之唯恐不及。帕利泽家的人个个以加瑟姆城堡为荣，也个个厌恶它。“哦，好；我下去，”他在城里对上城来的莫尔顿先生说。“那个大兵营，我想就不必住了吧。”那大兵营便是城堡。“我住旅店。”莫尔顿先生请继承人住到他家里去；西尔弗布里奇声明宁可住旅店，事情就此议定。他要见的政界人物颇有几位——斯普真先生（Mr. Sprugeon）、斯普劳特先生（Mr. Sprout）、杜邦先生（Mr. Du Boung）——都等着他为他们的辛劳道一声谢。可谁陪他去呢？按理他会请特里格尔，可这一两个星期，同特里格尔之间——说不上疏远，却算得上分开了。赛马把他缠住了。他随蒂夫托少校下过切斯特，托少校的吉星高照，赢了一点钱；——如今又正为纽马克特“第二春季赛会”（Newmarket Second Spring Meeting）焦急备战。因此他的时光大半是在蒂夫托少校身边消磨的。银桥镇之行既被催促，他一时不假思索，便邀蒂夫托同行。蒂夫托喜出望外。银桥镇上将有各路知名的本地政客迎候西尔弗布里奇勋爵；以此得进政界之门的锦绣前程，叫蒂夫托少校心花怒放。可西尔弗布里奇勋爵话一出口，便看见了自己的失算。蒂夫托在切斯特好，在纽马克特好，在熊园或许也好，唯独竞选远征带他去不甚好。年轻贵族忽起一念：倘若命运注定他要在议会里代表银桥镇二十年，那么银桥镇对他的观感，最好高远一些——最好教会银桥镇把他看作父亲的肖子、不列颠政治贵族的一份合格标本。被这一类庄重的思虑所触动，他到底对特里格尔开了口。“蒂夫托这人我很喜欢，”他说，“可我不晓得带他去竞选合不合适。”
+孩提时代他在加瑟姆城堡待得不多；不再做孩子之后，那地方更是避之唯恐不及。帕利泽家的人个个以加瑟姆城堡为荣，也个个厌恶它。“哦，好；我下去，”他在城里对上城来的莫尔顿先生说。“那个大兵营，我想就不必住了吧。”那大兵营便是城堡。“我住旅店。”莫尔顿先生请继承人住到他家里去；西尔弗布里奇声明宁可住旅店，事情就此议定。他要见的政界人物颇有几位——斯普真先生（Mr. Sprugeon）、斯普劳特先生（Mr. Sprout）、杜邦先生（Mr. Du Boung）——都等着他为他们的辛劳道一声谢。可谁陪他去呢？按理他会请特里格尔，可这一两个星期，同特里格尔之间——说不上疏远，却算得上分开了。赛马把他缠住了。他随蒂夫托少校下过切斯特，托少校的吉星高照，赢了一点钱；——如今又正为纽马克特“第二春季赛会”（Newmarket Second Spring Meeting）焦急备战。因此他的时光大半是在蒂夫托少校身边消磨的。西尔弗布里奇之行既被催促，他一时不假思索，便邀蒂夫托同行。蒂夫托喜出望外。西尔弗布里奇上将有各路知名的本地政客迎候西尔弗布里奇勋爵；以此得进政界之门的锦绣前程，叫蒂夫托少校心花怒放。
+可西尔弗布里奇勋爵话一出口，便看见了自己的失算。蒂夫托在切斯特好，在纽马克特好，在熊园或许也好，唯独竞选远征带他去不甚好。年轻贵族忽起一念：倘若命运注定他要在议会里代表西尔弗布里奇二十年，那么西尔弗布里奇对他的观感，最好高远一些——最好教会西尔弗布里奇把他看作父亲的肖子、不列颠政治贵族的一份合格标本。被这一类庄重的思虑所触动，他到底对特里格尔开了口。“蒂夫托这人我很喜欢，”他说，“可我不晓得带他去竞选合不合适。”
 “我想不合适，”特里格尔说得斩钉截铁。
 “他可是个顶好的人，”西尔弗布里奇说。“天底下再找不出比蒂夫托更老实的。”
 
@@ -48,14 +49,14 @@ And so it was settled, that on the day but one after this conversation Lord Silv
 
 “也许吧。说得确切些，我不敢说。少校诚不诚实，我一无所知，你怕也不知道。他马骑得倒好。”
 “这跟竞选有什么相干？”
-“毫无相干。所以我劝你别带他去银桥。”
+“毫无相干。所以我劝你别带他去西尔弗布里奇。”
 “你犯不着说教。”
 “随你怎么叫。蒂夫托那张嘴管不住，他在那里说出来的话，没有一句不给你拆台。”
 “那你去么？”
 “你要我去，我就去，”特里格尔说。
 “老爷子会怎么说？”
 “那是你自己的事。论政治体面，我不会叫你丢人。我管得住嘴，摆得出绅士的相貌——这两样本事，蒂夫托一样也没有。”
-于是就这样定下：这次谈话的隔一天，西尔弗布里奇勋爵同特里格尔一同下银桥镇。可就在当天夜里，贵友的计划变卦向他交代明白时，少校却受不住这番失望，平静不下来。“这不是有点怪么？”他说，满脸涨得通红。
+于是就这样定下：这次谈话的隔一天，西尔弗布里奇勋爵同特里格尔一同下西尔弗布里奇。可就在当天夜里，贵友的计划变卦向他交代明白时，少校却受不住这番失望，平静不下来。“这不是有点怪么？”他说，满脸涨得通红。
 “什么叫怪？”勋爵说。
 “这个嘛；——我全都安排好了。一个人被请定了去做那样的事，是不爱临头被推掉的。”
 “实话实说，蒂夫托，我一细想就明白：下到那班人里头谈议会、谈这一路的正事，我身边得是政治的空气，不能是赛马、赌注、打猎的空气。”
@@ -64,7 +65,7 @@ And so it was settled, that on the day but one after this conversation Lord Silv
 “你自然会的，”蒂夫托说——傻人一个，竟看不出自己的便宜在哪里。“纽马克特我派得上用场，你自然要来粘我。”
 “听着，蒂夫托少校，”西尔弗布里奇说，“你若不满意，你我拆伙便是，容易得很。”
 “我没有不满意，”小个子说，几乎要哭出来。
-“那就别做出不满意的口气。银桥镇那一趟，不用你去。当初请你，我只想着我们两个都痛快；打那以后我记起来：公事必须像公事。”
+“那就别做出不满意的口气。西尔弗布里奇那一趟，不用你去。当初请你，我只想着我们两个都痛快；打那以后我记起来：公事必须像公事。”
 
 ===Original===
 
@@ -89,7 +90,7 @@ After this there was a pause, and there arose conversation about other things, a
 
 ===Chinese===
 
-连这一篇话也没能平息恼怒的小个子；他掉头走开，在自己那颗小小的心窝里发下誓来：“这笔账，我要在银桥讨回来。”
+连这一篇话也没能平息恼怒的小个子；他掉头走开，在自己那颗小小的心窝里发下誓来：“这笔账，我要在西尔弗布里奇讨回来。”
 西尔弗布里奇勋爵同特里格尔一道下到市镇；旅途中说起了玛丽小姐——也说起了梅布尔小姐。“打一开始你就知道，”玛丽小姐的哥哥说，“我就不信这事能成。”
 “怎么就不能成？”
 “因为我知道老爷子不会答应。金钱、门第这一套，在我并不特别迷人。可事情总得门当户对。你我做哥们儿，自然好得很；可大家当然要指望玛丽嫁个——”
@@ -238,7 +239,7 @@ Then they went to Dr. Tempest, who was also an old man. “Yes, my Lord, I shal
 “要起得真早，”杜邦先生摇着头说。
 “这不碍事，”西尔弗布里奇勋爵说。
 “我给您提名，大人。成功不成功，倒不必祝——没人同您对垒。”
-随后他们去见坦佩斯特博士，也是位老人。“是，大人，附议您，我引以为荣，”教区长说。“姓您这个姓的人在银桥镇竞选，我原以为这辈子附议不上。”
+随后他们去见坦佩斯特博士，也是位老人。“是，大人，附议您，我引以为荣，”教区长说。“姓您这个姓的人在西尔弗布里奇竞选，我原以为这辈子附议不上。”
 “我希望您觉得我这一改，改好了，”候选人说。
 “您入了我的门墙，我自然只好认定这一改改好了。
 
@@ -256,7 +257,7 @@ And on the day appointed the two young men again went to Silverbridge, and after
 “家父要我进议会；他没同我翻脸，这有事实为凭：倘有竞争，费用他会照付。”
 “做父亲的，不管赞不赞成儿子干的营生，这份钱一般都得掏，”尖刻的老绅士说。
 此外再无可办的事。众人回到旅店，斯普真先生同斯普劳特先生和旅店老板，叨候选人的光各饮了一杯雪利酒，祝他政运绵长、青云直上。此外再没有谁，是必须由候选人登门拜会的了；次日他回了城，讲定下星期择定的日子再回来受选。
-到了择定的日子，两个年轻人再下银桥镇；正式宣布当选之后，新议员作了他的首次演说。镇公所里开了大会，聚了许许多多人，急切要听的不是这小子的政见——那玩意儿多半没人在乎——而是他的嗓音，要看他的做派。四乡引以为傲的那位人物的长子，究竟是什么材料？因为这郡是真的以他们的公爵为傲。这位如今被他们选作议员的公子，他们眼下只知道：不久之前，他把院长宅邸涂成猩红，被牛津撵了出来。演说算不得出色。他告诉他们，承他们推重，他感激之至。父亲的政见他虽不能亦步亦趋——父亲的政界清操与独立风骨，却要求远悬在眼前。他两三次卡了壳，脸红起来，说了重话，字句砸得太急，前后叠在一处。然而反响极好，比预期的强。演说既毕，他给公爵修书一行。
+到了择定的日子，两个年轻人再下西尔弗布里奇；正式宣布当选之后，新议员作了他的首次演说。镇公所里开了大会，聚了许许多多人，急切要听的不是这小子的政见——那玩意儿多半没人在乎——而是他的嗓音，要看他的做派。四乡引以为傲的那位人物的长子，究竟是什么材料？因为这郡是真的以他们的公爵为傲。这位如今被他们选作议员的公子，他们眼下只知道：不久之前，他把院长宅邸涂成猩红，被牛津撵了出来。演说算不得出色。他告诉他们，承他们推重，他感激之至。父亲的政见他虽不能亦步亦趋——父亲的政界清操与独立风骨，却要求远悬在眼前。他两三次卡了壳，脸红起来，说了重话，字句砸得太急，前后叠在一处。然而反响极好，比预期的强。演说既毕，他给公爵修书一行。
 
 ===Original===
 
@@ -268,6 +269,6 @@ And on the day appointed the two young men again went to Silverbridge, and after
 ===Chinese===
 
 > 我亲爱的父亲：
-> 我如今是银桥镇的议员了——我头一回记事那些年月里，您做的便是这个。我盼您别以为我同您政见相左，心里毫不难受。实在难受得很。政治上谁做得有您那样好，我想没有。可一个人一旦有了见解，我瞧他自己也做不得主。我原可以一声不响；——可您要我进议会。银桥镇上的人对我客气极了，只是话没说多少。
+> 我如今是西尔弗布里奇的议员了——我头一回记事那些年月里，您做的便是这个。我盼您别以为我同您政见相左，心里毫不难受。实在难受得很。政治上谁做得有您那样好，我想没有。可一个人一旦有了见解，我瞧他自己也做不得主。我原可以一声不响；——可您要我进议会。西尔弗布里奇上的人对我客气极了，只是话没说多少。
 > 您的孝顺儿子
 > 西尔弗布里奇
