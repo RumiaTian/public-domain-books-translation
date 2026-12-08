@@ -52,7 +52,8 @@ Thus with Verse the written (or printed) word has pretty thoroughly ousted the s
 Let me help your sense of this change, by a further illustration. Burke, as we know, was never shy of declaiming—even of declaiming in a torrent—when he stood up to speak: but almost as little was he shy of it when he sat down to write. If you turn to his “Letters on a Regicide Peace”—no raw compositions, but penned in his latter days and closing, or almost closing, upon that tenderest of farewells to his country—
 
 ===Chinese===
-让我再举一例，帮助你们体会这一变化。如我们所知，伯克站起来说话时从不怯于高谈阔论——甚至不怯于洪流般的铺陈：而他坐下来写作时，也几乎同样不怯于此。你们若翻开他的《论弑君者和平的书信》（Letters on a Regicide Peace）——那并非早年的生涩之作，而是晚年手笔，末尾差不多正收束在他对祖国最柔情的一次道别上——
+
+让我再举一例，帮助你们体会这一变化。如我们所知，伯克站起来说话时从不怯于高谈阔论——甚至不怯于洪流般的铺陈：而他坐下来写作时，也几乎同样不怯于此。你们若翻开他的《论弑君者和平的书信》（Letters on the Regicide Peace）——那并非早年的生涩之作，而是晚年手笔，末尾差不多正收束在他对祖国最柔情的一次道别上——
 
 ===Original===
 > In this good old House, where everything at least is well aired, I shall be content to put up my fatigued horses and here take a bed for the long night that begins to darken upon me—
@@ -376,7 +377,8 @@ But you will ask, “*Why* should verse and prose employ diction so different? *
 The answer is fairly simple. Literature (once more) is a record of memorable speech; it preserves in words a record of such thoughts or of such deeds as we deem worth preserving. Now if you will imagine yourself a very primitive man, lacking paper or parchment; or a slightly less primitive, but very poor, man to whom the price of parchment and ink is prohibitive; you have two ways of going to work. You can carve your words upon trees or stones (a laborious process) or you can commit them to memory and carry them about in your head; which is cheaper and handier. For an illustration, you find it useful, anticipating the tax-collector, to know how many days there are in the current month. But further you find it a nuisance and a ruinous waste of time to run off to the tribal tree or monolith whenever the calculation comes up; so you invent a formula, and you cast that formula into *verse* for the simple reason that verse, with its tags, alliterations, beat of syllables, jingle of rhymes (however your tribe has chosen to invent it), has a knack, not possessed by prose, of sticking in your head. You do not say, “Quick thy tablets, memory! Let me see—January has 31 days, February 28 days, March 31 days, April 30 days.” You invent a verse:—
 
 ===Chinese===
-答案相当简单。文学（再说一遍）是对值得纪念的言辞的记录；它以文字保存我们认为值得保存的那些思想或事迹。现在，倘若你们肯设想自己是一个很原始的人，没有纸，也没有羊皮纸；或者一个稍不原始、却穷得厉害的人，羊皮纸和墨水的价钱贵得叫他不敢问津；那么行起事来，路子有两条。你可以把话刻在树上或石头上（一道费工的工序），也可以把它们托付给记忆、顶在脑袋里随身携带；这更便宜，也更顺手。举个例子：赶在税吏前头，先知道本月有多少天，对你是有用的。可你再进一步又发现，每逢这桩计算冒头，便得跑去部落的那棵树或那块独石跟前，既惹人厌烦，又旷时废日得厉害；于是你发明一个程式，又把这程式铸成*韵文*——理由简单得很：诗，凭着它的口头搭子、头韵、音节的拍子、韵脚的叮当（任凭你的部落发明的是哪一样），自有一股散文所无的巧劲，能牢牢粘在你的脑袋里。你不会说：「记忆，快取你的蜡板来！让我想想——一月有 31 天，二月 28 天，三月 31 天，四月 30 天。」你会发明一首诗：——
+
+答案相当简单。文学（再说一遍）是对值得纪念的言辞的记录；它以文字保存我们认为值得保存的那些思想或事迹。现在，倘若你们肯设想自己是一个很原始的人，没有纸，也没有羊皮纸；或者一个稍不原始、却穷得厉害的人，羊皮纸和墨水的价钱贵得叫他不敢问津；那么行起事来，路子有两条。你可以把话刻在树上或石头上（一道费工的工序），也可以把它们托付给记忆、顶在脑袋里随身携带；这更便宜，也更顺手。举个例子：赶在税吏前头，先知道本月有多少天，对你是有用的。可你再进一步又发现，每逢这桩计算冒头，便得跑去部落的那棵树或那块独石跟前，既惹人厌烦，又旷时废日得厉害；于是你发明一个程式，又把这程式铸成*韵文*——理由简单得很：诗，凭着它的套语、头韵、音节的拍子、韵脚的叮当（任凭你的部落发明的是哪一样），自有一股散文所无的巧劲，能牢牢粘在你的脑袋里。你不会说：「记忆，快取你的蜡板来！让我想想——一月有 31 天，二月 28 天，三月 31 天，四月 30 天。」你会发明一首诗：——
 
 ===Original===
 > Thirty days hath September,

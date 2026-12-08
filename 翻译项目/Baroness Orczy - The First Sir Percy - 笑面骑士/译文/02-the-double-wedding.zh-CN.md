@@ -1,6 +1,6 @@
 ## II The Double Wedding / II 双重婚礼
 
-### I / 一
+### I / I
 
 ===Original===
 It was one of those days when earth and heaven alike appear to smile. A day almost warm, certainly genial; for the wind had dropped, the sky was of a vivid blue, and the sun had a genuine feeling of warmth in its kiss. From the overhanging eaves the snow dropped down in soft, moist lumps, stained by the thaw, and the quay, where a goodly crowd had collected, was quickly transformed under foot into a sea of mud.
@@ -22,7 +22,8 @@ Mynheer Beresteyn had come to his house in Amersfoort, of which city he was chie
 However, all such dark thoughts must be put away for the day. This is a festive occasion for Amersfoort, when every anxiety for the fate of the poor fatherland—ever threatened and ever sore-pressed—must be laid to rest. Let the brides and bridegrooms see naught but merry faces—happy auguries of the auspicious days to come.
 
 ===Chinese===
-贝雷斯坦老爷（Mynheer Beresteyn）回到了他在阿默斯福特（Amersfoort）的宅邸——他是这座城的最高市政长官——回来操办这场双重婚礼。这样的大事当然要当作节日来庆贺。贝雷斯坦市长做事向来不惜工本，他的好客必然铺张。圣玛丽亚教堂（St. Maria Kerk）门前早已散过施舍、发过赏钱；一群乞丐，或真穷困、或残疾、或染病、或纯粹贪心，一大清早就聚在那里。到场的人必定有所获。此外还有得瞧的：新娘新郎和迎亲的亲友们；执政（Stadtholder）殿下本人就更是一道奇景。近来他不常出门，因为身体已大不如前。他老了许多，多数时候神色阴郁、一脸病容。还有过种种凶险的流言。寡居的大公夫人伊莎贝拉（Archduchess Isabella）——法兰德斯与布拉班特的女主人——恨他，因为他使尼德兰联省共和国免受了西班牙的奴役。而在西班牙，毒杀与秘密行刺的伎俩，其精熟程度，不亚于当年波吉亚家族时代的意大利。
+
+贝雷斯坦老爷（Mynheer Beresteyn）回到了他在阿默斯福特（Amersfoort）的宅邸——他是这座城的最高市政长官——回来操办这场双重婚礼。这样的大事当然要当作节日来庆贺。贝雷斯坦市长做事向来不惜工本，他的好客必然铺张。圣玛丽亚教堂（St. Maria Kerk）门前早已散过施舍、发过赏钱；一群乞丐，或真穷困、或残疾、或染病、或纯粹贪心，一大清早就聚在那里。到场的人必定有所获。此外还有得瞧的：新娘新郎和迎亲的亲友们；执政（Stadtholder）殿下本人就更是一道奇景。近来他不常出门，因为身体已大不如前。他老了许多，多数时候神色阴郁、一脸病容。还有过种种凶险的流言。寡居的大公夫人伊莎贝拉（Archduchess Isabella）——法兰德斯与布拉班特的女主人——恨他，因为他使尼德兰联省共和国免受了西班牙的奴役。而在西班牙，毒杀与秘密行刺的伎俩，其精熟程度，不亚于当年博尔吉亚家族时代的意大利。
 
 话说回来，这一天总得把这些阴暗的念头统统撇开。对阿默斯福特来说，这是个喜庆的日子，对可怜的祖国——那永远受威胁、永远受逼迫的祖国——的一切忧惧，都必须暂且搁下。且让新郎新娘只看见一张张笑脸——那是来日大吉的美妙预兆。
 
@@ -32,9 +33,10 @@ Here they come—the entire wedding party—walking down the narrow streets from
 Small wonder then that the Stadtholder, wearied and sick, the shadow of his former self, was no longer sure of a wholehearted welcome when he showed himself abroad. Nor had the people forgiven him the judicial murder of Olden Barneveldt—the trusted councillor in the past, afterwards the bitter opponent of his master’s ambitions—or his severity towards Barneveldt’s sons. His relentless severity toward those who offended him, his reckless ambition and stern disciplinarianism, had made him an object of terror rather than of affection. Nevertheless, he still stood for the upholder of the liberties of the United Provinces, the finest captain of his age, who by his endurance, his military skill, and his unswerving patriotism, kept his country’s frontiers free from the incursions of the most powerful armies of the time. He still stood as the man who had swept the sacred soil of the Netherlands free from Spanish foes and Spanish tyranny, who had amplified and consolidated the work of his father and firmly established the independence of the Republic. Because of what he had done in the past, men like Mynheer Beresteyn and those of his kind still looked upon him with grave respect, as the chosen of God, the prophet sent to them from Heaven to keep the horrors of a new Spanish invasion away from their land.
 
 ===Chinese===
+
 他们来了——迎亲的全体人马——从码头沿着窄街向圣玛丽亚教堂走去。人人都步行，执政也不例外。他以高大的身量和华贵的衣着格外醒目：绣花紧身上衣、开缝衣袖、无价的蕾丝。他的脸瘦削憔悴，但军人气概分毫未失，那双眼睛也依然保有鹰隼般的锐光。前一天下午，他从扎营的乌得勒支（Utrecht）过来，屈尊光临贝雷斯坦老爷府上歇宿。说定了他在典礼之后的筵席一散便返回乌得勒支，而这一天，他显然也在奋力一搏，想挣脱无休止的征战压在心头的焦虑。的确，大公夫人伊莎贝拉并不满足于她父亲西班牙国王腓力（King Philip of Spain）绝对让与她的比利时最富庶的省份——法兰德斯（Flanders）、布拉班特（Brabant）与埃诺（the Hainault），此刻还在竭力把联省中的某几省重新逼回西班牙的统治之下。
 
-无怪乎执政——这位疲惫、多病、昔日雄风的影子——外出露面时，已不敢指望处处受到衷心的欢迎了。民众也没有原谅他对老奥尔德巴内费尔特（Olden Barneveldt）的司法谋杀——此人昔日是他信赖的重臣，后来却成了他主君野心的死对头——也没有原谅他对奥尔德巴内费尔特诸子的严酷。他对开罪他的人冷酷无情，他那鲁莽的野心和严酷的纪律，使人畏之甚于爱之。尽管如此，他仍旧是联省自由的守护者，他那时代最杰出的统帅，凭着坚韧、军事才能和不移的爱国心，使国家的边疆免受当世最强大军队的蹂躏。他仍旧是那个人：把尼德兰的神圣国土从西班牙敌人和西班牙暴政下涤荡干净的人，光大并巩固了父亲的事业、奠定了共和国独立的人。正因他往日的功业，贝雷斯坦老爷这样的人物，这一类人，仍旧带着庄重的敬意看待他，视他为上帝的选民、从天国派来的先知，替他们把新一场西班牙入侵的恐怖挡在国门之外。
+无怪乎执政——这位疲惫、多病、昔日雄风的影子——外出露面时，已不敢指望处处受到衷心的欢迎了。民众也没有原谅他对老奥尔登巴内费尔特（Olden Barneveldt）的司法谋杀——此人昔日是他信赖的重臣，后来却成了他主君野心的死对头——也没有原谅他对奥尔登巴内费尔特诸子的严酷。他对开罪他的人冷酷无情，他那鲁莽的野心和严酷的纪律，使人畏之甚于爱之。尽管如此，他仍旧是联省自由的守护者，他那时代最杰出的统帅，凭着坚韧、军事才能和不移的爱国心，使国家的边疆免受当世最强大军队的蹂躏。他仍旧是那个人：把尼德兰的神圣国土从西班牙敌人和西班牙暴政下涤荡干净的人，光大并巩固了父亲的事业、奠定了共和国独立的人。正因他往日的功业，贝雷斯坦老爷这样的人物，这一类人，仍旧带着庄重的敬意看待他，视他为上帝的选民、从天国派来的先知，替他们把新一场西班牙入侵的恐怖挡在国门之外。
 
 ===Original===
 And when Maurice of Nassau came to a small city like Amersfoort, as he had done today, he was received with veneration, if not with the old cheers and acclamations. His arbitrary temper was momentarily forgotten, his restless ambition condoned, in the joy of beholding the man who had fought for them, never spared himself until he had won for them all those civil and religious liberties which they prized above all the treasures of the earth.
@@ -47,7 +49,7 @@ All heads, then, were bowed in respectful silence as he walked by, with the brid
 于是，当他由两位新娘一左一右陪着走过时，人人都在恭敬的静默中俯首为礼。但人群里爱慕的目光、打趣和低声的道贺与问候，却是留给贝雷斯坦老爷和他一家的。
 
 
-### II / 二
+### II / II
 
 ===Original===
 Two brides, and both comely! Jongejuffrouw Katharina van den Poele, the only child of the wealthy shipowner, member of the Dutch East India Company, a solid burgher both physically and financially, and one of the props of his country’s overseas commerce. His daughter, in rich brocade, with stiff stomacher that vainly strove to compress her ample proportions, splashed through the mud on her high pattens beside the Stadtholder, her heavily be-ringed hands clinging to the folds of her gown, so as to save them from being soiled. Stolid and complacent, she heard with a satisfied smile the many compliments that rose from out the crowd on her dazzling complexion, her smoothly brushed hair and magnificent jewelry. The fair Katharina beamed with good-nature and looked the picture of happiness, despite the fact that her bridegroom, who walked immediately behind her, appeared somewhat moody, considering the occasion.
@@ -104,7 +106,7 @@ Ay, Jongejuffrouw Beresteyn’s stranger bridegroom had fought in France and in 
 是啊，贝雷斯坦小姐的异乡新郎在法国、在法兰德斯、在格罗宁根（Groningen）和布拉班特都打过仗，据说不久前还冒着性命之险救过执政一命。关于他，还有许多窃窃私语的传说，一时讲也讲不完；这时，人群正沿着码头、沿着科尔特运河街（Korte Gracht）一路张着嘴，直望到圣玛丽亚教堂门前。
 
 
-### III / 三
+### III / III
 
 ===Original===
 Indeed, Mynheer Beresteyn had not done things by halves. He had chosen that the happy double event should take place at the old house at Amersfoort, where his children had been born, and where he had spent the few happy years of his married life, rather than at Haarlem, which was his business and official residence. He wished, for the occasion, to be just a happy father rather than the distinguished functionary, the head of the Guild of Armourers, one of the most important burghers of the Province, and second only in the council chamber to the Stadtholder.
@@ -112,9 +114,10 @@ Indeed, Mynheer Beresteyn had not done things by halves. He had chosen that the 
 The religious ceremony was over by noon. It was now mid-afternoon, and the wedding guests had assembled in the stately home on the quay for a gargantuan feast. The Stadtholder sat at a magnificently decked-out table at the far end of the panelled room, on a raised dais surmounted by a canopy of Flemish tapestry, all specially erected for the occasion. Around this privileged board sat the wedding party; Mynheer Beresteyn, grave and sedate, a man who had seen much of life, had suffered a great deal, and even now scarcely dared to give his sense of joy full play. He gazed from time to time on his daughter with something of anxiety as well as of pride. Then the worthy shipowner, member of the Dutch East India Company, and *mejuroffluw*, his wife—the father and mother of Nicolaes Beresteyn’s bride, pompous and fleshy, and with an air of prosperous complacence about their persons which contrasted strangely with Mynheer Beresteyn’s anxious earnestness. Finally, the two bridal couples, of whom more anon.
 
 ===Chinese===
+
 的确，贝雷斯坦老爷做事从不半途而废。他选定让这桩双重喜事在阿默斯福特的老宅举办——他的儿女都在那里出生，他也曾在那里度过婚后寥寥几载的幸福时光——而不是在他经商和任职的驻地哈勒姆。逢此盛事，他只愿做一个幸福的父亲，而不是那位显赫的官员、甲胄匠行会的首脑、全省最重要的市民之一、议事厅里仅次于执政的人物。
 
-宗教仪式在正午前已经礼成。此刻已是午后三点来钟，贺客们聚在码头边的华堂里，共赴一场盛大无比的筵席。执政坐在镶板厅堂深处一张装点得富丽堂皇的餐桌旁，位置在高台上，头顶覆着法兰德斯挂毯的华盖，一切都是特为此搭设的。这张殊荣的餐桌四周坐着婚宴的主人们：贝雷斯坦老爷，庄重沉静，一个阅尽世事、饱经忧患的人，即便此刻也不敢放任自己的喜悦尽情奔涌。他不时望着女儿，目光里几分焦灼，几分自豪。再就是那位可敬的船主、荷兰东印度公司的股东，还有他的 *mejuroffluw*——用他们的话说，他的太太——尼古拉斯·贝雷斯坦那位新娘的爹娘，一副趾高气扬、脑满肠肥的模样，通身是志得意满的富态，与贝雷斯坦老爷忧心忡忡的恳切形成奇特的对照。最后是两对新婚夫妇，容后再表。
+宗教仪式在正午前已经礼成。此刻已是午后三点来钟，贺客们聚在码头边的华堂里，共赴一场盛大无比的筵席。执政坐在镶板厅堂深处一张装点得富丽堂皇的餐桌旁，位置在高台上，头顶覆着法兰德斯挂毯的华盖，一切都是特为此搭设的。这张殊荣的餐桌四周坐着婚宴的主人们：贝雷斯坦老爷，庄重沉静，一个阅尽世事、饱经忧患的人，即便此刻也不敢放任自己的喜悦尽情奔涌。他不时望着女儿，目光里几分焦灼，几分自豪。再就是那位可敬的船主、荷兰东印度公司的股东，还有他的太太（荷兰语称 *mejuroffluw*）——尼古拉斯·贝雷斯坦那位新娘的爹娘，一副趾高气扬、脑满肠肥的模样，通身是志得意满的富态，与贝雷斯坦老爷忧心忡忡的恳切形成奇特的对照。最后是两对新婚夫妇，容后再表。
 
 ===Original===
 In the body of the nobly proportioned banqueting-hall, a vast concourse of guests had assembled around two huge tables, which were decked out with costly linen and plate, and literally groaned under the succulent dishes which serving-men repeatedly placed there for the delectation of the merry party. Roast capons and geese, fish from the Rhyn and from the sea, pasties made up of oysters and quails, and, above all, a constant supply of delicious Rhine or Spanish wines, according as the guests desired light or heady liquor.
@@ -369,7 +372,7 @@ But the next word died in his throat. He jumped to his feet.
 「执政！」他失声道。「他晕过去了。」
 
 
-### IV / 四
+### IV / IV
 
 ===Original===
 Indeed, there was quite a commotion now in the window recess, where Prince Maurice had remained all this while by the open casement, inhaling the fresh, keen air. The English physician stood beside him, and Mynheer Beresteyn was gazing with anxious eyes on the master to whom, in spite of all, he had remained so splendidly loyal. The dizziness had apparently come on quite suddenly, while the Stadtholder was acknowledging the acclamations of the crowd who had seen and cheered him. He tottered and would have fallen but for the physician’s supporting arm.
@@ -480,7 +483,7 @@ Everyone rose, and a rousing cheer went echoing round the room. It was heard and
 「拿骚的莫里斯！」钟声这样鸣响。「拿骚与自由！」
 
 
-### V / 五
+### V / V
 
 ===Original===
 But after this manifestation of joy and enthusiasm, comparative silence fell upon the wedding assembly. None but those who had partaken over freely of Mynheer Beresteyn’s good cheer could fail to see that the Stadtholder felt ill, and only kept up a semblance of gaiety by a mighty effort of his iron will. Thereafter, conversation became subdued. People talked in whispers, an atmosphere of constraint born of anxiety reigned there where lighthearted gaiety had a while ago held undisputed sway. The host himself did his best to revive the temper of his guests. Serving-men and maids were ordered to go around more briskly with the wine. One or two of the younger men hazarded the traditional jokes which usually obtained at wedding feasts; but those who laughed did so shamefacedly. It seemed as if a vague terror held erstwhile chattering tongues in check.
@@ -605,7 +608,7 @@ He spoke quite simply and with an undercurrent of genuine sympathy in his tone, 
 「也许，殿下，」军人轻快地答道；「可今晚轮不到我头上。」
 
 
-### VI / 六
+### VI / VI
 
 ===Original===
 More than one chronicler of the time hath averred that Maurice of Nassau had in truth a soft corner in his heart for the man who had saved him from the bomb prepared by the Lord of Stoutenburg, and would yield to the “Laughing Cavalier” when others, less privileged, were made to feel the weight of his arbitrary temper. Be that as it may, he certainly on this occasion was as good as his word. Wearied with all these endless ceremonials, he was no doubt glad enough to take his departure, and anon he gave the signal for a general breaking up of the party by rising, and, in a loud voice, thanking Mynheer Beresteyn for his lavish hospitality.
@@ -726,7 +729,7 @@ He bowed his head to receive the father’s blessing. The crowd cheered again; s
 他低下头，领受父亲的祝福。人群再次欢呼；萨克布号和维奥尔琴奏起一支轻快的曲子。沿码头一线，宅子的每一扇窗口都有热切的面孔探出来，凝望这流动的奇观。贝雷斯坦老爷宅邸的门口，执政伫立观望。这一刻，他仿佛好些了，亮堂了，更像从前的他。迎亲的其余人等还在大厅里，但贺客们都回到了宴会厅，隔着敞开的窗户，看得见外面的一切。
 
 
-### VII / 七
+### VII / VII
 
 ===Original===
 Then it was that suddenly a curious spectacle presented itself to view. It was, in truth, so curious an one that those of the crowd who were in the rear withdrew their consideration from the romantic scene before them in order to concentrate it on those two strange-looking cavaliers who had just emerged from under the Koppel-port, and were slowly forging their way through the throng.
@@ -758,7 +761,8 @@ In truth, it was small wonder that the aspect of these two cavaliers caused such
 Behind him on a pillion rode—or rather clung—his companion, a short man as rotund as the other was lean, with round face which no doubt had once been of a healthy ruddy tint, but was now streaked and blotched with pallor. He, too, wore a sugar-loaf hat, but it had slid down to the back of his head, and was held in place by a piece of black tape, which he had in his mouth like a horse has its bit. He was holding on very tightly with his short, fat arms to his companion’s body, and his feet were tied together with thick cord beneath the horse’s belly. His doublet and hose were smeared with mud and stained with blood, and altogether he presented a pitiable spectacle, more especially when he rolled his small, beady eyes and looked with a scared expression on the hilarious apprentices who were dancing and screaming around him.
 
 ===Chinese===
-说真的，这两个骑士的模样惹得众人这样疯狂地乐，倒也不足为怪——这当口，人们的笑点本来就低。其中一个瘦得像根门柱，高高地骑在马上，两条长腿裹在高统皮靴里。一顶尖尖的糖锥高帽摇摇欲坠地扣在头上，那张斧劈似的瘦脸——鹰钩高鼻，尖尖的下巴没刮——冻得发青。
+
+说真的，这两个骑士的模样惹得众人这样疯狂地乐，倒也不足为怪——这当口，人们的笑点本来就低。其中一个瘦得像根门柱，高高地骑在马上，两条长腿裹在高筒皮靴里。一顶尖尖的糖锥高帽摇摇欲坠地扣在头上，那张斧劈似的瘦脸——鹰钩高鼻，尖尖的下巴没刮——冻得发青。
 
 他身后的鞍后垫上坐着——不如说是扒着——他的同伴：一个矮个子，同前者的瘦一样圆滚，圆脸上想必原是健康的红润，如今却苍白得一道一道、一块一块。他也戴着一顶糖锥帽，可它已经滑到了后脑勺上，靠一根黑带子系住；带子咬在他嘴里，活像马衔着嚼子。他用两条又短又胖的胳膊，死死搂住同伴的身子，双脚用粗绳捆着，绳从马肚子底下穿过。他的紧身上衣和裤子溅满泥浆、血迹斑斑，那副样子实在可怜，尤其是当他转动那双小圆眼睛、惊惶地望着围着他又跳又叫的欢闹学徒的时候。
 

@@ -1,6 +1,6 @@
 ## XI The Danger-Spoke / XI 祸辐
 
-### I / 一
+### I / I
 
 ===Original===
 Gilda had refused her brother’s escort, preferring to follow Jan; and Nicolaes, half indifferent, half ashamed, watched her progress up the stairs, and when she had disappeared in the gloom of the corridor above, he went back to his friend.
@@ -30,7 +30,7 @@ But, in anticipation of that happy hour, the Lord of Stoutenburg felt moody and 
 
 可是，一想到那快乐时辰还要等待，斯托滕贝格勋爵便觉着心绪恶劣、百般不遂。
 
-### II / 二
+### II / II
 
 ===Original===
 Nicolaes’ voice, close to his elbow, roused him from his gloomy meditations.
@@ -176,7 +176,7 @@ And the blind man forthwith made a gesture of obeisance swept with a wide flouri
 
 「敬大人阁下！」他扬声应道。「尽管我这双眼睛见不着他，我这条嗓子可要放开了替他歌功颂德，赞他的高贵，赞他的英勇。但愿记功的天使们给他记足他应得的那份报偿。」
 
-### III / 三
+### III / III
 
 ===Original===
 The feeling of sheer horror which had caused Nicolaes to utter a sudden cry was, in truth, fully justified.

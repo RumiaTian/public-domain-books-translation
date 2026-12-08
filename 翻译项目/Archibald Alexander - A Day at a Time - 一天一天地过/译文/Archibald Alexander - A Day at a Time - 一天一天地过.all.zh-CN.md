@@ -78,9 +78,10 @@ If any one of us knows a word of hope or has picked up a message of comfort anyw
 Well, here is a splendid one for us all, and especially for those who have most at stake in this great conflict, and are looking anxiously ahead and fearing what the weeks may have in store—"As thy days, so shall thy strength be." It is a great and glorious promise. And just a couple of verses further on, it is caught up and included in one greater still—"The eternal God is thy refuge and underneath are the everlasting arms." Fathers and mothers, with a boy, or more than one, perhaps, away on active service for King and country, this promise is for you, to take to your heart and hide there, like some precious secret between you and God—As thy days, so shall thy strength be.
 
 ===Chinese===
+
 在这些日子里，我们中间若有谁晓得一句盼望的话语，或从何处拾得一条安慰的信息，把它分享出来，便是他明白的本分。凡遇见勇敢而有益的言语或思想，都当视作极贵重的珍宝加以珍惜，并传递给他人——这是我们彼此相欠的债。
 
-那么，这里就有一句极好的话，给我们每一个人，尤其给那些在这场大冲突中利害攸关最深的人，他们正焦灼地朝前张望，害怕往后的几个星期里不知藏着什么——「你的日子如何，你的力量也必如何。」这是一个伟大而荣耀的应许。再往下不过两节经文，它便被接续起来，包纳在一个更伟大的应许之中——「永生的神是你的居所，他永久的膀臂在你以下。」做父亲、做母亲的，你们或许有一个儿子，或不止一个，正为王与国家奔赴战地服役——这应许就是给你们的，要把它领到心里珍藏起来，像你们与神之间的一个宝贵秘密——你的日子如何，你的力量也必如何。
+那么，这里就有一句极好的话，给我们每一个人，尤其给那些在这场大冲突中利害攸关最深的人，他们正焦灼地朝前张望，害怕往后的几个星期里不知藏着什么——「你的日子如何，你的力量也必如何。」这是一个伟大而荣耀的应许。再往下不过两节经文，它便被接续起来，包纳在一个更伟大的应许之中——「永生的神是你的居所，他永久的膀臂在你以下。」做父亲、做母亲的，你们或许有一个儿子，或不止一个，正为王与国家奔赴战地服役——这应许就是给你们的，要把它领到心里珍藏起来，像你们与上帝之间的一个宝贵秘密——你的日子如何，你的力量也必如何。
 
 ===Original===
 Notice carefully, however, how the promise runs. Not, mark you, as your life is, not as your years are, not even as your weeks are, but as your days, so shall your strength be. For each day as it comes, God's promise is that strength will be given you, but just for a day at a time. The way to live under any circumstances, but especially in these hard weeks, is just a day at a time. Leave tomorrow with God, my brother, until it comes. That is what the Word of God lays upon you as a duty. Live this day at your best and bravest, trusting that God's help will not fail you. And for the duties and trials of tomorrow, however hard and heavy, believe that strength for that day also will be given you, when it comes.
@@ -88,9 +89,10 @@ Notice carefully, however, how the promise runs. Not, mark you, as your life is,
 You cannot have failed to observe what an important place this way of living had in the teaching of Jesus Christ. He was always trying to get men to trust the coming days to God, and to live fully worthily and nobly today. He was dead against the practice of adding to the burdens of today fears and forebodings for tomorrow. It is in love to us, in His desire to save us unnecessary pain, that He bids us remember that "sufficient unto the day is the evil thereof."
 
 ===Chinese===
-然而，请仔细留意这应许是怎么说的。请注意，不是照你的一生如何，不是照你的年岁如何，甚至不是照你的星期如何，而是照你的日子如何，你的力量也必如何。神的应许是：每一天来到之时，必有力量赐给你，但一次只给一天。无论身处何种境况，尤其在这艰难的几个星期里，过日子的法门就是一天一天地过。我的弟兄，把明天留给神，直到它来到。这是神的道加在你身上的本分。尽你最大的勇敢活好今天，深信神的帮助必不致叫你落空。至于明天的职责与试炼，无论多么艰难沉重，要相信等到那一天来到，那一天的力量也必赐给你。
 
-你们必定早已看出，这种活法在耶稣基督的教导中占着何等要紧的位置。他总是设法叫人把将来的日子交托给神，而使今天活得完全配得上、完全高贵。对于把对明天的恐惧与不祥预感加在今天重担上的做法，他是断然反对的。他吩咐我们记念「一天的难处一天当就够了」，正是出于他对我们的爱，出于他要救我们免受不必要之苦的心意。
+然而，请仔细留意这应许是怎么说的。请注意，不是照你的一生如何，不是照你的年岁如何，甚至不是照你的星期如何，而是照你的日子如何，你的力量也必如何。上帝的应许是：每一天来到之时，必有力量赐给你，但一次只给一天。无论身处何种境况，尤其在这艰难的几个星期里，过日子的法门就是一天一天地过。我的弟兄，把明天留给上帝，直到它来到。这是上帝的道加在你身上的本分。尽你最大的勇敢活好今天，深信上帝的帮助必不致叫你落空。至于明天的职责与试炼，无论多么艰难沉重，要相信等到那一天来到，那一天的力量也必赐给你。
+
+你们必定早已看出，这种活法在耶稣基督的教导中占着何等要紧的位置。他总是设法叫人把将来的日子交托给上帝，而使今天活得完全配得上、完全高贵。对于把对明天的恐惧与不祥预感加在今天重担上的做法，他是断然反对的。他吩咐我们记念「一天的难处一天当就够了」，正是出于他对我们的爱，出于他要救我们免受不必要之苦的心意。
 
 ===Original===
 In one of R. D. Blackmore's fine open-air stories, there is a character who talks at length about horses. After comparing good ones and bad ones in their behaviour the first time they breast a hill with a load behind them, he sums the matter up thus: "Howsoever good a horse be, he longeth to see over the top of the hill before he be halfway up it." The man who is listening to him confesses that he has often felt that way himself! And I do not know that there are many of us who can claim to be guiltless in this respect. Yet it is perfectly plain that the men and women who are living the bravest and most successful lives around us, and are proving towers of strength to others, are those who have learned the art of living just a day at a time, and of depending upon God for strength for that day in the simplest and most trustful fashion.
@@ -98,9 +100,10 @@ In one of R. D. Blackmore's fine open-air stories, there is a character who talk
 Why, my brothers, if God our Father had meant us to carry on our backs the fears and anxieties of the coming days, He would surely have told us more about them! If we were meant to bear today what next week holds, surely we should have been permitted to see into next week. But we cannot. We cannot see a single second ahead. God gives us Now, and Tomorrow He keeps to Himself. Is there anything wiser or better we can do with our tomorrows than just to leave them quietly and trustfully with Him?
 
 ===Chinese===
-在 R. D. 布莱克莫尔（R. D. Blackmore）一部精彩的露天小说里，有一个人物对马大谈特谈。他把好马与劣马头一回驮着重负爬坡时的表现比较了一番之后，这样总括道：「无论一匹马多么好，它没爬到半坡，就巴望能望见山顶那边的光景。」听他说话的人承认，他自己也常有这般心情！而我们中间，敢说在这方面毫无亏欠的，恐怕也没有几个。然而有一件事再明白不过：在我们周围活得最勇敢、最有成就、并成为他人力量之柱石的男男女女，正是那些学会了「一天一天地过」这门艺术、并以最单纯最信靠的方式仰赖神赐下当天之力的人。
 
-我的弟兄们，想一想吧，倘若天父本意是要我们把将来日子的恐惧与忧虑背在自己背上，他必定会把关于这些日子的更多事告诉我们！倘若今天就该担起下星期所要发生的事，我们理当蒙容许窥见下星期才是。但我们不能。往前一秒钟我们都看不见。神把「现在」赐给我们，把「明天」留在他自己手中。对于我们的种种明天，除了安安静静、满心信靠地交在他手中，我们还能做什么更智慧、更美好的事呢？
+在 R. D. 布莱克莫尔（R. D. Blackmore）一部精彩的露天小说里，有一个人物对马大谈特谈。他把好马与劣马头一回驮着重负爬坡时的表现比较了一番之后，这样总括道：「无论一匹马多么好，它没爬到半坡，就巴望能望见山顶那边的光景。」听他说话的人承认，他自己也常有这般心情！而我们中间，敢说在这方面毫无亏欠的，恐怕也没有几个。然而有一件事再明白不过：在我们周围活得最勇敢、最有成就、并成为他人力量之柱石的男男女女，正是那些学会了「一天一天地过」这门艺术、并以最单纯最信靠的方式仰赖上帝赐下当天之力的人。
+
+我的弟兄们，想一想吧，倘若天父本意是要我们把将来日子的恐惧与忧虑背在自己背上，他必定会把关于这些日子的更多事告诉我们！倘若今天就该担起下星期所要发生的事，我们理当蒙容许窥见下星期才是。但我们不能。往前一秒钟我们都看不见。上帝把「现在」赐给我们，把「明天」留在他自己手中。对于我们的种种明天，除了安安静静、满心信靠地交在他手中，我们还能做什么更智慧、更美好的事呢？
 
 ===Original===
 The habit of living ahead, as so many of us do, prevents us from getting the full taste and flavour of the happiness and blessing that are ours today. I defy any man to be adequately grateful for this day's sunshine if he is worrying all the time about the chance of a bad day tomorrow. Mark Rutherford, merciless self-critic as he was, takes himself severely to task for this habit in his *Autobiography*. "I learned, alas! when it was almost too late," he says, "to live in each moment as it passed over my head, believing that the sun as it is now rising, is as good as it ever will be." Yes, in great things as well as in little things, that is true. If we are to live our lives at the full, and anywhere on the Christian level, the only way is to live one day at a time.
@@ -108,9 +111,10 @@ The habit of living ahead, as so many of us do, prevents us from getting the ful
 Our forefathers in the pulpit were fond of reminding their hearers to live each day as if it were their last. And in solemn truth, without being in the least morbid, that is the way to live. If a man knew that after today, he would not smell the sea again, how fully and gratefully would he fill his lungs with its ozone today! If he knew he were not to enter God's House again, how earnestly and sincerely and reverently he would join in its worship today! Yes, but the point is, why should his hope, that he has other days to come, prevent him taking out of this day all that he possibly can? Why should this day be any less prized, because others in all probability will follow it?
 
 ===Chinese===
+
 像我们许多人那样「预支着生活」的习惯，使我们尝不到今日幸福与福分的十足滋味。我要说，一个人若时时刻刻都在担心明天也许是个坏日子，他就绝不可能对今天的阳光有充分的感恩。马克·拉瑟福德（Mark Rutherford）这位毫不留情的自我批评者，在《自传》（Autobiography）里就这习惯严厉地责备了自己。「唉！等到几乎太迟，我才学会，」他说，「活在每一个掠过我头顶的瞬间，相信此刻正在升起的太阳，与它日后任何时刻一样美好。」是的，无论大事小事，这话都真。我们若要活得丰满，活得有一点基督徒的样式，唯一的路就是一天一天地活。
 
-从前站在讲坛上的先辈们喜欢提醒会众：要把每一天当作最后一天来活。而这确是庄重的真理，没有半分病态，这原是对的活法。一个人若知道今天过后就再闻不到海的气息，今天他该会何等饱满、何等感激地让肺腑充满海上清新的空气！他若知道自己再不能踏进神的殿，今天他该会何等恳切、真诚、虔敬地投入殿中的敬拜！是啊，但关键在于：为什么他「还有别的日子可活」的盼望，就该拦阻他尽力从今天汲取一切呢？为什么因为别的日子多半会接踵而至，今天就该少受珍重呢？
+从前站在讲坛上的先辈们喜欢提醒会众：要把每一天当作最后一天来活。而这确是庄重的真理，没有半分病态，这原是对的活法。一个人若知道今天过后就再闻不到海的气息，今天他该会何等饱满、何等感激地让肺腑充满海上清新的空气！他若知道自己再不能踏进上帝的殿，今天他该会何等恳切、真诚、虔敬地投入殿中的敬拜！是啊，但关键在于：为什么他「还有别的日子可活」的盼望，就该拦阻他尽力从今天汲取一切呢？为什么因为别的日子多半会接踵而至，今天就该少受珍重呢？
 
 ===Original===
 But the great value of this word is the comfort of it to those who are anxious and fear the coming days. And which of us is not in that category? I do not suppose there is one of my readers upon whom, somehow or other, the war has not levied its tax. Nearly everyone has somebody belonging to him or her who is in this gigantic struggle, and whose welfare is a matter of real concern. And, closer still, there are fathers and mothers, sisters and brothers, whose very dearest are "in it" or are getting ready to do their share. They have joined, and we are proud that they have joined, for this is a cause that ennobles every mother's son who fights for it. But who shall say what the mother's thoughts are, these days? How proud, and justly proud, the father is that his boy has played the man, and offered himself to his King and for his country! But only God, who made the father—and the mother—heart, knows what the surrender costs. And only God knows how eagerly and anxiously they look ahead to try to see what the future may hold.
@@ -118,9 +122,10 @@ But the great value of this word is the comfort of it to those who are anxious a
 And, knowing that, He sends His comfort to you, fathers and mothers. The comfort of His promise—As thy days, so shall thy strength be. Just a day at a time, my friend! Do not take fears for next month on your shoulders now. You will get strength given you for today, certain and sure, and when next month comes, the strength and comfort for that day will come too, as certain and as sure. Be not overanxious about the morrow. Leave your tomorrow, and your soldier-son, in God's hands. You can do nothing more at the best, and this is the best. But it is such a mistake to do anything less. Leave all your tomorrows with God—it is what He wants you to do—and humbly and gratefully take from His hands His gift of Today, and the strength that comes with it. If that be not enough—and it is not enough for God has said more—when that is not enough, still your heart a moment, and listen! And you will hear, beneath that promise for today, like the grand deep tones of an organ, the magnificent diapason of the Father's constant love and mindfulness—"The eternal God is thy refuge, and underneath are the everlasting arms." And surely that is enough!
 
 ===Chinese===
-然而这话最大的价值，在于它对那些忧虑而惧怕将来日子之人的安慰。而我们哪一个不在其列呢？我想，我的读者当中不会有一个人，不曾以这样那样的方式被这场大战征收过它的税。几乎人人都有一位亲人正陷身这场巨大的搏斗，他或她的平安实在令人挂心。再近一层，还有那些做父母、做兄弟姐妹的，他们至亲至爱的人正「在其中」，或正准备尽自己的一份。他们已投身其中，我们也为他们投身而自豪，因为这是一项使每一个为它战斗的儿子都得尊荣的事业。可是这些日子里，谁能道尽一位母亲心中的念头呢？儿子已经作了大丈夫，把自己献给了他的王、献给了他的国家，做父亲的是何等自豪，而且自豪得有理！但唯有造了父亲的心、也造了母亲的心的神，知道这一舍出代价几何。也唯有神知道，他们是怎样急切而焦灼地朝前张望，想看一看未来究竟藏着什么。
 
-而神知道这一切，他把他的安慰差给你们，做父母的人们。他应许的安慰——你的日子如何，你的力量也必如何。一次只过一天，我的朋友！现在不要把下个月的恐惧扛上肩头。今天的力量必赐给你，确定无疑；到了下个月，那一天的力量与安慰也必照样确定无疑地来到。不要为明天过分忧虑。把你的明天，把你从军的儿子，都交在神的手中。尽你所能，此外再无可做，而这已是最好的；做得再少，便是大错。把你一切的明天都留给神——这正是他要你做的——再谦卑而感激地从他的手中领受他那「今日」的礼物，和随之而来的力量。若这还不够——那的确还不够，因为神说得更多——当这还不够时，让你的心静默片刻，侧耳而听！你就要听见，在那今日应许的下面，仿佛管风琴宏大深沉的音调，回荡着天父恒久眷爱与看顾的雄浑谐音——「永生的神是你的居所，他永久的膀臂在你以下。」而这必定够了！
+然而这话最大的价值，在于它对那些忧虑而惧怕将来日子之人的安慰。而我们哪一个不在其列呢？我想，我的读者当中不会有一个人，不曾以这样那样的方式被这场大战征收过它的税。几乎人人都有一位亲人正陷身这场巨大的搏斗，他或她的平安实在令人挂心。再近一层，还有那些做父母、做兄弟姐妹的，他们至亲至爱的人正「在其中」，或正准备尽自己的一份。他们已投身其中，我们也为他们投身而自豪，因为这是一项使每一个为它战斗的儿子都得尊荣的事业。可是这些日子里，谁能道尽一位母亲心中的念头呢？儿子已经作了大丈夫，把自己献给了他的王、献给了他的国家，做父亲的是何等自豪，而且自豪得有理！但唯有造了父亲的心、也造了母亲的心的上帝，知道这一舍出代价几何。也唯有上帝知道，他们是怎样急切而焦灼地朝前张望，想看一看未来究竟藏着什么。
+
+而上帝知道这一切，他把他的安慰差给你们，做父母的人们。他应许的安慰——你的日子如何，你的力量也必如何。一次只过一天，我的朋友！现在不要把下个月的恐惧扛上肩头。今天的力量必赐给你，确定无疑；到了下个月，那一天的力量与安慰也必照样确定无疑地来到。不要为明天过分忧虑。把你的明天，把你从军的儿子，都交在上帝的手中。尽你所能，此外再无可做，而这已是最好的；做得再少，便是大错。把你一切的明天都留给上帝——这正是他要你做的——再谦卑而感激地从他的手中领受他那「今日」的礼物，和随之而来的力量。若这还不够——那的确还不够，因为上帝说得更多——当这还不够时，让你的心静默片刻，侧耳而听！你就要听见，在那今日应许的下面，仿佛管风琴宏大深沉的音调，回荡着天父恒久眷爱与看顾的雄浑谐音——「永生的神是你的居所，他永久的膀臂在你以下。」而这必定够了！
 
 ===Original===
 > "So for Tomorrow and its needs
@@ -280,7 +285,8 @@ On higher planes, the same holds true. Hope on, and, though you fall you will ri
 But, you say, this is just faith. I know it is. Run your hopes for yourself up as high as you can reach, and they will touch God and become faith. That is why you are to hope the best for yourself. Because—God. Because God the Father loves you, and desires the best for you too. I believe in the optimism which Stephenson’s motto embodies, because I believe in the Fatherhood of God through our Lord Jesus Christ. That is why I counsel you to go on hoping that the best is yet to be. Not that we can earn it at all, or that we deserve it at all. But—because God, our Father. And, for the daring and faith of that saying, this sufficient ground.—Because—Jesus Christ.
 
 ===Chinese===
-第三——别把自己撇在画面之外。*对己盼望最好*。乔治·艾略特（George Eliot）在《教区生活场景》（Scenes of Clerical Life）里用一章的篇幅，记述埃莫斯·巴顿牧师（Rev. Amos Barton）如何在教区里受人批评议论；到了下一章，我们却看见巴顿牧师本人浑然不觉人们对他的轻看，照旧心满意足地走自己的路，实实在在地相信自己，还颇为为自己的才干自豪。「我们是可怜的植物，」这位洞察人性的高手说，「靠着自己自负的气囊撑浮着。」可细想起来，这未尝不是一件福气！倘若我们尽知人们在背后对我们的贬语，我们就再也不敢面对自己的职分了。扶助我们前行的，是我们对自身能力的无辜信赖，是我们对自己所受尊重的天真想望——你尽可以称之为小小的自负。既然它们使我们更起劲地奔赴职分、更坚定地坚守不移，它们难道不也算得上好东西吗？它们其实正是我们所说的那种盼望的低级形态——盼望的穷亲戚。
+
+第三——别把自己撇在画面之外。*对己盼望最好*。乔治·艾略特（George Eliot）在《教区生活场景》（Scenes of Clerical Life）里用一章的篇幅，记述埃莫斯·巴顿牧师（Rev. Amos Barton）如何在教区里受人批评议论；到了下一章，我们却看见巴顿牧师本人浑然不觉人们对他的轻看，照旧心满意足地走自己的路，实实在在地相信自己，还颇为自己的才干自豪。「我们是可怜的植物，」这位洞察人性的高手说，「靠着自己自负的气囊撑浮着。」可细想起来，这未尝不是一件福气！倘若我们尽知人们在背后对我们的贬语，我们就再也不敢面对自己的职分了。扶助我们前行的，是我们对自身能力的无辜信赖，是我们对自己所受尊重的天真想望——你尽可以称之为小小的自负。既然它们使我们更起劲地奔赴职分、更坚定地坚守不移，它们难道不也算得上好东西吗？它们其实正是我们所说的那种盼望的低级形态——盼望的穷亲戚。
 
 这些尚且如此有价值，何况那纯粹、安静、坚定的盼望本身——一切骄傲与过分的自高都涤除净尽的盼望呢？对己盼望最好，你就已经在这条路上走出很远了。暗示是一件威力巨大的器具，哪怕是你给自己作的暗示。心理学家告诉我们，借着自我暗示，你可以奇妙地影响自己的行为、性格与整个人生态度——或使你受益，或使你受损。所以他们说，务必小心，千万不要向自己暗示邪恶。永远不要对自己说：「这件事我要搞砸了」，或「我干不了那个」。去暗示成功、幸福与健康吧，你就是在向它们招手。对己盼望最好，你就已经为它的到来铺平了道路。
 
@@ -759,7 +765,8 @@ We read the 42nd chapter of Isaiah now as if it were a part of the Christian Eva
 The figure is easily understood. Here is a piece of flax floating in oil, and burning so faintly that it seems a mere charred end from which the smoke coils thinly upwards. Someone comes and snuffs it out, because it smells. That is the way of the world’s reformers, as Isaiah saw it, and we can see it still. By and by they will trim the wick and light it with fire of their own, but first they will quench the spark. But there is One to come, said Isaiah, shooting his arrow of prophecy in the air, who will go otherwise about it. He will not despise the spark because it is so feeble. He will tend it and foster it, and make the evil-smelling bundle of flax into a clear, shining light. And the saying has found its mark in Jesus Christ.
 
 ===Chinese===
-今天我们读以赛亚书第 42 章，仿佛读的是基督福音的一部分。这样读是对的。因为无论以赛亚心里所想的那位仆人究竟是谁，唯有基督，唯独基督，完完全全应验了这一预言。这段话真实地描写了祂的性情与祂的方法。「将残的灯火，他不吹灭。」
+
+今天我们读以赛亚书第四十二章，仿佛读的是基督福音的一部分。这样读是对的。因为无论以赛亚心里所想的那位仆人究竟是谁，唯有基督，唯独基督，完完全全应验了这一预言。这段话真实地描写了祂的性情与祂的方法。「将残的灯火，他不吹灭。」
 
 这个比喻不难明白。这里有一线灯芯浮在油上，燃得那样微弱，看上去只是一段烧焦的残端，一缕细烟袅袅上腾。有人走来，嫌它有气味，便把它掐灭。以赛亚所看见的世上改革者的行径正是如此，我们今天也还看得见。过些时候，他们自然也要修剪灯芯、用自己的火把它点亮，但第一件事总是先把那点火星掐灭。然而以赛亚把预言的箭射向空中，说：有一位要来，要以别样的方式成就这事。他不因那火星微弱便轻看它；他要守护它、培育它，把那股气味难闻的灯芯束变成一盏皎洁明亮的灯。而这话果然射中了鹄的——应验在耶稣基督身上。
 
@@ -976,10 +983,11 @@ Prayer
 > — R. L. Stevenson.
 
 ===Chinese===
+
 祈祷
 
 > 「白日又回来了，给我们带来那恼人琐务与本分的小小循环。求你帮助我们作大丈夫，帮助我们带着欢笑与和善的面容去尽这些本分，让快乐与勤勉一同丰盈。求你使我们这一天都欢然去做自己的事务，到夜晚把我们带到安歇的床上——困倦而满足，且未受羞辱；末了，求你赐下睡眠的恩赐。阿们。」
-> — R. L. Stevenson.
+> ——罗伯特·路易斯·史蒂文森（R. L. Stevenson）
 
 ## XIII The Overcoming of Panic / XIII 克服恐慌
 
@@ -1017,7 +1025,8 @@ Sometimes the mere weight of his responsibility may tempt a man to wish that he 
 Yet does that mean that he would take the chance deliberately, with eyes full open to the consequences, if it were offered? I think not.
 
 ===Chinese===
-有时候，单是责任本身的重量，就足以试探一个人，叫巴不得能够逃脱。神经疾病有一种相当知名的病征，名字的意思便是惧怕封闭：病人一想到被关进任何闭合的地方就惊惧。有时候，这一类的道德恐慌也会临到一个人，当他发觉自己与一桩非了结不可的本分同被关在一处的时候。他或许会带着几分困兽的本能，环顾四围，寻找一条逃路。
+
+有时候，单是责任本身的重量，就足以试探一个人，叫他巴不得能够逃脱。神经疾病有一种相当知名的病征，名字的意思便是惧怕封闭：病人一想到被关进任何闭合的地方就惊惧。有时候，这一类的道德恐慌也会临到一个人，当他发觉自己与一桩非了结不可的本分同被关在一处的时候。他或许会带着几分困兽的本能，环顾四围，寻找一条逃路。
 
 然而，这是不是说，倘若机会当真摆在他面前，他就会睁大眼睛、明知一切后果地故意去抓住它呢？我想不会。
 
@@ -1105,9 +1114,10 @@ There was nothing of that. Jesus faced His fellows with His daily duty behind Hi
 Do you see, then, from this point of view, what a great and vital part of religion our day’s work is, and the way we do it, our life at home, our ordinary contact with our fellow-men? It is that that gives weight to any profession we may make. If in our daily life we are not exhibiting our religion, nothing that we can profess or say on Sunday will make up for that defect. It is what we are on Monday and Tuesday that underlines and emphasises the claims we make at church on the Sunday. Behind all our prayer and profession lies the everyday life.
 
 ===Chinese===
+
 这样的事一件也没有。耶稣面对祂的乡邻时，背后立着祂每日的本分，而这本分坚固了祂口中的每一句话。祂给人的信息，有祂的日常生活作后盾。祂讲论信仰，是世人中无人曾那样讲论过的；但祂早在开口之先，就已活出了信仰。祂把信仰带到了工场与街头，向人显明信仰在那里意味着什么。祂若不曾这样做，我们就很难设想，单凭祂公开的传道职事，怎能叫人确信祂实在是上帝所差来的那一位。
 
-那么，从这个观点看去，你们可曾看见，我们一天的活计——连同我们做工的方式、我们在家中的生活、我们与旁人平常的往来——在信仰中占着何等重大、何等紧要的一部分么？正是它，为我们任何的宣认添上分量。我们若在日常生活在人面前显不出信仰来，那么主日里无论认信什么、说什么，都补不上这个亏缺。我们星期一、星期二为人如何，才给我们主日在教会里所表明的主张划线加重。在我们一切祷告与认信的背后，立着那日复一日的日常生活。
+那么，从这个观点看去，你们可曾看见，我们一日的活计（darg）——连同我们做工的方式、我们在家中的生活、我们与旁人平常的往来——在信仰中占着何等重大、何等紧要的一部分么？正是它，为我们任何的宣认添上分量。我们若在日常生活中显不出信仰来，那么主日里无论认信什么、说什么，都补不上这个亏缺。我们星期一、星期二为人如何，才给我们主日在教会里所表明的主张划线加重。在我们一切祷告与认信的背后，立着那日复一日的日常生活。
 
 ===Original===
 Third, our daily work is sanctified by the fact that our Lord and Master is with us, to help and strengthen us there, as truly as when we pray. Jesus Christ is not far away, as we so pitifully misconceive it, amid the dust of business, when we must keep our temper and follow conscience along the hard way and deal honourably with all men. He is near us there also, ready and willing to help us to be true to God and man on that road which once He trod Himself.
@@ -1132,7 +1142,8 @@ There is a famous unwritten saying of Christ which puts memorably what the Gospe
 > Raise the stone and thou shalt find Me, cleave the wood and I am there.”
 
 ===Chinese===
-> 凡踏上劳作之路的，正跟随我双脚所行的踪迹；
+
+> 「凡踏上劳作之路的，正跟随我双脚所行的踪迹；
 > 凡做工而无怨言的，就是在行上帝圣善的旨意。
 > 众人一同劳作之处，我就在属我的人中间；
 > 疲乏的工人安睡之处，我独自与他同在。
@@ -1275,9 +1286,10 @@ You know how, in a happy home, the near approach of a birthday is signalised, ho
 The idea that God has been beforehand in our history, getting ready, as it were, for our coming, though not a very usual one, is very helpful, and it finds abundant illustration and proof in all directions. When a child arrives on this earth, he enters into the enjoyment of bounties and blessings prepared, not merely weeks, but literally ages before his coming. Warmth he needs, and aeons ago the coal beds were formed in the bowels of the earth. Food he needs, and God “laboured for ages,” as Sir Oliver Lodge puts it, to bring corn into existence. For corn needs soil, and, to make that, the Creator had to set the glaciers grinding over the granite, and to loosen the forces of rain and frost and running water over great stretches of time.
 
 ===Chinese===
+
 你知道，在一个欢乐的家庭里，生日的临近是怎样被郑重张罗的：包裹神神秘秘地被捎进家门，藏进隐秘的角落；虽然一切看上去都如常进行，暗地里却已布好一连串安排，只等那喜庆的日子一朝破晓，便叫那位幸运的寿星又惊又喜。这就是我们这微弱的人，试图用美福彼此制造惊喜的方式。我们就是这样，以记念的表记「赶在前头迎接」我们所爱的人。诗篇的作者说，上帝待我们也是这样。我们不但得着——这正是我们极需要的东西——祂赦免我们的过往，又在这现今的一日赐下帮助与同在；祂还在未来为我们经营，把美福播种在将来的岁月里，待时间的流逝把我们带到祂藏放美福的地方，我们便可一一拾起。
 
-上帝在我们一生的历史中行在先头、仿佛早已为我们的来到预备妥当——这个想法虽然不常见，却大有益处，而且在四面八方都有丰富的例证与凭据。一个孩子来到世上，便进入了种种丰盛宴享的享受之中，而这些预备，不只是在几个星期之前，实在是在许多世代之前就已成就。他需要温暖，而亿万年之前，煤层已在地的深处凝成。他需要食物，而上帝——照奥利弗·洛奇爵士（Sir Oliver Lodge）的说法——「劳作了亿万年」，才使谷物得以存有。因为谷物需要土壤；为造出土壤，创造者还得驱使冰川在花岗岩上碾磨，又在漫长的岁月里松开雨水、霜冻与流水的力量。
+上帝在我们一生的历史中行在先头、仿佛早已为我们的来到预备妥当——这个想法虽然不常见，却大有益处，而且在四面八方都有丰富的例证与凭据。一个孩子来到世上，便进入了种种丰厚恩赐与福分的享受之中，而这些预备，不只是在几个星期之前，实在是在许多世代之前就已成就。他需要温暖，而亿万年之前，煤层已在地的深处凝成。他需要食物，而上帝——照奥利弗·洛奇爵士（Sir Oliver Lodge）的说法——「劳作了亿万年」，才使谷物得以存有。因为谷物需要土壤；为造出土壤，创造者还得驱使冰川在花岗岩上碾磨，又在漫长的岁月里松开雨水、霜冻与流水的力量。
 
 ===Original===
 Every child born into the world becomes the heir of all the ages past. What blessings have been prepared for most of us, in advance, in the homes into which we were born, and the gracious influences under which we have grown up! “I have to thank the gods,” says Marcus Aurelius the pagan emperor, “that my grandfathers, parents, sisters, preceptors, relations, friends and domestics were almost all of them persons of probity.” “I have to thank the gods.” Who else is there to thank but God who prevents us in this way with the blessings of goodness? God is working beforehand in our interest in all these things. So, when we awaken to a sense of Him, there is His Church, established of old, awaiting to take us by the hand and help us on our way. When we learn our need of a Saviour, behold Christ stands at the door and knocks. When, in penitence of heart, we ask God’s mercy, we learn that, long since, it was laid up in store for us. Before we thought of loving God, He first loved us, and gave Himself for us in Jesus Christ our Lord. Is it not gloriously true all the way along that God has been beforehand with His goodness?
@@ -1305,9 +1317,10 @@ This faith puts another complexion on all our fears and forebodings. Before we l
 Viewed in the light of this faith, Death itself takes on a different aspect. Oliver Wendell Holmes has suggested that the story of this life and the next can be fully written in two strokes of the pen, an interrogation-point, and, above it, a mark of exclamation—fear and question here below, and, above, adoration, wonder, surprise. “I go to prepare a place for you,” said Christ to His disciples. If the preparation for us here is so wonderful, is it likely to fail yonder? If Love made ready for us here, shall it not be beforehand there too? Yea, verily. Our experience of how God prevents us here with His loving kindness ought to strengthen in us all the “faith of our Lord Jesus Christ, and the saint’s trust in every age, that when we pass hence it will be to meet the grandest, the most blessed, and the most surprising provision of all.”
 
 ===Chinese===
+
 这信仰使我们一切的惧怕与不祥的预感换了颜色。我们生命的织物，在尚未供我们活过之先，已先经过上帝的手。那些着了暗色的部分，和明亮的部分一样，都在祂智慧而慈爱的设计里。没有人能应许我们免于忧愁，但圣经应许说，上帝早已在先，要使忧愁成为可以担当的。祂早已按我们的力量调准了我们的试探；祂藏下的试炼，没有一件——无论我们在哪里撞见它——是靠祂的帮助仍无法抵挡的。夜里，母亲把小孩子放进热热的浴水之前，总先用手指试一试水温。诗篇的作者要我们相信，生命也正是这样来到我们手中：它从上帝而来，祂早已按同样的方式为我们量度、调配妥当。
 
-以这信仰的光照来观看，连死亡也换了面目。奥利弗·温德尔·霍姆斯（Oliver Wendell Holmes）曾提示说，今生与来世的故事，用笔两划便可写尽：一个问号，其上一个惊叹号——此在下是惧怕与疑问，其上是敬拜、惊奇、诧异。「我去原是为你们预备地方去。」基督对祂的门徒说。祂在这里为我们所行的预备既已如此奇妙，在那里岂会落空？爱既在这里为我们备妥一切，在那里岂不更是行在前头？诚然如此。上帝在这里以祂的慈爱先行迎接我们的经历，理当在我们众人里面坚固那「我们主耶稣基督的信心」，以及历代圣徒的信赖：我们离开此地之时，迎见我们的，将是那最恢宏、最有福、也最出人意外的预备。
+以这信仰的光照来观看，连死亡也换了面目。奥利弗·温德尔·霍姆斯（Oliver Wendell Holmes）曾提示说，今生与来世的故事，用笔两划便可写尽：一个问号，其上一个惊叹号——其下是惧怕与疑问，其上是敬拜、惊奇、诧异。「我去原是为你们预备地方去。」基督对祂的门徒说。祂在这里为我们所行的预备既已如此奇妙，在那里岂会落空？爱既在这里为我们备妥一切，在那里岂不更是行在前头？诚然如此。上帝在这里以祂的慈爱先行迎接我们的经历，理当在我们众人里面坚固那「我们主耶稣基督的信心」，以及历代圣徒的信赖：我们离开此地之时，迎见我们的，将是那最恢宏、最有福、也最出人意外的预备。
 
 ===Original===
 Prayer
@@ -1513,7 +1526,8 @@ If we remembered that, should we not be more patient and forbearing with them th
 Did you ever ask yourself what some of these unlovable people are doing, the while you and I are telling each other how impossible and unlovable they are? George Eliot suggests it somewhere thus:—“While we are coldly discussing a man’s career, sneering at his mistakes, and labelling his opinions ‘Evangelical and narrow’ or ‘Latitudinarian and pantheistic,’ or ‘Anglican and supercilious,’ that man in his solitude is perhaps shedding hot tears because his sacrifice is a hard one, because strength and patience are failing him to speak the difficult word and do the difficult deed.” Ah, yes, it’s a mercy that there is a God even for unlovable people!
 
 ===Chinese===
-我们若记得这一点，岂不比对现在更有耐心、更加容忍么？岂不比现在更切望在人身上寻找他最好的一面、把他最好的一面发挥出来么？只要想一想「雅各的神」意味着什么，便是把我们对人尖锐而苛刻的论断，与上帝那无限温柔的怜悯、忍耐与恒久容忍对置起来。上帝恩典的一切奇妙，都隐藏在这个短语里。而这奇妙就是：上帝甚至对讨人嫌的人也永不厌倦。祂甚至不放弃看顾那不可爱的人。可是，唉！以我们这匆促鲁莽、动辄定谳的论断，以我们这刚硬无情、全无弟兄之爱的心肠——*我们*这全能之主的儿女，是何等可怜啊！
+
+我们若记得这一点，岂不比现在更有耐心、更加容忍么？岂不比现在更切望在人身上寻找他最好的一面、把他最好的一面发挥出来么？只要想一想「雅各的神」意味着什么，便是把我们对人尖锐而苛刻的论断，与上帝那无限温柔的怜悯、忍耐与恒久容忍对置起来。上帝恩典的一切奇妙，都隐藏在这个短语里。而这奇妙就是：上帝甚至对讨人嫌的人也永不厌倦。祂甚至不放弃看顾那不可爱的人。可是，唉！以我们这匆促鲁莽、动辄定谳的论断，以我们这刚硬无情、全无弟兄之爱的心肠——*我们*这全能之主的儿女，是何等可怜啊！
 
 你可曾问过自己：当你我正彼此诉说这些人如何无可理喻、如何不可爱时，这些不可爱的人中间，有的正在做什么？乔治·艾略特（George Eliot）在某处曾如此提示：「当我们冷冷地议论一个人的生涯，讥诮他的过失，把他的见解贴上『福音派而狭窄』『广涵派而泛神』或『安立甘而傲慢』的标签时，那个人或许正在他的孤独里流着滚烫的眼泪——因为他的牺牲何等艰难，因为他的力气与耐心已不足以叫他讲出那句难讲的话、做出那件难做的事。」啊，是的，连不可爱的人也有一位神，这真是怜悯！
 
@@ -1687,11 +1701,12 @@ In Italian history, during the Middle Ages, the republics of Pisa and Genoa were
 Our Lord and Master is very gracious to forgive us when we come to Him in penitence to tell Him of the position we have lost by our faithlessness or our cowardice, but He does not consent to the ultimate defeat of the very feeblest of His soldiers. “Go back and try again,” is His order. There are many, as Dr. Matheson says, who offer us a golden tomorrow, but it is only Christ who enables us to retrieve our yesterday. For His grace is more than forgiveness. It is the promise to reverse the memory of Achor, to turn defeat into victory even yet.
 
 ===Chinese===
+
 世人自有自己的一套救赎方案；对那跌倒的弟兄，人自己也能为他做点什么。但这方案无一例外要更换环境。世俗的智慧论到那把生活弄得一团糟的青年，便说：「把他打发到殖民地去，换一块土壤让他重新开始。」然而上帝的恩典应许了一个远更奇妙的救法。它使人在旧日失败的同一地点重新开始成为可能。它领人回到昔日不忠的现场，并应许给他一段新的记忆，要把旧日的涂抹净尽、救赎回来。上帝并不把沮丧灰心的人迁出他们的环境，而是在他们里面加上一种内里的东西，使他们能站在原地得胜。上帝镀以应许之光的，并不是什么新而未试的领域，而是人已经失败跌倒的旧地方。上帝以之赐给祂子民作为希望之门的，正是亚割谷（Achor）——以色列战败之地，亚干（Achan）蒙羞犯罪之所。
 
 在意大利历史上，中世纪的比萨与热那亚两个共和国之间战事频仍，有一次，热那亚人在梅洛里亚岛（Meloria）附近的一场海战中大败。过了几年，一位热那亚将领率舰队重返那片水域，说道：「这就是那块因热那亚人的一次败绩而闻名的礁石。一场胜仗要使它永垂不朽。」果然，随后的一战以热那亚的大获全胜告终。上帝向一切信靠祂的战败之灵所伸出的，正是这样的盼望。祂指着我们的亚割谷——那处满载我们不愿想起之记忆的地方——对我们说：那就是你的希望之门，回去再试一次吧。凡靠祂的力量回去的人，都得以在旧日的羞愧之上写下新的记忆。
 
-当我们带着悔罪的心来到祂面前，向祂诉说我们因失信或怯懦而失去的地位时，我们的主、我们的夫子极愿赦免我们；但祂绝不容许祂的士兵中最软弱的那一个至终败亡。「回去，再试一次」，是祂的命令。正如马西森博士（George Matheson）所说，许多人能应许我们一个金色的明天，惟有基督能使我们赎回我们的昨天。因为祂的恩典不止于赦免；它应许翻转亚割的记忆，使失败至今仍能化为得胜。
+当我们带着悔罪的心来到祂面前，向祂诉说我们因失信或怯懦而失去的地位时，我们的主、我们的夫子极愿赦免我们；但祂绝不容许祂的士兵中最软弱的那一个至终败亡。「回去，再试一次」，是祂的命令。正如乔治·马西森博士（George Matheson）所说，许多人能应许我们一个金色的明天，惟有基督能使我们赎回我们的昨天。因为祂的恩典不止于赦免；它应许翻转亚割的记忆，使失败至今仍能化为得胜。
 
 ===Original===
 Achor, further, literally means “trouble,” and it is a great thing for us when we have learned that even there God has for us a door of hope.
@@ -1729,7 +1744,8 @@ There is a door of Hope even in the valley of Trouble, and those who tread it in
 There is one other class who need to know that even in Achor there is a door of hope, the depressed and discouraged. Phillips Brooks once declared, “I came near doing a dreadful thing the other day. I was in East Boston and I suddenly felt as if I must get away from everything for a while. I went to the Cunard dock and asked if the steamer had sailed. She had been gone about an hour. I believe if she had still been there, I should have absconded.” I wonder if there is anyone who has not known that feeling? When duty is dull, and circumstances discouraging, when we seem to be merely ploughing the sands, “Oh,” we say, “for the wings of a dove!” Comfort and happiness and salvation seem to lie solely in escape. And it may be that they do. But more often the trouble is in ourselves, and would travel with us to the new post.
 
 ===Chinese===
-在苦难之谷里，连一扇希望之门也有；凡与上帝同行踏过此谷的人，必不至寻它不见。
+
+甚至在苦难之谷里，也有一扇希望之门；凡与上帝同行踏过此谷的人，必不至寻它不见。
 
 还有另一类人需要知道，就在亚割之中也有一扇希望之门，那就是沮丧灰心的人。菲利普斯·布鲁克斯（Phillips Brooks）有一次宣称：「前几天，我险些做了一件可怕的事。我在东波士顿，忽然觉得非暂时逃离一切不可。我走到冠达码头，问那艘轮船开了没有。船已开出约莫一个小时。我相信，倘若它还在那里，我就早已远走高飞了。」我不知道有谁从来不曾体味过这种心情？当职责沉闷、环境令人气馁，当我们似乎只是在沙地上白白犁田之时，我们便说：「但愿我有鸽子的翅膀！」安慰、幸福与拯救，似乎唯有在逃离之中才能寻见。或许果真如此。但更常见的是，症结原在我们自己里面，并且会随我们一同前往新的岗位。
 
@@ -1809,9 +1825,10 @@ I can partly understand a man without faith in God giving his vote for a general
 I grant you that the war is a disappointing revelation of how far mankind still has to travel. But, as far as we are concerned, I am not disposed to counsel undue humiliation and self-condemnation on account of it. A people that for the sake of unseen eternal realities like honour and righteousness will make the sacrifices which we are making, can hardly be said to be degenerating, especially when we remember some of the causes for which we have drawn the sword in years and generations gone by. But even though the clock of progress be set back awhile—and that does not seem so likely now as when the war began—it is simply not possible that, in this world of God’s, evil should ultimately vanquish good, that the Spirit of Christ should finally be crushed by the forces that oppose it. That can never be. As soon might the germs of disease which the sun destroys turn round upon it and quench its blessed light.
 
 ===Chinese===
+
 一个对上帝没有信心的人投票赞成人类进步总体在衰退，我还多少能够理解；但我不能理解，一个信上帝、信基督的灵正活在世上的人，怎么会是个悲观主义者。当然，没有人断言我们在处处时时都在进步。人类历史中也处处有挫折，正如一场得胜的战局中也难免挫折。但就总体而言，世界在变得更好，神的国在来临，地在向天靠近——在我看来，这不过是「上帝在掌权，并施恩使我们认识祂自己」这一事实的必然结论。
 
-我承认，这场大战令人失望地显明，人类要走的路还何等遥远。但就我们自己而论，我不愿为此劝人过度羞愧、自责。一个民族，为了荣誉与公义这类眼不能见的永恒实在，甘愿作出我们正在作出的牺牲，很难说它是在堕落退化——何况我们还记得，在已往的年岁与世代里，我们拔剑所向的曾是怎样一些缘由。但纵然进步的时钟被拨回片刻——如今看来这已不像开战之初那样可能——在这属于上帝的世界上，邪恶终究战胜良善、基督的灵终将被敌对的势力压碎，是断然不可能的。那是永不会有的事。这就像日头所歼灭的疾病病菌，倒转身来把它那有福的光熄灭一样可能。
+我承认，这场大战令人失望地显明，人类要走的路还何等遥远。但就我们自己而论，我不愿为此劝人过度羞愧、自责。一个民族，为了荣誉与公义这类眼不能见的永恒实在，甘愿作出我们正在作出的牺牲，很难说它是在堕落退化——何况我们还记得，在已往的年岁与世代里，我们拔剑所向的曾是怎样一些缘由。但纵然进步的时钟被拨回片刻——如今看来这已不像开战之初那样可能——在这属于上帝的世界上，邪恶终究战胜良善、基督的灵终将被敌对的势力压碎，是断然不可能的。那是永不会有的事。这正如日头所歼灭的病菌竟倒转身来熄灭它那有福的光一样绝无可能。
 
 ===Original===
 The third query opposite Nabal’s “Nowadays” is—Does he truly discern the present time? Does he know “nowadays” even as well as he knows the past? As a matter of fact, David was not just a servant who had broken away from his master, and if Nabal had only lived a little longer he would have seen how completely he had misread the signs of the times.
@@ -2111,11 +2128,12 @@ The instinct of worship and the instinct of wonder are very intimately related. 
 It was our Lord Himself who said that the ideal of religion was the childlike heart. Everyone knows that these little people are always being brought to a halt to wonder at something. And Heaven is in very truth nearer to them then, and they are more truly filled with its spirit, than either you or I are when the glory and bloom of this world unfold before our eyes, or the thought of the Infinite and Eternal God comes to us and we have not felt impelled to bow our heads in silence and worship, spellbound, and in a godly fear.
 
 ===Chinese===
+
 一位解经家意味深长地补上一句：摩西那时正八十岁。照寻常的标准，他已是个老人，却还没有失去他那青年人般的惊奇之感。一个人活到这样长的年岁，心里仍能寻见惊奇，这是一个好兆头，也是最好的兆头。而无论什么年纪的人，或整整一代人，若在上帝的整个世界里找不出一件值得惊奇的事，那就是一个坏的兆头。
 
 然而在许多地方，人们却把这样的态度奉为正确的姿态：对任何事物都不表惊讶，无论它如何惊人。对于真正奇妙的事，肯作的最大让步，不过是一句懒洋洋、带着俯就口吻的「真的吗？」这总是一件可悲的事。因为哪里没有惊奇，哪里就不会有配得上这名称的宗教。
 
-敬拜的本能与惊奇的本能，关系极为密切。这一个死了的地方，那一个也决不会处于多么健康的状态。罗斯金（Ruskin）有一次说：「我宁愿住在茅屋里对凡事感到惊奇，也不愿住在沃里克城堡里对任何事物毫无惊奇。」他的取舍值得称许。因为从未惊奇过的人，从未以任何配称为『思想』的方式思想过上帝。
+敬拜的本能与惊奇的本能，关系极为密切。这一个死了的地方，那一个也决不会处于多么健康的状态。罗斯金（Ruskin）有一次说：「我宁愿住在茅屋里对凡事感到惊奇，也不愿住在沃里克城堡里对任何事物毫无惊奇。」他的取舍值得称许。因为从未惊奇过的人，从未以任何配称为「思想」的方式思想过上帝。
 
 说宗教的理想乃是一颗孩童般的心肠，正是我主自己。谁都知道，这些小家伙总是动不动就被什么事物拦停下来，惊奇一番。而在那时，天堂实实在在离他们更近，他们也更真切地被天堂的气息充满；比起你我来——当这世界的荣耀与芳华在我们眼前舒展，或那无限而永恒之上帝的意念临到我们时，我们却并未觉得非得默默低下头来敬拜不可，不曾如被摄住心魂，怀着敬虔的畏惧——他们实在更甚。
 
@@ -2189,9 +2207,10 @@ If it were a conceivable thing that we had to part with all the words of Scriptu
 At the warm reassuring touch of that "How much more your heavenly Father" whole systems of brainy divinity vanish away! The truth of the Fatherhood of God, vouched for and lived on by Jesus, kills men's hard and unworthy and hurtful thoughts about God as sunshine kills the creatures that breed and prevail in darkness and ignorance. They can no more live alongside of a realisation that Christ's name for God is His true name, and really describes His attitude to all the sons of men, than the dark, creepy things that live under the stone can remain there when you turn it over and let in the air and the light.
 
 ===Chinese===
+
 倘若可以设想：我们不得不舍去圣经的全部话语，只留一句，而又蒙允许自己挑选那一句，那么我们当中有些人就会选留耶稣那句伟大的宣告——「你们虽然不好，尚且知道……何况……你们的天父。」因为，有了这一句，我们对于上帝的爱与父性，仍然富足有余。我们仍然知道基督对上帝那统摄一切的观念，仍然持有祂论到上帝的末了、也是最高的言语。我们仍然能够升上去——像耶稣不仅许可、更是邀请我们做的那样——从地上真实父性那道小小的断弧，升到天上那完全的圆环。
 
-只要那「何况你们的天父」温暖而叫人安心的触碰一临到，整套套自作聪明的神学体系便烟消云散！上帝的父性这条真理，由耶稣亲自印证，也由耶稣终生倚靠，它必要杀灭人心中那些关于上帝的冷酷、卑下、有害的念头，正如阳光杀灭在黑暗与蒙昧中滋生繁衍的造物。人一旦认识到，基督对上帝的称呼就是祂真实的名字，实在描述了祂对世人众子的态度，那些念头就再也无法存留，正如石头底下那些阴暗爬行的东西，你把石头翻过来、放进空气与光，它们就无法仍留在原处一样。
+只要那「何况你们的天父」温暖而叫人安心的触碰一临到，整套自作聪明的神学体系便烟消云散！上帝的父性这条真理，由耶稣亲自印证，也由耶稣终生倚靠，它必要杀灭人心中那些关于上帝的冷酷、卑下、有害的念头，正如阳光杀灭在黑暗与蒙昧中滋生繁衍的造物。人一旦认识到，基督对上帝的称呼就是祂真实的名字，实在描述了祂对世人众子的态度，那些念头就再也无法存留，正如石头底下那些阴暗爬行的东西，你把石头翻过来、放进空气与光，它们就无法仍留在原处一样。
 
 ===Original===
 But, say some, you must not carry the truth of God's Fatherhood too far. What is too far? I ask. I want to carry it, and I believe Christ means us to carry it, as far as ever it will stretch, and that is "as far as the East is from the West." Think of a father's *goodwill*. It is conceivable that other men may do you a deliberate wrong. But you are entitled to believe that your father won't. You may not understand what he proposes, but you can be quite sure that he means only your good. Henry Drummond tells how his early days were made miserable by the conception he had of God as of some great staring eye in the heavens watching all he did. But that is a policeman's eye, not a father's.
@@ -2219,9 +2238,10 @@ The danger, however, is not that we abuse God's grace knowingly and in callous c
 Every parent ought to know Coventry Patmore's beautiful lyric, "The Toys." In it a father tells how, when his little son had been disobedient again and again, he struck him, and sent him with hard words and unkissed to bed—"his mother, who was patient, being dead." And when, later, he went upstairs to see him, he found him asleep, his lashes still wet with tears, and—what touched him most—on a table beside his bed all his little treasures heaped together to comfort his sad heart—a box of counters, and a red-veined stone, a piece of glass abraded by the beach, and six or seven shells, a bottle with blue bells, and two French copper coins—all his little store of precious things.
 
 ===Chinese===
+
 然而，危险并不在于我们明知故犯、麻木自得地滥用上帝的恩典。我以为，更大的危险倒在于：我们从来不曾真正接受、真正体会到那位属天之父恩慈的怜恤和祂的乐意饶恕，并把我们的生命建造在其上。
 
-每位作父母的都应当知道考文垂·帕特莫尔（Coventry Patmore）那首优美的抒情诗《玩具》（"The Toys"）。诗中一位父亲讲述：他的小儿子再三不听话，他打了他，用严厉的话语、不曾亲吻，就把他打发上床——「他那素来忍耐的母亲，已经去世了。」后来他上楼去看他，见他已经睡着，睫毛上还挂着泪珠；而最叫他心头受感的是：床边的小桌上，堆着他所有的小珍宝，好安慰他那颗忧愁的小心——一盒筹码，一块带红纹的石子，一粒被沙滩磨蚀的玻璃，六七枚贝壳，一瓶蓝铃花，还有两枚法国铜币——全是他那小小的一库珍藏。
+每位作父母的都应当知道考文垂·帕特莫尔（Coventry Patmore）那首优美的抒情诗《玩具》（*The Toys*）。诗中一位父亲讲述：他的小儿子再三不听话，他打了他，用严厉的话语、不曾亲吻，就把他打发上床——「他那素来忍耐的母亲，已经去世了。」后来他上楼去看他，见他已经睡着，睫毛上还挂着泪珠；而最叫他心头受感的是：床边的小桌上，堆着他所有的小珍宝，好安慰他那颗忧愁的小心——一盒筹码，一块带红纹的石子，一粒被沙滩磨蚀的玻璃，六七枚贝壳，一瓶蓝铃花，还有两枚法国铜币——全是他那小小的一库珍藏。
 
 ===Original===
 > So when that night I prayed
@@ -2324,8 +2344,9 @@ I make no defence of it theologically, and I ask no man to accept it who does no
 > On a man that died for men.”
 
 ===Chinese===
-> 「基督断不至于太苛刻
-> 对一个为众人舍命的人。」
+
+> 「对一个为众人舍命的人，
+> 基督断不至于太苛刻。」
 
 ===Original===
 I leave it there. I trust I am a loyal son of the Church, but I must have a place in my creed somewhere for the hope which these lines express that Christ ain’t going to be too hard on a man that died for men.
@@ -2333,7 +2354,8 @@ I leave it there. I trust I am a loyal son of the Church, but I must have a plac
 But there is something more to be said. Every chaplain at the front tells us that the most careless and irreligious youths and men take up a wonderfully different attitude out there. Men pray in the trenches who have never prayed before. I heard some stories recently that brought tears to my eyes, of brave and simple confessions made at little gatherings for prayer in strange places, by some of those very lads whom we reckoned indifferent and heedless before they left home. And some of them, turning their faces simply and earnestly, and by an old, old instinct of the heart, towards God and His Christ before the battle broke upon them, some of them have fallen on the field!
 
 ===Chinese===
-我就说到这里为止。我自信托我是教会忠实的儿子，但在我信经的某处，总得为这两行诗所表达的那盼望留一个位置——基督断不至于对一个为众人舍命的人太苛刻。
+
+我就说到这里为止。我深信我是教会忠实的儿子，但在我信经的某处，总得为这两行诗所表达的那盼望留一个位置——基督断不至于对一个为众人舍命的人太苛刻。
 
 但还有更多的话要说。前线每一位随军牧师都告诉我们：最漫不经心、最不敬虔的少年和成人，在那边却表现出一种奇妙不同的态度。有人在战壕里祷告，那些人从前从未祷告过。近来我听见一些事，叫我眼中落泪：在一些奇异的地方举行的小小祷告聚会中，有人作了勇敢而质朴的告白——而那些小伙子，正是我们在他们离家之前还认为冷漠大意的人。他们中间有人，在战火临到之前，凭着心中一种古老又古老的直觉，质朴而恳切地把自己的脸转向上帝和祂的基督——这些人中间，已有一些倒在了战场上！
 
@@ -2431,4 +2453,5 @@ O Lord our God, who hast written Thy Word of hope and promise in the evening sky
 2. I wish to acknowledge my indebtedness to Sir Wm. Robertson Nicoll’s “When the Wounded Go Home,” a tender and courageous message. ↩︎
 
 ===Chinese===
-2. 笔者愿在此致谢：我深受威廉·罗伯逊·尼科尔爵士（Sir Wm. Robertson Nicoll）《当伤员回家时》（“When the Wounded Go Home”）一书之惠，那是一则温柔而勇敢的信息。↩︎
+
+2. 笔者愿在此致谢：我深受威廉·罗伯逊·尼科尔爵士（Sir Wm. Robertson Nicoll）《当伤员回家时》（*When the Wounded Go Home*）一书之惠，那是一则温柔而勇敢的信息。↩︎

@@ -26,7 +26,8 @@ When Benjamin Bunny grew up, he married his Cousin Flopsy. They had a large fami
 I do not remember the separate names of their children; they were generally called the “Flopsy Bunnies.”
 
 ===Chinese===
-据说，莴苣吃多了会让人“昏昏欲睡”。
+
+据说，莴苣吃多了会让人「昏昏欲睡」。
 
 *我*自己吃完了莴苣，倒从来没犯过困；不过话又说回来，*我*又不是兔子。
 
@@ -34,7 +35,7 @@ I do not remember the separate names of their children; they were generally call
 
 本杰明兔（Benjamin Bunny）长大以后，娶了他的表妹弗洛普西（Flopsy）。他们生了一大窝孩子，日子过得大大咧咧，整天乐呵呵的。
 
-他们那群孩子一个个都叫什么名字，我可记不大清了；大伙儿一般都管他们叫“弗洛普西兔宝宝（the Flopsy Bunnies）”。
+他们那群孩子一个个都叫什么名字，我可记不大清了；大伙儿一般都管他们叫「弗洛普西兔宝宝（the Flopsy Bunnies）」。
 
 ===Original===
 As there was not always quite enough to eat﻿—Benjamin used to borrow cabbages from Flopsy’s brother, Peter Rabbit, who kept a nursery garden.
@@ -50,13 +51,14 @@ The Flopsy Bunnies simply stuffed lettuces. By degrees, one after another, they 
 Benjamin was not so much overcome as his children. Before going to sleep he was sufficiently wide awake to put a paper bag over his head to keep off the flies.
 
 ===Chinese===
+
 因为家里吃的并不总是很宽裕——本杰明常常去找弗洛普西的哥哥彼得兔（Peter Rabbit）借卷心菜，彼得兔开着一家菜苗圃。
 
 有时候，彼得兔自己也没有多余的卷心菜可借。
 
 每逢这种时候，弗洛普西兔宝宝们便穿过田野，来到麦格雷戈先生（Mr. McGregor）花园外头那条沟里的垃圾堆上。
 
-麦格雷戈先生的垃圾堆，可真是个大杂烩。里头有果酱罐子、纸袋子，还有割草机铰下来的一堆堆碎草（尝起来总带着股油味儿），几个烂掉了的西葫芦，外加一两只旧靴子。有一天——哎哟，可把他们乐坏了！——竟有一大堆长得过了头、已经“蹿”起来开花的莴苣。
+麦格雷戈先生的垃圾堆，可真是个大杂烩。里头有果酱罐子、纸袋子，还有割草机铰下来的一堆堆碎草（尝起来总带着股油味儿），几个烂掉了的西葫芦，外加一两只旧靴子。有一天——哎哟，可把他们乐坏了！——竟有一大堆长得过了头、已经「蹿」起来开花的莴苣。
 
 弗洛普西兔宝宝们便大口大口地往肚里塞起莴苣来。吃着吃着，一只接一只，全都困得睁不开眼，纷纷倒在了那堆割下来的青草里。
 
@@ -74,7 +76,8 @@ The mouse apologized profusely, and said that she knew Peter Rabbit.
 While she and Benjamin were talking, close under the wall, they heard a heavy tread above their heads; and suddenly Mr. McGregor emptied out a sackful of lawn mowings right upon the top of the sleeping Flopsy Bunnies! Benjamin shrank down under his paper bag. The mouse hid in a jam pot.
 
 ===Chinese===
-小弗洛普西兔宝宝们在暖洋洋的太阳底下，睡得别提多香了。从花园那头的草坪上传来远处割草机“咔嗒咔嗒”的声响。绿头大苍蝇在墙根边嗡嗡地飞来飞去，一只上了年纪的小老鼠正在果酱罐子之间，翻翻拣拣地挑着垃圾。
+
+小弗洛普西兔宝宝们在暖洋洋的太阳底下，睡得别提多香了。从花园那头的草坪上传来远处割草机「咔嗒咔嗒」的声响。绿头大苍蝇在墙根边嗡嗡地飞来飞去，一只上了年纪的小老鼠正在果酱罐子之间，翻翻拣拣地挑着垃圾。
 
 （她的名字我可以告诉你们，她叫托马西娜·提特尔茅斯（Thomasina Tittlemouse），是一条长尾巴的林鼠。）
 
@@ -102,6 +105,7 @@ Mr. McGregor tied up the sack and left it on the wall.
 He went to put away the mowing machine.
 
 ===Chinese===
+
 小兔子们在纷纷扬扬洒落的青草底下，睡梦中还甜甜地笑着；他们一点也没醒，全怪那莴苣催眠的劲儿实在太大了。
 
 他们梦见妈妈弗洛普西正把他们一个个塞进干草铺成的小床里，给他们掖好被角。
@@ -112,7 +116,7 @@ He went to put away the mowing machine.
 
 麦格雷戈先生爬下垃圾堆——
 
-“一、二、三、四！五！六只小兔子！”他一边说，一边把他们一只只拎起来丢进麻袋里。弗洛普西兔宝宝们却梦见妈妈在床上给他们翻身呢。他们在睡梦中轻轻动了动，却还是没醒。
+「一、二、三、四！五！六只小兔子！」他一边说，一边把他们一只只拎起来丢进麻袋里。弗洛普西兔宝宝们却梦见妈妈在床上给他们翻身呢。他们在睡梦中轻轻动了动，却还是没醒。
 
 麦格雷戈先生扎紧麻袋口，把它搁在了墙头上。
 
@@ -194,17 +198,18 @@ They could hear him drag his chair on the flags, and chuckle﻿—
 (The youngest Flopsy Bunny got upon the windowsill.)
 
 ===Chinese===
+
 只听得他在石板地上拖过椅子，嘿嘿地笑着——
 
-“一、二、三、四、五、六只小兔子！”麦格雷戈先生说道。
+「一、二、三、四、五、六只小兔子！」麦格雷戈先生说道。
 
-“嗯？什么东西？他们这回又糟蹋了什么啦？”麦格雷戈太太（Mrs. McGregor）问道。
+「嗯？什么东西？他们这回又糟蹋了什么啦？」麦格雷戈太太（Mrs. McGregor）问道。
 
-“一、二、三、四、五、六只胖嘟嘟的小兔子！”麦格雷戈先生重复道，一边扳着手指头数——“一、二、三——”
+「一、二、三、四、五、六只胖嘟嘟的小兔子！」麦格雷戈先生重复道，一边扳着手指头数——「一、二、三——」
 
-“你别犯傻啦；你这是说的什么呀，你这傻老头子？”
+「你别犯傻啦；你这是说的什么呀，你这傻老头子？」
 
-“在麻袋里头呢！一、二、三、四、五、六！”麦格雷戈先生答道。
+「在麻袋里头呢！一、二、三、四、五、六！」麦格雷戈先生答道。
 
 （最小的那只弗洛普西兔宝宝爬上了窗台。）
 
@@ -226,17 +231,18 @@ And Mr. McGregor was very angry too. One of the rotten marrows came flying throu
 It was rather hurt.
 
 ===Chinese===
+
 麦格雷戈太太抓住麻袋，伸手摸了摸。她说她摸着是有六只，可这准是几只*老*兔子，因为摸着硬邦邦的，形状还各不相同。
 
-“肉不能吃了；可这皮子，倒正好拿来给我那件旧斗篷做个里子。”
+「肉不能吃了；可这皮子，倒正好拿来给我那件旧斗篷做个里子。」
 
-“给你那旧斗篷做里子？”麦格雷戈先生嚷道——“我要把它们卖了，给自己买点儿烟抽！”
+「给你那旧斗篷做里子？」麦格雷戈先生嚷道——「我要把它们卖了，给自己买点儿烟抽！」
 
-“兔子换的烟！我要把它们剥了皮，再把脑袋剁下来。”
+「兔子换的烟！我要把它们剥了皮，再把脑袋剁下来。」
 
 麦格雷戈太太解开麻袋，把手伸了进去。
 
-等她摸到一把蔬菜，顿时火冒三丈。她说麦格雷戈先生这是“故意捣的鬼”。
+等她摸到一把蔬菜，顿时火冒三丈。她说麦格雷戈先生这是「故意捣的鬼」。
 
 麦格雷戈先生也恼火得很。一只烂西葫芦从厨房窗户飞了出来，正砸中最小的那只弗洛普西兔宝宝。
 

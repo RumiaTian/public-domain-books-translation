@@ -221,10 +221,11 @@ Déroulède was absorbed in his thoughts, and seemed not to heed her. At the bar
 Juliette shuddered as the great gates closed behind her with a heavy clank.
 
 ===Chinese===
+
 他们已走到树林边缘，她一路走着，采来的花朵便从她那双无精打采的手里，一朵接一朵，不知不觉地掉落在地。
 最先是蓝色的羽扇豆：满缀花蕾的头沉甸甸的，坠落在地；跟着是白色的雏菊，密密地散落在她身后的草地上，像一方殓布。红罂粟最轻，它们那细瘦而有黏汁的茎梗，在她手里恋恋攀附得最久。最后她也任凭它们落下了，一朵一朵，像大颗大颗的血滴，在她曳地的白长裙扫过时闪着微光。
 德鲁莱德沉思在自己的心事里，似乎没有留意她。只是到了关卡，他才惊醒过来，掏出那些通行证——全凭它们，朱丽叶特和佩特罗内勒才能无人盘问地重新进城。他自己是公会议员（Citizen-Deputy），来去尽可随意。
-大门在她身后哐当一声沉重地合上，朱丽叶特不由得打了个寒噤。
+大门在她身后哐当一声沉重地合上，朱丽叶特不由得打了个寒噤。这一声仿佛连这快乐一天的记忆也一并关在了门外——那记忆曾有短短一瞬是如此完满无缺。
 
 ===Original===
 She did not know Paris very well, and wondered where lay that gloomy Conciergerie, where a dethroned queen was living her last days, in an agonised memory of the past. But as they crossed the bridge she recognised all round her the massive towers of the great city: Notre Dame, the grateful spire of La Sainte Chapelle, the sombre outline of St. Gervais, and behind her the Louvre with its great history and irreclaimable grandeur. How small her own tragedy seemed in the midst of this great sanguinary drama, the last act of which had not yet even begun. Her own revenge, her oath, her tribulations, what were they in comparison with that great flaming Nemesis which had swept away a throne, that vow of retaliation carried out by thousands against other thousands, that long story of degradation, of regicide, of fratricide, the awesome chapters of which were still being unfolded one by one?

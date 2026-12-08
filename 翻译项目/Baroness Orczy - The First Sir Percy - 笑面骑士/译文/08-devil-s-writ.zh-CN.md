@@ -1,6 +1,6 @@
 ## VIII Devil’s-Writ / VIII 魔鬼手书
 
-### I / 一
+### I / I
 
 ===Original===
 When Diogenes, taken wholly unawares by Nicolaes’ treacherous blow, had momentarily lost his balance, he would have been in a precarious position indeed had not his faithful friends been close at hand at the moment.
@@ -48,7 +48,7 @@ With which parting admonition he turned on his heel and made his way toward the 
 
 丢下这句临别告诫，他一转身，径自朝码头去了。
 
-### II / 二
+### II / II
 
 ===Original===
 Thus it was that Socrates happened to be on the spot, or very near it, when Diogenes was struck by the hand of a traitor, and, wearied, sick, and faint, lost his footing and fell for a moment helpless against the steps, whilst Nicolaes Beresteyn dug his spurs into his horse’s sides and urged the Stadtholder to immediate haste.
@@ -156,7 +156,7 @@ Pythagoras shrugged his shoulder. What did it matter who had been made the poore
 
 「跟我来！」他高声应道。
 
-### III / 三
+### III / III
 
 ===Original===
 Nose to heels, the three riders thundered through the city. It was deserted at this end of it, remember. Thank God for that! And now for a host of guardian angels to the rescue! Down the Oude Straat they galloped, their horses’ hoofs raising myriads of sparks from the uneven cobblestones. “God grant me wings!” the leader had cried ere he set spurs to his horse, and the others followed without an instant’s thought as to the whither or the wherefore. “After me!” he had called; and they who had fought beside him so often, who had bled with him, suffered with him, triumphed at times, been merry always, were well content to follow him now and forget everything in the exhilaration of this chase.
@@ -184,7 +184,7 @@ They looked neither to right nor left. The Stadtholder, easily recognizable by h
 
 他们目不斜视。执政凭那顶插羽的帽子一望便知，领先同伴一个马身光景。雾还没有把他们吞没。第欧根尼把这一切尽收眼底。这幅图景再简单不过——海雾，外加两骑朝乌得勒支疾驰。然而他倏地吸进一口气，两片坚毅的嘴唇紧紧抿住，向其余两人示意：事情并不像看上去那样简单。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 Then a very curious thing happened. At first it seemed nothing. But to the watchers outside Nieuwpoort it had the same effect as a flash of lightning would have in an apparently cloudless sky. It began with Nicolaes Beresteyn drawing his horse close up to the Stadtholder, on his Highness’s right. Then for another few seconds the two riders went along side by side, like one black speck now, still quite distinguishable through the fog. Socrates and Pythagoras had their eyes on Diogenes. But Diogenes did not move. He was frowning, and his face had a set and tense expression. He had his horse tightly on the curb, and appeared almost wilfully to fret the animal, who was pawing the wet, sandy ground and covering itself with lather—a picture of tearing impatience.
@@ -236,7 +236,7 @@ Diogenes’ horse, given free rein at last, after the maddening curb of awhile a
 
 第欧根尼那匹马，熬过方才那番逼疯它的勒缰，如今总算缰绳尽松，不多时便抢先其余两骑六七个马身，拼尽全力狂驰，跑的路线恰与执政那匹失魂落魄、如中邪魔的坐骑直冲的方向成直角。那个方向，是埃德（Ede）。
 
-### V / 五
+### V / V
 
 ===Original===
 In truth, the low-lying land veiled in sea-fog must at that moment have presented a very curious spectacle. Maurice of Nassau, Prince of Orange, the hope and pride of the Netherlands, helpless upon a horse that was running away with him straight in the direction of the nearest Spanish outposts.
@@ -260,7 +260,7 @@ Even at this moment the foremost of the three riders had overtaken the runaway. 
 
 便在此刻，三骑中最前面的一人已经追上了那匹狂马。他并辔驰出一两个马身，随即使出一记又巧又准的手法，一把攥住了那匹惊惶牲口的笼头。人马之间殊死相搏了几秒钟。最终，人还是征服者。那马喘息着，四肢战栗，通体汗沫，终于被勒定下来；执政转眼间已把双脚脱出马镫，翻身下了鞍。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 Then, and then only, did Nicolaes Beresteyn recognize the man who for the second time had frustrated his nefarious plans—the man whom, because of his easy triumphs, the humiliation which he had inflicted upon him, because of his careless gaiety and his very joy of life, he hated with a curious, sinister intensity.
@@ -272,11 +272,12 @@ But this confused mental state only lasted a very little while—a few seconds p
 For the nonce he brought his horse to a halt. It would be worse than folly to go on. With recognition of those three horsemen over there had also come the certainty that he was now irretrievably unmasked. The Stadtholder, his father, his sister, even his young wife, would turn from him in horror, as from a traitor and an outcast—a pariah, marked with the brand of Cain.
 
 ===Chinese===
+
 直到这时，直到这一刻，尼古拉斯·贝雷斯坦才认出那个第二回挫败他毒计的人——那个人，他恨得诡异而阴毒：恨他不费吹灰之力的连连得手，恨他加诸自己的羞辱，恨他那副满不在乎的快活劲儿，恨他对生命本身的那份欢愉。
 
 一声凶残的咒骂涌到他的唇边。有一阵子，一切都成了一片空白。现在、将来，连过去也是。他心中万事化作混沌，再也不能思考。他苦心筹划的一切模糊成了一团，仿佛海雾不只裹住了整个天地，也裹住了他的神志。
 
-可这阵神志昏乱只持续了很短一会儿——也许几秒钟。他凝望着远处那一人一马的一小群，知觉渐渐又清晰起来。那声咒骂还没在他唇边消散，就让位给了一抹得胜的狞笑。尼古拉斯·贝雷斯坦想起来了：魔鬼陛下尽可以放心，他自会照拂自家人。他不是把那位地狱所生的主公伺候得很周到么？
+可这阵神志昏乱只持续了很短一会儿——也许几秒钟。他凝望着远处那群人和马，知觉渐渐又清晰起来。那声咒骂还没在他唇边消散，就让位给了一抹得胜的狞笑。尼古拉斯·贝雷斯坦想起来了：魔鬼陛下尽可以放心，他自会照拂自家人。他不是把那位地狱所生的主公伺候得很周到么？
 
 他暂且把马勒住。再往前去，就不止是愚蠢了。认出那边三名骑手的同时，他也确知自己如今已无可挽回地败露。执政、他的父亲、他的妹妹，连他年轻的新婚妻子，都会惊怖地躲开他，像躲开一个叛徒、一个逐徒——一个贱民，身上打着该隐（Cain）的烙印。
 
@@ -290,13 +291,14 @@ They, too, had dismounted, and were obviously intent on examining the Stadtholde
 It had one more charge in it, the devilish charge invented by the Borgias, the secret of which one of that infamous race had confided to Stoutenburg. The fumes from the powder when it struck the eyes must cause irretrievable blindness. Indeed, it had proved its worth already.
 
 ===Chinese===
+
 不！从今往后，无论为善为恶，他的命运只能公然与斯托滕贝格拴在一起——同那个对他握着一种离奇、几乎如邪咒一般的支配力的人拴在一起；他尼古拉斯——家道殷实，新婚燕尔，在人间的处境令人艳羡——却甘愿为他牺牲一切，还搭上自己最后一点体面。为斯托滕贝格的大业——是啊，也为了向那个人报仇雪恨；那个人从没真正亏待过他，亏待他的只是他的自负——那正是尼古拉斯·贝雷斯坦这等可鄙宵小道德甲胄上最脆弱的一处。
 
 他勒马的所在，正在一座低矮的废屋背后，那屋子恰好把他遮得严严实实。他在这里下了马，缰绳往臂上一搭，蹑手蹑脚摸到小屋墙角一处瞰制要地，从那里望得见那四个人在做什么，自己却不致暴露。
 
 那边四人也已下马，显然正忙着查看执政那匹马。一层狰狞的阴云漫上尼古拉斯·贝雷斯坦的脸。这么说，还有机会给那两个人中的一个吃一颗子弹——不是那可恨的仇敌，便是执政。尼古拉斯盘算着；他脸上的阴云几乎显出撒旦般的残酷。方才那支手枪办完它的罪恶差使后，他已把它插回了枪套。此刻他又拔出来，细细查验。
 
-枪膛里还剩一发弹药——那邪恶的一发，波吉亚（Borgias）家族的发明，那门秘诀，正是这万恶种族中的一人悄悄传授给斯托滕贝格的。火药的烟气一入眼睛，必致无可挽回的失明。事实上，它已经显过灵验了。
+枪膛里还剩一发弹药——那邪恶的一发，博尔吉亚（Borgias）家族的发明，那门秘诀，正是这万恶种族中的一人悄悄传授给斯托滕贝格的。火药的烟气一入眼睛，必致无可挽回的失明。事实上，它已经显过灵验了。
 
 ===Original===
 Nicolaes, from his hiding-place, could see those four men quite clearly. The Stadtholder, Diogenes, the two caitiffs, all standing round the one horse. Then Diogenes took something out of his belt. He raised his arm, and the next moment a sharp report rang through the mistladen air. The poor animal rolled over instantly into the mud.
@@ -346,7 +348,7 @@ But the words died in his throat. The reins had slipped out of Diogenes’ grasp
 
 可是话音在他喉咙里咽了下去。缰绳从第欧根尼手中滑落，他一头滚进了泥泞里。
 
-### VII / 七
+### VII / VII
 
 ===Original===
 A sudden jerk brought the Stadtholder’s horse to a halt. He swung himself out of the saddle, ran quickly to his companion.
@@ -508,7 +510,7 @@ The three horsemen galloped on for a quarter of a league or less at the same eve
 
 三骑以同样均匀迅疾的步子又驰了四分之一里格上下。随后毕达哥拉斯放缓了速度。其余两人竟连头也不回，他这样做好似得了彼此心照不宣的默许。执政和苏格拉底朝乌得勒支疾驰而去，毕达哥拉斯则拨转马头，朝着来路驰回。
 
-### VIII / 八
+### VIII / VIII
 
 ===Original===
 The afternoon lay heavy and silent upon the plain. There was as yet no sign of the approach of the enemy from the south, and the low-lying land appeared momentarily hushed under its veil of mist, as if conscious of the guilty secret enshrined within its bosom. The fog, indeed, had thickened perceptibly. It lay like a wall around that lonely figure, still sitting there on the soft earth, with its head buried in its hands.

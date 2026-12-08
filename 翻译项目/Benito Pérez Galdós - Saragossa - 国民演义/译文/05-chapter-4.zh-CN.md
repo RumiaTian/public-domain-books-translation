@@ -8,11 +8,12 @@ And now I begin to think I am saying too much about this singular man before I d
 His aim was never to hide what he felt; and if this occasionally caused him some trouble in the course of life in regard to questions of little moment, it was a quality which always proved an inestimable treasure in any grave matter, because, with his soul wholly on view, it was impossible to suspect any malice or any double dealing whatever. He readily pardoned offenders, obliged those who sought favors, and gave a large part of his numerous goods to those in need. He dressed neatly, ate abundantly, fasted with much scrupulousness during Lent, and loved the Virgin del Pilar with a fanatical sort of family affection.
 
 ===Chinese===
-还没等我们离开他家，蒙特里亚就跟唐·罗克和我怄上了气，因为我们不肯收下他掏给我们作进城后头一笔开销的钱；于是拍桌子声再度大作，“*波拉*”如骤雨般劈头盖脸，还夹着别的字眼，我就不复述了。不过到最后，我们总算达成了一项保全双方面子的安排。
 
-写到这里我才发觉，还没描画这位奇人的品貌，我已经把他讲得太多了。唐·何塞年约六十，身子骨结实，面色红润，健康之气几乎要溢出体外；家道殷实，于世安稳，对自己心满意足，怀着一颗安宁的良心践行着自己的天命。他的爱国德性与模范操行多得近乎过剩——倘若这类东西也会“过剩”的话。他欠缺教育，确切地说，欠缺那种更精细、更上等的陶冶；在那个年头，像他这样人家的子弟，有的已经开始受这种陶冶了。唐·何塞不通礼节上的种种虚文，而且无论禀性还是习惯，都同社交场里的那些体面客套势不两立——须知那些温婉的应酬、无伤大雅的场面谎，本是人间礼数的根基之一。他自己素来把心挂在袖口上，也巴不得人人都这样，于是他那股子未加驯化的善良，便容不得文雅交谈里司空见惯的种种躲闪迂回。动起怒来他性如烈火，任着性子冲到暴烈的极端，事后却总是悔恨。他从不作伪，一身基督徒的大德还是粗坯，未经打磨，好比一块最华美的大理石，凿子尚未在上面划过一道线。要懂他，须先结识他，对他的乖僻多加担待；不过说句实话，他也实在算不上乖僻，因为他同本省大多数男人原本就是一个模样。
+还没等我们离开他家，蒙特里亚就跟唐·罗克和我怄上了气，因为我们不肯收下他掏给我们作进城后头一笔开销的钱；于是拍桌子声再度大作，「*波拉*」如骤雨般劈头盖脸，还夹着别的字眼，我就不复述了。不过到最后，我们总算达成了一项保全双方面子的安排。
 
-他立身处世，从不刻意掩藏自己的感受；这在日常无关紧要的小事上偶尔给他招来些麻烦，可一逢重大关头，这份品性却总是无价之宝——因为他的灵魂整个儿摆在明处，任谁也无法疑心他怀有什么恶意、耍什么两面手腕。冒犯他的人，他轻易就宽恕；有求于他的人，他慨然相助；偌大家私的一大部分，他都散给了穷乏之人。他衣着整洁，食量豪宏，大斋期斋戒得一丝不苟，对皮拉尔圣母更怀着一近乎狂热的、家人般的挚爱。
+写到这里我才发觉，还没描画这位奇人的品貌，我已经把他讲得太多了。唐·何塞年约六十，身子骨结实，面色红润，健康之气几乎要溢出体外；家道殷实，于世安稳，对自己心满意足，怀着一颗安宁的良心践行着自己的天命。他的爱国德性与模范操行多得近乎过剩——倘若这类东西也会「过剩」的话。他欠缺教育，确切地说，欠缺那种更精细、更上等的陶冶；在那个年头，像他这样人家的子弟，有的已经开始受这种陶冶了。唐·何塞不通礼节上的种种虚文，而且无论禀性还是习惯，都同社交场里的那些体面客套势不两立——须知那些温婉的应酬、无伤大雅的场面谎，本是人间礼数的根基之一。他自己素来把心挂在袖口上，也巴不得人人都这样，于是他那股子未加驯化的善良，便容不得文雅交谈里司空见惯的种种躲闪迂回。动起怒来他性如烈火，任着性子冲到暴烈的极端，事后却总是悔恨。他从不作伪，一身基督徒的大德还是粗坯，未经打磨，好比一块最华美的大理石，凿子尚未在上面划过一道线。要懂他，须先结识他，对他的乖僻多加担待；不过说句实话，他也实在算不上乖僻，因为他同本省大多数男人原本就是一个模样。
+
+他立身处世，从不刻意掩藏自己的感受；这在日常无关紧要的小事上偶尔给他招来些麻烦，可一逢重大关头，这份品性却总是无价之宝——因为他的灵魂整个儿摆在明处，任谁也无法疑心他怀有什么恶意、耍什么两面手腕。冒犯他的人，他轻易就宽恕；有求于他的人，他慨然相助；偌大家私的一大部分，他都散给了穷乏之人。他衣着整洁，食量豪宏，大斋期斋戒得一丝不苟，对皮拉尔圣母更怀着一种近乎狂热的、家人般的挚爱。
 
 ===Original===
 His language was not, as we have shown, a model of elegance, and he himself confessed, as the greatest of his defects, the habit of saying *porra* every minute, and again, *porra*! without the slightest necessity. But more than once I heard him say, knowing his fault, he had not been able to correct it, for the *porras* came out of his mouth without his knowing it.
@@ -24,13 +25,14 @@ Don José had a wife and three children. She was Doña Leocadia Sarriera, by bir
 “There are all kinds,” he answered; “but men made of stuff like Don José and his family are plentiful in this land of Aragón.”
 
 ===Chinese===
+
 前文已经说过，他的言谈算不得典雅的典范；他自己也供认不讳：他最大的毛病，就是每隔一分钟便要骂一声 *波拉*，跟着又是一声 *波拉*！全无半点必要。可我不止一次听他亲口说，他明知这个毛病，却怎么也改不掉，因为那些 *波拉* 总是不知不觉便从他嘴里溜了出来。
 
 唐·何塞有一位太太、三个子女。太太是堂娜·莱奥卡迪娅·萨列拉（Doña Leocadia Sarriera），本是纳瓦拉（Navarre）人。长子与女儿都已成婚，给老人添了孙辈。次子名叫奥古斯丁，注定要献身教会，与那位同他同名同姓的叔父——塞奥的副主教——走的是同一条路。这一家人，我都在同一天里结识了，而且发现他们是天底下顶好的人。他们待我那样恩厚，那份慷慨简直压得我喘不过气。哪怕他们从我落生那天就认识我，也不过如此热诚了。他们的好意发乎慷慨的天性，自然流露，一直沁到我魂灵深处；而我素来便有一份招人疼爱的本事，也就从第一天起报以一片至诚。
 
-当天夜里，在我们分到的那间屋子里准备就寝时，我对朋友说：“唐·罗克先生，我从没见过这样的人家。阿拉贡人人都是这般模样吗？”
+当天夜里，在我们分到的那间屋子里准备就寝时，我对朋友说：「唐·罗克先生，我从没见过这样的人家。阿拉贡人人都是这般模样吗？」
 
-“什么样的人都有，”他答道，“不过像唐·何塞和他一家人这种材质的人，在阿拉贡这片土地上可多得很。”
+「什么样的人都有，」他答道，「不过像唐·何塞和他一家人这种材质的人，在阿拉贡这片土地上可多得很。」
 
 ===Original===
 Next day we occupied ourselves with my enlistment. The spirit of the men who were enlisting filled me with such enthusiasm that nothing seemed to me so noble as to follow glory, even afar off. Everybody knows that in those days Saragossa and the Saragossans had obtained a fabulous renown, that their heroism stimulated the imagination. Everything referring to the famous siege of the immortal city partook on the lips of narrators of the proportions and colors of the heroic age. With distance, the actions of the Saragossans acquired great dimensions. In England and Germany, where they were considered the Numantines of modern times, those half-naked peasants, with rope sandals on their feet and the bright Saragossan kerchief on their heads, became like figures of mythology.
@@ -42,11 +44,12 @@ Next day we occupied ourselves with my enlistment. The spirit of the men who wer
 The fame of this and other phrases has gone round the world.
 
 ===Chinese===
+
 第二天，我们便张罗起我投军的事。应征入伍的人们那股子热气，把我烧得满腔激情，只觉得天底下再没有比追随荣耀——哪怕远远地追随——更高尚的事了。谁都知道，那些日子里，萨拉戈萨和萨拉戈萨人已经赢得了神话般的声名，他们的英雄事迹激荡着人们的想象。凡与这座不朽之城那场著名围城相关的一切，自讲述者口中道出，都带上了英雄时代的规模与色彩。距离一远，萨拉戈萨人的壮举便愈发显得宏大。在英国和德意志，人们把他们视为当代的努曼西亚人（Numantines，古西班牙抗罗马、死守孤城的英雄）；那些半裸着身子的庄稼汉，脚上蹬着麻绳凉鞋，头上扎着鲜艳的萨拉戈萨头巾，俨然已化作神话里的人物。
 
-第一次围城时，法军眼见几个衣衫褴褛的贫苦乡民这般坚贞，不胜钦佩，便喊话说：“投降吧，我们给你们衣裳穿。”
+第一次围城时，法军眼见几个衣衫褴褛的贫苦乡民这般坚贞，不胜钦佩，便喊话说：「投降吧，我们给你们衣裳穿。」
 
-他们回答道：“我们不懂怎样投降；我们的躯体，将以荣耀为衣裳。”
+他们回答道：「我们不懂怎样投降；我们的躯体，将以荣耀为衣裳。」
 
 这一句以及另外几句豪言的名声，早已传遍全世界。
 

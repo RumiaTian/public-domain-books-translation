@@ -14,9 +14,10 @@ The wagoner had a shock of whitish hair and a face purple-red above, by reason o
 "Send I may niver!" the fellow ejaculated, slowly and with contemplation: "'tis an unseemly sight, yet tickling to the mirthfully minded. Haw—haw!" He check'd his laughter suddenly and stood like a stone image beside his horses.
 
 ===Chinese===
+
 那车夫长着一头灰白的乱发，脸的上半截因为受冻而发紫发红，下半截因为久未剃须而紫黑。他噘起嘴巴，慢悠悠地上下打量我们。
-"好了，"我说，"但愿你不是聋子，也不是哑巴。"
-"老天保佑别叫我遇上！"那家伙拖长了声音，慢条斯理地说，"这可真是一副不太好看的样子，不过倒逗得人想笑。哈——哈！"他突然刹住笑声，像个石头雕像似的立在马旁边。
+「好了，」我说，「但愿你不是聋子，也不是哑巴。」
+「老天保佑别叫我遇上！」那家伙拖长了声音，慢条斯理地说，「这可真是一副不太好看的样子，不过倒逗得人想笑。哈——哈！」他突然刹住笑声，像个石头雕像似的立在马旁边。
 
 ===Original===
 "Good sir," said Delia, laying a hand on my arm (for I was growing nettled), "your mirth is a riddle: but tell us our way and you are free to laugh."
@@ -24,8 +25,9 @@ The wagoner had a shock of whitish hair and a face purple-red above, by reason o
 Convinced by this that the fellow must be an idiot, I told him so, and left him staring after us; nor heard the sound of his horses moving on again for many minutes.
 
 ===Chinese===
-"好心的先生，"德利娅把手搭在我胳膊上说道（因为我正要恼火起来），"您的笑真是个谜——不过只要告诉我们路怎么走，您尽可以笑个够。"
-"噢，红的——红的！"他回答，"对我这个打从娘胎出来就脸红的汉子来说！"
+
+「好心的先生，」德利娅把手搭在我胳膊上说道（因为我正要恼火起来），「您的笑真是个谜——不过只要告诉我们路怎么走，您尽可以笑个够。」
+「噢，红的——红的！」他回答，「对我这个打从娘胎出来就脸红的汉子来说！」
 我断定这人准是个傻子，便直言相告，然后撇下他瞪着我们的背影；好半天才听到他的马车又动起来的声音。
 
 ===Original===
@@ -36,11 +38,12 @@ But out she comes presently with her cheeks flaming and a pair of bright eyes. "
 "Horrible!" she cried. "Horrible—wicked—shameful! Ugh!" There were tears in her eyes.
 
 ===Chinese===
+
 之后我们在路上遇到了大约一打人，个个都停下来看我们。但有一位——一个老妇人——告诉我们，我们正朝马尔伯勒（Marlboro'）走去。将近中午时，我们翻过山丘，望见了那边的山谷。
-那山谷跟先前经过的很像，只有一条宜人的溪流蜿蜒在谷底，大路就沿着河岸走。在一座桥边，我们看见一家挂着"宽脸"招牌的旅店，便走了进去——因为塞特尔上尉（Captain Settle）的食物已经吃完了。一个板着脸的女人在门口迎住了我们。
-"你在这儿等着，"德利娅建议道，"喝杯麦酒，我跟女东家讨点新鲜食物去。"她跟着那板脸女人进了屋。
-可是她很快就出来了，双颊绯红，一双眼睛亮闪闪的。"来！"她命令道，"快来！"我放下喝了半杯的麦酒，满腹疑惑地跟着她穿过桥走上大路。这样走了大约一英里多路，她才转过身来，跺着小脚——
-"太可怕了！"她叫道，"太可怕了——邪恶——无耻！呸！"她眼里含着泪水。
+那山谷跟先前经过的很像，只有一条宜人的溪流蜿蜒在谷底，大路就沿着河岸走。在一座桥边，我们看见一家挂着「宽脸」招牌的旅店，便走了进去——因为塞特尔上尉（Captain Settle）的食物已经吃完了。一个板着脸的女人在门口迎住了我们。
+「你在这儿等着，」德利娅建议道，「喝杯麦酒，我跟女东家讨点新鲜食物去。」她跟着那板脸女人进了屋。
+可是她很快就出来了，双颊绯红，一双眼睛亮闪闪的。「来！」她命令道，「快来！」我放下喝了半杯的麦酒，满腹疑惑地跟着她穿过桥走上大路。这样走了大约一英里多路，她才转过身来，跺着小脚——
+「太可怕了！」她叫道，「太可怕了——邪恶——无耻！呸！」她眼里含着泪水。
 
 ===Original===
 "What is shameful?"
@@ -59,20 +62,21 @@ She wheel'd round again.
 "Ahead of us."
 
 ===Chinese===
-"什么东西无耻？"
+
+「什么东西无耻？」
 她没有回答，只是快步往前走。
-"我倒是越来越饿了，"过了一会儿我叹道。
-"那你只好挨饿！"
-"噢！"
+「我倒是越来越饿了，」过了一会儿我叹道。
+「那你只好挨饿！」
+「噢！」
 她又转过身来。
-"杰克，这可不行。你若要找个同伴，不如找个男孩。"
-"依我说，眼下这样我已经相当满意了。"
-"胡说：我是说，到了马尔伯勒，你得给我买一套男孩子的衣服。你在听什么？"
-"我好像听到了枪声——还是打雷？"
-"亲爱的杰克，别说是打雷！我顶害怕打雷了——还有老鼠。"
-"这个季节不会打雷的。不，那是枪声。"
-"在哪儿？——不过枪声我不怕。"
-"就在我们前面。"
+「杰克，这可不行。你若要找个同伴，不如找个男孩。」
+「依我说，眼下这样我已经相当满意了。」
+「胡说：我是说，到了马尔伯勒，你得给我买一套男孩子的衣服。你在听什么？」
+「我好像听到了枪声——还是打雷？」
+「亲爱的杰克，别说是打雷！我顶害怕打雷了——还有老鼠。」
+「这个季节不会打雷的。不，那是枪声。」
+「在哪儿？——不过枪声我不怕。」
+「就在我们前面。」
 
 ===Original===
 On the far side of the valley we enter'd a wood, thinking by this to shorten our way: for the road here took a long bend to eastward. Now, at first this wood seem'd of no considerable size, but thicken'd and spread as we advanced. 'Twas only, however, after passing the ridge, and when daylight began to fail us, that I became alarm'd. For the wood grew denser, with a tangle of paths crisscrossing amid the undergrowth. And just then came the low mutter of cannon again, shaking the earth. We began to run forward, tripping in the gloom over brambles, and stumbling into holes.
@@ -82,11 +86,12 @@ For a mile or so this lasted: and then, without warning, I heard a sound behind 
 "Why, I am going to swoon!"
 
 ===Chinese===
+
 在山谷的另一头，我们走进一片树林，想抄近路——因为这条路在这里向东绕了很大一个弯。起初这林子似乎不大，但越往里走越密越深。不过，翻过山脊、天色开始暗下来之后，我才着了慌。林子越来越密，灌木丛中纵横交错着各种小径。就在这时，低沉的炮声又响起来，震得地面发颤。我们开始往前跑，在暮色中被荆棘绊倒，跌进坑里。
 这样跑了大约一英里路：突然间，我听到身后有声响，回头一看，发现德利娅瘫倒在地上。
-"杰克，出事了！"
-"怎么了？"
-"唉，我要晕过去了！"
+「杰克，出事了！」
+「怎么了？」
+「唉，我要晕过去了！」
 
 ===Original===
 The words were scarce out, when there sounded a crackling and snapping of twigs ahead, and two figures came rushing toward us—a man and a woman. The man carried an infant in his arms: and though I call'd on them to stop, the pair ran by us with no more notice than if we had been stones. Only the woman cried, "Dear Lord, save us!" and wrung her hands as she pass'd out of sight.
@@ -94,8 +99,9 @@ The words were scarce out, when there sounded a crackling and snapping of twigs 
 The trees, in a short while, grew sparser, and between the stems I mark'd a ruddy light glowing. And then I came out on an open space upon the hillside, with a dip of earth in front; and beyond, a long ridge of pines standing up black, because of a red glare behind them; and saw that this came not from any setting sun, but was the light of a conflagration.
 
 ===Chinese===
-话音未落，前方就传来了树枝噼啪折断的声响，两个人影朝我们冲来——一男一女。那男人怀里抱着一个婴儿：我虽然喊他们停下，两人却像我们是石头似的径直跑过去了。只有那女人叫了一声："天主啊，救救我们！"绞着双手消失在视野之外。
-"这可真怪，"我想：但低头一看，发现德利娅脸色苍白，一动不动。她确实是又累又饿晕过去了。我于是把她抱起来，蹒跚着往前走，希望快些走出这片林子。因为此时炮火的隆隆声穿过树林传来，越来越响，连绵不断，夹杂着一片沉闷的呐喊和叫骂。起初我想去追那对男女，但转念一想，决定先看清危险再躲避。
+
+话音未落，前方就传来了树枝噼啪折断的声响，两个人影朝我们冲来——一男一女。那男人怀里抱着一个婴儿：我虽然喊他们停下，两人却像我们是石头似的径直跑过去了。只有那女人叫了一声：「天主啊，救救我们！」绞着双手消失在视野之外。
+「这可真怪，」我想：但低头一看，发现德利娅脸色苍白，一动不动。她确实是又累又饿晕过去了。我于是把她抱起来，蹒跚着往前走，希望快些走出这片林子。因为此时炮火的隆隆声穿过树林传来，越来越响，连绵不断，夹杂着一片沉闷的呐喊和叫骂。起初我想去追那对男女，但转念一想，决定先看清危险再躲避。
 没过多久，树木稀疏了，在树干之间我瞥见了一片红光。接着我来到山腰上的一片空地，面前是个凹地；再远处是一长排黑黝黝的松树，因为后面映着一片红光；我看出那光并非落日，而是一场大火的光焰。
 
 ===Original===
@@ -135,12 +141,13 @@ Said I, flinging down the clothes, and munching at my share of the bread—
 "Here is the boy's suit that you wish'd for."
 
 ===Chinese===
+
 楼上不过是个阁楼。里面有两张床，一张是空的。另一张床上坐着一个大约十六岁的少年，赤身裸体，痛苦地呻吟着。他一只手似乎想捂住胸口上一个张开的大伤口：另一只手在我探头上来时张开了五指伸向我。这是他最后的动作。我踉跄着爬上来时，他的手指因剧痛痉挛了一下；双手垂落，身体仰面倒回床上，两腿悬在床边。
 这可怜的少年准是在熟睡时被刺的。因为我在床边找到了他的衣服，叠得整整齐齐，一滴血迹也没有。衣服虽粗，却很干净；我想德利娅可以穿，便拿走了，尽管有些于心不安——从死人身上拿东西。我用一张被单盖住尸体，下了楼。
 在梯脚旁的高架板上，我发现了两条面包和一些牛奶，旁边还放着一把牧羊人的大剪刀，我也拿了——我正用得着。这时我对这地方已经厌恶透了，便赶紧回去找德利娅。
 她还在光秃秃的赤杨树丛中等着，看到我腋下夹着两条面包，高兴得拍起手来。
 我把衣服往地上一扔，一边嚼着自己的那份面包，一边说：
-"这就是你想要的那套男孩衣服。"
+「这就是你想要的那套男孩衣服。」
 
 ===Original===
 "Oh, dear! 'tis not a very choice one." Her face fell.
@@ -157,17 +164,18 @@ Nevertheless, when breakfast was done, she consented to try on the clothes. I le
 Indeed, this was the main trouble, for I knew they would hurt her in walking: yet she made more fuss about her hair, and only gave in when I scolded her roundly. So I took the shears and clipp'd the chestnut curls, one by one, while she cried for vexation; and took occasion of her tears to smuggle the longest lock inside my doublet.
 
 ===Chinese===
-"噢，天哪！可不太好看呢。"她脸沉了下来。
-"越不起眼越好。"
-"可是——可是我就*喜欢*引人注意！"
+
+「噢，天哪！可不太好看呢。」她脸沉了下来。
+「越不起眼越好。」
+「可是——可是我就*喜欢*引人注意！」
 尽管如此，早餐吃完后，她还是同意试穿那身衣服。我留她在那里犹犹豫豫地打量衣服，自己沿着河岸溜达了一会儿。没多久她的声音传了过来——
-"噢，杰克——一点也不合身呀！"
-"哪里，好极了！"我走回去打量她说。其实这是谎话：可她穿着这身衣服实在太好看、太滑稽了，让我更喜欢她了。
-"我穿着根本走不了路！"她撅着嘴，来回走着摆出架势。
-"胳膊甩大点，让它们更松散些。"
-"还有我的头发。噢，杰克，我这头发多漂亮啊！"
-"必须剪掉，"我说着，从口袋里掏出剪刀。
-"还有这双大靴子！"
+「噢，杰克——一点也不合身呀！」
+「哪里，好极了！」我走回去打量她说。其实这是谎话：可她穿着这身衣服实在太好看、太滑稽了，让我更喜欢她了。
+「我穿着根本走不了路！」她撅着嘴，来回走着摆出架势。
+「胳膊甩大点，让它们更松散些。」
+「还有我的头发。噢，杰克，我这头发多漂亮啊！」
+「必须剪掉，」我说着，从口袋里掏出剪刀。
+「还有这双大靴子！」
 这倒确实是主要问题，我知道走路会磨脚的：可她对头发闹得更凶，直到我狠狠训了她一通才罢休。于是我拿起剪刀，一缕一缕地剪掉她栗色的卷发，她又气又恼地哭起来；我趁她落泪之际，把最长的一绺偷偷藏进了我的紧身上衣里。
 
 ===Original===
@@ -176,8 +184,9 @@ But, an hour after, she was laughing again, and had learned to cock the poor cou
 We jump'd over a hedge, plump into an outpost of rebels, as they sat munching their supper.
 
 ===Chinese===
+
 ---
-可是，一小时之后，她又笑了起来，已经学会了把那顶可怜的乡下小子帽歪斜地扣在一只眼上方：到傍晚，她已经走得趾高气扬，巴不得（我知道）遇见什么人。因为我不想让她看到那座烧毁的小屋，所以绕着田间小路走，专挑那些似乎通向西边的羊肠小道。这样走安全些；一路上她一直练习男人的步态和派头，学怎么使眼色、怎么吹口哨、怎么甩棍子。有一次，她把一只鞋掉进了水沟里，竟然骂了一声"见鬼"，活灵活现：接着——
+可是，一小时之后，她又笑了起来，已经学会了把那顶可怜的乡下小子帽歪斜地扣在一只眼上方：到傍晚，她已经走得趾高气扬，巴不得（我知道）遇见什么人。因为我不想让她看到那座烧毁的小屋，所以绕着田间小路走，专挑那些似乎通向西边的羊肠小道。这样走安全些；一路上她一直练习男人的步态和派头，学怎么使眼色、怎么吹口哨、怎么甩棍子。有一次，她把一只鞋掉进了水沟里，竟然骂了一声「见鬼」，活灵活现：接着——
 我们翻过一道树篱，正好撞进叛军的一个前哨，他们正坐在那里啃晚饭。
 
 ===Original===
@@ -186,9 +195,10 @@ At first, the whole six were for running, I believe. But seeing only a lad stret
 "Fetch the lantern, Zacchaeus."
 
 ===Chinese===
-一共六个人，一定是像老鼠一样安安静静坐着的：因为我所知道的就是这些。我先爬过树篱，正在帮德利娅翻过去，突然仿佛从地底下冒出一个声音尖叫："快跑——快跑！——王军来了！"接着我脚下一滑，扑通摔到一个壮汉的肩膀上，差点把他的脖子压断，他一抬头看我。
+
+一共六个人，一定是像老鼠一样安安静静坐着的：因为我所知道的就是这些。我先爬过树篱，正在帮德利娅翻过去，突然仿佛从地底下冒出一个声音尖叫：「快跑——快跑！——王军来了！」接着我脚下一滑，扑通摔到一个壮汉的肩膀上，差点把他的脖子压断，他一抬头看我。
 起初，我相信那六个人都想逃。但看到不过是一个脸朝下趴在地上的小子，另一个还挂在树篱上，他们就改变了主意。我还没来得及爬起来，一双手就扼住了我的脖子，另一双手抓住了我的脚跟，转眼间我们就被捆住了。
-"把灯笼拿来，撒该（Zacchaeus）。"
+「把灯笼拿来，撒该（Zacchaeus）。」
 
 ===Original===
 'Twas quickly lit, and thrust into my face; and very foolish I must have look'd. The fellows were all clad in green coats, much soil'd with mud and powder. And they grinn'd in my face till I long'd to kick them.
@@ -198,10 +208,11 @@ At first, the whole six were for running, I believe. But seeing only a lad stret
 'Twas, alas! the King's letter: and I bit my lip while they cluster'd round, turning the lantern's yellow glare upon the superscription.
 
 ===Chinese===
+
 灯笼很快点着了，举到我面前；我那副模样一定很狼狈。那些人全都穿着绿色军衣，沾满了泥污和火药。他们冲我咧嘴笑着，我恨不得踢他们。
-"搜那个保王党！"一个喊道。"审问他，"另一个叫道；随即开始了一长串关于国王陛下的军队动向的盘问，从那里面我确实了解到不少关于最近那场遭遇战的情况：但当然什么也不能回答。他们把这种沉默当作顽固，也在情理之中。
-"押他们去见斯塔布斯上尉（Captain Stubbs）！"
-"嘿！"一个麻脸骑兵叫道，他的手已经伸进了我怀里："把灯笼拿近点。这是什么？"
+「搜那个保王党！」一个喊道。「审问他，」另一个叫道；随即开始了一长串关于国王陛下的军队动向的盘问，从那里面我确实了解到不少关于最近那场遭遇战的情况：但当然什么也不能回答。他们把这种沉默当作顽固，也在情理之中。
+「押他们去见斯塔布斯上尉（Captain Stubbs）！」
+「嘿！」一个麻脸骑兵叫道，他的手已经伸进了我怀里：「把灯笼拿近点。这是什么？」
 哎呀，正是国王的密信！他们围着我，把灯笼的黄光打在信封上，我咬着嘴唇。
 
 ===Original===
@@ -212,7 +223,8 @@ The room was bare and lit very dimly by two tallow candles, set in bottles. Betw
 He was thin, with a blue nose, and wore a green uniform like the rest: only his carriage proved him a man of authority.
 
 ===Chinese===
-"弟兄们，这可有升官的机会了！"把我撞倒的那个壮汉（看样子是队里的军士）嚷道，"把信给我！撒该·马丁和汤姆·派恩——你们俩留下值勤：其他三个押犯人——快步走！'恶人挖了陷阱——'"
+
+「弟兄们，这可有升官的机会了！」把我撞倒的那个壮汉（看样子是队里的军士）嚷道，「把信给我！撒该·马丁和汤姆·派恩——你们俩留下值勤：其他三个押犯人——快步走！『恶人挖了陷阱——』」
 这个无赖还用了一段《诗篇》来收尾。
 我们被押着沿大路走了一英里多，直到听见一阵大声嚎叫，像是有人疼痛难忍，不久就到了一个小村庄。旅店门外一盏灯下，一个人蹲在一只木桶上，对着围成一圈的二十多个绿衣兵高声念诵圣经。我们的押送人从他们中间挤过去，走进了旅店。在走廊左边的一扇门前停下，敲了一下，把我们推进去。
 屋里空荡荡的，只有两根插在瓶子里的脂烛发出昏暗的光。中间一张松木桌上摊开一幅地图，一个人正俯身看图，我们一进去，他便猛然抬起头来。
@@ -226,11 +238,12 @@ He hesitated a moment; then, reseating himself, broke the seal, spread the lette
 "Tomorrow at six in the morning we continue our march. Meanwhile keep these fellows secure. I look to you for this."
 
 ===Chinese===
+
 这个斯塔布斯上尉听军士报告时，你可想而知，眼睛越听越亮；最后他用一种好奇的目光审视着我们两个，把国王的密信翻来覆去地看。
-"这信怎么到了你手里？"他终于问道。
-"这个，"我说，"恕我不能奉告。"
+「这信怎么到了你手里？」他终于问道。
+「这个，」我说，「恕我不能奉告。」
 他犹豫了一下；然后重新坐下，拆开封口，把信摊在地图上，慢慢读了一遍。我第一次衷心希望这封信里没有什么要紧的东西。但这人的脸上看不出什么。他读了两遍，把信折好塞进胸口，然后转向军士——
-"明天早上六点继续行军。在此期间，把这两个人看好了。我指望你办妥这件事。"
+「明天早上六点继续行军。在此期间，把这两个人看好了。我指望你办妥这件事。」
 
 ===Original===
 The sergeant saluted and we were led out. That night we pass'd in handcuffs, huddled with fifty soldiers in a hayloft of the inn and hearkening to their curious talk, that was half composed of Holy Writ and half of gibes at our expense. They were beaten men and, like all such, found comfort in deriding the greater misfortunes of others.
@@ -257,9 +270,10 @@ The table before them was litter'd with maps, warrants, and papers; and some of 
 With a delicate white hand he wav'd my words aside. He had a handsome, irresolute mouth, and was, I could tell, of very different degree from the merchants and lawyers beside him.
 
 ===Chinese===
+
 他们面前的桌上散乱着地图、令状和文书；几位绅士手里还拿着笔。但我目光紧盯着的，是坐在正中央的一个高个子、浅色头发的军人，他手里拿着国王那封拆开了的信。我走近时，他站起来向我鞠了一躬。
-"先生，"他说，"战争的命运把你交到了我们手里，希望你不至于拒绝回答我们的问题。"
-"先生，我无话可说，"我鞠了一躬答道。
+「先生，」他说，「战争的命运把你交到了我们手里，希望你不至于拒绝回答我们的问题。」
+「先生，我无话可说，」我鞠了一躬答道。
 他伸出一只纤细白皙的手，把我的话挡开了。他有一张英俊而优柔寡断的嘴，我可以看出，他与身旁那些商人和律师的身份截然不同。
 
 ===Original===
@@ -287,25 +301,26 @@ She fac'd the company with a rosy blush.
 "Say? What do I say? That the fellow is a Papist, too. I knew it from the first, and this proves it!"
 
 ===Chinese===
-"你是受命于——受命于——"
-"敌基督（Antichrist），"他右边一个脾气暴躁的矮个子插嘴道。
-"我绝无此事，"我说。
-"好吧，那么先生，是受命于查理国王。"
-"也不是。"
-"呸！"暴躁的小个子叫了一声，然后挺直身子——"你身边那个小子——那个装成乡下人的家伙——看看他的靴子！他是个天主教间谍！"
-"先生，你弄错了！"
-"我见过他——我可以指着他的脸发誓——一年前在杜埃（Douai），我见过他帮忙做弥撒！我从不会认错脸。"
-"胡说八道！"我大喊一声，放声大笑。
-"别嘲笑我，先生！"他一拳砸在桌上吼道，"我告诉你那小子是天主教徒！"他怒气冲冲地指着德利娅，德利娅这时也笑起来，非常矜持地回答他——
-"确实，先生——"
-"我看见你了，我说。"
-"你居然敢对一个天主教徒如此确定——"
-"我看见你了！"
-"连女的男的都分不清！"
-"这是什么意思？"高个子军人睁大了眼睛问道。
-"很简单，先生：我根本不是什么男孩，我是个姑娘！"
+
+「你是受命于——受命于——」
+「敌基督（Antichrist），」他右边一个脾气暴躁的矮个子插嘴道。
+「我绝无此事，」我说。
+「好吧，那么先生，是受命于查理国王。」
+「也不是。」
+「呸！」暴躁的小个子叫了一声，然后挺直身子——「你身边那个小子——那个装成乡下人的家伙——看看他的靴子！他是个天主教间谍！」
+「先生，你弄错了！」
+「我见过他——我可以指着他的脸发誓——一年前在杜埃（Douai），我见过他帮忙做弥撒！我从不会认错脸。」
+「胡说八道！」我大喊一声，放声大笑。
+「别嘲笑我，先生！」他一拳砸在桌上吼道，「我告诉你那小子是天主教徒！」他怒气冲冲地指着德利娅，德利娅这时也笑起来，非常矜持地回答他——
+「确实，先生——」
+「我看见你了，我说。」
+「你居然敢对一个天主教徒如此确定——」
+「我看见你了！」
+「连女的男的都分不清！」
+「这是什么意思？」高个子军人睁大了眼睛问道。
+「很简单，先生：我根本不是什么男孩，我是个姑娘！」
 沉默了一分钟，那小个子的脸涨成了紫色，其余的人都目瞪口呆地盯着德利娅。
-"噢，杰克，"她在我耳边低语，"我真是非常、非常抱歉：可是我*再也不能*穿这身该死的衣服了。"
+「噢，杰克，」她在我耳边低语，「我真是非常、非常抱歉：可是我*再也不能*穿这身该死的衣服了。」
 她满脸绯红地面对众人。
-"对此你怎么说？"埃塞克斯上校（Colonel Essex）——正是他——转过身问那小个子。
-"说什么？我说什么？那家伙也是天主教徒。我从一开始就看出来了，这下可证实了！"
+「对此你怎么说？」埃塞克斯上校（Colonel Essex）——正是他——转过身问那小个子。
+「说什么？我说什么？那家伙也是天主教徒。我从一开始就看出来了，这下可证实了！」

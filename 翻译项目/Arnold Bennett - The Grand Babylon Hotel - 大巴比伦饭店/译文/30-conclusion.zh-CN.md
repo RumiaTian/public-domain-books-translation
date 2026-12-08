@@ -64,9 +64,10 @@ When the grave had closed over the dark and tempestuous career of Tom Jackson, o
 One afternoon, a fortnight after the recovery of the Hereditary Prince of Posen, Aribert, who was still staying at the Grand Babylon, expressed a wish to hold converse with the millionaire. Prince Eugen, accompanied by Hans and some Court officials whom he had sent for, had departed with immense éclat, armed with the comfortable million, to arrange formally for his betrothal.
 
 ===Chinese===
+
 拉克索尔讲完，重新把那块亚麻布蒙上，那手势之中，倒也不是全无敬意。
 
-待到汤姆·杰克逊——昔日大巴比伦的骄傲——那阴鸷暴烈的一生终于入土，我们笔下历险的这一干人，便再没什么大的烦难了。斯宾塞小姐，那个黄头发的女人，那位出色恶棍的忠仆兼侍从，从此音信杳然。说不定直到今天她还活在世上，在她同类眼里依旧是个谜，靠着一份养老金，栖身在外国哪家寒碜的包饭公寓里。至于罗科，倒是确凿再有过消息。本书所记诸事过后好几年，费利克斯·巴比伦得知：那独一无二的罗科到了布宜诺斯艾利斯（Buenos Aires），正凭他那手厨艺，在当地一家新开的华美饭店里缔造财源。巴比伦把消息转给了西奥多·拉克索尔；拉克索尔倘若愿意，本可以发动法律的力量去对付他。可是拉克索尔眼见种种迹象都表明罗科如今是在老老实实操持本行，便决计放他自去。朱尔死后，拉克索尔只遇着一桩难处——自然，这难处他早料到了——那就是警察。警察要打听事情，本是分内之义。他们想知道，从拉克索尔头一遭造访奥斯坦德，到他请他们来收殓朱尔的尸身为止，这中间他在迪莫克一案里都干了些什么。而拉克索尔压根无意和盘托出。毫无疑问，他触犯了英格兰的法律，说不定还触犯了比利时的法律；至于他这样做的动机在道义上何等高尚，在法律正义的眼里，当然构不成开脱之词。为朱尔开的验尸庭着实起了一番纠葛，还催生出约莫九十九条各不相同的流言。不过到末了，总算达成了妥协。拉克索尔的头一着，是安抚那位警察巡官——他的线索，顺带说一句，本是条假线索——当初拉克索尔曾那样生硬地拒绝循线追查。这一桩办妥，其余的只消圆通与耐心就够了。他让当局心满意足地相信：他行事虽然手腕强硬，居心却是百分之百的磊落，而且实打实的公道已经得到伸张。此外，他还婉转地示意：倘若真到那一步，他们尽管把手段都使出来，他一概奉陪。最后，他还得以通过美国大使从中转圜，给局面施加了某些安抚性的影响。
+待到汤姆·杰克逊——昔日大巴比伦的骄傲——那阴鸷暴烈的一生终于入土，我们笔下历险的这一干人，便再没什么大的烦难了。斯宾塞小姐，那个黄头发的女人，那位出色恶棍的忠仆兼侍从，从此音信杳然。说不定直到今天她还活在世上，在她同类眼里依旧是个谜，栖身在外国哪家廉价的包膳小旅馆里。至于罗科，倒是确凿再有过消息。本书所记诸事过后好几年，费利克斯·巴比伦得知：那独一无二的罗科到了布宜诺斯艾利斯（Buenos Aires），正凭他那手厨艺，在当地一家新开的华美饭店里缔造财源。巴比伦把消息转给了西奥多·拉克索尔；拉克索尔倘若愿意，本可以发动法律的力量去对付他。可是拉克索尔眼见种种迹象都表明罗科如今是在老老实实操持本行，便决计放他自去。朱尔死后，拉克索尔只遇着一桩难处——自然，这难处他早料到了——那就是警察。警察要打听事情，本是分内之义。他们想知道，从拉克索尔头一遭造访奥斯坦德，到他请他们来收殓朱尔的尸身为止，这中间他在迪莫克一案里都干了些什么。而拉克索尔压根无意和盘托出。毫无疑问，他触犯了英格兰的法律，说不定还触犯了比利时的法律；至于他这样做的动机在道义上何等高尚，在法律正义的眼里，当然构不成开脱之词。为朱尔开的验尸庭着实起了一番纠葛，还催生出约莫九十九条各不相同的流言。不过到末了，总算达成了妥协。拉克索尔的头一着，是安抚那位警察巡官——他的线索，顺带说一句，本是条假线索——当初拉克索尔曾那样生硬地拒绝循线追查。这一桩办妥，其余的只消圆通与耐心就够了。他让当局心满意足地相信：他行事虽然手腕强硬，居心却是百分之百的磊落，而且实打实的公道已经得到伸张。此外，他还婉转地示意：倘若真到那一步，他们尽管把手段都使出来，他一概奉陪。最后，他还得以通过美国大使从中转圜，给局面施加了某些安抚性的影响。
 
 波森的世袭王子痊愈之后过了半个月，一天下午，仍在大巴比伦下榻的阿里贝尔特表示，想同这位百万富翁叙谈一番。欧根王子已带着汉斯（Hans）和他从国内召来的几位宫廷官员，极尽风光地起程离去，怀揣那笔可保安稳的一百万，正式安排订婚事宜去了。
 
@@ -78,11 +79,12 @@ Touching the million, Eugen had given satisfactory personal security, and the mo
 “I wish to tell you,” replied Aribert, “that it is my intention to renounce all my rights and titles as a Royal Prince of Posen, and to be known in future as Count Hartz﻿—a rank to which I am entitled through my mother. Also that I have a private income of ten thousand pounds a year, and a château and a town house in Posen. I tell you this because I am here to ask the hand of your daughter in marriage. I love her, and I am vain enough to believe that she loves me. I have already asked her to be my wife, and she has consented. We await your approval.”
 
 ===Chinese===
+
 至于那一百万，欧根出具了令人满意的私人担保；款项将分十五年偿清。
 
 “您想同我谈谈，王子。”两人一道坐进拉克索尔的房间之后，拉克索尔对阿里贝尔特说。
 
-“我要告诉您的是，”阿里贝尔回答，“我打算放弃我身为波森王室王子的一切权利与头衔，今后以哈尔茨伯爵（Count Hartz）的名分行世——这个爵位是我从母亲一系承袭来的。另外，我有一份岁入一万英镑的私人进项，在波森还有一座城堡和一处城内宅邸。我向您交代这些，是因为我此来，是要向您女儿求婚。我爱她，而且未免自负地相信，她也爱我。我已请她嫁我为妻，她已经应允。我们只候您一句话了。”
+“我要告诉您的是，”阿里贝尔特回答，“我打算放弃我身为波森王室王子的一切权利与头衔，今后以哈尔茨伯爵（Count Hartz）的名分行世——这个爵位是我从母亲一系承袭来的。另外，我有一份岁入一万英镑的私人进项，在波森还有一座城堡和一处城内宅邸。我向您交代这些，是因为我此来，是要向您女儿求婚。我爱她，而且未免自负地相信，她也爱我。我已请她嫁我为妻，她已经应允。我们只候您一句话了。”
 
 ===Original===
 “You honour us, Prince,” said Racksole with a slight smile, “and in more ways than one. May I ask your reason for renouncing your princely titles?”

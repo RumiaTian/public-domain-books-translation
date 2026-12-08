@@ -32,9 +32,10 @@ She tried to hide her eggs; but they were always found and carried off.
 Jemima Puddle-duck became quite desperate. She determined to make a nest right away from the farm.
 
 ===Chinese===
-她的妯娌丽贝卡鸭太太（Mrs. Rebeccah Puddle-Duck）倒是十分乐意把孵蛋的事交给别人——“我可没有那份耐性，趴在窝里整整坐上二十八天；你也没有，杰迈玛。你会让蛋凉掉的，你自己心里清楚！”
 
-“我要自己孵蛋；我要一个人把它们孵出来，”杰迈玛鸭妈妈嘎嘎地说道。
+她的妯娌丽贝卡鸭太太（Mrs. Rebeccah Puddle-Duck）倒是十分乐意把孵蛋的事交给别人——「我可没有那份耐性，趴在窝里整整坐上二十八天；你也没有，杰迈玛。你会让蛋凉掉的，你自己心里清楚！」
+
+「我要自己孵蛋；我要一个人把它们孵出来，」杰迈玛鸭妈妈嘎嘎地说道。
 
 她试过把蛋藏起来；可它们总被人找出来，一只只拿走。
 
@@ -94,11 +95,12 @@ The gentleman raised his eyes above his newspaper and looked curiously at Jemima
 “Madam, have you lost your way?” said he. He had a long bushy tail which he was sitting upon, as the stump was somewhat damp.
 
 ===Chinese===
-“嘎？”杰迈玛鸭妈妈歪着脑袋、连帽子也歪向一边，问道——“嘎？”
+
+「嘎？」杰迈玛鸭妈妈歪着脑袋、连帽子也歪向一边，问道——「嘎？」
 
 那位绅士把目光从报纸上抬起来，好奇地打量着杰迈玛——
 
-“夫人，您是迷了路吗？”他说。他有一条毛茸茸的长尾巴，正垫在屁股底下坐着，因为树桩多少有点潮。
+「夫人，您是迷了路吗？」他说。他有一条毛茸茸的长尾巴，正垫在屁股底下坐着，因为树桩多少有点潮。
 
 ===Original===
 Jemima thought him mighty civil and handsome. She explained that she had not lost her way, but that she was trying to find a convenient dry nesting-place.
@@ -108,9 +110,10 @@ Jemima thought him mighty civil and handsome. She explained that she had not los
 Jemima complained of the superfluous hen.
 
 ===Chinese===
+
 杰迈玛觉得他真是又有礼貌又英俊。她解释说自己并没有迷路，只是想找一处方便又干爽的地方做窝。
 
-“啊！是这样吗？当真！”那位沙色胡子的绅士说道，一面好奇地打量着杰迈玛。他把报纸折好，塞进了燕尾服后摆的口袋里。
+「啊！是这样吗？当真！」那位沙色胡子的绅士说道，一面好奇地打量着杰迈玛。他把报纸折好，塞进了燕尾服后摆的口袋里。
 
 杰迈玛抱怨起那只多管闲事的母鸡来。
 
@@ -122,9 +125,10 @@ Jemima complained of the superfluous hen.
 He led the way to a very retired, dismal-looking house amongst the foxgloves.
 
 ===Chinese===
-“当真！可真有意思！我真盼着能碰上那只家禽，我非得教训教训她，叫她少管闲事！”
 
-“至于做窝嘛——这有什么难的：我的柴棚里有一整袋羽毛呢。不，亲爱的夫人，您在那儿绝不会碍着谁。您爱在那儿坐多久就坐多久，”那位毛茸茸的长尾巴绅士说道。
+「当真！可真有意思！我真盼着能碰上那只家禽，我非得教训教训她，叫她少管闲事！」
+
+「至于做窝嘛——这有什么难的：我的柴棚里有一整袋羽毛呢。不，亲爱的夫人，您在那儿绝不会碍着谁。您爱在那儿坐多久就坐多久，」那位毛茸茸的长尾巴绅士说道。
 
 他领着路，把她带到毛地黄丛中一栋十分偏僻、看着阴森森的房子跟前。
 
@@ -136,9 +140,10 @@ It was built of faggots and turf, and there were two broken pails, one on top of
 There was a tumbledown shed at the back of the house, made of old soapboxes. The gentleman opened the door, and showed Jemima in.
 
 ===Chinese===
+
 房子是用柴捆和草皮搭成的，顶上摞着两只破水桶，一只叠在另一只上面，权当烟囱。
 
-“这是我的消夏别业；我的土穴——我过冬的房子——可没这么便利呢，”这位殷勤好客的绅士说道。
+「这是我的消夏别业；我的土穴——我过冬的房子——可没这么便利呢，」这位殷勤好客的绅士说道。
 
 屋子后头有一间东倒西歪的棚子，是用旧肥皂箱拼起来的。绅士推开门，把杰迈玛请了进去。
 
@@ -178,11 +183,12 @@ At last Jemima told him that she intended to begin to sit next day—“and I wi
 “May I ask you to bring up some herbs from the farm-garden to make a savoury omelette? Sage and thyme, and mint and two onions, and some parsley. I will provide lard for the stuff—lard for the omelette,” said the hospitable gentleman with sandy whiskers.
 
 ===Chinese===
-终于，杰迈玛告诉他，自己打算第二天就坐下孵蛋了——“我会随身带一袋谷子来，这样在蛋孵出来之前，我就用不着离开窝了。它们万一着了凉可怎么好，”认真的杰迈玛说道。
 
-“夫人，麻烦您可别费神带什么袋子了；燕麦我来备。不过在您开始这桩枯燥的孵蛋营生之前，我打算好好款待您一番。咱们就咱俩，办一场小小的宴席！
+终于，杰迈玛告诉他，自己打算第二天就坐下孵蛋了——「我会随身带一袋谷子来，这样在蛋孵出来之前，我就用不着离开窝了。它们万一着了凉可怎么好，」认真的杰迈玛说道。
 
-“可否请您从农庄菜园里带些香草来，咱们做一盘香喷喷的煎蛋卷？鼠尾草、百里香、薄荷，加上两颗洋葱，再来些香菜。馅料用的猪油我来出——煎蛋卷用的猪油也归我，”那位殷勤好客的沙色胡子绅士说道。
+「夫人，麻烦您可别费神带什么袋子了；燕麦我来备。不过在您开始这桩枯燥的孵蛋营生之前，我打算好好款待您一番。咱们就咱俩，办一场小小的宴席！
+
+『可否请您从农庄菜园里带些香草来，咱们做一盘香喷喷的煎蛋卷？鼠尾草、百里香、薄荷，加上两颗洋葱，再来些香菜。馅料用的猪油我来出——煎蛋卷用的猪油也归我，」那位殷勤好客的沙色胡子绅士说道。
 
 ===Original===
 Jemima Puddle-duck was a simpleton: not even the mention of sage and onions made her suspicious.
@@ -206,7 +212,8 @@ Jemima was rather in awe of the collie; she told him the whole story.
 The collie listened, with his wise head on one side; he grinned when she described the polite gentleman with sandy whiskers.
 
 ===Chinese===
-牧羊犬柯利（Kep）正好撞见她出来。“你拿这些洋葱做什么？你每天下午一个人都上哪儿去了，杰迈玛鸭妈妈？”
+
+牧羊犬柯利（Kep）正好撞见她出来。「你拿这些洋葱做什么？你每天下午一个人都上哪儿去了，杰迈玛鸭妈妈？」
 
 杰迈玛心里有些怕这条柯利犬；她便把事情一五一十地讲了出来。
 
@@ -234,11 +241,12 @@ He was sitting on a log; he sniffed the air, and kept glancing uneasily round th
 “Come into the house as soon as you have looked at your eggs. Give me the herbs for the omelette. Be sharp!”
 
 ===Chinese===
+
 她飞过树林，在那位毛茸茸长尾巴绅士的房子对面落了下来。
 
 他正坐在一根圆木上；他嗅着空气，不住地不安地朝林子四下张望。杰迈玛落地时，他竟吓了一大跳。
 
-“你看了蛋就赶紧进屋。做煎蛋卷的香草给我拿来。麻利点儿！”
+「你看了蛋就赶紧进屋。做煎蛋卷的香草给我拿来。麻利点儿！」
 
 ===Original===
 He was rather abrupt. Jemima Puddle-duck had never heard him speak like that.
@@ -268,7 +276,8 @@ Presently Kep opened the door of the shed, and let out Jemima Puddle-duck.
 Unfortunately the puppies rushed in and gobbled up all the eggs before he could stop them.
 
 ===Chinese===
-过了一会儿，外头便响起了可怕极了的声响——犬吠声、围捕声、低吼和嚎叫，还有尖叫和呻吟。
+
+过了一会儿，外头便响起了可怕极了的声响——犬吠声、长嚎声、低吼和嚎叫，还有尖叫和呻吟。
 
 至于那位长着狐狸般胡子的绅士，从此再也没人见过他了。
 

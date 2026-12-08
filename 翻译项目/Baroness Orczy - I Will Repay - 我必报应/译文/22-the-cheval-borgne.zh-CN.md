@@ -292,8 +292,9 @@ The giant had pushed the wine cask aside, it rolled away from under him, and in 
 Thunderous applause greeted this peroration, which had been delivered with an accompaniment of violent gestures and a wealth of obscene epithets, quite beyond the power of the mere chronicler to render. Lenoir had a harsh, strident voice, very high pitched, and he spoke with a broad, provincial accent, somewhat difficult to locate, but quite unlike the hoarse, guttural tones of the low-class Parisian. His enthusiasm made him seem impressive. He looked, in his ragged, dust-stained clothes, the very personification of the squalid herd which had driven culture, art, refinement to the scaffold in order to make way for sordid vice, and satisfied lusts of hate.
 
 ===Chinese===
+
 「烧剩的纸和撕破的信匣，是在那个女人的房间里搜出来的。她承认那是些情书，还承认她告发德鲁莱德，就是为了甩掉他。」
 
-「那么让我告诉你，梅尔兰公会议员：一个真正的爱国者，那些纸就该是从德鲁莱德的房间里搜出来的，而不是那个女人的房间；这些东西到了共和国一个忠心仆人的手里，绝不会全都销毁，因为他会替自己『找』出一封写给卡佩寡妇（the Widow Capet）的信，铁证如山，证明德鲁莱德公会议员是个叛徒。这才是真正的爱国者干的事——也是我干的事。*Pardi!*（哼！）既然德鲁莱德是这么一位大人物，既然我们个个都得戴上小山羊皮手套才敢碰他，那咱们就换别的家伙跟他斗。难道我们是贵族老爷不成，竟至于不敢给这只狡诈的狐狸当走狗？梅尔兰公会议员，你是不是哪位前贵族（ci-devant）公爵或者亲王的儿子，竟不敢*伪造*一纸文书，把一个叛徒送上绝路？不；让我告诉你们，朋友们：共和国用不着孬种；谁出于怯懦——出于对那捉摸不住、转瞬即逝的影子——巴黎暴民怒火的恐惧——听任她的一个敌人安然无恙，共和国就说他是叛徒。」
+「那么让我告诉你，梅尔兰公会议员：一个真正的爱国者，那些纸就该是从德鲁莱德的房间里搜出来的，而不是那个女人的房间；这些东西到了共和国一个忠心仆人的手里，绝不会全都销毁，因为他会替自己『找』出一封写给卡佩寡妇（the Widow Capet）的信，铁证如山，证明德鲁莱德公会议员是个叛徒。这才是真正的爱国者干的事——也是我干的事。*Pardi!*（哼！）既然德鲁莱德是这么一位大人物，既然我们个个都得戴上小山羊皮手套才敢碰他，那咱们就换别的家伙跟他斗。难道我们是贵族老爷不成，竟至于不敢使出豺狼的手段去对付这只狡诈的狐狸？梅尔兰公会议员，你是不是哪位前贵族（ci-devant）公爵或者亲王的儿子，竟不敢*伪造*一纸文书，把一个叛徒送上绝路？不；让我告诉你们，朋友们：共和国用不着孬种；谁出于怯懦——出于对那捉摸不住、转瞬即逝的影子——巴黎暴民怒火的恐惧——听任她的一个敌人安然无恙，共和国就说他是叛徒。」
 
 雷鸣般的掌声为这篇结尾宏论喝彩；这篇宏论是伴着猛烈的比划和满口污言秽语发表出来的，那副猥亵粗鄙之状，绝非区区一个记述者所能摹绘。勒努瓦的嗓音沙哑刺耳，调门极高，说话带着浓重的外省口音，一时难以断定出自哪一府县，却全然不同于巴黎下等人那种嘶哑的喉音。他那股热忱使他显得颇有声势。他一身褴褛、尘垢满面的衣衫，活脱脱就是那群龌龊乌合之众的化身——正是这帮人把文化、艺术、优雅统统驱赶上了断头台，好给卑污的恶癖腾出地盘，好餍足他们仇恨的兽欲。

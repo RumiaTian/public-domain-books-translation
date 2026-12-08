@@ -8,7 +8,8 @@ Anon a figure, laden with cloaks and sundry packages, passed down the steps clos
 He had on his large caped coat, which was thrown open in front, displaying a grey travelling suit of fine cloth; his hands were as usual buried in the pockets of his breeches, and on his head he wore the folding chapeau-bras which he habitually affected.
 
 ===Chinese===
-走近露台时，她察觉到台阶脚下有几个人影在走动——那儿比她立身之处低了几英尺。不多时，她望见灯笼隐约的微光，听见压低的语声，还有湖水轻轻拍打船舷的声响。
+
+走近露台时，她察觉到台阶脚下有几个人影在走动——那儿比她立身之处低了几英尺。不多时，她望见灯笼隐约的微光，听见压低的语声，还有河水轻轻拍打船舷的声响。
 
 不一会儿，一个抱着斗篷和大包小包的身影，紧挨着她身边走下台阶去。纵然夜色昏沉，玛格丽特也认出了贝尼恩（Benyon），她丈夫的心腹贴身男仆。她一刻也不迟疑，沿着露台朝珀西爵士居住的那一侧厢房飞奔而去。没走出多远，她便望见了他颀长的身影，正沿着屋旁这一段小径信步而行。
 

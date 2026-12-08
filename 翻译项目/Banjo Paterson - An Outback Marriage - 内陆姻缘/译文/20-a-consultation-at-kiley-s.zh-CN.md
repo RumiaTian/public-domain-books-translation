@@ -198,6 +198,7 @@ This plan seemed to him the best for all parties﻿—for himself especially, wh
 Again and again he ran over Peggy’s case in his mind, and could see no flaw in it. In the old days haphazard marriages were rather the rule than the exception, and such things as registers were never heard of in far-out parts. His trained mind, going through the various questions that a cross-examiner would ask, and supplying the requisite answers, decided that, though it might seem a trifle improbable, there was nothing contradictory about Peggy’s story. A jury would sympathise with her, and the decisions of the Courts all leaned towards presuming marriage where certain circumstances existed. By settling the case he would do Mary Grant a real kindness. And afterwards﻿—well, she would probably be as grateful as when he had saved her life. He saw himself the hero of the hour: ever prompt to decide, he saddled a horse, and at once rode off to Kuryong to put the matter before her.
 
 ===Chinese===
+
 布莱克觉得这个故事讲得够长了。他一个字也不信。「听着，佩吉，」他说。「你已经给出了地点、日期、牧师的名字和一切。你知道如果你在撒谎，很容易就会被发现。他们会很快查出是否有这样一个传教士，他当时是否在那儿，格兰特先生是否在那儿；如果你被抓住撒谎，你会很不好过。你有证人吗？」
 
 「马丁·多尔（Martin Doyle）在那儿，黑人马丁（Black Martin）的儿子。」
@@ -216,7 +217,7 @@ Again and again he ran over Peggy’s case in his mind, and could see no flaw in
 
 布莱克感到困惑。他一生都认识山地人，知道对于未受过教育的人——或者也许因为他们未受过教育——他们是令人惊讶的聪明骗子。但他从未想到他们中的任何人能愚弄他；于是他又让佩吉把整个故事讲了一遍——让她描述婚礼当天的所有行动，她站在哪里，证人站在哪里，牧师说了什么，她丈夫说了什么。他把整个过程过了一遍，没发现任何破绽。他知道佩吉会毫不犹豫地对他撒谎；但作为一个聪明人，他带着轻蔑，确信自己很快就能推翻任何编造的故事。这个故事似乎站得住脚，他越是盘问她，就越确信其中有真实成分；同时，他也确信它不全是真实的。然后一个念头闪过他的脑海。
 
-「如果他们给你点什么，你会接受这个案子吗？」他说。
+「如果他们给你点什么，你会同意和解吗？」他说。
 
 「您说什么我就做什么，」佩吉站起来说。「该怎么做由您决定。像我这样没文化的人没资格说话。」
 

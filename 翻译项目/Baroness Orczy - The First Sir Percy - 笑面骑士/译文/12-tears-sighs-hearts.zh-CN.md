@@ -1,6 +1,6 @@
 ## XII Tears, Sighs, Hearts / XII 眼泪、叹息与心
 
-### I / 一
+### I / I
 
 ===Original===
 Gilda caught sight of her beloved the moment she entered. To say that their eyes met would indeed be folly. Certain it is, however, that the blind man turned his sightless gaze in her direction. She only gave a gasp, pressed her hands to her heart as if the pain there was unendurable, and at the moment even the beauty of her face was marred by the look of soul-racking misery in her eyes and the quivering lines around her mouth.
@@ -26,7 +26,7 @@ Nor had the blind man time to encircle that exquisite form in his trembling arms
 
 那盲人也没来得及用颤抖的双臂环住那娇美的身躯。起初他确实伸出了双臂，一副无限渴慕的可怜姿态。那只是一霎——他旧日自我的一个投影，一时忘却了这可怖骇人的现在。那一刻，她的手臂环着他的脖颈，她的头贴着他的胸膛，她那柔软的金发拂着他的嘴唇。
 
-### II / 二
+### II / II
 
 ===Original===
 Then something happened. A magnetic current seemed to pass through the air. Diogenes freed himself with a sudden jerk from Gilda’s clinging arms, staggered back against the table, swaying on his feet and uttering an inane laugh; whilst she, left standing alone, turned wide, bewildered eyes on her brother Nicolaes, who happened to be close to her at the moment. I think that she was near to unconsciousness then, and that she would have fallen, but that the burgomaster stepped quickly to her side and put his arms round her.
@@ -228,7 +228,7 @@ Stoutenburg, uttering one of his favourite oaths, had instinctively turned to se
 
 「到底是什么人，」他口齿不清地咕哝着，「在弄出这该死的喧响？」
 
-### III / 三
+### III / III
 
 ===Original===
 At the noise, too, the men had come running in from the hall. The sound had been akin to the detonation of a dozen pistols, and they had rushed along, prepared for a fight. With the fall of the candelabra, the vast banqueting hall had suddenly been plunged into semidarkness. Only a couple of wax candles in tall sconces, which had originally set on the sideboard, vaguely illumined the disorderly scene.

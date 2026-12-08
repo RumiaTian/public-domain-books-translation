@@ -42,7 +42,8 @@ An achievement of truth!
 And still that sigh for more!
 
 ===Chinese===
-自从嗜血的“人民之友”马拉（Marat）毙命于一位贞洁爱国者的匕首之下，已经过去五个星期；自从他的女凶手昂首阔步、甚至满腔热忱地走上断头台，已经过去一个月！这里没有反动——只有一声长叹！……那不是餍足的、欲望得偿的叹息，而是食人猛虎初尝了觊觎已久的鲜血之后，所发出的那种长叹。
+
+自从嗜血的「人民之友」马拉（Marat）毙命于一位贞洁爱国者的匕首之下，已经过去五个星期；自从他的女凶手昂首阔步、甚至满腔热忱地走上断头台，已经过去一个月！这里没有反动——只有一声长叹！……那不是餍足的、欲望得偿的叹息，而是食人猛虎初尝了觊觎已久的鲜血之后，所发出的那种长叹。
 
 一声渴求更多的叹息！
 
@@ -102,11 +103,12 @@ There must be a new religion; and to attain that there must be a new God.
 Very well then! let the People have a new religion and a new God.
 
 ===Chinese===
+
 摧毁旧宗教的活儿，已经干起来了一些！摧毁！永远在摧毁！教堂被洗劫，祭坛被抢掠，陵墓被亵渎，教士和本堂神父遭杀害；可这还不够。
 
 必须有一门新宗教；而要成就它，必须有一位新神。
 
-“人天生就是偶像崇拜者。”
+「人天生就是偶像崇拜者。」
 
 那好得很！就让人民得一门新宗教、一位新神。
 
@@ -120,7 +122,8 @@ A goddess! an idol! a toy! since even the man-eating tiger must play sometimes.
 Paris wanted a new religion, and a new toy, and grave men, ardent patriots, mad enthusiasts, sat in the Assembly of the Convention and seriously discussed the means of providing her with both these things which she asked for.
 
 ===Chinese===
-且慢！——这一回不要男神！——因为“神”意味着威严、权力、王道！实际上，意味着法兰西人民那强有力的手臂已经奋起搏斗、立意摧毁的一切。
+
+且慢！——这一回不要男神！——因为「神」意味着威严、权力、王道！实际上，意味着法兰西人民那强有力的手臂已经奋起搏斗、立意摧毁的一切。
 
 不要男神，要一位女神。
 
@@ -146,7 +149,8 @@ No wonder, therefore, that it was Procureur Chaumette who first discovered exact
 “Let us have a Goddess of Reason,” he said, “typified if you will by the most beautiful woman in Paris. Let us have a feast of the Goddess of Reason, let there be a pyre of all the gewgaws which for centuries have been flaunted by overbearing priests before the eyes of starving multitudes, let the People rejoice and dance around that funeral pile, and above it all let the new Goddess tower smiling and triumphant. The Goddess of Reason! the only deity our new and regenerate France shall acknowledge throughout the centuries which are to come!”
 
 ===Chinese===
-“让我们供奉一位理性女神，”他说，“不妨就让巴黎最美的女子来作她的化身。让我们办一场理性女神的庆典：把几百年来骄横的教士炫耀在饥饿大众眼前的种种浮华玩意儿堆成柴堆，让人民绕着那堆葬火欢腾起舞，而新女神要高踞于这一切之上，含笑凯旋。理性女神！这才是我们焕然新生的法兰西，在未来的世世代代里唯一承认的神明！”
+
+「让我们供奉一位理性女神，」他说，「不妨就让巴黎最美的女子来作她的化身。让我们办一场理性女神的庆典：把几百年来骄横的教士炫耀在饥饿大众眼前的种种浮华玩意儿堆成柴堆，让人民绕着那堆葬火欢腾起舞，而新女神要高踞于这一切之上，含笑凯旋。理性女神！这才是我们焕然新生的法兰西，在未来的世世代代里唯一承认的神明！」
 
 ===Original===
 Loud applause greeted the impassioned speech.
@@ -158,9 +162,10 @@ They were all eager that the People should have this toy; something to play with
 Something to distract the minds of the populace from the consequences of its own deeds, and the helplessness of its legislators.
 
 ===Chinese===
+
 这篇慷慨激昂的演说博得了满堂喝彩。
 
-“务必要有一位新女神！”国民公会里那些道貌岸然的先生们高声喊道，“理性女神！”
+「务必要有一位新女神！」国民公会里那些道貌岸然的先生们高声喊道，「理性女神！」
 
 他们个个都巴望人民能到手这件玩物；一件可供摆弄、可供戏耍的东西，好围着它跳疯狂的卡马尼奥拉舞（Carmagnole），唱那首没完没了的《Ça ira》。
 
@@ -172,9 +177,10 @@ Procureur Chaumette enlarged upon his original idea; like a true artist who sees
 “The goddess must be beautiful … not too young … Reason can only go hand in hand with the riper age of second youth … she must be decked out in classical draperies, severe yet suggestive … she must be rouged and painted … for she is a mere idol … easily to be appeased with incense, music and laughter.”
 
 ===Chinese===
+
 检察官肖梅特继续发挥他最初的想法；恰如真正的艺术家先一眼纵览画面的整体效果，再补足细枝末节，他已经在忙着润饰他的方案了。
 
-“女神必须美丽……但不要太年轻……理性只能与第二青春的成熟韶华携手同行……她必须身披古典式的衣袍，素净而又惹人遐思……她必须敷粉施朱……因为她不过是一尊偶像……几炷香烟、几段音乐、几声欢笑，便足以哄得她心满意足。”
+「女神必须美丽……但不要太年轻……理性只能与第二青春的成熟韶华携手同行……她必须身披古典式的衣袍，素净而又惹人遐思……她必须敷粉施朱……因为她不过是一尊偶像……几炷香烟、几段音乐、几声欢笑，便足以哄得她心满意足。」
 
 ===Original===
 He was getting deeply interested in his subject, seeking minutiae of detail, with which to render his theme more and more attractive.
@@ -202,9 +208,10 @@ Public Prosecutor Foucquier Tinville thought all these schemes very tame. Why sh
 He approved of the National fête, but he desired an apotheosis of the guillotine; he undertook to find ten thousand traitors to be beheaded on one grand and glorious day: ten thousand heads to adorn the Place de la Revolution on a great, never-to-be-forgotten evening, after the guillotine had accomplished this record work.
 
 ===Chinese===
+
 公诉人富基耶·坦维尔（Fouquier-Tinville）觉得，这些方案全都温吞得可以。凭什么要让法兰西人民以为，新宗教的时代竟会是一个不冷不热的时代，一个庆典与烟花的时代？要叫每一个男人、女人和孩子都知道：这是一个血的时代，还是血的时代。
 
-“啊！”他激昂地高呼，“但愿法兰西所有的叛徒只长着一颗脑袋，好让断头台一刀下去，便把它砍个干净！”
+「啊！」他激昂地高呼，「但愿法兰西所有的叛徒只长着一颗脑袋，好让断头台一刀下去，便把它砍个干净！」
 
 他赞成办这场全民庆典，但他要的是断头台的神化大典；他保证找出上万名叛徒，在同一个盛大辉煌的日子里一齐处决：待断头台完成了这项破天荒的工程之后，上万个头颅将在那个伟大而永难忘怀的黄昏，装点革命广场（Place de la Révolution）。
 
@@ -218,9 +225,10 @@ Then he explained his invention, of which he was inordinately proud. Some two or
 The cries of the women and children, and even of the men, as they felt the waters rising and gradually enveloping them, as they felt themselves powerless even for a fruitless struggle, had proved most exhilarating, so Citizen Collot declared, to the hearts of the true patriots of Lyons.
 
 ===Chinese===
+
 但科洛·德埃尔布瓦（Collot d'Herbois）也要来说上一句。科洛新近从南方来，凶名之盛，在这骇人听闻的十年间无人能及。他可不甘心败给坦维尔那些嗜血的方案。
 
-他是“诺亚德”（Noyades）溺水刑的发明人，这刑罚在里昂和马赛大获成功。“为什么不给巴黎的居民也来上一场这样提神的表演？”他粗野而残忍地咧嘴笑着问道。
+他是「诺亚德」（Noyades）溺水刑的发明人，这刑罚在里昂和马赛大获成功。「为什么不给巴黎的居民也来上一场这样提神的表演？」他粗野而残忍地咧嘴笑着问道。
 
 接着，他介绍起自己的发明——他为之得意得了不得。两三百名叛徒，男人、女人和孩子，用绳子牢牢捆成一捆捆巨大的人肉包裹，扔进河心的一艘驳船：船底凿着一个洞！不要太大！只消让船慢慢地、非常缓慢地沉下去，正好让满心欢喜的围观人群瞧个痛快。
 
@@ -280,9 +288,10 @@ The sea-green Incorruptible!
 And thus whilst others talked and argued, waxed hot over schemes for processions and pageantry, or loudly denounced the whole matter as the work of a traitor, he, of the sea-green coat, sat quietly polishing his nails.
 
 ===Chinese===
+
 冷漠镇静，从容不迫，即便四周激情如火如荼，他也总能应对得不动声色——罗伯斯庇尔，他那个时代野心最炽、最自私自利的煽动家，竟赢得了不可腐蚀、大公无私的名声，成了共和国的一位热忱公仆。
 
-身着海绿色的“不可腐蚀者”！
+身着海绿色的「不可腐蚀者」！
 
 于是，当旁人高谈阔论、争执不休，为游行与排场的方案争得面红耳赤，或是大声斥责这整件事是某个叛徒的作为时，这位穿海绿色外套的先生，只安安静静坐在那里，磨着他的指甲。
 

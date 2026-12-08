@@ -22,7 +22,8 @@ After that her mind became a blank. A sort of torpor fell over her sense: she wa
 The town seemed like a dream city, a creation of some morbid imagination, presented to her mind's eye as the city of sorrow and death.
 
 ===Chinese===
-她把风帽兜头罩严，坐在甲板一个僻静的角落里，坐在那只小小的黑色旅行箱上——箱里装着她随身带来的那几件东西。她的斗篷和裙衫如今溅满泥浆、被咸水浸得潮乎乎的，引不起任何人注意。海上刮着疾劲的东北风，寒冷砭骨，却利于船只迅速渡海。玛格丽特傍晚时分从多佛（Dover）登船之前，已经坐了几个钟头马车、经历了疲惫的旅途，此刻累得说不出话来。她望着海上金色的落日，望得双眼灼痛；待那炫目的绯红、橙黄与姹紫渐渐让位于暮色柔和的灰调，她在天空晦暗的底色上，望见了布洛涅圣母教堂那浑圆的穹顶。
+
+她把风帽兜头罩严，坐在甲板一个僻静的角落里，坐在那只小小的黑色旅行箱上——箱里装着她随身带来的那几件东西。她的斗篷和裙衫如今溅满泥浆、被咸水浸得潮乎乎的，引不起任何人注意。海上刮着疾劲的东北风，寒冷砭骨，却利于船只迅速渡海。玛格丽特傍晚时分从多佛尔（Dover）登船之前，已经坐了几个钟头马车、经历了疲惫的旅途，此刻累得说不出话来。她望着海上金色的落日，望得双眼灼痛；待那炫目的绯红、橙黄与姹紫渐渐让位于暮色柔和的灰调，她在天空晦暗的底色上，望见了布洛涅圣母教堂那浑圆的穹顶。
 
 此后她的头脑便成了一片空白。一种麻木之感罩上了她的感官：她醒着，却又半睡半眠，对周遭一切浑然不觉，眼前只看见布洛涅古老教堂那些遥远厚重的塔楼，一座接一座，渐渐从迅速聚拢的幽暗中显露出来。
 
@@ -74,11 +75,12 @@ He had no passport to show, but evidently the official knew who he was, for he s
 Yet what more natural than that Chauvelin should be here now? His object accomplished, he had no doubt posted to Dover, just as she had done. There was no difficulty in that, and a man of his type and importance would always have unlimited means and money at his command to accomplish any journey he might desire to undertake.
 
 ===Chinese===
+
 忽然，她的心猛地一跳，随即又停跳了一两秒。在一名正打帐篷前经过的旅客身上，她认出了肖夫兰的身形与侧影。
 
-他拿不出护照，可那官员分明认得他是谁，只见他站起身行了个礼，毕恭毕敬地听着这位前大使——看样子——对他吩咐了几句。在玛格丽特想来，这几句吩咐，说的是当时紧随在肖夫兰身后的两个女人；不多时，这两个女人似乎没照例出示护照，便这么过去了。不过这一点她拿不太准。那两个女人风帽兜得严实，面纱遮得密实，而她自己的注意力，早被这不共戴天的仇人骤然现身这件事整个攫去了。
+他无需出示护照，可那官员分明认得他是谁，只见他站起身行了个礼，毕恭毕敬地听着这位前大使——看样子——对他吩咐了几句。在玛格丽特想来，这几句吩咐，说的是当时紧随在肖夫兰身后的两个女人；不多时，这两个女人似乎没照例出示护照，便这么过去了。不过这一点她拿不太准。那两个女人风帽兜得严实，面纱遮得密实，而她自己的注意力，早被这不共戴天的仇人骤然现身这件事整个攫去了。
 
-然而，肖夫兰此刻出现在这里，又有什么比这更顺理成章的呢？他的目的一经达成，无疑便火速赶往多佛去了，正像她一样。这没有什么难的，像他这号人物、这等身份，手边永远有使不尽的法子与钱财，想去哪里都办得到。
+然而，肖夫兰此刻出现在这里，又有什么比这更顺理成章的呢？他的目的一经达成，无疑便火速赶往多佛尔去了，正像她一样。这没有什么难的，像他这号人物、这等身份，手边永远有使不尽的法子与钱财，想去哪里都办得到。
 
 ===Original===
 There was nothing strange or even unexpected in the man's presence here; and yet somehow it had made the whole, awful reality more tangible, more wholly unforgettable. Marguerite remembered his abject words to her, when first she had seen him at the Richmond fête: he said that he had fallen into disgrace, that, having failed in his service to the Republic, he had been relegated to a subordinate position, pushed aside with contumely to make room for better, abler men.
@@ -144,13 +146,14 @@ The man who had very carefully been examining the paper the while, placed it dow
 “Céline Dumont! Eh! *la mère!* what tricks are you up to now?”
 
 ===Chinese===
+
 「叫什么名字？」他劈头便问。
 
-「瑟琳·杜蒙（Céline Dumont），」她毫不迟疑地答道——这番话她在心里预演过几十遍，那条借来的名字，如今她舌头说出来，可以同说自己本名一样溜——「德西蕾·康代伊女公民的仆人！」
+「塞琳·迪蒙（Céline Dumont），」她毫不迟疑地答道——这番话她在心里预演过几十遍，那条借来的名字，如今她舌头说出来，可以同说自己本名一样溜——「德西蕾·康代伊女公民的仆人！」
 
 那人一直细细查验着那张纸，这时故意把它往自己面前的桌上一放，说道：
 
-「瑟琳·杜蒙！咦！老妈子，你这是在玩什么把戏？」
+「塞琳·迪蒙！咦！老妈子，你这是在玩什么把戏？」
 
 ===Original===
 “Tricks? I don't understand!” she said quietly, for she was not afraid. The passport was en règle: she knew she had nothing to fear.
@@ -162,9 +165,10 @@ And with long, grimy finger he pointed to an entry in the large book which lay o
 Then he looked up with a triumphant leer at the calm face of Marguerite. She still did not feel really frightened, only puzzled and perturbed; but all the blood had rushed away from her face, leaving her cheeks ashen white, and pressing against her heart, until it almost choked her.
 
 ===Chinese===
+
 「把戏？我不明白！」她平静地说，因为她并不害怕。护照手续齐全：她知道自己没什么可怕的。
 
-「哦！我看你明白得很！」那官员冷笑着反唇相讥，「而且这一手耍得着实高明，我认账。瑟琳·杜蒙，说真的！想得不坏呀，我的小老妈子：本来一切都会顺顺当当糊弄过去；不巧的是，瑟琳·杜蒙，德西蕾·康代伊女公民的仆人，跟她的主子一道，不到半个钟头前刚刚打这关卡过掉了。」
+「哦！我看你明白得很！」那官员冷笑着反唇相讥，「而且这一手耍得着实高明，我认账。塞琳·迪蒙，说真的！想得不坏呀，我的小老妈子：本来一切都会顺顺当当糊弄过去；不巧的是，塞琳·迪蒙，德西蕾·康代伊女公民的仆人，跟她的主子一道，不到半个钟头前刚刚打这关卡过掉了。」
 
 说着，他用一根长长的、乌黑的手指，点着摊在面前的大册子里的一行记录——他方才显然一直忙着在里面登记打他面前走过的一个个旅客。
 
@@ -192,7 +196,8 @@ With an instinctive sense of appeal, Marguerite looked round from one face to th
 “A truce on this,” retorted the man peremptorily. “If everything is as you say, and if you have nothing to hide, you'll be at liberty to continue your journey tomorrow, after you have explained yourself before the citizen governor. Next one now, quick!”
 
 ===Chinese===
-「嘿呀嘿呀，小老妈子！」那官员仍用他一以贯之的那种轻佻打趣的腔调说道，「你编起瞎话来还真有两下子，是啊！连细节都编得有鼻子有眼！不巧的是，方才站在你此刻站的这个地方的，恰恰是德西蕾·康代伊女公民本人，同她的女仆瑟琳·杜蒙一起；这两个人，是由公共安全委员会的公民肖夫兰——可绝非等闲人物——亲笔签字担保、保举为完全可靠的。」
+
+「嘿呀嘿呀，小老妈子！」那官员仍用他一以贯之的那种轻佻打趣的腔调说道，「你编起瞎话来还真有两下子，是啊！连细节都编得有鼻子有眼！不巧的是，方才站在你此刻站的这个地方的，恰恰是德西蕾·康代伊女公民本人，同她的女仆塞琳·迪蒙一起；这两个人，是由公共安全委员会的公民肖夫兰——可绝非等闲人物——亲笔签字担保、保举为完全可靠的。」
 
 「可我向您保证，这里头有误会，」玛格丽特恳切地辩白道，「撒谎的是另一个女人，我有我的护照，还有……」
 

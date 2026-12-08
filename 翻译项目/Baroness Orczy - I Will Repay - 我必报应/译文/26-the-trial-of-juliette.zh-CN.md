@@ -206,7 +206,7 @@ The Bulletin says that she took out her handkerchief and wiped her face with it.
 
 她从不曾朝侮辱她的暴民回过一次头。她全然漠然地等着，直到那嚎叫与喧嚷平息下去；她纹丝不动，唯有指尖例外——那些指尖正不耐烦地在她面前的栏杆上敲出细碎的鼓点。
 
-《公报》记道，她掏出手帕，拭了拭脸。*Elle s’essuya le front qui fut perlé de sueur.*（她拭去了额上沁出的汗珠。）暑热已变得逼人。
+《公报》记道，她掏出手帕，拭了拭脸。*Elle s'essuya le front qui fut perlé de sueur.*（她拭去了额上沁出的汗珠。）暑热已变得逼人。
 
 ===Original===
 

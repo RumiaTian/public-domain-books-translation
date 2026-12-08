@@ -73,7 +73,8 @@ Do you know a chapter in Mr. William Canton’s book *The Invisible Playmate* in
 > What are weather and season to this incessant panorama of childhood? The pygmy people trudge through the snow on moor and hillside; wade down flooded roads; are not to be daunted by wind or rain, frost or the white smother of “millers and bakers at fisticuffs.” Most beautiful picture of all, he sees them travelling schoolward by the late moonlight which now and again in the winter months precedes the tardy dawn.
 
 ===Chinese===
-威廉·坎顿（William Canton）先生的书《看不见的游伴》（The Invisible Playmate）里有一章，你们可知道？那一章里，正如卡莱尔在《旧衣新裁》（Sartor Resartus）中借一位虚构的特弗尔斯德罗克（Herr Teufelsdröckh）先生的虚构论著立说，正如马修·阿诺德在《友谊的花环》（Friendship’s Garland）中借一位虚构的阿米尼乌斯（Arminius）的虚构书信行文（在早已逝去的较幸福年月里，德国曾把这类好作哲学游戏的精灵借给世界），这位较晚的作者也杜撰出一位乡村老祖父，顶着阿尔特甘斯（Altegans）这个一副祖父派头的名字，作下一篇散文诗，印成稻草人似的三十二开小册，纸张粗劣如包装纸，题为《开学首日》（Erster Schulgang），意即「头一回上学」或「开学的第一天」。
+
+威廉·坎顿（William Canton）先生的书《看不见的游伴》（The Invisible Playmate）里有一章，你们可知道？那一章里，正如卡莱尔在《旧衣新裁》（Sartor Resartus）中借一位虚构的特弗尔斯德罗克（Herr Teufelsdröckh）先生的虚构论著立说，正如马修·阿诺德在《友谊的花环》（Friendship's Garland）中借一位虚构的阿米尼乌斯（Arminius）的虚构书信行文（在早已逝去的较幸福年月里，德国曾把这类好作哲学游戏的精灵借给世界），这位较晚的作者也杜撰出一位乡村老祖父，顶着阿尔特甘斯（Altegans）这个一副祖父派头的名字，作下一篇散文诗，印成稻草人似的三十二开小册，纸张粗劣如包装纸，题为《开学首日》（Erster Schulgang），意即「头一回上学」或「开学的第一天」。
 
 > 这首诗开篇便是一幅关于孩子的奇美异象；出乎意料，也令人欢喜；事实本属寻常，呈现却极浪漫。全世界——连同世界底下、时辰一到的那一部分——孩子们正成群结队赶往学校。大地球从黑暗转入阳光中旋转；总有什么地方正当清晨；而在这片晨光流转的地域里，善良的阿尔特甘斯永远看得见那些上路的小小的身影——光辉的队列与三五成群，双双对对与明亮的独行客；因为他们身上仿佛都笼着一层柔和的天光。
 > 他看见他们在乡间小路和质朴的村落里；在孤寂的荒原上……他看见他们在山坡上……在林间，在峡谷里横渡小溪的踏脚石上，沿海崖，在波纹如织的沙岸上；他们越过了铁道线，抄近路穿过麦田，坐在渡船里；他看见他们在烟气都市拥挤的街衢，在小小的岩石岛上，在远离海岸、只把海当作一个离奇传闻的内陆地方。
@@ -148,6 +149,7 @@ Now for a story of incident.—It comes from the book *Reading Without Tears*, t
 Very good so far. It opens like the story of Nausicaa.3
 
 ===Chinese===
+
 再举一例（这一例志在教诲，就其所及而论，倒是一部顶不错的助记宝鉴）：
 
 > 威廉与玛丽接着登上王位：
@@ -158,7 +160,7 @@ Very good so far. It opens like the story of Nausicaa.3
 
 > 你可曾听说过那头拉着小车下海的驴子？……一位太太赶着小车下到海滩。她带着六个孩子。三个小的坐在车里她身旁。三个大些的女孩在车前跑。到了海滩，太太和孩子们都下了车。
 
-到这里都还不错。这个故事的开头活脱是瑙西卡（Nausicaa）的故事。3
+到这里都还不错。这个故事的开头活脱是瑙西卡（Nausicaa）的故事。³
 
 ===Original===
 > The lady wished the donkey to bathe its legs in the sea, to make it strong and clean. But the donkey did not like to go near the sea. So the lady bound a brown shawl over its eyes, and she bade the big girls lead it close to the waves. Suddenly a big wave rushed to the land. The girls started back to avoid the wave, and they let go the donkey’s rein.
@@ -180,7 +182,8 @@ He writes:
 > There is also a sort of wild fairy interest in [these tales] which makes me think them fully better adapted to awaken the imagination and soften the heart of childhood than the good-boy stories which have been in later years composed for them. In the latter case their minds are, as it were, put into the stocks … and the moral always consists in good moral conduct being crowned with temporal success. Truth is, I would not give one tear shed over Little Red Riding Hood for all the benefit to be derived from a hundred histories of Jemmy Goodchild.
 
 ===Chinese===
-然而每个孩子都知道，一头驴子可以变成一位仙王子：这是想象力的真理。可出于礼貌，那位太太姑置勿论——每个孩子也都知道，故事里这样的驴子要照这番情节行事，真真是一头十足的蠢驴了。而那些好父母——在 18 世纪晚期乃至整个 19 世纪把这类货色硬塞给孩子的——乃是明知故犯，亏负了光照。佩罗（Perrault）的童话、奥努瓦夫人（Madame D’Aulnoy）的童话，早有译本现成在手；收有这两家、又有加朗（Galland）先生《一千零一夜》（Arabian Nights）和许许多多别的可喜故事集的《童话宝库》（Le Cabinet des Fées），在我的书架上足足排到四十一卷（末一卷还在法国大革命最狂暴的日子里问世！）。格林（Grimm）兄弟那不朽的童话，第一卷 1812 年刊行，第二卷 1814 年刊行。从他们书中选出一部精萃、译得可喜的本子，由我们的埃德加·泰勒（Edgar Taylor）在 1823 年编成；并引出了沃尔特·司各特爵士（Sir Walter Scott）的一封信，其中有几句话值得我们细细咀嚼。
+
+然而每个孩子都知道，一头驴子可以变成一位仙王子：这是想象力的真理。可出于礼貌，那位太太姑置勿论——每个孩子也都知道，没有哪头驴子会蠢到像这段故事里那样行事。而那些好父母——在 18 世纪晚期乃至整个 19 世纪把这类货色硬塞给孩子的——乃是明知故犯，亏负了光照。佩罗（Perrault）的童话、奥努瓦夫人（Madame D'Aulnoy）的童话，早有译本现成在手；收有这两家、又有加朗（Galland）先生《一千零一夜》（Arabian Nights）和许许多多别的可喜故事集的《童话宝库》（Le Cabinet des Fées），在我的书架上足足排到四十一卷（末一卷还在法国大革命最狂暴的日子里问世！）。格林（Grimm）兄弟那不朽的童话，第一卷 1812 年刊行，第二卷 1814 年刊行。从他们书中选出一部精萃、译得可喜的本子，由我们的埃德加·泰勒（Edgar Taylor）在 1823 年编成；并引出了沃尔特·司各特爵士（Sir Walter Scott）的一封信，其中有几句话值得我们细细咀嚼。
 
 他写道：
 
@@ -310,9 +313,10 @@ You will perceive at once that what I mean here by “reading” is the capacity
 Ah! but I have seen far worse than that. I have visited and condemned rural schools where the practice was to stand a class up—say a class of thirty children—and make them read in unison: which meant, of course, that the front row chanted out the lesson while the back rows made inarticulate noises. I well remember one such exhibition, in a remote country school on the Cornish hills, and having my attention arrested midway by the face of a girl in the third row. She was a strikingly beautiful child, with that combination of bright auburn, almost flaming, hair with dark eyebrows, dark eyelashes, dark eyes, which of itself arrests your gaze, being so rare; and those eyes seemed to challenge me half scornfully and ask, “Are you really taken in by all this?” Well, I soon stopped the performance and required each child to read separately: whereupon it turned out that, in the upper standards of this school of seventy or eighty children, one only—this disdainful girl—could get through half a dozen easy sentences with credit. She read well and intelligently, being accustomed to read to herself, at home.
 
 ===Chinese===
+
 > 一位来访者走进一所普通小学，正值阅读课进行之中，头一样叫他吃惊的事便是：孩子们根本不在阅读——照这个词公认的语义而言。他们不是读给自己，不是在自习，不是在掌握书中的内容，不是在消化那本书里想必含有的心智与精神的养分。他们是一个个站起来，朗读给老师听。
 
-啊！可我见过比这糟得多的。我视察并申斥过多村学校，那里的惯例是叫全班起立——比方说三十个孩子一班——齐声朗读：这自然意味着，前排把课文唱了出来，后排只发出些含混不清的声响。有一场这样的表演我记忆犹新，地点在康沃尔（Cornwall）丘陵间一所偏远的乡村学校：进行到一半，我的注意力叫第三排一个女孩的脸庞攫住了。她是个出奇美丽的孩子，一头明亮的赤褐色、几乎像火焰般的头发，衬着深色的眉、深色的睫毛、深色的眼睛——这样罕见的组合本身就能攫住你的目光；而那双眼睛仿佛半带讥诮地向我发现挑战，问道：「这一切您也真信么？」于是我很快叫停了那场表演，要求每个孩子单独朗读：结果发现，在这所有七八十个孩子的学校里，高年级各班只有一个——就是这个满脸不屑的女孩——能够体体面面地读完五六句浅易的句子。她读得好，也读得懂，因为在家里她惯于自己读书。
+啊！可我见过比这糟得多的。我视察并申斥过乡村学校，那里的惯例是叫全班起立——比方说三十个孩子一班——齐声朗读：这自然意味着，前排把课文唱了出来，后排只发出些含混不清的声响。有一场这样的表演我记忆犹新，地点在康沃尔（Cornwall）丘陵间一所偏远的乡村学校：进行到一半，我的注意力叫第三排一个女孩的脸庞攫住了。她是个出奇美丽的孩子，一头明亮的赤褐色、几乎像火焰般的头发，衬着深色的眉、深色的睫毛、深色的眼睛——这样罕见的组合本身就能攫住你的目光；而那双眼睛仿佛半带讥诮地向我发起挑战，问道：「这一切您也真信么？」于是我很快叫停了那场表演，要求每个孩子单独朗读：结果发现，在这所有七八十个孩子的学校里，高年级各班只有一个——就是这个满脸不屑的女孩——能够体体面面地读完五六句浅易的句子。她读得好，也读得懂，因为在家里她惯于自己读书。
 
 ===Original===
 I daresay that this bad old method of block-reading is dead by this time.

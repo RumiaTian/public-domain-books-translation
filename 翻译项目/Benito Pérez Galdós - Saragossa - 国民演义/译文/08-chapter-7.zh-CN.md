@@ -29,11 +29,12 @@ I looked, but I saw only a great many people. We immediately quitted our place, 
 The enthusiastic passion of my good friend did not deceive me. Mariquilla was worth the trouble of being extravagantly, madly loved. Her pale brunette skin, her deeply black eyes, her perfect nose, her incomparable mouth, and her beautiful low forehead attracted attention to her at once. There was in her face as in her body a certain light and delicate voluptuousness. When she lowered her eyes, it seemed to me as if a sweet and lovely mist surrounded her. She smiled gravely; and when she approached us, her looks revealed timidity. Everything about her showed the reserved and circumspect passion of a woman of character, and she seemed to me little given to talking, lacking in coquetry, and poor in artifices. I afterwards had reason to confirm this, my early judgment. There shone in the face of Mariquilla a heavenly calm, and a certain security in herself. Different from most women, like few among them, that soul would not readily change, except for just and righteous reasons.
 
 ===Chinese===
-“瞧，她在那儿！”
-“谁，圣母吗？我这不正看着她呢。”
-“不是，老兄，是玛丽基亚！就在前头，紧挨着那根圣柱。”
+
+「瞧，她在那儿！」
+「谁，圣母吗？我这不正看着她呢。」
+「不是，老兄，是玛丽基亚！就在前头，紧挨着那根圣柱。」
 我望过去，却只看见黑压压的一大片人。我们当即撇下自己的位置，四下里张望，想寻条路穿过人群到对面去。
-“她不是跟坎迪奥拉一道来的，”奥古斯丁喜滋滋地说，“她是同女仆来的。”说着，他便左肘右拱开出一条路来：撞人脊背，抵人前胸，踩人脚面，压扁帽子，揉皱衣裳。我跟在他身后，左右两厢造成不相上下的破坏。我们终于来到那位美丽的姑娘跟前——千真万确是她，我一眼便亲眼认了出来。
+「她不是跟坎迪奥拉一道来的，」奥古斯丁喜滋滋地说，「她是同女仆来的。」说着，他便左肘右拱开出一条路来：撞人脊背，抵人前胸，踩人脚面，压扁帽子，揉皱衣裳。我跟在他身后，左右两厢造成不相上下的破坏。我们终于来到那位美丽的姑娘跟前——千真万确是她，我一眼便亲眼认了出来。
 我这位好友的一片痴情，并没有蒙蔽我的眼睛。玛丽基亚委实值得人为她神魂颠倒、如痴如狂地爱上一场。她浅褐的肤色、深邃乌黑的眼睛、端正无瑕的鼻子、无与伦比的嘴、秀美的低额，叫人一眼便注意到她。她的脸上，同她的身段一样，都含着一种轻盈而细腻的妩媚。她垂下眼睛的时候，我只觉有一层甜美可爱的薄雾把她笼罩了。她笑得端庄；走近我们时，眼神里又流露出羞怯。她周身上下都显出一种有主见的女子的克制而审慎的热情；在我看来，她不大健谈，不事卖弄，也少有心机。这最初的判断，我后来有充分的理由加以印证。玛丽基亚的脸上焕发着一种天赐的宁静，还有一种对自身的笃定。她与大多数女子不同，世间像她这样的灵魂寥寥无几，不会轻易改变，除非是为了正当而正义的缘由。
 
 ===Original===
@@ -55,7 +56,8 @@ It was Candiola. I remember him well, and the remembrance makes me tremble with 
 Candiola had no beard; his face, according to the fashion, was quite clean shaven, although the razor did not enter the field more than once a week. If Don Jerónimo had had a beard, it would have made him seem very much like a certain Venetian shopkeeper whom I afterwards came to know very well, travelling in the great world of books, and in whom I find certain traits of physiognomy that recalled the man who had so brusquely presented himself to us in the temple del Pilar.
 
 ===Chinese===
-“这儿是在干什么？还有你，好个格韦迪塔（Guedita），这么个时辰，什么事把你们带到皮拉尔来？回家去，马上回家去！”
+
+「这儿是在干什么？还有你，好个格韦迪塔（Guedita），这么个时辰，什么事把你们带到皮拉尔来？回家去，马上回家去！」
 说着，他把主仆二人推在前面，押着她们朝门口和街上而去，三个人随即从我们眼前消失了。
 此人正是坎迪奥拉。我记得清清楚楚，那记忆至今让我恐怖得发颤。个中缘故，往后你们自会知道。自从皮拉尔圣母教堂里那短短一幕之后，这个人的形象便镌刻在我的记忆里，而他的那张脸，也实在不是轻易让人忘怀的。年老，佝偻，形容愁苦而多病，歪扭难看，面目可憎，脸上精瘦，双颊深陷——坎迪奥拉打头一眼便激起人的反感。他那尖钩如鸟喙的鼻子、同样尖尖的下巴、灰白粗硬的眉毛、泛绿的眼睛、仿佛用界尺划出道道平行深纹的前额、软骨似的耳朵、蜡黄的皮肤、金属般的嗓音、邋遢的衣衫、轻慢无礼的怪相——他这个人从头到脚，从那顶袋状假发到粗皮鞋底，一望之下便叫人生出一种无法克服的憎恶。不难理解，他连一个朋友也没有。
 坎迪奥拉没有胡子；按当时的时尚，他的脸刮得干干净净，尽管一星期里，剃刀至多进入那片地界一回。这位唐·赫罗尼莫若是留起胡子来，准会酷似某一位威尼斯店主——此人是我后来遨游于书籍的大千世界时才得以熟识的；我在他身上发现某些相貌特征，颇能令人想起这个在皮拉尔圣殿里如此莽撞地闯到我们面前来的人。
@@ -68,11 +70,12 @@ Candiola had no beard; his face, according to the fashion, was quite clean shave
 “Bad enough,” said Montoria, sadly. “He would be dear in exchange for a spoonful of verdigris! I am sure he will abuse her tonight; but fortunately he is not in the habit of ill-treating her.”
 
 ===Chinese===
-“你瞧见那个又可鄙又可笑的老头儿了吗？”只剩我们两人时，奥古斯丁望着那三个人消失的门口问我。
-“他分明是不乐意女儿有人爱慕。”
-“可我敢担保，他并没有瞧见我在同她说话。他不过是起了疑心，仅此而已。他若从疑心变成了确信，我和玛丽基亚就完了。你瞧见他甩给我们的那一眼了吗，那个该死的吝啬鬼？——他从灵魂直到那撒旦般的皮囊，通体都是黑的。”
-“这样的丈人，可真够人受的。”
-“何止是够人受，”蒙特里亚凄然道，“拿一勺铜绿来换他，我都嫌他贵！我敢说，今晚他准要痛骂她一顿；所幸的是，他素来没有虐待她的习惯。”
+
+「你瞧见那个又可鄙又可笑的老头儿了吗？」只剩我们两人时，奥古斯丁望着那三个人消失的门口问我。
+「他分明是不乐意女儿有人爱慕。」
+「可我敢担保，他并没有瞧见我在同她说话。他不过是起了疑心，仅此而已。他若从疑心变成了确信，我和玛丽基亚就完了。你瞧见他甩给我们的那一眼了吗，那个该死的吝啬鬼？——他从灵魂直到那撒旦般的皮囊，通体都是黑的。」
+「这样的丈人，可真够人受的。」
+「何止是够人受，」蒙特里亚凄然道，「拿一勺铜绿来换他，我都嫌他贵！我敢说，今晚他准要痛骂她一顿；所幸的是，他素来没有虐待她的习惯。」
 
 ===Original===
 “And would not the Señor Candiola be pleased to see her married to the son of Don José de Montoria?” I asked.
@@ -80,8 +83,9 @@ Candiola had no beard; his face, according to the fashion, was quite clean shave
 Saying this, Augustine dashed his head against the sacred wall on which we were leaning.
 
 ===Chinese===
-“那么，坎迪奥拉先生难道会不愿意看见她嫁给唐·何塞·德·蒙特里亚的儿子吗？”我问道。
-“你疯了吗？我看你真敢去同他提这个！那可恶的守财奴不但把女儿当作一袋金子似的看管着，压根儿不打算把她许给任何人；他还对我父亲怀着一腔积年宿怨、深仇大恨，因为我父亲曾把几个可怜的欠债人从他的魔爪下解救出来。我告诉你，他一旦发现女儿爱着我，就会把她锁进他那只存放现钱的铁箱里，搁在他那间地窖里。我父亲若是知道了这件事，天知道会出什么事。我一想到这里，皮肉就发麻。搅扰我睡眠的最可怕的噩梦，就是让我看见我的父亲大人和母亲大人得知我深爱玛丽基亚的那一刻。唐·何塞·德·蒙特里亚的儿子，热恋着坎迪奥拉的女儿；一个小伙子，被郑重其事地指定了要做主教——主教啊，加夫列尔！在我父母的心目里，我将来是要做主教的！”
+
+「那么，坎迪奥拉先生难道会不愿意看见她嫁给唐·何塞·德·蒙特里亚的儿子吗？」我问道。
+「你疯了吗？我看你真敢去同他提这个！那可恶的守财奴不但把女儿当作一袋金子似的看管着，压根儿不打算把她许给任何人；他还对我父亲怀着一腔积年宿怨、深仇大恨，因为我父亲曾把几个可怜的欠债人从他的魔爪下解救出来。我告诉你，他一旦发现女儿爱着我，就会把她锁进他那只存放现钱的铁箱里，搁在他那间地窖里。我父亲若是知道了这件事，天知道会出什么事。我一想到这里，皮肉就发麻。搅扰我睡眠的最可怕的噩梦，就是让我看见我的父亲大人和母亲大人得知我深爱玛丽基亚的那一刻。唐·何塞·德·蒙特里亚的儿子，热恋着坎迪奥拉的女儿；一个小伙子，被郑重其事地指定了要做主教——主教啊，加夫列尔！在我父母的心目里，我将来是要做主教的！」
 说着这话，奥古斯丁把头朝我们倚着的那堵圣墙上撞去。
 
 ===Original===
@@ -91,10 +95,11 @@ Saying this, Augustine dashed his head against the sacred wall on which we were 
 “It is true, and sometimes my faith is boundless. Who knows what tomorrow will bring forth? God and the Virgin shall guide me henceforth.”
 
 ===Chinese===
-“那么你觉得，你还会一直爱着玛丽基亚吗？”
-“别问我这个！”他斩钉截铁地答道，“难道你没看见她？既然见了她，你怎么还问我会不会继续爱她？她父亲和我父亲，宁可看我死了，也不愿看我娶她。主教啊，加夫列尔，他们要我做主教！想想吧：做一辈子主教，今生来世都爱着玛丽基亚——想想这个，就可怜可怜我吧！”
-“不过，上帝自会开辟人所不知的路。”我说。
-“这话不假，有时我的信心更是没有边际。谁知道明天会带来什么呢？从今往后，愿上帝和圣母指引我。”
+
+「那么你觉得，你还会一直爱着玛丽基亚吗？」
+「别问我这个！」他斩钉截铁地答道，「难道你没看见她？既然见了她，你怎么还问我会不会继续爱她？她父亲和我父亲，宁可看我死了，也不愿看我娶她。主教啊，加夫列尔，他们要我做主教！想想吧：做一辈子主教，今生来世都爱着玛丽基亚——想想这个，就可怜可怜我吧！」
+「不过，上帝自会开辟人所不知的路。」我说。
+「这话不假，有时我的信心更是没有边际。谁知道明天会带来什么呢？从今往后，愿上帝和圣母指引我。」
 
 ===Original===
 “Are you devoted to this Virgin?”
@@ -102,6 +107,7 @@ Saying this, Augustine dashed his head against the sacred wall on which we were 
 We were in the nave upon which opened the chapel del Pilar. There is here an aperture in the wall, by which the devout, descending two or three steps, approach to kiss the pedestal which sustains the revered image. Augustine kissed the red marble. I kissed it also; then we left the church to go to our abode.
 
 ===Chinese===
-“你敬奉这位圣母吗？”
-“敬奉。我母亲常在家里那尊圣母像前点上蜡烛，求她保佑我不倒在战场上；我便对她说道：‘至尊的圣母啊，愿这份供奉也叫您记得，我不能不爱坎迪奥拉的女儿。’”
+
+「你敬奉这位圣母吗？」
+「敬奉。我母亲常在家里那尊圣母像前点上蜡烛，求她保佑我不倒在战场上；我便对她说道：『至尊的圣母啊，愿这份供奉也叫您记得，我不能不爱坎迪奥拉的女儿。』」
 我们当时正站在皮拉尔圣母小堂开向的那座正殿里。这里墙上开有一个孔洞，虔敬的人循着两三级台阶下去，便可近前亲吻那承托圣像的柱础。奥古斯丁吻了那红色的大理石，我也吻了；随后我们离开教堂，回我们的住处去。

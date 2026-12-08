@@ -14,9 +14,10 @@ You know how, in a happy home, the near approach of a birthday is signalised, ho
 The idea that God has been beforehand in our history, getting ready, as it were, for our coming, though not a very usual one, is very helpful, and it finds abundant illustration and proof in all directions. When a child arrives on this earth, he enters into the enjoyment of bounties and blessings prepared, not merely weeks, but literally ages before his coming. Warmth he needs, and aeons ago the coal beds were formed in the bowels of the earth. Food he needs, and God “laboured for ages,” as Sir Oliver Lodge puts it, to bring corn into existence. For corn needs soil, and, to make that, the Creator had to set the glaciers grinding over the granite, and to loosen the forces of rain and frost and running water over great stretches of time.
 
 ===Chinese===
+
 你知道，在一个欢乐的家庭里，生日的临近是怎样被郑重张罗的：包裹神神秘秘地被捎进家门，藏进隐秘的角落；虽然一切看上去都如常进行，暗地里却已布好一连串安排，只等那喜庆的日子一朝破晓，便叫那位幸运的寿星又惊又喜。这就是我们这微弱的人，试图用美福彼此制造惊喜的方式。我们就是这样，以记念的表记「赶在前头迎接」我们所爱的人。诗篇的作者说，上帝待我们也是这样。我们不但得着——这正是我们极需要的东西——祂赦免我们的过往，又在这现今的一日赐下帮助与同在；祂还在未来为我们经营，把美福播种在将来的岁月里，待时间的流逝把我们带到祂藏放美福的地方，我们便可一一拾起。
 
-上帝在我们一生的历史中行在先头、仿佛早已为我们的来到预备妥当——这个想法虽然不常见，却大有益处，而且在四面八方都有丰富的例证与凭据。一个孩子来到世上，便进入了种种丰盛宴享的享受之中，而这些预备，不只是在几个星期之前，实在是在许多世代之前就已成就。他需要温暖，而亿万年之前，煤层已在地的深处凝成。他需要食物，而上帝——照奥利弗·洛奇爵士（Sir Oliver Lodge）的说法——「劳作了亿万年」，才使谷物得以存有。因为谷物需要土壤；为造出土壤，创造者还得驱使冰川在花岗岩上碾磨，又在漫长的岁月里松开雨水、霜冻与流水的力量。
+上帝在我们一生的历史中行在先头、仿佛早已为我们的来到预备妥当——这个想法虽然不常见，却大有益处，而且在四面八方都有丰富的例证与凭据。一个孩子来到世上，便进入了种种丰厚恩赐与福分的享受之中，而这些预备，不只是在几个星期之前，实在是在许多世代之前就已成就。他需要温暖，而亿万年之前，煤层已在地的深处凝成。他需要食物，而上帝——照奥利弗·洛奇爵士（Sir Oliver Lodge）的说法——「劳作了亿万年」，才使谷物得以存有。因为谷物需要土壤；为造出土壤，创造者还得驱使冰川在花岗岩上碾磨，又在漫长的岁月里松开雨水、霜冻与流水的力量。
 
 ===Original===
 Every child born into the world becomes the heir of all the ages past. What blessings have been prepared for most of us, in advance, in the homes into which we were born, and the gracious influences under which we have grown up! “I have to thank the gods,” says Marcus Aurelius the pagan emperor, “that my grandfathers, parents, sisters, preceptors, relations, friends and domestics were almost all of them persons of probity.” “I have to thank the gods.” Who else is there to thank but God who prevents us in this way with the blessings of goodness? God is working beforehand in our interest in all these things. So, when we awaken to a sense of Him, there is His Church, established of old, awaiting to take us by the hand and help us on our way. When we learn our need of a Saviour, behold Christ stands at the door and knocks. When, in penitence of heart, we ask God’s mercy, we learn that, long since, it was laid up in store for us. Before we thought of loving God, He first loved us, and gave Himself for us in Jesus Christ our Lord. Is it not gloriously true all the way along that God has been beforehand with His goodness?
@@ -44,9 +45,10 @@ This faith puts another complexion on all our fears and forebodings. Before we l
 Viewed in the light of this faith, Death itself takes on a different aspect. Oliver Wendell Holmes has suggested that the story of this life and the next can be fully written in two strokes of the pen, an interrogation-point, and, above it, a mark of exclamation—fear and question here below, and, above, adoration, wonder, surprise. “I go to prepare a place for you,” said Christ to His disciples. If the preparation for us here is so wonderful, is it likely to fail yonder? If Love made ready for us here, shall it not be beforehand there too? Yea, verily. Our experience of how God prevents us here with His loving kindness ought to strengthen in us all the “faith of our Lord Jesus Christ, and the saint’s trust in every age, that when we pass hence it will be to meet the grandest, the most blessed, and the most surprising provision of all.”
 
 ===Chinese===
+
 这信仰使我们一切的惧怕与不祥的预感换了颜色。我们生命的织物，在尚未供我们活过之先，已先经过上帝的手。那些着了暗色的部分，和明亮的部分一样，都在祂智慧而慈爱的设计里。没有人能应许我们免于忧愁，但圣经应许说，上帝早已在先，要使忧愁成为可以担当的。祂早已按我们的力量调准了我们的试探；祂藏下的试炼，没有一件——无论我们在哪里撞见它——是靠祂的帮助仍无法抵挡的。夜里，母亲把小孩子放进热热的浴水之前，总先用手指试一试水温。诗篇的作者要我们相信，生命也正是这样来到我们手中：它从上帝而来，祂早已按同样的方式为我们量度、调配妥当。
 
-以这信仰的光照来观看，连死亡也换了面目。奥利弗·温德尔·霍姆斯（Oliver Wendell Holmes）曾提示说，今生与来世的故事，用笔两划便可写尽：一个问号，其上一个惊叹号——此在下是惧怕与疑问，其上是敬拜、惊奇、诧异。「我去原是为你们预备地方去。」基督对祂的门徒说。祂在这里为我们所行的预备既已如此奇妙，在那里岂会落空？爱既在这里为我们备妥一切，在那里岂不更是行在前头？诚然如此。上帝在这里以祂的慈爱先行迎接我们的经历，理当在我们众人里面坚固那「我们主耶稣基督的信心」，以及历代圣徒的信赖：我们离开此地之时，迎见我们的，将是那最恢宏、最有福、也最出人意外的预备。
+以这信仰的光照来观看，连死亡也换了面目。奥利弗·温德尔·霍姆斯（Oliver Wendell Holmes）曾提示说，今生与来世的故事，用笔两划便可写尽：一个问号，其上一个惊叹号——其下是惧怕与疑问，其上是敬拜、惊奇、诧异。「我去原是为你们预备地方去。」基督对祂的门徒说。祂在这里为我们所行的预备既已如此奇妙，在那里岂会落空？爱既在这里为我们备妥一切，在那里岂不更是行在前头？诚然如此。上帝在这里以祂的慈爱先行迎接我们的经历，理当在我们众人里面坚固那「我们主耶稣基督的信心」，以及历代圣徒的信赖：我们离开此地之时，迎见我们的，将是那最恢宏、最有福、也最出人意外的预备。
 
 ===Original===
 Prayer

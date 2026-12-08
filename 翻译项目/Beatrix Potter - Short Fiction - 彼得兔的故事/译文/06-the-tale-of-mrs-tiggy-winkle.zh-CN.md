@@ -16,21 +16,22 @@ For
 ===Original===
 Once upon a time there was a little girl called Lucie, who lived at a farm called Little-town. She was a good little girl—only she was always losing her pocket-handkerchiefs!
 ===Chinese===
-从前有个小女孩叫露西，住在一个叫"小村镇"的农场里。她是个乖巧的小姑娘——就是老爱丢手帕！
+从前有个小女孩叫露西，住在一个叫「小村镇」的农场里。她是个乖巧的小姑娘——就是老爱丢手帕！
 
 ===Original===
 One day little Lucie came into the farmyard crying—oh, she did cry so! "I've lost my pocket-handkin! Three handkins and a pinny! Have *you* seen them, Tabby Kitten?"
 ===Chinese===
-有一天，小露西跑进农家庭院，哭得呀——哦，她哭得好伤心！"我的手帕丢了！三块手帕加一条围裙！*你*瞧见没有，虎斑小猫咪？"
+有一天，小露西跑进农家庭院，哭得呀——哦，她哭得好伤心！「我的手帕丢了！三块手帕加一条围裙！*你*瞧见没有，虎斑小猫咪？」
 
 ===Original===
 The Kitten went on washing her white paws; so Lucie asked a speckled hen—
 
 "Sally Henny-penny, have *you* found three pocket-handkins?"
 ===Chinese===
+
 小猫咪只顾着舔洗自己的白爪子；于是露西去问一只花斑母鸡——
 
-"萨利·母鸡大婶，*你*可捡到三块手帕没有？"
+「萨莉·亨尼·佩妮，*你*可捡到三块手帕没有？」
 
 ===Original===
 But the speckled hen ran into a barn, clucking—
@@ -39,7 +40,7 @@ But the speckled hen ran into a barn, clucking—
 ===Chinese===
 可那只花斑母鸡咯咯叫着，一头钻进了谷仓——
 
-"我光脚丫，光脚丫，光脚丫！"
+「我光脚丫，光脚丫，光脚丫！」
 
 ===Original===
 And then Lucie asked Cock Robin sitting on a twig.
@@ -102,7 +103,7 @@ But there was something else—a door! straight into the hill; and inside it som
 
  Never here be seen, oh!"
 ===Chinese===
-"白白净净真干净，哦！
+「白白净净真干净，哦！
 
 
  小褶边儿夹当中，哦！
@@ -111,12 +112,12 @@ But there was something else—a door! straight into the hill; and inside it som
  又滑又烫——铁锈红点
 
 
- 这儿从来瞧不见，哦！"
+ 这儿从来瞧不见，哦！」
 
 ===Original===
 Lucie, knocked—once—twice, and interrupted the song. A little frightened voice called out "Who's that?"
 ===Chinese===
-露西敲了敲门——一下——两下，打断了歌声。一个怯生生的细小嗓音喊道："是谁呀？"
+露西敲了敲门——一下——两下，打断了歌声。一个怯生生的细小嗓音喊道：「是谁呀？」
 
 ===Original===
 Lucie opened the door: and what do you think there was inside the hill?—a nice clean kitchen with a flagged floor and wooden beams—just like any other farm kitchen. Only the ceiling was so low that Lucie's head nearly touched it; and the pots and pans were small, and so was everything there.
@@ -136,22 +137,22 @@ Her print gown was tucked up, and she was wearing a large apron over her striped
 ===Original===
 "Who are you?" said Lucie. "Have you seen my pocket-handkins?"
 ===Chinese===
-"你是谁呀？"露西说，"你可见到我的手帕了？"
+「你是谁呀？」露西说，「你可见到我的手帕了？」
 
 ===Original===
 The little person made a bob-curtsey—"Oh, yes, if you please'm; my name is Mrs. Tiggy-winkle; oh, yes if you please'm, I'm an excellent clear-starcher!" And she took something out of a clothes-basket, and spread it on the ironing-blanket.
 ===Chinese===
-那个小人儿行了个屈膝礼——"哦，见到的，小姐请安；我叫提姬·温克尔太太；哦，是的，小姐，我浆洗熨烫的本事可好啦！"说着她从洗衣篮里取出一件东西，铺在熨衣毯上。
+那个小人儿行了个屈膝礼——「哦，见到的，小姐请安；我叫提姬·温克尔太太；哦，是的，小姐，我浆洗熨烫的本事可好啦！」说着她从洗衣篮里取出一件东西，铺在熨衣毯上。
 
 ===Original===
 "What's that thing?" said Lucie—"that's not my pocket-handkin?"
 ===Chinese===
-"那是什么玩意儿？"露西说——"那可不是我的手帕吧？"
+「那是什么玩意儿？」露西说——「那可不是我的手帕吧？」
 
 ===Original===
 "Oh no, if you please'm; that's a little scarlet waistcoat belonging to Cock Robin!"
 ===Chinese===
-"哦不是的，小姐；那是知更鸟先生的一件小红马甲！"
+「哦不是的，小姐；那是知更鸟先生的一件小红马甲！」
 
 ===Original===
 And she ironed it and folded it, and put it on one side.
@@ -165,12 +166,12 @@ Then she took something else off a clotheshorse—
 ===Chinese===
 接着她从晾衣架上取下另一件东西——
 
-"那不是我的围裙吧？"露西说。
+「那不是我的围裙吧？」露西说。
 
 ===Original===
 "Oh no, if you please'm; that's a damask tablecloth belonging to Jenny Wren; look how it's stained with currant wine! It's very bad to wash!" said Mrs. Tiggy-winkle.
 ===Chinese===
-"哦不是的，小姐；那是鹪鹩珍妮的一块锦缎桌布；瞧，上头的醋栗酒渍子！可难洗啦！"提姬·温克尔太太说。
+「哦不是的，小姐；那是鹪鹩珍妮的一块锦缎桌布；瞧，上头的醋栗酒渍子！可难洗啦！」提姬·温克尔太太说。
 
 ===Original===
 Mrs. Tiggy-winkle's nose went sniffle, sniffle, snuffle, and her eyes went twinkle, twinkle; and she fetched another hot iron from the fire.
@@ -180,7 +181,7 @@ Mrs. Tiggy-winkle's nose went sniffle, sniffle, snuffle, and her eyes went twink
 ===Original===
 "There's one of my pocket-handkins!" cried Lucie—"and there's my pinny!"
 ===Chinese===
-"那有一块我的手帕！"露西叫起来——"那还有我的围裙！"
+「那有一块我的手帕！」露西叫起来——「那还有我的围裙！」
 
 ===Original===
 Mrs. Tiggy-winkle ironed it, and goffered it, and shook out the frills.
@@ -190,77 +191,79 @@ Mrs. Tiggy-winkle ironed it, and goffered it, and shook out the frills.
 ===Original===
 "Oh that *is* lovely!" said Lucie.
 ===Chinese===
-"哦，那可*真*漂亮！"露西说。
+「哦，那可*真*漂亮！」露西说。
 
 ===Original===
 "And what are those long yellow things with fingers like gloves?"
 ===Chinese===
-"那几个长长黄黄、像手套一样分着指头的东西又是什么呀？"
+「那几个长长黄黄、像手套一样分着指头的东西又是什么呀？」
 
 ===Original===
 "Oh, that's a pair of stockings belonging to Sally Henny-penny—look how she's worn the heels out with scratching in the yard! She'll very soon go barefoot!" said Mrs. Tiggy-winkle.
 ===Chinese===
-"哦，那是萨利·母鸡大婶的一双长袜子——瞧她在院子里刨土刨得鞋跟都磨穿了！她马上就要光脚丫啦！"提姬·温克尔太太说。
+
+「哦，那是萨莉·亨尼·佩妮的一双长袜子——瞧她在院子里刨土刨得鞋跟都磨穿了！她马上就要光脚丫啦！」提姬·温克尔太太说。
 
 ===Original===
 "Why, there's another handkersniff—but it isn't mine; it's red?"
 ===Chinese===
-"咦，这儿又有一块手帕——可不是我的；这块是红的？"
+「咦，这儿又有一块手帕——可不是我的；这块是红的？」
 
 ===Original===
 "Oh no, if you please'm; that one belongs to old Mrs. Rabbit; and it *did* so smell of onions! I've had to wash it separately, I can't get out the smell."
 ===Chinese===
-"哦不是的，小姐；那块是兔老太太多多的；那上头的洋葱味儿可真冲！我只好单洗，怎么也洗不掉那股味儿。"
+
+「哦不是的，小姐；那块是兔妈妈的；那上头的洋葱味儿可真冲！我只好单洗，怎么也洗不掉那股味儿。」
 
 ===Original===
 "There's another one of mine," said Lucie.
 ===Chinese===
-"这儿又有一块我的。"露西说。
+「这儿又有一块我的。」露西说。
 
 ===Original===
 "What are those funny little white things?"
 ===Chinese===
-"那几个滑稽的小白东西又是什么？"
+「那几个滑稽的小白东西又是什么？」
 
 ===Original===
 "That's a pair of mittens belonging to Tabby Kitten; I only have to iron them; she washes them herself."
 ===Chinese===
-"那是虎斑小猫咪的一副连指手套；我只管熨，她自己洗的。"
+「那是虎斑小猫咪的一副连指手套；我只管熨，她自己洗的。」
 
 ===Original===
 "There's my last pocket-handkin!" said Lucie.
 ===Chinese===
-"这是我最后一块手帕了！"露西说。
+「这是我最后一块手帕了！」露西说。
 
 ===Original===
 "And what are you dipping into the basin of starch?"
 ===Chinese===
-"那你在浆糊盆里浸着的又是什么呢？"
+「那你在浆糊盆里浸着的又是什么呢？」
 
 ===Original===
 "They're little dicky shirtfronts belonging to Tom Titmouse—most terrible particular!" said Mrs. Tiggy-winkle. "Now I've finished my ironing; I'm going to air some clothes."
 ===Chinese===
-"那是山雀汤姆的小衬衫前襟——他挑得可凶啦！"提姬·温克尔太太说。"我的熨烫活儿干完了；我去晾几件衣服。"
+「那是山雀汤姆的小衬衫前襟——他挑得可凶啦！」提姬·温克尔太太说。「我的熨烫活儿干完了；我去晾几件衣服。」
 
 ===Original===
 "What are these dear soft fluffy things?" said Lucie.
 ===Chinese===
-"这些软乎乎、毛茸茸的可爱东西又是什么呀？"露西说。
+「这些软乎乎、毛茸茸的可爱东西又是什么呀？」露西说。
 
 ===Original===
 "Oh those are woolly coats belonging to the little lambs at Skelghyl."
 ===Chinese===
-"哦，那是斯凯尔荒原上小羊羔们的毛绒小外套。"
+「哦，那是斯凯尔荒原上小羊羔们的毛绒小外套。」
 
 ===Original===
 "Will their jackets take off?" asked Lucie.
 ===Chinese===
-"它们的外套脱得下来吗？"露西问。
+「它们的外套脱得下来吗？」露西问。
 
 ===Original===
 "Oh yes, if you please'm; look at the sheep-mark on the shoulder. And here's one marked for Gatesgarth, and three that come from Little-town. They're *always* marked at washing!" said Mrs. Tiggy-winkle.
 ===Chinese===
-"哦脱得下来的，小姐；您瞧肩膀上那个羊群记号。这儿还有一件是盖茨加斯家的，有三件是小村镇来的。洗的时候*一定*都要做记号！"提姬·温克尔太太说。
+「哦脱得下来的，小姐；您瞧肩膀上那个羊群记号。这儿还有一件是盖茨加斯家的，有三件是小村镇来的。洗的时候*一定*都要做记号！」提姬·温克尔太太说。
 
 ===Original===
 And she hung up all sorts and sizes of clothes—small brown coats of mice; and one velvety black moleskin waistcoat; and a red tailcoat with no tail belonging to Squirrel Nutkin; and a very much shrunk blue jacket belonging to Peter Rabbit; and a petticoat, not marked, that had gone lost in the washing—and at last the basket was empty!
@@ -305,7 +308,7 @@ So that at the bottom of the hill when they came to the stile, there was nothing
 ===Original===
 Lucie scrambled up the stile with the bundle in her hand; and then she turned to say "Good night," and to thank the washerwoman—But what a *very* odd thing! Mrs. Tiggy-winkle had not waited either for thanks or for the washing bill!
 ===Chinese===
-露西手里拎着包袱，爬上了台阶栅栏；她转身想说一声"晚安"，谢谢这位洗衣妇——可是多*多*奇怪的一桩事啊！提姬·温克尔太太既不等道谢，也不等洗衣钱！
+露西手里拎着包袱，爬上了台阶栅栏；她转身想说一声「晚安」，谢谢这位洗衣妇——可是多*多*奇怪的一桩事啊！提姬·温克尔太太既不等道谢，也不等洗衣钱！
 
 ===Original===
 She was running running running up the hill—and where was her white frilled cap? and her shawl? and her gown—and her petticoat?

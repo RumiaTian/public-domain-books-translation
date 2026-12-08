@@ -373,6 +373,7 @@ Day dawn’d. Awaking Mistress Delia, I ask’d her to keep watch for a time, wh
 She nodded: and looking back, as I strode down the hill, I saw her moving about quickly, swinging her arms, and only pausing to wave a hand to me for goodspeed.
 
 ===Chinese===
+
 大片大片的雪花在松树之间飘摇而下：待月亮失了颜色，我四周的地面已铺成一幅白毡，头顶的枝叶黑得像墨。我来回踱着，一趟又一趟地停下，拂去酣睡者被衾上新积起的一小堆，再轻轻抖去姑娘发绺上的雪。老人的脸整个儿蒙在皮甲底下：呼吸却平稳匀净，赛过任何一个小孩子。
 
 天破晓了。我唤醒德利娅小姐，请她守望片刻，我好出去探一探路。她带着一丝嫌恶的寒颤，从铺上爬了出来。
@@ -380,8 +381,6 @@ She nodded: and looking back, as I strode down the hill, I saw her moving about 
 「多跑动跑动，」我给她出主意，「好叫血脉活络。」
 
 她点点头：我大步下山时回头一望，见她正快步走动，抡着双臂，只停下来一回，朝我挥手送行。
-
----
 
 ===Original===
 ’Twas an hour before I return’d: and plenty I had to tell. Only at the entrance to the dingle the words failed from off my tongue. The old gentleman lay as he had lain throughout the night. But the bracken had been toss’d aside, and the girl was kneeling over him. I drew near, my step not arousing her. Sir Deakin’s face was pale and calm: but on the snow that had gather’d by his head, lay a red streak of blood. ’Twas from his lungs, and he was quite dead.

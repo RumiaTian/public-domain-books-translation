@@ -82,7 +82,8 @@ The little party walked on in silence, Marguerite’s small hand resting on her 
 
 “*Morbleu!* he is on his way back to England,” commented another lazily.
 ===Chinese===
-「瞧，是那英国人！（*Tiens c’est l’Anglais!*）」其中一个说。
+
+「瞧，是那英国人！（*Tiens c』est l』Anglais!*）」其中一个说。
 
 「见鬼！（*Morbleu!*）他这是要回英国去呢。」另一个懒洋洋地应道。
 
@@ -121,6 +122,7 @@ Silently the party embarked, and as the boats pushed off and the sailors from Si
 
 He accepted joy, happiness and safety with the same gentle philosophy as he would have accepted death, but Marguerite’s keen and loving ears caught at the end of each “Pater” a gently murmured request to *le bon Dieu* to bless and protect our English rescuer.
 ===Chinese===
+
 城墙与海港之间一片熙熙攘攘、骚动不宁。英国邮船将在转潮时起锚，又因人人无需准假与护照便可登船，旅客为数甚众，全都奔那自由之邦而去。
 
 「白日梦号」上的两条小艇正整装待发，来接珀西爵士、爵士夫人，以及他们携带同行的人。
@@ -128,8 +130,6 @@ He accepted joy, happiness and safety with the same gentle philosophy as he woul
 一行人悄然登艇。小艇离岸，珀西爵士游艇上的水手们俯身荡桨，年迈的富凯神父便开始以单调的低音诵起《天主经》与《圣母经》，一面一粒一粒拨着念珠相和。
 
 他以迎接死亡时同样的恬淡哲思，迎接欢乐、幸福与平安；可玛格丽特那双敏感而多情的耳朵听得真切：每诵完一遍《天主经》，末了总有一句轻轻的祈求，求仁慈的天主（*le bon Dieu*）降福庇佑他们那位英国救命恩人。
-
----
 
 ===Original===
 Only once did Marguerite make allusion to that terrible time which had become the past.

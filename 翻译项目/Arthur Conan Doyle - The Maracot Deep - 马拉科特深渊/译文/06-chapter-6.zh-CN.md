@@ -4,7 +4,8 @@
 There are very many people who have written both to me, Cyrus Headley, Rhodes Scholar of Oxford, and to Professor Maracot, and even to Bill Scanlan, since our very remarkable experience at the bottom of the Atlantic, where we were able at a point 200 miles southwest of the Canaries to make a submarine descent which has not only led to a revision of our views concerning deep-sea life and pressures, but has also established the survival of an old civilization under incredibly difficult conditions. In these letters we have been continually asked to give further details about our experiences. It will be understood that my original document was a very superficial one, and yet it covered most of the facts. There were some, however, which were withheld, and above all the tremendous episode of the Lords of the Dark Face. This involved some facts and some conclusions of so utterly extraordinary a nature that we all thought it was best to suppress it entirely for the present. Now, however, that Science has accepted our conclusions—and I may add since Society has accepted my bride—our general veracity is established and we may perhaps venture upon a narrative which might have repulsed public sympathy in the first instance.
 
 ===Chinese===
-自从我们在大西洋洋底有了那番极不寻常的经历——在加那利群岛西南二百英里处得以做了一次海底下潜，这不仅促使我们修正了关于深海生物与水压的诸多成见，更确证了一个古老文明竟能在难以想象的艰险条件下存续至今——之后，写信给我赛勒斯·黑德利、这位牛津的罗德学者，写信给马拉科特教授，甚至写信给比尔·斯坎伦的人，可谓不计其数。在这些信里，人们一再恳求我们多透露一些经历的细节。诸位当能理解，我最初的那份文稿不过是浮光掠影之作，却也大致涵盖了主要的事实。然而有一些事，我们当初有所保留，其中尤以"众暗面之主（the Lords of the Dark Face）"那桩惊天大事为最。这件事牵涉到一些事实与结论，性质实在太过离奇，我们一致认为，眼下还是将它彻底隐去为妥。然而如今，科学界既已接受了我们的结论——我还可以补上一句，社交界也接受了我的新娘——我们总体的可信度已然确立，于是我们或许可以斗胆讲出一段当初可能会在第一时间招致公众反感的故事了。
+
+自从我们在大西洋洋底有了那番极不寻常的经历——在加那利群岛西南二百英里处得以做了一次海底下潜，这不仅促使我们修正了关于深海生物与水压的诸多成见，更确证了一个古老文明竟能在难以想象的艰险条件下存续至今——之后，写信给我赛勒斯·黑德利、这位牛津的罗德学者，写信给马拉科特教授，甚至写信给比尔·斯坎伦的人，可谓不计其数。在这些信里，人们一再恳求我们多透露一些经历的细节。诸位当能理解，我最初的那份文稿不过是浮光掠影之作，却也大致涵盖了主要的事实。然而有一些事，我们当初有所保留，其中尤以「众暗面之主（the Lords of the Dark Face）」那桩惊天大事为最。这件事牵涉到一些事实与结论，性质实在太过离奇，我们一致认为，眼下还是将它彻底隐去为妥。然而如今，科学界既已接受了我们的结论——我还可以补上一句，社交界也接受了我的新娘——我们总体的可信度已然确立，于是我们或许可以斗胆讲出一段当初可能会在第一时间招致公众反感的故事了。
 
 ===Original===
 Before I get to the one tremendous happening I would lead up to it by some reminiscences of those wonderful months in the buried home of the Atlanteans, who by means of their vitrine oxygen bells are able to walk the ocean floor with the same ease as those Londoners whom I see now from my windows in the Hyde Park Hotel are strolling among the flowerbeds.
@@ -28,25 +29,29 @@ I would wish now to set down in their order some of the strange things of this w
 Experience had taught these people what was terrible and what was innocent. One day, I remember, that there was a sudden alarm and that we all ran out in our oxygen bells on to the ocean bed, though why we ran or what we meant to do was a mystery to us. There could be no mistake, however, as to the horror and distraction upon the faces of those around us. When we got out on to the plain we met a number of the Greek coal-workers who were hastening towards the door of our Colony. They had come at such a pace, and were so weary that they kept falling down in the ooze, and it was clear that we were really a rescue party for the purpose of picking up these cripples, and hurrying up the laggards. We saw no sign of weapons and no show of resistance against the coming danger. Soon the colliers were hustled along, and when the last one had been shoved through the door we looked back along the line that they had traversed. All that we could see was a couple of greenish wisp-like clouds, luminous in the centre and ragged at the edges, which were drifting rather than moving in our direction. At the clear sight of them, though they were quite half a mile away, my companions were filled with panic and beat at the door so as to get in the sooner. It was surely nervous work to see these mysterious centres of trouble draw nearer, but the pumps acted swiftly and we were soon in safety once more. There was a great block of transparent crystal, ten feet long and two feet broad, above the lintel of the door, with lights so arranged that they threw a strong glare outside. Mounted on the ladders kept for the purpose, several of us, including myself, looked through this rude window. I saw the strange shimmering green circles of light pause before the door. As they did so the Atlanteans on either side of me simply gibbered with fear. Then one of the shadowy creatures outside came flicking up through the water and made for our crystal window. Instantly my companions pulled me down below the level of vision, but it seems that in my carelessness some of my hair did not get clear from whatever the maleficent influence may be which these strange creatures send forth. There is a patch there which is withered and white to this day.
 
 ===Chinese===
-这些族人凭着经验，早已知晓何物可怖、何物无害。记得有一天，忽然响起了警报，我们便都戴着氧气潜水钟跑出舱外，踏上洋底——至于我们为何要跑、打算去做什么，我们自己也一头雾水。然而周围众人脸上那惊恐万状、六神无主的神情，是断断不会看错的。我们一出到平原上，便遇上好些希腊籍的煤矿工人，正朝我们庇护所的大门奔来。他们跑得那样急、又那样疲惫，一路在软泥里不断地跌倒。显然，我们这支人马实际上是一支救援队，专为了搀扶这些伤残者、催促那些落伍者而来。我们看不见一件武器，也看不出有丝毫抵御那将临之险的架势。很快，这些矿工便被簇拥着前行，待最后一人被推进大门，我们便沿着他们来时的路回望。我们所见的，不过是两团淡绿色、如丝缕般的云雾，中心处幽幽发光，边缘参差不齐，与其说在移动，不如说在飘荡着向我们这个方向过来。一望见它们，虽然离着足有半英里远，我身旁的同伴们便已惊恐万分，拼命拍打大门，好早一刻钻进去。眼见这些神秘的祸根一点点逼近，着实令人心惊胆战，好在水泵动作迅速，我们很快又安然无恙。门楣之上嵌着一块巨大的透明水晶，长十英尺、宽两英尺，灯光布置得恰到好处，把门外照得一片雪亮。我们几个人——包括我在内——登上专备的梯子，透过这扇简陋的窗户向外张望。我看见那两团奇异的、闪烁着绿光的圆环在门外停了下来。它们一停，我两侧的亚特兰蒂斯人吓得只会呲牙咧嘴、叽里咕噜。紧接着，外头那两个幽影般的生物之一，穿过水波"嗖"地蹿了上来，直扑我们的水晶窗。同伴们立时把我拽到视线以下，可似乎是由于我的疏忽，我有几根头发没能躲过这些古怪生物所发出的那股——天知道是什么——邪祟之力的影响。直到今天，那里还留着一撮枯白的小块。
+
+这些族人凭着经验，早已知晓何物可怖、何物无害。记得有一天，忽然响起了警报，我们便都戴着氧气潜水钟跑出舱外，踏上洋底——至于我们为何要跑、打算去做什么，我们自己也一头雾水。然而周围众人脸上那惊恐万状、六神无主的神情，是断断不会看错的。我们一出到平原上，便遇上好些希腊籍的煤矿工人，正朝我们庇护所的大门奔来。他们跑得那样急、又那样疲惫，一路在软泥里不断地跌倒。显然，我们这支人马实际上是一支救援队，专为了搀扶这些伤残者、催促那些落伍者而来。我们看不见一件武器，也看不出有丝毫抵御那将临之险的架势。很快，这些矿工便被簇拥着前行，待最后一人被推进大门，我们便沿着他们来时的路回望。我们所见的，不过是两团淡绿色、如丝缕般的云雾，中心处幽幽发光，边缘参差不齐，与其说在移动，不如说在飘荡着向我们这个方向过来。一望见它们，虽然离着足有半英里远，我身旁的同伴们便已惊恐万分，拼命拍打大门，好早一刻钻进去。眼见这些神秘的祸根一点点逼近，着实令人心惊胆战，好在水泵动作迅速，我们很快又安然无恙。门楣之上嵌着一块巨大的透明水晶，长十英尺、宽两英尺，灯光布置得恰到好处，把门外照得一片雪亮。我们几个人——包括我在内——登上专备的梯子，透过这扇简陋的窗户向外张望。我看见那两团奇异的、闪烁着绿光的圆环在门外停了下来。它们一停，我两侧的亚特兰蒂斯人吓得只会呲牙咧嘴、叽里咕噜。紧接着，外头那两个幽影般的生物之一，穿过水波「嗖」地蹿了上来，直扑我们的水晶窗。同伴们立时把我拽到视线以下，可似乎是由于我的疏忽，我有几根头发没能躲过这些古怪生物所发出的那股——天知道是什么——邪祟之力的影响。直到今天，那里还留着一撮枯白的小块。
 
 ===Original===
 It was not for a long time that the Atlanteans dared to open their door, and when at last a scout was sent forth he went amid hand-shakings and slaps on the back as one who does a gallant deed. His report was that all was clear, and soon joy had returned to the community, and this strange visitation seemed to have been forgotten. We only gathered from the word “Praxa,” repeated in various tones of horror, that this was the name of the creature. The only person who derived real joy from the incident was Professor Maracot, who could hardly be restrained from sallying out with a small net and a glass vase. “A new order of life, partly organic, partly gaseous, but clearly intelligent,” was his general comment. “A freak out of Hell,” was Scanlan’s less scientific description.
 
 ===Chinese===
-亚特兰蒂斯人过了好一阵子才敢打开大门。终于派出一名斥候时，他是被人们握着手、拍着背送出去的，仿佛要去完成一桩英勇的壮举。他回报说外面一切平安，于是欢乐很快又回到了这个社群，这场离奇的造访似乎也已被抛到脑后。我们只是从他们用各种惊恐的腔调反复念叨的"普拉克萨（Praxa）"一词里，听出这便是那生物的名字。此事中唯一真正乐在其中的，是马拉科特教授——他几乎按捺不住，想拿着一张小网、一只玻璃瓶就冲出去。"一种全新的生命形态，半为有机体，半为气态，却显然具有智能。"这是他的总体评语。"地狱里钻出来的怪物。"斯坎伦的描述便远没有那么科学了。
+
+亚特兰蒂斯人过了好一阵子才敢打开大门。终于派出一名斥候时，他是被人们握着手、拍着背送出去的，仿佛要去完成一桩英勇的壮举。他回报说外面一切平安，于是欢乐很快又回到了这个社群，这场离奇的造访似乎也已被抛到脑后。我们只是从他们用各种惊恐的腔调反复念叨的「普拉克萨（Praxa）」一词里，听出这便是那生物的名字。此事中唯一真正乐在其中的，是马拉科特教授——他几乎按捺不住，想拿着一张小网、一只玻璃瓶就冲出去。「一种全新的生命形态，半为有机体，半为气态，却显然具有智能。」这是他的总体评语。「地狱里钻出来的怪物。」斯坎伦的描述便远没有那么科学了。
 
 ===Original===
 Two days afterwards, when we were out on what we called a shrimping expedition, when we walked among the deep-sea foliage and captured in our hand-nets specimens of the smaller fish, we came suddenly upon the body of one of the coal-workers, who had no doubt been overtaken in his flight by these strange creatures. The glass bell had been broken—a matter which called for enormous strength, for this vitrine substance is extraordinarily tough, as you realized when you attempted to reach my first documents. The man’s eyes had been torn out, but otherwise he had been uninjured.
 
 ===Chinese===
-两天之后，我们外出进行一次所谓的"捕虾"远足——在深海的草木丛中穿行，用手抄网捕捉些小鱼的标本——忽然撞见一具煤矿工人的尸首，此人无疑是在奔逃时被那些古怪生物追上的。那琉璃潜水钟已被击碎——这需要极其惊人的力量，因为这种琉璃质地的物质异常坚韧，诸位当初费尽气力想打开我头一批文稿时所体会到的那样。这人的双眼被挖了去，除此之外倒没有别的损伤。
+
+两天之后，我们外出进行一次所谓的「捕虾」远足——在深海的草木丛中穿行，用手抄网捕捉些小鱼的标本——忽然撞见一具煤矿工人的尸首，此人无疑是在奔逃时被那些古怪生物追上的。那琉璃潜水钟已被击碎——这需要极其惊人的力量，因为这种琉璃质地的物质异常坚韧，诸位当初费尽气力想打开我头一批文稿时所体会到的那样。这人的双眼被挖了去，除此之外倒没有别的损伤。
 
 ===Original===
 “A dainty feeder!” said the Professor after our return. “There is a hawk parrot in New Zealand which will kill the lamb in order to get at a particular morsel of fat above the kidney. So this creature will slay the man for his eyes. In the heavens above and in the waters below Nature knows but one law, and it is, alas! remorseless cruelty.”
 
 ===Chinese===
-"嘴还挺刁！"我们回来后教授说，"新西兰有种啄羊鹦鹉，会为了取食羊羔腰子上方那一小块特别的肥肉而把整只羊羔杀死。这生物也一样，为了那双眼睛而把整个人杀掉。九天之上、四海之下，大自然只认一条法则，而这条法则，唉！便是毫无怜悯的残忍。"
+
+「嘴还挺刁！」我们回来后教授说，「新西兰有种啄羊鹦鹉，会为了取食羊羔腰子上方那一小块特别的肥肉而把整只羊羔杀死。这生物也一样，为了那双眼睛而把整个人杀掉。九天之上、四海之下，大自然只认一条法则，而这条法则，唉！便是毫无怜悯的残忍。」
 
 ===Original===
 We had many examples of that terrible law down there in the depths of the ocean. I can remember, for example, that many times we observed a curious groove upon the soft bathybian mud, as if a barrel had been rolled along it. We pointed it out to our Atlantean companions, and when we could interrogate them we tried to get from them some account of what this creature could be. As to its name our friends gave some of those peculiar clicking sounds which come into the Atlantean speech, and which cannot be reproduced either by the European tongue or by the European alphabet. *Krixchok* is, perhaps, an approximation to it. But as to its appearance we could always in such cases make use of the Atlantean thought reflector by which our friends were able to give a very clear vision of whatever was in their own minds. By this means they conveyed to us a picture of a very strange marine creature which the Professor could only classify as a gigantic sea slug. It seemed to be of great size, sausage shaped with eyes at the ends of stems, and a thick coating of coarse hair or bristles. When showing this apparition, our friends by their gestures expressed the greatest horror and repulsion.
@@ -124,7 +129,8 @@ It is at such times, when we are in the immediate presence of death, that the gr
 But it was not to be. One would think that our glass coverings excluded sounds, but as a matter of fact the throb of certain air vibrations penetrated them easily, or by their impact started similar vibrations within. There was a loud beat, a reverberating clang, like that of a distant gong. I had no idea what it might mean, but my companion was in no doubt. Still holding my hand, she rose from our shelter, and after listening intently she crouched down and began to make her way against the storm. It was a race against death, for every instant the terrible oppression on my chest became more unbearable. I saw her dear face peering most anxiously into mine, and I staggered on in the direction to which she led me. Her appearance and her movements showed that her oxygen supply was less exhausted than mine. I held on as long as Nature would allow, and then suddenly everything swam around me. I threw out my arms and fell senseless upon the soft ocean floor.
 
 ===Chinese===
-可死神终究没有得逞。人们大概会以为，我们那琉璃的外罩隔绝了一切声响，但实际上，某些空气振动的颤动，要么能轻而易举地穿透它们，要么便凭着撞击，在钟内激起同样的振动。只听得"咚"的一声巨响，一声悠长的回荡的铿锵，仿佛远处一口大锣。我不知道这意味着什么，可我的女伴却毫不含糊。她依旧握着我的手，从我们藏身的地方站起身来，凝神倾听片刻之后，便猫下腰，逆着风暴向前摸去。这是一场与死神赛跑，因为胸膛上那可怖的压迫感，每一刻都变得更加难以忍受。我看见她那张亲爱的脸，正满怀焦虑地端详着我，我便踉踉跄跄地顺着她引领的方向往前挪。她的神情和举止表明，她的氧气远没有我耗得那样彻底。我撑了又撑，直到天赋的体力再不容我支撑，忽然间，一切都在我眼前旋转起来。我张开双臂，一头栽倒在松软的洋底，人事不省。
+
+可死神终究没有得逞。人们大概会以为，我们那琉璃的外罩隔绝了一切声响，但实际上，某些空气振动的颤动，要么能轻而易举地穿透它们，要么便凭着撞击，在钟内激起同样的振动。只听得「咚」的一声巨响，一声悠长的回荡的铿锵，仿佛远处一口大锣。我不知道这意味着什么，可我的女伴却毫不含糊。她依旧握着我的手，从我们藏身的地方站起身来，凝神倾听片刻之后，便猫下腰，逆着风暴向前摸去。这是一场与死神赛跑，因为胸膛上那可怖的压迫感，每一刻都变得更加难以忍受。我看见她那张亲爱的脸，正满怀焦虑地端详着我，我便踉踉跄跄地顺着她引领的方向往前挪。她的神情和举止表明，她的氧气远没有我耗得那样彻底。我撑了又撑，直到天赋的体力再不容我支撑，忽然间，一切都在我眼前旋转起来。我张开双臂，一头栽倒在松软的洋底，人事不省。
 
 ===Original===
 When I came to myself I was lying on my own couch inside the Atlantean Palace. The old yellow-clad priest was standing beside me, a phial of some stimulant in his hand. Maracot and Scanlan, with distressed faces, were bending over me, while Mona knelt at the bottom of the bed with tender anxiety upon her features. It seems that the brave girl had hastened on to the community door, from which on occasions of this sort it was the custom to beat a great gong as a guide to any wanderers who might be lost. There she had explained my position and had guided back the rescue party, including my two comrades who had brought me back in their arms. Whatever I may do in life, it is truly Mona who will do it, for that life has been a gift from her.
@@ -142,13 +148,15 @@ Now that by a miracle she has come to join me in the upper world, the human worl
 He had smiled gently over our love affair—smiled with the indulgent, half-amused air of one who sees that come to pass which he had already anticipated. Then one day he led me aside and in his own chamber he placed that silver screen upon which his thoughts and knowledge could be reflected. Never while the breath of life is in my body can I forget that which he showed me—and her. Seated side by side, our hands clasped together, we watched entranced while the pictures flickered up before our eyes, formed and projected by that racial memory of the past which these Atlanteans possess.
 
 ===Chinese===
-对于我们这段情缘，他曾含笑——带着那种宽容的、半是好笑的神气，仿佛看见一桩自己早已料到的事终于发生了似的。后来有一天，他把我领到一旁，在他自己的寝屋里，他架起了那面银幕，他的思想与所知，都能投射其上。只要我身上还有一口气在，我便永远忘不了他展示给我——展示给"我们"——的那一切。我们并肩坐着，手紧紧握在一起，看得如痴如醉：一幅幅画面在我们眼前明灭闪烁，它们是由亚特兰蒂斯人所独有的那种族记忆——对往昔的记忆——所形成、所投射出来的。
+
+对于我们这段情缘，他曾含笑——带着那种宽容的、半是好笑的神气，仿佛看见一桩自己早已料到的事终于发生了似的。后来有一天，他把我领到一旁，在他自己的寝屋里，他架起了那面银幕，他的思想与所知，都能投射其上。只要我身上还有一口气在，我便永远忘不了他展示给我——展示给「我们」——的那一切。我们并肩坐着，手紧紧握在一起，看得如痴如醉：一幅幅画面在我们眼前明灭闪烁，它们是由亚特兰蒂斯人所独有的那种族记忆——对往昔的记忆——所形成、所投射出来的。
 
 ===Original===
 There was a rocky peninsula jutting out into a lovely blue ocean. I may not have told you before that in these thought cinemas, if I may use the expression, colour is produced as well as form. On this headland was a house of quaint design, wide-spread, red-roofed, white-walled, and beautiful. A grove of palm trees surrounded it. In this grove there appeared to be a camp, for we could see the white sheen of tents and here and there the glimmer of arms as of some sentinel keeping ward. Out of this grove there walked a middle-aged man clad in mail armour, with a round light shield on his arm. He carried something in his other hand, but whether sword or javelin I could not see. He turned his face towards us once, and I saw at once that he was of the same breed as the Atlantean men who were around me. Indeed, he might have been the twin brother of Manda, save that his features were harsh and menacing—a brute man, but one who was brutal not from ignorance but from the trend of his own nature. The brute and the brain are surely the most dangerous of all combinations. In this high forehead and sardonic, bearded mouth one sensed the very essence of evil. If this were indeed some previous incarnation of Manda himself, and by his gestures he seemed to wish us to understand that it was, then in soul, if not in mind, he has risen far since then.
 
 ===Chinese===
-一座岩石半岛，伸进一片可爱的蓝色大海之中。我先前也许没有告诉过你：在这些"思想影戏"（thought cinemas）里——如果可以这么说的话——既有形，亦有色。这海角之上，矗立着一座式样古雅的宅邸，舒展宽阔，红顶白墙，极是美丽。宅子四周环绕着一片棕榈树林。这片林子里似乎驻扎着一个营寨，因为我们看得见帐篷的白色光泽，还有此处彼处兵器的微光——像是某位放哨的卫兵。从这片林子里，走出一个中年男子，身披锁子甲，臂上挽着一面轻巧的圆盾。他另一只手里拿着什么东西，但究竟是剑还是标枪，我看不分明。他有一次把脸转向我们，我一眼便看出，他与我周围的那些亚特兰蒂斯男子乃是同一种血脉。说实话，他简直可以是曼达的孪生兄弟，只不过他的五官粗厉而带着凶相——一个粗暴的人，然而他的粗暴并非出于无知，而是出于他天性本身的取向。残暴与头脑结合在一起，无疑是世间最为危险的组合。在那高高的前额和那张冷嘲的、生着胡须的嘴里，人们嗅得出十足的邪恶气息。倘若这果真是曼达本人某一前世——而以他的手势看，他似乎正是要我们明白这一点——那么自那以后，纵然心智上未必，他在灵魂上已升华得极远了。
+
+一座岩石半岛，伸进一片可爱的蓝色大海之中。我先前也许没有告诉过你：在这些「思想影戏」（thought cinemas）里——如果可以这么说的话——既有形，亦有色。这海角之上，矗立着一座式样古雅的宅邸，舒展宽阔，红顶白墙，极是美丽。宅子四周环绕着一片棕榈树林。这片林子里似乎驻扎着一个营寨，因为我们看得见帐篷的白色光泽，还有此处彼处兵器的微光——像是某位放哨的卫兵。从这片林子里，走出一个中年男子，身披锁子甲，臂上挽着一面轻巧的圆盾。他另一只手里拿着什么东西，但究竟是剑还是标枪，我看不分明。他有一次把脸转向我们，我一眼便看出，他与我周围的那些亚特兰蒂斯男子乃是同一种血脉。说实话，他简直可以是曼达的孪生兄弟，只不过他的五官粗厉而带着凶相——一个粗暴的人，然而他的粗暴并非出于无知，而是出于他天性本身的取向。残暴与头脑结合在一起，无疑是世间最为危险的组合。在那高高的前额和那张冷嘲的、生着胡须的嘴里，人们嗅得出十足的邪恶气息。倘若这果真是曼达本人某一前世——而以他的手势看，他似乎正是要我们明白这一点——那么自那以后，纵然心智上未必，他在灵魂上已升华得极远了。
 
 ===Original===
 As he approached the house, we saw in the picture that a young woman came out to meet him. She was clad as the old Greeks were clad, in a long clinging white garment, the simplest and yet the most beautiful and dignified dress that woman has ever yet devised. Her manner as she approached the man was one of submission and reverence—the manner of a dutiful daughter to a father. He repulsed her savagely, however, raising his hand as if to strike her. As she shrank back from him, the sun lit up her beautiful, tearful face and I saw that it was my Mona.
@@ -172,7 +180,8 @@ Yes, I, Cyrus Headley, now of New York and of Oxford; I, the latest product of m
 Now the boat had touched the shore, and out of the bushes above there had come a glimmering white figure. My arms were outstretched to enfold it. After one hurried embrace I had half lifted, half carried her into the boat. But now there was a sudden alarm. With frantic gestures I beckoned to the rowers to push out. It was too late. Men swarmed out of the bushes. Eager hands seized the side of the boat. In vain I tried to beat them off. An axe gleamed in the air and crashed down upon my head. I fell forward dead upon the lady bathing her white robe in my blood. I saw her screaming, wild-eyed and open-mouthed, while her father dragged her by her long black hair from underneath my body. Then the curtain closed down.
 
 ===Chinese===
-这时船已靠岸，从上方的灌木丛中，走出来一个莹白的身影。我张开双臂，将她拥入怀中。匆匆一拥之后，我半抱半扶地将她送上了船。可就在这时，忽然响起了警报。我手忙脚乱地打着手势，催促桨手把船撑出去。已经太迟了。人们从灌木丛里蜂拥而出。急切的手抓住了船舷。我拼命想把她们打退，徒劳无功。一柄斧头在空中一闪，重重地劈在我的头上。我向前栽倒，死在了那位女子身上，用我的血染红了她的白袍。我看见她尖叫着，双目圆睁，张大了嘴，而她的父亲则揪住她长长的黑发，把她从我的身下拖了出去。然后，大幕落下了。
+
+这时船已靠岸，从上方的灌木丛中，走出来一个莹白的身影。我张开双臂，将她拥入怀中。匆匆一拥之后，我半抱半扶地将她送上了船。可就在这时，忽然响起了警报。我手忙脚乱地打着手势，催促桨手把船撑出去。已经太迟了。人们从灌木丛里蜂拥而出。急切的手抓住了船舷。我拼命想把他们打退，徒劳无功。一柄斧头在空中一闪，重重地劈在我的头上。我向前栽倒，死在了那位女子身上，用我的血染红了她的白袍。我看见她尖叫着，双目圆睁，张大了嘴，而她的父亲则揪住她长长的黑发，把她从我的身下拖了出去。然后，大幕落下了。
 
 ===Original===
 Once again a picture flickered up upon the silver screen. It was inside the house of refuge which had been built by the wise Atlantean for a place of refuge on the day of doom—that very house in which we now stood. I saw its crowded, terrified inmates at the moment of the catastrophe. Then I saw my Mona once again, and there also was her father who had learned better and wiser ways so that he was now included among those who might be saved. We saw the great hall rocking like a ship in a storm, while the awestruck refugees clung to the pillars or fell upon the floor. Then we saw the lurch and fall as it descended through the waves. Once more the scene died away, and Manda turned smiling to show that all was over.
@@ -196,7 +205,8 @@ This newfound and delightful relationship of mine may have saved us all a little
 One morning, if such a term can be used where the time of day could only be judged by our occupations, the Professor and I were seated in our large common room. He had fitted one corner of it as a laboratory and was busily engaged in dissecting a gastrostomus which he had netted the day before. On his table were scattered a litter of amphipods and copepods with specimens of Valella, Ianthina, Physalia, and a hundred other creatures whose smell was by no means as attractive as their appearance. I was seated near him studying an Atlantean grammar, for our friends had plenty of books, printed in curious right to left fashion upon what I thought was parchment but which proved to be the bladders of fishes, pressed and preserved. I was bent on getting the key which would unlock all this knowledge, and therefore I spent much of my time over the alphabet and the elements of the language.
 
 ===Chinese===
-一天早晨——倘若在这个只能凭着我们的活计来判断时辰的地方，还能用"早晨"这个词的话——教授和我正坐在我们那间宽敞的公共休息室里。他已在屋子的一角布置出一小间实验室，正忙着解剖一条前一天网到的囊鳃鳗。他桌上散乱着一堆端足类和桡足类，还有帆水母（Valella）、紫螺（Ianthina）、僧帽水母（Physalia）以及上百种其他生物的标本，它们的气味可远远不及它们的外表那样讨人喜欢。我坐在他旁边，研读着一本亚特兰蒂斯语法书——因为我们的朋友有的是书，以一种古怪的从右向左的方式印在一种我原以为是羊皮纸、后来才知道是经过压榨和保存的鱼鳔之上。我一心想要找到那把开启这一切知识宝藏的钥匙，因此把许多时间都花在了字母表和这门语言的基本要素上。
+
+一天早晨——倘若在这个只能凭着我们的活计来判断时辰的地方，还能用「早晨」这个词的话——教授和我正坐在我们那间宽敞的公共休息室里。他已在屋子的一角布置出一小间实验室，正忙着解剖一条前一天网到的囊鳃鳗。他桌上散乱着一堆端足类和桡足类，还有帆水母（Valella）、紫螺（Ianthina）、僧帽水母（Physalia）以及上百种其他生物的标本，它们的气味可远远不及它们的外表那样讨人喜欢。我坐在他旁边，研读着一本亚特兰蒂斯语法书——因为我们的朋友有的是书，以一种古怪的从右向左的方式印在一种我原以为是羊皮纸、后来才知道是经过压榨和保存的鱼鳔之上。我一心想要找到那把开启这一切知识宝藏的钥匙，因此把许多时间都花在了字母表和这门语言的基本要素上。
 
 ===Original===
 Suddenly, however, our peaceful pursuits were rudely interrupted by an extraordinary procession which rushed into the room. First came Bill Scanlan, very red and excited, one arm waving in the air, and, to our amazement, a plump and noisy baby under the other. Behind him was Berbix, the Atlantean engineer who had helped Scanlan to erect the wireless receiver. He was a large stout jovial man as a rule, but now his big fat face was convulsed with grief. Behind him again was a woman whose straw-coloured hair and blue eyes showed that she was no Atlantean but one of the subordinate race which we traced to the ancient Greeks.
@@ -212,11 +222,12 @@ Suddenly, however, our peaceful pursuits were rudely interrupted by an extraordi
 “It’s like this, boss. Here ha! a baby come along. It seems the folk here don’t want a breed of that sort nohow, and the Priests are out to offer up the baby to that darn image down yonder. The chief high muck-a-muck got hold of the baby and was sailin’ off with it but Berbix yanked it away, and I threw him down on his ear-hole, and now the whole pack are at our heels and—”
 
 ===Chinese===
-"你瞧，老板，"激动的斯坎伦嚷道，"这位老兄伯布里克斯，那可是个地道的好伙计，这会儿急得快疯了，他娶的这娘们儿也一样。我琢磨着，该咱们出头替他们讨个公道了。据我所知，她的处境就跟咱美国南方那种最受欺负的有色人一样，他当初开口向她求婚，那可是冒了天大的险，可我寻思这是他自个儿的事儿，跟咱们不相干。"
 
-"那当然是他自个儿的事儿，"我说，"你到底是中了什么邪了，斯坎伦？"
+「你瞧，老板，」激动的斯坎伦嚷道，「这位老兄伯布里克斯，那可是个地道的好伙计，这会儿急得快疯了，他娶的这娘们儿也一样。我琢磨着，该咱们出头替他们讨个公道了。据我所知，她的处境就跟咱美国南方那种最受欺负的有色人一样，他当初开口向她求婚，那可是冒了天大的险，可我寻思这是他自个儿的事儿，跟咱们不相干。」
 
-"是这么回事，老板。好家伙！冒出个娃娃来了。看来这地方的人说什么也不想要这种混血的后代，那帮祭司正打算把这娃娃献祭给下头那尊该死的神像。那个大头头一把抢过娃娃，正要把它抱走，伯布里克斯一把夺了回来，我又把那家伙摔了个狗吃屎，现在这一整窝人都追在我们屁股后头，而且——"
+「那当然是他自个儿的事儿，」我说，「你到底是中了什么邪了，斯坎伦？」
+
+「是这么回事，老板。好家伙！冒出个娃娃来了。看来这地方的人说什么也不想要这种混血的后代，那帮祭司正打算把这娃娃献祭给下头那尊该死的神像。那个大头头一把抢过娃娃，正要把它抱走，伯布里克斯一把夺了回来，我又把那家伙摔了个狗吃屎，现在这一整窝人都追在我们屁股后头，而且——」
 
 ===Original===
 Scanlan got no further with his explanation, for there was a shouting and a rush of feet in the passage, our door was flung open, and several of the yellow-clad attendants of the Temple rushed into the room. Behind them, fierce and austere, came the high-nosed formidable Priest. He beckoned with his hand, and his servants rushed forward to seize the child. They halted, however, in indecision as they saw Scanlan throw the baby down among the specimens on the table behind him, and pick up a pike with which he confronted his assailants. They had drawn their knives, so I also ran with a pike to Scanlan’s aid, while Berbix did the same. So menacing were we that the Temple servants shrank back and things seemed to have come to a deadlock.
@@ -224,9 +235,10 @@ Scanlan got no further with his explanation, for there was a shouting and a rush
 “Mr. Headley, sir, you speak a bit of their lingo,” cried Scanlan. “Tell them there ain’t no soft pickings here. Tell them we ain’t givin’ away no babies this morning, thank you. Tell them there will be such a rough house as they never saw if they don’t vamose the ranche. There now, you asked for it and you’ve got it good and plenty and I wish you joy.”
 
 ===Chinese===
+
 斯坎伦的解释没能再说下去，因为过道里响起一片叫嚷和杂沓的脚步声，我们的房门被猛地推开，几名身披黄袍的神庙侍从冲了进来。他们身后，跟着那位高鼻梁、令人生畏的祭司，神情凶狠而冷峻。他一抬手示意，他的手下便扑上来要抢孩子。然而他们一见斯坎伦把婴孩往身后桌上一堆标本里一放，又抄起一杆长矛与袭击者对峙，便犹犹豫豫地停了下来。他们已经拔出了刀，于是我也抓起一杆长矛赶去帮斯坎伦，伯布里克斯也照样做了。我们这副剑拔弩张的架势，把那几个神庙侍从逼得直往后缩，事情似乎陷入了僵局。
 
-"黑德利先生，您会说他们几句土话，"斯坎伦喊道，"您去跟他们说，今儿个这儿可没软柿子捏。您去跟他们说，今儿早上我们一个娃娃也不给，谢谢了。您去跟他们说，他们要是不赶紧从这儿滚蛋，可就有场他们从没见过的好戏看了。好了，他们自找的，这下可够他们受的，我祝他们玩得痛快。"
+「黑德利先生，您会说他们几句土话，」斯坎伦喊道，「您去跟他们说，今儿个这儿可没软柿子捏。您去跟他们说，今儿早上我们一个娃娃也不给，谢谢了。您去跟他们说，他们要是不赶紧从这儿滚蛋，可就有场他们从没见过的好戏看了。好了，他们自找的，这下可够他们受的，我祝他们玩得痛快。」
 
 ===Original===
 The latter part of Scanlan’s speech was caused by the fact that Dr. Maracot had suddenly plunged the scalpel with which he was performing his dissection into the arm of one of the attendants who had crept round and had raised his knife to stab Scanlan. The man howled and danced about in fear and pain while his comrades, incited by the old Priest, prepared to make a rush. Heaven only knows what would have happened if Manda and Mona had not entered the room. He stared with amazement at the scene and asked a number of eager questions of the High Priest. Mona had come over to me, and with a happy inspiration I picked up the baby and placed it in her arms, where it settled down and cooed most contentedly.
@@ -252,21 +264,22 @@ Manda’s brow was overcast and it was clear that he was greatly puzzled what to
 “I hope not. He said he would do all he could with the Council. But it will be a week or two before they meet. So it’s safe up to then, and who knows what may happen in the meantime.”
 
 ===Chinese===
+
 曼达眉头紧锁，显然他十分为难，不知该如何处置。他把那祭司和他的一众爪牙打发回神庙，接着便作了长长一番解释，其中我只能听懂一部分，再转告给我的同伴。
 
-"你得把娃娃交出来，"我对斯坎伦说。
+「你得把娃娃交出来，」我对斯坎伦说。
 
-"交出来！没门儿，先生。想都别想！"
+「交出来！没门儿，先生。想都别想！」
 
-"这位女士会照看这对母子。"
+「这位女士会照看这对母子。」
 
-"那另当别论。要是莫娜小姐肯接手，我就放心了。可要是那个混账神棍——"
+「那另当别论。要是莫娜小姐肯接手，我就放心了。可要是那个混账神棍——」
 
-"不，不，他插不了手。这事要交由议事会裁决。事情很棘手，因为我听曼达的意思，那祭司的做法是合乎他的权限的，而且这是本国一项古老的定制。他说，要是中间夹杂着各种各样不上不下的人，他们就永远没法把上等种族和下等种族区分开来。要是生下了孩子，就必须得死。这就是他们的律法。"
+「不，不，他插不了手。这事要交由议事会裁决。事情很棘手，因为我听曼达的意思，那祭司的做法是合乎他的权限的，而且这是本国一项古老的定制。他说，要是中间夹杂着各种各样不上不下的人，他们就永远没法把上等种族和下等种族区分开来。要是生下了孩子，就必须得死。这就是他们的律法。」
 
-"反正这娃娃不会死。"
+「反正这娃娃不会死。」
 
-"但愿不会。他说他会尽力在议事会上周旋。可议事会要一两个星期后才开会。在那之前娃娃是安全的，至于这期间会发生什么，谁知道呢。"
+「但愿不会。他说他会尽力在议事会上周旋。可议事会要一两个星期后才开会。在那之前娃娃是安全的，至于这期间会发生什么，谁知道呢。」
 
 ===Original===
 Yes, who knew what might happen. Who could have dreamed what did happen. Out of this is fashioned the next chapter of our adventures.

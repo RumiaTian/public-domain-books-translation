@@ -78,13 +78,14 @@ At length silence and loneliness became unendurable. She called Pétronelle, and
 "Yes; I heard him tell Madame Déroulède last night that he was lodging with a provincial named Brogard at the Sign of the Cruche Cassée. I'll go seek him, Pétronelle; I am sure he will help me. The English are so resourceful and practical. He'll get us our passports, I know, and advise us as to the best way to proceed. Do you stay here and get all our things ready. I'll not be long."
 
 ===Chinese===
+
 「要是能到得了的话！」可怜的佩特罗内勒叹道，「我们的钱少得可怜，*ma chérie*（我亲爱的），又没有护照。你想过向德鲁莱德先生去讨吗？」
 
 「不，不，」朱丽叶特慌忙接口，「护照我自有办法，佩特罗内勒。珀西·布莱克尼爵士（Sir Percy Blakeney）是英国人，他会告诉我该怎么办的。」
 
 「你知道他住在哪儿吗，我的宝贝？」
 
-「知道；昨天夜里我听见他对德鲁莱德夫人说，他正寄宿在一个名叫布罗加（Brogard）的外省人开的「破壶」客栈（Sign of the Cruche Cassée）里。我去找他，佩特罗内勒；我敢肯定他会帮我。英国人办法多，又讲实际。他会替我们弄到护照的，我知道，还会指点我们最好的走法。你留在这儿，把我们的东西都收拾好。我不会去很久的。」
+「知道；昨天夜里我听见他对德鲁莱德夫人说，他正寄宿在一个名叫布罗加（Brogard）的外省人开的『破壶』客栈（Sign of the Cruche Cassée）里。我去找他，佩特罗内勒；我敢肯定他会帮我。英国人办法多，又讲实际。他会替我们弄到护照的，我知道，还会指点我们最好的走法。你留在这儿，把我们的东西都收拾好。我不会去很久的。」
 
 ===Original===
 She took up a cloak and hood, and, throwing them over her arm, she slipped out of the room.

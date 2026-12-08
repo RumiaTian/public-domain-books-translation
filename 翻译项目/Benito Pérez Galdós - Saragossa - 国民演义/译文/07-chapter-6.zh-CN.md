@@ -14,15 +14,16 @@ We all looked at the spot indicated, an edifice of huge dimensions which arose a
 In our position we were all prepared for an energetic defence. In the redoubt del Pilar, in the battery of Los Mártires, in the tower of Del Pino, the same as in the Trinitarios, the artillery stood guard with burning matches, and the infantry waited behind the parapets in positions that seemed to us quite secure, ready to fire if any columns should attempt to assault us. It was cold, and most of us were shivering. One might almost have believed that it was from fear; but no, it was cold, and anybody who had said the contrary would have lied.
 
 ===Chinese===
+
 法军以极猛的攻势扑向托雷罗（Torrero）的筑垒阵地。据守这些阵地的一万人马，由唐·费利佩·圣马尔奇（Don Philip Saint March）与奥尼尔（O'Neill）两位功勋卓著的将领统率。波旁义勇军、卡斯蒂利亚义勇军、塞戈尔维诺（Campo Segorbino）义勇军、阿利坎特义勇军与索里亚义勇军，费尔南多七世（Fernando VII）神枪手，穆尔西亚团，还有别的我已记不起来的队伍，一齐开火应战。我们从洛斯·马尔蒂雷斯（Los Mártires）棱堡上望见战斗开场，望见沿运河一线铺开、侧击托雷罗的法军纵队。燧发枪手的火力持续了一阵，但这一仗拖不了多久，因为不把左近几处一并占领筑垒——如布埃纳维斯塔（Buena Vista）、卡萨布兰卡（Casa Blanca）和运河水库——这一点便守不住。饶是如此，我军仍从容不迫、井然有序地缓缓撤退，取道美洲桥（Puente de América）退过河去，将火炮全数携走，只撇下一门——那门炮已被敌军炮火打瘫。正当此时，我们听得一阵巨响，远远传荡开去；这边炮火既几乎停歇，我们猜想城外又开了一场战斗。
 
-“那边是准将唐·何塞·曼索（Don José Manso），”奥古斯丁对我说，“带着阿拉贡瑞士团——由唐·马里亚诺·沃克（Don Mariano Walker）统领——还有韦斯卡（Huesca）义勇军，首领是唐·佩德罗·比利亚坎普（Don Pedro Villacampa），再加加泰罗尼亚义勇军，以及别的好几支骁勇的队伍。可我们呢，倒手挽着手在这儿干瞧！这一侧的战事看来差不多收场了。今天法国人得了托雷罗，也就该知足了。”
+「那边是准将唐·何塞·曼索（Don José Manso），」奥古斯丁对我说，「带着阿拉贡瑞士团——由唐·马里亚诺·沃克（Don Mariano Walker）统领——还有韦斯卡（Huesca）义勇军，首领是唐·佩德罗·比利亚坎普（Don Pedro Villacampa），再加加泰罗尼亚义勇军，以及别的好几支骁勇的队伍。可我们呢，倒手挽着手在这儿干瞧！这一侧的战事看来差不多收场了。今天法国人得了托雷罗，也就该知足了。」
 
-“要么是我大错特错，”我答道，“要么就是他们眼下要来进攻圣何塞（San José）了。”
+「要么是我大错特错，」我答道，「要么就是他们眼下要来进攻圣何塞（San José）了。」
 
 我们大伙儿都朝他所指的地方望去：那是一座体量巨大的建筑，矗立在我们左手边，隔着韦尔瓦河的河谷与克马达门（Puerta Quemada）相望。
 
-“雷诺瓦莱斯在那儿，”奥古斯丁说——“那位英勇的唐·马里亚诺·雷诺瓦莱斯（Don Mariano Renovales），上一次围城中大放异彩的，如今统率着奥里韦拉与瓦伦西亚的部队。”
+「雷诺瓦莱斯在那儿，」奥古斯丁说——「那位英勇的唐·马里亚诺·雷诺瓦莱斯（Don Mariano Renovales），上一次围城中大放异彩的，如今统率着奥里韦拉与瓦伦西亚的部队。」
 
 在我们据守的阵地上，人人都作好了奋力防御的准备。皮拉尔棱堡里、洛斯·马尔蒂雷斯炮台上、皮诺塔上，同三一会修道院里一样，炮兵燃着火绳守在炮位上，步兵候在胸墙背后——那些位置在我们看来颇为牢靠——只待敌军纵队胆敢来攻，便开火痛击。天气很冷，我们大多数人都直打哆嗦。人家几乎要当那是吓出来的；才不是呢，就是冻的，谁要是说句相反的话，那便是撒谎。
 
@@ -50,11 +51,12 @@ Meanwhile they attacked us yonder to occupy the attention of the crowd on this s
 And while we were saying this, the French sent us some balls to show us that we must stay where we were. Fortunately Saragossa had enough people within her walls, and could readily assist and support all parts.
 
 ===Chinese===
-“城背后那头一定是吃紧了，”奥古斯丁说。
+
+「城背后那头一定是吃紧了，」奥古斯丁说。
 
 原来他们是在那一头攻打我们，好牵制住河这一岸人群的注意。第一次围城时，他们使的也是这一手。
 
-“*Al arrabal, al arrabal!*”便是我们的呐喊——“到城郊去！”
+「*Al arrabal, al arrabal!*」便是我们的呐喊——「到城郊去！」
 
 我们正这么喊着，法军便赏了我们几发炮弹，教我们明白还是乖乖待在原地的好。所幸萨拉戈萨城墙之内人手充足，无论哪一头告急，都能从容驰援、处处接应。
 

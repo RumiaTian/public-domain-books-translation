@@ -134,7 +134,7 @@ The motion at one moment looks as if it would be carried with acclamations; afte
 
 ===Chinese===
 
-这动议一时之间眼看便要在欢呼喝彩中通过了；果真通过，罗伯斯庇尔的凯旋便要升到封神的高度。忽然间，不谐之音起；继而是屏息；是死寂。宏伟的议会像一块戛然不应的共鸣板。有什么东西把欢呼变成了窃窃低语，又变成了沉默。共鸣板发出了不谐和的音。塔利安公民（citizen Tallien）要求“缓印这篇演说”，并且一针见血地质问道：
+这动议一时之间眼看便要在欢呼喝彩中通过了；果真通过，罗伯斯庇尔的凯旋便要升到封神的高度。忽然间，不谐之音起；继而是屏息；是死寂。宏伟的议会像一块戛然不应的共鸣板。有什么东西把欢呼变成了窃窃低语，又变成了沉默。共鸣板发出了不谐和的音。塔利安公民（citizen Tallien）要求「缓印这篇演说」，并且一针见血地质问道：
 
 ===Original===
 
@@ -142,7 +142,7 @@ The motion at one moment looks as if it would be carried with acclamations; afte
 
 ===Chinese===
 
-“这个国民公会里的言论自由，都到哪儿去了？”
+「这个国民公会里的言论自由，都到哪儿去了？」
 
 ===Original===
 
@@ -200,7 +200,7 @@ Tallien is there, pale, resolute, the fire of his hatred kept up by anxiety for 
 
 ===Chinese===
 
-“警务专员（Commissary of Police）刚刚离开我，”特蕾莎写道，“他来告诉我，明天我就得站到法庭跟前去了。这就意味着断头台。而我，还当您是个*男子汉*……！”
+「警务专员（Commissary of Police）刚刚离开我，」特蕾莎写道，「他来告诉我，明天我就得站到法庭跟前去了。这就意味着断头台。而我，还当您是个男子汉……！」
 
 ===Original===
 
@@ -216,7 +216,7 @@ St. Just on this occasion is the first to mount the tribune; and Robespierre, t
 
 ===Chinese===
 
-这一回，圣茹斯特（St. Just）第一个登上讲坛；罗伯斯庇尔——活脱脱是那贪馋嗜血、致人死命的“复仇”的化身——默然伫立在一旁。整个下午和黄昏，他都是在雅各宾俱乐部（the Jacobins’ Club）的朋友们中间度过的；在那里，他吐出的每一个字都赢得震耳欲聋的掌声，对他的敌人则燃烧着狂暴的怒火。
+这一回，圣茹斯特（St. Just）第一个登上讲坛；罗伯斯庇尔——活脱脱是那贪馋嗜血、致人死命的「复仇」的化身——默然伫立在一旁。整个下午和黄昏，他都是在雅各宾俱乐部（the Jacobins’ Club）的朋友们中间度过的；在那里，他吐出的每一个字都赢得震耳欲聋的掌声，对他的敌人则燃烧着狂暴的怒火。
 
 ===Original===
 
@@ -256,7 +256,7 @@ Ten minutes﻿ ﻿… less﻿ ﻿… and the whole course of the world’s h
 
 ===Chinese===
 
-“公民们，”他呼喊道，“我要求真相！让我们把那道帷幕扯下来吧——真正的阴谋家和叛徒们，正潜藏在那后面！”
+「公民们，」他呼喊道，「我要求真相！让我们把那道帷幕扯下来吧——真正的阴谋家和叛徒们，正潜藏在那后面！」
 
 ===Original===
 
@@ -264,7 +264,7 @@ Ten minutes﻿ ﻿… less﻿ ﻿… and the whole course of the world’s h
 
 ===Chinese===
 
-“是的，是的！真相！我们要真相！”一百个声音——不止四十个——把这片回声高高扬起。
+「是的，是的！真相！我们要真相！」一百个声音——不止四十个——把这片回声高高扬起。
 
 ===Original===
 
@@ -280,7 +280,7 @@ The mutiny is on the verge of becoming open revolt, is that already, perhaps. It
 
 ===Chinese===
 
-“公民们！”这回轮到他雷鸣般怒吼了。“方才我恳求过你们，去扯开那道叛徒们潜藏其后的帷幕。好——帷幕已经扯裂了。倘若此刻你们不敢向暴君下手，那么，敢下手的就该是我了！”说着，他从外衣底下抽出一柄匕首，高高举过头顶。“倘若你们没有胆量出击，”他大喊道，“我就把这柄匕首捅进他的心窝！”
+「公民们！」这回轮到他雷鸣般怒吼了。「方才我恳求过你们，去扯开那道叛徒们潜藏其后的帷幕。好——帷幕已经扯裂了。倘若此刻你们不敢向暴君下手，那么，敢下手的就该是我了！」说着，他从外衣底下抽出一柄匕首，高高举过头顶。「倘若你们没有胆量出击，」他大喊道，「我就把这柄匕首捅进他的心窝！」
 
 ===Original===
 
@@ -288,7 +288,7 @@ His words, that gleaming bit of steal, fan the spark into a flame. Within a few 
 
 ===Chinese===
 
-他的话语，加上那一小片寒光闪闪的钢铁，把火星扇成了烈焰。不出几秒钟，七百个嗓音齐声呐喊：“打倒暴君！”臂膀挥舞着，双手狂热而亢奋地比画着。只有寥寥几个人高呼：“看哪，布鲁图斯（Brutus）的匕首！”其余所有人都以“暴政！”“阴谋！”回敬，还爆出一片“*自由万岁！（Vive la Liberté!）*”的呼声。
+他的话语，加上那一小片寒光闪闪的钢铁，把火星扇成了烈焰。不出几秒钟，七百个嗓音齐声呐喊：「打倒暴君！」臂膀挥舞着，双手狂热而亢奋地比画着。只有寥寥几个人高呼：「看哪，布鲁图斯（Brutus）的匕首！」其余所有人都以「暴政！」「阴谋！」回敬，还爆出一片「自由万岁！（Vive la Liberté!）」的呼声。
 
 ===Original===
 
@@ -304,7 +304,7 @@ At this hour all is confusion and deafening uproar. In vain Robespierre tries to
 
 ===Chinese===
 
-“杀人犯们的议长，”那正在倾覆的暴君喊道，“我向你要求发言！”
+「杀人犯们的议长，」那正在倾覆的暴君喊道，「我向你要求发言！」
 
 ===Original===
 
@@ -312,7 +312,7 @@ But the bell goes jingling on, and Robespierre, choked with rage and terror, “
 
 ===Chinese===
 
-可铃声只是叮铃铃响个不停；罗伯斯庇尔叫狂怒与恐怖一齐噎住，据说“脸都憋青了”，一只手直摸向自己的喉咙。
+可铃声只是叮铃铃响个不停；罗伯斯庇尔叫狂怒与恐怖一齐噎住，据说「脸都憋青了」，一只手直摸向自己的喉咙。
 
 ===Original===
 
@@ -320,7 +320,7 @@ But the bell goes jingling on, and Robespierre, choked with rage and terror, “
 
 ===Chinese===
 
-“是丹东（Danton）的血噎住了你！”有人喊道。这句话，仿佛是朝那倒下的仇敌挥去的最后一击。紧接着，一位籍籍无名的议员开口了，道出了那句早已悬在人人唇边的话：
+「是丹东（Danton）的血噎住了你！」有人喊道。这句话，仿佛是朝那倒下的仇敌挥去的最后一击。紧接着，一位籍籍无名的议员开口了，道出了那句早已悬在人人唇边的话：
 
 ===Original===
 
@@ -328,7 +328,7 @@ But the bell goes jingling on, and Robespierre, choked with rage and terror, “
 
 ===Chinese===
 
-“我要求通过对罗伯斯庇尔的控告法令（decree of accusation）！”
+「我要求通过对罗伯斯庇尔的控告法令（decree of accusation）！」
 
 ===Original===
 
@@ -336,7 +336,7 @@ But the bell goes jingling on, and Robespierre, choked with rage and terror, “
 
 ===Chinese===
 
-“控告！”七百条喉咙一齐迸出。“控告法令！”
+「控告！」七百条喉咙一齐迸出。「控告法令！」
 
 ===Original===
 
@@ -352,4 +352,4 @@ Maximilien Robespierre﻿—erstwhile master of France﻿—is decreed *accused*
 
 ===Chinese===
 
-马克西米连·罗伯斯庇尔（Maximilien Robespierre）——法兰西昔日的主宰——经法令宣告为*被告*。
+马克西米连·罗伯斯庇尔（Maximilien Robespierre）——法兰西昔日的主宰——经法令宣告为被告。

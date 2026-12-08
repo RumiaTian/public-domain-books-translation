@@ -22,7 +22,8 @@ She went about with Mrs. Gordon to the small festivities of the district, and wa
 On the second morning after Miss Grant's arrival, that young lady turned up at breakfast in a tailor-made suit with short skirt and heavy boots, and announced her intention of "walking round the estate;" but as Kuryong﻿—though only a small station, as stations go﻿—was, roughly, ten miles square, this project had to be abandoned. Then she asked Hugh if he would have the servants mustered. He told her that the two servants were in the kitchen, but it turned out that she wanted to interview all the station hands, and it had to be explained that the horse-driver was six miles out on the run with his team, drawing in a load of bark to roof the hay shed, and that Harry Warden was down at the drafting yards, putting in a new trough to hold an arsenical solution, through which the sheep had to tramp to cure their feet; and that everybody else was away out on some business or other. But the young lady stuck to her point, and had the groom and the wood-and-water boy paraded, they being the only two available. The groom was an English importation, and earned her approval by standing in a rigid and deferential attitude, and saying "Yes, Miss," and "No, Miss," when spoken to; but the wood-and-water boy stood with his arms akimbo and his mouth open, and when she asked him how he liked being on the station he said, "Oh, it's not too bad," accompanying his remark with a sickly grin that nearly earned him summary dismissal.
 
 ===Chinese===
-格兰特小姐到达的第二天早上，这位年轻女士穿了一身裁剪得体的短裙套装和厚底靴来吃早饭，宣布要"在庄园里走一圈"；但库里昂——虽然在牧场中只算小的——方圆大约有十英里，这个计划只好作罢。然后她问休能不能把仆人们集合起来。他告诉她两个仆人都在厨房里，结果她是要面试所有的牧场工人。于是不得不解释说赶马车的带着车队在六英里外的牧场上，运木皮回来给干草棚搭顶；哈里·沃登在分栏场里，正安放一个新的药浴槽，里面装的是砷溶液，羊群得从里面趟过去治蹄病；其他所有人都各有各的事出去了。但这位年轻女士坚持己见，于是把马夫和负责柴水的男孩叫来列队——这是仅有的两个闲人。马夫是个从英国来的，规规矩矩、恭恭敬敬地站着，问话时只会答"是，小姐"和"不，小姐"，这赢得了她的赞许；可那个柴水男孩双手叉腰、张着嘴站着，她问他在牧场干得怎么样，他说"哦，还行吧"，还配了一个讨好似的苦笑，差点被当场辞退。
+
+格兰特小姐到达的第二天早上，这位年轻女士穿了一身裁剪得体的短裙套装和厚底靴来吃早饭，宣布要「在庄园里走一圈」；但库里昂——虽然在牧场中只算小的——方圆大约有十英里，这个计划只好作罢。然后她问休能不能把仆人们集合起来。他告诉她两个仆人都在厨房里，结果她是要面试所有的牧场工人。于是不得不解释说赶马车的带着车队在六英里外的牧场上，运木皮回来给干草棚搭顶；哈里·沃登在分栏场里，正安放一个新的药浴槽，里面装的是砷溶液，羊群得从里面趟过去治蹄病；其他所有人都各有各的事出去了。但这位年轻女士坚持己见，于是把马夫和负责柴水的男孩叫来列队——这是仅有的两个闲人。马夫是个从英国来的，规规矩矩、恭恭敬敬地站着，问话时只会答「是，小姐」和「不，小姐」，这赢得了她的赞许；可那个柴水男孩双手叉腰、张着嘴站着，她问他在牧场干得怎么样，他说「哦，还行吧」，还配了一个讨好似的苦笑，差点被当场辞退。
 
 ===Original===
 The young lady returned to the house in rather a sharp temper, and found Hugh standing by a cart, which had just got back with her shipwrecked luggage.
@@ -34,13 +35,14 @@ The young lady returned to the house in rather a sharp temper, and found Hugh st
 "I can't be sure, of course, but you can unpack them as soon as you like."
 
 ===Chinese===
+
 年轻女士带着一肚子火气回到屋里，发现休站在一辆马车旁——马车刚把她那些遭了水难的行李运回来。
 
-"格兰特小姐，"他说，"东西基本没事。水大概一个小时就退了，放在上面的行李只是沾了一点湿——就是偶尔一个浪头打过来。你那边怎么样？"
+「格兰特小姐，」他说，「东西基本没事。水大概一个小时就退了，放在上面的行李只是沾了一点湿——就是偶尔一个浪头打过来。你那边怎么样？」
 
-"一点都不好，"她笑着说。"我不了解这里的人。你得先带我转转，别的事以后再说。跟英格兰完全不一样。我的衣服真没问题吗？"
+「一点都不好，」她笑着说。「我不了解这里的人。你得先带我转转，别的事以后再说。跟英格兰完全不一样。我的衣服真没问题吗？」
 
-"当然不能打包票，不过你想拆包随时可以拆。"
+「当然不能打包票，不过你想拆包随时可以拆。」
 
 ===Original===
 It was not long before the various boxes were opened. Ellen Harriott was called in to assist, and the two girls had a real good afternoon, looking at and talking over clothes and jewellery. The things had come fairly well out of the coach disaster. When an English firm makes a watertight cover for a bag or box, it *is* watertight; even the waters of Kiley's River had swept over the canvas of Miss Grant's luggage in vain. And when the sacred boxes were opened, what a treasure-trove was unveiled!
@@ -76,23 +78,24 @@ This was all poured out in a rush of words; but in Mary's experience the Contine
 "Travelling is so mixed up with discomfort, that it loses half its plumage," she said. "I'll tell you all I can about Paris some other time. Now you tell me," she went on, folding carefully a silk blouse and putting it in a drawer, "are there any neighbours here? Will anyone come to call?"
 
 ===Chinese===
-"多漂亮的东西啊！"她说。"你们去英格兰乡间别墅做客的时候，每次都带这些东西吗，所有这些骑马靴什么的？"
 
-"哦，是的。没有它们没法骑马。"
+「多漂亮的东西啊！」她说。「你们去英格兰乡间别墅做客的时候，每次都带这些东西吗，所有这些骑马靴什么的？」
 
-"你们还带女仆来照看？"
+「哦，是的。没有它们没法骑马。」
 
-"那是必须的。"
+「你们还带女仆来照看？」
 
-"那你们去欧洲大陆旅行呢，也带女仆吗？"
+「那是必须的。」
 
-"我每次都带。"
+「那你们去欧洲大陆旅行呢，也带女仆吗？」
 
-"巴黎是什么样的？是不是像做梦一样？你去听歌剧了吗？——你去过里维埃拉吗？——哦，快跟我说说那些地方——是不是像书里写的那样？——到处都是美丽、衣着光鲜的女人和无所事事的男人——你去过蒙特卡洛吗？"
+「我每次都带。」
+
+「巴黎是什么样的？是不是像做梦一样？你去听歌剧了吗？——你去过里维埃拉吗？——哦，快跟我说说那些地方——是不是像书里写的那样？——到处都是美丽、衣着光鲜的女人和无所事事的男人——你去过蒙特卡洛吗？」
 
 这一连串的话像决了堤似的涌出来；但在玛丽的经历中，欧洲大陆不过是欧洲人占英国人便宜的地方，她便照实说了。
 
-"旅行总是和不舒服搅在一起，少了大半的光彩，"她说。"改天我再跟你讲巴黎的事。现在你告诉我，"她一边小心地叠着一件丝绸衬衫放进抽屉，一边说，"这儿有什么邻居吗？会有人来拜访吗？"
+「旅行总是和不舒服搅在一起，少了大半的光彩，」她说。「改天我再跟你讲巴黎的事。现在你告诉我，」她一边小心地叠着一件丝绸衬衫放进抽屉，一边说，「这儿有什么邻居吗？会有人来拜访吗？」
 
 ===Original===
 "I'm afraid you'll find it very dull here," said Ellen. "There are no neighbours at all except Poss and Binjie, two young fellows on the next station. The people in town are just the publicans and the storekeeper, and all the selectors around us are a very wild lot. Very few strangers come that we can have in the house. They are nearly all cattle and sheep buyers, and they are either too nervous to say a word, or they talk horses. They always come just after mealtime, too, and we have to get everything laid on the table again﻿—sometimes we have ten meals a day in this house. And the swagmen come all day long, and Mrs. Gordon or I have to go and give them something to eat; there's plenty to do, always. So you see, there are plenty of strangers, but no neighbours."
@@ -118,24 +121,25 @@ Again the long eyelashes dropped so as to hide the sparkle of the eyes.
 From which it would seem that one, at any rate, of the Kuryong household was not wholly indifferent to Mr. Blake.
 
 ===Chinese===
-"我怕你会觉得很无聊，"埃伦说。"附近根本没有邻居，除了波斯（Poss）和宾吉（Binjie），他们是隔壁牧场的两个年轻人。镇上的人就是些酒馆老板和店主，周围所有的自耕农（selectors）都是些野得很的家伙。很少有生人来家里坐坐。他们几乎全是牛羊贩子，要么紧张得一句话也说不出，要么就只会聊马。而且他们总是在饭后才来，我们得把所有东西重新摆上桌——这栋房子里一天有时要吃十顿饭。还有背袋客整天来来去去，戈登太太或者我就得去给他们弄点吃的；总有干不完的活。所以你看，生人倒是不少，可就是没邻居。"
 
-"布莱克先生（Mr. Blake）呢？"格兰特小姐说。"他不算邻居吗？"
+「我怕你会觉得很无聊，」埃伦说。「附近根本没有邻居，除了波斯（Poss）和宾吉（Binjie），他们是隔壁牧场的两个年轻人。镇上的人就是些酒馆老板和店主，周围所有的自耕农（selectors）都是些野得很的家伙。很少有生人来家里坐坐。他们几乎全是牛羊贩子，要么紧张得一句话也说不出，要么就只会聊马。而且他们总是在饭后才来，我们得把所有东西重新摆上桌——这栋房子里一天有时要吃十顿饭。还有背袋客整天来来去去，戈登太太或者我就得去给他们弄点吃的；总有干不完的活。所以你看，生人倒是不少，可就是没邻居。」
 
-要是一般人，恐怕注意不到埃伦·哈里奥特听到布莱克这个名字时不经意间的那一丝微妙反应。她飞快地朝女继承人投去一个探询的目光，仿佛在说："你对布莱克先生有什么兴趣？他跟你有什么关系？"
+「布莱克先生（Mr. Blake）呢？」格兰特小姐说。「他不算邻居吗？」
+
+要是一般人，恐怕注意不到埃伦·哈里奥特听到布莱克这个名字时不经意间的那一丝微妙反应。她飞快地朝女继承人投去一个探询的目光，仿佛在说：「你对布莱克先生有什么兴趣？他跟你有什么关系？」
 
 然后长长的睫毛又垂下来，遮住了眼中的光芒，她用一种漫不经心的口气说——
 
-"哦，布莱克先生？我当然认识他。有时候在展览舞会上跟他跳跳舞什么的。我也跟他一起出去骑过马。我觉得他挺好的，但休和戈登太太不会请他来这儿，因为他替自耕农打官司——而且打赢了。他母亲过去是多诺霍家的小姐。但他从不来这里。他来这一带的时候总是住在旅馆里。"
+「哦，布莱克先生？我当然认识他。有时候在展览舞会上跟他跳跳舞什么的。我也跟他一起出去骑过马。我觉得他挺好的，但休和戈登太太不会请他来这儿，因为他替自耕农打官司——而且打赢了。他母亲过去是多诺霍家的小姐。但他从不来这里。他来这一带的时候总是住在旅馆里。」
 
-"我打算请他来这儿，"格兰特小姐说。"他救过我的命。"
+「我打算请他来这儿，」格兰特小姐说。「他救过我的命。」
 
 长长的睫毛再次垂下，遮住了眼中闪烁的光。
 
-"当然，你愿意请就请——"
+「当然，你愿意请就请——」
 
-"你觉得他会来吗？"
+「你觉得他会来吗？」
 
-"嗯，我相信他会来。你要是愿意写封信请他，彼得今天就能骑马送到多诺霍家去。"
+「嗯，我相信他会来。你要是愿意写封信请他，彼得今天就能骑马送到多诺霍家去。」
 
 看来，至少有一个人对布莱克先生并非完全无动于衷。

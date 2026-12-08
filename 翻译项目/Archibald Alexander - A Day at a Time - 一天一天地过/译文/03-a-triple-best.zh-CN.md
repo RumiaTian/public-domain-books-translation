@@ -52,7 +52,8 @@ On higher planes, the same holds true. Hope on, and, though you fall you will ri
 But, you say, this is just faith. I know it is. Run your hopes for yourself up as high as you can reach, and they will touch God and become faith. That is why you are to hope the best for yourself. Because—God. Because God the Father loves you, and desires the best for you too. I believe in the optimism which Stephenson’s motto embodies, because I believe in the Fatherhood of God through our Lord Jesus Christ. That is why I counsel you to go on hoping that the best is yet to be. Not that we can earn it at all, or that we deserve it at all. But—because God, our Father. And, for the daring and faith of that saying, this sufficient ground.—Because—Jesus Christ.
 
 ===Chinese===
-第三——别把自己撇在画面之外。*对己盼望最好*。乔治·艾略特（George Eliot）在《教区生活场景》（Scenes of Clerical Life）里用一章的篇幅，记述埃莫斯·巴顿牧师（Rev. Amos Barton）如何在教区里受人批评议论；到了下一章，我们却看见巴顿牧师本人浑然不觉人们对他的轻看，照旧心满意足地走自己的路，实实在在地相信自己，还颇为为自己的才干自豪。「我们是可怜的植物，」这位洞察人性的高手说，「靠着自己自负的气囊撑浮着。」可细想起来，这未尝不是一件福气！倘若我们尽知人们在背后对我们的贬语，我们就再也不敢面对自己的职分了。扶助我们前行的，是我们对自身能力的无辜信赖，是我们对自己所受尊重的天真想望——你尽可以称之为小小的自负。既然它们使我们更起劲地奔赴职分、更坚定地坚守不移，它们难道不也算得上好东西吗？它们其实正是我们所说的那种盼望的低级形态——盼望的穷亲戚。
+
+第三——别把自己撇在画面之外。*对己盼望最好*。乔治·艾略特（George Eliot）在《教区生活场景》（Scenes of Clerical Life）里用一章的篇幅，记述埃莫斯·巴顿牧师（Rev. Amos Barton）如何在教区里受人批评议论；到了下一章，我们却看见巴顿牧师本人浑然不觉人们对他的轻看，照旧心满意足地走自己的路，实实在在地相信自己，还颇为自己的才干自豪。「我们是可怜的植物，」这位洞察人性的高手说，「靠着自己自负的气囊撑浮着。」可细想起来，这未尝不是一件福气！倘若我们尽知人们在背后对我们的贬语，我们就再也不敢面对自己的职分了。扶助我们前行的，是我们对自身能力的无辜信赖，是我们对自己所受尊重的天真想望——你尽可以称之为小小的自负。既然它们使我们更起劲地奔赴职分、更坚定地坚守不移，它们难道不也算得上好东西吗？它们其实正是我们所说的那种盼望的低级形态——盼望的穷亲戚。
 
 这些尚且如此有价值，何况那纯粹、安静、坚定的盼望本身——一切骄傲与过分的自高都涤除净尽的盼望呢？对己盼望最好，你就已经在这条路上走出很远了。暗示是一件威力巨大的器具，哪怕是你给自己作的暗示。心理学家告诉我们，借着自我暗示，你可以奇妙地影响自己的行为、性格与整个人生态度——或使你受益，或使你受损。所以他们说，务必小心，千万不要向自己暗示邪恶。永远不要对自己说：「这件事我要搞砸了」，或「我干不了那个」。去暗示成功、幸福与健康吧，你就是在向它们招手。对己盼望最好，你就已经为它的到来铺平了道路。
 

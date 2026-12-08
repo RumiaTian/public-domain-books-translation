@@ -1,6 +1,6 @@
 ## XIII The Stygian Creek / XIII 冥河之溪
 
-### I / 一
+### I / I
 
 ===Original===
 The Lord of Stoutenburg was conscious of a great feeling of relief when the blind man was finally removed from his presence. While the latter stood there, even in the abjectness of his plight, Stoutenburg felt that he was a living menace to the success of all his well-thought-out schemes. He kept his eyes fixed on Gilda with a warning look, that should be a reminder to her of the immutability of his resolve. He tried, in a manner, to surround her with a compelling fluid that would engulf her resistance and leave her weak and passive to his will.
@@ -12,9 +12,10 @@ The burgomaster, throughout the last scene, had not once looked at Diogenes. A d
 Then at last the table was once more set, the candles relit, and the board again spread for supper. Stoutenburg, with an elegant flourish, invited his guests to sit, offered his arm to Gilda to lead her to the table. She, moved by a pathetic desire to conciliate him, a forlorn hope that a great show of submission on her part would soften his cruel heart and lighten the fate of her beloved, placed her hand upon his sleeve, and when she met his admiring glance a slight flush drove the pallor from her cheeks.
 
 ===Chinese===
+
 那盲人终于被从眼前带走时，斯托滕贝格勋爵（The Lord of Stoutenburg）自觉大大松了一口气。方才那人站在那儿，纵然落魄到了那步田地，斯托滕贝格仍觉得他活着这件事本身，就是对他一切深思远虑的计划的一种活生生的威胁。他把目光钉在吉尔达（Gilda）身上，带着警示的神色，提醒她他的决心不可移易。他仿佛是在设法用一种逼人的磁流把她整个包围起来，要吞没她的抗拒，叫她软弱、驯从，任凭他的意志摆布。
 
-瓦砾狼藉之间要恢复秩序，自然免不了一阵大乱与喧闹；人来人往，银器杯盘叮当作响，在这一片嘈杂里谁也没法交谈。吉尔达则始终静坐不动，一双蓝眼睛带着异样的专注，直望着她心上人消失的那扇门。父亲站在她身旁，握着她的手，她把脸颊偎在他的脸颊上。
+瓦砾狼藉之间要恢复秩序，自然免不了一阵大乱与喧闹；人来人往，银器杯盘叮当作响，在这一片嘈杂里谁也没法交谈。吉尔达则始终静坐不动，一双蓝眼睛带着异样的专注，直望着她心上人消失的那扇门。父亲站在她身旁，握着她的手，她把脸颊偎在他的手上。
 
 在方才那一幕里，市长（burgomaster）一眼也不曾看第欧根尼（Diogenes）。他闷闷地盯着炉火，眉宇间凝着一道阴沉、困惑的皱痕。他全然无视儿子的存在，把那句严酷的断语付诸实行——从今往后，他没有这个儿子；而尼古拉斯（Nicolaes）呢，对自己可耻的处境已渐渐处之泰然，摆出一副满不在乎的轻狂神气，同斯托滕贝格熟不拘礼地谈笑，对手下的兵卒则颐指气使。
 
@@ -28,11 +29,12 @@ He appeared highly elated, sat at the head of the table, with Gilda on his right
 The two old crones served the supper, coming and going with a noiselessness and precision acquired in long service in the well-conducted house of the burgomaster. They knew the use of the two pronged silver utensils which Mynheer Beresteyn had acquired of late direct from France, where they were used at the table of gentlemen of quality for conveying food to the mouth. They knew how to remove each service from the centre of the table without unduly disturbing the guests, and how to replace one cloth with another the moment it became soiled with sauce or wine.
 
 ===Chinese===
+
 「你真可爱，我的信仰（*myn geloof*）！」他喃喃道。
 
 他显得兴高采烈，在桌首落座，吉尔达坐他右手，市长坐他左手，尼古拉斯则挨着妹妹坐下。
 
-两个老丑婆子上菜伺候，来来去去，悄无声息、有条不紊——这是她们在市长治家有方的宅子里当差多年练出来的功夫。那两齿的银制餐具，贝雷斯坦老爷（Mynheer Beresteyn）新近才直接从法兰西购得——在那边，上流绅士的餐桌上就用它把食物送进口中——她们也懂得用法。她们知道怎样把一道道菜从桌子中央撤下而不致过分惊扰客人，也知道桌布一沾了酱汁或酒渍，就立刻换上新的。
+两个老仆上菜伺候，来来去去，悄无声息、有条不紊——这是他们在市长治家有方的宅子里当差多年练出来的功夫。那两齿的银制餐具，贝雷斯坦老爷（Mynheer Beresteyn）新近才直接从法兰西购得——在那边，上流绅士的餐桌上就用它把食物送进口中——他们也懂得用法。他们知道怎样把一道道菜从桌子中央撤下而不致过分惊扰客人，也知道桌布一沾了酱汁或酒渍，就立刻换上新的。
 
 ===Original===
 Jan stood at the Lord of Stoutenburg’s elbow and served him personally and with his own hands. Every dish, before it was handed to his lordship, was placed in front of the burgomaster, who was curtly bidden to taste of it. His Magnificence, adept in the poisoner’s art, was taking no risks himself.
@@ -49,7 +51,7 @@ The Lord of Stoutenburg, on the other hand, put up a great show of hilarity, tal
 斯托滕贝格勋爵呢，却做出一副兴高采烈的样子，谈锋甚健，酒也喝得凶，还大声地、盛气凌人地同尼古拉斯议论起大公夫人（the Archduchess）征服尼德兰的种种计划。尼古拉斯灌下两三杯上头的西班牙烈酒，胆气也壮了，对吉尔达责备的目光报以冷漠，对父亲的轻蔑报以挑衅。
 
 
-### II / 二
+### II / II
 
 ===Original===
 What Gilda suffered it were a vain attempt to describe. How she contrived to remain at the table; to appear indifferent almost gay; to glance up now and again at a persuasive challenge from Stoutenburg, will forever remain her secret. She never spoke of that hour, of that hateful, harrowing supper, like an odious nightmare, which was wont in after years to sent a shudder of horror right through her whenever she recalled it.
@@ -76,7 +78,7 @@ Indeed, in the book of heroic deeds of which God’s angel hath a record, none s
 真的，在上帝的天使所记录的英雄事迹簿上，没有什么比阿默斯福特市长和他女儿在这个难忘时刻的坚忍更加光彩夺目。在整个尼德兰英勇的历史里，也再找不出比这更辉煌的一页——为了使他们热爱的城池免遭涂炭，父女二人做出了那样的牺牲。
 
 
-### III / 三
+### III / III
 
 ===Original===
 But like all things, good and evil, the trial came to an end at last. The Lord of Stoutenburg gave the signal, and the burgomaster and Gilda rose from the table both, in truth, with a deep sigh of thankfulness.
@@ -200,13 +202,14 @@ Then it was that the burgomaster succeeded at last in tearing her away from her 
 “An you have a spark of humanity left in you, my lord,” he said loudly, “order your executioners to be quick about their business.”
 
 ===Chinese===
+
 我们不忍去想那样一位优雅精致的女人，竟跪在这样一个可鄙的懦夫面前。可她偏偏跪了！哀告的、恳求的话语，从她颤抖的唇间倾泻出来。她把泪痕斑斑的脸仰向他，张开双臂抱住他的双膝。她忘记了旁边站着的人——他们又困惑又隐隐生畏——扬神色决然，她父亲心肝俱裂。她什么都忘记了，只记得还有一线机会——一线渺茫的机会——能软化一颗狠毒的心；她不能——不，不能！——眼睁睁看着她爱的男人被拖去受那横死的羞辱。
 
 她许诺了——啊，她把她所有能给的都许诺了！
 
 「我甘愿做您顺从的奴隶，勋爵大人，事事顺从，」她哀求道，嗓音破碎而嘶哑。「做您恩爱的妻子，如您所愿。要我一吻？您要便拿去。我不抗拒！不，我还要发自心底地回您一吻，只求您开恩。」
 
-直到这时，市长才终于把她从那受辱的境地中硬拉了起来。他把她拽起身，搂到怀里，用言语和劝诫，努力唤回她的体面感和自持。而他自己，也只肯降低身价，用一个词向他求告。
+直到这时，市长才终于把她从那受辱的境地中硬拉了起来。他把她拽起身，搂到怀里，用言语和劝诫，努力唤回她的体面感和自持。而他自己，也只肯降低身价，向他求告了这么一句。
 
 「只要你心里还剩着一星半点的人性，勋爵大人，」他朗声说道，「就吩咐你手下的刽子手，叫他们把差事办得利索些吧。」
 

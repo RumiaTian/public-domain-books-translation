@@ -16,7 +16,8 @@ I do not think, Gentlemen, that we need to bother ourselves today with any defin
 But for our purpose it suffices that in our literature we possess a number of works to which the title of classic cannot be refused. So let us confine ourselves to these, and to the question, How to use them?
 
 ===Chinese===
-诸位先生，我想我们今天不必为「经典」（classic）的定义费神，也不必去考究那些用以辨认真经典的印记。圣伯夫（Sainte-Beuve）曾在那篇著名的讲演《何谓经典》（Qu’est-ce qu’un classique）里一一指陈过这些印记；而我们只消知道其中包含普遍性（Universality）与恒久性（Permanence），便已足够。真正的经典是*普遍的*（universal），因为它诉诸人类普遍共通的心灵。它又是双重的*恒久的*（permanent）：因为在为之写作的时代与写作的条件都已消逝之后，它依然有其意义，或者获得新的意义；并且，纵经摩挲把玩，它仍不失其当初铸币的心灵所打下的高贵原印——或者我们不妨说：一代又一代的人流转使用这枚钱币，它总归还响着其父本精神的回声？
+
+诸位先生，我想我们今天不必为「经典」（classic）的定义费神，也不必去考究那些用以辨认真经典的印记。圣伯夫（Sainte-Beuve）曾在那篇著名的讲演《何谓经典》（Qu'est-ce qu'un classique）里一一指陈过这些印记；而我们只消知道其中包含普遍性（Universality）与恒久性（Permanence），便已足够。真正的经典是*普遍的*（universal），因为它诉诸人类普遍共通的心灵。它又是双重的*恒久的*（permanent）：因为在为之写作的时代与写作的条件都已消逝之后，它依然有其意义，或者获得新的意义；并且，纵经摩挲把玩，它仍不失其当初铸币的心灵所打下的高贵原印——或者我们不妨说：一代又一代的人流转使用这枚钱币，它总归还响着其父本精神的回声？
 
 但就我们的目的而言，只消这一点便够了：我们的文学里拥有若干容不得拒绝「经典」之名的作品。那么，就让我们把自己限定在这些作品上，限定在这个问题上：如何使用它们？
 
@@ -166,9 +167,10 @@ These difficulties—perhaps for you, certainly for the young reader or listener
 As for the child, he is not “*grubbing* for beauties”; he magnificently ignores what he cannot for the moment understand, being intent on *What Is*, the heart and secret of the adventure. He *is* Ferdinand (I repeat) and the isle is “full of voices.” If these voices were all intelligible, why then, as Browning would say, “the less Island it.”
 
 ===Chinese===
+
 这些难处——对你们或许是，对年幼的读者或听者则必定是——是珍藏的乐事。我那位老教师甚至纵容这样一个疑心：「我从来无法说服自己相信：莎士比亚拿他自己的一个戏去考文官考试，能得高分。」无论如何，你不是从这些难处*开始*的：你不是（我希望你不是）先读注释：因为如培根（Bacon）所说，「学问并不教人它们自己的用处」。
 
-至于那孩子，他并不是在*刨挖*美点；他气派十足地不理会自己眼下无法懂得的东西，一心贯注在*所是之物*（What Is）上，贯注在这场奇遇的心脏与秘密上。他*就是*腓迪南（我再说一遍），那座海岛「满处是声音」。倘若那些声音全都明白可解，那么，照布朗宁（Browning）会说的，「岛也就不那么成其为岛了」。
+至于那孩子，他并不是在*刨挖*美点；他气派十足地不理会自己眼下无法懂得的东西，一心贯注在*所是者*（What Is）上，贯注在这场奇遇的心脏与秘密上。他*就是*腓迪南（我再说一遍），那座海岛「满处是声音」。倘若那些声音全都明白可解，那么，照布朗宁（Browning）会说的，「岛也就不那么成其为岛了」。
 
 ===Original===
 V
@@ -250,13 +252,14 @@ Let me point out further that within the last few months we have doubled the dif
 But clearly it implies that all the women of this country, down to the small girls entering our elementary schools, must be taught a great many things their mothers and grandmothers—happy in their generation—were content not to know.15
 
 ===Chinese===
+
 VII
 
 但我已说得够多，足以表明：既然我们最好的东西大半归功于对欧洲的理解，那么今日，理解欧洲的需要便急迫地落在这个国家的广大阶层身上；然而按事物的本性，这些阶层永远享受不到我们祖先那样的闲暇，去理解我所称的欧洲灵魂，或者至少在*熟识之后*（upon acquaintance）去误解它。
 
 我还要进一步指出：就在最近几个月里，我们让妇女参预我们国家的治理、准许她们进入议会，一举把这个难度翻了一倍。伟大的民族冒大险才相称：敢于去冒，这既是大者的表征，也是大者的本性；是好是坏——但我们相信是无限的好——我们的国家已在它编年史上最大一场战争的诸务萦绕之中，不动声色地办成了这桩事业。你们尽可随己意看它——也任后世各代随己意评断它——它立在那里，是我们信奉自由自治的一座纪念碑：值此最危殆的日子，我们彼此交出、又彼此领受了那样高的一份信任的酬报。
 
-但这分明意味着：这个国家的全部妇女，直到刚跨进我们小学门槛的小女孩，都必须受教于许许多多的事情——她们的母亲与祖母们（在她们那一代里有福了）安于不知的事情。15
+但这分明意味着：这个国家的全部妇女，直到刚跨进我们小学门槛的小女孩，都必须受教于许许多多的事情——她们的母亲与祖母们（在她们那一代里有福了）安于不知的事情。¹⁵
 
 ===Original===
 It cannot be denied, I think, that in the long course of this War, now happily on the point of a victorious conclusion, we have suffered heavily through past neglect and present nescience of our literature, which is so much more European, so much more catholic, a thing than either our politics or our national religion: that largely by reason of this neglect and this nescience our statesmen have again and again failed to foresee how continental nations would act through failing to understand their minds; and have almost invariably, through this lack of sympathetic understanding, failed to interpret us to foreign friend or foe, even when (and it was not often) they interpreted us to ourselves. I note that America—a country with no comparable separate tradition of literature—has customarily chosen men distinguished by the grace of letters for ambassadors to the Court of St. James—Motley, Lowell, Hay, Page, in our time: and has for her President a man of letters—and a professor at that!—whereas, even in these critical days, Great Britain, having a most noble cause and at least half-a-hundred writers and speakers capable of presenting it with dignity and so clearly that no neutral nation could mistake its logic, has by preference entrusted it to stunt journalists and film-artistes. If in these later days you have lacked a voice to interpret you in the great accent of a Chatham, the cause lies in past indifference to that literary tradition which is by no means the least among the glories of our birth and state.
@@ -343,6 +346,7 @@ Believe this and it surely follows, as concave implies convex, that by daily con
 > Erect himself, how poor a thing is man!16
 
 ===Chinese===
+
 相信这一点，便必然随之推出——一如凹面预设着凸面——通过与这些伟大者日日交谈、相与往还，我们承得他们的教养与风范，赚得他们的弘毅大度，把他们的馈赠化为我们自己的：谦恭、无私、温良，高踞的自尊，对褊琐的鄙夷，还有那有益而丰盈的快活笑声。
 
 > 谁把心智筑到这样的高度，
@@ -361,7 +365,7 @@ Believe this and it surely follows, as concave implies convex, that by daily con
 > 只是鲜艳的苦难、镀金的苦役；
 > 那里，伟大所站的脚，同脆弱
 > 一样虚软；而显得伟大的，
-> 只在小的心目之中，因为是他们在这样看重它。……
+> 只在狭小的心目之中，因为是他们在这样看重它。……
 >
 > 他深知人心被安置为
 > 这个世界的中心，纷扰的诸般轮转
@@ -370,7 +374,7 @@ Believe this and it surely follows, as concave implies convex, that by daily con
 > 居临一切；其强横的后果，人无力匡救，
 > 只得承受；而且知道，除非人能
 > 在自己之上竖起自己，
-> 人是何等贫乏的一件东西！16
+> 人是何等贫乏的一件东西！¹⁶
 
 ===Original===
 IX

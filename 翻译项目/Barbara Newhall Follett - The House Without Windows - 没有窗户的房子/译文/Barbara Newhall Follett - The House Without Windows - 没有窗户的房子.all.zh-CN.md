@@ -70,6 +70,7 @@ Then it grew dark. The sun was sinking, and at last it went behind a thin, filmy
 And then, being very tired, she lay down on the grass beside the two deer; and in a few seconds she was sound asleep.
 
 ===Chinese===
+
 她忽然在小径上停住，又退了回来：一头母鹿正带着它那只身上缀满雏菊的小鹿在近旁吃草。伊佩西普从篮子里取出一块糖，朝这两只美丽的生灵递过去。母鹿迟疑着向前挪动，小鹿跟在后面，终于从伊佩西普的指间衔走了那块糖。
 
 这可是伊佩西普没有料到的。恰恰相反，她原以为它们会受惊，会蹦跳着遁入林中不见踪影。她默默凝视着那头母鹿，它已重新低头吃草，毫无惧色。这会不会是一场梦呢？她想。母鹿微糙的舌头舔过她指间的那阵美妙感觉，伊佩西普已经领略过了；忽然间，她觉得自己再也无法离开它们——仿佛她必须永远留下，与这树林嬉戏。她已经结识了一头母鹿和一只小鹿，而它们不怕她！她在草地上坐下，小鹿偎在她身旁。她把它紧紧搂进怀里。
@@ -77,8 +78,6 @@ And then, being very tired, she lay down on the grass beside the two deer; and i
 随后天色暗了下来。太阳正在西沉，终于没入一抹轻薄如纱的云后，幻出奇妙的颜色——红、金、银、紫。它像火一样燃烧、颤动，透过那云仍能望见太阳的圆轮，越沉越清晰，也显得越大。伊佩西普一跃而起，望着那燃烧颤动的景象，只见远处横亘着莽莽群山；群山尽头是大海的边缘，将逝的天光映在海中，紫的、红的、黄的。
 
 随后，她倦极了，便在两头鹿身旁的草地上躺下；不消几秒，她已沉沉睡去。
-
----
 
 ===Original===
 The next morning Eepersip was surprised to find herself lying there on the grass between the doe and her fawn; she had forgotten about running away. The first thing she thought of was her breakfast; for, not having anything to eat the day before except a few handfuls of delicious red berries which she had found growing on a thick vine, she was very hungry. Not a sandwich in her basket had she touched; she had been so fascinated with her adventure that she had not thought of them. But now she ate three whole ones, ever and again breaking off bits and feeding them to the deer.
@@ -100,11 +99,10 @@ Now, directly east of this fairy glade there was steep slope which ascended to t
 Before Eepersip had danced long she walked down toward the great precipice again, with her shoes and stockings under her arms. The instant she got there a madness came upon her, and *whizz!* two shoes and two stockings were flying through the air at a tremendous rate. They landed in the trees far below, while Eepersip, glad to get rid of them, coolly returned to the glade, thinking that her feet were already tougher than before because of that bold act. When she got back she decided to rest a while, then walk in the opposite direction and see what was at the northern end of the glade. So when she got rested she started off that way, with the doe and the fawn trotting beside her. At last she came to the slope of the mountain on that side. But this, instead of being a sheer precipice, was a gradually falling grassy bank, down which they went. The doe and the fawn followed some distance; then they turned back, letting Eepersip go on alone. But when she got part way to the bottom she began to see houses; and so, deciding that that wasn’t the side for her, she ran back as fast as she could.
 
 ===Chinese===
+
 且说，在这片仙灵空地的正东方，有一道陡坡直上瓦克罗比斯山的绝顶——那山顶名叫艾基恩嫩峰（Eiki-ennern Peak）。伊佩西普对这道陡坡心驰神往，渴望看看坡顶上究竟有什么，但她还不肯离开那两头鹿，况且她也打定主意不再穿上鞋袜。于是她决定先待在这柔软的草地上，等脚底磨结实了再走；她想，到那时她就能登上那座奇妙的山峰——每天清晨，太阳都披着霞光的云朵从它顶上升起。
 
 伊佩西普没跳多久舞，便夹着鞋袜又朝那面大岩壁走去。一到崖边，一阵狂劲涌上她的心头，*嗖！*两只鞋、两只袜子便以惊人的速度飞向空中，落进远远下方的树梢里。伊佩西普乐得甩脱了它们，若无其事地回到空地，心想经过这番大胆作为，自己的脚已经比先前结实了些。回来后她决定歇一会儿，再朝相反方向走走，看看空地北头有些什么。于是歇够了，她便动身出发，母鹿和小鹿一路小跑跟在旁边。最后她走到山那一侧的坡前。但这面不是刀削般的峭壁，而是一道缓缓而降的草坡，他们便顺坡而下。母鹿和小鹿跟了一程，便折返回去，让伊佩西普独自前行。可走到半坡，她开始望见房屋了；于是她断定这边不是自己该来的方向，拔腿飞快地跑了回去。
-
----
 
 ===Original===
 Meanwhile Mr. and Mrs. Eigleen were wondering in vain where their poor child had gone. At first they hadn’t thought much about her, for she had been lost in the woods several times before and had always found her way home safely. But when it came to being gone two or three whole days, why, they were not sure that they were awake! The child must be starving, and who knew what a tender morsel to some prowling animal she might be by this time? So they began to grieve greatly over their loss, for they dearly loved Eepersip.
@@ -142,17 +140,16 @@ Beneath the branches of a white pine grew blushing lady-slippers, which Eepersip
 Eepersip was anxious to know what was on the southern slope of this highest peak of Mt. Varcrobis. So one day along she went, happily singing, until she came to it. Then she was surprised to find that this slope, instead of being a rocky precipice as the one had been at the foot of Eiki-ennern Peak, went down steeply for a little way and then broadened out into an enormous field, on the farther side of which was a herd of deer. Away, away, Eepersip could just see to the edge of this plain-like field. With a shout, down she dashed; and, dancing as she had never danced before, she sang like a nightingale for joy of her discovery. And yet, she thought to herself, what if it should be a dream? She was quite sure that it was not, though, for she had felt decidedly awake when she started off. But, because she had started before anyone else was up or even awake, she thought that she might be asleep herself. Anyhow, if it was a dream, it was a lovely one, and she need not worry.
 
 ===Chinese===
-“就跟那头母鹿和小鹿一个样。”伊佩西普想。它是多么无畏啊，这个毛茸茸的棕色小家伙！在欢天喜地的伊佩西普看来，整个荒野都乐于同她交朋友，仿佛什么都不怕她。她比任何时候都更觉得，自己永远离不开这些迷人的森林了。她永远、永远回不去了，她默默想着。躺在那里，看着眼前发生的一切，还能让这林中的一位居民——一只素来胆小、平日常怀戒心的——走上前来，从她手里吃东西，这是何等美妙！这场奇遇无疑让她心里那愿望扎得更深了：要永远留下，去结识越来越多的生灵——结识她深爱的燕子，结识小仙子似的蝴蝶。
+
+「就跟那头母鹿和小鹿一个样。」伊佩西普想。它是多么无畏啊，这个毛茸茸的棕色小家伙！在欢天喜地的伊佩西普看来，整个荒野都乐于同她交朋友，仿佛什么都不怕她。她比任何时候都更觉得，自己永远离不开这些迷人的森林了。她永远、永远回不去了，她默默想着。躺在那里，看着眼前发生的一切，还能让这林中的一位居民——一只素来胆小、平日常怀戒心的——走上前来，从她手里吃东西，这是何等美妙！这场奇遇无疑让她心里那愿望扎得更深了：要永远留下，去结识越来越多的生灵——结识她深爱的燕子，结识小仙子似的蝴蝶。
 
 每当她下到池边那处避风的所在，四下里总有那么多美的东西，喜得她不知如何是好。鸢尾开出金色与蓝色；蝴蝶在头顶飞舞，像随风飘飞的黄玫瑰花瓣。有一回，她跑向池塘，发现一方小小的沙滩，约莫十五英寸长、半英尺宽——不过一把沙子，整个儿藏在一座蕨草的森林里。沙滩上横着花栗鼠的足迹，它小小的爪印在湿沙上清晰可辨。在那片荒野中独自一人的伊佩西普觉得，这方小沙滩是大自然珍爱的宝贝。四周的原野上，千万朵毛茛盛开，大片的雏菊给褐色的地表镀上一层白。
 
 在一处地方，幽暗的蕨草间生着耧斗菜，像一群快活的小吉卜赛姑娘，在微风里屈膝行礼。它们的颜色向她诉说着黎明、金色的日落与白云，诉说着缀满冰凌的雪堤、缠绕月光的夜空、乌云与灿烂的太阳，还有橙色、黄色和绯红的叶子——秋叶。她采了一些，编成一顶彩虹似的花冠；花儿盘上她的发，又翩翩跳起舞来。
 
-在一棵白松的枝下，生着红晕含羞的杓兰，伊佩西普从未见过这种花。“黎明有时会降临人间，”她想，“带来她的花朵云霞，用珍珠般的籽粒把它们扣紧。”
+在一棵白松的枝下，生着红晕含羞的杓兰，伊佩西普从未见过这种花。「黎明有时会降临人间，」她想，「带来她的花朵云霞，用珍珠般的籽粒把它们扣紧。」
 
 伊佩西普急切地想知道，瓦克罗比斯山这座最高峰的南坡上有些什么。于是有一天，她独自前往，一路欢歌，直到来到坡前。她惊讶地发现，这道山坡不像艾基恩嫩峰脚下那面岩壁那样陡立如削，而是陡降一小段之后，豁然开阔成一片辽阔无比的原野，原野尽头有一群鹿。远远、远远地，伊佩西普恰好能望到这片平原般的原野的边缘。她欢呼一声，直冲而下；她跳起前所未有的舞，为这番发现像夜莺一样欢唱。可是，她心想，万一这是一场梦呢？不过她相当肯定不是，因为动身时她分明觉得自己是醒着的。只是由于她出发时旁人谁都还没起身、甚至还没醒，她想说不定自己也在梦中。无论如何，若是梦，也是个可爱的梦，她不必担心。
-
----
 
 ===Original===
 But now let us return to the grieving parents of Eepersip, who were consulting the Wraspanes about a plan to search for her. At last Mrs. Eigleen said: “Something very queer has happened to our child. She must have seen something or other that has made her want to go off. But I will tell you what we can do. We’ll take the Wraspanes’ big tent, and, fetching the Ikkisfields, we can camp near where one of us sees Eepersip; for I’m sure that she wouldn’t leave Mount Varcrobis unless absolutely compelled to. We can learn what habits Eepersip has got into, and perhaps we can catch her by some plan. My husband and you, Mr. Wraspane, are the spry ones, and perhaps you can hide behind trees and catch her when she goes past.”
@@ -164,9 +161,10 @@ So the very next day Mr. Eigleen and Mr. Wraspane set off to explore, on the cha
 At last, after a lot of aimless wandering through forests, glades, and fields, they decided to give it up for just then and tell the folks that they had heard her, but couldn’t find her. So back they went, feeling very foolish indeed.
 
 ===Chinese===
-现在让我们回到伊佩西普悲伤的父母身边，他们正同拉斯潘夫妇商议寻她的办法。终于，伊格琳太太开口道：“咱们孩子遇上了非常古怪的事。她一定是见了什么，才动了出走的念头。不过我告诉你们能怎么做。我们带上拉斯潘家的大帐篷，再把伊基斯菲尔德夫妇接来，就在我们谁瞧见伊佩西普的地方附近扎营；因为我敢肯定，若非万不得已，她绝不会离开瓦克罗比斯山。我们可以摸清伊佩西普养成了哪些习惯，或许还能想出法子捉住她。我丈夫和你，拉斯潘先生，是腿脚利索的，也许你们可以躲到树后，趁她经过时抓住她。”
 
-“好主意！”其余的人齐声喊道；他们当即决定照办，不再耽搁。
+现在让我们回到伊佩西普悲伤的父母身边，他们正同拉斯潘夫妇商议寻她的办法。终于，伊格琳太太开口道：「咱们孩子遇上了非常古怪的事。她一定是见了什么，才动了出走的念头。不过我告诉你们能怎么做。我们带上拉斯潘家的大帐篷，再把伊基斯菲尔德夫妇接来，就在我们谁瞧见伊佩西普的地方附近扎营；因为我敢肯定，若非万不得已，她绝不会离开瓦克罗比斯山。我们可以摸清伊佩西普养成了哪些习惯，或许还能想出法子捉住她。我丈夫和你，拉斯潘先生，是腿脚利索的，也许你们可以躲到树后，趁她经过时抓住她。」
+
+「好主意！」其余的人齐声喊道；他们当即决定照办，不再耽搁。
 
 于是第二天一早，伊格琳先生和拉斯潘先生便出发探察，指望找到伊佩西普，或是探明她的住处。他们推断，伊佩西普出走时必定穿过了拉斯潘家的地界；因为伊格琳家小屋的西侧有一片茂密的树林，伊佩西普一向有点怕它——那林子那么幽暗、那么神秘。他们穿过杜鹃花田，走的正是同一条小径，终于来到伊佩西普遇见鹿群的那片小空地，同一条小溪依旧横贯其间。他们把空地搜寻了个遍，却找不到伊佩西普的一点踪迹。他们开始觉得自己傻里傻气。正当他们决定回去告诉等候的人们连她的影子也没见着时，一串嘹亮的歌声传入耳中。他们立刻转身，朝歌声的方向奔去。可他们仍旧没见到她，因为他们做梦也想不到她竟爬上了艾基恩嫩峰的陡坡。他们愈发觉得自己傻气了。
 
@@ -182,13 +180,14 @@ Mr. Eigleen cast a wink at his partner hunter, Mr. Wraspane. “Anyhow,” said 
 Again Mrs. Eigleen burst out with: “But why didn’t you go right *to* the sound?”
 
 ===Chinese===
-“我们到处找她，”伊格琳先生说，“找了许久之后，我们听见了那美妙的歌声，唱得比我想象中她能唱出的还好，我们便朝那个方向找去，可就是找不到她。所以我开始觉得，那根本不是她——不是她，就是个仙女。”
 
-“仙女！”伊格琳太太气冲冲地喊道——“仙女！世上哪有什么‘仙女’——蠢货！”
+「我们到处找她，」伊格琳先生说，「找了许久之后，我们听见了那美妙的歌声，唱得比我想象中她能唱出的还好，我们便朝那个方向找去，可就是找不到她。所以我开始觉得，那根本不是她——不是她，就是个仙女。」
 
-伊格琳先生朝他打猎的搭档拉斯潘先生递了个眼色。“无论如何，”他说，“有没有仙女，那歌声我们总是听见了的。”
+「仙女！」伊格琳太太气冲冲地喊道——「仙女！世上哪有什么『仙女』——蠢货！」
 
-伊格琳太太又嚷起来：“那你们为什么不径直*朝*声音走去？”
+伊格琳先生朝他打猎的搭档拉斯潘先生递了个眼色。「无论如何，」他说，「有没有仙女，那歌声我们总是听见了的。」
+
+伊格琳太太又嚷起来：「那你们为什么不径直*朝*声音走去？」
 
 ===Original===
 “Dear wife,” said Mr. Eigleen, “we couldn’t, because directly in front of that sound there was a very steep rocky slope—you know very well the slope of Eiki-ennern Peak.”
@@ -198,11 +197,12 @@ Again Mrs. Eigleen burst out with: “But why didn’t you go right *to* the sou
 “All right,” said Mr. Eigleen.
 
 ===Chinese===
-“亲爱的太太，”伊格琳先生说，“我们走不过去，因为那声音的正前方是一道非常陡峭的石坡——艾基恩嫩峰的陡坡，你不是很清楚么。”
 
-“好吧，”伊格琳太太说，“倘若歌声是从坡后传来的，那伊佩西普总有个法子登上了艾基恩嫩峰顶；*她*上得去，*你们*也上得去。陪我们等一会儿，吃了午饭，再去找找她，我也跟你们一起去。”
+「亲爱的太太，」伊格琳先生说，「我们走不过去，因为那声音的正前方是一道非常陡峭的石坡——艾基恩嫩峰的陡坡，你不是很清楚么。」
 
-“行。”伊格琳先生说。
+「好吧，」伊格琳太太说，「倘若歌声是从坡后传来的，那伊佩西普总有个法子登上了艾基恩嫩峰顶；*她*上得去，*你们*也上得去。陪我们等一会儿，吃了午饭，再去找找她，我也跟你们一起去。」
+
+「行。」伊格琳先生说。
 
 ===Original===
 Accordingly, after lunch all three started off on a fresh quest. They searched the little glade high and low once more, but with the same ill luck. Really Eepersip saw them all the time, but while they were here she was there, and while they were there she was here, all the time keeping out of sight behind bushes and trees: And when she rustled the leaves and they heard her, they thought that it was just the breezes making commotion in the leaves and grass.
@@ -224,11 +224,10 @@ They pitched the tent rather far from the pool, but very near where they had see
 All approved of what he had said, and everybody prepared himself for a long walk, interrupted at times by hiding and lurking, peeping and sneaking. So each person had a bite to eat and set off to explore the surroundings. They hunted high and low, but never saw a sign of Eepersip—never had a chance to peep and sneak. That evening however, while they were talking things over, they heard another burst of singing. They leaped to their feet and, taking a big lantern, all started out of the tent. In the direction of the singing they went on, trying to walk rather fast, but also trying not to step on many leaves or dry twigs so as to make a noise; and when they talked it was in the softest whisper. The singing sounded nearer and nearer; but they could not see very well without the lantern (which they didn’t light yet for fear of frightening Eepersip away); it was darkening rapidly, and things were very dim. At last the singing grew so loud and so near that they felt almost as if they were about to run into it. And so they actually did; for Eepersip, who had all the time been approaching them as they approached her, went right between the Ikkisfields, startling them so that they didn’t know what to do! Mr. Ikkisfield managed to put out his hand and grab her dress, calling for someone to come and help him hold her. But by this time Eepersip had discarded her real dress and had woven one of ferns for herself; and, the ferns being interlaced rather loosely, the one Mr. Ikkisfield caught hold of tore away. Quick as a flash Eepersip bounded away into the night. Thus their first chance of catching her slipped between their fingers. They went back to the tent rather discouraged.
 
 ===Chinese===
-他们把帐篷扎在离池塘颇远、却十分临近他们望见伊佩西普的地方，就在山顶上。眼下的问题是定计策；帐篷一搭好，众人便聚拢来开始想办法。可伊格琳先生说：“我们先去探一探，摸摸伊佩西普的习性。大家先四处走走，等弄清伊佩西普养成了什么样的习性，再相机定计；因为不*先*知道她的一些习性，我们是定不出计策来的。”
+
+他们把帐篷扎在离池塘颇远、却十分临近他们望见伊佩西普的地方，就在山顶上。眼下的问题是定计策；帐篷一搭好，众人便聚拢来开始想办法。可伊格琳先生说：「我们先去探一探，摸摸伊佩西普的习性。大家先四处走走，等弄清伊佩西普养成了什么样的习性，再相机定计；因为不*先*知道她的一些习性，我们是定不出计策来的。」
 
 人人都赞成他的话，个个整装待发，准备来一次长途跋涉，不时还得躲躲藏藏、窥视潜行。于是每人吃了点东西，出发去探察四周。他们上上下下找了个遍，却始终不见伊佩西普的影子——连窥视潜行的机会都没有。然而那天傍晚，他们正商量事情，又听见一阵歌声。他们一跃而起，提上一盏大灯笼，全部出了帐篷。他们朝歌声的方向走去，既想走得快些，又尽量不踩着落叶枯枝弄出声响；说话时也只用最轻的耳语。歌声听上去越来越近；可不点灯笼他们看不大清（灯笼还没点，怕吓跑了伊佩西普）；天色急速暗下来，四下朦朦胧胧。终于，歌声响得那么近，他们简直觉得要一头撞上它了。他们也果真撞上了；因为伊佩西普在他们向她走近的同时，也一直在向他们走来，径直从伊基斯菲尔德夫妇中间穿了过去，惊得两位老人不知所措！伊基斯菲尔德先生急忙伸手抓住她的衣裙，喊人来帮他把住她。可这时伊佩西普早已丢开原来的裙子，为自己用蕨草编了一条；蕨叶编得颇松，伊基斯菲尔德先生抓住的那一片一下子就撕脱了。说时迟那时快，伊佩西普一闪身遁入夜色。他们第一次捉她的机会就这样从指缝里溜走了。他们垂头丧气地回到帐篷。
-
----
 
 ===Original===
 Now the deer in the great field knew Eepersip, and they all loved her, because she was so kind to them. Even the little fawns loved her and made no attempt to run away when she appeared. Twilight and dawn, when the deer were all lying down, were her favourite times in the field. Then she would dance about in her fern dress, singing so sweetly that all the birds watched her. She began to love the birds and butterflies even more than in the first days of her wildness, and almost worshipped them.
@@ -244,17 +243,18 @@ The morning after this curious face-to-face meeting with Eepersip, Mr. Eigleen s
 “Well, you see,” replied Mr. Eigleen, “she has had her morning drink, for I saw her as I was getting out of bed.”
 
 ===Chinese===
+
 再说大原野上的鹿都认得伊佩西普，个个爱她，因为她待它们那么和善。连小小的幼鹿也爱她，她一露面，谁也不想着逃跑。黄昏和黎明，鹿群都卧下休息的时分，是她在原野上最钟爱的时光。那时她便穿着蕨叶裙翩翩起舞，唱得那样甜，鸟儿全都望着她。她开始比野居之初的那些日子更爱鸟儿和蝴蝶，几乎把它们敬若神明。
 
-与伊佩西普这场奇特的面面相对之后第二天早晨，伊格琳先生谈起另一个计划。“伊佩西普每天清早都会从她过夜的地方上来，到小池塘边喝水。你们可知道池边立着的那棵大松树？”
+与伊佩西普这场奇特的面面相对之后第二天早晨，伊格琳先生谈起另一个计划。「伊佩西普每天清早都会从她过夜的地方上来，到小池塘边喝水。你们可知道池边立着的那棵大松树？」
 
-“知道。”伊格琳太太说。
+「知道。」伊格琳太太说。
 
-“是这样，明天一早我去躲在那棵树后，等她上池边来、打我跟前经过时，我就跳出来，试试抓住她。”
+「是这样，明天一早我去躲在那棵树后，等她上池边来、打我跟前经过时，我就跳出来，试试抓住她。」
 
-“为什么不在今天早晨做呢？”伊基斯菲尔德太太问。
+「为什么不在今天早晨做呢？」伊基斯菲尔德太太问。
 
-“唉，你瞧，”伊格琳先生答道，“早晨那口水她已经喝过了，我起床的时候看见她了。”
+「唉，你瞧，」伊格琳先生答道，「早晨那口水她已经喝过了，我起床的时候看见她了。」
 
 ===Original===
 “I see,” said Mrs. Ikkisfield. “But be sure that you get up in time next morning.”
@@ -264,9 +264,10 @@ The morning after this curious face-to-face meeting with Eepersip, Mr. Eigleen s
 Eepersip was becoming more wary, now she had discovered that they were trying to catch her. But still she took it as a sort of joke. In the first place, she thought she could easily escape again if they did catch her. But she very much doubted if they could do it. For hours every day she practised running, leaping, dancing, and prowling, until she was as fleet as a deer and as soft on her feet as a lynx. She had practised leaping over high objects, and if someone were chasing her she could now escape being cornered by jumping a fence. She had trained herself until, even without a running start, she could clear the back of a standing fawn, or, with a start, a large buck standing full height. All these exercises made her light as a feather and graceful as a fern.
 
 ===Chinese===
-“明白了。”伊基斯菲尔德太太说，“不过明早你可千万要按时起床。”
 
-“我会的。”伊格琳先生说，“不过要是你们起得比我早、比我先醒，千万记得揪我的左耳朵。”
+「明白了。」伊基斯菲尔德太太说，「不过明早你可千万要按时起床。」
+
+「我会的。」伊格琳先生说，「不过要是你们起得比我早、比我先醒，千万记得揪我的左耳朵。」
 
 伊佩西普发觉他们想捉她之后，变得越发机警了。不过她仍把这事当作一场玩笑。首先，她心想，就算真被他们捉住，自己也能轻易脱身。她还十分怀疑他们到底能不能捉住她。每天她花好几个钟头练习奔跑、跳跃、舞蹈和潜行，直到跑得像鹿一样迅捷，落脚像猞猁一样无声。她练过跳越高处的障碍物，倘若有人追她，如今她能一跃翻过栅栏，不让自己被逼入死角。她把自己训练到不用助跑也能跳过一只站立的小鹿的背，若加助跑，连一头昂首挺立的大公鹿也能越过。这些操练使她轻若鸿毛，柔美如蕨。
 
@@ -276,7 +277,8 @@ The next morning when Mr. Eigleen woke up, there was hardly a ray of light, but 
 Mr. Eigleen stirred the leaves gently as she bent over. She lay down flat by the tree, cupped her hands, and began to drink. Very quietly Mr. Eigleen put his hands on her, one on either shoulder, knowing that her dress of ferns would tear. She started, and struggled so violently that his hands relaxed their grip on her shoulders, sliding down her arms, so that they were now hand in hand. That was all Eepersip needed. With a tremendous sweep she took her feet off the ground, dragging down on his arms with all her weight and strength. Mr. Eigleen couldn’t relax either of his hands, for she now held them fast. With another sweep she put her feet up on his shoulders and over his head; then, wrenching her own hands free, she slid down his back and slipped before he could seize her. When Mr. Eigleen went home everyone was surprised at this acrobatic adventure.
 
 ===Chinese===
-第二天早晨伊格琳先生醒来时，天光还几乎一丝不见，黎明只在东一处西一处地透亮。伊格琳先生为这个激动人心的早晨做足了准备。他没有惊醒任何人，独自坐到帐篷前面朝原野的一侧，选的位置既能望见伊佩西普上来，又能立刻拉拢前帘、从后门蹿出去，绕到池边大树后面而不被她瞧见。他等了几分钟，便看见她的脑袋从坡上探了出来。他赶在她看见之前匆匆合拢前帘，从另一头溜出去，兜一个大圈，全速奔到池塘边，藏进大松树后。伊佩西普平常总在松树脚下俯身饮水，因为那里的水又深又清。伊佩西普走上坡来，好奇地盯着帐篷瞧，心想：“怎么！我的父母还在这儿？”随后她径直朝池塘走去。她绕着弯儿接近，脸上满是戒备；但一如既往，她的路线终究收在大松树虬结的树根前——什么直觉也拉不开她。
+
+第二天早晨伊格琳先生醒来时，天光还几乎一丝不见，黎明只在东一处西一处地透亮。伊格琳先生为这个激动人心的早晨做足了准备。他没有惊醒任何人，独自坐到帐篷前面朝原野的一侧，选的位置既能望见伊佩西普上来，又能立刻拉拢前帘、从后门蹿出去，绕到池边大树后面而不被她瞧见。他等了几分钟，便看见她的脑袋从坡上探了出来。他赶在她看见之前匆匆合拢前帘，从另一头溜出去，兜一个大圈，全速奔到池塘边，藏进大松树后。伊佩西普平常总在松树脚下俯身饮水，因为那里的水又深又清。伊佩西普走上坡来，好奇地盯着帐篷瞧，心想：「怎么！我的父母还在这儿？」随后她径直朝池塘走去。她绕着弯儿接近，脸上满是戒备；但一如既往，她的路线终究收在大松树虬结的树根前——什么直觉也拉不开她。
 
 她俯身时，伊格琳先生轻轻拨响了树叶。她贴着树躺下，掬起双手，开始喝水。伊格琳先生悄然把双手搭上她——一边肩膀一只——他知道那蕨叶裙一扯就破。她一惊，挣扎得那样猛，他的手从她肩上松脱，顺着手臂滑下来，两人竟成了手拉手。这正是伊佩西普唯一需要的。她猛一发力，双脚离地，用全身的重量和力气向下坠他的双臂。伊格琳先生哪只手也松不开，因为这会儿她的手把它们攥得死死的。她又猛一荡，双脚蹬上他的肩膀、翻过他的头顶；随后双手一拧挣脱出来，顺着他后背一滑，在他抓住之前溜了出去。伊格琳先生回到营地，人人都为这套杂技般的历险惊诧不已。
 
@@ -292,15 +294,16 @@ Mrs. Eigleen made a plan now. “Sometime at midnight,” she said, “we could 
 “I agree with you there,” said Mrs. Eigleen. “But, as I said before, when it comes to saving Eepersip I’d go into thicker magic than there is in the field.”
 
 ===Chinese===
-伊格琳太太如今又定一计。“哪天半夜，”她说，“我们可以提一盏罩纱的灯笼，下草地去找出伊佩西普睡觉的地方。我知道草地很大，可常识告诉我，她会睡在林子附近；所以明晚我们就去试试找她。”
 
-“呃——呃——我说不好。”伊格琳先生答道，“我有点儿怕那片草地，那里怪事层出不穷。”
+伊格琳太太如今又定一计。「哪天半夜，」她说，「我们可以提一盏罩纱的灯笼，下草地去找出伊佩西普睡觉的地方。我知道草地很大，可常识告诉我，她会睡在林子附近；所以明晚我们就去试试找她。」
 
-“到目前为止出过什么事？”伊格琳太太厉声道，“你这个老懦夫。为了救伊佩西普，我马上就能去。”
+「呃——呃——我说不好。」伊格琳先生答道，「我有点儿怕那片草地，那里怪事层出不穷。」
 
-“我也是，我也是。”伊格琳先生忙不迭地说，“我只是觉得那片原野上有些古怪的魔法。”
+「到目前为止出过什么事？」伊格琳太太厉声道，「你这个老懦夫。为了救伊佩西普，我马上就能去。」
 
-“这一点我同意。”伊格琳太太说，“不过，正如我方才所说，为了救伊佩西普，比原野上更浓的魔法我也敢闯。”
+「我也是，我也是。」伊格琳先生忙不迭地说，「我只是觉得那片原野上有些古怪的魔法。」
+
+「这一点我同意。」伊格琳太太说，「不过，正如我方才所说，为了救伊佩西普，比原野上更浓的魔法我也敢闯。」
 
 ===Original===
 So they planned to get up a little after midnight and circle the field near the edge of the woods; and as there were six of them, Eepersip wouldn’t have much chance of escaping if they once got their hands on her. That evening they ate a light supper and went to bed early, and about one o’clock they got up and went out into the great field with a hooded lantern. They circled around it; and at last they found Eepersip hidden in the bushes on the farther edge. Very gently all six laid hands upon her at once.
@@ -312,11 +315,12 @@ But Eepersip, finding herself caught, became angry, and cried in a loud, command
 Then she began to struggle very violently indeed. They had hold of her securely, and so her struggles were in vain. But just as they carried her past a sleeping doe which had no fawn, she uttered a shrill, wild cry; and this so startled the six that they almost dropped her. The doe woke up; and though she was afraid for herself, she was more afraid for Eepersip. She came galloping after them.
 
 ===Chinese===
+
 于是他们计划半夜刚过便起床，沿着林缘绕行原野；一共六个人，一旦真的按住伊佩西普，她便没有多少脱身的余地。那天傍晚他们匆匆用了顿便饭，早早睡下，约莫一点钟起身，提着一盏带罩的灯笼走进大原野。他们绕着圈走，终于发现伊佩西普藏在远处林缘的灌木丛里。六个人一齐非常轻柔地把手按上了她。
 
-“啊，我们逮住她了！”他们得意地欢呼，“我们的辛苦得到报偿了！”
+「啊，我们逮住她了！」他们得意地欢呼，「我们的辛苦得到报偿了！」
 
-可伊佩西普发觉自己被抓住，恼了，大声用命令的口吻喊道：“放我下来！立刻放下我！”她又悄悄对自己补了一句：“这下全完了。”
+可伊佩西普发觉自己被抓住，恼了，大声用命令的口吻喊道：「放我下来！立刻放下我！」她又悄悄对自己补了一句：「这下全完了。」
 
 接着她当真拼死挣扎起来。他们把她攥得牢牢的，挣扎全然无用。可就在他们抬着她走过一头没有小鹿的、睡着的母鹿身旁时，她发出一声尖利狂野的呼喊；这一喊把六个人惊得差点儿撒手。母鹿醒了；它虽为自己害怕，却更替伊佩西普害怕。它撒开蹄子追了上来。
 
@@ -326,9 +330,10 @@ To see the doe galloping swiftly toward them naturally startled old Mrs. Ikkisfi
 “Whew, that was a narrow escape!” Eepersip whispered in one of the doe’s long ears, as they lay down together.
 
 ===Chinese===
+
 眼见一头母鹿飞驰而来，伊基斯菲尔德老太太自然大吃一惊，她原以为一切野兽见了人都会逃窜。通常确实如此——可伊佩西普遇险时另当别论！当时，伊基斯菲尔德太太正抓着伊佩西普身上最要紧的部位——当时谁也没察觉——那就是她的双脚。伊基斯菲尔德太太一撒手，在伊佩西普所需要的短短一瞬里，那双脚触到了地面。伊佩西普猛地挣脱，跃上那头激动得发抖的鹿背，一眨眼双双飞驰而去。其余的人慌忙转身去追那头鹿；可它驮着伊佩西普，早已无影无踪。
 
-“嚯，真是千钧一发！”伊佩西普在母鹿的一只长耳朵里悄声说。这时他们已一同卧下。
+「嚯，真是千钧一发！」伊佩西普在母鹿的一只长耳朵里悄声说。这时他们已一同卧下。
 
 ===Original===
 The next day it rained hard. Eepersip’s parents and their friends spent much time making plans for a day when they could go out. Mrs. Ikkisfield now made a suggestion.
@@ -344,19 +349,18 @@ The next day it rained hard. Eepersip’s parents and their friends spent much t
 So that is what they all planned to do, the next sunny day.
 
 ===Chinese===
+
 第二天大雨滂沱。伊佩西普的父母和他们的朋友们花了许多时间，为能出门的日子定计划。伊基斯菲尔德太太这时提了个建议。
 
-“这个法子，”她说，“同我们昨晚试的非常相像——就是趁伊佩西普睡着时找到她。可我们必须有更多人，更多人！要是能从山脚村子里请些朋友来，他们就能把我们路上遇到的鹿，从抬着伊佩西普的人身边赶开。这样她就没法靠鹿得救了。”
+「这个法子，」她说，「同我们昨晚试的非常相像——就是趁伊佩西普睡着时找到她。可我们必须有更多人，更多人！要是能从山脚村子里请些朋友来，他们就能把我们路上遇到的鹿，从抬着伊佩西普的人身边赶开。这样她就没法靠鹿得救了。」
 
-“这话不假，”伊格琳太太说，“可你要知道，发怒的鹿群常常是很难赶退的。”“这个我知道。”伊基斯菲尔德太太说，“可我们或许能让它们冷静——别让它们发怒。不过，咱们现在另想几个法子吧。这一条不算太好。”
+「这话不假，」伊格琳太太说，「可你要知道，发怒的鹿群常常是很难赶退的。」「这个我知道。」伊基斯菲尔德太太说，「可我们或许能让它们冷静——别让它们发怒。不过，咱们现在另想几个法子吧。这一条不算太好。」
 
-“我一直在想，”拉斯潘太太说，“要是能把伊佩西普引进一小圈围栏里，我们在那儿就能抓住她了。不过我有了个主意：让我们再趁伊佩西普睡着时找到她，抬着她穿过林子，抄一条绕来绕去的路回帐篷，一路砍掉灌木——那边鹿不多，它们要救她也更难。”
+「我一直在想，」拉斯潘太太说，「要是能把伊佩西普引进一小圈围栏里，我们在那儿就能抓住她了。不过我有了个主意：让我们再趁伊佩西普睡着时找到她，抬着她穿过林子，抄一条绕来绕去的路回帐篷，一路砍掉灌木——那边鹿不多，它们要救她也更难。」
 
-“好主意！”伊基斯菲尔德太太喊道。
+「好主意！」伊基斯菲尔德太太喊道。
 
 于是大家决定，下一个晴天就这么办。
-
----
 
 ===Original===
 While they had been conversing in this manner, Eepersip had been sitting in the woods, with a little fawn and its mother for company; and she had been feeding the fawn handfuls of grass and gazing into its gentle eyes. Late in the evening it cleared off and there were promises of a beautiful day tomorrow. And so it was. The sun began to rise slowly, producing wonderful colours—first the most delicate shades of apple-blossom pink; darker on the horizon, and shading off into a pale buttercup yellow. And Eepersip, as she awoke, saw that the meadow was dotted with dark forms which could just be distinguished—the deer were all lying down.
@@ -382,11 +386,12 @@ Now, during the days in which Eepersip had been growing wild she had made friend
 They all tiptoed down the slope and out into the field, where they immediately laid hands on Eepersip once more. She started violently and cried out to the doe who was near. The doe dashed up, but did not succeed in rescuing Eepersip, for Mrs. Ikkisfield ran to hold her back.
 
 ===Chinese===
+
 在伊佩西普日渐野居的那些日子里，她还结识了另一只花栗鼠，它比池边那只还要黏她。伊格琳夫妇和他们的朋友们此刻看见它从林子里蹿出来，绕着伊佩西普撒欢。最后他们望见伊佩西普在草地上躺下，仰望天空。
 
-“这可是抓她的绝佳时机。”伊基斯菲尔德先生望着她，低声对伊格琳先生说。
+「这可是抓她的绝佳时机。」伊基斯菲尔德先生望着她，低声对伊格琳先生说。
 
-“嗯！我也正这么想。”伊格琳先生悄声答道，“咱们出去到原野上试试？”
+「嗯！我也正这么想。」伊格琳先生悄声答道，「咱们出去到原野上试试？」
 
 他们全都踮着脚下了坡，走进原野，立刻再次把伊佩西普按住。她猛地一挣，朝近旁的母鹿喊叫。母鹿飞奔过来，却没能救下伊佩西普，因为伊基斯菲尔德太太跑上去拦住了它。
 
@@ -396,7 +401,8 @@ They all tiptoed down the slope and out into the field, where they immediately l
 But what could they do with her? How could they keep her securely? And, even so, if she was going to continue acting wildly, how much better off were they with her? This was a new question, which no one had thought of. But they decided that, if they could keep her safely, she would become tamed and civilized again. The question of security was the most important just then. Better go home immediately and take Eepersip with them, later returning for their tent and their belongings. This they did, locking Eepersip in the house while they were getting their things; and as they went they rejoiced.
 
 ===Chinese===
-“别管伊佩西普——伊格琳先生和拉斯潘先生对付得了。拦住那头鹿！”伊格琳太太雷鸣般喝道，脸上慢慢涨起红色。除了按住挣扎的伊佩西普的那两人，其余人一齐扑向那可怜的生灵。母鹿逃开了；这样旁人便能腾出手对付伊佩西普。母鹿一路跑去搬它的伴侣做救兵。它们顷刻便折了回来，要知道鹿是世上跑得最快的动物之一。公鹿直扑捉住伊佩西普的人——就差那么一步，因为其他人已经成功把伊佩西普安然弄进了帐篷。
+
+「别管伊佩西普——伊格琳先生和拉斯潘先生对付得了。拦住那头鹿！」伊格琳太太雷鸣般喝道，脸上慢慢涨起红色。除了按住挣扎的伊佩西普的那两人，其余人一齐扑向那可怜的生灵。母鹿逃开了；这样旁人便能腾出手对付伊佩西普。母鹿一路跑去搬它的伴侣做救兵。它们顷刻便折了回来，要知道鹿是世上跑得最快的动物之一。公鹿直扑捉住伊佩西普的人——就差那么一步，因为其他人已经成功把伊佩西普安然弄进了帐篷。
 
 可拿她怎么办呢？怎样才能把她稳稳看住？退一步说，就算看住了，倘若她还要这么野下去，他们得了她又比先前强多少？这是个谁都没想过的新问题。不过他们认定，只要能把她安安稳稳看住，她总会重新驯服、重新变得文明起来。眼下的头等大事是看牢她。不如立刻回家，把伊佩西普一并带走，日后再回来取帐篷和物件。他们照办了；收拾东西的时候，他们把伊佩西普锁在屋里，一路走得欢天喜地。
 
@@ -410,15 +416,14 @@ The sound of breaking glass reached the ears of Mr. Ikkisfield, who was awake, a
 The families, after that adventure, were desperate; and they decided not to make any more plans just then, for winter was coming on rapidly, but to stay at the house until the next summer.
 
 ===Chinese===
+
 可这时，原野上所有的鹿得知它们挚爱的女王伊佩西普被人掳走，都聚在一起商议。它们打算趁她父母熟睡时把她救出来，只要能寻到她被带往何处。它们正卧着想主意，一只小鹿跑了过来，用鼻子拱了拱自己的母亲。它一路悄悄跟着，正知道伊佩西普被关在哪里。大家卧下静候夜幕降临。夜终于来了，鹿群睡去，只留一名守夜的，等满月中天时再唤醒大家。守夜者一发信号，鹿群便起身，由那只小鹿引路，直奔拉斯潘家。伊佩西普被允许睡在外面的门廊上，但门廊的玻璃门全对她关死、锁死了。小鹿径直把它们领到那里。
 
 伊佩西普睡不着；她坐在地板上，在愁苦中低低呜咽。一头公鹿用角轻轻叩响玻璃门。伊佩西普回过头，望见心爱的伙伴们，脸上慢慢漾开笑意。那头公鹿使出最轻的劲儿，连同木框撞碎了一扇玻璃门。随后，除了那只小鹿，鹿群又蹦跳着奔回原野去了。
 
-玻璃碎裂的声音传进醒着的伊基斯菲尔德先生耳中——可惜太迟了；等他把其他人喊醒——他喊的是“起来！起来！外头像是在大干一场！”——伊佩西普早已骑着小鹿的背，朝原野飞驰而去，没了踪影。几家人赶到门廊，只找到那扇撞碎的门。他们虽然听见嗒嗒的蹄声，却知道追也无用。
+玻璃碎裂的声音传进醒着的伊基斯菲尔德先生耳中——可惜太迟了；等他把其他人喊醒——他喊的是「起来！起来！外头像是在大干一场！」——伊佩西普早已骑着小鹿的背，朝原野飞驰而去，没了踪影。几家人赶到门廊，只找到那扇撞碎的门。他们虽然听见嗒嗒的蹄声，却知道追也无用。
 
 经过这场变故，几家的人都绝望了；他们决定暂且不再定什么计划，因为冬天正迅速逼近，只在这房子里住到来年夏天。
-
----
 
 ===Original===
 As for Eepersip, well, she was mighty glad to have got away unhurt. Happy again, she was soon sound asleep in the woods on the edge of the field, cuddled up underneath the doe which had saved her before. She wasn’t sure how to get along through the winter safely, but she had had such a splendid summer that she knew it would be foolish to give up her wild life now. She could manage somehow.
@@ -428,9 +433,10 @@ And so she did. She found that her parents had left her own heavy winter coat in
 With the coat and the prospect of warmth, there came a delightful idea into her head. On the edge of the meadow there was an old dilapidated foxhole. It was very large already; and after about ten days of hard work Eepersip found that the passages could be made exactly large enough for her to crawl into. The earth was so loose and mouldy that it came away without difficulty. She crept down the tunnel a long way, digging as she went. Presently she came to a snug bedroom about five feet square and four and a half high, which was a little less than her own height. But she did not mind stooping, as long as she had this cunning room; besides, she could dig away the ceiling if she wanted to. The room was old and dirty, but Eepersip lined it entirely with grass. Digging around, in one corner she came upon a little packet made of leaves. Inside it were a few cordary-berry seeds.1 She wondered who had made this packet—who had lived in this burrow before her. A person, of that she was sure. These seeds had not by any means rotted; they were still as moist and sweet as ever, and Eepersip rejoiced to them. Digging around some more, she discovered a small square block of wood. Lifting it up, she found great heaps of milkweed pods, kept from springing open by the pressure of the earth against them. She rejoiced in this too. There was enough of the milkweed to make a bed for herself. She covered the bed with her old dress, which she had kept all this time in case she should need it. Never was such a soft bed seen. In the burrow she also built several shelves of boards, and on these she heaped up more cordary berries and their seeds, which were just beginning to come.
 
 ===Chinese===
+
 至于伊佩西普嘛，她安然无恙地脱了身，别提多高兴了。她又快活起来，很快就在原野边的林子里沉沉睡去，蜷在那头从前救过她的母鹿身下。她还没想好怎样平安过冬，可这个夏天过得那么痛快，她知道此刻舍弃野居生活未免太傻。总会有法子的。
 
-她也果真有了法子。她发现父母把她那件厚厚的冬大衣留在了他们当初发现她睡觉的地方；她想，这可帮了大忙。她还欣慰地体会到，父母尽管一心想把她接回去，却不愿她在寒冬里冻死。“他们*到底*是好人！”她暗想。
+她也果真有了法子。她发现父母把她那件厚厚的冬大衣留在了他们当初发现她睡觉的地方；她想，这可帮了大忙。她还欣慰地体会到，父母尽管一心想把她接回去，却不愿她在寒冬里冻死。「他们*到底*是好人！」她暗想。
 
 有了大衣，有了暖和的指望，一个美妙的念头钻进她脑海。草地边上有一处废弃的旧狐狸洞。它本就很大；大约十天的苦干之后，伊佩西普发现那地道正好能掏得让她爬进爬出。泥土松软霉朽，毫不费力便能挖开。她顺着地道往里爬了很长一段，边爬边挖。不多时她来到一间舒适的卧室，约五英尺见方、四英尺半高，比她的个子略矮一点。可她不介意弯腰，只要有这么一间精巧的小屋；再说，她想掀掉顶棚随时都行。屋子又旧又脏，但伊佩西普用青草把四壁整个儿衬了一遍。她四下里挖着，在一角挖出一只树叶包成的小包。里面是几粒科达里莓（cordary-berry）的种子1。她纳闷这小包是谁做的——在她之前，谁在这洞穴里住过？是个人，这一点她确信。这些种子丝毫没有腐烂；依旧湿润香甜如初，伊佩西普为它们欢喜不已。她又挖了一阵，发现一小块方木。掀起来，底下是成堆的马利筋荚果，全靠泥土压着才没绽开。她为此也欢喜不尽。马利筋足够给自己铺一张床。她把旧裙子铺在床上——这条裙子她一直留着，以备不时之需。再没有见过这样柔软的床了。她还在洞里用木板搭了几层架子，上面堆了更多科达里莓和莓籽，它们正刚刚开始结出来。
 
@@ -456,7 +462,8 @@ Eepersip sat down in the snow and wept. But suddenly she straightened up and bec
 Another idea! Why not follow the footprints some night, when there were not so many people around, and when, even if there were, she would not be seen so easily? But there was the question of being able to see the footprints in the dark. No, that would be impossible: the only thing to do would be to wait. For what, Eepersip had not the slightest idea.
 
 ===Chinese===
-可它没有回来。她等了又等，一声声呼唤，它却不露面。“我的小朋友出什么事了呢？”她想。她终于动身去找，一路走一路唤。她查看每一条石缝，看是不是什么东西吓着了它、它扎进了哪处藏身的地方。可她没找到它。最后，她吹着口哨唤着，走近她留下它的地方，就在草地边上。这时她在雪地里看见了什么？脚印——人的脚印！奇皮（Chippy）的小足印本来是朝洞穴方向往回走的，可陌生的脚印迎着它的足印过来，追上了它们——就在那一点上，它的足印戛然而止。随后她发现另一些脚印又朝山下去了。再清楚不过——奇皮被捉走了！
+
+可它没有回来。她等了又等，一声声呼唤，它却不露面。「我的小朋友出什么事了呢？」她想。她终于动身去找，一路走一路唤。她查看每一条石缝，看是不是什么东西吓着了它、它扎进了哪处藏身的地方。可她没找到它。最后，她吹着口哨唤着，走近她留下它的地方，就在草地边上。这时她在雪地里看见了什么？脚印——人的脚印！奇皮（Chippy）的小足印本来是朝洞穴方向往回走的，可陌生的脚印迎着它的足印过来，追上了它们——就在那一点上，它的足印戛然而止。随后她发现另一些脚印又朝山下去了。再清楚不过——奇皮被捉走了！
 
 伊佩西普坐进雪里哭了。可她忽然挺直身子，恢复了本色。何不顺着这些脚印下山，把她的奇皮要回来？她怀着希望冲下山去，一路追踪足印。可她走进一座小村庄，那里她怕被人捉住。她走不下去了；只好折返。
 
@@ -472,15 +479,14 @@ The name of the people who had captured the chipmunk was Brunio. Mr. Brunio and 
 This they had done, and the chipmunk had been tempted. He had come up cautiously and nibbled at them. He loved Eepersip dearly. He had never received harm from one of those queer two-legged creatures. He trusted them. But, while he had been nibbling, Mr. Brunio had sneaked up quietly and taken him. Thus he had been captured.
 
 ===Chinese===
+
 捉走花栗鼠的那家人姓布鲁尼奥（Brunio）。布鲁尼奥先生和他的一对小孪生女儿——弗利特文（Flitterveen）和凯琳（Caireen）——带着雪橇和滑雪板上草地来玩。他们看见花栗鼠四处撒欢，等得心痒难耐。
 
-“我多想自己拥有那只小兽啊！”弗利特文说。
+「我多想自己拥有那只小兽啊！」弗利特文说。
 
-“它看着又冷又饿，爸爸。”凯琳说，“喏，我口袋里有几块饼干。咱们扔给它，看它吃不吃。”
+「它看着又冷又饿，爸爸。」凯琳说，「喏，我口袋里有几块饼干。咱们扔给它，看它吃不吃。」
 
 他们照做了，花栗鼠受了引诱。它小心翼翼地凑上前，小口小口地啃起来。它深爱伊佩西普。它从没在这些古怪的两脚兽那儿吃过亏。它信得过他们。可就在它啃饼干的当儿，布鲁尼奥先生蹑手蹑脚地绕上来，一把将它捉走了。它就这样被俘了。
-
----
 
 ===Original===
 Eepersip was not able to free her little friend until the next spring. She had lived a rather lonely life without him through the winter, and one morning very early she decided to make a desperate attempt to rescue him. She went down the slope of the hill to the river, through grass wet with pearly dewdrops. She stole along the bank of the river behind bushes as much as possible, so as not to be seen. Finally she came to a little wooden bridge, and across this she went. But from there she had no idea how to proceed. She looked all about her, bewildered, afraid among so many houses.
@@ -504,7 +510,8 @@ She took her, shivering with the wetness of the dew, into her burrow, and found,
 Caireen and Flitterveen had thought when they let the kitten go that Eepersip, seeing a new animal, would give them back Chippy. Not so! Eepersip would rather have two animals than one. Besides, she saw how dearly the two loved each other, and would not have parted them for anything now. The Brunios had been disappointed enough at losing Chippy—and now they had lost the kitten too!
 
 ===Chinese===
-伊佩西普机警地四下一望，踮着脚溜出去，打开笼门，一把抓起奇皮，飞奔而去。它就这样获救了；伊佩西普真是快活极了！至于布鲁尼奥一家，发现花栗鼠没了，懊恼得很。他们暗中窥探，摸清了伊佩西普的一些古怪习性。于是一天清晨，他们抱着自家的小猫——双胞胎曾傻里傻气地按毛色给它起名叫“小白”——上到伊佩西普安家的那片原野，把它放在离伊佩西普的洞穴很近的地方，然后趁小猫还没找着他们，飞快跑开了。唉，小白可不大乐意被丢在露水淋淋的草里，晕头转向地先抖抖这只爪子，又抖抖那只。可不多时，伊佩西普就带着奇皮出了洞。望见那一小团白色，伊佩西普还当是草上一块散得格外晚的积雪。不对呀，上回看的时候它分明不在。她随即醒悟，眼下这时节，说什么也下不了雪了。她飞跑到跟前，发现了那只小猫，那样雪白，一双蓝灰色的眼睛像两粒小小的月亮石，正可怜巴巴地仰望着她。因为先入为主把它当成了雪，伊佩西普给它起名叫“雪花”。
+
+伊佩西普机警地四下一望，踮着脚溜出去，打开笼门，一把抓起奇皮，飞奔而去。它就这样获救了；伊佩西普真是快活极了！至于布鲁尼奥一家，发现花栗鼠没了，懊恼得很。他们暗中窥探，摸清了伊佩西普的一些古怪习性。于是一天清晨，他们抱着自家的小猫——双胞胎曾傻里傻气地按毛色给它起名叫「小白」——上到伊佩西普安家的那片原野，把它放在离伊佩西普的洞穴很近的地方，然后趁小猫还没找着他们，飞快跑开了。唉，小白可不大乐意被丢在露水淋淋的草里，晕头转向地先抖抖这只爪子，又抖抖那只。可不多时，伊佩西普就带着奇皮出了洞。望见那一小团白色，伊佩西普还当是草上一块散得格外晚的积雪。不对呀，上回看的时候它分明不在。她随即醒悟，眼下这时节，说什么也下不了雪了。她飞跑到跟前，发现了那只小猫，那样雪白，一双蓝灰色的眼睛像两粒小小的月亮石，正可怜巴巴地仰望着她。因为先入为主把它当成了雪，伊佩西普给它起名叫「雪花」。
 
 她带着它——它被露水浸得直打颤——进了洞，又惊又喜地发现，奇皮认得它，欢天喜地朝它扑过去。实情是，奇皮被囚的那些日子常常见到这只小猫，还在笼子里同它玩过许多快活的游戏。
 
@@ -522,13 +529,14 @@ It was now summer, and the Brunios—Mr. Brunio, Caireen, and Flitterveen—deci
 Snowflake took back the step.
 
 ===Chinese===
+
 这时已是夏天，布鲁尼奥一家——布鲁尼奥先生、凯琳和弗利特文——决定登上艾基恩嫩峰，设法要回他们的小猫。他们转悠了一阵，终于来到林边一块向阳的地方。那是一片丰草之地，四周围着刚开花的黑莓丛。近处边上睡着奇皮，当中是雪花，正洗着脸，玩着微风中打着旋的干橡叶。雪花听见悄声说话，微微一惊，随后抬起头来。伊佩西普不在，她找甜球茎和草根去了。
 
-“过来，小白，亲爱的！”凯琳喊道。可雪花不认得自己的旧名字了，自从伊佩西普给它改了名。
+「过来，小白，亲爱的！」凯琳喊道。可雪花不认得自己的旧名字了，自从伊佩西普给它改了名。
 
-“喂，糖罐儿！”布鲁尼奥先生说。（他已经叫顺了口，因为它爱吃糖，惯于把爪子伸进糖罐里去掏。）这一声多少熟些，它向前挪了一步。
+「喂，糖罐儿！」布鲁尼奥先生说。（他已经叫顺了口，因为它爱吃糖，惯于把爪子伸进糖罐里去掏。）这一声多少熟些，它向前挪了一步。
 
-“就是这样！”弗利特文给它打气，“过来！”
+「就是这样！」弗利特文给它打气，「过来！」
 
 雪花又把那一步收了回去。
 
@@ -572,6 +580,7 @@ She sometimes made up words for her melodies—little songs of Nature. She would
 She told the deer that *she* felt like a butterfly, and that the wind was snowing *her* when she danced. And then she gave them handfuls of lush grass.
 
 ===Chinese===
+
 那个夏天，伊佩西普是在一阵接一阵的舞蹈、欢笑和嬉闹里度过的。她从未这样快活过。每一天，她都觉得比起前一天，自己更爱那些走兽、飞鸟和蝴蝶——更爱大自然的一切。她爱看同一批鸟儿今年又飞回来。她最爱的是那些翅膀色彩缤纷的娇美蝴蝶。她会在草地上一躺几个钟头，看眼前发生的一切。她能想象空中的微型城市，看见小蝴蝶和小鸟从城里不停地进进出出。地上也有城市，蚱蜢和蟋蟀的乐队就在草丛里演奏。
 
 她有时为自己的曲子编词——一支支大自然的小歌。她一遍遍地唱，有时清亮，有时低吟。
@@ -600,8 +609,6 @@ She told the deer that *she* felt like a butterfly, and that the wind was snowin
 
 她告诉鹿群，*她*觉得自己就是一只蝴蝶，她起舞的时候，风里飘落的雪片就是*她*。说完，她捧给它们一把把鲜嫩的青草。
 
----
-
 ===Original===
 At the end of that first winter Mrs. Eigleen began to feel ill. No one knew what was the matter with her. She spent the spring in continual weeping and hysterics. Towards the summer she began to feel seriously ill. They had had several different doctors in to see her, but none of them could find out exactly what the matter was, for she refused to tell anyone anything, even though she said she herself knew. One afternoon she called her friends round her and bade them take her over to the meadow, where they would surely see Eepersip. They took her out, but never a trace of Eepersip did they see. And Mrs. Eigleen kept on having her fits of weeping all through the summer, even more frequently than before.
 
@@ -610,11 +617,12 @@ Now, by this time Mrs. Eigleen, her husband, and all her neighbours had found ou
 The next day they tried again: It was dawn, and Eepersip was lying in the centre of the meadow with Snowflake and Chippy by her side. She had had her breakfast, but she lay on the grass watching the sun rise and send away the shadows to right and left, flushing the sky with delicate pink and yellow. The deer were still laying down. Eepersip heard a sound of voices talking, followed by a roar of laughter; and instantly, of course, she grew suspicious. She heard: “Mr. Wraspane, will you come with me?” “Certainly, Mr. Eigleen.” “Mrs. Ikkisfield, you come with me. We are the ones that are not so skilled in slyness. We will go up on the hill and guard there.” “All right, Mrs. Eigleen.”
 
 ===Chinese===
+
 第一个冬天将尽时，伊格琳太太觉得身子不适起来。谁也不知道她得了什么病。整个春天，她都在不断的哭泣和歇斯底里里度过。入夏之后，她病得更重了。他们请了好几位不同的医生来看，可谁也查不出究竟，因为她什么都不肯对人说，尽管她讲自己心里明白。一天下午，她把朋友们唤到身边，请他们带她去草地上，说在那儿准能见到伊佩西普。他们带她去了，可伊佩西普的影子也没见着。整个夏天，伊格琳太太的哭泣一阵接着一阵，发作得比先前更勤了。
 
 到这时，伊格琳太太、她丈夫和所有邻居都已查明，伊佩西普把小白从布鲁尼奥家带走了；因为他们有一回在原野上见过伊佩西普。她头上戴着花冠，蝴蝶一簇簇聚在上面，像成串的葡萄；奇皮和雪花在她四周嬉闹。伊格琳夫妇、伊基斯菲尔德夫妇和拉斯潘夫妇下了草地，来到布鲁尼奥先生家（他们中间有几位认得布鲁尼奥家，认出了那只小猫），他把自己的种种遭遇讲了一遍。就在那天下午，他们回到草地追伊佩西普，可没能抓住她，因为她抱起雪花和奇皮，跨上一头母鹿，那鹿载着他们乘风而去。
 
-第二天他们又试了一回。那是黎明时分，伊佩西普躺在草地中央，雪花和奇皮守在身旁。她已用过早饭，正躺在草上看太阳升起，把影子向左右两边驱散，给天空染上淡淡的粉与黄。鹿还卧着。伊佩西普听见一阵说话声，跟着是一阵哄笑；她自然立刻起了疑心。她听见：“拉斯潘先生，你跟我来吗？”“当然，伊格琳先生。”“伊基斯菲尔德太太，你跟我来。我们是不擅长耍滑的。我们上小山上去把守。”“好的，伊格琳太太。”
+第二天他们又试了一回。那是黎明时分，伊佩西普躺在草地中央，雪花和奇皮守在身旁。她已用过早饭，正躺在草上看太阳升起，把影子向左右两边驱散，给天空染上淡淡的粉与黄。鹿还卧着。伊佩西普听见一阵说话声，跟着是一阵哄笑；她自然立刻起了疑心。她听见：「拉斯潘先生，你跟我来吗？」「当然，伊格琳先生。」「伊基斯菲尔德太太，你跟我来。我们是不擅长耍滑的。我们上小山上去把守。」「好的，伊格琳太太。」
 
 ===Original===
 As Eepersip lay there in the field, two men broke out of the woods right near where she was lying. She sprang to her feet, caught Chippy and Snowflake in her arms, and ran. Before she could snatch up the two little animals, Mr. Eigleen was just able to seize her dress as she darted by him. But, of course, the fern that he caught hold of came out in his hand, and she ran along toward the hill—a foolish thing to do, for she had just heard that there were two people guarding it. Still, that was just about the only thing that she could do, for the other two, Mr. Ikkisfield and Mrs. Wraspane, had also come out of the woods and blocked her path.
@@ -652,13 +660,12 @@ Although the people who were trying to capture Eepersip and the kitten were natu
 Now was Eepersip’s chance, and she worked harder than ever. At last, with the aid of Chippy and Snowflake, who helped a lot by digging around the pegs, Eepersip got out of the first net and began tugging at the second. She didn’t try to dig up the pegs of this one: instead, all three tried to dig under it, and at last they had made a hole large enough for Eepersip to crawl through. The fibres of the third net were rather rotten, so that Eepersip tore it easily. Each peg of the fourth and fifth nets came up at one mighty yank; Mr. Brunio and his helpers had put the last nets down in a great hurry, in order to get their luncheon. Then Eepersip, with the two little animals, fled from that dread place, across the bridge and back to the meadow, where she found a sheltered spot and slept.
 
 ===Chinese===
+
 伊佩西普动手拔桩；花栗鼠和小猫则在每个桩脚下刨土，好让她拔得省力些。那些桩对伊佩西普的小手实在太大，捏不舒服，可在这样的险境里她哪还想什么舒服，只管用灵巧的手指大胆地干。她拔起两三根之后，伊格琳夫妇和他们的朋友们走上前来，把桩重新钉得比先前更牢，害得伊佩西普只得从头再来。
 
 这些一心想捉住伊佩西普和小猫的人自然渐渐饿极了，可谁也不愿让荆棘丛没人看守。倒是布鲁尼奥先生（他饿得尤其厉害）说，他这样的网还多着呢，不妨把荆棘丛全罩上，赶紧回去吃午饭。只要钉得牢牢的、吃得快些，趁他们再出来之前，伊佩西普逃掉的余地不大。于是他们又罩上四张网，进屋去了。
 
 这下轮到伊佩西普了，她干得比先前更卖力。终于，靠奇皮和雪花帮忙——它们在桩脚刨土，帮了大忙——伊佩西普钻出了第一张网，开始拉扯第二张。这一张她不去拔桩：三个一齐从网下刨，终于刨出一个刚够伊佩西普爬过的洞。第三张网的绳索颇朽，伊佩西普一撕就开。第四第五张网的桩，一使劲便拔了起来；布鲁尼奥先生和他的帮手们为了赶午饭，最后几张钉得慌慌张张。随后伊佩西普带着两个小家伙逃出那可怕的所在，过了桥，回到草地，寻了个避风的角落睡了。
-
----
 
 ===Original===
 The three families were much disgusted with themselves for not catching Eepersip and the kitten; but they promised Mr. Brunio that they would try again. There followed a week of rainy weather, during which they made no attempts, but laid plans. As soon as the weather cleared, they tried one of these plans; and Snowflake had a narrow escape.
@@ -684,15 +691,14 @@ Then she saw that Mr. Eigleen had started to climb the great tree. He got about 
 As soon as they were well out of sight and hearing, Eepersip came down in a series of leaps from limb to limb. At length she got to the bottom, where the last limb was seven feet from the ground. She braced herself as firmly as she could on this, and then she jumped. It was a marvellous jump in the dark, and she landed on the ground unhurt, though very tired and covered with bits of bark. “My, that was a dreary adventure!” she said sleepily, as she crawled off to find a place to sleep.
 
 ===Chinese===
+
 七英尺以下没有枝桠。伊佩西普纵身一跃，抓住一根枝干，一荡翻了上去。从那根枝干她又越攀越高，直到树梢。树梢悠悠地摇曳，即便承着她轻轻的分量也摇得壮美，却不咯吱作响，不像要断的样子。她端坐在高高的枝桠间，透过黑压压的针叶和层层粗壮的枝干，望着下面远得小小的人们。那是个奇妙的夜晚。天空缀满鲜明银色的星。除了西天边上——那里正迅速堆起一带云，衬在深群青色的夜空上——四下没有一丝云，银河横贯，铺成一条光的路。伊佩西普俯望坚实的枝干之间，觉得自己已成了这棵亲爱大树的一部分。
 
 可怜的奇皮和雪花刚经历了那一切，又累又困。伊佩西普对它们柔声低语，心里想着自己经历过的种种。她一点儿也不头晕，只是累，而且她知道，在上面万万睡不得。
 
 这时她看见伊格琳先生开始爬这棵大树。他爬到大约一半便停住了。她记得那个地方：当初对她也难。那里没有一条能落脚的枝干；下一条已齐到他脖子那么高。问题是，他怎么上到那条枝上去？他可没有伊佩西普那样的力气把自己拽上去。他试了许久；可他的谨慎终究压倒了他。他终于绝望地退了下去；人们走了，把安宁留给了伊佩西普。
 
-等他们走得望不见、听不见了，伊佩西普便从枝到枝一连串跳跃着下来了。最后她到了底下，末一根枝干离地七英尺。她在枝上尽力撑稳身子，纵身一跳。黑地里这一跳妙极了，她安然落在地上，虽又累又沾了一身碎树皮，却毫发无伤。“哎呀，这一场冒险可真闷人！”她睡意朦胧地说着，爬开去找睡觉的地方了。
-
----
+等他们走得望不见、听不见了，伊佩西普便从枝到枝一连串跳跃着下来了。最后她到了底下，末一根枝干离地七英尺。她在枝上尽力撑稳身子，纵身一跳。黑地里这一跳妙极了，她安然落在地上，虽又累又沾了一身碎树皮，却毫发无伤。「哎呀，这一场冒险可真闷人！」她睡意朦胧地说着，爬开去找睡觉的地方了。
 
 ===Original===
 Eepersip saw no more of the Brunios or her parents, and she decided that they had given up chasing her and Snowflake for the winter—a winter which she and her two friends spent undisturbed, playing with the leaves and shadows.
@@ -756,13 +762,14 @@ One night Eepersip woke up to find the full moon as if hanging in the sky. A few
 And so, just after dawn, she left her beautiful home in the field and journeyed toward the ocean. She went to the edge of the meadow with a herd of deer daintily tripping after her. She turned and cried: “Goodbye, O deer! for probably I shall never see you again.” She kissed the ground of the meadow, and she wept to think that she was leaving it; but she knew that her love for the sea had become greater than her love for the meadow. And then she went away—sadly, yet happy at the prospect of a new and beautiful life by the foaming, churning rocks and the white-capped waves.
 
 ===Chinese===
+
 冬天就这样过去了。每天傍晚日落时分，伊佩西普都会走到草地边上，久久凝望那映着绚烂落日色彩的大海。每回望去，它都显得那样美，那样美！每回她想朝它走去，脚下的草地却仿佛成了一块巨大的磁石，吸住她的双脚。
 
 春天来了，花与叶一同来了。
 
 一天夜里，伊佩西普醒来，只见一轮满月仿佛悬在天上。几颗淡淡的星依稀可见。她想再睡，却睡不着。终于，她从苔藓床上起身。露水浓浓地压在草上，蹭着她赤裸的双脚，凉丝丝的好不舒服。她完全醉心于这夜的美丽，轻快地跑到那处常能望见大海的地方。她看见了它——满月映在海中——一团柔柔的银球，在荡漾不定的水面里闪烁、颤动。这一次伊佩西普受不住了。她再也支撑不住——她的心屈服了。她决定，第二天早晨就去满足自己的渴望。
 
-就这样，天刚亮，她离开了原野上美丽的家，向大海进发。她走到草地边上，一群鹿踩着轻盈的碎步，斯斯文文地跟在她身后。她回过身喊道：“再见了，鹿儿们！我怕是再也见不着你们了。”她亲吻草地的土地，想到要离开它，她哭了；可她知道，她对海的爱已经胜过了对草地的爱。随后她走了——怀着忧伤，也怀着欢喜，盼望着泡沫翻涌的礁石与白帽似的浪涛边，那崭新而美丽的生活。
+就这样，天刚亮，她离开了原野上美丽的家，向大海进发。她走到草地边上，一群鹿踩着轻盈的碎步，斯斯文文地跟在她身后。她回过身喊道：「再见了，鹿儿们！我怕是再也见不着你们了。」她亲吻草地的土地，想到要离开它，她哭了；可她知道，她对海的爱已经胜过了对草地的爱。随后她走了——怀着忧伤，也怀着欢喜，盼望着泡沫翻涌的礁石与白帽似的浪涛边，那崭新而美丽的生活。
 
 ## II The Sea / II 大海
 
@@ -834,6 +841,7 @@ She walked back to the point where the cliff towered from the beach. She climbed
 Another miracle! She had never had a chance to swim before, but somehow she did it naturally now. It was an instinct in her to kick with her legs and throw out her arms in the right way. Fortunately she had landed in the place without rocks. Shaking herself in imitation of the gulls, so that silvery drops flew from her in all directions, she began to swim about. She played in the water for a time, entranced, singing as she had never done before, even in the meadow. After a while she came out, all shining, laughing and dancing. But it was then too late in the day to play any more; so she lay down on the sand, well out of reach of the tide, and slept, with the murmuring of the sea in her ears all night.
 
 ===Chinese===
+
 这片沙滩的一端几乎被一面巨大的岩架压在头顶上。沙地被五颜六色的贝壳映得闪闪发亮，边上镶着冲上岸来的海草。小小的矶鹬足迹布满沙滩。伊佩西普在那里待了很久，凝望浪头，凝望一切。
 
 沙滩一端的石梁引了她好一阵子的注意。她看着海鸥怎样无所畏惧地振着颤动的翅膀俯冲下去，向下，再向下，然后又浑身披着银亮的水珠飞起来，四处翱翔。这时她便回头望那座小小的峭壁。她想：「*我*不会飞！*它们*是从空中飞的，我不会。我可以从峭壁上飞呀！为什么不行？」随后她出了声：「我*一定*要当一只鸟——我*一定*要飞起来！」
@@ -841,8 +849,6 @@ Another miracle! She had never had a chance to swim before, but somehow she did 
 她走回峭壁从沙滩上拔地而起的地方，爬了上去。她在下面极深的水里选定一处地方，那里没有那些看着阴险的岩石。然后，她把双臂摆了几摆，鼓足大大的勇气，腾身一跃，落进了深水里。
 
 又一个奇迹！她从前从来没有机会游泳，可这会儿不知怎么竟无师自通。用腿蹬水、把双臂按着正确的姿势划出去，仿佛是她与生俱来的天性。幸亏她落在了没有岩石的地方。她学海鸥的样子抖了抖身子，银亮的水珠便朝四面八方飞散，随后她游动起来。她在水里玩了一阵，如痴如醉，唱着歌，连在草地上时也不曾这样唱过。过了一会儿她上了岸，浑身晶亮，又笑又跳。可这时天色已晚，玩不成什么了；于是她在沙滩上躺下——离潮水远远的——睡熟了，耳边整夜是大海的絮语。
-
----
 
 ===Original===
 It had been high tide; but the tide was now going out, and near the beach the tops of the great rocks were appearing. To Eepersip, who had never before been near the ocean, these things which happened every day were strange and delightful, and she could not look at them enough. Each wave was pure blue, topped and trimmed with spray. As the waters drew back Eepersip had to retreat; for the low tide revealed more and more rocks, and the spray that hit upon them flew back farther and farther. Gradually they were left bare and dry, and Eepersip arranged seaweeds and sea-plants in the little pools left in their hollows. When, at last, high tide came in, she sorrowed to watch them become part of the sea again. But she knew, of course, that when the tide went out other pools would be left—perhaps more than there had been before.
@@ -854,6 +860,7 @@ In this way the days passed, with something new all the time. But she did not fo
 She slept in a crevice in the rocks at the end of the beach. There was a tunnel under the rocks that the water had cut; if she crept to the farther end, no tide could reach her. There was a spring in the pasture in back of the beach, about a hundred yards away, and there Eepersip got her supply of fresh water. It made a merry brooklet which ran bubbling down a small hill and into the sea. When it was stormy she had a habit of merely snuggling under the rocks as far as she could go, to watch the glistening whitecaps and listen to the crashing surf. But before she had seen many storms she stayed out when they weren’t too severe, and sometimes played about in the waves—and she liked to be ducked.
 
 ===Chinese===
+
 刚才还是满潮；此刻潮水退了下去，近岸的大岩石顶渐渐露了出来。对从没到过海边的伊佩西普来说，这些每天都要发生的事既新奇又可爱，怎么看也看不够。每一道浪都是纯净的蓝，顶上镶着浪花的白边。海水退下去时，伊佩西普只好跟着后撤；因为落潮露出的岩石越来越多，砸在岩石上的浪花也越飞越远。渐渐地，岩石被晾得又干又裸，伊佩西普便在岩石凹处留下的小水洼里布置起海草和海藻来。等到满潮终于涌回，她难过地看着它们重新变回大海的一部分。不过她当然知道，潮水退去之后还会留下别的水洼——说不定比先前还多。
 
 在沙滩后面的岩石间，伊佩西普发现了一个由风暴的飞沫砸成的水洼。她用褐色和绿色的海草给它镶了边。她从周围岩石上拾起几只退潮晒干的螺，把它们抛回大海。她又用手捉了几条懒洋洋却很好看的小鱼，放进自己的水洼。正忙着，她注意到潮水涨上来了——她太专心于手头的活计，竟没有看见。潮水这会儿几乎要漫到她跟前了。她停下手里的事，不安地望着，生怕它淹到她的水洼。可是，令她大喜过望的是，没有。浪头舔啊舔的，仿佛万分想要，却怎么也够不着；伊佩西普不再担心，继续她快活的玩耍。
@@ -861,8 +868,6 @@ She slept in a crevice in the rocks at the end of the beach. There was a tunnel 
 日子就这样过去，时时都有新鲜事。可她没有忘记自己的小水洼。她照料着它，添上新的海草和石子，哪条鱼死了，就再补上一条。
 
 她睡在沙滩尽头岩石间的一道缝隙里。岩石底下有一条被水凿出的隧道；只要爬到最里头，再大的潮也够不着她。沙滩后面的牧场上有一眼泉，离着大约一百码，伊佩西普的淡水便取自那里。泉水果成一条欢快的小溪，汩汩地淌下一座小丘，流进大海。起风暴的时候，她习惯尽量往岩石深处一缩，看闪闪发亮的白浪头，听轰然砸碎的浪涛。可没见过几场风暴之后，只要风暴不算太猛，她就待在外头，有时还在浪里玩耍——她喜欢被浪头按进水里。
-
----
 
 ===Original===
 In her explorations along the shore one day Eepersip found a great raft, made from interlacing twigs and plastered over with clay and pitch. Here and there great water-soaked ropes bound it firmly. It had been washed up on the shore, and from a long period in the sea, had become terribly slimy and waterlogged. Eepersip hauled it to the water to see if it would hold her weight, but it sank immediately. So she let it dry off in the sun for a long time; and at last, when it had become quite dry, she tried again. This time it held her. It started drifting off to sea with her on it, but she quickly slipped off and took it to shore again. A few days afterward Eepersip found a board, about three feet long and broad enough to serve perfectly as a paddle.
@@ -884,9 +889,10 @@ She looked for a long time; she looked steadily. And then, not far off, she saw 
 Soon she came to the shore—a smooth beach. She pulled up her raft, well out of reach of the advancing tide, and started for the bushes to find a place to sleep. For the first time since night had fallen, she noticed the wondrous beauty of the moon, almost full, and the stars that showed faintly their silvery faces. She crawled in among the bushes, and, watching all these lovely things and listening to the soft murmuring of the waves, which were now calm again, she fell into a deep, delicious sleep.
 
 ===Chinese===
+
 一天，沿着海岸探察的伊佩西普发现了一只大木筏，用交错的树枝扎成，外面糊着黏土和沥青。几根浸透了水的大缆绳东一道西一道，把它捆得结结实实。它是被冲上岸的，在海水里泡得太久，已经滑腻不堪、灌满了水。伊佩西普把它拖下水，看它可载得住她的分量，它却立刻沉了。于是她让它在太阳底下晒了很久；到它彻底干透，她又试了一回。这一回它载住她了。筏子载着她开始往海里漂，她赶紧滑下来，把它又弄回岸上。几天之后，伊佩西普找到一块木板，约三英尺长，宽度正好做一只桨。
 
-这正是她想要的东西。她把木筏拖到没顶的深水处，爬上去，拿起桨，欢欢喜喜地划了出去。
+这正是她想要的东西。她把木筏拖到齐她身深的水里，爬上去，拿起桨，欢欢喜喜地划了出去。
 
 她用力划着，水打着旋、涌着流，木筏破水而行。有时她来到一片浅沙洲，有时又来到深得吓人的地方，朝下一望，满眼只是森然可怖的影子。有一回，木筏闯进一群洋红色小鱼中间，它们的鳍又长又尖。当然，她一闯进鱼群，它们便朝四面八方散开了。
 
@@ -901,8 +907,6 @@ Soon she came to the shore—a smooth beach. She pulled up her raft, well out of
 她望了很久；一动不动地望着。忽然，不远处，她看见一团黑黢黢的东西，映在夜空深蓝的底子上，像是陆地——有福的陆地！她看出浪头正径直朝它涌去。她欢喜地叫了一声，解开木筏，跳上去，用桨徒劳地一撑，继续前行。
 
 很快她到了岸——一片平顺的沙滩。她把木筏拖到高处，让涨上来的潮水怎么也够不着，然后朝灌木丛走去，找个睡觉的地方。入夜以来，她第一次注意到那轮近圆的月亮妙不可言的美，和星星们隐约露出的银色脸庞。她爬进灌木丛，望着这一切可爱的事物，听着此刻重归平静的浪头的轻柔絮语，坠入了深沉而甜美的睡眠。
-
----
 
 ===Original===
 The next day the sea was absolutely calm. The sun was shining brilliantly on the water, making it dance and sparkle. Even Eepersip, who was so accustomed to waking in a different place from where she had been yesterday, was surprised to find herself where she was, and she had to rub her eyes hard to make sure that she was not dreaming. Then the whole adventure came back to her—the raft, the windy night, the raging sea, and the happy landing on this shore. There was her raft, lying on the beach just where she had left it.
@@ -952,13 +956,12 @@ She was awakened by shrill cries which pierced the air. Looking up, she saw a fl
 Soon she passed the cottage; and then—there was her sea again, just as she had left it, with the waves beating the sandy shore. The gulls were screaming and diving; everything was excited and trembling. With a cry of ecstasy, Eepersip sprang into the waves.
 
 ===Chinese===
+
 她望着大海像翡翠一样伸展出去，直到仿佛与蓝天相接，每一道浪仿佛都往伊佩西普心里送去一阵疼痛。突然她一跃而起，像一头小鹿般向下奔去。她闯过树林，闯过密密的树丛和荆棘，终于来到水潭边。可潭子的种种美，她一眼也无心去看；她心里只有大海。她歇了一秒；随即又上了路，跌撞着、腾跃着，一路在树林里杀出一条道。等她再一次来到那光之潭——草地时，已是筋疲力尽。她一动也不能动，倒进柔软可爱的草里，望着蝴蝶像生了翅膀的珠宝在头顶翻飞。随后她坠入深沉酣沉的睡眠。
 
 尖利的鸣声刺破天空，把她惊醒。抬头望去，她看见一群海鸥，长长的窄翅膀是浪花的颜色，正振翅飞向大海。这时她想起，自己也正该飞向大海去，便喊道：「哦幸福的鸟儿，我真愿与你们同行，用这样闪光的速度飞去！」在她看来，大海是在她的照看之下的，而她由于愚蠢的忘性，竟从它身边走开了——离开了她的看守，把它丢给野兽们发落。当然，只要她细想一分钟，就会看出这念头多么不成比例；可她只会责怪自己，还会幻想出一个可怕的怪物，趁她不在便来把大海喝个精光。于是她开始与疲乏搏斗、挣扎，直到凭着一股拼死的劲头，重新跑了起来。这一来就再也停不下了！她旧日的力气仿佛回来了——那是在她开始探察树林之前曾有过的力气，如今想来，那不过是一场愚蠢念头的产物。一旦重新跑起来，她的双脚便怀着巨大的渴望生出翅膀，贴着地面飞掠。
 
 很快她掠过了那座小屋；随后——她的大海又在那里了，正如她离开时的模样，浪头捶打着沙滩。海鸥尖叫着、扎着水；一切都兴奋得发颤。伊佩西普欢叫一声，跃进了浪里。
-
----
 
 ===Original===
 Many happy days Eepersip spent here, living in the vicinity of the hated little cottage. Since she had come from the sea she had worn a mermaid dress of seaweeds, fastened at the neck by a white shell with a hole through it. Her favourite play was with the waves. She could swim now, even under water, with a speed that surprised herself, and she dived gracefully from all the rocks that she came upon. But it was watching the sea that fascinated her more than anything else. She would sit for hours at a time on the rocks and listen to the waves bellowing beneath her. Sometimes, when they were very high, she would go down on the low rocks and shout with delight when the white spray rushed along and whirled itself up into her face. The waves would wash her over and over and play with her in their salty hands, and, though they seemed rough and wild, something always guided her away from the treacherous rocks which they headed for.
@@ -1160,6 +1163,7 @@ Eepersip fell on her knees in front of him and said entreatingly: “Will you do
 “All right, Eepersip. I won’t.” She looked at him doubtfully. “I *promise* you I won’t. Goodbye. I like you.”
 
 ===Chinese===
+
 伊佩西普在他面前跪下来，恳求道：「你能替我做一件事吗？」
 
 「我愿意——也许。」
@@ -1175,8 +1179,6 @@ Eepersip fell on her knees in front of him and said entreatingly: “Will you do
 「那我就再也不跟你玩了。」
 
 「好吧，伊佩西普。我不说。」她将信将疑地望着他。「我*向你保证*，我不说。再见。我喜欢你。」
-
----
 
 ===Original===
 Eepersip was delighted with her little friend. She waited anxiously for him to come out. Presently he came.
@@ -1306,13 +1308,12 @@ She had a little sister!—it was too much. And that little sister haunted her d
 But the problem of getting back home to see her did not appear so serious to her now while she had Toby to play with.
 
 ===Chinese===
+
 伊佩西普越听越惊——听得入了迷、着了魔。可他们的话音一停，缚住她的那道魔咒便断了。她飞快地遁入树林。她来到一处熟悉的地方，一片被蕨草围着的空地，几丛野蔷薇正在开花。
 
 她有一个小妹妹！——这消息太大了。那个小妹妹从此萦绕着她的梦和想象，让一切都显得不如先前快乐了。她生出一种奇怪的渴望——想见她的渴望。她现在大概有好几岁了。伊佩西普已经忘了「一年」是什么意思，可她模糊地觉得，弗勒里丝活在世上已经有些时候了。为什么没有人告诉她？她生出一种气恼的怨怼，可一想起父母*其实*一直在拼命想告诉她，这股气立刻消了。是的，一个计划确乎正在伊佩西普心里成形——但绝不是让自己被捉住、被驯服、被带回家的计划。不，绝不是。她梦想着有一天悄悄回家，见一见弗勒里丝，像如今同托比玩那样同她玩。她默默猜想，妹妹会不会有点像那个金发小男孩。她猜想弗勒里丝会不会也偷偷同她玩。要是弗勒里丝像托比一样，那该多好！
 
 不过，回家看她的问题，如今有托比陪着玩，在她眼里也就不算那么严重了。
-
----
 
 ===Original===
 She continued her beloved explorations, discovering islands, beaches, peninsulas, and rocks out of sight of land, which she charted down in her mind, so that she could almost always find them.
@@ -1358,11 +1359,10 @@ So one cold day she swam back to the cottage. The Carrendas’ tent was gone; ev
 But just as she was preparing to start after Fleuriss, her reason again detained her. Fleuriss of course could not begin her wild life in the winter: she must have a summer of it first, to see what it was like. So Eepersip waited patiently till spring. During the winter she lived in a great pasture on a hill behind the cottage.
 
 ===Chinese===
+
 于是在一个寒冷的日子，她游回那座小屋。卡伦达家的帐篷已经撤走；一切如旧。可这一回，它看上去不再可恨。她推开门，走进那间带壁炉的舒适小客厅。随后她把整座屋子彻底察看了一遍。她发现一个房间，墙上装着玻璃橱柜，摆满了各式海草、贝壳和珊瑚的精彩收藏（弗勒里丝见了该多喜欢呀！她想）；还有一间小小的厨房。有一间小小的阁楼屋，梯子穿过一道活板门通上去，屋里有一张软和的小床，铺着暖毯，还有一座壁炉。床上方开着三扇吊窗，伊佩西普爱这样想：弗勒里丝从这几扇窗里望见星星，该有多欢喜。上到二楼，她来到一处温暖舒适的凹室，玻璃门开向一座游廊，任凭风吹日晒，俯瞰大海：还有两间阳光充足的卧室。
 
 可就在她准备动身去接弗勒里丝时，理智又拦住了她。弗勒里丝当然不能在冬天开始野生生活：得先过一个夏天的野日子，看看那是什么滋味。于是伊佩西普耐心等到春天。整个冬天，她住在小屋后面山上一片大牧场上。
-
----
 
 ===Original===
 The spring came round incredibly soon, and again Eepersip prepared to start.
@@ -1492,6 +1492,7 @@ Mrs. Eigleen was astounded enough not to contradict her. "Perhaps," she said.
 Eepersip descended again and ran off to her safe hiding-place in the lilac-bush. "She is so, so lovely!" she thought. "I want her more and more."
 
 ===Chinese===
+
 接着弗勒里丝看见了那些花。「啊，妈妈，」她叫起来，「是您带给我的吗？」伊格琳太太惊得说不出话。
 
 「咦，不是！」她答道。
@@ -1502,7 +1503,6 @@ Eepersip descended again and ran off to her safe hiding-place in the lilac-bush.
 
 伊佩西普又下了树，跑回丁香丛里安全的藏身处。「她真是、真是太可爱了！」她想，「我越来越想要她了。」
 
----
 ===Original===
 In a short time little Fleuriss appeared with Mrs. Eigleen. "Fleuriss," said her mother, "you may play here in the garden, but don't go outside it, and don't climb the trees."
 
@@ -1581,6 +1581,7 @@ Mrs. Eigleen went in, and Fleuriss began to run about and play. Then Eepersip st
 "Oh, how beautiful!" exclaimed the little girl. But when she looked up, Eepersip had vanished.
 
 ===Chinese===
+
 「蜜蜂蜇人，」弗勒里丝说着往后缩，「它们蜇人，蜇得可疼呢，伊佩西普。」
 
 「哦，可蜜蜂爱咱们，所以不蜇咱们，」伊佩西普答道，「它们只蜇那些想害它们的人。咱们不会伤害它们。」
@@ -1590,8 +1591,6 @@ Mrs. Eigleen went in, and Fleuriss began to run about and play. Then Eepersip st
 「哦，来呀，」伊佩西普说，「来呀，别走开。你妈妈不会介意的；她看见你那么快活，只会高兴。*求你*来吧。」伊佩西普双手伸出，像在恳求，把一环环花圈、一串串浆果撒遍弗勒里丝周身——绯红的、金黄的、霜白的。
 
 「哦，多美呀！」小姑娘叫道。可她一抬头，伊佩西普已经不见了。
-
----
 
 ===Original===
 Suddenly the door opened and Mrs. Eigleen stepped out. Eepersip had darted under the welcome branches of an apple-tree, whose thick blossoms kept her from sight.
@@ -1739,11 +1738,10 @@ Again they came into a great meadow dotted with flowers. Butterflies with soft w
 But Fleuriss had a stranger one. As Eepersip danced along, it seemed as though her feet barely touched the ground. The flowers and grasses swayed gently beneath her, but they were not crushed. And Fleuriss felt a bit of dread coming into her mind—dread of living and staying with this strange sister. What if she should grow tired of Fleuriss and run off? Suppose she should change into a tree—a leaf—a sprite? But Fleuriss fought with this feeling—because she wanted to live by the ocean, and to do the things that Eepersip had promised.
 
 ===Chinese===
+
 她们又走进一片繁花点点的大草地。软翅的蝴蝶爱抚地轻拂伊佩西普的脸颊。弗勒里丝在花间舞过，在伊佩西普看来，她自己也像一只小蝴蝶了。天空是一种天堂般的深蓝——浓郁深湛的蓝，却又盛满了太阳的全部金色与积雪的全部清凉，闪闪发亮。她能望进它好几英里深，仿佛它忽然比平日离人近了。她伸手向上，几乎看得见自己的指尖就要碰到它。多么奇异的感受！
 
 可弗勒里丝的感受还要更奇特。伊佩西普一路舞着，双脚仿佛只是轻轻点过地面。花与草在她脚下柔柔摇曳，却不见压折。弗勒里丝心里悄悄生出一丝惧意——怕同这位奇异的姐姐一起生活、一起厮守。万一她厌了弗勒里丝，跑掉了呢？万一她变成一棵树——一片叶——一个精灵呢？可弗勒里丝拼命压下这感觉——因为她想住在海边，想做伊佩西普许诺过的那些事。
-
----
 
 ===Original===
 After a while they came to the foot of the great hill. They slept down there, near a tiny lakelet, in the soft grass and among the flowers, with the tinkle, tinkle of a little brook in their ears all night. The next morning they climbed the hill together, and it was very steep and rocky. Fleuriss had to be helped often, and grew tired before she reached the top. But Eepersip lured her on by the promise of seeing the ocean, and they struggled painfully up.
@@ -2015,9 +2013,10 @@ One cool morning Eepersip went down the lovely hill that she and Fleuriss had fo
 Now this pasture formed a steep hill, and one delicious morning when a soft, warm wind was blowing rather strongly, Eepersip climbed to the top of it. And oh, what a sight met her dark brown eyes! Far and near, far and near rose mountains, mountains, mountains! Stretching away, fold after fold, layer after layer, rose marvellous blue peaks, with the dazzling light of the sun brightening the white granite at some of their tops. Peak after peak rose up around her, lake after lake stretched out in the dim blue distance, with the sun striking them until they were a mass of gold, like great precious stones in that setting of purple mountains. She could make out three or four farmhouses, but no villages. She stood there entranced, watching.
 
 ===Chinese===
+
 一个凉爽的早晨，伊佩西普下了她和弗勒里丝发现的那座可爱的山丘。她一路向下，又朝山丘放牧的一侧走出去。她在这儿盘桓了很久。她生活在尖塔绣线菊金色的香气里；山上原有的野草莓换成了成片成片的蓝莓。而在这片牧场上，她尝到了一种新的吃食——冬绿莓。不错，那叶子她是常吃的，可见到蜡白的浆果却头一遭。这她也尝了，觉得极合口味。她常常躺着，吃上百来颗那种带着林子味道的白浆果。它们几乎同蓝莓一样好。
 
-这片牧场本身构成一座陡山。一个惬意的早晨，温软的风刮得正紧，伊佩西普爬上了它的顶。啊，怎样一幅景象映进她深棕色的眼睛！远远近近，远远近近，耸起的是山，山，山！一褶又一褶、一层又一层地铺展开去，耸起奇妙的蓝色峰峦，耀眼的阳光照亮了其中几座山顶上的白色花岗岩。一座又一座峰在她四周拔起，一片又一片湖在朦胧的蓝色远处铺开，阳光照着它们，把照成了一片金，像紫色群山这方托座上的巨大宝石。她辨认得出三四座农舍，却没有村庄。她站在那儿，出神地望着。
+这片牧场本身构成一座陡山。一个惬意的早晨，温软的风刮得正紧，伊佩西普爬上了它的顶。啊，怎样一幅景象映进她深棕色的眼睛！远远近近，远远近近，耸起的是山，山，山！一褶又一褶、一层又一层地铺展开去，耸起奇妙的蓝色峰峦，耀眼的阳光照亮了其中几座山顶上的白色花岗岩。一座又一座峰在她四周拔起，一片又一片湖在朦胧的蓝色远处铺开，阳光照着它们，把它们照成了一片金，像紫色群山这方托座上的巨大宝石。她辨认得出三四座农舍，却没有村庄。她站在那儿，出神地望着。
 
 ===Original===
 Then down she dashed, through the tall grass sprinkled with buttercups and daisies. It seemed miles, but it also seemed no more than seconds. At last she found herself by the shore of a cobalt lake. It was almost perfectly round, with a group of tiny green islets sprinkled in it like a handful of emerald beads. No house could Eepersip see, for the lake was entirely surrounded with low green-blue hills. The shore was for the most part soft white sand, fine as pepper. With a cry of joy at the discovery of this beautiful little lake Eepersip dashed into it and swam in the cool of those waters from the mountains. And then she saw, playing up and down in the shallow water just off one of those many beaches, a shoal of slim fishes. They were all silver except one or two that were gold, and they had rather bulging red eyes.
@@ -2343,13 +2342,12 @@ Up to that point there had been, of course, no thought of print. It was I who in
 But before anything of that sort was done I wanted her to have the practice of revising her first copy as carefully as possible and putting it into strictly printable condition﻿—as, indeed, she was eager to do. Accordingly she took it away with her in the summer, worked on it from early July through September in the intervals of swimming, canoeing, mountain-climbing, and plain daydreaming, and brought it back, on the 5th of October, 1923, ready for print. Twenty-four hours later we left it in a burning building from which nothing got out but the lucky human occupants.
 
 ===Chinese===
+
 然而，唉，干扰来了——其中之一，是她此生仅有的一场算得上数的疾病——这些把她的平均日产拉了下来。在产量的高峰日，这位小小的打字员咔嗒咔嗒敲出的新稿多达四五千词；可是到了约定的那个早晨，离结尾她还差着几页。几天之后，故事才写到「完卷」（Finis）。它的长度，在那一世里，约为 40,000 词，与现在的篇幅相去不远。
 
 到那时为止，当然谁也没有想过付印。把付印这个问题提出来的，是我；而它在当时与出版毫不相干。这位故事的作者从未经历过——至今也仍未经历过——任何学校体制，无论公立还是私立；她的教育，向来只是她母亲一手设计的家庭教育。而我开始觉得，付印也该成为这门教育的一部分，而且正是时候了。总而言之，我的想法是：应该把她的作品拿出一篇，送到某家小印刷所去排成铅字，让她亲手排一部分活字，亲手拉出自己的校样，在校改之中多学一点校对，再把整件事一路看到底——装订出一小摞抱在臂弯里的册子，送给她的朋友们。
 
 但在动手做任何这类事情之前，我要她先经受一番练习：尽可能仔细地修订初稿，把它修到严格可付印的状态——事实上，她也正急切地想这么做。于是，夏天她把它随身带走，从七月初一直做到九月，间歇里便是游泳、划独木舟、爬山，以及纯粹的白日梦；1923年10月5日，她把它带了回来，随时可以付印。二十四小时之后，我们把它留在了一栋着火的房子里——从那栋房子里逃出来的，只有侥幸无恙的住户，此外什么也没有。
-
----
 
 ===Original===
 From the point of view of an admittedly fond parent﻿—for I can make no slightest pretension to the ability to contemplate all this with a stranger’s or a critic’s detachment﻿—it was heartrending to watch the nine-year-old author torture her memory to the end of reconstituting the tale in its first shape. There were, during the next weeks, a good many blank hours at the typewriter, and it was slowly and painfully that page followed page. At this rate, it was going to take about three years merely to salvage what had once been manufactured out of the void in three months.
@@ -2367,7 +2365,8 @@ There followed one interruption after another, and it was not until the autumn o
 To what extent is this twelve-year-old manuscript identical with the nine-year-old story? To a far greater extent, I am sure, than seems compatible with the huge number of hours spent on it since it was completed; for it happens that a disproportionate number of those hours has gone into laborious, at times unconscious, recovery of the precise effects which were in the lost original. The differences are not where a stranger to the author would naturally look for them: that is, in the diction and the build of sentences. Barbara’s vocabulary at nine was, of course, a stratified arrangement of deposits from Walter de la Mare2 and George Macdonald, W. H. Hudson and Mark Twain, Shelley and Scott; that is to say, it was just what it is now except for the later addition of words which could not be in this story anyhow﻿—the words of history, of science. And certainly the fundamental ideas and emotions of the story have undergone no change. The fact is, it was conceived and written at the end of a phase which could not return﻿—that phase of normal childhood in which nature means nearly everything and civilization nearly nothing. The whole purport of Eepersip’s existence is simply a healthy nine-year-old consciousness made articulate﻿—something that an eleven-year-old could recover only by a feat of the memory, and an adult mind only by an improbable *tour de force* of the imagination. Barbara, in short, designed this curious narrative at the last moment when to do so would have been at all open to her. By no human possibility could it have been in her head at eleven if she had not had it down on paper at nine.
 
 ===Chinese===
-这份十二岁的手稿，与那个九岁的故事，究竟同一到什么程度？我确信，其同一的程度，远比表面上看来能与「完稿之后倾注其上的那许许多多小时」相容的地步为高；因为碰巧，那些钟点里有一大部分——比例大得不相称——都花在了费力地、有时是不自觉地复原上：复原遗失初稿中那些精确的效果。差异并不在一位与作者素不相识的人自然会去找的地方：也就是说，不在措辞与句子的构造里。芭芭拉九岁时的词汇，自然是一套层层叠叠的沉积，沉积物来自沃尔特·德·拉·梅尔2与乔治·麦克唐纳（George Macdonald），来自W. H. 赫德逊（W. H. Hudson）与马克·吐温（Mark Twain），来自雪莱（Shelley）与司各特（Scott）；这就是说，它与如今的词汇一模一样，只除后来添入了些无论如何不会出现在这个故事里的词——历史与科学的词。而故事根本的观念与情感，则无疑没有经历任何改变。事实是：它构思并写成于一个一去不返的阶段之末——正常童年的那个阶段，其间自然几乎意味着一切，文明几乎什么也不是。伊佩西普存在的全部意旨，不过是把一个健康的九岁心灵的心声明白道出——这样的东西，十一岁的孩子只能凭一场记忆的绝技去追回，而成年人的心智，只有凭一场不大可能发生的想象*神来之笔*（tour de force）方能企及。简而言之，芭芭拉是在最后一个对她尚且敞开的时刻，设计出了这个奇异的叙事。倘若她九岁时没有把它落到纸上，那么到了十一岁，它绝无可能还在她的头脑里。
+
+这份十二岁的手稿，与那个九岁的故事，究竟同一到什么程度？我确信，其同一的程度，远比表面上看来能与「完稿之后倾注其上的那许许多多小时」相容的地步为高；因为碰巧，那些钟点里有一大部分——比例大得不相称——都花在了费力地、有时是不自觉地复原上：复原遗失初稿中那些精确的效果。差异并不在一位与作者素不相识的人自然会去找的地方：也就是说，不在措辞与句子的构造里。芭芭拉九岁时的词汇，自然是一套层层叠叠的沉积，沉积物来自沃尔特·德·拉·梅尔²与乔治·麦克唐纳（George Macdonald），来自W. H. 赫德逊（W. H. Hudson）与马克·吐温（Mark Twain），来自雪莱（Shelley）与司各特（Scott）；这就是说，它与如今的词汇一模一样，只除后来添入了些无论如何不会出现在这个故事里的词——历史与科学的词。而故事根本的观念与情感，则无疑没有经历任何改变。事实是：它构思并写成于一个一去不返的阶段之末——正常童年的那个阶段，其间自然几乎意味着一切，文明几乎什么也不是。伊佩西普存在的全部意旨，不过是把一个健康的九岁心灵的心声明白道出——这样的东西，十一岁的孩子只能凭一场记忆的绝技去追回，而成年人的心智，只有凭一场不大可能发生的想象*神来之笔*（tour de force）方能企及。简而言之，芭芭拉是在最后一个对她尚且敞开的时刻，设计出了这个奇异的叙事。倘若她九岁时没有把它落到纸上，那么到了十一岁，它绝无可能还在她的头脑里。
 
 ===Original===
 The chief differences, then, between the printed and the destroyed versions represent the inevitable development of the author’s taste in minor particulars, and they are these: (1) There is appreciably less of the pursuit-and-escape device, and correspondingly more of the sheer revelling in natural beauty; (2) a great many exact measurements, in the form of dates, distances, rates, heights, and depths, have been omitted as realistic and therefore trivializing; (3) there is a somewhat maturer attempt to keep the fauna and flora consistent with latitude, altitude, and season; and (4) the lapse of time is managed rather more consciously and coherently than it was in the first place. If, in the treatment of these and other details of the story, there seems to be a progressive increase in maturity, that is a consequence and a measure of the nine months’ interval between the author’s revision of Part I and her revision of Parts II and III.
@@ -2375,13 +2374,12 @@ It will be observed that the differences involve little or no addition. The one 
 As to ordinary literacy, there is no perceptible difference, and has been none since the typewritten byproducts of Barbara’s sixth and seventh years. In short, what the reader is here given is an articulate eight- and nine-year-old child’s outpouring of her own dreams and longings in a fanciful tale, superficially revised by the hand of a twelve-year-old girl whose life on its more artificial side is made up principally of books and music.
 
 ===Chinese===
+
 那么，印出的本子与焚毁的本子之间的主要差异，体现着作者趣味在细微处无可避免的发展，它们是：（1）「追逐—脱逃」的套路明显少了，相应地，对自然之美的纯粹沉醉多了；（2）大量精确的度量——日期、距离、速率、高度、深度——被删去了，因为它们过于写实，反倒使故事琐屑化；（3）让动物群与植物群合于纬度、海拔与季节的努力，稍见成熟；（4）时间的流逝，也比初稿处理得更自觉、更连贯。倘若在处理这些以及其他细节时，故事显出成熟程度的渐增，那便是作者修订第一部分与修订第二、第三部分之间那九个月间隔的结果，也是这间隔的度量。
 
 可以看出，这些差异几乎不包含任何增补。唯一的一处增补，在伊佩西普的小妹妹弗勒里丝（Fleuriss）那段情节，它得到了相当大的展开。个中缘由显而易见：初稿之时，作者自己的小妹妹，还只是芭芭拉一桩执拗的索求；而到了修订之时，她已是一场成真的梦，天天承受着满怀爱意的端详。
 
 至于寻常的文字功夫，则看不出任何差别——自芭芭拉六岁、七岁那些打字机的副产品以来，便不曾有过差别。简而言之，读者在此得到的，是一个八岁、九岁孩童借一个奇幻故事对自己梦想与渴望的倾吐，又经一位十二岁少女之手作了表面的修订——这位少女的生活，在较为人为的那一面，主要由书籍与音乐构成。
-
----
 
 ===Original===
 It was the youthful author’s idea, not mine, that her story should be accompanied by a word of explanation from her father. I do not know how, when, or exactly why she formulated such a requirement, any more than I can explain where she got many another of the ideas with which she has been known to startle or confound me. Long after the story had been completed and while it was undergoing revision, there arrived a day on which I was told that the requirement existed: that Barbara had secretly been counting on me, and with pleasure in the thought. Pleasure! If I could give that, and so easily, and to her, it was not mine to make a gesture of resistance. I insist only that what I have to say shall be placed where it can stand between no reader and the story.

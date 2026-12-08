@@ -1,6 +1,6 @@
 ## VI A Nest of Scorpions / VI 蝎巢
 
-### I / 一
+### I / I
 
 ===Original===
 
@@ -9,7 +9,6 @@ Of the extraordinary events which threatened to make March 21, 1624, one of the 
 The one thing, however, which neither he nor Van Aitzema have made quite clear is the motive which prompted the Stadtholder to go to Amersfoort in person. He had quite a number of knights and gentlemen around him whom he could have fully trusted to take even so portentous a message and such explicit orders as he desired to send. De Voocht, indeed, suggests that it was Nicolaes Beresteyn who persuaded him, urging the obstinacy of his father, the burgomaster, and of the burghers of the city, who had steadily opposed the Stadtholder’s wishes when he﻿—Nicolaes﻿—had been sent to convey them.
 
 ===Chinese===
-
 1624 年 3 月 21 日，险些成为尼德兰历史上最重大的日子之一；关于那场惊人事变，详尽的记载流传无多。大体事实，主要得自范·艾特泽马（Van Aitzema）那部卷帙繁重、巨细靡遗的《国家事务》（*Saken v. Staet*）；至于德·福赫特（De Voocht），他本是贝雷斯坦家的朋友，而且据我看来，当那场可怕的灾祸如此吉星高照、又如此神秘莫测地消弭于无形之际，他就在阿默斯福特（Amersfoort）的那座宅子里。
 
 然而有一层，无论他还是范·艾特泽马，都交代得不甚分明：执政（the Stadtholder）当日究竟为何要亲赴阿默斯福特。他麾下尽有骑士缙绅可托——纵是这般凶险重大的讯息、这般明白详尽的军令，也尽可放心交他们传递。倒是德·福赫特提出一种说法：是尼古拉斯·贝雷斯坦（Nicolaes Beresteyn）劝动了执政——他力陈父亲市长大人、以及满城市民如何固执，他奉命传谕之时，这些人如何一味违拗执政的意思。
@@ -23,7 +22,6 @@ It was but natural that, when the Stadtholder desired to send orders to Amersfoo
 That the matter was one of supreme importance it were impossible to doubt. Maurice of Nassau would not lightly have left his camp at Utrecht that day. The forces of the Archduchess Isabella, who, under the leadership of De Berg and of Isembourg, were threatening Gelderland from two sides, had succeeded on the one part in crossing the Ijssel. His own army was threatened by that of Spinola from the south. On the other hand, the messenger whom he had sent across the Veluwe to urge Marquet and De Keysere to concentrate inside Arnheim and Nijmegen had not yet returned. Nevertheless, he chose, by this suddenly planned excursion to Amersfoort, to expose his valuable person to serious danger; a fact which subsequent events proved only too conclusively.
 
 ===Chinese===
-
 婚后不过两三天，尼古拉斯·贝雷斯坦便投到乌得勒支（Utrecht）大营，侍奉他的君上去了。同呆板的卡特耶（Kaatje）卿卿我我地厮守，他早已腻烦；好在职责所在，他尽可以留在营中，不必流连于年轻妻子的裙带边。
 
 执政要向阿默斯福特传令，循例假手尼古拉斯，原是顺理成章。可就在那一天——也就是 3 月 20 日——年轻人回营复命，赌咒说那些命令无人遵行；那自然不是心怀贰志，不过是顽固罢了。市政诸公，素来自负于自身的身价、自负于他们为共同大业作出的牺牲，一涉及自家城池的公务，便往往犟得九牛拉不回。可话说回来，有人违逆他的意志，向来最能撩起执政那专断的性子，直烧成一股无名怒火。奥尔登巴内费尔特（Olden Barneveldt）便已在断头台上为他的桀骜付出了代价。是以我毫不怀疑，那天傍晚尼古拉斯从阿默斯福特回营呈上禀报时，纵然是贝雷斯坦老爷（Mynheer Beresteyn）这般深受倚重的参议，身家性命也曾一度悬于一线。
@@ -41,7 +39,6 @@ Nicolaes Beresteyn shrugged his shoulders. “The Stadtholder will explain,” w
 He appeared impatient and consequential, made them all feel that he could say more if he cared. He had been kept out of the prince’s councils while he was under the paternal room, but now he had gained a place in the camp which had always been his by right. These solemn burghers﻿—important enough within the purlieus of their own city﻿—had become insignificant, mere civilians, now that the fate of the country rested upon those who were young enough to bear arms.
 
 ===Chinese===
-
 次日拂晓，尼古拉斯·贝雷斯坦被派回城，知会市长执政驾临，并严令不得走漏半点风声。上峰只许他透露这一件事。然而经不住父亲和其他人紧紧盘问，他总算承认：从埃德（Ede）逃出来的难民，已然逃到了大营。
 
 从埃德来的难民？这是什么话？大公夫人的大军明明还隔着许多里格，埃德怎么会出现难民？
@@ -59,14 +56,13 @@ Her indifference toward him galled his sense of importance, and he wished her to
 As for her father and his friends, they had apparently decided to possess their souls in patience. There was, indeed, nothing to do but to wait the Stadtholder’s arrival, and in the meanwhile to try and hold those fears in check which had been aroused by the ominous words, “Fugitives from Ede.”
 
 ===Chinese===
-
 尼古拉斯想引妹妹的目光与自己相接。
 
-她对弟弟的冷淡，刺痛了他那颗自视甚高的心；他要让她知道，那晚他说的话，他既不后悔，也不羞愧。不多时，他终于逼得她抬眼与他对视，便朝她投去饱含讥诮挑衅的一瞥。时至今日，她始终没向父亲吐露半个字；此刻尼古拉斯分明是在激她开口。然而他的冷嘲热讽，撼不动她对心上人那份至高无上的信任。他此番横穿费吕韦之行确乎罩着一层谜，这一点她已无从怀疑；可她在这上头的忧惧，只系于他自身可能遭遇的凶险。
+她对哥哥的冷淡，刺痛了他那颗自视甚高的心；他要让她知道，那晚他说的话，他既不后悔，也不羞愧。不多时，他终于逼得她抬眼与他对视，便朝她投去饱含讥诮挑衅的一瞥。时至今日，她始终没向父亲吐露半个字；此刻尼古拉斯分明是在激她开口。然而他的冷嘲热讽，撼不动她对心上人那份至高无上的信任。他此番横穿费吕韦之行确乎罩着一层谜，这一点她已无从怀疑；可她在这上头的忧惧，只系于他自身可能遭遇的凶险。
 
 至于父亲和他的朋友们，看样子已打定主意安之若素了。的确，除了坐等执政驾到，别无他事可为；只好暂且按捺住心头那份恐惧——那是由「埃德来的难民」这句不祥之言撩起来的。
 
-### II / 二
+### II / II
 
 ===Original===
 
@@ -75,7 +71,6 @@ The Stadtholder arrived in the course of the morning. Mynheer Beresteyn did not 
 It looked vast and deserted at this early hour of a winter’s morning. Nothing of the animation, the riotous gaiety of that day, less that a week ago, seemed to linger in its sombre, panelled walls. The dais upon which the brides and bridegrooms and the wedding party had sat, and which had crowned so brilliant a spectacle, had been removed, and the magnificent gold and silver plate, the fine linens and priceless crystals been carefully stowed away. Serving-men and sweepers were busy airing and dusting the room when the door was thrown open, and His Highness came in, ushered in by his host. They fled at sight of these great gentlemen, like so many rabbits into carefully hidden burrows.
 
 ===Chinese===
-
 执政在上午到了。贝雷斯坦老爷没有在门阶上迎候——倘若这是次公开拜访，他原该如此。眼下这样，繁忙码头上来往的行人，对那位在市长宅邸外翻身下马、衣着素朴的骑士，至多投去匆匆一瞥。多半是营里送信来的吧，他们想。这几日，尼古拉斯老爷来回乌得勒支已跑了好几趟。市长在大厅里恭候这位尊贵的客人；他的姿态、他脸上的神情，无一不满含着急切的探问。执政对贝雷斯坦老爷、他家人和亲友们的迎候只草草致意，便迈开步子，径直走进宴会厅。
 
 冬日清晨的这个时辰，厅堂显得空旷而冷落。不到一周之前那一天的欢腾喧闹，似乎在那幽暗的木镶板墙壁间再寻不见半点余温。新娘新郎和贺喜亲友们坐过的高台——那场盛景的冠冕——已经拆去；华贵的金银器皿、细麻织品和无价的水晶，也都仔细收贮起来。仆役和打扫的杂役正忙着给厅堂通风掸尘，门忽然敞开，殿下由主人引入。一见这些大人物，他们便一哄而散，活像一群兔子，钻进各自隐蔽的洞穴里去了。
@@ -93,7 +88,6 @@ The Stadtholder went up to the long centre table and faced Mynheer Beresteyn and
 “The armies of the Archduchess crossed the Ijssel three days ago,” Maurice of Nassau broke in impatiently. “Since then they have overrun Gelderland and occupied Ede, putting that city to fire and sword.”
 
 ===Chinese===
-
 执政走到长条主桌前，面对贝雷斯坦老爷和随他进来的众人——他的家人，还有五六位市民，都是这小城里的头面人物。谁都看得出，殿下对他们个个憋着一腔怒火。「好啊，老爷，」他劈头便说，语气里的愠怒昭然可闻，又特意冲着市长去，「你倒觉得，公然违抗我的军令是合适的。」
 
 「殿下！」贝雷斯坦老爷抗声分辩。
@@ -117,7 +111,6 @@ The prince nodded.
 “Think you,” he retorted, “that I would have ordered the evacuation of the town had there not been imperative necessity for such a course? Now, you may pray God that your wilful disobedience hath not placed your city in jeopardy.”
 
 ===Chinese===
-
 众人喉头齐齐发出一声倒抽冷气般的声响，一声惊怖与创痛的喘息眼看要夺口而出。但立刻便压了下去；殿下说话时，人人屏息听到末了。即便此刻他停了下来，也无人做声。所有的目光都垂向地面，各自出神。这整个儿是一场晴天霹雳。埃德一向显得那么安全、那么僻远。一座小城，除了一条通向须德海（the Zuyder Zee）的水路，哪儿也通不到，端端正正坐落在尼德兰联省共和国（the United Provinces）的腹心。大公夫人的将帅们竟敢冒险深入到这般境地——踏进一个对他们举国同仇敌忾的国度，连最卑微的农夫，都宁肯往每一口井、每一条溪里投毒，也不肯教敌人蹂躏乡土——究竟所图何来？
 
 然而这些人——是的，连女人们也算上——见得太多、受苦太多；刀山火海，在他们眼前早已是司空见惯的祸殃；叹息哀号能宽解心头重负的年月，对他们来说早就过去了。他们学会了默默承受上帝之手降下的每一次新的打击，同时抱着战斗到底的决心——必要的话，再一次战斗到死——为了他们的自由、他们的权利、他们子孙的福祉。接下去，抢先从执政嘴边把话接了过去的，果然是贝雷斯坦老爷。
@@ -141,7 +134,6 @@ The prince nodded.
 “You are not in a position to defend yourselves, and I cannot detach any of my troops to come to your assistance if you are attacked. Therefore, my orders were: ‘Evacuate the town.’ You, mynheer burgomaster, must issue your proclamation at once. Let everyone go who can, taking women and children with them. Those who remain do so at their risk. Some of you can go north to Amsterdam, others west to Utrecht. Let De Berg find an empty shell when he comes.”
 
 ===Chinese===
-
 「命令昨天才到我们手里，」一位市民辩道。「而且——」
 
 「昨天到的命令，昨天就该遵办，」执政粗暴地打断。「那样也省得我跋涉这一趟险途——如今这乡野里，早布满了西班牙大军的探子和哨骑。」
@@ -152,7 +144,7 @@ The prince nodded.
 
 「你们没有自守之力；一旦遇袭，我也抽不出一兵一卒前来救援。所以我的命令是：『疏散全城。』你，市长老爷，必须立刻颁布公告。能走的都走，带上妻儿老小。留下来的，后果自负。你们有的可以北上去阿姆斯特丹（Amsterdam），有的西去乌得勒支。让德·贝格来的时候，只捞着一座空壳。」
 
-### III / 三
+### III / III
 
 ===Original===
 
@@ -165,7 +157,6 @@ Anxious eyes searched the Stadtholder’s drawn, moody face; more than one mind 
 Ah, that subtle, insidious disease had indeed done its work! What mysterious poison was it that had shaken this great man’s nerve, made him gloomy and fretful, weakened that indomitable will which had once made the tyrant of Madrid quake for the future of his kingdom?
 
 ===Chinese===
-
 唯有那些曾在大敌当前时忍痛抛家舍业的人，才能约略体会这道冷峻无情的命令，对这些市民意味着什么——他们大半是一家之主，在饱经半个多世纪的可怕困厄之后，几年前才着手重整家国：重续中断的百工、商务与辉煌的艺术，重振那份与生俱来的财富与国力——而这份天赋之权，曾被一个褊狭猜忌的暴君恣意夺去。
 
 如今，这意味着再一次搁下纺锤织机、车床凿子或书本，去挎上那险些在鞘中生锈的佩剑，戴上钢铁的头盔。意味着撇下妇人任其哭泣，撇下孩童任其失怙。
@@ -185,7 +176,6 @@ Ah, that subtle, insidious disease had indeed done its work! What mysterious poi
 “Our messenger,” the prince broke in curtly, “failed to deliver our messages. Marquet is *not* on his way to Arnheim, and De Keysere was still at Wageningen when the first fugitives from Ede ran terror-stricken into our camp.”
 
 ===Chinese===
-
 「德·贝格未必敢——」一位市民怯生生地试探道。
 
 「也未必敢，」殿下答道。「若是那样，过几天你们大家再各自回家，或许还算安稳。但从埃德逃出来的人里，有几个说德·贝格打算分出一支兵马，携之直扑须德海；其余的人马则交给别人，去同从克莱沃（Kleve）开上来的伊森堡会师，借他之力先取奈梅亨，再取阿纳姆。」
@@ -207,7 +197,6 @@ The words were scarce out of his mouth when the sound of a low, quickly suppress
 She looked brave and determined, without a trace of self-consciousness, even though the rigid education meted out to girls in these times forbade their raising a voice in the councils of their lords. But in this case she had been voicing what was in more than one mind, and when she looked around her with a kind of timid defiance, she only encountered kindly glances.
 
 ===Chinese===
-
 话音未落，围在殿下身边那一小群人的后头，响起一声低低的、旋即被捂住的惊呼。听见的寥寥无几，更无人猜到它来自何处。唯有贝雷斯坦老爷霍然回身，撞见女儿一双定定的眼睛直望着自己。他几乎不着痕迹地递了个眼色，把她唤到跟前；她从人丛中挤到他身旁，把冰凉的小手滑进父亲紧握的掌心。有父亲在侧壮胆，那句已涌上不止一人唇边的抗辩，终于由吉尔达（Gilda）说了出来。
 
 「不可能，殿下！」她斩钉截铁地说。
@@ -227,7 +216,6 @@ Ofttimes had she stood between his childish peccadillos and his father’s wrath
 As in a dream, she listened to the Stadtholder’s words. The whole situation appeared unreal﻿—impossible.
 
 ===Chinese===
-
 父亲温存地握了握她的手，以示鼓励。执政本人也显得和蔼宽容。唯独她哥哥的目光叫人无法忍受——那目光里浸满讥诮，还搅着几分怨毒。这么说，尼古拉斯恨她？一念及此，一阵令人作呕的恐怖便灌满了可怜姑娘的心魂。克拉斯（Klaas），她的小弟弟，她一向又疼又护的弟弟——虽说他还年长于她。
 
 从前他闯了孩子气的小祸，多少次都是她挡在中间，替他挨下父亲的雷霆之怒。可如今——她连与他对视一眼都受不住了。她知道他得意，知道他正为自己的得意志得意满，尽管他不可能不明白，她已被伤到了肺腑。他的警告还在她耳边嗡嗡作响——那句警告，如今果然应验成了谶语：「送给马凯的军令，到那位将军手里时已经太迟了！」
@@ -247,7 +235,6 @@ She turned away with a bitter sigh, all the more resolutely suppressed as her br
 Gilda, heavyhearted, took the opportunity of slipping unseen out of the room.
 
 ===Chinese===
-
 「你为丈夫辩护，」亲王正说着，「足见你的贤德，小姐。但眼下不是讲感情的时候，是讲事实的时候，而正视事实是我们的本分。我们曾把全部指望押在马凯的配合上；可就因为几封信未能送达目的地，阿纳姆和奈梅亨此刻已陷于危境。追究误事的缘由，我们没有这份闲工夫；当务之急，是立即设法保全此地的子民。」
 
 吉尔达只得沉默。说到底，在旁人看来，这件事要紧之处，无非是信使延误，连累阿纳姆与奈梅亨陷入险境。至于她为心上人肝肠寸断的焦虑，又有谁放在心上？
@@ -258,7 +245,7 @@ Gilda, heavyhearted, took the opportunity of slipping unseen out of the room.
 
 吉尔达心事沉沉，趁人不备，悄悄溜出了房间。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 
@@ -269,7 +256,6 @@ Gilda wandered into one of the attic chambers and threw open the narrow casement
 The girl felt inexpressibly alone, weighted with that sense of forlornness from which only the young are wont to suffer. With the years there comes a more complete self-sufficiency, a greater desire for solitude. Gregariousness is essentially the attribute of youth. And Gilda had no one in whom she could confide. Her father, in truth, had been all to her that a mother might have been; but just now the girl was pining for one of her own sex, for someone who would not be busy with many things, with politics and wars and dissensions, but whose breast would be warm and soft to pillow a head that was weary.
 
 ===Chinese===
-
 是什么驱使她一路奔上房子的顶层，像一只中箭的鸟儿寻觅栖巢，她自己说不上来。世上有种东西叫本能，而本能会依照心底最迫切的需要，幻化出千百种形态。此刻，吉尔达最迫切的需要，是看一眼她的心上人。且不说他此时带着危城的消息归来干系何等重大，她渴望见到他，渴望感到他的手臂环着自己，渴望在他爱意的暖阳、在他那永不缺席的笑容里，焐热自己饥渴已久的心魂。正是这份渴望，把她驱上了屋脊尖顶下的阁楼间；因为阁楼上开着小小的老虎窗，视野开阔，城墙外、埃姆河（the Eem）外远远的乡野，尽收眼底。
 
 吉尔达信步走进一间阁楼，推开临着屋后的窄窗。她倚着窗框，眺过河面，望向河对岸雾气弥漫的远方。凛冽潮润的空气让她精神一爽——那空气里带着海水的咸味，还潜藏着一丝春的气息。连日笼罩乡野的海雾，依旧织成一袭浓密的白纱，把城墙外的一切生灵都裹在里面，也给这座小城平添一种奇异的孤绝之感，仿佛世界就在城墙那一侧到了尽头。吉尔达伫立之处，高踞于一片屋顶山墙之林的上空，望得见如画的城防工事、气象巍峨的城门和角楼，还有横跨这一侧埃姆河水面的圣约里斯门（the Joris Poort）与新门（the Nieuwpoort）。极目右手远处是乌得勒支；左手是巴讷费尔德（Barneveld），再往外，便铺展开那片干旱的高地——它冷酷的胸怀里，锁着她丈夫命运的谜底。
@@ -285,7 +271,6 @@ Even as she gazed, wide-eyed and tearful, the bell of St. Maria began to toll. 
 Gilda watched this gathering, could see the narrow streets waxing dark with moving forms. She saw the casements thrown open one by one, heads and shoulders filling the dark squares of the window frames. And down below, the arrival of the town-crier, with his halberd and his bell, a crowd of diminutive ant-like forms pressed round his heels. A grey picture, yet all alive with movement, like unto one over which an impatient artist has hastily passed an obliterating brush; the outlines blurred, the colours dull and hazy in the humid atmosphere. It all seemed so dreamlike, so remote. Only a week ago life had appeared so exquisitely gay and so easy! An ardent lover, a happy future, home, adventure! Everything was tumbling out fulsomely from the Cornucopia of Fate. And now all the tragedy represented by those running people below; the enemy at the gates; the abandoned homes; the devastated city; crying children and starving women﻿—a whole herd of fugitives wandering over the desolate marshland, seeking shelters in cities already overfilled, asking for food where so little was to be had.
 
 ===Chinese===
-
 泪水在吉尔达眼里聚拢，顺着面颊簌簌落下，她也浑然不觉。她只觉得，仿佛时时刻刻都会看见一名骑手朝她飞驰而来，仿佛时时刻刻都会听见那串欢畅的笑声响彻沼泽地的这一头。可她望见的，唯有这座睡意沉沉的小城，在眼前铺展出去，直到仿佛消融进雾的怀抱；纵横交错的窄巷，鸦趾式的山墙，老虎窗和雕花的撑托；还有高出一头的，圣玛丽亚与圣约里斯的塔楼，塔下那古趣盎然的市场上人影攒动，一个个小得像蚂蚁，忙忙叨叨。
 
 就在她泪眼婆娑、凝神眺望的当口，圣玛丽亚的钟敲响了。缓慢而单调的钟声回荡着，本身就透着一股不祥。从高处望去，吉尔达看见那些人形的蚂蚁稍稍停了片刻的营生。单看他们的姿态、看一个个身影的聚散，全城的生活仿佛被钉住了一般，处处透出惶惶然的恐怖。过了一两分钟，市镇传令官的铃铛发出尖利的脆响，汇入那沉沉的钟声；人们开始从四面八方朝市场奔去。
@@ -301,14 +286,13 @@ Soon the city appeared weltering in confusion. The town-crier continued to ply h
 Gilda, up at the attic casement, could almost guess by the attitude, the gestures of the scared human ants, just how unsteady had become their mental balance. It was all so unexpected, and there was nothing that anyone could do to help in this terrible emergency. The Stadtholder was going back to camp. He had declared that he could not help. Threatened from every side, he could not spare his forces to come to the aid of so small a place as Amersfoort. And he﻿—the stranger with the happy smile and the gay, inconsequent temper﻿—who had been sent across the Veluwe to obtain succour﻿—had failed to return. There was no garrison at Amersfoort, so there was nothing for it but to flee.
 
 ===Chinese===
-
 这太残酷了！哦，残酷得骇人！而目睹孩童们围着传令官蹦跳嬉闹，拽他的紧身上衣耍笑，或是想偷他的铃铛，更是叫人心酸。市场上的人群已经挤得水泄不通，侧巷里还是不断有人奔出来。圣玛丽亚教堂（St. Maria Kerk）的石阶被攒动的人群染成了黑色；吉尔达心头更痛地想起，短短五天之前，还是这一群人，聚在这里过节，向她和她的英俊恋人欢呼，祝愿她在往后无穷的岁月里幸福兴旺。
 
 不多时，全城便如开了锅一般乱作一团。传令官不停地摇铃，宣读市长下令颁布的公告。他一路宣读下去，好教每个市民挨个听全；这时人流便不再朝着同一个方向涌了。听过的人匆匆赶回家去，同家人商议，或是安排尽快动身，或是盘算如何熬过敌军入境这可怕的另一条路。其余的人三三两两聚在市场上、街角边，各按各的性子，有议论的，有哀叹的，不时停下来问问朋友：作何打算？对这可怕的时局有何高见？
 
 吉尔达在阁楼窗前，几乎能从那些受惊的人蚁的姿态和手势里，猜出他们的心神已经乱到了什么地步。这一切来得这样猝不及防，而在这场可怕的急难里，谁也帮不上谁的忙。执政就要回营去了。他已声明爱莫能助。四面楚歌之下，他腾不出兵力来救援阿默斯福特这样一座小城。而他——那个笑容可掬、性子开朗洒脱的外乡人——那个奉命横穿费吕韦去搬救兵的人——至今没有回来。阿默斯福特没有驻军，那么除了逃，再无第二条路。
 
-### V / 五
+### V / V
 
 ===Original===
 
@@ -317,7 +301,6 @@ At what precise moment Gilda became aware of the solitary rider galloping *tête
 It was then half an hour before noon. The city by this time was in the throes of a complete upheaval. The noise in the streets had become incessant and deafening. Church bells tolling, town-criers bawling, the clang of the halberds of the city guards mingling with the rattle of cartwheels upon the cobblestones, with the tramping of hundreds of feet and stamping of innumerable horses’ hoofs. The air was resonant with shrieks and cries, with the grating and jarring of metal, with peal of bells and the hubbub of a throng on the move. Gilda, when she reached the foot of the stairs, found herself facing the wide-open doorway, and through it saw the quay alive with people running, with horses and driven cattle, with crowds scrambling into the boats down below, with carts and dogs and children and barrows piled up with furniture and luggage hastily tied together.
 
 ===Chinese===
-
 吉尔达究竟在哪一刻望见那名独行的骑手埋着头（*tête baissée*）朝城里疾驰而来，已经无从说起了。他从雾里现出身形，打乌得勒支方向而来；哨兵在圣约里斯门喝问之前好久，吉尔达就望见他了。想来他的通行文书一应俱全，因为他毫无阻梗地便被放了进来。一看到这情形，吉尔达便离开瞭望的位置，奔过阁楼间，一溜烟下了楼梯。从圣约里斯门到市长宅邸的正门，不过短短一段路；她多想抢在第一个人前头去迎他啊。
 
 这时离正午还有半个钟头。全城已陷入一场天翻地覆的动荡。街上的声响连成一片，震耳欲聋。教堂的钟声、传令官的吆喝、城防军长戟的铿锵，混着车轮碾过鹅卵石路的辚辚、成百双脚的奔踏和数不清的马蹄的擂动。空气里回荡着尖叫和呼号、金属的刮擦与撞击、隆隆的钟声和人潮涌动的鼎沸。吉尔达下到楼梯脚下，正对着敞开的大门；门外，码头上万象奔涌：奔跑的人群，马匹和被驱赶的牲口，挤上小船的人堆，还有大车、狗、孩子，以及堆满家具行李、草草捆扎的手推车。
@@ -329,7 +312,6 @@ The confusion bewildered her. Determined not to allow futile terror to overmaste
 How that solitary rider whom she had spied in the distance would succeed in forging his way through the dense mass of surging humanity, she could not imagine; and yet through all the turmoil, the din, the terror she was more conscious of his nearness than of any other sensation. The longing to see him was, in a certain sort of way, appeased. She knew that he lived and that time alone stood between her present and past longing and the bliss of nestling once more in his arms.
 
 ===Chinese===
-
 这片混乱把她弄懵了。她打定主意，决不让无谓的恐怖压倒自己；可她仍从整个身心深处，感到一场大祸正在逼近。她无法走近门口，因为人群正朝石阶上蜂拥而来；父亲的家丁们手持粗棍大棒，费尽九牛二虎之力，才拦住那些格外胆大或格外惊惶的人，不教他们冲进宅子里来。
 
 她远远望见的那名独行骑手，究竟怎样才挤得开这一片汹涌的人海，她想象不出；然而在这一片骚乱、喧嚣与恐怖之中，她对他的临近，比对任何别的感觉都更清醒。想见他的渴望，在某种意义上，已经得了抚慰。她知道他还活着，知道横在她这份自昔至今的渴念与重新偎进他怀抱的极乐之间的，唯有时间而已。
@@ -345,7 +327,6 @@ Oh, the crowd! It was rapidly becoming unmanageable. The serving-men plied their
 But it was difficult for any man to raise a stick against well-known burghers of the city, friends and acquaintances who had supped here in the house at Mynheer’s own table; and the pressure became more and more difficult to withstand every moment. Some of the people had actually pushed their way into the hall, making it impossible for Gilda to get near the door; and the longing was irresistible to be close at hand when he dismounted, so that her smile might be the first to greet him as he ran up the steps. She pictured it all﻿—his coming, his appearance, the way he would look about him, knowing that she must be near.
 
 ===Chinese===
-
 唉，这人群！眼看就要闹到不可收拾。家丁们的棍棒抡得再凶也是白搭。人堆里有的是比旁人更横更大胆的男女，铁了心要同市长搭上一句话。
 
 「我是贝雷斯坦老爷的朋友！」——这样气势汹汹的喊话，劈头砸向那些可怜的、替主人把门的仆役。再不然便是：「你认得我的，安东（Anton）？劳驾让一让。我非同市长说句话不可！」
@@ -365,7 +346,6 @@ And, oh, the awful din! It had intensified a thousandfold, and seemed all of a s
 And still the clang of the church bells tolling and the hideous cacophony of a whole population stampeding in a mad panic.
 
 ===Chinese===
-
 突然之间，可怕的事情发生了。从吉尔达站立的地方，既看不见也听不出究竟是什么；可单看那人群，她就明白：一件更加迫在眉睫的恐怖之事，已把这沸腾的人海变成了一群受惊的牲畜。他们的动作陡然加快；仿佛有一根骇人的鞭刺扎遍了全城生灵，于是那念头——走，跑，逃——变得愈发凶急。
 
 方才蜂拥上市长宅邸石阶的人，又奔了下来。他们再无心同谁说话，也再无心求告仆役放行。他们只想同旁人一样逃命；为数不多的几个沉稳些的，把散落四处的家人拢到身边，活像老母鸡拢它的小鸡。
@@ -385,7 +365,6 @@ She wanted to ask more, for at first it did not seem as if this were fresh news.
 And still no sign of my lord.
 
 ===Chinese===
-
 大厅、门洞、门外的石阶，此刻都空了。生机、动静与喧嚣，全在码头上、四周的街巷里。连家丁们也撂下了棍棒。有的索性没了踪影，有的成堆站着，缩头缩脑，瞪大了眼。吉尔达想张口发问。她那张苍白焦急的脸，无疑已替她说出了双唇吐不出的话，因为大厅里一个汉子哑着嗓子低声答道：
 
 「西班牙人！打过来啦！」
@@ -394,7 +373,7 @@ And still no sign of my lord.
 
 而大人，仍不见踪影。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 
@@ -411,7 +390,6 @@ Then suddenly the doors of the banqueting-hall were thrown open, and the burgoma
 She looked round her, puzzled to see them all so calm in contrast to the uproar and the confusion without. The Stadtholder was sitting beside the table, his head resting on his hand. He looked woefully ill. Nicolaes Beresteyn was beside him, whispering earnestly.
 
 ===Chinese===
-
 就在这时，宴会厅的门忽然敞开，市长现身出来。倘若吉尔达对大祸真的临头还有一丝怀疑，那么单看父亲的神色，那怀疑也就一扫而空了。他素来那样庄重、那样威严，此刻却抖得像风中的芦苇，头发散乱，两颊灰败如死灰。跨过门槛时，「吉尔达」两个字已然到了他唇边；一看见女儿，他脸上顿时换了一副模样。不等他唤出口，她已到了他身边；转眼间，他已攥住她的手，把她拉回了宴会厅。
 
 「出什么事了？」她问；说实在的，惶惑多于惊恐。
@@ -435,7 +413,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “Nicolaes has his horse ready. He will take you to Utrecht in His Highness’s train.” Then, as Gilda made no comment on this, only gave his hand a closer pressure, he added tentatively: “Unless you would prefer to go with Mynheer van den Poele and his family. He is taking Kaatje and her mother to Amsterdam.”
 
 ===Chinese===
-
 「您打算怎么办，亲爱的父亲？」吉尔达急促地悄声问。
 
 「我同城里的同仁们要坚守各自的职守，」贝雷斯坦平静地答道。「救城之事，能做多少做多少；我们留在此地，或许也能有些用处。」
@@ -453,7 +430,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “My place is here,” she continued firmly, “and I’ll not go. Oh, can’t you understand?” she pleaded, with a break in her voice. “If you sent me away, I should go mad or die!”
 
 ===Chinese===
-
 「我宁可留在您身边，」她简单地说。
 
 「不行，我的乖孩子！」他驳道。
@@ -471,7 +447,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “I saw him awhile ago. I was up in the attic-chamber, he came through the Joris Poort.”
 
 ===Chinese===
-
 「可是，吉尔达——」可怜的人还想劝。
 
 「我大人回来了，」吉尔达忽然打断他，语气平静了些。
@@ -489,7 +464,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “Your eyes deceived you,” he reiterated, but more doubtfully this time. Then, as just at that moment the Stadtholder rose and caught his eye, Beresteyn called to him, “My daughter says that my lord has returned.”
 
 ===Chinese===
-
 「你看岔眼了。他若回来了，这会儿早该到了。」
 
 「他早该到了，」她一口咬定。「我不明白出了什么事。兴许是人群——」
@@ -511,7 +485,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “He came from the direction of Utrecht,” Gilda replied. “Someone at the camp must have told him that His Highness was here.”
 
 ===Chinese===
-
 「不可能！」尼古拉斯脱口喊道。
 
 「为什么不可能？」吉尔达飞快地回敬，一双冷冷的、挑衅的眼睛钉住她哥哥。「你为什么说不可能？」见他面露愧色、慌了神，她更是逼问。「关于我大人，你知道些什么？」
@@ -535,7 +508,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “Yes,” the Stadtholder broke in decisively, “I’ll see him. Let someone go out into the streets at once and find the man. Tell him that we are waiting﻿—”
 
 ===Chinese===
-
 「我到这里来，原先谁也不知情，」执政不耐烦地插话。
 
 「依我看，多半是我妹妹眼花见鬼了，」尼古拉斯冷笑着说。「再说，我们也没工夫，」他补上一句，「恭候大人的雅兴。殿下若已准备停当，我们就该上马了。」
@@ -553,7 +525,6 @@ There was a moment’s silence. Everyone looked nervy and worried. Then the Stad
 “Are those two companions of my lord’s still in your house, mynheer? Can you not send one of them?”
 
 ===Chinese===
-
 「这城里的路他熟，」尼古拉斯插嘴道，话音里那股怨毒掩饰不住。「何必还要人给他领路？」
 
 片刻的沉默。人人面有惧色，忧心忡忡。随后执政再次转向市长，突兀地问道：
@@ -569,7 +540,6 @@ The suggestion met with universal approval. And Mynheer Beresteyn himself urged 
 She gave him a grateful look, and he gave her hand a last reassuring pressure. Then he let her go from him, only urging her to hurry back.
 
 ===Chinese===
-
 这主意博得众人一致赞成。贝雷斯坦老爷自己也力主即刻去寻大人的两位朋友。他拉起女儿的手。那手冰凉，在他温热的掌握里颤动，像一只受伤的小鸟。他轻轻拍着它，宽慰着她。她那双狂乱的眼睛令他心惊。他知道她在受什么煎熬，心底里也在责备儿子：不该对那不在场的人含沙射影。可眼下不是讲究细腻体恤、讲究迂回顾虑的时候。时局关乎一国及其元首的安危，千钧一发。在这样的时刻，个人实在算不得什么。一个女人或一个男人的心情、苦楚、碎掉的心——当整个国家正在濒死的阵痛里辗转，这些又显得何其无谓！
 
 「去吧，乖孩子，」贝雷斯坦语气坚决地叮嘱。「服从殿下的命令。找到大人的朋友，叫他们立刻去，同大人一道回到这里来。去吧，」他又说了一句；一面领着她向门口走去——她虽不情愿，却还是顺从——一面凑到吉尔达耳边轻声说：「你丈夫的名誉，交在我手里。」
@@ -585,14 +555,13 @@ Gilda knew this, and though she trusted her father implicitly, she knew that her
 It was with a heavy heart that she turned to go up the stairs in search of the two men who alone were ready to go through fire in the defense of their friend. A melancholy smile hovered round Gilda’s lips. She felt that with those two quaint creatures she had more in common at this hour than with her father, whom she idolized. In those too poor caitiffs she had all that her heart had been hungering for: simple hearts that understood her sorrow, loyal souls that never wavered. For evil or for good, through death-peril or through seeming dishonour, their friend whom they reverenced could count upon their devotion. And as Gilda went wearily up the stairs, her mind conjured up the picture of those two ludicrous vagabonds, with their whimsical saws and rough codes of honour, and she suddenly felt less lonely and less sad.
 
 ===Chinese===
-
 千万不要以为，他对女儿的焦虑与悲苦无动于衷。只是此人说到底是个外乡人——一个英格兰人，可不是么？——而贝雷斯坦老爷首先是个爱国者：他曾为祖国受尽苦楚，为她牺牲了一切，而且只要她一声召唤，随时准备再来一遍。执政，是尼德兰联省共和国安全与完整的支柱；是她公民自由与信仰自由的捍卫者和擎旗人。在贝雷斯坦和他同仁市民的心目中，执政的人身安全，高于世间一切考量。
 
 这些，吉尔达都明白；她虽然无条件地信任父亲，却也明白：倘若她的心上人因了什么不测、或任何全然不由他做主的寻常变故，耽误了托付给他的使命，那么即便在父亲手里，他也会被毫不容情地牺牲掉。至于尼古拉斯，他当然是个公然的仇敌。为什么？吉尔达猜不透。是嫉妒，还是区区怨怼？如果是，那么作践一个已然是自家姻亲的人，他又能捞到什么好处？可她只觉得自己四面皆敌。大人的名誉遭到那般无情诋谤时，除了父亲，没有一个人试图辩护；而父亲又被国难的思绪占得太满、太深，无心真正为那不在场的人打一场仗。
 
 她心事沉重地转身登楼，去寻那两个人——唯有他们，随时肯为捍卫朋友赴汤蹈火。一缕凄然的笑意浮上吉尔达的唇边。她觉得，此时此刻，同那两个古灵精怪的人物，她反而比同她素来敬若神明的父亲更投缘。在那两个可怜的穷小子身上，有她心底渴求已久的一切：懂得她悲伤的赤诚之心，永不动摇的忠义肝胆。无论是福是祸，是死生的凶险，还是蒙冤的耻辱，他们所敬奉的朋友，永远可以指望他们的赤胆忠心。吉尔达拖着疲惫的步子拾级而上，脑海里映出那两个滑稽的游方客的形貌——满嘴奇谈怪论，一身粗豪的义气规矩——忽然之间，她觉得不那么孤单，也不那么悲伤了。
 
-### VII / 七
+### VII / VII
 
 ===Original===
 
@@ -601,7 +570,6 @@ Great was her disappointment, therefore, when she reached the guest-chamber, whi
 There was nothing in the house now left of that orderly management which is the pride of every self-respecting housewife. Doors stood open, displaying the untidiness of the rooms; there was noise and bustle everywhere, calls of distress and loud admonitions. From no one could Gilda learn what she desired to know. She was forced to seek out Maria, her special tiring-woman, who, it was to be hoped, had some semblance of reason left in her. Maria, however, had no love for the two rapscallions, who were treated in the house as if they were princes, and knew nothing of the respect due to their betters. She replied to her young mistress’s inquiries by shrugging her shoulders and calling heaven to witness her ignorance of the whereabouts of those abominable louts.
 
 ===Chinese===
-
 于是，等她走到那间客房——两人至今仍住着——却发现屋里空空如也时，她的失望真是大极了。此时整座宅子已乱得不成章法。家丁和女仆们没了头绪，四处乱窜：楼上楼下，走廊里，各个房间进进出出；再不然就成堆站着，交头接耳，或是缩在角落里打颤。有的已经逃了；留下的几个，活像一群受惊的鸡，慌慌张张、没了主张——女仆们裙衫歪斜，头发蓬乱；男仆们竭力装出勇敢果决的样子，摆出一副主子派头，可他们那副没头苍蝇似的吆三喝四，反倒更教女仆们着慌。
 
 宅子里，凡是体面主妇引以为傲的那份井井有条，如今荡然无存。房门四敞大开，任由一屋子的凌乱袒露着；处处是嘈杂忙乱，呼救声和高声的呵斥此起彼伏。吉尔达想问的事，没有一个人答得上来。她只好去寻玛丽亚（Maria），她专用的梳妆侍女——但愿她脑子里还剩下几分清明。然而玛丽亚素来不待见那两个泼皮——他们在府里被人当亲王一般供着，却全然不懂对上等人该有的敬意。面对少主母的询问，她只耸耸肩，指天誓日地说，那两个可憎的粗坯去向何处，她实在一无所知。
@@ -619,7 +587,6 @@ There was nothing in the house now left of that orderly management which is the 
 And, indeed, her anger and her white and worried look did effectually silence the garrulous woman’s tongue.
 
 ===Chinese===
-
 「惯的，都是惯出来的，」老妇人一本正经地断言。「惯得没样子了。他们既没规矩，也没廉耻，对上等人的意愿，连一星半点的体恤都没有——」
 
 「可是玛丽亚，那两个好人儿到底去哪儿了？」吉尔达不耐烦地打断她。
@@ -639,7 +606,6 @@ A vague instinct had already whispered to her that she must not go back to the b
 So she waited for awhile, curtly bade Maria to be gone, and to leave her in peace. She wanted to think, to put a curb on her fears and her just wrath against this unseen army of calumniators; for wrath and fear are both evil counsellors. And above all, she wanted to see her beloved.
 
 ===Chinese===
-
 连女仆们也这样！连这些无知的蠢货也这样！吉尔达简直要惊骇得尖叫起来，仿佛自己一脚踩进了蝎子窝，四面八方都是毒汁。奸细之说！上天啊，这究竟是怎么起来的？是哪条阴毒的舌头，先蛊惑了她的哥哥尼古拉斯，接着又蛊惑了这宅子里每一个墙头草和促狭鬼？吉尔达只觉得，若能提一根鞭子满宅子跑，把这些卑劣的诽谤者抽到自认下流，心里才痛快。但她强逼着自己忍耐。
 
 一种模糊的本能早已在她耳边低语：大人两位朋友已然出走、去向无人知晓——这个消息，千万不能带回宴会厅去。她觉得，倘若带回去，哥哥的讥诮必将变本加厉，叫人忍无可忍；而她被逼到那一步，也许会反唇相讥，控出她这唯一的哥哥一些罪名来——那些话，日后她要悔恨一辈子。
@@ -655,7 +621,6 @@ Just for a second or two she had the mind to run back to the casement in the att
 So Gilda once more made her way down into the hall.
 
 ===Chinese===
-
 他就在城里。这一点她知道得千真万确，如同知道自己活着一样。她的眼睛难道会看错？即便此刻，她一阖眼，就能看见他，同几分钟前见到的一样：策着马从圣约里斯门里穿过，羽饰的帽檐遮着他上半张脸。她看得见他，看得见他宽阔的肩背微微伛着——那是一副几乎难以支撑的疲惫。当时她便留意到了，心头猛地一揪；随即又因重逢的欢喜，忘了个干净。此刻她全想起来了。哦，他们怎么竟以为，她会看错？
 
 有一两秒钟，她真想跑回阁楼窗前，看能不能再从那里望见他。可这注定是徒劳。这会儿他必定已到了码头，到了正门前——迎他的却一个人也没有。说真的，想见他的渴望，已经变成了切切实实的肌体之痛。

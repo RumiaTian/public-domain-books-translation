@@ -540,6 +540,7 @@ and—Oh, nunky, that medlar on thy face is so funny!"
 "Exc'll'nt shong," says Prince Rupert, waking up; "less have't again!"
 
 ===Chinese===
+
 正在这时，莫里斯亲王的眼光撞上我的眼光，他一拍大腿，仰身向后，迸出一阵接一阵的大笑。顷刻间他哥哥也嚼出了这笑话的味道；于是我们三个围着卡特老爷坐着，抖个不停，笑得没个收场；卡特老爷从这张脸直勾勾望到那张脸，嘴张着合不拢，仿佛末日的号角正在他耳边吹响。
 
 「噢！噢！噢！捶捶我的背，莫里斯！」
@@ -563,8 +564,6 @@ and—Oh, nunky, that medlar on thy face is so funny!"
 「两位殿下，」那不幸的人哀告道，「我为了讨二位欢心，才唱了那支蠢透了的东西——那歌我五十年前就忘个精光——」
 
 「好——好歌，」鲁珀特亲王醒过神来说，「再——再来一遍！」
-
----
 
 ===Original===
 To be short, ten o'clock was striking from St. Mary's spire when, with a prince on either side of me, and thirty guineas in my pocket (which was all the loose gold he had), I walked forth from Master Carter's door. To make up the deficiency, their highnesses had insisted on furnishing me with a suit made up from the simplest in their joint wardrobes—riding-boots, breeches, buff-coat, sash, pistols, cloak, and feather'd hat, all of which fitted me excellently well. By the doors of Christ Church, before we came to the south gate, Prince Rupert, who had been staggering in his walk, suddenly pull'd up, and leaned against the wall.

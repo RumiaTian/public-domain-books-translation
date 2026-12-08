@@ -20,6 +20,7 @@ Then Twinkleberry and the other little squirrels each made a low bow, and said p
 “Old Mr. Brown, will you favour us with permission to gather nuts upon your island?”
 
 ===Chinese===
+
 这是一个关于一条尾巴的故事——一条小松鼠的尾巴，这只小红松鼠的名字叫纳特金（Nutkin）。
 
 他有个哥哥叫闪亮莓（Twinkleberry），还有数不清的表兄弟：他们住在湖边的一片树林里。
@@ -36,7 +37,7 @@ Then Twinkleberry and the other little squirrels each made a low bow, and said p
 
 接着，闪亮莓和其他的小松鼠每人都深深地鞠了一个躬，客客气气地说——
 
-“老布朗先生，您可否开恩，准许我们在您的岛上采些坚果？”
+「老布朗先生，您可否开恩，准许我们在您的岛上采些坚果？」
 
 ===Original===
 But Nutkin was excessively impertinent in his manners. He bobbed up and down like a little red *cherry*, singing﻿—
@@ -56,15 +57,16 @@ He shut his eyes obstinately and went to sleep.
 The squirrels filled their little sacks with nuts, and sailed away home in the evening.
 
 ===Chinese===
+
 可纳特金的举止却放肆极啦。他上蹦下跳，活像一颗红红的小*樱桃*，一边唱着——
 
-“猜一猜呀，叮咚咚！
+「猜一猜呀，叮咚咚！
 
 小小人儿穿红衣裳！
 
 手里拄拐杖，嗓子卡石子；
 
-你要猜出这谜语，赏你四便士银钱。”
+你要猜出这谜语，赏你四便士银钱。」
 
 这道谜语老掉牙啦，跟山一样古老；布朗先生理也没理纳特金。
 
@@ -102,13 +104,14 @@ The squirrels searched for nuts all over the island and filled their little sack
 But Nutkin gathered oak-apples﻿—yellow and scarlet﻿—and sat upon a beech-stump playing marbles, and watching the door of old Mr. Brown.
 
 ===Chinese===
+
 可是第二天早上，他们又全都回到猫头鹰岛上来了；闪亮莓他们带来了一只肥肥胖胖的好鼹鼠，把它搁在老布朗门前的石头上，说——
 
-“布朗先生，您可否大恩大德，准许我们再多采些坚果？”
+「布朗先生，您可否大恩大德，准许我们再多采些坚果？」
 
 可纳特金一点规矩也没有，反倒蹦蹦跳跳起来，拿一棵*荨麻*去搔老布朗先生的痒，嘴里唱着——
 
-“老布先生！猜谜啰！
+「老布先生！猜谜啰！
 
 墙里头的哈蒂皮蒂，
 
@@ -116,15 +119,15 @@ But Nutkin gathered oak-apples﻿—yellow and scarlet﻿—and sat upon a beech
 
 你要碰一碰哈蒂皮蒂，
 
-哈蒂皮蒂就要咬你！”
+哈蒂皮蒂就要咬你！」
 
 布朗先生猛地一醒，拎起那只鼹鼠进了屋。
 
-他当着纳特金的面把门“砰”地一关。不一会儿，一缕柴火燃烧的蓝*烟*从树顶袅袅升起，纳特金便从钥匙孔里往里瞧，唱道——
+他当着纳特金的面把门「砰」地一关。不一会儿，一缕柴火燃烧的蓝*烟*从树顶袅袅升起，纳特金便从钥匙孔里往里瞧，唱道——
 
-“满屋子，满窟窿！
+「满屋子，满窟窿！
 
-可你装不满一碗中！”
+可你装不满一小碗！」
 
 松鼠们在岛上四处找寻坚果，把小口袋都装满了。
 
@@ -148,19 +151,20 @@ Twinkleberry and six other little squirrels each carried a fat minnow; but Nutki
 But old Mr. Brown took no interest in riddles﻿—not even when the answer was provided for him.
 
 ===Chinese===
+
 第三天，松鼠们起了个大早，去钓鱼；他们捉到了七条胖胖的鲦鱼，当作给老布朗的礼物。
 
 他们划过湖面，在猫头鹰岛上一棵歪歪扭扭的栗子树下靠了岸。
 
 闪亮莓和另外六只小松鼠，每人都叼着一条肥鲦鱼；可纳特金这没规矩的小家伙，竟一样礼物都没带。他跑在最前头，唱着——
 
-“荒野里的人对我说，
+「荒野里的人对我说，
 
-“海里长多少草莓？”
+『海里长多少草莓？」
 
 我随口便把回话答——
 
-“就像林中红鲱那么多。”
+「就像林中红鲱那么多。」
 
 可老布朗先生对谜语一点兴致也没有——哪怕谜底已经送到他嘴边，他也不稀罕。
 
@@ -184,11 +188,12 @@ Which was ridiculous of Nutkin, because he had not got any ring to give to Old B
 The other squirrels hunted up and down the nut bushes; but Nutkin gathered robin’s pincushions off a briar bush, and stuck them full of pine-needle pins.
 
 ===Chinese===
+
 第四天，松鼠们带去六只肥甲虫作礼物，对老布朗来说，这可比得上*葡萄干布丁*里的好李子。每只甲虫都仔细地用一片酸模叶包好，再用一根松针当别针别牢。
 
 可纳特金还是那样放肆地唱——
 
-“老布先生！猜谜啰
+「老布先生！猜谜啰
 
 英格兰的面粉，西班牙的果，
 
@@ -196,7 +201,7 @@ The other squirrels hunted up and down the nut bushes; but Nutkin gathered robin
 
 装进袋子拿绳扎紧口，
 
-你要猜出这谜语，赏你一只戒箍！”
+你要猜出这谜语，赏你一只戒指！」
 
 纳特金这真是说傻话，因为他根本没有戒指能送给老布朗。
 
@@ -228,11 +233,12 @@ The squirrels filled their little sacks with nuts.
 But Nutkin sat upon a big flat rock, and played ninepins with a crab apple and green fir-cones.
 
 ===Chinese===
+
 第五天，松鼠们带去野蜂蜜作礼物；那蜜又甜又黏，他们把它搁到石头上的时候，都忍不住舔起了手指。这是他们从山顶最高处的大黄*蜂*窝里偷来的。
 
 可纳特金蹦蹦跳跳，唱道——
 
-“嗡嗡嗡！嘤嘤嘤！嗡嗡嘤嘤！
+「嗡嗡嗡！嘤嘤嘤！嗡嗡嘤嘤！
 
 我翻过啼波岭那一边，
 
@@ -242,7 +248,7 @@ But Nutkin sat upon a big flat rock, and played ninepins with a crab apple and g
 
 它们是最最俊的猪崽，
 
-翻过啼波岭这一边。”
+翻过啼波岭这一边。」
 
 老布朗先生把眼珠往上一翻，厌弃纳特金的这般放肆。
 
@@ -268,17 +274,18 @@ But Nutkin ran in front laughing, and shouting﻿—
 Now old Mr. Brown took an interest in eggs; he opened one eye and shut it again. But still he did not speak.
 
 ===Chinese===
+
 第六天，也就是星期六，松鼠们最后一次来了；他们带来一只刚下的*蛋*，装在一只小小的灯心草篮子里，当作给老布朗临别的最后礼物。
 
 可纳特金笑着跑在前头，大声嚷着——
 
-“矮胖子躺在小溪里，
+「矮胖子躺在小溪里，
 
 脖子上围着白床单子，
 
 四十个大夫、四十个工匠，
 
-也修不好这矮胖子！”
+也修不好这矮胖子！」
 
 老布朗先生对鸡蛋倒是有兴趣；他睁开了一只眼，又闭上了。但他还是一声不吭。
 
@@ -316,9 +323,10 @@ The other squirrels scuttered away into the bushes.
 When they came back very cautiously, peeping round the tree﻿—there was Old Brown sitting on his doorstep, quite still, with his eyes closed, as if nothing had happened.
 
 ===Chinese===
+
 纳特金越来越放肆了——
 
-“老布先生！老布先生！
+「老布先生！老布先生！
 
 希卡摩、哈卡摩，钉在国王厨房门；
 
@@ -326,23 +334,23 @@ When they came back very cautiously, peeping round the tree﻿—there was Old B
 
 也赶不走希卡摩、哈卡摩，
 
-离不了国王厨房门。”
+离不了国王厨房门。」
 
 纳特金上蹦下跳，活像一道*阳光*；可老布朗还是一声不响。
 
 纳特金又唱起来——
 
-“亚瑟·欧·鲍尔挣断了绳索，
+「亚瑟·欧·鲍尔挣断了绳索，
 
 他一路呼啸掠过原野！
 
 苏格兰国王使出全部气力，
 
-也挡不住亚瑟·欧·鲍尔！”
+也挡不住亚瑟·欧·鲍尔！」
 
 纳特金发出呼呼的声响，模仿*风*声，然后他助跑起跳，一蹦正好落到老布朗的脑袋上！……
 
-紧接着忽然一阵扑腾、一阵乱抓，还有一声响亮的“吱呀！”
+紧接着忽然一阵扑腾、一阵乱抓，还有一声响亮的「吱呀！」
 
 别的小松鼠一哄而散，钻进了灌木丛里。
 
@@ -358,3 +366,14 @@ Old Brown carried Nutkin into his house, and held him up by the tail, intending 
 And to this day, if you meet Nutkin up a tree and ask him a riddle, he will throw sticks at you, and stamp his feet and scold, and shout﻿—
 
 “Cuck‑cuck‑cuck‑cur‑r‑r‑cuck‑k‑k!”
+
+===Chinese===
+*可纳特金就在他的背心口袋里呢！*
+
+这听上去像是故事的结局，其实不然。
+
+老布朗把纳特金拎回家，倒提着他的尾巴，正打算剥他的皮；可纳特金拼命一扯，尾巴断成了两截，他一溜烟冲上楼梯，从阁楼窗户逃了出去。
+
+直到今天，你要是在树上遇见纳特金、请他猜个谜语，他就会朝你扔树枝，跺着脚大骂大嚷——
+
+「咯咯-咯咯-咕噜噜-咯咯咯！」

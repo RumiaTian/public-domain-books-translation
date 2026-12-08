@@ -322,7 +322,8 @@ In the life of Benvenuto Cellini you will find this passage worth your pondering
 I may not live to see the doctors and scholars of this University thus employing the Long Vacation; as perhaps we shall wait some time for another Perseus to excite them to it. But I do ask you to consider that the Perseus was not entirely cause nor the sonnets entirely effect; that the age when men are eager about great work is the age when great work gets itself done; nor need it disturb us that most of the sonnets were, likely enough, very bad ones—in Charles Lamb’s phrase, very like what Petrarch might have written if Petrarch had been born a fool. It is the impetus that I ask of you: the will to try.
 
 ===Chinese===
-我未必活得到看见本大学的博士与学者们这样度过暑假（Long Vacation）；我们或许还得等上一阵，才能等到另一尊珀尔修斯来激发他们。但我确实要请你们思量：珀尔修斯不全是原因，十四行诗也不全是结果；人们热切关注伟大作品的时代，正是伟大作品得以成就的时代；而那些十四行诗大半多半很糟，也不必搅扰我们——用查尔斯·兰姆（Charles Lamb）的话说，很可能非常像彼特拉克（Petrarch）倘若生而为傻子所会写出的东西。我向你们要求的正是那股冲力：去尝试的意志。
+
+我未必活得到看见本大学的博士与学者们这样度过暑假（Long Vacation）；我们或许还得等上一阵，才能等到另一尊珀尔修斯来激发他们。但我确实要请你们思量：珀尔修斯不全是原因，十四行诗也不全是结果；人们热切关注伟大作品的时代，正是伟大作品得以成就的时代；而那些十四行诗大半很可能很糟，也不必搅扰我们——用查尔斯·兰姆（Charles Lamb）的话说，很可能非常像彼特拉克（Petrarch）倘若生而为傻子所会写出的东西。我向你们要求的正是那股冲力：去尝试的意志。
 
 ===Original===
 Lastly, Gentlemen, do not set me down as one who girds at your preoccupation, up here, with bodily games; for, indeed, I hold “gymnastic” to be necessary as “music” (using both words in the Greek sense) for the training of such youths as we desire to send forth from Cambridge. But I plead that they should be balanced, as they were in the perfect young knight with whose words I will conclude today:—

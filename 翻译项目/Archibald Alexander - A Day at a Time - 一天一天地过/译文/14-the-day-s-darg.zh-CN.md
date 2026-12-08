@@ -44,9 +44,10 @@ There was nothing of that. Jesus faced His fellows with His daily duty behind Hi
 Do you see, then, from this point of view, what a great and vital part of religion our day’s work is, and the way we do it, our life at home, our ordinary contact with our fellow-men? It is that that gives weight to any profession we may make. If in our daily life we are not exhibiting our religion, nothing that we can profess or say on Sunday will make up for that defect. It is what we are on Monday and Tuesday that underlines and emphasises the claims we make at church on the Sunday. Behind all our prayer and profession lies the everyday life.
 
 ===Chinese===
+
 这样的事一件也没有。耶稣面对祂的乡邻时，背后立着祂每日的本分，而这本分坚固了祂口中的每一句话。祂给人的信息，有祂的日常生活作后盾。祂讲论信仰，是世人中无人曾那样讲论过的；但祂早在开口之先，就已活出了信仰。祂把信仰带到了工场与街头，向人显明信仰在那里意味着什么。祂若不曾这样做，我们就很难设想，单凭祂公开的传道职事，怎能叫人确信祂实在是上帝所差来的那一位。
 
-那么，从这个观点看去，你们可曾看见，我们一天的活计——连同我们做工的方式、我们在家中的生活、我们与旁人平常的往来——在信仰中占着何等重大、何等紧要的一部分么？正是它，为我们任何的宣认添上分量。我们若在日常生活在人面前显不出信仰来，那么主日里无论认信什么、说什么，都补不上这个亏缺。我们星期一、星期二为人如何，才给我们主日在教会里所表明的主张划线加重。在我们一切祷告与认信的背后，立着那日复一日的日常生活。
+那么，从这个观点看去，你们可曾看见，我们一日的活计（darg）——连同我们做工的方式、我们在家中的生活、我们与旁人平常的往来——在信仰中占着何等重大、何等紧要的一部分么？正是它，为我们任何的宣认添上分量。我们若在日常生活中显不出信仰来，那么主日里无论认信什么、说什么，都补不上这个亏缺。我们星期一、星期二为人如何，才给我们主日在教会里所表明的主张划线加重。在我们一切祷告与认信的背后，立着那日复一日的日常生活。
 
 ===Original===
 Third, our daily work is sanctified by the fact that our Lord and Master is with us, to help and strengthen us there, as truly as when we pray. Jesus Christ is not far away, as we so pitifully misconceive it, amid the dust of business, when we must keep our temper and follow conscience along the hard way and deal honourably with all men. He is near us there also, ready and willing to help us to be true to God and man on that road which once He trod Himself.
@@ -71,7 +72,8 @@ There is a famous unwritten saying of Christ which puts memorably what the Gospe
 > Raise the stone and thou shalt find Me, cleave the wood and I am there.”
 
 ===Chinese===
-> 凡踏上劳作之路的，正跟随我双脚所行的踪迹；
+
+> 「凡踏上劳作之路的，正跟随我双脚所行的踪迹；
 > 凡做工而无怨言的，就是在行上帝圣善的旨意。
 > 众人一同劳作之处，我就在属我的人中间；
 > 疲乏的工人安睡之处，我独自与他同在。

@@ -36,7 +36,8 @@ We had been in prison for about a fortnight, when one day﻿—oh! shall I ever 
 Oh! I am not going to attempt the awful task of describing to you all the horrors of that never-to-be-forgotten day. People, who today cannot speak without a shudder of the September massacres, have not the remotest conception of what really happened on that awful second day of that month.
 
 ===Chinese===
-“他们正把贵族佬一个个吊上城里的路灯哪，”那人会带着残忍的狞笑答道，“很快就轮到你们了。”
+
+「他们正把贵族佬一个个吊上城里的路灯哪，」那人会带着残忍的狞笑答道，「很快就轮到你们了。」
 
 我们入狱大约两个星期后，有一天——哦！我哪能忘得了那一天？——我们听见远处传来一阵闷雷滚动般的轰响；它越来越近，很快那声响便不再混沌，在隆隆的喧嚣之上，听得出一声声呼叫与尖啸；那些喊声听来如此怪诞而凶险，我们虽谁也不明白它们意味着什么，却都不由自主地感到一种无名的恐怖攥住了心。
 
@@ -92,11 +93,12 @@ It was all like a dream, for instead of the horrible shriek of satisfied hate wh
 Papa was the first to realise what was happening; he had never lost his presence of mind even during the darkest moment of this terrible time, and he said quite calmly and steadily now:
 
 ===Chinese===
+
 这番可怕的煎熬持续了多久，如今我说不上来了；我记得清楚的下一件事，是几个衣衫褴褛得吓人的男人，从上方那扇窗涌进了我们这间地窖似的牢房；转眼间他们一齐朝我们扑来——至少我感觉如此，因为那一刻我正把自己的灵魂交付给上帝，我笃定就在同一秒内，我将不复存活。
 
 这一切恍如一场梦：我们没有听见人人料想中的、仇恨得逞的那种可怕咆哮，耳畔响起的是一个低沉而威严的耳语，它仿佛把我们从绝望的深渊里拖了出来，猛然带进了希望的光亮之中。
 
-“只要你们信任我们，”那声音低低说道，“不要害怕，不出一个钟头，你们就会平平安安地出了巴黎。”
+「只要你们信任我们，」那声音低低说道，「不要害怕，不出一个钟头，你们就会平平安安地出了巴黎。」
 
 爸爸第一个明白过来出了什么事；即便在这恐怖时日最黑暗的时刻，他也从未失过方寸，此刻他十分平静而沉稳地问道：
 
@@ -110,13 +112,14 @@ Papa was the first to realise what was happening; he had never lost his presence
 And Jean, André, and Marguerite murmured: “Yes!” whilst maman and I drew them closer to us and said everything we could think of to make them still more brave.
 
 ===Chinese===
-“我们要做什么？”
 
-“劝住小家伙们，别害怕，别哭，尽量安安静静、一动不动，”那声音继续说。它在我耳中听来如此温良仁慈，我觉得那必定是上帝座前某位天使的声音。
+「我们要做什么？」
 
-“不用劝，他们自会安安静静、一动不动的，”爸爸说，“对不对，孩子们？”
+「劝住小家伙们，别害怕，别哭，尽量安安静静、一动不动，」那声音继续说。它在我耳中听来如此温良仁慈，我觉得那必定是上帝座前某位天使的声音。
 
-让、安德烈和玛格丽特低声应道：“对！”妈妈和我把他们搂得更紧，想得出的话都说尽了，只为让他们更加勇敢。
+「不用劝，他们自会安安静静、一动不动的，」爸爸说，「对不对，孩子们？」
+
+让、安德烈和玛格丽特低声应道：「对！」妈妈和我把他们搂得更紧，想得出的话都说尽了，只为让他们更加勇敢。
 
 ===Original===
 And the whispering, commanding voice went on after awhile:
@@ -128,13 +131,14 @@ Papa made no reply save to raise his hand and eyes up to where God surely was wa
 “For myself and my children, I swear to do all that you tell us.”
 
 ===Chinese===
+
 过了片刻，那低低的、威严的声音又说道：
 
-“现在，你们可愿意让人蒙住头脸、捆住身子？过后，你们可愿意起誓：无论出了什么事，无论看见什么、听见什么，都绝不挪动、绝不开口？不只你们自己的性命，还有许多勇士的性命，都要看你们是否信守此誓。”
+「现在，你们可愿意让人蒙住头脸、捆住身子？过后，你们可愿意起誓：无论出了什么事，无论看见什么、听见什么，都绝不挪动、绝不开口？不只你们自己的性命，还有许多勇士的性命，都要看你们是否信守此誓。」
 
 爸爸没有作答，只把手和眼睛抬向上天——上帝必定正在那里看护着我们众人。妈妈用她温柔平和的嗓音说道：
 
-“我代表我自己和我的孩子们起誓：你们吩咐的一切，我们无不照办。”
+「我代表我自己和我的孩子们起誓：你们吩咐的一切，我们无不照办。」
 
 ===Original===
 A great feeling of confidence had entered into her heart, just as it had done into mine. We looked at one another and knew that we were both thinking of the same thing: we were thinking of the brave Englishman and his gallant little band of heroes, about whom we had heard many wonderful tales﻿—how they had rescued a number of innocent people who were unjustly threatened with the guillotine; and we all knew that the tall figure, disguised in horrible rags, who spoke to us with such a gentle yet commanding voice, was the man whom rumour credited with supernatural powers, and who was known by the mysterious name of “The Scarlet Pimpernel.”
@@ -146,7 +150,8 @@ I felt hot and stifled under that rough bit of sacking, but I would not have mov
 Once more I heard those terrible howls of rage and of satisfied hatred, uttered by the assassins who were being paid by the government of our beautiful country to butcher helpless prisoners in their hundreds.
 
 ===Chinese===
-一股巨大的信心涌进了她的心里，正如涌进了我的心里。我们对望一眼，便知道彼此想的是同一件事：我们想起了那位勇敢的英国人和他手下那一小队英豪——关于他们，我们听过许许多多神奇的传说，说他们救出过一批又一批无辜的人，那些人平白无故地要被送上断头台；我们全都知道，这个一身骇人破衣、用如此温柔而又威严的声音同我们说话的高大身影，正是人们传言身怀神通的那个人，正是以“红花侠”（the Scarlet Pimpernel）这个神秘名字闻名的那个人。
+
+一股巨大的信心涌进了她的心里，正如涌进了我的心里。我们对望一眼，便知道彼此想的是同一件事：我们想起了那位勇敢的英国人和他手下那一小队英豪——关于他们，我们听过许许多多神奇的传说，说他们救出过一批又一批无辜的人，那些人平白无故地要被送上断头台；我们全都知道，这个一身骇人破衣、用如此温柔而又威严的声音同我们说话的高大身影，正是人们传言身怀神通的那个人，正是以「红花侠」（the Scarlet Pimpernel）这个神秘名字闻名的那个人。
 
 我们刚刚起誓听命于他，他的伙伴们便毫不客气地把大片大片的麻袋布罩到我们头上，接着又动手用绳子捆我们的身子。至少我知道，其中一个对我就是这么处置的；而凭着一两句飘进我耳朵的低声号令，我断定爸爸、妈妈和孩子们也正受着同样干脆的处置。
 
@@ -164,11 +169,12 @@ Then it added in English. “Here, Tony, you start kicking against the door whil
 I loved those few words of English, and hoped that maman had heard them too, for it would confirm her﻿—as it did me﻿—in the happy knowledge that God and a brave man had taken our rescue in hand.
 
 ===Chinese===
+
 忽然，我觉得自己被凌空掀起，甩上了一副肩膀——那肩膀必定极其有力，因为我绝不是个身子轻的人。我又一次听见了那个声音，这一回就在我耳边，单听那声响便叫人心喜；它下达了一道简短而周全的号令：
 
-“都准备好了！——记住各自的任务——en avant！（前进！）”
+「都准备好了！——记住各自的任务——前进（en avant）！」
 
-接着它又用英语补了一句：“喂，托尼（Tony），你先动手砸门，我们这就开始喊叫！”
+接着它又用英语补了一句：「喂，托尼（Tony），你先动手砸门，我们这就开始喊叫！」
 
 我真喜欢这几句英语，也盼着妈妈听见了，因为这会让她——正如让我一样——笃定地怀着那份欢喜的信念：我们的营救，已经由上帝和一个勇敢的人担当起来了。
 
@@ -182,13 +188,14 @@ Apparently the door would not yield, as the blows against it became more and mor
 And the voice near me answered back equally roughly: “A quarry of six﻿—but we are caught in this confounded trap﻿—get the door open for us, citizen﻿—we want to get rid of this booty and go in search for more.”
 
 ===Chinese===
+
 可从那一刻起，我们简直像是全都置身在地狱的前厅里。我听得见朝我们牢房那扇沉重的大门猛踹的声音，我们勇敢的援救者们仿佛霎时间变成了一笼子野兽。他们的呼喝与嚎叫，同外面传来的任何声音一样骇人；我还得说一句，那个我已渐渐爱上的温柔而坚定的声音，骂出的话同我听见的任何粗话一样不堪。
 
 门显然打不开，踹门声一阵凶过一阵；不多时，从我头顶上方的某处——想必就是那扇窗——传来一声粗野的喝问和一阵嘶哑的大笑：
 
-“怎么搞的？这里到底在搞什么———名堂？”
+「怎么搞的？这里到底在搞什么———名堂？」
 
-我身旁那个声音同样粗野地回敬道：“猎获了六个——可我们叫这个该死的陷阱困住了——帮我们把门打开，公民——我们要把这批猎物脱手，好再去寻摸新的。”
+我身旁那个声音同样粗野地回敬道：「猎获了六个——可我们叫这个该死的陷阱困住了——帮我们把门打开，公民——我们要把这批猎物脱手，好再去寻摸新的。」
 
 ===Original===
 A horrible laugh was the reply from above, and the next instant I heard a terrific crash; the door had at last been burst open, either from within or without, I could not tell which, and suddenly all the din, the cries, the groans, the hideous laughter and bibulous songs which had sounded muffled up to now burst upon us with all their hideousness.
@@ -218,13 +225,14 @@ All around me I heard weird and terrific cries: “What ho! citizens﻿—what h
 “Six aristos!” shouted my hero boldly as he rushed on, forging his way through the crowd.
 
 ===Chinese===
+
 我横卧在世界上最好的一副肩膀上，紧贴着我的，是上帝的世间最勇敢的一颗心的跳动。
 
 就这样身负重担，这八位高贵的英国绅士径直从一支嚎叫屠戮的畜生大军中冲杀而过，他们自己也同其中最凶悍的一路嚎叫着。
 
-我听见四周响起种种怪诞而骇人的喝叫：“喂嗬！公民们——你们那儿扛的是什么？”
+我听见四周响起种种怪诞而骇人的喝叫：「喂嗬！公民们——你们那儿扛的是什么？」
 
-“六个贵族佬！”我的英雄一边往前冲、一边从人丛中劈开道路，朗声答道。
+「六个贵族佬！」我的英雄一边往前冲、一边从人丛中劈开道路，朗声答道。
 
 ===Original===
 “What are you doing with them?” yelled a raucous voice.
@@ -236,9 +244,10 @@ He was challenged over and over again in the same way, and so were his friends w
 I think that soon I must have fainted from sheer excitement and terror, for I remember nothing more till I felt myself deposited on a hard floor, propped against the wall, and the stifling piece of sacking taken off my head and face.
 
 ===Chinese===
-“拿他们去干什么？”一个嘶哑的声音吼道。
 
-“扔进河里喂饿鱼的，”回答脱口而出。“让开，公民，”他补上一句，外加一串响亮的咒骂；“这六个贵族佬，是公民丹东（Danton）亲自给我的命令。你要碍我的事，后果自己担待。”
+「拿他们去干什么？」一个嘶哑的声音吼道。
+
+「扔进河里喂饿鱼的，」回答脱口而出。「让开，公民，」他补上一句，外加一串响亮的咒骂；「这六个贵族佬，是公民丹东（Danton）亲自给我的命令。你要碍我的事，后果自己担待。」
 
 他一遍又一遍地受到同样的盘诘，扛着爸爸、妈妈和孩子们的伙伴们也一样；可他们总是对答如流，张口便是一句咒骂或恶言；在我这双被蒙住、什么也看不见的眼睛想象里，他们的模样必定同人群里其余的人一样狰狞、一样狠毒、一样残忍。
 
@@ -270,11 +279,12 @@ Then he turned to one of his friends and spoke to him in English:
 “You had better see this through, Tony,” he said, “with Hastings and Mackenzie. Three of you will be enough; I shall have need of the others.”
 
 ===Chinese===
-“你们现在已经十分安全了，亲爱的勒梅西耶先生，”那声音说道，“等夫人和孩子们歇过一歇，我的几位伙伴会替你们置办合适的行头，护送你们出城——他们手头有几份货真价实的通行证，是我们不时通过这个杀人政府里一位身居高位的人物弄到手的，自然还少不了英格兰钞票的效力。我必须承认，那些通行证并非每次都畅行无阻，”我的英雄带着一丝古雅的笑补充道，“不过今夜人人都忙着在巴黎的这一区杀人，其余几处相比之下还算安全。”
+
+「你们现在已经十分安全了，亲爱的勒梅西耶先生，」那声音说道，「等夫人和孩子们歇过一歇，我的几位伙伴会替你们置办合适的行头，护送你们出城——他们手头有几份货真价实的通行证，是我们不时通过这个杀人政府里一位身居高位的人物弄到手的，自然还少不了英格兰钞票的效力。我必须承认，那些通行证并非每次都畅行无阻，」我的英雄带着一丝古雅的笑补充道，「不过今夜人人都忙着在巴黎的这一区杀人，其余几处相比之下还算安全。」
 
 随后他转向一位伙伴，用英语对他说：
 
-“这件事你最好一办到底，托尼，”他说，“带上黑斯廷斯（Hastings）和麦肯齐（Mackenzie）。你们三个就够了；其余的人我还有用处。”
+「这件事你最好一办到底，托尼，」他说，「带上黑斯廷斯（Hastings）和麦肯齐（Mackenzie）。你们三个就够了；其余的人我还有用处。」
 
 ===Original===
 No one seemed to question his orders. He had spoken, and the others made ready to obey. Just then papa spoke up:
@@ -286,11 +296,12 @@ No one seemed to question his orders. He had spoken, and the others made ready t
 Papa tried to speak again, but the Englishman put up his hand to stop any further talk.
 
 ===Chinese===
+
 似乎谁也不会去质疑他的号令。他既已发话，其余的人便整装听命。正在这时，爸爸开口了：
 
-“我们该怎样报答您呢，先生？”他问，说的是结结巴巴的英语，仪态却仍是他惯有的那份雍容。
+「我们该怎样报答您呢，先生？」他问，说的是结结巴巴的英语，仪态却仍是他惯有的那份雍容。
 
-“把你们的安危托付到我们手里，先生，”我们豪侠的援救者平静地答道。
+「把你们的安危托付到我们手里，先生，」我们豪侠的援救者平静地答道。
 
 爸爸还想再说，可那英国人抬起手来，止住了他后面的话。
 
@@ -302,8 +313,9 @@ Papa tried to speak again, but the Englishman put up his hand to stop any furthe
 “Back to the Abbaye prison,” he said; “there are other women and children to be rescued there!”
 
 ===Chinese===
-“现在没有工夫了，先生，”他带着温和的谦彬说道，“我必须告辞，我还有许多事要办。”
 
-“你要去哪儿，布莱克尼（Blakeney）？”其余人中有一个问道。
+「现在没有工夫了，先生，」他带着温和的谦恭说道，「我必须告辞，我还有许多事要办。」
 
-“回阿贝伊监狱，”他说，“那儿还有别的妇女儿童等着搭救呢！”
+「你要去哪儿，布莱克尼（Blakeney）？」其余人中有一个问道。
+
+「回阿贝伊监狱，」他说，「那儿还有别的妇女儿童等着搭救呢！」

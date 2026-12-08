@@ -26,11 +26,12 @@ The Hall of Justice was surrounded by a howling and shrieking mob, who, having i
 Along the riverbank, and immediately facing the Palais de Justice, a row of gallows-shaped posts, at intervals of a hundred yards or more, held each a smoky petrol lamp, at a height of some eight feet from the ground.
 
 ===Chinese===
+
 这时已将近晚上九点钟。巴黎的街道，只有稀稀落落的几处被孤零零的油灯照亮——那些灯用铁丝从这家房屋拉到那家房屋，悬空晃荡——一派凄惨污浊的景象。一阵薄薄的、雾蒙蒙的细雨已经开始落下来，把铺得坑洼不平的马路泡成了黏糊糊的泥沼。
 
 司法宫大殿被一片狂嗥尖叫的暴民团团围住；这些人把邻近酒馆里的白兰地存货灌了个底朝天，此刻就在滴水的雨里守在外面，专为的要发泄那郁积于胸、被烈酒泡透的暴怒——冲着他们从前奉若神明、如今恨之入骨的那个人。男人、女人、甚至孩子，密密层层围住了司法宫的几处主要入口，沿河岸一直蔓延到兑换桥（Pont au Change），又向上朝卢森堡宫（Luxembourg Palace）涌去——那里如今已改作监狱，被判了刑的人想必就要解送到那儿去。
 
-沿着河岸，正对着司法宫，一排绞架模样的木柱，每隔一百来码便是一根，每根柱上挂着一盏冒烟的汽油灯，离地约莫八英尺。
+沿着河岸，正对着司法宫，一排绞架模样的木柱，每隔一百来码便是一根，每根柱上挂着一盏冒烟的煤油灯，离地约莫八英尺。
 
 ===Original===
 One of these lamps had been knocked down, and from the post itself there now hung ominously a length of rope, with a noose at the end.
@@ -60,9 +61,10 @@ As Déroulède emerged into the open, the light from a swinging lantern in the d
 It seemed as if they wished to tear him to pieces.
 
 ===Chinese===
+
 这个来自远方外省的运煤工，仿佛给自己派下了一桩冷酷的差事：去撩拨这被激怒的人群，逼他们干出一桩可怕的复仇勾当，来对付德鲁莱德和朱丽叶特。
 
-街上的黑暗，加上那急速下坠的雨雾遮蔽了微弱油灯的光，似乎给这群涌动沸腾的人又添了几分鬼气。谁也看不见身旁的人。在漆黑的夜里，那些喃喃低语或放声嘶嚎的人影来回游动，活像从地狱里出来的幽灵——布列塔尼传说中专向将死之人呼唤的阿库（Akous）；而蹲在渗水的泥浆里、悬在那段晃荡绳索底下的女人们，瞧上去就像一群鬼气森森的女巫，正等着她们安息日的时辰。
+街上的黑暗，加上那急速下坠的雨雾遮蔽了微弱油灯的光，似乎给这群涌动沸腾的人又添了几分鬼气。谁也看不见身旁的人。在漆黑的夜里，那些喃喃低语或放声嘶嚎的人影来回游动，活像从地狱里出来的幽灵——布列塔尼传说中专向将死之人呼唤的阿库（Akous）；而蹲在渗水的泥浆里、悬在那段晃荡绳索底下的女人们，瞧上去就像一群鬼气森森的女巫，正等着她们巫魔夜会的时辰。
 
 德鲁莱德一露面，门口那盏摇晃的灯笼的光正照上他的脸。最前头的人群认出了他；一声咒骂的嗥叫冲向密云遮蔽的天空，上百只手朝他直伸出去，含着致命的威胁。
 

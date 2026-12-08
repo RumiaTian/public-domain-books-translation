@@ -14,7 +14,8 @@ We read the 42nd chapter of Isaiah now as if it were a part of the Christian Eva
 The figure is easily understood. Here is a piece of flax floating in oil, and burning so faintly that it seems a mere charred end from which the smoke coils thinly upwards. Someone comes and snuffs it out, because it smells. That is the way of the world’s reformers, as Isaiah saw it, and we can see it still. By and by they will trim the wick and light it with fire of their own, but first they will quench the spark. But there is One to come, said Isaiah, shooting his arrow of prophecy in the air, who will go otherwise about it. He will not despise the spark because it is so feeble. He will tend it and foster it, and make the evil-smelling bundle of flax into a clear, shining light. And the saying has found its mark in Jesus Christ.
 
 ===Chinese===
-今天我们读以赛亚书第 42 章，仿佛读的是基督福音的一部分。这样读是对的。因为无论以赛亚心里所想的那位仆人究竟是谁，唯有基督，唯独基督，完完全全应验了这一预言。这段话真实地描写了祂的性情与祂的方法。「将残的灯火，他不吹灭。」
+
+今天我们读以赛亚书第四十二章，仿佛读的是基督福音的一部分。这样读是对的。因为无论以赛亚心里所想的那位仆人究竟是谁，唯有基督，唯独基督，完完全全应验了这一预言。这段话真实地描写了祂的性情与祂的方法。「将残的灯火，他不吹灭。」
 
 这个比喻不难明白。这里有一线灯芯浮在油上，燃得那样微弱，看上去只是一段烧焦的残端，一缕细烟袅袅上腾。有人走来，嫌它有气味，便把它掐灭。以赛亚所看见的世上改革者的行径正是如此，我们今天也还看得见。过些时候，他们自然也要修剪灯芯、用自己的火把它点亮，但第一件事总是先把那点火星掐灭。然而以赛亚把预言的箭射向空中，说：有一位要来，要以别样的方式成就这事。他不因那火星微弱便轻看它；他要守护它、培育它，把那股气味难闻的灯芯束变成一盏皎洁明亮的灯。而这话果然射中了鹄的——应验在耶稣基督身上。
 

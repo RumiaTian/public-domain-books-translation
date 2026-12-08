@@ -20,9 +20,10 @@ Once upon a time there was a little fat comfortable grey squirrel, called Timmy 
 Timmy Tiptoes sat out, enjoying the breeze; he whisked his tail and chuckled﻿—“Little wife Goody, the nuts are ripe; we must lay up a store for winter and spring.” Goody Tiptoes was busy pushing moss under the thatch﻿—“The nest is so snug, we shall be sound asleep all winter.” “Then we shall wake up all the thinner, when there is nothing to eat in springtime,” replied prudent Timothy.
 
 ===Chinese===
+
 从前有一只胖乎乎、舒舒服服的小灰松鼠，他的名字叫蒂米·蒂普托斯（Timmy Tiptoes）。他在一棵大树的树顶上，用树叶搭了一个窝棚；他还有一只小松鼠妻子，叫古迪（Goody）。
 
-蒂米·蒂普托斯坐到窝外头，舒舒服服地吹着小风；他甩着尾巴，咯咯地笑道——“古迪小娇妻，坚果熟啦；咱们得为过冬和开春攒下些存粮呀。”古迪·蒂普托斯正忙着把青苔往窝棚底下塞——“这窝这么暖和，咱们一冬天都能睡得香香的。”“那到了春天没东西吃的时候，咱们醒来可就瘦得不成样子咯，”审慎的蒂莫西（Timothy）答道。
+蒂米·蒂普托斯坐到窝外头，舒舒服服地吹着小风；他甩着尾巴，咯咯地笑道——「古迪小娇妻，坚果熟啦；咱们得为过冬和开春攒下些存粮呀。」古迪·蒂普托斯正忙着把青苔往窝棚底下塞——「这窝这么暖和，咱们一冬天都能睡得香香的。」「那到了春天没东西吃的时候，咱们醒来可就瘦得不成样子咯，」审慎的蒂莫西（Timothy）答道。
 
 ===Original===
 When Timmy and Goody Tiptoes came to the nut thicket, they found other squirrels were there already.
@@ -50,9 +51,10 @@ When these stumps were full, they began to empty the bags into a hole high up a 
 They did collect quantities﻿—because they did not lose them! Squirrels who bury their nuts in the ground lose more than half, because they cannot remember the place.
 
 ===Chinese===
-“那你到时怎么再把它们取出来呢？这洞简直就像个存钱罐！”古迪说。
 
-“等我熬到春天，早就瘦下来啦，亲爱的，”蒂米·蒂普托斯说着，朝洞里张望了一眼。
+「那你到时怎么再把它们取出来呢？这洞简直就像个存钱罐！」古迪说。
+
+「等我熬到春天，早就瘦下来啦，亲爱的，」蒂米·蒂普托斯说着，朝洞里张望了一眼。
 
 他们采下的坚果可真不少——因为他们从不弄丢！那些把坚果埋在地底下的松鼠，倒要丢掉一大半，因为他们记不住埋在了哪儿。
 
@@ -72,9 +74,10 @@ The first one sang﻿—“Who’s bin digging-up *my* nuts? Who’s-been-diggin
 And another sang﻿—“Little bita bread and-*no*-cheese! Little bit-a-bread an’-*no*-cheese!”
 
 ===Chinese===
-头一只鸟唱道——“谁-挖-了*我*的坚果呀？谁-挖-了*我*的坚果呀？”
 
-另一只鸟又唱——“来点面包和-*没*-奶酪！来点-面包和-*没*-奶酪！”
+头一只鸟唱道——「谁-挖-了*我*的坚果呀？谁-挖-了*我*的坚果呀？」
+
+另一只鸟又唱——「来点面包和-*没*-奶酪！来点-面包和-*没*-奶酪！」
 
 ===Original===
 The squirrels followed and listened. The first little bird flew into the bush where Timmy and Goody Tiptoes were quietly tying up their bags, and it sang﻿—“Who’s-bin digging-up *my* nuts? Who’s been digging-up *my*-nuts?”
@@ -84,7 +87,8 @@ Timmy Tiptoes went on with his work without replying; indeed, the little bird di
 But when the other squirrels heard that song, they rushed upon Timmy Tiptoes and cuffed and scratched him, and upset his bag of nuts. The innocent little bird which had caused all the mischief, flew away in a fright!
 
 ===Chinese===
-松鼠们跟在后面，竖起耳朵听着。头一只小鸟飞进了蒂米和古迪·蒂普托斯正安安静静扎袋口的灌木丛里，唱了起来——“谁-挖-了*我*的坚果呀？谁-挖-了*我*的坚果呀？”
+
+松鼠们跟在后面，竖起耳朵听着。头一只小鸟飞进了蒂米和古迪·蒂普托斯正安安静静扎袋口的灌木丛里，唱了起来——「谁-挖-了*我*的坚果呀？谁-挖-了*我*的坚果呀？」
 
 蒂米·蒂普托斯只顾着干自己的活，一句也没搭理；其实呢，那小鸟也没指望谁来答话。它不过是唱着自个儿生来就会的歌，压根儿什么意思都没有。
 
@@ -98,11 +102,12 @@ They caught him and dragged him up the very same tree, where there was the littl
 “Who’s-been-digging-up *my*-nuts?”
 
 ===Chinese===
-蒂米在地上翻了一个滚又一个滚，然后掉头就朝自家窝里逃去，身后追上来一大群松鼠，七嘴八舌地嚷着——“谁-挖-了*我*-的坚果呀？”
 
-他们抓住了他，把他拖上了恰恰是同一棵树——就是那个小圆洞所在的那棵树——一把将他塞了进去。那洞口对蒂米·蒂普托斯的身板来说，实在太小了。他们把他挤得够呛，没把他肋骨挤断可真是奇迹。“我们把他关在这儿，等他招了供再说，”银尾巴松鼠说道，然后朝着洞里大喊——
+蒂米在地上翻了一个滚又一个滚，然后掉头就朝自家窝里逃去，身后追上来一大群松鼠，七嘴八舌地嚷着——「谁-挖-了*我*-的坚果呀？」
 
-“谁-挖-了*我*-的坚果呀？”
+他们抓住了他，把他拖上了恰恰是同一棵树——就是那个小圆洞所在的那棵树——一把将他塞了进去。那洞口对蒂米·蒂普托斯的身板来说，实在太小了。他们把他挤得够呛，没把他肋骨挤断可真是奇迹。「我们把他关在这儿，等他招了供再说，」银尾巴松鼠说道，然后朝着洞里大喊——
+
+「谁-挖-了*我*-的坚果呀？」
 
 ===Original===
 Timmy Tiptoes made no reply; he had tumbled down inside the tree, upon half a peck of nuts belonging to himself. He lay quite stunned and still.
@@ -116,6 +121,7 @@ She wandered all over the wood, calling﻿—
 “Timmy Tiptoes! Timmy Tiptoes! Oh, where is Timmy Tiptoes?”
 
 ===Chinese===
+
 蒂米·蒂普托斯一声也没答；他滚进了树洞里头，跌在了自己那半配克坚果上。他一动不动地躺着，整个人都懵了。
 
 古迪·蒂普托斯捡起坚果袋，回了家。她给蒂米沏了一杯茶，可他左等不来，右等也不来。
@@ -124,7 +130,7 @@ She wandered all over the wood, calling﻿—
 
 她在整片树林里四处游荡，一声声地呼唤——
 
-“蒂米·蒂普托斯！蒂米·蒂普托斯！哎呀，蒂米·蒂普托斯到底在哪儿呀？”
+「蒂米·蒂普托斯！蒂米·蒂普托斯！哎呀，蒂米·蒂普托斯到底在哪儿呀？」
 
 ===Original===
 In the meantime Timmy Tiptoes came to his senses. He found himself tucked up in a little moss bed, very much in the dark, feeling sore; it seemed to be under ground. Timmy coughed and groaned, because his ribs hurted him. There was a chirpy noise, and a small striped Chipmunk appeared with a night light, and hoped he felt better?
@@ -140,7 +146,8 @@ It was most kind to Timmy Tiptoes; it lent him its nightcap; and the house was f
 The Chipmunk explained that it had rained nuts through the top of the tree﻿—“Besides, I found a few buried!” It laughed and chuckled when it heard Timmy’s story. While Timmy was confined to bed, it ’ticed him to eat quantities﻿—“But how shall I ever get out through that hole unless I thin myself? My wife will be anxious!” “Just another nut﻿—or two nuts; let me crack them for you,” said the Chipmunk. Timmy Tiptoes grew fatter and fatter!
 
 ===Chinese===
-花栗鼠解释说，坚果是从那树的顶上像下雨一样落下来的——“再说，我还找着了几个埋在地底下的呢！”它听完蒂米的遭遇，又是笑又是乐。蒂米卧病在床这段时间，它便一个劲儿地劝他多吃——“可我要是不把自己饿瘦，又怎么钻得出去那个小洞呢？我妻子该着急啦！”“再来一颗——要不就两颗；我替你敲开，”花栗鼠说。蒂米·蒂普托斯就这样越来越胖了！
+
+花栗鼠解释说，坚果是从那树的顶上像下雨一样落下来的——「再说，我还找着了几个埋在地底下的呢！」它听完蒂米的遭遇，又是笑又是乐。蒂米卧病在床这段时间，它便一个劲儿地劝他多吃——「可我要是不把自己饿瘦，又怎么钻得出去那个小洞呢？我妻子该着急啦！」「再来一颗——要不就两颗；我替你敲开，」花栗鼠说。蒂米·蒂普托斯就这样越来越胖了！
 
 ===Original===
 Now Goody Tiptoes had set to work again by herself. She did not put any more nuts into the woodpecker’s hole, because she had always doubted how they could be got out again. She hid them under a tree root; they rattled down, down, down. Once when Goody emptied an extra big bagful, there was a decided squeak; and next time Goody brought another bagful, a little striped Chipmunk scrambled out in a hurry.
@@ -148,9 +155,10 @@ Now Goody Tiptoes had set to work again by herself. She did not put any more nut
 “It is getting perfectly full-up downstairs; the sitting-room is full, and they are rolling along the passage; and my husband, Chippy Hackee, has run away and left me. What is the explanation of these showers of nuts?”
 
 ===Chinese===
-话说古迪·蒂普托斯这边，又独自干起活来。她不再往啄木鸟那个洞里塞坚果了，因为她一直犯嘀咕，这东西到时候怎么再取出来。她把坚果藏到了一根树根底下；它们叮叮当当地往下滚啊、滚啊、滚。有一回古迪倒下满满一大袋，下头清清楚楚地“吱”了一声；等她再带来一袋的时候，一只小小的、带条纹的花栗鼠慌慌张张地爬了出来。
 
-“楼底下全都塞满啦；客厅满了，坚果还沿着走廊骨碌碌地滚；我丈夫奇皮·哈基（Chippy Hackee）又抛下我跑了。这些噼里啪啦的坚果雨，究竟是怎么回事呀？”
+话说古迪·蒂普托斯这边，又独自干起活来。她不再往啄木鸟那个洞里塞坚果了，因为她一直犯嘀咕，这东西到时候怎么再取出来。她把坚果藏到了一根树根底下；它们叮叮当当地往下滚啊、滚啊、滚。有一回古迪倒下满满一大袋，下头清清楚楚地「吱」了一声；等她再带来一袋的时候，一只小小的、带条纹的花栗鼠慌慌张张地爬了出来。
+
+「楼底下全都塞满啦；客厅满了，坚果还沿着走廊骨碌碌地滚；我丈夫奇皮·哈基（Chippy Hackee）又抛下我跑了。这些噼里啪啦的坚果雨，究竟是怎么回事呀？」
 
 ===Original===
 “I am sure I beg your pardon; I did not know that anybody lived here,” said Mrs. Goody Tiptoes; “but where is Chippy Hackee? My husband, Timmy Tiptoes, has run away too.” “I know where Chippy is; a little bird told me,” said Mrs. Chippy Hackee.
@@ -171,19 +179,20 @@ Down below there was a noise of nut crackers, and a fat squirrel voice and a thi
  And get you gone, you little old man!”
 
 ===Chinese===
-“实在对不住呀；我不知道这里头还住着人，”古迪·蒂普托斯太太说；“可奇皮·哈基到底在哪儿呢？我丈夫蒂米·蒂普托斯也不知跑哪儿去了。”“我知道奇皮在哪儿；一只小鸟告诉我的，”奇皮·哈基太太说道。
+
+「实在对不住呀；我不知道这里头还住着人，」古迪·蒂普托斯太太说；「可奇皮·哈基到底在哪儿呢？我丈夫蒂米·蒂普托斯也不知跑哪儿去了。」「我知道奇皮在哪儿；一只小鸟告诉我的，」奇皮·哈基太太说道。
 
 她在前头领路，来到啄木鸟那棵树跟前，她们便在洞口侧耳听了起来。
 
 只听得底下有一阵夹坚果的咔嗒声，还有一个胖松鼠的声音和一个瘦松鼠的声音，正一起唱着——
 
-“我和我的小老头儿吵了架，
+「我和我的小老头儿吵了架，
 
  这事儿究竟怎么打发？
 
  你尽管尽量去把事儿办，
 
- 滚开吧你，你这小老头儿！”
+ 滚开吧你，你这小老头儿！」
 
 ===Original===
 “You could squeeze in, through that little round hole,” said Goody Tiptoes. “Yes, I could,” said the Chipmunk, “but my husband, Chippy Hackee, bites!”
@@ -199,15 +208,16 @@ Down below there was a noise of cracking nuts and nibbling; and then the fat squ
  Day diddle diddle dum day!”
 
 ===Chinese===
-“你可以从那个小圆洞钻进去呀，”古迪·蒂普托斯说。“是呀，我可以，”花栗鼠说，“可我丈夫奇皮·哈基会咬人的！”
+
+「你可以从那个小圆洞钻进去呀，」古迪·蒂普托斯说。「是呀，我可以，」花栗鼠说，「可我丈夫奇皮·哈基会咬人的！」
 
 只听得底下又是咔嚓咔嚓磕坚果、窸窸窣窣啃东西的声音；接着那胖松鼠的声音和瘦松鼠的声音又唱了起来——
 
-“为了这叮叮咚咚的一天，
+「为了这叮叮咚咚的一天，
 
  嘀嘀咚咚嘀嗒！
 
- 嘀嘀咚咚嘀嗒一天！”
+ 嘀嘀咚咚嘀嗒一天！」
 
 ===Original===
 Then Goody peeped in at the hole, and called down﻿—“Timmy Tiptoes! Oh fie, Timmy Tiptoes!” And Timmy replied, “Is that you, Goody Tiptoes? Why, certainly!”
@@ -217,7 +227,8 @@ He came up and kissed Goody through the hole; but he was so fat that he could no
 Chippy Hackee was not too fat, but he did not want to come; he stayed down below and chuckled.
 
 ===Chinese===
-于是古迪把头探进洞口，朝底下喊——“蒂米·蒂普托斯！哎呀羞不羞，蒂米·蒂普托斯！”蒂米答道：“是你吗，古迪·蒂普托斯？哎呀，可不是吗！”
+
+于是古迪把头探进洞口，朝底下喊——「蒂米·蒂普托斯！哎呀羞不羞，蒂米·蒂普托斯！」蒂米答道：「是你吗，古迪·蒂普托斯？哎呀，可不是吗！」
 
 他爬上洞口，隔着洞亲了古迪一下；可他胖得厉害，怎么也钻不出来。
 
@@ -255,6 +266,7 @@ And now Timmy and Goody Tiptoes keep their nut-store fastened up with a little p
 And whenever that little bird sees the Chipmunks, he sings﻿—“Who’s-been-digging-up *my*-nuts? Who’s been digging-up *my*-nuts?” But nobody ever answers!
 
 ===Chinese===
+
 如今哪，蒂米和古迪·蒂普托斯都把他们的坚果仓库用一把小挂锁锁得紧紧的了。
 
-而每回那只小鸟一瞧见花栗鼠，便要唱上一曲——“谁-挖-了*我*-的坚果呀？谁-挖-了*我*-的坚果呀？”可从来也没谁搭理他！
+而每回那只小鸟一瞧见花栗鼠，便要唱上一曲——「谁-挖-了*我*-的坚果呀？谁-挖-了*我*-的坚果呀？」可从来也没谁搭理他！

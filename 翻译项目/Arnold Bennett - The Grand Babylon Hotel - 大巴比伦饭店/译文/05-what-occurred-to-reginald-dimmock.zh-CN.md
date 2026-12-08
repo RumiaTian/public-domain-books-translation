@@ -328,13 +328,14 @@ But just then the door of the room was unceremoniously opened.
 “Go right in,” said a voice sharply. It was Theodore Racksole's. Two men entered, bearing a prone form on a stretcher, and Racksole followed them.
 
 ===Chinese===
+
 “您瞧！”王子答道，一边站起身来，俯身向着她。“我要向您吐露一桩心事。我不知道为什么，可我就是要说。”
 
 “可别泄露国家机密。”她告诫他，笑意盈盈地迎着他的目光。
 
 可就在这当口，房门让人毫无客套地一把推开了。
 
-“径直往里走。”一个声音厉声说。是西奥多·拉克索尔的声音。两个月人走了进来，抬着一副担架，担架上趴伏着一个人形；拉克索尔跟在他们后面。
+“径直往里走。”一个声音厉声说。是西奥多·拉克索尔的声音。两个男人走了进来，抬着一副担架，担架上趴伏着一个人形；拉克索尔跟在他们后面。
 
 ===Original===
 Nella sprang up. Racksole stared to see his daughter.

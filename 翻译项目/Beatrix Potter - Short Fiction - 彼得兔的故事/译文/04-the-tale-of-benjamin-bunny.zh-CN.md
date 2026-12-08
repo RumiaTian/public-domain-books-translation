@@ -64,9 +64,10 @@ Peter was sitting by himself. He looked poorly, and was dressed in a red cotton 
 Peter replied, “The scarecrow in Mr. McGregor’s garden,” and described how he had been chased about the garden, and had dropped his shoes and coat.
 
 ===Chinese===
-“彼得，”小本杰明悄声问，“你的衣裳被谁拿去啦？”
 
-彼得回答说：“麦格雷戈先生花园里的那个稻草人。”接着他讲起自己当初怎样在花园里被追得团团转，又是怎样把鞋子和外套都跑丢了的。
+「彼得，」小本杰明悄声问，「你的衣裳被谁拿去啦？」
+
+彼得回答说：「麦格雷戈先生花园里的那个稻草人。」接着他讲起自己当初怎样在花园里被追得团团转，又是怎样把鞋子和外套都跑丢了的。
 
 ===Original===
 Little Benjamin sat down beside his cousin and assured him that Mr. McGregor had gone out in a gig, and Mrs. McGregor also; and certainly for the day, because she was wearing her best bonnet.
@@ -78,11 +79,12 @@ At this point old Mrs. Rabbit’s voice was heard inside the rabbit hole, callin
 Peter said he thought he might feel better if he went for a walk.
 
 ===Chinese===
+
 小本杰明在表弟身旁坐下，一本正经地告诉他：麦格雷戈先生赶着马车出门了，麦格雷戈太太也一道出去了；而且准定是出门一整天，因为她戴的是那顶最讲究的帽子。
 
 彼得说，他倒盼着能下点雨。
 
-正说着，兔子洞里传来兔妈妈的声音，喊道：“棉尾巴！棉尾巴！再去拿些甘菊来！”
+正说着，兔子洞里传来兔妈妈的声音，喊道：「棉尾巴！棉尾巴！再去拿些甘菊来！」
 
 彼得说，他觉得出门散散步，兴许会舒服些。
 
@@ -92,9 +94,10 @@ They went away hand in hand, and got upon the flat top of the wall at the bottom
 Little Benjamin said: “It spoils people’s clothes to squeeze under a gate; the proper way to get in is to climb down a pear-tree.”
 
 ===Chinese===
+
 他俩手牵着手出发了，爬上树林尽头那堵矮墙平平的墙头。从这儿往下望，就能看见麦格雷戈先生的花园。彼得的外套和鞋子果然还套在稻草人身上，稻草人头上还顶着麦格雷戈先生的一顶旧圆扁帽。
 
-小本杰明说：“从栅栏门底下钻进去，会把衣裳蹭坏的；进花园的正经法子，是顺着梨树爬下去。”
+小本杰明说：「从栅栏门底下钻进去，会把衣裳蹭坏的；进花园的正经法子，是顺着梨树爬下去。」
 
 ===Original===
 Peter fell down head first; but it was of no consequence, as the bed below was newly raked and quite soft.

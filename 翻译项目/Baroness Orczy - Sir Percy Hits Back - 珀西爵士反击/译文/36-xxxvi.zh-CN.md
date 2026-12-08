@@ -4,7 +4,8 @@
 One must of necessity turn once more to the *Moniteur* of the 22nd Messidor year II of the Republic One and Indivisible. There in the *Choix des Rapports* XXV 516﻿–﻿17, despite its sobriety of language and paucity of detail, there is ample proof that throughout the proceedings it was the action of one unknown that precipitated the final catastrophe. “*Un géant*,” we are told, “*fût le premier à lancer l’accusation fausse contre le Président du Tribunal, et un tumulte irrépressible s’ensuivit*.”
 
 ===Chinese===
-我们势必还得再一次去翻统一不可分割的共和国二年穗月（Messidor）二十二日那期的《导报》（*Moniteur*）。在《报告选辑》（*Choix des Rapports*）XXV 卷 516–17 页上，尽管措辞节制、细节寥寥，却不乏充分的证据，证明整场审判的进程中，正是那一个无名之人的行动，促成了最后这场大祸。据载：「一个巨人第一个抛出对法庭庭长的虚假指控，随之而起的是一场无法遏止的骚乱」（*Un géant fût le premier à lancer l’accusation fausse contre le Président du Tribunal, et un tumulte irrépressible s’ensuivit*）。
+
+我们势必还得再一次去翻统一不可分割的共和国二年穗月（Messidor）二十二日那期的《导报》（*Moniteur*）。在《报告选辑》（*Choix des Rapports*）XXV 卷 516–17 页上，尽管措辞节制、细节寥寥，却不乏充分的证据，证明整场审判的进程中，正是那一个无名之人的行动，促成了最后这场大祸。据载：「一个巨人第一个抛出对法庭庭长的虚假指控，随之而起的是一场无法遏止的骚乱」（*Un géant fût le premier à lancer l』accusation fausse contre le Président du Tribunal, et un tumulte irrépressible s』ensuivit*）。
 
 ===Original===
 “False,” you observe. But on that 16th day of June 1794, Chauvelin of the National Convention, member of committees and confidant of Robespierre, did, we know, stand in danger of being dragged out into the open and hung on the nearest lamp post. The crowd was in no mood even to wait for the paraphernalia of the guillotine. They wanted to see the arch-traitor, the perjurer, who had sworn false oaths and lied in order to save himself and his brood, hang then and there. The giant spoken of in the *Choix des Rapports* had, it seems, hardly waited till the words were out of Fleurette’s mouth, before he pushed his way to the forefront of the crowd, with vigorous play of his powerful elbows. Down he was now, in the body of the court. In the struggle, his ragged shirt had been half torn off his shoulders, and his broad chest and sinewy arms could be seen, nude and immense, and coated with grime. Out of one of the pockets of his tattered breeches he had produced another uncooked carrot, and into this he bit lustily, then with a wide sweep of the arm he launched one by one against the President of the Tribunal the damning invectives which the *Moniteur* has characterized as false. “Traitor!” he cried. “Liar and perjurer! Citizens all, have you in all your lives ever witnessed such infamy?”
@@ -160,7 +161,8 @@ Three men in the forefront of the crowd were at that moment standing quite close
 “*Un tumulte irrépressible s’ensuivit*,” says the *Choix des Rapports* in the *Moniteur* of the 22nd Messidor. Tumult is but a poor word to express the actions of that multitude. Men and women and children had become blind, insentient with lust, mad with hatred and excitement.
 
 ===Chinese===
-《报告选辑》在穗月二十二日的《导报》上写道：「随之而起的是一场无法遏止的骚乱」（*Un tumulte irrépressible s’ensuivit*）。「骚乱」这个词，实在描不尽那群人的行状。男人、女人和孩子，全都瞎了眼，欲念烧得没了知觉，仇恨和亢奋逼得发了狂。
+
+《报告选辑》在穗月二十二日的《导报》上写道：「随之而起的是一场无法遏止的骚乱」（*Un tumulte irrépressible s』ensuivit*）。「骚乱」这个词，实在描不尽那群人的行状。男人、女人和孩子，全都瞎了眼，欲念烧得没了知觉，仇恨和亢奋逼得发了狂。
 
 ===Original===
 “Take your places for the spectacle,” the Titan shouted, “and I’ll bring along the actors for you.”

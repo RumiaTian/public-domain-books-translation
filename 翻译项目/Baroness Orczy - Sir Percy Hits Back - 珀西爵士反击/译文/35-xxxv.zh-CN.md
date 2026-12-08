@@ -124,7 +124,8 @@ He waited in seeming patience, white to the lips, until the tumult had subsided,
 This pronouncement was greeted with mighty uproar. Derisive laughter, cat’s calls, whistling, strident shouts made riotous confusion. Only two persons in the crowded room appeared serene. One was the accused, the other her judge. The *Moniteur* says that throughout the whole proceedings the attitude of the accused was astonishingly calm: “*d’une sérénité étonnante.*” She looked straight before her, sometimes at the President, but more often her eyes appeared to be fixed on the tricolour flag draped over the wall above his head, and ornamented with a red cap and the words writ largely: “*Liberté, Egalité, Fraternité ou la Mort.*”
 
 ===Chinese===
-这句话一出，顿时掀起轩然大波。嘲弄的大笑、怪叫、口哨、尖利的呼喊，乱成一团。济济一堂的人里，只有两个看上去泰然自若：一个是被告，一个是她的审判官。《导报》说，整个审判过程中，被告的态度镇定得出奇：「*d’une sérénité étonnante*」（镇定得令人惊奇）。她直视前方，偶尔看看庭长，更多时候，她的目光似乎牢牢钉在他头顶上方悬着的那面三色旗上——旗上缀着一顶红帽，写着几个大字：「*Liberté, Egalité, Fraternité ou la Mort*」（自由、平等、博爱，否则死亡）。
+
+这句话一出，顿时掀起轩然大波。嘲弄的大笑、怪叫、口哨、尖利的呼喊，乱成一团。济济一堂的人里，只有两个看上去泰然自若：一个是被告，一个是她的审判官。《导报》说，整个审判过程中，被告的态度镇定得出奇：「*d』une sérénité étonnante*」（镇定得令人惊奇）。她直视前方，偶尔看看庭长，更多时候，她的目光似乎牢牢钉在他头顶上方悬着的那面三色旗上——旗上缀着一顶红帽，写着几个大字：「*Liberté, Egalité, Fraternité ou la Mort*」（自由、平等、博爱，否则死亡）。
 
 ===Original===
 And so too was the President equally serene. Outwardly. He stood upright whilst the turmoil continued, with head erect and hands held behind his back. Insults and jeers flew at him from every side. But he never winced. The rabble called him, “Traitor, Liar, Tyrant!” and various other names impossible to record. But he waited in seeming patience, until the crowd, eager to hear more, fell to comparative stillness once more. Then Pochart’s rasping voice cut through the silence, like the sound of a file against metal.
@@ -400,7 +401,8 @@ Even now Pochart was on his feet again, shouting, gesticulating, banging his fis
 Of a truth all would have been well after that. Chauvelin passed a quivering hand across his brow. It was streaming with moisture. The strain had been immense. Mentally he felt broken by the effort. But he also felt that for the moment at least he had won the day. The *Moniteur* states definitely that: “*il y eût tout lieu de croire qu’un acquittement eût été applaudi.*” At any rate the applause at the moment was deafening, and if Chauvelin could have obtained a hearing for another sixty seconds he would have put the acquittal to the populace vote, and, as the *Moniteur* says, it would have been carried.
 
 ===Chinese===
-说实话，打那以后，一切本该顺顺当当了。肖维兰抬起一只发颤的手，抹了一把额头。额上汗涔涔的。这场煎熬实在非同小可。他自觉心力已被这一番力气使尽了。可他也觉出，至少此刻，他已经赢了这一天。《导报》言之凿凿地说：「*il y eût tout lieu de croire qu’un acquittement eût été applaudi*」（大有理由相信，一纸开释本会博得满堂喝彩）。不管怎样，那时的掌声确是震耳欲聋；倘若肖维兰能再争取到六十秒钟的倾听，他就会把开释付诸民众表决，而且正如《导报》所说，必定通得过。
+
+说实话，打那以后，一切本该顺顺当当了。肖维兰抬起一只发颤的手，抹了一把额头。额上汗涔涔的。这场煎熬实在非同小可。他自觉心力已被这一番力气使尽了。可他也觉出，至少此刻，他已经赢了这一天。《导报》言之凿凿地说：「*il y eût tout lieu de croire qu』un acquittement eût été applaudi*」（大有理由相信，一纸开释本会博得满堂喝彩）。不管怎样，那时的掌声确是震耳欲聋；倘若肖维兰能再争取到六十秒钟的倾听，他就会把开释付诸民众表决，而且正如《导报》所说，必定通得过。
 
 ===Original===
 What would have happened afterwards nobody can say. The most fickle entity in the world is a multitude, and of all the multitudes, an audience watching the suffering of a fellow-creature is the most fickle and the most callous. For the next two or three minutes at any rate, Chauvelin held the sympathy of the crowd. Fleurette did not count either way. For the spectators of this heartrending pageant she was just a thing, an insentient object placed there for their entertainment, the pivot round which circled their excitement. But Chauvelin, the father pleading for his daughter’s life, had won their sympathy﻿—the sympathy of tiger-cats, satiated for the moment and licking their chops in the intervals of snarling.

@@ -10,13 +10,14 @@ Tinville alone had remained silent during Lenoir's impassioned speech. It seemed
 "*Pardi!* tell us your 'but' citizen," said Tinville, for the coal-heaver had paused, as if trying to collect his thoughts. He had dragged a wine barrel to collect his thoughts. He had dragged a wine barrel close to the trestle table, and now sat astride upon it, facing Tinville and the group of Jacobins. The flickering tallow candle behind him threw into bold silhouette his square, massive head, crowned with its Phrygian cap, and the great breadth of his shoulders, with the shabby knitted spencer and low, turned-down collar.
 
 ===Chinese===
+
 勒努瓦（Lenoir）那番慷慨激昂的演说进行之际，唯独坦维尔（Tinville）一言不发。看来如今该轮到他来沉着脸了。他坐在那里剔着牙齿，闷闷不乐地盯着那位热情洋溢的演说家——此人显然已把众人的情绪引向了自己一边。而坦维尔能容得的声望，唯有他自己的一份。
 
 「如今要说是容易的，公民——呃——勒努瓦。你是叫这个名字吧？唔，你在这儿还算个生面孔，勒努瓦公民，你还没向共和国证明，除了空谈你还能干出别的什么名堂来。」
 
 「可要是没人开口说话呢，坦维尔公民——你是叫这个名字吧？」勒努瓦冷笑着反驳道——「要是没人说话，那就什么也办不成。你们一个个坐在这儿，骂梅尔兰（Merlin）公会议员是个蠢货；这一点我倒要承认，跟你们的看法一致，可是——」
 
-「*Pardi!*（哼！）那就把你那个『可是』说出来吧，公民，」坦维尔说道，因为那运煤工顿住了话头，仿佛在凝神思索。他拖来一只酒桶，好凝神思索。他把酒桶拖到支架长桌旁边，如今正跨坐在桶上，面对着坦维尔和那一群雅各宾派。他身后那支闪烁的牛脂蜡烛，把他那方正厚实的头颅——头顶上还戴着弗里吉亚帽（Phrygian cap）——连同那宽阔的双肩，以及破旧的针织短上衣和低低的翻领，清晰地勾成一幅黑色的剪影。
+「*Pardi!*（哼！）那就把你那个『可是』说出来吧，公民，」坦维尔说道，因为那运煤工顿住了话头，仿佛在凝神思索。他把一只酒桶拖到支架长桌旁边，如今正跨坐在桶上，面对着坦维尔和那一群雅各宾派。他身后那支闪烁的牛脂蜡烛，把他那方正厚实的头颅——头顶上还戴着弗里吉亚帽（Phrygian cap）——连同那宽阔的双肩，以及破旧的针织短上衣和低低的翻领，清晰地勾成一幅黑色的剪影。
 
 ===Original===
 He had long, thin hands, which were covered with successive coats of coal dust, and with these he constantly made weird gestures, as if in the act of gripping some live thing by the throat.

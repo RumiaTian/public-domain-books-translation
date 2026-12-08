@@ -62,7 +62,8 @@ It was all very well in the *Republic*, the ideal State, to be bold and declare 
 Lame conclusion! Impotent compromise! How little applicable, at all events, to our Commonwealth! though, to be sure (you may say) we possess a relic of it in His Majesty's Licenser of Plays. As you know, there has been so much heated talk of late over the composition of the County Magistracy; yet I give you a countryman's word, Sir, that I have heard many names proposed for the Commission of the Peace, and on many grounds, but never one on the ground that its owner had a conservative taste in verse!
 
 ===Chinese===
-多么跛弱的结论！多么无能的妥协！无论如何，它对我们的国家是多么不适用！尽管（你们也许会说）我们毕竟还保有它的一件遗存，那就是国王陛下的戏剧许可官。诸位知道，近来关于郡治安法官团的人选已有过许多激烈的议论；但先生，我以一个乡下人的名义向您担保：我听过许多名字被提名进入治安委员会，理由也各式各样，却从来没有任何一条理由是：此君趣味保守，恪守诗的正统！
+
+多么跛弱的结论！多么无能的妥协！无论如何，它对我们的国家是多么不适用！尽管（你们也许会说）我们毕竟还保有它的一件遗存，那就是国王陛下的戏剧许可官。诸位知道，近来关于郡治安法官团的人选已有过许多激烈的议论；但先生，我以乡下人的信用向您担保：我听过许多名字被提名进入治安委员会，理由也各式各样，却从来没有任何一条理由是：此君趣味保守，恪守诗的正统！
 
 ===Original===
 Nevertheless, as Plato saw, we must deal with these poets somehow. It is possible (though not, I think, likely) that in the ideal State there would be no Literature, as it is certain there would be no professors of it; but since its invention men have never been able to rid themselves of it for any length of time. *Tamen usque recurrit.* They may forbid Apollo, but still he comes leading his choir, the Nine:—

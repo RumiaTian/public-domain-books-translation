@@ -22,7 +22,8 @@ The latter was desirous of effecting a retreat. Blakeney’s invitation to join 
 A lackey waited on him, took the momentous sword from his hand, found his hat and cloak and called his coach for him: Chauvelin having taken formal leave of his host and acquaintances, quickly worked his way to the staircase and hall, through the less frequented apartments.
 
 ===Chinese===
-唯有几位男士依旧默然，有意避开这重新热闹起来的欢愉。其中首推亲王殿下：他神色分明焦灼，挽着珀西爵士的手臂，正一脸郑重地恳切同他谈着。安东尼·迪尤赫斯特勋爵与黑斯廷斯勋爵在房间一个僻静的角落里低声交谈，而安德鲁·福法克斯爵士身为与主人最交好的挚友，自觉理应到前大使肖夫兰跟前应酬几句。
+
+唯有几位男士依旧默然，有意避开这重新热闹起来的欢愉。其中首推亲王殿下：他神色分明焦灼，挽着珀西爵士的手臂，正一脸郑重地恳切同他谈着。安东尼·杜赫斯特勋爵与黑斯廷斯勋爵在房间一个僻静的角落里低声交谈，而安德鲁·福法克斯爵士身为与主人最交好的挚友，自觉理应到前大使肖夫兰跟前应酬几句。
 
 后者却一心只想着脱身退场。布莱克尼邀他入伙共饮那盆交好的潘趣酒，这话原当不得真；这位恐怖党人只盼独处，好把过去一个钟头里的桩桩件件细细理个分明。
 
@@ -46,7 +47,8 @@ One the whole, he was satisfied with his evening’s work: the young actress had
 This fact alone disturbed Chauvelin not a little, and as half an hour or so later, having taken final leave of his ally, he sat alone in the coach, which was conveying him back to town, the sword of Lorenzo Cenci close to his hand, he pondered very seriously over it.
 
 ===Chinese===
-唯独这一点，让肖夫兰颇不心安。约莫半个钟头之后，他向那位盟友作了最后的道别，独自坐在送他回城的车里，洛伦佐·琴契（Lorenzo Cenci）的那把剑就搁在伸手可及之处，他一路上正正经经地思量着这个问题。
+
+唯独这一点，让肖夫兰颇不心安。约莫半个钟头之后，他向那位盟友作了最后的道别，独自坐在送他回城的车里，洛伦佐·琴奇（Lorenzo Cenci）的那把剑就搁在伸手可及之处，他一路上正正经经地思量着这个问题。
 
 ===Original===
 That the adventurous Scarlet Pimpernel should have guessed all along, that sooner or later the French Revolutionary Government﻿—whom he had defrauded of some of its most important victims﻿—would desire to be even with him, and to bring him to the scaffold, was not to be wondered at. But that he should be so blind as to imagine that Chauvelin’s challenge was anything else but a lure to induce him to go to France, could not possibly be supposed. So bold an adventurer, so keen an intriguer was sure to have scented the trap immediately, and if he appeared ready to fall into it, it was because there had already sprung up in his resourceful mind some bold coup or subtle counterplan, with which he hoped to gratify his own passionate love of sport, whilst once more bringing his enemies to discomfiture and humiliation.
@@ -60,6 +62,7 @@ Undoubtedly Sir Percy Blakeney, as an accomplished gentleman of the period, coul
 But apart from the necessity of the fight, Blakeney seemed to enter into the spirit of the plot directed against his own life, with such lighthearted merriment, such zest and joy, that Chauvelin could not help but be convinced that the capture of the Scarlet Pimpernel at Boulogne or elsewhere would not prove quite so easy a matter as he had at first anticipated.
 
 ===Chinese===
+
 无疑，珀西·布莱克尼爵士身为当世一位教养完备的绅士，处身在肖夫兰如此精心编导、周密布置的情境之中，实在难以回绝对方约他在海峡对岸决斗的挑战。那位大胆的猩红石榴红同盟的首领倘有半分迟疑，便会给自己染上一缕怯懦的疑云、招来一丝讥诮的微讽，转瞬之间，那位面目不明、来去无踪的英雄的威名便会永远扫地。
 
 可是撇开这场决斗势在必行不谈，布莱克尼投入这场针对他自己性命的阴谋时，那副兴高采烈、那股津津有味的欢劲儿，不由得让肖夫兰确信：要在布洛涅或者别的什么地方擒获猩红石榴红，决不会像他起初预期的那样，是桩轻而易举的事。

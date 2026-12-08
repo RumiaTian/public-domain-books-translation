@@ -174,9 +174,10 @@ Everyone seems busy with their work this early in the morning: the business of k
 For the moment Juliette can get along quite unmolested: the women and children mostly hurrying on towards the vast encampments in the Tuileries, where lint, and bandages, and coats for the soldiers are manufactured all the day.
 
 ===Chinese===
+
 此刻，朱丽叶特每走几步，就会遇见钉在绞架似的木柱上的大幅布告，向每一个过往的公民宣告：法兰西人民已经奋起，全民皆兵。
 
-一长列菜农的货车正横穿法兰西学院广场（Place de l’Institut），满载着蔬菜和一点水果，缓缓向城中心行进。每辆车上都插着小小的三色旗，旗杆顶端饰有长矛和自由帽。
+一长列菜农的货车正横穿法兰西学院广场（Place de l'Institut），满载着蔬菜和一点水果，缓缓向城中心行进。每辆车上都插着小小的三色旗，旗杆顶端饰有长矛和自由帽。
 
 这些菜农都是善良的爱国者，他们每天进城，给巴黎挨饿的民众送来几把水汪汪的土豆和被虫蛀得残破不堪的可怜白菜——那场友爱的革命倒还容许他们不受阻挠地种这些东西。
 
@@ -196,11 +197,12 @@ This is the latest invention for securing the safety of this one and indivisible
 Henceforth everyone becomes a traitor at one word of denunciation from an idler or an enemy, and, as in the most tyrannical days of the Spanish Inquisition one-half of the nation was set to spy upon the other, that wooden box, with its slit, is put there ready to receive denunciations from one hand against another.
 
 ===Chinese===
+
 家家户户的墙上都写着那句伟大的爱国格言：「*Liberté, Egalité, Fraternité, sinon La Mort*」（自由、平等、博爱，否则就是死亡）；另一些墙上的标语则更具政治色彩：「*La République une et indivisible*」（统一而不可分割的共和国）。
 
 而在卢浮宫的墙上——在那座昔日君王的巍峨宫殿里，「太阳王」曾在此设朝听政，与法兰西最美丽的女人调情——新生的伟大共和国贴上了它最后的政令。
 
-一张大布告浆糊在墙上，上书：「*La Loi concernan les Suspects*」（关于嫌疑犯之法律）。布告下方放着一只巨大的木箱，箱顶开着一道投信口。
+一张大布告糊在墙上，上书：「*La Loi concernan les Suspects*」（关于嫌疑犯之法律）。布告下方放着一只巨大的木箱，箱顶开着一道投信口。
 
 这便是为保障这个统一而不可分割的共和国之安全而设的最新发明。
 

@@ -166,13 +166,14 @@ Owing to the fact that the ground slopes sharply from the Strand to the river, t
 Babylon, who, as being most accustomed to them, held the bunch of keys, opened the great door, and then they were in the first cellar﻿—the first of a suite of five. Racksole was struck not only by the icy coolness of the place, but also by its vastness. Babylon had seized a portable electric handlight, attached to a long wire, which lay handy, and, waving it about, disclosed the dimensions of the place. By that flashing illumination the subterranean chamber looked unutterably weird and mysterious, with its rows of numbered bins, stretching away into the distance till the radiance was reduced to the occasional far gleam of the light on the shoulder of a bottle. Then Babylon switched on the fixed electric lights, and Theodore Racksole entered upon a personally-conducted tour of what was quite the most interesting part of his own property.
 
 ===Chinese===
+
 “好了，现在去找这位哈伯德先生，找他那把管着酒橱的钥匙。”拉克索尔说。两人一齐走出房间。时辰虽晚，饭店自然并没有夜间打烊。公共厅堂里还有几位客人流连未去，几名疲惫的侍者仍在侍立应命。众人便派了其中一名去请那位古怪的哈伯德先生；所幸这位先生虽然正要就寝，却还没有真正睡下。他亲自把钥匙送来交给拉克索尔先生，又同他的老东家叙了几句；随后，大巴比伦饭店的现任老板和前任老板，便一齐动身往酒窖去了。
 
 这片酒窖延展在——不如说，深藏在——整座饭店几乎一半地皮的底下：靠河岸街的那纵向一半。
 
-由于地势从河岸街到河边陡然下斜，可以说，大巴比伦在靠河岸街的一头，比靠泰晤士河的一头更深。朝泰晤士河那一面，入口层以下是一层地下室和一层地下副室；朝河岸街这一面，则除了地下室和地下副室，再往下还压着巨大的酒窖。
+由于地势从河岸街到河边陡然下斜，可以说，大巴比伦在靠河岸街的一头，比靠泰晤士河的一头更深。朝泰晤士河那一面，入口层以下是一层地下室和一层地下副室；朝河岸街这一面，则除了地下室和地下副室，再往下还压着巨大的酒窖。两人走下服务楼梯的四段梯级，又穿过一条与厨房平行延伸的长过道，来到一扇门前；门一开锁，里面又是一段楼梯。楼梯底下，便是酒窖的正门。门外是送酒升降机（wine-lift），专管把琼浆玉液送上各层楼面；对面是哈伯德先生的小小办公室。到处都点着电灯。
 
-两人走下服务楼梯的四段梯级，又穿过一条与厨房平行延伸的长过道，来到一扇门前；门一开锁，里面又是一段楼梯。楼梯底下，便是酒窖的正门。门外是送酒升降机（wine-lift），专管把琼浆玉液送上各层楼面；对面是哈伯德先生的小小办公室。到处都点着电灯。
+那串钥匙握在巴比伦手里——他到底用得最惯——他打开了那扇大门，两人便置身第一间酒窖：一连五间中的头一间。拉克索尔不光吃惊于这地方的冰凉清冽，也吃惊于它的宏大。巴比伦顺手抓起一盏手提电灯——灯上接着长长的电线，就搁在手边——四下里挥动，照出了这地方的大小。在那闪动的光照之下，这座地下厅堂显得说不出的诡谲神秘：一排排编着号的酒格伸向远处，直到光亮衰减成电光偶尔在瓶肩上闪起的一点微芒。随后巴比伦合上固定电灯的开关，西奥多·拉克索尔便开始了一次有专人导游的游览——游的是他自己名下产业里顶有意思的一角。
 
 ===Original===
 To see the innocent enthusiasm of Félix Babylon for these stores of exhilarating liquid was what is called in the North “a sight for sair een.”
@@ -182,9 +183,10 @@ He displayed to Racksole’s bewildered gaze, in their due order, all the wines 
 At the end of the suite of cellars there was a glazed door, which, as could be seen, gave access to a supplemental and smaller cellar, an apartment about fifteen or sixteen feet square.
 
 ===Chinese===
-那串钥匙握在巴比伦手里——他到底用得最惯——他打开了那扇大门，两人便置身第一间酒窖：一连五间中的头一间。拉克索尔不光吃惊于这地方的冰凉清冽，也吃惊于它的宏大。巴比伦顺手抓起一盏手提电灯——灯上接着长长的电线，就搁在手边——四下里挥动，照出了这地方的大小。在那闪动的光照之下，这座地下厅堂显得说不出的诡谲神秘：一排排编着号的酒格伸向远处，直到光亮衰减成电光偶尔在瓶肩上闪起的一点微芒。随后巴比伦合上固定电灯的开关，西奥多·拉克索尔便开始了一次有专人导游的游览——游的是他自己名下产业里顶有意思的一角。
 
-费利克斯·巴比伦面对这些叫人心神畅快的玉液所流露出的那份天真热忱，照北方人的说法，正所谓“饱享眼福”（a sight for sair een）。他把三大洲——不，四大洲——的葡萄酒，依着次序一一陈列在拉克索尔看花了眼的目光之前；所以说是四大洲，是因为好望角殖民地（Cape Colony）那超群绝伦、甘美丰腴的康斯坦夏（Constantia）酒，在那份包罗最广的藏酒总汇里也未曾缺席。从无可匹敌的勃艮第佳酿起头，接着是梅多克（Médoc）、波尔多（Bordeaux）和苏玳（Sauterne）的克拉雷红酒（claret）；再是阿伊（Ay）、奥特维莱尔（Hautvilliers）和皮埃里（Pierry）的香槟；再是德国的霍克酒（hock）和摩泽尔酒（moselle），以及美因（Main）、内卡（Neckar）和瑙姆堡（Naumburg）出品的出色仿制香槟；再是匈牙利大名鼎鼎、惹人怜爱的托考伊（Tokay），以及奥地利出品的各色法式葡萄酒，包括卡洛维茨（Carlowitz）和索姆劳（Somlauer）；再是西班牙的干型雪利酒，包括最纯净的曼萨尼利亚（Manzanilla）、阿蒙提拉多（Amontillado）和帕斯托酒（Vino de Pasto）；再是马拉加的葡萄酒，甜的干的两般都有，还有加泰罗尼亚的各色“西班牙红酒”，包括那种常作圣餐之用的深色“特恩特酒”（Tent）；再是名闻遐迩的波尔图（Oporto）波特酒。随后他移步意大利酒窖，细讲皮埃蒙特（Piedmont）的巴罗洛（Barolo）何等出色，托斯卡纳（Tuscany）的基安蒂（Chianti）、罗马诸邦的奥尔维耶托（Orvieto）、那不勒斯的“基督之泪”（Tears of Christ），以及西西里较为寻常的玛萨拉（Marsala）又是何等美妙。如此等等，其详备繁富，此处无从尽述。
+费利克斯·巴比伦面对这些叫人心神畅快的玉液所流露出的那份天真热忱，照北方人的说法，正所谓“饱享眼福”（a sight for sair een）。
+
+他把三大洲——不，四大洲——的葡萄酒，依着次序一一陈列在拉克索尔看花了眼的目光之前；所以说是四大洲，是因为好望角殖民地（Cape Colony）那超群绝伦、甘美丰腴的康斯坦夏（Constantia）酒，在那份包罗最广的藏酒总汇里也未曾缺席。从无可匹敌的勃艮第佳酿起头，接着是梅多克（Médoc）、波尔多（Bordeaux）和苏玳（Sauterne）的克拉雷红酒（claret）；再是阿伊（Ay）、奥特维莱尔（Hautvilliers）和皮埃里（Pierry）的香槟；再是德国的霍克酒（hock）和摩泽尔酒（moselle），以及美因（Main）、内卡（Neckar）和瑙姆堡（Naumburg）出品的出色仿制香槟；再是匈牙利大名鼎鼎、惹人怜爱的托考伊（Tokay），以及奥地利出品的各色法式葡萄酒，包括卡洛维茨（Carlowitz）和索姆劳（Somlauer）；再是西班牙的干型雪利酒，包括最纯净的曼萨尼利亚（Manzanilla）、阿蒙提拉多（Amontillado）和帕斯托酒（Vino de Pasto）；再是马拉加的葡萄酒，甜的干的两般都有，还有加泰罗尼亚的各色“西班牙红酒”，包括那种常作圣餐之用的深色“特恩特酒”（Tent）；再是名闻遐迩的波尔图（Oporto）波特酒。随后他移步意大利酒窖，细讲皮埃蒙特（Piedmont）的巴罗洛（Barolo）何等出色，托斯卡纳（Tuscany）的基安蒂（Chianti）、罗马诸邦的奥尔维耶托（Orvieto）、那不勒斯的“基督之泪”（Tears of Christ），以及西西里较为寻常的玛萨拉（Marsala）又是何等美妙。如此等等，其详备繁富，此处无从尽述。
 
 这一串酒窖的尽头有一扇玻璃门；看得出来，门后另通着一间附属的小窖，一间约莫十五六英尺见方的屋子。
 

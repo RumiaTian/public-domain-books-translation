@@ -18,7 +18,8 @@ Even Régine de Serval had smiled when my lord Hastings had asked her with grave
 The only one who seemed quite unable to shake off his moroseness was Bertrand Moncrif. He sat next to Régine, silent, somewhat sullen, a look that seemed almost one of dull resentment lingering in his eyes. From time to time, when he appeared peculiarly moody or when he refused to eat, her little hand would steal out under the table and press his with a gentle, motherly gesture.
 
 ===Chinese===
-连雷吉娜·德·塞尔瓦尔（Régine de Serval）也失笑了：方才黑斯廷斯勋爵一本正经地问她，德·塞尔瓦尔夫人是不是想要“*le fou de descendre*”（把疯子放下楼来）——他满心想问的原是：咖啡室里热得吓人，大壁炉里的火要不要压一压。
+
+连雷吉娜·德·塞尔瓦尔（Régine de Serval）也失笑了：方才黑斯廷斯勋爵一本正经地问她，德·塞尔瓦尔夫人是不是想要「*le fou de descendre*」（把疯子放下楼来）——他满心想问的原是：咖啡室里热得吓人，大壁炉里的火要不要压一压。
 
 唯一似乎怎么也甩不掉那身郁色的，是贝特朗·蒙克里夫（Bertrand Moncrif）。他挨着雷吉娜坐，一言不发，有些阴沉，眼里滞留着一抹近乎麻木怨怼的神情。时不时地，每逢他显得格外郁郁寡欢，或是干脆不肯进食，她那只小手便会从桌子底下悄悄伸过去，带着一个温柔的、慈母般的动作，握一握他的手。
 
@@ -30,9 +31,10 @@ It was when the merry meal was over and while Master Jellyband was going the rou
 Nothing very much apparently. Waite came back after a moment or two and said that two sailors from the barque *Angela* were outside with a young French lad, who seemed more dead than alive, and whom it appears the barque had picked up just outside French waters, in an open boat, half perished with terror and inanition. As the lad spoke nothing but French, the sailors had brought him along to The Fisherman’s Rest, thinking that maybe some of the quality would care to interrogate him.
 
 ===Chinese===
+
 就在这顿欢宴将近尾声、杰利班德（Jellyband）老板正捧着一瓶上好的走私白兰地挨桌巡敬、年轻绅士们也津津有味地小口品着的时候，客栈外面起了一阵骚动；于是哈里·韦特小哥跑出咖啡室，去看看出了什么乱子。
 
-看样子倒没什么大不了的。韦特过了一忽儿便回来，说“安杰拉号（Angela）”三桅帆船上的两名水手正在外面，带着一个法国少年，那少年瞧上去已只剩半口气了。据说是这条船刚出法兰西领海，就在一条敞舱小船里把他搭救了上来——人已经吓得半死，又饿得只剩一口气。只因这少年除了法语什么都不会说，水手们便把他一路领到渔人客栈（The Fisherman’s Rest）来，心想兴许店里哪位体面贵人乐意盘问盘问他。
+看样子倒没什么大不了的。韦特过了一忽儿便回来，说「安杰拉号（Angela）」三桅帆船上的两名水手正在外面，带着一个法国少年，那少年瞧上去已只剩半口气了。据说是这条船刚出法兰西领海，就在一条敞舱小船里把他搭救了上来——人已经吓得半死，又饿得只剩一口气。只因这少年除了法语什么都不会说，水手们便把他一路领到渔人客栈（The Fisherman’s Rest）来，心想兴许店里哪位体面贵人乐意盘问盘问他。
 
 ===Original===
 At once Sir Andrew Ffoulkes, my Lord Tony and Lord Hastings were on the qui vive. A lad in distress, coming from France, found alone in an open boat, suggested one of those tragedies in which the League of the Scarlet Pimpernel was wont to play a role.
@@ -44,13 +46,14 @@ At once Sir Andrew Ffoulkes, my Lord Tony and Lord Hastings were on the qui vive
 “Well then, get him in there. Then give him some of your smuggled brandy first, you old dog! then some wine and food. After that we’ll find out something more about him.”
 
 ===Chinese===
-安德鲁·福弗克斯爵士（Sir Andrew Ffoulkes）、托尼勋爵（Lord Tony）和黑斯廷斯勋爵登时都警觉起来。一个落难的少年，来自法兰西，孤身一人被人发现漂在一条敞舱小船上——这情形便叫人想到某一类惨剧，而猩红石榴红（Scarlet Pimpernel）的同盟向来惯于在这类惨剧里充当一个角色。
 
-“把这少年带进雅间去，杰利班德，”安德鲁爵士吩咐道。“你们那儿生着火呢，是不是？”
+安德鲁·福尔克斯爵士（Sir Andrew Ffoulkes）、托尼勋爵（Lord Tony）和黑斯廷斯勋爵登时都警觉起来。一个落难的少年，来自法兰西，孤身一人被人发现漂在一条敞舱小船上——这情形便叫人想到某一类惨剧，而猩红石榴红（Scarlet Pimpernel）的同盟向来惯于在这类惨剧里充当一个角色。
 
-“是，是，安德鲁爵士！我们这儿的炉火向来不熄，一直要生到5月15日以后呢。”
+「把这少年带进雅间去，杰利班德，」安德鲁爵士吩咐道。「你们那儿生着火呢，是不是？」
 
-“那就把他弄进去。先灌他一点儿你那走私白兰地，你这老家伙！再给他些酒和吃食。过后咱们再来打听打听他的底细。”
+「是，是，安德鲁爵士！我们这儿的炉火向来不熄，一直要生到5月15日以后呢。」
+
+「那就把他弄进去。先灌他一点儿你那走私白兰地，你这老家伙！再给他些酒和吃食。过后咱们再来打听打听他的底细。」
 
 ===Original===
 He himself went along in order to see that his orders were carried out. Jellyband, as usual, had already deputed his daughter to do the necessary, and in the hall there was Mistress Sally, capable and compassionate, supporting, almost carrying, a youth who in truth appeared scarce able to stand.
@@ -68,9 +71,10 @@ She led him gently into the small private parlour, where a cheerful log-fire was
 “Never mind about that now, my lad,” replied Sir Andrew, whose knowledge of French was of a distinctly higher order than that of his comrades. “You are among friends. That is enough. Have something to eat and drink now. Later we’ll talk.”
 
 ===Chinese===
-“上帝的圣母啊（*Sainte Mére de Dieu*）！”他有气无力地喃喃道。“我这是在哪儿？”
 
-“这个眼下先别管，小伙子，”安德鲁爵士答道——他的法文造诣，比他几位同伴明显高出一筹。“你如今是在朋友们中间了。这就够了。先喝点什么、吃点什么。回头咱们再谈。”
+「上帝的圣母啊（*Sainte Mére de Dieu*）！」他有气无力地喃喃道。「我这是在哪儿？」
+
+「这个眼下先别管，小伙子，」安德鲁爵士答道——他的法文造诣，比他几位同伴明显高出一筹。「你如今是在朋友们中间了。这就够了。先喝点什么、吃点什么。回头咱们再谈。」
 
 ===Original===
 He was eyeing the boy keenly. Contact with suffering and misery over there in France, under the leadership of the most selfless, most understanding man of this or any time, had intensified his powers of perception. Even the first glance had revealed to him the fact that here was no ordinary waif. The lad spoke with a gentle, highly refined voice; his skin was delicate, and his face exquisitely beautiful; his hands, though covered with grime, and his feet, encased in huge, coarse boots, were small and daintily shaped, like those of a woman. Already Sir Andrew had made up his mind that if the oilskin cap which sat so extraordinarily tightly on the boy’s head were to be removed, a wealth of long hair would certainly be revealed.
@@ -78,6 +82,7 @@ He was eyeing the boy keenly. Contact with suffering and misery over there in Fr
 However, all these facts, which threw over the young stranger a further veil of mystery, could not in all humanity be investigated now. Sir Andrew Ffoulkes, with the consummate tact born of kindliness, left the lad alone as soon as he appeared able to sit up and eat, and himself rejoined his friends in the coffee-room.
 
 ===Chinese===
+
 他正锐利地打量着这少年。在法兰西那边的种种苦难惨状里历练过来——在那位古往今来最无私、最善体人意的伟人麾下历练过来——他的洞察力早已磨砺得愈发敏锐。只消第一眼，他便看出这绝非一个寻常的流浪儿。这少年开口嗓音温软、极见教养；肌肤细嫩，眉目精致得出奇；一双手虽蒙着污垢，一双脚虽套在又大又粗的靴子里，却都生得小巧秀气，像女人的一般。安德鲁爵士心里早已认定：那顶在少年头上箍得出奇紧的油布帽子底下，必定藏着一头浓密的长发。
 
-不过，这些给这位年轻陌生人又罩上一层神秘纱幕的种种迹象，此刻出于人情道理，终究不便深究。安德鲁·福弗克斯爵士怀着仁厚者天生的那种周全得体的分寸，一见少年坐得起来、吃得下东西，便任他独自待着，自己回咖啡室与朋友们会合去了。
+不过，这些给这位年轻陌生人又罩上一层神秘纱幕的种种迹象，此刻出于人情道理，终究不便深究。安德鲁·福尔克斯爵士怀着仁厚者天生的那种周全得体的分寸，一见少年坐得起来、吃得下东西，便任他独自待着，自己回咖啡室与朋友们会合去了。

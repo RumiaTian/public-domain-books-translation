@@ -26,11 +26,12 @@ The silence was oppressive, almost terrifying. In a hoarse, anxious voice, There
 But there came no answer. Pepita apparently had gone to bed, was fast asleep by now. But what had become of Bertrand?
 
 ===Chinese===
+
 特蕾莎驻了足，朝那条通往里端小厨房的窄过道探询地望了一眼。在厨房与她此刻所站的门厅一角之间，有两扇门开向这条过道：一扇是她的卧室，另一扇是女仆佩皮塔（Pepita）的。整套公寓里笼罩着一种异样的寂静，特蕾莎对此再敏感不过。过道黑得伸手不见五指，唯独最尽头处，一线细光从厨房门底下漏了出来。
 
 这寂静沉甸甸地压下来，几乎叫人胆寒。特蕾莎用沙哑而焦灼的声音唤道：
 
-“佩皮塔！”
+「佩皮塔！」
 
 可是没有回音。佩皮塔想必已经上了床，这会儿睡得正沉。可是贝特朗（Bertrand）怎么样了呢？
 
@@ -42,11 +43,12 @@ Full of vague misgivings, her nerves tingling with a nameless fear, Theresia pic
 “Pepita!” Theresia’s voice was shaking. She tried to open the door, but it was locked. Why had Pepita, contrary to her habit, locked herself in? Had she, too, been a prey to some unexplainable panic? Theresia knocked against the door, rattled the handle in its socket, called more loudly and more insistently, “Pepita!” and, receiving no reply, fell, half-swooning with fear, against the partition wall, whilst the candle slipped out of her trembling grasp and fell with a clatter to the ground.
 
 ===Chinese===
+
 满心说不清的不祥预感，神经被一种无名的恐惧刺得发麻，特蕾莎端起蜡烛，蹑手蹑脚地沿过道走去。到了佩皮塔门外，她停住脚听了听。烛光摇曳，把一抹抹橙黄的光投进她那双睁得大大的瞳孔深处；那双又大又黑的眼睛里满含惶惑与骇异，瞧上去怪瘆人的。
 
-“佩皮塔！”她又唤了一声；不知怎的，自己的嗓音反倒添重了她的恐怖。也真怪，在自己这所熟门熟路的公寓里，一板之隔就有个忠心耿耿、筋骨结实的老女仆睡着，她竟会吓成这样！
+「佩皮塔！」她又唤了一声；不知怎的，自己的嗓音反倒添重了她的恐怖。也真怪，在自己这所熟门熟路的公寓里，一板之隔就有个忠心耿耿、筋骨结实的老女仆睡着，她竟会吓成这样！
 
-“佩皮塔！”特蕾莎的声音发起颤来。她试着开门，门却锁上了。佩皮塔为什么一反常态，把自己锁在屋里？莫非她也着了某种说不清道不明的恐慌的道儿？特蕾莎敲着门，把门把手在窝座里摇得咯咯作响，一声比一声高、一遍比一遍急地唤着“佩皮塔！”——始终没有回音，她怕得几欲昏厥，跌靠在板壁上；蜡烛从她发抖的手中滑脱，哐啷一声摔在地上。
+「佩皮塔！」特蕾莎的声音发起颤来。她试着开门，门却锁上了。佩皮塔为什么一反常态，把自己锁在屋里？莫非她也着了某种说不清道不明的恐慌的道儿？特蕾莎敲着门，把门把手在窝座里摇得咯咯作响，一声比一声高、一遍比一遍急地唤着「佩皮塔！」——始终没有回音，她怕得几欲昏厥，跌靠在板壁上；蜡烛从她发抖的手中滑脱，哐啷一声摔在地上。
 
 ===Original===
 She was now in complete darkness, with senses reeling and brain paralysed. How long she remained thus, in a state bordering on collapse, she did not know; probably not more than a minute or so. Consciousness returned quickly, and with it the cold sweat of an abject fear; for through this returning consciousness she had perceived a groan issuing from behind the locked door. But her knees were still shaking; she felt unable to move.
@@ -56,9 +58,10 @@ She was now in complete darkness, with senses reeling and brain paralysed. How l
 Whereupon, driven into action by the obvious distress of her maid, Theresia recovered a certain measure of self-control. Pulling herself vigorously together, she began by groping for the candle which had dropped out of her hand a while ago. Even as she stooped down for this she contrived to say in a moderately clear and firm voice:
 
 ===Chinese===
+
 此刻她置身一片漆黑，只觉天旋地转，脑子也瘫了。她这样近乎虚脱地撑了多久，自己全然不知；恐怕不过一分钟上下。知觉很快恢复，随之而来的是一阵寒彻心底的冷汗——因为就在知觉回转之际，她察觉那扇锁着的门后发出了一声呻吟。可她的双膝仍在打颤，只觉得动弹不得。
 
-“佩皮塔！”她又唤了一声；在她自己耳中，这声音嘶哑而发闷。她屏住呼吸、竖起双耳，又一次捕捉到一声被捂住的呻吟。
+「佩皮塔！」她又唤了一声；在她自己耳中，这声音嘶哑而发闷。她屏住呼吸、竖起双耳，又一次捕捉到一声被捂住的呻吟。
 
 于是，女仆那显而易见的危困驱使她行动起来，特蕾莎找回了几分自制。她奋力定住心神，头一件事便是去摸方才脱手掉落的蜡烛。她一面俯下身去，一面还设法用相当清晰而坚定的口吻说：
 
@@ -70,7 +73,8 @@ To this, however, she received no reply save another muffled groan.
 Theresia now was on her hands and knees, groping for the candlestick. Then a strange thing happened. Her hands, as they wandered vaguely along the flagged floor, encountered a small object, which proved to be a key. In an instant she was on her feet again, her fingers running over the door until they encountered the keyhole. Into this she succeeded, after further groping, in inserting the key; it fitted and turned the lock. She pushed open the door, and remained paralysed with surprise upon the threshold.
 
 ===Chinese===
-“撑住，佩皮塔！我找到灯就回来。”随后又补上一句：“你没办法自己开门吗？”
+
+「撑住，佩皮塔！我找到灯就回来。」随后又补上一句：「你没办法自己开门吗？」
 
 然而，她得到的回答只有又一声闷闷的呻吟。
 
@@ -84,9 +88,10 @@ Pepita was reclining in an armchair, her hands tied behind her, a woollen shawl 
 The woman seemed not much the worse for her enforced duress. She groaned, and even swore under her breath, and indeed appeared more dazed than hurt. Theresia, impatient and excited, had to shake her more than once vigorously by the shoulder before she was able to gather her scattered wits together.
 
 ===Chinese===
+
 佩皮塔歪在一把扶手椅里，双手被反绑在身后，一条羊毛披肩松松地缠在嘴上。房间远处一角，一盏拧得极暗的小油灯给这一幕投下一痕微光。特蕾莎抢到被捆缚的女人跟前，解开捆着她的绳结，前后不过是几秒钟的事。
 
-“佩皮塔！”她失声道。“老天爷在上，到底出了什么事？”
+「佩皮塔！」她失声道。「老天爷在上，到底出了什么事？」
 
 这女人受了一场无妄的拘禁，看去倒没吃多大亏。她哼哼着，还低声咒骂了几句；说实在的，与其说她伤了，不如说她懵了。特蕾莎又急又躁，只得攥住她的肩膀，使劲摇了好几回，才把她七零八落的神智摇拢回来。
 
@@ -100,13 +105,14 @@ At last Pepita was able to speak.
 “How do you mean, you do not know?” Theresia queried, with a deepened frown.
 
 ===Chinese===
-“贝特朗先生在哪儿？”特蕾莎问了一遍又一遍，好半天才从晕头转向的女仆口中讨出一句话来。
+
+「贝特朗先生在哪儿？」特蕾莎问了一遍又一遍，好半天才从晕头转向的女仆口中讨出一句话来。
 
 佩皮塔总算能开口了。
 
-“说真的，夫人，”她慢吞吞地说，“我不知道。”
+「说真的，夫人，」她慢吞吞地说，「我不知道。」
 
-“你说不知道，这是什么意思？”特蕾莎问道，眉头蹙得更深了。
+「你说不知道，这是什么意思？」特蕾莎问道，眉头蹙得更深了。
 
 ===Original===
 “Just what I say, my pigeon,” Pepita retorted with marked acerbity. “You ask me what has happened, and I say I do not know. You want to know what has become of M. Bertrand. Then go and look for yourself. When I last saw him, he was in the kitchen, unfit to move, the poor cabbage!”
@@ -114,9 +120,10 @@ At last Pepita was able to speak.
 “But, Pepita,” Theresia insisted, and stamped her foot with impatience, “you must know how you came to be sitting here, pinioned and muffled. Who did it? Who has been here? God preserve the woman, will she never speak!”
 
 ===Chinese===
-“就是这意思，我的小鸽子（my pigeon），”佩皮塔回敬道，话说得相当尖刻。“你问我出了什么事，我说我不知道。你想知道贝特朗先生的下落，那就自己去找。我最后一回见他时，他在厨房里，动弹不得，可怜的小宝贝！”
 
-“可是，佩皮塔，”特蕾莎不肯罢休，急得直跺脚，“你怎么会坐在那儿，手被捆着、嘴被捂着，这你总该知道。是谁干的？有谁来过？老天爷保佑，这女人莫非永远不肯开口！”
+「就是这意思，我的小鸽子（my pigeon），」佩皮塔回敬道，话说得相当尖刻。「你问我出了什么事，我说我不知道。你想知道贝特朗先生的下落，那就自己去找。我最后一回见他时，他在厨房里，动弹不得，可怜的小宝贝！」
+
+「可是，佩皮塔，」特蕾莎不肯罢休，急得直跺脚，「你怎么会坐在那儿，手被捆着、嘴被捂着，这你总该知道。是谁干的？有谁来过？老天爷保佑，这女人莫非永远不肯开口！」
 
 ===Original===
 Pepita by now had fully recovered her senses. She had struggled to her feet, and went to take up the lamp, then led the way toward the door, apparently intent on finding out for herself what had become of M. Bertrand and in no way sharing her mistress’s unreasoning terror. She halted on the threshold and turned to Theresia, who quite mechanically started to follow her.
@@ -124,9 +131,10 @@ Pepita by now had fully recovered her senses. She had struggled to her feet, and
 “M. Bertrand was sitting in the armchair in the kitchen,” she said simply. “I was arranging a cushion for his head, to make him more comfortable, when suddenly a shawl was flung over my head without the slightest warning. I had seen nothing; I had not heard the merest sound. And I had not the time to utter a scream before I was muffled up in the shawl. Then I was lifted off the ground as if I were a sack of feathers, and I just remember smelling something acrid which made my head spin round and round. But I remember nothing more after until I heard voices in the vestibule when thy guests were going away. Then I heard thy voice and tried to make thee hear mine. And that is all!”
 
 ===Chinese===
+
 这会儿佩皮塔已完全定下神来。她挣扎着爬起身，走去端起油灯，随后在前头引路朝门口走去，分明是打定主意要亲自弄清贝特朗先生的下落，全然不像女主人那样没来由地惊惶。她在门槛上顿住，回身朝向特蕾莎——后者正木然抬步，要跟她出去。
 
-“贝特朗先生本来坐在厨房那把扶手椅里，”她平平实实地说。“我正给他头底下安放靠垫，想叫他舒坦些，冷不防一条披肩兜头罩了下来，半点征兆也没有。我什么也没看见，一丝声息也没听见；还没来得及喊出一声，嘴已被披肩捂了个严实。跟着我被人从地上拎起来，像拎一袋羽毛似的；只记得闻见一股辛呛的气味，熏得我脑袋一圈圈直打转。再往后的事，我什么都不记得了，直到听见门厅里你那些客人告辞的人声。后来听见你唤我，我就拼命想让你听见我的声音。就这些！”
+「贝特朗先生本来坐在厨房那把扶手椅里，」她平平实实地说。「我正给他头底下安放靠垫，想叫他舒坦些，冷不防一条披肩兜头罩了下来，半点征兆也没有。我什么也没看见，一丝声息也没听见；还没来得及喊出一声，嘴已被披肩捂了个严实。跟着我被人从地上拎起来，像拎一袋羽毛似的；只记得闻见一股辛呛的气味，熏得我脑袋一圈圈直打转。再往后的事，我什么都不记得了，直到听见门厅里你那些客人告辞的人声。后来听见你唤我，我就拼命想让你听见我的声音。就这些！」
 
 ===Original===
 “When did that happen, Pepita?”
@@ -136,9 +144,10 @@ Pepita by now had fully recovered her senses. She had struggled to her feet, and
 While the woman spoke, Theresia had remained standing in the middle of the room, looking in the gloom like an elfin apparition, with her clinging, diaphanous draperies. A frown of deep puzzlement lay between her brows and her lips were tightly pressed together as if in wrath; but she said nothing more, and when Pepita, lamp in hand, went out of the room, she followed.
 
 ===Chinese===
-“那是几时的事，佩皮塔？”
 
-“你末一位客人到后没多久。我记得我还看了钟，准是午夜过后半个钟头。”
+「那是几时的事，佩皮塔？」
+
+「你末一位客人到后没多久。我记得我还看了钟，准是午夜过后半个钟头。」
 
 这女人讲述的当儿，特蕾莎一直站在房间中央；幽暗里，裹着她那一身贴体的轻薄纱衣，恰似精灵的幻影。她眉宇间凝着深深的困惑，两片嘴唇紧紧抿住，仿佛含着怒气；可她什么也没再说，待佩皮塔端着灯出了房门，便跟了出去。
 
@@ -172,11 +181,12 @@ The worthy old peasant absolutely refused to connect the departure of M. Bertran
 “M. Bertrand was determined to go, the poor cabbage!” she said decisively; “since thou didst make him understand that his staying here was a danger to thee. He no doubt took an opportunity to slip out the front door whilst thou wast engaged in conversation with that pack of murderers, whom may the good God punish one of these days!”
 
 ===Chinese===
-佩皮塔的惊诧化作一连串叫嚷：“活见鬼！”“这怎么可能？”谜底一揭开，她的舌头也跟着松了。她一面在女主人的卧室里闷头打扫玻璃碎屑，一面任着性子痛骂那个不知天高地厚的强盗——说这家伙八成是奔着满载而归来的，只是撞上了什么走运的岔子才没能得手，而这岔子眼下便会水落石出。
+
+佩皮塔的惊诧化作一连串叫嚷：「活见鬼！」「这怎么可能？」谜底一揭开，她的舌头也跟着松了。她一面在女主人的卧室里闷头打扫玻璃碎屑，一面任着性子痛骂那个不知天高地厚的强盗——说这家伙八成是奔着满载而归来的，只是撞上了什么走运的岔子才没能得手，而这岔子眼下便会水落石出。
 
 这位心地厚道的老村妇，死活不肯把贝特朗先生的离去，同这起明摆着的入室盗窃联系到一处。
 
-“贝特朗先生是横了心要走的，可怜的小宝贝！”她斩钉截铁地说；“既然你叫他想明白了，他留在这儿便是你的祸患。不用问，他是趁你陪着那帮杀人犯说话的工夫，打前门溜出去的——那帮杀人犯，愿仁慈的上帝早一天收拾了他们！”
+「贝特朗先生是横了心要走的，可怜的小宝贝！」她斩钉截铁地说；「既然你叫他想明白了，他留在这儿便是你的祸患。不用问，他是趁你陪着那帮杀人犯说话的工夫，打前门溜出去的——那帮杀人犯，愿仁慈的上帝早一天收拾了他们！」
 
 ===Original===
 From which remark we may gather that Pepita had not imbibed revolutionary ideals with the air of her native Andalusia.

@@ -80,11 +80,12 @@ Not even medieval Christianity has ever dared such wholesale enforcements of its
 Merlin's "Law of the Suspect" has just been formulated. From now onward each and every citizen of France must watch his words, his looks, his gestures, lest they be suspect. Of what—of treason to the Republic, to the people? Nay, worse! lest they be suspect of being suspect to the great era of Liberty.
 
 ===Chinese===
+
 自称武装起来反抗暴政的法兰西人民，正弯下宽阔的脊梁，匍匐在人类有史以来最残忍、最专横、最野蛮的奴役鞭笞之下。
 
 就连中世纪的基督教会，也从未敢像这自由与博爱的宪法这样，把自家的教义如此大规模地强加于人。
 
-梅尔兰的《嫌疑犯法令》刚刚炮制出笼。从今往后，法兰西的每一个公民都得提防自己的一言、一颦、一举一动，免得落人嫌疑。嫌疑什么——嫌疑背叛共和国、背叛人民？不，还要糟！是免得让人嫌疑，说他『嫌疑』上了这个伟大的自由时代。
+梅尔兰的《嫌疑犯法令》刚刚炮制出笼。从今往后，法兰西的每一个公民都得提防自己的一言、一颦、一举一动，免得落人嫌疑。嫌疑什么——嫌疑背叛共和国、背叛人民？不，还要糟！是免得让人嫌疑，说他「嫌疑」上了这个伟大的自由时代。
 
 ===Original===
 Therefore in the smithies and among the groups of tent-makers a moment's negligence, a careless attention to the work, might lead to a brief trial on the morrow and the inevitable guillotine. Negligence is treason to the higher interests of the Republic.
@@ -144,9 +145,10 @@ She spoke rapidly and excitedly now, throwing off all shyness and reserve. Blake
 "Well? And now?" he asked, for the young girl had paused, as if ashamed of her excitement.
 
 ===Chinese===
+
 「是的。那一幕，我是从阳台上看见的。当时我倒没觉得那是一出假戏，只当她又蠢又莽撞。可是打那以后，我细细想过。她走到德鲁莱德先生家门口的那一刻，存心去招惹街上那群暴民。她是要打动他的侠义心肠，才呼喊求救的——她心里明明白白，他一定会应声而出。」
 
-她此刻说得又急又激动，把羞怯和矜持全抛到了九霄云外。布莱克尼不得不按住她这股激烈劲儿——哪个闲得无聊、存心找茬的公民听了，兴许就要说一声『可疑』。
+她此刻说得又急又激动，把羞怯和矜持全抛到了九霄云外。布莱克尼不得不按住她这股激烈劲儿——哪个闲得无聊、存心找茬的公民听了，兴许就要说一声「可疑」。
 
 「后来呢？如今呢？」他问道。姑娘停住了口，似乎为方才的激动感到羞愧。
 

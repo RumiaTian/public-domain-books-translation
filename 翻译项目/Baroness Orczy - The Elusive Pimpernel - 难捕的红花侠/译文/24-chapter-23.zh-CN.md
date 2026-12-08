@@ -344,7 +344,8 @@ The night watchman had replaced the town-crier. All was quiet within the city wa
 But many of the windows of the town remained lighted up, and at a little distance below her, round the corner so that she could not see it, a small crowd must have collected in front of the gateway which led into the courtyard of the Gayole Fort. Marguerite could hear a persistent murmur of voices, mostly angry and threatening, and once there were loud cries of: “English spies,” and “*à la lanterne!*”
 
 ===Chinese===
-可城里许多窗口依旧亮着灯；而在她下方不远处、拐过墙角她望不见的地方，想必已聚起一小群人，堵在通往加约勒堡垒院子的那道大门前。玛格丽特听得见一阵持续不断的人声嗡嗡，多半是愤怒的、威胁的，有一回还爆出几声高喊：「英国奸细」，还有「*à la lanterne!*（吊上灯柱去！）」
+
+可城里许多窗口依旧亮着灯；而在她下方不远处、拐过墙角她望不见的地方，想必已聚起一小群人，堵在通往加约勒堡垒院子的那道大门前。玛格丽特听得见一阵持续不断的人声嗡嗡，多半是愤怒的、威胁的，有一回还爆出几声高喊：「英国奸细」，还有「吊上灯柱去！（*à la lanterne!*）」
 
 ===Original===
 “The citizens of Boulogne are guarding the treasures of France!” commented Chauvelin drily, as he laughed again, that cruel, mirthless laugh of his.

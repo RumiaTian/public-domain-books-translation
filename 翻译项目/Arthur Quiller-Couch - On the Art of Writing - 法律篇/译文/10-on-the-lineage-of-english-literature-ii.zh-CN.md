@@ -205,9 +205,10 @@ Consider those lines; then consider how long it took the inhabitants of this isl
 > You will think I have removed my philosophy from Windsor with my tea-things hither; for I am writing to you in all tranquility while a Parliament is bursting about my ears. You know it is going to be dissolved.﻿ ﻿… They say the Prince has taken up two hundred thousand pounds, to carry elections which he won’t carry﻿—he had much better have saved it to buy the Parliament after it is chosen.
 
 ===Chinese===
+
 > 致尊敬的康韦（H. S. Conway）先生。
 > 你从我信首的日期便可看出，我已迁入一座新营帐，把温莎的那只木桶丢下了。这是一座小小的玩物房子，是我从舍维尼克斯太太（Mrs. Chevenix）的铺子里买来的，是你所见过的最漂亮的珍玩。它坐落在珐琅般的草地上，围着金银丝细工的树篱：
-> 两条可爱的大路——你会说它们尘土飞扬——源源不断地给我送来马车与双轮轻便车；庄重得如同财政法庭男爵（Barons of the Exchequer）一般的驳船，从我窗下缓缓驶过；里士满山（Richmond Hill）与哈姆步道（Ham Walks）框定我的眼界；但是，感谢上帝！泰晤士河隔在我与昆斯伯里公爵夫人（Duchess of Queensberry）之间。四邻住满了寡居的夫人，多得如同比目鱼；而蒲柏（Pope）的幽灵此刻正趁着最富诗意的月光，从我窗下掠过。……舍维尼克斯夫妇从前把它装点供自己受用；两截楼梯之上，是他们所谓的舍维尼克斯先生的书斋，陈设计有三幅地图、一层书架、一尊艾萨克·牛顿爵士（Sir Isaac Newton）的半身像，外加一架不带镜片的跛脚望远镜。约翰·萨克维尔勋爵（Lord John Sackville）在此地*先行谢世*，并创设了几种名为 *cricketalia*（板球赛会）的游戏；就在今天傍晚，邻近的一片草地上还刚刚举行过纪念他的盛会。
+> 两条可爱的大路——你会说它们尘土飞扬——源源不断地给我送来马车与双轮轻便车；庄重得如同财政法庭男爵（Barons of the Exchequer）一般的驳船，从我窗下缓缓驶过；里士满山（Richmond Hill）与哈姆步道（Ham Walks）框定我的眼界；但是，感谢上帝！泰晤士河隔在我与昆斯伯里公爵夫人（Duchess of Queensberry）之间。四邻住满了寡居的夫人，多得如同比目鱼；而蒲柏（Pope）的幽灵此刻正趁着最富诗意的月光，从我窗下掠过。……舍维尼克斯夫妇从前把它装点供自己受用；两截楼梯之上，是他们所谓的舍维尼克斯先生的书斋，陈设有三幅地图、一层书架、一尊艾萨克·牛顿爵士（Sir Isaac Newton）的半身像，外加一架不带镜片的跛脚望远镜。约翰·萨克维尔勋爵（Lord John Sackville）在此地*先行谢世*，并创设了几种名为 *cricketalia*（板球赛会）的游戏；就在今天傍晚，邻近的一片草地上还刚刚举行过纪念他的盛会。
 > 你会以为我把我的哲学连同我的茶具一道从温莎搬到了此地；因为此刻一届议会正在我耳边炸响，我却好整以暇地给你写信。你知道它就要解散了。……他们说亲王拿出了二十万英镑，去买那些他买不赢的选举——那笔钱还不如省下来，等议会选出之后再去把议会买下，倒还划算。
 
 ===Original===

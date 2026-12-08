@@ -18,11 +18,12 @@ The instinct of worship and the instinct of wonder are very intimately related. 
 It was our Lord Himself who said that the ideal of religion was the childlike heart. Everyone knows that these little people are always being brought to a halt to wonder at something. And Heaven is in very truth nearer to them then, and they are more truly filled with its spirit, than either you or I are when the glory and bloom of this world unfold before our eyes, or the thought of the Infinite and Eternal God comes to us and we have not felt impelled to bow our heads in silence and worship, spellbound, and in a godly fear.
 
 ===Chinese===
+
 一位解经家意味深长地补上一句：摩西那时正八十岁。照寻常的标准，他已是个老人，却还没有失去他那青年人般的惊奇之感。一个人活到这样长的年岁，心里仍能寻见惊奇，这是一个好兆头，也是最好的兆头。而无论什么年纪的人，或整整一代人，若在上帝的整个世界里找不出一件值得惊奇的事，那就是一个坏的兆头。
 
 然而在许多地方，人们却把这样的态度奉为正确的姿态：对任何事物都不表惊讶，无论它如何惊人。对于真正奇妙的事，肯作的最大让步，不过是一句懒洋洋、带着俯就口吻的「真的吗？」这总是一件可悲的事。因为哪里没有惊奇，哪里就不会有配得上这名称的宗教。
 
-敬拜的本能与惊奇的本能，关系极为密切。这一个死了的地方，那一个也决不会处于多么健康的状态。罗斯金（Ruskin）有一次说：「我宁愿住在茅屋里对凡事感到惊奇，也不愿住在沃里克城堡里对任何事物毫无惊奇。」他的取舍值得称许。因为从未惊奇过的人，从未以任何配称为『思想』的方式思想过上帝。
+敬拜的本能与惊奇的本能，关系极为密切。这一个死了的地方，那一个也决不会处于多么健康的状态。罗斯金（Ruskin）有一次说：「我宁愿住在茅屋里对凡事感到惊奇，也不愿住在沃里克城堡里对任何事物毫无惊奇。」他的取舍值得称许。因为从未惊奇过的人，从未以任何配称为「思想」的方式思想过上帝。
 
 说宗教的理想乃是一颗孩童般的心肠，正是我主自己。谁都知道，这些小家伙总是动不动就被什么事物拦停下来，惊奇一番。而在那时，天堂实实在在离他们更近，他们也更真切地被天堂的气息充满；比起你我来——当这世界的荣耀与芳华在我们眼前舒展，或那无限而永恒之上帝的意念临到我们时，我们却并未觉得非得默默低下头来敬拜不可，不曾如被摄住心魂，怀着敬虔的畏惧——他们实在更甚。
 

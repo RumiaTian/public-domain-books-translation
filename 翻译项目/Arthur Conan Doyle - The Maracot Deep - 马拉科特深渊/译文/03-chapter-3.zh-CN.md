@@ -18,15 +18,16 @@ When I came to myself I could not at first imagine where I was. The events of th
 “Well, Bo, I thought how durned funny it would have been if we had all tied ourselves on to that deep-sea line. I allow with those glass dinguses we could have kept breathing all right. Then when old man Howie looked over the side there would have been the whole bunch of us comin’ up at him through the water. He would have figured that he had hooked us, sure. Gee, what a spiel!”
 
 ===Chinese===
-"早啊，伙计！"他见我醒了，咯咯笑着说。
 
-"你倒挺来劲的，"我有些恼火地说，"我倒看不出咱们有什么好笑的。"
+「早啊，伙计！」他见我醒了，咯咯笑着说。
 
-"嗐，我刚醒那会儿，也跟你一样满肚子不痛快，"他答道，"后来我想到一个真叫妙的主意，这才乐了。"
+「你倒挺来劲的，」我有些恼火地说，「我倒看不出咱们有什么好笑的。」
 
-"我倒也想乐一乐，"我说，"什么主意？"
+「嗐，我刚醒那会儿，也跟你一样满肚子不痛快，」他答道，「后来我想到一个真叫妙的主意，这才乐了。」
 
-"是这样的，伙计。我想啊，要是咱们仨都把自己拴在那根深海测深索上，那该有多逗。我琢磨着，凭着那些玻璃玩意儿，咱们准能照旧呼吸。那会儿豪伊老头往舷外一瞧，就能看见咱们一伙人齐刷刷地从水里朝他冒上来。他一准以为自个儿把咱们给钓着了。乖乖，那才叫一出好戏呢！"
+「我倒也想乐一乐，」我说，「什么主意？」
+
+「是这样的，伙计。我想啊，要是咱们仨都把自己拴在那根深海测深索上，那该有多逗。我琢磨着，凭着那些玻璃玩意儿，咱们准能照旧呼吸。那会儿豪伊老头往舷外一瞧，就能看见咱们一伙人齐刷刷地从水里朝他冒上来。他一准以为自个儿把咱们给钓着了。乖乖，那才叫一出好戏呢！」
 
 ===Original===
 Our united laughter woke the Doctor, who sat up in bed with the same amazed expression upon his face which had previously been upon my own. I forgot our troubles as I listened in amusement to his disjointed comments, which alternated between ecstatic joy at the prospect of such a field of study, and profound sorrow that he could never hope to convey his results to his scientific confreres of the earth. Finally he got back to the actual needs of the moment.
@@ -42,11 +43,12 @@ Our united laughter woke the Doctor, who sat up in bed with the same amazed expr
 “My gosh, it may have been a month,” said Scanlan, “I’ve not been so deep since Mickey Scott got me on the point in the six round tryout at the Works.”
 
 ===Chinese===
-"九点了，"他看了看表说。我们三块表都指着同一时辰，可丝毫看不出究竟是夜里还是清晨。
 
-"我们得自己记日子，"马拉科特说，"我们是 10 月 3 日下潜的，当天傍晚就到了这地方。咱们睡了多久？"
+「九点了，」他看了看表说。我们三块表都指着同一时辰，可丝毫看不出究竟是夜里还是清晨。
 
-"我的老天，兴许睡了一个月呢，"斯坎伦说，"自打米基·斯科特（Mickey Scott）在工厂那场六回合选拔赛里一拳正中我下巴以来，我还没睡得这么死沉过。"
+「我们得自己记日子，」马拉科特说，「我们是 10 月 3 日下潜的，当天傍晚就到了这地方。咱们睡了多久？」
+
+「我的老天，兴许睡了一个月呢，」斯坎伦说，「自打米基·斯科特（Mickey Scott）在工厂那场六回合选拔赛里一拳正中我下巴以来，我还没睡得这么死沉过。」
 
 ===Original===
 We dressed and washed, for every civilized convenience was at hand. The door, however, was fastened, and it was clear that we were prisoners for the time. In spite of the apparent absence of any ventilation, the atmosphere kept perfectly sweet, and we found that this was due to a current of air which came through small holes in the wall. There was some source of central heating, too, for though no stove was visible, the temperature was pleasantly warm. Presently I observed a knob upon one of the walls, and pressed it. This was, as I expected, a bell, for the door instantly opened, and a small, dark man, dressed in a yellow robe, appeared in the aperture. He looked at us inquiringly, with large brown, kindly eyes.
@@ -62,7 +64,8 @@ The man shook his head and smiled. It was clear that the words were incomprehens
 Scanlan tried his luck with a flow of American slang, which was received with the same blank smile. When, however, I opened my mouth and thrust my finger into it, our visitor nodded vigorously and hurried away.
 
 ===Chinese===
-"我们饿了，"马拉科特说，"你能给咱们弄点吃的吗？"
+
+「我们饿了，」马拉科特说，「你能给咱们弄点吃的吗？」
 
 那人摇了摇头，笑了笑。显然这些话他全然听不懂。
 
@@ -86,15 +89,16 @@ The Doctor shook his head.
 “Well, even if they carried on,” cried Bill Scanlan, scratching his bullet head, “I am darned if I can understand how they could get air and fresh water and the rest. Maybe if that queer duck with the beard that we saw last night comes to give us a once-over he will put us wise to it.”
 
 ===Chinese===
-"我都快把自己掐得青一块紫一块了，"斯坎伦说，"这到底是黄粱一梦呢，还是怎么着？我说，博士，是您把咱们带到这底下来的，我琢磨着，您得给咱们说说，您对这一切究竟是怎么个估量。"
+
+「我都快把自己掐得青一块紫一块了，」斯坎伦说，「这到底是黄粱一梦呢，还是怎么着？我说，博士，是您把咱们带到这底下来的，我琢磨着，您得给咱们说说，您对这一切究竟是怎么个估量。」
 
 博士摇了摇头。
 
-"这对我来说也像一场梦，可那是一场辉煌的梦啊！要是能把这桩事告诉世人，该是何等惊天动地的一个故事！"
+「这对我来说也像一场梦，可那是一场辉煌的梦啊！要是能把这桩事告诉世人，该是何等惊天动地的一个故事！」
 
-"有一点是明白的，"我说，"亚特兰蒂斯（Atlantis）的传说确有其事，其中一些人竟以不可思议的方式把命脉延续了下来。"
+「有一点是明白的，」我说，「亚特兰蒂斯（Atlantis）的传说确有其事，其中一些人竟以不可思议的方式把命脉延续了下来。」
 
-"嗐，就算他们延续了下来，"比尔·斯坎伦挠着他那颗光溜溜的圆脑袋嚷道，"我也实在闹不明白，他们上哪儿去弄空气、淡水，还有别的那些要紧东西。没准等昨晚咱们见到的那个留胡子的怪老头来给咱们过目一番，就能给咱们指点迷津了。"
+「嗐，就算他们延续了下来，」比尔·斯坎伦挠着他那颗光溜溜的圆脑袋嚷道，「我也实在闹不明白，他们上哪儿去弄空气、淡水，还有别的那些要紧东西。没准等昨晚咱们见到的那个留胡子的怪家伙来给咱们过目一番，就能给咱们指点迷津了。」
 
 ===Original===
 “How can he do that when we have no common language?”
@@ -102,9 +106,10 @@ The Doctor shook his head.
 “Well, we shall use our own observation,” said Maracot. “One thing I can already understand. I learned it from the honey at breakfast. That was clearly synthetic honey, such as we have already learned to make upon the earth. But if synthetic honey, why not synthetic coffee, or flour? The molecules of the elements are like bricks, and these bricks lie all around us. We have only to learn how to pull out certain bricks—sometimes just a single brick—in order to make a fresh substance. Sugar becomes starch, or either becomes alcohol, just by a shifting of the bricks. What is it that shifts them? Heat. Electricity. Other things perhaps of which we know nothing. Some of them will shift themselves, and radium becomes lead or uranium becomes radium without our touching them.”
 
 ===Chinese===
-"咱们跟他连一种共同的语言都没有，他怎么指点？"
 
-"那咱们就凭自己的观察，"马拉科特说，"有一桩事我已经看明白了。我是从早饭那蜂蜜里看出来的。那分明是人造蜂蜜，正如我们在世上也已经学会了制造的那样。既然蜂蜜能人造，咖啡为什么不能？面粉为什么不能？元素的分子好比砖头，而这些砖头就散落在我们周围。我们只要学会怎样抽出某几块砖——有时仅仅抽出一块——便能造出一种新的物质。糖变成淀粉，或二者之一变成酒精，都不过是砖头的重新排列罢了。是什么在挪动这些砖头呢？热。电。也许还有别的我们一无所知的东西。有些砖头还会自行挪动，镭变成铅、铀变成镭，都不劳我们动手。"
+「咱们跟他连一种共同的语言都没有，他怎么指点？」
+
+「那咱们就凭自己的观察，」马拉科特说，「有一桩事我已经看明白了。我是从早饭那蜂蜜里看出来的。那分明是人造蜂蜜，正如我们在世上也已经学会了制造的那样。既然蜂蜜能人造，咖啡为什么不能？面粉为什么不能？元素的分子好比砖头，而这些砖头就散落在我们周围。我们只要学会怎样抽出某几块砖——有时仅仅抽出一块——便能造出一种新的物质。糖变成淀粉，或二者之一变成酒精，都不过是砖头的重新排列罢了。是什么在挪动这些砖头呢？热。电。也许还有别的我们一无所知的东西。有些砖头还会自行挪动，镭变成铅、铀变成镭，都不劳我们动手。」
 
 ===Original===
 “You think, then, that they have an advanced chemistry?”
@@ -112,9 +117,10 @@ The Doctor shook his head.
 “I’m sure of it. After all there is no elemental brick which is not ready to their hands. Hydrogen and oxygen come readily from the sea water. There are nitrogen and carbon in those masses of sea vegetation, and there are phosphorus and calcium in the bathybic deposit. With skilful management and adequate knowledge, what is there which could not be produced?”
 
 ===Chinese===
-"那么您认为，他们有一门很高深的化学？"
 
-"我敢肯定。说到底，没有任何一种'元素之砖'不是他们手到擒来的。氢和氧可轻而易举地从海水中取得。那大片大片的海生植物里含着氮和碳，而深海沉积物里则有磷和钙。凭着巧妙的经营和足够的知识，还有什么造不出来呢？"
+「那么您认为，他们有一门很高深的化学？」
+
+「我敢肯定。说到底，没有任何一种『元素之砖』不是他们手到擒来的。氢和氧可轻而易举地从海水中取得。那大片大片的海生植物里含着氮和碳，而深海沉积物里则有磷和钙。凭着巧妙的经营和足够的知识，还有什么造不出来呢？」
 
 ===Original===
 The Doctor had launched upon a chemical lecture when the door opened and Manda entered, giving us a friendly greeting. There came with him the same old gentleman of venerable appearance whom we had met the night before. He may have had a reputation for learning, for he tried several sentences, which were probably different languages, upon us, but all were equally unintelligible. Then he shrugged his shoulders and spoke to Manda, who gave an order to the two yellow-clad servants, still waiting at the door. They vanished, but returned presently with a curious screen, supported by two side posts. It was exactly like one of our cinema screens, but it was coated with some sparkling material which glittered and shimmered in the light. This was placed against one of the walls. The old man then paced out very carefully a certain distance, and marked it upon the floor. Standing at this point he turned to Maracot and touched his forehead, pointing to the screen.
@@ -128,7 +134,8 @@ The Doctor had launched upon a chemical lecture when the door opened and Manda e
 Maracot shook his head to show that we were nonplussed. So was the old man for a moment. An idea struck him, however, and he pointed to his own figure. Then he turned towards the screen, fixed his eyes upon it, and seemed to concentrate his attention. In an instant a reflection of himself appeared on the screen before us. Then he pointed to us, and a moment later our own little group took the place of his image. It was not particularly like us. Scanlan looked like a comic Chinaman and Maracot like a decayed corpse, but it was clearly meant to be ourselves as we appeared in the eyes of the operator.
 
 ===Chinese===
-"彻底疯了，"斯坎伦说，"脑子进水了。"
+
+「彻底疯了，」斯坎伦说，「脑子进水了。」
 
 马拉科特摇了摇头，表示我们一筹莫展。老人一时也犯了难。不过他忽然有了主意，指了指自己的身形。然后他转向屏幕，双目凝视其上，似乎在凝聚全部心神。刹那间，他自己的影像便出现在我们面前的屏幕上。接着他又指了指我们，片刻之后，我们这一小群人的形象取代了他的影像。画得并不太像：斯坎伦像个滑稽戏里的丑角，马拉科特则像一具枯槁的尸骸，可这分明是想画出我们——画出我们在这位操作者眼里的模样。
 
@@ -144,15 +151,16 @@ Maracot shook his head to show that we were nonplussed. So was the old man for a
 “The old guy wants you to try your hand at it, Doc.”
 
 ===Chinese===
-"这是思想的映像！"我叫道。
 
-"一点不错，"马拉科特说，"这无疑是一项了不起的发明，可它不过是把心灵感应与电视技术结合起来罢了——这两样，我们在世上也已隐隐约约懂得一些。"
+「这是思想的映像！」我叫道。
 
-"我从没想过这辈子还能亲眼瞧见自己上了电影，要是那个塌鼻扁脸的滑稽佬真是我本人的话，"斯坎伦说，"我说，要是咱们能把这些消息全带给《纪事报》（Ledger）的编辑，他掏出来的钱够我舒舒服服过一辈子。咱们手里确有干货，只要送得到就行。"
+「一点不错，」马拉科特说，「这无疑是一项了不起的发明，可它不过是把心灵感应与电视技术结合起来罢了——这两样，我们在世上也已隐隐约约懂得一些。」
 
-"难就难在这儿，"我说，"老天，只要咱们能回去，准能把整个世界搅个天翻地覆。可他这会儿招手叫咱们干什么？"
+「我从没想过这辈子还能亲眼瞧见自己上了电影，要是那个塌鼻扁脸的滑稽佬真是我本人的话，」斯坎伦说，「我说，要是咱们能把这些消息全带给《纪事报》（Ledger）的编辑，他掏出来的钱够我舒舒服服过一辈子。咱们手里确有干货，只要送得到就行。」
 
-"那老头儿想让您也来试一手呢，博士。"
+「难就难在这儿，」我说，「老天，只要咱们能回去，准能把整个世界搅个天翻地覆。可他这会儿招手叫咱们干什么？」
+
+「那老头儿想让您也来试一手呢，博士。」
 
 ===Original===
 Maracot took the place indicated, and his strong, clear-cut brain focused his picture to perfection. We saw an image of Manda, and then another one of the *Stratford* as we had left her.
@@ -164,11 +172,12 @@ Both Manda and the old scientist nodded their great approval at the sight of the
 Maracot nodded to Manda to show that he understood, and had begun to throw an image of our voyage, when Manda held up his hand and stopped him. At an order the attendants removed the screen, and the two Atlanteans beckoned that we should follow them.
 
 ===Chinese===
+
 马拉科特站到指定的位置上，他那颗强健、清晰的头脑把图像聚焦得分毫不差。我们先看到曼达的影像，接着又看到我们离开时「斯特拉特福德」号的模样。
 
 见到这艘船，曼达和那位老科学家都频频点头，深表赞许。曼达双手做了个大幅度的比划，先是指向咱们，又指向那面屏幕。
 
-"是要咱们把这一切原原本本讲给他们听——就是这个意思！"我叫道，"他们想用画面弄明白我们是谁，又是怎么到这儿来的。"
+「是要咱们把这一切原原本本讲给他们听——就是这个意思！」我叫道，「他们想用画面弄明白我们是谁，又是怎么到这儿来的。」
 
 马拉科特朝曼达点了点头，表示他懂了，随即开始投射我们航程的影像，可曼达一举手，止住了他。他一声吩咐，侍者们撤走了屏幕，那两位亚特兰蒂斯人便招手示意我们随他们走。
 
@@ -182,7 +191,8 @@ It was a huge building, and we proceeded down corridor after corridor until we c
 And excellently well he played his part. We first saw our vessel sailing forth from the Thames, and a buzz of excitement went up from the tense audience at this authentic glimpse of a real modern city. Then a map appeared which marked her course. Then was seen the steel shell with its fittings, which was greeted with a murmur of recognition. We saw ourselves once more descending, and reaching the edge of the abyss. Then came the appearance of the monster who had wrecked us. “*Marax! Marax!*” cried the people, as the beast appeared. It was clear that they had learned to know and to fear it. There was a terrified hush as the creature fumbled with our hawser, and a groan of horror as the wires parted and we dropped into the gulf. In a month of explanation we could not have made our plight so clear as in that half-hour of visible demonstration.
 
 ===Chinese===
-他这一手扮得精彩极了。我们首先看到自己的船驶出泰晤士河，紧张屏息的观众们一窥这座真实现代城市的真容，顿时骚动起来。接着出现了一张标明航线的地图。随后那只连同配件的钢壳映现出来，引起一片会意的低语。我们又看见自己一次次下潜，抵达深渊的边缘。紧接着，那个毁了我们的怪物出现了。"马拉克斯！马拉克斯（Marax）！"那怪兽一现身，人群便喊了起来。显然，他们早已认识它、惧怕它。怪兽摆弄我们的钢缆时，全场惊恐地屏住呼吸；当缆索崩断、我们坠入深渊之际，又爆发出一阵骇然的惊呼。纵使我们解说上一整个月，也断不能像这半小时的直观演示，把我们的遭遇说得那样清楚。
+
+他这一手扮得精彩极了。我们首先看到自己的船驶出泰晤士河，紧张屏息的观众们一窥这座真实现代城市的真容，顿时骚动起来。接着出现了一张标明航线的地图。随后那只连同配件的钢壳映现出来，引起一片会意的低语。我们又看见自己一次次下潜，抵达深渊的边缘。紧接着，那个毁了我们的怪物出现了。「马拉克斯！马拉克斯（Marax）！」那怪兽一现身，人群便喊了起来。显然，他们早已认识它、惧怕它。怪兽摆弄我们的钢缆时，全场惊恐地屏住呼吸；当缆索崩断、我们坠入深渊之际，又爆发出一阵骇然的惊呼。纵使我们解说上一整个月，也断不能像这半小时的直观演示，把我们的遭遇说得那样清楚。
 
 ===Original===
 As the audience broke up they showered every sign of sympathy upon us, crowding round us and patting our backs to show that we were welcome. We were presented in turn to some of the chiefs, but the chieftainship seemed to lie in wisdom alone, for all appeared to be on the same social scale, and were dressed in much the same way. The men wore tunics of a saffron colour coming down to the knees, with belts and high boots of a scaly tough material which must have been the hide of some sea beast. The women were beautifully draped in classical style, their flowing robes of every tint of pink and blue and green, ornamented with clusters of pearl or opalescent sheets of shell. Many of them were lovely beyond any earthly comparison. There was one—but why should I mix my private feelings up with this public narrative? Let me say only that Mona is the only daughter of Manda, one of the leaders of the people, and that from that first day of meeting I read in her dark eyes a message of sympathy and of understanding which went home to my heart, as my gratitude and admiration may have gone to hers. I need not say more at present about this exquisite lady. Suffice it that a new and strong influence had come into my life. When I saw Maracot gesticulating with unwonted animation to one kindly lady, while Scanlan stood conveying his admiration in pantomime in the centre of a group of laughing girls, I realized that my companions also had begun to find that there was a lighter side to our tragic position. If we were dead to the world we had at least found a life beyond, which promised some compensation for what we had lost.
@@ -226,15 +236,16 @@ The passage led us to a high arched door, which appeared to be made of solid gol
 “That’s right,” Maracot remarked, poking about among the ashes, “it is the old hereditary god, but it is surely a gentler cult. These are burned loaves and the like. But perhaps there was a time—”
 
 ===Chinese===
-"摩洛！"马拉科特说，"摩洛，或者巴力（Baal）——腓尼基人自古所奉的神。"
 
-"老天爷！"我叫道，眼前浮现出古迦太基（Carthage）的旧事，"你莫非是说，这些温和的人竟也搞活人祭祀？"
+「摩洛！」马拉科特说，「摩洛，或者巴力（Baal）——腓尼基人自古所奉的神。」
 
-"你瞧这儿，伙计！"斯坎伦焦急地说，"但愿他们这规矩只在自己人里头使。咱们可不想他们把这种损招往咱们身上使。"
+「老天爷！」我叫道，眼前浮现出古迦太基（Carthage）的旧事，「你莫非是说，这些温和的人竟也搞活人祭祀？」
 
-"不会的，我猜他们已经吸取了教训，"我说，"正是苦难教会了人对旁人怀有怜悯。"
+「你瞧这儿，伙计！」斯坎伦焦急地说，「但愿他们这规矩只在自己人里头使。咱们可不想他们把这种损招往咱们身上使。」
 
-"不错，"马拉科特一边在灰烬里拨弄着，一边说，"这是那尊世代相传的旧神，不过这种祭奉显然已经温和多了。这些不过是烧焦的面包之类罢了。但也许曾经有过那样一个时候——"
+「不会的，我猜他们已经吸取了教训，」我说，「正是苦难教会了人对旁人怀有怜悯。」
+
+「不错，」马拉科特一边在灰烬里拨弄着，一边说，「这是那尊世代相传的旧神，不过这种祭奉显然已经温和多了。这些不过是烧焦的面包之类罢了。但也许曾经有过那样一个时候——」
 
 ===Original===
 But our speculations were interrupted by a stern voice at our elbow, and we found several men in yellow garments and high hats, who were clearly the priests of the Temple. From the expression on their faces I should judge that we were very near to being the last victims to Baal, and one of them had actually drawn a knife from his girdle. With fierce gestures and cries they drove us roughly out of their sacred shrine.
@@ -246,13 +257,15 @@ But our speculations were interrupted by a stern voice at our elbow, and we foun
 “By gosh!” cried Scanlan, “I’ll sock that duck if he keeps crowding me! Look it here, you Bindlestiff, keep your hands off my coat.”
 
 ===Chinese===
-"好家伙！"斯坎伦嚷道，"那小子再挤我，我可要揍他了！你给我听好，你这个无赖，把你的爪子从我的外套上拿开。"
+
+「好家伙！」斯坎伦嚷道，「那小子再挤我，我可要揍他了！你给我听好，你这个无赖，把你的爪子从我的外套上拿开。」
 
 ===Original===
 For a moment I feared that we should have had what Scanlan called a “rough house” within the sacred precincts. However, we got the angry mechanic away without blows and regained the shelter of our room, but we could tell from the demeanour of Manda and others of our friends that our escapade was known and resented.
 
 ===Chinese===
-一时间我直担心，我们真要在圣殿里闹出一场斯坎伦所谓的"大打出手"来。所幸我们没动拳脚，便把这怒气冲冲的机械师拽走了，回到了自己房间的庇护之下；不过从曼达和别的朋友们的态度里，我们看得出来，我们这场擅闯已为人所知，并招来了不满。
+
+一时间我直担心，我们真要在圣殿里闹出一场斯坎伦所谓的「大打出手」来。所幸我们没动拳脚，便把这怒气冲冲的机械师拽走了，回到了自己房间的庇护之下；不过从曼达和别的朋友们的态度里，我们看得出来，我们这场擅闯已为人所知，并招来了不满。
 
 ===Original===
 But there was another shrine which was freely shown to us and which had a very unexpected result, for it opened up a slow and imperfect method of communication between our companions and ourselves. This was a room in the lower quarter of the Temple, with no decorations or distinction save that at one end there stood a statue of ivory yellow with age, representing a woman holding a spear, with an owl perched upon her shoulder. A very old man was the guardian of the room, and in spite of his age it was clear to us that he was of a very different race, and one of a finer, larger type than the men of the Temple. As we stood gazing at the ivory statue, Maracot and I, both wondering where we had seen something like it, the old man addressed us.
@@ -270,19 +283,21 @@ But there was another shrine which was freely shown to us and which had a very u
 There was not a doubt of it. “Goddess—Athena,” the words were unmistakable. Maracot, whose wonderful brain had absorbed something from every branch of human knowledge, began at once to ask questions in Classical Greek which were only partly understood and were answered in a dialect so archaic that it was almost incomprehensible. Still, he acquired some knowledge, and he found an intermediary through whom he could dimly convey something to our companions.
 
 ===Chinese===
-"塞亚（Thea），"他指着神像说。
 
-"老天！"我叫道，"他在讲希腊语。"
+「塞亚（Thea），」他指着神像说。
 
-"塞亚！雅典娜（Athena）！"那人重复道。
+「老天！」我叫道，「他在讲希腊语。」
 
-绝无差池——"女神——雅典娜"，字字确凿无疑。马拉科特那颗奇妙的头脑，从人类知识的每一门类里都汲取过些许养分，当下便用古典希腊语问起问题来。对方只能听懂一半，回答时又操着一种古老得近乎不可解的方言。尽管如此，他还是问出了些门道，并找到了一位居间传话的人，借以隐隐约约地向我们的同伴传达些意思。
+「塞亚！雅典娜（Athena）！」那人重复道。
+
+绝无差池——「女神——雅典娜」，字字确凿无疑。马拉科特那颗奇妙的头脑，从人类知识的每一门类里都汲取过些许养分，当下便用古典希腊语问起问题来。对方只能听懂一半，回答时又操着一种古老得近乎不可解的方言。尽管如此，他还是问出了些门道，并找到了一位居间传话的人，借以隐隐约约地向我们的同伴传达些意思。
 
 ===Original===
 “It is a remarkable proof,” said Maracot that evening, in his high neighing voice and in the tones of one addressing a large class, “of the reliability of legend. There is always a basis of fact even if in the course of the years it should become distorted. You are aware—or probably you are not aware”—(“Bet your life!” from Scanlan)—“that a war was going on between the primitive Greeks and the Atlanteans at the time of the destruction of the great island. The fact is recorded in Solon’s description of what he learned from the priests of Sais. We may conjecture that there were Greek prisoners in the hands of the Atlanteans at the time, that some of them were in the service of the Temple, and that they carried their own religion with them. That man was, so far as I could understand, the old hereditary priest of the cult, and perhaps when we know more we shall see something of these ancient people.”
 
 ===Chinese===
-"这是传说可信性的一则有力佐证，"那天傍晚马拉科特说道，用的是他那又高又尖、像马嘶般的嗓音，语气活像在给一大班学生讲课，"传说即便在岁月流转中走了样，其下也总有一个事实的根基。诸位想必知道——多半是并不知道的吧"——（"那还用说！"斯坎伦插嘴）——"在那座大岛沉没之际，原始的希腊人正与亚特兰蒂斯人交战。这一事实，记在梭伦（Solon）对他从赛斯（Sais）祭司处所闻之事的记述里。我们不妨揣测：当时亚特兰蒂斯人手里有一批希腊俘虏，其中一些人在神庙里服役，并把自家的宗教也一同带来了。那个人，据我所知，正是这一古老信仰世代相传的老祭司；也许等我们知道得更多，便能窥见这些古人的一斑。"
+
+「这是传说可信性的一则有力佐证，」那天傍晚马拉科特说道，用的是他那又高又尖、像马嘶般的嗓音，语气活像在给一大班学生讲课，「传说即便在岁月流转中走了样，其下也总有一个事实的根基。诸位想必知道——多半是并不知道的吧」——（「那还用说！」斯坎伦插嘴）——「在那座大岛沉没之际，原始的希腊人正与亚特兰蒂斯人交战。这一事实，记在梭伦（Solon）对他从赛斯（Sais）祭司处所闻之事的记述里。我们不妨揣测：当时亚特兰蒂斯人手里有一批希腊俘虏，其中一些人在神庙里服役，并把自家的宗教也一同带来了。那个人，据我所知，正是这一古老信仰世代相传的老祭司；也许等我们知道得更多，便能窥见这些古人的一斑。」
 
 ===Original===
 “Well, I hand it to them for good sense,” said Scanlan. “I guess if you want a plaster god it is better to have a fine woman than that blatherskite with the red eyes and the coal-bunker on his knees.”
@@ -292,11 +307,12 @@ There was not a doubt of it. “Goddess—Athena,” the words were unmistakable
 “Not so long as I can play them jazz,” he answered, “I guess they’ve got used to me now, and they couldn’t do without me.”
 
 ===Chinese===
-"嘿，这一点我得佩服他们有眼光，"斯坎伦说，"我琢磨着，你要供一尊泥塑木雕的神，与其供那个红眼睛、膝上搁着煤斗、胡说八道的家伙，倒不如供一位美丽的女子。"
 
-"幸亏他们听不懂你这一番高论，"我说，"要是听得懂，你下场怕是要当一回基督教的殉道者了。"
+「嘿，这一点我得佩服他们有眼光，」斯坎伦说，「我琢磨着，你要供一尊泥塑木雕的神，与其供那个红眼睛、膝上搁着煤斗、胡说八道的家伙，倒不如供一位美丽的女子。」
 
-"只要我还能给他们奏爵士乐，就没那事，"他答道，"我估摸他们如今已习惯了我，离了我可不行啦。"
+「幸亏他们听不懂你这一番高论，」我说，「要是听得懂，你下场怕是要当一回基督教的殉道者了。」
+
+「只要我还能给他们奏爵士乐，就没那事，」他答道，「我估摸他们如今已习惯了我，离了我可不行啦。」
 
 ===Original===
 They were a cheerful crowd, and it was a happy life, but there were and are times when one’s whole heart goes out to the homelands which we have lost, and visions of the dear old quadrangles of Oxford, or of the ancient elms and the familiar campus of Harvard, came up before my mind. In those early days they seemed as far from me as some landscape in the moon, and only now in a dim uncertain fashion does the hope of seeing them once more begin to grow in my soul.

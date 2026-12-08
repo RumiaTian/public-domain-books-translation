@@ -47,9 +47,10 @@ He rose and, bending over the well, put down his lips to drink, and his soul and
  In qua reflorent omnia.”
 
 ===Chinese===
+
 > 「日子来临，你的日子，
  
- 万物在其中重新绽放。”
+ 万物在其中重新绽放。」
 
 ===Original===
 They were uttered within his heart, and he saw that all was being made ready for a great festival. Over everything there was a hush of expectation; and as he gazed he knew that he was no longer in that weary land of dun ploughland and grey meadow, of the wild, bare trees and strange stunted thorn bushes. He was on a hillside, lying on the verge of a great wood; beneath, in the valley, a brook sang faintly under the leaves of the silvery willows; and beyond, far in the east, a vast wall of rounded mountain rose serene towards the sky. All about him was the green world of the leaves: odours of the summer night, deep in the mystic heart of the wood, odours of many flowers, and the cool breath rising from the singing stream mingled in his nostrils. The world whitened to the dawn, and then, as the light grew clear, the rose clouds blossomed in the sky and, answering, the earth seemed to glitter with rose-red sparks and glints of flame. All the east became as a garden of roses, red flowers of living light shone over the mountain, and as the beams of the sun lit up the circle of the earth a bird’s song began from a tree within the wood. Then were heard the modulations of a final and exultant ecstasy, the chant of liberation, a magistral *In Exitu*; there was the melody of rejoicing trills, of unwearied, glad reiterations of choirs ever aspiring, prophesying the coming of the great feast, singing the eternal antiphon.
@@ -265,13 +266,14 @@ And Nicholas Meyrick murmured:
  To Cybi Sant!”
 
 ===Chinese===
+
 「看，」他说，「那就是九丘。」他把它们指给男孩看，讲起那位圣徒和他那只圣钟的故事：据说那钟从锡安渡海而来，进了塞文河，进了乌斯克河，进了索尔河（Soar），又进了坎图尔河（Canthwr）；于是有一天，圣徒沿着那条蜿蜒环抱小山的小溪走着，望见那口「用谁也不能领会的金属铸成」的钟正浮在赤杨树下的水面，扬声唱道：
 
 > 「*Sant, sant, sant*（圣哉，圣哉，圣哉），
  
  我从锡安扬帆而来，
  
- 直驶到圣赛比（Cybi Sant）这里！”
+ 直驶到圣赛比（Cybi Sant）这里！」
 
 ===Original===
 “And so sweet was the sound of that bell,” Ambrose’s father went on, “that they said it was as the joy of angels *ym Mharadwys*, and that it must have come not from the earthly, but from the heavenly and glorious Syon.”
@@ -301,11 +303,12 @@ So they made strange pilgrimages over the beloved land, going farther and farthe
 This was part of the story that Ambrose’s father read to him; and they went again to see the Holy Well. He looked at the few broken and uneven stones that were left to distinguish it from common wells; and there in the deep green wood, in the summer afternoon, under the woven boughs, he seemed to hear the strange sound of the saint’s bell, to see the woodland creatures hurrying through the undergrowth that they might be present at the Offering. The weasel beat his little breast for his sins; the big tears fell down the gentle face of the hare; the adders wept in the dust; and all the chorus of the birds sang: “Alleluya, Alleluya, Alleluya!”
 
 ===Chinese===
+
 他们就这样在深爱的土地上做着种种奇异的朝圣，男孩越长越大，去的地方也越来越远。他们探访过密林深处的古井，井边也许只剩几块碎石头，算得上修士小屋最后的遗存。「Ffynnon Ilar Bysgootwr——渔夫圣伊拉尔（Ilar）之井，」尼古拉斯·梅里克会这样解释，接着便讲伊拉尔的故事：谁也不知他从何处来、父母是谁。他还是个小小的婴孩时，在阿莫里卡（Armorica）一条河中的石头上被阿兰王（King Alan）发现，被他救起。此后人们天天发现，在那孩子躺过的河中石上，卧着一尾又大又亮的好鱼，伊拉尔便靠这鱼滋养长大。后来他随一大群圣徒渡海来到不列颠，走遍了全境。
 
 「就这样，圣伊拉尔终于来到这片树林——如今人们叫它圣希拉里林（St. Hilary's wood），因为他们把伊拉尔忘得一干二净。他一路流浪，疲惫不堪，那天又热得很，便在井边歇下，捧水喝起来。就在那块巨石上，他望见了那尾闪亮的鱼；于是他歇下了，筑起一座祭坛，用柳枝搭起一座小堂，献上祭品——不只为了活人与亡者，也为林间与溪水里的一切野兽。
 
-「当这位蒙福的伊拉尔敲响圣钟、开始献祭时，来的不只是王侯和仆从，林中所有的活物也都来了。就在榛树的枝子底下，你可以看见那只见了人影便飞快逃遁的野兔，温驯地走来、伏倒在地，为马利亚之子的受难大大地哭泣；野兔旁边，黄鼠狼和臭鼬也照着忏悔罪人的模样悲痛哀号；狼和羔羊一同敬拜圣徒的圣仪（hierurgy）；当伊拉尔·阿吉奥斯（Ilar Agios）高声念出「Curiluson」时，人们亲眼看见毒蛇的眼里泪如泉涌——因为蛇并不糊涂，它知道全世界因它的恶行而堕入悲苦。而在行圣礼的时辰，须得频频高唱「哈利路亚」；圣徒正为难不知如何是好，因为那地方还没有一个擅长歌唱的。于是行了一件大神迹：从林间所有的枝头上、从每一丛灌木、每一棵绿树上，响起了连绵不断、令人销魂的和声「哈利路亚」；罗马主教在他的大堂里也从未听过比这林中更甜美的歌唱。因为夜莺、画眉、乌鸫、黑顶莺，连同它们的所有同伴，都聚拢来赞美上主，各唱各的音符，末了却汇成一支最迷人的旋律；这便是渔夫的弥撒。而这还不是全部：有一天，圣徒正在井旁祈祷，忽觉一只蜜蜂绕着他的头团团飞转，嗡嗡作响，却不想蜇他。长话短说：那蜜蜂在伊拉尔前面引路，把他领到不远处一株空心树跟前，顿时蜂群倾巢而出，留下了一大堆蜂蜡。这是它们献给至高者的祭礼；因为圣伊拉尔用它们的蜂蜡做了华美的蜡烛，在献祭时点燃；从那时起，蜜蜂便是圣洁的，因为它的蜡使光闪耀在圣礼之上。」
+「当这位蒙福的伊拉尔敲响圣钟、开始献祭时，来的不只是王侯和仆从，林中所有的活物也都来了。就在榛树的枝子底下，你可以看见那只见了人影便飞快逃遁的野兔，温驯地走来、伏倒在地，为马利亚之子的受难大大地哭泣；野兔旁边，黄鼠狼和臭鼬也照着忏悔罪人的模样悲痛哀号；狼和羔羊一同敬拜圣徒的圣仪（hierurgy）；当伊拉尔·阿吉奥斯（Ilar Agios）高声念出『Curiluson』时，人们亲眼看见毒蛇的眼里泪如泉涌——因为蛇并不糊涂，它知道全世界因它的恶行而堕入悲苦。而在行圣礼的时辰，须得频频高唱『哈利路亚』；圣徒正为难不知如何是好，因为那地方还没有一个擅长歌唱的。于是行了一件大神迹：从林间所有的枝头上、从每一丛灌木、每一棵绿树上，响起了连绵不断、令人销魂的和声『哈利路亚』；罗马主教在他的大堂里也从未听过比这林中更甜美的歌唱。因为夜莺、画眉、乌鸫、黑顶莺，连同它们的所有同伴，都聚拢来赞美上主，各唱各的音符，末了却汇成一支最迷人的旋律；这便是渔夫的弥撒。而这还不是全部：有一天，圣徒正在井旁祈祷，忽觉一只蜜蜂绕着他的头团团飞转，嗡嗡作响，却不想蜇他。长话短说：那蜜蜂在伊拉尔前面引路，把他领到不远处一株空心树跟前，顿时蜂群倾巢而出，留下了一大堆蜂蜡。这是它们献给至高者的祭礼；因为圣伊拉尔用它们的蜂蜡做了华美的蜡烛，在献祭时点燃；从那时起，蜜蜂便是圣洁的，因为它的蜡使光闪耀在圣礼之上。」
 
 这是安布罗斯的父亲读给他听的故事里的一部分；他们又去看了那眼圣井。他望着仅剩的几块破碎参差的石头——全靠它们，这井才同寻常的水井分别开来；在那片浓绿的林子里，在夏日的午后，在交织的枝叶底下，他仿佛听见那口圣钟奇妙的声音，看见林间的活物匆匆穿行于灌木丛间，好赶上那场祭献。黄鼠狼为自己的罪捶打小小的胸膛；大颗的泪珠顺着野兔温驯的脸颊滚落；蝰蛇在尘土里哭泣；而百鸟齐声唱道：「哈利路亚，哈利路亚，哈利路亚！」
 
@@ -627,9 +630,10 @@ The British schoolboy, considered in a genial light by those who have made him t
 Still, there are facts which not even the densest dullards, the most complete boobies, can help seeing; and a good many of the boys found themselves wondering “what was the matter with Meyrick” when they saw him at Chapel on the Sunday morning. The news of his astounding violences both of act and word on the night before had not yet circulated generally. Bates was attending to that department, but hadn’t had time to do much so far; and the replies of Pelly and Rawson to enquiries after black eyes and a potato-like nose were surly and misleading. Afterwards, when the tale was told, when Bates, having enlarged the incidents to folklore size, showed Pelly lying in a pool of his own blood, Rawson screaming as with the torments of the lost and Meyrick rolling out oaths﻿—all original and all terrible﻿—for the space of a quarter of an hour, then indeed the school was satisfied; it was no wonder if Meyrick did look a bit queer after the achievement of such an adventure. The funk of aforetime had found courage; the air of rapture was easily understood. It is probable that if, in the nature of things, it had been possible for an English schoolboy to meet St. Francis of Assisi, the boy would have concluded that the saint must have just made 200 not out in first-class cricket.
 
 ===Chinese===
+
 那些把英国学童当作专门研究课题、并以温情眼光打量他的人们，发现他既不留心观察，也无想象力可言。或者，更稳妥的说法是：他的观察力在思维与经验的一小块专门领地之内（其疆界主要画在板球和足球上）磨得极其锋利，出了这道界线便黯淡无光；而这套体制最主要的职能之一，便是把他生而可能有的一切想象力杀死、毁灭、砸碎、化为乌有。因为若不把这件事办得干净彻底，那么无论保守党还是自由党都组不成内阁，下议院本身也将不复存在，主教（变种：英国种）（Episcopus var. Anglicanus）也将步大鸨（Great Bustard）的后尘；而「总能对付过去」的本领（它必曾是不列颠王冠上最亮的一颗宝珠，是男爵们从约翰王手里硬拧来的）也将失传。既然这些后果显然都万万不能容许，各大公学便完善了一套极其彻底的体制，专事扑灭想象力的毒素，迄今很少听说有失手的案子。
 
-然而天下总有些事实，连最迟钝的木头、最彻底的笨蛋也没法不看见；礼拜天早晨，好多孩子看见梅里克出现在礼拜堂时，都不由得纳闷「梅里克到底出了什么事」。他前夜那番惊世骇俗的言行还没传开。贝茨正在操办宣传这一部门，只是目前还没来得及大展手脚；而佩利和罗森被人问起乌青的眼眶和土豆似的鼻子时，回答得又粗暴又含糊。到后来，故事传开了——贝茨把事迹放大到民间传说的规模，说佩利躺在自己的一汪血泊里，罗森尖叫得像下了地狱，梅里克滔滔不绝地骂着粗话，桩桩件件闻所未闻、怕得要命，足足讲了半个钟头——这时全校才算满意；立了这样一场大功之后，梅里克看起来有点异样，也自然不足为奇。从前的怂包如今胆气十足；那副狂喜的神气也容易领会。倘若天性容许一个英国学童遇见阿西西的圣方济各（St. Francis of Assisi），那少年多半会断定：这位圣徒想必刚在一级板球赛里打出 200 分还未出局。
+然而天下总有些事实，连最迟钝的木头、最彻底的笨蛋也没法不看见；礼拜天早晨，好多孩子看见梅里克出现在礼拜堂时，都不由得纳闷「梅里克到底出了什么事」。他前夜那番惊世骇俗的言行还没传开。贝茨正在操办宣传这一部门，只是目前还没来得及大展手脚；而佩利和罗森被人问起乌青的眼眶和土豆似的鼻子时，回答得又粗暴又含糊。到后来，故事传开了——贝茨把事迹放大到民间传说的规模，说佩利躺在自己的一汪血泊里，罗森尖叫得像下了地狱，梅里克滔滔不绝地骂着粗话，桩桩件件闻所未闻、怕得要命，足足骂了一刻钟——这时全校才算满意；立了这样一场大功之后，梅里克看起来有点异样，也自然不足为奇。从前的怂包如今胆气十足；那副狂喜的神气也容易领会。倘若天性容许一个英国学童遇见阿西西的圣方济各（St. Francis of Assisi），那少年多半会断定：这位圣徒想必刚在一级板球赛里打出 200 分还未出局。
 
 ===Original===
 But Ambrose walked in a strange light; he had been admitted into worlds undreamed of, and from the first brightness of the sun, when he awoke in the morning in his room at the Grange, it was the material world about him, the walls of stone and brick, the solid earth, the sky itself, and the people who talked and moved and seemed alive﻿—these were things of vision, unsubstantial shapes, odd and broken illusions of the mind. At half-past seven old Toby, the man-of-all-work at the old Grange banged at his door and let his clean boots fall with a crash on the boards after the usual fashion. He awoke, sat up in bed, staring about him. But what was this? The four walls covered with a foolish speckled paper, pale blue and pale brown, the white ceiling, the bare boards with the strip of carpet by the bedside: he knew nothing of all this. He was not horrified, because he knew that it was all nonexistent, some plastic fantasy that happened to be presented for the moment to his brain. Even the big black wooden chest that held his books (*Parker*, despised by Horbury, among them) failed to appeal to him with any sense of reality; and the bird’s-eye washstand and chest of drawers, the white water-jug with the blue band, were all frankly phantasmal. It reminded him of a trick he had sometimes played: one chose one’s position carefully, shut an eye and, behold, a mean shed could be made to obscure the view of a mountain! So these walls and appurtenances made an illusory sort of intrusion into the true vision on which he gazed. That yellow washstand rising out of the shining wells of the undying, the speckled walls in the place of the great mysteries, a chest of drawers in the magic garden of roses﻿—it had the air of a queer joke, and he laughed aloud to himself as he realised that he alone knew, that everybody else would say, “That is a white jug with a blue band,” while he, and he only, saw the marvel and glory of the holy cup with its glowing metals, its interlacing myriad lines, its wonderful images, and its hues of the mountain and the stars, of the green wood and the faery sea where, in a sure haven, anchor the ships that are bound for Avalon.
@@ -679,6 +683,7 @@ He smiled again, with the quaint smile of an angel in an old Italian picture, as
  Never mind!”
 
 ===Chinese===
+
 > 「若裁判员冲你那可怜的第二局喊一声『出局』，
  
  若你打出去的球没有一记飞成『rover』（游走球），
@@ -699,7 +704,7 @@ He smiled again, with the quaint smile of an angel in an old Italian picture, as
  
  千万别做那撞墙的孱弱者：
  
- 别介意！”
+ 别介意！」
 
 ===Original===
 Ambrose could not understand how Columbus could have blundered so grossly. Somehow or other he should have contrived to rid himself of his crew; he should have returned alone, with a dismal tale of failure, and passed the rest of his days as that sad and sorry charlatan who had misled the world with his mad whimsies of a continent beyond the waters of the Atlantic. If he had been given wisdom to do this, how great﻿—how wonderful would his joys have been! They would have pointed at him as he paced the streets in his shabby cloak; the boys would have sung songs about him and his madness; the great people would have laughed contemptuously as he went by. And he would have seen in his heart all that vast far world of the west, the rich islands barred by roaring surf, a whole hemisphere of strange regions and strange people; he would have known that he alone possessed the secret of it. But, after all, Ambrose knew that his was a greater joy even than this; for the world that he had discovered was not far across the seas, but within him.
@@ -895,9 +900,10 @@ Almost the last words that Ambrose had heard after his wonderful awaking were od
 “The cruel, wicked brute! He shall be sorry all his days, and every blow shall be a grief to him. My dear! I promise you he shall pay for tonight ten times over. His heart shall ache for it till it stops beating.”
 
 ===Chinese===
+
 安布罗斯在那次奇异的醒转之后听见的话，差不多已是尾声，古怪得很；当时他却没怎么留意，因为那些话是在热烈的拥抱里、在他那可怜的被抽打的皮肉上印着温软的亲吻时说的。说真的，这些话后来即便再浮上心头，也没在他心里留下多少痕迹——虽然在大多数人看来，它们比那一夜说的其他许多话都要紧得多！那些话大约是这样的：
 
-「这个残忍恶毒的畜生！他有他一辈子难受的日子过，一拳都是他心口的一道伤。亲爱的！我答应你，今夜这笔账，他要十倍偿还。他的心要为这个疼，疼到停止跳动为止。」
+「这个残忍恶毒的畜生！他有他一辈子难受的日子过，每一鞭都是他心口的一道伤。亲爱的！我答应你，今夜这笔账，他要十倍偿还。他的心要为这个疼，疼到停止跳动为止。」
 
 ===Original===
 There cannot be much doubt that this promise was kept to the letter. No one knew how wicked rumours concerning Mr. Horbury got abroad in Lupton, but from that very day the execution of the sentence began. In the evening the High Usher, paying a visit to a friend in town, took a shortcut through certain dark, ill-lighted streets, and was suddenly horrified to hear his name shrieked out, coupled with a most disgusting accusation. His heart sank down in his breast; his face, he knew, was bloodless; and then he rushed forward to the malpassage whence the voice seemed to proceed.
@@ -977,11 +983,12 @@ Wood was an old Luptonian. He was a mighty athlete in his time, and his records 
 “I despair of giving the reader any conception of the range and minuteness of these wonderful memoranda. I remember saying to Horbury that he seemed to be able to use the microscope and the telescope at the same time. He laughed joyously, and told me to wait till he was really at work. ‘You will have your share, I promise you,’ he added. His high spirits were extraordinary and infectious. He was an excellent raconteur, and now and again, amidst his talk of the New Lupton which he was about to translate from the idea into substance, he told some wonderful stories which I have not the heart to set down here. *Tu ne quaesieris.* I have often thought of those lines when I remember Horbury’s intense happiness, the nervous energy which made the delay of a day or two seem almost intolerable. His brain and his fingers tingled, as it were, to set about the great work before him. He reminded me of a mighty host, awaiting but the glance of their general to rush forward with irresistible force.
 
 ===Chinese===
+
 「有几个——我总疑心他们对这事所得的信息极不完备——曾经指斥霍伯里对现代公学的构想是革命的。革命，那自然是革命：就像特快机车比起牛车来是革命。但那些以为已故法政牧师（Canon）霍伯里全然不顾公学传统的可取一面的人，并不认识真正的他。无论如何，他的计划是好是坏，范围总是极广的；我到他那里的头一夜，他拉着我一直谈到两点钟，畅叙他的构想，其中有些——承他不弃，他这样说了——他信托我去落实。他给我看积攒起来的成堆手稿：几百页纸，关涉他将主持——毋宁说创造——的那架庞大组织的一切部门；密密匝匝的数字表格，成捆的预算，都是他叫人预先造好、专候一声令下便即动用的。
 
-「任何细节都不曾遗漏。我记得见过一张条子，说编一部礼拜堂用的《卢普顿圣诗集》实属必要；又一张条子，商量辟一座植物园的事，好叫学校的植物学从「鲜活的生命」（the green life，他的措辞极美）里学来，不靠枯燥的铅字和平庸的版画。还有，我记得，「植物页」的一角上有一条小注——一气写就的草稿，只候展开斟酌：「要不要教印度斯坦语（Hindustani）？就毛尔维·艾哈迈德·汗（Moulvie Ahmed Khan）的事致函塔克（Tucker）。
+「任何细节都不曾遗漏。我记得见过一张条子，说编一部礼拜堂用的《卢普顿圣诗集》实属必要；又一张条子，商量辟一座植物园的事，好叫学校的植物学从『鲜活的生命』（the green life，他的措辞极美）里学来，不靠枯燥的铅字和平庸的版画。还有，我记得，『植物页』的一角上有一条小注——一气写就的草稿，只候展开斟酌：『要不要教印度斯坦语（Hindustani）？就毛尔维·艾哈迈德·汗（Moulvie Ahmed Khan）的事致函塔克（Tucker）。』
 
-「这些奇妙备忘录的范围之广、体察之细，我没法叫读者想象其万一。我记得自己对霍伯里说：他仿佛能同时用显微镜和望远镜。他畅快地笑了，叫我只管等他真正动起手来。「你会有你的一份，我答应你，」他又添了一句。他兴致之高，出奇而且传染。他最会讲故事；在他把新卢普顿从观念化为实体的种种畅谈里，还不时插进几段奇妙的故事，我实在没忍心记在这里。*Tu ne quaesieris*（你莫要探问）。每逢忆起霍伯里那份灼热的幸福、那股叫一两天的迟延都几乎无法忍受的神经精力，我总想起那句诗。他的头脑与十指仿佛痒得发麻，只等扑向他面前的大业。他使我想到一支浩荡的大军，只等主将的一个眼色，便以不可当之势掩杀上去。
+「这些奇妙备忘录的范围之广、体察之细，我没法叫读者想象其万一。我记得自己对霍伯里说：他仿佛能同时用显微镜和望远镜。他畅快地笑了，叫我只管等他真正动起手来。『你会有你的一份，我答应你，』他又添了一句。他兴致之高，出奇而且传染。他最会讲故事；在他把新卢普顿从观念化为实体的种种畅谈里，还不时插进几段奇妙的故事，我实在没忍心记在这里。*Tu ne quaesieris*（你莫要探问）。每逢忆起霍伯里那份灼热的幸福、那股叫一两天的迟延都几乎无法忍受的神经精力，我总想起那句诗。他的头脑与十指仿佛痒得发麻，只等扑向他面前的大业。他使我想到一支浩荡的大军，只等主将的一个眼色，便以不可当之势掩杀上去。
 
 ===Original===
 “There was not a trace of misgiving. Indeed, I should have been utterly astonished if I had seen anything of the kind. He told me, indeed, that for some time past he had suspected the existence of a sort of cabal or clique against him. ‘A. and X., B. and Y., M. and N., and, I think, Z., are in it,’ he said, naming several of the masters. ‘They are jealous, I suppose, and want to make things as difficult as they can. They are all cowards, though, and I don’t believe one of them﻿—except, perhaps, M.﻿—would fail in obedience, or rather in subservience, when it comes to the point. But I am going to make short work of the lot.’ And he told me his intention of ridding the school of these disaffected elements. ‘The Trustees will back me up, I know,’ he added, ‘but we must try to avoid all unnecessary friction’; and he explained to me a plan he had thought of for eliminating the masters in question. ‘It won’t do to have halfhearted officers on our ship,’ was the way in which he put it, and I cordially agreed with him.

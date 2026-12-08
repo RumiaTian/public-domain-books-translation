@@ -4,7 +4,8 @@
 But M’sieu’ Duflos had no cart to lend them﻿—that is he had no horse. Didn’t Mam’zelle Fleurette and Ma’ame Louise remember? Some of those brigands had been round the week before and requisitioned every horse they could lay their hands on all over the countryside; old nags, mares with foals, butchers’ cobs, nothing came amiss to them, nothing was sacred. Oh those soldiers! Were they not the curse of the country? And what difference there was between the so-called revolutionary army and a pillaging band of pirates, M’sieu’ Duflos, the butcher, really couldn’t say.
 
 ===Chinese===
-可是迪弗洛先生没有大车可借给他们——确切说，是没有马。弗勒蕾特小姐和路易丝大娘不记得了吗？上礼拜就有一伙强盗到过这一带，把整个乡面上能弄到手的马全征了去；老驽马也罢，带驹的母马也罢，肉铺拉货的矮脚马也罢，没有一样他们嫌弃的，没有一样碰不得的。唉，那些大兵！他们岂不就是这地方的一害？要说这支所谓的革命军队同一伙打家劫舍的海盗还有什么两样，肉铺老板迪弗洛先生实在说不上来。
+
+可是迪弗洛先生没有大车可借给她们——确切说，是没有马。弗勒蕾特小姐和路易丝大娘不记得了吗？上礼拜就有一伙强盗到过这一带，把整个乡面上能弄到手的马全征了去；老驽马也罢，带驹的母马也罢，肉铺拉货的矮脚马也罢，没有一样他们嫌弃的，没有一样碰不得的。唉，那些大兵！他们岂不就是这地方的一害？要说这支所谓的革命军队同一伙打家劫舍的海盗还有什么两样，肉铺老板迪弗洛先生实在说不上来。
 
 ===Original===
 All this he told the two women, to the accompaniment of wide gestures of his powerful arms and much shrugging of his broad shoulders. It was Fleurette who had put the question breathlessly to him, as soon as she had caught sight of him standing on the door of his shop, blocking it with his massive bulk.

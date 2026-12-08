@@ -390,13 +390,14 @@ There is in every native of Normandy, be he peasant or gentleman, an infinite ca
 In a trice the surly crowds had vanished. Instead of these, there were groups of gaily-visaged men pleasantly chattering outside every eating and drinking place in the town. The national holiday had come upon these people quite unawares, so the early part of it had to be spent in thinking out a satisfactory programme for it. Sipping their beer or coffee, or munching their cherries à l’eau-de-vie, the townsfolk of Boulogne, so lately threatened with death, were quietly organizing processions.
 
 ===Chinese===
+
 不管他是什么——英雄也好，奸细也好——毋庸置疑，他们这一场欢喜，全然是拜他所赐。
 
 等到奥古斯特·莫勒把这消息喊遍了全城，把那道新的恩赦公告钉上每一座公共建筑，疲乏与忧惧的痕迹早已荡然无存。虽说那一夜家家户户都守了难熬的夜，几百号男女在加约勒堡垒四周一站就是好几个钟头，可喜讯一经传开，一切困倦顿忘，人人兴冲冲地动手张罗，定要叫这个盛大的节日办得十全十美。
 
 诺曼底人，无论庄稼汉还是体面先生，骨子里都有一种享乐的无穷本领，同时又有一手把享乐安排妥帖、调理井然的绝妙功夫。
 
-转眼之间，那些阴郁的人群便无影无踪了。取而代之的，是一伙伙满面喜气的男人，在全城各家酒肆食铺门外惬意地闲谈。这个全国性假日来得全然出其不意，于是头半天便只好用来琢磨出一套称心的节日章程。呷着啤酒或咖啡，嚼着酒渍樱桃（cherries à l’eau-de-vie），这些不久前还受着死亡威胁的布洛涅城里人，不慌不忙地张罗起游行来。
+转眼之间，那些阴郁的人群便无影无踪了。取而代之的，是一伙伙满面喜气的男人，在全城各家酒肆食铺门外惬意地闲谈。这个全国性假日来得全然出其不意，于是头半天便只好用来琢磨出一套称心的节日章程。呷着啤酒或咖啡，嚼着酒渍樱桃（cherries à l』eau-de-vie），这些不久前还受着死亡威胁的布洛涅城里人，不慌不忙地张罗起游行来。
 
 ===Original===
 There was to be a grand muster on the Place de la Sénéchaussée, then a torchlight and lantern-light march, right round the Ramparts, culminating in a gigantic assembly outside the Town Hall, where the Citizen Chauvelin, representing the Committee of Public Safety, would receive an address of welcome from the entire population of Boulogne.
@@ -410,9 +411,10 @@ Forgotten were the anxieties of the night, the fears of death, the great and glo
 Nothing was remembered save the pleasures and joys of the moment, and at times the name of that Englishman—spy, hero or adventurer—the cause of all this bounty: the Scarlet Pimpernel.
 
 ===Chinese===
+
 章程是先在塞内绍斯广场大集合，然后打着火把、提着灯笼游行，绕城墙整整一周，最后在市政厅外面举行盛大集会：肖夫兰公民将代表公共安全委员会，接受全布洛涅居民敬献的欢迎辞。
 
-游行还要化装！要有皮埃罗（Pierrot）和皮埃蕾特（Pierrette），有阿尔莱坎（Harlequin）和英国小丑，有贵族和女神！一整天，妇女和姑娘们忙着缝制各式各样的奇装异服；城堡街（Rue de Château）和弗雷德里克·索瓦日街（Rue Frédéric Sauvage）那些东倒西歪的小铺子——多半是犹太人和英国商人开的——被人翻了个底朝天，搜寻旧日的零碎华丽衣饰、演戏行头的残片，那是布洛涅还算个快活城市、年年举办狂欢节的年月里穿过的。
+游行还要化装！要有皮埃罗（Pierrot）和皮埃罗特（Pierrette），有哈利昆（Harlequin）和英国小丑，有贵族和女神！一整天，妇女和姑娘们忙着缝制各式各样的奇装异服；城堡街（Rue de Château）和弗雷德里克·索瓦日街（Rue Frédéric Sauvage）那些东倒西歪的小铺子——多半是犹太人和英国商人开的——被人翻了个底朝天，搜寻旧日的零碎华丽衣饰、演戏行头的残片，那是布洛涅还算个快活城市、年年举办狂欢节的年月里穿过的。
 
 再者，当然还得有理性女神，乘着她的凯旋车！这门新宗教的封神大典——这门宗教保准叫人人幸福、人人富有、人人自由。
 

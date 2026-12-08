@@ -40,13 +40,15 @@ At last Hugh’s vigil was rewarded by the appearance of a small and wild-lookin
 “We had to swim, Mr. Hugh,” the boy said triumphantly, “and this great, clumsy cow” (the child referred to his horse), “he reared over on me in the water, twyst, but I stuck to him. My oath!”
 
 ===Chinese===
-"我们不得不游过来的，休先生，"男孩得意地说，"这头笨大母牛"——孩子指的是他的马——"在水里把我掀了个四脚朝天，可我紧紧扒住了它。我发誓！"
+
+「我们不得不游过来的，休先生，」男孩得意地说，「这头笨大母牛」——孩子指的是他的马——「在水里把我掀了个四脚朝天，可我紧紧扒住了它。我发誓！」
 
 ===Original===
 Hugh laughed. “I expect Kiley’s River will get you yet, Patsy,” he said. “Go in now to the kitchen and get dry by the fire. I’ll lend you a horse to get back on tomorrow. You can camp here till then, there’s no hurry back.”
 
 ===Chinese===
-休笑了。"我估摸着基利河早晚要把你收了去，帕特西，"他说。"先进厨房烤烤火，把身上弄干。我借你一匹马，明天再回去。你可以在这儿住下，不着急回去。"
+
+休笑了。「我估摸着基利河早晚要把你收了去，帕特西，」他说。「先进厨房烤烤火，把身上弄干。我借你一匹马，明天再回去。你可以在这儿住下，不着急回去。」
 
 ===Original===
 The boy let his horse go loose, dismissing it with a parting whack on the rump with the bridle, and swaggered inside, carrying his saddle, to show his wet clothes and recount his deeds to the admiring cook. Patsy was not one to hide his light under a bushel.
@@ -58,31 +60,36 @@ The boy let his horse go loose, dismissing it with a parting whack on the rump w
 Hugh carried the bag into the office, and shook out the letters and papers on the table. Everything was permeated with a smell of wet leather, and some of the newspapers were rather pulpy. After sending out everybody else’s mail he turned to examine his own. Out of the mass of letters, agents’ circulars, notices of sheep for sale, catalogues of city firms, and circulars from pastoral societies, he picked a letter addressed to himself in the scrawling fist of William Grant. He opened it, expecting to find in it the usual Commination Service on things in general, but as he read on, a vivid surprise spread over his face. Leaving the other letters and papers unopened, he walked to the door and looked out into the courtyard, where Stuffer, the youngest of his nephews, who was too small to be allowed to join in the field sports of the others, was playing at being a railway train. He had travelled in a train once, and now passed Hugh’s door under easy steam, working his arms and legs like piston-rods, and giving piercing imitations of a steam-whistle at intervals.
 
 ===Chinese===
-休把邮差包拎进办公室，把信件和报纸倒在桌上。所有东西都渗透着湿皮革的气味，有些报纸已经泡成了纸浆。把别人的邮件都发出去之后，他开始翻看自己的信。在一堆信件、经纪人传单、待售绵羊通知、城市公司产品目录和牧业协会公告中，他挑出一封写给自己的信，那是威廉·格兰特（William Grant）龙飞凤舞的字迹。他拆开来，以为会看到格兰特惯常的那番对诸事大发牢骚的训诫，但读下去时，惊讶的神色渐渐浮上了他的脸。他把其他信件和报纸搁在一边，走到门口望向院子，他的小外甥"贪吃鬼"（Stuffer）正在那里扮演火车。这孩子太小，不能跟其他孩子一起参加户外运动。他坐过一次火车，此刻正以悠闲的速度经过休的门口，胳膊腿像活塞杆一样来回摆动，不时发出尖锐的蒸汽汽笛声。
+
+休把邮差包拎进办公室，把信件和报纸倒在桌上。所有东西都渗透着湿皮革的气味，有些报纸已经泡成了纸浆。把别人的邮件都发出去之后，他开始翻看自己的信。在一堆信件、经纪人传单、待售绵羊通知、城市公司产品目录和牧业协会公告中，他挑出一封写给自己的信，那是威廉·格兰特（William Grant）龙飞凤舞的字迹。他拆开来，以为会看到格兰特惯常的那番对诸事大发牢骚的训诫，但读下去时，惊讶的神色渐渐浮上了他的脸。他把其他信件和报纸搁在一边，走到门口望向院子，他的小外甥「贪吃鬼」（Stuffer）正在那里扮演火车。这孩子太小，不能跟其他孩子一起参加户外运动。他坐过一次火车，此刻正以悠闲的速度经过休的门口，胳膊腿像活塞杆一样来回摆动，不时发出尖锐的蒸汽汽笛声。
 
 ===Original===
 “Stuffer,” said Hugh, “do you know where your grandmother is?”
 
 ===Chinese===
-"贪吃鬼，"休说，"你知道奶奶在哪儿吗？"
+
+「贪吃鬼，」休说，「你知道奶奶在哪儿吗？」
 
 ===Original===
 “No” said the Stuffer laconically. “I don’t Choo, choo, choo, Whee-aw!”
 
 ===Chinese===
-"不（No），"贪吃鬼简洁地回答，"我呼——呼——呼，呜——啊！"
+
+「不（No），」贪吃鬼简洁地回答，「我呼——呼——呼，呜——啊！」
 
 ===Original===
 “Well, look here,” said Hugh, “you just railway-train yourself round the house till you find her, and let me know where she is. I want to see her. Off you go now.”
 
 ===Chinese===
-"好吧，你听我说，"休说，"你绕着房子开火车，直到找到她，然后告诉我她在哪儿。我要见她。快去吧。"
+
+「好吧，你听我说，」休说，「你绕着房子开火车，直到找到她，然后告诉我她在哪儿。我要见她。快去吧。」
 
 ===Original===
 The Stuffer steamed himself out with the action of an engine drawing a long train of cars, and disappeared round the corner of the house.
 
 ===Chinese===
-贪吃鬼用机车拖着一长串车厢的动作把自己"开"了出去，消失在房子的拐角后面。
+
+贪吃鬼用机车拖着一长串车厢的动作把自己「开」了出去，消失在房子的拐角后面。
 
 ===Original===
 Before long he was back, drew himself up alongside an imaginary platform, intimated that his grandmother was in the verandah, and then proceeded to let the steam hiss out of his safety-valve.
@@ -100,13 +107,15 @@ Hugh walked across the quadrangle, under the acacia tree, heavy with blossoms, i
 “Mother,” said Hugh, “I have had a most extraordinary letter.”
 
 ===Chinese===
-"妈妈，"休说，"我收到一封极不寻常的信。"
+
+「妈妈，」休说，「我收到一封极不寻常的信。」
 
 ===Original===
 “From Mr. Grant?” said the old lady, “What does he say?”
 
 ===Chinese===
-"是格兰特先生的？"老太太说，"他说什么？"
+
+「是格兰特先生的？」老太太说，「他说什么？」
 
 ===Original===
 She saw by her son’s face that there was something more than usual in the wind, but one who had lived her life, from fortune to poverty, through strife and trial, was prepared to take things much more easily than Hugh.
@@ -118,25 +127,29 @@ She saw by her son’s face that there was something more than usual in the wind
 “Is it anything very serious?”
 
 ===Chinese===
-"是什么很严重的事吗？"
+
+「是什么很严重的事吗？」
 
 ===Original===
 “His daughter’s coming out to live here.”
 
 ===Chinese===
-"他女儿要来这儿住。"
+
+「他女儿要来这儿住。」
 
 ===Original===
 “What?”
 
 ===Chinese===
-"什么？"
+
+「什么？」
 
 ===Original===
 “Yes, here’s the letter. It only came this morning. Patsy was late, the river is up. I’ll read it to you.”
 
 ===Chinese===
-"是的，信在这里。今天早上才到。帕特西迟到了，河水涨了。我念给你听。"
+
+「是的，信在这里。今天早上才到。帕特西迟到了，河水涨了。我念给你听。」
 
 ===Original===
 Seating himself at the table, Hugh spread out the letter, and read it:—
@@ -152,77 +165,89 @@ Seating himself at the table, Hugh spread out the letter, and read it:—
 > “W. G. Grant.”
 
 ===Chinese===
-> "亲爱的戈登，
-> "上一批阉羊虽然卖到了最高价，但每只只卖了10/-。我认为你更有眼光的做法是把这些羊留一阵子。别听萨顿（Satton）的建议。他通常都是错的，而且在他最自信的时候错得最离谱。
-> "我女儿已经从英格兰到了，马上就要来牧场（station）。我已就此事写信给你母亲。我女儿将全权代表我，所以我希望她能学一点牧场的知识。下周三派车到火车站去接她。
-> "你忠实的，
-> "W. G. 格兰特"
+
+> 「亲爱的戈登，
+> 」上一批阉羊虽然卖到了最高价，但每只只卖了10/-。我认为你更有眼光的做法是把这些羊留一阵子。别听萨顿（Satton）的建议。他通常都是错的，而且在他最自信的时候错得最离谱。
+> 「我女儿已经从英格兰到了，马上就要来牧场（station）。我已就此事写信给你母亲。我女儿将全权代表我，所以我希望她能学一点牧场的知识。下周三派车到火车站去接她。
+> 」你忠实的，
+> 「W. G. 格兰特」
 
 ===Original===
 “Wednesday next!” said Hugh, “that letter is three days delayed. Patsy couldn’t cross the river. She’ll be there before we can possibly get down. If no one meets her I wonder if she’ll have pluck enough to get into the coach and come on to Donohoe’s.”
 
 ===Chinese===
-"下周三！"休说，"这封信迟了三天。帕特西过不了河。她到的时候我们不可能赶过去。要是没人去接她，不知道她有没有胆量坐马车到多诺霍来。"
+
+「下周三！」休说，「这封信迟了三天。帕特西过不了河。她到的时候我们不可能赶过去。要是没人去接她，不知道她有没有胆量坐马车到多诺霍来。」
 
 ===Original===
 “I don’t envy her the trip, if she does,” said Miss Harriott. “The coach-drive over those roads will seem awful to an English girl.”
 
 ===Chinese===
-"要是她真坐马车来了，我可不羡慕她这趟旅程，"哈里奥特小姐说。"走那种路坐马车，对一个英国姑娘来说可够受的。"
+
+「要是她真坐马车来了，我可不羡慕她这趟旅程，」哈里奥特小姐说。「走那种路坐马车，对一个英国姑娘来说可够受的。」
 
 ===Original===
 “I’ll have to go down at once, anyhow,” said Hugh, “and meet her on the road somewhere. If she is at the railway, I can get there in two days. Have you a letter, Mother?”
 
 ===Chinese===
-"不管怎样，我得马上动身，"休说，"在路上某处接她。如果她在火车站，我两天就能赶到。妈妈，你收到信了吗？"
+
+「不管怎样，我得马上动身，」休说，「在路上某处接她。如果她在火车站，我两天就能赶到。妈妈，你收到信了吗？」
 
 ===Original===
 “Yes,” said the old lady, “but I won’t show it to you now. You shall see it some other time.”
 
 ===Chinese===
-"收到了，"老太太说，"不过我现在不给你看。你以后再看。"
+
+「收到了，」老太太说，「不过我现在不给你看。你以后再看。」
 
 ===Original===
 “Well, I’ll set about making a start,” said Hugh. “What trap had I better take?”
 
 ===Chinese===
-"好，我这就准备动身，"休说。"我该赶哪辆车去？"
+
+「好，我这就准备动身，」休说。「我该赶哪辆车去？」
 
 ===Original===
 “You’d better take the big wagonette,” said the old lady, in her soft voice. “A young girl just out from England is sure to have a great deal of luggage, you know. I wonder if she is anything like Mr. Grant. I hope her temper is a little bit better.”
 
 ===Chinese===
-"你最好赶那辆大旅行车去，"老太太柔声说。"一个刚从英国来的年轻姑娘肯定带了好多行李。不知道她像不像格兰特先生。但愿她的脾气好一些。"
+
+「你最好赶那辆大旅行车去，」老太太柔声说。「一个刚从英国来的年轻姑娘肯定带了好多行李。不知道她像不像格兰特先生。但愿她的脾气好一些。」
 
 ===Original===
 “You’d better come down with me, Miss Harriott, to meet her,” said Hugh. “I don’t suppose your luggage would be a load there and back, anyhow.”
 
 ===Chinese===
-"哈里奥特小姐，你最好跟我一起去接她，"休说。"反正你来回也带不了多少行李。"
+
+「哈里奥特小姐，你最好跟我一起去接她，」休说。「反正你来回也带不了多少行李。」
 
 ===Original===
 “What about crossing the river?” said the old lady.
 
 ===Chinese===
-"过河怎么办？"老太太说。
+
+「过河怎么办？」老太太说。
 
 ===Original===
 “Oh, we’ll get across somehow,” said Hugh, “will you come?”
 
 ===Chinese===
-"哦，我们总有办法过去的，"休说，"你来吗？"
+
+「哦，我们总有办法过去的，」休说，「你来吗？」
 
 ===Original===
 “I think I’ll wait,” the young lady meditatively, “She’ll be tired from travelling and looking after her luggage, and she had better meet the family one at a time. You go and meet her, and your mother and I will get her room ready. Does the letter say any more about her?”
 
 ===Chinese===
-"我想我还是等等吧，"年轻姑娘沉思着说，"她旅途劳顿，又要照看行李，最好先一个一个见家人。你去接她，我和你母亲把她的房间准备好。信里还说了关于她的什么吗？"
+
+「我想我还是等等吧，」年轻姑娘沉思着说，「她旅途劳顿，又要照看行李，最好先一个一个见家人。你去接她，我和你母亲把她的房间准备好。信里还说了关于她的什么吗？」
 
 ===Original===
 “No, that’s all,” said Hugh. “Well, I’ll send the boy to run in the horses. I’ll take four horses in the big wagonette; I expect she’ll be waiting at Donohoe’s—that is, if she left the railway-station in the coach—if she is at Donohoe’s I’ll be back before dark.”
 
 ===Chinese===
-"没了，就这些，"休说。"好，我叫孩子去把马牵来。大旅行车用四匹马；我估摸她会在多诺霍等着——就是说，如果她坐马车离开了火车站的话——如果她在多诺霍，天黑前我就能赶回来。"
+
+「没了，就这些，」休说。「好，我叫孩子去把马牵来。大旅行车用四匹马；我估摸她会在多诺霍等着——就是说，如果她坐马车离开了火车站的话——如果她在多诺霍，天黑前我就能赶回来。」
 
 ===Original===
 With this he went back to the office, and his mother and Miss Harriott went their separate ways to prepare for the comfort of the heiress. To Ellen Harriott the arrival was a new excitement, a change in the monotony of bush life; but to the old lady and Hugh it meant a great deal more. It meant that they would be no longer master and mistress of the big station on which they had lived so long, and which was now so much under their control that it seemed almost like their own.
@@ -252,13 +277,14 @@ After Hugh had gone, the old lady sat back in her armchair and read over again h
 > “W. G. Grant.”
 
 ===Chinese===
-> "亲爱的戈登太太：
-> "我写信给你，是要说一件极要紧的事。塞尔温上校（Colonel Selwyn）去世了，我女儿从英国来了。除了你，我不知道还能托付谁照顾她。我现在上了年纪，老习惯改不了了，这姑娘真是我活下去的全部指望。回想我的一生，我看到自己在哪里犯了傻；或许跟在我身后的那些好运，与其说是命中注定，不如说是运气使然。你丈夫比我精明，可他遭了难，不过我得说我一直警告他别去那个西部的地方。
-> "你还记得当年我们有两座小宅子的时候吗？我周六从外围牧场骑马过来，和你、安德鲁（Andrew）一起过周日，谈论我们要发的大财？如果那时候遇到你这样的女人，我也许能成为一个更好的人。可事实上，我把自己搞成了一个傻瓜。但那些都已是追悔莫及的往事了。
-> "现在说说我的女儿。如果你愿意收留她，把她教成像你一样好的女人，或者尽可能接近你，你将赢得我永恒的感激。至于钱的事，我死后她自然会拥有一大笔钱，所以她现在开始学习如何使用它也不为早；因此，我已经给了她全权，可以支取所需的一切费用。我还要告诉你，我打算留给你的儿子们足够的钱，让他们立足社会，他们将有一流的机会出人头地。我正派查理去西部，接管一片地——那些蠢货萨顿公司（Sutton and Co.）劝我预付了钱款，可那个人付不起利息。他要离开一段时间。
-> "与此同时，亲爱的戈登太太，看在旧日情分上，对这姑娘尽你所能吧。我想她是在英国式教育下长大的。我没法让她跟我说多少话，这恐怕是我自己的错。等她在你那儿住一阵子，我会到牧场来住一段时间。
-> "你非常忠实的，
-> "W. G. 格兰特"
+
+> 「亲爱的戈登太太：
+> 」我写信给你，是要说一件极要紧的事。塞尔温上校（Colonel Selwyn）去世了，我女儿从英国来了。除了你，我不知道还能托付谁照顾她。我现在上了年纪，老习惯改不了了，这姑娘真是我活下去的全部指望。回想我的一生，我看到自己在哪里犯了傻；或许跟在我身后的那些好运，与其说是命中注定，不如说是运气使然。你丈夫比我精明，可他遭了难，不过我得说我一直警告他别去那个西部的地方。
+> 「你还记得当年我们有两座小宅子的时候吗？我周六从外围牧场骑马过来，和你、安德鲁（Andrew）一起过周日，谈论我们要发的大财？如果那时候遇到你这样的女人，我也许能成为一个更好的人。可事实上，我把自己搞成了一个傻瓜。但那些都已是追悔莫及的往事了。
+> 」现在说说我的女儿。如果你愿意收留她，把她教成像你一样好的女人，或者尽可能接近你，你将赢得我永恒的感激。至于钱的事，我死后她自然会拥有一大笔钱，所以她现在开始学习如何使用它也不为早；因此，我已经给了她全权，可以支取所需的一切费用。我还要告诉你，我打算留给你的儿子们足够的钱，让他们立足社会，他们将有一流的机会出人头地。我正派查理去西部，接管一片地——那些蠢货萨顿公司（Sutton and Co.）劝我预付了钱款，可那个人付不起利息。他要离开一段时间。
+> 「与此同时，亲爱的戈登太太，看在旧日情分上，对这姑娘尽你所能吧。我想她是在英国式教育下长大的。我没法让她跟我说多少话，这恐怕是我自己的错。等她在你那儿住一阵子，我会到牧场来住一段时间。
+> 」你非常忠实的，
+> 「W. G. 格兰特」
 
 ===Original===
 Reading this letter called back the whole panorama of the past—the old days when she and her husband were struggling in the rough, hard, pioneering life, and the blacks were thick round the station; the birth of her children, and the ups and downs of her husband’s fortunes; then the burial of her husband out on the sandhills, and her flight to this haven of rest at Kuryong. Though she had lost interest in things for herself, she felt keenly for her children, and was sick at heart when she thought what this girl, who was to wield such power over them, might turn out to be. But she hoped that Grant’s daughter, whatever else she might be, would at any rate be a genuine, straightforward girl; and filled with this hope, she sat down to answer him:
@@ -272,6 +298,7 @@ Reading this letter called back the whole panorama of the past—the old days wh
 > “Annette Gordon.”
 
 ===Chinese===
-> "亲爱的格兰特先生，"她写道，"来信收到。休已经去接你女儿了，但邮件因河水上涨而延误，他可能赶不到火车站那么早。我会尽我所能照顾她，也谢谢你答应为我的儿子们做的事。她一到我就通知你。我希望你能来牧场住一阵子。对你来说这比待在俱乐部里、没有一个朋友关心你要好得多。如果你什么时候想来住一段时间，希望你立刻告诉我。谨致谢意和良好祝愿。
-> "你忠实的，
-> "安妮特·戈登（Annette Gordon）"
+
+> 「亲爱的格兰特先生，」她写道，「来信收到。休已经去接你女儿了，但邮件因河水上涨而延误，他可能赶不到火车站那么早。我会尽我所能照顾她，也谢谢你答应为我的儿子们做的事。她一到我就通知你。我希望你能来牧场住一阵子。对你来说这比待在俱乐部里、没有一个朋友关心你要好得多。如果你什么时候想来住一段时间，希望你立刻告诉我。谨致谢意和良好祝愿。
+> 」你忠实的，
+> 「安妮特·戈登（Annette Gordon）」

@@ -26,15 +26,16 @@ Nevertheless, she gave the impression of belonging to some aristocracy, though n
 “Never mind, no mattaire! Have you not two rooms that communicate?”
 
 ===Chinese===
+
 “我方才说的，是三三楼。”矮墩墩的小个儿老太太说。
 
 “本店的客房设在二楼。”
 
-“我要住得高高的，灰尘么不要，亮光么要多。”男爵夫人解释道。
+“我要住得高高哒，灰尘哒不要，亮光哒要多。”男爵夫人解释道。
 
 “三楼没有套房，夫人。”
 
-“不要紧，没有关系的啦！两间相通的房间，你们不是有的吗？”
+“不要紧，没哒关系！两间相通哒房间，你们不是有哒吗？”
 
 ===Original===
 Nella consulted her books, rather awkwardly.
@@ -58,7 +59,8 @@ Nella consulted her books, rather awkwardly.
 At the moment Nella regarded the Baroness’s correction of her figures as a curious chance, but afterwards, when the Baroness had ascended in the lift, the thing struck her as somewhat strange. Perhaps the Baroness Zerlinski had stayed at the hotel before. For the sake of convenience an index of visitors to the hotel was kept and the index extended back for thirty years. Nella examined it, but it did not contain the name of Zerlinski. Then it was that Nella began to imagine, what had swiftly crossed her mind when first the Baroness presented herself at the bureau, that the features of the Baroness were remotely familiar to her. She thought, not that she had seen the old lady’s face before, but that she had seen somewhere, some time, a face of a similar cast. It occurred to Nella to look at the *Almanach de Gotha*﻿—that record of all the mazes of Continental blue blood; but the *Almanach de Gotha* made no reference to any barony of Zerlinski. Nella inquired where the Baroness meant to take lunch, and was informed that a table had been reserved for her in the dining-room, and she at once decided to lunch in the dining-room herself. Seated in a corner, half-hidden by a pillar, she could survey all the guests, and watch each group as it entered or left. Presently the Baroness appeared, dressed in black, with a tiny lace shawl, despite the June warmth; very stately, very quaint, and gently smiling. Nella observed her intently. The lady ate heartily, working without haste and without delay through the elaborate menu of the luncheon. Nella noticed that she had beautiful white teeth. Then a remarkable thing happened. A cream puff was served to the Baroness by way of sweets, and Nella was astonished to see the little lady remove the top, and with a spoon quietly take something from the interior which looked like a piece of folded paper. No one who had not been watching with the eye of a lynx would have noticed anything extraordinary in the action; indeed, the chances were nine hundred and ninety-nine to one that it would pass unheeded. But, unfortunately for the Baroness, it was the thousandth chance that happened. Nella jumped up, and walking over to the Baroness, said to her:
 
 ===Chinese===
-此刻，内拉只把男爵夫人纠正她的数字当作一桩古怪的巧事；可过后，等男爵夫人乘电梯上了楼，这桩事越琢磨越觉得蹊跷。说不定这位泽林斯基男爵夫人从前在本店住过。为着方便起见，饭店备有一册住客索引，一直向前追溯到三十年前。内拉翻检了一遍，里面并没有泽林斯基这个姓氏。正是在这个时候，内拉开始琢磨起一桩心事——男爵夫人头一遭在事务处露面时，便有个念头从她心头飞快掠过：这位夫人的容貌，她依稀在哪儿见过。她并不觉得自己见过这位老太太的脸，而是觉得不知在什么地方、不知在什么时候，见过一张轮廓相仿的脸。内拉想起来去查《哥达年鉴》（*Almanach de Gotha*）——那部记录欧陆蓝血世系千枝万蔓的典册；可《哥达年鉴》里寻不出任何泽林斯基男爵的封号。内拉打听男爵夫人打算在哪儿用午饭，回话说，餐厅里已经替她留好了座位；她当即决定自己也在餐厅吃午饭。坐在一个角落里，半个身子让柱子遮着，满堂宾客尽收眼底，哪一拨人进来、哪一拨人出去，都逃不过她的眼睛。不多时，男爵夫人出现了：一袭黑衣，肩上搭一条小小的蕾丝披肩，全然不顾六月的暑热；气派雍容，古趣盎然，脸上噙着淡淡的笑。内拉目不转睛地盯住她。老太太吃得津津有味，不慌不忙、一道不落，把午餐那副繁复的菜单逐一消受过去。内拉注意到，她生着一口漂亮的白牙。接着，一桩不同寻常的事发生了。甜食这道，端给男爵夫人的是一份奶油泡芙；内拉吃惊地看见这位小个子太太揭去泡芙的顶盖，用小勺从里头悄悄取出一样东西，看上去像一张折起来的纸。若不是拿山猫似的眼睛紧紧盯着，谁也不会从这个动作里看出半点异样；说实在的，这动作有九百九十九的把握会被人轻轻放过。可惜这位男爵夫人运数不济，偏偏应了那第一千回。内拉霍地站起身，走到男爵夫人跟前，对她说：
+
+此刻，内拉只把男爵夫人纠正她的数字当作一桩古怪的巧事；可过后，等男爵夫人乘电梯上了楼，这桩事越琢磨越觉得蹊跷。说不定这位泽林斯基男爵夫人从前在本店住过。为着方便起见，饭店备有一册住客索引，一直向前追溯到三十年前。内拉翻检了一遍，里面并没有泽林斯基这个姓氏。正是在这个时候，内拉开始琢磨起一桩心事——男爵夫人头一遭在事务处露面时，便有个念头从她心头飞快掠过：这位夫人的容貌，她依稀在哪儿见过。她并不觉得自己见过这位老太太的脸，而是觉得不知在什么地方、不知在什么时候，见过一张轮廓相仿的脸。内拉想起来去查《哥达年鉴》（*Almanach de Gotha*）——那部记录欧陆蓝血世系千枝万蔓的典册；可《哥达年鉴》里寻不出任何泽林斯基男爵的封号。内拉打听男爵夫人打算在哪儿用午饭，回话说，餐厅里已经替她留好了座位；她当即决定自己也在餐厅吃午饭。坐在一个角落里，半个身子让柱子遮着，满堂宾客尽收眼底，哪一拨人进来、哪一拨人出去，都逃不过她的眼睛。不多时，男爵夫人出现了：一袭黑衣，肩上搭一条小小的蕾丝披肩，全然不顾六月的暑热；气派雍容，古趣盎然，脸上噙着淡淡的笑。内拉目不转睛地盯住她。老太太吃得津津有味，不慌不忙、一道不落，把午餐那副繁复的菜单逐一消受过去。内拉注意到，她生着一口漂亮的白牙。接着，一桩不同寻常的事发生了。甜食这道，端给男爵夫人的是一份奶油泡芙；内拉吃惊地看见这位小个子太太揭去泡芙的顶盖，用小勺从里头悄悄取出一样东西，看上去像一张折起来的纸。若不是拿山猫似的眼睛紧紧盯着，谁也不会从这个动作里看出半点异样；说实在的，这动作有九百九十九比一的把握会被人轻轻放过。可惜这位男爵夫人运数不济，偏偏应了那第一千回。内拉霍地站起身，走到男爵夫人跟前，对她说：
 
 ===Original===
 “I’m afraid that the tart is not quite nice, your ladyship.”
@@ -74,9 +76,10 @@ Nella looked the Baroness full in the face. The piece of folded paper, to which 
 Nella departed. She had noticed one trifling thing besides the paper﻿—namely, that the Baroness could pronounce the English “th” sound if she chose.
 
 ===Chinese===
+
 “我怕是这份甜点不大新鲜，夫人。”
 
-“多谢，味道好极了。”男爵夫人冷冷地说；她脸上的笑已经收得干干净净。“你是什么人？我还当你是事务处个文书。”
+“多谢，味道好极了。”男爵夫人冷冷地说；她脸上的笑已经收得干干净净。“你是什么人？我还当你就是事务处哒文书。”
 
 “这家饭店是我父亲开的。我只是觉得，这份甜点里头有些不该有的东西。”
 
@@ -166,7 +169,8 @@ When the second steamer arrived Nella stood at the end of the gangway, close to 
 For some time the pursued vehicle kept well in front. It crossed the town nearly from end to end, and plunged into a maze of small streets far on the south side of the Kursaal. Then gradually Nella’s equipage began to overtake it. The first carriage stopped with a jerk before a tall dark house, and Miss Spencer emerged. Nella called to her driver to stop, but he, determined to be in at the death, was engaged in whipping his horse, and he completely ignored her commands. He drew up triumphantly at the tall dark house just at the moment when Miss Spencer disappeared into it. The other carriage drove away. Nella, uncertain what to do, stepped down from her carriage and gave the driver some money. At the same moment a man reopened the door of the house, which had closed on Miss Spencer.
 
 ===Chinese===
-被追的那辆马车，好一阵子始终遥遥领先。它几乎横穿全城，一头扎进库尔萨尔娱乐场（the Kursaal）以南远处的一团小街迷宫。渐渐地，内拉的车马开始追赶上来。头一辆马车猛地一停，停在一家高大阴暗的宅子门前，斯宾塞小姐下了车。内拉喊自己的车夫停车，偏偏他打定主意要亲眼看到猎物毙命的一刻，正忙着抽他的马，把她的号令全然当作耳旁风。他得意洋洋地停到那座高大阴暗的宅子门口，恰好赶上斯宾塞小姐闪身进去的那一刻。前头那辆马车随即驶离。内拉一时拿不定主意，从车上下来，赏了车夫几个钱。便在此时，那条方才吞下斯宾塞小姐的门重新开了，走出一个男人来。
+
+被追的那辆马车，好一阵子始终遥遥领先。它几乎横穿全城，一头扎进库尔萨尔娱乐场（the Kursaal）以南远处的一团小街迷宫。渐渐地，内拉的车马开始追赶上来。头一辆马车猛地一停，停在一家高大阴暗的宅子门前，斯宾塞小姐下了车。内拉喊自己的车夫停车，偏偏他打定主意要亲眼看到猎物毙命的一刻，正忙着抽他的马，把她的号令全然当作耳旁风。他得意洋洋地停到那座高大阴暗的宅子门口，恰好赶上斯宾塞小姐闪身进去的那一刻。前头那辆马车随即驶离。内拉一时拿不定主意，从车上下来，赏了车夫几个钱。便在此时，那扇方才吞下斯宾塞小姐的门重新开了，走出一个男人来。
 
 ===Original===
 “I want to see Miss Spencer,” said Nella impulsively. She couldn’t think of anything else to say.

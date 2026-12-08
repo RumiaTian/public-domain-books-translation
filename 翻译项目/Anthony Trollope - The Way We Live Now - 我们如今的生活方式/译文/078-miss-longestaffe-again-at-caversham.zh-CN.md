@@ -1,4 +1,4 @@
-## LXXVIII Miss Longestaffe Again at Caversham / 朗斯托夫小姐重返卡弗沙姆
+## LXXVIII Miss Longestaffe Again at Caversham / 朗斯托夫小姐重返卡弗舍姆
 ===Original===
 
 All this time Mr. Longestaffe was necessarily detained in London while the three ladies of his family were living forlornly at Caversham. He had taken his younger daughter home on the day after his visit to Lady Monogram, and in all his intercourse with her had spoken of her suggested marriage with Mr. Brehgert as a thing utterly out of the question. Georgiana had made one little fight for her independence at the Jermyn Street Hotel. “Indeed, papa, I think it’s very hard,” she said.
@@ -24,7 +24,7 @@ Then Mr. Longestaffe became so furious and loud, that he stopped her for that t
 
 ===Chinese===
 
-这一整段时间里，朗斯托夫先生身不由己地被绊在伦敦，家里三位女眷则孤零零地住在卡弗沙姆（Caversham）。去拜访莫诺格拉姆夫人的第二天，他便把小女儿带回了乡下老家；一路上凡是同她交谈，只要提及她打算嫁给布雷格特先生的事，他一概斥之为绝无可能。乔治安娜此前在杰明街旅馆（Jermyn Street Hotel）也曾为自己的主权抗争过一回。「说实在的，爸爸，我觉得这太不公平了，」她说道。
+这一整段时间里，朗斯托夫先生身不由己地被绊在伦敦，家里三位女眷则孤零零地住在卡弗舍姆（Caversham）。去拜访莫诺格拉姆夫人的第二天，他便把小女儿带回了乡下老家；一路上凡是同她交谈，只要提及她打算嫁给布雷格特先生的事，他一概斥之为绝无可能。乔治安娜此前在杰明街旅馆（Jermyn Street Hotel）也曾为自己的主权抗争过一回。「说实在的，爸爸，我觉得这太不公平了，」她说道。
 「什么不公平？我觉得世上不公平的事多了去了；可我也得忍着。」
 「您什么也帮不了我。」
 「什么也帮不了你！你难道没有安身的家宅、遮体的衣裳、出门坐的马车——还有想读就能读的书吗？你还指望什么？」
@@ -51,7 +51,7 @@ On the next morning before he started for Caversham he did see Mr. Brehgert; bu
 
 ===Chinese===
 
-次日动身前往卡弗沙姆之前，他确实见了布雷格特先生一面；可他对乔治安娜半个字也没透露那次会面，她也没胆量开口追问。在父亲面前，那个刺耳的名字没再被提起，可她同波莫娜夫人以及姐姐之间却上演了一出凄惨的戏码。朗斯托夫先生带着小女儿回到家时，那位可怜的母亲压根没下楼到大厅迎候自己的孩子——当天早晨她刚收到小女儿写来的关于那个犹太人的骇人噩耗。对于这消息，她当时尚未听见丈夫当面降罪，可这件事对波莫娜夫人的打击竟比对父亲还要沉重。朗斯托夫先生好歹还能当机立断，宣布这门亲事绝无可能、万万不容，甚至亲自出面去见那个犹太人以图拆散婚约。可怜的波莫娜夫人却在悲痛中束手无策。倘若乔治安娜执意嫁给一个犹太商人，她也拦不住。但她只觉家里若真出了这等事，于她而言简直如同天塌地陷。她这辈子再也抬不起头，再也踏不进社交场，再也无心赏玩她那些扑着白粉的男仆了。一旦女儿嫁了个犹太人，她只怕连邻居家耶尔德夫人（Mrs. Yeld）与赫普沃思夫人（Mrs. Hepworth）的面也不敢正眼瞧了。乔治安娜走进门厅，不见半个人影迎接，心里也怵着去见母亲。她先带着女仆回了自己房间，在屋里等着索菲娅过来。她坐着假装看女仆收拾行李，暗暗给自己鼓劲。她干吗要怕任何人？无论如何，她干吗要怕别的女人？在母亲和姐姐面前，她向来不是说一不二的吗？「哎呀，乔吉（Georgey），」索菲娅一进门便说道，「这真是天大的奇闻！」
+次日动身前往卡弗舍姆之前，他确实见了布雷格特先生一面；可他对乔治安娜半个字也没透露那次会面，她也没胆量开口追问。在父亲面前，那个刺耳的名字没再被提起，可她同波莫娜夫人以及姐姐之间却上演了一出凄惨的戏码。朗斯托夫先生带着小女儿回到家时，那位可怜的母亲压根没下楼到大厅迎候自己的孩子——当天早晨她刚收到小女儿写来的关于那个犹太人的骇人噩耗。对于这消息，她当时尚未听见丈夫当面降罪，可这件事对波莫娜夫人的打击竟比对父亲还要沉重。朗斯托夫先生好歹还能当机立断，宣布这门亲事绝无可能、万万不容，甚至亲自出面去见那个犹太人以图拆散婚约。可怜的波莫娜夫人却在悲痛中束手无策。倘若乔治安娜执意嫁给一个犹太商人，她也拦不住。但她只觉家里若真出了这等事，于她而言简直如同天塌地陷。她这辈子再也抬不起头，再也踏不进社交场，再也无心赏玩她那些扑着白粉的男仆了。一旦女儿嫁了个犹太人，她只怕连邻居家耶尔德夫人（Mrs. Yeld）与赫普沃思夫人（Mrs. Hepworth）的面也不敢正眼瞧了。乔治安娜走进门厅，不见半个人影迎接，心里也怵着去见母亲。她先带着女仆回了自己房间，在屋里等着索菲娅过来。她坐着假装看女仆收拾行李，暗暗给自己鼓劲。她干吗要怕任何人？无论如何，她干吗要怕别的女人？在母亲和姐姐面前，她向来不是说一不二的吗？「哎呀，乔吉（Georgey），」索菲娅一进门便说道，「这真是天大的奇闻！」
 
 ===Original===
 
@@ -126,7 +126,7 @@ Her second evening was worse even than the first. When Mr. Longestaffe was not 
 
 ===Chinese===
 
-次日父亲回了伦敦，家里又只剩下三位女眷。惠茨特布尔家的婚礼正紧锣密鼓地筹备着。裁制礼服、给亚麻织品绣记号、商议各项细节——凡此种种，乔治安娜一概被排斥在外。那位如愿以偿的新郎官过来吃午饭，全家上下把他捧得像惠茨特布尔家世代在伦敦养着阔宅似的。索菲（Sophy）得意洋洋、满面春风，派头大得叫人实在看不下去。卡弗沙姆上下对她全都刮目相看、另眼相待。可图德拉姆庄园满打满算每年也就两千英镑进账，顶天了也就这么些；——况且家里还有两个未嫁的小姑子呢！波莫娜夫人每回瞧见小女儿都要半歇斯底里地发作一番，按她自己的方式成了一位压得人喘不过气的母亲。天哪；——布雷格特先生那两处宅子，当真值得忍受这一切吗？一股对行将失去之物的强烈追悔涌上她的心头。就连她昔日痛恨无比的卡弗沙姆——那个从前人人敬她几分、也怵她几分的卡弗沙姆——如今眼看要永远失去，竟也显出无限迷人的魅力。从前她向来以家里头号人物自居——甚至压过父亲一头；——可眼下她分明沦为了最末等的角色。
+次日父亲回了伦敦，家里又只剩下三位女眷。惠茨特布尔家的婚礼正紧锣密鼓地筹备着。裁制礼服、给亚麻织品绣记号、商议各项细节——凡此种种，乔治安娜一概被排斥在外。那位如愿以偿的新郎官过来吃午饭，全家上下把他捧得像惠茨特布尔家世代在伦敦养着阔宅似的。索菲（Sophy）得意洋洋、满面春风，派头大得叫人实在看不下去。卡弗舍姆上下对她全都刮目相看、另眼相待。可图德拉姆庄园满打满算每年也就两千英镑进账，顶天了也就这么些；——况且家里还有两个未嫁的小姑子呢！波莫娜夫人每回瞧见小女儿都要半歇斯底里地发作一番，按她自己的方式成了一位压得人喘不过气的母亲。天哪；——布雷格特先生那两处宅子，当真值得忍受这一切吗？一股对行将失去之物的强烈追悔涌上她的心头。就连她昔日痛恨无比的卡弗舍姆——那个从前人人敬她几分、也怵她几分的卡弗舍姆——如今眼看要永远失去，竟也显出无限迷人的魅力。从前她向来以家里头号人物自居——甚至压过父亲一头；——可眼下她分明沦为了最末等的角色。
 第二个晚上比头一晚更难熬。只要朗斯托夫先生不在家，女眷们便常待在书房与餐厅之间一间狭小昏暗的起居室里，而这天晚上，「一家人」竟只剩下乔治安娜孤零零一个。夜里她走上楼，把姐姐叫到走廊里，逼问她干吗这么冷落自己。「可怜的妈妈病得很重，」索菲说。
 「要是拿我当这样对待，我可忍不下去，」乔治安娜说，「我干脆找个地方躲出去算了。」
 「这叫我有什么法子，乔吉？全是你自己惹出来的。你早该料到自己这么干是要跟咱们断绝来往的。」
@@ -154,7 +154,7 @@ And so Dolly had said that she ought to be locked up! She’d like to see somebo
 > 敬爱您的，
 > A·朗斯托夫
 
-多利写来的信向来叫父亲火冒三丈，因为信虽短，里头却总少不了指点教训的口吻，活像老子训儿子，全不像儿子写给老子。这封信自然没受待见。然而这位一家之主还是觉着不妨拿它派上用场，特意寄回卡弗沙姆，好拿给那个忤逆不孝的女儿瞧瞧。
+多利写来的信向来叫父亲火冒三丈，因为信虽短，里头却总少不了指点教训的口吻，活像老子训儿子，全不像儿子写给老子。这封信自然没受待见。然而这位一家之主还是觉着不妨拿它派上用场，特意寄回卡弗舍姆，好拿给那个忤逆不孝的女儿瞧瞧。
 多利竟敢说该把她锁起来！她倒想见识见识谁敢动她一根汗毛！刚读完哥哥这封信，她当着姐姐的面一把将信撕成碎纸片扔在地上。「妈妈怎么能虚伪到这步田地，假装在乎多利放什么屁？谁不知道他是个白痴？爸爸居然还稀罕把这玩意儿寄回来给我看！好吧，经过这遭，我倒真不在乎爸爸要干什么了。」
 「我倒看不出多利凭什么不能跟旁人一样发表看法，」索菲说。
 「跟乔治·惠茨特布尔一样吗？要论蠢劲儿，他俩倒是不相上下。不过多利好歹还多长了点世面。」
@@ -167,5 +167,5 @@ But it is very difficult for a young lady to have done with her family! A young 
 That day also passed away with ineffable tedium. At one time she was so beaten down by ennui that she almost offered her assistance to her sister in reference to the wedding garments. In spite of the very bitter words which had been spoken in the morning she would have done so had Sophy afforded her the slightest opportunity. But Sophy was heartlessly cruel in her indifference. In her younger days she had had her bad things, and now﻿—with George Whitstable by her side﻿—she meant to have good things, the goodness of which was infinitely enhanced by the badness of her sister’s things. She had been so greatly despised that the charm of despising again was irresistible. And she was able to reconcile her cruelty to her conscience by telling herself that duty required her to show implacable resistance to such a marriage as this which her sister contemplated. Therefore Georgiana dragged out another day, not in the least knowing what was to be her fate.
 ===Chinese===
 
-然而一位年轻淑女想要同家人「一刀两断」，谈何容易！年轻男子可以闯荡四方，可以葬身大海，也可以二十年后回来认领家产。年轻男子可以伸手讨要生活费，几乎理所当然有权独自生活。雄鸟长大了本就该飞离老巢。可大家闺秀却偏偏非得依附父亲不可，直到她嫁得一位夫婿。眼下乔吉要想同卡弗沙姆这一家子彻底「一刀两断」，唯一的出路便是把终身托付给布雷格特先生；可偏偏就在此时，她连布雷格特先生究竟还算不算自己是她的未婚夫都一无所知。
+然而一位年轻淑女想要同家人「一刀两断」，谈何容易！年轻男子可以闯荡四方，可以葬身大海，也可以二十年后回来认领家产。年轻男子可以伸手讨要生活费，几乎理所当然有权独自生活。雄鸟长大了本就该飞离老巢。可大家闺秀却偏偏非得依附父亲不可，直到她嫁得一位夫婿。眼下乔吉要想同卡弗舍姆这一家子彻底「一刀两断」，唯一的出路便是把终身托付给布雷格特先生；可偏偏就在此时，她连布雷格特先生究竟还算不算自己是她的未婚夫都一无所知。
 这一天又在百无聊赖的煎熬中磨蹭过去了。有那么一阵子，她被孤寂无聊折磨得几乎快投降，差点主动开口去帮姐姐打理婚礼衣裳。尽管早间刚吵过那么狠的一架，只要索菲稍微给个台阶，她也就顺坡下了。可索菲偏偏冷酷无情、毫不动容。年轻那会儿她没少受过气，如今——有乔治·惠茨特布尔撑腰在侧——她打定主意要好好享享福，而妹妹眼下的倒霉落魄更把她这份福气衬托得无比甜蜜。她曾被人狠狠轻贱过，如今这反过来轻贱别人的快感实在叫她欲罢不能。况且她还能拿冠冕堂皇的道理安抚自己的良心：面对妹妹妄想缔结的这门荒唐婚事，她义不容辞必须拿出铁石心肠坚决抵制。于是乔治安娜就这么又硬生生熬过了一天，对自己未来的命运究竟如何仍旧茫然无知。

@@ -33,11 +33,12 @@ Death levelled all, erased everything.
 
 When Marie Antoinette mounted the guillotine she had forgotten that for six weeks she practically lived day and night in the immediate companionship of a set of degraded soldiery.
 ===Chinese===
+
 女人、男人、孩子——全都驱作一堆关在一起，关上一天，或许两天，再搭上个把夜晚；随后死亡便会来勾销那些细碎的烦扰，勾销这腌臜的共居在女人脸上惹起的红晕。
 
 死亡抹平一切，勾销一切。
 
-玛丽·安托瓦内特登上断头台的时候，早已忘却：整整六个星期，她实际上日夜同一伙堕落下流的兵厮守在一处。
+玛丽·安托瓦内特登上断头台的时候，早已忘却：整整六个星期，她实际上日夜同一伙堕落下流的士兵厮守在一处。
 
 ===Original===
 Juliette, as she marched through the streets between two men of the National Guard, and followed by Merlin, was hooted and jeered at, insulted, pelted with mud. One woman tried to push past the soldiers, and to strike her in the face—a woman! not thirty!—and who was dragging a pale, squalid little boy by the hand.
@@ -46,9 +47,10 @@ Juliette, as she marched through the streets between two men of the National Gua
 
 The soldiers laughed, and improved the occasion with another insulting jest. Even Merlin forgot his vexation, delighted at the incident.
 ===Chinese===
+
 朱丽叶特由两名国民自卫军士兵一左一右押着走过街道，身后跟着梅尔兰；人们向她发出嘘声、恣意嘲骂，侮辱她，朝她掷烂泥。一个女人试图从士兵身边挤过去打她的脸——一个女人！还不到三十岁！——手里还拖着一个面色灰败、衣衫龌龊的小男孩。
 
-「*Crache donc sur l’aristo, voyons!*（来，朝这贵族吐口唾沫呀！）」士兵们把她粗鲁地推到一旁时，这女人对自己那一小团可怜巴巴的血肉这样说道。于是那孩子便折磨起自己干渴的小嘴，好遵从母命，去玷污、去唾污一个美丽无辜的姑娘。
+「*Crache donc sur l'aristo, voyons!*（来，朝这贵族吐口唾沫呀！）」士兵们把她粗鲁地推到一旁时，这女人对自己那一小团可怜巴巴的血肉这样说道。于是那孩子便折磨起自己干渴的小嘴，好遵从母命，去玷污、去唾污一个美丽无辜的姑娘。
 
 士兵们放声大笑，乘兴又编了一句侮辱的俏皮话。连梅尔兰也忘了满腹的懊恼，为这场热闹乐不可支。
 

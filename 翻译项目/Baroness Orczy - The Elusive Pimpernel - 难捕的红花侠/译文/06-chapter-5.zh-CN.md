@@ -104,7 +104,8 @@ The gaily-dressed group was breaking up. Juliette and Paul Déroulède were only
 For one moment Marguerite caught her husband’s eye. No one was within earshot.
 
 ===Chinese===
-这一群衣着鲜丽的人便散了伙。朱丽叶特和保罗·德鲁莱德（Paul Déroulède）正求之不得，挽起臂膀一同遛达去了；而安德鲁·福弗克斯爵士（Sir Andrew Ffoulkes）照旧寸步不离地随侍着他那位年轻的妻子。
+
+这一群衣着鲜丽的人便散了伙。朱丽叶特和保罗·德鲁莱德（Paul Déroulède）正求之不得，挽起臂膀一同遛达去了；而安德鲁·福法克斯爵士（Sir Andrew Ffoulkes）照旧寸步不离地随侍着他那位年轻的妻子。
 
 有那么一瞬，玛格丽特和丈夫目光相接。四近无人，谁也听不见他们说话。
 
@@ -126,6 +127,7 @@ For one moment Marguerite caught her husband’s eye. No one was within earshot.
 “I could not, dear. I arrived at my lodgings in town, looking a disgusting object.﻿ ﻿… I could not appear before you until I had washed some of the French mud from off my person. Then His Royal Highness demanded my presence. He wanted news of the Duchesse de Verneuil, whom I had the honour of escorting over from France. By the time I had told him all that he wished to hear, there was no chance of finding you at home, and I thought I should see you here.”
 
 ===Chinese===
+
 「珀西。」她说。
 
 「哎，亲爱的。」
@@ -140,7 +142,7 @@ For one moment Marguerite caught her husband’s eye. No one was within earshot.
 
 「为什么不早些告诉我？」
 
-「没法子呀，亲爱的。我回到城里的寓所时，那副模样简直不堪入目。……我总得先洗去身上沾的一些法兰西泥巴，才好来见你。接着亲王殿下又召见我，他要打听韦尔讷伊公爵夫人（Duchesse de Verneuil）的消息——我有幸护送她渡海离开了法兰西。等我把他想听的一古脑儿说完，再要在家中寻到你已是没有指望了，我便想着，在这儿准能见着你。
+「没法子呀，亲爱的。我回到城里的寓所时，那副模样简直不堪入目。……我总得先洗去身上沾的一些法兰西泥巴，才好来见你。接着亲王殿下又召见我，他要打听韦尔讷伊公爵夫人（Duchesse de Verneuil）的消息——我有幸护送她渡海离开了法兰西。等我把他想听的一古脑儿说完，再要在家中寻到你已是没有指望了，我便想着，在这儿准能见着你。」
 
 ===Original===
 Marguerite said nothing for a moment, but her foot impatiently tapped the ground, and her fingers were fidgeting with the gold fringe of her scarf. The look of joy, of exquisite happiness, seemed to have suddenly vanished from her face; there was a deep furrow between her brows.
@@ -200,6 +202,7 @@ It was but a momentary stiffening of the whole powerful frame, an instant’s fl
 “When your ladyship has ceased to be the most admired woman in Europe, namely, when I am in my grave.”
 
 ===Chinese===
+
 那不过是雄健身躯的一霎绷紧，是深藏在那副讳莫如深的灵魂里的主宰激情的一瞬闪现。随后他重又转向她，脸上僵硬的线条松弛下来，绽出一阵愉快的笑；他以最讲究、最谦恭的一鞠，把她的一只手握进自己手中，将她的指尖举到唇边，这才对她的问题给出了答案：
 
-「待到夫人不再是全欧洲最受人仰慕的女人那一天——换句话说，待到我躺进攻墓里去的那一天。」
+「待到夫人不再是全欧洲最受人仰慕的女人那一天——换句话说，待到我躺进坟墓里去的那一天。」

@@ -110,7 +110,8 @@ It was all very well in the *Republic*, the ideal State, to be bold and declare 
 Lame conclusion! Impotent compromise! How little applicable, at all events, to our Commonwealth! though, to be sure (you may say) we possess a relic of it in His Majesty's Licenser of Plays. As you know, there has been so much heated talk of late over the composition of the County Magistracy; yet I give you a countryman's word, Sir, that I have heard many names proposed for the Commission of the Peace, and on many grounds, but never one on the ground that its owner had a conservative taste in verse!
 
 ===Chinese===
-多么跛弱的结论！多么无能的妥协！无论如何，它对我们的国家是多么不适用！尽管（你们也许会说）我们毕竟还保有它的一件遗存，那就是国王陛下的戏剧许可官。诸位知道，近来关于郡治安法官团的人选已有过许多激烈的议论；但先生，我以一个乡下人的名义向您担保：我听过许多名字被提名进入治安委员会，理由也各式各样，却从来没有任何一条理由是：此君趣味保守，恪守诗的正统！
+
+多么跛弱的结论！多么无能的妥协！无论如何，它对我们的国家是多么不适用！尽管（你们也许会说）我们毕竟还保有它的一件遗存，那就是国王陛下的戏剧许可官。诸位知道，近来关于郡治安法官团的人选已有过许多激烈的议论；但先生，我以乡下人的信用向您担保：我听过许多名字被提名进入治安委员会，理由也各式各样，却从来没有任何一条理由是：此君趣味保守，恪守诗的正统！
 
 ===Original===
 Nevertheless, as Plato saw, we must deal with these poets somehow. It is possible (though not, I think, likely) that in the ideal State there would be no Literature, as it is certain there would be no professors of it; but since its invention men have never been able to rid themselves of it for any length of time. *Tamen usque recurrit.* They may forbid Apollo, but still he comes leading his choir, the Nine:—
@@ -770,7 +771,8 @@ In the life of Benvenuto Cellini you will find this passage worth your pondering
 I may not live to see the doctors and scholars of this University thus employing the Long Vacation; as perhaps we shall wait some time for another Perseus to excite them to it. But I do ask you to consider that the Perseus was not entirely cause nor the sonnets entirely effect; that the age when men are eager about great work is the age when great work gets itself done; nor need it disturb us that most of the sonnets were, likely enough, very bad ones—in Charles Lamb’s phrase, very like what Petrarch might have written if Petrarch had been born a fool. It is the impetus that I ask of you: the will to try.
 
 ===Chinese===
-我未必活得到看见本大学的博士与学者们这样度过暑假（Long Vacation）；我们或许还得等上一阵，才能等到另一尊珀尔修斯来激发他们。但我确实要请你们思量：珀尔修斯不全是原因，十四行诗也不全是结果；人们热切关注伟大作品的时代，正是伟大作品得以成就的时代；而那些十四行诗大半多半很糟，也不必搅扰我们——用查尔斯·兰姆（Charles Lamb）的话说，很可能非常像彼特拉克（Petrarch）倘若生而为傻子所会写出的东西。我向你们要求的正是那股冲力：去尝试的意志。
+
+我未必活得到看见本大学的博士与学者们这样度过暑假（Long Vacation）；我们或许还得等上一阵，才能等到另一尊珀尔修斯来激发他们。但我确实要请你们思量：珀尔修斯不全是原因，十四行诗也不全是结果；人们热切关注伟大作品的时代，正是伟大作品得以成就的时代；而那些十四行诗大半很可能很糟，也不必搅扰我们——用查尔斯·兰姆（Charles Lamb）的话说，很可能非常像彼特拉克（Petrarch）倘若生而为傻子所会写出的东西。我向你们要求的正是那股冲力：去尝试的意志。
 
 ===Original===
 Lastly, Gentlemen, do not set me down as one who girds at your preoccupation, up here, with bodily games; for, indeed, I hold “gymnastic” to be necessary as “music” (using both words in the Greek sense) for the training of such youths as we desire to send forth from Cambridge. But I plead that they should be balanced, as they were in the perfect young knight with whose words I will conclude today:—
@@ -914,7 +916,8 @@ Thus with Verse the written (or printed) word has pretty thoroughly ousted the s
 Let me help your sense of this change, by a further illustration. Burke, as we know, was never shy of declaiming—even of declaiming in a torrent—when he stood up to speak: but almost as little was he shy of it when he sat down to write. If you turn to his “Letters on a Regicide Peace”—no raw compositions, but penned in his latter days and closing, or almost closing, upon that tenderest of farewells to his country—
 
 ===Chinese===
-让我再举一例，帮助你们体会这一变化。如我们所知，伯克站起来说话时从不怯于高谈阔论——甚至不怯于洪流般的铺陈：而他坐下来写作时，也几乎同样不怯于此。你们若翻开他的《论弑君者和平的书信》（Letters on a Regicide Peace）——那并非早年的生涩之作，而是晚年手笔，末尾差不多正收束在他对祖国最柔情的一次道别上——
+
+让我再举一例，帮助你们体会这一变化。如我们所知，伯克站起来说话时从不怯于高谈阔论——甚至不怯于洪流般的铺陈：而他坐下来写作时，也几乎同样不怯于此。你们若翻开他的《论弑君者和平的书信》（Letters on the Regicide Peace）——那并非早年的生涩之作，而是晚年手笔，末尾差不多正收束在他对祖国最柔情的一次道别上——
 
 ===Original===
 > In this good old House, where everything at least is well aired, I shall be content to put up my fatigued horses and here take a bed for the long night that begins to darken upon me—
@@ -1238,7 +1241,8 @@ But you will ask, “*Why* should verse and prose employ diction so different? *
 The answer is fairly simple. Literature (once more) is a record of memorable speech; it preserves in words a record of such thoughts or of such deeds as we deem worth preserving. Now if you will imagine yourself a very primitive man, lacking paper or parchment; or a slightly less primitive, but very poor, man to whom the price of parchment and ink is prohibitive; you have two ways of going to work. You can carve your words upon trees or stones (a laborious process) or you can commit them to memory and carry them about in your head; which is cheaper and handier. For an illustration, you find it useful, anticipating the tax-collector, to know how many days there are in the current month. But further you find it a nuisance and a ruinous waste of time to run off to the tribal tree or monolith whenever the calculation comes up; so you invent a formula, and you cast that formula into *verse* for the simple reason that verse, with its tags, alliterations, beat of syllables, jingle of rhymes (however your tribe has chosen to invent it), has a knack, not possessed by prose, of sticking in your head. You do not say, “Quick thy tablets, memory! Let me see—January has 31 days, February 28 days, March 31 days, April 30 days.” You invent a verse:—
 
 ===Chinese===
-答案相当简单。文学（再说一遍）是对值得纪念的言辞的记录；它以文字保存我们认为值得保存的那些思想或事迹。现在，倘若你们肯设想自己是一个很原始的人，没有纸，也没有羊皮纸；或者一个稍不原始、却穷得厉害的人，羊皮纸和墨水的价钱贵得叫他不敢问津；那么行起事来，路子有两条。你可以把话刻在树上或石头上（一道费工的工序），也可以把它们托付给记忆、顶在脑袋里随身携带；这更便宜，也更顺手。举个例子：赶在税吏前头，先知道本月有多少天，对你是有用的。可你再进一步又发现，每逢这桩计算冒头，便得跑去部落的那棵树或那块独石跟前，既惹人厌烦，又旷时废日得厉害；于是你发明一个程式，又把这程式铸成*韵文*——理由简单得很：诗，凭着它的口头搭子、头韵、音节的拍子、韵脚的叮当（任凭你的部落发明的是哪一样），自有一股散文所无的巧劲，能牢牢粘在你的脑袋里。你不会说：「记忆，快取你的蜡板来！让我想想——一月有 31 天，二月 28 天，三月 31 天，四月 30 天。」你会发明一首诗：——
+
+答案相当简单。文学（再说一遍）是对值得纪念的言辞的记录；它以文字保存我们认为值得保存的那些思想或事迹。现在，倘若你们肯设想自己是一个很原始的人，没有纸，也没有羊皮纸；或者一个稍不原始、却穷得厉害的人，羊皮纸和墨水的价钱贵得叫他不敢问津；那么行起事来，路子有两条。你可以把话刻在树上或石头上（一道费工的工序），也可以把它们托付给记忆、顶在脑袋里随身携带；这更便宜，也更顺手。举个例子：赶在税吏前头，先知道本月有多少天，对你是有用的。可你再进一步又发现，每逢这桩计算冒头，便得跑去部落的那棵树或那块独石跟前，既惹人厌烦，又旷时废日得厉害；于是你发明一个程式，又把这程式铸成*韵文*——理由简单得很：诗，凭着它的套语、头韵、音节的拍子、韵脚的叮当（任凭你的部落发明的是哪一样），自有一股散文所无的巧劲，能牢牢粘在你的脑袋里。你不会说：「记忆，快取你的蜡板来！让我想想——一月有 31 天，二月 28 天，三月 31 天，四月 30 天。」你会发明一首诗：——
 
 ===Original===
 > Thirty days hath September,
@@ -1715,7 +1719,8 @@ Here, I grant, are no repetitions, no inversions. The sentences, though metrical
 > Since all the evil in the world consists in the disagreeing between the object and the appetite, as when a man hath what he desires not, or desires what he hath not, or desires amiss, he that compares his spirit to the present accident hath variety of instance for his virtue, but none to trouble him, because his desires enlarge not beyond his present fortune: and a wise man is placed in a variety of chances, like the nave or centre of a wheel in the midst of all the circumvolutions and changes of posture, without violence or change, save that it turns gently in compliance with its changed parts, and is indifferent which part is up, and which is down; for there is some virtue or other to be exercised whatever happens—either patience or thanksgiving, love or fear, moderation or humility, charity or contentedness.
 
 ===Chinese===
-> 世间的恶，既然全在于对象与欲求之不合——譬如一个人有他所不愿要的，或求他所没有的，或求非其所应求——那么，凡能把自己的心境比照当下际遇的人，便有种种机缘修习他的德性，却没有一桩能搅扰他，因为他的欲望并不扩张到眼前的际遇之外：智者置身于种种变数之间，恰似车轮的毂，即轮之中心，任周遭一切回旋转动、姿势翻变，它自安然无恙，只顺着变动的诸辐轻轻转动，至于哪一侧重上去、哪一侧落下来，它漠无所系；因为无论发生什么，总有这样那样的德性可以操练——或是忍耐，或是感恩，或是爱，或是敬畏，或是节制，或是谦卑，或是慈善，或是知足。
+
+> 世间的恶，既然全在于对象与欲求之不合——譬如一个人有他所不愿要的，或求他所没有的，或求非其所应求——那么，凡能把自己的心境比照当下际遇的人，便有种种机缘修习他的德性，却没有一桩能搅扰他，因为他的欲望并不扩张到眼前的际遇之外：智者置身于种种变数之间，恰似车轮的毂，即轮之中心，任周遭一切回旋转动、姿势翻变，它自安然无恙，只顺着变动的诸辐轻轻转动，至于哪一侧转上去、哪一侧落下来，它漠无所系；因为无论发生什么，总有这样那样的德性可以操练——或是忍耐，或是感恩，或是爱，或是敬畏，或是节制，或是谦卑，或是慈善，或是知足。
 
 ===Original===
 Or, take this from Samuel Johnson:—
@@ -1778,9 +1783,8 @@ There you have a passage of felicitous prose culminating in a stanza of trite an
 —which is even worse rubbish, and yet a step upwards in emotion because Venator actually sings it to music. “Ay marry, sir, this is music indeed,” approves Brother Peter; “this cheers the heart.”
 
 ===Chinese===
-——这更是等而下之的破烂，可在情感上却是往上迈了一步，因为维纳托（Venator）当真要配着乐唱它。「哎，对啦，先生，这才叫音乐呢，」彼得兄弟（Brother Peter）赞许道；「这才叫提神。」
 
----
+——这更是等而下之的破烂，可在情感上却是往上迈了一步，因为维纳托（Venator）当真要配着乐唱它。「哎，对啦，先生，这才叫音乐呢，」彼得兄弟（Brother Peter）赞许道；「这才叫提神。」
 
 ===Original===
 In this and the preceding lecture, Gentlemen, I have enforced at some length the opinion that to understand the many essential differences between verse and prose we must constantly bear in mind that verse, being metrical, keeps the character originally imposed on it by musical accompaniment and must always, however far the remove, be referred back to its origin and to the emotion which music excites.
@@ -2444,7 +2448,8 @@ Here again is a string, a concatenation﻿—say, rather, a tiara﻿—of gems o
 Well, the Chinese have given it up, poor fellows! and are asking the Christians﻿—as today’s newspapers inform us﻿—to pray for them. Do you wonder? But that is, or was, the Chinese “viewpoint,”﻿—and what a willow-pattern viewpoint! Observe its delicacy. It does not venture to interest or be interesting; merely “to be not without interest.” But it does “venture to illustrate incidents”﻿—which, for a viewpoint, is brave enough: and this illustration “is suggestive of something more than an academic attempt to explain an unpleasant aspect of things which, if allowed to materialise, might suddenly culminate.” What materialises? The unpleasant aspect? or the things? Grammar says the “things,” “things which if allowed to materialise.” But things are materialised already, and as a condition of their being things. It must be the aspect, then, that materialises. But, if so, it is also the aspect that culminates, and an aspect, however unpleasant, can hardly do that, or at worst cannot culminate in anything resembling the Chang-Sha riots.﻿ ﻿… I give it up.
 
 ===Chinese===
-唉，中国人已经放弃啦，可怜的人们！而且——今日报纸如此见告——正在请求基督徒为他们祈祷。你们奇怪吗？但这便是，或者说曾是，中国的「观点」——何等柳纹瓷式（willow-pattern）的观点！请留意它的纤巧。它不敢斗胆去引人兴趣、或使自己有趣；只敢「不无趣味」（to be not without interest）。但它确实「斗胆举例说明若干事件」——就一个观点而言，这算是够勇敢的了：而这举例说明，「暗示了某种不止于学理尝试的东西，用以解释事物之一个不愉快的方面；此一方面倘听任其成形，或会遽然臻于」。是什么成形（materialise）？是那不愉快的方面？还是那些事物？语法规矩说，是「事物」，「那些事物，倘听任其成形」。可事物早已经成形了，而且是以其身为事物为前提的。那么，成形的必定是那个方面了。但倘若如此，遽然臻于顶点的也是那个方面；而一个方面，无论多么不愉快，很难干得了这个，或者退一万步说，也臻不出任何与长沙骚乱相似的东西来。  ……我放弃。
+
+唉，中国人已经放弃啦，可怜的人们！而且——今日报纸如此见告——正在请求基督徒为他们祈祷。你们奇怪吗？但这便是，或者说曾是，中国的「观点」——何等柳纹瓷式（willow-pattern）的观点！请留意它的纤巧。它不敢斗胆去引人兴趣、或使自己有趣；只敢「不无趣味」（to be not without interest）。但它确实「斗胆举例说明若干事件」——就一个观点而言，这算是够勇敢的了：而这举例说明，「暗示了某种不止于学理尝试的东西，用以解释事物之一个不愉快的方面；此一方面倘听任其成形，或会遽然臻于」。是什么成形（materialise）？是那不愉快的方面？还是那些事物？语法规矩说，是「事物」，「那些事物，倘听任其成形」。可事物早已经成形了，而且是以其身为事物为前提的。那么，成形的必定是那个方面了。但倘若如此，遽然臻于顶点的也是那个方面；而一个方面，无论多么不愉快，很难干得了这个，或者退一万步说，也臻不出任何与长沙骚乱相似的东西来。……我放弃。
 
 ===Original===
 Let us turn to another trick of Jargon: the trick of Elegant Variation, so rampant in the Sporting Press that there, without needing to attend these lectures, the undergraduate detects it for laughter:﻿—
@@ -2540,7 +2545,8 @@ But let us close our *florilegium* and attempt to illustrate Jargon by the conve
 > To be, or the contrary? Whether the former or the latter be preferable would seem to admit of some difference of opinion; the answer in the present case being of an affirmative or of a negative character according as to whether one elects on the one hand to mentally suffer the disfavour of fortune, albeit in an extreme degree, or on the other to boldly envisage adverse conditions in the prospect of eventually bringing them to a conclusion. The condition of sleep is similar to, if not indistinguishable from, that of death; and with the addition of finality the former might be considered identical with the latter: so that in this connection it might be argued with regard to sleep that, could the addition be effected, a termination would be put to the endurance of a multiplicity of inconveniences, not to mention a number of downright evils incidental to our fallen humanity, and thus a consummation achieved of a most gratifying nature.
 
 ===Chinese===
-> 生存，抑或相反？前者与后者孰为可取，似可容许有若干意见之分歧；就目前情形而论，答复具有肯定或否定之性质，须视当事人系选择一方面在精神上承受命运之失宠（ albeit 达于极端之程度），抑或另一方面大胆设想种种不利之条件、以期终将上述条件引至终结而定。睡眠之状态，如非与死亡无从分辨，亦与之相似；且若附加终局性一项，前者或可被认为与后者同一：故就此关联而言，或可就睡眠提出如下主张：倘上述附加能够实现，则对为数众多之种种不便之忍受将告终止，更遑论若干直截了当之罪恶——凡此皆为我堕落之人性所固有——并从而达成一项性质上至为可喜之圆满。
+
+> 生存，抑或相反？前者与后者孰为可取，似可容许有若干意见之分歧；就目前情形而论，答复具有肯定或否定之性质，须视当事人系选择一方面在精神上承受命运之失宠（虽则达于极端之程度），抑或另一方面大胆设想种种不利之条件、以期终将上述条件引至终结而定。睡眠之状态，如非与死亡无从分辨，亦与之相似；且若附加终局性一项，前者或可被认为与后者同一：故就此关联而言，或可就睡眠提出如下主张：倘上述附加能够实现，则对为数众多之种种不便之忍受将告终止，更遑论若干直截了当之罪恶——凡此皆为我堕落之人性所固有——并从而达成一项性质上至为可喜之圆满。
 
 ===Original===
 That is Jargon: and to write Jargon is to be perpetually shuffling around in the fog and cotton-wool of abstract terms; to be forever hearkening, like Ibsen’s Peer Gynt, to the voice of the Boyg exhorting you to circumvent the difficulty, to beat the air because it is easier than to flesh your sword in the thing. The first virtue, the touchstone of a masculine style, is its use of the active verb and the concrete noun. When you write in the active voice, “They gave him a silver teapot,” you write as a man. When you write “He was made the recipient of a silver teapot,” you write jargon. But at the beginning set even higher store on the concrete noun. Somebody﻿—I think it was FitzGerald﻿—once posited the question, “What would have become of Christianity if Jeremy Bentham had had the writing of the Parables?” Without pursuing that dreadful enquiry I ask you to note how carefully the Parables﻿—those exquisite short stories﻿—speak only of “things which you can touch and see”﻿—“A sower went forth to sow,” “The kingdom of heaven is like unto leaven, which a woman took,”﻿—and not the Parables only, but the Sermon on the Mount and almost every verse of the Gospel. The Gospel does not, like my young essayist, fear to repeat a word, if the word be good. The Gospel says “Render unto Caesar the things that are Caesar’s”﻿—not “Render unto Caesar the things that appertain to that potentate.” The Gospel does not say “Consider the growth of the lilies,” or even “Consider how the lilies grow.” It says, “Consider the lilies, how they grow.”
@@ -3048,9 +3054,8 @@ Let us make a leap in time and contrast this with Tyndale and the translators of
 There you have something clean beyond what Malory or Berners could compass: there you have a different kind of high moment—a high moment of philosophising: there you have emotion impregnated with thought. It was necessary that our English verse even after Chaucer, our English prose after Malory and Berners, should overcome this most difficult gap (which stands for a real intellectual difference) if it aspired to be what today it is—a language of the first class, comparable with Greek and certainly no whit inferior to Latin or French.
 
 ===Chinese===
-这里你们所见的，已全然超出马洛礼或伯纳斯所能达到的范围：这是一种不同种类的高昂时刻——一种哲思的高昂时刻：这里是浸透了思想的情感。我们的英语诗即便在乔叟（Chaucer）之后、我们的英语散文在马洛礼与伯纳斯之后，都必须跨越这道最艰难的鸿沟（它代表着一道实实在在的智性差异），才能有望成为它今日的模样——一等的语言，可与希腊语比肩，而且绝不比拉丁语或法语逊色半分。
 
----
+这里你们所见的，已全然超出马洛礼或伯纳斯所能达到的范围：这是一种不同种类的高昂时刻——一种哲思的高昂时刻：这里是浸透了思想的情感。我们的英语诗即便在乔叟（Chaucer）之后、我们的英语散文在马洛礼与伯纳斯之后，都必须跨越这道最艰难的鸿沟（它代表着一道实实在在的智性差异），才能有望成为它今日的模样——一等的语言，可与希腊语比肩，而且绝不比拉丁语或法语逊色半分。
 
 ===Original===
 Let us leave prose for a moment, and see how Verse threw its bridge over the gap. If you would hear the note of Chaucer at its deepest, you will find it in the famous exquisite lines of the Prioress’ Prologue:—
@@ -3250,7 +3255,8 @@ And that is really as far as he gets. He goes on
 > Fredome mayse man to hafe liking.
 
 ===Chinese===
-> 自由使人得遂所愿。
+
+> 自由使人心有所喜。
 
 ===Original===
 (Freedom makes man to choose what he likes; that is, makes him free)
@@ -4529,6 +4535,7 @@ with an invocation of Italy﻿—Italy, mother of bullocks for agriculture, of w
  fischia il vapore.
 
 ===Chinese===
+
 > E tu, pia madre di giovenchi invitti
  
 
@@ -4558,7 +4565,7 @@ with an invocation of Italy﻿—Italy, mother of bullocks for agriculture, of w
  ed anelando nuove industrie in corsa
  
 
- fischia il vapore.
+ fischia il vapore.（意大利文原诗，中译见下段）
 
 ===Original===
 > And thou, O pious mother of unvanquished
@@ -4684,6 +4691,7 @@ But to return to *Beowulf*﻿—You have just heard the opinions of scholars who
  *Æþeling* ǣr-gód, swylc Æschere wæs.”10
 
 ===Chinese===
+
 > Hróðgar maþelode, helm Scyldinga:
  
 
@@ -4708,7 +4716,7 @@ But to return to *Beowulf*﻿—You have just heard the opinions of scholars who
  Eoferas cnysedan: swylc scolde eorl wesan
  
 
- *Æþeling* ǣr-gód, swylc Æschere wæs.”10
+ *Æþeling* ǣr-gód, swylc Æschere wæs.”10（古英语大意：斯奇尔丁人之盾赫罗斯加开口道：「莫问安乐事；丹麦人忧患重起。埃施雷尔已死，伊尔门拉夫之长兄，我之秘谋士与顾问；昔日战阵护首、盾阵相撞、野猪盔相击时之并肩战友。昔日名门贵胄当如是，正似埃施雷尔。」）
 
 ===Original===
 This is simple, manly, dignified. It avoids the besetting sin of the Anglo-Saxon gleeman﻿—the pretentious trick of calling things “out of their right names” for the sake of literary effect (as if e.g. the sea could be improved by being phrased into “the seals’ domain”). Its Anglo-Saxon staccato, so tiresome in sustained narrative, here happens to suit the broken utterance of mourning. In short, it exhibits the Anglo-Saxon Muse at her best, not at her customary. But set beside it a passage in which Homer tells of a fallen warrior﻿—at haphazard, as it were, a single corpse chosen from the press of battle﻿—
@@ -4738,9 +4746,8 @@ In *Beowulf* then, as an imported poem, let us allow much barbarian merit. It ca
 Our rude forefathers﻿—the author of “The Rape of the Lock” and of the “Elegy Written in a Country Churchyard”﻿—knew nothing of the Exeter and Vercelli Books, nothing of the Ruthwell Cross. But they were poets, practitioners of our literature in the true line of descent, and they knew certain things which all such artists know by instinct. So, before our historians of thirty-odd years ago started to make Chaucer and Beowulf one, these rude forefathers made them two. “Nor am I confident they erred.” Rather I am confident, and hope in succeeding lectures to convince you, that, venerable as Anglo-Saxon is, and worthy to be studied as the mother of our vernacular speech (as for a dozen other reasons which my friend Professor Chadwick will give you), its value is historical rather than literary, since from it our Literature is not descended. Let me repeat it in words that admit of no misunderstanding﻿—*From Anglo-Saxon Prose, from Anglo-Saxon Poetry our living Prose and Poetry have, save linguistically, no derivation*. I shall attempt to demonstrate that, whether or not Anglo-Saxon literature, such as it was, died of inherent weakness, die it did, and of its collapse the *Vision of Piers Plowman* may be regarded as the last dying spasm. I shall attempt to convince you that Chaucer did not inherit any secret from Caedmon or Cynewulf, but deserves his old title, “Father of English Poetry,” because through Dante, through Boccaccio, through the lays and songs of Provence, he explored back to the Mediterranean, and opened for Englishmen a commerce in the true intellectual mart of Europe. I shall attempt to heap proof on you that whatever the agency﻿—whether through Wyat or Spenser, Marlowe or Shakespeare, or Donne, or Milton, or Dryden, or Pope, or Johnson, or even Wordsworth﻿—always our literature has obeyed, however unconsciously, the precept *Antiquam exquirite matrem*, “Seek back to the ancient mother”; always it has recreated itself, has kept itself pure and strong, by harking back to bathe in those native﻿—yes, *native*﻿—Mediterranean springs.
 
 ===Chinese===
-我们那些古朴的前辈——《夺发记》（"The Rape of the Lock"）与《墓园挽歌》（"Elegy Written in a Country Churchyard"）的两位作者——对《埃克塞特书》（Exeter Book）与《韦尔切利书》（Vercelli Book）一无所知，对鲁斯韦尔十字架（Ruthwell Cross）也一无所知。但他们是诗人，是我们文学真正传承线上的实践者，他们懂得某些一切此类艺术家凭本能便懂得的事情。所以，早在三十年前我们的历史学家动手把乔叟与《贝奥武甫》合而为一之前，这些古朴的前辈早已把他们分作两个。「我也不敢确言他们错了。」我毋宁确信——并指望在随后的几讲里说服你们——盎格鲁-撒克逊文尽管古老可敬，尽管值得当作我们本土语言的母亲来研究（至于另外十来条理由，我的朋友查德威克教授（Professor Chadwick）自会讲给你们听），其价值是史学上的而非文学上的，因为我们的文学并不自它而降。让我用不容误解的话把它再说一遍——*从盎格鲁-撒克逊的散文、从盎格鲁-撒克逊的诗，我们活着的散文与诗，除语言上的承袭外，别无渊源*。我将试图证明：那式微的盎格鲁-撒克逊文学，无论是不是死于内在的孱弱，总归是死了；而《农夫皮尔斯之幻象》（*Vision of Piers Plowman*）不妨看作它崩塌时最后一次垂死的痉挛。我将试图使你们信服：乔叟并不曾从卡德蒙（Caedmon）或塞内武甫（Cynewulf）手里继承到任何秘密；他配得上他那旧有的称号——「英国诗歌之父」（Father of English Poetry），因为他经由但丁（Dante），经由薄伽丘（Boccaccio），经由普罗旺斯（Provence）的歌谣与吟唱，一路探回地中海，为英国人在欧洲真正的智识集市上开出一门买卖。我将试图向你们堆叠证据：无论经由什么中介——经由怀亚特（Wyat）或斯宾塞（Spenser），马洛（Marlowe）或莎士比亚，或多恩（Donne），或弥尔顿，或德莱顿（Dryden），或蒲柏，或约翰逊（Johnson），甚至华兹华斯——我们的文学始终都在遵行，哪怕并不自觉，那条箴言：*Antiquam exquirite matrem*，「寻回那古老的母亲」；它始终都在再造自身，靠的是一再回溯，去那些本土的——是的，*本土的*——地中海泉源中沐浴，从而保住自身的纯正与强健。
 
----
+我们那些古朴的前辈——《夺发记》（"The Rape of the Lock"）与《墓园挽歌》（"Elegy Written in a Country Churchyard"）的两位作者——对《埃克塞特书》（Exeter Book）与《韦尔切利书》（Vercelli Book）一无所知，对鲁斯韦尔十字架（Ruthwell Cross）也一无所知。但他们是诗人，是我们文学真正传承线上的实践者，他们懂得某些一切此类艺术家凭本能便懂得的事情。所以，早在三十年前我们的历史学家动手把乔叟与《贝奥武甫》合而为一之前，这些古朴的前辈早已把他们分作两个。「我也不敢确言他们错了。」我毋宁确信——并指望在随后的几讲里说服你们——盎格鲁-撒克逊文尽管古老可敬，尽管值得当作我们本土语言的母亲来研究（至于另外十来条理由，我的朋友查德威克教授（Professor Chadwick）自会讲给你们听），其价值是史学上的而非文学上的，因为我们的文学并不自它而降。让我用不容误解的话把它再说一遍——*从盎格鲁-撒克逊的散文、从盎格鲁-撒克逊的诗，我们活着的散文与诗，除语言上的承袭外，别无渊源*。我将试图证明：那式微的盎格鲁-撒克逊文学，无论是不是死于内在的孱弱，总归是死了；而《农夫皮尔斯之幻象》（*Vision of Piers Plowman*）不妨看作它崩塌时最后一次垂死的痉挛。我将试图使你们信服：乔叟并不曾从卡德蒙（Caedmon）或塞内武甫（Cynewulf）手里继承到任何秘密；他配得上他那旧有的称号——「英国诗歌之父」（Father of English Poetry），因为他经由但丁（Dante），经由薄伽丘（Boccaccio），经由普罗旺斯（Provence）的歌谣与吟唱，一路探回地中海，为英国人在欧洲真正的智识集市上开出一门买卖。我将试图向你们堆叠证据：无论经由什么中介——经由怀亚特（Wyat）或斯宾塞（Spenser），马洛（Marlowe）或莎士比亚，或多恩（Donne），或弥尔顿，或德莱顿（Dryden），或蒲柏，或约翰逊（Johnson），甚至华兹华斯——我们的文学始终都在遵行，哪怕并不自觉，那条箴言：*Antiquam exquirite matrem*，「寻回那古老的母亲」；它始终都在再造自身，靠的是一再回溯，去那些本土的——是的，*本土的*——地中海泉源中沐浴，从而保住自身的纯正与强健。
 
 ===Original===
 Do not presume me to be right in this. Rather, if you will, presume me to be wrong until the evidence is laid out for your judgment. But at least understand today how profoundly a man, holding that view, must deplore the whole course of academical literary study during these thirty years or so, and how distrust what he holds to be its basal fallacies.
@@ -4758,9 +4765,8 @@ For, literature being written in language, yet being something quite distinct, a
 As I tried to persuade you in my Inaugural Lecture, our first duty to Literature is to study it absolutely, to understand, in Aristotelian phrase, its *τὀ τἱ ἧν εἷναι*; what it *is* and what it *means*. If that be our quest, and the height of it be realised, it is nothing to us﻿—or almost nothing﻿—to know of a certain alleged poet of the fifteenth century, that he helped us over a local or temporary disturbance in our vowel-endings. It is everything to have acquired and to possess such a norm of Poetry within us that we know whether or not what he wrote was **Poetry**.
 
 ===Chinese===
-正如我在就职讲演中试图说服你们的那样，我们对文学的第一桩本分，是绝对地研究它，是用亚里士多德（Aristotle）式的说法，理解它的 *τὀ τἱ ἧν εἷναι*（它之所曾是，即本质）；理解它*是*什么、*意味着*什么。如果这就是我们的求索，而且它的高度也被认识到了，那么，得知某位所谓的十五世纪诗人曾在元音词尾的一处局部的、一时的骚动里帮过我们一把，对我们便算不得什么——或者几乎算不得什么。一切的一切，在于在我们心中获得并持有那样一种诗的准则，使我们足以知道：他写下的究竟是不是**诗**。
 
----
+正如我在就职讲演中试图说服你们的那样，我们对文学的第一桩本分，是绝对地研究它，是用亚里士多德（Aristotle）式的说法，理解它的 *τὀ τἱ ἧν εἷναι*（它之所曾是，即本质）；理解它*是*什么、*意味着*什么。如果这就是我们的求索，而且它的高度也被认识到了，那么，得知某位所谓的十五世纪诗人曾在元音词尾的一处局部的、一时的骚动里帮过我们一把，对我们便算不得什么——或者几乎算不得什么。一切的一切，在于在我们心中获得并持有那样一种诗的准则，使我们足以知道：他写下的究竟是不是**诗**。
 
 ===Original===
 Do not think this easy. The study of right literary criticism is much more difficult than the false path usually trodden; so difficult, indeed, that you may easily count the men who have attempted to grasp the great rules and apply them to writing as an art to be practised. But the names include some very great ones﻿—Aristotle, Horace, Quintilian, Corneille, Boileau, Dryden, Johnson, Lessing, Coleridge, Goethe, Sainte-Beuve, Arnold: and the study, though it may not find its pattern in our time, is not unworthy to be proposed for another attempt before a great University.
@@ -4975,9 +4981,10 @@ Consider those lines; then consider how long it took the inhabitants of this isl
 > You will think I have removed my philosophy from Windsor with my tea-things hither; for I am writing to you in all tranquility while a Parliament is bursting about my ears. You know it is going to be dissolved.﻿ ﻿… They say the Prince has taken up two hundred thousand pounds, to carry elections which he won’t carry﻿—he had much better have saved it to buy the Parliament after it is chosen.
 
 ===Chinese===
+
 > 致尊敬的康韦（H. S. Conway）先生。
 > 你从我信首的日期便可看出，我已迁入一座新营帐，把温莎的那只木桶丢下了。这是一座小小的玩物房子，是我从舍维尼克斯太太（Mrs. Chevenix）的铺子里买来的，是你所见过的最漂亮的珍玩。它坐落在珐琅般的草地上，围着金银丝细工的树篱：
-> 两条可爱的大路——你会说它们尘土飞扬——源源不断地给我送来马车与双轮轻便车；庄重得如同财政法庭男爵（Barons of the Exchequer）一般的驳船，从我窗下缓缓驶过；里士满山（Richmond Hill）与哈姆步道（Ham Walks）框定我的眼界；但是，感谢上帝！泰晤士河隔在我与昆斯伯里公爵夫人（Duchess of Queensberry）之间。四邻住满了寡居的夫人，多得如同比目鱼；而蒲柏（Pope）的幽灵此刻正趁着最富诗意的月光，从我窗下掠过。……舍维尼克斯夫妇从前把它装点供自己受用；两截楼梯之上，是他们所谓的舍维尼克斯先生的书斋，陈设计有三幅地图、一层书架、一尊艾萨克·牛顿爵士（Sir Isaac Newton）的半身像，外加一架不带镜片的跛脚望远镜。约翰·萨克维尔勋爵（Lord John Sackville）在此地*先行谢世*，并创设了几种名为 *cricketalia*（板球赛会）的游戏；就在今天傍晚，邻近的一片草地上还刚刚举行过纪念他的盛会。
+> 两条可爱的大路——你会说它们尘土飞扬——源源不断地给我送来马车与双轮轻便车；庄重得如同财政法庭男爵（Barons of the Exchequer）一般的驳船，从我窗下缓缓驶过；里士满山（Richmond Hill）与哈姆步道（Ham Walks）框定我的眼界；但是，感谢上帝！泰晤士河隔在我与昆斯伯里公爵夫人（Duchess of Queensberry）之间。四邻住满了寡居的夫人，多得如同比目鱼；而蒲柏（Pope）的幽灵此刻正趁着最富诗意的月光，从我窗下掠过。……舍维尼克斯夫妇从前把它装点供自己受用；两截楼梯之上，是他们所谓的舍维尼克斯先生的书斋，陈设有三幅地图、一层书架、一尊艾萨克·牛顿爵士（Sir Isaac Newton）的半身像，外加一架不带镜片的跛脚望远镜。约翰·萨克维尔勋爵（Lord John Sackville）在此地*先行谢世*，并创设了几种名为 *cricketalia*（板球赛会）的游戏；就在今天傍晚，邻近的一片草地上还刚刚举行过纪念他的盛会。
 > 你会以为我把我的哲学连同我的茶具一道从温莎搬到了此地；因为此刻一届议会正在我耳边炸响，我却好整以暇地给你写信。你知道它就要解散了。……他们说亲王拿出了二十万英镑，去买那些他买不赢的选举——那笔钱还不如省下来，等议会选出之后再去把议会买下，倒还划算。
 
 ===Original===
@@ -6104,9 +6111,8 @@ The late Mr. Cecil Rhodes once summarized all Fellows of Colleges as children i
 These were the excesses of young “bloods,” and their servants: but with them mingled scholars not less ferocious in their habits because almost desperately poor. You all know, I dare say, that very poor scholars would be granted licences to beg by the Chancellor. The sleeve of this gown in which I address you represents the purse or pocket of a Master of Arts, and may hint to you by its amplitude how many crusts he was prepared to receive from the charitable.
 
 ===Chinese===
-这些是年轻「纨绔子」及其仆从的过火行径：但同他们混在一起的还有穷学者，其习性的凶悍并不稍减，只因穷得几乎绝望。想必你们都知道，赤贫的学者可以由校长发给乞食的执照。我此刻对你们演讲所穿的这件学袍，它的袖子便代表文学硕士的钱袋或衣袋；它那般宽大，或许正暗示诸位：他准备从善心人手里接过多少块面包皮。
 
----
+这些是年轻「纨绔子」及其仆从的过火行径：但同他们混在一起的还有穷学者，其习性的凶悍并不稍减，只因穷得几乎绝望。想必你们都知道，赤贫的学者可以由校长发给乞食的执照。我此刻对你们演讲所穿的这件学袍，它的袖子便代表文学硕士的钱袋或衣袋；它那般宽大，或许正暗示诸位：他准备从善心人手里接过多少块面包皮。
 
 ===Original===
 Now, choosing to ignore (because it has been challenged as overpainted) a picture of penury endured by the scholars of St. John’s College in this University, let me tell you two stories, one well attested, the other fiction if you will, but both agreeable as testifying to the spirit of youth which, ever blowing upon their sacred embers, has kept Oxford and Cambridge perennially alive.
@@ -6476,9 +6482,8 @@ It follows then that Literature, being by its nature personal, must be by its na
 Or take a critic﻿—a literary critic﻿—such as Samuel Johnson, of whom we are used to think as of a man artificial in phrase and pedantic in judgment. He lives, and why? Because, if you test his criticism, he never saw literature but as a part of life, nor would allow in literature what was false to life, as he saw it. He could be wrongheaded, perverse; could damn Milton because he hated Milton’s politics; on any question of passion or prejudice could make injustice his daily food. But he could not, even in a friend’s epitaph, let pass a phrase (however well turned) which struck him as empty of life or false to it. All Boswell testifies to this: and this is why Samuel Johnson survives.
 
 ===Chinese===
-或者举一位批评家——一位文学批评家——比如塞缪尔·约翰逊（Samuel Johnson）：我们惯于把他想成一个措辞造作、判断迂腐的人。他至今活着，为什么？因为你们一旦检验他的批评，便会发现他从来不曾把文学看作别的，只看作生命的一部分；凡是他眼中虚假失真的东西，他一概不容其存在于文学之中。他可以执拗，可以乖张；可以因为憎恶弥尔顿（Milton）的政治而贬斥弥尔顿；在任何一个牵动激情或偏见的问题上，可以把不公当作日常的食粮。但即便是在一位朋友的墓志铭里，他也无法放过一个在他看来空洞无生命或虚假失真的句子——无论那句子雕琢得多么漂亮。鲍斯韦尔（Boswell）的全部记载都可为此作证：而这，正是塞缪尔·约翰逊至今犹存的原因。
 
----
+或者举一位批评家——一位文学批评家——比如塞缪尔·约翰逊（Samuel Johnson）：我们惯于把他想成一个措辞造作、判断迂腐的人。他至今活着，为什么？因为你们一旦检验他的批评，便会发现他从来不曾把文学看作别的，只看作生命的一部分；凡是他眼中虚假失真的东西，他一概不容其存在于文学之中。他可以执拗，可以乖张；可以因为憎恶弥尔顿（Milton）的政治而贬斥弥尔顿；在任何一个牵动激情或偏见的问题上，可以把不公当作日常的食粮。但即便是在一位朋友的墓志铭里，他也无法放过一个在他看来空洞无生命或虚假失真的句子——无论那句子雕琢得多么漂亮。鲍斯韦尔（Boswell）的全部记载都可为此作证：而这，正是塞缪尔·约翰逊至今犹存的原因。
 
 ===Original===
 Now let me carry this contention﻿—that all Literature is personal and therefore various﻿—into a field much exploited by the pedant, and fenced about with many notice-boards and public warnings. “*Neologisms not allowed here*,” “*All persons using slang, or trespassing in pursuit of originality.﻿ ﻿…*”
@@ -6670,9 +6675,8 @@ For﻿—believe me, Gentlemen﻿—so far as Handel stands above Chopin, as Vel
 Mention of these great masculine “objective” writers brings me to my last word: which is, “Steep yourselves in *them*: habitually bring all to the test of *them*: for while you cannot escape the fate of all style, which is to be personal, the more of catholic manhood you inherit from those great loins the more you will assuredly beget.”
 
 ===Chinese===
-提到这些阳刚的「客观」作家，便把我引到最后的一句话上，那就是：「浸淫于*他们*之中：习惯成自然地把一切拿到*他们*面前去检验：因为你们既逃不脱一切风格共同的命运——个人化——那么，你们从那些伟大的腰胯所承继到的普世男子气概越多，你们所确然诞育的也就越多。」
 
----
+提到这些阳刚的「客观」作家，便把我引到最后的一句话上，那就是：「浸淫于*他们*之中：习惯成自然地把一切拿到*他们*面前去检验：因为你们既逃不脱一切风格共同的命运——个人化——那么，你们从那些伟大的腰胯所承继到的普世男子气概越多，你们所确然诞育的也就越多。」
 
 ===Original===
 This then is Style. As technically manifested in Literature it is the power to touch with ease, grace, precision, any note in the gamut of human thought or emotion.

@@ -36,7 +36,8 @@ If we remembered that, should we not be more patient and forbearing with them th
 Did you ever ask yourself what some of these unlovable people are doing, the while you and I are telling each other how impossible and unlovable they are? George Eliot suggests it somewhere thus:—“While we are coldly discussing a man’s career, sneering at his mistakes, and labelling his opinions ‘Evangelical and narrow’ or ‘Latitudinarian and pantheistic,’ or ‘Anglican and supercilious,’ that man in his solitude is perhaps shedding hot tears because his sacrifice is a hard one, because strength and patience are failing him to speak the difficult word and do the difficult deed.” Ah, yes, it’s a mercy that there is a God even for unlovable people!
 
 ===Chinese===
-我们若记得这一点，岂不比对现在更有耐心、更加容忍么？岂不比现在更切望在人身上寻找他最好的一面、把他最好的一面发挥出来么？只要想一想「雅各的神」意味着什么，便是把我们对人尖锐而苛刻的论断，与上帝那无限温柔的怜悯、忍耐与恒久容忍对置起来。上帝恩典的一切奇妙，都隐藏在这个短语里。而这奇妙就是：上帝甚至对讨人嫌的人也永不厌倦。祂甚至不放弃看顾那不可爱的人。可是，唉！以我们这匆促鲁莽、动辄定谳的论断，以我们这刚硬无情、全无弟兄之爱的心肠——*我们*这全能之主的儿女，是何等可怜啊！
+
+我们若记得这一点，岂不比现在更有耐心、更加容忍么？岂不比现在更切望在人身上寻找他最好的一面、把他最好的一面发挥出来么？只要想一想「雅各的神」意味着什么，便是把我们对人尖锐而苛刻的论断，与上帝那无限温柔的怜悯、忍耐与恒久容忍对置起来。上帝恩典的一切奇妙，都隐藏在这个短语里。而这奇妙就是：上帝甚至对讨人嫌的人也永不厌倦。祂甚至不放弃看顾那不可爱的人。可是，唉！以我们这匆促鲁莽、动辄定谳的论断，以我们这刚硬无情、全无弟兄之爱的心肠——*我们*这全能之主的儿女，是何等可怜啊！
 
 你可曾问过自己：当你我正彼此诉说这些人如何无可理喻、如何不可爱时，这些不可爱的人中间，有的正在做什么？乔治·艾略特（George Eliot）在某处曾如此提示：「当我们冷冷地议论一个人的生涯，讥诮他的过失，把他的见解贴上『福音派而狭窄』『广涵派而泛神』或『安立甘而傲慢』的标签时，那个人或许正在他的孤独里流着滚烫的眼泪——因为他的牺牲何等艰难，因为他的力气与耐心已不足以叫他讲出那句难讲的话、做出那件难做的事。」啊，是的，连不可爱的人也有一位神，这真是怜悯！
 

@@ -8,9 +8,10 @@ The good fathers encouraged us with their exhortations, and some of them, mingli
 We reached the church; but the French, who had preceded us by the sacristy, already occupied the high altar. I had never before seen a churrigueresque altar all covered with sculptures and garlands of gold, serving as a breastwork for infantry; nor had I ever seen niches which served as the lodging places of a thousand carved saints vomiting forth fire. I had never seen the rays of gilded wood which shed their changeless light from pasteboard clouds peopled by little angels, confused with gun-flashes; nor behind the feet of Christ, and back of the golden halo of the Virgin Mary, the avenging eyes of soldiers taking death-dealing aim.
 
 ===Chinese===
+
 善良的神父们以劝勉之辞激励着我们，其中几位还穿插到队列中最危险的地方，对我们说道——
 
-“我的孩子们，不要气馁。我们早料到会有这一天，存下了一批数量适中的口粮，酒也备下了。给这帮匪兵狠狠地多喂火药！勇敢些，亲爱的孩子们！不要怕敌人的铅弹。你们瞪上一眼，比他们放一排铅弹杀伤的还要多。前进，我的孩子们！皮拉尔至圣圣母与你们同在。危险当前不要畏缩；沉着地面对敌人，在战场的硝烟云雾之中，你们会看见天主之母的神圣形影。西班牙万岁，费尔南多七世万岁！”
+「我的孩子们，不要气馁。我们早料到会有这一天，存下了一批数量适中的口粮，酒也备下了。给这帮匪兵狠狠地多喂火药！勇敢些，亲爱的孩子们！不要怕敌人的铅弹。你们瞪上一眼，比他们放一排铅弹杀伤的还要多。前进，我的孩子们！皮拉尔至圣圣母与你们同在。危险当前不要畏缩；沉着地面对敌人，在战场的硝烟云雾之中，你们会看见天主之母的神圣形影。西班牙万岁，费尔南多七世万岁！」
 
 我们赶到了教堂；可是法军已经抢在我们前头，从圣器室过来占据了主祭坛。我从未见过一座丘里格拉式（churrigueresque）的祭坛——周身覆满雕塑和金色的花环——竟被充作步兵的胸墙；也从未见过那些壁龛——千百尊雕刻圣徒的安身之所——竟向外喷吐着火焰。我从未见过一束束镀金木雕的光芒从纸板做的云朵间洒下恒定不变的光辉，云朵上布满小小的天使，如今与枪口的火光混作一片；也从未见过，在基督圣足的背后、在圣母玛利亚金色光轮的后方，竟藏着士兵们复仇的眼睛，正在作致命的瞄准。
 
@@ -20,9 +21,10 @@ It is well to say that the high altar of San Augustine was an enormous one, fill
 Well, the French rapidly gained possession of the *camarín* of the Virgin, and the narrow passages I have spoken of. When we arrived, from behind each saint, in every niche, gleamed a gun barrel. Established thus behind the altar, and advancing slowly forward, they were preparing to take all of this upper part of the church.
 
 ===Chinese===
+
 应当交代一句：圣奥古斯丁的主祭坛是一件庞然大物，满是镀金的木雕，同你在西班牙任何一座教堂里见过的那些相仿。它从地面直抵上方的拱顶，从这面墙横贯到那面墙，一层又一层地铺陈着天国的各品圣众。最高处，血迹斑斑的基督在十字架上张开双臂；下方，祭坛上，一座小小的圣龛供奉着圣体的标志。整座祭坛虽然依托地面和墙壁支撑，内里却辟有一条条小小的掩蔽道，专供那个圣徒共和国的种种特别差事之用；教堂司事顺着它们可以从圣器室一路登上来，为圣母更衣，给最高处的十字架点上蜡烛，或是拂去圣像古旧衣饰和彩绘木料上积了几个世纪的尘埃。
 
-且说法军很快夺取了圣母的更衣室（*camarín*），连同我方才说起的那几条狭窄通道。我们赶到时，每一尊圣像背后、每一座壁龛里，都有枪管在闪光。
+且说法军很快夺取了圣母的更衣室（*camarín*），连同我方才说起的那几条狭窄通道。我们赶到时，每一尊圣像背后、每一座壁龛里，都有枪管在闪光。他们就这样在祭坛后头站稳了脚，缓缓向前推进，准备夺取教堂的整个上部。
 
 ===Original===
 We were not entirely unprotected; and in order to defend ourselves from the altarpiece, we occupied the confessionals, the altars of the chapels, and the galleries. Those of us who were most exposed were in the central nave; and while the more daring advanced resolutely towards the altar, others of us took positions in the lower choir; and from behind the chorister’s desk, from behind chairs and benches which we piled up against the choir-screen, we tried to dislodge the French nation from its possession of the high altar.
@@ -52,11 +54,12 @@ The captain of our company remained lifeless also upon the pavement. We retired 
 These exhortations decided us to leave the church. Some of the Estremadura men remained in the choir, exchanging shots with the French, who now filled the nave. The friars only half-fulfilled their promise of giving us something for which to sing “Gaudeamus.” As a recompense for having defended their church to the last extreme, they were giving us some bits of jerked beef and dry bread, without our seeing or smelling the wine anywhere, in spite of our straining our eyes and our nostrils. But to explain this, they said that the French, occupying all the upper part, had possession of all the principal storehouse of provisions. Lamenting this, they tried to console us with praises of our good behavior.
 
 ===Chinese===
+
 我们连的上尉也倒在铺石的地面上，没了气息。我们乱糟糟地退到彼此分隔的各个据点，不知道该由谁来指挥我们。说实话，当时唯一可能有的组织，就是各人各自出头，或两三人一伙地自行其是，谁也不再想到连队和军阶。人人都服从一个共同的意志，对这场搏斗时时刻刻所要求的粗浅战法，表现出一种令人惊叹的本能的通晓。正是这种本能的直觉使我们明白：打从退进右边小堂的那一刻起，我们就已经败了；在如今占据教堂的大股法军面前还要死守教堂，纯属莽撞。我们有些士兵认为，应当用长凳、圣像和一座旧祭坛后屏的木料——这些东西都容易砸碎——在我们小堂的拱门处筑起一道街垒，抵抗到最后；可是两位奥古斯丁会的神父拦阻了这番无谓的努力。
 
-“我的孩子们，别再费心把这场抵抗拖下去了，那只会把你们毁掉，对我方没有一点好处，”其中一位说道，“法军此刻正从阿尔卡达斯街（Calle de las Arcadas）攻打。赶快到那边去，看看能不能骚扰他们；但不要以为，你们守得住这座已被这帮野蛮人玷污的教堂。”
+「我的孩子们，别再费心把这场抵抗拖下去了，那只会把你们毁掉，对我方没有一点好处，」其中一位说道，「法军此刻正从阿尔卡达斯街（Calle de las Arcadas）攻打。赶快到那边去，看看能不能骚扰他们；但不要以为，你们守得住这座已被这帮野蛮人玷污的教堂。」
 
-这番劝导使我们决意撤出教堂。一些埃斯特雷马杜拉人留在唱诗席，同挤满中殿的法军对射。修士们先前许诺给我们一些值得为之唱一曲“Gaudeamus”（让我们欢乐吧）的东西，如今只兑现了一半：作为我们把他们的教堂守到最后一刻的报偿，他们端出来的是几小块肉干和干面包；任凭我们睁大眼睛、张大鼻孔，也哪儿都看不见酒、闻不到酒。为了解释这一层，他们说，法军占领了整个上层，把主要的存粮仓库全都攥在了手里。修士们为此痛惜不已，又竭力夸赞我们的出色表现，想以此安慰我们。
+这番劝导使我们决意撤出教堂。一些埃斯特雷马杜拉人留在唱诗席，同挤满中殿的法军对射。修士们先前许诺给我们一些值得为之唱一曲「Gaudeamus」（让我们欢乐吧）的东西，如今只兑现了一半：作为我们把他们的教堂守到最后一刻的报偿，他们端出来的是几小块肉干和干面包；任凭我们睁大眼睛、张大鼻孔，也哪儿都看不见酒、闻不到酒。为了解释这一层，他们说，法军占领了整个上层，把主要的存粮仓库全都攥在了手里。修士们为此痛惜不已，又竭力夸赞我们的出色表现，想以此安慰我们。
 
 ===Original===
 The failure of the wine made me remember the great Pirli. I happened to recollect that I had seen him at the beginning of the battle. I asked for him, but nobody could account for his disappearance. The French occupied the church, and also some of the upper part of the convent. In spite of our unfavorable position below, we were resolved to go on resisting; and we bore in mind the heroic conduct of the volunteers of Huesca, who defended Las Mónicas until they were buried beneath its ruins. We were maddened, and believed ourselves disgraced if we did not conquer. We were impelled to these desperate struggles by a hidden, irresistible force which I cannot explain except as the strong tension and spiritual exaltation springing from our aspirations towards the ideal.
@@ -70,12 +73,13 @@ We therefore left San Augustine. While we were passing through the street of the
 There was the glorious Pirli! Oh, Pirli, more happy than Tío Garcés, thou dost occupy a place in history!
 
 ===Chinese===
+
 酒既落了空，我想起了伟大的皮尔利。我恰巧记起，开战之初还见过他一面。我向人打听，可谁也说不清他是怎么失踪的。法军占着教堂，还占了修道院上层的几处。尽管我们在下层的处境不利，我们仍决意抵抗下去；我们记着韦斯卡义勇军的壮烈——他们坚守拉斯莫尼卡斯，直到被埋在它的废墟之下。我们都疯狂了，都觉得若不能打胜，便是奇耻大辱。驱使我们投入这些殊死搏杀的，是一股隐秘而不可抗拒的力量，我只能把它解释为：我们对理想的向往所迸发出的强大张力与精神的激扬。
 
 一道来自外面的命令止住了我们，这无疑是出于圣马尔奇将军那讲求实际的明智。
 
-命令里说：“修道院守不住了。与其白白牺牲人手而无益于全城，不如让大家都出去守卫帕博斯特雷街和克马达门正遭攻击的各处——敌人正竭力在那边推进，想夺取那些他们已被击退过多次的房屋。”
+命令里说：「修道院守不住了。与其白白牺牲人手而无益于全城，不如让大家都出去守卫帕博斯特雷街和克马达门正遭攻击的各处——敌人正竭力在那边推进，想夺取那些他们已被击退过多次的房屋。」
 
-于是我们撤出了圣奥古斯丁。途经与之同名的街——它与帕洛马尔街平行——时，我们看见有人正朝一小块空地上的法军投掷手榴弹，那空地就在这两条街中帕洛马尔街的近旁。是谁在塔上往外投这些家伙？要把这件事讲得简短些，也最雄辩些，且让我们翻开史册读一读：“有六至八名乡民据守塔中，自备口粮弹药，专事骚扰敌军。他们一连坚守数日，不肯投降。”
+于是我们撤出了圣奥古斯丁。途经与之同名的街——它与帕洛马尔街平行——时，我们看见有人正朝一小块空地上的法军投掷手榴弹，那空地就在这两条街中帕洛马尔街的近旁。是谁在塔上往外投这些家伙？要把这件事讲得简短些，也最雄辩些，且让我们翻开史册读一读：「有六至八名乡民据守塔中，自备口粮弹药，专事骚扰敌军。他们一连坚守数日，不肯投降。」
 
 那不正是光荣的皮尔利嘛！啊，皮尔利，你比加尔塞斯大叔更有福气，你竟在史册上占得了一个位置！

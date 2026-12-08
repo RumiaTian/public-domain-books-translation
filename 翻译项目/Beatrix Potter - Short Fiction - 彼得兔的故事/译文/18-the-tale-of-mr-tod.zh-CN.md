@@ -20,6 +20,7 @@ He had half a dozen houses, but he was seldom at home.
 The houses were not always empty when Mr. Tod moved *out*; because sometimes Tommy Brock moved *in*; (without asking leave).
 
 ===Chinese===
+
 献给
 
 **弗朗西斯·威廉·乌尔瓦**
@@ -28,7 +29,7 @@ The houses were not always empty when Mr. Tod moved *out*; because sometimes Tom
 
 我写过许多关于乖巧之人的书。这一回，换个花样，我要讲一个关于两个叫人讨厌的家伙的故事——一个叫汤米·布罗克，一个叫托德先生。
 
-谁也没法说托德先生（Mr. Tod）是个“好相与的”。兔子们都受不了他；隔着半英里远就能闻见他的气味。他生性好四处游荡，又长着一把狐狸似的胡子；谁也摸不准他下一刻会出现在哪儿。
+谁也没法说托德先生（Mr. Tod）是个「好相与的」。兔子们都受不了他；隔着半英里远就能闻见他的气味。他生性好四处游荡，又长着一把狐狸似的胡子；谁也摸不准他下一刻会出现在哪儿。
 
 有一天，他还在灌木丛里的枝条棚屋住着，闹得老本杰明·邦瑟先生（old Mr. Benjamin Bouncer）一家心惊胆战。第二天他就搬到了湖边一棵截头柳树里，吓得野鸭和水鼠四处逃窜。
 
@@ -74,11 +75,12 @@ It was not much of a joke, but it tickled old Mr. Bouncer; because Tommy Brock w
 So old Mr. Bouncer laughed; and pressed Tommy Brock to come inside, to taste a slice of seed-cake and “a glass of my daughter Flopsy’s cowslip wine.” Tommy Brock squeezed himself into the rabbit hole with alacrity.
 
 ===Chinese===
-他坐在日头底下，跟汤米·布罗克热络地聊起天来——那汤米·布罗克正挎着一只口袋，拿着一把用来刨地的小鹤嘴锄，还有几个捉鼹鼠的夹子，穿过树林路过这儿。汤米·布罗克满腹牢骚地抱怨野鸡蛋越来越少，一口咬定都是托德先生偷猎去的。还说冬天他睡觉的时候，水獭把青蛙全都给吃光了——“我足足有两个礼拜没吃过一顿像样的饱饭了，靠挖野花生凑合着过。我都要改吃素，啃自己的尾巴啦！”汤米·布罗克说。
+
+他坐在日头底下，跟汤米·布罗克热络地聊起天来——那汤米·布罗克正挎着一只口袋，拿着一把用来刨地的小鹤嘴锄，还有几个捉鼹鼠的夹子，穿过树林路过这儿。汤米·布罗克满腹牢骚地抱怨野鸡蛋越来越少，一口咬定都是托德先生偷猎去的。还说冬天他睡觉的时候，水獭把青蛙全都给吃光了——「我足足有两个礼拜没吃过一顿像样的饱饭了，靠挖野花生凑合着过。我都要改吃素，啃自己的尾巴啦！」汤米·布罗克说。
 
 这算不上多好笑的笑话，可逗得老邦瑟先生直乐；因为汤米·布罗克是那样又胖又短粗，还咧着一张大嘴。
 
-于是老邦瑟先生哈哈大笑；他盛情邀请汤米·布罗克进洞里坐坐，尝尝一片籽蛋糕，再喝一杯“我闺女弗洛普西酿的立金花酒”。汤米·布罗克满心欢喜，把自己硬挤进了兔洞里。
+于是老邦瑟先生哈哈大笑；他盛情邀请汤米·布罗克进洞里坐坐，尝尝一片籽蛋糕，再喝一杯「我闺女弗洛普西酿的立金花酒」。汤米·布罗克满心欢喜，把自己硬挤进了兔洞里。
 
 ===Original===
 Then old Mr. Bouncer smoked another pipe, and gave Tommy Brock a cabbage leaf cigar which was so very strong that it made Tommy Brock grin more than ever; and the smoke filled the burrow. Old Mr. Bouncer coughed and laughed; and Tommy Brock puffed and grinned.
@@ -106,9 +108,10 @@ There was not much difficulty in tracking him; he had left his footmark and gone
 The path led to a part of the thicket where the trees had been cleared; there were leafy oak stumps, and a sea of blue hyacinths﻿—but the smell that made Benjamin stop, was *not* the smell of flowers!
 
 ===Chinese===
+
 本杰明兔立刻动身，去追汤米·布罗克。
 
-追踪他倒不算费事；他一路留下脚印，慢悠悠地顺着树林里蜿蜒的小径上了山。他在这儿拱起了青苔和林酢浆草；在那儿为挖硬雀麦刨了个挺深的坑；还下了一个捕鼹鼠夹子。一条小溪横穿过小路。本杰兔轻巧地踩着干石头跳了过去；獾那沉重的脚步在泥地里印得清清楚楚。
+追踪他倒不算费事；他一路留下脚印，慢悠悠地顺着树林里蜿蜒的小径上了山。他在这儿拱起了青苔和林酢浆草；在那儿为挖硬雀麦刨了个挺深的坑；还下了一个捕鼹鼠夹子。一条小溪横穿过小路。本杰明兔轻巧地踩着干石头跳了过去；獾那沉重的脚步在泥地里印得清清楚楚。
 
 小路通向树林里一片砍伐过的空地；那儿有长满嫩叶的橡树桩，还有一片蓝色的风信子花海——可叫本杰明兔停下脚步的那股味儿，并不是花香！
 
@@ -144,21 +147,22 @@ The blue coated rabbit sat up with pricked ears﻿—
 “Which way? which way has he gone, Cousin Peter?”
 
 ===Chinese===
-本杰明兔翻过墙，跳进一片草地。他又发现一个刚下好的捕鼹鼠夹子；他仍然紧咬着汤米·布罗克的踪迹。时近傍晚了。别的兔子也都钻出洞来，享受傍晚的凉风。其中一只穿蓝外套的，独自一个，正忙着找蒲公英。——“表哥彼得！彼得兔，彼得兔！”本杰明兔大声喊。
+
+本杰明兔翻过墙，跳进一片草地。他又发现一个刚下好的捕鼹鼠夹子；他仍然紧咬着汤米·布罗克的踪迹。时近傍晚了。别的兔子也都钻出洞来，享受傍晚的凉风。其中一只穿蓝外套的，独自一个，正忙着找蒲公英。——「表哥彼得！彼得兔，彼得兔！」本杰明兔大声喊。
 
 那只穿蓝外套的兔子竖起耳朵，后腿一蹲站了起来——
 
-“出什么事啦，本杰明表弟？是猫来了？还是白鼬约翰（John Stoat Ferret）？”
+「出什么事啦，本杰明表弟？是猫来了？还是白鼬约翰（John Stoat Ferret）？」
 
-“不是，不是，不是！他把我的家人装进——汤米·布罗克——一只口袋里——你见着他了吗？”
+「不是，不是，不是！他把我的家人装进——汤米·布罗克——一只口袋里——你见着他了吗？」
 
-“汤米·布罗克？有几只啊，本杰明表弟？”
+「汤米·布罗克？有几只啊，本杰明表弟？」
 
-“七只，彼得表哥，还都是双胞胎呢！他是打这儿走的吗？求你快告诉我！”
+「七只，彼得表哥，还都是双胞胎呢！他是打这儿走的吗？求你快告诉我！」
 
-“是，是；不到十分钟前才过去……他说里头装的是毛毛虫；我那时还真觉得，作为毛毛虫，它们蹬腿蹬得未免太凶了些。”
+「是，是；不到十分钟前才过去……他说里头装的是毛毛虫；我那时还真觉得，作为毛毛虫，它们蹬腿蹬得未免太凶了些。」
 
-“往哪边？他往哪边去了，彼得表哥？”
+「往哪边？他往哪边去了，彼得表哥？」
 
 ===Original===
 “He had a sack with something ’live in it; I watched him set a mole trap. Let me use my mind, Cousin Benjamin; tell me from the beginning.” Benjamin did so.
@@ -170,13 +174,14 @@ Peter hid his dandelions, and accompanied the afflicted parent, who was all of a
 “He must be very puffed; we are close behind him, by the scent. What a nasty person!” said Peter.
 
 ===Chinese===
-“他拎着一只口袋，里头有样活的东西；我看着他下了一个捕鼬鼠夹子。让我好好动动脑子，本杰明表弟；你从头到尾说给我听。”本杰明便从头讲了一遍。
 
-“我邦瑟伯伯这把年纪了，做事却这般没轻没重，实在叫人遗憾；”彼得沉吟着说，“不过有两桩事还算叫人放心。你那一窝子还活蹦乱跳的呢；汤米·布罗克也吃过茶点了。他多半会睡上一觉，把他们留着当早饭。”“往哪边走？”“本杰明表弟，你先定定神。我清楚得很，他往哪边去了。就因为托德先生在枝条棚屋里住着，所以他准是去了托德先生在布尔陡坡顶上的另一处宅子。这一点我也摸得出几分，因为他主动提出要在棉尾巴妹妹（Sister Cottontail）家捎个口信；他说他顺路要打那儿过。”（棉尾巴嫁了一只黑兔子，搬到山坡上住了）。
+「他拎着一只口袋，里头有样活的东西；我看着他下了一个捕鼹鼠夹子。让我好好动动脑子，本杰明表弟；你从头到尾说给我听。」本杰明便从头讲了一遍。
+
+「我邦瑟伯伯这把年纪了，做事却这般没轻没重，实在叫人遗憾；」彼得沉吟着说，「不过有两桩事还算叫人放心。你那一窝子还活蹦乱跳的呢；汤米·布罗克也吃过茶点了。他多半会睡上一觉，把他们留着当早饭。」「往哪边走？」「本杰明表弟，你先定定神。我清楚得很，他往哪边去了。就因为托德先生在枝条棚屋里住着，所以他准是去了托德先生在布尔陡坡顶上的另一处宅子。这一点我也摸得出几分，因为他主动提出要在棉尾巴妹妹（Sister Cottontail）家捎个口信；他说他顺路要打那儿过。」（棉尾巴嫁了一只黑兔子，搬到山坡上住了）。
 
 彼得把自己的蒲公英藏好，陪这位心急如焚的父亲一起走，后者紧张得浑身直哆嗦。他们穿过几片田野，开始爬山；汤米·布罗克的踪迹看得一清二楚。他像是每隔十几步就要把口袋放下歇一歇。
 
-“他一定累得够呛；凭气味就知道，我们紧追在他屁股后头了。多讨厌的家伙！”彼得说。
+「他一定累得够呛；凭气味就知道，我们紧追在他屁股后头了。多讨厌的家伙！」彼得说。
 
 ===Original===
 The sunshine was still warm and slanting on the hill pastures. Halfway up, Cottontail was sitting in her doorway, with four or five half-grown little rabbits playing about her; one black and the others brown.
@@ -188,13 +193,14 @@ He had nodded, and pointed to the sack, and seemed doubled up with laughing.﻿�
 They climbed up and up;﻿—“He was at home; I saw his black ears peeping out of the hole.” “They live too near the rocks to quarrel with their neighbours. Come on, Cousin Benjamin!”
 
 ===Chinese===
+
 夕阳还暖融融地斜照在山坡的草场上。爬到半山腰，棉尾巴正坐在自家门口，四五只半大的小兔子在她身边玩耍；一只是黑的，其余都是褐色的。
 
 棉尾巴远远地看见汤米·布罗克打那儿经过。问她丈夫在不在家，她回答说，据她所见，汤米·布罗克歇了两次脚。
 
-他还冲她点点头，指了指那只口袋，笑得像是腰都直不起来了。——“快走吧，彼得；他该下锅煮他们了；走快点呀！”本杰明兔说。
+他还冲她点点头，指了指那只口袋，笑得像是腰都直不起来了。——「快走吧，彼得；他该下锅煮他们了；走快点呀！」本杰明兔说。
 
-他们越爬越高；——“他在家呢；我瞧见他那双黑耳朵从洞里探出来了。”“他们住得离岩石太近，不敢跟邻居结梁子的。走吧，本杰明表弟！”
+他们越爬越高；——「他在家呢；我瞧见他那双黑耳朵从洞里探出来了。」「他们住得离岩石太近，不敢跟邻居结梁子的。走吧，本杰明表弟！」
 
 ===Original===
 When they came near the wood at the top of Bull Banks, they went cautiously. The trees grew amongst heaped up rocks; and there, beneath a crag﻿—Mr. Tod had made one of his homes. It was at the top of a steep bank; the rocks and bushes overhung it. The rabbits crept up carefully, listening and peeping.
@@ -240,15 +246,16 @@ They crept up to the bedroom window. It was closed and bolted like the kitchen. 
 The room inside was so dark, that at first they could make out nothing; but they could hear a noise﻿—a slow deep regular snoring grunt. And as their eyes became accustomed to the darkness, they perceived that somebody was asleep on Mr. Tod’s bed, curled up under the blanket.﻿—“He has gone to bed in his boots,” whispered Peter.
 
 ===Chinese===
+
 于是他们绕过乱石，摸到屋子的另一面去。那儿又潮又臭，长满了荆棘和刺丛。
 
 两只兔子在鞋里打起了哆嗦。
 
-“哦，我那可怜的兔宝宝们！这么个鬼地方；我再也见不着他们了！”本杰明叹道。
+「哦，我那可怜的兔宝宝们！这么个鬼地方；我再也见不着他们了！」本杰明叹道。
 
 他们悄悄摸到卧室的窗前。那窗跟厨房的一样，关得死死的，还插了插销。不过有迹象表明，这扇窗近来开过；蛛网被弄乱了，窗台上还留着新鲜肮脏的脚印。
 
-屋里黑漆漆的，起初他们什么也分辨不出；可他们听得见一种声响——一阵慢悠悠、深沉、有节奏的呼噜呼噜的哼哼声。等眼睛渐渐习惯了黑暗，他们这才看出，有人正蜷在毛毯底下，在托德先生的床上睡大觉呢。——“他穿着靴子就上床了。”彼得小声说。
+屋里黑漆漆的，起初他们什么也分辨不出；可他们听得见一种声响——一阵慢悠悠、深沉、有节奏的呼噜呼噜的哼哼声。等眼睛渐渐习惯了黑暗，他们这才看出，有人正蜷在毛毯底下，在托德先生的床上睡大觉呢。——「他穿着靴子就上床了。」彼得小声说。
 
 ===Original===
 Benjamin, who was all of a twitter, pulled Peter off the windowsill.
@@ -312,11 +319,12 @@ Benjamin Bunny came out of the dark tunnel, shaking the sand from his ears; he c
 Again from the fields down below in the mist there came the angry cry of a jay﻿—followed by the sharp yelping bark of a fox!
 
 ===Chinese===
-他们挖呀挖呀，挖了好几个钟头。因为有石头挡着，地道没法挖直；可到了天亮时分，他们已经钻到厨房地板底下了。本杰明仰面朝天躺着，拼命往上刨。彼得的爪子都磨秃了；他守在地道外头，把沙子一拨一拨地往外扒。他喊了一声——天亮啦——日出啦；还说树林子下头的松鸡正吵得欢呢。
+
+他们挖呀挖呀，挖了好几个钟头。因为有石头挡着，地道没法挖直；可到了天亮时分，他们已经钻到厨房地板底下了。本杰明仰面朝天躺着，拼命往上刨。彼得的爪子都磨秃了；他守在地道外头，把沙子一拨一拨地往外扒。他喊了一声——天亮啦——日出啦；还说树林子下头的松鸦正吵得欢呢。
 
 本杰明兔从漆黑的地道里钻出来，抖掉耳朵里的沙子；用爪子抹了抹脸。山顶上的太阳，每一刻都更暖和了几分。山谷里铺着一海雪白的雾，雾里探出一片金灿灿的树梢。
 
-忽然，底下雾里的田野间，又传来一声松鸡愤怒的尖叫——紧接着，是一阵狐狸尖厉的汪汪吠叫！
+忽然，底下雾里的田野间，又传来一声松鸦愤怒的尖叫——紧接着，是一阵狐狸尖厉的汪汪吠叫！
 
 ===Original===
 Then those two rabbits lost their heads completely. They did the most foolish thing that they could have done. They rushed into their short new tunnel, and hid themselves at the top end of it, under Mr. Tod’s kitchen floor.
@@ -340,9 +348,10 @@ Mr. Tod slapped his stick upon the earth and fumed; he guessed where Tommy Brock
 He approached his house very carefully, with a large rusty key. He sniffed and his whiskers bristled. The house was locked up, but Mr. Tod had his doubts whether it was empty. He turned the rusty key in the lock; the rabbits below could hear it. Mr. Tod opened the door cautiously and went in.
 
 ===Chinese===
-他一路上山；一路上又瞧见那 unmistakable 的獾脚印，火气越发大了。谁也不像汤米·布罗克那样，把青苔拱得这般无法无天。
 
-托德先生把拐杖往地上一顿，气得直喘粗气；他猜得出汤米·布罗克上哪儿去了。更叫他恼火的是一只松鸡，死跟着他不放。那只鸟从一棵树飞到另一棵树，一路上骂骂咧咧，警告听得见的所有兔子：不是猫就是狐狸，正往这片树林子里来呢。有一回它尖叫着从他头顶上飞过——托德先生冲它一咬，汪地叫了一声。
+他一路上山；一路上又瞧见那不容错认的獾脚印，火气越发大了。谁也不像汤米·布罗克那样，把青苔拱得这般无法无天。
+
+托德先生把拐杖往地上一顿，气得直喘粗气；他猜得出汤米·布罗克上哪儿去了。更叫他恼火的是一只松鸦，死跟着他不放。那只鸟从一棵树飞到另一棵树，一路上骂骂咧咧，警告听得见的所有兔子：不是猫就是狐狸，正往这片树林子里来呢。有一回它尖叫着从他头顶上飞过——托德先生冲它一咬，汪地叫了一声。
 
 他拿出一把生了锈的大钥匙，小心翼翼地靠近自家屋子。他抽抽鼻子，胡子都炸起来了。屋子是锁着的，可托德先生疑心它未必是空的。他把那把锈钥匙在锁眼里一转；底下地板缝里的两只兔子听得清清楚楚。托德先生小心翼翼地推开门，走了进去。
 
@@ -484,11 +493,12 @@ At last Mr. Tod’s preparations were complete. The pail was full of water; the 
 Mr. Tod took a last look at the badger and softly left the room. He went out of the house, shutting the front door. The rabbits heard his footsteps over the tunnel.
 
 ===Chinese===
+
 既然他没法一下子把一整桶水都举上去，他就拿来一只牛奶罐，一罐一罐地把水舀进桶里。桶里的水越积越多，像钟摆似的晃来晃去。偶尔有一两滴水溅出来；可汤米·布罗克还是一声不落、一下不挪地打着呼噜——只除了一只眼。
 
 托德先生的一番布置总算大功告成了。桶里满满地装着水；绳子从床顶上绷得紧紧的，横过窗台，一直拴到外头那棵树上。
 
-“这一下准把我的卧室弄得一团糟；可这床我不大洗刷一番，是再也睡不着的了。”托德先生说。
+「这一下准把我的卧室弄得一团糟；可这床我不大洗刷一番，是再也睡不着的了。」托德先生说。
 
 托德先生最后瞧了那只獾一眼，轻手轻脚地退出了房间。他出了屋子，带上了前门。底下地道里的兔子听见脚步声从头顶上踩过。
 
@@ -509,7 +519,7 @@ Inside the house there was a great crash and splash, and the noise of a pail rol
 
 他绕到屋后，打算去解开绳子，好让那一桶水砸到汤米·布罗克身上——
 
-“我要给他一个不愉快的惊喜，叫醒他。”托德先生说。
+「我要给他一个不愉快的惊喜，叫醒他。」托德先生说。
 
 他前脚刚走，汤米·布罗克后脚就一骨碌爬了起来；他把托德先生的晨袍卷成一团，塞进床上的水桶底下，顶替了自己的位置，然后也溜出了房间——咧着大嘴笑得合不拢。
 
@@ -551,13 +561,14 @@ Yes﻿—there was no doubt about it﻿—it had turned out even better than he 
 “I will get soft soap, and monkey soap, and all sorts of soap; and soda and scrubbing brushes; and persian powder; and carbolic to remove the smell. I must have a disinfecting. Perhaps I may have to burn sulphur.”
 
 ===Chinese===
+
 不错——这回是板上钉钉了——事情的结局竟比他原先盘算的还要妙；那桶水砸中了可怜的老汤米·布罗克，当场就把他给砸死了！
 
-“我要把这个讨厌鬼，埋进他自己刨出来的那个坑里去。我要把被褥搬出来，搁在日头底下晒干。”托德先生说。
+「我要把这个讨厌鬼，埋进他自己刨出来的那个坑里去。我要把被褥搬出来，搁在日头底下晒干。」托德先生说。
 
-“我要把桌布洗干净，铺在草地上让日头晒白。那条毯子得挂在风口里吹；那张床得彻彻底底消一次毒，拿暖床炉烘一烘；再捂上个热水袋暖一暖。”
+「我要把桌布洗干净，铺在草地上让日头晒白。那条毯子得挂在风口里吹；那张床得彻彻底底消一次毒，拿暖床炉烘一烘；再捂上个热水袋暖一暖。」
 
-“我要去买软肥皂，去猴牌肥皂，还有各种各样牌子的肥皂；还有苏打、硬毛刷子；还有波斯粉；还有石炭酸，好去去这股味儿。我非得做一次彻底的消毒不可。说不定还得烧一烧硫磺呢。”
+「我要去买软肥皂、猴牌肥皂，还有各种各样牌子的肥皂；还有苏打、硬毛刷子；还有波斯粉；还有石炭酸，好去去这股味儿。我非得做一次彻底的消毒不可。说不定还得烧一烧硫磺呢。」
 
 ===Original===
 He hurried round the house to get a shovel from the kitchen﻿—“First I will arrange the hole﻿—then I will drag out that person in the blanket.﻿ ﻿…”
@@ -569,7 +580,8 @@ Tommy Brock was sitting at Mr. Tod’s kitchen table, pouring out tea from Mr. T
 Then Mr. Tod rushed upon Tommy Brock, and Tommy Brock grappled with Mr. Tod amongst the broken crockery, and there was a terrific battle all over the kitchen. To the rabbits underneath it sounded as if the floor would give way at each crash of falling furniture.
 
 ===Chinese===
-他急急忙忙绕到屋子那头，去厨房拿一把铁锹——“我先把那个坑收拾妥当——再把裹在毯子里的那家伙拖出来……”
+
+他急急忙忙绕到屋子那头，去厨房拿一把铁锹——「我先把那个坑收拾妥当——再把裹在毯子里的那家伙拖出来……」
 
 他推开了门……
 
@@ -633,27 +645,28 @@ Still Benjamin hesitated, and Peter kept pushing him﻿—
 Decidedly there were lively doings in Mr. Tod’s kitchen!
 
 ===Chinese===
+
 水壶掉下来的时候，还咧着嘴笑的汤米·布罗克恰好占着上风；他把托德先生像根木头似的，骨碌骨碌地一路滚着，滚出了门外。
 
 于是那撕咬扭打又到了外头；他们滚下了陡坡，一路翻下山，在岩石上磕磕碰碰地撞。汤米·布罗克和托德先生之间，这辈子是再也别想有什么情分了。
 
 等他们一走开，彼得兔和本杰明兔便从灌木丛里钻了出来——
 
-“好啦，动手吧！快进去，本杰明表弟！快进去把他们抱出来！我在门口望风。”
+「好啦，动手吧！快进去，本杰明表弟！快进去把他们抱出来！我在门口望风。」
 
 可本杰明还怕着呢——
 
-“哎呀；哎呀！他们要回来啦！”
+「哎呀；哎呀！他们要回来啦！」
 
-“不，他们回不来。”
+「不，他们回不来。」
 
-“真的回来啦！”
+「真的回来啦！」
 
-“好难听的骂人话！我看他们是摔进石矿里去了。”
+「好难听的骂人话！我看他们是摔进石矿里去了。」
 
 本杰明还在犹豫，彼得一个劲儿地推他——
 
-“快点，没事的。把烤炉的门关上，本杰明表弟，好叫他一时瞧不出少了他们。”
+「快点，没事的。把烤炉的门关上，本杰明表弟，好叫他一时瞧不出少了他们。」
 
 托德先生的厨房里，这一番热闹可真够瞧的！
 
@@ -687,9 +700,10 @@ A long new pipe and a fresh supply of rabbit tobacco was presented to Mr. Bounce
 Old Mr. Bouncer was forgiven, and they all had dinner. Then Peter and Benjamin told their story﻿—but they had not waited long enough to be able to tell the end of the battle between Tommy Brock and Mr. Tod.
 
 ===Chinese===
+
 在托德先生的厨房里，本杰明兔在一地狼藉中，穿过浓浓的灰尘，战战兢兢地摸到烤炉跟前。他打开炉门，伸手进去一摸，摸到一团暖烘烘、直动弹的东西。他小心翼翼地抱了出来，回到彼得兔身边。
 
-“我把他们抱出来了！我们能跑得掉吗？要不要躲一躲，彼得表哥？”
+「我把他们抱出来了！我们能跑得掉吗？要不要躲一躲，彼得表哥？」
 
 彼得竖起了耳朵；树林子里还远远地回荡着厮打的声响。
 

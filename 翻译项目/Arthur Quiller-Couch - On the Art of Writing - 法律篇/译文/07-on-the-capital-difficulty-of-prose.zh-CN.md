@@ -106,9 +106,8 @@ Let us make a leap in time and contrast this with Tyndale and the translators of
 There you have something clean beyond what Malory or Berners could compass: there you have a different kind of high moment—a high moment of philosophising: there you have emotion impregnated with thought. It was necessary that our English verse even after Chaucer, our English prose after Malory and Berners, should overcome this most difficult gap (which stands for a real intellectual difference) if it aspired to be what today it is—a language of the first class, comparable with Greek and certainly no whit inferior to Latin or French.
 
 ===Chinese===
-这里你们所见的，已全然超出马洛礼或伯纳斯所能达到的范围：这是一种不同种类的高昂时刻——一种哲思的高昂时刻：这里是浸透了思想的情感。我们的英语诗即便在乔叟（Chaucer）之后、我们的英语散文在马洛礼与伯纳斯之后，都必须跨越这道最艰难的鸿沟（它代表着一道实实在在的智性差异），才能有望成为它今日的模样——一等的语言，可与希腊语比肩，而且绝不比拉丁语或法语逊色半分。
 
----
+这里你们所见的，已全然超出马洛礼或伯纳斯所能达到的范围：这是一种不同种类的高昂时刻——一种哲思的高昂时刻：这里是浸透了思想的情感。我们的英语诗即便在乔叟（Chaucer）之后、我们的英语散文在马洛礼与伯纳斯之后，都必须跨越这道最艰难的鸿沟（它代表着一道实实在在的智性差异），才能有望成为它今日的模样——一等的语言，可与希腊语比肩，而且绝不比拉丁语或法语逊色半分。
 
 ===Original===
 Let us leave prose for a moment, and see how Verse threw its bridge over the gap. If you would hear the note of Chaucer at its deepest, you will find it in the famous exquisite lines of the Prioress’ Prologue:—
@@ -308,7 +307,8 @@ And that is really as far as he gets. He goes on
 > Fredome mayse man to hafe liking.
 
 ===Chinese===
-> 自由使人得遂所愿。
+
+> 自由使人心有所喜。
 
 ===Original===
 (Freedom makes man to choose what he likes; that is, makes him free)

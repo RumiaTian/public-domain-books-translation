@@ -4,7 +4,8 @@
 This book is not written with the idea of adding to or improving on the Conservative philosophy. Or of “bringing it up to date.” The ancient and tested truths that guided our Republic through its early days will do equally well for us. The challenge to Conservatives today is quite simply to demonstrate the bearing of a proven philosophy on the problems of our own time.
 
 ===Chinese===
-本书的写作，无意于对保守主义（Conservative）哲学有所增补或改进，也无意于使之“与时俱进”。那些在共和国早期指引我们一路走来的古老而经过检验的真理，对我们同样适用。今天保守主义者面临的挑战，说到底就是证明一种已被验证的哲学与我们时代诸问题之间的关联。
+
+本书的写作，无意于对保守主义（Conservative）哲学有所增补或改进，也无意于使之「与时俱进」。那些在共和国早期指引我们一路走来的古老而经过检验的真理，对我们同样适用。今天保守主义者面临的挑战，说到底就是证明一种已被验证的哲学与我们时代诸问题之间的关联。
 
 ===Original===
 I should explain the considerations that led me to join in this effort. I am a politician, a United States Senator. As such, I have had an opportunity to learn something about the political instincts of the American people, I have crossed the length and breadth of this great land hundreds of times and talked with tens of thousands of people, with Democrats and Republicans, with farmers and laborers and businessmen. I find that America is fundamentally a Conservative nation. The preponderant judgment of the American people, especially of the young people, is that the radical, or Liberal, approach has not worked and is not working. They yearn for a return to Conservative principles.
@@ -16,7 +17,8 @@ I should explain the considerations that led me to join in this effort. I am a p
 At the same time, I have been in a position to observe firsthand how Conservatism is faring in Washington. And it is all too clear that in spite of a Conservative revival among the people the radical ideas that were promoted by the New and Fair Deals under the guise of Liberalism still dominate the councils of our national government.
 
 ===Chinese===
-与此同时，我一直有机会就近观察保守主义在华盛顿的境遇。而再清楚不过的是：尽管人民中间出现了保守主义的复兴，但在自由主义旗号下由新政（New Deal）和公平政策（Fair Deal）推行的种种激进观念，仍然主宰着我们国家政府的议事决策。
+
+与此同时，我一直有机会就近观察保守主义在华盛顿的境遇。而再清楚不过的是：尽管人民中间出现了保守主义的复兴，但在自由派旗号下由新政（New Deal）和公平政策（Fair Deal）推行的种种激进观念，仍然主宰着我们国家政府的议事决策。
 
 ===Original===
 In a country where it is now generally understood and proclaimed that the people’s welfare depends on individual self reliance rather than on state paternalism, Congress annually deliberates over whether the *increase* in government welfarism should be small or large.
@@ -40,7 +42,8 @@ In a country where it is now generally understood and proclaimed that individual
 In a country where it is now generally understood and proclaimed that Communism is an enemy bound to destroy us, Congress annually deliberates over means of “coexisting” with the Soviet Union.
 
 ===Chinese===
-在一个共产主义是注定要毁灭我们的敌人这一点已被普遍理解并宣示的国家里，国会却年复一年地讨论与苏联“共存”的办法。
+
+在一个共产主义是注定要毁灭我们的敌人这一点已被普遍理解并宣示的国家里，国会却年复一年地讨论与苏联「共存」的办法。
 
 ===Original===
 And so the question arises: Why have American people been unable to translate their views into appropriate political action? Why should the nation’s underlying allegiance to Conservative principles have failed to produce corresponding deeds in Washington?
@@ -58,7 +61,8 @@ I do not blame my brethren in government, all of whom work hard and conscientiou
 Perhaps we suffer from an over-sensitivity to the judgments of those who rule the mass communications media. We are daily consigned by “enlightened” commentators to political oblivion: Conservatism, we are told, is out-of-date. The charge is preposterous and we ought boldly to say so. The laws of God, and of nature, have no dateline. The principles on which the Conservative political position is based have been established by a process that has nothing to do with the social, economic and political landscape that changes from decade to decade and from century to century. These principles are derived from the nature of man, and from the truths that God has revealed about His creation. Circumstances do change. So do the problems that are shaped by circumstances. But the principles that govern the solution of the problems do not. To suggest that the Conservative philosophy is out of date is akin to saying that the Golden Rule, or the Ten Commandments or Aristotle’s *Politics* are out of date. The Conservative approach is nothing more or less than an attempt to apply the wisdom and experience and the revealed truths of the past to the problems of today. The challenge is not to find new or different truths, but to learn how to apply established truths to the problems of the contemporary world. My hope is that one more Conservative voice will be helpful in meeting this challenge.
 
 ===Chinese===
-或许我们是对大众传播媒体主宰者的评判过于敏感了。我们天天被“开明的”评论员打入政治遗忘的冷宫：保守主义，我们被告知，已经过时了。这种指控荒谬绝伦，我们理应大胆地这样说。上帝的律法和自然的律法没有时效期限。保守主义政治立场所依据的各项原则，其确立过程与那十年一变、百年一改的社会、经济、政治图景毫无关系。这些原则源自人的本性，源自上帝关于其造化所启示的真理。环境会变，由环境塑成的问题也会变，但支配这些问题之解决的原则不变。说保守主义哲学已经过时，无异于说金律、十诫或亚里士多德的《政治学》已经过时。保守主义的主张，无非就是试图把过去的智慧、经验和启示的真理应用于今天的问题。挑战不在于寻找新的或不同的真理，而在于学会如何把确立已久的真理应用于当代世界的问题。我的希望是，多一个保守主义的声音，将有助于应对这一挑战。
+
+或许我们是对大众传播媒体主宰者的评判过于敏感了。我们天天被「开明的」评论员打入政治遗忘的冷宫：保守主义，我们被告知，已经过时了。这种指控荒谬绝伦，我们理应大胆地这样说。上帝的律法和自然的律法没有时效期限。保守主义政治立场所依据的各项原则，其确立过程与那十年一变、百年一改的社会、经济、政治图景毫无关系。这些原则源自人的本性，源自上帝关于其造化所启示的真理。环境会变，由环境塑成的问题也会变，但支配这些问题之解决的原则不变。说保守主义哲学已经过时，无异于说金律、十诫或亚里士多德的《政治学》已经过时。保守主义的主张，无非就是试图把过去的智慧、经验和启示的真理应用于今天的问题。挑战不在于寻找新的或不同的真理，而在于学会如何把确立已久的真理应用于当代世界的问题。我的希望是，多一个保守主义的声音，将有助于应对这一挑战。
 
 ===Original===
 This book is an attempt to bridge the gap between theory and practice. I shall draw upon my speeches, the radio and television broadcasts and the notes I have made over the years in the hope of doing what one is often unable to do in the course of a harried day’s work on the Senate floor: to show the connection between Conservative principles so widely espoused, and Conservative action, so generally neglected.
@@ -242,7 +246,8 @@ In part, we were swindled. There are occasions when we have elevated men and pol
 The Frenchman, Alexis de Tocqueville, probably the most clairvoyant political observer of modern times, saw the danger when he visited this country in the 1830s. Even then he foresaw decay for a society that tended to put more emphasis on its democracy than on its republicanism. He predicted that America would produce, not tyrants but “guardians.” And that the American people would “console themselves for being in tutelage by the reflection that they have chosen their own guardians. Every man allows himself to be put in lead-strings, because he sees that it is not a person nor a class of persons, but the people at large that hold the end of his chain.”
 
 ===Chinese===
-法国人阿历克西·德·托克维尔——大概是现代最有先见之明的政治观察家——在 19 世纪 30 年代（1830s）访问这个国家时就看出了危险。即使在那时，他已预见：一个偏重民主甚于共和的社会终将衰朽。他预言美国产生的将不是暴君，而是「监护者」。而美国人民会「因为想到监护者是自己选的，便为处于受监护状态而自宽自解。每个人都任由自己被套上绳索，因为他看到握着绳索另一端的不是某个人、也不是某个阶级，而是全体人民」。
+
+法国人阿历克西·德·托克维尔——大概是现代最有先见之明的政治观察家——在 19 世纪 30 年代（1830s）访问这个国家时就看出了危险。即使在那时，他已预见：一个偏重民主甚于共和的社会终将衰朽。他预言美国产生的将不是暴君，而是「监护者」。而美国人民会「因为想到监护者是自己选的，便为处于受监护状态而自宽自解。每个人都任由自己被套上牵引带，因为他看到握着牵引带另一端的不是某个人、也不是某个阶级，而是全体人民」。
 
 ===Original===
 Our tendency to concentrate power in the hands of a few men deeply concerns me. We can be conquered by bombs or by subversion; but we can also be conquered by neglect﻿—by ignoring the Constitution and disregarding the principles of limited government. Our defenses against the accumulation of unlimited power in Washington are in poorer shape, I fear, than our defenses against the aggressive designs of Moscow. Like so many other nations before us, we may succumb through internal weakness rather than fall before a foreign foe.
@@ -1110,7 +1115,8 @@ We do not, of course, want to achieve victory by force of arms. If possible, ove
 The rallying cry of an appeasement organization, portrayed in a recent novel on American politics, was “I would rather crawl on my knees to Moscow than die under an Atom bomb.” This sentiment, of course, repudiates everything that is courageous and honorable and dignified in the human being. We must﻿—as the first step toward saving American freedom﻿—affirm the contrary view and make it the cornerstone of our foreign policy: that we would rather die than lose our freedom. There are ways which I will suggest later on﻿—not easy ways, to be sure﻿—in which we may save both our freedom *and* our lives; but all such suggestions are meaningless and vain unless we first understand what the objective is. We want to stay alive, of course; but more than that we want to be free. We want to have peace; but before that we want to establish the conditions that will make peace tolerable. “Like it or not,” Eugene Lyons has written, “the great and inescapable task of our epoch is not to end the Cold War but to win it.”
 
 ===Chinese===
-在最近一部描写美国政治的小说里，一个绥靖组织的鼓动口号是：「我宁肯跪着爬向莫斯科，也不愿死在原子弹底下。」这种心绪，自然把人身上一切有勇气、有荣誉感、有尊严的东西全盘否弃。我们必须——作为挽救美国自由的第一步——申明相反的立场，并把它立为我们外交政策的基石：我们宁死也不丧失自由。下文我会提出一些办法——诚然不是容易的办法——凭此我们或许能既保住自由，*又*保住性命；但除非我们先弄清目标是什么，一切这类提议都毫无意义、终归落空。我们当然想活下去；但更要紧的，我们要自由。我们要和平；但在那之前，我们要先确立使和平变得可以容忍的条件。尤金·莱昂斯（Eugene Lyons）写道：「无论你喜欢与否，我们这个时代伟大而无可回避的任务，不是结束冷战，而是打赢冷战。」
+
+在最近一部描写美国政治的小说里，一个绥靖组织的鼓动口号是：「我宁肯跪着爬向莫斯科，也不愿死在原子弹底下。」这种心绪，自然把人身上一切有勇气、有荣誉感、有尊严的东西全盘否弃。我们必须——作为挽救美国自由的第一步——申明相反的立场，并把它立为我们外交政策的基石：我们宁死也不丧失自由。下文我会提出一些办法——诚然不是容易的办法——凭此我们或许能既保住自由，*又*保住性命；但除非我们先弄清目标是什么，一切这类提议都毫无意义、终归落空。我们当然想活下去；但更要紧的，我们要自由。我们要和平；但在那之前，我们要先确立使和平变得可以容忍的条件。尤金·里昂斯（Eugene Lyons）写道：「无论你喜欢与否，我们这个时代伟大而无可回避的任务，不是结束冷战，而是打赢冷战。」
 
 ===Original===
 I suggest that we look at America’s present foreign policy, and ask whether it is conducive to victory. There are several aspects of this policy. Let us measure each of them by the test: Does it help defeat the enemy?
@@ -1118,7 +1124,7 @@ I suggest that we look at America’s present foreign policy, and ask whether it
 ===Chinese===
 我提议我们检视美国当前的外交政策，问一问它是否有助于取得胜利。这项政策有若干侧面。让我们用这把检验尺逐一衡量：它是否有助于击败敌人？
 
-Defensive Alliances / 防御性同盟
+### Defensive Alliances / 防御性同盟
 
 ===Original===
 Through NATO, SEATO and the Central Treaty Organization in mid-Asia, we have served notice on the Kremlin that overt Communist aggression in certain areas of the world will be opposed by American arms. It is likely that the existence of these alliances has helped discourage military adventurism by the Communists.
@@ -1156,7 +1162,7 @@ Finally﻿—and I consider this the most serious defect of all﻿—the allianc
 ===Chinese===
 最后——我认为这是全部缺陷中最严重的一条——同盟体系就其本性与取向而言是全然防御性的。鉴于共产党人进取的进攻战略，这一事实最终注定它要失败。处于战争之中的国家，若采取纯防御的战略，休想指望长久存活。正如拒绝出拳的拳击手迟早要被击倒，一味设防的国家迟早要被击溃。只要同敌人的每一次遭遇都依对方的主动、在对方选定的场地、用对方选定的武器来进行，我们就会把冷战一直输下去。
 
-Foreign Aid / 对外援助
+### Foreign Aid / 对外援助
 
 ===Original===
 Another aspect of our policy is the Foreign Aid program. To it, in the last fourteen years, we have committed over eighty billions of American treasure﻿—in grants, loans, material, and technical assistance. I will not develop here what every thinking American knows about this Gargantuan expenditure﻿—that it has had dire consequences, not only for the American taxpayer, but for the American economy; that it has been characterized by waste and extravagance both overseas and in the agencies that administer it; and that it has created a vast reservoir of anti-Americanism among proud peoples who, however irrationally, resent dependence on a foreign dole. I would rather put the question, Has the Foreign Aid program, for all of its drawbacks, made a compensating contribution toward winning the Cold War?
@@ -1224,7 +1230,7 @@ In the future, if our methods are to be in tune with our true objectives, we wil
 ===Chinese===
 今后，倘若要让我们的方法同真正的目标合拍，我们将把对外援助限于军事与技术援助，只提供给那些需要它、并矢志于击败世界共产主义这一共同目标的国家。
 
-Negotiations / 谈判
+### Negotiations / 谈判
 
 ===Original===
 As I write, the world is waiting for another round of diplomatic conferences between East and West. A full scale summit meeting is scheduled for Spring; later on, President Eisenhower and Premier Khrushchev will have further talks in the Soviet Union. And we are told that this is only the beginning of a long-range American policy to try to settle world problems by “negotiation.”
@@ -1242,7 +1248,8 @@ As the preparations for the Spring meetings go forward, I am struck by a singula
 I maintain there *is* harm in talking under present conditions. There are several reasons why this is so. First of all, Communists do not look upon negotiations, as we do, as an effort to reach an agreement. For them, negotiations are simply an *instrument* of political warfare. For them, a summit meeting is another battle in the struggle for the world. A diplomatic conference, in Communist language, is a “propaganda forum from which to speak to the masses over the heads of their leaders.”
 
 ===Chinese===
-我要指出：在目前的条件下，谈话*确有*害处。何以如此，有数条理由。首先，共产党人不象我们这样，把谈判看作达成协议的努力。对他们来说，谈判不过是政治战的一种*工具*。在他们眼里，一次首脑会议，不过是争夺世界的斗争中的又一场战斗。用共产党的话说，一次外交会议，是一个「越过各国领导人直接向群众讲话的宣传讲坛」。
+
+我要指出：在目前的条件下，谈话*确有*害处。何以如此，有数条理由。首先，共产党人不像我们这样，把谈判看作达成协议的努力。对他们来说，谈判不过是政治战的一种*工具*。在他们眼里，一次首脑会议，不过是争夺世界的斗争中的又一场战斗。用共产党的话说，一次外交会议，是一个「越过各国领导人直接向群众讲话的宣传讲坛」。
 
 ===Original===
 Of course, if the Communists can obtain a formal agreement beneficial to them, so much the better. But if not the negotiations themselves will provide victory enough. For example, when the Soviets challenged our rights in West Berlin, we handed them a victory by the mere act of sitting down at the conference table. By agreeing to negotiate on that subject, we agreed that our rights in Berlin were “negotiable”﻿—something they never were before. Thus we acknowledged, in effect, the inadequacy of our position, and the world now expects us to adjust it as proof of our good faith. Our answer to Khrushchev’s ultimatum should have been that the status of West Berlin concerns only West Berliners and the occupying powers, and is therefore not a matter that we are prepared to discuss with the Soviet Union. That would have been the end of the Berlin “crisis.”
@@ -1268,7 +1275,7 @@ The next time we are urged to rush to the conference table in order to “relax 
 ===Chinese===
 下一次再有人敦促我们赶赴谈判桌去「缓和国际紧张局势」时，让我们用这个简单的事实来定夺反应：东西方之间仅有的那些「紧张」，都是共产党人制造的，而且是蓄意制造的。因此，凭克里姆林宫的单方面行动，它们就可以被「缓和」。而一旦我们决定用「谈判达成的妥协」来缓和紧张，我们就已经决定让西方交出某种有价值的东西。
 
-The "Exchange" Program / 「交流」计划
+### The "Exchange" Program / 「交流」计划
 
 ===Original===
 In recent months, the so-called exchange program has become an increasingly prominent feature of American foreign policy. The program began modestly enough in 1955 at the Geneva Summit Meeting, when we agreed with the Soviets to promote “cultural exchanges” between the two countries. Since then we have exchanged everything from opera companies and basketball teams to trade exhibitions and heads of governments. We are told that these exchanges are our best hope of peace﻿—that if only the American and Russian peoples can learn to “understand” each other, they will be able to reconcile their differences.
@@ -1324,7 +1331,7 @@ Many people contend that a “normalization” of Soviet-American relations, as 
 ===Chinese===
 许多人主张，交流计划所设想的美苏关系「正常化」，不过是给予共产党政权外交承认这一做法在逻辑上的延伸。我同意。既然如此，我认为美国重新审视它同共产党政权的外交关系问题，才是明智之举。我们时常听到有人说，承认使我们得以在共产党国家收集情报。然而我不知道，我们在莫斯科的外交使团在这方面带来的任何一点好处，有哪一点不会加倍地归到苏联头上——凭它派驻华盛顿及美国其他城市的外交间谍班子。撇开间谍活动的可能不谈，我相当确信：一旦我们宣布美利坚合众国不承认赫鲁晓夫先生那伙凶残的捧场者是俄国人民或任何别国人民的合法统治者，我们处理冷战的整个路数就会立刻好转。撤销承认不仅会使美国人民对共产主义的态度更趋强硬；它还会给被奴役的人民以勇气，帮助他们推翻囚禁他们的人。我们不承认红色中国的现行政策是完全正确的，这项政策背后的理由同样适用于苏联及其欧洲卫星国。如果我们的目标是赢得冷战，我们现在就着手，拒绝把我们道义上的支持给予那些我们决意击败的政权。
 
-Disarmament / 裁军
+### Disarmament / 裁军
 
 ===Original===
 For many years, our policy-makers have paid lip-service to the idea of disarmament. This seems to be one of the ways, in modern diplomacy, of proving your virtue. Recently, however﻿—under strong Communist propaganda pressure﻿—we have acted as though we mean this talk to be taken seriously. I cite our government’s momentous decision to suspend nuclear tests.
@@ -1374,7 +1381,7 @@ If our objective is victory over Communism, we must achieve superiority in all o
 ===Chinese===
 如果我们的目标是战胜共产主义，我们就必须在一切可能有助于达成这一目标的武器——军事的，以及政治的和经济的——上都取得优势。这样一项计划要花钱；但只要钱花得明智而有效率，我就愿意花。我不赞成为国家的安全「节省」。作为一个保守主义者（Conservative），我痛惜供养世界上头号军事建制所需要的那笔巨额税款。但我更加痛惜外国征服得逞的前景——而一旦失去那个军事建制，这种征服顷刻便能实现。
 
-United Nations / 联合国
+### United Nations / 联合国
 
 ===Original===
 Support of the United Nations, our leaders earnestly proclaim, is one of the cornerstones of American foreign policy. I confess to being more interested in whether American foreign policy has the support of the United Nations.
@@ -1430,7 +1437,7 @@ Withdrawal from the United Nations is probably not the answer to these problems.
 ===Chinese===
 退出联合国，恐怕不是解决这些问题的办法。出于若干理由，那条路并不可行。但我们应该确保：我们所承担义务的性质，必须是足以增进美国利益的；而这将要求改变我们目前对联合国的某些态度和政策。让那些「联合国至上」派——此辈在我国为数不少——把他们对「国际合作」的热情放到恰当的位置上。让他们明白：战胜共产主义必须*先于*持久和平的实现。一句话，让他们盯住目标不放。
 
-Aid to Communist Governments / 对共产党政府的援助
+### Aid to Communist Governments / 对共产党政府的援助
 
 ===Original===
 There is one aspect of our policy that *is* offensive-minded﻿—in the minds of its authors, anyway. Its effect, unfortunately, is exactly opposite to the one intended.
@@ -1468,7 +1475,7 @@ We must realize that the captive *peoples* are our friends and potential allies�
 ===Chinese===
 我们必须认识到：被奴役的*人民*是我们的朋友和潜在的同盟者——而不是他们的统治者。一个真正以进攻为念的战略，会承认被奴役的人民是我们在反共战争中最强大的武器，并且会鼓励他们推翻囚禁他们的人。强化那些囚禁者的政策，只会把共产主义帝国内部的那场大震荡往后拖延——而那场震荡，正是我们不诉诸核战争而击败共产主义的最大指望。
 
-Toward Victory / 迈向胜利
+### Toward Victory / 迈向胜利
 
 ===Original===
 By measuring each aspect of our foreign policy against the standard﻿—Is it helpful in defeating the enemy?﻿—we can understand why the past fourteen years have been marked by frustration and failure. We have not gotten ahead because we have been travelling the wrong road.
@@ -1488,7 +1495,7 @@ It is less easy to stake out the right road. For in terms of our own experience 
 ===Chinese===
 1. 关键的标桩是目标，我们绝不可让它离开视线。目标不是同共产主义进行一场斗争，而是打赢这场斗争。
 
-Our Goal Must Be Victory / 我们的目标必须是胜利
+### Our Goal Must Be Victory / 我们的目标必须是胜利
 
 ===Original===
 2. Our strategy must be primarily offensive in nature. Given the dynamic, revolutionary character of the enemy’s challenge, we cannot win merely by trying to hold our own. In addition to parrying his blows, we must strike our own. In addition to guarding our frontiers, we must try to puncture his. In addition to keeping the free world free, we must try to make the Communist world free. To these ends, we must always try to engage the enemy at times and places, and with weapons, of our own choosing.

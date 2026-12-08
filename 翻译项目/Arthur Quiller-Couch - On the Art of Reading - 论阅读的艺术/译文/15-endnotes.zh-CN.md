@@ -42,7 +42,8 @@
 4. The reference given is *Zeitschr. f. Ethnologie*, XIX 30 ff. ↩︎
 
 ===Chinese===
-3. 《奥德赛》（*The Odyssey*），Book VI, lines 81–86。 ↩︎
+
+3. 《奥德赛》（*The Odyssey*），第六卷，第 81–86 行。 ↩︎
 
 4. 所给出的出处是 *Zeitschr. f. Ethnologie*，XIX，第 30 页及以下。 ↩︎
 
@@ -88,15 +89,17 @@
 13. Charles Reade notes this in *The Cloister and the Hearth*, chapter LXI. ↩︎
 
 ===Chinese===
+
 12. 应当公道地说明：迈尔斯（Myers）在其最终版中删去了「大马士革」一节。 ↩︎
 
-13. 查尔斯·里德（Charles Reade）在《修道院与炉边》（*The Cloister and the Hearth*）chapter LXI 中提到了这一点。 ↩︎
+13. 查尔斯·里德（Charles Reade）在《修道院与炉边》（*The Cloister and the Hearth*）第六十一章中提到了这一点。 ↩︎
 
 ===Original===
 14. The loose and tautologous style of this Preface is worth noting. Likely enough Browne wrote it in a passion that deprived him of his habitual self-command. One phrase alone reveals the true Browne—that is, Browne true to himself: "and time that brings other things to light, should have satisfied me in the remedy of its oblivion. ↩︎
 
 ===Chinese===
-14. 这篇序言松散而叠床架屋的文体，值得注意。布朗（Browne）多半是在一阵激情之中写下它的，那阵激情剥夺了他惯常的自制。唯独有一个短语，显露了真实的布朗——即忠于自己的布朗：「而时间既使别的事物重见天日，本该让我在补救它的湮没这件事上得到满足。 ↩︎
+
+14. 这篇序言松散而叠床架屋的文体，值得注意。布朗（Browne）多半是在一阵激情之中写下它的，那阵激情剥夺了他惯常的自制。唯独有一个短语，显露了真实的布朗——即忠于自己的布朗：「而时间——它终会使别的事物现出光来——原也该以遗忘这一剂药使我称心满意。」 ↩︎
 
 ===Original===
 15. Well! … my education is at last finished: indeed it would be strange, if, after five years' hard application, anything were left incomplete. Happily that is all over now; and I have nothing to do, but to exercise my various accomplishments.
@@ -112,6 +115,7 @@
  Well, to be sure, how much have I fagged through—; the only wonder is that one head can contain it all.
 
 ===Chinese===
+
 15. 「好了！……我的教育总算完成了：确实，倘若五年刻苦用功之后，还有什么没有学全，那才怪呢。幸好如今一切都已经过去；我再没有什么事可做，只消把我的种种才艺一一施展出来。
 
  「让我想想！——至于法文，我已然精通，说起来即便说不上比英文更流利，也不相上下。意大利文我能毫不费力地阅读，发音也极好：至少同我任何一位朋友一样好，甚至更好；而意大利文求到这个地步，也就尽够了。音乐我一直学到腻烦欲呕。不过……家里有客的时候，弹奏起来总是件赏心乐事。我还得继续稍微练一练；——我想，这是如今我唯一还需要精进的东西。再说，还有我的意大利歌曲！人人都承认我唱得有情有味；既然能以此自许的人寥寥无几，我居然能唱，自然格外欢喜。
@@ -122,7 +126,7 @@
 
  「至于那些寻常科目——地理、历史、诗歌、哲学——谢天谢地，我全都修完了！这样，我不但可以自视为才艺完足，而且算得上学识淹博了。
 
- 「唉，可不是么，我苦熬着学完了多少东西——；唯一的稀奇事是，一颗脑袋竟能装得下这许多。
+ 「唉，可不是么，我苦熬着学完了多少东西——；唯一的稀奇事是，一颗脑袋竟能装得下这许多。」
 
 ===Original===
  I found this in a little book *Thoughts of Divines and Philosophers*, selected by Basil Montagu. The quotation is signed "J. T." I cannot trace it, but suspect Jane Taylor. ↩︎

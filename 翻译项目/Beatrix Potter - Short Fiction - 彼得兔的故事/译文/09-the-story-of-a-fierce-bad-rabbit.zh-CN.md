@@ -12,13 +12,14 @@ He doesn’t say “Please.” He takes it!
 And he scratches the good Rabbit very badly.
 
 ===Chinese===
+
 这一只呢，是一只凶巴巴的坏兔子——你瞧他那凶神恶煞的胡子，还有那爪子，还有那条翘得老高的尾巴。
 
 这一只呢，是一只乖巧温顺的好兔子。兔妈妈给了他一根胡萝卜。
 
 那只坏兔子也想要些胡萝卜吃。
 
-他连一声“请”都不说，上去就抢！
+他连一声「请」都不说，上去就抢！
 
 不但抢，他还狠狠地抓伤了那只好兔子。
 
@@ -34,15 +35,16 @@ He comes creeping up behind the trees.
 And then he shoots—**Bang!**
 
 ===Chinese===
+
 那只好兔子悄悄溜走了，躲进一个洞里，心里好生难过。
 
 这时候来了一个人，手里端着一把枪。
 
-他瞧见有个东西蹲在一截木头上歇脚。他还当是只挺稀罕的鸟儿呢！
+他瞧见有个东西坐在长凳上歇脚。他还当是只挺稀罕的鸟儿呢！
 
 他悄悄地，猫着腰，从树后头摸了过来。
 
-紧接着，他开枪了——“砰！”
+紧接着，他开枪了——「砰！」
 
 ===Original===
 This is what happens—
@@ -54,9 +56,10 @@ The good Rabbit peeps out of its hole,
 And it sees the bad Rabbit tearing past—without any tail or whiskers!
 
 ===Chinese===
+
 接下来发生的事嘛——是这样：
 
-可等他端着枪冲上前去，木头上剩下的，就只有这些了。
+可等他端着枪冲上前去，长凳上剩下的，就只有这些了。
 
 那只好兔子从洞里探出头来一瞧，
 

@@ -258,11 +258,12 @@ Jayne
 *They drink the toast, saying, “The Next Chapter!”*
 
 ===Chinese===
+
 奥布里
 那位女士，我亲爱的弗兰克，属于下一章，而在那一章里，她的名字是奥布里·坦奎雷夫人。
 杰恩
-*（举起咖啡杯。）*那么，按老派规矩，我提议干一杯。奥布里，弗兰克，我为“下一章”干杯！
-*（众人举杯同饮，齐道：“下一章！”）*
+*（举起咖啡杯。）*那么，按老派规矩，我提议干一杯。奥布里，弗兰克，我为「下一章」干杯！
+*（众人举杯同饮，齐道：「下一章！」）*
 
 ===Original===
 Aubrey
@@ -305,10 +306,11 @@ Misquith
 “My marriage is not even the conventional sort of marriage likely to satisfy society.”
 
 ===Chinese===
+
 杰恩
 让我想想——
 米斯基斯
-“我这门婚事，甚至连那种能让社会满意的常规婚姻都不是。”
+「我这门婚事，甚至连那种能让社会满意的常规婚姻都不是。」
 
 ===Original===
 Jayne
@@ -437,10 +439,11 @@ Drummle
 For *this* dinner, of course﻿—really, Frank! At a quarter to eight, in fact, I found myself trimming my nails, with ten minutes to spare. Just then enter my man with a note﻿—would I hasten, as fast as cab could carry me, to old Lady Orreyed in Bruton Street?﻿—“sad trouble.” Now, recollect, please, I had ten minutes on my hands, old Lady Orreyed was a very dear friend of my mother’s, and was in some distress.
 
 ===Chinese===
+
 米斯基斯
 为哪顿晚餐——鱼和肉排那顿？
 德鲁姆尔
-当然是为*这顿*晚餐——真是的，弗兰克！八点差一刻的时候，我发现自己已经在修指甲，还富余十分钟。恰在此时我的仆人拿着一张便条进来——问我能否以马车所能及的速度，火速赶往布鲁顿街（Bruton Street）的奥雷耶德老夫人（old Lady Orreyed）处？——“有伤心事。”你们想想，我手头正闲着十分钟，奥雷耶德老夫人是我母亲的一位至交，又正伤心难过。
+当然是为*这顿*晚餐——真是的，弗兰克！八点差一刻的时候，我发现自己已经在修指甲，还富余十分钟。恰在此时我的仆人拿着一张便条进来——问我能否以马车所能及的速度，火速赶往布鲁顿街（Bruton Street）的奥雷耶德老夫人（old Lady Orreyed）处？——「有伤心事。」你们想想，我手头正闲着十分钟，奥雷耶德老夫人是我母亲的一位至交，又正伤心难过。
 
 ===Original===
 Aubrey
@@ -533,8 +536,9 @@ Misquith
 Very good, Cayley! Bravo!
 
 ===Chinese===
+
 德鲁姆尔
-你们不——？哦，当然不知道。赫维小姐——如今是奥雷耶德夫人了——是这样一位女士：倘若出现在警局或离婚法庭的报道里，多半会被、或许曾经被描述为“女演员”。倘若她出身于我们这个先进文明的更低阶层，一旦司法调查起来，她同样有理由把自己的行当说成是裁缝。说句公道话，她是那类不朽阶层中的一个典型。论外貌，造化出于奇诡的任性，竟出落得异乎寻常地美；论心智，她连蓄意为恶的力气都没有。给她画一幅肖像，那会象征一个十足的贵妇；在她那线条绝美的手臂上划开一条血管，流出来的却是最劣等的*家常餐酒*！她的情感、情绪、冲动，乃至她的整个存在——一场滑稽戏！一头金发，二十五岁，有气无力地轻佻快活；在温文些的人群里是人人可得之物，在粗野些的人群里——恕我直言——是人人已得之物！医生，这位就是已成为新任奥雷耶德夫人的赫维小姐。您喜欢这幅画像吗？
+你们不——？哦，当然不知道。赫维小姐——如今是奥雷耶德夫人了——是这样一位女士：倘若出现在警局或离婚法庭的报道里，多半会被、或许曾经被描述为「女演员」。倘若她出身于我们这个先进文明的更低阶层，一旦司法调查起来，她同样有理由把自己的行当说成是裁缝。说句公道话，她是那类不朽阶层中的一个典型。论外貌，造化出于奇诡的任性，竟出落得异乎寻常地美；论心智，她连蓄意为恶的力气都没有。给她画一幅肖像，那会象征一个十足的贵妇；在她那线条绝美的手臂上划开一条血管，流出来的却是最劣等的*家常餐酒*！她的情感、情绪、冲动，乃至她的整个存在——一场滑稽戏！一头金发，二十五岁，有气无力地轻佻快活；在温文些的人群里是人人可得之物，在粗野些的人群里——恕我直言——是人人已得之物！医生，这位就是已成为新任奥雷耶德夫人的赫维小姐。您喜欢这幅画像吗？
 米斯基斯
 精彩，凯利！好极了！
 
@@ -689,10 +693,11 @@ Drummle
 Oh, Nugent Warrinder’s engagement to Lady Alice Tring. I’ve heard of that. They’re not to be married till the spring.
 
 ===Chinese===
+
 杰恩
 我是说，在我们的朋友中间。
 德鲁姆尔
-哦，纽金特·沃林德（Nugent Warrinder）和爱丽丝·特林小姐（Lady Alice Tring）订婚的事。我听说了。他们要到春天才结婚。
+哦，纽金特·沃林德（Nugent Warrinder）和爱丽丝·特林女勋爵（Lady Alice Tring）订婚的事。我听说了。他们要到春天才结婚。
 
 ===Original===
 Jayne
@@ -1093,10 +1098,11 @@ Drummle
 At the Stratfields’. That’s very pleasant.
 
 ===Chinese===
+
 杰恩
 凯利，星期天的晚宴我们见。
 德鲁姆尔
-在斯特拉特菲尔德家（the Stratfields’）。那太好了。
+在斯特拉特菲尔德家（the Stratfields』）。那太好了。
 
 ===Original===
 Misquith
@@ -1539,8 +1545,9 @@ Drummle
 *Laying a hand on **Aubrey’s** shoulder.* And you are quite prepared, my friend, to forfeit the esteem of your little parish?
 
 ===Chinese===
+
 奥布里
-那不过是我们给圣詹姆斯（St. James’s）这个小教区起的名字罢了。
+那不过是我们给圣詹姆斯（St. James』s）这个小教区起的名字罢了。
 德鲁姆尔
 *（把一只手放在**奥布里**肩上。）*那么，我的朋友，你完全准备好牺牲你那小教区的敬重了？
 
@@ -1705,10 +1712,11 @@ Morse
 *Hesitatingly.* Gunter’s cook and waiter have gone, sir. Would you prefer me to go to bed?
 
 ===Chinese===
+
 奥布里
 谢谢。
 莫尔斯
-*（迟疑地。）*冈特家（Gunter’s）的厨子和侍者都走了，先生。您要不要我也去睡？
+*（迟疑地。）*冈特家（Gunter』s）的厨子和侍者都走了，先生。您要不要我也去睡？
 
 ===Original===
 Aubrey
@@ -2053,10 +2061,11 @@ Paula
 Well, I think you might have said, “You’re very generous, Paula,” or at least, “Thank you, dear,” when I offered to set you free.
 
 ===Chinese===
+
 奥布里
 *（拉住她。）*到底*怎么*啦？
 宝拉
-唔，我主动放你自由的时候，你总该说一句“你真宽宏大量，宝拉”，或者至少说声“谢谢你，亲爱的”吧。
+唔，我主动放你自由的时候，你总该说一句「你真宽宏大量，宝拉」，或者至少说声「谢谢你，亲爱的」吧。
 
 ===Original===
 Aubrey
@@ -2176,8 +2185,9 @@ Ah! Ellean! *Opening the letter and reading.* “My dear father﻿—A great cha
 ***Paula** reenters, dressed in a handsome cloak. He stares at her as if he hardly realised her presence.*
 
 ===Chinese===
+
 奥布里
-啊！埃莉安（Ellean）！*（拆信读道。）*“亲爱的父亲——我起了极大的变化。我相信是天堂里的母亲对我开了口，劝我在您孤寂的时候回到您身边。至少，您的话已说进了我心里，我不再觉得自己适合这种庄严的生活。我准备回到您身旁尽我的本分。亲爱的父亲，您肯接纳我吗？——埃莉安。”
+啊！埃莉安（Ellean）！*（拆信读道。）*「亲爱的父亲——我起了极大的变化。我相信是天堂里的母亲对我开了口，劝我在您孤寂的时候回到您身边。至少，您的话已说进了我心里，我不再觉得自己适合这种庄严的生活。我准备回到您身旁尽我的本分。亲爱的父亲，您肯接纳我吗？——埃莉安。」
 ***宝拉**重新上，已披上一件华丽的斗篷。他直勾勾地望着她，仿佛几乎没意识到她的存在。*
 
 ===Original===

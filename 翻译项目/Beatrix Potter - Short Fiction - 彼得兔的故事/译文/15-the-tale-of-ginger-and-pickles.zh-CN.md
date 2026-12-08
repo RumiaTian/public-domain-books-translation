@@ -10,11 +10,12 @@
  (three years in bed and never a grumble!)
 
 ===Chinese===
+
 **题献**
 
  谨向老约翰·泰勒先生致以最诚挚的问候，
 
- 他“觉得自己的模样倒像只睡鼠”；
+ 他「觉得自己的模样倒像只睡鼠」；
 
  （卧病在床整整三年，却从不曾有一句怨言！）
 
@@ -30,7 +31,8 @@ They also sold sugar, and snuff and galoshes.
 In fact, although it was such a small shop it sold nearly everything—except a few things that you want in a hurry—like bootlaces, hairpins and mutton chops.
 
 ===Chinese===
-从前，有一家乡村小铺子。橱窗上方的招牌写着“金杰和皮克尔斯”（Ginger and Pickles）。
+
+从前，有一家乡村小铺子。橱窗上方的招牌写着「金杰和皮克尔斯」（Ginger and Pickles）。
 
 那是一家小小的铺子，大小正合洋娃娃们的身量——露辛达和玩偶厨娘简，买杂货一向都在金杰和皮克尔斯这里。
 
@@ -58,6 +60,7 @@ Ginger usually requested Pickles to serve them, because he said it made his mout
 (Tabitha Twitchit kept the only other shop in the village. She did not give credit.)
 
 ===Chinese===
+
 开店的是金杰和皮克尔斯两个人。金杰是一只黄色的公猫，皮克尔斯则是一条梗犬。
 
 兔子们一向有点儿怕皮克尔斯。
@@ -66,11 +69,11 @@ Ginger usually requested Pickles to serve them, because he said it made his mout
 
 金杰总是请皮克尔斯来招呼老鼠顾客，因为他说，一见老鼠，自己嘴里就直冒口水。
 
-“我实在受不了，”他说，“眼看着他们夹着小包裹从门口走出去。”
+「我实在受不了，」他说，「眼看着他们夹着小包裹从门口走出去。」
 
-“我对老鼠也有同感，”皮克尔斯答道，“可总不能把自己的顾客吃掉啊；那样他们就要离开咱们，跑到塔比莎·特维奇特太太那儿去了。”
+「我对老鼠也有同感，」皮克尔斯答道，「可总不能把自己的顾客吃掉啊；那样他们就要离开咱们，跑到塔比莎·特维奇特太太那儿去了。」
 
-“正相反，他们哪儿也去不了，”金杰闷闷不乐地答道。
+「正相反，他们哪儿也去不了，」金杰闷闷不乐地答道。
 
 （塔比莎·特维奇特太太开的是村里仅有的一家别的铺子。她从不赊账。）
 
@@ -86,15 +89,16 @@ The customers come again and again, and buy quantities, in spite of being afraid
 But there is no money in what is called the “till.”
 
 ===Chinese===
+
 金杰和皮克尔斯给客人赊账，毫无节制。
 
-所谓“赊账”（credit）是这么一回事——有位客人买了一块肥皂，她并不掏出钱袋来付钱——只说改日再付。
+所谓「赊账」（credit）是这么一回事——有位客人买了一块肥皂，她并不掏出钱袋来付钱——只说改日再付。
 
-于是皮克尔斯深深一鞠躬，说道：“乐意效劳，夫人。”这笔账就给记到了本子上。
+于是皮克尔斯深深一鞠躬，说道：「乐意效劳，夫人。」这笔账就给记到了本子上。
 
 客人们三番五次地上门，一买就是一大堆，尽管他们心里都怕金杰和皮克尔斯。
 
-可那所谓“钱柜”里头，却一个子儿也没有。
+可那所谓「钱柜」里头，却一个子儿也没有。
 
 ===Original===
 The customers came in crowds every day and bought quantities, especially the toffee customers. But there was always no money; they never paid for as much as a pennyworth of peppermints.
@@ -128,13 +132,14 @@ When it came to Jan. 1st there was still no money, and Pickles was unable to buy
 “It is very uncomfortable, I am afraid I shall be summoned. I have tried in vain to get a licence upon credit at the Post Office;” said Pickles. “The place is full of policemen. I met one as I was coming home.”
 
 ===Chinese===
+
 到了一月一日，钱还是不见踪影，皮克尔斯连一块狗牌照都买不起了。
 
-“真叫人不痛快，我怕警察，”皮克尔斯说。
+「真叫人不痛快，我怕警察，」皮克尔斯说。
 
-“这得怪你自己是个梗犬；我（I）就用不着牌照，牧羊犬柯利（Kep）也用不着。”
+「这得怪你自己是个梗犬；我就用不着牌照，牧羊犬柯利（Kep）也用不着。」
 
-“真叫人为难，我怕是要接到传票了。我上邮局想赊一块牌照，也白跑一趟；”皮克尔斯说，“那地方到处是警察。我回家路上就碰上了一个。”
+「真叫人为难，我怕是要接到传票了。我上邮局想赊一块牌照，也白跑一趟；」皮克尔斯说，「那地方到处是警察。我回家路上就碰上了一个。」
 
 ===Original===
 “Let us send in the bill again to Samuel Whiskers, Ginger, he owes 22/9 for bacon.”
@@ -146,13 +151,14 @@ When it came to Jan. 1st there was still no money, and Pickles was unable to buy
 “You have eaten them yourself,” replied Ginger.
 
 ===Chinese===
-“金杰，咱们再把账单给塞缪尔·威斯克斯（Samuel Whiskers）寄一回吧，他欠着 22 先令 9 便士的培根钱呢。”
 
-“我看他压根儿就不打算付钱，”金杰答道。
+「金杰，咱们再把账单给塞缪尔·威斯克斯（Samuel Whiskers）寄一回吧，他欠着 22 先令 9 便士的培根钱呢。」
 
-“我倒敢说，安娜·玛丽亚（Anna Maria）往自己兜里揣了东西——那些奶油苏打饼干都哪儿去了？”
+「我看他压根儿就不打算付钱，」金杰答道。
 
-“是你自己吃掉的，”金杰答道。
+「我倒敢说，安娜·玛丽亚（Anna Maria）往自己兜里揣了东西——那些奶油苏打饼干都哪儿去了？」
+
+「是你自己吃掉的，」金杰答道。
 
 ===Original===
 Ginger and Pickles retired into the back parlour.
@@ -166,15 +172,16 @@ They did accounts. They added up sums and sums, and sums.
 “Send in all the bills again to everybody ‘with compts,’ ” replied Ginger.
 
 ===Chinese===
+
 金杰和皮克尔斯退到了后面的客厅里。
 
 他们算起账来。一笔一笔，加了又加，加个没完。
 
-“塞缪尔·威斯克斯欠的账单，拖得有他的尾巴那么长；打十月到现在，他买了一又四分之三盎司的鼻烟。”
+「塞缪尔·威斯克斯欠的账单，拖得有他的尾巴那么长；打十月到现在，他买了一又四分之三盎司的鼻烟。」
 
-“七磅黄油，按一先令三便士一磅算，外加一根封蜡、四根火柴，一共多少钱？”
+「七磅黄油，按一先令三便士一磅算，外加一根封蜡、四根火柴，一共多少钱？」
 
-“把账单再给所有人都寄一遍，写上‘敬上’（with compts），”金杰答道。
+「把账单再给所有人都寄一遍，写上『敬上』（with compts），」金杰答道。
 
 ===Original===
 After a time they heard a noise in the shop, as if something had been pushed in at the door. They came out of the back parlour. There was an envelope lying on the counter, and a policeman writing in a notebook!
@@ -192,11 +199,12 @@ At length on his last little rush—Pickles found that the shop was empty. The p
 But the envelope remained.
 
 ===Chinese===
+
 过了一阵，他们听见店堂里有响动，像是有什么东西从门缝里给塞了进来。他们从后客厅出来一看，只见柜台上躺着一个信封，还有一个警察正往小本子上写字！
 
-皮克尔斯急得简直要发疯，他汪汪汪地叫个不停，一次次朝那人小小的扑过去。
+皮克尔斯急得简直要发疯，他汪汪汪地叫个不停，一次次朝那人小步冲过去。
 
-“咬他，皮克尔斯！咬他！”金杰躲在一桶白糖后头，结结巴巴地嚷道，“他不过是个德国洋娃娃！”
+「咬他，皮克尔斯！咬他！」金杰躲在一桶白糖后头，结结巴巴地嚷道，「他不过是个德国洋娃娃！」
 
 那警察只管在小本子上写字；他两次把铅笔搁到嘴里去咬，还蘸了一次糖浆。
 
@@ -220,11 +228,12 @@ Ginger is living in the warren. I do not know what occupation he pursues; he loo
 Pickles is at present a gamekeeper.
 
 ===Chinese===
-“你看，他是不是去叫一个真正的、活生生的警察去了？我怕这是一张传票，”皮克尔斯说。
 
-“不是，”金杰答道，他已经拆开了信封，“是地方捐税和各项税款，3 镑 19 先令 11 又四分之三便士。”
+「你看，他是不是去叫一个真正的、活生生的警察去了？我怕这是一张传票，」皮克尔斯说。
 
-“这可真是压垮人的最后一根稻草了，”皮克尔斯说，“咱们关张吧。”
+「不是，」金杰答道，他已经拆开了信封，「是地方捐税和各项税款，3 镑 19 先令 11 又四分之三便士。」
+
+「这可真是压垮人的最后一根稻草了，」皮克尔斯说，「咱们关张吧。」
 
 他们上了护窗板，离店而去。但他们并没有搬离这一带。说实在的，有些人倒巴不得他们搬得远远的。
 
@@ -240,11 +249,12 @@ Of course there are the tradesmen’s carts—the butcher, the fish-man and Timo
 But a person cannot live on “seed wigs” and sponge-cake and butter-buns—not even when the sponge-cake is as good as Timothy’s!
 
 ===Chinese===
+
 这家铺子一关张，可给大家添了大麻烦。塔比莎·特维奇特太太立刻把每一样东西的价钱都涨了半便士；而且照旧不肯赊账。
 
 当然啦，还有那些走街串巷的商贩货车——卖肉的、卖鱼的，还有面包师蒂莫西（Timothy Baker）。
 
-可人总不能光靠“香料籽小面包”（seed wigs）、海绵蛋糕和黄油小面包过日子——哪怕那海绵蛋糕做得跟蒂莫西做的一样好也不成！
+可人总不能光靠「香料籽小面包」（seed wigs）、海绵蛋糕和黄油小面包过日子——哪怕那海绵蛋糕做得跟蒂莫西做的一样好也不成！
 
 ===Original===
 After a time Mr. John Dormouse and his daughter began to sell peppermints and candles.
@@ -258,15 +268,16 @@ And Miss Dormouse refused to take back the ends when they were brought back to h
 And when Mr. John Dormouse was complained to, he stayed in bed, and would say nothing but “very snug;” which is not the way to carry on a retail business.
 
 ===Chinese===
+
 过了一阵子，约翰·睡鼠先生（Mr. John Dormouse）和他女儿开始卖起薄荷糖和蜡烛来。
 
-可是他们不卖那种“自合式六号”（self-fitting sixes）蜡烛；而一根七英寸长的蜡烛，得五只老鼠才扛得动。
+可是他们不卖那种「自合式六号」（self-fitting sixes）蜡烛；而一根七英寸长的蜡烛，得五只老鼠才扛得动。
 
 再者——他们卖的蜡烛，天一热就闹出种种怪事。
 
 等客人拿着烧剩的蜡烛头登门抱怨，睡鼠小姐又不肯收回。
 
-要是有人去向约翰·睡鼠先生投诉，他就赖在床上，只说一句“舒舒服服的”（very snug），旁的什么也不讲——这可不是做零售买卖该有的样子。
+要是有人去向约翰·睡鼠先生投诉，他就赖在床上，只说一句「舒舒服服的」（very snug），旁的什么也不讲——这可不是做零售买卖该有的样子。
 
 ===Original===
 So everybody was pleased when Sally Henny Penny sent out a printed poster to say that she was going to reopen the shop—“Henny’s Opening Sale! Grand cooperative Jumble! Penny’s penny prices! Come buy, come try, come buy!”
@@ -282,7 +293,8 @@ And she has laid in a remarkable assortment of bargains.
 There is something to please everybody.
 
 ===Chinese===
-因此，萨莉·亨尼·佩妮（Sally Henny Penny）贴出一张印好的招贴，说她要把这家铺子重新开张——“亨尼开张大减价！合办义卖大杂烩！佩妮的一便士便宜价！快来买，快来试，快来买！”——大家听了，个个都欢天喜地。
+
+因此，萨莉·亨尼·佩妮（Sally Henny Penny）贴出一张印好的招贴，说她要把这家铺子重新开张——「亨尼开张大减价！合办义卖大杂烩！佩妮的一便士便宜价！快来买，快来试，快来买！」——大家听了，个个都欢天喜地。
 
 那张招贴实在惹人眼馋心痒。
 

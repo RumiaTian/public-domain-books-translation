@@ -10,11 +10,12 @@ A tall, somewhat lazy-looking figure, he was sitting at a table face to face wit
 The two men had been talking earnestly for some time, the tall Englishman was watching his friend keenly, whilst an amused, pleasant smile lingered round the corners of his firm mouth and jaw. Déroulède, restless and enthusiastic, was pacing to and fro.
 
 ===Chinese===
+
 那是几个小时之后的事了。女眷们坐在客厅里，默不作声，满心焦灼。
 
 晚饭刚过，来了一位客人，至今已同保罗·德鲁莱德（Paul Déroulède）在书房里密谈了两个钟头。
 
-那是个高挑个儿、看上去有几分懒散的身影，正坐在桌前，与这位公会议员（Citizen-Deputy）对面而坐。他身旁的椅子上搭着一件沉重的带披肩的大衣，沾满长途跋涉的尘土和泥浆；可他本人身上的衣着，却显出最考究的趣味和最高明的裁缝手艺。他以驾轻就熟的姿态，穿着当时那种乖张的时髦装束：多翻领的短腰身外套、双层马甲，还有层层叠叠的精致花边。他与德鲁莱德不同，身材十分高大，一头金发，和善的蓝眼睛里带着几分慵懒的神色；说话的时候，他念法语元音的口音里只带着一丝（soupçon）外国腔——把 o 音和 a 音稍稍拖长，敏锐的耳朵一听，便能听出这是个英国人。
+那是个高挑个儿、看上去有几分懒散的身影，正坐在桌前，与这位公会议员（Citizen-Deputy）对面而坐。他身旁的椅子上搭着一件沉重的带披肩的大衣，沾满长途跋涉的尘土和泥浆；可他本人身上的衣着，却显出最考究的趣味和最高明的裁缝手艺。他以驾轻就熟的姿态，穿着当时那种乖张的时髦装束：多翻领的短腰身外套、双层马甲，还有层层叠叠的精致花边。他与德鲁莱德不同，身材十分高大，一头金发，和善的蓝眼睛里带着几分慵懒的神色；说话的时候，他念法语元音的口音里只带着一丝外国腔——把 o 音和 a 音稍稍拖长，敏锐的耳朵一听，便能听出这是个英国人。
 
 两个人已经恳切地谈了一阵子，高个子的英国人仔细端详着他的朋友，一张坚毅的嘴和下颌的棱角边，始终挂着一抹含着笑意的、愉快的微笑。德鲁莱德呢，焦躁而热切，正踱来踱去。
 
@@ -266,6 +267,7 @@ Blakeney was quietly watching the young girl as she stood in the doorway, a litt
 “In a moment, mademoiselle,” he replied lightly, “my friend and I have just finished our talk. May I have the honour to present him?—Sir Percy Blakeney, a traveller from England. Blakeney, this is Mademoiselle Juliette de Marny, my mother’s guest.”
 
 ===Chinese===
+
 他转过身去，只见门口，朱丽叶特（Juliette）一手撩开沉重的门帘，站在那里，仪态优雅，面带微笑，脸色微微发白——这多半是那几支没剪烛芯的蜡烛光影摇曳的缘故。
 
 她穿着柔软的白色细布连衣裙，看上去那样年轻、那样一派女儿家情态，德鲁莱德一见到她，脸上的紧张仿佛便松弛了下来。他已出于本能把文件扔回写字台里，而他的目光也已变得柔和，从那团执拗炽烈的火焰，化作一种难以言喻的温柔。
@@ -274,4 +276,4 @@ Blakeney was quietly watching the young girl as she stood in the doorway, a litt
 
 「是德鲁莱德夫人（Madame Déroulède）叫我来的，」她迟疑地说，「她说时候不早了，她心里很不安。德鲁莱德先生，您可愿意去宽宽她的心？」
 
-「就来，小姐，」他轻快地答道，「我和我的朋友刚刚谈完。容我荣幸地向您介绍？——这位是珀西·布莱克尼爵士，从英格兰来的旅行家。布莱克尼，这位是朱丽叶特·德·马尔尼（Juliette de Marny）小姐，我母亲的客人。」
+「就来，小姐，」他轻快地答道，「我和我的朋友刚刚谈完。容我荣幸地向您介绍？——这位是珀西·布莱克尼爵士，从英格兰来的旅行家。布莱克尼，这位是朱丽叶特·马尔尼（Juliette de Marny）小姐，我母亲的客人。」

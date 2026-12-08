@@ -136,6 +136,7 @@ As it was, the worthy old soul's deluge of happy tears had melted his kindly hea
 After that he suggested a journey to England. Emigration now was the only real safety, and Mademoiselle Marny had unpleasantly drawn on herself the attention of the Paris rabble. No doubt, within the next few days her name would figure among the "suspect." She would be safest out of the country, and could not do better than place herself under the guidance of that English enthusiast, who had helped so many persecuted Frenchmen to escape from the terrors of the Revolution: the man who was such a thorn in the flesh of the Committee of Public Safety, and who went by the nickname of The Scarlet Pimpernel.
 
 ===Chinese===
+
 他是把佩特罗内勒一道带来的：他那豪爽而慷慨的待客之道，倘若朱丽叶特有整套的仆役家当，只怕连她全家老小都要一并举荐收留下来的。
-事实上，是那位可敬老人的喜泪如泉，融化了她的仁厚心肠。他向她和她的年轻女主人许下了栖身之所，直到那一小片乌云滚过天际为止。
+事实上，是那位可敬老人的喜泪如泉，融化了他那颗仁厚的心。他向她和她的年轻女主人许下了栖身之所，直到那一小片乌云滚过天际为止。
 过后，他又提议去英格兰走一遭。如今流亡国外才是唯一真正的安全，而马尔尼小姐已不干不净地惹上了巴黎暴民的注意。毫无疑问，不出几日，她的名字就会列进「嫌疑犯」的名单。她离了国才最安全，而她最好的出路，莫过于把自己托付给那位英国的狂热侠士——他帮助过许许多多受迫害的法国人逃离革命的恐怖：这个人，是扎在救国委员会（Committee of Public Safety）肉里的一根刺，诨名唤作红花侠（The Scarlet Pimpernel）。

@@ -50,11 +50,12 @@ I found myself in the Calle de Puerta Quemada. That which I have described was s
 “I can keep up no longer. I believe that I am going to die.”
 
 ===Chinese===
+
 残破的房屋，窗洞门口喷吐着火光，宛如一只只地狱的眼睛；冒烟的废墟支棱出的墙角，燃烧的梁木——这一切构成的景象，其狰狞还逊于那些腾跃不倦的身影：他们几乎就在火焰正中，来来去去，穿梭不停，没有片刻止歇。那是萨拉戈萨的乡民，他们还在同法军厮杀，同他们争夺这片地狱里的每一掌之地。
 
 我发觉自己正在克马达门街（Calle de Puerta Quemada）上。我方才描摹的种种景象，从神学院那边朝两个方向望去可以看见，从帕博斯特雷街口望去也可以看见。我朝前走了几步，又被疲惫压得跌倒在地。一位神父见我浑身是血，走上前来，开始对我讲来世，讲为国捐躯者命定得享的永恒报偿。他对我说我并没有受伤，只是饥饿、劳顿与干渴把我撂倒了，而且我似乎已露出时疫的初期症状。随后这位好修士——我一眼认出，正是马特奥·德尔·布斯托神父——在我身旁坐下，深深叹息。
 
-“我撑不住了。我想我就要死了。”
+「我撑不住了。我想我就要死了。」
 
 ===Original===
 “Is your reverence wounded?” I asked, seeing a linen cloth bound upon his right arm.
@@ -64,11 +65,12 @@ I found myself in the Calle de Puerta Quemada. That which I have described was s
 Then after murmuring the prayer appropriate to the occasion, he blessed me, and pronounced the *Ego te absolvo*, and then lay down upon the ground. He looked very badly, and although I did not call myself well, I thought myself in a better state of health than the good friar. That was not the only time when the confessor died before the dying one, and the physician before the patient.
 
 ===Chinese===
-“神父，您挂彩了吗？”我见他右臂上缠着一条亚麻布，问道。
 
-“是的，我的孩子。一颗枪弹毁了我的肩膀和胳膊。疼得钻心，可我必须忍着。基督为我们受的苦更多。天一亮我就忙个不停，照料伤员，为垂死的人指点天国。十六个钟头我没有歇过一刻，也没吃没喝一口。一个女人把这块亚麻布缠上我的右臂，我便接着奔走我的差事。我想我活不了多久了。怎样的死法啊！我的上帝，这满地的伤员，竟没有一个人照管！可是，唉，我站不住了！我死了！你看见克拉沃斯街尽头的那条壕沟了吗？可怜的科里东（Coridon）就躺在那边，没了气，做了他自己血气之勇的牺牲品。我们方才打那里经过，要去照护几个伤员，忽见圣奥古斯丁的园子附近有一伙法军，正从一所房子窜向另一所。科里东那股火爆的血性催着他去干最胆大包天的事，便朝他们扑了过去。他们用刺刀捅了他，把他扔进了沟里。一天之内多少死难者啊，阿拉塞利！说真的，你身上没伤，算是幸运的了。可你会死于时疫，那更糟。今天我已经给六十个染时疫垂死的人赦了罪。我也给你赦罪，我的朋友，因为我知道你没犯过罪，只有些小过失，也知道你这些天表现得英勇。怎么样？你觉得更难受了吗？说真的，你比我们四周这些尸首还要黄。在这场可怕的围城中死于时疫，就是为国捐躯。振作起来，年轻人！天国的大门已为你敞开，皮拉尔圣母会张开她缀满星辰的披风迎接你。生命算不得什么。以一天的苦难受死而赢得永恒的光荣，那是多么合算！奉上帝之名，我赦免你的罪！”
+「神父，您挂彩了吗？」我见他右臂上缠着一条亚麻布，问道。
 
-说罢，他低声念了合乎此时此景的祷文，为我祝福，诵了 *Ego te absolvo*（“我赦免你”），随即躺倒在地。他的气色坏极了；我虽不敢说自己安好，却自觉比这位好修士强着一些。听告解的神父先于临终者死去、医生先于病人死去，这已不是头一遭了。
+「是的，我的孩子。一颗枪弹毁了我的肩膀和胳膊。疼得钻心，可我必须忍着。基督为我们受的苦更多。天一亮我就忙个不停，照料伤员，为垂死的人指点天国。十六个钟头我没有歇过一刻，也没吃没喝一口。一个女人把这块亚麻布缠上我的右臂，我便接着奔走我的差事。我想我活不了多久了。怎样的死法啊！我的上帝，这满地的伤员，竟没有一个人照管！可是，唉，我站不住了！我死了！你看见克拉沃斯街尽头的那条壕沟了吗？可怜的科里东（Coridon）就躺在那边，没了气，做了他自己血气之勇的牺牲品。我们方才打那里经过，要去照护几个伤员，忽见圣奥古斯丁的园子附近有一伙法军，正从一所房子窜向另一所。科里东那股火爆的血性催着他去干最胆大包天的事，便朝他们扑了过去。他们用刺刀捅了他，把他扔进了沟里。一天之内多少死难者啊，阿拉塞利！说真的，你身上没伤，算是幸运的了。可你会死于时疫，那更糟。今天我已经给六十个染时疫垂死的人赦了罪。我也给你赦罪，我的朋友，因为我知道你没犯过罪，只有些小过失，也知道你这些天表现得英勇。怎么样？你觉得更难受了吗？说真的，你比我们四周这些尸首还要黄。在这场可怕的围城中死于时疫，就是为国捐躯。振作起来，年轻人！天国的大门已为你敞开，皮拉尔圣母会张开她缀满星辰的披风迎接你。生命算不得什么。以一天的苦难受死而赢得永恒的光荣，那是多么合算！奉上帝之名，我赦免你的罪！」
+
+说罢，他低声念了合乎此时此景的祷文，为我祝福，诵了 *Ego te absolvo*（「我赦免你」），随即躺倒在地。他的气色坏极了；我虽不敢说自己安好，却自觉比这位好修士强着一些。听告解的神父先于临终者死去、医生先于病人死去，这已不是头一遭了。
 
 ===Original===
 I spoke to Father Mateo, and he did not answer me, except with piteous moans. I went a little way to look for someone who might be able to help him. I met several men and women, and told them, “Father Mateo del Busto is over there and cannot move;” but they took no notice of me and went on. Many of the wounded called upon me, begging for aid; but I took no notice at all of them. Near the Coso, I met a child of eight or ten years, who was alone, and weeping in the sorest distress. I stopped him. I asked him where his parents were, and he pointed to a place near where there was a great number of the wounded and dead. Afterwards I met the same child in several places, always alone and always crying aloud very bitterly. No one cared for him. I heard no questions, but, “Have you seen my brother?” “Have you seen my son?” “Have you seen my father?” But none of these were to be found in any direction. No one tried to take any of the wounded to the churches, because all or nearly all were crowded. The cellars and lower rooms which at first had been considered good places of refuge, were now infected with a death-dealing atmosphere. There came a time when the best place for the wounded was in the middle of the street.
@@ -78,11 +80,12 @@ I directed my steps towards the centre of the Coso, because they said that there
 “What is it? Has the bell sounded for matins? It is early. Leave me to rest. I find myself much fatigued, Father González. I have been picking flowers in the garden for sixteen hours, and I am tired.”
 
 ===Chinese===
-我向马特奥神父说话，他除了凄惨的呻吟，不再答理我。我走开一段路去寻人帮他。我遇到几个男女，对他们说：“马特奥·德尔·布斯托神父在那边，动弹不得了；”他们却毫不理会，径自走他们的路。许多伤员向我呼救，哀求援助；我却全然没有理会他们。近科索大街处，我遇到一个八九岁或十来岁的孩子，孤身一人，哭得悲苦欲绝。我拦住他，问他父母在哪里，他朝近旁一处指了指——那里横着大群伤员和死者。此后我又在好几处地方遇见同一个孩子，总是独自一人，总是放声痛哭。没有一个人管他。我耳朵里再听不到别的问话，只有：“你看见我兄弟了吗？”“你看见我儿子了吗？”“你看见我父亲了吗？”可这些人哪个方向也寻不见了。谁也不再想把伤员抬进教堂，因为所有教堂，或者说几乎所有的教堂，都已人满为患。那些起初被当作上好避难所的地窖和底层房间，如今都弥漫着致人死命的瘴气。到后来，伤员最好的去处，竟是大街正中。
+
+我向马特奥神父说话，他除了凄惨的呻吟，不再答理我。我走开一段路去寻人帮他。我遇到几个男女，对他们说：「马特奥·德尔·布斯托神父在那边，动弹不得了；」他们却毫不理会，径自走他们的路。许多伤员向我呼救，哀求援助；我却全然没有理会他们。近科索大街处，我遇到一个八九岁或十来岁的孩子，孤身一人，哭得悲苦欲绝。我拦住他，问他父母在哪里，他朝近旁一处指了指——那里横着大群伤员和死者。此后我又在好几处地方遇见同一个孩子，总是独自一人，总是放声痛哭。没有一个人管他。我耳朵里再听不到别的问话，只有：「你看见我兄弟了吗？」「你看见我儿子了吗？」「你看见我父亲了吗？」可这些人哪个方向也寻不见了。谁也不再想把伤员抬进教堂，因为所有教堂，或者说几乎所有的教堂，都已人满为患。那些起初被当作上好避难所的地窖和底层房间，如今都弥漫着致人死命的瘴气。到后来，伤员最好的去处，竟是大街正中。
 
 我举步朝科索大街中央走去，因为有人说那里在发放吃食，可我什么也没领到。我往特内里亚斯区走回去，最后，在阿尔穆迪跟前，他们给了我一点热食。那看似时疫征兆的东西消散了；说实在的，我的病，不过是面包和酒就能治好的那一种。我想起马特奥·德尔·布斯托神父，便同另外几个人回去帮他。这位不幸的老人没有挪动地方；我们走到跟前，问他自觉如何，他这样答道——
 
-“怎么啦？敲夜祷钟了吗？还早呢。让我歇一歇。我累得很，冈萨雷斯神父（Father González）。我在园子里摘了十六个钟头的花，累了。”
+「怎么啦？敲夜祷钟了吗？还早呢。让我歇一歇。我累得很，冈萨雷斯神父（Father González）。我在园子里摘了十六个钟头的花，累了。」
 
 ===Original===
 In spite of his entreaty, we four took him up; but we had carried him only a short distance before he was dead in our arms.
@@ -92,8 +95,9 @@ My comrades ran to the front, and I was preparing to follow them, when I happene
 “My daughter﻿—I do not know﻿—there she is﻿—somewhere. All, all! I have lost all. The receipts, the receipts were burned. Fortunately I got out of the house, and as I fled I came upon this chicken which, like me, was flying from the dreadful flames. Yesterday, a hen was worth five duros. But my receipts! Holy Virgin del Pilar, and thou, dear little Santo Domingo of my soul, why have ye let my receipts be burned? They, at least, might have been saved. Do you wish to help me? The tin box which held them is still there pinned down under a great beam. Where can you find half a dozen men for me? Good God, this junta, these authorities, this Captain-General, what are they thinking of?” And he went on, calling out to the passersby, “Eh, peasant, friend, dear man, let us see if we cannot lift the beam which has fallen into the corner. Oh, friends, put down that dying man you are carrying to the hospital, and come and help me. Oh, pitiless Saragossans, how God is chastising you!” Seeing that none came to help him, he went into the house, but came out again, crying out in desperation, “Already it is too late to save anything! Everything is on fire. Oh, my Virgin del Pilar, why dost thou not perform a miracle for me? Why not give me such a gift as that bestowed upon the children in the fiery furnace of Babylon, so that I could go into the teeth of the fire and save my receipts!”
 
 ===Chinese===
+
 我们没有依他的恳求，四个人把他抬了起来；可是抬出去没有多远，他已经死在我们怀中了。
 
 伙伴们朝前沿跑去，我正要跟上，恰好瞥见一个人，那副模样引住了我的目光。是坎迪奥拉。他从近旁一座宅子里出来，衣裳烧得焦黑，两手紧攥着一只鸡，那禽被擒在手里，咯咯地叫。我在街当中拦住他，问起他女儿和奥古斯丁。他答话时心神大乱——
 
-“我的女儿——我不知道——在那儿——在什么地方。全完了，全完了！我把一切都丢了。字据，字据烧掉了。总算运气，我从宅子里逃了出来，逃出来的时候撞见这只鸡，它跟我一样，正躲那可怕的烈火。昨天，一只母鸡还值五个杜罗（duros）呢。可我的字据！皮拉尔至圣圣母啊，还有你，我心头的小圣多明尼基托，你们怎么忍心让我的字据烧掉？它们，至少它们，本来是可以救出来的呀！你愿意帮帮我吗？装字据的那个白铁盒还在那儿，被一根大梁死死压住。你能上哪儿替我找到半打人来？好上帝啊，这议会，这些官府，这位总司令，他们心里都在想些什么？”他接着又朝过路的人喊：“喂，老乡，朋友，亲爱的人，来试试能不能把那根塌在墙角里的梁抬起来。噢，朋友们，把你们正抬往医院的那个垂死的人放下，来帮帮我吧。噢，没心肝的萨拉戈萨人哪，上帝就是这样惩罚你们！”见没有人来帮，他便走进宅子，随即又冲出来，绝望地喊道：“抢救什么都来不及了！全都烧着了。噢，我的皮拉尔圣母，你为什么不给我行个奇迹？为什么不赐我巴比伦火窑里那些少年所得的恩典，好让我迎着烈火的锋头闯进去，救出我的字据！”
+「我的女儿——我不知道——在那儿——在什么地方。全完了，全完了！我把一切都丢了。字据，字据烧掉了。总算运气，我从宅子里逃了出来，逃出来的时候撞见这只鸡，它跟我一样，正躲那可怕的烈火。昨天，一只母鸡还值五个杜罗（duros）呢。可我的字据！皮拉尔至圣圣母啊，还有你，我心头的小圣多明尼基托，你们怎么忍心让我的字据烧掉？它们，至少它们，本来是可以救出来的呀！你愿意帮帮我吗？装字据的那个白铁盒还在那儿，被一根大梁死死压住。你能上哪儿替我找到半打人来？好上帝啊，这议会，这些官府，这位总司令，他们心里都在想些什么？」他接着又朝过路的人喊：「喂，老乡，朋友，亲爱的人，来试试能不能把那根塌在墙角里的梁抬起来。噢，朋友们，把你们正抬往医院的那个垂死的人放下，来帮帮我吧。噢，没心肝的萨拉戈萨人哪，上帝就是这样惩罚你们！」见没有人来帮，他便走进宅子，随即又冲出来，绝望地喊道：「抢救什么都来不及了！全都烧着了。噢，我的皮拉尔圣母，你为什么不给我行个奇迹？为什么不赐我巴比伦火窑里那些少年所得的恩典，好让我迎着烈火的锋头闯进去，救出我的字据！」

@@ -1,6 +1,6 @@
 ## VII A Subtle Traitor / VII 阴险的叛徒
 
-### I / 一
+### I / I
 
 ===Original===
 Down below, in the banqueting-hall, Gilda’s departure had at first been followed by a general feeling of obsession, which caused the grave men here assembled to remain silent for awhile and pondering. There was no lack of sympathy, I repeat; not even on the part of the Stadtholder, whose heart and feelings were never wholly atrophied. But there had sprung up in the minds of these grave burghers an unreasoning feeling of suspicion toward the man whom they had trusted implicitly such a brief while ago.
@@ -117,7 +117,7 @@ The Stadtholder did not demur.
 「叫人把马牵过来，」他利落地说。「我转眼就来。」
 
 
-### II / 二
+### II / II
 
 ===Original===
 Nicolaes hurried out of the room, his Highness remaining behind for a moment or two, in order to give his final instructions, a last admonition or two to the burghers.
@@ -158,7 +158,7 @@ Nicolaes hesitated a moment ere he replied: “I have heard nothing definite.”
 尼古拉斯迟疑了一忽儿才答道：「我没听到什么确切的消息。」
 
 
-### III / 三
+### III / III
 
 ===Original===
 A minute later the Stadtholder was in the hall. The doors were open and the horses down below in the charge of an equerry.
@@ -259,7 +259,7 @@ But Gilda never lost sight of him now that she had seen him. With every beat of 
 可吉尔达一经望见他，目光便再没有离开过。她的心每跳一拍，都在丈量着他与执政之间还隔着几步。尼古拉斯越是焦躁地催殿下快走，她越是渴盼着爱人快些、再快些地走近。
 
 
-### IV / 四
+### IV / IV
 
 ===Original===
 Amongst all those here present, Gilda was the only one who scented some unseen danger for them all in Nicolaes’ strangely feverish haste. What the others took for zeal, she knew by instinct was naught but treachery. What form this would take she could not guess; but this she knew, that for some motive as sinister as it was unexplainable, Nicolaes did not wish the Stadtholder and his messenger to meet. That same motive had caused him to utter all those venomous accusations against her husband, and was even now wearing him into a state of fretfulness which bordered on dementia.
@@ -332,7 +332,7 @@ She seized his wrist, and gave it such a violent twist that he uttered a cry of 
 「殿下的性命受到了威胁。我那一击，不过是一桩正义之举！」话犹未落，他也翻身跨上了马鞍。
 
 
-### V / 五
+### V / V
 
 ===Original===
 The Stadtholder looked dazed. It had all happened so quickly that he had not the time to visualize it all. De Voocht, who was in the hall of the burgomaster’s house from the moment when the Stadtholder bade farewell to Gilda until that when he dug his spurs into his horse and scattered the crowd in every direction, tells us in his “Brieven”—the one which is dated March 21, 1626—that the incidents followed on one another with such astounding rapidity that it was impossible for anyone to interfere.

@@ -8,13 +8,15 @@ Away from me, black nightmare! I shut my eyes. I draw my eyelids closer, better 
 
 The accursed nightmare will not go, and torments me tonight as it did last night, bringing again before me that which I do not wish to see. It is better not to sleep. I prefer wakefulness to this. I shake off the lethargy, and dread my vigil as before I abhorred the dream. Always the same humming of the cannon. Those insolent brass mouths do not cease to talk.
 ===Chinese===
+
 骇人的梦魇，离开我吧！我不想睡。可那场我巴不得从记忆里抛却的噩梦，偏偏一次次回来折磨我。但愿我能把这凄惨的一幕从记忆中抹去。然而一夜过去，又一夜过去，那一幕总也抹不掉。我这个人，多少回直面大险大难连眼皮都不曾眨一下，此刻却浑身发颤，额角沁出冷汗。那柄浸过法国人鲜血的剑从我手中跌落，我闭上眼睛，不愿看见眼前掠过的景象。可怕的幻影，我把你掷出去也是枉然！我将你驱逐，你又归来。你已深深扎根在我的记忆里。不，我做不到冷血地夺走一个同类的性命，哪怕无情的职责命我如此。当初在堑壕里，我何曾像现在这样发过抖？我感到一阵致命的寒意。一盏盏灯笼的光里，我看见一张张阴森的脸，其中一张格外铁青阴沉，那上面写着的恐惧，比天下一切恐惧加起来还要深。枪管多么亮！一切俱已就绪，只欠一句话，我的一句话。我想把那句话说出口，却咬住了自己的舌头。不，那句话永远不会从我嘴里说出来！
 
 滚开吧，黑色的梦魇！我闭上眼睛。我把眼睑阖得更紧，好把你挡在外面，可眼睛闭得越紧，越把你看得真切，可怖的画面！他们全都焦灼地等待着；但什么都比不上我灵魂此刻的煎熬——它在反抗那条律令，那条逼着它裁决另一个生命存亡的律令。时间一点点过去，随后，那双我但愿从未见过的眼睛，消失在蒙眼的布带之下。我不忍看那一幕；但愿他们连我的眼睛也蒙上！士兵们望着我，我皱起眉头，好遮掩自己的怯懦。我们这些凡人，即便到了最严峻的关头，也还是又愚蠢又虚荣。旁观的人拿我这副模样打趣，那反倒给了我几分气力。我把舌头从上颚上松开，喊出——
 
-“开火！”
+「开火！」
 
 这场可咒的梦魇不肯散去，今夜还像昨夜一样折磨我，把我并不想看见的景象重新推到我眼前。还是不睡为好。与其这样，我宁愿醒着。我抖落昏沉，随即又害怕起这守夜来，一如方才我憎恶那梦境。炮声永远是同一种嗡鸣。那些傲慢无礼的黄铜大口，一刻也不肯住口。
+
 ===Original===
 Ten days pass, and Saragossa has not yet surrendered, because some madmen are still persistent in guarding for Spain that heap of dust and ashes. The houses go on falling; and France, after establishing one foot, wastes armies and quintals of powder in gaining ground on which to set the other. Spain will not give up as long as she has one paving-stone to serve as a lever for the immense machine of her bravery. I am almost lifeless. I cannot move. Those men I see passing before me do not seem to be men. They are languid and emaciated, and their faces would be yellow, if dust and powder had not blackened them. Eyes gleam under blackened eyebrows﻿—eyes that do not yet know how to look without taking aim. Men are covered with unclean rags, and cloths are bound about their heads. They are so filthy that they seem like the dead raised from that heap in the Calle de la Imprenta, to show themselves among the living. From time to time among the smoky columns these dying ones come, and the friars murmur religious consolation to them. Neither the dying understand, nor the friar knows what he says. Religion itself goes half mad. Generals, soldiers, peasants, priests, and women are all overwhelmed. There are no classes or sexes. The city is defended in anarchy.
 
@@ -36,13 +38,15 @@ I was stretched out in a gateway of the Calle de la Albardería, shaking with co
 
 “I am alive yet, it seems. I did not think I should be. The Lord be with me, I shall go straight to heaven. Señor de Araceli, have you died yet?”
 ===Chinese===
-“出什么事了，Sursum Corda 先生？”
 
-“看样子，法国人已经打到科索大街这一边了，”他有气无力地答我，“他们把半座城都炸塌了。说不定我们只好投降了。总司令染上了时疫，眼下在普雷迪卡多雷斯街（Calle de Predicadores），人们都当他要死了。法国人就要进城了。我庆幸自己会在看见那场面之前先死。您觉得自己怎么样，阿拉塞利先生？”
+「出什么事了，Sursum Corda 先生？」
 
-“糟得很。我看看还能不能站起来。”
+「看样子，法国人已经打到科索大街这一边了，」他有气无力地答我，「他们把半座城都炸塌了。说不定我们只好投降了。总司令染上了时疫，眼下在普雷迪卡多雷斯街（Calle de Predicadores），人们都当他要死了。法国人就要进城了。我庆幸自己会在看见那场面之前先死。您觉得自己怎么样，阿拉塞利先生？」
 
-“看来我还活着。我原本不指望自己还能活。愿主与我同在，我就要径直上天堂了。阿拉塞利先生，您死了没有？”
+「糟得很。我看看还能不能站起来。」
+
+「看来我还活着。我原本不指望自己还能活。愿主与我同在，我就要径直上天堂了。阿拉塞利先生，您死了没有？」
+
 ===Original===
 I got up and took a few steps. Leaning against the walls, I advanced a little and came to the Orphanage. Some military officers of high rank were accompanying a short, slender ecclesiastic to the door, who dismissed them, saying, “We have done our duty, and human strength can compass nothing more.” It was Father Basilio. A friendly arm held me up, and I recognized Don Roque.
 
@@ -52,13 +56,15 @@ I got up and took a few steps. Leaning against the walls, I advanced a little an
 
 “This.”
 ===Chinese===
-我站起身，走了几步。倚着墙壁，我往前挪动了一程，来到孤儿院。几名高级军官正把一位矮小瘦削的教士送到门口；教士打发他们回去，说道：“我们已经尽了职责，人的力量所能做的，到此为止了。”那是巴西利奥神父。一条友好的手臂搀住了我，我认出是唐·罗克。
 
-“加夫列尔，我的朋友，”他悲恸万状地对我说，“这座城就在今天投降了。”
+我站起身，走了几步。倚着墙壁，我往前挪动了一程，来到孤儿院。几名高级军官正把一位矮小瘦削的教士送到门口；教士打发他们回去，说道：「我们已经尽了职责，人的力量所能做的，到此为止了。」那是巴西利奥神父。一条友好的手臂搀住了我，我认出是唐·罗克。
 
-“哪座城？”
+「加夫列尔，我的朋友，」他悲恸万状地对我说，「这座城就在今天投降了。」
 
-“这座。”
+「哪座城？」
+
+「这座。」
+
 ===Original===
 As he said so, it seemed to me as if nothing remained in its place. Men and houses all ran together confusedly. The Torre Nueva seemed to draw itself up to flee also, and in the distance its leaden casque fell from it. The flames of the city no longer gleamed. Columns of black smoke moved from east to west. Powder and ashes, raised by the whirling winds, moved in the same direction. The sky was no longer the sky, but a leaden canopy, strangely agitated.
 
@@ -68,13 +74,15 @@ As he said so, it seemed to me as if nothing remained in its place. Men and hous
 
 Indeed along the Coso filed the last combatants, one for every thousand of those who had faced the bullets and the epidemic. There were fathers without sons, brothers without brothers, husbands without wives. He who cannot find his own among the living is not at all sure of finding them among the dead, because there are fifty-two thousand corpses, almost all piled in the streets, the doorways, the cellars, the ditches. The French, on entering, halted affrighted at such a spectacle, and were almost on the point of retreating. Tears streamed from their eyes, and they asked whether these were men or shadows, these poor creatures who fled at sight of them.
 ===Chinese===
+
 他这么说着，我恍惚觉得天下再没有一样东西还待在原处了。人和房屋乱作一团，一齐奔逃。新塔似乎也挺直身子要跟着一起逃，远处，它头上那顶铅盔跌落了下来。城中的火焰已不再闪耀。一道道黑烟柱自东向西移动。旋风卷起的火药与灰烬，也朝同一方向飘去。天空已不成其为天空，成了一顶铅灰色的天盖，异样地鼓荡翻腾。
 
-“一切都在逃散，一切都在离开这片荒凉之地，”我对唐·罗克说，“法国人将什么也找不到。”
+「一切都在逃散，一切都在离开这片荒凉之地，」我对唐·罗克说，「法国人将什么也找不到。」
 
-“什么也找不到。他们今天就从安赫尔门（Puerta del Angel）进城。据说投降协定还算是体面的。瞧，守卫这座要塞的幽灵们来了！”
+「什么也找不到。他们今天就从安赫尔门（Puerta del Angel）进城。据说投降协定还算是体面的。瞧，守卫这座要塞的幽灵们来了！」
 
 果然，沿着科索大街鱼贯而行的，是最后一批战斗者——在当年迎着枪弹、扛住时疫的人们当中，每一千人里才剩得下这一个。有失去了儿子的父亲，有失去了兄弟的兄弟，有失去了妻子的丈夫。在活人里寻不见亲人的人，也全无把握能在死人堆里寻见，因为城里横陈着五万二千具尸体，几乎全都堆在街上、门洞里、地窖里、沟渠里。法军进城时被这幅景象骇得止住了脚步，几乎就要退出去。他们热泪横流，问这些一见到他们就躲开的可怜生灵，究竟是人是影。
+
 ===Original===
 A volunteer on entering his house stumbled over the bodies of his wife and children. A wife ran to the wall, to the trench, to the barricade to look for her husband; but no one knew where he was. The thousands of the dead did not speak; and could not tell whether her Fulano was among them. Many large families were exterminated, not one member was left. This saves many tears when death strikes with one blow the father and the orphan, the husband and the widow, the victim and the eyes that would have been forced to weep.
 
@@ -84,7 +92,8 @@ They had conquered it without subduing it. On seeing the desolation of Saragossa
 
 That which has not passed, nor shall pass, is the idea of nationality which Spain defended against the right of conquest and usurpation. When other peoples succumbed, she maintained her right, defended it, and, sacrificing her own lifeblood, hallowed it as martyrs hallowed the Christian idea in the arena. The result is that Spain, depreciated unjustly in the Congress of Vienna, disprized with reason for her civil wars, her bad governors, her disorders, her bankruptcy more or less declared, her immoral treaties, her extravagances, her bullfights, and her proclamations, has never since 1808 seen the continuation of her nationality placed in any doubt. Even today, when it seems that we have reached the last degree of abasement, offering more chance than Poland for dismemberment, no one dares attempt the conquest of this house of madmen. Men of little sense﻿—without any on occasion﻿—the Spanish will today, as ever, die a thousand deaths, stumbling and rising in the struggle of their inborn vices with the great qualities which they still preserve, with those which they acquire slowly, and those which Central Europe sends them. Providence holds in store for this people great advancings and abasements, great terrors and surprises, apparent deaths and mighty resurrections. Her destiny is to be able to live in agitation like a salamander in fire; but her national permanency is and ever will be assured.
 ===Chinese===
-一名义勇军士兵走进自家家门，被妻儿的尸体绊了一跤。一个妻子奔到城墙边、堑壕里、街垒上去寻找丈夫；可谁也不知道他在哪里。成千上万的死者默然无语，说不出她家那位“某某君”（Fulano）是否就在其中。许多大家庭满门覆灭，不曾剩下一个人。这倒省下了许多眼泪——当死亡一击之下，同时结果了父亲与孤儿、丈夫与寡妇、受难者与那双本将被迫为他垂泪的眼睛。
+
+一名义勇军士兵走进自家家门，被妻儿的尸体绊了一跤。一个妻子奔到城墙边、堑壕里、街垒上去寻找丈夫；可谁也不知道他在哪里。成千上万的死者默然无语，说不出她家那位「某某君」（Fulano）是否就在其中。许多大家庭满门覆灭，不曾剩下一个人。这倒省下了许多眼泪——当死亡一击之下，同时结果了父亲与孤儿、丈夫与寡妇、受难者与那双本将被迫为他垂泪的眼睛。
 
 法兰西终于把脚踏进了那座城——它建在一条古典时代名川的岸边，我们整个半岛的名字，正是得自这条河（埃布罗河，Ebro）。
 

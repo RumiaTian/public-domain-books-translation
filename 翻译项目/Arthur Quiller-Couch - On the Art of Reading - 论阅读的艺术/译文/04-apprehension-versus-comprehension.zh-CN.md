@@ -44,7 +44,8 @@ But of course he is equally right to this extent, that the fire consumed a vast 
 Now I am glad that sentence of Bacon falls pat here, because it gives me, turning to his famous Essay "Of Studies," the reinforcement of his great name for the very argument which I am directing against the fallacy of those teachers who would have you use "manuals" as anything else than guides to your own reading or perspectives in which the authors are set out in the comparative eminence by which they claim priority of study or indicate the proportions of a literary period. Some of these manuals are written by men of knowledge so encyclopaedic that (if it go with critical judgment) for these purposes they may be trusted. But to require you, at your stage of reading, to have even the minor names by heart is a perversity of folly. For later studies it seems to me a more pardonable mistake, but yet a mistake, to hope that by the employ of separate specialists you can get even in fifteen or twenty volumes a perspective, a proportionate description, of what English Literature really is. But worst of all is that Examiner, who—aware that you must please him, to get a good degree, and being just as straight and industrious as anyone else—assumes that in two years you have become expert in knowledge that beats a lifetime, and, brought up against the practical impossibility of this assumption, questions you—not on a little selected firsthand knowledge—but on massed information which at the best can be but derivative and secondhand.
 
 ===Chinese===
-我当然无意请诸位对这些议论照单全收。事实上，当吉本要我们感念「时间与偶然的种种不测，饶过了那些经古人公议裁定为天才与荣耀之首的经典」时，我谨以最大的敬意冒昧提出：他这是在说胡话。正如海神庙里那位受邀观赏沉船生还者所献的种种还愿衣物的外乡人，我也要问上一句：*at ubi sunt vestimenta eorum qui post vota nuncupata perierunt?*（可是，那些还愿之后仍旧葬身鱼腹的人，他们的衣物又在哪里？）——换句话说：「溺毙者的裤子到哪里去了？」欧里庇得斯的《斯忒诺玻亚》（*Sthenoboea*）怎么样？阿美普西亚斯（Ameipsias）的《宴饮者》（*Revellers*）又怎么样？——而朴直的事实是：你所谓的古人之公议，恰恰把头奖判给了后者，位在阿里斯托芬（Aristophanes）的最佳作品之上。
+
+我当然无意请诸位对这些议论照单全收。事实上，当吉本要我们感念「时间与偶然的种种不测，饶过了那些经古人公议裁定为天才与荣耀之首的经典」时，我谨以最大的敬意冒昧提出：他这是在说胡话。正如海神庙里那位受邀观赏沉船生还者所献的种种还愿衣物的外乡人，我也要问上一句：*at ubi sunt vestimenta eorum qui post vota nuncupata perierunt?*（可是，那些还愿之后仍旧葬身鱼腹的人，他们的衣物又在哪里？）——换句话说：「溺毙者的裤子到哪里去了？」欧里庇得斯的《斯忒诺玻亚》（*Sthenoboea*）怎么样？阿美普西亚斯（Ameipsias）的《宴饮者》（*Revellers*）又怎么样？——而朴直的事实是：你所谓的古人之公议，恰恰把头奖判给了这两部戏，位在阿里斯托芬（Aristophanes）的最佳作品之上。
 
 不过，就下面这一点而论，他自然同样有理：那场大火烧掉的垃圾也着实不少，足足好几吨，任何人纵能吞下——更遑论消化——也吃不完，正所谓「读到、记下、学会，并消化于心」。而那还是公元 642 年的事，我们如今已到了 1916 年。倘若我们那位贪食的亚历山大读者活到今天，中世纪的全部文献都添进了他的盛宴，其上再压上 450 年来印行的所有书籍，他又会落到什么地步？培根（Bacon）说：「读书使人充实。」是啊，一点不错！
 
@@ -84,9 +85,10 @@ So you see, Gentlemen, while pleading before you that Reading is an Art—that i
 Some would push the argument further than—here and now, at any rate—I choose to do, or perhaps would at all care to do. For example, Philip Gilbert Hamerton, whom I quoted to you three weeks ago, instances in his book *The Intellectual Life* an accomplished French cook who, in discussing his art, comprised the whole secret of it under two heads—the knowledge of the mutual influences of ingredients, and the judicious management of heat:
 
 ===Chinese===
+
 于是诸位先生可以看到：当我在你们面前申说阅读是一门艺术——申说它最好的宗旨不在积累知识，而在造就、养成某一种人；申说贪多而嚼不烂是愚蠢的；申说这门艺术同其他一切艺术一样，其难处与功夫全在于从浩繁的材料中选出合宜的、精美的、可用的——这时，伟大的弗朗西斯·培根本人便巍然立于我的肩后，做我的护法。
 
-有人或许会把这一论证推得比——至少此时此地——我所愿推的更远，或者推得比我在任何情形下都未必愿意推的更远。例如，三周前我向你们引用过的菲利普·吉尔伯特·哈默顿（Philip Gilbert Hamerton），在他的著作《智性生活》（*The Intellectual Life*）中，举出一位技艺精湛的法国厨师：此人在谈论自己的手艺时，把全部秘诀归结为两条——通晓各种配料之间的相互影响，以及明智地掌握火候：
+有人或许会把这一论证推得比——至少此时此地——我所愿推的更远，或者推得比我在任何情形下都未必愿意推的更远。例如，三周前我向你们引用过的菲利普·吉尔伯特·哈默顿（Philip Gilbert Hamerton），在他的著作《智识生活》（*The Intellectual Life*）中，举出一位技艺精湛的法国厨师：此人在谈论自己的手艺时，把全部秘诀归结为两条——通晓各种配料之间的相互影响，以及明智地掌握火候：
 
 ===Original===
 > Amongst the dishes for which my friend had a deserved reputation was a certain *gâteau de foie* which had a very exquisite flavour. The principal ingredient, not in quantity but in power, was the liver of a fowl; but there were several other ingredients also, and amongst these a leaf or two of parsley. He told me that the influence of the parsley was a good illustration of his theory about his art. If the parsley were omitted, the flavour he aimed at was not produced at all; but, on the other hand, if the quantity of the parsley was in the least excessive, then the *gâteau* instead of being a delicacy for gourmets became an uneatable mess. Perceiving that I was really interested in the subject, he kindly promised a practical evidence of his doctrine, and the next day intentionally spoiled the dish by a trifling addition of parsley. He had not exaggerated the consequences; the delicate flavour entirely departed, and left a nauseous bitterness in its place, like the remembrance of an ill-spent youth.
@@ -130,9 +132,10 @@ Let us cast back to the three terms of my first lecture—*What does, What knows
 I shall here take leave to recapitulate a brief argument much sneered at a few years ago when it was still fashionable to consider Hegel a greater philosopher than Plato. Abbreviating it I repeat it, because I believe in it yet today, when Hegel (for causes unconnected with pure right and wrong) has gone somewhat out of fashion for a while.
 
 ===Chinese===
+
 II
 
-让我们折回到第一讲的那三个词语——*何所行（What does）、何所知（What knows）、何所是（What is）*。
+让我们折回到第一讲的那三个词语——*所行者（What does）、所知者（What knows）、所是者（What is）*。
 
 在这里，请容我重述一个简短的论证；几年前，把黑格尔（Hegel）看得比柏拉图更伟大的风气尚存之时，这个论证曾备受讥诮。我把它略加压缩后重提，因为直到今天我依然相信它——尽管黑格尔出于某些与纯然是非无关的原因，暂时有些失了时兴。
 
@@ -186,6 +189,7 @@ he was merely witnessing a series of predictable or invariable recurrences, I an
 > And the most ancient heavens, through Thee, are fresh and strong.
 
 ===Chinese===
+
 这种经过计算的谐和如此显豁，以至人们寻求以自身之中、或人类经验之中最谐和的东西来解释它，于是设想出一种凡人听不见的、实实在在的「天体音乐」：如我们所见，柏拉图（他师承毕达哥拉斯（Pythagoras））便发明了他的塞壬八度音，让她们栖于大纺锤的诸纺轮之上，一面旋转，一面吟唱。
 
 但丁（Dante）——乔叟在《百鸟会议》（"The Parlement of Fowls"）中即仿效于他——把诸天球定为九重；弥尔顿（Milton）亦然：
@@ -202,7 +206,7 @@ he was merely witnessing a series of predictable or invariable recurrences, I an
 > 引这低下的世界循着上天的曲调
 > 行于有节度的运转之中。……
 
-倘若怀疑的心灵嫌「法则」一词有窃题之嫌，指它预设了一位握有统治意志的统治性智慧——倘若它对我说，当反叛的路西法在星光中升起，
+倘若怀疑的心灵嫌「法则」一词有乞题之嫌，指它预设了一位握有统治意志的统治性智慧——倘若它对我说，当反叛的路西法在星光中升起，
 > 他仰望那群星，
 > 诸天的头脑，一望之下便颓然沉落。
 > 沿着亘古的轨道，一列又一列，
@@ -332,9 +336,10 @@ Man in short—you, I, any one of us—the heir of it all!
 Our best privilege to sing our short lives out in tune with the heavenly concert—and if to sing afterwards, then afterwards!
 
 ===Chinese===
+
 随后便来了那句高贵的话——我曾应许过你们，它自会落到它该在的位置上：
 
-> 你永远无法恰切地享受这个世界，直到海水自身流进你的血脉，直到你以诸天为衣、以群星为冠。
+> 你永远无法真正享用这个世界，直到海自己流进你的血管，直到你以天为衣，以星辰为冠冕。
 
 总而言之，人——你，我，我们中的任何一个人——是这一切的继承人！
 *Tot circa unum caput tumultuantes deos!*（纷纭扰攘的众神，齐集于一颗头颅之上！）
@@ -392,11 +397,12 @@ Gentlemen, you may be thinking that I have brought you a long way round, that th
 If the Kingdom of God, or anything correspondent to it, be within us, even in such specks of dust as we separately are, why that, and that only, can be the light by which you or I may hope to read the Universal: that, and that only, deserves the name of "*What Is*." Nay, I can convince you in a moment. Let me recall a passage of Emerson quoted by me on the morning I first had the honour to address an audience in Cambridge:
 
 ===Chinese===
+
 V
 
 诸位先生，你们也许在想：我把你们带了好大一圈弯路，时刻渐渐向晚，而我们离起初沿常识一线追猎的那只猎物还很远。但请再耐心一两分钟，因为那畜生几乎已在我们手上了。
 
-倘若神的国、或任何与它相应的东西，就在我们里面——哪怕我们各自不过是些微尘——那么，唯有它，唯有这一点，才是你或我可以指望用来阅读普遍之物的光；也唯有它，才配得上「何所是」（*What Is*）之名。不，我可以立刻说服你们。请容我回忆一段爱默生（Emerson）的话，那是我头一回有幸在剑桥向听众演讲的那个上午所引用过的：
+倘若神的国、或任何与它相应的东西，就在我们里面——哪怕我们各自不过是些微尘——那么，唯有它，唯有这一点，才是你或我可以指望用来阅读普遍之物的光；也唯有它，才配得上「所是者」（*What Is*）之名。不，我可以立刻说服你们。请容我回忆一段爱默生（Emerson）的话，那是我头一回有幸在剑桥向听众演讲的那个上午所引用过的：
 
 ===Original===
 > It is remarkable (says he) that involuntarily we always read as superior beings. Universal history, the poets, the romancers, do not in their stateliest pictures… anywhere make us feel that we intrude, that this is for better men; but rather is it true that in their grandest strokes we feel most at home. All that Shakespeare says of the king, yonder slip of a boy that reads in the corner feels to be true of himself.
@@ -424,9 +430,10 @@ passive—to use a simile of Coventry Patmore—as a photographic plate which fi
 For all great Literature, I would lastly observe, is gentle towards that spirit which learns of it. It teaches by *apprehension* not by *comprehension*—which is what many philosophers try to do, and, in trying, break their jugs and spill the contents. Literature understands man and of what he is capable. Philosophy, on the other hand, may not be "harsh and crabbed, as dull fools suppose," but the trouble with most of its practitioners is that they try to *comprehend* the Universe. Now the man who could comprehend the Universe would *ipso facto* comprehend God, and be *ipso facto* a Super-God, able to dethrone him, and in the arrogance of his intellectual conceit full ready to make the attempt.
 
 ===Chinese===
+
 VI
 
-呵护那点火花——君王、圣哲与最贫苦的孩子所共有的那点火花——为它扇风，把它挑成火焰，去「教养」那「何所是」；要认出它神圣，却又脆弱、稚嫩，有时容易疲倦，容易在一堆堆书本学问的重压下熄灭；要常常纵它出去玩耍，更要常常让它安歇于华兹华斯所谓的
+呵护那点火花——君王、圣哲与最贫苦的孩子所共有的那点火花——为它扇风，把它挑成火焰，去「教养」那「所是者」；要认出它神圣，却又脆弱、稚嫩，有时容易疲倦，容易在一堆堆书本学问的重压下熄灭；要常常纵它出去玩耍，更要常常让它安歇于华兹华斯所谓的
 
 > 「智慧的被动」（a wise passiveness）
 

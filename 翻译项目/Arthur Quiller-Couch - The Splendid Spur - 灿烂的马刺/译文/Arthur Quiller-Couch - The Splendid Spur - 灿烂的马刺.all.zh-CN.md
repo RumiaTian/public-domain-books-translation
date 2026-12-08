@@ -13,11 +13,12 @@ Torquay,
  August 22nd, 1889.
 
 ===Chinese===
+
 谨献给
 
 **爱德华·格温·厄尔德利-威尔莫特（Edward Gwynne Eardley-Wilmot）**。
 亲爱的埃迪：
-无论小说家对自己的行当持何种看法，能想到"我这本书会让某某朋友喜欢"，并在书名页后印上那位朋友的名字，总是一件快事。因为即便取悦读者（正如某些人开始主张的那样）不该成为小说家的追求，它至少永远是一种回报：况且（在不那么高尚的心境下）若不能当作家，我倒宁愿当个点灯人——在漫长的冬夜里，唯有点灯人也能得到如此真诚的"愿上帝保佑他！"
+无论小说家对自己的行当持何种看法，能想到「我这本书会让某某朋友喜欢」，并在书名页后印上那位朋友的名字，总是一件快事。因为即便取悦读者（正如某些人开始主张的那样）不该成为小说家的追求，它至少永远是一种回报：况且（在不那么高尚的心境下）若不能当作家，我倒宁愿当个点灯人——在漫长的冬夜里，唯有点灯人也能得到如此真诚的「愿上帝保佑他！」
 若能在此时从一两位新朋友那里赢得这般欢迎，对我的故事而言便是最大的幸运。但对你，我尤其希望它能有所倾诉，因为在**杰克·马弗尔（Jack Marvel）**的外衣下跳动着的，是你朋友的心。
 Q.
 托基，
@@ -295,11 +296,12 @@ The day was dull and low’ring, though my wits were too busy to heed the sky; b
 To describe them fully ’twould be necessary to paint the whole state of our city in those distracted times, which I have neither wit nor time for. But here, today, along with many doctors and scholars, were walking courtiers, troopers, mountebanks, cutpurses, astrologers, rogues and gamesters; together with many of the first ladies and gentlemen of England, as the Prince Maurice, the lords Andover, Digby and Colepepper, my lady Thynne, Mistress Fanshawe, Mr. Secretary Nicholas, the famous Dr. Harvey, arm-in-arm with my lord Falkland (whose boots were splash’d with mud, he having ridden over from his house at Great Tew), and many such, all mix’d in this incredible tag-rag. Mistress Fanshawe, as I remember, was playing on a lute, which she carried always slung about her shoulders: and close beside her, a fellow impudently puffing his specific against the *morbus campestris*, which already had begun to invade us.
 
 ===Chinese===
-你们且猜猜，那一夜这些事可曾扰了我的清梦。直到凌晨四点，我才在三一学院的床上勉强入睡，而我最后的思绪仍在反复咀嚼听到的那些话。第二天也没见好转：修辞学课上，我们的院长——拉尔夫·凯特尔博士（Dr. Ralph Kettle）——当着全班的面揪住了我的耳朵。他对我格外严厉，一来我比大多数同窗年长，二来（他想必认为）我更不服管教。他常说："被导师管教过的少年，好比餐前的开胃祷告。"还特意放大了他的沙漏来警示我们。但修辞课终归要下课，我把长袍扔给门房，终于动身前往莫德林桥（Magdalen Bridge），新路障正在东门外的药草园前修筑。
+
+你们且猜猜，那一夜这些事可曾扰了我的清梦。直到凌晨四点，我才在三一学院的床上勉强入睡，而我最后的思绪仍在反复咀嚼听到的那些话。第二天也没见好转：修辞学课上，我们的院长——拉尔夫·凯特尔博士（Dr. Ralph Kettle）——当着全班的面揪住了我的耳朵。他对我格外严厉，一来我比大多数同窗年长，二来（他想必认为）我更不服管教。他常说：「被导师管教过的少年，好比餐前的开胃祷告。」还特意放大了他的沙漏来警示我们。但修辞课终归要下课，我把长袍扔给门房，终于动身前往莫德林桥（Magdalen Bridge），新路障正在东门外的药草园前修筑。
 
 天色阴沉低垂，但我心事重重，无暇顾及天色；刚过城墙的小门，一阵冰雹夹雨便把我赶进了神学院前的猪市（*Proscholium*）避雨。那是个宽敞的拱顶通道，想必诸位也知道；我到时，已有大批人因同样的缘故聚集在此。
 
-要详尽描述他们，势必要描绘我们这座城市在那段动荡年月的全貌，这既非我力所能及，亦非我此时有暇顾及。但今天，这里除了众多博士和学者，还有朝臣、骑兵、江湖郎中、扒手、占星术士、流氓和赌棍；以及英格兰许多头等的淑女绅士，如莫里斯亲王（Prince Maurice）、安多弗勋爵（Lord Andover）、迪格比勋爵（Lord Digby）和科尔佩珀勋爵（Lord Colepepper）、赛恩夫人（Lady Thynne）、范肖夫人（Mistress Fanshawe）、尼古拉斯秘书大臣（Mr. Secretary Nicholas）、著名的哈维医生（Dr. Harvey）与福克兰勋爵（Lord Falkland）手挽手走在一起（他的靴子沾满泥浆，刚从大图宅邸骑马赶来），还有许多这般人物，全混在这不可思议的大杂烩里。我记得范肖夫人当时正在弹鲁特琴，她总是把琴挎在肩上；紧挨着她，有个家伙正厚颜无耻地兜售他的特效药，声称能防"营地疫"（*morbus campestris*），此病已开始在我们中间蔓延。
+要详尽描述他们，势必要描绘我们这座城市在那段动荡年月的全貌，这既非我力所能及，亦非我此时有暇顾及。但今天，这里除了众多博士和学者，还有朝臣、骑兵、江湖郎中、扒手、占星术士、流氓和赌棍；以及英格兰许多头等的淑女绅士，如莫里斯亲王（Prince Maurice）、安多弗勋爵（Lord Andover）、迪格比勋爵（Lord Digby）和科尔佩珀勋爵（Lord Colepepper）、赛恩夫人（Lady Thynne）、范肖夫人（Mistress Fanshawe）、尼古拉斯秘书大臣（Mr. Secretary Nicholas）、著名的哈维医生（Dr. Harvey）与福克兰勋爵（Lord Falkland）手挽手走在一起（他的靴子沾满泥浆，刚从大图宅邸骑马赶来），还有许多这般人物，全混在这不可思议的大杂烩里。我记得范肖夫人当时正在弹鲁特琴，她总是把琴挎在肩上；紧挨着她，有个家伙正厚颜无耻地兜售他的特效药，声称能防「营地疫」（*morbus campestris*），此病已开始在我们中间蔓延。
 
 ===Original===
 “*Who’ll buy?*” he was bawling. “*’Tis from the receipt of a famous Italian, and never yet failed man, woman, nor child, unless the heart were clean drown’d in the disease: the lest part of it good muscadine, and has virtue against the plague, smallpox, or surfeits!*”
@@ -315,17 +317,18 @@ As I stood there, drawn this way and that by many reflections, he worked his way
 “Ha!” he cried, pulling off his plumed helmet, and bowing low, “a scholar, I perceive. Let me serve you, sir. Here is the *History of Saint George*,” and he picked out a thin brown quarto and held it up; “written by Master Peter Heylin; a ripe book they tell me (though, to be sure, I never read beyond the title), and the price a poor two shillings.”
 
 ===Chinese===
-"谁要买？"他扯着嗓子吆喝，"这是从一位意大利名医的方子里抄来的，男女老少从无失手，除非病入膏肓、无药可救：配方里至少有一味上好的麝香葡萄酒，专治瘟疫、天花和消化不良！"
 
-我正站在这小丑面前，忽听身后人群一阵骚动，又有人喊："谁要买？谁要买？"
+「谁要买？」他扯着嗓子吆喝，「这是从一位意大利名医的方子里抄来的，男女老少从无失手，除非病入膏肓、无药可救：配方里至少有一味上好的麝香葡萄酒，专治瘟疫、天花和消化不良！」
 
-我转身望去，看见一个衣着华丽的年轻人在猪市那头快步穿行，身后跟着一个老仆，驼着背，挑着两个大筐，压得直不起腰。筐里堆满了书籍、衣物和各色小玩意儿；而这位年轻的绅士正亲自叫卖他的货物。"你们缺什么？"他不停地吆喝，时不时停下来展开他的货品，一会儿举起一本书，一会儿举起一件丝质紧身衣，像任何小贩一样夸夸其谈——但带着世上最欢快的幽默。
+我正站在这小丑面前，忽听身后人群一阵骚动，又有人喊：「谁要买？谁要买？」
+
+我转身望去，看见一个衣着华丽的年轻人在猪市那头快步穿行，身后跟着一个老仆，驼着背，挑着两个大筐，压得直不起腰。筐里堆满了书籍、衣物和各色小玩意儿；而这位年轻的绅士正亲自叫卖他的货物。「你们缺什么？」他不停地吆喝，时不时停下来展开他的货品，一会儿举起一本书，一会儿举起一件丝质紧身衣，像任何小贩一样夸夸其谈——但带着世上最欢快的幽默。
 
 然而让我心头一跳的并非这些。凭他的卷发和那张俊秀的脸，尤其是那件带黑色条纹的琥珀色斗篷，我立刻认出他就是昨天在骰子桌旁见过的那个人。
 
 我站在那里，思绪纷乱，不知所措。他在人群中挤出一条路，这儿那儿卖些篮子里的小玩意儿，最后停在我面前。
 
-"哈！"他喊道，摘下羽饰帽，深深鞠了一躬，"我瞧您是位学者。让我为您效劳，先生。这本是《圣乔治传》（*History of Saint George*）"，他抽出一本薄薄的棕色四开本举起来；"彼得·海林大师（Master Peter Heylin）所著；听说是本成熟之作（不过说真的，我只读过书名），价钱只要区区两先令。"
+「哈！」他喊道，摘下羽饰帽，深深鞠了一躬，「我瞧您是位学者。让我为您效劳，先生。这本是《圣乔治传》（*History of Saint George*）」，他抽出一本薄薄的棕色四开本举起来；「彼得·海林大师（Master Peter Heylin）所著；听说是本成熟之作（不过说真的，我只读过书名），价钱只要区区两先令。」
 
 ===Original===
 Now, all this while I was considering what to do. So, as I put my hand in my pocket, and drew out the shillings, I said very slowly, looking him in the eyes (but softly, so that the lackey might not hear)﻿—
@@ -345,13 +348,14 @@ I was standing there and looking after him, turning over in my hand the *Life of
 And so on.
 
 ===Chinese===
+
 这期间我一直在考虑该怎么办。于是我把手伸进口袋，掏出先令，慢慢地、直视着他的眼睛（但压低了声音，不让那仆人听见）说道——
 
-"你就是用这些钱来喂你的赌债的：我这一先令，无疑也是要交给卢克·塞特尔（Luke Settle）的，跟其他钱一样。"
+「你就是用这些钱来喂你的赌债的：我这一先令，无疑也是要交给卢克·塞特尔（Luke Settle）的，跟其他钱一样。」
 
 那一刻，在我的注视下，他脸色煞白，嘴唇发青；随即把手按在剑上，又缩回去，像只火鸡般涨红了脸答道——
 
-"你迟早要当牧师的，学者先生：可你似乎急得过了头。"
+「你迟早要当牧师的，学者先生：可你似乎急得过了头。」
 
 我向来脾气急躁，他转身要走时，我差点就要回嘴，引发一场斗殴。是我自己多嘴惹来了这番冷遇；但他走开时，我心里仍燃着一团火。
 
@@ -391,33 +395,34 @@ Upon this, finding no other way out of it, I began my tale at once: but hardly h
 “I think, Master Marvel, as yours is like to be a story of some moment, I will send this fellow back to my lodgings. He’s a long-ear’d dog that I am saving from the gallows for so long as my conscience allows me. The shower is done, I see; so if you know of a retir’d spot, we will talk there more at our leisure.”
 
 ===Chinese===
-我目光扫过这张账单，怒气渐渐消散，一股巨大的怜悯之情涌上心头，不仅因为安东尼这个名字——正是昨晚在滚木球场听到的那个名字——更因为那笔用于骰子的巨款，17 镑有余。说到底，我气的不过是个孩子，他会花四便士在集市上看犀牛，会坐旋转木马（毫无疑问是和"玛乔丽"一起，而那副银纽扣无疑也是为她买的）。于是我立刻原谅了他，快步追上去，把手搭在他肩上。
+
+我目光扫过这张账单，怒气渐渐消散，一股巨大的怜悯之情涌上心头，不仅因为安东尼这个名字——正是昨晚在滚木球场听到的那个名字——更因为那笔用于骰子的巨款，17 镑有余。说到底，我气的不过是个孩子，他会花四便士在集市上看犀牛，会坐旋转木马（毫无疑问是和「玛乔丽」一起，而那副银纽扣无疑也是为她买的）。于是我立刻原谅了他，快步追上去，把手搭在他肩上。
 
 他站在入口处数钱，身子挺得笔直。
 
-"我想，先生，"我说，"这张纸条是你的。"
+「我想，先生，」我说，「这张纸条是你的。」
 
-"多谢，"他答道，接过纸条，打量着我，"您还有别的事要说吗？"
+「多谢，」他答道，接过纸条，打量着我，「您还有别的事要说吗？」
 
-"也许有很多，如果您的名字叫安东尼。"
+「也许有很多，如果您的名字叫安东尼。」
 
-"先生，鄙人安东尼·基利格鲁（Anthony Killigrew），现供职于伯纳德·斯图尔特勋爵（Lord Bernard Stewart）麾下，国王陛下的卫队。"
+「先生，鄙人安东尼·基利格鲁（Anthony Killigrew），现供职于伯纳德·斯图尔特勋爵（Lord Bernard Stewart）麾下，国王陛下的卫队。」
 
-"我叫杰克·马弗尔（Jack Marvel）。"
+「我叫杰克·马弗尔（Jack Marvel）。」
 
-"约克郡马弗尔家的人？"
+「约克郡马弗尔家的人？」
 
-"算是吧；不过只是那好人家的一支旁系，移栽到坎伯兰郡，在那儿可怜地枯萎了。"
+「算是吧；不过只是那好人家的一支旁系，移栽到坎伯兰郡，在那儿可怜地枯萎了。」
 
-"那无所谓，先生，"他彬彬有礼地说，"我将很荣幸与您交手。"
+「那无所谓，先生，」他彬彬有礼地说，「我将很荣幸与您交手。」
 
-"哎呀，我的天！"我大笑起来，觉得这孩子气的礼节可笑极了，"你以为我是来找你打架的？"
+「哎呀，我的天！」我大笑起来，觉得这孩子气的礼节可笑极了，「你以为我是来找你打架的？」
 
-"若不是，先生"——他的语气比刚才更冷了——"那你可真够拐弯抹角地躲着它。"
+「若不是，先生」——他的语气比刚才更冷了——「那你可真够拐弯抹角地躲着它。」
 
 见别无他法，我只好把事情原原本本讲出来；但刚说到滚木球场上的两个人，他便礼貌地打断了我——
 
-"马弗尔先生，我想您要讲的恐怕是件要事，不如让这仆人先回我的住处。他是只长耳朵的狗，只要我的良心还允许，我就尽量不让他上绞架。我看雨已经停了；如果您知道个僻静的地方，我们不妨到那儿从容细谈。"
+「马弗尔先生，我想您要讲的恐怕是件要事，不如让这仆人先回我的住处。他是只长耳朵的狗，只要我的良心还允许，我就尽量不让他上绞架。我看雨已经停了；如果您知道个僻静的地方，我们不妨到那儿从容细谈。」
 
 ===Original===
 He dismiss’d his lackey, and stroll’d off with me to the Trinity Grove, where, walking up and down, I told him all I had heard and seen the night before.
@@ -451,35 +456,36 @@ He laugh’d outright this time; and resting with his legs cross’d, against th
 “Not seen thy father’s country?”
 
 ===Chinese===
+
 他遣走了仆人，与我一同漫步到三一学院的小树林，在那里来回踱步，我把前一晚听到和看到的一切都告诉了他。
 
-"现在，"我说，"您能告诉我，您是否有这样一个敌人——白头发、跛脚的那个？"
+「现在，」我说，「您能告诉我，您是否有这样一个敌人——白头发、跛脚的那个？」
 
 他停下脚步，抿着嘴唇，似乎在思索——
 
-"我认识一个人，"他开口道，"但不——不可能。"
+「我认识一个人，」他开口道，「但不——不可能。」
 
-我站着等他说下去，他却飞快而友好地握住了我的手："杰克，"他喊道，"我就叫你杰克——你心里怀着一片赤诚想帮我，而我这个粗鲁的恶棍竟想跟你打架——我本可以把你剁成肉酱的。"
+我站着等他说下去，他却飞快而友好地握住了我的手：「杰克，」他喊道，「我就叫你杰克——你心里怀着一片赤诚想帮我，而我这个粗鲁的恶棍竟想跟你打架——我本可以把你剁成肉酱的。」
 
-"我也会点剑术。"我答道。
+「我也会点剑术。」我答道。
 
-"别说了，杰克：我喜欢你。"
+「别说了，杰克：我喜欢你。」
 
 他望着我的脸，仍然握着我的手，面带微笑。确实，他那敏捷优雅的举止中有某种异国风情——但并不令人不快。我正要说我从未见过这样的人——啊，我曾见过，而且如此熟悉那孪生般的影像。
 
-"我想，"我说，"您最好考虑一下该怎么办。"
+「我想，」我说，「您最好考虑一下该怎么办。」
 
-这次他放声大笑；双腿交叉靠在一棵榆树干上，捻着一绺漂亮的长发梢，滑稽地看着我。他说："告诉我，杰克，我有什么冒犯你的地方吗？"
+这次他放声大笑；双腿交叉靠在一棵榆树干上，捻着一绺漂亮的长发梢，滑稽地看着我。他说：「告诉我，杰克，我有什么冒犯你的地方吗？」
 
-"没有，"我答道，"我觉得您是个很体面的年轻人——我不忍心看到您被塞特尔先生的刀子糟蹋了。"
+「没有，」我答道，「我觉得您是个很体面的年轻人——我不忍心看到您被塞特尔先生的刀子糟蹋了。」
 
-"你交友不算敏捷，杰克，但提建议倒不赖；只是这次命运没给你效劳的机会。听着，"他向前倾身，左右张望了一眼，"如果这两个人真想害我——看起来确实如此——他们可白费心思了：因为我今晚就离开牛津。"
+「你交友不算敏捷，杰克，但提建议倒不赖；只是这次命运没给你效劳的机会。听着，」他向前倾身，左右张望了一眼，「如果这两个人真想害我——看起来确实如此——他们可白费心思了：因为我今晚就离开牛津。」
 
-"为什么？"
+「为什么？」
 
-"我告诉你吧，杰克，虽然我活该挨枪子。我揣着国王陛下给西路军（Army of the West）的一封密信，我在那儿有朋友，看在我父亲的份上——他是康沃尔郡格莱斯（Gleys）的迪肯·基利格鲁爵士（Sir Deakin Killigrew）。听说那是个美丽的地方，虽然我从未见过。"
+「我告诉你吧，杰克，虽然我活该挨枪子。我揣着国王陛下给西路军（Army of the West）的一封密信，我在那儿有朋友，看在我父亲的份上——他是康沃尔郡格莱斯（Gleys）的迪肯·基利格鲁爵士（Sir Deakin Killigrew）。听说那是个美丽的地方，虽然我从未见过。」
 
-"没见过您父亲的故乡？"
+「没见过您父亲的故乡？」
 
 ===Original===
 “Why no﻿—for he married a Frenchwoman, Jack, God rest her dear soul!”﻿—he lifted his hat﻿—“and settled in that country, near Morlaix, in Brittany, among my mother’s kin; my grandfather refusing to see or speak with him, for wedding a poor woman without his consent. And in France was I born and bred, and came to England two years agone; and this last July the old curmudgeon died. So that my father, who was an only son, is even now in England returning to his estates: and with him my only sister Delia. I shall meet them on the way. To think of it!” (and I declare the tears sprang to his eyes): “Delia will be a woman grown, and ah! to see dear Cornwall together!”
@@ -507,27 +513,28 @@ He dropp’d playing with his curl, and look’d me in the face, his mouth twitc
 He nodded, with another cordial smile, and went his way up the grove, his amber cloak flaunting like a belated butterfly under the leaf less trees; and so pass’d out of my sight.
 
 ===Chinese===
-"没有——因为他娶了一位法国女子，杰克，愿上帝安息她那亲爱的灵魂！"他举了举帽子，"在布列塔尼（Brittany）莫尔莱（Morlaix）附近安了家，和我母亲的亲戚住在一起；我外祖父拒绝见他或与他说话，因为他未经允许就娶了个穷姑娘。我生在法国，长在法国，两年前才来英格兰；去年七月，那老吝啬鬼死了。所以我父亲，作为独子，此刻正在英格兰返回他的庄园：我的妹妹德利娅（Delia）也和他同行。我会在路上与他们相会。想想看！"（我敢说他眼里涌出了泪水）："德利娅已经长成大姑娘了，啊！要一起回到亲爱的康沃尔去！"
+
+「没有——因为他娶了一位法国女子，杰克，愿上帝安息她那亲爱的灵魂！」他举了举帽子，「在布列塔尼（Brittany）莫尔莱（Morlaix）附近安了家，和我母亲的亲戚住在一起；我外祖父拒绝见他或与他说话，因为他未经允许就娶了个穷姑娘。我生在法国，长在法国，两年前才来英格兰；去年七月，那老吝啬鬼死了。所以我父亲，作为独子，此刻正在英格兰返回他的庄园：我的妹妹德利娅（Delia）也和他同行。我会在路上与他们相会。想想看！」（我敢说他眼里涌出了泪水）：「德利娅已经长成大姑娘了，啊！要一起回到亲爱的康沃尔去！」
 
 我自己当时也不过是个孩子，九岁那年天花袭击了我们位于瓦斯代尔村（Wastdale Village）的家，夺走了我父亲——那位牧师——和我亲爱的母亲，让我成了孤儿。然而他质朴的话语触动了我的心，唤起了对那座小石屋、那座小桥、以及尤巴罗山（Yewbarrow）灰色山峦的温柔渴望，眼眶不禁也湿润了，我转过脸去掩饰。
 
-"携带国王的密信，"过了一会儿我说，"可是件棘手的事。据说四个信使里只有一个能平安送达。不过既然它能让你远离骰子——"
+「携带国王的密信，」过了一会儿我说，「可是件棘手的事。据说四个信使里只有一个能平安送达。不过既然它能让你远离骰子——」
 
-"不错。今晚我做个了断。"
+「不错。今晚我做个了断。」
 
-"今晚！"
+「今晚！」
 
-"是的。今晚我要去报仇，从旅店门口就直接上马。"
+「是的。今晚我要去报仇，从旅店门口就直接上马。」
 
-"那我跟你一起去王冠客栈，"我斩钉截铁地说。
+「那我跟你一起去王冠客栈，」我斩钉截铁地说。
 
 他放下捻卷发的手，看着我，嘴角奇怪地抽动着。
 
-"好吧，杰克：可为什么？"
+「好吧，杰克：可为什么？」
 
-"我不说理由，"我说，知道自己的脸红了。
+「我不说理由，」我说，知道自己的脸红了。
 
-"那么今晚七点，在特尔街（Turl Street）诸圣教堂（All Hallows' Church）的拐角等我。我住在皮匠西蒙大师（Master Simon）楼上，得去料理些事。杰克，"他走近握住我的手，"我确信你喜欢我。"
+「那么今晚七点，在特尔街（Turl Street）诸圣教堂（All Hallows' Church）的拐角等我。我住在皮匠西蒙大师（Master Simon）楼上，得去料理些事。杰克，」他走近握住我的手，「我确信你喜欢我。」
 
 他点了点头，又露出诚挚的微笑，沿着小径走远了，琥珀色的斗篷在光秃秃的树枝下像一只迟来的蝴蝶般飘动；就这样消失在我的视线里。
 
@@ -1073,6 +1080,7 @@ and—Oh, nunky, that medlar on thy face is so funny!"
 "Exc'll'nt shong," says Prince Rupert, waking up; "less have't again!"
 
 ===Chinese===
+
 正在这时，莫里斯亲王的眼光撞上我的眼光，他一拍大腿，仰身向后，迸出一阵接一阵的大笑。顷刻间他哥哥也嚼出了这笑话的味道；于是我们三个围着卡特老爷坐着，抖个不停，笑得没个收场；卡特老爷从这张脸直勾勾望到那张脸，嘴张着合不拢，仿佛末日的号角正在他耳边吹响。
 
 「噢！噢！噢！捶捶我的背，莫里斯！」
@@ -1096,8 +1104,6 @@ and—Oh, nunky, that medlar on thy face is so funny!"
 「两位殿下，」那不幸的人哀告道，「我为了讨二位欢心，才唱了那支蠢透了的东西——那歌我五十年前就忘个精光——」
 
 「好——好歌，」鲁珀特亲王醒过神来说，「再——再来一遍！」
-
----
 
 ===Original===
 To be short, ten o'clock was striking from St. Mary's spire when, with a prince on either side of me, and thirty guineas in my pocket (which was all the loose gold he had), I walked forth from Master Carter's door. To make up the deficiency, their highnesses had insisted on furnishing me with a suit made up from the simplest in their joint wardrobes—riding-boots, breeches, buff-coat, sash, pistols, cloak, and feather'd hat, all of which fitted me excellently well. By the doors of Christ Church, before we came to the south gate, Prince Rupert, who had been staggering in his walk, suddenly pull'd up, and leaned against the wall.
@@ -1543,6 +1549,7 @@ By twelve o’clock I was back at the inn door, clamoring to see the man that so
 I turn’d away, pondering. Two days on the road had put me sadly out of conceit with myself. For mile upon mile I trudged, dragging the horse after me by the bridle, till my arms felt as if coming from their sockets. I would have turn’d the brute loose, and thought myself well quit of him, had it not been for the saddle and bridle he carried.
 
 ===Chinese===
+
 不用说，我气得不轻：早餐时我把事情讲了七八分给那两位蜗牛主人听，他们那副心平气和的兴味也没有让我消气。但其中一位肯贱价把他的马让给我，我自认为在那低价里读出了同情。那是匹高大的黑畜生，腰力极足，我便从我已然缩水的几尼家底里掏钱，当即买了下来。十点钟我动身了，不走巴斯大道，而是照那位年轻小姐的忠告折向南方。我对她的主意，从此敬佩有加。
 
 到十二点钟，我已回到客栈门口，吵嚷着要见卖马的人——那马走出第二英里就彻底瘸了。
@@ -1550,8 +1557,6 @@ I turn’d away, pondering. Two days on the road had put me sadly out of conceit
 「哎呀我的爷！」店主嚷道，「那两位都走啦，走了一个半钟头了。不过半月之内他们还要再来；他们还打了赌，叫我专门留意您回不回来哩。」
 
 我转身走开，一路思量。两天的路途，已把我折腾得自惭形秽。我一英里接一英里地跋涉，缰绳拖着那畜生跟在后头，两条胳膊拽得像要从肩窝里脱出来。若不是它身上还驮着鞍子和辔头，我早把这畜生放了，还自认为甩脱得干净利落。
-
----
 
 ===Original===
 ’Twas about five in the evening, and I still laboring along, when, over the low hedge to my right, a man on a sorrel mare leap’d easily as a swallow, and alighted some ten paces or less in front of me; where he dismounted and stood barring my path. The muzzle of his pistol was in my face before I could lay hand to my own.
@@ -1865,15 +1870,14 @@ A volley of oaths sounded through the buttery hatch.
 “—And that’s the true-born Englishmen, as you may tell by their speech. ’Tis pretty company the master keeps, these days.”
 
 ===Chinese===
+
 她手里举着瓶子，正歇一口气要拔高音：楼上屋里传来的歌声却叫她猛地收了声——
 
 > “Vivre en tout cas
 >
 > C’est le grand soulas
 >
-> Des honnêtes gens!”
->
-> （法语：「不论好歹活着，／才是正人君子的／大快活！」）
+> Des honnêtes gens!”——（法语：「不论好歹活着，／才是正人君子的／大快活！」）
 
 「那是外邦人，」侍女说，接着唱她的歌——
 
@@ -1903,6 +1907,7 @@ And indeed the threatened folk upstairs were singing their catch very choicely, 
 > Margoton, ma mie?”
 
 ===Chinese===
+
 她还要往下唱，我竖起一根指头请她噤声。原来透过配膳窗，我耳朵已捕到一句话，吓得我屏息静气，只等下文。
 
 「上尉真该死，」店主的粗嗓门正在说；「早先我就劝过他，别弄这些花哨勾当，明明该干的是沉着冷静、手上稳当的活计。」
@@ -1917,9 +1922,7 @@ And indeed the threatened folk upstairs were singing their catch very choicely, 
 
 > “Comment dit papa—
 >
-> Margoton, ma mie?”
->
-> （法语：「爸爸怎么说——／玛戈彤，我的亲亲？」）
+> Margoton, ma mie?”——（法语：「爸爸怎么说——／玛戈彤，我的亲亲？」）
 
 ===Original===
 “Heathen language, to be sure,” said the thin voice again, as the chorus ceased: “thinks I to mysel’ ‘they be but Papisters,’ an’ my doubting mind is mightily reconcil’d to manslaughter.”
@@ -2155,9 +2158,10 @@ She broke off, as I started: for below I heard the main door open, and Captain S
 > Hey, nonni—nonni—”
 
 ===Chinese===
+
 「德利娅小姐，」我急道，「第十二个人已经进屋了，咱们若不立时定计，一切都完了。」
 
-「呸！」椅子里的老绅士说话了——他似乎方才全听见了——这会儿又精神抖擞地坐直。「我么，自去再调一杯，天塌下来有雅克。来，坐到我身边，先生，请你瞧一场好戏。嗐，论耍小剑，雅克是全法兰首届一指的利落角色！」
+「呸！」椅子里的老绅士说话了——他似乎方才全听见了——这会儿又精神抖擞地坐直。「我么，自去再调一杯，天塌下来有雅克。来，坐到我身边，先生，请你瞧一场好戏。嗐，论耍小剑，雅克是全法兰西首屈一指的利落角色！」
 
 「爵士，」我插话道，「他们拢共足足一打，您这条命眼下的行情，连一枚便士都不值。」
 
@@ -2592,6 +2596,7 @@ Day dawn’d. Awaking Mistress Delia, I ask’d her to keep watch for a time, wh
 She nodded: and looking back, as I strode down the hill, I saw her moving about quickly, swinging her arms, and only pausing to wave a hand to me for goodspeed.
 
 ===Chinese===
+
 大片大片的雪花在松树之间飘摇而下：待月亮失了颜色，我四周的地面已铺成一幅白毡，头顶的枝叶黑得像墨。我来回踱着，一趟又一趟地停下，拂去酣睡者被衾上新积起的一小堆，再轻轻抖去姑娘发绺上的雪。老人的脸整个儿蒙在皮甲底下：呼吸却平稳匀净，赛过任何一个小孩子。
 
 天破晓了。我唤醒德利娅小姐，请她守望片刻，我好出去探一探路。她带着一丝嫌恶的寒颤，从铺上爬了出来。
@@ -2599,8 +2604,6 @@ She nodded: and looking back, as I strode down the hill, I saw her moving about 
 「多跑动跑动，」我给她出主意，「好叫血脉活络。」
 
 她点点头：我大步下山时回头一望，见她正快步走动，抡着双臂，只停下来一回，朝我挥手送行。
-
----
 
 ===Original===
 ’Twas an hour before I return’d: and plenty I had to tell. Only at the entrance to the dingle the words failed from off my tongue. The old gentleman lay as he had lain throughout the night. But the bracken had been toss’d aside, and the girl was kneeling over him. I drew near, my step not arousing her. Sir Deakin’s face was pale and calm: but on the snow that had gather’d by his head, lay a red streak of blood. ’Twas from his lungs, and he was quite dead.
@@ -2954,9 +2957,10 @@ The wagoner had a shock of whitish hair and a face purple-red above, by reason o
 "Send I may niver!" the fellow ejaculated, slowly and with contemplation: "'tis an unseemly sight, yet tickling to the mirthfully minded. Haw—haw!" He check'd his laughter suddenly and stood like a stone image beside his horses.
 
 ===Chinese===
+
 那车夫长着一头灰白的乱发，脸的上半截因为受冻而发紫发红，下半截因为久未剃须而紫黑。他噘起嘴巴，慢悠悠地上下打量我们。
-"好了，"我说，"但愿你不是聋子，也不是哑巴。"
-"老天保佑别叫我遇上！"那家伙拖长了声音，慢条斯理地说，"这可真是一副不太好看的样子，不过倒逗得人想笑。哈——哈！"他突然刹住笑声，像个石头雕像似的立在马旁边。
+「好了，」我说，「但愿你不是聋子，也不是哑巴。」
+「老天保佑别叫我遇上！」那家伙拖长了声音，慢条斯理地说，「这可真是一副不太好看的样子，不过倒逗得人想笑。哈——哈！」他突然刹住笑声，像个石头雕像似的立在马旁边。
 
 ===Original===
 "Good sir," said Delia, laying a hand on my arm (for I was growing nettled), "your mirth is a riddle: but tell us our way and you are free to laugh."
@@ -2964,8 +2968,9 @@ The wagoner had a shock of whitish hair and a face purple-red above, by reason o
 Convinced by this that the fellow must be an idiot, I told him so, and left him staring after us; nor heard the sound of his horses moving on again for many minutes.
 
 ===Chinese===
-"好心的先生，"德利娅把手搭在我胳膊上说道（因为我正要恼火起来），"您的笑真是个谜——不过只要告诉我们路怎么走，您尽可以笑个够。"
-"噢，红的——红的！"他回答，"对我这个打从娘胎出来就脸红的汉子来说！"
+
+「好心的先生，」德利娅把手搭在我胳膊上说道（因为我正要恼火起来），「您的笑真是个谜——不过只要告诉我们路怎么走，您尽可以笑个够。」
+「噢，红的——红的！」他回答，「对我这个打从娘胎出来就脸红的汉子来说！」
 我断定这人准是个傻子，便直言相告，然后撇下他瞪着我们的背影；好半天才听到他的马车又动起来的声音。
 
 ===Original===
@@ -2976,11 +2981,12 @@ But out she comes presently with her cheeks flaming and a pair of bright eyes. "
 "Horrible!" she cried. "Horrible—wicked—shameful! Ugh!" There were tears in her eyes.
 
 ===Chinese===
+
 之后我们在路上遇到了大约一打人，个个都停下来看我们。但有一位——一个老妇人——告诉我们，我们正朝马尔伯勒（Marlboro'）走去。将近中午时，我们翻过山丘，望见了那边的山谷。
-那山谷跟先前经过的很像，只有一条宜人的溪流蜿蜒在谷底，大路就沿着河岸走。在一座桥边，我们看见一家挂着"宽脸"招牌的旅店，便走了进去——因为塞特尔上尉（Captain Settle）的食物已经吃完了。一个板着脸的女人在门口迎住了我们。
-"你在这儿等着，"德利娅建议道，"喝杯麦酒，我跟女东家讨点新鲜食物去。"她跟着那板脸女人进了屋。
-可是她很快就出来了，双颊绯红，一双眼睛亮闪闪的。"来！"她命令道，"快来！"我放下喝了半杯的麦酒，满腹疑惑地跟着她穿过桥走上大路。这样走了大约一英里多路，她才转过身来，跺着小脚——
-"太可怕了！"她叫道，"太可怕了——邪恶——无耻！呸！"她眼里含着泪水。
+那山谷跟先前经过的很像，只有一条宜人的溪流蜿蜒在谷底，大路就沿着河岸走。在一座桥边，我们看见一家挂着「宽脸」招牌的旅店，便走了进去——因为塞特尔上尉（Captain Settle）的食物已经吃完了。一个板着脸的女人在门口迎住了我们。
+「你在这儿等着，」德利娅建议道，「喝杯麦酒，我跟女东家讨点新鲜食物去。」她跟着那板脸女人进了屋。
+可是她很快就出来了，双颊绯红，一双眼睛亮闪闪的。「来！」她命令道，「快来！」我放下喝了半杯的麦酒，满腹疑惑地跟着她穿过桥走上大路。这样走了大约一英里多路，她才转过身来，跺着小脚——
+「太可怕了！」她叫道，「太可怕了——邪恶——无耻！呸！」她眼里含着泪水。
 
 ===Original===
 "What is shameful?"
@@ -2999,20 +3005,21 @@ She wheel'd round again.
 "Ahead of us."
 
 ===Chinese===
-"什么东西无耻？"
+
+「什么东西无耻？」
 她没有回答，只是快步往前走。
-"我倒是越来越饿了，"过了一会儿我叹道。
-"那你只好挨饿！"
-"噢！"
+「我倒是越来越饿了，」过了一会儿我叹道。
+「那你只好挨饿！」
+「噢！」
 她又转过身来。
-"杰克，这可不行。你若要找个同伴，不如找个男孩。"
-"依我说，眼下这样我已经相当满意了。"
-"胡说：我是说，到了马尔伯勒，你得给我买一套男孩子的衣服。你在听什么？"
-"我好像听到了枪声——还是打雷？"
-"亲爱的杰克，别说是打雷！我顶害怕打雷了——还有老鼠。"
-"这个季节不会打雷的。不，那是枪声。"
-"在哪儿？——不过枪声我不怕。"
-"就在我们前面。"
+「杰克，这可不行。你若要找个同伴，不如找个男孩。」
+「依我说，眼下这样我已经相当满意了。」
+「胡说：我是说，到了马尔伯勒，你得给我买一套男孩子的衣服。你在听什么？」
+「我好像听到了枪声——还是打雷？」
+「亲爱的杰克，别说是打雷！我顶害怕打雷了——还有老鼠。」
+「这个季节不会打雷的。不，那是枪声。」
+「在哪儿？——不过枪声我不怕。」
+「就在我们前面。」
 
 ===Original===
 On the far side of the valley we enter'd a wood, thinking by this to shorten our way: for the road here took a long bend to eastward. Now, at first this wood seem'd of no considerable size, but thicken'd and spread as we advanced. 'Twas only, however, after passing the ridge, and when daylight began to fail us, that I became alarm'd. For the wood grew denser, with a tangle of paths crisscrossing amid the undergrowth. And just then came the low mutter of cannon again, shaking the earth. We began to run forward, tripping in the gloom over brambles, and stumbling into holes.
@@ -3022,11 +3029,12 @@ For a mile or so this lasted: and then, without warning, I heard a sound behind 
 "Why, I am going to swoon!"
 
 ===Chinese===
+
 在山谷的另一头，我们走进一片树林，想抄近路——因为这条路在这里向东绕了很大一个弯。起初这林子似乎不大，但越往里走越密越深。不过，翻过山脊、天色开始暗下来之后，我才着了慌。林子越来越密，灌木丛中纵横交错着各种小径。就在这时，低沉的炮声又响起来，震得地面发颤。我们开始往前跑，在暮色中被荆棘绊倒，跌进坑里。
 这样跑了大约一英里路：突然间，我听到身后有声响，回头一看，发现德利娅瘫倒在地上。
-"杰克，出事了！"
-"怎么了？"
-"唉，我要晕过去了！"
+「杰克，出事了！」
+「怎么了？」
+「唉，我要晕过去了！」
 
 ===Original===
 The words were scarce out, when there sounded a crackling and snapping of twigs ahead, and two figures came rushing toward us—a man and a woman. The man carried an infant in his arms: and though I call'd on them to stop, the pair ran by us with no more notice than if we had been stones. Only the woman cried, "Dear Lord, save us!" and wrung her hands as she pass'd out of sight.
@@ -3034,8 +3042,9 @@ The words were scarce out, when there sounded a crackling and snapping of twigs 
 The trees, in a short while, grew sparser, and between the stems I mark'd a ruddy light glowing. And then I came out on an open space upon the hillside, with a dip of earth in front; and beyond, a long ridge of pines standing up black, because of a red glare behind them; and saw that this came not from any setting sun, but was the light of a conflagration.
 
 ===Chinese===
-话音未落，前方就传来了树枝噼啪折断的声响，两个人影朝我们冲来——一男一女。那男人怀里抱着一个婴儿：我虽然喊他们停下，两人却像我们是石头似的径直跑过去了。只有那女人叫了一声："天主啊，救救我们！"绞着双手消失在视野之外。
-"这可真怪，"我想：但低头一看，发现德利娅脸色苍白，一动不动。她确实是又累又饿晕过去了。我于是把她抱起来，蹒跚着往前走，希望快些走出这片林子。因为此时炮火的隆隆声穿过树林传来，越来越响，连绵不断，夹杂着一片沉闷的呐喊和叫骂。起初我想去追那对男女，但转念一想，决定先看清危险再躲避。
+
+话音未落，前方就传来了树枝噼啪折断的声响，两个人影朝我们冲来——一男一女。那男人怀里抱着一个婴儿：我虽然喊他们停下，两人却像我们是石头似的径直跑过去了。只有那女人叫了一声：「天主啊，救救我们！」绞着双手消失在视野之外。
+「这可真怪，」我想：但低头一看，发现德利娅脸色苍白，一动不动。她确实是又累又饿晕过去了。我于是把她抱起来，蹒跚着往前走，希望快些走出这片林子。因为此时炮火的隆隆声穿过树林传来，越来越响，连绵不断，夹杂着一片沉闷的呐喊和叫骂。起初我想去追那对男女，但转念一想，决定先看清危险再躲避。
 没过多久，树木稀疏了，在树干之间我瞥见了一片红光。接着我来到山腰上的一片空地，面前是个凹地；再远处是一长排黑黝黝的松树，因为后面映着一片红光；我看出那光并非落日，而是一场大火的光焰。
 
 ===Original===
@@ -3075,12 +3084,13 @@ Said I, flinging down the clothes, and munching at my share of the bread—
 "Here is the boy's suit that you wish'd for."
 
 ===Chinese===
+
 楼上不过是个阁楼。里面有两张床，一张是空的。另一张床上坐着一个大约十六岁的少年，赤身裸体，痛苦地呻吟着。他一只手似乎想捂住胸口上一个张开的大伤口：另一只手在我探头上来时张开了五指伸向我。这是他最后的动作。我踉跄着爬上来时，他的手指因剧痛痉挛了一下；双手垂落，身体仰面倒回床上，两腿悬在床边。
 这可怜的少年准是在熟睡时被刺的。因为我在床边找到了他的衣服，叠得整整齐齐，一滴血迹也没有。衣服虽粗，却很干净；我想德利娅可以穿，便拿走了，尽管有些于心不安——从死人身上拿东西。我用一张被单盖住尸体，下了楼。
 在梯脚旁的高架板上，我发现了两条面包和一些牛奶，旁边还放着一把牧羊人的大剪刀，我也拿了——我正用得着。这时我对这地方已经厌恶透了，便赶紧回去找德利娅。
 她还在光秃秃的赤杨树丛中等着，看到我腋下夹着两条面包，高兴得拍起手来。
 我把衣服往地上一扔，一边嚼着自己的那份面包，一边说：
-"这就是你想要的那套男孩衣服。"
+「这就是你想要的那套男孩衣服。」
 
 ===Original===
 "Oh, dear! 'tis not a very choice one." Her face fell.
@@ -3097,17 +3107,18 @@ Nevertheless, when breakfast was done, she consented to try on the clothes. I le
 Indeed, this was the main trouble, for I knew they would hurt her in walking: yet she made more fuss about her hair, and only gave in when I scolded her roundly. So I took the shears and clipp'd the chestnut curls, one by one, while she cried for vexation; and took occasion of her tears to smuggle the longest lock inside my doublet.
 
 ===Chinese===
-"噢，天哪！可不太好看呢。"她脸沉了下来。
-"越不起眼越好。"
-"可是——可是我就*喜欢*引人注意！"
+
+「噢，天哪！可不太好看呢。」她脸沉了下来。
+「越不起眼越好。」
+「可是——可是我就*喜欢*引人注意！」
 尽管如此，早餐吃完后，她还是同意试穿那身衣服。我留她在那里犹犹豫豫地打量衣服，自己沿着河岸溜达了一会儿。没多久她的声音传了过来——
-"噢，杰克——一点也不合身呀！"
-"哪里，好极了！"我走回去打量她说。其实这是谎话：可她穿着这身衣服实在太好看、太滑稽了，让我更喜欢她了。
-"我穿着根本走不了路！"她撅着嘴，来回走着摆出架势。
-"胳膊甩大点，让它们更松散些。"
-"还有我的头发。噢，杰克，我这头发多漂亮啊！"
-"必须剪掉，"我说着，从口袋里掏出剪刀。
-"还有这双大靴子！"
+「噢，杰克——一点也不合身呀！」
+「哪里，好极了！」我走回去打量她说。其实这是谎话：可她穿着这身衣服实在太好看、太滑稽了，让我更喜欢她了。
+「我穿着根本走不了路！」她撅着嘴，来回走着摆出架势。
+「胳膊甩大点，让它们更松散些。」
+「还有我的头发。噢，杰克，我这头发多漂亮啊！」
+「必须剪掉，」我说着，从口袋里掏出剪刀。
+「还有这双大靴子！」
 这倒确实是主要问题，我知道走路会磨脚的：可她对头发闹得更凶，直到我狠狠训了她一通才罢休。于是我拿起剪刀，一缕一缕地剪掉她栗色的卷发，她又气又恼地哭起来；我趁她落泪之际，把最长的一绺偷偷藏进了我的紧身上衣里。
 
 ===Original===
@@ -3116,8 +3127,9 @@ But, an hour after, she was laughing again, and had learned to cock the poor cou
 We jump'd over a hedge, plump into an outpost of rebels, as they sat munching their supper.
 
 ===Chinese===
+
 ---
-可是，一小时之后，她又笑了起来，已经学会了把那顶可怜的乡下小子帽歪斜地扣在一只眼上方：到傍晚，她已经走得趾高气扬，巴不得（我知道）遇见什么人。因为我不想让她看到那座烧毁的小屋，所以绕着田间小路走，专挑那些似乎通向西边的羊肠小道。这样走安全些；一路上她一直练习男人的步态和派头，学怎么使眼色、怎么吹口哨、怎么甩棍子。有一次，她把一只鞋掉进了水沟里，竟然骂了一声"见鬼"，活灵活现：接着——
+可是，一小时之后，她又笑了起来，已经学会了把那顶可怜的乡下小子帽歪斜地扣在一只眼上方：到傍晚，她已经走得趾高气扬，巴不得（我知道）遇见什么人。因为我不想让她看到那座烧毁的小屋，所以绕着田间小路走，专挑那些似乎通向西边的羊肠小道。这样走安全些；一路上她一直练习男人的步态和派头，学怎么使眼色、怎么吹口哨、怎么甩棍子。有一次，她把一只鞋掉进了水沟里，竟然骂了一声「见鬼」，活灵活现：接着——
 我们翻过一道树篱，正好撞进叛军的一个前哨，他们正坐在那里啃晚饭。
 
 ===Original===
@@ -3126,9 +3138,10 @@ At first, the whole six were for running, I believe. But seeing only a lad stret
 "Fetch the lantern, Zacchaeus."
 
 ===Chinese===
-一共六个人，一定是像老鼠一样安安静静坐着的：因为我所知道的就是这些。我先爬过树篱，正在帮德利娅翻过去，突然仿佛从地底下冒出一个声音尖叫："快跑——快跑！——王军来了！"接着我脚下一滑，扑通摔到一个壮汉的肩膀上，差点把他的脖子压断，他一抬头看我。
+
+一共六个人，一定是像老鼠一样安安静静坐着的：因为我所知道的就是这些。我先爬过树篱，正在帮德利娅翻过去，突然仿佛从地底下冒出一个声音尖叫：「快跑——快跑！——王军来了！」接着我脚下一滑，扑通摔到一个壮汉的肩膀上，差点把他的脖子压断，他一抬头看我。
 起初，我相信那六个人都想逃。但看到不过是一个脸朝下趴在地上的小子，另一个还挂在树篱上，他们就改变了主意。我还没来得及爬起来，一双手就扼住了我的脖子，另一双手抓住了我的脚跟，转眼间我们就被捆住了。
-"把灯笼拿来，撒该（Zacchaeus）。"
+「把灯笼拿来，撒该（Zacchaeus）。」
 
 ===Original===
 'Twas quickly lit, and thrust into my face; and very foolish I must have look'd. The fellows were all clad in green coats, much soil'd with mud and powder. And they grinn'd in my face till I long'd to kick them.
@@ -3138,10 +3151,11 @@ At first, the whole six were for running, I believe. But seeing only a lad stret
 'Twas, alas! the King's letter: and I bit my lip while they cluster'd round, turning the lantern's yellow glare upon the superscription.
 
 ===Chinese===
+
 灯笼很快点着了，举到我面前；我那副模样一定很狼狈。那些人全都穿着绿色军衣，沾满了泥污和火药。他们冲我咧嘴笑着，我恨不得踢他们。
-"搜那个保王党！"一个喊道。"审问他，"另一个叫道；随即开始了一长串关于国王陛下的军队动向的盘问，从那里面我确实了解到不少关于最近那场遭遇战的情况：但当然什么也不能回答。他们把这种沉默当作顽固，也在情理之中。
-"押他们去见斯塔布斯上尉（Captain Stubbs）！"
-"嘿！"一个麻脸骑兵叫道，他的手已经伸进了我怀里："把灯笼拿近点。这是什么？"
+「搜那个保王党！」一个喊道。「审问他，」另一个叫道；随即开始了一长串关于国王陛下的军队动向的盘问，从那里面我确实了解到不少关于最近那场遭遇战的情况：但当然什么也不能回答。他们把这种沉默当作顽固，也在情理之中。
+「押他们去见斯塔布斯上尉（Captain Stubbs）！」
+「嘿！」一个麻脸骑兵叫道，他的手已经伸进了我怀里：「把灯笼拿近点。这是什么？」
 哎呀，正是国王的密信！他们围着我，把灯笼的黄光打在信封上，我咬着嘴唇。
 
 ===Original===
@@ -3152,7 +3166,8 @@ The room was bare and lit very dimly by two tallow candles, set in bottles. Betw
 He was thin, with a blue nose, and wore a green uniform like the rest: only his carriage proved him a man of authority.
 
 ===Chinese===
-"弟兄们，这可有升官的机会了！"把我撞倒的那个壮汉（看样子是队里的军士）嚷道，"把信给我！撒该·马丁和汤姆·派恩——你们俩留下值勤：其他三个押犯人——快步走！'恶人挖了陷阱——'"
+
+「弟兄们，这可有升官的机会了！」把我撞倒的那个壮汉（看样子是队里的军士）嚷道，「把信给我！撒该·马丁和汤姆·派恩——你们俩留下值勤：其他三个押犯人——快步走！『恶人挖了陷阱——』」
 这个无赖还用了一段《诗篇》来收尾。
 我们被押着沿大路走了一英里多，直到听见一阵大声嚎叫，像是有人疼痛难忍，不久就到了一个小村庄。旅店门外一盏灯下，一个人蹲在一只木桶上，对着围成一圈的二十多个绿衣兵高声念诵圣经。我们的押送人从他们中间挤过去，走进了旅店。在走廊左边的一扇门前停下，敲了一下，把我们推进去。
 屋里空荡荡的，只有两根插在瓶子里的脂烛发出昏暗的光。中间一张松木桌上摊开一幅地图，一个人正俯身看图，我们一进去，他便猛然抬起头来。
@@ -3166,11 +3181,12 @@ He hesitated a moment; then, reseating himself, broke the seal, spread the lette
 "Tomorrow at six in the morning we continue our march. Meanwhile keep these fellows secure. I look to you for this."
 
 ===Chinese===
+
 这个斯塔布斯上尉听军士报告时，你可想而知，眼睛越听越亮；最后他用一种好奇的目光审视着我们两个，把国王的密信翻来覆去地看。
-"这信怎么到了你手里？"他终于问道。
-"这个，"我说，"恕我不能奉告。"
+「这信怎么到了你手里？」他终于问道。
+「这个，」我说，「恕我不能奉告。」
 他犹豫了一下；然后重新坐下，拆开封口，把信摊在地图上，慢慢读了一遍。我第一次衷心希望这封信里没有什么要紧的东西。但这人的脸上看不出什么。他读了两遍，把信折好塞进胸口，然后转向军士——
-"明天早上六点继续行军。在此期间，把这两个人看好了。我指望你办妥这件事。"
+「明天早上六点继续行军。在此期间，把这两个人看好了。我指望你办妥这件事。」
 
 ===Original===
 The sergeant saluted and we were led out. That night we pass'd in handcuffs, huddled with fifty soldiers in a hayloft of the inn and hearkening to their curious talk, that was half composed of Holy Writ and half of gibes at our expense. They were beaten men and, like all such, found comfort in deriding the greater misfortunes of others.
@@ -3197,9 +3213,10 @@ The table before them was litter'd with maps, warrants, and papers; and some of 
 With a delicate white hand he wav'd my words aside. He had a handsome, irresolute mouth, and was, I could tell, of very different degree from the merchants and lawyers beside him.
 
 ===Chinese===
+
 他们面前的桌上散乱着地图、令状和文书；几位绅士手里还拿着笔。但我目光紧盯着的，是坐在正中央的一个高个子、浅色头发的军人，他手里拿着国王那封拆开了的信。我走近时，他站起来向我鞠了一躬。
-"先生，"他说，"战争的命运把你交到了我们手里，希望你不至于拒绝回答我们的问题。"
-"先生，我无话可说，"我鞠了一躬答道。
+「先生，」他说，「战争的命运把你交到了我们手里，希望你不至于拒绝回答我们的问题。」
+「先生，我无话可说，」我鞠了一躬答道。
 他伸出一只纤细白皙的手，把我的话挡开了。他有一张英俊而优柔寡断的嘴，我可以看出，他与身旁那些商人和律师的身份截然不同。
 
 ===Original===
@@ -3227,28 +3244,29 @@ She fac'd the company with a rosy blush.
 "Say? What do I say? That the fellow is a Papist, too. I knew it from the first, and this proves it!"
 
 ===Chinese===
-"你是受命于——受命于——"
-"敌基督（Antichrist），"他右边一个脾气暴躁的矮个子插嘴道。
-"我绝无此事，"我说。
-"好吧，那么先生，是受命于查理国王。"
-"也不是。"
-"呸！"暴躁的小个子叫了一声，然后挺直身子——"你身边那个小子——那个装成乡下人的家伙——看看他的靴子！他是个天主教间谍！"
-"先生，你弄错了！"
-"我见过他——我可以指着他的脸发誓——一年前在杜埃（Douai），我见过他帮忙做弥撒！我从不会认错脸。"
-"胡说八道！"我大喊一声，放声大笑。
-"别嘲笑我，先生！"他一拳砸在桌上吼道，"我告诉你那小子是天主教徒！"他怒气冲冲地指着德利娅，德利娅这时也笑起来，非常矜持地回答他——
-"确实，先生——"
-"我看见你了，我说。"
-"你居然敢对一个天主教徒如此确定——"
-"我看见你了！"
-"连女的男的都分不清！"
-"这是什么意思？"高个子军人睁大了眼睛问道。
-"很简单，先生：我根本不是什么男孩，我是个姑娘！"
+
+「你是受命于——受命于——」
+「敌基督（Antichrist），」他右边一个脾气暴躁的矮个子插嘴道。
+「我绝无此事，」我说。
+「好吧，那么先生，是受命于查理国王。」
+「也不是。」
+「呸！」暴躁的小个子叫了一声，然后挺直身子——「你身边那个小子——那个装成乡下人的家伙——看看他的靴子！他是个天主教间谍！」
+「先生，你弄错了！」
+「我见过他——我可以指着他的脸发誓——一年前在杜埃（Douai），我见过他帮忙做弥撒！我从不会认错脸。」
+「胡说八道！」我大喊一声，放声大笑。
+「别嘲笑我，先生！」他一拳砸在桌上吼道，「我告诉你那小子是天主教徒！」他怒气冲冲地指着德利娅，德利娅这时也笑起来，非常矜持地回答他——
+「确实，先生——」
+「我看见你了，我说。」
+「你居然敢对一个天主教徒如此确定——」
+「我看见你了！」
+「连女的男的都分不清！」
+「这是什么意思？」高个子军人睁大了眼睛问道。
+「很简单，先生：我根本不是什么男孩，我是个姑娘！」
 沉默了一分钟，那小个子的脸涨成了紫色，其余的人都目瞪口呆地盯着德利娅。
-"噢，杰克，"她在我耳边低语，"我真是非常、非常抱歉：可是我*再也不能*穿这身该死的衣服了。"
+「噢，杰克，」她在我耳边低语，「我真是非常、非常抱歉：可是我*再也不能*穿这身该死的衣服了。」
 她满脸绯红地面对众人。
-"对此你怎么说？"埃塞克斯上校（Colonel Essex）——正是他——转过身问那小个子。
-"说什么？我说什么？那家伙也是天主教徒。我从一开始就看出来了，这下可证实了！"
+「对此你怎么说？」埃塞克斯上校（Colonel Essex）——正是他——转过身问那小个子。
+「说什么？我说什么？那家伙也是天主教徒。我从一开始就看出来了，这下可证实了！」
 
 ## IX I Break Out of Prison / 第九章 越狱
 
@@ -3286,7 +3304,8 @@ One fine, frosty morning, then, when I had lain in this distress just four weeks
 "Oh, good morning!" said I: for till now her father only had visited me, and this was a welcome change.
 
 ===Chinese===
-"哦，早上好！"我说道——此前一直是她父亲来送饭，换个人来总归是件叫人高兴的事。
+
+「哦，早上好！」我说道——此前一直是她父亲来送饭，换个人来总归是件叫人高兴的事。
 
 ===Original===
 Instead of answering cheerfully (as I look’d for), she gave a little nod of the head, rather sorrowful, and answered:﻿—
@@ -3298,43 +3317,50 @@ Instead of answering cheerfully (as I look’d for), she gave a little nod of th
 "Father’s abed with the ague."
 
 ===Chinese===
-"父亲卧病在床，发了寒热。"
+
+「父亲卧病在床，发了寒热。」
 
 ===Original===
 "Now you cannot expect me to be sorry."
 
 ===Chinese===
-"这你可别指望我会难过。"
+
+「这你可别指望我会难过。」
 
 ===Original===
 "Nay," she said; and I caught her looking at me with something like compassion in her blue eyes, which mov’d me to cry out suddenly﻿—
 
 ===Chinese===
-"不会的，"她说。我瞥见她那双蓝眼睛里带着几分怜悯，便脱口喊道——
+
+「不会的，」她说。我瞥见她那双蓝眼睛里带着几分怜悯，便脱口喊道——
 
 ===Original===
 "I think you are woman enough to like a pair of lovers."
 
 ===Chinese===
-"我想你是个通情达理的姑娘，总不至于反对成全一对有情人吧。"
+
+「我想你是个通情达理的姑娘，总不至于反对成全一对有情人吧。」
 
 ===Original===
 "Oh, aye: but where’s t’other half of the pair?"
 
 ===Chinese===
-"哦，那是自然——可另一半在哪儿呢？"
+
+「哦，那是自然——可另一半在哪儿呢？」
 
 ===Original===
 "You’re right. The young gentlewoman that was brought hither with me﻿—I know not if she loves me: but this I do know﻿—I would give my hand to learn her whereabouts, and how she fares."
 
 ===Chinese===
-"你说得对。和我一同被押来的那位年轻小姐——我不知她是否爱我：但有一件事我确知——我愿拿一只手去换她的下落，哪怕只得知她过得好不好。"
+
+「你说得对。和我一同被押来的那位年轻小姐——我不知她是否爱我：但有一件事我确知——我愿拿一只手去换她的下落，哪怕只得知她过得好不好。」
 
 ===Original===
 "Eat thy loaf," put in the girl very suddenly, setting down the plate and pitcher.
 
 ===Chinese===
-"吃了你的面包吧，"那姑娘突兀地插了一句，放下盘子和水罐。
+
+「吃了你的面包吧，」那姑娘突兀地插了一句，放下盘子和水罐。
 
 ===Original===
 ’Twas odd, but I seem’d to hear a sob in her voice. However, her back was toward me as I glanc’d up. And next moment she was gone, locking the iron door behind her.
@@ -3381,8 +3407,9 @@ After reading this a dozen times, till I had it by heart, I tore the letter into
 >  C’est le grand soulas"﻿—
 
 ===Chinese===
-> "无论如何活着
->  这便是莫大的慰藉"——
+
+> 「无论如何活着
+>  这便是莫大的慰藉」——
 
 ===Original===
 and I broke off to hear the key turning in my lock.
@@ -3400,61 +3427,71 @@ The jailer’s daughter enter’d with my second meal. Her eyes were red with we
 Said I, "Does your father beat you?"
 
 ===Chinese===
-我问："你父亲打你了？"
+
+我问：「你父亲打你了？」
 
 ===Original===
 "He has, before now," she replied: "but not today."
 
 ===Chinese===
-"以前是打过，"她答道，"不过今天没有。"
+
+「以前是打过，」她答道，「不过今天没有。」
 
 ===Original===
 "Then why do you weep?"
 
 ===Chinese===
-"那你为什么哭？"
+
+「那你为什么哭？」
 
 ===Original===
 "Not for that."
 
 ===Chinese===
-"不是为了这个。"
+
+「不是为了这个。」
 
 ===Original===
 "For what then?"
 
 ===Chinese===
-"那为了什么？"
+
+「那为了什么？」
 
 ===Original===
 "For you﻿—oh, dear, dear! How shall I tell it? They are going to﻿—to﻿—" She sat down on the chair, and sobb’d in her apron.
 
 ===Chinese===
-"为了你——哦，天哪，天哪！我该怎么说？他们要——要——"她一屁股坐到椅子上，用围裙捂着脸抽泣。
+
+「为了你——哦，天哪，天哪！我该怎么说？他们要——要——」她一屁股坐到椅子上，用围裙捂着脸抽泣。
 
 ===Original===
 "What is’t they are going to do?"
 
 ===Chinese===
-"他们要干什么？"
+
+「他们要干什么？」
 
 ===Original===
 "To﻿—to﻿—h‑hang you."
 
 ===Chinese===
-"要——要——绞——绞死你。"
+
+「要——要——绞——绞死你。」
 
 ===Original===
 "The devil! When?"
 
 ===Chinese===
-"见鬼！什么时候？"
+
+「见鬼！什么时候？」
 
 ===Original===
 "Tut‑tut‑tomorrow mo‑horning!"
 
 ===Chinese===
-"明——明天早——早上！"
+
+「明——明天早——早上！」
 
 ===Original===
 I went suddenly very cold all over. There was silence for a moment, and then I heard the noise of someone dropping a plank in the courtyard below.
@@ -3466,19 +3503,22 @@ I went suddenly very cold all over. There was silence for a moment, and then I h
 "What’s that?"
 
 ===Chinese===
-"那是什么？"
+
+「那是什么？」
 
 ===Original===
 "The gug‑gug﻿—"
 
 ===Chinese===
-"绞——绞架——"
+
+「绞——绞架——」
 
 ===Original===
 "Gallows?"
 
 ===Chinese===
-"绞架？"
+
+「绞架？」
 
 ===Original===
 She nodded.
@@ -3490,27 +3530,31 @@ She nodded.
 "You are but a weak girl," said I, meditating.
 
 ===Chinese===
-"你不过是个弱女子，"我思忖着说。
+
+「你不过是个弱女子，」我思忖着说。
 
 ===Original===
 "Aye: but there’s a dozen troopers on the landing below."
 
 ===Chinese===
-"是啊：可楼下楼梯口还有十几个骑兵呢。"
+
+「是啊：可楼下楼梯口还有十几个骑兵呢。」
 
 ===Original===
 "Then, my dear, you must lock me up," I decided gloomily, and fell to whistling﻿—
 
 ===Chinese===
-"那么，亲爱的，你只好把我锁起来了，"我阴郁地做了决定，随即又吹起口哨——
+
+「那么，亲爱的，你只好把我锁起来了，」我阴郁地做了决定，随即又吹起口哨——
 
 ===Original===
 > "Vivre en tout cas
 >  C’est le grand soulas"﻿—
 
 ===Chinese===
-> "无论如何活着
->  这便是莫大的慰藉"——
+
+> 「无论如何活着
+>  这便是莫大的慰藉」——
 
 ===Original===
 A workman’s hammer in the court below chim’d in, beating out the tune, and driving the moral home. I heard a low sob behind me. The jailer’s daughter was going.
@@ -3522,7 +3566,8 @@ A workman’s hammer in the court below chim’d in, beating out the tune, and d
 "Lend me your bodkin, my dear, for a memento."
 
 ===Chinese===
-"把你的簪子借我做个念想吧，亲爱的。"
+
+「把你的簪子借我做个念想吧，亲爱的。」
 
 ===Original===
 She pull’d it out and gave it to me.
@@ -3534,7 +3579,8 @@ She pull’d it out and gave it to me.
 "Thank you, and now goodbye! Stop: here’s a kiss to take to my dear mistress. They shan’t hang me, my dear."
 
 ===Chinese===
-"多谢你，再见了！等一下——这一吻请你转交给我的好小姐。他们休想绞死我，亲爱的。"
+
+「多谢你，再见了！等一下——这一吻请你转交给我的好小姐。他们休想绞死我，亲爱的。」
 
 ===Original===
 The girl went out, sobbing, and lock’d the door after her.
@@ -3546,7 +3592,8 @@ The girl went out, sobbing, and lock’d the door after her.
 I sat down for a while, feeling doleful. For I found myself extremely young to be hang’d. But soon the *whang﻿—whang!* of the hammer below rous’d me. "Come," I thought, "I’ll see what that rascal is doing, at any rate," and pulling the file from my pocket, began to attack the window bar with a will. I had no need for silence, at this great height above the ground: and besides, the hammering continued lustily.
 
 ===Chinese===
-我坐了一会儿，满心凄凉——毕竟年纪轻轻就要被绞死，未免太不值了。可下面那"砰——砰——！"的锤声很快把我惊醒。"好吧，"我心想，"无论如何我得看看那家伙在捣什么鬼。"我从口袋里掏出锉刀，铆足了劲继续对付那根铁条。在这离地百尺的高处，完全不必顾忌声响——何况底下锤声正起劲呢。
+
+我坐了一会儿，满心凄凉——毕竟年纪轻轻就要被绞死，未免太不值了。可下面那「砰——砰——！」的锤声很快把我惊醒。「好吧，」我心想，「无论如何我得看看那家伙在捣什么鬼。」我从口袋里掏出锉刀，铆足了劲继续对付那根铁条。在这离地百尺的高处，完全不必顾忌声响——何况底下锤声正起劲呢。
 
 ===Original===
 Daylight was closing as I finish’d my task and, pulling the two pieces of the bar aside, thrust my head out at the window.
@@ -3564,13 +3611,15 @@ Directly under me, and about twenty feet from the ground, I saw a beam projectin
 "Reckon, Sammy," said one, pulling a long tobacco pipe from his mouth and spitting, " ’tis a long while since thy last job o’ the sort."
 
 ===Chinese===
-"我说，萨米，"一个士兵从嘴里拔出长烟斗，吐了口唾沫，"你上回干这活儿怕是有年头了吧。"
+
+「我说，萨米，」一个士兵从嘴里拔出长烟斗，吐了口唾沫，「你上回干这活儿怕是有年头了吧。」
 
 ===Original===
 "Aye, lad: terrible disrepair this place has fall’n into. But send us a cheerful heart, say I! Instead o’ the viper an’ owl, shall henceforward be hangings of men an’ all manner o’ diversion."
 
 ===Chinese===
-"可不是嘛，伙计：这地方破败得不成样子了。不过我说，打起精神来！往后这儿可没有蛇和猫头鹰看了，换成了吊死人，保准比什么都有趣。"
+
+「可不是嘛，伙计：这地方破败得不成样子了。不过我说，打起精神来！往后这儿可没有蛇和猫头鹰看了，换成了吊死人，保准比什么都有趣。」
 
 ===Original===
 I kept my head out of sight and listen’d.
@@ -3582,13 +3631,15 @@ I kept my head out of sight and listen’d.
 "What time doth ’a swing?" ask’d another of the soldiers.
 
 ===Chinese===
-"几点开绞？"另一个士兵问。
+
+「几点开绞？」另一个士兵问。
 
 ===Original===
 "I heard the Colonel give orders for nine o’clock tomorrow," answer’d the first soldier, spitting again.
 
 ===Chinese===
-"我听上校下令，明天九点，"第一个士兵又吐了口唾沫，答道。
+
+「我听上校下令，明天九点，」第一个士兵又吐了口唾沫，答道。
 
 ===Original===
 The clock over the barbican struck four: and in a minute was being answer’d from tower after tower, down in the city.
@@ -3600,19 +3651,22 @@ The clock over the barbican struck four: and in a minute was being answer’d fr
 "Four o’clock!" cried the man on the ladder: "time to stop work, and here goes for the last nail!" He drove it in and prepar’d to descend.
 
 ===Chinese===
-"四点了！"梯子上那木匠叫道，"该收工了，钉上最后一颗钉子走人！"他把钉子敲进去，准备下来。
+
+「四点了！」梯子上那木匠叫道，「该收工了，钉上最后一颗钉子走人！」他把钉子敲进去，准备下来。
 
 ===Original===
 "Hi!" shouted a soldier, "you’ve forgot the rope."
 
 ===Chinese===
-"喂！"一个士兵喊道，"你把绳子忘了。"
+
+「喂！」一个士兵喊道，「你把绳子忘了。」
 
 ===Original===
 "That’ll wait till tomorrow. There’s a staple to drive in, too. I tell you I’m dry, and want my beer."
 
 ===Chinese===
-"明天再说。还有个铁环要打呢。实话说我嗓子都冒烟了，得喝杯啤酒去。"
+
+「明天再说。还有个铁环要打呢。实话说我嗓子都冒烟了，得喝杯啤酒去。」
 
 ===Original===
 He whipp’d his apron round his waist, and gathering up his nails, went down the ladder. At the foot he pick’d up his bag, shoulder’d the ladder, and loung’d away, leaving the coil of rope lying there. Presently the soldiers saunter’d off also, and the court was empty.
@@ -3702,7 +3756,8 @@ The footsteps drew nearer, and pass’d almost under the gallows. ’Twas an off
 "Sergeant Downs! Sergeant Downs!"
 
 ===Chinese===
-"唐斯中士！唐斯中士！"
+
+「唐斯中士！唐斯中士！」
 
 ===Original===
 A voice from the guardroom in the barbican answer’d him through the darkness.
@@ -3714,25 +3769,29 @@ A voice from the guardroom in the barbican answer’d him through the darkness.
 "Why is not the watch set?"
 
 ===Chinese===
-"为什么还没换岗？"
+
+「为什么还没换岗？」
 
 ===Original===
 "In a minute, sir: it wants a minute to six."
 
 ===Chinese===
-"马上就好，长官：离六点还差一分钟。"
+
+「马上就好，长官：离六点还差一分钟。」
 
 ===Original===
 "I thought the Colonel order’d it at half past five?"
 
 ===Chinese===
-"我以为上校下令五点半换岗？"
+
+「我以为上校下令五点半换岗？」
 
 ===Original===
 In the silence that follow’d, the barbican clock began to strike, and half a dozen troopers tumbled out from the guardroom, some laughing, some grumbling at the coldness of the night. The officer return’d to the inner ward as they dispersed to their posts: and soon there was silence again, save for the *tramp-tramp* of a sentry crossing and recrossing the pavement below me.
 
 ===Chinese===
-话音落处一阵沉默，门楼的钟开始敲响，六七个骑兵从卫兵室涌出来，有的笑着，有的抱怨夜里太冷。军官折回内庭，他们各自散去上岗：很快四下又恢复了寂静，只有脚下一个哨兵来回踱步的"踏——踏——"声。
+
+话音落处一阵沉默，门楼的钟开始敲响，六七个骑兵从卫兵室涌出来，有的笑着，有的抱怨夜里太冷。军官折回内庭，他们各自散去上岗：很快四下又恢复了寂静，只有脚下一个哨兵来回踱步的「踏——踏——」声。
 
 ===Original===
 All this while I lay flatten’d along the beam, scarce daring to breathe. But at length, when the man had pass’d below for the sixth time, I found heart to wriggle myself toward the doorway over which the gallows protruded. By slow degrees, and pausing whenever the fellow drew near, I crept close up to the wall: then, waiting the proper moment, cast my legs over, dangled for a second or two swinging myself toward the sill, flung myself off, and, touching the ledge with one toe, pitch’d forward in the room.
@@ -3774,7 +3833,8 @@ The room was a small one, well lit, and lin’d about the walls with cups and bo
 "Quick﻿—quick! Down here behind the counter for your life!"
 
 ===Chinese===
-"快——快！钻到柜台后面去，快！"
+
+「快——快！钻到柜台后面去，快！」
 
 ===Original===
 There was scarce time to drop on my knees before a couple of troopers loung’d in, demanding mull’d beer. The girl bustled about to serve them, while the pair lean’d their elbows on the counter, and in this easy attitude began to chat.
@@ -3786,19 +3846,22 @@ There was scarce time to drop on my knees before a couple of troopers loung’d 
 "A shrewd night!"
 
 ===Chinese===
-"今晚可真冷！"
+
+「今晚可真冷！」
 
 ===Original===
 "Aye, a very freezing frost! Lucky that soldiering is not all sentry work, or I for one ’ud ensue my natural trade o’ plumbing. But let’s be cheerful: for the voice o’ the turtle is heard i’ the land."
 
 ===Chinese===
-"可不是，冻死人了！幸亏当兵不全是站岗，不然我可得回去重操水管工的旧业了。不过咱们高兴点——田间的斑鸠已经叫了嘛。"
+
+「可不是，冻死人了！幸亏当兵不全是站岗，不然我可得回去重操水管工的旧业了。不过咱们高兴点——田间的斑鸠已经叫了嘛。」
 
 ===Original===
 "Hey?"
 
 ===Chinese===
-"嗯？"
+
+「嗯？」
 
 ===Original===
 The man took a pull at his hot beer before explaining.
@@ -3810,25 +3873,29 @@ The man took a pull at his hot beer before explaining.
 "The turtle signifieth the Earl o’ Stamford, that is tonight visiting Colonel Essex in secret: an’ this is the import﻿—war, bloody war. Mark me."
 
 ===Chinese===
-"田间的斑鸠就是指斯坦福德伯爵（Earl of Stamford），他今晚秘密拜访埃塞克斯上校——意思就是：要打仗了，血腥的战争。记住我的话。"
+
+「田间的斑鸠就是指斯坦福德伯爵（Earl of Stamford），他今晚秘密拜访埃塞克斯上校——意思就是：要打仗了，血腥的战争。记住我的话。」
 
 ===Original===
 "Stirring, striving times!"
 
 ===Chinese===
-"风起云涌的年头啊！"
+
+「风起云涌的年头啊！」
 
 ===Original===
 "You may say so! ’A hath fifteen thousand men, the Earl, no farther off than Taunton﻿—why, my dear, how pale you look, to be sure!"
 
 ===Chinese===
-"可不是嘛！伯爵手下一万五千人，就驻在汤顿附近——哎呀，我的小姐，你脸色怎么这么白！"
+
+「可不是嘛！伯爵手下一万五千人，就驻在汤顿附近——哎呀，我的小姐，你脸色怎么这么白！」
 
 ===Original===
 " ’Tis my head that aches," answer’d the girl.
 
 ===Chinese===
-"是我头疼，"姑娘答道。
+
+「是我头疼，」姑娘答道。
 
 ===Original===
 The men finish’d their drink, and saunter’d out. I crept from under the counter, and look’d at her.
@@ -3840,25 +3907,29 @@ The men finish’d their drink, and saunter’d out. I crept from under the coun
 "Father’ll kill me for this!"
 
 ===Chinese===
-"父亲会打死我的！"
+
+「父亲会打死我的！」
 
 ===Original===
 "Then you shall say﻿—Is it forward or back I must go?"
 
 ===Chinese===
-"那你说——我是往前走还是退回去？"
+
+「那你说——我是往前走还是退回去？」
 
 ===Original===
 "She pull’d up a trap close beside her feet, and pointed out a ladder leading down to the darkness. "The courts are full of troopers," she added.
 
 ===Chinese===
-她掀起脚边一块活板门，露出一架通向黑暗的梯子。"院子里全是骑兵，"她又补了一句。
+
+她掀起脚边一块活板门，露出一架通向黑暗的梯子。「院子里全是骑兵，」她又补了一句。
 
 ===Original===
 "The cellar?"
 
 ===Chinese===
-"地窖？"
+
+「地窖？」
 
 ===Original===
 She nodded.
@@ -3870,7 +3941,8 @@ She nodded.
 "Quick! There’s a door at the far end. It leads to the crypt of St. John’s Chapel. You’ll find the key beside it, and a lantern. Here is flint and steel." She reach’d them down from a shelf beside her. "Crouch down, or they’ll spy you through the window. From the crypt a passage takes you to the governor’s house. How to escape then, God knows! ’Tis the best I can think on."
 
 ===Chinese===
-"快！地窖尽头有一扇门，通向圣约翰礼拜堂的地穴。钥匙和提灯都在门边。这是火石和火镰。"她从身旁架子上够下来递给我。"蹲低些，别让他们从窗户看见你。从地穴有一条通道通往总督府。之后怎么逃，只有天知道了——这是我能想到的最好法子。"
+
+「快！地窖尽头有一扇门，通向圣约翰礼拜堂的地穴。钥匙和提灯都在门边。这是火石和火镰。」她从身旁架子上够下来递给我。「蹲低些，别让他们从窗户看见你。从地穴有一条通道通往总督府。之后怎么逃，只有天知道了——这是我能想到的最好法子。」
 
 ===Original===
 I thank’d her, and began to step down the ladder. She stood for a moment to watch, leaving the trap open for better light. Between the avenue of casks and bins I stumbled toward the door and lantern that were just to be discern’d at the far end of the cellar. As I struck steel on flint, I heard the trap close: and since then have never set eyes on that kindhearted girl.
@@ -3912,13 +3984,15 @@ But what chiefly took my notice was a great door, studded with iron nails, that 
 I think that, for a moment or two, I could have wept. But in a while the thought struck me that with the knife in my pocket ’twas possible to cut away the wood around the lock. "Courage!" said I: and pulling it forth, knelt down to work.
 
 ===Chinese===
-我想，那一两秒钟里我简直要哭出来了。但转念一想，口袋里还有把小刀，或许能把锁周围的木头剜掉。"鼓起勇气！"我对自己说，掏出刀跪下来动手。
+
+我想，那一两秒钟里我简直要哭出来了。但转念一想，口袋里还有把小刀，或许能把锁周围的木头剜掉。「鼓起勇气！」我对自己说，掏出刀跪下来动手。
 
 ===Original===
 Luck in life has always used me better than my deserts. At an hour’s end there I was, hacking away steadily, yet had made but little progress. And then, pressing the knife deep, I broke the blade off short. The door upon the far side was cas’d with iron.
 
 ===Chinese===
-我这辈子的运气总比我应得的好。整整一个小时后，我还在一刀一刀地锯，进展却微乎其微。接着，我用力一按，刀刃"啪"地断了——门的另一面包着铁皮。
+
+我这辈子的运气总比我应得的好。整整一个小时后，我还在一刀一刀地锯，进展却微乎其微。接着，我用力一按，刀刃「啪」地断了——门的另一面包着铁皮。
 
 ===Original===
 *Tramp﻿—tramp!*
@@ -3942,7 +4016,8 @@ The footsteps still descended. I heard an aged voice muttering﻿—
 "Shrivel my bones﻿—ugh!﻿—ugh! Wintry work﻿—wintry work! Here’s an hour to send a grandfatherly man a-groping for a keg o’ powder!"
 
 ===Chinese===
-"冻死我这把老骨头了——呃！呃！大冷天的——大冷天的！偏偏叫我这么个上了年纪的人来摸黑找火药桶！"
+
+「冻死我这把老骨头了——呃！呃！大冷天的——大冷天的！偏偏叫我这么个上了年纪的人来摸黑找火药桶！」
 
 ===Original===
 A wheezy cough clos’d the sentence, as a key was with difficulty fitted in the lock.
@@ -3954,7 +4029,8 @@ A wheezy cough clos’d the sentence, as a key was with difficulty fitted in the
 "Ugh﻿—ugh! Sure, the lock an’ I be a pair, for stiff joints."
 
 ===Chinese===
-"呃——呃！这锁跟我倒真是一对儿——都关节僵硬。"
+
+「呃——呃！这锁跟我倒真是一对儿——都关节僵硬。」
 
 ===Original===
 The door creak’d back against me, and a shaft of light pierc’d the darkness.
@@ -3966,7 +4042,8 @@ The door creak’d back against me, and a shaft of light pierc’d the darkness.
 Within the threshold, with his back to me, stood a grey-bearded servant, and totter’d so that the lantern shook in his hand. It sham’d me to lift a pike against one so weak. Instead, I dropp’d it with a clatter, and leap’d forward. The old fellow jumped like a boy, turn’d, and fac’d me with dropp’d jaw, which gave me an opportunity to thrust four or five bullets, not over roughly, into his mouth. Then, having turn’d him on his back, I strapp’d Delia’s kerchief tight across his mouth, and took the lantern from his hand.
 
 ===Chinese===
-门槛里站着一个灰白胡须的仆人，背对着我，身子摇摇晃晃，提灯在他手里直颤。对这样一个衰弱之人举起长矛，实在有愧。我索性把长矛"哗啦"一扔，猛扑上前。老头像孩子一样跳了起来，转过身，张大了嘴瞪着我——我趁机不怎么粗暴地往他嘴里塞了四五颗子弹。接着，我把他翻了个仰面朝天，用德利娅的手帕紧紧勒住他的嘴，从他手里拿过提灯。
+
+门槛里站着一个灰白胡须的仆人，背对着我，身子摇摇晃晃，提灯在他手里直颤。对这样一个衰弱之人举起长矛，实在有愧。我索性把长矛「哗啦」一扔，猛扑上前。老头像孩子一样跳了起来，转过身，张大了嘴瞪着我——我趁机不怎么粗暴地往他嘴里塞了四五颗子弹。接着，我把他翻了个仰面朝天，用德利娅的手帕紧紧勒住他的嘴，从他手里拿过提灯。
 
 ===Original===
 Not a word was said. Sure, the poor old man’s wits were shaken, for he lay meek as a mouse, and star’d up at me, while I unstrapp’d his belt and bound his feet with it. His hands I truss’d up behind him with his own neckcloth; and catching up the lantern, left him there. I lock’d the door after me, and slip’d the key into my pocket as I sprang up the stairs beyond.
@@ -3990,7 +4067,8 @@ But here a light was shining, so once more I extinguish’d my lantern. The step
 Now clearly, this was a certain place wherein to be caught. "But," thought I, "behind one of the two doors, to left or to right, must lie the governor’s room of business; and in that room﻿—as likely as not﻿—his keys." Which door, then, should I choose? For to stay here was madness.
 
 ===Chinese===
-这地方明摆着是个一来就抓个正着的所在。"不过，"我暗忖，"左边或右边那两扇门背后，必有一间是总督的书房；而那书房里——十有八九——放着他的钥匙。"该选哪扇门呢？在这儿傻站可不是办法。
+
+这地方明摆着是个一来就抓个正着的所在。「不过，」我暗忖，「左边或右边那两扇门背后，必有一间是总督的书房；而那书房里——十有八九——放着他的钥匙。」该选哪扇门呢？在这儿傻站可不是办法。
 
 ===Original===
 While I stood pondering, the doubt was answer’d for me. From behind the right-hand door came a burst of laughter and clinking of glasses, on top of which a man’s voice﻿—the voice of Colonel Essex﻿—call’d out for more wine.
@@ -4038,43 +4116,50 @@ There was scarce time to slip back, and hide behind the screen, before the door 
 "Business, my lord﻿—business," said the first (’twas Colonel Essex): "I have much to do tonight."
 
 ===Chinese===
-"谈正事吧，阁下——谈正事，"头一个开口的正是埃塞克斯上校，"今晚我还有许多事要忙。"
+
+「谈正事吧，阁下——谈正事，」头一个开口的正是埃塞克斯上校，「今晚我还有许多事要忙。」
 
 ===Original===
 "Sure," the other answer’d, "I thought we had settled it. You are to lend me a thousand out of your garrison﻿—"
 
 ===Chinese===
-"不错，"另一个答道，"我以为我们已经谈妥了。你从守军中拨一千人给我——"
+
+「不错，」另一个答道，「我以为我们已经谈妥了。你从守军中拨一千人给我——」
 
 ===Original===
 "Which, on my own part, I would willingly do. Only I beg you to consider, my lord, that my position here hangs on a thread. The extreme men are already against me: they talk of replacing me by Fiennes﻿—"
 
 ===Chinese===
-"我个人是很乐意的。只是恳请阁下体谅，我在此地的处境岌岌可危。激进分子已经反对我了：他们扬言要用法因斯（Fiennes）来替换我——"
+
+「我个人是很乐意的。只是恳请阁下体谅，我在此地的处境岌岌可危。激进分子已经反对我了：他们扬言要用法因斯（Fiennes）来替换我——」
 
 ===Original===
 "Nat Fiennes is no soldier."
 
 ===Chinese===
-"纳特·法因斯（Nat Fiennes）可不是块当兵的料。"
+
+「纳特·法因斯（Nat Fiennes）可不是块当兵的料。」
 
 ===Original===
 "No: but he’s a bigot﻿—a stronger recommendation. Should this plan miscarry, and I lose a thousand men﻿—"
 
 ===Chinese===
-"不错：可他是个狂热分子——这才是更有分量的推荐。倘若此计落败，我折了一千人——"
+
+「不错：可他是个狂热分子——这才是更有分量的推荐。倘若此计落败，我折了一千人——」
 
 ===Original===
 "Heavens alive, man! It *cannot* miscarry. Hark ye: there’s Ruthen of Plymouth will take the south road with all his forces. A day’s march behind I shall follow﻿—along roads to northward﻿—parallel for a way, but afterward converging. The Cornishmen are all in Bodmin. We shall come on them with double their number, aye, almost treble. Can you doubt the issue?"
 
 ===Chinese===
-"老天爷，老兄！这*不可能*失败。你听我说：普利茅斯的鲁森（Ruthen）会率全部兵力走南路。我在他后面一天路程跟进——走北面的路——先平行一段，然后合拢。康沃尔人全在博德明（Bodmin）。我们的人数是他们的两倍，甚至将近三倍。结局还有什么可怀疑的？"
+
+「老天爷，老兄！这*不可能*失败。你听我说：普利茅斯的鲁森（Ruthen）会率全部兵力走南路。我在他后面一天路程跟进——走北面的路——先平行一段，然后合拢。康沃尔人全在博德明（Bodmin）。我们的人数是他们的两倍，甚至将近三倍。结局还有什么可怀疑的？」
 
 ===Original===
 "Scarcely, with the Earl of Stamford for General."
 
 ===Chinese===
-"有斯坦福德伯爵（Earl of Stamford）挂帅，自然没什么可怀疑的。"
+
+「有斯坦福德伯爵（Earl of Stamford）挂帅，自然没什么可怀疑的。」
 
 ===Original===
 The Earl was too far occupied to notice this compliment.
@@ -4086,37 +4171,43 @@ The Earl was too far occupied to notice this compliment.
 " ’Twill be swift and secret," he said, "as Death himself﻿—and as sure. Let be the fact that Hopton is all at sixes and sevens since the Marquis shipp’d for Wales: and at daggers drawn with Mohun."
 
 ===Chinese===
-"此役将如死神一般迅疾隐秘，"他说，"也如死神一般十拿九稳。更何况霍普顿（Hopton）自从侯爵渡海赴威尔士以来一直六神无主，又跟莫恩（Mohun）势同水火。"
+
+「此役将如死神一般迅疾隐秘，」他说，「也如死神一般十拿九稳。更何况霍普顿（Hopton）自从侯爵渡海赴威尔士以来一直六神无主，又跟莫恩（Mohun）势同水火。」
 
 ===Original===
 Said the Colonel slowly﻿—"Aye, the notion is good enough. Were I not in this corner, I would not think twice. Listen now: only this morning they forc’d me to order a young man’s hanging, who might if kept alive be forc’d in time to give us news of value. I dar’d not refuse."
 
 ===Chinese===
-上校缓缓说道——"嗯，这主意确实不错。若不是我处境窘迫，我连想都不会想第二遍。你听好了：就今天早上，他们逼我下令绞死一个年轻人，留着他活着，说不定迟早能从他嘴里掏出有价值的消息。我不敢不从。"
+
+上校缓缓说道——「嗯，这主意确实不错。若不是我处境窘迫，我连想都不会想第二遍。你听好了：就今天早上，他们逼我下令绞死一个年轻人，留着他活着，说不定迟早能从他嘴里掏出有价值的消息。我不敢不从。」
 
 ===Original===
 "He that you caught with the King’s letter?"
 
 ===Chinese===
-"就是你们抓到的那个带着国王密信的人？"
+
+「就是你们抓到的那个带着国王密信的人？」
 
 ===Original===
 "Aye﻿—a trumpery missive, dealing with naught but summoning of the sheriff’s posse and the like. There is more behind, could we but wait to get at it."
 
 ===Chinese===
-"对——一封不值一提的信，不过是调集郡治安官的民团之类。背后还有更大的文章，只要我们耐得住性子去挖。"
+
+「对——一封不值一提的信，不过是调集郡治安官的民团之类。背后还有更大的文章，只要我们耐得住性子去挖。」
 
 ===Original===
 "The gallows may loosen his tongue. And how of the girl that was taken too?"
 
 ===Chinese===
-"绞架或许能让他开口。那姑娘怎么样了？也抓到了？"
+
+「绞架或许能让他开口。那姑娘怎么样了？也抓到了？」
 
 ===Original===
 "I have her in safe keeping. This very evening I shall visit her, and make another trial to get some speech. Which puts me in mind﻿—"
 
 ===Chinese===
-"她在我手里，看管得很严。今晚我就去再试一回，看能不能从她嘴里套出点话来。这倒提醒我了——"
+
+「她在我手里，看管得很严。今晚我就去再试一回，看能不能从她嘴里套出点话来。这倒提醒我了——」
 
 ===Original===
 The Colonel tinkled a small hand bell that lay on the table.
@@ -4134,7 +4225,8 @@ The pause that follow’d was broken by the Earl.
 "May I see the letter?"
 
 ===Chinese===
-"我能看看那封信吗？"
+
+「我能看看那封信吗？」
 
 ===Original===
 The Colonel handed it, and tinkled the bell again, more impatiently. At length steps were heard in the hall, and a servant open’d the door.
@@ -4146,25 +4238,29 @@ The Colonel handed it, and tinkled the bell again, more impatiently. At length s
 "Where is Giles?" ask’d the Colonel. "Why are you taking his place?"
 
 ===Chinese===
-"贾尔斯（Giles）在哪儿？"上校问，"你怎么替他当差？"
+
+「贾尔斯（Giles）在哪儿？」上校问，「你怎么替他当差？」
 
 ===Original===
 "Giles can’t be found, your honor."
 
 ===Chinese===
-"贾尔斯找不着了，大人。"
+
+「贾尔斯找不着了，大人。」
 
 ===Original===
 "Hey?"
 
 ===Chinese===
-"嗯？"
+
+「嗯？」
 
 ===Original===
 "He’s a queer oldster, your honor, an’ maybe gone to bed wi’ his aches and pains."
 
 ===Chinese===
-"他是个怪老头，大人，兴许浑身疼，回屋睡去了。"
+
+「他是个怪老头，大人，兴许浑身疼，回屋睡去了。」
 
 ===Original===
 (I knew pretty well that Giles had done no such thing: but be sure I kept the knowledge safe behind my screen.)
@@ -4176,7 +4272,8 @@ The Colonel handed it, and tinkled the bell again, more impatiently. At length s
 "Then go seek him, and say﻿—No, stop: I can’t wait. Order the coach around at the barbican in twenty minutes from now﻿—twenty minutes, mind, without fail. And say﻿—’twill save time﻿—the fellow’s to drive me to Mistress Finch’s house in St. Thomas’ Street﻿—sharp!"
 
 ===Chinese===
-"那你去找他，就说——不，等等：我等不及了。叫马车二十分钟后到门楼候着——记住，二十分钟，不得有误。顺便说一句——省得传错话——叫他把我送到圣托马斯街芬奇太太家——要快！"
+
+「那你去找他，就说——不，等等：我等不及了。叫马车二十分钟后到门楼候着——记住，二十分钟，不得有误。顺便说一句——省得传错话——叫他把我送到圣托马斯街芬奇太太家——要快！」
 
 ===Original===
 As the man departed on his errand, the Earl laid down His Majesty’s letter.
@@ -4188,19 +4285,22 @@ As the man departed on his errand, the Earl laid down His Majesty’s letter.
 "Hang the fellow," he said, "if they want it: the blame, if any, will be theirs. But, in the name of Heaven,Colonel, don’t fail in lending me this thousand men! ’Twill finish the war out of hand."
 
 ===Chinese===
-"他们要绞死那家伙就绞吧，"他说，"若有骂名也该他们担。可是，看在老天份上，上校，这一千人你可千万得借我！此役一毕，战争就收场了。"
+
+「他们要绞死那家伙就绞吧，」他说，「若有骂名也该他们担。可是，看在老天份上，上校，这一千人你可千万得借我！此役一毕，战争就收场了。」
 
 ===Original===
 "I’ll do it," answered the Colonel slowly.
 
 ===Chinese===
-"我会借的，"上校慢悠悠地答道。
+
+「我会借的，」上校慢悠悠地答道。
 
 ===Original===
 "And I’ll remember it," said the Earl. "Tomorrow, at six o’clock, I set out."
 
 ===Chinese===
-"我记着你的情，"伯爵说。"明天六点，我出发。"
+
+「我记着你的情，」伯爵说。「明天六点，我出发。」
 
 ===Original===
 The two men shook hands on their bargain and left the room, shutting the door after them.
@@ -4242,7 +4342,8 @@ Now was my danger. I knew not the right key for the wicket: and if I fumbled, th
 "Good night, Colonel!"
 
 ===Chinese===
-"晚安，上校！"
+
+「晚安，上校！」
 
 ===Original===
 I did not trust myself to answer: but passed rapidly through to the outer ward. Here, to my joy, in the arch’d passage of the barbican gate, was the carriage waiting, the porter standing beside the door; and here also, to my dismay, was a torch alight, and under it half a dozen soldiers chatting. A whisper pass’d on my approach﻿—
@@ -4254,13 +4355,15 @@ I did not trust myself to answer: but passed rapidly through to the outer ward. 
 "The Colonel!" and they hurried into the guardroom.
 
 ===Chinese===
-"上校来了！"他们赶紧闪进卫兵室。
+
+「上校来了！」他们赶紧闪进卫兵室。
 
 ===Original===
 "Good evening, Colonel!" The porter bow’d low, holding the door wide.
 
 ===Chinese===
-"晚上好，上校！"门房深深鞠了一躬，把车门大敞开。
+
+「晚上好，上校！」门房深深鞠了一躬，把车门大敞开。
 
 ===Original===
 I pass’d him rapidly, climb’d into the shadow of the coach, and drew a long breath.
@@ -4284,13 +4387,15 @@ The driver spoke a word to the porter, who came round to the coach door again.
 "To Mistress Finch’s, is it not?"
 
 ===Chinese===
-"是去芬奇太太家吧？"
+
+「是去芬奇太太家吧？」
 
 ===Original===
 "Ay," I muttered; "and quickly."
 
 ===Chinese===
-"嗯，"我低声说，"越快越好。"
+
+「嗯，」我低声说，「越快越好。」
 
 ===Original===
 The coachman touched up his pair. The wheels mov’d; went quicker. We were outside the Castle.
@@ -4308,7 +4413,8 @@ With what relief I lean’d back as the Castle gates clos’d behind us! And wit
 "Are we come?" I wonder’d. But no: ’twas the city gate, and here we had to wait for three minutes at least, till the sentries recogniz’d the Colonel’s coach and open’d the doors to us. They stood on this side and that, presenting arms, as we rattled through; and next moment I was crossing a broad bridge, with the dark Avon on either side of me, and the vessels thick thereon, their lanterns casting long lines of yellow on the jetty water, their masts and cordage looming up against the dull glare of the city.
 
 ===Chinese===
-"到了？"我纳闷。并没有：是城门到了，我们至少等了三分钟，哨兵才认出上校的马车，开门放行。两旁的卫兵举枪敬礼，马车哗啦啦驶过；转眼间我便驶上一座宽阔的桥，两侧是黑沉沉的河面，河上泊满了船，船灯在墨黑的水面上投下一道道昏黄的光，桅杆和缆绳在城市暗淡的灯火映衬下影影绰绰。
+
+「到了？」我纳闷。并没有：是城门到了，我们至少等了三分钟，哨兵才认出上校的马车，开门放行。两旁的卫兵举枪敬礼，马车哗啦啦驶过；转眼间我便驶上一座宽阔的桥，两侧是黑沉沉的河面，河上泊满了船，船灯在墨黑的水面上投下一道道昏黄的光，桅杆和缆绳在城市暗淡的灯火映衬下影影绰绰。
 
 ===Original===
 Soon we were between lines of building once more, shops, private dwellings and warehouses intermix’d; then pass’d a tall church; and in about two minutes more drew up again. I look’d out.
@@ -4332,31 +4438,36 @@ At first there was no answer. I rang again: and now had the satisfaction to hear
 "Delia!"
 
 ===Chinese===
-"德利娅！"
+
+「德利娅！」
 
 ===Original===
 "Jack!"
 
 ===Chinese===
-"杰克！"
+
+「杰克！」
 
 ===Original===
 "Hist! Close the door. Where is Mistress Finch?"
 
 ===Chinese===
-"嘘！关门。芬奇太太在哪儿？"
+
+「嘘！关门。芬奇太太在哪儿？」
 
 ===Original===
 "Upstairs, expecting Colonel Essex. Oh, the happy day! Come﻿—" she led me into a narrow back room and setting down the light regarded me﻿—"Jack, my eyes are red for thee!"
 
 ===Chinese===
-"楼上，正等着埃塞克斯上校。哦，今天真是好日子！来——"她把我领进一间窄小的后屋，放下烛台，看着我——"杰克，我为你哭红了眼睛！"
+
+「楼上，正等着埃塞克斯上校。哦，今天真是好日子！来——」她把我领进一间窄小的后屋，放下烛台，看着我——「杰克，我为你哭红了眼睛！」
 
 ===Original===
 "I see they are. Tomorrow I was to be hang’d."
 
 ===Chinese===
-"我看见了。明天我就要被绞死了。"
+
+「我看见了。明天我就要被绞死了。」
 
 ===Original===
 She put her hands together, catching her breath: and very lovely I thought her, in her straight grey gown and Puritan cap.
@@ -4368,7 +4479,8 @@ She put her hands together, catching her breath: and very lovely I thought her, 
 "They have been questioning me. Didst get my letter?"
 
 ===Chinese===
-"他们一直在审我。你收到我的信了吗？"
+
+「他们一直在审我。你收到我的信了吗？」
 
 ===Original===
 The answer was on my lip when there came a sound that made us both start.
@@ -4386,25 +4498,29 @@ The answer was on my lip when there came a sound that made us both start.
 "Delia, what lies at the back here?"
 
 ===Chinese===
-"德利娅，这后面是什么？"
+
+「德利娅，这后面是什么？」
 
 ===Original===
 "A garden and a garden door: after these a lane leading to Redcliff Street."
 
 ===Chinese===
-"一座花园和一扇园门：园门外面是一条通往雷德克利夫街（Redcliff Street）的小巷。"
+
+「一座花园和一扇园门：园门外面是一条通往雷德克利夫街（Redcliff Street）的小巷。」
 
 ===Original===
 "I must go, this moment."
 
 ===Chinese===
-"我此刻必须走。"
+
+「我此刻必须走。」
 
 ===Original===
 "And I?"
 
 ===Chinese===
-"我呢？"
+
+「我呢？」
 
 ===Original===
 She did not wait my answer, but running out into the passage, she came swiftly back with a heavy key. I open’d the window.
@@ -4416,43 +4532,50 @@ She did not wait my answer, but running out into the passage, she came swiftly b
 "Delia! De‑lia!" ’Twas a woman’s voice calling her, at the head of the stairs.
 
 ===Chinese===
-"德利娅！德利——娅！"楼梯口传来一个女人的呼唤声。
+
+「德利娅！德利——娅！」楼梯口传来一个女人的呼唤声。
 
 ===Original===
 "Aye, Mistress Finch."
 
 ===Chinese===
-"来了，芬奇太太。"
+
+「来了，芬奇太太。」
 
 ===Original===
 "Who was that at the door?"
 
 ===Chinese===
-"门口是谁？"
+
+「门口是谁？」
 
 ===Original===
 I sprang into the garden and held forth a hand to Delia. "In one moment, mistress!" call’d she, and in one moment was hurrying with me across the dark garden beds. As she fitted the key to the garden gate, I heard the voice again.
 
 ===Chinese===
-我跳进花园，向德利娅伸出手。"就来，太太！"她应了一声，转眼便和我匆匆穿过昏暗的花圃。她正把钥匙插进园门锁孔时，那声音又响了。
+
+我跳进花园，向德利娅伸出手。「就来，太太！」她应了一声，转眼便和我匆匆穿过昏暗的花圃。她正把钥匙插进园门锁孔时，那声音又响了。
 
 ===Original===
 "De‑lia!"
 
 ===Chinese===
-"德利——娅！"
+
+「德利——娅！」
 
 ===Original===
 ’Twas drown’d in a﻿—wild *rat-a-tat!* on the street door, and the shouts of many voices. We were close press’d.
 
 ===Chinese===
-这声音被一阵疯狂的"砰砰砰"拍门声淹没了，还有许多人的叫喊。我们被逼得很紧了。
+
+这声音被一阵疯狂的「砰砰砰」拍门声淹没了，还有许多人的叫喊。我们被逼得很紧了。
 
 ===Original===
 "Now, Jack﻿—to the right for our lives! Ah, these clumsy skirts!"
 
 ===Chinese===
-"杰克——往右，拼命跑！唉，这笨重的裙子！"
+
+「杰克——往右，拼命跑！唉，这笨重的裙子！」
 
 ===Original===
 We turn’d into the lane and rac’d down it. For my part, I swore to drown myself in Avon rather than let those troopers retake me. I heard their outcries about the house behind us, as we stumbled over the frozen rubbish heaps with which the lane was bestrewn.
@@ -4464,13 +4587,15 @@ We turn’d into the lane and rac’d down it. For my part, I swore to drown mys
 "What’s our direction?" panted I, catching Delia’s hand to help her along.
 
 ===Chinese===
-"往哪儿跑？"我气喘吁吁地问，抓住德利娅的手拉着她跑。
+
+「往哪儿跑？」我气喘吁吁地问，抓住德利娅的手拉着她跑。
 
 ===Original===
 "To the left now﻿—for the river."
 
 ===Chinese===
-"现在往左——往河边。"
+
+「现在往左——往河边。」
 
 ===Original===
 We struck into a narrow side street; and with that heard a watchman bawl﻿—
@@ -4482,7 +4607,8 @@ We struck into a narrow side street; and with that heard a watchman bawl﻿—
 "Past nine o’ the night, an’ a﻿—!"
 
 ===Chinese===
-"九点过啦，天——！"
+
+「九点过啦，天——！」
 
 ===Original===
 The shock of our collision sent him to finish his say in the gutter.
@@ -4494,7 +4620,8 @@ The shock of our collision sent him to finish his say in the gutter.
 "Thieves!" he yell’d.
 
 ===Chinese===
-"有贼！"他尖叫道。
+
+「有贼！」他尖叫道。
 
 ===Original===
 But already we were twenty yards away, and now in a broader street, whereof one side was wholly lin’d with warehouses. And here, to our dismay, we heard shouts behind, and the noise of feet running.
@@ -4512,7 +4639,8 @@ About halfway down the street I spied a gateway standing ajar, and pull’d Deli
 "Faugh! What a vile smell!"
 
 ===Chinese===
-"呸！什么臭味！"
+
+「呸！什么臭味！」
 
 ===Original===
 The loft was pil’d high with great bales of wool, as I found by the touch, and their odor enough to satisfy an army. Nevertheless, I was groping about for a place to hide, when Delia touch’d me by the arm, and pointed.
@@ -5458,7 +5586,8 @@ In a while, up comes the foremost trooper, draws rein, and pants out “Where's 
 “Why, the lad whose mare thou'rt leadin'?”
 
 ===Chinese===
-于是她把我抱起来，送到近旁一处她称作「犹太厨房」（the Jew's Kitchen）的地方；至于那究竟在哪儿，任凭我日后拿着那一点方位去推算，她也笃定我找不出来。当时莫莉还站在近处，等于替来人指明我的下落，没工夫照看我：她便由我躺着，自去牵那匹栗色马下棚。
+
+于是她把我抱起来，送到近旁一处她称作「犹太人的厨房」（the Jew's Kitchen）的地方；至于那究竟在哪儿，任凭我日后拿着那一点方位去推算，她也笃定我找不出来。当时莫莉还站在近处，等于替来人指明我的下落，没工夫照看我：她便由我躺着，自去牵那匹栗色马下棚。
 
 她的手刚搭上缰绳，就听见大路上头一声呐喊；六七个骑手已经立上路顶，朝她直冲下山来。琼恩别无他法，只好装出镇定，继续牵着母马往坡下走。
 
@@ -6052,9 +6181,10 @@ Very early next morning I awoke, and hearing no sound in the loft above (whither
 "Cannot you wash yourself?" I ask'd, as I did so.
 
 ===Chinese===
+
 第二天一早我就醒了，听到阁楼上面（自我来了之后，琼恩就把床搬到了那里）没有声响，以为她还在睡觉。但我错了：我去后面的井边洗脸时，发现她在那里，正对着镜子端详自己的脸。
-"正好碰见你，杰克，"我洗得干干净净、容光焕发时她说，"现在再打一桶水，也给我浇上。"
-"你自己不会洗吗？"我一边照做一边问。
+「正好碰见你，杰克，」我洗得干干净净、容光焕发时她说，「现在再打一桶水，也给我浇上。」
+「你自己不会洗吗？」我一边照做一边问。
 
 ===Original===
 "Lost the knack, I reckon. Stand thee so, an' slush the water over me."
@@ -6063,9 +6193,10 @@ Very early next morning I awoke, and hearing no sound in the loft above (whither
 Therefore, standing at three paces' distance, I sent a bucketful over her, and then another and another. Six times I filled and emptied the bucket in all: and at the end she was satisfied, and went, dripping, back to the kitchen to get me my breakfast.
 
 ===Chinese===
-"大概是忘了怎么洗了。你就那么站着，把水浇到我身上。"
-"可是你的衣服！"我叫道，"会全湿透的！"
-"衣服淋了水也不会更糟。浇就是了。"
+
+「大概是忘了怎么洗了。你就那么站着，把水浇到我身上。」
+「可是你的衣服！」我叫道，「会全湿透的！」
+「衣服淋了水也不会更糟。浇就是了。」
 于是我站在三步开外，一桶水浇到她身上，又一桶，又一桶。前前后后一共打了六桶：最后她满意了，浑身滴着水回到厨房去给我做早饭。
 
 ===Original===
@@ -6074,9 +6205,10 @@ Therefore, standing at three paces' distance, I sent a bucketful over her, and t
 "Shan't be sorry to miss thee for a while. Makes me feel so shy—this cleanliness." So, promising to be back by nightfall, I went presently to saddle Molly: and following Joan's directions and her warnings against quags and pitfalls, was soon riding south across the moor and well on my road to the House of Gleys.
 
 ===Chinese===
-"你出门可真早，"我们坐在一起吃饭时她说。
-"是的，因为我今天上午得骑马去格莱斯。"
-"少看你一会儿我也不难过。这种干净劲儿——叫人怪不好意思的。"我答应天黑前就回来，然后去给莫莉（Molly）备鞍：按照琼恩的指路和关于沼泽陷阱的告诫，很快就骑马向南穿过荒原，踏上了去格莱斯宅邸（House of Gleys）的路。
+
+「你出门可真早，」我们坐在一起吃饭时她说。
+「是的，因为我今天上午得骑马去格莱斯。」
+「少看你一会儿我也不难过。这种干净劲儿——叫人怪不好意思的。」我答应天黑前就回来，然后去给莫莉（Molly）备鞍：按照琼恩的指路和关于沼泽陷阱的告诫，很快就骑马向南穿过荒原，踏上了去格莱斯宅邸（House of Gleys）的路。
 
 ===Original===
 My way leading me by Braddock Down, I turned aside for a while to examine the ground of the late fight (though by now little was to be seen but a piece of earthwork left unfinish'd by the rebels, and the fresh mounds where the dead were laid); and so 'twas high noon—and a dull, cheerless day—before the hills broke and let me have sight of the sea. Nor, till the noise of the surf was in my ears, did I mark the chimneys and naked grey walls of the house I was bound for.
@@ -6109,11 +6241,12 @@ The voice mutter'd something, and the footsteps went back. I had been kicking my
 Being by this time angered, I did a foolish thing; which was, to clap the muzzle of my pistol against the grating, close to the fellow's nose. Singular to say, the trick serv'd me. A bolt was slipp'd hastily back and the wicket door opened stealthily.
 
 ===Chinese===
-"我来见汉尼拔·廷科姆（Hannibal Tingcomb）老爷，"我答道。
-"你叫什么名字？"
-"他自会知道的。就说我是来谈庄园事务的。"
+
+「我来见汉尼拔·廷科姆（Hannibal Tingcomb）老爷，」我答道。
+「你叫什么名字？」
+「他自会知道的。就说我是来谈庄园事务的。」
 那声音嘟囔了几句，脚步声便退去了。我在那里空等了二十多分钟，脚步声才又回来，那声音又问了一遍：
-"你叫什么名字？"
+「你叫什么名字？」
 这时我被惹恼了，做了一件蠢事：把枪口顶在铁栅上，正对着那家伙的鼻子。说来也怪，这招居然管用了。门闩慌忙拉开，小门悄悄打开了。
 
 ===Original===
@@ -6123,9 +6256,10 @@ Thereupon more grumbling follow'd, and a prodigious creaking of bolts and chains
 Before me stood a strange fellow—extraordinary old and bent, with a wizen'd face, one eye only, and a chin that almost touched his nose. He wore a dirty suit of livery, that once had been canary-yellow; and shook with the palsy.
 
 ===Chinese===
-"我需要，"我说，"让我马过去的地方。"
+
+「我需要，」我说，「让我马过去的地方。」
 接着又是嘟囔，门闩和铁链嘎吱嘎吱响得厉害；然后大门慢慢地往后推开了。
-"你们可真够金贵的，"我说，"把自己关得这么严实。"
+「你们可真够金贵的，」我说，「把自己关得这么严实。」
 眼前站着一个怪人——老得出奇，弯腰驼背，一张皱巴巴的脸，只有一只眼睛，下巴几乎碰到了鼻子。他穿着一套脏兮兮的号衣，原本是金丝雀黄色的；浑身打着哆嗦。
 
 ===Original===
@@ -6137,11 +6271,12 @@ He seem'd to consider this for a while, and then said abruptly—
 He led the way across the court, well paved but chok'd with weeds, toward the stable. I found it a spacious building, and counted sixteen stalls there; but all were empty save two, where stood the horses I had seen in Bodmin the day before. Having stabled Molly, I left the place (which was thick with cobwebs) and follow'd the old servant into the house.
 
 ===Chinese===
-"廷科姆老爷会见这位年轻人，"他尖声说着点了点头；"不过正在读《圣经》呢。"
-"好习惯，"我牵着莫莉进来答道，"——虽然不太合时宜。不过你怎么不早说？"
+
+「廷科姆老爷会见这位年轻人，」他尖声说着点了点头；「不过正在读《圣经》呢。」
+「好习惯，」我牵着莫莉进来答道，「——虽然不太合时宜。不过你怎么不早说？」
 他似乎想了一会儿，然后突然说道：
-"要不要来点馅饼和好苹果酒？"
-"那当然，"我说，"求之不得，等我把这匹枣红马安顿好。"
+「要不要来点馅饼和好苹果酒？」
+「那当然，」我说，「求之不得，等我把这匹枣红马安顿好。」
 他领着我穿过铺得整整齐齐但杂草丛生的院子，朝马厩走去。我发现马厩很宽敞，数了一下有十六个隔间；但只有两个里面有马，正是前一天在博德明（Bodmin）看到的那两匹。把莫莉安顿好后，我离开了马厩（里面蛛网密布），跟着老仆人进了宅子。
 
 ===Original===
@@ -6152,19 +6287,21 @@ He took me into a great stone kitchen, and brought out the pasty and cider, but 
 "Shall be presently," answered I, "if you lead me not to Master Tingcomb."
 
 ===Chinese===
+
 他把我领进一间大石砌厨房，拿出馅饼和苹果酒，但只倒了半杯。
-"当心，年轻人：这酒又浓又稠，很迷人，"他嘿嘿笑道。
-"连刀刃都给泡钝了，"我尝了一口看着他说：但他那只浑浊的眼睛深不可测。馅饼也发了霉，我很快就放下了。
-"你那胃口是大鱼大肉养出来的娇贵胃口：里面的牛肉是我们自己宰的，"他说。"少爷，看你带着长剑，玩火枪又那么利落，我怕你是个杀人的人。"
-"马上就是了，"我答道，"如果你不带我去见廷科姆老爷的话。"
+「当心，年轻人：这酒又浓又稠，很迷人，」他嘿嘿笑道。
+「连刀刃都给泡钝了，」我尝了一口看着他说：但他那只浑浊的眼睛深不可测。馅饼也发了霉，我很快就放下了。
+「你那胃口是大鱼大肉养出来的娇贵胃口：里面的牛肉是我们自己宰的，」他说。「少爷，看你带着长剑，玩火枪又那么利落，我怕你是个杀人的人。」
+「马上就是了，」我答道，「如果你不带我去见廷科姆老爷的话。」
 
 ===Original===
 He scrambled up briskly and totter'd out of the kitchen into a stone corridor, I after him. Along this he hurried, muttering all the way, and halted before a door at the end. Without knocking he pushed it open, and motioning me to enter, hasten'd back as he had come.
 "Come in," said a voice that seem'd familiar to me.
 
 ===Chinese===
+
 他麻利地站起来，蹒跚着走出厨房，进了石头走廊，我跟在后面。他一路小跑，嘴里嘟嘟囔囔，在尽头一扇门前停下。没敲门就推开了，示意我进去，自己急匆匆按原路回去了。
-"请进，"一个我似乎熟悉的声音说道。
+「请进，」一个我似乎熟悉的声音说道。
 
 ===Original===
 Though, as you know, 'twas still high day, in the room where now I found myself was every appearance of night: the shutters being closed, and six lighted candles standing on the table. Behind them sat the venerable gentleman whom I had seen in the coach, now wearing a plain suit of black, and reading in a great book that lay open on the table. I guess'd it to be the Bible; but noted that the candles had shades about them, so disposed as to throw the light, not on the page, but on the doorway where I stood.
@@ -6188,17 +6325,18 @@ He went on, as if ending his sentence aloud: "… And my darling from the power 
 "In one moment, sir: but first tell me—where did she die, and when?"
 
 ===Chinese===
-"我想，我是在跟汉尼拔·廷科姆（Hannibal Tingcomb）老爷说话吧，迪肯·基利格鲁爵士（Sir Deakin Killigrew）的管家。"
-他接着念，像是在大声读完那句话："……将我的爱女从恶犬的爪下救出。"他把手指按在那一页上停住，抬起头来。"是的，少爷，那就是我的名字——已故迪肯·基利格鲁爵士的管家。"
-"已故？"我叫道，"那么您知道——"
-"我当然知道迪肯爵士已经去世了：否则我就不是个称职的管家。"他睁开庄重的眼睛，仿佛有些惊讶。
-"他的儿子呢？"
-"还有他的儿子安东尼，一个任性的孩子，我怕他交的都是些下流人。唉！我真不该说这话。"
-"他的女儿，德利娅（Delia）小姐呢？"
-"唉！"他深深叹了口气。
-"您的意思是，她也死了！"
-"这个嘛，确实如此——不过我们还是谈点不那么伤心的事吧。"
-"请稍等，先生：但先告诉我——她是在哪里、什么时候死的？"
+
+「我想，我是在跟汉尼拔·廷科姆（Hannibal Tingcomb）老爷说话吧，迪肯·基利格鲁爵士（Sir Deakin Killigrew）的管家。」
+他接着念，像是在大声读完那句话：「……将我的爱女从恶犬的爪下救出。」他把手指按在那一页上停住，抬起头来。「是的，少爷，那就是我的名字——已故迪肯·基利格鲁爵士的管家。」
+「已故？」我叫道，「那么您知道——」
+「我当然知道迪肯爵士已经去世了：否则我就不是个称职的管家。」他睁开庄重的眼睛，仿佛有些惊讶。
+「他的儿子呢？」
+「还有他的儿子安东尼，一个任性的孩子，我怕他交的都是些下流人。唉！我真不该说这话。」
+「他的女儿，德利娅（Delia）小姐呢？」
+「唉！」他深深叹了口气。
+「您的意思是，她也死了！」
+「这个嘛，确实如此——不过我们还是谈点不那么伤心的事吧。」
+「请稍等，先生：但先告诉我——她是在哪里、什么时候死的？」
 
 ===Original===
 For my heart stood still, and I was fain to clutch the table between us to keep me from falling. I think this did not escape him, for he gave me a sharp look, and then spoke very quiet and hush'd,
@@ -6208,10 +6346,11 @@ With this a great rush of joy came over me, and I blurted out, delighted—
 I was expecting him to start up with joy at my announcement; but instead of this, he gaz'd at me very sorrowfully and shook his head; which brought me to a stand.
 
 ===Chinese===
+
 我的心一下子停跳了，不得不抓住我们之间的桌子才没有倒下。我想他没有漏掉这个细节，因为他锐利地看了我一眼，然后压低声音说：
-"她在亨格福德（Hungerford）几英里外的'三杯'客栈（Three Cups inn）被拦路强盗残忍杀害了。我得到的日期是去年十二月三日。"
+「她在亨格福德（Hungerford）几英里外的『三杯』客栈（Three Cups inn）被拦路强盗残忍杀害了。我得到的日期是去年十二月三日。」
 一听这话，一阵巨大的喜悦涌上心头，我脱口而出：
-"先生，您错了！她的父亲是在您说的那个晚上被杀的——确实很残忍，正如您所说：但德利娅·基利格鲁小姐逃了出来，经历了最不可思议的奇遇——"
+「先生，您错了！她的父亲是在您说的那个晚上被杀的——确实很残忍，正如您所说：但德利娅·基利格鲁小姐逃了出来，经历了最不可思议的奇遇——」
 我本以为他听到我的消息会欣喜若狂地站起来；但相反，他非常悲伤地看着我，摇了摇头；我一时愣住了。
 
 ===Original===
@@ -6220,8 +6359,9 @@ I was expecting him to start up with joy at my announcement; but instead of this
 Now this was just what I could not tell. So, standing before him, I gave him my name and a history of all my adventures in my dear comrade's company, from the hour when I saw her first in the inn at Hungerford. Still keeping his finger on the page, he heard me to the end attentively, but with a curling of the lips toward the close, such as I did not like. And when I had done, to my amaze he spoke out sharply, and as if to a whipp'd schoolboy.
 
 ===Chinese===
-"先生，"我换了语气说，"我所说的都是我亲眼所见：因为我有幸帮助她逃出来，并且托上帝的福，把她安全送到了康沃尔。"
-"那她现在在哪里？"
+
+「先生，」我换了语气说，「我所说的都是我亲眼所见：因为我有幸帮助她逃出来，并且托上帝的福，把她安全送到了康沃尔。」
+「那她现在在哪里？」
 这正是我无法回答的问题。于是我站在他面前，报上我的名字，从在亨格福德客栈第一次见到她说起，讲述了我与亲爱的同伴（comrade）在一起的全部冒险经历。他手指一直按在书页上，专心地听我说完，但到最后嘴唇微微撇了一下，我不太喜欢那样。我讲完后，令我惊讶的是，他厉声说道，像是在训斥一个挨了鞭子的小学生。
 
 ===Original===
@@ -6230,9 +6370,10 @@ Abash'd, indeed, I was; or at least taken aback, to see his holy indignation and
 "The sins of her fathers have overtaken her, as the Book of Exodus proclaim'd: therefore is her inheritance wasted, and given to the satyr and the wild ass."
 
 ===Chinese===
-"先生，这是一派胡言，我真希望你能为此感到羞耻。跟你在一起六周？还穿着男孩子的衣服？一个纯洁不幸的姑娘死了已经够惨了——还要加上你对她名誉的卑鄙诽谤，而你，先生，众所周知，那天晚上就在那家客栈里，和她的凶手在一起。小子，我手里的证据加上你刚才的口供，足以给你编一条绞索；我又是治安法官。所以你该谢天谢地，我是个仁慈的人；但你该感到羞愧。"
+
+「先生，这是一派胡言，我真希望你能为此感到羞耻。跟你在一起六周？还穿着男孩子的衣服？一个纯洁不幸的姑娘死了已经够惨了——还要加上你对她名誉的卑鄙诽谤，而你，先生，众所周知，那天晚上就在那家客栈里，和她的凶手在一起。小子，我手里的证据加上你刚才的口供，足以给你编一条绞索；我又是治安法官。所以你该谢天谢地，我是个仁慈的人；但你该感到羞愧。」
 我确实羞愧了——至少是大吃一惊，看到他那义愤填膺的样子和蜡黄脸上的红晕。我像个傻子似的愣在那里，隐隐约约觉得以前在哪里听过那个尖细的声音。在一片混乱中，我听到他庄重地说——
-"她父亲的罪孽已经追上了她，正如《出埃及记》所宣告的：因此她的产业荒废，交给了山羊和野驴。"
+「她父亲的罪孽已经追上了她，正如《出埃及记》所宣告的：因此她的产业荒废，交给了山羊和野驴。」
 
 ===Original===
 "And which of the twain be you, sir?"
@@ -6241,10 +6382,11 @@ For I had marked his left foot trailing, and, by the token, knew him for the whi
 "Master Hannibal Tingcomb," I spoke in his ear, "—dog and murderer! What did you in Oxford last November? And how of Captain Lucius Higgs, otherwise Captain Luke Settle, otherwise Mr. X.? Speak, before I serve you as the dog was served that night!"
 
 ===Chinese===
-"那您是这两样中的哪一样呢，先生？"
+
+「那您是这两样中的哪一样呢，先生？」
 我说不出是什么逼出了这句粗暴无礼的话，因为他看上去是个老实好人；可是一想到有人如此诋毁我的德利娅，我就气得要炸。至于他，已经站起来，威严地朝门口走去——大概是想送我出去。可就在这时，一直傻瞪着眼的我猛然扑向他，把他摔回了椅子。
 因为我注意到他的左脚拖着步子，从这个特征，我认出他就是滚木球场上那个白发老头。
-"汉尼拔·廷科姆（Hannibal Tingcomb）老爷，"我凑在他耳边说，"——狗东西，杀人犯！去年十一月你在牛津干什么？卢修斯·希格斯上尉（Captain Lucius Higgs），又名卢克·塞特尔上尉（Captain Luke Settle），又名X先生（Mr. X.），又是怎么回事？说吧，不然我就叫你尝尝那天晚上那条狗的下场！"
+「汉尼拔·廷科姆（Hannibal Tingcomb）老爷，」我凑在他耳边说，「——狗东西，杀人犯！去年十一月你在牛津干什么？卢修斯·希格斯上尉（Captain Lucius Higgs），又名卢克·塞特尔上尉（Captain Luke Settle），又名X先生（Mr. X.），又是怎么回事？说吧，不然我就叫你尝尝那天晚上那条狗的下场！」
 
 ===Original===
 I dream yet, in my sick nights, of the change that came over the vile, hypocritical knave at these words of mine. To see his pale venerable face turn green and livid, his eyeball start, his hands clutch at air—it frighten'd me.
@@ -6253,8 +6395,9 @@ And the next moment he had slipp'd from my grasp, and was wallowing in a fit on 
 Presently he ceased to writhe and bite: and lifting, I set him in his chair, where he lay, a mere limp bundle, staring and blinking. So I sat down facing him, and waited his recovery.
 
 ===Chinese===
+
 即使在病中的夜晚，我还会梦见那个卑鄙虚伪的无赖听到我这番话后的变化。看到他那张苍白庄重的脸变成青绿色，眼珠子几乎要瞪出来，双手在空中乱抓——真把我吓坏了。
-"白兰地！"他喘着气叫道。"白兰地！快——快——看在上帝的份上！"
+「白兰地！」他喘着气叫道。「白兰地！快——快——看在上帝的份上！」
 下一刻他已经从我手中滑脱，在地上痉挛着打滚。我跑到他指的那个柜子前，找到一瓶烈酒，撬开他的牙齿灌了几滴进去；费了好大劲，他一直咬牙切齿地冲我咆哮，口吐白沫。
 渐渐地他不再挣扎咬人了：我把他扶起来放到椅子上，他瘫在那里，像一捆软塌塌的东西，呆呆地眨着眼睛。我便在对面坐下，等他缓过来。
 
@@ -6264,9 +6407,10 @@ Presently he ceased to writhe and bite: and lifting, I set him in his chair, whe
 "If—if Mistress Delia be alive (as indeed I did not think), I will make restitution—I will confess—only tell me what to do, that I may die in peace."
 
 ===Chinese===
-"亲爱的少爷，"他终于有气无力地开口，手指习惯性地摸索着面前的《圣经》。"好心的少爷——我是一个快死的老人了，我的罪孽已经被揭露出来。就在昨天，博德明的医生告诉我，我的日子不多了。这是第二次发作，第三次就会要了我的命。"
-"嗯？"我说。
-"如果——如果德利娅小姐还活着（我确实以为她死了），我会弥补——我会忏悔——只要告诉我怎么做，我好死得安宁。"
+
+「亲爱的少爷，」他终于有气无力地开口，手指习惯性地摸索着面前的《圣经》。「好心的少爷——我是一个快死的老人了，我的罪孽已经被揭露出来。就在昨天，博德明的医生告诉我，我的日子不多了。这是第二次发作，第三次就会要了我的命。」
+「嗯？」我说。
+「如果——如果德利娅小姐还活着（我确实以为她死了），我会弥补——我会忏悔——只要告诉我怎么做，我好死得安宁。」
 
 ===Original===
 Indeed, he look'd pitiable, sitting there and stammering: but I harden'd my heart to say—
@@ -6275,10 +6419,11 @@ Indeed, he look'd pitiable, sitting there and stammering: but I harden'd my hear
 "Why, 'tis what you deserve. But Delia shall say when I find her—as I shall go straight to seek her. If she be lost, I shall use it—never fear: if she be found, it shall be hers to say what mercy she can discover in her heart; but I promise you I shall advise none."
 
 ===Chinese===
+
 确实，他坐在那里结结巴巴的样子很可怜：但我硬起心肠说——
-"那我必须有一份书面忏悔，趁我还没离开这间屋子。"
-"但是，亲爱的好心少爷，如果我把一切交出来，你不会用它的吧？你不会要我的命吧？我的命已经一文不值了，你也看到了。"
-"这本来就是你罪有应得。但等我找到德利娅——我会直接去找她——由她来决定。如果她死了，我一定会用这份忏悔——不用怕：如果她还活着，就把这份忏悔交给她，由她决定能发多大的慈悲；但我保证不会替她出主意。"
+「那我必须有一份书面忏悔，趁我还没离开这间屋子。」
+「但是，亲爱的好心少爷，如果我把一切交出来，你不会用它的吧？你不会要我的命吧？我的命已经一文不值了，你也看到了。」
+「这本来就是你罪有应得。但等我找到德利娅——我会直接去找她——由她来决定。如果她死了，我一定会用这份忏悔——不用怕：如果她还活着，就把这份忏悔交给她，由她决定能发多大的慈悲；但我保证不会替她出主意。」
 
 ===Original===
 The tears by this were coursing down his shrunken cheeks, but I observ'd him watch me narrowly, as though to find out how much I knew. So I pull'd out my pistol, and setting pen and paper before him, obtained at the end of an hour a very pretty confession of his sins, which lies among my papers to this day. When 'twas written and sign'd, in a weak, rambling hand, I read it through, folded it, placed it inside my coat, and prepared to take my leave.
@@ -6287,9 +6432,10 @@ But he called out an order to the old servant to saddle my mare, and stood softl
 Returning, I found the gate fastened, and the iron shutter slipp'd back.
 
 ===Chinese===
+
 泪水这时已经顺着他的皱纹往下淌了，但我注意到他紧盯着我，好像在试探我到底知道多少。我掏出手枪，把笔和纸摆在他面前，一个小时后拿到了一份相当详尽的罪行忏悔——直到今天还在我手里。写好之后，他用颤抖散乱的字迹签了名。我读了一遍，折好放进内袋，准备告辞。
 但他叫来老仆人给我的马备鞍，在院子里一直低声祈祷、恳求我，直到最后一刻。我上了马，他还非得跟着走到大门边。我匆匆告辞之后，沉重的大门在我身后嘎吱关上，我听见一个声音在后面追着喊——
-"亲爱的少爷！亲爱的朋友！——我忘了点事。"
+「亲爱的少爷！亲爱的朋友！——我忘了点事。」
 我转身回去，发现大门已经关上了，铁栅的百叶窗又滑开了。
 
 ===Original===
@@ -6298,8 +6444,9 @@ Returning, I found the gate fastened, and the iron shutter slipp'd back.
 And with a mocking laugh he clapp'd-to the grating in my face.
 
 ===Chinese===
-"怎么？"我凑过去问道。
-"亲爱的好心少爷，我可怜你，因为你那份忏悔一文不值。今天根据我得到的情报，我们最虔诚的议会军在斯坦福德伯爵（Earl of Stamford）率领下，两万多人，在东北方向的斯特拉顿荒原（Stratton Heath）追上了你的朋友们，那些保王党的绅士们。兵力对比超过二比一。到明天这个时候，天主教徒们全都会像野兔一样逃回洞里，你找德利娅·基利格鲁的机会少之又少，更不用说找到她了。还有，记住，我掌握着足以绞死你的证据：到时候你只能听凭我朋友们发落了；但请放心，我绝不会替你求情。"
+
+「怎么？」我凑过去问道。
+「亲爱的好心少爷，我可怜你，因为你那份忏悔一文不值。今天根据我得到的情报，我们最虔诚的议会军在斯坦福德伯爵（Earl of Stamford）率领下，两万多人，在东北方向的斯特拉顿荒原（Stratton Heath）追上了你的朋友们，那些保王党的绅士们。兵力对比超过二比一。到明天这个时候，天主教徒们全都会像野兔一样逃回洞里，你找德利娅·基利格鲁的机会少之又少，更不用说找到她了。还有，记住，我掌握着足以绞死你的证据：到时候你只能听凭我朋友们发落了；但请放心，我绝不会替你求情。」
 他嘲弄地哈哈一笑，当着我的脸把铁栅拍上了。
 
 ## XV I Leave Joan and Ride to the Wars / XV 我告别琼恩，投身战场
@@ -6852,11 +6999,12 @@ So I determin’d to see the end of it, and paying the fellow, climb’d into th
 How could they laugh? For me, the late passionate struggle left me shaken with sobs; and for the starting tears I saw neither moors around, nor sun, nor twinkling sea. Brushing them away, I was aware of Billy Pottery striding at my stirrup, and munching at a biscuit he had found in the rebels’ camp. Said he, “In season, Jack, is in reason. There be times to sing an’ to dance, to marry and to give in marriage; an’ likewise times to become as wax: but now, lookin’ about an’ seein’ no haughty slaughterin’ cannon but has a Cornishman seated ’pon the touch-hole of the same, says I in my thoughtsome way, ‘Forbear!’ ”
 
 ===Chinese===
+
 这场辉煌的胜利（俘虏1,700 人，包括查德利少将；叛军的全部营地、火炮和粮草）的后续，我留给史家去讲述。因为战局方定（山下平原上到处是尖叫奔逃的人，约翰·迪格比上校的龙骑兵在后面追砍屠戮），一匹湿漉漉的马嘴便塞进我手里；我转身一看，莫莉（Molly）就在我身后，身边是早晨我把她托付的那个马夫。这滑头指望着为他的殷勤赚一枚克朗，还信誓旦旦说这母马什么都能干，因为他在不到半个钟头前把半品脱烈性麦酒拌进了她的草料。
 
 于是我决意看个究竟，付了那家伙的钱，翻身上马。山顶上，康沃尔的军官们此刻正相聚一处，热烈拥抱。在此后岁月里回想起他们的呼喊与少年般的笑声，实在令人感伤——这些声音不久便将在兰斯当山坡上或布里斯托尔壕沟边沉寂。然而，哦，受眷顾的人们！——追逐胜利，攥住她飘飞的裙裾，就这样，带着灼热而急促的双颊亲吻她，然后倒下，逃过那些凶险的日子！
 
-他们怎笑得出？至于我，刚才那场激烈的搏斗仍让我因啜泣而颤抖；泪眼朦胧中，我看不见周围的荒原、阳光，也看不见闪烁的海面。我抹去泪水，瞥见比尔·波特里（Billy Pottery）正大步走在我马镫旁，嘴里嚼着他从叛军营地里捡来的一块饼干。他说："该笑的时候笑，该哭的时候哭，杰克，这才有道理。人有该唱该跳的时候，有该嫁该娶的时候；同样也有该像蜡一样融化的时候。可眼下，我四下张望，看见那些威风凛凛、杀人不眨眼的火炮全被康沃尔人按住了火门，我便用我那沉思默想的劲头说：'且慢！'"
+他们怎笑得出？至于我，刚才那场激烈的搏斗仍让我因啜泣而颤抖；泪眼朦胧中，我看不见周围的荒原、阳光，也看不见闪烁的海面。我抹去泪水，瞥见比尔·波特里（Billy Pottery）正大步走在我马镫旁，嘴里嚼着他从叛军营地里捡来的一块饼干。他说：「该笑的时候笑，该哭的时候哭，杰克，这才有道理。人有该唱该跳的时候，有该嫁该娶的时候；同样也有该像蜡一样融化的时候。可眼下，我四下张望，看见那些威风凛凛、杀人不眨眼的火炮全被康沃尔人按住了火门，我便用我那沉思默想的劲头说：『且慢！』」
 
 ===Original===
 Presently he pulls up before a rebel trooper, that was writhing on the slope with a shatter’d thigh, yet raised himself on his fists to gaze on us with wide, painful eyes.
@@ -6874,17 +7022,18 @@ The fellow groaned. “ ’A was my son,” he said: and though Billy pull’d
 We left him, and now, the descent being gentler, broke into a run, in hopes to catch up with Col. John Digby’s dragoons, that already were far across the next vale. The slope around us was piled with dead and dying, whereof four out of every five were rebels; and cruelly they cursed us as we passed them by. Night was coming on apace; and here already we were in deep shadow, but could see the yellow sun on the hills beyond. We crossed a stream at the foot, and were climbing again. Behind us the cheering yet continued, though fainter: and fainter grew the cries and shouting in front. Soon we turn’d into a lane over a steep hedge, under the which two or three stout rebels were cowering. As we came tumbling almost atop of them, they ran yelling: and we let them go in peace.
 
 ===Chinese===
+
 不多时，他在一名叛军骑兵面前停住。那骑兵在坡上痛苦扭动，大腿被打碎了，却仍用拳头撑起身子，睁着一双充满痛楚的大眼睛望着我们。
 
-"先生们，"叛军喘着气说，"你们能告诉我——纳特·希普沃德（Nat Shipward）在哪儿？"
+「先生们，」叛军喘着气说，「你们能告诉我——纳特·希普沃德（Nat Shipward）在哪儿？」
 
-"我怎么知道？"我回答。
+「我怎么知道？」我回答。
 
-"他有一头坚果色的卷发，穿红外套——哦，是天底下最挺拔的小伙子！他在查德利少将的骑兵队里当差——一个非常出众的挺拔青年。"
+「他有一头坚果色的卷发，穿红外套——哦，是天底下最挺拔的小伙子！他在查德利少将的骑兵队里当差——一个非常出众的挺拔青年。」
 
-"死亡带走了不少这样的人，"我说，心里想着我在最后一次冲锋中刺倒的那个人。
+「死亡带走了不少这样的人，」我说，心里想着我在最后一次冲锋中刺倒的那个人。
 
-那汉子呻吟道："他是我儿子。"尽管比尔掏出一块饼干（他口袋里鼓鼓囊囊的全是饼干）放在他身边，他却扭过脸去，重新瘫倒在草皮上。
+那汉子呻吟道：「他是我儿子。」尽管比尔掏出一块饼干（他口袋里鼓鼓囊囊的全是饼干）放在他身边，他却扭过脸去，重新瘫倒在草皮上。
 
 我们撇下他。这时下坡路平缓了些，我们便跑起来，希望能追上约翰·迪格比上校的龙骑兵，他们早已远在下一道山谷里。我们四周的斜坡上堆满了尸体和奄奄一息的人，十之八九是叛军；他们恶毒地咒骂着我们。夜色正迅速降临；我们这边已陷入深深的阴影，但还能看见远处山丘上那一轮昏黄的落日。我们在山脚下涉过一条溪流，又开始攀登。身后的欢呼声仍在继续，只是微弱了些；前方的呼喊和喧哗声也越来越小。不久，我们拐进一条被陡峭树篱夹住的小路，树篱底下蜷缩着两三个壮实的叛军。我们几乎是跌跌撞撞地冲到他们面前，他们便尖叫着逃跑了；我们放他们安然离去。
 
@@ -6898,13 +7047,14 @@ Following his gaze, I saw a small sloop moving under shorten’d canvas, about t
 “Suthin’ i’ the wind out yonder,” was his answer: “What’s a sloop doing on that ratch so close in by the point? Be dang’d! but there she goes again;”﻿—as the little vessel swung off a point or two further from the breeze, that was breathing softly up Channel. “Time to sup, lad, for the both of us,” he broke off shortly.
 
 ===Chinese===
+
 小路渐渐把我们引向西边，离开了溃军的主道，经过一个家家户门紧闭、万籁俱寂的小村。最后，两座陡峭下倾的山丘之间，一片海面迎面展现。在道路最高处、它即将向下直插海岸的地方，一辆马车倚在树篱边，马匹已不见踪影；车旁横着一个老妇人，拦在路中央。我们停下一看，她已经死了，左胸被一剑刺穿；马车里还躺着一个年轻男子，下巴用布包扎着——也已气绝。这场面如此悲惨，却出现在远离战场的地方，实在令人费解。
 
 我正要走开，跪在路中央的比尔偶然抬眼望向大海，随即丢下那老妇的手，爬起来站着，一脸困惑地凝望着。
 
 顺着他的目光望去，我看见一艘小帆船正收帆而行，离岸大约两英里。夕阳的余晖在船帆上燃烧，那景象十分悦目；但我猜不透比尔为何如此不安，便投去询问的一瞥。
 
-"那边有点风向不对，"他答道，"一艘单桅帆船在那航道上、离岬角这么近的地方干什么？见鬼！它又动了——"那小船随着海峡里轻轻吹来的微风又偏移了一两度。"时候不早了，伙计，咱俩都该吃晚饭了。"他干脆地打住了话头。
+「那边有点风向不对，」他答道，「一艘单桅帆船在那航道上、离岬角这么近的地方干什么？见鬼！它又动了——」那小船随着海峡里轻轻吹来的微风又偏移了一两度。「时候不早了，伙计，咱俩都该吃晚饭了。」他干脆地打住了话头。
 
 ===Original===
 Indeed, I was faint with hunger by this time, yet had no stomach to eat thus close to the dead. So turning into a gate on our left hand, we cross’d two or three fields, and sat down to sup off Billy’s biscuits, the mare standing quietly beside us, and cropping the short grass.
@@ -6914,11 +7064,12 @@ The field where we now found ourselves ran out along the top of a small promonto
 He was gone half an hour at the least, and the sky by this time was so dark, that I had lost sight of him, when, rising on my elbow to look around, I noted a curious red glow at a point where the turf broke off, not three hundred yards behind me, and a thin smoke curling up in it, as it seem’d, from the very face of the cliff below. In a minute or so the smoke ceased almost; but the shine against the sky continued steady, though not very strong. “Billy has lit a fire,” I guessed, and was preparing to go and look, when I spied a black form crawling toward me, and presently saw ’twas Billy himself.
 
 ===Chinese===
+
 此时我确实饿得发昏，但在离死者这么近的地方实在吃不下东西。于是我们拐进左边一道门，穿过两三块田地，坐下来就着比尔的饼干当晚餐，那匹母马安安静静地站在我们身旁，啃着短草。
 
 我们此刻所在的田野沿着一个小岬角的顶脊延伸，没有任何围栏，尽头便是悬崖边。我面朝南方坐着，要观察那艘帆船就得转头；但比尔蹲在我对面，眼睛几乎没离开过船，他一边吃饭一边忙着看船，一句话也顾不上说。我呢，则忙着回想方才那场战斗；加上精疲力竭，真想就在这硬草皮上睡一夜：因为虽然太阳已经落山，景色灰蒙蒙的，空气却异常温暖；虽说偶尔有微风拂过，却也不够凉爽，没能把我身上的汗吹干。于是我舒展身体躺下，觉得这样静静地躺着很舒服；比尔起身朝岬角尽头踱去时，我也只是懒洋洋地转过头看他一眼，并未起身。
 
-他去了至少半个小时，天色已经暗得我完全看不见他了。我支起胳膊肘环顾四周，注意到身后不到三百码的地方，草皮断裂处有一抹奇异的红光，一缕细烟袅袅升起，仿佛就从崖壁下方飘出来。大约一分钟后烟几乎散了，但映在天幕上的光依然稳定，虽不很亮。"比尔点了一堆火，"我猜想，正要起身去看，却瞥见一个黑色身影朝我爬来，定睛一看正是比尔。
+他去了至少半个小时，天色已经暗得我完全看不见他了。我支起胳膊肘环顾四周，注意到身后不到三百码的地方，草皮断裂处有一抹奇异的红光，一缕细烟袅袅升起，仿佛就从崖壁下方飘出来。大约一分钟后烟几乎散了，但映在天幕上的光依然稳定，虽不很亮。「比尔点了一堆火，」我猜想，正要起身去看，却瞥见一个黑色身影朝我爬来，定睛一看正是比尔。
 
 ===Original===
 Coming close, he halted, put a finger to his lip and beckoned: then began to lead the way back as he had come.
@@ -6932,11 +7083,12 @@ Along the right lip of this Billy led me, skirting it by a couple of yards, and 
 The descent of the gully was broken, some eight feet below us, by a small ledge, sloping outward about six feet (as I guess), and screen’d by branches of the wild tamarisk. At the back, in an angle of the solid rock, was now set a pan pierced with holes, and full of burning charcoal: and over this a man in the rebels’ uniform was stooping.
 
 ===Chinese===
+
 他走到近前停下，把一根手指按在唇边，招了招手，然后转身沿来路领我回去。
 
-我心里嘀咕："这可真够蹊跷的。"但还是丢下莫莉去吃草，手脚并用地跟在他身后爬过去。他回头确认我跟上了，便更快但更轻地朝红光闪烁的方向爬去。
+我心里嘀咕：「这可真够蹊跷的。」但还是丢下莫莉去吃草，手脚并用地跟在他身后爬过去。他回头确认我跟上了，便更快但更轻地朝红光闪烁的方向爬去。
 
-他又停了下来——我估计离崖边大约十二步——考虑了片刻，又开始移动，只是这次稍微向右偏了些。我很快便明白了意图：因为崖壁的边缘恰在此处被一道裂缝劈开——很像我们常去的斯科费尔山（Scawfell）上那条被称为"主教之耙"（Lord's Rake）的裂隙，只是更窄些——裂缝向田野深处延伸，顶部缓缓倾斜，一个人可以轻松地往下爬一段，但当时我无法判断能爬多远。红光正是从这道裂缝中透出来的。
+他又停了下来——我估计离崖边大约十二步——考虑了片刻，又开始移动，只是这次稍微向右偏了些。我很快便明白了意图：因为崖壁的边缘恰在此处被一道裂缝劈开——很像我们常去的斯科费尔山（Scawfell）上那条被称为「主教之耙」（Lord's Rake）的裂隙，只是更窄些——裂缝向田野深处延伸，顶部缓缓倾斜，一个人可以轻松地往下爬一段，但当时我无法判断能爬多远。红光正是从这道裂缝中透出来的。
 
 比尔领着我沿裂缝右侧的边缘前进，贴着边缘绕过几码，像一条盲蛇似的匍匐爬行。我离得更近了些（因为在黑色草皮的映衬下很难看清他），在他身旁停下，竭力平息剧烈的喘息。然后，我们等了一分钟，一起爬到崖边，探头向下望去。
 
@@ -6954,13 +7106,14 @@ But looking down again at the man with the charcoal pan I saw a black head of ha
 And springing to my feet, I took a jump over the edge and came sprawling on top of him. The scoundrel was stooping with his nose close to the pan, and had not time to turn before I lit with a thud on his shoulders, flattening him on the ledge and nearly sending his face on top of the live coal. ’Twas so sudden that, before he could so much as think, my fingers were about his windpipe, and the both of us struggling flat on the brink of the precipice. For he had a bull’s strength, and heaved and kicked, so that I fully looked, next moment, to be flying over the edge into the sea: nor could I loose my grip to get out a pistol, but only held on and worked my fingers in, and thought how he had strangled the mastiff that night on the bowling-green, and vowed to serve him the same if only strength held out.
 
 ===Chinese===
+
 他左手攥着一个小纸包，正拼命朝炭火吹气。我屏住呼吸，能清楚地听见他吹气的声音，却看不到他的脸——他背对着我们，在炭火的映衬下漆黑一团。炭火升起的浓烟呛得我几乎要咳嗽，这时比尔一手按住我的肩膀，另一手指向海上。
 
 我朝那边望去，看见海上有一点小光亮，离岸很近。那是帆船上的提灯，我立刻断定：此刻我开始隐约猜到是怎么回事了。
 
 但我再次低头看那个摆弄炭火的人时，只见他抬起一头黑发，接着露出两张红彤彤的鼓腮帮子，还有一个长满脓疮、横着一道伤疤的鼻梁——所有这些都在炭火的映照下闪闪发光。
 
-"天上的神明啊！"我倒吸一口气，"正是那个嗜血的恶棍卢克·塞特尔（Luke Settle）！"
+「天上的神明啊！」我倒吸一口气，「正是那个嗜血的恶棍卢克·塞特尔（Luke Settle）！」
 
 我一跃而起，纵身跳下崖边，直扑到他身上。这无赖鼻子紧贴着炭盘弯着腰，还没来得及转身，我便砰的一声砸在他肩上，把他压扁在岩台上，差点让他的脸直接扑到燃烧的炭火上。一切发生得太快，他还没来得及反应，我的手指已经掐住了他的喉咙，两人在悬崖边缘扭打成一团。他力气大得像头公牛，又顶又踹，我眼看下一秒就会被他掀下崖去，摔进大海。我无法松手去掏手枪，只能死死掐住，把手指往他喉咙里抠，心里想着他那天夜里在滚木球场勒死大狼狗的样子，暗暗发誓只要我还有力气，也要让他尝尝同样的滋味。
 
@@ -6978,17 +7131,18 @@ I think that till this moment the bully had no idea his assailants were more tha
 “ ’Tis you shall help me, Captain: but let us be clear about the stakes. For you, ’tis life or death: for me, ’tis to regain Mistress Delia, failing which I shoot you here through the head, and topple you into the sea. You are the Knave of trumps, sir, and I play that card: as matters now stand, only the Queen can save you.”
 
 ===Chinese===
+
 可就在他几乎要拧脱脖子挣脱的时候，我听到头顶上几块石头松动滚落，接着比尔·波特里从上面飞扑下来，把我们两个钉在岩台上。
 
 接下来的事很快。不到一分钟，卢克·塞特尔上尉已经仰面朝天，比尔掐住他喉咙的手几乎把他的眼珠挤出来，他嘴巴大张着喘气；我把枪口塞进他牙齿之间；这下他再没有机会了，只得认输，温顺得像只羔羊，任凭比尔用他的皮带反绑双臂，又用他自己的带子捆住双腿。
 
-"好了，"我站在他上方，枪口顶着他的太阳穴，"你和我，塞特尔叛徒先生，有些账该算算清了。先告诉我，你在这儿干什么，德利娅·基利格鲁（Delia Killigrew）小姐在哪儿？"
+「好了，」我站在他上方，枪口顶着他的太阳穴，「你和我，塞特尔叛徒先生，有些账该算算清了。先告诉我，你在这儿干什么，德利娅·基利格鲁（Delia Killigrew）小姐在哪儿？」
 
 我想直到此刻，这恶棍还满以为袭击他的不过是两个偶然路过的康沃尔骑兵。但此刻看见我脸上映着炭火的红光，他脱口骂出一句骇人的亵渎之词，随即语气平静地开口。
 
-"先生们，这场牌局你们赢了，恭喜。天哪！你们手上的牌可真漂亮——就看会不会打了。"
+「先生们，这场牌局你们赢了，恭喜。天哪！你们手上的牌可真漂亮——就看会不会打了。」
 
-"该你帮我了，上尉：不过咱们得把赌注说清楚。对你来说，这是生死攸关；对我，这是救回德利娅小姐。救不回她，我就在这里一枪打穿你的脑袋，把你扔下海去。你现在是那张王牌小丑，先生，我正要打这张牌：眼下的局势，只有王后才能救你。"
+「该你帮我了，上尉：不过咱们得把赌注说清楚。对你来说，这是生死攸关；对我，这是救回德利娅小姐。救不回她，我就在这里一枪打穿你的脑袋，把你扔下海去。你现在是那张王牌小丑，先生，我正要打这张牌：眼下的局势，只有王后才能救你。」
 
 ===Original===
 “Right: but where be King and Ace?”
@@ -7018,31 +7172,32 @@ For answer, he pointed seaward, where the sloop’s lantern lay like a floating 
 “Right, young sir: a very dirty rogue, and a niggardly:﻿—I hate a mean rascal. Well, fearing her second escape from that prison, and being hand in glove with the Parliament men, he gets her on board a sloop bound for the Virginias, just at the time when he knows the Earl of Stamford is to march and crush the Cornishmen. For escort she has the three comrades of mine that I named: and the captain of the sloop (a fellow that asks no questions) has orders to cruise along the coast hereabouts till he gets news of the battle.”
 
 ===Chinese===
-"不错：可国王和王牌在哪儿？"
 
-"国王是那边的康沃尔军队；王牌是我手里的这把手枪。"
+「不错：可国王和王牌在哪儿？」
 
-"你对这局牌理解得很透彻，先生：我打王后。"
+「国王是那边的康沃尔军队；王牌是我手里的这把手枪。」
 
-"她在哪儿？"
+「你对这局牌理解得很透彻，先生：我打王后。」
+
+「她在哪儿？」
 
 他朝海上一指作为回答，帆船的提灯像一颗漂浮的星，落在漆黑的水面上。
 
-"什么！"我喊道，"德利娅小姐在那艘船上！请问谁跟她在一起？"
+「什么！」我喊道，「德利娅小姐在那艘船上！请问谁跟她在一起？」
 
-"嗯，先是黑迪克（Black Dick）——还有鲁本·盖奇斯（Reuben Gedges）——还有杰里·托伊（Jeremy Toy）。"
+「嗯，先是黑迪克（Black Dick）——还有鲁本·盖奇斯（Reuben Gedges）——还有杰里·托伊（Jeremy Toy）。」
 
-"牌堆里剩下的全是小丑——上帝保佑她！"我低声说，目光朝灯光望去，心脏沉重地跳着。"上帝保佑她！"我又说了一遍，转身时瞥见上尉脸上掠过一丝狞笑。
+「牌堆里剩下的全是小丑——上帝保佑她！」我低声说，目光朝灯光望去，心脏沉重地跳着。「上帝保佑她！」我又说了一遍，转身时瞥见上尉脸上掠过一丝狞笑。
 
-"托天之福，"他答道，"你卑微的仆人或许还够格。可我的赏赐是什么？"
+「托天之福，」他答道，「你卑微的仆人或许还够格。可我的赏赐是什么？」
 
-"你的命，"我说，"只要我在康沃尔军官们面前能保住它。"
+「你的命，」我说，「只要我在康沃尔军官们面前能保住它。」
 
-"这很公平：那么听着。这几个月来，这位小姐一直被关在布里斯托尔城堡里。在我们雇主的授意下，我们把她安全无恙地押送回去。这位雇主——"
+「这很公平：那么听着。这几个月来，这位小姐一直被关在布里斯托尔城堡里。在我们雇主的授意下，我们把她安全无恙地押送回去。这位雇主——」
 
-"一个卑鄙的恶棍，你不妨直呼其名——汉尼拔·廷科姆（Hannibal Tingcomb）。"
+「一个卑鄙的恶棍，你不妨直呼其名——汉尼拔·廷科姆（Hannibal Tingcomb）。」
 
-"对，少爷：一个非常卑鄙的恶棍，还吝啬得很——我讨厌这种下作的无赖。嗯，他担心她再次从那座监狱逃走，又跟议会军的人勾结在一起，便把她送上一艘开往弗吉尼亚的单帆船，而他明知斯坦福德伯爵（Earl of Stamford）即将出兵扫荡康沃尔人。押送她的是我刚才提到的那三个同伙：帆船的船长（一个不多嘴多舌的家伙）奉命在这一带沿海巡航，等他得到战役的消息。"
+「对，少爷：一个非常卑鄙的恶棍，还吝啬得很——我讨厌这种下作的无赖。嗯，他担心她再次从那座监狱逃走，又跟议会军的人勾结在一起，便把她送上一艘开往弗吉尼亚的单帆船，而他明知斯坦福德伯爵（Earl of Stamford）即将出兵扫荡康沃尔人。押送她的是我刚才提到的那三个同伙：帆船的船长（一个不多嘴多舌的家伙）奉命在这一带沿海巡航，等他得到战役的消息。」
 
 ===Original===
 “Which you were just now about to give him,” cried I, suddenly enlighten’d.
@@ -7074,33 +7229,34 @@ He caught my drift and laughed softly﻿—
 “Be damn’d, sir, but I begin to love you, for you play the game very proper and soundly. Reuben, Jeremy, and Black Dick alone are in the plot; so why should more escort her? For the skipper and crew have their own business to look after.”
 
 ===Chinese===
-"你刚才正要把消息告诉他，"我恍然大悟，脱口说道。
 
-"又猜对了。这计划可真妙：因为——你明白吗？——如果斯坦福德伯爵一切顺利，国王的法律就会在康沃尔被铲除，廷科姆老爷（带着他的功绩和主张）大可对此嗤之以鼻。所以在那种情况下，德利娅小姐要被押上岸带到他面前，任凭他摆布。但若战局对我们不利——果然如此——她就要随帆船去弗吉尼亚，在那里被卖为奴隶。或者更糟的事也有可能；但我发誓这是最坏的下场了。"
+「你刚才正要把消息告诉他，」我恍然大悟，脱口说道。
 
-"上帝知道这已经够恶毒了，"我说，几乎忍不住要打穿他的脑袋。"所以你得跟着伯爵的军队，负责发信号。信号是什么？"一个迅速的决定已在我脑海中成形，我正在盘算如何付诸实施。
+「又猜对了。这计划可真妙：因为——你明白吗？——如果斯坦福德伯爵一切顺利，国王的法律就会在康沃尔被铲除，廷科姆老爷（带着他的功绩和主张）大可对此嗤之以鼻。所以在那种情况下，德利娅小姐要被押上岸带到他面前，任凭他摆布。但若战局对我们不利——果然如此——她就要随帆船去弗吉尼亚，在那里被卖为奴隶。或者更糟的事也有可能；但我发誓这是最坏的下场了。」
 
-"赢了就发绿光；输了就发红光，警告帆船离开。"
+「上帝知道这已经够恶毒了，」我说，几乎忍不住要打穿他的脑袋。「所以你得跟着伯爵的军队，负责发信号。信号是什么？」一个迅速的决定已在我脑海中成形，我正在盘算如何付诸实施。
+
+「赢了就发绿光；输了就发红光，警告帆船离开。」
 
 我捡起他被我扑倒时从手里掉落的纸包。纸包已经散了，一种棕色的粉末从里面漏出来，撒在岩台上。
 
-"这是发红光用的——撒在燃烧的炭火上，对吗？"
+「这是发红光用的——撒在燃烧的炭火上，对吗？」
 
 那家伙点了点头。与此同时，比尔（他至今一句话没说，当然什么也没听懂）把另一个纸包塞进我手里——那是他从岩石角落里捡到的。
 
-"现在告诉我——万一叛军赢了，要在哪儿登陆？"
+「现在告诉我——万一叛军赢了，要在哪儿登陆？」
 
-"就在下面那个小海湾——有路下去的地方。"
+「就在下面那个小海湾——有路下去的地方。」
 
-"对，就是那辆马车停着的那条路。"
+「对，就是那辆马车停着的那条路。」
 
 卢克·塞特尔上尉眨了眨眼睛，但过了一会儿还是点了头。
 
-"会有多少人押送她？"
+「会有多少人押送她？」
 
 他听出了我的意思，轻轻一笑——
 
-"天哪，先生，我开始喜欢你了，因为你把这局牌打得又规矩又漂亮。鲁本、杰里和黑迪克三人才参与了这事；何必再派更多人押送她？船长和船员还有自己的事要忙呢。"
+「天哪，先生，我开始喜欢你了，因为你把这局牌打得又规矩又漂亮。鲁本、杰里和黑迪克三人才参与了这事；何必再派更多人押送她？船长和船员还有自己的事要忙呢。」
 
 ===Original===
 “Then, Master Settle, though it be a sore trial to you, those three Knaves you must give me, or I play my Ace,” and I pressed the ring of my pistol sharply against his ear as a reminder.
@@ -7124,15 +7280,16 @@ It was composed of tiny crystals, yellow and flaky: and holding it, for a moment
 So taking heart, I tore the packet wide, and shook out the powder on the coals.
 
 ===Chinese===
-"那么，塞特尔先生，尽管这对你来说是个痛苦的考验，你必须把那三个小丑交给我，否则我就打出王牌。"我把手枪的铁环狠狠顶在他耳朵上作为提醒。
 
-"全心全意，少爷，他们归你了，"他爽快地说。
+「那么，塞特尔先生，尽管这对你来说是个痛苦的考验，你必须把那三个小丑交给我，否则我就打出王牌。」我把手枪的铁环狠狠顶在他耳朵上作为提醒。
 
-"这就是所谓'盗亦有道'啊，"我想，"你出卖同伴就像你出卖国王一样痛快。"但我只说了一句："要是你敢叫唤，或者吐出一个字去警告他们——"
+「全心全意，少爷，他们归你了，」他爽快地说。
+
+「这就是所谓『盗亦有道』啊，」我想，「你出卖同伴就像你出卖国王一样痛快。」但我只说了一句：「要是你敢叫唤，或者吐出一个字去警告他们——」
 
 我的话还没说完，比尔·波特里就用他那洪钟般的声音插嘴道——
 
-"杰克，按说呢，我也是个幽默人。可坐在这儿，左思右想，我就用我那聋哑人的腔调说：'既然你图的是乐子，干嘛不一枪崩了这丑八怪？'再等更丑的来这鸟不拉屎的地方，纯属多余。"
+「杰克，按说呢，我也是个幽默人。可坐在这儿，左思右想，我就用我那聋哑人的腔调说：『既然你图的是乐子，干嘛不一枪崩了这丑八怪？』再等更丑的来这鸟不拉屎的地方，纯属多余。」
 
 跟比尔解释清楚眼下怎么回事，我实在没把握；可他自己倒给我找到了办法。因为这里的岩石是一种板岩，很硬，但有层理；他找到两块，一大一小，递给我，嚷嚷着说让我用这来写字。于是我把手枪交给他，凑合着在上面潦草地刻了几行字。看到他读时眼睛闪闪发亮，我站起身来。
 
@@ -7140,7 +7297,7 @@ So taking heart, I tore the packet wide, and shook out the powder on the coals.
 
 那是些细小的黄色片状结晶；握着它，我心头突然涌起一阵可怕的恐惧——这会不会是警告帆船撤离的信号？我看了上尉一眼；他立刻读懂了我的心思。
 
-"别怕，少爷：我可不是那种为这帮乌合之众卖命的英雄。快动手吧，你那聋朋友摆弄手枪的样子可真够呛。"
+「别怕，少爷：我可不是那种为这帮乌合之众卖命的英雄。快动手吧，你那聋朋友摆弄手枪的样子可真够呛。」
 
 我鼓起勇气，撕开纸包，把粉末撒在炭火上。
 
@@ -7160,6 +7317,7 @@ Hardly were we thus disposed, before I heard the sound of a boat grounding on th
 “Ahoy, Dick! Ahoy, Reuben Gedges!”
 
 ===Chinese===
+
 刹那间，一股浓密呛人的蒸气喷涌而出，接着是一道鲜艳的绿焰，将岩石、天空和我们的脸照成一片惨白的辉光。这诡异的光芒至少持续了两分钟。它一熄灭，烟雾散去，我便朝海上望去。
 
 帆船上的提灯在回应信号。它被举起又放下三次；接着，在寂静中，我听见了人声呼喊，不久便是桨叶规律拍水的声音。
@@ -7172,7 +7330,7 @@ Hardly were we thus disposed, before I heard the sound of a boat grounding on th
 
 我们刚布置好，就听见下方海滩上小船靠岸的声音，接着是低语声；然后是脚步踩在卵石上的沙沙声。我命令俘虏喊话，他很爽快地照做了。
 
-"喂，迪克！喂，鲁本·盖奇斯！"
+「喂，迪克！喂，鲁本·盖奇斯！」
 
 ===Original===
 In a moment or two came the answer﻿—
@@ -7200,29 +7358,30 @@ Sure enough, after him there came in view two stooping forms that bore my dear m
 “Well met, Captain!” said the fellow with the lantern﻿—Reuben Gedges﻿—stepping forward; “Give us your hand!”
 
 ===Chinese===
+
 片刻之后传来应答——
 
-"喂，在这儿呢，上尉——我们在这儿！"
+「喂，在这儿呢，上尉——我们在这儿！」
 
-"把货带过来！"在我的示意下，塞特尔上尉高声喊道。
+「把货带过来！」在我的示意下，塞特尔上尉高声喊道。
 
-"你在哪儿？"
+「你在哪儿？」
 
-"在路上，这边——等着！"
+「在路上，这边——等着！」
 
-"那就等一分钟——等一分钟，上尉！"
+「那就等一分钟——等一分钟，上尉！」
 
-我听见小船撑开了，几声"晚安"传来，接着（带着温柔的痛楚）我听见德利娅哀求的声音。我猜她是求水手们把她送回帆船去，别把她丢给这些恶棍。随之而来的是几声粗暴的咒骂、一阵短暂的扭打，最后，在退去的小船的桨声之上，传来了沉重的脚步踩在路上的声响。
+我听见小船撑开了，几声「晚安」传来，接着（带着温柔的痛楚）我听见德利娅哀求的声音。我猜她是求水手们把她送回帆船去，别把她丢给这些恶棍。随之而来的是几声粗暴的咒骂、一阵短暂的扭打，最后，在退去的小船的桨声之上，传来了沉重的脚步踩在路上的声响。
 
 德利娅的声音让我血脉偾张，我费了好大劲才克制住自己没从灌木丛后冲出来。但我还有足够的理智检查手枪的火药，又让上尉再喊一声。他喊了之后，路前方亮起一盏灯，一个提着提灯的男子从拐角处走了出来。
 
-"没法再快了，上尉，"他喊道，"那婆娘挣扎得厉害，迪克和杰里两个人都按不住她。"
+「没法再快了，上尉，」他喊道，「那婆娘挣扎得厉害，迪克和杰里两个人都按不住她。」
 
 果然，在他身后出现了两个弯着腰的人影，他们扛着我心爱的姑娘——一个扛着脚，一个扛着肩。我咬牙切齿地看着，因为她痛苦地扭动着。他们继续走来，离我们不到十步了；这时，那个叛徒卢克·塞特尔从我们的灌木丛后面站了起来。
 
-"把她放这儿，伙计们，"他说，"把她漂亮的脚踝绑上。"
+「把她放这儿，伙计们，」他说，「把她漂亮的脚踝绑上。」
 
-"幸会，上尉！"提灯的那个家伙——鲁本·盖奇斯——走上前说；"拉兄弟一把！"
+「幸会，上尉！」提灯的那个家伙——鲁本·盖奇斯——走上前说；「拉兄弟一把！」
 
 ===Original===
 He was holding out his own, when I sprang up, set the pistol close to his chest, and fired. His scream mingled with the roar of it, and dropping the lantern, he threw up his hands and tumbled in a heap. At the same moment, out went the light, and the other rascals, dropping Delia, turn’d to run, crying, “Sold﻿—sold!”
@@ -7242,15 +7401,22 @@ But now I caught the sound of galloping on the road above, and shouts, and then 
 “Honest men and rebels together,” I answered; “but light the lantern that you will find handy by, and you shall know one from t’other.”
 
 ===Chinese===
-他正伸出手来，我猛然跃起，把枪口抵住他胸口，扣动了扳机。他的惨叫和枪声混在一起，提灯脱手落地，他双手高举，扑通一声栽倒。与此同时灯光熄灭，另外两个恶棍丢下德利娅转身就跑，喊着："中计了——中计了！"
 
-但比尔的吼声紧跟着在他们身后响起，接着是一记震耳欲聋的猛击，差点把黑迪克的胳膊从肩膀上卸下来；同一瞬间，我扑到托伊先生的衣领上，把他摁倒在尘土里。我跪在他胸口，剑尖顶着他的喉咙，抽空瞥了比尔一眼，他在黑暗中似乎正坐在他那被打残的对手的脑袋上。接着，我感到有人碰了碰我的肩膀，一张熟悉的脸凑到我眼前。
+他正伸出手来，我猛然跃起，把枪口抵住他胸口，扣动了扳机。他的惨叫和枪声混在一起，提灯脱手落地，他双手高举，扑通一声栽倒。
 
-"是杰克吗——我亲爱的杰克？"
+与此同时灯光熄灭，另外两个恶棍丢下德利娅转身就跑，喊着：「中计了——中计了！」
 
-"当然是我，"我说，"只要你伸出手来，我就吻它，虽然我正忙着对付这无赖。"
+但比尔的吼声紧跟着在他们身后响起，接着是一记震耳欲聋的猛击，差点把黑迪克的胳膊从肩膀上卸下来；同一瞬间，我扑到托伊先生的衣领上，把他摁倒在尘土里。
 
-"不，杰克，我来亲你的脸颊——就这样！好孩子，我好害怕，却又高兴得想笑！"
+我跪在他胸口，剑尖顶着他的喉咙，抽空瞥了比尔一眼，他在黑暗中似乎正坐在他那被打残的对手的脑袋上。
+
+接着，我感到有人碰了碰我的肩膀，一张熟悉的脸凑到我眼前。
+
+「是杰克吗——我亲爱的杰克？」
+
+「当然是我，」我说，「只要你伸出手来，我就吻它，虽然我正忙着对付这无赖。」
+
+「不，杰克，我来亲你的脸颊——就这样！好孩子，我好害怕，却又高兴得想笑！」
 
 ===Original===
 But now I caught the sound of galloping on the road above, and shouts, and then more galloping; and down came a troop of horsemen that were like to have ridden over us, had I not shouted lustily.
@@ -7270,19 +7436,20 @@ I look’d at the Captain, who in the light of the lantern blink’d again. “T
 But hereupon the word was given, and we started up the hill, I walking by Delia’s stirrup and listening to her talk as if we had never been parted﻿—yet with a tenderer joy, having by loss of it learn’d to appraise my happiness aright.
 
 ===Chinese===
+
 这时我听见路上方传来马蹄声、呼喊声，接着又是更多马蹄声；一队骑兵疾驰而下，若不是我拼命大喊，他们几乎要从我们身上踏过去。
 
-"这他妈的是谁？"领头的人勒住马，厉声喝问。
+「这他妈的是谁？」领头的人勒住马，厉声喝问。
 
-"老实人和叛军都在这儿，"我答道，"不过你把那边手边的提灯点上，就能分清谁是谁了。"
+「老实人和叛军都在这儿，」我答道，「不过你把那边手边的提灯点上，就能分清谁是谁了。」
 
 等提灯找到并点亮时，约翰·迪格比上校的龙骑兵已有十几人围在我们身边；两个恶棍还没捆好，又来了五六个人，押着塞特尔上尉——他第一下挨打就撒腿跑了，手脚绑着还往山上爬，被逮住时正想翻上莫莉的背。于是他、黑迪克和杰里·托伊都被捆了起来；鲁本·盖奇斯我们丢在路上，权当死人了。然而他没死成（虽然肺部被射穿），居然活了下来——天知道怎么活下来的；而且我有幸在先王陛下最蒙福的复辟第二年，在泰伯恩（Tyburn）刑场亲眼看见他因拦劫索尔兹伯里主教的马车、抢劫主教本人并加以凌辱的罪行被绞死。
 
 但我们准备动身时，我正扶德利娅在莫莉背上坐稳，比尔跑过来在我耳边吼道——
 
-"那边树篱下还拴着一匹马，要是需要的话"——他指着我们最初发现塞特尔上尉的那块田地——"毛色黑黢黢的，挽具像是从马车上拆下来的。"
+「那边树篱下还拴着一匹马，要是需要的话」——他指着我们最初发现塞特尔上尉的那块田地——「毛色黑黢黢的，挽具像是从马车上拆下来的。」
 
-我看了上尉一眼，他在提灯光下又眨了眨眼。"你这嗜血的恶棍！"我低声骂道，因为我终于读懂了路边那辆马车的悲剧，明白了塞特尔先生是如何为自己逃跑备好坐骑的。
+我看了上尉一眼，他在提灯光下又眨了眨眼。「你这嗜血的恶棍！」我低声骂道，因为我终于读懂了路边那辆马车的悲剧，明白了塞特尔先生是如何为自己逃跑备好坐骑的。
 
 号令一下，我们便朝山上进发，我走在德利娅的马镫旁，听她说话，仿佛我们从未分离过——只是喜悦中多了一份更温柔的滋味，因为曾经历过失去，我才学会了正确地估量我的幸福。
 
@@ -7628,6 +7795,7 @@ The warm arms loosen’d: the head sank back upon my lap.
 I look’d up. There was a shadow across the entrance, blotting out the star of night. ’Twas Delia, leaning there and listening.
 
 ===Chinese===
+
 夜色渐深；西边的星辰清晰起来，在我们的藏身处对面闪烁；我们仍坐在那里，一小时又一小时，沉默、恼怒，等着琼恩回来。德利娅坐在洞口，手托着下巴，仰望天宇，一次也不曾转向我；我在更里面，双臂交叉，对自己和整个世界怒火中烧，却又被一种令人作呕的恐惧攫住——琼恩再也不会回来了。
 
 时间点滴流逝，这恐惧愈来愈烈。但大约十点钟时，我听见草地上响起脚步声。我冲出去。是琼恩，牵着莫莉的辔头。她步履疲惫，将母马留在洞口，跟着我进了洞。我环顾四周，发现德利娅已悄然离去。
@@ -7644,7 +7812,7 @@ I look’d up. There was a shadow across the entrance, blotting out the star of 
 
 「死了？」
 
-「死了——最后两个每人脑袋上挨了一枪。哦，痛快！亲爱的——扶住我的头——对，就这样捧在手里。阿尔茜说：'穿上他脱下的破衣服，' '对着镜子，念九十遍"来吧，真汉子！（Come, true man!）"'我生怕数乱了；但还没念到五十遍，就听见你的脚步声了——再抱紧些，杰克。」
+「死了——最后两个每人脑袋上挨了一枪。哦，痛快！亲爱的——扶住我的头——对，就这样捧在手里。阿尔茜说：'穿上他脱下的破衣服，' '对着镜子，念九十九遍『来吧，真汉子！（Come, true man!）』'我生怕数乱了；但还没念到五十遍，就听见你的脚步声了——再抱紧些，杰克。」
 
 「可是琼恩，你说这些人死了？」
 

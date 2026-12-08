@@ -80,9 +80,10 @@ He sighed, a quick, short, wistful sigh, and said very gently:
 “I know, I know,” he said with a slight frown of self-reproach. “La! but I don’t deserve your solicitude. Heavens know what a brute I was for years, whilst I neglected you, and ignored the noble devotion which I, alas! do even now so little to deserve.”
 
 ===Chinese===
+
 他叹了一声——短促的一声轻叹，带着怅惘——然后柔声说道：
 
-「我知道你煎熬来着，亲爱的，难就难在这里。我知道你日夜悬心，所以那桩差事我不得不办得该死的快，免得叫你提心吊胆太久。……再说，如今我又不能把福弗克斯从他那位年轻太太身边拽走，托尼和其余几位又是那么慢腾腾的。」
+「我知道你煎熬来着，亲爱的，难就难在这里。我知道你日夜悬心，所以那桩差事我不得不办得该死的快，免得叫你提心吊胆太久。……再说，如今我又不能把福法克斯从他那位年轻太太身边拽走，托尼和其余几位又是那么慢腾腾的。」
 
 「珀西！」她又一次唤道，语气温存而恳切。
 

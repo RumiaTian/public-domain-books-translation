@@ -108,9 +108,10 @@ But it was the joint characteristic of all these men who had turned France into 
 At this very moment Collot d’Herbois and Chauvelin would with utmost satisfaction have denounced, one the other, to the tender mercies of the Public Prosecutor. Collot made no secret of his hatred for Chauvelin, and the latter disguised it but thinly under the veneer of contemptuous indifference.
 
 ===Chinese===
+
 便是此刻，科洛·德埃尔布瓦懒散地瘫在他跟前，两条溅满泥浆的腿直挺挺伸着，领口和腕口的衬衣已见可疑的脏色，一股劣等烟草和隔夜酸酒的气味弥漫了他整个人——这位讲究得多的场面人物、这位曾在伦敦与布莱顿（Brighton）的纨绔子弟丛中周旋过的绅士，对这份强加于人的逼仄亲近，不由得直皱眉缩身。
 
-可是，这班把法兰西变成一座大屠场、大藏尸窟的人物，倒共有一样脾性：他们彼此惧怕、彼此仇恨，那份全心全意，比他们恨那些被自己送上断头台的贵族和所谓叛徒，还有过之而无不及。据说勒邦（Lebon）公民曾把剑尖浸进断头台淌下的血泊里，一面高呼：「我是何等爱这叛徒淌出的血啊！（Comme je l’aime ce sang coulé de traître!）」可是他也好，科洛也好，丹东也好，罗伯斯庇尔也好——其实他们哪一个都一样——若是见着哪一位同僚的血，那才更要欢天喜地呢。
+可是，这班把法兰西变成一座大屠场、大藏尸窟的人物，倒共有一样脾性：他们彼此惧怕、彼此仇恨，那份全心全意，比他们恨那些被自己送上断头台的贵族和所谓叛徒，还有过之而无不及。据说勒邦（Lebon）公民曾把剑尖浸进断头台淌下的血泊里，一面高呼：「我是何等爱这叛徒淌出的血啊！（Comme je l』aime ce sang coulé de traître!）」可是他也好，科洛也好，丹东也好，罗伯斯庇尔也好——其实他们哪一个都一样——若是见着哪一位同僚的血，那才更要欢天喜地呢。
 
 就在此刻，科洛·德埃尔布瓦和肖夫兰这两人，个个都巴不得把对方扭送到公诉人的「慈悲」跟前，去讨一份最大的称心。科洛对肖夫兰的憎恨毫不掩饰；肖夫兰的憎恨呢，也不过罩着一层轻蔑淡漠的薄漆，遮得敷衍了事。
 
@@ -120,7 +121,8 @@ At this very moment Collot d’Herbois and Chauvelin would with utmost satisfact
 “And think you, Citizen Collot,” rejoined Chauvelin with a shrug of the shoulders, “that France would be rid of all English adventurers by the summary death of this one man?”
 
 ===Chinese===
-「至于那个该死的英国人，」科洛略停了停，又狠狠咒骂一声，接着说道，「倘若我有造化落在他身上，我当场就一枪崩了他，像崩一条疯狗，叫法兰西从此永远甩脱这个可恶的奸细。」
+
+「至于那个该死的英国人，」科洛略停了停，又狠狠咒骂一声，接着说道，「倘若我有造化逮住他，我当场就一枪崩了他，像崩一条疯狗，叫法兰西从此永远甩脱这个可恶的奸细。」
 
 「您倒想想，科洛公民，」肖夫兰耸了耸肩回敬道，「处决了这一个人，法兰西就能甩脱所有的英国冒险家么？」
 
@@ -268,6 +270,7 @@ A long, sarcastic laugh broke from Chauvelin’s parted lips.
 “Spare him?﻿—spare the Scarlet Pimpernel!﻿ ﻿…” he ejaculated. “Nay, Citizen, you need have no fear of that. But believe me, I have schemes in my head by which the man whom we all hate will be more truly destroyed than your guillotine could ever accomplish: schemes, whereby the hero who is now worshipped in England as a demigod will suddenly become an object of loathing and of contempt.﻿ ﻿… Ah! I see you understand me now﻿ ﻿… I wish to so cover him with ridicule that the very name of the small wayside flower will become a term of derision and of scorn. Only then shall we be rid of these pestilential English spies, only then will the entire League of the Scarlet Pimpernel become a thing of the past when its whilom leader, now thought akin to a god, will have found refuge in a suicide’s grave, from the withering contempt of the entire world.”
 
 ===Chinese===
+
 肖夫兰唇齿间迸出一阵长长的讥诮的笑。
 
 「饶了他？——饶了猩红石榴红！……」他冲口而出。「不，公民，这个您尽可放心。可是请相信我：我脑子里备着好些计策，凭着它们，咱们大伙儿恨的这个男人，将被毁得比您的断头台所能办到的更彻底：凭着它们，那位如今在英国受着半神般香火供奉的英雄，转眼之间就会变成一件人人憎恶、个个鄙夷的东西。……啊！我瞧您这会儿懂了……我要叫他身上糊满讥诮，叫那朵小小路旁野花的名字本身，从此变成嘲弄与蔑视的字眼。只有到那时，咱们才能除净这些瘟疫般的英国奸细；只有到那时——等那位旧日的首领、如今被奉若神明的人物，在全世界的冷眼下，到一座自戕者的坟墓里寻了庇身之所——整个猩红石榴红同盟，才会成为一段陈迹。」

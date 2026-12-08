@@ -4,7 +4,8 @@
 On Monday, Hugh, Poss, and Binjie had to go out to an outlying paddock to draft a lot of station-sheep from a mob of travelling-sheep. As this meant a long, hard job, the three breakfasted by candlelight—a good old fashion, this, but rather forgotten lately—and Blake also turned out for early breakfast, as he wanted to get his drive to Tarrong over while the weather was cool. Of the womenfolk, Ellen alone was up, boiling eggs, and making tea on a spirit-lamp; laughing and chattering meanwhile, and keeping them all amused; while outside in the frosty dawn, the stable boy shivered as he tightened the girths round the ribs of three very touchy horses. Poss and Binjie were each riding a station horse to "take the flashness out of him," and Binjie's horse tried to buck him off, but might as well have tried to shed his own skin; so he bolted instead, and disappeared with a snort and a rattle of hoofs over the hill. The others followed, with their horses very much inclined to go through the same performance.
 
 ===Chinese===
-星期一这天，休、波斯·戈登（Poss Gordon）和宾吉·戈登（Binjie Gordon）要到远处一块围场去，从一群过路羊中挑出一批牧场（station）的羊。这活儿又长又苦，三人点着蜡烛吃早饭——这老规矩挺好，只是近来被遗忘了——布莱克（Blake）也早早起来吃早饭，他想趁天凉快赶车去塔龙（Tarrong）。女人里只有埃伦·哈里奥特（Ellen Harriott）起来了，煮着鸡蛋，用酒精灯烧水沏茶；一边笑闹着闲聊，逗大家开心；而在外面霜冻的黎明中，马厩小厮哆嗦着给三匹脾气暴躁的马勒紧肋下的肚带。波斯和宾吉各骑一匹牧场的马，要"杀杀它的嚣张劲儿"，宾吉的马试图把他颠下马来，但那劲头跟想蜕自己的皮一样白搭；于是它干脆撒腿就跑，喷着响鼻、蹄声得得地翻过山头不见了。其他人也跟了上去，他们的马同样跃跃欲试，很想如法炮制。
+
+星期一这天，休、波斯·亨特（Poss Hunter）和宾吉·亨特（Binjie Hunter）要到远处一块围场去，从一群过路羊中挑出一批牧场（station）的羊。这活儿又长又苦，三人点着蜡烛吃早饭——这老规矩挺好，只是近来被遗忘了——布莱克（Blake）也早早起来吃早饭，他想趁天凉快赶车去塔龙（Tarrong）。女人里只有埃伦·哈里奥特（Ellen Harriott）起来了，煮着鸡蛋，用酒精灯烧水沏茶；一边笑闹着闲聊，逗大家开心；而在外面霜冻的黎明中，马厩小厮哆嗦着给三匹脾气暴躁的马勒紧肋下的肚带。波斯和宾吉各骑一匹牧场的马，要「杀杀它的嚣张劲儿」，宾吉的马试图把他颠下马来，但那劲头跟想蜕自己的皮一样白搭；于是它干脆撒腿就跑，喷着响鼻、蹄声得得地翻过山头不见了。其他人也跟了上去，他们的马同样跃跃欲试，很想如法炮制。
 
 ===Original===
 After they had gone, Ellen Harriott and Blake were left alone in the breakfast-room. Outside, the heedless horse-boy was harnessing Blake's ponies; but inside no one but themselves was awake, and as he finished his breakfast, Ellen stepped up to the table and blew out the two candles, leaving the room in semidarkness. She caught his hand, and he drew her to him. It was what she had been waiting for all night. She had pictured a parting, which was to be such sweet sorrow. Blake had also pictured it to himself, but in quite a different way.
@@ -16,11 +17,12 @@ He stroked her hair for a while in silence, and then, with a laugh, said, "We'll
 She hardly knew what he meant. Having lived so long in a fool's paradise, she could not realise that her world was coming down about her ears.
 
 ===Chinese===
+
 他们走后，埃伦·哈里奥特和布莱克单独留在了早餐室里。外面，漫不经心的马倌正在套布莱克的矮种马；里面只有他们两个醒着。他吃完早饭，埃伦走到桌前吹灭了两根蜡烛，房间陷入半明半暗之中。她拉住他的手，他把她拉到怀里。这是她整晚都在期盼的时刻。她曾想象离别时该是多么甜蜜的忧伤。布莱克也想象过这一刻，但滋味完全不同。
 
 他决心了结这段婚约——或者叫纠葛，随你怎么称呼——然而机会来了，他几乎又推迟了；但一想到如果他的财务被查出来会带来怎样的暴露和耻辱，他就被推着往前走了。
 
-他默默地抚摸了一会儿她的头发，然后笑着说："你知道，我们得停止这种事了；会让人说闲话的，那可不行。"
+他默默地抚摸了一会儿她的头发，然后笑着说：「你知道，我们得停止这种事了；会让人说闲话的，那可不行。」
 
 她几乎不明白他在说什么。在愚人的天堂里住了这么久，她无法意识到自己的世界正在崩塌。
 
@@ -42,21 +44,22 @@ It seemed almost incredible to her that a man could so throw up the fight; and t
 "It is not because Miss Grant has come that you do this?"
 
 ===Chinese===
-"以后我们得规矩些，"他说。"我最近运气坏得邪门，幸好我们之间从来没有正式订过婚约。那也只会不了了之。"
+
+「以后我们得规矩些，」他说。「我最近运气坏得邪门，幸好我们之间从来没有正式订过婚约。那也只会不了了之。」
 
 她往后退了一步，惊恐地看着他。他对她有着巨大的控制力——这个高大、专横的男人，她一直当作自己的爱人；她无法相信一点金钱上的困难真能让他变心。她相信他有能力克服任何困难，包括养活她和他自己。
 
-"可是，加文（Gavan），"她说，"我做错了什么？"
+「可是，加文（Gavan），」她说，「我做错了什么？」
 
-"做错了什么，小姑娘？你什么也没做错。全是我的错。我最近对什么都灰心了，如果我们继续假装订婚，只会害了你。不会有什么结果的。"
+「做错了什么，小姑娘？你什么也没做错。全是我的错。我最近对什么都灰心了，如果我们继续假装订婚，只会害了你。不会有什么结果的。」
 
-"为什么不能？为什么我们不能等？"
+「为什么不能？为什么我们不能等？」
 
-"等！一辈子困在塔龙，跟这些人混在一起，欠一屁股债！不，小妇人，等我把事情处理干净，我就离开这里，恐怕我们再也不会见面了。我把这里搞得一团糟，要去别的地方重新开始。"
+「等！一辈子困在塔龙，跟这些人混在一起，欠一屁股债！不，小妇人，等我把事情处理干净，我就离开这里，恐怕我们再也不会见面了。我把这里搞得一团糟，要去别的地方重新开始。」
 
 一个男人竟然就这样放弃了抗争，在她看来几乎不可思议；然后一个念头闪过她的脑海。
 
-"不是因为格兰特小姐来了你才这样做的吧？"
+「不是因为格兰特小姐来了你才这样做的吧？」
 
 ===Original===
 He laughed with a well-simulated indifference.
@@ -74,19 +77,20 @@ His face darkened, and he began to speak, but she stopped him, and went on in a 
 "No, don't interrupt me. It is the last talk together we shall have. I suppose I can go governessing, or nursing, to the end of the chapter. It seems a dreary outlook, doesn't it? Now go, and remember that I do not forgive easily. I had built such castles, Gavan, and now—" She slipped quietly from the room, and was gone.
 
 ===Chinese===
+
 他装出一副满不在乎的样子笑了笑。
 
-"格兰特小姐！"他说。"我只见过她两次——那天在马车上和昨晚。"
+「格兰特小姐！」他说。「我只见过她两次——那天在马车上和昨晚。」
 
 她似乎在琢磨这个问题，仍然握着他的手，仰望着他的脸。房间里更亮了些，传来一些动静，像是家里有人醒了。
 
-"所以我们只能说'再见'了，"她说，"就因为你缺钱。加文，如果你告诉我你是厌倦了我、要去追那个姑娘，我反倒会更看得起你。我想我至少还能尊重你；但拿'养不起'当借口溜掉——"
+「所以我们只能说'再见'了，」她说，「就因为你缺钱。加文，如果你告诉我你是厌倦了我、要去追那个姑娘，我反倒会更看得起你。我想我至少还能尊重你；但拿'养不起'当借口溜掉——」
 
-他的脸色阴沉下来，刚要开口，她打断了他，用一种无悲无喜的语调继续说。"有人来了，"她说，"我们得说再见了；既然你希望如此，那*就*是'再见'。但我不是小孩子，不会朝三暮四，所以我不会承诺忘记。而且我觉得你对我太坏了，所以也不会承诺原谅。我曾一心一意对你，加文。你对我来说——算了，说了也没用。我大概是应该温顺柔弱，然后——"
+他的脸色阴沉下来，刚要开口，她打断了他，用一种无悲无喜的语调继续说。「有人来了，」她说，「我们得说再见了；既然你希望如此，那*就*是'再见'。但我不是小孩子，不会朝三暮四，所以我不会承诺忘记。而且我觉得你对我太坏了，所以也不会承诺原谅。我曾一心一意对你，加文。你对我来说——算了，说了也没用。我大概是应该温顺柔弱，然后——」
 
-"但是，埃伦——"
+「但是，埃伦——」
 
-"不，别打断我。这是我们最后一次谈话了。我想我可以去当家庭教师，或者当护士，一直到老。前景看起来挺凄凉的，不是吗？现在走吧，记住我这个人不太容易原谅。我曾建起那么多空中楼阁，加文，而现在——"她悄无声息地从房间里溜了出去。
+「不，别打断我。这是我们最后一次谈话了。我想我可以去当家庭教师，或者当护士，一直到老。前景看起来挺凄凉的，不是吗？现在走吧，记住我这个人不太容易原谅。我曾建起那么多空中楼阁，加文，而现在——」她悄无声息地从房间里溜了出去。
 
 ===Original===
 Gavan Blake drove home, feeling a trifle uneasy. He had expected some sort of outburst, but the curious way in which she had taken it rather nonplussed him.
@@ -96,8 +100,9 @@ Gavan Blake drove home, feeling a trifle uneasy. He had expected some sort of ou
 And feeling that if not "on with the new love," he was, at any rate, satisfactorily "off with the old," Blake drove his spanking ponies off to Tarrong, while Ellen Harriott went about her household work with a face as inscrutable and calm as though no stone had ruffled the millpond of her existence.
 
 ===Chinese===
+
 加文·布莱克驱车回家，心里有些不安。他本以为她会发作一番，但她那种奇特的反应方式倒让他不知所措了。
 
-"她总不至于拿刀子捅自己吧，"他暗自思忖。"她就是爱做些出人意料的事。反正她自尊心那么强，不会到处说的——而且这事早晚得了结。"
+「她总不至于拿刀子捅自己吧，」他暗自思忖。「她就是爱做些出人意料的事。反正她自尊心那么强，不会到处说的——而且这事早晚得了结。」
 
-觉得自己虽然没有"迎新"，至少已经"送旧"得干脆利落，布莱克赶着他那几匹精神抖擞的矮种马去了塔龙，而埃伦·哈里奥特继续做着她的家务，脸上的表情深不可测、平静如常，仿佛没有任何石子曾搅动过她生命中的那池静水。
+觉得自己虽然没有「迎新」，至少已经「送旧」得干脆利落，布莱克赶着他那几匹精神抖擞的矮种马去了塔龙，而埃伦·哈里奥特继续做着她的家务，脸上的表情深不可测、平静如常，仿佛没有任何石子曾搅动过她生命中的那池静水。

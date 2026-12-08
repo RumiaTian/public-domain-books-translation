@@ -1,6 +1,6 @@
 ## X A Prince of Darkness / X 黑暗亲王
 
-### I / 一
+### I / I
 
 ===Original===
 Gilda had seen her father dragged away from her side without a tear. Whatever tremor of apprehension made her heart quiver after she had seen the last of him, she would not allow these two men to see.
@@ -35,7 +35,7 @@ Oh, she understood his vehemence now! No longer could she smile at his fretfulne
 啊，如今她懂得他的激烈了！再不能对他的烦躁付之一笑了。此时此刻，她自己也被一种狂放的情绪攫住了，如遭风暴颠簸，心魂激荡；她的灵魂整个在为他呼号。而她恨——是的，恨得那样烈，连她自己都难以估量——恨这个她明知是他死敌的男人。
 
 
-### II / 二
+### II / II
 
 ===Original===
 “Sit down, sister; you are overwrought.”
@@ -64,7 +64,7 @@ After which he sat down once more beside the long centre table, at some little d
 说罢，他又在长条案桌旁坐下，离她稍有一段距离，却安排得烛光恰恰照在她娟秀的身姿上——丝绒椅的映衬下，那身影优雅而端庄，他自己的脸则隐在暗处。尼古拉斯心神不宁、坐立不安，在屋里来回踱着步子。
 
 
-### III / 三
+### III / III
 
 ===Original===
 “Allow me, mejuffrouw,” Stoutenburg began coolly after awhile, “to tender you my sincere regrets for the violence to which necessity alone compelled me to subject the burgomaster; a worthy man, for whom, believe me, I entertain naught but sincere regard.”
@@ -236,7 +236,7 @@ It is an undoubted fact that even the closest scrutiny of contemporary chronicle
 
 即便以最严密的目光翻检同时代的编年史，也未能在这人的品性里发掘出一星半点可赎之处，这是确凿无疑的事实；奥尔登巴内费尔特（Olden Barneveldt）家族最坚定的拥趸，能为斯托滕贝格的罪孽开脱的，也只有这一件事：他的整个灵魂，早被他父亲与长兄那场司法谋杀扭坏了，也被他自身随之而来的苦难、和他那不幸的母亲的苦难扭坏了。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 “You will, I hope, mejuffrouw, give me the credit of having tried to break this sad news to you as gently as I could.”
@@ -358,11 +358,12 @@ Stoutenburg’s harsh, forced laugh broke in upon her wrath.
 “I pray God, my lord, that I be not polluted by as much as a thought from you!”
 
 ===Chinese===
+
 「今天，」她反唇相讥，霍然起身，傲然面对着他，义愤得光彩照人，「他瞎了眼，不在跟前，无能为力了，您是想这么说吧，说他护不住我不受您的毒手！你这卑劣鬼祟的癞皮狗！」
 
 斯托滕贝格那阵刺耳的、挤出来的大笑，打断了她的怒火。
 
-「啊！」他轻快地喊了一声。「你这小火爆性子！说实在的，你这样儿我倒更喜欢。慷慨激昂的戏文不衬你，我的宝贝（*myn schat*），况且又何必呢。你莫不是臆想，把我从这里带走的决心，是出于对你的爱？」
+「啊！」他轻快地喊了一声。「你这小火爆性子！说实在的，你这样儿我倒更喜欢。慷慨激昂的戏文不衬你，我的宝贝（*myn schat*），况且又何必呢。你莫不是臆想，把你从这里带走的决心，是出于对你的爱？」
 
 「我向上帝祈求，勋爵大人，别让我连你的一丝念头都沾身受污！」
 
@@ -384,7 +385,7 @@ With this she turned and walked steadily across the room. Even so his harsh laug
 
 「你一跨出门槛，我的宝贝，扬（Jan）就会把你弄回这里来——用他那两条胳膊抱着！」
 
-### V / 五
+### V / V
 
 ===Original===
 Instinctively she paused, realizing that the warning had come just in time—that the next moment, in very truth, she would be in the hands of those vile traitors who were there ready to obey their master’s every command. She paused, too, in order to murmur a quick prayer for Divine guidance, seeing that human protection was denied her at this hour. What could she do? She was like a bird caught in a snare from which there seemed to be no issue. Stoutenburg’s sneering laugh rang in her ear. He was beside her now, took her hand from the knob and held it for a moment forcibly in his. His glance, charged with cruel mockery, took in every line of her pallid face.
@@ -394,9 +395,10 @@ Instinctively she paused, realizing that the warning had come just in time—tha
 “But you shall come with me. When you are with me in my camp, I may honour you as my future wife, or cast you from me as I would a beggar. That will depend on my mood, and upon your temper. Nicolaes will not be there to run counter to my will. Therefore, understand me, my pretty fire-eater, that from this hour forth you are as absolutely my property as my dogs are, my horse, or the boots which I wear. I am the master here,” he concluded with strangely sinister calm, “And my will alone is law.”
 
 ===Chinese===
+
 她本能地顿住了，明白这声警告来得恰是时候——当真再往前一步，她就要落进那些卑劣叛徒的手心，他们正在那里候着，随时听候主子的每一道号令。她顿住，也是为了匆匆默祷一句，求上天指引，因为这个时辰，人间的护佑已与她无缘。她还能怎么样呢？她像一只落进罗网的鸟，四下里望不见一个出口。斯托滕贝格冷嘲的笑声在她耳边回响。此刻他已到她身旁，把她的手从门把上拿开，攥在自己手里握了片刻。他那含着残忍嘲弄的目光，把她苍白脸上的每一道纹路都扫了一遍。
 
-「又是慷慨激昂的戏文，美人儿！」他说，咧开一个顽童似的鬼脸。「难道还要我再向你担保一次，说你在危险之外？你想，你若真有险，你哥哥会不出来阻拦么？呸！尼古拉斯心里清楚得很，此时此刻，情欲进不了我的盘算。我的计划太大了，大得不会为你蹙眉或者一笑所动摇。我是以征服者的身份进的这座城。明天我也将以征服者的身份离城，而你将随我同行。我离去，是因为我愿意，其中的缘由，回头我自会向你说明白。
+「又是慷慨激昂的戏文，美人儿！」他说，咧开一个顽童似的鬼脸。「难道还要我再向你担保一次，说你在我这里绝对安全？你想，你若真有险，你哥哥会不出来阻拦么？呸！尼古拉斯心里清楚得很，此时此刻，情欲进不了我的盘算。我的计划太大了，大得不会为你蹙眉或者一笑所动摇。我是以征服者的身份进的这座城。明天我也将以征服者的身份离城，而你将随我同行。我离去，是因为我愿意，其中的缘由，回头我自会向你说明白。
 
 「可你必须跟我走。等到了我的大营，我可以抬举你做我未来的妻子，也可以把你像叫花子一样一脚踢开。那要看我的兴致，也要看你的脾气。尼古拉斯不会在跟前逆我的意。所以你听明白了，我漂亮的小烈性子，从这一刻起，你就彻头彻尾是我的私产，同我的狗、我的马、我脚上这双靴子毫无两样。这里我是主人，」他以一种出奇阴森的平静收束道，「而我的意志，就是唯一的法律。」
 
@@ -565,7 +567,7 @@ Vaguely she put out her hand, fearing that she might fall. Even so, she swayed b
 她恍恍惚惚地伸出手去，生怕自己摔倒。饶是如此，她还是朝后晃了晃，只觉头昏欲呕。可是，一想到要在这个她既恨又鄙的男人面前失去知觉，恐惧便撑住了她的勇气和耐力。她摸到身后窗龛的木护板，便倚上去撑住身子。
 
 
-### VI / 六
+### VI / VI
 
 ===Original===
 Stoutenburg had made no effort to come to her assistance, neither had Nicolaes. Probably both of them knew that she would never allow either of them to touch her. But Stoutenburg’s mocking glance had pursued her all through her valiant fight against threatening unconsciousness. Now that she leaned against the framework of the window, pale and wraithlike, only her delicate profile vaguely distinguishable in the semi-gloom, her lips parted as if to drink in the cold evening air, she looked so exquisite, so desirable, that he allowed his admiration of her to override every other thought.
@@ -581,7 +583,8 @@ He bent the knee when he said this, still scornful even in this affectation of h
 “Tonight—presently—when I am at rest—I will pray God to kill you ere you put your monstrous threat into execution.”
 
 ===Chinese===
-「你真美，我的宝贝，」他静静地说。「精美得配做一位王后。而且，上天作证，」他蓦地激情迸发地喊道，「等我磨掉了你这股死心眼，你会活着为这个时辰祝福的。手挽着手，我的天使，你和我，我们将做这片美丽国土的主人。我觉得，只要有你在我身边，我干得出轰轰烈烈的大事。听着，吉尔达，」他热切地说下去，以为她沉默不动便是认输了，终于向命运低头了——「听着，我美丽的小泼妇！大公夫人要为此犒赏我；攻取阿默斯福特不是小事一桩，我心中还有更远的筹划。德·贝格（De Berg）已经暗示过，她或可在西班牙宗主权之下重建立共和，并任命我为她的执政。想想吧，我的爱人（*myn Geliefde*）：想想展现在你我二人面前的，是怎样一幅荣耀圆满、壮志得酬的远景！不，是在我们大家面前。令尊，做首席大议长（chief pensionary）；尼古拉斯，做我们大军的统帅；你们全家，高踞全国人人之上。我告诉你，你会感谢我的；会跪下来感谢我，谢我的坚忍，谢我对你始终不渝的忠诚。就在今晚，等会儿，等你完全平静安歇下来，我敢说，你还会向你的上帝祈祷，求他赐福给你这谦卑而忠心的奴仆呢。」
+
+「你真美，我的宝贝，」他静静地说。「精美得配做一位王后。而且，上天作证，」他蓦地激情迸发地喊道，「等我磨掉了你这股死心眼，你会活着为这个时辰祝福的。手挽着手，我的天使，你和我，我们将做这片美丽国土的主人。我觉得，只要有你在我身边，我干得出轰轰烈烈的大事。听着，吉尔达，」他热切地说下去，以为她沉默不动便是认输了，终于向命运低头了——「听着，我美丽的小泼妇！大公夫人要为此犒赏我；攻取阿默斯福特不是小事一桩，我心中还有更远的筹划。德·贝格（De Berg）已经暗示过，她或可在西班牙宗主权之下重建共和，并任命我为她的执政。想想吧，我的爱人（*myn Geliefde*）：想想展现在你我二人面前的，是怎样一幅荣耀圆满、壮志得酬的远景！不，是在我们大家面前。令尊，做首席大议长（chief pensionary）；尼古拉斯，做我们大军的统帅；你们全家，高踞全国人人之上。我告诉你，你会感谢我的；会跪下来感谢我，谢我的坚忍，谢我对你始终不渝的忠诚。就在今晚，等会儿，等你完全平静安歇下来，我敢说，你还会向你的上帝祈祷，求他赐福给你这谦卑而忠心的奴仆呢。」
 
 他说这些话时屈下了膝，即便在这番假装的谦卑里也还是一脸轻蔑，随后把她裙裾的边缘举到唇边。她没有低头看他，也没有把裙子从他手里夺回来。她只是直直望着前方，缓缓地、一字一顿地说：
 

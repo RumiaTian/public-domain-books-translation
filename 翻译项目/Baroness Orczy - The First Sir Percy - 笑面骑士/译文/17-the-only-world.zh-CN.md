@@ -1,6 +1,6 @@
 ## XVII The Only World / XVII 唯一的世界
 
-### I / 一
+### I / I
 
 ===Original===
 Out there, in the lonely molen on the Veluwe, Gilda had remained for a while, half numb with nerve strain, suffering from the reaction after the terrible excitement of the past few hours. Presently her old serving-woman came to her, still raging with choler at the outrage committed against her person by those two abominable rascallions.
@@ -26,7 +26,7 @@ Gilda, her body still shaken by hysterical sobs, her teeth chattering, her sense
 
 吉尔达的身子还叫歇斯底里的抽泣震得发颤，牙齿咯咯打战，神志也仍为她经历过的那一切恐怖晕眩摇晃，却在老妇人的一番照拂里得了几分慰藉。中午饭剩下的一大杯酒下了肚，帮她重新稳住了自己的神经。玛丽亚把年轻的女主人搂在怀里，像母亲哄着婴孩一般低低哼着，将那半瘫软的年轻身子摇啊摇的，摇出了几分入睡的模样。
 
-### II / 二
+### II / II
 
 ===Original===
 And here Diogenes found her a couple of hours later, curled up like a tired child in the arms of the old woman.

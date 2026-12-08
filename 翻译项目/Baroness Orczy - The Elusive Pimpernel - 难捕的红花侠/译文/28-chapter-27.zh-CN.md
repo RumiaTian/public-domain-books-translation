@@ -78,7 +78,7 @@ When Marguerite finally left the room, Sir Percy made no motion to follow her, b
 
 「嗬！您高兴几点就几点，珀西爵士。」
 
-「白日梦号八点钟可以起锚……在那之前一个钟头，于您可方便么？」
+「『白日梦号』八点钟可以起锚……在那之前一个钟头，于您可方便么？」
 
 ===Original===
 

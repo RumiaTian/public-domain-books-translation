@@ -82,6 +82,7 @@ She thought Juliette dead, and Paul a prey to despair, and her tender soul ached
 Hers was the nature born to abnegation: aye! and one destined to find bliss therein. And when one glance in Paul Déroulède’s face told her that she was forgiven, her cup of joy at seeing him happy beside his beloved, was unalloyed with any bitterness.
 
 ===Chinese===
+
 他们比追捕者抢先了八个钟头，而红花侠同盟（The League of The Scarlet Pimpernel）把差事办得尽善尽美：通行证齐备，每隔五十英里左右的驿程都有接替的人马候着，这一路纵然劳顿，却再没有生出别的变故。
 
 到了勒阿弗尔（Le Havre），这一小队人便登上珀西·布莱克尼爵士的游艇「白日梦号」（the *Daydream*），在那里见到了德鲁莱德夫人和安娜·米（Anne Mie）。
@@ -93,8 +94,6 @@ Hers was the nature born to abnegation: aye! and one destined to find bliss ther
 她以为朱丽叶特已经死了，以为保罗正陷在绝望里受着煎熬；一想起是她自己给了她所爱的那个人心上那最后一记致命的刺伤，她那温柔的心灵便痛楚难当。
 
 她的性情生来便属于克己忘我：是啊！而且命定要在这忘我之中寻得至福。当保罗·德鲁莱德脸上的一个眼神告诉她，她已蒙宽恕的时候，她眼见他在心爱的人身边幸福欢畅，自己那杯欢乐之酒里便不曾掺进一丝苦味。
-
----
 
 ===Original===
 It was in the beautiful, rosy dawn of one of the last days of that memorable Fructidor, when Juliette and Paul Déroulède, standing on the deck of the *Daydream*, saw the shores of France gradually receding from their view.

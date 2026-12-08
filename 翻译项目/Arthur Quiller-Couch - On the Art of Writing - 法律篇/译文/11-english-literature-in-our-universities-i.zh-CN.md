@@ -462,9 +462,8 @@ The late Mr. Cecil Rhodes once summarized all Fellows of Colleges as children i
 These were the excesses of young “bloods,” and their servants: but with them mingled scholars not less ferocious in their habits because almost desperately poor. You all know, I dare say, that very poor scholars would be granted licences to beg by the Chancellor. The sleeve of this gown in which I address you represents the purse or pocket of a Master of Arts, and may hint to you by its amplitude how many crusts he was prepared to receive from the charitable.
 
 ===Chinese===
-这些是年轻「纨绔子」及其仆从的过火行径：但同他们混在一起的还有穷学者，其习性的凶悍并不稍减，只因穷得几乎绝望。想必你们都知道，赤贫的学者可以由校长发给乞食的执照。我此刻对你们演讲所穿的这件学袍，它的袖子便代表文学硕士的钱袋或衣袋；它那般宽大，或许正暗示诸位：他准备从善心人手里接过多少块面包皮。
 
----
+这些是年轻「纨绔子」及其仆从的过火行径：但同他们混在一起的还有穷学者，其习性的凶悍并不稍减，只因穷得几乎绝望。想必你们都知道，赤贫的学者可以由校长发给乞食的执照。我此刻对你们演讲所穿的这件学袍，它的袖子便代表文学硕士的钱袋或衣袋；它那般宽大，或许正暗示诸位：他准备从善心人手里接过多少块面包皮。
 
 ===Original===
 Now, choosing to ignore (because it has been challenged as overpainted) a picture of penury endured by the scholars of St. John’s College in this University, let me tell you two stories, one well attested, the other fiction if you will, but both agreeable as testifying to the spirit of youth which, ever blowing upon their sacred embers, has kept Oxford and Cambridge perennially alive.

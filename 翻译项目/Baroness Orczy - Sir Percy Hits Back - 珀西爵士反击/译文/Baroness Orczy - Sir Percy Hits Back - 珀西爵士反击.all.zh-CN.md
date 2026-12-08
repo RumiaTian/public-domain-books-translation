@@ -6,7 +6,7 @@ On the spot where the Hôtel Moderne now rears its more ambitious head, there st
 
 ===Chinese===
 
-如今，在摩登旅馆（Hôtel Moderne）昂起它更气派的楼头的地方，当年立着一座村舍，红瓦坡顶，墙皮刷得雪白。店主人是巴普蒂斯特·波塔尔（Baptiste Portal），多菲内（Dauphiné）的一个老农，做的是祖上传下的款待行旅的营生——他父亲、他祖父当年怎么做，他也怎么做——卖些略嫌寡淡的本地土酒（*vin du pays*），偶尔再来一杯烧酒（eau-de-vie）；至于闲工夫，他多半用来嘟囔抱怨：大路上新开的那家客栈，把他家的生意全抢光了。老巴普蒂斯特就是看不出那客栈有什么必要——何止客栈，连那条大路、那种驿车（post-chaise），他通通看不出有什么必要。在巴黎当官的生出这些新花样之前，旅客们向来心满意足：要么骑一匹好马，一路踏着泥浆吧唧吧唧地来；要么坐着老式的乡村公共马车（*coche*），在几寸厚的尘土里犁地一般拱过来。如今凭什么就不行了？再说，杏树园（Les Amandiers）的老酒，难道不比那家更神气的客栈里卖的酸醋一样地好、还好上十分吗？这地方所以叫作“杏树园”，是因为屋后长着两棵面黄肌瘦的杏树，枝干枯瘦虬曲，春天给自己披一身病恹恹的花，夏天蒙一层灰扑扑的土。屋前贴着白灰墙摆着一条木凳，天气晴好的傍晚，巴普蒂斯特那些有脸面的老主顾惯于坐在那里，喝着本地土酒，同老头儿一道，把“巴黎城里”的政府和它那些新派做派骂个体无完肤。从这个居高临下的好位置望出去，景致极佳：比埃什河（Buëche）河谷尽收眼底，越过拉拉涅（Laragne），一直望到佩尔武（Pelvoux）的群峰；右侧远处，锡斯特龙（Sisteron）那座苍老雄伟的大城堡巍然耸立，塔楼与壁垒还是十四世纪传下来的，旁边立着庄严的圣母教堂（Notre Dame）。只是，蜿蜒的河流也好，雪峰古堡也好，在巴普蒂斯特·波塔尔的主顾们看来，都远不及杏仁的行情、生活费的高涨来得要紧。
+如今，在摩登旅馆（Hôtel Moderne）昂起它更气派的楼头的地方，当年立着一座村舍，红瓦坡顶，墙皮刷得雪白。店主人是巴普蒂斯特·波塔尔（Baptiste Portal），多菲内（Dauphiné）的一个老农，做的是祖上传下的款待行旅的营生——他父亲、他祖父当年怎么做，他也怎么做——卖些略嫌寡淡的本地土酒（*vin du pays*），偶尔再来一杯烧酒（eau-de-vie）；至于闲工夫，他多半用来嘟囔抱怨：大路上新开的那家客栈，把他家的生意全抢光了。老巴普蒂斯特就是看不出那客栈有什么必要——何止客栈，连那条大路、那种驿车（post-chaise），他通通看不出有什么必要。在巴黎当官的生出这些新花样之前，旅客们向来心满意足：要么骑一匹好马，一路踏着泥浆吧唧吧唧地来；要么坐着老式的乡村公共马车（*coche*），在几寸厚的尘土里犁地一般拱过来。如今凭什么就不行了？再说，杏树园（Les Amandiers）的老酒，难道不比那家更神气的客栈里卖的酸醋一样地好、还好上十分吗？这地方所以叫作「杏树园」，是因为屋后长着两棵面黄肌瘦的杏树，枝干枯瘦虬曲，春天给自己披一身病恹恹的花，夏天蒙一层灰扑扑的土。屋前贴着白灰墙摆着一条木凳，天气晴好的傍晚，巴普蒂斯特那些有脸面的老主顾惯于坐在那里，喝着本地土酒，同老头儿一道，把「巴黎城里」的政府和它那些新派做派骂个体无完肤。从这个居高临下的好位置望出去，景致极佳：比埃什河（Buëche）河谷尽收眼底，越过拉拉涅（Laragne），一直望到佩尔武（Pelvoux）的群峰；右侧远处，锡斯特龙（Sisteron）那座苍老雄伟的大城堡巍然耸立，塔楼与壁垒还是十四世纪传下来的，旁边立着庄严的圣母教堂（Notre Dame）。只是，蜿蜒的河流也好，雪峰古堡也好，在巴普蒂斯特·波塔尔的主顾们看来，都远不及杏仁的行情、生活费的高涨来得要紧。
 
 ===Original===
 
@@ -22,7 +22,7 @@ Of course soldiers, as soldiers, were very much disapproved of by those worthies
 
 ===Chinese===
 
-当然，在常来杏树园的那些锡斯特龙体面人眼里，兵——单说“兵”这个身份——本来就十分要不得，如今更是如此：这伙兵办的差事，就是把年轻人抓去当炮灰，去打英国人，去把这场可恶的战争拖长——仗打得粮价这样贵，收庄稼的人手这样缺。可是话又说回来，兵当作伴儿，倒受欢迎。他们带来外面世界的消息，多半是坏消息，不假——如今这年头，哪儿也出不来好事——可终归是消息。虽说一听人讲起巴黎、里昂（Lyons）、乃至近在眼前的奥朗日的情形——断头台呀，死囚车呀，对暴君和贵族佬们的大开杀戒呀——人人都要吓得心里发毛、脊背发凉，可接下来总还有营房生活的新鲜故事，有哄笑，有荤曲儿；于是一星半点的生气，似乎就这样渗进了老多菲内这个昏昏欲睡、半死不活的角落。
+当然，在常来杏树园的那些锡斯特龙体面人眼里，兵——单说「兵」这个身份——本来就十分要不得，如今更是如此：这伙兵办的差事，就是把年轻人抓去当炮灰，去打英国人，去把这场可恶的战争拖长——仗打得粮价这样贵，收庄稼的人手这样缺。可是话又说回来，兵当作伴儿，倒受欢迎。他们带来外面世界的消息，多半是坏消息，不假——如今这年头，哪儿也出不来好事——可终归是消息。虽说一听人讲起巴黎、里昂（Lyons）、乃至近在眼前的奥朗日的情形——断头台呀，死囚车呀，对暴君和贵族佬们的大开杀戒呀——人人都要吓得心里发毛、脊背发凉，可接下来总还有营房生活的新鲜故事，有哄笑，有荤曲儿；于是一星半点的生气，似乎就这样渗进了老多菲内这个昏昏欲睡、半死不活的角落。
 
 ===Original===
 
@@ -38,7 +38,7 @@ This one certainly was not proud. He sat with his men, joked, drank with them, a
 
 ===Chinese===
 
-这一位倒当真不摆架子。他同手下的兵坐在一起，说说笑笑，跟他们一块儿喝酒，不多会儿便邀老朋友波塔尔也来上一杯：“祝健康（*A la santé*），”他又添上一句，“祝共和国（*de la République*），也祝罗伯斯庇尔公民——法兰西伟大而不可腐蚀的主宰！”
+这一位倒当真不摆架子。他同手下的兵坐在一起，说说笑笑，跟他们一块儿喝酒，不多会儿便邀老朋友波塔尔也来上一杯：「祝健康（*A la santé*），」他又添上一句，「祝共和国（*de la République*），也祝罗伯斯庇尔公民——法兰西伟大而不可腐蚀的主宰！」
 
 ===Original===
 
@@ -50,7 +50,7 @@ Baptiste, wagging his old head, had not liked to refuse, because soldiers were s
 
 巴普蒂斯特摇着他苍老的脑袋，却不敢推辞：兵到底是兵；何况这伙人已经煞费苦心向他讲明白了，断头台之所以这样忙个不停，就是因为法国人还没学会做规矩的共和党人。
 
-“路易·卡佩的脑袋，咱们砍了；卡佩寡妇的脑袋，咱们也砍了，”军官接着说，话里带着冷森森的深意，“可还有那么些法国人是坏爱国者，还眼巴巴地盼着暴君们卷土重来呢。”
+「路易·卡佩的脑袋，咱们砍了；卡佩寡妇的脑袋，咱们也砍了，」军官接着说，话里带着冷森森的深意，「可还有那么些法国人是坏爱国者，还眼巴巴地盼着暴君们卷土重来呢。」
 
 ===Original===
 
@@ -74,7 +74,7 @@ The talk and the jests had turned on the Frontenacs: people who had owned the la
 
 比如弗朗特纳克（Frontenac）一家。
 
-话头和笑谑果然都落到弗朗特纳克一家头上：这片土地归他们家，年头久到本区最老的寿星也只能记得“打记事起就是”，再往前，只有天晓得了。嘿！原来在这些共和国士兵眼里，弗朗特纳克一家是坏爱国者、是暴君、是叛徒。波塔尔公民难道不知道么？
+话头和笑谑果然都落到弗朗特纳克一家头上：这片土地归他们家，年头久到本区最老的寿星也只能记得「打记事起就是」，再往前，只有天晓得了。嘿！原来在这些共和国士兵眼里，弗朗特纳克一家是坏爱国者、是暴君、是叛徒。波塔尔公民难道不知道么？
 
 ===Original===
 
@@ -82,7 +82,7 @@ No! Portal did not﻿—he had never been called “citizen” before, and didn�
 
 ===Chinese===
 
-不知道！波塔尔不知道——他活到这把年纪，头一回被人称作“公民”，还老大不爱听：在熟人嘴里，他就是巴普蒂斯特，可不是么？——他也不肯承认弗朗特纳克一家是叛徒。且不说那位先生（Monsieur），论牛马、论杏仁，方圆多少里没有比他更在行的，他怎么会是坏爱国者？还有那位夫人（Madame），心肠那样好，那样虔诚；还有那位小姐（Mademoiselle），身子又那样娇，那样弱。可这句话惹出了一场口角——军官疾言厉色地训斥巴普蒂斯特，不许他“先生”“夫人”“小姐”地乱叫。呸！如今这年头，哪还剩什么贵族佬。“咱们不全都是法兰西的公民么？”中尉拿腔拿调地下了断语。
+不知道！波塔尔不知道——他活到这把年纪，头一回被人称作「公民」，还老大不爱听：在熟人嘴里，他就是巴普蒂斯特，可不是么？——他也不肯承认弗朗特纳克一家是叛徒。且不说那位先生（Monsieur），论牛马、论杏仁，方圆多少里没有比他更在行的，他怎么会是坏爱国者？还有那位夫人（Madame），心肠那样好，那样虔诚；还有那位小姐（Mademoiselle），身子又那样娇，那样弱。可这句话惹出了一场口角——军官疾言厉色地训斥巴普蒂斯特，不许他「先生」「夫人」「小姐」地乱叫。呸！如今这年头，哪还剩什么贵族佬。「咱们不全都是法兰西的公民么？」中尉拿腔拿调地下了断语。
 
 ===Original===
 
@@ -100,9 +100,9 @@ No one knows what is a Committee, nor yet a Section: but they are evidently fear
 
 ===Chinese===
 
-跟着又是一片摇头！“各区（Section）的委员会，”戈岱这会儿轻飘飘地接着讲，一面把那顿美味的炖羊颈肉吃罢，剔起牙来，“各区的委员会奉了命令，今后凡有形迹可疑的人，一概逮捕。”
+跟着又是一片摇头！「各区（Section）的委员会，」戈岱这会儿轻飘飘地接着讲，一面把那顿美味的炖羊颈肉吃罢，剔起牙来，「各区的委员会奉了命令，今后凡有形迹可疑的人，一概逮捕。」
 
-谁也不知道委员会是个什么，区又是个什么：可它们分明是些叫人害怕的物事。不过这些且不去管它：要紧的是，那些说抓就能抓的“嫌疑犯”，究竟是些什么人？
+谁也不知道委员会是个什么，区又是个什么：可它们分明是些叫人害怕的物事。不过这些且不去管它：要紧的是，那些说抓就能抓的「嫌疑犯」，究竟是些什么人？
 
 ===Original===
 
@@ -110,7 +110,7 @@ No one knows what is a Committee, nor yet a Section: but they are evidently fear
 
 ===Chinese===
 
-“弗朗特纳克一家就是嫌疑犯，”中尉一面嘬着牙签，一面讲解，“凡是凭行动——或者——凭文字，变成了——呃——嫌疑犯的人，也都是。”
+「弗朗特纳克一家就是嫌疑犯，」中尉一面嘬着牙签，一面讲解，「凡是凭行动——或者——凭文字，变成了——呃——嫌疑犯的人，也都是。」
 
 ===Original===
 
@@ -126,7 +126,7 @@ Not very illuminating perhaps, but distinctly productive of awe. The worthies of
 
 ===Chinese===
 
-“不过，”可敬的波塔尔试探着插了一句嘴，“长官先生——呃，我是说公民长官——一个人到底凭什么知道，什么人当真是个嫌疑犯呢？”
+「不过，」可敬的波塔尔试探着插了一句嘴，「长官先生——呃，我是说公民长官——一个人到底凭什么知道，什么人当真是个嫌疑犯呢？」
 
 ===Original===
 
@@ -134,7 +134,7 @@ The lieutenant explains with a sweeping gesture of the toothpick: “If you are 
 
 ===Chinese===
 
-中尉把牙签大手一挥，讲解道：“你要是个好爱国者，波塔尔公民，你就能在街面上认出嫌疑犯来，当场揪住他的领子，把他拖到委员会去，委员会立刻把他下进牢里。还有，记住，”他意味深长地补上一句，“如今法兰西总共有四万四千个委员会。”
+中尉把牙签大手一挥，讲解道：「你要是个好爱国者，波塔尔公民，你就能在街面上认出嫌疑犯来，当场揪住他的领子，把他拖到委员会去，委员会立刻把他下进牢里。还有，记住，」他意味深长地补上一句，「如今法兰西总共有四万四千个委员会。」
 
 ===Original===
 
@@ -146,11 +146,11 @@ The lieutenant explains with a sweeping gesture of the toothpick: “If you are 
 
 ===Chinese===
 
-“四万四千？”有人失声叫起来。
+「四万四千？」有人失声叫起来。
 
-“还带二十三个零头，”戈岱答道，为自家连这点零碎都一清二楚而扬扬得意。
+「还带二十三个零头，」戈岱答道，为自家连这点零碎都一清二楚而扬扬得意。
 
-“四万四千零二十三，”他又重申一遍，一巴掌拍在桌面上。
+「四万四千零二十三，」他又重申一遍，一巴掌拍在桌面上。
 
 ===Original===
 
@@ -164,13 +164,13 @@ The lieutenant explains with a sweeping gesture of the toothpick: “If you are 
 
 ===Chinese===
 
-“锡斯特龙有一个？”有人低低地问。
+「锡斯特龙有一个？」有人低低地问。
 
-“三个！”中尉答道。
+「三个！」中尉答道。
 
-“照你这么说，弗朗特纳克一家是嫌疑犯了？”
+「照你这么说，弗朗特纳克一家是嫌疑犯了？」
 
-“这个嘛，我明天就知道了，”对方回敬道，“你们大家也都会知道的。”
+「这个嘛，我明天就知道了，」对方回敬道，「你们大家也都会知道的。」
 
 ===Original===
 
@@ -192,11 +192,11 @@ He might well stare, for the officer, for some unaccountable reason, had burst i
 
 ===Chinese===
 
-“把眼睛都要哭坏的，是小弗勒蕾特（Fleurette）啊，”好心的老巴普蒂斯特凄然摇着头说，“万一那位夫——我是说，万一山上庄园（château）里那几位公民有个三长两短。”
+「把眼睛都要哭坏的，是小弗勒蕾特（Fleurette）啊，」好心的老巴普蒂斯特凄然摇着头说，「万一那位夫——我是说，万一山上庄园（château）里那几位公民有个三长两短。」
 
-“弗勒蕾特？”中尉问道。
+「弗勒蕾特？」中尉问道。
 
-“她是阿尔芒（Armand）的女儿——你知道的吧，公民阿尔芒——怎么？”
+「她是阿尔芒（Armand）的女儿——你知道的吧，公民阿尔芒——怎么？」
 
 他满可以发怔，因为那位军官不知中了什么邪，竟放声大笑起来。
 
@@ -210,11 +210,11 @@ He might well stare, for the officer, for some unaccountable reason, had burst i
 
 ===Chinese===
 
-“你说什么，公民阿尔芒的女儿？”他好半天才问出话来，笑出来的眼泪还挂在腮上。
+「你说什么，公民阿尔芒的女儿？」他好半天才问出话来，笑出来的眼泪还挂在腮上。
 
-“是啊，这还用问。多菲内地面上打着灯笼也难找的俊姑娘。我倒要请教，阿尔芒凭什么就不该有个女儿。”
+「是啊，这还用问。多菲内地面上打着灯笼也难找的俊姑娘。我倒要请教，阿尔芒凭什么就不该有个女儿。」
 
-“老虎也生女儿么？”中尉意味深长地顶了一句。
+「老虎也生女儿么？」中尉意味深长地顶了一句。
 
 ===Original===
 
@@ -486,7 +486,8 @@ Seventeen others! scattered about the countryside, disguised, doing menial work 
 He rose: a tall, straight figure on whom the filthy clothes of a vagabond woodcutter sat with strange incongruity. But even in this strange garb which was grotesque as well as degrading, there was an extraordinary dignity in the carriage of the head, the broad shoulders, the firm, long Anglo-Saxon limbs, but above all in the flash of the eyes beneath their heavy lids and in the quiet, low-toned voice so obviously accustomed to be heard and obeyed. The two others were ready on the instant to act according to instructions; to act without argument or question. The fire of excitement was in their eyes: the spirit of adventure, of sport for sport’s sake had them in its grip.
 
 ===Chinese===
-他站起身来：一个高大挺直的身影，那身流浪伐木工的肮脏衣衫穿在他身上，不称得离奇。可即便在这身既怪诞又有失体面的古怪行头里，他依然有一种异乎寻常的威仪——在那颗头颅的仪态里，在那副宽阔的肩膀上，在那结实颀长的盎格鲁-撒克逊人的四肢上，而尤其是，在那厚重眼睑之下目光的一闪中，在那沉静低沉、一听便知素来只消开口便人人听命的嗓音里。另外两人当即准备依令行事；不加争辩、不加盘问地行事。他们眼中烧着兴奋的火焰：冒险的精神、为游戏而游戏的那股劲头，牢牢攫住了他们。
+
+他站起身来：一个高大挺直的身影，那身流浪伐木工的肮脏衣衫穿在他身上，岂不称得离奇。可即便在这身既怪诞又有失体面的古怪行头里，他依然有一种异乎寻常的威仪——在那颗头颅的仪态里，在那副宽阔的肩膀上，在那结实颀长的盎格鲁-撒克逊人的四肢上，而尤其是，在那厚重眼睑之下目光的一闪中，在那沉静低沉、一听便知素来只消开口便人人听命的嗓音里。另外两人当即准备依令行事；不加争辩、不加盘问地行事。他们眼中烧着兴奋的火焰：冒险的精神、为游戏而游戏的那股劲头，牢牢攫住了他们。
 
 ===Original===
 “Do I go with you now, Blakeney?” Ffoulkes asked, as his chief had remained for a moment standing, as if following a train of thought.
@@ -1256,7 +1257,8 @@ At one time Charles de Frontenac had sorely grieved because he had no son to who
 Rose de Frontenac had been a cripple from birth, and it was her delicacy and her helplessness that had so endeared her to her father. He was a man resplendent with vigour and of herculean strength: one of those bull-necked men who could have taken his place in an ox-team and not proved a weakling. His hands were rough, his fist as hard as a hammer. His clothes smelt of damp earth and of manure; the descendant of a long line of aristocrats, Charles de Frontenac, was above all a son of the soil. To him his pale-faced, fragile daughter seemed like a being from another world; he hardly dared touch her cheek with his thick, clumsy fingers, nor dared he approach her save after copious ablutions and sprays of scent. His heart was as big as his body. He adored his daughter, he loved his wife, he beamed with fondness for Fleurette: Fleurette who was as gay as a linnet, who could always bring a smile to the pale lips of his wan, white Rose: Fleurette, who could sing like a lark, prattle like a young sparrow and whose corn-coloured hair smelt of wild thyme and of youth.
 
 ===Chinese===
-罗丝·德·弗朗特纳克生来便有残疾，偏偏是这份娇弱与无助，教父亲把她疼到了心坎里。他本人精力焕发，有大力神般的膂力，是那种脖颈粗壮如牛的汉子，真把他套进犍牛队里一同拉犁，也决计显不出是个弱者。他一双手粗粝，拳头脑硬得赛过铁锤；他一身衣裳，透着湿土和粪肥的气味。这位数代簪缨的贵族后裔夏尔·德·弗朗特纳克，归根结底是个土地的儿子。在他眼里，他那面容苍白、身子单薄的女儿，恍如来自另一个世界的生灵；他几乎不敢用自己粗大的笨手指去碰她的脸颊，也不敢近她的身，除非先好生洗濯一番，再足足喷上几喷香水。他的心胸和他的身量一样阔大。他疼爱女儿，他怜爱妻子，见了弗勒蕾特更是满脸的慈爱：弗勒蕾特快活得像只红雀，总能逗得他那苍白羸弱的白玫瑰——罗丝——唇边浮起笑意；弗勒蕾特唱起歌来像只云雀，叽叽喳喳像只小麻雀，她那麦金色的头发里，透着野百里香和青春的气息。
+
+罗丝·德·弗朗特纳克生来便有残疾，偏偏是这份娇弱与无助，教父亲把她疼到了心坎里。他本人精力焕发，有大力神般的膂力，是那种脖颈粗壮如牛的汉子，真把他套进犍牛队里一同拉犁，也决计显不出是个弱者。他一双手粗粝，拳头坚硬得赛过铁锤；他一身衣裳，透着湿土和粪肥的气味。这位数代簪缨的贵族后裔夏尔·德·弗朗特纳克，归根结底是个土地的儿子。在他眼里，他那面容苍白、身子单薄的女儿，恍如来自另一个世界的生灵；他几乎不敢用自己粗大的笨手指去碰她的脸颊，也不敢近她的身，除非先好生洗濯一番，再足足喷上几喷香水。他的心胸和他的身量一样阔大。他疼爱女儿，他怜爱妻子，见了弗勒蕾特更是满脸的慈爱：弗勒蕾特快活得像只红雀，总能逗得他那苍白羸弱的白玫瑰——罗丝——唇边浮起笑意；弗勒蕾特唱起歌来像只云雀，叽叽喳喳像只小麻雀，她那麦金色的头发里，透着野百里香和青春的气息。
 
 ## VII / 第七章
 
@@ -2594,8 +2596,6 @@ When they were within sight of Lou Mas, they decided that it would be best for h
 ===Chinese===
 望得见庐庄的时候，两人商定，他还是就此折回去的好。她弗勒蕾特如今已经十分安全，老路易丝必定在家候着她——兴许比比也在。她不打算把同阿梅代一路走回家这件事瞒着人。恰恰相反，她巴不得把它嚷嚷到屋顶上去：他们已经互订终身，只等这场可怖的战争一了结便成婚。这事用不着瞒谁，弗勒蕾特心里透亮得很，比比也好、科隆布先生也好，都不会有二话；只是因为夫人的那些贵重物件，她不愿阿梅代在明天之前到庐庄来。于是，那第一记美妙的吻有了它的后继者——另一记吻，兴许还要更加甘美，因为它更加揪心——那正是最后诀别的前奏。
 
----
-
 ===Original===
 Fleurette found Louise anxiously waiting for her. Bibi had not returned and the old woman knew nothing, of course, of the tragic events that had occurred at the château. Fleurette told her what had happened, and while she was speaking Bibi came in. He looked tired and anxious, but Fleurette thought it prudent not to appear to notice anything unusual about him. He made no reference to the events at Frontenac, and when nine o’clock came he kissed Fleurette as tenderly, as unconcernedly as usual. Nine o’clock! What a lifetime, as far as Fleurette was concerned had been crowded into this past hour!
 
@@ -3124,7 +3124,8 @@ He spoke loudly so that all the listeners might hear. Gaffers and urchins and ma
 And there they all stood now in the shop, a dozen or so of them, beside the sacks of haricots and button-onions and split peas; all of them with the exception of the prisoner, looking dirty and bedraggled, with their worsted caps covered in dust, bits of hay and straw clinging to their coats and to their hair, bare-legged and grimy-faced, the steel of their bayonets dull with sludge, their breeches mud-stained. Such a contrast to their superb officer and his splendidly attired squad. And they could hear the women drawing humiliating comparisons, tittering and pointing fingers of scorn at them, whilst even the drabs, with whom they had drunk and jested the night before, turned contemptuous shoulders upon them now.
 
 ===Chinese===
-此刻他们全都站在铺子里，十来个人，挨着一袋袋菜豆、珍珠洋葱和干豌豆瓣；除了那名俘虏，个个都显得又脏又邋遢：绒线帽子上落满尘土，干草麦秸的碎屑粘在外套上、头发上，光着两条腿，脸上乌一块黑一块，刺刀的钢刃叫泥浆糊得暗淡无光，裤子上溅满泥点。同他们那位气概非凡的军官和他那支服饰华美的队伍一比，真是天壤之别。他们还听得见女人们作者种种不堪的比对，嗤嗤笑着，伸出手指戳点着奚落他们；连头天夜里同他们喝酒调笑过的那些荡妇，此刻也把轻蔑的脊背朝着他们了。
+
+此刻他们全都站在铺子里，十来个人，挨着一袋袋菜豆、珍珠洋葱和干豌豆瓣；除了那名俘虏，个个都显得又脏又邋遢：绒线帽子上落满尘土，干草麦秸的碎屑粘在外套上、头发上，光着两条腿，脸上乌一块黑一块，刺刀的钢刃叫泥浆糊得暗淡无光，裤子上溅满泥点。同他们那位气概非凡的军官和他那支服饰华美的队伍一比，真是天壤之别。他们还听得见女人们作着种种不堪的比对，嗤嗤笑着，伸出手指戳点着奚落他们；连头天夜里同他们喝酒调笑过的那些荡妇，此刻也把轻蔑的脊背朝着他们了。
 
 ===Original===
 And thus they were mustered before the magnificent captain; all soldiers together, shoulder to shoulder, the down-at-heel and the grandees﻿—aristos one would have called them, only that they were of the Revolutionary Army, which set out to exterminate the very last of the aristocracy, the hated tyrants and dissolute brood. And while they stood there, under the eye of the officer, the crowd outside watched them, and instinctively something of the spirit that animated the rest of France, swept like a poisonous sirocco over these worthy villagers of Laragne; the same spirit that in the great cities sent old women knitting and gossiping at the foot of the guillotine and that prompted young girls to dip their kerchiefs in the blood of its victims. A poisonous wind like the breath of demons! Some of the men and women had been to Sisteron and heard the hymn of hate, the “Carmagnole”! “*Ça ira! Ça ira! Les aristos à la lanterne!*” One or two of them began to hum it, stamping their feet to its rhythm.
@@ -3350,7 +3351,8 @@ A few minutes later the two women started on their way. Fleurette had on her dar
 But M’sieu’ Duflos had no cart to lend them﻿—that is he had no horse. Didn’t Mam’zelle Fleurette and Ma’ame Louise remember? Some of those brigands had been round the week before and requisitioned every horse they could lay their hands on all over the countryside; old nags, mares with foals, butchers’ cobs, nothing came amiss to them, nothing was sacred. Oh those soldiers! Were they not the curse of the country? And what difference there was between the so-called revolutionary army and a pillaging band of pirates, M’sieu’ Duflos, the butcher, really couldn’t say.
 
 ===Chinese===
-可是迪弗洛先生没有大车可借给他们——确切说，是没有马。弗勒蕾特小姐和路易丝大娘不记得了吗？上礼拜就有一伙强盗到过这一带，把整个乡面上能弄到手的马全征了去；老驽马也罢，带驹的母马也罢，肉铺拉货的矮脚马也罢，没有一样他们嫌弃的，没有一样碰不得的。唉，那些大兵！他们岂不就是这地方的一害？要说这支所谓的革命军队同一伙打家劫舍的海盗还有什么两样，肉铺老板迪弗洛先生实在说不上来。
+
+可是迪弗洛先生没有大车可借给她们——确切说，是没有马。弗勒蕾特小姐和路易丝大娘不记得了吗？上礼拜就有一伙强盗到过这一带，把整个乡面上能弄到手的马全征了去；老驽马也罢，带驹的母马也罢，肉铺拉货的矮脚马也罢，没有一样他们嫌弃的，没有一样碰不得的。唉，那些大兵！他们岂不就是这地方的一害？要说这支所谓的革命军队同一伙打家劫舍的海盗还有什么两样，肉铺老板迪弗洛先生实在说不上来。
 
 ===Original===
 All this he told the two women, to the accompaniment of wide gestures of his powerful arms and much shrugging of his broad shoulders. It was Fleurette who had put the question breathlessly to him, as soon as she had caught sight of him standing on the door of his shop, blocking it with his massive bulk.
@@ -3878,7 +3880,8 @@ Lieutenant Godet gave a shrug which he hoped would pass for unconcern. In realit
 “I knew that there were some *compagnies d’élite*,” the lieutenant rejoined, “attached to certain regiments. How could I guess?”
 
 ===Chinese===
-「我知道有几个团队附设着精锐连（*compagnies d’élite*），」中尉接道，「我哪里猜得到呢？」
+
+「我知道有几个团队附设着精锐连（*compagnies d』élite*），」中尉接道，「我哪里猜得到呢？」
 
 ===Original===
 “It might have been better for you, if you had,” the man in the centre remarked dryly.
@@ -6145,7 +6148,8 @@ The Scarlet Pimpernel! If that bold adventurer were to know that his bitterest f
 ===Original===
 That first night the party slept at Valence in the Maison des Têtes, the quaint old house with its unique façade which stands to this day in the Grand’ Rue, and which in that year of grace 1794 had been requisitioned by the Drôme section of the Committee of Public Safety for its offices. A concierge with wife and family were in charge of the house and there were two or three additional rooms in it which were often placed at the disposal of any official personage who happened to be passing through Valence. Chauvelin had often stayed there on his way through to Paris and was a familiar figure to the concierge and his family; there was no difficulty whatever in finding accommodation for himself and his two friends in the Maison des Têtes for the night. Calèche and horses, together with driver and postilion, were put up in the stables at the back of the house.
 ===Chinese===
-头一夜，一行人在瓦朗斯过夜，宿在人头馆（Maison des Têtes）——那座古雅的老宅，门面别具一格，至今仍屹立在大街（Grand’ Rue）上；而在蒙主恩宠的 1794 年，它已被公安委员会德龙区（Drôme）征作办公之所。宅子由一位门房带着妻子儿女看管，里头另有两三间空房，常备着供恰巧路过瓦朗斯的官员贵人随时取用。肖维兰在取道此地去巴黎的途中常在这儿落脚，是门房一家人眼熟面惯的人物；要给他自己和两位同伴在人头馆安顿一夜，自然毫无难处。篷车和马匹，连同车夫与驿童，一并安置在宅后的马厩里。
+
+头一夜，一行人在瓦朗斯过夜，宿在人头馆（Maison des Têtes）——那座古雅的老宅，门面别具一格，至今仍屹立在大街（Grand』 Rue）上；而在蒙主恩宠的 1794 年，它已被公安委员会德龙区（Drôme）征作办公之所。宅子由一位门房带着妻子儿女看管，里头另有两三间空房，常备着供恰巧路过瓦朗斯的官员贵人随时取用。肖维兰在取道此地去巴黎的途中常在这儿落脚，是门房一家人眼熟面惯的人物；要给他自己和两位同伴在人头馆安顿一夜，自然毫无难处。篷车和马匹，连同车夫与驿童，一并安置在宅后的马厩里。
 
 ===Original===
 Night had overtaken the party when some five kilometres outside Valence, and this last part of the way had to be done at walking pace. Thus it was nearly ten o’clock before the calèche drew up in the Grand’ Rue outside the Maison des Têtes, and the concierge, hurrying to greet the unexpected and important guest, had regretfully to inform him that neither the President nor any of the officials were here to welcome him as they had already gone to their respective homes. But the rooms were there, quite ready, at the disposal of Citizen Chauvelin and his friends, and supper would be got immediately for them. The three travellers stepping out of the calèche were more than thankful to find shelter and food at this hour. Already at sunset the sky had been threatening; great banks of cloud came rolling up from the southwest, driven by tearing gusts of wind; by nighttime a few heavy drops were falling, presaging the coming storm. No sooner were the travellers installed in the dining-hall in front of an excellent supper, than the storm broke in all its fury. It was accompanied by torrential rain and a tearing wind. Such wild weather during the month of May was almost unparalleled in the valley of the Rhône, so the concierge hastened to explain to the two strangers who accompanied Chauvelin. The night was very dark too, the very weather in fact for footpads and malefactors who, alas! infested the countryside more than ever now.
@@ -6452,7 +6456,8 @@ And he was right in this surmise. In less than a quarter of an hour driver and p
 ===Original===
 “It is excellent, milor’,” the young man sighed, “but I ask you, how can I eat or drink when I am in such terrible anxiety?”
 ===Chinese===
-「好极了，爵爷（milor’），」年轻人叹道，「可是我求您了，我心里焦得这般厉害，哪里还吃得下、喝得下呀？」
+
+「好极了，爵爷（milor』），」年轻人叹道，「可是我求您了，我心里焦得这般厉害，哪里还吃得下、喝得下呀？」
 
 ===Original===
 “We were just going to discuss the best way﻿—and the quickest﻿—of alleviating your anxiety, *mon ami*,” Sir Percy rejoined, “all we were waiting for was for those two amiable gentlemen over there to become deaf temporarily as well as blind.”
@@ -6881,7 +6886,8 @@ There was Lieutenant Godet who hated Representative Chauvelin with a hatred born
 ===Original===
 And in the meanwhile the business of purging the countryside of aristos, suspects and traitors was at a standstill. With no Public Prosecutor to frame indictments and no President to try the accused, the order: “*Que la Terreur soit à l’ordre du jour*”: “Let Terror be the order of the day,” had become a dead letter. This could not go on, of course. Pochart and Danou, quite apart from their schemes against Representative Chauvelin, felt that a solution must be found﻿—and that quickly﻿—for this impossible situation. If allowed to continue they stood in very great risk of a reprimand from Paris for allowing the business of the State to be at a standstill. They might be accused of want of zeal. Those great patriots up in Paris were so unreasonable, one never knew what they might do. Having sent for President Legrange and Public Prosecutor Isnard, they probably expected “the order of the day” to go on just the same. But how, *nom de nom*? How?
 ===Chinese===
-与此同时，肃清乡间贵族佬、嫌疑犯与叛徒的公事，也停摆了下来。没有公诉人起草诉状，没有庭长审判被告，那道「让恐怖成为当日的议程」（*Que la Terreur soit à l’ordre du jour*）的命令，早已成了一纸空文。这自然拖不得。波夏尔和达努且撇开他们对付肖维兰代表的种种图谋不谈，也觉得这个没奈何的局面必须寻个出路——而且要快。再拖下去，他们极可能招来巴黎的一顿申斥，罪名是听任国家公务陷于停顿；他们还可能被指为热忱有亏。巴黎那班大爱国志士如此蛮不讲理，谁也说不准他们会干出什么来。他们既已传召了勒格朗热庭长和公诉人伊斯纳尔，多半还指望「当日的议程」照旧运转不误。可是怎么运转呢，见鬼（*nom de nom*）？怎么运转？
+
+与此同时，肃清乡间贵族佬、嫌疑犯与叛徒的公事，也停摆了下来。没有公诉人起草诉状，没有庭长审判被告，那道「让恐怖成为当日的议程」（*Que la Terreur soit à l』ordre du jour*）的命令，早已成了一纸空文。这自然拖不得。波夏尔和达努且撇开他们对付肖维兰代表的种种图谋不谈，也觉得这个没奈何的局面必须寻个出路——而且要快。再拖下去，他们极可能招来巴黎的一顿申斥，罪名是听任国家公务陷于停顿；他们还可能被指为热忱有亏。巴黎那班大爱国志士如此蛮不讲理，谁也说不准他们会干出什么来。他们既已传召了勒格朗热庭长和公诉人伊斯纳尔，多半还指望「当日的议程」照旧运转不误。可是怎么运转呢，见鬼（*nom de nom*）？怎么运转？
 
 ===Original===
 They were still seeking a solution, these two, Pochart and Danou, on the third morning, when to their surprise Representative Chauvelin walked in, as calm and indifferent as you please.
@@ -7255,7 +7261,8 @@ One scheme after another now did he devise and then reject. He would defy his en
 If only Fleurette bore herself well: did not allow herself to be carried away with admissions or inconsidered words, out of sentiment for that fool Amédé Colombe. Chauvelin longed to see her, if only to impress this one thing upon her; to say nothing. To admit nothing. To hold her tongue and to trust chéri Bibi. If only she did that, he felt that he might save her yet. And obsessed by this idea, devoured with the desire to convey this message to her, without compromising her or giving yet another advantage to his enemies, Chauvelin at evening would wander like a restless ghost through the city.
 
 ===Chinese===
-但愿弗勒蕾特自己举止得体：莫因对那个傻子阿梅代·科隆布的情分，就被套出什么招供或有欠斟酌的话来。肖维兰渴望见她一面，哪怕只为把这一件事叮嘱进她心里：什么也别说。什么也别认。守住舌头，信赖亲爱的比比。只要她做到这一步，他觉得兴许还救得了她。他被这个念头缠住了，又被给它捎话给她的欲望煎熬着——既要不连累她，又不再给仇敌添一分便宜——于是每到晚间，肖维兰便像个不得安生的鬼魂，在城里游荡。
+
+但愿弗勒蕾特自己举止得体：莫因对那个傻子阿梅代·科隆布的情分，就被套出什么招供或有欠斟酌的话来。肖维兰渴望见她一面，哪怕只为把这一件事叮嘱进她心里：什么也别说。什么也别认。守住舌头，信赖亲爱的比比。只要她做到这一步，他觉得兴许还救得了她。他被这个念头缠住了，又被把话捎给她的欲望煎熬着——既要不连累她，又不再给仇敌添一分便宜——于是每到晚间，肖维兰便像个不得安生的鬼魂，在城里游荡。
 
 ===Original===
 That afternoon after he watched Claire de Châtelard mount the steps of the guillotine, a joke upon her lips, this restlessness became exquisite torture, and racked with tumultuous thoughts, wrapped in a black mantle, he sallied forth into the streets. It was now early in June: nearly three weeks since that last carefree day, Fleurette’s eighteenth birthday, spent with her over at Lou Mas, when the scent of almond blossom had been in the air and the nightingale had sung in the old walnut-tree. The day had been sunless and chilly, after sunset the rain began to fall. But rain and weather held no terrors for Chauvelin in his present mood. Holding his mantle tightly round his shoulders and pulling his hat down over his eyes, he wandered aimlessly through the streets, over the river and back again, down unpaved streets and lonely lanes, now and then sitting down to rest in some obscure little outlying café, where no one knew or heeded him, and then starting off again on his restless course. But always drifting back instinctively to the purlieus of Architect Caristie’s house.
@@ -8247,7 +8254,8 @@ Driven by despair, he had at one time pinned his hopes of salvation for the chil
 Chauvelin was not the man to indulge in illusions. He knew well enough﻿—none better﻿—that the passions of hatred and of spite which he himself had engendered and fostered in the hearts of his fellow-men, were turned against him, as they had been turned on all the makers of this bloody revolution, on your Brissots and your Carriers, your Philippe d’Orléans, and your great Danton. They would destroy his exquisite Fleurette as effectually as they had destroyed thousands of others, equally innocent.
 
 ===Chinese===
-肖维兰不是那种耽于幻象的人。他再清楚不过——天底下没有谁比他更清楚——那股他自己亲手在同胞心里播下又培育起来的仇恨与怨毒的激情，如今调转头来对准了他，正如它们当年也曾对准这场血腥革命的一切缔造者，对准你们那些布里索（Brissot）呀、卡里埃（Carrier）呀，对准你们的菲利普·德·奥尔良（Philippe d’Orléans）、你们那位了不起的丹东。他们会把他的娇美的弗勒蕾特毁掉，毁得同他们毁掉成千上万同样清白无辜的人一样彻底。
+
+肖维兰不是那种耽于幻象的人。他再清楚不过——天底下没有谁比他更清楚——那股他自己亲手在同胞心里播下又培育起来的仇恨与怨毒的激情，如今调转头来对准了他，正如它们当年也曾对准这场血腥革命的一切缔造者，对准你们那些布里索（Brissot）呀、卡里埃（Carrier）呀，对准你们的菲利普·德·奥尔良（Philippe d』Orléans）、你们那位了不起的丹东。他们会把他的娇美的弗勒蕾特毁掉，毁得同他们毁掉成千上万同样清白无辜的人一样彻底。
 
 ===Original===
 And now the end had come. No longer could the day be put off. President Legrange and Public Prosecutor Isnard might be arriving in Paris any hour when the new aerial telegraph might be set in motion, or a courier sent down to Orange posthaste and burst the bubble of Chauvelin’s machinations.
@@ -8527,7 +8535,8 @@ He waited in seeming patience, white to the lips, until the tumult had subsided,
 This pronouncement was greeted with mighty uproar. Derisive laughter, cat’s calls, whistling, strident shouts made riotous confusion. Only two persons in the crowded room appeared serene. One was the accused, the other her judge. The *Moniteur* says that throughout the whole proceedings the attitude of the accused was astonishingly calm: “*d’une sérénité étonnante.*” She looked straight before her, sometimes at the President, but more often her eyes appeared to be fixed on the tricolour flag draped over the wall above his head, and ornamented with a red cap and the words writ largely: “*Liberté, Egalité, Fraternité ou la Mort.*”
 
 ===Chinese===
-这句话一出，顿时掀起轩然大波。嘲弄的大笑、怪叫、口哨、尖利的呼喊，乱成一团。济济一堂的人里，只有两个看上去泰然自若：一个是被告，一个是她的审判官。《导报》说，整个审判过程中，被告的态度镇定得出奇：「*d’une sérénité étonnante*」（镇定得令人惊奇）。她直视前方，偶尔看看庭长，更多时候，她的目光似乎牢牢钉在他头顶上方悬着的那面三色旗上——旗上缀着一顶红帽，写着几个大字：「*Liberté, Egalité, Fraternité ou la Mort*」（自由、平等、博爱，否则死亡）。
+
+这句话一出，顿时掀起轩然大波。嘲弄的大笑、怪叫、口哨、尖利的呼喊，乱成一团。济济一堂的人里，只有两个看上去泰然自若：一个是被告，一个是她的审判官。《导报》说，整个审判过程中，被告的态度镇定得出奇：「*d』une sérénité étonnante*」（镇定得令人惊奇）。她直视前方，偶尔看看庭长，更多时候，她的目光似乎牢牢钉在他头顶上方悬着的那面三色旗上——旗上缀着一顶红帽，写着几个大字：「*Liberté, Egalité, Fraternité ou la Mort*」（自由、平等、博爱，否则死亡）。
 
 ===Original===
 And so too was the President equally serene. Outwardly. He stood upright whilst the turmoil continued, with head erect and hands held behind his back. Insults and jeers flew at him from every side. But he never winced. The rabble called him, “Traitor, Liar, Tyrant!” and various other names impossible to record. But he waited in seeming patience, until the crowd, eager to hear more, fell to comparative stillness once more. Then Pochart’s rasping voice cut through the silence, like the sound of a file against metal.
@@ -8803,7 +8812,8 @@ Even now Pochart was on his feet again, shouting, gesticulating, banging his fis
 Of a truth all would have been well after that. Chauvelin passed a quivering hand across his brow. It was streaming with moisture. The strain had been immense. Mentally he felt broken by the effort. But he also felt that for the moment at least he had won the day. The *Moniteur* states definitely that: “*il y eût tout lieu de croire qu’un acquittement eût été applaudi.*” At any rate the applause at the moment was deafening, and if Chauvelin could have obtained a hearing for another sixty seconds he would have put the acquittal to the populace vote, and, as the *Moniteur* says, it would have been carried.
 
 ===Chinese===
-说实话，打那以后，一切本该顺顺当当了。肖维兰抬起一只发颤的手，抹了一把额头。额上汗涔涔的。这场煎熬实在非同小可。他自觉心力已被这一番力气使尽了。可他也觉出，至少此刻，他已经赢了这一天。《导报》言之凿凿地说：「*il y eût tout lieu de croire qu’un acquittement eût été applaudi*」（大有理由相信，一纸开释本会博得满堂喝彩）。不管怎样，那时的掌声确是震耳欲聋；倘若肖维兰能再争取到六十秒钟的倾听，他就会把开释付诸民众表决，而且正如《导报》所说，必定通得过。
+
+说实话，打那以后，一切本该顺顺当当了。肖维兰抬起一只发颤的手，抹了一把额头。额上汗涔涔的。这场煎熬实在非同小可。他自觉心力已被这一番力气使尽了。可他也觉出，至少此刻，他已经赢了这一天。《导报》言之凿凿地说：「*il y eût tout lieu de croire qu』un acquittement eût été applaudi*」（大有理由相信，一纸开释本会博得满堂喝彩）。不管怎样，那时的掌声确是震耳欲聋；倘若肖维兰能再争取到六十秒钟的倾听，他就会把开释付诸民众表决，而且正如《导报》所说，必定通得过。
 
 ===Original===
 What would have happened afterwards nobody can say. The most fickle entity in the world is a multitude, and of all the multitudes, an audience watching the suffering of a fellow-creature is the most fickle and the most callous. For the next two or three minutes at any rate, Chauvelin held the sympathy of the crowd. Fleurette did not count either way. For the spectators of this heartrending pageant she was just a thing, an insentient object placed there for their entertainment, the pivot round which circled their excitement. But Chauvelin, the father pleading for his daughter’s life, had won their sympathy﻿—the sympathy of tiger-cats, satiated for the moment and licking their chops in the intervals of snarling.
@@ -8907,7 +8917,8 @@ But none of these things happened. Rather by that perversity which is peculiar t
 One must of necessity turn once more to the *Moniteur* of the 22nd Messidor year II of the Republic One and Indivisible. There in the *Choix des Rapports* XXV 516﻿–﻿17, despite its sobriety of language and paucity of detail, there is ample proof that throughout the proceedings it was the action of one unknown that precipitated the final catastrophe. “*Un géant*,” we are told, “*fût le premier à lancer l’accusation fausse contre le Président du Tribunal, et un tumulte irrépressible s’ensuivit*.”
 
 ===Chinese===
-我们势必还得再一次去翻统一不可分割的共和国二年穗月（Messidor）二十二日那期的《导报》（*Moniteur*）。在《报告选辑》（*Choix des Rapports*）XXV 卷 516–17 页上，尽管措辞节制、细节寥寥，却不乏充分的证据，证明整场审判的进程中，正是那一个无名之人的行动，促成了最后这场大祸。据载：「一个巨人第一个抛出对法庭庭长的虚假指控，随之而起的是一场无法遏止的骚乱」（*Un géant fût le premier à lancer l’accusation fausse contre le Président du Tribunal, et un tumulte irrépressible s’ensuivit*）。
+
+我们势必还得再一次去翻统一不可分割的共和国二年穗月（Messidor）二十二日那期的《导报》（*Moniteur*）。在《报告选辑》（*Choix des Rapports*）XXV 卷 516–17 页上，尽管措辞节制、细节寥寥，却不乏充分的证据，证明整场审判的进程中，正是那一个无名之人的行动，促成了最后这场大祸。据载：「一个巨人第一个抛出对法庭庭长的虚假指控，随之而起的是一场无法遏止的骚乱」（*Un géant fût le premier à lancer l』accusation fausse contre le Président du Tribunal, et un tumulte irrépressible s』ensuivit*）。
 
 ===Original===
 “False,” you observe. But on that 16th day of June 1794, Chauvelin of the National Convention, member of committees and confidant of Robespierre, did, we know, stand in danger of being dragged out into the open and hung on the nearest lamp post. The crowd was in no mood even to wait for the paraphernalia of the guillotine. They wanted to see the arch-traitor, the perjurer, who had sworn false oaths and lied in order to save himself and his brood, hang then and there. The giant spoken of in the *Choix des Rapports* had, it seems, hardly waited till the words were out of Fleurette’s mouth, before he pushed his way to the forefront of the crowd, with vigorous play of his powerful elbows. Down he was now, in the body of the court. In the struggle, his ragged shirt had been half torn off his shoulders, and his broad chest and sinewy arms could be seen, nude and immense, and coated with grime. Out of one of the pockets of his tattered breeches he had produced another uncooked carrot, and into this he bit lustily, then with a wide sweep of the arm he launched one by one against the President of the Tribunal the damning invectives which the *Moniteur* has characterized as false. “Traitor!” he cried. “Liar and perjurer! Citizens all, have you in all your lives ever witnessed such infamy?”
@@ -9063,7 +9074,8 @@ Three men in the forefront of the crowd were at that moment standing quite close
 “*Un tumulte irrépressible s’ensuivit*,” says the *Choix des Rapports* in the *Moniteur* of the 22nd Messidor. Tumult is but a poor word to express the actions of that multitude. Men and women and children had become blind, insentient with lust, mad with hatred and excitement.
 
 ===Chinese===
-《报告选辑》在穗月二十二日的《导报》上写道：「随之而起的是一场无法遏止的骚乱」（*Un tumulte irrépressible s’ensuivit*）。「骚乱」这个词，实在描不尽那群人的行状。男人、女人和孩子，全都瞎了眼，欲念烧得没了知觉，仇恨和亢奋逼得发了狂。
+
+《报告选辑》在穗月二十二日的《导报》上写道：「随之而起的是一场无法遏止的骚乱」（*Un tumulte irrépressible s』ensuivit*）。「骚乱」这个词，实在描不尽那群人的行状。男人、女人和孩子，全都瞎了眼，欲念烧得没了知觉，仇恨和亢奋逼得发了狂。
 
 ===Original===
 “Take your places for the spectacle,” the Titan shouted, “and I’ll bring along the actors for you.”

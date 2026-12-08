@@ -38,13 +38,14 @@ The smoke of the powder prevented us from seeing what was going on without or wi
 “Augustine! Augustine! where art thou?” I called to my friend. But Augustine did not appear. In that moment of alarm, not finding either doorway or ladder to descend, I ran to a window to throw myself out; and the spectacle which met my eyes obliged me to draw back without strength or breath. While the cannons of San José were essaying on the right to bury us in the ruins of the house, and seemed to be accomplishing it without effort, in front of and towards the gardens of San Augustine, the French infantry had succeeded at last in penetrating the breaches, killing those unhappy creatures scarcely to be called men, and finishing those who were already dying, for indeed their desperate agony could not be called life.
 
 ===Chinese===
-“*Cuerno, recuerno!*（见鬼，真是见鬼！）”加尔塞斯大叔喊道，“这房子要是塌下来压在咱们头上可怎么办！”
+
+「*Cuerno, recuerno!*（见鬼，真是见鬼！）」加尔塞斯大叔喊道，「这房子要是塌下来压在咱们头上可怎么办！」
 
 火药的硝烟遮蔽了视线，外面也好，屋里也好，正发生着什么一概看不见。
 
-“到街上去！到街上去！”皮尔利喊着，从一扇窗口纵身跳了出去。
+「到街上去！到街上去！」皮尔利喊着，从一扇窗口纵身跳了出去。
 
-“奥古斯丁！奥古斯丁！你在哪儿？”我呼唤着我的朋友。可是奥古斯丁没有露面。在那惊惶的一刻，我找不到下去的门口，也找不到梯子，便奔向一扇窗口要纵身往外跳；然而撞入眼帘的景象，弄得我气力全无、呼吸皆失，只得缩了回来。圣何塞的大炮正在右面设法把我们埋进这座房屋的废墟里，而且似乎不费吹灰之力就要办到；而在正面、朝圣奥古斯丁园子的方向，法军步兵终于突进了缺口，杀戮那些简直已算不上人的不幸生灵，又把那些行将咽气的人一一了结——他们那绝望的垂死挣扎，实在也谈不上是活着了。
+「奥古斯丁！奥古斯丁！你在哪儿？」我呼唤着我的朋友。可是奥古斯丁没有露面。在那惊惶的一刻，我找不到下去的门口，也找不到梯子，便奔向一扇窗口要纵身往外跳；然而撞入眼帘的景象，弄得我气力全无、呼吸皆失，只得缩了回来。圣何塞的大炮正在右面设法把我们埋进这座房屋的废墟里，而且似乎不费吹灰之力就要办到；而在正面、朝圣奥古斯丁园子的方向，法军步兵终于突进了缺口，杀戮那些简直已算不上人的不幸生灵，又把那些行将咽气的人一一了结——他们那绝望的垂死挣扎，实在也谈不上是活着了。
 
 ===Original===
 From the neighboring alleys came a horrible fire. The cannons of the Calle de Diezma took the place of those of the conquered battery. But the breach taken, the French were securing themselves on the walls. It was impossible for me to feel in my soul a spark of energy on beholding such stupendous disaster.
@@ -54,11 +55,12 @@ I fled from the window, terrified﻿—beside myself. A piece of the wall cracke
 “Augustine! Augustine!” I called again. At last I saw him among those who were running from one room to another, going up a ladder which led to a garret.
 
 ===Chinese===
+
 邻近的小巷里射出可怕的火力。迭斯马街上的大炮接替了失守炮台上的炮火。但缺口既已陷落，法军便在城墙上站稳了脚跟。眼见这般惊天动地的惨祸，我心中再难鼓起一丝元气。
 
-我从窗口逃开，吓得魂飞魄散——整个人失了方寸。一块墙体开裂，巨大的碎块纷纷坠落，一扇方窗变成了等腰三角形的口子；从屋顶的一角望得见天空。灰泥碎屑和木片打在我脸上。我跟着别人往里跑，他们喊着：“这边！这边！”
+我从窗口逃开，吓得魂飞魄散——整个人失了方寸。一块墙体开裂，巨大的碎块纷纷坠落，一扇方窗变成了等腰三角形的口子；从屋顶的一角望得见天空。灰泥碎屑和木片打在我脸上。我跟着别人往里跑，他们喊着：「这边！这边！」
 
-“奥古斯丁！奥古斯丁！”我又喊。终于，我看见他在那群从一间屋子奔到另一间屋子的人当中，正攀上通向阁楼的一道梯子。
+「奥古斯丁！奥古斯丁！」我又喊。终于，我看见他在那群从一间屋子奔到另一间屋子的人当中，正攀上通向阁楼的一道梯子。
 
 ===Original===
 “Are you alive?” I asked him.
@@ -68,9 +70,10 @@ I fled from the window, terrified﻿—beside myself. A piece of the wall cracke
 In the garret we broke through a partition wall, and passing into another room, we found an outside staircase. We descended and came to another house. Some soldiers followed, looking for a place to get into the street, and others remained there. The picture of that poor little room is indelibly fixed in my memory, with all its lines and colors, and flooded with plentiful light from a large window, opened upon the street. Portraits of the Virgin and of the saints covered the uneven walls. Two or three old trunks covered with goatskin stood on one side. On the other side we saw a woman’s clothes hanging upon hooks and nails, and a very high but poor-looking bed, although the sheets were fresh. In the window were three large flowerpots with plants in them. Sheltered behind them were two women firing furiously upon the French who occupied the breach. They had two guns. One was charging, the other firing. The one who was firing had been stooping to aim from behind the flowerpots. Resting the trigger a minute, she lifted her head a little to look at the field of battle.
 
 ===Chinese===
-“你还活着吗？”我问他。
 
-“不知道；这不打紧，”他答道。
+「你还活着吗？」我问他。
+
+「不知道；这不打紧，」他答道。
 
 在阁楼里，我们打通一堵隔墙，进到另一个房间，寻着一座露天楼梯。我们拾级而下，进到另一座房屋。有些士兵跟了下来，寻找通向街上的出路，另一些人则留在了那里。那间寒酸小屋的景象，连同它全部的线条与色彩，不可磨灭地烙在我的记忆里：一扇临街的大窗，把充盈的天光泻满全屋。凹凸不平的墙上挂满圣母与圣徒的画像。一侧立着两三口蒙着山羊皮的旧箱子。另一侧，我们看见女人的衣裳挂在挂钩和钉子上，还有一张很高却显得寒碜的床，虽然床单是新浆换的。窗台上摆着三只大花盆，盆里种着花木。掩在花盆后面的，是两个正朝占据缺口的法军猛烈开火的女人。她们有两支枪：一支装弹，一支施放。开枪的那一个一直俯身在花盆后面瞄准。她把手指歇离扳机片刻，微微抬起头来，望了一眼战场的情形。
 
@@ -84,10 +87,11 @@ She took no notice, and went on shooting. At last the house, which was even less
 The old woman did not speak. She could not speak. The two girls had taken her in their arms; but we took her in ours, charging them to bring our guns and whatever clothing they could save. We passed out into a court which opened into another street where the fire had not yet reached.
 
 ===Chinese===
-“玛努埃拉·桑乔，”我把手按在这位英勇姑娘的头上，喊道，“抵抗已经没有用处了。隔壁的房屋已经被圣何塞的炮台摧毁，炮弹已经开始落到这一座的屋顶上了。走吧。”
+
+「玛努埃拉·桑乔，」我把手按在这位英勇姑娘的头上，喊道，「抵抗已经没有用处了。隔壁的房屋已经被圣何塞的炮台摧毁，炮弹已经开始落到这一座的屋顶上了。走吧。」
 
 她毫不理会，只顾继续射击。终于，这座比左邻更经不住炮弹震荡的房屋颤抖起来，仿佛地基底下的大地也在打颤。玛努埃拉·桑乔撂下了枪。她同与她作伴的那个女人奔进一间内室，我听见她们在里面失声痛哭。我们走进去，只见两个姑娘正搀着一位残废的老妇人，老人挣扎着想从床上起来。
 
-“妈妈，没什么，”玛努埃拉柔声安抚着，随手抓起什么就往她身上盖，“我们不过是到街上去，因为这房子眼看就要塌了。”
+「妈妈，没什么，」玛努埃拉柔声安抚着，随手抓起什么就往她身上盖，「我们不过是到街上去，因为这房子眼看就要塌了。」
 
 老妇人没有说话。她说不出话来。两个姑娘已把她抱在怀里；但我们把她接了过来，嘱咐她们带上我们的枪，还有凡能抢出的衣物。我们出来走进一座小院，院子通向另一条街，炮火还没有波及那里。

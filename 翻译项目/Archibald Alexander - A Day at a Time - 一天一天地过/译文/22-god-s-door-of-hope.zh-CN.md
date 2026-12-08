@@ -16,11 +16,12 @@ In Italian history, during the Middle Ages, the republics of Pisa and Genoa were
 Our Lord and Master is very gracious to forgive us when we come to Him in penitence to tell Him of the position we have lost by our faithlessness or our cowardice, but He does not consent to the ultimate defeat of the very feeblest of His soldiers. “Go back and try again,” is His order. There are many, as Dr. Matheson says, who offer us a golden tomorrow, but it is only Christ who enables us to retrieve our yesterday. For His grace is more than forgiveness. It is the promise to reverse the memory of Achor, to turn defeat into victory even yet.
 
 ===Chinese===
+
 世人自有自己的一套救赎方案；对那跌倒的弟兄，人自己也能为他做点什么。但这方案无一例外要更换环境。世俗的智慧论到那把生活弄得一团糟的青年，便说：「把他打发到殖民地去，换一块土壤让他重新开始。」然而上帝的恩典应许了一个远更奇妙的救法。它使人在旧日失败的同一地点重新开始成为可能。它领人回到昔日不忠的现场，并应许给他一段新的记忆，要把旧日的涂抹净尽、救赎回来。上帝并不把沮丧灰心的人迁出他们的环境，而是在他们里面加上一种内里的东西，使他们能站在原地得胜。上帝镀以应许之光的，并不是什么新而未试的领域，而是人已经失败跌倒的旧地方。上帝以之赐给祂子民作为希望之门的，正是亚割谷（Achor）——以色列战败之地，亚干（Achan）蒙羞犯罪之所。
 
 在意大利历史上，中世纪的比萨与热那亚两个共和国之间战事频仍，有一次，热那亚人在梅洛里亚岛（Meloria）附近的一场海战中大败。过了几年，一位热那亚将领率舰队重返那片水域，说道：「这就是那块因热那亚人的一次败绩而闻名的礁石。一场胜仗要使它永垂不朽。」果然，随后的一战以热那亚的大获全胜告终。上帝向一切信靠祂的战败之灵所伸出的，正是这样的盼望。祂指着我们的亚割谷——那处满载我们不愿想起之记忆的地方——对我们说：那就是你的希望之门，回去再试一次吧。凡靠祂的力量回去的人，都得以在旧日的羞愧之上写下新的记忆。
 
-当我们带着悔罪的心来到祂面前，向祂诉说我们因失信或怯懦而失去的地位时，我们的主、我们的夫子极愿赦免我们；但祂绝不容许祂的士兵中最软弱的那一个至终败亡。「回去，再试一次」，是祂的命令。正如马西森博士（George Matheson）所说，许多人能应许我们一个金色的明天，惟有基督能使我们赎回我们的昨天。因为祂的恩典不止于赦免；它应许翻转亚割的记忆，使失败至今仍能化为得胜。
+当我们带着悔罪的心来到祂面前，向祂诉说我们因失信或怯懦而失去的地位时，我们的主、我们的夫子极愿赦免我们；但祂绝不容许祂的士兵中最软弱的那一个至终败亡。「回去，再试一次」，是祂的命令。正如乔治·马西森博士（George Matheson）所说，许多人能应许我们一个金色的明天，惟有基督能使我们赎回我们的昨天。因为祂的恩典不止于赦免；它应许翻转亚割的记忆，使失败至今仍能化为得胜。
 
 ===Original===
 Achor, further, literally means “trouble,” and it is a great thing for us when we have learned that even there God has for us a door of hope.
@@ -58,7 +59,8 @@ There is a door of Hope even in the valley of Trouble, and those who tread it in
 There is one other class who need to know that even in Achor there is a door of hope, the depressed and discouraged. Phillips Brooks once declared, “I came near doing a dreadful thing the other day. I was in East Boston and I suddenly felt as if I must get away from everything for a while. I went to the Cunard dock and asked if the steamer had sailed. She had been gone about an hour. I believe if she had still been there, I should have absconded.” I wonder if there is anyone who has not known that feeling? When duty is dull, and circumstances discouraging, when we seem to be merely ploughing the sands, “Oh,” we say, “for the wings of a dove!” Comfort and happiness and salvation seem to lie solely in escape. And it may be that they do. But more often the trouble is in ourselves, and would travel with us to the new post.
 
 ===Chinese===
-在苦难之谷里，连一扇希望之门也有；凡与上帝同行踏过此谷的人，必不至寻它不见。
+
+甚至在苦难之谷里，也有一扇希望之门；凡与上帝同行踏过此谷的人，必不至寻它不见。
 
 还有另一类人需要知道，就在亚割之中也有一扇希望之门，那就是沮丧灰心的人。菲利普斯·布鲁克斯（Phillips Brooks）有一次宣称：「前几天，我险些做了一件可怕的事。我在东波士顿，忽然觉得非暂时逃离一切不可。我走到冠达码头，问那艘轮船开了没有。船已开出约莫一个小时。我相信，倘若它还在那里，我就早已远走高飞了。」我不知道有谁从来不曾体味过这种心情？当职责沉闷、环境令人气馁，当我们似乎只是在沙地上白白犁田之时，我们便说：「但愿我有鸽子的翅膀！」安慰、幸福与拯救，似乎唯有在逃离之中才能寻见。或许果真如此。但更常见的是，症结原在我们自己里面，并且会随我们一同前往新的岗位。
 

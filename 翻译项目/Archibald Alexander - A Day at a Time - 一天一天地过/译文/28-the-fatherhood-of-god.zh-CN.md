@@ -14,9 +14,10 @@ If it were a conceivable thing that we had to part with all the words of Scriptu
 At the warm reassuring touch of that "How much more your heavenly Father" whole systems of brainy divinity vanish away! The truth of the Fatherhood of God, vouched for and lived on by Jesus, kills men's hard and unworthy and hurtful thoughts about God as sunshine kills the creatures that breed and prevail in darkness and ignorance. They can no more live alongside of a realisation that Christ's name for God is His true name, and really describes His attitude to all the sons of men, than the dark, creepy things that live under the stone can remain there when you turn it over and let in the air and the light.
 
 ===Chinese===
+
 倘若可以设想：我们不得不舍去圣经的全部话语，只留一句，而又蒙允许自己挑选那一句，那么我们当中有些人就会选留耶稣那句伟大的宣告——「你们虽然不好，尚且知道……何况……你们的天父。」因为，有了这一句，我们对于上帝的爱与父性，仍然富足有余。我们仍然知道基督对上帝那统摄一切的观念，仍然持有祂论到上帝的末了、也是最高的言语。我们仍然能够升上去——像耶稣不仅许可、更是邀请我们做的那样——从地上真实父性那道小小的断弧，升到天上那完全的圆环。
 
-只要那「何况你们的天父」温暖而叫人安心的触碰一临到，整套套自作聪明的神学体系便烟消云散！上帝的父性这条真理，由耶稣亲自印证，也由耶稣终生倚靠，它必要杀灭人心中那些关于上帝的冷酷、卑下、有害的念头，正如阳光杀灭在黑暗与蒙昧中滋生繁衍的造物。人一旦认识到，基督对上帝的称呼就是祂真实的名字，实在描述了祂对世人众子的态度，那些念头就再也无法存留，正如石头底下那些阴暗爬行的东西，你把石头翻过来、放进空气与光，它们就无法仍留在原处一样。
+只要那「何况你们的天父」温暖而叫人安心的触碰一临到，整套自作聪明的神学体系便烟消云散！上帝的父性这条真理，由耶稣亲自印证，也由耶稣终生倚靠，它必要杀灭人心中那些关于上帝的冷酷、卑下、有害的念头，正如阳光杀灭在黑暗与蒙昧中滋生繁衍的造物。人一旦认识到，基督对上帝的称呼就是祂真实的名字，实在描述了祂对世人众子的态度，那些念头就再也无法存留，正如石头底下那些阴暗爬行的东西，你把石头翻过来、放进空气与光，它们就无法仍留在原处一样。
 
 ===Original===
 But, say some, you must not carry the truth of God's Fatherhood too far. What is too far? I ask. I want to carry it, and I believe Christ means us to carry it, as far as ever it will stretch, and that is "as far as the East is from the West." Think of a father's *goodwill*. It is conceivable that other men may do you a deliberate wrong. But you are entitled to believe that your father won't. You may not understand what he proposes, but you can be quite sure that he means only your good. Henry Drummond tells how his early days were made miserable by the conception he had of God as of some great staring eye in the heavens watching all he did. But that is a policeman's eye, not a father's.
@@ -44,9 +45,10 @@ The danger, however, is not that we abuse God's grace knowingly and in callous c
 Every parent ought to know Coventry Patmore's beautiful lyric, "The Toys." In it a father tells how, when his little son had been disobedient again and again, he struck him, and sent him with hard words and unkissed to bed—"his mother, who was patient, being dead." And when, later, he went upstairs to see him, he found him asleep, his lashes still wet with tears, and—what touched him most—on a table beside his bed all his little treasures heaped together to comfort his sad heart—a box of counters, and a red-veined stone, a piece of glass abraded by the beach, and six or seven shells, a bottle with blue bells, and two French copper coins—all his little store of precious things.
 
 ===Chinese===
+
 然而，危险并不在于我们明知故犯、麻木自得地滥用上帝的恩典。我以为，更大的危险倒在于：我们从来不曾真正接受、真正体会到那位属天之父恩慈的怜恤和祂的乐意饶恕，并把我们的生命建造在其上。
 
-每位作父母的都应当知道考文垂·帕特莫尔（Coventry Patmore）那首优美的抒情诗《玩具》（"The Toys"）。诗中一位父亲讲述：他的小儿子再三不听话，他打了他，用严厉的话语、不曾亲吻，就把他打发上床——「他那素来忍耐的母亲，已经去世了。」后来他上楼去看他，见他已经睡着，睫毛上还挂着泪珠；而最叫他心头受感的是：床边的小桌上，堆着他所有的小珍宝，好安慰他那颗忧愁的小心——一盒筹码，一块带红纹的石子，一粒被沙滩磨蚀的玻璃，六七枚贝壳，一瓶蓝铃花，还有两枚法国铜币——全是他那小小的一库珍藏。
+每位作父母的都应当知道考文垂·帕特莫尔（Coventry Patmore）那首优美的抒情诗《玩具》（*The Toys*）。诗中一位父亲讲述：他的小儿子再三不听话，他打了他，用严厉的话语、不曾亲吻，就把他打发上床——「他那素来忍耐的母亲，已经去世了。」后来他上楼去看他，见他已经睡着，睫毛上还挂着泪珠；而最叫他心头受感的是：床边的小桌上，堆着他所有的小珍宝，好安慰他那颗忧愁的小心——一盒筹码，一块带红纹的石子，一粒被沙滩磨蚀的玻璃，六七枚贝壳，一瓶蓝铃花，还有两枚法国铜币——全是他那小小的一库珍藏。
 
 ===Original===
 > So when that night I prayed

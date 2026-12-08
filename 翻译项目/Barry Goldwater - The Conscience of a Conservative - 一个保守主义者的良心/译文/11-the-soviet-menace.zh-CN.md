@@ -64,7 +64,8 @@ We do not, of course, want to achieve victory by force of arms. If possible, ove
 The rallying cry of an appeasement organization, portrayed in a recent novel on American politics, was “I would rather crawl on my knees to Moscow than die under an Atom bomb.” This sentiment, of course, repudiates everything that is courageous and honorable and dignified in the human being. We must﻿—as the first step toward saving American freedom﻿—affirm the contrary view and make it the cornerstone of our foreign policy: that we would rather die than lose our freedom. There are ways which I will suggest later on﻿—not easy ways, to be sure﻿—in which we may save both our freedom *and* our lives; but all such suggestions are meaningless and vain unless we first understand what the objective is. We want to stay alive, of course; but more than that we want to be free. We want to have peace; but before that we want to establish the conditions that will make peace tolerable. “Like it or not,” Eugene Lyons has written, “the great and inescapable task of our epoch is not to end the Cold War but to win it.”
 
 ===Chinese===
-在最近一部描写美国政治的小说里，一个绥靖组织的鼓动口号是：「我宁肯跪着爬向莫斯科，也不愿死在原子弹底下。」这种心绪，自然把人身上一切有勇气、有荣誉感、有尊严的东西全盘否弃。我们必须——作为挽救美国自由的第一步——申明相反的立场，并把它立为我们外交政策的基石：我们宁死也不丧失自由。下文我会提出一些办法——诚然不是容易的办法——凭此我们或许能既保住自由，*又*保住性命；但除非我们先弄清目标是什么，一切这类提议都毫无意义、终归落空。我们当然想活下去；但更要紧的，我们要自由。我们要和平；但在那之前，我们要先确立使和平变得可以容忍的条件。尤金·莱昂斯（Eugene Lyons）写道：「无论你喜欢与否，我们这个时代伟大而无可回避的任务，不是结束冷战，而是打赢冷战。」
+
+在最近一部描写美国政治的小说里，一个绥靖组织的鼓动口号是：「我宁肯跪着爬向莫斯科，也不愿死在原子弹底下。」这种心绪，自然把人身上一切有勇气、有荣誉感、有尊严的东西全盘否弃。我们必须——作为挽救美国自由的第一步——申明相反的立场，并把它立为我们外交政策的基石：我们宁死也不丧失自由。下文我会提出一些办法——诚然不是容易的办法——凭此我们或许能既保住自由，*又*保住性命；但除非我们先弄清目标是什么，一切这类提议都毫无意义、终归落空。我们当然想活下去；但更要紧的，我们要自由。我们要和平；但在那之前，我们要先确立使和平变得可以容忍的条件。尤金·里昂斯（Eugene Lyons）写道：「无论你喜欢与否，我们这个时代伟大而无可回避的任务，不是结束冷战，而是打赢冷战。」
 
 ===Original===
 I suggest that we look at America’s present foreign policy, and ask whether it is conducive to victory. There are several aspects of this policy. Let us measure each of them by the test: Does it help defeat the enemy?
@@ -72,7 +73,7 @@ I suggest that we look at America’s present foreign policy, and ask whether it
 ===Chinese===
 我提议我们检视美国当前的外交政策，问一问它是否有助于取得胜利。这项政策有若干侧面。让我们用这把检验尺逐一衡量：它是否有助于击败敌人？
 
-Defensive Alliances / 防御性同盟
+### Defensive Alliances / 防御性同盟
 
 ===Original===
 Through NATO, SEATO and the Central Treaty Organization in mid-Asia, we have served notice on the Kremlin that overt Communist aggression in certain areas of the world will be opposed by American arms. It is likely that the existence of these alliances has helped discourage military adventurism by the Communists.
@@ -110,7 +111,7 @@ Finally﻿—and I consider this the most serious defect of all﻿—the allianc
 ===Chinese===
 最后——我认为这是全部缺陷中最严重的一条——同盟体系就其本性与取向而言是全然防御性的。鉴于共产党人进取的进攻战略，这一事实最终注定它要失败。处于战争之中的国家，若采取纯防御的战略，休想指望长久存活。正如拒绝出拳的拳击手迟早要被击倒，一味设防的国家迟早要被击溃。只要同敌人的每一次遭遇都依对方的主动、在对方选定的场地、用对方选定的武器来进行，我们就会把冷战一直输下去。
 
-Foreign Aid / 对外援助
+### Foreign Aid / 对外援助
 
 ===Original===
 Another aspect of our policy is the Foreign Aid program. To it, in the last fourteen years, we have committed over eighty billions of American treasure﻿—in grants, loans, material, and technical assistance. I will not develop here what every thinking American knows about this Gargantuan expenditure﻿—that it has had dire consequences, not only for the American taxpayer, but for the American economy; that it has been characterized by waste and extravagance both overseas and in the agencies that administer it; and that it has created a vast reservoir of anti-Americanism among proud peoples who, however irrationally, resent dependence on a foreign dole. I would rather put the question, Has the Foreign Aid program, for all of its drawbacks, made a compensating contribution toward winning the Cold War?
@@ -178,7 +179,7 @@ In the future, if our methods are to be in tune with our true objectives, we wil
 ===Chinese===
 今后，倘若要让我们的方法同真正的目标合拍，我们将把对外援助限于军事与技术援助，只提供给那些需要它、并矢志于击败世界共产主义这一共同目标的国家。
 
-Negotiations / 谈判
+### Negotiations / 谈判
 
 ===Original===
 As I write, the world is waiting for another round of diplomatic conferences between East and West. A full scale summit meeting is scheduled for Spring; later on, President Eisenhower and Premier Khrushchev will have further talks in the Soviet Union. And we are told that this is only the beginning of a long-range American policy to try to settle world problems by “negotiation.”
@@ -196,7 +197,8 @@ As the preparations for the Spring meetings go forward, I am struck by a singula
 I maintain there *is* harm in talking under present conditions. There are several reasons why this is so. First of all, Communists do not look upon negotiations, as we do, as an effort to reach an agreement. For them, negotiations are simply an *instrument* of political warfare. For them, a summit meeting is another battle in the struggle for the world. A diplomatic conference, in Communist language, is a “propaganda forum from which to speak to the masses over the heads of their leaders.”
 
 ===Chinese===
-我要指出：在目前的条件下，谈话*确有*害处。何以如此，有数条理由。首先，共产党人不象我们这样，把谈判看作达成协议的努力。对他们来说，谈判不过是政治战的一种*工具*。在他们眼里，一次首脑会议，不过是争夺世界的斗争中的又一场战斗。用共产党的话说，一次外交会议，是一个「越过各国领导人直接向群众讲话的宣传讲坛」。
+
+我要指出：在目前的条件下，谈话*确有*害处。何以如此，有数条理由。首先，共产党人不像我们这样，把谈判看作达成协议的努力。对他们来说，谈判不过是政治战的一种*工具*。在他们眼里，一次首脑会议，不过是争夺世界的斗争中的又一场战斗。用共产党的话说，一次外交会议，是一个「越过各国领导人直接向群众讲话的宣传讲坛」。
 
 ===Original===
 Of course, if the Communists can obtain a formal agreement beneficial to them, so much the better. But if not the negotiations themselves will provide victory enough. For example, when the Soviets challenged our rights in West Berlin, we handed them a victory by the mere act of sitting down at the conference table. By agreeing to negotiate on that subject, we agreed that our rights in Berlin were “negotiable”﻿—something they never were before. Thus we acknowledged, in effect, the inadequacy of our position, and the world now expects us to adjust it as proof of our good faith. Our answer to Khrushchev’s ultimatum should have been that the status of West Berlin concerns only West Berliners and the occupying powers, and is therefore not a matter that we are prepared to discuss with the Soviet Union. That would have been the end of the Berlin “crisis.”
@@ -222,7 +224,7 @@ The next time we are urged to rush to the conference table in order to “relax 
 ===Chinese===
 下一次再有人敦促我们赶赴谈判桌去「缓和国际紧张局势」时，让我们用这个简单的事实来定夺反应：东西方之间仅有的那些「紧张」，都是共产党人制造的，而且是蓄意制造的。因此，凭克里姆林宫的单方面行动，它们就可以被「缓和」。而一旦我们决定用「谈判达成的妥协」来缓和紧张，我们就已经决定让西方交出某种有价值的东西。
 
-The "Exchange" Program / 「交流」计划
+### The "Exchange" Program / 「交流」计划
 
 ===Original===
 In recent months, the so-called exchange program has become an increasingly prominent feature of American foreign policy. The program began modestly enough in 1955 at the Geneva Summit Meeting, when we agreed with the Soviets to promote “cultural exchanges” between the two countries. Since then we have exchanged everything from opera companies and basketball teams to trade exhibitions and heads of governments. We are told that these exchanges are our best hope of peace﻿—that if only the American and Russian peoples can learn to “understand” each other, they will be able to reconcile their differences.
@@ -278,7 +280,7 @@ Many people contend that a “normalization” of Soviet-American relations, as 
 ===Chinese===
 许多人主张，交流计划所设想的美苏关系「正常化」，不过是给予共产党政权外交承认这一做法在逻辑上的延伸。我同意。既然如此，我认为美国重新审视它同共产党政权的外交关系问题，才是明智之举。我们时常听到有人说，承认使我们得以在共产党国家收集情报。然而我不知道，我们在莫斯科的外交使团在这方面带来的任何一点好处，有哪一点不会加倍地归到苏联头上——凭它派驻华盛顿及美国其他城市的外交间谍班子。撇开间谍活动的可能不谈，我相当确信：一旦我们宣布美利坚合众国不承认赫鲁晓夫先生那伙凶残的捧场者是俄国人民或任何别国人民的合法统治者，我们处理冷战的整个路数就会立刻好转。撤销承认不仅会使美国人民对共产主义的态度更趋强硬；它还会给被奴役的人民以勇气，帮助他们推翻囚禁他们的人。我们不承认红色中国的现行政策是完全正确的，这项政策背后的理由同样适用于苏联及其欧洲卫星国。如果我们的目标是赢得冷战，我们现在就着手，拒绝把我们道义上的支持给予那些我们决意击败的政权。
 
-Disarmament / 裁军
+### Disarmament / 裁军
 
 ===Original===
 For many years, our policy-makers have paid lip-service to the idea of disarmament. This seems to be one of the ways, in modern diplomacy, of proving your virtue. Recently, however﻿—under strong Communist propaganda pressure﻿—we have acted as though we mean this talk to be taken seriously. I cite our government’s momentous decision to suspend nuclear tests.
@@ -328,7 +330,7 @@ If our objective is victory over Communism, we must achieve superiority in all o
 ===Chinese===
 如果我们的目标是战胜共产主义，我们就必须在一切可能有助于达成这一目标的武器——军事的，以及政治的和经济的——上都取得优势。这样一项计划要花钱；但只要钱花得明智而有效率，我就愿意花。我不赞成为国家的安全「节省」。作为一个保守主义者（Conservative），我痛惜供养世界上头号军事建制所需要的那笔巨额税款。但我更加痛惜外国征服得逞的前景——而一旦失去那个军事建制，这种征服顷刻便能实现。
 
-United Nations / 联合国
+### United Nations / 联合国
 
 ===Original===
 Support of the United Nations, our leaders earnestly proclaim, is one of the cornerstones of American foreign policy. I confess to being more interested in whether American foreign policy has the support of the United Nations.
@@ -384,7 +386,7 @@ Withdrawal from the United Nations is probably not the answer to these problems.
 ===Chinese===
 退出联合国，恐怕不是解决这些问题的办法。出于若干理由，那条路并不可行。但我们应该确保：我们所承担义务的性质，必须是足以增进美国利益的；而这将要求改变我们目前对联合国的某些态度和政策。让那些「联合国至上」派——此辈在我国为数不少——把他们对「国际合作」的热情放到恰当的位置上。让他们明白：战胜共产主义必须*先于*持久和平的实现。一句话，让他们盯住目标不放。
 
-Aid to Communist Governments / 对共产党政府的援助
+### Aid to Communist Governments / 对共产党政府的援助
 
 ===Original===
 There is one aspect of our policy that *is* offensive-minded﻿—in the minds of its authors, anyway. Its effect, unfortunately, is exactly opposite to the one intended.
@@ -422,7 +424,7 @@ We must realize that the captive *peoples* are our friends and potential allies�
 ===Chinese===
 我们必须认识到：被奴役的*人民*是我们的朋友和潜在的同盟者——而不是他们的统治者。一个真正以进攻为念的战略，会承认被奴役的人民是我们在反共战争中最强大的武器，并且会鼓励他们推翻囚禁他们的人。强化那些囚禁者的政策，只会把共产主义帝国内部的那场大震荡往后拖延——而那场震荡，正是我们不诉诸核战争而击败共产主义的最大指望。
 
-Toward Victory / 迈向胜利
+### Toward Victory / 迈向胜利
 
 ===Original===
 By measuring each aspect of our foreign policy against the standard﻿—Is it helpful in defeating the enemy?﻿—we can understand why the past fourteen years have been marked by frustration and failure. We have not gotten ahead because we have been travelling the wrong road.
@@ -442,7 +444,7 @@ It is less easy to stake out the right road. For in terms of our own experience 
 ===Chinese===
 1. 关键的标桩是目标，我们绝不可让它离开视线。目标不是同共产主义进行一场斗争，而是打赢这场斗争。
 
-Our Goal Must Be Victory / 我们的目标必须是胜利
+### Our Goal Must Be Victory / 我们的目标必须是胜利
 
 ===Original===
 2. Our strategy must be primarily offensive in nature. Given the dynamic, revolutionary character of the enemy’s challenge, we cannot win merely by trying to hold our own. In addition to parrying his blows, we must strike our own. In addition to guarding our frontiers, we must try to puncture his. In addition to keeping the free world free, we must try to make the Communist world free. To these ends, we must always try to engage the enemy at times and places, and with weapons, of our own choosing.

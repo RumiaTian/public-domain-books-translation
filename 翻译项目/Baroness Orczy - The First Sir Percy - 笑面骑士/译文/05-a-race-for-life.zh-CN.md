@@ -1,6 +1,6 @@
 ## V A Race for Life / V 生死竞逐
 
-### I / 一
+### I / I
 
 ===Original===
 As for Diogenes, he reached Zutphen in the small hours of the morning, and after a few hours’ rest pushed on to Vorden at dawn. He himself would have deprecated any suggestion of making of this journey across the Veluwe a romantic adventure. The upland, under its covering of snow, held neither terrors nor secrets for him. The wind, the stars, an unerring instinct and sound knowledge of the scarce visible tracks, guided him across the arid waste. A real child of the open, he had less difficulty in finding his way across such a Godforsaken wild than he would through the intricate streets of a city.
@@ -24,14 +24,14 @@ Thanks to that faithful hypertrophied loon, the ambitious designs of the Archduc
 These were pleasing thoughts for the man on whose speed and resource these important plans depended. All that he chafed against was the imperative slowness of his progress, as the mist enveloped him more closely the nearer he got to the river. But withal it protected him, too, hid him mayhap from the prying eyes of vedettes on the watch. Already, judging by certain landmarks that met him on the way, Brummen was half a league behind him on his right, Hengles far away on the left, and Dieren not more than another league on ahead. For the last quarter of an hour he had heard from time to time the heavy booming sound, akin to the reverberation of distant cannonade, which came from the breaking and cracking of the ice as it drifted downstream. He put his horse to slow trot, as he pried through the mist for the first indication of a shortcut he knew of, which would take him to the river bank in less than half an hour.
 
 ===Chinese===
+
 可是这位孤身赶路的人，此刻哪有心思看风景。他巴不得天能更晴朗些，因为即便是他锐利的眼睛，也看不透那堵密不透风的雾墙后面正发生着什么。倘若毕达哥拉斯（Pythagoras）的耳朵没有听错，德·贝格（De Berg）就在那里，离此不远，只等时机一到便渡艾瑟尔河。
 
-多亏那个忠心耿耿、高大得过分的活宝，大公夫人（the Archduchess）的勃勃图谋如今仍有可能被挫败。德·贝格的大军还在艾瑟尔河右岸，只要马凯如他允诺的那样在正午开拔，敌军渡河便会困难重重，说不定根本无法得逞。
+多亏那个忠心耿耿、肥硕得过分的活宝，大公夫人（the Archduchess）的勃勃图谋如今仍有可能被挫败。德·贝格的大军还在艾瑟尔河右岸，只要马凯如他允诺的那样在正午开拔，敌军渡河便会困难重重，说不定根本无法得逞。
 
 这些念头令他心怀喜悦——这几桩重大的计划，全系于他的脚程与急智。他唯一焦躁的，是不得已的迟缓：越近河边，雾气把他裹得越紧。但这雾也在护着他，兴许还把他掩了起来，躲过守望哨探窥伺的眼睛。从沿途遇见的几处地标判断，布吕门（Brummen）已在他右后方半里格，亨格尔斯（Hengles）远在左手边，迪伦则就在前方不出一里格处。这一刻钟来，他不时听见一种沉重的隆隆声，宛如远处炮轰的回响——那是浮冰顺流漂下时迸裂碎开的声响。他放缓马步，徐徐小跑，一面透过雾气细察，搜寻他熟知的那条近道的第一丝迹象——走那条道，不出半个钟头就能把他带到河岸。
 
-
-### II / 二
+### II / II
 
 ===Original===
 The next moment he had spied the narrow track and set his horse to follow it; when suddenly, out of the mist, there came a loud report, and Diogenes heard the whistle of a bullet close to his ear. It almost grazed his shoulder. Without an instant’s pause, without turning to look whence had come this unexpected greeting, he set spurs to his horse and galloped at breakneck speed toward the river. Over fields and ditches; no thought of prudence now, only of speed! Mud and water flew out in all directions under the horse’s frantic gallopade, the plucky beast sinking at times almost to his knees in the marshy ground. A few minutes later—five, perhaps—Diogenes heard the sound of many hoofs behind him, obviously in pursuit. He turned to look this time, and through the mist vaguely discerned some three or four cavaliers, who were distant from him then less than two hundred yards. So far, so good! The Ijssel was close by now, and if, when he reached the banks, he turned off in the direction of the stream, he could easily reach the ford on this side of Brummen and get across—on foot, if need be, if his horse proved an obstacle to rapid progress.
@@ -62,7 +62,7 @@ The ford now lay well behind him. The waters of the Ijssel, tossed for awhile up
 渡口这时已远远落在他身后。艾瑟尔河的水在浅滩上翻腾过一阵，流到这里愈发湍急。巨大的冰块在起伏的河面上随波漂浮，顺流奔大海而去。追兵中打头的那名骑兵，此刻已在他身后不足五十码；不止一颗子弹从这逃亡的骑手身边呼啸而过——一颗穿透了他的帽子，一颗擦过他的大腿，却没有一颗伤得他重。眼看与猎物间的距离越缩越短，追兵们相互呼应的呐喊已转为得胜的欢呼——就在这时，第欧根尼猛地一拽缰绳，一头扎进了河里。
 
 
-### III / 三
+### III / III
 
 ===Original===
 The Ijssel at this point is close on a quarter of a mile wide, her current is no longer sluggish, whilst the drifting ice-blocks constitute a peril which had to be boldly faced. But the mist, which hung thickly over the river, was the daring adventurer’s most faithful ally.

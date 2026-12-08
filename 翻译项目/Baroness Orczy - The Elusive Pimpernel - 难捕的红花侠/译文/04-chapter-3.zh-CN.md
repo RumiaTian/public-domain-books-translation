@@ -54,11 +54,12 @@ Then as Chauvelin seemed to have relapsed into sullen silence, he continued with
 “Ma foi! Citizen Chauvelin, were I standing in your buckled shoes, I would not lose another hour in trying to avenge mine own humiliation!”
 
 ===Chinese===
+
 「那你为什么不想办法挽回去年的败局呢？」罗伯斯庇尔温吞吞地问。「共和国对你已经是破例的耐心、破例的忍让了，肖夫兰公民。她顾念着你的诸多功劳和你众所周知的爱国之心。不过你可知道，」他意味深长地补了一句，「她可不养无用的工具。」
 
 见肖夫兰似乎又坠回了阴沉的缄默，他便拿出一如既往那种不祥的和气，接着说道：
 
-「Ma foi！（说真的！）肖夫兰公民，我若是站进你那双带扣鞋里，是一刻也不肯再耽搁，非报我自己这番奇耻大辱不可！」
+「说真的（*Ma foi!*）！肖夫兰公民，我若是站进你那双带扣鞋里，是一刻也不肯再耽搁，非报我自己这番奇耻大辱不可！」
 
 ===Original===
 “Have I ever had a chance?” burst out Chauvelin with ill-suppressed vehemence. “What can I do single-handed? Since war has been declared I cannot go to England unless the Government will find some official reason for my doing so. There is much grumbling and wrath over here, and when that damned Scarlet Pimpernel League has been at work, when a score or so of valuable prizes have been snatched from under the very knife of the guillotine, then, there is much gnashing of teeth and useless cursings, but nothing serious or definite is done to smother those accursed English flies which come buzzing about our ears.”
@@ -66,9 +67,10 @@ Then as Chauvelin seemed to have relapsed into sullen silence, he continued with
 “Nay! you forget, Citizen Chauvelin,” retorted Robespierre, “that we of the Committee of Public Safety are far more helpless than you. You know the language of these people, we don’t. You know their manners and customs, their ways of thought, the methods they are likely to employ: we know none of these things. You have seen and spoken to men in England who are members of that damned League. You have seen the man who is its leader. We have not.”
 
 ===Chinese===
-「我可曾有过一次机会？」肖夫兰终于按捺不住，迸出话来。「孤身一人，我能成什么事？宣战以来，政府若不替我寻个官面上的理由，我便去不了英格兰。这边满耳怨言、满腔怒火，等那个该死的红花侠同盟（the Scarlet Pimpernel League）得了手，等二十来条值钱的大鱼从断头台的铡刀底下生生被劫走，那边便是一片咬牙切齿和无谓的咒骂，可要认真扑灭那些围着咱们耳朵嗡嗡乱叫的英国苍蝇，却又没有一个人干一件正经的、动真格的事。」
 
-「不！你忘了，肖夫兰公民，」罗伯斯庇尔反驳道，「我们救国委员会（Committee of Public Safety）的人，比你更无能为力。你懂那些人的语言，我们不懂。你熟悉他们的风俗习惯、思维方式，猜得到他们可能使出的手段：这些我们一概不知。你在英格兰见过那个该死同盟的成员，同他们攀谈过。你见过他们的首领。我们没有。」
+「我可曾有过一次机会？」肖夫兰终于按捺不住，迸出话来。「孤身一人，我能成什么事？宣战以来，政府若不替我寻个官面上的理由，我便去不了英格兰。这边满耳怨言、满腔怒火，等那个该死的猩红石榴红同盟（the Scarlet Pimpernel League）得了手，等二十来条值钱的大鱼从断头台的铡刀底下生生被劫走，那边便是一片咬牙切齿和无谓的咒骂，可要认真扑灭那些围着咱们耳朵嗡嗡乱叫的英国苍蝇，却又没有一个人干一件正经的、动真格的事。」
+
+「不！你忘了，肖夫兰公民，」罗伯斯庇尔反驳道，「我们公共安全委员会（Committee of Public Safety）的人，比你更无能为力。你懂那些人的语言，我们不懂。你熟悉他们的风俗习惯、思维方式，猜得到他们可能使出的手段：这些我们一概不知。你在英格兰见过那个该死同盟的成员，同他们攀谈过。你见过他们的首领。我们没有。」
 
 ===Original===
 He leant forward on the table and looked more searchingly at the thin, pallid face before him.
@@ -94,9 +96,10 @@ He leant forward on the table and looked more searchingly at the thin, pallid fa
 “Nay! I know that well enough, and you may believe me, and you will, Citizen, when I say that I care but little about that. The question is, if I am to lure that man to France what will you and your government do to help me?”
 
 ===Chinese===
+
 「啊！可我认为你说得出。罢了！我不怪你守口如瓶。你想独享胜利的果实，想亲手做自己复仇的利器。人皆有情嘛！我看这再自然不过！可看在你自家性命的份上，公民，守着这个秘密也别太贪。你既认得那个人，就再去找到他，找到他，把他诱到法兰西来！我们要他——人民要他！人民要的东西若到不了手，是会反咬那些扣着猎物不放的人的。」
 
-「我明白，公民，这回重新缉拿红花侠，您自己的安危、您政府的安危也系在其间。」肖夫兰干巴巴地回敬。
+「我明白，公民，这回重新缉拿猩红石榴红，您自己的安危、您政府的安危也系在其间。」肖夫兰干巴巴地回敬。
 
 「还有你的脑袋，肖夫兰公民。」罗伯斯庇尔补上一句。
 
@@ -144,7 +147,8 @@ But Chauvelin did not flinch beneath that gaze which could make every cheek in F
 “You shall have the complete power of a military dictator in every town or borough of France which you may visit. The Revolutionary Government shall create you, before you start for England, Supreme Head of all the Subcommittees of Public Safety. This will mean that in the name of the safety of the Republic every order given by you, of whatsoever nature it might be, must be obeyed implicitly under pain of an arraignment for treason.”
 
 ===Chinese===
-「你将拥有军事独裁者的全权，行经法兰西的每一座城镇、每一座城邑皆然。在你动身去英格兰之前，革命政府将任命你为救国各小组委员会的最高首脑。这就意味着，凡以共和国安全之名，你下达的每一道命令，无论性质如何，都必须绝对服从，违者以叛国罪究办。」
+
+「你将拥有军事独裁者的全权，行经法兰西的每一座城镇、每一座城邑皆然。在你动身去英格兰之前，革命政府将任命你为公共安全各小组委员会的最高首脑。这就意味着，凡以共和国安全之名，你下达的每一道命令，无论性质如何，都必须绝对服从，违者以叛国罪究办。」
 
 ===Original===
 Chauvelin sighed a quick, sharp sigh of intense satisfaction, which he did not even attempt to disguise before Robespierre.
@@ -192,11 +196,12 @@ Now he was not only to be given one more chance to regain public favour, but he 
 With characteristic blandness he seemed to be entering into all Chauvelin’s schemes, to be helping in every way he could, for there was something at the back of his mind which he meant to say to the ex-ambassador, before the latter took his leave: something which would show him that he was but on trial once again, and which would demonstrate to him with perfect clearness that over him there hovered the all-powerful hand of a master.
 
 ===Chinese===
+
 肖夫兰一向受信任、受敬重。欧洲战争爆发前后，他为革命政府外交事务立下的功劳无可估量。有一度，他也是那个冷酷无情的十人团的成员——那个以罗伯斯庇尔为首、决意用流血的和空前残暴的法律统治法兰西的集团。
 
 但这位海绿色的「不可腐蚀者」后来对他厌了，继而设法把他排挤到一边，因为肖夫兰精明干练，况且他还具备种种无私爱国立场的品格——而恰恰这些，正是罗伯斯庇尔身上明摆着欠缺的东西。
 
-他未能把那个处处插手碍事的红花侠缉拿归案、送上断头台，这一败绩最终坐实了肖夫兰的失势。虽说未再受别的刁难，这一年他也被扔在无人问津的角落里慢慢发霉。用不了多久，他就会被忘得一干二净。
+他未能把那个处处插手碍事的猩红石榴红缉拿归案、送上断头台，这一败绩最终坐实了肖夫兰的失势。虽说未再受别的刁难，这一年他也被扔在无人问津的角落里慢慢发霉。用不了多久，他就会被忘得一干二净。
 
 如今他不仅又得到一个重获恩宠的机会，而且他所索要的那些权力，念及既定的目标，连罗伯斯庇尔本人也无法拒绝授予。可这位「不可腐蚀者」从来善妒，不肯让他高兴得太早。
 
@@ -210,11 +215,12 @@ With characteristic blandness he seemed to be entering into all Chauvelin’s sc
 “Oh! the last few weeks have been very profitable,” retorted Robespierre; “we have confiscated money and jewels from emigrant royalists to the tune of several million francs. You remember the traitor Juliette Marny, who escape to England lately? Well! her mother’s jewels and quite a good deal of gold were discovered by one of our most able spies to be under the care of a certain Abbé Foucquet, a *calotin* from Boulogne—devoted to the family, so it seems.”
 
 ===Chinese===
+
 「你只管报个数，要多少给多少，肖夫兰公民，」「不可腐蚀者」含着鼓励的微笑说道，「政府不会亏待你，你绝不会因为缺权短钱而误事。」
 
 「听说政府有这么一笔数不清的家底，倒真叫人愉快。」肖夫兰的挖苦干巴巴的。
 
-「哦！这几个星期进项颇丰，」罗伯斯庇尔反驳道，「我们从逃亡保王党人手里抄没的钱财珠宝，有好几百万法郎。你记得那个叛徒朱丽叶特·马尔尼（Juliette Marny）吧，最近逃去了英格兰？嘿！她母亲的珠宝和好一大批黄金，被我们一名最能干的密探查了出来，寄存在一个叫富凯神父（Abbé Foucquet）的人手里——布洛涅（Boulogne）来的一个*calotin*（教士佬），看样子对那家人忠心耿耿。」
+「哦！这几个星期进项颇丰，」罗伯斯庇尔反驳道，「我们从逃亡保王党人手里抄没的钱财珠宝，有好几百万法郎。你记得那个叛徒朱丽叶特·马尔尼（Juliette Marny）吧，最近逃去了英格兰？嘿！她母亲的珠宝和好一大批黄金，被我们一名最能干的密探查了出来，寄存在一个叫富凯神父（Abbé Foucquet）的人手里——布洛涅（Boulogne）来的一个『教士佬』（*calotin*），看样子对那家人忠心耿耿。」
 
 ===Original===
 “Yes?” queried Chauvelin indifferently.
@@ -262,7 +268,8 @@ Chauvelin somehow felt an unpleasant shiver running down his spine as Robespierr
 “Citizen Chauvelin,” said the Incorruptible, with some degree of dignified solemnity, “meseems that we very quickly understood one another this evening. Your own conscience, no doubt, gave you a premonition of what the purport of my summons to you would be. You say that you always hoped the Revolutionary Government would give you one great chance to redeem your failure of last year. I, for one, always intended that you should have that chance, for I saw, perhaps, just a little deeper into your heart than my colleagues. I saw not only enthusiasm for the cause of the People of France, not only abhorrence for the enemy of your country, I saw a purely personal and deadly hate of an individual man—the unknown and mysterious Englishman who proved too clever for you last year. And because I believe that hatred will prove sharper and more farseeing than selfless patriotism, therefore I urged the Committee of Public Safety to allow you to work out your own revenge, and thereby to serve your country more effectually than any other—perhaps more pure-minded—patriot would do. You go to England well-provided with all that is necessary for the success of your plans, for the accomplishment of your own personal vengeance. The Revolutionary Government will help you with money, passports, safe conducts; it places its spies and agents at your disposal. It gives you practically unlimited power, wherever you may go. It will not enquire into your motives, nor yet your means, so long as these lead to success. But private vengeance or patriotism, whatever may actuate you, we here in France demand you deliver into our hands the man who is known in two countries as the Scarlet Pimpernel! We want him alive if possible, or dead if it must be so, and we want as many of his henchmen as will follow him to the guillotine. Get them to France, and we’ll know how to deal with them, and let the whole of Europe be damned.”
 
 ===Chinese===
-「肖夫兰公民，」「不可腐蚀者」说，语气里带着几分庄重的郑重，「依我看来，今晚咱们彼此心领神会得很快。不用问，你自己的良心早有预感，我把你召来所为何事。你说，你一向指望革命政府给你一个挽回去年败绩的大好机会。而我呢，从来就没打算不给你这个机会，因为对我的同僚们而言，我兴许恰恰把你的心看得深了那么一层。我看到的，不只是你对法兰西人民事业的满腔热忱，不只是你对国家之敌的深恶痛绝，我还看到一种纯然出于私人的、不死不休的仇恨，恨的是一个具体的人——就是那个去年斗智胜过你的、面目不明而神秘的英国人。正因为我相信，仇恨终会比无私的爱国心更锋利、看得更远，我才力劝救国委员会许你自己去了断这段私怨，从而报效国家，比任何别个——心思兴许更纯洁些的——爱国者都更见成效。你去英格兰，行装齐备，你计划成功所需的一切、你一己私仇得报所需的一切，无不应有尽有。革命政府将资助你钱财、护照、通行证；它的密探和特工任你差遣。无论你走到哪里，它都给你近乎无限的权力。它不过问你的动机，也不过问你的手段，只要这些能通向成功。但私仇也罢，爱国也罢，无论驱使你的是什么，我们法兰西这里要求你交到我们手里的，是那个在两国之间号称红花侠（the Scarlet Pimpernel）的人！可能的话，我们要活的；万不得已，死的也行；他的党羽，凡是肯跟着他上断头台的，我们要多少是多少。把他们弄到法兰西来，余下的自有办法处置——让整个欧洲统统见鬼去吧。」
+
+「肖夫兰公民，」「不可腐蚀者」说，语气里带着几分庄重的郑重，「依我看来，今晚咱们彼此心领神会得很快。不用问，你自己的良心早有预感，我把你召来所为何事。你说，你一向指望革命政府给你一个挽回去年败绩的大好机会。而我呢，从来就没打算不给你这个机会，因为对我的同僚们而言，我兴许恰恰把你的心看得深了那么一层。我看到的，不只是你对法兰西人民事业的满腔热忱，不只是你对国家之敌的深恶痛绝，我还看到一种纯然出于私人的、不死不休的仇恨，恨的是一个具体的人——就是那个去年斗智胜过你的、面目不明而神秘的英国人。正因为我相信，仇恨终会比无私的爱国心更锋利、看得更远，我才力劝公共安全委员会许你自己去了断这段私怨，从而报效国家，比任何别个——心思兴许更纯洁些的——爱国者都更见成效。你去英格兰，行装齐备，你计划成功所需的一切、你一己私仇得报所需的一切，无不应有尽有。革命政府将资助你钱财、护照、通行证；它的密探和特工任你差遣。无论你走到哪里，它都给你近乎无限的权力。它不过问你的动机，也不过问你的手段，只要这些能通向成功。但私仇也罢，爱国也罢，无论驱使你的是什么，我们法兰西这里要求你交到我们手里的，是那个在两国之间号称猩红石榴红（the Scarlet Pimpernel）的人！可能的话，我们要活的；万不得已，死的也行；他的党羽，凡是肯跟着他上断头台的，我们要多少是多少。把他们弄到法兰西来，余下的自有办法处置——让整个欧洲统统见鬼去吧。」
 
 ===Original===
 He paused for a while, his hand still resting on Chauvelin’s shoulder, his pale green eyes holding those of the other man as if in a trance. But Chauvelin neither stirred nor spoke. His triumph left him quite calm; his fertile brain was already busy with his plans. There was no room for fear in his heart, and it was without the slightest tremor that he waited for the conclusion of Robespierre’s oration.

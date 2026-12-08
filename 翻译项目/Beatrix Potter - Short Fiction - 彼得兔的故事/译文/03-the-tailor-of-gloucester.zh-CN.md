@@ -12,13 +12,13 @@ And the queerest thing about it is﻿—that I heard it in Gloucestershire, and 
 Christmas, 1901
 
 ===Chinese===
-"我要花钱买面镜子，再请上一二十个裁缝来。"
+「我要花钱买面镜子，再请上一二十个裁缝来。」
 
 亲爱的弗蕾达：
 
 因为你爱听童话，又生了病，我便专为你一个人写了一个故事——一个谁也没读过的新故事。
 
-这故事最古怪的地方在于——我是在格洛斯特郡（Gloucestershire）听来的，而且它千真万确——至少关于那位裁缝、那件绣花背心，还有那句"再没有丝线啦！"的事，都是真的。
+这故事最古怪的地方在于——我是在格洛斯特郡（Gloucestershire）听来的，而且它千真万确——至少关于那位裁缝、那件绣花背心，还有那句「再没有丝线啦！」的事，都是真的。
 
 圣诞节，1901
 
@@ -50,13 +50,13 @@ The tailor worked and worked, and he talked to himself. He measured the silk, an
 “No breadth at all, and cut on the cross; it is no breadth at all; tippets for mice and ribbons for mobs! for mice!” said the Tailor of Gloucester.
 
 ===Chinese===
-他裁衣料从不浪费，照着绣花的布料精打细算；桌上散落着的小布头、零碎边儿都小得很——"窄成这样，派不了用场——只能给老鼠做背心咯，"裁缝说。
+他裁衣料从不浪费，照着绣花的布料精打细算；桌上散落着的小布头、零碎边儿都小得很——「窄成这样，派不了用场——只能给老鼠做背心咯，」裁缝说。
 
 将近圣诞节的一个滴水成冰的冷日子里，裁缝动手做一件外套——一件樱桃红的棱纹绸外套，绣着三色堇和玫瑰，还有一件奶油色缎子背心——镶着薄纱和绿色绒线绳的花边——是替格洛斯特的市长做的。
 
 裁缝干啊干啊，一边自言自语。他量着那绸子，翻来覆去地比画，用剪子裁出形状来；满桌子都撒满了樱桃红的碎布头。
 
-"一点儿幅宽也没有，还是斜裁的；根本算不上幅宽；只够给老鼠做披肩、给乱蓬蓬的脑袋扎缎带！给老鼠的！"格洛斯特的裁缝说。
+「一点儿幅宽也没有，还是斜裁的；根本算不上幅宽；只够给老鼠做披肩、给乱蓬蓬的脑袋扎缎带！给老鼠的！」格洛斯特的裁缝说。
 
 ===Original===
 When the snowflakes came down against the small leaded windowpanes and shut out the light, the tailor had done his day’s work; all the silk and satin lay cut out upon the table.
@@ -98,11 +98,11 @@ The tailor replied﻿—“Simpkin, we shall make our fortune, but I am worn to 
 Then Simpkin again said, “Miaw?” and took the groat and the pipkin, and went out into the dark.
 
 ===Chinese===
-"喵？"裁缝一开门，猫就开口了。"喵？"
+「喵？」裁缝一开门，猫就开口了。「喵？」
 
-裁缝答道——"辛普金，咱们要发财啦，可我累得都快散架了。拿着这枚格罗特（也就是咱们最后那四个便士），还有辛普金，带上那只白瓷小瓦罐；去买一便士的面包、一便士的牛奶、一便士的香肠。哦，辛普金，用这四便士里的最后一个便士，给我买上一便士的樱桃红丝线。可千万别丢了这四便士里最后那个便士啊，辛普金，不然我就全完了，累得只剩下皮包骨头，因为我**再也没有丝线了**。"
+裁缝答道——「辛普金，咱们要发财啦，可我累得都快散架了。拿着这枚格罗特（也就是咱们最后那四个便士），还有辛普金，带上那只白瓷小瓦罐；去买一便士的面包、一便士的牛奶、一便士的香肠。哦，辛普金，用这四便士里的最后一个便士，给我买上一便士的樱桃红丝线。可千万别丢了这四便士里最后那个便士啊，辛普金，不然我就全完了，累得只剩下皮包骨头，因为我**再也没有丝线了**。」
 
-辛普金又叫了一声"喵？"，接过格罗特和小瓦罐，便走进了黑夜里。
+辛普金又叫了一声「喵？」，接过格罗特和小瓦罐，便走进了黑夜里。
 
 ===Original===
 The tailor was very tired and beginning to be ill. He sat down by the hearth and talked to himself about that wonderful coat.
@@ -116,7 +116,7 @@ Then the tailor started; for suddenly, interrupting him, from the dresser at the
 ===Chinese===
 裁缝累极了，身上也开始发起病来。他在炉火旁坐下，自个儿念叨起那件了不起的外套来。
 
-"我要发财啦——要斜裁——格洛斯特的市长圣诞节一大早就要成亲，他订了一身外套和一件绣花背心——里子要用黄色塔夫绸——塔夫绸倒还够用；裁剩的碎布头，连给老鼠做几条小披肩都勉强——"
+「我要发财啦——要斜裁——格洛斯特的市长圣诞节一大早就要成亲，他订了一身外套和一件绣花背心——里子要用黄色塔夫绸——塔夫绸倒还够用；裁剩的碎布头，连给老鼠做几条小披肩都勉强——」
 
 正说着，裁缝猛地一惊；因为忽然间，打断了他的话头，从厨房另一头的碗橱那儿传来了一连串细小的响声——
 
@@ -134,13 +134,14 @@ The tailor crossed the kitchen, and stood quite still beside the dresser, listen
 Out stepped a little live lady mouse, and made a curtsey to the tailor! Then she hopped away down off the dresser, and under the wainscot.
 
 ===Chinese===
-"这是什么呢？"格洛斯特的裁缝从椅子上跳了起来。那只碗橱上摆满了陶陶罐罐、柳叶纹的瓷盘子，还有茶杯和大杯子。
+
+「这是什么呢？」格洛斯特的裁缝从椅子上跳了起来。那只碗橱上摆满了陶陶罐罐、柳树纹的瓷盘子，还有茶杯和大杯子。
 
 裁缝穿过厨房，一动不动地站在碗橱旁，侧耳听着，透过眼镜仔细端详。又是一阵细小有趣的声响，从一只茶杯底下传来——
 
 *嘀嗒、嘀嗒、嘀嗒嘀！*
 
-"这事可真稀奇，"格洛斯特的裁缝说着，便揭起了那只倒扣着的茶杯。
+「这事可真稀奇，」格洛斯特的裁缝说着，便揭起了那只倒扣着的茶杯。
 
 一只小小的活母老鼠走了出来，朝着裁缝行了个屈膝礼！接着她从碗橱上一蹦一蹦地跳下来，钻进了护墙板底下。
 
@@ -162,15 +163,16 @@ And then from all over the dresser came a chorus of little tappings, all soundin
 *Tip tap, tip tap, tip tap tip!*
 
 ===Chinese===
+
 裁缝重新在炉火旁坐下，烘着他那双可怜的冰凉手，一面嘟嘟囔囔地自言自语——
 
-"那件背心是从桃红色的缎子上裁下来的——用刺绣针法，绣上美丽的绒丝玫瑰花苞。我那最后的四便士，交托给辛普金，做得对吗？二十一个樱桃红的纽门儿啊！"
+「那件背心是从桃红色的缎子上裁下来的——用锁链绣法，绣上美丽的绒丝玫瑰花苞。我那最后的四便士，交托给辛普金，做得对吗？二十一个樱桃红的纽门儿啊！」
 
 可就在这时，碗橱那边又传来了一阵细小的响声：
 
 *嘀嗒、嘀嗒、嘀嗒嘀！*
 
-"这真是太了不得了！"格洛斯特的裁缝说着，又翻过另一只倒扣着的茶杯。
+「这真是太了不得了！」格洛斯特的裁缝说着，又翻过另一只倒扣着的茶杯。
 
 一只小小的公老鼠走了出来，朝着裁缝鞠了一躬！
 
@@ -190,7 +192,7 @@ And then all at once they all ran away together down the passage behind the wain
 ===Chinese===
 一只又一只小小的老鼠从茶杯底下、从碗和盆底下钻了出来，从碗橱上一蹦一蹦地跳下去，钻进了护墙板里。
 
-裁缝坐下来，紧挨着炉火，唉声叹气——"二十一个樱桃红丝线的纽门儿！周六中午之前就得做完：可今儿已经是星期二晚上了。把那些老鼠放走，做得对吗？它们分明是辛普金的呀。唉，我全完了，我再也没有丝线啦！"
+裁缝坐下来，紧挨着炉火，唉声叹气——「二十一个樱桃红丝线的纽门儿！周六中午之前就得做完：可今儿已经是星期二晚上了。把那些老鼠放走，做得对吗？它们分明是辛普金的呀。唉，我全完了，我再也没有丝线啦！」
 
 小老鼠们又钻了出来，听裁缝念叨；它们留神打量着那件了不起外套的花样。它们交头接耳，嘀咕着那塔夫绸的里子，还有老鼠们自己的小披肩。
 
@@ -210,17 +212,17 @@ But Simpkin hid a little parcel privately in the teapot, and spit and growled at
 “Alack, I am undone!” said the Tailor of Gloucester, and went sadly to bed.
 
 ===Chinese===
-辛普金推开门，气鼓鼓地跳了进来，怒吼了一声"咕——噜——喵！"，像一只恼怒的猫：因为他最恨下雪，这会儿耳朵里灌进了雪，后脖领子里也钻进了雪。他把面包和香肠往碗橱上一搁，嗅了嗅鼻子。
+辛普金推开门，气鼓鼓地跳了进来，怒吼了一声「咕——噜——喵！」，像一只恼怒的猫：因为他最恨下雪，这会儿耳朵里灌进了雪，后脖领子里也钻进了雪。他把面包和香肠往碗橱上一搁，嗅了嗅鼻子。
 
-"辛普金，"裁缝说，"我的丝线呢？"
+「辛普金，」裁缝说，「我的丝线呢？」
 
 可辛普金只是把那罐牛奶搁在碗橱上，满腹狐疑地盯着那些茶杯。他想要的是一只胖小老鼠当晚餐！
 
-"辛普金，"裁缝又说，"我的**丝线**呢？"
+「辛普金，」裁缝又说，「我的**丝线**呢？」
 
-辛普金却偷偷摸摸地把一个小纸包藏进了茶壶里，还冲着裁缝又哈气又呜呜地吼；要是辛普金能开口说话，他一定会问："我的**老鼠**呢？"
+辛普金却偷偷摸摸地把一个小纸包藏进了茶壶里，还冲着裁缝又哈气又呜呜地吼；要是辛普金能开口说话，他一定会问：「我的**老鼠**呢？」
 
-"唉，我全完了！"格洛斯特的裁缝说着，灰心丧气地上床睡了。
+「唉，我全完了！」格洛斯特的裁缝说着，灰心丧气地上床睡了。
 
 ===Original===
 All that night long Simpkin hunted and searched through the kitchen, peeping into cupboards and under the wainscot, and into the teapot where he had hidden that twist; but still he found never a mouse!
@@ -234,9 +236,9 @@ All that day he was ill, and the next day, and the next; and what should become 
 ===Chinese===
 整整一夜，辛普金在厨房里翻箱倒柜地搜寻，往碗橱里瞅、往护墙板底下瞧，还往他藏丝线的那只茶壶里张望；可他连一只老鼠也找不着！
 
-每逢裁缝在梦里嘟嘟囔囔地说梦话，辛普金就"喵——咕——噜——嘶——嘶——哈！"地发出猫儿夜里才会叫的那种又怪又难听的声音。
+每逢裁缝在梦里嘟嘟囔囔地说梦话，辛普金就「喵——咕——噜——嘶——嘶——哈！」地发出猫儿夜里才会叫的那种又怪又难听的声音。
 
-可怜的老裁缝发了高烧，病得很重，在四柱床上翻来覆去；他在梦里还在嘟囔着——"再没丝线啦！再没丝线啦！"
+可怜的老裁缝发了高烧，病得很重，在四柱床上翻来覆去；他在梦里还在嘟囔着——「再没丝线啦！再没丝线啦！」
 
 那一整天他都病着，第二天、第三天还是病着；那件樱桃红的外套可怎么办呢？在西大门街的裁缝铺子里，绣花的绸缎仍旧裁好了摊在桌上——二十一个纽门儿——可窗户上了栓，门也锁得紧紧的，谁又能进去缝呢？
 
@@ -276,9 +278,9 @@ First and loudest the cocks cried out: “Dame, get up, and bake your pies!”
 
 从格洛斯特所有的屋顶上、山墙上、老木房子里，传来了上千个欢快的声音，唱着古老的圣诞歌谣——那些歌都是我听说过的老歌，还有些我不认得的，就像惠廷顿的钟声一样。
 
-头一个叫起来、叫得也最响的，是那些公鸡："大娘，快起来，烤你的馅饼喽！"
+头一个叫起来、叫得也最响的，是那些公鸡：「大娘，快起来，烤你的馅饼喽！」
 
-"哦，嘀哩，嘀哩，嘀哩！"辛普金叹了口气。
+「哦，嘀哩，嘀哩，嘀哩！」辛普金叹了口气。
 
 ===Original===
 And now in a garret there were lights and sounds of dancing, and cats came from over the way.
@@ -302,7 +304,7 @@ and Simpkin went away shaking his ears as if he had a bee in his bonnet.
 ===Chinese===
 这会儿，一间阁楼里亮起了灯火，传来了跳舞的声响，猫儿们也从对街跑了过来。
 
-"嗨，嘀笃，嘀笃，猫儿和小提琴！全格洛斯特的猫都在——除了我，"辛普金说。
+「嗨，嘀笃，嘀笃，猫儿和小提琴！全格洛斯特的猫都在——除了我，」辛普金说。
 
 木头屋檐底下，椋鸟和麻雀唱起了圣诞馅饼的歌；寒鸦在大教堂的钟楼里醒来了；虽说是半夜里，歌鸫和知更鸟也唱了起来；空气里满满当当都是叽叽喳喳的小调子。
 
@@ -312,8 +314,8 @@ and Simpkin went away shaking his ears as if he had a bee in his bonnet.
 
 它们说着些神秘兮兮的话，听着像是——
 
-"蓝苍蝇说嗡嗡，蜜蜂说嗯嗯；
-嗡嗡嗯嗯大家叫，我们也一样！"
+「蓝苍蝇说嗡嗡，蜜蜂说嗯嗯；
+嗡嗡嗯嗯大家叫，我们也一样！」
 
 辛普金摇着耳朵走开了，仿佛脑子里有只蜜蜂在嗡嗡转。
 
@@ -337,7 +339,7 @@ From the tailor’s shop in Westgate came a glow of light; and when Simpkin crep
 ===Chinese===
 从西大门街的裁缝铺子里透出一团光亮；辛普金蹑手蹑脚地凑到窗前往里一瞧，只见屋里点满了蜡烛。只听得剪刀嚓嚓地响，丝线啪啪地绷；小老鼠的嗓门又响亮又欢快地唱着——
 
-"二十四位小裁缝，
+「二十四位小裁缝，
 
 结伴去把蜗牛捉，
 
@@ -349,7 +351,7 @@ From the tailor’s shop in Westgate came a glow of light; and when Simpkin crep
 
 活像头小苏格兰牛，
 
-裁缝快跑呀！不然她马上就要把你们一股脑儿全逮住喽！"
+裁缝快跑呀！不然她马上就要把你们一股脑儿全逮住喽！」
 
 ===Original===
 Then without a pause the little mouse voices went on again﻿—
@@ -381,24 +383,24 @@ The little mice only laughed, and tried another tune﻿—
 ===Chinese===
 紧接着，小老鼠们的小嗓门儿一刻不停，又唱了起来——
 
-"替我夫人筛燕麦，
+「替我夫人筛燕麦，
 
 替我夫人磨面粉，
 
 放进栗子里头去，
 
-搁上它一个时辰——"
+搁上它一个时辰——」
 
-"喵！喵！"辛普金打断了它们，在门上又抓又挠。可钥匙压在裁缝的枕头底下，他进不去。
+「喵！喵！」辛普金打断了它们，在门上又抓又挠。可钥匙压在裁缝的枕头底下，他进不去。
 
 小老鼠们只是咯咯地笑，换了个调子又唱——
 
-"三只小老鼠，坐下来纺线，
+「三只小老鼠，坐下来纺线，
 猫姑娘打门前过，探头往里看。
 你们在忙啥呀，能干的小伙子？
 在替绅士们做衣裳。
 我能进来把你们的线头剪了吗？
-哦，不行呀猫姐姐，你会把我们的脑袋咬下来！"
+哦，不行呀猫姐姐，你会把我们的脑袋咬下来！」
 
 ===Original===
 “*Mew! Mew!*” cried Simpkin. “Hey diddle dinketty?” answered the little mice﻿—
@@ -424,21 +426,21 @@ They clicked their thimbles to mark the time, but none of the songs pleased Simp
 and upon the kitchen dresser!” added the rude little mice.
 
 ===Chinese===
-"喵！喵！"辛普金大叫。"嗨嘀笃叮叮当？"小老鼠们应道——
+「喵！喵！」辛普金大叫。「嗨嘀笃叮叮当？」小老鼠们应道——
 
-"嗨嘀笃叮叮当，蹦蹦跳跳好欢喜！
+「嗨嘀笃叮叮当，蹦蹦跳跳好欢喜！
 伦敦城里的商人，都穿一身红衣裳；
 领子上绣着绸，衣边儿镶着金，
-商人们大步走，走得乐洋洋！"
+商人们大步走，走得乐洋洋！」
 
 它们用顶针嗒嗒地打着拍子，可这些歌一首也不合辛普金的心意；他在铺子门口嗅着鼻子、喵喵地叫。
 
-"后来我又买，
+「后来我又买，
 一个小瓦罐，一只小面包，
 一小罐，一小包，
-统共只花一个法寻——"
+统共只花一个法寻——」
 
-"还搁在厨房的碗橱上！"那群没规矩的小老鼠补了一句。
+「还搁在厨房的碗橱上！」那群没规矩的小老鼠补了一句。
 
 ===Original===
 “*Mew!* scratch! scratch!” scuffled Simpkin on the windowsill; while the little mice inside sprang to their feet, and all began to shout at once in little twittering voices: “No more twist! No more twist!” And they barred up the window shutters and shut out Simpkin.
@@ -452,11 +454,11 @@ Simpkin came away from the shop and went home, considering in his mind. He found
 Then Simpkin went on tiptoe and took a little parcel of silk out of the teapot, and looked at it in the moonlight; and he felt quite ashamed of his badness compared with those good little mice!
 
 ===Chinese===
-"喵！"嚓！嚓！辛普金在窗台上扑腾抓挠；屋里的小老鼠们却一蹦而起，一齐用叽叽喳喳的小嗓门儿齐声喊了起来："再没丝线啦！再没丝线啦！"它们把窗板闩得死死的，把辛普金挡在了外头。
+「喵！」嚓！嚓！辛普金在窗台上扑腾抓挠；屋里的小老鼠们却一蹦而起，一齐用叽叽喳喳的小嗓门儿齐声喊了起来：「再没丝线啦！再没丝线啦！」它们把窗板闩得死死的，把辛普金挡在了外头。
 
 可透过窗板的缝隙，他还是听得见顶针嗒嗒的声响，还有小老鼠们的歌声——
 
-"再没丝线啦！再没丝线啦！"
+「再没丝线啦！再没丝线啦！」
 
 辛普金离开了铺子，一路往家走，心里翻来覆去地想。他看见可怜的老裁缝已经退了烧，正安安稳稳地睡着。
 
@@ -474,7 +476,7 @@ The starlings whistled on the chimney stacks, and the throstles and robins sang�
 ===Chinese===
 清晨裁缝一觉醒来，头一眼瞧见的，是拼布被上搁着一绞樱桃红的绞合丝线，床边站着那只悔过的辛普金！
 
-"唉，我累得快散架了，"格洛斯特的裁缝说，"可我的丝线有了！"
+「唉，我累得快散架了，」格洛斯特的裁缝说，「可我的丝线有了！」
 
 裁缝起床穿衣的时候，太阳正照在雪上；他走到街上，辛普金在他前头跑着。
 
@@ -492,7 +494,7 @@ The boards were swept clean; the little ends of thread and the little silk snipp
 But upon the table﻿—oh joy! the tailor gave a shout﻿—there, where he had left plain cuttings of silk﻿—there lay the most beautifullest coat and embroidered satin waistcoat that ever were worn by a Mayor of Gloucester.
 
 ===Chinese===
-"唉，"裁缝说，"丝线是有了；可我这点力气——这点时间——只够我锁上一个纽门儿了；因为今天是圣诞节的早上！格洛斯特的市长中午之前就要成亲——可他那件樱桃红的外套在哪儿呢？"
+「唉，」裁缝说，「丝线是有了；可我这点力气——这点时间——只够我锁上一个纽门儿了；因为今天是圣诞节的早上！格洛斯特的市长中午之前就要成亲——可他那件樱桃红的外套在哪儿呢？」
 
 他打开了西大门街那间小铺子的门锁，辛普金跑进了屋，像一只满心盼着什么的猫。
 

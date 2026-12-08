@@ -33,7 +33,8 @@ There was Lieutenant Godet who hated Representative Chauvelin with a hatred born
 ===Original===
 And in the meanwhile the business of purging the countryside of aristos, suspects and traitors was at a standstill. With no Public Prosecutor to frame indictments and no President to try the accused, the order: “*Que la Terreur soit à l’ordre du jour*”: “Let Terror be the order of the day,” had become a dead letter. This could not go on, of course. Pochart and Danou, quite apart from their schemes against Representative Chauvelin, felt that a solution must be found﻿—and that quickly﻿—for this impossible situation. If allowed to continue they stood in very great risk of a reprimand from Paris for allowing the business of the State to be at a standstill. They might be accused of want of zeal. Those great patriots up in Paris were so unreasonable, one never knew what they might do. Having sent for President Legrange and Public Prosecutor Isnard, they probably expected “the order of the day” to go on just the same. But how, *nom de nom*? How?
 ===Chinese===
-与此同时，肃清乡间贵族佬、嫌疑犯与叛徒的公事，也停摆了下来。没有公诉人起草诉状，没有庭长审判被告，那道「让恐怖成为当日的议程」（*Que la Terreur soit à l’ordre du jour*）的命令，早已成了一纸空文。这自然拖不得。波夏尔和达努且撇开他们对付肖维兰代表的种种图谋不谈，也觉得这个没奈何的局面必须寻个出路——而且要快。再拖下去，他们极可能招来巴黎的一顿申斥，罪名是听任国家公务陷于停顿；他们还可能被指为热忱有亏。巴黎那班大爱国志士如此蛮不讲理，谁也说不准他们会干出什么来。他们既已传召了勒格朗热庭长和公诉人伊斯纳尔，多半还指望「当日的议程」照旧运转不误。可是怎么运转呢，见鬼（*nom de nom*）？怎么运转？
+
+与此同时，肃清乡间贵族佬、嫌疑犯与叛徒的公事，也停摆了下来。没有公诉人起草诉状，没有庭长审判被告，那道「让恐怖成为当日的议程」（*Que la Terreur soit à l』ordre du jour*）的命令，早已成了一纸空文。这自然拖不得。波夏尔和达努且撇开他们对付肖维兰代表的种种图谋不谈，也觉得这个没奈何的局面必须寻个出路——而且要快。再拖下去，他们极可能招来巴黎的一顿申斥，罪名是听任国家公务陷于停顿；他们还可能被指为热忱有亏。巴黎那班大爱国志士如此蛮不讲理，谁也说不准他们会干出什么来。他们既已传召了勒格朗热庭长和公诉人伊斯纳尔，多半还指望「当日的议程」照旧运转不误。可是怎么运转呢，见鬼（*nom de nom*）？怎么运转？
 
 ===Original===
 They were still seeking a solution, these two, Pochart and Danou, on the third morning, when to their surprise Representative Chauvelin walked in, as calm and indifferent as you please.

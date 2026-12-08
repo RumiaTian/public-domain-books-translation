@@ -34,7 +34,8 @@ Then he resumed:
 "Then, Citizen Déroulède, what have *you* to say, why sentence should not be passed upon the accused?"
 
 ===Chinese===
-汽油灯的光亮，满照着德鲁莱德那张恳切而黝黑的面孔——他正直直地盯着朱丽叶特那个恶名昭著的告发者；而庭长桌上几支怪异地闪烁摇曳的牛脂蜡烛，却把坦维尔那矮小干瘦的身形和蓬乱的大脑袋，映成一幅古怪狰狞的剪影。
+
+煤油灯的光亮，满照着德鲁莱德那张恳切而黝黑的面孔——他正直直地盯着朱丽叶特那个恶名昭著的告发者；而庭长桌上几支怪异地闪烁摇曳的牛脂蜡烛，却把坦维尔那矮小干瘦的身形和蓬乱的大脑袋，映成一幅古怪狰狞的剪影。
 
 朱丽叶特表面上丝毫不失她的镇定；满场之中，没有一个人对她的为人怀有足够的兴趣，去留意那一抹淡淡的红色——德鲁莱德话音方起，它便已缓缓地涌上她那苍白的双颊。
 
@@ -54,11 +55,12 @@ Then he resumed:
 Gradually, as Déroulède spoke, a murmur, like the distant roar of a monstrous breaker, rose among the crowd on the upper benches. As he continued quietly and firmly, so it grew in volume and in intensity, until his last words were drowned in one mighty, thunderous shout of horror and execration.
 
 ===Chinese===
+
 「我要说的是：你公诉状里控告被告的每一条罪名，被告都一概无辜，」德鲁莱德斩钉截铁地答道。
 
 「那公会议员又拿什么来证实这句话呢？」坦维尔问道，说话间带着一副假惺惺的甜腻腔调。
 
-「再简单不过，坦维尔公民。你方才所指的那批信件并不属于被告，而属于我。那是我有意同玛丽·安托瓦内特——如今正被囚于巴黎古监狱——进行的若干通信；我在那里驻任副总督（lieutenant-governor）期间，便存着这个心思。朱丽叶特·马尔尼女公民告发了我，正是在为共和国效力，因为我同玛丽·安托瓦内特的通信，所关涉的无非是我自己的指望——盼着见她离开这个国家，遁回她自己的故土去。」
+「再简单不过，坦维尔公民。你方才所指的那批信件并不属于被告，而属于我。那是我有意同玛丽·安托瓦内特——如今正被囚于巴黎古监狱——进行的若干通信；我在那里驻任副典狱长（lieutenant-governor）期间，便存着这个心思。朱丽叶特·马尔尼女公民告发了我，正是在为共和国效力，因为我同玛丽·安托瓦内特的通信，所关涉的无非是我自己的指望——盼着见她离开这个国家，遁回她自己的故土去。」
 
 德鲁莱德往下说的时候，上层旁听席的人群里渐渐升起一阵嗡嗡的喧声，像远处一头巨浪的咆哮。他不动声色、字字坚定地继续说下去，那喧声便随之愈涨愈高、愈来愈烈，直到他最后几句话，被淹没在一片惊天动地的怒吼里——那是惊骇与咒骂一齐迸发出的雷鸣。
 

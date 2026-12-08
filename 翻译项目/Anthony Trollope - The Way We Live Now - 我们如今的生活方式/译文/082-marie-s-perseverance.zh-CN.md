@@ -193,3 +193,21 @@ But Lady Carbury could not treat the girl after that fashion. She returned to th
 “No;﻿—no. I am not angry with you. You can forget me now as soon as you please, and I will try to forget him.”
 Then with a rapid step she walked back to Bruton Street, going round by Grosvenor Square and in front of her old house on the way. What should she now do with herself? What sort of life should she endeavour to prepare for herself? The life that she had led for the last year had been thoroughly wretched. The poverty and hardship which she remembered in her early days had been more endurable. The servitude to which she had been subjected before she had learned by intercourse with the world to assert herself, had been preferable. In these days of her grandeur, in which she had danced with princes, and seen an emperor in her father’s house, and been affianced to lords, she had encountered degradation which had been abominable to her. She had really loved;﻿—but had found out that her golden idol was made of the basest clay. She had then declared to herself that bad as the clay was she would still love it;﻿—but even the clay had turned away from her and had refused her love!
 She was well aware that some catastrophe was about to happen to her father. Catastrophes had happened before, and she had been conscious of their coming. But now the blow would be a very heavy blow. They would again be driven to pack up and move and seek some other city﻿—probably in some very distant part. But go where she might, she would now be her own mistress. That was the one resolution she succeeded in forming before she reentered the house in Bruton Street.
+
+===Chinese===
+
+「我该怎么跟她说呢？」他母亲问道。
+
+「她本来就不该来。我就照实这么跟她说。你大可以打发女仆去告诉她，说你不能再见她了。」
+
+可卡伯里夫人终究狠不下心这样怠慢这姑娘。她慢慢走下楼梯回到客厅，一路思忖着该如何答复。「梅尔莫特小姐，」她说，「我儿子觉得，自从你们上次见面以来，一切都已物是人非，再续前缘也不会有什么益处。」
+
+「这就是他托您带的话；——是吗？」卡伯里夫人沉默不语。「那么他果真如旁人所说的那样不堪；我真羞愧自己竟然爱过他。我羞愧——倒不是因为找上门来，尽管您会觉得我是追着他跑。我倒不觉得姑娘家跟人订过婚，去找他有什么不对。可我羞愧自己竟把这么个卑劣之徒看得如此之重。再见了，卡伯里夫人。」
+
+「再见，梅尔莫特小姐。我想你不该生我的气。」
+
+「不；——不。我不生您的气。您现在爱多快忘了我就多快忘了我吧，我也会试着忘了他的。」
+
+随后她迈开大步走回布鲁顿街，顺道绕过格罗夫纳广场，从自家旧宅门前经过。如今她自己该如何自处？她该为自己筹划怎样的生活？过去这一年她过的日子实在苦不堪言。早年记忆里的贫寒与艰辛，倒比这容易熬得多。在学会与世人周旋、替自己作主之前所受的奴役，倒还强上几分。在她风光无限的这些日子里——与亲王共舞，在父亲宅中得见皇帝，同勋爵订下婚约——她却蒙受了令她深恶痛绝的屈辱。她曾真心爱过；——到头来却发现自己供奉的金像原是最卑贱的泥胎。即便如此，她仍暗下决心，纵是泥胎也要继续去爱；——可连这泥胎竟也背过身去，拒她于千里之外！
+
+她心里清楚，父亲头上即将大祸临头。祸事从前也曾降临，她也曾预感到风雨欲来。可这一回的打击必将沉重无比。他们又要被迫收拾行囊、背井离乡，另觅他城——多半是去极遥远的地方。但无论走到哪里，从今往后，她都要自己作自己的主人。在重新踏进布鲁顿街那座宅邸之前，这便是她唯一拿定的主意。

@@ -293,7 +293,8 @@ Here, I grant, are no repetitions, no inversions. The sentences, though metrical
 > Since all the evil in the world consists in the disagreeing between the object and the appetite, as when a man hath what he desires not, or desires what he hath not, or desires amiss, he that compares his spirit to the present accident hath variety of instance for his virtue, but none to trouble him, because his desires enlarge not beyond his present fortune: and a wise man is placed in a variety of chances, like the nave or centre of a wheel in the midst of all the circumvolutions and changes of posture, without violence or change, save that it turns gently in compliance with its changed parts, and is indifferent which part is up, and which is down; for there is some virtue or other to be exercised whatever happens—either patience or thanksgiving, love or fear, moderation or humility, charity or contentedness.
 
 ===Chinese===
-> 世间的恶，既然全在于对象与欲求之不合——譬如一个人有他所不愿要的，或求他所没有的，或求非其所应求——那么，凡能把自己的心境比照当下际遇的人，便有种种机缘修习他的德性，却没有一桩能搅扰他，因为他的欲望并不扩张到眼前的际遇之外：智者置身于种种变数之间，恰似车轮的毂，即轮之中心，任周遭一切回旋转动、姿势翻变，它自安然无恙，只顺着变动的诸辐轻轻转动，至于哪一侧重上去、哪一侧落下来，它漠无所系；因为无论发生什么，总有这样那样的德性可以操练——或是忍耐，或是感恩，或是爱，或是敬畏，或是节制，或是谦卑，或是慈善，或是知足。
+
+> 世间的恶，既然全在于对象与欲求之不合——譬如一个人有他所不愿要的，或求他所没有的，或求非其所应求——那么，凡能把自己的心境比照当下际遇的人，便有种种机缘修习他的德性，却没有一桩能搅扰他，因为他的欲望并不扩张到眼前的际遇之外：智者置身于种种变数之间，恰似车轮的毂，即轮之中心，任周遭一切回旋转动、姿势翻变，它自安然无恙，只顺着变动的诸辐轻轻转动，至于哪一侧转上去、哪一侧落下来，它漠无所系；因为无论发生什么，总有这样那样的德性可以操练——或是忍耐，或是感恩，或是爱，或是敬畏，或是节制，或是谦卑，或是慈善，或是知足。
 
 ===Original===
 Or, take this from Samuel Johnson:—
@@ -356,9 +357,8 @@ There you have a passage of felicitous prose culminating in a stanza of trite an
 —which is even worse rubbish, and yet a step upwards in emotion because Venator actually sings it to music. “Ay marry, sir, this is music indeed,” approves Brother Peter; “this cheers the heart.”
 
 ===Chinese===
-——这更是等而下之的破烂，可在情感上却是往上迈了一步，因为维纳托（Venator）当真要配着乐唱它。「哎，对啦，先生，这才叫音乐呢，」彼得兄弟（Brother Peter）赞许道；「这才叫提神。」
 
----
+——这更是等而下之的破烂，可在情感上却是往上迈了一步，因为维纳托（Venator）当真要配着乐唱它。「哎，对啦，先生，这才叫音乐呢，」彼得兄弟（Brother Peter）赞许道；「这才叫提神。」
 
 ===Original===
 In this and the preceding lecture, Gentlemen, I have enforced at some length the opinion that to understand the many essential differences between verse and prose we must constantly bear in mind that verse, being metrical, keeps the character originally imposed on it by musical accompaniment and must always, however far the remove, be referred back to its origin and to the emotion which music excites.

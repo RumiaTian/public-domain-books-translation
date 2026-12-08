@@ -590,7 +590,7 @@ Félix Babylon nodded.
 
 “当然，对您来说，拉克索尔先生，这样一笔钱无异于清贫。那么，可容我斗胆猜一猜您自家的身家？”费利克斯·巴比伦也学起了对方那份放言无忌。
 
-“我自己也说不准——五百万上下吧。”拉克索尔答得诚恳，那语气分明表示：但凡他能报个准数，他倒很乐意奉告。
+“我究竟有多少身家，我自己也说不准——上下差个五百万吧。”拉克索尔答得诚恳，那语气分明表示：但凡他能报个准数，他倒很乐意奉告。
 
 “您也有烦心的事，拉克索尔先生？”
 
@@ -663,8 +663,6 @@ Racksole shrugged his shoulders. “It is a change from railroads,” he laughed
 “拉克索尔先生，”对方冷冷答道，“您那副精明到哪儿去了？就是那副精明，替您挣下了连您自己都算不清的泼大家业。难道您看不出：这个屋顶既惯常庇护着全世界所有的势力、所有的威仪，就必然也庇护着数不清的无名密谋家、策士、作恶之徒与生事的行家？这道理明如白昼——又暗如长夜。拉克索尔先生，我从来不知道围在我身边的是些什么人，从来不知道正在进行着什么。只是偶尔，我会得些风声，瞥见些怪事与隐秘的一角。您提起了我的仆役。他们几乎个个是好仆役，娴熟，称职。可除此之外，他们还是什么人？天晓得，我的第四副厨说不定是欧洲某国政府的坐探；我那位无价之宝的斯宾塞小姐，说不定正领着某位宫廷裁缝或法兰克福银行家的薪水；就连罗科，也未必只是罗科。”
 
 “那倒越发有意思了。”西奥多·拉克索尔说。
-
----
 
 ===Original===
 
@@ -1375,11 +1373,12 @@ That afternoon Racksole went with Félix Babylon first to a firm of solicitors i
 “And I,” said Babylon, “have no friends except the friends of my boyhood in Lausanne. I have spent thirty years in England, and gained nothing but a perfect knowledge of the English language and as much gold coin as would fill a rather large box.”
 
 ===Chinese===
+
 “唯一一个你能既放心投资、又放心花钱的国家。在美国，没有什么值得花钱，也没有东西可买。在法国或意大利，没有真正的安全感。”
 
 “可您终究是个地地道道的美国人吧？”巴比伦问道。
 
-“我是个地地道道的美国人，”拉克索尔说，“不过我父亲——他起先在牛津的一所学院里当收拾寝室的杂役，末了在匹兹堡（Pittsburg）做铁业挣下了一千万美元——我父亲深谋远虑，早作安排，让我在英国受了教育。我跟随便哪个中上层人家的儿子一样，在牛津念满了三年！这对我大有裨益，比多少桩得手的投机买卖加在一起还值钱。它教会我，英语跟美语是两回事，而且英语高出一筹；它还教会我，英国人的生活里有某种东西——我至今没弄明白究竟是什么——是美国人永远得不到的。可不是，”他补上一句，“在美国，我们至今还在贿赂法官和报馆。我们把十八世纪说得仿佛那就是世界的开端。对，我要把证券转到伦敦来，要在公园巷（Park Lane）盖一幢宅子，再买下一座历史同 A. T. and S. 铁路一样悠久的古老乡间庄园，然后安安稳稳、从从容容地住下来。您可知道——在百万富翁里头，我这人脾气算相当好的，又喜欢交游，可整个纽约城，我没有六个真朋友。想想看吧！”
+“我是个地地道道的美国人，”拉克索尔说，“不过我父亲——他起先在牛津的一所学院里当收拾寝室的杂役，末了在匹兹堡（Pittsburg）做铁业挣下了一千万美元——我父亲深谋远虑，早作安排，让我在英国受了教育。我跟随便哪个中上层人家的儿子一样，在牛津念满了三年！这对我大有裨益，比多少桩得手的投机买卖加在一起还值钱。它教会我，英语跟美语是两回事，而且英语高出一筹；它还教会我，英国人的生活里有某种东西——我至今没弄明白究竟是什么——是美国人永远得不到的。可不是，”他补上一句，“在美国，我们至今还在贿赂法官和报馆。我们把十八世纪说得仿佛那就是世界的开端。对，我要把证券转到伦敦来，要在公园巷（Park Lane）盖一幢宅子，再买下一座历史同阿奇森—托皮卡—圣菲铁路（A. T. and S.）一样悠久的古老乡间庄园，然后安安稳稳、从从容容地住下来。您可知道——在百万富翁里头，我这人脾气算相当好的，又喜欢交游，可整个纽约城，我没有六个真朋友。想想看吧！”
 
 “我呢，”巴比伦说，“除了少年时代在洛桑（Lausanne）结交的朋友，一个朋友也没有。我在英国待了三十年，到头来除了一口纯正的英语，外加足以装满一只相当大的箱子的金币，别无所获。”
 
@@ -1829,13 +1828,14 @@ But just then the door of the room was unceremoniously opened.
 “Go right in,” said a voice sharply. It was Theodore Racksole's. Two men entered, bearing a prone form on a stretcher, and Racksole followed them.
 
 ===Chinese===
+
 “您瞧！”王子答道，一边站起身来，俯身向着她。“我要向您吐露一桩心事。我不知道为什么，可我就是要说。”
 
 “可别泄露国家机密。”她告诫他，笑意盈盈地迎着他的目光。
 
 可就在这当口，房门让人毫无客套地一把推开了。
 
-“径直往里走。”一个声音厉声说。是西奥多·拉克索尔的声音。两个月人走了进来，抬着一副担架，担架上趴伏着一个人形；拉克索尔跟在他们后面。
+“径直往里走。”一个声音厉声说。是西奥多·拉克索尔的声音。两个男人走了进来，抬着一副担架，担架上趴伏着一个人形；拉克索尔跟在他们后面。
 
 ===Original===
 Nella sprang up. Racksole stared to see his daughter.
@@ -2549,15 +2549,16 @@ Nevertheless, she gave the impression of belonging to some aristocracy, though n
 “Never mind, no mattaire! Have you not two rooms that communicate?”
 
 ===Chinese===
+
 “我方才说的，是三三楼。”矮墩墩的小个儿老太太说。
 
 “本店的客房设在二楼。”
 
-“我要住得高高的，灰尘么不要，亮光么要多。”男爵夫人解释道。
+“我要住得高高哒，灰尘哒不要，亮光哒要多。”男爵夫人解释道。
 
 “三楼没有套房，夫人。”
 
-“不要紧，没有关系的啦！两间相通的房间，你们不是有的吗？”
+“不要紧，没哒关系！两间相通哒房间，你们不是有哒吗？”
 
 ===Original===
 Nella consulted her books, rather awkwardly.
@@ -2581,7 +2582,8 @@ Nella consulted her books, rather awkwardly.
 At the moment Nella regarded the Baroness’s correction of her figures as a curious chance, but afterwards, when the Baroness had ascended in the lift, the thing struck her as somewhat strange. Perhaps the Baroness Zerlinski had stayed at the hotel before. For the sake of convenience an index of visitors to the hotel was kept and the index extended back for thirty years. Nella examined it, but it did not contain the name of Zerlinski. Then it was that Nella began to imagine, what had swiftly crossed her mind when first the Baroness presented herself at the bureau, that the features of the Baroness were remotely familiar to her. She thought, not that she had seen the old lady’s face before, but that she had seen somewhere, some time, a face of a similar cast. It occurred to Nella to look at the *Almanach de Gotha*﻿—that record of all the mazes of Continental blue blood; but the *Almanach de Gotha* made no reference to any barony of Zerlinski. Nella inquired where the Baroness meant to take lunch, and was informed that a table had been reserved for her in the dining-room, and she at once decided to lunch in the dining-room herself. Seated in a corner, half-hidden by a pillar, she could survey all the guests, and watch each group as it entered or left. Presently the Baroness appeared, dressed in black, with a tiny lace shawl, despite the June warmth; very stately, very quaint, and gently smiling. Nella observed her intently. The lady ate heartily, working without haste and without delay through the elaborate menu of the luncheon. Nella noticed that she had beautiful white teeth. Then a remarkable thing happened. A cream puff was served to the Baroness by way of sweets, and Nella was astonished to see the little lady remove the top, and with a spoon quietly take something from the interior which looked like a piece of folded paper. No one who had not been watching with the eye of a lynx would have noticed anything extraordinary in the action; indeed, the chances were nine hundred and ninety-nine to one that it would pass unheeded. But, unfortunately for the Baroness, it was the thousandth chance that happened. Nella jumped up, and walking over to the Baroness, said to her:
 
 ===Chinese===
-此刻，内拉只把男爵夫人纠正她的数字当作一桩古怪的巧事；可过后，等男爵夫人乘电梯上了楼，这桩事越琢磨越觉得蹊跷。说不定这位泽林斯基男爵夫人从前在本店住过。为着方便起见，饭店备有一册住客索引，一直向前追溯到三十年前。内拉翻检了一遍，里面并没有泽林斯基这个姓氏。正是在这个时候，内拉开始琢磨起一桩心事——男爵夫人头一遭在事务处露面时，便有个念头从她心头飞快掠过：这位夫人的容貌，她依稀在哪儿见过。她并不觉得自己见过这位老太太的脸，而是觉得不知在什么地方、不知在什么时候，见过一张轮廓相仿的脸。内拉想起来去查《哥达年鉴》（*Almanach de Gotha*）——那部记录欧陆蓝血世系千枝万蔓的典册；可《哥达年鉴》里寻不出任何泽林斯基男爵的封号。内拉打听男爵夫人打算在哪儿用午饭，回话说，餐厅里已经替她留好了座位；她当即决定自己也在餐厅吃午饭。坐在一个角落里，半个身子让柱子遮着，满堂宾客尽收眼底，哪一拨人进来、哪一拨人出去，都逃不过她的眼睛。不多时，男爵夫人出现了：一袭黑衣，肩上搭一条小小的蕾丝披肩，全然不顾六月的暑热；气派雍容，古趣盎然，脸上噙着淡淡的笑。内拉目不转睛地盯住她。老太太吃得津津有味，不慌不忙、一道不落，把午餐那副繁复的菜单逐一消受过去。内拉注意到，她生着一口漂亮的白牙。接着，一桩不同寻常的事发生了。甜食这道，端给男爵夫人的是一份奶油泡芙；内拉吃惊地看见这位小个子太太揭去泡芙的顶盖，用小勺从里头悄悄取出一样东西，看上去像一张折起来的纸。若不是拿山猫似的眼睛紧紧盯着，谁也不会从这个动作里看出半点异样；说实在的，这动作有九百九十九的把握会被人轻轻放过。可惜这位男爵夫人运数不济，偏偏应了那第一千回。内拉霍地站起身，走到男爵夫人跟前，对她说：
+
+此刻，内拉只把男爵夫人纠正她的数字当作一桩古怪的巧事；可过后，等男爵夫人乘电梯上了楼，这桩事越琢磨越觉得蹊跷。说不定这位泽林斯基男爵夫人从前在本店住过。为着方便起见，饭店备有一册住客索引，一直向前追溯到三十年前。内拉翻检了一遍，里面并没有泽林斯基这个姓氏。正是在这个时候，内拉开始琢磨起一桩心事——男爵夫人头一遭在事务处露面时，便有个念头从她心头飞快掠过：这位夫人的容貌，她依稀在哪儿见过。她并不觉得自己见过这位老太太的脸，而是觉得不知在什么地方、不知在什么时候，见过一张轮廓相仿的脸。内拉想起来去查《哥达年鉴》（*Almanach de Gotha*）——那部记录欧陆蓝血世系千枝万蔓的典册；可《哥达年鉴》里寻不出任何泽林斯基男爵的封号。内拉打听男爵夫人打算在哪儿用午饭，回话说，餐厅里已经替她留好了座位；她当即决定自己也在餐厅吃午饭。坐在一个角落里，半个身子让柱子遮着，满堂宾客尽收眼底，哪一拨人进来、哪一拨人出去，都逃不过她的眼睛。不多时，男爵夫人出现了：一袭黑衣，肩上搭一条小小的蕾丝披肩，全然不顾六月的暑热；气派雍容，古趣盎然，脸上噙着淡淡的笑。内拉目不转睛地盯住她。老太太吃得津津有味，不慌不忙、一道不落，把午餐那副繁复的菜单逐一消受过去。内拉注意到，她生着一口漂亮的白牙。接着，一桩不同寻常的事发生了。甜食这道，端给男爵夫人的是一份奶油泡芙；内拉吃惊地看见这位小个子太太揭去泡芙的顶盖，用小勺从里头悄悄取出一样东西，看上去像一张折起来的纸。若不是拿山猫似的眼睛紧紧盯着，谁也不会从这个动作里看出半点异样；说实在的，这动作有九百九十九比一的把握会被人轻轻放过。可惜这位男爵夫人运数不济，偏偏应了那第一千回。内拉霍地站起身，走到男爵夫人跟前，对她说：
 
 ===Original===
 “I’m afraid that the tart is not quite nice, your ladyship.”
@@ -2597,9 +2599,10 @@ Nella looked the Baroness full in the face. The piece of folded paper, to which 
 Nella departed. She had noticed one trifling thing besides the paper﻿—namely, that the Baroness could pronounce the English “th” sound if she chose.
 
 ===Chinese===
+
 “我怕是这份甜点不大新鲜，夫人。”
 
-“多谢，味道好极了。”男爵夫人冷冷地说；她脸上的笑已经收得干干净净。“你是什么人？我还当你是事务处个文书。”
+“多谢，味道好极了。”男爵夫人冷冷地说；她脸上的笑已经收得干干净净。“你是什么人？我还当你就是事务处哒文书。”
 
 “这家饭店是我父亲开的。我只是觉得，这份甜点里头有些不该有的东西。”
 
@@ -2689,7 +2692,8 @@ When the second steamer arrived Nella stood at the end of the gangway, close to 
 For some time the pursued vehicle kept well in front. It crossed the town nearly from end to end, and plunged into a maze of small streets far on the south side of the Kursaal. Then gradually Nella’s equipage began to overtake it. The first carriage stopped with a jerk before a tall dark house, and Miss Spencer emerged. Nella called to her driver to stop, but he, determined to be in at the death, was engaged in whipping his horse, and he completely ignored her commands. He drew up triumphantly at the tall dark house just at the moment when Miss Spencer disappeared into it. The other carriage drove away. Nella, uncertain what to do, stepped down from her carriage and gave the driver some money. At the same moment a man reopened the door of the house, which had closed on Miss Spencer.
 
 ===Chinese===
-被追的那辆马车，好一阵子始终遥遥领先。它几乎横穿全城，一头扎进库尔萨尔娱乐场（the Kursaal）以南远处的一团小街迷宫。渐渐地，内拉的车马开始追赶上来。头一辆马车猛地一停，停在一家高大阴暗的宅子门前，斯宾塞小姐下了车。内拉喊自己的车夫停车，偏偏他打定主意要亲眼看到猎物毙命的一刻，正忙着抽他的马，把她的号令全然当作耳旁风。他得意洋洋地停到那座高大阴暗的宅子门口，恰好赶上斯宾塞小姐闪身进去的那一刻。前头那辆马车随即驶离。内拉一时拿不定主意，从车上下来，赏了车夫几个钱。便在此时，那条方才吞下斯宾塞小姐的门重新开了，走出一个男人来。
+
+被追的那辆马车，好一阵子始终遥遥领先。它几乎横穿全城，一头扎进库尔萨尔娱乐场（the Kursaal）以南远处的一团小街迷宫。渐渐地，内拉的车马开始追赶上来。头一辆马车猛地一停，停在一家高大阴暗的宅子门前，斯宾塞小姐下了车。内拉喊自己的车夫停车，偏偏他打定主意要亲眼看到猎物毙命的一刻，正忙着抽他的马，把她的号令全然当作耳旁风。他得意洋洋地停到那座高大阴暗的宅子门口，恰好赶上斯宾塞小姐闪身进去的那一刻。前头那辆马车随即驶离。内拉一时拿不定主意，从车上下来，赏了车夫几个钱。便在此时，那扇方才吞下斯宾塞小姐的门重新开了，走出一个男人来。
 
 ===Original===
 “I want to see Miss Spencer,” said Nella impulsively. She couldn’t think of anything else to say.
@@ -3447,13 +3451,14 @@ He paused gravely.
 He went still nearer to her. “Give me a kiss, then; one kiss﻿—I won’t ask for more; one kiss from those lips, and you shall go free. Men have ruined themselves for a kiss. I will.”
 
 ===Chinese===
+
 “她对你说我是她的丈夫？”
 
 “她顺带提过。”
 
 “她不是。”
 
-“兴许不是。不过尽管如此，我看我还是不娶你的好。”内拉站在他面前，像一尊轻蔑的雕像。
+“兴许不是。不过尽管如此，我看我还是不嫁给你的好。”内拉站在他面前，像一尊轻蔑的雕像。
 
 他又挨近了些。“那么，给我一个吻；只一个吻——我别无所求；从那两片唇上给我一个吻，你便自由了。男人曾为一吻毁掉自己。我也甘愿。”
 
@@ -4853,13 +4858,14 @@ They were all three seated﻿—Racksole, his daughter, and Prince Aribert﻿—
 If Nella had not really been very tired Prince Aribert might have been the witness of a good-natured but stubborn conflict between the millionaire and his spirited offspring. As it was, Nella departed with surprising docility, and the two men were left alone.
 
 ===Chinese===
+
 “不过，你就是不愿意把警察搅进这桩事里。打围的乐子，你想一人独占。围猎的热火正把你烧得旺——是不是这么回事？听我一句年长者的劝吧，王子：把这桩事搁到枕头上，睡一宿再说。接连两夜干夜里冒险的营生，我可没这份瘾。你呢，内拉，上床去，别磨蹭。我和王子就着这破地方弄得到手的杯中之物，好好聊聊大天。”
 
 “爸爸，”她说，“你今晚真是讨厌透了。”
 
 “兴许是讨厌，”他说。“而且是明摆着的讨厌：你孤身一个人跑过海来，我火气大得很。简直胡闹。要不是我恰好是天底下最糊涂的父母——好了！晚安。9 点了。王子想必会容你先退。”
 
-倘若内拉不是当真累极了，阿里贝尔特王子本可以亲眼见识一场百万富翁同他那泼辣千金之间的交锋——好脾气，却各不相让。事实上，内拉出人意料地驯顺，道了一声退便去了，只剩下两个月人对坐。
+倘若内拉不是当真累极了，阿里贝尔特王子本可以亲眼见识一场百万富翁同他那泼辣千金之间的交锋——好脾气，却各不相让。事实上，内拉出人意料地驯顺，道了一声退便去了，只剩下两个男人对坐。
 
 ===Original===
 “Now,” said Racksole suddenly, changing his tone, “I fancy that after all I’m your man for a little amateur investigation tonight. And, if I must speak the exact truth, I think that to sleep on this affair would be about the very worst thing we could do. But I was anxious to keep Nella out of harm’s way at any rate till tomorrow. She is a very difficult creature to manage, Prince, and I may warn you,” he laughed grimly, “that if we do succeed in doing anything tonight we shall catch it from her ladyship in the morning. Are you ready to take that risk?”
@@ -5119,7 +5125,8 @@ It was a calamity for the Juno of the red hat. She jumped up, stamped her foot, 
 “It might be well to ascertain her movements,” said Racksole.
 
 ===Chinese===
-19 号开了。拉克索尔收进四千四百法郎。一连九轮，拉克索尔押 19 号和单数；一连九轮，女士押双零。九轮之中，拉克索尔回回赢，女士回回输。其余赌客看出这场赌已成了二人的对决，大多退开半步，专看他们两个。阿里贝尔特王子守在大红帽后方的老位子上，寸步不移。赌局继续。拉克索尔不时输些零头，可九成九的运气都在他一边。用台边一位英国观客的话说，‘他怎么押都不会错。’午夜钟响，戴红帽的女士已经只剩一千法郎。此后她时来运转了半个钟头，可到 1 点钟，钱囊便见了底。她傍晚据传坐拥的十六万法郎，约莫九万到了拉克索尔手里，其余尽归庄家。
+
+19 号开了。拉克索尔收进四千四百法郎。一连九轮，拉克索尔押 19 号和单数；一连九轮，女士押双零。九轮之中，拉克索尔回回赢，女士回回输。其余赌客看出这场赌已成了二人的对决，大多退开半步，专看他们两个。阿里贝尔特王子守在大红帽后方的老位子上，寸步不移。赌局继续。拉克索尔不时输些零头，可九成九的运气都在他一边。用台边一位英国观客的话说，“他怎么押都不会错。”午夜钟响，戴红帽的女士已经只剩一千法郎。此后她时来运转了半个钟头，可到 1 点钟，钱囊便见了底。她傍晚据传坐拥的十六万法郎，约莫九万到了拉克索尔手里，其余尽归庄家。
 
 这对戴红帽的朱诺无异于一场大祸。她霍地跳起，一跺脚，匆匆冲出了厅堂。拉克索尔和王子隔着一段审慎的距离，跟了上去。
 
@@ -5241,7 +5248,7 @@ In the feeble light of the lantern he had the livid and ghastly appearance of a 
 
 “是欧根。”王子低低地答道。
 
-## XVII The Release of Prince Eugen / XVII 营救欧根王子
+## XVII The Release of Prince Eugen / XVII 欧根王子获释
 
 ===Original===
 
@@ -5321,7 +5328,7 @@ The cellar steps were happily not difficult to discover, for in moving a pace ba
 
 “不。她会留下。她绝不敢走。咱们去找地窖的阶梯。”
 
-所幸地窖的阶梯不难找：阿里贝尔特王子朝后退了一步，险些一头栽到梯底。
+所幸地窖的阶梯不难找：阿里贝尔特王子朝后退了一步，险些一头栽到梯底。提灯照出，阶梯是盘旋弯曲着建的。
 
 ===Original===
 
@@ -5675,7 +5682,8 @@ Her father had spent the morning at the hotel, and Prince Aribert had kept watch
 
 It was a queer shabby little bedroom to shelter the august body of a European personage like Prince Eugen of Posen. Curiously enough, both Nella and her father, ardent democrats though they were, had been somehow impressed by the royalty and importance of the fever-stricken Prince﻿—impressed as they had never been by Aribert. They had both felt that here, under their care, was a species of individuality quite new to them, and different from anything they had previously encountered. Even the gestures and tones of his delirium had an air of abrupt yet condescending command﻿—an imposing mixture of suavity and haughtiness. As for Nella, she had been first struck by the beautiful “E” over a crown on the sleeves of his linen, and by the signet ring on his pale, emaciated hand. After all, these trifling outward signs are at least as effective as others of deeper but less obtrusive significance. The Racksoles, too, duly marked the attitude of Prince Aribert to his nephew: it was at once paternal and reverential; it disclosed clearly that Prince Aribert continued, in spite of everything, to regard his nephew as his sovereign lord and master, as a being surrounded by a natural and inevitable pomp and awe. This attitude, at the beginning, seemed false and unreal to the Americans; it seemed to them to be assumed; but gradually they came to perceive that they were mistaken, and that though America might have cast out “the monarchial superstition,” nevertheless that “superstition” had vigorously survived in another part of the world.
 ===Chinese===
-到第三天下午，欧根王子的病情明显沉了下去，沉得厉害。
+
+到第三天下午，欧根王子的病情明显沉了下去，沉得厉害。前一晚她彻夜守着他，白天又守了一整天。
 
 那天上午她父亲在饭店那边，阿里贝尔特王子看守着病人。两个人从不同时离开这幢房子，夜里也总有一人轮值放哨。这天下午，阿里贝尔特王子同内拉一道坐在病人的卧室里。医生刚走。西奥多·拉克索尔在楼下读《纽约先驱报》（*New York Herald*）。王子和内拉坐在窗边，窗外是后花园。
 
@@ -6891,13 +6899,14 @@ Owing to the fact that the ground slopes sharply from the Strand to the river, t
 Babylon, who, as being most accustomed to them, held the bunch of keys, opened the great door, and then they were in the first cellar﻿—the first of a suite of five. Racksole was struck not only by the icy coolness of the place, but also by its vastness. Babylon had seized a portable electric handlight, attached to a long wire, which lay handy, and, waving it about, disclosed the dimensions of the place. By that flashing illumination the subterranean chamber looked unutterably weird and mysterious, with its rows of numbered bins, stretching away into the distance till the radiance was reduced to the occasional far gleam of the light on the shoulder of a bottle. Then Babylon switched on the fixed electric lights, and Theodore Racksole entered upon a personally-conducted tour of what was quite the most interesting part of his own property.
 
 ===Chinese===
+
 “好了，现在去找这位哈伯德先生，找他那把管着酒橱的钥匙。”拉克索尔说。两人一齐走出房间。时辰虽晚，饭店自然并没有夜间打烊。公共厅堂里还有几位客人流连未去，几名疲惫的侍者仍在侍立应命。众人便派了其中一名去请那位古怪的哈伯德先生；所幸这位先生虽然正要就寝，却还没有真正睡下。他亲自把钥匙送来交给拉克索尔先生，又同他的老东家叙了几句；随后，大巴比伦饭店的现任老板和前任老板，便一齐动身往酒窖去了。
 
 这片酒窖延展在——不如说，深藏在——整座饭店几乎一半地皮的底下：靠河岸街的那纵向一半。
 
-由于地势从河岸街到河边陡然下斜，可以说，大巴比伦在靠河岸街的一头，比靠泰晤士河的一头更深。朝泰晤士河那一面，入口层以下是一层地下室和一层地下副室；朝河岸街这一面，则除了地下室和地下副室，再往下还压着巨大的酒窖。
+由于地势从河岸街到河边陡然下斜，可以说，大巴比伦在靠河岸街的一头，比靠泰晤士河的一头更深。朝泰晤士河那一面，入口层以下是一层地下室和一层地下副室；朝河岸街这一面，则除了地下室和地下副室，再往下还压着巨大的酒窖。两人走下服务楼梯的四段梯级，又穿过一条与厨房平行延伸的长过道，来到一扇门前；门一开锁，里面又是一段楼梯。楼梯底下，便是酒窖的正门。门外是送酒升降机（wine-lift），专管把琼浆玉液送上各层楼面；对面是哈伯德先生的小小办公室。到处都点着电灯。
 
-两人走下服务楼梯的四段梯级，又穿过一条与厨房平行延伸的长过道，来到一扇门前；门一开锁，里面又是一段楼梯。楼梯底下，便是酒窖的正门。门外是送酒升降机（wine-lift），专管把琼浆玉液送上各层楼面；对面是哈伯德先生的小小办公室。到处都点着电灯。
+那串钥匙握在巴比伦手里——他到底用得最惯——他打开了那扇大门，两人便置身第一间酒窖：一连五间中的头一间。拉克索尔不光吃惊于这地方的冰凉清冽，也吃惊于它的宏大。巴比伦顺手抓起一盏手提电灯——灯上接着长长的电线，就搁在手边——四下里挥动，照出了这地方的大小。在那闪动的光照之下，这座地下厅堂显得说不出的诡谲神秘：一排排编着号的酒格伸向远处，直到光亮衰减成电光偶尔在瓶肩上闪起的一点微芒。随后巴比伦合上固定电灯的开关，西奥多·拉克索尔便开始了一次有专人导游的游览——游的是他自己名下产业里顶有意思的一角。
 
 ===Original===
 To see the innocent enthusiasm of Félix Babylon for these stores of exhilarating liquid was what is called in the North “a sight for sair een.”
@@ -6907,9 +6916,10 @@ He displayed to Racksole’s bewildered gaze, in their due order, all the wines 
 At the end of the suite of cellars there was a glazed door, which, as could be seen, gave access to a supplemental and smaller cellar, an apartment about fifteen or sixteen feet square.
 
 ===Chinese===
-那串钥匙握在巴比伦手里——他到底用得最惯——他打开了那扇大门，两人便置身第一间酒窖：一连五间中的头一间。拉克索尔不光吃惊于这地方的冰凉清冽，也吃惊于它的宏大。巴比伦顺手抓起一盏手提电灯——灯上接着长长的电线，就搁在手边——四下里挥动，照出了这地方的大小。在那闪动的光照之下，这座地下厅堂显得说不出的诡谲神秘：一排排编着号的酒格伸向远处，直到光亮衰减成电光偶尔在瓶肩上闪起的一点微芒。随后巴比伦合上固定电灯的开关，西奥多·拉克索尔便开始了一次有专人导游的游览——游的是他自己名下产业里顶有意思的一角。
 
-费利克斯·巴比伦面对这些叫人心神畅快的玉液所流露出的那份天真热忱，照北方人的说法，正所谓“饱享眼福”（a sight for sair een）。他把三大洲——不，四大洲——的葡萄酒，依着次序一一陈列在拉克索尔看花了眼的目光之前；所以说是四大洲，是因为好望角殖民地（Cape Colony）那超群绝伦、甘美丰腴的康斯坦夏（Constantia）酒，在那份包罗最广的藏酒总汇里也未曾缺席。从无可匹敌的勃艮第佳酿起头，接着是梅多克（Médoc）、波尔多（Bordeaux）和苏玳（Sauterne）的克拉雷红酒（claret）；再是阿伊（Ay）、奥特维莱尔（Hautvilliers）和皮埃里（Pierry）的香槟；再是德国的霍克酒（hock）和摩泽尔酒（moselle），以及美因（Main）、内卡（Neckar）和瑙姆堡（Naumburg）出品的出色仿制香槟；再是匈牙利大名鼎鼎、惹人怜爱的托考伊（Tokay），以及奥地利出品的各色法式葡萄酒，包括卡洛维茨（Carlowitz）和索姆劳（Somlauer）；再是西班牙的干型雪利酒，包括最纯净的曼萨尼利亚（Manzanilla）、阿蒙提拉多（Amontillado）和帕斯托酒（Vino de Pasto）；再是马拉加的葡萄酒，甜的干的两般都有，还有加泰罗尼亚的各色“西班牙红酒”，包括那种常作圣餐之用的深色“特恩特酒”（Tent）；再是名闻遐迩的波尔图（Oporto）波特酒。随后他移步意大利酒窖，细讲皮埃蒙特（Piedmont）的巴罗洛（Barolo）何等出色，托斯卡纳（Tuscany）的基安蒂（Chianti）、罗马诸邦的奥尔维耶托（Orvieto）、那不勒斯的“基督之泪”（Tears of Christ），以及西西里较为寻常的玛萨拉（Marsala）又是何等美妙。如此等等，其详备繁富，此处无从尽述。
+费利克斯·巴比伦面对这些叫人心神畅快的玉液所流露出的那份天真热忱，照北方人的说法，正所谓“饱享眼福”（a sight for sair een）。
+
+他把三大洲——不，四大洲——的葡萄酒，依着次序一一陈列在拉克索尔看花了眼的目光之前；所以说是四大洲，是因为好望角殖民地（Cape Colony）那超群绝伦、甘美丰腴的康斯坦夏（Constantia）酒，在那份包罗最广的藏酒总汇里也未曾缺席。从无可匹敌的勃艮第佳酿起头，接着是梅多克（Médoc）、波尔多（Bordeaux）和苏玳（Sauterne）的克拉雷红酒（claret）；再是阿伊（Ay）、奥特维莱尔（Hautvilliers）和皮埃里（Pierry）的香槟；再是德国的霍克酒（hock）和摩泽尔酒（moselle），以及美因（Main）、内卡（Neckar）和瑙姆堡（Naumburg）出品的出色仿制香槟；再是匈牙利大名鼎鼎、惹人怜爱的托考伊（Tokay），以及奥地利出品的各色法式葡萄酒，包括卡洛维茨（Carlowitz）和索姆劳（Somlauer）；再是西班牙的干型雪利酒，包括最纯净的曼萨尼利亚（Manzanilla）、阿蒙提拉多（Amontillado）和帕斯托酒（Vino de Pasto）；再是马拉加的葡萄酒，甜的干的两般都有，还有加泰罗尼亚的各色“西班牙红酒”，包括那种常作圣餐之用的深色“特恩特酒”（Tent）；再是名闻遐迩的波尔图（Oporto）波特酒。随后他移步意大利酒窖，细讲皮埃蒙特（Piedmont）的巴罗洛（Barolo）何等出色，托斯卡纳（Tuscany）的基安蒂（Chianti）、罗马诸邦的奥尔维耶托（Orvieto）、那不勒斯的“基督之泪”（Tears of Christ），以及西西里较为寻常的玛萨拉（Marsala）又是何等美妙。如此等等，其详备繁富，此处无从尽述。
 
 这一串酒窖的尽头有一扇玻璃门；看得出来，门后另通着一间附属的小窖，一间约莫十五六英尺见方的屋子。
 
@@ -6989,7 +6999,8 @@ He had expected to find a man, but it was his own daughter, Nella Racksole, upon
 “May I inquire what you are doing in my wine cellar, Nella Racksole?” said the millionaire a little stiffly. He was certainly somewhat annoyed at having mistaken his daughter for a criminal; moreover, he hated to be surprised, and upon this occasion he had been surprised beyond any ordinary surprise; lastly, he was not at all pleased that Nella should be observed in that strange predicament by a stranger.
 
 ===Chinese===
-“哦，爸爸。”内拉向她那位惊呆了的父亲打招呼。“您总该先弄明白抓住的是不是正主，再来施展您那一身吓人的蛮力呀。我着实疑心，您把我的肩骨都给弄折了。”她揉着肩膀，一脸滑稽的苦相，随后在两个月人面前站起身来。她那身深灰衣裙的裙子又破又脏；素来整洁利落的内拉，这会儿看上去活像刚从帆布太平梯（fire-escape）里一路摔下来的。她下意识地抚平裙衣，又抬手把头发抿齐。
+
+“哦，爸爸。”内拉向她那位惊呆了的父亲打招呼。“您总该先弄明白抓住的是不是正主，再来施展您那一身吓人的蛮力呀。我着实疑心，您把我的肩骨都给弄折了。”她揉着肩膀，一脸滑稽的苦相，随后在两个男人面前站起身来。她那身深灰衣裙的裙子又破又脏；素来整洁利落的内拉，这会儿看上去活像刚从帆布太平梯（fire-escape）里一路摔下来的。她下意识地抚平裙衣，又抬手把头发抿齐。
 
 “晚上好，拉克索尔小姐。”费利克斯·巴比伦一板一眼地鞠着躬说。“真是意外的荣幸。”无论遇上什么场合，费利克斯的客厅风度从不曾有一刻弃他而去。
 
@@ -7377,7 +7388,7 @@ But he found nothing. He was, therefore, tolerably sure that the mysterious laun
 
 可他一无所获。因此他大致可以断定：那艘神秘的汽艇，就藏在海关大楼下游的某处。他在海关大楼的登岸石阶舍舟上岸，求见一位顶高的大员——官阶仅次于海关委员（Commissioner）的那一等——此人当年在纽约受过他一回款待，又在伦敦为劳埃德（Lloyd's）的生意同他会过面。在这位大人物宽敞而晦暗的办公室里，一场长谈开场了——这场谈话颇费了拉克索尔一番劝说的功夫，末了以大员摇铃唤人作收。
 
-“请黑泽尔（Hazell）先生——332 号房的那一位——来回话。”大员吩咐应铃而来的听差，随即转向拉克索尔：“此事纯属全然的私下性质——亲爱的拉克索尔先生，这层意思无须我一再申明了吧。”
+“请黑泽尔（Hazell）先生——332 号房的那一位——来回话。”大员吩咐应铃而来的听差，随即转向拉克索尔：“此事纯属私下性质——亲爱的拉克索尔先生，这层意思无须我一再申明了吧。”
 
 “自然，就这么讲定。”拉克索尔说。
 
@@ -7555,7 +7566,7 @@ Then they narrowly escaped bumping a large Norwegian sailing vessel at anchor wi
 
 这工夫，小船已渐渐近了樱桃园码头；不巧一层薄薄的夜雾漫过河面，三十码开外，任什么东西也辨不真切。海关的小船沙沙地擦着码头溜下去，满船的人都瞪圆了眼睛，想觑见那艘神秘的汽艇一眼，却连个影子也没瞧见。小船兀自懒懒地朝下游漂去，两个船工停桨歇着力气。
 
-跟着，他们险些一头撞上一条下锚泊着的大挪威帆船——船首正指下游。他们打它左舷外擦了过去。刚让开那根船首斜桅，胖家伙便兴奋得嚷出声来：“它的船鼻子在那儿！”说罢拨转船头，顶着潮水划了回去。果然，失踪的“蠕动号”正安安逸逸地下锚泊在挪威船右舷后侧，不偏不倚，齐齐整整地藏在船身与河岸之间。
+跟着，他们险些一头撞上一条下锚泊着的大挪威帆船——船首正指下游。他们打它左舷外擦了过去。刚让开那根船首斜桅，胖家伙便兴奋得嚷出声来：“它的船鼻子在那儿！”说罢拨转船头，顶着潮水划了回去。果然，失踪的“蠕动号”正安安逸逸地下锚泊在挪威船右舷后侧，不偏不倚，齐齐整整地藏在船身与河岸之间。船工们悄没声儿地把船划到它舷边。
 
 ## XXVI The Night Chase and the Mudlark / XXVI 夜追与泥滩拾荒者
 
@@ -8345,13 +8356,13 @@ As Nella passed downstairs from the top storey with her father﻿—the lifts ha
 
 内拉同父亲一道从顶楼往下走——电梯此刻还没有开始运转——半路上，她把父亲拉进自己的房间，关上了门。
 
-"这到底是怎么一回事？"他问。她脸上那副异乎寻常的郑重神色，叫他有些摸不着头脑，甚至隐隐吃了一惊。
+“这到底是怎么一回事？”他问。她脸上那副异乎寻常的郑重神色，叫他有些摸不着头脑，甚至隐隐吃了一惊。
 
-"爸爸，"姑娘开了口，"你非常有钱，是不是？非常多、非常多？"她笑了笑，笑得又焦急又怯生生的。他不记得从前在她脸上见过这种神情。他想说句打趣的话，话到嘴边又咽了回去。
+“爸爸，”姑娘开了口，“你非常有钱，是不是？非常多、非常多？”她笑了笑，笑得又焦急又怯生生的。他不记得从前在她脸上见过这种神情。他想说句打趣的话，话到嘴边又咽了回去。
 
-"不错，"他说，"我非常有钱。到了这会儿，你总该知道这一点了。"
+“不错，”他说，“我非常有钱。到了这会儿，你总该知道这一点了。”
 
-"一百万英镑，你最快得多快才能变现？"
+“一百万英镑，你最快得多快才能变现？”
 
 ===Original===
 
@@ -8367,15 +8378,15 @@ As Nella passed downstairs from the top storey with her father﻿—the lifts ha
 
 ===Chinese===
 
-"一百万——什么？"他嚷了起来。这么大一笔数目，她竟说得如此轻描淡写，连他也给震住了。"你这话究竟是什么意思？"
+“一百万——什么？”他嚷了起来。这么大一笔数目，她竟说得如此轻描淡写，连他也给震住了。“你这话究竟是什么意思？”
 
-"我说的是一百万英镑。也就是说，五百万美元。这么一笔钱，你最快得多快才能变现出来？"
+“我说的是一百万英镑。也就是说，五百万美元。这么一笔钱，你最快得多快才能变现出来？”
 
-"哦，"他答道，"一个月上下吧，只要手段使得够干净。这么大一笔货，一个月里我卸得掉，不至于惊动华尔街（Wall Street）和别处。不过得费些周章去安排。"
+“哦，”他答道，“一个月上下吧，只要手段使得够干净。这么大一笔货，一个月里我卸得掉，不至于惊动华尔街（Wall Street）和别处。不过得费些周章去安排。”
 
-"来不及！"她失声说。"倘若真到了非如此不可的地步，你就不能快一些么？"
+“来不及！”她失声说。“倘若真到了非如此不可的地步，你就不能快一些么？”
 
-"倘若真到了那地步，一个星期我也弄得成。可那就热闹了，而且这笔买卖我要折本。"
+“倘若真到了那地步，一个星期我也弄得成。可那就热闹了，而且这笔买卖我要折本。”
 
 ===Original===
 
@@ -8391,15 +8402,15 @@ He hesitated. “Look here, Nella,” he said, “what is it you’ve got up you
 
 ===Chinese===
 
-"你能不能，"她追问不放，"你能不能今天一早就进城去筹一百万，不管用什么法子——倘若是人命关天的事？"
+“你能不能，”她追问不放，“你能不能今天一早就进城去筹一百万，不管用什么法子——倘若是人命关天的事？”
 
-他迟疑了一下。"我说，内拉，"他说，"你袖子里到底藏着什么把戏？"
+他迟疑了一下。“我说，内拉，”他说，“你袖子里到底藏着什么把戏？”
 
-"你只管回答我的问题，爸爸，尽量别把我当成一个地地道道的疯子。"
+“你只管回答我的问题，爸爸，尽量别把我当成一个地地道道的疯子。”
 
-"我估摸着，就在伦敦，今天一个早上我也能弄到一百万。可代价会相当可观。说不定要我贴进去五万英镑，纽约那边还得掀起一场要命的大乱子——我名下的持股来一场普天同跌的大暴跌。"
+“我估摸着，就在伦敦，今天一个早上我也能弄到一百万。可代价会相当可观。说不定要我贴进去五万英镑，纽约那边还得掀起一场要命的大乱子——我名下的持股来一场普天同跌的大暴跌。”
 
-"干吗要让纽约知道这档子事？"
+“干吗要让纽约知道这档子事？”
 
 ===Original===
 
@@ -8415,15 +8426,15 @@ He stared at her. “I award you the prize,” he said, at length. “You deserv
 
 ===Chinese===
 
-"干吗要让纽约知道这档子事！"他跟着念了一遍。"我的姑娘，谁要是借进一百万金镑，全世界都瞒不住。你当我能走到英格兰银行的总裁们跟前，开口说，‘喂，借给西奥多·拉克索尔一百万，借几个星期，他给你们立一张借据（I.O.U.），再附一份股票质押凭单’？"
+“干吗要让纽约知道这档子事！”他跟着念了一遍。“我的姑娘，谁要是借进一百万金镑，全世界都瞒不住。你当我能走到英格兰银行的总裁们跟前，开口说，‘喂，借给西奥多·拉克索尔一百万，借几个星期，他给你们立一张借据（I.O.U.），再附一份股票质押凭单’？”
 
-"可这笔钱你筹得到？"她又问了一遍。
+“可这笔钱你筹得到？”她又问了一遍。
 
-"只要伦敦城里有这一百万，我猜我就有法子弄到手。"他答道。
+“只要伦敦城里有这一百万，我猜我就有法子弄到手。”他答道。
 
-"那么，爸爸，"她伸出双臂搂住他的脖子，"你就非得出门把这件事办成不可。明白吗？这是为我。天大的事，我从前还从没求过你。可这回我求了。而且我要得要命。"
+“那么，爸爸，”她伸出双臂搂住他的脖子，“你就非得出门把这件事办成不可。明白吗？这是为我。天大的事，我从前还从没求过你。可这回我求了。而且我要得要命。”
 
-他直勾勾地望着她。"头奖我颁给你，"他半晌才说。"凭你这份大得吓人的镇定，这个奖你受之无愧。现在你可以告诉我了，这一套没头没尾的话，骨子里到底是什么名堂。究竟是什么事？"
+他直勾勾地望着她。“头奖我颁给你，”他半晌才说。“凭你这份大得吓人的镇定，这个奖你受之无愧。现在你可以告诉我了，这一套没头没尾的话，骨子里到底是什么名堂。究竟是什么事？”
 
 ===Original===
 
@@ -8437,11 +8448,11 @@ Nella’s item of news was a considerable and disconcerting surprise to Racksole
 
 ===Chinese===
 
-"我要这笔钱，是为了欧根王子，"她开了口，起先吞吞吐吐、一句一顿。"他还不上这一百万的债，就全毁了。他疯狂地爱着一位公主，就因为这笔债，他娶不成她。公主的父母不会应允。这笔钱本来说定由桑普森·利维筹给他，可他到得太迟了——都怪朱尔。"
+“我要这笔钱，是为了欧根王子，”她开了口，起先吞吞吐吐、一句一顿。“他还不上这一百万的债，就全毁了。他疯狂地爱着一位公主，就因为这笔债，他娶不成她。公主的父母不会应允。这笔钱本来说定由桑普森·利维筹给他，可他到得太迟了——都怪朱尔。”
 
-"这里头的底细我全知道——说不定比你知道得还多。可我看不出这同你我有什么相干。"
+“这里头的底细我全知道——说不定比你知道得还多。可我看不出这同你我有什么相干。”
 
-"要害在这里，爸爸，"内拉接着说。"他寻过死——他抑郁得撑不住了。不错，货真价实的自杀。昨天夜里他吞了鸦片酊。药性没能立时要他的命——头一阵险关他已经挺过来了，可他身子弱得厉害，而且他存心要死。我真真相信，他会死成的。只要你能把那一百万拿给他，爸爸，你救的就是他的命。"
+“要害在这里，爸爸，”内拉接着说。“他寻过死——他抑郁得撑不住了。不错，货真价实的自杀。昨天夜里他吞了鸦片酊。药性没能立时要他的命——头一阵险关他已经挺过来了，可他身子弱得厉害，而且他存心要死。我真真相信，他会死成的。只要你能把那一百万拿给他，爸爸，你救的就是他的命。”
 
 内拉这条消息，落在拉克索尔耳朵里不啻一声惊雷，叫他着实不安；不过他的心思藏得还算周全。
 
@@ -8459,15 +8470,15 @@ Nella’s item of news was a considerable and disconcerting surprise to Racksole
 
 ===Chinese===
 
-"他这条命，我半点也不想救，内尔（Nell）。你那位欧根王子，我不怎么敬重。我为他出过力——可那不过是为了还事情一个公道，再则我见不得阴谋，见不得秘密谋杀。他自家要寻死，那是另一码事。我的说法是：随他去。他背上一百万英镑的债，这笔账该记在谁头上？只能怪他自己，怪他那一身恶习。我想，万一他真的一命呜呼，波森的王座就要落到阿里贝尔特王子手里。这倒是件好事！阿里贝尔特一个人，抵得上他那个侄子二十个。"
+“他这条命，我半点也不想救，内尔（Nell）。你那位欧根王子，我不怎么敬重。我为他出过力——可那不过是为了还事情一个公道，再则我见不得阴谋，见不得秘密谋杀。他自家要寻死，那是另一码事。我的说法是：随他去。他背上一百万英镑的债，这笔账该记在谁头上？只能怪他自己，怪他那一身恶习。我想，万一他真的一命呜呼，波森的王座就要落到阿里贝尔特王子手里。这倒是件好事！阿里贝尔特一个人，抵得上他那个侄子二十个。”
 
-"症结恰恰在这里，爸爸，"她说，抓住机会便紧紧追逼。"我要你救欧根王子，恰恰因为阿里贝尔特——阿里贝尔特王子——不愿坐那个王座。他巴不得坐不上。"
+“症结恰恰在这里，爸爸，”她说，抓住机会便紧紧追逼。“我要你救欧根王子，恰恰因为阿里贝尔特——阿里贝尔特王子——不愿坐那个王座。他巴不得坐不上。”
 
-"巴不得坐不上！别胡说八道了。他只要对自己老实，就会承认：王座送上了门，他欢喜还来不及。可以说，王位本就长在他们家的血里。"
+“巴不得坐不上！别胡说八道了。他只要对自己老实，就会承认：王座送上了门，他欢喜还来不及。可以说，王位本就长在他们家的血里。”
 
-"你错了，父亲。道理在这里：阿里贝尔特王子倘若登上波森的王座，他就不得不娶一位公主。"
+“你错了，父亲。道理在这里：阿里贝尔特王子倘若登上波森的王座，他就不得不娶一位公主。”
 
-"那又怎么样！王子本来就该娶公主。"
+“那又怎么样！王子本来就该娶公主。”
 
 ===Original===
 
@@ -8483,15 +8494,15 @@ The millionaire whistled a very high note. “Nell!” he said at length. “And
 
 ===Chinese===
 
-"可他不愿意。他情愿放弃全部王室权利，做一个平民百姓过活。他要娶的，是一个不是公主的女人。"
+“可他不愿意。他情愿放弃全部王室权利，做一个平民百姓过活。他要娶的，是一个不是公主的女人。”
 
-"她有钱吗？"
+“她有钱吗？”
 
-"她父亲有钱，"姑娘说。"哎呀，爸爸！你还猜不出来吗？他——他爱的是我。"她的头歪倒在西奥多肩上，哭起来了。
+“她父亲有钱，”姑娘说。“哎呀，爸爸！你还猜不出来吗？他——他爱的是我。”她的头歪倒在西奥多肩上，哭起来了。
 
-百万富翁打了一声又高又尖的呼哨。"内尔！"他半晌才说。"那你呢？你是不是也有点恋着他？"
+百万富翁打了一声又高又尖的呼哨。“内尔！”他半晌才说。“那你呢？你是不是也有点恋着他？”
 
-"爸爸，"她答道，"你可真笨。我若不是恋着他，你当我犯得上这样揪心么？"她噙着泪笑了。从父亲的声口里，她听出自己打了一个大胜仗。
+“爸爸，”她答道，“你可真笨。我若不是恋着他，你当我犯得上这样揪心么？”她噙着泪笑了。从父亲的声口里，她听出自己打了一个大胜仗。
 
 ===Original===
 
@@ -8503,9 +8514,9 @@ She gave a formal little curtsey and disappeared. Racksole, who had the talent, 
 
 ===Chinese===
 
-"这桩安排可真是怪透了，"西奥多评论道。"当然，你既然觉得这么办有用，那最好还是下去，告诉你的欧根王子：那一百万有办法筹措，只要他真用得着。想必抵押是像样的，不然桑普森·利维也不会搅和进去。"
+“这桩安排可真是怪透了，”西奥多评论道。“当然，你既然觉得这么办有用，那最好还是下去，告诉你的欧根王子：那一百万有办法筹措，只要他真用得着。想必抵押是像样的，不然桑普森·利维也不会搅和进去。”
 
-"多谢，爸爸。你不用跟我去；我一个人去，兴许办得更妥帖。"
+“多谢，爸爸。你不用跟我去；我一个人去，兴许办得更妥帖。”
 
 她端端正正行了一个小小的屈膝礼，去了。拉克索尔兼有一种百万富翁必不可少的本领：大事小事，一齐照应。他先去吩咐了早饭，又吩咐给头天晚上那位帮手乔治·黑泽尔（George Hazell）先生送酬劳去。随后他往费利克斯·巴比伦先生的房间递了一张请帖，请那位先生过来同吃早饭。待他把擒获朱尔的前后经过讲给巴比伦听，又同他长谈了一番饭店管理的种种门道——尤其是酒窖的看守之法——拉克索尔便戴上帽子，迈步走进河岸街，叫了一辆双轮双座马车，直奔伦敦城而去。他在城里行事的前后次序与种种手法，太过繁复专门，此处无从细表。
 
@@ -8523,11 +8534,11 @@ When Nella returned to the State bedroom both the doctor and the great specialis
 
 内拉回到国宾馆客房时，大夫和那位大名鼎鼎的专科名医又都到场侍诊。她一进门，两位医生便从床边走开，站到窗龛里低声交谈起来。
 
-"一个奇怪的病例！"专科名医说。
+“一个奇怪的病例！”专科名医说。
 
-"是啊。当然，正如您所说，病根子在于一种神经质的气质。一旦这样的气质同强健的体魄彼此相搏，结果往往就格外地奇怪。查尔斯爵士（Sir Charles），您看还有指望么？"
+“是啊。当然，正如您所说，病根子在于一种神经质的气质。一旦这样的气质同强健的体魄彼此相搏，结果往往就格外地奇怪。查尔斯爵士（Sir Charles），您看还有指望么？”
 
-"假使在他刚苏醒那会儿我就见到他，我会说有指望。实话说，昨天夜里——该说今天凌晨——我离开的时候，我原没打算还能见着王子活着，更别说还神志清醒、能开口说话。按规矩说，这一场对身体的震动，他本该轻轻松松、稳稳当当地扛过去。可我看他不会。我看他也不愿意。再者，我看他仍旧处在自杀躁狂的支配之下。手边若有剃刀，他就会割断自己的喉咙。你们务必给他撑住体力。必要时便注射。我今天下午再来。此刻我还得到圣詹姆斯宫（St. James's Palace）去应卯。"说罢，那位专科名医极其讲究地打了一躬，又匆匆撂给阿里贝尔特王子几句客套的宽心话，便急急地去了。
+“假使在他刚苏醒那会儿我就见到他，我会说有指望。实话说，昨天夜里——该说今天凌晨——我离开的时候，我原没打算还能见着王子活着，更别说还神志清醒、能开口说话。按规矩说，这一场对身体的震动，他本该轻轻松松、稳稳当当地扛过去。可我看他不会。我看他也不愿意。再者，我看他仍旧处在自杀躁狂的支配之下。手边若有剃刀，他就会割断自己的喉咙。你们务必给他撑住体力。必要时便注射。我今天下午再来。此刻我还得到圣詹姆斯宫（St. James's Palace）去应卯。”说罢，那位专科名医极其讲究地打了一躬，又匆匆撂给阿里贝尔特王子几句客套的宽心话，便急急地去了。
 
 ===Original===
 
@@ -8541,13 +8552,13 @@ The doctor looked at Prince Aribert. “No!” he said shortly. “I am not. I a
 
 ===Chinese===
 
-他走后，阿里贝尔特王子把那位大夫拉到一旁。"大夫，把别的都忘掉，"他说，"只记住你是一个人、我是另一个人，然后对我说实话。殿下的病，你救得了么？对我说实话。"
+他走后，阿里贝尔特王子把那位大夫拉到一旁。“大夫，把别的都忘掉，”他说，“只记住你是一个人、我是另一个人，然后对我说实话。殿下的病，你救得了么？对我说实话。”
 
-"实话是没有的，"大夫回答。"前途不在我们手里，王子。"
+“实话是没有的，”大夫回答。“前途不在我们手里，王子。”
 
-"可你总还抱着希望？是，还是不是。"
+“可你总还抱着希望？是，还是不是。”
 
-大夫望了望阿里贝尔特王子。"不是！"他干脆地说。"我不抱希望。病人不肯同我站在一边，我就从来不抱希望。"
+大夫望了望阿里贝尔特王子。“不是！”他干脆地说。“我不抱希望。病人不肯同我站在一边，我就从来不抱希望。”
 
 ===Original===
 
@@ -8561,13 +8572,13 @@ The doctor looked at Prince Aribert. “No!” he said shortly. “I am not. I a
 
 ===Chinese===
 
-"你是说——？"
+“你是说——？”
 
-"我是说，王子殿下没有活下去的念头。这一点您不会没有看出来。"
+“我是说，王子殿下没有活下去的念头。这一点您不会没有看出来。”
 
-"看得再清楚不过了。"阿里贝尔特说。
+“看得再清楚不过了。”阿里贝尔特说。
 
-"其中的缘由，您也知道？"
+“其中的缘由，您也知道？”
 
 ===Original===
 
@@ -8583,9 +8594,9 @@ With a gesture she beckoned him towards the anteroom.
 
 阿里贝尔特点了点头。
 
-"却除不掉那个缘由？"
+“却除不掉那个缘由？”
 
-"除不掉。"阿里贝尔特说。他觉得袖口轻轻一碰。那是内拉的手指。
+“除不掉。”阿里贝尔特说。他觉得袖口轻轻一碰。那是内拉的手指。
 
 她打了个手势，招呼他到前室去。
 
@@ -8603,15 +8614,15 @@ With a gesture she beckoned him towards the anteroom.
 
 ===Chinese===
 
-到了前室，只剩他们两个人，她便说："只要你肯点头，欧根王子就救得活。我已经安排好了。"
+到了前室，只剩他们两个人，她便说：“只要你肯点头，欧根王子就救得活。我已经安排好了。”
 
-"你安排好了？"他朝她俯下身来，神情几乎有些惊惶。
+“你安排好了？”他朝她俯下身来，神情几乎有些惊惶。
 
-"去告诉他，他那份幸福所必需的那一百万英镑，马上就能到手。告诉他，今天就能到手——倘若这能叫他宽心的话。"
+“去告诉他，他那份幸福所必需的那一百万英镑，马上就能到手。告诉他，今天就能到手——倘若这能叫他宽心的话。”
 
-"可你这是什么意思，内拉？"
+“可你这是什么意思，内拉？”
 
-"我说的就是字面的意思，阿里贝尔特。"她寻着他的手，握在自己手里。"一字不差的意思。倘若一百万英镑能救欧根王子的命，这一百万就归他支配。"
+“我说的就是字面的意思，阿里贝尔特。”她寻着他的手，握在自己手里。“一字不差的意思。倘若一百万英镑能救欧根王子的命，这一百万就归他支配。”
 
 ===Original===
 
@@ -8627,13 +8638,13 @@ The Prince threw up his hands and went back in to the bedroom. The doctor was at
 
 ===Chinese===
 
-"可是怎么——你怎么做到的？靠什么样的奇迹？"
+“可是怎么——你怎么做到的？靠什么样的奇迹？”
 
-"我的父亲，"她柔声答道，"我要他做什么，他都会照办。咱们别耽搁工夫了。去吧，去告诉欧根，事情已经办妥，一切都会好起来。去吧！"
+“我的父亲，”她柔声答道，“我要他做什么，他都会照办。咱们别耽搁工夫了。去吧，去告诉欧根，事情已经办妥，一切都会好起来。去吧！”
 
-"可我们不能受下这个——这个天大的、叫人不敢相信的恩情。这断然使不得。"
+“可我们不能受下这个——这个天大的、叫人不敢相信的恩情。这断然使不得。”
 
-"阿里贝尔特，"她忙不迭地说，"记住，你此刻不是在波森开宫廷招待会。你在英格兰，在同一位美国姑娘讲话——这位姑娘向来我行我素惯了。"
+“阿里贝尔特，”她忙不迭地说，“记住，你此刻不是在波森开宫廷招待会。你在英格兰，在同一位美国姑娘讲话——这位姑娘向来我行我素惯了。”
 
 王子把双手一扬，退回病房去了。大夫正在桌边开药方。阿里贝尔特走到床前，心口跳得厉害。欧根迎着他，露出一个微弱的、倦怠的笑。
 
@@ -8653,17 +8664,17 @@ The change in the patient’s face was extraordinary. His mind seemed to have pu
 
 ===Chinese===
 
-"欧根，"他低声说，"仔细听我说。有个消息。托几位朋友的襄助，那一百万借款，我已经替你安排妥了。千真万确，尽可放心。可你必须好起来。听见我的话没有？"
+“欧根，”他低声说，“仔细听我说。有个消息。托几位朋友的襄助，那一百万借款，我已经替你安排妥了。千真万确，尽可放心。可你必须好起来。听见我的话没有？”
 
-欧根几乎要从床上坐起来。"告诉我，我这不是在说胡话。"他失声说。
+欧根几乎要从床上坐起来。“告诉我，我这不是在说胡话。”他失声说。
 
-"你当然不是，"阿里贝尔特答道。"可你不许坐起来。你得爱惜自己。"
+“你当然不是，”阿里贝尔特答道。“可你不许坐起来。你得爱惜自己。”
 
-"这钱是谁肯借的？"欧根低声问，声音微弱，却透着欢喜。
+“这钱是谁肯借的？”欧根低声问，声音微弱，却透着欢喜。
 
-"这个你不用管。往后自会告诉你。眼下你只一门心思把身子养好。"
+“这个你不用管。往后自会告诉你。眼下你只一门心思把身子养好。”
 
-病人脸上的变化，不同寻常。他的心境仿佛整个换了一副面目。大夫听见他喃喃讨要吃食，倒吃了一惊。至于阿里贝尔特，他坐了下来，自家思绪翻腾，一时竟有些把持不住。直到那一刻他才觉得，自己从不曾掂量出赤裸裸的金钱——那种哲人假意鄙夷、世人却肯出卖灵魂去换的阿堵物——价值之大、神通之妙。他那颗心，对那位不同凡响的内拉，钦佩得几乎要涨裂了：她单凭一己之力，就把两个男人从绝望的最深泥沼里，拔举到了希望与幸福的极乐高处。"这些盎格鲁-撒克逊人，"他暗自感叹，"真是一个了不得的种族！"
+病人脸上的变化，不同寻常。他的心境仿佛整个换了一副面目。大夫听见他喃喃讨要吃食，倒吃了一惊。至于阿里贝尔特，他坐了下来，自家思绪翻腾，一时竟有些把持不住。直到那一刻他才觉得，自己从不曾掂量出赤裸裸的金钱——那种哲人假意鄙夷、世人却肯出卖灵魂去换的阿堵物——价值之大、神通之妙。他那颗心，对那位不同凡响的内拉，钦佩得几乎要涨裂了：她单凭一己之力，就把两个男人从绝望的最深泥沼里，拔举到了希望与幸福的极乐高处。“这些盎格鲁-撒克逊人，”他暗自感叹，“真是一个了不得的种族！”
 
 ===Original===
 
@@ -8679,11 +8690,11 @@ By the afternoon Eugen was noticeably and distinctly better. The physicians, puz
 
 到了下午，欧根明显地、清清楚楚地见好了。病情的进展第三回叫两位医生大惑不解，这回他们却宣告：一切凶险已然过去。那宣告的口吻，听在阿里贝尔特耳中，仿佛是说这份吉利的收局全仗着他们举世无双的医术；不过这话兴许是阿里贝尔特错怪了人。反正他此刻心肠软得很，什么都肯宽恕了。
 
-过了一会儿，前室里又只剩他们两个，他便说："内拉，叫我拿什么话对你说？叫我怎么谢你？叫我怎么谢你的父亲？"
+过了一会儿，前室里又只剩他们两个，他便说：“内拉，叫我拿什么话对你说？叫我怎么谢你？叫我怎么谢你的父亲？”
 
-"你最好别去谢我父亲，"她说。"爸爸会故意把这桩事说成一桩纯粹的买卖交易——它本来也的确是。至于我嘛，你可以——你可以——"
+“你最好别去谢我父亲，”她说。“爸爸会故意把这桩事说成一桩纯粹的买卖交易——它本来也的确是。至于我嘛，你可以——你可以——”
 
-"可以什么？"
+“可以什么？”
 
 ===Original===
 
@@ -8699,15 +8710,15 @@ By the afternoon Eugen was noticeably and distinctly better. The physicians, puz
 
 ===Chinese===
 
-"可以吻我，"她说。"喏，这就吻过了！你确确实实向我正式求过婚了么，我的王子（*mon prince*）？"
+“可以吻我，”她说。“喏，这就吻过了！你确确实实向我正式求过婚了么，我的王子（*mon prince*）？”
 
-"啊！内尔！"他喊道，又一次张开双臂搂住她。"做我的人吧！别的我什么都不要！"
+“啊！内尔！”他喊道，又一次张开双臂搂住她。“做我的人吧！别的我什么都不要！”
 
-"你会发觉，"她说，"你还得要爸爸点头才行呢！"
+“你会发觉，”她说，“你还得要爸爸点头才行呢！”
 
-"他会刁难么？他不会的，内尔——对你，他不会！"
+“他会刁难么？他不会的，内尔——对你，他不会！”
 
-"那最好去问他本人。"她甜甜地说。
+“那最好去问他本人。”她甜甜地说。
 
 ===Original===
 
@@ -8717,9 +8728,9 @@ A moment later Racksole himself entered the room. “Going on all right?” he e
 
 ===Chinese===
 
-不大一会儿，拉克索尔亲自走进屋来。"那头一切都还顺当？"他朝病房那边一指，问道。"顺当极了。"一对恋人同声回答，两个人都红了脸。
+不大一会儿，拉克索尔亲自走进屋来。“那头一切都还顺当？”他朝病房那边一指，问道。“顺当极了。”一对恋人同声回答，两个人都红了脸。
 
-"哦！"拉克索尔说。"既然这样，你若能匀出一分钟，王子，我有一样东西要给你瞧瞧。"
+“哦！”拉克索尔说。“既然这样，你若能匀出一分钟，王子，我有一样东西要给你瞧瞧。”
 
 ## XXX Conclusion / XXX 尾声
 
@@ -8787,9 +8798,10 @@ When the grave had closed over the dark and tempestuous career of Tom Jackson, o
 One afternoon, a fortnight after the recovery of the Hereditary Prince of Posen, Aribert, who was still staying at the Grand Babylon, expressed a wish to hold converse with the millionaire. Prince Eugen, accompanied by Hans and some Court officials whom he had sent for, had departed with immense éclat, armed with the comfortable million, to arrange formally for his betrothal.
 
 ===Chinese===
+
 拉克索尔讲完，重新把那块亚麻布蒙上，那手势之中，倒也不是全无敬意。
 
-待到汤姆·杰克逊——昔日大巴比伦的骄傲——那阴鸷暴烈的一生终于入土，我们笔下历险的这一干人，便再没什么大的烦难了。斯宾塞小姐，那个黄头发的女人，那位出色恶棍的忠仆兼侍从，从此音信杳然。说不定直到今天她还活在世上，在她同类眼里依旧是个谜，靠着一份养老金，栖身在外国哪家寒碜的包饭公寓里。至于罗科，倒是确凿再有过消息。本书所记诸事过后好几年，费利克斯·巴比伦得知：那独一无二的罗科到了布宜诺斯艾利斯（Buenos Aires），正凭他那手厨艺，在当地一家新开的华美饭店里缔造财源。巴比伦把消息转给了西奥多·拉克索尔；拉克索尔倘若愿意，本可以发动法律的力量去对付他。可是拉克索尔眼见种种迹象都表明罗科如今是在老老实实操持本行，便决计放他自去。朱尔死后，拉克索尔只遇着一桩难处——自然，这难处他早料到了——那就是警察。警察要打听事情，本是分内之义。他们想知道，从拉克索尔头一遭造访奥斯坦德，到他请他们来收殓朱尔的尸身为止，这中间他在迪莫克一案里都干了些什么。而拉克索尔压根无意和盘托出。毫无疑问，他触犯了英格兰的法律，说不定还触犯了比利时的法律；至于他这样做的动机在道义上何等高尚，在法律正义的眼里，当然构不成开脱之词。为朱尔开的验尸庭着实起了一番纠葛，还催生出约莫九十九条各不相同的流言。不过到末了，总算达成了妥协。拉克索尔的头一着，是安抚那位警察巡官——他的线索，顺带说一句，本是条假线索——当初拉克索尔曾那样生硬地拒绝循线追查。这一桩办妥，其余的只消圆通与耐心就够了。他让当局心满意足地相信：他行事虽然手腕强硬，居心却是百分之百的磊落，而且实打实的公道已经得到伸张。此外，他还婉转地示意：倘若真到那一步，他们尽管把手段都使出来，他一概奉陪。最后，他还得以通过美国大使从中转圜，给局面施加了某些安抚性的影响。
+待到汤姆·杰克逊——昔日大巴比伦的骄傲——那阴鸷暴烈的一生终于入土，我们笔下历险的这一干人，便再没什么大的烦难了。斯宾塞小姐，那个黄头发的女人，那位出色恶棍的忠仆兼侍从，从此音信杳然。说不定直到今天她还活在世上，在她同类眼里依旧是个谜，栖身在外国哪家廉价的包膳小旅馆里。至于罗科，倒是确凿再有过消息。本书所记诸事过后好几年，费利克斯·巴比伦得知：那独一无二的罗科到了布宜诺斯艾利斯（Buenos Aires），正凭他那手厨艺，在当地一家新开的华美饭店里缔造财源。巴比伦把消息转给了西奥多·拉克索尔；拉克索尔倘若愿意，本可以发动法律的力量去对付他。可是拉克索尔眼见种种迹象都表明罗科如今是在老老实实操持本行，便决计放他自去。朱尔死后，拉克索尔只遇着一桩难处——自然，这难处他早料到了——那就是警察。警察要打听事情，本是分内之义。他们想知道，从拉克索尔头一遭造访奥斯坦德，到他请他们来收殓朱尔的尸身为止，这中间他在迪莫克一案里都干了些什么。而拉克索尔压根无意和盘托出。毫无疑问，他触犯了英格兰的法律，说不定还触犯了比利时的法律；至于他这样做的动机在道义上何等高尚，在法律正义的眼里，当然构不成开脱之词。为朱尔开的验尸庭着实起了一番纠葛，还催生出约莫九十九条各不相同的流言。不过到末了，总算达成了妥协。拉克索尔的头一着，是安抚那位警察巡官——他的线索，顺带说一句，本是条假线索——当初拉克索尔曾那样生硬地拒绝循线追查。这一桩办妥，其余的只消圆通与耐心就够了。他让当局心满意足地相信：他行事虽然手腕强硬，居心却是百分之百的磊落，而且实打实的公道已经得到伸张。此外，他还婉转地示意：倘若真到那一步，他们尽管把手段都使出来，他一概奉陪。最后，他还得以通过美国大使从中转圜，给局面施加了某些安抚性的影响。
 
 波森的世袭王子痊愈之后过了半个月，一天下午，仍在大巴比伦下榻的阿里贝尔特表示，想同这位百万富翁叙谈一番。欧根王子已带着汉斯（Hans）和他从国内召来的几位宫廷官员，极尽风光地起程离去，怀揣那笔可保安稳的一百万，正式安排订婚事宜去了。
 
@@ -8801,11 +8813,12 @@ Touching the million, Eugen had given satisfactory personal security, and the mo
 “I wish to tell you,” replied Aribert, “that it is my intention to renounce all my rights and titles as a Royal Prince of Posen, and to be known in future as Count Hartz﻿—a rank to which I am entitled through my mother. Also that I have a private income of ten thousand pounds a year, and a château and a town house in Posen. I tell you this because I am here to ask the hand of your daughter in marriage. I love her, and I am vain enough to believe that she loves me. I have already asked her to be my wife, and she has consented. We await your approval.”
 
 ===Chinese===
+
 至于那一百万，欧根出具了令人满意的私人担保；款项将分十五年偿清。
 
 “您想同我谈谈，王子。”两人一道坐进拉克索尔的房间之后，拉克索尔对阿里贝尔特说。
 
-“我要告诉您的是，”阿里贝尔回答，“我打算放弃我身为波森王室王子的一切权利与头衔，今后以哈尔茨伯爵（Count Hartz）的名分行世——这个爵位是我从母亲一系承袭来的。另外，我有一份岁入一万英镑的私人进项，在波森还有一座城堡和一处城内宅邸。我向您交代这些，是因为我此来，是要向您女儿求婚。我爱她，而且未免自负地相信，她也爱我。我已请她嫁我为妻，她已经应允。我们只候您一句话了。”
+“我要告诉您的是，”阿里贝尔特回答，“我打算放弃我身为波森王室王子的一切权利与头衔，今后以哈尔茨伯爵（Count Hartz）的名分行世——这个爵位是我从母亲一系承袭来的。另外，我有一份岁入一万英镑的私人进项，在波森还有一座城堡和一处城内宅邸。我向您交代这些，是因为我此来，是要向您女儿求婚。我爱她，而且未免自负地相信，她也爱我。我已请她嫁我为妻，她已经应允。我们只候您一句话了。”
 
 ===Original===
 “You honour us, Prince,” said Racksole with a slight smile, “and in more ways than one. May I ask your reason for renouncing your princely titles?”

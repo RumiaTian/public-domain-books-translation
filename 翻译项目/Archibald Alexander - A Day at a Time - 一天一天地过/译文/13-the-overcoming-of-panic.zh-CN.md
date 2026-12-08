@@ -34,7 +34,8 @@ Sometimes the mere weight of his responsibility may tempt a man to wish that he 
 Yet does that mean that he would take the chance deliberately, with eyes full open to the consequences, if it were offered? I think not.
 
 ===Chinese===
-有时候，单是责任本身的重量，就足以试探一个人，叫巴不得能够逃脱。神经疾病有一种相当知名的病征，名字的意思便是惧怕封闭：病人一想到被关进任何闭合的地方就惊惧。有时候，这一类的道德恐慌也会临到一个人，当他发觉自己与一桩非了结不可的本分同被关在一处的时候。他或许会带着几分困兽的本能，环顾四围，寻找一条逃路。
+
+有时候，单是责任本身的重量，就足以试探一个人，叫他巴不得能够逃脱。神经疾病有一种相当知名的病征，名字的意思便是惧怕封闭：病人一想到被关进任何闭合的地方就惊惧。有时候，这一类的道德恐慌也会临到一个人，当他发觉自己与一桩非了结不可的本分同被关在一处的时候。他或许会带着几分困兽的本能，环顾四围，寻找一条逃路。
 
 然而，这是不是说，倘若机会当真摆在他面前，他就会睁大眼睛、明知一切后果地故意去抓住它呢？我想不会。
 

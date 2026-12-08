@@ -1,6 +1,6 @@
 ## IX Mala Fides / IX 背信
 
-### I / 一
+### I / I
 
 ===Original===
 Nicolaes Beresteyn, riding like one possessed had reached Stoutenburg’s encampment one hour before nightfall. He brought the news of the failure of his plan for the capture of the Stadtholder, spoke with many a muttered oath of the Englishman and his two familiars, and of how they had interposed just in the nick of time to stop the runaway horse.
@@ -78,7 +78,7 @@ Thereafter he paid no further heed to Nicolaes, whom, in his heart, he despised 
 ===Chinese===
 此后他便再不理会尼古拉斯——此人在他心里，早被看成一个首鼠两端的软骨头；他只向行营总管传令：即刻拔营，兵发阿默斯福特（Amersfoort）。
 
-### II / 二
+### II / II
 
 ===Original===
 Amersfoort had, in the meanwhile, so De Voocht avers, become wonderfully calm. Those whose nerves would not stand the strain of seeing the hated tyrants once more within the gates of their peace-loving little city, those who had no responsibilities, and those who had families, fled at the first rumour of the enemy’s approach. Indeed, for many hours the streets and open places, the quays and the sleepy, sluggish river, had on the first day been nothing short of a pandemonium. Then everything gradually became hushed and tranquil. Those who were panic-stricken had all gone by nightfall; those who remained knew the risk they were taking, and sat in their homes, waiting and pondering. Amersfoort that evening might have been a city of the dead.
@@ -144,7 +144,7 @@ His schemes were not yet mature, and he had not yet arrived at any definite conc
 
 他的图谋尚未圆熟，也还没拿定什么确切的章程，该怎样走到欲念的终极目标；可有一样他是确知的——执政病得再无余力为阿默斯福特打一仗；吉尔达和她的异乡情郎已被生生拆散，两人都全然落在他掌中。他们的命运彻底攥在他手里，一如他自己的命运，当初攥在他们手里。斯托滕贝格勋爵抬眼仰望那座尖顶高耸的宅子——里面安置着他至今仍以如火痴情恋慕着的女人——只觉得这么多年来，头一遭可以把自己算作几乎是幸福的人了。
 
-### III / 三
+### III / III
 
 ===Original===
 Nicolaes Beresteyn was among the last to enter his native city. He did so as a shameless traitor, a dishonoured gambler who had staked his all upon a hellish die. Indeed now he seemed like a man possessed, careless of his crime, exulting in it even. The vague fear of meeting his father and Gilda eye to eye seemed somehow to add zest to his adventure. He did not know how much they knew, or what they guessed, but felt a strange thrill within his tortuous soul at the thought of standing up before them as their master, of defying them and deriding their reproaches.
@@ -202,7 +202,7 @@ But they did not flinch under his glance. They knew that they had been specially
 ===Chinese===
 可在他的瞪视之下，他们眼皮也不曾眨一下。他们知道，之所以单单挑中他们来当这份伺候敌军统领的苦差，正因为他们脾性里已没了年轻人的火爆，任凭对方倨傲、甚至凶横，也保管沉得住气——哪怕面对的是尼古拉斯老爷（Mynheer Nicolaes）：那个他们疼爱过的孩子、敬重过的少年，如今一个烙了印的叛徒，趁着夜色像贼一样摸回家来，拿自己的名誉，换了一顶耻辱之冠。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 A certain commotion outside on the quay proclaimed the fact that the commander of the troops, the Lord of Stoutenburg, had entered the town at the head of his bodyguard, and followed by his master of the camp and his equerries.
@@ -310,7 +310,7 @@ This was enough. Neither did the equerries venture on further remarks. They had 
 
 「完全明白，大人，」那侍从武官答道。「这事再简单不过。」
 
-### V / 五
+### V / V
 
 ===Original===
 Now the two friends﻿—brothers in crime﻿—were alone in the vast, panelled hall.
@@ -382,7 +382,7 @@ A loud guffaw greeted this inhuman order. His Magnificence was loudly cheered, h
 
 这道惨无人道的命令，博得了一阵狂笑。众人高声为大人阁下喝彩，举起一盏盏抢来的美酒，深杯痛饮，祝他康健。随后便有人去搜那瞎眼乞丐。可他——算他自己走运——早已趁乱溜之大吉。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 The next moment a slight noise behind him caused the Lord of Stoutenburg to turn on his heel. The door had been thrown open, and the burgomaster, having his daughter on his arm, stood upon the threshold. He was dressed in his robes of office, with black cloak and velvet bonnet; but he wore a steel gorget round his neck and rapier by his side.
@@ -410,7 +410,10 @@ One of the most disloyal pitfalls ever devised against an unsuspecting civilian�
 ---
 
 ===Chinese===
+
 对付一个不设防的平民，这大约是天下设计得最背信弃义的陷阱了——何况这平民，还是一座和平之城的首席缙绅。斯托滕贝格望着这一幕，那双不安分的眼睛里闪着邪祟的光。羞惭与内疚，此刻在他的情感里，实在连一丝一毫也占不上。他正为自己那条毒计洋洋自得，庆幸自己想出了同时传召她父亲、把吉尔达诱到此地的高招。看着他们两个——市长虽陷于无助，仍不改其尊严；吉尔达盛怒之下，愈见其美——实在有趣。圣巴沃（St. Bavon）在上，这姑娘真可爱，至今仍旧教人动心。还得谢谢别西卜（Beelzebub）和一切鼎力相助的黑暗权势，把这样一件精美绝伦的奖品，送到了征服者的手里。
+
+---
 
 ===Original===
 Stoutenburg could have laughed aloud with glee. As it was, he made an effort to appear both masterful and indifferent. He knew that he could take his time, that any scheme which he might formulate for his own advancement and the satisfaction of his every ambition was now certain of success. The future was entirely his, to plan and mould at will.
@@ -478,11 +481,12 @@ He paused, as if expecting some word of reply from the burgomaster; but as the l
 “But enough of this. Whether you, Mynheer Beresteyn, and your son do make up your differences presently is no concern of mine. You will see him anon, no doubt, and can then discuss your family affairs at your leisure. For the nonce, I do desire to know whether your city intends to be submissive. I have exercised great leniency up to this hour; but you must remember that I am equally ready to punish at the slightest sign of contumely or of resistance to my commands.”
 
 ===Chinese===
+
 「倘若，」斯托滕贝格冷冷回敬，「谣言告诉您，尼古拉斯·贝雷斯坦已经重归故主，那么这长舌妇倒没有撒谎。您的儿子，老爷，已经指给您看了：忠心当归于何处——不在叛军亲王的麾下，而在大公夫人伊莎贝拉、我们的宗主女主的麾下。」
 
 他顿了顿，仿佛等着市长回敬一句；见对方始终缄默，便又轻快地说下去：
 
-「不过，这个话头够了。您，贝雷斯坦老爷，同令郎眼下能不能捐弃前嫌，与我无干。您转眼就会见到他，届时尽可从容商谈家务。眼下当务之急，我想知道的是：贵城是否打算恭顺。至今为止，我已施了极天的宽仁；但您必须记住，只消有丝毫轻慢、丝毫违抗我命令的征兆，我同样随时准备惩办。」
+「不过，这个话头够了。您，贝雷斯坦老爷，同令郎眼下能不能捐弃前嫌，与我无干。您转眼就会见到他，届时尽可从容商谈家务。眼下当务之急，我想知道的是：贵城是否打算恭顺。至今为止，我已施了极大的宽仁；但您必须记住，只消有丝毫轻慢、丝毫违抗我命令的征兆，我同样随时准备惩办。」
 
 ===Original===
 “For the leniency to which the Lord of Stoutenburg lays claim,” Beresteyn rejoined with perfect dignity, “in that, up to this hour he has not murdered our peaceful citizens, burned down our houses, or violated our homes, we tender him our thanks. As for the future, the treacherous pitfall into which I have fallen, and the unwarrantable treatment that is meted out to me, will mayhap prove to my unfortunate fellow-citizens that resistance to overwhelming force is worse than useless.”
@@ -506,7 +510,8 @@ At this cruel thrust an almost imperceptible change came over the burgomaster’
 A groan like that of a wounded beast escaped his lips, and his powerful arms and shoulders strained at the cords that fettered him. Nevertheless, after a very brief moment of silence he rejoined with perfect outward calm:
 
 ===Chinese===
-「那位叛军亲王，老爷，这一回勒令你们降顺，倒总算摸准了一回他被自己冒犯的那位宗主的脾气。那么可否请您相告，」斯托滕贝格讪笑着加了一句，「您家小姐、您的女儿，是否也同样准备服从拿骚的莫里斯的号令，乖乖听命于我？」
+
+「那位叛军亲王，老爷，这一回勒令你们降顺，倒总算摸准了一回被他冒犯的那位宗主的脾气。那么可否请您相告，」斯托滕贝格讪笑着加了一句，「您家小姐、您的女儿，是否也同样准备服从拿骚的莫里斯的号令，乖乖听命于我？」
 
 这残忍的一击，在市长那张平静威严的脸上，掠过一丝几乎无从察觉的变化；而在烛焰明灭不定之下，连这变化也难于看清。或许直到此刻，他才头一回认清自己处境的全部恐怖，认清那张为他设下的罗网何等阴毒——网住了他，捆住他的手脚，把他丢在一个肆无忌惮而又怯懦卑劣的敌人掌心里，任其摆布。而且不光是他，还有他的女儿。
 
@@ -566,7 +571,7 @@ Stoutenburg shrugged his shoulders.
 
 「扬，」他唤道，「把市长老爷押回他的内室去。我再用不着他了。」
 
-### VII / 七
+### VII / VII
 
 ===Original===
 Mynheer Beresteyn was still a comparatively young and vigorous man. In his day, he had been counted one of the finest soldiers in the armies of the Prince of Orange, and had accomplished prodigies of skill and valour at Turnhout and Ostend. The feeling that at this moment, when he would have given his life to protect his daughter, he was absolutely helpless, was undoubtedly the most cruel blow he had ever had to endure at the hands of Fate. His eyes, pathetic in their mute appeal for forgiveness, sought those of Gilda. She had remained perfectly still all this while, silent in the dark corner whither Jan and the soldiers had thrust her at their first onslaught on the burgomaster. But she had watched the whole scene with ever-increasing horror, not at thought of herself, of her own danger, only of her father and all that he must be suffering. Now her one idea was to reassure him, to ease the burden of sorrow and of wrath which his own impotence must have laid upon his brave soul.

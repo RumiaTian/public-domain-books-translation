@@ -52,11 +52,12 @@ In answer to Hébert’s look of bewilderment Chauvelin said quietly:
 “I understand, Citizen.”
 
 ===Chinese===
+
 「可派谁去敲呢，公民？」
 
-「见鬼！（Morbleu!）你们布洛涅就剩不下一个*calotin*（教士佬），好逼他来当这份差么？」
+「见鬼！（Morbleu!）你们布洛涅就剩不下一个『教士佬』（*calotin*），好逼他来当这份差么？」
 
-「有！*calotin*（教士佬）有的是！富凯神父不就在这栋楼里……就在六号牢房……」
+「有！『教士佬』（*calotin*）有的是！富凯神父不就在这栋楼里……就在六号牢房……」
 
 「该死的天雷！（Sacré tonnerre!）」肖夫兰扬扬得意地脱口喊道，「正是这个人！他的案卷我了如指掌！他一得自由，就会径直投奔英格兰去……带着他一家子……还会帮着把那大肆吹擂的猩红石榴红身败名裂的光荣消息四处传扬！……就是这个人，埃贝尔朋友！……把他安顿在这里……亲眼看那封信写就……亲眼看着钱款交割——这出戏咱们是要做全套的——再让他明白，我一声令下，他就可以撒腿跑回他的老教堂圣约瑟夫，去敲响晚祷钟。……这老傻子准会乐开了花……尤其等他知道，他亲手敲响的，正是放他自己妹妹的孩子们自由的信号。……你明白了么？……」
 
@@ -72,7 +73,8 @@ In answer to Hébert’s look of bewilderment Chauvelin said quietly:
 “Yes. I’ll bring him along myself, and stand over him, lest he play any pranks.”
 
 ===Chinese===
-「那你能叫那老*calotin*（教士佬）明白么？」
+
+「那你能叫那老『教士佬』（*calotin*）明白么？」
 
 「我想可以，公民。……您要他到这间屋里来。……几点钟？」
 
@@ -282,7 +284,8 @@ Chauvelin had been so startled that the paper dropped from his hand. He stooped 
 “The *Daydream* must leave the harbour at the turn of the tide,” quoth Sir Percy thickly. “It’ll be demmed well time by then﻿ ﻿… won’t it, sir?﻿ ﻿…”
 
 ===Chinese===
-「我毫不怀疑，珀西爵士，」肖夫兰反唇相讥，「您那些神乎其神本领，无一处不听您调遣。……冒昧翻扰了您的文稿，还请恕罪，」他一面把那半页信纸放回桌上，一面又道，「我心想，倘若信已经写好了……」
+
+「我毫不怀疑，珀西爵士，」肖夫兰反唇相讥，「您那些神乎其神的本领，无一处不听您调遣。……冒昧翻扰了您的文稿，还请恕罪，」他一面把那半页信纸放回桌上，一面又道，「我心想，倘若信已经写好了……」
 
 「会写好的，先生……会写好的……因为我没有醉，我向您担保……我能稳稳当当落笔……也不辱没我的签名。……」
 

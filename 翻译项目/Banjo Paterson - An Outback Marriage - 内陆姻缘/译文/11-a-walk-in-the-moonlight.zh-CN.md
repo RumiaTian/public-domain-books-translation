@@ -8,7 +8,8 @@ When he drove up, the family had gathered round the fire in the quaint, old-fash
 After a time Mrs. Gordon said, “Won’t you sing something?” and Mary sat down to the piano and sang to them. Such singing no one there had ever heard before. Her deep contralto voice was powerful, flexible, and obviously well-trained; besides which she had the great natural gift of putting “feeling” into her singing. The children sat spellbound. The station-hands and house-servants, who had been playing the concertina and yarning on the wood-heap at the back of the kitchen, stole down to the corner of the house to listen; in the stillness that wonderful voice floated out into the night. So it chanced that Gavan Blake, arriving, heard the singing, stole softly to the door, and looked in, listening for a while, before anyone saw him.
 
 ===Chinese===
-巴拉鲁克（Ballarook）的法庭休庭了，加文·布莱克（Gavan Blake）调转马头，朝他从未去过的方向驶去——沿着通往库里昂（Kuryong）的路。他一路赶车，心情却一点也不轻松。身后总是跟着被发现和被捕的可怕幽灵；而且，即使运气好得了一笔意外之财能还清债务，他也攒不下钱在悉尼买下一个诊所，更别说在建立诊所期间维持生计。他想到自己在塔龙（Tarrong）那可怜渺茫的机会，然后又想到了埃伦·哈里奥特（Ellen Harriott）。他该怎么办？好吧，车到山前必有路。他要为自己打算到底。想到这里，他把车赶进了库里昂的院子。
+
+巴拉鲁克（Ballarook）的法庭休庭了，加文·布莱克（Gavan Blake）调转马头，朝他从未去过的方向驶去——沿着通往库里昂（Kuryong）的路。他一路赶车，心情却一点也不轻松。身后总是跟着被发现和被捕的可怕幽灵；而且，即使运气好得了一笔意外之财能还清债务，他也攒不下钱在悉尼买下一家律师事务所，更别说在站稳脚跟期间维持生计。他想到自己在塔龙（Tarrong）那可怜渺茫的机会，然后又想到了埃伦·哈里奥特（Ellen Harriott）。他该怎么办？好吧，车到山前必有路。他要为自己打算到底。想到这里，他把车赶进了库里昂的院子。
 
 他到达时，一家人都围坐在那个古色古香、低矮的老式客厅的炉火旁；因为夜晚仍然很凉。孩子们正一本正经、安安静静地用小石头磨着看上去吓人的刀；老太太在做针线活；而玛丽（Mary）和埃伦（Ellen）以及波斯（Poss）和宾吉（Binjie）在聊马——这大概是两个男孩唯一能聊的话题了。
 
@@ -36,6 +37,7 @@ As the song came to an end, he walked into the drawing-room and shook hands all 
 “Only a side of bacon and a bottle of whisky. The whisky was for old Ned the possum trapper, and they say that Ned walked fourteen miles down the river in hopes that it might have come ashore. Ned reckons he has never done any tracking, but if he could track anything it would be whisky.”
 
 ===Chinese===
+
 他看到的景象永远印在了他脑海里。他看到了牧场客厅的宁静、舒适与奢华——对塔龙之后的他来说这已是奢华；闻到了花香，听到了那美妙嗓音的华丽音色；当他凝视着歌者甜美的面庞，聆听歌词时，一股强烈的决心突然在他心中升起。他要竭尽全力赢得玛丽·格兰特（Mary Grant）做他的妻子；他天性好斗自信，对前路的困难毫不畏惧。他在边缘待得够久了。这是他一举崛起的机会，他决心如果人力可为，就一定要成功。
 
 一曲终了，他走进客厅，跟大家一一握手，玛丽特别热情地欢迎他。
@@ -54,7 +56,7 @@ As the song came to an end, he walked into the drawing-room and shook hands all 
 
 「哦，别提那个了，」休说。「帕特·多诺霍（Pat Donohoe）从马车里丢了什么吗？」
 
-「就丢了一扇培根和一瓶威士瓶。威士瓶是给捕负鼠的老内德（Ned）的，他们说内德沿着河走了十四英里，希望瓶子能漂上岸。内德说他从没追踪过东西，但如果他能追踪，那肯定是威士瓶。」
+「就丢了一扇培根和一瓶威士忌。威士忌是给捕负鼠的老内德（Ned）的，他们说内德沿着河走了十四英里，希望瓶子能漂上岸。内德说他从没追踪过东西，但如果他能追踪，那肯定是威士忌。」
 
 ===Original===
 “What about going out after possums down the garden?” said Binjie. “Now, you youngsters, where are your possum dogs? I think they ought to get some in the garden.”
@@ -86,11 +88,12 @@ A majestic wave of the hand, and the order “Go and find him!” from the eldes
 A dog barked furiously in the distance, and the others rushed to join him from all directions, yelping and squealing with excitement. The whole party set off at a run, amid cheers and laughter.
 
 ===Chinese===
+
 「我们去花园里抓负鼠怎么样？」宾吉说。「来，小家伙们，你们的抓负鼠狗呢？我觉得它们该在花园里抓几只。」
 
-大家似乎都很欢迎这个提议。之前的谈话有点僵，加文·布莱克觉得月下散步或许能让他和玛丽·格兰特更亲近些，而埃伦·哈里奥特想把他弄出去也有她自己的理由。大家笑着匆匆戴上帽子、穿上外套，因为天已经冷得刺耳；然后孩子们用刺耳的口哨声召唤他们的抓负鼠狗，这些狗原本在各种奇怪的角落——烟囱角、厨房桌下、牧工棚的床铺下——做着美梦，享受温暖无人打扰的时光。但口哨一响，每条狗都从角落里冲出来，急急忙忙地越过眼前的一切，生怕被落下；三秒钟内，就有五六条狗围着孩子们又叫又跳，等着指示往哪儿走。
+大家似乎都很欢迎这个提议。之前的谈话有点僵，加文·布莱克觉得月下散步或许能让他和玛丽·格兰特更亲近些，而埃伦·哈里奥特想把他弄出去也有她自己的理由。大家笑着匆匆戴上帽子、穿上外套，因为天已经冷得刺骨；然后孩子们用刺耳的口哨声召唤他们的抓负鼠狗，这些狗原本在各种奇怪的角落——烟囱角、厨房桌下、牧工棚的床铺下——做着美梦，享受温暖无人打扰的时光。但口哨一响，每条狗都从角落里冲出来，急急忙忙地越过眼前的一切，生怕被落下；三秒钟内，就有五六条狗围着孩子们又叫又跳，等着指示往哪儿走。
 
-随着最年长的孩子庄严地一挥手，一声「去找！」的命令，一群兴奋的狗吠叫着像飓风一样向小溪奔去，猎人们紧随其后快步跑着。加文·布莱克和玛丽·格兰特在明亮的月光下并肩小跑着。前面就是埃伦和休，他正为狗和孩子们的兴奋发笑，她则回头张望，希望能听到布莱克对女继承人说的话。事实上，他正充分利用他的机会，不久他们就相处得非常好。玛丽发现自己放慢了英国式的慢节奏，和大家一起说说笑笑。月光下总有某种令人陶醉的东西；加上月亮、气候，以及微风在桉树枝叶间呼啸，难怪连这个在庄重环境中长大的英国姑娘也感到一阵兴奋的悸动，一种文明和教化尚未完全扼杀的原始本能。
+随着最年长的孩子庄严地一挥手，一声「去找！」的命令，一群兴奋的狗吠叫着像飓风一样向小溪奔去，猎人们紧随其后快步跑着。加文·布莱克和玛丽·格兰特在明亮的月光下并肩小跑着。前面就是埃伦和休，他正为狗和孩子们的兴奋发笑，她则回头张望，希望能听到布莱克对女继承人说的话。事实上，他正充分利用他的机会，不久他们就相处得非常好。玛丽发现自己放下了英国式的慢节奏，和大家一起说说笑笑。月光下总有某种令人陶醉的东西；加上月亮、气候，以及微风在桉树枝叶间呼啸，难怪连这个在庄重环境中长大的英国姑娘也感到一阵兴奋的悸动，一种文明和教化尚未完全扼杀的原始本能。
 
 「当你回英国时，格兰特小姐，」布莱克说，「你至少能告诉他们你抓过负鼠。那听起来像真正的丛林生活，对吧？」
 
@@ -166,13 +169,14 @@ Hugh and Mary, walking on ahead, knew nothing of the love scenes just behind the
 “She seems a very quiet sort of girl to me,” said Miss Grant. But if she could have known what was going on about two hundred yards behind her, she might have altered her opinion.
 
 ===Chinese===
+
 「是什么？是什么？」玛丽问。
 
 「一条狗在树上发现了一只负鼠，孩子们要去把它弄下来。来吧！小心脚下。黑色的影子很难判断，有时一根木头或一丛灌木会藏在里面。波斯被一根木头绊倒了，」他解释道，因为传来一声可怕的撞击和别人的笑声。「是什么，艾米莉？」他看到一个孩子跑过时问道。
 
 「是托马斯·卡莱尔（Thomas Carlyle）找到的，」她说，「它从不在负鼠在大树上时叫。它知道我们抓不到它们，所以只在小树丛里找。别的狗会在大树上找到，但那没用。」
 
-一行人快步跑到一棵小树下，树周围围着一圈狗，都坐在尾巴上，焦虑地呜咽着，盯着最高的树枝——一只毛茸茸的小动物正蹲在那里。玛丽·格兰特在布莱克的指引下，让那只动物在月光下显出轮廓，清楚地看到了那只不幸的生物——尖鼻子、圆耳朵、圆滚滚的身体和那只抓握的尾巴，正如波斯所说，看起来像是巴不得长出一对翅膀。
+一行人快步跑到一棵小树下，树周围围着一圈狗，都蹲坐在地上，焦虑地呜咽着，盯着最高的树枝——一只毛茸茸的小动物正蹲在那里。玛丽·格兰特在布莱克的指引下，让那只动物在月光下显出轮廓，清楚地看到了那只不幸的生物——尖鼻子、圆耳朵、圆滚滚的身体和那只抓握的尾巴，正如波斯所说，看起来像是巴不得长出一对翅膀。
 
 布莱克转向玛丽。「你想停下来看它被杀吗？」他说。「那是相当残忍的事。负鼠没有机会。一个男孩会上树摇树枝，直到负鼠掉下来，它一落地，狗就会杀死它。」
 

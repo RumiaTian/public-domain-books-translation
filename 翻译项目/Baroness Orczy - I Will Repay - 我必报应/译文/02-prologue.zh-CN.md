@@ -12,13 +12,14 @@ The boy, quivering with rage, had sprung to his feet, and, losing his balance, h
 “Coward!” He tried to shout the insult so that all might hear, but his parched throat refused him service, his trembling hand sought the scattered cards upon the table, he collected them together, quickly, nervously, fingering them with feverish energy, then he hurled them at the man opposite, whilst with a final effort he still contrived to mutter: “Coward!”
 
 ===Chinese===
-“懦夫！懦夫！懦夫！”
+
+「懦夫！懦夫！懦夫！」
 
 那喊声回荡开来，清晰、尖锐、激愤，带着饱受屈辱的痛楚层层升高。
 
 少年气得浑身发抖，霍地站起身来，身子一晃失去了平衡，向前扑倒在桌上；他眼皮一阵痉挛，竭力想忍住羞愤的泪水，却终究无济于事，泪水已模糊了他的双眼。
 
-“懦夫！”他想把这句辱骂喊得人人听见，可干渴的喉咙不听使唤。他颤抖的手在桌上搜寻散乱的纸牌，飞快地、神经质地把它们拢作一处，手指发狂似的捻弄着，随即朝对面那人掷去，同时拼上最后的力气，仍旧挤出一句嘶哑的低语：“懦夫！”
+「懦夫！」他想把这句辱骂喊得人人听见，可干渴的喉咙不听使唤。他颤抖的手在桌上搜寻散乱的纸牌，飞快地、神经质地把它们拢作一处，手指发狂似的捻弄着，随即朝对面那人掷去，同时拼上最后的力气，仍旧挤出一句嘶哑的低语：「懦夫！」
 
 ===Original===
 The older men tried to interpose, but the young ones only laughed, quite prepared for the adventure which must inevitably ensue, the only possible ending to a quarrel such as this.
@@ -112,11 +113,12 @@ The Marquis bowed, and gracefully flourished his lace handkerchief. He was accus
 He looked about the room for a while, scrutinising the faces of those around him. The gilded youth was crowding round De Marny; a few older men stood in a group at the farther end of the room: to these the Marquis turned, and addressing one of them, an elderly man with a military bearing and a shabby brown coat:
 
 ===Chinese===
-“先生，循例请问：您的副手选定了没有？”
+
+「先生，循例请问：您的副手选定了没有？」
 
 说话的是年轻的维尔弗兰什侯爵（Marquis de Villefranche），语气略带倨傲，对这位即将荣膺同法兰西最高贵绅士之一交锋的富有的暴发户，摆出几分讥诮的俯就。
 
-“还请侯爵先生，”德鲁莱德冷冷答道，“替我选定吧。您知道，我在巴黎没有几个朋友。”
+「还请侯爵先生，」德鲁莱德冷冷答道，「替我选定吧。您知道，我在巴黎没有几个朋友。」
 
 侯爵鞠了一躬，优雅地挥了挥他的蕾丝手帕。凡是关乎礼节、关乎梳妆、关乎外套最新式样、关乎决斗章程的事，人们素来都要来请教他。他脾气好、爱打扮、又清闲，此刻被推为这场悲喜闹剧的总司仪，即将在赌厅的拼花地板上开演——他着实觉得快活，如鱼得水。
 
@@ -134,15 +136,16 @@ He looked about the room for a while, scrutinising the faces of those around him
 “He will be very glad to accept, my dear Colonel,” whispered the Marquis with an ironical twist of his aristocratic lips. “He has no friends in our set, and if you and De Quettare will honour him, I think he should be grateful.”
 
 ===Chinese===
-“我的上校，”他说着又风风光光地鞠了一躬，“德鲁莱德先生委托我为这场关乎荣誉的事端替他延请副手，不知可否有劳您——”
 
-“当然，当然，”上校答道，“我与德鲁莱德先生并无深交，但既然侯爵先生出面作保——”
+「我的上校，」他说着又风风光光地鞠了一躬，「德鲁莱德先生委托我为这场关乎荣誉的事端替他延请副手，不知可否有劳您——」
 
-“哦！”侯爵轻描淡写地接道，“不过是走个形式罢了，您知道。德鲁莱德先生在王后陛下侍从之列，是位有荣誉的人。可我并不是他的保人。马尔尼是我的朋友，您若是不情愿——”
+「当然，当然，」上校答道，「我与德鲁莱德先生并无深交，但既然侯爵先生出面作保——」
 
-“我悉听德鲁莱德先生差遣，”上校说着，朝牌桌旁那个孤单的身影飞快而审视地瞥了一眼，“只要他肯接受我的效力——”
+「哦！」侯爵轻描淡写地接道，「不过是走个形式罢了，您知道。德鲁莱德先生在王后陛下侍从之列，是位有荣誉的人。可我并不是他的保人。马尔尼是我的朋友，您若是不情愿——」
 
-“他会非常乐意接受的，亲爱的上校，”侯爵压低了嗓音，贵族的嘴角讥诮地一撇，“他在我们这圈子里没有朋友，您和德·克塔尔（De Quettare）若肯赏光，我想他该感激不尽。”
+「我悉听德鲁莱德先生差遣，」上校说着，朝牌桌旁那个孤单的身影飞快而审视地瞥了一眼，「只要他肯接受我的效力——」
+
+「他会非常乐意接受的，亲爱的上校，」侯爵压低了嗓音，贵族的嘴角讥诮地一撇，「他在我们这圈子里没有朋友，您和德·克塔尔（De Quettare）若肯赏光，我想他该感激不尽。」
 
 ===Original===
 M. de Quettare, adjutant to M. le Colonel, was ready to follow in the footsteps of his chief, and the two men, after the prescribed salutations to M. le Marquis de Villefranche, went across to speak to Déroulède.
@@ -156,13 +159,14 @@ M. de Quettare, adjutant to M. le Colonel, was ready to follow in the footsteps 
 The worthy soldier had heard something of Déroulède’s reputed bourgeois ancestry. This suggestion of an apology was no doubt in accordance with the customs of the middle-classes, but the Colonel literally gasped at the unworthiness of the proceeding. An apology? Bah! Disgusting! cowardly! beneath the dignity of any gentleman, however wrong he might be. How could two soldiers of His Majesty’s army identify themselves with such doings?
 
 ===Chinese===
+
 德·克塔尔先生是上校先生的副官，自然乐于追随长官的脚步。两人向维尔弗兰什侯爵先生行过了例行的礼节，便走过去同德鲁莱德交涉。
 
-“先生，您若肯接受我们的效力，”上校唐突地开口，“我与我的副官德·克塔尔先生，悉听您的调遣。”
+「先生，您若肯接受我们的效力，」上校唐突地开口，「我与我的副官德·克塔尔先生，悉听您的调遣。」
 
-“多谢二位，先生们，”德鲁莱德答道，“这整桩事是一场闹剧，那个年轻人是个傻瓜；可错的是我，而且——”
+「多谢二位，先生们，」德鲁莱德答道，「这整桩事是一场闹剧，那个年轻人是个傻瓜；可错的是我，而且——」
 
-“您是想赔罪？”上校冷冰冰地问。
+「您是想赔罪？」上校冷冰冰地问。
 
 这位可敬的军人约略听说过德鲁莱德那以市民出身著称的家世传闻。赔罪的建议无疑符合中产阶层的规矩，可上校听见这等不体面的行径，几乎倒抽一口冷气。赔罪？呸！恶心！怯懦！无论错到什么地步，都有失任何绅士的体面。陛下军中的两名军人，怎能与这等行径同流？
 
@@ -180,17 +184,18 @@ But Déroulède seemed unconscious of the enormity of his suggestion.
 “I bow to your superior knowledge of your friends, M. le Colonel,” responded Déroulède, as he silently drew his sword from its sheath.
 
 ===Chinese===
+
 可德鲁莱德似乎全然不知自己这建议有多骇人听闻。
 
-“若能避免一场厮杀，”他说，“我会告诉子爵，我全然不知他倾慕着方才谈及的那位女士，而且——”
+「若能避免一场厮杀，」他说，「我会告诉子爵，我全然不知他倾慕着方才谈及的那位女士，而且——」
 
-“先生，您就这么怕剑尖划出一道口子吗？”上校不耐烦地打断他；德·克塔尔先生扬起一对贵族式的眉毛，对这般登峰造极的市民式怯懦大惑不解。
+「先生，您就这么怕剑尖划出一道口子吗？」上校不耐烦地打断他；德·克塔尔先生扬起一对贵族式的眉毛，对这般登峰造极的市民式怯懦大惑不解。
 
-“上校先生，您这话是什么意思？”德鲁莱德问道。
+「上校先生，您这话是什么意思？」德鲁莱德问道。
 
-“意思是：您要么今晚同马尔尼子爵决斗，要么明天就滚出巴黎。不然，您在我们这个圈子里的地位就站不住了，”上校回敬道，语气倒并不刻薄；因为尽管德鲁莱德的态度出奇，他的举止仪表却看不出半点怯懦或惧意。
+「意思是：您要么今晚同马尔尼子爵决斗，要么明天就滚出巴黎。不然，您在我们这个圈子里的地位就站不住了，」上校回敬道，语气倒并不刻薄；因为尽管德鲁莱德的态度出奇，他的举止仪表却看不出半点怯懦或惧意。
 
-“您比谁都了解您的那些朋友，我领教了，上校先生，”德鲁莱德应道，一边默默把剑从鞘中抽出。
+「您比谁都了解您的那些朋友，我领教了，上校先生，」德鲁莱德应道，一边默默把剑从鞘中抽出。
 
 ===Original===
 The centre of the saloon was quickly cleared. The seconds measured the length of the swords and then stood behind the antagonists, slightly in advance of the groups of spectators, who stood massed all round the room.
@@ -222,9 +227,10 @@ They watched the two men fighting, with the same casual interest, at first, whic
 De Marny came of a race that had wielded the sword of many centuries, but he was hot, excited, not a little addled with wine and rage. Déroulède was lucky; he would come out of the affair with a slight scratch.
 
 ===Chinese===
-“米尔普瓦向来是个牛皮匠，”他把头搁上砧板时，轻描淡写地说。
 
-“我的血会比他的更蓝——谁跟我赌？”
+「米尔普瓦向来是个牛皮匠，」他把头搁上砧板时，轻描淡写地说。
+
+「我的血会比他的更蓝——谁跟我赌？」
 
 然而那一夜，当马尔尼子爵与保罗·德鲁莱德交剑之时，在场诸人对日后这一出出喜剧、一场场悲闹剧，尚无半分预感。
 
@@ -266,15 +272,16 @@ Already Déroulède had drawn back. With the gentle tact peculiar to kindly peop
 “An apology﻿—in public﻿—on your knees﻿—”
 
 ===Chinese===
-“先生，这不是儿戏，”他激动地说，“我要求十足的满足。”
 
-“难道您还不满足吗？”德鲁莱德问道。“您表现得十分勇敢，您为效忠您尊贵的女君而战。至于我——”
+「先生，这不是儿戏，」他激动地说，「我要求十足的满足。」
 
-“你，”少年嘶声吼道，“你要当众向一位被你侮辱的高贵贤淑的女人赔罪——现在——立刻——马上——跪着——”
+「难道您还不满足吗？」德鲁莱德问道。「您表现得十分勇敢，您为效忠您尊贵的女君而战。至于我——」
 
-“您疯了，子爵，”德鲁莱德冷冷答道，“我的失言，我愿意求您宽恕——”
+「你，」少年嘶声吼道，「你要当众向一位被你侮辱的高贵贤淑的女人赔罪——现在——立刻——马上——跪着——」
 
-“赔罪——当众——跪着——”
+「您疯了，子爵，」德鲁莱德冷冷答道，「我的失言，我愿意求您宽恕——」
+
+「赔罪——当众——跪着——」
 
 ===Original===
 The boy had become more and more excited. He had suffered humiliation after humiliation. He was a mere lad, spoilt, adulated, pampered from his boyhood: the wine had got into his head, the intoxication of rage and hatred blinded his saner judgment.
@@ -288,9 +295,10 @@ De Marny hated Déroulède at this moment with the most deadly hatred the heart 
 The hubbub had become general. Everyone seemed carried away with this strange fever of enmity, which was seething in the Vicomte’s veins. Most of the young men crowded round De Marny, doing their best to pacify him. The Marquis de Villefranche declared that the matter was getting quite outside the rules.
 
 ===Chinese===
+
 少年越来越亢奋。他自觉得受了一辱再辱。他不过是个孩子，自幼娇纵、被阿谀、被奉养惯了：酒力涌上了头，愤怒与仇恨的迷醉蒙蔽了他尚存清明的判断。
 
-“懦夫！”他一遍又一遍地吼。
+「懦夫！」他一遍又一遍地吼。
 
 他的副手们想上前劝阻，他却发狂似的把他们挥开。他谁的话也不听，谁也看不见，只看得见那个侮辱了阿黛尔、如今又拒绝当众承认她的美德、在她身上再添一重羞辱的人。
 
@@ -312,11 +320,12 @@ Everyone felt that farce was turning to tragedy.
 And yet it was obvious from the first that Déroulède merely meant once more to disarm his antagonist, to give him one more lesson, a little more severe perhaps than the last. He was such a brilliant swordsman, and De Marny was so excited, that the advantage was with him from the very first.
 
 ===Chinese===
+
 没有人多理会德鲁莱德。赌厅僻远的角落里，几个上了年纪的花花公子，正就这场争吵的最终结局下注。
 
 然而德鲁莱德也开始按捺不住了。那间屋子里没有他的朋友，因而也没有一个怀着同情的旁观者，去留意他眼中渐渐聚起的阴翳——像一朵酝酿着暴风雨的浓云。
 
-“诸位先生，我拜托你们，休要再争了，”他终于开口，声音高亢而不耐烦。“马尔尼子爵先生还想再领教一课，那么，上天作证！就让他领教。预备，子爵先生！”
+「诸位先生，我拜托你们，休要再争了，」他终于开口，声音高亢而不耐烦。「马尔尼子爵先生还想再领教一课，那么，上天作证！就让他领教。预备，子爵先生！」
 
 人群迅速后退。两位副手重新摆出这一要职所要求的仪态与不动声色的表情。剑刃开始相击，哗声随之止息。
 
@@ -358,9 +367,10 @@ At the door of the establishment, they met the leech who had been summoned some 
 The great eventuality had occurred: it was beyond the leech’s learning. In the brilliantly lighted saloon above, the only son of the Duc de Marny was breathing his last, whilst Déroulède, wrapping his mantle closely round him, strode out into the dark street, all alone.
 
 ===Chinese===
-同先前一样，没有谁多注意他。一片死寂笼罩了周围众人——那是大师在场才有的、令人屏息的死寂。只有远处的角落里，一个尖利的嗓音在说：
 
-“侯爵，我押五百路易（louis），跟你赌。那暴发户剑术不坏。”
+同先前一样，没有谁多注意他。一片死寂笼罩了周围众人——那是死神这位大主宰亲临时才有的、令人屏息的死寂。只有远处的角落里，一个尖利的嗓音在说：
+
+「侯爵，我押五百路易（louis），跟你赌。那暴发户剑术不坏。」
 
 德鲁莱德走出房间时，人群分开了。上校与德·克塔尔先生跟在他身后，一直相送到最后。两人都是久经战阵的老兵，胸中自有骑士的肝胆，足以向他们所副手的勇者致敬。
 
@@ -426,13 +436,14 @@ She had just heard the news, and she could scarcely speak, but she folded the yo
 But Juliette did not cry. It was all so sudden, so awful. She, at fourteen years of age, had never dreamed of death; and now there was her brother, her Philippe, in whom she had so much joy, so much pride﻿—he was dead﻿—and her father must be told﻿—
 
 ===Chinese===
+
 朱丽叶特没有动。她僵立在门口，像一尊石像。那一小支队伍从她身边经过。没有人看见她，因为马尔尼公馆（Hotel de Marny）的楼梯平台非常宽阔，马蒂厄的灯笼只在地上投下一点昏暗摇曳的光。
 
 男人们在子爵房门外停下。马蒂厄开了门，随后五个人抬着那沉重的重物，一齐消失在门里。
 
 片刻之后，老佩特罗内勒（Pétronelle）来到她身边——她曾是朱丽叶特的奶妈，如今是她忠心耿耿的仆妇——已是泪人儿一般。
 
-她刚得了消息，几乎说不出话，只把少女——她疼爱的小羊羔——搂进怀里，前后摇晃着身子，一边啜泣，一边让那颗作母亲的、痛楚的心得以疏解。
+她刚得了消息，几乎说不出话，只把少女——她疼爱的小羊羔——搂进怀里，前后摇晃着身子，一边啜泣，一边让那颗慈母般痛楚的心稍得宽解。
 
 可朱丽叶特没有哭。一切来得这样突然，这样可怕。她才十四岁，从不曾梦见过死亡；而此刻，她的哥哥，她的菲利普（Philippe），那个给过她多少欢喜、多少骄傲的人——他死了——而父亲，还必须有人去告诉——
 
@@ -448,13 +459,14 @@ The old cripple, with one foot in the grave, whose whole feeble mind, whose prid
 Juliette’s entire soul﻿—a child’s soul it was﻿—rose in revolt at thought of what was before her. She felt angered with God for having put such a thing upon her. What right had He to demand a girl of her years to endure so much mental agony?
 
 ===Chinese===
+
 这桩差事的可怕，在朱丽叶特看来不啻于末日的最后审判；一件如此恐怖、如此骇人、如此不可能的事，须得大队天使齐声宣告，才显出它的无可规避。
 
 那个一只脚已踏进坟墓的老残废，他那衰弱的整个心神、他的骄傲、他那最后一点希望的微光，全都系在儿子身上——必须有人告诉他，孩子被抬回家了，是死的。
 
-“你去告诉他好吗，佩特罗内勒？”在老奶妈悲恸稍缓的短暂间歇里，她一遍又一遍地问。
+「你去告诉他好吗，佩特罗内勒？」在老奶妈悲恸稍缓的短暂间歇里，她一遍又一遍地问。
 
-“不——不——心肝儿，我不能——我不能——”佩特罗内勒呻吟着，随即又落下一阵新的泪雨。
+「不——不——心肝儿，我不能——我不能——」佩特罗内勒呻吟着，随即又落下一阵新的泪雨。
 
 一想到眼前等着自己的是什么，朱丽叶特的整个灵魂——那原是个孩子的灵魂——便造起反来。她恼恨上帝，恨他把这样的事压到她身上。他有什么权利，要求她这样年纪的女孩去忍受这般精神上的酷刑？
 
@@ -492,13 +504,14 @@ He put on his orders and buckled on his sword. The gorgeous clothes, which had s
 Then holding himself as upright as he could, he sat in his invalid chair, and four flunkeys in full livery carried him to the deathbed of his son.
 
 ===Chinese===
+
 他的神智飞回了半个世纪之前，飞回那些日子：他曾目睹相似的场景，那时他不过是个看得半心半意的旁观者。他认得这支队伍——仆役与亲友随行，大夫走在那件珍贵重物的旁边；片刻之后，重物便会被安放到床上，留给一个哀恸的家庭去温柔照料。
 
 谁知道那衰弱的眼前浮现出了什么图景？但他猜到了。当朱丽叶特冲进他的房间，立在他面前，脸色惨白，浑身发抖，一双大眼睛里盛着满世界的悲苦——她知道他已猜到，她不必说了。上帝已经替她说了。
 
 皮埃尔（Pierre），老公爵忠心的贴身男仆，尽快替他更衣。公爵先生执意要穿他的*礼服*（habit de cérémonie）——那身华贵的黑天鹅绒套装，缀着无价的蕾丝和钻石纽扣；当年安葬太阳王（le Roi Soleil）、送他长眠之时，穿的就是这一身。
 
-他戴上他的勋章，佩上剑。那身华服，在他壮年时曾何等相称，如今罩在他枯瘦的躯干上已有些松垮；但他看上去依然堂皇威严：白发在脑后系着一个大大的黑蝴蝶结，领口那方精美的「英格兰」花边（point d’Angleterre）柔和地泻垂在颏下。
+他戴上他的勋章，佩上剑。那身华服，在他壮年时曾何等相称，如今罩在他枯瘦的躯干上已有些松垮；但他看上去依然堂皇威严：白发在脑后系着一个大大的黑蝴蝶结，领口那方精美的「英格兰」花边（point d'Angleterre）柔和地泻垂在颏下。
 
 随后，他竭力挺直了身子，坐进轮椅；四名穿着全套号衣的仆役，抬着他到他儿子的灵床前。
 
@@ -538,17 +551,18 @@ But just as the Marquis was leaving the room, the old man spoke for the first ti
 “It was M. Paul Déroulède, M. le Duc,” replied the Marquis. “I repeat, it was in fair fight.”
 
 ===Chinese===
+
 朱丽叶特几乎没有注意他。她的眼睛盯着父亲。她不敢看哥哥。就在这两尊沉默的身影之间——一个活着，一个已死——一种孩子式的恐惧，霎时攫住了她。
 
 可就在侯爵要离开房间的时候，老人头一次开了口。
 
-“侯爵，”他说得非常平静，“你忘了——你还没有告诉我，是谁杀了我的儿子。”
+「侯爵，」他说得非常平静，「你忘了——你还没有告诉我，是谁杀了我的儿子。」
 
-“那是一场光明正大的决斗，公爵先生，”年轻的侯爵答道。尽管他素来轻浮、没心没肺，这桩离奇得近乎神秘的惨祸仍使他心生敬畏。
+「那是一场光明正大的决斗，公爵先生，」年轻的侯爵答道。尽管他素来轻浮、没心没肺，这桩离奇得近乎神秘的惨祸仍使他心生敬畏。
 
-“是谁杀了我的儿子，侯爵先生？”老人机械地重复道。“我有权利知道，”他忽然带着一股怪异的力气补上一句。
+「是谁杀了我的儿子，侯爵先生？」老人机械地重复道。「我有权利知道，」他忽然带着一股怪异的力气补上一句。
 
-“是保罗·德鲁莱德先生，公爵先生，”侯爵答道。“我再说一遍，那是一场光明正大的决斗。”
+「是保罗·德鲁莱德先生，公爵先生，」侯爵答道。「我再说一遍，那是一场光明正大的决斗。」
 
 ===Original===
 The old Duc sighed as if in satisfaction. Then with a courteous gesture of farewell reminiscent of the *grand siècle* he added:
@@ -562,13 +576,14 @@ Escorted by two lackeys, the Marquis passed out of the room.
 Father and sister were alone with their dead. As soon as the last hushed footsteps of the retreating servants died away in the distance, the Duc de Marny seemed to throw away the lethargy which had enveloped him until now. With a quick, feverish gesture he seized his daughter’s wrist, and murmured excitedly:
 
 ===Chinese===
+
 老公爵叹了口气，仿佛倒是满意了。随后，他带着一个令人想起*伟大世纪*（grand siècle）的温文尔雅的告别手势，又说：
 
-“我与我家的人向你道谢，侯爵，都只怕近于讥诮。你对我儿子的情义，已非人间的感谢所能报答。此刻我就不留你了。别了。”
+「我与我家的人向你道谢，侯爵，都只怕近于讥诮。你对我儿子的情义，已非人间的感谢所能报答。此刻我就不留你了。别了。」
 
 在两名仆役的引导下，侯爵退出了房间。
 
-“把仆人们都打发走，朱丽叶特；我有话要说，”老公爵说。少女默默顺从地照办了。
+「把仆人们都打发走，朱丽叶特；我有话要说，」老公爵说。少女默默顺从地照办了。
 
 父亲和女儿，同他们的死者单独留在了这里。退出去的仆人们最后那几声轻悄的脚步在远处消逝之后，马尔尼公爵仿佛一下子甩掉了裹住他至今的那层麻木。他一把攥住女儿的手腕，动作急促而狂热，激动地低声说：
 
@@ -586,17 +601,18 @@ Father and sister were alone with their dead. As soon as the last hushed footste
 “In fair fight, father!” protested the child.
 
 ===Chinese===
-“他的名字。你听见他的名字了吗，朱丽叶特？”
 
-“听见了，父亲，”孩子答道。
+「他的名字。你听见他的名字了吗，朱丽叶特？」
 
-“保罗·德鲁莱德！保罗·德鲁莱德！你不会忘了吧？”
+「听见了，父亲，」孩子答道。
 
-“永远不会，父亲！”
+「保罗·德鲁莱德！保罗·德鲁莱德！你不会忘了吧？」
 
-“他杀了你的哥哥！你明白吗？杀了我唯一的儿子，我这门第的希望，有史以来为法兰西历史增添过光彩的最光荣世家的最后一名后裔。”
+「永远不会，父亲！」
 
-“那是一场光明正大的决斗，父亲！”孩子申辩道。
+「他杀了你的哥哥！你明白吗？杀了我唯一的儿子，我这门第的希望，有史以来为法兰西历史增添过光彩的最光荣世家的最后一名后裔。」
+
+「那是一场光明正大的决斗，父亲！」孩子申辩道。
 
 ===Original===
 “ ’Tis not fair for a man to kill a boy,” retorted the old man, with furious energy.
@@ -610,9 +626,10 @@ That the final glimmer of a tottering reason was fast leaving the poor, aching h
 Therefore when he took her hand and, drawing her nearer to the bed and to himself, placed it upon her dead brother’s breast, she recoiled at the touch of the inanimate body, so unlike anything she had ever touched before, but she obeyed her father without any question, and listened to his words as to those of a sage.
 
 ===Chinese===
-“成年男人杀死一个孩子，这不叫光明正大，”老人反驳道，力大气粗。
 
-“德鲁莱德三十岁了：我的孩子还刚脱离少年：愿上帝的报应降在那凶手头上！”
+「成年男人杀死一个孩子，这不叫光明正大，」老人反驳道，力大气粗。
+
+「德鲁莱德三十岁了：我的孩子还刚脱离少年：愿上帝的报应降在那凶手头上！」
 
 朱丽叶特又惊又怕，睁大一双惶惑的眼睛望着父亲。他仿佛变了一个人。每当他凝视她的时候，那张脸上便现出一种奇怪的表情，狂喜与仇恨交织，还有希望，还有快意。
 
@@ -634,17 +651,18 @@ He paused a moment, then continued earnestly:
 “Yes, father; also to holy communion, yesterday,” replied the child. “It was the Fête-Dieu, you know.”
 
 ===Chinese===
-“朱丽叶特，你如今十四岁，能够明白我要请求你做的事了。倘若我不是被锁在这把可怜的椅子上，倘若我不是一个无可救药、卑屈可怜的残废，这件事——上帝要我们中的一个去做的这件事——我原不必托付给任何人，哪怕是你，我唯一的孩子。”
+
+「朱丽叶特，你如今十四岁，能够明白我要请求你做的事了。倘若我不是被锁在这把可怜的椅子上，倘若我不是一个无可救药、卑屈可怜的残废，这件事——上帝要我们中的一个去做的这件事——我原不必托付给任何人，哪怕是你，我唯一的孩子。」
 
 他停了片刻，又恳切地继续说下去：
 
-“记住，朱丽叶特，你是马尔尼家的人，你是天主教徒，上帝此刻正听着你。你要在他和我的面前立一个誓，一个唯有死亡才能解除的誓。你愿意立誓吗，我的孩子？”
+「记住，朱丽叶特，你是马尔尼家的人，你是天主教徒，上帝此刻正听着你。你要在他和我的面前立一个誓，一个唯有死亡才能解除的誓。你愿意立誓吗，我的孩子？」
 
-“您要如此，父亲。”
+「您要如此，父亲。」
 
-“你近来告解过吗，朱丽叶特？”
+「你近来告解过吗，朱丽叶特？」
 
-“告解过了，父亲；昨天还领了圣体，”孩子答道。“昨天是基督圣体节（Fête-Dieu），您知道的。”
+「告解过了，父亲；昨天还领了圣体，」孩子答道。「昨天是基督圣体节（Fête-Dieu），您知道的。」
 
 ===Original===
 “Then you are in a state of grace, my child?”
@@ -660,17 +678,18 @@ Juliette made the sign of the cross, then opened her eyes and looked at her fath
 “I am ready, father,” she said; “I hope God has forgiven me the little sins of yesterday.”
 
 ===Chinese===
-“那么你是处于恩宠之中的了，我的孩子？”
 
-“昨天早晨是的，父亲，”少女天真地答道，“可打那以后，我又犯了几桩小小的罪过。”
+「那么你是处于恩宠之中的了，我的孩子？」
 
-“那么现在就在心里向上帝告解吧。你说誓词的时候，必须处于恩宠之中。”
+「昨天早晨是的，父亲，」少女天真地答道，「可打那以后，我又犯了几桩小小的罪过。」
+
+「那么现在就在心里向上帝告解吧。你说誓词的时候，必须处于恩宠之中。」
 
 孩子闭上了眼睛。老人注视着她，看得出她嘴唇的翕动，正在默诵灵魂告解的词句。
 
 朱丽叶特画了个十字，睁开眼睛，望着父亲。
 
-“我准备好了，父亲，”她说；“愿上帝宽恕了我昨天那些小小的罪过。”
+「我准备好了，父亲，」她说；「愿上帝宽恕了我昨天那些小小的罪过。」
 
 ===Original===
 “Will you swear, my child?”
@@ -684,15 +703,16 @@ Juliette made the sign of the cross, then opened her eyes and looked at her fath
 “Swear it, my child!”
 
 ===Chinese===
-“你愿意立誓吗，我的孩子？”
 
-“立什么誓，父亲？”
+「你愿意立誓吗，我的孩子？」
 
-“你要为你哥哥之死向凶手复仇——立这个誓。”
+「立什么誓，父亲？」
 
-“可是，父亲——”
+「你要为你哥哥之死向凶手复仇——立这个誓。」
 
-“立誓，我的孩子！”
+「可是，父亲——」
+
+「立誓，我的孩子！」
 
 ===Original===
 “How can I fulfil that oath, father?﻿—I don’t understand﻿—”
@@ -706,9 +726,10 @@ Throughout her short life she had worshipped her father with a wholehearted, pas
 She was also in that initial stage of enthusiastic piety which overwhelms every girl of temperament, if she be brought up in the Roman Catholic religion, when she is first initiated into the mysteries of the Sacraments.
 
 ===Chinese===
-“这个誓，我怎样才能践行，父亲？——我不明白——”
 
-“上帝会指引你，我的孩子。等你长大些，你就会明白了。”
+「这个誓，我怎样才能践行，父亲？——我不明白——」
+
+「上帝会指引你，我的孩子。等你长大些，你就会明白了。」
 
 朱丽叶特仍迟疑了片刻。她正站在童年与成年之间的那道边界上，一切感受、整个神经系统、全部情感，都绷到了最紧的一弦。
 
@@ -752,17 +773,18 @@ But the old Duc was waxing impatient.
 “Before the face of Almighty God, who sees and hears me,” repeated Juliette firmly.
 
 ===Chinese===
-“你总不至于迟疑吧，朱丽叶特？你哥哥的遗体正无声地呼喊着要复仇呢。你，如今仅存的马尔尼家的人！——因为从今天起，我也同死人无异了。”
 
-“不，父亲，”少女带着敬畏低声说，“我不迟疑。您吩咐什么，我就立什么誓。”
+「你总不至于迟疑吧，朱丽叶特？你哥哥的遗体正无声地呼喊着要复仇呢。你，如今仅存的马尔尼家的人！——因为从今天起，我也同死人无异了。」
 
-“跟着我念这些话，我的孩子。”
+「不，父亲，」少女带着敬畏低声说，「我不迟疑。您吩咐什么，我就立什么誓。」
 
-“好的，父亲。”
+「跟着我念这些话，我的孩子。」
 
-“在全能的上帝面前——他看见我，听见我——”
+「好的，父亲。」
 
-“在全能的上帝面前——他看见我，听见我，”朱丽叶特坚定地跟着念道。
+「在全能的上帝面前——他看见我，听见我——」
+
+「在全能的上帝面前——他看见我，听见我，」朱丽叶特坚定地跟着念道。
 
 ===Original===
 “I swear that I will seek out Paul Déroulède.”
@@ -778,17 +800,18 @@ But the old Duc was waxing impatient.
 “May my brother’s soul remain in torment until the final Judgment Day if I should break my oath, but may it rest in eternal peace the day on which his death is fitly avenged.”
 
 ===Chinese===
-“我发誓，我必寻见保罗·德鲁莱德。”
 
-“我发誓，我必寻见保罗·德鲁莱德。”
+「我发誓，我必寻见保罗·德鲁莱德。」
 
-“并且以上帝启示于我的任何方式，置他于死地，毁他、辱他，以报我哥哥之仇。”
+「我发誓，我必寻见保罗·德鲁莱德。」
 
-“并且以上帝启示于我的任何方式，置他于死地，毁他、辱他，以报我哥哥之仇，”朱丽叶特庄严地说。
+「并且以上帝启示于我的任何方式，置他于死地，毁他、辱他，以报我哥哥之仇。」
 
-“倘若我背弃此誓，愿我哥哥的灵魂受煎熬，直到末日审判；而他蒙受合宜昭雪的那一天，愿他的灵魂得享永远的安宁。”
+「并且以上帝启示于我的任何方式，置他于死地，毁他、辱他，以报我哥哥之仇，」朱丽叶特庄严地说。
 
-“倘若我背弃此誓，愿我哥哥的灵魂受煎熬，直到末日审判；而他蒙受合宜昭雪的那一天，愿他的灵魂得享永远的安宁。”
+「倘若我背弃此誓，愿我哥哥的灵魂受煎熬，直到末日审判；而他蒙受合宜昭雪的那一天，愿他的灵魂得享永远的安宁。」
+
+「倘若我背弃此誓，愿我哥哥的灵魂受煎熬，直到末日审判；而他蒙受合宜昭雪的那一天，愿他的灵魂得享永远的安宁。」
 
 ===Original===
 The child fell upon her knees. The oath was spoken, the old man was satisfied.

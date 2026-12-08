@@ -8,17 +8,19 @@ When we had finished carrying out the flour, I went and looked for Augustine; bu
 “I don’t know what you are trying to say.”
 
 ===Chinese===
+
 我们把那批面粉搬运完毕之后，我便去找奥古斯丁；可哪儿也找不见他——他父亲的宅子里没有，补给总部没有，科索大街没有，圣恩格拉西亚也没有。挨到暮色四合，我才在圣胡安-德洛斯帕内塔斯近旁的火药磨坊（powder mill）里找到他。我忘了交代：萨拉戈萨人曾临时赶起一座工场，每天能制出九到十公担（quintal）火药。我看见奥古斯丁正帮着工人们把当日制成的火药装进麻袋和木桶。他干得狂热起劲。
 
-我走近他时，他对我说道：“你瞧这一大堆火药？你瞧那些麻袋、那些木桶，装的全是同样的东西？可是加夫列尔，在我看来还是太少了。”
+我走近他时，他对我说道：「你瞧这一大堆火药？你瞧那些麻袋、那些木桶，装的全是同样的东西？可是加夫列尔，在我看来还是太少了。」
 
-“我不明白你想说什么。”
+「我不明白你想说什么。」
 
 ===Original===
 “I say that if this immense quantity of powder were as big as Saragossa I should like it still better. Yes, and in such a case I should like to be the only inhabitant of this great city. What a pleasure! Listen, Gabriel! If it were so, I would myself set fire to it, and fly into the clouds, torn to pieces in the horrible explosion like pieces of rock which a volcano throws to a distance of a hundred leagues. I would be hurled to the fifth heaven, and of my members, scattered everywhere, there would be no memory! Death, Gabriel, death is what I desire! But I desire a death﻿—I do not explain it to you. My desperation is so great that to die of a gunshot or a sabre-thrust would not satisfy me. I long to be rent asunder, and diffused through space in a thousand burning particles. I pant to feel myself in the bosom of a flame-bearing cloud. My spirit yearns, if only for an infinitesimal instant, the delight of seeing this wretched body reduced to powder. Gabriel, I am desperate. Do you see this powder? Imagine within my breast all the flames which this could make. Did you see her when she went out to get her father? Did you see her when she threw the money? I was in a corner where I could see it all. Mariquilla does not know that that man who maltreated her father is my own! Did you see how the boys threw mud at poor Candiola? I realize that Candiola is a wretch. But she, what fault has she? She and I, what fault have we? None, Gabriel. My heart is broken, and thirsts for a thousand deaths. I cannot live. I will run into the place of greatest danger and fling myself into the fire of the French. After what I have seen today, I and the earth on which I dwell may not be together.”
 
 ===Chinese===
-“我是说，倘若这一大堆火药能有萨拉戈萨城那么大，我倒更要称心几分。是啊，真到那个地步，我就巴望做这座大城里唯一的居民了。那才叫快意！你听着，加夫列尔！果真那样，我就亲手点火烧了它，在那骇人的爆炸中粉身碎骨、飞进云霄，就像火山把一块块岩石抛到百里格开外。我会被掷上第五重天，我的肢体撒遍四方，从此无人记得！死，加夫列尔，我渴求的就是死！可我渴求的那种死——我跟你说不明白。我绝望到了这步田地，一枪毙命、一刀洞穿，都满足不了我。我渴望被撕成碎片，化作千万粒燃烧的微尘弥散到太空里去。我喘息着渴望感到自己置身于一座驮着烈焰的云的怀抱。哪怕只有无穷小的一瞬，我的灵魂也渴念着要看一看这具可悲的躯壳化为齑粉的快意。加夫列尔，我绝望透了。你瞧见这火药了？想象一下它所能生出的全部烈焰，都装在我的胸膛里。她出去接她父亲的时候，你瞧见了吗？她把钱掷出去的时候，你瞧见了吗？我当时正缩在一个角落里，什么都瞧在眼里。玛丽基亚不知道，那个虐待她父亲的人，正是我的父亲！你瞧见那帮顽童朝可怜的坎迪奥拉扔泥巴了吗？我知道坎迪奥拉是个恶棍。可她有什么罪？她和我，我们有什么罪？没有，加夫列尔。我的心已经碎了，一千个死也解不了渴。我活不下去了。我要奔到最危险的地方去，一头扎进法国人的炮火里。今天亲眼见了这一切之后，我与我栖身的这片大地，再不能相容了。”
+
+「我是说，倘若这一大堆火药能有萨拉戈萨城那么大，我倒更要称心几分。是啊，真到那个地步，我就巴望做这座大城里唯一的居民了。那才叫快意！你听着，加夫列尔！果真那样，我就亲手点火烧了它，在那骇人的爆炸中粉身碎骨、飞进云霄，就像火山把一块块岩石抛到百里格开外。我会被掷上第五重天，我的肢体撒遍四方，从此无人记得！死，加夫列尔，我渴求的就是死！可我渴求的那种死——我跟你说不明白。我绝望到了这步田地，一枪毙命、一刀洞穿，都满足不了我。我渴望被撕成碎片，化作千万粒燃烧的微尘弥散到太空里去。我喘息着渴望感到自己置身于一座驮着烈焰的云的怀抱。哪怕只有无穷小的一瞬，我的灵魂也渴念着要看一看这具可悲的躯壳化为齑粉的快意。加夫列尔，我绝望透了。你瞧见这火药了？想象一下它所能生出的全部烈焰，都装在我的胸膛里。她出去接她父亲的时候，你瞧见了吗？她把钱掷出去的时候，你瞧见了吗？我当时正缩在一个角落里，什么都瞧在眼里。玛丽基亚不知道，那个虐待她父亲的人，正是我的父亲！你瞧见那帮顽童朝可怜的坎迪奥拉扔泥巴了吗？我知道坎迪奥拉是个恶棍。可她有什么罪？她和我，我们有什么罪？没有，加夫列尔。我的心已经碎了，一千个死也解不了渴。我活不下去了。我要奔到最危险的地方去，一头扎进法国人的炮火里。今天亲眼见了这一切之后，我与我栖身的这片大地，再不能相容了。」
 
 ===Original===
 I drew him away from the place, taking him to the walls; and we went to work on the fortifications which were being made in Las Tenerías, the weakest point in the city since the destruction of San José and Santa Engracia. I have already said that from the mouth of the Huerva to San José stretched a line of fifty mouths of fire. Against this formidable line of attack what avail was our fortified circuit?
@@ -54,6 +56,7 @@ If any one of these pieces were turned upon one of the neighboring roofs, the ro
 Our line had two advanced points, the mill of Goicoechea and a house which, because it belonged to a certain Don Victoriano González, has gone into history by the name of the Casa de González. This line, running from the Puerta Quemada, met first the battery of Palafox, then the Molino, the mill, in the city, then the garden of San Augustine; it continued to the mill of Goicoechea, situated a little out of the district, then to the orchard of Las Mónicas, and on to those of San Augustine; further up, a great battery and the house of González. This is all that I remember of Las Tenerías. There was over there a place called the Sepulcro, because of its nearness to a church of that name. More than one portion of the suburb, indeed, deserved the name of sepulchre. I tell you no more in order not to tire you with these descriptive minutiae, unnecessary to one who knows those glorious places, and insufficient for one who has been unable to visit them.
 
 ===Chinese===
+
 这些炮位里只要有一门调转炮口，对准左近哪片屋顶，那屋顶、或整幢房子连同其中的一切，顷刻便会被轰得粉碎。许多通道已经堵死，区内两座宗教建筑——圣奥古斯丁（San Augustine）与拉斯莫尼卡斯（Las Mónicas）——俨然是两座真正的堡垒。城墙重新砌起、加固了；各座炮台连成了一气，我们的工程师把敌炮的位置与射程估算得头头是道，好叫我们的防御处处对着它们布设。
 
-我方防线有两个前出据点：一是戈伊科切亚磨坊（mill of Goicoechea），二是一座宅子——因宅主是一位唐·维克托里亚诺·冈萨雷斯（Don Victoriano González），它便以“冈萨雷斯之家”（Casa de González）之名载入了史册。这条防线自克马达门起，先经帕拉福克斯炮台，接着是城内的莫利诺（Molino）磨坊，再到圣奥古斯丁的园子；续而延至略出区界的戈伊科切亚磨坊，接拉斯莫尼卡斯的果园，再接圣奥古斯丁的果园；再往上，是一座大炮台和冈萨雷斯之家。关于特内里亚斯，我记得的就这么些了。那边还有一处地方唤作“圣墓”，因毗邻一座同名教堂而得名。说实在的，这城郊不止一处地方，当得起“坟墓”这个名目。我不再多讲了，免得这些描摹的细枝末节把你们讲乏了——对认得那些光荣之地的人，这些用不着；对无缘踏访的人，这些又不够。
+我方防线有两个前出据点：一是戈伊科切亚磨坊（mill of Goicoechea），二是一座宅子——因宅主是一位唐·维克托里亚诺·冈萨雷斯（Don Victoriano González），它便以「冈萨雷斯之家」（Casa de González）之名载入了史册。这条防线自克马达门起，先经帕拉福克斯炮台，接着是城内的莫利诺（Molino）磨坊，再到圣奥古斯丁的园子；续而延至略出区界的戈伊科切亚磨坊，接拉斯莫尼卡斯的果园，再接圣奥古斯丁的果园；再往上，是一座大炮台和冈萨雷斯之家。关于特内里亚斯，我记得的就这么些了。那边还有一处地方唤作「圣墓」，因毗邻一座同名教堂而得名。说实在的，这城郊不止一处地方，当得起「坟墓」这个名目。我不再多讲了，免得这些描摹的细枝末节把你们讲乏了——对认得那些光荣之地的人，这些用不着；对无缘踏访的人，这些又不够。

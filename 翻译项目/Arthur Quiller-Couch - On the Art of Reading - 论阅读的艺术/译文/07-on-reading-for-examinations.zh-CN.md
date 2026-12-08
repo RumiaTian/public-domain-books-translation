@@ -33,11 +33,12 @@ Now in talking to you, last term, about children I had perforce to lay stress on
 
 But you are happier. You are happier, not in having your selection of reading in English done for you at school (for you have in the public schools scarce any such help): but happier (1) because the time of learning is so largely prolonged, and (2) because this most difficult office of sorting out from the mass what you should read as most profitable has been tentatively performed for you by us older men for your relief. For example, those of you—“if any,” as the Regulations say—who will, a week or two hence, be sitting for Section A of the Medieval and Modern Languages Tripos, have been spared, all along, the laborious business of choosing what you should read or read with particular attention for the good of your souls. Is Chaucer your author? Then you will have read (or ought to have read) “The Parlement of Fowls,” the Prologue to *The Canterbury Tales*, “The Knight’s Tale,” “The Man of Law’s Tale,” “The Nun Priest’s Tale,” “The Doctor’s Tale,” “The Pardoner’s Tale” with its Prologue, “The Friar’s Tale.” You were not dissuaded from reading *Troilus*; you were not forbidden to read all the Canterbury Tales, even the naughtiest; but the works that I have mentioned have been “prescribed” for you. So, of Shakespeare, we do not discourage you (at all events, intentionally) from reading *Macbeth*, *Othello*, *As You Like It*, *The Tempest*, any play you wish. In other years we “set” each of these in its turn. But for this Year of Grace we insist upon *King John*, *The Merchant of Venice*, *King Henry IV, Part I*, *Much Ado About Nothing*, *Hamlet*, *King Lear*, “certain specified works”—and so on, with other courses of study. Why is this done? Be fair to us, Gentlemen. We do it not only to accommodate the burden to your backs, to avoid overtaxing one-and-a-half or two years of study; not merely to guide you that you do not dissipate your reading, that you shall—with us, at any rate—know where you are. We do it chiefly, and honestly—you likewise being honest—to give you each year, in each prescribed course, a sound nucleus of knowledge, out of which, later, your minds can reach to more. We are not, in the last instance, praiseworthy or blameworthy for your range. I think, perhaps, too little of a man’s *range* in his short while here between (say) nineteen and twenty-two. For anything I care, the kernel may be as small as you please. To plant it wholesome, for a while to tend it wholesome, then to show it the sky and that it is wide—not a hothouse, nor a brassy cupola over a man, but an atmosphere shining up league on league; to reach the moment of saying “All this now is yours, if you have the perseverance as I have taught you the power, *coelum nactus es, hoc exorna*”: this, even in our present Tripos, we endeavour to do.
 ===Chinese===
+
 II
 
 上学期同诸位谈儿童时，我不得不着力强调一点：尽管文学如此过剩，我们这个共同体里那大批十四岁离校的儿童，走出去时却是饿着肚子的。
 
-但你们要幸运些。你们幸运，不在于你们英文阅读的拣选已由学校代劳（因为你们在公学里几乎得不到这类帮助）；而有幸于两点：（1）求学的岁月被大大延长；（2）从书海中分拣出何者当读、何者最有益——这最艰难的职分——已由我们这些年长者试着为你们代行，好让你们卸担。比如，你们中间那些——照学章的措辞，「如有此等人」——一两周后就要坐进中世纪与现代语言荣誉学位考试（Medieval and Modern Languages Tripos）甲组考场的，向来免去了那份劳神的差事：为自己灵魂的益处去挑拣该读什么、该格外着力读什么。乔叟（Chaucer）是你们的作家吗？那么你们就读过（或应当读过）《百鸟议会》（“The Parlement of Fowls”）、《坎特伯雷故事集》（*The Canterbury Tales*）总引、《骑士的故事》（“The Knight’s Tale”）、《律师的故事》（“The Man of Law’s Tale”）、《修女院教士的故事》（“The Nun Priest’s Tale”）、《医生的故事》（“The Doctor’s Tale”）、《赦罪僧的故事》（“The Pardoner’s Tale”）及其引子、《游乞僧的故事》（“The Friar’s Tale”）。没有人劝阻你们去读《特洛伊罗斯》（*Troilus*）；没有人禁止你们通读全部坎特伯雷故事，连顶顶不规矩的也不禁；但我列举的这些作品，是「指定」给你们修习的。莎士比亚也一样，我们并不（至少存心并不）劝阻你们去读《麦克白斯》（*Macbeth*）、《奥赛罗》（*Othello*）、《皆大欢喜》（*As You Like It*）、《暴风雨》（*The Tempest*），你们愿读什么剧都行。换别的年份，这些剧会轮番「指定」。但在今年这个恩典之年，我们坚持指定《约翰王》（*King John*）、《威尼斯商人》（*The Merchant of Venice*）、《亨利四世》上篇（*King Henry IV, Part I*）、《无事生非》（*Much Ado About Nothing*）、《哈姆雷特》（*Hamlet*）、《李尔王》（*King Lear*），以及「若干特定作品」——其他课程，依此类推。为什么要这样做？请公道待我们，诸位。我们这样做，不单是为了把担子配你们的脊背，免得一年半或两年的学业负担过重；也不只是为了引导你们，叫你们的阅读不至散漫无归，叫你们——至少跟着我们——知道自己身在何处。我们这样做，主要是——而且说得老实——你们也老实——为了每年、在每门指定课程里给你们一个扎实的知识内核，日后你们的心智能从这个内核伸展到更多。归根到底，你们见识的广狭，无可褒贬于我们。也许，一个人在此间从（比如说）十九岁到二十二岁这段短促时光里的「广度」（*range*），我原就看得太轻。随你们的便，那内核哪怕再小，我也不在乎。要紧的是把它种得茁壮，有片刻把它照料得茁壮，然后指给它看天空，指给它看天空之辽阔——不是温室，不是扣在人头顶的一口黄铜穹顶，而是迤逦数里、光华直上的大气；要走到能说出这句话的时刻：「这一切如今都归你，只要你有毅力，正如我已教会你能力——『你既生而有天，就把这天真装饰起来』（coelum nactus es, hoc exorna）」：即便在我们如今的荣誉学位考试里，我们也在竭力这样做。
+但你们要幸运些。你们幸运，不在于你们英文阅读的拣选已由学校代劳（因为你们在公学里几乎得不到这类帮助）；而有幸于两点：（1）求学的岁月被大大延长；（2）从书海中分拣出何者当读、何者最有益——这最艰难的职分——已由我们这些年长者试着为你们代行，好让你们卸担。比如，你们中间那些——照学章的措辞，「如有此等人」——一两周后就要坐进中世纪与现代语言荣誉学位考试（Medieval and Modern Languages Tripos）甲组考场的，向来免去了那份劳神的差事：为自己灵魂的益处去挑拣该读什么、该格外着力读什么。乔叟（Chaucer）是你们的作家吗？那么你们就读过（或应当读过）《百鸟议会》（「The Parlement of Fowls」）、《坎特伯雷故事集》（*The Canterbury Tales*）总引、《骑士的故事》（「The Knight's Tale」）、《律师的故事》（「The Man of Law's Tale」）、《修女院教士的故事》（「The Nun Priest's Tale」）、《医生的故事》（「The Doctor's Tale」）、《赦罪僧的故事》（「The Pardoner's Tale」）及其引子、《游乞僧的故事》（「The Friar's Tale」）。没有人劝阻你们去读《特洛伊罗斯》（*Troilus*）；没有人禁止你们通读全部坎特伯雷故事，连顶顶不规矩的也不禁；但我列举的这些作品，是「指定」给你们修习的。莎士比亚也一样，我们并不（至少存心并不）劝阻你们去读《麦克白斯》（*Macbeth*）、《奥赛罗》（*Othello*）、《皆大欢喜》（*As You Like It*）、《暴风雨》（*The Tempest*），你们愿读什么剧都行。换别的年份，这些剧会轮番「指定」。但在今年这个恩典之年，我们坚持指定《约翰王》（*King John*）、《威尼斯商人》（*The Merchant of Venice*）、《亨利四世》上篇（*King Henry IV, Part I*）、《无事生非》（*Much Ado About Nothing*）、《哈姆雷特》（*Hamlet*）、《李尔王》（*King Lear*），以及「若干特定作品」——其他课程，依此类推。为什么要这样做？请公道待我们，诸位。我们这样做，不单是为了把担子配你们的脊背，免得一年半或两年的学业负担过重；也不只是为了引导你们，叫你们的阅读不至散漫无归，叫你们——至少跟着我们——知道自己身在何处。我们这样做，主要是——而且说得老实——你们也老实——为了每年、在每门指定课程里给你们一个扎实的知识内核，日后你们的心智能从这个内核伸展到更多。归根到底，你们见识的广狭，无可褒贬于我们。也许，一个人在此间从（比如说）十九岁到二十二岁这段短促时光里的「广度」（*range*），我原就看得太轻。随你们的便，那内核哪怕再小，我也不在乎。要紧的是把它种得茁壮，有片刻把它照料得茁壮，然后指给它看天空，指给它看天空之辽阔——不是温室，不是扣在人头顶的一口黄铜穹顶，而是迤逦数里、光华直上的大气；要走到能说出这句话的时刻：「这一切如今都归你，只要你有毅力，正如我已教会你能力——『你既生而有天，就把这天空装饰起来』（coelum nactus es, hoc exorna）」：即便在我们如今的荣誉学位考试里，我们也在竭力这样做。
 
 ===Original===
 III
@@ -48,9 +49,10 @@ All very well. But, as Elizabeth Barrett Browning asked,
 
 “Yes,” I hear you ingeminate; “but what about Examinations? We thank you, sirs, for thus relieving and guiding us: we acknowledge your excellent intentions. But in practice you hang up a bachelor’s gown and hood on a pole, and right under and just in front of it you set the examination-barrier. For this in practice we run during three years or so, and to this all the time you are exhorting, directing us—whether you mean it or not, though we suspect that you cannot help yourselves.” Yes; and, as labouring swimmers will turn their eyes even to a little boat in the offing, I hear you pant “This man at all events—always so insistent that good literature teaches *What Is* rather than *What Knows*—will bring word that we may float on our backs, bathe, enjoy these waters and be refreshed, instead of striving through them competitive for a goal. He *must* condemn literary examinations, nine-tenths of which treat Literature as matter of Knowledge merely.”
 ===Chinese===
+
 III
 
-都好得很。但是，正如伊丽莎白·巴雷特·勃朗宁（Elizabeth Barrett Browning）所问的：
+都好得很。但是，正如伊丽莎白·巴雷特·布朗宁（Elizabeth Barrett Browning）所问的：
 
 > 弟兄们，你们可听见孩子们在哭泣？
 
@@ -65,9 +67,10 @@ Of course universities have experimented with the *process*. Let me give you two
 
 (1) I begin with most ancient Bologna, famous for Civil Law. At Bologna the process of graduation—of admission to the *jus docendi*, “right to teach”—consisted of two parts, the Private Examination and the Public (*conventus*):
 ===Chinese===
+
 IV
 
-很抱歉，诸位：我带来的安慰，到不了那个份上。我对往昔怀有一种热爱，因为它往根柢里去（radix，『根』），有时竟得了个「激进主义」（Radicalism）的名号：我从来无法附和培根（Bacon）讥诮崇古为最凶之兆（pessimum augurium）的那句话；而考试实在有着一份相当可敬的古远来历。诚然，据我所知，没有哪所大学终局而论离得开它们：虽然某些学院——此地的国王学院（King’s College），以及牛津的新学院（New College）——曾长期坚持不设考试，结果却不算圆满，到头来还是随了旧例。
+很抱歉，诸位：我带来的安慰，到不了那个份上。我对往昔怀有一种热爱，因为它往根柢里去（radix，『根』），有时竟得了个「激进主义」（Radicalism）的名号：我从来无法附和培根（Bacon）讥诮崇古为最凶之兆（pessimum augurium）的那句话；而考试实在有着一份相当可敬的古远来历。诚然，据我所知，没有哪所大学终局而论离得开它们：虽然某些学院——此地的国王学院（King's College），以及牛津的新学院（New College）——曾长期坚持不设考试，结果却不算圆满，到头来还是随了旧例。
 
 当然，大学们曾就这套「程序」做过种种实验。让我给你们两三个古老的例子，或许能帮你们看清（套用华兹华斯（Wordsworth）的一句话说，稍加变化）：「形式虽朽，功能不死。」
 
@@ -146,11 +149,12 @@ We are dealing, mind you, with *English* Literature—our own literature. In exa
 > Nor, when the spirit’s self has ceased to burn,
 > With sparkless ashes load an unlamented urn.
 ===Chinese===
+
 VII
 
 然而——我承认——主要的诘难依然成立：文学关涉的是所是者而非所知者，考试却按其本性只检验单纯的知识而别无其他；落到二流考官手里，它们便趋于只考知识，或考那些冒充知识的东西；而在人世的常规中，多数考官注定是二流人物——不过，只要想起他们领的是五流人物的薪水，这毕竟已大大好过我们有权期待的水准了。
 
-请注意，我们打交道的是「英国」文学——我们自己的文学。考外国文学时，我们可以乖巧地把重心放在知识上，而既不必抬起、也不必冒险抬起那个致命的问题：「这一切究竟是『关于什么』的？」「它是什么，而为什么恰是『它』？」——因为逐字直译《阿伽门农》（*Agamemnon*）的一节歌队、品达（Pindar）的一首颂歌、但丁（Dante）或莫里哀（Molière）的一段文字，已是可称道的成绩；译得好是相当的本领；译得完美则是你做不到的事，考官知道你做不到，你也知道考官做不到，考官也知道你知道他做不到。可一旦碰到我们自己语言中的一件妙物——比如雪莱（Shelley）《阿多尼》（“Adonais”）中的一节：
+请注意，我们打交道的是「英国」文学——我们自己的文学。考外国文学时，我们可以乖巧地把重心放在知识上，而既不必抬起、也不必冒险抬起那个致命的问题：「这一切究竟是『关于什么』的？」「它是什么，而为什么恰是『它』？」——因为逐字直译《阿伽门农》（*Agamemnon*）的一节歌队、品达（Pindar）的一首颂歌、但丁（Dante）或莫里哀（Molière）的一段文字，已是可称道的成绩；译得好是相当的本领；译得完美则是你做不到的事，考官知道你做不到，你也知道考官做不到，考官也知道你知道他做不到。可一旦碰到我们自己语言中的一件妙物——比如雪莱（Shelley）《阿多尼》（「Adonais」）中的一节：
 
 > 他已飞越我们这黑夜的暗影；
 > 嫉妒、诽谤、仇恨与苦痛，
@@ -196,7 +200,8 @@ what can you do with *that*? How can you examine on *that*? Well, yes, you can r
 > The fairest shepherd on our green,
 > A love for any lady. …
 ===Chinese===
-面对「那个」，你能怎么办？你怎么能拿「那个」来考试？好吧，是的，你可以要求考生「就上文 calumny（诽谤）一词写一则短注」，或问「此词源出何处？」「他对《布莱克伍德杂志》（*Blackwood’s Magazine*）知道些什么？」「他能引拜伦（Byron）诗中平行的典故吗？」这些你都可以问：但你离「那个」还远得没有影儿。你的心智甚至根本没有在正确的层面上运行。或者，让我折回某种轻盈质朴的伊丽莎白时代的小东西——比如皮尔（Peele）《巴黎的审判》（*The Arraignment of Paris*）里俄诺涅（Oenone）的那段二重唱：
+
+面对「那个」，你能怎么办？你怎么能拿「那个」来考试？好吧，是的，你可以要求考生「就上文 calumny（诽谤）一词写一则短注」，或问「此词源出何处？」「他对《布莱克伍德杂志》（*Blackwood's Magazine*）知道些什么？」「他能引拜伦（Byron）诗中平行的典故吗？」这些你都可以问：但你离「那个」还远得没有影儿。你的心智甚至根本没有在正确的层面上运行。或者，让我折回某种轻盈质朴的伊丽莎白时代的小东西——比如皮尔（Peele）《帕里斯的审判》（*The Arraignment of Paris*）里俄诺涅（Oenone）的那段二重唱：
 
 > **俄诺涅.** 美又美，美上加美，
 > 谁能有这般美貌：
@@ -296,6 +301,7 @@ With all sense of a responsibility, of a difficulty, that has lain on my mind fo
 
 But, for the achievement, we teachers must first know how to teach. When that is learned, Examination will come as a consequent, easy, almost trivial matter. I will, for example—having already allowed how *hard* it is to examine on literature—take the difficulty at its very extreme. I will select a piece of poetry, and the poet shall be Keats—on whom, if on anyone, is felt the temptation to write gush and loose aesthetic chatter. A pupil comes to read with me, and I open at the famous “Ode to a Grecian Urn.”
 ===Chinese===
+
 IX
 
 然而，纵使这一切得到承认，关键的问题依然在，我不可回避——「你说最高的文学关涉所是者而非所知者。你向我们保证：考我们『关于』文学的知识、『环着』文学的知识、在文学这一侧或那一侧的知识，以某种迂回的方式于我们有益——这些都好听得很：可你们这些考官究竟能不能——能不能——就文学本身、就你们所称它固有的正当范畴『所是者』——来考试？」
@@ -304,7 +310,7 @@ IX
 
 带着全部的责任感、全部的难处感——它们在我心头压了五年——我回答，诸位：「是的，我们应当：是的，我们能够：是的，我们必将做到。」
 
-但要做成这件事，我们做教师的必须先学会怎样教。一旦学会，考试便会作为结果随之而来，轻易，几乎无足挂齿。举例说——我既已承认就文学出题何等之「难」——我且把这难处推到极处。我选一首诗，而诗人就定济慈（Keats）——在他身上，若说在谁身上，最容易诱人写下滥情与散漫的美学闲话。一个学生来同我共读，我便翻到那首著名的《希腊古瓮颂》（“Ode to a Grecian Urn”）。
+但要做成这件事，我们做教师的必须先学会怎样教。一旦学会，考试便会作为结果随之而来，轻易，几乎无足挂齿。举例说——我既已承认就文学出题何等之「难」——我且把这难处推到极处。我选一首诗，而诗人就定济慈（Keats）——在他身上，若说在谁身上，最容易诱人写下滥情与散漫的美学闲话。一个学生来同我共读，我便翻到那首著名的《希腊古瓮颂》（「Ode to a Grecian Urn」）。
 
 ===Original===
 (1) We read it through together, perhaps twice; at the second attempt getting the emphasis right, and some, at any rate, of the modulations of voice. So we reach a working idea of the Ode and what Keats meant it to be.
@@ -318,9 +324,10 @@ IX
 
 with all the rest of that supreme stanza: from which (with some passages my reading supplies to illustrate the difference) we fall to contrasting the vibrating thrill of the “Nightingale” with the happy grace of the “Grecian Urn” and, allowing each to be appropriate, dispute for a while, perhaps, over the merits of classical calm and romantic thrill.
 ===Chinese===
+
 （1）我们一起通读一遍，也许两遍；第二遍时把重音读准，至少也读出若干声调的抑扬转折。由此我们得到一个可用的观念：这首颂歌是什么，济慈要它成为什么。
 
-（2）然后我们把它与其余几首颂歌对读，观察到：（a）它节式匀整；（b）尽管第三节有「更幸福的爱情！更幸福、更幸福的爱情」那样的迸发，其格调却比《夜莺颂》（“Ode to a Nightingale”）或《普绪克颂》（“Ode to Psyche”）严峻得多；（c）它的情感不腻甜，而是单纯；（d）这单纯是希腊气质的——就济慈所能企及者而言；（e）它与题材极为相称：那题材是一座雕成的古瓮，轮廓秀雅而严峻；是雕塑家擒住并定格的一个欢乐瞬间，留给时间去使之永存；然而——这正是全诗的命意——它传递出一种感受：无邪的欢愉不但是自身的理由，而且是人类事物中为数不多的永恒之一——而其永恒，恰恰因为它欢愉而倏忽。
+（2）然后我们把它与其余几首颂歌对读，观察到：（a）它节式匀整；（b）尽管第三节有「更幸福的爱情！更幸福、更幸福的爱情」那样的迸发，其格调却比《夜莺颂》（「Ode to a Nightingale」）或《普绪克颂》（「Ode to Psyche」）严峻得多；（c）它的情感不腻甜，而是单纯；（d）这单纯是希腊气质的——就济慈所能企及者而言；（e）它与题材极为相称：那题材是一座雕成的古瓮，轮廓秀雅而严峻；是雕塑家擒住并定格的一个欢乐瞬间，留给时间去使之永存；然而——这正是全诗的命意——它传递出一种感受：无邪的欢愉不但是自身的理由，而且是人类事物中为数不多的永恒之一——而其永恒，恰恰因为它欢愉而倏忽。
 
 （3）随后我们回过头，把这种静穆的永生之美，与《夜莺颂》所颂扬的那份炽烈的永生对勘：
 

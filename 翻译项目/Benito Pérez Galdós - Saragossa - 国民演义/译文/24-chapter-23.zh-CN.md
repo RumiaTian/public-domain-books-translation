@@ -8,11 +8,12 @@ After a short time they took us to the Calle de Pabostre, and as the battle of t
 A dreadful day, whose frightful roar resounds ever in the ears of him who was present! Its remembrance pursues him, an unescaped nightmare, through his whole life. He who did not see these horrors, who did not hear the noise of that shouting, knows not with what expression the depths of the horrible may be uttered to human feeling. Do not tell me that you have seen the crater of a volcano in the most violent eruption; or a great tempest in the open ocean when the ship, tossed to heaven on a mountain of waterfalls, descends next to a giddy depth﻿—do not tell me you have seen these things, for they are nothing at all like the volcanoes and tempests of man when his passions urge him to out-rival the disorders in Nature.
 
 ===Chinese===
+
 编入埃斯特雷马杜拉营之后，我们取道帕洛马尔街开进拉马格达莱纳广场（Plaza de la Magdalena），从那里听得见克马达门街（Calle de Puerta Quemada）尽头传来的战斗轰鸣。如前所述，敌人力图夺取帕博斯特雷街，以便占据克马达门——那是一处紧要据点，占了它，他们便可纵炮扫射与之同名的那条街，直扫到拉马格达莱纳广场。圣奥古斯丁与拉斯莫尼卡斯既已在其手中，他们尽可循帕洛马尔街这条便道威胁那一处中枢要点，于是已自视为这片近郊城区的主人了。事实上，倘若圣奥古斯丁方面的法军得以推进到神学院的废墟，帕博斯特雷街方面的法军得以进抵克马达门，那么特内里亚斯区便再也无法同法军相争了。
 
 不多时，我们被调往帕博斯特雷街；此时房屋里外与街道之上的战斗已经浑然连成一片，我们便由洛斯别霍斯街（Calle de los Viejos）进入第一个街区。从我们所在那座房子的窗口望出去，除了硝烟什么也看不见，那里究竟进行到什么地步，几乎无从知晓。后来我才看清，那条街上每隔一段距离，便垒起一道道炮眼与堑壕，全用成堆的泥土、家具和瓦砾筑成。窗口喷吐出猛烈的火力；想起乞丐 Sursum Corda 的那句妙语，我可以说，我们的魂灵都化作了子弹。房屋之内，血如泉涌。法军的攻势凶猛骇人；而为了叫我方的抵抗不输这份凶猛，一座座钟楼不住地把人召唤上前。将军口授下一道道严令，惩办掉队者。修士们把别的教区的百姓聚拢起来，像牵着索链似的把他们朝前拽。一些英勇的妇女以身作则，端着枪直投到危险之中。
 
-可怕的一天啊！那骇人的轰响，永远萦回在亲历者的耳畔！对这一天的记忆追逐着他，像一场再也逃脱不掉的梦魇，纠缠他一生。没有见过这些恐怖、没有听过那片喊杀声的人，便不知道“恐怖”的深处还能以怎样的言辞向人类的心灵诉说。别对我说你见过火山最猛烈喷发时的火山口，或见过外洋上的大风暴——船只被抛上一座飞瀑堆成的高山、甩向半天，转瞬又坠向叫人目眩的深渊——别对我说你见过这些东西，因为它们同人间的火山与风暴毫无一点相像：那要等到人的激情驱策他去赛过大自然的狂暴失序之时。
+可怕的一天啊！那骇人的轰响，永远萦回在亲历者的耳畔！对这一天的记忆追逐着他，像一场再也逃脱不掉的梦魇，纠缠他一生。没有见过这些恐怖、没有听过那片喊杀声的人，便不知道「恐怖」的深处还能以怎样的言辞向人类的心灵诉说。别对我说你见过火山最猛烈喷发时的火山口，或见过外洋上的大风暴——船只被抛上一座飞瀑堆成的高山、甩向半天，转瞬又坠向叫人目眩的深渊——别对我说你见过这些东西，因为它们同人间的火山与风暴毫无一点相像：那要等到人的激情驱策他去赛过大自然的狂暴失序之时。
 
 ===Original===
 It was difficult to hold us back, and not being able to do much where we were, we descended to the street without noticing the officers who tried to hold us back. The combat had an irresistible attraction for us, and called us as the deep calls unto a man who looks down upon it from a cliff. I have never considered myself heroic; but it is certain that in those moments I did not fear death, nor did the sight of catastrophes terrify me. It is true that heroism, as a thing of the moment, and the direct child of inspiration, does not belong exclusively to the brave. That is the reason it is often found in women and cowards.
@@ -50,11 +51,12 @@ The officers held us back, calling﻿—
 “Courage, boys, stand firm! That is done to frighten us. We have plenty of powder, too, and we will open mines. Do you think this will give them an advantage? On the contrary, we shall see how they will defend themselves among a lot of fragments.”
 
 ===Chinese===
+
 第一座房子飞上天时，我们还安安静静待在隔壁一座里、待在街上。可当第二座以更响的声势塌下去时，溃退便大乱着开始了。想到那么多不幸的战友被抛上半空、或被埋进废墟——那些凭刀枪无法征服的汉子——我们只觉得自己太孱弱，斗不过这新出现的毁灭之力。我们仿佛觉得，其余所有的房子里、连同街上，都有一个个恐怖的火山口即将迸裂开来，把我们撕作千百块带血的碎片抛上天去。
 
 军官们拦住我们，喊道——
 
-“鼓起勇气来，小伙子们，站稳了！那是吓唬咱们的把戏。咱们的火药也足着呢，咱们也会挖坑道埋雷。你们以为这样就能让他们占到便宜吗？恰恰相反，咱们倒要瞧瞧，他们在一堆碎砖烂瓦之间怎么招架。”
+「鼓起勇气来，小伙子们，站稳了！那是吓唬咱们的把戏。咱们的火药也足着呢，咱们也会挖坑道埋雷。你们以为这样就能让他们占到便宜吗？恰恰相反，咱们倒要瞧瞧，他们在一堆碎砖烂瓦之间怎么招架。」
 
 ===Original===
 Palafox appeared at the entrance of the street, and his presence restrained us for some time. The noise prevented me from hearing what he was saying, but by his gestures I understood that he wished us to go on over the ruins.
@@ -66,11 +68,12 @@ Palafox appeared at the entrance of the street, and his presence restrained us f
 With that, we stood up a little more bravely. Another house fell on the right. Palafox came into the street. Without knowing how or why, we followed him when he put himself at our head. Now is the time to speak of that high personage whose name and fame are one with that of Saragossa. His prestige is due in large measure to his great courage, but also to his noble origin, and the respect in which the family of Lazán has always been held in Saragossa, and to his handsome and spirited presence. He was young. He had belonged to the Guards. He was much praised for having refused the favors of a very highly-placed lady, as famous for her position as for scandals about her. That which endeared the Saragossan leader more than anything else to his people was, however, his supreme, his indomitable courage, the youthful ardor with which he attacked the most dangerous and difficult obstacles, simply to reach his ideals of honor and glory.
 
 ===Chinese===
+
 帕拉福克斯在街口现身了，他的到场把我们稳住了一些时候。喧声震耳，我听不见他在说什么，但凭他的手势我明白了：他要我们踏着废墟继续前进。
 
-“听见没有，小伙子们！听见总司令说什么了！”我们身旁一个修士高声喊道，他是随帕拉福克斯同来的那批人中的一个。“他说，只要你们肯再使一把劲，一个法国佬也别想活着留下。”“说得对！”另一个修士嚷道，“你们要是不立刻扑向那些房子的废墟、把法国佬赶出去，往后萨拉戈萨连一个肯抬眼看你们的女人都剩不下。”
+「听见没有，小伙子们！听见总司令说什么了！」我们身旁一个修士高声喊道，他是随帕拉福克斯同来的那批人中的一个。「他说，只要你们肯再使一把劲，一个法国佬也别想活着留下。」「说得对！」另一个修士嚷道，「你们要是不立刻扑向那些房子的废墟、把法国佬赶出去，往后萨拉戈萨连一个肯抬眼看你们的女人都剩不下。」
 
-“前进，皮拉尔圣母的儿女们！”第三个修士喊道。“瞧见那边那些女人了吗？知道她们在说什么吗？她们说，你们要是不上，她们就自己上。你们不为自己的怯懦害臊吗？”
+「前进，皮拉尔圣母的儿女们！」第三个修士喊道。「瞧见那边那些女人了吗？知道她们在说什么吗？她们说，你们要是不上，她们就自己上。你们不为自己的怯懦害臊吗？」
 
 听了这话，我们挺身站得勇敢了些。右边又有一座房子塌了。帕拉福克斯走进街来。也不知是怎么、又是为什么，当他把身子朝我们前头一放，我们便跟着他走了。现在正该说一说这位显赫人物了，他的名字与声名，同萨拉戈萨已是融为一体。他的威望，一大部分要归功于他的大勇，但也要归功于他高贵的出身、拉桑家族在萨拉戈萨素来享有的敬重，以及他英俊英武的仪表。他正当年轻，曾在王室卫队供职。他因拒不领受一位地位极高的贵妇人的恩宠而备受称誉——那位夫人既以地位著称，也一样以围绕她的风流丑闻闻名。不过，使这位萨拉戈萨的统帅最得其民之爱戴的，毕竟还是他那至高无上、不可征服的勇气，是他扑向最危险、最艰难的障碍时的那股青春热忱——他为的不过是抵达他心中荣誉与光荣的理想。
 

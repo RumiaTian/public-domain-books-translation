@@ -8,11 +8,12 @@ I
 “*Read not to Contradict and Confute,*" says Bacon of Studies in general: and you may be the better disposed, Gentlemen, to forgive my choice of subject today if in my first sentence I rule *that* way of reading the Bible completely out of court. You may say at once that, the Bible being so full of doctrine as it is, and such a storehouse for exegesis as it has been, this is more easily said than profitably done. You may grant me that the Scriptures in our Authorised Version are part and parcel of English Literature (and more than part and parcel); you may grant that a professor of English Literature has therefore a claim, if not an obligation, to speak of them in that Version; you may—having granted my incessant refusal to disconnect our national literature from our national life, or to view them as disconnected—accept the conclusion which plainly flows from it; that no teacher of English can pardonably neglect what is at once the most majestic thing in our literature and by all odds the most spiritually living thing we inherit; in our courts at once superb monument and superabundant fountain of life; and yet you may discount beforehand what he must attempt.
 
 ===Chinese===
+
 1918 年 3 月 6 日，星期三
 
 I
 
-「*读书时不可存心诘难作者*，」培根（Bacon）论读书的总纲里这样说：诸位先生，倘若我在第一句话里，就把*那样*一种读圣经的路数彻底逐出庭外，你们或许更乐意原谅我今天所选的题目。你们立刻会说：圣经既像它现在这样充满教义，又向来是这样一座释义学的宝库，这话说来容易，行之有益则难。你们或许会承认：我们钦定版圣经（詹姆士王钦定本，AV）里的圣典是英国文学的一部分（而且远不止是一部分）；你们或许会承认：因此之故，一位英国文学教授便有权利、纵使不是有义务，以那个译本谈论它们；你们或许——既然已认可我始终拒绝把我们的民族文学同我们的民族生活割裂开来、或把它们看作割裂的两物——接受由此显然引出的结论：任何教英文的人，都不可原谅地忽视那件同时是我们文学中最庄严、又是我们继承物中最具属灵生命的东西；在我们的院宇中，它既是宏丽的丰碑，又是漫溢不息的生命之泉；然而，对他必须尝试的事，你们或许仍要预先打个折扣。
+「*读书时不可存心诘难作者*，」培根（Bacon）论读书的总纲里这样说：诸位先生，倘若我在第一句话里，就把*那样*一种读圣经的路数彻底逐出庭外，你们或许更乐意原谅我今天所选的题目。你们立刻会说：圣经既像它现在这样充满教义，又向来是这样一座释义学的宝库，这话说来容易，行之有益则难。你们或许会承认：我们钦定版圣经（詹姆士王钦定本，AV）里的圣典是英国文学的一部分（而且远不止是一部分）；你们或许会承认：因此之故，一位英国文学教授便有权利、纵使不是有义务，以那个译本谈论它们；你们或许——既然已认可我始终拒绝把我们的民族文学同我们的民族生活割裂开来、或把它们看作割裂的两物——接受由此显然引出的结论：没有哪位教英文的人，能够无可非议地忽视那件同时是我们文学中最庄严、又是我们继承物中最具属灵生命的东西；在我们的院宇中，它既是宏丽的丰碑，又是漫溢不息的生命之泉；然而，对他必须尝试的事，你们或许仍要预先打个折扣。
 
 ===Original===
 For (say you) if he attempt the doctrine, he goes straight down to buffeted waters so broad that only stout theologians can win to shore; if, on the other hand, he ignore doctrine, the play is *Hamlet* with the Prince of Denmark left out. He reduces our Bible to "mere literature," to something "belletristic," pretty, an artifice, a flimsy, a gutted thing.
@@ -44,9 +45,10 @@ There is in fact, Gentlemen, no such thing as "mere literature." Pedants have co
 So you should beware of any teacher who would treat the Bible or any part of it as "fine writing," mere literature.
 
 ===Chinese===
+
 III
 
-事实上，诸位先生，根本不存在什么「单纯的文学」。学究们造出这个轻蔑的词，来表达一种他们自己想象中虚构出来的概念——说得更准确些，一场怒气的幻觉——它同任何*真实原因*（*vera causa*）的相像之处，大概就跟那具玩偶一样：你们想必记得，可怜的孩子玛吉·塔利弗（Maggie Tulliver）每逢这世界不知怎么跟她过不去，就跑到顶楼里去捶打那具玩偶。人的思想、行动与激情，经由一个简单却艰难的过程——被记录在令人难忘的言辞之中——而成为文学；但在这一过程中，无论被记录的真实事物，还是作者本人，都没有被掏空出去。「纯文学」（Belles lettres）、「美术」（Fine Art）都是可憎的名词，头脑清醒的人对它们毫无用处。世上并不存在*纯文学*（belles lettres）这东西；倘若它存在，它才配得上这个名号。至于*美术*（Fine Art），已故的布彻教授（Professor Butcher）遗赠给我们一部亚里士多德（Aristotle）《诗学》的译本，附有几篇令人赞赏的附录——全书题作《亚里士多德的诗学与美术理论》（*Aristotle's Theory of Poetry and Fine Art*）。亚里士多德终其一生，从不曾有过一种有别于其他艺术的「美术」理论：而且（我敢打赌）你在他已发现的著作里，也找不出一个词来称呼任何这样的东西。倘若亚里士多德当真抱有以一种有别于其他艺术的「美的」艺术的概念，以他的丈夫气概，总该给它寻出一个名字。他从未做任何这一类的事，这件事本身就够说明问题了。
+事实上，诸位先生，根本不存在什么「单纯的文学」。学究们造出这个轻蔑的词，来表达一种他们自己想象中虚构出来的概念——说得更准确些，一场怒气的幻觉——它同任何*真实原因*（*vera causa*）的相像之处，大概就跟那具玩偶一样：你们想必记得，可怜的孩子玛吉·塔利弗（Maggie Tulliver）每逢这世界不知怎么跟她过不去，就跑到顶楼里去捶打那具玩偶。人的思想、行动与激情，经由一个简单却艰难的过程——被记录在令人难忘的言辞之中——而成为文学；但在这一过程中，无论被记录的真实事物，还是作者本人，都没有被掏空出去。「纯文学」（Belles lettres）、「美术」（Fine Art）都是可憎的名词，头脑清醒的人对它们毫无用处。世上并不存在*纯文学*（belles lettres）这东西；倘若它存在，它才配得上这个名号。至于*美术*（Fine Art），已故的布彻教授（Professor Butcher）遗赠给我们一部亚里士多德（Aristotle）《诗学》的译本，附有几篇令人赞赏的附录——全书题作《亚里士多德的诗学与美术理论》（*Aristotle's Theory of Poetry and Fine Art*）。亚里士多德终其一生，从不曾有过一种有别于其他艺术的「美术」理论：而且（我敢打赌）你在他已发现的著作里，也找不出一个词来称呼任何这样的东西。倘若亚里士多德当真抱有一种有别于其他艺术的「美的」艺术的概念，以他的丈夫气概，总该给它寻出一个名字。他从未做任何这一类的事，这件事本身就够说明问题了。
 
 所以，凡是想把圣经、或圣经的任何部分当作「美文」、当作单纯的文学来对待的教师，你们都当提防。
 
@@ -205,6 +207,7 @@ But you know that the sire bred on the tradition of 1870, and now growing grey, 
 > Go it Douglas, go it Percy!
 
 ===Chinese===
+
 可你们知道，在 1870 年的传统里养大的那位家长，如今头发渐白，星期六晚上是全不做这等事的：星期六是洗澡的夜晚，他宁肯把孩子们支使到后灶间去洗刷；星期天上午，看着他们打发去了敬拜的处所之后，他宁肯坐下来，撇下圣经，去读他的星期日报纸；到了下午，他又把他们拨去主日学校。现在——先说孩子们——星期六晚上洗个澡，对他们有好处；我敢说，次日下午上主日学校，对他们也有好处；但凡他们因此错过了听父母诵读圣经，错过了那
 
 > 吐纳着家室法则的纯洁宗教
@@ -218,7 +221,7 @@ But you know that the sire bred on the tradition of 1870, and now growing grey, 
 > 求赐福降下，
 > 落在我们的饮食和我们众人身上。阿们。
 
-——它弥漫全宅，凭着父亲与母亲说话的那种语调本身，悄悄地渗灌进去。至于成年人……我恰好出身于英格兰的一个地方10，那里的人在我有生之日一直出奇地关心宗教，如今依然如此；以至于你几乎拿不起一份地方报纸、翻不到读者来信栏，而总会看见某场火热的论战正在鏖战，争的是自由意志与预定论、圣职之有效性、原罪、多数人抑或少数人得蒙救赎：
+——它弥漫全宅，凭着父亲与母亲说话的那种语调本身，悄悄地渗灌进去。至于成年人……我恰好出身于英格兰的一个地方¹⁰，那里的人在我有生之日一直出奇地关心宗教，如今依然如此；以至于你几乎拿不起一份地方报纸、翻不到读者来信栏，而总会看见某场火热的论战正在鏖战，争的是自由意志与预定论、圣职之有效性、原罪、多数人抑或少数人得蒙救赎：
 
 > 加油，正义！加油，怜悯！
 > 加油，道格拉斯！加油，珀西！

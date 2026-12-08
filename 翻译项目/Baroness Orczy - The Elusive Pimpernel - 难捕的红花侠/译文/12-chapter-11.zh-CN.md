@@ -170,7 +170,8 @@ Juliette winced at the insult.
 Too late now did she realise that she had deliberately stirred up a mud-heap and sent noisome insects buzzing about her ears.
 
 ===Chinese===
-「你那位老*calotin*（教士佬）已经叫人逼着交出赃物了，亲爱的，」她说着，轻蔑地耸了耸裸露的双肩。「巴黎和法兰西这些年一直在挨饿：慈父般的政府能抄没的都抄没了，好赏给那些为它效劳的人；而那些本该送来的东西——穷人的面包和肉——却叫无耻的叛徒们贪心地把持囤积着！」
+
+「你那位老『教士佬』（*calotin*）已经叫人逼着交出赃物了，亲爱的，」她说着，轻蔑地耸了耸裸露的双肩。「巴黎和法兰西这些年一直在挨饿：慈父般的政府能抄没的都抄没了，好赏给那些为它效劳的人；而那些本该送来的东西——穷人的面包和肉——却叫无耻的叛徒们贪心地把持囤积着！」
 
 这句侮辱刺得朱丽叶特浑身一缩。
 
@@ -194,9 +195,10 @@ There was a moment’s silence, whilst Marguerite distinctly heard a short sigh 
 “May I have the honour,” he said with his most elaborate air of courtly deference, “of conducting Mademoiselle to her chaise?”
 
 ===Chinese===
+
 一时间鸦雀无声，玛格丽特却清清楚楚听见肖夫兰唇间逸出一声短促而满意的叹息。随后，一串愉快的笑声传进正演着这出小小戏剧的四位当事人耳中——珀西·布莱克尼爵士（Sir Percy Blakeney）来了。他一身华丽的白缎上装，缀着轻纱似的蕾丝褶边，一尘不染；举止风度、礼数周致，无不精美到极点。他走进这间小闺房，修长的背微微弓着，手臂以一条优雅而刻意练就的弧线伸出，朝德西蕾·康代伊小姐走去。
 
-「不知我可有这份荣幸，」他拿出最讲究的宫廷恭敬气派说道，「送小姐回到您的座席上去？」
+「不知我可有这份荣幸，」他拿出最讲究的宫廷恭敬气派说道，「送小姐上您的轻便马车？」
 
 ===Original===
 In the doorway just behind him stood His Royal Highness the Prince of Wales chatting with apparent carelessness to Sir Andrew Ffoulkes and Lord Anthony Dewhurst. A curtain beyond the open door was partially drawn aside, disclosing one or two brilliantly dressed groups, strolling desultorily through the further rooms.

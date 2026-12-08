@@ -1,6 +1,6 @@
 ## XVI The Final Issue / XVI 最终结局
 
-### I / 一
+### I / I
 
 ===Original===
 Pythagoras and Socrates failed to find the trail of the miscreant, who had vanished under cover of the night. We know that Stoutenburg did succeed, in fact, in reaching de Berg’s encampment, half-starved and wearied, but safe. How he did it, no one will ever know. His career of crime had received a mighty check and the marauding expeditions which he undertook subsequently against his own country were of a futile and desultory nature. History ceases to trouble herself about him after that abortive incursion into Gelderland.
@@ -64,7 +64,7 @@ The daring adventurer, left lonely and stricken upon the moorland, did in truth 
 
 这位大胆的冒险家，孤零零、带着重伤被撇在荒原上，确实经受了一场痛苦与屈辱的煎熬，其惨烈鲜少落到任何人头上。真的，在那可怕的一整天里，当他相信自己已无可挽回地失明时，他所受的种种罪，除了那两位满怀爱意守护着他的忠实朋友，无人得知。苏格拉底送走执政之后，便回来与毕达哥拉斯一同坐在那个人身旁守望——他们两人都以那样的赤诚忠心追随着他。
 
-### II / 二
+### II / II
 
 ===Original===
 It was not until late in the night that a faint glimmer of light, coming from the fire which the two caitiffs had managed to kindle as the night was bitterly cold, reached the young soldier’s aching limbs, and seemed to him like a tiny beacon of hope in the blackness of his misery. By the time that the grey dawn broke over the moorland, he had realized that the injury which he had thought irremediable, had only been transient, and that every hour now brought an improvement in his power of vision.
@@ -114,7 +114,7 @@ Chance favoured him in this, that at the last he was left face to face with the 
 
 命运在此也眷顾了他：最后他被单独留在了市长面前，他当即向市长吐露了全部实情；市长便助他从佣人楼梯逃出宅邸，转入街市——那里无人识得他，他便在人群中藏了整夜，藏得严严实实，就是人堆里毫不起眼的一个。他竟是跟着斯托滕贝格的队伍一道出的阿默斯福特；趁勋爵大人的兵马在巴讷费尔德久久停驻，「那个英格兰人」不受一丝惊扰，径自穿过费吕韦，走向那座孤零零的磨坊——那里将见证他的成功与幸福，或者见证一切使生命尚可忍受的东西尽数毁灭。
 
-### III / 三
+### III / III
 
 ===Original===
 All this and more, in the matter of detail, hath the meticulous chronicler of the time put conscientiously on record. We must assume that he was able to verify all his facts at source, chiefly through the garrulous offices of “the Englishman’s” two well-known familiars.

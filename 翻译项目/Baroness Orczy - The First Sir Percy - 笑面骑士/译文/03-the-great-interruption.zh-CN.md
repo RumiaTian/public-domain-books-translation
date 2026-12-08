@@ -1,6 +1,6 @@
 ## III The Great Interruption / III 盛大的中断
 
-### I / 一
+### I / I
 
 ===Original===
 The next moment Diogenes was down on the quay, in time to help Socrates to lift his brother philosopher off the pillion.
@@ -60,7 +60,7 @@ And when Nicolaes, trying to insist, followed his father up the stairs to the ve
 
 等到尼古拉斯不肯罢休，一路跟着父亲走上楼梯、直到议事厅门槛时，老爷毫不客气、斩钉截铁地当面把门关上了。
 
-### II / 二
+### II / II
 
 ===Original===
 Up in the guest-chamber, Diogenes was watching over his sick friend. The first moment that he was alone with his two old compeers, he had turned to Socrates and queried anxiously:
@@ -106,7 +106,7 @@ He turned away from the window, and tiptoed out of the room. The groans of the s
 
 他从窗前转过身，蹑手蹑脚地出了房间。病人的呻吟、医生四平八稳的动作、苏格拉底的鼾声，都磨得他心烦。他轻轻带上门，顺着面前那条贯穿整座宅子的走廊大步走去。来回踱了一两趟。走动走动让他好受了些，他也乐得清静。宅子里还是满满一厅喧哗的人群；他听得见楼下谈话的嗡嗡声往上升。有一回，他从走廊雕花的栏杆上探头往大厅里窥望：亲王的卫队还在那儿，还有两三名侍从武官。他们在铺着石板的地面上走动时，马刺的叮当声一路响上楼来。
 
-### III / 三
+### III / III
 
 ===Original===
 When Diogenes resumed his pacing up and down, he suddenly became aware of the soft and distant sound of a woman’s voice, singing to the accompaniment of a quaint-toned virginal. He paused and listened. The voice was Gilda’s, and the sentimental ditty which she sang had just that melancholy strain in it which is to be found in the songs of all nations that are foredoomed to suffer and to fight. Chiding himself for a fool, Diogenes, nevertheless, felt for a moment or two quite unable to move. It seemed as if Gilda’s song﻿—he could not catch the words﻿—was tearing at his heart even whilst it reduced him to a state of silent ecstasy. Much against his will he felt the hot tears welling to his eyes. With his wonted impatience he swept them away with the back of his hand.
@@ -140,11 +140,12 @@ For a moment or two he rested his head against her cool white hands.
 “To think,” he murmured, with a sigh of infinite longing, “that we might be halfway to Rotterdam by now! But I could not leave my old Pythagoras till I knew that he was in no danger.”
 
 ===Chinese===
+
 「嘘——嘘——嘘！」她压低声音说。「你不出声，他们就不会知道你在这儿。」
 
 她朝屋子那头指了指，那里一幅厚重的挂毯显然遮着另一道门。
 
-「执政就在那里面，」她天真地补充道，「同父亲、范登普勒老爷，还有好些位庄严的老爷们在一起。卡特耶正在楼下哪个角落里，窝在范登普勒家小姐（mejuffrouw）怀里哭鼻子、发怨言呢。我就坐到维金纳琴前，把门敞开着，好让你听见我唱歌；我想你只要听见了，就一定会来。我一个人怪冷清的，」她坦率地补了一句，「就等你来。」
+「执政就在那里面，」她天真地补充道，「同父亲、范登普勒老爷，还有好些位庄严的老爷们在一起。卡特耶正在楼下哪个角落里，窝在范登普勒太太（mejuffrouw）怀里哭鼻子、发怨言呢。我就坐到维金纳琴前，把门敞开着，好让你听见我唱歌；我想你只要听见了，就一定会来。我一个人怪冷清的，」她坦率地补了一句，「就等你来。」
 
 说实话，这番话足以叫一个被爱情冲昏了头的人再昏上一万倍。而第欧根尼正爱得如痴如狂——爱得连他自己都从没想到自己竟能爱到这个地步。他悄悄解下那柄一动就磕在地板上叮当作响的剑，小心翼翼、无声无息地把它搁进屋角。然后他蹑手蹑脚地走到维金纳琴旁，跪在他爱人的身边。
 
@@ -244,7 +245,7 @@ But she no longer felt the desire to sing. The happiness which filled her entire
 
 可她再没有心思唱歌了。充盈她整个灵魂的那份幸福太圆满了，圆满得连歌都容纳不下。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 One of the equerries had awhile ago found his way to the guest-chamber where the sick man was lying, and had informed Diogenes that the Stadtholder was now ready to start on his way, but desired his presence that he might take his leave. Then it was that Diogenes sent an urgent message to his Highness, entreating him to remain but a little while longer. The sick man was better, would soon wake out of a refreshing sleep. Diogenes would then question him. Poor old Pythagoras had something to say, something that the Stadtholder himself must hear. Of this Diogenes was absolutely convinced.
@@ -422,7 +423,7 @@ Outside on the landing he paused. Then, with a characteristic, impulsive gesture
 
 「诗人亲王，当然是他！」他低声自语。「弗朗西斯·博尔吉亚（Francis Borgia），他那些臭名昭著的祖上地地道道的孝子贤孙！毒药！还是一味慢性的毒药！哦，这群卑鄙的刺客！求上帝保佑，这消息来得还不算太晚！」他又满心热切地补了一句。
 
-### V / 五
+### V / V
 
 ===Original===
 A quarter of an hour later the Stadtholder was in possession of all the facts as they had been revealed to Diogenes by his comrade in arms.
@@ -686,7 +687,7 @@ Diogenes nodded in assent. The most terrible moment of this terrible hour was ye
 
 第欧根尼点头应了。这难堪时辰里最难堪的一刻还没有来——吉尔达既已亲手促成他的决断，此刻正等着最后那一吻。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 She was, in truth, waiting for him, submissive and composed. What she had done, when she with her own act had mutely bidden him to go, that she did not regret. She had done it not so much perhaps from a sense of duty or of patriotism, but rather because she knew that this course was the only one that he would never rue.

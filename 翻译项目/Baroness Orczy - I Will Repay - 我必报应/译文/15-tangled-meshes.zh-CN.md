@@ -36,7 +36,8 @@ She rose from the sofa, and peeped through the door. The hall was now deserted; 
 Juliette listened for a moment, trying to understand what was happening. Yes; they had all gone to Déroulède's bedroom, which was on the extreme left, at the end of the first-floor landing. There might be just time to accomplish what she had now resolved to do.
 
 ===Chinese===
-她最先想到、也最要紧的一着，就是带着这包罪证文件离开这间屋子——他的私人书房。要想让他摆脱嫌疑，这里就绝不能留下他们的一丝痕迹。
+
+她最先想到、也最要紧的一着，就是带着这包罪证文件离开这间屋子——他的私人书房。要想让他摆脱嫌疑，这里就绝不能留下它们的一丝痕迹。
 
 她从沙发上起身，从门缝里张望。大厅此刻已空无一人；楼上左翼那边，士兵们沉重的脚步声，间或夹着梅尔兰粗野的嗤笑，听得清清楚楚。
 

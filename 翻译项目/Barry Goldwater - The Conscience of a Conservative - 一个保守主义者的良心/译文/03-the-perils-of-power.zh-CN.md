@@ -106,7 +106,8 @@ In part, we were swindled. There are occasions when we have elevated men and pol
 The Frenchman, Alexis de Tocqueville, probably the most clairvoyant political observer of modern times, saw the danger when he visited this country in the 1830s. Even then he foresaw decay for a society that tended to put more emphasis on its democracy than on its republicanism. He predicted that America would produce, not tyrants but “guardians.” And that the American people would “console themselves for being in tutelage by the reflection that they have chosen their own guardians. Every man allows himself to be put in lead-strings, because he sees that it is not a person nor a class of persons, but the people at large that hold the end of his chain.”
 
 ===Chinese===
-法国人阿历克西·德·托克维尔——大概是现代最有先见之明的政治观察家——在 19 世纪 30 年代（1830s）访问这个国家时就看出了危险。即使在那时，他已预见：一个偏重民主甚于共和的社会终将衰朽。他预言美国产生的将不是暴君，而是「监护者」。而美国人民会「因为想到监护者是自己选的，便为处于受监护状态而自宽自解。每个人都任由自己被套上绳索，因为他看到握着绳索另一端的不是某个人、也不是某个阶级，而是全体人民」。
+
+法国人阿历克西·德·托克维尔——大概是现代最有先见之明的政治观察家——在 19 世纪 30 年代（1830s）访问这个国家时就看出了危险。即使在那时，他已预见：一个偏重民主甚于共和的社会终将衰朽。他预言美国产生的将不是暴君，而是「监护者」。而美国人民会「因为想到监护者是自己选的，便为处于受监护状态而自宽自解。每个人都任由自己被套上牵引带，因为他看到握着牵引带另一端的不是某个人、也不是某个阶级，而是全体人民」。
 
 ===Original===
 Our tendency to concentrate power in the hands of a few men deeply concerns me. We can be conquered by bombs or by subversion; but we can also be conquered by neglect﻿—by ignoring the Constitution and disregarding the principles of limited government. Our defenses against the accumulation of unlimited power in Washington are in poorer shape, I fear, than our defenses against the aggressive designs of Moscow. Like so many other nations before us, we may succumb through internal weakness rather than fall before a foreign foe.

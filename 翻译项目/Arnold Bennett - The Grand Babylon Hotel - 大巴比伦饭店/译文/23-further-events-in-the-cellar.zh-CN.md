@@ -10,7 +10,8 @@
 “May I inquire what you are doing in my wine cellar, Nella Racksole?” said the millionaire a little stiffly. He was certainly somewhat annoyed at having mistaken his daughter for a criminal; moreover, he hated to be surprised, and upon this occasion he had been surprised beyond any ordinary surprise; lastly, he was not at all pleased that Nella should be observed in that strange predicament by a stranger.
 
 ===Chinese===
-“哦，爸爸。”内拉向她那位惊呆了的父亲打招呼。“您总该先弄明白抓住的是不是正主，再来施展您那一身吓人的蛮力呀。我着实疑心，您把我的肩骨都给弄折了。”她揉着肩膀，一脸滑稽的苦相，随后在两个月人面前站起身来。她那身深灰衣裙的裙子又破又脏；素来整洁利落的内拉，这会儿看上去活像刚从帆布太平梯（fire-escape）里一路摔下来的。她下意识地抚平裙衣，又抬手把头发抿齐。
+
+“哦，爸爸。”内拉向她那位惊呆了的父亲打招呼。“您总该先弄明白抓住的是不是正主，再来施展您那一身吓人的蛮力呀。我着实疑心，您把我的肩骨都给弄折了。”她揉着肩膀，一脸滑稽的苦相，随后在两个男人面前站起身来。她那身深灰衣裙的裙子又破又脏；素来整洁利落的内拉，这会儿看上去活像刚从帆布太平梯（fire-escape）里一路摔下来的。她下意识地抚平裙衣，又抬手把头发抿齐。
 
 “晚上好，拉克索尔小姐。”费利克斯·巴比伦一板一眼地鞠着躬说。“真是意外的荣幸。”无论遇上什么场合，费利克斯的客厅风度从不曾有一刻弃他而去。
 

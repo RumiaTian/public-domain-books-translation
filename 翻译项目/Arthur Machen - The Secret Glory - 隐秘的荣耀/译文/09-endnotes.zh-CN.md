@@ -48,6 +48,7 @@
  Which now in Heaven must sound alway.
 
 ===Chinese===
+
 3. 下列诗节的译文曾刊载于塔列辛（Taliesin）所著《老巴德诗钞》（*Poems from the Old Bards*），布里斯托尔，1812 年：
  
  
@@ -81,7 +82,7 @@
  鄙弃尘世浮华的前程，
  
 
- 把歌喉留给了人间的唱诗班，
+ 辞别了人间的唱诗班，
  
 
  而那歌声如今必在天上永世回响。
@@ -127,9 +128,8 @@
  
 
 ===Chinese===
- 
- 
- 在索尔甜美的山谷，大卫传道；
+
+在索尔甜美的山谷，大卫传道；
  
 
  福音的音调如此感化了
@@ -141,7 +141,7 @@
  使他们最凶厉的呼号化作柔和的音乐。
  
  
- 在索尔甜美的山谷，基比（Cybi）向
+ 在索尔甜美的山谷，赛比（Cybi）向
  
 
  傲慢的王侯传授神圣律法，
@@ -162,14 +162,13 @@
  可我何时才能重温
  
 
- 在格拉迪丝（Gladys）臂弯里的天国时光？”
- 
- 
+ 在格拉迪丝（Gladys）臂弯里的天国时光？」
 
 ===Original===
  “Taliesin” was the pseudonym of an amiable clergyman, the Reverend Owen Thomas, for many years curate of Llantrisant. He died in 1820, at the great age of eighty-four. His original poetry in Welsh was reputed as far superior to his translations, and he made a very valuable and curious collection of “Cymric Antiquities,” which remains in manuscript in the keeping of his descendants. ↩︎
 4. A diamond. ↩︎
 
 ===Chinese===
-「塔列辛」是一位和蔼可亲的教士的笔名——欧文·托马斯牧师（Owen Thomas），多年担任兰特里桑特（Llantrisant）的助理牧师。他卒于 1820 年，享年八十四岁高龄。人们公认，他用威尔士语创作的原诗远胜于他的译作；他还编纂了一部十分珍贵而奇特的《基姆里古物集》（“Cymric Antiquities”），至今仍以手稿形式保存在他的后人手中。 ↩
+
+「塔列辛」是一位和蔼可亲的教士的笔名——欧文·托马斯牧师（Owen Thomas），多年担任兰特里桑特（Llantrisant）的助理牧师。他卒于 1820 年，享年八十四岁高龄。人们公认，他用威尔士语创作的原诗远胜于他的译作；他还编纂了一部十分珍贵而奇特的《基姆里古物集》（「Cymric Antiquities」），至今仍以手稿形式保存在他的后人手中。 ↩
 4. 一颗钻石。 ↩

@@ -108,11 +108,12 @@ The Abbé tried to utter a word of protest and came quickly forward towards Marg
 “Now then, *calotin*,” said the first soldier with an oath, “this is none of your business. Forward! march!” he added, addressing his men, “and you, Citizeness, will find it wiser to come quietly along and not to attempt any tricks with me, or the gag and manacles will have to be used.”
 
 ===Chinese===
+
 他一声令下，又有两个士兵进屋来，一左一右站到玛格丽特身边；她知道抗拒无用，早已起身，预备走了。
 
 神父想出言抗议，急急朝玛格丽特抢上几步，却被不由分说、粗暴地推到了一边。
 
-「行了，*calotin*（教士佬），」头一个士兵啐了句粗话，「这事与你毫不相干。开步！走！」接着又朝手下人喝道，「还有你，女公民，放聪明点儿，乖乖跟我走，别想耍什么花招，不然就得请口塞和铁镣伺候了。」
+「行了，『教士佬』（*calotin*），」头一个士兵啐了句粗话，「这事与你毫不相干。开步！走！」接着又朝手下人喝道，「还有你，女公民，放聪明点儿，乖乖跟我走，别想耍什么花招，不然就得请口塞和铁镣伺候了。」
 
 ===Original===
 But Marguerite had no intention of resisting. She was too tired even to wonder as to what they meant to do with her or whither they were going; she moved as in a dream and felt a hope within her that she was being led to death: summary executions were the order of the day, she knew that, and sighed for this simple solution of the awful problem which had been harassing her these past two days.

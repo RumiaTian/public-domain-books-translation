@@ -1,6 +1,6 @@
 ## XIV Treachery / XIV 变节
 
-### I / 一
+### I / I
 
 ===Original===
 Throughout this harrowing scene the blind man had stood by, pinioned, helpless, almost lifeless in his immobility. The only sign of life in him seemed to be in those weird, sightless orbs, in which the flickering light of the resin torches appeared to draw shafts of an unearthly glow. He was pinioned and could not move. Half a dozen soldiers had closed in around him. Whether he heard all that went on, many who were there at the time declared it to be doubtful. But, even if he heard, what could he have done? He could not even put his hands up to his ears to shut out that awful sound of his beloved wife’s hoarse, spent voice pleading desperately for him.
@@ -26,7 +26,7 @@ The face, of course, out of which the light of the eyes had vanished, was inscru
 
 那张脸自然叫人无从索解——眼里的光芒早已熄灭。还有，别忘了，嘴巴半掩在三天未剃的胡须里，污垢与疲惫又把其余种种表情的痕迹抹得干干净净。当然，此人心里必定受着屈辱与狂怒的煎熬，那样的煎熬足以麻木一切肉体的疼痛。可当时他仿佛并不痛苦。的确，有一阵子他看上去简直像是睡着了——一双失明的眼睛大睁着，人却直挺挺地立在那里。
 
-### II / 二
+### II / II
 
 ===Original===
 After Gilda and her father had disappeared on the floor above, the Lord of Stoutenburg, like a wild and caged beast awaiting satisfaction, began pacing up and down the long banqueting-hall. The doors leading into it from the hall had been left wide open, and the men could see his lordship in his restless wanderings, his heavy boots ringing against the reed-covered floor. He held his arms folded across his chest, and was gnawing﻿—yes, gnawing﻿—his knuckles in the excess of his excitement and his choler.
@@ -60,7 +60,7 @@ Such a droll fellow! Yawning on the brink of eternity! It was, in truth, a pity 
 
 多滑稽的家伙！站在永恒的边缘上打哈欠！说真的，叫这样的人上绞架，实在可惜！
 
-### III / 三
+### III / III
 
 ===Original===
 Yes, the blind man yawned, loudly and long, like one who is ready for bed. And the harmless sound completed Stoutenburg’s exasperation. He once more gave the harsh word of command:
@@ -266,7 +266,7 @@ For awhile the blind man pondered.
 
 「那就先给我松绑吧，扬朋友，」他说，「说真的，我给捆得像只待宰的鸡；然后让我摸摸那酒杯的把手。往后的事咱们再谈。」
 
-### IV / 四
+### IV / IV
 
 ===Original===
 The soldiers sat around the table, watching the blind man with grave attention. At a sign from Jan they soon loosened his bonds. There was something magnetic in the air just then, something that sent sensitive nerves aquiver, and of which these rough fellow were only vaguely conscious. They could not look on that drunken loon without laughing. He was more comical than ever now, with that air of bland beatitude upon his face as his slender fingers closed around the handle of the tankard which Jan had just placed in his hand.
@@ -276,11 +276,12 @@ The soldiers sat around the table, watching the blind man with grave attention. 
 The Lord of Stoutenburg watched the blind man, too. A deep furrow between his brows testified to the earnest concentration of his thoughts. The man knew something, or thought he knew, of that his lordship could not be in doubt. The question was, was that knowledge of such importance as the miserable wretch averred, or was he merely, like any rogue who sees the rope dangling before his eyes, trying to gain a respite, by proposing vain bargains or selling secrets that had only found birth in his own fuddled brain. Stoutenburg, remember, was no psychologist. Indeed, psychology did not exist as a science in these days when men were over-busy with fighting, and had no time or desire to probe into the inner workings of one another’s soul.
 
 ===Chinese===
+
 士兵们围桌而坐，神情严肃地注视着盲人。扬一使眼色，他们很快便解开了绳索。此时空气里有种说不出的磁性，一种叫敏感的神经为之震颤的东西——这些粗汉只是模模糊糊地觉着罢了。瞧着那醉鬼，他们没法不发笑。此刻他比先前更滑稽了：扬刚把大酒杯放到他手里，他修长的手指便拢住杯把，脸上带着一派安详的至福神情。
 
 「为了一桶这样的琼浆，我肯把灵魂都卖了，」他说；还没把酒杯举到唇边，就先一副心醉神迷的样子，深深嗅着酒香。
 
-斯托滕贝格勋爵也在注视着盲人。他眉间一道深沟，足见他思虑的高度凝聚。这人知道点什么，或者自以为知道点什么——这一点他大人没有疑问。问题在于：这点见识是否真像那可怜虫宣称的那样要紧，还是他不过跟任何一个眼见绞索悬在眼前的恶棍一样，想靠着空口无凭的讨价还价、或兜售只在他那颗醉脑袋里降生的秘密，来搏一个缓刑。
+斯托滕贝格勋爵也在注视着盲人。他眉间一道深沟，足见他思虑的高度凝聚。这人知道点什么，或者自以为知道点什么——这一点他大人没有疑问。问题在于：这点见识是否真像那可怜虫宣称的那样要紧，还是他不过跟任何一个眼见绞索悬在眼前的恶棍一样，想靠着空口无凭的讨价还价、或兜售只在他那颗醉脑袋里降生的秘密，来搏一个缓刑。别忘了，斯托滕贝格不是什么心理学家。事实上，在那个男人们忙于厮杀、既无闲暇也无兴致去探察彼此内心幽微的年代，心理学作为一门学问尚不存在。
 
 ===Original===
 On the other hand, here was a man, thus his lordship argued to himself, who might know something of the Stadtholder’s plans. He was wont, before he rolled so rapidly down the hill of manhood and repute, to be an inimate of Maurice of Nassau. He might, as lately as yesterday, have been initiated into the great soldier’s plans for repelling this sudden invasion of the land which he had thought secure. The Stadtholder, in truth, was not the man to abandon all efforts at resistance just because his original plans had failed. True, the attempt to rescue Arnheim and Nijmegen had ended in smoke. Marquet and De Keysere were, thanks to timely warning, being held up somewhere by the armies of Isembourg and De Berg. But Maurice of Nassau would not, of a certainty, thus lightly abandon all hopes of saving Gelderland. He must have formulated a project, and Stoutenburg, who was no fool, was far from underestimating the infinite brain power and resourcefulness of that peerless commander. Whether he had communicated that project to this besotted oaf was another matter.
@@ -402,6 +403,7 @@ He paused, and once again a look of impish cunning overspread his face. He seeme
 “Amen to that!” the blind man assented. “But for it, I should still have the privilege of beholding your lordship’s pleasing countenance. But at the moment I had no thought save to stop a runaway horse. The Stadtholder was mightily excited, scented that a trap had been laid for him. My friend Klaas again will remember that, after his Highness dismounted he stopped to parley with me upon the moor.”
 
 ===Chinese===
+
 他顿了顿，脸上又爬满那种淘气的狡狯。他仿佛正在为一个性命攸关的时刻蓄势——那真是字面意义上的生死关头。斯托滕贝格一声怒气冲冲的呵斥，把他唤了回来。
 
 「我准备好了，」他谄媚而急切地表态，「听凭他大人的吩咐。」
@@ -412,7 +414,7 @@ He paused, and once again a look of impish cunning overspread his face. He seeme
 
 「是——你那次多事，真该天打雷劈！」斯托滕贝格咬着牙咕哝。
 
-「这话阿门！」盲人欣然附和。「可要不是拦了那匹马，我如今哪还有福气瞻仰勋爵大人这张可爱的脸。不过当时我什么也没想，一门心思只想拦住那匹惊马。执政激动得很，嗅出有人给他设了陷阱。我的朋友克拉斯一定也还记得，殿下下了马之后，还特意停在荒原上同我攀谈了几句。」
+「这话阿门！」盲人欣然附和。「要不是多事拦了那匹马，我如今本还有福气瞻仰勋爵大人这张可爱的脸呢。不过当时我什么也没想，一门心思只想拦住那匹惊马。执政激动得很，嗅出有人给他设了陷阱。我的朋友克拉斯一定也还记得，殿下下了马之后，还特意停在荒原上同我攀谈了几句。」
 
 ===Original===
 Nicolaes nodded.
@@ -576,7 +578,7 @@ He would be caught like a rat in a trap; and the question was whether it would n
 ===Chinese===
 他将被困得像瓮中之鼠；现在的问题只在于：是不是索性由他把计划施行到底，不去半路拦阻，放他到达磨坊，再从背后收拢合围——那样他面前便只剩两条路：要么困守磨坊投降，要么带着他那支小小的队伍转向须德海（the Zuider Zee）方向，到那里去寻一场葬身鱼腹的结局。
 
-### V / 五
+### V / V
 
 ===Original===
 “I must have a little time to think,” Stoutenburg muttered to himself, after a while.
@@ -644,11 +646,12 @@ And still he listened. A vague anxiety seemed to have completely banished sleep,
 The spell continued for a moment or two. A minute, perhaps, went by; then, with an impatient curse, Stoutenburg jumped to his feet, strode rapidly to the window, and, leaning out far over the sill, he listened.
 
 ===Chinese===
+
 他顿住话头，倒抽一口冷气，打了个寒噤；因为他方才转脸去看那个被他诅咒着要遭如此酷刑的盲人——他本以为那人睡着了呢——却正撞上那双失明的眼珠直勾勾地钉着他，仿佛能看穿他、望到他身后去，看见什么潜伏在屋子远角的食尸鬼或幽灵。这无赖那副模样实在邪门、实在骇人，不信上帝也不信魔鬼的扬，竟不由自主地记起母亲早年的教导，在胸口胡乱画了几个含混的十字，好驱走那些必定就潜伏在近旁的邪祟——除了这个失明的人，谁都瞧不见它们。
 
 「又怎么了？」斯托滕贝格皱着眉问。
 
-盲人确实像是在谛听——头前倾着，眼直勾勾望着虚空，听得那样专注——三个叛徒也不由自主跟着听起来。听什么，他们说不上来。敞开的窗扉外，营盘生活的声息照旧传进来：哨兵喝问的口令声、露营的篝火声、兵卒的喧闹声。也许比先前收敛了些，因为大部分人马奔波了一天、又闹了几个时辰，都已躺下睡了。
+盲人确实像是在谛听——头前倾着，眼直勾勾望着虚空，听得那样专注——三个叛徒也不由自主跟着听起来。听什么，他们说不上来。敞开的窗扉外，营盘生活的声息照旧传进来：哨兵喝问的口令声、露营的篝火声、兵卒的喧闹声。也许比先前收敛了些，因为大部分人马连日行军、又闹了几个时辰，都已躺下睡了。
 
 屋内，靠墙的大座钟滴答滴答，平平静静地把一秒又一秒数过去。这时已近午夜。什么也没发生。也不会有什么事发生，来惊扰一支暂时占领着不设防城市的军队惯常的生活秩序。实在说，除非那边那个瞎眼的花子当真说了实话。
 
@@ -748,7 +751,7 @@ That was his position now, and that was the cause of the subtle change in him﻿
 
 这便是他此刻的位分，也是他身上那微妙变化的根由——这变化逼着他在那个卑躬屈膝的朋友面前按住蛮野的本能；逼着他竭力在旁人面前装出一副超然于琐碎情欲之上的样子——是执法者，而非恐怖者。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 The minutes sped by, leaden-footed for the impatience of these two men. Nicolaes and Stoutenburg, each trying to appear calm, hardly dared to speak with one another lest their speech betrayed the exacerbation of their nerves.
@@ -784,6 +787,7 @@ He was out of breath, having run, he said, all the way from the Joris Poort, whe
 “In both cases the captains sent them back for further information. The fellows were willing enough to go, for a consideration; but the business has become a dangerous one, for the roads to Utrecht and Ede, they averred are already full of the Stadtholder’s vedettes.”
 
 ===Chinese===
+
 他跑得上气不接下气，说是从圣约里斯门（the Joris Poort）一路赶回来的，最新的消息就是在那儿打听到的。
 
 「消息是谁带来的？」他大人问。
@@ -792,7 +796,7 @@ He was out of breath, having run, he said, all the way from the Joris Poort, whe
 
 「那些信使现在在哪儿？」
 
-「两处的军官都打发他们回去再探了。那几个家伙看在钱的份上倒也肯去；不过这差事已经成了险差，据他们说，通往乌得勒支和埃德的路上了，早已布满了执政的哨探。」
+「两处的军官都打发他们回去再探了。那几个家伙看在钱的份上倒也肯去；不过这差事已经成了险差，据他们说，通往乌得勒支和埃德的路上，早已布满了执政的哨探。」
 
 ===Original===
 “Bah!” Stoutenburg ejaculated contemptuously. “A device for extorting money!”
@@ -882,7 +886,7 @@ Never, in his wildest dreams had he hoped for this. Fate, in very truth, had tir
 
 纵是他最狂乱的梦里，也不曾指望过这个。命运啊，当真砸他砸累了，如今捧出一只满溢的丰饶角，把珍宝一样一样朝他倾泻下来。
 
-### VII / 七
+### VII / VII
 
 ===Original===
 It was Nicolaes who first remembered the blind man.
@@ -940,11 +944,12 @@ After Jan’s departure he resumed that restless pacing of his up and down the l
 Less than a quarter of an hour later, the burgomaster arrived, ushered in by Jan. He had apparently not taken off his clothes since he had been upstairs. It was indeed more that likely that he had spent the time in prayer, for Mynheer Beresteyn was a pious man, and the will of God in fortune or adversity was a very real thing to him. With the same dignified submission which he had displayed throughout, he had immediately followed Jan when curtly ordered to do so. But he came down to face the arrogant tyrant for the third time tonight with as heavy a heart as before, not knowing what fresh indignity, what new cruel measure, would be put upon him. Grace or clemency he knew that he could not expect.
 
 ===Chinese===
+
 「你自会明白，我的好克拉斯，」对方不紧不慢地插进来。「你自会明白。我想你准会满意的。」
 
 扬得了话，已经去了。尼古拉斯满腹狐疑，还想追问，斯托滕贝格却分明打定主意，要把自己心里的打算再独占一阵子。
 
-这时早已过了一点钟，天寒地冻。就连那座巍然大壁炉里熊熊燃烧的大柴火，也暖不热这间大屋子。尼古拉斯哆嗦着、打着哈欠，蜷在炉火边，把两只冻得半僵的手互相磕碰。这时候只要能立刻给他一张好床，他大部分的野心都肯拿来换。
+这时早已过了一点钟，天寒地冻。就连那座巍然大壁炉里熊熊燃烧的大柴火，也暖不热这间大屋子。尼古拉斯哆嗦着、打着哈欠，蜷在炉火边，把两只冻得半僵的手互相磕碰。这时候只要能立刻给他一张好床，他大部分的野心都肯拿来换。可斯托滕贝格依旧毫无睡意，显然胸中某种炽热正把寒气挡在筋骨之外。
 
 扬走后，斯托滕贝格又踱起了那焦躁不安的步子，在长长的房间里走来走去。走去，走来，直走得尼古拉斯忍无可忍，恨不能狂叫出声。
 
@@ -1106,7 +1111,7 @@ But Stoutenburg, in this the hour of his greatest triumph, had none of these wea
 
 可斯托滕贝格，在他这凯旋的最高时辰，全无这类软弱。他甚至根本不在乎市长是不是悲恸。他眼下做的事，是走到扬跟前，从扬的腰带上拔出一支手枪。他仔细验看了一遍，然后把它放在桌上，就放在市长坐着的地方近旁。
 
-### VIII / 八
+### VIII / VIII
 
 ===Original===
 A quarter of an hour later the stately house on the quay appeared wrapped in the mantle of sleep. The soldiers, wearied and discontented, had after a good deal of murmuring, finally settled down to rest. They had collected what clothes, blankets, curtains even that they could lay their hands on, and wrapped up in these, they had curled themselves up upon the floor.
@@ -1118,11 +1123,12 @@ Upstairs, Nicolaes had thrown himself like an insentient and wearied mass upon h
 Then suddenly the sharp report of a pistol rang through the silence of the night. Nicolaes jumped from his bed, with a feeling of sheer physical nausea, which turned him dizzy and faint. Stoutenburg had paused abruptly in his febrile wanderings. To the listener it almost seemed as if he could hear his friend’s laboured breathing, the indrawing of a sigh that spoke of torturing suspense.
 
 ===Chinese===
+
 一刻钟后，码头边那座气派的宅子便仿佛披上了睡眠的大氅。士兵们又累又不情愿，嘀咕了老大一阵，总算安顿下来歇息了。他们把能弄到手的衣裳、毯子、甚至连窗帘都搜罗了来，裹在身上，蜷作一团躺在地板上。
 
 不过我们尽可以断定：扬始终醒着，一只耳朵支在那扇通往宴会厅的门上——奉主子之命，他把那扇门在自己身后仔细地关严了。
 
-楼上，尼古拉斯像一段没了知觉的疲惫肉块，把自己掼在那间屋子的床上——孩提时、少年时、青年时他都睡在这间屋里，如今却是以一个黑心叛徒的身份，被往事的追忆和罪孽的鬼影纠缠着。他受不了黑暗，便让一对蜡烛在烛台上点着。他后来究竟睡着没有，连他自己也说不清。可以肯定的是，他没有真正醒着，而是悬在梦的门槛上——这道门槛，对幸福的人而言近乎天堂的门扉，对满载罪孽的灵魂而言，却像地狱的前厅。
+楼上，尼古拉斯像一段没了知觉的疲惫肉块，把自己掼在那间屋子的床上——孩提时、少年时、青年时他都睡在这间屋里，如今却是以一个黑心叛徒的身份，被往事的追忆和罪孽的鬼影纠缠着。他受不了黑暗，便让一对蜡烛在烛台上点着。他后来究竟睡着没有，连他自己也说不清。可以肯定的是，他没有真正醒着，而是悬在梦的门槛上——这道门槛，对幸福的人而言近乎天堂的门扉，对满载罪孽的灵魂而言，却像地狱的前厅。迷迷糊糊间，尼古拉斯还能听见斯托滕贝格在隔壁房里来回踱步，焦躁不安，仿佛一头寻衅游荡的野兽。
 
 忽然，一声手枪的锐响划破夜的沉寂。尼古拉斯从床上跳起来，一阵纯粹的生理性的恶心涌上来，搅得他头晕目眩。斯托滕贝格焦躁的踱步戛然停住。侧耳听着的人几乎觉得，自己能听见隔壁朋友沉重的呼吸，听见一声抽气般的叹息——那是备受煎熬的悬望。
 

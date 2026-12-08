@@ -49,8 +49,9 @@ I make no defence of it theologically, and I ask no man to accept it who does no
 > On a man that died for men.”
 
 ===Chinese===
-> 「基督断不至于太苛刻
-> 对一个为众人舍命的人。」
+
+> 「对一个为众人舍命的人，
+> 基督断不至于太苛刻。」
 
 ===Original===
 I leave it there. I trust I am a loyal son of the Church, but I must have a place in my creed somewhere for the hope which these lines express that Christ ain’t going to be too hard on a man that died for men.
@@ -58,7 +59,8 @@ I leave it there. I trust I am a loyal son of the Church, but I must have a plac
 But there is something more to be said. Every chaplain at the front tells us that the most careless and irreligious youths and men take up a wonderfully different attitude out there. Men pray in the trenches who have never prayed before. I heard some stories recently that brought tears to my eyes, of brave and simple confessions made at little gatherings for prayer in strange places, by some of those very lads whom we reckoned indifferent and heedless before they left home. And some of them, turning their faces simply and earnestly, and by an old, old instinct of the heart, towards God and His Christ before the battle broke upon them, some of them have fallen on the field!
 
 ===Chinese===
-我就说到这里为止。我自信托我是教会忠实的儿子，但在我信经的某处，总得为这两行诗所表达的那盼望留一个位置——基督断不至于对一个为众人舍命的人太苛刻。
+
+我就说到这里为止。我深信我是教会忠实的儿子，但在我信经的某处，总得为这两行诗所表达的那盼望留一个位置——基督断不至于对一个为众人舍命的人太苛刻。
 
 但还有更多的话要说。前线每一位随军牧师都告诉我们：最漫不经心、最不敬虔的少年和成人，在那边却表现出一种奇妙不同的态度。有人在战壕里祷告，那些人从前从未祷告过。近来我听见一些事，叫我眼中落泪：在一些奇异的地方举行的小小祷告聚会中，有人作了勇敢而质朴的告白——而那些小伙子，正是我们在他们离家之前还认为冷漠大意的人。他们中间有人，在战火临到之前，凭着心中一种古老又古老的直觉，质朴而恳切地把自己的脸转向上帝和祂的基督——这些人中间，已有一些倒在了战场上！
 

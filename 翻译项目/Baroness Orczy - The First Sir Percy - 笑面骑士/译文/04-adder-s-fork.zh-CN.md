@@ -1,6 +1,6 @@
 ## IV Adder’s Fork / IV 蝰蛇之叉
 
-### I / 一
+### I / I
 
 ===Original===
 Nicolaes Beresteyn accompanied his brother-in-law during the first part of the journey. He had insisted on this, despite Diogenes’ preference for solitude. There was not much comradeship lost between the two men. Though the events of that memorable New Years Day, distant less than three months, were ostensibly consigned to oblivion, nevertheless, the bitter humiliation which Nicolaes had suffered at the hands of the then nameless soldier of fortune still rankled in his heart. Since then so many things had come to light which, to an impartial observer, more than explained Gilda Beresteyn’s love for the stranger, and Mynheer her father’s acquiescence in an union based on respect for so brave a man.
@@ -73,7 +73,7 @@ Thus Socrates was left grumbling, and anon Diogenes, accompanied by Nicolaes Ber
 就这样，苏格拉底被撇在一边咕咕哝哝；不多时，第欧根尼便由尼古拉斯·贝雷斯坦作伴，踏上了行程。
 
 
-### II / 二
+### II / II
 
 ===Original===
 At first the two men spoke little. The air was still cold and very humid, and the thaw was persisting. The horses stepped out briskly on the soft, sandy earth.
@@ -156,7 +156,7 @@ They had brought their horses to a halt about a quarter of a league outside Barn
 「有路没路，我心里都有数」——方才面对尼古拉斯的告诫，他曾这样漫不经心地夸下口。此刻，他半刻也不迟疑，朝对方抛下最后一句简短的道别，两脚轻轻一磕马刺，不多时，便化作茫茫无际的荒原上的一个小黑点了。
 
 
-### III / 三
+### III / III
 
 ===Original===
 It was close on midnight when, weary, saddle-sore, his boots covered in half-melted snow, Mynheer Nicolaes Beresteyn demanded admittance into his native city.

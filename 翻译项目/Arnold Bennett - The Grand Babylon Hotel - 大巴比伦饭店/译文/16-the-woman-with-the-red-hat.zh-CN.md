@@ -86,13 +86,14 @@ They were all three seated﻿—Racksole, his daughter, and Prince Aribert﻿—
 If Nella had not really been very tired Prince Aribert might have been the witness of a good-natured but stubborn conflict between the millionaire and his spirited offspring. As it was, Nella departed with surprising docility, and the two men were left alone.
 
 ===Chinese===
+
 “不过，你就是不愿意把警察搅进这桩事里。打围的乐子，你想一人独占。围猎的热火正把你烧得旺——是不是这么回事？听我一句年长者的劝吧，王子：把这桩事搁到枕头上，睡一宿再说。接连两夜干夜里冒险的营生，我可没这份瘾。你呢，内拉，上床去，别磨蹭。我和王子就着这破地方弄得到手的杯中之物，好好聊聊大天。”
 
 “爸爸，”她说，“你今晚真是讨厌透了。”
 
 “兴许是讨厌，”他说。“而且是明摆着的讨厌：你孤身一个人跑过海来，我火气大得很。简直胡闹。要不是我恰好是天底下最糊涂的父母——好了！晚安。9 点了。王子想必会容你先退。”
 
-倘若内拉不是当真累极了，阿里贝尔特王子本可以亲眼见识一场百万富翁同他那泼辣千金之间的交锋——好脾气，却各不相让。事实上，内拉出人意料地驯顺，道了一声退便去了，只剩下两个月人对坐。
+倘若内拉不是当真累极了，阿里贝尔特王子本可以亲眼见识一场百万富翁同他那泼辣千金之间的交锋——好脾气，却各不相让。事实上，内拉出人意料地驯顺，道了一声退便去了，只剩下两个男人对坐。
 
 ===Original===
 “Now,” said Racksole suddenly, changing his tone, “I fancy that after all I’m your man for a little amateur investigation tonight. And, if I must speak the exact truth, I think that to sleep on this affair would be about the very worst thing we could do. But I was anxious to keep Nella out of harm’s way at any rate till tomorrow. She is a very difficult creature to manage, Prince, and I may warn you,” he laughed grimly, “that if we do succeed in doing anything tonight we shall catch it from her ladyship in the morning. Are you ready to take that risk?”
@@ -352,7 +353,8 @@ It was a calamity for the Juno of the red hat. She jumped up, stamped her foot, 
 “It might be well to ascertain her movements,” said Racksole.
 
 ===Chinese===
-19 号开了。拉克索尔收进四千四百法郎。一连九轮，拉克索尔押 19 号和单数；一连九轮，女士押双零。九轮之中，拉克索尔回回赢，女士回回输。其余赌客看出这场赌已成了二人的对决，大多退开半步，专看他们两个。阿里贝尔特王子守在大红帽后方的老位子上，寸步不移。赌局继续。拉克索尔不时输些零头，可九成九的运气都在他一边。用台边一位英国观客的话说，‘他怎么押都不会错。’午夜钟响，戴红帽的女士已经只剩一千法郎。此后她时来运转了半个钟头，可到 1 点钟，钱囊便见了底。她傍晚据传坐拥的十六万法郎，约莫九万到了拉克索尔手里，其余尽归庄家。
+
+19 号开了。拉克索尔收进四千四百法郎。一连九轮，拉克索尔押 19 号和单数；一连九轮，女士押双零。九轮之中，拉克索尔回回赢，女士回回输。其余赌客看出这场赌已成了二人的对决，大多退开半步，专看他们两个。阿里贝尔特王子守在大红帽后方的老位子上，寸步不移。赌局继续。拉克索尔不时输些零头，可九成九的运气都在他一边。用台边一位英国观客的话说，“他怎么押都不会错。”午夜钟响，戴红帽的女士已经只剩一千法郎。此后她时来运转了半个钟头，可到 1 点钟，钱囊便见了底。她傍晚据传坐拥的十六万法郎，约莫九万到了拉克索尔手里，其余尽归庄家。
 
 这对戴红帽的朱诺无异于一场大祸。她霍地跳起，一跺脚，匆匆冲出了厅堂。拉克索尔和王子隔着一段审慎的距离，跟了上去。
 

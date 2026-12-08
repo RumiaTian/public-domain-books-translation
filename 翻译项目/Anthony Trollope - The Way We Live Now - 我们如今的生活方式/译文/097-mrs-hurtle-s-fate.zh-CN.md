@@ -170,3 +170,15 @@ She stood still, without moving a limb, as she listened to his step down the sta
 But that evening she bade Mrs. Pipkin drink tea with her and was more gracious to the poor woman than ever. When the obsequious but still curious landlady asked some question about Mr. Montague, Mrs. Hurtle seemed to speak very freely on the subject of her late lover﻿—and to speak without any great pain. They had put their heads together, she said, and had found that the marriage would not be suitable. Each of them preferred their own country, and so they had agreed to part. On that evening Mrs. Hurtle made herself more than usually pleasant, having the children up into her room, and giving them jam and bread-and-butter. During the whole of the next fortnight she seemed to take a delight in doing all in her power for Mrs. Pipkin and her family. She gave toys to the children, and absolutely bestowed upon Mrs. Pipkin a new carpet for the drawing-room. Then Mr. Fisker came and took her away with him to America; and Mrs. Pipkin was left﻿—a desolate but grateful woman.
 “They do tell bad things about them Americans,” she said to a friend in the street, “and I don’t pretend to know. But for a lodger, I only wish Providence would send me another just like the one I have lost. She had that good nature about her she liked to see the bairns eating pudding just as if they was her own.”
 I think Mrs. Pipkin was right, and that Mrs. Hurtle, with all her faults, was a good-natured woman.
+
+===Chinese===
+
+他拉起她的手，站定片刻凝望着她，她则含笑朝他轻轻点了点头。接着他试着将她拉向怀里，似乎想再吻她一次。可她推开了他，脸上依旧带着笑意。「不，先生；不；不能再有下一次了；永不再有，永不——永不——永不再有。」话音落时，她已抽回手，退开几步与他拉开距离。「再见，保罗；——现在走吧。」他随即转过身，一言不发地走出了房间。
+
+她一动不动地站在原地，听着他下楼的脚步声，听着大门开了又关上。随后她躲到窗前，借着单薄窗帘的遮掩，目送他沿着街道远去。直到他的身影拐过街角，她才走回屋子中央，张开双臂朝四壁伸展了片刻，随即扑倒在地板上。她说自己全心全意爱过他，那确是肺腑之言。
+
+然而当天晚上，她便邀皮普金太太同她一道喝茶，待这可怜女人比以往任何时候都要和蔼。当那位殷勤却依旧满腹好奇的女房东试探着问起蒙塔古先生的事时，赫特尔夫人谈起这位旧情人竟显得十分坦然——语气里听不出多大痛楚。她说，两人平心静气商量过后，觉得这门亲事并不合适。彼此都更偏爱各自的祖国，于是便商定好聚好散。那晚赫特尔夫人比平日更加讨人喜欢，把孩子们都叫进自己屋里，给他们抹果酱、涂黄油面包吃。接下来的整整两周里，她仿佛一心以尽己所能照拂皮普金太太一家为乐。她给孩子们买了玩具，甚至硬是送了皮普金太太一张崭新的客厅地毯。随后菲斯克先生前来接她一同启程返回美国；只留下皮普金太太——满心惆怅，却又感恩戴德。
+
+「人家总说那些美国人这样不好那样不好，」她在街上对一位熟人说道，「我也不懂那些。可要论起房客来，我只盼着老天爷再给我送来一位，就像我刚送走的那位一样。她心肠好得没话说，瞧见娃娃们吃布丁，那高兴劲儿就跟亲生的一样。」
+
+我想皮普金太太说得没错，赫特尔夫人纵有万般毛病，骨子里却是个好心肠的女人。

@@ -50,7 +50,8 @@ Then he veered his mount right round and started to go back down hill again—st
 Then he shook his head dolefully; the time had gone by for cursing—praying would have been more useful, had he known how to set about it—for in truth he had lost his way upon this arid waste, and the only prospect before him was that of spending the night in the saddle, vainly trying by persistent movement to keep the frost out of his limbs.
 
 ===Chinese===
-骑马人那双锐利的眼睛，搜刮着四周的黑暗。他那冻得发麻的嘴唇，不时迸出几声狠话，透着不耐或焦躁；他还不假思索地拿马刺狠狠磕马的软肋，于是人马之间免不了爆发一场激烈而持久的较量，闹到那匹瑟瑟发抖的牲口重新比较安静下来为止，咒骂与相互斥责糟蹋了不少工夫。
+
+骑马人那双锐利的眼睛，搜寻着四周的黑暗。他那冻得发麻的嘴唇，不时迸出几声狠话，透着不耐或焦躁；他还不假思索地拿马刺狠狠磕马的软肋，于是人马之间免不了爆发一场激烈而持久的较量，闹到那匹瑟瑟发抖的牲口重新比较安静下来为止，咒骂与相互斥责糟蹋了不少工夫。
 
 不多时，骑马人在坡顶猛地勒住马，左右张望了一番，又咬牙切齿地骂了几声「该死」（dondersteen）、「见鬼」（verdommt）。
 
@@ -93,9 +94,10 @@ On a winter’s night such as this, the mill looked peculiarly weird and ghostli
 There were two small windows close under the roof on the south side of the building, and a large, narrow one midway up the same side. The disposal of these windows, taken in conjunction with the door down below, was so quaint that, viewed from a certain angle, they looked for all the world like the eyes, nose, and pursed-up mouth of a gargantuan, grinning face.
 
 ===Chinese===
+
 说实在的，在文明国度里，再想不出比这位受困的旅人眼下所处更荒僻的角落了。纵是白天，地平线也仿佛无边无际，既望不见塔楼，也望不见城镇与农舍。到了夜里，寂静更是绝对，想象力便会凭空变出种种离奇、根本不可能有的声响——比如地球呼啸着掠过太空的声音，或是千万里格之外连绵不绝的鼓声与万千脚步的踏响。
 
-然而说来奇怪，很久很久以前，在风车初兴的远古年代，曾有位隐士磨坊主——他准是位货真价实的隐士——在费吕韦的最高点建起了这样一座磨坊，位置紧挨着两条道路的交汇处：一条从阿默斯福特和巴讷费尔德向东而来，另一条从阿塞尔往南而去，离两条路各约四分之一里格。那座风车为何偏偏建在那里，远离任何想磨谷子的农夫庄户人家；那位隐士磨坊主又是何许人，在成群的野鹅独占它作聚会之所以前住在里面——这些都说无从考证了。
+然而说来奇怪，很久很久以前，在风车初兴的远古年代，曾有位隐士磨坊主——他准是位货真价实的隐士——在费吕韦的最高点建起了这样一座磨坊，位置紧挨着两条道路的交汇处：一条从阿默斯福特和巴讷费尔德向东而来，另一条从阿塞尔往南而去，离两条路各约四分之一里格。那座风车为何偏偏建在那里，远离任何想磨谷子的农夫庄户人家；那位隐士磨坊主又是何许人，在成群的野鹅独占它作聚会之所以前住在里面——这些都无从考证了。
 
 如今它已片瓦无存；在这部信史即将讲述的那些事变过去一年之后，它也同样没留下任何痕迹——个中缘故，读者很快自会明白。可在公元 1624 年，它就矗立在那里：就在那个三月的寒夜，一名孤独的骑手在费吕韦迷了路，其后果非同小可——不仅关乎他自身，还关乎一位大人物——尼德兰联省共和国（the United Provinces）执政（Stadtholder）、拿骚亲王莫里斯（Maurice, Prince of Nassau），或许还关乎这个饱经忧患的国家整个未来的历史。
 
@@ -113,9 +115,10 @@ The mill was disused and uninhabited, had been for many years—a quarter of a c
 More ponderous, too, than ghoulish footsteps were the sounds of slow pacing up and down the floor of the millhouse, and of two voices, now raised to loud argument, now sunk to a mere cautious whisper.
 
 ===Chinese===
+
 如今，若有外乡人路过海尔德兰，向当地人打听，费吕韦荒原上那座磨坊（molen）还在不在干活、有没有人住，他准会得到这样的回答：那磨坊里可能住着的，只有地精和妖怪；那里就算还磨谷子，也只能是为了给魔鬼的晚餐烤面包。
 
-磨坊早已废弃无人，荒了许多年——恐怕有四分之一个世纪，或者更久——海尔德兰和乌得勒支的父老，个个都会言之凿凿地这样断言。然而就在 1624 年 3 月这个难忘的夜晚，费吕韦荒原上这座孤零零的古老公磨坊周围，却分明有人气——活人的气。从某些角度看去，木结构的缝隙里清晰地漏出细细的光线；房前屋后隐隐有人声与走动声；饱经风霜的壁板吱嘎作响，木料在某种比风更实在的压力下呻吟。不但如此，底下悬空平台的遮蔽处还拴着两匹马。马都备着鞍，笼头上挂着料袋，耆甲上搭着毯子；依我看，这一切迹象都明明白白地说明：这一回，磨坊里住的可不是虚无缥缈的鬼魂，而是有血有肉的活人。
+磨坊早已废弃无人，荒了许多年——恐怕有四分之一个世纪，或者更久——海尔德兰和乌得勒支的父老，个个都会言之凿凿地这样断言。然而就在 1624 年 3 月这个难忘的夜晚，费吕韦荒原上这座孤零零的古老磨坊周围，却分明有人气——活人的气。从某些角度看去，木结构的缝隙里清晰地漏出细细的光线；房前屋后隐隐有人声与走动声；饱经风霜的壁板吱嘎作响，木料在某种比风更实在的压力下呻吟。不但如此，底下悬空平台的遮蔽处还拴着两匹马。马都备着鞍，笼头上挂着料袋，耆甲上搭着毯子；依我看，这一切迹象都明明白白地说明：这一回，磨坊里住的可不是虚无缥缈的鬼魂，而是有血有肉的活人。
 
 而且，磨坊屋里传来缓缓踱步的声响，还有两个说话的声音，忽而高声争执，忽而又低下去，成了小心翼翼的耳语——这也比恶鬼的脚步声要沉实得多。
 
@@ -670,6 +673,7 @@ At sound of his friend’s voice, Stoutenburg dropped his arm. He turned on his 
 This paroxysm of uncontrolled fury did not, however, last longer than a moment or two; the next instant the lord of Stoutenburg, outwardly calm and cynical as before had resumed his haughty questionings, looked the awestruck philosopher up and down; and he, somewhat scared by the danger which he only appeared to have escaped through the timely intervention of the other gentleman, was marvelling indeed if he had better not take to his heels at once and run, and trust his safety and his life to the inhospitable wild, rather than in the company of this irascible noble lord.
 
 ===Chinese===
+
 「婚礼？」斯托滕贝格失声问道；在毕达哥拉斯看来，老爷那张枯槁的脸霎时泛出一种近乎死尸的青灰。「谁的婚礼，家伙？」他又较为平静地问。
 
 「就是我朋友第欧根尼的婚礼，回老爷的话，娶的是贝雷斯坦家的小姐（jongejuffrouw），他——」
@@ -678,7 +682,7 @@ This paroxysm of uncontrolled fury did not, however, last longer than a moment o
 
 一听见朋友的声音，斯托滕贝格便垂下了手臂。他倏地转过身去——无疑是羞于让这个外来的下人，看见自己那张被怒火扭歪的脸。
 
-不过，这场失控的狂怒只延续了一两瞬；转眼间，斯托滕贝格勋爵已恢复了先前外表的冷静与讥诮，重新摆出傲慢的盘问架势，把那吓呆了的哲人上上下下打量了一番；而哲人呢，方才那场灾祸，全亏另一位老爷及时出手才像是躲了过去，他心里实在捉摸：是不是干脆当场撒腿就跑，把身家性命托付给这片不肯留人的荒野更好，也强似留在这位暴脾气的贵老爷身边。
+不过，这场失控的狂怒只延续了一两瞬；转眼间，斯托滕贝格勋爵已恢复了先前外表的冷静与讥诮，重新摆出傲慢的盘问架势，把那吓呆了的哲人上上下下打量了一番；而哲人呢，方才那场灾祸，全亏另一位老爷及时出手才像是躲了过去，他心里实在琢磨：是不是干脆当场撒腿就跑，把身家性命托付给这片不肯留人的荒野更好，也强似留在这位暴脾气的贵老爷身边。
 
 ===Original===
 I think, if fact, that he would have fled the very next moment, but that my lord with one word kept him rooted to the spot.

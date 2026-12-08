@@ -114,7 +114,8 @@ A Cheater, and his punk; who now brought low, Leaving their narrow practice, wer
 Fortune, that favours fools, these two short hours, We wish away, both for your sakes and ours, Judging spectators; and desire, in place, To the author justice, to ourselves but grace. Our scene is London, ’cause we would make known, No country’s mirth is better than our own: No clime breeds better matter for your whore, Bawd, squire, impostor, many persons more, Whose manners, now called humours, feed the stage; And which have still been subject for the rage Or spleen of comic writers. Though this pen Did never aim to grieve, but better men; Howe’er the age he lives in doth endure The vices that she breeds, above their cure. But when the wholesome remedies are sweet, And in their working gain and profit meet, He hopes to find no spirit so much diseased, But will with such fair correctives be pleased: For here he doth not fear who can apply. If there be any that will sit so nigh Unto the stream, to look what it doth run, They shall find things, they’d think or wish were done; They are so natural follies, but so shown, As even the doers may see, and yet not own.
 
 ===Chinese===
-福耳图那偏爱愚人；这短短两小时，我们既为您、也为我们自己，愿把她打发走，明察的看客们；我们在此但求：还作者以公道，给我们自己只求开恩。我们的场景是伦敦，因为我们要叫人知道：没有哪国的欢乐胜过本国；没有哪方水土，能滋养出更好的素材，供您的娼妓、鸨母、纨绔、骗子，以及更多的各色人等之用——他们的风习，如今唤作「癖性」（humours），正是戏台的食粮；也向来是喜剧作家怒火与脾囊施展的对象。虽然这支笔从无意刺伤，要伤也只伤更坏的人；然而无论他身处的时代，如何纵容它自己生养、且已病入膏肓的种种恶习。但既然祛病的药剂甘甜，服下去又见效又得利，他希望世上找不到一个病得那样重的灵魂，竟会不欢喜这样体面的矫正之药：因为在此他不怕有谁真能对号入座。倘有人偏要坐得离这溪流那样近，看它究竟流淌些什么，他们自会看见一些自己想过或盼过的事；这些全是天生的蠢行，只是如此搬演出来，连行事者本人都看得见，却认不出是自家。
+
+福耳图那偏爱愚人；这短短两小时，我们既为您、也为我们自己，愿把她打发走，明察的看客们；我们在此但求：还作者以公道，给我们自己只求开恩。我们的场景是伦敦，因为我们要叫人知道：没有哪国的欢乐胜过本国；没有哪方水土，能滋养出更好的素材，供您的娼妓、鸨母、纨绔、骗子，以及更多的各色人等之用——他们的风习，如今唤作「癖性」（humours），正是戏台的食粮；也向来是喜剧作家怒火与脾囊施展的对象。虽然这支笔从无意叫人悲伤，而旨在使人向善；然而无论他身处的时代，如何纵容它自己生养、且已病入膏肓的种种恶习。但既然祛病的药剂甘甜，服下去又见效又得利，他希望世上找不到一个病得那样重的灵魂，竟会不欢喜这样体面的矫正之药：因为在此他不怕有谁真能对号入座。倘有人偏要坐得离这溪流那样近，看它究竟流淌些什么，他们自会看见一些自己想过或盼过的事；这些全是天生的蠢行，只是如此搬演出来，连行事者本人都看得见，却认不出是自家。
 
 ## Act I / 第一幕
 
@@ -378,11 +379,12 @@ A room in **Lovewit’s** house.
 **Dol Common**：*（Snatches **Face’s** sword.）* You’ll bring your head within a cockscomb, will you? And you, sir, with your menstrue— *（Dashes **Subtle’s** vial out of his hand.）* Gather it up.— ’Sdeath, you abominable pair of stinkards, Leave off your barking, and grow one again, Or, by the light that shines, I’ll cut your throats. I’ll not be made a prey unto the marshal, For ne’er a snarling dog-bolt of you both. Have you together cozened all this while, And all the world, and shall it now be said, You’ve made most courteous shift to cozen yourselves? *（To **Face**.）* You will accuse him! You will “bring him in Within the statute!” Who shall take your word? A whoreson, upstart, apocryphal Captain, Whom not a Puritan in Blackfriars will trust So much as for a feather: *（To **Subtle**.）* and you, too, Will give the cause, forsooth! You will insult, And claim a primacy in the divisions! You must be chief! As if you only had The powder to project with, and the work Were not begun out of equality? The venture tripartite? All things in common? Without priority? ’Sdeath! You perpetual curs, Fall to your couples again, and cozen kindly, And heartily, and lovingly, as you should, And lose not the beginning of a term, Or, by this hand, I shall grow factious too, And take my part, and quit you.
 
 ===Chinese===
+
 **多尔·康门**：哎呀我的天！咱们完蛋了，毁了！你们一点也不顾惜名声了吗？脑子哪儿去了？『上帝的』，也给我留几分体面，顾顾咱们这个共和邦——
 
 **费斯**：去你的，母猎狗！我要把这流氓你，送上巫术法令，亨利八世法令的 *tricesimo tertio*（第三十三条）：哼，说不定还要把你这脖子套进绞索，谁叫你洗金子、给金子修边儿。
 
-**多尔·康门**：*（一把抢下**费斯**的剑。）*你倒想把脑袋套进愚人帽，是不是？还有你，先生，抱着你的溶剂不放—— *（把**萨特尔**手里的药瓶打落。）*自己拣去吧。——『天杀的』，你们这对臭气熏天的宝贝，别再汪汪对咬了，重新合成一体；不然，凭着头顶照着的亮光，我割了你们的喉咙。我才不肯让警长把我也当赃物收了去，为了你们这两条谁也不稀罕的龇牙赖皮狗。你们合伙行骗这么久，骗遍了全世界，如今倒要叫人说，你们客客气气地演了出互相行骗的好戏？*（向**费斯**。）*你要告发他！你要“把他送进法令里去”！谁信你的话？一个婊子养的、暴发户、伪托诏书的队长，黑衣修士区连一个清教徒都不肯信他，连一根羽毛钱都不敢赊给他：*（向**萨特尔**。）*还有你，也要逞能，说穿了！也要摆威风，要在分赃上争首席！你非要当头儿不可！倒像只有你一个拿着可以投射的药粉，这事业不是从平等起头的？不是三股合伙的营生？不是一切共有？没有先后？『天杀的』，你们这对万年赖皮狗，赶紧各自归位，重修旧好，客客气气、亲亲热热、有情有义地骗下去，别耽误了这个开庭季的开张；不然，凭我这只手，我也要拉帮结派，自己站到一边去，跟你们算账。
+**多尔·康门**：*（一把抢下**费斯**的剑。）*你倒想把脑袋套进愚人帽，是不是？还有你，先生，抱着你的溶剂不放—— *（把**萨特尔**手里的药瓶打落。）*自己拣去吧。——『天杀的』，你们这对臭气熏天的宝贝，别再汪汪对咬了，重新合成一体；不然，凭着头顶照着的亮光，我割了你们的喉咙。我才不肯让警长把我也当赃物收了去，为了你们这两条谁也不稀罕的龇牙赖皮狗。你们合伙行骗这么久，骗遍了全世界，如今倒要叫人说，你们客客气气地演了出互相行骗的好戏？*（向**费斯**。）*你要告发他！你要「把他送进法令里去」！谁信你的话？一个婊子养的、暴发户、伪托诏书的队长，黑衣修士区连一个清教徒都不肯信他，连一根羽毛钱都不敢赊给他：*（向**萨特尔**。）*还有你，也要逞能，说穿了！也要摆威风，要在分赃上争首席！你非要当头儿不可！倒像只有你一个拿着可以投射的药粉，这事业不是从平等起头的？不是三股合伙的营生？不是一切共有？没有先后？『天杀的』，你们这对万年赖皮狗，赶紧各自归位，重修旧好，客客气气、亲亲热热、有情有义地骗下去，别耽误了这个开庭季的开张；不然，凭我这只手，我也要拉帮结派，自己站到一边去，跟你们算账。
 
 ===Original===
 **Face**：'Tis his fault; He ever murmurs, and objects his pains, And says, the weight of all lies upon him.
@@ -6488,6 +6490,7 @@ A room in the same.
 **Subtle**：’Tis well—away!
 
 ===Chinese===
+
 **多尔·康门**：让我抚一抚那颗头。「侄儿呀，你赢的要多，花的要多；送的要多，借出的也要多。」
 
 **萨特尔**：*（旁白。）*是，要多！可不是。——怎么还不谢娘娘的恩？
@@ -6500,7 +6503,7 @@ A room in the same.
 
 **萨特尔**：拿别针挑开一条血管，一礼拜只许它吸一回；在那之前，你不可看它。
 
-**多尔·康门****：**不可：还有，侄儿，一举一动，要配得上你出身的那支血统。
+**多尔·康门**：不可：还有，侄儿，一举一动，要配得上你出身的那支血统。
 
 **萨特尔**：娘娘还要你往后别再吃「羊毛袋」客栈的馅饼，别吃「匕首」客栈的麦片糊。
 

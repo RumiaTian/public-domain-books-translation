@@ -416,6 +416,7 @@ By twelve o’clock I was back at the inn door, clamoring to see the man that so
 I turn’d away, pondering. Two days on the road had put me sadly out of conceit with myself. For mile upon mile I trudged, dragging the horse after me by the bridle, till my arms felt as if coming from their sockets. I would have turn’d the brute loose, and thought myself well quit of him, had it not been for the saddle and bridle he carried.
 
 ===Chinese===
+
 不用说，我气得不轻：早餐时我把事情讲了七八分给那两位蜗牛主人听，他们那副心平气和的兴味也没有让我消气。但其中一位肯贱价把他的马让给我，我自认为在那低价里读出了同情。那是匹高大的黑畜生，腰力极足，我便从我已然缩水的几尼家底里掏钱，当即买了下来。十点钟我动身了，不走巴斯大道，而是照那位年轻小姐的忠告折向南方。我对她的主意，从此敬佩有加。
 
 到十二点钟，我已回到客栈门口，吵嚷着要见卖马的人——那马走出第二英里就彻底瘸了。
@@ -423,8 +424,6 @@ I turn’d away, pondering. Two days on the road had put me sadly out of conceit
 「哎呀我的爷！」店主嚷道，「那两位都走啦，走了一个半钟头了。不过半月之内他们还要再来；他们还打了赌，叫我专门留意您回不回来哩。」
 
 我转身走开，一路思量。两天的路途，已把我折腾得自惭形秽。我一英里接一英里地跋涉，缰绳拖着那畜生跟在后头，两条胳膊拽得像要从肩窝里脱出来。若不是它身上还驮着鞍子和辔头，我早把这畜生放了，还自认为甩脱得干净利落。
-
----
 
 ===Original===
 ’Twas about five in the evening, and I still laboring along, when, over the low hedge to my right, a man on a sorrel mare leap’d easily as a swallow, and alighted some ten paces or less in front of me; where he dismounted and stood barring my path. The muzzle of his pistol was in my face before I could lay hand to my own.

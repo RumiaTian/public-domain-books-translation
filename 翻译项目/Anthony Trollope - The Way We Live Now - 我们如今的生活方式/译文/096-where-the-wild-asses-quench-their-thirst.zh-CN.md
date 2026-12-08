@@ -85,7 +85,7 @@ One day, before the Whitstable marriage, when it was understood that the club wo
 「想必卡伯里也一样吧，」多利说。
 「才没有呢。我要是真喜欢她，早成了。只要我上心，早把她稳稳带去美国了。」这便是费利克斯爵士对此事的看法。
 「进吸烟室吧，多利，」尼德代尔低声道，「我这人什么都能忍，也尽量什么都忍；可老天作证，这厮实在太下作，我忍无可忍了。你我固然混账——可我看咱们还不至于像卡伯里这么没心没肺。」
-「我可不觉着自己半点没心没肺，」多利说，「谁对我好我就对谁好——甚至对好多对我不好的人我也照样好。下星期我大老远跑回卡弗沙姆去参加我姐姐的婚礼，尽管我恨透了那地方也恨透了婚礼，哪怕拉我去上绞刑架我也跟那位准姐夫说不出半句话。不过说起卡伯里，我倒赞成你。对他实在好不起来。」
+「我可不觉着自己半点没心没肺，」多利说，「谁对我好我就对谁好——甚至对好多对我不好的人我也照样好。下星期我大老远跑回卡弗舍姆去参加我姐姐的婚礼，尽管我恨透了那地方也恨透了婚礼，哪怕拉我去上绞刑架我也跟那位准姐夫说不出半句话。不过说起卡伯里，我倒赞成你。对他实在好不起来。」
 
 ===Original===
 
@@ -121,11 +121,8 @@ Sir Felix did not exactly quote the old song, probably having never heard the wo
 然而顶着这几位的冷眼，费利克斯爵士硬是把自己的餐桌凑到了他们近旁，吃饭时还夸夸其谈起自己日后的远大前程。他打算周游列国、见识世界。照他自己的说法，伦敦的繁华生活他早已玩了个遍，觉着不过索然无味。
 
 > 尘世百态我已历尽沧桑，
->
 > 寻欢作乐早已尝遍，
->
 > 纵情荒唐无度之中，
->
 > 阅尽半城风月。
 
 费利克斯爵士倒没真引用这首老歌，多半压根没听过这词儿。可他嘴里吹嘘的大意正是如此。他已打定主意去寻觅新天地，游遍世上已知的大半江山。
@@ -209,3 +206,23 @@ After a while Sir Felix followed them upstairs, and entered the room as though n
 There was another pause of a minute, and then Sir Felix left the room muttering something as to the stupidity of having no cards;﻿—and so brought to an end his connection with his associates of the Beargarden. From that time forth he was never more seen by them﻿—or, if seen, was never known.
 The other men remained there till well on into the night, although there was not the excitement of any special amusement to attract them. It was felt by them all that this was the end of the Beargarden, and, with a melancholy seriousness befitting the occasion, they whispered sad things in low voices, consoling themselves simply with tobacco. “I never felt so much like crying in my life,” said Dolly, as he asked for a glass of brandy-and-water at about midnight. “Good night, old fellows; goodbye. I’m going down to Caversham, and I shouldn’t wonder if I didn’t drown myself.”
 How Mr. Flatfleece went to law, and tried to sell the furniture, and threatened everybody, and at last singled out poor Dolly Longestaffe as his special victim; and how Dolly Longestaffe, by the aid of Mr. Squercum, utterly confounded Mr. Flatfleece, and brought that ingenious but unfortunate man, with his wife and small family, to absolute ruin, the reader will hardly expect to have told to him in detail in this chronicle.
+
+===Chinese===
+
+过了一会儿，费利克斯爵士也跟着上了楼，走进屋来，仿佛楼下压根没发生过什么不愉快。「咱们能凑一桌惠斯特牌局；——行不行？」他说道。
+
+「我看够呛，」尼德代尔说。
+
+「我不打，」勒普顿先生说。
+
+「屋里连一副牌也没有，」多利道。格拉斯洛勋爵连一个字都不屑搭理。费利克斯爵士叼着雪茄坐下来，其余几人则默默继续抽烟。
+
+「不知迈尔斯·格伦代尔如今怎么样了，」费利克斯爵士问道。可没人接茬，众人依旧沉默抽烟。「他欠我的钱，至今一个先令也没还。」还是鸦雀无声。「我看他也永远不会还了。」又是一阵停顿。「他是我这辈子见过最大的无赖，」费利克斯爵士说。
+
+「我就认识一个跟他一样大的，」格拉斯洛勋爵冷冷道——「至少一样下作。」
+
+屋里又静默了一分钟，随后费利克斯爵士嘴里嘟囔着连副牌都没有真够蠢的，转身走出了房间；——就此彻底断绝了与贝尔加登那帮旧友的往来。从此以后，他们再未见过他——即便撞见，也只当素不相识。
+
+其余几人一直待到深夜，尽管眼下并无任何特别的消遣能留住他们。众人都隐隐觉得，这便是贝尔加登俱乐部的末日了，于是怀着与此情此景相称的凄凉庄重，低声絮语着伤感的话，只拿烟草聊以自慰。「我这辈子从没像今晚这样想哭，」午夜时分，多利要了一杯白兰地兑水时说道。「晚安，老伙计们；再见。我要回卡弗舍姆去了，没准儿哪天就投河自尽了。」
+
+至于弗拉特弗利斯先生后来如何打官司、如何企图变卖家私、如何四处威胁众人，最终又如何单单盯上可怜的多利·朗斯托夫作为出气筒；以及多利·朗斯托夫如何在斯奎尔克姆先生的相助下，将弗拉特弗利斯先生打得一败涂地，令这位工于心计却时运不济的倒霉蛋连同妻小彻底倾家荡产——读者恐怕不会指望在这部纪事里再听我细说端详了。

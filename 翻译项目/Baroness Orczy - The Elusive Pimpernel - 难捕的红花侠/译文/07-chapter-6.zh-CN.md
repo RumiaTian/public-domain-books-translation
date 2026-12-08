@@ -26,7 +26,8 @@ Twice in a few weeks he had been over to France: every time he went she could no
 She loved Juliette for the dangers Percy had passed, for the anxieties she herself had endured; only today, in the midst of this beautiful sunshine, this joy of the earth, of summer and of the sky, she had suddenly felt a mad, overpowering anxiety, a deadly hatred of the wild adventurous life, which took him so often away from her side. His pleasant, bantering reply precluded her following up the subject, whilst the merry chatter of people round her warned her to keep her words and looks under control.
 
 ===Chinese===
-几个星期里，他已经两度渡海去了法兰西：他每去一次，她都无法确知此生还能不能再见他一面。她想不明白，法兰西的救国委员会怎会那样笨手笨脚，任那人人切齿的红花侠一次次从指缝里溜走。可她从不试图警告他，也从不求他别去。当他把保罗·德鲁莱德和朱丽叶特·马尔尼从法兰西带回来时，她打心底里为那对年轻人欢喜、骄傲——为的是*他*那条宝贵的性命，是*他*为他们豁出去的。
+
+几个星期里，他已经两度渡海去了法兰西：他每去一次，她都无法确知此生还能不能再见他一面。她想不明白，法兰西的公共安全委员会怎会那样笨手笨脚，任那人人切齿的猩红石榴红一次次从指缝里溜走。可她从不试图警告他，也从不求他别去。当他把保罗·德鲁莱德和朱丽叶特·马尔尼从法兰西带回来时，她打心底里为那对年轻人欢喜、骄傲——为的是*他*那条宝贵的性命，是*他*为他们豁出去的。
 
 她爱朱丽叶特，为着珀西闯过的那些危难，也为着自己熬过的那些悬心。只是今天，在这一片明媚的阳光里，在大地、夏日和晴空的欢愉之中，她忽然被一阵疯狂而不可抗拒的焦虑攫住，对那种屡屡把他从身边夺走的狂野冒险生涯，生出一种切齿的憎恨。他那句快活而打趣的回答堵得她没法再往下谈，四周人们的欢声笑语也提醒她管好自己的言语和神色。
 
@@ -222,11 +223,12 @@ Yet she tried to be kind and to be cordial, tried to hide that coldness in her m
 “Ah! then I know why your face from the first seemed familiar to me,” said Marguerite, this time with unaffected cordiality. “I must have applauded you many a time in the olden days. I am an ex-colleague, you know. My name was St. Just before I married, and I was of the Maison Molière.”
 
 ===Chinese===
+
 「敝姓康代伊——德西蕾·康代伊（Désirée Candeille），」法国女子答道。
 
 「康代伊？」玛格丽特顿时来了精神，「康代伊……莫不是……」
 
-「正是……杂耍剧院（the Variétés）的那一位。」
+「正是……瓦里埃泰剧院（the Variétés）的那一位。」
 
 「啊！那我就知道，为什么打一见面就觉得您面熟了，」玛格丽特说，这一回是不掺半分假的热络。「从前我一定为您鼓过不知多少回掌。说起来，咱们还是旧日同行呢。我出嫁前姓圣茹斯特（St. Just），是莫里哀之家（Maison Molière）的人。」
 
@@ -270,7 +272,8 @@ Yet she tried to be kind and to be cordial, tried to hide that coldness in her m
 “I don’t know why I should sadden you with my story,” rejoined Désirée Candeille after a slight pause, during which she seemed to be waging war against her own emotion. “It is not a very interesting one. Hundreds have suffered as I did. I had enemies in Paris. God knows how that happened. I had never harmed anyone, but someone must have hated me and must have wished me ill. Evil is so easily wrought in France these days. A denunciation﻿—a perquisition﻿—an accusation﻿—then the flight from Paris﻿ ﻿… the forged passports﻿ ﻿… the disguise﻿ ﻿… the bribe﻿ ﻿… the hardships﻿ ﻿… the squalid hiding places. Oh! I have gone through it all﻿ ﻿… tasted every kind of humiliation﻿ ﻿… endured every kind of insult.﻿ ﻿… Remember! that I was not a noble aristocrat﻿ ﻿… a Duchess or an impoverished Countess﻿ ﻿…” she added with marked bitterness, “or perhaps the English cavaliers whom the popular voice has called the League of the Scarlet Pimpernel would have taken some interest in me. I was only a poor actress and had to find my way out of France alone, or else perish on the guillotine.”
 
 ===Chinese===
-「我不明白，何必拿我的遭遇来惹您难过，」德西蕾·康代伊略停了停，又开口说道——那一小会儿工夫，她像是在同自己的情绪交战。「这故事也实在算不上动听。像我这样受苦的，成百上千。我在巴黎有仇家。天知道那是怎么结下的。我从不曾害过一个人，可总有谁恨着我、咒我遭殃。如今在法兰西，作恶实在太容易了。一封告密信——一场搜查——一纸罪名——接着便是逃出巴黎……伪造的护照……改扮的装束……行贿的钱……千辛万苦……藏身的龌龊角落。唉！这些我一样样全熬过来了……尝遍了种种羞辱……受尽了种种欺凌……您记住！我可不是什么高贵的世家……不是公爵夫人，也不是破了产的伯爵夫人……」她添上一句，怨愤之意分明，「否则，那些被众口传称红花侠同盟的英国骑士们，兴许还会把我放在心上。我不过是个可怜的女戏子，只好孤身一人想法子逃出法兰西，不然就死在断头台上。」
+
+「我不明白，何必拿我的遭遇来惹您难过，」德西蕾·康代伊略停了停，又开口说道——那一小会儿工夫，她像是在同自己的情绪交战。「这故事也实在算不上动听。像我这样受苦的，成百上千。我在巴黎有仇家。天知道那是怎么结下的。我从不曾害过一个人，可总有谁恨着我、咒我遭殃。如今在法兰西，作恶实在太容易了。一封告密信——一场搜查——一纸罪名——接着便是逃出巴黎……伪造的护照……改扮的装束……行贿的钱……千辛万苦……藏身的龌龊角落。唉！这些我一样样全熬过来了……尝遍了种种羞辱……受尽了种种欺凌……您记住！我可不是什么高贵的世家……不是公爵夫人，也不是破了产的伯爵夫人……」她添上一句，怨愤之意分明，「否则，那些被众口传称猩红石榴红同盟的英国骑士们，兴许还会把我放在心上。我不过是个可怜的女戏子，只好孤身一人想法子逃出法兰西，不然就死在断头台上。」
 
 ===Original===
 “I am so sorry!” said Marguerite simply.
@@ -300,7 +303,8 @@ Yet she tried to be kind and to be cordial, tried to hide that coldness in her m
 She had spoken with ever-increasing passion and vehemence. Marguerite, with eyes fixed into vacancy, seeing neither the speaker nor her surroundings, seeing only visions of those same poor wreckages of humanity, who had been goaded into thirst for blood, when their shrunken bodies should have been clamouring for healthy food﻿—Marguerite thus absorbed, had totally forgotten her earlier prejudices and now completely failed to note all that was unreal, stagy, theatrical, in the oratorical declamations of the ex-actress from the Variétés.
 
 ===Chinese===
-她这番话，说得越来越激昂、越来越恳切。玛格丽特双眼凝望虚空，说话的人也好，四周的陈设也好，她一概不见，眼前只浮动着那同样的一群群穷苦的、被糟践到底的人——他们干瘪的身躯本该声声哀求的是果腹的饭食，却被驱赶得嗜血成渴——玛格丽特这般出神，早把先前的成见忘了个干净，如今更是全然察觉不出，这位出自杂耍剧院的前女演员那演说般的慷慨陈词里，处处是虚假、做作、戏台子的腔调。
+
+她这番话，说得越来越激昂、越来越恳切。玛格丽特双眼凝望虚空，说话的人也好，四周的陈设也好，她一概不见，眼前只浮动着那同样的一群群穷苦的、被糟践到底的人——他们干瘪的身躯本该声声哀求的是果腹的饭食，却被驱赶得嗜血成渴——玛格丽特这般出神，早把先前的成见忘了个干净，如今更是全然察觉不出，这位出自瓦里埃泰剧院的前女演员那演说般的慷慨陈词里，处处是虚假、做作、戏台子的腔调。
 
 ===Original===
 Preeminently true and loyal herself in spite of the many deceptions and treacheries which she had witnessed in her life, she never looked for falsehood or for cant in others. Even now she only saw before her a woman who had been wrongfully persecuted, who had suffered and had forgiven those who had caused her to suffer. She bitterly accused herself for her original mistrust of this noble-hearted, unselfish woman, who was content to tramp around in an alien country, bartering her talents for a few coins, in order that some of those, who were the originators of her sorrows, might have bread to eat and a bed in which to sleep.

@@ -34,7 +34,8 @@ Our first impression had been one of monotony, but we soon found that the grey p
 There was one peculiarity of the ocean depths which impresses itself upon the observer. There is, as I have said, a constant cold light rising up from the slow phosphorescent decay of the great masses of organic matter. But above, all is black as night. The effect is that of a dim winter day, with a heavy black thundercloud lying low above the earth. Out of this black canopy there falls slowly an incessant snowstorm of tiny white flakes, which glimmer against the sombre background. These are the shells of sea snails and other small creatures who live and die in the five miles of water which separate us from the surface, and though many of these are dissolved as they fall and add to the lime salts in the ocean, the rest go in the course of ages to form that deposit which had entombed the great city in the upper part of which we now dwelt.
 
 ===Chinese===
-深海有一处特征，令观察者印象格外深刻。如我所说，大量有机物质缓慢的磷光腐解，不断散发出一股清冷的辉光，自下而上升起。可在上方，却是一片漆黑如夜。这番景象，恍如一个阴沉的冬日，头顶低低地压着一团浓黑的雷雨云。从这片黑色的穹盖之下，缓缓飘落着一场无休无止的"雪花"——细小的白色薄片，在昏暗的背景中隐隐闪烁。这些都是海蜗牛及其他小生物的壳，它们在那隔开我们与海面的五英里厚的水层中生生死死；其中许多在飘落途中便已溶解，汇入海洋的石灰盐类，而余下的那些，则在漫长的岁月中堆积成那层沉积物——正是这层沉积物，把那座伟大的城市埋葬了，而我们现在便住在这城市的上部。
+
+深海有一处特征，令观察者印象格外深刻。如我所说，大量有机物质缓慢的磷光腐解，不断散发出一股清冷的辉光，自下而上升起。可在上方，却是一片漆黑如夜。这番景象，恍如一个阴沉的冬日，头顶低低地压着一团浓黑的雷雨云。从这片黑色的穹盖之下，缓缓飘落着一场无休无止的「雪花」——细小的白色薄片，在昏暗的背景中隐隐闪烁。这些都是海蜗牛及其他小生物的壳，它们在那隔开我们与海面的五英里厚的水层中生生死死；其中许多在飘落途中便已溶解，汇入海洋的石灰盐类，而余下的那些，则在漫长的岁月中堆积成那层沉积物——正是这层沉积物，把那座伟大的城市埋葬了，而我们现在便住在这城市的上部。
 
 ===Original===
 Leaving our last link with earth beneath us, we pushed on into the gloom of the submarine world and soon we were met by a completely new development. A moving patch appeared in front of us, which broke up as we approached it into a crowd of men, each in his vitrine envelope, who were dragging behind them broad sledges heaped with coal. It was heavy work, and the poor devils were bending and straining, tugging hard at the sharkskin ropes which served as traces. With each gang of men there was one who appeared to be in authority, and it interested us to see that the leaders and the workers were clearly of a different race. The latter were tall men, fair, with blue eyes and powerful bodies. The others were, as already described, dark and almost negroid, with squat, broad frames. We could not inquire into the mystery at that moment, but the impression was left upon my mind that the one race represented the hereditary slaves of the other, and Maracot was of the opinion that they may have been the descendants of those Greek prisoners whose goddess we had seen in the Temple.
@@ -94,7 +95,8 @@ Our adventures were not quite over, for there was one more which was as alarming
 A few days—as we reckon time—after the occasion when we had given the community a cinema view of our own proceedings, we were present at a very much more solemn and august exhibition of the same sort, which gave us in a clear and wonderful way the past history of this remarkable people. I cannot flatter myself that it was given entirely on our behalf, for I rather think that the events were publicly rehearsed from time to time in order to carry on the record, and that the part to which we were admitted was only some intermezzo of a long religious ceremony. However that may be, I will describe it exactly as it occurred.
 
 ===Chinese===
-在我们把自身的经历以"电影"的方式放给全族人看的那一回之后——以我们计算时日的方式来说——过了几天，我们又出席了一场同类的放映，但它要庄严隆重得多，以一种清晰而奇妙的方式，向我们展示了这个非凡民族以往的兴衰史。我不敢自夸这场放映是完全为我们而设的，倒不如说，那些事件是被定期地当众重演，以延续族中的记载，而我们获准观看的那一段，不过是一场漫长宗教仪式中的某个插曲。不论究竟如何，我还是把它当时的原貌如实描述一番。
+
+在我们把自身的经历以「电影」的方式放给全族人看的那一回之后——以我们计算时日的方式来说——过了几天，我们又出席了一场同类的放映，但它要庄严隆重得多，以一种清晰而奇妙的方式，向我们展示了这个非凡民族以往的兴衰史。我不敢自夸这场放映是完全为我们而设的，倒不如说，那些事件是被定期地当众重演，以延续族中的记载，而我们获准观看的那一段，不过是一场漫长宗教仪式中的某个插曲。不论究竟如何，我还是把它当时的原貌如实描述一番。
 
 ===Original===
 We were led to the same great hall or theatre where Dr. Maracot had thrown our own adventures upon the screen. There the whole community was assembled, and we were given, as before, places of honour in front of the great luminous screen. Then, after a long song, which may have been some sort of patriotic chant, a very old white-haired man, the historian or chronicler of the nation, advanced amid much applause to the focus point and threw upon the bright surface before him a series of pictures to represent the rise and fall of his own people. I wish I could convey to you their vividness and drama. My two companions and I lost all sense of time and place, so absorbed were we in the contemplation, while the audience was moved to its depths and groaned or wept as the tragedy unfolded, which depicted the ruin of their fatherland, the destruction of their race.
@@ -156,12 +158,13 @@ Only one point had remained undecided, and that was the length of time since the
 “Thus,” he concluded—and I pass the claim on to you—“we have extended the horizon of ascertained human history as no men have ever done since history began.”
 
 ===Chinese===
+
 唯有最后一个疑问尚未尘埃落定，那便是：自那场浩劫发生以来，究竟过去了多少岁月。马拉科特博士想出了一个粗略估算的法子。在那座大建筑的众多附属厅堂里，有一间巨大的地下室，是历代首领的葬身之所。如同在埃及和尤卡坦（Yucatan）一样，此处也盛行木乃伊防腐之俗，墙壁的壁龛里，一排排这类阴森的往昔遗骸，望不到尽头。曼达自豪地指着顺序中的下一格，让我们明白，那是特意为他自己预留的。
 
-"倘若你取欧洲各国国王的平均值，"马拉科特以他最地道的学者口吻说道，"便会发现，每一百年总在五位以上。这里我们不妨也取这个数。我们谈不上科学上的精确，但总能得出一个近似值。我点过那些木乃伊，整整四百具。"
+「倘若你取欧洲各国国王的平均值，」马拉科特以他最地道的学者口吻说道，「便会发现，每一百年总在五位以上。这里我们不妨也取这个数。我们谈不上科学上的精确，但总能得出一个近似值。我点过那些木乃伊，整整四百具。」
 
-"那么便是八千年了？"
+「那么便是八千年了？」
 
-"正是。这与柏拉图（Plato）的估计，在某种程度上也不谋而合。这件事无疑发生在埃及有文字记载之前，而埃及的文字记载，从今日算起，可上溯六七千年。是的，我想我们可以说：我们的眼睛，亲眼看见了一场至少发生在八千年前的悲剧的重演。当然，要建立起像我们所见其痕迹的那样一种文明，其本身就必然已耗费了数千年之久。"
+「正是。这与柏拉图（Plato）的估计，在某种程度上也不谋而合。这件事无疑发生在埃及有文字记载之前，而埃及的文字记载，从今日算起，可上溯六七千年。是的，我想我们可以说：我们的眼睛，亲眼看见了一场至少发生在八千年前的悲剧的重演。当然，要建立起像我们所见其痕迹的那样一种文明，其本身就必然已耗费了数千年之久。」
 
-"如此一来，"他总结道——而我把这一番论断也转赠于你——"我们便把已确证的人类历史的疆界，扩展到了自有历史以来无人曾及的地步。"
+「如此一来，」他总结道——而我把这一番论断也转赠于你——「我们便把已确证的人类历史的疆界，扩展到了自有历史以来无人曾及的地步。」

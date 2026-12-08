@@ -102,9 +102,8 @@ It follows then that Literature, being by its nature personal, must be by its na
 Or take a critic﻿—a literary critic﻿—such as Samuel Johnson, of whom we are used to think as of a man artificial in phrase and pedantic in judgment. He lives, and why? Because, if you test his criticism, he never saw literature but as a part of life, nor would allow in literature what was false to life, as he saw it. He could be wrongheaded, perverse; could damn Milton because he hated Milton’s politics; on any question of passion or prejudice could make injustice his daily food. But he could not, even in a friend’s epitaph, let pass a phrase (however well turned) which struck him as empty of life or false to it. All Boswell testifies to this: and this is why Samuel Johnson survives.
 
 ===Chinese===
-或者举一位批评家——一位文学批评家——比如塞缪尔·约翰逊（Samuel Johnson）：我们惯于把他想成一个措辞造作、判断迂腐的人。他至今活着，为什么？因为你们一旦检验他的批评，便会发现他从来不曾把文学看作别的，只看作生命的一部分；凡是他眼中虚假失真的东西，他一概不容其存在于文学之中。他可以执拗，可以乖张；可以因为憎恶弥尔顿（Milton）的政治而贬斥弥尔顿；在任何一个牵动激情或偏见的问题上，可以把不公当作日常的食粮。但即便是在一位朋友的墓志铭里，他也无法放过一个在他看来空洞无生命或虚假失真的句子——无论那句子雕琢得多么漂亮。鲍斯韦尔（Boswell）的全部记载都可为此作证：而这，正是塞缪尔·约翰逊至今犹存的原因。
 
----
+或者举一位批评家——一位文学批评家——比如塞缪尔·约翰逊（Samuel Johnson）：我们惯于把他想成一个措辞造作、判断迂腐的人。他至今活着，为什么？因为你们一旦检验他的批评，便会发现他从来不曾把文学看作别的，只看作生命的一部分；凡是他眼中虚假失真的东西，他一概不容其存在于文学之中。他可以执拗，可以乖张；可以因为憎恶弥尔顿（Milton）的政治而贬斥弥尔顿；在任何一个牵动激情或偏见的问题上，可以把不公当作日常的食粮。但即便是在一位朋友的墓志铭里，他也无法放过一个在他看来空洞无生命或虚假失真的句子——无论那句子雕琢得多么漂亮。鲍斯韦尔（Boswell）的全部记载都可为此作证：而这，正是塞缪尔·约翰逊至今犹存的原因。
 
 ===Original===
 Now let me carry this contention﻿—that all Literature is personal and therefore various﻿—into a field much exploited by the pedant, and fenced about with many notice-boards and public warnings. “*Neologisms not allowed here*,” “*All persons using slang, or trespassing in pursuit of originality.﻿ ﻿…*”
@@ -296,9 +295,8 @@ For﻿—believe me, Gentlemen﻿—so far as Handel stands above Chopin, as Vel
 Mention of these great masculine “objective” writers brings me to my last word: which is, “Steep yourselves in *them*: habitually bring all to the test of *them*: for while you cannot escape the fate of all style, which is to be personal, the more of catholic manhood you inherit from those great loins the more you will assuredly beget.”
 
 ===Chinese===
-提到这些阳刚的「客观」作家，便把我引到最后的一句话上，那就是：「浸淫于*他们*之中：习惯成自然地把一切拿到*他们*面前去检验：因为你们既逃不脱一切风格共同的命运——个人化——那么，你们从那些伟大的腰胯所承继到的普世男子气概越多，你们所确然诞育的也就越多。」
 
----
+提到这些阳刚的「客观」作家，便把我引到最后的一句话上，那就是：「浸淫于*他们*之中：习惯成自然地把一切拿到*他们*面前去检验：因为你们既逃不脱一切风格共同的命运——个人化——那么，你们从那些伟大的腰胯所承继到的普世男子气概越多，你们所确然诞育的也就越多。」
 
 ===Original===
 This then is Style. As technically manifested in Literature it is the power to touch with ease, grace, precision, any note in the gamut of human thought or emotion.

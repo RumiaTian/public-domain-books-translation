@@ -58,8 +58,9 @@ During this fight we were in the houses about the Calle de Palomar, firing upon 
 In this way the convent of Las Mónicas passed into the hands of the French.
 
 ===Chinese===
+
 这场战斗进行的时候，我们正在帕洛马尔街一带的房屋里，朝奉命强攻修道院的法军分队射击。战斗尚未结束，我们便得知拉斯莫尼卡斯已再无守住的指望。同我们在一起的唐·何塞·德·蒙特里亚本人也亲口承认了这一点。
 
-“韦斯卡的义勇军打得不算差，”他说，“谁都知道他们是好样的。眼下咱们得赶紧着守右边这些房子。我看那边怕是一个人也不剩了。瞧，比利亚坎普一个人过去了。那不就是门迭塔（Mendieta）、保罗（Paul）、贝内迪克托（Benedicto）和奥利瓦（Oliva）吗？走吧。我看那地方当真一个人也不剩了。”
+「韦斯卡的义勇军打得不算差，」他说，「谁都知道他们是好样的。眼下咱们得赶紧着守右边这些房子。我看那边怕是一个人也不剩了。瞧，比利亚坎普一个人过去了。那不就是门迭塔（Mendieta）、保罗（Paul）、贝内迪克托（Benedicto）和奥利瓦（Oliva）吗？走吧。我看那地方当真一个人也不剩了。」
 
 就这样，拉斯莫尼卡斯修道院落入了法军之手。

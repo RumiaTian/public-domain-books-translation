@@ -1,4 +1,4 @@
-## XVII The Release of Prince Eugen / XVII 营救欧根王子
+## XVII The Release of Prince Eugen / XVII 欧根王子获释
 
 ===Original===
 
@@ -78,7 +78,7 @@ The cellar steps were happily not difficult to discover, for in moving a pace ba
 
 “不。她会留下。她绝不敢走。咱们去找地窖的阶梯。”
 
-所幸地窖的阶梯不难找：阿里贝尔特王子朝后退了一步，险些一头栽到梯底。
+所幸地窖的阶梯不难找：阿里贝尔特王子朝后退了一步，险些一头栽到梯底。提灯照出，阶梯是盘旋弯曲着建的。
 
 ===Original===
 

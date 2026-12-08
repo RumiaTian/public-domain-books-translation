@@ -8,11 +8,12 @@ Personally, I think that this failure of documents is to be lamented. The four p
 But, after all, I cannot be confident that he would get off so easily. Certainly he did not repeat the adventure of Little Russell Row, nor, so far as I am aware, did he address anyone besides his old schoolmaster in a Rabelaisian epistle. There are certain acts of lunacy which are like certain acts of heroism: they are hardly to be achieved twice by the same men.
 
 ===Chinese===
+
 说来不幸——或者说有幸：这全凭读者的趣味去裁断——随着伦敦之行这桩插曲，安布罗斯·梅里克（Ambrose Meyrick）生平的全部详尽材料至此告终。所能依凭的，只剩零星见闻的残片、散佚的短札与随笔；梅里克其余的生平，只能留存在朦胧而略带传说色彩的轮廓之中。
 
-就我个人而言，我以为文献的这一缺憾殊为可叹。前面四章主要写的是少年时代，因而写满了形形色色的蠢事。人们不禁要像可怜的内莉（Nelly）当年那样纳闷：这孩子的脑袋是否还清醒。倘若我们掌握他成年以后更充实的材料，或许就能把他一笔打发，断定他是个十足的怪人，但总的说来存心良善。
+就我个人而言，我以为文献的这一缺憾殊为可叹。前面四部主要写的是少年时代，因而写满了形形色色的蠢事。人们不禁要像可怜的内莉（Nelly）当年那样纳闷：这孩子的脑袋是否还清醒。倘若我们掌握他成年以后更充实的材料，或许就能把他一笔打发，断定他是个十足的怪人，但总的说来存心良善。
 
-然而说到底，我可不敢担保他便能这样轻易过关。诚然，他没有重演小拉塞尔街（Little Russell Row）的那桩奇遇；据我所知，除了致他旧日的业师，他也不曾再以拉伯雷式的书信惊扰第二个人。但癫狂之举自有若干种，恰如英雄壮举自有若干种：同一个人极难把它们做上第二遍。
+然而说到底，我可不敢担保他便能这样轻易过关。诚然，他没有重演小罗素巷（Little Russell Row）的那桩奇遇；据我所知，除了致他旧日的业师，他也不曾再以拉伯雷式的书信惊扰第二个人。但癫狂之举自有若干种，恰如英雄壮举自有若干种：同一个人极难把它们做上第二遍。
 
 ===Original===
 But Meyrick continued to do odd things. He became a strolling player instead of becoming a scholar of Balliol. If he had proceeded to the University, he would have encountered the formative and salutary influence of Jowett. He wandered up and down the country for two or three years with the actors, and writes the following apostrophe to the memory of his old company.
@@ -50,8 +51,9 @@ And after he had hung on the tree some hours, the infidels, enraged, as it is sa
 It was in this manner that Ambrose Meyrick gained Red Martyrdom and achieved the most glorious Quest and Adventure of the Sangraal.
 
 ===Chinese===
+
 一名躲过了那帮匪徒的本地基督徒事后讲述：他如何亲眼看见「那位外乡人安布罗修」被押解出来；那些人又如何把受钉者的圣像捧到他面前，要他唾弃它、用脚把它践踏。但他怀着极大的喜乐、忏悔与虔诚，亲吻了圣像。于是他们把他抬到村外一棵树下，把他钉在了树上。
 
 他在树上悬挂数个时辰之后，那些不信者——据说是被他脸上闪耀的极乐之光所激怒——用长矛把他杀害了。
 
-安布罗斯·梅里克便这样获得了红色殉道（Red Martyrdom），成就了圣格拉尔寻求（the Quest of the Sangraal）之中最光荣的寻求与历险。
+安布罗斯·梅里克便这样获得了红色殉道（Red Martyrdom），成就了圣格拉尔（the Sangraal）最光荣的寻求与历险。

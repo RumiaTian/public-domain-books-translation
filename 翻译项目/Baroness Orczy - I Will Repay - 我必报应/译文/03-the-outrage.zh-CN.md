@@ -12,13 +12,14 @@ Yet Déroulède was allowed to go his own way. Marat once said of him: “Il n�
 And he had said that Déroulède was not dangerous. Not dangerous to Republicanism, to liberty, to that downward, levelling process, the tearing down of old traditions, and the annihilation of past pretensions.
 
 ===Chinese===
+
 要说清德鲁莱德（Déroulède）公民为何竟如此深得人心，实在不是件容易事。而要说清他何以能置身于种种控诉之外，就更加困难了——那时控诉正以一日数十起的速度进行着，忽而冲着温和的吉伦特派，忽而冲着狂热的山岳派，直到整个法兰西变成一座巨大的监狱，每天向断头台输送食粮。
 
 但德鲁莱德始终安然无恙。就连梅尔兰（Merlin）的《嫌疑犯法令》至今也未能碰他分毫。去年七月，马拉（Marat）遇刺，把整整一批殉葬者送上了断头台——从要为夏洛特·科黛（Charlotte Corday）塑像、并题上「比布鲁图斯更伟大」字样的亚当·卢克斯（Adam Lux），到主张把她当众拷打、绑上火刑柱烧死以惩其罪的沙利耶（Charlier）——唯独德鲁莱德一言不发，而人们也容许他保持沉默。
 
 那是这场沸腾的革命最沸腾的时刻。没有人知道早晨出门时，自己的脑袋傍晚是否还安在自己的肩上，还是会被刽子手桑松公民（Citizen Samson）高高举起，供巴黎的无套裤汉（sansculottes）们围观。
 
-然而德鲁莱德却被容许自行其是。马拉曾这样说过他：「Il n’est pas dangereux.」（他并不危险。）这句话被大家接了过去。在国民公会（National Convention）里，马拉仍被视为自由的伟大旗手，一个为自己的信念走向极端的殉道者——走向污秽与肮脏，走向把人往下拉平、拉到人类最低贱类型的那条路。他的语录仍被人珍藏：连吉伦特派也不敢攻击他的身后名。死了的马拉，比他活着的模样更有力量。
+然而德鲁莱德却被容许自行其是。马拉曾这样说过他：「Il n'est pas dangereux.」（他并不危险。）这句话被大家接了过去。在国民公会（National Convention）里，马拉仍被视为自由的伟大旗手，一个为自己的信念走向极端的殉道者——走向污秽与肮脏，走向把人往下拉平、拉到人类最低贱类型的那条路。他的语录仍被人珍藏：连吉伦特派也不敢攻击他的身后名。死了的马拉，比他活着的模样更有力量。
 
 而他说过，德鲁莱德并不危险。对共和主义不危险，对自由不危险，对那场向下的、拉平一切的过程——对旧传统的摧毁、对昔日僭望的泯灭——都不危险。
 
@@ -68,11 +69,12 @@ And they jeered at any passerby less filthy, less degraded than themselves.
 And the afternoons were very lively. There was always plenty to see: first and foremost, the long procession of tumbrils, winding its way from the prisons to the Place de la Révolution. The forty-four thousand sections of the Committee of Public Safety sent their quota, each in their turn, to the guillotine.
 
 ===Chinese===
+
 聚在街角闲话的那些披头散发的老年悍妇，如今几乎已不配称作女人了。破烂的衬裙，油腻的红头巾，污渍斑斑的破衬衫——自由竟把法兰西的女儿们带到了这般污秽与耻辱的境地。
 
 而只要有个过路人比她们干净些、体面些，她们便要奚落一番。
 
-「Ah! *voyons l’aristo!*」（啊！瞧那个贵族！）每当一个衣着体面的男人、或一个帽子围裙还算齐整的女人匆匆走过这条街，她们就这样叫喊。
+「Ah! *voyons l'aristo!*」（啊！瞧那个贵族！）每当一个衣着体面的男人、或一个帽子围裙还算齐整的女人匆匆走过这条街，她们就这样叫喊。
 
 下午总是很热闹，有的是可看的：头一样，便是那从各座监狱蜿蜒驶向革命广场（Place de la Révolution）的长长死囚车（tumbril）队。救国委员会（Committee of Public Safety）治下的四万四千个分区，轮番把自己的一份送上断头台。
 
@@ -86,13 +88,14 @@ Aristocrats were getting scarce, so it was now the turn of deputies of the Natio
 They had revolutionised the Calendar: the Citizen-Deputies, and every good citizen of France, called this 19th day of August 1793 the 2nd Fructidor of the year I of the New Era.
 
 ===Chinese===
+
 曾几何时，死囚车上坐的是王室的贵妇与老爷，前贵族（ci-devant）的公爵与公主，法兰西各郡的贵族；如今这份存货也快耗尽了。可怜的王后玛丽·安托瓦内特（Marie Antoinette）还带着儿子和女儿在坦普尔监狱（the Temple）里煎熬。伊丽莎白夫人（Madame Elisabeth）还被容许安静地做她的祷告，但前贵族的公爵伯爵已日渐稀少：没丧命于桑松公民手下的，都在德意志或英格兰操起了营生。
 
 有改行做木匠、开客栈、当理发师的贵族。法兰西最显赫的姓氏，在伦敦和汉堡藏在了店铺招牌底下。不少人能活下来，靠的是那位神秘的红花侠（The Scarlet Pimpernel）——那个不知名的英格兰人，从公诉人坦维尔（Tinville）的魔爪里救走了一批批死囚，还让碰了钉子的肖夫兰先生（M. Chauvelin）灰溜溜地回了法国。
 
 贵族越来越稀缺了，如今轮到了国民公会的议员们，轮到了文人、学者、艺术家，轮到一年前把别人送上断头台的人，轮到为无政府状态及其恐怖统治（Reign of Terror）辩护得最起劲的人。
 
-他们连历法也革命了：公会议员（Citizen-Deputy）们，以及法兰西的每一位好公民，都把这一天（1793-08-19）叫做新纪元元年果月（Fructidor）二日。
+他们连历法也革命了：公会议员（Citizen-Deputy）们，以及法兰西的每一位好公民，都把一七九三年八月十九日这一天叫作新纪元元年果月（Fructidor）二日。
 
 ===Original===
 At six o’clock on that afternoon a young girl suddenly turned the angle of the Rue Ecole de Médecine, and after looking quickly to the right and left she began deliberately walking along the narrow street.
@@ -212,9 +215,10 @@ This outrage seemed to be the signal for the breaking down of the final barriers
 The girl’s dainty white neck, her clear skin, the refined contour of shoulders and bust, seemed to have aroused the deadliest lust of hate in these wretched creatures, rendered bestial by famine and squalor.
 
 ===Chinese===
+
 暑热和白兰地进一步搅浑了这群法国公民的头脑；每双眼睛里都闪着仇恨。暴行迫在眉睫。姑娘似乎明白这一点，却依旧挑衅地、镇定自若地一步步退上台阶，袭击者们紧紧跟在后面。
 
-「那就让那小玩意儿见鬼去吧！」一个干瘦憔悴的女人恶狠狠地喊道，猛地一把抓住姑娘的头巾，带着讥讽而得胜的大笑，把它从她胸口扯了下来。
+「那就把那小玩意儿拿去当了吧！」一个干瘦憔悴的女人恶狠狠地喊道，猛地一把抓住姑娘的头巾，带着讥讽而得胜的大笑，把它从她胸口扯了下来。
 
 这一暴行仿佛是一个信号，从此连寻常的体面本该筑起的最后一道防线也崩溃了。那语言，那谩骂，是任何史官都无法记录下来的。
 

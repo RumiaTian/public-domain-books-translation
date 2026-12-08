@@ -1,4 +1,4 @@
-## I Riceyman Steps / 一 赖斯曼台阶
+## I Riceyman Steps / 一 莱斯门台阶
 ===Original===
 
 On an autumn afternoon of 1919 a hatless man with a slight limp might have been observed ascending the gentle, broad acclivity of Riceyman Steps, which lead from King’s Cross Road up to Riceyman Square, in the great metropolitan industrial district of Clerkenwell. He was rather less than stout and rather more than slim. His thin hair had begun to turn from black to grey, but his complexion was still fairly good, and the rich, very red lips, under a small greyish moustache and over a short, pointed beard, were quite remarkable in their suggestion of vitality. The brown eyes seemed a little small; they peered at near objects. As to his age, an experienced and cautious observer of mankind, without previous knowledge of this man, would have said no more than that he must be past forty. The man himself was certainly entitled to say that he was in the prime of life. He wore a neat dark-grey suit, which must have been carefully folded at nights, a low, white, starched collar, and a “made” black tie that completely hid the shirtfront; the shirt-cuffs could not be seen. He was shod in old, black leather slippers, well polished. He gave an appearance of quiet, intelligent, refined and kindly prosperity; and in his little eyes shone the varying lights of emotional sensitiveness.
@@ -8,10 +8,10 @@ Below him and straight in front he saw a cobbled section of King’s Cross Road�
 
 ===Chinese===
 
-1919年一个秋日的午后，人们或许会看见一个不戴帽子、微微瘸腿的男人，正沿着赖斯曼台阶平缓宽阔的坡道往上走——这台阶从国王十字路通向赖斯曼广场，在克勒肯维尔这个大都会工业区里。他不算胖，也谈不上瘦。稀薄的头发已开始由黑转灰，但气色还相当好，灰白的小髭下面、尖尖的短须上面，那两片丰厚、极红的嘴唇，透出生命力，相当惹眼。棕色的眼睛似乎有点小；看近处的东西时眯缝着。至于年龄，一位老练而谨慎的观人者，若对这人毫无了解，至多只会说他必已过四十。这男人自己当然有权说自己正当盛年。他穿一身整洁的深灰西装——夜里必定仔细叠过，低领白色浆硬领，一条打的黑领带把衬衫前襟完全遮住；衬衫袖口看不见。脚上是一双擦得锃亮的旧黑皮便鞋。他显出一种安静、聪明、文雅而和气的富足气派；小小的眼睛里闪烁着情感敏锐的多变光芒。
-赖斯曼台阶共二十级，由一个半台分成两级十级。这男人在半台上停下，转过身来，一副没事人似的随意神气，然而这神气没有完全藏住一个明确的目的。多疑而愤世的窥视者，阴阴地盯着他的动作，会想：「这家伙图什么？」
+1919年一个秋日的午后，人们或许会看见一个不戴帽子、微微瘸腿的男人，正沿着莱斯门台阶平缓宽阔的坡道往上走——这台阶从国王十字路通向莱斯门广场，在克拉肯韦尔这个大都会工业区里。他不算胖，也谈不上瘦。稀薄的头发已开始由黑转灰，但气色还相当好，灰白的小髭下面、尖尖的短须上面，那两片丰厚、极红的嘴唇，透出生命力，相当惹眼。棕色的眼睛似乎有点小；看近处的东西时眯缝着。至于年龄，一位老练而谨慎的观人者，若对这人毫无了解，至多只会说他必已过四十。这男人自己当然有权说自己正当盛年。他穿一身整洁的深灰西装——夜里必定仔细叠过，低领白色浆硬领，一条打好的黑领带把衬衫前襟完全遮住；衬衫袖口看不见。脚上是一双擦得锃亮的旧黑皮便鞋。他显出一种安静、聪明、文雅而和气的富足气派；小小的眼睛里闪烁着情感敏锐的多变光芒。
+莱斯门台阶共二十级，由一个半台分成两段，每段十级。这男人在半台上停下，转过身来，一副没事人似的随意神气，然而这神气没有完全藏住一个明确的目的。多疑而愤世的窥视者，阴阴地盯着他的动作，会想：「这家伙图什么？」
 一个对陌生女人起了兴致的男人，会获得马的一种属性——能同时朝两个方向看。这男人能，也确实同时朝两个方向看着。
-在他下方、正前方，他看见国王十字路的一段石板路——一个噪音、烟尘与污垢的地狱，伦敦郡的有轨电车、卡车和重型马拉货车川流南北，铁与铁、铁与花岗岩的轰鸣与摩擦汇成巨大的锿锵，就在毫无防御的居民的卧室窗下。
+在他下方、正前方，他看见国王十字路的一段石板路——一个噪音、烟尘与污垢的地狱，伦敦郡的有轨电车、卡车和重型马拉货车川流南北，铁与铁、铁与花岗岩的轰鸣与摩擦汇成巨大的铿锵，就在毫无防御的居民的卧室窗下。
 
 ===Original===
 
@@ -20,8 +20,8 @@ While gazing full at the spectacle of King’s Cross Road the man on the steps p
 
 ===Chinese===
 
-马路对面，右边显眼的是内尔·格温酒馆（Nell Gwynn Tavern），红色，庞大，坐落在内尔那座更庞大的府郎旧址上，张贴着买果香葡萄牙酒和参加工人集会的印刷劝谕；左边显眼的是红色的罗顿宿夜所，其巨大甚至超过内尔那座消失了的府郎，分隔成成百上千个干净小间，以几枚铜板一晚的价格接待失败者和无用之人，铁立面上展示着一份承诺公布赛马赢家名单的报纸。离这个能两处看的男人更近处，是一小块空地（车辆不得入内），官定名称就含在「赖斯曼台阶」里。空地南角是一家二手书铺，北角是一座废弃朽败的布道堂；两者都紧贴国王十字路。然后，两侧各是几幢窗帘拉得严严实实的私宅，和另外一家铺子——糖果店。再往前，还是两侧，是两个生意「场院」，装满卡车、货物、器械，还有隐秘机器的嗡鸣。大地本身在隐隐震颤；因为地下的铁路就从赖斯曼台阶底下穿过，在车流与制造业的震动之上，又添上它地下电气列车的闷雷般的喧腾。
-台阶上的男人一面凝望国王十字路的景象，一面用右眼向下矘那家糖果店——店里有个女人，已经开始点燃他。他没能望见她，可他的念头愉快地存着她的影像，而她占着他的念头。他梦想有一天，他要同她那善解人意的灵魂分享他自己对这片美妙的克勒肯维尔的观感——他住在其中，她如今也住在其中。他要对她渴望的耳朵解释：克勒肯维尔从前是一片沙沙作响的绿色土地，有药泉、水井、岸上有磨坊的溪流、女修道院、贵族和上演神秘剧的圣职人员。是的，他要告诉她亚当与夏娃的戏剧，穿着亚当与夏娃的服装演给质朴而不惊骇的百姓看。（为什么不能？她是个寡妇，也不再年轻了。）
+马路对面，右边显眼的是内尔·格温酒馆（Nell Gwynn Tavern），红色，庞大，坐落在内尔那座更庞大的府邸旧址上，张贴着买果香葡萄牙酒和参加工人集会的印刷劝谕；左边显眼的是红色的罗顿宿夜所，其巨大甚至超过内尔那座消失了的府邸，分隔成成百上千个干净小间，以几枚铜板一晚的价格接待失败者和无用之人，铁立面上展示着一份承诺公布赛马赢家名单的报纸。离这个能两处看的男人更近处，是一小块空地（车辆不得入内），官定名称就含在「莱斯门台阶」里。空地南角是一家二手书铺，北角是一座废弃朽败的布道堂；两者都紧贴国王十字路。然后，两侧各是几幢窗帘拉得严严实实的私宅，和另外一家铺子——糖果店。再往前，还是两侧，是两个生意「场院」，装满卡车、货物、器械，还有隐秘机器的嗡鸣。大地本身在隐隐震颤；因为地下的铁路就从莱斯门台阶底下穿过，在车流与制造业的震动之上，又添上它地下电气列车的闷雷般的喧腾。
+台阶上的男人一面凝望国王十字路的景象，一面用右眼向下瞟那家糖果店——店里有个女人，已经开始点燃他。他没能望见她，可他的念头愉快地存着她的影像，而她占着他的念头。他梦想有一天，他要同她那善解人意的灵魂分享他自己对这片美妙的克拉肯韦尔的观感——他住在其中，她如今也住在其中。他要对她渴望的耳朵解释：克拉肯韦尔从前是一片沙沙作响的绿色土地，有药泉、水井、岸上有磨坊的溪流、女修道院、贵族和上演神秘剧的圣职人员。是的，他要告诉她亚当与夏娃的戏剧，穿着亚当与夏娃的服装演给质朴而不惊骇的百姓看。（为什么不能？她是个寡妇，也不再年轻了。）
 
 ===Original===
 
@@ -30,5 +30,5 @@ Rain began to fall. It fell on the bargain-books exposed in a stand outside the 
 
 ===Chinese===
 
-他还要向她指出，那些面朝国王十字路的房子的褐色背面，多么像一座巨堡的扶壁城墙；而赖斯曼广场房子（在他身后）那铁灰色、无窗的狰狞背面，多么像中世纪的高耸堡楼。他还要给她讲内尔·格温府郎的故事——她是路易丝·德拉瓦利埃的同时代人，与路易丝平分「第一个也是最天真的现代吸血鬼」的荣誉。在此之前，他从没有过把这些销魂的话题向一个女人展开心扉的念头。
+他还要向她指出，那些面朝国王十字路的房子的褐色背面，多么像一座巨堡的扶壁城墙；而莱斯门广场房子（在他身后）那铁灰色、无窗的狰狞背面，多么像中世纪的高耸堡楼。他还要给她讲内尔·格温府邸的故事——她是路易丝·德拉瓦利埃的同时代人，与路易丝平分「第一个也是最天真的现代吸血鬼」的荣誉。在此之前，他从没有过把这些销魂的话题向一个女人展开心扉的念头。
 下起雨来。雨落在书铺门外书摊上摆着的廉价书上。那男人一动不动。这时一位敏捷的绅士派头的人物，突然从国王十字路跨进台阶的入口，迟疑片刻，进了铺子。台阶上的男人悄悄瘸着腿走下来，跟着这位潜在的顾客走进铺子——那是他自己的铺子。

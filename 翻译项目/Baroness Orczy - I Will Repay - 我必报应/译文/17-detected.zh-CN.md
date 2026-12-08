@@ -162,7 +162,8 @@ Instinct, that keen sense of coming danger which Nature sometimes gives to her e
 “He did more than suggest,” whispered Anne Mie almost inaudibly; “he gave me this paper—the anonymous denunciation which reached the Public Prosecutor this morning—he thought one of us might recognise the handwriting.”
 
 ===Chinese===
-「对不起，保罗。说起这样的卑鄙背叛——梅尔兰影射出的那桩背叛——教我怎么激动得起来呢，」安娜·米应道，语调出奇地温存，带着几分惹人怜悯。
+
+「对不起，保罗。说起这样的卑鄙背叛——梅尔兰影射出的那桩背叛——教我怎么能不激动呢，」安娜·米应道，语调出奇地温存，带着几分惹人怜悯。
 
 「后来呢？他究竟影射了什么？」
 

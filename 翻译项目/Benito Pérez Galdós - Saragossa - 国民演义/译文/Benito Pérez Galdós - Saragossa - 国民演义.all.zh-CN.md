@@ -42,9 +42,10 @@ Don Roque said to me, “I know Don José de Montoria, one of the richest citize
 But Don Roque was asleep, and I also slept.
 
 ===Chinese===
+
 顷刻间，一蓬火光亮起，照亮了眼前的一角，我们这才辨出一群人正蜷作一团，在两根倒伏的石柱之间栖身。原来是萨拉戈萨的乞丐们，他们用木梁和身上的破衣烂衫遮挡雨水，在那里给自己营造了一座宫殿般的栖身之所。我们也在另一处各自安顿下来，能多舒服便多舒服，身上盖着一条半毯子，准备入睡。
 
-唐·罗克对我说：“我认识唐·何塞·德·蒙特里亚（Don José de Montoria），萨拉戈萨数得着的富户之一。我们俩都是梅基嫩萨（Mequinenza）生人，一同上的学，一同在科雷希多尔山丘上玩耍。我有三十年没见他了，不过我相信他会好好接待我们。同所有地道的阿拉贡人一样，他是个热心肠。我们会找到他的，伙伴们；我们会见到唐·何塞·德·蒙特里亚的。论母系，我与他还有血缘之亲。我们要登门求见，就说——”
+唐·罗克对我说：「我认识唐·何塞·德·蒙特里亚（Don José de Montoria），萨拉戈萨数得着的富户之一。我们俩都是梅基嫩萨（Mequinenza）生人，一同上的学，一同在科雷希多尔山丘上玩耍。我有三十年没见他了，不过我相信他会好好接待我们。同所有地道的阿拉贡人一样，他是个热心肠。我们会找到他的，伙伴们；我们会见到唐·何塞·德·蒙特里亚的。论母系，我与他还有血缘之亲。我们要登门求见，就说——」
 
 可是唐·罗克已经睡着了，我也睡着了。
 
@@ -57,20 +58,22 @@ The idea came to all four of us at once that it would be a good thing to have so
 
 “Don’t be discouraged, boys,” said Don Roque; “because very soon I will take you all to the house of my friend, who will take good care of us.”
 ===Chinese===
+
 我们躺卧的那个地方，丝毫没有用什么温存的手段来诱我们酣睡到天亮，而一张碎石铺成的褥垫，无疑最宜早起。破晓时分我们便醒了；既然不必在梳妆台前费工夫梳洗打扮，不多一会儿就已收拾停当，可以出门拜客了。
 
 我们四个人不约而同地想到，吃一顿早饭该是件美事；但随即又一致公认，此事绝无可能，因为要实现如此崇高的目标，我们手头缺着必不可少的款项。
 
-“别泄气，孩子们，”唐·罗克说，“用不了多久，我就带你们统统到我朋友家里去，他会好好照应咱们的。”
+「别泄气，孩子们，」唐·罗克说，「用不了多久，我就带你们统统到我朋友家里去，他会好好照应咱们的。」
 
 ===Original===
 While he was saying this, we saw emerging from our inn two men and a woman, of those who had been our companions there. They looked as if they were accustomed to sleep in the place. One of them was a cripple, a poor unfortunate who ended at his knees, and put himself in motion by the aid of crutches, swinging himself forward on them as if by oars. He was an old man, with a jovial face well burned by the sun. As he saluted us very pleasantly in passing, wishing us a good morning, Don Roque asked him in what part of the city was the house of Don José de Montoria. The cripple replied:﻿—
 
 “Don José de Montoria? I know him as if he were the apple of my eye. It is twenty years since he used to live in the Calle de la Albardería. Afterwards he moved to another street, the Calle de la Parra, then﻿—but you are strangers, I see.”
 ===Chinese===
+
 他正说着这话，我们便瞧见从我们投宿的那家客店里走出来两个男人和一个女人，都是先前同我们宿在那里的伙伴。看那样子，他们是睡惯了这个地方。其中一个是个残疾人，一个双腿齐膝而止的可怜的不幸者，靠一副拐杖行动，撑着双拐把自己一荡一荡地送向前去，就跟划桨似的。他是个老头儿，一张乐呵呵的脸，叫太阳晒得黢黑。打我们跟前经过时，他客客气气地向我们问好，祝我们早安，唐·罗克便趁机问他，唐·何塞·德·蒙特里亚（Don José de Montoria）的宅子在城里哪一带。那残疾人答道：——
 
-“唐·何塞·德·蒙特里亚？我认得他，就像认得我自己的眼珠子。他住阿尔巴德利亚街（Calle de la Albardería）那会儿，已是二十年前的事了。后来他搬到另一条街，帕拉街（Calle de la Parra），再后来——可我看你们是外乡人。”
+「唐·何塞·德·蒙特里亚？我认得他，就像认得我自己的眼珠子。他住阿尔巴德利亚街（Calle de la Albardería）那会儿，已是二十年前的事了。后来他搬到另一条街，帕拉街（Calle de la Parra），再后来——可我看你们是外乡人。」
 
 ===Original===
 “Yes, my good friend, we are strangers; and we have come to enlist with the troops of this brave city.”
@@ -85,17 +88,18 @@ While he was saying this, we saw emerging from our inn two men and a woman, of t
 
 “Well, Don José Montoria was there. He was one of those who pulled the cannon into place for firing. Well, well, I see that you haven’t seen a thing. From what part of the world do you come?”
 ===Chinese===
-“是的，我的好朋友，我们是外乡人；我们来投这座英勇城市的队伍当兵。”
 
-“那么，八月四日你们不在这儿？”
+「是的，我的好朋友，我们是外乡人；我们来投这座英勇城市的队伍当兵。」
 
-“不在，我的朋友，”我答道，“那件伟大的战功，我们没有躬逢其会。”
+「那么，八月四日你们不在这儿？」
 
-“那么埃拉斯（Eras）之战你们也没瞧见？”乞丐问着，在我们跟前坐了下来。
+「不在，我的朋友，」我答道，「那件伟大的战功，我们没有躬逢其会。」
 
-“那份眼福我们也没有。”
+「那么埃拉斯（Eras）之战你们也没瞧见？」乞丐问着，在我们跟前坐了下来。
 
-“咳，唐·何塞·蒙特里亚就在那儿。帮着把大炮拖上炮位开火的人里头，就有他一个。得，得，我看你们压根儿什么也没瞧见过。你们是从世界上哪个角落来的？”
+「那份眼福我们也没有。」
+
+「咳，唐·何塞·蒙特里亚就在那儿。帮着把大炮拖上炮位开火的人里头，就有他一个。得，得，我看你们压根儿什么也没瞧见过。你们是从世界上哪个角落来的？」
 
 ===Original===
 “From Madrid,” said Don Roque. “So you are not able to tell me where my dear friend Don José lives?”
@@ -106,13 +110,14 @@ While he was saying this, we saw emerging from our inn two men and a woman, of t
 
 “Oh, if you did not see the fourth of August you have seen nothing,” continued the beggar. “I myself also saw the fourth of June, because I was crawling along the Calle de la Paja, and I saw the woman who fired off the big cannon.”
 ===Chinese===
-“从马德里（Madrid）来，”唐·罗克说。“这么说，您没法告诉我，我亲爱的朋友唐·何塞住在哪儿啦？”
 
-“瞧您说的，我当然能，老兄，我当然能！”残疾人答道，一面从口袋里掏出一块干硬的面包皮来当早饭。“从帕拉街他又搬到了恩梅迪奥街（Calle de Enmedio）。您总知道，那些房子全都叫炸飞了。有个埃斯特万·洛佩斯（Stephen López），是阿拉贡（Aragón）义勇军第一团第十连的士兵，单是他一个人，带着四十个人，硬是逼得法军退了下去。”
+「从马德里（Madrid）来，」唐·罗克说。「这么说，您没法告诉我，我亲爱的朋友唐·何塞住在哪儿啦？」
 
-“那一定好看得很！”唐·罗克说。
+「瞧您说的，我当然能，老兄，我当然能！」残疾人答道，一面从口袋里掏出一块干硬的面包皮来当早饭。「从帕拉街他又搬到了恩梅迪奥街（Calle de Enmedio）。您总知道，那些房子全都叫炸飞了。有个埃斯特万·洛佩斯（Stephen López），是阿拉贡（Aragón）义勇军第一团第十连的士兵，单是他一个人，带着四十个人，硬是逼得法军退了下去。」
 
-“噢，您要是没瞧见八月四日，那就等于什么也没瞧见，”乞丐接着说。“连六月四日我也亲眼瞧见了，那天我正顺着帕哈街（Calle de la Paja）往前爬，我瞧见了那个亲手放响大炮的女人。”
+「那一定好看得很！」唐·罗克说。
+
+「噢，您要是没瞧见八月四日，那就等于什么也没瞧见，」乞丐接着说。「连六月四日我也亲眼瞧见了，那天我正顺着帕哈街（Calle de la Paja）往前爬，我瞧见了那个亲手放响大炮的女人。」
 
 ===Original===
 “We have already heard of the heroism of that noble woman,” said Don Roque; “but if you could make up your mind to tell us﻿—”
@@ -121,43 +126,48 @@ While he was saying this, we saw emerging from our inn two men and a woman, of t
 
 “Great man, this one! And he is a friend of my friend?”
 ===Chinese===
-“那位高贵女人的英勇事迹，我们已经有所耳闻，”唐·罗克说，“不过您要是肯费心给我们讲一讲——”
 
-“噢，那还用说。唐·何塞·德·蒙特里亚跟商人唐·安德烈斯·古斯皮德（Don Andrés Guspide）是莫逆之交，八月四日那天，唐·安德烈斯就在皮诺塔（Torre del Pino）旁的窄街上放枪。手榴弹和子弹雨点似的落在他四周，可我的唐·安德烈斯站着像块岩石。他身边横着的死尸不下一百具，单是他一个人，就结果了五十个法国佬。”
+「那位高贵女人的英勇事迹，我们已经有所耳闻，」唐·罗克说，「不过您要是肯费心给我们讲一讲——」
 
-“好一位了不起的人物！他竟是我朋友的朋友？”
+「噢，那还用说。唐·何塞·德·蒙特里亚跟商人唐·安德烈斯·古斯皮德（Don Andrés Guspide）是莫逆之交，八月四日那天，唐·安德烈斯就在皮诺塔（Torre del Pino）旁的窄街上放枪。手榴弹和子弹雨点似的落在他四周，可我的唐·安德烈斯站着像块岩石。他身边横着的死尸不下一百具，单是他一个人，就结果了五十个法国佬。」
+
+「好一位了不起的人物！他竟是我朋友的朋友？」
 
 ===Original===
 “Yes, señor,” replied the cripple; “and they are two of the best gentlemen in all Saragossa, and they give me a little something every Saturday. For you must know that I am Pepe Pallejas, and they call me Sursum Corda, as twenty-four years ago I was sacristan of the Church of Jesus, and I used to sing﻿—But this is not coming to the point, and I was going on to say I am Sursum Corda, and perhaps you have heard about me in Madrid?”
 
 “Yes,” said Don Roque, yielding to his generous impulses; “it seems to me that I have heard the Señor Sursum Corda mentioned there, haven’t we, boys?”
 ===Chinese===
-“是的，先生，”残疾人答道，“他们两位是全萨拉戈萨（Saragossa）顶好的绅士，每逢礼拜六都赏我一点儿东西。您可知道，我就是佩佩·帕列哈斯（Pepe Pallejas），人家管我叫 Sursum Corda（拉丁语，意为‘举起你们的心’），因为二十四年前，我是耶稣教堂（Church of Jesus）的教堂司事，平日里总唱——咳，这扯不到正题上；我是想说，我就是 Sursum Corda，兴许你们在马德里也听人说起过我？”
 
-“是的，”唐·罗克说，一时屈从了自己那股慷慨的热肠，“我记得在那儿也听人提起过 Sursum Corda 先生来着，是不是，孩子们？”
+「是的，先生，」残疾人答道，「他们两位是全萨拉戈萨（Saragossa）顶好的绅士，每逢礼拜六都赏我一点儿东西。您可知道，我就是佩佩·帕列哈斯（Pepe Pallejas），人家管我叫 Sursum Corda（拉丁语，意为『举起你们的心』），因为二十四年前，我是耶稣教堂（Church of Jesus）的教堂司事，平日里总唱——咳，这扯不到正题上；我是想说，我就是 Sursum Corda，兴许你们在马德里也听人说起过我？」
+
+「是的，」唐·罗克说，一时屈从了自己那股慷慨的热肠，「我记得在那儿也听人提起过 Sursum Corda 先生来着，是不是，孩子们？」
 
 ===Original===
 “Well, it’s likely, and you must know that before the siege I used to beg at the door of this monastery of Santa Engracia, which was blown up by the bandits on the thirteenth of August. I beg now at the Puerta de Jerusalem, at the Jerusalem Gate﻿—where you will be able to find me whenever you like. Well, as I was saying, on the fourth of August I was here, and I saw Francisco Quílez come out of the church, first sergeant of the First Company of fusileers, who, you must already know, with thirty-five men, cast out the bandits from the Convent of the Incarnation. I see that you look surprised﻿—yes! Well, in the orchard of the convent at the back is where the Lieutenant Don Miguel Gila died. There are at the least two hundred bodies in that orchard; and there Don Felipe San Clement, a merchant of Saragossa, broke both his legs. Indeed, if Don Miguel Salamero had not been present﻿—don’t you know anything about that?”
 
 “No, sir, my friend,” said Don Roque; “we don’t know anything about it, and although we have the greatest pleasure in your telling us of so many wonders, what most concerns us now is to find out where we are going to find my old friend Don José. We four are suffering from a disease called hunger, which cannot be cured by listening to the recounting of sublimities.”
 ===Chinese===
-“嗯，那是自然。您还得知道，围城以前，我就在这圣恩格拉西亚（Santa Engracia）修道院门口讨饭，八月十三日，它叫那伙强盗给炸上了天。如今我在耶路撒冷门（Puerta de Jerusalem）讨饭，就在耶路撒冷城门那儿——你们几时要找我，上那儿准能找到。好，我正说呢，八月四日那天我就在这儿，瞧见弗朗西斯科·基莱斯（Francisco Quílez）从教堂里出来，他是燧发枪手第一连的一等中士，这个您想必早知道了，他带着三十五个人，把强盗们从道成肉身修道院（Convent of the Incarnation）里撵了出去。我瞧你们一脸的惊奇——可不是！还有呢，修道院后头的果园，就是唐·米格尔·希拉（Don Miguel Gila）中尉阵亡的地方。那园子里的尸首，少说也有两百具；萨拉戈萨的商人唐·费利佩·圣克莱门特（Don Felipe San Clement），就是在那儿摔断了双腿。说真的，要不是唐·米格尔·萨拉梅罗（Don Miguel Salamero）当时在场——这些事你们一点儿也不知道？”
 
-“不知道，先生，我的朋友，”唐·罗克说，“我们什么都不知道；听您讲这么些奇观，我们固然有无穷的乐趣，只是眼下最要紧的，是弄明白上哪儿去找我的老朋友唐·何塞。我们四个害着一种叫作饥饿的病，这病靠听人讲崇高事迹，是治不好的。”
+「嗯，那是自然。您还得知道，围城以前，我就在这圣恩格拉西亚（Santa Engracia）修道院门口讨饭，八月十三日，它叫那伙强盗给炸上了天。如今我在耶路撒冷门（Puerta de Jerusalem）讨饭，就在耶路撒冷城门那儿——你们几时要找我，上那儿准能找到。好，我正说呢，八月四日那天我就在这儿，瞧见弗朗西斯科·基莱斯（Francisco Quílez）从教堂里出来，他是燧发枪手第一连的一等中士，这个您想必早知道了，他带着三十五个人，把强盗们从道成肉身修道院（Convent of the Incarnation）里撵了出去。我瞧你们一脸的惊奇——可不是！还有呢，修道院后头的果园，就是唐·米格尔·希拉（Don Miguel Gila）中尉阵亡的地方。那园子里的尸首，少说也有两百具；萨拉戈萨的商人唐·费利佩·圣克莱门特（Don Felipe San Clement），就是在那儿摔断了双腿。说真的，要不是唐·米格尔·萨拉梅罗（Don Miguel Salamero）当时在场——这些事你们一点儿也不知道？」
+
+「不知道，先生，我的朋友，」唐·罗克说，「我们什么都不知道；听您讲这么些奇观，我们固然有无穷的乐趣，只是眼下最要紧的，是弄明白上哪儿去找我的老朋友唐·何塞。我们四个害着一种叫作饥饿的病，这病靠听人讲崇高事迹，是治不好的。」
 
 ===Original===
 “Well, now, in a minute I will take you where you want to go,” replied Sursum Corda, offering us a part of his crust; “but first I will tell you something, and that is that if Don Mariano Cereso had not defended the Castle Aljafería as he did defend it, nothing would have been done in the Portillo quarter. And this man, by the grace of God, this man was Don Mariano Cereso! During the attack of the fourth of August, he used to walk in the streets with his sword in its antique sheath. It would terrify you to see him! This Santa Engracia quarter seemed like a furnace, señors. The bombs and the hand-grenades rained down; but the patriots did not mind them any more than so many drops of water. A good part of the convent fell down; the houses trembled, and all this that we see seemed no more than a barrier of playing cards, by the way it caught fire and crumbled away. Fire in the windows, fire at the top, fire at the base! The French fell like flies, fell like flies, gentlemen. And as for the Saragossans, life and death were all the same to them. Don Antonio Quadros went through there, and when he looked at the French batteries, he was in a state to swallow them whole. The bandits had sixty cannon vomiting fire against the walls. You did not see it? Well, I saw it, and the pieces of brick of the wall and the earth of the parapets scattered like crumbs of a loaf. But the dead served as a barricade﻿—the dead on top, the dead below, a perfect mountain of the dead. Don Antonio’s eyes shot flame. The boys fired without stopping. Their souls were all made of bullets! Didn’t you see it? Well, I did, and the French batteries were all cleaned out of gunners. When he saw one of the enemy’s cannon was without men, the commander shouted, ‘An epaulet to the man who spikes that cannon!’ Pepillo Ruiz started and walked up to it as if he was promenading in a garden among butterflies and may flowers, only here the butterflies were bullets, and the flowers were bombs. Pepillo Ruiz spiked the cannon, and came back laughing. And now another part of the convent was falling down. Whoever was smashed by it, remained smashed! Don Antonio Quadros said that that did not bother him any, and seeing that the enemy’s batteries had opened a large hole in the wall, went to stuff it full of bags of wool. Then a bullet struck him in the head. They brought him here; he said that was nothing either, and died.”
 ===Chinese===
-“好，这就来，我马上带你们上要去的地方，”Sursum Corda 答道，把他的面包皮掰了一角分给我们，“可先得告诉你们一件事：要不是唐·马里亚诺·塞雷索（Don Mariano Cereso）那样死守了阿尔哈费里亚城堡（Aljafería），波蒂略门（Portillo）那一区就什么都办不成。而这个人，托上帝的福，这个人就是唐·马里亚诺·塞雷索！八月四日进攻那阵子，他佩着剑在街上走来走去，那剑鞘还是件老古董。见了他那副样子，您准得吓一跳！圣恩格拉西亚这一区活像一座大火炉，先生们。炸弹和手榴弹跟下雨似的；可爱国志士们拿它们只当几滴水珠。修道院塌掉了好大一半；房屋簌簌发抖，我们眼前这一切，瞧它烧起来、塌下去的样子，简直不过是一道纸牌码成的屏障。窗户里是火，房顶上是火，墙根底下还是火！法国佬像苍蝇一样往下倒，像苍蝇一样往下倒，先生们。至于萨拉戈萨人，生和死在他们眼里全是一回事。唐·安东尼奥·夸德罗斯（Don Antonio Quadros）打那儿经过，他瞧着法军的炮阵，那副神气恨不得把它们囫囵吞下去。强盗们有六十门大炮对着城墙喷吐火焰。您没瞧见？我可瞧见了：墙上的砖块和胸墙上的泥土，散开来就像一条面包上的面包屑。可死人成了街垒——死人在上，死人在下，端端正正一座死人山。唐·安东尼奥两眼喷火。小伙子们放枪放个不停。他们的魂灵全是子弹做的！您没瞧见？我瞧见了，法军的炮位上，炮手叫扫了个精光。指挥官瞧见敌人一门炮上没了人，就喊道：‘谁去把那门炮钉死，赏他一副肩章！’佩皮略·鲁伊斯（Pepillo Ruiz）应声而出，朝那门炮走去，那样子就像在花园里散步，身边尽是蝴蝶和五月的花；只不过在这座园子里，蝴蝶是子弹，花是炸弹。佩皮略·鲁伊斯把那门炮钉死了，一路笑着走回来。这当口，修道院又塌下来一片。谁叫它砸着，谁就砸定了！唐·安东尼奥·夸德罗斯说这全碍不着他什么事，眼见敌人的炮火在墙上轰开一个大窟窿，他便去拿羊毛袋把窟窿堵上。于是一颗子弹打中了他的脑袋。人们把他抬到这儿来；他说这也不算什么，说完就死了。”
+
+「好，这就来，我马上带你们上要去的地方，」Sursum Corda 答道，把他的面包皮掰了一角分给我们，「可先得告诉你们一件事：要不是唐·马里亚诺·塞雷索（Don Mariano Cereso）那样死守了阿尔哈费里亚城堡（Aljafería），波蒂略门（Portillo）那一区就什么都办不成。而这个人，托上帝的福，这个人就是唐·马里亚诺·塞雷索！八月四日进攻那阵子，他佩着剑在街上走来走去，那剑鞘还是件老古董。见了他那副样子，您准得吓一跳！圣恩格拉西亚这一区活像一座大火炉，先生们。炸弹和手榴弹跟下雨似的；可爱国志士们拿它们只当几滴水珠。修道院塌掉了好大一半；房屋簌簌发抖，我们眼前这一切，瞧它烧起来、塌下去的样子，简直不过是一道纸牌码成的屏障。窗户里是火，房顶上是火，墙根底下还是火！法国佬像苍蝇一样往下倒，像苍蝇一样往下倒，先生们。至于萨拉戈萨人，生和死在他们眼里全是一回事。唐·安东尼奥·夸德罗斯（Don Antonio Quadros）打那儿经过，他瞧着法军的炮阵，那副神气恨不得把它们囫囵吞下去。强盗们有六十门大炮对着城墙喷吐火焰。您没瞧见？我可瞧见了：墙上的砖块和胸墙上的泥土，散开来就像一条面包上的面包屑。可死人成了街垒——死人在上，死人在下，端端正正一座死人山。唐·安东尼奥两眼喷火。小伙子们放枪放个不停。他们的魂灵全是子弹做的！您没瞧见？我瞧见了，法军的炮位上，炮手叫扫了个精光。指挥官瞧见敌人一门炮上没了人，就喊道：『谁去把那门炮钉死，赏他一副肩章！』佩皮略·鲁伊斯（Pepillo Ruiz）应声而出，朝那门炮走去，那样子就像在花园里散步，身边尽是蝴蝶和五月的花；只不过在这座园子里，蝴蝶是子弹，花是炸弹。佩皮略·鲁伊斯把那门炮钉死了，一路笑着走回来。这当口，修道院又塌下来一片。谁叫它砸着，谁就砸定了！唐·安东尼奥·夸德罗斯说这全碍不着他什么事，眼见敌人的炮火在墙上轰开一个大窟窿，他便去拿羊毛袋把窟窿堵上。于是一颗子弹打中了他的脑袋。人们把他抬到这儿来；他说这也不算什么，说完就死了。」
 
 ===Original===
 “Oh,” said Don Roque, impatiently, “we are sufficiently astonished, Señor Sursum Corda, and the most pure patriotism inflames us to hear you relate such great deeds; but if you could only make up your mind to tell us where﻿—”
 
 “Good Lord!” exclaimed the beggar, “who said I wouldn’t tell you? If there is any one thing I know better than another, and have seen most of anything in my life, it is the house of Don José de Montoria. It is near the San Pablo. Oh, you did not see the hospital? Well, I saw it. There the bombs fell like hail; the sick, seeing that the roofs were falling down, threw themselves from the windows into the street. Others crawled or rolled down the stairs. The partitions burned, and you could hear wailings. The lunatics bellowed in their cages like mad beasts. Many of them escaped and went through the cloisters, laughing and dancing with a thousand fantastic gestures that were frightful to see. They came out into the street as on carnival day; and one climbed the cross in the Coso, where he began a harangue, saying that he was the River Ebro, and he would run over the city and put out the fire. The women ran to care for the sick, who were all carried off to Del Pilar and to La Seo. You could not get through the streets. Signals were given from the Torre Nueva whenever a bomb was coming, but the uproar of the people prevented their hearing the bells. The French advanced by this street of Santa Engracia. They took possession of the hospital and of the Convent of San Francisco. The fighting began in the quarter of the Coso, and in the streets thereabouts. Don Santiago Sas, Don Mariano Cereso, Don Lorenzo Calvo, Don Marcos Simono, Renovales, Martin Albantos, Vicente Codé, Don Vicente Marraco, and others fearlessly attacked the French. And behind a barricade made by herself, awaited them, furious, gun in hand, the Countess de Bureta.”
 ===Chinese===
-“哦，”唐·罗克不耐烦地说，“我们惊也惊够了，Sursum Corda 先生，听您叙述这般伟大的功业，最纯洁的爱国热忱正在我们胸中燃烧；可您要是能拿定主意告诉我们那地方——”
 
-“老天爷！”乞丐嚷道，“谁说我不告诉你们？要说这世上哪一样东西我认得最熟、哪一样事情我这辈子见得最多，那就是唐·何塞·德·蒙特里亚的宅子了。就在圣巴勃罗（San Pablo）附近。哦，你们没瞧见那座医院？我可瞧见了。那儿炸弹落得像冰雹；病人们眼看房顶往下塌，便从窗户往街上跳。另一些人连爬带滚地下了楼梯。隔板烧着了，四下里一片哭号。疯子们在笼子里像野兽似的吼叫。许多疯子逃了出来，在回廊里又是笑又是舞，做出千奇百怪的样子，瞧着叫人胆寒。他们上了街，就像过狂欢节似的；有一个爬上科索大街（Coso）的十字架，就发表起演说来，说自己是埃布罗河（Ebro），要从城里漫过去，把大火浇灭。女人们跑去照应病人，病人全给抬到了皮拉尔圣母（Del Pilar）和塞奥（La Seo）。街上简直没法穿行。每有炸弹飞来，新塔（Torre Nueva）上就打出信号，可人声鼎沸，把钟声埋住了，谁也听不见。法军顺着这条圣恩格拉西亚街往前推进。他们占据了医院和圣方济各修道院（Convent of San Francisco）。战斗在科索大街区和周围的街巷里打响。唐·圣地亚哥·萨斯（Don Santiago Sas）、唐·马里亚诺·塞雷索、唐·洛伦索·卡尔沃（Don Lorenzo Calvo）、唐·马科斯·西莫诺（Don Marcos Simono）、雷诺瓦莱斯（Renovales）、马丁·阿尔万托斯（Martin Albantos）、维森特·科德（Vicente Codé）、唐·维森特·马拉科（Don Vicente Marraco），还有好些别的人，都奋不顾身地向法军扑去。而在一道她自己亲手垒起的街垒后头，怒气冲天、手里端着枪等着法军的，正是布雷塔伯爵夫人（Countess de Bureta）。”
+「哦，」唐·罗克不耐烦地说，「我们惊也惊够了，Sursum Corda 先生，听您叙述这般伟大的功业，最纯洁的爱国热忱正在我们胸中燃烧；可您要是能拿定主意告诉我们那地方——」
+
+「老天爷！」乞丐嚷道，「谁说我不告诉你们？要说这世上哪一样东西我认得最熟、哪一样事情我这辈子见得最多，那就是唐·何塞·德·蒙特里亚的宅子了。就在圣巴勃罗（San Pablo）附近。哦，你们没瞧见那座医院？我可瞧见了。那儿炸弹落得像冰雹；病人们眼看房顶往下塌，便从窗户往街上跳。另一些人连爬带滚地下了楼梯。隔板烧着了，四下里一片哭号。疯子们在笼子里像野兽似的吼叫。许多疯子逃了出来，在回廊里又是笑又是舞，做出千奇百怪的样子，瞧着叫人胆寒。他们上了街，就像过狂欢节似的；有一个爬上科索大街（Coso）的十字架，就发表起演说来，说自己是埃布罗河（Ebro），要从城里漫过去，把大火浇灭。女人们跑去照应病人，病人全给抬到了皮拉尔圣母（Del Pilar）和塞奥（La Seo）。街上简直没法穿行。每有炸弹飞来，新塔（Torre Nueva）上就打出信号，可人声鼎沸，把钟声埋住了，谁也听不见。法军顺着这条圣恩格拉西亚街往前推进。他们占据了医院和圣方济各修道院（Convent of San Francisco）。战斗在科索大街区和周围的街巷里打响。唐·圣地亚哥·萨斯（Don Santiago Sas）、唐·马里亚诺·塞雷索、唐·洛伦索·卡尔沃（Don Lorenzo Calvo）、唐·马科斯·西莫诺（Don Marcos Simono）、雷诺瓦莱斯（Renovales）、马丁·阿尔万托斯（Martin Albantos）、维森特·科德（Vicente Codé）、唐·维森特·马拉科（Don Vicente Marraco），还有好些别的人，都奋不顾身地向法军扑去。而在一道她自己亲手垒起的街垒后头，怒气冲天、手里端着枪等着法军的，正是布雷塔伯爵夫人（Countess de Bureta）。」
 
 ===Original===
 “What a woman, a countess, making barricades and firing guns!” cried Don Roque, enthusiastically.
@@ -166,16 +176,18 @@ While he was saying this, we saw emerging from our inn two men and a woman, of t
 
 “Oh, what sublime heroism!” exclaimed Don Roque, yawning with hunger. “How much I should enjoy hearing those tales of heroism told on a full stomach! So you say that the house of Don José is to be found﻿—”
 ===Chinese===
-“多了不起的女人！一位伯爵夫人，垒街垒，放火枪！”唐·罗克兴高采烈地喊道。
 
-“这个你们竟不知道？”他反问道。“那你们到底是打哪儿来的？住在埃切·奥莫（Ecce Homo）附近的玛丽亚·孔索拉西翁·阿斯洛尔-比利亚维森西奥（María Consolación Azlor y Villavicencio）夫人，也走遍了各条街，给泄了气的人说宽心鼓劲的话。后来她叫人把街口堵死，亲自领着一队乡民，喊道：‘我们就在这儿死个干净，也决不放他们过去！’”
+「多了不起的女人！一位伯爵夫人，垒街垒，放火枪！」唐·罗克兴高采烈地喊道。
 
-“哦，何等崇高的英雄主义！”唐·罗克喊道，饿得直打呵欠。“这些英雄事迹，要是填饱了肚子再听，该有多受用！那么您是说，唐·何塞的宅子找得到——”
+「这个你们竟不知道？」他反问道。「那你们到底是打哪儿来的？住在埃切·奥莫（Ecce Homo）附近的玛丽亚·孔索拉西翁·阿斯洛尔-比利亚维森西奥（María Consolación Azlor y Villavicencio）夫人，也走遍了各条街，给泄了气的人说宽心鼓劲的话。后来她叫人把街口堵死，亲自领着一队乡民，喊道：『我们就在这儿死个干净，也决不放他们过去！』」
+
+「哦，何等崇高的英雄主义！」唐·罗克喊道，饿得直打呵欠。「这些英雄事迹，要是填饱了肚子再听，该有多受用！那么您是说，唐·何塞的宅子找得到——」
 
 ===Original===
 “It is just around there,” said the cripple. “You know already that the French had entangled themselves and stuck fast near the Arch of Cineja. Holy Virgin del Pilar, but that was where they killed off the French! The rest of the day was nothing beside it. In the Calle de la Parra and the Square of Estrevedes, in the Calles de los Urreas, Santa Fe, and Del Azoque, the peasants cut the French to pieces. The cannonading and the roar of that day still ring in my ears. The French burned down the houses that they could not defend, and the Saragossans did the same. There was firing on every side. Men, women, and children﻿—it was enough to have two hands to fight against the enemy. And you did not see it? You really have seen nothing at all! Well, as I was saying, Palafox came out of Saragossa towards﻿—”
 ===Chinese===
-“就在那一带，”残疾人说。“您已经知道了，法军在西内哈拱门（Arch of Cineja）附近陷住了阵脚，动弹不得。神圣的皮拉尔圣母啊，就在那儿，法国佬可叫杀了个够！那天余下的事跟这一比都不算什么。在帕拉街和埃斯特雷维德斯广场（Square of Estrevedes），在乌雷亚斯街、圣菲街和阿索克街（Calles de los Urreas, Santa Fe, Del Azoque），乡民们把法国佬剁了个稀烂。那一天的炮声和喧嚣，至今还在我耳朵里响。法国佬放火烧了他们守不住的房子，萨拉戈萨人也照样烧。四面八方都在开火。男人、女人、孩子——只消有两只手，就能跟敌人打。你们竟没瞧见？你们真是什么也没瞧见过！好，我正说呢，帕拉福克斯（Palafox）出了萨拉戈萨城，朝——”
+
+「就在那一带，」残疾人说。「您已经知道了，法军在西内哈拱门（Arch of Cineja）附近陷住了阵脚，动弹不得。神圣的皮拉尔圣母啊，就在那儿，法国佬可叫杀了个够！那天余下的事跟这一比都不算什么。在帕拉街和埃斯特雷维德斯广场（Square of Estrevedes），在乌雷亚斯街、圣菲街和阿索克街（Calles de los Urreas, Santa Fe, Del Azoque），乡民们把法国佬剁了个稀烂。那一天的炮声和喧嚣，至今还在我耳朵里响。法国佬放火烧了他们守不住的房子，萨拉戈萨人也照样烧。四面八方都在开火。男人、女人、孩子——只消有两只手，就能跟敌人打。你们竟没瞧见？你们真是什么也没瞧见过！好，我正说呢，帕拉福克斯（Palafox）出了萨拉戈萨城，朝——」
 
 ===Original===
 “That’s enough, my friend,” said Don Roque, losing patience. “We are charmed with your conversation; but if you can take us this instant to the house of my friend, or direct us so that we can find it, we will go along.”
@@ -184,11 +196,12 @@ While he was saying this, we saw emerging from our inn two men and a woman, of t
 
 “Go on ahead, go on, friend,” I said, seeing that this indefatigable talker intended stopping to give all the details of the heroism of Antonio Laste.
 ===Chinese===
-“够了，我的朋友，”唐·罗克说，耐心到了头。“同您聊天我们快活得很；可您要是能马上带我们到我朋友家去，或是指条道儿叫我们找得着，我们这就走。”
 
-“这就来，先生们，别忙，”Sursum Corda 答道，凭着那双拐杖所能施展的全部敏捷，抢先上了路。“咱们上那儿去。走吧，我打心眼里愿意。你们瞧见这座房子没有？喏，这儿住着安东尼奥·拉斯特（Antonio Laste），正规军第四连的一等中士，您总得知道，他从金库里救出了一万六千四百比索，还把法国佬从教堂里偷走的蜡烛夺了回来。”
+「够了，我的朋友，」唐·罗克说，耐心到了头。「同您聊天我们快活得很；可您要是能马上带我们到我朋友家去，或是指条道儿叫我们找得着，我们这就走。」
 
-“您头里走，走吧，朋友，”我说，眼见这位不知疲倦的健谈家又要停下脚步，把安东尼奥·拉斯特的英勇事迹原原本本细讲一遍。
+「这就来，先生们，别忙，」Sursum Corda 答道，凭着那双拐杖所能施展的全部敏捷，抢先上了路。「咱们上那儿去。走吧，我打心眼里愿意。你们瞧见这座房子没有？喏，这儿住着安东尼奥·拉斯特（Antonio Laste），正规军第四连的一等中士，您总得知道，他从金库里救出了一万六千四百比索，还把法国佬从教堂里偷走的蜡烛夺了回来。」
+
+「您头里走，走吧，朋友，」我说，眼见这位不知疲倦的健谈家又要停下脚步，把安东尼奥·拉斯特的英勇事迹原原本本细讲一遍。
 
 ===Original===
 “We shall arrive soon,” replied Sursum; “on the morning of the first of July I was going past here, when I encountered Hilario Lafuente, first corporal of fusileers of the Parish of Sas, and he said to me, ‘Today they are going to attack the Portillo;’ then I went to see what there was to see and﻿—”
@@ -197,11 +210,12 @@ While he was saying this, we saw emerging from our inn two men and a woman, of t
 
 “This house which you see here burned down and in ruins,” continued the cripple, going around a corner, “is the one that burned on the fourth, when Don Francisco Ipas, sublieutenant of the Second Company of fusileers of the parish of San Pablo, stood here with a cannon, and these﻿—”
 ===Chinese===
-“快到了，”Sursum 答道；“七月一日早上我打这儿经过，迎面撞见伊拉里奥·拉富恩特（Hilario Lafuente），萨斯教区（Parish of Sas）燧发枪手的一等下士，他对我说：‘今天他们要攻打波蒂略门；’我就去瞧瞧有什么可瞧的，后来——”
 
-“这些我们全知道了，”唐·罗克说。“快走吧。回头再聊。”
+「快到了，」Sursum 答道；「七月一日早上我打这儿经过，迎面撞见伊拉里奥·拉富恩特（Hilario Lafuente），萨斯教区（Parish of Sas）燧发枪手的一等下士，他对我说：『今天他们要攻打波蒂略门；』我就去瞧瞧有什么可瞧的，后来——」
 
-“你们瞧这边这座烧成废墟的房子，”残疾人拐过街角，接着往下讲，“就是四号那天烧掉的，那天唐·弗朗西斯科·伊帕斯（Don Francisco Ipas），圣巴勃罗教区燧发枪手第二连的少尉，带着一门炮守在这儿，还有这些——”
+「这些我们全知道了，」唐·罗克说。「快走吧。回头再聊。」
+
+「你们瞧这边这座烧成废墟的房子，」残疾人拐过街角，接着往下讲，「就是四号那天烧掉的，那天唐·弗朗西斯科·伊帕斯（Don Francisco Ipas），圣巴勃罗教区燧发枪手第二连的少尉，带着一门炮守在这儿，还有这些——」
 
 ===Original===
 “We know the rest, my good man,” said Don Roque. “Forward, march! and the faster the better.”
@@ -210,11 +224,12 @@ While he was saying this, we saw emerging from our inn two men and a woman, of t
 
 “No, no, we don’t want to see a thing. Go along ahead.”
 ===Chinese===
-“往下我们都知道了，我的好人，”唐·罗克说。“开步——走！越快越好！”
 
-“可是科德干的那一手才叫精彩呢，”乞丐偏不罢休，又站住了，“就是拉马格达莱纳教区（La Magdalena）的那个庄稼汉，使的是帕拉街的那门炮。他正要开炮，法军把他围住了，人全跑光了；可科德钻到了炮底下，法军打旁边过，愣是没瞧见他。后来多亏一个老婆婆给他送来绳子，他把那门大家伙一路拖到了街口上。来，我指给你们看！”
+「往下我们都知道了，我的好人，」唐·罗克说。「开步——走！越快越好！」
 
-“不，不，我们什么也不想看。您头里走吧。”
+「可是科德干的那一手才叫精彩呢，」乞丐偏不罢休，又站住了，「就是拉马格达莱纳教区（La Magdalena）的那个庄稼汉，使的是帕拉街的那门炮。他正要开炮，法军把他围住了，人全跑光了；可科德钻到了炮底下，法军打旁边过，愣是没瞧见他。后来多亏一个老婆婆给他送来绳子，他把那门大家伙一路拖到了街口上。来，我指给你们看！」
+
+「不，不，我们什么也不想看。您头里走吧。」
 
 ===Original===
 We kept at him, and closed our ears to his tales with so much obstinacy, that at last, although very slowly, he took us through the Coso and the Market to the Calle de la Hilarza, the street wherein stood the house of the person whom we were seeking.
@@ -233,11 +248,11 @@ Montoria said to us, “In the first siege I cut down my trees on my property on
 
 ===Chinese===
 
-唉，可惜！唐·何塞·德·蒙特里亚并不在家，我们只好出城走上一小段路去找他。我的两位同伴厌倦了这来回奔波，便离开了我们，打算各自去谋个军职或文职。于是唐·罗克和我两人落得轻省，动身前往我们朋友的乡间宅邸“托雷”（torre）。（在萨拉戈萨，人们把乡间宅邸叫作“托雷”（torres）。）宅子坐落在城西，地界毗邻穆埃拉大道（Muela），离贝尔纳多纳大道（Bernardona）也不远。这样一趟长途跋涉，对我们疲惫的身子实在不合适，但迫于无奈，也只得受用这不合时宜的锻炼。等我们终于见到这位渴慕已久的萨拉戈萨人、置身于他热忱的款待之中时，真是受到了极好的礼遇。
+唉，可惜！唐·何塞·德·蒙特里亚并不在家，我们只好出城走上一小段路去找他。我的两位同伴厌倦了这来回奔波，便离开了我们，打算各自去谋个军职或文职。于是唐·罗克和我两人落得轻省，动身前往我们朋友的乡间宅邸「托雷」（torre）。（在萨拉戈萨，人们把乡间宅邸叫作「托雷」（torres）。）宅子坐落在城西，地界毗邻穆埃拉大道（Muela），离贝尔纳多纳大道（Bernardona）也不远。这样一趟长途跋涉，对我们疲惫的身子实在不合适，但迫于无奈，也只得受用这不合时宜的锻炼。等我们终于见到这位渴慕已久的萨拉戈萨人、置身于他热忱的款待之中时，真是受到了极好的礼遇。
 
 我们到达时，蒙特里亚正忙着砍伐自家地里的橄榄树——这是野战军官们制定的防御计划出于军事急需所要求的举措，为的是防备可能到来的第二次围城。亲手毁掉自家庄园这份祖业的，还不止我们这位朋友一人。周围各处田庄的主人们都忙于同样的活计，他们指挥这场摧毁作业时的镇定从容，仿佛不过是在浇水、补种，或是忙葡萄收获。
 
-蒙特里亚对我们说：“第一次围城时，我砍的是韦尔瓦河（Huerva）对岸我产业上的树；可眼下人家正给我们张罗的这第二次围城，瞧法国人开来的大批人马，怕是要可怕得多了。”
+蒙特里亚对我们说：「第一次围城时，我砍的是韦尔瓦河（Huerva）对岸我产业上的树；可眼下人家正给我们张罗的这第二次围城，瞧法国人开来的大批人马，怕是要可怕得多了。」
 
 ===Original===
 
@@ -249,11 +264,11 @@ Meantime Montoria surveyed me from head to foot, and if he observed the bad cut 
 
 ===Chinese===
 
-我们给他讲了马德里投降的经过；这事似乎让他大为沮丧，于是我们搬出种种夸张的辞藻，盛赞萨拉戈萨人在六月十五日到八月十四日之间建立的功勋。唐·何塞耸了耸肩，说道：“能做的，都做了。”
+我们给他讲了马德里投降的经过；这事似乎让他大为沮丧，于是我们搬出种种夸张的辞藻，盛赞萨拉戈萨人在六月十五日到八月十四日之间建立的功勋。唐·何塞耸了耸肩，说道：「能做的，都做了。」
 
 说到这里，唐·罗克开始对我本人夸赞起来，军功民政一齐上，而且把话说得如此过头，听得我面红耳赤——尤其因为他讲的有些话简直是惊天动地的谎言。他说，首先，我出身下安达卢西亚数一数二的高门世家，还曾以海军见习军官（marine guards）的身份，亲历了光荣的特拉法尔加海战。他说，议会曾向我提出优厚的许诺，要把秘鲁的一项特许权益给我；又说马德里被围期间，我在波索斯门（Puerta de los Pozos）屡建神勇奇功，我的胆气如此之大，以至法国人觉得，投降协定签订之后还是除掉我这个可怕的敌手为妥，便把我同其他西班牙爱国者一道解往法国。他还说，我们四个避难到萨拉戈萨的同伴之所以能够脱身，全亏了我的机巧；最后他向唐·何塞保证，单凭我个人的品性，也当得起特别的器重——这才给他的颂词收了尾。
 
-这当儿，蒙特里亚把我从头到脚打量了一番；他固然看得出我那身衣服剪裁拙劣、处处开裂，想必也看得出那本是体面人穿的衣装——恰恰凭着这重重叠叠的破损，透露出主人精致的、雍容的、贵族式的出身。他把我端详过后，对我说：“*波拉*！（porra——西班牙语咒骂语，本义‘棍棒’）我没法把你编进圣地亚哥·萨斯燧发枪手连的第三排，我正是那连的上尉；不过你可以进我儿子所在的部队；你要是不愿意，那就得离开萨拉戈萨，因为我们这儿用不着懒汉。至于你，我的朋友唐·罗克，既然你扛不动枪，*波拉*！我们就安排你去军医院当一名看护。”
+这当儿，蒙特里亚把我从头到脚打量了一番；他固然看得出我那身衣服剪裁拙劣、处处开裂，想必也看得出那本是体面人穿的衣装——恰恰凭着这重重叠叠的破损，透露出主人精致的、雍容的、贵族式的出身。他把我端详过后，对我说：「*波拉*！（porra——西班牙语咒骂语，本义『棍棒』）我没法把你编进圣地亚哥·萨斯燧发枪手连的第三排，我正是那连的上尉；不过你可以进我儿子所在的部队；你要是不愿意，那就得离开萨拉戈萨，因为我们这儿用不着懒汉。至于你，我的朋友唐·罗克，既然你扛不动枪，*波拉*！我们就安排你去军医院当一名看护。」
 
 ===Original===
 
@@ -267,7 +282,7 @@ The brusque hospitality of the worthy man astonished us. As he did not receive o
 
 唐·罗克听罢，便借助修辞上的迂回铺陈和得体的省略，委婉地道出了这样一件迫在眉睫的大事：我们每人急需一块肉，还得各配两个面包。只见大名鼎鼎的蒙特里亚眉头一拧，狠狠地瞪着我们，瞪得我们直打颤，生怕就为敢讨口吃的而被撵走。我们怯生生地小声赔着不是，这时，我们的庇护人涨红了脸，如此说道——
 
-“你们居然是饿了？*波拉*！带上十万个*波拉*见鬼去吧！怎么不早说？我像是那种能让朋友挨饿的人吗？*波拉*！你们要知道，我储藏室的房梁上常年挂着一打火腿，还有二十桶里奥哈（Rioja）美酒，千真万确，先生。你们饿了，居然不当着我的面直截了当地说，偏要这么绕来绕去？对我这样的人，这简直是种冒犯。去，孩子们，进屋去，吩咐他们煮四磅牛肉、六打鸡蛋，宰六只小母鸡，再从酒窖里取七壶酒来。我自己的早饭也要。叫邻居们来，工匠们来，我那几个儿子，只要在近处，也都叫来。你们呢，诸位，准备把这些统统‘惩办’掉，承我的情，*波拉*！有什么就吃什么，不必谢我。我们这儿不兴客套。你，唐·罗克先生，还有你，唐·阿拉塞利先生，今天就是在自己家里，*波拉*！明天也是，永远是，*波拉*！唐·何塞·德·蒙特里亚对朋友才是真朋友。他的一切，他的全部家当，都属于他的朋友。”
+「你们居然是饿了？*波拉*！带上十万个*波拉*见鬼去吧！怎么不早说？我像是那种能让朋友挨饿的人吗？*波拉*！你们要知道，我储藏室的房梁上常年挂着一打火腿，还有二十桶里奥哈（Rioja）美酒，千真万确，先生。你们饿了，居然不当着我的面直截了当地说，偏要这么绕来绕去？对我这样的人，这简直是种冒犯。去，孩子们，进屋去，吩咐他们煮四磅牛肉、六打鸡蛋，宰六只小母鸡，再从酒窖里取七壶酒来。我自己的早饭也要。叫邻居们来，工匠们来，我那几个儿子，只要在近处，也都叫来。你们呢，诸位，准备把这些统统『惩办』掉，承我的情，*波拉*！有什么就吃什么，不必谢我。我们这儿不兴客套。你，唐·罗克先生，还有你，唐·阿拉塞利先生，今天就是在自己家里，*波拉*！明天也是，永远是，*波拉*！唐·何塞·德·蒙特里亚对朋友才是真朋友。他的一切，他的全部家当，都属于他的朋友。」
 
 这位可敬之人粗豪直率的待客之道令我们大为惊讶。他既不肯和颜悦色地领受我们的道谢，我们便决定把宫廷里那套矫饰的虚礼搁置一旁；千真万确，早餐席上奉行的是最原始的规矩。
 
@@ -281,11 +296,11 @@ After the breakfast, the work of cutting down trees was continued, and the rich 
 
 ===Chinese===
 
-“你怎么不再多吃点？”唐·何塞问我，“依我看，你就是那种指望靠客套话过活的客套匠。这种做派我不喜欢，我的少爷先生。这让我很难受，我要拿棍子揍你，逼你吃。来，把这杯酒打发掉！宫里能找到比这更好的吗？差得远呢。来，喝，*波拉*！不然我们可要动拳头了。”这一番话害得我吃喝得过了量；可蒙特里亚的慷慨热忱不能不报答，再说，为了一两回消化不良就失掉他的好感，也不值得。
+「你怎么不再多吃点？」唐·何塞问我，「依我看，你就是那种指望靠客套话过活的客套匠。这种做派我不喜欢，我的少爷先生。这让我很难受，我要拿棍子揍你，逼你吃。来，把这杯酒打发掉！宫里能找到比这更好的吗？差得远呢。来，喝，*波拉*！不然我们可要动拳头了。」这一番话害得我吃喝得过了量；可蒙特里亚的慷慨热忱不能不报答，再说，为了一两回消化不良就失掉他的好感，也不值得。
 
 早饭之后，砍树的活计继续进行，这位富有的庄主指挥起来，就像在操办一场节庆演出。
 
-“我们倒要看看，”他说，“这一回他们还敢不敢来攻打城堡。你们没见过我们修的工事吧？他们要想夺取，会发现那是桩顶棘手的差事。我刚捐了两百包羊毛，区区之数，不值一提；就是要我交出最后一块面包皮，我也舍得。”
+「我们倒要看看，」他说，「这一回他们还敢不敢来攻打城堡。你们没见过我们修的工事吧？他们要想夺取，会发现那是桩顶棘手的差事。我刚捐了两百包羊毛，区区之数，不值一提；就是要我交出最后一块面包皮，我也舍得。」
 
 ===Original===
 
@@ -309,11 +324,12 @@ And now I begin to think I am saying too much about this singular man before I d
 His aim was never to hide what he felt; and if this occasionally caused him some trouble in the course of life in regard to questions of little moment, it was a quality which always proved an inestimable treasure in any grave matter, because, with his soul wholly on view, it was impossible to suspect any malice or any double dealing whatever. He readily pardoned offenders, obliged those who sought favors, and gave a large part of his numerous goods to those in need. He dressed neatly, ate abundantly, fasted with much scrupulousness during Lent, and loved the Virgin del Pilar with a fanatical sort of family affection.
 
 ===Chinese===
-还没等我们离开他家，蒙特里亚就跟唐·罗克和我怄上了气，因为我们不肯收下他掏给我们作进城后头一笔开销的钱；于是拍桌子声再度大作，“*波拉*”如骤雨般劈头盖脸，还夹着别的字眼，我就不复述了。不过到最后，我们总算达成了一项保全双方面子的安排。
 
-写到这里我才发觉，还没描画这位奇人的品貌，我已经把他讲得太多了。唐·何塞年约六十，身子骨结实，面色红润，健康之气几乎要溢出体外；家道殷实，于世安稳，对自己心满意足，怀着一颗安宁的良心践行着自己的天命。他的爱国德性与模范操行多得近乎过剩——倘若这类东西也会“过剩”的话。他欠缺教育，确切地说，欠缺那种更精细、更上等的陶冶；在那个年头，像他这样人家的子弟，有的已经开始受这种陶冶了。唐·何塞不通礼节上的种种虚文，而且无论禀性还是习惯，都同社交场里的那些体面客套势不两立——须知那些温婉的应酬、无伤大雅的场面谎，本是人间礼数的根基之一。他自己素来把心挂在袖口上，也巴不得人人都这样，于是他那股子未加驯化的善良，便容不得文雅交谈里司空见惯的种种躲闪迂回。动起怒来他性如烈火，任着性子冲到暴烈的极端，事后却总是悔恨。他从不作伪，一身基督徒的大德还是粗坯，未经打磨，好比一块最华美的大理石，凿子尚未在上面划过一道线。要懂他，须先结识他，对他的乖僻多加担待；不过说句实话，他也实在算不上乖僻，因为他同本省大多数男人原本就是一个模样。
+还没等我们离开他家，蒙特里亚就跟唐·罗克和我怄上了气，因为我们不肯收下他掏给我们作进城后头一笔开销的钱；于是拍桌子声再度大作，「*波拉*」如骤雨般劈头盖脸，还夹着别的字眼，我就不复述了。不过到最后，我们总算达成了一项保全双方面子的安排。
 
-他立身处世，从不刻意掩藏自己的感受；这在日常无关紧要的小事上偶尔给他招来些麻烦，可一逢重大关头，这份品性却总是无价之宝——因为他的灵魂整个儿摆在明处，任谁也无法疑心他怀有什么恶意、耍什么两面手腕。冒犯他的人，他轻易就宽恕；有求于他的人，他慨然相助；偌大家私的一大部分，他都散给了穷乏之人。他衣着整洁，食量豪宏，大斋期斋戒得一丝不苟，对皮拉尔圣母更怀着一近乎狂热的、家人般的挚爱。
+写到这里我才发觉，还没描画这位奇人的品貌，我已经把他讲得太多了。唐·何塞年约六十，身子骨结实，面色红润，健康之气几乎要溢出体外；家道殷实，于世安稳，对自己心满意足，怀着一颗安宁的良心践行着自己的天命。他的爱国德性与模范操行多得近乎过剩——倘若这类东西也会「过剩」的话。他欠缺教育，确切地说，欠缺那种更精细、更上等的陶冶；在那个年头，像他这样人家的子弟，有的已经开始受这种陶冶了。唐·何塞不通礼节上的种种虚文，而且无论禀性还是习惯，都同社交场里的那些体面客套势不两立——须知那些温婉的应酬、无伤大雅的场面谎，本是人间礼数的根基之一。他自己素来把心挂在袖口上，也巴不得人人都这样，于是他那股子未加驯化的善良，便容不得文雅交谈里司空见惯的种种躲闪迂回。动起怒来他性如烈火，任着性子冲到暴烈的极端，事后却总是悔恨。他从不作伪，一身基督徒的大德还是粗坯，未经打磨，好比一块最华美的大理石，凿子尚未在上面划过一道线。要懂他，须先结识他，对他的乖僻多加担待；不过说句实话，他也实在算不上乖僻，因为他同本省大多数男人原本就是一个模样。
+
+他立身处世，从不刻意掩藏自己的感受；这在日常无关紧要的小事上偶尔给他招来些麻烦，可一逢重大关头，这份品性却总是无价之宝——因为他的灵魂整个儿摆在明处，任谁也无法疑心他怀有什么恶意、耍什么两面手腕。冒犯他的人，他轻易就宽恕；有求于他的人，他慨然相助；偌大家私的一大部分，他都散给了穷乏之人。他衣着整洁，食量豪宏，大斋期斋戒得一丝不苟，对皮拉尔圣母更怀着一种近乎狂热的、家人般的挚爱。
 
 ===Original===
 His language was not, as we have shown, a model of elegance, and he himself confessed, as the greatest of his defects, the habit of saying *porra* every minute, and again, *porra*! without the slightest necessity. But more than once I heard him say, knowing his fault, he had not been able to correct it, for the *porras* came out of his mouth without his knowing it.
@@ -325,13 +341,14 @@ Don José had a wife and three children. She was Doña Leocadia Sarriera, by bir
 “There are all kinds,” he answered; “but men made of stuff like Don José and his family are plentiful in this land of Aragón.”
 
 ===Chinese===
+
 前文已经说过，他的言谈算不得典雅的典范；他自己也供认不讳：他最大的毛病，就是每隔一分钟便要骂一声 *波拉*，跟着又是一声 *波拉*！全无半点必要。可我不止一次听他亲口说，他明知这个毛病，却怎么也改不掉，因为那些 *波拉* 总是不知不觉便从他嘴里溜了出来。
 
 唐·何塞有一位太太、三个子女。太太是堂娜·莱奥卡迪娅·萨列拉（Doña Leocadia Sarriera），本是纳瓦拉（Navarre）人。长子与女儿都已成婚，给老人添了孙辈。次子名叫奥古斯丁，注定要献身教会，与那位同他同名同姓的叔父——塞奥的副主教——走的是同一条路。这一家人，我都在同一天里结识了，而且发现他们是天底下顶好的人。他们待我那样恩厚，那份慷慨简直压得我喘不过气。哪怕他们从我落生那天就认识我，也不过如此热诚了。他们的好意发乎慷慨的天性，自然流露，一直沁到我魂灵深处；而我素来便有一份招人疼爱的本事，也就从第一天起报以一片至诚。
 
-当天夜里，在我们分到的那间屋子里准备就寝时，我对朋友说：“唐·罗克先生，我从没见过这样的人家。阿拉贡人人都是这般模样吗？”
+当天夜里，在我们分到的那间屋子里准备就寝时，我对朋友说：「唐·罗克先生，我从没见过这样的人家。阿拉贡人人都是这般模样吗？」
 
-“什么样的人都有，”他答道，“不过像唐·何塞和他一家人这种材质的人，在阿拉贡这片土地上可多得很。”
+「什么样的人都有，」他答道，「不过像唐·何塞和他一家人这种材质的人，在阿拉贡这片土地上可多得很。」
 
 ===Original===
 Next day we occupied ourselves with my enlistment. The spirit of the men who were enlisting filled me with such enthusiasm that nothing seemed to me so noble as to follow glory, even afar off. Everybody knows that in those days Saragossa and the Saragossans had obtained a fabulous renown, that their heroism stimulated the imagination. Everything referring to the famous siege of the immortal city partook on the lips of narrators of the proportions and colors of the heroic age. With distance, the actions of the Saragossans acquired great dimensions. In England and Germany, where they were considered the Numantines of modern times, those half-naked peasants, with rope sandals on their feet and the bright Saragossan kerchief on their heads, became like figures of mythology.
@@ -343,11 +360,12 @@ Next day we occupied ourselves with my enlistment. The spirit of the men who wer
 The fame of this and other phrases has gone round the world.
 
 ===Chinese===
+
 第二天，我们便张罗起我投军的事。应征入伍的人们那股子热气，把我烧得满腔激情，只觉得天底下再没有比追随荣耀——哪怕远远地追随——更高尚的事了。谁都知道，那些日子里，萨拉戈萨和萨拉戈萨人已经赢得了神话般的声名，他们的英雄事迹激荡着人们的想象。凡与这座不朽之城那场著名围城相关的一切，自讲述者口中道出，都带上了英雄时代的规模与色彩。距离一远，萨拉戈萨人的壮举便愈发显得宏大。在英国和德意志，人们把他们视为当代的努曼西亚人（Numantines，古西班牙抗罗马、死守孤城的英雄）；那些半裸着身子的庄稼汉，脚上蹬着麻绳凉鞋，头上扎着鲜艳的萨拉戈萨头巾，俨然已化作神话里的人物。
 
-第一次围城时，法军眼见几个衣衫褴褛的贫苦乡民这般坚贞，不胜钦佩，便喊话说：“投降吧，我们给你们衣裳穿。”
+第一次围城时，法军眼见几个衣衫褴褛的贫苦乡民这般坚贞，不胜钦佩，便喊话说：「投降吧，我们给你们衣裳穿。」
 
-他们回答道：“我们不懂怎样投降；我们的躯体，将以荣耀为衣裳。”
+他们回答道：「我们不懂怎样投降；我们的躯体，将以荣耀为衣裳。」
 
 这一句以及另外几句豪言的名声，早已传遍全世界。
 
@@ -398,17 +416,18 @@ The Montoria family had many a pleasant anticipation of the day when Augustine w
 “Life is a trifle, and its importance is not worth thinking of.”
 
 ===Chinese===
-“加夫列尔，”一天早晨他对我说，“你就不觉得手痒，想砸点什么吗？”
 
-“奥古斯丁，你就不觉得手痒，想砸点什么吗？”我应道。可见我们相识才三天，就已经彼此“你”呀“你”地相称，不见外了。
+「加夫列尔，」一天早晨他对我说，「你就不觉得手痒，想砸点什么吗？」
 
-“不怎么想，”他说，“万一头一颗子弹就把我们撂倒了呢！”
+「奥古斯丁，你就不觉得手痒，想砸点什么吗？」我应道。可见我们相识才三天，就已经彼此「你」呀「你」地相称，不见外了。
 
-“我们将为祖国、为萨拉戈萨而死；虽说后人不会记得我们，可为这样的事业战死沙场，终究是件光荣的事。”
+「不怎么想，」他说，「万一头一颗子弹就把我们撂倒了呢！」
 
-“你说得对，”他黯然答道，“可是，死总归可惜。我们还年轻。谁知道老天这辈子给我们安排了什么呢？”
+「我们将为祖国、为萨拉戈萨而死；虽说后人不会记得我们，可为这样的事业战死沙场，终究是件光荣的事。」
 
-“性命是桩小事，它有多了不起，犯不着费神去想。”
+「你说得对，」他黯然答道，「可是，死总归可惜。我们还年轻。谁知道老天这辈子给我们安排了什么呢？」
+
+「性命是桩小事，它有多了不起，犯不着费神去想。」
 
 ===Original===
 “That is for the aged to say, but not us who are just beginning to live. Frankly, I do not wish to die in this terrible circle which the French have drawn about us. In the other siege, however, all the students of the Seminary took arms, and I confess that I was more valiant then than now. A peculiar zeal filled my blood, and I threw myself into places of greatest danger without fear of death. Today does not find me the same. I am timid and afraid, and when a gun goes off, it makes me tremble.”
@@ -418,13 +437,14 @@ The Montoria family had many a pleasant anticipation of the day when Augustine w
 Day was breaking, and between the irregular-tiled roofs of the city, between the spires and minarets, the balconies and the cupolas of the churches, the Torre Nueva, old and unfinished, stood out distinctly.
 
 ===Chinese===
-“那话该由上了年纪的人去说，不该由我们这些日子才开头的人说。老实讲，我不想死在法国人绕着我们四周画下的这道可怕的圈子里。不过，上一次围城那阵子，神学院的学生全都拿起了武器，我承认，那时的我比现在勇敢。一股异样的热忱灌满了我的血，我奋身往最危险的地方里闯，浑然不知怕死。今天的我可不一样了。我又胆小、又心慌，枪一响，我就发抖。”
 
-“这很自然。人还没把危险放在心上的时候，恐惧根本不存在。要说这个，人家都讲，最勇敢的士兵恰恰是新兵。”
+「那话该由上了年纪的人去说，不该由我们这些日子才开头的人说。老实讲，我不想死在法国人绕着我们四周画下的这道可怕的圈子里。不过，上一次围城那阵子，神学院的学生全都拿起了武器，我承认，那时的我比现在勇敢。一股异样的热忱灌满了我的血，我奋身往最危险的地方里闯，浑然不知怕死。今天的我可不一样了。我又胆小、又心慌，枪一响，我就发抖。」
 
-“那倒未必。说实话，加夫列尔，我承认，单是死这件事，在我看来算不得最大的灾祸。可我要是死了，有一桩托付要交给你，希望你像个好朋友似的，仔仔细细替我办到。把我这话听仔细了。你瞧见那座朝这边倾过来的塔了吧？它像是要看看这儿在出什么事，或是听听我们在说什么？”
+「这很自然。人还没把危险放在心上的时候，恐惧根本不存在。要说这个，人家都讲，最勇敢的士兵恰恰是新兵。」
 
-“新塔？我瞧见了。你要为那位小姐交给我什么差事？”
+「那倒未必。说实话，加夫列尔，我承认，单是死这件事，在我看来算不得最大的灾祸。可我要是死了，有一桩托付要交给你，希望你像个好朋友似的，仔仔细细替我办到。把我这话听仔细了。你瞧见那座朝这边倾过来的塔了吧？它像是要看看这儿在出什么事，或是听听我们在说什么？」
+
+「新塔？我瞧见了。你要为那位小姐交给我什么差事？」
 
 天正破晓。在城市高高低低的瓦屋顶之间，在尖塔与宣礼楼之间，在教堂的露台与穹顶之间，那座上了年纪、未曾完工的新塔，清清楚楚地凸显出来。
 
@@ -436,15 +456,16 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
 “For mass, it is ringing for mass,” said Augustine, with great emotion. “Do you not hear the cracked bell?”
 
 ===Chinese===
-“听仔细了！”奥古斯丁说，“要是这正在放亮的这一天里，头一发枪弹就把我送了命，那么等仗打完、队伍解散之后，你必须上那儿去。”
 
-“上新塔去？瞧我的！我到了。我进去啦！”
+「听仔细了！」奥古斯丁说，「要是这正在放亮的这一天里，头一发枪弹就把我送了命，那么等仗打完、队伍解散之后，你必须上那儿去。」
 
-“不，老兄，不是进去。听着，我说给你听。你走到圣费利佩广场（Plaza de San Felipe），塔就在那儿。往那边瞧！看见那座大建筑旁边还有一座塔吗？一座小钟楼？它侍立在它主人座堂司铎的跟前，活像个辅祭——那座大塔才是司铎。”
+「上新塔去？瞧我的！我到了。我进去啦！」
 
-“看见了，这会儿我认出那个辅祭来了。要是我没弄错，那是圣费利佩的钟楼。这该死的玩意儿这会儿正敲着钟呢！”
+「不，老兄，不是进去。听着，我说给你听。你走到圣费利佩广场（Plaza de San Felipe），塔就在那儿。往那边瞧！看见那座大建筑旁边还有一座塔吗？一座小钟楼？它侍立在它主人座堂司铎的跟前，活像个辅祭——那座大塔才是司铎。」
 
-“敲弥撒钟呢，敲的是弥撒钟，”奥古斯丁说，情绪激动万分，“你难道听不见那口破裂的钟？”
+「看见了，这会儿我认出那个辅祭来了。要是我没弄错，那是圣费利佩的钟楼。这该死的玩意儿这会儿正敲着钟呢！」
+
+「敲弥撒钟呢，敲的是弥撒钟，」奥古斯丁说，情绪激动万分，「你难道听不见那口破裂的钟？」
 
 ===Original===
 “Very plainly. Let us know what I have to say to this Mr. Altar-boy who is ringing the cracked bell.”
@@ -454,15 +475,16 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
 “There I stop, and there I am!”
 
 ===Chinese===
-“听得真真儿的。那就让我知道知道，该对这位敲着破钟的辅祭小先生说些什么吧。”
 
-“不，不，跟他不相干。你到了圣费利佩广场。要是你细看那座钟楼，会瞧见它坐落在一个拐角上，打这个拐角伸出一条窄街。你打那儿进去，左手边走不多远，又是另一条街，又窄又背静，叫安东·特里约街（Antón Trillo）。你顺着它一直走到教堂背后。在那儿你会看见一座房子。你在那儿停下——”
+「听得真真儿的。那就让我知道知道，该对这位敲着破钟的辅祭小先生说些什么吧。」
 
-“然后我就往回走？”
+「不，不，跟他不相干。你到了圣费利佩广场。要是你细看那座钟楼，会瞧见它坐落在一个拐角上，打这个拐角伸出一条窄街。你打那儿进去，左手边走不多远，又是另一条街，又窄又背静，叫安东·特里约街（Antón Trillo）。你顺着它一直走到教堂背后。在那儿你会看见一座房子。你在那儿停下——」
 
-“不；房子近旁有座园子，有扇小园门，漆的是巧克力色。你在那儿停下。”
+「然后我就往回走？」
 
-“我停下，我不就到地方了嘛！”
+「不；房子近旁有座园子，有扇小园门，漆的是巧克力色。你在那儿停下。」
+
+「我停下，我不就到地方了嘛！」
 
 ===Original===
 “No, old man. You will see﻿—”
@@ -473,17 +495,18 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
 “Well, let us suppose that she comes.”
 
 ===Chinese===
-“不，老伙计。你听着——”
 
-“你比你身上这件衬衫还要白呢，我的奥古斯丁。又是这些塔啦，又是这些个‘停下’，到底都是什么意思？”
+「不，老伙计。你听着——」
 
-“意思是，”我的朋友接着说，越发地窘，“过不了多久，你人就要到那儿了。我要你夜里去。好，你到了那儿。你停下。稍等一会儿，再走到对面的人行道上去。你伸长脖子，就看见园墙上头有一扇窗。你捡一颗小石子，朝那玻璃窗上轻轻地扔，别砸坏多少东西。”
+「你比你身上这件衬衫还要白呢，我的奥古斯丁。又是这些塔啦，又是这些个『停下』，到底都是什么意思？」
 
-“转眼间她就出来啦！”
+「意思是，」我的朋友接着说，越发地窘，「过不了多久，你人就要到那儿了。我要你夜里去。好，你到了那儿。你停下。稍等一会儿，再走到对面的人行道上去。你伸长脖子，就看见园墙上头有一扇窗。你捡一颗小石子，朝那玻璃窗上轻轻地扔，别砸坏多少东西。」
 
-“不；沉住气。她来不来，你怎么知道？”
+「转眼间她就出来啦！」
 
-“好吧，那咱们就假定她来了。”
+「不；沉住气。她来不来，你怎么知道？」
+
+「好吧，那咱们就假定她来了。」
 
 ===Original===
 “Before I tell you another thing, you must understand that it is there the goodman Candiola lives. Do you know who Candiola is? Well, he is a citizen of Saragossa, a man who, as they say, has in his house a cellar full of money. He is avaricious and a usurer, and when he lends he guts his customers. He knows more about debtors, laws, and foreclosures than the whole court and council of Castile. Whoever goes to law with him is lost.”
@@ -491,11 +514,12 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
 “Nothing of the sort. You will see a wretched-looking house that seems about to fall down. I tell you that that goodman Candiola is a miser. He does not waste a real that he can help. And if you should see him about here you would give him alms. I will tell you another thing; he is never seen in Saragossa, and they call him goodman Candiola in mockery and contempt. His name is Don Jerónimo de Candiola; he is a native of Mallorca, if I am not mistaken.”
 
 ===Chinese===
-“在我告诉你别的之前，你先得弄明白，住在那儿的是老好人坎迪奥拉（Candiola）。你可知道坎迪奥拉是谁？嘿，他是萨拉戈萨的一个市民，据人家说，家里有一地窖的钱。他贪得无厌，是个放债的，放起债来能把主顾开膛破肚。论欠债人的底细、法律的门道、抵押没收的名堂，他比整个卡斯蒂利亚的法庭和议事会懂得还多。谁同他打官司，谁就完了。”
 
-“照这么一说，这扇漆成巧克力色园门的宅子，该是一座了不得的府邸了。”
+「在我告诉你别的之前，你先得弄明白，住在那儿的是老好人坎迪奥拉（Candiola）。你可知道坎迪奥拉是谁？嘿，他是萨拉戈萨的一个市民，据人家说，家里有一地窖的钱。他贪得无厌，是个放债的，放起债来能把主顾开膛破肚。论欠债人的底细、法律的门道、抵押没收的名堂，他比整个卡斯蒂利亚的法庭和议事会懂得还多。谁同他打官司，谁就完了。」
 
-“根本不是那么回事。你会看见一座寒碜的房子，一副眼看要塌的样子。我告诉你，那位老好人坎迪奥拉是个吝啬鬼。能不破费的里亚尔，他一个也不乱花。你要是在这一带撞见他，你准会施舍他几个钱。我再告诉你一件事；他在萨拉戈萨从来不照面，人家叫他老好人坎迪奥拉，是拿这话嘲弄他、作贱他。他名叫唐·赫罗尼莫·德·坎迪奥拉（Don Jerónimo de Candiola）；要是我没记错，他老家在马略卡（Mallorca）。”
+「照这么一说，这扇漆成巧克力色园门的宅子，该是一座了不得的府邸了。」
+
+「根本不是那么回事。你会看见一座寒碜的房子，一副眼看要塌的样子。我告诉你，那位老好人坎迪奥拉是个吝啬鬼。能不破费的里亚尔，他一个也不乱花。你要是在这一带撞见他，你准会施舍他几个钱。我再告诉你一件事；他在萨拉戈萨从来不照面，人家叫他老好人坎迪奥拉，是拿这话嘲弄他、作贱他。他名叫唐·赫罗尼莫·德·坎迪奥拉（Don Jerónimo de Candiola）；要是我没记错，他老家在马略卡（Mallorca）。」
 
 ===Original===
 “And this Candiola has a daughter?”
@@ -505,15 +529,16 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
 “Very well. I arrive there. I throw the stone. She comes, and I tell her﻿—”
 
 ===Chinese===
-“这位坎迪奥拉有个女儿？”
 
-“等等，老兄，你这个人真是急！他有没有女儿，你怎么知道的？”他答道，拿这些支吾搪塞遮掩自己的心慌。“好吧，我正要告诉你：坎迪奥拉贪心大、心肠黑，城里人人都恨他。多少穷人叫他毁了家，又叫他送进牢里。更糟的是，上回围城，这场战争他一文钱不出，武器也不拿，伤兵也不往家里收，一个比塞塔（peseta）也别想从他身上榨出来；有一天他竟说，钱给约翰还是给彼得，横竖都是一回事，为这话他差点给抓起来。”
+「这位坎迪奥拉有个女儿？」
 
-“好家伙，这扇巧克力色园门里宅子的主人，可真是个角儿！要是石子砸上窗子，老好人坎迪奥拉拎着根大棒子出来，为我招惹他女儿，结结实实揍我一顿，那可怎么好？”
+「等等，老兄，你这个人真是急！他有没有女儿，你怎么知道的？」他答道，拿这些支吾搪塞遮掩自己的心慌。「好吧，我正要告诉你：坎迪奥拉贪心大、心肠黑，城里人人都恨他。多少穷人叫他毁了家，又叫他送进牢里。更糟的是，上回围城，这场战争他一文钱不出，武器也不拿，伤兵也不往家里收，一个比塞塔（peseta）也别想从他身上榨出来；有一天他竟说，钱给约翰还是给彼得，横竖都是一回事，为这话他差点给抓起来。」
 
-“别犯傻！嘘！你该知道，天一擦黑，坎迪奥拉就把自己关进一间地下室，在那儿数他的钱，一直数过后半夜。呸！这会儿他正忙着呢。邻居们说，听得见那里头一阵闷响，像是一袋一袋的钱币往外倒。”
+「好家伙，这扇巧克力色园门里宅子的主人，可真是个角儿！要是石子砸上窗子，老好人坎迪奥拉拎着根大棒子出来，为我招惹他女儿，结结实实揍我一顿，那可怎么好？」
 
-“很好。我到了那儿。我扔了石子。她出来了，我对她说——”
+「别犯傻！嘘！你该知道，天一擦黑，坎迪奥拉就把自己关进一间地下室，在那儿数他的钱，一直数过后半夜。呸！这会儿他正忙着呢。邻居们说，听得见那里头一阵闷响，像是一袋一袋的钱币往外倒。」
+
+「很好。我到了那儿。我扔了石子。她出来了，我对她说——」
 
 ===Original===
 “You tell her that I am dead. No, don’t be cruel; give her this amulet. No, tell her﻿—no, it will be better to tell her nothing.”
@@ -523,15 +548,16 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
 “No, it is enough that she learns of my death. You must do as I tell you.”
 
 ===Chinese===
-“你告诉她，我死了。不，别这么狠心；把这个护身符给她。不，告诉她——不，还是什么都不告诉她的好。”
 
-“那我就把护身符给她？”
+「你告诉她，我死了。不，别这么狠心；把这个护身符给她。不，告诉她——不，还是什么都不告诉她的好。」
 
-“万万不可。护身符不要带给她。”
+「那我就把护身符给她？」
 
-“哦，哦，这下我懂了。她一出来，我就道一声晚安，自己哼着小曲儿开路：‘皮拉尔圣母说——’”
+「万万不可。护身符不要带给她。」
 
-“不，让她知道我的死讯就够了。你必须照我吩咐的办。”
+「哦，哦，这下我懂了。她一出来，我就道一声晚安，自己哼着小曲儿开路：『皮拉尔圣母说——』」
+
+「不，让她知道我的死讯就够了。你必须照我吩咐的办。」
 
 ===Original===
 “But if you don’t tell me anything.”
@@ -540,13 +566,14 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
 “There is one thing which I have left out, Gabriel, and I shall tell it to you frankly. I have had many, very many great desires to confide to you this secret which weighs upon my breast. To whom could I tell it but to you, my friend? If I did not tell you, my heart would break like a pomegranate. I have been greatly afraid of telling it at night in my dreams. Because of this fear I cannot sleep. If my father, my mother, my brother, suspected it, they would kill me.”
 
 ===Chinese===
-“可你什么也没吩咐我呀。”
 
-“你这个人真是急！等等。兴许今天他们还杀不成我呢。”
+「可你什么也没吩咐我呀。」
 
-“倒也是。真是白操心一场！”
+「你这个人真是急！等等。兴许今天他们还杀不成我呢。」
 
-“有一件事我一直漏着没说，加夫列尔，我这就坦坦白白告诉你。这个压在我心口的秘密，我有多少回、多少回想向你吐露了。除了你，我的朋友，我还能讲给谁听？要是不讲给你听，我的心就会像石榴一样绽开。我一直怕得很，怕夜里说梦话把它讲了出来。就为这个怕，我睡不着觉。要是叫我父亲、我母亲、我哥哥起了疑心，他们会宰了我的。”
+「倒也是。真是白操心一场！」
+
+「有一件事我一直漏着没说，加夫列尔，我这就坦坦白白告诉你。这个压在我心口的秘密，我有多少回、多少回想向你吐露了。除了你，我的朋友，我还能讲给谁听？要是不讲给你听，我的心就会像石榴一样绽开。我一直怕得很，怕夜里说梦话把它讲了出来。就为这个怕，我睡不着觉。要是叫我父亲、我母亲、我哥哥起了疑心，他们会宰了我的。」
 
 ===Original===
 “And the fathers at the Seminary?”
@@ -554,11 +581,12 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
 “And is Mariquilla nice?”
 
 ===Chinese===
-“神学院里那些神父呢？”
 
-“别提那些神父。你听着。我要告诉你，我遭了什么事。你可认识林孔神父（Father Rincón）？嘿，林孔神父顶喜欢我，从前天天傍晚都要带我出来遛弯儿，沿着河边，要么往托雷罗（Torrero），要么往胡斯利沃尔大道（Juslibol）那头去。我们谈神学，谈文学。林孔对大诗人贺拉斯（Horace）热乎得了不得，常这么说：‘可惜那个人不是基督徒，不然都可以给他封圣。’他随身总揣着一小册埃尔泽维尔版（Elzevir），爱它赛过自己的眼珠子。走累了，他就坐下念，我们两个便想到什么品评什么。好，现在我告诉你，林孔神父是堂娜·玛丽亚·林孔（Doña Maria Rincón）的亲戚——她是坎迪奥拉的亡妻——在蒙萨尔巴尔瓦大道（Monzalbarba）上有点田产，带一座寒碜的小乡舍，与其说是房子，不如说是间窝棚，可绿树掩映，望出去埃布罗河的景致美极了。有一天下午，我们念完那首《玫瑰丛中，多少苗条的少年为你痴迷》（*Quis multa gracilis te puer in rosa*），我的老师要去探望他的亲戚。我们去了；进了园子，坎迪奥拉不在，他女儿迎上前来，林孔对她说：‘玛丽基亚（Mariquilla），去给这位少爷摘些桃子来，再给我倒一杯你知道的那个。’”
+「神学院里那些神父呢？」
 
-“那玛丽基亚长得俊吗？”
+「别提那些神父。你听着。我要告诉你，我遭了什么事。你可认识林孔神父（Father Rincón）？嘿，林孔神父顶喜欢我，从前天天傍晚都要带我出来遛弯儿，沿着河边，要么往托雷罗（Torrero），要么往胡斯利沃尔大道（Juslibol）那头去。我们谈神学，谈文学。林孔对大诗人贺拉斯（Horace）热乎得了不得，常这么说：『可惜那个人不是基督徒，不然都可以给他封圣。』他随身总揣着一小册埃尔泽维尔版（Elzevir），爱它赛过自己的眼珠子。走累了，他就坐下念，我们两个便想到什么品评什么。好，现在我告诉你，林孔神父是堂娜·玛丽亚·林孔（Doña Maria Rincón）的亲戚——她是坎迪奥拉的亡妻——在蒙萨尔巴尔瓦大道（Monzalbarba）上有点田产，带一座寒碜的小乡舍，与其说是房子，不如说是间窝棚，可绿树掩映，望出去埃布罗河的景致美极了。有一天下午，我们念完那首《玫瑰丛中，多少苗条的少年为你痴迷》（*Quis multa gracilis te puer in rosa*），我的老师要去探望他的亲戚。我们去了；进了园子，坎迪奥拉不在，他女儿迎上前来，林孔对她说：『玛丽基亚（Mariquilla），去给这位少爷摘些桃子来，再给我倒一杯你知道的那个。』」
+
+「那玛丽基亚长得俊吗？」
 
 ===Original===
 “Don’t ask that. What if she is nice? You shall see. Father Rincón stroked his beard, and turning towards me said, ‘Augustine, confess that in your lifetime you have never seen a more perfect face than this one. Look at those eyes of fire, that angel’s mouth, and that bit of heaven for a brow.’ I was trembling, and Mariquilla laughed, her face all rosy red. Then Rincón continued, saying, ‘To you, who are a future father of the church, an example, a young pattern, without other passion than that for books, this divinity may show herself. Jove! admire here the admirable work of the Supreme Creator. Observe the expression of that face, the sweetness of those glances, the grace of that smile, the freshness, the delicacy of that complexion, the fineness of that skin, and confess that if heaven is beautiful, flowers, mountains, light, all the creations of God are nothing beside woman, the most perfect and finished work of the immortal hand.’ Thus spoke my teacher, and I, mute and astonished, did not cease to contemplate that master work which was certainly better than the *Aeneid*. I cannot tell you what I felt. Imagine the Ebro, that great river, which descends from its springs to give itself to the sea, all at once changing its channel and trying to run upward, returning to the Asturias. The same thing took place in my spirit. I myself was astonished that all my ideas had been changed from their wonted course and turned backward, cutting I know not what new channels. I assure you I was astonished, and I am yet. Looking at her without satisfying the longing of my soul or of my eyes, I said to myself, ‘I love her in a wonderful way! How is it that until now I have never fallen in love?’ I had never seen Mariquilla until that moment.”
@@ -571,16 +599,15 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
  interea et tacitum vivit sub pectore vulnus.
 
 ===Chinese===
-“这还用问。就算她俊，又怎么样？你听着。林孔神父捋着胡子，朝我转过身来说：‘奥古斯丁，你认了吧，你这一辈子没见过比这更周正的脸。瞧那双火一样的眼睛，那张天使的嘴，还有充当前额的那一小片天空。’我抖着，玛丽基亚笑起来，一张脸红得像玫瑰似的。接着林孔又往下说：‘你呢，是教会将来的神父，是表率，是青年的楷模，除了书本再没有旁的爱好，这位神明才肯向你显现。朱庇特啊！来瞻仰至高造物主这令人叹服的杰作吧。你看那面容的神情，那眼波的温存，那微笑的娟好，那容色的鲜润娇嫩，那肌肤的细密，然后你认了吧：就算天国是美的，花朵、山峦、光明，上帝的一切造物，同女人一比都不算什么——她才是那双不朽的手最完美、最完备的作品。’我的老师这么说着，我呢，哑口无言、满心惊愕，只是望着那件杰作出神——它委实比《埃涅阿斯纪》（*Aeneid*）还要好。我说不出我心里是什么滋味。你想一想埃布罗河，那条浩浩荡荡的大河，从源头一路奔下来，本要把自己交给大海，却忽然改了道，掉头往上，要流回阿斯图里亚斯（Asturias）去。我心灵里出的事，就是这一桩。连我自己都吃惊，我全部的心思竟一改往常的流向，倒卷了回去，开出不知什么样的新河床来。我向你担保，我那时吃惊，如今还吃惊。望着她，我心里的饥渴、眼睛的饥渴都解不了，我对自己说：‘我以奇妙的方式爱着她！怎么直到今天，我才头一回恋爱？’在那以前，我从来没有见过玛丽基亚。”
 
-“那桃子呢？”
+「这还用问。就算她俊，又怎么样？你听着。林孔神父捋着胡子，朝我转过身来说：『奥古斯丁，你认了吧，你这一辈子没见过比这更周正的脸。瞧那双火一样的眼睛，那张天使的嘴，还有充当前额的那一小片天空。』我抖着，玛丽基亚笑起来，一张脸红得像玫瑰似的。接着林孔又往下说：『你呢，是教会将来的神父，是表率，是青年的楷模，除了书本再没有旁的爱好，这位神明才肯向你显现。朱庇特啊！来瞻仰至高造物主这令人叹服的杰作吧。你看那面容的神情，那眼波的温存，那微笑的娟好，那容色的鲜润娇嫩，那肌肤的细密，然后你认了吧：就算天国是美的，花朵、山峦、光明，上帝的一切造物，同女人一比都不算什么——她才是那双不朽的手最完美、最完备的作品。』我的老师这么说着，我呢，哑口无言、满心惊愕，只是望着那件杰作出神——它委实比《埃涅阿斯纪》（*Aeneid*）还要好。我说不出我心里是什么滋味。你想一想埃布罗河，那条浩浩荡荡的大河，从源头一路奔下来，本要把自己交给大海，却忽然改了道，掉头往上，要流回阿斯图里亚斯（Asturias）去。我心灵里出的事，就是这一桩。连我自己都吃惊，我全部的心思竟一改往常的流向，倒卷了回去，开出不知什么样的新河床来。我向你担保，我那时吃惊，如今还吃惊。望着她，我心里的饥渴、眼睛的饥渴都解不了，我对自己说：『我以奇妙的方式爱着她！怎么直到今天，我才头一回恋爱？』在那以前，我从来没有见过玛丽基亚。」
 
-“玛丽基亚在我跟前心慌意乱，一如我在她跟前。林孔神父去找园丁，打听法国人侵占田产的事（那时是九月初刚过，第一次围城解除后一个月），玛丽基亚同我就单独留了下来。单独两人！我的头一个冲动是撒腿就跑；她呢，后来她告诉我，她也一样。她没有跑，我也没有跑。我们留在了那儿。忽然，我觉得自己心智里起了一场不寻常的运动。我打破沉默，开口同她说话。起先我们净谈些不相干的闲事，可涌上我心头的念头，却超出了我平常的悟性，超乎寻常，我便一股脑儿、一股脑儿、一股脑儿全说了出来。玛丽基亚答得少，可她的眼睛，比开口说话还要雄辩。末了林孔神父一喊，我们就动身了。我向她告辞，低声说我们很快会再见。我们回萨拉戈萨去。是啊，街道、树木、埃布罗河、皮拉尔圣母的穹顶、萨拉戈萨的钟楼、来往的行人、房屋、园墙、石板路、风声、街上的狗，在我眼里全都变了样，一切都变了，天和地都换了个新。我的好老师又捧起贺拉斯来念，我却说贺拉斯一文不值。他要我留下同他吃饭，还拿绝交来吓唬我。我热热烈烈地捧维吉尔（Virgil），诵起那著名的诗句——
+「那桃子呢？」
+
+「玛丽基亚在我跟前心慌意乱，一如我在她跟前。林孔神父去找园丁，打听法国人侵占田产的事（那时是九月初刚过，第一次围城解除后一个月），玛丽基亚同我就单独留了下来。单独两人！我的头一个冲动是撒腿就跑；她呢，后来她告诉我，她也一样。她没有跑，我也没有跑。我们留在了那儿。忽然，我觉得自己心智里起了一场不寻常的运动。我打破沉默，开口同她说话。起先我们净谈些不相干的闲事，可涌上我心头的念头，却超出了我平常的悟性，超乎寻常，我便一股脑儿、一股脑儿、一股脑儿全说了出来。玛丽基亚答得少，可她的眼睛，比开口说话还要雄辩。末了林孔神父一喊，我们就动身了。我向她告辞，低声说我们很快会再见。我们回萨拉戈萨去。是啊，街道、树木、埃布罗河、皮拉尔圣母的穹顶、萨拉戈萨的钟楼、来往的行人、房屋、园墙、石板路、风声、街上的狗，在我眼里全都变了样，一切都变了，天和地都换了个新。我的好老师又捧起贺拉斯来念，我却说贺拉斯一文不值。他要我留下同他吃饭，还拿绝交来吓唬我。我热热烈烈地捧维吉尔（Virgil），诵起那著名的诗句——
 
 > Est mollis flamma medullas
->  interea et tacitum vivit sub pectore vulnus.
->
-> （火焰正熔蚀我的骨髓，那无声的创伤仍在胸中隐然存活。）
+> interea et tacitum vivit sub pectore vulnus.（火焰正熔蚀我的骨髓，那无声的创伤仍在胸中隐然存活。）
 
 ===Original===
 “This was about the first of September,” said I, “and since then?”
@@ -588,9 +615,10 @@ Day was breaking, and between the irregular-tiled roofs of the city, between the
 Augustine said no more. A cannon-shot sounded from the side of Mount Torrero, and we both turned in that direction.
 
 ===Chinese===
-“这是九月初前后的事，”我说，“打那以后呢？”
 
-“打那一天起，我开始了新的生活。它打一股火烧似的不安开场，夺走了我的睡眠，叫一切不是玛丽基亚的东西，在我眼里都败了味。连我自己父亲的家，我都恨住；我一个人在萨拉戈萨四郊游荡，不带个伴儿，在孤独里给我的心灵讨一口安宁。我恨学院，恨一切书本同神学；到了十月，他们要我立下誓约，把自己关进那座圣洁的宅子里去住，我便装病，好赖在自己家里。多亏这场战争把我们统统变成了兵，我才活得自由自在，白天黑夜什么时辰都能出门，常见着她，同她说着话。我上她家去，打出约好的暗号；她下来，打开格栅窗；我们一谈，就是好几个钟头。有人打旁边过，可我拿斗篷一直裹到眼睛。有这一层，再加夜色沉沉，谁也认不出我。要说这个，街上的孩子们还彼此打听呢：‘这个追坎迪奥拉家姑娘的是谁呀？’前几天夜里，怕被人撞破，我们便不在格栅窗前谈了。玛丽基亚下来，开了园门，我进了园。谁也发现不了我们，因为唐·赫罗尼莫只当她上了床，自回房里数他的钱去了；家里就一个老女仆，把我们护在她的翅膀底下。我们在园子里，单独坐在几级石阶上，望着月亮的清辉从一株高大黑杨的枝桠间漏下来。在那庄严的寂静里，我们的灵魂瞻望着神圣，尝到一种言语说不出表的深情。我们的幸福太大了，有时简直成了一种活生生的折磨。有的时刻，人恨不得变成一百个人；也有的时刻，人恨不得不曾存在。我们在那儿一待就是老长的时辰。前天夜里，我们一直待到天亮。我的老师只当我在卫队当值，所以我用不着急着赶回去。清早头一线光亮起来，我们才分手。园墙头上，露出左邻右舍的屋顶，还有新塔的塔尖。玛丽基亚指给我看，说：‘等那座塔站直了，我才会不爱你。’”
+「这是九月初前后的事，」我说，「打那以后呢？」
+
+「打那一天起，我开始了新的生活。它打一股火烧似的不安开场，夺走了我的睡眠，叫一切不是玛丽基亚的东西，在我眼里都败了味。连我自己父亲的家，我都恨住；我一个人在萨拉戈萨四郊游荡，不带个伴儿，在孤独里给我的心灵讨一口安宁。我恨学院，恨一切书本同神学；到了十月，他们要我立下誓约，把自己关进那座圣洁的宅子里去住，我便装病，好赖在自己家里。多亏这场战争把我们统统变成了兵，我才活得自由自在，白天黑夜什么时辰都能出门，常见着她，同她说着话。我上她家去，打出约好的暗号；她下来，打开格栅窗；我们一谈，就是好几个钟头。有人打旁边过，可我拿斗篷一直裹到眼睛。有这一层，再加夜色沉沉，谁也认不出我。要说这个，街上的孩子们还彼此打听呢：『这个追坎迪奥拉家姑娘的是谁呀？』前几天夜里，怕被人撞破，我们便不在格栅窗前谈了。玛丽基亚下来，开了园门，我进了园。谁也发现不了我们，因为唐·赫罗尼莫只当她上了床，自回房里数他的钱去了；家里就一个老女仆，把我们护在她的翅膀底下。我们在园子里，单独坐在几级石阶上，望着月亮的清辉从一株高大黑杨的枝桠间漏下来。在那庄严的寂静里，我们的灵魂瞻望着神圣，尝到一种言语说不出表的深情。我们的幸福太大了，有时简直成了一种活生生的折磨。有的时刻，人恨不得变成一百个人；也有的时刻，人恨不得不曾存在。我们在那儿一待就是老长的时辰。前天夜里，我们一直待到天亮。我的老师只当我在卫队当值，所以我用不着急着赶回去。清早头一线光亮起来，我们才分手。园墙头上，露出左邻右舍的屋顶，还有新塔的塔尖。玛丽基亚指给我看，说：『等那座塔站直了，我才会不爱你。』」
 
 奥古斯丁不再言语。托雷罗山那边响起一声炮，我们两个一齐转过身去。
 
@@ -610,15 +638,16 @@ We all looked at the spot indicated, an edifice of huge dimensions which arose a
 In our position we were all prepared for an energetic defence. In the redoubt del Pilar, in the battery of Los Mártires, in the tower of Del Pino, the same as in the Trinitarios, the artillery stood guard with burning matches, and the infantry waited behind the parapets in positions that seemed to us quite secure, ready to fire if any columns should attempt to assault us. It was cold, and most of us were shivering. One might almost have believed that it was from fear; but no, it was cold, and anybody who had said the contrary would have lied.
 
 ===Chinese===
+
 法军以极猛的攻势扑向托雷罗（Torrero）的筑垒阵地。据守这些阵地的一万人马，由唐·费利佩·圣马尔奇（Don Philip Saint March）与奥尼尔（O'Neill）两位功勋卓著的将领统率。波旁义勇军、卡斯蒂利亚义勇军、塞戈尔维诺（Campo Segorbino）义勇军、阿利坎特义勇军与索里亚义勇军，费尔南多七世（Fernando VII）神枪手，穆尔西亚团，还有别的我已记不起来的队伍，一齐开火应战。我们从洛斯·马尔蒂雷斯（Los Mártires）棱堡上望见战斗开场，望见沿运河一线铺开、侧击托雷罗的法军纵队。燧发枪手的火力持续了一阵，但这一仗拖不了多久，因为不把左近几处一并占领筑垒——如布埃纳维斯塔（Buena Vista）、卡萨布兰卡（Casa Blanca）和运河水库——这一点便守不住。饶是如此，我军仍从容不迫、井然有序地缓缓撤退，取道美洲桥（Puente de América）退过河去，将火炮全数携走，只撇下一门——那门炮已被敌军炮火打瘫。正当此时，我们听得一阵巨响，远远传荡开去；这边炮火既几乎停歇，我们猜想城外又开了一场战斗。
 
-“那边是准将唐·何塞·曼索（Don José Manso），”奥古斯丁对我说，“带着阿拉贡瑞士团——由唐·马里亚诺·沃克（Don Mariano Walker）统领——还有韦斯卡（Huesca）义勇军，首领是唐·佩德罗·比利亚坎普（Don Pedro Villacampa），再加加泰罗尼亚义勇军，以及别的好几支骁勇的队伍。可我们呢，倒手挽着手在这儿干瞧！这一侧的战事看来差不多收场了。今天法国人得了托雷罗，也就该知足了。”
+「那边是准将唐·何塞·曼索（Don José Manso），」奥古斯丁对我说，「带着阿拉贡瑞士团——由唐·马里亚诺·沃克（Don Mariano Walker）统领——还有韦斯卡（Huesca）义勇军，首领是唐·佩德罗·比利亚坎普（Don Pedro Villacampa），再加加泰罗尼亚义勇军，以及别的好几支骁勇的队伍。可我们呢，倒手挽着手在这儿干瞧！这一侧的战事看来差不多收场了。今天法国人得了托雷罗，也就该知足了。」
 
-“要么是我大错特错，”我答道，“要么就是他们眼下要来进攻圣何塞（San José）了。”
+「要么是我大错特错，」我答道，「要么就是他们眼下要来进攻圣何塞（San José）了。」
 
 我们大伙儿都朝他所指的地方望去：那是一座体量巨大的建筑，矗立在我们左手边，隔着韦尔瓦河的河谷与克马达门（Puerta Quemada）相望。
 
-“雷诺瓦莱斯在那儿，”奥古斯丁说——“那位英勇的唐·马里亚诺·雷诺瓦莱斯（Don Mariano Renovales），上一次围城中大放异彩的，如今统率着奥里韦拉与瓦伦西亚的部队。”
+「雷诺瓦莱斯在那儿，」奥古斯丁说——「那位英勇的唐·马里亚诺·雷诺瓦莱斯（Don Mariano Renovales），上一次围城中大放异彩的，如今统率着奥里韦拉与瓦伦西亚的部队。」
 
 在我们据守的阵地上，人人都作好了奋力防御的准备。皮拉尔棱堡里、洛斯·马尔蒂雷斯炮台上、皮诺塔上，同三一会修道院里一样，炮兵燃着火绳守在炮位上，步兵候在胸墙背后——那些位置在我们看来颇为牢靠——只待敌军纵队胆敢来攻，便开火痛击。天气很冷，我们大多数人都直打哆嗦。人家几乎要当那是吓出来的；才不是呢，就是冻的，谁要是说句相反的话，那便是撒谎。
 
@@ -646,11 +675,12 @@ Meanwhile they attacked us yonder to occupy the attention of the crowd on this s
 And while we were saying this, the French sent us some balls to show us that we must stay where we were. Fortunately Saragossa had enough people within her walls, and could readily assist and support all parts.
 
 ===Chinese===
-“城背后那头一定是吃紧了，”奥古斯丁说。
+
+「城背后那头一定是吃紧了，」奥古斯丁说。
 
 原来他们是在那一头攻打我们，好牵制住河这一岸人群的注意。第一次围城时，他们使的也是这一手。
 
-“*Al arrabal, al arrabal!*”便是我们的呐喊——“到城郊去！”
+「*Al arrabal, al arrabal!*」便是我们的呐喊——「到城郊去！」
 
 我们正这么喊着，法军便赏了我们几发炮弹，教我们明白还是乖乖待在原地的好。所幸萨拉戈萨城墙之内人手充足，无论哪一头告急，都能从容驰援、处处接应。
 
@@ -721,11 +751,12 @@ I looked, but I saw only a great many people. We immediately quitted our place, 
 The enthusiastic passion of my good friend did not deceive me. Mariquilla was worth the trouble of being extravagantly, madly loved. Her pale brunette skin, her deeply black eyes, her perfect nose, her incomparable mouth, and her beautiful low forehead attracted attention to her at once. There was in her face as in her body a certain light and delicate voluptuousness. When she lowered her eyes, it seemed to me as if a sweet and lovely mist surrounded her. She smiled gravely; and when she approached us, her looks revealed timidity. Everything about her showed the reserved and circumspect passion of a woman of character, and she seemed to me little given to talking, lacking in coquetry, and poor in artifices. I afterwards had reason to confirm this, my early judgment. There shone in the face of Mariquilla a heavenly calm, and a certain security in herself. Different from most women, like few among them, that soul would not readily change, except for just and righteous reasons.
 
 ===Chinese===
-“瞧，她在那儿！”
-“谁，圣母吗？我这不正看着她呢。”
-“不是，老兄，是玛丽基亚！就在前头，紧挨着那根圣柱。”
+
+「瞧，她在那儿！」
+「谁，圣母吗？我这不正看着她呢。」
+「不是，老兄，是玛丽基亚！就在前头，紧挨着那根圣柱。」
 我望过去，却只看见黑压压的一大片人。我们当即撇下自己的位置，四下里张望，想寻条路穿过人群到对面去。
-“她不是跟坎迪奥拉一道来的，”奥古斯丁喜滋滋地说，“她是同女仆来的。”说着，他便左肘右拱开出一条路来：撞人脊背，抵人前胸，踩人脚面，压扁帽子，揉皱衣裳。我跟在他身后，左右两厢造成不相上下的破坏。我们终于来到那位美丽的姑娘跟前——千真万确是她，我一眼便亲眼认了出来。
+「她不是跟坎迪奥拉一道来的，」奥古斯丁喜滋滋地说，「她是同女仆来的。」说着，他便左肘右拱开出一条路来：撞人脊背，抵人前胸，踩人脚面，压扁帽子，揉皱衣裳。我跟在他身后，左右两厢造成不相上下的破坏。我们终于来到那位美丽的姑娘跟前——千真万确是她，我一眼便亲眼认了出来。
 我这位好友的一片痴情，并没有蒙蔽我的眼睛。玛丽基亚委实值得人为她神魂颠倒、如痴如狂地爱上一场。她浅褐的肤色、深邃乌黑的眼睛、端正无瑕的鼻子、无与伦比的嘴、秀美的低额，叫人一眼便注意到她。她的脸上，同她的身段一样，都含着一种轻盈而细腻的妩媚。她垂下眼睛的时候，我只觉有一层甜美可爱的薄雾把她笼罩了。她笑得端庄；走近我们时，眼神里又流露出羞怯。她周身上下都显出一种有主见的女子的克制而审慎的热情；在我看来，她不大健谈，不事卖弄，也少有心机。这最初的判断，我后来有充分的理由加以印证。玛丽基亚的脸上焕发着一种天赐的宁静，还有一种对自身的笃定。她与大多数女子不同，世间像她这样的灵魂寥寥无几，不会轻易改变，除非是为了正当而正义的缘由。
 
 ===Original===
@@ -747,7 +778,8 @@ It was Candiola. I remember him well, and the remembrance makes me tremble with 
 Candiola had no beard; his face, according to the fashion, was quite clean shaven, although the razor did not enter the field more than once a week. If Don Jerónimo had had a beard, it would have made him seem very much like a certain Venetian shopkeeper whom I afterwards came to know very well, travelling in the great world of books, and in whom I find certain traits of physiognomy that recalled the man who had so brusquely presented himself to us in the temple del Pilar.
 
 ===Chinese===
-“这儿是在干什么？还有你，好个格韦迪塔（Guedita），这么个时辰，什么事把你们带到皮拉尔来？回家去，马上回家去！”
+
+「这儿是在干什么？还有你，好个格韦迪塔（Guedita），这么个时辰，什么事把你们带到皮拉尔来？回家去，马上回家去！」
 说着，他把主仆二人推在前面，押着她们朝门口和街上而去，三个人随即从我们眼前消失了。
 此人正是坎迪奥拉。我记得清清楚楚，那记忆至今让我恐怖得发颤。个中缘故，往后你们自会知道。自从皮拉尔圣母教堂里那短短一幕之后，这个人的形象便镌刻在我的记忆里，而他的那张脸，也实在不是轻易让人忘怀的。年老，佝偻，形容愁苦而多病，歪扭难看，面目可憎，脸上精瘦，双颊深陷——坎迪奥拉打头一眼便激起人的反感。他那尖钩如鸟喙的鼻子、同样尖尖的下巴、灰白粗硬的眉毛、泛绿的眼睛、仿佛用界尺划出道道平行深纹的前额、软骨似的耳朵、蜡黄的皮肤、金属般的嗓音、邋遢的衣衫、轻慢无礼的怪相——他这个人从头到脚，从那顶袋状假发到粗皮鞋底，一望之下便叫人生出一种无法克服的憎恶。不难理解，他连一个朋友也没有。
 坎迪奥拉没有胡子；按当时的时尚，他的脸刮得干干净净，尽管一星期里，剃刀至多进入那片地界一回。这位唐·赫罗尼莫若是留起胡子来，准会酷似某一位威尼斯店主——此人是我后来遨游于书籍的大千世界时才得以熟识的；我在他身上发现某些相貌特征，颇能令人想起这个在皮拉尔圣殿里如此莽撞地闯到我们面前来的人。
@@ -760,11 +792,12 @@ Candiola had no beard; his face, according to the fashion, was quite clean shave
 “Bad enough,” said Montoria, sadly. “He would be dear in exchange for a spoonful of verdigris! I am sure he will abuse her tonight; but fortunately he is not in the habit of ill-treating her.”
 
 ===Chinese===
-“你瞧见那个又可鄙又可笑的老头儿了吗？”只剩我们两人时，奥古斯丁望着那三个人消失的门口问我。
-“他分明是不乐意女儿有人爱慕。”
-“可我敢担保，他并没有瞧见我在同她说话。他不过是起了疑心，仅此而已。他若从疑心变成了确信，我和玛丽基亚就完了。你瞧见他甩给我们的那一眼了吗，那个该死的吝啬鬼？——他从灵魂直到那撒旦般的皮囊，通体都是黑的。”
-“这样的丈人，可真够人受的。”
-“何止是够人受，”蒙特里亚凄然道，“拿一勺铜绿来换他，我都嫌他贵！我敢说，今晚他准要痛骂她一顿；所幸的是，他素来没有虐待她的习惯。”
+
+「你瞧见那个又可鄙又可笑的老头儿了吗？」只剩我们两人时，奥古斯丁望着那三个人消失的门口问我。
+「他分明是不乐意女儿有人爱慕。」
+「可我敢担保，他并没有瞧见我在同她说话。他不过是起了疑心，仅此而已。他若从疑心变成了确信，我和玛丽基亚就完了。你瞧见他甩给我们的那一眼了吗，那个该死的吝啬鬼？——他从灵魂直到那撒旦般的皮囊，通体都是黑的。」
+「这样的丈人，可真够人受的。」
+「何止是够人受，」蒙特里亚凄然道，「拿一勺铜绿来换他，我都嫌他贵！我敢说，今晚他准要痛骂她一顿；所幸的是，他素来没有虐待她的习惯。」
 
 ===Original===
 “And would not the Señor Candiola be pleased to see her married to the son of Don José de Montoria?” I asked.
@@ -772,8 +805,9 @@ Candiola had no beard; his face, according to the fashion, was quite clean shave
 Saying this, Augustine dashed his head against the sacred wall on which we were leaning.
 
 ===Chinese===
-“那么，坎迪奥拉先生难道会不愿意看见她嫁给唐·何塞·德·蒙特里亚的儿子吗？”我问道。
-“你疯了吗？我看你真敢去同他提这个！那可恶的守财奴不但把女儿当作一袋金子似的看管着，压根儿不打算把她许给任何人；他还对我父亲怀着一腔积年宿怨、深仇大恨，因为我父亲曾把几个可怜的欠债人从他的魔爪下解救出来。我告诉你，他一旦发现女儿爱着我，就会把她锁进他那只存放现钱的铁箱里，搁在他那间地窖里。我父亲若是知道了这件事，天知道会出什么事。我一想到这里，皮肉就发麻。搅扰我睡眠的最可怕的噩梦，就是让我看见我的父亲大人和母亲大人得知我深爱玛丽基亚的那一刻。唐·何塞·德·蒙特里亚的儿子，热恋着坎迪奥拉的女儿；一个小伙子，被郑重其事地指定了要做主教——主教啊，加夫列尔！在我父母的心目里，我将来是要做主教的！”
+
+「那么，坎迪奥拉先生难道会不愿意看见她嫁给唐·何塞·德·蒙特里亚的儿子吗？」我问道。
+「你疯了吗？我看你真敢去同他提这个！那可恶的守财奴不但把女儿当作一袋金子似的看管着，压根儿不打算把她许给任何人；他还对我父亲怀着一腔积年宿怨、深仇大恨，因为我父亲曾把几个可怜的欠债人从他的魔爪下解救出来。我告诉你，他一旦发现女儿爱着我，就会把她锁进他那只存放现钱的铁箱里，搁在他那间地窖里。我父亲若是知道了这件事，天知道会出什么事。我一想到这里，皮肉就发麻。搅扰我睡眠的最可怕的噩梦，就是让我看见我的父亲大人和母亲大人得知我深爱玛丽基亚的那一刻。唐·何塞·德·蒙特里亚的儿子，热恋着坎迪奥拉的女儿；一个小伙子，被郑重其事地指定了要做主教——主教啊，加夫列尔！在我父母的心目里，我将来是要做主教的！」
 说着这话，奥古斯丁把头朝我们倚着的那堵圣墙上撞去。
 
 ===Original===
@@ -783,10 +817,11 @@ Saying this, Augustine dashed his head against the sacred wall on which we were 
 “It is true, and sometimes my faith is boundless. Who knows what tomorrow will bring forth? God and the Virgin shall guide me henceforth.”
 
 ===Chinese===
-“那么你觉得，你还会一直爱着玛丽基亚吗？”
-“别问我这个！”他斩钉截铁地答道，“难道你没看见她？既然见了她，你怎么还问我会不会继续爱她？她父亲和我父亲，宁可看我死了，也不愿看我娶她。主教啊，加夫列尔，他们要我做主教！想想吧：做一辈子主教，今生来世都爱着玛丽基亚——想想这个，就可怜可怜我吧！”
-“不过，上帝自会开辟人所不知的路。”我说。
-“这话不假，有时我的信心更是没有边际。谁知道明天会带来什么呢？从今往后，愿上帝和圣母指引我。”
+
+「那么你觉得，你还会一直爱着玛丽基亚吗？」
+「别问我这个！」他斩钉截铁地答道，「难道你没看见她？既然见了她，你怎么还问我会不会继续爱她？她父亲和我父亲，宁可看我死了，也不愿看我娶她。主教啊，加夫列尔，他们要我做主教！想想吧：做一辈子主教，今生来世都爱着玛丽基亚——想想这个，就可怜可怜我吧！」
+「不过，上帝自会开辟人所不知的路。」我说。
+「这话不假，有时我的信心更是没有边际。谁知道明天会带来什么呢？从今往后，愿上帝和圣母指引我。」
 
 ===Original===
 “Are you devoted to this Virgin?”
@@ -794,8 +829,9 @@ Saying this, Augustine dashed his head against the sacred wall on which we were 
 We were in the nave upon which opened the chapel del Pilar. There is here an aperture in the wall, by which the devout, descending two or three steps, approach to kiss the pedestal which sustains the revered image. Augustine kissed the red marble. I kissed it also; then we left the church to go to our abode.
 
 ===Chinese===
-“你敬奉这位圣母吗？”
-“敬奉。我母亲常在家里那尊圣母像前点上蜡烛，求她保佑我不倒在战场上；我便对她说道：‘至尊的圣母啊，愿这份供奉也叫您记得，我不能不爱坎迪奥拉的女儿。’”
+
+「你敬奉这位圣母吗？」
+「敬奉。我母亲常在家里那尊圣母像前点上蜡烛，求她保佑我不倒在战场上；我便对她说道：『至尊的圣母啊，愿这份供奉也叫您记得，我不能不爱坎迪奥拉的女儿。』」
 我们当时正站在皮拉尔圣母小堂开向的那座正殿里。这里墙上开有一个孔洞，虔敬的人循着两三级台阶下去，便可近前亲吻那承托圣像的柱础。奥古斯丁吻了那红色的大理石，我也吻了；随后我们离开教堂，回我们的住处去。
 
 ## VIII / 第八章
@@ -812,7 +848,7 @@ He followed this with a long and eloquent article which was published in the *Ga
 
 次日，二十二日，帕拉福克斯对那位打着休战旗、自蒙塞军中前来商洽投降条款的信使说道：
 
-“*我不会投降。死了以后，再来谈这件事。*”
+「*我不会投降。死了以后，再来谈这件事。*」
 
 随后他又写就一篇文辞雄辩的长文，发表在《公报》（*Gazette*）上；但依照众人的看法，无论是那篇文书，还是任何一件以总司令署名发布的公告，都并非出自他本人的手笔，而是出自他的朋友巴西利奥·博希耶罗——此人极有识见，人们常能在险境之中见到他，与爱国志士和军中将领们相伴。
 
@@ -834,7 +870,7 @@ Don John O’Neill made a sally from the suburb on the twenty-fifth with the vol
 
 二十四日，雷诺瓦莱斯率圣何塞要塞的部队出城打了一仗，砍倒了一片遮蔽敌军工事的橄榄树林。
 
-二十五日，唐·约翰·奥尼尔（Don John O’Neill）率阿拉贡义勇军和韦斯卡义勇军自城郊出击，趁敌军疏于戒备之机大占便宜，毙敌甚众。
+二十五日，唐·约翰·奥尼尔（Don John O』Neill）率阿拉贡义勇军和韦斯卡义勇军自城郊出击，趁敌军疏于戒备之机大占便宜，毙敌甚众。
 
 ===Original===
 
@@ -878,9 +914,9 @@ Juan Pirli, one of our companions in the battalion, was carrying home to Saragos
 
 ===Chinese===
 
-溃散之中，许多人倒在我们的刺刀下；他们想躲开马匹的念头有多急，我们想以配得上手中刀剑的方式“接待”他们的心愿就有多切。有的奔逃时跳不过堑壕，一头栽了进去；有的掷下武器，无条件投降；有的拼死抵抗，宁可被杀也不肯放手；到头来也不乏那样一些人，把自己关进那座堆满枝条木料的砖窑，放起火来，宁可被活活烤死，也不愿被俘。
+溃散之中，许多人倒在我们的刺刀下；他们想躲开马匹的念头有多急，我们想以配得上手中刀剑的方式「接待」他们的心愿就有多切。有的奔逃时跳不过堑壕，一头栽了进去；有的掷下武器，无条件投降；有的拼死抵抗，宁可被杀也不肯放手；到头来也不乏那样一些人，把自己关进那座堆满枝条木料的砖窑，放起火来，宁可被活活烤死，也不愿被俘。
 
-我如此详述的这一切，都在极短的工夫里过去了；与此同时，法军指挥官在这一个钟头里已经看够了，分出足够的兵力来阻截并惩办我们这支过于大胆的远征。托雷罗山上鼓声大作，我们望见一支强大的骑兵朝我们开来；但追随雷诺瓦莱斯的我们已称了心，布特龙那边也是一样，用不着再等那些赶在战事尾声才到的骑兵；于是我们后撤，隔着老远，用我们词汇里最尖酸扎人的字句，送了他们一声“日安”。我们还来得及毁掉几门已经架好、备作次日之用的大炮，掳走大批工具铁铲，又火速捣毁了他们堑壕中一切来得及捣毁的东西，手里始终没放掉收罗来的那几十名俘虏。
+我如此详述的这一切，都在极短的工夫里过去了；与此同时，法军指挥官在这一个钟头里已经看够了，分出足够的兵力来阻截并惩办我们这支过于大胆的远征。托雷罗山上鼓声大作，我们望见一支强大的骑兵朝我们开来；但追随雷诺瓦莱斯的我们已称了心，布特龙那边也是一样，用不着再等那些赶在战事尾声才到的骑兵；于是我们后撤，隔着老远，用我们词汇里最尖酸扎人的字句，送了他们一声「日安」。我们还来得及毁掉几门已经架好、备作次日之用的大炮，掳走大批工具铁铲，又火速捣毁了他们堑壕中一切来得及捣毁的东西，手里始终没放掉收罗来的那几十名俘虏。
 
 营里我们的一个伙伴胡安·皮尔利（Juan Pirli），正把一顶工兵的钢盔带回萨拉戈萨给公众开眼，还捎着一口平底锅，锅里还留着些早餐的残迹——那顿早餐在萨拉戈萨城前的营地里开的头，到另一个世界里才收的尾。
 
@@ -896,9 +932,9 @@ We had had nine killed and eight wounded in our battalion. When Augustine rejoin
 
 我们营里阵亡九人，负伤八人。奥古斯丁在卡门城门附近同我会合时，我看见他一只手上沾着血。
 
-“你受伤了？”我一面察看那只手，一面问道。“不过是擦破点儿皮。”
+「你受伤了？」我一面察看那只手，一面问道。「不过是擦破点儿皮。」
 
-“是擦破点儿皮，”他答道，“可它不是枪弹、长矛也不是马刀留下的，是牙齿咬的——我揪住那个举起鹤嘴锄要砸碎我脑袋的法国佬时，那该死的家伙像条被逼上绝路的狗，一口咬进了我的手。”
+「是擦破点儿皮，」他答道，「可它不是枪弹、长矛也不是马刀留下的，是牙齿咬的——我揪住那个举起鹤嘴锄要砸碎我脑袋的法国佬时，那该死的家伙像条被逼上绝路的狗，一口咬进了我的手。」
 
 ===Original===
 
@@ -918,7 +954,7 @@ In reward for our action on that day it was granted us on the next to wear a red
 
 周围人家的窗口和阳台上挤满了妇女；街上有些人出于关切或者好奇，竟成群结队地涌进匆匆的人流，一直挤到大炮跟前，向勇士们道贺，用好言好语抚慰他们被炮声震得紧绷的神经——炮声这东西，世上再没有一样比得上。只得下令让人群撤出波蒂略门的那座炮台。圣恩格拉西亚的人群，使那地方显出一副剧场的气象、一场公众节庆的气象。炮声终于停息，因为再不必掩护我们的撤退，只剩阿尔哈费里亚城堡还不时朝敌军工事发上一炮。
 
-为犒赏我们当日的战功，次日我们获准在胸前佩一条红绶带，以作荣典。为表彰那次出击的艰险，博希耶罗神父向我们转达了出自我们将军之口的种种言辞，其中有这样一段：“昨天，你们用一场无愧于自身的战斗，给这一年的最后一天作了记号。号声一响，你们的剑便跃出剑鞘，把一颗颗高傲的头颅斩落在地——它们已被你们的勇武与爱国心压服。努曼西亚！奥利文萨！如今我亲眼见到了：你们的轻骑兵必能守住这支军队的荣誉和这几堵圣墙的热忱！佩上这些染血的剑吧，它们是你们荣耀的标志，是你们祖国的干城。”
+为犒赏我们当日的战功，次日我们获准在胸前佩一条红绶带，以作荣典。为表彰那次出击的艰险，博希耶罗神父向我们转达了出自我们将军之口的种种言辞，其中有这样一段：「昨天，你们用一场无愧于自身的战斗，给这一年的最后一天作了记号。号声一响，你们的剑便跃出剑鞘，把一颗颗高傲的头颅斩落在地——它们已被你们的勇武与爱国心压服。努曼西亚！奥利文萨！如今我亲眼见到了：你们的轻骑兵必能守住这支军队的荣誉和这几堵圣墙的热忱！佩上这些染血的剑吧，它们是你们荣耀的标志，是你们祖国的干城。」
 
 ## IX / 第九章
 
@@ -952,11 +988,12 @@ I have not spoken of Pirli. Pirli was a boy from outside the city, a rustic abou
 I do not know whether I have spoken of Tío Garcés. He was a man of forty-five years, a native of Garrapinillos, very brave, bronzed, sawed-off looking, with limbs of steel; there was no one so active or so imperturbable under fire. He was somewhat talkative, and was a little inclined to be imprudent in his conversation, but with a certain wit in his garrulity. He had a small estate in the environs, and a very modest house; but he had levelled it with his own hands, and cut down his pear-trees, so that the enemy could not use them. I heard of a thousand of his valorous deeds in the first siege, and he wore a decoration on his right sleeve, the embroidered shield of distinction of the sixteenth of August. He dressed badly, and went almost half-naked, not because he lacked clothing, but because he had not time to put it on. He and others like him were without doubt those who inspired the celebrated phrase of which I have already made mention: “Their bodies were clothed only in glory.” He slept without shelter, and ate less than an anchorite; indeed with two pieces of bread and a couple of bites of dried beef hard as hide, he had rations for the day.
 
 ===Chinese===
+
 我们的宿营就在棱堡里。这地方虽说并不算坏，日子却过得够呛。口粮由军政当局推荐的一个委员会经办；可惜——说来痛心——这委员会实在照应不周。所幸，这也足为那个慷慨的民族增光：邻近的人家把家中最好的吃食给我们送来；慈善的妇女们也频频过访——自三十一日之战以后，她们便主动担起了看护照料我们那些可怜的伤员英雄的责任。
 
-我还没有讲过皮尔利（Pirli）。皮尔利是城外来的小伙子，乡野人，二十岁上下，天生一副快活性子，最凶险的处境也只能激起他一阵亢奋狂热的欢喜。我从没见过他发愁。他唱着歌去会法军；子弹贴着脑袋呼啸而过，他连蹦带跳，做出一千种怪模怪样的姿势，双手直往天上扬，活脱脱是在跳舞。炮火密得如冰雹时，他管子弹叫“冰雹粒”；管炮弹叫“热煎饼”；管手榴弹叫“太太们”（señoras）；火药呢，他叫“黑面粉”——还有别的古怪名目，我如今记不起来了。皮尔利虽说压根儿不是个严肃的人，却是个招人爱的伙伴。
+我还没有讲过皮尔利（Pirli）。皮尔利是城外来的小伙子，乡野人，二十岁上下，天生一副快活性子，最凶险的处境也只能激起他一阵亢奋狂热的欢喜。我从没见过他发愁。他唱着歌去会法军；子弹贴着脑袋呼啸而过，他连蹦带跳，做出一千种怪模怪样的姿势，双手直往天上扬，活脱脱是在跳舞。炮火密得如冰雹时，他管子弹叫「冰雹粒」；管炮弹叫「热煎饼」；管手榴弹叫「太太们」（señoras）；火药呢，他叫「黑面粉」——还有别的古怪名目，我如今记不起来了。皮尔利虽说压根儿不是个严肃的人，却是个招人爱的伙伴。
 
-我不知道讲没讲过加尔塞斯大叔（Tío Garcés）。此人四十五岁，加拉皮尼约斯（Garrapinillos）人，极为勇猛，面孔晒得黝黑，矮墩墩的五短身材，四肢筋骨如钢；枪林弹雨之下，再没有谁比他更利索、更沉得住气的了。他有点儿话多，谈吐间不大有把门的，可絮叨里自有一股机趣。他在城郊有一小块田产、一所顶朴素的房子；可他亲手把房子铲平了，还把自家的梨树砍倒，免得被敌人利用。第一次围城时他的千百桩英勇事迹我时有所闻；他右边袖子上还佩着一枚功勋标志——绣制的八月十六日功勋盾章。他衣衫不整，几乎半裸着身子，倒不是缺衣少穿，而是没工夫往身上套。他，以及与他相仿的人们，无疑正是那句名言所咏叹的人——那话我前头已经提过：“他们的身躯，只以荣耀为衣。”他露天宿夜，吃得比隐修士还少；真的，两块面包、几口硬得像皮革的牛肉干，便够他一天的口粮。
+我不知道讲没讲过加尔塞斯大叔（Tío Garcés）。此人四十五岁，加拉皮尼约斯（Garrapinillos）人，极为勇猛，面孔晒得黝黑，矮墩墩的五短身材，四肢筋骨如钢；枪林弹雨之下，再没有谁比他更利索、更沉得住气的了。他有点儿话多，谈吐间不大有把门的，可絮叨里自有一股机趣。他在城郊有一小块田产、一所顶朴素的房子；可他亲手把房子铲平了，还把自家的梨树砍倒，免得被敌人利用。第一次围城时他的千百桩英勇事迹我时有所闻；他右边袖子上还佩着一枚功勋标志——绣制的八月十六日功勋盾章。他衣衫不整，几乎半裸着身子，倒不是缺衣少穿，而是没工夫往身上套。他，以及与他相仿的人们，无疑正是那句名言所咏叹的人——那话我前头已经提过：「他们的身躯，只以荣耀为衣。」他露天宿夜，吃得比隐修士还少；真的，两块面包、几口硬得像皮革的牛肉干，便够他一天的口粮。
 
 ===Original===
 He was a man somewhat given to meditation. When he saw the works of the second parallel, he said, looking at the French: “Thanks be to God, they are drawing near. *Cuerno! Cuerno!* these people are a trial to one’s patience!”
@@ -968,13 +1005,14 @@ He was a man somewhat given to meditation. When he saw the works of the second p
 Truly Tío Garcés should have worn a tablet on his brow like that on the bridge, reading, “An unconquerable man.”
 
 ===Chinese===
-他这人还算有点好沉思的脾气。见到第二道平行壕的工事，他望着法军说道：“感谢上帝，他们靠近了。*Cuerno! Cuerno!*（见鬼！见鬼！）这帮家伙真能磨人的性子！”
 
-我们对他说：“加尔塞斯大叔，瞧您急的。”
+他这人还算有点好沉思的脾气。见到第二道平行壕的工事，他望着法军说道：「感谢上帝，他们靠近了。*Cuerno! Cuerno!*（见鬼！见鬼！）这帮家伙真能磨人的性子！」
 
-“可不嘛。我要赶在冬尽之前，把我的树重新栽上。下个月，我还要把我的小房子再盖起来。”
+我们对他说：「加尔塞斯大叔，瞧您急的。」
 
-说真的，加尔塞斯大叔额头上本该也嵌一方碑，就像桥上那块一样，上书：“一个不可战胜的人。”
+「可不嘛。我要赶在冬尽之前，把我的树重新栽上。下个月，我还要把我的小房子再盖起来。」
+
+说真的，加尔塞斯大叔额头上本该也嵌一方碑，就像桥上那块一样，上书：「一个不可战胜的人。」
 
 ===Original===
 But who comes there, advancing slowly along the valley of the Huerva, leaning upon a thick stick and followed by a lively little dog which barked at all the passersby, merely for mischief, without any intention of biting? It is the friar, Father Mateo del Busto, reader and qualifier of the order of Saint Francis de Paula, chaplain of the second company of Saragossa volunteers, an important man, who, in spite of his age, was seen during the first siege in all places of danger, succoring the wounded, helping the dying, carrying ammunition to the well, and cheering all by his gentle accents. Entering the redoubt, he showed us a large and heavy basket which he had toiled to bring here, and in which was food better than that of our ordinary table.
@@ -986,13 +1024,14 @@ We all looked towards the plain. The little dog, leaping impudently upon the wal
 “I have also brought you a couple of pounds of dried fruit which has been kept in the dispensary at our house. We were going to preserve them in liquor, but you taste them first of anyone, my brave boys. I have not forgotten thee at all, my beloved Pirli,” he continued, turning to the boy of that name; “and as you are half naked, and without a cloak, I have brought you a magnificent covering. Do you see this bundle? Well, here is an old gown that I have kept to give to a poor man. Now, I present it to you as a covering for your body. It is unsuitable clothing for a soldier; but if the gown does not make the monk, neither does the uniform make the soldier. Put it on, and you will be very comfortable in it.”
 
 ===Chinese===
+
 可是那边来的是谁？只见他拄着一根粗手杖，顺着韦尔瓦河谷缓缓走来，身后跟着一只欢腾的小狗，见着过往行人一概汪汪直叫——纯粹是促狭，全无咬人之意。来者是那位修士，马特奥·德尔·布斯托神父（Father Mateo del Busto），圣方济各·德·保拉修会（order of Saint Francis de Paula）的诵经师兼审订员、萨拉戈萨义勇军第二连随军神父，是位非同小可的人物：第一次围城时虽说上了年纪，各处险地却都见得到他，救护伤者，扶助垂死，往井边搬运弹药，还以温言软语鼓舞众人。一进棱堡，他就给我们看一只又大又沉的篮子——那是他一路辛劳提到这儿来的——里头装的吃食，比我们平日的饭桌强得多。
 
-他把篮子往地上一放，一样一样往外掏，掏出一样便报一样名目：“这些点心，是那位极贤德的夫人布雷塔伯爵夫人（Countess de Bureta）府上给的；这一样，是唐·佩德罗·里克（Don Pedro Ric）府上的。这儿有几片火腿，出自敝修道院，本是给洛斯霍约斯神父（Father Loshollos）的——他胃口不强，可他把这份口福让了出来，叫我带给你们。瞧，这瓶酒在你们眼里如何？那边那些外国佬肯出多少价钱换它？”
+他把篮子往地上一放，一样一样往外掏，掏出一样便报一样名目：「这些点心，是那位极贤德的夫人布雷塔伯爵夫人（Countess de Bureta）府上给的；这一样，是唐·佩德罗·里克（Don Pedro Ric）府上的。这儿有几片火腿，出自敝修道院，本是给洛斯霍约斯神父（Father Loshollos）的——他胃口不强，可他把这份口福让了出来，叫我带给你们。瞧，这瓶酒在你们眼里如何？那边那些外国佬肯出多少价钱换它？」
 
 我们齐朝平原望去。那只小狗放肆地纵身跳上胸墙，冲着法军战线吠了起来。
 
-“我还给你们带来了两磅果干，一直存在我们会院的配药室里。我们本打算拿烧酒把它们浸藏起来，可你们倒比谁都先尝了鲜，我勇敢的孩子们。我可一点儿没忘了你，我心爱的皮尔利，”他转向那个名字的少年，接着说道，“你半裸着身子，又没有斗篷，我给你带来了一件堂皇的遮身之物。看见这个包袱没有？喏，这里头是一件旧长袍，我一直留着要舍给哪个穷人的。如今我把它送你遮体。这衣裳给当兵的穿固然不合规矩；可是修士袍造不出修士，军装也同样造不出士兵。穿上吧，穿上保管你舒舒服服。”
+「我还给你们带来了两磅果干，一直存在我们会院的配药室里。我们本打算拿烧酒把它们浸藏起来，可你们倒比谁都先尝了鲜，我勇敢的孩子们。我可一点儿没忘了你，我心爱的皮尔利，」他转向那个名字的少年，接着说道，「你半裸着身子，又没有斗篷，我给你带来了一件堂皇的遮身之物。看见这个包袱没有？喏，这里头是一件旧长袍，我一直留着要舍给哪个穷人的。如今我把它送你遮体。这衣裳给当兵的穿固然不合规矩；可是修士袍造不出修士，军装也同样造不出士兵。穿上吧，穿上保管你舒舒服服。」
 
 ===Original===
 The friar gave our friend his parcel, and Pirli put on the garment, laughing and dancing about; and as he was still carrying on his head the engineer’s helmet which he had taken in the enemy’s camp on the thirty-first, he presented a figure stranger than can readily be imagined.
@@ -1022,13 +1061,14 @@ Pirli stood over her, and surrounded her by a sort of corral formed of himself a
 “We shall have bullets mixed with black flour,” said Pirli. “Manuelilla, have you got over being afraid of the bullets yet?” Saying this, he seized his gun, and shot it off into the air. The girl gave a sharp scream, and, startled, sprang up as if to escape.
 
 ===Chinese===
+
 皮尔利守在她跟前，拿自己这条身子连同那只食品篮，圈成一道畜栏似的围栏，把她围在里头。
 
-“来瞧瞧你给我们带了什么，玛努埃莉利亚（Manuelilla），”皮尔利说，“若不是有你和布斯托神父，我们非饿死不可。再说，若不是靠这支小舞把‘热煎饼’和‘太太们’留下的坏味道赶跑，我们这些可怜的大兵可怎么好？”
+「来瞧瞧你给我们带了什么，玛努埃莉利亚（Manuelilla），」皮尔利说，「若不是有你和布斯托神父，我们非饿死不可。再说，若不是靠这支小舞把『热煎饼』和『太太们』留下的坏味道赶跑，我们这些可怜的大兵可怎么好？」
 
-“有什么我就带什么呗。”玛努埃拉一面打开食品篮，一面答道，“稍待片刻。这围城要是再拖下去，你们就该吃砖头了。”
+「有什么我就带什么呗。」玛努埃拉一面打开食品篮，一面答道，「稍待片刻。这围城要是再拖下去，你们就该吃砖头了。」
 
-“那我们就子弹拌着黑面粉吃。”皮尔利说，“玛努埃莉利亚，你那怕子弹的毛病改掉了没有？”说着，他抓起枪，朝天放了一响。姑娘尖叫一声，吃了一惊，跳将起来，像要逃走似的。
+「那我们就子弹拌着黑面粉吃。」皮尔利说，「玛努埃莉利亚，你那怕子弹的毛病改掉了没有？」说着，他抓起枪，朝天放了一响。姑娘尖叫一声，吃了一惊，跳将起来，像要逃走似的。
 
 ===Original===
 “It is nothing, daughter,” said the friar; “brave women are not afraid of powder. On the contrary, they should take as much pleasure in it as in the sound of castanets and mandolins.”
@@ -1040,13 +1080,14 @@ At this moment the French, wishing to try the artillery of their second parallel
 “Manuela, let us dance another jota to the sound of this music, and viva the Virgin del Pilar,” cried Pirli, jumping about like one out of his senses.
 
 ===Chinese===
-“没什么，闺女，”修士说，“勇敢的女人不怕火药。恰恰相反，她们该像听响板和曼陀林的声响那样，从火药声里品出乐趣来。”
 
-“我一听见炮弹响，”玛努埃拉慢慢腾腾、怯生生地挪回来，说道，“我血管里就一滴血也不剩了。”
+「没什么，闺女，」修士说，「勇敢的女人不怕火药。恰恰相反，她们该像听响板和曼陀林的声响那样，从火药声里品出乐趣来。」
+
+「我一听见炮弹响，」玛努埃拉慢慢腾腾、怯生生地挪回来，说道，「我血管里就一滴血也不剩了。」
 
 正当此时，法军要试试他们第二道平行壕的炮，放了一炮；炮弹打在棱堡墙上，把松动的砖石崩成千片。人人起身去看敌人。山地姑娘惊叫出声；加尔塞斯大叔按捺不住，凑着射击孔朝法军大喊，把顶不客气的话一股脑儿砸过去，还夹着连声的叫骂。小狗从阵地这头跑到那头，狂吠不止。
 
-“玛努埃拉，咱们就着这路音乐的声响，再跳一支霍塔舞，皮拉尔圣母万岁！”皮尔利喊道，蹦来跳去，像失了魂一般。
+「玛努埃拉，咱们就着这路音乐的声响，再跳一支霍塔舞，皮拉尔圣母万岁！」皮尔利喊道，蹦来跳去，像失了魂一般。
 
 ===Original===
 Manuela rose on tiptoe, impelled by curiosity, and slowly stretched up her head to look at the camp from the wall. Then, casting her glance over the level plain, she seemed to dissipate, little by little, the terrors of her fainting spirit; and at last we saw her surveying the enemy’s lines with a certain serenity, and even with a little complacency.
@@ -1058,11 +1099,12 @@ Over near San José was heard the booming of guns, and on our redoubt sounded th
 All the women fled by the bridge towards the city except Manuela. Did fear prevent her from moving? No. Her fear was great; she trembled, and her teeth chattered; her face grew pale; but an irresistible curiosity kept her in the redoubt. She fastened her gaze on the sharpshooters, and on the cannon that was about to be discharged.
 
 ===Chinese===
+
 玛努埃拉受好奇心驱使，踮起脚尖，慢慢探出头去，从墙头张望敌营。而后她放眼平坦的原野，仿佛一点一点驱散了心头昏晕的恐惧；末了我们见她打量敌军战线时，神情竟颇为镇定，甚至还带着几分自得。
 
-“一门、两门、三门炮！”她数着隔着那么远也辨认得出的喷火之口，说道，“来吧，小家伙们，别怕。这对你们算不得什么！”
+「一门、两门、三门炮！」她数着隔着那么远也辨认得出的喷火之口，说道，「来吧，小家伙们，别怕。这对你们算不得什么！」
 
-圣何塞近旁响起了枪炮声，我们棱堡上也敲起了备战鼓。从邻近堡垒里出击了一小队人马，同法军工兵远远地对射。工兵里有几个朝他们左翼跑去，离我们的火力只一臂之遥。我们全都奔上墙头，打算赏他们几颗“冰雹粒”，有几个人不待号令，便高声呐喊着放了枪。
+圣何塞近旁响起了枪炮声，我们棱堡上也敲起了备战鼓。从邻近堡垒里出击了一小队人马，同法军工兵远远地对射。工兵里有几个朝他们左翼跑去，离我们的火力只一臂之遥。我们全都奔上墙头，打算赏他们几颗「冰雹粒」，有几个人不待号令，便高声呐喊着放了枪。
 
 妇女们全都取道大桥往城里逃，唯独玛努埃拉除外。是恐惧绊住了她么？不。她怕得厉害；她发着抖，牙齿打战；脸也白了：可一股遏制不住的好奇心把她拴在了棱堡里。她的目光牢牢钉在那些射手身上，钉在那门即将开火的大炮上。
 
@@ -1080,15 +1122,16 @@ Contrary to what we expected, Manuelilla did not show any sign of terror.
 The girl took the gun, and, to judge by her actions, and the stupor of her looks, it seemed as if she did not know what she was doing. But, raising the gun with a trembling hand, she aimed at the field, pulled the trigger, and fired.
 
 ===Chinese===
-“玛努埃拉，你还不走么？”奥古斯丁说，“看着这一切，你不害怕？”
+
+「玛努埃拉，你还不走么？」奥古斯丁说，「看着这一切，你不害怕？」
 
 姑娘的心思全在那景象上，惊恐万状，浑身发抖，嘴唇刷白，胸脯起伏，却一动不动，一言不发。
 
-“玛努埃莉利亚，”皮尔利跑到她跟前说，“拿我的枪放一响。”
+「玛努埃莉利亚，」皮尔利跑到她跟前说，「拿我的枪放一响。」
 
 出乎我们意料，玛努埃莉利亚没有露出半点惊惶之色。
 
-“拿着吧，劳驾，”皮尔利喊道，把枪塞进她手里，“拇指扣在这儿。朝那边瞄准。开火！第二位炮兵女杰万岁！玛努埃拉·桑乔（Manuela Sancho）万岁，皮拉尔圣母万岁！”
+「拿着吧，劳驾，」皮尔利喊道，把枪塞进她手里，「拇指扣在这儿。朝那边瞄准。开火！第二位炮兵女杰万岁！玛努埃拉·桑乔（Manuela Sancho）万岁，皮拉尔圣母万岁！」
 
 姑娘接过枪来；看她那举动、看她那失神的眼光，仿佛并不知道自己在做什么。可是，她用颤抖的手举起枪，朝田野瞄准，扣了扳机，开了火。
 
@@ -1102,13 +1145,14 @@ A thousand fiery shouts of applause greeted the discharge, and the girl left the
 “They have already marched off, if you please! Aren’t you a good one!” said Pirli, preparing to make an onslaught on the provision basket. “Tomorrow, if you like, you shall be invited for a few ‘hot cakes.’ Well, let us make ourselves comfortable and eat.”
 
 ===Chinese===
+
 千百声火热的喝彩迎接这一响，姑娘放下了枪。她满脸称心如意的光彩，那份欢喜把双颊的红晕渲得更深了。
 
-“瞧见没有？你已经不怕了吧？”神父说，“这些事无非在于上手一试。萨拉戈萨的女人人人都该照样办，那样一来，阿古斯蒂娜·卡斯塔·阿尔瓦雷斯（Augustina Casta Álvarez）就不会成为众姐妹中独一无二的光荣例外了。”
+「瞧见没有？你已经不怕了吧？」神父说，「这些事无非在于上手一试。萨拉戈萨的女人人人都该照样办，那样一来，阿古斯蒂娜·卡斯塔·阿尔瓦雷斯（Augustina Casta Álvarez）就不会成为众姐妹中独一无二的光荣例外了。」
 
-“再去拿一支枪来，”姑娘喊道，“我还要再放一响。”
+「再去拿一支枪来，」姑娘喊道，「我还要再放一响。」
 
-“你瞧，人家居然早开走了！你可真是好样的！”皮尔利说着，准备向食品篮子发动总攻，“明天你若愿意，请你吃几发‘热煎饼’。好啦，咱们安顿下来，吃吧。”
+「你瞧，人家居然早开走了！你可真是好样的！」皮尔利说着，准备向食品篮子发动总攻，「明天你若愿意，请你吃几发『热煎饼』。好啦，咱们安顿下来，吃吧。」
 
 ===Original===
 The friar, calling his little dog, said to him: “That is enough, my son; don’t bark so, nor take it so much to heart that you make yourself hoarse. Keep your boldness until tomorrow. Today, we have no wish to employ it, for if I am not mistaken they are hurrying away to get behind their works.”
@@ -1116,7 +1160,8 @@ The friar, calling his little dog, said to him: “That is enough, my son; don�
 In fact the skirmish at San José had concluded, and for the moment the French were not in sight. A short time afterwards the sound of the guitar was renewed, and the women returning, the sweet undulations of the jota began again with Manuela Sancho and the great Pirli in the first line.
 
 ===Chinese===
-修士唤过小狗，对它说道：“够了，我的孩子；别这么叫，也别这么上心，叫得自己嗓子都哑了。把你的胆气留到明天吧。今天我们用不着它——要是我没弄错，他们正赶着撤回工事后面去呢。”
+
+修士唤过小狗，对它说道：「够了，我的孩子；别这么叫，也别这么上心，叫得自己嗓子都哑了。把你的胆气留到明天吧。今天我们用不着它——要是我没弄错，他们正赶着撤回工事后面去呢。」
 
 果然，圣何塞那边的接战已经收场，法军一时不见了踪影。片刻之后，吉他声又起，妇女们也回来了，霍塔舞甜美的波荡再度开始，领头的正是玛努埃拉·桑乔和了不起的皮尔利。
 
@@ -1135,17 +1180,18 @@ When I woke at daybreak the next morning I saw Montoria, who was passing by the 
 
 “I did not show it to you before because I wished to surprise you,” he said to me, showing me a basket which served as the tomb of two cold roast fowls, some comfits and fine preserves.
 ===Chinese===
+
 次日拂晓我醒来时，看见蒙特里亚正打墙边走过。
 
-“我看炮击就要开始了，”他对我说，“敌军阵地上动静很大。”
+「我看炮击就要开始了，」他对我说，「敌军阵地上动静很大。」
 
-“他们是想把这座棱堡轰塌。”我懒洋洋地爬起来说道，“天色多么阴沉啊，奥古斯丁！这一天破晓得多么凄惨。”
+「他们是想把这座棱堡轰塌。」我懒洋洋地爬起来说道，「天色多么阴沉啊，奥古斯丁！这一天破晓得多么凄惨。」
 
-“我看他们会一齐进攻四面，直到掘成第二道平行壕。你可知道，拿破仑在巴黎听说了这座城在第一次围城中显示的抵抗力，对勒费布尔·德努埃特（Lefebre Desnouettes）大发雷霆，因为他竟从波蒂略门和阿尔哈费里亚城堡去强攻城池。他叫人取萨拉戈萨的城防图来，人们把图呈上，他指出，这座城应当从圣恩格拉西亚下手攻打。”
+「我看他们会一齐进攻四面，直到掘成第二道平行壕。你可知道，拿破仑在巴黎听说了这座城在第一次围城中显示的抵抗力，对勒费布尔·德努埃特（Lefebre Desnouettes）大发雷霆，因为他竟从波蒂略门和阿尔哈费里亚城堡去强攻城池。他叫人取萨拉戈萨的城防图来，人们把图呈上，他指出，这座城应当从圣恩格拉西亚下手攻打。」
 
-“从这地方下手？倘若拿破仑的命令果真施行，我们迎来的确实是一个黑暗的日子。告诉我，咱们这儿有什么吃的没有？”
+「从这地方下手？倘若拿破仑的命令果真施行，我们迎来的确实是一个黑暗的日子。告诉我，咱们这儿有什么吃的没有？」
 
-“我先前不给你看，是想让你惊喜一下。”他对我说着，给我看一只篮子，那篮子权充着两只冷烤鸡、几色蜜饯和上好果酱的坟墓。
+「我先前不给你看，是想让你惊喜一下。」他对我说着，给我看一只篮子，那篮子权充着两只冷烤鸡、几色蜜饯和上好果酱的坟墓。
 
 ===Original===
 “You brought these last night? Indeed! How could you go out of the redoubt?”
@@ -1156,9 +1202,10 @@ The right batteries opened fire upon San José and the Pilar, and what a fire! T
 
 The unconquerable fortress answered the insolent besieger with a tremendous cannonade, and soon the great soul of our fatherland moved within us. The balls, beating upon the brick walls and the earthworks, beat down the redoubt as if it were a toy pelted with stones by a boy. The grenades, falling among us, burst with a great noise, and the bombs, passing with awful majesty over our heads, went on to fall into the streets and upon the roofs of the houses.
 ===Chinese===
-“这些是你昨夜带来的？好家伙！你是怎么出的棱堡？”
 
-“我向将军告了一个钟头的假，玛丽基亚备下了这顿盛宴。要是坎迪奥拉知道他家鸡栏里的两只母鸡被宰了、烤了，来款待两个守城的人，那可要闹翻天了。那么就吃吧，阿拉塞利先生，边吃边等炮击。来了。一颗炸弹！又一颗，又一颗！”
+「这些是你昨夜带来的？好家伙！你是怎么出的棱堡？」
+
+「我向将军告了一个钟头的假，玛丽基亚备下了这顿盛宴。要是坎迪奥拉知道他家鸡栏里的两只母鸡被宰了、烤了，来款待两个守城的人，那可要闹翻天了。那么就吃吧，阿拉塞利先生，边吃边等炮击。来了。一颗炸弹！又一颗，又一颗！」
 
 右翼各炮台朝圣何塞和皮拉尔棱堡开火了，好一场炮火！仿佛整支大军都压在大炮后面。早饭也罢，早点也罢，可口的美味也罢，统统见鬼去吧！——阿拉贡人不要别的食粮，只要光荣！
 
@@ -1171,9 +1218,10 @@ In the first moments the Captain-General and many other distinguished personages
 
 Behind Montoria, Don Roque presented himself; he had become a brave fellow, and as he had been employed in the sanitary service, he began to show a feverish activity before there were any wounded, and displayed to us a good sized pile of lint. Various friars mingled among the combatants during the early firing, encouraging us with mystic fervor.
 ===Chinese===
+
 全员出动！城里不许有闲人或懦夫。男人上城墙，女人进血污的医院，孩子和教士去搬弹药！那些可怕的燃烧之物，钻透屋顶，窜进住家，撞开大门，穿透地板，直下地窖，炸裂开来，把地狱之火撒在安宁的炉灶上，让病榻上的老弱和摇篮里的婴儿猝然死去——这些都不要放在心上。全员上街！如此方能保全荣誉，纵使城市倾覆，纵使教堂、修道院、医院和一切无非身外之物的产业尽毁！萨拉戈萨人鄙弃财物一如鄙弃性命，凭着精神，活在理想的无限天地之中。
 
-炮击伊始，总司令和许多显要人物莅临我们这里——如萨斯教区神父唐·马里亚诺·塞雷索、奥尼尔将军、桑·赫尼斯（San Genís）和唐·佩德罗·里克。勇敢而慷慨的唐·何塞·蒙特里亚也在那里，他拥抱着儿子对他说：“今天是取胜或赴死的日子。我们天堂再见。”
+炮击伊始，总司令和许多显要人物莅临我们这里——如萨斯教区神父唐·马里亚诺·塞雷索、奥尼尔将军、桑·赫尼斯（San Genís）和唐·佩德罗·里克。勇敢而慷慨的唐·何塞·蒙特里亚也在那里，他拥抱着儿子对他说：「今天是取胜或赴死的日子。我们天堂再见。」
 
 蒙特里亚身后，唐·罗克也露面了；他已经锻炼成一条好汉，又当着救护勤务的差事，伤员还没出现，他就先干得热火朝天，还给我们亮出一大摞敷伤用的亚麻布绒。开火之初，还有好些修士穿插在战斗人员中间，以神秘的狂热鼓舞我们。
 
@@ -1197,9 +1245,10 @@ At that moment we thought ourselves lost. The feeble walls trembled, and the bri
 
 On the bridge we were swallowed up by insupportable terror and disorder. There is nothing more frenzied than a coward. His abject meannesses are as great as the sublimities of his valor.
 ===Chinese===
+
 整夜里我们没有歇过一分钟，十一日的曙光来临时，我们仍被同样的狂热鼓舞着：炮口早已对准敌人的堑壕，早已用枪弹射向那些前来侧击我们的敌人，而填堵缺口的工作一刻也没有停——那缺口可怕的空档正一个钟头一个钟头地扩大。我们就这样撑过整整一个上午，直到他们开始强攻圣何塞的时候，那地方已化作一片废墟堆，守军大半战死。敌人把兵力集中在这两点上，一面扑向那座修道院，一面对我们发动一路大胆的行动；他们沿托雷罗大道推进，带着两门由一纵队步兵护卫的大炮，为的就是把我们这边的缺口轰成可资突入的突破口。
 
-那一刻我们以为自己完了。单薄的墙身瑟瑟发抖，砖头崩碎成千万块。我们奔上正在每一瞬间扩大的缺口，敌人朝那里朝我们倾泻可怕的火力。眼见棱堡被打得粉碎，他们壮起胆子，竟一直逼到壕沟边沿。想要填住那可怕的空间无异于疯狂，露出一处没有遮蔽的地方，就是向敌人的狂怒献上数不清的牺牲。我们拿羊毛袋和满铲的土尽可能护住自己，许多人像被吓呆了似的钉在原地。大炮的轰击停了，似乎是形势所迫；接着是一阵说不清道不明的恐慌；枪从我们手里落了下去；我们眼看自己被那仿佛塞满天空的火雨击溃、摧毁、歼灭。我们忘记了荣誉，忘记了祖国，忘记了死亡的光荣，忘记了皮拉尔圣母——她的圣名装点着大桥和“不可征服”的城防。我们队列中笼罩着最可怕的混乱。突然间从灵魂的道德高处跌落下来，凡是没有倒下的人都不约而同地只求活命，我们跳过伤员，踩着死人，朝大桥逃去，趁那可怕的坟墓还没有把我们统统关进去、埋掉之前，弃之而走。
+那一刻我们以为自己完了。单薄的墙身瑟瑟发抖，砖头崩碎成千万块。我们奔上正在每一瞬间扩大的缺口，敌人朝那里朝我们倾泻可怕的火力。眼见棱堡被打得粉碎，他们壮起胆子，竟一直逼到壕沟边沿。想要填住那可怕的空间无异于疯狂，露出一处没有遮蔽的地方，就是向敌人的狂怒献上数不清的牺牲。我们拿羊毛袋和满铲的土尽可能护住自己，许多人像被吓呆了似的钉在原地。大炮的轰击停了，似乎是形势所迫；接着是一阵说不清道不明的恐慌；枪从我们手里落了下去；我们眼看自己被那仿佛塞满天空的火雨击溃、摧毁、歼灭。我们忘记了荣誉，忘记了祖国，忘记了死亡的光荣，忘记了皮拉尔圣母——她的圣名装点着大桥和「不可征服」的城防。我们队列中笼罩着最可怕的混乱。突然间从灵魂的道德高处跌落下来，凡是没有倒下的人都不约而同地只求活命，我们跳过伤员，踩着死人，朝大桥逃去，趁那可怕的坟墓还没有把我们统统关进去、埋掉之前，弃之而走。
 
 在桥上，我们被难以忍受的恐怖和乱作一团的慌乱吞没了。世上再没有比懦夫更疯狂的了。他卑劣时的下贱，正同他奋勇时的崇高一样登峰造极。
 
@@ -1210,9 +1259,10 @@ Our leaders kept crying out to us, “Back, you rabble! The redoubt del Pilar ha
 
 The redoubt was vacated. None but the dead and the wounded were there. Suddenly we saw advance amid the dense smoke and the blackness of powder, leaping over the lifeless bodies and the heaps of earth and the ruins, and the guns we had thrown down, and the shattered works, a figure, dauntless, pale, splendid, of tragic calmness. It was a woman who had made her way forward and, penetrating the abandoned place, was marching like a queen towards the horrible breach. Pirli, who was lying on the ground, wounded in the leg, exclaimed in affright,
 ===Chinese===
-长官们不停地向我们大喊：“回去，你们这群废物！皮拉尔棱堡还没有投降！”一面用军刀敲打我们手里的刀。我们在桥上掉转头，因为增援来到，再往前挤不过去了；我们彼此绊跌，恐惧的狂乱和来人奋勇的冲劲搅作一团。
 
-“回去，懦夫们！”军官们打着我们的脸喊道，“到缺口里去死！”
+长官们不停地向我们大喊：「回去，你们这群废物！皮拉尔棱堡还没有投降！」一面用军刀敲打我们手里的刀。我们在桥上掉转头，因为增援来到，再往前挤不过去了；我们彼此绊跌，恐惧的狂乱和来人奋勇的冲劲搅作一团。
+
+「回去，懦夫们！」军官们打着我们的脸喊道，「到缺口里去死！」
 
 棱堡空了。那里只剩下死者和伤员。忽然，我们看见浓密的硝烟和火药的黑雾里有一个身影闯上来，越过一具具无生命的躯体、一堆堆泥土、一片片废墟，越过我们扔下的枪炮和炸碎的工事——那身影无畏、苍白、辉煌，带着悲剧性的镇定。是一个女人挤上前来，闯进这被弃守的地方，像一位王后似的朝那可怕的缺口走去。腿部负伤、倒卧在地的皮尔利惊惶地喊道：
 
@@ -1223,11 +1273,12 @@ All this passed in much less time than I take to tell it. After Manuela Sancho, 
 
 When the tempest of fire was calmed, we did not know ourselves. We were transfigured, and something new and unknown palpitated in the depths of our souls, giving us an unheard-of fierceness. The following day Palafox said, with much eloquence: “Nor balls, nor bombs, nor shells shall make our faces change color, nor can all France accomplish that!”
 ===Chinese===
-“玛努埃拉·桑乔，你要去哪儿？”
+
+「玛努埃拉·桑乔，你要去哪儿？」
 
 这一切经过的时间，比我讲述所用的短得多。继玛努埃拉·桑乔之后，先是一个人冲上去，接着又一个，然后是许多人，最后是全体，都在长官们的鞭策之下——正是那些刀口把我们抽回了职分的关口。这一惊天动地的转变，出自人心的冲动，服从着一种人人都感受得到、却无人知道从何处发出的神秘力量。我不知道我们方才为什么是懦夫，也不知道为什么片刻之后又成了勇士。我只知道，在一种非凡、巨大而超人的力量推动下，我们随着那位女英雄扑进缺口，正扑在法军架着云梯强攻的地方。我们丝毫说不明白，只觉得力气陡增百倍，把他们硬压了回去，把方才在我们眼里还是钢铁之躯、此刻却成了棉花做的人，一股脑儿搡进壕沟里。用枪弹和刀劈，用手榴弹，用满铲的土，用拳打脚踢，用刺刀猛捅，我们拼杀了一场。我们中间许多人死了，用死后的躯体护卫着旁人。我们当真守住了缺口，法军被迫退走，在墙脚下丢下大批死伤。大炮重新开火，十一日这一天，那不可征服的棱堡终究没有落入法国人手中。
 
-炮火的风暴平息之后，我们认不出自己了。我们脱胎换骨了，一种崭新而未知的东西在灵魂深处悸动，给了我们闻所未闻的悍勇。第二天，帕拉福克斯以极富雄辩的辞令说道：“无论炮弹、炸弹还是榴弹，都不能叫我们变一变脸色，纵然倾全法兰西之力，也休想办到！”
+炮火的风暴平息之后，我们认不出自己了。我们脱胎换骨了，一种崭新而未知的东西在灵魂深处悸动，给了我们闻所未闻的悍勇。第二天，帕拉福克斯以极富雄辩的辞令说道：「无论炮弹、炸弹还是榴弹，都不能叫我们变一变脸色，纵然倾全法兰西之力，也休想办到！」
 
 ## XI / 第十一章
 
@@ -1239,9 +1290,10 @@ The twelfth and thirteenth were without rest, the fire diminishing a little beca
 Our valorous tantalizing earthworks would soon be covered by the fires of the French batteries, which were hurling to the four winds the earth of which they were formed. In this situation, surrender was inevitable sooner or later. Indeed we were at the mercy of the French arms as a ship at the mercy of the waves of the ocean. Flanked by roads and zigzags, through which a strong and clever enemy might walk without danger, protected by all the resources of science, our bulwarks of defence were like one man surrounded by an army. We had no serviceable cannons, nor could we bring other new ones, because the walls would not have borne them. Our only resource was to keep watch of the redoubt in order to fly from it at the moment when the French should enter and destroy the bridge, in order to prevent them from following us. This was done; and on the night of the fourteenth they worked without rest on the mine, and we placed small mines at the bridge, hoping that the following day the enemy would try to mount by that wall. But this did not happen. Not daring to make another assault without all the precautions and security possible, they continued their work of digging very nearly up to our fosse. In this labor our indefatigable fusileers did them little damage. We were desperate, but without power to do anything. Our desperation was of no avail; it was a useless force, like the rage of a lunatic in his cage.
 
 ===Chinese===
+
 圣何塞要塞算是投降了——或者不如说，是等法军的炮火把它轰成了齑粉，守军一个接一个全都倒下、长眠在断石碎砖之间之后，法国人才进得去。帝国士兵开进去，只见成堆的尸骸与砖石血肉黏连，凝作一处。他们在那里站不住脚，因为洛斯·马尔蒂雷斯炮台和植物园炮台从两翼夹制着他们，于是便改用坑道作业继续进攻，要把这两处据点也夺到手里。我们据守的工事已被摧毁得所剩无几，全城协力已刻不容缓，于是颁下了那道声色俱厉的命令，号召萨拉戈萨全体居民出工翻修。文告说：每个市民应当一手持枪，一手执铲。
 
-十二日和十三日两天没有一刻安歇；炮火稍见稀疏，因为围城的敌军被惨痛的经验教训过，不愿再拿人命去冒险近身肉搏。他们明白这差使靠的是耐心与技艺，而非大胆与剽勇，便不慌不忙、稳稳当当地开挖通路与坑道，指望兵不血刃便拿下棱堡。我们的城墙几乎等于要重新造过——说得确切些，是拿一袋袋土来顶替城墙；许多修士、座堂神父、文职官员、孩童和妇女都投入了这项劳作。炮兵几乎派不上用场，护城壕也填得差不多了，只能以近距离继续防守。十三日就这样熬了过去：我们一边重修工事一边加以掩护，吃足了苦头，眼见人数不断减少，尽管不断有生力军前来，补上我们折损的那些人的空缺。十四日，敌人的炮兵力图摧毁我们的新墙，在正面和两侧替我们“开”出了一个个缺口。他们不敢再尝试新的强攻，只满足于朝这样一个方向开掘坑道：我们无论用自己的火力、还是用左近任何一座炮台的火力，都无法把它压制。
+十二日和十三日两天没有一刻安歇；炮火稍见稀疏，因为围城的敌军被惨痛的经验教训过，不愿再拿人命去冒险近身肉搏。他们明白这差使靠的是耐心与技艺，而非大胆与剽勇，便不慌不忙、稳稳当当地开挖通路与坑道，指望兵不血刃便拿下棱堡。我们的城墙几乎等于要重新造过——说得确切些，是拿一袋袋土来顶替城墙；许多修士、座堂神父、文职官员、孩童和妇女都投入了这项劳作。炮兵几乎派不上用场，护城壕也填得差不多了，只能以近距离继续防守。十三日就这样熬了过去：我们一边重修工事一边加以掩护，吃足了苦头，眼见人数不断减少，尽管不断有生力军前来，补上我们折损的那些人的空缺。十四日，敌人的炮兵力图摧毁我们的新墙，在正面和两侧替我们「开」出了一个个缺口。他们不敢再尝试新的强攻，只满足于朝这样一个方向开掘坑道：我们无论用自己的火力、还是用左近任何一座炮台的火力，都无法把它压制。
 
 我们那些英勇而又爱撩逗敌人的土垒，很快就要被法军各炮台的火力罩住了——人家正把构成这些工事的泥土轰得四散纷飞。处在这种情势之下，把棱堡拱手让出只是迟早的事。我们确实已任凭法兰西的武力摆布，就像一艘船任凭大洋的波涛摆布。大路和之字形堑壕从两翼包抄过来，强壮而精明的敌人尽可以毫发无伤地从中穿行，又有科学的一切手段护体；我们的防御壁垒，就像一个被整支军队围住的孤身汉子。我们一门堪用的大炮也没有，新的也运不上来，因为这些土墙吃不住。我们唯一的办法就是盯住棱堡，只等法军一冲进来便立刻脱身撤离，并把大桥炸毁，好教他们追不上我们。事情就这么办了：十四日夜间，他们不歇手地赶挖坑道，我们则在桥头埋下了小地雷，指望敌人第二天会企图从那道墙攀上来。可这一幕没有上演。他们不敢在未把一切防备和安全保障做到万全之前再来一次强攻，只顾把掘进的工程继续推进，几乎一直挖到了我们壕沟边上。在这场劳作里，我们那些不知疲倦的燧发枪手没能给他们多大的杀伤。我们急得发狂，却无能为力。我们的绝望于事无补；那是一股白费的力气，就像疯子在笼子里的狂怒。
 
@@ -1253,7 +1305,8 @@ The interior mine of the redoubt had had little effect, but the small mines of t
 The reason for the general rejoicing was that glorious rumors were in circulation of Spanish armies that were coming to succor us, on the heels of the French, in many parts of the Peninsula. The people crowded into the Plaza de la Seo, and in front of the Magdalene arch, waiting until the *Gazette* should appear; and at last it came out, cheering everybody’s spirits, and making all hearts palpitate with hope. I do not know if such rumors had really reached Saragossa, or if they originated in the wits of the chief editor, Don Ignacio Assor. It is certain that they told us in print that Reading was coming to succor us with an army of sixty thousand men, that the Marquis of Lazán, after routing the mob in the north of Catalonia, had entered France, spreading terror in every direction, and that also the Duke del Infantado was coming to our aid, who with Blake and la Romana had routed Napoleon, slaying twenty thousand men, including Berthier, Ney, and Savary, and that at Cádiz had arrived several millions in hard cash sent by the English for the expense of war. What did it all mean? Could the *Gazette* explain all this?
 
 ===Chinese===
-我们把那块宣告我们的棱堡“不可征服”的牌子连钉子一齐拔了下来，好把这件物证随身带走——它见证的是我们那份情有可原的狂傲。日暮时分，工事弃守，只留下四十人守到最后一刻、能放多少枪就放多少枪——用我们队长的话说，凡是能叫敌人折损一两个人的机会，一个也不许放过。晚上八点钟左右，我们从皮诺塔上望见那四十人撤退下来：他们先用刺刀迎了迎入侵者，然后一路苦战，英勇地退了下来。
+
+我们把那块宣告我们的棱堡「不可征服」的牌子连钉子一齐拔了下来，好把这件物证随身带走——它见证的是我们那份情有可原的狂傲。日暮时分，工事弃守，只留下四十人守到最后一刻、能放多少枪就放多少枪——用我们队长的话说，凡是能叫敌人折损一两个人的机会，一个也不许放过。晚上八点钟左右，我们从皮诺塔上望见那四十人撤退下来：他们先用刺刀迎了迎入侵者，然后一路苦战，英勇地退了下来。
 
 棱堡内部的地雷没有起多大作用，大桥上的小地雷倒是不辱使命：通道被炸毁，棱堡与韦尔瓦河对岸隔绝开来。法军一旦把这个阵地连同圣何塞一并到手，便有了足够的掩护来开辟第三道平行壕，从容不迫地把全城一圈城墙逐一轰平。我们心里悲伤，也有点儿泄气；可是第二天就有热闹可看、有庆典可过，一点点意气消沉又算得了什么？疯也似的沮丧过一场之后，来点儿欢乐倒也不坏，尤其是在连掩埋死人的工夫都腾不出来、房子里也容不下那许多伤员的时候。千真万确，凡是该做的事都有的是人手——感谢上帝。
 
@@ -1288,7 +1341,8 @@ Of course, after a few days had passed, it was known that the hoped-for forces a
 I understood very soon that all that which was published in the *Gazette* of the sixteenth was a canard, and so I said to Don José de Montoria and his wife, who in their optimism attributed my incredulity to a lack of public spirit. I had gone with Augustine and others of my friends to the Montoria house to help them at a task that was wearying them greatly. A part of their roof had been destroyed by the bombs, and this threatened the walls with destruction also. They were trying to remedy this with all possible speed. The eldest son of Montoria, wounded in battle at the Molino, had been lodged with his wife and son in the cellar of a house close by, and Doña Leocadia gave her hands and feet no rest, going and coming between the two houses, carrying things which were necessary.
 
 ===Chinese===
-二十二日、二十四日两天的出击战，我所在的营没有份；守卫莫利诺（Molino）磨坊和圣何塞背后诸阵地的战斗，我们也没有参加——在那里，我军许多部队以惨重的伤亡换得了荣名，也教法国人尝到了他们铁腕的厉害。我们之所以得手，倒不是法军疏于防范；的确，从韦尔瓦河口到卡门城门，他们摆下了五十门大炮，多半是大口径的重炮，又以极精巧的手段，把它们对准我们最薄弱之处。尽管如此，我们照样嘲笑他们，或者装出嘲笑的样子——就像帕拉福克斯答复拉纳元帅的那句逞豪之语（元帅自二十二日起已亲任围城大军统帅）。他对元帅说：“若凭堂堂之阵的交锋攻下此城，对元帅先生才是一份极大的荣耀；靠炸弹和手榴弹可不成——那玩意儿只能吓唬懦夫。”
+
+二十二日、二十四日两天的出击战，我所在的营没有份；守卫莫利诺（Molino）磨坊和圣何塞背后诸阵地的战斗，我们也没有参加——在那里，我军许多部队以惨重的伤亡换得了荣名，也教法国人尝到了他们铁腕的厉害。我们之所以得手，倒不是法军疏于防范；的确，从韦尔瓦河口到卡门城门，他们摆下了五十门大炮，多半是大口径的重炮，又以极精巧的手段，把它们对准我们最薄弱之处。尽管如此，我们照样嘲笑他们，或者装出嘲笑的样子——就像帕拉福克斯答复拉纳元帅的那句逞豪之语（元帅自二十二日起已亲任围城大军统帅）。他对元帅说：「若凭堂堂之阵的交锋攻下此城，对元帅先生才是一份极大的荣耀；靠炸弹和手榴弹可不成——那玩意儿只能吓唬懦夫。」
 
 当然，没过几天，大家便都知道了：那些我们望眼欲穿的援军、那些前来解围的威武之师，统统是我们的想象编织出来的迷雾，尤其是那位凭空编造出它们来的报人的想象。这样的军队一支也不存在，根本没有谁在四处游荡前来救我们。
 
@@ -1306,15 +1360,16 @@ I understood very soon that all that which was published in the *Gazette* of the
 “It is true, Señor de Araceli; and I have always said that the trigger is not becoming to churchmen. But you see how it is. Here we have great warriors﻿—Don Santiago Sas, Don Manuel Lasartesa; the incumbent of San Pablo, Don Antonio La Casa; the parish priest of San Miguel, Don José Martínez; and also Don Vicente Casanova, who is famous as the first theologian of Saragossa. Indeed they all fight, my son also, though I suppose he will be eager to return to the Seminary and plunge into his studies. Would you believe it? Lately he was studying books so large that they weighed two quintals. God’s blessing be on the boy! I am quite foolish over him when he recites some grand things all in Latin. I suppose they are all about our Lord, and his love for his church, because there is a great deal about *amorem* and *formosa* and *pulcherrima*, *inflamavit*, and other words like those.”
 
 ===Chinese===
-“什么事都得亲手过一遍我才放心，”她对我说，“我这人生来如此。家里虽使唤着仆人，可凡事不经我亲手操办，心里就不踏实。我儿子奥古斯丁表现如何？”
 
-“夫人，他表现得就像他的本相——一条好汉，”我答道，“而且他的军事才能如此了得，过上一两年，若是我见他当上了将军，我也不会惊讶。”
+「什么事都得亲手过一遍我才放心，」她对我说，「我这人生来如此。家里虽使唤着仆人，可凡事不经我亲手操办，心里就不踏实。我儿子奥古斯丁表现如何？」
 
-“将军！”她惊呼起来。“我儿子围城一结束就要去诵唱弥撒了。您是知道的，我们栽培他正是为了这个。愿上帝和皮拉尔圣母保佑他平安穿过战阵，好叫他后半辈子循着注定的轨道走下去！神学院的神父们向我担保过，我准能看到我儿子头戴主教冠、手执权杖。”
+「夫人，他表现得就像他的本相——一条好汉，」我答道，「而且他的军事才能如此了得，过上一两年，若是我见他当上了将军，我也不会惊讶。」
 
-“一定会的，夫人，我毫不怀疑。只是眼看他把兵器摆弄得那样在行，我实在难以想象：同一只扣扳机的手，日后还要用来播撒祝福。”
+「将军！」她惊呼起来。「我儿子围城一结束就要去诵唱弥撒了。您是知道的，我们栽培他正是为了这个。愿上帝和皮拉尔圣母保佑他平安穿过战阵，好叫他后半辈子循着注定的轨道走下去！神学院的神父们向我担保过，我准能看到我儿子头戴主教冠、手执权杖。」
 
-“说得是啊，阿拉塞利先生；我也常说，扳机这东西与神职人员的身份不相称。可您瞧瞧如今的情形。我们这里能征惯战的教士多着呢——圣地亚哥·萨斯、唐·曼努埃尔·拉萨尔特萨（Don Manuel Lasartesa）、圣巴勃罗堂的本堂神父唐·安东尼奥·拉卡萨（Don Antonio La Casa）、圣米格尔堂的本堂神父唐·何塞·马丁内斯（Don José Martínez），还有唐·维森特·卡萨诺瓦（Don Vicente Casanova），那位萨拉戈萨首屈一指的神学家。说真的，他们个个都在打仗，我儿子也不例外；不过我料想他正一心惦着回神学院埋头做学问呢。您信不信？他近来钻研的那些书，一本本大得足有两公担（quintal）重。愿上帝赐福这孩子！每当他用拉丁文高声背诵些冠冕堂皇的大文章，我就欢喜得没了魂儿。我猜那都是讲我们主、讲他如何挚爱教会的，因为里头满纸都是 *amorem*（爱）呀、*formosa*（美人）呀、*pulcherrima*（至美）呀、*inflamavit*（点燃）呀这一类字眼。”
+「一定会的，夫人，我毫不怀疑。只是眼看他把兵器摆弄得那样在行，我实在难以想象：同一只扣扳机的手，日后还要用来播撒祝福。」
+
+「说得是啊，阿拉塞利先生；我也常说，扳机这东西与神职人员的身份不相称。可您瞧瞧如今的情形。我们这里能征惯战的教士多着呢——圣地亚哥·萨斯、唐·曼努埃尔·拉萨尔特萨（Don Manuel Lasartesa）、圣巴勃罗堂的本堂神父唐·安东尼奥·拉卡萨（Don Antonio La Casa）、圣米格尔堂的本堂神父唐·何塞·马丁内斯（Don José Martínez），还有唐·维森特·卡萨诺瓦（Don Vicente Casanova），那位萨拉戈萨首屈一指的神学家。说真的，他们个个都在打仗，我儿子也不例外；不过我料想他正一心惦着回神学院埋头做学问呢。您信不信？他近来钻研的那些书，一本本大得足有两公担（quintal）重。愿上帝赐福这孩子！每当他用拉丁文高声背诵些冠冕堂皇的大文章，我就欢喜得没了魂儿。我猜那都是讲我们主、讲他如何挚爱教会的，因为里头满纸都是 *amorem*（爱）呀、*formosa*（美人）呀、*pulcherrima*（至美）呀、*inflamavit*（点燃）呀这一类字眼。」
 
 ===Original===
 “Exactly,” I replied, imagining that his recitations were from the fourth book of a certain ecclesiastical work called the *Aeneid*, written by a certain Friar Virgil of the order of Predicadores.
@@ -1328,15 +1383,16 @@ I understood very soon that all that which was published in the *Gazette* of the
 “Very well,” said Doña Leocadia, “there is no need of making such a noise about it. The men may go. Everybody out into the street, and leave us alone! Away with you, too, Augustine my son, and God preserve you in the midst of this inferno.”
 
 ===Chinese===
-“可不是嘛，”我答道，心里却在想，他背诵的那些宏文，出自某部教会典籍的第四卷，书名叫《埃涅阿斯纪》（*Aeneid*），作者是传道修会（Predicadores）的一位维吉尔修士。
 
-“准是我说的这样，”堂娜·莱奥卡迪娅道，“好了，阿拉塞利先生，且看看您能不能帮我搬一搬这张桌子。”
+「可不是嘛，」我答道，心里却在想，他背诵的那些宏文，出自某部教会典籍的第四卷，书名叫《埃涅阿斯纪》（*Aeneid*），作者是传道修会（Predicadores）的一位维吉尔修士。
 
-“万分乐意，亲爱的夫人。我这就亲自替您搬，”我答着，正要伸手接这差事，唐·何塞·德·蒙特里亚走了进来，从他那张宝贵的嘴里接连喷出“*porras*”（波拉）和“*cuernos*”（库埃尔诺，意即“见鬼”）来。
+「准是我说的这样，」堂娜·莱奥卡迪娅道，「好了，阿拉塞利先生，且看看您能不能帮我搬一搬这张桌子。」
 
-“这是搞的什么名堂，*波拉*！”他嚷道，“大男人们干娘儿们的活计？发一支枪到你们手里，可不是叫你们来搬桌挪椅的！还有你，老婆子？城那头正用得着人手，你怎么能这样耽误人家一条汉子？你和孩子们，*波拉*！家具你们自己搬不动？你们是面团捏的，还是奶酪做的？瞧瞧！底下街上，布雷塔伯爵夫人正肩上扛着一张床，她的两个使女用一张抬床抬着个伤兵。”
+「万分乐意，亲爱的夫人。我这就亲自替您搬，」我答着，正要伸手接这差事，唐·何塞·德·蒙特里亚走了进来，从他那张宝贵的嘴里接连喷出「*porras*」（波拉）和「*cuernos*」（库埃尔诺，意即「见鬼」）来。
 
-“很好，”堂娜·莱奥卡迪娅说，“犯不着为这个这么大呼小叫。男人们可以走了。都给我上街去，让我们清静清静！你也走吧，我的儿子奥古斯丁，愿上帝保佑你平安穿过这座炼狱。”
+「这是搞的什么名堂，*波拉*！」他嚷道，「大男人们干娘儿们的活计？发一支枪到你们手里，可不是叫你们来搬桌挪椅的！还有你，老婆子？城那头正用得着人手，你怎么能这样耽误人家一条汉子？你和孩子们，*波拉*！家具你们自己搬不动？你们是面团捏的，还是奶酪做的？瞧瞧！底下街上，布雷塔伯爵夫人正肩上扛着一张床，她的两个使女用一张抬床抬着个伤兵。」
+
+「很好，」堂娜·莱奥卡迪娅说，「犯不着为这个这么大呼小叫。男人们可以走了。都给我上街去，让我们清静清静！你也走吧，我的儿子奥古斯丁，愿上帝保佑你平安穿过这座炼狱。」
 
 ===Original===
 “We must carry twenty sacks of flour from the Convent of Trinitarios to the headquarters of supplies,” said Montoria. “Come, let us all go.”
@@ -1346,9 +1402,10 @@ And when we were in the street, he added, “The numbers of people in Saragossa 
 We had reached the parish church of San Pablo when we were met by a friar, Father Mateo del Busto, who was coming with much fatigue, forcing his feeble steps, and accompanied by another friar whom they called Father Luengo.
 
 ===Chinese===
-“我们得把二十袋面粉从三一会修道院运到补给总部去，”蒙特里亚说，“来，大伙儿一起去。”
 
-到了街上，他又说：“萨拉戈萨人口这么多，很快就要实行口粮减半了。朋友们，实情是，城里私藏的存粮还多得很；虽说已经下令人人申报家中的存粮，许多人却压根不理会这道命令，把囤着的粮食攥在手里，等着卖天价。这可是桩糟糕透顶的事。要是叫我查出来、落在我手里，我会让他们明白明白：蒙特里亚是补给议会主席。”
+「我们得把二十袋面粉从三一会修道院运到补给总部去，」蒙特里亚说，「来，大伙儿一起去。」
+
+到了街上，他又说：「萨拉戈萨人口这么多，很快就要实行口粮减半了。朋友们，实情是，城里私藏的存粮还多得很；虽说已经下令人人申报家中的存粮，许多人却压根不理会这道命令，把囤着的粮食攥在手里，等着卖天价。这可是桩糟糕透顶的事。要是叫我查出来、落在我手里，我会让他们明白明白：蒙特里亚是补给议会主席。」
 
 我们走到圣巴勃罗堂教堂跟前，迎面遇上一位修士——马特奥·德尔·布斯托神父。他满脸疲态，拖着虚软的步子勉强走来，身旁还跟着另一位修士，人称卢恩戈神父（Father Luengo）。
 
@@ -1364,15 +1421,16 @@ We had reached the parish church of San Pablo when we were met by a friar, Fathe
 “How is that?” asked Don José, with astonishment. “Has not that wretched niggard understood that we will pay him for his flour? He is the only citizen of Saragossa who has not given a penny for the provisioning of the army.”
 
 ===Chinese===
-“两位神父可给我们带来了什么消息？”蒙特里亚问他们。
 
-“唐·胡安·加利亚特（Don Juan Gallart）有二十磅镶嵌工艺品，愿交由议会支配。”
+「两位神父可给我们带来了什么消息？」蒙特里亚问他们。
 
-“还有拉斯莫斯卡斯街（Calle de las Moscas）的店主唐·佩德罗·皮苏埃塔（Don Pedro Pizueta），慷慨献出六十包羊毛，外加他货栈里全部的盐和羊毛。”卢恩戈补充道。
+「唐·胡安·加利亚特（Don Juan Gallart）有二十磅镶嵌工艺品，愿交由议会支配。」
 
-“可是我们刚刚跟吝啬鬼坎迪奥拉交过一 回手，”那位修士说，“那一场恶战，连埃拉斯之战都比不上。”
+「还有拉斯莫斯卡斯街（Calle de las Moscas）的店主唐·佩德罗·皮苏埃塔（Don Pedro Pizueta），慷慨献出六十包羊毛，外加他货栈里全部的盐和羊毛。」卢恩戈补充道。
 
-“这是怎么说？”唐·何塞惊愕地问，“那个可鄙的守财奴还不明白，我们会照价付他面粉钱吗？全萨拉戈萨的市民，唯独他一个，为军队筹粮没出过一分一厘。”
+「可是我们刚刚跟吝啬鬼坎迪奥拉交过一回手，」那位修士说，「那一场恶战，连埃拉斯之战都比不上。」
+
+「这是怎么说？」唐·何塞惊愕地问，「那个可鄙的守财奴还不明白，我们会照价付他面粉钱吗？全萨拉戈萨的市民，唯独他一个，为军队筹粮没出过一分一厘。」
 
 ===Original===
 “There is no use in preaching to Candiola,” said Luengo. “He has said decisively that we need not return there unless we bring him one hundred and twenty-four reales for each sack of flour, and he has seventy-eight of them in his storehouse.”
@@ -1384,13 +1442,14 @@ We had reached the parish church of San Pablo when we were met by a friar, Fathe
 “Let us go there,” said Montoria, with anger, which showed itself in his gestures, his altered voice, his darkened visage. “It is not the first time that I have had that dog, that bloodsucker, in my hands.”
 
 ===Chinese===
-“跟坎迪奥拉讲道是白费唇舌，”卢恩戈说，“他斩钉截铁地放了话：每袋面粉不带来一百二十四里亚尔，我们就休再登他家的门；他库房里还囤着七十八袋呢。”
 
-“天下还有比这更无耻的吗！”蒙特里亚嚷道，顺口放出一连串 *波拉*——我怕读者听着厌烦，就不一一照录了。“什么！竟非得拿一百二十四里亚尔，才能叫那块吝啬的燧石疙瘩明白，如今的时世里一个萨拉戈萨之子应尽什么本分！总司令已经授了权给我：凡属必需的粮秣，尽可征用，按官价付钱。”
+「跟坎迪奥拉讲道是白费唇舌，」卢恩戈说，「他斩钉截铁地放了话：每袋面粉不带来一百二十四里亚尔，我们就休再登他家的门；他库房里还囤着七十八袋呢。」
 
-“您听见我的话了吧，唐·何塞先生？”布斯托说，“坎迪奥拉放话说：谁要面粉，谁掏钱。他还说，这城要是自己守不住，就该投降；这场战争又不是他招来的，他没有义务为它掏一个子儿。”
+「天下还有比这更无耻的吗！」蒙特里亚嚷道，顺口放出一连串 *波拉*——我怕读者听着厌烦，就不一一照录了。「什么！竟非得拿一百二十四里亚尔，才能叫那块吝啬的燧石疙瘩明白，如今的时世里一个萨拉戈萨之子应尽什么本分！总司令已经授了权给我：凡属必需的粮秣，尽可征用，按官价付钱。」
 
-“走，找他去，”蒙特里亚说，怒气从他的手势、他变了调的嗓音、他阴沉下来的脸上直往外冒。“那条狗、那个吸血鬼落到我手里，这可不是头一回了。”
+「您听见我的话了吧，唐·何塞先生？」布斯托说，「坎迪奥拉放话说：谁要面粉，谁掏钱。他还说，这城要是自己守不住，就该投降；这场战争又不是他招来的，他没有义务为它掏一个子儿。」
+
+「走，找他去，」蒙特里亚说，怒气从他的手势、他变了调的嗓音、他阴沉下来的脸上直往外冒。「那条狗、那个吸血鬼落到我手里，这可不是头一回了。」
 
 ===Original===
 I came behind with Augustine, who was pale and downcast. I wished to speak with him, but he made signs to keep silence. We followed to see how this would end. We found ourselves quickly in the Calle de Antón Trillo; and Montoria said to us﻿—
@@ -1404,15 +1463,16 @@ When we were walking on, I looked again at Augustine, and saw that he was livid 
 “Come, lean on me; then act as if you had twisted your foot, and cannot go on.”
 
 ===Chinese===
+
 我同奥古斯丁落在后面，他脸色发白，垂头丧气。我想跟他说句话，他却直摆手，示意我别作声。我们跟着大伙儿，且看这事如何收场。不一会儿便到了安东·特里约街，蒙特里亚对我们说——
 
-“小伙子们，你们打前站，去敲这个无礼的犹太佬的门。没人开门就把门砸开；进去，叫他下来见我。揪住他的耳朵，可当心别叫他咬着，他是一条疯狗，又是一条毒蛇。”
+「小伙子们，你们打前站，去敲这个无礼的犹太佬的门。没人开门就把门砸开；进去，叫他下来见我。揪住他的耳朵，可当心别叫他咬着，他是一条疯狗，又是一条毒蛇。」
 
 再往前走的时候，我又看了奥古斯丁一眼，只见他面如死灰，浑身发抖。
 
-“加夫列尔，”他说，“我想逃走。我恨不得大地裂开口子把我吞下去。父亲会杀了我的，可他吩咐我的事，我办不到。”
+「加夫列尔，」他说，「我想逃走。我恨不得大地裂开口子把我吞下去。父亲会杀了我的，可他吩咐我的事，我办不到。」
 
-“来，靠着我；待会儿就装作崴了脚，走不动路了。”
+「来，靠着我；待会儿就装作崴了脚，走不动路了。」
 
 ===Original===
 This was done, and our other companions and I began knocking at the door. The old woman showed herself at the window, and greeted us with a thousand insolent words. A few minutes passed, and then we saw a very beautiful hand raise the curtain, permitting us to see for a moment a face changed and pale, whose great dark eyes cast terrified glances towards the street.
@@ -1424,13 +1484,14 @@ At that moment my companions and the boys who were following were crying in hoar
 Contrary to our expectation, Candiola obeyed; but he did it believing that he had to do with the mob of vagabond boys who were in the habit of giving him such serenades, with no suspicion that the president of the junta of supplies, and two others in authority, were there to talk with him on a matter of importance. He soon had occasion to know that this was a serious matter, for at the opening of the door, as he came running out with a cudgel in his hand, and his ugly eyes glowing with wrath, he came face to face with Montoria, and drew back in alarm.
 
 ===Chinese===
-依计而行。我和其余的同伴们便上前去敲门。那老妇人在窗口露了面，用一千句无礼的话“迎接”我们。过了几分钟，只见一只极美的手掀起窗帘，让我们霎时间瞥见一张苍白而变了模样的脸，一双乌黑的大眼睛正向街上投来惊惶的一瞥。
+
+依计而行。我和其余的同伴们便上前去敲门。那老妇人在窗口露了面，用一千句无礼的话「迎接」我们。过了几分钟，只见一只极美的手掀起窗帘，让我们霎时间瞥见一张苍白而变了模样的脸，一双乌黑的大眼睛正向街上投来惊惶的一瞥。
 
 就在这当口，我的同伴们和跟来的顽童们正扯着嘶哑的嗓子齐声呐喊——
 
-“下来，坎迪奥拉大叔！下来，该亚法（Caiaphas）老狗！”
+「下来，坎迪奥拉大叔！下来，该亚法（Caiaphas）老狗！」
 
-出乎我们的意料，坎迪奥拉居然服从了；不过他下来时只道又是那帮惯常给他来这类“小夜曲”的流浪顽童，万万没想到补给议会主席和另外两位有身份的人物正候在门外，要同他商谈要事。他很快就领教了这不是儿戏：门一开，他手攥木棍、一双丑眼里燃着怒火冲将出来，迎面正撞上蒙特里亚，吓得倒退了一步。
+出乎我们的意料，坎迪奥拉居然服从了；不过他下来时只道又是那帮惯常给他来这类「小夜曲」的流浪顽童，万万没想到补给议会主席和另外两位有身份的人物正候在门外，要同他商谈要事。他很快就领教了这不是儿戏：门一开，他手攥木棍、一双丑眼里燃着怒火冲将出来，迎面正撞上蒙特里亚，吓得倒退了一步。
 
 ===Original===
 “Ah, it is you, Señor de Montoria,” he said, with very bad grace. “How is it that you, being a member of the committee of public safety, have not been able to disperse this rabble which has come to make this noise before the gate of the house of an honorable citizen?”
@@ -1442,13 +1503,14 @@ Contrary to our expectation, Candiola obeyed; but he did it believing that he ha
 “I made my fortune by work, not by usury,” exclaimed Montoria. “But let us make an end of this. Señor Don Jerónimo, I have come for that flour. These two good fathers have acquainted you with our need of it already.”
 
 ===Chinese===
-“啊，是您哪，德·蒙特里亚先生，”他没好气地说，“您这位治安委员会的委员，怎么连这起子泼皮都驱散不了？他们跑到一个体面市民的家门口来这样大呼小叫。”
 
-“我不是治安委员会的委员，我是补给议会的；我是来找坎迪奥拉先生、叫他下来的。不过您这座黑黢黢、结满蛛网、老鼠成群的宅子，我是决计不进去的。”
+「啊，是您哪，德·蒙特里亚先生，」他没好气地说，「您这位治安委员会的委员，怎么连这起子泼皮都驱散不了？他们跑到一个体面市民的家门口来这样大呼小叫。」
 
-“穷人可住不进德·蒙特里亚先生那样的宫殿——您可是公共资财的经管大员，还当了那么多年的税官。”坎迪奥拉回敬道。
+「我不是治安委员会的委员，我是补给议会的；我是来找坎迪奥拉先生、叫他下来的。不过您这座黑黢黢、结满蛛网、老鼠成群的宅子，我是决计不进去的。」
 
-“我的家业是干活挣来的，不是放印子钱盘剥来的！”蒙特里亚喝道，“闲话少说。唐·赫罗尼莫先生，我是为那批面粉来的。这两位好神父想必已经把我们的急需向您交代过了。”
+「穷人可住不进德·蒙特里亚先生那样的宫殿——您可是公共资财的经管大员，还当了那么多年的税官。」坎迪奥拉回敬道。
+
+「我的家业是干活挣来的，不是放印子钱盘剥来的！」蒙特里亚喝道，「闲话少说。唐·赫罗尼莫先生，我是为那批面粉来的。这两位好神父想必已经把我们的急需向您交代过了。」
 
 ===Original===
 “Yes, I will sell it, I will sell it,” answered Candiola, with a crafty smile; “but I cannot part with it at the price which these señors indicated. It is too little. I do not part with it for less than one hundred and sixty-two reales for a sack of a hundred pounds.”
@@ -1460,13 +1522,14 @@ Contrary to our expectation, Candiola obeyed; but he did it believing that he ha
 “Come, look here, you bloodsucker!” exclaimed Montoria, catching him by the arm, making him jump, “look here, Candiola of a thousand devils, I have said that I have come for the flour, and I will not go without it! The army of defence of Saragossa must not die of hunger, *porra*! and all citizens must contribute to maintain it.”
 
 ===Chinese===
-“卖，我卖，我卖，”坎迪奥拉答道，脸上堆起狡黠的笑，“可照这几位先生开的价，我不能出手。太少了。一袋一百磅，少于一百六十二里亚尔我不撒手。”
 
-“我没有问*您*的价，”唐·何塞说，强压着满腔怒火。
+「卖，我卖，我卖，」坎迪奥拉答道，脸上堆起狡黠的笑，「可照这几位先生开的价，我不能出手。太少了。一袋一百磅，少于一百六十二里亚尔我不撒手。」
 
-“议会爱拿自己的东西怎么处置随它的便；可在我的家里，除了我本人，谁也卖不了任何东西，”守财奴答道，“话就说到这儿。各人在自己家里想怎么着就怎么着，一如我在我家里。”
+「我没有问*您*的价，」唐·何塞说，强压着满腔怒火。
 
-“来，你给我听着，你这吸血鬼！”蒙特里亚嚷道，一把攥住他的胳膊，搡得他一个趔趄，“你给我听着，千鬼缠身的坎迪奥拉，我说过了，我是为面粉来的，不拿到面粉就不走！萨拉戈萨的守军绝不能饿死，*波拉*！全体市民都得出力供养它。”
+「议会爱拿自己的东西怎么处置随它的便；可在我的家里，除了我本人，谁也卖不了任何东西，」守财奴答道，「话就说到这儿。各人在自己家里想怎么着就怎么着，一如我在我家里。」
+
+「来，你给我听着，你这吸血鬼！」蒙特里亚嚷道，一把攥住他的胳膊，搡得他一个趔趄，「你给我听着，千鬼缠身的坎迪奥拉，我说过了，我是为面粉来的，不拿到面粉就不走！萨拉戈萨的守军绝不能饿死，*波拉*！全体市民都得出力供养它。」
 
 ===Original===
 “To maintain it! to maintain the army!” cried the miser, venomously. “Perhaps I am the author of its being?”
@@ -1478,13 +1541,14 @@ Contrary to our expectation, Candiola obeyed; but he did it believing that he ha
 “Wretch, worm, bloodsucker of Saragossa, disgrace of the Spanish people!” exclaimed my protector, threatening with his doubled fist the miser’s wrinkled face. “I would rather be damned to hell forever than to be what you are, to be Candiola for one minute. You black conscience, you perverse soul, are you not ashamed of being the only one in this city who has refused all his resources to the patriotic army of his country? Does not everybody’s hatred of you for this vile conduct weigh upon you more heavily than if all the rocks of Moncayo had fallen upon you?”
 
 ===Chinese===
-“供养它！供养军队！”守财奴咬牙切齿地喊道，“难道这支军队是我生出来的不成？”
 
-“卑贱的猪猡，你那颗又黑又空的灵魂里，当真没有一星半点的爱国火种？”
+「供养它！供养军队！」守财奴咬牙切齿地喊道，「难道这支军队是我生出来的不成？」
 
-“我不养流氓。当初又何苦招惹法国人来炮轰我们、毁掉这座城？你们要我喂养那些兵。我给他们毒药。”
+「卑贱的猪猡，你那颗又黑又空的灵魂里，当真没有一星半点的爱国火种？」
 
-“恶棍！蛆虫！萨拉戈萨的吸血鬼！西班牙人民的耻辱！”我的保护人大喝，攥紧的双拳直逼守财奴那张皱巴巴的脸。“我宁可永堕地狱不得超生，也不愿做你这样的人，哪怕只做一分钟的坎迪奥拉！你这黑了心的良心，你这乖张邪恶的灵魂，全城上下唯独你一个，拒绝把家财献给祖国的爱国军队，你不觉得羞愧吗？只因这桩卑劣行径，人人都恨你入骨，这千夫所指压在你身上，难道不比蒙卡约（Moncayo）满山的岩石一齐塌下来压在你身上还重吗？”
+「我不养流氓。当初又何苦招惹法国人来炮轰我们、毁掉这座城？你们要我喂养那些兵。我给他们毒药。」
+
+「恶棍！蛆虫！萨拉戈萨的吸血鬼！西班牙人民的耻辱！」我的保护人大喝，攥紧的双拳直逼守财奴那张皱巴巴的脸。「我宁可永堕地狱不得超生，也不愿做你这样的人，哪怕只做一分钟的坎迪奥拉！你这黑了心的良心，你这乖张邪恶的灵魂，全城上下唯独你一个，拒绝把家财献给祖国的爱国军队，你不觉得羞愧吗？只因这桩卑劣行径，人人都恨你入骨，这千夫所指压在你身上，难道不比蒙卡约（Moncayo）满山的岩石一齐塌下来压在你身上还重吗？」
 
 ===Original===
 “Stop your music and leave me in peace,” said Don Jerónimo, starting to the door.
@@ -1496,13 +1560,14 @@ Contrary to our expectation, Candiola obeyed; but he did it believing that he ha
 “You may thank them, miserable usurer, because they have not put an end to your useless life. Does not the generosity of this people surprise you? In the other siege, while we were enduring the greatest privations in order to get money together, your heart of stone remained insensible, and they could not pull out of you one old shirt to cover the nakedness of a poor soldier, or one piece of bread to appease his hunger. Saragossa has not forgotten your infamies. Do you not remember that after the battle of the fourth of August, when the wounded were distributed throughout the city, and two were assigned to you, and rang at your door, it was not possible for them to get their shadows into this wretched door? On the night of the fourth they arrived at your door, and with their weak hands they rang for you to open to them; but their moans and suffering did not move your heart of brass. You came to the door, and kicked them into the street, saying that your house was not a hospital. Unworthy son of Saragossa! but you have not the soul of a son of Saragossa. You were born a Mallorcan, of the blood of a Jew!”
 
 ===Chinese===
-“收起你那套高调，让我清净清净，”唐·赫罗尼莫说着，抬脚就要往门里走。
 
-“站住，你这龌龊的爬虫，”蒙特里亚喝住他，“我告诉过你，不拿到面粉我不走。你要是不肯像每个好西班牙人那样痛痛快快地交出来，那就强制你交。我按每袋四十八里亚尔付账——这是围城之前的价钱。”
+「收起你那套高调，让我清净清净，」唐·赫罗尼莫说着，抬脚就要往门里走。
 
-“四十八里亚尔！”坎迪奥拉嚷起来，一脸怨毒，“照这个价钱，我宁可先卖自己这张皮，也轮不到卖面粉；真要把它买回来，我出价比这还高。这帮天杀的乌合之众！难道要我出钱供养他们吗，德·蒙特里亚先生？”
+「站住，你这龌龊的爬虫，」蒙特里亚喝住他，「我告诉过你，不拿到面粉我不走。你要是不肯像每个好西班牙人那样痛痛快快地交出来，那就强制你交。我按每袋四十八里亚尔付账——这是围城之前的价钱。」
 
-“你倒该谢谢他们，可鄙的放贷鬼：他们没有结果了你这条无用的性命。这方百姓的宽宏大量，难道不叫你吃惊？上一次围城，我们为了凑集钱粮，忍受着最大的匮乏，你那颗石头心却纹丝不动；任谁也没能从你身上抠出一件旧衬衫，去遮一遮穷士兵的赤身，也没抠出一块面包，去填一填他们的饥肠。萨拉戈萨没有忘记你的一桩桩丑行。你记不记得，八月四日之战以后，伤员分派到全城各家，分到你名下两个，他们上门拉铃，却连自己的影子也进不了你那扇倒霉的门？四日夜里，他们到了你的门前，用虚弱无力的手拉铃求你开门；可他们的呻吟和苦楚，打动不了你那颗黄铜铸的心。你走到门口，把他们一脚一个踢到街上，还说你的家不是医院。萨拉戈萨的不肖之子！不，你根本没有萨拉戈萨之子的灵魂。你生来是个马略卡人，流的是犹太人的血！”
+「四十八里亚尔！」坎迪奥拉嚷起来，一脸怨毒，「照这个价钱，我宁可先卖自己这张皮，也轮不到卖面粉；真要把它买回来，我出价比这还高。这帮天杀的乌合之众！难道要我出钱供养他们吗，德·蒙特里亚先生？」
+
+「你倒该谢谢他们，可鄙的放贷鬼：他们没有结果了你这条无用的性命。这方百姓的宽宏大量，难道不叫你吃惊？上一次围城，我们为了凑集钱粮，忍受着最大的匮乏，你那颗石头心却纹丝不动；任谁也没能从你身上抠出一件旧衬衫，去遮一遮穷士兵的赤身，也没抠出一块面包，去填一填他们的饥肠。萨拉戈萨没有忘记你的一桩桩丑行。你记不记得，八月四日之战以后，伤员分派到全城各家，分到你名下两个，他们上门拉铃，却连自己的影子也进不了你那扇倒霉的门？四日夜里，他们到了你的门前，用虚弱无力的手拉铃求你开门；可他们的呻吟和苦楚，打动不了你那颗黄铜铸的心。你走到门口，把他们一脚一个踢到街上，还说你的家不是医院。萨拉戈萨的不肖之子！不，你根本没有萨拉戈萨之子的灵魂。你生来是个马略卡人，流的是犹太人的血！」
 
 ===Original===
 The eyes of Candiola shot fire. His jaw quivered, and his fingers closed convulsively upon the cudgel in his right hand.
@@ -1512,11 +1577,12 @@ The eyes of Candiola shot fire. His jaw quivered, and his fingers closed convuls
 “Montoria, Montorilla,” replied the other, “my ground and my work will not go to fatten idle vagabonds. Ya! Talk to me of charity and generosity and the needs of the poor soldiers! I have heard enough talk about those wretched sponges who are fed at the public cost. The committee of supplies will have no chance to laugh at me. As if we did not understand all this music about ‘succor of the army.’ Montoria, Montorilla, you have a little dough in your own house, isn’t that true? Good dough can be found in the ovens of every patriot, made of the flour given by the foolish blockheads that the committee of supplies knows. Forty-eight reales! A pretty price! Then, in the accounts which will go to the Captain-General it will be set down as if bought at sixty reales, with a snapper of ‘The Virgin del Pilar would not like to be a Frenchwoman.’ ”
 
 ===Chinese===
+
 坎迪奥拉的双眼迸出火来。他的下颌直打颤，右手的指头痉挛般地攥紧了木棍。
 
-“不错，你身上流的就是马略卡犹太人的血。你根本不是这座高贵城市之子。那两个可怜伤员的呻吟，难道没有一直响在你这对蝙蝠耳朵里吗？其中一个血流不止，就死在我们此刻站立的这个地方。另一个拼死爬到了市场，把经过原原本本说了出去。无耻的稻草人！你以为萨拉戈萨人会把五日那个早晨忘掉吗？坎迪奥拉，小坎迪奥拉（Candiolilla），把面粉给我，咱们好和和气气地把这桩买卖了结。”
+「不错，你身上流的就是马略卡犹太人的血。你根本不是这座高贵城市之子。那两个可怜伤员的呻吟，难道没有一直响在你这对蝙蝠耳朵里吗？其中一个血流不止，就死在我们此刻站立的这个地方。另一个拼死爬到了市场，把经过原原本本说了出去。无耻的稻草人！你以为萨拉戈萨人会把五日那个早晨忘掉吗？坎迪奥拉，小坎迪奥拉（Candiolilla），把面粉给我，咱们好和和气气地把这桩买卖了结。」
 
-“蒙特里亚，小蒙特里亚（Montorilla），”对方回敬道，“我的田产、我的血汗，休想拿去喂肥那帮游手好闲的二流子。哼！少跟我讲什么慈悲慷慨、什么穷士兵的急难！那起子吃公家饭的寄生虫，我耳朵里都听出茧子来了。补给议会想看我的笑话，没门儿。这套‘援济军队’的调门，只当我们听不出个中门道似的。蒙特里亚，小蒙特里亚，你自己家里就藏着好面团，是不是？每个爱国者的烤炉里都寻得着好面团，那面粉嘛，都是补给议会知道的那些傻瓜蛋子们捐的。四十八里亚尔！好一个价钱！回头呈给总司令的账上，便写作按六十里亚尔购进，末了再添上一条俏皮的尾巴：‘皮拉尔圣母可不愿意当法国女人。’”
+「蒙特里亚，小蒙特里亚（Montorilla），」对方回敬道，「我的田产、我的血汗，休想拿去喂肥那帮游手好闲的二流子。哼！少跟我讲什么慈悲慷慨、什么穷士兵的急难！那起子吃公家饭的寄生虫，我耳朵里都听出茧子来了。补给议会想看我的笑话，没门儿。这套『援济军队』的调门，只当我们听不出个中门道似的。蒙特里亚，小蒙特里亚，你自己家里就藏着好面团，是不是？每个爱国者的烤炉里都寻得着好面团，那面粉嘛，都是补给议会知道的那些傻瓜蛋子们捐的。四十八里亚尔！好一个价钱！回头呈给总司令的账上，便写作按六十里亚尔购进，末了再添上一条俏皮的尾巴：『皮拉尔圣母可不愿意当法国女人。』」
 
 ===Original===
 When he said this, Don José de Montoria, who was already choking with wrath, lost his stirrups, as the saying is, and powerless to contain his indignation, went straight up to Candiola, apparently to slap his face; but the other had with one strategic glance foreseen the movement, and prepared to repel it. Quickly taking the offensive, he threw himself with a catlike spring upon my protector, grasping his neck with both hands and fastening upon him with his strong and bony fingers, at the same time making ready with his teeth, as if he were about to take between them the entire person of his enemy.
@@ -1526,7 +1592,8 @@ There was a brief struggle in which Montoria strove to free himself from those f
 We heard the cry of a woman from an upper window, and then the snap of a window-shutter closing. In this dramatic moment I wheeled about anxiously towards Augustine, but he had disappeared.
 
 ===Chinese===
-他这话一出口，早已气塞胸膛的唐·何塞·德·蒙特里亚便像俗话说的那样“折了马镫”，怒火再也按捺不住，径直朝坎迪奥拉逼过去，看那架势是要掴他的脸；不料对方眼风一扫，早料着了这一手，摆开架势预备招架。他抢先发难，猫儿般一纵身扑向我的保护人，双手扼住他的脖颈，用那双瘦硬有力的指头死死扣住，同时龇出牙齿，仿佛要把仇人的整个身子一并咬进牙缝里去。
+
+他这话一出口，早已气塞胸膛的唐·何塞·德·蒙特里亚便像俗话说的那样「折了马镫」，怒火再也按捺不住，径直朝坎迪奥拉逼过去，看那架势是要掴他的脸；不料对方眼风一扫，早料着了这一手，摆开架势预备招架。他抢先发难，猫儿般一纵身扑向我的保护人，双手扼住他的脖颈，用那双瘦硬有力的指头死死扣住，同时龇出牙齿，仿佛要把仇人的整个身子一并咬进牙缝里去。
 
 两人短暂地扭作一团，蒙特里亚拼命想挣脱那双冷不防将他拿住的猫爪；可转眼便见分晓：守财奴那股子狠劲，敌不过这位阿拉贡爱国者一身筋肉的膂力。他猛力一甩，挣脱开来。坎迪奥拉像死人一般直挺挺栽倒在地。
 
@@ -1542,13 +1609,14 @@ All this struck us fairly dumb; but presently we snatched the unlucky Candiola f
 “Come, boys, we will go into the storehouse and get the flour. Quickly, let us make haste, quickly!”
 
 ===Chinese===
+
 唐·何塞·德·蒙特里亚怒极了，朝着那倒地的躯体狠狠踢了几脚，气得结结巴巴、含混不清地骂着。
 
-“你这脏扒手，喝穷人的血发的家，竟敢骂我是贼，骂补给议会的委员们是贼！一千个 *波拉*！我要教教你怎样敬重清白人；我不把你那条贱舌头扯下来扔给狗吃，你就该谢天谢地了！”
+「你这脏扒手，喝穷人的血发的家，竟敢骂我是贼，骂补给议会的委员们是贼！一千个 *波拉*！我要教教你怎样敬重清白人；我不把你那条贱舌头扯下来扔给狗吃，你就该谢天谢地了！」
 
 这一番情景看得我们个个哑口无言；但大家随即把倒霉的坎迪奥拉从他的对头脚下抢救了出来。他的第一个动作像是要重新扑上去，蒙特里亚却已经进了宅子，一面喊着：
 
-“来，小伙子们，进库房搬面粉去。快，赶紧急些，快！”
+「来，小伙子们，进库房搬面粉去。快，赶紧急些，快！」
 
 ===Original===
 The great number of people who had congregated in the street prevented old Candiola from entering his own house. The gamins, who had come running from all over the neighborhood, took charge of him themselves. Some pulled him forward, others pushed him backward, tearing his clothing to shreds. Others, taking the offensive from afar, threw great chunks of street mud at him. In the meantime a woman came to meet those of us who had entered the lower floor where the storerooms were. At the first glance I recognized the beautiful Mariquilla, altered and trembling, wavering at every step, without power to stand erect or speak, paralyzed with terror. Her fear was so great that we all pitied her, even Montoria.
@@ -1558,9 +1626,10 @@ The great number of people who had congregated in the street prevented old Candi
 Mariquilla Candiola made no movement whatever towards taking the money, and Montoria put it down upon a box, saying﻿—
 
 ===Chinese===
-街上聚拢来的一大群人，把老坎迪奥拉堵得进不了自家的门。四邻八舍飞跑而来的顽童们索性把他“接管”了过去：有的在前头拽，有的在后头搡，把他的衣裳撕成一条条碎片；另一些远远地发动攻势，抡起大块的街泥朝他掷去。这时候，一个女子迎着我们这几个进到底楼库房来的人走了过来。我一眼便认出那是美丽的玛丽基亚——她容色大变，浑身发抖，一步一晃，站也站不直，话也说不出，吓得整个人都瘫软了。她的惊恐实在可怜，我们人人都动了恻隐之心，连蒙特里亚也不例外。
 
-“您是坎迪奥拉先生的女儿吧，”他说着，从口袋里掏出一把钱，又从地上拾起一截炭条，在墙上三下五除二核了一笔账。“六十八袋面粉，每袋四十八里亚尔，合三千二百六十四里亚尔。其实连一半也不值——依我看，这些面粉分明是发过霉的。拿着吧，孩子，这是分毫不差的数目。”
+街上聚拢来的一大群人，把老坎迪奥拉堵得进不了自家的门。四邻八舍飞跑而来的顽童们索性把他「接管」了过去：有的在前头拽，有的在后头搡，把他的衣裳撕成一条条碎片；另一些远远地发动攻势，抡起大块的街泥朝他掷去。这时候，一个女子迎着我们这几个进到底楼库房来的人走了过来。我一眼便认出那是美丽的玛丽基亚——她容色大变，浑身发抖，一步一晃，站也站不直，话也说不出，吓得整个人都瘫软了。她的惊恐实在可怜，我们人人都动了恻隐之心，连蒙特里亚也不例外。
+
+「您是坎迪奥拉先生的女儿吧，」他说着，从口袋里掏出一把钱，又从地上拾起一截炭条，在墙上三下五除二核了一笔账。「六十八袋面粉，每袋四十八里亚尔，合三千二百六十四里亚尔。其实连一半也不值——依我看，这些面粉分明是发过霉的。拿着吧，孩子，这是分毫不差的数目。」
 
 玛丽基亚·坎迪奥拉丝毫没有伸手接钱的意思，蒙特里亚便把钱放在一只木箱上，说——
 
@@ -1572,7 +1641,8 @@ Then the girl with a brusque and energetic movement which seemed, as it certainl
 The father and daughter entered by the garden gate, as we were beginning to remove the flour.
 
 ===Chinese===
-“钱在这儿！”
+
+「钱在这儿！」
 
 这时，姑娘猛地做了一个决绝而有力的动作——看得出，那确实是被冒犯的尊严激发出来的一股意气——她一把抓起那笔钱，金的银的铜的，当作一块块石子，劈面向蒙特里亚掷去。钱币撒了满地，滚出门外，往后谁也别想把它们一枚枚找齐了。随后，那位小姐一言不发，径自走到街上。她望见父亲被人群死死裹住；不多时，几个不忍见落难女子受窘的年轻人出手相助，帮她把父亲从顽童们那场不光彩的囚困里解救了出来。
 
@@ -1588,17 +1658,19 @@ When we had finished carrying out the flour, I went and looked for Augustine; bu
 “I don’t know what you are trying to say.”
 
 ===Chinese===
+
 我们把那批面粉搬运完毕之后，我便去找奥古斯丁；可哪儿也找不见他——他父亲的宅子里没有，补给总部没有，科索大街没有，圣恩格拉西亚也没有。挨到暮色四合，我才在圣胡安-德洛斯帕内塔斯近旁的火药磨坊（powder mill）里找到他。我忘了交代：萨拉戈萨人曾临时赶起一座工场，每天能制出九到十公担（quintal）火药。我看见奥古斯丁正帮着工人们把当日制成的火药装进麻袋和木桶。他干得狂热起劲。
 
-我走近他时，他对我说道：“你瞧这一大堆火药？你瞧那些麻袋、那些木桶，装的全是同样的东西？可是加夫列尔，在我看来还是太少了。”
+我走近他时，他对我说道：「你瞧这一大堆火药？你瞧那些麻袋、那些木桶，装的全是同样的东西？可是加夫列尔，在我看来还是太少了。」
 
-“我不明白你想说什么。”
+「我不明白你想说什么。」
 
 ===Original===
 “I say that if this immense quantity of powder were as big as Saragossa I should like it still better. Yes, and in such a case I should like to be the only inhabitant of this great city. What a pleasure! Listen, Gabriel! If it were so, I would myself set fire to it, and fly into the clouds, torn to pieces in the horrible explosion like pieces of rock which a volcano throws to a distance of a hundred leagues. I would be hurled to the fifth heaven, and of my members, scattered everywhere, there would be no memory! Death, Gabriel, death is what I desire! But I desire a death﻿—I do not explain it to you. My desperation is so great that to die of a gunshot or a sabre-thrust would not satisfy me. I long to be rent asunder, and diffused through space in a thousand burning particles. I pant to feel myself in the bosom of a flame-bearing cloud. My spirit yearns, if only for an infinitesimal instant, the delight of seeing this wretched body reduced to powder. Gabriel, I am desperate. Do you see this powder? Imagine within my breast all the flames which this could make. Did you see her when she went out to get her father? Did you see her when she threw the money? I was in a corner where I could see it all. Mariquilla does not know that that man who maltreated her father is my own! Did you see how the boys threw mud at poor Candiola? I realize that Candiola is a wretch. But she, what fault has she? She and I, what fault have we? None, Gabriel. My heart is broken, and thirsts for a thousand deaths. I cannot live. I will run into the place of greatest danger and fling myself into the fire of the French. After what I have seen today, I and the earth on which I dwell may not be together.”
 
 ===Chinese===
-“我是说，倘若这一大堆火药能有萨拉戈萨城那么大，我倒更要称心几分。是啊，真到那个地步，我就巴望做这座大城里唯一的居民了。那才叫快意！你听着，加夫列尔！果真那样，我就亲手点火烧了它，在那骇人的爆炸中粉身碎骨、飞进云霄，就像火山把一块块岩石抛到百里格开外。我会被掷上第五重天，我的肢体撒遍四方，从此无人记得！死，加夫列尔，我渴求的就是死！可我渴求的那种死——我跟你说不明白。我绝望到了这步田地，一枪毙命、一刀洞穿，都满足不了我。我渴望被撕成碎片，化作千万粒燃烧的微尘弥散到太空里去。我喘息着渴望感到自己置身于一座驮着烈焰的云的怀抱。哪怕只有无穷小的一瞬，我的灵魂也渴念着要看一看这具可悲的躯壳化为齑粉的快意。加夫列尔，我绝望透了。你瞧见这火药了？想象一下它所能生出的全部烈焰，都装在我的胸膛里。她出去接她父亲的时候，你瞧见了吗？她把钱掷出去的时候，你瞧见了吗？我当时正缩在一个角落里，什么都瞧在眼里。玛丽基亚不知道，那个虐待她父亲的人，正是我的父亲！你瞧见那帮顽童朝可怜的坎迪奥拉扔泥巴了吗？我知道坎迪奥拉是个恶棍。可她有什么罪？她和我，我们有什么罪？没有，加夫列尔。我的心已经碎了，一千个死也解不了渴。我活不下去了。我要奔到最危险的地方去，一头扎进法国人的炮火里。今天亲眼见了这一切之后，我与我栖身的这片大地，再不能相容了。”
+
+「我是说，倘若这一大堆火药能有萨拉戈萨城那么大，我倒更要称心几分。是啊，真到那个地步，我就巴望做这座大城里唯一的居民了。那才叫快意！你听着，加夫列尔！果真那样，我就亲手点火烧了它，在那骇人的爆炸中粉身碎骨、飞进云霄，就像火山把一块块岩石抛到百里格开外。我会被掷上第五重天，我的肢体撒遍四方，从此无人记得！死，加夫列尔，我渴求的就是死！可我渴求的那种死——我跟你说不明白。我绝望到了这步田地，一枪毙命、一刀洞穿，都满足不了我。我渴望被撕成碎片，化作千万粒燃烧的微尘弥散到太空里去。我喘息着渴望感到自己置身于一座驮着烈焰的云的怀抱。哪怕只有无穷小的一瞬，我的灵魂也渴念着要看一看这具可悲的躯壳化为齑粉的快意。加夫列尔，我绝望透了。你瞧见这火药了？想象一下它所能生出的全部烈焰，都装在我的胸膛里。她出去接她父亲的时候，你瞧见了吗？她把钱掷出去的时候，你瞧见了吗？我当时正缩在一个角落里，什么都瞧在眼里。玛丽基亚不知道，那个虐待她父亲的人，正是我的父亲！你瞧见那帮顽童朝可怜的坎迪奥拉扔泥巴了吗？我知道坎迪奥拉是个恶棍。可她有什么罪？她和我，我们有什么罪？没有，加夫列尔。我的心已经碎了，一千个死也解不了渴。我活不下去了。我要奔到最危险的地方去，一头扎进法国人的炮火里。今天亲眼见了这一切之后，我与我栖身的这片大地，再不能相容了。」
 
 ===Original===
 I drew him away from the place, taking him to the walls; and we went to work on the fortifications which were being made in Las Tenerías, the weakest point in the city since the destruction of San José and Santa Engracia. I have already said that from the mouth of the Huerva to San José stretched a line of fifty mouths of fire. Against this formidable line of attack what avail was our fortified circuit?
@@ -1634,9 +1706,10 @@ If any one of these pieces were turned upon one of the neighboring roofs, the ro
 Our line had two advanced points, the mill of Goicoechea and a house which, because it belonged to a certain Don Victoriano González, has gone into history by the name of the Casa de González. This line, running from the Puerta Quemada, met first the battery of Palafox, then the Molino, the mill, in the city, then the garden of San Augustine; it continued to the mill of Goicoechea, situated a little out of the district, then to the orchard of Las Mónicas, and on to those of San Augustine; further up, a great battery and the house of González. This is all that I remember of Las Tenerías. There was over there a place called the Sepulcro, because of its nearness to a church of that name. More than one portion of the suburb, indeed, deserved the name of sepulchre. I tell you no more in order not to tire you with these descriptive minutiae, unnecessary to one who knows those glorious places, and insufficient for one who has been unable to visit them.
 
 ===Chinese===
+
 这些炮位里只要有一门调转炮口，对准左近哪片屋顶，那屋顶、或整幢房子连同其中的一切，顷刻便会被轰得粉碎。许多通道已经堵死，区内两座宗教建筑——圣奥古斯丁（San Augustine）与拉斯莫尼卡斯（Las Mónicas）——俨然是两座真正的堡垒。城墙重新砌起、加固了；各座炮台连成了一气，我们的工程师把敌炮的位置与射程估算得头头是道，好叫我们的防御处处对着它们布设。
 
-我方防线有两个前出据点：一是戈伊科切亚磨坊（mill of Goicoechea），二是一座宅子——因宅主是一位唐·维克托里亚诺·冈萨雷斯（Don Victoriano González），它便以“冈萨雷斯之家”（Casa de González）之名载入了史册。这条防线自克马达门起，先经帕拉福克斯炮台，接着是城内的莫利诺（Molino）磨坊，再到圣奥古斯丁的园子；续而延至略出区界的戈伊科切亚磨坊，接拉斯莫尼卡斯的果园，再接圣奥古斯丁的果园；再往上，是一座大炮台和冈萨雷斯之家。关于特内里亚斯，我记得的就这么些了。那边还有一处地方唤作“圣墓”，因毗邻一座同名教堂而得名。说实在的，这城郊不止一处地方，当得起“坟墓”这个名目。我不再多讲了，免得这些描摹的细枝末节把你们讲乏了——对认得那些光荣之地的人，这些用不着；对无缘踏访的人，这些又不够。
+我方防线有两个前出据点：一是戈伊科切亚磨坊（mill of Goicoechea），二是一座宅子——因宅主是一位唐·维克托里亚诺·冈萨雷斯（Don Victoriano González），它便以「冈萨雷斯之家」（Casa de González）之名载入了史册。这条防线自克马达门起，先经帕拉福克斯炮台，接着是城内的莫利诺（Molino）磨坊，再到圣奥古斯丁的园子；续而延至略出区界的戈伊科切亚磨坊，接拉斯莫尼卡斯的果园，再接圣奥古斯丁的果园；再往上，是一座大炮台和冈萨雷斯之家。关于特内里亚斯，我记得的就这么些了。那边还有一处地方唤作「圣墓」，因毗邻一座同名教堂而得名。说实在的，这城郊不止一处地方，当得起「坟墓」这个名目。我不再多讲了，免得这些描摹的细枝末节把你们讲乏了——对认得那些光荣之地的人，这些用不着；对无缘踏访的人，这些又不够。
 
 ## XIV / 第十四章
 
@@ -1646,9 +1719,10 @@ Montoria and I went there by way of the Calle de Pabostre. I walked along munchi
 “It is ten by the clock of the Torre Nueva. Do you know﻿—I wish to go there tonight.”
 
 ===Chinese===
+
 奥古斯丁·蒙特里亚和我随本营在莫利诺磨坊一直值守到入夜以后，直到韦斯卡义勇军前来换岗；换岗之后，这一夜我们便由着自己待在了防线之外。可千万别以为这几个钟头我们是手拉着手闲逛过去的；军务一了，城内还有别的差事等着，一样吃重：伤员们早已被抬进了塞奥和皮拉尔圣母教堂——有失火的房子，得从里头往外抢搬东西；有一包包材料，要送给修士、座堂神父和市政官员们，他们正在圣胡安-德洛斯帕内塔斯赶制弹药筒。
 我和奥古斯丁取道帕博斯特雷街（Calle de Pabostre）往那里去。我一路嚼着一块硬面包皮，吃得津津有味。我的同伴却沉默寡言、郁郁寡欢，只顾把他自己那份抛给沿途遇见的狗，权当消遣。尽管我绞尽脑汁想逗他愁苦的心怀展颜，他却始终木然，对这一切无动于衷，只恹恹地应付着我的说笑。走进科索大街时，他对我说——
-“新塔的钟敲十点了。你知道吗——我今夜想上那边去一趟。”
+「新塔的钟敲十点了。你知道吗——我今夜想上那边去一趟。」
 
 ===Original===
 “Tonight you will not be able to go. Try to stifle the flame of love in its ashes, while we are threatened by those other burning hearts, the flaming bombs which are coming to break in the houses and among the people.”
@@ -1656,9 +1730,10 @@ It was even so. The bombarding, which had not ceased during all the day, was con
 “I must go there this night,” he said. “Did not Mariquilla see me among all those who crowded in front of the door of her house? Will she not think me one of those who abused her father?”
 
 ===Chinese===
-“今夜你可去不成。想法子把爱火的焰苗捂灭在灰烬里吧——眼下威胁着咱们的，是另外几颗燃烧的心：那些烈焰腾腾、眼看就要砸进住家、砸进人堆里的炸弹。”
+
+「今夜你可去不成。想法子把爱火的焰苗捂灭在灰烬里吧——眼下威胁着咱们的，是另外几颗燃烧的心：那些烈焰腾腾、眼看就要砸进住家、砸进人堆里的炸弹。」
 事实正是如此。炮击一整天未尝间断，入夜后仍在继续，只是火力稍减；炮弹不时落下来，给城里本已数目可观的死难者再添新鬼。
-“今夜我非去不可，”他说，“挤在她家门前的那群人里，玛丽基亚难道没有瞧见我吗？她会不会把我当作糟践她父亲的那些人中的一个？”
+「今夜我非去不可，」他说，「挤在她家门前的那群人里，玛丽基亚难道没有瞧见我吗？她会不会把我当作糟践她父亲的那些人中的一个？」
 
 ===Original===
 “I don’t believe so. That young woman would know how to distinguish between individuals. She has already made inquiries, and now is no time for stolen sweets. Do you see? From that house coming this way are some poor women in need of help. Look, one of them is not able to creep further, and falls to the ground. Is it not possible that the Señorita Doña Mariquilla Candiola has also gone to care for the wounded at San Pablo or the Pilar?”
@@ -1668,10 +1743,11 @@ It was even so. The bombarding, which had not ceased during all the day, was con
 As he said this, Pirli presented himself to us in his friar’s habit, already torn and hanging in a thousand fragments, and on his head the French engineer’s helmet, badly battered, but plated and plumed, and making our hero look less like a soldier than a carnival figure.
 
 ===Chinese===
-“我看不会。那位姑娘分得清张三李四。她已经打听过动静了，再说如今也不是偷尝甜头的时候。你瞧见了吗？从那所房子这边，来了几个需要人搭把手的不幸妇人。看，其中一个再也挪不动了，倒在了地上。堂娜·玛丽基亚·坎迪奥拉（Doña Mariquilla Candiola）小姐，会不会也上圣巴勃罗或者皮拉尔圣母教堂照看伤员去了？”
-“我看不会去。”
-“要么，是到制造弹药筒的地方去了？”
-“那更不会。她准是待在自己家里，而我恰恰就是要到那儿去，加夫列尔。你尽可以去看抬伤员、去看火药，或是随你高兴干什么去，我可要到那儿去了！”
+
+「我看不会。那位姑娘分得清张三李四。她已经打听过动静了，再说如今也不是偷尝甜头的时候。你瞧见了吗？从那所房子这边，来了几个需要人搭把手的不幸妇人。看，其中一个再也挪不动了，倒在了地上。堂娜·玛丽基亚·坎迪奥拉（Doña Mariquilla Candiola）小姐，会不会也上圣巴勃罗或者皮拉尔圣母教堂照看伤员去了？」
+「我看不会去。」
+「要么，是到制造弹药筒的地方去了？」
+「那更不会。她准是待在自己家里，而我恰恰就是要到那儿去，加夫列尔。你尽可以去看抬伤员、去看火药，或是随你高兴干什么去，我可要到那儿去了！」
 话音未落，皮尔利就到了我们跟前。他还穿着那身修士袍，已经扯得破碎不堪、挂成千百条布缕；头上扣着那顶法国工兵的钢盔，磕碰得七歪八凹，却仍旧镀光闪亮、翎毛高翘，叫我们这位好汉瞧着不像个兵，倒更像狂欢节里的人物。
 
 ===Original===
@@ -1681,10 +1757,11 @@ As he said this, Pirli presented himself to us in his friar’s habit, already t
 “Yes,” said Augustine, “let us bury the dead.”
 
 ===Chinese===
-“你们是来帮忙抬伤员的吗？”他问道。“刚刚又给我们打死了两个，正要抬到圣巴勃罗去呢。那边缺人手掘坑，昨天阵亡的弟兄们要葬进去，可我可是干够了。我要到玛努埃拉·桑乔家去，看看能不能抢个空儿打个盹。不过先不忙这个，咱们先去跳一会儿舞。你们不想一块儿去吗？”
-“不去，我们要到圣巴勃罗去，”我答道，“去安葬死者。有的是活儿要干。”
-“人家说死人一多，空气就坏了，所以发寒热的人才这么多。在另一头的街垒那边，时疫送人上路比伤口还快。我宁可挨几发‘热煎饼’，也不愿染上时疫。一颗‘太太’吓不倒我，一场寒热病可就吓倒我了。这么说，你们是要去埋死人了？”
-“对，”奥古斯丁说，“咱们去安葬死者吧。”
+
+「你们是来帮忙抬伤员的吗？」他问道。「刚刚又给我们打死了两个，正要抬到圣巴勃罗去呢。那边缺人手掘坑，昨天阵亡的弟兄们要葬进去，可我可是干够了。我要到玛努埃拉·桑乔家去，看看能不能抢个空儿打个盹。不过先不忙这个，咱们先去跳一会儿舞。你们不想一块儿去吗？」
+「不去，我们要到圣巴勃罗去，」我答道，「去安葬死者。有的是活儿要干。」
+「人家说死人一多，空气就坏了，所以发寒热的人才这么多。在另一头的街垒那边，时疫送人上路比伤口还快。我宁可挨几发『热煎饼』，也不愿染上时疫。一颗『太太』吓不倒我，一场寒热病可就吓倒我了。这么说，你们是要去埋死人了？」
+「对，」奥古斯丁说，「咱们去安葬死者吧。」
 
 ===Original===
 “In San Pablo there are no less than forty wounded,” answered Pirli; “and, at the rate we’re going there, we’ll soon be more dead than living. Don’t you want a little diversion? If you are not going to work on the ditch, why not come along to the cartridge factory? All the girls will be there, and from time to time they will give us some singing, or cheer our souls with a little dancing.”
@@ -1692,9 +1769,10 @@ As he said this, Pirli presented himself to us in his friar’s habit, already t
 “No, the girls there are the young ladies of Saragossa, the señoritas who have been called into service by the committee of safety. There are a great many of them in the hospitals too. They invite themselves for that service. And it would be a queer one who would use her eyes so little as not to make a match for herself, if not for this year, then for next!”
 
 ===Chinese===
-“圣巴勃罗的伤员少说也有四十个，”皮尔利答道，“照那边这个死法下去，咱们很快就要死的多过活的了。你们不想解个闷儿吗？既然不去掘坑，何不一块儿上弹药筒工场去？姑娘们全在那儿，隔三差五就给我们唱上一曲，或是跳上一小段舞，给咱们的灵魂鼓鼓劲儿。”
-“这些我们都巴不得呢。玛努埃拉·桑乔也会在那儿吗？”
-“不在。那边的姑娘们是萨拉戈萨城里的小姐们，是被治安委员会（committee of safety）征去服役的各位小姐。医院里也有许许多多这样的人。她们都是自告奋勇去尽这份劳的。哪个姑娘要是眼皮子这么不济，连自己的一门亲事都相不成——今年不成，明年也该成了——那才叫怪人呢！”
+
+「圣巴勃罗的伤员少说也有四十个，」皮尔利答道，「照那边这个死法下去，咱们很快就要死的多过活的了。你们不想解个闷儿吗？既然不去掘坑，何不一块儿上弹药筒工场去？姑娘们全在那儿，隔三差五就给我们唱上一曲，或是跳上一小段舞，给咱们的灵魂鼓鼓劲儿。」
+「这些我们都巴不得呢。玛努埃拉·桑乔也会在那儿吗？」
+「不在。那边的姑娘们是萨拉戈萨城里的小姐们，是被治安委员会（committee of safety）征去服役的各位小姐。医院里也有许许多多这样的人。她们都是自告奋勇去尽这份劳的。哪个姑娘要是眼皮子这么不济，连自己的一门亲事都相不成——今年不成，明年也该成了——那才叫怪人呢！」
 
 ===Original===
 We heard the rushing sound of many footsteps behind us, and, turning, we saw a great number of people, among whose voices we recognized that of Don José de Montoria. He was very angry at seeing us there, and exclaimed﻿—
@@ -1702,8 +1780,9 @@ We heard the rushing sound of many footsteps behind us, and, turning, we saw a g
 We followed him until we came quite near the gallows, where the six ropes were swaying commandingly in the wind, ready to strangle traitors or cowards. Montoria seized his son by the arm, and pointed to the horrible apparatus with an energetic gesture, saying﻿—
 
 ===Chinese===
+
 我们听见身后传来一阵杂沓急促的脚步声，回头一看，只见一大群人涌来；那片嘈杂的人声里，我们辨出了唐·何塞·德·蒙特里亚的嗓音。他见我们站在那里，勃然大怒，喝道——
-“你们在这儿干什么，蠢货们？干活的人手这么紧缺，三个壮实硬朗的汉子倒背着手闲站在这儿！都给我走！滚开！开步走，你们这些小锡兵！瞧见特伦克（Trenque）土丘上那两根柱子没有？柱顶上架着交叉的木梁，梁上垂下六根绳子。瞧见那座专为叛徒们竖起的绞刑架没有？哼，它也是给懒汉们预备的。快去干活，不然我这双拳头就要教教你们这身臭皮囊该怎么挪窝。”
+「你们在这儿干什么，蠢货们？干活的人手这么紧缺，三个壮实硬朗的汉子倒背着手闲站在这儿！都给我走！滚开！开步走，你们这些小锡兵！瞧见特伦克（Trenque）土丘上那两根柱子没有？柱顶上架着交叉的木梁，梁上垂下六根绳子。瞧见那座专为叛徒们竖起的绞刑架没有？哼，它也是给懒汉们预备的。快去干活，不然我这双拳头就要教教你们这身臭皮囊该怎么挪窝。」
 我们跟着他走，一直来到离绞刑架很近的地方；那六根绳索正在风里威风凛凛地摆荡，随时预备着勒死叛徒或懦夫。蒙特里亚一把攥住儿子的胳膊，用一个斩钉截铁的手势直指那副可怕的刑具，说道——
 
 ===Original===
@@ -1712,9 +1791,10 @@ We followed him until we came quite near the gallows, where the six ropes were s
 “I don’t know what to think of this thing which the doctors call the epidemic,” answered Don José. “I call it fear, sirs, pure fear. They take a chill; then they have spasms and a fever; then they turn green, and they die. What is all that but the effect of fear? Our strong men all seem to be gone, yes, señors. Ah, what men those were in the first siege! Now when the soldiers have been firing and been fired at for a trifle of ten hours, they begin to fall down with fatigue, and say they can do no more. There’s one man who had lost only a leg and a half who began screaming and calling upon all the holy martyrs, begging that they put him to bed. Nothing but cowardice, pure cowardice! Today several soldiers left Palafox’s battery who had a good sound arm apiece left to fight with. And they began to beg for broth! They had better drink their own blood, which is the best broth in the world. I say the race of men of courage is finished and done with, *porra*! a thousand *porras*!”
 
 ===Chinese===
-“瞧见了吧，这就是我们今晚备下的名堂。看！不尽本分的人，就在那儿领招待。开步走！我这把年纪的人从来不叫累，你们这些年富力强的，倒像是油灰捏的。第一次围城里那些无敌的汉子，几乎个个都把自己活活累死在了工地上；我们这些老头子，诸位，还得给这帮花花公子作个榜样——他们但凡一个礼拜没吃上正餐，就嚷嚷叫苦、讨肉汤喝了。我倒要请你们这帮懦夫喝火药熬的汤、吃炮弹煮的粥！去，好好帮着安葬死者，把弹药搬上城墙去。”
-“还得去照应那被该死的时疫四处播撒开来的地狱，”随蒙特里亚同来的一个人说。
-“医生们称作时疫的这个玩意儿，我真不知道该怎么看，”唐·何塞答道，“依我说，这是害怕，诸位，纯粹的害怕。先打一个寒战；跟着抽搐、发烧；再往后脸色发青，人就死了。这一切，除了是害怕闹出来的效验，还能是什么？我们的壮士好像全都绝了种，可不是嘛，先生们。啊，第一次围城那会儿的，都是些什么样的人！如今当兵的才打了区区十个钟头的枪、挨了十个钟头的炮，就开始累趴下，说再也顶不住了。有那么一位，统共丢了条半腿，就嚎叫起来，把诸位圣殉道者求告了个遍，只求人家放他上床。除了怯懦，纯粹的怯懦，什么也不是！今天帕拉福克斯炮台上有几个兵撤了下来，他们每人分明都还留着一条结结实实的好胳膊可以打仗呢。居然还张口讨肉汤喝！他们顶好去喝自己的血，那才是天底下最好的肉汤。要我说，有胆量的人类是完蛋了、绝根了，*波拉*！一千个*波拉*！”
+
+「瞧见了吧，这就是我们今晚备下的名堂。看！不尽本分的人，就在那儿领招待。开步走！我这把年纪的人从来不叫累，你们这些年富力强的，倒像是油灰捏的。第一次围城里那些无敌的汉子，几乎个个都把自己活活累死在了工地上；我们这些老头子，诸位，还得给这帮花花公子作个榜样——他们但凡一个礼拜没吃上正餐，就嚷嚷叫苦、讨肉汤喝了。我倒要请你们这帮懦夫喝火药熬的汤、吃炮弹煮的粥！去，好好帮着安葬死者，把弹药搬上城墙去。」
+「还得去照应那被该死的时疫四处播撒开来的地狱，」随蒙特里亚同来的一个人说。
+「医生们称作时疫的这个玩意儿，我真不知道该怎么看，」唐·何塞答道，「依我说，这是害怕，诸位，纯粹的害怕。先打一个寒战；跟着抽搐、发烧；再往后脸色发青，人就死了。这一切，除了是害怕闹出来的效验，还能是什么？我们的壮士好像全都绝了种，可不是嘛，先生们。啊，第一次围城那会儿的，都是些什么样的人！如今当兵的才打了区区十个钟头的枪、挨了十个钟头的炮，就开始累趴下，说再也顶不住了。有那么一位，统共丢了条半腿，就嚎叫起来，把诸位圣殉道者求告了个遍，只求人家放他上床。除了怯懦，纯粹的怯懦，什么也不是！今天帕拉福克斯炮台上有几个兵撤了下来，他们每人分明都还留着一条结结实实的好胳膊可以打仗呢。居然还张口讨肉汤喝！他们顶好去喝自己的血，那才是天底下最好的肉汤。要我说，有胆量的人类是完蛋了、绝根了，*波拉*！一千个*波拉*！」
 
 ===Original===
 “Tomorrow the French will attack Las Tenerías,” said the other. “If, as a result, there are many wounded, I don’t see where we are going to put them.”
@@ -1722,16 +1802,18 @@ We followed him until we came quite near the gallows, where the six ropes were s
 “Several dozens, of which more than half were given, and for the rest we paid six reales and a half. A few were not willing to give.”
 
 ===Chinese===
-“明天法国人就要进攻特内里亚斯了，”那人说，“到时候要是伤员成堆，我真看不出往哪儿安置他们。”
-“伤员！”蒙特里亚嚷道，“我们才不愿在这儿见到什么伤员。死人碍不着我们的事，码成堆就是了；可伤员——呸！咱们的士兵再也不是天不怕地不怕的了，我敢打赌，守着最好阵地的那些人，绝不肯眼睁睁看着自己十停折去一停；每段壁垒上一冒出两打法国人的脑袋，他们立马就会弃阵而走。多么不中用！说到底，一切都凭天主意旨；至于伤员病号嘛，我们自会照看他们。这有什么不成？今天你们收来多少只鸡了？”
-“收了几十来只，一多半是人家自愿献出的，其余的我们付了六个半里亚尔。有几户不肯给。”
+
+「明天法国人就要进攻特内里亚斯了，」那人说，「到时候要是伤员成堆，我真看不出往哪儿安置他们。」
+「伤员！」蒙特里亚嚷道，「我们才不愿在这儿见到什么伤员。死人碍不着我们的事，码成堆就是了；可伤员——呸！咱们的士兵再也不是天不怕地不怕的了，我敢打赌，守着最好阵地的那些人，绝不肯眼睁睁看着自己十停折去一停；每段壁垒上一冒出两打法国人的脑袋，他们立马就会弃阵而走。多么不中用！说到底，一切都凭天主意旨；至于伤员病号嘛，我们自会照看他们。这有什么不成？今天你们收来多少只鸡了？」
+「收了几十来只，一多半是人家自愿献出的，其余的我们付了六个半里亚尔。有几户不肯给。」
 
 ===Original===
 “All right. To think that a man like me should occupy himself with fowls in days like these! What’s that you say? Some were not willing to give? The Captain-General authorized me to impose fines upon those who do not contribute to the defence. We will just gently get the law on those milksops and traitors. Hark, señors! A bomb fell then in the neighborhood of the Torre Nueva. Did you see it? Did you hear it? What a horrible explosion! I’ll wager that it is Divine Providence more than the French batteries that have sent it against the house of that petrified, soulless Jew who looks on with indifference and contempt at his neighbors’ distress. People are running that way. It seems that the house is on fire, or falling down. No, don’t you run, you miserable fellows. Let it burn, let it fall to the earth in a thousand pieces. It is the house of the miser Candiola, who would not give one peseta to save the whole human race from a new deluge. Eh, where are you going? You are going to run there too? No, come along. Follow me! We can be of more use elsewhere.”
 We were going in a crowd to the Orphanage. Augustine, impelled no doubt by the beating of his heart, suddenly started as if to direct his steps towards the Plazuela San Felipe, following the great crowd hastening towards that place. But detained forcibly by his father he continued, though with bad grace, in our company. Something was certainly burning near the Torre Nueva, and on the tower the precious arabesques and bricks shone redly, because of the nearness of the fire. That graceful leaning column could be distinguished, crimson in the black night, and at the same time from its huge belfry a great lamentation fell upon the air.
 
 ===Chinese===
-“这就对了。想想看，像我这样一个人，竟在这种年月里操起收鸡的心来！你说什么？有几户不肯给？总司令授了权给我，凡不肯为守城出力的，都由我处以罚金。咱们就好生拿王法治一治那些软骨头和叛徒。听，先生们！方才一颗炸弹落在新塔左近了。瞧见没有？听见没有？好可怕的一声炸响！我敢打赌，把这颗炸弹打发到那座房子上去的，与其说是法国人的炮台，不如说是神圣的天意——那房子的主人，是个铁石心肠、没有灵魂的犹太人，眼看左邻右舍遭殃，只在一旁冷眼旁观、嗤之以鼻。人们正朝那边跑。瞧那样子，房子是着了火，要不就是塌了。不，你们别跑，你们这些可怜虫。让它烧，让它摔个粉身碎骨。那是吝啬鬼坎迪奥拉的房子——哪怕出一个比塞塔就能救全人类躲过一场新的大洪水，他也是不肯的。喂，你要上哪儿去？你也想往那边跑？不行，来，跟我走！别处更有用得着我们的地方。”
+
+「这就对了。想想看，像我这样一个人，竟在这种年月里操起收鸡的心来！你说什么？有几户不肯给？总司令授了权给我，凡不肯为守城出力的，都由我处以罚金。咱们就好生拿王法治一治那些软骨头和叛徒。听，先生们！方才一颗炸弹落在新塔左近了。瞧见没有？听见没有？好可怕的一声炸响！我敢打赌，把这颗炸弹打发到那座房子上去的，与其说是法国人的炮台，不如说是神圣的天意——那房子的主人，是个铁石心肠、没有灵魂的犹太人，眼看左邻右舍遭殃，只在一旁冷眼旁观、嗤之以鼻。人们正朝那边跑。瞧那样子，房子是着了火，要不就是塌了。不，你们别跑，你们这些可怜虫。让它烧，让它摔个粉身碎骨。那是吝啬鬼坎迪奥拉的房子——哪怕出一个比塞塔就能救全人类躲过一场新的大洪水，他也是不肯的。喂，你要上哪儿去？你也想往那边跑？不行，来，跟我走！别处更有用得着我们的地方。」
 我们一大群人正朝孤儿院方向走去。奥古斯丁无疑是心头的搏动在驱使，猛然一个侧身，仿佛要抬脚奔圣费利佩小广场（Plazuela San Felipe）去，去追那股匆匆赶往那边的大人流；却被他父亲强行拽住，只得老大不情愿地依旧与我们同行。新塔左近确实有什么东西烧着了，火头就在近旁，塔上那些珍贵的阿拉伯式花纹和砖石映得通红。黑夜里，那座秀美倾侧的塔柱红艳艳地矗立着，轮廓分明；与此同时，一阵浩大的哀声从它那巨大的钟楼洒向夜空。
 
 ===Original===
@@ -1740,8 +1822,9 @@ We reached San Pablo.
 We began upon the work, digging earth from the ditch which was being opened in the court of the church. Augustine was digging with me, but at every instant he turned his eyes in the direction of the Torre Nueva.
 
 ===Chinese===
+
 我们到了圣巴勃罗。
-“干起来，小伙子们，闲汉们！去帮那些掘坑的人一把。坑得又宽又深。那是一袭衣衾，要裹殓四十具尸身哩。”
+「干起来，小伙子们，闲汉们！去帮那些掘坑的人一把。坑得又宽又深。那是一袭衣衾，要裹殓四十具尸身哩。」
 我们动手干起来，在教堂的庭院里掘那条正在开挖的壕坑。奥古斯丁同我一起掘土，可他时时刻刻都把眼睛转向新塔的方向。
 
 ===Original===
@@ -1751,10 +1834,11 @@ We began upon the work, digging earth from the ditch which was being opened in t
 “Yes, the whole house has probably burned down. Candiola was sure to be shut up in his cellar with his money, and the fire couldn’t reach him. Don’t worry.”
 
 ===Chinese===
-“这场火真吓人。不过火势像是下去了一点，加夫列尔。我恨不得一头栽进咱们正挖着的这座坟里。”
-“别急，”我答道，“说不定明天不必咱们开口，自有人把咱们扔进去。现在不是犯傻的时候，是干活的时候。”
-“你没瞧见吗？我看火已经熄了。”
-“是啊，整座房子多半烧塌了。坎迪奥拉准是揣着他的钱关在地窖里，火烧不着他。放心吧。”
+
+「这场火真吓人。不过火势像是下去了一点，加夫列尔。我恨不得一头栽进咱们正挖着的这座坟里。」
+「别急，」我答道，「说不定明天不必咱们开口，自有人把咱们扔进去。现在不是犯傻的时候，是干活的时候。」
+「你没瞧见吗？我看火已经熄了。」
+「是啊，整座房子多半烧塌了。坎迪奥拉准是揣着他的钱关在地窖里，火烧不着他。放心吧。」
 
 ===Original===
 “Gabriel, I must go there, if only for a moment. I wish to see if the fire was really in his house. If my father returns, tell him that I will be back in a second.”
@@ -1762,9 +1846,10 @@ The sudden appearance of Don José de Montoria prevented Augustine making the fl
 “We will go now. My father will march himself off. Go and tell him that we are going to relieve two friends on duty who have a sick one in their family and wish us to see him. Tell him, for God’s sake! I haven’t the courage, then in an instant we can be there.”
 
 ===Chinese===
-“加夫列尔，我必须到那边去一趟，哪怕就一小会儿。我要看看起火的到底是不是他家。要是我父亲回来了，告诉他我一转眼就回来。”
+
+「加夫列尔，我必须到那边去一趟，哪怕就一小会儿。我要看看起火的到底是不是他家。要是我父亲回来了，告诉他我一转眼就回来。」
 唐·何塞·德·蒙特里亚的突然出现，破灭了奥古斯丁刚刚筹划好的这场脱逃，我们两个便继续在那座巨大的墓穴里掘土。人们开始把尸首一具具抬运过来；而那些不断从外面抬来的病人和伤员，在被抬进教堂时，都望见了我们正为他们铺备的那张宽床。壕坑终于够深了，上头传令停止挖掘。工程继续进行，尸体一具接一具抬来，抛进那座巨大的墓穴；教士们和虔敬的妇人们跪在一旁，一遍遍念着安葬经文中哀伤的词句。地方尽够容纳所有人，剩下要为他们做的，不过是覆上一抔黄土。唐·何塞·蒙特里亚光着头，低声诵着一段《天主经》，撒下了第一把土。随后，我们的铁锹铁铲飞速动起来，把坟土覆上。活计完毕，我们全体跪下，低声祈祷。事毕，奥古斯丁·蒙特里亚对我说——
-“咱们这就走。我父亲自己会开拔的。你去告诉他，说咱们去替两个当值的朋友换班，他们家里有个病人，想叫咱们去看看他。看在上帝份上，替我告诉他！这话我自己没胆子说。这样一来，咱们一眨眼就能到那边了。”
+「咱们这就走。我父亲自己会开拔的。你去告诉他，说咱们去替两个当值的朋友换班，他们家里有个病人，想叫咱们去看看他。看在上帝份上，替我告诉他！这话我自己没胆子说。这样一来，咱们一眨眼就能到那边了。」
 
 ## XV / 第十五章
 
@@ -1776,9 +1861,10 @@ We deceived the old man and went. The night was now far advanced, as the interme
 In the Plazuela of San Felipe there were a few people, but the Calle de Antón Trillo was deserted. We stopped close to the wall of the garden and listened attentively. All was in such deep silence that the house seemed abandoned. Could it really be abandoned? Although this quarter was one of those least damaged by the bombardment, many families had left it, or were living as refugees in their own cellars.
 
 ===Chinese===
+
 我们哄过了那老头子，便动身走了。夜已经很深——我方才讲述的那场葬礼，足足持续了三个多小时。火光已经望不见了。新塔硕大的塔身没入沉沉夜色，那口大钟也不再作响，只是偶尔响上一声，通报一颗炸弹的来临。不多时我们就到了圣费利佩小广场。望见教堂旁一座房子的屋顶还在冒烟，我们便明白了：三个钟头前遭火舌吞噬的是这一座，而不是坎迪奥拉的宅子。
 
-“上帝保住了它！”奥古斯丁欣然喊道，“倘若她父亲的刻薄会招来天怒、降罪那片屋顶，玛丽基亚的美德与无辜也会保住它！我们到那儿去吧。”
+「上帝保住了它！」奥古斯丁欣然喊道，「倘若她父亲的刻薄会招来天怒、降罪那片屋顶，玛丽基亚的美德与无辜也会保住它！我们到那儿去吧。」
 
 圣费利佩小广场上还有寥寥几个人，安东·特里约街却空无一人。我们贴着花园的墙根站住，凝神细听。四下里一片死寂，整座宅子像是人去屋空。当真空了吗？这一区虽属炮击受损最轻的地方之一，许多人家还是迁走了，另一些则躲进自家地窖，过着难民的日子。
 
@@ -1790,9 +1876,10 @@ In the Plazuela of San Felipe there were a few people, but the Calle de Antón T
 But this and all that I could say to him was like preaching in the desert. Without listening to reason, and insisting that I should follow him, he made the signal of love, waiting and watching with great anxiety for the reply. Some time passed, and at last, after long looking and looking again from the pavement in front, we saw a light in a high window. We heard the fastening of the gate drawn back softly, and it was opened without creaking. Love had taken precautions, and the ancient hinges had been oiled. We two entered meeting, unexpectedly, not a perfumed and fascinating damsel, but a vinegary countenance which I recognized at once as that of Doña Guedita.
 
 ===Chinese===
-“我要是进去，”奥古斯丁对我说，“你也得陪我一起进去。经过白天那一场，我怕唐·赫罗尼莫疑心重、胆子小——十足一个地道的守财奴——今夜准会整宿不睡，在园子里巡查个不停，唯恐他们去而复来，把他的家当劫掠一空。”
 
-“那样的话，还是不进去的好，”我答道，“因为除了有落进那老恶棍手里的危险，还会闹出一场大大的风波，全萨拉戈萨都会知道：唐·何塞·蒙特里亚的儿子、那位眼看要戴上主教冠的年轻人，深更半夜去会老好人坎迪奥拉的女儿。”
+「我要是进去，」奥古斯丁对我说，「你也得陪我一起进去。经过白天那一场，我怕唐·赫罗尼莫疑心重、胆子小——十足一个地道的守财奴——今夜准会整宿不睡，在园子里巡查个不停，唯恐他们去而复来，把他的家当劫掠一空。」
+
+「那样的话，还是不进去的好，」我答道，「因为除了有落进那老恶棍手里的危险，还会闹出一场大大的风波，全萨拉戈萨都会知道：唐·何塞·蒙特里亚的儿子、那位眼看要戴上主教冠的年轻人，深更半夜去会老好人坎迪奥拉的女儿。」
 
 可是我这话，连同我所能说的一切，都无异于向旷野布道。他听不进道理，非要我跟去不可，一面打出了那爱情的暗号，焦灼地守望着回音。过了一阵，我们终于——在宅子前面的人行道上一望再望之后——望见高处一扇窗里亮起了灯。我们听见门闩被轻轻抽开，门开时没有一丝吱呀声。爱情早有防备：那古老的合页，都上过油了。我们两人走进去，迎面而来的，出乎意料，不是什么熏香扑鼻、勾人心魄的小姐，却是一张酸溜溜的面孔——我一眼认出，那正是堂娜·格韦迪塔。
 
@@ -1804,11 +1891,12 @@ This she said to us in a voice so low that we heard with difficulty; then she we
 “Speak lower,” whispered Mariquilla; “my father went out of his room a little while ago with a lantern, and made the rounds of the house and the garden. I doubt if he is asleep yet. The night is dark. Let us hide in the shadow of the cypress, and talk in a very low voice.”
 
 ===Chinese===
-“他让人等了几个钟头才肯来，来了还带着个伴儿，”她嘟囔道，“两位少爷，行行好，千万别弄出声响。踮着脚尖走，留神别绊着哪怕一片干树叶——依我看，坎迪奥拉先生醒得很呢。”
 
-这话她声音压得极低，我们竖起耳朵才勉强听清；随后她在前头引路，打手势叫我们跟上，一根手指抵着嘴唇，示意绝对噤声。园子不大，我们很快穿过去，来到通往宅门的石阶前。迎面走来一个裹着披风的窈窕身影——是玛丽基亚！她的第一个手势便是叫人噤声，神情焦灼地指了指一扇朝园子开的窗——我瞧得分明。接着，见奥古斯丁不是独自前来，她面露讶异。但他自有安抚的法子，说道：“这是加夫列尔，我最要好、唯一的朋友，我跟你提起过多少回的。”
+「他让人等了几个钟头才肯来，来了还带着个伴儿，」她嘟囔道，「两位少爷，行行好，千万别弄出声响。踮着脚尖走，留神别绊着哪怕一片干树叶——依我看，坎迪奥拉先生醒得很呢。」
 
-“说话再小声点，”玛丽基亚悄声道，“方才我父亲提着灯笼出了房门，把屋子和园子都巡查了一遍。我看他这会儿还没睡着。夜这么黑。我们躲到柏树的影子里去，压低了嗓子说话吧。”
+这话她声音压得极低，我们竖起耳朵才勉强听清；随后她在前头引路，打手势叫我们跟上，一根手指抵着嘴唇，示意绝对噤声。园子不大，我们很快穿过去，来到通往宅门的石阶前。迎面走来一个裹着披风的窈窕身影——是玛丽基亚！她的第一个手势便是叫人噤声，神情焦灼地指了指一扇朝园子开的窗——我瞧得分明。接着，见奥古斯丁不是独自前来，她面露讶异。但他自有安抚的法子，说道：「这是加夫列尔，我最要好、唯一的朋友，我跟你提起过多少回的。」
+
+「说话再小声点，」玛丽基亚悄声道，「方才我父亲提着灯笼出了房门，把屋子和园子都巡查了一遍。我看他这会儿还没睡着。夜这么黑。我们躲到柏树的影子里去，压低了嗓子说话吧。」
 
 ===Original===
 The stone stairway led up to a kind of balcony with a wooden railing. The great cypress in the garden cast a deep shadow at the end of the balcony, forming there a refuge against the clear light of the moon. The bare boughs of an elm spread above the other end of the balcony, casting a thousand fantastic shadows upon the floor, upon the walls of the house, and upon ourselves. In the protection of the cypress, Mariquilla seated herself upon the only seat that was there, and Montoria threw himself upon the floor beside her, resting his hands upon her knees. I seated myself also upon the floor not far from the pair. It was a January night, still, dry, and cold. Perhaps the two lovers with hearts aflame did not feel the low temperature; but I, a creature stranger to their fires, wrapped myself in my cloak to keep myself from the chill of the tiles. Guedita had disappeared. Mariquilla led the conversation, plunging at once into the difficulty.
@@ -1820,13 +1908,14 @@ The stone stairway led up to a kind of balcony with a wooden railing. The great 
 “Didn’t you see how those barbarians were trampling my father underfoot? When that cruel man struck him, I looked everywhere, hoping that you would come forward in his defence. But I did not see you anywhere.”
 
 ===Chinese===
+
 石阶通到一处带木栏杆的平台上，算是个阳台。园中那株高大的柏树在阳台一端投下浓影，正好遮住皎洁的月光，成了一处藏身之地。一株榆树光秃秃的枝桠在阳台另一端上方铺展开来，把千姿百态的奇影投在地面上、宅墙上，也投在我们身上。玛丽基亚在柏树的荫庇下，在那儿仅有的一张座位上坐了；蒙特里亚挨着她往地上一坐，双手搭在她的膝头。我也在离这对情侣不远的地方席地而坐。那是一月的夜晚，无风，干燥而寒冷。这一对心火熊熊的恋人，或许并不觉得寒意逼人；我呢，与他们那团火焰无缘的人，只好裹紧斗篷，抵挡地砖透上来的寒气。格韦迪塔不知去向。玛丽基亚先开了口，一开口便直入那桩为难的事。
 
-“今天早上我在街上看见你了。格韦迪塔和我听见一群人拥在我们门口喧嚷，我便走到窗前，看见你就在门前的人行道上。”
+「今天早上我在街上看见你了。格韦迪塔和我听见一群人拥在我们门口喧嚷，我便走到窗前，看见你就在门前的人行道上。」
 
-“不错，我是在那儿，”蒙特里亚动情地答道，“可我不得不立刻走开。我受不了。”
+「不错，我是在那儿，」蒙特里亚动情地答道，「可我不得不立刻走开。我受不了。」
 
-“你没看见那些野蛮人怎样把我父亲踩在脚下吗？那个狠心的家伙动手打他的时候，我四处张望，盼着你能挺身出来护他。可我哪儿也望不见你。”
+「你没看见那些野蛮人怎样把我父亲踩在脚下吗？那个狠心的家伙动手打他的时候，我四处张望，盼着你能挺身出来护他。可我哪儿也望不见你。」
 
 ===Original===
 “I tell you, Mariquilla of my heart,” said Augustine, “that I was obliged to go. After they told me that your father had been so ill-treated, I came as soon as I could get a chance.”
@@ -1836,11 +1925,12 @@ The stone stairway led up to a kind of balcony with a wooden railing. The great 
 “Oh, Mariquilla, Mariquilla of my heart!” cried Augustine in anguish, kissing the hands of the unhappy daughter of the miser. “Don’t talk any more about all that. You tear my soul in two! I could not defend him. I﻿—I had to go. I believed the crowd was after something﻿—else. You are right. But let us talk no more of this which grieves me so, and gives me such bitter pain.”
 
 ===Chinese===
-“我告诉你，我心里的玛丽基亚，”奥古斯丁说，“我实在是不得不走。后来听说你父亲受了那样的虐待，我一得着空子，就尽快赶来了。”
 
-“这时候赶来，可真是会挑时候！那么多人，那么多的人啊，”玛丽基亚哭着说，“竟没有一个肯抬一抬手帮帮他。眼看他陷在那样危险的境地，我吓得魂儿都要没了。我焦急地朝街上张望，满眼净是仇人，净是仇人；那么些男人当中，没有一只善良的手，没有一个善良的声音！其中一个，比谁都狠毒，把我父亲打倒在地。唉，唉，如今想起这一幕，后来发生了什么，我简直记不真切了！亲眼看见的时候，我吓得有一阵子动弹不得。在那以前，我从不知道什么叫狂怒，不知道一股突来的冲动、一团心底的火，能把我驱使得那样凶。我下楼到了他那儿。我可怜的父亲倒在地上，那恶棍正踩在他身上，仿佛踩一条毒虫。一看见那光景，我只觉得浑身的血都在血管里沸腾起来。像我方才告诉过你的，我在屋里四处乱转，找一件家伙，一把刀，一柄斧头，什么都行。听见父亲的呼号，我飞奔下楼。可一到那么多男人中间，我竟生出一种说不出的、按捺不住的怯意，一步也挪不动了。正是踢倒他的那个男人，捧来一把金币递给我。我本不想接，却接了；接着我便抡圆了力气，把那些金币统统摔在他脸上。我那只手仿佛攥满了雷霆，只觉得自己是在替父亲报仇，把它们一股脑儿掷向那个恶棍。随后我出了门，四处找你；可怎么也找不见你。到头来，我只找到我父亲孤零零一个人陷在那群没有人性的暴徒中间，倒在泥水里，讨饶求告。”
+「我告诉你，我心里的玛丽基亚，」奥古斯丁说，「我实在是不得不走。后来听说你父亲受了那样的虐待，我一得着空子，就尽快赶来了。」
 
-“唉，玛丽基亚，我心里的玛丽基亚！”奥古斯丁痛苦地喊道，一面亲吻着这吝啬鬼的不幸的女儿的双手。“别再讲这些了。你把我的魂都撕成两半了！我没法护他。我——我不得不走。我当时以为，那群人围的是——别的事情。你说得对。可是咱们别再提这桩事了，它叫我这么伤心，这么锥心地痛。”
+「这时候赶来，可真是会挑时候！那么多人，那么多的人啊，」玛丽基亚哭着说，「竟没有一个肯抬一抬手帮帮他。眼看他陷在那样危险的境地，我吓得魂儿都要没了。我焦急地朝街上张望，满眼净是仇人，净是仇人；那么些男人当中，没有一只善良的手，没有一个善良的声音！其中一个，比谁都狠毒，把我父亲打倒在地。唉，唉，如今想起这一幕，后来发生了什么，我简直记不真切了！亲眼看见的时候，我吓得有一阵子动弹不得。在那以前，我从不知道什么叫狂怒，不知道一股突来的冲动、一团心底的火，能把我驱使得那样凶。我下楼到了他那儿。我可怜的父亲倒在地上，那恶棍正踩在他身上，仿佛踩一条毒虫。一看见那光景，我只觉得浑身的血都在血管里沸腾起来。像我方才告诉过你的，我在屋里四处乱转，找一件家伙，一把刀，一柄斧头，什么都行。听见父亲的呼号，我飞奔下楼。可一到那么多男人中间，我竟生出一种说不出的、按捺不住的怯意，一步也挪不动了。正是踢倒他的那个男人，捧来一把金币递给我。我本不想接，却接了；接着我便抡圆了力气，把那些金币统统摔在他脸上。我那只手仿佛攥满了雷霆，只觉得自己是在替父亲报仇，把它们一股脑儿掷向那个恶棍。随后我出了门，四处找你；可怎么也找不见你。到头来，我只找到我父亲孤零零一个人陷在那群没有人性的暴徒中间，倒在泥水里，讨饶求告。」
+
+「唉，玛丽基亚，我心里的玛丽基亚！」奥古斯丁痛苦地喊道，一面亲吻着这吝啬鬼的不幸的女儿的双手。「别再讲这些了。你把我的魂都撕成两半了！我没法护他。我——我不得不走。我当时以为，那群人围的是——别的事情。你说得对。可是咱们别再提这桩事了，它叫我这么伤心，这么锥心地痛。」
 
 ===Original===
 “If you had come to the defence of my father, he would have felt gratitude towards you. From gratitude one passes readily to affection. You would have been received openly in the house.”
@@ -1850,11 +1940,12 @@ The stone stairway led up to a kind of balcony with a wooden railing. The great 
 “A miracle!” exclaimed Mariquilla, sadly. “It is true. You are a young gentleman of position, the son of parents who would never consent to see you married to the daughter of Señor Candiola. My father is abhorred all over the city. Everybody flees from us. No one visits us. If I go out they point at me, and look at me with insolent contempt. Girls of my own age will not associate with me, and the young men of the city who go about singing serenades under the windows of their sweethearts, come to mine to utter insults against my father, calling me also dreadful names to my face. Oh, my God, I understand that it would be indeed a miracle for me to be happy! Augustine, we have known each other now for nearly four months, and you have not yet told me the name of your parents. It certainly cannot be as odious as mine. Why do you hide it? If it were necessary that our love should be made public, you would not dare meet the looks of your friends, you would flee with horror from the daughter of Candiola.”
 
 ===Chinese===
-“那天你要是出来护了我父亲，他对你必会心生感激。由感激到亲近，原是轻易就能跨过去的一步。你也就能堂堂正正地进这道门了。”
 
-“你父亲那个人，对谁也生不出亲情，”蒙特里亚答道，“别指望走这条路能成事。我们且信着，凭一条条幽隐的小径，终能如愿以偿——或许靠上帝之助，就在最不像会有转机的时候。别的什么都不要倚仗，眼前这些也不必去多想。我们四周围着的，尽是看似无法逾越的险阻与障碍。那就指望冥冥之中的扶助吧；怀着对上帝和我们爱情之伟力的信心，静候那个将我们结为一体的奇迹。因为那必得是一个奇迹，玛丽基亚，就像古时候人们讲起、而我们自己都不肯信的那些奇事一样。”
+「那天你要是出来护了我父亲，他对你必会心生感激。由感激到亲近，原是轻易就能跨过去的一步。你也就能堂堂正正地进这道门了。」
 
-“奇迹！”玛丽基亚悲戚地叹道，“这话不假。你是位有身份的少爷，是那样一对父母的儿子——他们断断不能容你娶坎迪奥拉先生的女儿。我父亲在全城人人切齿。谁都躲着我们。没有一个人登我家的门。我一出门，人家就对我指指点点，拿放肆轻蔑的眼光看我。同龄的姑娘们不肯与我往来；城里的年轻人，在各自情人的窗下唱着小夜曲，到了我的窗下，却是来辱骂我父亲的，还当面给我起种种难听的名字。唉，我的上帝，我明白，我要想得到幸福，那真得有一个奇迹！奥古斯丁，我们相识如今快四个月了，你还没有告诉我你父母的名姓。他们总不会像我父亲这般招人恨吧。你为什么瞒着？倘若我们的爱情有朝一日不得不公之于众，你定然不敢正视你那些朋友的目光，你会心怀惊怖，从坎迪奥拉的女儿身边逃开。”
+「你父亲那个人，对谁也生不出亲情，」蒙特里亚答道，「别指望走这条路能成事。我们且信着，凭一条条幽隐的小径，终能如愿以偿——或许靠上帝之助，就在最不像会有转机的时候。别的什么都不要倚仗，眼前这些也不必去多想。我们四周围着的，尽是看似无法逾越的险阻与障碍。那就指望冥冥之中的扶助吧；怀着对上帝和我们爱情之伟力的信心，静候那个将我们结为一体的奇迹。因为那必得是一个奇迹，玛丽基亚，就像古时候人们讲起、而我们自己都不肯信的那些奇事一样。」
+
+「奇迹！」玛丽基亚悲戚地叹道，「这话不假。你是位有身份的少爷，是那样一对父母的儿子——他们断断不能容你娶坎迪奥拉先生的女儿。我父亲在全城人人切齿。谁都躲着我们。没有一个人登我家的门。我一出门，人家就对我指指点点，拿放肆轻蔑的眼光看我。同龄的姑娘们不肯与我往来；城里的年轻人，在各自情人的窗下唱着小夜曲，到了我的窗下，却是来辱骂我父亲的，还当面给我起种种难听的名字。唉，我的上帝，我明白，我要想得到幸福，那真得有一个奇迹！奥古斯丁，我们相识如今快四个月了，你还没有告诉我你父母的名姓。他们总不会像我父亲这般招人恨吧。你为什么瞒着？倘若我们的爱情有朝一日不得不公之于众，你定然不敢正视你那些朋友的目光，你会心怀惊怖，从坎迪奥拉的女儿身边逃开。」
 
 ===Original===
 “Oh, no, don’t say that!” cried Augustine, pressing against Mariquilla, and hiding his face in her lap. “Don’t say that I am ashamed of loving you. In saying that you insult God. It is not true. Today our love remains a secret, because it is necessary that it should be so. But when it is necessary to make it known, I will make it known, and defy the anger of my father face to face. Yes, Mariquilla, my parents will curse me, and turn me out of doors. A few nights ago you said to me, looking at that monument which we can see from here, ‘When that tower becomes straight, I will leave off loving you.’ I swear to you that the strength of my love is more immovable than the equilibrium of yonder tower; for that could fall to the ground, but could never stand upright. The works of man are variable, those of Nature are unchangeable and rest evermore upon an everlasting base. You have seen the Moncayo, that great rock which is near Poniente in the suburb? Well, when Moncayo gets tired of being in that place, and moves and comes walking towards Saragossa, putting one of its feet upon our city and reducing it to powder, then and then only will I cease to love you.”
@@ -1864,11 +1955,12 @@ By this sort of hyperbole and poetic naturalism my friend expressed his great lo
 “A bomb! It is a bomb,” exclaimed Mariquilla, trembling, and throwing herself into the arms of her lover. The dreadful light passed swiftly over our heads, over the garden and the house, illuminating on its way the tower, the neighboring houses, and the nook where we were hidden. Then the report was heard. The bell began to ring violently, and was joined by others near and far, loud, heavy, sharp, jangled; and we heard the noise of feet and voices of people in the nearest streets.
 
 ===Chinese===
-“噢，别，别这么说！”奥古斯丁喊道，把身子凑近玛丽基亚，把脸埋进她的裙兜。“别说我以爱上你为耻。你这样说，是亵渎上帝。不是这样的。今天我们的爱情还是一桩秘密，因为眼下必须如此。可一旦需要把它公开，我就公开，并且直面我父亲的雷霆之怒。是的，玛丽基亚，我父母会咒骂我，会把我扫地出门。几天前的一个夜里，你望着我们从这里望得见的那座建筑，对我说：‘那座塔几时立直了，我便几时不爱你。’我向你发誓，我爱情的坚贞，比那座塔的平衡更加不可移易；因为那塔还有倒地的一天，却断无立直的可能。人工之物善变，造化之物不移，永远安坐在亘古的基座上。你见过蒙卡约吧，就是城郊那面、西天（Poniente）方向的那座巨岩？好——等蒙卡约在那地方待腻了，挪动身子，一步一步朝萨拉戈萨走来，一只脚踏上我们的城，把它踩成齑粉，到那时，也只有到那时，我才会不爱你。”
+
+「噢，别，别这么说！」奥古斯丁喊道，把身子凑近玛丽基亚，把脸埋进她的裙兜。「别说我以爱上你为耻。你这样说，是亵渎上帝。不是这样的。今天我们的爱情还是一桩秘密，因为眼下必须如此。可一旦需要把它公开，我就公开，并且直面我父亲的雷霆之怒。是的，玛丽基亚，我父母会咒骂我，会把我扫地出门。几天前的一个夜里，你望着我们从这里望得见的那座建筑，对我说：『那座塔几时立直了，我便几时不爱你。』我向你发誓，我爱情的坚贞，比那座塔的平衡更加不可移易；因为那塔还有倒地的一天，却断无立直的可能。人工之物善变，造化之物不移，永远安坐在亘古的基座上。你见过蒙卡约吧，就是城郊那面、西天（Poniente）方向的那座巨岩？好——等蒙卡约在那地方待腻了，挪动身子，一步一步朝萨拉戈萨走来，一只脚踏上我们的城，把它踩成齑粉，到那时，也只有到那时，我才会不爱你。」
 
 我这位朋友，便是用这一类夸张而富于诗意的自然之喻，倾吐他的深情，去撩动那美丽姑娘的想象；她也报以同样的心潮，身子前倾，凑近了他。两人静默了片刻，随后我们两个——不如说我们三个——不约而同齐声惊呼，一齐望向那座塔：塔顶的钟楼方才向夜空抛出了两声警报。就在同一刻，一团火球犁开黑暗的夜空，划出一圈圈急转的弧光。
 
-“炸弹！是颗炸弹！”玛丽基亚颤声叫道，扑进情人的怀抱。那可怕的光从我们头顶急掠而过，掠过园子和宅子，一路照亮了高塔、左近的房舍，也照亮了我们藏身的那个角落。接着，爆响传来。大钟开始狂敲，远近的钟声纷纷加入，洪亮的、沉浊的、尖利的，乱作一片；我们还听见近处几条街里，响起奔跑的脚步声和嘈杂的人声。
+「炸弹！是颗炸弹！」玛丽基亚颤声叫道，扑进情人的怀抱。那可怕的光从我们头顶急掠而过，掠过园子和宅子，一路照亮了高塔、左近的房舍，也照亮了我们藏身的那个角落。接着，爆响传来。大钟开始狂敲，远近的钟声纷纷加入，洪亮的、沉浊的、尖利的，乱作一片；我们还听见近处几条街里，响起奔跑的脚步声和嘈杂的人声。
 
 ===Original===
 “That bomb will not kill us,” said Augustine, soothing his sweetheart. “Are you afraid?”
@@ -1878,9 +1970,10 @@ By this sort of hyperbole and poetic naturalism my friend expressed his great lo
 As she said this, we heard within the house a distant sound of talking, in which the harsh tones of Candiola were mingled with the voice of Guedita. We three, obeying one impulse, drew into the shadow and held our breaths, fearing to be surprised. Then we heard the voice of the miser coming nearer, and saying﻿—
 
 ===Chinese===
-“那颗炸弹伤不着我们，”奥古斯丁宽慰他的情人道，“你害怕吗？”
 
-“怕，怕得很，怕得很，”她答道，“我夜夜祈祷，求上帝别让火落进我们家。直到如今，无论这一次围城还是上一次，灾殃都没有挨近过我们。可是多少不幸的人丧了命，多少从不害人的好人家的宅子，都毁在烈火里了！我真心想像别的女人那样，去照护那些受苦受难的人；可我父亲不许，我一提这事他就动气。”
+「那颗炸弹伤不着我们，」奥古斯丁宽慰他的情人道，「你害怕吗？」
+
+「怕，怕得很，怕得很，」她答道，「我夜夜祈祷，求上帝别让火落进我们家。直到如今，无论这一次围城还是上一次，灾殃都没有挨近过我们。可是多少不幸的人丧了命，多少从不害人的好人家的宅子，都毁在烈火里了！我真心想像别的女人那样，去照护那些受苦受难的人；可我父亲不许，我一提这事他就动气。」
 
 她正这样说着，我们听见宅子深处传来隐隐的说话声，坎迪奥拉那粗厉的嗓门，混在格韦迪塔的声音里。我们三个凭着同一股本能，缩进暗影里，屏住呼吸，生怕被人撞见。接着，便听见那吝啬鬼的声音近了，说道——
 
@@ -1894,13 +1987,14 @@ As she said this, we heard within the house a distant sound of talking, in which
 “She is upstairs sleeping like a kitten,” replied the duenna. “They speak truly when they say that there are no dangers for innocence. A bomb does not frighten the child any more than a skyrocket.”
 
 ===Chinese===
-“这么晚了你不睡，在做什么呢，格韦迪塔太太？”
 
-“先生，”老妇人答道，一面在朝阳台开的一扇窗前露出身影，“这样可怕的炮击，谁睡得着？说不定就会有一颗炸弹飞来，搅到我们头上。万一宅子着了火，邻居们闯进来拖家具、救火，撞见我们穿着睡衣，那成什么体统？唉，多不害臊！这可恶的炮击一天不结束，我就一天不打算脱衣裳。”
+「这么晚了你不睡，在做什么呢，格韦迪塔太太？」
 
-“我女儿睡了吗？”坎迪奥拉在朝园子开的另一扇窗前露面，问道。
+「先生，」老妇人答道，一面在朝阳台开的一扇窗前露出身影，「这样可怕的炮击，谁睡得着？说不定就会有一颗炸弹飞来，搅到我们头上。万一宅子着了火，邻居们闯进来拖家具、救火，撞见我们穿着睡衣，那成什么体统？唉，多不害臊！这可恶的炮击一天不结束，我就一天不打算脱衣裳。」
 
-“她在楼上，睡得像只小猫，”老嬷嬷答道，“人说无辜的人百无禁忌，这话不假。炸弹吓不着这孩子，就跟一支烟花吓不着她一样。”
+「我女儿睡了吗？」坎迪奥拉在朝园子开的另一扇窗前露面，问道。
+
+「她在楼上，睡得像只小猫，」老嬷嬷答道，「人说无辜的人百无禁忌，这话不假。炸弹吓不着这孩子，就跟一支烟花吓不着她一样。」
 
 ===Original===
 “I wonder if I can see from here where the projectile has fallen,” said Candiola, stretching his body out of the window, in order to be able to extend his range of vision. “I can see the light of a fire, but I cannot say whether it is near or far.”
@@ -1912,13 +2006,14 @@ As she said this, we heard within the house a distant sound of talking, in which
 “Señor Don Jerónimo,” said the old woman, “do not go out! The cold of the night is bad for you, and it is not worth risking your lungs to see where the bomb has fallen. It is enough that it has not meddled with this house. If that one which passed did not fall into the house of that barbarian of an official, another will fall tomorrow. The French have a good handful. Now, your honor, go to rest. I will stay up and look after the house.”
 
 ===Chinese===
-“不知从这儿望不望得见那颗炮弹落在哪儿，”坎迪奥拉说着，把身子探出窗外，好让眼界放远些，“我望得见一处火光，可说不上是远是近。”
 
-“唉，炮弹的事我一窍不通，”格韦迪塔说，这时她已出到阳台上，“这一颗落在那边，市场左近。”
+「不知从这儿望不望得见那颗炮弹落在哪儿，」坎迪奥拉说着，把身子探出窗外，好让眼界放远些，「我望得见一处火光，可说不上是远是近。」
 
-“看样子是。但愿炮弹颗颗都落在那些死抱着防御不放、招来这场浩劫的人家房顶上！要是我没认错，格韦迪塔太太，火光就在特里佩里亚街（Calle de la Tripería）左近。补给议会的仓库，不就在那一带吗？噢，蒙福的炸弹，你怎么不落进伊拉尔萨街，落进那个可诅咒的、顶顶卑劣的窃贼家里！格韦迪塔太太，我要到伊拉尔萨街去，看看炮弹是不是落在了那个骄横、多事、怯懦的窃贼唐·何塞·德·蒙特里亚的房上。今夜我为这事向皮拉尔圣母祈求，求得多恳切啊——还在桑塔斯·马萨斯（Santas Masas）和圣多明尼基托·德尔·瓦尔（Santo Dominguito del Val）两处也求了——到如今我相信，总算蒙垂听了。”
+「唉，炮弹的事我一窍不通，」格韦迪塔说，这时她已出到阳台上，「这一颗落在那边，市场左近。」
 
-“唐·赫罗尼莫先生，”老妇人说，“千万别出门！夜里的寒气对您有害，为着看一颗炸弹落在哪儿，犯不上拿您的肺去冒险。它没来搅扰这宅子，就该知足了。方才过去的那一颗，若是没落进那个当官的蛮子家里，明天还会再落一颗。法国佬手里有一大把呢。好了，老爷，回屋歇着去吧。我留下来守夜，照看宅子。”
+「看样子是。但愿炮弹颗颗都落在那些死抱着防御不放、招来这场浩劫的人家房顶上！要是我没认错，格韦迪塔太太，火光就在特里佩里亚街（Calle de la Tripería）左近。补给议会的仓库，不就在那一带吗？噢，蒙福的炸弹，你怎么不落进伊拉尔萨街，落进那个可诅咒的、顶顶卑劣的窃贼家里！格韦迪塔太太，我要到伊拉尔萨街去，看看炮弹是不是落在了那个骄横、多事、怯懦的窃贼唐·何塞·德·蒙特里亚的房上。今夜我为这事向皮拉尔圣母祈求，求得多恳切啊——还在桑塔斯·马萨斯（Santas Masas）和圣多明尼基托·德尔·瓦尔（Santo Dominguito del Val）两处也求了——到如今我相信，总算蒙垂听了。」
+
+「唐·赫罗尼莫先生，」老妇人说，「千万别出门！夜里的寒气对您有害，为着看一颗炸弹落在哪儿，犯不上拿您的肺去冒险。它没来搅扰这宅子，就该知足了。方才过去的那一颗，若是没落进那个当官的蛮子家里，明天还会再落一颗。法国佬手里有一大把呢。好了，老爷，回屋歇着去吧。我留下来守夜，照看宅子。」
 
 ===Original===
 Candiola changed his mind about going out, it seemed, in accordance with the good counsels of his servant, and, shutting the window, he was heard no more during all the rest of the night. But although he disappeared, the lovers did not break the silence, fearful of being overheard. And not until the old woman came to tell us that the señor was snoring like a peasant was the interrupted dialogue continued.
@@ -1928,9 +2023,10 @@ Candiola changed his mind about going out, it seemed, in accordance with the goo
 Augustine made no answer.
 
 ===Chinese===
+
 坎迪奥拉像是听从了老仆的良言，打消了出门的念头；关上窗以后，这一夜余下的时辰再没听见他的声息。他人虽隐去了，这对恋人却依旧不敢出声，唯恐被人听了去。直到老妇人前来告诉我们，说老爷已经鼾声如雷，睡得像个庄稼汉，中断了的情话才续了下去。
 
-“我父亲巴不得炸弹落在他仇人的宅子上，”玛丽基亚说，“我倒不愿意看见炸弹落在任何地方；不过，人若真有可以咒邻人遭殃的时候，如今倒正是时候，你说是不是？”
+「我父亲巴不得炸弹落在他仇人的宅子上，」玛丽基亚说，「我倒不愿意看见炸弹落在任何地方；不过，人若真有可以咒邻人遭殃的时候，如今倒正是时候，你说是不是？」
 
 奥古斯丁没有作声。
 
@@ -1944,13 +2040,14 @@ Augustine made no answer.
 “Hush, for God’s sake!” cried Montoria, horrified. “You frighten me. Hearing you, you almost make me feel as if your own hands, these divine hands, struck cold steel through my breast. Nobody will maltreat your father again. You see already that your alarm of tonight was nothing but fright. No, you would not have been capable of what you say. You are a woman, and a weak one, sensitive, timid, incapable of killing a man, unless you kill him of love. The knife would have fallen from your hands, and you would not have stained their purity with the blood of a fellow being. These horrible things are only for us men, born for conflict; sometimes we find ourselves in the sad strait of wrenching the life from other men. Mariquilla, do not talk any more nonsense. Do not think of those who offended you! Forgive them, and do not kill anyone, even in thought.”
 
 ===Chinese===
-“你走了。你没有看见那个人——来的那些人里最狠毒、也最卑怯的一个——怎样在一股狂怒里把他打倒，又踩在他身上。将来地狱里的恶鬼，也会那样踢他的灵魂，是不是？”
 
-“会的，”青年简短地答道。
+「你走了。你没有看见那个人——来的那些人里最狠毒、也最卑怯的一个——怎样在一股狂怒里把他打倒，又踩在他身上。将来地狱里的恶鬼，也会那样踢他的灵魂，是不是？」
 
-“今天，一切都过去之后，格韦迪塔和我给我父亲裹了伤。他直挺挺躺在床上，疯疯癫癫，绝望已极，翻来扭去，咬着自己的拳头，哀叹自己不敌仇家的力气。我们想劝慰他，他却叫我们闭嘴。他扇了我一记耳光——听说我把买面粉的钱扔了，他气到那步田地。他对我大发雷霆。他说，既然再也多要不到一个子儿，人家付下的那三千里亚尔账上款，就不该看不上眼。他说我是个败家精，要把他毁了。我们怎么也平息不下他的怒气。将近黄昏，街上又起了一阵喧嚷，我们生怕白天来过的那伙人又回来了。我父亲暴跳如雷，执意要下床。我吓坏了；可我还是鼓起了勇气，明白这时非有勇气不可。我想着你，自语道：‘他若在这宅子里，就没有人敢欺侮我们。’街上的喧声愈闹愈大，我便把浑身的胆子都聚了起来。我关严闩死了各处的门户，求我父亲安安静静躺在床上，便横下心守着。格韦迪塔跪在地上，向天上众圣徒祷告；我则在宅子里四处搜寻武器。终于找着了一把大刀。我一向连看它一眼都发怵，可今天我攥住它，毫不畏缩。唉，我那时是魂不附体了！如今光是想想，还叫我心惊胆战。我平日连伤员都看不得，见了一滴血就要发抖。有人当着我的面打狗，我几乎要哭出来。我从来连一只蚊子都狠不下心拍死。可是今晚，奥古斯丁，就在今晚，我听见街上的喧嚷，想到擂门的动静又来了，时时刻刻都在料着那些人就要出现在我眼前——我向你发誓，倘若我怕的事当真发生了，倘若我在父亲的房间里、在他的床边，那个几个钟头前凌辱过他的同一个男人当真进来了，我向你发誓，就在那儿，我要亲手一刀捅穿他的心。”
+「会的，」青年简短地答道。
 
-“嘘，看在上帝分上！”蒙特里亚骇然喊道，“你把我吓着了。听你这样讲，我几乎真觉得，你自己的这双手，你这双圣洁的手，把冰冷的钢刃捅进了我的胸膛。谁也不会再虐待你父亲了。你也看见了，你今晚这场惊惶，不过是一场虚惊。不，你说的事，你是做不出来的。你是个女人，还是个柔弱的女人，敏感、怯懦，天生杀不了人——除非用爱杀人。那把刀会从你手里脱落，你不会让旁人的血玷污这双手的纯洁。这些可怕的事，只归我们男人来做，我们生来是为厮杀的；有时我们陷于可悲的窘境，不得不从别人身上夺走性命。玛丽基亚，别再说这些傻话了。别去想那些欺侮了你们的人！宽恕他们吧，谁也别杀——连在念头里也别杀。”
+「今天，一切都过去之后，格韦迪塔和我给我父亲裹了伤。他直挺挺躺在床上，疯疯癫癫，绝望已极，翻来扭去，咬着自己的拳头，哀叹自己不敌仇家的力气。我们想劝慰他，他却叫我们闭嘴。他扇了我一记耳光——听说我把买面粉的钱扔了，他气到那步田地。他对我大发雷霆。他说，既然再也多要不到一个子儿，人家付下的那三千里亚尔账上款，就不该看不上眼。他说我是个败家精，要把他毁了。我们怎么也平息不下他的怒气。将近黄昏，街上又起了一阵喧嚷，我们生怕白天来过的那伙人又回来了。我父亲暴跳如雷，执意要下床。我吓坏了；可我还是鼓起了勇气，明白这时非有勇气不可。我想着你，自语道：『他若在这宅子里，就没有人敢欺侮我们。』街上的喧声愈闹愈大，我便把浑身的胆子都聚了起来。我关严闩死了各处的门户，求我父亲安安静静躺在床上，便横下心守着。格韦迪塔跪在地上，向天上众圣徒祷告；我则在宅子里四处搜寻武器。终于找着了一把大刀。我一向连看它一眼都发怵，可今天我攥住它，毫不畏缩。唉，我那时是魂不附体了！如今光是想想，还叫我心惊胆战。我平日连伤员都看不得，见了一滴血就要发抖。有人当着我的面打狗，我几乎要哭出来。我从来连一只蚊子都狠不下心拍死。可是今晚，奥古斯丁，就在今晚，我听见街上的喧嚷，想到擂门的动静又来了，时时刻刻都在料着那些人就要出现在我眼前——我向你发誓，倘若我怕的事当真发生了，倘若我在父亲的房间里、在他的床边，那个几个钟头前凌辱过他的同一个男人当真进来了，我向你发誓，就在那儿，我要亲手一刀捅穿他的心。」
+
+「嘘，看在上帝分上！」蒙特里亚骇然喊道，「你把我吓着了。听你这样讲，我几乎真觉得，你自己的这双手，你这双圣洁的手，把冰冷的钢刃捅进了我的胸膛。谁也不会再虐待你父亲了。你也看见了，你今晚这场惊惶，不过是一场虚惊。不，你说的事，你是做不出来的。你是个女人，还是个柔弱的女人，敏感、怯懦，天生杀不了人——除非用爱杀人。那把刀会从你手里脱落，你不会让旁人的血玷污这双手的纯洁。这些可怕的事，只归我们男人来做，我们生来是为厮杀的；有时我们陷于可悲的窘境，不得不从别人身上夺走性命。玛丽基亚，别再说这些傻话了。别去想那些欺侮了你们的人！宽恕他们吧，谁也别杀——连在念头里也别杀。」
 
 ## XVI / 第十六章
 
@@ -1964,13 +2061,14 @@ Mariquilla sighed, lifting her eyes to heaven.
 “It is true,” she said; “every day and every hour I beseech him to give something for the war. I am able to get nothing; although I exaggerate the necessities of the poor soldiers, and the bad record that he is making in Saragossa. He only gets angry with me, and says that the one who brought on the war is the one to pay for it. In the other siege I was delighted at news of a victory. The fourth of August I went out into the street all alone, unable to resist my curiosity. One night I was at the house of the Urríes, and they were celebrating the battle of that day, which had been very brilliant. I also began to rejoice, and show enthusiasm. An old woman who was present said to me in a high voice, and a very unpleasant tone, ‘My child, instead of indulging in these emotions, why do you not carry to the hospital an old sheet to stanch blood? In the house of Señor Candiola, whose cellars are full of money, is there not some old rag to give to the wounded? Your miserable papa is the only one, the only one of all the citizens of Saragossa who has not given anything for the war.’ Everybody laughed on hearing this; but I was dumb with shame, not daring to speak. I remained in a corner of the room until the end of the party, and nobody spoke another word to me. My few girl friends who used to love me so much did not come near me. I could hear people speak from time to time the name of my father, with harsh comments and ugly nicknames. Oh, it was heartbreaking! When I started to come home, they hardly told me goodbye. The host and hostess dismissed me very abruptly. I came home and went to bed, and cried all night. The shame of it seemed burning in my blood.”
 
 ===Chinese===
+
 他们叙谈的时候，我端详着玛丽基亚的脸。夜色里那张脸仿佛白蜡塑成，带着象牙般柔和的色泽与光洁。每逢她抬眼仰望天际，那双乌黑的眸子里便闪过迅疾的光；黑的瞳仁似乎映着天宇的澄澈，眼底两点亮光忽明忽灭，随她目光里变幻的情绪或隐或现。看这个热烈的人儿讲述那场曾把她激荡到勇气之巅的风云变故，真是一桩奇事。她那慵懒的姿态、鸽子般的呢喃软语、周身流溢的融融温情，都难以同捍卫受辱父亲时的英雄气概联想到一处。但只要留心体察，便不难发现，这两股激流原是同出一源。
 
-“我敬佩你这份高贵的孝心，”奥古斯丁说，“可有一层你也得想想。虐待你父亲的人，我并不替他们开脱。但你也别忘了，全城只有他一个人没为这场战争出过一分力。唐·赫罗尼莫是个好到家的人，可他灵魂里没有一星半点的爱国心。城里遭的这些灾殃，他全不当回事，我们打不了胜仗的时候，他甚至像是暗自欢喜。”
+「我敬佩你这份高贵的孝心，」奥古斯丁说，「可有一层你也得想想。虐待你父亲的人，我并不替他们开脱。但你也别忘了，全城只有他一个人没为这场战争出过一分力。唐·赫罗尼莫是个好到家的人，可他灵魂里没有一星半点的爱国心。城里遭的这些灾殃，他全不当回事，我们打不了胜仗的时候，他甚至像是暗自欢喜。」
 
 玛丽基亚叹息一声，举目望天。
 
-“是真的，”她说，“我天天时时刻刻都恳求他为战争捐点什么，却什么也求不到；哪怕我把可怜的士兵们缺这少那的窘况说得再重些，把他在萨拉戈萨挣下的坏名声说得再难听些，也没用。他只是冲我动气，说这仗是谁惹起来的，就该谁来掏腰包。上一次围城的时候，一传来打胜仗的消息，我就欢喜。八月四日那天，我熬不住好奇心，独自一人跑到街上去了。一天晚上，我在乌里埃斯（Urríes）府上，那家人正庆贺当天的战事，仗打得非常漂亮。我也跟着欢喜起来，显出热心的样子。在座的一位老太太扯着嗓门、用一种很不中听的腔调对我说：‘孩子，与其沉溺在这些情绪里，何不拿条旧床单上医院去给伤员止血？坎迪奥拉先生家的地窖里银钱满满，难道就找不出一块破布给伤员？你那不争气的爸爸是独一份，萨拉戈萨全城百姓里独他一个，没为这场战争出过一分力。’这话引得满座哄笑；我却羞得哑口无言，不敢作声。我缩在客厅一角直挨到散场，再没有一个人对我说一句话。平日里那般疼我的几个闺中女友，也没有一个肯走近我。我听得人们时不时提起我父亲的名字，伴着尖刻的议论和难听的外号。唉，真叫人心碎！等我动身回家，他们几乎没同我道别，男女主人打发我走得生硬突兀。我回到家便上了床，哭了一整夜。那场羞辱仿佛在我血液里烧。”
+「是真的，」她说，「我天天时时刻刻都恳求他为战争捐点什么，却什么也求不到；哪怕我把可怜的士兵们缺这少那的窘况说得再重些，把他在萨拉戈萨挣下的坏名声说得再难听些，也没用。他只是冲我动气，说这仗是谁惹起来的，就该谁来掏腰包。上一次围城的时候，一传来打胜仗的消息，我就欢喜。八月四日那天，我熬不住好奇心，独自一人跑到街上去了。一天晚上，我在乌里埃斯（Urríes）府上，那家人正庆贺当天的战事，仗打得非常漂亮。我也跟着欢喜起来，显出热心的样子。在座的一位老太太扯着嗓门、用一种很不中听的腔调对我说：『孩子，与其沉溺在这些情绪里，何不拿条旧床单上医院去给伤员止血？坎迪奥拉先生家的地窖里银钱满满，难道就找不出一块破布给伤员？你那不争气的爸爸是独一份，萨拉戈萨全城百姓里独他一个，没为这场战争出过一分力。』这话引得满座哄笑；我却羞得哑口无言，不敢作声。我缩在客厅一角直挨到散场，再没有一个人对我说一句话。平日里那般疼我的几个闺中女友，也没有一个肯走近我。我听得人们时不时提起我父亲的名字，伴着尖刻的议论和难听的外号。唉，真叫人心碎！等我动身回家，他们几乎没同我道别，男女主人打发我走得生硬突兀。我回到家便上了床，哭了一整夜。那场羞辱仿佛在我血液里烧。」
 
 ===Original===
 “Mariquilla,” cried Augustine, lovingly, “your goodness is so great that because of it God will forget the cruelties of your father.”
@@ -1978,9 +2076,10 @@ Mariquilla sighed, lifting her eyes to heaven.
 “A few days afterwards,” she went on, “on the fourth of August, those two wounded men came that my father’s enemy spoke of this morning. When we heard that the committee had assigned two wounded men to our house to be taken care of, Guedita and I were delighted, and, wild with pleasure, began to prepare beds, bandages, and lint. We were waiting for them anxiously, running to the window every minute to see if they were coming. At last they came. My father, who had just come in from the street in a very black mood, complaining that many of his debtors had been killed, losing him all hope of collecting from them, received the wounded soldiers very badly. I embraced him, weeping, and begged him to take them in; but he would not listen to me and in his blind anger, he pushed them down into the gutter, barred the door, and went upstairs, saying, ‘Let their own parents take care of them!’ It was night. Guedita and I were in perfect despair. We did not know what to do. We could hear the moans of those two poor fellows, dragging themselves along in the street, begging for help. My father shut himself up in his room to make up his accounts, caring nothing for them or for us. We went softly, so that he would not hear us, to the front window, and threw them cloths for bandages; but they could not reach them. We spoke to them, and they held out their hands to us. We fastened a little basket to the end of a cane, and passed them out some food; but one of them was dying, and the other suffering so much that he could not eat. We said what we could to encourage them, and prayed to God for them. At last we resolved to come down and go out to help them, if only for a moment. My father caught us here in the balcony, and was furious. That night, what a night! O Holy Virgin! one of them died in the street, and the other one dragged himself on to find pity elsewhere.”
 
 ===Chinese===
-“玛丽基亚，”奥古斯丁疼爱地喊道，“你的心地这样好，单凭这份善良，上帝也会忘掉你父亲的种种狠恶。”
 
-“过了几天，”她接着讲道，“就在八月四日，我父亲的仇家今早讲起的那两个伤兵上门来了。我们听说委员会分派了两个伤兵到我们家来照护，格韦迪塔和我欢喜得什么似的，兴冲冲地赶忙张罗起床铺、绷带和亚麻布绒，焦急地等着他们，一分钟一趟地跑到窗口去张望来了没有。他们终于来了。我父亲刚从街上进来，脸色阴沉，满口抱怨说他许多欠债的人都被打死了，那些账再没指望收回来，便把伤兵们劈头劈脸抢白了一顿。我流着泪抱住他，求他收留他们；可他哪里肯听，一股瞎了眼的怒火发作，把两个伤兵推得跌进阳沟，闩上门，径自上楼去了，嘴里说：‘叫他们自己的爹娘去管他们！’那已是夜里。格韦迪塔和我简直绝望了，不知道如何是好。我们听得见那两个可怜人拖着身子在街上爬、哀求救助的呻吟。我父亲把自己关在房里结账，对他们不闻不问，对我们也不闻不问。我们蹑手蹑脚走到临街的窗口，生怕他听见，把裹伤的布片扔下去给他们；可他们够不着。我们同他们说话，他们朝我们伸出手来。我们把一只小篮子拴在长竿头上，递出去一点吃食；可其中一个已经快死了，另一个又痛得吃不下。我们把能想到的话都说出来给他们壮胆，又替他们向上帝祷告。最后我们横下心来，决定下楼出去帮他们一把，哪怕只一小会儿。就在这阳台上，我们被我父亲撞见，他大发雷霆。那一夜啊，怎样的一夜！哦，圣母啊！其中一个死在了街上，另一个拖着身子，往别处寻人怜悯去了。”
+「玛丽基亚，」奥古斯丁疼爱地喊道，「你的心地这样好，单凭这份善良，上帝也会忘掉你父亲的种种狠恶。」
+
+「过了几天，」她接着讲道，「就在八月四日，我父亲的仇家今早讲起的那两个伤兵上门来了。我们听说委员会分派了两个伤兵到我们家来照护，格韦迪塔和我欢喜得什么似的，兴冲冲地赶忙张罗起床铺、绷带和亚麻布绒，焦急地等着他们，一分钟一趟地跑到窗口去张望来了没有。他们终于来了。我父亲刚从街上进来，脸色阴沉，满口抱怨说他许多欠债的人都被打死了，那些账再没指望收回来，便把伤兵们劈头劈脸抢白了一顿。我流着泪抱住他，求他收留他们；可他哪里肯听，一股瞎了眼的怒火发作，把两个伤兵推得跌进阳沟，闩上门，径自上楼去了，嘴里说：『叫他们自己的爹娘去管他们！』那已是夜里。格韦迪塔和我简直绝望了，不知道如何是好。我们听得见那两个可怜人拖着身子在街上爬、哀求救助的呻吟。我父亲把自己关在房里结账，对他们不闻不问，对我们也不闻不问。我们蹑手蹑脚走到临街的窗口，生怕他听见，把裹伤的布片扔下去给他们；可他们够不着。我们同他们说话，他们朝我们伸出手来。我们把一只小篮子拴在长竿头上，递出去一点吃食；可其中一个已经快死了，另一个又痛得吃不下。我们把能想到的话都说出来给他们壮胆，又替他们向上帝祷告。最后我们横下心来，决定下楼出去帮他们一把，哪怕只一小会儿。就在这阳台上，我们被我父亲撞见，他大发雷霆。那一夜啊，怎样的一夜！哦，圣母啊！其中一个死在了街上，另一个拖着身子，往别处寻人怜悯去了。」
 
 ===Original===
 Augustine and I were silent, reflecting upon the monstrous contradictions of that house.
@@ -1992,11 +2091,12 @@ Augustine and I were silent, reflecting upon the monstrous contradictions of tha
 Mariquilla’s lips quivered in a half disdainful smile. Augustine, tormented doubtless by painful feeling, remained silent, his brow leant upon the hands of his sweetheart. Gruesome shapes of dread raised themselves threateningly between them. With the eyes of the soul he and she beheld them, filled with fear. After a long pause, Augustine lifted his face.
 
 ===Chinese===
+
 奥古斯丁和我都默然无语，心里想着那宅子里种种骇人的矛盾。
 
-“玛丽基亚，”我的朋友过了一晌说道，“爱着你，我多么自豪！萨拉戈萨不知道你有一颗金子般的心，而这是应该让世人知道的。我要告诉全世界我爱你，等我的父母知道以后，我更要向他们证明，我的眼光没有错。”
+「玛丽基亚，」我的朋友过了一晌说道，「爱着你，我多么自豪！萨拉戈萨不知道你有一颗金子般的心，而这是应该让世人知道的。我要告诉全世界我爱你，等我的父母知道以后，我更要向他们证明，我的眼光没有错。」
 
-“我不过是个寻常姑娘，”玛丽基亚谦卑地说，“你父母在我身上什么也看不到，只看得到人家叫惯了的那个‘马略卡犹太人’的女儿。唉，这羞辱真要我的命！我恨不得远远离开萨拉戈萨，去一个再也见不着这些人的地方。我父亲是帕尔马（Palma）来的，这不假；可他不是犹太人。他是老基督徒（old Christians）的后人；我母亲是阿拉贡的女子，林孔家的人。凭什么这样看轻我们？我们做了什么亏心事？”
+「我不过是个寻常姑娘，」玛丽基亚谦卑地说，「你父母在我身上什么也看不到，只看得到人家叫惯了的那个『马略卡犹太人』的女儿。唉，这羞辱真要我的命！我恨不得远远离开萨拉戈萨，去一个再也见不着这些人的地方。我父亲是帕尔马（Palma）来的，这不假；可他不是犹太人。他是老基督徒（old Christians）的后人；我母亲是阿拉贡的女子，林孔家的人。凭什么这样看轻我们？我们做了什么亏心事？」
 
 玛丽基亚的嘴唇颤了颤，浮出一个半带轻蔑的微笑。奥古斯丁心里无疑正受着痛苦的煎熬，默然无语，额头伏在他恋人的手上。种种狰狞可怖的暗影，在他们两人中间森然耸起。他们以灵魂之眼望见了这些暗影，满怀惊惶。过了许久，奥古斯丁才抬起脸来。
 
@@ -2012,15 +2112,16 @@ Mariquilla’s lips quivered in a half disdainful smile. Augustine, tormented do
 “I am thinking that God will protect us,” said the young man. “When the siege is ended, we will marry. If you wish to leave Saragossa, I will go with you wherever you wish to go. Has your father ever spoken to you of marriage?”
 
 ===Chinese===
-“玛丽基亚，怎么不说话了？告诉我。”
 
-“怎么不说话了，奥古斯丁？”
+「玛丽基亚，怎么不说话了？告诉我。」
 
-“你在想什么？”
+「怎么不说话了，奥古斯丁？」
 
-“你在想什么？”
+「你在想什么？」
 
-“我在想，上帝会保佑我们的，”青年说，“围城一结束，我们就成婚。你要是想离开萨拉戈萨，你愿意去哪儿，我就跟你去哪儿。你父亲可曾同你提起过婚事？”
+「你在想什么？」
+
+「我在想，上帝会保佑我们的，」青年说，「围城一结束，我们就成婚。你要是想离开萨拉戈萨，你愿意去哪儿，我就跟你去哪儿。你父亲可曾同你提起过婚事？」
 
 ===Original===
 “Never.”
@@ -2028,9 +2129,10 @@ Mariquilla’s lips quivered in a half disdainful smile. Augustine, tormented do
 “He shall not prevent your marrying me. My parents will oppose it; but my mind is made up. I do not understand life except through you, and if I lost you I could not exist. You are the supreme necessity of my soul. Without you I should be like the universe without light. No human power shall separate us as long as you love me. This conviction is so rooted in me that if I should ever think that we must be separated in life, it would be to me as if all nature were overthrown. *I* without *you*! That seems to me the wildest of ideas. I without you! What madness, what absurdity! It is like the sea on the top of the mountains, like the snow in the depths of the ocean. It is like rivers running through the sky, and the stars made into fiery powder in the deserts of the earth. It is as if the trees should talk, and man should live among metals and precious stones in the bowels of the earth. I am a coward at times, and I tremble, thinking of the obstacles that seem overwhelming before us; but the confidence that fills my spirit, like faith in holy things, reanimates me. If sometimes for a moment I fear death, afterwards a secret voice tells me that I shall not die as long as you are alive. Do you see all the destruction made by the siege which we are enduring? Do you see how the bombs and shells shower about us, and how numbers of my companions fall never to rise? Yet, except momentarily, none of this causes me any fear. I believe that the Virgin del Pilar keeps death away from me. Your sensitiveness keeps you in constant communion with the angels of heaven. You are an angel of heaven, and loving you and being loved by you gives me a divine power against which the forces of man avail nothing.”
 
 ===Chinese===
-“从来没有。”
 
-“他也拦不住你嫁给我。我的父母会反对；可我主意已定。没有你，我就不懂什么叫生活；失去了你，我便活不成。你是我灵魂至高的必需。没有你，我就像失去光的宇宙。只要你还爱我，人间就没有任何力量能把我们拆开。这个信念在我心里扎得这样深，倘若哪一天我想到我们此生注定要分开，那在我眼里，就如同整个天地万物都倾覆了。*我*离了*你*！这在我看来是天底下最狂悖的念头。我离了你！何等的疯狂，何等的荒谬！那就像大海架在山顶上，像积雪沉在大洋底。像江河从天上流过，星辰化成烈焰之粉撒在大地的荒漠里。像树木开口说话，人住进大地腹中的金属与宝石之间。我有时也是个懦夫，一想到横在我们面前那仿佛排山倒海的阻碍，便浑身发颤；可是充盈我心间的那份信心，就像对神圣事物的信仰，重新给我打气。即便有时一瞬间怕起了死，过后总有一个隐秘的声音告诉我：只要你还活着，我就死不了。你可看见我们熬着的这场围城造成的一切毁败？你可看见炸弹炮弹怎样在我们四周倾泼，我的多少同伴倒下去便再没有起来？然而除了转瞬的一霎，这一切都不曾叫我害怕。我相信是皮拉尔圣母挡着死亡，不容它近我的身。你的敏于感受，使你同天上的天使们时时相通。你是天上的天使，爱着你又被你爱着，便给了我一种神力，人的力量在它面前全无用处。”
+「从来没有。」
+
+「他也拦不住你嫁给我。我的父母会反对；可我主意已定。没有你，我就不懂什么叫生活；失去了你，我便活不成。你是我灵魂至高的必需。没有你，我就像失去光的宇宙。只要你还爱我，人间就没有任何力量能把我们拆开。这个信念在我心里扎得这样深，倘若哪一天我想到我们此生注定要分开，那在我眼里，就如同整个天地万物都倾覆了。*我*离了*你*！这在我看来是天底下最狂悖的念头。我离了你！何等的疯狂，何等的荒谬！那就像大海架在山顶上，像积雪沉在大洋底。像江河从天上流过，星辰化成烈焰之粉撒在大地的荒漠里。像树木开口说话，人住进大地腹中的金属与宝石之间。我有时也是个懦夫，一想到横在我们面前那仿佛排山倒海的阻碍，便浑身发颤；可是充盈我心间的那份信心，就像对神圣事物的信仰，重新给我打气。即便有时一瞬间怕起了死，过后总有一个隐秘的声音告诉我：只要你还活着，我就死不了。你可看见我们熬着的这场围城造成的一切毁败？你可看见炸弹炮弹怎样在我们四周倾泼，我的多少同伴倒下去便再没有起来？然而除了转瞬的一霎，这一切都不曾叫我害怕。我相信是皮拉尔圣母挡着死亡，不容它近我的身。你的敏于感受，使你同天上的天使们时时相通。你是天上的天使，爱着你又被你爱着，便给了我一种神力，人的力量在它面前全无用处。」
 
 ===Original===
 Augustine went on for a long time in this strain, pouring out from his overflowing fancy the love and the superstitions which held him in thrall.
@@ -2038,9 +2140,10 @@ Augustine went on for a long time in this strain, pouring out from his overflowi
 “Indeed, I too have unchanging confidence, as you say,” said Mariquilla. “I am often afraid that you will be killed; but I know not what voices I hear in the depths of my soul telling me that they will not kill you. It may be because I pray so much, pleading with God to preserve your life among all these horrors and in battle. I do not know. At night when I go to rest, thinking of the bombs that have fallen, and those that are falling, and those that will fall, I go to sleep and dream of battle, and never cease hearing the noise of cannon. I am very restless, and Guedita, who sleeps near me, says that I talk in my sleep, saying a thousand mad things. I must certainly say something, for I am always dreaming. I see you on the wall. I talk with you, and you answer me. The balls do not touch you; and it seems to me it is because of the prayers I say for you, waking and sleeping. A few nights ago I dreamed that I went with other girls to take care of the wounded, and that we were taking care of a great many, almost bringing them back to life by what we were doing for them. I dreamed that when I came back to the house I found you here with your father, an old man, who was smiling and talking with mine, both seated upon the sofa in the sala. Then I dreamed that your father smiled at me, and began to ask me questions. Sometimes I dream sad things. When I am awake I listen, and if I do not hear the noise of the bombardment, I ask if it can be that the French have raised the siege. If I hear a cannonading, I look at the image of the Virgin del Pilar which is in my room, and I question it in thought, and it answers me that you are not dead, without my knowing how the answer is given. I spend the day thinking about the ramparts, and I wait at the window to hear what the soldiers say who pass by in the street. Sometimes I feel tempted to ask them if they have seen you. Night comes; I see you again, and I am, oh, so contented! The next day Guedita and I occupy ourselves in cooking something good, unknown to my father. If it is successful, we save it for you; if it is not quite so nice, that little friar called Father Busto takes it to the wounded and sick. He comes after dark to get it, on the pretext of visiting Doña Guedita, of whom he is a kinsman. We ask him how goes the battle, and he tells us all about it, that the troops are performing deeds of great valor, and the French will be obliged to retire in good time. This news that all goes well makes us wild with joy. The noise of the bombs saddens us afterwards, but praying we recover our tranquillity. Alone in our room at night, we make lint and bandages which Father Busto also takes secretly, as if they were stolen goods. If we hear my father’s steps, we hide it all quickly, and put out the light, because if he should find out what we are doing he would be very angry.”
 
 ===Chinese===
+
 奥古斯丁又这样絮絮说了许久，从他漫溢的幻想里，倾倒出那俘获着他的爱情与迷信。
 
-“真的，也像你说的，我也有不变的信心，”玛丽基亚说，“我常常怕你阵亡；可不知怎的，我总听见灵魂深处有些声音对我说，他们杀不死你。也许是因为我祷告得太多，苦苦哀求上帝在这重重惨祸中间、在战斗里保全你的性命。我不知道。夜里去安歇的时候，我想着落下的炸弹、正落的炸弹、还要落的炸弹，睡去便梦见打仗，大炮的轰响一刻不停。我睡得极不安稳，格韦迪塔睡在我近旁，说我常说梦话，说上千句疯话。我一定说了些什么，因为我总在做梦。我看见你在城墙上。我同你说话，你回答我。枪弹碰不着你；我觉得，那是靠我醒着睡着都替你念的祷告。几天前的一个夜里，我梦见同别的姑娘们去照护伤员，照护了好多好多，经我们一双手，几乎把他们从死里救转来。我梦见回到家里，看见你在这儿，同你父亲在一起——一位老人家，正笑着同我父亲说话，两人并排坐在客厅的沙发上。接着我梦见你父亲朝我微笑，问起我话来。有时我也做些伤心的梦。醒着的时候我留神听，若听不见炮轰的声响，我便问，莫非法国人解围退走了？若听得见炮响，我便望着我房里那尊皮拉尔圣母像，在心里默问她，她便回答我你没有死——我也不知这答复是怎样传给我的。我整日想着城墙上的人，守在窗口听街上过往的士兵说些什么。有时我忍不住想问他们见没见过你。夜晚来了；我又见到你，我真是，唉，欢喜得很！到了第二天，格韦迪塔和我便背着我父亲张罗做点好吃的。做得像样，就给你留着；做得差了些，便由那位人称布斯托神父的小修士拿去给伤病的人。他天黑以后来取，托辞是看望堂娜·格韦迪塔，她是他的亲戚。我们问他仗打得怎么样，他便一五一十讲给我们听，说将士们正立着大功，法国人早晚不得不退走。这些万事大吉的消息叫我们欢喜得发狂。随后炸弹的声响又使我们难过，可一祷告，心绪便安宁下来。夜里我们在自己房里做亚麻布绒和绷带，布斯托神父也偷偷拿走，仿佛拿的是赃物。若听得见我父亲的脚步，我们便赶紧把东西一藏，把灯吹灭，因为一旦叫他发觉我们在干什么，他定要大发雷霆。”
+「真的，也像你说的，我也有不变的信心，」玛丽基亚说，「我常常怕你阵亡；可不知怎的，我总听见灵魂深处有些声音对我说，他们杀不死你。也许是因为我祷告得太多，苦苦哀求上帝在这重重惨祸中间、在战斗里保全你的性命。我不知道。夜里去安歇的时候，我想着落下的炸弹、正落的炸弹、还要落的炸弹，睡去便梦见打仗，大炮的轰响一刻不停。我睡得极不安稳，格韦迪塔睡在我近旁，说我常说梦话，说上千句疯话。我一定说了些什么，因为我总在做梦。我看见你在城墙上。我同你说话，你回答我。枪弹碰不着你；我觉得，那是靠我醒着睡着都替你念的祷告。几天前的一个夜里，我梦见同别的姑娘们去照护伤员，照护了好多好多，经我们一双手，几乎把他们从死里救转来。我梦见回到家里，看见你在这儿，同你父亲在一起——一位老人家，正笑着同我父亲说话，两人并排坐在客厅的沙发上。接着我梦见你父亲朝我微笑，问起我话来。有时我也做些伤心的梦。醒着的时候我留神听，若听不见炮轰的声响，我便问，莫非法国人解围退走了？若听得见炮响，我便望着我房里那尊皮拉尔圣母像，在心里默问她，她便回答我你没有死——我也不知这答复是怎样传给我的。我整日想着城墙上的人，守在窗口听街上过往的士兵说些什么。有时我忍不住想问他们见没见过你。夜晚来了；我又见到你，我真是，唉，欢喜得很！到了第二天，格韦迪塔和我便背着我父亲张罗做点好吃的。做得像样，就给你留着；做得差了些，便由那位人称布斯托神父的小修士拿去给伤病的人。他天黑以后来取，托辞是看望堂娜·格韦迪塔，她是他的亲戚。我们问他仗打得怎么样，他便一五一十讲给我们听，说将士们正立着大功，法国人早晚不得不退走。这些万事大吉的消息叫我们欢喜得发狂。随后炸弹的声响又使我们难过，可一祷告，心绪便安宁下来。夜里我们在自己房里做亚麻布绒和绷带，布斯托神父也偷偷拿走，仿佛拿的是赃物。若听得见我父亲的脚步，我们便赶紧把东西一藏，把灯吹灭，因为一旦叫他发觉我们在干什么，他定要大发雷霆。」
 
 ===Original===
 Mariquilla smiled almost gayly as she told of her fears and joys with divine simplicity. The peculiar charm of her voice is indescribable. Her words, like the vibration of crystal notes, left a harmonious echo in the soul. As she ceased speaking, the first splendors of dawn illuminated her face.
@@ -2056,15 +2159,16 @@ The bell in the tower sounded.
 One, two, three bombs traversed the sky, as yet faintly illumined.
 
 ===Chinese===
+
 玛丽基亚几乎是快活地微笑着，以圣洁的天真讲说自己的忧惧与欢欣。她嗓音里那种独特的魅力难以描摹。她的话语如水晶音符的震颤，在灵魂里留下一片和谐悠长的回响。她话音才落，黎明最初的霞光正照亮她的脸。
 
-“天亮了，玛丽基亚，”奥古斯丁说，“我们得走了。今天我们要去守特内里亚斯区。这一天将可怕得很，要死许多人。可皮拉尔圣母会保佑我们，我们会活着欢庆胜利。玛丽基亚，枪弹打不着我。”
+「天亮了，玛丽基亚，」奥古斯丁说，「我们得走了。今天我们要去守特内里亚斯区。这一天将可怕得很，要死许多人。可皮拉尔圣母会保佑我们，我们会活着欢庆胜利。玛丽基亚，枪弹打不着我。」
 
-“还先别走，”坎迪奥拉的女儿答道，“天是要亮了，这不假；可眼下城墙上还用不着你呢。”
+「还先别走，」坎迪奥拉的女儿答道，「天是要亮了，这不假；可眼下城墙上还用不着你呢。」
 
 塔上的钟敲响了。
 
-“瞧那些鸟儿在天上盘旋，报晓来了，”奥古斯丁带着苦涩的讥诮说。
+「瞧那些鸟儿在天上盘旋，报晓来了，」奥古斯丁带着苦涩的讥诮说。
 
 一颗、两颗、三颗炸弹掠过天空，此时天色才微微泛亮。
 
@@ -2080,13 +2184,14 @@ Mariquilla, in indescribable panic, was weeping and trying to detain Montoria. I
 The Doña Guedita appeared abruptly, saying that her master was up and dressing hastily. Then Mariquilla herself hurried us to the foot of the garden, ordering us to go at once. Augustine was in anguish, and at the gate, hesitated and stepped backward as if to return to the side of the unhappy girl, who, half dead of fright, her hands folded in prayer, was weeping, seeing us go from where she stood in the shade of the cypress which had sheltered us. At the moment when we opened the gate, a cry was heard from the upper part of the house, and we saw Candiola, who, half-dressed, was leaning out in a threatening attitude. Augustine wished to turn back; but I forced him forward, and we went.
 
 ===Chinese===
-“多吓人啊！”玛丽基亚喊着，任由蒙特里亚将她揽进怀抱。“上帝今天还会像昨天那样保住我们吗？”
 
-“我们得上城墙去了，”我喊道，霍地站起来，“你听不见满城的鼓和钟正敲着备战的号令吗？”
+「多吓人啊！」玛丽基亚喊着，任由蒙特里亚将她揽进怀抱。「上帝今天还会像昨天那样保住我们吗？」
+
+「我们得上城墙去了，」我喊道，霍地站起来，「你听不见满城的鼓和钟正敲着备战的号令吗？」
 
 玛丽基亚陷在难以言喻的惊惶里，哭着，死死想拉住蒙特里亚。我拿定主意立刻就走，使劲要把他拽走。全城的鼓声和各处钟楼里的钟声正响成一片，号召人们奔赴战线。我们若不即刻抢进防线，便有被枪毙或被逮捕的危险。
 
-“我得走了，我得走了，玛丽基亚，”我的朋友深情难抑地说，“你害怕吗？不，这座宅子因为住着你便是神圣的，敌人的炮火也会敬它三分。上帝决不致把你父亲的狠恶，降到你圣洁的头上。”
+「我得走了，我得走了，玛丽基亚，」我的朋友深情难抑地说，「你害怕吗？不，这座宅子因为住着你便是神圣的，敌人的炮火也会敬它三分。上帝决不致把你父亲的狠恶，降到你圣洁的头上。」
 
 堂娜·格韦迪塔突然现身，说主人已经起身，正急急忙忙穿衣。于是玛丽基亚亲自催我们下到花园下首，吩咐我们立刻走。奥古斯丁心里苦楚万状，到了园门口又踌躇起来，倒退一步，像要回到那不幸的姑娘身边去；她已吓得半死，双手合十作着祷告，立在曾荫庇我们的那株柏树的影子里，哭着目送我们离去。就在我们推开园门的那一刻，宅子上层传来一声呐喊，我们看见坎迪奥拉衣衫半穿，探身窗外，一副威吓的架势。奥古斯丁想折回去；我硬逼着他往前，我们走了。
 
@@ -2100,11 +2205,12 @@ We ran swiftly into the Coso, where we saw that innumerable bombs were being hur
 The people who were coming and going knew the place of the disaster, and we heard them saying﻿—
 
 ===Chinese===
-“到防线去！即刻到防线去！”我喊道，“咱们要被降级问罪了，奥古斯丁！暂且让你那位未来的岳父，去应付你未来的妻子吧。”
+
+「到防线去！即刻到防线去！」我喊道，「咱们要被降级问罪了，奥古斯丁！暂且让你那位未来的岳父，去应付你未来的妻子吧。」
 
 我们飞奔进科索大街，只见数不清的炸弹正朝这座不幸的城市倾泻下来。人人都在拼尽全力奔向各自的防守位置——有的奔特内里亚斯区，有的奔波蒂略门，有的奔圣恩格拉西亚或三一会修道院。我们跑到西内哈拱门，一头撞见唐·何塞·德·蒙特里亚；他身后跟着几个朋友，正朝阿尔穆迪（Almudí）方向奔去。就在这当口，身后一声可怕的巨响，表明敌人的一颗炮弹落在了近旁一座宅子上。奥古斯丁听见，转身便要往我们来的地方跑。
 
-“你往哪儿跑，*波拉*！”他父亲拽住他，喊道，“到特内里亚斯去！快点！到特内里亚斯去！”
+「你往哪儿跑，*波拉*！」他父亲拽住他，喊道，「到特内里亚斯去！快点！到特内里亚斯去！」
 
 来来往往的人们已知道出事的地点，我们听见他们说——
 
@@ -2120,13 +2226,14 @@ The people who were coming and going knew the place of the disaster, and we hear
 It was necessary to make haste to our places, and we went, or rather we were carried by the impetuous surge of the people running to defend the suburb of Las Tenerías.
 
 ===Chinese===
-“三颗炸弹落在坎迪奥拉家跟前了。”
 
-“那几炮准是天上的天使们瞄准放的，”唐·何塞·德·蒙特里亚放声大笑，“咱们倒要看看这马略卡犹太人怎么挡这些炸弹，看他还能不能活着把他的钱挪到稳当地方去。”
+「三颗炸弹落在坎迪奥拉家跟前了。」
 
-“快跑去救救那些不幸的人吧！”奥古斯丁激动地喊道。
+「那几炮准是天上的天使们瞄准放的，」唐·何塞·德·蒙特里亚放声大笑，「咱们倒要看看这马略卡犹太人怎么挡这些炸弹，看他还能不能活着把他的钱挪到稳当地方去。」
 
-“到防线去，胆小鬼！”他父亲用一只铁腕攥住他，“那是女人们的事；男人就该死在缺口上。”
+「快跑去救救那些不幸的人吧！」奥古斯丁激动地喊道。
+
+「到防线去，胆小鬼！」他父亲用一只铁腕攥住他，「那是女人们的事；男人就该死在缺口上。」
 
 我们只得赶紧奔向各自的岗位，于是就去了——或者不如说，是被奔赴特内里亚斯区御敌的人潮，汹涌地卷着去了。
 
@@ -2170,13 +2277,14 @@ The smoke of the powder prevented us from seeing what was going on without or wi
 “Augustine! Augustine! where art thou?” I called to my friend. But Augustine did not appear. In that moment of alarm, not finding either doorway or ladder to descend, I ran to a window to throw myself out; and the spectacle which met my eyes obliged me to draw back without strength or breath. While the cannons of San José were essaying on the right to bury us in the ruins of the house, and seemed to be accomplishing it without effort, in front of and towards the gardens of San Augustine, the French infantry had succeeded at last in penetrating the breaches, killing those unhappy creatures scarcely to be called men, and finishing those who were already dying, for indeed their desperate agony could not be called life.
 
 ===Chinese===
-“*Cuerno, recuerno!*（见鬼，真是见鬼！）”加尔塞斯大叔喊道，“这房子要是塌下来压在咱们头上可怎么办！”
+
+「*Cuerno, recuerno!*（见鬼，真是见鬼！）」加尔塞斯大叔喊道，「这房子要是塌下来压在咱们头上可怎么办！」
 
 火药的硝烟遮蔽了视线，外面也好，屋里也好，正发生着什么一概看不见。
 
-“到街上去！到街上去！”皮尔利喊着，从一扇窗口纵身跳了出去。
+「到街上去！到街上去！」皮尔利喊着，从一扇窗口纵身跳了出去。
 
-“奥古斯丁！奥古斯丁！你在哪儿？”我呼唤着我的朋友。可是奥古斯丁没有露面。在那惊惶的一刻，我找不到下去的门口，也找不到梯子，便奔向一扇窗口要纵身往外跳；然而撞入眼帘的景象，弄得我气力全无、呼吸皆失，只得缩了回来。圣何塞的大炮正在右面设法把我们埋进这座房屋的废墟里，而且似乎不费吹灰之力就要办到；而在正面、朝圣奥古斯丁园子的方向，法军步兵终于突进了缺口，杀戮那些简直已算不上人的不幸生灵，又把那些行将咽气的人一一了结——他们那绝望的垂死挣扎，实在也谈不上是活着了。
+「奥古斯丁！奥古斯丁！你在哪儿？」我呼唤着我的朋友。可是奥古斯丁没有露面。在那惊惶的一刻，我找不到下去的门口，也找不到梯子，便奔向一扇窗口要纵身往外跳；然而撞入眼帘的景象，弄得我气力全无、呼吸皆失，只得缩了回来。圣何塞的大炮正在右面设法把我们埋进这座房屋的废墟里，而且似乎不费吹灰之力就要办到；而在正面、朝圣奥古斯丁园子的方向，法军步兵终于突进了缺口，杀戮那些简直已算不上人的不幸生灵，又把那些行将咽气的人一一了结——他们那绝望的垂死挣扎，实在也谈不上是活着了。
 
 ===Original===
 From the neighboring alleys came a horrible fire. The cannons of the Calle de Diezma took the place of those of the conquered battery. But the breach taken, the French were securing themselves on the walls. It was impossible for me to feel in my soul a spark of energy on beholding such stupendous disaster.
@@ -2186,11 +2294,12 @@ I fled from the window, terrified﻿—beside myself. A piece of the wall cracke
 “Augustine! Augustine!” I called again. At last I saw him among those who were running from one room to another, going up a ladder which led to a garret.
 
 ===Chinese===
+
 邻近的小巷里射出可怕的火力。迭斯马街上的大炮接替了失守炮台上的炮火。但缺口既已陷落，法军便在城墙上站稳了脚跟。眼见这般惊天动地的惨祸，我心中再难鼓起一丝元气。
 
-我从窗口逃开，吓得魂飞魄散——整个人失了方寸。一块墙体开裂，巨大的碎块纷纷坠落，一扇方窗变成了等腰三角形的口子；从屋顶的一角望得见天空。灰泥碎屑和木片打在我脸上。我跟着别人往里跑，他们喊着：“这边！这边！”
+我从窗口逃开，吓得魂飞魄散——整个人失了方寸。一块墙体开裂，巨大的碎块纷纷坠落，一扇方窗变成了等腰三角形的口子；从屋顶的一角望得见天空。灰泥碎屑和木片打在我脸上。我跟着别人往里跑，他们喊着：「这边！这边！」
 
-“奥古斯丁！奥古斯丁！”我又喊。终于，我看见他在那群从一间屋子奔到另一间屋子的人当中，正攀上通向阁楼的一道梯子。
+「奥古斯丁！奥古斯丁！」我又喊。终于，我看见他在那群从一间屋子奔到另一间屋子的人当中，正攀上通向阁楼的一道梯子。
 
 ===Original===
 “Are you alive?” I asked him.
@@ -2200,9 +2309,10 @@ I fled from the window, terrified﻿—beside myself. A piece of the wall cracke
 In the garret we broke through a partition wall, and passing into another room, we found an outside staircase. We descended and came to another house. Some soldiers followed, looking for a place to get into the street, and others remained there. The picture of that poor little room is indelibly fixed in my memory, with all its lines and colors, and flooded with plentiful light from a large window, opened upon the street. Portraits of the Virgin and of the saints covered the uneven walls. Two or three old trunks covered with goatskin stood on one side. On the other side we saw a woman’s clothes hanging upon hooks and nails, and a very high but poor-looking bed, although the sheets were fresh. In the window were three large flowerpots with plants in them. Sheltered behind them were two women firing furiously upon the French who occupied the breach. They had two guns. One was charging, the other firing. The one who was firing had been stooping to aim from behind the flowerpots. Resting the trigger a minute, she lifted her head a little to look at the field of battle.
 
 ===Chinese===
-“你还活着吗？”我问他。
 
-“不知道；这不打紧，”他答道。
+「你还活着吗？」我问他。
+
+「不知道；这不打紧，」他答道。
 
 在阁楼里，我们打通一堵隔墙，进到另一个房间，寻着一座露天楼梯。我们拾级而下，进到另一座房屋。有些士兵跟了下来，寻找通向街上的出路，另一些人则留在了那里。那间寒酸小屋的景象，连同它全部的线条与色彩，不可磨灭地烙在我的记忆里：一扇临街的大窗，把充盈的天光泻满全屋。凹凸不平的墙上挂满圣母与圣徒的画像。一侧立着两三口蒙着山羊皮的旧箱子。另一侧，我们看见女人的衣裳挂在挂钩和钉子上，还有一张很高却显得寒碜的床，虽然床单是新浆换的。窗台上摆着三只大花盆，盆里种着花木。掩在花盆后面的，是两个正朝占据缺口的法军猛烈开火的女人。她们有两支枪：一支装弹，一支施放。开枪的那一个一直俯身在花盆后面瞄准。她把手指歇离扳机片刻，微微抬起头来，望了一眼战场的情形。
 
@@ -2216,11 +2326,12 @@ She took no notice, and went on shooting. At last the house, which was even less
 The old woman did not speak. She could not speak. The two girls had taken her in their arms; but we took her in ours, charging them to bring our guns and whatever clothing they could save. We passed out into a court which opened into another street where the fire had not yet reached.
 
 ===Chinese===
-“玛努埃拉·桑乔，”我把手按在这位英勇姑娘的头上，喊道，“抵抗已经没有用处了。隔壁的房屋已经被圣何塞的炮台摧毁，炮弹已经开始落到这一座的屋顶上了。走吧。”
+
+「玛努埃拉·桑乔，」我把手按在这位英勇姑娘的头上，喊道，「抵抗已经没有用处了。隔壁的房屋已经被圣何塞的炮台摧毁，炮弹已经开始落到这一座的屋顶上了。走吧。」
 
 她毫不理会，只顾继续射击。终于，这座比左邻更经不住炮弹震荡的房屋颤抖起来，仿佛地基底下的大地也在打颤。玛努埃拉·桑乔撂下了枪。她同与她作伴的那个女人奔进一间内室，我听见她们在里面失声痛哭。我们走进去，只见两个姑娘正搀着一位残废的老妇人，老人挣扎着想从床上起来。
 
-“妈妈，没什么，”玛努埃拉柔声安抚着，随手抓起什么就往她身上盖，“我们不过是到街上去，因为这房子眼看就要塌了。”
+「妈妈，没什么，」玛努埃拉柔声安抚着，随手抓起什么就往她身上盖，「我们不过是到街上去，因为这房子眼看就要塌了。」
 
 老妇人没有说话。她说不出话来。两个姑娘已把她抱在怀里；但我们把她接了过来，嘱咐她们带上我们的枪，还有凡能抢出的衣物。我们出来走进一座小院，院子通向另一条街，炮火还没有波及那里。
 
@@ -2234,9 +2345,10 @@ The French generals put their hands to their brows, saying, “This is not like 
 We had no time for rest. The two cannons that raked the Calle de Pabostre and the angle of the Puerta Quemada were left entirely without men. Some of us ran to serve them, and the rest occupied houses in the Calle de Palomar. The French stopped firing against the buildings which had been abandoned, repairing them and occupying them as rapidly as they could. They stopped up holes with beams, gravel, and sacks of wool. As they could not traverse without risk the space between their new quarters and the crumbling walls, they commenced to open a ditch and zigzag from the Molino of the city to the house which we had occupied, and of which now only the lowest story offered any lodgment. We knew that when once masters of that house they would try, by tearing down partition walls, to gain possession of the whole block. In order to prevent this, the troops which we could spare were distributed through all the buildings in danger of such attack. At the same time our troops were raising barricades at the entrances of the streets, availing themselves of the rubbish and fragments in their work. We toiled with frenzied ardor in these various tasks. The fighting was least difficult of all. From inside the houses we threw down over the balconies all the furniture and movables. We carried the wounded outside, leaving the dead to the same fate as the buildings. Indeed, the only funeral honors that we could pay them was to leave them where they would not be disturbed. The French worked also to gain Santa Mónica, the convent situated in a line with Las Tenerías, a little to the north of the Calle de Pabostre; but its walls offered a strong resistance, and it was not as easy to take as the fragile houses which the booming of the cannon caused to tremble. The volunteers of Huesca defended it vigorously; and, after repeated attacks, the besiegers left the assault for another day. Having gained possession only of a few houses, they remained in them when night came, like rabbits in a warren. Woe to the head that appeared at a window! The neighboring walls, the roofs, the skylights were filled with attentive eyes that saw the least carelessness of a French soldier, and guns were ready for him.
 
 ===Chinese===
+
 法军还占据了洛斯·马尔蒂雷斯炮台。当天下午，圣恩格拉西亚的废墟和三一会修道院也落入了他们手中。四周尽失之后，一座广场的守御还能继续下去——这可以想象吗？不，无法想象；古往今来一切兵家的预见里，也从没有人设想过：敌人以不可抗拒的物质优势夺下城墙之后，千家万户还会出于每一个市民的自发，就地摆开一道道新的防线。无法想象，夺下一座房屋之后，要攻取紧邻的那一座，竟须一板一眼地组织一场真正的围攻，动用铁锹、坑道、刺刀——为着一堵隔墙煞费苦心地设计巧计。无法想象，一段街面失守之后，还得转到它的对面去推行沃邦（Vauban）的攻城方略，跨一条阳沟，也非得掘堑壕、开之字形堑壕、筑掩蔽道不可。
 
-法军众将手扶前额，连称：“这跟我们见过的任何战事都不像。帝国辉煌的战史里，这一类章句俯拾即是：‘我军已开进斯潘道（Spandau），明日即可抵达柏林。’还从来没有人写下过这样的句子：‘鏖战两日两夜之后，我军攻占了帕博斯特雷街的一号房屋。何时能攻下二号房屋，尚不可知。’”
+法军众将手扶前额，连称：「这跟我们见过的任何战事都不像。帝国辉煌的战史里，这一类章句俯拾即是：『我军已开进斯潘道（Spandau），明日即可抵达柏林。』还从来没有人写下过这样的句子：『鏖战两日两夜之后，我军攻占了帕博斯特雷街的一号房屋。何时能攻下二号房屋，尚不可知。』」
 
 我们无暇休息。那两门纵射帕博斯特雷街和克马达门一角的大炮，此刻完全没了炮手。我们中间几个人飞奔过去操炮，其余的人则占领了帕洛马尔街（Calle de Palomar）的房屋。法军停止轰击那些已被放弃的建筑，尽快加以修葺并进驻。他们用木梁、砾石和羊毛包堵住窟窿。他们新占的营盘同我们这边的残垣断壁之间隔着一片开阔地，穿行其间难保不冒大险，于是他们开始从城里的莫利诺磨坊到我们先前据守的那座房子之间挖掘壕沟和之字形堑壕——那座房子，如今只剩底层还能落脚。我们心里明白，他们一旦做了那座房子的主人，就会拆穿隔墙，设法把整个街区都夺到手。为阻止这一手，我们把匀得出来的部队分派到所有面临此种攻击的房屋里去。与此同时，我军正在各条街口垒砌街垒，就地取材，利用破砖碎瓦来干。这些活计，我们干得如痴如狂。倒是对打厮杀这一桩最不吃力。我们从房屋里面把家具杂物一件件从阳台上扔下去。我们把伤员抬出去，死者则任凭他们同房屋落得一个下场。说实在的，我们能为他们行的唯一葬礼，就是让他们留在不致受人搅扰的地方。法军也动手来夺圣莫尼卡（Santa Mónica）修道院——它与特内里亚斯排成一线，坐落在帕博斯特雷街以北不远处；但它的墙壁抵抗得十分顽强，不似那些炮声一响便簌簌发抖的脆薄房屋，轻易攻得下来。韦斯卡义勇军奋勇守护；法军屡攻不逞，只好把这场强攻留待来日。他们只夺得寥寥几座房子，入夜之后便龟缩在里面，活像兔窟里的兔子。谁的脑袋敢往窗口一探，谁就要遭殃！邻近的墙头、屋顶、天窗上，布满一双双警觉的眼睛，法国兵稍有半点大意便逃不过去，而且总有一杆枪在候着他。
 
@@ -2268,13 +2380,14 @@ In addition to all this, hunger was demoralizing us. We could scarcely stand.
 “Where shall we ever find something to eat?” Augustine asked me. “Who is going to see about that?”
 
 ===Chinese===
+
 到了街上，我们只觉得是刚从一处安生地方一脚踏进了十足的地狱：此刻夜深人静，房屋与城墙之间的枪炮声却仍在继续。月色清明，从一处奔到另一处不至于绊跌；街上不断有队伍和乡民穿行而过，他们正赶往——照众口相传的说法——真正吃紧的地方。许多人并不在行伍之中，只凭着一己的血气本能东奔西窜，一有机可乘便放上一枪。各处教堂的钟声凄然长鸣，我们每走几步，就撞见一伙伙抬着伤员的妇女。
 
 四面八方，尤其是那些一头抵着特内里亚斯城墙的街巷口，只见尸体一堆堆摞起来，伤者同已然断气的混作一处。那一声声哀告求援的凄惨嗓音，竟无从分辨出自哪一张口。我从未见过如此骇人的苦难。比钢铁刀兵造成的惨状更叫我心头震动的，是那许多染了时疫的人：有的躺在人家的门槛上，有的在人流里拖着身子爬行，寻觅一处安稳的角落。他们时时刻刻在死去，身上却不见一点伤痕。牙齿因那可怕的寒战咯咯作响，话说不出来，只把双手伸出来乞援。
 
 这一切之外，饥饿还在瓦解我们的斗志。我们几乎连站都站不住了。
 
-“到底上哪儿才找得着一点吃的？”奥古斯丁问我，“这差事又有谁来张罗？”
+「到底上哪儿才找得着一点吃的？」奥古斯丁问我，「这差事又有谁来张罗？」
 
 ===Original===
 “This thing must end soon in one way or the other,” I answered; “either the city will surrender, or we shall all perish.”
@@ -2286,13 +2399,14 @@ It was midnight when the firing dwindled down. The French had not conquered a ha
 “Little has been accomplished tonight,” said Montoria. “Our men have been a bit remiss. It is true that it was not possible to drive them all out, nor ought we to have come out into the open, though the French attacked us with little energy. I have seen a few defeats, nothing of consequence. The nuns have beaten up plenty of oil with wine, and now it is only a question of binding up a few wounds. If there were time, it would be well to bury the dead in this heap, but there will be more presently. The epidemic is getting hold of more men. They need rubbing. Plenty of rubbing is what I believe in. For the present, they can very well go without broth. Broth is an unpleasant beverage. I would give them a dose of spirits. In a little while they would be able to handle a gun. Well, sirs, the fiesta appears to be over for tonight. Let us take a nap for half an hour, and tomorrow﻿—tomorrow, I have a notion that the French will make a formal attack upon us.”
 
 ===Chinese===
-“这局面反正很快就要有个了断，”我答道，“要么城市投降，要么我们全都完蛋。”
+
+「这局面反正很快就要有个了断，」我答道，「要么城市投降，要么我们全都完蛋。」
 
 终于，在科索大街近旁，我们遇上几名军需处（commissary）的人员，正在发放口粮。我们急不可待地领了自己的一份，又替伙伴们能带多少带多少。大伙儿接过吃食时一片喧腾，带着一种与眼下境况全不相称的欢天喜地。可西班牙士兵从来就是这个脾气。他们嚼着石子般坚硬的面包硬皮时，全营上下传开了一个异口同声的舆论：萨拉戈萨绝不会投降，也绝不该投降。
 
 到了午夜，枪炮声才渐渐稀落。法军除了日落时分已占据的那些房屋，连一掌宽的地皮也没多捞到；不过他们已占下的营盘，一时也休想把他们撵出去——那是留给往后几天办的事了。当城中的头面人物——蒙特里亚家、塞雷索家、萨斯家、萨拉梅罗家、圣克莱门特家——回到拉斯莫尼卡斯去时——那一夜，正是在那里成就过许多神勇的壮举——他们个个显出那般惊人的胆气，出言之间又那般鄙夷敌人，凡是耳闻目睹的人，无不为之气壮。
 
-“今夜战果寥寥，”蒙特里亚说，“咱们的人有点松劲。说实话，把法国人统统赶出去办不到，咱们也不该出到旷地上同他们见阵，虽说他们攻势有气无力。几场小败仗我也见识了，都无关紧要。修女们已经用酒搅打好了一大摊油，如今只剩把几处伤口包扎一番的事。若腾得出工夫，把这一堆死人埋了倒是正经，可惜马上还要添新的。时疫缠上更多的人了。他们需要搓擦。我最信的就是使劲搓。眼下嘛，不喝肉汤完全撑得住。肉汤不是什么好东西。换了我，就给他们一剂烧酒。不出多大工夫，他们就又能摸枪了。好啦，诸位，今晚这场节庆算是散场了。咱们打个盹儿，睡上半个钟头，明天——明天嘛，我料想法国人要正正规规地朝咱们强攻一场。”
+「今夜战果寥寥，」蒙特里亚说，「咱们的人有点松劲。说实话，把法国人统统赶出去办不到，咱们也不该出到旷地上同他们见阵，虽说他们攻势有气无力。几场小败仗我也见识了，都无关紧要。修女们已经用酒搅打好了一大摊油，如今只剩把几处伤口包扎一番的事。若腾得出工夫，把这一堆死人埋了倒是正经，可惜马上还要添新的。时疫缠上更多的人了。他们需要搓擦。我最信的就是使劲搓。眼下嘛，不喝肉汤完全撑得住。肉汤不是什么好东西。换了我，就给他们一剂烧酒。不出多大工夫，他们就又能摸枪了。好啦，诸位，今晚这场节庆算是散场了。咱们打个盹儿，睡上半个钟头，明天——明天嘛，我料想法国人要正正规规地朝咱们强攻一场。」
 
 ===Original===
 He turned to his son, who had come up with me, and cried out﻿—
@@ -2306,15 +2420,16 @@ He turned to his son, who had come up with me, and cried out﻿—
 “I know where you are going. We are not permitted to go as far as that, Augustine.”
 
 ===Chinese===
+
 他转向随我一同赶来的儿子，扬声喊道——
 
-“啊，我的奥古斯丁，我正到处找你呢，因为像今天这样的仗，总有人是要死的。你受伤了没有？身上没缺什么吧？来，让我瞧瞧，叫枪蹭了道小口子？啊，小意思！照我看，你可不大像个蒙特里亚家的做派。还有你，阿拉塞利，丢了几条腿没有？连腿也没丢！照我说，你们俩准是刚从哪个现成的好躲处里钻出来的，连一根汗毛都没乱过。这可不妙啊。我叫你们一对母鸡！去，歇一会儿去，顶多一握手的工夫。你们要是觉得自己染上了时疫，那就搓，使劲搓，最管事。好啦，诸位，明天这些房子要一堵墙一堵墙地守、一道隔墙一道隔墙地争，这就算定下了。城里每一处都会照这么打下去，每间卧房里都要有一场厮杀。咱们去见总司令，瞧瞧帕拉福克斯是不是跟咱们一个想法。没有第二条路——要么把城交到他们手里，要么把每一块砖都当宝贝一样跟他们争。咱们要拖垮他们。今天已经折了六千或者八千人。现在，咱们这就去见那位至尊至贵的唐·何塞先生。晚安，孩子们，明天想法子把你们那点怯懦抖搂干净吧。”
+「啊，我的奥古斯丁，我正到处找你呢，因为像今天这样的仗，总有人是要死的。你受伤了没有？身上没缺什么吧？来，让我瞧瞧，叫枪蹭了道小口子？啊，小意思！照我看，你可不大像个蒙特里亚家的做派。还有你，阿拉塞利，丢了几条腿没有？连腿也没丢！照我说，你们俩准是刚从哪个现成的好躲处里钻出来的，连一根汗毛都没乱过。这可不妙啊。我叫你们一对母鸡！去，歇一会儿去，顶多一握手的工夫。你们要是觉得自己染上了时疫，那就搓，使劲搓，最管事。好啦，诸位，明天这些房子要一堵墙一堵墙地守、一道隔墙一道隔墙地争，这就算定下了。城里每一处都会照这么打下去，每间卧房里都要有一场厮杀。咱们去见总司令，瞧瞧帕拉福克斯是不是跟咱们一个想法。没有第二条路——要么把城交到他们手里，要么把每一块砖都当宝贝一样跟他们争。咱们要拖垮他们。今天已经折了六千或者八千人。现在，咱们这就去见那位至尊至贵的唐·何塞先生。晚安，孩子们，明天想法子把你们那点怯懦抖搂干净吧。」
 
-“咱们去睡一小会儿吧，”我对我的朋友说，“到我见过几床褥垫的一座房子里去。”
+「咱们去睡一小会儿吧，」我对我的朋友说，「到我见过几床褥垫的一座房子里去。」
 
-“我睡不着，”蒙特里亚说着，只顾顺着科索大街往前走。
+「我睡不着，」蒙特里亚说着，只顾顺着科索大街往前走。
 
-“我知道你要上哪儿去。咱们是不准去那么远的，奥古斯丁。”
+「我知道你要上哪儿去。咱们是不准去那么远的，奥古斯丁。」
 
 ===Original===
 Many men and women were running up and down, back and forth in the broad avenue. All of a sudden a woman came running swiftly to us and embraced Augustine, speechless, deep emotion choking her.
@@ -2328,13 +2443,14 @@ Mariquilla could not speak, and, without the sustaining arm of her lover, her we
 It was even so, and the young girl’s whole aspect showed her great distress. Her clothing was that which we saw on her the night before. Her hair was loosened, and we could see burns upon her poor bruised arms.
 
 ===Chinese===
+
 宽阔的林荫大道上，男男女女来来往往，穿行不息。冷不防，一个女人疾奔到我们跟前，一把抱住奥古斯丁，一句话也说不出，深沉的激动哽住了她的喉咙。
 
-“玛丽基亚，我心尖上的玛丽基亚！”蒙特里亚喊道，喜不自胜地搂住她，“你怎么会在这儿？我正要动身去找你呢。”
+「玛丽基亚，我心尖上的玛丽基亚！」蒙特里亚喊道，喜不自胜地搂住她，「你怎么会在这儿？我正要动身去找你呢。」
 
 玛丽基亚说不出话来；若没有爱人搀扶的手臂，她那虚弱摇晃的身子早已瘫倒在地了。
 
-“你是病了？出了什么事？听说炮弹把你们的宅子毁了，是真的吗？”
+「你是病了？出了什么事？听说炮弹把你们的宅子毁了，是真的吗？」
 
 果真如此，姑娘通身的模样都显出她遭了大难。她身上穿的，还是我们前一夜见过的那身衣裳。头发披散着，那双可怜的青肿手臂上，看得见烧伤的痕迹。
 
@@ -2348,11 +2464,12 @@ It was even so, and the young girl’s whole aspect showed her great distress. H
 Augustine seated himself in a gateway, and, sheltering Mariquilla with his military cloak, he held her in his arms as one holds a child. Freed thus from her terror, she could talk; and she told us that she had not been able to save a single thing. They had scarcely had time to get out of the house. The unhappy girl was trembling with cold, and, putting my cloak over Augustine’s, we tried to take her to the house where we were on duty.
 
 ===Chinese===
-“是真的，”她终于憋着嗓音开了口，“我们的宅子没了。我们什么都没有了。一切都丢了。今天早晨，你刚走不久，一颗炮弹把宅子毁了，跟着又落下两颗。”
 
-“那你父亲呢？”
+「是真的，」她终于憋着嗓音开了口，「我们的宅子没了。我们什么都没有了。一切都丢了。今天早晨，你刚走不久，一颗炮弹把宅子毁了，跟着又落下两颗。」
 
-“我父亲还在那儿，守着宅子的废墟不肯离开。我找了你一整天，要你来帮我们一把。我顶着炮火跑过。城郊的条条街巷我都走遍了。好几座房子我都进去寻过。我只怕你已经死了。”
+「那你父亲呢？」
+
+「我父亲还在那儿，守着宅子的废墟不肯离开。我找了你一整天，要你来帮我们一把。我顶着炮火跑过。城郊的条条街巷我都走遍了。好几座房子我都进去寻过。我只怕你已经死了。」
 
 奥古斯丁在一处门洞里坐下来，用军斗篷把玛丽基亚掩住，把她搂在怀里，像搂着一个孩子。惊魂稍定，她才能开口说话；她告诉我们，她连一样东西也没能抢出来。他们逃出宅子时，简直是间不容发。不幸的姑娘冻得直打哆嗦。我把自己的斗篷蒙到奥古斯丁的斗篷上，想把她送到我们执勤的那座房子里去。
 
@@ -2364,9 +2481,10 @@ Augustine seated himself in a gateway, and, sheltering Mariquilla with his milit
 Mariquilla insisted upon returning to the Calle de Antón Trillo. But as she scarcely had strength to move, we took her in our arms to a house in the Calle de los Clavos, where Manuela Sancho was.
 
 ===Chinese===
-“不，”她说，“我必须回到我父亲那儿去。他疯疯癫癫，绝望已极，口里说着亵渎上帝和众圣徒的话。我没法把他从我们家宅子的残址拉走。我们缺吃的。邻居们一点东西也不肯给我们。你们要是不肯带我去，我就一个人去。”
 
-“不，玛丽基亚，不能去。你不能到那儿去，”蒙特里亚说，“我们把你安顿在这些房子的一座里，至少今夜你是平安的。趁这工夫，让加夫列尔去找你父亲，给他捎点吃的，好言相劝也罢，强行架走也罢，总要把他从那儿弄开。”
+「不，」她说，「我必须回到我父亲那儿去。他疯疯癫癫，绝望已极，口里说着亵渎上帝和众圣徒的话。我没法把他从我们家宅子的残址拉走。我们缺吃的。邻居们一点东西也不肯给我们。你们要是不肯带我去，我就一个人去。」
+
+「不，玛丽基亚，不能去。你不能到那儿去，」蒙特里亚说，「我们把你安顿在这些房子的一座里，至少今夜你是平安的。趁这工夫，让加夫列尔去找你父亲，给他捎点吃的，好言相劝也罢，强行架走也罢，总要把他从那儿弄开。」
 
 玛丽基亚执意要回安东·特里约街去。可她连挪动一步的气力都快没有了，我们便把她抱在怀里，送进克拉沃斯街的一座房子，玛努埃拉·桑乔就在那里。
 
@@ -2379,11 +2497,12 @@ When I penetrated into the garden, I saw some people at the right and near the g
 
 “Señor soldier,” he said to me, “I am grateful to you for putting this vile mob to flight. Here my house is burned and no one helps me. Are there no authorities now in Saragossa, señor? What a people! What a people! It is not because we have not paid our taxes.”
 ===Chinese===
-枪炮的轰击停歇了。一大片辉煌的光亮正照着全城——那是高等法院（Audiencia）大楼在燃烧。大火自午夜前后烧起，此刻正同时吞噬着那座壮丽建筑的四面临面。我心里只惦着差事，别的什么全顾不上，径直奔向安东·特里约街。坎迪奥拉家的宅子已经烧了一整天，火头终于被坍落的屋顶压熄，兀立的几堵残墙之间，一道道黑烟柱腾了起来。窗框的空洞里露出一块块天光；砖石酥碎剥落，把原先那道额枋啃成了锯齿獠牙模样的一堆。临花园的那面墙有一段坍下来砸在阳台上方，把原先装着栏杆与石阶的一端盖了个严实，砖石一直铺展到临街的墙根。废墟中央，那株柏树安然无恙，恰似形骸已尽而生气犹存的一缕生命。它昂起乌黑的头颅，宛如一座纪念碑。宅门早已被最初赶来救火的人用斧子劈毁了。
+
+枪炮的轰击停歇了。一大片辉煌的光亮正照着全城——那是高等法院（Audiencia）大楼在燃烧。大火自午夜前后烧起，此刻正同时吞噬着那座壮丽建筑的四面墙面。我心里只惦着差事，别的什么全顾不上，径直奔向安东·特里约街。坎迪奥拉家的宅子已经烧了一整天，火头终于被坍落的屋顶压熄，兀立的几堵残墙之间，一道道黑烟柱腾了起来。窗框的空洞里露出一块块天光；砖石酥碎剥落，把原先那道额枋啃成了锯齿獠牙模样的一堆。临花园的那面墙有一段坍下来砸在阳台上方，把原先装着栏杆与石阶的一端盖了个严实，砖石一直铺展到临街的墙根。废墟中央，那株柏树安然无恙，恰似形骸已尽而生气犹存的一缕生命。它昂起乌黑的头颅，宛如一座纪念碑。宅门早已被最初赶来救火的人用斧子劈毁了。
 
 我走进园子，看见右边底层一扇窗的铁栅旁聚着几个人。那是宅子里保存得最好的一部分。说实在的，底层受损甚微，也许毫发无伤；正屋的屋顶虽然鼓胀外凸，倒还没有压垮它，尽管可以料想，那千钧重压迟早要叫它塌下来。我朝那群人走去，要找坎迪奥拉。他就在那儿，紧挨着铁栅坐着，双手交叠，头垂在胸前，衣裳又破又焦。他身边围着一小群女人和顽童，像蜂群似的围着他嗡嗡打转，把种种侮辱嘲骂一股脑儿倾倒到他头上。我没费多大劲儿就把这窝蜂子轰散了；虽说他们并没有全走远，还在近旁探头探脑地赖着不走，指望着捞个机会沾一沾阔佬坎迪奥拉的金子，但他总算摆脱了眼前这群人的聒噪，摆脱了那一向折磨着他的讥诮与恶毒的玩笑。
 
-“士兵先生，”他对我说，“多谢你替我轰走这帮下贱的泼皮。我的宅子烧成了这样，没有一个人来帮我。先生，如今萨拉戈萨就没有官府了吗？瞧这算什么百姓！瞧这算什么百姓！这总不是因为我们没缴捐税啊。”
+「士兵先生，」他对我说，「多谢你替我轰走这帮下贱的泼皮。我的宅子烧成了这样，没有一个人来帮我。先生，如今萨拉戈萨就没有官府了吗？瞧这算什么百姓！瞧这算什么百姓！这总不是因为我们没缴捐税啊。」
 
 ===Original===
 “The civil authorities do not occupy themselves except with the military operations,” I answered him; “and so many houses have been destroyed that it is impossible to run to them all.”
@@ -2392,11 +2511,12 @@ When I penetrated into the garden, I saw some people at the right and near the g
 
 “I have come in search of Señor Candiola,” I replied, “in order to take him where he can be looked after, have his wounds dressed, and be given a little food.”
 ===Chinese===
-“民政官老爷们如今只顾得上军事行动，”我答道，“被毁的宅子太多了，官府想挨个儿照应也照应不来。”
 
-“愿他挨一千遍咒骂！”他嚷道，“愿把这一切灾殃降到我们头上的那个人，头顶挨一千道天谴！叫他在地狱里受一千个永劫的酷刑，也抵偿不尽他的罪孽！可是，士兵先生，你到底在这儿寻什么鬼？你就不能容我清静清静？”
+「民政官老爷们如今只顾得上军事行动，」我答道，「被毁的宅子太多了，官府想挨个儿照应也照应不来。」
 
-“我就是来找坎迪奥拉先生的，”我回答，“要带他到一处有人照看的地方去，给他裹一裹伤，弄点吃食。”
+「愿他挨一千遍咒骂！」他嚷道，「愿把这一切灾殃降到我们头上的那个人，头顶挨一千道天谴！叫他在地狱里受一千个永劫的酷刑，也抵偿不尽他的罪孽！可是，士兵先生，你到底在这儿寻什么鬼？你就不能容我清静清静？」
+
+「我就是来找坎迪奥拉先生的，」我回答，「要带他到一处有人照看的地方去，给他裹一裹伤，弄点吃食。」
 
 ===Original===
 “For me? I will not leave my house,” he cried in a sad voice. “The committee will have to rebuild it for me. Where do you want to take me? I am in the situation now to be offered alms. My enemies have their will, which was to put me in the position of begging alms. But I shall not beg, no. I will sooner eat my own flesh and drink my own blood than humble myself before those who have brought me to such a state. Perhaps they have sold themselves to the French, and prolong the resistance to earn their money. Then they will deliver the city, and they will be all right.”
@@ -2407,22 +2527,24 @@ When I penetrated into the garden, I saw some people at the right and near the g
 
 “Nothing of all this is to the point now, Señor Candiola,” I said impatiently; “come with me!”
 ===Chinese===
-“接我？我才不离开我的宅子，”他悲声嚷道。“委员会得给我把它重新盖起来。你要把我带到哪儿去？我如今竟落到要人施舍的地步了。我的仇人们如愿以偿了——他们要的就是叫我落到讨饭的地步。可我偏不讨，不。我宁可吃自己的肉、喝自己的血，也决不在那班把我作践到这步田地的人面前低这个头。说不定他们早把自己卖给了法国人，故意把抵抗拖长，好挣他们的赏钱。到头来他们把城一献，自己倒安然无恙。”
 
-“这些盘算还是留到日后再说吧！”我说，“这就跟我走，眼下不是想这些的时候。您女儿已经寻得了一处安身之所，我们也要把您安顿到同一个地方去。”
+「接我？我才不离开我的宅子，」他悲声嚷道。「委员会得给我把它重新盖起来。你要把我带到哪儿去？我如今竟落到要人施舍的地步了。我的仇人们如愿以偿了——他们要的就是叫我落到讨饭的地步。可我偏不讨，不。我宁可吃自己的肉、喝自己的血，也决不在那班把我作践到这步田地的人面前低这个头。说不定他们早把自己卖给了法国人，故意把抵抗拖长，好挣他们的赏钱。到头来他们把城一献，自己倒安然无恙。」
 
-“我就在这儿，不动。我女儿在哪儿？”他焦灼地问。“父亲遭了难，她竟然不守在旁边，准是疯了。她是臊得慌，才把我扔下不管的。咒她，也咒我生她的那个时辰！拿撒勒的主耶稣，还有我的主保圣人圣多明尼基托·德尔·瓦尔，你们告诉我，我造了什么孽，要一天之内遭这么多的难？我难道不是好人吗？我难道不是能行的好处都行了吗？我抬举街坊四邻，低息借钱给他们；就算我按月息每枚银元收那么三四个里亚尔的薄利，又算得了什么？我这样一个规矩、精细的好人，凭什么把这么多灾祸都堆到我头上？幸亏我苦扒苦做攒下的那点东西没有丢，那是在炸弹够不着的地方；可这宅子，这些家具，那些字据，还有库房里剩下的那些货！叫我下地狱、叫魔鬼把我吃掉好了——等这一切了结，我把这儿剩下的这点零碎归置到一处，若是不离开萨拉戈萨、永不回来，我就不是人！”
+「这些盘算还是留到日后再说吧！」我说，「这就跟我走，眼下不是想这些的时候。您女儿已经寻得了一处安身之所，我们也要把您安顿到同一个地方去。」
 
-“这些话眼下全都文不对题，坎迪奥拉先生，”我不耐烦地说，“跟我走吧！”
+「我就在这儿，不动。我女儿在哪儿？」他焦灼地问。「父亲遭了难，她竟然不守在旁边，准是疯了。她是臊得慌，才把我扔下不管的。咒她，也咒我生她的那个时辰！拿撒勒的主耶稣，还有我的主保圣人圣多明尼基托·德尔·瓦尔，你们告诉我，我造了什么孽，要一天之内遭这么多的难？我难道不是好人吗？我难道不是能行的好处都行了吗？我抬举街坊四邻，低息借钱给他们；就算我按月息每枚银元收那么三四个里亚尔的薄利，又算得了什么？我这样一个规矩、精细的好人，凭什么把这么多灾祸都堆到我头上？幸亏我苦扒苦做攒下的那点东西没有丢，那是在炸弹够不着的地方；可这宅子，这些家具，那些字据，还有库房里剩下的那些货！叫我下地狱、叫魔鬼把我吃掉好了——等这一切了结，我把这儿剩下的这点零碎归置到一处，若是不离开萨拉戈萨、永不回来，我就不是人！」
+
+「这些话眼下全都文不对题，坎迪奥拉先生，」我不耐烦地说，「跟我走吧！」
 
 ===Original===
 “No,” said he furiously. “No, it would be madness! My daughter has disgraced herself. I do not know why I did not kill her this morning. Until now I had supposed Mariquilla a model of virtue and honesty. I delighted in her companionship; and out of every good deal I set apart a real to buy her finery﻿—money badly spent! My God, dost thou punish me for wasting good money on useless things which if placed at interest would have been tripled? I had confidence in my daughter. This morning at daybreak, I began by praying with fervor to the Virgin del Pilar to free me from the bombardment. I tranquilly opened the window to see what the weather was. Put yourself in my place, señor soldier, and you will understand my surprise and pain at seeing two men right over there in that balcony﻿—two men, sir. I see them now! One of them was embracing my daughter. They were both dressed in uniform. I could not see their faces, for the light of day was yet faint. Hurriedly I left my room; but when I descended to the garden, the two were already in the street. My daughter was dumb at seeing her lightness discovered. Reading in my face the indignation which such vile conduct roused in me, she threw herself on her knees before me, begging my pardon. ‘Wretch!’ I said in a rage, ‘you are not my daughter! You are not the daughter of this honorable man who has never done wrong to anybody. Mad child, shameless, you are not my daughter! Leave this place! Two men, two men in my house at night, with you! Have you not been making it easy for those men to rob me? Have you not shown them this house where there are a thousand objects of value which can be concealed in a pocket? You deserve death. If﻿—yes﻿—I am not deceived, those men carried away something. Two men, two sweethearts! And receiving them at night and in my house, dishonoring your father and offending God. And I from my room saw the light in yours, and believed that you were wakeful and working. You wretched little thing, while you were in the garden that light in your room was wasting, burning uselessly. You miserable woman!’ Oh, señor soldier, I could not contain my indignation. I seized her by the arm and dragged her along to throw her out. In my anger I knew not what I did. The wretched girl begged my pardon, saying, ‘I love him, father, I cannot deny that I love him.’ My fury was redoubled at this, and I cried, ‘Cursed be the bread that I have given you for nineteen years, to invite thieves into my house! Cursed be the hour when you were born, and the linens in which we wrapped you on the third of February in the year ’91! Sooner shall the heavens fall, sooner shall the Virgin del Pilar let me go from her hand, than I will again be your father, and you be for me the Mariquilla that I have so much loved!’
 
 “I had scarcely said this, señor, when it seemed as if the very heavens were rent in pieces, falling upon my house. What a terrible noise it was! A bomb fell upon the roof, and within five minutes two others fell. We ran in; the flames were spreading hungrily, and the falling of the roof threatened to bury us where we stood. We tried in great haste to save some few little things; but it was not possible. This house, this house which I bought in the year ’87 for almost nothing, because the mortgage on it was foreclosed against a debtor who owed me five thousand reales with thirteen thousand reales interest﻿—this house was fairly crumbling to bits. Over there a plank fell; over there a pane of glass leaped out; on the side yonder the walls burst in. The cat yowled, and Doña Guedita fairly clawed me in the face as we got out of the room. I ventured into my own room to try to get some little receipts, and came near perishing.”
 ===Chinese===
-“不，”他狂怒地说。“不，那是休想！我女儿丢了我的脸。今儿早上，我不知道自己为什么没把她宰了。直到今天，我一直把玛丽基亚当作贞洁贤淑的典范。有她作伴我心里欢喜；每做成一笔好买卖，我都要单抽出一个里亚尔，给她添置些穿戴——这钱算是白扔了！我的上帝，你降罚于我，莫非就因为我把好端端的钱糟蹋在这些无用之物上？这些钱若是放出去生利，早翻上三倍了！我是信得过我女儿的。今天天蒙蒙亮，我头一件事就是热切地祈求皮拉尔圣母，保佑我躲过这场炮轰。我安安稳稳地推开窗，看看天气如何。士兵先生，你设身处地替我想想，看见那边的阳台上立着两个男人——两个男人呐，先生——你会多么吃惊、多么痛心！我到这会儿还看得见他们！有一个正搂着我的女儿。两个都穿着军装。天光尚暗，我看不清他们的脸。我慌忙离开我的房间；可等我下到园子里，那两个已经到了街上。女儿见自己的轻浮行藏败露，顿时哑口无言。她从我脸上看出这等下作行径激起的我心头怒火，便扑通跪倒在我跟前，求我饶恕。‘贱货！’我怒喝道，‘你不是我的女儿！你不是这个从来没亏待过任何人的正派人的女儿。疯丫头，不要脸的东西，你不是我的女儿！给我滚出去！两个男人，两个男人夜里在我的宅子里，跟你在一处！你莫不是在给那两个男人行方便，教他们来抢我？你莫不是把这宅子指给他们看过了——这里头一千样值钱物件，样样都小得能揣进衣袋？你死有余辜。要是——没错——我没看走眼，那两个男人是带了东西走的。两个男人，两个相好的！夜里接待他们，还在我的宅子里，玷辱你的父亲，冒犯上帝。我在自己房里望见你屋里亮着灯，还当你醒着、在忙活计。你这小可怜虫，你在园子里的时候，你屋里那盏灯白白点着，空烧着灯油。你这个下贱女人！’啊，士兵先生，我实在按捺不住心头的怒火。我揪住她的胳膊，把她往外拖，要把她扔出门去。盛怒之下，我不知道自己干了什么。那可怜的姑娘求我饶恕，说：‘我爱他，父亲，我不能不认，我爱他。’这一下我的火气反倒加倍地旺，我嚷道：‘我给你吃了十九年的饭，养着你招贼进宅，这饭该受诅咒！你出世的那个时辰该受诅咒，还有一七九一年（’91）二月三日我们裹你的那些襁褓，也该受诅咒！宁可天塌下来，宁可皮拉尔圣母松开手放我走，我也决不再做你的父亲，你也决不再是我疼到心坎里的玛丽基亚！’”
 
-“先生，我话音刚落，就仿佛整个天穹四分五裂，坍到了我的宅子上。那声响多可怕！一颗炸弹落在屋顶上，不出五分钟又落下两颗。我们跑进屋去；火焰正张着大口蔓延，塌落的屋顶眼看要把我们活埋在原地。我们十万火急地想抢出几件细软；可是不成。这座宅子——我在一七八七年（’87）几乎是白捡似地买下的这座宅子，只因一个欠我五千里亚尔本钱、利钱又滚出一万三千里亚尔的债务人被取消了赎权，它才落到我手里——这座宅子简直酥成了碎片。那边一块木板塌下来；那边一块窗玻璃蹦了出去；那一边的墙也轰然迸裂。猫声嘶力竭地嚎，我们逃出房门的时候，堂娜·格韦迪塔的爪子差点把我的脸抓破。我壮着胆子摸回自己房里，想抢出几张家里的字据，险些把命送了。”
+「不，」他狂怒地说。「不，那是休想！我女儿丢了我的脸。今儿早上，我不知道自己为什么没把她宰了。直到今天，我一直把玛丽基亚当作贞洁贤淑的典范。有她作伴我心里欢喜；每做成一笔好买卖，我都要单抽出一个里亚尔，给她添置些穿戴——这钱算是白扔了！我的上帝，你降罚于我，莫非就因为我把好端端的钱糟蹋在这些无用之物上？这些钱若是放出去生利，早翻上三倍了！我是信得过我女儿的。今天天蒙蒙亮，我头一件事就是热切地祈求皮拉尔圣母，保佑我躲过这场炮轰。我安安稳稳地推开窗，看看天气如何。士兵先生，你设身处地替我想想，看见那边的阳台上立着两个男人——两个男人呐，先生——你会多么吃惊、多么痛心！我到这会儿还看得见他们！有一个正搂着我的女儿。两个都穿着军装。天光尚暗，我看不清他们的脸。我慌忙离开我的房间；可等我下到园子里，那两个已经到了街上。女儿见自己的轻浮行藏败露，顿时哑口无言。她从我脸上看出这等下作行径激起的我心头怒火，便扑通跪倒在我跟前，求我饶恕。『贱货！』我怒喝道，『你不是我的女儿！你不是这个从来没亏待过任何人的正派人的女儿。疯丫头，不要脸的东西，你不是我的女儿！给我滚出去！两个男人，两个男人夜里在我的宅子里，跟你在一处！你莫不是在给那两个男人行方便，教他们来抢我？你莫不是把这宅子指给他们看过了——这里头一千样值钱物件，样样都小得能揣进衣袋？你死有余辜。要是——没错——我没看走眼，那两个男人是带了东西走的。两个男人，两个相好的！夜里接待他们，还在我的宅子里，玷辱你的父亲，冒犯上帝。我在自己房里望见你屋里亮着灯，还当你醒着、在忙活计。你这小可怜虫，你在园子里的时候，你屋里那盏灯白白点着，空烧着灯油。你这个下贱女人！』啊，士兵先生，我实在按捺不住心头的怒火。我揪住她的胳膊，把她往外拖，要把她扔出门去。盛怒之下，我不知道自己干了什么。那可怜的姑娘求我饶恕，说：『我爱他，父亲，我不能不认，我爱他。』这一下我的火气反倒加倍地旺，我嚷道：『我给你吃了十九年的饭，养着你招贼进宅，这饭该受诅咒！你出世的那个时辰该受诅咒，还有一七九一年（』91）二月三日我们裹你的那些襁褓，也该受诅咒！宁可天塌下来，宁可皮拉尔圣母松开手放我走，我也决不再做你的父亲，你也决不再是我疼到心坎里的玛丽基亚！』」
+
+「先生，我话音刚落，就仿佛整个天穹四分五裂，坍到了我的宅子上。那声响多可怕！一颗炸弹落在屋顶上，不出五分钟又落下两颗。我们跑进屋去；火焰正张着大口蔓延，塌落的屋顶眼看要把我们活埋在原地。我们十万火急地想抢出几件细软；可是不成。这座宅子——我在一七八七年（』87）几乎是白捡似地买下的这座宅子，只因一个欠我五千里亚尔本钱、利钱又滚出一万三千里亚尔的债务人被取消了赎权，它才落到我手里——这座宅子简直酥成了碎片。那边一块木板塌下来；那边一块窗玻璃蹦了出去；那一边的墙也轰然迸裂。猫声嘶力竭地嚎，我们逃出房门的时候，堂娜·格韦迪塔的爪子差点把我的脸抓破。我壮着胆子摸回自己房里，想抢出几张家里的字据，险些把命送了。」
 
 ===Original===
 Candiola’s distress and moral suffering made it seem as if he had a nervous disorder. It was plain to be seen that terror and grief had completely upset him. His talkativeness was not of the sort that soothes the soul, it was a nervous overflow; and although he appeared to talk with me, he was in reality addressing himself to invisible beings. To judge by his gestures, they talked to him in turn. He went on talking, and answering questions which his imaginary interlocutors were asking him.
@@ -2431,18 +2553,20 @@ Candiola’s distress and moral suffering made it seem as if he had a nervous di
 
 “Then, Señor Candiola,” I said, taking him resolutely by the arm to lead him away, “if your treasures are safe, what is the good of staying here to watch them? Let us go!”
 ===Chinese===
+
 坎迪奥拉的哀恸与精神上的苦刑，瞧上去竟像得了一场神经错乱之症。明明白白看得出，惊恐与悲伤已经把他整个人击垮了。他的滔滔不绝，不是那种能宽慰心灵的多话，而是一种神经质的宣泄；他表面上像在同我说话，实际上是冲着一些看不见的存在絮叨。看他那手势，那些存在也在轮流答他的话呢。他不停口地说着，回答着他想象中的问话人向他提出的问题。
 
-“我说过了，这许多还抢救得出来的东西没起出来之前，我不离开这个地方。难道叫我把我的家业扔下不管？萨拉戈萨就没有官府了吗？若是有，就该派一两百名工匠到这儿来，清走这些瓦砾，起出些东西来。可是先生，对这么一个从来没害过任何人的倒霉老头，就没有一个人发点善心、动点怜悯吗？一个人一辈子为旁人鞠躬尽瘁，落到这般田地，竟没有一只友好的手伸出来拉他一把？没有，谁也不来；就是来，也是来瞧瞧废墟里能不能刨出钱来。哈，哈，哈！”他笑得像个疯子。“这才是跟他们开的一个天大玩笑呢。我一向是个谨慎人，围城一开始，我就把我那份省吃俭用的积蓄藏到了一个稳妥至极的地方，只有我一个人找得到。休想，贼骨头们！休想，骗子们！休想，自私鬼们！——你们一个里亚尔也休想找到，哪怕你们把每一块碎片都掀起来，把这宅子的废墟敲成齑粉，哪怕你们把里头的木头全削成牙签，把一切碾成粉末再过一遍筛！”
+「我说过了，这许多还抢救得出来的东西没起出来之前，我不离开这个地方。难道叫我把我的家业扔下不管？萨拉戈萨就没有官府了吗？若是有，就该派一两百名工匠到这儿来，清走这些瓦砾，起出些东西来。可是先生，对这么一个从来没害过任何人的倒霉老头，就没有一个人发点善心、动点怜悯吗？一个人一辈子为旁人鞠躬尽瘁，落到这般田地，竟没有一只友好的手伸出来拉他一把？没有，谁也不来；就是来，也是来瞧瞧废墟里能不能刨出钱来。哈，哈，哈！」他笑得像个疯子。「这才是跟他们开的一个天大玩笑呢。我一向是个谨慎人，围城一开始，我就把我那份省吃俭用的积蓄藏到了一个稳妥至极的地方，只有我一个人找得到。休想，贼骨头们！休想，骗子们！休想，自私鬼们！——你们一个里亚尔也休想找到，哪怕你们把每一块碎片都掀起来，把这宅子的废墟敲成齑粉，哪怕你们把里头的木头全削成牙签，把一切碾成粉末再过一遍筛！」
 
-“那么，坎迪奥拉先生，”我说着，断然抓住他的胳膊，要领他走，“既然您的财宝安然无恙，守在这儿看着它们又有何用？走吧！”
+「那么，坎迪奥拉先生，」我说着，断然抓住他的胳膊，要领他走，「既然您的财宝安然无恙，守在这儿看着它们又有何用？走吧！」
 
 ===Original===
 “Have you not understood me, you meddlesome fellow?” he cried, loosing his arm forcibly; “go to the devil, and leave me in peace! How do you suppose I am going to leave my house when the authorities of Saragossa have not sent a detachment of troops to guard it? Indeed! Do you suppose that my house is not full of valuable things? How can you think that I would go from here without taking them? You can see that this first story is unhurt? By removing this grating, it could be easily entered and everything taken away. If I tear myself from here for a single moment, the thieves will come, the refuse of the neighborhood, and woe to all my work and my savings then, to the furniture and utensils which represent forty years of hard work. Look on the table of my room, señor soldier, and you will find a copper dish which weighs no less than three pounds. That must be saved at any cost. If the authorities would send a company of engineers here, as it is their duty to do﻿—There is a table service in the cupboard in the dining-room which must remain intact. By entering carefully, propping up the roof, they could save it. Oh, yes, it is absolutely necessary to save that set. It is not merely that, señor. In a tin box are my receipts. I hope to save them. There is also a trunk where I keep two old coats and some shoes and three hats. All these things are down here on this story, and are not likely to be hurt. My daughter’s clothing is all irrecoverably lost. Her dresses, her jewelry, her handkerchiefs, her bottles of perfume would be worth a good sum of money if they were to be had now. How could it be that all this should be destroyed? My Lord, what trouble! It must be true that God wished to punish the sin of my daughter, and the bombs fell upon her bottles of perfume. I left my waistcoat upon the bed, and in the pocket there was a peseta and a half. And there are not even twenty men here yet with picks and spades. Just and merciful Heaven, what are the authorities of Saragossa thinking about! The double-wicked lamp will not be ruined. It is the best olive-oil burner in the world. We might find it over yonder, by lifting carefully the fragments of that corner room. Let them send workmen here, and see that they do it quickly. How can anyone expect me to leave this place? If I should go, or if I should sleep for a single instant, the thieves would come. Yes, they will come, and take away that piece of copper from Palma.”
 
 The obstinacy of the miser was so persistent that I resolved to go without him, leaving him given over to his delirious anxiety. Doña Guedita now arrived, walking hastily. She brought a pick and spade, and a little basket in which I saw some provisions.
 ===Chinese===
-“你还没听明白我的话吗，你这个爱管闲事的家伙？”他嚷着，猛地挣脱了胳膊；“见鬼去吧，让我清静清静！萨拉戈萨的官府连一小队看守宅子的兵都没派来，你还指望我就这么走了？想得倒美！你当我的宅子里没装满值钱东西？你怎么能想我人走了、东西却不带走？你没瞧见吗，这底层完好无损？拆掉这面铁栅，人家轻易就能钻进来，把东西搬运一空。我只要离开这儿一眨眼的工夫，贼就要来了，就是这一带的渣滓泼皮，到那时我毕生的操劳、我的积蓄就全完了，那些代表着四十年血汗的家具家什也全完了。士兵先生，去我房里的桌上瞧瞧，你会看到一只铜盘，分量绝不下三磅。那可是无论如何也要抢救出来的。官府要是肯派一队工兵来——这本是他们的分内之事——餐厅碗柜里还有一整套餐具，务必原封不动。只要小心进去，把屋顶支撑住，是能抢救出来的。噢，对，那套餐具非救出来不可。还不止这些呢，先生。一个白铁盒里装着我的字据，我指望把它们抢出来。还有一口箱子，里头收着我两件旧外套、几双鞋、三顶帽子。这些东西全在这底层，多半不致受损。我女儿的衣服可就一件也捞不回来了。她的裙子、首饰、手帕、一瓶瓶的香水，搁在眼下能值好大一笔钱呢。怎么竟会毁得这样干净？主啊，真是遭难！想必是上帝要罚我女儿的罪，炸弹才偏偏落在她那些香水瓶上。我把背心撂在床上了，口袋里还有一枚半比塞塔。可这儿到现在连二十个拿镐扛锹的人都还没有。公道仁慈的上天哪，萨拉戈萨的官府究竟在想些什么！那盏双芯灯该不至于毁掉，那是天底下烧橄榄油的头一等好灯。到那边去，小心掀起那间角屋的碎砖烂瓦，兴许还找得着它。叫他们派工匠来，还要快。你们怎么能指望我离开这个地方？我若是走了，或是打一个盹的工夫，贼就要来了。是的，他们要来的，要把那件帕尔马来的铜器拿走的。”
+
+「你还没听明白我的话吗，你这个爱管闲事的家伙？」他嚷着，猛地挣脱了胳膊；「见鬼去吧，让我清静清静！萨拉戈萨的官府连一小队看守宅子的兵都没派来，你还指望我就这么走了？想得倒美！你当我的宅子里没装满值钱东西？你怎么能想我人走了、东西却不带走？你没瞧见吗，这底层完好无损？拆掉这面铁栅，人家轻易就能钻进来，把东西搬运一空。我只要离开这儿一眨眼的工夫，贼就要来了，就是这一带的渣滓泼皮，到那时我毕生的操劳、我的积蓄就全完了，那些代表着四十年血汗的家具家什也全完了。士兵先生，去我房里的桌上瞧瞧，你会看到一只铜盘，分量绝不下三磅。那可是无论如何也要抢救出来的。官府要是肯派一队工兵来——这本是他们的分内之事——餐厅碗柜里还有一整套餐具，务必原封不动。只要小心进去，把屋顶支撑住，是能抢救出来的。噢，对，那套餐具非救出来不可。还不止这些呢，先生。一个白铁盒里装着我的字据，我指望把它们抢出来。还有一口箱子，里头收着我两件旧外套、几双鞋、三顶帽子。这些东西全在这底层，多半不致受损。我女儿的衣服可就一件也捞不回来了。她的裙子、首饰、手帕、一瓶瓶的香水，搁在眼下能值好大一笔钱呢。怎么竟会毁得这样干净？主啊，真是遭难！想必是上帝要罚我女儿的罪，炸弹才偏偏落在她那些香水瓶上。我把背心撂在床上了，口袋里还有一枚半比塞塔。可这儿到现在连二十个拿镐扛锹的人都还没有。公道仁慈的上天哪，萨拉戈萨的官府究竟在想些什么！那盏双芯灯该不至于毁掉，那是天底下烧橄榄油的头一等好灯。到那边去，小心掀起那间角屋的碎砖烂瓦，兴许还找得着它。叫他们派工匠来，还要快。你们怎么能指望我离开这个地方？我若是走了，或是打一个盹的工夫，贼就要来了。是的，他们要来的，要把那件帕尔马来的铜器拿走的。」
 
 这吝啬鬼犟得死心塌地，我只好决定不带他走，任他沉溺在那谵狂的焦灼里。这时堂娜·格韦迪塔急匆匆赶到了。她带来一把镐、一把锹，还有一只小篮子，我看见里面装着些吃食。
 
@@ -2457,13 +2581,14 @@ I was trying to interpret the signs of intelligence made me by the housekeeper, 
 
 There was certainly no hope of taking him with me to Las Tenerías to set poor Mariquilla’s mind at rest, and so, not being able to stay any longer, I went. Master and servant were working away with great vigor.
 ===Chinese===
-“先生，”她坐下时又累又喘，说道，“这是我侄儿给我的镐和锹。他们再也用不着了，因为再不会修什么工事了。这儿还有些半坏的葡萄干和几块面包皮。”老太太狼吞虎咽地吃了起来；坎迪奥拉却不，他看不上那面包，一把抓起了镐。他毅然决然地去撬那面铁栅，仿佛浑身猛然灌满了新的气力；一面埋头起劲地干，一面说道——
 
-“萨拉戈萨的官府不肯为我尽他们的本分，堂娜·格韦迪塔，那就咱们俩自己来，把活儿全干了！你拿锹，我刨的时候你就准备着清那些碎砖烂瓦。当心那些还在冒烟的房梁。当心钉子！”
+「先生，」她坐下时又累又喘，说道，「这是我侄儿给我的镐和锹。他们再也用不着了，因为再不会修什么工事了。这儿还有些半坏的葡萄干和几块面包皮。」老太太狼吞虎咽地吃了起来；坎迪奥拉却不，他看不上那面包，一把抓起了镐。他毅然决然地去撬那面铁栅，仿佛浑身猛然灌满了新的气力；一面埋头起劲地干，一面说道——
+
+「萨拉戈萨的官府不肯为我尽他们的本分，堂娜·格韦迪塔，那就咱们俩自己来，把活儿全干了！你拿锹，我刨的时候你就准备着清那些碎砖烂瓦。当心那些还在冒烟的房梁。当心钉子！」
 
 我正捉摸着那位管家婆向我递的眼色是什么意思，他却转过身来，冲着我说——
 
-“见你的鬼去吧！你在我宅子里有什么事？滚出去！我们看透你了——你是来瞧能不能顺手捡点什么的。这儿什么都没有。全都烧光了。”
+「见你的鬼去吧！你在我宅子里有什么事？滚出去！我们看透你了——你是来瞧能不能顺手捡点什么的。这儿什么都没有。全都烧光了。」
 
 要带他同去特内里亚斯区、好让可怜的玛丽基亚安下心来，这指望显然是落空了；我既不能再多待，便走了。主仆二人正起劲地大干着。
 
@@ -2527,9 +2652,10 @@ During this fight we were in the houses about the Calle de Palomar, firing upon 
 In this way the convent of Las Mónicas passed into the hands of the French.
 
 ===Chinese===
+
 这场战斗进行的时候，我们正在帕洛马尔街一带的房屋里，朝奉命强攻修道院的法军分队射击。战斗尚未结束，我们便得知拉斯莫尼卡斯已再无守住的指望。同我们在一起的唐·何塞·德·蒙特里亚本人也亲口承认了这一点。
 
-“韦斯卡的义勇军打得不算差，”他说，“谁都知道他们是好样的。眼下咱们得赶紧着守右边这些房子。我看那边怕是一个人也不剩了。瞧，比利亚坎普一个人过去了。那不就是门迭塔（Mendieta）、保罗（Paul）、贝内迪克托（Benedicto）和奥利瓦（Oliva）吗？走吧。我看那地方当真一个人也不剩了。”
+「韦斯卡的义勇军打得不算差，」他说，「谁都知道他们是好样的。眼下咱们得赶紧着守右边这些房子。我看那边怕是一个人也不剩了。瞧，比利亚坎普一个人过去了。那不就是门迭塔（Mendieta）、保罗（Paul）、贝内迪克托（Benedicto）和奥利瓦（Oliva）吗？走吧。我看那地方当真一个人也不剩了。」
 
 就这样，拉斯莫尼卡斯修道院落入了法军之手。
 
@@ -2542,11 +2668,12 @@ For this reason I cannot tell exactly on what day that took place which I am goi
 
 Hearing the muffled blows of the picks at various points, not knowing from what direction the attack might come, caused us some alarm. We went up into attics; we descended into cellars, and glued our ears to partition walls; we tried to learn the intentions of the enemy according to the direction of the blows. At last we noticed that the partition wall was being violently shaken near the very place where we were standing, and we waited fire in the doorway, after heaping up the furniture as a barricade. The French opened a hole, and presently began leaping over beams and broken fragments, showing an intention of driving us from the place. There were twenty of us, fewer of them, and they evidently did not expect to be received in such fashion, and retreated, returning soon with such reinforcement that we were in great danger, and obliged to retire, leaving five comrades behind the furniture, two of them dead. In the narrow passage we ran against a stairway up which we hurried without knowing where we were going, and presently found ourselves in a garret﻿—an admirable position for defence. The stairway was narrow, however, and the Frenchmen who tried to come up it died inevitably. So we remained for some time, prolonging the resistance, and encouraging one another with huzzas and shouts, when the partition at our backs began to resound with loud blows, and we saw immediately that the French, by opening an entrance through there, would catch us between two fires without means of escape. We were now thirteen, as two had fallen in the garret, severely wounded. Tío Garcés, who was in command, shouted furiously: “By heaven, the dogs shall not catch us! There’s a skylight in the roof. Let us go up through it to the tiles of the roof. Go on firing at whoever comes up to try and cut through it! The rest of you enlarge the hole. Away with fear, and viva the Virgin del Pilar!”
 ===Chinese===
+
 我的故事讲到此处，倘若我叙述的事情在日期上不够确切，还请读者见谅。在这段从 1 月 27 日延续到次月中旬的恐怖日子里，接连发生的事件在我脑海里如此混乱、如此纠缠、如此连成一片，以至我分不清白天与黑夜，有些场合，我竟说不准记忆里的某些小仗究竟是不是在大白天打的。在我看来，一切都发生在同一个漫长的白昼、或是一场无尽的长夜里，那时的时间已不按寻常的分段来计量了。许多感觉与印象在我的记忆里连缀成一幅巨大的图景，其中除了事件自身划出的界线——这一刻更大的惊惶、那一刻莫名的恐慌或狂怒——再没有别的分界。
 
 为此，我说不准现在要讲的这件事究竟落在哪一天；但如果没有记错，那是在拉斯莫尼卡斯之战以后的某一天，依我看，大约在 1 月 30 日到 2 月 2 日之间。我们据守着帕博斯特雷街的一座房子，法军就在紧邻的那座房子里，正设法从街区内部打通过去，直抵克马达门。那里头一刻不停的大动干戈，世间再没有可比的。随便哪种战争、开阔野战中最血腥的会战、围攻一座城池、街垒上的厮杀，都比不上卧房大军与客厅大军之间、占据这一层楼的部队与据守上一层楼的部队之间那连绵不断的交锋。
 
-四处听得到十字镐闷哑的敲凿声，又不知进攻会从哪个方向来，我们心里不免惊惶。我们上阁楼、下地窖，把耳朵紧贴在隔墙上，想凭敲凿的方向揣度敌人的意图。终于，我们察觉到就在立足处的近旁，隔墙正被猛烈震摇，便把家具堆起来充作街垒，守在门口严阵以待。法军凿开一个洞，转眼间就翻过梁木和断砖碎瓦跳将过来，摆出一副要把我们逐出此地的架势。我们有二十个人，他们人少，显然没料到会受这样的接待，便退了下去；但不多时又带着大队增援杀回来，弄得我们险象环生，只得退走，把五名伙伴丢在家具后面，其中两个已经阵亡。在狭窄的过道里，我们撞见一段楼梯，便急急往上爬，也不知去处，转眼发现自己置身一间阁楼——一处防守的绝妙地势。只是楼梯很窄，法军想冲上来的都必死无疑。我们就这样支撑了一阵，把抵抗拖延下去，彼此用欢呼与呐喊打气；这时背后的隔墙忽然响起重重的敲击声，我们立刻看出，法军只要从那边凿开一个入口，就会教我们腹背受敌、脱身无路。此刻我们只剩十三人，因为有两个已在阁楼里倒下，伤得很重。带队的加尔塞斯大叔怒吼道：“老天在上，绝不能让这群狗东西抓住咱们！屋顶上有天窗。咱们打那儿上去，上到屋顶的瓦上。谁想上来凿洞，就朝谁开枪！其余的人把洞口扩大。别怕，皮拉尔圣母万岁！”
+四处听得到十字镐闷哑的敲凿声，又不知进攻会从哪个方向来，我们心里不免惊惶。我们上阁楼、下地窖，把耳朵紧贴在隔墙上，想凭敲凿的方向揣度敌人的意图。终于，我们察觉到就在立足处的近旁，隔墙正被猛烈震摇，便把家具堆起来充作街垒，守在门口严阵以待。法军凿开一个洞，转眼间就翻过梁木和断砖碎瓦跳将过来，摆出一副要把我们逐出此地的架势。我们有二十个人，他们人少，显然没料到会受这样的接待，便退了下去；但不多时又带着大队增援杀回来，弄得我们险象环生，只得退走，把五名伙伴丢在家具后面，其中两个已经阵亡。在狭窄的过道里，我们撞见一段楼梯，便急急往上爬，也不知去处，转眼发现自己置身一间阁楼——一处防守的绝妙地势。只是楼梯很窄，法军想冲上来的都必死无疑。我们就这样支撑了一阵，把抵抗拖延下去，彼此用欢呼与呐喊打气；这时背后的隔墙忽然响起重重的敲击声，我们立刻看出，法军只要从那边凿开一个入口，就会教我们腹背受敌、脱身无路。此刻我们只剩十三人，因为有两个已在阁楼里倒下，伤得很重。带队的加尔塞斯大叔怒吼道：「老天在上，绝不能让这群狗东西抓住咱们！屋顶上有天窗。咱们打那儿上去，上到屋顶的瓦上。谁想上来凿洞，就朝谁开枪！其余的人把洞口扩大。别怕，皮拉尔圣母万岁！」
 
 ===Original===
 It was done as he commanded. This was to be a well-ordered retreat, according to the rules of war; and while part of our army was preventing the onward march of the enemy, the rest were occupied in facilitating the retreat. This able plan was put into execution with feverish activity, and very soon the hole of escape was large enough for three men to pass through at once, without the French gaining a single step during the time that we were employed in this way. We quickly got out on the roof. We were now nine. Three had been left in the garret, and another was wounded in trying to get out, falling still alive, into the hands of the enemy. On finding ourselves outside, we leaped for joy. We cast a glance over the roofs of the quarter, and saw at a distance the batteries of the French. We advanced on all fours for a good distance, exploring the lay of the land, leaving two sentinels in the gap to pop off a gun at anyone who should seek to slip up by them. We had not gone twenty paces when we heard a great noise of voices and laughter which seemed to us to be French. And so it was; from a broad balcony those rascals were looking at us and laughing. They were not slow in firing upon us, but protected behind the chimneys, the angles and corners which the roof afforded, we answered them shot for shot, and replied to their oaths and exclamations by a thousand other invectives with which the lively imagination of Tío Garcés inspired us. At last we retreated, jumping to the roof of the next house. We believed it to be in the hands of our own men, and we entered by the window of a little upper room, supposing that the descent from there to the street would be easy, and that there we should be reinforced for the conclusion of the adventure that had carried us through passages, up stairways, through garrets, and over roofs. But we had scarcely set foot there, when we heard in the apartment below us the sound of many blows on the wall.
@@ -2560,11 +2687,12 @@ It was done as he commanded. This was to be a well-ordered retreat, according to
 
 We passed on into another garret, and found our way to a ladder leading down to a large interior room, from whose doorway came the lively sound of voices, chiefly those of women. The noise of the fight seemed much further off, and we decided it must be at some distance. So we dropped down the ladder and found ourselves in a large room filled with old men, women, and children who had all sought refuge here. Many, lying upon rude mattresses, showed in their faces traces of the terrible epidemic, and one lifeless body lay on the floor, breath evidently having left it but a few moments before. Some were wounded, suffering cruelly and groaning unrestrainedly; two or three old women were weeping and praying. Occasionally voices were heard begging, “Water, water!” From where we entered, I saw Candiola at the end of the room, carefully depositing in a corner a quantity of clothes and kitchen utensils and crockery. With an angry gesture he drove away the curious children who wished to look over and handle the poor stuff. Anxious, eager only to heap together and guard his treasures without losing a fragment, he was saying﻿—
 ===Chinese===
-“他们正在里面砸呢，”加尔塞斯大叔说。转瞬间，被我们甩在隔壁房子里的那伙法军已经窜到这一座里，在这里遇上了他们的同伙。
 
-“*Cuerno! Recuerno!*（见鬼！真是见鬼！）快离开这儿！底下全都是他们的人。”
+「他们正在里面砸呢，」加尔塞斯大叔说。转瞬间，被我们甩在隔壁房子里的那伙法军已经窜到这一座里，在这里遇上了他们的同伙。
 
-我们又走进另一间阁楼，寻见一架梯子，通到底下一间宽大的里屋，门口传来嘈杂的人声，多半是女人的声音。厮杀声似乎远得多了，我们断定战斗必在远处。于是我们顺梯而下，发现自己置身一间大屋，满屋都是到这儿避难的老汉、妇女和孩子。许多人躺在简陋的草垫上，脸上带着那场可怕时疫的痕迹；地上躺着一具没了气息的尸体，显然断气才不过片刻。有些人负了伤，痛苦万分，毫无顾忌地呻吟着；两三个老妇人在哭泣、祈祷。不时听得有人哀告：“水，水！”从我进来的地方望去，我看见坎迪奥拉在屋子那头，正小心翼翼地把一批衣裳、厨房用具和陶器安置到一个角落里。他怒气冲冲地做着手势，赶开那些好奇的、想凑上来翻看摆弄这些破烂的孩子。他焦灼不安，一心只想把他的财宝堆拢来、看守住，一件也不能少，嘴里正说着——
+「*Cuerno! Recuerno!*（见鬼！真是见鬼！）快离开这儿！底下全都是他们的人。」
+
+我们又走进另一间阁楼，寻见一架梯子，通到底下一间宽大的里屋，门口传来嘈杂的人声，多半是女人的声音。厮杀声似乎远得多了，我们断定战斗必在远处。于是我们顺梯而下，发现自己置身一间大屋，满屋都是到这儿避难的老汉、妇女和孩子。许多人躺在简陋的草垫上，脸上带着那场可怕时疫的痕迹；地上躺着一具没了气息的尸体，显然断气才不过片刻。有些人负了伤，痛苦万分，毫无顾忌地呻吟着；两三个老妇人在哭泣、祈祷。不时听得有人哀告：「水，水！」从我进来的地方望去，我看见坎迪奥拉在屋子那头，正小心翼翼地把一批衣裳、厨房用具和陶器安置到一个角落里。他怒气冲冲地做着手势，赶开那些好奇的、想凑上来翻看摆弄这些破烂的孩子。他焦灼不安，一心只想把他的财宝堆拢来、看守住，一件也不能少，嘴里正说着——
 
 ===Original===
 “I have already lost two cups. And I have no doubt whatever as to what has become of them. Some one of these people has taken them. There is no security anywhere; there are no authorities to guarantee to a citizen the possession of his property. Out of here, you unmannerly boys! Oh, we are hard pushed! Cursed be the bombs and the one who invented them! Soldiers, you have come in good time. Can you not have two sentinels placed here for me to guard these treasures which I have been able to save only with great trouble?”
@@ -2575,13 +2703,14 @@ My comrades laughed at such pretension, as may readily be believed. We were just
 
 “He is down there,” she replied in tremulous tones. “They are fighting below. We who took refuge in this house have been apportioned to different rooms. My father came this morning with Doña Guedita. Augustine brought us something to eat, and put us in a room where there was a mattress. Suddenly we heard blows on the partition walls. The French were coming. The troops entered, and made us leave, carrying the sick and wounded to an upper room. They shut us all in, and then the walls were broken through. The French met the Spaniards then, and began real fighting. Yes, Augustine is below.”
 ===Chinese===
-“我已经丢了两只杯子。它们落到哪儿去了，我心里一清二楚：这些人里有谁顺手牵羊拿走了。如今哪儿都没有保障；再没有官府来保障一个公民的财产了。滚开，你们这些没规矩的小崽子！唉，我们这是被逼到什么地步了！可咒的炸弹，可咒的发明炸弹的人！士兵们，你们来得正是时候。就不能给我派两名哨兵守在这儿，看住这些我千辛万苦才抢出来的宝贝吗？”
+
+「我已经丢了两只杯子。它们落到哪儿去了，我心里一清二楚：这些人里有谁顺手牵羊拿走了。如今哪儿都没有保障；再没有官府来保障一个公民的财产了。滚开，你们这些没规矩的小崽子！唉，我们这是被逼到什么地步了！可咒的炸弹，可咒的发明炸弹的人！士兵们，你们来得正是时候。就不能给我派两名哨兵守在这儿，看住这些我千辛万苦才抢出来的宝贝吗？」
 
 不难想见，伙伴们对这份妄想哄然大笑。我们正要走，我却看见了玛丽基亚。这可怜的姑娘由于缺少睡眠、哭泣太多、警报不断，憔悴得叫人心疼。但她眉间的愁绪、她眼睛里流露的心事，反而给她那张美丽的脸庞平添了几分温婉。她看见了我，立刻急切地迎上来，示意有话要对我说。
 
-“奥古斯丁呢？”我问她。
+「奥古斯丁呢？」我问她。
 
-“他在下面，”她声音发颤地答道，“下面正在打。我们这些到这房子里避难的人，被分派到各个房间里。今天早晨，我父亲同堂娜·格韦迪塔一块儿来了。奥古斯丁给我们送来一些吃的，把我们安置在一间有草垫的屋里。忽然我们听见隔墙上响起敲凿声。法军来了。队伍进了屋，叫我们离开，一面把病人和伤员搬到楼上一间屋里。他们把我们全关在里面，随后墙壁就被凿穿了。法军同西班牙人撞在一处，真刀真枪地干了起来。是的，奥古斯丁在下面。”
+「他在下面，」她声音发颤地答道，「下面正在打。我们这些到这房子里避难的人，被分派到各个房间里。今天早晨，我父亲同堂娜·格韦迪塔一块儿来了。奥古斯丁给我们送来一些吃的，把我们安置在一间有草垫的屋里。忽然我们听见隔墙上响起敲凿声。法军来了。队伍进了屋，叫我们离开，一面把病人和伤员搬到楼上一间屋里。他们把我们全关在里面，随后墙壁就被凿穿了。法军同西班牙人撞在一处，真刀真枪地干了起来。是的，奥古斯丁在下面。」
 
 ===Original===
 She was saying this when Manuela Sancho came, carrying two pitchers of water for the wounded. The poor wretches threw themselves from their beds, disputing even to blows over the water.
@@ -2592,13 +2721,14 @@ Mariquilla turned pale with the horror of it.
 
 “I am thirsty,” she said to me.
 ===Chinese===
+
 她正说着，玛努埃拉·桑乔来了，提着两罐给伤员的水。那些可怜人从铺上扑过来，为着水甚至动手争抢。
 
-“别挤，别抢，先生们！”玛努埃拉笑着说，“水够大家喝的。我们这边正在赢。把法军从卧室里赶出去费了点力气，如今大厅他们已占去一半，剩下那一半还在争夺。他们连一间厨房、一道楼梯也不肯留给我们。整个地方都堆满了死人。”
+「别挤，别抢，先生们！」玛努埃拉笑着说，「水够大家喝的。我们这边正在赢。把法军从卧室里赶出去费了点力气，如今大厅他们已占去一半，剩下那一半还在争夺。他们连一间厨房、一道楼梯也不肯留给我们。整个地方都堆满了死人。」
 
 玛丽基亚听得面无人色。
 
-“我渴，”她对我说。
+「我渴，」她对我说。
 
 ===Original===
 I immediately tried to get some water for her from Manuela; but as the last glass she had was in use, quenching soldiers’ thirst, as she went from mouth to mouth with it, I took, in order to lose no time, one of the cups which Candiola had in his pile.
@@ -2609,11 +2739,12 @@ I immediately tried to get some water for her from Manuela; but as the last glas
 
 The miser did not reply, but did not oppose my giving his daughter a drink. After her thirst was quenched, a wounded soldier reached out his hands eagerly for the cup, and, lo! it began to go the rounds also, passing from mouth to mouth. When I went to wait upon my comrades, Don Jerónimo followed me with his eyes, and watched with bad grace the forced loan that was so slow in returning to his hands.
 ===Chinese===
+
 我立刻想从玛努埃拉那里给她弄点水；可她手头最后一杯水正派着用场，正从一张嘴传到一张嘴给士兵们解渴，我为了不耽搁工夫，便从坎迪奥拉那堆东西里拿了一只杯子。
 
-“喂，你这个多管闲事的，”他朝我挥着拳头说，“把那只杯子留在这儿。”
+「喂，你这个多管闲事的，」他朝我挥着拳头说，「把那只杯子留在这儿。」
 
-“我拿去是给小姐倒水喝的，”我愤然答道，“这些东西就那么金贵吗，坎迪奥拉先生？”
+「我拿去是给小姐倒水喝的，」我愤然答道，「这些东西就那么金贵吗，坎迪奥拉先生？」
 
 这吝啬鬼没有回答，也没有拦阻我给他的女儿水喝。她解了渴，一名伤兵又急切地朝那只杯子伸出双手，于是瞧啊！它也开始了巡回，从一张嘴传到另一张嘴。我走开去照看伙伴们时，唐·赫罗尼莫的眼睛一路跟着我，老大不情愿地盯着这笔迟迟不回到他手里的强行借贷。
 
@@ -2650,11 +2781,12 @@ I do not know whether I have said that next to the Convent de las Mónicas was t
 
 “Yes, indeed, the general says so; Señor de Araceli is first sergeant, and Señor de Pirli is second sergeant. We have worked hard enough for it. It’s a good thing we have enough of our bodies left to hang the epaulets on. I heard that Augustine Montoria has been made a lieutenant for his gallantry inside the houses. Yesterday, at nightfall, the battalion of Las Peñas de San Pedro was reduced to four sergeants, a lieutenant, a captain, and two hundred men.”
 ===Chinese===
-“既然咱们没福气待在拉斯莫尼卡斯，”皮尔利对我说，“那今天咱们就领个乐子，来誓死守卫圣奥古斯丁的这四面墙。埃斯特雷马杜拉人（Estremadurans）守它人手不够，我们也都奉命调了进去。再说军衔吧，阿拉塞利老兄，咱们这两位年轻绅士升了中士，是真的吗？”
 
-“这事我一无所知，皮尔利老兄，”我答道；我确实不知自己已高升到中士这等级阶梯的高位上去了。
+「既然咱们没福气待在拉斯莫尼卡斯，」皮尔利对我说，「那今天咱们就领个乐子，来誓死守卫圣奥古斯丁的这四面墙。埃斯特雷马杜拉人（Estremadurans）守它人手不够，我们也都奉命调了进去。再说军衔吧，阿拉塞利老兄，咱们这两位年轻绅士升了中士，是真的吗？」
 
-“一点不假，是将军说的；阿拉塞利先生荣任一等中士，皮尔利先生荣任二等中士。这衔头咱们挣得够苦了。好在咱们身上剩下的肉还够挂肩章。我听说奥古斯丁·蒙特里亚因为在房子里作战英勇，已经升了中尉。昨天日落时分，圣佩德罗岩营打得只剩四名中士、一名中尉、一名上尉和两百号人了。”
+「这事我一无所知，皮尔利老兄，」我答道；我确实不知自己已高升到中士这等级阶梯的高位上去了。
+
+「一点不假，是将军说的；阿拉塞利先生荣任一等中士，皮尔利先生荣任二等中士。这衔头咱们挣得够苦了。好在咱们身上剩下的肉还够挂肩章。我听说奥古斯丁·蒙特里亚因为在房子里作战英勇，已经升了中尉。昨天日落时分，圣佩德罗岩营打得只剩四名中士、一名中尉、一名上尉和两百号人了。」
 
 ===Original===
 “Let us see, friend Pirli, if we cannot earn two more promotions apiece today.”
@@ -2665,13 +2797,14 @@ I do not know whether I have said that next to the Convent de las Mónicas was t
 
 “Manuela Sancho gave me four sardines. I will divide them with you. How would you like a dozen of these roasted peas? Do you remember how wine tastes? I ask, because it is so many days since they have given us a drop. They will give us a spoonful when the battle of San Augustine is over. Here you are! It would be too bad if they should finish us off before we know what color the stuff is which they are going to pass around tonight. If they would follow my advice, they would give it to us before the fight, so that those who drop off would get a taste. But the committee of supplies has evidently said, ‘There is very little wine; if we give it out now there will scarcely be three drops to a man. We will wait until evening, and as it will be a miracle if a fourth part of those who defend San Augustine are alive then, there will be at least one swallow apiece for the rest.’ ”
 ===Chinese===
-“咱们瞧瞧吧，皮尔利老兄，今天能不能每人再挣两级。”
 
-“咱们要做的，就是保住自己这张皮别破了，”他答道，“韦斯卡营活下来的那几个兵，个个都想着要当将军了。号响了！你有什么吃的没有？”
+「咱们瞧瞧吧，皮尔利老兄，今天能不能每人再挣两级。」
 
-“没什么。”
+「咱们要做的，就是保住自己这张皮别破了，」他答道，「韦斯卡营活下来的那几个兵，个个都想着要当将军了。号响了！你有什么吃的没有？」
 
-“玛努埃拉·桑乔给了我四条沙丁鱼，我跟你对半分。来一打这烤豌豆怎么样？你还记得酒是什么味道吗？我这么问，是因为好多天没发给我们一滴了。等圣奥古斯丁之战打完，他们会赏我们一勺。给，拿好！要是他们还没让我们弄清楚今晚要发的那个玩意儿是什么颜色，就先把咱们结果了，那才叫冤呢。他们若肯听我的主意，就该在开打之前发给我们，这样掉脑袋的也好尝上一口。可补给议会显然是这么说的：‘酒很少；现在就发的话，每人怕是摊不到三滴。我们等到晚上再发，反正到时候，守圣奥古斯丁的人能活下四分之一就算奇迹，余下的人每人至少还能喝上一口。’”
+「没什么。」
+
+「玛努埃拉·桑乔给了我四条沙丁鱼，我跟你对半分。来一打这烤豌豆怎么样？你还记得酒是什么味道吗？我这么问，是因为好多天没发给我们一滴了。等圣奥古斯丁之战打完，他们会赏我们一勺。给，拿好！要是他们还没让我们弄清楚今晚要发的那个玩意儿是什么颜色，就先把咱们结果了，那才叫冤呢。他们若肯听我的主意，就该在开打之前发给我们，这样掉脑袋的也好尝上一口。可补给议会显然是这么说的：『酒很少；现在就发的话，每人怕是摊不到三滴。我们等到晚上再发，反正到时候，守圣奥古斯丁的人能活下四分之一就算奇迹，余下的人每人至少还能喝上一口。』」
 
 ===Original===
 He followed this criticism with a general discourse upon the scarcity of provisions. We did not have time to indulge ourselves much on that topic, for we had scarcely joined the Estremadura men at the monastery, when a loud report warned us to be on our guard; then a friar appeared, shouting﻿—
@@ -2680,9 +2813,10 @@ He followed this criticism with a general discourse upon the scarcity of provisi
 
 We marched serenely into the church.
 ===Chinese===
+
 发完这通批评，他又就给养匮乏的问题发了一通泛论。我们来不及在这个题目上多所盘桓，因为刚刚在修道院里同埃斯特雷马杜拉人会合，一声巨响便警告我们警惕；随即一个修士出现了，高喊着——
 
-“我的孩子们，他们把朝拉斯莫尼卡斯那一面的中间几道墙炸倒了，人已经进楼了！快到教堂去。圣器室想必已被他们占了去；但那不要紧。你们只要赶得及时，正殿、各小堂和唱诗席便都是你们的。皮拉尔至圣圣母万岁，埃斯特雷马杜拉营万岁！”
+「我的孩子们，他们把朝拉斯莫尼卡斯那一面的中间几道墙炸倒了，人已经进楼了！快到教堂去。圣器室想必已被他们占了去；但那不要紧。你们只要赶得及时，正殿、各小堂和唱诗席便都是你们的。皮拉尔至圣圣母万岁，埃斯特雷马杜拉营万岁！」
 
 我们从容不迫地开进了教堂。
 
@@ -2696,9 +2830,10 @@ The good fathers encouraged us with their exhortations, and some of them, mingli
 We reached the church; but the French, who had preceded us by the sacristy, already occupied the high altar. I had never before seen a churrigueresque altar all covered with sculptures and garlands of gold, serving as a breastwork for infantry; nor had I ever seen niches which served as the lodging places of a thousand carved saints vomiting forth fire. I had never seen the rays of gilded wood which shed their changeless light from pasteboard clouds peopled by little angels, confused with gun-flashes; nor behind the feet of Christ, and back of the golden halo of the Virgin Mary, the avenging eyes of soldiers taking death-dealing aim.
 
 ===Chinese===
+
 善良的神父们以劝勉之辞激励着我们，其中几位还穿插到队列中最危险的地方，对我们说道——
 
-“我的孩子们，不要气馁。我们早料到会有这一天，存下了一批数量适中的口粮，酒也备下了。给这帮匪兵狠狠地多喂火药！勇敢些，亲爱的孩子们！不要怕敌人的铅弹。你们瞪上一眼，比他们放一排铅弹杀伤的还要多。前进，我的孩子们！皮拉尔至圣圣母与你们同在。危险当前不要畏缩；沉着地面对敌人，在战场的硝烟云雾之中，你们会看见天主之母的神圣形影。西班牙万岁，费尔南多七世万岁！”
+「我的孩子们，不要气馁。我们早料到会有这一天，存下了一批数量适中的口粮，酒也备下了。给这帮匪兵狠狠地多喂火药！勇敢些，亲爱的孩子们！不要怕敌人的铅弹。你们瞪上一眼，比他们放一排铅弹杀伤的还要多。前进，我的孩子们！皮拉尔至圣圣母与你们同在。危险当前不要畏缩；沉着地面对敌人，在战场的硝烟云雾之中，你们会看见天主之母的神圣形影。西班牙万岁，费尔南多七世万岁！」
 
 我们赶到了教堂；可是法军已经抢在我们前头，从圣器室过来占据了主祭坛。我从未见过一座丘里格拉式（churrigueresque）的祭坛——周身覆满雕塑和金色的花环——竟被充作步兵的胸墙；也从未见过那些壁龛——千百尊雕刻圣徒的安身之所——竟向外喷吐着火焰。我从未见过一束束镀金木雕的光芒从纸板做的云朵间洒下恒定不变的光辉，云朵上布满小小的天使，如今与枪口的火光混作一片；也从未见过，在基督圣足的背后、在圣母玛利亚金色光轮的后方，竟藏着士兵们复仇的眼睛，正在作致命的瞄准。
 
@@ -2708,9 +2843,10 @@ It is well to say that the high altar of San Augustine was an enormous one, fill
 Well, the French rapidly gained possession of the *camarín* of the Virgin, and the narrow passages I have spoken of. When we arrived, from behind each saint, in every niche, gleamed a gun barrel. Established thus behind the altar, and advancing slowly forward, they were preparing to take all of this upper part of the church.
 
 ===Chinese===
+
 应当交代一句：圣奥古斯丁的主祭坛是一件庞然大物，满是镀金的木雕，同你在西班牙任何一座教堂里见过的那些相仿。它从地面直抵上方的拱顶，从这面墙横贯到那面墙，一层又一层地铺陈着天国的各品圣众。最高处，血迹斑斑的基督在十字架上张开双臂；下方，祭坛上，一座小小的圣龛供奉着圣体的标志。整座祭坛虽然依托地面和墙壁支撑，内里却辟有一条条小小的掩蔽道，专供那个圣徒共和国的种种特别差事之用；教堂司事顺着它们可以从圣器室一路登上来，为圣母更衣，给最高处的十字架点上蜡烛，或是拂去圣像古旧衣饰和彩绘木料上积了几个世纪的尘埃。
 
-且说法军很快夺取了圣母的更衣室（*camarín*），连同我方才说起的那几条狭窄通道。我们赶到时，每一尊圣像背后、每一座壁龛里，都有枪管在闪光。
+且说法军很快夺取了圣母的更衣室（*camarín*），连同我方才说起的那几条狭窄通道。我们赶到时，每一尊圣像背后、每一座壁龛里，都有枪管在闪光。他们就这样在祭坛后头站稳了脚，缓缓向前推进，准备夺取教堂的整个上部。
 
 ===Original===
 We were not entirely unprotected; and in order to defend ourselves from the altarpiece, we occupied the confessionals, the altars of the chapels, and the galleries. Those of us who were most exposed were in the central nave; and while the more daring advanced resolutely towards the altar, others of us took positions in the lower choir; and from behind the chorister’s desk, from behind chairs and benches which we piled up against the choir-screen, we tried to dislodge the French nation from its possession of the high altar.
@@ -2740,11 +2876,12 @@ The captain of our company remained lifeless also upon the pavement. We retired 
 These exhortations decided us to leave the church. Some of the Estremadura men remained in the choir, exchanging shots with the French, who now filled the nave. The friars only half-fulfilled their promise of giving us something for which to sing “Gaudeamus.” As a recompense for having defended their church to the last extreme, they were giving us some bits of jerked beef and dry bread, without our seeing or smelling the wine anywhere, in spite of our straining our eyes and our nostrils. But to explain this, they said that the French, occupying all the upper part, had possession of all the principal storehouse of provisions. Lamenting this, they tried to console us with praises of our good behavior.
 
 ===Chinese===
+
 我们连的上尉也倒在铺石的地面上，没了气息。我们乱糟糟地退到彼此分隔的各个据点，不知道该由谁来指挥我们。说实话，当时唯一可能有的组织，就是各人各自出头，或两三人一伙地自行其是，谁也不再想到连队和军阶。人人都服从一个共同的意志，对这场搏斗时时刻刻所要求的粗浅战法，表现出一种令人惊叹的本能的通晓。正是这种本能的直觉使我们明白：打从退进右边小堂的那一刻起，我们就已经败了；在如今占据教堂的大股法军面前还要死守教堂，纯属莽撞。我们有些士兵认为，应当用长凳、圣像和一座旧祭坛后屏的木料——这些东西都容易砸碎——在我们小堂的拱门处筑起一道街垒，抵抗到最后；可是两位奥古斯丁会的神父拦阻了这番无谓的努力。
 
-“我的孩子们，别再费心把这场抵抗拖下去了，那只会把你们毁掉，对我方没有一点好处，”其中一位说道，“法军此刻正从阿尔卡达斯街（Calle de las Arcadas）攻打。赶快到那边去，看看能不能骚扰他们；但不要以为，你们守得住这座已被这帮野蛮人玷污的教堂。”
+「我的孩子们，别再费心把这场抵抗拖下去了，那只会把你们毁掉，对我方没有一点好处，」其中一位说道，「法军此刻正从阿尔卡达斯街（Calle de las Arcadas）攻打。赶快到那边去，看看能不能骚扰他们；但不要以为，你们守得住这座已被这帮野蛮人玷污的教堂。」
 
-这番劝导使我们决意撤出教堂。一些埃斯特雷马杜拉人留在唱诗席，同挤满中殿的法军对射。修士们先前许诺给我们一些值得为之唱一曲“Gaudeamus”（让我们欢乐吧）的东西，如今只兑现了一半：作为我们把他们的教堂守到最后一刻的报偿，他们端出来的是几小块肉干和干面包；任凭我们睁大眼睛、张大鼻孔，也哪儿都看不见酒、闻不到酒。为了解释这一层，他们说，法军占领了整个上层，把主要的存粮仓库全都攥在了手里。修士们为此痛惜不已，又竭力夸赞我们的出色表现，想以此安慰我们。
+这番劝导使我们决意撤出教堂。一些埃斯特雷马杜拉人留在唱诗席，同挤满中殿的法军对射。修士们先前许诺给我们一些值得为之唱一曲「Gaudeamus」（让我们欢乐吧）的东西，如今只兑现了一半：作为我们把他们的教堂守到最后一刻的报偿，他们端出来的是几小块肉干和干面包；任凭我们睁大眼睛、张大鼻孔，也哪儿都看不见酒、闻不到酒。为了解释这一层，他们说，法军占领了整个上层，把主要的存粮仓库全都攥在了手里。修士们为此痛惜不已，又竭力夸赞我们的出色表现，想以此安慰我们。
 
 ===Original===
 The failure of the wine made me remember the great Pirli. I happened to recollect that I had seen him at the beginning of the battle. I asked for him, but nobody could account for his disappearance. The French occupied the church, and also some of the upper part of the convent. In spite of our unfavorable position below, we were resolved to go on resisting; and we bore in mind the heroic conduct of the volunteers of Huesca, who defended Las Mónicas until they were buried beneath its ruins. We were maddened, and believed ourselves disgraced if we did not conquer. We were impelled to these desperate struggles by a hidden, irresistible force which I cannot explain except as the strong tension and spiritual exaltation springing from our aspirations towards the ideal.
@@ -2758,13 +2895,14 @@ We therefore left San Augustine. While we were passing through the street of the
 There was the glorious Pirli! Oh, Pirli, more happy than Tío Garcés, thou dost occupy a place in history!
 
 ===Chinese===
+
 酒既落了空，我想起了伟大的皮尔利。我恰巧记起，开战之初还见过他一面。我向人打听，可谁也说不清他是怎么失踪的。法军占着教堂，还占了修道院上层的几处。尽管我们在下层的处境不利，我们仍决意抵抗下去；我们记着韦斯卡义勇军的壮烈——他们坚守拉斯莫尼卡斯，直到被埋在它的废墟之下。我们都疯狂了，都觉得若不能打胜，便是奇耻大辱。驱使我们投入这些殊死搏杀的，是一股隐秘而不可抗拒的力量，我只能把它解释为：我们对理想的向往所迸发出的强大张力与精神的激扬。
 
 一道来自外面的命令止住了我们，这无疑是出于圣马尔奇将军那讲求实际的明智。
 
-命令里说：“修道院守不住了。与其白白牺牲人手而无益于全城，不如让大家都出去守卫帕博斯特雷街和克马达门正遭攻击的各处——敌人正竭力在那边推进，想夺取那些他们已被击退过多次的房屋。”
+命令里说：「修道院守不住了。与其白白牺牲人手而无益于全城，不如让大家都出去守卫帕博斯特雷街和克马达门正遭攻击的各处——敌人正竭力在那边推进，想夺取那些他们已被击退过多次的房屋。」
 
-于是我们撤出了圣奥古斯丁。途经与之同名的街——它与帕洛马尔街平行——时，我们看见有人正朝一小块空地上的法军投掷手榴弹，那空地就在这两条街中帕洛马尔街的近旁。是谁在塔上往外投这些家伙？要把这件事讲得简短些，也最雄辩些，且让我们翻开史册读一读：“有六至八名乡民据守塔中，自备口粮弹药，专事骚扰敌军。他们一连坚守数日，不肯投降。”
+于是我们撤出了圣奥古斯丁。途经与之同名的街——它与帕洛马尔街平行——时，我们看见有人正朝一小块空地上的法军投掷手榴弹，那空地就在这两条街中帕洛马尔街的近旁。是谁在塔上往外投这些家伙？要把这件事讲得简短些，也最雄辩些，且让我们翻开史册读一读：「有六至八名乡民据守塔中，自备口粮弹药，专事骚扰敌军。他们一连坚守数日，不肯投降。」
 
 那不正是光荣的皮尔利嘛！啊，皮尔利，你比加尔塞斯大叔更有福气，你竟在史册上占得了一个位置！
 
@@ -2778,11 +2916,12 @@ After a short time they took us to the Calle de Pabostre, and as the battle of t
 A dreadful day, whose frightful roar resounds ever in the ears of him who was present! Its remembrance pursues him, an unescaped nightmare, through his whole life. He who did not see these horrors, who did not hear the noise of that shouting, knows not with what expression the depths of the horrible may be uttered to human feeling. Do not tell me that you have seen the crater of a volcano in the most violent eruption; or a great tempest in the open ocean when the ship, tossed to heaven on a mountain of waterfalls, descends next to a giddy depth﻿—do not tell me you have seen these things, for they are nothing at all like the volcanoes and tempests of man when his passions urge him to out-rival the disorders in Nature.
 
 ===Chinese===
+
 编入埃斯特雷马杜拉营之后，我们取道帕洛马尔街开进拉马格达莱纳广场（Plaza de la Magdalena），从那里听得见克马达门街（Calle de Puerta Quemada）尽头传来的战斗轰鸣。如前所述，敌人力图夺取帕博斯特雷街，以便占据克马达门——那是一处紧要据点，占了它，他们便可纵炮扫射与之同名的那条街，直扫到拉马格达莱纳广场。圣奥古斯丁与拉斯莫尼卡斯既已在其手中，他们尽可循帕洛马尔街这条便道威胁那一处中枢要点，于是已自视为这片近郊城区的主人了。事实上，倘若圣奥古斯丁方面的法军得以推进到神学院的废墟，帕博斯特雷街方面的法军得以进抵克马达门，那么特内里亚斯区便再也无法同法军相争了。
 
 不多时，我们被调往帕博斯特雷街；此时房屋里外与街道之上的战斗已经浑然连成一片，我们便由洛斯别霍斯街（Calle de los Viejos）进入第一个街区。从我们所在那座房子的窗口望出去，除了硝烟什么也看不见，那里究竟进行到什么地步，几乎无从知晓。后来我才看清，那条街上每隔一段距离，便垒起一道道炮眼与堑壕，全用成堆的泥土、家具和瓦砾筑成。窗口喷吐出猛烈的火力；想起乞丐 Sursum Corda 的那句妙语，我可以说，我们的魂灵都化作了子弹。房屋之内，血如泉涌。法军的攻势凶猛骇人；而为了叫我方的抵抗不输这份凶猛，一座座钟楼不住地把人召唤上前。将军口授下一道道严令，惩办掉队者。修士们把别的教区的百姓聚拢起来，像牵着索链似的把他们朝前拽。一些英勇的妇女以身作则，端着枪直投到危险之中。
 
-可怕的一天啊！那骇人的轰响，永远萦回在亲历者的耳畔！对这一天的记忆追逐着他，像一场再也逃脱不掉的梦魇，纠缠他一生。没有见过这些恐怖、没有听过那片喊杀声的人，便不知道“恐怖”的深处还能以怎样的言辞向人类的心灵诉说。别对我说你见过火山最猛烈喷发时的火山口，或见过外洋上的大风暴——船只被抛上一座飞瀑堆成的高山、甩向半天，转瞬又坠向叫人目眩的深渊——别对我说你见过这些东西，因为它们同人间的火山与风暴毫无一点相像：那要等到人的激情驱策他去赛过大自然的狂暴失序之时。
+可怕的一天啊！那骇人的轰响，永远萦回在亲历者的耳畔！对这一天的记忆追逐着他，像一场再也逃脱不掉的梦魇，纠缠他一生。没有见过这些恐怖、没有听过那片喊杀声的人，便不知道「恐怖」的深处还能以怎样的言辞向人类的心灵诉说。别对我说你见过火山最猛烈喷发时的火山口，或见过外洋上的大风暴——船只被抛上一座飞瀑堆成的高山、甩向半天，转瞬又坠向叫人目眩的深渊——别对我说你见过这些东西，因为它们同人间的火山与风暴毫无一点相像：那要等到人的激情驱策他去赛过大自然的狂暴失序之时。
 
 ===Original===
 It was difficult to hold us back, and not being able to do much where we were, we descended to the street without noticing the officers who tried to hold us back. The combat had an irresistible attraction for us, and called us as the deep calls unto a man who looks down upon it from a cliff. I have never considered myself heroic; but it is certain that in those moments I did not fear death, nor did the sight of catastrophes terrify me. It is true that heroism, as a thing of the moment, and the direct child of inspiration, does not belong exclusively to the brave. That is the reason it is often found in women and cowards.
@@ -2820,11 +2959,12 @@ The officers held us back, calling﻿—
 “Courage, boys, stand firm! That is done to frighten us. We have plenty of powder, too, and we will open mines. Do you think this will give them an advantage? On the contrary, we shall see how they will defend themselves among a lot of fragments.”
 
 ===Chinese===
+
 第一座房子飞上天时，我们还安安静静待在隔壁一座里、待在街上。可当第二座以更响的声势塌下去时，溃退便大乱着开始了。想到那么多不幸的战友被抛上半空、或被埋进废墟——那些凭刀枪无法征服的汉子——我们只觉得自己太孱弱，斗不过这新出现的毁灭之力。我们仿佛觉得，其余所有的房子里、连同街上，都有一个个恐怖的火山口即将迸裂开来，把我们撕作千百块带血的碎片抛上天去。
 
 军官们拦住我们，喊道——
 
-“鼓起勇气来，小伙子们，站稳了！那是吓唬咱们的把戏。咱们的火药也足着呢，咱们也会挖坑道埋雷。你们以为这样就能让他们占到便宜吗？恰恰相反，咱们倒要瞧瞧，他们在一堆碎砖烂瓦之间怎么招架。”
+「鼓起勇气来，小伙子们，站稳了！那是吓唬咱们的把戏。咱们的火药也足着呢，咱们也会挖坑道埋雷。你们以为这样就能让他们占到便宜吗？恰恰相反，咱们倒要瞧瞧，他们在一堆碎砖烂瓦之间怎么招架。」
 
 ===Original===
 Palafox appeared at the entrance of the street, and his presence restrained us for some time. The noise prevented me from hearing what he was saying, but by his gestures I understood that he wished us to go on over the ruins.
@@ -2836,11 +2976,12 @@ Palafox appeared at the entrance of the street, and his presence restrained us f
 With that, we stood up a little more bravely. Another house fell on the right. Palafox came into the street. Without knowing how or why, we followed him when he put himself at our head. Now is the time to speak of that high personage whose name and fame are one with that of Saragossa. His prestige is due in large measure to his great courage, but also to his noble origin, and the respect in which the family of Lazán has always been held in Saragossa, and to his handsome and spirited presence. He was young. He had belonged to the Guards. He was much praised for having refused the favors of a very highly-placed lady, as famous for her position as for scandals about her. That which endeared the Saragossan leader more than anything else to his people was, however, his supreme, his indomitable courage, the youthful ardor with which he attacked the most dangerous and difficult obstacles, simply to reach his ideals of honor and glory.
 
 ===Chinese===
+
 帕拉福克斯在街口现身了，他的到场把我们稳住了一些时候。喧声震耳，我听不见他在说什么，但凭他的手势我明白了：他要我们踏着废墟继续前进。
 
-“听见没有，小伙子们！听见总司令说什么了！”我们身旁一个修士高声喊道，他是随帕拉福克斯同来的那批人中的一个。“他说，只要你们肯再使一把劲，一个法国佬也别想活着留下。”“说得对！”另一个修士嚷道，“你们要是不立刻扑向那些房子的废墟、把法国佬赶出去，往后萨拉戈萨连一个肯抬眼看你们的女人都剩不下。”
+「听见没有，小伙子们！听见总司令说什么了！」我们身旁一个修士高声喊道，他是随帕拉福克斯同来的那批人中的一个。「他说，只要你们肯再使一把劲，一个法国佬也别想活着留下。」「说得对！」另一个修士嚷道，「你们要是不立刻扑向那些房子的废墟、把法国佬赶出去，往后萨拉戈萨连一个肯抬眼看你们的女人都剩不下。」
 
-“前进，皮拉尔圣母的儿女们！”第三个修士喊道。“瞧见那边那些女人了吗？知道她们在说什么吗？她们说，你们要是不上，她们就自己上。你们不为自己的怯懦害臊吗？”
+「前进，皮拉尔圣母的儿女们！」第三个修士喊道。「瞧见那边那些女人了吗？知道她们在说什么吗？她们说，你们要是不上，她们就自己上。你们不为自己的怯懦害臊吗？」
 
 听了这话，我们挺身站得勇敢了些。右边又有一座房子塌了。帕拉福克斯走进街来。也不知是怎么、又是为什么，当他把身子朝我们前头一放，我们便跟着他走了。现在正该说一说这位显赫人物了，他的名字与声名，同萨拉戈萨已是融为一体。他的威望，一大部分要归功于他的大勇，但也要归功于他高贵的出身、拉桑家族在萨拉戈萨素来享有的敬重，以及他英俊英武的仪表。他正当年轻，曾在王室卫队供职。他因拒不领受一位地位极高的贵妇人的恩宠而备受称誉——那位夫人既以地位著称，也一样以围绕她的风流丑闻闻名。不过，使这位萨拉戈萨的统帅最得其民之爱戴的，毕竟还是他那至高无上、不可征服的勇气，是他扑向最危险、最艰难的障碍时的那股青春热忱——他为的不过是抵达他心中荣誉与光荣的理想。
 
@@ -2910,11 +3051,12 @@ I found myself in the Calle de Puerta Quemada. That which I have described was s
 “I can keep up no longer. I believe that I am going to die.”
 
 ===Chinese===
+
 残破的房屋，窗洞门口喷吐着火光，宛如一只只地狱的眼睛；冒烟的废墟支棱出的墙角，燃烧的梁木——这一切构成的景象，其狰狞还逊于那些腾跃不倦的身影：他们几乎就在火焰正中，来来去去，穿梭不停，没有片刻止歇。那是萨拉戈萨的乡民，他们还在同法军厮杀，同他们争夺这片地狱里的每一掌之地。
 
 我发觉自己正在克马达门街（Calle de Puerta Quemada）上。我方才描摹的种种景象，从神学院那边朝两个方向望去可以看见，从帕博斯特雷街口望去也可以看见。我朝前走了几步，又被疲惫压得跌倒在地。一位神父见我浑身是血，走上前来，开始对我讲来世，讲为国捐躯者命定得享的永恒报偿。他对我说我并没有受伤，只是饥饿、劳顿与干渴把我撂倒了，而且我似乎已露出时疫的初期症状。随后这位好修士——我一眼认出，正是马特奥·德尔·布斯托神父——在我身旁坐下，深深叹息。
 
-“我撑不住了。我想我就要死了。”
+「我撑不住了。我想我就要死了。」
 
 ===Original===
 “Is your reverence wounded?” I asked, seeing a linen cloth bound upon his right arm.
@@ -2924,11 +3066,12 @@ I found myself in the Calle de Puerta Quemada. That which I have described was s
 Then after murmuring the prayer appropriate to the occasion, he blessed me, and pronounced the *Ego te absolvo*, and then lay down upon the ground. He looked very badly, and although I did not call myself well, I thought myself in a better state of health than the good friar. That was not the only time when the confessor died before the dying one, and the physician before the patient.
 
 ===Chinese===
-“神父，您挂彩了吗？”我见他右臂上缠着一条亚麻布，问道。
 
-“是的，我的孩子。一颗枪弹毁了我的肩膀和胳膊。疼得钻心，可我必须忍着。基督为我们受的苦更多。天一亮我就忙个不停，照料伤员，为垂死的人指点天国。十六个钟头我没有歇过一刻，也没吃没喝一口。一个女人把这块亚麻布缠上我的右臂，我便接着奔走我的差事。我想我活不了多久了。怎样的死法啊！我的上帝，这满地的伤员，竟没有一个人照管！可是，唉，我站不住了！我死了！你看见克拉沃斯街尽头的那条壕沟了吗？可怜的科里东（Coridon）就躺在那边，没了气，做了他自己血气之勇的牺牲品。我们方才打那里经过，要去照护几个伤员，忽见圣奥古斯丁的园子附近有一伙法军，正从一所房子窜向另一所。科里东那股火爆的血性催着他去干最胆大包天的事，便朝他们扑了过去。他们用刺刀捅了他，把他扔进了沟里。一天之内多少死难者啊，阿拉塞利！说真的，你身上没伤，算是幸运的了。可你会死于时疫，那更糟。今天我已经给六十个染时疫垂死的人赦了罪。我也给你赦罪，我的朋友，因为我知道你没犯过罪，只有些小过失，也知道你这些天表现得英勇。怎么样？你觉得更难受了吗？说真的，你比我们四周这些尸首还要黄。在这场可怕的围城中死于时疫，就是为国捐躯。振作起来，年轻人！天国的大门已为你敞开，皮拉尔圣母会张开她缀满星辰的披风迎接你。生命算不得什么。以一天的苦难受死而赢得永恒的光荣，那是多么合算！奉上帝之名，我赦免你的罪！”
+「神父，您挂彩了吗？」我见他右臂上缠着一条亚麻布，问道。
 
-说罢，他低声念了合乎此时此景的祷文，为我祝福，诵了 *Ego te absolvo*（“我赦免你”），随即躺倒在地。他的气色坏极了；我虽不敢说自己安好，却自觉比这位好修士强着一些。听告解的神父先于临终者死去、医生先于病人死去，这已不是头一遭了。
+「是的，我的孩子。一颗枪弹毁了我的肩膀和胳膊。疼得钻心，可我必须忍着。基督为我们受的苦更多。天一亮我就忙个不停，照料伤员，为垂死的人指点天国。十六个钟头我没有歇过一刻，也没吃没喝一口。一个女人把这块亚麻布缠上我的右臂，我便接着奔走我的差事。我想我活不了多久了。怎样的死法啊！我的上帝，这满地的伤员，竟没有一个人照管！可是，唉，我站不住了！我死了！你看见克拉沃斯街尽头的那条壕沟了吗？可怜的科里东（Coridon）就躺在那边，没了气，做了他自己血气之勇的牺牲品。我们方才打那里经过，要去照护几个伤员，忽见圣奥古斯丁的园子附近有一伙法军，正从一所房子窜向另一所。科里东那股火爆的血性催着他去干最胆大包天的事，便朝他们扑了过去。他们用刺刀捅了他，把他扔进了沟里。一天之内多少死难者啊，阿拉塞利！说真的，你身上没伤，算是幸运的了。可你会死于时疫，那更糟。今天我已经给六十个染时疫垂死的人赦了罪。我也给你赦罪，我的朋友，因为我知道你没犯过罪，只有些小过失，也知道你这些天表现得英勇。怎么样？你觉得更难受了吗？说真的，你比我们四周这些尸首还要黄。在这场可怕的围城中死于时疫，就是为国捐躯。振作起来，年轻人！天国的大门已为你敞开，皮拉尔圣母会张开她缀满星辰的披风迎接你。生命算不得什么。以一天的苦难受死而赢得永恒的光荣，那是多么合算！奉上帝之名，我赦免你的罪！」
+
+说罢，他低声念了合乎此时此景的祷文，为我祝福，诵了 *Ego te absolvo*（「我赦免你」），随即躺倒在地。他的气色坏极了；我虽不敢说自己安好，却自觉比这位好修士强着一些。听告解的神父先于临终者死去、医生先于病人死去，这已不是头一遭了。
 
 ===Original===
 I spoke to Father Mateo, and he did not answer me, except with piteous moans. I went a little way to look for someone who might be able to help him. I met several men and women, and told them, “Father Mateo del Busto is over there and cannot move;” but they took no notice of me and went on. Many of the wounded called upon me, begging for aid; but I took no notice at all of them. Near the Coso, I met a child of eight or ten years, who was alone, and weeping in the sorest distress. I stopped him. I asked him where his parents were, and he pointed to a place near where there was a great number of the wounded and dead. Afterwards I met the same child in several places, always alone and always crying aloud very bitterly. No one cared for him. I heard no questions, but, “Have you seen my brother?” “Have you seen my son?” “Have you seen my father?” But none of these were to be found in any direction. No one tried to take any of the wounded to the churches, because all or nearly all were crowded. The cellars and lower rooms which at first had been considered good places of refuge, were now infected with a death-dealing atmosphere. There came a time when the best place for the wounded was in the middle of the street.
@@ -2938,11 +3081,12 @@ I directed my steps towards the centre of the Coso, because they said that there
 “What is it? Has the bell sounded for matins? It is early. Leave me to rest. I find myself much fatigued, Father González. I have been picking flowers in the garden for sixteen hours, and I am tired.”
 
 ===Chinese===
-我向马特奥神父说话，他除了凄惨的呻吟，不再答理我。我走开一段路去寻人帮他。我遇到几个男女，对他们说：“马特奥·德尔·布斯托神父在那边，动弹不得了；”他们却毫不理会，径自走他们的路。许多伤员向我呼救，哀求援助；我却全然没有理会他们。近科索大街处，我遇到一个八九岁或十来岁的孩子，孤身一人，哭得悲苦欲绝。我拦住他，问他父母在哪里，他朝近旁一处指了指——那里横着大群伤员和死者。此后我又在好几处地方遇见同一个孩子，总是独自一人，总是放声痛哭。没有一个人管他。我耳朵里再听不到别的问话，只有：“你看见我兄弟了吗？”“你看见我儿子了吗？”“你看见我父亲了吗？”可这些人哪个方向也寻不见了。谁也不再想把伤员抬进教堂，因为所有教堂，或者说几乎所有的教堂，都已人满为患。那些起初被当作上好避难所的地窖和底层房间，如今都弥漫着致人死命的瘴气。到后来，伤员最好的去处，竟是大街正中。
+
+我向马特奥神父说话，他除了凄惨的呻吟，不再答理我。我走开一段路去寻人帮他。我遇到几个男女，对他们说：「马特奥·德尔·布斯托神父在那边，动弹不得了；」他们却毫不理会，径自走他们的路。许多伤员向我呼救，哀求援助；我却全然没有理会他们。近科索大街处，我遇到一个八九岁或十来岁的孩子，孤身一人，哭得悲苦欲绝。我拦住他，问他父母在哪里，他朝近旁一处指了指——那里横着大群伤员和死者。此后我又在好几处地方遇见同一个孩子，总是独自一人，总是放声痛哭。没有一个人管他。我耳朵里再听不到别的问话，只有：「你看见我兄弟了吗？」「你看见我儿子了吗？」「你看见我父亲了吗？」可这些人哪个方向也寻不见了。谁也不再想把伤员抬进教堂，因为所有教堂，或者说几乎所有的教堂，都已人满为患。那些起初被当作上好避难所的地窖和底层房间，如今都弥漫着致人死命的瘴气。到后来，伤员最好的去处，竟是大街正中。
 
 我举步朝科索大街中央走去，因为有人说那里在发放吃食，可我什么也没领到。我往特内里亚斯区走回去，最后，在阿尔穆迪跟前，他们给了我一点热食。那看似时疫征兆的东西消散了；说实在的，我的病，不过是面包和酒就能治好的那一种。我想起马特奥·德尔·布斯托神父，便同另外几个人回去帮他。这位不幸的老人没有挪动地方；我们走到跟前，问他自觉如何，他这样答道——
 
-“怎么啦？敲夜祷钟了吗？还早呢。让我歇一歇。我累得很，冈萨雷斯神父（Father González）。我在园子里摘了十六个钟头的花，累了。”
+「怎么啦？敲夜祷钟了吗？还早呢。让我歇一歇。我累得很，冈萨雷斯神父（Father González）。我在园子里摘了十六个钟头的花，累了。」
 
 ===Original===
 In spite of his entreaty, we four took him up; but we had carried him only a short distance before he was dead in our arms.
@@ -2952,11 +3096,12 @@ My comrades ran to the front, and I was preparing to follow them, when I happene
 “My daughter﻿—I do not know﻿—there she is﻿—somewhere. All, all! I have lost all. The receipts, the receipts were burned. Fortunately I got out of the house, and as I fled I came upon this chicken which, like me, was flying from the dreadful flames. Yesterday, a hen was worth five duros. But my receipts! Holy Virgin del Pilar, and thou, dear little Santo Domingo of my soul, why have ye let my receipts be burned? They, at least, might have been saved. Do you wish to help me? The tin box which held them is still there pinned down under a great beam. Where can you find half a dozen men for me? Good God, this junta, these authorities, this Captain-General, what are they thinking of?” And he went on, calling out to the passersby, “Eh, peasant, friend, dear man, let us see if we cannot lift the beam which has fallen into the corner. Oh, friends, put down that dying man you are carrying to the hospital, and come and help me. Oh, pitiless Saragossans, how God is chastising you!” Seeing that none came to help him, he went into the house, but came out again, crying out in desperation, “Already it is too late to save anything! Everything is on fire. Oh, my Virgin del Pilar, why dost thou not perform a miracle for me? Why not give me such a gift as that bestowed upon the children in the fiery furnace of Babylon, so that I could go into the teeth of the fire and save my receipts!”
 
 ===Chinese===
+
 我们没有依他的恳求，四个人把他抬了起来；可是抬出去没有多远，他已经死在我们怀中了。
 
 伙伴们朝前沿跑去，我正要跟上，恰好瞥见一个人，那副模样引住了我的目光。是坎迪奥拉。他从近旁一座宅子里出来，衣裳烧得焦黑，两手紧攥着一只鸡，那禽被擒在手里，咯咯地叫。我在街当中拦住他，问起他女儿和奥古斯丁。他答话时心神大乱——
 
-“我的女儿——我不知道——在那儿——在什么地方。全完了，全完了！我把一切都丢了。字据，字据烧掉了。总算运气，我从宅子里逃了出来，逃出来的时候撞见这只鸡，它跟我一样，正躲那可怕的烈火。昨天，一只母鸡还值五个杜罗（duros）呢。可我的字据！皮拉尔至圣圣母啊，还有你，我心头的小圣多明尼基托，你们怎么忍心让我的字据烧掉？它们，至少它们，本来是可以救出来的呀！你愿意帮帮我吗？装字据的那个白铁盒还在那儿，被一根大梁死死压住。你能上哪儿替我找到半打人来？好上帝啊，这议会，这些官府，这位总司令，他们心里都在想些什么？”他接着又朝过路的人喊：“喂，老乡，朋友，亲爱的人，来试试能不能把那根塌在墙角里的梁抬起来。噢，朋友们，把你们正抬往医院的那个垂死的人放下，来帮帮我吧。噢，没心肝的萨拉戈萨人哪，上帝就是这样惩罚你们！”见没有人来帮，他便走进宅子，随即又冲出来，绝望地喊道：“抢救什么都来不及了！全都烧着了。噢，我的皮拉尔圣母，你为什么不给我行个奇迹？为什么不赐我巴比伦火窑里那些少年所得的恩典，好让我迎着烈火的锋头闯进去，救出我的字据！”
+「我的女儿——我不知道——在那儿——在什么地方。全完了，全完了！我把一切都丢了。字据，字据烧掉了。总算运气，我从宅子里逃了出来，逃出来的时候撞见这只鸡，它跟我一样，正躲那可怕的烈火。昨天，一只母鸡还值五个杜罗（duros）呢。可我的字据！皮拉尔至圣圣母啊，还有你，我心头的小圣多明尼基托，你们怎么忍心让我的字据烧掉？它们，至少它们，本来是可以救出来的呀！你愿意帮帮我吗？装字据的那个白铁盒还在那儿，被一根大梁死死压住。你能上哪儿替我找到半打人来？好上帝啊，这议会，这些官府，这位总司令，他们心里都在想些什么？」他接着又朝过路的人喊：「喂，老乡，朋友，亲爱的人，来试试能不能把那根塌在墙角里的梁抬起来。噢，朋友们，把你们正抬往医院的那个垂死的人放下，来帮帮我吧。噢，没心肝的萨拉戈萨人哪，上帝就是这样惩罚你们！」见没有人来帮，他便走进宅子，随即又冲出来，绝望地喊道：「抢救什么都来不及了！全都烧着了。噢，我的皮拉尔圣母，你为什么不给我行个奇迹？为什么不赐我巴比伦火窑里那些少年所得的恩典，好让我迎着烈火的锋头闯进去，救出我的字据！」
 
 ## XXV / 第二十五章
 
@@ -2966,9 +3111,10 @@ Presently he seated himself upon a pile of stones, beating his brow from time to
 “I was in that house in the Calle de Añón, where we moved in yesterday. Everybody told me that it was not safe there, and that we had much better be in the middle of the town; but it does not suit me to go where everybody else comes, and the place that I prefer is the one that the rest abandon. This world is filled with thieves and rascals. It is better that I get away from them. We managed with a lower room of that house. My daughter is very much afraid of the cannon, and wished to go elsewhere. When the mines began to burst under the neighboring houses, she and Guedita rushed away, terrified. I stayed alone, thinking of the danger my things are in; and pretty soon some soldiers came with flaming torches ready to set fire to the house. Those wretched cowards would not give me time to collect my things. Far from pitying my condition, they ridiculed me. I hid the box with my receipts for fear that those who think it is stuffed with money would carry it off; but it was impossible to stay inside long. I was surrounded with the bright flames, and choked with the smoke. In spite of everything, I insisted upon trying to save my box; but it was an impossible thing. I had to run. I could not take anything. Great God! I saved nothing but this poor creature, forgotten by its owners in the henhouse. It cost me a good deal of trouble to catch it. I burned one hand almost all over. Oh, cursed be he who invented fire! Why should one lose one’s fortune to amuse these heroes! I had two houses in Saragossa besides the one I lived in. One of them, the one in the Calle de la Sombra, is preserved to me still, although it is without tenants. The other, which was called Casa de los Duendes, back of the San Francisco is occupied by the troops, and everything there has been torn to pieces for me. Ruin, nothing but ruin! Is it a right thing to burn houses merely to retard the conquest by the French?”
 
 ===Chinese===
+
 不多时，他在一堆石头上坐下，不时捶着额头，一手仍不放松那只鸡，另一只手按在心口，深深地叹息。我又问起他女儿，想打听奥古斯丁的消息；他对我说——
 
-“我原本就在那座阿尼翁街（Calle de Añón）的宅子里，就是昨天我们搬进去的那座。人人都对我说那儿不保险，劝我们最好住到城中心去；可是大家都往哪儿挤，我就偏不往哪儿去；我中意的地方，正是旁人弃而不顾的地方。这世道到处是贼和流氓，我还是躲他们远些好。我们将就着住了那宅子的一间底层屋子。我女儿怕炮怕得厉害，一直想搬到别处去。等地雷在左邻右舍的房底下接连炸响，她跟格韦迪塔吓得夺路就逃。我独自留下，惦记着我那些东西的安危；不多会儿，来了几个士兵，举着熊熊的火把，就要放火烧房子。那些该死的胆小鬼，连给我收拾东西的工夫都不肯给。他们非但不怜恤我的处境，反倒嘲笑我。我把装字据的盒子藏了起来，生怕那些以为里头塞满了钱的人把它抢走；可是在屋里实在撑不了多久。我四面都是明晃晃的火焰，呛得喘不上气来。我不顾一切，非要抢出我的盒子不可；可那是办不到的事。我只好逃命，什么也带不出来。伟大的上帝啊！我除了这可怜的小东西，什么也没救出来——它被主人忘在了鸡棚里。逮住它还费了我好大的劲呢。我一只手几乎整个儿烧伤了。噢，愿发明火的那个人遭到诅咒！凭什么要人倾家荡产，去给这帮英雄取乐！我在萨拉戈萨除了自住的那一座，还有两座房子。一座在松布拉街（Calle de la Sombra），至今还给我留着，只是没有房客。另一座叫作精灵之家（Casa de los Duendes），在圣方济各修道院背后，被军队占了，里头的东西全给我糟蹋得稀烂。倾家荡产，倾家荡产！就为了拖住法军攻城的脚步，烧掉这些房子，难道是正当的吗？”
+「我原本就在那座阿尼翁街（Calle de Añón）的宅子里，就是昨天我们搬进去的那座。人人都对我说那儿不保险，劝我们最好住到城中心去；可是大家都往哪儿挤，我就偏不往哪儿去；我中意的地方，正是旁人弃而不顾的地方。这世道到处是贼和流氓，我还是躲他们远些好。我们将就着住了那宅子的一间底层屋子。我女儿怕炮怕得厉害，一直想搬到别处去。等地雷在左邻右舍的房底下接连炸响，她跟格韦迪塔吓得夺路就逃。我独自留下，惦记着我那些东西的安危；不多会儿，来了几个士兵，举着熊熊的火把，就要放火烧房子。那些该死的胆小鬼，连给我收拾东西的工夫都不肯给。他们非但不怜恤我的处境，反倒嘲笑我。我把装字据的盒子藏了起来，生怕那些以为里头塞满了钱的人把它抢走；可是在屋里实在撑不了多久。我四面都是明晃晃的火焰，呛得喘不上气来。我不顾一切，非要抢出我的盒子不可；可那是办不到的事。我只好逃命，什么也带不出来。伟大的上帝啊！我除了这可怜的小东西，什么也没救出来——它被主人忘在了鸡棚里。逮住它还费了我好大的劲呢。我一只手几乎整个儿烧伤了。噢，愿发明火的那个人遭到诅咒！凭什么要人倾家荡产，去给这帮英雄取乐！我在萨拉戈萨除了自住的那一座，还有两座房子。一座在松布拉街（Calle de la Sombra），至今还给我留着，只是没有房客。另一座叫作精灵之家（Casa de los Duendes），在圣方济各修道院背后，被军队占了，里头的东西全给我糟蹋得稀烂。倾家荡产，倾家荡产！就为了拖住法军攻城的脚步，烧掉这些房子，难道是正当的吗？」
 
 ===Original===
 “War makes it necessary to do these things,” I answered him. “And this heroic city desires to carry her defence to the last extreme.”
@@ -2978,9 +3124,10 @@ Presently he seated himself upon a pile of stones, beating his brow from time to
 This made me laugh. My readers must not think that I exaggerate, since he said all this to me very nearly as I repeat it; and those who have the misfortune to know him would most readily have faith in my veracity. If Candiola had lived in Numantia, it would have been said that the Numantines were merchants of charcoal mixed with heroes.
 
 ===Chinese===
-“打仗嘛，就免不了要做这些事，”我答道，“再说，这座英雄的城市也决心把防御进行到最后关头。”
 
-“到底是什么逼着萨拉戈萨非把防御进行到最后关头不可？这对死人有什么好处？你尽可以跟他们大谈荣耀啦、英雄主义啦——大谈那些个空想。要我再回一座英雄的城市里来住，我宁可去住沙漠。我承认，抵抗是该有一定的抵抗，可不该抵抗到这么野蛮的地步。说实话，烧掉的那些房子本也值不了几个钱，兴许还不如烧成的那一大堆木炭值钱呢。别拿那些蠢话来糊弄我。那帮脑满肠肥的骗子已经在盘算了，要靠这批木炭做上一笔好生意。”
+「打仗嘛，就免不了要做这些事，」我答道，「再说，这座英雄的城市也决心把防御进行到最后关头。」
+
+「到底是什么逼着萨拉戈萨非把防御进行到最后关头不可？这对死人有什么好处？你尽可以跟他们大谈荣耀啦、英雄主义啦——大谈那些个空想。要我再回一座英雄的城市里来住，我宁可去住沙漠。我承认，抵抗是该有一定的抵抗，可不该抵抗到这么野蛮的地步。说实话，烧掉的那些房子本也值不了几个钱，兴许还不如烧成的那一大堆木炭值钱呢。别拿那些蠢话来糊弄我。那帮脑满肠肥的骗子已经在盘算了，要靠这批木炭做上一笔好生意。」
 
 这一番话把我逗笑了。我的读者千万不要以为我在夸大其词，他这番话差不多就是我照原样复述出来的；那些不幸认识他的人，最肯相信我这话句句属实。倘若坎迪奥拉当年住在努曼西亚，人家就要说了：努曼西亚人是一班木炭商人，其中掺和着几位英雄。
 
@@ -2994,11 +3141,12 @@ This made me laugh. My readers must not think that I exaggerate, since he said a
 As he said this, Doña Guedita, who was looking anxiously for her master, came up with a cup containing some sort of nourishment. He took it hungrily; and then, by force of entreaty, we succeeded in getting him away from there, taking him to the Órgano alley, where his daughter had taken refuge, in a porch, with other shelterless ones. After growling at her a moment, Candiola went on into the house, followed by his housekeeper.
 
 ===Chinese===
-“我完了！我这一辈子彻底毁了！”他绞着双手，凄凄惶惶地接着说，“那些字据本是我家产的一部分。凭据一张不剩，叫我拿什么去讨账？何况我的债户差不多死光了，正横在街头发烂呢！我说过，如今再说一遍：给我惹出这一切祸事的人，都是违逆上帝的。这是弥天大罪；他们欠着那么陈旧的账——欠得那么久，债主眼看难以讨回——却由着自己被打死，这是不可饶恕的过犯。还账是苦差事；于是这些人里头就有说的：‘咱们把自己砌在墙里，抱着钱一块儿烧死吧。’可上帝对这帮英雄泼皮决不姑息，为了惩罚他们，上帝还要叫他们复活，好教他们照样去见法警和公证人。我的上帝啊，叫他们复活吧！皮拉尔至圣圣母，圣多明戈·德尔·瓦尔（Santo Domingo del Val），求你们叫他们复活吧！”
 
-“那您的女儿呢？”我关切地问，“她从大火里逃出来，没伤着吧？”
+「我完了！我这一辈子彻底毁了！」他绞着双手，凄凄惶惶地接着说，「那些字据本是我家产的一部分。凭据一张不剩，叫我拿什么去讨账？何况我的债户差不多死光了，正横在街头发烂呢！我说过，如今再说一遍：给我惹出这一切祸事的人，都是违逆上帝的。这是弥天大罪；他们欠着那么陈旧的账——欠得那么久，债主眼看难以讨回——却由着自己被打死，这是不可饶恕的过犯。还账是苦差事；于是这些人里头就有说的：『咱们把自己砌在墙里，抱着钱一块儿烧死吧。』可上帝对这帮英雄泼皮决不姑息，为了惩罚他们，上帝还要叫他们复活，好教他们照样去见法警和公证人。我的上帝啊，叫他们复活吧！皮拉尔至圣圣母，圣多明戈·德尔·瓦尔（Santo Domingo del Val），求你们叫他们复活吧！」
 
-“别再向我提她，还说什么我的女儿！”他声色俱厉地答道，“上帝降罚于我，是因她造下的孽。如今我算知道她那个不要脸的相好是谁了。除了唐·何塞·德·蒙特里亚那个读过神学的该死的儿子，还能是谁！玛丽基亚向我招认了。昨天她还在给他包扎胳膊上的伤，就当着我的面。天下竟有这样无耻的事，你听说过吗？”
+「那您的女儿呢？」我关切地问，「她从大火里逃出来，没伤着吧？」
+
+「别再向我提她，还说什么我的女儿！」他声色俱厉地答道，「上帝降罚于我，是因她造下的孽。如今我算知道她那个不要脸的相好是谁了。除了唐·何塞·德·蒙特里亚那个读过神学的该死的儿子，还能是谁！玛丽基亚向我招认了。昨天她还在给他包扎胳膊上的伤，就当着我的面。天下竟有这样无耻的事，你听说过吗？」
 
 正说着，堂娜·格韦迪塔一路寻主人寻得心焦，走了过来，手里端着一杯什么滋身的汤水。他饥不择食地接了过来；随后我们好说歹说，总算劝得他离开那里，把他送到奥尔加诺巷（Órgano），他女儿正同其余无家可归的人一起，在一个门廊里避难。坎迪奥拉冲她咆哮了一阵，便自顾自进了屋，女管家跟在后头。
 
@@ -3014,13 +3162,14 @@ As he said this, Doña Guedita, who was looking anxiously for her master, came u
 Without waiting to hear more, I also ran to the Calle de las Rufas to do everything I could to help in their trouble the generous family to which I owed so much. Before arriving there, I met Don Roque, who, with tears in his eyes, came up to speak to me.
 
 ===Chinese===
-“奥古斯丁在哪儿？”我问玛丽基亚。
 
-“他方才还在这儿；有人来报信，说他哥哥死了，他就走了。我听人说，他们一家都在鲁法斯街（Calle de las Rufas）。”
+「奥古斯丁在哪儿？」我问玛丽基亚。
 
-“他哥哥死了！唐·何塞的长子！”
+「他方才还在这儿；有人来报信，说他哥哥死了，他就走了。我听人说，他们一家都在鲁法斯街（Calle de las Rufas）。」
 
-“他们是这么说的，他急急忙忙、悲恸欲绝地走了。”
+「他哥哥死了！唐·何塞的长子！」
+
+「他们是这么说的，他急急忙忙、悲恸欲绝地走了。」
 
 我不再等下文，也朝鲁法斯街奔去，想在这场灾祸里尽一份力，去帮助那恩义深重的慷慨人家。还没赶到，就迎面遇上唐·罗克，他眼里噙着泪，走上前来同我说话。
 
@@ -3032,11 +3181,12 @@ Without waiting to hear more, I also ran to the Calle de las Rufas to do everyth
 “Yes, and that is not the only trouble of the family. Manuel was married, as you know, and had a son four years of age. You see that group of women? Well, the wife of Montoria’s poor eldest son is there with her boy in her arms. He is dying of the epidemic, and is already in his agony. Is it not a horrible state of things? There is one of the first families of Saragossa reduced to this sad condition, without a roof to cover them, in want of the most necessary things. That unfortunate young mother was in the street all night, exposed to the weather with her sick child in her arms, expecting every instant that he would breathe his last. After all it is better to be here than in one of those pestilent cellars where no one can breathe. I am thankful that I and other friends have been able to help her a little; but what can one do when there is scarcely any bread to be had? The wine is all finished, and a bit of beef is not to be found, though I gave her a piece of ours.”
 
 ===Chinese===
-“加夫列尔，”他说，“今天，上帝重重地降罚在我们那位好朋友身上了。”
 
-“是长子死了吗？曼努埃尔·蒙特里亚（Manuel Montoria）？”
+「加夫列尔，」他说，「今天，上帝重重地降罚在我们那位好朋友身上了。」
 
-“是啊，而且这家人的祸事还不止这一桩。曼努埃尔成了家，这你是知道的，还有个四岁的儿子。你瞧见那边那群妇人了吗？蒙特里亚家可怜的长媳就在那儿，怀里抱着她的孩子。孩子染上了时疫，已经到了弥留之际。这光景岂不骇人听闻？萨拉戈萨数一数二的人家，竟落到这步凄惨的境地，头上没有一片瓦，连最必需的东西都缺。那不幸的年轻母亲整夜待在街上，怀抱病儿任凭风吹雨打，时时刻刻都在等他咽下最后一口气。不过话说回来，待在这儿总比闷在那些叫人喘不上气的瘟窖里强。总算亏得我和其他几位朋友还能帮她一把；可是连面包都几乎弄不到手，又叫人有什么法子呢？酒全喝光了，一小块牛肉也寻不见——虽说我们把自家的一块给了她。”
+「是长子死了吗？曼努埃尔·蒙特里亚（Manuel Montoria）？」
+
+「是啊，而且这家人的祸事还不止这一桩。曼努埃尔成了家，这你是知道的，还有个四岁的儿子。你瞧见那边那群妇人了吗？蒙特里亚家可怜的长媳就在那儿，怀里抱着她的孩子。孩子染上了时疫，已经到了弥留之际。这光景岂不骇人听闻？萨拉戈萨数一数二的人家，竟落到这步凄惨的境地，头上没有一片瓦，连最必需的东西都缺。那不幸的年轻母亲整夜待在街上，怀抱病儿任凭风吹雨打，时时刻刻都在等他咽下最后一口气。不过话说回来，待在这儿总比闷在那些叫人喘不上气的瘟窖里强。总算亏得我和其他几位朋友还能帮她一把；可是连面包都几乎弄不到手，又叫人有什么法子呢？酒全喝光了，一小块牛肉也寻不见——虽说我们把自家的一块给了她。」
 
 ===Original===
 Morning began to come. I went up to the group of women and saw a sorrowful sight. With the anguished effort to save life, the mother and the few women who kept her company were torturing the poor child with remedies which everybody tries at such a time; but it needed only to see the victim of the fever to realize the impossibility of saving that little being whom death had already grasped with his relentless hand.
@@ -3062,13 +3212,14 @@ When I arrived, nobody had been able to make his mother believe that he was dead
 “O my Lord God!” moaned the mother, “what ails my son that he does not speak, nor move, nor wake? He seems to be dead; but he is not, he cannot be dead! Holy Virgin del Pilar, is it not true that my son is not dead?”
 
 ===Chinese===
-“夫人！”他终于喊出声来，“别再求上帝行不可能的事了。我们的儿子已经没了。”
 
-“不，我的儿子没有死！”母亲绝望地喊道，“这是谎话。为什么要骗我？上帝怎么可能把我们的儿子从我们身边夺走？我们做了什么孽，要受这样的惩罚？曼努埃尔，我的儿，你怎么不答应我？怎么不动一动？怎么不说话？我们这就把你抬进屋里去——可我们的家在哪儿？我的儿子在这光秃秃的地上都凉透了。瞧他的手，瞧他的脸，多冷啊！”
+「夫人！」他终于喊出声来，「别再求上帝行不可能的事了。我们的儿子已经没了。」
 
-“你必得离开这儿，夫人，”蒙特里亚强忍着如潮的泪水说道，“曼努埃尔有我们照料。”
+「不，我的儿子没有死！」母亲绝望地喊道，「这是谎话。为什么要骗我？上帝怎么可能把我们的儿子从我们身边夺走？我们做了什么孽，要受这样的惩罚？曼努埃尔，我的儿，你怎么不答应我？怎么不动一动？怎么不说话？我们这就把你抬进屋里去——可我们的家在哪儿？我的儿子在这光秃秃的地上都凉透了。瞧他的手，瞧他的脸，多冷啊！」
 
-“噢，主我的上帝！”母亲呜咽着，“我的儿子这是怎么了，不说话，不动弹，也唤不醒？他像是死了；可他没有死，他不可能死了！皮拉尔至圣圣母，我的儿子没有死，这不是真的，对不对？”
+「你必得离开这儿，夫人，」蒙特里亚强忍着如潮的泪水说道，「曼努埃尔有我们照料。」
+
+「噢，主我的上帝！」母亲呜咽着，「我的儿子这是怎么了，不说话，不动弹，也唤不醒？他像是死了；可他没有死，他不可能死了！皮拉尔至圣圣母，我的儿子没有死，这不是真的，对不对？」
 
 ===Original===
 “Leocadia,” repeated Montoria, wiping away the first tears that had fallen from his eyes, “go away from here a little, go away, for God’s sake! Be resigned, for God has dealt us a heavy blow, and our son no longer lives. He has died for his country.”
@@ -3078,11 +3229,12 @@ When I arrived, nobody had been able to make his mother believe that he was dead
 “O Lord God, Holy Virgin del Pilar,” said Don José de Montoria, in solemn tones, “never have I knowingly and deliberately offended ye. For the sake of religion and the king I have given my goods and my sons. Why, instead of my firstborn, why have you not taken my life a hundred times, miserable old man, good for nothing? Gentlemen, you who are present, I am not ashamed to weep before you; my heart is utterly broken, but Montoria is still the same. We will say to thee, Happy art thou a thousand times, my son, who hast died at the post of honor. Unhappy those of us who still live, having lost thee. But God wills it thus; and we bow our foreheads before the ruler of all things. Wife, God gave us peace, happiness, prosperity, and good sons; now it seems that He desires to strip us of all. Let our hearts be filled with humility, and let us not curse our fate. Blessed be the hand that leads us, and let us tranquilly hope for the blessing of a death like this.”
 
 ===Chinese===
-“莱奥卡迪娅，”蒙特里亚又说了一遍，抹去眼里滚落的第一串泪，“稍稍走开一会儿吧，走吧，看在上帝分上！顺从吧，上帝给了我们沉重的一击，我们的儿子已不在人世。他是为祖国而死的。”
 
-“我的儿子为什么要死！”母亲喊道，把遗体紧紧搂在怀里，仿佛再也不肯撒手，“不，不，不！祖国与我有什么相干？把我的儿子还给我。曼努埃尔，我的孩子，别让他们把你从我身边分开；谁要把你从我怀里夺走，就得先杀死我。”
+「莱奥卡迪娅，」蒙特里亚又说了一遍，抹去眼里滚落的第一串泪，「稍稍走开一会儿吧，走吧，看在上帝分上！顺从吧，上帝给了我们沉重的一击，我们的儿子已不在人世。他是为祖国而死的。」
 
-“噢，主上帝，皮拉尔至圣圣母，”唐·何塞·德·蒙特里亚用庄严的声调说，“我从未存心有意地冒犯过你们。为了信仰和国王，我献出了我的财产和我的儿子们。为什么不取走我这条命——我这个百无一用的可怜老头——反倒取走我的长子？纵然取走一百次也好啊！诸位先生，在场的各位，我在你们面前落泪，并不觉得羞愧；我的心全碎了，可是蒙特里亚还是那个蒙特里亚。我们要对你说：我的儿，你死在荣耀的岗位上，你有福了，千倍万倍地有福了。不幸福的，是我们这些失掉了你、还苟活世上的人。但上帝既这样安排，我们便在万物的主宰面前俯首。夫人，上帝曾赐给我们平安、幸福、兴旺和好几子；如今看来，他是要把这一切都从我们身上剥夺净尽了。让我们的心充满谦卑吧，不要咒诅自己的命运。引领我们的那只手是当受称颂的；让我们安然盼望着，也能蒙受这样一场死亡的福分。”
+「我的儿子为什么要死！」母亲喊道，把遗体紧紧搂在怀里，仿佛再也不肯撒手，「不，不，不！祖国与我有什么相干？把我的儿子还给我。曼努埃尔，我的孩子，别让他们把你从我身边分开；谁要把你从我怀里夺走，就得先杀死我。」
+
+「噢，主上帝，皮拉尔至圣圣母，」唐·何塞·德·蒙特里亚用庄严的声调说，「我从未存心有意地冒犯过你们。为了信仰和国王，我献出了我的财产和我的儿子们。为什么不取走我这条命——我这个百无一用的可怜老头——反倒取走我的长子？纵然取走一百次也好啊！诸位先生，在场的各位，我在你们面前落泪，并不觉得羞愧；我的心全碎了，可是蒙特里亚还是那个蒙特里亚。我们要对你说：我的儿，你死在荣耀的岗位上，你有福了，千倍万倍地有福了。不幸福的，是我们这些失掉了你、还苟活世上的人。但上帝既这样安排，我们便在万物的主宰面前俯首。夫人，上帝曾赐给我们平安、幸福、兴旺和好儿子；如今看来，他是要把这一切都从我们身上剥夺净尽了。让我们的心充满谦卑吧，不要咒诅自己的命运。引领我们的那只手是当受称颂的；让我们安然盼望着，也能蒙受这样一场死亡的福分。」
 
 ===Original===
 Doña Leocadia, who had no life left except for weeping, was kissing the cold body of her son. Don José, trying to subdue the manifestations of his own grief, rose and said in a firm voice﻿—
@@ -3094,11 +3246,12 @@ Doña Leocadia, who had no life left except for weeping, was kissing the cold bo
 At the same moment we heard a heartrending cry not far from there, and a woman came running in anguish towards us. It was the wife of the unfortunate Manuel, now widowed and childless. Several of us tried to restrain her, so that she might not witness the terrible scene, after what she had just been through; but the unhappy lady struggled with us, begging us to let her see her husband. In the meantime Don José, leaving us, went over to where the body of his grandson was lying, took him in his arms, and carried him and put him down near Manuel. The woman needed all of our care; and while Doña Leocadia continued without consciousness or motion, holding the corpse embraced in her arms, her daughter-in-law, fevered with grief, was running about after imaginary enemies, threatening to tear them to pieces. We tried to hold her, but she escaped from us. At times she laughed with frightful laughter, and presently she knelt before us, praying us to return the two bodies that we had taken away.
 
 ===Chinese===
+
 堂娜·莱奥卡迪娅除了哭泣，浑身已没有一点生气，只是亲吻着儿子冰冷的遗体。唐·何塞强自按捺着悲痛，站起身来，声音坚定地说——
 
-“莱奥卡迪娅，你必须起来了。我们的儿子该下葬了。”
+「莱奥卡迪娅，你必须起来了。我们的儿子该下葬了。」
 
-“下葬！”母亲喊道，“下葬！”她再没能说出别的话来，向前栽倒，不省人事，怀里还紧抱着她的儿子。
+「下葬！」母亲喊道，「下葬！」她再没能说出别的话来，向前栽倒，不省人事，怀里还紧抱着她的儿子。
 
 就在这当口，我们听见不远处一声肝肠寸断的哭喊，一个妇人悲苦难当地朝我们奔来。是不幸的曼努埃尔的妻子——如今既做了寡妇，又没了孩子。我们几个人想拦住她，免得她刚经过那一场，再亲眼目睹这可怕的场面；可这不幸的夫人同我们撕扯，哀求我们让她见丈夫一面。这当间，唐·何塞撇下我们，走到他孙子遗体躺着的地方，把孩子抱在怀里，抱过去放在曼努埃尔身旁。这妇人一时处处离不开人照料；堂娜·莱奥卡迪娅依旧不省人事、一动不动，怀里搂着遗体；她的儿媳悲愤攻心，发起狂来，满地追逐假想中的仇敌，嚷着要把他们撕成碎片。我们想拉住她，她却从我们手里挣脱了。她时而发出令人毛骨悚然的狂笑，时而又跪倒在我们跟前，哀求我们把抬走的那两具遗体还给她。
 
@@ -3114,11 +3267,12 @@ Then the other, thinking to make a shorter cut than by the house door and the st
 In many other streets, the same thing happened. Who could think of giving them sepulchre? For every pair of useful arms, and for every spade, there were fifty dead. Three hundred to four hundred were perishing daily with the epidemic. Every bloody battle had carried off a thousand more; and already Saragossa began to seem a great city depopulated of living creatures.
 
 ===Chinese===
+
 人们来来往往——士兵、修士、乡民——见了这情景都无动于衷，因为人人都经历过同样的场面。人心变硬了，灵魂仿佛失掉了最美妙的那些官能，只剩下一种粗粝的英雄气。那可怜的妇人终于筋疲力尽，被自身的悲痛耗干了，瘫软在我的怀里，仿佛死了一般。我们四处张罗，想寻一点提神的酒饮或什么滋身的吃食来救她；可我们一样也没有，眼见我们窘迫的旁人也自顾不暇。这当间，唐·何塞在他的儿子奥古斯丁——他也强压着刻骨的悲恸——的帮助下，把遗体从堂娜·莱奥卡迪娅的怀抱里解了下来。这位不幸夫人的情形如此危殆，看样子这一天我们几乎要再哀悼一场丧事了。少顷，蒙特里亚又说道，
 
-“我的儿子必须下葬！”
+「我的儿子必须下葬！」
 
-他环顾四周；我们也都环顾四周，看见许许多多无人掩埋的尸身。鲁法斯街上就有许多；近旁的因普伦塔街（Calle de la Imprenta，即今弗兰德罗街 Calle de Flandro）则成了一处收尸场。我亲眼所见、如今要讲给各位的，绝非夸大之词：无数尸体在那条窄巷里堆叠起来，从街这边的人家堆到街那边的人家，垒成一道宽阔的人墙。那景象惨不忍睹，凡见过的人，这一辈子眼前都摆脱不掉那座由同胞血肉垒成的火葬堆。听上去倒像我在编造，可这事千真万确地发生过：有个汉子走进因普伦塔街，扬声喊人。一扇窗口现出另一个汉子，应声答道：“上来！”
+他环顾四周；我们也都环顾四周，看见许许多多无人掩埋的尸身。鲁法斯街上就有许多；近旁的因普伦塔街（Calle de la Imprenta，即今弗兰德罗街 Calle de Flandro）则成了一处收尸场。我亲眼所见、如今要讲给各位的，绝非夸大之词：无数尸体在那条窄巷里堆叠起来，从街这边的人家堆到街那边的人家，垒成一道宽阔的人墙。那景象惨不忍睹，凡见过的人，这一辈子眼前都摆脱不掉那座由同胞血肉垒成的火葬堆。听上去倒像我在编造，可这事千真万确地发生过：有个汉子走进因普伦塔街，扬声喊人。一扇窗口现出另一个汉子，应声答道：「上来！」
 
 于是那汉子嫌走临街大门和楼梯绕远，索性从尸堆上攀爬过去，登上了二层——那儿的一扇窗，就权当了他的门。
 
@@ -3134,13 +3288,14 @@ Then placing his hand upon the head of his son, who was kneeling uncovered besid
 “Lord, if thou hast willed to take my second son, also, take me to my first. When the siege is over, I desire to live no longer; my poor wife and I have had our share of happiness. We have received too many blessings to speak against the hand which has wounded us. Hast thou not done enough to prove us? Must my second son also perish? Come, señors,” he said presently, “let us disperse. Perhaps we are needed elsewhere.”
 
 ===Chinese===
+
 蒙特里亚眼见事情到了这个地步，说道：
 
-“我的儿子和孙子，是得不到长眠地下的福分了。他们的灵魂已在天上。其余的还有什么要紧？我们只好把他们留在这鲁法斯街的门洞里。奥古斯丁，我的儿，你最好回防线去。眼下的军官们比以往任何时候都更腾不出人手。我想拉马格达莱纳那边正需要人。孩子，如今除了你，我再没有儿子了。你若死了，我还剩下什么？但义务高于一切；与其看你做个懦夫，我宁可看你像你可怜的哥哥那样血流不止，被敌人的子弹穿透鬓角。”
+「我的儿子和孙子，是得不到长眠地下的福分了。他们的灵魂已在天上。其余的还有什么要紧？我们只好把他们留在这鲁法斯街的门洞里。奥古斯丁，我的儿，你最好回防线去。眼下的军官们比以往任何时候都更腾不出人手。我想拉马格达莱纳那边正需要人。孩子，如今除了你，我再没有儿子了。你若死了，我还剩下什么？但义务高于一切；与其看你做个懦夫，我宁可看你像你可怜的哥哥那样血流不止，被敌人的子弹穿透鬓角。」
 
 说罢，他把手按在儿子头上——奥古斯丁正光着头跪在曼努埃尔的遗体旁——抬眼望天，接着说道——
 
-“主啊，你既定意连我的次子也要取走，就把我也带到长子那里去吧。围城一完，我就不想再活下去了；我可怜的妻子和我，我们享过的福分已经够数了。我们蒙受的恩惠太多，纵然挨了这一击，也决计不该出言怨怼那击打我们的手。你试炼我们，试炼得还不够吗？难道连我的次子也必须丧命吗？来吧，诸位，”他随即说，“大家散了吧。别处也许正用得着我们。”
+「主啊，你既定意连我的次子也要取走，就把我也带到长子那里去吧。围城一完，我就不想再活下去了；我可怜的妻子和我，我们享过的福分已经够数了。我们蒙受的恩惠太多，纵然挨了这一击，也决计不该出言怨怼那击打我们的手。你试炼我们，试炼得还不够吗？难道连我的次子也必须丧命吗？来吧，诸位，」他随即说，「大家散了吧。别处也许正用得着我们。」
 
 ===Original===
 “Señor Don José,” said Don Roque, weeping, “will you not retire also, and let your friends fulfil this sad duty?”
@@ -3152,13 +3307,14 @@ He lifted the body of Manuel, aided by one of the others, while Augustine and I 
 “Truly, gentlemen, I am not now able to deny that I am tired. Yesterday, I felt young; today, I am very old.”
 
 ===Chinese===
-“唐·何塞先生，”唐·罗克流着泪说，“您不也退下去歇歇，让您的朋友们来料理这桩伤心事吗？”
 
-“不；凡是该做的事，我都担当得起，上帝给了我一个不曾退缩、也不会畏怯的灵魂。”
+「唐·何塞先生，」唐·罗克流着泪说，「您不也退下去歇歇，让您的朋友们来料理这桩伤心事吗？」
+
+「不；凡是该做的事，我都担当得起，上帝给了我一个不曾退缩、也不会畏怯的灵魂。」
 
 他在旁人相帮之下抱起曼努埃尔的遗体，我和奥古斯丁则抱起他的孙儿，把两具遗体安放在鲁法斯街口——那里已经安放着许多人家停放的自家死者。蒙特里亚放下遗体时，长叹了一声，垂下双臂，仿佛这一番用力已耗尽了他的气力，说道——
 
-“说句实在话，诸位，如今我没法不承认，我是累了。昨天，我还觉得自己年轻；今天，我已经是个十足的老头子了。”
+「说句实在话，诸位，如今我没法不承认，我是累了。昨天，我还觉得自己年轻；今天，我已经是个十足的老头子了。」
 
 ===Original===
 Montoria had indeed aged visibly, and one night had taken ten years of his life. He sat down upon a stone, and, putting his elbows on his knees, hid his face in his hands. He remained in this attitude for a long time, and none of those present interfered with his grief. Doña Leocadia, her daughter, and her daughter in-law, assisted by two old servants of the family, were in the Coso. Don Roque, who went and came from one place to the other, said﻿—
@@ -3170,13 +3326,14 @@ Montoria rose then, wiped away the tears which coursed freely from his burning e
 “There is no lack of food still in town, according to my belief. Don Roque, my friend, will you not go and find something to eat, let it cost what it may?”
 
 ===Chinese===
+
 蒙特里亚确实明显见老了，一夜之间，十年的寿命从他身上被夺去了。他在一块石头上坐下，手肘撑着膝盖，把脸埋进双手。他保持着这个姿势许久许久，在场没有一个人去搅扰他的悲伤。堂娜·莱奥卡迪娅母女和她的儿媳，由家中两个老仆照料着，都在科索大街上。唐·罗克在两处之间来回奔走，说道——
 
-“夫人还是非常虚弱。她们此刻正恳切地祈祷，哭泣着。可怜的太太们，一个个悲恸欲绝。小伙子们，咱们务必在城里各处寻一寻，看能不能找到一点滋身的东西。”
+「夫人还是非常虚弱。她们此刻正恳切地祈祷，哭泣着。可怜的太太们，一个个悲恸欲绝。小伙子们，咱们务必在城里各处寻一寻，看能不能找到一点滋身的东西。」
 
 蒙特里亚这才站起身，抹去那双滚烫的眼睛里簌簌涌出的泪水，说道——
 
-“照我看，城里还不是一点吃食都寻不到。唐·罗克，我的朋友，你肯不肯去弄些吃的来，不管花多大价钱？”
+「照我看，城里还不是一点吃食都寻不到。唐·罗克，我的朋友，你肯不肯去弄些吃的来，不管花多大价钱？」
 
 ===Original===
 “Yesterday I paid five duros for a hen in the market,” said one of the old servants of the house.
@@ -3188,11 +3345,12 @@ Montoria rose then, wiped away the tears which coursed freely from his burning e
 He was saying this when we heard the agreeable cackle of a fowl. We all looked joyfully towards the entrance of the street, and we saw Candiola, who carried in his left hand the chicken we know of, caressing its black plumage with his right. Before they asked him for it, he approached Montoria slowly, and said﻿—
 
 ===Chinese===
-“昨天我在市场上花了五个杜罗买一只母鸡。”家中一个老仆说。
 
-“可是今天一只也没有了，”唐·罗克说，“我方才还到那儿去过。”
+「昨天我在市场上花了五个杜罗买一只母鸡。」家中一个老仆说。
 
-“朋友们，四下里找找，寻点什么来。我自己是什么也不需要的。”
+「可是今天一只也没有了，」唐·罗克说，「我方才还到那儿去过。」
+
+「朋友们，四下里找找，寻点什么来。我自己是什么也不需要的。」
 
 他正说着，我们听见一声悦耳的鸡叫。大家喜出望外，一齐朝街口望去，只见坎迪奥拉来了，左手拎着我们都知道的那只鸡，右手抚弄着它黑色的羽毛。不等众人开口向他买，他已缓步走近蒙特里亚，说道——
 
@@ -3208,13 +3366,14 @@ I was not able to restrain my anger at seeing such shining evidence of the repug
 Candiola began to howl for his chicken, and was on the point of getting a good thrashing, when Don José de Montoria intervened, saying﻿—
 
 ===Chinese===
-“一达布隆（doubloon），换这只鸡。”
 
-“好一只瘦骨伶仃的鸡！”唐·罗克嚷道，“这可怜的东西就剩下一把骨头了。”
+「一达布隆（doubloon），换这只鸡。」
+
+「好一只瘦骨伶仃的鸡！」唐·罗克嚷道，「这可怜的东西就剩下一把骨头了。」
 
 眼见坎迪奥拉那可憎的吝啬与狠心，这样明晃晃地显露无遗，我按捺不住心头的怒火。于是我冲到他跟前，从他手里一把夺过鸡来，气势汹汹地说——
 
-“这鸡是偷来的！哼，你这可怜的守财奴，人家卖自己的亲骨肉也卖不了这个价！昨天市场上这东西卖的是五个杜罗。给你五个杜罗，你这懦夫，你这贼，多一个子儿也没有！”
+「这鸡是偷来的！哼，你这可怜的守财奴，人家卖自己的亲骨肉也卖不了这个价！昨天市场上这东西卖的是五个杜罗。给你五个杜罗，你这懦夫，你这贼，多一个子儿也没有！」
 
 坎迪奥拉为他的鸡嚎啕起来，眼看就要挨一顿好揍，唐·何塞·德·蒙特里亚出面拦阻，说道——
 
@@ -3228,13 +3387,14 @@ Candiola began to howl for his chicken, and was on the point of getting a good t
 “Are you going to make it a matter of justices and notaries? That’s bad. That which is past﻿—it was an access of anger, one of those things which cannot be helped. My mind now is filled with the thought that I am in trouble, very great trouble. One does not wish to offend one’s neighbor.”
 
 ===Chinese===
-“他要多少，就给他多少。坎迪奥拉先生讨这只鸡多少达布隆，就照数付给他。”他付了那笔敲竹杠的价钱，坎迪奥拉一点没有推让就收下了；随后我们的朋友接着这样说——
 
-“坎迪奥拉先生，咱们说两句吧。就说那件我冒犯了您的事。是的——几天以前——就是动手打人那一桩。人有时候管不住自己，血一齐涌上头顶。不错，是您招惹了我，您卖面粉的价钱，超出了总司令定下的数目。不错，唐·赫罗尼莫，我的朋友，是我把您甩了出去，您看——可是——那也是没法子的事，再说——我，我想那——唉，我想是我的手自己飞了出去，做出了点什么。”
+「他要多少，就给他多少。坎迪奥拉先生讨这只鸡多少达布隆，就照数付给他。」他付了那笔敲竹杠的价钱，坎迪奥拉一点没有推让就收下了；随后我们的朋友接着这样说——
 
-“蒙特里亚先生，”坎迪奥拉说，“总有一天，萨拉戈萨会重新有官府衙门。到那时，咱们还要当面锣对面鼓地再会。”
+「坎迪奥拉先生，咱们说两句吧。就说那件我冒犯了您的事。是的——几天以前——就是动手打人那一桩。人有时候管不住自己，血一齐涌上头顶。不错，是您招惹了我，您卖面粉的价钱，超出了总司令定下的数目。不错，唐·赫罗尼莫，我的朋友，是我把您甩了出去，您看——可是——那也是没法子的事，再说——我，我想那——唉，我想是我的手自己飞了出去，做出了点什么。」
 
-“您要把这事闹到法官和公证人那里去吗？那就糟了。过去的事嘛——那是一时怒起，是无可如何的事情。如今我心里只装着一件事：我正遭着大难，天大的难。人到这个地步，是不愿得罪邻人的。”
+「蒙特里亚先生，」坎迪奥拉说，「总有一天，萨拉戈萨会重新有官府衙门。到那时，咱们还要当面锣对面鼓地再会。」
+
+「您要把这事闹到法官和公证人那里去吗？那就糟了。过去的事嘛——那是一时怒起，是无可如何的事情。如今我心里只装着一件事：我正遭着大难，天大的难。人到这个地步，是不愿得罪邻人的。」
 
 ===Original===
 “It is not much to offend him, after robbing him,” said Don Jerónimo, looking about at us all, and smiling contemptuously.
@@ -3248,15 +3408,16 @@ He moved slowly away. Montoria, seeing that several of us were about to pursue t
 “Let him go in peace. Let us have compassion on that unfortunate man.”
 
 ===Chinese===
-“抢了人，再来这么一句冒犯，也算不得什么。”唐·赫罗尼莫说罢，环视我们众人，轻蔑地笑了笑。
 
-“那也算不上抢，”唐·何塞耐心地说，“因为我做的，是总司令吩咐的事情。言语上、行为上冒犯了您，这我不否认；方才一看见您带着鸡走来，我就当即打定主意，要承认自己做错了。是我的良心在催逼我。唉，坎迪奥拉先生，我太不幸了！人得意的时节，认不得自己的过错。可是千真万确，唐·赫罗尼莫，方才见您朝我走来，我心里就起了念头，想为那几拳求您宽恕。我向您伸出那只冒犯了您的手。就是这样。我不知道自己在做什么——不，我知道：我求您饶恕我，让我们做朋友吧。唐·赫罗尼莫先生，让我们做朋友，让我们和解吧，别把一桩旧日的怨隙，酿成解不开的死仇。仇恨毒害灵魂，而想起自己行事亏欠，那记忆便以难堪的重担压在我们身上。”
+「抢了人，再来这么一句冒犯，也算不得什么。」唐·赫罗尼莫说罢，环视我们众人，轻蔑地笑了笑。
 
-“干了一回抢劫，还当几句假仁假义的话就能了结。”坎迪奥拉说罢，转过身去，悻悻然躲开人群，嘴里咕哝着：“蒙特里亚先生倒该谈谈把面粉的价钱退出来。向我讨饶！我算是活到老，什么都见识过了。”
+「那也算不上抢，」唐·何塞耐心地说，「因为我做的，是总司令吩咐的事情。言语上、行为上冒犯了您，这我不否认；方才一看见您带着鸡走来，我就当即打定主意，要承认自己做错了。是我的良心在催逼我。唉，坎迪奥拉先生，我太不幸了！人得意的时节，认不得自己的过错。可是千真万确，唐·赫罗尼莫，方才见您朝我走来，我心里就起了念头，想为那几拳求您宽恕。我向您伸出那只冒犯了您的手。就是这样。我不知道自己在做什么——不，我知道：我求您饶恕我，让我们做朋友吧。唐·赫罗尼莫先生，让我们做朋友，让我们和解吧，别把一桩旧日的怨隙，酿成解不开的死仇。仇恨毒害灵魂，而想起自己行事亏欠，那记忆便以难堪的重担压在我们身上。」
+
+「干了一回抢劫，还当几句假仁假义的话就能了结。」坎迪奥拉说罢，转过身去，悻悻然躲开人群，嘴里咕哝着：「蒙特里亚先生倒该谈谈把面粉的价钱退出来。向我讨饶！我算是活到老，什么都见识过了。」
 
 他缓步走远了。蒙特里亚见我们中有几个人正要去追那条无礼的恶狗，说道——
 
-“让他安安生生地去吧。我们都怜悯怜悯那个不幸的人吧。”
+「让他安安生生地去吧。我们都怜悯怜悯那个不幸的人吧。」
 
 ## XXVI / 第二十六章
 
@@ -3276,7 +3437,7 @@ The battles of the third, fourth, and fifth were not so bloody as the last which
 
 功勋卓著的工兵指挥官唐·马科斯·西莫诺，便是殒命于此的人之一。在城郊一带，围攻者进展甚微；费了六七天的气力，他们仍未能拿下克马达门街。
 
-当局明白，抵抗已很难再支撑多久，便试图用金钱与荣典重新唤起爱国者的斗志。在 2 月 2 日募集资财的文告里，帕拉福克斯说：“我捐出我的两块怀表和二十只银盘，这就是我剩下的全部家当。”在 2 月 4 日的文告里，他许诺授予特殊荣典，把功勋最卓著的十二人封为贵族骑士（caballeros），还专为他们创设了一种军功贵族勋位，名曰“因凡索内斯”（Infanzones）。在 2 月 9 日的文告里，他对一些市民在国难当头之际表现出的冷漠与随时准备屈服的苗头痛心疾首；在暗示这股灰心丧气之风乃法国黄金所酿成之后，他威胁说，凡自甘懦怯者必受严惩。
+当局明白，抵抗已很难再支撑多久，便试图用金钱与荣典重新唤起爱国者的斗志。在 2 月 2 日募集资财的文告里，帕拉福克斯说：「我捐出我的两块怀表和二十只银盘，这就是我剩下的全部家当。」在 2 月 4 日的文告里，他许诺授予特殊荣典，把功勋最卓著的十二人封为贵族骑士（caballeros），还专为他们创设了一种军功贵族勋位，名曰「因凡索内斯」（Infanzones）。在 2 月 9 日的文告里，他对一些市民在国难当头之际表现出的冷漠与随时准备屈服的苗头痛心疾首；在暗示这股灰心丧气之风乃法国黄金所酿成之后，他威胁说，凡自甘懦怯者必受严惩。
 
 3 日、4 日、5 日这几仗，不像我方才描述的那一场那么血腥。法国人和西班牙人都已困乏得奄奄待毙。我们在拉马格达莱纳广场扼守的几处街口都有大炮护卫，击退了敌人自帕洛马尔街和帕博斯特雷街发起的两次进攻。神学院的残躯上也架满了炮，森然林立；法军断定，用寻常手段休想把我们从那里赶走，便一刻不停地加紧坑道作业。
 
@@ -3310,7 +3471,7 @@ In this pursuit, we showed ourselves frequently; and at last emerged in the Coso
 
 一天下午（我想是 5 日那天），我们同埃斯特雷马杜拉营和圣佩德罗岩营的几个小伙子一起，待在修道院门口。我们正议论着围城战如何拖着不见分晓，人人都认为，抵抗很快就将无以为继。我们这一伙人越聚越多。唐·何塞·德·蒙特里亚走了过来，满面愁容地向我们致意，在门边一条木凳上坐了下来。
 
-“您听见他们在这儿说些什么吗，唐·何塞？”我对他说，“他们觉得，再撑不了几天了。”
+「您听见他们在这儿说些什么吗，唐·何塞？」我对他说，「他们觉得，再撑不了几天了。」
 
 ===Original===
 
@@ -3324,13 +3485,13 @@ A Franciscan who had come to nurse several dozen of the sick took up the word, a
 
 ===Chinese===
 
-“孩子们，别泄气，”他答道，“总司令在文告里说得一点不假，这城里正流通着好大一笔法国黄金呢。”
+「孩子们，别泄气，」他答道，「总司令在文告里说得一点不假，这城里正流通着好大一笔法国黄金呢。」
 
 一位来照看几十名病号的方济各会修士接过了话头，说道——
 
-“听他们说话叫人心里难受。这儿人人张口闭口都是投降。这里再也不是从前那个萨拉戈萨了。谁能相信，这竟是在第一次围城的烈火里淬炼过的民族？”
+「听他们说话叫人心里难受。这儿人人张口闭口都是投降。这里再也不是从前那个萨拉戈萨了。谁能相信，这竟是在第一次围城的烈火里淬炼过的民族？」
 
-“神父说得对！”蒙特里亚嚷道，“丢人哪！就连我们这些长了青铜心肝的人，也觉得自己被这股软弱劲儿缠上了——它蔓延起来比瘟疫还快。盘起账来，我实在不知道该怎么记‘投降’这笔新鲜账，因为我们从来还没投降过，*波拉*！倘若这尘世之后还有另一个世界——我们的宗教就是这么教我们的——我们又何必计较多活一天还是少活一天？”
+「神父说得对！」蒙特里亚嚷道，「丢人哪！就连我们这些长了青铜心肝的人，也觉得自己被这股软弱劲儿缠上了——它蔓延起来比瘟疫还快。盘起账来，我实在不知道该怎么记『投降』这笔新鲜账，因为我们从来还没投降过，*波拉*！倘若这尘世之后还有另一个世界——我们的宗教就是这么教我们的——我们又何必计较多活一天还是少活一天？」
 
 ===Original===
 
@@ -3342,11 +3503,11 @@ A Franciscan who had come to nurse several dozen of the sick took up the word, a
 
 ===Chinese===
 
-“呸，什么话，卢恩戈神父，”蒙特里亚嚷道，“不过，要是这帮过惯了从前奢侈日子的人，离了面包和肉就活不下去，那就没什么好说的了！难道就没有别的东西可吃了吗！我信的是抵抗到生命的最后一口气，不惜任何代价。我经历过可怕的变故：长子死了，孙儿也没了，我的心里盛满了悲伤；可有时对民族荣誉的顾念充塞我的灵魂，竟容不下别的情感了。我身边还剩下一个儿子，他是我此生唯一的安慰，是我家门和我姓氏的唯一指望。非但没有把他从危险里拉出来，我还坚持要他恪守防卫之责。我若失去他，会痛断肝肠而死；可是为了保全我们民族的荣誉，我甘愿让我的独子死去。”
+「呸，什么话，卢恩戈神父，」蒙特里亚嚷道，「不过，要是这帮过惯了从前奢侈日子的人，离了面包和肉就活不下去，那就没什么好说的了！难道就没有别的东西可吃了吗！我信的是抵抗到生命的最后一口气，不惜任何代价。我经历过可怕的变故：长子死了，孙儿也没了，我的心里盛满了悲伤；可有时对民族荣誉的顾念充塞我的灵魂，竟容不下别的情感了。我身边还剩下一个儿子，他是我此生唯一的安慰，是我家门和我姓氏的唯一指望。非但没有把他从危险里拉出来，我还坚持要他恪守防卫之责。我若失去他，会痛断肝肠而死；可是为了保全我们民族的荣誉，我甘愿让我的独子死去。」
 
-“照我听到的消息，”卢恩戈神父说，“奥古斯丁先生建立了勇武的奇功。看来，这一战最青翠的桂冠，合该归在教会那些出色的战士名下。”
+「照我听到的消息，」卢恩戈神父说，「奥古斯丁先生建立了勇武的奇功。看来，这一战最青翠的桂冠，合该归在教会那些出色的战士名下。」
 
-“不；我的儿子已经不再单单属于教会了。他必须放弃当教士的打算。我不能身后没有直系的子嗣。”
+「不；我的儿子已经不再单单属于教会了。他必须放弃当教士的打算。我不能身后没有直系的子嗣。」
 
 ===Original===
 
@@ -3358,9 +3519,9 @@ While he was saying this, we saw Mariquilla Candiola approaching us, sobbing; on
 
 ===Chinese===
 
-“啊，您说起子嗣和婚事来了！奥古斯丁打从军以后，一定变了个人。从前他一开口全是神学，我从没听他讲过爱情。他这个人，圣托马斯（Saint Thomas）的义理烂熟于胸，却不知道姑娘们的眼睛长在脸的哪一部分。”
+「啊，您说起子嗣和婚事来了！奥古斯丁打从军以后，一定变了个人。从前他一开口全是神学，我从没听他讲过爱情。他这个人，圣托马斯（Saint Thomas）的义理烂熟于胸，却不知道姑娘们的眼睛长在脸的哪一部分。」
 
-“奥古斯丁为了我，甘愿牺牲他心爱的圣召。倘若我们能活着熬出这场围城，皮拉尔圣母又肯赐我寿数，我打算赶紧给他娶一门亲，娶一位门第家产都同他般配的女子。”
+「奥古斯丁为了我，甘愿牺牲他心爱的圣召。倘若我们能活着熬出这场围城，皮拉尔圣母又肯赐我寿数，我打算赶紧给他娶一门亲，娶一位门第家产都同他般配的女子。」
 
 他正说着，我们望见玛丽基亚·坎迪奥拉抽抽噎噎地朝我们走来；她走到我跟前，问道——
 
@@ -3376,13 +3537,13 @@ While he was saying this, we saw Mariquilla Candiola approaching us, sobbing; on
 
 ===Chinese===
 
-“阿拉塞利先生，您见过我父亲吗？”
+「阿拉塞利先生，您见过我父亲吗？」
 
-“没有，玛丽基亚小姐，”我答道，“从昨天起我就没见过他。兴许他在自家房子的废墟里，正埋头往外扒拉点什么物件呢。”
+「没有，玛丽基亚小姐，」我答道，「从昨天起我就没见过他。兴许他在自家房子的废墟里，正埋头往外扒拉点什么物件呢。」
 
-“不在，他不在这儿，”玛丽基亚焦灼地说，“我到处都找遍了。”
+「不在，他不在这儿，」玛丽基亚焦灼地说，「我到处都找遍了。」
 
-“您到后面这一带找过吗，就在圣地亚哥（San Diego）附近？坎迪奥拉先生有时会去看看他那座‘精灵之家’（los Duendes），瞧瞧它是不是叫炮火毁了。”
+「您到后面这一带找过吗，就在圣地亚哥（San Diego）附近？坎迪奥拉先生有时会去看看他那座『精灵之家』（los Duendes），瞧瞧它是不是叫炮火毁了。」
 
 ===Original===
 
@@ -3396,13 +3557,13 @@ As she disappeared, Montoria said, “She is, I am told, the daughter of the mis
 
 ===Chinese===
 
-“我这就去！”
+「我这就去！」
 
-她走远了，蒙特里亚说道：“听说，这就是吝啬鬼坎迪奥拉的女儿。说真的，她出落得真标致，瞧着可不像是那么一头老狼生的女儿——上帝饶恕我，我是说，这么一位好人。”
+她走远了，蒙特里亚说道：「听说，这就是吝啬鬼坎迪奥拉的女儿。说真的，她出落得真标致，瞧着可不像是那么一头老狼生的女儿——上帝饶恕我，我是说，这么一位好人。」
 
-“模样儿倒不赖，”修士说，“不过依我看，这丫头可不是什么正经货。圣徒可不是坎迪奥拉家的木头上长出来的。”
+「模样儿倒不赖，」修士说，「不过依我看，这丫头可不是什么正经货。圣徒可不是坎迪奥拉家的木头上长出来的。」
 
-“不该说邻人的坏话，”唐·何塞说。
+「不该说邻人的坏话，」唐·何塞说。
 
 ===Original===
 
@@ -3418,15 +3579,15 @@ As she disappeared, Montoria said, “She is, I am told, the daughter of the mis
 
 ===Chinese===
 
-“坎迪奥拉可算不上谁家的邻人。自打丢了房子，这丫头就成天同大兵们厮混在一起。”
+「坎迪奥拉可算不上谁家的邻人。自打丢了房子，这丫头就成天同大兵们厮混在一起。」
 
-“她是在他们中间帮着照看伤员。”
+「她是在他们中间帮着照看伤员。」
 
-“也许是吧；不过照我看，她顶喜欢的是那些身强力壮、血气方刚的汉子。她那张迷人的小脸蛋上，可瞧不出一星半点的羞耻之色。”
+「也许是吧；不过照我看，她顶喜欢的是那些身强力壮、血气方刚的汉子。她那张迷人的小脸蛋上，可瞧不出一星半点的羞耻之色。」
 
-“你这条草棵里的毒蛇！”
+「你这条草棵里的毒蛇！」
 
-“我说的可是实话，”修士说，“她跟她爹是一个模子里刻出来的。外头不是把她母亲佩帕·林孔（Pepa Rincón）的闲话说尽了么？”
+「我说的可是实话，」修士说，「她跟她爹是一个模子里刻出来的。外头不是把她母亲佩帕·林孔（Pepa Rincón）的闲话说尽了么？」
 
 ===Original===
 
@@ -3442,13 +3603,13 @@ Candiola was indeed coming slowly along the Coso, and came up to the convent doo
 
 ===Chinese===
 
-“兴许她从前爱呷上那么一小口，好让自己快活快活。”
+「兴许她从前爱呷上那么一小口，好让自己快活快活。」
 
-“那种快活倒也不坏。她被第三个相好的抛弃之后，唐·赫罗尼莫先生就把她收留了。”
+「那种快活倒也不坏。她被第三个相好的抛弃之后，唐·赫罗尼莫先生就把她收留了。」
 
-“够了，别再搬弄是非了，”蒙特里亚说，“哪怕谈论的是天下最坏的人，我们至少也该把评判留给他们的良心。”
+「够了，别再搬弄是非了，」蒙特里亚说，「哪怕谈论的是天下最坏的人，我们至少也该把评判留给他们的良心。」
 
-“把天下坎迪奥拉们的灵魂凑在一块儿，我也不肯出一个铜板，”修士答道，“喏，唐·赫罗尼莫先生来了，要是我没认错的话。他已经瞧见我们了，正往这边来呢。”
+「把天下坎迪奥拉们的灵魂凑在一块儿，我也不肯出一个铜板，」修士答道，「喏，唐·赫罗尼莫先生来了，要是我没认错的话。他已经瞧见我们了，正往这边来呢。」
 
 果不其然，坎迪奥拉正沿着科索大街缓步走来，走到了修道院门口。
 
@@ -3466,15 +3627,15 @@ Candiola was indeed coming slowly along the Coso, and came up to the convent doo
 
 ===Chinese===
 
-“您好啊，唐·赫罗尼莫先生，”蒙特里亚说，“我一门心思盼着，咱们之间那点旧怨早已烟消云散了呢。”
+「您好啊，唐·赫罗尼莫先生，」蒙特里亚说，「我一门心思盼着，咱们之间那点旧怨早已烟消云散了呢。」
 
-“方才您那位天真烂漫的年轻女儿还在这儿找您呢，”卢恩戈不怀好意地说。
+「方才您那位天真烂漫的年轻女儿还在这儿找您呢，」卢恩戈不怀好意地说。
 
-“她在哪儿？”
+「她在哪儿？」
 
-“她到圣地亚哥那边去了，”一个士兵说，“兴许叫这附近哪一路法军掳了去。”
+「她到圣地亚哥那边去了，」一个士兵说，「兴许叫这附近哪一路法军掳了去。」
 
-“他们兴许会敬她三分，因为知道她是唐·赫罗尼莫先生的千金，”卢恩戈说，“他们在这儿传的那些话，可是真的，坎迪奥拉朋友？”
+「他们兴许会敬她三分，因为知道她是唐·赫罗尼莫先生的千金，」卢恩戈说，「他们在这儿传的那些话，可是真的，坎迪奥拉朋友？」
 
 ===Original===
 
@@ -3488,13 +3649,13 @@ Candiola was indeed coming slowly along the Coso, and came up to the convent doo
 
 ===Chinese===
 
-“什么话？”
+「什么话？」
 
-“说您到法军防线里头去过，同那伙匪兵嘀嘀咕咕地攀谈？”
+「说您到法军防线里头去过，同那伙匪兵嘀嘀咕咕地攀谈？」
 
-“我？好恶毒的谰言！”吝啬鬼嚷了起来，“是我的仇人在造这种谣，想毁了我。散布这些话的，莫非就是您，蒙特里亚先生？”
+「我？好恶毒的谰言！」吝啬鬼嚷了起来，「是我的仇人在造这种谣，想毁了我。散布这些话的，莫非就是您，蒙特里亚先生？」
 
-“连想都没想过，”这位爱国者说，“不过旁人说这话，我倒是确实听见过。我记得我还替您分辩来着，向他们担保，坎迪奥拉先生绝做不出卖身投靠法军的事。”
+「连想都没想过，」这位爱国者说，「不过旁人说这话，我倒是确实听见过。我记得我还替您分辩来着，向他们担保，坎迪奥拉先生绝做不出卖身投靠法军的事。」
 
 ===Original===
 
@@ -3508,13 +3669,13 @@ Candiola was indeed coming slowly along the Coso, and came up to the convent doo
 
 ===Chinese===
 
-“我的仇人，我的仇人要毁了我！他们编排出多少谰言来糟践我！家产我已经丢了，他们还要我名誉扫地。诸位先生，我在松布拉街（Calle de la Sombra）的房子塌了半边屋顶。天下哪有我这样的祸事！我在这边圣方济各修道院背后、挨着圣地亚哥园子的那座宅子倒还完好；可是叫队伍占着，他们非把它彻底作践完不可——那可是座漂亮的宅子。”
+「我的仇人，我的仇人要毁了我！他们编排出多少谰言来糟践我！家产我已经丢了，他们还要我名誉扫地。诸位先生，我在松布拉街（Calle de la Sombra）的房子塌了半边屋顶。天下哪有我这样的祸事！我在这边圣方济各修道院背后、挨着圣地亚哥园子的那座宅子倒还完好；可是叫队伍占着，他们非把它彻底作践完不可——那可是座漂亮的宅子。」
 
-“那宅子值不了几个钱，唐·赫罗尼莫先生，”修士说，“要是我没记错，已经有十年没人肯住里头了。”
+「那宅子值不了几个钱，唐·赫罗尼莫先生，」修士说，「要是我没记错，已经有十年没人肯住里头了。」
 
-“那是因为有几个疯子放出话来，说里头闹鬼。这事就不提了。你们在这附近见过我女儿吗？”
+「那是因为有几个疯子放出话来，说里头闹鬼。这事就不提了。你们在这附近见过我女儿吗？」
 
-“那朵童贞的白百合到圣地亚哥找她那位慈爱的爸爸去了。”
+「那朵童贞的白百合到圣地亚哥找她那位慈爱的爸爸去了。」
 
 ===Original===
 
@@ -3528,13 +3689,13 @@ Candiola was indeed coming slowly along the Coso, and came up to the convent doo
 
 ===Chinese===
 
-“我女儿是全然昏了头了。”
+「我女儿是全然昏了头了。」
 
-“差不多是这么回事。”
+「差不多是这么回事。」
 
-“说起来，这全得怪蒙特里亚先生。我那些歹毒的仇人连口气都不让我喘。”
+「说起来，这全得怪蒙特里亚先生。我那些歹毒的仇人连口气都不让我喘。」
 
-“您说什么？”我的这位恩主嚷了起来，“这孩子从她娘那里继承来的坏行径，怎么会怪到我头上？我是想说（我这张该死的舌头！）——她娘是位贤德的夫人。”
+「您说什么？」我的这位恩主嚷了起来，「这孩子从她娘那里继承来的坏行径，怎么会怪到我头上？我是想说（我这张该死的舌头！）——她娘是位贤德的夫人。」
 
 ===Original===
 
@@ -3546,11 +3707,11 @@ Don José de Montoria turned white on hearing this, and stepped hastily towards 
 
 ===Chinese===
 
-“蒙特里亚先生的羞辱和轻蔑，动不了我一根毫毛，”吝啬鬼说，话里带着刻毒的鄙夷，“唐·何塞先生与其来羞辱我，不如管教管教他的宝贝儿子奥古斯丁——就是那个把我女儿的魂儿都勾走了的浪荡子。不，就算他跪着求我，我也决不把女儿嫁给他。他想把她从我手里抢走。好一个体面人物，那位唐·奥古斯丁！不，不行，他休想娶她为妻。她配得上更好的，好得多的，我的玛丽基亚！”
+「蒙特里亚先生的羞辱和轻蔑，动不了我一根毫毛，」吝啬鬼说，话里带着刻毒的鄙夷，「唐·何塞先生与其来羞辱我，不如管教管教他的宝贝儿子奥古斯丁——就是那个把我女儿的魂儿都勾走了的浪荡子。不，就算他跪着求我，我也决不把女儿嫁给他。他想把她从我手里抢走。好一个体面人物，那位唐·奥古斯丁！不，不行，他休想娶她为妻。她配得上更好的，好得多的，我的玛丽基亚！」
 
 唐·何塞·德·蒙特里亚听了这话，脸色刷地白了，急步朝坎迪奥拉逼过去，无疑是要重演安东·特里约街的那一幕了。但他硬生生克制住自己，用一种悲恸的声音说道——
 
-“我的上帝，求您赐我力量，管住我的怒火。在这个人面前，难道还能保持克制、心怀谦卑吗？我曾为自己冒犯他的事向他赔过罪，我曾在他面前折节自贬，我曾向他伸出友谊之手；可他如今却在这里，用最叫人作呕的方式糟践我、羞辱我。可怜虫！打我吧，杀了我吧，把我的血喝干，再把我的骨头拿去卖掉做纽扣；可别让你那条毒舌，把耻辱泼到我心爱的儿子身上。你说我奥古斯丁的这些话，究竟是什么意思？”
+「我的上帝，求您赐我力量，管住我的怒火。在这个人面前，难道还能保持克制、心怀谦卑吗？我曾为自己冒犯他的事向他赔过罪，我曾在他面前折节自贬，我曾向他伸出友谊之手；可他如今却在这里，用最叫人作呕的方式糟践我、羞辱我。可怜虫！打我吧，杀了我吧，把我的血喝干，再把我的骨头拿去卖掉做纽扣；可别让你那条毒舌，把耻辱泼到我心爱的儿子身上。你说我奥古斯丁的这些话，究竟是什么意思？」
 
 ===Original===
 
@@ -3562,9 +3723,9 @@ Candiola, alarmed at these words, entered the convent gate. Father Luengo took M
 
 ===Chinese===
 
-“是实话。”
+「是实话。」
 
-“我按捺不住了！诸位先生，请给我这份克制作个见证。我不想撒开性子。我不想践踏任何人。我不想触犯上帝。我饶恕这个人的谰言；但有一个条件——他得立刻从我眼前消失，因为一看见他，我就保不住自己会干出什么来。”
+「我按捺不住了！诸位先生，请给我这份克制作个见证。我不想撒开性子。我不想践踏任何人。我不想触犯上帝。我饶恕这个人的谰言；但有一个条件——他得立刻从我眼前消失，因为一看见他，我就保不住自己会干出什么来。」
 
 坎迪奥拉听了这些话慌了神，一头躲进修道院大门里去了。卢恩戈神父搀着蒙特里亚沿科索大街走开了。
 
@@ -3582,11 +3743,11 @@ Candiola was seized by many hands, pounded and torn, and pulled about more than 
 
 与此同时，那边的士兵中间开始响起一阵怒气冲冲的嗡嗡声，透着对玛丽基亚之父的敌意；而他呢，这类场面见得多了，竟不觉得有什么反常。他想要脱身走开，众人却把他推过来搡过去；他们揪住他不放，不知怎么一来，他就被那群气势汹汹的人飞快地架进了回廊。这时一个声音怒声喊道——
 
-“扔井里去，把他扔到井里去！”
+「扔井里去，把他扔到井里去！」
 
 无数只手抓住了坎迪奥拉，捶他、撕他、拽他，比以往任何时候都折腾得凶。
 
-“他就是那种到处向队伍散发法国贿金的家伙，”一个人说。
+「他就是那种到处向队伍散发法国贿金的家伙，」一个人说。
 
 ===Original===
 
@@ -3598,9 +3759,9 @@ And this was the truth.
 
 ===Chinese===
 
-“就是，就是！”另一些人喊道，“听说昨天他还在市场上转悠，四处撒钱呢。”
+「就是，就是！」另一些人喊道，「听说昨天他还在市场上转悠，四处撒钱呢。」
 
-“诸位先生，”这个倒霉蛋用哽咽的嗓音说，“我向你们起誓，我从来没有撒过什么钱。”
+「诸位先生，」这个倒霉蛋用哽咽的嗓音说，「我向你们起誓，我从来没有撒过什么钱。」
 
 而这是实情。
 
@@ -3614,9 +3775,9 @@ One of my comrades and I tried for awhile to save Candiola from certain death; b
 
 ===Chinese===
 
-“据说昨天夜里，有人瞧见他鬼鬼祟祟地溜进了法军营地。”
+「据说昨天夜里，有人瞧见他鬼鬼祟祟地溜进了法军营地。」
 
-“他天亮才回来的。扔井里去！”
+「他天亮才回来的。扔井里去！」
 
 我和一位战友一时里想救坎迪奥拉逃脱这场必死之灾；但全凭苦苦哀求与百般劝解才算奏了效，我们说——
 
@@ -3630,9 +3791,9 @@ These pleadings, and my prayers and those of my friend, softened the soldiers a 
 
 ===Chinese===
 
-“弟兄们，可别造孽。这个可笑的老可怜虫能有什么危害？”
+「弟兄们，可别造孽。这个可笑的老可怜虫能有什么危害？」
 
-“是真的，”坎迪奥拉说，带着绝望之人才有的平静，“我这个成天忙着接济穷苦的人，能有什么危害？别杀我！你们是埃斯特雷马杜拉营和圣佩德罗岩营的士兵；你们都是好汉子。你们烧特内里亚斯区那些房子的时候，我还在里头捡到过一只鸡，后来卖了一个达布隆（doubloon）金币呢。谁说我把自己卖给法国人了？我恨他们；我看他们一眼都受不了；我爱你们胜过爱自己的性命。我已经一无所有了。至少，留我一条命吧。”
+「是真的，」坎迪奥拉说，带着绝望之人才有的平静，「我这个成天忙着接济穷苦的人，能有什么危害？别杀我！你们是埃斯特雷马杜拉营和圣佩德罗岩营的士兵；你们都是好汉子。你们烧特内里亚斯区那些房子的时候，我还在里头捡到过一只鸡，后来卖了一个达布隆（doubloon）金币呢。谁说我把自己卖给法国人了？我恨他们；我看他们一眼都受不了；我爱你们胜过爱自己的性命。我已经一无所有了。至少，留我一条命吧。」
 
 这一番哀告，加上我和我朋友的说情，把士兵们的心说软了几分；等到他们头一阵怒火过去，我们就不费什么事救下了这个可怜的老头儿。士兵们不久便换防离去了，他也就彻底安全了；可是我们救了他的性命、递给他一块面包时，他竟连一声道谢也没有。过了一会儿，他缓过气来、能走路了，便出了这条街，找他女儿去了。
 
@@ -3654,9 +3815,10 @@ At night both armies seemed given over to peaceful repose. The rough blows of th
 “Yes,” said Mariquilla; “my heart tells me that we have passed the hard part of our life, and that now we shall have peaceful days. The siege will soon be finished; because, according to what my father says, this holding out can be only a matter of days. This morning I went to the Pilar; when I knelt before the Virgin, it seemed to me that our holy Lady looked at me and smiled. Then I came out of the church, my heart was beating with a keen delight. I looked at the sky, and the bombs seemed to me like toys; I looked at the wounded, and it seemed to me that they were all healed; I looked at the people, and could almost believe that they all felt the same happiness which was overflowing my bosom. I do not know how it is with me today, I am so happy. God and the Virgin have surely taken pity on us; and this beating of my heart, this joyous restlessness, without care for what may happen, must mean good fortune after so many tears!”
 
 ===Chinese===
-“我们没地方待了，”玛丽基亚说。“我们先是在奥尔加诺巷（Órgano）的一个门廊里落脚，可被人撵了出来。为什么这么多人恨我可怜的父亲？他碍着他们什么了？后来我们躲进乌雷亚斯街的一个角落，从那儿也被撵了出来。再后来我们在科索大街一座拱门底下坐下，原本在那儿的人一见我们，全躲开了。我父亲气得要命。”
-“我心尖上的玛丽基亚，”奥古斯丁说，“但愿这场围城早早地就这样或那样地了结。若是活着不能幸福，我只求上帝让我们俩一同死去。我不知道为什么，身处这么多不幸之中，我心里却盛满了盼望；不知道为什么我净怀着这些快活的念头，心里总转着一个明朗的将来。为什么不能呢？难道一切就该是可怕而不幸的吗？我家遭的难已经够深重了。我母亲既不接受安慰，也不愿意接受任何安慰。谁也没法把她从我哥哥和我侄儿遗体所在的地方拉开；哪怕我们硬把她带到再远的地方，她立刻便顺着街上的石板，手脚并用地往回爬，一心只想回到那儿去。她，还有我姐姐和我嫂子，看着都叫人心酸——饭不肯吃，祷告时满口谵语，把诸位圣徒的名字都念得颠三倒四。今天下午，我们总算想法子把她们抬到了一处避风安身的地方，硬逼着她们歇了一小会儿，吃下了一点点东西。玛丽基亚，上帝待我家里人何其狠心！我难道没有理由盼望，他终有一天会怜悯我们吗？”
-“是啊，”玛丽基亚说，“我心里有个声音说，我们这辈子最苦的日子已经熬过去了，往后就是太平日子了。围城快结束了；因为照我父亲的说法，这一撑，顶多只剩几天的事。今天早晨我去了皮拉尔圣母教堂；我跪在圣母面前时，只觉得我们的至圣圣母望着我，笑了。随后我走出教堂，心口跳得又急又甜。我望望天，那些炸弹在我眼里竟像玩具；我望望伤员，觉得他们一个个全好了；我望望众人，几乎相信他们人人心里都怀着同样一份幸福，正在我胸口满得往外溢。我不知道今天是怎么了，我这么快活。上帝和圣母一定是动了怜悯我们的心；我这心跳，这欢喜的不安生，这什么都不放在心上的劲儿，流了那么多眼泪之后，必定是苦尽甘来的兆头！”
+
+「我们没地方待了，」玛丽基亚说。「我们先是在奥尔加诺巷（Órgano）的一个门廊里落脚，可被人撵了出来。为什么这么多人恨我可怜的父亲？他碍着他们什么了？后来我们躲进乌雷亚斯街的一个角落，从那儿也被撵了出来。再后来我们在科索大街一座拱门底下坐下，原本在那儿的人一见我们，全躲开了。我父亲气得要命。」
+「我心尖上的玛丽基亚，」奥古斯丁说，「但愿这场围城早早地就这样或那样地了结。若是活着不能幸福，我只求上帝让我们俩一同死去。我不知道为什么，身处这么多不幸之中，我心里却盛满了盼望；不知道为什么我净怀着这些快活的念头，心里总转着一个明朗的将来。为什么不能呢？难道一切就该是可怕而不幸的吗？我家遭的难已经够深重了。我母亲既不接受安慰，也不愿意接受任何安慰。谁也没法把她从我哥哥和我侄儿遗体所在的地方拉开；哪怕我们硬把她带到再远的地方，她立刻便顺着街上的石板，手脚并用地往回爬，一心只想回到那儿去。她，还有我姐姐和我嫂子，看着都叫人心酸——饭不肯吃，祷告时满口谵语，把诸位圣徒的名字都念得颠三倒四。今天下午，我们总算想法子把她们抬到了一处避风安身的地方，硬逼着她们歇了一小会儿，吃下了一点点东西。玛丽基亚，上帝待我家里人何其狠心！我难道没有理由盼望，他终有一天会怜悯我们吗？」
+「是啊，」玛丽基亚说，「我心里有个声音说，我们这辈子最苦的日子已经熬过去了，往后就是太平日子了。围城快结束了；因为照我父亲的说法，这一撑，顶多只剩几天的事。今天早晨我去了皮拉尔圣母教堂；我跪在圣母面前时，只觉得我们的至圣圣母望着我，笑了。随后我走出教堂，心口跳得又急又甜。我望望天，那些炸弹在我眼里竟像玩具；我望望伤员，觉得他们一个个全好了；我望望众人，几乎相信他们人人心里都怀着同样一份幸福，正在我胸口满得往外溢。我不知道今天是怎么了，我这么快活。上帝和圣母一定是动了怜悯我们的心；我这心跳，这欢喜的不安生，这什么都不放在心上的劲儿，流了那么多眼泪之后，必定是苦尽甘来的兆头！」
 
 ===Original===
 “All that you say is true,” said Augustine, holding Mariquilla lovingly to him. “Your presentiments are laws; your heart, one with the divine, cannot be deceived. Listening to you, it seems to me as if the troubles that crush us melt away in the air, and I breathe with delight the breath of happiness. I hope that your father will not oppose your marrying me.”
@@ -3664,9 +3826,10 @@ At night both armies seemed given over to peaceful repose. The rough blows of th
 “Yes, Mariquilla, it will soon be finished, and we will be married. My father wishes me to marry.”
 
 ===Chinese===
-“你说的句句是真，”奥古斯丁说着，把玛丽基亚疼爱地搂在怀里。“你的预感就是律法；你的心同神的心相通，是受不到欺瞒的。听着你说话，我仿佛觉得压碎我们的那些苦难都在空气里融化了，我快活地吸进一口幸福的气息。但愿你父亲不会反对你嫁给我。”
-“我父亲是个好人，”玛丽基亚说。“我相信，若不是城里街坊们这样一再作践他，他本会仁慈得多。可他们连看他一眼都看不下去。今天下午，他在圣方济各修道院的回廊里又狠狠挨了一顿打；他到科索大街来寻我时，气得发了疯，赌咒发誓要报仇。我劝他息怒，可全是白搭。人家到处撵我们。他攥紧两个拳头，怒冲冲地吓唬那些在我们近旁的人。随后他拔腿跑开，上这儿来了。我原以为他是来看看这座宅子——这是我们自家的房子——可曾叫他们毁了。我便跟了来。他听见我的脚步声，回过身来，像是吓了一跳，对我说：‘多管闲事的蠢丫头，谁叫你跟着我？’我什么也没答；但见他直朝法军阵线走去，像是要过去的架势，我想要拦住他，便说：‘爸爸，你要去哪儿？’他这才答话：‘你可知道，我那位去年在萨拉戈萨当过差的朋友——瑞士人唐·卡洛斯·林德内尔（Don Carlos Lindener）上尉——如今在法国军队里？我要去见他。我记得他还欠着我一笔钱呢。’他叫我待在这儿，自己往前去了。我害怕，要是他的仇家知道他到法军那边去过，会骂他是叛徒。也许是我对他的疼爱太深，可我总觉得，那样的事他是做不出来的。不过我怕是要出什么乱子了，就为这个，我也盼着围城早些了结。围城真的快结束了吧，奥古斯丁？”
-“是的，玛丽基亚，快结束了，我们就成婚。我父亲是一心盼着我成家的。”
+
+「你说的句句是真，」奥古斯丁说着，把玛丽基亚疼爱地搂在怀里。「你的预感就是律法；你的心同神的心相通，是受不到欺瞒的。听着你说话，我仿佛觉得压碎我们的那些苦难都在空气里融化了，我快活地吸进一口幸福的气息。但愿你父亲不会反对你嫁给我。」
+「我父亲是个好人，」玛丽基亚说。「我相信，若不是城里街坊们这样一再作践他，他本会仁慈得多。可他们连看他一眼都看不下去。今天下午，他在圣方济各修道院的回廊里又狠狠挨了一顿打；他到科索大街来寻我时，气得发了疯，赌咒发誓要报仇。我劝他息怒，可全是白搭。人家到处撵我们。他攥紧两个拳头，怒冲冲地吓唬那些在我们近旁的人。随后他拔腿跑开，上这儿来了。我原以为他是来看看这座宅子——这是我们自家的房子——可曾叫他们毁了。我便跟了来。他听见我的脚步声，回过身来，像是吓了一跳，对我说：『多管闲事的蠢丫头，谁叫你跟着我？』我什么也没答；但见他直朝法军阵线走去，像是要过去的架势，我想要拦住他，便说：『爸爸，你要去哪儿？』他这才答话：『你可知道，我那位去年在萨拉戈萨当过差的朋友——瑞士人唐·卡洛斯·林德内尔（Don Carlos Lindener）上尉——如今在法国军队里？我要去见他。我记得他还欠着我一笔钱呢。』他叫我待在这儿，自己往前去了。我害怕，要是他的仇家知道他到法军那边去过，会骂他是叛徒。也许是我对他的疼爱太深，可我总觉得，那样的事他是做不出来的。不过我怕是要出什么乱子了，就为这个，我也盼着围城早些了结。围城真的快结束了吧，奥古斯丁？」
+「是的，玛丽基亚，快结束了，我们就成婚。我父亲是一心盼着我成家的。」
 
 ===Original===
 “Who is your father? What is his name? Is it not time yet to tell me that?”
@@ -3675,10 +3838,11 @@ At night both armies seemed given over to peaceful repose. The rough blows of th
 “I will reveal it to you in good time, and when in telling it to you I can give you good news with it.”
 
 ===Chinese===
-“你父亲是谁？他叫什么名字？如今还不到告诉我的时候吗？”
-“改天自会告诉你。我父亲是萨拉戈萨数一数二的人物，深受众人爱戴。何必还要多问呢？”
-“昨天我就想打听来着。我好奇嘛。我在科索大街上遇见几位熟人，便问他们：‘你们可知道是哪位老爷没了长子？’可这样的人家太多了，他们只是拿我取笑。”
-“时机成熟时我自会向你挑明，而且那时连同这话一起，我还能给你带去好消息。”
+
+「你父亲是谁？他叫什么名字？如今还不到告诉我的时候吗？」
+「改天自会告诉你。我父亲是萨拉戈萨数一数二的人物，深受众人爱戴。何必还要多问呢？」
+「昨天我就想打听来着。我好奇嘛。我在科索大街上遇见几位熟人，便问他们：『你们可知道是哪位老爷没了长子？』可这样的人家太多了，他们只是拿我取笑。」
+「时机成熟时我自会向你挑明，而且那时连同这话一起，我还能给你带去好消息。」
 
 ===Original===
 “Augustine, if I marry you, I wish that you would take me away from Saragossa for several days. I want for a little time to see other houses, other trees, other scenes. I wish to live for some days in places where these things are not, among which I have suffered so much.”
@@ -3686,9 +3850,10 @@ At night both armies seemed given over to peaceful repose. The rough blows of th
 “Augustine,” added Mariquilla, in a sleepy voice, “I wish that, after we return from our journey, that we might rebuild the house where I was born. The cypress-tree is still standing.”
 
 ===Chinese===
-“奥古斯丁，我若是嫁给你，我想让你带我离开萨拉戈萨几天。我想暂时去看看别的房子、别的树木、别的景致。我想在没有这些东西的地方住上些日子——在这些东西中间，我受的苦实在太多了。”
-“好的，玛丽基亚，我的灵魂！”蒙特里亚喊道，欢喜得忘乎所以，“我们想去哪儿就去哪儿，离这儿远远的，明天就去也成；不，明天不成，围城还解不了呢。那就后天，总而言之，总有一天，等——上帝成全的时候。”
-“奥古斯丁，”玛丽基亚又添了一句，声音里已带睡意，“但愿我们旅行回来之后，能把我出生的那座房子重新盖起来。那棵柏树还立着呢。”
+
+「奥古斯丁，我若是嫁给你，我想让你带我离开萨拉戈萨几天。我想暂时去看看别的房子、别的树木、别的景致。我想在没有这些东西的地方住上些日子——在这些东西中间，我受的苦实在太多了。」
+「好的，玛丽基亚，我的灵魂！」蒙特里亚喊道，欢喜得忘乎所以，「我们想去哪儿就去哪儿，离这儿远远的，明天就去也成；不，明天不成，围城还解不了呢。那就后天，总而言之，总有一天，等——上帝成全的时候。」
+「奥古斯丁，」玛丽基亚又添了一句，声音里已带睡意，「但愿我们旅行回来之后，能把我出生的那座房子重新盖起来。那棵柏树还立着呢。」
 
 ===Original===
 Mariquilla’s head drooped forward, showing that she was half overcome with sleep.
@@ -3697,10 +3862,11 @@ Mariquilla’s head drooped forward, showing that she was half overcome with sle
 “Sleep in my arms, Mariquilla,” said Augustine; “and may the peace that now fills thy soul not leave thee when thou wakest.”
 
 ===Chinese===
+
 玛丽基亚的头向前垂了下去，看得出，睡意已把她征服了一半。
-“想睡了吗，可怜的小东西？”我的朋友对她说道，把她搂进怀里。
-“我已经好几夜没合过眼了，”姑娘阖上眼睛答道，“焦愁、悲伤和害怕，一直让我睁着眼。今夜困倦把我压倒了，我这会儿心里这么安宁，安宁得只想睡去。”
-“就在我怀里睡吧，玛丽基亚，”奥古斯丁说，“愿此刻盈满你心灵的这份安宁，在你醒来时也不离开你。”
+「想睡了吗，可怜的小东西？」我的朋友对她说道，把她搂进怀里。
+「我已经好几夜没合过眼了，」姑娘阖上眼睛答道，「焦愁、悲伤和害怕，一直让我睁着眼。今夜困倦把我压倒了，我这会儿心里这么安宁，安宁得只想睡去。」
+「就在我怀里睡吧，玛丽基亚，」奥古斯丁说，「愿此刻盈满你心灵的这份安宁，在你醒来时也不离开你。」
 
 ===Original===
 After a little while, when we thought her sleeping, Mariquilla, half asleep and half awake, said﻿—
@@ -3708,8 +3874,9 @@ After a little while, when we thought her sleeping, Mariquilla, half asleep and 
 Then she spoke no more, and slept profoundly. Augustine sat upon the ground, holding her on his knees and in his arms. I covered her feet with my cloak.
 
 ===Chinese===
+
 过了片刻，我们都以为她睡着了，玛丽基亚却半睡半醒地说——
-“奥古斯丁，我不愿让我那好堂娜·格韦迪塔离开我；我们刚订亲那阵子，她把我们照应得多好。你如今该信了吧，我说我父亲是到法国人营里讨账去了——”
+「奥古斯丁，我不愿让我那好堂娜·格韦迪塔离开我；我们刚订亲那阵子，她把我们照应得多好。你如今该信了吧，我说我父亲是到法国人营里讨账去了——」
 说完她便不再作声，沉沉睡去。奥古斯丁坐在地上，把她抱在膝头、搂在怀中。我用斗篷盖住了她的双脚。
 
 ===Original===
@@ -3718,9 +3885,10 @@ Augustine and I were silent, so that our voices might not disturb the sleep of t
 “This noise indicates that they are mining from San Diego. They have a part of that building. Until now they have not been able to reach the wine-cellars of the Convent of San Francisco. If, by bad luck, they have discovered that the passage from San Diego to San Francisco is easy by the way under this house, it is probable that this is the passage that is being opened now.”
 
 ===Chinese===
+
 奥古斯丁和我都默不作声，免得人声搅扰姑娘的睡眠。这地方相当冷清。我们背后就是精灵之家，紧挨着圣方济各修道院，对面是圣地亚哥学院，学院的果园围着高高的土墙，墙上开着几个口子，通向歪歪扭扭的窄巷。换岗下来的哨兵，还有开赴前哨线或从那儿返回的分队，正打这些窄巷里穿行。休战是完全的，而这番歇息意味着第二天必有一场大战。寂静之中，我突然听得脚底下、大地的深处传来一阵闷闷的凿击声。我明白，法国坑道工兵的镐头已经掘到这个地方了，便把自己的猜测告诉了奥古斯丁。他凝神听了听，然后对我说——
-“这听上去果然像坑道作业。可他们怎么到得了这儿？他们从耶路撒冷修道院那边开掘的坑道，全都被我们截断了。他们还怎么迈得开步子，而不撞上我们的人？”
-“这声响表明，他们是从圣地亚哥那边掘过来的。那座建筑有一部分在他们手里。直到如今，他们一直够不着圣方济各修道院的酒窖。倘若倒霉，他们发现从圣地亚哥到圣方济各，走这座房子底下这条路甚是便当，那么眼下正开掘的，多半便是这条通道。”
+「这听上去果然像坑道作业。可他们怎么到得了这儿？他们从耶路撒冷修道院那边开掘的坑道，全都被我们截断了。他们还怎么迈得开步子，而不撞上我们的人？」
+「这声响表明，他们是从圣地亚哥那边掘过来的。那座建筑有一部分在他们手里。直到如今，他们一直够不着圣方济各修道院的酒窖。倘若倒霉，他们发现从圣地亚哥到圣方济各，走这座房子底下这条路甚是便当，那么眼下正开掘的，多半便是这条通道。」
 
 ===Original===
 “Run this instant to the convent,” he said to me. “Go down into the cellar, and if you hear the noise, tell Renovales what is going on. If anything happens, call me, and I will follow.”
@@ -3729,9 +3897,10 @@ Augustine remained alone with Mariquilla. I went to the San Francisco, and going
 We remained talking over this matter until morning. At break of day Augustine came, very happy, and saying that he had found a lodging for Mariquilla in the same place where his family was established. Then we prepared for a strong effort that day, because the French, who already held the hospital, or rather its ruins, threatened to attack the San Francisco, not by the underground way, but in the open, and by the light of the sun.
 
 ===Chinese===
-“你这就跑去修道院，”他对我说，“下到地窖里去，若听得见那声响，就把这情形告诉雷诺瓦莱斯。万一出了什么事，就来叫我，我随后便到。”
+
+「你这就跑去修道院，」他对我说，「下到地窖里去，若听得见那声响，就把这情形告诉雷诺瓦莱斯。万一出了什么事，就来叫我，我随后便到。」
 奥古斯丁独自留下陪着玛丽基亚。我去了圣方济各修道院，下到地窖里，同其他几位爱国者一起遇见一名工兵军官；我把心里的担忧一说，他便对我讲道——
-“他们从耶路撒冷修道院和医院那边、取道圣恩格拉西亚街底下的坑道，是到不了这里的，因为我方的地雷已经废了他们的坑道，我们只需几个人便能把他们顶住。在这座建筑底下，我们掌握着教堂的地下室、酒窖，以及通向东面回廊的其他几处地窖。修道院有一片地方尚未经过坑道开掘，就是西面和南面；但那边没有地窖，我们也不认为值得开掘坑道，因为他们不大可能从那两边朝我们逼近。紧邻的那座房子在我们手里；我在地下察看过，发现它的地窖同牧师会堂（chapter house）的地窖几乎连成一体。他们若是占了这座精灵之家，运炸药过来、把整个南面和西面统统炸上天，是轻而易举的事；可那房子是我们的，从那儿到圣地亚哥和圣罗莎（Santa Rosa）对面的法军阵地，还隔着老远的一段路。他们多半不会从那个地方进攻我们，而且据我所知，这座房子同圣地亚哥或圣罗莎之间，并没有什么现成的通道，能容他们不声不响地推进。”
+「他们从耶路撒冷修道院和医院那边、取道圣恩格拉西亚街底下的坑道，是到不了这里的，因为我方的地雷已经废了他们的坑道，我们只需几个人便能把他们顶住。在这座建筑底下，我们掌握着教堂的地下室、酒窖，以及通向东面回廊的其他几处地窖。修道院有一片地方尚未经过坑道开掘，就是西面和南面；但那边没有地窖，我们也不认为值得开掘坑道，因为他们不大可能从那两边朝我们逼近。紧邻的那座房子在我们手里；我在地下察看过，发现它的地窖同牧师会堂（chapter house）的地窖几乎连成一体。他们若是占了这座精灵之家，运炸药过来、把整个南面和西面统统炸上天，是轻而易举的事；可那房子是我们的，从那儿到圣地亚哥和圣罗莎（Santa Rosa）对面的法军阵地，还隔着老远的一段路。他们多半不会从那个地方进攻我们，而且据我所知，这座房子同圣地亚哥或圣罗莎之间，并没有什么现成的通道，能容他们不声不响地推进。」
 我们就这样谈论着这件事，一直谈到天明。破晓时分，奥古斯丁来了，欢天喜地，说他在自己一家人安身的地方，为玛丽基亚寻得了一处落脚之处。于是我们准备迎接当天的恶战，因为已经占据了医院——不如说医院的废墟——的法军，扬言要攻打圣方济各修道院：不是从地底下的路来，而是从明处来，趁着太阳的光亮来。
 
 ## XXVIII / 第二十八章
@@ -3760,11 +3929,12 @@ Don José de Montoria, finding himself in the barricade of La Cruz del Coso, got
 He made tremendous efforts of endurance, but almost lost consciousness, more from the serious nature of his wound, than merely from loss of blood, after being without food and sleep, and in such trouble during these past days. Although he begged us to leave him there against the wall, so that he should not miss a single detail of the battle, we carried him to his lodging, which was also in the Coso, at the corner of the Calle del Refugio. The family had been installed in an upper room. The house was all full of wounded, and the numbers of bodies deposited there very nearly obstructed the entrance. It was difficult to get through the narrow doorway and the rooms within, because the men who had gone there to die, crowded the place, and it was not easy to distinguish between the living and the dead.
 
 ===Chinese===
-“阿拉塞利先生，有东西挡在我眼前了。我什么都看不见。这血真该死，最需要把它留住的时候，它偏偏流得这么急。您扶我一把，可好？”
 
-“先生，”我应声跑到他跟前，扶住他，说道，“您还是回住处去的好。”
+「阿拉塞利先生，有东西挡在我眼前了。我什么都看不见。这血真该死，最需要把它留住的时候，它偏偏流得这么急。您扶我一把，可好？」
 
-“不，我就想待在这儿。可是，阿拉塞利先生，我要是再这么流下去，这些血究竟见鬼流到哪儿去了？我只觉得两条腿像塞满了棉花。我像一只空口袋似的直往地上倒。”
+「先生，」我应声跑到他跟前，扶住他，说道，「您还是回住处去的好。」
+
+「不，我就想待在这儿。可是，阿拉塞利先生，我要是再这么流下去，这些血究竟见鬼流到哪儿去了？我只觉得两条腿像塞满了棉花。我像一只空口袋似的直往地上倒。」
 
 他以超人的毅力强撑着，却几乎失了知觉——与其说是单因失血，不如说更多是伤势本就沉重，再加上连日来不眠不食、忧劳交迫。他央告我们把他就留在墙根下，好一丝一毫也不漏掉战况，我们还是把他抬回了住处。住处也在科索大街上，在雷富希奥街（Calle del Refugio）的拐角。家眷安顿在楼上一间屋里。满屋都是伤员，停放在那里的尸首几乎把门口都堵住了。窄小的门洞和里面的几间屋子都难以通行，因为那些进去等死的人挤满了各处，活人与死尸已不大分辨得出。
 
@@ -3780,15 +3950,16 @@ A woman came forward to care for the wounded man. It was Mariquilla Candiola.
 “God bless you, child,” said Don José, seeing that she was bringing lint and linen to bandage him. “Enough for now that you patch up this leg a little. I don’t believe there are any bones broken.”
 
 ===Chinese===
-我们进门时，蒙特里亚说：“孩子们，别把我抬上楼到家里人那儿去。把我搁在这底下吧。这儿有个柜台，正合我的用处。”
+
+我们进门时，蒙特里亚说：「孩子们，别把我抬上楼到家里人那儿去。把我搁在这底下吧。这儿有个柜台，正合我的用处。」
 
 我们把他安置在他指的地方。这底层是一间铺面。柜台底下躺着几名当天殒命的伤员和时疫的受难者，许多病人躺在污秽的地面上，身下只垫着几块布片。
 
-“来瞧瞧，”他说，“这儿可有一位热心肠的人，肯来试着堵一堵这个冒血的口子。”
+「来瞧瞧，」他说，「这儿可有一位热心肠的人，肯来试着堵一堵这个冒血的口子。」
 
 一名女子走上前来照护伤员。正是玛丽基亚·坎迪奥拉。
 
-“上帝保佑你，孩子，”唐·何塞见她拿来亚麻布绒和布带来给他包扎，便说道，“这会儿只消把这条腿稍为缠一缠就行。我看骨头没有断。”
+「上帝保佑你，孩子，」唐·何塞见她拿来亚麻布绒和布带来给他包扎，便说道，「这会儿只消把这条腿稍为缠一缠就行。我看骨头没有断。」
 
 ===Original===
 While this was going on, some twenty peasants came into the house to fire from the windows upon the ruins of the hospital.
@@ -3802,15 +3973,16 @@ Mariquilla, meanwhile, was looking fixedly at Montoria, and following his instru
 “You are a jewel, child,” said my friend. “It seems to me that I can scarcely feel your hands upon my wound. But what makes you look at me so much? Does my face look like a monkey’s? Let’s see, is it finished? I will try to get up. But I am not able to sit up. What sort of weak water is this in my veins! *Porr*﻿—I was going to say﻿—I don’t seem able to correct that bad habit! Señor de Araceli, I don’t do very well with my soul. How goes the battle?”
 
 ===Chinese===
+
 正当这工夫，约有二十个乡民涌进屋来，要凭窗口朝医院的废墟开火。
 
-“阿拉塞利先生，你不继续放枪了？稍等一等，让我起来，我像是独自走不动了。我命令你到窗口放枪。这一枪打得好。别让医院那边的家伙有喘气的工夫。喂，姑娘，麻利点！你身上没带刀子？把这块耷拉下来的肉割掉倒好。怎么样了，阿拉塞利先生？我们就要打赢了吧？”
+「阿拉塞利先生，你不继续放枪了？稍等一等，让我起来，我像是独自走不动了。我命令你到窗口放枪。这一枪打得好。别让医院那边的家伙有喘气的工夫。喂，姑娘，麻利点！你身上没带刀子？把这块耷拉下来的肉割掉倒好。怎么样了，阿拉塞利先生？我们就要打赢了吧？」
 
-“一切顺利，”我在窗口答道，“医院那边他们正在后退。圣方济各是块有点难啃的骨头。”
+「一切顺利，」我在窗口答道，「医院那边他们正在后退。圣方济各是块有点难啃的骨头。」
 
 与此同时，玛丽基亚目不转睛地端详着蒙特里亚，一面遵照他的指点护理伤口，既殷切又利落。
 
-“你真是个宝，孩子，”我的朋友说，“你的手在我的伤口上，我几乎觉不出来。可你干嘛这么瞧着我？我的脸长得像猴子么？来，看看，包好了没有？我要试试起来。可我连坐都坐不起来了。我血管里流的这是什么乏力的水呀！*波拉*——我差点儿说出口——这坏习惯看来是改不掉了！阿拉塞利先生，我这魂儿不大济事了。战况怎么样？”
+「你真是个宝，孩子，」我的朋友说，「你的手在我的伤口上，我几乎觉不出来。可你干嘛这么瞧着我？我的脸长得像猴子么？来，看看，包好了没有？我要试试起来。可我连坐都坐不起来了。我血管里流的这是什么乏力的水呀！*波拉*——我差点儿说出口——这坏习惯看来是改不掉了！阿拉塞利先生，我这魂儿不大济事了。战况怎么样？」
 
 ===Original===
 “Señor, a thousand marvels! Our valiant peasants are working wonders!”
@@ -3826,17 +3998,18 @@ Here a wounded officer was brought in for whom a ligature was wanted.
 “I shall not forget your kindness,” said Montoria. “You seem to be a good girl, and very pretty, that’s sure. I am very grateful, most grateful. But bring those crutches or a stick, Señor de Araceli. Give me your arm. What is this which goes back and forth before my eyes? Let us go over there and drive the French out of the hospital.”
 
 ===Chinese===
-“先生，真是千般奇迹！我们英勇的乡民正在创造奇迹！”
+
+「先生，真是千般奇迹！我们英勇的乡民正在创造奇迹！」
 
 这时抬进来一名负伤的军官，正等着人给他结扎。
 
-“一切都如我们所愿，”他对我们说，“他们夺不下圣方济各。医院里的敌人已被击退了三次。可最了不起的事，先生们，出在圣地亚哥（San Diego）近旁。我亲眼看见法军攻进精灵之家（los Duendes）紧邻的果园，在那里迎头撞上皮诺-埃尔莫索（Pino-Hermoso）指挥的奥里韦拉营那批勇士的刺刀；他们不仅把法军逐了出去，据说还结果了许多，抓了三十名俘虏。”
+「一切都如我们所愿，」他对我们说，「他们夺不下圣方济各。医院里的敌人已被击退了三次。可最了不起的事，先生们，出在圣地亚哥（San Diego）近旁。我亲眼看见法军攻进精灵之家（los Duendes）紧邻的果园，在那里迎头撞上皮诺-埃尔莫索（Pino-Hermoso）指挥的奥里韦拉营那批勇士的刺刀；他们不仅把法军逐了出去，据说还结果了许多，抓了三十名俘虏。」
 
-“我要到那儿去！奥里韦拉营万岁！皮诺-埃尔莫索侯爵万岁！”唐·何塞·德·蒙特里亚以极度的热忱呼喊。“阿拉塞利先生，咱们到那儿去！扶我起来。那儿就没有一副拐杖么？先生们，我的两条腿完蛋了。可我的魂儿要去。我的心在那儿。再会吧，孩子，漂亮的小看护。可你干嘛这样瞧着我？你认得我么？我好像在哪儿见过你的脸，可记不起是哪儿了。”
+「我要到那儿去！奥里韦拉营万岁！皮诺-埃尔莫索侯爵万岁！」唐·何塞·德·蒙特里亚以极度的热忱呼喊。「阿拉塞利先生，咱们到那儿去！扶我起来。那儿就没有一副拐杖么？先生们，我的两条腿完蛋了。可我的魂儿要去。我的心在那儿。再会吧，孩子，漂亮的小看护。可你干嘛这样瞧着我？你认得我么？我好像在哪儿见过你的脸，可记不起是哪儿了。」
 
-“我也见过您一次，只一次，”玛丽基亚得体地答道，“愿上帝保佑您别记起我来！”
+「我也见过您一次，只一次，」玛丽基亚得体地答道，「愿上帝保佑您别记起我来！」
 
-“你的好心我不会忘记，”蒙特里亚说，“你像是个好姑娘，人又生得俊，这是笃定的。我很感激，万分感激。快把那副拐杖找来，要不一根棍子也行，阿拉塞利先生。把手臂给我。我眼前来回晃悠的是什么呀？咱们到那边去，把法国佬从医院里赶出去。”
+「你的好心我不会忘记，」蒙特里亚说，「你像是个好姑娘，人又生得俊，这是笃定的。我很感激，万分感激。快把那副拐杖找来，要不一根棍子也行，阿拉塞利先生。把手臂给我。我眼前来回晃悠的是什么呀？咱们到那边去，把法国佬从医院里赶出去。」
 
 ===Original===
 Dissuading him from his rash idea of going out, I started alone, when I heard an explosion so loud that no words have power to describe it. It seemed as if the whole city had been thrown into the air by the eruption of an immense volcano from beneath its foundations. All the houses trembled. The sky was obscured by an immense cloud of smoke and dust, and along the whole length of the street we saw pieces of wall falling, and shattered fragments, and beams, roofs, tiles, showers of earth, and all sorts of things.
@@ -3850,15 +4023,16 @@ The sick and the wounded were crying out, believing that their last hour had com
 “Are we blown up too?”
 
 ===Chinese===
+
 我劝住了他这个要出去的莽撞念头，独自往外走，刚一出门便听得一声爆炸，猛烈得没有任何言语能够形容。仿佛整座城被一座从地基底下喷发的巨大火山掀上了半空。所有房屋都在颤抖。天空被一大团烟尘遮得昏昏惨惨，顺着整条街望过去，只见断墙残块纷纷坠落，梁木、屋顶、瓦片、倾泻的泥土，还有各种杂物一齐砸下来。
 
-“皮拉尔圣母，救救我们！”蒙特里亚呼喊道，“像是整个世界都炸飞了。”
+「皮拉尔圣母，救救我们！」蒙特里亚呼喊道，「像是整个世界都炸飞了。」
 
 病人和伤员们号叫起来，以为自己的末时到了。我们全体把自己托付给了上帝。
 
-“怎么啦？萨拉戈萨还在么？”有人问。
+「怎么啦？萨拉戈萨还在么？」有人问。
 
-“咱们是不是也一起炸飞了？”
+「咱们是不是也一起炸飞了？」
 
 ===Original===
 “This terrible explosion must have been in the Convent of San Francisco,” said I.
@@ -3872,13 +4046,14 @@ We went into the Coso, where we were immediately assured of the fact that a larg
 The loquacious beggar of whom I made mention in the first pages now approached us, walking laboriously upon his crutches, and seeming in a very bad state of health.
 
 ===Chinese===
-“这声骇人的爆炸，多半出在圣方济各修道院，”我说。
 
-“咱们快到那边去，”蒙特里亚喊着，凭着虚弱的身子硬挤出力气来，“阿拉塞利先生，他们不是说过，为守卫圣方济各，一切防备都已万全了么？这儿就哪儿都找不出一副拐杖来么？”
+「这声骇人的爆炸，多半出在圣方济各修道院，」我说。
+
+「咱们快到那边去，」蒙特里亚喊着，凭着虚弱的身子硬挤出力气来，「阿拉塞利先生，他们不是说过，为守卫圣方济各，一切防备都已万全了么？这儿就哪儿都找不出一副拐杖来么？」
 
 我们走进科索大街，立刻便得到确报：圣方济各修道院的一大部分已被炸毁。
 
-“我儿子就在修道院里，”蒙特里亚说，脸色白得像死人，“我的上帝，你若是也定意要他死，那就愿他为了祖国，死在荣誉的哨位上。”
+「我儿子就在修道院里，」蒙特里亚说，脸色白得像死人，「我的上帝，你若是也定意要他死，那就愿他为了祖国，死在荣誉的哨位上。」
 
 我在开卷头几页里提起过的那个健谈的乞丐，这时拄着双拐吃力地朝我们走来，模样已病得不轻。
 
@@ -3896,17 +4071,18 @@ The loquacious beggar of whom I made mention in the first pages now approached u
 “No, sir, I was in the Arch del Trenque. There was a cannon there. We had been firing a great deal. But San Francisco has been blown into the air when we least expected it. The whole part to the south and the west came to the ground, burying many people. There has been treachery, people say. Adios, Señor Don José. Here I stay. My eyes are getting dim. My tongue thickens. I am going, but the Virgin del Pilar will protect me. And here your honor has my oars.”
 
 ===Chinese===
-“Sursum Corda，”我对这位爱国志士说，“把你的拐杖给我吧。你拄着它们也派不上用场了。”
 
-“行个好，容我拄着它们挪到那个门洞去，”残疾人说，“到了那儿我就给您。我不想死在街当间儿。”
+「Sursum Corda，」我对这位爱国志士说，「把你的拐杖给我吧。你拄着它们也派不上用场了。」
 
-“你要死了么？”
+「行个好，容我拄着它们挪到那个门洞去，」残疾人说，「到了那儿我就给您。我不想死在街当间儿。」
 
-“看样子是了。我烧得跟火炭似的。昨天肩膀上受了伤，至今没人替我把弹丸取出来。我觉得自己要去了。拐杖就归您了，先生。”
+「你要死了么？」
 
-“你从圣方济各来的么？”
+「看样子是了。我烧得跟火炭似的。昨天肩膀上受了伤，至今没人替我把弹丸取出来。我觉得自己要去了。拐杖就归您了，先生。」
 
-“不是，先生，我原先在特伦克拱门（Arch del Trenque）。那儿有一门炮。我们一直放个不停。可圣方济各竟在我们最料不到的时候被炸上了天。整个南边和西边那一大片全塌了，把许多人埋在了底下。人们都说，这里头是出了内奸。再会，唐·何塞先生。我就待在这儿啦。我眼前发黑了。舌头也硬了。我要去了，可皮拉尔圣母会保佑我的。喏，这双桨就送给您了。”
+「你从圣方济各来的么？」
+
+「不是，先生，我原先在特伦克拱门（Arch del Trenque）。那儿有一门炮。我们一直放个不停。可圣方济各竟在我们最料不到的时候被炸上了天。整个南边和西边那一大片全塌了，把许多人埋在了底下。人们都说，这里头是出了内奸。再会，唐·何塞先生。我就待在这儿啦。我眼前发黑了。舌头也硬了。我要去了，可皮拉尔圣母会保佑我的。喏，这双桨就送给您了。」
 
 ===Original===
 With them Montoria got on slowly towards the scene of the catastrophe. But we had to go around by the Calle San Gil, because we could not get through directly. The French had ceased firing upon the convent from the hospital; but, assaulting by San Diego, they quickly occupied the ruins, which we could not dispute with them. The church and the tower of San Francisco remained standing.
@@ -3920,15 +4096,16 @@ With them Montoria got on slowly towards the scene of the catastrophe. But we ha
 “All the part at the south and the west has been destroyed,” proceeded Luengo. “I do not know how they have been able to mine in that place. They must have placed the mines under the chapter house. We had not mined there, believing that it was a safe place.”
 
 ===Chinese===
+
 蒙特里亚拄着这双拐杖，慢慢朝出事的地方挪去。可我们不得不绕道圣希尔街，因为没法径直穿过去。法军已不再从医院朝修道院开炮；但他们由圣地亚哥方向发动强攻，很快占领了那片废墟，我们无从与他们相争。圣方济各的教堂和钟楼依然立着。
 
-“哎，卢恩戈神父，”蒙特里亚喊住那位名叫卢恩戈的修士，“这是怎么回事？总司令在哪儿？他没在废墟里罹难吧？”
+「哎，卢恩戈神父，」蒙特里亚喊住那位名叫卢恩戈的修士，「这是怎么回事？总司令在哪儿？他没在废墟里罹难吧？」
 
-“没有，”修士停下脚步答道，“他同军官们在圣费利佩小广场。我可以告诉您一个喜信：令郎奥古斯丁平安无事，他是在据守钟楼的那些人里头的。”
+「没有，」修士停下脚步答道，「他同军官们在圣费利佩小广场。我可以告诉您一个喜信：令郎奥古斯丁平安无事，他是在据守钟楼的那些人里头的。」
 
-“赞美上帝！”唐·何塞说着，画了个十字。
+「赞美上帝！」唐·何塞说着，画了个十字。
 
-“整个南边和西边那一片全都毁了，”卢恩戈接着说，“我不明白他们怎么能在那个地方掘进坑道。他们准是把地雷埋在了牧师会堂底下。我们自己没在那儿埋雷，只道那是个安稳的地方。”
+「整个南边和西边那一片全都毁了，」卢恩戈接着说，「我不明白他们怎么能在那个地方掘进坑道。他们准是把地雷埋在了牧师会堂底下。我们自己没在那儿埋雷，只道那是个安稳的地方。」
 
 ===Original===
 An armed peasant who had come up said:
@@ -3942,15 +4119,16 @@ An armed peasant who had come up said:
 “Well, if this communication exists,” said Luengo, “I understand perfectly who has discovered it to the French. You know that when the enemy was repulsed in the orchard of San Diego some prisoners were taken. Among them was Candiola, who during these past days has often visited the French camp, and last night went over to the enemy.”
 
 ===Chinese===
+
 一名持枪的乡民凑上前来，说道：
 
-“可不是：紧邻的那座房子原本在我们手里，而法军只占据了圣罗莎（Santa Rosa）和圣地亚哥的一部分，不容易凑近那儿。”
+「可不是：紧邻的那座房子原本在我们手里，而法军只占据了圣罗莎（Santa Rosa）和圣地亚哥的一部分，不容易凑近那儿。」
 
-“要说这个，”一名持枪的教士加入我们说，“据估量，他们在圣罗莎和精灵之家之间寻出了一条秘密通道。他们既占着那宅子的地窖，只消掘一段短短的坑道，便能摸到牧师会堂底下，那是近在咫尺的。”
+「要说这个，」一名持枪的教士加入我们说，「据估量，他们在圣罗莎和精灵之家之间寻出了一条秘密通道。他们既占着那宅子的地窖，只消掘一段短短的坑道，便能摸到牧师会堂底下，那是近在咫尺的。」
 
-“如今弄明白了，”一位陆军上尉说，“精灵之家有一座大地窖，我们先前一无所知。从这座地窖，无疑有一条通路直通圣罗莎。那宅子从前属修道院所有，是给它当库房用的。”
+「如今弄明白了，」一位陆军上尉说，「精灵之家有一座大地窖，我们先前一无所知。从这座地窖，无疑有一条通路直通圣罗莎。那宅子从前属修道院所有，是给它当库房用的。」
 
-“唉，倘若真有这么一条通路，”卢恩戈说，“那把这路子泄露给法军的是谁，我可就全明白了。诸位知道，敌人在圣地亚哥果园被击退时，我们抓了些俘虏。坎迪奥拉就在其中。这些天他频频出入法军营盘，昨天夜里索性投到敌人那边去了。”
+「唉，倘若真有这么一条通路，」卢恩戈说，「那把这路子泄露给法军的是谁，我可就全明白了。诸位知道，敌人在圣地亚哥果园被击退时，我们抓了些俘虏。坎迪奥拉就在其中。这些天他频频出入法军营盘，昨天夜里索性投到敌人那边去了。」
 
 ===Original===
 “It must be so,” said Montoria; “because the house los Duendes belongs to Candiola. The damned Jew knew very well the passageways and hiding places of that building. Señors, let us go to see the Captain-General. Is it believed that the Coso can still be defended?”
@@ -3962,9 +4140,10 @@ We all looked at that man who spoke so serenely of the impossible. The sublime t
 Let those who hesitate to give credence to my words open the history, and they will see that some few dozens of men, wasted, famished, barefooted, and half-naked, some of them wounded, held out all that day in the tower. Not content with holding it, they went out over the roof of the church, opening here and there many places in the roof, and paying no attention to the fire directed upon them from the hospital, they began to throw hand-grenades upon the French, obliging them to abandon the church when night came. All of the night was passed in attempts by the enemy to regain it; but they could not accomplish it until the following day, when the riflemen on the roof retired, passing to the house of Sástago.
 
 ===Chinese===
-“必定如此，”蒙特里亚说，“因为精灵之家正是坎迪奥拉的产业。那个该死的犹太人，对那座宅子里的通道和藏身去处一清二楚。先生们，咱们去见总司令吧。诸位看，科索大街还守得住么？”
 
-“难道它不是非守不可么？”一名士兵说，“说到底，出的这点事不过是区区小事，无非再添几个死人。我们要设法把圣方济各的教堂夺回来。”
+「必定如此，」蒙特里亚说，「因为精灵之家正是坎迪奥拉的产业。那个该死的犹太人，对那座宅子里的通道和藏身去处一清二楚。先生们，咱们去见总司令吧。诸位看，科索大街还守得住么？」
+
+「难道它不是非守不可么？」一名士兵说，「说到底，出的这点事不过是区区小事，无非再添几个死人。我们要设法把圣方济各的教堂夺回来。」
 
 我们都望着这个人，他把不可能的事说得这样平静。他那句话把坚韧之心表露得简洁而崇高，听着竟像玩笑；而在那个事事不可思议的年代，这类玩笑往往到头来都成了现实。
 
@@ -3998,7 +4177,7 @@ The necessity of surrender was now the general idea; but none showed it, guardin
 
 ===Chinese===
 
-后来——说来简直像一句谎话——我们对爆炸也习以为常了，就像先前对炮击习以为常一样。至多不过听见一声巨响，仿佛一千个炸雷同时劈下。出什么事了？没什么，不过是大学、圣血小堂（Chapel de la Sangre）、阿兰达宅（Casa de Aranda），这么一座修道院或小堂，从此不复存在了。这不像是在我们那颗安宁平静的星球上过活，倒像是把霹雳的老巢当了安身之所，像是置身于一个失序的世界，万物都在翻腾脱榫。没有地方可以容身，因为地面已不成其为地面。每一丛灌木、每一株草木底下，都有火山口正在张开。然而那些人还在继续自卫，抗击着一座永不停息的火山、一场永不止歇的风暴那压顶而来的恐怖。没有堡垒，他们就用了修道院；没有修道院，就用宫殿；宫殿耗尽了，就用寒微的民宅。隔墙总还有几堵留着。人们如今不吃饭了。死亡时刻将至，吃饭还有什么用处？成千上万的人死在爆炸里，瘟疫也猖獗到了极点。一个人也许碰巧安然无恙地穿过弹雨，可是刚一拐过街角，可怕的寒热便突然攫住他的身子，不多时他便死了。再没有亲人，也没有朋友；人们彼此都不认识了，一张张脸被硝烟、泥土和血污熏黑，面目全非，形同死尸。一场战斗过后彼此相遇，都要问上一声：“你是谁？”
+后来——说来简直像一句谎话——我们对爆炸也习以为常了，就像先前对炮击习以为常一样。至多不过听见一声巨响，仿佛一千个炸雷同时劈下。出什么事了？没什么，不过是大学、圣血小堂（Chapel de la Sangre）、阿兰达宅（Casa de Aranda），这么一座修道院或小堂，从此不复存在了。这不像是在我们那颗安宁平静的星球上过活，倒像是把霹雳的老巢当了安身之所，像是置身于一个失序的世界，万物都在翻腾脱榫。没有地方可以容身，因为地面已不成其为地面。每一丛灌木、每一株草木底下，都有火山口正在张开。然而那些人还在继续自卫，抗击着一座永不停息的火山、一场永不止歇的风暴那压顶而来的恐怖。没有堡垒，他们就用了修道院；没有修道院，就用宫殿；宫殿耗尽了，就用寒微的民宅。隔墙总还有几堵留着。人们如今不吃饭了。死亡时刻将至，吃饭还有什么用处？成千上万的人死在爆炸里，瘟疫也猖獗到了极点。一个人也许碰巧安然无恙地穿过弹雨，可是刚一拐过街角，可怕的寒热便突然攫住他的身子，不多时他便死了。再没有亲人，也没有朋友；人们彼此都不认识了，一张张脸被硝烟、泥土和血污熏黑，面目全非，形同死尸。一场战斗过后彼此相遇，都要问上一声：「你是谁？」
 
 钟楼不再敲响警报，因为敲钟人已经没有了。再听不见差役宣读公告，因为公告已不再发布。弥撒不再举行，因为神父已经一个不剩。如今再没有人唱霍塔舞的歌了。垂死的人民，嗓音都哑在了喉咙里。送葬一般的寂静，一个钟头接一个钟头地征服着这座城。只有大炮还在说话。两国的先头哨兵，再懒得彼此叫骂。人人不再癫狂，只余悲怆；这座垂死的城默默战斗下去，免得把一丝一毫的气力，白白耗费在空话里。
 
@@ -4022,15 +4201,15 @@ One day passed after the explosion of San Francisco; it was a horrible day which
 
 圣方济各修道院爆炸之后，又过去了一天；那是可怕的一天，仿佛不存在于时间之中，只存在于想象的幻境里。阿尔卡达斯街（Calle de las Arcadas）的房屋大片倒塌之前不久，我还在那条街上。随后我奔往科索大街，去办一件交托给我的差事，我记得那沉重污浊的疫气呛得我几乎迈不开步。路上，我看见了前几天见过的那个孩子——独自一人在特内里亚斯区哭。他仍是独自一人，仍在哭，可怜的孩子把双手塞在嘴里，像是在啃自己的手指。尽管这样，也没有人留意他。我也漠然地走了过去；可是随后，心里有个小小的声音责备我，我便折回去，把他带在身边，给了他几块面包。差事办完，我跑到圣费利佩小广场——自阿尔卡达斯街那一仗之后，我们营里还活着的少数人马就驻在那里。此时已是夜里；虽然科索大街两侧人行道之间还交过火，我的战友们却被留作翌日之用，因为他们个个累得站立不住。一到那里，我便看见一个人裹着军大衣来回踱步，谁也不理。那是奥古斯丁·蒙特里亚。
 
-“奥古斯丁，是你吗？”我走上前去问。“你怎么这样苍白、这样变了模样？你受伤了吗？”
+「奥古斯丁，是你吗？」我走上前去问。「你怎么这样苍白、这样变了模样？你受伤了吗？」
 
-“别来缠我，”他辛酸地答道，“我这会儿没心思理会同伴。”
+「别来缠我，」他辛酸地答道，「我这会儿没心思理会同伴。」
 
-“你疯了吗？你出了什么事？”
+「你疯了吗？你出了什么事？」
 
-“放开我，”他答道，一把推开我，“我告诉你，我想一个人待着。我谁也不想见。”
+「放开我，」他答道，一把推开我，「我告诉你，我想一个人待着。我谁也不想见。」
 
-“朋友！”我喊道，明白我同伴的灵魂上正压着什么可怕的祸事，“你若有不幸，就说给我听，让我分担你的悲痛。”
+「朋友！」我喊道，明白我同伴的灵魂上正压着什么可怕的祸事，「你若有不幸，就说给我听，让我分担你的悲痛。」
 
 ===Original===
 
@@ -4042,11 +4221,12 @@ One day passed after the explosion of San Francisco; it was a horrible day which
 
 ===Chinese===
 
-“这么说，你还不知道？”
+「这么说，你还不知道？」
 
-“我什么都不知道。你知道的，我带着二十个人被派去了阿尔卡达斯街。从昨天起，从圣方济各修道院爆炸那一刻起，你我就没再见过面。”
+「我什么都不知道。你知道的，我带着二十个人被派去了阿尔卡达斯街。从昨天起，从圣方济各修道院爆炸那一刻起，你我就没再见过面。」
 
-“是真的，”他答道，“我在科索大街这座街垒上寻死，死神却从我身边绕了过去。无数战友倒在我身旁，偏偏没有一颗子弹是给我的。加夫列尔，我亲爱的朋友，把你一支手枪的枪口顶住我的太阳穴，把我的性命了结了吧。你信不信？方才我试过自杀。我不知道——只觉得仿佛有一只看不见的手走来，把武器从我太阳穴上拿开了，接着又有一只手，柔软而温暖，从我的额头上抚过。”
+「是真的，」他答道，「我在科索大街这座街垒上寻死，死神却从我身边绕了过去。无数战友倒在我身旁，偏偏没有一颗子弹是给我的。加夫列尔，我亲爱的朋友，把你一支手枪的枪口顶住我的太阳穴，把我的性命了结了吧。你信不信？方才我试过自杀。我不知道——只觉得仿佛有一只看不见的手走来，把武器从我太阳穴上拿开了，接着又有一只手，柔软而温暖，从我的额头上抚过。」
+
 ===Original===
 
 “Calm yourself, Augustine, and tell me what is the matter.”
@@ -4059,13 +4239,13 @@ One day passed after the explosion of San Francisco; it was a horrible day which
 
 ===Chinese===
 
-“镇静些，奥古斯丁，告诉我到底出了什么事。”
+「镇静些，奥古斯丁，告诉我到底出了什么事。」
 
-“问我出了什么事？现在几点了？”
+「问我出了什么事？现在几点了？」
 
-“九点。”
+「九点。」
 
-“还差一个钟头，”他喊道，神经质地发着抖。“六十分钟。说不定法国人已经在我们此刻所在的这座圣费利佩小广场底下埋了雷，说不定再过片刻，地面就会在我们脚下跳起来，裂开一道可怕的深渊，把我们统统埋进去——统统，受难的人连同行刑的人。”
+「还差一个钟头，」他喊道，神经质地发着抖。「六十分钟。说不定法国人已经在我们此刻所在的这座圣费利佩小广场底下埋了雷，说不定再过片刻，地面就会在我们脚下跳起来，裂开一道可怕的深渊，把我们统统埋进去——统统，受难的人连同行刑的人。」
 
 ===Original===
 
@@ -4079,13 +4259,13 @@ In the doorway of the Torre Nueva there were some soldiers, and a faint light il
 
 ===Chinese===
 
-“哪来的受难的人？”
+「哪来的受难的人？」
 
-“不幸的坎迪奥拉。他被关在新塔里。”
+「不幸的坎迪奥拉。他被关在新塔里。」
 
 新塔的门洞里站着几个士兵，一星微光映亮着入口。
 
-“这个我当然知道，”我说，“我知道那个无耻的老家伙，是在圣地亚哥园子里跟几个法国兵一道被俘的。”
+「这个我当然知道，」我说，「我知道那个无耻的老家伙，是在圣地亚哥园子里跟几个法国兵一道被俘的。」
 
 ===Original===
 
@@ -4101,15 +4281,15 @@ I was silent; because I could not think of one word to say to my companion in th
 
 ===Chinese===
 
-“他的罪行无可置疑。他给敌人指了一条只有他一人知晓的地道，从圣罗莎（Santa Rosa）直通他那座‘精灵之家’（los Duendes）。再说，证据也不欠缺，这不幸的人今天夜里已尽数招认，指望保住性命。”
+「他的罪行无可置疑。他给敌人指了一条只有他一人知晓的地道，从圣罗莎（Santa Rosa）直通他那座『精灵之家』（los Duendes）。再说，证据也不欠缺，这不幸的人今天夜里已尽数招认，指望保住性命。」
 
-“他们判了他死刑？”
+「他们判了他死刑？」
 
-“判了，军事法庭没费多少周章。一小时内，坎迪奥拉就要被枪决了。他在那儿，你在这儿。我呢，加夫列尔，圣佩德罗岩营的上尉。这对该死的肩章！我口袋里揣着一道命令，命我今晚十点整、就在此地——圣费利佩小广场，塔脚之下——执行判决。你看见了吗？看见这道命令了吗？是圣马尔奇将军签的字。”
+「判了，军事法庭没费多少周章。一小时内，坎迪奥拉就要被枪决了。他在那儿，你在这儿。我呢，加夫列尔，圣佩德罗岩营的上尉。这对该死的肩章！我口袋里揣着一道命令，命我今晚十点整、就在此地——圣费利佩小广场，塔脚之下——执行判决。你看见了吗？看见这道命令了吗？是圣马尔奇将军签的字。」
 
 我沉默了；因为在那个可怕的时辰，我想不出一句话可对同伴说。
 
-“拿出勇气来，我的朋友！”我终于喊道，“你必须服从命令！”
+「拿出勇气来，我的朋友！」我终于喊道，「你必须服从命令！」
 
 ===Original===
 
@@ -4125,11 +4305,12 @@ I looked at the tower, and, naturally, the tower was still leaning.
 
 奥古斯丁没有听见我的话。他像个疯子一般，从我身边挣脱开去，一转眼又折了回来，嘴里吐着绝望的话，然后望向那座塔——它壮丽而高峻，在我们头顶上拔地耸立——他满眼惊恐地喊道——
 
-“加夫列尔，你难道看不见吗？你没看见那座塔吗？你没看见它是直的吗，加夫列尔？塔已经扶直了！”
+「加夫列尔，你难道看不见吗？你没看见那座塔吗？你没看见它是直的吗，加夫列尔？塔已经扶直了！」
 
 我望了望那座塔；自然，塔依旧倾斜着。
 
-“加夫列尔，”奥古斯丁说，“杀了我吧！我不想活了。不，我不去取那个人的性命。你必须把那道命令接过去。我呢，只要还活着，就得逃走。我病了。我要扯下这对肩章，摔到圣马尔奇将军的脸上去。不，别再对我说新塔还斜着。怎么，老兄，你难道看不见它是直的吗？我的朋友，你在骗我。我的心像被烧红的钢铁穿透了，血在体内烧灼。我快要痛死了。”
+「加夫列尔，」奥古斯丁说，「杀了我吧！我不想活了。不，我不去取那个人的性命。你必须把那道命令接过去。我呢，只要还活着，就得逃走。我病了。我要扯下这对肩章，摔到圣马尔奇将军的脸上去。不，别再对我说新塔还斜着。怎么，老兄，你难道看不见它是直的吗？我的朋友，你在骗我。我的心像被烧红的钢铁穿透了，血在体内烧灼。我快要痛死了。」
+
 ===Original===
 
 I was trying to console him, when a white figure entered the plaza by the Calle de Torresecas. On seeing her I trembled, for it was Mariquilla. Augustine did not have time to flee, and the distressed girl embraced him, exclaiming eagerly in her emotion﻿—
@@ -4148,15 +4329,15 @@ I was trying to console him, when a white figure entered the plaza by the Calle 
 
 我正想安慰他，忽见一个白色的身影从托雷塞卡斯街（Calle de Torresecas）走进广场。一看见她我就浑身一颤——是玛丽基亚。奥古斯丁来不及躲开，那悲痛欲绝的姑娘一把抱住了他，激动而急切地喊道——
 
-“奥古斯丁！奥古斯丁！感谢上帝，可叫我在这儿找到你了！我是多么爱你啊！他们告诉我，看押我父亲的人就是你，我欢喜得发了狂，因为我知道你会救他的。军事法庭那帮野蛮人判了他死刑。他这个从没害过一个人的人，竟要去死！可是上帝不愿让无辜者丧命，他把父亲交在了你手里，就是要你放他逃走！”
+「奥古斯丁！奥古斯丁！感谢上帝，可叫我在这儿找到你了！我是多么爱你啊！他们告诉我，看押我父亲的人就是你，我欢喜得发了狂，因为我知道你会救他的。军事法庭那帮野蛮人判了他死刑。他这个从没害过一个人的人，竟要去死！可是上帝不愿让无辜者丧命，他把父亲交在了你手里，就是要你放他逃走！」
 
-“唉，我心中的玛丽基亚，”奥古斯丁说，“我求你离开我吧！我不想见你。明天——明天我们再谈。我也爱你。我爱你爱得发疯。让萨拉戈萨毁灭去吧，只求你别停止爱我！他们竟指望我杀死你的父亲。”
+「唉，我心中的玛丽基亚，」奥古斯丁说，「我求你离开我吧！我不想见你。明天——明天我们再谈。我也爱你。我爱你爱得发疯。让萨拉戈萨毁灭去吧，只求你别停止爱我！他们竟指望我杀死你的父亲。」
 
-“噢，上帝，别说这话！”姑娘喊道，“你！”
+「噢，上帝，别说这话！」姑娘喊道，「你！」
 
-“不，一千个不！让旁人去惩罚他的叛逆吧。”
+「不，一千个不！让旁人去惩罚他的叛逆吧。」
 
-“不，那是谎话！我父亲不是叛徒。连你也指控他吗？我从来不信这一套。奥古斯丁，现在是夜里。给他解开双手吧；给他卸下磨脚的镣铐吧。放他自由。没有人看得见。我们一起逃。我们藏到我们家宅的废墟里去，就在那棵柏树旁边——多少回，我们在那里望得见新塔的塔尖。”
+「不，那是谎话！我父亲不是叛徒。连你也指控他吗？我从来不信这一套。奥古斯丁，现在是夜里。给他解开双手吧；给他卸下磨脚的镣铐吧。放他自由。没有人看得见。我们一起逃。我们藏到我们家宅的废墟里去，就在那棵柏树旁边——多少回，我们在那里望得见新塔的塔尖。」
 
 ===Original===
 
@@ -4172,15 +4353,15 @@ I was trying to console him, when a white figure entered the plaza by the Calle 
 
 ===Chinese===
 
-“玛丽基亚，稍等一等，”蒙特里亚极为激动地说，“这事不能这么办。广场上人多得很。士兵们对这囚犯恨之入骨。明天——”
+「玛丽基亚，稍等一等，」蒙特里亚极为激动地说，「这事不能这么办。广场上人多得很。士兵们对这囚犯恨之入骨。明天——」
 
-“明天！你说什么？你在耍笑我。立刻就放他自由。奥古斯丁，你要是不这么做，我就只好相信，我爱上的是天下最早鄙、最怯懦、最下作的男人。”
+「明天！你说什么？你在耍笑我。立刻就放他自由。奥古斯丁，你要是不这么做，我就只好相信，我爱上的是天下最早鄙、最怯懦、最下作的男人。」
 
-“玛丽基亚，上帝听着我们呢。上帝知道我多么爱你。我凭着他起誓，决不让我这双手沾上这不幸之人的血。我宁可折断我的剑。可是——我也凭着上帝的名义告诉你，我不能放你的父亲自由。玛丽基亚，上天在同我们作对。”
+「玛丽基亚，上帝听着我们呢。上帝知道我多么爱你。我凭着他起誓，决不让我这双手沾上这不幸之人的血。我宁可折断我的剑。可是——我也凭着上帝的名义告诉你，我不能放你的父亲自由。玛丽基亚，上天在同我们作对。」
 
-“奥古斯丁，你在骗我，”姑娘说，痛苦而惶惑，“你是要告诉我，你不肯放他自由？”
+「奥古斯丁，你在骗我，」姑娘说，痛苦而惶惑，「你是要告诉我，你不肯放他自由？」
 
-“噢，不，我办不到。哪怕上帝化成人身，亲自来向我讨这个人的自由——他把我们英勇的乡民出卖，送到法国人的刀剑之下——我也不答应。这是至高无上的天职，谁也不能失守。他的叛逆戕害的无数牺牲者，沦陷的城池，蒙辱的国誉，这一切压在我的良心上，重得叫我担不起。”
+「噢，不，我办不到。哪怕上帝化成人身，亲自来向我讨这个人的自由——他把我们英勇的乡民出卖，送到法国人的刀剑之下——我也不答应。这是至高无上的天职，谁也不能失守。他的叛逆戕害的无数牺牲者，沦陷的城池，蒙辱的国誉，这一切压在我的良心上，重得叫我担不起。」
 
 ===Original===
 
@@ -4192,9 +4373,9 @@ The fervent exaltation of Mariquilla Candiola carried her from intense anger to 
 
 ===Chinese===
 
-“我父亲决不可能干出这等叛逆的勾当，”她说，霎时间从悲痛转成激愤的狂怒；“这些都是他仇家的诬陷。骂他叛徒的人都在撒谎，而你，比他们全都更残忍、更没有人性，你也在撒谎！我竟会爱过你，这不可能！想一想都叫我羞愧。你说你不肯放他？那你还有什么用处？你想靠这血腥的残忍，去讨好那帮灭了这座城、还只道自己是在守城的没有人性的野蛮畜生吗？无辜者的性命，孤女的凄凉，在你眼里都无足轻重。卑鄙的、野心勃勃的自私鬼，我如今恨你，恨得远胜过我从前爱你！你以为，你还能双手沾着我父亲的血，走到我面前来吗？不，他不是叛徒。你们才是叛徒，你们全体。我的上帝，就没有一只慷慨的手来帮帮我吗？这么多男人里面，就连一个肯出来拦阻这桩罪行的都没有吗？一个可怜的女人跑遍全城寻觅一颗好心肠，寻见的却只有豺狼虎豹。”
+「我父亲决不可能干出这等叛逆的勾当，」她说，霎时间从悲痛转成激愤的狂怒；「这些都是他仇家的诬陷。骂他叛徒的人都在撒谎，而你，比他们全都更残忍、更没有人性，你也在撒谎！我竟会爱过你，这不可能！想一想都叫我羞愧。你说你不肯放他？那你还有什么用处？你想靠这血腥的残忍，去讨好那帮灭了这座城、还只道自己是在守城的没有人性的野蛮畜生吗？无辜者的性命，孤女的凄凉，在你眼里都无足轻重。卑鄙的、野心勃勃的自私鬼，我如今恨你，恨得远胜过我从前爱你！你以为，你还能双手沾着我父亲的血，走到我面前来吗？不，他不是叛徒。你们才是叛徒，你们全体。我的上帝，就没有一只慷慨的手来帮帮我吗？这么多男人里面，就连一个肯出来拦阻这桩罪行的都没有吗？一个可怜的女人跑遍全城寻觅一颗好心肠，寻见的却只有豺狼虎豹。」
 
-“玛丽基亚，”奥古斯丁说，“你是在剐我的灵魂。你向我要的是办不到的事，是我不肯做、也不能做的事，哪怕你拿永恒的至福来偿我。我已经牺牲了一切，而且我早知道你会憎恶我。想一想吧，一个人亲手把自己的心掏出来、踩进泥里，那是什么滋味。我已经这样做了。我再也无能为力了。”
+「玛丽基亚，」奥古斯丁说，「你是在剐我的灵魂。你向我要的是办不到的事，是我不肯做、也不能做的事，哪怕你拿永恒的至福来偿我。我已经牺牲了一切，而且我早知道你会憎恶我。想一想吧，一个人亲手把自己的心掏出来、踩进泥里，那是什么滋味。我已经这样做了。我再也无能为力了。」
 
 玛丽基亚·坎迪奥拉那炽烈的激情，把她从极度的狂怒带进了楚楚可怜的哀痛。她已用烈火般的言语发过了怒，此刻则涌出辛酸的眼泪，这样说道——
 
@@ -4210,13 +4391,14 @@ My friend took a few steps, then drew back. There were plenty of soldiers and ar
 
 ===Chinese===
 
-“我方才说了些什么疯话啊！而你也说了些什么疯话，奥古斯丁！我爱过你多么深，如今又爱得多么深！——打我在我们家头一回见到你的时候起。你一刻也不曾离开过我的心头。在我眼里，你是所有男人里最深情、最慷慨、最体贴、最勇敢的一个。我爱上了你，却不知道你是谁。我不知道你的名字，也不知道你父母的名字；哪怕你是萨拉戈萨刽子手的儿子，我也会爱你的。奥古斯丁，自从我们不在一处，你就把我忘了。是我呀，玛丽基亚。我一直相信，如今也仍然相信，你不会夺走我的好父亲，我爱他同爱你一样深。他是善良的。他没有伤害过任何人。他是个可怜的老人。他有些毛病；可我看不见。我在他身上只看得见美德。我从没见过我母亲，我很小的时候她就死了。我一直离群索居地活着。父亲在孤寂中把我养大。我对你怀着的这份大爱，也是在孤寂中滋养起来的。倘若我从来不曾认识你，那么没有他，整个世界对我就什么都不是了！”
+「我方才说了些什么疯话啊！而你也说了些什么疯话，奥古斯丁！我爱过你多么深，如今又爱得多么深！——打我在我们家头一回见到你的时候起。你一刻也不曾离开过我的心头。在我眼里，你是所有男人里最深情、最慷慨、最体贴、最勇敢的一个。我爱上了你，却不知道你是谁。我不知道你的名字，也不知道你父母的名字；哪怕你是萨拉戈萨刽子手的儿子，我也会爱你的。奥古斯丁，自从我们不在一处，你就把我忘了。是我呀，玛丽基亚。我一直相信，如今也仍然相信，你不会夺走我的好父亲，我爱他同爱你一样深。他是善良的。他没有伤害过任何人。他是个可怜的老人。他有些毛病；可我看不见。我在他身上只看得见美德。我从没见过我母亲，我很小的时候她就死了。我一直离群索居地活着。父亲在孤寂中把我养大。我对你怀着的这份大爱，也是在孤寂中滋养起来的。倘若我从来不曾认识你，那么没有他，整个世界对我就什么都不是了！」
 
 我清清楚楚看得出蒙特里亚脸上犹豫不决的神情。他用惊惶的眼睛，一会儿望望姑娘，一会儿望望塔门口的哨兵。坎迪奥拉的女儿凭着令人叹服的本能，懂得如何利用这软弱的一线痕迹。她伸出双臂搂住他的脖子，喊道——
 
-“奥古斯丁，放他自由吧！我们藏到谁也找不着的地方去。若有人在你面前说三道四，说你玩忽职守，别去理会他们。跟我一起走。你救了他的命，我父亲会多么疼你啊！那时等着我们的，将是怎样的幸福啊，奥古斯丁。你多好啊！我本来就这般盼着，后来得知可怜的囚犯在你手里，我只觉得天堂的大门都打开了！”
+「奥古斯丁，放他自由吧！我们藏到谁也找不着的地方去。若有人在你面前说三道四，说你玩忽职守，别去理会他们。跟我一起走。你救了他的命，我父亲会多么疼你啊！那时等着我们的，将是怎样的幸福啊，奥古斯丁。你多好啊！我本来就这般盼着，后来得知可怜的囚犯在你手里，我只觉得天堂的大门都打开了！」
 
 我的朋友向前挪了几步，随即又缩了回来。小广场上有的是士兵和持械的人。忽然，一个拄着双拐的男人出现在我们面前，身后跟着几位高级军官。
+
 ===Original===
 
 “What is going on here?” asked Don José de Montoria. “It seemed to me I heard the cries of a woman. Augustine, are you weeping? What is the matter?”
@@ -4233,17 +4415,17 @@ My friend took a few steps, then drew back. There were plenty of soldiers and ar
 
 ===Chinese===
 
-“这儿出了什么事？”唐·何塞·德·蒙特里亚问，“我好像听见一个女人的哭喊。奥古斯丁，你在哭吗？怎么回事？”
+「这儿出了什么事？」唐·何塞·德·蒙特里亚问，「我好像听见一个女人的哭喊。奥古斯丁，你在哭吗？怎么回事？」
 
-“先生，”玛丽基亚惊慌地转过身，对蒙特里亚说，“他们要放我父亲自由，您总不会反对吧？您不记得我了？您昨天受了伤，是我照料您的。”
+「先生，」玛丽基亚惊慌地转过身，对蒙特里亚说，「他们要放我父亲自由，您总不会反对吧？您不记得我了？您昨天受了伤，是我照料您的。」
 
-“是真的，孩子，”唐·何塞庄重地说，“我很感激。现在我明白了，你是坎迪奥拉先生的女儿。”
+「是真的，孩子，」唐·何塞庄重地说，「我很感激。现在我明白了，你是坎迪奥拉先生的女儿。」
 
-“是的，先生。昨天我照料您的时候，就认出您来了——前些日子亏待我父亲的人，正是您。”
+「是的，先生。昨天我照料您的时候，就认出您来了——前些日子亏待我父亲的人，正是您。」
 
-“是的，闺女，那是一时的事——一时火起——我自己也做不了主。我这血性来得急。这么说，是你照看了我？好基督徒就是这样做的：以德报怨，以恩还伤；向恨我们的人行善，正是上帝的吩咐。”
+「是的，闺女，那是一时的事——一时火起——我自己也做不了主。我这血性来得急。这么说，是你照看了我？好基督徒就是这样做的：以德报怨，以恩还伤；向恨我们的人行善，正是上帝的吩咐。」
 
-“先生，”玛丽基亚泪如雨下，喊道，“我宽恕我的仇人。您也宽恕您的仇人吧？他们为什么不放我父亲自由？他什么也没有做啊。”
+「先生，」玛丽基亚泪如雨下，喊道，「我宽恕我的仇人。您也宽恕您的仇人吧？他们为什么不放我父亲自由？他什么也没有做啊。」
 
 ===Original===
 
@@ -4259,15 +4441,15 @@ My friend took a few steps, then drew back. There were plenty of soldiers and ar
 
 ===Chinese===
 
-“你求的这件事，有点难办。坎迪奥拉先生的叛逆不可饶恕。士兵们都在气头上。”
+「你求的这件事，有点难办。坎迪奥拉先生的叛逆不可饶恕。士兵们都在气头上。」
 
-“这全是一场误会。要是您肯说句话就好了！您想必是指挥官里头的人。”
+「这全是一场误会。要是您肯说句话就好了！您想必是指挥官里头的人。」
 
-“我！”蒙特里亚说，“那可不是归我管的事。不过你镇静些，姑娘。你看着是个好姑娘；说真的，我记着你照料我时那份尽心，这样的好心打动我的灵魂。我大大地亏负过你，而受了我亏负的人反倒给了我大恩，说不定连这条命都是她给的。上天就是这样教我们谦卑、教我们仁慈，*波*——瞧我这条该死的舌头，差点又让它溜了出去！”
+「我！」蒙特里亚说，「那可不是归我管的事。不过你镇静些，姑娘。你看着是个好姑娘；说真的，我记着你照料我时那份尽心，这样的好心打动我的灵魂。我大大地亏负过你，而受了我亏负的人反倒给了我大恩，说不定连这条命都是她给的。上天就是这样教我们谦卑、教我们仁慈，*波*——瞧我这条该死的舌头，差点又让它溜了出去！」
 
-“先生，您多好啊！”姑娘喊道，“我还当您非常坏呢。您会帮我救我父亲的。他并不记恨他受的那场欺辱。”
+「先生，您多好啊！」姑娘喊道，「我还当您非常坏呢。您会帮我救我父亲的。他并不记恨他受的那场欺辱。」
 
-“听着，”蒙特里亚挽住她的胳膊说，“不多久以前，我为那件事向唐·赫罗尼莫先生赔过罪；他非但不肯与我和解，反倒用最粗鄙的方式辱骂了我一场。他和我合不来，孩子。如果你对我说一句，你饶恕了我动手打人那件事，我的良心便可卸下一副重担了。”
+「听着，」蒙特里亚挽住她的胳膊说，「不多久以前，我为那件事向唐·赫罗尼莫先生赔过罪；他非但不肯与我和解，反倒用最粗鄙的方式辱骂了我一场。他和我合不来，孩子。如果你对我说一句，你饶恕了我动手打人那件事，我的良心便可卸下一副重担了。」
 
 ===Original===
 
@@ -4283,15 +4465,15 @@ My friend took a few steps, then drew back. There were plenty of soldiers and ar
 
 ===Chinese===
 
-“真的，我并没有什么可饶恕您的。噢，先生，您多好啊！这儿想必是您主事的。那就做主放我父亲自由吧！”
+「真的，我并没有什么可饶恕您的。噢，先生，您多好啊！这儿想必是您主事的。那就做主放我父亲自由吧！」
 
-“那不归我管。坎迪奥拉先生犯下的是可怕的罪。赦免他是不可能的，不可能！你的苦楚我明白，说真的，我也感同身受，尤其一想起你的好心。我会保护你的。走着瞧吧。”
+「那不归我管。坎迪奥拉先生犯下的是可怕的罪。赦免他是不可能的，不可能！你的苦楚我明白，说真的，我也感同身受，尤其一想起你的好心。我会保护你的。走着瞧吧。」
 
-“我自己什么都不要，”玛丽基亚说，她的嗓音这时已因激动而嘶哑，“我只求放一个什么也没做过的可怜人自由。奥古斯丁，这儿不是你管着吗？你在做什么呀？”
+「我自己什么都不要，」玛丽基亚说，她的嗓音这时已因激动而嘶哑，「我只求放一个什么也没做过的可怜人自由。奥古斯丁，这儿不是你管着吗？你在做什么呀？」
 
-“这位年轻人会尽职的，”蒙特里亚说。
+「这位年轻人会尽职的，」蒙特里亚说。
 
-“这位年轻人，”玛丽基亚怒冲冲地喊道，“会照我吩咐的去做，因为他爱我。你肯放我父亲的，是不是？你说过你肯的。先生们，你们站在这儿干什么？你们想拦住他吗？奥古斯丁，别理他们；保护我们！”
+「这位年轻人，」玛丽基亚怒冲冲地喊道，「会照我吩咐的去做，因为他爱我。你肯放我父亲的，是不是？你说过你肯的。先生们，你们站在这儿干什么？你们想拦住他吗？奥古斯丁，别理他们；保护我们！」
 
 ===Original===
 
@@ -4305,13 +4487,14 @@ Augustine, overcome by his fear, answered nothing.
 
 ===Chinese===
 
-“这都是怎么回事？”蒙特里亚愕然喊道，“奥古斯丁，你对这姑娘说过，你想玩忽职守吗？你认识她？”
+「这都是怎么回事？」蒙特里亚愕然喊道，「奥古斯丁，你对这姑娘说过，你想玩忽职守吗？你认识她？」
 
 奥古斯丁被恐惧压倒，一言不答。
 
-“会的，他会放他自由的，”玛丽基亚绝望地说，“走开，先生们。这里没有你们的事。”
+「会的，他会放他自由的，」玛丽基亚绝望地说，「走开，先生们。这里没有你们的事。」
 
-“我该怎么理解这件事？”唐·何塞喊道，一把抓住儿子的胳膊，“倘若这姑娘说的是真的，倘若我能想象我儿子的荣誉会这样扫地、他向军旗宣过的忠诚会被踩进泥里——倘若我想到我儿子会把他奉命执行的差事视同儿戏，我就亲手捆了他，拖到军事法庭去，叫他领受他应得的惩处。”
+「我该怎么理解这件事？」唐·何塞喊道，一把抓住儿子的胳膊，「倘若这姑娘说的是真的，倘若我能想象我儿子的荣誉会这样扫地、他向军旗宣过的忠诚会被踩进泥里——倘若我想到我儿子会把他奉命执行的差事视同儿戏，我就亲手捆了他，拖到军事法庭去，叫他领受他应得的惩处。」
+
 ===Original===
 
 “Señor, oh, my father,” said Augustine, pale as death, “I have never thought of failing in my duty.”
@@ -4328,17 +4511,17 @@ Augustine, overcome by his fear, answered nothing.
 
 ===Chinese===
 
-“先生——噢，父亲，”奥古斯丁面如死灰地说，“我从来没有想过玩忽职守。”
+「先生——噢，父亲，」奥古斯丁面如死灰地说，「我从来没有想过玩忽职守。」
 
-“这就是你的父亲？”玛丽基亚说，“奥古斯丁，告诉他你爱我，也许他会可怜我。”
+「这就是你的父亲？」玛丽基亚说，「奥古斯丁，告诉他你爱我，也许他会可怜我。」
 
-“这姑娘疯了，”唐·何塞说，“不幸的孩子，你的苦楚打动我的心。我认下这担子：在你孤苦无依时保护你。是的，我会保护你，只要你改掉你的习性。可怜的小东西，你有一颗好心，一颗极好的心。可是——是的——我听说过，就是有点轻浮。好好一个灵魂，只因教养失当便要糟蹋了，实在可惜。不过你会学好的，对不对？我想你会的！”
+「这姑娘疯了，」唐·何塞说，「不幸的孩子，你的苦楚打动我的心。我认下这担子：在你孤苦无依时保护你。是的，我会保护你，只要你改掉你的习性。可怜的小东西，你有一颗好心，一颗极好的心。可是——是的——我听说过，就是有点轻浮。好好一个灵魂，只因教养失当便要糟蹋了，实在可惜。不过你会学好的，对不对？我想你会的！」
 
-“奥古斯丁，你怎么能任凭人家这样作践我？”玛丽基亚说，悲不自胜。
+「奥古斯丁，你怎么能任凭人家这样作践我？」玛丽基亚说，悲不自胜。
 
-“这不是作践，”做父亲的说，“这是金玉良言。我怎么会侮辱我的恩人？我相信，只要你行为端正，我们会十分疼爱你的。留在我的保护之下吧，可怜的孤儿。你为什么这样跟我儿子说话？没什么，没什么；放明白些；这阵折腾到此为止吧。这小伙子也许认识你。是的，我听人说，围城这些日子，你一直没离开过那些大兵的圈子。如今你必须改过。这事我认下了——我忘不了我受的恩惠。况且我知道你心地是好的。那不是一张会骗人的脸。你有天仙一般的容貌。但必须舍弃尘世的欢娱，戒绝罪愆——那么——”
+「这不是作践，」做父亲的说，「这是金玉良言。我怎么会侮辱我的恩人？我相信，只要你行为端正，我们会十分疼爱你的。留在我的保护之下吧，可怜的孤儿。你为什么这样跟我儿子说话？没什么，没什么；放明白些；这阵折腾到此为止吧。这小伙子也许认识你。是的，我听人说，围城这些日子，你一直没离开过那些大兵的圈子。如今你必须改过。这事我认下了——我忘不了我受的恩惠。况且我知道你心地是好的。那不是一张会骗人的脸。你有天仙一般的容貌。但必须舍弃尘世的欢娱，戒绝罪愆——那么——」
 
-“不！”奥古斯丁突然喊道，那一阵怒火如此炽烈，见到他、听到他声音的我们都浑身一颤。“不！我不能容许任何人——哪怕是我的父亲——当着我的面侮辱她。我爱她！从前我若有过隐瞒，如今我毫无畏惧、毫无羞愧地说出来，让全世界都知道！先生，您不知道自己在说些什么，也不知道您离真相有多远！您是受了欺瞒。我若有失敬之处，您尽可杀了我，只是别当着我的面污蔑她；因为倘若再让我听见方才那样的话，哪怕您是我的亲生父亲，也拦不住我了！”
+「不！」奥古斯丁突然喊道，那一阵怒火如此炽烈，见到他、听到他声音的我们都浑身一颤。「不！我不能容许任何人——哪怕是我的父亲——当着我的面侮辱她。我爱她！从前我若有过隐瞒，如今我毫无畏惧、毫无羞愧地说出来，让全世界都知道！先生，您不知道自己在说些什么，也不知道您离真相有多远！您是受了欺瞒。我若有失敬之处，您尽可杀了我，只是别当着我的面污蔑她；因为倘若再让我听见方才那样的话，哪怕您是我的亲生父亲，也拦不住我了！」
 
 ===Original===
 
@@ -4356,13 +4539,13 @@ As he said this, he drew his sword, and, doubling the blade across his knee, he 
 
 蒙特里亚没料到这一出，愕然环顾身旁的同僚。
 
-“说得好，奥古斯丁！”玛丽基亚喊道，“别把这帮人放在心上。这个人不是你父亲。照你心里吩咐的去做吧。走开，先生们！走开！”
+「说得好，奥古斯丁！」玛丽基亚喊道，「别把这帮人放在心上。这个人不是你父亲。照你心里吩咐的去做吧。走开，先生们！走开！」
 
-“你错了，玛丽基亚，”青年答道，“我并不曾打算放走囚犯，往后也不会放；可我同时告诉你，取他性命的也不会是我。我营里自会有军官去执行那道命令。我不再是军人了。虽说我军当面就是敌人，我仍要折断我的剑，即刻去见总司令，听凭他发落我的命运。”
+「你错了，玛丽基亚，」青年答道，「我并不曾打算放走囚犯，往后也不会放；可我同时告诉你，取他性命的也不会是我。我营里自会有军官去执行那道命令。我不再是军人了。虽说我军当面就是敌人，我仍要折断我的剑，即刻去见总司令，听凭他发落我的命运。」
 
 说着，他抽出佩剑，将剑身横抵膝上折弯，喀的一声折为两段，把断剑扔进我们围成的圈子中央，便一言不发地走了。
 
-“我孤零零一个人！没有人肯帮我！”玛丽基亚声气微弱地喊道。
+「我孤零零一个人！没有人肯帮我！」玛丽基亚声气微弱地喊道。
 
 ===Original===
 
@@ -4378,15 +4561,15 @@ As he said this, he drew his sword, and, doubling the blade across his knee, he 
 
 ===Chinese===
 
-“诸位先生，不必把我儿子的事情放在心上。那由我来承担。多半是这姑娘勾动了他的心。那也算不得什么。这些没见过世面的教门子弟，最容易上这种当。还有您，堂娜·玛丽基亚，请想法定一定神。我们会照看您的。我答应您，只要您行为检点，日后自会悔改归正。来，把她从这儿带走！”
+「诸位先生，不必把我儿子的事情放在心上。那由我来承担。多半是这姑娘勾动了他的心。那也算不得什么。这些没见过世面的教门子弟，最容易上这种当。还有您，堂娜·玛丽基亚，请想法定一定神。我们会照看您的。我答应您，只要您行为检点，日后自会悔改归正。来，把她从这儿带走！」
 
-“不，不！谁也别想把我从这儿弄走，除非把我撕成碎块，”姑娘说，带着绝望之人才有的平静。“噢，唐·何塞·德·蒙特里亚先生，您不愿求他们饶恕我父亲吗？他纵然不肯饶恕您，我可是已一千次地饶恕您了。可是——”
+「不，不！谁也别想把我从这儿弄走，除非把我撕成碎块，」姑娘说，带着绝望之人才有的平静。「噢，唐·何塞·德·蒙特里亚先生，您不愿求他们饶恕我父亲吗？他纵然不肯饶恕您，我可是已一千次地饶恕您了。可是——」
 
-“你求我的事，我办不到，”这位爱国者悲伤地说，“犯下的罪太重了。你必须走了。何等可怕的悲痛！你要认命。上帝会赦免你一切的过犯，可怜的孤儿。信赖我——凡我力所能及，我们会照看你。我们会帮助你。打动我的不只是感激，还有怜悯。来，跟我来。差一刻就十点了。”
+「你求我的事，我办不到，」这位爱国者悲伤地说，「犯下的罪太重了。你必须走了。何等可怕的悲痛！你要认命。上帝会赦免你一切的过犯，可怜的孤儿。信赖我——凡我力所能及，我们会照看你。我们会帮助你。打动我的不只是感激，还有怜悯。来，跟我来。差一刻就十点了。」
 
-“蒙特里亚先生，”玛丽基亚跪在这位爱国者面前，亲吻着他的双手，“您在这城里有威望，您能救我父亲。您在生我的气，因为奥古斯丁说他爱我。不，我不再爱他了。我再也不见他。我是个清白的姑娘；可他门第高过我，我绝计想不到嫁给他。蒙特里亚先生，凭您亡故儿子的灵魂，救救我！我父亲是无辜的。不，他不可能当过叛徒。哪怕圣神亲口告诉我，我也不信。他们说他不爱国。我说那是谎话。他们说他没为战争出过什么力；可如今我们所有的一切，都可以交出来。家里的地窖里埋着许多许多钱。我告诉您埋在哪儿，他们可以统统拿去。他们说他没拿起过武器。我现在就拿起武器。我不怕枪弹。大炮的轰鸣吓不倒我。我什么都不怕。哪里最危险，我就往哪里跑；男人们无能为力的地方，我就冲进火里去。我要亲手去挖坑道，在法国人占据的每一寸地皮底下凿出装火药的洞来。告诉我，还有什么城堡要攻取，还有什么城墙要守卫；因为我什么都不怕，萨拉戈萨所有活着的人里头，我将是最后一个投降的。”
+「蒙特里亚先生，」玛丽基亚跪在这位爱国者面前，亲吻着他的双手，「您在这城里有威望，您能救我父亲。您在生我的气，因为奥古斯丁说他爱我。不，我不再爱他了。我再也不见他。我是个清白的姑娘；可他门第高过我，我绝计想不到嫁给他。蒙特里亚先生，凭您亡故儿子的灵魂，救救我！我父亲是无辜的。不，他不可能当过叛徒。哪怕圣神亲口告诉我，我也不信。他们说他不爱国。我说那是谎话。他们说他没为战争出过什么力；可如今我们所有的一切，都可以交出来。家里的地窖里埋着许多许多钱。我告诉您埋在哪儿，他们可以统统拿去。他们说他没拿起过武器。我现在就拿起武器。我不怕枪弹。大炮的轰鸣吓不倒我。我什么都不怕。哪里最危险，我就往哪里跑；男人们无能为力的地方，我就冲进火里去。我要亲手去挖坑道，在法国人占据的每一寸地皮底下凿出装火药的洞来。告诉我，还有什么城堡要攻取，还有什么城墙要守卫；因为我什么都不怕，萨拉戈萨所有活着的人里头，我将是最后一个投降的。」
 
-“不幸的姑娘！”爱国者说着，把她从地上搀起来，“走吧，我们离开这儿吧！”
+「不幸的姑娘！」爱国者说着，把她从地上搀起来，「走吧，我们离开这儿吧！」
 
 ===Original===
 
@@ -4402,15 +4585,15 @@ They took her away, and for a time I could hear her heartrending cries.
 
 ===Chinese===
 
-“阿拉塞利先生，”在场的我军首长说，“奥古斯丁·蒙特里亚上尉既已不在其位，这连队的指挥就交托给您了。”
+「阿拉塞利先生，」在场的我军首长说，「奥古斯丁·蒙特里亚上尉既已不在其位，这连队的指挥就交托给您了。」
 
-“不，杀害我父亲的凶手们！”玛丽基亚像母狮一般狂怒地喊道，“你们杀不成这个无辜的人！胆小鬼！刽子手！叛徒是你们，不是他！你们打不赢自己的敌人，就靠取一个倒霉老头儿的性命来取乐。士兵们，你们连荣誉是什么都不知道，还侈谈什么荣誉？奥古斯丁，你在哪儿啊！唐·何塞·德·蒙特里亚先生，这是你策划的一场卑鄙报复，你这个狠毒没心肝的人！我父亲没有害过任何人，倒是你们想抢夺他。他不肯把面粉给你，他做得对，因为你们这帮自称爱国者的家伙，全是发国难财的奸商。从这些狠心人嘴里，我一个怜悯的字也榨不出来。铜铸铁打的人，野蛮人！我父亲是无辜的；就算他不是，把这样一座城市卖掉，他也做得漂亮。人家轻轻松松就能出比你们身价更高的价钱。难道就没有一个人——哪怕只有一个——来可怜可怜他和我吗？”
+「不，杀害我父亲的凶手们！」玛丽基亚像母狮一般狂怒地喊道，「你们杀不成这个无辜的人！胆小鬼！刽子手！叛徒是你们，不是他！你们打不赢自己的敌人，就靠取一个倒霉老头儿的性命来取乐。士兵们，你们连荣誉是什么都不知道，还侈谈什么荣誉？奥古斯丁，你在哪儿啊！唐·何塞·德·蒙特里亚先生，这是你策划的一场卑鄙报复，你这个狠毒没心肝的人！我父亲没有害过任何人，倒是你们想抢夺他。他不肯把面粉给你，他做得对，因为你们这帮自称爱国者的家伙，全是发国难财的奸商。从这些狠心人嘴里，我一个怜悯的字也榨不出来。铜铸铁打的人，野蛮人！我父亲是无辜的；就算他不是，把这样一座城市卖掉，他也做得漂亮。人家轻轻松松就能出比你们身价更高的价钱。难道就没有一个人——哪怕只有一个——来可怜可怜他和我吗？」
 
-“来，把她带走，把她架走，诸位先生，”蒙特里亚说，“不能再这样拖下去了。我儿子上哪儿去了？”
+「来，把她带走，把她架走，诸位先生，」蒙特里亚说，「不能再这样拖下去了。我儿子上哪儿去了？」
 
 他们把她带走了，有一阵子，我还听得见她撕心裂肺的哭喊。
 
-“晚安，阿拉塞利先生，”蒙特里亚对我说，“我去看看，能不能给这可怜的孤儿弄一点酒和水来。”
+「晚安，阿拉塞利先生，」蒙特里亚对我说，「我去看看，能不能给这可怜的孤儿弄一点酒和水来。」
 
 ## XXX / 第三十章
 ===Original===
@@ -4422,13 +4605,15 @@ Away from me, black nightmare! I shut my eyes. I draw my eyelids closer, better 
 
 The accursed nightmare will not go, and torments me tonight as it did last night, bringing again before me that which I do not wish to see. It is better not to sleep. I prefer wakefulness to this. I shake off the lethargy, and dread my vigil as before I abhorred the dream. Always the same humming of the cannon. Those insolent brass mouths do not cease to talk.
 ===Chinese===
+
 骇人的梦魇，离开我吧！我不想睡。可那场我巴不得从记忆里抛却的噩梦，偏偏一次次回来折磨我。但愿我能把这凄惨的一幕从记忆中抹去。然而一夜过去，又一夜过去，那一幕总也抹不掉。我这个人，多少回直面大险大难连眼皮都不曾眨一下，此刻却浑身发颤，额角沁出冷汗。那柄浸过法国人鲜血的剑从我手中跌落，我闭上眼睛，不愿看见眼前掠过的景象。可怕的幻影，我把你掷出去也是枉然！我将你驱逐，你又归来。你已深深扎根在我的记忆里。不，我做不到冷血地夺走一个同类的性命，哪怕无情的职责命我如此。当初在堑壕里，我何曾像现在这样发过抖？我感到一阵致命的寒意。一盏盏灯笼的光里，我看见一张张阴森的脸，其中一张格外铁青阴沉，那上面写着的恐惧，比天下一切恐惧加起来还要深。枪管多么亮！一切俱已就绪，只欠一句话，我的一句话。我想把那句话说出口，却咬住了自己的舌头。不，那句话永远不会从我嘴里说出来！
 
 滚开吧，黑色的梦魇！我闭上眼睛。我把眼睑阖得更紧，好把你挡在外面，可眼睛闭得越紧，越把你看得真切，可怖的画面！他们全都焦灼地等待着；但什么都比不上我灵魂此刻的煎熬——它在反抗那条律令，那条逼着它裁决另一个生命存亡的律令。时间一点点过去，随后，那双我但愿从未见过的眼睛，消失在蒙眼的布带之下。我不忍看那一幕；但愿他们连我的眼睛也蒙上！士兵们望着我，我皱起眉头，好遮掩自己的怯懦。我们这些凡人，即便到了最严峻的关头，也还是又愚蠢又虚荣。旁观的人拿我这副模样打趣，那反倒给了我几分气力。我把舌头从上颚上松开，喊出——
 
-“开火！”
+「开火！」
 
 这场可咒的梦魇不肯散去，今夜还像昨夜一样折磨我，把我并不想看见的景象重新推到我眼前。还是不睡为好。与其这样，我宁愿醒着。我抖落昏沉，随即又害怕起这守夜来，一如方才我憎恶那梦境。炮声永远是同一种嗡鸣。那些傲慢无礼的黄铜大口，一刻也不肯住口。
+
 ===Original===
 Ten days pass, and Saragossa has not yet surrendered, because some madmen are still persistent in guarding for Spain that heap of dust and ashes. The houses go on falling; and France, after establishing one foot, wastes armies and quintals of powder in gaining ground on which to set the other. Spain will not give up as long as she has one paving-stone to serve as a lever for the immense machine of her bravery. I am almost lifeless. I cannot move. Those men I see passing before me do not seem to be men. They are languid and emaciated, and their faces would be yellow, if dust and powder had not blackened them. Eyes gleam under blackened eyebrows﻿—eyes that do not yet know how to look without taking aim. Men are covered with unclean rags, and cloths are bound about their heads. They are so filthy that they seem like the dead raised from that heap in the Calle de la Imprenta, to show themselves among the living. From time to time among the smoky columns these dying ones come, and the friars murmur religious consolation to them. Neither the dying understand, nor the friar knows what he says. Religion itself goes half mad. Generals, soldiers, peasants, priests, and women are all overwhelmed. There are no classes or sexes. The city is defended in anarchy.
 
@@ -4450,13 +4635,15 @@ I was stretched out in a gateway of the Calle de la Albardería, shaking with co
 
 “I am alive yet, it seems. I did not think I should be. The Lord be with me, I shall go straight to heaven. Señor de Araceli, have you died yet?”
 ===Chinese===
-“出什么事了，Sursum Corda 先生？”
 
-“看样子，法国人已经打到科索大街这一边了，”他有气无力地答我，“他们把半座城都炸塌了。说不定我们只好投降了。总司令染上了时疫，眼下在普雷迪卡多雷斯街（Calle de Predicadores），人们都当他要死了。法国人就要进城了。我庆幸自己会在看见那场面之前先死。您觉得自己怎么样，阿拉塞利先生？”
+「出什么事了，Sursum Corda 先生？」
 
-“糟得很。我看看还能不能站起来。”
+「看样子，法国人已经打到科索大街这一边了，」他有气无力地答我，「他们把半座城都炸塌了。说不定我们只好投降了。总司令染上了时疫，眼下在普雷迪卡多雷斯街（Calle de Predicadores），人们都当他要死了。法国人就要进城了。我庆幸自己会在看见那场面之前先死。您觉得自己怎么样，阿拉塞利先生？」
 
-“看来我还活着。我原本不指望自己还能活。愿主与我同在，我就要径直上天堂了。阿拉塞利先生，您死了没有？”
+「糟得很。我看看还能不能站起来。」
+
+「看来我还活着。我原本不指望自己还能活。愿主与我同在，我就要径直上天堂了。阿拉塞利先生，您死了没有？」
+
 ===Original===
 I got up and took a few steps. Leaning against the walls, I advanced a little and came to the Orphanage. Some military officers of high rank were accompanying a short, slender ecclesiastic to the door, who dismissed them, saying, “We have done our duty, and human strength can compass nothing more.” It was Father Basilio. A friendly arm held me up, and I recognized Don Roque.
 
@@ -4466,13 +4653,15 @@ I got up and took a few steps. Leaning against the walls, I advanced a little an
 
 “This.”
 ===Chinese===
-我站起身，走了几步。倚着墙壁，我往前挪动了一程，来到孤儿院。几名高级军官正把一位矮小瘦削的教士送到门口；教士打发他们回去，说道：“我们已经尽了职责，人的力量所能做的，到此为止了。”那是巴西利奥神父。一条友好的手臂搀住了我，我认出是唐·罗克。
 
-“加夫列尔，我的朋友，”他悲恸万状地对我说，“这座城就在今天投降了。”
+我站起身，走了几步。倚着墙壁，我往前挪动了一程，来到孤儿院。几名高级军官正把一位矮小瘦削的教士送到门口；教士打发他们回去，说道：「我们已经尽了职责，人的力量所能做的，到此为止了。」那是巴西利奥神父。一条友好的手臂搀住了我，我认出是唐·罗克。
 
-“哪座城？”
+「加夫列尔，我的朋友，」他悲恸万状地对我说，「这座城就在今天投降了。」
 
-“这座。”
+「哪座城？」
+
+「这座。」
+
 ===Original===
 As he said so, it seemed to me as if nothing remained in its place. Men and houses all ran together confusedly. The Torre Nueva seemed to draw itself up to flee also, and in the distance its leaden casque fell from it. The flames of the city no longer gleamed. Columns of black smoke moved from east to west. Powder and ashes, raised by the whirling winds, moved in the same direction. The sky was no longer the sky, but a leaden canopy, strangely agitated.
 
@@ -4482,13 +4671,15 @@ As he said so, it seemed to me as if nothing remained in its place. Men and hous
 
 Indeed along the Coso filed the last combatants, one for every thousand of those who had faced the bullets and the epidemic. There were fathers without sons, brothers without brothers, husbands without wives. He who cannot find his own among the living is not at all sure of finding them among the dead, because there are fifty-two thousand corpses, almost all piled in the streets, the doorways, the cellars, the ditches. The French, on entering, halted affrighted at such a spectacle, and were almost on the point of retreating. Tears streamed from their eyes, and they asked whether these were men or shadows, these poor creatures who fled at sight of them.
 ===Chinese===
+
 他这么说着，我恍惚觉得天下再没有一样东西还待在原处了。人和房屋乱作一团，一齐奔逃。新塔似乎也挺直身子要跟着一起逃，远处，它头上那顶铅盔跌落了下来。城中的火焰已不再闪耀。一道道黑烟柱自东向西移动。旋风卷起的火药与灰烬，也朝同一方向飘去。天空已不成其为天空，成了一顶铅灰色的天盖，异样地鼓荡翻腾。
 
-“一切都在逃散，一切都在离开这片荒凉之地，”我对唐·罗克说，“法国人将什么也找不到。”
+「一切都在逃散，一切都在离开这片荒凉之地，」我对唐·罗克说，「法国人将什么也找不到。」
 
-“什么也找不到。他们今天就从安赫尔门（Puerta del Angel）进城。据说投降协定还算是体面的。瞧，守卫这座要塞的幽灵们来了！”
+「什么也找不到。他们今天就从安赫尔门（Puerta del Angel）进城。据说投降协定还算是体面的。瞧，守卫这座要塞的幽灵们来了！」
 
 果然，沿着科索大街鱼贯而行的，是最后一批战斗者——在当年迎着枪弹、扛住时疫的人们当中，每一千人里才剩得下这一个。有失去了儿子的父亲，有失去了兄弟的兄弟，有失去了妻子的丈夫。在活人里寻不见亲人的人，也全无把握能在死人堆里寻见，因为城里横陈着五万二千具尸体，几乎全都堆在街上、门洞里、地窖里、沟渠里。法军进城时被这幅景象骇得止住了脚步，几乎就要退出去。他们热泪横流，问这些一见到他们就躲开的可怜生灵，究竟是人是影。
+
 ===Original===
 A volunteer on entering his house stumbled over the bodies of his wife and children. A wife ran to the wall, to the trench, to the barricade to look for her husband; but no one knew where he was. The thousands of the dead did not speak; and could not tell whether her Fulano was among them. Many large families were exterminated, not one member was left. This saves many tears when death strikes with one blow the father and the orphan, the husband and the widow, the victim and the eyes that would have been forced to weep.
 
@@ -4498,7 +4689,8 @@ They had conquered it without subduing it. On seeing the desolation of Saragossa
 
 That which has not passed, nor shall pass, is the idea of nationality which Spain defended against the right of conquest and usurpation. When other peoples succumbed, she maintained her right, defended it, and, sacrificing her own lifeblood, hallowed it as martyrs hallowed the Christian idea in the arena. The result is that Spain, depreciated unjustly in the Congress of Vienna, disprized with reason for her civil wars, her bad governors, her disorders, her bankruptcy more or less declared, her immoral treaties, her extravagances, her bullfights, and her proclamations, has never since 1808 seen the continuation of her nationality placed in any doubt. Even today, when it seems that we have reached the last degree of abasement, offering more chance than Poland for dismemberment, no one dares attempt the conquest of this house of madmen. Men of little sense﻿—without any on occasion﻿—the Spanish will today, as ever, die a thousand deaths, stumbling and rising in the struggle of their inborn vices with the great qualities which they still preserve, with those which they acquire slowly, and those which Central Europe sends them. Providence holds in store for this people great advancings and abasements, great terrors and surprises, apparent deaths and mighty resurrections. Her destiny is to be able to live in agitation like a salamander in fire; but her national permanency is and ever will be assured.
 ===Chinese===
-一名义勇军士兵走进自家家门，被妻儿的尸体绊了一跤。一个妻子奔到城墙边、堑壕里、街垒上去寻找丈夫；可谁也不知道他在哪里。成千上万的死者默然无语，说不出她家那位“某某君”（Fulano）是否就在其中。许多大家庭满门覆灭，不曾剩下一个人。这倒省下了许多眼泪——当死亡一击之下，同时结果了父亲与孤儿、丈夫与寡妇、受难者与那双本将被迫为他垂泪的眼睛。
+
+一名义勇军士兵走进自家家门，被妻儿的尸体绊了一跤。一个妻子奔到城墙边、堑壕里、街垒上去寻找丈夫；可谁也不知道他在哪里。成千上万的死者默然无语，说不出她家那位「某某君」（Fulano）是否就在其中。许多大家庭满门覆灭，不曾剩下一个人。这倒省下了许多眼泪——当死亡一击之下，同时结果了父亲与孤儿、丈夫与寡妇、受难者与那双本将被迫为他垂泪的眼睛。
 
 法兰西终于把脚踏进了那座城——它建在一条古典时代名川的岸边，我们整个半岛的名字，正是得自这条河（埃布罗河，Ebro）。
 
@@ -4518,13 +4710,14 @@ It was the twenty-first day of February. A man whom I did not know came up to me
 “I am Augustine Montoria,” he answered. “Am I so much disfigured? They told me yesterday that you were dead. How I envied you! I see that you are as unfortunate as I, and that you are living still. Do you know, my friend, what I have just seen? The body of Mariquilla. It is in the Calle de Antón Trillo, at the entrance of the garden. Come, and we will bury her.”
 
 ===Chinese===
+
 那是 2 月 21 日。一个我不认识的人走到我跟前，说道——
 
-“来吧，加夫列尔，我用得着你。”
+「来吧，加夫列尔，我用得着你。」
 
-“你是谁？”我问他，“我认不出你了。”
+「你是谁？」我问他，「我认不出你了。」
 
-“我是奥古斯丁·蒙特里亚，”他答道，“我变得这么厉害，都认不出了么？昨天他们告诉我，说你死了。我当时多么羡慕你啊！如今看来，你同我一样命苦，却还活着。我的朋友，你可知道我方才看见了什么？玛丽基亚的遗体。就在安东·特里约街，花园入口的地方。来吧，我们去把她安葬。”
+「我是奥古斯丁·蒙特里亚，」他答道，「我变得这么厉害，都认不出了么？昨天他们告诉我，说你死了。我当时多么羡慕你啊！如今看来，你同我一样命苦，却还活着。我的朋友，你可知道我方才看见了什么？玛丽基亚的遗体。就在安东·特里约街，花园入口的地方。来吧，我们去把她安葬。」
 
 ===Original===
 “I am more in a condition to be buried myself than to bury anybody. Who does that now? Of what did this woman die?”
@@ -4540,17 +4733,18 @@ It was the twenty-first day of February. A man whom I did not know came up to me
 “Come with me and help me. I have here a spade.”
 
 ===Chinese===
-“我这副身子，与其说能去埋人，不如说更该等人来埋。眼下这种时候，谁还做这个？这女人是死于什么的？”
 
-“不是死于任何东西，加夫列尔，不是死于任何东西。”
+「我这副身子，与其说能去埋人，不如说更该等人来埋。眼下这种时候，谁还做这个？这女人是死于什么的？」
 
-“这死法可真稀奇，我不明白。”
+「不是死于任何东西，加夫列尔，不是死于任何东西。」
 
-“玛丽基亚的遗体没有一点伤痕，脸上也没有时疫留下的那些痕迹。她躺在那里，仿佛只是睡熟了。脸伏在地上，双手捂着耳朵，仿佛要把一切声响关在外面。”
+「这死法可真稀奇，我不明白。」
 
-“她做得对。枪声搅扰了她。我好像至今还能听见它。”
+「玛丽基亚的遗体没有一点伤痕，脸上也没有时疫留下的那些痕迹。她躺在那里，仿佛只是睡熟了。脸伏在地上，双手捂着耳朵，仿佛要把一切声响关在外面。」
 
-“跟我来，帮帮我。我这儿有一把铁锹。”
+「她做得对。枪声搅扰了她。我好像至今还能听见它。」
+
+「跟我来，帮帮我。我这儿有一把铁锹。」
 
 ===Original===
 I arrived with difficulty at the place where my friend and two other comrades conducted me. My eyes did not let me see anything very well, and I only saw a shadowy figure stretched out there. Augustine and the other two raised the body, phantom or reality, which was there. I believe I made out her face, and on seeing it a great darkness fell upon my soul.
@@ -4560,9 +4754,10 @@ I arrived with difficulty at the place where my friend and two other comrades co
 As he said this, we heard a sound as of many people coming near.
 
 ===Chinese===
+
 我跌跌撞撞，好不容易才走到我那位朋友和另外两名战友领我去的地方。我的眼睛已不让我看清什么，只望见一个黑影直挺挺地横在那里。奥古斯丁和另外两人抬起那具遗体——也不知是幻影还是实体。我想我认出了她的脸；而一看见那张脸，一片深重的黑暗便落到了我的灵魂上。
 
-“她没有丝毫伤痕，”奥古斯丁说，“身上不见一滴血。她的眼睑也不像死于时疫的人那样浮肿。玛丽基亚不是死于任何东西。你看得见她么，加夫列尔？我怀中抱着的这个身躯，仿佛从来不曾活过。仿佛她是一尊美丽的蜡像，我在梦里爱过她，如今她显现在我眼前，有生命，有言语，有行动。你看见她了么？我看这条街上的人都死绝了。他们若还活着，我要唤他们来，告诉他们：我爱过她。为什么我把这份爱藏得像一桩罪？玛丽基亚，我的妻，你怎么就死了，无伤，无病？这是怎么回事？到底是为了什么？你如今在哪里？你还在思想么？你还记得我么？你可知道——兴许知道——我还活着？玛丽基亚，玛丽基亚，为什么我偏偏还保有人们所谓的生命，而你却没有了？我到哪里去找你，去听你，去同你说话，去走到你面前，让你看见我？自从你闭上眼睛，我四周的一切都黑了。我灵魂的这场黑夜还要持续多久？你抛下我的这份孤寂还要持续多久？这大地我已承受不住。绝望攫住了我的灵魂。我徒然呼求上帝，求他以自己来充满它。上帝不回答我；而你走了之后，玛丽基亚，整个宇宙都空了。”
+「她没有丝毫伤痕，」奥古斯丁说，「身上不见一滴血。她的眼睑也不像死于时疫的人那样浮肿。玛丽基亚不是死于任何东西。你看得见她么，加夫列尔？我怀中抱着的这个身躯，仿佛从来不曾活过。仿佛她是一尊美丽的蜡像，我在梦里爱过她，如今她显现在我眼前，有生命，有言语，有行动。你看见她了么？我看这条街上的人都死绝了。他们若还活着，我要唤他们来，告诉他们：我爱过她。为什么我把这份爱藏得像一桩罪？玛丽基亚，我的妻，你怎么就死了，无伤，无病？这是怎么回事？到底是为了什么？你如今在哪里？你还在思想么？你还记得我么？你可知道——兴许知道——我还活着？玛丽基亚，玛丽基亚，为什么我偏偏还保有人们所谓的生命，而你却没有了？我到哪里去找你，去听你，去同你说话，去走到你面前，让你看见我？自从你闭上眼睛，我四周的一切都黑了。我灵魂的这场黑夜还要持续多久？你抛下我的这份孤寂还要持续多久？这大地我已承受不住。绝望攫住了我的灵魂。我徒然呼求上帝，求他以自己来充满它。上帝不回答我；而你走了之后，玛丽基亚，整个宇宙都空了。」
 
 他正这样说着，我们听见许多人朝这边走近的声响。
 
@@ -4574,9 +4769,10 @@ As he said this, we heard a sound as of many people coming near.
 A man advanced along the Calle de Antón Trillo, and, stopping beside the ruined wall, looked in. I saw him, and trembled. He was greatly changed, cadaverous, with sunken eyes and uncertain step. His glance was without brilliancy; his body was bent; and he seemed to have aged twenty years since last I saw him. His clothing was of rags stained with blood and mire. In another place, and at another time, he would have been taken for an octogenarian, come to beg alms. He came nearer to us, and said in a voice so feeble that we could scarcely hear﻿—
 
 ===Chinese===
-“是法军。他们占领科索大街了。”有人说。
 
-“朋友们，快把墓穴挖好。”奥古斯丁对他的两名战友说——他们正在柏树脚下挖一个大坑，“不然法军一到，会把她从我们手里夺走的。”
+「是法军。他们占领科索大街了。」有人说。
+
+「朋友们，快把墓穴挖好。」奥古斯丁对他的两名战友说——他们正在柏树脚下挖一个大坑，「不然法军一到，会把她从我们手里夺走的。」
 
 一个人沿着安东·特里约街走过来，在残墙边停下，朝里面张望。我看见了他，浑身一颤。他变得厉害：形容如死尸，眼窝深陷，脚步虚浮。他的目光黯淡无光，身子伛偻着，自上次见面以来，仿佛老了二十岁。他衣衫褴褛，沾满血污和泥泞。若在别的地方、别的年月，人家准会把他当成一个来讨施舍的八旬老翁。他朝我们走近，用微弱得几乎听不见的声音说道——
 
@@ -4592,13 +4788,14 @@ A man advanced along the Calle de Antón Trillo, and, stopping beside the ruined
 Don José de Montoria, more gloomy and thoughtful than I had ever seen him, said nothing, and began to throw earth into the grave where they had placed the body of the beautiful girl.
 
 ===Chinese===
-“奥古斯丁，我的儿，你在这里做什么？”
 
-“先生，我的父亲，我在安葬玛丽基亚。”奥古斯丁答道，不动声色。
+「奥古斯丁，我的儿，你在这里做什么？」
 
-“你为什么要做这个？对一个外人，何必这样上心？你那可怜哥哥的遗体，此刻还同爱国志士们躺在一处，无人掩埋呢。你怎么撇下了你的母亲和你的妹妹？”
+「先生，我的父亲，我在安葬玛丽基亚。」奥古斯丁答道，不动声色。
 
-“妹妹身边围着善良慈爱的人照料，而她，除了我再没有别人了。”
+「你为什么要做这个？对一个外人，何必这样上心？你那可怜哥哥的遗体，此刻还同爱国志士们躺在一处，无人掩埋呢。你怎么撇下了你的母亲和你的妹妹？」
+
+「妹妹身边围着善良慈爱的人照料，而她，除了我再没有别人了。」
 
 唐·何塞·德·蒙特里亚比我历来所见更加阴郁、更加心事重重，一言不发，动手往墓穴里填土——他们已把那美丽姑娘的遗体安放了进去。
 
@@ -4610,9 +4807,10 @@ Don José de Montoria, more gloomy and thoughtful than I had ever seen him, said
 The garrison, according to the stipulation, were to leave with military honors by the Puerta del Portillo. I was so ill, so weakened by a wound lately received, and by hunger and fatigue, my comrades almost had to carry me. I scarcely saw the French as with sadness rather than rejoicing they took possession of that which had been a city. It was a city of terrible ruins, a city of desolation, worthy to be mourned by Jeremiah or sung by Homer.
 
 ===Chinese===
-“填土吧，我的儿，快填土！”他终于喊出声来，“一切当真完了。人家放法军进了城，其实这城本还可以再守上两个月。这些人没有灵魂。跟我来吧，我们谈谈你自己的事。”
 
-“先生，”奥古斯丁语调坚定地答道，“法军已进了城。城门任人出入。现在十点，十二点我就离开萨拉戈萨，去贝鲁埃拉修道院，在那里待到死去。”
+「填土吧，我的儿，快填土！」他终于喊出声来，「一切当真完了。人家放法军进了城，其实这城本还可以再守上两个月。这些人没有灵魂。跟我来吧，我们谈谈你自己的事。」
+
+「先生，」奥古斯丁语调坚定地答道，「法军已进了城。城门任人出入。现在十点，十二点我就离开萨拉戈萨，去贝鲁埃拉修道院，在那里待到死去。」
 
 按照投降协定的规定，守军将循军礼自波蒂略门出城。我病得那样厉害，新近受的一处创伤，加上饥饿与劳顿，把我拖得虚弱不堪，战友们几乎是架着我走的。法军接管那座曾经是城市的地方时，神情与其说是欢欣，不如说是悲凉——这情景我几乎没能看清。那是一座骇人的废墟之城，一座凄凉之城，值得耶利米来为之哀哭，或荷马来为之歌吟。
 
@@ -4626,13 +4824,14 @@ In the Muela, where I stopped to recover myself, Don Roque appeared. He was leav
 “Thanks to the efforts of the chief-justice, he is still alive; but they want to shoot me, if you please. Did you ever see such savages? Palafox, it seems, is being taken a prisoner to France, although they promised to respect his person. In short, my boy, this is a nation I should not like to meet in heaven. And what do you say to that little barrack-sergeant of a marshal, Señor Lannes? He does not lack impudence to do what he has done. He has taken the treasures of the Virgin del Pilar, saying that they were not safe in the church. After he saw such a quantity of precious stones, diamonds, emeralds, and rubies, it seems that they got into his eyes, so that he held on to them. In order to hide his plundering, he pretends that the junta has given them to him. Of a truth, I am sorry not to be young like yourself, so as to fight against such a highway robber. And so Montoria said also, when I took my leave of him. Poor Don José, how sad it is! I give him but few years of life. The death of his elder son, and the resolution of Augustine to become a priest, make him very downcast and extremely melancholy.”
 
 ===Chinese===
+
 我在穆埃拉大道上停下来将养，唐·罗克出现了。他正离城而去，生怕被人当作嫌疑犯盯梢。
 
-“加夫列尔，”他对我说，“我从来不信，法国匪兵竟能卑劣到这般地步。我原指望，念在这城守卫得如此英勇，他们多少会像个人样。前几天，我们看见两具尸体，埃布罗河的急流正卷着它们奔泻而下。那是拉纳麾下那些杀人凶兵造下的两名冤魂：一个是圣地亚哥·萨斯，圣巴勃罗教区那队英勇燧发枪手的指挥官；一个是巴西利奥·博希耶罗神父，帕拉福克斯的老师、朋友与顾问。据说，那些人半夜里去叫醒博希耶罗神父，假称有一桩要紧差事要托付他；随后把他架上他们那背信弃义的刺刀，押到大桥上，把他捅了个通透，扔进了河里。对萨斯，他们也是如法炮制。”
+「加夫列尔，」他对我说，「我从来不信，法国匪兵竟能卑劣到这般地步。我原指望，念在这城守卫得如此英勇，他们多少会像个人样。前几天，我们看见两具尸体，埃布罗河的急流正卷着它们奔泻而下。那是拉纳麾下那些杀人凶兵造下的两名冤魂：一个是圣地亚哥·萨斯，圣巴勃罗教区那队英勇燧发枪手的指挥官；一个是巴西利奥·博希耶罗神父，帕拉福克斯的老师、朋友与顾问。据说，那些人半夜里去叫醒博希耶罗神父，假称有一桩要紧差事要托付他；随后把他架上他们那背信弃义的刺刀，押到大桥上，把他捅了个通透，扔进了河里。对萨斯，他们也是如法炮制。」
 
-“那我们的恩人、我们的朋友唐·何塞·德·蒙特里亚，他怎么样了？”
+「那我们的恩人、我们的朋友唐·何塞·德·蒙特里亚，他怎么样了？」
 
-“多亏高等法院院长奔走出力，他还活着；可是你瞧，人家倒要枪毙我呢。你见过这样的野蛮人么？看样子，帕拉福克斯要被当作俘虏押往法国了，尽管他们答应过保全他的人身。总而言之，我的孩子，这个民族，就是在天堂上我也不愿同他们相遇。还有那位拉纳先生，那个小小的兵营军士模样的元帅，你说他怎么样？他干得出这种事来，脸皮不可谓不厚。他把皮拉尔圣母的珍宝都拿走了，说什么存放在教堂里不安全。及至他见了那么一大宗宝石——钻石、祖母绿、红宝石——那些东西仿佛钻进了他的眼里，于是他就攥住不放了。为遮掩他这桩抢掠，他还假称是政务会送给他的。说实在的，我遗憾不能像你一样年轻，好去同这样一个拦路大盗拼一拼。我向蒙特里亚辞行的时候，他也是这么说的。可怜的唐·何塞，多么惨啊！我看他活不了几年了。长子之死，加上奥古斯丁决意出家做神父，使得他心灰意冷、忧郁到了极处。”
+「多亏高等法院院长奔走出力，他还活着；可是你瞧，人家倒要枪毙我呢。你见过这样的野蛮人么？看样子，帕拉福克斯要被当作俘虏押往法国了，尽管他们答应过保全他的人身。总而言之，我的孩子，这个民族，就是在天堂上我也不愿同他们相遇。还有那位拉纳先生，那个小小的兵营军士模样的元帅，你说他怎么样？他干得出这种事来，脸皮不可谓不厚。他把皮拉尔圣母的珍宝都拿走了，说什么存放在教堂里不安全。及至他见了那么一大宗宝石——钻石、祖母绿、红宝石——那些东西仿佛钻进了他的眼里，于是他就攥住不放了。为遮掩他这桩抢掠，他还假称是政务会送给他的。说实在的，我遗憾不能像你一样年轻，好去同这样一个拦路大盗拼一拼。我向蒙特里亚辞行的时候，他也是这么说的。可怜的唐·何塞，多么惨啊！我看他活不了几年了。长子之死，加上奥古斯丁决意出家做神父，使得他心灰意冷、忧郁到了极处。」
 
 ===Original===
 Don Roque had stopped to keep me company for a little time. And now we separated.
@@ -4654,4 +4853,5 @@ Later, I shall relate some things about that year, as Andresillo Marijuan told t
 1. Today the Convent of Jerusalem still exists in a restored condition. Its façade is towards the Hall of Independence. The hospital occupied the place where the Hotel de l’Europe stands. The present Palace of Deputies for the Province was constructed on the site of the Convent of San Francisco. ↩︎
 
 ===Chinese===
-1. 耶路撒冷修道院（Convent of Jerusalem）至今犹存，业经修缮。其正立面朝向独立厅（Hall of Independence）。当年的医院，就设在今日欧罗巴饭店（Hotel de l’Europe）矗立之处。如今的省议会大厦（Palace of Deputies for the Province），则建于圣方济各修道院（Convent of San Francisco）的旧址之上。 ↩︎
+
+1. 耶路撒冷修道院（Convent of Jerusalem）至今犹存，业经修缮。其正立面朝向独立厅（Hall of Independence）。当年的医院，就设在今日欧罗巴饭店（Hotel de l』Europe）矗立之处。如今的省议会大厦（Palace of Deputies for the Province），则建于圣方济各修道院（Convent of San Francisco）的旧址之上。 ↩︎

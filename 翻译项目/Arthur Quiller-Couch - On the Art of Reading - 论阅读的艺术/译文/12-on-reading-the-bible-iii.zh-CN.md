@@ -26,7 +26,8 @@ My first reason, then, for choosing Job has already been given. It is the most s
 My second reason is that the poem, being brief, compendious and quite simple in structure, can be handily expounded; Job is what Milton precisely called it, “a brief model.” And my third reason (which I must not hide) is that two writers whom I mentioned in my last lecture Lord Latymer and Professor R. G. Moulton—have already done this for me. A man who drives at practice must use the tools other men have made, so he use them with due acknowledgment; and this acknowledgment I pay by referring you to Book II of Lord Latymer’s *The Poet’s Charter*, and to the analysis of Job with which Professor Moulton introduces his *Literary Study of the Bible*.
 
 ===Chinese===
-我的第二个理由是：这首诗篇幅简短、内容扼要、结构极为单纯，可以便当地加以阐说；《约伯记》正是弥尔顿（Milton）所称的「一个简短的范型」（a brief model）。我的第三个理由（这可不能隐瞒）是：我在上一讲中提到过的两位作者——拉蒂默勋爵（Lord Latymer）与莫尔顿（R. G. Moulton）教授——已经先替我做了这件事。凡以实践为目标的人，必须使用别人造好的工具，只要他用得郑重、说明来历；这份郑重的说明，我就以请你们参阅拉蒂默勋爵《诗人的宪章》（The Poet’s Charter）第二编，以及莫尔顿教授在《圣经的文学研究》（Literary Study of the Bible）开篇对《约伯记》所作的分析来偿付。
+
+我的第二个理由是：这首诗篇幅简短、内容扼要、结构极为单纯，可以便当地加以阐说；《约伯记》正是弥尔顿（Milton）所称的「一个简短的范型」（a brief model）。我的第三个理由（这可不能隐瞒）是：我在上一讲中提到过的两位作者——拉蒂默勋爵（Lord Latymer）与莫尔顿（R. G. Moulton）教授——已经先替我做了这件事。凡以实践为目标的人，必须使用别人造好的工具，只要他用得郑重、说明来历；这份郑重的说明，我就以请你们参阅拉蒂默勋爵《诗人的宪章》（The Poet's Charter）第二编，以及莫尔顿教授在《圣经的文学研究》（Literary Study of the Bible）开篇对《约伯记》所作的分析来偿付。
 
 ===Original===
 II
@@ -76,7 +77,8 @@ We feel of this, as we feel of a great passage in *Hamlet* or *Lear*, that here 
 > And in Valhalla Odin laid him down.
 
 ===Chinese===
-我们读这一段，正如读《李尔王》（Lear）里某一伟大段落时的感受：这里的诗句既能达到最崇高的境域，又能撑住它的主题，随意把它举起、放下，在诗行休止的滑转与停顿中有无穷的手段，把这主题一程又一程地传送下去。我们也觉得它胜任于十分平直的叙事，比如《巴尔德之死》（Balder Dead）里的这一段：
+
+我们读这一段，正如读《哈姆雷特》（Hamlet）或《李尔王》（Lear）里某一伟大段落时的感受：这里的诗句既能达到最崇高的境域，又能撑住它的主题，随意把它举起、放下，在诗行休止的滑转与停顿中有无穷的手段，把这主题一程又一程地传送下去。我们也觉得它胜任于十分平直的叙事，比如《巴尔德之死》（Balder Dead）里的这一段：
 
 > 奥丁（Odin）从利斯基亚夫（Lidskialf）的山丘起身，
 > 离开那从上头他可纵观世界的宝座；
@@ -154,7 +156,8 @@ But when we pass from single rhymes to double, of which Dante had an inexhaustib
 You cannot say I have instanced a passage anything short of fine. But do you not feel that a man who is searching for a rhyme to Damascus has not really the time to cry “Abba, father”? Is not your own rapture interrupted by some wonder “How will he bring it off”? And when he has searched and contrived to “ask us,” are we responsive to the ecstasy? Has he not—if I may employ an Oriental trope for once—let in the chill breath of cleverness upon the garden of beatitude? No man can be clever and ecstatic at the same moment.12
 
 ===Chinese===
-你们不能说，我举的例证有哪一处算不上精美。可是你们不觉得么？一个人正忙着给「大马士革」（Damascus）找韵的时候，实在抽不出工夫喊「阿爸，父啊」。你自己的出神入迷，岂不被一个疑念打断：「看他怎样收场」？而当他搜求再三、总算凑出「要求我们」的时候，我们还应和得了那狂喜么？他岂不是——容我用一回东方的譬喻——把聪明的一口寒气放进了至福的花园？无人能同时又聪明，又出神。12
+
+你们不能说，我举的例证有哪一处算不上精美。可是你们不觉得么？一个人正忙着给「大马士革」（Damascus）找韵的时候，实在抽不出工夫喊「阿爸，父啊」。你自己的出神入迷，岂不被一个疑念打断：「看他怎样收场」？而当他搜求再三、总算凑出「要求我们」的时候，我们还应和得了那狂喜么？他岂不是——容我用一回东方的譬喻——把聪明的一口寒气放进了至福的花园？无人能同时又聪明，又出神。¹²
 
 ===Original===
 As for triple rhymes—rhymes of the comedian who had a lot o’ news with many curious facts about the square on the hypotenuse, or the cassiowary who ate the missionary on the plains of Timbuktu, with Bible, prayerbook, hymnbook too—they are for the facetious, and removed, as far as geometrical progression can remove them, from any *Paradise Lost* or *Regained*.
@@ -216,7 +219,8 @@ You will find printed evidence in a passage of his *Reason of Church Government*
 Again, we know Job to have been one of the three stories meditated by Shelley as themes for great lyrical dramas, the other two being the madness of Tasso and *Prometheus Unbound*. Shelley never abandoned this idea of a lyrical drama on Job; and if Milton abandoned the idea of an epic, there are passages in *Paradise Lost* as there are passages in *Prometheus Unbound* that might well have been written for this other story. Take the lines
 
 ===Chinese===
-再者，我们知道，约伯的故事也曾是雪莱（Shelley）拟以三大抒情戏剧为题材的三个故事之一，另两个是塔索的疯狂与《解放了的普罗米修斯》（Prometheus Unbound）。雪莱从未放弃写一部约伯抒情戏剧的念头；而弥尔顿即使放弃了写史诗的念头，《失乐园》里也有些段落，一如《解放了的普罗米修斯》里也有些段落，倒像是专为这另一个故事写的。且看这几行：
+
+再者，我们知道，约伯的故事也曾是雪莱（Shelley）构思作伟大抒情剧的三个题材之一，另两个是塔索的疯狂与《解放了的普罗米修斯》（Prometheus Unbound）。雪莱从未放弃写一部约伯抒情戏剧的念头；而弥尔顿即使放弃了写史诗的念头，《失乐园》里也有些段落，一如《解放了的普罗米修斯》里也有些段落，倒像是专为这另一个故事写的。且看这几行：
 
 ===Original===
 > Why am I mock’d with death, and lengthen’d out
@@ -258,7 +262,8 @@ What is this, as Lord Latymer asks, but an echo of Job’s words?—
 There is no need for me to point out how exactly, though from two nearly opposite angles, the story of Job would hit the philosophy of Milton and the philosophy of Shelley to the very heart. What is the story of the afflicted patriarch but a direct challenge to a protestant like Milton (I use the word in its strict sense) to justify the ways of God to man? It is the very purpose, in sum, of the Book of Job, as it is the very purpose, in sum, of *Paradise Lost*: and since both poems can only work out the justification by long argumentative speeches, both poems lamentably fail as real solutions of the difficulty. To this I shall recur, and here merely observe that *qui s’ excuse s’ accuse*: a God who can only explain himself by the help of long-winded scolding, or of long-winded advocacy, though he employ an archangel for advocate, has given away the half of his case by the implicit admission that there are two sides to the question. And when we have put aside the poetical ineptitude of a Creator driven to apology, it remains that to Shelley the Jehovah who, for a sort of wager, allowed Satan to torture Job merely for the game of testing him, would be no better than any other tyrant; would be a miscreant Creator, abominable as the Zeus of the *Prometheus Unbound*.
 
 ===Chinese===
-约伯的故事虽从两个几乎相反的角度出发，却能不偏不倚、直中弥尔顿与雪莱各自的哲学心窝——这一点无须我来指点。这受难族长的故事，除了一场直接向弥尔顿那样一位抗议宗信徒（protestant，我用的是这个词的严格意义）发出的挑战——要他为上帝待人之道作辩白——又是什么呢？一言以蔽之，这正是《约伯记》的主旨，也正是一言以蔽之《失乐园》的主旨：而既然两首诗都只能靠长篇的论辩演说来完成这番辩白，两首诗作为这道难题的真实解答，便都令人痛心地失败了。这一点我后文还要回头来讲；这里只消指出：*qui s’ excuse s’ accuse*（辩解即是认罪）：一位只能靠冗长的斥责或冗长的讼词来解释自己的上帝，哪怕请一位天使长来当辩护人，也已在默认这道问题有两个面向之间，先输掉了自己案子的另一半。而当我们把「造物主被迫道歉」这一诗艺上的拙劣搁置一边，剩下的事实便是：在雪莱眼里，那位为了一场赌赛，容许撒但（Satan）折磨约伯、只为考验他取乐的耶和华（Jehovah），与任何别的暴君并无二致；将是一个恶迹昭彰的造物主，同《解放了的普罗米修斯》里的宙斯（Zeus）一样可憎。
+
+约伯的故事虽从两个几乎相反的角度出发，却能不偏不倚、直中弥尔顿与雪莱各自的哲学心窝——这一点无须我来指点。这受难族长的故事，除了一场直接向弥尔顿那样一位抗议宗信徒（protestant，我用的是这个词的严格意义）发出的挑战——要他为上帝待人之道作辩白——又是什么呢？一言以蔽之，这正是《约伯记》的主旨，一言以蔽之，也正是《失乐园》的主旨：而既然两首诗都只能靠长篇的论辩演说来完成这番辩白，两首诗作为这道难题的真实解答，便都令人痛心地失败了。这一点我后文还要回头来讲；这里只消指出：*qui s』 excuse s』 accuse*（辩解即是认罪）：一位只能靠冗长的斥责或冗长的讼词来解释自己的上帝，哪怕请一位天使长来当辩护人，也已在默认这道问题有两个面向之间，先输掉了自己案子的另一半。而当我们把「造物主被迫道歉」这一诗艺上的拙劣搁置一边，剩下的事实便是：在雪莱眼里，那位为了一场赌赛，容许撒但（Satan）折磨约伯、只为考验他取乐的耶和华（Jehovah），与任何别的暴君并无二致；将是一个恶迹昭彰的造物主，同《解放了的普罗米修斯》里的宙斯（Zeus）一样可憎。
 
 ===Original===
 Now you may urge that Milton and Shelley dropped Job for hero because both felt him to be a merely static figure: and that the one chose Satan, the rebel angel, the other chose Prometheus the rebel Titan, because both are active rebels, and as epic and drama require action, each of these heroes makes the thing move; that Satan and Prometheus are not passive sufferers like Job but souls as quick and fiery as Byron’s Lucifer:
@@ -863,9 +868,10 @@ Yet—so great is this man, who has not renounced and will not renounce God, tha
 > And cockle instead of barley.
 
 ===Chinese===
+
 然而——这个人何等伟大：他不曾弃掉上帝，也不肯弃掉上帝，以至他仍旧、永远呼喊着要多一点对他的认识。依旧得不到回答，他便举起双手，发起那庄严的雪冤大誓；要旨说：「倘若我爱金子过了度，倘若我恨过仇敌，倘若我拒绝客居我帐棚的外人，倘若我向公共舆论屈膝」：
 
-> 我若这地向我喊冤，
+> 若我的田地向我喊冤，
 > 它的犁沟一同哭泣；
 > 我若未给价值便吃了它的出产，
 > 或叫原主丧了性命：

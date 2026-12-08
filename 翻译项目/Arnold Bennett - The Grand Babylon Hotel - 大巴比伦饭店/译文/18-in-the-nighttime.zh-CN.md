@@ -46,7 +46,8 @@ Her father had spent the morning at the hotel, and Prince Aribert had kept watch
 
 It was a queer shabby little bedroom to shelter the august body of a European personage like Prince Eugen of Posen. Curiously enough, both Nella and her father, ardent democrats though they were, had been somehow impressed by the royalty and importance of the fever-stricken Prince﻿—impressed as they had never been by Aribert. They had both felt that here, under their care, was a species of individuality quite new to them, and different from anything they had previously encountered. Even the gestures and tones of his delirium had an air of abrupt yet condescending command﻿—an imposing mixture of suavity and haughtiness. As for Nella, she had been first struck by the beautiful “E” over a crown on the sleeves of his linen, and by the signet ring on his pale, emaciated hand. After all, these trifling outward signs are at least as effective as others of deeper but less obtrusive significance. The Racksoles, too, duly marked the attitude of Prince Aribert to his nephew: it was at once paternal and reverential; it disclosed clearly that Prince Aribert continued, in spite of everything, to regard his nephew as his sovereign lord and master, as a being surrounded by a natural and inevitable pomp and awe. This attitude, at the beginning, seemed false and unreal to the Americans; it seemed to them to be assumed; but gradually they came to perceive that they were mistaken, and that though America might have cast out “the monarchial superstition,” nevertheless that “superstition” had vigorously survived in another part of the world.
 ===Chinese===
-到第三天下午，欧根王子的病情明显沉了下去，沉得厉害。
+
+到第三天下午，欧根王子的病情明显沉了下去，沉得厉害。前一晚她彻夜守着他，白天又守了一整天。
 
 那天上午她父亲在饭店那边，阿里贝尔特王子看守着病人。两个人从不同时离开这幢房子，夜里也总有一人轮值放哨。这天下午，阿里贝尔特王子同内拉一道坐在病人的卧室里。医生刚走。西奥多·拉克索尔在楼下读《纽约先驱报》（*New York Herald*）。王子和内拉坐在窗边，窗外是后花园。
 

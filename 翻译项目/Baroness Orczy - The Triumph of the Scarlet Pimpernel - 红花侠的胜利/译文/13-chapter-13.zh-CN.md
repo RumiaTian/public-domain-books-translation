@@ -8,6 +8,7 @@ And whilst the whole of Europe was in travail with the repercussion of the gigan
 The Fisherman’s Rest stood where it had done for two centuries and long before thrones had tottered and anointed heads fallen on the scaffold. The oak rafters, black with age, the monumental hearth, the tables and high-backed benches, seemed like mute testimonies to good order and to tradition, just as the shiny pewter mugs, the foaming ale, the brass that glittered like gold, bore witness to unimpaired prosperity and an even, well-regulated life.
 
 ===Chinese===
+
 当整个欧洲还在为那场把法兰西摇撼得历史根基动摇的巨大剧变的余波而阵痛时，英格兰的这个小小角落里，近几年却几乎没有起过什么变化。
 
 渔人客栈（The Fisherman’s Rest）两百年间一直矗立在老地方——早在王座倾覆、涂过圣油的头颅纷纷滚落断头台之前许久，它就在那里了。年代熏黑的橡木房梁、厚重壮观的大壁炉、一张张桌子、一圈圈高背长凳，仿佛是良序与传统的无言见证；正如那锃亮的白镴大酒杯、泛着泡沫的麦芽酒、金子般熠熠放光的黄铜器皿，见证着未曾受损的富足与平稳安定的生活。
@@ -20,9 +21,10 @@ And so it was still many a “Ho, Sally! ’Ere Sally! ’Ow long’ll you be wi
 Sally Waite, her muslin cap set at a becoming angle, her kerchief primly folded over her well-developed bosom, and her kirtle neatly raised above a pair of exceedingly shapely ankles, was in and out of the room, in and out of the kitchen, tripping it like a benevolent if somewhat substantial fairy, bandying chaff here, administering rebuke there, hot, panting and excited.
 
 ===Chinese===
+
 那边厨房里，如今已为人妇的萨莉·韦特太太（Mistress Sally Waite）依旧用一只坚定却略嫌急躁的手掌管一切——那巴掌的分量，照那些促狭鬼嚼舌根的说法，连她丈夫哈里·韦特（Master Harry Waite）都不止一次领教过。她仍在她父亲的家里当女王，主持着父亲的厨房，用尖利的舌头外加偶尔一记耳光，驱赶着年轻的小洗碗女工们干活。可是渔人客栈少了她还真是转不动。说实在的，若不是萨莉太太那双有力的棕色巧手替杰利班德老板（Master Jellyband）忠实的主顾们打酒——顶上那层奶油似的泡沫恰到好处、不多一分——那些铜汤锅断不会那样锃亮，那家酿的麦芽酒，在主顾们口中也不会有那般一半的甘醇。
 
-于是在公元 1794 年 5 月这个晴好的日子里，渔人客栈那房梁低矮的深长咖啡室里，从这头到那头，依旧回荡着一声声“嗬，萨莉！萨莉哎！那啤酒你还要磨蹭多久！”或是“喂，萨莉！切一份你的奶酪、来些自家烤的面包——手脚麻利点儿！”
+于是在公元 1794 年 5 月这个晴好的日子里，渔人客栈那房梁低矮的深长咖啡室里，从这头到那头，依旧回荡着一声声「嗬，萨莉！萨莉哎！那啤酒你还要磨蹭多久！」或是「喂，萨莉！切一份你的奶酪、来些自家烤的面包——手脚麻利点儿！」
 
 萨莉·韦特头上那顶细布软帽戴得俏皮合宜，一方头巾端端正正叠掩在丰盈的胸前，裙裾利落地撩起，露出一双格外出挑的脚踝；她屋里屋外、厨房内外进进出出，像一位心肠虽好、体态却颇丰腴的仙女似的脚步轻盈，这边打趣两句，那边训斥一声，浑身热烘烘、气喘吁吁、兴头十足。
 
@@ -34,9 +36,10 @@ The while mine host, Master Jellyband﻿—perhaps a shade more portly of figure
 Believe me, Mr. Jellyband was in no two minds about “them murderin’ furriners over yonder” who had done away with their King and Queen and all their nobility and quality, and whom England had at last decided to lick into shape.
 
 ===Chinese===
+
 与此同时，店主杰利班德老板——这两年下来，身量兴许胖了一圈，头顶兴许又荒了一分——叉开两条短粗的腿，稳稳站在自家的壁炉跟前；虽说外面是个风和日丽的暖和午后，炉膛里却有一棚柴火欢快地烧得正旺。他正向人发表自己对欧洲大局的高见，那份踌躇自满的笃定，出自十足的无知与地道的英国岛民偏见。
 
-相信我，对于“海外那帮杀人的外国佬”，杰利班德先生心里绝无半点含糊——就是那伙害死了自家国王和王后、除尽了全部贵族与上流人物的人；对这伙人，英国如今总算决定出手整治了。
+相信我，对于「海外那帮杀人的外国佬」，杰利班德先生心里绝无半点含糊——就是那伙害死了自家国王和王后、除尽了全部贵族与上流人物的人；对这伙人，英国如今总算决定出手整治了。
 
 ===Original===
 “And not a moment too soon, hark’ee, Mr. ’Empseed,” he went on sententiously. “And if I ’ad my way, we should ’ave punished ’em proper long before this﻿—blown their bloomin’ Paris into smithereens and carried off the pore Queen afore those murderous villains ’ad ’er pretty ’ead off ’er shoulders!”
@@ -46,11 +49,12 @@ Mr. Hempseed, from his own privileged corner in the inglenook, was not altogeth
 “I am not for interfering with other folks’ ways,” he said, raising his quaking treble so as to stem effectually the torrent of Master Jellyband’s eloquence. “As the Scriptures say﻿—”
 
 ===Chinese===
-“一点儿也不早了，你听着，亨普西德先生，”他一本正经地接着说。“要是由我做主，早就好好惩治过他们了——把他们那倒灶的巴黎炸个稀巴烂，赶在那帮杀人不眨眼的恶棍砍下可怜王后那颗俏脑袋之前，把她抢出来！”
+
+「一点儿也不早了，你听着，亨普西德先生，」他一本正经地接着说。「要是由我做主，早就好好惩治过他们了——把他们那倒灶的巴黎炸个稀巴烂，赶在那帮杀人不眨眼的恶棍砍下可怜王后那颗俏脑袋之前，把她抢出来！」
 
 亨普西德先生（Mr. Hempseed）在壁炉角他那个享有特权的座位上坐着，倒不打算全然认可这话。
 
-“我可不赞成去插手别人家的活法，”他说着，提高他那打颤的尖细嗓音，好一举截住杰利班德老板滔滔雄辩的洪流。“正如《圣经》上说的——”
+「我可不赞成去插手别人家的活法，」他说着，提高他那打颤的尖细嗓音，好一举截住杰利班德老板滔滔雄辩的洪流。「正如《圣经》上说的——」
 
 ===Original===
 “Keep your dirty fingers from off my waist!” came in decisive tones from Mistress Sally Waite, whilst the shrill sound made by the violent contact of a feminine hand against a manly cheek froze the Scriptural quotation on Mr. Hempseed’s lips.
@@ -60,11 +64,12 @@ Mr. Hempseed, from his own privileged corner in the inglenook, was not altogeth
 “Now then, father,” Sally retorted, with a toss of her brown curls, “you just attend to your politics, and Mr. ’Empseed to ’is Scriptures, and leave me to deal with them impudent jackanapes. You wait!” she added, turning once more with a parting shot directed against the discomfited offender. “If my ’Arry catches you at them tricks, you’ll see what you get﻿—that’s all!”
 
 ===Chinese===
-“把你那脏爪子从我腰上拿开！”萨莉·韦特太太斩钉截铁地喝道；与此同时，一只女人的手掌狠狠掴在一个男人的脸颊上，那声脆响把亨普西德先生嘴边的经文生生冻住了。
 
-“好了，好了，萨莉！”杰利班德先生觉得有必要板起面孔说上一句——他可不喜欢自家的客人这样干脆利落地挨收拾。
+「把你那脏爪子从我腰上拿开！」萨莉·韦特太太斩钉截铁地喝道；与此同时，一只女人的手掌狠狠掴在一个男人的脸颊上，那声脆响把亨普西德先生嘴边的经文生生冻住了。
 
-“得了，爹，”萨莉把一头棕色鬈发一甩，回嘴道，“您只管操心您的政治，亨普西德先生只管念他的《圣经》，那些无礼的猴崽子交给我来治。你给我等着！”她又回过身，朝那个败下阵来的冒失鬼补上一句。“要是叫我哈里撞见你搞这些把戏，有你好看的——就这么回事！”
+「好了，好了，萨莉！」杰利班德先生觉得有必要板起面孔说上一句——他可不喜欢自家的客人这样干脆利落地挨收拾。
+
+「得了，爹，」萨莉把一头棕色鬈发一甩，回嘴道，「您只管操心您的政治，亨普西德先生只管念他的《圣经》，那些无礼的猴崽子交给我来治。你给我等着！」她又回过身，朝那个败下阵来的冒失鬼补上一句。「要是叫我哈里撞见你搞这些把戏，有你好看的——就这么回事！」
 
 ===Original===
 “Sally!” Mr. Jellyband admonished, more sternly this time. “You’ll ’ave my lord Hastings ’ere before ’is dinner is ready.”
@@ -74,7 +79,8 @@ Which suggestion so overawed Mistress Sally that she promptly forgot the misdoin
 Mr. Hempseed, loftily unaware of interruption, concluded his sententious remark:
 
 ===Chinese===
-“萨莉！”杰利班德先生这一回更加声色俱厉。“你再闹下去，黑斯廷斯勋爵（Hastings）就要赶在他饭菜还没备好的当口到这儿了。”
+
+「萨莉！」杰利班德先生这一回更加声色俱厉。「你再闹下去，黑斯廷斯勋爵（Hastings）就要赶在他饭菜还没备好的当口到这儿了。」
 
 这一提把萨莉太太镇得不轻，她登时忘了那个放肆登徒子的轻薄勾当，也没听见人们提到她丈夫名字时响起的那阵讪笑。她激动地轻呼一声，快步跑出了屋子。
 
@@ -86,7 +92,8 @@ Mr. Hempseed, loftily unaware of interruption, concluded his sententious remark
 But Mr. Jellyband was not thus lightly to be confounded in his argument﻿—no, not by any quotation, relevant or otherwise!
 
 ===Chinese===
-“正如《圣经》上说的，杰利班德先生：‘那暗昧无益的事，不要与人同行。’我可不赞成插手别人的事。记着《圣经》上的话：‘犯罪的是属魔鬼，因为魔鬼从起初就犯罪。’”他煞有介事地点着头，用一句文不对题到极处的话收了尾。
+
+「正如《圣经》上说的，杰利班德先生：『那暗昧无益的事，不要与人同行。』我可不赞成插手别人的事。记着《圣经》上的话：『犯罪的是属魔鬼，因为魔鬼从起初就犯罪。』」他煞有介事地点着头，用一句文不对题到极处的话收了尾。
 
 可要这样轻易就把杰利班德先生驳倒在争论里，没门——任你引什么经据什么典，切题也罢，不切题也罢，统统不行！
 
@@ -98,11 +105,12 @@ But Mr. Jellyband was not thus lightly to be confounded in his argument﻿—no
 “You may be or you may not,” Mr. Jellyband went on, nothing daunted. “There be many as are, and ’oo’d say ‘Let ’em murder,’ even now, but I say that them as ’oo talk that way are not true Englishmen; for ’tis we Englishmen ’oo can teach the furriner just what ’e may do and what ’e may not. And as we’ve got the ships and the men and the money, we can just fight ’em as are not of our way o’ thinkin’. And let me tell you, Mr. ’Empseed, that I’m prepared to back my opinions ’gainst any man as don’t agree with me!”
 
 ===Chinese===
-“说得倒轻巧，亨普西德先生，”他说，“像你这样甘愿替那帮杀人的恶棍帮腔的人，听着正合适……”
 
-“把我扯进去，杰利班德先生？”亨普西德先生提出抗议，那尖细的嗓门里能挣出多少劲就挣出多少劲。“不不，我可不站在那些黑暗之子一边——”
+「说得倒轻巧，亨普西德先生，」他说，「像你这样甘愿替那帮杀人的恶棍帮腔的人，听着正合适……」
 
-“你也许是，也许不是，”杰利班德先生毫不气馁，接着往下说。“这种人多着呢，直到这会儿还会说‘让他们杀去吧’；可我告诉你说，讲这种话的人就不是真正的英国人——因为正是我们英国人，才教训得了外国佬什么能做、什么不能做。何况我们有船、有人、有钱，凡是跟我们不是一个想法的，我们就同他们干。我告诉你，亨普西德先生，谁不服我的见解，我随时奉陪到底！”
+「把我扯进去，杰利班德先生？」亨普西德先生提出抗议，那尖细的嗓门里能挣出多少劲就挣出多少劲。「不不，我可不站在那些黑暗之子一边——」
+
+「你也许是，也许不是，」杰利班德先生毫不气馁，接着往下说。「这种人多着呢，直到这会儿还会说『让他们杀去吧』；可我告诉你说，讲这种话的人就不是真正的英国人——因为正是我们英国人，才教训得了外国佬什么能做、什么不能做。何况我们有船、有人、有钱，凡是跟我们不是一个想法的，我们就同他们干。我告诉你，亨普西德先生，谁不服我的见解，我随时奉陪到底！」
 
 ===Original===
 For the nonce Mr. Hempseed was silent. True, a Scriptural text did hover on his thin, quivering lips; but as no one paid any heed to him for the moment its appositeness will forever remain doubtful. The honours of victory rested with Mr. Jellyband. Such lofty patriotism, coupled with so much sound knowledge of political affairs, could not fail to leave its impress upon the more ignorant and the less fervent amongst the frequenters of The Fisherman’s Rest.
@@ -122,9 +130,10 @@ Even now, hardly had mine hosts conversation with his favoured customers assumed
 Mr. Jellyband ran to the door, shouted for Sally at the top of his voice with a “Here’s my lord Hastings!” to add spur to Sally’s hustle. Politics were forgotten for the nonce, arguments set aside, in the excitement of welcoming the quality.
 
 ===Chinese===
+
 恰在此刻，店主同他那些受宠的主顾的闲谈刚转上家常，外面鹅卵石街上便响起一片喧闹——蹄声哒哒、铃铛叮当、车声辚辚，夹着呼喊、欢笑与忙乱——宣告一批客人驾到；这批客人有的是特权，爱多吵便可多吵。
 
-杰利班德先生奔向门口，扯开嗓门喊萨莉，喊一声“黑斯廷斯勋爵到啦！”好给萨莉的腿脚再抽上一鞭。一时政治忘了，争论撂下了，都忙着迎接贵客，好不兴奋。
+杰利班德先生奔向门口，扯开嗓门喊萨莉，喊一声「黑斯廷斯勋爵到啦！」好给萨莉的腿脚再抽上一鞭。一时政治忘了，争论撂下了，都忙着迎接贵客，好不兴奋。
 
 ===Original===
 Three young gallants in travelling clothes, smart of appearance and debonair of mien, were ushering a party of strangers﻿—three ladies and two men﻿—into the hospitable porch of The Fisherman’s Rest. The little party had walked across from the inner harbour, where the graceful masts of an elegant schooner lately arrived in port were seen gently swaying against the delicately coloured afternoon sky. Three or four sailors from the schooner were carrying luggage, which they deposited in the hall of the inn, then touched their forelocks in response to a pleasant smile and nod from the young lords.
@@ -132,9 +141,10 @@ Three young gallants in travelling clothes, smart of appearance and debonair of 
 “This way, my lord,” Master Jellyband reiterated with jovial obsequiousness. “Everything is ready. This way! Hey, Sallee!” he called again; and Sally, hot, excited, blushing, came tripping over from the kitchen, wiping her hot plump palms against her apron in anticipation of shaking hands with their lordships.
 
 ===Chinese===
+
 三位一身旅行装的年轻公子，衣着漂亮，风度潇洒，正引着一批陌生客人——三位女士、两位男士——走进渔人客栈好客的门廊。这一小行人是从内港步行过来的；港里一艘新近进港的雅致纵帆船，那秀美的桅杆映着色调轻柔的午后天空，微微摇曳。船上的三四个水手扛着行李，把行李安放在客栈大厅里，随后碰了碰额发，答谢年轻爵爷们愉快的一笑与颔首。
 
-“这边请，勋爵大人，”杰利班德老板满面堆欢、点头哈腰地又说了一遍。“样样都备妥了。这边走！嘿，萨莉！”他又喊了一声；萨莉热烘烘、兴冲冲，红着脸，从厨房那边碎步跑来，在围裙上擦着滚热丰润的手掌，一心要同各位爵爷拉手。
+「这边请，勋爵大人，」杰利班德老板满面堆欢、点头哈腰地又说了一遍。「样样都备妥了。这边走！嘿，萨莉！」他又喊了一声；萨莉热烘烘、兴冲冲，红着脸，从厨房那边碎步跑来，在围裙上擦着滚热丰润的手掌，一心要同各位爵爷拉手。
 
 ===Original===
 “Since Mr. Waite isn’t anywhere about,” my lord Hastings said gaily, as he put a bold arm round Mistress Sally’s dainty waist, “I’ll e’en have a kiss, my pretty one.”
@@ -146,11 +156,12 @@ Three young gallants in travelling clothes, smart of appearance and debonair of 
 The strangers in the meanwhile had stood by, wide-eyed and somewhat bewildered in face of this exuberant hilarity which was so unlike what they had pictured to themselves of dull, fog-ridden England﻿—so unlike, too, the dreary moroseness which of late had replaced the erstwhile lighthearted gaiety of their own countrymen. The porch and the narrow hall of The Fisherman’s Rest appeared to them seething with vitality. Everyone was talking, nobody seemed to listen; everyone was merry, and everyone knew everybody else and was pleased to meet them. Sonorous laughter echoed from end to end along the solid beams, black and shiny with age. It all seemed so homely, so happy. The deference paid to the young gallants and to them as strangers by the sailors and the innkeeper was so genuine and hearty without the slightest sign of servility, that those five people who had left behind them so much class-hatred, enmity and cruelty in their own country, felt an unaccountable tightening of the heart, a few hot tears rise to their eyes, partly of joy, but partly too of regret.
 
 ===Chinese===
-“既然韦特先生不在跟前，”黑斯廷斯勋爵快活地说，一面大着胆子伸出胳膊，搂住萨莉太太纤细的腰肢，“那我不妨讨个香吻了，我的小美人。”
 
-“看在旧日情分的份上，我也来一个，老天作证！”托尼勋爵（Lord Tony）宣称道，跟着在萨莉太太带酒窝的脸颊上响亮地亲了一口。
+「既然韦特先生不在跟前，」黑斯廷斯勋爵快活地说，一面大着胆子伸出胳膊，搂住萨莉太太纤细的腰肢，「那我不妨讨个香吻了，我的小美人。」
 
-“听各位爵爷差遣，听差遣！”杰利班德老板笑着应道。随即又添上一句，语气郑重了些：“好了，萨莉，领太太小姐们上楼到蓝房间去，让各位爵爷先在咖啡室里安顿安顿。这边请，各位先生——各位爵爷——这边请！”
+「看在旧日情分的份上，我也来一个，老天作证！」托尼勋爵（Lord Tony）宣称道，跟着在萨莉太太带酒窝的脸颊上响亮地亲了一口。
+
+「听各位爵爷差遣，听差遣！」杰利班德老板笑着应道。随即又添上一句，语气郑重了些：「好了，萨莉，领太太小姐们上楼到蓝房间去，让各位爵爷先在咖啡室里安顿安顿。这边请，各位先生——各位爵爷——这边请！」
 
 这当儿，那几位陌生客人一直站在一旁，面对这般奔放的热闹，个个睁圆了眼睛，有些发懵——这同他们自己想象中那个沉闷多雾的英格兰太不一样了；同他们同胞近来取代了往日轻松欢快的那种阴郁愁苦，更是天差地别。渔人客栈的门廊和窄窄的大厅，在他们眼里简直沸腾着生气。人人都在说话，似乎谁也不听谁的；人人都快活，人人彼此相识，见了面个个欢喜。浑厚的笑声顺着结结实实的房梁从这头滚到那头，梁木年深日久，黑亮黑亮的。这一切显得那么自在，那么快活。水手们和店主对年轻公子们、对他们这些生客所表示的敬意，那么真挚、那么热诚，又没有半点奴颜婢膝的影子——这五个人在本国抛下了那么多的阶级仇恨、敌意与残忍，此刻只觉得心头没来由地一紧，几滴热泪涌上眼眶，一半是欢喜，一半也是怅惘。
 
@@ -174,11 +185,12 @@ Lord Anthony Dewhurst and Sir Andrew Ffoulkes﻿—a trifle more serious and ear
 “That was many hours ago,” Sir Andrew Ffoulkes mused, with an inward smile. He too saw visions of meeting his pretty Suzanne very soon, and walking away with her into the land of dreams.
 
 ===Chinese===
-“可有珀西爵士的消息？”托尼勋爵问。
 
-“不知道，爵爷，”水手答道；“打他今儿一大早上了岸，就再没见着影儿了。夫人正在码头上候着他呢。珀西爵士一溜烟跑上台阶，接着就冲我们喊，叫我们快回去。‘告诉各位爵爷，’他说，‘我到客栈去会他们。’然后珀西爵士和夫人就那么走掉了，我们再没见着他们。”
+「可有珀西爵士的消息？」托尼勋爵问。
 
-“那已是好几个钟头前的事了。”安德鲁·福尔克斯爵士喃喃自语，唇边泛起一丝会心的微笑。他也望见了不日便将见到他美丽的苏珊（Suzanne）、同她双双走进梦之乡的光景。
+「不知道，爵爷，」水手答道；「打他今儿一大早上了岸，就再没见着影儿了。夫人正在码头上候着他呢。珀西爵士一溜烟跑上台阶，接着就冲我们喊，叫我们快回去。『告诉各位爵爷，』他说，『我到客栈去会他们。』然后珀西爵士和夫人就那么走掉了，我们再没见着他们。」
+
+「那已是好几个钟头前的事了。」安德鲁·福尔克斯爵士喃喃自语，唇边泛起一丝会心的微笑。他也望见了不日便将见到他美丽的苏珊（Suzanne）、同她双双走进梦之乡的光景。
 
 ===Original===
 “ ’Twas just six o’clock when Sir Percy ’ad the boat lowered,” the sailor rejoined. “And we rowed quick back after we landed ’im, but the *Daydream*, she ’ad to wait for the tie. We wurr a long while gettin’ into port.”
@@ -190,13 +202,14 @@ Sir Andrew nodded.
 “I don’t know, sir,” the man replied. “But we mun be in readiness always. No one knows when Sir Percy may wish to set sail again.”
 
 ===Chinese===
-“珀西爵士吩咐放小艇那会儿，刚敲六点，”水手接着说。“送他上了岸，我们便飞快划回来，可‘白日梦’号（Daydream）得候着潮水。我们磨了好半天才进的港。”
+
+「珀西爵士吩咐放小艇那会儿，刚敲六点，」水手接着说。「送他上了岸，我们便飞快划回来，可『白日梦』号（Daydream）得候着潮水。我们磨了好半天才进的港。」
 
 安德鲁爵士点点头。
 
-“你可知道，”他说，“船长还领没领别的吩咐？”
+「你可知道，」他说，「船长还领没领别的吩咐？」
 
-“不知道，先生，”那人答道。“不过我们得时刻备着。谁也说不准珀西爵士什么时候又要扬帆出海。”
+「不知道，先生，」那人答道。「不过我们得时刻备着。谁也说不准珀西爵士什么时候又要扬帆出海。」
 
 ===Original===
 The two young men said nothing more, and presently the sailors touched their forelocks and went away. Lord Tony and Sir Andrew exchanged knowing smiles. They could easily picture to themselves their beloved chief, indefatigable, like a boy let out from school, exhilarated by the deadly danger through which he had once more passed unscathed, clasping his adored wife in his arms and wandering off with her, heaven knew whither, living his life of joy and love and happiness during the brief hours which his own indomitable energy, his reckless courage, accorded to the sentimental side of his complex nature.
@@ -204,9 +217,10 @@ The two young men said nothing more, and presently the sailors touched their for
 Far too impatient to wait until the tide allowed the *Daydream* to get into port, he had been rowed ashore in the early dawn, and his beautiful Marguerite﻿—punctual to the assignation conveyed to her by one of those mysterious means of which Percy alone knew the secret﻿—was ready there to receive him, to forget in the shelter of his arms the days of racking anxiety and of cruel terror for her beloved through which she had again and again been forced to pass.
 
 ===Chinese===
-两位年轻人没再多说什么；不多时，水手们碰了碰额发，自去了。托尼勋爵和安德鲁爵士相视一笑，心照不宣。他们不难在心中勾勒出他们爱戴的首领：不知疲倦，活像个放了学的小男孩，又一次毫发未损地闯过致命的险境，正自兴奋难抑，把挚爱的妻子搂在怀中，同她信步远去——天晓得去了哪儿——趁着他不屈不挠的精力、亡命的胆魄施舍给他复杂天性中多情一面的这短短几个时辰，过他充满欢乐、爱情与幸福的日子。
 
-他实在等不及潮水送“白日梦”号进港，天方破晓便让人划小艇送上了岸；他美丽的玛格丽特——凭着只有珀西一人知晓底细的那类神秘途径之一接到幽会的传讯，分毫不差地如约而至——早已候在那里迎他，要在他的怀抱的荫庇里，把那些为挚爱之人撕心裂肺的焦灼、那些残忍的恐怖日子统统忘掉；那样的日子，她被迫一遭又一遭地熬了过来。
+两位年轻人没再多说什么；不多时，水手们碰了碰额发，自去了。托尼勋爵和安德鲁爵士相视一笑，心照不宣。他们不难在心中勾勒出他们爱戴的首领：不知疲倦，活像个放了学的小男孩，又一次毫发未损地闯过致命的险境，正自兴奋难抑，把挚爱的妻子搂在怀中，同她信步远去——天晓得去了哪儿——趁着他不屈不挠的精力、亡命的胆魄施舍给他复杂天性中多情一面的这短短几个钟头，过他充满欢乐、爱情与幸福的日子。
+
+他实在等不及潮水送「白日梦」号进港，天方破晓便让人划小艇送上了岸；他美丽的玛格丽特——凭着只有珀西一人知晓底细的那类神秘途径之一接到幽会的传讯，分毫不差地如约而至——早已候在那里迎他，要在他的怀抱的荫庇里，把那些为挚爱之人撕心裂肺的焦灼、那些残忍的恐怖日子统统忘掉；那样的日子，她被迫一遭又一遭地熬了过来。
 
 ===Original===
 Neither Lord Tony nor Sir Andrew Ffoulkes, the Scarlet Pimpernel’s most faithful and devoted lieutenants, begrudged their chief these extra hours of bliss, the while they were left in charge of the party so lately rescued from horrible death. They knew that within a day or two﻿—within a few hours, perhaps﻿—Blakeney would tear himself away once more from the clinging embrace of his exquisite wife, from the comfort of luxury of an ideal home, from the adulation of friends, the pleasures of wealth and of fashion, in order mayhap to grovel in the squalor and filth of some outlandish corner of Paris, where he could be in touch with the innocents who suffered﻿—the poor, the terror-stricken victims of the merciless revolution. Within a few hours, mayhap, he would be risking his life again every moment of the day, in order to save some poor hunted fellow-creature﻿—man, woman or child﻿—from death that threatened them at the hands of inhuman monsters who knew neither mercy nor compunction.

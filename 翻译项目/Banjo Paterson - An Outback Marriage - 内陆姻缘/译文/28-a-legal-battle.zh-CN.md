@@ -4,7 +4,8 @@
 And now, after hauling the reader pretty well all over Australia—from mountain-station to outback holding, from cattle-camp to buffalo run—we must ask him to take a seat in the Supreme Court at Sydney, to hear the trial of the "great Grant Will Case."
 
 ===Chinese===
-现在，在带着读者几乎跑遍了澳大利亚——从山地牧场（station）到内陆农场，从牛营到水牛牧场——之后，我们必须请他在悉尼最高法院（Supreme Court）就座，旁听那场"格兰特遗嘱大案"的审判。
+
+现在，在带着读者几乎跑遍了澳大利亚——从山地牧场（station）到内陆农场，从牛营到水牛牧场——之后，我们必须请他在悉尼最高法院（Supreme Court）就座，旁听那场「格兰特遗嘱大案」的审判。
 
 ===Original===
 Gavan Blake had made no effort towards compromise. He knew the risk he was running, but he had determined to see it through. The love, the ambition, the hope that had once possessed him had turned to a grim desperate hatred, and he would risk everything rather than withdraw the case. He kept Red Mick and Peggy up to the mark with assurances that she was certain to win. Neither he nor they knew that Considine had been found. Even the most respectable solicitors sometimes display acuteness, and the old man's return had been kept secret by Pinnock, so that public opinion anticipated Peggy's victory.
@@ -16,7 +17,8 @@ Gavan Blake had made no effort towards compromise. He knew the risk he was runni
 At last came the day of trial. Every seat in the Court was filled, and a mass of the unwashed hung over the gallery rail, gazing at the show provided for their entertainment. Mary Grant and Mrs. Gordon went into Court at the suggestion of their leading Counsel, Bouncer, Q.C., who was nothing if not theatrical. He wanted them there to see the overthrow of the enemy, and to lend point to his invective against the intruders who were trying to take away their birthright. A small army of Doyles and Donohoes, who had come down for the case, were hanging about dressed in outlandish garments, trying to look as if they would not tell a lie for untold gold. The managing clerks were in and out like little dogs at a fair, hunting up witnesses, scanning the jury list, arranging papers for production, and keeping a wary eye on the enemy. Punctually as the clock struck ten, the Judge strutted into Court with as much pomp as a man-of-war sailing into a small port; depositing himself on the Bench, he glared round for a few seconds, and said to the associate, "Call the first case," in a matter-of-fact tone, just as if he did not know what the first case was going to be. A little rustle went round the Court as people settled themselves down for the battle.
 
 ===Chinese===
-审判日终于到了。法庭的每个座位都坐满了人，一群衣衫不整的人扒在旁听席栏杆上，注视着为他们提供的这场好戏。玛丽·格兰特（Mary Grant）和戈登太太（Mrs. Gordon）在她们的首席律师、御用大律师（Q.C.）邦瑟（Bouncer）的建议下来到法庭——此人极其戏剧化。他要她们在场见证敌人的覆灭，并为他痛斥那些企图夺走她们世袭财产的入侵者的慷慨陈词增添分量。一小队多尔家和多诺霍家的人为了案子赶来了，穿着奇装异服在周围晃悠，竭力装出一副给多少钱都不会撒谎的样子。律师助理们像集市上的小狗一样进进出出，找证人、查陪审团名单、整理待呈交的文件，同时警惕地盯着对手。时钟敲响十点整，法官大摇大摆地走进法庭，排场堪比一艘战舰驶入小港；他一坐上法官席，扫视了四周几秒钟，然后用公事公办的语气对书记官说"传第一个案子"，仿佛他根本不知道第一个案子是什么。法庭里一阵轻微的窸窣声响起，人们坐稳准备开战。
+
+审判日终于到了。法庭的每个座位都坐满了人，一群衣衫不整的人扒在旁听席栏杆上，注视着为他们提供的这场好戏。玛丽·格兰特（Mary Grant）和戈登太太（Mrs. Gordon）在她们的首席律师、御用大律师（Q.C.）邦瑟（Bouncer）的建议下来到法庭——此人极其戏剧化。他要她们在场见证敌人的覆灭，并为他痛斥那些企图夺走她们世袭财产的入侵者的慷慨陈词增添分量。一小队多尔家和多诺霍家的人为了案子赶来了，穿着奇装异服在周围晃悠，竭力装出一副给多少钱都不会撒谎的样子。律师助理们像集市上的小狗一样进进出出，找证人、查陪审团名单、整理待呈交的文件，同时警惕地盯着对手。时钟敲响十点整，法官大摇大摆地走进法庭，排场堪比一艘战舰驶入小港；他一坐上法官席，扫视了四周几秒钟，然后用公事公办的语气对书记官说「传第一个案子」，仿佛他根本不知道第一个案子是什么。法庭里一阵轻微的窸窣声响起，人们坐稳准备开战。
 
 ===Original===
 The case for Peggy was set forth by the great Jewish barrister, Manasseh, Q.C. He was famous for his skill in enlisting the sympathies of the jury from the outset. He drew a moving picture of the sorrows of Peggy, disowned by her husband's relatives and the case proceeded so far that he had put the marriage certificate in evidence when Blake, who had been away for a few minutes rushed into Court and touched Manasseh on the shoulder, bringing him to an abrupt stop.
@@ -46,19 +48,22 @@ And what a dismal prospect he had before him! To go over to England and take up 
 For a second neither spoke. Then Considine said, with an air of forced jauntiness, "Well, Peggy, you won't be comin' to England with me, then?"
 
 ===Chinese===
-两人沉默了一秒钟。然后康西丁故作轻松地说："那么，佩吉，你不跟我去英国了？"
+
+两人沉默了一秒钟。然后康西丁故作轻松地说：「那么，佩吉，你不跟我去英国了？」
 
 ===Original===
 "Haven't been asked," said Peggy.
 
 ===Chinese===
-"又没请我，"佩吉说。
+
+「又没请我，」佩吉说。
 
 ===Original===
 "I heard you was goin' to settle at Kiley's Crossin', lending money to the cockatoos."
 
 ===Chinese===
-"我听说你打算在基利 crossing（Kiley's Crossing）安顿下来，借钱给那些小农场主（cockatoos）。"
+
+「我听说你打算在基利渡口（Kiley's Crossing）安顿下来，借钱给那些小农场主（cockatoos）。」
 
 ===Original===
 Peggy looked at him with a meaning glance.
@@ -70,19 +75,22 @@ Peggy looked at him with a meaning glance.
 "Ye should know me better nor that, Paddy," she said.
 
 ===Chinese===
-"你不该这么看我，帕迪（Paddy），"她说。
+
+「你不该这么看我，帕迪（Paddy），」她说。
 
 ===Original===
 This cleared the way tremendously. The gaunt bushman hitched himself a little nearer, and spoke in an insinuating way. "I'm pretty tired of this case meself, I dunno how you feel about it."
 
 ===Chinese===
-这句话打开了局面。瘦削的丛林汉凑近了一些，用诱哄的口气说："我自己也厌倦了这个案子，不知道你怎么想。"
+
+这句话打开了局面。瘦削的丛林汉凑近了一些，用诱哄的口气说：「我自己也厌倦了这个案子，不知道你怎么想。」
 
 ===Original===
 "Tired!" said Peggy. "I'm wore out. Fair wore out," and she heaved a sigh like an elephant.
 
 ===Chinese===
-"厌倦！"佩吉说。"我累垮了。彻底累垮了，"她像大象一样长叹了一声。
+
+「厌倦！」佩吉说。「我累垮了。彻底累垮了，」她像大象一样长叹了一声。
 
 ===Original===
 That sigh did for old Considine. Hurriedly he unburdened his mind.
@@ -94,7 +102,8 @@ That sigh did for old Considine. Hurriedly he unburdened his mind.
 "Well, look'ee here, Peggy—I've got whips of stuff now, and I've got to go to England for it. You come along o' me again, and we'll knock all this business on the head. Let the Gordons alone—they're decent young fellows, the both of 'em—and come along o' me to England. That young English feller reckons we'd be as good as the Prince of Wales, very near. Will you come, Peggy?"
 
 ===Chinese===
-"好吧，你听我说，佩吉——我现在有大把的钱了，得去英国取。你再跟我走一趟，咱们把这事了结了。别跟戈登家过不去——他们俩都是体面的小伙子——跟我去英国吧。那个英国小伙子说我们差不多能跟威尔士亲王比肩。你来吗，佩吉？"
+
+「好吧，你听我说，佩吉——我现在有大把的钱了，得去英国取。你再跟我走一趟，咱们把这事了结了。别跟戈登家过不去——他们俩都是体面的小伙子——跟我去英国吧。那个英国小伙子说我们差不多能跟威尔士亲王比肩。你来吗，佩吉？」
 
 ===Original===
 It is the characteristic of great minds to think quickly, and act promptly. Peggy did both.
@@ -106,13 +115,15 @@ It is the characteristic of great minds to think quickly, and act promptly. Pegg
 "Mick!" she said, calling to her brother in a sharp, authoritative voice: "Mick! I've been talking to Paddy here, and we've reckoned we've had enough of this fooling, and we're off to England. You go in and tell old Fuzzy-Head" (she meant the Judge) "that I'm tired of this case, and I ain't goin' on wid it. Come on, Paddy, will we go and get some tea?"
 
 ===Chinese===
-"米克！"她用尖锐而威严的声音喊她哥哥，"米克！我跟帕迪说了，我们觉得这蠢事玩够了，我们要去英国了。你进去告诉老毛头"——她指的是法官——"说我烦透了这个案子，不干了。走吧，帕迪，我们去喝杯茶？"
+
+「米克！」她用尖锐而威严的声音喊她哥哥，「米克！我跟帕迪说了，我们觉得这蠢事玩够了，我们要去英国了。你进去告诉老毛头」——她指的是法官——「说我烦透了这个案子，不干了。走吧，帕迪，我们去喝杯茶？」
 
 ===Original===
 "Yes, and there's some tremenjus fine opals in a shop down this way I'll buy you!" said Considine, as they started to walk away from the Court.
 
 ===Chinese===
-"好啊，这条街上有家店卖特别漂亮的蛋白石，我给你买！"康西丁说着，两人开始离开法庭。
+
+「好啊，这条街上有家店卖特别漂亮的蛋白石，我给你买！」康西丁说着，两人开始离开法庭。
 
 ===Original===
 At that moment Blake came out of Court, saw them, and stepped in front of Peggy.
@@ -124,7 +135,8 @@ At that moment Blake came out of Court, saw them, and stepped in front of Peggy.
 "Who is this man?" he said.
 
 ===Chinese===
-"这人是谁？"他说。
+
+「这人是谁？」他说。
 
 ===Original===
 Peggy had never quite forgiven his domineering at Tarrong, and turned on him with a snap.
@@ -136,7 +148,8 @@ Peggy had never quite forgiven his domineering at Tarrong, and turned on him wit
 "This is my 'usband," she said, "Mr. Patrick Henery Considine. Him whose name is put down as Keogh on the marriage stiffykit I give you."
 
 ===Chinese===
-"这是我丈夫，"她说，"帕特里克·亨利·康西丁（Patrick Henry Considine）先生。就是我给你那张结婚证书（stiffykit）上写的名字叫基奥（Keogh）的那位。"
+
+「这是我丈夫，」她说，「帕特里克·亨利·康西丁（Patrick Henry Considine）先生。就是我给你那张结婚证书（stiffykit）上写的名字叫基奥（Keogh）的那位。」
 
 ===Original===
 Then Blake knew that he had played and lost—lost hopelessly, irretrievably. But there was yet something to do to secure his own safety. He rushed back into Court, and whispered a few words to Manasseh; and Manasseh, after the short conference we mentioned some pages back, rose and informed the Court that his client withdrew her claim. Now, while Blake was out of Court, Mr. Bouncer, Mary's counsel, had got from the Judge's Associate the certificate that had been put in evidence. Ellen Harriott, sitting with Mary and Mrs. Gordon behind him, gave a little cry of surprise when she saw the paper. She touched Mr. Bouncer on the shoulder, and for a few seconds they held an excited dialogue in whispers.
@@ -154,7 +167,8 @@ So Mr. Bouncer rose as Manasseh sat down, with a smile of satisfaction on his fa
 "I must object to any withdrawal, your Honor," he said. "My client's vast interests are still liable to be assailed by any claimant. I wish your Honor to insist that the case be heard. A claim has been made here of a most dastardly nature, and I submit that your Honor will not allow the claimants to withdraw without some investigation. I will ask your Honor to put Gavan Blake in the box."
 
 ===Chinese===
-"法官阁下，我必须反对撤诉，"他说。"我的当事人庞大的利益仍然可能受到任何索赔人的攻击。我请求法官阁下坚持审理此案。这里提出了一项极其卑劣的索赔，我认为法官阁下不会允许索赔人在未经任何调查的情况下就撤诉。我请求法官阁下让加文·布莱克（Gavan Blake）出庭作证。"
+
+「法官阁下，我必须反对撤诉，」他说。「我的当事人庞大的利益仍然可能受到任何索赔人的攻击。我请求法官阁下坚持审理此案。这里提出了一项极其卑劣的索赔，我认为法官阁下不会允许索赔人在未经任何调查的情况下就撤诉。我请求法官阁下让加文·布莱克（Gavan Blake）出庭作证。」
 
 ===Original===
 Mr. Manasseh objected. He said that there was no longer any case before the Court; and Gavan Blake, white to the lips, waited for the Judge's decision. As he waited, he looked round and caught the eye of Ellen Harriott. Cool, untroubled, the heavy-lidded eyes met his, and he saw no hope there. She had neither forgiven nor forgotten.
@@ -172,19 +186,22 @@ Now, it so happened that the Judge felt rather baulked at the sudden collapse of
 "Why do you want to put plaintiff's attorney in the box, Mr. Bouncer?" he said.
 
 ===Chinese===
-"你为什么要让原告的律师出庭作证，邦瑟先生？"他说。
+
+「你为什么要让原告的律师出庭作证，邦瑟先生？」他说。
 
 ===Original===
 "I want to examine him as to how and when the name of William Grant got on that certificate. I have evidence to prove that the name on it, only a few months ago, was that of Patrick Keogh."
 
 ===Chinese===
-"我要就威廉·格兰特（William Grant）的名字如何以及何时出现在那份证书上对他进行质询。我有证据证明，仅仅几个月前，证书上的名字还是帕特里克·基奥（Patrick Keogh）。"
+
+「我要就威廉·格兰特（William Grant）的名字如何以及何时出现在那份证书上对他进行质询。我有证据证明，仅仅几个月前，证书上的名字还是帕特里克·基奥（Patrick Keogh）。」
 
 ===Original===
 "Ha, hum!" said the little Judge. "I don't see—eh—um—that I can decide anything—ah—whatever. Case is withdrawn. Ha, hum. But in the interests of justice, and seeing—seeing, I say," he went on, warming to his work as the question laid itself open before him, "that there is serious suspicion of fraud and forgery, it would be wrong on my part to allow the case to close without some investigation in the interests of justice. As to Mr. Manasseh's objection, that the Court is functus officio so far as this case is concerned, I uphold that contention; but, in exercise of the power that the Court holds over its officers, I consider that I have the power—and that I should exercise the power—of putting the solicitor in the box to explain how this document came into its present state. Let Mr. Blake go into the box."
 
 ===Chinese===
-"哈，嗯！"小个子法官说。"我看——呃——嗯——我无法作出任何——啊——裁决。案子已撤诉。哈，嗯。但是为了司法公正，而且鉴于——鉴于，我说，"他越说越来劲，因为这个问题在他面前豁然开朗，"有严重的欺诈和伪造嫌疑，我如果允许案件就此了结而不做任何调查，那就有悖司法公正。至于玛拿西先生的反对意见，认为法庭对此案已 functus officio（职权已尽），我支持这一主张；但依据法庭对其官员的管辖权，我认为我有权力——也应当行使这一权力——让律师出庭作证，说明这份文件如何变成了现在这个样子。让布莱克先生出庭。"
+
+「哈，嗯！」小个子法官说。「我看——呃——嗯——我无法作出任何——啊——裁决。案子已撤诉。哈，嗯。但是为了司法公正，而且鉴于——鉴于，我说，」他越说越来劲，因为这个问题在他面前豁然开朗，「有严重的欺诈和伪造嫌疑，我如果允许案件就此了结而不做任何调查，那就有悖司法公正。至于玛拿西先生的反对意见，认为法庭对此案已职权终结（functus officio），我支持这一主张；但依据法庭对其官员的管辖权，我认为我有权力——也应当行使这一权力——让律师出庭作证，说明这份文件如何变成了现在这个样子。让布莱克先生出庭。」
 
 ===Original===
 But while the little Judge was delivering his well-rounded sentences, Blake had slipped out of Court and made off to his lodgings. He had failed in everything. He might perhaps keep out of gaol; but the blow to his reputation was fatal. He had played for a big stake and lost, and he saw before him only drudgery and lifelong shame.
@@ -202,13 +219,15 @@ He had reached his lodgings, half-turned at the door, and saw behind him the Cou
 "The Judge wants you back at the Court, Mr. Blake," said the tipstaff.
 
 ===Chinese===
-"法官要你回法庭，布莱克先生，"法警说。
+
+「法官要你回法庭，布莱克先生，」法警说。
 
 ===Original===
 "All right. Wait till I run up to my room for some papers. I'll be down in a minute," and he ran upstairs.
 
 ===Chinese===
-"好的。等我上楼拿几份文件，马上下来，"他说着跑上了楼。
+
+「好的。等我上楼拿几份文件，马上下来，」他说着跑上了楼。
 
 ===Original===
 The tipstaff waited cheerfully enough, until he heard the crack of a revolver-shot echo through the corridors of the big boardinghouse. Then he rushed upstairs—to find that Gavan Blake had gone before another Court than the one that was waiting for him so anxiously.

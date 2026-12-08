@@ -26,13 +26,13 @@ Proclamations are read at street corners; there are rumours of a general massacr
 
 城里是一片无可救药的混乱。男人们朝四面八方奔突，喊叫着，挥舞着手枪与刀剑。市政卫队（Municipal Guard）的指挥官昂里奥（Henriot）统领着他的宪兵，像着了魔似的策马驰过一条条街道，一门心思要去搭救罗伯斯庇尔。女人和孩子尖叫着四散奔逃；久已冷落的一座座教堂里塞满了人，人们惊骇万分，正竭力回想着早已忘却的祷词。
 
-街角上有人宣读公告；又有谣言说，要对全体囚犯来一场大屠杀。有一个当口——正是惯常的时辰——那辆人们熟惯的死囚车（tumbril），载着一车押赴断头台的牺牲者，顺着圣安托万街（Rue St. Antoine）的鹅卵石路面辚辚驶过。民众隐约觉得空气里酝酿着一桩惊天动地的大事——尽管控告罗伯斯庇尔的法令还没有传扬出去——便高声喊着要释放那些牺牲者。他们围住死囚车，喊道：“放了他们吧！”
+街角上有人宣读公告；又有谣言说，要对全体囚犯来一场大屠杀。有一个当口——正是惯常的时辰——那辆人们熟惯的死囚车（tumbril），载着一车押赴断头台的牺牲者，顺着圣安托万街（Rue St. Antoine）的鹅卵石路面辚辚驶过。民众隐约觉得空气里酝酿着一桩惊天动地的大事——尽管控告罗伯斯庇尔的法令还没有传扬出去——便高声喊着要释放那些牺牲者。他们围住死囚车，喊道：「放了他们吧！」
 
 ===Original===
 But Henriot at the head of his gendarmes comes riding down the street, and while the populace shouts, “It shall not be! Let them be free!” he threatens with pistols and sabre, and retorts, bellowing: “It shall be! To the guillotine!” And the tumbrils, which for a moment had halted, lumber on, on their way.
 ===Chinese===
 
-可昂里奥带着他的宪兵头前里沿街驰来；民众喊着“不能这样！放了他们吧！”，他便用手枪和马刀相威胁，吼着回敬：“就要这样！送上断头台！”那辆一时停住的死囚车，又隆隆地继续赶它的路去了。
+可昂里奥带着他的宪兵领头沿街驰来；民众喊着「不能这样！放了他们吧！」，他便用手枪和马刀相威胁，吼着回敬：「就要这样！送上断头台！」那辆一时停住的死囚车，又隆隆地继续赶它的路去了。
 
 ### II / II
 
@@ -46,7 +46,7 @@ Up in the attic of the lonely house in the Rue de la Planchette, Marguerite Blak
 During the previous long, sultry afternoon, it had seemed to her as if her jailers had been unwontedly agitated. There was much more moving to and fro on the landing outside her door than there had been in the last three days. Men talked, mostly in whispers; but at times a word, a phrase here and there, a voice raised above the others, reached her straining ears. She glued her ear to the keyhole and listened; but what she heard was all confusion, sentences that conveyed but little meaning to her. She distinguished the voice of the Captain of the Guard. He appeared impatient about something, and talked about “missing all the fun.” The other soldiers seemed to agree with him. Obviously they were all drinking heavily, for their voices sounded hoarse and thick, and often would break into bibulous song. From time to time, too, she would hear the patter of wooden shoes, together with a wheezy cough, as from a man troubled with asthma.
 ===Chinese===
 
-先前那个漫长而闷热的下午，在她感觉里，看守们骚动得异乎寻常。她门外楼梯平台上来来往往的动静，比过去三天里多得多。人们交谈，多半是窃窃私语；可时不时地，一个词、三两句零星的话、一个高出众人的嗓音，会传进她竭力伸长的耳朵。她把耳朵贴在锁孔上听；可听来的尽是乱糟糟一片，那些句子于她几乎传达不出什么意思。她分辨出了卫队队长的嗓音。他像是在为什么事不耐烦，嘴里念叨着“要把热闹全错过了”。别的士兵似乎都附和他。显而易见，他们个个都在放开量猛灌，因为他们的嗓音听上去又哑又浊，还时不时爆出一段醉醺醺的歌。间或，她也会听见木鞋的嗒嗒声，伴着一阵呼哧呼哧的咳嗽，像出自一个害着气喘的人。
+先前那个漫长而闷热的下午，在她感觉里，看守们骚动得异乎寻常。她门外楼梯平台上来来往往的动静，比过去三天里多得多。人们交谈，多半是窃窃私语；可时不时地，一个词、三两句零星的话、一个高出众人的嗓音，会传进她竭力伸长的耳朵。她把耳朵贴在锁孔上听；可听来的尽是乱糟糟一片，那些句子于她几乎传达不出什么意思。她分辨出了卫队队长的嗓音。他像是在为什么事不耐烦，嘴里念叨着「要把热闹全错过了」。别的士兵似乎都附和他。显而易见，他们个个都在放开量猛灌，因为他们的嗓音听上去又哑又浊，还时不时爆出一段醉醺醺的歌。间或，她也会听见木鞋的嗒嗒声，伴着一阵呼哧呼哧的咳嗽，像出自一个害着气喘的人。
 
 ===Original===
 But it was all very vague, for her nerves by this time were on the rack. She had lost count of time, of place; she knew nothing. She was unable even to think. All her instincts were merged in the dead of that silent evening hour, when Chauvelin’s furtive footsteps would once more resound upon the stone floor outside her door, when she would hear the quick word of command that heralded his approach, the grounding of arms, the sharp query and quick answer, and when she would feel again the presence of the relentless enemy who lay in wait to trap her beloved.
@@ -68,13 +68,13 @@ Chauvelin had given a harsh, dry laugh, and retorted:
 
 那天傍晚有一个当口，他抬高了嗓音，分明是有意要她听见。
 
-“明天就是第四天了，上尉公民，”她听见他说。“我兴许来不了啦。”
+「明天就是第四天了，上尉公民，」她听见他说。「我兴许来不了啦。」
 
-“那么，”队长的嗓音曾这样作答，“要是七点钟以前那个英国人还没有到——”
+「那么，」队长的嗓音曾这样作答，「要是七点钟以前那个英国人还没有到——」
 
 肖夫兰发出一声干涩刺耳的笑，回敬道：
 
-“你们的命令一仍其旧，公民。不过我想，那个英国人会来的。”
+「你们的命令一仍其旧，公民。不过我想，那个英国人会来的。」
 
 ===Original===
 What it all meant Marguerite could not fail to conjecture. It meant death to her or to her husband﻿—to both, in fact. And all today she had sat by the open window, her hands clasped in silent, constant prayer, her eyes fixed upon the horizon far away, longing with all her might for one last sight of her beloved, fighting against despair, striving for trust in him and for hope.
@@ -100,7 +100,7 @@ In vain does the Convention hastily reassemble. In vain﻿—apparently﻿—doe
 The sun sinks towards the west behind a veil of mist. Ferment and confusion are at their height. All around the city there is an invisible barrier that seems to confine agitation within its walls. Outside this barrier, no one knows what is happening. Only a vague dread has filtrated through and gripped every heart. The guard at the several gates appear slack and undisciplined. Sentries are accosted by passersby, eager for news. And, from time to time, from every direction, troops of the Municipal gendarmes ride furiously by, with shouts of “Robespierre! Robespierre! Death to the traitors! Long live Robespierre!”
 ===Chinese===
 
-太阳在一层雾纱后面沉向西方。鼎沸的骚动与混乱达到了顶点。环城有一道看不见的屏障，仿佛把骚动圈禁在城墙之内。屏障之外，谁也不知道正在发生什么。只有一种隐隐的恐惧渗透出去，攫住了每一颗心。各处城门的守卫显得松懈散漫。哨兵被急于打探消息的路人拦住搭话。而时不时地，一队队市政卫队的宪兵从四面八方疾驰而过，嘴里喊着：“罗伯斯庇尔！罗伯斯庇尔！处死叛徒们！罗伯斯庇尔万岁！”
+太阳在一层雾纱后面沉向西方。鼎沸的骚动与混乱达到了顶点。环城有一道看不见的屏障，仿佛把骚动圈禁在城墙之内。屏障之外，谁也不知道正在发生什么。只有一种隐隐的恐惧渗透出去，攫住了每一颗心。各处城门的守卫显得松懈散漫。哨兵被急于打探消息的路人拦住搭话。而时不时地，一队队市政卫队的宪兵从四面八方疾驰而过，嘴里喊着：「罗伯斯庇尔！罗伯斯庇尔！处死叛徒们！罗伯斯庇尔万岁！」
 
 ===Original===
 They raise a cloud of dust around them, trample unheedingly over every obstacle, human or otherwise, that happens to be in their way. They threaten peaceable citizens with their pistols and strike at women and children with the flat of their sabres.
@@ -118,7 +118,7 @@ And gossip, conjectures, rumours, hold undisputed sway.
 
 他们刚一过去，激动的人群便在他们身后聚拢来。
 
-“活见鬼（Name of a name），出什么事啦？”人人惊惶地打问。
+「活见鬼（Name of a name），出什么事啦？」人人惊惶地打问。
 
 于是闲话、猜测、谣言，不由分说地主宰了一切。
 
@@ -134,15 +134,15 @@ And gossip, conjectures, rumours, hold undisputed sway.
 “Better finish with the lot, say I!”
 ===Chinese===
 
-“罗伯斯庇尔当上法兰西的独裁者了！”
+「罗伯斯庇尔当上法兰西的独裁者了！」
 
-“他下令逮捕全体国民公会议员了。”
+「他下令逮捕全体国民公会议员了。」
 
-“还要屠杀全体囚犯呢。”
+「还要屠杀全体囚犯呢。」
 
-“当然啦（Pardi），一道英明的法令！要叫我说，这些没完没了的死囚车和断头台，我早腻透了！”
+「当然啦（Pardi），一道英明的法令！要叫我说，这些没完没了的死囚车和断头台，我早腻透了！」
 
-“干脆一锅端了才好，我说！”
+「干脆一锅端了才好，我说！」
 
 ===Original===
 “Robespierre! Robespierre!” comes as a far-off echo, to the accompaniment of thundering hoofs upon the cobblestones.
@@ -150,9 +150,9 @@ And gossip, conjectures, rumours, hold undisputed sway.
 And so, from mouth to mouth! The meek and the peace-loving magnify these rumours into approaching cataclysm; the opportunists hold their tongue, ready to fall in with this party or that; the cowards lie in hiding and shout “Robespierre!” with Henriot’s horde or “Tallien!” in the neighbourhood of the Tuileries.
 ===Chinese===
 
-“罗伯斯庇尔！罗伯斯庇尔！”像一段远远的回声传来，伴着鹅卵石路面上雷鸣般的蹄声。
+「罗伯斯庇尔！罗伯斯庇尔！」像一段远远的回声传来，伴着鹅卵石路面上雷鸣般的蹄声。
 
-就这样，一嘴传一嘴！温顺的与爱好和平的人们，把这些谣言渲染成迫近的滔天大祸；惯于相机行事的家伙们闭紧嘴巴，随时预备倒向这一党或那一党；懦夫们躲进暗处，跟着昂里奥那一伙喊“罗伯斯庇尔！”，或是到杜伊勒里宫（Tuileries）一带去喊“塔利安！”
+就这样，一嘴传一嘴！温顺的与爱好和平的人们，把这些谣言渲染成迫近的滔天大祸；惯于相机行事的家伙们闭紧嘴巴，随时预备倒向这一党或那一党；懦夫们躲进暗处，跟着昂里奥那一伙喊「罗伯斯庇尔！」，或是到杜伊勒里宫（Tuileries）一带去喊「塔利安！」
 
 ===Original===
 Here the Convention has reassembled, and here they are threatened presently by Henriot and his artillery. The members of the great Assembly remain at their post. The President has harangued them.
@@ -164,9 +164,9 @@ And they sit waiting for Henriot’s cannonade, and calmly decree all the rebels
 
 就在这里，国民公会重新聚齐了；也就在这里，他们转眼便受到昂里奥和他的炮兵的威胁。这座伟大议会的议员们坚守在各自的席位上。议长对他们训了话。
 
-“公民议员们！”他高声呼道。“在岗位上殉难的时辰到了！”
+「公民议员们！」他高声呼道。「在岗位上殉难的时辰到了！」
 
-于是他们端坐着，等候昂里奥的炮击，又从容地颁布法令，宣布全体叛乱者一概“置于法律的保护之外”。
+于是他们端坐着，等候昂里奥的炮击，又从容地颁布法令，宣布全体叛乱者一概「置于法律的保护之外」。
 
 ===Original===
 Tallien, moved by a spirit of lofty courage, goes, followed by a few intimates, to meet Henriot’s gunners boldly face to face.
@@ -178,7 +178,7 @@ Tallien, moved by a spirit of lofty courage, goes, followed by a few intimates, 
 “Citizen soldiers!” he calls aloud, and his voice has the resonance of undaunted courage. “After covering yourselves with glory on the fields of honour, are you going to disgrace your country?” He points a scornful finger at Henriot who, bloated, purple in the face, grunting and spluttering like an old seal, is reeling in his saddle. “Look at him, citizen soldiers!” Tallien commands. “He is drunk and besotted! What man is there who, being sober, would dare to order fire against the representatives of the people?”
 ===Chinese===
 
-“士兵公民们！”他高声呼道，嗓音里震荡着无所畏惧的勇气。“在荣誉的战场上挣得了满身光荣之后，难道你们要来羞辱自己的祖国么？”他伸出一根手指，轻蔑地直指昂里奥——那人浑身浮肿，满脸发紫，像一头老海豹似的哼哧着、喷溅着唾沫，在马鞍上摇摇晃晃。“瞧瞧他，士兵公民们！”塔利安喝令道。“他喝得烂醉如泥！天下可有哪个清醒的人，胆敢下令向人民的代表们开枪？”
+「士兵公民们！」他高声呼道，嗓音里震荡着无所畏惧的勇气。「在荣誉的战场上挣得了满身光荣之后，难道你们要来羞辱自己的祖国么？」他伸出一根手指，轻蔑地直指昂里奥——那人浑身浮肿，满脸发紫，像一头老海豹似的哼哧着、喷溅着唾沫，在马鞍上摇摇晃晃。「瞧瞧他，士兵公民们！」塔利安喝令道。「他喝得烂醉如泥！天下可有哪个清醒的人，胆敢下令向人民的代表们开枪？」
 
 ===Original===
 The gunners are moved, frightened too by the decree which has placed them “outside the pale of the law.” Henriot, fearing mutiny if he persisted in the monstrous order to fire, withdraws his troops back to the Hôtel de Ville.
@@ -186,7 +186,7 @@ The gunners are moved, frightened too by the decree which has placed them “out
 Some follow him; some do not. And Tallien goes back to the Hall of the Convention covered with glory.
 ===Chinese===
 
-炮手们被说动了，又被那道把他们“置于法律的保护之外”的法令吓住了。昂里奥生怕再强压着执行那道开火的骇人命令会激起哗变，便把部队撤回了市政厅。
+炮手们被说动了，又被那道把他们「置于法律的保护之外」的法令吓住了。昂里奥生怕再强压着执行那道开火的骇人命令会激起哗变，便把部队撤回了市政厅。
 
 有人跟他去了；有人没去。塔利安则满载荣光，回到了国民公会的大会场。
 
@@ -211,7 +211,7 @@ Chauvelin, on his way to the Rue de la Planchette, meets Barras at the Porte St.
 
 肖夫兰在去普朗谢特街的路上，在圣安托万门（Porte St. Antoine）遇上了巴拉斯；巴拉斯正满肚子新闻。
 
-“您怎么没到议会去坐班，公民肖夫兰（citizen Chauvelin）？”他问自己的同僚。“那是我有生以来亲眼所见的最大时刻！塔利安气概万千，罗伯斯庇尔卑劣之至！咱们若能一劳永逸地碾碎那头嗜血的怪物，那便是文明与自由的新纪元了！”
+「您怎么没到议会去坐班，公民肖夫兰（citizen Chauvelin）？」他问自己的同僚。「那是我有生以来亲眼所见的最大时刻！塔利安气概万千，罗伯斯庇尔卑劣之至！咱们若能一劳永逸地碾碎那头嗜血的怪物，那便是文明与自由的新纪元了！」
 
 ===Original===
 He halts, and continues with a fretful sigh:
@@ -221,7 +221,7 @@ He halts, and continues with a fretful sigh:
 
 他顿住脚，焦躁地叹一口气，接着说：
 
-“可是我们要士兵——可靠的士兵！能弄到手的兵全都要！昂里奥手底下有整整一支市政卫队听他调遣，火枪火炮俱全；罗伯斯庇尔又总能一句话就煽动起那帮乌合之众。我们要人！……人！……”
+「可是我们要士兵——可靠的士兵！能弄到手的兵全都要！昂里奥手底下有整整一支市政卫队听他调遣，火枪火炮俱全；罗伯斯庇尔又总能一句话就煽动起那帮乌合之众。我们要人！……人！……」
 
 ===Original===
 But Chauvelin is in no mood to listen. Robespierre’s fall or his triumph, what are they to him at this hour, when the curtain is about to fall on the final act of his own stupendous drama of revenge? Whatever happens, whoever remains in power, vengeance is his! The English spy in any event is sure of the guillotine. He is not the enemy of a party, but of the people of France. And the sovereignty of the people is not in question yet. Then, what matters if the wild beasts in the Convention are at one another’s throat?
@@ -237,7 +237,7 @@ So Chauvelin listens unmoved to Barras’ passionate tirades, and when the latte
 
 于是肖夫兰无动于衷地听着巴拉斯激愤的长篇大论；待后者对同僚的冷漠大惑不解、皱着眉再度追问时：
 
-“我必须把能弄到的兵全弄到手。您手底下不是一向有些能干的兵么，公民肖夫兰。他们这会儿在哪儿？”
+「我必须把能弄到的兵全弄到手。您手底下不是一向有些能干的兵么，公民肖夫兰。他们这会儿在哪儿？」
 
 ===Original===
 Chauvelin retorts drily:
@@ -249,9 +249,9 @@ Chauvelin retorts drily:
 
 肖夫兰干巴巴地回敬道：
 
-“当差呢。手头这桩事，至少不比在罗伯斯庇尔和塔利安的争吵里选边站队来得次要。”
+「当差呢。手头这桩事，至少不比在罗伯斯庇尔和塔利安的争吵里选边站队来得次要。」
 
-“当然啦（Pardi）！……”巴拉斯恼火地抗议。
+「当然啦（Pardi）！……」巴拉斯恼火地抗议。
 
 ===Original===
 But Chauvelin pays no further attention to him. A neighbouring church clock has just struck six. Within the hour his arch enemy will be in his hands! Never for a moment does he doubt that the bold adventurer will come to the lonely house in the Rue de la Planchette. Even hating the Englishman as he does, he knows that the latter would not endanger his wife’s safety by securing his own.
@@ -273,7 +273,7 @@ Chauvelin swore impatiently. His nerves were on the rack, and he was in no pleas
 
 肖夫兰不耐烦地咒骂了一声。他的神经正受着拉肢刑，心境恶劣之至。那汉子冷不丁吃了一撞，冒出一句咒骂，骂声却在撕心裂肺的一阵咳嗽里散了。肖夫兰朝下一看，瞧见那条长臂上烙着字母 *M*，皮肉经烙铁的火烫过，仍旧红肿发紫。
 
-“拉托（Rateau）！”他粗声脱口喊道。“你在这儿干什么？”
+「拉托（Rateau）！」他粗声脱口喊道。「你在这儿干什么？」
 
 ===Original===
 Meek and servile, Rateau struggled with some difficulty to his feet.
@@ -283,7 +283,7 @@ Meek and servile, Rateau struggled with some difficulty to his feet.
 
 拉托一副怯懦卑顺的样儿，费了些劲才挣扎着站起来。
 
-“我在泰奥妈妈（Mother Théot）那儿的事已经办完了，公民，”他低声下气地说。“我歇会儿呢。”
+「我在泰奥妈妈（Mother Théot）那儿的事已经办完了，公民，」他低声下气地说。「我歇会儿呢。」
 
 ===Original===
 Chauvelin kicked at him with the toe of his boot.
@@ -293,7 +293,7 @@ Chauvelin kicked at him with the toe of his boot.
 
 肖夫兰用靴尖踢了踢他。
 
-“那就上别处歇去，”他咕哝道。“城门可不是流浪汉的避难窝。”
+「那就上别处歇去，」他咕哝道。「城门可不是流浪汉的避难窝。」
 
 ===Original===
 After which act of unnecessary brutality, his temper momentarily soothed, he turned on his heel and walked rapidly through the gate.
@@ -309,13 +309,13 @@ Barras had stood by during this brief interlude, vaguely interested in the littl
 
 这一小幕里，巴拉斯一直站在旁边，隐隐觉得有点意思。可这会儿，当那运煤工踉踉跄跄从他身边蹭过去时，他的一名副官出了声地议论道：
 
-“那位公民肖夫兰，可不是个好惹的主顾！呃，朋友？”
+「那位公民肖夫兰，可不是个好惹的主顾！呃，朋友？」
 
 ===Original===
 “I believe you!” Rateau replied readily enough. Then, with the mulish persistence of a gabby who is smarting under a wrong, he thrust out his branded arm right under citizen Barras’ nose. “See what he has done to me!”
 ===Chinese===
 
-“可不是嘛！”拉托应声便答。随即，带着一个憋着委屈的多嘴汉那股牛劲儿，他把那条烙了印的胳膊直捅到巴拉斯公民的鼻子底下。“瞧瞧他把我弄成什么样了！”
+「可不是嘛！」拉托应声便答。随即，带着一个憋着委屈的多嘴汉那股牛劲儿，他把那条烙了印的胳膊直捅到巴拉斯公民的鼻子底下。「瞧瞧他把我弄成什么样了！」
 
 ===Original===
 Barras frowned.
@@ -325,7 +325,7 @@ Barras frowned.
 
 巴拉斯皱起了眉。
 
-“一个苦役犯，嗯？那你怎么还在外头乱逛？”
+「一个苦役犯，嗯？那你怎么还在外头乱逛？」
 
 ===Original===
 “I am not a convict,” Rateau protested with sullen emphasis. “I am an innocent man, and a free citizen of the Republic. But I got in citizen Chauvelin’s way, what? He is always full of schemes﻿—”
@@ -333,9 +333,9 @@ Barras frowned.
 “You are right there!” Barras retorted grimly. But the subject was not sufficiently interesting to engross his attention further. He had so many and such momentous things to do. Already he had nodded to his men and turned his back on the grimy coalheaver, who, shaken by a fit of coughing, unable to speak for the moment, had put out his grimy hand and gripped the deputy firmly by the sleeve.
 ===Chinese===
 
-“我不是苦役犯，”拉托阴沉地、一字一顿地抗议。“我是个清白人，是共和国的自由公民。可我碍了公民肖夫兰的事，嗯？他总是一肚子算计——”
+「我不是苦役犯，」拉托阴沉地、一字一顿地抗议。「我是个清白人，是共和国的自由公民。可我碍了公民肖夫兰的事，嗯？他总是一肚子算计——」
 
-“这你可说对了！”巴拉斯冷冷地回了一句。可这话题不够有趣，占不住他的心思了。他有那么多那么大的事要办。他已经朝随从们点了点头，把背转向那满身煤灰的运煤工；不料那汉子被一阵咳嗽震得一时开不了口，却伸出一只乌黑的手，牢牢抓住了这位议员的衣袖。
+「这你可说对了！」巴拉斯冷冷地回了一句。可这话题不够有趣，占不住他的心思了。他有那么多那么大的事要办。他已经朝随从们点了点头，把背转向那满身煤灰的运煤工；不料那汉子被一阵咳嗽震得一时开不了口，却伸出一只乌黑的手，牢牢抓住了这位议员的衣袖。
 
 ===Original===
 “What is it now?” Barras ejaculated roughly.
@@ -345,11 +345,11 @@ Barras frowned.
 “What?”
 ===Chinese===
 
-“这又是怎么了？”巴拉斯粗声喝道。
+「这又是怎么了？」巴拉斯粗声喝道。
 
-“您只要肯听，公民，”拉托艰难地喘着说，“我就能告诉您——”
+「您只要肯听，公民，」拉托艰难地喘着说，「我就能告诉您——」
 
-“什么？”
+「什么？」
 
 ===Original===
 “You were asking citizen Chauvelin where you could find some soldiers of the Republic to do you service.”
@@ -357,9 +357,9 @@ Barras frowned.
 “Yes; I did.”
 ===Chinese===
 
-“您方才不是问公民肖夫兰，上哪儿能找些共和国的士兵为您效力么。”
+「您方才不是问公民肖夫兰，上哪儿能找些共和国的士兵为您效力么。」
 
-“问了；我是问了。”
+「问了；我是问了。」
 
 ===Original===
 “Well,” Rateau rejoined, and an expression of malicious cunning distorted his ugly face. “I can tell you.”
@@ -367,9 +367,9 @@ Barras frowned.
 “What do you mean?”
 ===Chinese===
 
-“这个嘛，”拉托应道，一脸恶毒的狡诈扭曲了他那张丑脸。“我能告诉您。”
+「这个嘛，」拉托应道，一脸恶毒的狡诈扭曲了他那张丑脸。「我能告诉您。」
 
-“你什么意思？”
+「你什么意思？」
 
 ===Original===
 “I lodge in an empty warehouse over yonder,” Rateau went on eagerly, and pointed in the direction where Chauvelin’s spare figure had disappeared a while ago. “The floor above is inhabited by Mother Théot, the witch. You know her, citizen?”
@@ -379,11 +379,11 @@ Barras frowned.
 “She was let out of prison, and has been doing some of citizen Chauvelin’s spying for him.”
 ===Chinese===
 
-“我借住在那边一座空仓库里，”拉托急切地往下讲，朝肖夫兰那瘦削的身影方才消失的方向指了指。“楼上住的是泰奥妈妈，那个女巫。您认得她吧，公民？”
+「我借住在那边一座空仓库里，」拉托急切地往下讲，朝肖夫兰那瘦削的身影方才消失的方向指了指。「楼上住的是泰奥妈妈，那个女巫。您认得她吧，公民？」
 
-“认得，认得！我还当她早跟……一道送上断头台去了呢——”
+「认得，认得！我还当她早跟……一道送上断头台去了呢——」
 
-“她放出狱了，一直替公民肖夫兰干些刺探的勾当。”
+「她放出狱了，一直替公民肖夫兰干些刺探的勾当。」
 
 ===Original===
 Barras frowned. This was none of his business, and the dirty coalheaver inspired him with an unpleasant sense of loathing.
@@ -393,7 +393,7 @@ Barras frowned. This was none of his business, and the dirty coalheaver inspired
 
 巴拉斯皱起眉。这不关他的事，而这个肮脏的运煤工还叫他心里泛起一阵说不出的厌恶。
 
-“说正题，公民！”他简截地说。
+「说正题，公民！」他简截地说。
 
 ===Original===
 “Citizen Chauvelin has a dozen or more soldiers under his command, in that house,” Rateau went on with a leer. “They are trained troops of the National Guard﻿—”
@@ -403,11 +403,11 @@ Barras frowned. This was none of his business, and the dirty coalheaver inspired
 “*Pardi!*” was the coalheaver’s dry reply. “I clean their boots for them.”
 ===Chinese===
 
-“公民肖夫兰在那所宅子里统着十来个士兵，”拉托挤眉弄眼地接着说。“都是国民自卫军里练出来的正经兵——”
+「公民肖夫兰在那所宅子里统着十来个士兵，」拉托挤眉弄眼地接着说。「都是国民自卫军里练出来的正经兵——」
 
-“你怎么知道？”巴拉斯厉声打断。
+「你怎么知道？」巴拉斯厉声打断。
 
-“当然啦（Pardi）！”运煤工干巴巴地答道。“我给他们刷靴子来着。”
+「当然啦（Pardi）！」运煤工干巴巴地答道。「我给他们刷靴子来着。」
 
 ===Original===
 “Where is the house?”
@@ -415,9 +415,9 @@ Barras frowned. This was none of his business, and the dirty coalheaver inspired
 “In the Rue de la Planchette. But there is an entrance into the warehouse at the back of it.”
 ===Chinese===
 
-“宅子在哪儿？”
+「宅子在哪儿？」
 
-“在普朗谢特街。不过仓库后头有个进出的门。”
+「在普朗谢特街。不过仓库后头有个进出的门。」
 
 ===Original===
 “*Allons!*” was Barras’ curt word of command, to the two men who accompanied him.
@@ -425,9 +425,10 @@ Barras frowned. This was none of his business, and the dirty coalheaver inspired
 He strode up the street toward the gate, not caring whether Rateau came along or no. But the coalheaver followed in the wake of the three men. He had buried his grimy fists once more in the pocket of his tattered breeches; but not before he had shaken them, each in turn, in the direction of the Rue de la Planchette.
 ===Chinese===
 
-“走！（Allons！）”巴拉斯对他随行的两人简短地下了令。
+「走！（Allons！）」巴拉斯对他随行的两人简短地下了令。
 
 他大步沿街朝城门走去，全不管拉托跟是不跟。可那运煤工偏偏跟在了三人身后。他早把两只乌黑的拳头重新揣回破裤子的口袋里了；不过在那之前，他先冲着普朗谢特街的方向，把它们一只接一只地挥了一遍。
+
 ### V / V
 
 ===Original===
@@ -438,7 +439,7 @@ Chauvelin in the meanwhile had turned into Mother Théot’s house, and without 
 
 与此同时，肖夫兰已拐进了泰奥妈妈的宅子，也没跟那个守在门厅里等他的老骗子招呼一声，径直登上了顶楼。他在这里声色俱厉地唤来布瓦耶上尉（Captain Boyer）。
 
-“还有半个钟头呢，”上尉粗声咕哝道，“这干等真把我等腻了！让我把里头那个可诅咒的贵族佬（aristo）了结了吧。我和弟兄们都想去瞧瞧城里正在闹什么，要是有什么热闹，也好凑上一份。”
+「还有半个钟头呢，」上尉粗声咕哝道，「这干等真把我等腻了！让我把里头那个可诅咒的贵族佬（aristo）了结了吧。我和弟兄们都想去瞧瞧城里正在闹什么，要是有什么热闹，也好凑上一份。」
 
 ===Original===
 “Half an hour, citizen,” Chauvelin rejoined drily. “You’ll lose little of the fun, and you’ll certainly lose your share of the ten thousand livres if you shoot the woman and fail to capture the Scarlet Pimpernel.”
@@ -448,11 +449,11 @@ Chauvelin in the meanwhile had turned into Mother Théot’s house, and without 
 “He will come, I swear!” Chauvelin said firmly, as if in answer to his own thoughts.
 ===Chinese===
 
-“半个钟头，公民，”肖夫兰冷冷地应道。“热闹你误不了多少；可你要是枪毙了那女人、又没能逮住猩红石榴红（the Scarlet Pimpernel），那你那一份一万里弗尔（livres）可就肯定落空了。”
+「半个钟头，公民，」肖夫兰冷冷地应道。「热闹你误不了多少；可你要是枪毙了那女人、又没能逮住猩红石榴红（the Scarlet Pimpernel），那你那一份一万里弗尔（livres）可就肯定落空了。」
 
-“呸！他这会儿是不会来的了，”布瓦耶反唇相讥。“太迟了。他正顾着他那张皮呢，当然啦（pardi）！”
+「呸！他这会儿是不会来的了，」布瓦耶反唇相讥。「太迟了。他正顾着他那张皮呢，当然啦（pardi）！」
 
-“他会来的，我敢起誓！”肖夫兰斩钉截铁地说，像是回答自己心里的念头。
+「他会来的，我敢起誓！」肖夫兰斩钉截铁地说，像是回答自己心里的念头。
 
 ===Original===
 Inside the room, Marguerite has heard every word of this colloquy. Its meaning is clear enough. Clear and horrible! Death awaits her at the hands of those abominable ruffians﻿—here﻿—within half an hour﻿—unless﻿ ﻿… Her thoughts are becoming confused; she cannot concentrate. Frightened? No, she is not frightened. She has looked death in the face before now. That time in Boulogne. And there are worse things than death﻿ ﻿… There is, for instance, the fear that she might never see her husband again﻿ ﻿… in this life﻿ ﻿… There is only half an hour or less than that﻿ ﻿… and﻿ ﻿… and he might not come﻿ ﻿… She prays that he might not come. But, if he does, then what chance has he? My God, what chance?
@@ -482,7 +483,7 @@ Then suddenly Boyer, the Captain of the ruffians, exclaims loudly:
 
 随后，那群恶棍的头儿布瓦耶突然高声嚷道：
 
-“让我把那贵族佬了结了吧，公民肖夫兰！我要去凑凑热闹。”
+「让我把那贵族佬了结了吧，公民肖夫兰！我要去凑凑热闹。」
 
 ===Original===
 And the door of her room is torn open by a savage, violent hand.
@@ -518,7 +519,7 @@ With closed eyes, Marguerite suddenly seems able to hear. She hears shouts which
 
 阖着双眼，玛格丽特忽然仿佛又能听见了。她听见喊声从楼下传来——就在近处，而且每一刻都在逼近。喊声，还有许多双脚的踏行与奔窜；间或还有那喘息的、气喘性的咳嗽，那奇而又奇的咳嗽，还有木鞋的嗒嗒声。随后是一个嗓音，又沙哑又专断：
 
-“士兵公民们，祖国需要你们！叛乱者践踏了她的法律。拿起武器！凡畏缩不前者，即是逃兵，即是叛徒！”
+「士兵公民们，祖国需要你们！叛乱者践踏了她的法律。拿起武器！凡畏缩不前者，即是逃兵，即是叛徒！」
 
 ===Original===
 After this, Chauvelin’s sharp, dictatorial voice raised in protest:
@@ -532,11 +533,11 @@ But the other breaks in more peremptorily still:
 
 此后，是肖夫兰尖利专横的嗓音，高声抗议：
 
-“以共和国的名义，巴拉斯公民！——”
+「以共和国的名义，巴拉斯公民！——」
 
 可对方更加专断地打断了他：
 
-“啊，得了（Ah, ça），公民肖夫兰。您竟敢拦在我和我的职守中间么？奉此刻正在开会的国民公会之命，每一名士兵都必须立即回本区报到。您莫非是站在叛乱者那一边的？”
+「啊，得了（Ah, ça），公民肖夫兰。您竟敢拦在我和我的职守中间么？奉此刻正在开会的国民公会之命，每一名士兵都必须立即回本区报到。您莫非是站在叛乱者那一边的？」
 
 ===Original===
 At this point, Marguerite opens her eyes. Through the widely open door she sees the small, sable-clad figure of Chauvelin, his pale face distorted with rage to which he obviously dare not give rein; and beside him a short, stoutish man in cloth coat and cord breeches, and with the tricolour scarf around his waist. His round face appears crimson with choler and in his right hand he grasps a heavy malacca stick, with a grip that proclaims the desire to strike. The two men appear to be defying one another; and all around them are the vague forms of the soldiers silhouetted against a distant window, through which the crimson afternoon glow comes peeping in on a cloud of flickering dust.
@@ -546,7 +547,7 @@ At this point, Marguerite opens her eyes. Through the widely open door she sees 
 
 到这时，玛格丽特睁开了眼睛。透过敞开的房门，她望见肖夫兰那身裹黑衣的瘦小身影，苍白的脸因狂怒而扭曲——那股怒火他分明不敢纵放；他身旁是一个矮胖的男人，呢子上衣、灯芯绒马裤，腰间围着一条三色绶巾。他那张圆脸气得通红，右手攥着一根沉甸甸的马六甲白藤手杖（malacca），那一把攥法，明明白白透着想打人的欲望。两人像是在互相挑衅对峙；他们四周，是士兵们影影绰绰的身影，衬在远处一扇窗的背景上；血红的午后余晖透过那扇窗，窥照进一片闪烁浮动的尘埃。
 
-“好了，士兵公民们！”巴拉斯重新开了口，随即不由分说地把背转向肖夫兰；后者面白如纸、一直白到唇边，抛出最后一句威吓的警告。
+「好了，士兵公民们！」巴拉斯重新开了口，随即不由分说地把背转向肖夫兰；后者面白如纸、一直白到唇边，抛出最后一句威吓的警告。
 
 ===Original===
 “I warn you, citizen Barras,” he says firmly, “that by taking these men away from their post, you place yourself in league with the enemy of your country, and will have to answer to her for this crime.”
@@ -554,7 +555,7 @@ At this point, Marguerite opens her eyes. Through the widely open door she sees 
 His accent is so convinced, so firm, and fraught with such dire menace, that for one instant Barras hesitates.
 ===Chinese===
 
-“我警告您，巴拉斯公民，”他斩钉截铁地说，“您把这些士兵从岗位上带走，便是与祖国的敌人结成了同伙，将来必得就这桩罪行向她交代。”
+「我警告您，巴拉斯公民，」他斩钉截铁地说，「您把这些士兵从岗位上带走，便是与祖国的敌人结成了同伙，将来必得就这桩罪行向她交代。」
 
 他的语气如此确信、如此坚定，又带着那般凶险的威慑，竟叫巴拉斯迟疑了一瞬。
 
@@ -566,11 +567,11 @@ For a second or two there was silence. Chauvelin stands there, with his thin lip
 “I am contravening my duty in doing even so much; and the responsibility must rest with you, citizen Chauvelin. *Allons*, my men!” he says once more; and without another glance on his discomfited colleague, he strides down the stairs, followed by Captain Boyer and the soldiers.
 ===Chinese===
 
-“好吧（Eh bien!）！”他扬声道。“我就迁就您这一回，公民肖夫兰。我给您留下两个人，听候您的意思使唤到日落。可日落之后嘛……”
+「好吧（Eh bien!）！」他扬声道。「我就迁就您这一回，公民肖夫兰。我给您留下两个人，听候您的意思使唤到日落。可日落之后嘛……」
 
 有一两秒钟，一片静默。肖夫兰站在那里，两片薄唇紧紧抿着。随后巴拉斯耸了耸宽阔的肩膀，补了一句：
 
-“就这样做，我也已经是在违背职守了；这责任可得由您担着，公民肖夫兰。走吧（Allons），弟兄们！”他又说了一遍；随后对这位狼狈的同僚再不看一眼，大步走下楼梯，布瓦耶上尉和士兵们跟在后面。
+「就这样做，我也已经是在违背职守了；这责任可得由您担着，公民肖夫兰。走吧（Allons），弟兄们！」他又说了一遍；随后对这位狼狈的同僚再不看一眼，大步走下楼梯，布瓦耶上尉和士兵们跟在后面。
 
 ===Original===
 For a while the house is still filled with confusion and sounds: men tramping down the stone stairs, words of command, click of sabres and muskets, opening and slamming of doors. Then the sounds slowly die away, out in the street in the direction of the Porte St. Antoine. After which, there is silence.
@@ -594,7 +595,7 @@ Just now he looks terribly distressed with a tearing fit of coughing. Chauvelin 
 The soldiers grasp their muskets more firmly, and Chauvelin raises his hand. The next instant he is thrust violently back into the room, loses his balance, and falls backward against a table, whilst the door is slammed to between him and the soldiers. From the other side of the door there comes the sound of a short, sharp scuffle. Then silence.
 ===Chinese===
 
-“好了，士兵公民们！”肖夫兰下令道。
+「好了，士兵公民们！」肖夫兰下令道。
 
 士兵们把火枪握得更紧，肖夫兰抬起了手。说时迟那时快，他被人猛地推回房里，身子失了平衡，向后跌在一张桌子上；与此同时，房门砰地关死，把他和士兵们隔作两下。门外传来一阵短促而激烈的扭打声。然后，寂静。
 
@@ -610,7 +611,7 @@ Chauvelin struggled painfully to his feet. With a mighty effort and a hoarse cry
 
 肖夫兰痛苦地挣扎着爬起身。他攒足一身力气，吼一声嘶哑的怒骂，朝房门扑去。那股冲劲无疑把他带得比他料想的更远；因为就在那一刻，门开了，他一头撞上那满身煤灰的运煤工魁伟的身躯；两条长臂一合，把他从地上抱起，像抱一捆稻草似的，抱到最近的一把椅子跟前。
 
-“好啦，我亲爱的尚贝丹先生（M. Chambertin）！”运煤工用极其轻快悦耳的声调说道。“让我把您安顿得舒舒服服！”
+「好啦，我亲爱的尚贝丹先生（M. Chambertin）！」运煤工用极其轻快悦耳的声调说道。「让我把您安顿得舒舒服服！」
 
 ===Original===
 Marguerite watched﻿—dumb and fascinated﻿—the dexterous hands that twined the length of rope round the arms and legs of her helpless enemy, and wound his own tricolour scarf around that snarling mouth.
@@ -630,7 +631,7 @@ There was the hideous, dust-covered mudlark with bare feet thrust into sabots, w
 
 眼前就是那个灰头土脸、丑陋不堪、在河滩烂泥里刨食的家伙（mudlark）：光脚趿着木鞋（sabots），破裤子、烂衬衫；就是那张凶狠的、涂满泥污的脸，乌青的嘴唇，缺牙的嘴；还有那两条筋肉虬结的巨臂，其中一条像苦役犯的胳膊一样打着烙印，皮肉被烙铁的火烫过，仍旧红肿。
 
-“我的确要求得您的宽恕，夫人。千真万确，我这副模样实在叫人恶心！”
+「我的确要求得您的宽恕，夫人。千真万确，我这副模样实在叫人恶心！」
 
 ===Original===
 Ah, there was the voice!﻿—the dear, dear, merry voice! A little weary perhaps, but oh! so full of laughter and of boyish shamefacedness! To Marguerite it seemed as if God’s own angels had opened to her the gates of Paradise. She did not speak; she scarce could move. All that she could do was to put out her arms.
@@ -652,13 +653,13 @@ She shook her head. The last days were like a nightmare now; and in truth she ou
 “Forgive? What?” she murmured.
 ===Chinese===
 
-“您不曾疑心过我会来吧，亲爱的？”他古雅地问。
+「您不曾疑心过我会来吧，亲爱的？」他古雅地问。
 
 她摇了摇头。这几天的光景，如今回想恍如一场噩梦；而说真的，她本就不该害怕的。
 
-“您会原谅我么？”他又说。
+「您会原谅我么？」他又说。
 
-“原谅？原谅什么？”她喃喃道。
+「原谅？原谅什么？」她喃喃道。
 
 ===Original===
 “These last few days. I could not come before. You were safe for the time being﻿ ﻿… That fiend was waiting for me﻿ ﻿…”
@@ -668,11 +669,11 @@ She gave a shudder and closed her eyes.
 “Where is he?”
 ===Chinese===
 
-“为了这几天。我先前来不了。您暂时是安全的……那个恶魔在等着我自投罗网……”
+「为了这几天。我先前来不了。您暂时是安全的……那个恶魔在等着我自投罗网……」
 
 她打了个寒噤，阖上了眼睛。
 
-“他在哪儿？”
+「他在哪儿？」
 
 ===Original===
 He laughed his gay, irresponsible laugh, and with a slender hand, still covered with coal-dust, he point to the helpless figure of Chauvelin.
@@ -686,11 +687,11 @@ Marguerite ventured to look. Even at sight of her enemy bound tightly with ropes
 
 他发出那快活、无忧无虑的笑声，伸出一只修长的手——手上还蒙着煤灰——指向肖夫兰那束手无策的身影。
 
-“瞧瞧他！”他说。“他岂不像一幅绝妙的画儿么？”
+「瞧瞧他！」他说。「他岂不像一幅绝妙的画儿么？」
 
 玛格丽特大着胆子望去。即便是望见仇敌被绳索紧紧捆在椅子上、嘴上松松绕着他自己的三色绶巾，她仍旧没能全然压住一声惊怖的呼叫。
 
-“他会落个什么下场？”
+「他会落个什么下场？」
 
 ===Original===
 He shrugged his broad shoulders.
@@ -704,11 +705,11 @@ Then he rose to his feet, and went on with quaint bashfulness:
 
 他耸了耸宽阔的肩膀。
 
-“天晓得！”他轻巧地说。
+「天晓得！」他轻巧地说。
 
 随后他站起身，带着一种古雅的忸怩接着说：
 
-“我在想，”他说，“我这副模样，怎敢就这样站在您面前，夫人！”
+「我在想，」他说，「我这副模样，怎敢就这样站在您面前，夫人！」
 
 ===Original===
 And in a moment she was in his arms, laughing, crying, covered herself now with coal-dust and with grime.
@@ -720,7 +721,7 @@ He only laughed like a schoolboy who had come through some impish adventure with
 
 转眼间，她已扑进他的怀抱，又笑又哭，如今自己也沾了满身煤灰与污垢。
 
-“我的亲人！”她惊怖地颤抖着呼道。“你吃了多少苦啊！”
+「我的亲人！」她惊怖地颤抖着呼道。「你吃了多少苦啊！」
 
 他只是笑，像个经历了淘气冒险、有惊无险的学童。
 
@@ -730,9 +731,9 @@ He only laughed like a schoolboy who had come through some impish adventure with
 “For the love of Heaven, my lady!” he added quickly, for he felt her soft, warm lips against his branded flesh; “don’t shame me over such a trifle! I shall always love that scar, for the exciting time it recalls and because it happens to be the initial of your dear name.”
 ===Chinese===
 
-“少得可怜，我起誓！”他欢欢喜喜地断言。“若不是惦念着您，我这辈子还从来没有这么痛快过——这一场光荣冒险的最后一幕。咱们这位聪明的朋友下令给真正的拉托烙了印，好叫他日后无论在哪里一搭眼就认出来；我呢，只好买通那位下过这桩活计的兽医，让他照样给我也来一回。这不费什么难：一千里弗尔，那人连他亲娘的鼻子都肯烙；我又装成一个热心实验的科学人士上了门。他一句也没有多问。打那以后，每当肖夫兰心满意足地端详我的胳膊，我都快活得直想尖叫！”
+「少得可怜，我起誓！」他欢欢喜喜地断言。「若不是惦念着您，我这辈子还从来没有这么痛快过——这一场光荣冒险的最后一幕。咱们这位聪明的朋友下令给真正的拉托烙了印，好叫他日后无论在哪里一搭眼就认出来；我呢，只好买通那位下过这桩活计的兽医，让他照样给我也来一回。这不费什么难：一千里弗尔，那人连他亲娘的鼻子都肯烙；我又装成一个热心实验的科学人士上了门。他一句也没有多问。打那以后，每当肖夫兰心满意足地端详我的胳膊，我都快活得直想尖叫！」
 
-“看在上天的份上，夫人！”他赶忙补上一句，因为他感到她柔软温热的嘴唇正印在那烙过的皮肉上；“别为这么件小事叫我难为情！我会永远珍爱这道疤——为它勾起的那段惊险时日，也因为它恰好是您芳名的首字母。”
+「看在上天的份上，夫人！」他赶忙补上一句，因为他感到她柔软温热的嘴唇正印在那烙过的皮肉上；「别为这么件小事叫我难为情！我会永远珍爱这道疤——为它勾起的那段惊险时日，也因为它恰好是您芳名的首字母。」
 
 ===Original===
 He stooped down to the ground and kissed the hem of her gown.
@@ -746,7 +747,7 @@ After which he had to tell her as quickly and as briefly as he could, all that h
 
 此后，他只得尽快地、尽量简短地把这几天发生的一切，向她讲述了一遍。
 
-“唯有拿美丽的特蕾莎的性命去冒一回险，”他说，“我才救得下您的性命。旁的鞭子，都赶不动塔利安去公然造反。”
+「唯有拿美丽的特蕾莎的性命去冒一回险，」他说，「我才救得下您的性命。旁的鞭子，都赶不动塔利安去公然造反。」
 
 ===Original===
 He turned and looked down for a moment on his enemy, who lay pinioned and helpless, with hatred and baffled revenge writ plainly on the contorted face and pale, rolling eyes.
@@ -762,7 +763,7 @@ And Sir Percy Blakeney sighed, a quaint sigh of regret.
 “I only regret one thing, my dear M. Chambertin,” he said after a while. “And that is, that you and I will never measure wits again after this. Your damnable revolution is dead﻿ ﻿… I am glad I was never tempted to kill you. I might have succumbed, and in very truth robbed the guillotine of an interesting prey. Without any doubt, they will guillotine the lot of you, my good M. Chambertin. Robespierre tomorrow; then his friends, his sycophants, his imitators﻿—you amongst the rest﻿ ﻿… ’Tis a pity! You have so often amused me. Especially after you had put a brand on Rateau’s arm, and thought you would always know him after that. Think it all out, my dear sir! Remember our happy conversation in the warehouse down below, and my denunciation of citoyenne Cabarrus﻿ ﻿… You gazed upon my branded arm then and were quite satisfied. My denunciation was a false one, of course! ’Tis I who put the letters and the rags in the beautiful Theresia’s apartments. But she will bear me no malice, I dare swear; for I shall have redeemed my promise. Tomorrow, after Robespierre’s head has fallen, Tallien will be the greatest man in France and his Theresia a virtual queen. Think it all out, my dear Monsieur Chambertin! You have plenty of time. Someone is sure to drift up here presently, and will free you and the two soldiers, whom I left out on the landing. But no one will free you from the guillotine when the time comes, unless I myself﻿ ﻿…”
 ===Chinese===
 
-“我只惋惜一件事，我亲爱的尚贝丹先生，”过了一会儿他说道。“那就是：过了今天，你我将永远不能再较量智谋了。你那场可诅咒的革命完蛋了……我很庆幸，我从没有受到诱惑去杀你。我说不定会把持不住，那可当真要从断头台嘴里抢走一份有趣的猎物了。毫无疑问，他们要把你们这一伙统统送上断头台，我的好尚贝丹先生。明天是罗伯斯庇尔；接着是他的朋友们、他的谄谀者们、他的效仿者们——你也在这班人之列……可惜呀！你常常逗我开心。尤其是在你往拉托的胳膊上烙了印、自以为从此走到哪儿都认得出他之后。好好把这一切想个明白吧，我亲爱的先生！记不记得咱们在楼下仓库里那番愉快的谈话，还有我对卡巴吕斯女公民（citoyenne Cabarrus）的告发……那时你端详着我这条烙了印的胳膊，满意得很。我的告发当然是假的！那些信件和破布，是我搁到美丽的特蕾莎的寓所里去的。不过她不会记恨我，我敢起誓；因为我会兑现我的诺言。明天，等罗伯斯庇尔的头落下之后，塔利安将是法兰西最伟大的人物，他的特蕾莎将是不折不扣的王后。好好把这一切想个明白吧，我亲爱的尚贝丹先生！你有的是工夫。一会儿准会有人晃悠上楼来，放开你和那两个士兵——我把他们留在外面楼梯平台上了。可是到时候，谁也救不了你上断头台，除非是我自己……”
+「我只惋惜一件事，我亲爱的尚贝丹先生，」过了一会儿他说道。「那就是：过了今天，你我将永远不能再较量智谋了。你那场可诅咒的革命完蛋了……我很庆幸，我从没有受到诱惑去杀你。我说不定会把持不住，那可当真要从断头台嘴里抢走一份有趣的猎物了。毫无疑问，他们要把你们这一伙统统送上断头台，我的好尚贝丹先生。明天是罗伯斯庇尔；接着是他的朋友们、他的谄谀者们、他的效仿者们——你也在这班人之列……可惜呀！你常常逗我开心。尤其是在你往拉托的胳膊上烙了印、自以为从此走到哪儿都认得出他之后。好好把这一切想个明白吧，我亲爱的先生！记不记得咱们在楼下仓库里那番愉快的谈话，还有我对卡巴吕斯女公民（citoyenne Cabarrus）的告发……那时你端详着我这条烙了印的胳膊，满意得很。我的告发当然是假的！那些信件和破布，是我搁到美丽的特蕾莎的寓所里去的。不过她不会记恨我，我敢起誓；因为我会兑现我的诺言。明天，等罗伯斯庇尔的头落下之后，塔利安将是法兰西最伟大的人物，他的特蕾莎将是不折不扣的王后。好好把这一切想个明白吧，我亲爱的尚贝丹先生！你有的是工夫。一会儿准会有人晃悠上楼来，放开你和那两个士兵——我把他们留在外面楼梯平台上了。可是到时候，谁也救不了你上断头台，除非是我自己……」
 
 ===Original===
 He did not finish; the rest of the sentence was merged in a merry laugh.
@@ -772,7 +773,7 @@ He did not finish; the rest of the sentence was merged in a merry laugh.
 
 他没有说完；那句话的余下部分，都融进了一阵欢畅的大笑里。
 
-“一个叫人痛快的念想——嗯？”他轻飘飘地说。“我会想想看的，我答应您！”
+「一个叫人痛快的念想——嗯？」他轻飘飘地说。「我会想想看的，我答应您！」
 
 ### VII / VII
 

@@ -4,7 +4,8 @@
 This book is not written with the idea of adding to or improving on the Conservative philosophy. Or of “bringing it up to date.” The ancient and tested truths that guided our Republic through its early days will do equally well for us. The challenge to Conservatives today is quite simply to demonstrate the bearing of a proven philosophy on the problems of our own time.
 
 ===Chinese===
-本书的写作，无意于对保守主义（Conservative）哲学有所增补或改进，也无意于使之“与时俱进”。那些在共和国早期指引我们一路走来的古老而经过检验的真理，对我们同样适用。今天保守主义者面临的挑战，说到底就是证明一种已被验证的哲学与我们时代诸问题之间的关联。
+
+本书的写作，无意于对保守主义（Conservative）哲学有所增补或改进，也无意于使之「与时俱进」。那些在共和国早期指引我们一路走来的古老而经过检验的真理，对我们同样适用。今天保守主义者面临的挑战，说到底就是证明一种已被验证的哲学与我们时代诸问题之间的关联。
 
 ===Original===
 I should explain the considerations that led me to join in this effort. I am a politician, a United States Senator. As such, I have had an opportunity to learn something about the political instincts of the American people, I have crossed the length and breadth of this great land hundreds of times and talked with tens of thousands of people, with Democrats and Republicans, with farmers and laborers and businessmen. I find that America is fundamentally a Conservative nation. The preponderant judgment of the American people, especially of the young people, is that the radical, or Liberal, approach has not worked and is not working. They yearn for a return to Conservative principles.
@@ -16,7 +17,8 @@ I should explain the considerations that led me to join in this effort. I am a p
 At the same time, I have been in a position to observe firsthand how Conservatism is faring in Washington. And it is all too clear that in spite of a Conservative revival among the people the radical ideas that were promoted by the New and Fair Deals under the guise of Liberalism still dominate the councils of our national government.
 
 ===Chinese===
-与此同时，我一直有机会就近观察保守主义在华盛顿的境遇。而再清楚不过的是：尽管人民中间出现了保守主义的复兴，但在自由主义旗号下由新政（New Deal）和公平政策（Fair Deal）推行的种种激进观念，仍然主宰着我们国家政府的议事决策。
+
+与此同时，我一直有机会就近观察保守主义在华盛顿的境遇。而再清楚不过的是：尽管人民中间出现了保守主义的复兴，但在自由派旗号下由新政（New Deal）和公平政策（Fair Deal）推行的种种激进观念，仍然主宰着我们国家政府的议事决策。
 
 ===Original===
 In a country where it is now generally understood and proclaimed that the people’s welfare depends on individual self reliance rather than on state paternalism, Congress annually deliberates over whether the *increase* in government welfarism should be small or large.
@@ -40,7 +42,8 @@ In a country where it is now generally understood and proclaimed that individual
 In a country where it is now generally understood and proclaimed that Communism is an enemy bound to destroy us, Congress annually deliberates over means of “coexisting” with the Soviet Union.
 
 ===Chinese===
-在一个共产主义是注定要毁灭我们的敌人这一点已被普遍理解并宣示的国家里，国会却年复一年地讨论与苏联“共存”的办法。
+
+在一个共产主义是注定要毁灭我们的敌人这一点已被普遍理解并宣示的国家里，国会却年复一年地讨论与苏联「共存」的办法。
 
 ===Original===
 And so the question arises: Why have American people been unable to translate their views into appropriate political action? Why should the nation’s underlying allegiance to Conservative principles have failed to produce corresponding deeds in Washington?
@@ -58,7 +61,8 @@ I do not blame my brethren in government, all of whom work hard and conscientiou
 Perhaps we suffer from an over-sensitivity to the judgments of those who rule the mass communications media. We are daily consigned by “enlightened” commentators to political oblivion: Conservatism, we are told, is out-of-date. The charge is preposterous and we ought boldly to say so. The laws of God, and of nature, have no dateline. The principles on which the Conservative political position is based have been established by a process that has nothing to do with the social, economic and political landscape that changes from decade to decade and from century to century. These principles are derived from the nature of man, and from the truths that God has revealed about His creation. Circumstances do change. So do the problems that are shaped by circumstances. But the principles that govern the solution of the problems do not. To suggest that the Conservative philosophy is out of date is akin to saying that the Golden Rule, or the Ten Commandments or Aristotle’s *Politics* are out of date. The Conservative approach is nothing more or less than an attempt to apply the wisdom and experience and the revealed truths of the past to the problems of today. The challenge is not to find new or different truths, but to learn how to apply established truths to the problems of the contemporary world. My hope is that one more Conservative voice will be helpful in meeting this challenge.
 
 ===Chinese===
-或许我们是对大众传播媒体主宰者的评判过于敏感了。我们天天被“开明的”评论员打入政治遗忘的冷宫：保守主义，我们被告知，已经过时了。这种指控荒谬绝伦，我们理应大胆地这样说。上帝的律法和自然的律法没有时效期限。保守主义政治立场所依据的各项原则，其确立过程与那十年一变、百年一改的社会、经济、政治图景毫无关系。这些原则源自人的本性，源自上帝关于其造化所启示的真理。环境会变，由环境塑成的问题也会变，但支配这些问题之解决的原则不变。说保守主义哲学已经过时，无异于说金律、十诫或亚里士多德的《政治学》已经过时。保守主义的主张，无非就是试图把过去的智慧、经验和启示的真理应用于今天的问题。挑战不在于寻找新的或不同的真理，而在于学会如何把确立已久的真理应用于当代世界的问题。我的希望是，多一个保守主义的声音，将有助于应对这一挑战。
+
+或许我们是对大众传播媒体主宰者的评判过于敏感了。我们天天被「开明的」评论员打入政治遗忘的冷宫：保守主义，我们被告知，已经过时了。这种指控荒谬绝伦，我们理应大胆地这样说。上帝的律法和自然的律法没有时效期限。保守主义政治立场所依据的各项原则，其确立过程与那十年一变、百年一改的社会、经济、政治图景毫无关系。这些原则源自人的本性，源自上帝关于其造化所启示的真理。环境会变，由环境塑成的问题也会变，但支配这些问题之解决的原则不变。说保守主义哲学已经过时，无异于说金律、十诫或亚里士多德的《政治学》已经过时。保守主义的主张，无非就是试图把过去的智慧、经验和启示的真理应用于今天的问题。挑战不在于寻找新的或不同的真理，而在于学会如何把确立已久的真理应用于当代世界的问题。我的希望是，多一个保守主义的声音，将有助于应对这一挑战。
 
 ===Original===
 This book is an attempt to bridge the gap between theory and practice. I shall draw upon my speeches, the radio and television broadcasts and the notes I have made over the years in the hope of doing what one is often unable to do in the course of a harried day’s work on the Senate floor: to show the connection between Conservative principles so widely espoused, and Conservative action, so generally neglected.

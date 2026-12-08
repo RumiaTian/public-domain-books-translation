@@ -130,7 +130,8 @@ Bah! he had nothing to fear now, save perhaps death at the hand of this adventur
 And throwing down the sword with one of those uncontrolled outbursts of almost animal passion, which for one instant revealed the real, inner man, he went up to Chauvelin and towering above him like a great avenging giant, he savoured for one second the joy of looking down on that puny, slender figure which he could crush with sheer brute force, with one blow from his powerful hands.
 
 ===Chinese===
-他把剑往地上一摔——这一阵近于兽性的怒火的失控行发，刹那间暴露出他内里真正的本人——随即径直逼到肖夫兰跟前，像一尊巍巍然的复仇巨人一般俯临于他，有一秒钟的工夫，恣意品味着俯瞰那具瘦小孱弱身躯的快意：只消一身蛮力，只消那双强健的大手一击，便可将其碾作齑粉。
+
+他把剑往地上一摔——这一阵近于兽性的怒火的失控迸发，刹那间暴露出他内里真正的本人——随即径直逼到肖夫兰跟前，像一尊巍巍然的复仇巨人一般俯临于他，有一秒钟的工夫，恣意品味着俯瞰那具瘦小孱弱身躯的快意：只消一身蛮力，只消那双强健的大手一击，便可将其碾作齑粉。
 
 ===Original===
 But Chauvelin at this moment was beyond fear.

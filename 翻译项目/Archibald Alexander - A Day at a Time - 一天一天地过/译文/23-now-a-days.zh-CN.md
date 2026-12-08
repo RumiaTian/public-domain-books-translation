@@ -52,9 +52,10 @@ I can partly understand a man without faith in God giving his vote for a general
 I grant you that the war is a disappointing revelation of how far mankind still has to travel. But, as far as we are concerned, I am not disposed to counsel undue humiliation and self-condemnation on account of it. A people that for the sake of unseen eternal realities like honour and righteousness will make the sacrifices which we are making, can hardly be said to be degenerating, especially when we remember some of the causes for which we have drawn the sword in years and generations gone by. But even though the clock of progress be set back awhile—and that does not seem so likely now as when the war began—it is simply not possible that, in this world of God’s, evil should ultimately vanquish good, that the Spirit of Christ should finally be crushed by the forces that oppose it. That can never be. As soon might the germs of disease which the sun destroys turn round upon it and quench its blessed light.
 
 ===Chinese===
+
 一个对上帝没有信心的人投票赞成人类进步总体在衰退，我还多少能够理解；但我不能理解，一个信上帝、信基督的灵正活在世上的人，怎么会是个悲观主义者。当然，没有人断言我们在处处时时都在进步。人类历史中也处处有挫折，正如一场得胜的战局中也难免挫折。但就总体而言，世界在变得更好，神的国在来临，地在向天靠近——在我看来，这不过是「上帝在掌权，并施恩使我们认识祂自己」这一事实的必然结论。
 
-我承认，这场大战令人失望地显明，人类要走的路还何等遥远。但就我们自己而论，我不愿为此劝人过度羞愧、自责。一个民族，为了荣誉与公义这类眼不能见的永恒实在，甘愿作出我们正在作出的牺牲，很难说它是在堕落退化——何况我们还记得，在已往的年岁与世代里，我们拔剑所向的曾是怎样一些缘由。但纵然进步的时钟被拨回片刻——如今看来这已不像开战之初那样可能——在这属于上帝的世界上，邪恶终究战胜良善、基督的灵终将被敌对的势力压碎，是断然不可能的。那是永不会有的事。这就像日头所歼灭的疾病病菌，倒转身来把它那有福的光熄灭一样可能。
+我承认，这场大战令人失望地显明，人类要走的路还何等遥远。但就我们自己而论，我不愿为此劝人过度羞愧、自责。一个民族，为了荣誉与公义这类眼不能见的永恒实在，甘愿作出我们正在作出的牺牲，很难说它是在堕落退化——何况我们还记得，在已往的年岁与世代里，我们拔剑所向的曾是怎样一些缘由。但纵然进步的时钟被拨回片刻——如今看来这已不像开战之初那样可能——在这属于上帝的世界上，邪恶终究战胜良善、基督的灵终将被敌对的势力压碎，是断然不可能的。那是永不会有的事。这正如日头所歼灭的病菌竟倒转身来熄灭它那有福的光一样绝无可能。
 
 ===Original===
 The third query opposite Nabal’s “Nowadays” is—Does he truly discern the present time? Does he know “nowadays” even as well as he knows the past? As a matter of fact, David was not just a servant who had broken away from his master, and if Nabal had only lived a little longer he would have seen how completely he had misread the signs of the times.

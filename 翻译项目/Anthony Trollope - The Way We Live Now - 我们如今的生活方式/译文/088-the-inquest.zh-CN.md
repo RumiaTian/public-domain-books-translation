@@ -53,7 +53,7 @@ All minor debts were to be paid at once; an arrangement to which Mr. Longestaff
 
 ===Chinese===
 
-所有零星小债一概立刻清偿；朗斯托夫先生对此举双手赞成，只因这里头正好包括欠他布鲁顿街宅邸的 300 英镑房租。随后外头渐渐传出风声，凡能查实的梅尔莫特欠款，至少能按百分之五十的比例清偿，兴许还能更高；——这安排叫多利舒坦极了，因为各方早已议定，先紧着清偿欠他多利的那一份，再轮到他父亲。朗斯托夫先生滞留伦敦的这几周里也痛下决心：就自己和自家门户而言，伦敦这栋宅子不仅不再维持，干脆连同屋里所有陈设一并彻底卖掉；卡弗沙姆老宅的佣人也要裁减人手，并且不再往头发上扑白粉。这一切他都写进一封长信寄给波莫娜夫人，吩咐她当面念给两个女儿听。「我蒙受了天大的冤屈，」朗斯托夫先生写道，「可我必须忍受；既然我忍受，我的妻子与儿女也必须一并忍受。倘若我儿不像如今这般不成器，牺牲原本兴许能轻些。他的本性我改不了，但对我两个女儿，我指望她们高高兴兴地顺从。」他究竟打自己过往哪段经历里指望卡弗沙姆能高高兴兴，实在叫人费解；不过顺从倒确实做到了。乔吉一时已被彻底击垮；索菲娅对自家婚事心满意足；波莫娜夫人更早已没了半点争辩的精气神。依我看，取消男仆假发扑粉这一条伤她最深；可就连这一条她也没敢哼半个字。
+所有零星小债一概立刻清偿；朗斯托夫先生对此举双手赞成，只因这里头正好包括欠他布鲁顿街宅邸的 300 英镑房租。随后外头渐渐传出风声，凡能查实的梅尔莫特欠款，至少能按百分之五十的比例清偿，兴许还能更高；——这安排叫多利舒坦极了，因为各方早已议定，先紧着清偿欠他多利的那一份，再轮到他父亲。朗斯托夫先生滞留伦敦的这几周里也痛下决心：就自己和自家门户而言，伦敦这栋宅子不仅不再维持，干脆连同屋里所有陈设一并彻底卖掉；卡弗舍姆老宅的佣人也要裁减人手，并且不再往头发上扑白粉。这一切他都写进一封长信寄给波莫娜夫人，吩咐她当面念给两个女儿听。「我蒙受了天大的冤屈，」朗斯托夫先生写道，「可我必须忍受；既然我忍受，我的妻子与儿女也必须一并忍受。倘若我儿不像如今这般不成器，牺牲原本兴许能轻些。他的本性我改不了，但对我两个女儿，我指望她们高高兴兴地顺从。」他究竟打自己过往哪段经历里指望卡弗舍姆能高高兴兴，实在叫人费解；不过顺从倒确实做到了。乔吉一时已被彻底击垮；索菲娅对自家婚事心满意足；波莫娜夫人更早已没了半点争辩的精气神。依我看，取消男仆假发扑粉这一条伤她最深；可就连这一条她也没敢哼半个字。
 
 ===Original===
 
@@ -102,3 +102,19 @@ This reference to his daughter for the moment altogether upset Mr. Longestaffe.
 “Perhaps on so delicate a subject the less said the soonest mended.”
 “I’ve nothing more to say, and I’ve nothing at all to mend.” Finishing the conversation with this little speech Brehgert arose to take his leave, making some promise at the time that he would use all the expedition in his power to complete the arrangement of the Melmotte affairs.
 As soon as he was gone Mr. Longestaffe opened the door and walked about the room and blew out long puffs of breath, as though to cleanse himself from the impurities of his late contact. He told himself that he could not touch pitch and not be defiled! How vulgar had the man been, how indelicate, how regardless of all feeling, how little grateful for the honour which Mr. Longestaffe had conferred upon him by asking him to dinner! Yes;﻿—yes! A horrid Jew! Were not all Jews necessarily an abomination? Yet Mr. Longestaffe was aware that in the present crisis of his fortunes he could not afford to quarrel with Mr. Brehgert.
+
+===Chinese===
+
+「还有别的缘故，」朗斯托夫先生压低嗓音咕哝道，几乎细若耳语——这声耳语既意在流露此刻的惊骇，又意在表明日后不愿再提。
+
+「或许有吧；可在朗斯托夫小姐惠赐给我的最后一封信里——对那封信我丝毫没有挑剔的权利——她在我看来几乎只字不离这一个缘故。」
+
+「眼下何必提这个呢，布雷格特先生；眼下何必提这个？这话题叫人难受。」
+
+「正因为它并不叫我难受，朗斯托夫先生；而且我希望所有听闻此事的人都知道，它并不叫我难受。我认为自始至终我都举止得体，不失绅士风度。」朗斯托夫先生痛苦万分，先摇了两次头，又点了三次头，任凭这犹太人从这般模棱两可的神谕里自行揣摩答案。「我敢肯定，」布雷格特接着说，「我的行事无愧于一个诚实之人；我可不太乐意让人把这事遮遮掩掩带过去，倒仿佛我有什么见不得人的地方似的。」
+
+「或许在如此微妙的话题上，话越少说，事越早了。」
+
+「我没什么可多说的，也没什么可了的。」以这句简短的话收尾，布雷格特起身告辞，临走前还许诺会竭尽全力尽快料理完梅尔莫特的善后事宜。
+
+他一离开，朗斯托夫先生便推开房门，在屋里来回踱步，连连长吁气，仿佛要把方才接触沾染的污浊呼出体外。他在心里暗想，近墨者岂能不黑！这人何等粗俗，何等不知轻重，何等不顾旁人感受，对于朗斯托夫先生屈尊请他吃饭所赐的体面又何等不知感恩！是啊；——是啊！可憎的犹太人！难道所有的犹太人不都必然令人作呕吗？然而朗斯托夫先生心里也明白，在自家家业危急的当下，他可担待不起与布雷格特先生闹翻的后果。

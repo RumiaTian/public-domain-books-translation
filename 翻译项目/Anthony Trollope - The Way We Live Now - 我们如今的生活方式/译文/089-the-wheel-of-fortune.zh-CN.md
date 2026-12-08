@@ -13,7 +13,6 @@ It was a long time now since Lady Carbury’s great historical work on the *Crim
 卡伯里夫人那部关于《世界犯罪女王》的宏伟历史巨著完稿问世，距今已有好长一段日子了。凡是留意时间的读者定会记得，早在二月间她便曾向几位相熟的日报及周刊文坛友人乞求援手。诸位先生或热情或敷衍地纷纷响应，以至于《犯罪女王》在出版界竟被视为本季最畅销的佳作之一。利德汉姆与洛伊特书局（Messrs. Leadham and Loiter）接连印了第二版，转眼又印出第四版、第五版；广告词里更是广征博引各路书评，吹嘘卡伯里夫人这部大作堪称本世纪出版界问世的最伟大历史巨著。为此，利德汉姆与洛伊特书局里某位机灵的年轻伙计甚至从《晚间讲坛报》专栏里断章取义摘出一段话来——那手剪裁功夫可真叫人拍案叫绝。卡伯里夫人这一路打拼下来也吃过不少苦头。世人无论干哪一行，哪有不碰壁失意的时候？纸张印刷哪样不是白花花的银子，登广告更是贵得要命。一版书固然可能一抢而空，可每版印数原本兴许就少得可怜。当卡伯里夫人从利德汉姆与洛伊特书局领到第二张数目寒酸得可怜的支票、还附带对方一句「只怕不会再有第三张了——除非忽然冒出意想不到的销路」的婉言时，她忍不住对着自己吟起那位讽刺诗人的名句——
 
 > 哎呀，阿莫斯·科特尔，且停下来想一想，
->
 > 笔墨纸砚间摊开的是何等微薄的进账。
 
 ===Original===
@@ -227,3 +226,31 @@ That evening, as was now almost his daily habit, Mr. Broune came to her. There 
 “*The Wheel of Fortune*.” Lady Carbury as she told the title of her new book to her old friend seemed to be almost ashamed of it.
 “Let them send it early﻿—a day or two before it’s out, if they can. I can’t answer, of course, for the opinion of the gentleman it will go to, but nothing shall go in that you would dislike. Goodbye. God bless you.” And as he took her hand, he looked at her almost as though the old susceptibility were returning to him.
 As she sat alone after he had gone, thinking over it all﻿—thinking of her own circumstances and of his kindness﻿—it did not occur to her to call him an old goose again. She felt now that she had mistaken her man when she had so regarded him. That first and only kiss which he had given her, which she had treated with so much derision, for which she had rebuked him so mildly and yet so haughtily, had now a somewhat sacred spot in her memory. Through it all the man must have really loved her! Was it not marvellous that such a thing should be? And how had it come to pass that she in all her tenderness had rejected him when he had given her the chance of becoming his wife?
+
+===Chinese===
+
+那天晚上，布劳恩先生照例登门拜访——如今他几乎天天都来。卡伯里夫人与《晨间餐桌报》主编之间眼下这份毫无芥蒂的深厚情谊，竟让她在开口求他再帮一次文坛上的忙时，生出了几分顾忌。她充分明白——世上恐怕没有哪个女人比她更明白——凡是触手可及的一切助力与提携都必须加以利用。摊上那样一个儿子，眼前又如此举步维艰，倘若连救命稻草都不去抓，她岂不是大大的罪过？可这人如今待她如此真诚，她实在不知该如何开口求他去做那件连她自己——尽管心思错乱——也心知肚明他本不该做的事。他曾向她求婚，虽被她婉拒，她心里却感激不尽。而且尽管遭她拒绝，他仍借钱给她，并以不绝的忠告扶持着陷入苦境的她。倘若他主动提出替她办这件事，她恨不得跪下来领他的情——可连她自己也实在开不了口，把这一桩再加到他已施的诸多恩惠之上。她对他说的头一句话是关于阿尔夫先生的。「这么说他把报馆放手了？」
+
+「嗯，是的；——名义上是这样。」
+
+「仅此而已吗？」
+
+「我料他不会真把报馆撒手交出去。谁也不乐意失掉权柄。他会把差事分出去，把大权留在手里。至于威斯敏斯特的选举，我不信他有半点胜算。连梅尔莫特那个可怜虫在满城都在议论伪造案的时候都能击败他，如今保守党另推一个像样的候选人，他哪儿还站得住脚？」
+
+「他昨天来过这里。」
+
+「想来是志得意满吧？」
+
+「他跟我一向不大谈自己。我们聊起了我的新书——我的长篇小说。他极其肯定地向我保证，自己同那家报馆再无瓜葛。」
+
+「我猜他是不愿给你许诺罢了。」
+
+「正是如此。我自然不信他的话。」
+
+「我也不作许诺，不过咱们瞧瞧能办到什么地步。就算不能说些好听的，至少也绝不说难听的。让我想想——书名叫什么来着？」
+
+「《命运之轮》。」卡伯里夫人向这位老友报出自己新书的书名时，神情里竟仿佛带着几分羞惭。
+
+「让他们早点把书送来——要是行的话，赶在出版前一天两天送来。交到哪位先生手里、人家会持什么见解，我自然不能担保，但凡是你不爱听的话，一个字也不会登上去。再见。上帝保佑你。」他握住她的手时，望向她的眼神仿佛旧日那份柔情又回到了他心头。
+
+他走后，她独自坐着，把这一切细细思量——想着自己的处境，想着他的厚意——竟再也没起过念头叫他「老糊涂」。她如今觉得，从前那样看他，实在是看错了人。他曾给她的那唯一一次吻——当初被她百般讥嘲，又被她温婉而高傲地斥责过的那一吻——如今在她记忆里竟占了一个近乎神圣的角落。经历了这许多事，这人一定是真心爱她的！世上竟有这等事，岂不奇妙？而当初他给她机会做他妻子时，柔情满怀的她又怎么竟会拒绝了他呢？

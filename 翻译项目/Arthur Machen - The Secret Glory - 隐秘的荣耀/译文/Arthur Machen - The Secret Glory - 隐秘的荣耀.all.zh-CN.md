@@ -26,17 +26,19 @@ Some years ago I met my old master, Sir Frank Benson—he was Mr. F. R. Benson t
 “As usual,” said the Don Quixote of our English stage—if I knew any nobler title to bestow upon him, I would bestow it—“as usual; running your head against a stone wall!”
 
 ===Chinese===
+
 几年前，我遇见了我昔日的班主弗兰克·本森爵士（Sir Frank Benson）——那时他还是F. R. 本森先生——他照例亲切地问起我近来在做些什么。
 
-“我刚写完一本书，”我答道，“一本人人都会讨厌的书。”
+「我刚写完一本书，」我答道，「一本人人都会讨厌的书。」
 
-“照例如此，”我们英国戏剧界的堂吉诃德（Don Quixote）说道——倘若我知道有什么更尊贵的称号可以奉赠给他，我必定奉赠——“照例如此；又拿脑袋往石墙上撞！”
+「照例如此，」我们英国戏剧界的堂吉诃德（Don Quixote）说道——倘若我知道有什么更尊贵的称号可以奉赠给他，我必定奉赠——「照例如此；又拿脑袋往石墙上撞！」
 
 ===Original===
 Well, I don’t know about “as usual”; there may be something to be said for the personal criticism or there may not; but it has struck me that Sir Frank’s remark is a very good description of *The Secret Glory*, the book I had in mind as I talked to him. It is emphatically the history of an unfortunate fellow who ran his head against stone walls from the beginning to the end. He could think nothing and do nothing after the common fashion of the world; even when he “went wrong,” he did so in a highly unusual and eccentric manner. It will be for the reader to determine whether he were a saint who had lost his way in the centuries or merely an undeveloped lunatic; I hold no passionate view on either side. In every age, there are people great and small for whom the times are out of joint, for whom everything is, somehow, wrong and askew. Consider Hamlet; an amiable man and an intelligent man. But what a mess he made of it! Fortunately, my hero—or idiot, which you will—was not called upon to intermeddle with affairs of State, and so only brought himself to grief: if it were grief; for the least chink of the door should be kept open, I am inclined to hold, for the other point of view. I have just been rereading Kipling’s *The Miracle of Purun Bhagat*, the tale of the Brahmin Prime Minister of the Native State in India, who saw all the world and the glory of it, in the West as well as in the East, and suddenly abjured all to become a hermit in the wood. Was he mad, or was he supremely wise? It is just a matter of opinion.
 
 ===Chinese===
-唉，“照例如此”究竟是否属实，我不敢断言；这句针对我个人的批评或许有几分道理，或许毫无道理；但我总觉得，本森爵士这句话，恰好可以拿来形容《隐秘的荣耀》（*The Secret Glory*）——我同他交谈时心里想着的正是这本书。它不折不扣是一个不幸家伙的历史：此人从开头到结尾都在拿脑袋撞石墙。无论思想还是行事，他都无法循世人的寻常路数；就连“走上邪路”的时候，他走的也是一副极不寻常、乖僻古怪的路子。他究竟是迷失于千百个世纪之间的圣徒，抑或不过是一个心智未开的疯子，且由读者自行裁断；我对哪一方都不抱激烈的成见。无论哪个时代，总有人——大的小的——生逢时世脱节之秋，在他们眼中，万事万物不知怎么都错了位、歪了斜。想想哈姆雷特（Hamlet）吧；一个和蔼可亲的人，一个聪明人。可他把事情搞成了什么一团糟！所幸，我的主人公——或者说白痴，随你怎么叫——并未被召去插手国事，所以只是害了他自己：如果那也算害的话；因为我倾向于认为，应当为另一种见解留出哪怕最窄的一道门缝。我近来重读吉卜林（Kipling）先生的《普伦·巴加特的奇迹》（*The Miracle of Purun Bhagat*），讲的是印度一个土邦的婆罗门宰相：此公阅尽尘世与尘世的一切荣光——西方看过，东方也看过——忽而弃绝一切，遁入林中做了隐士。他是疯了，还是智慧到了极处？这只是个见仁见智的问题。
+
+唉，「照例如此」究竟是否属实，我不敢断言；这句针对我个人的批评或许有几分道理，或许毫无道理；但我总觉得，本森爵士这句话，恰好可以拿来形容《隐秘的荣耀》（*The Secret Glory*）——我同他交谈时心里想着的正是这本书。它不折不扣是一个不幸家伙的历史：此人从开头到结尾都在拿脑袋撞石墙。无论思想还是行事，他都无法循世人的寻常路数；就连「走上邪路」的时候，他走的也是一副极不寻常、乖僻古怪的路子。他究竟是迷失于千百个世纪之间的圣徒，抑或不过是一个心智未开的疯子，且由读者自行裁断；我对哪一方都不抱激烈的成见。无论哪个时代，总有人——大的小的——生逢时世脱节之秋，在他们眼中，万事万物不知怎么都错了位、歪了斜。想想哈姆雷特（Hamlet）吧；一个和蔼可亲的人，一个聪明人。可他把事情搞成了什么一团糟！所幸，我的主人公——或者说白痴，随你怎么叫——并未被召去插手国事，所以只是害了他自己：如果那也算害的话；因为我倾向于认为，应当为另一种见解留出哪怕最窄的一道门缝。我近来重读吉卜林（Kipling）先生的《普伦·巴加特的奇迹》（*The Miracle of Purun Bhagat*），讲的是印度一个土邦的婆罗门宰相：此公阅尽尘世与尘世的一切荣光——西方看过，东方也看过——忽而弃绝一切，遁入林中做了隐士。他是疯了，还是智慧到了极处？这只是个见仁见智的问题。
 
 ===Original===
 The origin and genesis of *The Secret Glory* were odd enough. Once on a time, I read the life of a famous schoolmaster, one of the most notable schoolmasters of these later days. I believe he was an excellent man in every way; but, somehow, that “Life” got on my nerves. I thought that the School Songs—for which, amongst other things, this master was famous—were drivel; I thought his views about football, regarded, not as a good game, but as the discipline and guide of life, were rot, and poisonous rot at that. In a word, the “Life” of this excellent man got my back up.
@@ -44,9 +46,10 @@ The origin and genesis of *The Secret Glory* were odd enough. Once on a time, I 
 Very good. The year after, schoolmasters and football had ceased to engage my attention. I was deeply interested in a curious and minute investigation of the wonderful legend of the Holy Grail; or rather, in one aspect of that extraordinary complex. My researches led me to the connection of the Grail Legend with the vanished Celtic Church which held the field in Britain in the fifth and sixth and seventh centuries; I undertook an extraordinary and fascinating journey into a misty and uncertain region of Christian history. I must not say more here, lest—as Nurse says to the troublesome and persistent child—I “begin all over again”; but, indeed, it was a voyage on perilous seas, a journey to faery lands forlorn—and I would declare, by the way, my conviction that if there had been no Celtic Church, Keats could never have written those lines of tremendous evocation and incantation.
 
 ===Chinese===
+
 《隐秘的荣耀》的来历与缘起，也足够古怪。从前有一回，我读到一位著名教师的传记——他是晚近最负盛名的教师之一。我相信此公各方面都堪称卓越；可不知怎的，那部《传记》却搅得我心神不宁。我觉得那些校园歌曲（School Songs）——除了别的而外，这位先生正以此闻名——不过是些梦呓般的蠢话；我觉得他关于足球的种种高见——不把足球看作一项好游戏，而是把它当作人生的训诫与指南——纯属胡言，而且是有毒的胡言。总而言之，这位卓越人士的《传记》叫我火冒三丈。
 
-很好。第二年，教师与足球已不再占据我的心思。我深深地沉浸于对圣杯（the Holy Grail）这一奇妙传说的一项别致而精微的考察之中；说得确切些，是沉浸于那个非同寻常的复合体的一面。我的研究把我引向圣杯传说与已然消逝的凯尔特教会（Celtic Church）之间的关联——那个教会在五、六、七三个世纪里称雄不列颠；于是我踏上一段非同凡响、令人心醉的旅程，走进基督教历史中一片雾气弥漫、渺茫难定的地域。此处不便多言，惟恐——正如保姆对那个纠缠不休的顽童所说——我又“从头再讲一遍”；然而说真的，那确乎是一次在凶险海上的航行，一趟去往孤绝仙境的旅程——顺带说一句，我愿申明我的信念：倘若没有凯尔特教会，济慈（Keats）断然写不出那些具有巨大感召力与咒语般力量的诗句。
+很好。第二年，教师与足球已不再占据我的心思。我深深地沉浸于对圣杯（the Holy Grail）这一奇妙传说的一项别致而精微的考察之中；说得确切些，是沉浸于那个非同寻常的复合体的一面。我的研究把我引向圣杯传说与已然消逝的凯尔特教会（Celtic Church）之间的关联——那个教会在五、六、七三个世纪里称雄不列颠；于是我踏上一段非同凡响、令人心醉的旅程，走进基督教历史中一片雾气弥漫、渺茫难定的地域。此处不便多言，惟恐——正如保姆对那个纠缠不休的顽童所说——我又「从头再讲一遍」；然而说真的，那确乎是一次在凶险海上的航行，一趟去往孤绝仙境的旅程——顺带说一句，我愿申明我的信念：倘若没有凯尔特教会，济慈（Keats）断然写不出那些具有巨大感召力与咒语般力量的诗句。
 
 ===Original===
 Again; very good. The year after, it came upon me to write a book. And I hit upon an original plan; or so I thought. I took my dislike of the good schoolmaster’s “Life,” I took my knowledge of Celtic mysteries—and combined my information.
@@ -56,11 +59,12 @@ Original, this plan! It was all thought of years before I was born. Do you remem
 “He read up for the subject, at my desire, in the *Encyclopædia Britannica*… he read for metaphysics under the letter *M*, and for China under the letter *C*, and combined his information!”
 
 ===Chinese===
+
 又一次；很好。再过一年，我动了写一本书的念头，而且想出一个别出心裁的计划；至少我自己是这么想的。我拾起对那位善良教师的《传记》的厌恶，拾起我对凯尔特秘义的知识——然后把材料合并起来。
 
 独创，这个计划！其实早在若干年前、我尚未出生之时，就有人把它想出来了。你还记得《伊坦斯维尔公报》（*Eatanswill Gazette*）的那位评论家吗？他得为那份令人钦佩的报纸撰写一篇关于中国形而上学的书评。波特先生（Mr. Pott）讲述了那篇文章的来历。
 
-“他应我的要求，为这个题目研读了《大英百科全书》（*Encyclopædia Britannica*）……他在字母M之下查‘形而上学’，在字母C之下查‘中国’，然后把材料合并起来！”
+「他应我的要求，为这个题目研读了《大英百科全书》（*Encyclopædia Britannica*）……他在字母M之下查『形而上学』，在字母C之下查『中国』，然后把材料合并起来！」
 
 ## I / I
 
@@ -122,7 +126,8 @@ He turned round as Ambrose Meyrick came in. He had a high, bald forehead, and hi
 Perhaps it would not have fared quite so badly with the unhappy lad if only his uncle had not lunched with the Head. There was a concatenation accordingly, every link in which had helped to make Ambrose Meyrick’s position hopeless. In the first place there was boiled mutton for luncheon, and this was a dish hateful to Mr. Horbury’s palate. Secondly, the wine was sherry. Of this Mr. Horbury was very fond, but unfortunately the Head’s sherry, though making a specious appeal to the taste, was in reality far from good and teemed with those fiery and irritating spirits which make the liver to burn and rage. Then Chesson had practically found fault with his chief assistant’s work. He had not, of course, told him in so many words that he was unable to teach; he had merely remarked:
 
 ===Chinese===
-这不幸的孩子本不至于落得这般惨——倘若舅舅没有同校长一起吃午饭的话。于是一连串因果接踵而至，每一环都把安布罗斯·梅里克的处境往绝路上推了一步。首先，午餐上了白煮羊肉，这道菜是霍伯里先生的口腹深恶痛绝的。其次，酒是雪利。霍伯里先生对雪利酒很有好感，可惜校长的雪利酒，虽然对味蕾摆出一副诱人的假面，实则绝非佳酿，而且满含那种烈性刺激的酒精，喝了叫人肝火烧灼、怒气翻腾。再者，切森博士实际上已对他的首席助手的功课挑了毛病。当然，他并没有明说自己不会教书；他只是说了这么一句：
+
+这不幸的孩子本不至于落得这般惨——倘若舅舅没有同校长一起吃午饭的话。于是一连串因果接踵而至，每一环都把安布罗斯·梅里克的处境往绝路上推了一步。首先，午餐上了白煮羊肉，这道菜是霍伯里先生的口腹深恶痛绝的。其次，酒是雪利。霍伯里先生对雪利酒很有好感，可惜校长的雪利酒，虽然对味蕾摆出一副诱人的假面，实则绝非佳酿，而且满含那种烈性刺激的酒精，喝了叫人肝火烧灼、怒气翻腾。再者，切森博士实际上已对他的首席助手的功课挑了毛病。当然，他并没有明说对方不会教书；他只是说了这么一句：
 
 ===Original===
 “I don’t know whether you’ve noticed it, Horbury, but it struck me the other day that there was a certain lack of grip about those fellows of yours in the fifth. Some of them struck me as *muddlers*, if you know what I mean: there was a sort of *vagueness*, for example, about their construing in that chorus. Have you remarked anything of the kind yourself?”
@@ -166,11 +171,12 @@ Mr. Horbury was an old Luptonian; he was, in the words of Canon Diver, but “a 
 “Why not? You must have seen the Resolution of the Sixth on the notice-board of the High School? You know what it promised any boy who shirked rocker? ‘A good sound thrashing with tuds before the First Thirty.’ I am afraid you will have a very bad time of it on Monday, after Graham has sent up your name to the Room.”
 
 ===Chinese===
+
 「听着，安布罗斯，你必须彻底明白：这种事情再也不能容忍。这是本学期你第三次锁门点名迟到。规矩你是知道的：最迟六点。现在是七点二十分。你有什么可辩解的？这一向你都在干什么？你上操场去了吗？」
 
 「没有，先生。」
 
-「为什么不去？公学（High School）的布告栏上贴着六年级的决议，你不会没看见吧？你该知道它许诺给逃避 rocker（晃人游戏）的男孩什么待遇：『拉到 First Thirty（第一班级）面前，用 tuds（藤棍）结结实实痛打一顿。』恐怕到了星期一，等格雷厄姆（Graham）把你的名字报到 the Room（校长惩戒室）以后，你有得是苦头吃。」
+「为什么不去？大学堂（High School）的布告栏上贴着六年级的决议，你不会没看见吧？你该知道它许诺给逃避 rocker（晃人游戏）的男孩什么待遇：『拉到 First Thirty（第一班级）面前，用 tuds（藤棍）结结实实痛打一顿。』恐怕到了星期一，等格雷厄姆（Graham）把你的名字报到 the Room（校长惩戒室）以后，你有得是苦头吃。」
 
 ===Original===
 There was a pause. Mr. Horbury looked quietly and lengthily at the boy, who stood white and sick before him. He was a rather sallow, ugly lad of fifteen. There was something of intelligence in his expression, and it was this glance that Chesson, the Headmaster, had resented. His heart beat against his breast, his breath came in gasps and the sweat of terror poured down his body. The master gazed at him, and at last spoke again.
@@ -184,6 +190,7 @@ There was a pause. Mr. Horbury looked quietly and lengthily at the boy, who stoo
 “If you please, Sir, I wanted to see the Norman arches. There is a picture of them in *Parker’s Glossary*.”
 
 ===Chinese===
+
 有一阵停顿。霍伯里先生不动声色地久久打量着那孩子；孩子面色惨白、浑身难受地站在他面前。这是个面皮发黄、相貌丑陋的十五岁少年。他神情中有一种聪明的光芒，而校长切森博士所忌恨的，正是这道目光。他的心抵着胸口狂跳，呼吸一阵阵抽噎，恐怖的冷汗浇下身来。教师盯着他，终于又开口了。
 
 「可你到底在干什么？这么半天你上哪儿去了？」
@@ -254,7 +261,8 @@ It was strange, but Meyrick never came in the after days and thanked his uncle f
 The fact was, as some old Luptonians remarked, the two had never understood one another. With the majority of the boys the High Usher passed for a popular master enough. He had been a distinguished athlete in his time, and up to his last days at the school was a football enthusiast. Indeed, he organised a variety of the Lupton game which met with immense popularity till the Head was reluctantly compelled to stop it; some said because he always liked to drop bitter into Horbury’s cup when possible; others﻿—and with more probability on their side﻿—maintained that it was in consequence of a report received from the school doctor to the effect that this new species of football was rapidly setting up an old species of heart disease in the weaker players.
 
 ===Chinese===
-说来奇怪，往后的岁月里，梅里克却从没有去谢过舅舅给他那剂身心剧痛的猛药。即使成年之后，他还会梦见霍伯里先生，从冷汗中惊醒；随即意识到自己已不再受那个「老鬼猪猡」、那个「满口假仁假义的下流畜生」——他这样粗声粗气地骂他的老校长——的摆布，才长长舒一口气，又安然睡去。
+
+说来奇怪，往后的岁月里，梅里克却从没有去谢过舅舅给他那剂身心剧痛的猛药。即使成年之后，他还会梦见霍伯里先生，从冷汗中惊醒；随即意识到自己已不再受那个「老鬼猪猡」、那个「满口假仁假义的下流畜生」——他这样粗声粗气地骂他的老老师——的摆布，才长长舒一口气，又安然睡去。
 
 实情是——有几个老卢普顿人这样说过——这两个人从来就不曾互相了解。在大多数男孩眼中，这位高级学监算是相当受欢迎的教师。他当年是出类拔萃的运动健将，直到在校的最后岁月仍是足球的热心人。的确，他创制了卢普顿球戏的一个变种，大受欢迎，直到校长迫不得已把它禁了；有人说，那是因为校长一有机会总爱往霍伯里的杯子里滴几滴苦汁；另一些人——他们的说法恐怕更靠谱——则坚持说，那是由于校医呈交的一份报告，大意是这种新式足球正迅速让体弱的球员染上一种老式心脏病。
 
@@ -270,9 +278,10 @@ To quote the memoir which appeared in the *Guardian* soon after his death, over 
 “His friends were shocked when they saw him at the Residence. He seemed no longer the same man, he had aged more in six months, as some of them expressed themselves, than in the dozen years before. The old joyous Horbury, full of mirth, an apt master of wordplay and logic-fence, was somehow ‘dimmed,’ to use the happy phrase of a former colleague, the Dean of Dorchester. Old Boys who remembered the sparkle of his wit, the zest which he threw into everything, making the most ordinary form-work better fun than the games at other schools, as one of them observed, missed something indefinable from the man whom they had loved so long and so well. One of them, who had perhaps penetrated as closely as any into the arcana of Horbury’s friendship (a privilege which he will ever esteem as one of the greatest blessings of his life), tried to rouse him with an extravagant rumour which was then going the round of the popular Press, to the effect that considerable modifications were about to be introduced into the compulsory system of games at X., one of the greatest of our great Public Schools. Horbury flushed; the old light came into his eyes; his friend was reminded of the ancient warhorse who hears once more the inspiring notes of the trumpet. ‘I can’t believe it,’ he said, and there was a tremor in his voice. ‘They wouldn’t dare. Not even Y. (the Headmaster of X.) would do such a scoundrelly thing as that. I *won’t* believe it.’ But the flush soon faded and his apathy returned. ‘After all,’ he said, ‘I shouldn’t wonder if it were so. Our day is past, I suppose, and for all I know they may be construing the Breviary and playing dominoes at X. in a few years’ time.’”
 
 ===Chinese===
+
 他死后不久，《卫报》（*the Guardian*，英国国教会周报）上刊出一篇悼文，署的是几个尽人皆知的首字母，其中说：
 
-「在牧师公馆见到他的时候，他的朋友们都吓了一跳。他仿佛换了一个人；照他们中一些人的说法，六个月里苍老的程度，超过了此前整整十二年。昔日那个快活的霍伯里——满腹谐趣、妙语与论辩剑术的灵活高手——不知怎的『黯淡』了；这话是昔日的同僚、多尔切斯特教长（Dean of Dorchester）的一句妙语。老校友们记得他妙语的火花、他倾注在一切事物上的热情——照其中一位的说法，他把最寻常的班级功课都经营得比别校的游戏更好玩——如今他们从这位爱了这么久、爱得这么深的人身上，察觉到某种难以名状的东西不见了。其中一位，论窥探霍伯里友谊之堂奥，或许无人比他入得更深（这份荣幸，他将永远视作平生最大的福祉之一），想用当时小报间传得沸沸扬扬的一条耸人听闻的消息来振奋他：消息说，X.——我们伟大公学中最伟大者之一——即将对其强制性运动体制做大幅修改。霍伯里的脸红了；旧日的光彩回到他眼中；他的朋友不禁想起那匹重新听见嘹亮号角的老战马。『我不信，』他说，声音里带着颤抖。『他们不敢。连Y.（X.的校长）也干不出这种无耻勾当。我*绝不*信。』可是那阵红晕很快褪去，他又木然了。『话说回来，』他说，『真要那样我也不奇怪。我们的时代想必过去了；据我所知，再过几年，X.那儿的人没准儿念起日课经（Breviary）、玩起多米诺骨牌来了。』」
+「在牧师公馆见到他的时候，他的朋友们都吓了一跳。他仿佛换了一个人；照他们中一些人的说法，六个月里苍老的程度，超过了此前整整十二年。昔日那个快活的霍伯里——满腹谐趣、妙语与论辩剑术的灵活高手——不知怎的『黯淡』了；这话是昔日的同僚、多切斯特教长（Dean of Dorchester）的一句妙语。老校友们记得他妙语的火花、他倾注在一切事物上的热情——照其中一位的说法，他把最寻常的班级功课都经营得比别校的游戏更好玩——如今他们从这位爱了这么久、爱得这么深的人身上，察觉到某种难以名状的东西不见了。其中一位，论窥探霍伯里友谊之堂奥，或许无人比他入得更深（这份荣幸，他将永远视作平生最大的福祉之一），想用当时小报间传得沸沸扬扬的一条耸人听闻的消息来振奋他：消息说，X.——我们伟大公学中最伟大者之一——即将对其强制性运动体制做大幅修改。霍伯里的脸红了；旧日的光彩回到他眼中；他的朋友不禁想起那匹重新听见嘹亮号角的老战马。『我不信，』他说，声音里带着颤抖。『他们不敢。连Y.（X.的校长）也干不出这种无耻勾当。我*绝不*信。』可是那阵红晕很快褪去，他又木然了。『话说回来，』他说，『真要那样我也不奇怪。我们的时代想必过去了；据我所知，再过几年，X.那儿的人没准儿念起日课经（Breviary）、玩起多米诺骨牌来了。』」
 
 ===Original===
 “I am afraid that those last years at Wareham were far from happy. He felt, I think, out of tune with his surroundings, and, *pace* the readers of the *Guardian*, I doubt whether he was ever quite at home in his stall. He confessed to one of his old associates that he doubted the wisdom of the whole Cathedral system. ‘What,’ he said, in his old characteristic manner, ‘would St. Peter say if he could enter this building and see that gorgeous window in which he is represented with mitre, cope and keys?’ And I do not think that he was ever quite reconciled to the daily recitation of the Liturgy, accompanied as it is in such establishments by elaborate music and all the pomp of the surpliced choir. ‘Rome and water, Rome and water!’ he has been heard to mutter under his breath as the procession swept up the nave, and before he died I think that he had the satisfaction of feeling that many in high places were coming round to his views.
@@ -452,9 +461,10 @@ Meyrick had never been an unobservant lad; he had simply made a discovery that e
 > “Mira loquor, cœlo resonans vox funditur alto.”
 
 ===Chinese===
+
 梅里克从来不是个不长眼的孩子；那晚他只是悟出一个道理：在罗马，有些罗马规矩也须照办。睿智的贝茨继续誊他的拉丁诗，独自轻轻吃吃地笑。贝茨是个愤世者。他把此地的一切规矩习俗从心底里鄙视个透，却又以最古怪的谨慎小心一一遵行。若单凭他玩 rocker 的那股狂热来判断，他简直可以算是 rocker 的发明人和专利持有人。运动会上凡有项目他必定报名，跳的跳、掷链锤的掷链锤、赛跑的赛跑，好像性命都系在那上头。有一回霍伯里先生无意中听见贝茨说起什么「为宿舍争光」，那话说到他心坎里去了。至于板球，贝茨打起来仿佛他唯一的抱负就是成为一名一流的职业球员。他一面做拉丁诗一面吃吃地笑；他的拉丁诗（别的男孩看得啧啧称奇）「写得像写家信」一样——意思是，不打草稿。因为贝茨已把从 rocker 到拉丁诗的整章体制的门道全部摸透，他的誊作深受称赏。那天晚上他咧嘴而笑，一半笑梅里克的蜕变，一半笑他正在写下的那一行：
 
-> “Mira loquor, cœlo resonans vox funditur alto.”（「我述说奇事，清越的声响自高天倾泻而下。」）
+> 「Mira loquor, cœlo resonans vox funditur alto.」（「我述说奇事，清越的声响自高天倾泻而下。」）
 
 ===Original===
 In after life he jotted down a couple of novels which sold, as the journalists said, “like hot cakes.” Meyrick went to see him soon after the first novel had gone into its thirtieth thousand, and Bates was reading “appreciations” and fingering a cheque and chuckling.
@@ -540,9 +550,10 @@ These serious labours employed him till twelve o’clock. He put the materials o
 He was thinking of what he would do when he succeeded to the Headmastership. Already there were rumours that Chesson had refused the Bishopric of St. Dubric’s in order that he might be free to accept Dorchester, which, in the nature of things, must soon be vacant. Horbury had no doubt that the Headmastership would be his; he had influential friends who assured him that the trustees would not hesitate for an instant. Then he would show the world what an English Public School could be made. In five years, he calculated, he would double the numbers. He saw the coming importance of the modern side, and especially of science. Personally, he detested “stinks,” but he knew what an effect he would produce with a great laboratory fitted with the very best appliances and directed by a highly qualified master. Then, again, an elaborate gymnasium must be built; there must be an engineer’s shop, too, and a carpenter’s as well. And people were beginning to complain that a Public School Education was of no use in the City. There must be a business master, an expert from the Stock Exchange who would see that this reproach was removed. Then he considered that a large number of the boys belonged to the land-owning class. Why should a country gentleman be at the mercy of his agent, forced for lack of technical knowledge to accept statements which he could not check? It was clear that the management of land and great estates must have its part in the scheme; and, again, the best-known of the Crammers must be bought on his own terms, so that the boys who wished to get into the Army or the Civil Service would be practically compelled to come to Lupton. Already he saw paragraphs in the *Guardian* and *The Times*﻿—in all the papers﻿—paragraphs which mentioned the fact that ninety-five percent of the successful candidates for the Indian Civil Service had received their education at the foundation of “stout old Martin Rolle.” Meanwhile, in all this flood of novelty, the old traditions should be maintained with more vigour than ever. The classics should be taught as they never had been taught. Every one of the masters on this side should be in the highest honours and, if possible, he would get famous men for the work﻿—they should not merely be good, but also notorious scholars. Gee, the famous explorer in Crete, who had made an enormous mark in regions widely removed from the scholastic world by his wonderful book, *Daedalus; or, the Secret of the Labyrinth*, must come to Lupton at any price; and Maynard, who had discovered some most important Greek manuscripts in Egypt, he must have a form, too. Then there was Rendell, who had done so well with his *Thucydides*, and Davies, author of *The Olive of Athene*, a daring but most brilliant book which promised to upset the whole established theory of mythology﻿—he would have such a staff as no school had ever dreamed of. “We shall have no difficulty about paying them,” thought Horbury; “our numbers will go up by leaps and bounds, and the fees shall be five hundred pounds a year﻿—and such terms will do us more good than anything.”
 
 ===Chinese===
+
 这些庄重的劳作让他一直忙到十二点。钟声敲响时，他把书稿材料收拾起来，郑重其事地给自己调了每晚一杯的威士忌苏打——白天他从不动酒——又咬开他一天里唯一的一支雪茄。校长的雪利酒和校长那番话的蜇刺，已不再在他体内燃烧；时光、劳作，还有藤条咬进梅里克皮肉的滋味，抚慰了他的灵魂；他仰靠进扶手椅，凝望着欢快的炉火，做起梦来。
 
-他在想，等自己接任校长之后要做的事。已经有传言说，切森辞退了圣杜比修（St. Dubric’s）的主教之职，为的是腾出身来接受多尔切斯特的职位——那职位依常理必然不久出缺。霍伯里毫不怀疑校长之位终归是他的；他有的是有势力的朋友，这些人向他担保，托管人不会有片刻迟疑。到那时，他要让全世界看看，一所英国公学能办成什么样子。据他估算，五年之内，学生人数要翻一番。他看出现代科（modern side）的前程，尤其是科学的分量。他本人厌恶「stinks」（「臭气」，校园里对化学的谑称），但他明白，一座设备极其精良、由一位资历极高的大师主持的大实验室，会造成怎样的轰动。再者，还必须建一座精良的健身房；得有一间工程师工场，还得有一间木工场。人们已经开始抱怨公学教育在伦敦城里毫无用处。必须设一位商科教师——一位证券交易所的行家，保证洗刷这一耻辱。他又想到，学生里颇有几个出身有地的阶层。乡绅凭什么要听凭经纪人摆布，只因缺少专业知识，被迫接受自己无从核对的账目？不言而喻，土地与大宗产业的经营必须在方案里占一席之地；还有，最负盛名的那几家补习学塾（Crammers）必须按他开的条件收买下来，好让想进军队或文官系统的学生实际上不得不投到卢普顿门下。他已经在《卫报》和《泰晤士报》——在所有报纸上——看见那样的段落了：段落里提到，印度文官考试的成功考生，百分之九十五都出自『硬朗的老马丁·罗尔（Martin Rolle）』创办的这所学校。与此同时，在这股新潮流的洪水之中，旧传统要加倍有力地维持。古典功课要教得前所未有地好。这一路的每位教师都得是一等名誉学位得主；可能的话，他要延聘名家来执教——他们不光要优秀，还得是有名的学者。吉（Gee），克里特岛上那位著名的探险家，凭他那本奇书《代达罗斯；或，迷宫之谜》（*Daedalus; or, the Secret of the Labyrinth*）在远离教育界的领域里留下了巨大的印记，无论如何代价也要请到卢普顿来；还有梅纳德（Maynard），在埃及发现过几种极其重要的希腊抄本，也得给他一个班。还有伦德尔（Rendell），他那部《修昔底德》做得如此出色；还有戴维斯（Davies），《雅典娜的橄榄》（*The Olive of Athene*）的作者——一部大胆却才华横溢的书，预示着要把整个公认的神话说掀翻——他要有一支任何学校做梦也想不到的教师队伍。『给他们发薪水不成问题，』霍伯里想，『我们的人数会突飞猛涨，学费定为一年五百镑——这样的条件比什么广告都管用。』
+他在想，等自己接任校长之后要做的事。已经有传言说，切森辞退了圣杜比修（St. Dubric’s）的主教之职，为的是腾出身来接受多切斯特的职位——那职位依常理必然不久出缺。霍伯里毫不怀疑校长之位终归是他的；他有的是有势力的朋友，这些人向他担保，托管人不会有片刻迟疑。到那时，他要让全世界看看，一所英国公学能办成什么样子。据他估算，五年之内，学生人数要翻一番。他看出现代科（modern side）的前程，尤其是科学的分量。他本人厌恶「stinks」（「臭气」，校园里对化学的谑称），但他明白，一座设备极其精良、由一位资历极高的大师主持的大实验室，会造成怎样的轰动。再者，还必须建一座精良的健身房；得有一间工程师工场，还得有一间木工场。人们已经开始抱怨公学教育在伦敦城里毫无用处。必须设一位商科教师——一位证券交易所的行家，保证洗刷这一耻辱。他又想到，学生里颇有几个出身有地的阶层。乡绅凭什么要听凭经纪人摆布，只因缺少专业知识，被迫接受自己无从核对的账目？不言而喻，土地与大宗产业的经营必须在方案里占一席之地；还有，最负盛名的那几家补习学塾（Crammers）必须按他开的条件收买下来，好让想进军队或文官系统的学生实际上不得不投到卢普顿门下。他已经在《卫报》和《泰晤士报》——在所有报纸上——看见那样的段落了：段落里提到，印度文官考试的成功考生，百分之九十五都出自「硬朗的老马丁·罗尔（Martin Rolle）」创办的这所学校。与此同时，在这股新潮流的洪水之中，旧传统要加倍有力地维持。古典功课要教得前所未有地好。这一路的每位教师都得是一等名誉学位得主；可能的话，他要延聘名家来执教——他们不光要优秀，还得是有名的学者。吉（Gee），克里特岛上那位著名的探险家，凭他那本奇书《代达罗斯；或，迷宫之谜》（*Daedalus; or, the Secret of the Labyrinth*）在远离教育界的领域里留下了巨大的印记，无论如何代价也要请到卢普顿来；还有梅纳德（Maynard），在埃及发现过几种极其重要的希腊抄本，也得给他一个班。还有伦德尔（Rendell），他那部《修昔底德》做得如此出色；还有戴维斯（Davies），《雅典娜的橄榄》（*The Olive of Athene*）的作者——一部大胆却才华横溢的书，预示着要把整个公认的神话说掀翻——他要有一支任何学校做梦也想不到的教师队伍。「给他们发薪水不成问题，」霍伯里想，「我们的人数会突飞猛涨，学费定为一年五百镑——这样的条件比什么广告都管用。」
 
 ===Original===
 He went into minute detail. He must take expert advice as to the advisability of the school farming on its own account, and so supplying the boys with meat, milk, bread, butter and vegetables at first cost. He believed it could be done; he would get a Scotch farmer from the Lowlands and make him superintendent at a handsome salary and with a share in the profits. There would be the splendid advertisement of “the whole dietary of the school supplied from the School Farms, under the supervision of Mr. David Anderson, formerly of Haddanneuk, the largest tenancy in the Duke of Ayr’s estates.” The food would be better and cheaper, too; but there would be no luxury. The “Spartan” card was always worth playing; one must strike the note of plain living in a luxurious age; there must be no losing of the old Public School severity. On the other hand, the boy’s hands should be free to go into their own pockets; there should be no restraint here. If a boy chose to bring in *Dindonneau aux truffes* or *Pieds de mouton à la Ste Menehould* to help out his tea, that was his lookout. Why should not the school grant a concession to some big London firm, who would pay handsomely for the privilege of supplying the hungry lads with every kind of expensive dainty? The sum could be justly made a large one, as any competing shop could be promptly put out of bounds with reason or without it. On one side, *confiserie*; at the other counter, charcuterie; enormous prices could be charged to the wealthy boys of whom the school would be composed. Yet, on the other hand, the distinguished visitor﻿—judge, bishop, peer or whatnot﻿—would lunch at the Headmaster’s house and eat the boys’ dinner and go away saying it was quite the plainest and very many times the best meal he had ever tasted. There would be well-hung saddle of mutton, roasted and not baked; floury potatoes and cauliflower; apple pudding with real English cheese, with an excellent glass of the school beer, an honest and delicious beverage made of malt and hops in the well-found school brewery. Horbury knew enough of modern eating and drinking to understand that such a meal would be a choice rarity to nine rich people out of ten; and yet it was “Spartan,” utterly devoid of luxury and ostentation.
@@ -574,11 +585,12 @@ Then there followed the humorous anecdote of Sir Boyle Roche and the Bird, and f
 Horbury got up from his chair and paced up and down the study; his excitement was so great that he could keep quiet no longer. His cigar had gone out long ago, and he had barely sipped the whisky and soda. His eyes glittered with excitement. Circumstances seemed positively to be playing into his hands; the dice of the world were being loaded in his favour. He was like Bel Ami at his wedding. He almost began to believe in Providence.
 
 ===Chinese===
+
 「话虽如此，」副主教接着写道，「仍须承认，现今的梅尔比教区臃肿庞大，说得公道些，实在无法治理。」
 
 接着是博伊尔·罗奇爵士（Sir Boyle Roche）与那只鸟的诙谐轶事；最后，副主教发出祝祷：愿上帝在他看为合宜的时候，感化教会与国家的诸公的心，给他们那位好主教派一位主教级的助理牧师（episcopal curate）。
 
-霍伯里从椅子上站起，在书房里踱来踱去；他兴奋得再也静不下来。雪茄早已熄灭，威士忌苏打他几乎没沾唇。他的眼睛闪着兴奋的光。时运仿佛存心送他上门；世界的骰子正被人灌了铅，偏向他这一边。他活像新婚大喜时的『漂亮朋友』（Bel Ami）。他几乎要开始相信天意了。
+霍伯里从椅子上站起，在书房里踱来踱去；他兴奋得再也静不下来。雪茄早已熄灭，威士忌苏打他几乎没沾唇。他的眼睛闪着兴奋的光。时运仿佛存心送他上门；世界的骰子正被人灌了铅，偏向他这一边。他活像新婚大喜时的「漂亮朋友」（Bel Ami）。他几乎要开始相信天意了。
 
 ===Original===
 For he was sure it could be managed. Here was a general feeling that no one man could do the work of the diocese. There must be a suffragan, and Lupton must give the new Bishop his title. No other town was possible. Dunham had certainly been a see in the eighth century, but it was now little more than a village and a village served by a miserable little branch line; whereas Lupton was on the great main track of the Midland system, with easy connections to every part of the country. The Archdeacon, who was also a peer, would undoubtedly become the first Bishop of Lupton, and he should be the titular chaplain of the Great School! “Chaplain! The Right Reverend Lord Selwyn, Lord Bishop of Lupton.” Horbury gasped; it was too magnificent, too splendid. He knew Lord Selwyn quite well and had no doubt as to his acceptance. He was a poor man, and there would be no difficulty whatever in establishing a *modus*. The Archdeacon was just the man for the place. He was no pedantic theologian, but a broad, liberal-minded man of the world. Horbury remembered, almost with ecstasy, that he had lectured all over the United States with immense success. The American Press had been enthusiastic, and the First Congregational Church of Chicago had implored Selwyn to accept its call, preach what he liked and pocket an honorarium of twenty-five thousand dollars a year. And, on the other hand, what could the most orthodox desire safer than a chaplain who was not only a bishop, but a peer of the realm? Wonderful! Here were the three birds﻿—Liberalism, Orthodoxy and Reverence for the House of Lords﻿—caught safe and secure in this one net.
@@ -594,6 +606,7 @@ The games? They should be maintained in all their glory, rather on an infinitely
 But he placed most reliance on rocker. This was the Lupton football, a variant as distinctive in its way as the Eton Wall Game. People have thought that the name is a sort of portmanteau word, a combination of Rugger and Soccer; but in reality the title was derived from the field where the game used to be played in old days by the townsfolk. As in many other places, football at Lupton had been originally an excuse for a faction-fight between two parishes in the town﻿—St. Michael’s and St. Paul’s-in-the-Fields. Every year, on Shrove Tuesday, the townsfolk, young and old, had proceeded to the Town Field and had fought out their differences with considerable violence. The field was broken land: a deep, sluggish stream crossed one angle of it, and in the middle there were quarries and jagged limestone rocks. Hence football was called in the town “playing rocks,” for, indeed, it was considered an excellent point of play to hurl a man over the edge of the quarry onto the rocks beneath, and so late as 1830 a certain Jonas Simpson of St. Michael’s had had his spine broken in this way. However, as a boy from St. Paul’s was drowned in the Wand the same day, the game was always reckoned a draw. It was from the peculiarities of this old English sport that the school had constructed its game. The Town Field had, of course, long been stolen from the townsfolk and built over; but the boys had, curiously enough, perpetuated the tradition of its peculiarities in a kind of football ritual. For, besides the two goals, one part of the field was marked by a line of low white posts: these indicated the course of a nonexistent Wand brook, and in the line of these posts it was lawful to catch an opponent by the throat and choke him till he turned black in the face﻿—the best substitute for drowning that the revisers of the game could imagine. Again: about the centre of the field two taller posts indicated the position of the quarries, and between these you might be hit or kicked full in the stomach without the smallest ground of complaint: the stroke being a milder version of the old fall on the rocks.
 
 ===Chinese===
+
 但他把最大的本钱押在 rocker 上。这是卢普顿的足球，一个别具一格的变种，如伊顿墙球之于伊顿。人们曾以为这名字是个混成词，由 Rugger（橄榄球）和 Soccer（足球）拼合而成；其实这称呼源于旧日镇民赛球的那块场地。别处也常有这样的事：卢普顿的足球，原本不过是镇上两个堂区——圣米迦勒堂（St. Michael’s）与田园圣保罗堂（St. Paul’s-in-the-Fields）——之间党派械斗的一个名目罢了。每年忏悔节星期二（Shrove Tuesday），镇民老少齐赴镇球场（Town Field），用相当暴烈的手段清算彼此的宿怨。那是一片坑坑洼洼的地：一股又深又缓的溪流斜切过一角，中央横亘着采石场和嶙峋的石灰岩。所以镇上把足球叫作「打石头」，因为把一个人从采石坑边抛下去、砸在底下的乱石上，确实被看作一记极好的妙招；迟至 1830 年，圣米迦勒堂区一个名叫乔纳斯·辛普森（Jonas Simpson）的汉子就这样摔断了脊梁。不过同一天圣保罗堂区有个男孩淹死在旺德河（the Wand）里，所以这局球历来算作平手。学校就是从这门古老英国游戏的种种特点里，造出了自己的一套。镇球场当然早已从镇民手里偷走，上面盖满了房子；可男孩们偏偏古怪地把它的特色传统凝定成一种足球仪轨。因为除了两个球门之外，场地有一段用一排矮矮的白柱标出：这标示着一条并不存在的旺德溪（Wand brook）的河道；在这一排柱子的线上，允许扼住对手的咽喉，把他掐到脸色发黑——这是球规修订者们所能想出的、对溺毙的最好替代。还有：场地中央立着两根较高的柱子，标示采石坑的位置；在这两根柱子之间，你可以被人打中、踢正腹部，而毫无理由抱怨：那一击是老式「坠石」的温和翻版。
 
 ===Original===
@@ -602,9 +615,10 @@ There were many other like amenities in rocker; and Horbury maintained it was by
 One thing troubled Horbury. His mind was full of the new and splendid buildings that were to be erected, but he was aware that antiquity still counted for something, and unfortunately Lupton could show very little that was really antique. Forty years before, Stanley, the first reforming Headmaster, had pulled down the old High School. There were prints of it: it was a half-timbered, fifteenth-century building, with a wavering roof-line and an overhanging upper story; there were dim, leaded windows and a grey arched porch﻿—an ugly old barn, Stanley called it. Scott was called in and built the present High School, a splendid hall in red brick: French thirteenth-century, with Venetian detail; it was much admired. But Horbury was sorry that the old school had been destroyed; he saw for the first time that it might have been made a valuable attraction. Then again, Dowsing, who succeeded Stanley, had knocked the cloisters all to bits; there was only one side of the quadrangle left, and this had been boarded up and used as a gardeners’ shed. Horbury did not know what to say of the destruction of the Cross that used to stand in the centre of the quad. No doubt Dowsing was right in thinking it superstitious; still, it might have been left as a curiosity and shown to visitors, just as the instruments of bygone cruelty﻿—the rack and the Iron Maid﻿—are preserved and exhibited to wondering sightseers. There was no real danger of any superstitious adoration of the Cross; it was, as a matter of fact, as harmless as the axe and block at the Tower of London; Dowsing had ruined what might have been an important asset in the exploitation of the school.
 
 ===Chinese===
+
 rocker 里还有许多这一类的好设施；霍伯里力主它是这游戏的一切变种中最雄健的一支。对这门可爱的运动，他此刻要为它筹划一项环球声誉。凡是英国国旗飘扬之处，rocker 都应开赛：东西南北，从香港到不列颠哥伦比亚；加拿大和新西兰应当遍布这一伟大仪典的*圣界*（*Temenoi*）；旅人望见那神秘的围场——两个球门、一排标示「溪流」的小白柱、两根标示「采石场」的标杆——就认得出这是英国的国土，同望见米字旗一样确凿。rocker 的术语应当汇入伟大的盎格鲁-撒克逊遗产；全世界都该听说「bully-downs」（下压争球）与「tokering」（互殴缠打），听说「outsides」（外线）与「rammers」（冲撞手）。这需要经营，但一定办得到：给杂志和报刊写文章；或许还得写一部校园小说，一部新的《汤姆·布朗的求学时代》（*Tom Brown*）。要叫米德兰兹和北方相信这里头有利可图，其余就好办了。
 
-有一桩事让霍伯里犯愁。他满心是新起的一片壮丽楼宇，可他明白古旧自有古旧的身价，而倒霉的是，卢普顿真正够得上古的东西少得可怜。四十年前，首任改良派校长斯坦利（Stanley）拆掉了老公学校舍。旧图还在：那是一座十五世纪的半木结构房屋，屋脊线起伏摇曳，上层悬出；窗是幽暗的铅条窗，门廊是灰石拱廊——斯坦利管它叫「一间丑陋的老谷仓」。斯科特（Scott）被请来，建起了如今的公学大楼：一座红砖的恢弘大厅，法国十三世纪式样，缀以威尼斯式细部；交口称誉。可霍伯里惋惜老校舍的拆毁；他这才头一回看出，那原可以成为一块值钱的招牌。再说，继任的道辛（Dowsing）把回廊砸了个稀烂；四合院只剩下一面，还钉上了木板，充作花匠的棚屋。至于从前矗立在方院正中的十字架的毁灭，霍伯里不知该说什么好。道辛认定它是迷信，无疑有理；可它本可以留作一件古董，指引来客参观，正如昔日酷刑的刑具——拉肢架与铁处女——也供保存、陈列给惊叹不已的游人看。对十字架的迷信崇拜，实在谈不上有什么真正的危险；说句实话，它同伦敦塔里的斧子与断头砧一样无害；道辛糟蹋了本可在学校开发事业中充作重要资产的那样东西。
+有一桩事让霍伯里犯愁。他满心是新起的一片壮丽楼宇，可他明白古旧自有古旧的身价，而倒霉的是，卢普顿真正够得上古的东西少得可怜。四十年前，首任改良派校长斯坦利（Stanley）拆掉了老大学堂校舍。旧图还在：那是一座十五世纪的半木结构房屋，屋脊线起伏摇曳，上层悬出；窗是幽暗的铅条窗，门廊是灰石拱廊——斯坦利管它叫「一间丑陋的老谷仓」。斯科特（Scott）被请来，建起了如今的大学堂大楼：一座红砖的恢弘大厅，法国十三世纪式样，缀以威尼斯式细部；交口称誉。可霍伯里惋惜老校舍的拆毁；他这才头一回看出，那原可以成为一块值钱的招牌。再说，继任的道辛（Dowsing）把回廊砸了个稀烂；四合院只剩下一面，还钉上了木板，充作花匠的棚屋。至于从前矗立在方院正中的十字架的毁灭，霍伯里不知该说什么好。道辛认定它是迷信，无疑有理；可它本可以留作一件古董，指引来客参观，正如昔日酷刑的刑具——拉肢架与铁处女——也供保存、陈列给惊叹不已的游人看。对十字架的迷信崇拜，实在谈不上有什么真正的危险；说句实话，它同伦敦塔里的斧子与断头砧一样无害；道辛糟蹋了本可在学校开发事业中充作重要资产的那样东西。
 
 ===Original===
 Still, perhaps the loss was not altogether irreparable. High School was gone and could not be recovered; but the cloisters might be restored and the Cross, too. Horbury knew that the monument in front of Charing Cross Railway Station was considered by many to be a genuine antique: why not get a good man to build them a Cross? Not like the old one, of course; that “Fair Roode with our Deare Ladie Saint Marie and Saint John,” and, below, the stories of the blissful Saints and Angels﻿—that would never do. But a vague, Gothic erection, with plenty of kings and queens, imaginary benefactors of the school, and a small cast-iron cross at the top: that could give no offence to anybody, and might pass with nine people out of ten as a genuine remnant of the Middle Ages. It could be made of soft stone and allowed to weather for a few years; then a coat of invisible anti-corrosive fluid would preserve carvings and imagery that would already appear venerable in decay. There was no need to make any precise statements: parents and the public might be allowed to draw their own conclusions.
@@ -612,9 +626,10 @@ Still, perhaps the loss was not altogether irreparable. High School was gone and
 Horbury was neglecting nothing. He was building up a great scheme in his mind, and to him it seemed that every detail was worth attending to, while at the same time he did not lose sight of the whole effect. He believed in finish: there must be no rough edges. It seemed to him that a school legend must be invented. The real history was not quite what he wanted, though it might work in with a more decorative account of Lupton’s origins. One might use the *textus receptus* of Martin Rolle’s Foundation﻿—the bequest of land c. 1430 to build and maintain a school where a hundred boys should be taught grammar, and ten poor scholars and six priests should pray for the Founder’s soul. This was well enough, but one might hint that Martin Rolle really refounded and re-endowed a school of Saxon origin, probably established by King Alfred himself in Luppa’s Tun. Then, again, who could show that Shakespeare had not visited Lupton? His famous schoolboy, “creeping like snail unwillingly to school,” might very possibly have been observed by the poet as he strolled by the banks of the Wand. Many famous men might have received their education at Lupton; it would not be difficult to make a plausible list of such. It must be done carefully and cautiously, with such phrases as “it has always been a tradition at Lupton that Sir Walter Raleigh received part of his education at the school”; or, again, “an earlier generation of Luptonians remembered the initials ‘W. S. S. on A.’ cut deeply in the mantel of old High School, now, unfortunately, demolished.” Antiquarians would laugh? Possibly; but who cared about antiquarians? For the average man “Charing” was derived from “*chère reine*,” and he loved to have it so, and Horbury intended to appeal to the average man. Though he was a schoolmaster he was no recluse, and he had marked the ways of the world from his quiet study in Lupton; hence he understood the immense value of a grain of quackery in all schemes which are meant to appeal to mortals. It was a deadly mistake to suppose that anything which was all quackery would be a success﻿—a permanent success, at all events; it was a deadlier mistake still to suppose that anything quite devoid of quackery could pay handsomely. The average English palate would shudder at the flavour of *aioli*, but it would be charmed by the insertion of that *petit point d’ail* which turned mere goodness into triumph and laurelled perfection. And there was no need to mention the word “garlic” before the guests. Lupton was not going to be all garlic: it was to be infinitely the best scholastic dish that had ever been served﻿—the ingredients should be unsurpassed and unsurpassable. But﻿—King Alfred’s foundation of a school at Luppa’s Tun, and that “W. S. S. on A.” cut deeply on the mantel of the vanished High School﻿—these and legends like unto them, these would be the last touch, *le petit point d’ail*.
 
 ===Chinese===
-不过，这损失也许还不算全然无法弥补。老公学校舍毁了，再也建不回来；可回廊和十字架都还可以再造。霍伯里知道，查令十字火车站前的那座纪念碑，许多人一直当它是真古董：为什么不请一位好手，也替他们造一座十字架？当然不能照老样子；那具「同我们至爱的圣母圣马利亚与圣约翰相偕的华美圣十字（‘Fair Roode with our Deare Ladie Saint Marie and Saint John’）」，底下还有蒙福圣徒与天使的事迹——那是万万使不得的。但一座风格含混的哥特式构筑物，缀满帝王与王后——想象中的学校恩主——顶上竖一具小小的铸铁十字架：谁也不会得罪，而且在十个人里，倒有九个会把它当作中世纪残存的真迹。可以用软石来造，任它风吹雨打几年；然后刷一层看不见的防腐药水，保住那已经显出衰年风霜、可敬可慕的雕饰与图像。不必作任何明白的声明：家长和公众尽可自去领会。
 
-霍伯里没有漏掉任何一环。他心里正在搭一座宏伟的巨构；在他看来，每一处细节都值得留意，而全局的效果他也一刻不曾放松。他信奉精工：不可留毛边。依他看，还必须发明一段校史传奇。真实的沿革不合他的心意，虽然它也可以同一段更富装饰性的卢普顿起源故事相互掺用。人们尽可采用马丁·罗尔建校记的「通行本」（*textus receptus*）——约 1430 年的土地遗赠：出资建造并维持一所学校，校中当教一百名男孩文法，另有十名贫寒学侣与六位司铎为建校人的灵魂祈祷。这已经够好了；但还可以暗示：马丁·罗尔其实是撒克逊时代一所学校的重新奠基与重新捐资——它多半是阿尔弗雷德大王亲自在卢普屯（Luppa’s Tun，『卢普的田庄』）创立的。再者，谁能证明莎士比亚不曾到过卢普顿？他笔下那个出名的学童，「像蜗牛一样不情愿地爬向学堂」，说不定正是诗人在旺德河畔散步时亲眼所见的。许多名人很可能在卢普顿受过教育；拟一张像模像样的名单并不困难。这事必须做得小心谨慎，用这样的措辞：「卢普顿向来的传统是，沃尔特·雷利爵士（Sir Walter Raleigh）曾在本校受业数载」；或者，「上一辈的老卢普顿人还记得老公学校舍壁炉沿上深深刻着的『W. S. S. on A.』的缩写——可惜校舍如今已拆毁了」。考古学家会发笑？也许；可谁在乎考古学家？在寻常人看来，「查令」（Charing）正源自「*chère reine*」（亲爱的王后），他巴不得就是这样，而霍伯里要博取的正是这寻常人。他虽是教师，却决非隐士，他从卢普顿那间安静的书房里留心着世界的门道；因此他懂得，凡是想叫凡人动心的种种方案里，一撮江湖气的佐料价值何等巨大。倘若以为一件东西全靠江湖气便能成功——至少是永久的成功——那是致命的错误；倘若以为一件毫无江湖气的东西竟能赢得厚利，那是更致命的错误。寻常英国人的味蕾对 *aioli*（蒜味蛋黄酱）的味道要打寒战；可只要点进那一星*petit point d’ail*（蒜泥），平庸的美味便成了凯旋，圆满便戴上了桂冠。而客人面前，无需提起「大蒜」二字。卢普顿并不打算从头蒜到底：它要做教育席上空前、也绝后的第一美味——原料应当举世无双，且无可企及。可是——阿尔弗雷德大王在卢普屯建学，以及那消失了的老公学校舍壁炉沿上深深刻着的「W. S. S. on A.」——这一类传奇和与之相类的传说，便是最后的一笔，*le petit point d’ail*（那一小点蒜）。
+不过，这损失也许还不算全然无法弥补。老大学堂校舍毁了，再也建不回来；可回廊和十字架都还可以再造。霍伯里知道，查令十字火车站前的那座纪念碑，许多人一直当它是真古董：为什么不请一位好手，也替他们造一座十字架？当然不能照老样子；那具「同我们至爱的圣母圣马利亚与圣约翰相偕的华美圣十字（『Fair Roode with our Deare Ladie Saint Marie and Saint John』）」，底下还有蒙福圣徒与天使的事迹——那是万万使不得的。但一座风格含混的哥特式构筑物，缀满帝王与王后——想象中的学校恩主——顶上竖一具小小的铸铁十字架：谁也不会得罪，而且在十个人里，倒有九个会把它当作中世纪残存的真迹。可以用软石来造，任它风吹雨打几年；然后刷一层看不见的防腐药水，保住那已经显出衰年风霜、可敬可慕的雕饰与图像。不必作任何明白的声明：家长和公众尽可自去领会。
+
+霍伯里没有漏掉任何一环。他心里正在搭一座宏伟的巨构；在他看来，每一处细节都值得留意，而全局的效果他也一刻不曾放松。他信奉精工：不可留毛边。依他看，还必须发明一段校史传奇。真实的沿革不合他的心意，虽然它也可以同一段更富装饰性的卢普顿起源故事相互掺用。人们尽可采用马丁·罗尔建校记的「通行本」（*textus receptus*）——约 1430 年的土地遗赠：出资建造并维持一所学校，校中当教一百名男孩文法，另有十名贫寒学侣与六位司铎为建校人的灵魂祈祷。这已经够好了；但还可以暗示：马丁·罗尔其实是撒克逊时代一所学校的重新奠基与重新捐资——它多半是阿尔弗雷德大王亲自在卢普屯（Luppa’s Tun，『卢普的田庄』）创立的。再者，谁能证明莎士比亚不曾到过卢普顿？他笔下那个出名的学童，「像蜗牛一样不情愿地爬向学堂」，说不定正是诗人在旺德河畔散步时亲眼所见的。许多名人很可能在卢普顿受过教育；拟一张像模像样的名单并不困难。这事必须做得小心谨慎，用这样的措辞：「卢普顿向来的传统是，沃尔特·雷利爵士（Sir Walter Raleigh）曾在本校受业数载」；或者，「上一辈的老卢普顿人还记得老大学堂校舍壁炉沿上深深刻着的『W. S. S. on A.』的缩写——可惜校舍如今已拆毁了」。考古学家会发笑？也许；可谁在乎考古学家？在寻常人看来，「查令」（Charing）正源自「*chère reine*」（亲爱的王后），他巴不得就是这样，而霍伯里要博取的正是这寻常人。他虽是教师，却决非隐士，他从卢普顿那间安静的书房里留心着世界的门道；因此他懂得，凡是想叫凡人动心的种种方案里，一撮江湖气的佐料价值何等巨大。倘若以为一件东西全靠江湖气便能成功——至少是永久的成功——那是致命的错误；倘若以为一件毫无江湖气的东西竟能赢得厚利，那是更致命的错误。寻常英国人的味蕾对 *aioli*（蒜味蛋黄酱）的味道要打寒战；可只要点进那一星*petit point d’ail*（蒜泥），平庸的美味便成了凯旋，圆满便戴上了桂冠。而客人面前，无需提起「大蒜」二字。卢普顿并不打算从头蒜到底：它要做教育席上空前、也绝后的第一美味——原料应当举世无双，且无可企及。可是——阿尔弗雷德大王在卢普屯建学，以及那消失了的老大学堂校舍壁炉沿上深深刻着的「W. S. S. on A.」——这一类传奇和与之相类的传说，便是最后的一笔，*le petit point d’ail*（那一小点蒜）。
 
 ===Original===
 It was a great scheme, wonderful and glorious; and the most amazing thing about it was that it was certain to be realised. There was not a flaw from start to finish. The Trustees were certain to appoint him﻿—he had that from a sure quarter﻿—and it was but a question of a year or two, perhaps only of a month or two, before all this great and golden vision should be converted into hard and tangible fact. He drank off his glass of whisky and soda; it had become flat and brackish, but to him it was nectar, since it was flavoured with ecstasy.
@@ -679,9 +694,10 @@ He rose and, bending over the well, put down his lips to drink, and his soul and
  In qua reflorent omnia.”
 
 ===Chinese===
+
 > 「日子来临，你的日子，
  
- 万物在其中重新绽放。”
+ 万物在其中重新绽放。」
 
 ===Original===
 They were uttered within his heart, and he saw that all was being made ready for a great festival. Over everything there was a hush of expectation; and as he gazed he knew that he was no longer in that weary land of dun ploughland and grey meadow, of the wild, bare trees and strange stunted thorn bushes. He was on a hillside, lying on the verge of a great wood; beneath, in the valley, a brook sang faintly under the leaves of the silvery willows; and beyond, far in the east, a vast wall of rounded mountain rose serene towards the sky. All about him was the green world of the leaves: odours of the summer night, deep in the mystic heart of the wood, odours of many flowers, and the cool breath rising from the singing stream mingled in his nostrils. The world whitened to the dawn, and then, as the light grew clear, the rose clouds blossomed in the sky and, answering, the earth seemed to glitter with rose-red sparks and glints of flame. All the east became as a garden of roses, red flowers of living light shone over the mountain, and as the beams of the sun lit up the circle of the earth a bird’s song began from a tree within the wood. Then were heard the modulations of a final and exultant ecstasy, the chant of liberation, a magistral *In Exitu*; there was the melody of rejoicing trills, of unwearied, glad reiterations of choirs ever aspiring, prophesying the coming of the great feast, singing the eternal antiphon.
@@ -897,13 +913,14 @@ And Nicholas Meyrick murmured:
  To Cybi Sant!”
 
 ===Chinese===
+
 「看，」他说，「那就是九丘。」他把它们指给男孩看，讲起那位圣徒和他那只圣钟的故事：据说那钟从锡安渡海而来，进了塞文河，进了乌斯克河，进了索尔河（Soar），又进了坎图尔河（Canthwr）；于是有一天，圣徒沿着那条蜿蜒环抱小山的小溪走着，望见那口「用谁也不能领会的金属铸成」的钟正浮在赤杨树下的水面，扬声唱道：
 
 > 「*Sant, sant, sant*（圣哉，圣哉，圣哉），
  
  我从锡安扬帆而来，
  
- 直驶到圣赛比（Cybi Sant）这里！”
+ 直驶到圣赛比（Cybi Sant）这里！」
 
 ===Original===
 “And so sweet was the sound of that bell,” Ambrose’s father went on, “that they said it was as the joy of angels *ym Mharadwys*, and that it must have come not from the earthly, but from the heavenly and glorious Syon.”
@@ -933,11 +950,12 @@ So they made strange pilgrimages over the beloved land, going farther and farthe
 This was part of the story that Ambrose’s father read to him; and they went again to see the Holy Well. He looked at the few broken and uneven stones that were left to distinguish it from common wells; and there in the deep green wood, in the summer afternoon, under the woven boughs, he seemed to hear the strange sound of the saint’s bell, to see the woodland creatures hurrying through the undergrowth that they might be present at the Offering. The weasel beat his little breast for his sins; the big tears fell down the gentle face of the hare; the adders wept in the dust; and all the chorus of the birds sang: “Alleluya, Alleluya, Alleluya!”
 
 ===Chinese===
+
 他们就这样在深爱的土地上做着种种奇异的朝圣，男孩越长越大，去的地方也越来越远。他们探访过密林深处的古井，井边也许只剩几块碎石头，算得上修士小屋最后的遗存。「Ffynnon Ilar Bysgootwr——渔夫圣伊拉尔（Ilar）之井，」尼古拉斯·梅里克会这样解释，接着便讲伊拉尔的故事：谁也不知他从何处来、父母是谁。他还是个小小的婴孩时，在阿莫里卡（Armorica）一条河中的石头上被阿兰王（King Alan）发现，被他救起。此后人们天天发现，在那孩子躺过的河中石上，卧着一尾又大又亮的好鱼，伊拉尔便靠这鱼滋养长大。后来他随一大群圣徒渡海来到不列颠，走遍了全境。
 
 「就这样，圣伊拉尔终于来到这片树林——如今人们叫它圣希拉里林（St. Hilary's wood），因为他们把伊拉尔忘得一干二净。他一路流浪，疲惫不堪，那天又热得很，便在井边歇下，捧水喝起来。就在那块巨石上，他望见了那尾闪亮的鱼；于是他歇下了，筑起一座祭坛，用柳枝搭起一座小堂，献上祭品——不只为了活人与亡者，也为林间与溪水里的一切野兽。
 
-「当这位蒙福的伊拉尔敲响圣钟、开始献祭时，来的不只是王侯和仆从，林中所有的活物也都来了。就在榛树的枝子底下，你可以看见那只见了人影便飞快逃遁的野兔，温驯地走来、伏倒在地，为马利亚之子的受难大大地哭泣；野兔旁边，黄鼠狼和臭鼬也照着忏悔罪人的模样悲痛哀号；狼和羔羊一同敬拜圣徒的圣仪（hierurgy）；当伊拉尔·阿吉奥斯（Ilar Agios）高声念出「Curiluson」时，人们亲眼看见毒蛇的眼里泪如泉涌——因为蛇并不糊涂，它知道全世界因它的恶行而堕入悲苦。而在行圣礼的时辰，须得频频高唱「哈利路亚」；圣徒正为难不知如何是好，因为那地方还没有一个擅长歌唱的。于是行了一件大神迹：从林间所有的枝头上、从每一丛灌木、每一棵绿树上，响起了连绵不断、令人销魂的和声「哈利路亚」；罗马主教在他的大堂里也从未听过比这林中更甜美的歌唱。因为夜莺、画眉、乌鸫、黑顶莺，连同它们的所有同伴，都聚拢来赞美上主，各唱各的音符，末了却汇成一支最迷人的旋律；这便是渔夫的弥撒。而这还不是全部：有一天，圣徒正在井旁祈祷，忽觉一只蜜蜂绕着他的头团团飞转，嗡嗡作响，却不想蜇他。长话短说：那蜜蜂在伊拉尔前面引路，把他领到不远处一株空心树跟前，顿时蜂群倾巢而出，留下了一大堆蜂蜡。这是它们献给至高者的祭礼；因为圣伊拉尔用它们的蜂蜡做了华美的蜡烛，在献祭时点燃；从那时起，蜜蜂便是圣洁的，因为它的蜡使光闪耀在圣礼之上。」
+「当这位蒙福的伊拉尔敲响圣钟、开始献祭时，来的不只是王侯和仆从，林中所有的活物也都来了。就在榛树的枝子底下，你可以看见那只见了人影便飞快逃遁的野兔，温驯地走来、伏倒在地，为马利亚之子的受难大大地哭泣；野兔旁边，黄鼠狼和臭鼬也照着忏悔罪人的模样悲痛哀号；狼和羔羊一同敬拜圣徒的圣仪（hierurgy）；当伊拉尔·阿吉奥斯（Ilar Agios）高声念出『Curiluson』时，人们亲眼看见毒蛇的眼里泪如泉涌——因为蛇并不糊涂，它知道全世界因它的恶行而堕入悲苦。而在行圣礼的时辰，须得频频高唱『哈利路亚』；圣徒正为难不知如何是好，因为那地方还没有一个擅长歌唱的。于是行了一件大神迹：从林间所有的枝头上、从每一丛灌木、每一棵绿树上，响起了连绵不断、令人销魂的和声『哈利路亚』；罗马主教在他的大堂里也从未听过比这林中更甜美的歌唱。因为夜莺、画眉、乌鸫、黑顶莺，连同它们的所有同伴，都聚拢来赞美上主，各唱各的音符，末了却汇成一支最迷人的旋律；这便是渔夫的弥撒。而这还不是全部：有一天，圣徒正在井旁祈祷，忽觉一只蜜蜂绕着他的头团团飞转，嗡嗡作响，却不想蜇他。长话短说：那蜜蜂在伊拉尔前面引路，把他领到不远处一株空心树跟前，顿时蜂群倾巢而出，留下了一大堆蜂蜡。这是它们献给至高者的祭礼；因为圣伊拉尔用它们的蜂蜡做了华美的蜡烛，在献祭时点燃；从那时起，蜜蜂便是圣洁的，因为它的蜡使光闪耀在圣礼之上。」
 
 这是安布罗斯的父亲读给他听的故事里的一部分；他们又去看了那眼圣井。他望着仅剩的几块破碎参差的石头——全靠它们，这井才同寻常的水井分别开来；在那片浓绿的林子里，在夏日的午后，在交织的枝叶底下，他仿佛听见那口圣钟奇妙的声音，看见林间的活物匆匆穿行于灌木丛间，好赶上那场祭献。黄鼠狼为自己的罪捶打小小的胸膛；大颗的泪珠顺着野兔温驯的脸颊滚落；蝰蛇在尘土里哭泣；而百鸟齐声唱道：「哈利路亚，哈利路亚，哈利路亚！」
 
@@ -1259,9 +1277,10 @@ The British schoolboy, considered in a genial light by those who have made him t
 Still, there are facts which not even the densest dullards, the most complete boobies, can help seeing; and a good many of the boys found themselves wondering “what was the matter with Meyrick” when they saw him at Chapel on the Sunday morning. The news of his astounding violences both of act and word on the night before had not yet circulated generally. Bates was attending to that department, but hadn’t had time to do much so far; and the replies of Pelly and Rawson to enquiries after black eyes and a potato-like nose were surly and misleading. Afterwards, when the tale was told, when Bates, having enlarged the incidents to folklore size, showed Pelly lying in a pool of his own blood, Rawson screaming as with the torments of the lost and Meyrick rolling out oaths﻿—all original and all terrible﻿—for the space of a quarter of an hour, then indeed the school was satisfied; it was no wonder if Meyrick did look a bit queer after the achievement of such an adventure. The funk of aforetime had found courage; the air of rapture was easily understood. It is probable that if, in the nature of things, it had been possible for an English schoolboy to meet St. Francis of Assisi, the boy would have concluded that the saint must have just made 200 not out in first-class cricket.
 
 ===Chinese===
+
 那些把英国学童当作专门研究课题、并以温情眼光打量他的人们，发现他既不留心观察，也无想象力可言。或者，更稳妥的说法是：他的观察力在思维与经验的一小块专门领地之内（其疆界主要画在板球和足球上）磨得极其锋利，出了这道界线便黯淡无光；而这套体制最主要的职能之一，便是把他生而可能有的一切想象力杀死、毁灭、砸碎、化为乌有。因为若不把这件事办得干净彻底，那么无论保守党还是自由党都组不成内阁，下议院本身也将不复存在，主教（变种：英国种）（Episcopus var. Anglicanus）也将步大鸨（Great Bustard）的后尘；而「总能对付过去」的本领（它必曾是不列颠王冠上最亮的一颗宝珠，是男爵们从约翰王手里硬拧来的）也将失传。既然这些后果显然都万万不能容许，各大公学便完善了一套极其彻底的体制，专事扑灭想象力的毒素，迄今很少听说有失手的案子。
 
-然而天下总有些事实，连最迟钝的木头、最彻底的笨蛋也没法不看见；礼拜天早晨，好多孩子看见梅里克出现在礼拜堂时，都不由得纳闷「梅里克到底出了什么事」。他前夜那番惊世骇俗的言行还没传开。贝茨正在操办宣传这一部门，只是目前还没来得及大展手脚；而佩利和罗森被人问起乌青的眼眶和土豆似的鼻子时，回答得又粗暴又含糊。到后来，故事传开了——贝茨把事迹放大到民间传说的规模，说佩利躺在自己的一汪血泊里，罗森尖叫得像下了地狱，梅里克滔滔不绝地骂着粗话，桩桩件件闻所未闻、怕得要命，足足讲了半个钟头——这时全校才算满意；立了这样一场大功之后，梅里克看起来有点异样，也自然不足为奇。从前的怂包如今胆气十足；那副狂喜的神气也容易领会。倘若天性容许一个英国学童遇见阿西西的圣方济各（St. Francis of Assisi），那少年多半会断定：这位圣徒想必刚在一级板球赛里打出 200 分还未出局。
+然而天下总有些事实，连最迟钝的木头、最彻底的笨蛋也没法不看见；礼拜天早晨，好多孩子看见梅里克出现在礼拜堂时，都不由得纳闷「梅里克到底出了什么事」。他前夜那番惊世骇俗的言行还没传开。贝茨正在操办宣传这一部门，只是目前还没来得及大展手脚；而佩利和罗森被人问起乌青的眼眶和土豆似的鼻子时，回答得又粗暴又含糊。到后来，故事传开了——贝茨把事迹放大到民间传说的规模，说佩利躺在自己的一汪血泊里，罗森尖叫得像下了地狱，梅里克滔滔不绝地骂着粗话，桩桩件件闻所未闻、怕得要命，足足骂了一刻钟——这时全校才算满意；立了这样一场大功之后，梅里克看起来有点异样，也自然不足为奇。从前的怂包如今胆气十足；那副狂喜的神气也容易领会。倘若天性容许一个英国学童遇见阿西西的圣方济各（St. Francis of Assisi），那少年多半会断定：这位圣徒想必刚在一级板球赛里打出 200 分还未出局。
 
 ===Original===
 But Ambrose walked in a strange light; he had been admitted into worlds undreamed of, and from the first brightness of the sun, when he awoke in the morning in his room at the Grange, it was the material world about him, the walls of stone and brick, the solid earth, the sky itself, and the people who talked and moved and seemed alive﻿—these were things of vision, unsubstantial shapes, odd and broken illusions of the mind. At half-past seven old Toby, the man-of-all-work at the old Grange banged at his door and let his clean boots fall with a crash on the boards after the usual fashion. He awoke, sat up in bed, staring about him. But what was this? The four walls covered with a foolish speckled paper, pale blue and pale brown, the white ceiling, the bare boards with the strip of carpet by the bedside: he knew nothing of all this. He was not horrified, because he knew that it was all nonexistent, some plastic fantasy that happened to be presented for the moment to his brain. Even the big black wooden chest that held his books (*Parker*, despised by Horbury, among them) failed to appeal to him with any sense of reality; and the bird’s-eye washstand and chest of drawers, the white water-jug with the blue band, were all frankly phantasmal. It reminded him of a trick he had sometimes played: one chose one’s position carefully, shut an eye and, behold, a mean shed could be made to obscure the view of a mountain! So these walls and appurtenances made an illusory sort of intrusion into the true vision on which he gazed. That yellow washstand rising out of the shining wells of the undying, the speckled walls in the place of the great mysteries, a chest of drawers in the magic garden of roses﻿—it had the air of a queer joke, and he laughed aloud to himself as he realised that he alone knew, that everybody else would say, “That is a white jug with a blue band,” while he, and he only, saw the marvel and glory of the holy cup with its glowing metals, its interlacing myriad lines, its wonderful images, and its hues of the mountain and the stars, of the green wood and the faery sea where, in a sure haven, anchor the ships that are bound for Avalon.
@@ -1311,6 +1330,7 @@ He smiled again, with the quaint smile of an angel in an old Italian picture, as
  Never mind!”
 
 ===Chinese===
+
 > 「若裁判员冲你那可怜的第二局喊一声『出局』，
  
  若你打出去的球没有一记飞成『rover』（游走球），
@@ -1331,7 +1351,7 @@ He smiled again, with the quaint smile of an angel in an old Italian picture, as
  
  千万别做那撞墙的孱弱者：
  
- 别介意！”
+ 别介意！」
 
 ===Original===
 Ambrose could not understand how Columbus could have blundered so grossly. Somehow or other he should have contrived to rid himself of his crew; he should have returned alone, with a dismal tale of failure, and passed the rest of his days as that sad and sorry charlatan who had misled the world with his mad whimsies of a continent beyond the waters of the Atlantic. If he had been given wisdom to do this, how great﻿—how wonderful would his joys have been! They would have pointed at him as he paced the streets in his shabby cloak; the boys would have sung songs about him and his madness; the great people would have laughed contemptuously as he went by. And he would have seen in his heart all that vast far world of the west, the rich islands barred by roaring surf, a whole hemisphere of strange regions and strange people; he would have known that he alone possessed the secret of it. But, after all, Ambrose knew that his was a greater joy even than this; for the world that he had discovered was not far across the seas, but within him.
@@ -1527,9 +1547,10 @@ Almost the last words that Ambrose had heard after his wonderful awaking were od
 “The cruel, wicked brute! He shall be sorry all his days, and every blow shall be a grief to him. My dear! I promise you he shall pay for tonight ten times over. His heart shall ache for it till it stops beating.”
 
 ===Chinese===
+
 安布罗斯在那次奇异的醒转之后听见的话，差不多已是尾声，古怪得很；当时他却没怎么留意，因为那些话是在热烈的拥抱里、在他那可怜的被抽打的皮肉上印着温软的亲吻时说的。说真的，这些话后来即便再浮上心头，也没在他心里留下多少痕迹——虽然在大多数人看来，它们比那一夜说的其他许多话都要紧得多！那些话大约是这样的：
 
-「这个残忍恶毒的畜生！他有他一辈子难受的日子过，一拳都是他心口的一道伤。亲爱的！我答应你，今夜这笔账，他要十倍偿还。他的心要为这个疼，疼到停止跳动为止。」
+「这个残忍恶毒的畜生！他有他一辈子难受的日子过，每一鞭都是他心口的一道伤。亲爱的！我答应你，今夜这笔账，他要十倍偿还。他的心要为这个疼，疼到停止跳动为止。」
 
 ===Original===
 There cannot be much doubt that this promise was kept to the letter. No one knew how wicked rumours concerning Mr. Horbury got abroad in Lupton, but from that very day the execution of the sentence began. In the evening the High Usher, paying a visit to a friend in town, took a shortcut through certain dark, ill-lighted streets, and was suddenly horrified to hear his name shrieked out, coupled with a most disgusting accusation. His heart sank down in his breast; his face, he knew, was bloodless; and then he rushed forward to the malpassage whence the voice seemed to proceed.
@@ -1609,11 +1630,12 @@ Wood was an old Luptonian. He was a mighty athlete in his time, and his records 
 “I despair of giving the reader any conception of the range and minuteness of these wonderful memoranda. I remember saying to Horbury that he seemed to be able to use the microscope and the telescope at the same time. He laughed joyously, and told me to wait till he was really at work. ‘You will have your share, I promise you,’ he added. His high spirits were extraordinary and infectious. He was an excellent raconteur, and now and again, amidst his talk of the New Lupton which he was about to translate from the idea into substance, he told some wonderful stories which I have not the heart to set down here. *Tu ne quaesieris.* I have often thought of those lines when I remember Horbury’s intense happiness, the nervous energy which made the delay of a day or two seem almost intolerable. His brain and his fingers tingled, as it were, to set about the great work before him. He reminded me of a mighty host, awaiting but the glance of their general to rush forward with irresistible force.
 
 ===Chinese===
+
 「有几个——我总疑心他们对这事所得的信息极不完备——曾经指斥霍伯里对现代公学的构想是革命的。革命，那自然是革命：就像特快机车比起牛车来是革命。但那些以为已故法政牧师（Canon）霍伯里全然不顾公学传统的可取一面的人，并不认识真正的他。无论如何，他的计划是好是坏，范围总是极广的；我到他那里的头一夜，他拉着我一直谈到两点钟，畅叙他的构想，其中有些——承他不弃，他这样说了——他信托我去落实。他给我看积攒起来的成堆手稿：几百页纸，关涉他将主持——毋宁说创造——的那架庞大组织的一切部门；密密匝匝的数字表格，成捆的预算，都是他叫人预先造好、专候一声令下便即动用的。
 
-「任何细节都不曾遗漏。我记得见过一张条子，说编一部礼拜堂用的《卢普顿圣诗集》实属必要；又一张条子，商量辟一座植物园的事，好叫学校的植物学从「鲜活的生命」（the green life，他的措辞极美）里学来，不靠枯燥的铅字和平庸的版画。还有，我记得，「植物页」的一角上有一条小注——一气写就的草稿，只候展开斟酌：「要不要教印度斯坦语（Hindustani）？就毛尔维·艾哈迈德·汗（Moulvie Ahmed Khan）的事致函塔克（Tucker）。
+「任何细节都不曾遗漏。我记得见过一张条子，说编一部礼拜堂用的《卢普顿圣诗集》实属必要；又一张条子，商量辟一座植物园的事，好叫学校的植物学从『鲜活的生命』（the green life，他的措辞极美）里学来，不靠枯燥的铅字和平庸的版画。还有，我记得，『植物页』的一角上有一条小注——一气写就的草稿，只候展开斟酌：『要不要教印度斯坦语（Hindustani）？就毛尔维·艾哈迈德·汗（Moulvie Ahmed Khan）的事致函塔克（Tucker）。』
 
-「这些奇妙备忘录的范围之广、体察之细，我没法叫读者想象其万一。我记得自己对霍伯里说：他仿佛能同时用显微镜和望远镜。他畅快地笑了，叫我只管等他真正动起手来。「你会有你的一份，我答应你，」他又添了一句。他兴致之高，出奇而且传染。他最会讲故事；在他把新卢普顿从观念化为实体的种种畅谈里，还不时插进几段奇妙的故事，我实在没忍心记在这里。*Tu ne quaesieris*（你莫要探问）。每逢忆起霍伯里那份灼热的幸福、那股叫一两天的迟延都几乎无法忍受的神经精力，我总想起那句诗。他的头脑与十指仿佛痒得发麻，只等扑向他面前的大业。他使我想到一支浩荡的大军，只等主将的一个眼色，便以不可当之势掩杀上去。
+「这些奇妙备忘录的范围之广、体察之细，我没法叫读者想象其万一。我记得自己对霍伯里说：他仿佛能同时用显微镜和望远镜。他畅快地笑了，叫我只管等他真正动起手来。『你会有你的一份，我答应你，』他又添了一句。他兴致之高，出奇而且传染。他最会讲故事；在他把新卢普顿从观念化为实体的种种畅谈里，还不时插进几段奇妙的故事，我实在没忍心记在这里。*Tu ne quaesieris*（你莫要探问）。每逢忆起霍伯里那份灼热的幸福、那股叫一两天的迟延都几乎无法忍受的神经精力，我总想起那句诗。他的头脑与十指仿佛痒得发麻，只等扑向他面前的大业。他使我想到一支浩荡的大军，只等主将的一个眼色，便以不可当之势掩杀上去。
 
 ===Original===
 “There was not a trace of misgiving. Indeed, I should have been utterly astonished if I had seen anything of the kind. He told me, indeed, that for some time past he had suspected the existence of a sort of cabal or clique against him. ‘A. and X., B. and Y., M. and N., and, I think, Z., are in it,’ he said, naming several of the masters. ‘They are jealous, I suppose, and want to make things as difficult as they can. They are all cowards, though, and I don’t believe one of them﻿—except, perhaps, M.﻿—would fail in obedience, or rather in subservience, when it comes to the point. But I am going to make short work of the lot.’ And he told me his intention of ridding the school of these disaffected elements. ‘The Trustees will back me up, I know,’ he added, ‘but we must try to avoid all unnecessary friction’; and he explained to me a plan he had thought of for eliminating the masters in question. ‘It won’t do to have halfhearted officers on our ship,’ was the way in which he put it, and I cordially agreed with him.
@@ -1714,6 +1736,7 @@ It was a strange thing, but Ambrose Meyrick, though he was a public schoolboy of
 It is probable that all through those early years Ambrose’s father had been charming his son’s heart, drawing him forth from the gehenna-valley of this life into which he had fallen, as one draws forth a beast that has fallen into some deep and dreadful place. Various are the methods recommended. There is the way of what is called moral teaching, the way of physiology and the way of a masterly silence; but Mr. Meyrick’s was the strange way of incantation. He had, in a certain manner, drawn the boy aside from that evil traffic of the valley, from the stench of the turmoil, from the blows and the black lechery, from the ugly fight in the poisonous smoke, from all the amazing and hideous folly that practical men call life, and had set him in that endless procession that forever and forever sings its litanies in the mountains, going from height to height on its great quest. Ambrose’s soul had been caught in the sweet thickets of the woods; it had been bathed in the pure water of blessed fountains; it had knelt before the altars of the old saints, till all the earth was become a sanctuary, all life was a rite and ceremony, the end of which was the attainment of the mystic sanctity﻿—the achieving of the Graal. For this﻿—for what else?﻿—were all things made. It was this that the little bird sang of in the bush, piping a few feeble, plaintive notes of dusky evenings, as if his tiny heart were sad that it could utter nothing better than such sorry praises. This also celebrated the awe of the white morning on the hills, the breath of the woods at dawn. This was figured in the red ceremony of sunset, when flames shone over the dome of the great mountain, and roses blossomed in the far plains of the sky. This was the secret of the dark places in the heart of the woods. This the mystery of the sunlight on the height; and every little flower, every delicate fern, and every reed and rush was entrusted with the hidden declaration of this sacrament. For this end, final and perfect rites had been given to men to execute; and these were all the arts, all the far-lifted splendour of the great cathedral; all rich carven work and all glowing colours; all magical utterance of word and tones: all these things were the witnesses that consented in the One Offering, in the high service of the Graal.
 
 ===Chinese===
+
 这幻象无疑是在他痛苦窘迫、亟待救助的当口赐给他的。它再没有回来；米尼德·毛尔秀美的峰影再没有从雾里升起过。但从那一天起，桥上的这一站便每日受到祝圣。在多少邪恶与疲倦的时节，这是他恢复精神、寄托希望的地方。在这里，他可以盼望那终于必会来到的解脱与归返的时辰。在这里，他可以提醒自己：肉身的枷锁已经以一种奇妙的方式折断了；他已从地狱与死亡的下颚间得了释放。
 
 所幸，走那条路的人寥寥无几。那不过是一条伺候左近几家农庄的小道。到了十一月的一个礼拜天下午，校长的布道做完、午饭吃过，他便登上了自己那座塔，至少有两个钟头可以独自清静。
@@ -1722,7 +1745,7 @@ It is probable that all through those early years Ambrose’s father had been ch
 
 说来奇怪，安布罗斯·梅里克虽是个十五岁的公学生，却终生生活在痴迷的清白里。或许在学校里，一如在别处，那种或是快意、或是不快的开窍，只会降临在那些自己寻它的人身上；或者也可以断然说：确有一些人栖居在符咒的庇护之下，他们尽可下到幽黑的深处，重现时却光亮照人，白袍上不沾一点沥青的污渍与秽迹。因为这些人的耳朵专注在某几支不朽的歌上，听不见不谐的声音；他们的眼睛蒙着一层光，把邪景的幻象隔绝在外。在这些人的脚边有火焰环绕，能灭掉深坑里粗浊的火。
 
-想来，在那最早的年月里，一直是安布罗斯的父亲在用咒语迷住儿子的心，把他从跌入的今生这座地狱幽谷里向上牵引，如同把一头跌进幽深可怖之处的野兽往上拉。人们推荐的法子各式各样：有所谓道德训诲之道，有生理学之道，还有高明缄默之道；梅里克先生走的却是一条古怪的咒语之道。他在某种意义上把这孩子从幽谷那邪恶的营生里拉到一旁，从扰攘的秽气里、从毒打与黑黢黢的淫欲里、从毒烟中的丑恶厮斗里、从务实之士所谓的“生活”里那一切惊心而可憎的愚妄里拉了出来，把他安放在那支无始无终的行列之中——那行列在群山之间一代又一代咏唱它的连祷文，向着高处又高处攀升，走在它伟大的寻求之路上。安布罗斯的灵魂曾被擒在林间甜美的密丛里；曾被沐在蒙福泉源的洁净水里；曾跪拜在古圣徒的祭坛之前，直到整个大地成了一座圣所，整个生命成了一项礼仪与圣典，其终局便是神秘圣洁的达成——圣杯（the Graal）的成就。万物正是为此——不为这个，又为哪个？——而受造的。灌木丛里的小鸟歌唱的正是这个，在昏暗的黄昏啭出几声微弱凄楚的调子，仿佛那小小的心儿发愁，恨自己除这些可怜的颂赞之外唱不出更好的东西。山丘上白色清晨的肃穆、破晓时分树林的呼吸，颂扬的也是这个。落日的红色仪典所描画的也是这个：那时火焰闪耀在大山的圆顶上，玫瑰在遥远的天空平原里盛开。树林幽心深处的秘密是它；高处日光里的奥秘是它；每一朵小花、每一株纤柔的蕨草、每一支芦苇与灯心草，都受托怀藏着这圣事的隐秘宣告。为着这个目的，终极而圆满的礼仪已交托给人去施行；这便是一切的艺术，是那大教堂高举入云的全部荣光，是所有华美的雕琢与所有灼灼的色彩，是言词与声调的一切魔力言说：这一切都是赞同那唯一奉献（the One Offering）的见证者，都是圣杯至高事奉中的见证者。
+想来，在那最早的年月里，一直是安布罗斯的父亲在用咒语迷住儿子的心，把他从跌入的今生这座地狱幽谷里向上牵引，如同把一头跌进幽深可怖之处的野兽往上拉。人们推荐的法子各式各样：有所谓道德训诲之道，有生理学之道，还有高明缄默之道；梅里克先生走的却是一条古怪的咒语之道。他在某种意义上把这孩子从幽谷那邪恶的营生里拉到一旁，从扰攘的秽气里、从毒打与黑黢黢的淫欲里、从毒烟中的丑恶厮斗里、从务实之士所谓的「生活」里那一切惊心而可憎的愚妄里拉了出来，把他安放在那支无始无终的行列之中——那行列在群山之间一代又一代咏唱它的连祷文，向着高处又高处攀升，走在它伟大的寻求之路上。安布罗斯的灵魂曾被擒在林间甜美的密丛里；曾被沐在蒙福泉源的洁净水里；曾跪拜在古圣徒的祭坛之前，直到整个大地成了一座圣所，整个生命成了一项礼仪与圣典，其终局便是神秘圣洁的达成——圣杯（the Graal）的成就。万物正是为此——不为这个，又为哪个？——而受造的。灌木丛里的小鸟歌唱的正是这个，在昏暗的黄昏啭出几声微弱凄楚的调子，仿佛那小小的心儿发愁，恨自己除这些可怜的颂赞之外唱不出更好的东西。山丘上白色清晨的肃穆、破晓时分树林的呼吸，颂扬的也是这个。落日的红色仪典所描画的也是这个：那时火焰闪耀在大山的圆顶上，玫瑰在遥远的天空平原里盛开。树林幽心深处的秘密是它；高处日光里的奥秘是它；每一朵小花、每一株纤柔的蕨草、每一支芦苇与灯心草，都受托怀藏着这圣事的隐秘宣告。为着这个目的，终极而圆满的礼仪已交托给人去施行；这便是一切的艺术，是那大教堂高举入云的全部荣光，是所有华美的雕琢与所有灼灼的色彩，是言词与声调的一切魔力言说：这一切都是赞同那唯一奉献（the One Offering）的见证者，都是圣杯至高事奉中的见证者。
 
 ===Original===
 To this service also, together with songs and burning torches and dyed garments and the smoke of the bruised incense, were brought the incense of the bruised heart, the magic torches of virtue hidden from the world, the red dalmatics of those whose souls had been martyred, the songs of triumph and exultation chanted by them that the profane had crushed into the dust; holy wells and water-stoups were fountains of tears. So must the Mass be duly celebrated in Cor-arbennic when Cadwaladr returned, when Teilo Agyos lifted up again the Shining Cup.
@@ -1730,9 +1753,10 @@ Perhaps it was not strange that a boy who had listened to such spells as these s
 Hence it was that for him all that was beautiful and wonderful was a part of sanctity; all the glory of life was for the service of the sanctuary, and when one saw a lovely flower it was to be strewn before the altar, just as the bee was holy because by its wax the Gifts are illuminated. Where joy and delight and beauty were, there he knew by sure signs were the parts of the mystery, the glorious apparels of the heavenly vestments. If anyone had told him that the song of the nightingale was an unclean thing he would have stared in amazement, as though one had blasphemed the Sanctus. To him the red roses were as holy as the garments of the martyrs. The white lilies were pure and shining virtues; the imagery of the Song of Songs was obvious and perfect and unassailable, for in this world there was nothing common nor unclean. And even to him the great gift had been freely given.
 
 ===Chinese===
+
 在这场事奉里，同颂歌、燃着的火炬、染色的祭衣与捣烂的乳香之烟一道，还献上了被压碎的心之乳香，献上了藏着不令人见的美德那几支魔炬，献上了灵魂受过殉难之痛的那些人的红色执事袍（red dalmatics），献上了被俗人踏进尘土的人们所咏唱的凯旋与欢庆之歌；圣井与圣水盂都是泪水的泉源。当卡德瓦拉德（Cadwaladr）归返之时，当特伊洛·阿吉奥斯（Teilo Agyos）重新举起那闪耀之杯之时，科尔-阿本尼克（Cor-arbennic）的弥撒也必得如此按时合仪地举行。
 
-或许并不奇怪：听过这类咒语的孩子，对四下的愚妄之恶全不理会，对那些缺了心眼、正在“把百合踩进粪堆”的傻小子的下流行径全不理会。那些丑陋的蠢话，他一概不入于耳；他听不见，也不懂，对它们的心思，不比对他们整天絮叨不休的“溪流”呀“石场”呀“腿侧球”呀“正面球”呀之类的行话更多。即便偶尔有一句不体面的话碰巧落进他耳朵，它的重要与意义，也同那日复一日、同愿望式和过去分词、间接说法（oratio obliqua）和以*μι*结尾的希腊语动词混作一团的那套蠢行话里的随便哪一句一模一样。在他眼里，这一切同是一片虚无；他做梦也不曾想把其中任何一样，同他心目中的生活的实情连在一起。
+或许并不奇怪：听过这类咒语的孩子，对四下的愚妄之恶全不理会，对那些缺了心眼、正在「把百合踩进粪堆」的傻小子的下流行径全不理会。那些丑陋的蠢话，他一概不入于耳；他听不见，也不懂，对它们的心思，不比对他们整天絮叨不休的「溪流」呀「石场」呀「腿侧球」呀「正面球」呀之类的行话更多。即便偶尔有一句不体面的话碰巧落进他耳朵，它的重要与意义，也同那日复一日、同愿望式和过去分词、间接说法（oratio obliqua）和以*μι*结尾的希腊语动词混作一团的那套蠢行话里的随便哪一句一模一样。在他眼里，这一切同是一片虚无；他做梦也不曾想把其中任何一样，同他心目中的生活的实情连在一起。
 
 因此，在他看来，一切美丽而奇妙的东西都是神圣的一部分；生命的一切荣光都是为圣所的事奉而设的；人若望见一朵可爱的花，便该把它撒在祭坛之前，正如蜜蜂是神圣的，因为祭台的圣物凭它的蜡而得照明。哪里有喜乐、欢愉与美，哪里——他凭确凿的记号知道——便有这奥秘的组成部分，有上天衣袍的荣光衣饰。倘若有人告诉他夜莺的歌是不洁之物，他准会惊愕地瞪起眼睛，仿佛有人亵渎了《圣哉经》。在他眼里，红玫瑰同殉道者的衣袍一样神圣；白百合是纯洁闪亮的美德；《雅歌》的意象明白、圆满而无可指摘，因为在这个世界上，没有一样东西是凡俗的，也没有一样是不洁的。而那件大恩赐，甚至也白白地赐给了他。
 
@@ -1743,11 +1767,12 @@ He remembered an old tale which his father was fond of telling him﻿—the stor
 Ambrose had heard the song from the faery regions. He had heard it in swift whispers at his ear, in sighs upon his breast, in the breath of kisses on his lips. Never was he numbered amongst the despisers of Eos.
 
 ===Chinese===
-于是他就这样立在那座桥边——那桥横跨卢普顿通往伯明翰的米德兰铁路——裹在自己的沉思与狂喜里。他背后是卢普顿的种种可憎之物：为守安息日而淡淡地喷着黑烟的烟囱；工人们的红砖街巷一线一线推进丑陋的田野；烟气腾腾的陶窑，还有制靴厂那可怖的高楼。他前面绵延的，是东中部那片无法言说的风景，那风景似乎专是为英国不从国教者的安居造的：沉闷、单调、肮脏，连篱垣都裁剪得整整齐齐，树木看上去像一排排圆颅党士兵，农舍同郊外的别墅一样乏味。左近的一块田里，一位讲科学的农场主新近施了一种合宜的混合肥料，由过磷酸石灰、硝酸钠与骨粉调成。那股臭气，是化工厂的臭气，是特克塞尔干酪（Texel cheese）的臭气。另一块田正在改成果园：一排排阴沉的小苹果树，彼此隔着严格合乎数学的间距栽种，苹果树中间挖了一个个阴森的小坟坑，预备安放醋栗丛。农场主指望在这些行列之间种土豆，所以土地已经彻底深翻过了。看去湿潮潮的，叫人难受。右边，安布罗斯能望见一条任性蜿蜒的小溪的改造工程进行得如何了。它原先出出入入，绕得又浪费又荒唐，两岸长满了虬曲的树丛、灌木与疯长的水草；夏天那里有极好看的红玫瑰。如今这一切都要归整了：溪水先被截成一条笔直的沟渠，两岸光秃秃的；随后玫瑰丛、赤杨、柳树等等都被连根刨起，多少“宝贵的”土地就这样“收复”了。原先从铁路线左边望得见的那座老谷仓，一年多以前就拆掉了。它大概造于十七世纪：屋脊舒坦地低昂起伏，红瓦的颜色里含着太阳的光辉，半木构的墙上也还不缺倾颓的斜撑。那是一间破旧的老棚屋；如今原址上立着一座波纹铁皮顶的漂亮建筑。
 
-再往外，便是地平线那道灰色的狱墙了；但安布罗斯不再用旧日那双黯淡无望的眼睛去望它。他的书里有一部《日课经》（Breviary），他想起其中的话：*Anima mea erepta est sicut passer de laqueo venantium*——“我的灵魂得脱，如雀鸟脱离捕鸟人的罗网”；他知道到了好时节，他的身体也会一样脱出。流亡终会完结。
+于是他就这样立在那座桥边——那桥横跨卢普顿通往伯明翰的米德兰铁路——裹在自己的沉思与狂喜里。他背后是卢普顿的种种可憎之物：为守安息日而淡淡地喷着黑烟的烟囱；工人们的红砖街巷一线一线推进丑陋的田野；烟气腾腾的陶窑，还有制靴厂那可怖的高楼。他前面绵延的，是东中部那片无法言说的风景，那风景似乎专是为英国不从国教者的安居造的：沉闷、单调、肮脏，连篱垣都裁剪得整整齐齐，树木看上去像一排排圆颅党士兵，农舍同郊外的别墅一样乏味。左近的一块田里，一位讲科学的农场主新近施了一种合宜的混合肥料，由过磷酸石灰、硝酸钠与骨粉调成。那股臭气，是化工厂的臭气，是特克塞尔干酪（Texel cheese）的臭气。另一块田正在改成果园：一排排阴沉的小苹果树，彼此隔着严格合乎数学的间距栽种，苹果树中间挖了一个个阴森的小坟坑，预备安放醋栗丛。农场主指望在这些行列之间种土豆，所以土地已经彻底深翻过了。看去湿潮潮的，叫人难受。右边，安布罗斯能望见一条任性蜿蜒的小溪的改造工程进行得如何了。它原先出出入入，绕得又浪费又荒唐，两岸长满了虬曲的树丛、灌木与疯长的水草；夏天那里有极好看的红玫瑰。如今这一切都要归整了：溪水先被截成一条笔直的沟渠，两岸光秃秃的；随后玫瑰丛、赤杨、柳树等等都被连根刨起，多少「宝贵的」土地就这样「收复」了。原先从铁路线左边望得见的那座老谷仓，一年多以前就拆掉了。它大概造于十七世纪：屋脊舒坦地低昂起伏，红瓦的颜色里含着太阳的光辉，半木构的墙上也还不缺倾颓的斜撑。那是一间破旧的老棚屋；如今原址上立着一座波纹铁皮顶的漂亮建筑。
 
-他记得父亲爱讲给他听的一个老故事——夜莺皇帝（Eos Amherawdur）的故事。故事这样开头：很久很久以前，仙灵诸邦里至大至美的宫廷，是埃奥斯皇帝的宫廷；他高踞仙族（Tylwydd Têg）诸王之上，正如罗马皇帝高踞世上诸王之首。因此，连如今被称作不列颠岛众仙民之主的格温·阿普·努德（Gwyn ap Nudd），也不过是埃奥斯的臣仆；魔法与仙乡的一切境域里，从未见过他那样的荣光。埃奥斯的宫廷设在一座大森林里，森林名叫温特伍德（Wentwood），在卡尔文特（Caerwent）与凯尔马恩（Caermaen）之间绿林的极深处——那城又称军团之城，不过也有人说，我们宁该称它为洪水之城。这里便是埃奥斯的宫殿，照罗马人的样式用最精美的石头筑成；宫里有望眼所见最辉煌的殿室，殿室多得没有尽头，因为数也数不清。宫殿的石头既然不死，便全凭皇帝的意旨摆布：他若愿意，普天下的军旅都容得进他最大的殿里；他若愿意，连一只蚂蚁也进不去，因为那殿根本无从辨认。寻常的日子，御宴摆在九座大厅里，每一座都比诺曼底人国土上的任何大厅大上九倍。司膳官考爵士（Sir Caw）主持排布御宴；你若要数点他麾下的人手——去，请数一数乌斯克河（Uske River）里的水滴。至于这座城堡的壮丽，倒不难领略：埃奥斯把黎明与日落挂满四壁；他用太阳与月亮照明；宫中有一口井，名叫海洋。他又辟了九座盘曲树枝搭成的教堂，供他听弥撒；他手下的教士在他面前唱起歌来，普天下的宝石便从土里莹莹升起，满天星斗便从天上弯下身来闪耀——那旋律的魔力便是如此。于是仙民诸境遍是大福。但埃奥斯忧愁了，因为凡人的耳朵听不见、也不懂他们歌声的魔力。那么他做了什么呢？他做的事莫过于此：他卸下自己一切的荣光，舍弃了他的王国，把自己变成一只棕色小鸟的形状，飞遍了林间，一心要教世人尝一尝仙曲的甘美。于是别的鸟儿都说：“这是个可鄙的异乡客。”鹰觉得他连当猎物都不配；渡鸦和喜鹊叫他蠢货；雉鸡问他从哪里弄来这一身丑陋的羽衣；云雀纳闷他为什么把自己藏进树林的黑暗；孔雀不许人说出他的名字。总之，从来没有谁像埃奥斯那样，被整个鸟群的大合唱鄙薄过。但有智慧的人听见了那支来自仙乡的曲子，整夜整夜在枝下谛听；不列颠岛上最初的巴德（bards），就是这些人物。
+再往外，便是地平线那道灰色的狱墙了；但安布罗斯不再用旧日那双黯淡无望的眼睛去望它。他的书里有一部《日课经》（Breviary），他想起其中的话：*Anima mea erepta est sicut passer de laqueo venantium*——「我的灵魂得脱，如雀鸟脱离捕鸟人的罗网」；他知道到了好时节，他的身体也会一样脱出。流亡终会完结。
+
+他记得父亲爱讲给他听的一个老故事——夜莺皇帝（Eos Amherawdur）的故事。故事这样开头：很久很久以前，仙灵诸邦里至大至美的宫廷，是埃奥斯皇帝的宫廷；他高踞仙族（Tylwydd Têg）诸王之上，正如罗马皇帝高踞世上诸王之首。因此，连如今被称作不列颠岛众仙民之主的格温·阿普·努德（Gwyn ap Nudd），也不过是埃奥斯的臣仆；魔法与仙乡的一切境域里，从未见过他那样的荣光。埃奥斯的宫廷设在一座大森林里，森林名叫温特伍德（Wentwood），在卡尔文特（Caerwent）与凯尔马恩（Caermaen）之间绿林的极深处——那城又称军团之城，不过也有人说，我们宁该称它为洪水之城。这里便是埃奥斯的宫殿，照罗马人的样式用最精美的石头筑成；宫里有望眼所见最辉煌的殿室，殿室多得没有尽头，因为数也数不清。宫殿的石头既然不死，便全凭皇帝的意旨摆布：他若愿意，普天下的军旅都容得进他最大的殿里；他若愿意，连一只蚂蚁也进不去，因为那殿根本无从辨认。寻常的日子，御宴摆在九座大厅里，每一座都比诺曼底人国土上的任何大厅大上九倍。司膳官考爵士（Sir Caw）主持排布御宴；你若要数点他麾下的人手——去，请数一数乌斯克河（Uske River）里的水滴。至于这座城堡的壮丽，倒不难领略：埃奥斯把黎明与日落挂满四壁；他用太阳与月亮照明；宫中有一口井，名叫海洋。他又辟了九座盘曲树枝搭成的教堂，供他听弥撒；他手下的教士在他面前唱起歌来，普天下的宝石便从土里莹莹升起，满天星斗便从天上弯下身来闪耀——那旋律的魔力便是如此。于是仙民诸境遍是大福。但埃奥斯忧愁了，因为凡人的耳朵听不见、也不懂他们歌声的魔力。那么他做了什么呢？他做的事莫过于此：他卸下自己一切的荣光，舍弃了他的王国，把自己变成一只棕色小鸟的形状，飞遍了林间，一心要教世人尝一尝仙曲的甘美。于是别的鸟儿都说：「这是个可鄙的异乡客。」鹰觉得他连当猎物都不配；渡鸦和喜鹊叫他蠢货；雉鸡问他从哪里弄来这一身丑陋的羽衣；云雀纳闷他为什么把自己藏进树林的黑暗；孔雀不许人说出他的名字。总之，从来没有谁像埃奥斯那样，被整个鸟群的大合唱鄙薄过。但有智慧的人听见了那支来自仙乡的曲子，整夜整夜在枝下谛听；不列颠岛上最初的巴德（bards），就是这些人物。
 
 安布罗斯听见过那支来自仙乡的曲子。他在耳畔疾促的低语里听过，在胸前的叹息里听过，在他唇上亲吻的气息里听过。轻蔑埃奥斯的人当中，从来没有数上过他。
 
@@ -1770,9 +1795,10 @@ In after life he often looked back upon this period when, to all appearance, Lup
 Thus it has been related that two men who had met for the first time at a certain country house-party were getting on together capitally in the evening over their whisky and soda and cigars. Each held identical views of equal violence on some important topic﻿—Home Rule or the Transvaal or Free Trade﻿—and, as the more masterful of the two asserted that hanging was too good for Blank (naming a well-known statesman), the other would reply: “I quite agree with you: hanging *is* too good for Blank.”
 
 ===Chinese===
-后来的一生里，他常常回望这段时期——从一切外表看，这正是卢普顿把他“打造成一个男子汉”的时期——并且惊异于它的离奇。在学生与教师两方看来，他是个绝对正常的学生，忙的也是旁人共有的那点兴趣。他的相貌里自然有几分相当古怪的地方；但正如大家宽厚地说的，一个人的长相由不得自己；撇开他眼里那道奇怪的闪光不论，他看上去同那六百人里的随便哪一个一样，都是地道的卢普顿人。人人都以为他是彻头彻尾地入了列了：他以最可叹服的方式吸纳着这个地方的风气，把自己的个性、见解、习惯一一调伏，使之顺服于周遭共同体的总调门——仿佛脱下自己精神的俗尘，换上弟兄会的精神罩衫。这当然是这套体制的目的之一——不如说，正是它的头号目的：把千差万别的性格铸成一个共同的模型，好叫每一座大公学都带着自己的印记，在学生离开学校多年之后，人们仍能一眼从成年人身上认出它来。于是，在遥远的地方，在印度与埃及，在加拿大与新西兰，人们认得出伊顿人的爽利机敏、哈罗人的雍容礼数、拉格比人的深重严肃；而卢普顿的调子，或许可以名之曰“定论”。卢普顿的老学生讨论一个问题，同教皇一样是不肯费那个事的；他的谈话是一连串不容修正的信条；那个好挑剔的人，只要对其中任何一条略表疑问，立刻就会被让得清清楚楚地明白：自己是个下等坯子，是个外人。
 
-据传，有两个人在某次乡间宅邸的聚会上初次相识，晚间就着威士忌苏打与雪茄，处得极其投机。两人在某个重大问题上——爱尔兰自治、德兰士瓦或是自由贸易——抱着同样激烈、而且一模一样的见解；当两人当中较强横的那位断言，绞刑对某某（Blank，指一位著名政治家）都算太客气时，另一位便应声道：“我完全同意你的话：绞刑对某某实在太客气了。”
+后来的一生里，他常常回望这段时期——从一切外表看，这正是卢普顿把他「打造成一个男子汉」的时期——并且惊异于它的离奇。在学生与教师两方看来，他是个绝对正常的学生，忙的也是旁人共有的那点兴趣。他的相貌里自然有几分相当古怪的地方；但正如大家宽厚地说的，一个人的长相由不得自己；撇开他眼里那道奇怪的闪光不论，他看上去同那六百人里的随便哪一个一样，都是地道的卢普顿人。人人都以为他是彻头彻尾地入了列了：他以最可叹服的方式吸纳着这个地方的风气，把自己的个性、见解、习惯一一调伏，使之顺服于周遭共同体的总调门——仿佛脱下自己精神的俗尘，换上弟兄会的精神罩衫。这当然是这套体制的目的之一——不如说，正是它的头号目的：把千差万别的性格铸成一个共同的模型，好叫每一座大公学都带着自己的印记，在学生离开学校多年之后，人们仍能一眼从成年人身上认出它来。于是，在遥远的地方，在印度与埃及，在加拿大与新西兰，人们认得出伊顿人的爽利机敏、哈罗人的雍容礼数、拉格比人的深重严肃；而卢普顿的调子，或许可以名之曰「定论」。卢普顿的老学生讨论一个问题，同教皇一样是不肯费那个事的；他的谈话是一连串不容修正的信条；那个好挑剔的人，只要对其中任何一条略表疑问，立刻就会被让得清清楚楚地明白：自己是个下等坯子，是个外人。
+
+据传，有两个人在某次乡间宅邸的聚会上初次相识，晚间就着威士忌苏打与雪茄，处得极其投机。两人在某个重大问题上——爱尔兰自治、德兰士瓦或是自由贸易——抱着同样激烈、而且一模一样的见解；当两人当中较强横的那位断言，绞刑对某某（Blank，指一位著名政治家）都算太客气时，另一位便应声道：「我完全同意你的话：绞刑对某某实在太客气了。」
 
 ===Original===
 “He ought to be burned alive,” said the one.
@@ -1782,15 +1808,16 @@ Thus it has been related that two men who had met for the first time at a certai
 This was splendid, and each thought the other a charming companion. Unfortunately, however, the conversation, by some caprice, veered from the iniquities of Blank and glanced aside to cookery﻿—possibly by the track of Irish stew, used metaphorically to express the disastrous and iniquitous policy of the great statesman with regard to Ireland. But, as it happened, there was not the same coincidence on the question of cookery as there had been on the question of Blank. The masterful man said:
 
 ===Chinese===
-“把他活活烧死才解气，”这一位说。
 
-“正是这个意思：该把他绑在火刑柱上烧，”另一位回答。
+「把他活活烧死才解气，」这一位说。
 
-“瞧瞧他对待某甲（Dash）的那副样子！他是个懦夫，是个该死的恶棍！”
+「正是这个意思：该把他绑在火刑柱上烧，」另一位回答。
 
-“千真万确。他是个该死的、天打雷劈的恶棍！”
+「瞧瞧他对待某甲（Dash）的那副样子！他是个懦夫，是个该死的恶棍！」
 
-这真是妙极了，于是各自都把对方看作十分可心的伴侣。然而不巧，谈话不知怎么一时兴起，从某某的种种罪孽转开了，斜斜地滑到烹调上去——兴许是循着“爱尔兰炖肉”的轨迹：那个词常被用作比喻，形容那位大政治家对爱尔兰的灾难性、不义的方针。但偏偏，在烹调的问题上，两人不像在某某的问题上那样声气相投。较强横的那位说：
+「千真万确。他是个该死的、天打雷劈的恶棍！」
+
+这真是妙极了，于是各自都把对方看作十分可心的伴侣。然而不巧，谈话不知怎么一时兴起，从某某的种种罪孽转开了，斜斜地滑到烹调上去——兴许是循着「爱尔兰炖肉」的轨迹：那个词常被用作比喻，形容那位大政治家对爱尔兰的灾难性、不义的方针。但偏偏，在烹调的问题上，两人不像在某某的问题上那样声气相投。较强横的那位说：
 
 ===Original===
 “No cookery like English. No other race in the world can cook as we do. Look at French cookery﻿—a lot of filthy, greasy messes.”
@@ -1800,13 +1827,14 @@ The other man began then to talk of the simple but excellent meals he had relish
 Mulock gazed. The other men held their breath for a moment as the full force of the situation dawned on them, and then a wild scream of laughter shrilled from their throats. Yells and roars of mirth resounded in the room. Their delight was insatiable. It died for a moment for lack of breath, and then burst out anew in still louder, more uproarious clamour, till old Sir Henry Rawnsley, who was fat and short, could do nothing but choke and gasp and crow out a sound something between a wheeze and a chuckle. Mulock left the room immediately, and the house the next morning. He made some excuse to his host, but he told enquiring friends that, personally, he disliked bounders.
 
 ===Chinese===
-“天下的烹调，数不着英国之外的。世上没有哪个民族做菜做得过我们。看看法国菜吧——一堆又一堆肮脏油腻的烂糊。”
 
-这一回，另一位没有像先前那样干脆而坚定地随声附和，却说道：“在法国待过很久？住过些日子？”
+「天下的烹调，数不着英国之外的。世上没有哪个民族做菜做得过我们。看看法国菜吧——一堆又一堆肮脏油腻的烂糊。」
 
-“那个可恶的国家我连脚都没踏进去过！不喜欢他们的那套门道，也不爱拿泡在油里的蜗牛和青蛙当饭吃。”
+这一回，另一位没有像先前那样干脆而坚定地随声附和，却说道：「在法国待过很久？住过些日子？」
 
-另一位于是讲起他在法国吃惯的那些简朴而精美的饭食——鲜美的砂锅面包皮炖肉（croûte-au-pot）、白煮牛肉（bouilli）——加一两根酸黄瓜调味便是上好的吃食；柔滑如绒的原汁菠菜（épinards au jus）、一只烤松鸡、一盘生菜沙拉、一小块洛克福干酪（Roquefort）和一挂葡萄。可他刚一提到那道汤，较强横的那位便把转椅一旋，让人们饱览了他那结实匀称的身段的一个好视角——从背后看去。他一言不发——他只是拿起报纸，接着抽烟。其余的人惊愕地瞪着眼：那位法国烹调的鉴赏家面有愠色。但主人——一位目光锐利、蓄着白髭的老先生——转向那位青蛙、蜗牛与油腻之敌，十分干脆地说：“我说，穆洛克（Mulock），我从前可不知道你也念过卢普顿。”
+「那个可恶的国家我连脚都没踏进去过！不喜欢他们的那套门道，也不爱拿泡在油里的蜗牛和青蛙当饭吃。」
+
+另一位于是讲起他在法国吃惯的那些简朴而精美的饭食——鲜美的砂锅面包皮炖肉（croûte-au-pot）、白煮牛肉（bouilli）——加一两根酸黄瓜调味便是上好的吃食；柔滑如绒的原汁菠菜（épinards au jus）、一只烤松鸡、一盘生菜沙拉、一小块洛克福干酪（Roquefort）和一挂葡萄。可他刚一提到那道汤，较强横的那位便把转椅一旋，让人们饱览了他那结实匀称的身段的一个好视角——从背后看去。他一言不发——他只是拿起报纸，接着抽烟。其余的人惊愕地瞪着眼：那位法国烹调的鉴赏家面有愠色。但主人——一位目光锐利、蓄着白髭的老先生——转向那位青蛙、蜗牛与油腻之敌，十分干脆地说：「我说，穆洛克（Mulock），我从前可不知道你也念过卢普顿。」
 
 穆洛克直瞪瞪地呆住了。其余的人先是一齐屏住气，待到那局面的全部分量在心头豁然显形，喉咙里便迸出一阵野性的尖笑。欢闹的喊叫与轰笑在屋里回荡。他们的快活没有个餍足：停了片刻，为了换气，随即又以更响、更沸腾的声势再度爆发，直到又矮又胖的老亨利·罗恩斯利爵士（Sir Henry Rawnsley）除了一面噎一面喘、咯咯地挤出一声介于喘息与暗笑之间的声音之外，什么也做不了。穆洛克立刻退出了那间屋子，第二天一早便离开了那座宅子。他对主人编了个托辞，可对来探问的朋友们却说：他个人嘛，顶讨厌那种不知天高地厚的粗坯。
 
@@ -1815,18 +1843,20 @@ The story, true or false, illustrates the common view of the Lupton stamp.
 “We try to teach the boys to know their own minds,” said the Headmaster, and the endeavour seems to have succeeded in most cases. And, as Horbury noted in an article he once wrote on the Public School system, every boy was expected to submit himself to the process, to form and reform himself in accordance with the tone of the school.
 
 ===Chinese===
+
 这故事不论真假，都足以说明世人对卢普顿印记的一般看法。
 
-“我们力求教学生们有自己的主见，”校长说；而这份努力，看来在多数例子里都得了成功。而且，正如霍伯里在一篇论公学体制的文章里指出的，人人都期待每个男生把自己交给这道工序，依照学校的调门来把自己塑造、再塑造。
+「我们力求教学生们有自己的主见，」校长说；而这份努力，看来在多数例子里都得了成功。而且，正如霍伯里在一篇论公学体制的文章里指出的，人人都期待每个男生把自己交给这道工序，依照学校的调门来把自己塑造、再塑造。
 
 ===Original===
 “I sometimes compare our work with that of the metal founder,” he says in the article in question. “Just as the metal comes to the foundry *rudis indigestaque moles*, a rough and formless mass, without the slightest suggestion of the shape which it must finally assume, so a boy comes to a great Public School with little or nothing about him to suggest the young man who, in eight or nine years’ time, will say goodbye to the dear old school, setting his teeth tight, restraining himself from giving up to the anguish of this last farewell. Nay, I think that ours is the harder task, for the metal that is sent to the foundry has, I presume, been freed of its impurities; we have to deal rather with the ore﻿—a mass which is not only shapeless, but contains much that is not metal at all, which must be burnt out and cast aside as useless rubbish. So the boy comes from his home, which may or may not have possessed valuable formative influences; which we often find has tended to create a spirit of individualism and assertiveness; which, in numerous cases, has left the boy under the delusion that he has come into the world to live his own life and think his own thoughts. This is the ore that we cast into our furnace. We burn out the dross and rubbish; we liquefy the stubborn and resisting metal till it can be run into the mould﻿—the mould being the whole tone and feeling of a great community. We discourage all excessive individuality; we make it quite plain to the boy that he has come to Lupton, not to live his life, not to think his thoughts, but to live *our* life, to think *our* thoughts. Very often, as I think I need scarcely say, the process is a somewhat unpleasant one, but, sooner or later, the stubbornest metal yields to the cleansing, renewing, restoring fires of discipline and public opinion, and the shapeless mass takes on the shape of the Great School. Only the other day an old pupil came to see me and confessed that, for the whole of his first year at Lupton, he had been profoundly wretched. ‘I was a dreamy young fool,’ he said. ‘My head was stuffed with all sorts of queer fancies, and I expect that if I hadn’t come to Lupton I should have turned out an absolute loafer. But I hated it badly that first year. I loathed rocker﻿—I did, really﻿—and I thought the fellows were a lot of savages. And then I seemed to go into a kind of cloud. You see, Sir, I was losing my old self and hadn’t got the new self in its place, and I couldn’t make out what was happening. And then, quite suddenly, it all came out light and clear. I saw the purpose behind it all﻿—how we were all working together, masters and boys, for the dear old school; how we were all “members one of another,” as the Doctor said in Chapel; and that I had a part in this great work, too, though I was only a kid in the Third. It was like a flash of light: one minute I was only a poor little chap that nobody cared for and who didn’t matter to anybody, and the next I saw that, in a way, I was as important as the Doctor himself﻿—I was a part of the failure or success of it all. Do you know what I did, Sir? I had a book I thought a lot of﻿—*Poems and Tales* of Edgar Allan Poe. It was my poor sister’s book; she had died a year before when she was only seventeen, and she had written my name in it when she was dying﻿—she knew I was fond of reading it. It was just the sort of thing I used to like﻿—morbid fancies and queer poems, and I was always reading it when the fellows would let me alone. But when I saw what life really was, when the meaning of it all came to me, as I said just now, I took that book and tore it to bits, and it was like tearing myself up. But I knew that writing all that stuff hadn’t done that American fellow much good, and I didn’t see what good I should get by reading it. I couldn’t make out to myself that it would fit in with the Doctor’s plans of the spirit of the school, or that I should play up at rocker any better for knowing all about the “Fall of the House of Usher,” or whatever it’s called. I knew my poor sister would understand, so I tore it up, and I’ve gone straight ahead ever since﻿—thanks to Lupton.’ *Like a refiner’s fire.* *I* remembered the dreamy, absentminded child of fifteen years before; I could scarcely believe that he stood before﻿—keen, alert, practical, living every moment of his life, a force, a power in the world, certain of successful achievement.”
 Such were the influences to which Ambrose Meyrick was being subjected, and with infinite success, as it seemed to everybody who watched him. He was regarded as a conspicuous instance of the efficacy of the system﻿—he had held out so long, refusing to absorb the “tone,” presenting an obstinate surface to the millstones which would, for his own good, have ground him to powder, not concealing very much his dislike of the place and of the people in it. And suddenly he had submitted with a good grace: it was wonderful! The masters are believed to have discussed the affair amongst themselves, and Horbury, who confessed or boasted that he had used sharp persuasion, got a good deal of kudos in consequence.
 
 ===Chinese===
-“我有时把我们的工作比作翻砂匠的活计，”他在那篇文章里说。“正如金属来到翻砂厂时，是一块 rudis indigestaque moles——粗糙无序的一团，丝毫看不出它最终必得成为的形状；同样的，一个男孩来到一所大公学，在他身上也几乎看不出丝毫影子，猜得出那个八九年之后将向亲爱的老学校告别的青年——那时他会把牙关咬紧，强自克制，不许自己向这最后一别的悲怆屈服。不，我想我们这行当还要更难些：因为送去翻砂的金属，想必是除净了杂质的；我们要对付的毋宁说是矿石——一团不但没有形状、而且含有许多根本不是金属的东西的料，那些东西必须烧掉，当废物渣滓扔开。男孩便是这样从他家里来的；他的家也许有过、也许不曾有过宝贵的陶冶之力；我们常发现，家庭往往容易养成一种个人主义的、逞能好胜的脾气；而在数不清的例子里，家庭还叫那男孩抱着一种幻念，以为自己是投生到世上来自家过日子、自家想心思的。这便是我们投进炉子去的矿石。我们把渣滓与废物烧尽；我们把那又犟又拗的金属熔成液体，直到可以浇进铸范——那铸范，便是一个伟大共同体的全部格调与情感。我们挫抑一切过分的个性；我们向男孩交代得清清楚楚：他到卢普顿来，不是来过他的日子、想他的念头的，而是来过我们的日子、想我们的念头的。这一道工序，我想几乎不必说，常常是颇不痛快的一道工序；但迟早，再犟的金属也要向纪律与舆论那净化、更新、复原的火屈服，那没有形状的一团便取得了大学校的形状。就在前几天，一位老学生来看我，自己招认，他在卢普顿的整整头一年苦得不行。‘我那时是个想入非非的小傻瓜，’他说，‘脑袋里塞满了各式各样古怪的想头；我想，若不是进了卢普顿，我准会变成一个十足的废物。可头一年我恨透了这地方。我厌恶 rocker——真的，我是真心厌恶——我觉得那帮家伙是一群野人。再往后，我仿佛走进了一团云雾里。您瞧，先生，我正在失掉旧的我，新的我又还没顶上来，我闹不清出了什么事。再往后，忽然一下子，一切都豁亮清楚了。我看见了这一切背后的用意——我们大家，老师和学生，都在为亲爱的老学校一起使劲；我们大家“互为肢体”，正如校长博士在礼拜堂里说的；我在这桩大事业里也有一份，尽管我不过是三年级里的一个小不点儿。这像一道闪电：前一分钟我还只是个没人疼、对谁也不相干的可怜的小东西；后一分钟我看见，在某种意义上，我同校长博士本人一样要紧——这一切的成败里都有我一份。先生，您猜我干了什么？我有一本看得极重的书——埃德加·爱伦·坡（Edgar Allan Poe）的《诗歌与故事》（Poems and Tales）。那是我可怜妹妹的书；她一年前去世了，死的时候才十七岁，她临终把我的名字写在书里——她知道我爱读它。那正是我从前喜欢的书——病态的玄想、古怪的诗；同学们不打搅我的时候，我总是读它。可等我看清了生活究竟是什么，等这一切的意义照我方才说的那样到了我心里，我拿起那本书，把它撕了个粉碎，那真像撕我自己一样。可我知道，写那些东西对那个美国人并没有多少好处；我也不明白读它能叫我得着什么。我对自己说不上来：这东西怎么配得上校长博士关于学校精神的一番规划，或者，把《厄舍府的倒塌》——还是叫别的什么名目——的底细摸得一清二楚，又怎么能叫我把 rocker 玩得更起劲。我知道我可怜的妹妹会体谅的，于是我把书撕了；打那以后我一直一往直前——多亏了卢普顿。’*恰如炼金者的火。*我记得十五年前那个神思恍惚的孩子；我几乎不能相信站在面前的便是他——精明、机敏、讲实际，活的每一刻都活得实在，是世上的一股力、一种权能，稳操成功之券。”
 
-安布罗斯·梅里克所受的，便是这一类的陶冶；而且在一切注视他的人看来，收效无穷无尽。他被视为这体制的功效最显赫的例证——他顶抗得那样长久，不肯吸纳那“调门”，对着那两扇本为他的好处着想、要把他磨成齑粉的磨盘，摆出一副顽硬的面孔，对那地方、对那里的人物的厌恶也几乎不加遮掩。而忽然之间，他竟体体面面地顺服了：真是奇迹！据说教师们曾彼此议论过这件事；霍伯里自认——或者不如说自夸——他用了峻厉的劝导，从此博得了不少声誉。
+「我有时把我们的工作比作翻砂匠的活计，」他在那篇文章里说。「正如金属来到翻砂厂时，是一块 rudis indigestaque moles——粗糙无序的一团，丝毫看不出它最终必得成为的形状；同样的，一个男孩来到一所大公学，在他身上也几乎看不出丝毫影子，猜得出那个八九年之后将向亲爱的老学校告别的青年——那时他会把牙关咬紧，强自克制，不许自己向这最后一别的悲怆屈服。不，我想我们这行当还要更难些：因为送去翻砂的金属，想必是除净了杂质的；我们要对付的毋宁说是矿石——一团不但没有形状、而且含有许多根本不是金属的东西的料，那些东西必须烧掉，当废物渣滓扔开。男孩便是这样从他家里来的；他的家也许有过、也许不曾有过宝贵的陶冶之力；我们常发现，家庭往往容易养成一种个人主义的、逞能好胜的脾气；而在数不清的例子里，家庭还叫那男孩抱着一种幻念，以为自己是投生到世上来自家过日子、自家想心思的。这便是我们投进炉子去的矿石。我们把渣滓与废物烧尽；我们把那又犟又拗的金属熔成液体，直到可以浇进铸范——那铸范，便是一个伟大共同体的全部格调与情感。我们挫抑一切过分的个性；我们向男孩交代得清清楚楚：他到卢普顿来，不是来过他的日子、想他的念头的，而是来过我们的日子、想我们的念头的。这一道工序，我想几乎不必说，常常是颇不痛快的一道工序；但迟早，再犟的金属也要向纪律与舆论那净化、更新、复原的火屈服，那没有形状的一团便取得了大学校的形状。就在前几天，一位老学生来看我，自己招认，他在卢普顿的整整头一年苦得不行。『我那时是个想入非非的小傻瓜，』他说，『脑袋里塞满了各式各样古怪的想头；我想，若不是进了卢普顿，我准会变成一个十足的废物。可头一年我恨透了这地方。我厌恶 rocker——真的，我是真心厌恶——我觉得那帮家伙是一群野人。再往后，我仿佛走进了一团云雾里。您瞧，先生，我正在失掉旧的我，新的我又还没顶上来，我闹不清出了什么事。再往后，忽然一下子，一切都豁亮清楚了。我看见了这一切背后的用意——我们大家，老师和学生，都在为亲爱的老学校一起使劲；我们大家『互为肢体」，正如校长博士在礼拜堂里说的；我在这桩大事业里也有一份，尽管我不过是三年级里的一个小不点儿。这像一道闪电：前一分钟我还只是个没人疼、对谁也不相干的可怜的小东西；后一分钟我看见，在某种意义上，我同校长博士本人一样要紧——这一切的成败里都有我一份。先生，您猜我干了什么？我有一本看得极重的书——埃德加·爱伦·坡（Edgar Allan Poe）的《诗歌与故事》（Poems and Tales）。那是我可怜妹妹的书；她一年前去世了，死的时候才十七岁，她临终把我的名字写在书里——她知道我爱读它。那正是我从前喜欢的书——病态的玄想、古怪的诗；同学们不打搅我的时候，我总是读它。可等我看清了生活究竟是什么，等这一切的意义照我方才说的那样到了我心里，我拿起那本书，把它撕了个粉碎，那真像撕我自己一样。可我知道，写那些东西对那个美国人并没有多少好处；我也不明白读它能叫我得着什么。我对自己说不上来：这东西怎么配得上校长博士关于学校精神的一番规划，或者，把《厄舍府的倒塌》——还是叫别的什么名目——的底细摸得一清二楚，又怎么能叫我把 rocker 玩得更起劲。我知道我可怜的妹妹会体谅的，于是我把书撕了；打那以后我一直一往直前——多亏了卢普顿。』*恰如炼金者的火。*我记得十五年前那个神思恍惚的孩子；我几乎不能相信站在面前的便是他——精明、机敏、讲实际，活的每一刻都活得实在，是世上的一股力、一种权能，稳操成功之券。」
+
+安布罗斯·梅里克所受的，便是这一类的陶冶；而且在一切注视他的人看来，收效无穷无尽。他被视为这体制的功效最显赫的例证——他顶抗得那样长久，不肯吸纳那「调门」，对着那两扇本为他的好处着想、要把他磨成齑粉的磨盘，摆出一副顽硬的面孔，对那地方、对那里的人物的厌恶也几乎不加遮掩。而忽然之间，他竟体体面面地顺服了：真是奇迹！据说教师们曾彼此议论过这件事；霍伯里自认——或者不如说自夸——他用了峻厉的劝导，从此博得了不少声誉。
 
 ### III / III
 
@@ -1836,11 +1866,12 @@ A few years ago a little book called *Half-Holidays* attracted some attention in
 “Hence one is really rather surprised when, in spite of all these unpaid assistants, who are the whole school, one is thoroughly and completely taken in. I can only remember one such case, and I am still astonished at the really infernal ability with which the boy in question lived a double life under the very eyes of the masters and six hundred other boys. N., as I shall call him, was not in my House, and I can scarcely say how I came to watch his career with so much interest; but there was certainly something about him which did interest me a good deal. It may have been his appearance: he was an odd-looking boy﻿—dark, almost swarthy, dreamy and absent in manner, and, for the first years of his school life, a quite typical loafer. Such boys, of course, are not common in a big school, but there are a few such everywhere. One never knows whether this kind will write a successful book, or paint a great picture, or go to the devil﻿—from my observation I am sorry to say that the last career is the most usual. I need scarcely say that such boys meet with but little encouragement; it is not the type which the Public School exists to foster, and the boy who abandons himself to morbid introspection is soon made to feel pretty emphatically that he is matter in the wrong place. Of course, one may be crushing genius. If this ever happened it would be very unfortunate; still, in all communities the minority must suffer for the good of the majority, and, frankly, I have always been willing to run the risk. As I have hinted, the particular sort of boy I have in my mind turns out in nine cases out of ten to be not a genius, but that much more common type﻿—a blackguard.
 
 ===Chinese===
-几年前，一本名叫《半日假》（Half-Holidays）的小书，在半教育界、半教会的圈子里引起过一些注意。书是匿名的，题着一句谦逊的题词：*Crambe bis cocta*（拉丁文，“回锅再煮的白菜”，意即陈词滥调）；但幕后的诸公认得出来，这是查尔斯·帕尔默（Charles Palmer）的手笔——他在卢普顿做了多年的教师。他署名刊行的著作里，有一部关于重音符号的实用小册子，还有一部从共和国倾覆写到罗慕路斯·奥古斯都路斯（Romulus Augustulus）为止的极好的罗马史纲要。《半日假》里载有下面这一段趣文；要把其中提到的N.认作安布罗斯·梅里克，并不需要多大眼力。
 
-“最机灵的学堂先生有时也会发现”——这段文字这样开头——“自己一直住在愚人的乐园里：他被一种沉静而执拗的精明骗过了；这种精明一旦是在一个英国学童身上施展出来，真要叫人觉得近于魔鬼。关于学童，我想，实情所知无几的人们已写下不少胡话；他们把性格的复杂、情感与抱负、以及精细入微的柔情等等，一概加在学童身上，而那些同学童的天性全然无涉。斯托基（Stalky）和他朋友们那出死猫的把戏，我完全信得过；可我承认，『英国国旗』那一桩，只叫我心里发冷、且满腹狐疑。那样精微的感应，不是学童的路数——至少不是我素来认识的学童的路数。他骨子里是个单纯的灵魂，情感全在表面；他那埋伏得最深的计谋与手段，若要侦破、要扑灭，也几乎用不着夏洛克·福尔摩斯（Sherlock Holmes）的本事。当然，关于我们英国办法——撇开学童不管、不施行法国学堂里那种无休止的监督——所取得的奇妙成功，人们也发过不少空论。实际上，英国学童时时都在监督之下：在法国学堂里，一个可怜巴巴的学监要照管一大帮学生；在英国公学里，每个男生都永远处在几百个同伴的注视之下。说真的，每个男生都是一名不领薪的『比翁』（pion，法国学堂里最低级的助教），是一只警觉永不松懈的看家狗。他本人并不晓得这一点；不必说，这样的念头离他最荒唐的想象也还远得很。他自以为——无疑也自有他的道理——自己是在维护学校的体面，在延续学校传统的遵行，在狠狠整治那些会给心爱之地带来耻辱的怠惰者与游荡鬼。这一切他无疑都绝对做得对；尽管如此，他是在不知不觉中、并且干得极漂亮地做着教师的活计。想到这一点，再想到那强制运动制度——它保证每个男生在一定的时刻一定得在一定的地点——我想人们便会看出：那句关于我们缺乏监督的话，不过是一句话罢了。人类机智所能想出的任何监督制度，论周密、论细微，都赶不上英国公学里罩着每一个学生的那种监督，从入学第一天起一直罩到底。
+几年前，一本名叫《半日假》（Half-Holidays）的小书，在半教育界、半教会的圈子里引起过一些注意。书是匿名的，题着一句谦逊的题词：*Crambe bis cocta*（拉丁文，「回锅再煮的白菜」，意即陈词滥调）；但幕后的诸公认得出来，这是查尔斯·帕尔默（Charles Palmer）的手笔——他在卢普顿做了多年的教师。他署名刊行的著作里，有一部关于重音符号的实用小册子，还有一部从共和国倾覆写到罗慕路斯·奥古斯都路斯（Romulus Augustulus）为止的极好的罗马史纲要。《半日假》里载有下面这一段趣文；要把其中提到的N.认作安布罗斯·梅里克，并不需要多大眼力。
 
-“因此，当一个人撇开这许多不领薪的助手——那便是全校——竟仍旧被骗得完完全全的时候，他真要大大地吃一惊了。这样的案子我只记得一桩；直到今天，我仍然惊异于那位学生所具有的真正的魔鬼般的才干：他竟在教师们和另外六百个男生的眼皮底下，过着一种双重的生活。N.——我且这样称呼他——不在我主管的学舍里，我几乎说不清自己怎么会怀着那么大的兴致注视他这段经历；但他身上确乎有些东西深深地引起了我的兴趣。也许是他的相貌：那是个模样古怪的孩子——深色皮肤，几乎黢黑，神态恍惚、心不在焉，在学业的头几年里是个十足典型的懒散学生。这样的孩子，在大学校里自然不多见，可哪里总有那么几个。你永远不知道这一路人将来会写出一部成功的书呢，还是画出一幅伟大的画，还是干脆下地狱去——照我观察所及，很抱歉，末一条路是最常见的。不必说，这样的孩子所能得到的鼓励少而又少；公学的存在并不是为了栽培这个类型，而那耽溺于病态内省的男孩，很快就会被叫得清清楚楚地明白：他是一块放错了地方的料。当然，压碎的也许是一个天才。倘若真有过这样的事，那自然很不幸；然而在一切共同体里，少数总得为多数的好处受苦；而且坦白说，我一向甘愿冒这个险。正如我暗示过的：我心里想着的那一类学生，十有八九到头来并不是天才，而是寻常得多的一种——无赖。
+「最机灵的学堂先生有时也会发现」——这段文字这样开头——「自己一直住在愚人的乐园里：他被一种沉静而执拗的精明骗过了；这种精明一旦是在一个英国学童身上施展出来，真要叫人觉得近于魔鬼。关于学童，我想，实情所知无几的人们已写下不少胡话；他们把性格的复杂、情感与抱负、以及精细入微的柔情等等，一概加在学童身上，而那些同学童的天性全然无涉。斯托基（Stalky）和他朋友们那出死猫的把戏，我完全信得过；可我承认，『英国国旗』那一桩，只叫我心里发冷、且满腹狐疑。那样精微的感应，不是学童的路数——至少不是我素来认识的学童的路数。他骨子里是个单纯的灵魂，情感全在表面；他那埋伏得最深的计谋与手段，若要侦破、要扑灭，也几乎用不着夏洛克·福尔摩斯（Sherlock Holmes）的本事。当然，关于我们英国办法——撇开学童不管、不施行法国学堂里那种无休止的监督——所取得的奇妙成功，人们也发过不少空论。实际上，英国学童时时都在监督之下：在法国学堂里，一个可怜巴巴的学监要照管一大帮学生；在英国公学里，每个男生都永远处在几百个同伴的注视之下。说真的，每个男生都是一名不领薪的『比翁』（pion，法国学堂里最低级的助教），是一只警觉永不松懈的看家狗。他本人并不晓得这一点；不必说，这样的念头离他最荒唐的想象也还远得很。他自以为——无疑也自有他的道理——自己是在维护学校的体面，在延续学校传统的遵行，在狠狠整治那些会给心爱之地带来耻辱的怠惰者与游荡鬼。这一切他无疑都绝对做得对；尽管如此，他是在不知不觉中、并且干得极漂亮地做着教师的活计。想到这一点，再想到那强制运动制度——它保证每个男生在一定的时刻一定得在一定的地点——我想人们便会看出：那句关于我们缺乏监督的话，不过是一句话罢了。人类机智所能想出的任何监督制度，论周密、论细微，都赶不上英国公学里罩着每一个学生的那种监督，从入学第一天起一直罩到底。
+
+『因此，当一个人撇开这许多不领薪的助手——那便是全校——竟仍旧被骗得完完全全的时候，他真要大大地吃一惊了。这样的案子我只记得一桩；直到今天，我仍然惊异于那位学生所具有的真正的魔鬼般的才干：他竟在教师们和另外六百个男生的眼皮底下，过着一种双重的生活。N.——我且这样称呼他——不在我主管的学舍里，我几乎说不清自己怎么会怀着那么大的兴致注视他这段经历；但他身上确乎有些东西深深地引起了我的兴趣。也许是他的相貌：那是个模样古怪的孩子——深色皮肤，几乎黢黑，神态恍惚、心不在焉，在学业的头几年里是个十足典型的懒散学生。这样的孩子，在大学校里自然不多见，可哪里总有那么几个。你永远不知道这一路人将来会写出一部成功的书呢，还是画出一幅伟大的画，还是干脆下地狱去——照我观察所及，很抱歉，末一条路是最常见的。不必说，这样的孩子所能得到的鼓励少而又少；公学的存在并不是为了栽培这个类型，而那耽溺于病态内省的男孩，很快就会被叫得清清楚楚地明白：他是一块放错了地方的料。当然，压碎的也许是一个天才。倘若真有过这样的事，那自然很不幸；然而在一切共同体里，少数总得为多数的好处受苦；而且坦白说，我一向甘愿冒这个险。正如我暗示过的：我心里想着的那一类学生，十有八九到头来并不是天才，而是寻常得多的一种——无赖。
 
 ===Original===
 “Well, as I say, I was curious about N. I was sorry for him, too; both his parents were dead, and he was rather in the position of the poor fellows who have no home life to look forward to when the holidays are getting near. And his obstinacy astonished me; in most cases the pressure of public opinion will bring the slackest loafer to a sense of the error of his ways before his first term is ended; but N. seemed to hold out against us all with a sort of dreamy resistance that was most exasperating. I do not think he can have had a very pleasant time. His general demeanour suggested that of a sage who has been cast on an island inhabited by a peculiarly repulsive and degraded tribe of savages, and I need scarcely say that the other boys did their best to make him realise the extreme absurdity of such behaviour. He was clever enough at his work, but it was difficult to make him play games, and impossible to make him play up. He seemed to be looking through us at something else; and neither the boys nor the masters liked being treated as unimportant illusions. And then, quite suddenly, N. altered completely. I believe his housemaster, worn out of all patience, gave him a severe thrashing; at any rate, the change was instant and marvellous.
@@ -1848,11 +1879,12 @@ A few years ago a little book called *Half-Holidays* attracted some attention in
 “He kept up this deception, for deception it was, for three or four years. He was just going up to Oxford, and the whole school was looking forward to a career which we knew would be quite exceptional in its brilliance. His scholarship papers astonished the Balliol authorities. I remember one of the Fellows writing to our Head about them in terms of the greatest enthusiasm, and we all knew that N.’s bowling would get him into the University Eleven in his first term. Cricketers have not yet forgotten a certain performance of his at the Oval, when, as a poetic journalist observed, wickets fell before him as ripe corn falls before the sickle. N. disappeared in the middle of term. The whole school was in a ferment; masters and boys looked at one another with wild faces; search parties were sent out to scour the country; the police were communicated with; on every side one heard the strangest surmises as to what had happened. The affair got into the papers; most people thought it was a case of breakdown and loss of memory from overwork and mental strain. Nothing could be heard of N., till, at the end of a fortnight, his Housemaster came into our room looking, as I thought, puzzled and frightened.
 
 ===Chinese===
-“喏，正如我说的，我对N.感到好奇，也替他难过：他父母双亡，很像那些可怜的人——假期临近的时候，他们没有什么家庭生活可盼。他的顽固叫我吃惊：大多数情形里，舆论的压力不出第一学期，就会叫最懒散的懒汉省悟自己行为的错误；可N.似乎带着一种梦游似的抵抗顶住了我们大家，那种劲头叫人恼火之极。我想他那时日子不会很痛快。他整个的举止，让人想起一位贤哲被抛到一座岛上，岛上住着一个格外可憎、堕落不堪的野蛮部族；不必说，其余的男生使出全身解数，要叫他明白这种行径是何等荒谬。他的功课足够聪明，但要他去参加运动可难了，要他打起精神干更是休想。他仿佛是透过我们在望另一样东西；男生们也好，教师们也好，都不喜欢被人当作无足轻重的幻影。然后，忽然一下子，N.整个儿变了。我想是他的学舍教师耗尽了全部的耐心，狠狠抽了他一顿；无论如何，那转变是即时的、惊人的。
 
-“我记得，就在N.转变之前几天，我们还在每周一次的教师例会上讨论过藤条的问题。我自己承认，我对这种疗法的效力是个非常半心半意的信奉者。我用的论据记不得了，但我记得我当时极倾向于赞助『反杖党』——校长戏称之名。可是几个月之后，N.的学舍教师指给我看N.在足球场上像小恶魔一般猛打猛冲，随后又眨着眼提醒我，想起我在教师会上取过的那个立场，我便除了一口承认自己错了之外，再没有别的路。藤条在这个例子里确凿证明了自己是一根魔杖：那个昔日的懒散学生经它一变，成了全校最健壮、最有生气的家伙之一。看他在运动场上，是一桩乐事；我记得他的快速投球，速度惊人，落点又刁钻得古怪。
+「喏，正如我说的，我对N.感到好奇，也替他难过：他父母双亡，很像那些可怜的人——假期临近的时候，他们没有什么家庭生活可盼。他的顽固叫我吃惊：大多数情形里，舆论的压力不出第一学期，就会叫最懒散的懒汉省悟自己行为的错误；可N.似乎带着一种梦游似的抵抗顶住了我们大家，那种劲头叫人恼火之极。我想他那时日子不会很痛快。他整个的举止，让人想起一位贤哲被抛到一座岛上，岛上住着一个格外可憎、堕落不堪的野蛮部族；不必说，其余的男生使出全身解数，要叫他明白这种行径是何等荒谬。他的功课足够聪明，但要他去参加运动可难了，要他打起精神干更是休想。他仿佛是透过我们在望另一样东西；男生们也好，教师们也好，都不喜欢被人当作无足轻重的幻影。然后，忽然一下子，N.整个儿变了。我想是他的学舍教师耗尽了全部的耐心，狠狠抽了他一顿；无论如何，那转变是即时的、惊人的。
 
-“他一直把这场戏演下去——因为那是一场戏——演了三四年。他眼看就要升入牛津，全校都在盼望一段前程，我们知道那前程必将灿烂得不同凡响。他申请奖学金的试卷叫巴利奥尔（Balliol）的当权者们惊倒了。我记得该院的一位评议员为此写信给我们校长，措辞热情之至；我们也全都知道，N.的投球头一个学期就会把他送进大学十一人队。板球手们至今还没有忘记他在椭圆球场（the Oval）的一番表演：如一位富于诗意的记者所描写的，三柱门在他面前纷纷倒下，仿佛熟透的谷物倒在镰刀之下。可N.在学期中间失踪了。全校霎时鼎沸：教师与学生你看我、我看你，脸色都变了；搜查队被派出去遍索四野；警方也通知到了；四面八方都听得见人们对这场变故的最古怪的揣测。事情登了报；多数人以为那是用功过度、精神劳损导致的昏溃与失忆。N.一点音信也无，直到两星期之末，他的学舍教师走进我们的屋子——照我看，脸上又是惶惑，又是惊惧。
+『我记得，就在N.转变之前几天，我们还在每周一次的教师例会上讨论过藤条的问题。我自己承认，我对这种疗法的效力是个非常半心半意的信奉者。我用的论据记不得了，但我记得我当时极倾向于赞助『反杖党』——校长戏称之名。可是几个月之后，N.的学舍教师指给我看N.在足球场上像小恶魔一般猛打猛冲，随后又眨着眼提醒我，想起我在教师会上取过的那个立场，我便除了一口承认自己错了之外，再没有别的路。藤条在这个例子里确凿证明了自己是一根魔杖：那个昔日的懒散学生经它一变，成了全校最健壮、最有生气的家伙之一。看他在运动场上，是一桩乐事；我记得他的快速投球，速度惊人，落点又刁钻得古怪。
+
+『他一直把这场戏演下去——因为那是一场戏——演了三四年。他眼看就要升入牛津，全校都在盼望一段前程，我们知道那前程必将灿烂得不同凡响。他申请奖学金的试卷叫贝利奥尔（Balliol）的当权者们惊倒了。我记得该院的一位评议员为此写信给我们校长，措辞热情之至；我们也全都知道，N.的投球头一个学期就会把他送进大学十一人队。板球手们至今还没有忘记他在椭圆球场（the Oval）的一番表演：如一位富于诗意的记者所描写的，三柱门在他面前纷纷倒下，仿佛熟透的谷物倒在镰刀之下。可N.在学期中间失踪了。全校霎时鼎沸：教师与学生你看我、我看你，脸色都变了；搜查队被派出去遍索四野；警方也通知到了；四面八方都听得见人们对这场变故的最古怪的揣测。事情登了报；多数人以为那是用功过度、精神劳损导致的昏溃与失忆。N.一点音信也无，直到两星期之末，他的学舍教师走进我们的屋子——照我看，脸上又是惶惑，又是惊惧。
 
 ===Original===
 “ ‘I don’t understand,’ he said. ‘I’ve had this by the second post. It’s in N.’s handwriting. I can’t make head or tail of it. It’s some sort of French, I suppose.’
@@ -1860,17 +1892,19 @@ A few years ago a little book called *Half-Holidays* attracted some attention in
 “It was written in the manner and in the language of Rabelais. It was quite diabolically clever, and beyond all question the filthiest thing I have ever read. The writer had really exceeded his master in obscenity, impossible as that might seem: the purport of it all was a kind of nightmare vision of the school, the masters and the boys. Everybody and everything were distorted in the most horrible manner, seen, we might say, through an abominable glass, and yet every feature was easily recognisable; it reminded me of Swift’s disgusting description of the Yahoos, over which one may shudder and grow sick, but which one cannot affect to misunderstand. There was a fantastic episode which I remember especially. One of us, an ambitious man, who for some reason or other had become unpopular with a few of his colleagues, was described as endeavouring to climb the school clock-tower, on the top of which a certain object was said to be placed. The object was defended, so the writer affirmed, by ‘the Dark Birds of Night,’ who resisted the master’s approach in all possible and impossible manners. Even to indicate the way in which this extraordinary theme was treated would be utterly out of the question; but I shall never forget the description of the master’s face, turned up towards the object of his quest, as he painfully climbed the wall. I have never read even in the most filthy pages of Rabelais, or in the savagest passages of Swift, anything which approached the revolting cruelty of those few lines. They were compounded of hellfire and the Cloaca Maxima.
 
 ===Chinese===
-“‘我不明白，’他说。‘这是第二班邮件送来的。是N.的手笔。我摸不着头脑。大概是什么法文。’
 
-“他递过来一张纸，写得密密麻麻，是N.那手精美而古怪的书法——那笔迹总叫我隐约想起某种东方文字。稿子在教师们手里传阅，人人摇头；有一位提议去请法语教师。可是巧了，我自己对古法语也算略通门径，居然把N.寄给他老师的那份文件的端倪看出来了。
+「『我不明白，』他说。『这是第二班邮件送来的。是N.的手笔。我摸不着头脑。大概是什么法文。』
 
-“那是照拉伯雷（Rabelais）的路数、用拉伯雷的语言写的。写得聪明绝顶，聪明得近于魔鬼，而且无可置疑，是我平生读过的最污秽的东西。说来似乎不可能，执笔的人当真在猥亵上超过了他那位宗师：全文的要旨，是对学校、对教师、对男生们的一场梦魇式的观照。人人、事事都被以最骇人的方式扭曲了——不妨说，是隔着一面可憎的镜子照见的——然而每一处特征都一目了然；这使我想起斯威夫特对耶胡（Yahoos）那种叫人恶心的描写：读它的人尽可以战栗、尽可以恶心，却装不出看不懂。其中有一段奇幻的插曲，我记得尤其真切。我们中间有位野心勃勃的人物，不知为了什么缘故在几位同僚那里失了人缘，文中写他竭力攀爬学校的钟楼，据说楼顶上供着一件某物。写的人声称，那件东西由‘黑夜的暗鸟’看守，它们用一切可能的与不可能的手段抗拒那位先生的接近。这个奇绝的题目究竟是怎样一个写法，连稍微示意一下也万万不能；但我永远忘不了那位先生的面孔——他痛苦地攀着墙，脸仰向他寻求的那件东西。即便在最龌龊的拉伯雷篇章里、在斯威夫特最野蛮的段落里，我也不曾读到过任何接近那几行文字的可怖残忍的东西。那几行是地狱之火同马克西姆下水道（Cloaca Maxima）合成的东西。
+『他递过来一张纸，写得密密麻麻，是N.那手精美而古怪的书法——那笔迹总叫我隐约想起某种东方文字。稿子在教师们手里传阅，人人摇头；有一位提议去请法语教师。可是巧了，我自己对古法语也算略通门径，居然把N.寄给他老师的那份文件的端倪看出来了。
+
+『那是照拉伯雷（Rabelais）的路数、用拉伯雷的语言写的。写得聪明绝顶，聪明得近于魔鬼，而且无可置疑，是我平生读过的最污秽的东西。说来似乎不可能，执笔的人当真在猥亵上超过了他那位宗师：全文的要旨，是对学校、对教师、对男生们的一场梦魇式的观照。人人、事事都被以最骇人的方式扭曲了——不妨说，是隔着一面可憎的镜子照见的——然而每一处特征都一目了然；这使我想起斯威夫特对耶胡（Yahoos）那种叫人恶心的描写：读它的人尽可以战栗、尽可以恶心，却装不出看不懂。其中有一段奇幻的插曲，我记得尤其真切。我们中间有位野心勃勃的人物，不知为了什么缘故在几位同僚那里失了人缘，文中写他竭力攀爬学校的钟楼，据说楼顶上供着一件某物。写的人声称，那件东西由『黑夜的暗鸟』看守，它们用一切可能的与不可能的手段抗拒那位先生的接近。这个奇绝的题目究竟是怎样一个写法，连稍微示意一下也万万不能；但我永远忘不了那位先生的面孔——他痛苦地攀着墙，脸仰向他寻求的那件东西。即便在最龌龊的拉伯雷篇章里、在斯威夫特最野蛮的段落里，我也不曾读到过任何接近那几行文字的可怖残忍的东西。那几行是地狱之火同马克西姆下水道（Cloaca Maxima）合成的东西。
 
 ===Original===
 “I read out and translated a few of the least abominable sentences. I can hardly say whether the feeling of disgust or that of bewilderment predominated amongst us. One of my colleagues stopped me and said they had heard enough; we stared at one another in silence. The astounding ability, ferocity and obscenity of the whole thing left us quite dumbfounded, and I remember saying that if a volcano were suddenly to belch forth volumes of flame and filth in the middle of the playing fields I should scarcely be more astonished. And all this was the work of N., whose brilliant abilities in games and in the schools were to have been worth many thousands a year to X., as one of us put it! This was the boy that for the last four years we had considered as a great example of the formative influences of the school! This was the N. who we thought would have died for the honour of the school, who spoke as if he could never do enough to repay what X. had done for him! As I say, we looked at one another with faces of blank amazement and horror. At last somebody said that N. must have gone mad, and we tried to believe that it was so, for madness, awful calamity as it is, would be more endurable than sanity under such circumstances as these. I need scarcely say that this charitable hypothesis turned out to be quite unfounded: N. was perfectly sane; he was simply revenging himself for the suppression of his true feelings for the four last years of his school life. The ‘conversion’ on which we prided ourselves had been an utter sham; the whole of his life had been an elaborately organised hypocrisy maintained with unfailing and unflinching skill term after term and year after year. One cannot help wondering when one considers the inner life of this unhappy fellow. Every morning, I suppose, he woke up with curses in his soul; he smiled at us all and joined in the games with black rage devouring him. So far as one can say, he was quite sincere in his concealed opinions at all events. The hatred, loathing and contempt of the whole system of the place displayed in that extraordinary and terrible document struck me as quite genuine; and while I was reading it I could not help thinking of his eager, enthusiastic face as he joined with a will in the school songs; he seemed to inspire all the boys about him with something of his own energy and devotion. The apparition was a shocking one; I felt that for a moment I had caught a glimpse of a region that was very like hell itself.
 
 ===Chinese===
-“我把其中最不惹人作呕的几句念出来，又作了翻译。我们中间，究竟是憎厌之感占上风，还是惶惑之感占上风，我简直说不清。有一位同事止住了我，说他们已经听得够了；我们面面相觑，默然无言。整篇东西那惊人的才具、那凶悍、那秽亵，把我们震得完全哑了口；我记得自己还说过，倘若操场中央忽然喷出一座火山，吐出成团的火焰与粪秽，我的惊愕至多也不过如此。而这一切竟是N.的手笔——照我们当中一位的说法，他在运动场上、在考场上的辉煌才具，本可以一年给X.值上好几千镑！这便是四年以来我们看作学校陶冶之力的一大范例的那个学生！这便是我们以为为了学校荣誉赴死也甘心的那位N.！这人说起话来，仿佛X.为他所做的一切，他永远报答不完！我说过，我们彼此相望，脸上是茫然的惊愕与恐怖。最后有人说，N.一定是疯了；我们也竭力想信是这样，因为疯癫虽是天大的惨祸，在这样的境况之下，总比神志清醒要忍受得容易些。不必说，这个仁厚的假说后来证明全无根据：N.神智清明得很；他不过是在向人报复——报复他们压制了他真性情的最后四年学舍生活。我们引以为豪的那次‘转变’原来是十足的赝品；他的全部生活，是一部组织得精严的伪善，一个学期又一个学期、一年又一年，以从未失手、从未退缩的技巧维持了下来。想到这位不幸家伙的内心生活，人不能不暗自惊心。我猜想，他每天早晨醒来，灵魂里都揣着咒诅；他对我们人人微笑，兴致勃勃地加入游戏，而黑色的暴怒正在里面把他咬啮。至少就所能判断的而言，他隐藏起来的见解，无论如何是完全真诚的。那份奇绝而可怖的文件里对学校整个体制的仇恨、憎恶与轻蔑，在我读来是全然真的；我读它的时候，不由得想起他随众唱校园歌曲时那副热切而振奋的面孔——他仿佛把自己的一部分活力与热忱，吹进了身边的每一个男生。那显形是骇人的；我觉得自己有一刹那窥见了那么一片地域，同地狱本身像得出奇。
+
+「我把其中最不惹人作呕的几句念出来，又作了翻译。我们中间，究竟是憎厌之感占上风，还是惶惑之感占上风，我简直说不清。有一位同事止住了我，说他们已经听得够了；我们面面相觑，默然无言。整篇东西那惊人的才具、那凶悍、那秽亵，把我们震得完全哑了口；我记得自己还说过，倘若操场中央忽然喷出一座火山，吐出成团的火焰与粪秽，我的惊愕至多也不过如此。而这一切竟是N.的手笔——照我们当中一位的说法，他在运动场上、在考场上的辉煌才具，本可以一年给X.值上好几千镑！这便是四年以来我们看作学校陶冶之力的一大范例的那个学生！这便是我们以为为了学校荣誉赴死也甘心的那位N.！这人说起话来，仿佛X.为他所做的一切，他永远报答不完！我说过，我们彼此相望，脸上是茫然的惊愕与恐怖。最后有人说，N.一定是疯了；我们也竭力想信是这样，因为疯癫虽是天大的惨祸，在这样的境况之下，总比神志清醒要忍受得容易些。不必说，这个仁厚的假说后来证明全无根据：N.神智清明得很；他不过是在向人报复——报复他们压制了他真性情的最后四年学舍生活。我们引以为豪的那次『转变』原来是十足的赝品；他的全部生活，是一部组织得精严的伪善，一个学期又一个学期、一年又一年，以从未失手、从未退缩的技巧维持了下来。想到这位不幸家伙的内心生活，人不能不暗自惊心。我猜想，他每天早晨醒来，灵魂里都揣着咒诅；他对我们人人微笑，兴致勃勃地加入游戏，而黑色的暴怒正在里面把他咬啮。至少就所能判断的而言，他隐藏起来的见解，无论如何是完全真诚的。那份奇绝而可怖的文件里对学校整个体制的仇恨、憎恶与轻蔑，在我读来是全然真的；我读它的时候，不由得想起他随众唱校园歌曲时那副热切而振奋的面孔——他仿佛把自己的一部分活力与热忱，吹进了身边的每一个男生。那显形是骇人的；我觉得自己有一刹那窥见了那么一片地域，同地狱本身像得出奇。
 
 ===Original===
 “I remember that the French master contributed a characteristic touch of his own. Of course, the Headmaster had to be told of the matter, and it was arranged that M. and myself should collaborate in the unpleasant task of making a translation. M. read the horrible stuff through with an expression on his face that, to my astonishment, bordered on admiration, and when he laid down the paper he said:
@@ -1878,20 +1912,22 @@ A few years ago a little book called *Half-Holidays* attracted some attention in
 “I really think that to the Frenchman the terrible moral aspect of the case was either entirely negligible or absolutely nonexistent; he simply looked on N.’s detestable and filthy performance as a little masterpiece in a particular literary genre. Heaven knows! One does not want to be a Pharisee; but as I saw M. grinning appreciatively over this dung-heap I could not help feeling that the collapse of France before Germany offered no insoluble problem to the historian.
 
 ===Chinese===
-“我还记得，法语教师在此事上也添了他本人颇有特色的一笔。校长自然非被告知不可；于是说定由M.先生同我二人合力来担翻译这份不讨好的差事。M.把那可怕的东西从头到尾读了一遍，脸上的神情，叫我大吃一惊的是，竟近乎赞赏；他放下那张纸时说道：
 
-“‘*Eh bien: Maître François est encore en vie, évidemment. C'est le vrai renouveau de la Renaissance; de la Renaissance en très mauvaise humeur, si vous voulez, mais de la Renaissance tout-de-même. Si, si; c'est de la crû véritable, je vous assure. Mais, notre bon N. est un Rabelais qui a habité une terre affreusement sèche.*’（法语大意：好嘛：弗朗索瓦师父显然还活在世上。这是文艺复兴真正的复兴；是脾气坏到极点的文艺复兴——您硬要这么说也随您——但终究还是文艺复兴。是的，是的；这是道地的正牌陈酿，我向您担保。只可惜，我们好心的N.，是一位住在一片旱得怕人的土地上的拉伯雷。）
+「我还记得，法语教师在此事上也添了他本人颇有特色的一笔。校长自然非被告知不可；于是说定由M.先生同我二人合力来担翻译这份不讨好的差事。M.把那可怕的东西从头到尾读了一遍，脸上的神情，叫我大吃一惊的是，竟近乎赞赏；他放下那张纸时说道：
 
-“我着实相信，在这位法国人眼里，此事可怕的道德方面，或是全然可以忽略，或是根本就不存在；他不过把N.那可憎而污秽的行文看作一种特定文学门类里的一件小小的杰作。天晓得！人本不愿做法利赛人；可是，眼见M.对着这堆粪丘咧着嘴咂味，我不由得感到：法国在德国面前的崩溃，摆在史家面前实在算不得一道解不开的难题。
+『『*Eh bien: Maître François est encore en vie, évidemment. C'est le vrai renouveau de la Renaissance; de la Renaissance en très mauvaise humeur, si vous voulez, mais de la Renaissance tout-de-même. Si, si; c'est de la crû véritable, je vous assure. Mais, notre bon N. est un Rabelais qui a habité une terre affreusement sèche.*』（法语大意：好嘛：弗朗索瓦师父显然还活在世上。这是文艺复兴真正的复兴；是脾气坏到极点的文艺复兴——您硬要这么说也随您——但终究还是文艺复兴。是的，是的；这是道地的正牌陈酿，我向您担保。只可惜，我们好心的N.，是一位住在一片旱得怕人的土地上的拉伯雷。）
+
+『我着实相信，在这位法国人眼里，此事可怕的道德方面，或是全然可以忽略，或是根本就不存在；他不过把N.那可憎而污秽的行文看作一种特定文学门类里的一件小小的杰作。天晓得！人本不愿做法利赛人；可是，眼见M.对着这堆粪丘咧着嘴咂味，我不由得感到：法国在德国面前的崩溃，摆在史家面前实在算不得一道解不开的难题。
 
 ===Original===
 “There is little more to be said as to this extraordinary and most unpleasant affair. It was all hushed up as much as possible. No further attempts to discover N.’s whereabouts were made. It was some months before we heard by indirect means that the wretched fellow had abandoned the Balliol Scholarship and the most brilliant prospects in life to attach himself to a company of greasy barnstormers﻿—or ‘Dramatic Artists,’ as I suppose they would be called nowadays. I believe that his subsequent career has been of a piece with these beginnings; but of that I desire to say nothing.”
 The passage has been quoted merely in evidence of the great success with which Ambrose Meyrick adapted himself to his environment at Lupton. Palmer, the writer, who was a very well-meaning though intensely stupid person, has told the bare facts as he saw them accurately enough; it need not be said that his inferences and deductions from the facts are invariably ridiculous. He was a well-educated man; but in his heart of hearts he thought that Rabelais, *Maria Monk*, *Gay Life in Paris* and *La Terre* all came to much the same thing.
 
 ===Chinese===
-“至于这桩离奇而最不愉快的公案，此外没有多少可说的了。事情被尽一切可能地掩住了。查访N.下落的进一步的尝试，一次也没有再做。过了好几个月，我们才从间接的途径听说：那可怜的家伙放弃了巴利奥尔的奖学金、放弃了人世间最灿烂的前程，投到一伙油腻腻的跑码头戏班里去了——或者，照如今的叫法，该称『戏剧艺术家』了吧。我相信他后来的行止，与这开端如出一辙；但关于这一点，我一个字也不想说。”
 
-执笔者帕尔默是个用心极好而识见极陋的人，他照自己眼见的情形把那些干巴巴的事实讲得够准确的了；至于他从事实推演出的结论一概荒谬，那自不必说。他是个受过良好教育的人；但在他心底的最深处，他认为拉伯雷、《玛丽亚·蒙克》（Maria Monk）、《巴黎艳史》（Gay Life in Paris）和《土地》（La Terre）归根结底都是一路货色。
+「至于这桩离奇而最不愉快的公案，此外没有多少可说的了。事情被尽一切可能地掩住了。查访N.下落的进一步的尝试，一次也没有再做。过了好几个月，我们才从间接的途径听说：那可怜的家伙放弃了贝利奥尔的奖学金、放弃了人世间最灿烂的前程，投到一伙油腻腻的跑码头戏班里去了——或者，照如今的叫法，该称『戏剧艺术家』了吧。我相信他后来的行止，与这开端如出一辙；但关于这一点，我一个字也不想说。」
+
+引录上面这段文字，只是为了证明安布罗斯·梅里克在卢普顿适应环境取得了何等巨大的成功。执笔者帕尔默是个用心极好而识见极陋的人，他照自己眼见的情形把那些干巴巴的事实讲得够准确的了；至于他从事实推演出的结论一概荒谬，那自不必说。他是个受过良好教育的人；但在他心底的最深处，他认为拉伯雷、《玛丽亚·蒙克》（Maria Monk）、《巴黎艳史》（Gay Life in Paris）和《土地》（La Terre）归根结底都是一路货色。
 
 ### IV / IV
 
@@ -1902,13 +1938,14 @@ In an old notebook kept by Ambrose Meyrick in those long-past days there are som
 “I knew a pool in an old, old grey wood a few miles from the Wern. I called it the grey wood because the trees were ancient oaks that they say must have grown there for a thousand years, and they have grown bare and terrible. Most of them are all hollow inside and some have only a few boughs left, and every year, they say, one leaf less grows on every bough. In the books they are called the Foresters’ Oaks. If you stay under them you feel as if the old times must have come again. Among these trees there was a great yew, far older than the oaks, and beneath it a dark and shadowy pool. I had been for a long walk, nearly to the sea, and as I came back I passed this place and, looking into the pool, there was the glint of the stars in the water.
 
 ===Chinese===
+
 安布罗斯·梅里克在那些久远的岁月里记下的一本旧笔记簿，保存着几则奇特的记述，足以照亮可怜的帕尔默竭力为之写照的那段时期里发生在他身上的种种非常经历。下面一则很有意思：
 
-“我对她说，很长时间里她不可以再来了。她大吃一惊，问我为什么——难道我不喜欢她么？我说，正是因为我太喜欢她：我怕若是常见她，我就活不成了。我会在欢喜之中消散，因为我们的身体原不是叫人在白色的火焰中间长久活着的。我躺在床上，她立在床边。我仰起脸望她。屋子非常暗，非常静。她离我那样近，连她的呼吸都听得分明，可我只能隐约望见她。我想起维恩（the Wern）老花园暗角里的白花，那棵高大的圣栎树旁。夏天的夜里，空气沉静、满天空云的时候，我常走出去。小河的声音只听得见一点点，在湿漉漉的草场那头的低处；树林与山丘都昏昏的，山是全然望不见的。可我喜欢靠着墙站着，朝最暗的地方望去；不多时，那些花就仿佛从影子里长出来了。我恰好看得见它们白色的微光。我躺在暗屋里的床上，她望着我，就像那些花。
+「我对她说，很长时间里她不可以再来了。她大吃一惊，问我为什么——难道我不喜欢她么？我说，正是因为我太喜欢她：我怕若是常见她，我就活不成了。我会在欢喜之中消散，因为我们的身体原不是叫人在白色的火焰中间长久活着的。我躺在床上，她立在床边。我仰起脸望她。屋子非常暗，非常静。她离我那样近，连她的呼吸都听得分明，可我只能隐约望见她。我想起维恩（the Wern）老花园暗角里的白花，那棵高大的圣栎树旁。夏天的夜里，空气沉静、满天空云的时候，我常走出去。小河的声音只听得见一点点，在湿漉漉的草场那头的低处；树林与山丘都昏昏的，山是全然望不见的。可我喜欢靠着墙站着，朝最暗的地方望去；不多时，那些花就仿佛从影子里长出来了。我恰好看得见它们白色的微光。我躺在暗屋里的床上，在我眼里，她就像那些花。
 
-“有时我梦见奇妙的东西。正在人醒来的那一刻：你说不出自己到过哪里，说不出那是什么、那样的奇妙；可你知道，醒来的一瞬，你把一切都失掉了。就在那一刻，你什么都知道，懂得星辰、懂得山丘、懂得黑夜与白昼、懂得树林与古老的歌。它们全在你里面，而你通身是光。可那光是音乐，那音乐是一只金色巨杯里的紫罗兰酒，而金杯里的酒，是六月之夜的气息。这一切我都懂得了：她立在黑暗里我的床边，伸出手，抚在我胸口上。
+『有时我梦见奇妙的东西。正在人醒来的那一刻：你说不出自己到过哪里，说不出那是什么、那样的奇妙；可你知道，醒来的一瞬，你把一切都失掉了。就在那一刻，你什么都知道，懂得星辰、懂得山丘、懂得黑夜与白昼、懂得树林与古老的歌。它们全在你里面，而你通身是光。可那光是音乐，那音乐是一只金色巨杯里的紫罗兰酒，而金杯里的酒，是六月之夜的气息。这一切我都懂得了：她立在黑暗里我的床边，伸出手，抚在我胸口上。
 
-“离维恩几英里，有一片老得不能再老的灰色树林，林中有一个水潭，我知道它。我叫它灰色树林，因为林中的树全是古橡——人们说，它们在那里生长必已千年——长得光秃而可怖。大多数里面全空了，有几株只剩屈指可数的几根枝子；据说一年一年，每根枝子都要少生一片叶。在书里，它们被称作‘护林人橡树’。人若在树底下待着，便觉得旧时光一定又回来了。这些树当中有一株大紫杉，比橡树还要老得多，树下是一个幽暗含影的水潭。那天我走了很远的路，几乎到了海边；回来的路上经过那地方，朝潭里一望，水里正闪着星星。
+『离维恩几英里，有一片老得不能再老的灰色树林，林中有一个水潭，我知道它。我叫它灰色树林，因为林中的树全是古橡——人们说，它们在那里生长必已千年——长得光秃而可怖。大多数里面全空了，有几株只剩屈指可数的几根枝子；据说一年一年，每根枝子都要少生一片叶。在书里，它们被称作『护林人橡树』。人若在树底下待着，便觉得旧时光一定又回来了。这些树当中有一株大紫杉，比橡树还要老得多，树下是一个幽暗含影的水潭。那天我走了很远的路，几乎到了海边；回来的路上经过那地方，朝潭里一望，水里正闪着星星。
 
 ===Original===
 “She knelt by my bed in the dark, and I could just see the glinting of her eyes as she looked at me﻿—the stars in the shadowy waterpool!
@@ -1916,11 +1953,12 @@ In an old notebook kept by Ambrose Meyrick in those long-past days there are som
 “I had never dreamed that there could be anything so wonderful in the whole world. My father had told me of many beautiful and holy and glorious things, of all the heavenly mysteries by which those who know live forever, all the things which the Doctor and my uncle and the other silly clergymen in the Chapel﻿ ﻿…1 because they don’t really know anything at all about them, only their names, so they are like dogs and pigs and asses who have somehow found their way into a beautiful room, full of precious and delicate treasures. These things my father told me of long ago, of the Great Mystery of the Offering.
 
 ===Chinese===
-“她在黑暗里跪在我的床边，我只能望见她那双眼睛的微光——阴影里的水潭中的星星！
+
+「她在黑暗里跪在我的床边，我只能望见她那双眼睛的微光——阴影里的水潭中的星星！
 
 ---
 
-“我从不曾梦想到，整个世界竟会有这样奇妙的事。父亲很久以前给我讲过许多美丽、圣洁而荣耀的事物，讲过诸般天国的奥秘——凡知晓它们的人借此永远活着——讲过校长、舅舅，还有礼拜堂里其他那些蠢牧师天天挂在嘴上……1 的一切；因为他们对这一切其实一无所知，只记得几个名目，所以他们像狗、像猪、像驴，不知怎么闯进了一间美丽的屋子，满屋子都是珍贵而细巧的宝物。父亲很久以前讲给我听的，便是这些：那奉献（the Offering）的大奥秘。
+『我从不曾梦想到，整个世界竟会有这样奇妙的事。父亲很久以前给我讲过许多美丽、圣洁而荣耀的事物，讲过诸般天国的奥秘——凡知晓它们的人借此永远活着——讲过校长、舅舅，还有礼拜堂里其他那些蠢牧师天天挂在嘴上……1 的一切；因为他们对这一切其实一无所知，只记得几个名目，所以他们像狗、像猪、像驴，不知怎么闯进了一间美丽的屋子，满屋子都是珍贵而细巧的宝物。父亲很久以前讲给我听的，便是这些：那奉献（the Offering）的大奥秘。
 
 ===Original===
 “And I have learned the wonders of the old venerable saints that once were marvels in our land, as the Welch poem says, and of all the great works that shone around their feet as they went upon the mountains and sought the deserts of ocean. I have seen their marks and writings cut on the edges of the rocks. I know where Sagramnus lies buried in Wlad Morgan. And I shall not forget how I saw the Blessed Cup of Teilo Agyos drawn out from golden veils on Mynydd Mawr, when the stars poured out of the jewel, and I saw the sea of the saints and the spiritual things in Cor-arbennic. My father read out to me all the histories of Teilo, Dewi, and Iltyd, of their marvellous chalices and altars of Paradise from which they made the books of the Graal afterwards; and all these things are beautiful to me. But, as the Anointed Bard said: ‘With the bodily lips I receive the drink of mortal vineyards; with spiritual understanding wine from the garths of the undying. May Mihangel intercede for me that these may be mingled in one cup; let the door between body and soul be thrown open. For in that day earth will have become Paradise, and the secret sayings of the bards shall be verified.’ I always knew what this meant, though my father told me that many people thought it obscure or, rather, nonsense. But it is just the same really as another poem by the same Bard, where he says:
@@ -1940,9 +1978,10 @@ In an old notebook kept by Ambrose Meyrick in those long-past days there are som
  The fist of Rhys Fawr is more dreadful to me than the hand of God.’
 
 ===Chinese===
-“我也懂得了那些古老可敬的圣徒们的奇迹——一如威尔士诗篇所说，他们一度是我们国土上的奇观——也懂得他们登山越岭、寻向大海荒漠之时，在他们脚前闪耀的一切伟业。我见过他们刻在岩石边缘上的印记与文字。我知道萨格拉姆努斯（Sagramnus）葬在摩根之地（Wlad Morgan）的什么地方。我也不会忘记：我怎样看见特伊洛·阿吉奥斯的圣杯在米尼德·毛尔山上从金色的帷幔间请了出来——那时星辰从那件宝物里倾泻出来；我怎样在科尔-阿本尼克望见了诸圣的海与属灵的诸事。父亲给我念过特伊洛（Teilo）、德维（Dewi）与伊尔提德（Iltyd）的一切史传，念过他们奇妙的圣爵与来自乐园的祭坛——后来那些圣杯之书便由此写成；这一切在我都是美的。但正如受膏巴德（the Anointed Bard）所说：‘我以肉身的嘴唇领受凡俗葡萄园的酒；以属灵的悟性领受不死园囿的酒。愿米哈安格尔（Mihangel）为我转祷，使这二者合于一杯；愿身体与灵魂之间的门敞开。因为到那日，大地将成为乐园，巴德们的隐语必得应验。’我一直明白这话是什么意思，虽然父亲告诉我，许多人以为它晦涩，或者干脆说，是胡话。可它其实同同一位巴德的另一首诗完全是一回事，那诗里说：
 
-> “‘我的罪被发觉了；桥上的老妇们指着我，我满面羞惭；
+「我也懂得了那些古老可敬的圣徒们的奇迹——一如威尔士诗篇所说，他们一度是我们国土上的奇观——也懂得他们登山越岭、寻向大海荒漠之时，在他们脚前闪耀的一切伟业。我见过他们刻在岩石边缘上的印记与文字。我知道萨格拉姆努斯（Sagramnus）葬在摩根之地（Wlad Morgan）的什么地方。我也不会忘记：我怎样看见特伊洛·阿吉奥斯的圣杯在米尼德·毛尔山上从金色的帷幔间请了出来——那时星辰从那件宝物里倾泻出来；我怎样在科尔-阿本尼克望见了诸圣的海与属灵的诸事。父亲给我念过特伊洛（Teilo）、德维（Dewi）与伊尔提德（Iltyd）的一切史传，念过他们奇妙的圣爵与来自乐园的祭坛——后来那些圣杯之书便由此写成；这一切在我都是美的。但正如受膏巴德（the Anointed Bard）所说：『我以肉身的嘴唇领受凡俗葡萄园的酒；以属灵的悟性领受不死园囿的酒。愿米哈安格尔（Mihangel）为我转祷，使这二者合于一杯；愿身体与灵魂之间的门敞开。因为到那日，大地将成为乐园，巴德们的隐语必得应验。』我一直明白这话是什么意思，虽然父亲告诉我，许多人以为它晦涩，或者干脆说，是胡话。可它其实同同一位巴德的另一首诗完全是一回事，那诗里说：
+
+> 『『我的罪被发觉了；桥上的老妇们指着我，我满面羞惭；
  
 
  我离开凯尔-纽伊德（Caer-Newydd）的时候，少年们高声申斥，我满心悲伤；
@@ -1954,16 +1993,17 @@ In an old notebook kept by Ambrose Meyrick in those long-past days there are som
  至高者的申斥，并不曾叫我受苦。
  
 
- 里斯·法尔（Rhys Fawr）的拳头，于我比上帝的手更可畏。’
+ 里斯·法尔（Rhys Fawr）的拳头，于我比上帝的手更可畏。』
 
 ===Original===
 “He means, I think, that our great loss is that we separate what is one and make it two; and then, having done so, we make the less real into the more real, as if we thought the glass made to hold wine more important than the wine it holds. And this is what I had felt, for it was only twice that I had known wonders in my body, when I saw the Cup of Teilo sant and when the mountains appeared in vision, and so, as the Bard says, the door is shut. The life of bodily things is *hard*, just as the wineglass is hard. We can touch it and feel it and see it always before us. The wine is drunk and forgotten; it cannot be held. I believe the air about us is just as substantial as a mountain or a cathedral, but unless we remind ourselves we think of the air as nothing. It is not *hard*. But now I was in Paradise, for body and soul were molten in one fire and went up in one flame. The mortal and the immortal vines were made one. Through the joy of the body I possessed the joy of the spirit. And it was so strange to think that all this was through a woman﻿—through a woman I had seen dozens of times and had thought nothing of, except that she was pleasant-looking and that the colour of her hair, like copper, was very beautiful.
 “I cannot understand it. I cannot feel that she is really Nelly Foran who opens the door and waits at table, for she is a miracle. How I should have wondered once if I had seen a stone by the roadside become a jewel of fire and glory! But if that were to happen, it would not be so strange as what happened to me. I cannot see now the black dress and the servant’s cap and apron. I see the wonderful, beautiful body shining through the darkness of my room, the glimmering of the white flower in the dark, the stars in the forest pool.
 
 ===Chinese===
-“我想，他的意思是：我们的大损失，在于我们把原为一体的分开来，使它成为二；分开之后，我们又把欠实在的当作更实在的，仿佛我们竟以为那只用来盛酒的杯子，比它所盛的酒更重要。我自己从前正是这种感觉：因为在肉身之内，我总共只领略过两回奇迹——一回是看见圣特伊洛的圣杯（the Cup of Teilo sant），一回是看见群山在异象里显现——于是，正如巴德所说，门是关着的。肉身之物的生命是*硬*的，正如酒杯是硬的：我们可以触摸它、感觉它，时时看见它在眼前；酒呢，喝下去便忘了，抓不住。我相信我们周遭的空气，同山岳、同大教堂一样实在；可若不时时提醒自己，我们总把空气当作无物。它不*硬*。但如今我在乐园里了，因为身体与灵魂已在同一炉火里熔化，化作一道火焰升腾。有死的藤与不死的藤已合而为一。借着身体的欢愉，我拥有了灵魂的欢愉。而这一切竟经由一个女人而来——经由一个女人！——何其奇怪：一个我见过几十次、从不曾放在心上的女人，只觉得她面容可爱，只觉得她铜一样颜色的头发美极了。
 
-“我不明白。我无法觉得她当真是内莉·福兰（Nelly Foran）——那个开门、伺候餐桌的内莉·福兰——因为她是一个奇迹。从前我若看见路边的一块石头变成一件燃烧着荣光的珠宝，我该怎样惊叹啊！可即便那样，也不及临到我身上的事来得奇。如今我望不见那件黑裙、那顶女仆的帽子和围裙了。我望见的是那奇妙而美丽的身体，透过我房间的黑暗闪闪发光——黑暗里白花的微光，林间水潭里的星星。
+「我想，他的意思是：我们的大损失，在于我们把原为一体的分开来，使它成为二；分开之后，我们又把欠实在的当作更实在的，仿佛我们竟以为那只用来盛酒的杯子，比它所盛的酒更重要。我自己从前正是这种感觉：因为在肉身之内，我总共只领略过两回奇迹——一回是看见圣特伊洛的圣杯（the Cup of Teilo sant），一回是看见群山在异象里显现——于是，正如巴德所说，门是关着的。肉身之物的生命是*硬*的，正如酒杯是硬的：我们可以触摸它、感觉它，时时看见它在眼前；酒呢，喝下去便忘了，抓不住。我相信我们周遭的空气，同山岳、同大教堂一样实在；可若不时时提醒自己，我们总把空气当作无物。它不*硬*。但如今我在乐园里了，因为身体与灵魂已在同一炉火里熔化，化作一道火焰升腾。有死的藤与不死的藤已合而为一。借着身体的欢愉，我拥有了灵魂的欢愉。而这一切竟经由一个女人而来——经由一个女人！——何其奇怪：一个我见过几十次、从不曾放在心上的女人，只觉得她面容可爱，只觉得她铜一样颜色的头发美极了。
+
+『我不明白。我无法觉得她当真是内莉·福兰（Nelly Foran）——那个开门、伺候餐桌的内莉·福兰——因为她是一个奇迹。从前我若看见路边的一块石头变成一件燃烧着荣光的珠宝，我该怎样惊叹啊！可即便那样，也不及临到我身上的事来得奇。如今我望不见那件黑裙、那顶女仆的帽子和围裙了。我望见的是那奇妙而美丽的身体，透过我房间的黑暗闪闪发光——黑暗里白花的微光，林间水潭里的星星。
 
 ===Original===
 > “ ‘O gift of the everlasting!
@@ -1984,7 +2024,8 @@ In an old notebook kept by Ambrose Meyrick in those long-past days there are som
  The birch and the hazel and all the trees of the green wood have not been dumb.
 
 ===Chinese===
-> “‘啊，永世长存的恩赐！
+
+> 「『啊，永世长存的恩赐！
  
 
  奇妙而隐秘的奥秘啊！
@@ -2119,22 +2160,24 @@ In an old notebook kept by Ambrose Meyrick in those long-past days there are som
  When I embraced Myfanwy a moment became immortality!’2
 
 ===Chinese===
- 啊，永世长存的恩赐！
+
+啊，永世长存的恩赐！
  
 
  啊，奇妙而隐秘的奥秘！
  
 
- 当我拥抱米凡薇的时候，一瞬间成了不朽！’2
+ 当我拥抱米凡薇的时候，一瞬间成了不朽！』2
 
 ===Original===
 “And yet I daresay this ‘golden Myfanwy’ was what people call ‘a common girl,’ and perhaps she did rough, hard work, and nobody thought anything of her till the Bard found her bathing in the brook of Tarógi. The birds in the wood said, when they saw the nightingale: ‘This is a contemptible stranger!’
 “*June 24.* Since I wrote last in this book the summer has come. This morning I woke up very early, and even in this horrible place the air was pure and bright as the sun rose up and the long beams shone on the cedar outside the window. She came to me by the way they think is locked and fastened, and, just as the world is white and gold at the dawn, so was she. A blackbird began to sing beneath the window. I think it came from far, for it sang to me of morning on the mountain, and the woods all still, and a little bright brook rushing down the hillside between dark green alders, and air that must be blown from heaven.
 
 ===Chinese===
-“然而我敢说，这位‘金发的米凡薇’原不过是人们嘴里的‘寻常姑娘’；她做的多半是粗重辛苦的活计，没有谁把她放在眼里，直到巴德看见她在塔罗基溪里洗浴。林中的鸟们望见夜莺时说：‘这是个可鄙的异乡客！’”
 
-“*6月24日。* 自从上回在这本册子里写字，夏天已经来了。今天早晨我醒得极早：就在这可怕的地方，太阳升起来的时候，空气也纯净而明亮，长长的光束照在窗外那株雪松上。她从那条人们以为锁死闩牢的路上来到我跟前；正如黎明时分世界是白与金的，她也是白与金的。一只乌鸫在窗下唱起来了。我想它是从远处来的，因为它唱给我听的，是山上的早晨：树林一片静寂，一道亮闪闪的小溪在墨绿的桤木之间奔下山坡，还有那必定是从天上吹来的空气。
+「然而我敢说，这位『金发的米凡薇』原不过是人们嘴里的『寻常姑娘』；她做的多半是粗重辛苦的活计，没有谁把她放在眼里，直到巴德看见她在塔罗基溪里洗浴。林中的鸟们望见夜莺时说：『这是个可鄙的异乡客！』」
+
+「*6月24日。* 自从上回在这本册子里写字，夏天已经来了。今天早晨我醒得极早：就在这可怕的地方，太阳升起来的时候，空气也纯净而明亮，长长的光束照在窗外那株雪松上。她从那条人们以为锁死闩牢的路上来到我跟前；正如黎明时分世界是白与金的，她也是白与金的。一只乌鸫在窗下唱起来了。我想它是从远处来的，因为它唱给我听的，是山上的早晨：树林一片静寂，一道亮闪闪的小溪在墨绿的桤木之间奔下山坡，还有那必定是从天上吹来的空气。
 
 ===Original===
 > There is a bird that sings in the valley of the Soar.
@@ -2245,13 +2288,14 @@ In an old notebook kept by Ambrose Meyrick in those long-past days there are som
 “I often think now how strange it would be if it were found out that nearly everybody is like those who stood on the rocks and could only see the waves tossing and stretching far away, and the blue sky and the mist in the distance. I mean, if it turned out that we have all been in the wrong about everything; that we live in a world of the most wonderful treasures which we see all about us, but we don’t understand, and kick the jewels into the dirt, and use the chalices for slop-pails and make the holy vestments into dishcloths, while we worship a great beast﻿—a monster, with the head of a monkey, the body of a pig and the hind legs of a goat, with swarming lice crawling all over it. Suppose that the people that they speak of now as ‘superstitious’ and ‘half-savages’ should turn out to be in the right, and very wise, while we are all wrong and great fools! It would be something like the man who lived in the Bright Palace. The Palace had a hundred and one doors. A hundred of them opened into gardens of delight, pleasure-houses, beautiful bowers, wonderful countries, fairy seas, caves of gold and hills of diamonds, into all the most splendid places. But one door led into a cesspool, and that was the only door that the man ever opened. It may be that his sons and his grandsons have been opening that one door ever since, till they have forgotten that there are any others, so if anyone dares to speak of the ways to the garden of delight or the hills of gold he is called a madman, or a very wicked person.
 
 ===Chinese===
-“每当我想到自己知道的事，想到黑暗的奇迹与黎明的奇迹，我就不由得相信：我寻见了一件全世界都失落了的东西。我听过几位同学谈论女人。他们的话、他们的故事，既下流，又是胡说。你简直要说，倘若猴子和猪也能谈论它们的母猴、母猪，光景一定就是这样。我本可以想：他们不过是些孩子，什么都不懂，只是用他们又脏又蠢的脑子编些又脏又蠢的故事罢了。可我听过镇上的穷女人尖着嗓子咒骂自家的男人，男人们也骂回去；而当他们自以为在谈情说爱时，那才是最不堪入目的。
 
-“而且不只是学生和穷人。还有教师们和他们的太太。谁都知道，查利斯家（the Challises）和雷德伯恩家（the Redburns）‘打得像猫一样’——人们都这么说——还知道校长的女儿被人‘挂出去拍卖’，让伯明翰来的一位富有的制造商买了去：一个可怕的、肥得流油的畜生，年纪比她大出一倍还多，一双眼睛像猪眼。他们管这叫一门极好的亲事。
+「每当我想到自己知道的事，想到黑暗的奇迹与黎明的奇迹，我就不由得相信：我寻见了一件全世界都失落了的东西。我听过几位同学谈论女人。他们的话、他们的故事，既下流，又是胡说。你简直要说，倘若猴子和猪也能谈论它们的母猴、母猪，光景一定就是这样。我本可以想：他们不过是些孩子，什么都不懂，只是用他们又脏又蠢的脑子编些又脏又蠢的故事罢了。可我听过镇上的穷女人尖着嗓子咒骂自家的男人，男人们也骂回去；而当他们自以为在谈情说爱时，那才是最不堪入目的。
 
-“于是我渐渐疑惑：世上懂得的人，是不是其实寥寥无几；那真正的秘密，是不是像那座沉入海底的大城一样失落了，只有一两个人见过。也许它更像是圣徒们所寻求的那些闪耀的岛屿——那里有深密的苹果园，有乐园的一切欢愉。但要寻见阿瓦隆（Avalon）或琉璃岛，你就得撇下一切，登上一条没有桨也没有帆的船。有时圣徒们能立在礁石上，望见那些远在海心的岛，闻见那甜美的香气，听见开宴的钟声——而旁人却什么也看不见、什么也听不见。
+『而且不只是学生和穷人。还有教师们和他们的太太。谁都知道，查利斯家（the Challises）和雷德伯恩家（the Redburns）『打得像猫一样』——人们都这么说——还知道校长的女儿被人『挂出去拍卖』，让伯明翰来的一位富有的制造商买了去：一个可怕的、肥得流油的畜生，年纪比她大出一倍还多，一双眼睛像猪眼。他们管这叫一门极好的亲事。
 
-“我如今常想：倘若终于查明，世上的人几乎个个都像那些立在礁石上的人，只望得见翻涌的浪远远推展出去，望得见蓝天与远方的雾霭，那该有多怪。我是说，倘若查明我们大家对一切的事情从来都弄错了；倘若查明我们住在一个充满至珍奇宝的世界里，宝物就在我们四下里明明可见，我们却不认得，把宝石踢进泥污里，把圣爵拿去当泔水桶，把圣衣撕去当抹布，而我们礼拜的却是一头大兽——一头怪物，长着猴子的头、猪的身子、山羊的后腿，浑身爬满了成群结队的虱子。倘若如今被称作‘迷信’‘半开化野人’的那些人，到头来证明是对的，而且极有智慧，反倒是我们全都错了、全都傻透了！那倒有点像住在光明宫殿里的那个人。那宫殿有一百零一道门；其中一百扇开进欢愉的花园、游赏的楼台、美丽的凉亭、奇妙的地土、仙海、黄金的洞窟与钻石的山，开进一切至华美的所在。却有一扇门通向一个粪池，而那人开过的，就只有这一扇门。也许他的儿孙们从此就一直开着那一扇门，开到后来忘掉了世上还有别的门；于是谁若胆敢提起通往欢愉花园或金山峰的路，人家就叫他疯子，或者说他是顶坏的人。
+『于是我渐渐疑惑：世上懂得的人，是不是其实寥寥无几；那真正的秘密，是不是像那座沉入海底的大城一样失落了，只有一两个人见过。也许它更像是圣徒们所寻求的那些闪耀的岛屿——那里有深密的苹果园，有乐园的一切欢愉。但要寻见阿瓦隆（Avalon）或玻璃岛，你就得撇下一切，登上一条没有桨也没有帆的船。有时圣徒们能立在礁石上，望见那些远在海心的岛，闻见那甜美的香气，听见开宴的钟声——而旁人却什么也看不见、什么也听不见。
+
+『我如今常想：倘若终于查明，世上的人几乎个个都像那些立在礁石上的人，只望得见翻涌的浪远远推展出去，望得见蓝天与远方的雾霭，那该有多怪。我是说，倘若查明我们大家对一切的事情从来都弄错了；倘若查明我们住在一个充满至珍奇宝的世界里，宝物就在我们四下里明明可见，我们却不认得，把宝石踢进泥污里，把圣爵拿去当泔水桶，把圣衣撕去当抹布，而我们礼拜的却是一头大兽——一头怪物，长着猴子的头、猪的身子、山羊的后腿，浑身爬满了成群结队的虱子。倘若如今被称作『迷信』『半开化野人』的那些人，到头来证明是对的，而且极有智慧，反倒是我们全都错了、全都傻透了！那倒有点像住在光明宫殿里的那个人。那宫殿有一百零一道门；其中一百扇开进欢愉的花园、游赏的楼台、美丽的凉亭、奇妙的地土、仙海、黄金的洞窟与钻石的山，开进一切至华美的所在。却有一扇门通向一个粪池，而那人开过的，就只有这一扇门。也许他的儿孙们从此就一直开着那一扇门，开到后来忘掉了世上还有别的门；于是谁若胆敢提起通往欢愉花园或金山峰的路，人家就叫他疯子，或者说他是顶坏的人。
 
 ===Original===
 “*July 15.* The other day a very strange thing happened. I had gone for a short walk out of the town before dinner on the Dunham road and came as far as the four ways where the roads cross. It is rather pretty for Lupton just there; there is a plot of grass with a big old elm tree in the middle of it, and round the tree is a rough sort of seat, where tramps and such people are often resting. As I came along I heard some sort of music coming from the direction of the tree; it was like fairies dancing, and then there were strange solemn notes like the priests’ singing, and a choir answered in a deep, rolling swell of sound, and the fairies danced again; and I thought somehow of a grey church high on the cliff above a singing sea, and the Fair People outside dancing on the close turf, while the service was going on all the while. As I came nearer I heard the sea waves and the wind and the cry of the seagulls, and again the high, wonderful chanting, as if the fairies and the rocks and the waves and the wild birds were all subject to that which was being done within the church. I wondered what it could be, and then I saw there was an old ragged man sitting on the seat under the tree, playing the fiddle all to himself, and rocking from side to side. He stopped directly he saw me, and said:
@@ -2261,15 +2305,16 @@ In an old notebook kept by Ambrose Meyrick in those long-past days there are som
 “He took off his old battered hat and crossed himself, and I stared at him, I was so amazed at what he said. He picked up his fiddle, and saying ‘May you remember me in the time of your glory,’ he walked quickly off, going away from Lupton, and I lost sight of him at the turn of the road. I suppose he was half crazy, but he played wonderfully.”
 
 ===Chinese===
-“*7月15日。* 前几天出了一件很怪的事。午饭前，我沿邓纳姆路（Dunham road）出城散了会儿步，一直走到几条大路交会的那处四岔路口。就在那儿，以卢普顿而论，还算有几分好看：有一片草地，中间立着一棵高大的老榆树，树四周围着一圈粗陋的坐凳，流浪汉之流常在那里歇脚。我走近时，听见树那边传来一种音乐：像仙灵们起舞，随后又响起奇特的庄严的音，像祭司们的吟唱，一个歌队用深沉滚动的大声应和，仙灵们再舞；我不知怎么想起一座灰色的教堂，高踞在悬崖上，崖下是歌唱的海，仙民们在教堂外修剪平整的草地上起舞，而里面的礼拜自始至终进行着。走近些，我听见海浪、听见风、听见海鸥的啼叫，随后又是那高亢奇妙的吟唱，仿佛仙灵、礁石、波浪与野鸟都隶属于教堂里正举行的那件事。我猜不透那是什么，随后才看见：树下那圈坐凳上坐着一个衣衫褴褛的老人，自顾自拉着提琴，身子摇来摆去。他一见我，立刻停了手，说：
 
-“‘唉呀呀，少爷可肯赏脸，给可怜的老拉琴的一两个便士？卢普顿这镇子整个儿就是座地狱；我给那些脏痞子拉《勇士里尔舞曲》（Reel of the Warriors），他们却点什么《两个俄巴底亚》（Two Obadiahs）——愿魔鬼的黑暗咒诅临到他们！给落叶和绿草皮奏乐，可真是干巴巴的营生——愿诸圣的祝福今天、永远临到少爷！不瞒少爷说，我好长好些天没尝上一口啤酒了。’
+「*7月15日。* 前几天出了一件很怪的事。午饭前，我沿邓纳姆路（Dunham road）出城散了会儿步，一直走到几条大路交会的那处四岔路口。就在那儿，以卢普顿而论，还算有几分好看：有一片草地，中间立着一棵高大的老榆树，树四周围着一圈粗陋的坐凳，流浪汉之流常在那里歇脚。我走近时，听见树那边传来一种音乐：像仙灵们起舞，随后又响起奇特的庄严的音，像祭司们的吟唱，一个歌队用深沉滚动的大声应和，仙灵们再舞；我不知怎么想起一座灰色的教堂，高踞在悬崖上，崖下是歌唱的海，仙民们在教堂外修剪平整的草地上起舞，而里面的礼拜自始至终进行着。走近些，我听见海浪、听见风、听见海鸥的啼叫，随后又是那高亢奇妙的吟唱，仿佛仙灵、礁石、波浪与野鸟都隶属于教堂里正举行的那件事。我猜不透那是什么，随后才看见：树下那圈坐凳上坐着一个衣衫褴褛的老人，自顾自拉着提琴，身子摇来摆去。他一见我，立刻停了手，说：
 
-“我给了他一先令，因为我觉得他的音乐太奇妙了。他把话收住的时候，眼睛定定地望着我，脸色变了。我想他是怕了，他望得那么怪。我问他是不是病了。
+『『唉呀呀，少爷可肯赏脸，给可怜的老拉琴的一两个便士？卢普顿这镇子整个儿就是座地狱；我给那些脏痞子拉《勇士里尔舞曲》（Reel of the Warriors），他们却点什么《两个俄巴底亚》（Two Obadiahs）——愿魔鬼的黑暗咒诅临到他们！给落叶和绿草皮奏乐，可真是干巴巴的营生——愿诸圣的祝福今天、永远临到少爷！不瞒少爷说，我好长好些天没尝上一口啤酒了。』
 
-“‘愿我得饶恕，’他说，语气变得十分庄重，全然没有了开口时那副讨好的腔调。‘愿我饶恕自己竟这样同您讲话；因为今天我是从一个将获红色殉道（Red Martyrdom）的人手里讨了钱；而那个人，实实在在就是您。’
+『我给了他一先令，因为我觉得他的音乐太奇妙了。他把话收住的时候，眼睛定定地望着我，脸色变了。我想他是怕了，他望得那么怪。我问他是不是病了。
 
-“他脱下那顶破旧塌软的帽子，在胸前画了个十字；我瞪着他——他说的话叫我惊骇极了。他拾起提琴，说了句『愿您在荣耀的时刻记得我』，便快步走了，朝着卢普顿城外去，在路拐弯的地方我望不见他了。我想他是个半疯的人，可他拉得真好。”
+『『愿我得饶恕，』他说，语气变得十分庄重，全然没有了开口时那副讨好的腔调。『愿我饶恕自己竟这样同您讲话；因为今天我是从一个将获红色殉道（Red Martyrdom）的人手里讨了钱；而那个人，实实在在就是您。』
+
+『他脱下那顶破旧塌软的帽子，在胸前画了个十字；我瞪着他——他说的话叫我惊骇极了。他拾起提琴，说了句『愿您在荣耀的时刻记得我』，便快步走了，朝着卢普顿城外去，在路拐弯的地方我望不见他了。我想他是个半疯的人，可他拉得真好。」
 
 ## IV / IV
 
@@ -2333,7 +2378,7 @@ The materials for the history of an odd episode in Ambrose Meyrick’s life are 
 
 ===Chinese===
 
-「我想，正是这些话里的悖论讨了我的喜欢。应当承认，一个人若生来就嗜好那略显精微的口味，嗜好不以粗粝寒俭的方式说出的真理，那么要把这胃口磨成一股饕餮般不加拣择的饥饿，再没有比公学的气氛更利的东西了。想想我们那位上校朋友（the Colonel）——他素有*fin gourmet*（美食行家）的名头；把他钉死在一所包饭公寓里，饭菜是爱尔兰炖肉、白煮兔、冷羊肉和盐渍鳕鱼的无尽轮回（不配牡蛎，也不配任何别的调料）！然后再放他出来，领他走进英吉利咖啡馆（Café Anglais）。他该会怀着何等凶猛的兴味，一口咬进那些搜求而来的珍馐！要记得，每个学期每个礼拜天，我都得去听「博士」的一篇布道；因此我侧耳倾听到那部《波斯智慧》（*Persian Wisdom*）——我记得书名大约如此——的声音，实在不算奇怪。反正，有九、十个月之久，我把内莉·福兰拒于一定距离之外，见到壮丽的晚霞便移开目光。我渴望一种纯然属灵的爱，渴望一场异象的晚霞。
+「我想，正是这些话里的悖论讨了我的喜欢。应当承认，一个人若生来就嗜好那略显精微的口味，嗜好不以粗粝寒俭的方式说出的真理，那么要把这胃口磨成一股饕餮般不加拣择的饥饿，再没有比公学的气氛更利的东西了。想想我们那位上校朋友（the Colonel）——他素有*fin gourmet*（美食行家）的名头；把他钉死在一所包饭公寓里，饭菜是爱尔兰炖肉、白煮兔、冷羊肉和盐渍鳕鱼的无尽轮回（不配牡蛎，也不配任何别的调料）！然后再放他出来，领他走进英吉利咖啡馆（Café Anglais）。他该会怀着何等凶猛的兴味，一口咬进那些搜求而来的珍馐！要记得，每个学期每个礼拜天，我都得去听『博士』的一篇布道；因此我侧耳倾听到那部《波斯智慧》（*Persian Wisdom*）——我记得书名大约如此——的声音，实在不算奇怪。反正，有九、十个月之久，我把内莉·福兰拒于一定距离之外，见到壮丽的晚霞便移开目光。我渴望一种纯然属灵的爱，渴望一场异象的晚霞。
 
 ===Original===
 
@@ -2459,7 +2504,7 @@ The materials for the history of an odd episode in Ambrose Meyrick’s life are 
 
 ===Chinese===
 
-> 「沧海与一滴雨水，看上去相差无几。
+> 「『沧海与一滴雨水，看上去相差无几。
 
 > 灿烂的太阳与灯烛之光，除去排场威仪，本是一律。
 
@@ -2469,7 +2514,7 @@ The materials for the history of an odd episode in Ambrose Meyrick’s life are 
 
 > 一柄小刀或千军万马，都足以平息君王的怒气。
 
-> 匣中一石与满山顽石，可证轻重并无二致。
+> 匣中一石4与满山顽石，可证轻重并无二致。
 
 > 一句大胆的话或不可胜数的黄金，都能叫恋人得遂心意。
 
@@ -2519,9 +2564,9 @@ The materials for the history of an odd episode in Ambrose Meyrick’s life are 
 
 ===Chinese===
 
-「这篇文章算不得如何启人心智，但我想作者已隐约瞥见一个真理：欢乐与圣洁之间有一种深刻的关系；没有对诸奥秘的领悟作前导，便不可能有真正的欢乐。斋与宴是相辅的两种条件。他是对的：除非随后有一场斋戒、或近乎斋戒的东西，欢庆便没有意义——当然，最开先进的思想家想喝多少杂醇油和俄国生烧酒，也无人拦得住他。只是那条路的结果并不是真正的欢乐或畅快；它恐怕比新教不从国教者的一场『茶会』还要凄凉几分。反过来，真正的快乐只属于斋戒过的人；如今也许可以看出，我一直描写的是一场轻快节庆的预备。
+「这篇文章算不得如何启人心智，但我想作者已隐约瞥见一个真理：欢乐与圣洁之间有一种深刻的关系；没有对诸奥秘的领悟作前导，便不可能有真正的欢乐。斋与宴是相辅的两种条件。他是对的：除非随后有一场斋戒、或近乎斋戒的东西，欢庆便没有意义——当然，最先进的思想家想喝多少杂醇油和俄国生烧酒，也无人拦得住他。只是那条路的结果并不是真正的欢乐或畅快；它恐怕比新教不从国教者的一场『茶会』还要凄凉几分。反过来，真正的快乐只属于斋戒过的人；如今也许可以看出，我一直描写的是一场轻快节庆的预备。
 
-「乌云从我身上散去，种种限制与禁制骤然解除；一天早晨我醒来，心神雀跃如沸，周身的每一滴血都为新的生命奔流竞发，神经因精力而刺痛震颤。醒来时我笑了；我意识到自己即将投入一场奇异而幻丽的冒险，虽然对它的究竟，我茫然一无所知。』
+「乌云从我身上散去，种种限制与禁制骤然解除；一天早晨我醒来，心神雀跃如沸，周身的每一滴血都为新的生命奔流竞发，神经因精力而刺痛震颤。醒来时我笑了；我意识到自己即将投入一场奇异而幻丽的冒险，虽然对它的究竟，我茫然一无所知。」
 
 ### II / II
 
@@ -2563,7 +2608,7 @@ Mr. Horbury went on; but the devil of gaiety had already dictated a wonderful s
 
 「可是，」他会接着说，「就凭我闻得到的那点，我也珍惜它。它让我回到那个下午——许多年前那个又热又闷得人透不过气的下午。那天的确热得厉害——我记得第二天报上写的是九十二度——我们在圣潘克拉斯下车时，热风扑面而来，像鼓风炉的气流。看不见太阳；天色昏沉，是一种病恹恹的烟黄色；灼热的风一阵阵刮过，尘土在人行道上嘶嘶作响、簌簌滚动。你可知道热天午后伦敦一家下等酒馆闻起来是什么味？你可知道这样的日子伦敦苦啤酒喝起来是什么味道——酒馆老板显然体贴主顾的健康，深知酷暑时节喝冷饮是如何愚不可及？我知道。内莉，可怜的乖乖，喝的是温柠檬水，我喝的是温啤酒——温热的化学品，我是说。可那股气味！为什么哪位科学家不停止把光阴浪费在一大堆无用的破烂上，去发现一种把往日的气味装瓶保存的法子呢？
 
-「啊！他若当真这样做了，我要用一只珍稀水晶的小瓶、配一个像所罗门·本·大卫（Solimaun ben Daoud）的印玺那样严实的塞子，保存一份至珍的香气；印玺上，在一个端端正正的五芒星之内，刻下那句神秘的题记：「小罗素巷（Little Russell Row）15 号。」
+「啊！他若当真这样做了，我要用一只珍稀水晶的小瓶、配一个像所罗门·本·大卫（Solimaun ben Daoud）的印玺那样严实的塞子，保存一份至珍的香气；印玺上，在一个端端正正的五芒星之内，刻下那句神秘的题记：『小罗素巷（Little Russell Row）15 号。』」
 
 ===Original===
 
@@ -2599,7 +2644,7 @@ It was probably not a very good dinner. It was infinitely better than the Soho d
 
 这顿饭多半算不上多好。它却比今天苏活区（Soho）的晚饭强出无穷倍，因为那个街区那时才刚开始屈服于艺术、才智与郊区人的进攻——这几路人马后来联手毁掉许多好饭馆的性格与油润。安布罗斯只记得两道菜：烤猪蹄（*pieds de porc grillés*）和沙拉。前者他觉得又好玩又好吃；后者则奇异地、精巧地由许多香草合成，醋很少，普罗旺斯橄榄油很多，还有那块「沙邦」（*chapon*）——即抹了蒜的面包皮——在太太把各色料子「折磨」够了之后，安卧在碗底：这沙拉是一道仙界的菜。如今整个苏活全境，再寻不出这样的沙拉了。
 
-「尤其请让我赞颂那小小的红酒，」安布罗斯在一则短短的酒神颂（dithyrambic）手记里写道。「它父亲的葡萄不是在人间任何一座葡萄园里成熟的；滋养它的不是肉眼可见的太阳的暖意，使它涨浆的雨也不是来自我们头顶天空的寻常之水。即便在希农地区（Chinonnais）——那固然是神圣的土地——压榨它的酒榨也不曾立起，不曾叫它的浆汁注入发酵桶（*cuve*）；图赖讷下游好酒窖的任何一处，也不曾听见过它发酵时嗡嗡的低吟。它是孕育于济慈（Keats）歌颂『美人鱼酒馆』（Mermaid Tavern）的那个地区的——葡萄园低低伏在南天，在星斗的平原之间，那里是*Terra Turonensis Celestis*（天上都兰），是拉伯雷在幻象中瞥见的那个难以想象之国：高康大在那里从永不涸竭的大桶里永恒地痛饮，庞大固埃在那里永远干渴，尽管他一刻不停地被满足。我们的酒便是在那加冕不朽的醉汉之国采收的，染着天狼星的赤色光线，经金星的垂照而成魔法，又蒙水星吉相的滋润。哦，稀罕的、满溢的、卓绝的浆汁，一切幸运星辰的果实，凭着你，我们被搬运、被举扬，得以入列那位老诗人笔下那座酒馆的同席——*Mihi est propositum in Taberna mori!*（我一心但求死在酒馆之中！）」
+「尤其请让我赞颂那小小的红酒，」安布罗斯在一则短短的酒神颂（dithyrambic）手记里写道。「它父亲的葡萄不是在人间任何一座葡萄园里成熟的；滋养它的不是肉眼可见的太阳的暖意，使它涨浆的雨也不是来自我们头顶天空的寻常之水。即便在希农地区（Chinonnais）——那固然是神圣的土地——压榨它的酒榨也不曾立起，不曾叫它的浆汁注入发酵桶（*cuve*）；都兰下游好酒窖的任何一处，也不曾听见过它发酵时嗡嗡的低吟。它是孕育于济慈（Keats）歌颂『美人鱼酒馆』（Mermaid Tavern）的那个地区的——葡萄园低低伏在南天，在星斗的平原之间，那里是*Terra Turonensis Celestis*（天上都兰），是拉伯雷在幻象中瞥见的那个难以想象之国：高康大在那里从永不涸竭的大桶里永恒地痛饮，庞大固埃在那里永远干渴，尽管他一刻不停地被满足。我们的酒便是在那加冕不朽的醉汉之国采收的，染着天狼星的赤色光线，经金星的垂照而成魔法，又蒙水星吉相的滋润。哦，稀罕的、满溢的、卓绝的浆汁，一切幸运星辰的果实，凭着你，我们被搬运、被举扬，得以入列那位老诗人笔下那座酒馆的同席——*Mihi est propositum in Taberna mori!*（我一心但求死在酒馆之中！）」
 
 ===Original===
 
@@ -2633,7 +2678,7 @@ Ambrose lit a black Caporal cigarette﻿—he had bought a packet on his way. He
 
 安布罗斯点起一支黑卡波拉尔（Caporal）香烟——来路上买了一包。他看见一只诱人的圆滚滚的酒瓶，正在邻近几张桌上巡回亮相；这对快活的傻子就此结识了修士酒（Bénédictine）。
 
-「哦，是的，这些都挺好，」有人把这种香醇芬芳的甜酒递到他面前时，人们听见安布罗斯这样说，「我想它够不错的了。可你们该尝尝*真*货。多年前我在苏活一家小馆子里喝到的——希农城堡。不，如今去那儿没有用，全然变了。四壁全是玻璃橱窗和金饰；领班侍者叫作总管（Maître d'hôtel），我听说如今在城南城北两面的上流郊区，往城堡里凑饭局竟成了时髦事——一切规矩十足：晚礼服、团扇、观剧斗篷、「捉迷藏」香槟，散席后再去包厢座。这样也可以窥见波希米亚生活的一斑，人人都说那一晚真够怪的，倒也挺有意思。只是如今在那儿，你喝不到真的修士酒了。
+「哦，是的，这些都挺好，」有人把这种香醇芬芳的甜酒递到他面前时，人们听见安布罗斯这样说，「我想它够不错的了。可你们该尝尝*真*货。多年前我在苏活一家小馆子里喝到的——希农城堡。不，如今去那儿没有用，全然变了。四壁全是玻璃橱窗和金饰；领班侍者叫作总管（Maître d'hôtel），我听说如今在城南城北两面的上流郊区，往城堡里凑饭局竟成了时髦事——一切规矩十足：晚礼服、团扇、观剧斗篷、『捉迷藏』香槟，散席后再去包厢座。这样也可以窥见波希米亚生活的一斑，人人都说那一晚真够怪的，倒也挺有意思。只是如今在那儿，你喝不到真的修士酒了。
 
 「那上哪儿能寻得着？啊！但愿我知道。*我*是从来没碰上过。瓶子看着一模一样，味道却全然两样。当然，也许要归罪根瘤蚜虫，可我并不这样想。也许那晚围着酒桌转的那一瓶，就像《化身博士》（*Jekyll and Hyde*）里那服药粉——它的效力出自某种奇异的机缘。无论如何，那效力是十足的魔法。」
 
@@ -2701,7 +2746,7 @@ In the meantime, while these shopping expeditions were in progress, while Nelly 
 
 他们在伦敦过的那个礼拜真是惊人。有两天工夫，内莉忙着置办「行头」和「零零碎碎」，而且——这是她的本事——她把这份行头扮得漂亮极了。她捐弃了她那一阶层惯常嗜好的帝王的紫、地中海的蓝、刺耳朵的丁香紫，到末了扮出一位干净利落、轻快宜人的模样。
 
-与此同时，在这些购物远征进行之际——内莉正同那些高挑、黑袍、金发而威严的「典雅夫人」们磋商，她们执掌着布商与女帽匠最后几重奥秘——安布罗斯则在家中小罗素巷坐着，勾勒心中升起的几篇幻奇之作的轮廓。实际上，正是这些天里，他做了那些笔记，后来扩写成那本古怪的《为酒馆辩护》（*Defence of Taverns*）——如今已是收藏家求索的珍稀之书。人们猜想，可怜的帕尔默先生这位一本正经的人物提到梅里克后来的行止时那种阴郁的欲言又止，心里想的便是此书。他多半一行也没读过；但按寻常学界的标准，这书名确实算不得悦目。还得说一句：这本书得到的批评接待也并不怎么鼓舞人心。一家报纸坦白奇怪这样的书怎么会有人写、有人印；另一家用现成的套话痛斥作者是伟大禁酒运动的敌人；第三家——一位月刊评论家——宣称这本书叫他热血沸腾。然而，即使最严苛的道德家，本也该从卷首题词看出：猿、鸮与『古物』们（Apes and Owls and Antiques）底下藏着几分神秘——因为一个居心当真邪恶、荒唐的作者，绝不会去选这样一句题词：*Jalalúd-Din praised the behaviour of the Inebriated and drank water from the well*（「贾拉勒丁称许醉者的行止，自己却饮井中之水」）。可评论家们认定这是不知所云的胡话，不过是作者存心惹人恼火的全部打算里的一小部分。
+与此同时，在这些购物远征进行之际——内莉正同那些高挑、黑袍、金发而威严的「典雅夫人」们磋商，她们执掌着布商与女帽匠最后几重奥秘——安布罗斯则在家中小罗素巷坐着，勾勒心中升起的几篇幻奇之作的轮廓。实际上，正是这些天里，他做了那些笔记，后来扩写成那本古怪的《为酒馆辩护》（*Defence of Taverns*）——如今已是收藏家求索的珍稀之书。人们猜想，可怜的帕尔默先生这位一本正经的人物提到梅里克后来的行止时那种阴郁的欲言又止，心里想的便是此书。他多半一行也没读过；但按寻常学界的标准，这书名确实算不得悦目。还得说一句：这本书得到的批评接待也并不怎么鼓舞人心。一家报纸坦白奇怪这样的书怎么会有人写、有人印；另一家用现成的套话痛斥作者是伟大禁酒运动的敌人；第三家——一位月刊评论家——宣称这本书叫他热血沸腾。然而，即使最严苛的道德家，本也该从卷首题词看出：猿、鸮与「古物」们（Apes and Owls and Antiques）底下藏着几分神秘——因为一个居心当真邪恶、荒唐的作者，绝不会去选这样一句题词：*Jalalúd-Din praised the behaviour of the Inebriated and drank water from the well*（「贾拉勒丁称许醉者的行止，自己却饮井中之水」）。可评论家们认定这是不知所云的胡话，不过是作者存心惹人恼火的全部打算里的一小部分。
 
 ===Original===
 
@@ -2713,7 +2758,7 @@ The ménage rose late. What a relief it was to be free of the horrible bells tha
 
 粗略的底稿存于《笔记簿》（*Note Books*）第一册，至今未刊，或许也将一直如此。梅里克就是在布卢姆斯伯里那所寄宿公寓昏暗的临街前房（first floor front）里，坐在一张红木写字台（Davenport）前，匆匆记下他的提示与念头；那张写字台，在房东太太眼里是漂亮家具的登峰造极之作。
 
-这对「家眷」起身很晚。从卢普顿那些糟蹋人清梦的恐怖钟声里解放出来，想躺多久就安心躺多久，就着一杯茶抽一支两支晨烟，是何等的解脱！内莉是渐渐学会抽烟这门艺术的。起初她一点也不喜欢那味道，可这门道本身那种亡命的大胆 mischief 支撑着她，她便坚持了下去。他们就这样荒废着一天里最好的时辰；这时安布罗斯会让一长列教师的队伍从床脚前走过，每人经过时都说出他那句标志性的惊骇之词，然后话说到一半，便被某种无形的力量卷走。于是切森便这样全身装束齐备——教士袍、方帽与学位袍一件不少——登场：
+这对「家眷」起身很晚。从卢普顿那些糟蹋人清梦的恐怖钟声里解放出来，想躺多久就安心躺多久，就着一杯茶抽一支两支晨烟，是何等的解脱！内莉是渐渐学会抽烟这门艺术的。起初她一点也不喜欢那味道，可这门道本身那股亡命而大胆的邪劲儿支撑着她，她便坚持了下去。他们就这样荒废着一天里最好的时辰；这时安布罗斯会让一长列教师的队伍从床脚前走过，每人经过时都说出他那句标志性的惊骇之词，然后话说到一半，便被某种无形的力量卷走。于是切森便这样全身装束齐备——教士袍、方帽与学位袍一件不少——登场：
 
 ===Original===
 
@@ -2781,11 +2826,11 @@ The game amused Nelly, more from its accompanying “business” and facial expr
 
 ===Chinese===
 
-「多谢您的好意，先生，也没忘了您是位牧师——可是得啦！人不能样样俱全。我那可怜的母亲，像我方才说的，先生，她翻来覆去地说，她要是像有的人那样精明，单凭我拿给您看的这味草药，先生，就能发财，发的是金子的财。
+「多谢您的好意，先生，也没忘了您是位牧师——可是得啦！人不能样样俱全。我那可怜的母亲，像我方才说的，先生，她翻来覆去地说，她要是像有的人那样精明，单凭我拿给您看的这味草药，先生，就能发财，发的是金子的财。」
 
-「哎呀，贝尔珀太太！您深深引起了我的兴趣。我常想，我们把仁厚大地慷慨的赠与弃置不顾——我们无疑*确实*弃置不顾——是何等错误。您那令人痛悼的母亲用这剂特效药，成效卓著？
+「哎呀，贝尔珀太太！您深深引起了我的兴趣。我常想，我们把仁厚大地慷慨的赠与弃置不顾——我们无疑*确实*弃置不顾——是何等错误。您那令人痛悼的母亲用这剂特效药，成效卓著？」
 
-「老天爷呀，切森博士！大象也顶不住它，鲸鱼也一样，因为它比 Brew 过炸过的最猛烈的火药还猛，比那些大夫铺子里的龌龊垃圾好上一万倍——那些铺子叫你掏一大笔钱，依我说，先生，药效还不及甘汞（calomel）。不过就算它是最强中的最强，我拿福音起誓，比起我那可怜的母亲配的来，它还是弱项；马奇莫德尔（Much Moddle）教区随便哪个人都会这样告诉你——不管男女老幼，凡是吃过一剂马乔兰太太的合药（Mrs. Marjoram's Mixtures）还能活下来的，到死那天都记得它。还有我那可怜的老母亲，她是那样逗乐——再没有比她更快活的女人了，我真的信；跛脚提琴手汤姆·科珀斯（Tom Copus）结婚那天，可怜的母亲！她腿坏得几乎走不动，可她非去不可；她趁人人望着别处，悄悄往啤酒里搀了一点合药！可怜的宝贝儿！像她后来自己说的，『欢乐才配婚姻』；这话千真万确；那天凡是没碰啤酒的人都欢欢喜喜，他们偏爱烈酒——可怜的母亲够不着，酒给锁起来了——我说这是一桩下流的卑鄙勾当，永远都这么说。」
+「老天爷呀，切森博士！大象也顶不住它，鲸鱼也一样，因为它比历来酿造或炸响过的最猛烈的火药还猛，比那些大夫铺子里的龌龊垃圾好上一万倍——那些铺子叫你掏一大笔钱，依我说，先生，药效还不及甘汞（calomel）。不过就算它是最强中的最强，我拿福音起誓，比起我那可怜的母亲配的来，它还是弱项；马奇莫德尔（Much Moddle）教区随便哪个人都会这样告诉你——不管男女老幼，凡是吃过一剂马乔兰太太的合药（Mrs. Marjoram's Mixtures）还能活下来的，到死那天都记得它。还有我那可怜的老母亲，她是那样逗乐——再没有比她更快活的女人了，我真的信；跛脚提琴手汤姆·科珀斯（Tom Copus）结婚那天，可怜的母亲！她腿坏得几乎走不动，可她非去不可；她趁人人望着别处，悄悄往啤酒里搀了一点合药！可怜的宝贝儿！像她后来自己说的，『欢乐才配婚姻』；这话千真万确；那天凡是没碰啤酒的人都欢欢喜喜，他们偏爱烈酒——可怜的母亲够不着，酒给锁起来了——我说这是一桩下流的卑鄙勾当，永远都这么说。」
 
 ===Original===
 
@@ -2801,9 +2846,9 @@ The game amused Nelly, more from its accompanying “business” and facial expr
 
 「够了，贝尔珀太太，够了！您已充分使我信服已故马乔兰太太药典的威力。承您不弃，贝尔珀太太，我们就照莎士比亚的说法，把这药配得『又稠又厚』（slab and thick）吧。」
 
-「老天保佑您这颗好心，先生，您待我素来又好又厚道；这里的药要是不够把整个卢普顿城的人都成殓出去，您就管我叫荷兰女人，可我从来不是，可怜的贝尔珀也不是。
+「老天保佑您这颗好心，先生，您待我素来又好又厚道；这里的药要是不够把整个卢普顿城的人都成殓出去，您就管我叫荷兰女人，可我从来不是，可怜的贝尔珀也不是。」
 
-「那可万万不能，贝尔珀太太。荷兰人属于大条顿族系的另一支；纵然当年本为同源，这两个族类也早已分化了。贝尔珀太太，我想，最负盛名的医家都承认：在那变化无常（虽然可爱）的春季，温和的轻泻剂大有益处？
+「那可万万不能，贝尔珀太太。荷兰人属于大条顿族系的另一支；纵然当年本为同源，这两个族类也早已分化了。贝尔珀太太，我想，最负盛名的医家都承认：在那变化无常（虽然可爱）的春季，温和的轻泻剂大有益处？」
 
 「上天保佑您，先生，您说的对，您一向对，要不怎么呢，博士？我那可怜的母亲配药时常说：『把他们捣腾干净，才是正经路数！』她捣药的时候总要大笑，笑得我真心怕她会炸了，浑身一直抖得像最好的牛奶冻。」
 
@@ -2819,11 +2864,11 @@ The Doctor’s voice happened to be shrill and piercing, with something of the t
 
 ===Chinese===
 
-「贝尔珀太太，您卸下了我心头一块石头。那么您以为，我向我的小朋友弗洛伊尔小姐（Miss Floyer）求婚的时候，将摆脱一切不正当的竞争？
+「贝尔珀太太，您卸下了我心头一块石头。那么您以为，我向我的小朋友弗洛伊尔小姐（Miss Floyer）求婚的时候，将摆脱一切不正当的竞争？」
 
-「您会自由的，切森博士，先生，自由得像天上的小鸟；因为那些小子们一个也站不起来，要好几天躺着，呻吟和嚎叫将是活人说得出口的最好的话，到咽气时还会为您祝福。这样，先生，那位甜蜜的小姐——老天保佑她那颗好心——就全归您一人了；要是生下双胞胎，可别怪我！
+「您会自由的，切森博士，先生，自由得像天上的小鸟；因为那些小子们一个也站不起来，要好几天躺着，呻吟和嚎叫将是活人说得出口的最好的话，到咽气时还会为您祝福。这样，先生，那位甜蜜的小姐——老天保佑她那颗好心——就全归您一人了；要是生下双胞胎，可别怪我！」
 
-「贝尔珀太太，恕我直言，您的措辞在性情上未免超前了些。不过我相信您的心意是好的。哈！下午上课的钟声响了。
+「贝尔珀太太，恕我直言，您的措辞在性情上未免超前了些。不过我相信您的心意是好的。哈！下午上课的钟声响了。」
 
 博士的嗓音偏偏又尖又刺，带着几分梳齿蒙玻璃纸吹奏的音色；那位胖厨娘则用一种板油似的、沙哑的女低音说话。安布罗斯凭着天生的口技天赋把这些特点模仿得惟妙惟肖，又配上相称的滑稽身段和手势为这出戏增色，内莉对其中妙处的赏鉴热烈极了。
 
@@ -2849,7 +2894,7 @@ Under these odd circumstances, then, he laid the foundations of his rare and pre
 
 ===Chinese===
 
-于是，在这些古怪的境况下，他打下了那部稀罕而珍贵的《为酒馆辩护》的地基；有幸藏有抄本的人，如今把它称作一部独一无二、金光灿烂的论著。虽然他后来添了许多，又随意地翻改重排，这最初的底稿却自有一种元气淋漓的新鲜气，别有一种可爱。比如试看那一段「全世界被清醒淹没」的描写：一种致命的「无醉」状态把人的一切造物与思虑一笔勾销、尽数毁灭，整个国家眼看就要因为缺少好酒和好的酒客而灭亡。
+于是，在这些古怪的境况下，他打下了那部稀罕而珍贵的《为酒馆辩护》的地基；有幸藏有抄本的人，如今把它称作一部独一无二、金光灿烂的论著。虽然他后来添了许多，又随意地翻改重排，这最初的底稿却自有一种元气淋漓的新鲜气，别有一种可爱。比如试看那一段「全世界被清醒淹没」的描写：一种致命的「无醉」状态把人的一切造物与思虑一笔勾销、尽数毁灭，整个国家眼看就要因为缺少好酒和好的酒客而灭亡。他指出，由于人们对狄俄尼索斯秘仪的这种可悲漠视，人类正从自己曾登临的伟岸高处急速跌落，濒临退回禽兽般喑哑、盲目而无助境地的迫切危险，实在大有理由令人惊惧。
 
 ===Original===
 
@@ -2903,7 +2948,7 @@ Under these odd circumstances, then, he laid the foundations of his rare and pre
 
 「请记下拉伯雷和『*神圣酒瓶*（La Dive Bouteille）』。
 
-「请把想象放回十三世纪一座哥特式大教堂里，参列一台大弥撒。然后走到最近的一座小伯利恒会堂（Little Bethel）去，看，听。想一想两座建筑的差别，想一想在一座里敬拜的人、在另一座里坐着听讲与挑剔的人的差别。醉者与醒者的差别，全陈列在他们的作品里。小伯利恒之于廷特恩（Tintern），恰如清醒之于沉醉。
+「请把想象放回十三世纪一座哥特式大教堂里，参列一台大弥撒。然后走到最近的一座小伯特利会堂（Little Bethel）去，看，听。想一想两座建筑的差别，想一想在一座里敬拜的人、在另一座里坐着听讲与挑剔的人的差别。醉者与醒者的差别，全陈列在他们的作品里。小伯特利之于廷特恩（Tintern），恰如清醒之于沉醉。
 
 「现代文明在许多方面进步了？是的。会堂添了灰泥的门脸。廷特恩修道院的建造者全然不识这种材料。进步？进步是什么？免于过度、免于铺张、免于狂热？小小的新教徒生意人自然免于这一切。可是掺假的乐趣竟要成为人类种族的最后目标、最后的入门礼吗？*Caelumque tueri*（仰望天穹）——给糖里掺砂子？
 
@@ -2935,7 +2980,7 @@ Under these odd circumstances, then, he laid the foundations of his rare and pre
 
 ===Chinese===
 
-「我怀疑我们是否当真能做出这番努力。黑人、恶臭、荒凉、毒药、地狱的噩梦——我疑心这些东西早已渗入我们思想的形体与模子。我们是醒着的；也许酒馆的门从此对我们永远关闭了。
+「我怀疑我们是否当真能做出这番努力。煤灰、恶臭、荒凉、毒药、地狱的噩梦——我疑心这些东西早已渗入我们思想的形体与模子。我们是醒着的；也许酒馆的门从此对我们永远关闭了。
 
 「偶尔，也许，在越来越稀罕的间隔里，我们当中会有几个人隔着紧闭的门，极微弱地听见门内那神圣疯癫的遥远回声：
 
@@ -2985,7 +3030,7 @@ Under these odd circumstances, then, he laid the foundations of his rare and pre
 
 「通风与卫生，各尽其用，自然都好。可要是叫人在一座通风良好、卫生达标的地狱里过上一整天，没有吃的，没有喝的，恐怕很难令人满意。一个人正在饥渴里灭亡的时候，卫生似乎就无关紧要了。
 
-「伟大的饮者之国若能复辟，那该何等奇妙，何等荣耀！只要我们能把醒者一族的大权一扫而空——建厂的、制毒的、政客、坏书坏画的制造者，连小伯利恒会堂和米尔德梅（Mildmay）副牧师先生（一连串否定命题）的道德一起——那时请想象：大沉醉的大光明照在每一张脸上，而且凡属人手的造物，从大教堂到削铅笔的小刀，无一不带酒馆的印记！全世界是一场盛大的节庆；每一口井都是烈酒的泉源；每一条河流淌着新酒；圣格拉尔从萨拉斯（Sarras）迎回，复归于科尔-阿本尼克那可畏的圣龛；*神圣酒瓶*的神谕再度自由吐露；荒废的葡萄园重新繁茂，四围围着闪光的、永固的城墙！那时我们又将听见古老的歌，他们将跳起古老的舞——那蒙福而被赎回的子民，永恒酒馆的同席共餐者与共盏对饮者。」
+「伟大的饮者之国若能复辟，那该何等奇妙，何等荣耀！只要我们能把醒者一族的大权一扫而空——建厂的、制毒的、政客、坏书坏画的制造者，连小伯特利会堂和米尔德梅（Mildmay）副牧师先生（一连串否定命题）的道德一起——那时请想象：大沉醉的大光明照在每一张脸上，而且凡属人手的造物，从大教堂到削铅笔的小刀，无一不带酒馆的印记！全世界是一场盛大的节庆；每一口井都是烈酒的泉源；每一条河流淌着新酒；圣格拉尔从萨拉斯（Sarras）迎回，复归于科尔-阿本尼克那可畏的圣龛；*神圣酒瓶*的神谕再度自由吐露；荒废的葡萄园重新繁茂，四围围着闪光的、永固的城墙！那时我们又将听见古老的歌，他们将跳起古老的舞——那蒙福而被赎回的子民，永恒酒馆的同席共餐者与共盏对饮者。」
 
 ===Original===
 
@@ -3083,7 +3128,7 @@ It is not known how many of these *krugs* he emptied. It was, as has been noted,
 
 ===Chinese===
 
-「你得知道，内莉亲爱的，」他说，「巴努日（Panurge）的婚事——它在适当的时日成礼（遵照圣瓶的谕示和劝告）——决不是一桩有幸的婚事。因为，不听庞大固埃（Pantagruel）的一切劝告、不听约翰修士的一切劝告、也不听他一切朋友的劝告，巴努日在一阵乖戾与固执发作之下，娶了图尔城（Tours）昆康格罗涅街（Rue Quincangrogne）上卖青酱的小老头那个斜眼驼背的女儿——过几天你就要亲眼看见那地方，那时你就全都明白了。你还不明白？我的孩子，这就是不敬，因为你这是在指控时代精神（Zeitgeist）；而时代精神确乎是从古以来唯一的神，你在赫胥黎（Huxley）和斯宾塞（Spencer）的书里、在各大报的一切社论里，会看见更充分的论证。*Quod erat demonstrandum*（这就证明了）。再说明白一点：你得知道，等我死了——那时我是一位真正的伟人——成千上万的人将从地球的各个角落——美国更不会忘掉——来到卢普顿。他们会来，死死盯着老庄园——墙上会有一块关于我的铭文；他们会在公学里消磨几个钟头；他们会绕着操场走一整圈；他们还会从『溪地』和『石坑』上掰下小碎片带走。然后他们会去参观硫酸厂、化肥厂和免费图书馆，以及卢普顿城所有的别的臭水坑和粪池；最后欣赏一下米德兰铁路货运站的风景。然后他们会说：『*现在*我们懂他了；*现在*看得出，他的一切灵感都是从那可爱的老学校和奇妙的英格兰乡野得来的。』所以你看，等我领你看过昆康格罗涅街，你就会完全明白这段历史。让我们喝吧；世界再不会被淹没了，不必害怕。
+「你得知道，内莉亲爱的，」他说，「巴努日（Panurge）的婚事——它在适当的时日成礼（遵照圣瓶的谕示和劝告）——决不是一桩有幸的婚事。因为，不听庞大固埃（Pantagruel）的一切劝告、不听约翰修士的一切劝告、也不听他一切朋友的劝告，巴努日在一阵乖戾与固执发作之下，娶了图尔城（Tours）昆康格罗涅街（Rue Quincangrogne）上卖青酱的小老头那个斜眼驼背的女儿——过几天你就要亲眼看见那地方，那时你就全都明白了。你还不明白？我的孩子，这就是不敬，因为你这是在指控时代精神（Zeitgeist）；而时代精神确乎是从古以来唯一的神，你在赫胥黎（Huxley）和斯宾塞（Spencer）的书里、在各大报的一切社论里，会看见更充分的论证。*Quod erat demonstrandum*（这就证明了）。再说明白一点：你得知道，等我死了——那时我是一位真正的伟人——成千上万的人将从地球的各个角落——美国更不会忘掉——来到卢普顿。他们会来，死死盯着老庄园——墙上会有一块关于我的铭文；他们会在大学堂里消磨几个钟头；他们会绕着操场走一整圈；他们还会从『溪地』和『石坑』上掰下小碎片带走。然后他们会去参观硫酸厂、化肥厂和免费图书馆，以及卢普顿城所有的别的臭水坑和粪池；最后欣赏一下米德兰铁路货运站的风景。然后他们会说：『*现在*我们懂他了；*现在*看得出，他的一切灵感都是从那可爱的老学校和奇妙的英格兰乡野得来的。』所以你看，等我领你看过昆康格罗涅街，你就会完全明白这段历史。让我们喝吧；世界再不会被淹没了，不必害怕。
 
 ===Original===
 
@@ -3091,7 +3136,7 @@ It is not known how many of these *krugs* he emptied. It was, as has been noted,
 
 ===Chinese===
 
-「可是事实仍然是：巴努日娶了上面那个丑八怪之后，一塌糊涂地不幸。他同太太讲理，用尽一切已知的语言，外加几种未知的语言，全是白费；因为照她的说法，她只懂两种语言：一种是图赖讷话，另一种是棍棒话，这后一种她教会巴努日所用的法子叫*per modum passionis*（受难式）——也就是打他，打得那样透，可怜的倒霉鬼（Pilgarlic）从头到脚没有一块好肉。他是个好性的小个子，却是自古以来的头号懦夫。请信我，尊贵的饮者们、无价的……内莉，自从乐园从亚当手里坠落以来，从来不曾有人像这巴努日那样苦命。这是真道；我在厄琉西斯（Eleusis）秘仪里听来的。你要问毛病出在哪儿？咳，首先，这个下流坯——他们恨她入骨，都管她叫「致命生命」（La Vie Mortale）——这个下流坯，我说：你以为提琴拉出最后一个音、贺客们涌去『三条七鳃鳗』酒馆捕杀某条虫的时候，她干了什么？——那条虫，可以断定是不朽的，因为它至今没有死！好了，那么巴努吉太太干了什么？不过如此：她把她那位极好而忠实的丈夫剥了个精光。你想必还记得当年巴努日怎样拿庞大固埃给他的钱打水漂，他拿还在穗上的谷子去典押——细究起来，是在下种之前。说实在的，这位好性子的小个子从来身无分文，因此庞大固埃越发疼他。所以神圣酒瓶降下神谕、巴努日选定配偶的时候，庞大固埃便让他见识了自己把一个出手阔绰的人看重到何等程度：他送他的那宗财宝，圣加蒂安（St. Gatien）钟楼底下住的金匠们至今饭前还要谈论，因为一谈论便口中生津，而唾液的分泌大有益于消化：此事可参读盖伦（Galen）。你要想知道这财宝何等辉煌，得去图尔总主教府（Archevêché）的藏书楼，他们会给你看一部猪皮装帧的大书，书名我忘了。可那部书不是别的，正是庞大固埃送给巴努日的婚礼厚礼的清单；我可以告诉你，里面有惊人的东西，单说国币，就从来没有一份礼物比得上；国币之外还有古钱，名字如今已无法索解——而且要等科克西格吕（Coqcigrues）降临之日才可索解。比如有一枚大金索尔（Sol），有人说它是自成一体的小世界，说得不假；还有数不清的『明星币』（Étoiles），全是铸过的最纯的银；还有『守护天使币』（Anges-Gardiens），学者们认为最初当在昂热（Angers）开铸，也有人说它们就是我们的『天使币』（Angels）；至于『天堂玫瑰币』（Roses de Paradis）和『不凋王冠币』（Couronnes Immortelles），我想他要多少有多少。美人儿和欢愉是留作零花的；零钱有时是大利。而如我所说，巴努日刚娶了昆康格罗涅街那个天杀的女儿，她就把他偷了个干干净净，直到最后一个铜板法寻。实际情况是：那女人是个女巫；她还是别的什么东西，这个眼下按下不表。可是，你信不信由你，她施在巴努日身上的法术竟使他自以为是个十足的乞丐。于是他看着自己的金索尔说：『那有什么用？不过一块亮闪闪的大疙瘩：我天天都能看见。』人们说：『那么那些守护天使币呢？』他答道：『在哪儿呢？你见过吗？*我*是从来没见过。拿给我看看。』其余一切莫不如此；而与此同时，那恶婆娘又打又捶又捶打他，打得他眼里永远含着泪，据说全世界都听得见他的嚎叫。人人都说他把事情办得漂亮，将来不得好死。
+「可是事实仍然是：巴努日娶了上面那个丑八怪之后，一塌糊涂地不幸。他同太太讲理，用尽一切已知的语言，外加几种未知的语言，全是白费；因为照她的说法，她只懂两种语言：一种是都兰话，另一种是棍棒话，这后一种她教会巴努日所用的法子叫*per modum passionis*（受难式）——也就是打他，打得那样透，可怜的倒霉鬼（Pilgarlic）从头到脚没有一块好肉。他是个好性的小个子，却是自古以来的头号懦夫。请信我，尊贵的饮者们、无价的……内莉，自从乐园从亚当手里坠落以来，从来不曾有人像这巴努日那样苦命。这是真道；我在厄琉西斯（Eleusis）秘仪里听来的。你要问毛病出在哪儿？咳，首先，这个下流坯——他们恨她入骨，都管她叫『致命生命』（La Vie Mortale）——这个下流坯，我说：你以为提琴拉出最后一个音、贺客们涌去『三条七鳃鳗』酒馆捕杀某条虫的时候，她干了什么？——那条虫，可以断定是不朽的，因为它至今没有死！好了，那么巴努日太太干了什么？不过如此：她把她那位极好而忠实的丈夫剥了个精光。你想必还记得当年巴努日怎样拿庞大固埃给他的钱打水漂，他拿还在穗上的谷子去典押——细究起来，是在下种之前。说实在的，这位好性子的小个子从来身无分文，因此庞大固埃越发疼他。所以神圣酒瓶降下神谕、巴努日选定配偶的时候，庞大固埃便让他见识了自己把一个出手阔绰的人看重到何等程度：他送他的那宗财宝，圣加蒂安（St. Gatien）钟楼底下住的金匠们至今饭前还要谈论，因为一谈论便口中生津，而唾液的分泌大有益于消化：此事可参读盖伦（Galen）。你要想知道这财宝何等辉煌，得去图尔总主教府（Archevêché）的藏书楼，他们会给你看一部猪皮装帧的大书，书名我忘了。可那部书不是别的，正是庞大固埃送给巴努日的婚礼厚礼的清单；我可以告诉你，里面有惊人的东西，单说国币，就从来没有一份礼物比得上；国币之外还有古钱，名字如今已无法索解——而且要等科克西格吕（Coqcigrues）降临之日才可索解。比如有一枚大金索尔（Sol），有人说它是自成一体的小世界，说得不假；还有数不清的『明星币』（Étoiles），全是铸过的最纯的银；还有『守护天使币』（Anges-Gardiens），学者们认为最初当在昂热（Angers）开铸，也有人说它们就是我们的『天使币』（Angels）；至于『天堂玫瑰币』（Roses de Paradis）和『不凋王冠币』（Couronnes Immortelles），我想他要多少有多少。美人儿和欢愉是留作零花的；零钱有时是大利。而如我所说，巴努日刚娶了昆康格罗涅街那个天杀的女儿，她就把他偷了个干干净净，直到最后一个铜板法寻。实际情况是：那女人是个女巫；她还是别的什么东西，这个眼下按下不表。可是，你信不信由你，她施在巴努日身上的法术竟使他自以为是个十足的乞丐。于是他看着自己的金索尔说：『那有什么用？不过一块亮闪闪的大疙瘩：我天天都能看见。』人们说：『那么那些守护天使币呢？』他答道：『在哪儿呢？你见过吗？*我*是从来没见过。拿给我看看。』其余一切莫不如此；而与此同时，那恶婆娘又打又捶又捶打他，打得他眼里永远含着泪，据说全世界都听得见他的嚎叫。人人都说他把事情办得漂亮，将来不得好死。
 
 ===Original===
 
@@ -3107,7 +3152,7 @@ It is not known how many of these *krugs* he emptied. It was, as has been noted,
 
 ===Chinese===
 
-「于是可怜的巴努日的境况，又凄惶又悲苦。末了，他实在熬得受不了，便趁太太一次打盹，溜到好人庞大固埃那里，把全部原委和盘托出——真是一笔糊涂苦账——庞大固埃听了，悲不自胜，泪珠滚滚而下，照最精的几何学家的测算，每一滴眼泪不多不少含着一百一十八加仑的水。这位伟人看出事情已入绝境；他说，能不能补救，天知道；但确定无疑的是，这样的事体不能急办，它可不是一局推半便士铜板的小戏，两加仑酒的工夫就能了结。所以他劝巴努日耐着性子，跟太太凑合几千年，同时再看情形设法。但为防他耐心耗尽，他给了他一种古怪的药，是震旦大山脉（Mountains of Cathay）上那位大术士配制的，叫他在太太的杯子里滴——他自己虽说没得喝，她可是每天醉三回，睡得越久，他便得一刻清静。巴努日忠实地照办了，不时得点安歇；据说那妖婆鼾声喷鼻的时候，他侥幸还能弄到一滴对路的货——大桶里那种上好的老陈酿（Stingo）——他舐它舐得像小猫舐奶油那样急切。另外有人作证：他的丑太太在日头底下睡觉的时候，他有一两回重操了那种伤心的旧营生；马耶（Maille）街上的娘儿们毫不讳言她们的见解，说他的旧情人苏菲娅太太（Madame Sophia）曾被人瞧见鬼鬼祟祟地在那所房子里进出，门一关上帝才知道里头干的什么。不过图赖讷人向来爱传闲话，耳朵里听来的不能全信。那些不知羞的造谣专家——大着胆子说他一位情妇安置在耶路撒冷，一位在厄琉西斯，一位在埃及，还有多到抵得上土耳其大帝后宫一半的，散布在亚细亚的城镇乡村——我就略去不提了；可我确实相信，黑角落里有亲吻，屋里隔着一道帘子的那间屋子若能开口，讲得出的古怪事情不少。然而致命生命（瘟她！）醒着的时候总比睡着的多，她一醒，巴努日的日子更没法过。因为你要知道，那女人一点不傻，她看得明明白白：有事情在暗中进行了。大桶里的陈酿短了成色，不止一回她把丈夫撞见——他看上去几乎快乐——她便抄起整个房子砸在他耳朵上。还有一回，苏菲娅太太失手掉了戒指；又有一回，这位甜姐儿一天早晨来的那股香水浓得熏透了整所宅子，致命生命一觉醒来，满屋像教堂。那回可有好戏，我向你担保；一边到昂布瓦斯（Amboise）、一边到吕伊讷（Luynes），家家都听得见噼啪的打砸、咒骂、尖叫与哀号；那一年卢瓦尔河因巴努日的眼泪涨出堤岸十英尺。作为惩罚，她打发他去搞工业：他造了一万座臭气工厂、两万根烟囱，世上一切树叶、树木、绿草、鲜花都熏黑而死，一切水流都下了毒，卢瓦尔河里没有河鲈了，鲑鱼在希农集市上卖到一磅四十索尔。至于男男女女，都变成了黄皮的猿猴，听一个叫加尔文（Calvin）的糟老头说教；他告诉他们，人人都要永远沉沦（他自己和他的朋友除外）；他们觉得这教义非常安慰人心，而且大概也不错，因为他们有足够的见识，知道自己早已沉沦了一大半。我不知道巴努日这一回的命苦些，还是另一回苦些——那回他太太搜出一本他手写的书，从头到尾满满是诗：有的是关于庞大固埃送他的那份奇宝的，据说他早把它忘了；有的是寄给他那些旧日的轻情妇人的诗章，还有整整一部史诗，颂扬他的首席情人苏菲娅。那一下，可真是魔鬼要现世了；面包和白水、鞭子与酷刑，整日价伺候着；致命生命发下大誓，他再犯一回，就把他打发到曼彻斯特去过一辈子；他一听，吓得魂飞魄散，昏死过去，躺得像一截木头，人人都当他已经死了。
+「于是可怜的巴努日的境况，又凄惶又悲苦。末了，他实在熬得受不了，便趁太太一次打盹，溜到好人庞大固埃那里，把全部原委和盘托出——真是一笔糊涂苦账——庞大固埃听了，悲不自胜，泪珠滚滚而下，照最精的几何学家的测算，每一滴眼泪不多不少含着一百一十八加仑的水。这位伟人看出事情已入绝境；他说，能不能补救，天知道；但确定无疑的是，这样的事体不能急办，它可不是一局推半便士铜板的小戏，两加仑酒的工夫就能了结。所以他劝巴努日耐着性子，跟太太凑合几千年，同时再看情形设法。但为防他耐心耗尽，他给了他一种古怪的药，是震旦大山脉（Mountains of Cathay）上那位大术士配制的，叫他在太太的杯子里滴——他自己虽说没得喝，她可是每天醉三回，睡得越久，他便得一刻清静。巴努日忠实地照办了，不时得点安歇；据说那妖婆鼾声喷鼻的时候，他侥幸还能弄到一滴对路的货——大桶里那种上好的老陈酿（Stingo）——他舐它舐得像小猫舐奶油那样急切。另外有人作证：他的丑太太在日头底下睡觉的时候，他有一两回重操了那种伤心的旧营生；马耶（Maille）街上的娘儿们毫不讳言她们的见解，说他的旧情人苏菲娅太太（Madame Sophia）曾被人瞧见鬼鬼祟祟地在那所房子里进出，门一关上帝才知道里头干的什么。不过都兰人向来爱传闲话，耳朵里听来的不能全信。那些不知羞的造谣专家——大着胆子说他一位情妇安置在耶路撒冷，一位在厄琉西斯，一位在埃及，还有多到差不多抵得上土耳其大帝后宫全数的，散布在亚细亚的城镇乡村——我就略去不提了；可我确实相信，黑角落里有亲吻，屋里隔着一道帘子的那间屋子若能开口，讲得出的古怪事情不少。然而致命生命（瘟她！）醒着的时候总比睡着的多，她一醒，巴努日的日子更没法过。因为你要知道，那女人一点不傻，她看得明明白白：有事情在暗中进行了。大桶里的陈酿短了成色，不止一回她把丈夫撞见——他看上去几乎快乐——她便抄起整个房子砸在他耳朵上。还有一回，苏菲娅太太失手掉了戒指；又有一回，这位甜姐儿一天早晨来的那股香水浓得熏透了整所宅子，致命生命一觉醒来，满屋像教堂。那回可有好戏，我向你担保；一边到昂布瓦斯（Amboise）、一边到吕伊讷（Luynes），家家都听得见噼啪的打砸、咒骂、尖叫与哀号；那一年卢瓦尔河因巴努日的眼泪涨出堤岸十英尺。作为惩罚，她打发他去搞工业：他造了一万座臭气工厂、两万根烟囱，世上一切树叶、树木、绿草、鲜花都熏黑而死，一切水流都下了毒，卢瓦尔河里没有河鲈了，鲑鱼在希农集市上卖到一磅四十索尔。至于男男女女，都变成了黄皮的猿猴，听一个叫加尔文（Calvin）的糟老头说教；他告诉他们，人人都要永远沉沦（他自己和他的朋友除外）；他们觉得这教义非常安慰人心，而且大概也不错，因为他们有足够的见识，知道自己早已沉沦了一大半。我不知道巴努日这一回的命苦些，还是另一回苦些——那回他太太搜出一本他手写的书，从头到尾满满是诗：有的是关于庞大固埃送他的那份奇宝的，据说他早把它忘了；有的是寄给他那些旧日的轻情妇人的诗章，还有整整一部史诗，颂扬他的首席情人苏菲娅。那一下，可真是魔鬼要现世了；面包和白水、鞭子与酷刑，整日价伺候着；致命生命发下大誓，他再犯一回，就把他打发到曼彻斯特去过一辈子；他一听，吓得魂飞魄散，昏死过去，躺得像一截木头，人人都当他已经死了。
 
 ===Original===
 
@@ -3115,7 +3160,7 @@ It is not known how many of these *krugs* he emptied. It was, as has been noted,
 
 ===Chinese===
 
-「这么些年月里，伟大的庞大固埃也并没有闲着。他看出事情已入绝境，便召集了普天下一切贤哲的第一千零一届大公会议；诸位神父到齐，在圣加蒂安堂望过大弥撒之后，会议便在卢瓦尔河畔草地上的一座华亭里开幕，亭址正在罗什科尔邦（Roche Corbon）的灯楼底下，因此这会议历来称为伟大而神圣的灯会。你想知道那地方在哪儿么？极容易：华亭旧址上如今开着一家上等酒馆，你可以在那儿吃到*马勒洛特*（malelotte）和炸小鱼（friture），喝到武弗雷（Vouvray）的琥珀酒，比图赖讷任何一家酒馆的都好。至于这届大会议事录的历史，还在写；迄今印出来的，*sub signo Lucernae cum permissu superiorum*（奉上级之允，以灯为记），不过两千卷大象对开本。然而，简短为是，可以这样说：灯会的诸位神圣神父听了庞大固埃的硕学们陈述的全案，把一切论证消化了，检视了判例，研究了教理，探究了隐秘的智慧，查考了教会法，搜检了《圣经》，剖分了教义，辨析了种种分别，答复了种种问题，最后异口同声地议定：普天之下救巴努日无他法，只有一条——他必须即刻去成就那至高、至贵、至荣的圣格拉尔寻求；天上地下，再没有别的路能把他从致命生命这祸害手里解放出来。
+「这么些年月里，伟大的庞大固埃也并没有闲着。他看出事情已入绝境，便召集了普天下一切贤哲的第一千零一届大公会议；诸位神父到齐，在圣加蒂安堂望过大弥撒之后，会议便在卢瓦尔河畔草地上的一座华亭里开幕，亭址正在罗什科尔邦（Roche Corbon）的灯楼底下，因此这会议历来称为伟大而神圣的灯会。你想知道那地方在哪儿么？极容易：华亭旧址上如今开着一家上等酒馆，你可以在那儿吃到*马勒洛特*（malelotte）和炸小鱼（friture），喝到武弗雷（Vouvray）的琥珀酒，比都兰任何一家酒馆的都好。至于这届大会议事录的历史，还在写；迄今印出来的，*sub signo Lucernae cum permissu superiorum*（奉上级之允，以灯为记），不过两千卷大象对开本。然而，简短为是，可以这样说：灯会的诸位神圣神父听了庞大固埃的硕学们陈述的全案，把一切论证消化了，检视了判例，研究了教理，探究了隐秘的智慧，查考了教会法，搜检了《圣经》，剖分了教义，辨析了种种分别，答复了种种问题，最后异口同声地议定：普天之下救巴努日无他法，只有一条——他必须即刻去成就那至高、至贵、至荣的圣格拉尔寻求；天上地下，再没有别的路能把他从致命生命这祸害手里解放出来。
 
 ===Original===
 
@@ -3193,7 +3238,7 @@ They looked over the list of strange eatables and, with the waiter’s help, dec
 
 ===Chinese===
 
-「那是个星期四的晚上，」安布罗斯多年后说，「我们商量着第二天一早、最迟星期六动身去图赖讷。在我心里那幅画永远鲜亮——低低的屋子，橡木的梁，闪亮的大酒杯，天花板上垂下的啤酒花，内莉坐在我对面，就着一只绿玻璃杯呷着带香的饮品。那是欢乐的最后之夜；而就在那时，欢乐里已织进了古怪的花样——法国人关于殉道的谈话，还有那尊圣徒像：指着他的受难伤痕，一身染色的圣衣，仰着一张入迷而得胜的脸；随后，从白色尖塔上那片齐鸣的钟声里，迸出了终局的凯歌与解救之歌。我想，正是这一层庄严的低音对比，使我的心越发轻了；我当时正处在那种古怪的心境里——人巴不得人家不懂自己才欢喜——所以我就给可怜的内莉讲了巴努日娶致命生命的故事；我敢说她准以为我醉了！
+「那是个星期四的晚上，」安布罗斯多年后说，「我们商量着第二天一早、最迟星期六动身去都兰。在我心里那幅画永远鲜亮——低低的屋子，橡木的梁，闪亮的大酒杯，天花板上垂下的啤酒花，内莉坐在我对面，就着一只绿玻璃杯呷着带香的饮品。那是欢乐的最后之夜；而就在那时，欢乐里已织进了古怪的花样——法国人关于殉道的谈话，还有那尊圣徒像：指着他的受难伤痕，一身染色的圣衣，仰着一张入迷而得胜的脸；随后，从白色尖塔上那片齐鸣的钟声里，迸出了终局的凯歌与解救之歌。我想，正是这一层庄严的低音对比，使我的心越发轻了；我当时正处在那种古怪的心境里——人巴不得人家不懂自己才欢喜——所以我就给可怜的内莉讲了巴努日娶致命生命的故事；我敢说她准以为我醉了！
 
 ===Original===
 
@@ -3273,7 +3318,7 @@ They looked over the list of strange eatables and, with the waiter’s help, dec
 
 ===Chinese===
 
-「内莉走进了这些摩尼教徒（Manichees）中间。她到过那软百叶帘、白纱帘与橡皮树以外的世界，回来向我交了她的呈报。这班猪猡还大谈戏园子的道德呢！在戏园子里——假如真有这回事——那不过是一个浪荡子和一个荡妇的相遇，双方以完全平等的身份来去，不施欺诈，不用假面。可这不像『主人』半夜三更溜进一个年轻姑娘的卧房，胳膊底下夹一部《圣经》——那部《圣经》给荒唐而娴熟地使用，以证明『主人』的心愿必须立刻照办，否则不但在今世，而且在来世，都要受严刑。你得记住，每个礼拜天，这姑娘都看见『主人』也许在教堂座席里虔诚地屈着身，也许充当领座员甚至教堂执事，更可能是在某座梦魇似的会堂里，替牧师的捐输添补。『主人』祷告起来热心得出奇；他对主说话，像人对人说话；到了动情段落，他的嗓音发哑，人人称他是个好人。他是一位执事，是『贫民保护人』（多体的名号！），是营造师，是不列颠与外国圣经公会（British and Foreign Bible Society）的热诚赞助人：一言以蔽之，他属于伟大的中产阶级——英格兰的脊梁，新教信仰的脊梁。他年年捐款给那家美意的学会——专司检控贩卖薄伽丘《十日谈》的书商。他有十个到十五个孩子，个个都是妈妈在园子里捡来的。
+「内莉走进了这些摩尼教徒（Manichees）中间。她到过那软百叶帘、白纱帘与橡皮树以外的世界，回来向我交了她的呈报。这班猪猡还大谈戏园子的道德呢！在戏园子里——假如真有这回事——那不过是一个浪荡子和一个荡妇的相遇，双方以完全平等的身份来去，不施欺诈，不用假面。可这不像『主人』半夜三更溜进一个年轻姑娘的卧房，胳膊底下夹一部《圣经》——那部《圣经》给荒唐而娴熟地使用，以证明『主人』的心愿必须立刻照办，否则不但在今世，而且在来世，都要受严刑。你得记住，每个礼拜天，这姑娘都看见『主人』也许在教堂座席里虔诚地屈着身，也许充当领座员甚至教堂执事，更可能是在某座梦魇似的会堂里，替牧师的捐输添补。『主人』祷告起来热心得出奇；他对主说话，像人对人说话；到了动情段落，他的嗓音发哑，人人称他是个好人。他是一位执事，是『贫民保护人』（多体面的名号！），是营造师，是不列颠与外国圣经公会（British and Foreign Bible Society）的热诚赞助人：一言以蔽之，他属于伟大的中产阶级——英格兰的脊梁，新教信仰的脊梁。他年年捐款给那家美意的学会——专司检控贩卖薄伽丘《十日谈》的书商。他有十个到十五个孩子，个个都是妈妈在园子里捡来的。
 
 ===Original===
 
@@ -3381,11 +3426,12 @@ Personally, I think that this failure of documents is to be lamented. The four p
 But, after all, I cannot be confident that he would get off so easily. Certainly he did not repeat the adventure of Little Russell Row, nor, so far as I am aware, did he address anyone besides his old schoolmaster in a Rabelaisian epistle. There are certain acts of lunacy which are like certain acts of heroism: they are hardly to be achieved twice by the same men.
 
 ===Chinese===
+
 说来不幸——或者说有幸：这全凭读者的趣味去裁断——随着伦敦之行这桩插曲，安布罗斯·梅里克（Ambrose Meyrick）生平的全部详尽材料至此告终。所能依凭的，只剩零星见闻的残片、散佚的短札与随笔；梅里克其余的生平，只能留存在朦胧而略带传说色彩的轮廓之中。
 
-就我个人而言，我以为文献的这一缺憾殊为可叹。前面四章主要写的是少年时代，因而写满了形形色色的蠢事。人们不禁要像可怜的内莉（Nelly）当年那样纳闷：这孩子的脑袋是否还清醒。倘若我们掌握他成年以后更充实的材料，或许就能把他一笔打发，断定他是个十足的怪人，但总的说来存心良善。
+就我个人而言，我以为文献的这一缺憾殊为可叹。前面四部主要写的是少年时代，因而写满了形形色色的蠢事。人们不禁要像可怜的内莉（Nelly）当年那样纳闷：这孩子的脑袋是否还清醒。倘若我们掌握他成年以后更充实的材料，或许就能把他一笔打发，断定他是个十足的怪人，但总的说来存心良善。
 
-然而说到底，我可不敢担保他便能这样轻易过关。诚然，他没有重演小拉塞尔街（Little Russell Row）的那桩奇遇；据我所知，除了致他旧日的业师，他也不曾再以拉伯雷式的书信惊扰第二个人。但癫狂之举自有若干种，恰如英雄壮举自有若干种：同一个人极难把它们做上第二遍。
+然而说到底，我可不敢担保他便能这样轻易过关。诚然，他没有重演小罗素巷（Little Russell Row）的那桩奇遇；据我所知，除了致他旧日的业师，他也不曾再以拉伯雷式的书信惊扰第二个人。但癫狂之举自有若干种，恰如英雄壮举自有若干种：同一个人极难把它们做上第二遍。
 
 ===Original===
 But Meyrick continued to do odd things. He became a strolling player instead of becoming a scholar of Balliol. If he had proceeded to the University, he would have encountered the formative and salutary influence of Jowett. He wandered up and down the country for two or three years with the actors, and writes the following apostrophe to the memory of his old company.
@@ -3423,11 +3469,12 @@ And after he had hung on the tree some hours, the infidels, enraged, as it is sa
 It was in this manner that Ambrose Meyrick gained Red Martyrdom and achieved the most glorious Quest and Adventure of the Sangraal.
 
 ===Chinese===
+
 一名躲过了那帮匪徒的本地基督徒事后讲述：他如何亲眼看见「那位外乡人安布罗修」被押解出来；那些人又如何把受钉者的圣像捧到他面前，要他唾弃它、用脚把它践踏。但他怀着极大的喜乐、忏悔与虔诚，亲吻了圣像。于是他们把他抬到村外一棵树下，把他钉在了树上。
 
 他在树上悬挂数个时辰之后，那些不信者——据说是被他脸上闪耀的极乐之光所激怒——用长矛把他杀害了。
 
-安布罗斯·梅里克便这样获得了红色殉道（Red Martyrdom），成就了圣格拉尔寻求（the Quest of the Sangraal）之中最光荣的寻求与历险。
+安布罗斯·梅里克便这样获得了红色殉道（Red Martyrdom），成就了圣格拉尔（the Sangraal）最光荣的寻求与历险。
 
 ## Endnotes / 尾注
 
@@ -3479,6 +3526,7 @@ It was in this manner that Ambrose Meyrick gained Red Martyrdom and achieved the
  Which now in Heaven must sound alway.
 
 ===Chinese===
+
 3. 下列诗节的译文曾刊载于塔列辛（Taliesin）所著《老巴德诗钞》（*Poems from the Old Bards*），布里斯托尔，1812 年：
  
  
@@ -3512,7 +3560,7 @@ It was in this manner that Ambrose Meyrick gained Red Martyrdom and achieved the
  鄙弃尘世浮华的前程，
  
 
- 把歌喉留给了人间的唱诗班，
+ 辞别了人间的唱诗班，
  
 
  而那歌声如今必在天上永世回响。
@@ -3558,9 +3606,8 @@ It was in this manner that Ambrose Meyrick gained Red Martyrdom and achieved the
  
 
 ===Chinese===
- 
- 
- 在索尔甜美的山谷，大卫传道；
+
+在索尔甜美的山谷，大卫传道；
  
 
  福音的音调如此感化了
@@ -3572,7 +3619,7 @@ It was in this manner that Ambrose Meyrick gained Red Martyrdom and achieved the
  使他们最凶厉的呼号化作柔和的音乐。
  
  
- 在索尔甜美的山谷，基比（Cybi）向
+ 在索尔甜美的山谷，赛比（Cybi）向
  
 
  傲慢的王侯传授神圣律法，
@@ -3593,14 +3640,13 @@ It was in this manner that Ambrose Meyrick gained Red Martyrdom and achieved the
  可我何时才能重温
  
 
- 在格拉迪丝（Gladys）臂弯里的天国时光？”
- 
- 
+ 在格拉迪丝（Gladys）臂弯里的天国时光？」
 
 ===Original===
  “Taliesin” was the pseudonym of an amiable clergyman, the Reverend Owen Thomas, for many years curate of Llantrisant. He died in 1820, at the great age of eighty-four. His original poetry in Welsh was reputed as far superior to his translations, and he made a very valuable and curious collection of “Cymric Antiquities,” which remains in manuscript in the keeping of his descendants. ↩︎
 4. A diamond. ↩︎
 
 ===Chinese===
-「塔列辛」是一位和蔼可亲的教士的笔名——欧文·托马斯牧师（Owen Thomas），多年担任兰特里桑特（Llantrisant）的助理牧师。他卒于 1820 年，享年八十四岁高龄。人们公认，他用威尔士语创作的原诗远胜于他的译作；他还编纂了一部十分珍贵而奇特的《基姆里古物集》（“Cymric Antiquities”），至今仍以手稿形式保存在他的后人手中。 ↩
+
+「塔列辛」是一位和蔼可亲的教士的笔名——欧文·托马斯牧师（Owen Thomas），多年担任兰特里桑特（Llantrisant）的助理牧师。他卒于 1820 年，享年八十四岁高龄。人们公认，他用威尔士语创作的原诗远胜于他的译作；他还编纂了一部十分珍贵而奇特的《基姆里古物集》（「Cymric Antiquities」），至今仍以手稿形式保存在他的后人手中。 ↩
 4. 一颗钻石。 ↩

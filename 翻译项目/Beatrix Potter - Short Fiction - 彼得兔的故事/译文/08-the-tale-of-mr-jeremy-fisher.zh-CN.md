@@ -10,13 +10,14 @@ For
  Cousin B.
 
 ===Chinese===
+
 献给
 
  斯蒂芬妮
 
  来自
 
- 表妹 B.
+ 表姐 B.
 
 ===Original===
 Once upon a time there was a frog called Mr. Jeremy Fisher; he lived in a little damp house amongst the buttercups at the edge of a pond.
@@ -46,13 +47,14 @@ The boat was round and green, and very like the other lily-leaves. It was tied t
 Mr. Jeremy took a reed pole, and pushed the boat out into open water. “I know a good place for minnows,” said Mr. Jeremy Fisher.
 
 ===Chinese===
-“我去挖些蚯蚓，钓一回鱼，给自己钓上一盘小鲦鱼当晚饭，”杰里米·费舍尔先生说，“要是能钓到五条以上，我就把我的朋友参事托勒密乌龟先生（Mr. Alderman Ptolemy Tortoise）和艾萨克·牛顿爵士（Sir Isaac Newton）请来一起吃。不过，那位参事老爷只吃沙拉。”
+
+「我去挖些蚯蚓，钓一回鱼，给自己钓上一盘小鲦鱼当晚饭，」杰里米·费舍尔先生说，「要是能钓到五条以上，我就把我的朋友参事托勒密乌龟先生（Mr. Alderman Ptolemy Tortoise）和艾萨克·牛顿爵士（Sir Isaac Newton）请来一起吃。不过，那位参事老爷只吃沙拉。」
 
 杰里米先生穿上一件橡胶雨衣，又套上一双亮晶晶的橡胶套鞋；他拿上钓竿和鱼篓，蹦蹦跳跳——一蹦一大步——地朝他停船的地方去了。
 
 那条小船圆圆的、绿绿的，跟别的睡莲叶子简直一模一样。它系在池塘正中一株水草上。
 
-杰里米先生撑起一根芦苇竿子，把小船撑到了开阔的水面上。“我知道一个钓小鲦鱼的好去处，”杰里米·费舍尔先生说。
+杰里米先生撑起一根芦苇竿子，把小船撑到了开阔的水面上。「我知道一个钓小鲦鱼的好去处，」杰里米·费舍尔先生说。
 
 ===Original===
 Mr. Jeremy stuck his pole into the mud and fastened the boat to it.
@@ -64,13 +66,14 @@ The rain trickled down his back, and for nearly an hour he stared at the float.
 “This is getting tiresome, I think I should like some lunch,” said Mr. Jeremy Fisher.
 
 ===Chinese===
+
 杰里米先生把竹竿插进淤泥里，把小船拴在了上面。
 
 然后他盘腿坐好，摆弄起他的钓具来。他有一只顶可爱的小红浮标。钓竿是一根结实的草茎，钓线是一根又细又长的白马尾毛，线的末端系着一条扭来扭去的小蚯蚓。
 
 雨水顺着他的后背往下淌，他差不多盯着浮标看了一个钟头。
 
-“这可真叫人腻烦，我想我该吃点午饭了，”杰里米·费舍尔先生说。
+「这可真叫人腻烦，我想我该吃点午饭了，」杰里米·费舍尔先生说。
 
 ===Original===
 He punted back again amongst the water-plants, and took some lunch out of his basket.
@@ -86,9 +89,10 @@ Once or twice something moved about with a rustle and a splash amongst the rushe
 “I trust that is not a rat,” said Mr. Jeremy Fisher; “I think I had better get away from here.”
 
 ===Chinese===
+
 他又撑着竿子回到水草丛里，从鱼篓里拿出些午饭来。
 
-“我要吃一块蝴蝶三明治，等这场阵雨过去，”杰里米·费舍尔先生说。
+「我要吃一块蝴蝶三明治，等这场阵雨过去，」杰里米·费舍尔先生说。
 
 一只好大的水甲虫从睡莲叶子底下钻了上来，一把钳住了他一只套鞋的脚趾头。
 
@@ -96,7 +100,7 @@ Once or twice something moved about with a rustle and a splash amongst the rushe
 
 池塘边上的芦苇丛里，有一两回传来什么东西窸窸窣窣、扑通扑通的响动。
 
-“但愿那不是一只老鼠，”杰里米·费舍尔先生说，“我看我还是离开这儿为好。”
+「但愿那不是一只老鼠，」杰里米·费舍尔先生说，「我看我还是离开这儿为好。」
 
 ===Original===
 Mr. Jeremy shoved the boat out again a little way, and dropped in the bait. There was a bite almost directly; the float gave a tremendous bobbit!
@@ -110,9 +114,10 @@ The stickleback floundered about the boat, pricking and snapping until he was qu
 And a shoal of other little fishes put their heads out, and laughed at Mr. Jeremy Fisher.
 
 ===Chinese===
+
 杰里米先生又把小船往外推了一点点，把鱼饵抛下水。几乎是一眨眼的工夫就有鱼来咬钩了；那浮标猛地一沉——好大的一个顿口！
 
-“一条小鲦鱼！一条小鲦鱼！我钩住它的鼻子啦！”杰里米·费舍尔先生一边喊，一边猛地扬起钓竿。
+「一条小鲦鱼！一条小鲦鱼！我钩住它的鼻子啦！」杰里米·费舍尔先生一边喊，一边猛地扬起钓竿。
 
 可这真是个可怕的意外！钓上来的根本不是一条溜光滚圆的小鲦鱼，杰里米先生钓上来的，是浑身长满了刺的小杰克·夏普——一条棘鱼（Jack Sharp the stickleback）！
 
@@ -132,9 +137,10 @@ Mr. Jeremy bounced up to the surface of the water, like a cork and the bubbles o
 He scrambled out on the first bank he came to, and he hopped home across the meadow with his macintosh all in tatters.
 
 ===Chinese===
+
 就在杰里米先生垂头丧气地坐在船边上——一边吮着被扎疼的手指头，一边往水里张望——的时候，一件更糟的事儿发生了；要不是杰里米先生穿着那件橡胶雨衣，这可真是一件可怕透顶的事儿呢！
 
-一条硕大无朋的大鳟鱼蹿了上来——噗噜-啪-啪-啪-啪！水花四溅——它咔嚓一口，咬住了杰里米先生，“哎哟！哎哟！哎哟！”——接着它一转身，一个猛子扎到了塘底！
+一条硕大无朋的大鳟鱼蹿了上来——噗噜-啪-啪-啪-啪！水花四溅——它咔嚓一口，咬住了杰里米先生，「哎哟！哎哟！哎哟！」——接着它一转身，一个猛子扎到了塘底！
 
 可那鳟鱼嫌弃橡胶雨衣的味道，不到半分钟，就又把他一口吐了出来；它吞下去的，只有杰里米先生的那双套鞋。
 
@@ -154,7 +160,8 @@ And Mr. Alderman Ptolemy Tortoise brought a salad with him in a string bag.
 And instead of a nice dish of minnows—they had a roasted grasshopper with ladybird sauce; which frogs consider a beautiful treat; but I think it must have been nasty!
 
 ===Chinese===
-“幸亏那不是一条梭子鱼！”杰里米·费舍尔先生说，“我的钓竿和鱼篓都丢了；不过这也没多大要紧，反正我敢说，我今后再也不敢去钓鱼啦！”
+
+「幸亏那不是一条梭子鱼！」杰里米·费舍尔先生说，「我的钓竿和鱼篓都丢了；不过这也没多大要紧，反正我敢说，我今后再也不敢去钓鱼啦！」
 
 他在手指头上贴了几块胶布，他的两位朋友也都来赴宴了。他拿不出鱼来招待他们，可储藏室里还藏着点别的东西。
 

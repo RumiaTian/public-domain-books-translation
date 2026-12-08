@@ -58,9 +58,10 @@ It was two days after the Fructidor Riots. Paul Déroulède and the woman Juliet
 But this was not all. When Arras fell into the hands of the Revolutionary army, and a regular cordon was formed round the town, so that not a single royalist traitor might escape, some three score women and children, twelve priests, the old aristocrats Chermeuil, Delleville and Galipaux and many others, managed to pass the barriers and were never recaptured.
 
 ===Chinese===
+
 时辰已晚，那座沸腾喧嚣的大都市正渐归沉睡，市声传到如今已遭废弃的杜伊勒里宫中这间僻远的小房间，只余下一缕隐约而遥远的回响。
 
-这时距果月骚乱已过去两天。保罗·德鲁莱德（Paul Déroulède）和那个叫朱丽叶特·马尔尼（Juliette Marny）的女人，双双被判死刑，却真真切切地被人从囚车上凭空劫走了——那辆囚车正要把他们从司法大厅押往卢森堡监狱；而公共安全委员会又刚刚得到消息：在里昂，杜梅尼尔神父（Abbé du Mesnil）偕前朝骑士埃格雷蒙（Chevalier d’Egremont）及其妻儿老小，从北方监狱脱身而去，这场逃亡堪称奇迹，且全然令人无从索解。
+这时距果月骚乱已过去两天。保罗·德鲁莱德（Paul Déroulède）和那个叫朱丽叶特·马尔尼（Juliette Marny）的女人，双双被判死刑，却真真切切地被人从囚车上凭空劫走了——那辆囚车正要把他们从司法大厅押往卢森堡监狱；而公共安全委员会又刚刚得到消息：在里昂，杜梅尼尔神父（Abbé du Mesnil）偕前朝骑士埃格雷蒙（Chevalier d』Egremont）及其妻儿老小，从北方监狱脱身而去，这场逃亡堪称奇迹，且全然令人无从索解。
 
 然而这还不是全部。阿拉斯（Arras）落入革命军之手后，全城外围布下了严密的封锁线，务求一个保王党叛徒也休想逃脱，结果仍有六十来名妇孺、十二名教士，还有谢尔梅伊、德勒维尔、加利波几位老贵族以及许许多多旁人，硬是闯过了关卡，从此再未被缉拿归案。
 
@@ -72,7 +73,8 @@ They demanded admittance, and were taken to the rooms where the Englishman had s
 He had paid for his room, a week in advance, and came and went as he liked, she explained to Citizen Tinville. She never bothered about him, as he never took a meal in the house, and he was only there two days. She did not know her lodger was English until the day he left. She thought he was a Frenchman from the South, as he certainly had a peculiar accent when he spoke.
 
 ===Chinese===
-当局随即对嫌疑宅邸展开突击搜查：主要在巴黎，先是搜逃犯可能藏身的处所，更要紧的是搜那些协助者、救援者可能仍在潜伏的地方。搜捕由公诉人富基耶·坦维尔（Foucquier Tinville）统领指挥，帮手是那个嗜血成性的吸血鬼梅尔兰（Merlin）。他们听闻旧喜剧院街（Rue de l’Ancienne Comédie）有一所房子，据说一个英国人在那儿落脚住了两天。
+
+当局随即对嫌疑宅邸展开突击搜查：主要在巴黎，先是搜逃犯可能藏身的处所，更要紧的是搜那些协助者、救援者可能仍在潜伏的地方。搜捕由公诉人富基耶·坦维尔（Foucquier Tinville）统领指挥，帮手是那个嗜血成性的吸血鬼梅尔兰（Merlin）。他们听闻旧喜剧院街（Rue de l』Ancienne Comédie）有一所房子，据说一个英国人在那儿落脚住了两天。
 
 他们叫开大门，被领进那英国人住过的房间。房间空空荡荡、肮脏寒酸，同巴黎贫民区里成百上千的房间别无二致。房东太太豁牙漏风、满身油腻，还没收拾那间英国人睡过的屋子——说实在的，她根本不知道人家已经一去不返。
 

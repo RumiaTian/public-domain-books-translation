@@ -153,7 +153,8 @@ And he was right in this surmise. In less than a quarter of an hour driver and p
 ===Original===
 “It is excellent, milor’,” the young man sighed, “but I ask you, how can I eat or drink when I am in such terrible anxiety?”
 ===Chinese===
-「好极了，爵爷（milor’），」年轻人叹道，「可是我求您了，我心里焦得这般厉害，哪里还吃得下、喝得下呀？」
+
+「好极了，爵爷（milor』），」年轻人叹道，「可是我求您了，我心里焦得这般厉害，哪里还吃得下、喝得下呀？」
 
 ===Original===
 “We were just going to discuss the best way﻿—and the quickest﻿—of alleviating your anxiety, *mon ami*,” Sir Percy rejoined, “all we were waiting for was for those two amiable gentlemen over there to become deaf temporarily as well as blind.”

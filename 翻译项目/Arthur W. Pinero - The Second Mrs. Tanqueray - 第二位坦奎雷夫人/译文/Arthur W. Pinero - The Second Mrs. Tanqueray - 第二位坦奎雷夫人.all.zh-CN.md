@@ -258,11 +258,12 @@ Jayne
 *They drink the toast, saying, “The Next Chapter!”*
 
 ===Chinese===
+
 奥布里
 那位女士，我亲爱的弗兰克，属于下一章，而在那一章里，她的名字是奥布里·坦奎雷夫人。
 杰恩
-*（举起咖啡杯。）*那么，按老派规矩，我提议干一杯。奥布里，弗兰克，我为“下一章”干杯！
-*（众人举杯同饮，齐道：“下一章！”）*
+*（举起咖啡杯。）*那么，按老派规矩，我提议干一杯。奥布里，弗兰克，我为「下一章」干杯！
+*（众人举杯同饮，齐道：「下一章！」）*
 
 ===Original===
 Aubrey
@@ -305,10 +306,11 @@ Misquith
 “My marriage is not even the conventional sort of marriage likely to satisfy society.”
 
 ===Chinese===
+
 杰恩
 让我想想——
 米斯基斯
-“我这门婚事，甚至连那种能让社会满意的常规婚姻都不是。”
+「我这门婚事，甚至连那种能让社会满意的常规婚姻都不是。」
 
 ===Original===
 Jayne
@@ -437,10 +439,11 @@ Drummle
 For *this* dinner, of course﻿—really, Frank! At a quarter to eight, in fact, I found myself trimming my nails, with ten minutes to spare. Just then enter my man with a note﻿—would I hasten, as fast as cab could carry me, to old Lady Orreyed in Bruton Street?﻿—“sad trouble.” Now, recollect, please, I had ten minutes on my hands, old Lady Orreyed was a very dear friend of my mother’s, and was in some distress.
 
 ===Chinese===
+
 米斯基斯
 为哪顿晚餐——鱼和肉排那顿？
 德鲁姆尔
-当然是为*这顿*晚餐——真是的，弗兰克！八点差一刻的时候，我发现自己已经在修指甲，还富余十分钟。恰在此时我的仆人拿着一张便条进来——问我能否以马车所能及的速度，火速赶往布鲁顿街（Bruton Street）的奥雷耶德老夫人（old Lady Orreyed）处？——“有伤心事。”你们想想，我手头正闲着十分钟，奥雷耶德老夫人是我母亲的一位至交，又正伤心难过。
+当然是为*这顿*晚餐——真是的，弗兰克！八点差一刻的时候，我发现自己已经在修指甲，还富余十分钟。恰在此时我的仆人拿着一张便条进来——问我能否以马车所能及的速度，火速赶往布鲁顿街（Bruton Street）的奥雷耶德老夫人（old Lady Orreyed）处？——「有伤心事。」你们想想，我手头正闲着十分钟，奥雷耶德老夫人是我母亲的一位至交，又正伤心难过。
 
 ===Original===
 Aubrey
@@ -533,8 +536,9 @@ Misquith
 Very good, Cayley! Bravo!
 
 ===Chinese===
+
 德鲁姆尔
-你们不——？哦，当然不知道。赫维小姐——如今是奥雷耶德夫人了——是这样一位女士：倘若出现在警局或离婚法庭的报道里，多半会被、或许曾经被描述为“女演员”。倘若她出身于我们这个先进文明的更低阶层，一旦司法调查起来，她同样有理由把自己的行当说成是裁缝。说句公道话，她是那类不朽阶层中的一个典型。论外貌，造化出于奇诡的任性，竟出落得异乎寻常地美；论心智，她连蓄意为恶的力气都没有。给她画一幅肖像，那会象征一个十足的贵妇；在她那线条绝美的手臂上划开一条血管，流出来的却是最劣等的*家常餐酒*！她的情感、情绪、冲动，乃至她的整个存在——一场滑稽戏！一头金发，二十五岁，有气无力地轻佻快活；在温文些的人群里是人人可得之物，在粗野些的人群里——恕我直言——是人人已得之物！医生，这位就是已成为新任奥雷耶德夫人的赫维小姐。您喜欢这幅画像吗？
+你们不——？哦，当然不知道。赫维小姐——如今是奥雷耶德夫人了——是这样一位女士：倘若出现在警局或离婚法庭的报道里，多半会被、或许曾经被描述为「女演员」。倘若她出身于我们这个先进文明的更低阶层，一旦司法调查起来，她同样有理由把自己的行当说成是裁缝。说句公道话，她是那类不朽阶层中的一个典型。论外貌，造化出于奇诡的任性，竟出落得异乎寻常地美；论心智，她连蓄意为恶的力气都没有。给她画一幅肖像，那会象征一个十足的贵妇；在她那线条绝美的手臂上划开一条血管，流出来的却是最劣等的*家常餐酒*！她的情感、情绪、冲动，乃至她的整个存在——一场滑稽戏！一头金发，二十五岁，有气无力地轻佻快活；在温文些的人群里是人人可得之物，在粗野些的人群里——恕我直言——是人人已得之物！医生，这位就是已成为新任奥雷耶德夫人的赫维小姐。您喜欢这幅画像吗？
 米斯基斯
 精彩，凯利！好极了！
 
@@ -689,10 +693,11 @@ Drummle
 Oh, Nugent Warrinder’s engagement to Lady Alice Tring. I’ve heard of that. They’re not to be married till the spring.
 
 ===Chinese===
+
 杰恩
 我是说，在我们的朋友中间。
 德鲁姆尔
-哦，纽金特·沃林德（Nugent Warrinder）和爱丽丝·特林小姐（Lady Alice Tring）订婚的事。我听说了。他们要到春天才结婚。
+哦，纽金特·沃林德（Nugent Warrinder）和爱丽丝·特林女勋爵（Lady Alice Tring）订婚的事。我听说了。他们要到春天才结婚。
 
 ===Original===
 Jayne
@@ -1093,10 +1098,11 @@ Drummle
 At the Stratfields’. That’s very pleasant.
 
 ===Chinese===
+
 杰恩
 凯利，星期天的晚宴我们见。
 德鲁姆尔
-在斯特拉特菲尔德家（the Stratfields’）。那太好了。
+在斯特拉特菲尔德家（the Stratfields』）。那太好了。
 
 ===Original===
 Misquith
@@ -1539,8 +1545,9 @@ Drummle
 *Laying a hand on **Aubrey’s** shoulder.* And you are quite prepared, my friend, to forfeit the esteem of your little parish?
 
 ===Chinese===
+
 奥布里
-那不过是我们给圣詹姆斯（St. James’s）这个小教区起的名字罢了。
+那不过是我们给圣詹姆斯（St. James』s）这个小教区起的名字罢了。
 德鲁姆尔
 *（把一只手放在**奥布里**肩上。）*那么，我的朋友，你完全准备好牺牲你那小教区的敬重了？
 
@@ -1705,10 +1712,11 @@ Morse
 *Hesitatingly.* Gunter’s cook and waiter have gone, sir. Would you prefer me to go to bed?
 
 ===Chinese===
+
 奥布里
 谢谢。
 莫尔斯
-*（迟疑地。）*冈特家（Gunter’s）的厨子和侍者都走了，先生。您要不要我也去睡？
+*（迟疑地。）*冈特家（Gunter』s）的厨子和侍者都走了，先生。您要不要我也去睡？
 
 ===Original===
 Aubrey
@@ -2053,10 +2061,11 @@ Paula
 Well, I think you might have said, “You’re very generous, Paula,” or at least, “Thank you, dear,” when I offered to set you free.
 
 ===Chinese===
+
 奥布里
 *（拉住她。）*到底*怎么*啦？
 宝拉
-唔，我主动放你自由的时候，你总该说一句“你真宽宏大量，宝拉”，或者至少说声“谢谢你，亲爱的”吧。
+唔，我主动放你自由的时候，你总该说一句「你真宽宏大量，宝拉」，或者至少说声「谢谢你，亲爱的」吧。
 
 ===Original===
 Aubrey
@@ -2176,8 +2185,9 @@ Ah! Ellean! *Opening the letter and reading.* “My dear father﻿—A great cha
 ***Paula** reenters, dressed in a handsome cloak. He stares at her as if he hardly realised her presence.*
 
 ===Chinese===
+
 奥布里
-啊！埃莉安（Ellean）！*（拆信读道。）*“亲爱的父亲——我起了极大的变化。我相信是天堂里的母亲对我开了口，劝我在您孤寂的时候回到您身边。至少，您的话已说进了我心里，我不再觉得自己适合这种庄严的生活。我准备回到您身旁尽我的本分。亲爱的父亲，您肯接纳我吗？——埃莉安。”
+啊！埃莉安（Ellean）！*（拆信读道。）*「亲爱的父亲——我起了极大的变化。我相信是天堂里的母亲对我开了口，劝我在您孤寂的时候回到您身边。至少，您的话已说进了我心里，我不再觉得自己适合这种庄严的生活。我准备回到您身旁尽我的本分。亲爱的父亲，您肯接纳我吗？——埃莉安。」
 ***宝拉**重新上，已披上一件华丽的斗篷。他直勾勾地望着她，仿佛几乎没意识到她的存在。*
 
 ===Original===
@@ -2223,7 +2233,8 @@ Aubrey
 Sunshine! Spring!
 
 ===Chinese===
-萨里郡威洛米尔附近，**奥布里·坦奎雷**的家宅“海厄库姆（Highercoombe）”中的一间晨间起居室——明亮而陈设精美的房间，形状不规则：双重门开向后头的小厅，左侧另有一扇门，一扇内凹的大窗，由此可望见广阔的庭园。房间里的一切都迷人而优美。炉栅里炉火正旺，一张小桌上雅致地摆着早餐。这是早春的一个早晨，阳光正从窗口倾泻进来。
+
+萨里郡威洛米尔附近，**奥布里·坦奎雷**的家宅「海厄库姆（Highercoombe）」中的一间晨间起居室——明亮而陈设精美的房间，形状不规则：双重门开向后头的小厅，左侧另有一扇门，一扇内凹的大窗，由此可望见广阔的庭园。房间里的一切都迷人而优美。炉栅里炉火正旺，一张小桌上雅致地摆着早餐。这是早春的一个早晨，阳光正从窗口倾泻进来。
 **奥布里**与**宝拉**坐在早餐桌旁，**奥布里**正默读他的信件。一男一女两名仆人上过菜便退下。过了一会儿，**奥布里**把信放到一边，朝窗口望去。
 奥布里
 阳光！春天！
@@ -2531,8 +2542,9 @@ Aubrey
 Yes, yes, Paula﻿—yes, dearest﻿—that’s what it is *now*. But, by-and-by, if people begin to come round us﻿—
 
 ===Chinese===
+
 宝拉
-哦！我对你真没耐心！这种日子会把我憋死的！*（她从桌上的花瓶里挑出几朵花，修剪插好，别在胸前衣襟上。）*我过的算什么日子，从星期天到星期六？早上，由马夫陪着坐车下山，到村里向商户们吩咐事宜。午饭时，是你和埃莉安。下午，一本小说，几份报纸；天气好就再坐一趟车——*要是*天气好！茶点——你和埃莉安。然后两个钟头的暮色；然后是晚饭——你和埃莉安。然后你我玩一局比齐克牌（Bésique），埃莉安在阴沉的角落里读一本宗教书。然后我打个哈欠，你再打一个，埃莉安叹口气；三条人影蓦地立起来——“晚安，晚安，晚安！”*（学了一个亲吻的声音。）*“上帝保佑你！”啊！
+哦！我对你真没耐心！这种日子会把我憋死的！*（她从桌上的花瓶里挑出几朵花，修剪插好，别在胸前衣襟上。）*我过的算什么日子，从星期天到星期六？早上，由马夫陪着坐车下山，到村里向商户们吩咐事宜。午饭时，是你和埃莉安。下午，一本小说，几份报纸；天气好就再坐一趟车——*要是*天气好！茶点——你和埃莉安。然后两个钟头的暮色；然后是晚饭——你和埃莉安。然后你我玩一局比齐克牌（Bésique），埃莉安在阴沉的角落里读一本宗教书。然后我打个哈欠，你再打一个，埃莉安叹口气；三条人影蓦地立起来——「晚安，晚安，晚安！」*（学了一个亲吻的声音。）*「上帝保佑你！」啊！
 奥布里
 是，是，宝拉——是的，亲爱的——*眼下*是这样。可是往后，要是人们开始到我们周围来——
 
@@ -2759,10 +2771,11 @@ Aubrey
 Ah, thank you, dearest! *Laughing.* Why, good gracious!﻿—ha, ha!﻿—just imagine “Saint Ellean” and that woman side by side!
 
 ===Chinese===
+
 宝拉
 *（吻他的手。）*我当然会——什么都依你！
 奥布里
-啊，谢谢你，亲爱的！*（笑。）*哎呀，我的天！——哈，哈！——想想看，“圣埃莉安”跟那个女人肩并肩坐在一起！
+啊，谢谢你，亲爱的！*（笑。）*哎呀，我的天！——哈，哈！——想想看，「圣埃莉安」跟那个女人肩并肩坐在一起！
 
 ===Original===
 Paula
@@ -2925,10 +2938,11 @@ Drummle
 *Shaking hands with her cordially.* How are you? *Shaking hands with **Ellean**, who rises.* I saw you in the distance an hour ago, in the gorse near Stapleton’s.
 
 ===Chinese===
+
 宝拉
 *（定下神来。）*好啊，凯利！
 德鲁姆尔
-*（热诚地与她握手。）*你好吗？*（与起身的**埃莉安**握手。）*一个钟头前我远远看见你了，在斯台普顿家（Stapleton’s）附近的荆豆丛边。
+*（热诚地与她握手。）*你好吗？*（与起身的**埃莉安**握手。）*一个钟头前我远远看见你了，在斯台普顿家（Stapleton』s）附近的荆豆丛边。
 
 ===Original===
 Ellean
@@ -3721,10 +3735,11 @@ Mrs. Cortelyon
 We go to town this afternoon at five o’clock, and sleep tonight at Bayliss’s. There is barely time for her to make her preparations.
 
 ===Chinese===
+
 宝拉
 *（起身，用攥紧的拳头轻敲桌面。）*这就定了！*（众人一阵骚动。激动地对走向她的**科特利恩夫人**。）*您什么时候要她走？
 科特利恩夫人
-我们今天下午五点进城，今晚在贝利斯旅馆（Bayliss’s）过夜。她收拾行装的时间都很紧了。
+我们今天下午五点进城，今晚在贝利斯旅馆（Bayliss』s）过夜。她收拾行装的时间都很紧了。
 
 ===Original===
 Paula
@@ -3999,7 +4014,8 @@ Lady Orreyed
 *Opening her eyes.* Well, I never! I dropped off! *Feeling her hair.* Just fancy! Where are the men?
 
 ===Chinese===
-“海厄库姆”的客厅。正对观众是两扇高大的落地长窗，外有游廊遮护，通向花园；右侧一扇门通向小厅。壁炉上方带一面大镜子，在房间左侧，同一面墙上更高处嵌着双重门。房间陈设华丽，处处见出品位与奢华。窗户开着，花园里洒满月光。
+
+「海厄库姆」的客厅。正对观众是两扇高大的落地长窗，外有游廊遮护，通向花园；右侧一扇门通向小厅。壁炉上方带一面大镜子，在房间左侧，同一面墙上更高处嵌着双重门。房间陈设华丽，处处见出品位与奢华。窗户开着，花园里洒满月光。
 **奥雷耶德夫人（Lady Orreyed）**坐在软榻上，头靠在软榻的圆背上，闭着眼睛；她是个漂亮而做作的玩偶般的女人，说话矫声矫气，一头亚麻色头发。**宝拉**坐在桌旁，面色苍白，憔悴不堪，全然不快。两人都穿着华贵的晚礼服。
 奥雷耶德夫人
 *（睁开眼睛。）*哎呀，真是的！我睡着了！*（摸摸头发。）*想想看！男人们呢？
@@ -4549,10 +4565,11 @@ Paula
 Heavens! that doesn’t make me like them better. Somehow or another, I﻿—I’ve outgrown these people. This woman﻿—I used to think her “jolly!”﻿—sickens me. I can’t breathe when she’s near me: the whiff of her handkerchief turns me faint! And she patronises me by the hour, until I﻿—I feel my nails growing longer with every word she speaks!
 
 ===Chinese===
+
 德鲁姆尔
 恕我冒昧，据我所知，他们这趟来做客，多少是——咳！——出于你的提议。
 宝拉
-老天！这并不能让我多喜欢他们半分。不知怎么的，我——我已经长过这些人一头了。这个女人——我从前还觉得她“够味”！——如今叫我恶心。她一凑近我就喘不上气：她那手帕上的气味一飘过来我就发晕！她一连几个钟头对我摆架子施恩惠，直弄得我——她说一个字，我就觉得指甲长长一分！
+老天！这并不能让我多喜欢他们半分。不知怎么的，我——我已经长过这些人一头了。这个女人——我从前还觉得她「够味」！——如今叫我恶心。她一凑近我就喘不上气：她那手帕上的气味一飘过来我就发晕！她一连几个钟头对我摆架子施恩惠，直弄得我——她说一个字，我就觉得指甲长长一分！
 
 ===Original===
 Drummle
@@ -4762,8 +4779,9 @@ Paula
 ***Aubrey** enters quickly.*
 
 ===Chinese===
+
 宝拉
-*（停顿片刻。）*好吧。*（他点点头，快步出去。她目送他片刻，喊了两声“凯利！凯利！”随后她又把那几封信一封一封慢慢地掏出来，厌恶地用手指拨弄着。突然她一惊，猛回头朝门口望去。）*啊！
+*（停顿片刻。）*好吧。*（他点点头，快步出去。她目送他片刻，喊了两声「凯利！凯利！」随后她又把那几封信一封一封慢慢地掏出来，厌恶地用手指拨弄着。突然她一惊，猛回头朝门口望去。）*啊！
 *（**奥布里**快步上。）*
 
 ===Original===
@@ -6291,7 +6309,8 @@ Lady Orreyed
 There you are! You never came into the billiard room. Isn’t it maddening﻿—Cayley Drummle gives me sixty out of a hundred and beats me. I must be out of form, because I know I play remarkably well for a lady. Only last month﻿—***Paula** rises.* Whatever is the matter with you, old girl?
 
 ===Chinese===
-“海厄库姆”的客厅，同一晚。
+
+「海厄库姆」的客厅，同一晚。
 **宝拉**仍坐在软榻上，茫然望着前方，手里握着那面小镜子。**奥雷耶德夫人**上。
 奥雷耶德夫人
 你在这儿啊！你一直没进台球室来。气人不气人——凯利·德鲁姆尔一百分里只让我六十分，还赢了我。我准是状态不佳，因为我知道，以女士而论我打得相当不错。就在上个月——*（**宝拉**起身。）*你到底怎么了，老妹子？
@@ -6640,8 +6659,9 @@ Paula
 *There is a brief pause, then **Aubrey** enters hurriedly, wearing a light overcoat and carrying a cap.*
 
 ===Chinese===
+
 宝拉
-*（自语。）*“你和奥布里——？”“又是好朋友了？”“是的。”“完全和好了，凯利，完全。”
+*（自语。）*「你和奥布里——？」「又是好朋友了？」「是的。」「完全和好了，凯利，完全。」
 *（短暂的停顿之后，**奥布里**匆匆上，穿着薄外套，手里拿着一顶便帽。）*
 
 ===Original===
@@ -6870,8 +6890,9 @@ Aubrey
 ***Paula** and **Aubrey** speak in low voices, both still looking at the letter.*
 
 ===Chinese===
+
 奥布里
-*（读信。）*“明日傍晚前我将在巴黎。将在那里的缪里斯旅馆（Meurice’s）等候一周，随时愿接获您或您丈夫赐告的任何音信。请向埃莉安小姐另编一套说辞。坦奎雷夫人，看在上帝的份上，请尽力为我斡旋。”
+*（读信。）*「明日傍晚前我将在巴黎。将在那里的缪里斯旅馆（Meurice』s）等候一周，随时愿接获您或您丈夫赐告的任何音信。请向埃莉安小姐另编一套说辞。坦奎雷夫人，看在上帝的份上，请尽力为我斡旋。」
 *（**宝拉**与**奥布里**低声交谈，两人仍盯着那封信。）*
 
 ===Original===
@@ -7223,10 +7244,11 @@ Aubrey
 *With a groan.* Why, when was it you left us? It hasn’t taken you long to get your robe “just a little dusty at the hem!”
 
 ===Chinese===
+
 埃莉安
 在*我*力所能及的范围内，我原谅了他。
 奥布里
-*（一声呻吟。）*咦，你离开我们是什么时候来着？没过多久，你那件袍子的“裙裾就已经沾了那么一点尘土”了嘛！
+*（一声呻吟。）*咦，你离开我们是什么时候来着？没过多久，你那件袍子的「裙裾就已经沾了那么一点尘土」了嘛！
 
 ===Original===
 Ellean
@@ -7285,10 +7307,11 @@ Aubrey
 Ah! I recognise your mother in you now!
 
 ===Chinese===
+
 埃莉安
 可是等等——听着！我也主意已定。
 奥布里
-啊！我现在认出你身上的你母亲了！
+啊！我现在从你身上认出你母亲来了！
 
 ===Original===
 Ellean
@@ -7298,8 +7321,9 @@ I﻿—I hardly know what I’m saying to you. In the morning﻿—in the mornin
 *He goes out. She remains standing, and turns her head to listen. Then, after a moment’s hesitation she goes softly to the window, and looks out under the verandah.*
 
 ===Chinese===
+
 埃莉安
-您不必因为生我的气，就说我们母亲的坏话！
+您不必因为生我的气，就说我母亲的坏话！
 奥布里
 我——我几乎不知道自己在跟你说什么。到早上——到早上——
 *（他下。她仍站在原地，转过头细听。片刻犹豫之后，她轻轻走到窗前，朝游廊底下张望。）*
@@ -7799,10 +7823,11 @@ Paula
 Of course I’m pretty now﻿—I’m pretty still﻿—and a pretty woman, whatever else she may be, is always﻿—well, endurable. But even now I notice that the lines of my face are getting deeper; so are the hollows about my eyes. Yes, my face is covered with little shadows that usen’t to be there. Oh, I know I’m “going off.” I hate paint and dye and those messes, but, by-and-by, I shall drift the way of the others; I shan’t be able to help myself. And then, some day﻿—perhaps very suddenly, under a queer, fantastic light at night or in the glare of the morning﻿—that horrid, irresistible truth that physical repulsion forces on men and women will come to you, and you’ll sicken at me.
 
 ===Chinese===
+
 奥布里
 宝拉——！
 宝拉
-当然，如今我还漂亮——我仍然漂亮——而一个漂亮女人，不管她别的如何，总归是——唉，还让人受得了的。可就连现在我也发觉，我脸上的纹路在加深；眼窝的凹陷也在加深。是啊，我脸上已布满了从前没有的细细的阴影。哦，我知道自己在“凋谢”。我恨脂粉、染发剂和那些乌七八糟的东西，可迟早，我也会随波逐流变成她们那样；到时我自己也做不了主。而后来，某一天——也许非常突然，在夜里某种古怪、奇幻的光线下，或是清晨的强光里——那桩男人女人们都躲不开的、由身体的嫌恶逼出来的、可怖而不可抗拒的事实，就会落到你头上，你会一见我就恶心。
+当然，如今我还漂亮——我仍然漂亮——而一个漂亮女人，不管她别的如何，总归是——唉，还让人受得了的。可就连现在我也发觉，我脸上的纹路在加深；眼窝的凹陷也在加深。是啊，我脸上已布满了从前没有的细细的阴影。哦，我知道自己在「凋谢」。我恨脂粉、染发剂和那些乌七八糟的东西，可迟早，我也会随波逐流变成她们那样；到时我自己也做不了主。而后来，某一天——也许非常突然，在夜里某种古怪、奇幻的光线下，或是清晨的强光里——那桩男人女人们都躲不开的、由身体的嫌恶逼出来的、可怖而不可抗拒的事实，就会落到你头上，你会一见我就恶心。
 
 ===Original===
 Aubrey
@@ -7811,10 +7836,11 @@ Paula
 You’ll see me then, at last, with other people’s eyes; you’ll see me just as your daughter does now, as all wholesome folks see women like me. And I shall have no weapon to fight with﻿—not one serviceable little bit of prettiness left me to defend myself with! A worn-out creature﻿—broken up, very likely, sometime before I ought to be﻿—my hair bright, my eyes dull, my body too thin or too stout, my cheeks raddled and ruddled﻿—a ghost, a wreck, a caricature, a candle that gutters, call such an end what you like! Oh, Aubrey, what shall I be able to say to you then? And this is the future you talk about! I know it﻿—I know it! *He is still sitting staring forward; she rocks herself to and fro as if in pain.* Oh, Aubrey! Oh! Oh!
 
 ===Chinese===
+
 奥布里
 我——！
 宝拉
-那时你终将用旁人的眼睛看我；你会像我女儿现在看我这样看我，像一切健全的人看我们这类女人那样看我。而我将没有一件武器——连一星半点管用的姿色都不剩，拿来自卫！一个耗尽了的女人——多半在不到时候之前，就已支离破碎——头发花哨，眼神呆滞，身子不是太瘦就是太肥，两颊斑驳潮红——一个鬼魂，一堆残骸，一幅漫画，一支淌泪的残烛，这样的结局随你怎么叫它！哦，奥布里，到那时我还能对你说什么呢？而这就是你口口声声的未来！我知道——我知道！*（他仍坐在那里直瞪着前方；她前后摇晃着身子，像在疼痛中。）*哦，奥布里！哦！哦！
+那时你终将用旁人的眼睛看我；你会像你女儿现在看我这样看我，像一切健全的人看我们这类女人那样看我。而我将没有一件武器——连一星半点管用的姿色都不剩，拿来自卫！一个耗尽了的女人——多半在不到时候之前，就已支离破碎——头发花哨，眼神呆滞，身子不是太瘦就是太肥，两颊斑驳潮红——一个鬼魂，一堆残骸，一幅漫画，一支淌泪的残烛，这样的结局随你怎么叫它！哦，奥布里，到那时我还能对你说什么呢？而这就是你口口声声的未来！我知道——我知道！*（他仍坐在那里直瞪着前方；她前后摇晃着身子，像在疼痛中。）*哦，奥布里！哦！哦！
 
 ===Original===
 Aubrey
@@ -7915,10 +7941,11 @@ Aubrey
 Curse him! *Hurling his book to the floor.* Curse him! Yes, I do curse him﻿—him and his class! Perhaps I curse myself too in doing it. He has only led “a man’s life”﻿—just as I, how many of us, have done! The misery he has brought on me and mine it’s likely enough we, in our time, have helped to bring on others by this leading “a man’s life”! But I do curse him for all that. My God, *I’ve* nothing more to fear﻿—I’ve paid *my* fine! And so I can curse him in safety. Curse him! Curse him!
 
 ===Chinese===
+
 德鲁姆尔
 埃莉安！是，是。可——可是——人人都说这可是个再合适不过的年轻人。爱丽丝刚给我讲了他的来历——
 奥布里
-诅咒他！*（把书狠狠摔到地上。）*诅咒他！是的，我就是诅咒他——诅咒他和他那一类人！也许我诅咒他时也诅咒了我自己。他不过是过了一段“男人的生活”——正如我，正如我们多少人，都曾过过的那样！他加给我和我一家的大祸，十有八九，我们当年也是这样过着“男人的生活”，帮着加到别人头上的！可尽管如此，我还是要诅咒他。我的上帝，*我*已经没什么可怕的了——*我的*罚金已经付清！所以我尽可以太太平平地诅咒他。诅咒他！诅咒他！
+诅咒他！*（把书狠狠摔到地上。）*诅咒他！是的，我就是诅咒他——诅咒他和他那一类人！也许我诅咒他时也诅咒了我自己。他不过是过了一段「男人的生活」——正如我，正如我们多少人，都曾过过的那样！他加给我和我一家的大祸，十有八九，我们当年也是这样过着「男人的生活」，帮着加到别人头上的！可尽管如此，我还是要诅咒他。我的上帝，*我*已经没什么可怕的了——*我的*罚金已经付清！所以我尽可以太太平平地诅咒他。诅咒他！诅咒他！
 
 ===Original===
 Drummle

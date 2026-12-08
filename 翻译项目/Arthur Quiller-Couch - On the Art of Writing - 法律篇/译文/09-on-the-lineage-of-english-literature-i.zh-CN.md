@@ -215,6 +215,7 @@ with an invocation of Italy﻿—Italy, mother of bullocks for agriculture, of w
  fischia il vapore.
 
 ===Chinese===
+
 > E tu, pia madre di giovenchi invitti
  
 
@@ -244,7 +245,7 @@ with an invocation of Italy﻿—Italy, mother of bullocks for agriculture, of w
  ed anelando nuove industrie in corsa
  
 
- fischia il vapore.
+ fischia il vapore.（意大利文原诗，中译见下段）
 
 ===Original===
 > And thou, O pious mother of unvanquished
@@ -370,6 +371,7 @@ But to return to *Beowulf*﻿—You have just heard the opinions of scholars who
  *Æþeling* ǣr-gód, swylc Æschere wæs.”10
 
 ===Chinese===
+
 > Hróðgar maþelode, helm Scyldinga:
  
 
@@ -394,7 +396,7 @@ But to return to *Beowulf*﻿—You have just heard the opinions of scholars who
  Eoferas cnysedan: swylc scolde eorl wesan
  
 
- *Æþeling* ǣr-gód, swylc Æschere wæs.”10
+ *Æþeling* ǣr-gód, swylc Æschere wæs.”10（古英语大意：斯奇尔丁人之盾赫罗斯加开口道：「莫问安乐事；丹麦人忧患重起。埃施雷尔已死，伊尔门拉夫之长兄，我之秘谋士与顾问；昔日战阵护首、盾阵相撞、野猪盔相击时之并肩战友。昔日名门贵胄当如是，正似埃施雷尔。」）
 
 ===Original===
 This is simple, manly, dignified. It avoids the besetting sin of the Anglo-Saxon gleeman﻿—the pretentious trick of calling things “out of their right names” for the sake of literary effect (as if e.g. the sea could be improved by being phrased into “the seals’ domain”). Its Anglo-Saxon staccato, so tiresome in sustained narrative, here happens to suit the broken utterance of mourning. In short, it exhibits the Anglo-Saxon Muse at her best, not at her customary. But set beside it a passage in which Homer tells of a fallen warrior﻿—at haphazard, as it were, a single corpse chosen from the press of battle﻿—
@@ -424,9 +426,8 @@ In *Beowulf* then, as an imported poem, let us allow much barbarian merit. It ca
 Our rude forefathers﻿—the author of “The Rape of the Lock” and of the “Elegy Written in a Country Churchyard”﻿—knew nothing of the Exeter and Vercelli Books, nothing of the Ruthwell Cross. But they were poets, practitioners of our literature in the true line of descent, and they knew certain things which all such artists know by instinct. So, before our historians of thirty-odd years ago started to make Chaucer and Beowulf one, these rude forefathers made them two. “Nor am I confident they erred.” Rather I am confident, and hope in succeeding lectures to convince you, that, venerable as Anglo-Saxon is, and worthy to be studied as the mother of our vernacular speech (as for a dozen other reasons which my friend Professor Chadwick will give you), its value is historical rather than literary, since from it our Literature is not descended. Let me repeat it in words that admit of no misunderstanding﻿—*From Anglo-Saxon Prose, from Anglo-Saxon Poetry our living Prose and Poetry have, save linguistically, no derivation*. I shall attempt to demonstrate that, whether or not Anglo-Saxon literature, such as it was, died of inherent weakness, die it did, and of its collapse the *Vision of Piers Plowman* may be regarded as the last dying spasm. I shall attempt to convince you that Chaucer did not inherit any secret from Caedmon or Cynewulf, but deserves his old title, “Father of English Poetry,” because through Dante, through Boccaccio, through the lays and songs of Provence, he explored back to the Mediterranean, and opened for Englishmen a commerce in the true intellectual mart of Europe. I shall attempt to heap proof on you that whatever the agency﻿—whether through Wyat or Spenser, Marlowe or Shakespeare, or Donne, or Milton, or Dryden, or Pope, or Johnson, or even Wordsworth﻿—always our literature has obeyed, however unconsciously, the precept *Antiquam exquirite matrem*, “Seek back to the ancient mother”; always it has recreated itself, has kept itself pure and strong, by harking back to bathe in those native﻿—yes, *native*﻿—Mediterranean springs.
 
 ===Chinese===
-我们那些古朴的前辈——《夺发记》（"The Rape of the Lock"）与《墓园挽歌》（"Elegy Written in a Country Churchyard"）的两位作者——对《埃克塞特书》（Exeter Book）与《韦尔切利书》（Vercelli Book）一无所知，对鲁斯韦尔十字架（Ruthwell Cross）也一无所知。但他们是诗人，是我们文学真正传承线上的实践者，他们懂得某些一切此类艺术家凭本能便懂得的事情。所以，早在三十年前我们的历史学家动手把乔叟与《贝奥武甫》合而为一之前，这些古朴的前辈早已把他们分作两个。「我也不敢确言他们错了。」我毋宁确信——并指望在随后的几讲里说服你们——盎格鲁-撒克逊文尽管古老可敬，尽管值得当作我们本土语言的母亲来研究（至于另外十来条理由，我的朋友查德威克教授（Professor Chadwick）自会讲给你们听），其价值是史学上的而非文学上的，因为我们的文学并不自它而降。让我用不容误解的话把它再说一遍——*从盎格鲁-撒克逊的散文、从盎格鲁-撒克逊的诗，我们活着的散文与诗，除语言上的承袭外，别无渊源*。我将试图证明：那式微的盎格鲁-撒克逊文学，无论是不是死于内在的孱弱，总归是死了；而《农夫皮尔斯之幻象》（*Vision of Piers Plowman*）不妨看作它崩塌时最后一次垂死的痉挛。我将试图使你们信服：乔叟并不曾从卡德蒙（Caedmon）或塞内武甫（Cynewulf）手里继承到任何秘密；他配得上他那旧有的称号——「英国诗歌之父」（Father of English Poetry），因为他经由但丁（Dante），经由薄伽丘（Boccaccio），经由普罗旺斯（Provence）的歌谣与吟唱，一路探回地中海，为英国人在欧洲真正的智识集市上开出一门买卖。我将试图向你们堆叠证据：无论经由什么中介——经由怀亚特（Wyat）或斯宾塞（Spenser），马洛（Marlowe）或莎士比亚，或多恩（Donne），或弥尔顿，或德莱顿（Dryden），或蒲柏，或约翰逊（Johnson），甚至华兹华斯——我们的文学始终都在遵行，哪怕并不自觉，那条箴言：*Antiquam exquirite matrem*，「寻回那古老的母亲」；它始终都在再造自身，靠的是一再回溯，去那些本土的——是的，*本土的*——地中海泉源中沐浴，从而保住自身的纯正与强健。
 
----
+我们那些古朴的前辈——《夺发记》（"The Rape of the Lock"）与《墓园挽歌》（"Elegy Written in a Country Churchyard"）的两位作者——对《埃克塞特书》（Exeter Book）与《韦尔切利书》（Vercelli Book）一无所知，对鲁斯韦尔十字架（Ruthwell Cross）也一无所知。但他们是诗人，是我们文学真正传承线上的实践者，他们懂得某些一切此类艺术家凭本能便懂得的事情。所以，早在三十年前我们的历史学家动手把乔叟与《贝奥武甫》合而为一之前，这些古朴的前辈早已把他们分作两个。「我也不敢确言他们错了。」我毋宁确信——并指望在随后的几讲里说服你们——盎格鲁-撒克逊文尽管古老可敬，尽管值得当作我们本土语言的母亲来研究（至于另外十来条理由，我的朋友查德威克教授（Professor Chadwick）自会讲给你们听），其价值是史学上的而非文学上的，因为我们的文学并不自它而降。让我用不容误解的话把它再说一遍——*从盎格鲁-撒克逊的散文、从盎格鲁-撒克逊的诗，我们活着的散文与诗，除语言上的承袭外，别无渊源*。我将试图证明：那式微的盎格鲁-撒克逊文学，无论是不是死于内在的孱弱，总归是死了；而《农夫皮尔斯之幻象》（*Vision of Piers Plowman*）不妨看作它崩塌时最后一次垂死的痉挛。我将试图使你们信服：乔叟并不曾从卡德蒙（Caedmon）或塞内武甫（Cynewulf）手里继承到任何秘密；他配得上他那旧有的称号——「英国诗歌之父」（Father of English Poetry），因为他经由但丁（Dante），经由薄伽丘（Boccaccio），经由普罗旺斯（Provence）的歌谣与吟唱，一路探回地中海，为英国人在欧洲真正的智识集市上开出一门买卖。我将试图向你们堆叠证据：无论经由什么中介——经由怀亚特（Wyat）或斯宾塞（Spenser），马洛（Marlowe）或莎士比亚，或多恩（Donne），或弥尔顿，或德莱顿（Dryden），或蒲柏，或约翰逊（Johnson），甚至华兹华斯——我们的文学始终都在遵行，哪怕并不自觉，那条箴言：*Antiquam exquirite matrem*，「寻回那古老的母亲」；它始终都在再造自身，靠的是一再回溯，去那些本土的——是的，*本土的*——地中海泉源中沐浴，从而保住自身的纯正与强健。
 
 ===Original===
 Do not presume me to be right in this. Rather, if you will, presume me to be wrong until the evidence is laid out for your judgment. But at least understand today how profoundly a man, holding that view, must deplore the whole course of academical literary study during these thirty years or so, and how distrust what he holds to be its basal fallacies.
@@ -444,9 +445,8 @@ For, literature being written in language, yet being something quite distinct, a
 As I tried to persuade you in my Inaugural Lecture, our first duty to Literature is to study it absolutely, to understand, in Aristotelian phrase, its *τὀ τἱ ἧν εἷναι*; what it *is* and what it *means*. If that be our quest, and the height of it be realised, it is nothing to us﻿—or almost nothing﻿—to know of a certain alleged poet of the fifteenth century, that he helped us over a local or temporary disturbance in our vowel-endings. It is everything to have acquired and to possess such a norm of Poetry within us that we know whether or not what he wrote was **Poetry**.
 
 ===Chinese===
-正如我在就职讲演中试图说服你们的那样，我们对文学的第一桩本分，是绝对地研究它，是用亚里士多德（Aristotle）式的说法，理解它的 *τὀ τἱ ἧν εἷναι*（它之所曾是，即本质）；理解它*是*什么、*意味着*什么。如果这就是我们的求索，而且它的高度也被认识到了，那么，得知某位所谓的十五世纪诗人曾在元音词尾的一处局部的、一时的骚动里帮过我们一把，对我们便算不得什么——或者几乎算不得什么。一切的一切，在于在我们心中获得并持有那样一种诗的准则，使我们足以知道：他写下的究竟是不是**诗**。
 
----
+正如我在就职讲演中试图说服你们的那样，我们对文学的第一桩本分，是绝对地研究它，是用亚里士多德（Aristotle）式的说法，理解它的 *τὀ τἱ ἧν εἷναι*（它之所曾是，即本质）；理解它*是*什么、*意味着*什么。如果这就是我们的求索，而且它的高度也被认识到了，那么，得知某位所谓的十五世纪诗人曾在元音词尾的一处局部的、一时的骚动里帮过我们一把，对我们便算不得什么——或者几乎算不得什么。一切的一切，在于在我们心中获得并持有那样一种诗的准则，使我们足以知道：他写下的究竟是不是**诗**。
 
 ===Original===
 Do not think this easy. The study of right literary criticism is much more difficult than the false path usually trodden; so difficult, indeed, that you may easily count the men who have attempted to grasp the great rules and apply them to writing as an art to be practised. But the names include some very great ones﻿—Aristotle, Horace, Quintilian, Corneille, Boileau, Dryden, Johnson, Lessing, Coleridge, Goethe, Sainte-Beuve, Arnold: and the study, though it may not find its pattern in our time, is not unworthy to be proposed for another attempt before a great University.

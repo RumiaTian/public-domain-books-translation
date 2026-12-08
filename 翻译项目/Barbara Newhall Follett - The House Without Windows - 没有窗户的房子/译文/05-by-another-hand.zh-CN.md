@@ -28,13 +28,12 @@ Up to that point there had been, of course, no thought of print. It was I who in
 But before anything of that sort was done I wanted her to have the practice of revising her first copy as carefully as possible and putting it into strictly printable condition﻿—as, indeed, she was eager to do. Accordingly she took it away with her in the summer, worked on it from early July through September in the intervals of swimming, canoeing, mountain-climbing, and plain daydreaming, and brought it back, on the 5th of October, 1923, ready for print. Twenty-four hours later we left it in a burning building from which nothing got out but the lucky human occupants.
 
 ===Chinese===
+
 然而，唉，干扰来了——其中之一，是她此生仅有的一场算得上数的疾病——这些把她的平均日产拉了下来。在产量的高峰日，这位小小的打字员咔嗒咔嗒敲出的新稿多达四五千词；可是到了约定的那个早晨，离结尾她还差着几页。几天之后，故事才写到「完卷」（Finis）。它的长度，在那一世里，约为 40,000 词，与现在的篇幅相去不远。
 
 到那时为止，当然谁也没有想过付印。把付印这个问题提出来的，是我；而它在当时与出版毫不相干。这位故事的作者从未经历过——至今也仍未经历过——任何学校体制，无论公立还是私立；她的教育，向来只是她母亲一手设计的家庭教育。而我开始觉得，付印也该成为这门教育的一部分，而且正是时候了。总而言之，我的想法是：应该把她的作品拿出一篇，送到某家小印刷所去排成铅字，让她亲手排一部分活字，亲手拉出自己的校样，在校改之中多学一点校对，再把整件事一路看到底——装订出一小摞抱在臂弯里的册子，送给她的朋友们。
 
 但在动手做任何这类事情之前，我要她先经受一番练习：尽可能仔细地修订初稿，把它修到严格可付印的状态——事实上，她也正急切地想这么做。于是，夏天她把它随身带走，从七月初一直做到九月，间歇里便是游泳、划独木舟、爬山，以及纯粹的白日梦；1923年10月5日，她把它带了回来，随时可以付印。二十四小时之后，我们把它留在了一栋着火的房子里——从那栋房子里逃出来的，只有侥幸无恙的住户，此外什么也没有。
-
----
 
 ===Original===
 From the point of view of an admittedly fond parent﻿—for I can make no slightest pretension to the ability to contemplate all this with a stranger’s or a critic’s detachment﻿—it was heartrending to watch the nine-year-old author torture her memory to the end of reconstituting the tale in its first shape. There were, during the next weeks, a good many blank hours at the typewriter, and it was slowly and painfully that page followed page. At this rate, it was going to take about three years merely to salvage what had once been manufactured out of the void in three months.
@@ -52,7 +51,8 @@ There followed one interruption after another, and it was not until the autumn o
 To what extent is this twelve-year-old manuscript identical with the nine-year-old story? To a far greater extent, I am sure, than seems compatible with the huge number of hours spent on it since it was completed; for it happens that a disproportionate number of those hours has gone into laborious, at times unconscious, recovery of the precise effects which were in the lost original. The differences are not where a stranger to the author would naturally look for them: that is, in the diction and the build of sentences. Barbara’s vocabulary at nine was, of course, a stratified arrangement of deposits from Walter de la Mare2 and George Macdonald, W. H. Hudson and Mark Twain, Shelley and Scott; that is to say, it was just what it is now except for the later addition of words which could not be in this story anyhow﻿—the words of history, of science. And certainly the fundamental ideas and emotions of the story have undergone no change. The fact is, it was conceived and written at the end of a phase which could not return﻿—that phase of normal childhood in which nature means nearly everything and civilization nearly nothing. The whole purport of Eepersip’s existence is simply a healthy nine-year-old consciousness made articulate﻿—something that an eleven-year-old could recover only by a feat of the memory, and an adult mind only by an improbable *tour de force* of the imagination. Barbara, in short, designed this curious narrative at the last moment when to do so would have been at all open to her. By no human possibility could it have been in her head at eleven if she had not had it down on paper at nine.
 
 ===Chinese===
-这份十二岁的手稿，与那个九岁的故事，究竟同一到什么程度？我确信，其同一的程度，远比表面上看来能与「完稿之后倾注其上的那许许多多小时」相容的地步为高；因为碰巧，那些钟点里有一大部分——比例大得不相称——都花在了费力地、有时是不自觉地复原上：复原遗失初稿中那些精确的效果。差异并不在一位与作者素不相识的人自然会去找的地方：也就是说，不在措辞与句子的构造里。芭芭拉九岁时的词汇，自然是一套层层叠叠的沉积，沉积物来自沃尔特·德·拉·梅尔2与乔治·麦克唐纳（George Macdonald），来自W. H. 赫德逊（W. H. Hudson）与马克·吐温（Mark Twain），来自雪莱（Shelley）与司各特（Scott）；这就是说，它与如今的词汇一模一样，只除后来添入了些无论如何不会出现在这个故事里的词——历史与科学的词。而故事根本的观念与情感，则无疑没有经历任何改变。事实是：它构思并写成于一个一去不返的阶段之末——正常童年的那个阶段，其间自然几乎意味着一切，文明几乎什么也不是。伊佩西普存在的全部意旨，不过是把一个健康的九岁心灵的心声明白道出——这样的东西，十一岁的孩子只能凭一场记忆的绝技去追回，而成年人的心智，只有凭一场不大可能发生的想象*神来之笔*（tour de force）方能企及。简而言之，芭芭拉是在最后一个对她尚且敞开的时刻，设计出了这个奇异的叙事。倘若她九岁时没有把它落到纸上，那么到了十一岁，它绝无可能还在她的头脑里。
+
+这份十二岁的手稿，与那个九岁的故事，究竟同一到什么程度？我确信，其同一的程度，远比表面上看来能与「完稿之后倾注其上的那许许多多小时」相容的地步为高；因为碰巧，那些钟点里有一大部分——比例大得不相称——都花在了费力地、有时是不自觉地复原上：复原遗失初稿中那些精确的效果。差异并不在一位与作者素不相识的人自然会去找的地方：也就是说，不在措辞与句子的构造里。芭芭拉九岁时的词汇，自然是一套层层叠叠的沉积，沉积物来自沃尔特·德·拉·梅尔²与乔治·麦克唐纳（George Macdonald），来自W. H. 赫德逊（W. H. Hudson）与马克·吐温（Mark Twain），来自雪莱（Shelley）与司各特（Scott）；这就是说，它与如今的词汇一模一样，只除后来添入了些无论如何不会出现在这个故事里的词——历史与科学的词。而故事根本的观念与情感，则无疑没有经历任何改变。事实是：它构思并写成于一个一去不返的阶段之末——正常童年的那个阶段，其间自然几乎意味着一切，文明几乎什么也不是。伊佩西普存在的全部意旨，不过是把一个健康的九岁心灵的心声明白道出——这样的东西，十一岁的孩子只能凭一场记忆的绝技去追回，而成年人的心智，只有凭一场不大可能发生的想象*神来之笔*（tour de force）方能企及。简而言之，芭芭拉是在最后一个对她尚且敞开的时刻，设计出了这个奇异的叙事。倘若她九岁时没有把它落到纸上，那么到了十一岁，它绝无可能还在她的头脑里。
 
 ===Original===
 The chief differences, then, between the printed and the destroyed versions represent the inevitable development of the author’s taste in minor particulars, and they are these: (1) There is appreciably less of the pursuit-and-escape device, and correspondingly more of the sheer revelling in natural beauty; (2) a great many exact measurements, in the form of dates, distances, rates, heights, and depths, have been omitted as realistic and therefore trivializing; (3) there is a somewhat maturer attempt to keep the fauna and flora consistent with latitude, altitude, and season; and (4) the lapse of time is managed rather more consciously and coherently than it was in the first place. If, in the treatment of these and other details of the story, there seems to be a progressive increase in maturity, that is a consequence and a measure of the nine months’ interval between the author’s revision of Part I and her revision of Parts II and III.
@@ -60,13 +60,12 @@ It will be observed that the differences involve little or no addition. The one 
 As to ordinary literacy, there is no perceptible difference, and has been none since the typewritten byproducts of Barbara’s sixth and seventh years. In short, what the reader is here given is an articulate eight- and nine-year-old child’s outpouring of her own dreams and longings in a fanciful tale, superficially revised by the hand of a twelve-year-old girl whose life on its more artificial side is made up principally of books and music.
 
 ===Chinese===
+
 那么，印出的本子与焚毁的本子之间的主要差异，体现着作者趣味在细微处无可避免的发展，它们是：（1）「追逐—脱逃」的套路明显少了，相应地，对自然之美的纯粹沉醉多了；（2）大量精确的度量——日期、距离、速率、高度、深度——被删去了，因为它们过于写实，反倒使故事琐屑化；（3）让动物群与植物群合于纬度、海拔与季节的努力，稍见成熟；（4）时间的流逝，也比初稿处理得更自觉、更连贯。倘若在处理这些以及其他细节时，故事显出成熟程度的渐增，那便是作者修订第一部分与修订第二、第三部分之间那九个月间隔的结果，也是这间隔的度量。
 
 可以看出，这些差异几乎不包含任何增补。唯一的一处增补，在伊佩西普的小妹妹弗勒里丝（Fleuriss）那段情节，它得到了相当大的展开。个中缘由显而易见：初稿之时，作者自己的小妹妹，还只是芭芭拉一桩执拗的索求；而到了修订之时，她已是一场成真的梦，天天承受着满怀爱意的端详。
 
 至于寻常的文字功夫，则看不出任何差别——自芭芭拉六岁、七岁那些打字机的副产品以来，便不曾有过差别。简而言之，读者在此得到的，是一个八岁、九岁孩童借一个奇幻故事对自己梦想与渴望的倾吐，又经一位十二岁少女之手作了表面的修订——这位少女的生活，在较为人为的那一面，主要由书籍与音乐构成。
-
----
 
 ===Original===
 It was the youthful author’s idea, not mine, that her story should be accompanied by a word of explanation from her father. I do not know how, when, or exactly why she formulated such a requirement, any more than I can explain where she got many another of the ideas with which she has been known to startle or confound me. Long after the story had been completed and while it was undergoing revision, there arrived a day on which I was told that the requirement existed: that Barbara had secretly been counting on me, and with pleasure in the thought. Pleasure! If I could give that, and so easily, and to her, it was not mine to make a gesture of resistance. I insist only that what I have to say shall be placed where it can stand between no reader and the story.

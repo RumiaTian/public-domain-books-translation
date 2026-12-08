@@ -68,6 +68,7 @@ She walked back to the point where the cliff towered from the beach. She climbed
 Another miracle! She had never had a chance to swim before, but somehow she did it naturally now. It was an instinct in her to kick with her legs and throw out her arms in the right way. Fortunately she had landed in the place without rocks. Shaking herself in imitation of the gulls, so that silvery drops flew from her in all directions, she began to swim about. She played in the water for a time, entranced, singing as she had never done before, even in the meadow. After a while she came out, all shining, laughing and dancing. But it was then too late in the day to play any more; so she lay down on the sand, well out of reach of the tide, and slept, with the murmuring of the sea in her ears all night.
 
 ===Chinese===
+
 这片沙滩的一端几乎被一面巨大的岩架压在头顶上。沙地被五颜六色的贝壳映得闪闪发亮，边上镶着冲上岸来的海草。小小的矶鹬足迹布满沙滩。伊佩西普在那里待了很久，凝望浪头，凝望一切。
 
 沙滩一端的石梁引了她好一阵子的注意。她看着海鸥怎样无所畏惧地振着颤动的翅膀俯冲下去，向下，再向下，然后又浑身披着银亮的水珠飞起来，四处翱翔。这时她便回头望那座小小的峭壁。她想：「*我*不会飞！*它们*是从空中飞的，我不会。我可以从峭壁上飞呀！为什么不行？」随后她出了声：「我*一定*要当一只鸟——我*一定*要飞起来！」
@@ -75,8 +76,6 @@ Another miracle! She had never had a chance to swim before, but somehow she did 
 她走回峭壁从沙滩上拔地而起的地方，爬了上去。她在下面极深的水里选定一处地方，那里没有那些看着阴险的岩石。然后，她把双臂摆了几摆，鼓足大大的勇气，腾身一跃，落进了深水里。
 
 又一个奇迹！她从前从来没有机会游泳，可这会儿不知怎么竟无师自通。用腿蹬水、把双臂按着正确的姿势划出去，仿佛是她与生俱来的天性。幸亏她落在了没有岩石的地方。她学海鸥的样子抖了抖身子，银亮的水珠便朝四面八方飞散，随后她游动起来。她在水里玩了一阵，如痴如醉，唱着歌，连在草地上时也不曾这样唱过。过了一会儿她上了岸，浑身晶亮，又笑又跳。可这时天色已晚，玩不成什么了；于是她在沙滩上躺下——离潮水远远的——睡熟了，耳边整夜是大海的絮语。
-
----
 
 ===Original===
 It had been high tide; but the tide was now going out, and near the beach the tops of the great rocks were appearing. To Eepersip, who had never before been near the ocean, these things which happened every day were strange and delightful, and she could not look at them enough. Each wave was pure blue, topped and trimmed with spray. As the waters drew back Eepersip had to retreat; for the low tide revealed more and more rocks, and the spray that hit upon them flew back farther and farther. Gradually they were left bare and dry, and Eepersip arranged seaweeds and sea-plants in the little pools left in their hollows. When, at last, high tide came in, she sorrowed to watch them become part of the sea again. But she knew, of course, that when the tide went out other pools would be left—perhaps more than there had been before.
@@ -88,6 +87,7 @@ In this way the days passed, with something new all the time. But she did not fo
 She slept in a crevice in the rocks at the end of the beach. There was a tunnel under the rocks that the water had cut; if she crept to the farther end, no tide could reach her. There was a spring in the pasture in back of the beach, about a hundred yards away, and there Eepersip got her supply of fresh water. It made a merry brooklet which ran bubbling down a small hill and into the sea. When it was stormy she had a habit of merely snuggling under the rocks as far as she could go, to watch the glistening whitecaps and listen to the crashing surf. But before she had seen many storms she stayed out when they weren’t too severe, and sometimes played about in the waves—and she liked to be ducked.
 
 ===Chinese===
+
 刚才还是满潮；此刻潮水退了下去，近岸的大岩石顶渐渐露了出来。对从没到过海边的伊佩西普来说，这些每天都要发生的事既新奇又可爱，怎么看也看不够。每一道浪都是纯净的蓝，顶上镶着浪花的白边。海水退下去时，伊佩西普只好跟着后撤；因为落潮露出的岩石越来越多，砸在岩石上的浪花也越飞越远。渐渐地，岩石被晾得又干又裸，伊佩西普便在岩石凹处留下的小水洼里布置起海草和海藻来。等到满潮终于涌回，她难过地看着它们重新变回大海的一部分。不过她当然知道，潮水退去之后还会留下别的水洼——说不定比先前还多。
 
 在沙滩后面的岩石间，伊佩西普发现了一个由风暴的飞沫砸成的水洼。她用褐色和绿色的海草给它镶了边。她从周围岩石上拾起几只退潮晒干的螺，把它们抛回大海。她又用手捉了几条懒洋洋却很好看的小鱼，放进自己的水洼。正忙着，她注意到潮水涨上来了——她太专心于手头的活计，竟没有看见。潮水这会儿几乎要漫到她跟前了。她停下手里的事，不安地望着，生怕它淹到她的水洼。可是，令她大喜过望的是，没有。浪头舔啊舔的，仿佛万分想要，却怎么也够不着；伊佩西普不再担心，继续她快活的玩耍。
@@ -95,8 +95,6 @@ She slept in a crevice in the rocks at the end of the beach. There was a tunnel 
 日子就这样过去，时时都有新鲜事。可她没有忘记自己的小水洼。她照料着它，添上新的海草和石子，哪条鱼死了，就再补上一条。
 
 她睡在沙滩尽头岩石间的一道缝隙里。岩石底下有一条被水凿出的隧道；只要爬到最里头，再大的潮也够不着她。沙滩后面的牧场上有一眼泉，离着大约一百码，伊佩西普的淡水便取自那里。泉水果成一条欢快的小溪，汩汩地淌下一座小丘，流进大海。起风暴的时候，她习惯尽量往岩石深处一缩，看闪闪发亮的白浪头，听轰然砸碎的浪涛。可没见过几场风暴之后，只要风暴不算太猛，她就待在外头，有时还在浪里玩耍——她喜欢被浪头按进水里。
-
----
 
 ===Original===
 In her explorations along the shore one day Eepersip found a great raft, made from interlacing twigs and plastered over with clay and pitch. Here and there great water-soaked ropes bound it firmly. It had been washed up on the shore, and from a long period in the sea, had become terribly slimy and waterlogged. Eepersip hauled it to the water to see if it would hold her weight, but it sank immediately. So she let it dry off in the sun for a long time; and at last, when it had become quite dry, she tried again. This time it held her. It started drifting off to sea with her on it, but she quickly slipped off and took it to shore again. A few days afterward Eepersip found a board, about three feet long and broad enough to serve perfectly as a paddle.
@@ -118,9 +116,10 @@ She looked for a long time; she looked steadily. And then, not far off, she saw 
 Soon she came to the shore—a smooth beach. She pulled up her raft, well out of reach of the advancing tide, and started for the bushes to find a place to sleep. For the first time since night had fallen, she noticed the wondrous beauty of the moon, almost full, and the stars that showed faintly their silvery faces. She crawled in among the bushes, and, watching all these lovely things and listening to the soft murmuring of the waves, which were now calm again, she fell into a deep, delicious sleep.
 
 ===Chinese===
+
 一天，沿着海岸探察的伊佩西普发现了一只大木筏，用交错的树枝扎成，外面糊着黏土和沥青。几根浸透了水的大缆绳东一道西一道，把它捆得结结实实。它是被冲上岸的，在海水里泡得太久，已经滑腻不堪、灌满了水。伊佩西普把它拖下水，看它可载得住她的分量，它却立刻沉了。于是她让它在太阳底下晒了很久；到它彻底干透，她又试了一回。这一回它载住她了。筏子载着她开始往海里漂，她赶紧滑下来，把它又弄回岸上。几天之后，伊佩西普找到一块木板，约三英尺长，宽度正好做一只桨。
 
-这正是她想要的东西。她把木筏拖到没顶的深水处，爬上去，拿起桨，欢欢喜喜地划了出去。
+这正是她想要的东西。她把木筏拖到齐她身深的水里，爬上去，拿起桨，欢欢喜喜地划了出去。
 
 她用力划着，水打着旋、涌着流，木筏破水而行。有时她来到一片浅沙洲，有时又来到深得吓人的地方，朝下一望，满眼只是森然可怖的影子。有一回，木筏闯进一群洋红色小鱼中间，它们的鳍又长又尖。当然，她一闯进鱼群，它们便朝四面八方散开了。
 
@@ -135,8 +134,6 @@ Soon she came to the shore—a smooth beach. She pulled up her raft, well out of
 她望了很久；一动不动地望着。忽然，不远处，她看见一团黑黢黢的东西，映在夜空深蓝的底子上，像是陆地——有福的陆地！她看出浪头正径直朝它涌去。她欢喜地叫了一声，解开木筏，跳上去，用桨徒劳地一撑，继续前行。
 
 很快她到了岸——一片平顺的沙滩。她把木筏拖到高处，让涨上来的潮水怎么也够不着，然后朝灌木丛走去，找个睡觉的地方。入夜以来，她第一次注意到那轮近圆的月亮妙不可言的美，和星星们隐约露出的银色脸庞。她爬进灌木丛，望着这一切可爱的事物，听着此刻重归平静的浪头的轻柔絮语，坠入了深沉而甜美的睡眠。
-
----
 
 ===Original===
 The next day the sea was absolutely calm. The sun was shining brilliantly on the water, making it dance and sparkle. Even Eepersip, who was so accustomed to waking in a different place from where she had been yesterday, was surprised to find herself where she was, and she had to rub her eyes hard to make sure that she was not dreaming. Then the whole adventure came back to her—the raft, the windy night, the raging sea, and the happy landing on this shore. There was her raft, lying on the beach just where she had left it.
@@ -186,13 +183,12 @@ She was awakened by shrill cries which pierced the air. Looking up, she saw a fl
 Soon she passed the cottage; and then—there was her sea again, just as she had left it, with the waves beating the sandy shore. The gulls were screaming and diving; everything was excited and trembling. With a cry of ecstasy, Eepersip sprang into the waves.
 
 ===Chinese===
+
 她望着大海像翡翠一样伸展出去，直到仿佛与蓝天相接，每一道浪仿佛都往伊佩西普心里送去一阵疼痛。突然她一跃而起，像一头小鹿般向下奔去。她闯过树林，闯过密密的树丛和荆棘，终于来到水潭边。可潭子的种种美，她一眼也无心去看；她心里只有大海。她歇了一秒；随即又上了路，跌撞着、腾跃着，一路在树林里杀出一条道。等她再一次来到那光之潭——草地时，已是筋疲力尽。她一动也不能动，倒进柔软可爱的草里，望着蝴蝶像生了翅膀的珠宝在头顶翻飞。随后她坠入深沉酣沉的睡眠。
 
 尖利的鸣声刺破天空，把她惊醒。抬头望去，她看见一群海鸥，长长的窄翅膀是浪花的颜色，正振翅飞向大海。这时她想起，自己也正该飞向大海去，便喊道：「哦幸福的鸟儿，我真愿与你们同行，用这样闪光的速度飞去！」在她看来，大海是在她的照看之下的，而她由于愚蠢的忘性，竟从它身边走开了——离开了她的看守，把它丢给野兽们发落。当然，只要她细想一分钟，就会看出这念头多么不成比例；可她只会责怪自己，还会幻想出一个可怕的怪物，趁她不在便来把大海喝个精光。于是她开始与疲乏搏斗、挣扎，直到凭着一股拼死的劲头，重新跑了起来。这一来就再也停不下了！她旧日的力气仿佛回来了——那是在她开始探察树林之前曾有过的力气，如今想来，那不过是一场愚蠢念头的产物。一旦重新跑起来，她的双脚便怀着巨大的渴望生出翅膀，贴着地面飞掠。
 
 很快她掠过了那座小屋；随后——她的大海又在那里了，正如她离开时的模样，浪头捶打着沙滩。海鸥尖叫着、扎着水；一切都兴奋得发颤。伊佩西普欢叫一声，跃进了浪里。
-
----
 
 ===Original===
 Many happy days Eepersip spent here, living in the vicinity of the hated little cottage. Since she had come from the sea she had worn a mermaid dress of seaweeds, fastened at the neck by a white shell with a hole through it. Her favourite play was with the waves. She could swim now, even under water, with a speed that surprised herself, and she dived gracefully from all the rocks that she came upon. But it was watching the sea that fascinated her more than anything else. She would sit for hours at a time on the rocks and listen to the waves bellowing beneath her. Sometimes, when they were very high, she would go down on the low rocks and shout with delight when the white spray rushed along and whirled itself up into her face. The waves would wash her over and over and play with her in their salty hands, and, though they seemed rough and wild, something always guided her away from the treacherous rocks which they headed for.
@@ -394,6 +390,7 @@ Eepersip fell on her knees in front of him and said entreatingly: “Will you do
 “All right, Eepersip. I won’t.” She looked at him doubtfully. “I *promise* you I won’t. Goodbye. I like you.”
 
 ===Chinese===
+
 伊佩西普在他面前跪下来，恳求道：「你能替我做一件事吗？」
 
 「我愿意——也许。」
@@ -409,8 +406,6 @@ Eepersip fell on her knees in front of him and said entreatingly: “Will you do
 「那我就再也不跟你玩了。」
 
 「好吧，伊佩西普。我不说。」她将信将疑地望着他。「我*向你保证*，我不说。再见。我喜欢你。」
-
----
 
 ===Original===
 Eepersip was delighted with her little friend. She waited anxiously for him to come out. Presently he came.
@@ -540,13 +535,12 @@ She had a little sister!—it was too much. And that little sister haunted her d
 But the problem of getting back home to see her did not appear so serious to her now while she had Toby to play with.
 
 ===Chinese===
+
 伊佩西普越听越惊——听得入了迷、着了魔。可他们的话音一停，缚住她的那道魔咒便断了。她飞快地遁入树林。她来到一处熟悉的地方，一片被蕨草围着的空地，几丛野蔷薇正在开花。
 
 她有一个小妹妹！——这消息太大了。那个小妹妹从此萦绕着她的梦和想象，让一切都显得不如先前快乐了。她生出一种奇怪的渴望——想见她的渴望。她现在大概有好几岁了。伊佩西普已经忘了「一年」是什么意思，可她模糊地觉得，弗勒里丝活在世上已经有些时候了。为什么没有人告诉她？她生出一种气恼的怨怼，可一想起父母*其实*一直在拼命想告诉她，这股气立刻消了。是的，一个计划确乎正在伊佩西普心里成形——但绝不是让自己被捉住、被驯服、被带回家的计划。不，绝不是。她梦想着有一天悄悄回家，见一见弗勒里丝，像如今同托比玩那样同她玩。她默默猜想，妹妹会不会有点像那个金发小男孩。她猜想弗勒里丝会不会也偷偷同她玩。要是弗勒里丝像托比一样，那该多好！
 
 不过，回家看她的问题，如今有托比陪着玩，在她眼里也就不算那么严重了。
-
----
 
 ===Original===
 She continued her beloved explorations, discovering islands, beaches, peninsulas, and rocks out of sight of land, which she charted down in her mind, so that she could almost always find them.
@@ -592,11 +586,10 @@ So one cold day she swam back to the cottage. The Carrendas’ tent was gone; ev
 But just as she was preparing to start after Fleuriss, her reason again detained her. Fleuriss of course could not begin her wild life in the winter: she must have a summer of it first, to see what it was like. So Eepersip waited patiently till spring. During the winter she lived in a great pasture on a hill behind the cottage.
 
 ===Chinese===
+
 于是在一个寒冷的日子，她游回那座小屋。卡伦达家的帐篷已经撤走；一切如旧。可这一回，它看上去不再可恨。她推开门，走进那间带壁炉的舒适小客厅。随后她把整座屋子彻底察看了一遍。她发现一个房间，墙上装着玻璃橱柜，摆满了各式海草、贝壳和珊瑚的精彩收藏（弗勒里丝见了该多喜欢呀！她想）；还有一间小小的厨房。有一间小小的阁楼屋，梯子穿过一道活板门通上去，屋里有一张软和的小床，铺着暖毯，还有一座壁炉。床上方开着三扇吊窗，伊佩西普爱这样想：弗勒里丝从这几扇窗里望见星星，该有多欢喜。上到二楼，她来到一处温暖舒适的凹室，玻璃门开向一座游廊，任凭风吹日晒，俯瞰大海：还有两间阳光充足的卧室。
 
 可就在她准备动身去接弗勒里丝时，理智又拦住了她。弗勒里丝当然不能在冬天开始野生生活：得先过一个夏天的野日子，看看那是什么滋味。于是伊佩西普耐心等到春天。整个冬天，她住在小屋后面山上一片大牧场上。
-
----
 
 ===Original===
 The spring came round incredibly soon, and again Eepersip prepared to start.

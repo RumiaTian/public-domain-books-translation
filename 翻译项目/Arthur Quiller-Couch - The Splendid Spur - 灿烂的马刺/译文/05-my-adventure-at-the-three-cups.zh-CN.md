@@ -270,15 +270,14 @@ A volley of oaths sounded through the buttery hatch.
 “—And that’s the true-born Englishmen, as you may tell by their speech. ’Tis pretty company the master keeps, these days.”
 
 ===Chinese===
+
 她手里举着瓶子，正歇一口气要拔高音：楼上屋里传来的歌声却叫她猛地收了声——
 
 > “Vivre en tout cas
 >
 > C’est le grand soulas
 >
-> Des honnêtes gens!”
->
-> （法语：「不论好歹活着，／才是正人君子的／大快活！」）
+> Des honnêtes gens!”——（法语：「不论好歹活着，／才是正人君子的／大快活！」）
 
 「那是外邦人，」侍女说，接着唱她的歌——
 
@@ -308,6 +307,7 @@ And indeed the threatened folk upstairs were singing their catch very choicely, 
 > Margoton, ma mie?”
 
 ===Chinese===
+
 她还要往下唱，我竖起一根指头请她噤声。原来透过配膳窗，我耳朵已捕到一句话，吓得我屏息静气，只等下文。
 
 「上尉真该死，」店主的粗嗓门正在说；「早先我就劝过他，别弄这些花哨勾当，明明该干的是沉着冷静、手上稳当的活计。」
@@ -322,9 +322,7 @@ And indeed the threatened folk upstairs were singing their catch very choicely, 
 
 > “Comment dit papa—
 >
-> Margoton, ma mie?”
->
-> （法语：「爸爸怎么说——／玛戈彤，我的亲亲？」）
+> Margoton, ma mie?”——（法语：「爸爸怎么说——／玛戈彤，我的亲亲？」）
 
 ===Original===
 “Heathen language, to be sure,” said the thin voice again, as the chorus ceased: “thinks I to mysel’ ‘they be but Papisters,’ an’ my doubting mind is mightily reconcil’d to manslaughter.”
@@ -560,9 +558,10 @@ She broke off, as I started: for below I heard the main door open, and Captain S
 > Hey, nonni—nonni—”
 
 ===Chinese===
+
 「德利娅小姐，」我急道，「第十二个人已经进屋了，咱们若不立时定计，一切都完了。」
 
-「呸！」椅子里的老绅士说话了——他似乎方才全听见了——这会儿又精神抖擞地坐直。「我么，自去再调一杯，天塌下来有雅克。来，坐到我身边，先生，请你瞧一场好戏。嗐，论耍小剑，雅克是全法兰首届一指的利落角色！」
+「呸！」椅子里的老绅士说话了——他似乎方才全听见了——这会儿又精神抖擞地坐直。「我么，自去再调一杯，天塌下来有雅克。来，坐到我身边，先生，请你瞧一场好戏。嗐，论耍小剑，雅克是全法兰西首屈一指的利落角色！」
 
 「爵士，」我插话道，「他们拢共足足一打，您这条命眼下的行情，连一枚便士都不值。」
 

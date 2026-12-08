@@ -268,9 +268,10 @@ Sir Percy’s head was well thrown back, and the pale rays of the moon caught th
 “You have but to ring a bell, to raise a voice, and he too will be under lock and key within the next two minutes, eh?﻿ … *Passons*, Monsieur﻿ … you are dying to say something further﻿ … I pray you proceed﻿ … your engaging countenance is becoming quite interesting in its seriousness.”
 
 ===Chinese===
+
 「所以说，布莱克尼夫人这一头，我们握得稳稳当当。」肖夫兰接着往下说，仇敌的冷嘲热讽他已全不理会，「至于猩红石榴红嘛……」
 
-「您只消摇一摇铃、抬一抬嗓子，不出两分钟，他也就锁进牢里去了，呃？……*Passons*（言归正传），先生……您还有下文，憋得命都快要没了呢……我求您接着讲……您这张讨人喜欢的脸，一本起正经来，可越发有看头了。」
+「您只消摇一摇铃、抬一抬嗓子，不出两分钟，他也就锁进牢里去了，呃？……言归正传（*passons*），先生……您还有下文，憋得命都快要没了呢……我求您接着讲……您这张讨人喜欢的脸，一本起正经来，可越发有看头了。」
 
 ===Original===
 “What I wish to say to you, Sir Percy, is in the nature of a proposed bargain.”

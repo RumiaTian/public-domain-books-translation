@@ -100,7 +100,8 @@ She nodded and after a moment resumed:
 She hesitated. “I may as well tell you just what I suspect. I fear that the hold of Señora Mendez is somehow or other concerned with it all. I even have suspected that somehow she may be working in the pay of the government that she is a vampire, living on the secrets of the group who so trust her. I suspect anything, everybody﻿—that she is poisoning his mind, perhaps even whispering into his ear some siren proposal of amnesty and his estate again, if he will but do what she asks. My poor father﻿—I must save him from himself if it is necessary. Argument has no effect with him. He merely answers that the señora is a talented and accomplished woman, and laughs a vacant laugh when I hint to him to beware. I hate her.”
 
 ===Chinese===
-她迟疑了一下。「我不妨把我心里的怀疑原原本本告诉你们。我怕门德斯夫人的掌控，同这一切脱不了干系。我甚至疑心，她说不定领着政府的津贴在办事——她是个吸血鬼，专靠吮吸那伙如此信任她的人的秘密过活。我什么都疑，人人都疑——疑她在毒化父亲的心智，甚至疑她凑在父亲耳边，吹着海妖一般甜的风：只要肯依她，特赦有了，产业也能失而复得。我可怜的父亲——必要的时候，我必须把他从他自己手里救出来。跟他讲道理全然无用。他只回一句，说那位夫人是个有才有识的女人；我暗示他要多提防，他也只是空落落地笑一笑。我恨她。
+
+她迟疑了一下。「我不妨把我心里的怀疑原原本本告诉你们。我怕门德斯夫人的掌控，同这一切脱不了干系。我甚至疑心，她说不定领着政府的津贴在办事——她是个吸血鬼，专靠吮吸那伙如此信任她的人的秘密过活。我什么都疑，人人都疑——疑她在毒化父亲的心智，甚至疑她凑在父亲耳边，吹着海妖一般甜的风：只要肯依她，特赦有了，产业也能失而复得。我可怜的父亲——必要的时候，我必须把他从他自己手里救出来。跟他讲道理全然无用。他只回一句，说那位夫人是个有才有识的女人；我暗示他要多提防，他也只是空落落地笑一笑。我恨她。」
 
 ===Original===
 The fiery animosity of her dark eyes boded ill, I felt, for the señora. But it flashed over me that perhaps, after all, the señora was not a traitress, but had simply been scheming to win the heart and hence the hacienda of the great landowner, when he came into possession of his estate if the revolution proved successful.
@@ -838,7 +839,8 @@ The young ambulance surgeon was still there, so quickly had we been able to get 
 “Thought at first it was only a bad case of syncope,” he replied, “but I guess he was dead some minutes before I got here. Tried rhythmic traction of the tongue, artificial respiration, stimulants, chest and heart massage﻿—everything, but it was no use:”
 
 ===Chinese===
-「起先以为只是重症晕厥（syncope），」他答道，「可我估摸，我到之前他已断气好几分钟了。有节律地牵拉舌头、人工呼吸、强心剂、胸部与心脏按摩——什么法子都试了，全不管用：」
+
+「起先以为只是重症晕厥（syncope），」他答道，「可我估摸，我到之前他已断气好几分钟了。有节律地牵拉舌头、人工呼吸、强心剂、胸部与心脏按摩——什么法子都试了，全不管用。」
 
 ===Original===
 “Have you any idea what caused his death?” asked Craig as he hastily adjusted his apparatus to an electric light socket﻿—a rheostat, an induction-coil of peculiar shape, and an “interrupter.”

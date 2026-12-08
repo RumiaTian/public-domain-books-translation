@@ -18,11 +18,12 @@ They lived with their Mother in a sandbank, underneath the root of a very big fi
 “Now run along, and don’t get into mischief. I am going out.”
 
 ===Chinese===
-“好了，孩子们，”有一天早上，兔妈妈说道，“你们可以到田野里去玩，也可以顺着小路去散步，可千万别进麦格雷戈先生（Mr. McGregor）的花园。”
 
-“你们的爸爸就是在那儿出了事——他被麦格雷戈太太做成了馅饼。”
+「好了，孩子们，」有一天早上，兔妈妈说道，「你们可以到田野里去玩，也可以顺着小路去散步，可千万别进麦格雷戈先生（Mr. McGregor）的花园。」
 
-“好了，快去吧，别淘气闯祸。我要出门了。”
+「你们的爸爸就是在那儿出了事——他被麦格雷戈太太做成了馅饼。」
+
+「好了，快去吧，别淘气闯祸。我要出门了。」
 
 ===Original===
 Then old Mrs. Rabbit took a basket and her umbrella, and went through the wood to the baker’s. She bought a loaf of brown bread and five currant buns.
@@ -64,7 +65,8 @@ Peter was most dreadfully frightened; he rushed all over the garden, for he had 
 He lost one of his shoes among the cabbages, and the other shoe amongst the potatoes.
 
 ===Chinese===
-麦格雷戈先生正跪在地上移栽卷心菜苗，可他一跃而起，挥舞着一把耙子追赶彼得，一边追一边大喊：“抓小偷啊！”
+
+麦格雷戈先生正跪在地上移栽卷心菜苗，可他一跃而起，挥舞着一把耙子追赶彼得，一边追一边大喊：「抓小偷啊！」
 
 彼得吓得魂飞魄散；他在花园里到处乱窜，因为回栅栏门的路，他已经全忘了。
 
@@ -92,11 +94,12 @@ Mr. McGregor was quite sure that Peter was somewhere in the tool-shed, perhaps h
 Presently Peter sneezed—“Kertyschoo!” Mr. McGregor was after him in no time.
 
 ===Chinese===
+
 他一头钻进工具棚，跳进了一只大水罐里。这倒是个藏身的好地方，只可惜里面装了太多的水。
 
 麦格雷戈先生十分肯定，彼得就藏在工具棚里的某个角落，说不定就躲在哪只花盆底下。他开始小心翼翼地把花盆一只只翻过来，挨个往底下瞧。
 
-不一会儿，彼得打了个喷嚏——“阿嚏！”麦格雷戈先生一下子就追了过来。
+不一会儿，彼得打了个喷嚏——「阿嚏！」麦格雷戈先生一下子就追了过来。
 
 ===Original===
 And tried to put his foot upon Peter, who jumped out of a window, upsetting three plants. The window was too small for Mr. McGregor, and he was tired of running after Peter. He went back to his work.
@@ -158,6 +161,7 @@ His mother put him to bed, and made some camomile tea; and she gave a dose of it
 But Flopsy, Mopsy, and Cottontail had bread and milk and blackberries for supper.
 
 ===Chinese===
+
 彼得一路跑个不停，头也不回，直到钻进大枞树底下的家，才停住脚。
 
 他累坏了，一进门就扑通一声瘫倒在兔子洞里松软的沙地上，闭上了眼睛。妈妈正忙着做饭，心里纳闷他那身衣裳都到哪儿去了。这已经是彼得在半个月里丢掉的第二件小夹克、第二双小鞋子啦！
@@ -166,6 +170,6 @@ But Flopsy, Mopsy, and Cottontail had bread and milk and blackberries for supper
 
 妈妈把他安顿到床上，煮了一些甘菊茶；她给彼得灌下了一大勺！
 
-“睡前服用，一汤匙。”
+「睡前服用，一汤匙。」
 
 至于弗洛普西、莫普西和棉尾巴呢，他们的晚餐是面包泡牛奶，还有黑莓。

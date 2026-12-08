@@ -88,15 +88,14 @@ From time to time the same kind and trembling hands would with gentle pressure f
 The drony voice close beside her acted as a soporific upon her nerves. In the afternoon she fell into a real and beneficent sleep. …
 
 ===Chinese===
-在那以后，她或许安安静静地睡了一小会儿，因为虽然头还是很疼，口里和喉咙里却没那么干渴灼燥了。在这样的睡眠——或者说类似睡眠的状态——里，她始终意识着那个和悦的嗓音在耳边低低地、单调地诵着一篇篇《主祷文》和《圣母经》。
+
+在那以后，她或许安安静静地睡了一小会儿，因为虽然头还是很疼，口里和喉咙里却没那么干渴灼燥了。在这样的睡眠——或者说类似睡眠的状态——里，她始终意识着那个和悦的嗓音在耳边低低地、单调地诵着一篇篇《天主经》和《圣母经》。
 
 就这样，那一天的大半时间她都躺着。神志不完全清醒，也没有完全醒来去面对那些转眼就要纷至沓来的可怕记忆。
 
 那双同样和善而颤抖的手，时不时用轻轻的一按，把一点点流质食物从她不情愿的唇间喂进去：有时是一点热汤，有时是一杯牛奶。除了头疼，她觉不出身上有什么别的不适；她觉得出奇地安宁，一种异样的静谧与休憩之感仿佛弥漫了这间小屋——阳光从那扇窄窗照进来，随着天色将近正午，愈发带上金灿灿的光华，随后便完全消失了。
 
 耳边那单调的诵祷声，对她的神经像一剂安眠药。到了下午，她坠入了一场真正的、大有裨益的睡眠。……
-
----
 
 ===Original===
 But after that, she woke to full consciousness!
@@ -194,9 +193,10 @@ The figure was slender and almost wizened, the thin shoulders round with an habi
 He had looked across at Marguerite as he spoke, and a pair of innately kind and mild blue eyes were fixed with tender reproach upon her. Marguerite thought that she had never seen quite so much goodness and simple-heartedness portrayed on any face before. It literally beamed out of those pale blue eyes, which seemed quite full of unshed tears.
 
 ===Chinese===
+
 玛格丽特转过身来看说话的人，尽管心里又激动、又悲伤、又焦虑，她仍禁不住对坐在对面那个古怪的小小身影微笑起来——他坐在一把摇摇欲坠的椅子上，一本正经地凭着手和手臂迟缓而有板有眼的动作，加上大大吸足的一口气，使劲要把一双老式带扣旧鞋那磨得没了光的面子擦出亮来。
 
-那身形瘦小，几乎干瘪，瘦削的肩膀因为常年佝偻而溜圆，两条细胞上套着一双补丁摞补丁的粗黑长袜。那是个老人，面容温和而轮廓分明，刻满了一片密林似的皱纹，皱纹上方是一头稀疏的白发，白发下面那片光洁的额头泛着黄色，亮得像一件古旧的象牙。
+那身形瘦小，几乎干瘪，瘦削的肩膀因为常年佝偻而溜圆，两条细腿上套着一双补丁摞补丁的粗黑长袜。那是个老人，面容温和而轮廓分明，刻满了一片密林似的皱纹，皱纹上方是一头稀疏的白发，白发下面那片光洁的额头泛着黄色，亮得像一件古旧的象牙。
 
 他说话时曾抬眼望过玛格丽特，此刻一双天生和善温良的蓝眼睛，正含着温柔的责备注视着她。玛格丽特想，她还从没见过哪张脸上写出过这么多的善良与纯朴。那份善良简直就从那双淡蓝的眼睛里放光——那双眼睛里似乎盈满了欲落未落的泪。
 
@@ -222,11 +222,12 @@ Marguerite’s first and most natural instinct had, of course, been one of disli
 The shoes evidently refused to respond any further to the old man’s efforts at polishing them. He contemplated them now, with a whimsical look of regret on his furrowed face, then set them down on the floor and slipped his stockinged feet into them.
 
 ===Chinese===
+
 「好上帝的一名神父，我亲爱的孩子，」老人深深叹了口气，摇了摇他那头稀疏的白发，答道，「只是再不许他侍奉他神圣的主人了。一个可怜的老头儿，全然无害，也全然无助，被放到这儿来看守你。
 
 「我的孩子，你千万别因为我这话，就把我当作狱卒，」他又添了一句，带着一种古雅的恭敬和歉意。「我又老又小，占不了多大地方。我能把自己收敛得几乎没有；你几乎不会知道我在这里。他们逼我干这个，实在是违了我的心愿。……可他们强，我弱，他们既然把我放在这儿，我又怎能回绝。说到底，」他天真地下了结论，「这兴许是*好上帝*（le bon Dieu）的旨意，他最清楚，我的孩子，他最清楚。」
 
-那双鞋显然再也不肯领老人擦鞋的情的。他刻满皱纹的脸上带着古怪的一副惋惜，端详了它们片刻，然后把它们放到地上，把穿着袜子的双脚塞了进去。
+那双鞋显然再也不肯领老人擦鞋的情了。他刻满皱纹的脸上带着古怪的一副惋惜，端详了它们片刻，然后把它们放到地上，把穿着袜子的双脚塞了进去。
 
 ===Original===
 Marguerite was silently watching him, still leaning on her elbow. Evidently her brain was still numb and fatigued, for she did not seem able to grasp all that the old man said. She smiled to herself too as she watched him. How could she look upon him as a jailer? He did not seem at all like a Jacobin or a Terrorist, there was nothing of the dissatisfied democrat, of the snarling anarchist ready to lend his hand to any act of ferocity directed against a so-called aristocrat, about this pathetic little figure in the ragged soutane and worn shoes.

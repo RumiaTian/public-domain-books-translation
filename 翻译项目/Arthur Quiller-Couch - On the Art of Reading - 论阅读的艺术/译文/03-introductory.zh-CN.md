@@ -555,9 +555,10 @@ X
 
 > Tussis attacked him. …
 ===Chinese===
+
 > 于是回到书堆里，头垂得更低：
 
-> 微积分折磨着他：
+> 结石折磨着他：
 
 > 双眼先前呆滞如铅，如今成了铅渣：
 
@@ -675,13 +676,14 @@ And my two quotations are for you to ponder:
 
 > You will never enjoy the world aright till the sea itself floweth in your veins, till you are clothed with the heavens and crowned with the stars.
 ===Chinese===
+
 XI
 
 *所行者、所知者、所是者。……*所幸，我今天没有给自己留下谈所是者的时间：之所以所幸，是因为我不愿在临近一小时之末、诸位的注意力必定倦怠之际，让你们哪怕靠近它一步。但我留给诸位两个允诺，以及两句格言——本讲由之发端，后续诸讲也将由之推展。
 
 第一个允诺是：所是者既是人身上的属灵元素，便是人研求的最高对象。
 
-第二个允诺是：既然值得称为文学的东西十之八九都关乎这一属灵元素，那么文学便应当先于一切被研求——从第一到第九。
+第二个允诺是：既然值得称为文学的东西十之八九都关乎这一属灵元素，那么文学便应当先于一切被研求——从头一条理由到第九条。
 
 我的两句引文，留给诸位沉思：
 

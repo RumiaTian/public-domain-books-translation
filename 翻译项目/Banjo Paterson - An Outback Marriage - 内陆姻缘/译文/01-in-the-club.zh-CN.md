@@ -24,7 +24,8 @@ The Bo’sun stuffed the telegram into his pocket and sat down.
 “Oh, I don’t suppose he’ll be so bad,” he said. “I’ve asked him here tonight to see what he’s like, and if he’s no good I’ll drop him. It’s the principle I object to. Country people are always at this sort of thing. They’d ask me to meet an Alderney bull and entertain him till they send for him. What am I to do with an unknown new chum? I’d sooner have an Alderney bull﻿—he’d be easier to arrange for. He’d stop where he was put, anyhow.”
 
 ===Chinese===
-「我简直觉得这是侮辱，」他突然转身对他们说；「我本来可以去莫斯维尔待上一两天，结果库里昂（Kuryong）的老格兰特却打电报让我去接应并招待一个新来客（new chum）。听听这个：'年轻的卡鲁（Carew），我的朋友，在"迦太基尼亚"号（Carthaginia）上。你能去接他并带他四处转转吗？帮我这个忙——W. G. 格兰特。' 我在他进城参加绵羊拍卖时跟他吃过一两次饭，就凭这点交情，他就把一个素不相识、乳臭未干的新来客推到我头上。人们总是干这种事。」
+
+「我简直觉得这是侮辱，」他突然转身对他们说；「我本来可以去莫斯维尔待上一两天，结果库里昂（Kuryong）的老格兰特却打电报让我去接应并招待一个新来客（new chum）。听听这个：'年轻的卡鲁（Carew），我的朋友，在「迦太基尼亚」号（Carthaginia）上。你能去接他并带他四处转转吗？帮我这个忙——W. G. 格兰特。' 我在他进城参加绵羊拍卖时跟他吃过一两次饭，就凭这点交情，他就把一个素不相识、乳臭未干的新来客推到我头上。人们总是干这种事。」
 
 「那就别理他的朋友，」平诺克说；「别跟他有任何瓜葛。我了解那种人——第一周在总督府当少爷，第二周住两先令一晚的咖啡旅馆，第三周在码头锅炉房打工，第四周进中央警察法庭，然后就彻底消失在体面人的圈子里。」
 
@@ -148,9 +149,10 @@ His manner was distinctly apologetic, and he seemed anxious to give as little tr
 “Ah! yes; awf’lly rough, I believe. Quite frightened me, what I heard of it, don’t you know. Still, I suppose one must expect to rough it a bit. Eh, what!”
 
 ===Chinese===
+
 他们原以为会看到一个赫拉克勒斯式的人物，一张火红的脸、一双凶狠的眼睛。结果来人不过是个宽肩、体格健壮、仪表整洁的年轻人，大约二十三岁；脸型方正，表情有些木讷，刮得干干净净，棕色皮肤，眼神诚实，嘴巴紧闭。他站在门口时，摆出一副大学毕业生在陌生人面前惯有的木然表情。被介绍给平诺克时，他一言不发；当环球旅行者走上来自我介绍，说自己是「贝利奥尔学院的吉莱斯皮（Gillespie of Balliol）」时，陌生人说不记得他，并以一种武装中立的态度看着他。喝了一杯雪利酒后，他才稍微放松了些，水手长开始盘问起他来。
 
-「库里昂的格兰特先生给我打电报说过你，」他说。「我想你是坐"迦太基尼亚"号来的吧？」
+「库里昂的格兰特先生给我打电报说过你，」他说。「我想你是坐「迦太基尼亚」号来的吧？」
 
 「是的，」陌生人说，声音是那种标准的英国大学腔调，比平常低沉些。「我在阿德莱德下的船。我想体验一下丛林生活，你知道。如果你不介意的话，能帮我找个落脚的地方住几天吗？」
 
@@ -180,13 +182,14 @@ His whole bearing spoke of infinite determination and self-reliance﻿—the squ
 As he drawled out his last sentence, a move was made to dinner; so the Englishman was spared the pain of making any comments on his own unimportance in Mr. Grant’s eyes, and they trooped into the dining-room in silence.
 
 ===Chinese===
+
 「查理·戈登马上就到，」水手长说。「他可以把一切都告诉你。他来了，」他补充道，门一开，那位久候的客人走了进来。
 
 新来的人毫无疑问来自偏远地区（Far Out）；个子高挑，骨架精瘦，皮肤黝黑，身材如此精干，身上似乎找不到一丝多余的脂肪。他的脸像红种印第安人一样坚硬而面无表情，与白衬衫的前襟一比，几乎显得黝黑。双手也是。他头发稀疏笔直，颧骨高耸，留着一撮下垂的黑胡子。但最引人注目的是他的眼睛。非常锐利而深邃，深陷在眼窝里；即使他直视某人时，也仿佛透过眼前的人在眺望无尽的远方。这种眼神是多年凝视广阔阳光照耀的平原所造就的——那里没有色彩能缓解刺眼的强光，只有灰扑扑的盐土灌丛（saltbush）和暗绿色的米切尔草（Mitchell grass）。
 
 他整个人透着无尽的坚定和自信——方正的下巴、坚毅的眼神，一切都像文字一样清晰。在印度，他或许会被当作便装的土著骑兵军官；但他说话时却带着偏远丛林人特有的鼻音拖腔，那种缓慢而从容的说话方式，是习惯在澳大利亚丛林中与同伴相处数月的人才有的。他偶尔会陷入沉思，然后猛地回过神来，打断别人的谈话，以一种对他人感受毫不在意的平静态度把话题扯回来。
 
-「你是来投奔老格兰特的吧？」介绍仪式一结束，他就拖着长腔对卡鲁说。「嗯，我能给你安排个更好的事。我下趟出行需要个搭档，那将是一趟艰苦、孤独、炎热的旅程。但你别搞错了。我能带你经历的最艰苦、最炎热，跟跟格兰特打交道比起来简直是儿戏。你跟我走。」
+「你是来投奔老格兰特的吧？」介绍仪式一结束，他就拖着长腔对卡鲁说。「嗯，我能给你安排个更好的事。我下趟出行需要个搭档，那将是一趟艰苦、孤独、炎热的旅程。但你别搞错了。我能带你经历的最艰苦、最炎热，跟格兰特打交道比起来简直是儿戏。你跟我走。」
 
 「我是不是该先去见格兰特先生？」
 

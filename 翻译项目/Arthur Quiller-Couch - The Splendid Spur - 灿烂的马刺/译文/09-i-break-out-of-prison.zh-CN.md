@@ -34,7 +34,8 @@ One fine, frosty morning, then, when I had lain in this distress just four weeks
 "Oh, good morning!" said I: for till now her father only had visited me, and this was a welcome change.
 
 ===Chinese===
-"哦，早上好！"我说道——此前一直是她父亲来送饭，换个人来总归是件叫人高兴的事。
+
+「哦，早上好！」我说道——此前一直是她父亲来送饭，换个人来总归是件叫人高兴的事。
 
 ===Original===
 Instead of answering cheerfully (as I look’d for), she gave a little nod of the head, rather sorrowful, and answered:﻿—
@@ -46,43 +47,50 @@ Instead of answering cheerfully (as I look’d for), she gave a little nod of th
 "Father’s abed with the ague."
 
 ===Chinese===
-"父亲卧病在床，发了寒热。"
+
+「父亲卧病在床，发了寒热。」
 
 ===Original===
 "Now you cannot expect me to be sorry."
 
 ===Chinese===
-"这你可别指望我会难过。"
+
+「这你可别指望我会难过。」
 
 ===Original===
 "Nay," she said; and I caught her looking at me with something like compassion in her blue eyes, which mov’d me to cry out suddenly﻿—
 
 ===Chinese===
-"不会的，"她说。我瞥见她那双蓝眼睛里带着几分怜悯，便脱口喊道——
+
+「不会的，」她说。我瞥见她那双蓝眼睛里带着几分怜悯，便脱口喊道——
 
 ===Original===
 "I think you are woman enough to like a pair of lovers."
 
 ===Chinese===
-"我想你是个通情达理的姑娘，总不至于反对成全一对有情人吧。"
+
+「我想你是个通情达理的姑娘，总不至于反对成全一对有情人吧。」
 
 ===Original===
 "Oh, aye: but where’s t’other half of the pair?"
 
 ===Chinese===
-"哦，那是自然——可另一半在哪儿呢？"
+
+「哦，那是自然——可另一半在哪儿呢？」
 
 ===Original===
 "You’re right. The young gentlewoman that was brought hither with me﻿—I know not if she loves me: but this I do know﻿—I would give my hand to learn her whereabouts, and how she fares."
 
 ===Chinese===
-"你说得对。和我一同被押来的那位年轻小姐——我不知她是否爱我：但有一件事我确知——我愿拿一只手去换她的下落，哪怕只得知她过得好不好。"
+
+「你说得对。和我一同被押来的那位年轻小姐——我不知她是否爱我：但有一件事我确知——我愿拿一只手去换她的下落，哪怕只得知她过得好不好。」
 
 ===Original===
 "Eat thy loaf," put in the girl very suddenly, setting down the plate and pitcher.
 
 ===Chinese===
-"吃了你的面包吧，"那姑娘突兀地插了一句，放下盘子和水罐。
+
+「吃了你的面包吧，」那姑娘突兀地插了一句，放下盘子和水罐。
 
 ===Original===
 ’Twas odd, but I seem’d to hear a sob in her voice. However, her back was toward me as I glanc’d up. And next moment she was gone, locking the iron door behind her.
@@ -129,8 +137,9 @@ After reading this a dozen times, till I had it by heart, I tore the letter into
 >  C’est le grand soulas"﻿—
 
 ===Chinese===
-> "无论如何活着
->  这便是莫大的慰藉"——
+
+> 「无论如何活着
+>  这便是莫大的慰藉」——
 
 ===Original===
 and I broke off to hear the key turning in my lock.
@@ -148,61 +157,71 @@ The jailer’s daughter enter’d with my second meal. Her eyes were red with we
 Said I, "Does your father beat you?"
 
 ===Chinese===
-我问："你父亲打你了？"
+
+我问：「你父亲打你了？」
 
 ===Original===
 "He has, before now," she replied: "but not today."
 
 ===Chinese===
-"以前是打过，"她答道，"不过今天没有。"
+
+「以前是打过，」她答道，「不过今天没有。」
 
 ===Original===
 "Then why do you weep?"
 
 ===Chinese===
-"那你为什么哭？"
+
+「那你为什么哭？」
 
 ===Original===
 "Not for that."
 
 ===Chinese===
-"不是为了这个。"
+
+「不是为了这个。」
 
 ===Original===
 "For what then?"
 
 ===Chinese===
-"那为了什么？"
+
+「那为了什么？」
 
 ===Original===
 "For you﻿—oh, dear, dear! How shall I tell it? They are going to﻿—to﻿—" She sat down on the chair, and sobb’d in her apron.
 
 ===Chinese===
-"为了你——哦，天哪，天哪！我该怎么说？他们要——要——"她一屁股坐到椅子上，用围裙捂着脸抽泣。
+
+「为了你——哦，天哪，天哪！我该怎么说？他们要——要——」她一屁股坐到椅子上，用围裙捂着脸抽泣。
 
 ===Original===
 "What is’t they are going to do?"
 
 ===Chinese===
-"他们要干什么？"
+
+「他们要干什么？」
 
 ===Original===
 "To﻿—to﻿—h‑hang you."
 
 ===Chinese===
-"要——要——绞——绞死你。"
+
+「要——要——绞——绞死你。」
 
 ===Original===
 "The devil! When?"
 
 ===Chinese===
-"见鬼！什么时候？"
+
+「见鬼！什么时候？」
 
 ===Original===
 "Tut‑tut‑tomorrow mo‑horning!"
 
 ===Chinese===
-"明——明天早——早上！"
+
+「明——明天早——早上！」
 
 ===Original===
 I went suddenly very cold all over. There was silence for a moment, and then I heard the noise of someone dropping a plank in the courtyard below.
@@ -214,19 +233,22 @@ I went suddenly very cold all over. There was silence for a moment, and then I h
 "What’s that?"
 
 ===Chinese===
-"那是什么？"
+
+「那是什么？」
 
 ===Original===
 "The gug‑gug﻿—"
 
 ===Chinese===
-"绞——绞架——"
+
+「绞——绞架——」
 
 ===Original===
 "Gallows?"
 
 ===Chinese===
-"绞架？"
+
+「绞架？」
 
 ===Original===
 She nodded.
@@ -238,27 +260,31 @@ She nodded.
 "You are but a weak girl," said I, meditating.
 
 ===Chinese===
-"你不过是个弱女子，"我思忖着说。
+
+「你不过是个弱女子，」我思忖着说。
 
 ===Original===
 "Aye: but there’s a dozen troopers on the landing below."
 
 ===Chinese===
-"是啊：可楼下楼梯口还有十几个骑兵呢。"
+
+「是啊：可楼下楼梯口还有十几个骑兵呢。」
 
 ===Original===
 "Then, my dear, you must lock me up," I decided gloomily, and fell to whistling﻿—
 
 ===Chinese===
-"那么，亲爱的，你只好把我锁起来了，"我阴郁地做了决定，随即又吹起口哨——
+
+「那么，亲爱的，你只好把我锁起来了，」我阴郁地做了决定，随即又吹起口哨——
 
 ===Original===
 > "Vivre en tout cas
 >  C’est le grand soulas"﻿—
 
 ===Chinese===
-> "无论如何活着
->  这便是莫大的慰藉"——
+
+> 「无论如何活着
+>  这便是莫大的慰藉」——
 
 ===Original===
 A workman’s hammer in the court below chim’d in, beating out the tune, and driving the moral home. I heard a low sob behind me. The jailer’s daughter was going.
@@ -270,7 +296,8 @@ A workman’s hammer in the court below chim’d in, beating out the tune, and d
 "Lend me your bodkin, my dear, for a memento."
 
 ===Chinese===
-"把你的簪子借我做个念想吧，亲爱的。"
+
+「把你的簪子借我做个念想吧，亲爱的。」
 
 ===Original===
 She pull’d it out and gave it to me.
@@ -282,7 +309,8 @@ She pull’d it out and gave it to me.
 "Thank you, and now goodbye! Stop: here’s a kiss to take to my dear mistress. They shan’t hang me, my dear."
 
 ===Chinese===
-"多谢你，再见了！等一下——这一吻请你转交给我的好小姐。他们休想绞死我，亲爱的。"
+
+「多谢你，再见了！等一下——这一吻请你转交给我的好小姐。他们休想绞死我，亲爱的。」
 
 ===Original===
 The girl went out, sobbing, and lock’d the door after her.
@@ -294,7 +322,8 @@ The girl went out, sobbing, and lock’d the door after her.
 I sat down for a while, feeling doleful. For I found myself extremely young to be hang’d. But soon the *whang﻿—whang!* of the hammer below rous’d me. "Come," I thought, "I’ll see what that rascal is doing, at any rate," and pulling the file from my pocket, began to attack the window bar with a will. I had no need for silence, at this great height above the ground: and besides, the hammering continued lustily.
 
 ===Chinese===
-我坐了一会儿，满心凄凉——毕竟年纪轻轻就要被绞死，未免太不值了。可下面那"砰——砰——！"的锤声很快把我惊醒。"好吧，"我心想，"无论如何我得看看那家伙在捣什么鬼。"我从口袋里掏出锉刀，铆足了劲继续对付那根铁条。在这离地百尺的高处，完全不必顾忌声响——何况底下锤声正起劲呢。
+
+我坐了一会儿，满心凄凉——毕竟年纪轻轻就要被绞死，未免太不值了。可下面那「砰——砰——！」的锤声很快把我惊醒。「好吧，」我心想，「无论如何我得看看那家伙在捣什么鬼。」我从口袋里掏出锉刀，铆足了劲继续对付那根铁条。在这离地百尺的高处，完全不必顾忌声响——何况底下锤声正起劲呢。
 
 ===Original===
 Daylight was closing as I finish’d my task and, pulling the two pieces of the bar aside, thrust my head out at the window.
@@ -312,13 +341,15 @@ Directly under me, and about twenty feet from the ground, I saw a beam projectin
 "Reckon, Sammy," said one, pulling a long tobacco pipe from his mouth and spitting, " ’tis a long while since thy last job o’ the sort."
 
 ===Chinese===
-"我说，萨米，"一个士兵从嘴里拔出长烟斗，吐了口唾沫，"你上回干这活儿怕是有年头了吧。"
+
+「我说，萨米，」一个士兵从嘴里拔出长烟斗，吐了口唾沫，「你上回干这活儿怕是有年头了吧。」
 
 ===Original===
 "Aye, lad: terrible disrepair this place has fall’n into. But send us a cheerful heart, say I! Instead o’ the viper an’ owl, shall henceforward be hangings of men an’ all manner o’ diversion."
 
 ===Chinese===
-"可不是嘛，伙计：这地方破败得不成样子了。不过我说，打起精神来！往后这儿可没有蛇和猫头鹰看了，换成了吊死人，保准比什么都有趣。"
+
+「可不是嘛，伙计：这地方破败得不成样子了。不过我说，打起精神来！往后这儿可没有蛇和猫头鹰看了，换成了吊死人，保准比什么都有趣。」
 
 ===Original===
 I kept my head out of sight and listen’d.
@@ -330,13 +361,15 @@ I kept my head out of sight and listen’d.
 "What time doth ’a swing?" ask’d another of the soldiers.
 
 ===Chinese===
-"几点开绞？"另一个士兵问。
+
+「几点开绞？」另一个士兵问。
 
 ===Original===
 "I heard the Colonel give orders for nine o’clock tomorrow," answer’d the first soldier, spitting again.
 
 ===Chinese===
-"我听上校下令，明天九点，"第一个士兵又吐了口唾沫，答道。
+
+「我听上校下令，明天九点，」第一个士兵又吐了口唾沫，答道。
 
 ===Original===
 The clock over the barbican struck four: and in a minute was being answer’d from tower after tower, down in the city.
@@ -348,19 +381,22 @@ The clock over the barbican struck four: and in a minute was being answer’d fr
 "Four o’clock!" cried the man on the ladder: "time to stop work, and here goes for the last nail!" He drove it in and prepar’d to descend.
 
 ===Chinese===
-"四点了！"梯子上那木匠叫道，"该收工了，钉上最后一颗钉子走人！"他把钉子敲进去，准备下来。
+
+「四点了！」梯子上那木匠叫道，「该收工了，钉上最后一颗钉子走人！」他把钉子敲进去，准备下来。
 
 ===Original===
 "Hi!" shouted a soldier, "you’ve forgot the rope."
 
 ===Chinese===
-"喂！"一个士兵喊道，"你把绳子忘了。"
+
+「喂！」一个士兵喊道，「你把绳子忘了。」
 
 ===Original===
 "That’ll wait till tomorrow. There’s a staple to drive in, too. I tell you I’m dry, and want my beer."
 
 ===Chinese===
-"明天再说。还有个铁环要打呢。实话说我嗓子都冒烟了，得喝杯啤酒去。"
+
+「明天再说。还有个铁环要打呢。实话说我嗓子都冒烟了，得喝杯啤酒去。」
 
 ===Original===
 He whipp’d his apron round his waist, and gathering up his nails, went down the ladder. At the foot he pick’d up his bag, shoulder’d the ladder, and loung’d away, leaving the coil of rope lying there. Presently the soldiers saunter’d off also, and the court was empty.
@@ -450,7 +486,8 @@ The footsteps drew nearer, and pass’d almost under the gallows. ’Twas an off
 "Sergeant Downs! Sergeant Downs!"
 
 ===Chinese===
-"唐斯中士！唐斯中士！"
+
+「唐斯中士！唐斯中士！」
 
 ===Original===
 A voice from the guardroom in the barbican answer’d him through the darkness.
@@ -462,25 +499,29 @@ A voice from the guardroom in the barbican answer’d him through the darkness.
 "Why is not the watch set?"
 
 ===Chinese===
-"为什么还没换岗？"
+
+「为什么还没换岗？」
 
 ===Original===
 "In a minute, sir: it wants a minute to six."
 
 ===Chinese===
-"马上就好，长官：离六点还差一分钟。"
+
+「马上就好，长官：离六点还差一分钟。」
 
 ===Original===
 "I thought the Colonel order’d it at half past five?"
 
 ===Chinese===
-"我以为上校下令五点半换岗？"
+
+「我以为上校下令五点半换岗？」
 
 ===Original===
 In the silence that follow’d, the barbican clock began to strike, and half a dozen troopers tumbled out from the guardroom, some laughing, some grumbling at the coldness of the night. The officer return’d to the inner ward as they dispersed to their posts: and soon there was silence again, save for the *tramp-tramp* of a sentry crossing and recrossing the pavement below me.
 
 ===Chinese===
-话音落处一阵沉默，门楼的钟开始敲响，六七个骑兵从卫兵室涌出来，有的笑着，有的抱怨夜里太冷。军官折回内庭，他们各自散去上岗：很快四下又恢复了寂静，只有脚下一个哨兵来回踱步的"踏——踏——"声。
+
+话音落处一阵沉默，门楼的钟开始敲响，六七个骑兵从卫兵室涌出来，有的笑着，有的抱怨夜里太冷。军官折回内庭，他们各自散去上岗：很快四下又恢复了寂静，只有脚下一个哨兵来回踱步的「踏——踏——」声。
 
 ===Original===
 All this while I lay flatten’d along the beam, scarce daring to breathe. But at length, when the man had pass’d below for the sixth time, I found heart to wriggle myself toward the doorway over which the gallows protruded. By slow degrees, and pausing whenever the fellow drew near, I crept close up to the wall: then, waiting the proper moment, cast my legs over, dangled for a second or two swinging myself toward the sill, flung myself off, and, touching the ledge with one toe, pitch’d forward in the room.
@@ -522,7 +563,8 @@ The room was a small one, well lit, and lin’d about the walls with cups and bo
 "Quick﻿—quick! Down here behind the counter for your life!"
 
 ===Chinese===
-"快——快！钻到柜台后面去，快！"
+
+「快——快！钻到柜台后面去，快！」
 
 ===Original===
 There was scarce time to drop on my knees before a couple of troopers loung’d in, demanding mull’d beer. The girl bustled about to serve them, while the pair lean’d their elbows on the counter, and in this easy attitude began to chat.
@@ -534,19 +576,22 @@ There was scarce time to drop on my knees before a couple of troopers loung’d 
 "A shrewd night!"
 
 ===Chinese===
-"今晚可真冷！"
+
+「今晚可真冷！」
 
 ===Original===
 "Aye, a very freezing frost! Lucky that soldiering is not all sentry work, or I for one ’ud ensue my natural trade o’ plumbing. But let’s be cheerful: for the voice o’ the turtle is heard i’ the land."
 
 ===Chinese===
-"可不是，冻死人了！幸亏当兵不全是站岗，不然我可得回去重操水管工的旧业了。不过咱们高兴点——田间的斑鸠已经叫了嘛。"
+
+「可不是，冻死人了！幸亏当兵不全是站岗，不然我可得回去重操水管工的旧业了。不过咱们高兴点——田间的斑鸠已经叫了嘛。」
 
 ===Original===
 "Hey?"
 
 ===Chinese===
-"嗯？"
+
+「嗯？」
 
 ===Original===
 The man took a pull at his hot beer before explaining.
@@ -558,25 +603,29 @@ The man took a pull at his hot beer before explaining.
 "The turtle signifieth the Earl o’ Stamford, that is tonight visiting Colonel Essex in secret: an’ this is the import﻿—war, bloody war. Mark me."
 
 ===Chinese===
-"田间的斑鸠就是指斯坦福德伯爵（Earl of Stamford），他今晚秘密拜访埃塞克斯上校——意思就是：要打仗了，血腥的战争。记住我的话。"
+
+「田间的斑鸠就是指斯坦福德伯爵（Earl of Stamford），他今晚秘密拜访埃塞克斯上校——意思就是：要打仗了，血腥的战争。记住我的话。」
 
 ===Original===
 "Stirring, striving times!"
 
 ===Chinese===
-"风起云涌的年头啊！"
+
+「风起云涌的年头啊！」
 
 ===Original===
 "You may say so! ’A hath fifteen thousand men, the Earl, no farther off than Taunton﻿—why, my dear, how pale you look, to be sure!"
 
 ===Chinese===
-"可不是嘛！伯爵手下一万五千人，就驻在汤顿附近——哎呀，我的小姐，你脸色怎么这么白！"
+
+「可不是嘛！伯爵手下一万五千人，就驻在汤顿附近——哎呀，我的小姐，你脸色怎么这么白！」
 
 ===Original===
 " ’Tis my head that aches," answer’d the girl.
 
 ===Chinese===
-"是我头疼，"姑娘答道。
+
+「是我头疼，」姑娘答道。
 
 ===Original===
 The men finish’d their drink, and saunter’d out. I crept from under the counter, and look’d at her.
@@ -588,25 +637,29 @@ The men finish’d their drink, and saunter’d out. I crept from under the coun
 "Father’ll kill me for this!"
 
 ===Chinese===
-"父亲会打死我的！"
+
+「父亲会打死我的！」
 
 ===Original===
 "Then you shall say﻿—Is it forward or back I must go?"
 
 ===Chinese===
-"那你说——我是往前走还是退回去？"
+
+「那你说——我是往前走还是退回去？」
 
 ===Original===
 "She pull’d up a trap close beside her feet, and pointed out a ladder leading down to the darkness. "The courts are full of troopers," she added.
 
 ===Chinese===
-她掀起脚边一块活板门，露出一架通向黑暗的梯子。"院子里全是骑兵，"她又补了一句。
+
+她掀起脚边一块活板门，露出一架通向黑暗的梯子。「院子里全是骑兵，」她又补了一句。
 
 ===Original===
 "The cellar?"
 
 ===Chinese===
-"地窖？"
+
+「地窖？」
 
 ===Original===
 She nodded.
@@ -618,7 +671,8 @@ She nodded.
 "Quick! There’s a door at the far end. It leads to the crypt of St. John’s Chapel. You’ll find the key beside it, and a lantern. Here is flint and steel." She reach’d them down from a shelf beside her. "Crouch down, or they’ll spy you through the window. From the crypt a passage takes you to the governor’s house. How to escape then, God knows! ’Tis the best I can think on."
 
 ===Chinese===
-"快！地窖尽头有一扇门，通向圣约翰礼拜堂的地穴。钥匙和提灯都在门边。这是火石和火镰。"她从身旁架子上够下来递给我。"蹲低些，别让他们从窗户看见你。从地穴有一条通道通往总督府。之后怎么逃，只有天知道了——这是我能想到的最好法子。"
+
+「快！地窖尽头有一扇门，通向圣约翰礼拜堂的地穴。钥匙和提灯都在门边。这是火石和火镰。」她从身旁架子上够下来递给我。「蹲低些，别让他们从窗户看见你。从地穴有一条通道通往总督府。之后怎么逃，只有天知道了——这是我能想到的最好法子。」
 
 ===Original===
 I thank’d her, and began to step down the ladder. She stood for a moment to watch, leaving the trap open for better light. Between the avenue of casks and bins I stumbled toward the door and lantern that were just to be discern’d at the far end of the cellar. As I struck steel on flint, I heard the trap close: and since then have never set eyes on that kindhearted girl.
@@ -660,13 +714,15 @@ But what chiefly took my notice was a great door, studded with iron nails, that 
 I think that, for a moment or two, I could have wept. But in a while the thought struck me that with the knife in my pocket ’twas possible to cut away the wood around the lock. "Courage!" said I: and pulling it forth, knelt down to work.
 
 ===Chinese===
-我想，那一两秒钟里我简直要哭出来了。但转念一想，口袋里还有把小刀，或许能把锁周围的木头剜掉。"鼓起勇气！"我对自己说，掏出刀跪下来动手。
+
+我想，那一两秒钟里我简直要哭出来了。但转念一想，口袋里还有把小刀，或许能把锁周围的木头剜掉。「鼓起勇气！」我对自己说，掏出刀跪下来动手。
 
 ===Original===
 Luck in life has always used me better than my deserts. At an hour’s end there I was, hacking away steadily, yet had made but little progress. And then, pressing the knife deep, I broke the blade off short. The door upon the far side was cas’d with iron.
 
 ===Chinese===
-我这辈子的运气总比我应得的好。整整一个小时后，我还在一刀一刀地锯，进展却微乎其微。接着，我用力一按，刀刃"啪"地断了——门的另一面包着铁皮。
+
+我这辈子的运气总比我应得的好。整整一个小时后，我还在一刀一刀地锯，进展却微乎其微。接着，我用力一按，刀刃「啪」地断了——门的另一面包着铁皮。
 
 ===Original===
 *Tramp﻿—tramp!*
@@ -690,7 +746,8 @@ The footsteps still descended. I heard an aged voice muttering﻿—
 "Shrivel my bones﻿—ugh!﻿—ugh! Wintry work﻿—wintry work! Here’s an hour to send a grandfatherly man a-groping for a keg o’ powder!"
 
 ===Chinese===
-"冻死我这把老骨头了——呃！呃！大冷天的——大冷天的！偏偏叫我这么个上了年纪的人来摸黑找火药桶！"
+
+「冻死我这把老骨头了——呃！呃！大冷天的——大冷天的！偏偏叫我这么个上了年纪的人来摸黑找火药桶！」
 
 ===Original===
 A wheezy cough clos’d the sentence, as a key was with difficulty fitted in the lock.
@@ -702,7 +759,8 @@ A wheezy cough clos’d the sentence, as a key was with difficulty fitted in the
 "Ugh﻿—ugh! Sure, the lock an’ I be a pair, for stiff joints."
 
 ===Chinese===
-"呃——呃！这锁跟我倒真是一对儿——都关节僵硬。"
+
+「呃——呃！这锁跟我倒真是一对儿——都关节僵硬。」
 
 ===Original===
 The door creak’d back against me, and a shaft of light pierc’d the darkness.
@@ -714,7 +772,8 @@ The door creak’d back against me, and a shaft of light pierc’d the darkness.
 Within the threshold, with his back to me, stood a grey-bearded servant, and totter’d so that the lantern shook in his hand. It sham’d me to lift a pike against one so weak. Instead, I dropp’d it with a clatter, and leap’d forward. The old fellow jumped like a boy, turn’d, and fac’d me with dropp’d jaw, which gave me an opportunity to thrust four or five bullets, not over roughly, into his mouth. Then, having turn’d him on his back, I strapp’d Delia’s kerchief tight across his mouth, and took the lantern from his hand.
 
 ===Chinese===
-门槛里站着一个灰白胡须的仆人，背对着我，身子摇摇晃晃，提灯在他手里直颤。对这样一个衰弱之人举起长矛，实在有愧。我索性把长矛"哗啦"一扔，猛扑上前。老头像孩子一样跳了起来，转过身，张大了嘴瞪着我——我趁机不怎么粗暴地往他嘴里塞了四五颗子弹。接着，我把他翻了个仰面朝天，用德利娅的手帕紧紧勒住他的嘴，从他手里拿过提灯。
+
+门槛里站着一个灰白胡须的仆人，背对着我，身子摇摇晃晃，提灯在他手里直颤。对这样一个衰弱之人举起长矛，实在有愧。我索性把长矛「哗啦」一扔，猛扑上前。老头像孩子一样跳了起来，转过身，张大了嘴瞪着我——我趁机不怎么粗暴地往他嘴里塞了四五颗子弹。接着，我把他翻了个仰面朝天，用德利娅的手帕紧紧勒住他的嘴，从他手里拿过提灯。
 
 ===Original===
 Not a word was said. Sure, the poor old man’s wits were shaken, for he lay meek as a mouse, and star’d up at me, while I unstrapp’d his belt and bound his feet with it. His hands I truss’d up behind him with his own neckcloth; and catching up the lantern, left him there. I lock’d the door after me, and slip’d the key into my pocket as I sprang up the stairs beyond.
@@ -738,7 +797,8 @@ But here a light was shining, so once more I extinguish’d my lantern. The step
 Now clearly, this was a certain place wherein to be caught. "But," thought I, "behind one of the two doors, to left or to right, must lie the governor’s room of business; and in that room﻿—as likely as not﻿—his keys." Which door, then, should I choose? For to stay here was madness.
 
 ===Chinese===
-这地方明摆着是个一来就抓个正着的所在。"不过，"我暗忖，"左边或右边那两扇门背后，必有一间是总督的书房；而那书房里——十有八九——放着他的钥匙。"该选哪扇门呢？在这儿傻站可不是办法。
+
+这地方明摆着是个一来就抓个正着的所在。「不过，」我暗忖，「左边或右边那两扇门背后，必有一间是总督的书房；而那书房里——十有八九——放着他的钥匙。」该选哪扇门呢？在这儿傻站可不是办法。
 
 ===Original===
 While I stood pondering, the doubt was answer’d for me. From behind the right-hand door came a burst of laughter and clinking of glasses, on top of which a man’s voice﻿—the voice of Colonel Essex﻿—call’d out for more wine.
@@ -786,43 +846,50 @@ There was scarce time to slip back, and hide behind the screen, before the door 
 "Business, my lord﻿—business," said the first (’twas Colonel Essex): "I have much to do tonight."
 
 ===Chinese===
-"谈正事吧，阁下——谈正事，"头一个开口的正是埃塞克斯上校，"今晚我还有许多事要忙。"
+
+「谈正事吧，阁下——谈正事，」头一个开口的正是埃塞克斯上校，「今晚我还有许多事要忙。」
 
 ===Original===
 "Sure," the other answer’d, "I thought we had settled it. You are to lend me a thousand out of your garrison﻿—"
 
 ===Chinese===
-"不错，"另一个答道，"我以为我们已经谈妥了。你从守军中拨一千人给我——"
+
+「不错，」另一个答道，「我以为我们已经谈妥了。你从守军中拨一千人给我——」
 
 ===Original===
 "Which, on my own part, I would willingly do. Only I beg you to consider, my lord, that my position here hangs on a thread. The extreme men are already against me: they talk of replacing me by Fiennes﻿—"
 
 ===Chinese===
-"我个人是很乐意的。只是恳请阁下体谅，我在此地的处境岌岌可危。激进分子已经反对我了：他们扬言要用法因斯（Fiennes）来替换我——"
+
+「我个人是很乐意的。只是恳请阁下体谅，我在此地的处境岌岌可危。激进分子已经反对我了：他们扬言要用法因斯（Fiennes）来替换我——」
 
 ===Original===
 "Nat Fiennes is no soldier."
 
 ===Chinese===
-"纳特·法因斯（Nat Fiennes）可不是块当兵的料。"
+
+「纳特·法因斯（Nat Fiennes）可不是块当兵的料。」
 
 ===Original===
 "No: but he’s a bigot﻿—a stronger recommendation. Should this plan miscarry, and I lose a thousand men﻿—"
 
 ===Chinese===
-"不错：可他是个狂热分子——这才是更有分量的推荐。倘若此计落败，我折了一千人——"
+
+「不错：可他是个狂热分子——这才是更有分量的推荐。倘若此计落败，我折了一千人——」
 
 ===Original===
 "Heavens alive, man! It *cannot* miscarry. Hark ye: there’s Ruthen of Plymouth will take the south road with all his forces. A day’s march behind I shall follow﻿—along roads to northward﻿—parallel for a way, but afterward converging. The Cornishmen are all in Bodmin. We shall come on them with double their number, aye, almost treble. Can you doubt the issue?"
 
 ===Chinese===
-"老天爷，老兄！这*不可能*失败。你听我说：普利茅斯的鲁森（Ruthen）会率全部兵力走南路。我在他后面一天路程跟进——走北面的路——先平行一段，然后合拢。康沃尔人全在博德明（Bodmin）。我们的人数是他们的两倍，甚至将近三倍。结局还有什么可怀疑的？"
+
+「老天爷，老兄！这*不可能*失败。你听我说：普利茅斯的鲁森（Ruthen）会率全部兵力走南路。我在他后面一天路程跟进——走北面的路——先平行一段，然后合拢。康沃尔人全在博德明（Bodmin）。我们的人数是他们的两倍，甚至将近三倍。结局还有什么可怀疑的？」
 
 ===Original===
 "Scarcely, with the Earl of Stamford for General."
 
 ===Chinese===
-"有斯坦福德伯爵（Earl of Stamford）挂帅，自然没什么可怀疑的。"
+
+「有斯坦福德伯爵（Earl of Stamford）挂帅，自然没什么可怀疑的。」
 
 ===Original===
 The Earl was too far occupied to notice this compliment.
@@ -834,37 +901,43 @@ The Earl was too far occupied to notice this compliment.
 " ’Twill be swift and secret," he said, "as Death himself﻿—and as sure. Let be the fact that Hopton is all at sixes and sevens since the Marquis shipp’d for Wales: and at daggers drawn with Mohun."
 
 ===Chinese===
-"此役将如死神一般迅疾隐秘，"他说，"也如死神一般十拿九稳。更何况霍普顿（Hopton）自从侯爵渡海赴威尔士以来一直六神无主，又跟莫恩（Mohun）势同水火。"
+
+「此役将如死神一般迅疾隐秘，」他说，「也如死神一般十拿九稳。更何况霍普顿（Hopton）自从侯爵渡海赴威尔士以来一直六神无主，又跟莫恩（Mohun）势同水火。」
 
 ===Original===
 Said the Colonel slowly﻿—"Aye, the notion is good enough. Were I not in this corner, I would not think twice. Listen now: only this morning they forc’d me to order a young man’s hanging, who might if kept alive be forc’d in time to give us news of value. I dar’d not refuse."
 
 ===Chinese===
-上校缓缓说道——"嗯，这主意确实不错。若不是我处境窘迫，我连想都不会想第二遍。你听好了：就今天早上，他们逼我下令绞死一个年轻人，留着他活着，说不定迟早能从他嘴里掏出有价值的消息。我不敢不从。"
+
+上校缓缓说道——「嗯，这主意确实不错。若不是我处境窘迫，我连想都不会想第二遍。你听好了：就今天早上，他们逼我下令绞死一个年轻人，留着他活着，说不定迟早能从他嘴里掏出有价值的消息。我不敢不从。」
 
 ===Original===
 "He that you caught with the King’s letter?"
 
 ===Chinese===
-"就是你们抓到的那个带着国王密信的人？"
+
+「就是你们抓到的那个带着国王密信的人？」
 
 ===Original===
 "Aye﻿—a trumpery missive, dealing with naught but summoning of the sheriff’s posse and the like. There is more behind, could we but wait to get at it."
 
 ===Chinese===
-"对——一封不值一提的信，不过是调集郡治安官的民团之类。背后还有更大的文章，只要我们耐得住性子去挖。"
+
+「对——一封不值一提的信，不过是调集郡治安官的民团之类。背后还有更大的文章，只要我们耐得住性子去挖。」
 
 ===Original===
 "The gallows may loosen his tongue. And how of the girl that was taken too?"
 
 ===Chinese===
-"绞架或许能让他开口。那姑娘怎么样了？也抓到了？"
+
+「绞架或许能让他开口。那姑娘怎么样了？也抓到了？」
 
 ===Original===
 "I have her in safe keeping. This very evening I shall visit her, and make another trial to get some speech. Which puts me in mind﻿—"
 
 ===Chinese===
-"她在我手里，看管得很严。今晚我就去再试一回，看能不能从她嘴里套出点话来。这倒提醒我了——"
+
+「她在我手里，看管得很严。今晚我就去再试一回，看能不能从她嘴里套出点话来。这倒提醒我了——」
 
 ===Original===
 The Colonel tinkled a small hand bell that lay on the table.
@@ -882,7 +955,8 @@ The pause that follow’d was broken by the Earl.
 "May I see the letter?"
 
 ===Chinese===
-"我能看看那封信吗？"
+
+「我能看看那封信吗？」
 
 ===Original===
 The Colonel handed it, and tinkled the bell again, more impatiently. At length steps were heard in the hall, and a servant open’d the door.
@@ -894,25 +968,29 @@ The Colonel handed it, and tinkled the bell again, more impatiently. At length s
 "Where is Giles?" ask’d the Colonel. "Why are you taking his place?"
 
 ===Chinese===
-"贾尔斯（Giles）在哪儿？"上校问，"你怎么替他当差？"
+
+「贾尔斯（Giles）在哪儿？」上校问，「你怎么替他当差？」
 
 ===Original===
 "Giles can’t be found, your honor."
 
 ===Chinese===
-"贾尔斯找不着了，大人。"
+
+「贾尔斯找不着了，大人。」
 
 ===Original===
 "Hey?"
 
 ===Chinese===
-"嗯？"
+
+「嗯？」
 
 ===Original===
 "He’s a queer oldster, your honor, an’ maybe gone to bed wi’ his aches and pains."
 
 ===Chinese===
-"他是个怪老头，大人，兴许浑身疼，回屋睡去了。"
+
+「他是个怪老头，大人，兴许浑身疼，回屋睡去了。」
 
 ===Original===
 (I knew pretty well that Giles had done no such thing: but be sure I kept the knowledge safe behind my screen.)
@@ -924,7 +1002,8 @@ The Colonel handed it, and tinkled the bell again, more impatiently. At length s
 "Then go seek him, and say﻿—No, stop: I can’t wait. Order the coach around at the barbican in twenty minutes from now﻿—twenty minutes, mind, without fail. And say﻿—’twill save time﻿—the fellow’s to drive me to Mistress Finch’s house in St. Thomas’ Street﻿—sharp!"
 
 ===Chinese===
-"那你去找他，就说——不，等等：我等不及了。叫马车二十分钟后到门楼候着——记住，二十分钟，不得有误。顺便说一句——省得传错话——叫他把我送到圣托马斯街芬奇太太家——要快！"
+
+「那你去找他，就说——不，等等：我等不及了。叫马车二十分钟后到门楼候着——记住，二十分钟，不得有误。顺便说一句——省得传错话——叫他把我送到圣托马斯街芬奇太太家——要快！」
 
 ===Original===
 As the man departed on his errand, the Earl laid down His Majesty’s letter.
@@ -936,19 +1015,22 @@ As the man departed on his errand, the Earl laid down His Majesty’s letter.
 "Hang the fellow," he said, "if they want it: the blame, if any, will be theirs. But, in the name of Heaven,Colonel, don’t fail in lending me this thousand men! ’Twill finish the war out of hand."
 
 ===Chinese===
-"他们要绞死那家伙就绞吧，"他说，"若有骂名也该他们担。可是，看在老天份上，上校，这一千人你可千万得借我！此役一毕，战争就收场了。"
+
+「他们要绞死那家伙就绞吧，」他说，「若有骂名也该他们担。可是，看在老天份上，上校，这一千人你可千万得借我！此役一毕，战争就收场了。」
 
 ===Original===
 "I’ll do it," answered the Colonel slowly.
 
 ===Chinese===
-"我会借的，"上校慢悠悠地答道。
+
+「我会借的，」上校慢悠悠地答道。
 
 ===Original===
 "And I’ll remember it," said the Earl. "Tomorrow, at six o’clock, I set out."
 
 ===Chinese===
-"我记着你的情，"伯爵说。"明天六点，我出发。"
+
+「我记着你的情，」伯爵说。「明天六点，我出发。」
 
 ===Original===
 The two men shook hands on their bargain and left the room, shutting the door after them.
@@ -990,7 +1072,8 @@ Now was my danger. I knew not the right key for the wicket: and if I fumbled, th
 "Good night, Colonel!"
 
 ===Chinese===
-"晚安，上校！"
+
+「晚安，上校！」
 
 ===Original===
 I did not trust myself to answer: but passed rapidly through to the outer ward. Here, to my joy, in the arch’d passage of the barbican gate, was the carriage waiting, the porter standing beside the door; and here also, to my dismay, was a torch alight, and under it half a dozen soldiers chatting. A whisper pass’d on my approach﻿—
@@ -1002,13 +1085,15 @@ I did not trust myself to answer: but passed rapidly through to the outer ward. 
 "The Colonel!" and they hurried into the guardroom.
 
 ===Chinese===
-"上校来了！"他们赶紧闪进卫兵室。
+
+「上校来了！」他们赶紧闪进卫兵室。
 
 ===Original===
 "Good evening, Colonel!" The porter bow’d low, holding the door wide.
 
 ===Chinese===
-"晚上好，上校！"门房深深鞠了一躬，把车门大敞开。
+
+「晚上好，上校！」门房深深鞠了一躬，把车门大敞开。
 
 ===Original===
 I pass’d him rapidly, climb’d into the shadow of the coach, and drew a long breath.
@@ -1032,13 +1117,15 @@ The driver spoke a word to the porter, who came round to the coach door again.
 "To Mistress Finch’s, is it not?"
 
 ===Chinese===
-"是去芬奇太太家吧？"
+
+「是去芬奇太太家吧？」
 
 ===Original===
 "Ay," I muttered; "and quickly."
 
 ===Chinese===
-"嗯，"我低声说，"越快越好。"
+
+「嗯，」我低声说，「越快越好。」
 
 ===Original===
 The coachman touched up his pair. The wheels mov’d; went quicker. We were outside the Castle.
@@ -1056,7 +1143,8 @@ With what relief I lean’d back as the Castle gates clos’d behind us! And wit
 "Are we come?" I wonder’d. But no: ’twas the city gate, and here we had to wait for three minutes at least, till the sentries recogniz’d the Colonel’s coach and open’d the doors to us. They stood on this side and that, presenting arms, as we rattled through; and next moment I was crossing a broad bridge, with the dark Avon on either side of me, and the vessels thick thereon, their lanterns casting long lines of yellow on the jetty water, their masts and cordage looming up against the dull glare of the city.
 
 ===Chinese===
-"到了？"我纳闷。并没有：是城门到了，我们至少等了三分钟，哨兵才认出上校的马车，开门放行。两旁的卫兵举枪敬礼，马车哗啦啦驶过；转眼间我便驶上一座宽阔的桥，两侧是黑沉沉的河面，河上泊满了船，船灯在墨黑的水面上投下一道道昏黄的光，桅杆和缆绳在城市暗淡的灯火映衬下影影绰绰。
+
+「到了？」我纳闷。并没有：是城门到了，我们至少等了三分钟，哨兵才认出上校的马车，开门放行。两旁的卫兵举枪敬礼，马车哗啦啦驶过；转眼间我便驶上一座宽阔的桥，两侧是黑沉沉的河面，河上泊满了船，船灯在墨黑的水面上投下一道道昏黄的光，桅杆和缆绳在城市暗淡的灯火映衬下影影绰绰。
 
 ===Original===
 Soon we were between lines of building once more, shops, private dwellings and warehouses intermix’d; then pass’d a tall church; and in about two minutes more drew up again. I look’d out.
@@ -1080,31 +1168,36 @@ At first there was no answer. I rang again: and now had the satisfaction to hear
 "Delia!"
 
 ===Chinese===
-"德利娅！"
+
+「德利娅！」
 
 ===Original===
 "Jack!"
 
 ===Chinese===
-"杰克！"
+
+「杰克！」
 
 ===Original===
 "Hist! Close the door. Where is Mistress Finch?"
 
 ===Chinese===
-"嘘！关门。芬奇太太在哪儿？"
+
+「嘘！关门。芬奇太太在哪儿？」
 
 ===Original===
 "Upstairs, expecting Colonel Essex. Oh, the happy day! Come﻿—" she led me into a narrow back room and setting down the light regarded me﻿—"Jack, my eyes are red for thee!"
 
 ===Chinese===
-"楼上，正等着埃塞克斯上校。哦，今天真是好日子！来——"她把我领进一间窄小的后屋，放下烛台，看着我——"杰克，我为你哭红了眼睛！"
+
+「楼上，正等着埃塞克斯上校。哦，今天真是好日子！来——」她把我领进一间窄小的后屋，放下烛台，看着我——「杰克，我为你哭红了眼睛！」
 
 ===Original===
 "I see they are. Tomorrow I was to be hang’d."
 
 ===Chinese===
-"我看见了。明天我就要被绞死了。"
+
+「我看见了。明天我就要被绞死了。」
 
 ===Original===
 She put her hands together, catching her breath: and very lovely I thought her, in her straight grey gown and Puritan cap.
@@ -1116,7 +1209,8 @@ She put her hands together, catching her breath: and very lovely I thought her, 
 "They have been questioning me. Didst get my letter?"
 
 ===Chinese===
-"他们一直在审我。你收到我的信了吗？"
+
+「他们一直在审我。你收到我的信了吗？」
 
 ===Original===
 The answer was on my lip when there came a sound that made us both start.
@@ -1134,25 +1228,29 @@ The answer was on my lip when there came a sound that made us both start.
 "Delia, what lies at the back here?"
 
 ===Chinese===
-"德利娅，这后面是什么？"
+
+「德利娅，这后面是什么？」
 
 ===Original===
 "A garden and a garden door: after these a lane leading to Redcliff Street."
 
 ===Chinese===
-"一座花园和一扇园门：园门外面是一条通往雷德克利夫街（Redcliff Street）的小巷。"
+
+「一座花园和一扇园门：园门外面是一条通往雷德克利夫街（Redcliff Street）的小巷。」
 
 ===Original===
 "I must go, this moment."
 
 ===Chinese===
-"我此刻必须走。"
+
+「我此刻必须走。」
 
 ===Original===
 "And I?"
 
 ===Chinese===
-"我呢？"
+
+「我呢？」
 
 ===Original===
 She did not wait my answer, but running out into the passage, she came swiftly back with a heavy key. I open’d the window.
@@ -1164,43 +1262,50 @@ She did not wait my answer, but running out into the passage, she came swiftly b
 "Delia! De‑lia!" ’Twas a woman’s voice calling her, at the head of the stairs.
 
 ===Chinese===
-"德利娅！德利——娅！"楼梯口传来一个女人的呼唤声。
+
+「德利娅！德利——娅！」楼梯口传来一个女人的呼唤声。
 
 ===Original===
 "Aye, Mistress Finch."
 
 ===Chinese===
-"来了，芬奇太太。"
+
+「来了，芬奇太太。」
 
 ===Original===
 "Who was that at the door?"
 
 ===Chinese===
-"门口是谁？"
+
+「门口是谁？」
 
 ===Original===
 I sprang into the garden and held forth a hand to Delia. "In one moment, mistress!" call’d she, and in one moment was hurrying with me across the dark garden beds. As she fitted the key to the garden gate, I heard the voice again.
 
 ===Chinese===
-我跳进花园，向德利娅伸出手。"就来，太太！"她应了一声，转眼便和我匆匆穿过昏暗的花圃。她正把钥匙插进园门锁孔时，那声音又响了。
+
+我跳进花园，向德利娅伸出手。「就来，太太！」她应了一声，转眼便和我匆匆穿过昏暗的花圃。她正把钥匙插进园门锁孔时，那声音又响了。
 
 ===Original===
 "De‑lia!"
 
 ===Chinese===
-"德利——娅！"
+
+「德利——娅！」
 
 ===Original===
 ’Twas drown’d in a﻿—wild *rat-a-tat!* on the street door, and the shouts of many voices. We were close press’d.
 
 ===Chinese===
-这声音被一阵疯狂的"砰砰砰"拍门声淹没了，还有许多人的叫喊。我们被逼得很紧了。
+
+这声音被一阵疯狂的「砰砰砰」拍门声淹没了，还有许多人的叫喊。我们被逼得很紧了。
 
 ===Original===
 "Now, Jack﻿—to the right for our lives! Ah, these clumsy skirts!"
 
 ===Chinese===
-"杰克——往右，拼命跑！唉，这笨重的裙子！"
+
+「杰克——往右，拼命跑！唉，这笨重的裙子！」
 
 ===Original===
 We turn’d into the lane and rac’d down it. For my part, I swore to drown myself in Avon rather than let those troopers retake me. I heard their outcries about the house behind us, as we stumbled over the frozen rubbish heaps with which the lane was bestrewn.
@@ -1212,13 +1317,15 @@ We turn’d into the lane and rac’d down it. For my part, I swore to drown mys
 "What’s our direction?" panted I, catching Delia’s hand to help her along.
 
 ===Chinese===
-"往哪儿跑？"我气喘吁吁地问，抓住德利娅的手拉着她跑。
+
+「往哪儿跑？」我气喘吁吁地问，抓住德利娅的手拉着她跑。
 
 ===Original===
 "To the left now﻿—for the river."
 
 ===Chinese===
-"现在往左——往河边。"
+
+「现在往左——往河边。」
 
 ===Original===
 We struck into a narrow side street; and with that heard a watchman bawl﻿—
@@ -1230,7 +1337,8 @@ We struck into a narrow side street; and with that heard a watchman bawl﻿—
 "Past nine o’ the night, an’ a﻿—!"
 
 ===Chinese===
-"九点过啦，天——！"
+
+「九点过啦，天——！」
 
 ===Original===
 The shock of our collision sent him to finish his say in the gutter.
@@ -1242,7 +1350,8 @@ The shock of our collision sent him to finish his say in the gutter.
 "Thieves!" he yell’d.
 
 ===Chinese===
-"有贼！"他尖叫道。
+
+「有贼！」他尖叫道。
 
 ===Original===
 But already we were twenty yards away, and now in a broader street, whereof one side was wholly lin’d with warehouses. And here, to our dismay, we heard shouts behind, and the noise of feet running.
@@ -1260,7 +1369,8 @@ About halfway down the street I spied a gateway standing ajar, and pull’d Deli
 "Faugh! What a vile smell!"
 
 ===Chinese===
-"呸！什么臭味！"
+
+「呸！什么臭味！」
 
 ===Original===
 The loft was pil’d high with great bales of wool, as I found by the touch, and their odor enough to satisfy an army. Nevertheless, I was groping about for a place to hide, when Delia touch’d me by the arm, and pointed.

@@ -82,7 +82,8 @@ Lieutenant Godet gave a shrug which he hoped would pass for unconcern. In realit
 “I knew that there were some *compagnies d’élite*,” the lieutenant rejoined, “attached to certain regiments. How could I guess?”
 
 ===Chinese===
-「我知道有几个团队附设着精锐连（*compagnies d’élite*），」中尉接道，「我哪里猜得到呢？」
+
+「我知道有几个团队附设着精锐连（*compagnies d』élite*），」中尉接道，「我哪里猜得到呢？」
 
 ===Original===
 “It might have been better for you, if you had,” the man in the centre remarked dryly.

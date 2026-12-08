@@ -258,7 +258,8 @@ This poor and desolate house had fascinated him. Ancient and poor and fallen, di
 The stage seemed to him decked for doom, painted with the symbols of tragedy; and he wondered as he looked whether anyone were so unhappy as to live there still. There were torn blinds in the windows, but he had asked himself who could be so brave as to sit in that room, darkened by the dreary box, and listen of winter nights to the rain upon the window, and the moaning of wind amongst the tossing boughs that beat against the roof.
 
 ===Chinese===
-可正当他要折回去、指望另寻一个出口时，右边一座离大路稍稍退后的小屋迷住了他的注意。原有一扇白门，可漆早已褪成灰黑，木头一碰即碎，只有青苔标出院中小径的走向。草坪四周的铁栏已经倒伏，可怜的花床被荒草和枯败的杂草塞满了。可这儿那儿还有一丛玫瑰苟延着，四周是从根上粗暴抽出的徒长枝；厅门两侧各有黄杨树，未经修剪、蓬乱不整，却还绿着。石板瓦屋顶上斑斑驳驳、青黑一片，尽是荒草坪一角那株大榆树滴下的渍痕；多年前刷成黄色的坑洼墙面上，潮痕与朽迹密密麻麻。门前有一座格架门廊，卢西安（Lucian）曾见它在风里摇晃，每一阵风都仿佛要把它们掀翻。底楼有两扇窗，门两侧各一，楼上两扇，正中一扇被堵死的地方则是一块盲斑。
+
+可正当他要折回去、指望另寻一个出口时，右边一座离大路稍稍退后的小屋迷住了他的注意。原有一扇白门，可漆早已褪成灰黑，木头一碰即碎，只有青苔标出院中小径的走向。草坪四周的铁栏已经倒伏，可怜的花床被荒草和枯败的杂草塞满了。可这儿那儿还有一丛玫瑰苟延着，四周是从根上粗暴抽出的徒长枝；厅门两侧各有黄杨树，未经修剪、蓬乱不整，却还绿着。石板瓦屋顶上斑斑驳驳、青黑一片，尽是荒草坪一角那株大榆树滴下的渍痕；多年前刷成黄色的坑洼墙面上，潮痕与朽迹密密麻麻。门前有一座格架门廊，卢西安（Lucian）曾见它在风里摇晃，每一阵风都仿佛要把它掀翻。底楼有两扇窗，门两侧各一，楼上两扇，正中一扇被堵死的地方则是一块盲斑。
 
 这座贫寒荒凉的房子迷住了他。它古老、贫穷、倾颓，石板瓦顶和黄色粉刷毁了它——那粉刷取代了旧日温润的黏土瓦和暖红的砖墙——再加上一块块朽烂的斑驳，更毁了它；仿佛它快乐的日子已永远到头了。在卢西安眼里，它带着一种厄运与恐怖的气息向他诉说；墙上爬着的黑痕、屋顶上积着的绿渍，与其说是坏天气和滴水的树枝的作为，不如说是住在里面的人的生活中某种邪恶的运作与爬行的外在迹象。
 
@@ -360,7 +361,8 @@ The bronze mist glimmered before Lucian’s eyes; he felt as though the soft flo
 The little tale of *The Amber Statuette* had at last issued from a humble office in the spring after his father’s death. The author was utterly unknown; the author’s Murray was a wholesale stationer and printer in process of development, so that Lucian was astonished when the book became a moderate success. The reviewers had been sadly irritated, and even now he recollected with cheerfulness an article in an influential daily paper, an article pleasantly headed: “Where are the disinfectants?”
 
 ===Chinese===
-青铜色的雾霭在卢西安眼前莹莹闪烁；他仿佛觉得那柔软飘拂的头发正触着他的额头、他的嘴唇和他的双手。烧砖的烟气、煮菜水的腥气，从不曾抵达他的鼻端——那里满载着珍稀香膏的芬芳，满载着意大利紫色海洋的气息。他的快乐是一场沉醉，一种狂喜，像一道白色的闪电，把所有卑污的霍屯督棚栏村落与泥泞街衢一举荡毁；那一日的几个时辰里，他坐在那里心醉神迷——不是以耐心的技艺经营一个故事，而是被摄入另一个时代，被那位贵妇眼中急切的微光迷住了。
+
+青铜色的雾霭在卢西安眼前莹莹闪烁；他仿佛觉得那柔软飘拂的头发正触着他的额头、他的嘴唇和他的双手。烧砖的烟气、煮菜水的腥气，从不曾抵达他的鼻端——那里满载着珍稀香膏的芬芳，满载着意大利紫色海洋的气息。他的快乐是一场沉醉，一种狂喜，像一道白色的闪电，把所有卑污的霍屯督栅栏村落与泥泞街衢一举荡毁；那一日的几个时辰里，他坐在那里心醉神迷——不是以耐心的技艺经营一个故事，而是被摄入另一个时代，被那位贵妇眼中急切的微光迷住了。
 
 *《琥珀小雕像》（The Amber Statuette）*这个小故事，终于在父亲去世后的那个春天从一家寒微的出版社里刊行了出来。作者全然无名；这位作者的「穆雷」（Murray）是一家正在发展中的批发文具商兼印刷商；所以当这本书获得不算大的成功时，卢西安自己都吃了一惊。书评家们被恼得不轻；直到如今，他想起一家有影响的日报上的一篇文章还很愉快——那篇文章的标题煞是宜人：「消毒剂在哪里？」
 

@@ -52,7 +52,8 @@ An achievement of truth!
 And still that sigh for more!
 
 ===Chinese===
-自从嗜血的“人民之友”马拉（Marat）毙命于一位贞洁爱国者的匕首之下，已经过去五个星期；自从他的女凶手昂首阔步、甚至满腔热忱地走上断头台，已经过去一个月！这里没有反动——只有一声长叹！……那不是餍足的、欲望得偿的叹息，而是食人猛虎初尝了觊觎已久的鲜血之后，所发出的那种长叹。
+
+自从嗜血的「人民之友」马拉（Marat）毙命于一位贞洁爱国者的匕首之下，已经过去五个星期；自从他的女凶手昂首阔步、甚至满腔热忱地走上断头台，已经过去一个月！这里没有反动——只有一声长叹！……那不是餍足的、欲望得偿的叹息，而是食人猛虎初尝了觊觎已久的鲜血之后，所发出的那种长叹。
 
 一声渴求更多的叹息！
 
@@ -112,11 +113,12 @@ There must be a new religion; and to attain that there must be a new God.
 Very well then! let the People have a new religion and a new God.
 
 ===Chinese===
+
 摧毁旧宗教的活儿，已经干起来了一些！摧毁！永远在摧毁！教堂被洗劫，祭坛被抢掠，陵墓被亵渎，教士和本堂神父遭杀害；可这还不够。
 
 必须有一门新宗教；而要成就它，必须有一位新神。
 
-“人天生就是偶像崇拜者。”
+「人天生就是偶像崇拜者。」
 
 那好得很！就让人民得一门新宗教、一位新神。
 
@@ -130,7 +132,8 @@ A goddess! an idol! a toy! since even the man-eating tiger must play sometimes.
 Paris wanted a new religion, and a new toy, and grave men, ardent patriots, mad enthusiasts, sat in the Assembly of the Convention and seriously discussed the means of providing her with both these things which she asked for.
 
 ===Chinese===
-且慢！——这一回不要男神！——因为“神”意味着威严、权力、王道！实际上，意味着法兰西人民那强有力的手臂已经奋起搏斗、立意摧毁的一切。
+
+且慢！——这一回不要男神！——因为「神」意味着威严、权力、王道！实际上，意味着法兰西人民那强有力的手臂已经奋起搏斗、立意摧毁的一切。
 
 不要男神，要一位女神。
 
@@ -156,7 +159,8 @@ No wonder, therefore, that it was Procureur Chaumette who first discovered exact
 “Let us have a Goddess of Reason,” he said, “typified if you will by the most beautiful woman in Paris. Let us have a feast of the Goddess of Reason, let there be a pyre of all the gewgaws which for centuries have been flaunted by overbearing priests before the eyes of starving multitudes, let the People rejoice and dance around that funeral pile, and above it all let the new Goddess tower smiling and triumphant. The Goddess of Reason! the only deity our new and regenerate France shall acknowledge throughout the centuries which are to come!”
 
 ===Chinese===
-“让我们供奉一位理性女神，”他说，“不妨就让巴黎最美的女子来作她的化身。让我们办一场理性女神的庆典：把几百年来骄横的教士炫耀在饥饿大众眼前的种种浮华玩意儿堆成柴堆，让人民绕着那堆葬火欢腾起舞，而新女神要高踞于这一切之上，含笑凯旋。理性女神！这才是我们焕然新生的法兰西，在未来的世世代代里唯一承认的神明！”
+
+「让我们供奉一位理性女神，」他说，「不妨就让巴黎最美的女子来作她的化身。让我们办一场理性女神的庆典：把几百年来骄横的教士炫耀在饥饿大众眼前的种种浮华玩意儿堆成柴堆，让人民绕着那堆葬火欢腾起舞，而新女神要高踞于这一切之上，含笑凯旋。理性女神！这才是我们焕然新生的法兰西，在未来的世世代代里唯一承认的神明！」
 
 ===Original===
 Loud applause greeted the impassioned speech.
@@ -168,9 +172,10 @@ They were all eager that the People should have this toy; something to play with
 Something to distract the minds of the populace from the consequences of its own deeds, and the helplessness of its legislators.
 
 ===Chinese===
+
 这篇慷慨激昂的演说博得了满堂喝彩。
 
-“务必要有一位新女神！”国民公会里那些道貌岸然的先生们高声喊道，“理性女神！”
+「务必要有一位新女神！」国民公会里那些道貌岸然的先生们高声喊道，「理性女神！」
 
 他们个个都巴望人民能到手这件玩物；一件可供摆弄、可供戏耍的东西，好围着它跳疯狂的卡马尼奥拉舞（Carmagnole），唱那首没完没了的《Ça ira》。
 
@@ -182,9 +187,10 @@ Procureur Chaumette enlarged upon his original idea; like a true artist who sees
 “The goddess must be beautiful … not too young … Reason can only go hand in hand with the riper age of second youth … she must be decked out in classical draperies, severe yet suggestive … she must be rouged and painted … for she is a mere idol … easily to be appeased with incense, music and laughter.”
 
 ===Chinese===
+
 检察官肖梅特继续发挥他最初的想法；恰如真正的艺术家先一眼纵览画面的整体效果，再补足细枝末节，他已经在忙着润饰他的方案了。
 
-“女神必须美丽……但不要太年轻……理性只能与第二青春的成熟韶华携手同行……她必须身披古典式的衣袍，素净而又惹人遐思……她必须敷粉施朱……因为她不过是一尊偶像……几炷香烟、几段音乐、几声欢笑，便足以哄得她心满意足。”
+「女神必须美丽……但不要太年轻……理性只能与第二青春的成熟韶华携手同行……她必须身披古典式的衣袍，素净而又惹人遐思……她必须敷粉施朱……因为她不过是一尊偶像……几炷香烟、几段音乐、几声欢笑，便足以哄得她心满意足。」
 
 ===Original===
 He was getting deeply interested in his subject, seeking minutiae of detail, with which to render his theme more and more attractive.
@@ -212,9 +218,10 @@ Public Prosecutor Foucquier Tinville thought all these schemes very tame. Why sh
 He approved of the National fête, but he desired an apotheosis of the guillotine; he undertook to find ten thousand traitors to be beheaded on one grand and glorious day: ten thousand heads to adorn the Place de la Revolution on a great, never-to-be-forgotten evening, after the guillotine had accomplished this record work.
 
 ===Chinese===
+
 公诉人富基耶·坦维尔（Fouquier-Tinville）觉得，这些方案全都温吞得可以。凭什么要让法兰西人民以为，新宗教的时代竟会是一个不冷不热的时代，一个庆典与烟花的时代？要叫每一个男人、女人和孩子都知道：这是一个血的时代，还是血的时代。
 
-“啊！”他激昂地高呼，“但愿法兰西所有的叛徒只长着一颗脑袋，好让断头台一刀下去，便把它砍个干净！”
+「啊！」他激昂地高呼，「但愿法兰西所有的叛徒只长着一颗脑袋，好让断头台一刀下去，便把它砍个干净！」
 
 他赞成办这场全民庆典，但他要的是断头台的神化大典；他保证找出上万名叛徒，在同一个盛大辉煌的日子里一齐处决：待断头台完成了这项破天荒的工程之后，上万个头颅将在那个伟大而永难忘怀的黄昏，装点革命广场（Place de la Révolution）。
 
@@ -228,9 +235,10 @@ Then he explained his invention, of which he was inordinately proud. Some two or
 The cries of the women and children, and even of the men, as they felt the waters rising and gradually enveloping them, as they felt themselves powerless even for a fruitless struggle, had proved most exhilarating, so Citizen Collot declared, to the hearts of the true patriots of Lyons.
 
 ===Chinese===
+
 但科洛·德埃尔布瓦（Collot d'Herbois）也要来说上一句。科洛新近从南方来，凶名之盛，在这骇人听闻的十年间无人能及。他可不甘心败给坦维尔那些嗜血的方案。
 
-他是“诺亚德”（Noyades）溺水刑的发明人，这刑罚在里昂和马赛大获成功。“为什么不给巴黎的居民也来上一场这样提神的表演？”他粗野而残忍地咧嘴笑着问道。
+他是「诺亚德」（Noyades）溺水刑的发明人，这刑罚在里昂和马赛大获成功。「为什么不给巴黎的居民也来上一场这样提神的表演？」他粗野而残忍地咧嘴笑着问道。
 
 接着，他介绍起自己的发明——他为之得意得了不得。两三百名叛徒，男人、女人和孩子，用绳子牢牢捆成一捆捆巨大的人肉包裹，扔进河心的一艘驳船：船底凿着一个洞！不要太大！只消让船慢慢地、非常缓慢地沉下去，正好让满心欢喜的围观人群瞧个痛快。
 
@@ -290,9 +298,10 @@ The sea-green Incorruptible!
 And thus whilst others talked and argued, waxed hot over schemes for processions and pageantry, or loudly denounced the whole matter as the work of a traitor, he, of the sea-green coat, sat quietly polishing his nails.
 
 ===Chinese===
+
 冷漠镇静，从容不迫，即便四周激情如火如荼，他也总能应对得不动声色——罗伯斯庇尔，他那个时代野心最炽、最自私自利的煽动家，竟赢得了不可腐蚀、大公无私的名声，成了共和国的一位热忱公仆。
 
-身着海绿色的“不可腐蚀者”！
+身着海绿色的「不可腐蚀者」！
 
 于是，当旁人高谈阔论、争执不休，为游行与排场的方案争得面红耳赤，或是大声斥责这整件事是某个叛徒的作为时，这位穿海绿色外套的先生，只安安静静坐在那里，磨着他的指甲。
 
@@ -370,9 +379,10 @@ It was two days after the Fructidor Riots. Paul Déroulède and the woman Juliet
 But this was not all. When Arras fell into the hands of the Revolutionary army, and a regular cordon was formed round the town, so that not a single royalist traitor might escape, some three score women and children, twelve priests, the old aristocrats Chermeuil, Delleville and Galipaux and many others, managed to pass the barriers and were never recaptured.
 
 ===Chinese===
+
 时辰已晚，那座沸腾喧嚣的大都市正渐归沉睡，市声传到如今已遭废弃的杜伊勒里宫中这间僻远的小房间，只余下一缕隐约而遥远的回响。
 
-这时距果月骚乱已过去两天。保罗·德鲁莱德（Paul Déroulède）和那个叫朱丽叶特·马尔尼（Juliette Marny）的女人，双双被判死刑，却真真切切地被人从囚车上凭空劫走了——那辆囚车正要把他们从司法大厅押往卢森堡监狱；而公共安全委员会又刚刚得到消息：在里昂，杜梅尼尔神父（Abbé du Mesnil）偕前朝骑士埃格雷蒙（Chevalier d’Egremont）及其妻儿老小，从北方监狱脱身而去，这场逃亡堪称奇迹，且全然令人无从索解。
+这时距果月骚乱已过去两天。保罗·德鲁莱德（Paul Déroulède）和那个叫朱丽叶特·马尔尼（Juliette Marny）的女人，双双被判死刑，却真真切切地被人从囚车上凭空劫走了——那辆囚车正要把他们从司法大厅押往卢森堡监狱；而公共安全委员会又刚刚得到消息：在里昂，杜梅尼尔神父（Abbé du Mesnil）偕前朝骑士埃格雷蒙（Chevalier d』Egremont）及其妻儿老小，从北方监狱脱身而去，这场逃亡堪称奇迹，且全然令人无从索解。
 
 然而这还不是全部。阿拉斯（Arras）落入革命军之手后，全城外围布下了严密的封锁线，务求一个保王党叛徒也休想逃脱，结果仍有六十来名妇孺、十二名教士，还有谢尔梅伊、德勒维尔、加利波几位老贵族以及许许多多旁人，硬是闯过了关卡，从此再未被缉拿归案。
 
@@ -384,7 +394,8 @@ They demanded admittance, and were taken to the rooms where the Englishman had s
 He had paid for his room, a week in advance, and came and went as he liked, she explained to Citizen Tinville. She never bothered about him, as he never took a meal in the house, and he was only there two days. She did not know her lodger was English until the day he left. She thought he was a Frenchman from the South, as he certainly had a peculiar accent when he spoke.
 
 ===Chinese===
-当局随即对嫌疑宅邸展开突击搜查：主要在巴黎，先是搜逃犯可能藏身的处所，更要紧的是搜那些协助者、救援者可能仍在潜伏的地方。搜捕由公诉人富基耶·坦维尔（Foucquier Tinville）统领指挥，帮手是那个嗜血成性的吸血鬼梅尔兰（Merlin）。他们听闻旧喜剧院街（Rue de l’Ancienne Comédie）有一所房子，据说一个英国人在那儿落脚住了两天。
+
+当局随即对嫌疑宅邸展开突击搜查：主要在巴黎，先是搜逃犯可能藏身的处所，更要紧的是搜那些协助者、救援者可能仍在潜伏的地方。搜捕由公诉人富基耶·坦维尔（Foucquier Tinville）统领指挥，帮手是那个嗜血成性的吸血鬼梅尔兰（Merlin）。他们听闻旧喜剧院街（Rue de l』Ancienne Comédie）有一所房子，据说一个英国人在那儿落脚住了两天。
 
 他们叫开大门，被领进那英国人住过的房间。房间空空荡荡、肮脏寒酸，同巴黎贫民区里成百上千的房间别无二致。房东太太豁牙漏风、满身油腻，还没收拾那间英国人睡过的屋子——说实在的，她根本不知道人家已经一去不返。
 
@@ -536,11 +547,12 @@ Then as Chauvelin seemed to have relapsed into sullen silence, he continued with
 “Ma foi! Citizen Chauvelin, were I standing in your buckled shoes, I would not lose another hour in trying to avenge mine own humiliation!”
 
 ===Chinese===
+
 「那你为什么不想办法挽回去年的败局呢？」罗伯斯庇尔温吞吞地问。「共和国对你已经是破例的耐心、破例的忍让了，肖夫兰公民。她顾念着你的诸多功劳和你众所周知的爱国之心。不过你可知道，」他意味深长地补了一句，「她可不养无用的工具。」
 
 见肖夫兰似乎又坠回了阴沉的缄默，他便拿出一如既往那种不祥的和气，接着说道：
 
-「Ma foi！（说真的！）肖夫兰公民，我若是站进你那双带扣鞋里，是一刻也不肯再耽搁，非报我自己这番奇耻大辱不可！」
+「说真的（*Ma foi!*）！肖夫兰公民，我若是站进你那双带扣鞋里，是一刻也不肯再耽搁，非报我自己这番奇耻大辱不可！」
 
 ===Original===
 “Have I ever had a chance?” burst out Chauvelin with ill-suppressed vehemence. “What can I do single-handed? Since war has been declared I cannot go to England unless the Government will find some official reason for my doing so. There is much grumbling and wrath over here, and when that damned Scarlet Pimpernel League has been at work, when a score or so of valuable prizes have been snatched from under the very knife of the guillotine, then, there is much gnashing of teeth and useless cursings, but nothing serious or definite is done to smother those accursed English flies which come buzzing about our ears.”
@@ -548,9 +560,10 @@ Then as Chauvelin seemed to have relapsed into sullen silence, he continued with
 “Nay! you forget, Citizen Chauvelin,” retorted Robespierre, “that we of the Committee of Public Safety are far more helpless than you. You know the language of these people, we don’t. You know their manners and customs, their ways of thought, the methods they are likely to employ: we know none of these things. You have seen and spoken to men in England who are members of that damned League. You have seen the man who is its leader. We have not.”
 
 ===Chinese===
-「我可曾有过一次机会？」肖夫兰终于按捺不住，迸出话来。「孤身一人，我能成什么事？宣战以来，政府若不替我寻个官面上的理由，我便去不了英格兰。这边满耳怨言、满腔怒火，等那个该死的红花侠同盟（the Scarlet Pimpernel League）得了手，等二十来条值钱的大鱼从断头台的铡刀底下生生被劫走，那边便是一片咬牙切齿和无谓的咒骂，可要认真扑灭那些围着咱们耳朵嗡嗡乱叫的英国苍蝇，却又没有一个人干一件正经的、动真格的事。」
 
-「不！你忘了，肖夫兰公民，」罗伯斯庇尔反驳道，「我们救国委员会（Committee of Public Safety）的人，比你更无能为力。你懂那些人的语言，我们不懂。你熟悉他们的风俗习惯、思维方式，猜得到他们可能使出的手段：这些我们一概不知。你在英格兰见过那个该死同盟的成员，同他们攀谈过。你见过他们的首领。我们没有。」
+「我可曾有过一次机会？」肖夫兰终于按捺不住，迸出话来。「孤身一人，我能成什么事？宣战以来，政府若不替我寻个官面上的理由，我便去不了英格兰。这边满耳怨言、满腔怒火，等那个该死的猩红石榴红同盟（the Scarlet Pimpernel League）得了手，等二十来条值钱的大鱼从断头台的铡刀底下生生被劫走，那边便是一片咬牙切齿和无谓的咒骂，可要认真扑灭那些围着咱们耳朵嗡嗡乱叫的英国苍蝇，却又没有一个人干一件正经的、动真格的事。」
+
+「不！你忘了，肖夫兰公民，」罗伯斯庇尔反驳道，「我们公共安全委员会（Committee of Public Safety）的人，比你更无能为力。你懂那些人的语言，我们不懂。你熟悉他们的风俗习惯、思维方式，猜得到他们可能使出的手段：这些我们一概不知。你在英格兰见过那个该死同盟的成员，同他们攀谈过。你见过他们的首领。我们没有。」
 
 ===Original===
 He leant forward on the table and looked more searchingly at the thin, pallid face before him.
@@ -576,9 +589,10 @@ He leant forward on the table and looked more searchingly at the thin, pallid fa
 “Nay! I know that well enough, and you may believe me, and you will, Citizen, when I say that I care but little about that. The question is, if I am to lure that man to France what will you and your government do to help me?”
 
 ===Chinese===
+
 「啊！可我认为你说得出。罢了！我不怪你守口如瓶。你想独享胜利的果实，想亲手做自己复仇的利器。人皆有情嘛！我看这再自然不过！可看在你自家性命的份上，公民，守着这个秘密也别太贪。你既认得那个人，就再去找到他，找到他，把他诱到法兰西来！我们要他——人民要他！人民要的东西若到不了手，是会反咬那些扣着猎物不放的人的。」
 
-「我明白，公民，这回重新缉拿红花侠，您自己的安危、您政府的安危也系在其间。」肖夫兰干巴巴地回敬。
+「我明白，公民，这回重新缉拿猩红石榴红，您自己的安危、您政府的安危也系在其间。」肖夫兰干巴巴地回敬。
 
 「还有你的脑袋，肖夫兰公民。」罗伯斯庇尔补上一句。
 
@@ -626,7 +640,8 @@ But Chauvelin did not flinch beneath that gaze which could make every cheek in F
 “You shall have the complete power of a military dictator in every town or borough of France which you may visit. The Revolutionary Government shall create you, before you start for England, Supreme Head of all the Subcommittees of Public Safety. This will mean that in the name of the safety of the Republic every order given by you, of whatsoever nature it might be, must be obeyed implicitly under pain of an arraignment for treason.”
 
 ===Chinese===
-「你将拥有军事独裁者的全权，行经法兰西的每一座城镇、每一座城邑皆然。在你动身去英格兰之前，革命政府将任命你为救国各小组委员会的最高首脑。这就意味着，凡以共和国安全之名，你下达的每一道命令，无论性质如何，都必须绝对服从，违者以叛国罪究办。」
+
+「你将拥有军事独裁者的全权，行经法兰西的每一座城镇、每一座城邑皆然。在你动身去英格兰之前，革命政府将任命你为公共安全各小组委员会的最高首脑。这就意味着，凡以共和国安全之名，你下达的每一道命令，无论性质如何，都必须绝对服从，违者以叛国罪究办。」
 
 ===Original===
 Chauvelin sighed a quick, sharp sigh of intense satisfaction, which he did not even attempt to disguise before Robespierre.
@@ -674,11 +689,12 @@ Now he was not only to be given one more chance to regain public favour, but he 
 With characteristic blandness he seemed to be entering into all Chauvelin’s schemes, to be helping in every way he could, for there was something at the back of his mind which he meant to say to the ex-ambassador, before the latter took his leave: something which would show him that he was but on trial once again, and which would demonstrate to him with perfect clearness that over him there hovered the all-powerful hand of a master.
 
 ===Chinese===
+
 肖夫兰一向受信任、受敬重。欧洲战争爆发前后，他为革命政府外交事务立下的功劳无可估量。有一度，他也是那个冷酷无情的十人团的成员——那个以罗伯斯庇尔为首、决意用流血的和空前残暴的法律统治法兰西的集团。
 
 但这位海绿色的「不可腐蚀者」后来对他厌了，继而设法把他排挤到一边，因为肖夫兰精明干练，况且他还具备种种无私爱国立场的品格——而恰恰这些，正是罗伯斯庇尔身上明摆着欠缺的东西。
 
-他未能把那个处处插手碍事的红花侠缉拿归案、送上断头台，这一败绩最终坐实了肖夫兰的失势。虽说未再受别的刁难，这一年他也被扔在无人问津的角落里慢慢发霉。用不了多久，他就会被忘得一干二净。
+他未能把那个处处插手碍事的猩红石榴红缉拿归案、送上断头台，这一败绩最终坐实了肖夫兰的失势。虽说未再受别的刁难，这一年他也被扔在无人问津的角落里慢慢发霉。用不了多久，他就会被忘得一干二净。
 
 如今他不仅又得到一个重获恩宠的机会，而且他所索要的那些权力，念及既定的目标，连罗伯斯庇尔本人也无法拒绝授予。可这位「不可腐蚀者」从来善妒，不肯让他高兴得太早。
 
@@ -692,11 +708,12 @@ With characteristic blandness he seemed to be entering into all Chauvelin’s sc
 “Oh! the last few weeks have been very profitable,” retorted Robespierre; “we have confiscated money and jewels from emigrant royalists to the tune of several million francs. You remember the traitor Juliette Marny, who escape to England lately? Well! her mother’s jewels and quite a good deal of gold were discovered by one of our most able spies to be under the care of a certain Abbé Foucquet, a *calotin* from Boulogne—devoted to the family, so it seems.”
 
 ===Chinese===
+
 「你只管报个数，要多少给多少，肖夫兰公民，」「不可腐蚀者」含着鼓励的微笑说道，「政府不会亏待你，你绝不会因为缺权短钱而误事。」
 
 「听说政府有这么一笔数不清的家底，倒真叫人愉快。」肖夫兰的挖苦干巴巴的。
 
-「哦！这几个星期进项颇丰，」罗伯斯庇尔反驳道，「我们从逃亡保王党人手里抄没的钱财珠宝，有好几百万法郎。你记得那个叛徒朱丽叶特·马尔尼（Juliette Marny）吧，最近逃去了英格兰？嘿！她母亲的珠宝和好一大批黄金，被我们一名最能干的密探查了出来，寄存在一个叫富凯神父（Abbé Foucquet）的人手里——布洛涅（Boulogne）来的一个*calotin*（教士佬），看样子对那家人忠心耿耿。」
+「哦！这几个星期进项颇丰，」罗伯斯庇尔反驳道，「我们从逃亡保王党人手里抄没的钱财珠宝，有好几百万法郎。你记得那个叛徒朱丽叶特·马尔尼（Juliette Marny）吧，最近逃去了英格兰？嘿！她母亲的珠宝和好一大批黄金，被我们一名最能干的密探查了出来，寄存在一个叫富凯神父（Abbé Foucquet）的人手里——布洛涅（Boulogne）来的一个『教士佬』（*calotin*），看样子对那家人忠心耿耿。」
 
 ===Original===
 “Yes?” queried Chauvelin indifferently.
@@ -744,7 +761,8 @@ Chauvelin somehow felt an unpleasant shiver running down his spine as Robespierr
 “Citizen Chauvelin,” said the Incorruptible, with some degree of dignified solemnity, “meseems that we very quickly understood one another this evening. Your own conscience, no doubt, gave you a premonition of what the purport of my summons to you would be. You say that you always hoped the Revolutionary Government would give you one great chance to redeem your failure of last year. I, for one, always intended that you should have that chance, for I saw, perhaps, just a little deeper into your heart than my colleagues. I saw not only enthusiasm for the cause of the People of France, not only abhorrence for the enemy of your country, I saw a purely personal and deadly hate of an individual man—the unknown and mysterious Englishman who proved too clever for you last year. And because I believe that hatred will prove sharper and more farseeing than selfless patriotism, therefore I urged the Committee of Public Safety to allow you to work out your own revenge, and thereby to serve your country more effectually than any other—perhaps more pure-minded—patriot would do. You go to England well-provided with all that is necessary for the success of your plans, for the accomplishment of your own personal vengeance. The Revolutionary Government will help you with money, passports, safe conducts; it places its spies and agents at your disposal. It gives you practically unlimited power, wherever you may go. It will not enquire into your motives, nor yet your means, so long as these lead to success. But private vengeance or patriotism, whatever may actuate you, we here in France demand you deliver into our hands the man who is known in two countries as the Scarlet Pimpernel! We want him alive if possible, or dead if it must be so, and we want as many of his henchmen as will follow him to the guillotine. Get them to France, and we’ll know how to deal with them, and let the whole of Europe be damned.”
 
 ===Chinese===
-「肖夫兰公民，」「不可腐蚀者」说，语气里带着几分庄重的郑重，「依我看来，今晚咱们彼此心领神会得很快。不用问，你自己的良心早有预感，我把你召来所为何事。你说，你一向指望革命政府给你一个挽回去年败绩的大好机会。而我呢，从来就没打算不给你这个机会，因为对我的同僚们而言，我兴许恰恰把你的心看得深了那么一层。我看到的，不只是你对法兰西人民事业的满腔热忱，不只是你对国家之敌的深恶痛绝，我还看到一种纯然出于私人的、不死不休的仇恨，恨的是一个具体的人——就是那个去年斗智胜过你的、面目不明而神秘的英国人。正因为我相信，仇恨终会比无私的爱国心更锋利、看得更远，我才力劝救国委员会许你自己去了断这段私怨，从而报效国家，比任何别个——心思兴许更纯洁些的——爱国者都更见成效。你去英格兰，行装齐备，你计划成功所需的一切、你一己私仇得报所需的一切，无不应有尽有。革命政府将资助你钱财、护照、通行证；它的密探和特工任你差遣。无论你走到哪里，它都给你近乎无限的权力。它不过问你的动机，也不过问你的手段，只要这些能通向成功。但私仇也罢，爱国也罢，无论驱使你的是什么，我们法兰西这里要求你交到我们手里的，是那个在两国之间号称红花侠（the Scarlet Pimpernel）的人！可能的话，我们要活的；万不得已，死的也行；他的党羽，凡是肯跟着他上断头台的，我们要多少是多少。把他们弄到法兰西来，余下的自有办法处置——让整个欧洲统统见鬼去吧。」
+
+「肖夫兰公民，」「不可腐蚀者」说，语气里带着几分庄重的郑重，「依我看来，今晚咱们彼此心领神会得很快。不用问，你自己的良心早有预感，我把你召来所为何事。你说，你一向指望革命政府给你一个挽回去年败绩的大好机会。而我呢，从来就没打算不给你这个机会，因为对我的同僚们而言，我兴许恰恰把你的心看得深了那么一层。我看到的，不只是你对法兰西人民事业的满腔热忱，不只是你对国家之敌的深恶痛绝，我还看到一种纯然出于私人的、不死不休的仇恨，恨的是一个具体的人——就是那个去年斗智胜过你的、面目不明而神秘的英国人。正因为我相信，仇恨终会比无私的爱国心更锋利、看得更远，我才力劝公共安全委员会许你自己去了断这段私怨，从而报效国家，比任何别个——心思兴许更纯洁些的——爱国者都更见成效。你去英格兰，行装齐备，你计划成功所需的一切、你一己私仇得报所需的一切，无不应有尽有。革命政府将资助你钱财、护照、通行证；它的密探和特工任你差遣。无论你走到哪里，它都给你近乎无限的权力。它不过问你的动机，也不过问你的手段，只要这些能通向成功。但私仇也罢，爱国也罢，无论驱使你的是什么，我们法兰西这里要求你交到我们手里的，是那个在两国之间号称猩红石榴红（the Scarlet Pimpernel）的人！可能的话，我们要活的；万不得已，死的也行；他的党羽，凡是肯跟着他上断头台的，我们要多少是多少。把他们弄到法兰西来，余下的自有办法处置——让整个欧洲统统见鬼去吧。」
 
 ===Original===
 He paused for a while, his hand still resting on Chauvelin’s shoulder, his pale green eyes holding those of the other man as if in a trance. But Chauvelin neither stirred nor spoke. His triumph left him quite calm; his fertile brain was already busy with his plans. There was no room for fear in his heart, and it was without the slightest tremor that he waited for the conclusion of Robespierre’s oration.
@@ -916,7 +934,8 @@ There was incessant and loud talking and chattering, with here and there the shr
 But they were great lords and ladies, nevertheless, Dukes and Duchesses and Countesses, come to England for fear of being murdered by those devils in their own country. Richmond was full of them just now, as they were made right welcome both at the Palace and at the magnificent home of Sir Percy and Lady Blakeney.
 
 ===Chinese===
-这时快到三点钟，贵人们开始陆续到场。安东尼·迪尤赫斯特勋爵（Lord Anthony Dewhurst）早已来了，正挨个儿用手指托起每个漂亮姑娘的下巴颏儿，惹得姑娘们的情郎好生恼火。太太小姐们络绎不绝地到来，一看见华丽的织锦长裙、新款的夏洛特帽（Charlotte）——帽子尽是皱绒的面料、轻软的羽毛，把底下那张张俏脸衬得越发标致——出身寒微的姑娘们这颗心便怦怦直跳。
+
+这时快到三点钟，贵人们开始陆续到场。安东尼·杜赫斯特勋爵（Lord Anthony Dewhurst）早已来了，正挨个儿用手指托起每个漂亮姑娘的下巴颏儿，惹得姑娘们的情郎好生恼火。太太小姐们络绎不绝地到来，一看见华丽的织锦长裙、新款的夏洛特帽（Charlotte）——帽子尽是皱绒的面料、轻软的羽毛，把底下那张张俏脸衬得越发标致——出身寒微的姑娘们这颗心便怦怦直跳。
 
 人声笑语喧腾不绝，喧闹中时时透出几句更高亢尖利的法语，格外惹人注意。到场的法国先生太太为数不少，隔着老远也容易认出来，因为他们的衣裳比英国同侪的色调更素净，质地也不那么华贵。
 
@@ -944,6 +963,7 @@ Then, as at mention of the national hero, he thought that he detected in Mistres
 “But they do say that this same Scarlet Pimpernel is mightily ill-favoured, and that’s why no one ever sees him. They say he is fit to scare the crows away and that no Frenchy can look twice at his face, for it’s so ugly, and so they let him get out of the country, rather than look at him again.”
 
 ===Chinese===
+
 「呸！」托马斯少爷答道，回应她棕色眼睛里那不屑的一瞥时，语气激烈得出奇，「您心里明镜似的，波莉小姐，这可不是他一个人干的。安德鲁·福法克斯爵士是位豪侠的绅士，这话您可以捧着《圣经》起誓；可是那位单枪匹马痛击杀人不眨眼的食蛙佬的，是人家称作猩红石榴红（The Scarlet Pimpernel）的那一位：普天之下最勇敢的绅士。」
 
 提到这位万民景仰的英雄，他仿佛看出波莉小姐眼里燃起一股热情，而这股热情很难记到他自己的账上，于是他带着几分醋意又补上一句：
@@ -1216,7 +1236,8 @@ The gaily-dressed group was breaking up. Juliette and Paul Déroulède were only
 For one moment Marguerite caught her husband’s eye. No one was within earshot.
 
 ===Chinese===
-这一群衣着鲜丽的人便散了伙。朱丽叶特和保罗·德鲁莱德（Paul Déroulède）正求之不得，挽起臂膀一同遛达去了；而安德鲁·福弗克斯爵士（Sir Andrew Ffoulkes）照旧寸步不离地随侍着他那位年轻的妻子。
+
+这一群衣着鲜丽的人便散了伙。朱丽叶特和保罗·德鲁莱德（Paul Déroulède）正求之不得，挽起臂膀一同遛达去了；而安德鲁·福法克斯爵士（Sir Andrew Ffoulkes）照旧寸步不离地随侍着他那位年轻的妻子。
 
 有那么一瞬，玛格丽特和丈夫目光相接。四近无人，谁也听不见他们说话。
 
@@ -1238,6 +1259,7 @@ For one moment Marguerite caught her husband’s eye. No one was within earshot.
 “I could not, dear. I arrived at my lodgings in town, looking a disgusting object.﻿ ﻿… I could not appear before you until I had washed some of the French mud from off my person. Then His Royal Highness demanded my presence. He wanted news of the Duchesse de Verneuil, whom I had the honour of escorting over from France. By the time I had told him all that he wished to hear, there was no chance of finding you at home, and I thought I should see you here.”
 
 ===Chinese===
+
 「珀西。」她说。
 
 「哎，亲爱的。」
@@ -1252,7 +1274,7 @@ For one moment Marguerite caught her husband’s eye. No one was within earshot.
 
 「为什么不早些告诉我？」
 
-「没法子呀，亲爱的。我回到城里的寓所时，那副模样简直不堪入目。……我总得先洗去身上沾的一些法兰西泥巴，才好来见你。接着亲王殿下又召见我，他要打听韦尔讷伊公爵夫人（Duchesse de Verneuil）的消息——我有幸护送她渡海离开了法兰西。等我把他想听的一古脑儿说完，再要在家中寻到你已是没有指望了，我便想着，在这儿准能见着你。
+「没法子呀，亲爱的。我回到城里的寓所时，那副模样简直不堪入目。……我总得先洗去身上沾的一些法兰西泥巴，才好来见你。接着亲王殿下又召见我，他要打听韦尔讷伊公爵夫人（Duchesse de Verneuil）的消息——我有幸护送她渡海离开了法兰西。等我把他想听的一古脑儿说完，再要在家中寻到你已是没有指望了，我便想着，在这儿准能见着你。」
 
 ===Original===
 Marguerite said nothing for a moment, but her foot impatiently tapped the ground, and her fingers were fidgeting with the gold fringe of her scarf. The look of joy, of exquisite happiness, seemed to have suddenly vanished from her face; there was a deep furrow between her brows.
@@ -1312,9 +1334,10 @@ It was but a momentary stiffening of the whole powerful frame, an instant’s fl
 “When your ladyship has ceased to be the most admired woman in Europe, namely, when I am in my grave.”
 
 ===Chinese===
+
 那不过是雄健身躯的一霎绷紧，是深藏在那副讳莫如深的灵魂里的主宰激情的一瞬闪现。随后他重又转向她，脸上僵硬的线条松弛下来，绽出一阵愉快的笑；他以最讲究、最谦恭的一鞠，把她的一只手握进自己手中，将她的指尖举到唇边，这才对她的问题给出了答案：
 
-「待到夫人不再是全欧洲最受人仰慕的女人那一天——换句话说，待到我躺进攻墓里去的那一天。」
+「待到夫人不再是全欧洲最受人仰慕的女人那一天——换句话说，待到我躺进坟墓里去的那一天。」
 
 ## VI For the Poor of Paris / VI 为巴黎的穷人
 
@@ -1344,7 +1367,8 @@ Twice in a few weeks he had been over to France: every time he went she could no
 She loved Juliette for the dangers Percy had passed, for the anxieties she herself had endured; only today, in the midst of this beautiful sunshine, this joy of the earth, of summer and of the sky, she had suddenly felt a mad, overpowering anxiety, a deadly hatred of the wild adventurous life, which took him so often away from her side. His pleasant, bantering reply precluded her following up the subject, whilst the merry chatter of people round her warned her to keep her words and looks under control.
 
 ===Chinese===
-几个星期里，他已经两度渡海去了法兰西：他每去一次，她都无法确知此生还能不能再见他一面。她想不明白，法兰西的救国委员会怎会那样笨手笨脚，任那人人切齿的红花侠一次次从指缝里溜走。可她从不试图警告他，也从不求他别去。当他把保罗·德鲁莱德和朱丽叶特·马尔尼从法兰西带回来时，她打心底里为那对年轻人欢喜、骄傲——为的是*他*那条宝贵的性命，是*他*为他们豁出去的。
+
+几个星期里，他已经两度渡海去了法兰西：他每去一次，她都无法确知此生还能不能再见他一面。她想不明白，法兰西的公共安全委员会怎会那样笨手笨脚，任那人人切齿的猩红石榴红一次次从指缝里溜走。可她从不试图警告他，也从不求他别去。当他把保罗·德鲁莱德和朱丽叶特·马尔尼从法兰西带回来时，她打心底里为那对年轻人欢喜、骄傲——为的是*他*那条宝贵的性命，是*他*为他们豁出去的。
 
 她爱朱丽叶特，为着珀西闯过的那些危难，也为着自己熬过的那些悬心。只是今天，在这一片明媚的阳光里，在大地、夏日和晴空的欢愉之中，她忽然被一阵疯狂而不可抗拒的焦虑攫住，对那种屡屡把他从身边夺走的狂野冒险生涯，生出一种切齿的憎恨。他那句快活而打趣的回答堵得她没法再往下谈，四周人们的欢声笑语也提醒她管好自己的言语和神色。
 
@@ -1540,11 +1564,12 @@ Yet she tried to be kind and to be cordial, tried to hide that coldness in her m
 “Ah! then I know why your face from the first seemed familiar to me,” said Marguerite, this time with unaffected cordiality. “I must have applauded you many a time in the olden days. I am an ex-colleague, you know. My name was St. Just before I married, and I was of the Maison Molière.”
 
 ===Chinese===
+
 「敝姓康代伊——德西蕾·康代伊（Désirée Candeille），」法国女子答道。
 
 「康代伊？」玛格丽特顿时来了精神，「康代伊……莫不是……」
 
-「正是……杂耍剧院（the Variétés）的那一位。」
+「正是……瓦里埃泰剧院（the Variétés）的那一位。」
 
 「啊！那我就知道，为什么打一见面就觉得您面熟了，」玛格丽特说，这一回是不掺半分假的热络。「从前我一定为您鼓过不知多少回掌。说起来，咱们还是旧日同行呢。我出嫁前姓圣茹斯特（St. Just），是莫里哀之家（Maison Molière）的人。」
 
@@ -1588,7 +1613,8 @@ Yet she tried to be kind and to be cordial, tried to hide that coldness in her m
 “I don’t know why I should sadden you with my story,” rejoined Désirée Candeille after a slight pause, during which she seemed to be waging war against her own emotion. “It is not a very interesting one. Hundreds have suffered as I did. I had enemies in Paris. God knows how that happened. I had never harmed anyone, but someone must have hated me and must have wished me ill. Evil is so easily wrought in France these days. A denunciation﻿—a perquisition﻿—an accusation﻿—then the flight from Paris﻿ ﻿… the forged passports﻿ ﻿… the disguise﻿ ﻿… the bribe﻿ ﻿… the hardships﻿ ﻿… the squalid hiding places. Oh! I have gone through it all﻿ ﻿… tasted every kind of humiliation﻿ ﻿… endured every kind of insult.﻿ ﻿… Remember! that I was not a noble aristocrat﻿ ﻿… a Duchess or an impoverished Countess﻿ ﻿…” she added with marked bitterness, “or perhaps the English cavaliers whom the popular voice has called the League of the Scarlet Pimpernel would have taken some interest in me. I was only a poor actress and had to find my way out of France alone, or else perish on the guillotine.”
 
 ===Chinese===
-「我不明白，何必拿我的遭遇来惹您难过，」德西蕾·康代伊略停了停，又开口说道——那一小会儿工夫，她像是在同自己的情绪交战。「这故事也实在算不上动听。像我这样受苦的，成百上千。我在巴黎有仇家。天知道那是怎么结下的。我从不曾害过一个人，可总有谁恨着我、咒我遭殃。如今在法兰西，作恶实在太容易了。一封告密信——一场搜查——一纸罪名——接着便是逃出巴黎……伪造的护照……改扮的装束……行贿的钱……千辛万苦……藏身的龌龊角落。唉！这些我一样样全熬过来了……尝遍了种种羞辱……受尽了种种欺凌……您记住！我可不是什么高贵的世家……不是公爵夫人，也不是破了产的伯爵夫人……」她添上一句，怨愤之意分明，「否则，那些被众口传称红花侠同盟的英国骑士们，兴许还会把我放在心上。我不过是个可怜的女戏子，只好孤身一人想法子逃出法兰西，不然就死在断头台上。」
+
+「我不明白，何必拿我的遭遇来惹您难过，」德西蕾·康代伊略停了停，又开口说道——那一小会儿工夫，她像是在同自己的情绪交战。「这故事也实在算不上动听。像我这样受苦的，成百上千。我在巴黎有仇家。天知道那是怎么结下的。我从不曾害过一个人，可总有谁恨着我、咒我遭殃。如今在法兰西，作恶实在太容易了。一封告密信——一场搜查——一纸罪名——接着便是逃出巴黎……伪造的护照……改扮的装束……行贿的钱……千辛万苦……藏身的龌龊角落。唉！这些我一样样全熬过来了……尝遍了种种羞辱……受尽了种种欺凌……您记住！我可不是什么高贵的世家……不是公爵夫人，也不是破了产的伯爵夫人……」她添上一句，怨愤之意分明，「否则，那些被众口传称猩红石榴红同盟的英国骑士们，兴许还会把我放在心上。我不过是个可怜的女戏子，只好孤身一人想法子逃出法兰西，不然就死在断头台上。」
 
 ===Original===
 “I am so sorry!” said Marguerite simply.
@@ -1618,7 +1644,8 @@ Yet she tried to be kind and to be cordial, tried to hide that coldness in her m
 She had spoken with ever-increasing passion and vehemence. Marguerite, with eyes fixed into vacancy, seeing neither the speaker nor her surroundings, seeing only visions of those same poor wreckages of humanity, who had been goaded into thirst for blood, when their shrunken bodies should have been clamouring for healthy food﻿—Marguerite thus absorbed, had totally forgotten her earlier prejudices and now completely failed to note all that was unreal, stagy, theatrical, in the oratorical declamations of the ex-actress from the Variétés.
 
 ===Chinese===
-她这番话，说得越来越激昂、越来越恳切。玛格丽特双眼凝望虚空，说话的人也好，四周的陈设也好，她一概不见，眼前只浮动着那同样的一群群穷苦的、被糟践到底的人——他们干瘪的身躯本该声声哀求的是果腹的饭食，却被驱赶得嗜血成渴——玛格丽特这般出神，早把先前的成见忘了个干净，如今更是全然察觉不出，这位出自杂耍剧院的前女演员那演说般的慷慨陈词里，处处是虚假、做作、戏台子的腔调。
+
+她这番话，说得越来越激昂、越来越恳切。玛格丽特双眼凝望虚空，说话的人也好，四周的陈设也好，她一概不见，眼前只浮动着那同样的一群群穷苦的、被糟践到底的人——他们干瘪的身躯本该声声哀求的是果腹的饭食，却被驱赶得嗜血成渴——玛格丽特这般出神，早把先前的成见忘了个干净，如今更是全然察觉不出，这位出自瓦里埃泰剧院的前女演员那演说般的慷慨陈词里，处处是虚假、做作、戏台子的腔调。
 
 ===Original===
 Preeminently true and loyal herself in spite of the many deceptions and treacheries which she had witnessed in her life, she never looked for falsehood or for cant in others. Even now she only saw before her a woman who had been wrongfully persecuted, who had suffered and had forgiven those who had caused her to suffer. She bitterly accused herself for her original mistrust of this noble-hearted, unselfish woman, who was content to tramp around in an alien country, bartering her talents for a few coins, in order that some of those, who were the originators of her sorrows, might have bread to eat and a bed in which to sleep.
@@ -1896,7 +1923,7 @@ The instinct of the grande dame in her, the fashionable lady accustomed to the e
 
 ===Chinese===
 
-她身上那份名门贵妇的本能——那个应付惯了社交界种种规矩场面的时鬓名媛的本能——刚刚够让她稳住心神，在亲王殿下面前行了个必不可少的深屈膝礼。可是亲王此刻也忘了自己惯常的殷勤风度，同样被眼前这小小的一幕摄住了心神。他也在来回打量：一会儿望望一袭黑衣的肖夫兰，一会儿望望装束华艳的珀西爵士。他也同玛格丽特一样暗自纳罕：那片低平光洁的额头后面，这位举世无双的纨绔子究竟在转着什么念头；那双惺忪倦眼里那副莫测高深的和气神情后面，又藏着什么。
+她身上那份名门贵妇的本能——那个应付惯了社交界种种规矩场面的时髦名媛的本能——刚刚够让她稳住心神，在亲王殿下面前行了个必不可少的深屈膝礼。可是亲王此刻也忘了自己惯常的殷勤风度，同样被眼前这小小的一幕摄住了心神。他也在来回打量：一会儿望望一袭黑衣的肖夫兰，一会儿望望装束华艳的珀西爵士。他也同玛格丽特一样暗自纳罕：那片低平光洁的额头后面，这位举世无双的纨绔子究竟在转着什么念头；那双惺忪倦眼里那副莫测高深的和气神情后面，又藏着什么。
 
 ===Original===
 
@@ -1920,7 +1947,7 @@ The cheerful voice seemed to ease the tension. Marguerite sighed a sigh of relie
 
 ===Chinese===
 
-这愉快的嗓音似乎消解了紧张。玛格丽特宽慰地舒了口气。说到底，还有什么比这更自然的呢？珀西满身那股子讨人喜欢的没正经，见了这个曾发誓要把他送上断头台的人，自然就是这样打招呼的。至于肖夫兰本人，如今也领教惯了敌人这份放肆的从容，倒算不上措手不及。他向殿下深深一躬。亲王被布莱克尼的俏皮话逗得大乐，一时间对谁都乐意和气三分——尽管肖夫兰作为弑君政府里赫赫有名的头目，其人天生就叫他打心眼里厌憎。不过，亲王在这具干瘪矮小的身躯上看出一个现成的靶子，正好供他的朋友布莱克尼放射无礼的冷箭；而且，尽管史家始终未能断言威尔士亲王乔治（George Prince of Wales）当年对珀西爵士的双重生活究竟知不知情，但有一点毋庸置疑：凡是能给石榴红（The Scarlet Pimpernel）的公然仇敌带来难堪的场面，他无不欣然乐见。
+这愉快的嗓音似乎消解了紧张。玛格丽特宽慰地舒了口气。说到底，还有什么比这更自然的呢？珀西满身那股子讨人喜欢的没正经，见了这个曾发誓要把他送上断头台的人，自然就是这样打招呼的。至于肖夫兰本人，如今也领教惯了敌人这份放肆的从容，倒算不上措手不及。他向殿下深深一躬。亲王被布莱克尼的俏皮话逗得大乐，一时间对谁都乐意和气三分——尽管肖夫兰作为弑君政府里赫赫有名的头目，其人天生就叫他打心眼里厌憎。不过，亲王在这具干瘪矮小的身躯上看出一个现成的靶子，正好供他的朋友布莱克尼放射无礼的冷箭；而且，尽管史家始终未能断言威尔士亲王乔治（George Prince of Wales）当年对珀西爵士的双重生活究竟知不知情，但有一点毋庸置疑：凡是能给猩红石榴红（The Scarlet Pimpernel）的公然仇敌带来难堪的场面，他无不欣然乐见。
 
 ===Original===
 
@@ -1936,7 +1963,7 @@ The cheerful voice seemed to ease the tension. Marguerite sighed a sigh of relie
 
 ===Chinese===
 
-「殿下说哪里话，」珀西喜洋洋地答道，「我的朋友蒙西厄（Monsieur）……呃……肖贝坦和我有些正经公务要谈，那可是只有在法兰西才办得了的。……我说得对不对，蒙西厄？」
+「殿下说哪里话，」珀西喜洋洋地答道，「我的朋友蒙西厄（Monsieur）……呃……肖贝尔坦和我有些正经公务要谈，那可是只有在法兰西才办得了的。……我说得对不对，蒙西厄？」
 
 ===Original===
 
@@ -1948,7 +1975,7 @@ The cheerful voice seemed to ease the tension. Marguerite sighed a sigh of relie
 
 「一点不错，珀西爵士。」肖夫兰简慢地答道。
 
-「我们还得商量加来（Calais）那儿糟糕透顶的汤水呢，是不是？」布莱克尼拿同样那副轻松打趣的口吻接着说，「还有那酒——我敢发誓，那分明是醋。蒙西厄……呃……肖贝坦……不，不，恕我失言……是肖夫兰……肖夫兰先生和我，在那一点上意见完全一致。唯一没能完全谈拢的，只有鼻烟这桩事。」
+「我们还得商量加来（Calais）那儿糟糕透顶的汤水呢，是不是？」布莱克尼拿同样那副轻松打趣的口吻接着说，「还有那酒——我敢发誓，那分明是醋。蒙西厄……呃……肖贝尔坦……不，不，恕我失言……是肖夫兰……肖夫兰先生和我，在那一点上意见完全一致。唯一没能完全谈拢的，只有鼻烟这桩事。」
 
 ===Original===
 
@@ -1960,7 +1987,7 @@ The cheerful voice seemed to ease the tension. Marguerite sighed a sigh of relie
 
 「鼻烟？」亲王殿下笑出声来，他似乎被逗得不亦乐乎。
 
-「正是，殿下……鼻烟……这位肖夫兰先生的口味——恕我斗胆直言——败坏到了这般地步，鼻烟竟要掺着胡椒才对胃口。……我说得对不对，蒙西厄……呃……肖贝坦？」
+「正是，殿下……鼻烟……这位肖夫兰先生的口味——恕我斗胆直言——败坏到了这般地步，鼻烟竟要掺着胡椒才对胃口。……我说得对不对，蒙西厄……呃……肖贝尔坦？」
 
 ===Original===
 
@@ -1984,7 +2011,7 @@ Suddenly it became absolutely clear to her that the whole scene had been arrange
 
 ===Chinese===
 
-蓦地，她彻底看清了：眼前这一幕，从头到尾都是安排筹划好的。贴着刺目招贴的棚子，康代伊小姐（Demoiselle Candeille）恳求她的提携，她向这位年轻女演员发出的邀请，肖夫兰的骤然现身——一切，一切都是在别处炮制布局的：不是在这里，压根儿不是在英格兰，而是在那边，在巴黎，在某一伙嗜血匪徒的黑暗聚会上。那些人为诛灭那位顶着石榴红之名横行的大胆冒险家，设计出了这最后一座陷阱。
+蓦地，她彻底看清了：眼前这一幕，从头到尾都是安排筹划好的。贴着刺目招贴的棚子，康代伊小姐（Demoiselle Candeille）恳求她的提携，她向这位年轻女演员发出的邀请，肖夫兰的骤然现身——一切，一切都是在别处炮制布局的：不是在这里，压根儿不是在英格兰，而是在那边，在巴黎，在某一伙嗜血匪徒的黑暗聚会上。那些人为诛灭那位顶着猩红石榴红之名横行的大胆冒险家，设计出了这最后一座陷阱。
 
 ===Original===
 
@@ -2090,11 +2117,12 @@ Her own teeth were exceptionally small and white, and very sharp, like those of 
 Yes! Demoiselle Candeille thought it would be extremely interesting to go to London and to show to a nation of shopkeepers how daintily one can be amused in a theatre.
 
 ===Chinese===
-康代伊那颗顽皮的小脑袋里起了一个念头：她想去伦敦。这念头自然带着几分试验的性质。海峡对岸那些乏味的英国人，对于真正的演艺究竟为何物，懂得实在太少。悲剧么？唔！*passons*（不必提了）！他们那些身量粗大的女演员，或许也撑得起一两场大戏——只要台上有威严的气派、洪亮的嗓门便不失体面，而且戏到高潮、痛不欲生之际，一口凸出的大牙也不会惹人留神。
+
+康代伊那颗顽皮的小脑袋里起了一个念头：她想去伦敦。这念头自然带着几分试验的性质。海峡对岸那些乏味的英国人，对于真正的演艺究竟为何物，懂得实在太少。悲剧么？唔！不必提了（*passons*）！他们那些身量粗大的女演员，或许也撑得起一两场大戏——只要台上有威严的气派、洪亮的嗓门便不失体面，而且戏到高潮、痛不欲生之际，一口凸出的大牙也不会惹人留神。
 
 可喜剧呢！
 
-啊！*ça non, par exemple*（这个嘛，万万不成）！旧日里在杜伊勒里宫，康代伊小姐倒也见过几位英国的绅士淑女，可她实在想象不出，他们当中有哪一个，演得来莫里哀或博马舍笔下那些妙趣横生的场面。
+啊！这个嘛，万万不成（*ça non, par exemple*）！旧日里在杜伊勒里宫，康代伊小姐倒也见过几位英国的绅士淑女，可她实在想象不出，他们当中有哪一个，演得来莫里哀或博马舍笔下那些妙趣横生的场面。
 
 康代伊小姐认定，凡是英国生英国长的人，个个都长着一口大牙。要知道，一口大牙可对付不了念白讲究的喜剧场面，配不上嫣然一笑，更配不上半含半露的双关妙语。
 
@@ -2154,9 +2182,10 @@ One by one, Désirée Candeille’s comrades, male and female, who had accompani
 But Désirée had stayed on.
 
 ===Chinese===
+
 在她自己的国家里，她从来都是个不折不扣的好共和党人：马拉在他那份销路极广的报纸上，连篇累牍地盛赞她的才艺，扶她迈出了人生的第一步；在巴黎，她同艺术家和演员的整个小圈子过从甚密：那些人无一例外，个个都是共和党人。可在伦敦，受流亡贵族的白眼倒还无妨，同那些出没于英国首都各家社会主义俱乐部的无套裤汉（sansculotte）记者与小册子作者厮混在一起，却是要不得的——那些煽动性的集会、叛乱性的结社，正是由他们一手操办，害得皮特先生（Mr. Pitt）和他的同僚们为此忧心烦恼不已。
 
-当年随德西蕾·康代伊来英格兰的那班男女同事，一个接一个回了国。宣战之后，其中几个还是依照《外国人法案》的条文被遣送回去的。
+当年随德西蕾·康代伊来英格兰的那班男女同事，一个接一个回了国。宣战之后，其中几个还是依照《外侨法案》的条文被遣送回去的。
 
 德西蕾却留了下来。
 
@@ -2172,11 +2201,12 @@ This meant that Demoiselle Candeille had exactly seven days in which to make com
 She dared not go back to France, she was ordered out of England! What was to become of her?
 
 ===Chinese===
+
 巴黎的老朋友们设法给她递了话：眼下她若回去，只怕不大受欢迎。英国的无套裤汉记者、革命政府的密探和细作，早把这位年轻女演员平日加诸他们的种种白眼记在心上，趁机报了仇；而在那些日子里，「在法兰西不受欢迎」这件事，往往带着一种更加血腥、更加凶险的意味。
 
 康代伊不敢回去了：无论如何，眼下是不敢了。
 
-她仗着自己弄权使诈的本事和出了名的迷人手段，指望重新赢回雅各宾小集团的友谊，于是再度把心思转到英格兰那些同气连枝的社会主义俱乐部上。可俗话说得好：脚踩两只凳，早晚要落空——康代伊小姐很快就栽了下来。她的阴谋伎俩传进了官府的耳目，她同伦敦所有煽动俱乐部的瓜葛也很快张扬出去。一天晚上，德西蕾发现自己面前摆着一纸文书，抬头写着「国王陛下御玺官署（Office of His Majesty’s Privy Seal）」，内中载明：兹依据乔治三世三十三年法令（33 George III cap. 5），她，德西蕾·康代伊，现居英格兰之法国臣民，奉国王陛下谕令，须于七日内离开本王国；倘该德西蕾·康代伊拒不遵行，即予拘押、解讯，判处一个月监禁，期满后再限令离境，违者处以终身流放。
+她仗着自己弄权使诈的本事和出了名的迷人手段，指望重新赢回雅各宾小集团的友谊，于是再度把心思转到英格兰那些同气连枝的社会主义俱乐部上。可俗话说得好：脚踩两只凳，早晚要落空——康代伊小姐很快就栽了下来。她的阴谋伎俩传进了官府的耳目，她同伦敦所有煽动俱乐部的瓜葛也很快张扬出去。一天晚上，德西蕾发现自己面前摆着一纸文书，抬头写着「国王陛下御玺官署（Office of His Majesty』s Privy Seal）」，内中载明：兹依据乔治三世三十三年法令（33 George III cap. 5），她，德西蕾·康代伊，现居英格兰之法国臣民，奉国王陛下谕令，须于七日内离开本王国；倘该德西蕾·康代伊拒不遵行，即予拘押、解讯，判处一个月监禁，期满后再限令离境，违者处以终身流放。
 
 这就是说，康代伊小姐恰好有七天工夫，去同那些旧日的朋友彻底重修旧好——如今正是他们，用一只毫不容情、血渍常新的手，统治着巴黎和法兰西。无怪乎收到这份重大文书的当夜，康代伊小姐彻夜难眠，苦不堪言。
 
@@ -2368,9 +2398,10 @@ He sighed, a quick, short, wistful sigh, and said very gently:
 “I know, I know,” he said with a slight frown of self-reproach. “La! but I don’t deserve your solicitude. Heavens know what a brute I was for years, whilst I neglected you, and ignored the noble devotion which I, alas! do even now so little to deserve.”
 
 ===Chinese===
+
 他叹了一声——短促的一声轻叹，带着怅惘——然后柔声说道：
 
-「我知道你煎熬来着，亲爱的，难就难在这里。我知道你日夜悬心，所以那桩差事我不得不办得该死的快，免得叫你提心吊胆太久。……再说，如今我又不能把福弗克斯从他那位年轻太太身边拽走，托尼和其余几位又是那么慢腾腾的。」
+「我知道你煎熬来着，亲爱的，难就难在这里。我知道你日夜悬心，所以那桩差事我不得不办得该死的快，免得叫你提心吊胆太久。……再说，如今我又不能把福法克斯从他那位年轻太太身边拽走，托尼和其余几位又是那么慢腾腾的。」
 
 「珀西！」她又一次唤道，语气温存而恳切。
 
@@ -2632,7 +2663,8 @@ Juliette winced at the insult.
 Too late now did she realise that she had deliberately stirred up a mud-heap and sent noisome insects buzzing about her ears.
 
 ===Chinese===
-「你那位老*calotin*（教士佬）已经叫人逼着交出赃物了，亲爱的，」她说着，轻蔑地耸了耸裸露的双肩。「巴黎和法兰西这些年一直在挨饿：慈父般的政府能抄没的都抄没了，好赏给那些为它效劳的人；而那些本该送来的东西——穷人的面包和肉——却叫无耻的叛徒们贪心地把持囤积着！」
+
+「你那位老『教士佬』（*calotin*）已经叫人逼着交出赃物了，亲爱的，」她说着，轻蔑地耸了耸裸露的双肩。「巴黎和法兰西这些年一直在挨饿：慈父般的政府能抄没的都抄没了，好赏给那些为它效劳的人；而那些本该送来的东西——穷人的面包和肉——却叫无耻的叛徒们贪心地把持囤积着！」
 
 这句侮辱刺得朱丽叶特浑身一缩。
 
@@ -2656,9 +2688,10 @@ There was a moment’s silence, whilst Marguerite distinctly heard a short sigh 
 “May I have the honour,” he said with his most elaborate air of courtly deference, “of conducting Mademoiselle to her chaise?”
 
 ===Chinese===
+
 一时间鸦雀无声，玛格丽特却清清楚楚听见肖夫兰唇间逸出一声短促而满意的叹息。随后，一串愉快的笑声传进正演着这出小小戏剧的四位当事人耳中——珀西·布莱克尼爵士（Sir Percy Blakeney）来了。他一身华丽的白缎上装，缀着轻纱似的蕾丝褶边，一尘不染；举止风度、礼数周致，无不精美到极点。他走进这间小闺房，修长的背微微弓着，手臂以一条优雅而刻意练就的弧线伸出，朝德西蕾·康代伊小姐走去。
 
-「不知我可有这份荣幸，」他拿出最讲究的宫廷恭敬气派说道，「送小姐回到您的座席上去？」
+「不知我可有这份荣幸，」他拿出最讲究的宫廷恭敬气派说道，「送小姐上您的轻便马车？」
 
 ===Original===
 In the doorway just behind him stood His Royal Highness the Prince of Wales chatting with apparent carelessness to Sir Andrew Ffoulkes and Lord Anthony Dewhurst. A curtain beyond the open door was partially drawn aside, disclosing one or two brilliantly dressed groups, strolling desultorily through the further rooms.
@@ -3388,7 +3421,8 @@ The latter was desirous of effecting a retreat. Blakeney’s invitation to join 
 A lackey waited on him, took the momentous sword from his hand, found his hat and cloak and called his coach for him: Chauvelin having taken formal leave of his host and acquaintances, quickly worked his way to the staircase and hall, through the less frequented apartments.
 
 ===Chinese===
-唯有几位男士依旧默然，有意避开这重新热闹起来的欢愉。其中首推亲王殿下：他神色分明焦灼，挽着珀西爵士的手臂，正一脸郑重地恳切同他谈着。安东尼·迪尤赫斯特勋爵与黑斯廷斯勋爵在房间一个僻静的角落里低声交谈，而安德鲁·福法克斯爵士身为与主人最交好的挚友，自觉理应到前大使肖夫兰跟前应酬几句。
+
+唯有几位男士依旧默然，有意避开这重新热闹起来的欢愉。其中首推亲王殿下：他神色分明焦灼，挽着珀西爵士的手臂，正一脸郑重地恳切同他谈着。安东尼·杜赫斯特勋爵与黑斯廷斯勋爵在房间一个僻静的角落里低声交谈，而安德鲁·福法克斯爵士身为与主人最交好的挚友，自觉理应到前大使肖夫兰跟前应酬几句。
 
 后者却一心只想着脱身退场。布莱克尼邀他入伙共饮那盆交好的潘趣酒，这话原当不得真；这位恐怖党人只盼独处，好把过去一个钟头里的桩桩件件细细理个分明。
 
@@ -3412,7 +3446,8 @@ One the whole, he was satisfied with his evening’s work: the young actress had
 This fact alone disturbed Chauvelin not a little, and as half an hour or so later, having taken final leave of his ally, he sat alone in the coach, which was conveying him back to town, the sword of Lorenzo Cenci close to his hand, he pondered very seriously over it.
 
 ===Chinese===
-唯独这一点，让肖夫兰颇不心安。约莫半个钟头之后，他向那位盟友作了最后的道别，独自坐在送他回城的车里，洛伦佐·琴契（Lorenzo Cenci）的那把剑就搁在伸手可及之处，他一路上正正经经地思量着这个问题。
+
+唯独这一点，让肖夫兰颇不心安。约莫半个钟头之后，他向那位盟友作了最后的道别，独自坐在送他回城的车里，洛伦佐·琴奇（Lorenzo Cenci）的那把剑就搁在伸手可及之处，他一路上正正经经地思量着这个问题。
 
 ===Original===
 That the adventurous Scarlet Pimpernel should have guessed all along, that sooner or later the French Revolutionary Government﻿—whom he had defrauded of some of its most important victims﻿—would desire to be even with him, and to bring him to the scaffold, was not to be wondered at. But that he should be so blind as to imagine that Chauvelin’s challenge was anything else but a lure to induce him to go to France, could not possibly be supposed. So bold an adventurer, so keen an intriguer was sure to have scented the trap immediately, and if he appeared ready to fall into it, it was because there had already sprung up in his resourceful mind some bold coup or subtle counterplan, with which he hoped to gratify his own passionate love of sport, whilst once more bringing his enemies to discomfiture and humiliation.
@@ -3426,6 +3461,7 @@ Undoubtedly Sir Percy Blakeney, as an accomplished gentleman of the period, coul
 But apart from the necessity of the fight, Blakeney seemed to enter into the spirit of the plot directed against his own life, with such lighthearted merriment, such zest and joy, that Chauvelin could not help but be convinced that the capture of the Scarlet Pimpernel at Boulogne or elsewhere would not prove quite so easy a matter as he had at first anticipated.
 
 ===Chinese===
+
 无疑，珀西·布莱克尼爵士身为当世一位教养完备的绅士，处身在肖夫兰如此精心编导、周密布置的情境之中，实在难以回绝对方约他在海峡对岸决斗的挑战。那位大胆的猩红石榴红同盟的首领倘有半分迟疑，便会给自己染上一缕怯懦的疑云、招来一丝讥诮的微讽，转瞬之间，那位面目不明、来去无踪的英雄的威名便会永远扫地。
 
 可是撇开这场决斗势在必行不谈，布莱克尼投入这场针对他自己性命的阴谋时，那副兴高采烈、那股津津有味的欢劲儿，不由得让肖夫兰确信：要在布洛涅或者别的什么地方擒获猩红石榴红，决不会像他起初预期的那样，是桩轻而易举的事。
@@ -3488,9 +3524,9 @@ In spite of herself Marguerite felt her heartstrings tighten as she thought of t
 
 ===Chinese===
 
-安德鲁·福弗克斯爵士是走得最晚的一个，珀西陪他信步同行，一直送到花园门口——福弗克斯夫人早些时候已乘着她的双轮马车离去，安德鲁爵士打算步行回家，他的住处离布莱克尼庄园不过几步路远。
+安德鲁·福法克斯爵士是走得最晚的一个，珀西陪他信步同行，一直送到花园门口——福法克斯夫人早些时候已乘着她的双轮马车离去，安德鲁爵士打算步行回家，他的住处离布莱克尼庄园不过几步路远。
 
-想到这对新婚未久的小两口，玛格丽特不由自主地感到心弦一紧。人们一提起安德鲁·福弗克斯爵士的名字，总要莞尔一笑：有人骂他娘娘腔，有人说他宠妻成癖，他对那位娇小俏丽妻子的痴恋，被公认已越出了得体的界限。毫无疑问，自成婚以来，这年轻人变了许多。他对运动与冒险的热爱似乎消磨净尽，分明是让位给了那更强大、更势不可挡的爱——对他年轻妻子的爱。
+想到这对新婚未久的小两口，玛格丽特不由自主地感到心弦一紧。人们一提起安德鲁·福法克斯爵士的名字，总要莞尔一笑：有人骂他娘娘腔，有人说他宠妻成癖，他对那位娇小俏丽妻子的痴恋，被公认已越出了得体的界限。毫无疑问，自成婚以来，这年轻人变了许多。他对运动与冒险的热爱似乎消磨净尽，分明是让位给了那更强大、更势不可挡的爱——对他年轻妻子的爱。
 
 ===Original===
 
@@ -3502,9 +3538,9 @@ How different ’twixt her and her husband.
 
 ===Chinese===
 
-苏珊娜（Suzanne）为丈夫的安危提心吊胆。每逢石榴红同盟那支小小的英勇队伍怀着狂热的劲头追随首领、投身某桩大胆冒险的时候，她对他自有足够的影响力，能把他留在家里。
+苏珊娜（Suzanne）为丈夫的安危提心吊胆。每逢猩红石榴红同盟那支小小的英勇队伍怀着狂热的劲头追随首领、投身某桩大胆冒险的时候，她对他自有足够的影响力，能把他留在家里。
 
-起初，玛格丽特也曾怀着善意的揶揄莞尔一笑：苏珊娜·福弗克斯睁着一双噙满泪水的大眼睛，使出千般娇态，把安德鲁爵士拴在她那条秀气的围裙带子上。可是不知怎的，近来，在她对这位较柔弱男子所怀的那份温和的轻蔑里，又掺进了几分半自觉的艳羡。
+起初，玛格丽特也曾怀着善意的揶揄莞尔一笑：苏珊娜·福法克斯睁着一双噙满泪水的大眼睛，使出千般娇态，把安德鲁爵士拴在她那条秀气的围裙带子上。可是不知怎的，近来，在她对这位较柔弱男子所怀的那份温和的轻蔑里，又掺进了几分半自觉的艳羡。
 
 她和她的丈夫之间，又是何等不同。
 
@@ -3646,7 +3682,7 @@ Her voice broke down in a sob. Marguerite hardly knew what to say or think. She 
 
 ===Chinese===
 
-她的声音哽咽成一声呜咽。玛格丽特简直不知说什么、想什么才好。打从在草地上的那顶帐篷里初次见到这个女人起，她就不信任她那套做戏的做派与舞台腔：在这场眼下的危机的是是非非上，她也不愿违拗自己的直觉。然而尽管心存猜疑，这女演员激烈的话语，却在她自己心底深处激起了回响。康代伊如此悲愤地说到的那种暴虐，她了解得何等透彻！想当年，正是在那同样骇人的暴虐威逼之下，她出卖了石榴红的身份——那时她尚不知情——难道她不曾为此吃尽苦头、蒙受可怕的悲伤与羞辱么？
+她的声音哽咽成一声呜咽。玛格丽特简直不知说什么、想什么才好。打从在草地上的那顶帐篷里初次见到这个女人起，她就不信任她那套做戏的做派与舞台腔：在这场眼下的危机的是是非非上，她也不愿违拗自己的直觉。然而尽管心存猜疑，这女演员激烈的话语，却在她自己心底深处激起了回响。康代伊如此悲愤地说到的那种暴虐，她了解得何等透彻！想当年，正是在那同样骇人的暴虐威逼之下，她出卖了猩红石榴红的身份——那时她尚不知情——难道她不曾为此吃尽苦头、蒙受可怕的悲伤与羞辱么？
 
 ===Original===
 
@@ -3782,7 +3818,8 @@ Anon a figure, laden with cloaks and sundry packages, passed down the steps clos
 He had on his large caped coat, which was thrown open in front, displaying a grey travelling suit of fine cloth; his hands were as usual buried in the pockets of his breeches, and on his head he wore the folding chapeau-bras which he habitually affected.
 
 ===Chinese===
-走近露台时，她察觉到台阶脚下有几个人影在走动——那儿比她立身之处低了几英尺。不多时，她望见灯笼隐约的微光，听见压低的语声，还有湖水轻轻拍打船舷的声响。
+
+走近露台时，她察觉到台阶脚下有几个人影在走动——那儿比她立身之处低了几英尺。不多时，她望见灯笼隐约的微光，听见压低的语声，还有河水轻轻拍打船舷的声响。
 
 不一会儿，一个抱着斗篷和大包小包的身影，紧挨着她身边走下台阶去。纵然夜色昏沉，玛格丽特也认出了贝尼恩（Benyon），她丈夫的心腹贴身男仆。她一刻也不迟疑，沿着露台朝珀西爵士居住的那一侧厢房飞奔而去。没走出多远，她便望见了他颀长的身影，正沿着屋旁这一段小径信步而行。
 
@@ -4040,7 +4077,7 @@ In the bosom of her dress she felt the sharp edge of the paper left for her by D
 
 ===Chinese===
 
-她多么清晰地记得，恰在一年之前，她与安德鲁·福弗克斯爵士结伴前往加来的那趟旅程！那时机缘眷顾了她，使她得以为丈夫效上一分力，哪怕只是把肖夫兰的注意力暂时引到自己身上。天知道！如今她对还能否帮上他，已不抱多少指望：她心底隐隐作痛地觉得，命运终究是太强大了！那位胆大包天的冒险家这一回押得太狠了，骰子已然掷下，而他已经输定。
+她多么清晰地记得，恰在一年之前，她与安德鲁·福法克斯爵士结伴前往加来的那趟旅程！那时机缘眷顾了她，使她得以为丈夫效上一分力，哪怕只是把肖夫兰的注意力暂时引到自己身上。天知道！如今她对还能否帮上他，已不抱多少指望：她心底隐隐作痛地觉得，命运终究是太强大了！那位胆大包天的冒险家这一回押得太狠了，骰子已然掷下，而他已经输定。
 
 在衣襟贴胸的地方，她觉出那页纸锋利的边缘——那是德西蕾·康代伊在园中玫瑰丛里留给她的。方才她几乎是机械地把它拾起，掖进怀里，全没留意自己在做什么。这位法国女演员把护照供她取用，用意究竟为何且不去管它，玛格丽特在心里为她祝福。对这个她曾信不过的女人，她将欠下此生最后一场至高无上的幸福。
 
@@ -4118,7 +4155,7 @@ Juliette was not yet in bed, for she went to the door herself and opened it. Obv
 
 ===Chinese===
 
-「现在说我的请求，」布莱克尼夫人换上一种更平静、更就事论事的口吻接着说。「我不在时，你要在这里替我出面周全：尽量随意、尽量自然地解释说，我到丈夫的游艇上与他同聚几日去了。我的女仆露西忠心耿耿，是个守口如瓶的人；编一套说得圆的说辞时，她会替你在宅中众人之间遮掩周旋。对每一位登门探望的朋友、你可能碰见的我们圈子里的任何人，你都得说这一套话；倘若你察觉谁面露不信，听见有人窃窃私语、说其中有什么蹊跷，哼！由这世道去摇它那条忙碌的长舌吧——我毫不足惜：它对我、对我的行止很快就会生腻，待把我的名声撕成碎片之后，自会快快撒手让我清静。可是对安德鲁·福弗克斯爵士，」她恳切地补了一句，「要把全部实情原原本本讲给他听。他会理解的，也会照他自己认为妥当的去办。」
+「现在说我的请求，」布莱克尼夫人换上一种更平静、更就事论事的口吻接着说。「我不在时，你要在这里替我出面周全：尽量随意、尽量自然地解释说，我到丈夫的游艇上与他同聚几日去了。我的女仆露西忠心耿耿，是个守口如瓶的人；编一套说得圆的说辞时，她会替你在宅中众人之间遮掩周旋。对每一位登门探望的朋友、你可能碰见的我们圈子里的任何人，你都得说这一套话；倘若你察觉谁面露不信，听见有人窃窃私语、说其中有什么蹊跷，哼！由这世道去摇它那条忙碌的长舌吧——我毫不足惜：它对我、对我的行止很快就会生腻，待把我的名声撕成碎片之后，自会快快撒手让我清静。可是对安德鲁·福法克斯爵士，」她恳切地补了一句，「要把全部实情原原本本讲给他听。他会理解的，也会照他自己认为妥当的去办。」
 
 「您嘱托的事我件件照办，布莱克尼夫人，而且一想到能为您效力——哪怕是在这样微末、这样轻省的位置上——我只觉与有荣焉。您几时动身？」
 
@@ -4176,7 +4213,8 @@ After that her mind became a blank. A sort of torpor fell over her sense: she wa
 The town seemed like a dream city, a creation of some morbid imagination, presented to her mind's eye as the city of sorrow and death.
 
 ===Chinese===
-她把风帽兜头罩严，坐在甲板一个僻静的角落里，坐在那只小小的黑色旅行箱上——箱里装着她随身带来的那几件东西。她的斗篷和裙衫如今溅满泥浆、被咸水浸得潮乎乎的，引不起任何人注意。海上刮着疾劲的东北风，寒冷砭骨，却利于船只迅速渡海。玛格丽特傍晚时分从多佛（Dover）登船之前，已经坐了几个钟头马车、经历了疲惫的旅途，此刻累得说不出话来。她望着海上金色的落日，望得双眼灼痛；待那炫目的绯红、橙黄与姹紫渐渐让位于暮色柔和的灰调，她在天空晦暗的底色上，望见了布洛涅圣母教堂那浑圆的穹顶。
+
+她把风帽兜头罩严，坐在甲板一个僻静的角落里，坐在那只小小的黑色旅行箱上——箱里装着她随身带来的那几件东西。她的斗篷和裙衫如今溅满泥浆、被咸水浸得潮乎乎的，引不起任何人注意。海上刮着疾劲的东北风，寒冷砭骨，却利于船只迅速渡海。玛格丽特傍晚时分从多佛尔（Dover）登船之前，已经坐了几个钟头马车、经历了疲惫的旅途，此刻累得说不出话来。她望着海上金色的落日，望得双眼灼痛；待那炫目的绯红、橙黄与姹紫渐渐让位于暮色柔和的灰调，她在天空晦暗的底色上，望见了布洛涅圣母教堂那浑圆的穹顶。
 
 此后她的头脑便成了一片空白。一种麻木之感罩上了她的感官：她醒着，却又半睡半眠，对周遭一切浑然不觉，眼前只看见布洛涅古老教堂那些遥远厚重的塔楼，一座接一座，渐渐从迅速聚拢的幽暗中显露出来。
 
@@ -4228,11 +4266,12 @@ He had no passport to show, but evidently the official knew who he was, for he s
 Yet what more natural than that Chauvelin should be here now? His object accomplished, he had no doubt posted to Dover, just as she had done. There was no difficulty in that, and a man of his type and importance would always have unlimited means and money at his command to accomplish any journey he might desire to undertake.
 
 ===Chinese===
+
 忽然，她的心猛地一跳，随即又停跳了一两秒。在一名正打帐篷前经过的旅客身上，她认出了肖夫兰的身形与侧影。
 
-他拿不出护照，可那官员分明认得他是谁，只见他站起身行了个礼，毕恭毕敬地听着这位前大使——看样子——对他吩咐了几句。在玛格丽特想来，这几句吩咐，说的是当时紧随在肖夫兰身后的两个女人；不多时，这两个女人似乎没照例出示护照，便这么过去了。不过这一点她拿不太准。那两个女人风帽兜得严实，面纱遮得密实，而她自己的注意力，早被这不共戴天的仇人骤然现身这件事整个攫去了。
+他无需出示护照，可那官员分明认得他是谁，只见他站起身行了个礼，毕恭毕敬地听着这位前大使——看样子——对他吩咐了几句。在玛格丽特想来，这几句吩咐，说的是当时紧随在肖夫兰身后的两个女人；不多时，这两个女人似乎没照例出示护照，便这么过去了。不过这一点她拿不太准。那两个女人风帽兜得严实，面纱遮得密实，而她自己的注意力，早被这不共戴天的仇人骤然现身这件事整个攫去了。
 
-然而，肖夫兰此刻出现在这里，又有什么比这更顺理成章的呢？他的目的一经达成，无疑便火速赶往多佛去了，正像她一样。这没有什么难的，像他这号人物、这等身份，手边永远有使不尽的法子与钱财，想去哪里都办得到。
+然而，肖夫兰此刻出现在这里，又有什么比这更顺理成章的呢？他的目的一经达成，无疑便火速赶往多佛尔去了，正像她一样。这没有什么难的，像他这号人物、这等身份，手边永远有使不尽的法子与钱财，想去哪里都办得到。
 
 ===Original===
 There was nothing strange or even unexpected in the man's presence here; and yet somehow it had made the whole, awful reality more tangible, more wholly unforgettable. Marguerite remembered his abject words to her, when first she had seen him at the Richmond fête: he said that he had fallen into disgrace, that, having failed in his service to the Republic, he had been relegated to a subordinate position, pushed aside with contumely to make room for better, abler men.
@@ -4298,13 +4337,14 @@ The man who had very carefully been examining the paper the while, placed it dow
 “Céline Dumont! Eh! *la mère!* what tricks are you up to now?”
 
 ===Chinese===
+
 「叫什么名字？」他劈头便问。
 
-「瑟琳·杜蒙（Céline Dumont），」她毫不迟疑地答道——这番话她在心里预演过几十遍，那条借来的名字，如今她舌头说出来，可以同说自己本名一样溜——「德西蕾·康代伊女公民的仆人！」
+「塞琳·迪蒙（Céline Dumont），」她毫不迟疑地答道——这番话她在心里预演过几十遍，那条借来的名字，如今她舌头说出来，可以同说自己本名一样溜——「德西蕾·康代伊女公民的仆人！」
 
 那人一直细细查验着那张纸，这时故意把它往自己面前的桌上一放，说道：
 
-「瑟琳·杜蒙！咦！老妈子，你这是在玩什么把戏？」
+「塞琳·迪蒙！咦！老妈子，你这是在玩什么把戏？」
 
 ===Original===
 “Tricks? I don't understand!” she said quietly, for she was not afraid. The passport was en règle: she knew she had nothing to fear.
@@ -4316,9 +4356,10 @@ And with long, grimy finger he pointed to an entry in the large book which lay o
 Then he looked up with a triumphant leer at the calm face of Marguerite. She still did not feel really frightened, only puzzled and perturbed; but all the blood had rushed away from her face, leaving her cheeks ashen white, and pressing against her heart, until it almost choked her.
 
 ===Chinese===
+
 「把戏？我不明白！」她平静地说，因为她并不害怕。护照手续齐全：她知道自己没什么可怕的。
 
-「哦！我看你明白得很！」那官员冷笑着反唇相讥，「而且这一手耍得着实高明，我认账。瑟琳·杜蒙，说真的！想得不坏呀，我的小老妈子：本来一切都会顺顺当当糊弄过去；不巧的是，瑟琳·杜蒙，德西蕾·康代伊女公民的仆人，跟她的主子一道，不到半个钟头前刚刚打这关卡过掉了。」
+「哦！我看你明白得很！」那官员冷笑着反唇相讥，「而且这一手耍得着实高明，我认账。塞琳·迪蒙，说真的！想得不坏呀，我的小老妈子：本来一切都会顺顺当当糊弄过去；不巧的是，塞琳·迪蒙，德西蕾·康代伊女公民的仆人，跟她的主子一道，不到半个钟头前刚刚打这关卡过掉了。」
 
 说着，他用一根长长的、乌黑的手指，点着摊在面前的大册子里的一行记录——他方才显然一直忙着在里面登记打他面前走过的一个个旅客。
 
@@ -4346,7 +4387,8 @@ With an instinctive sense of appeal, Marguerite looked round from one face to th
 “A truce on this,” retorted the man peremptorily. “If everything is as you say, and if you have nothing to hide, you'll be at liberty to continue your journey tomorrow, after you have explained yourself before the citizen governor. Next one now, quick!”
 
 ===Chinese===
-「嘿呀嘿呀，小老妈子！」那官员仍用他一以贯之的那种轻佻打趣的腔调说道，「你编起瞎话来还真有两下子，是啊！连细节都编得有鼻子有眼！不巧的是，方才站在你此刻站的这个地方的，恰恰是德西蕾·康代伊女公民本人，同她的女仆瑟琳·杜蒙一起；这两个人，是由公共安全委员会的公民肖夫兰——可绝非等闲人物——亲笔签字担保、保举为完全可靠的。」
+
+「嘿呀嘿呀，小老妈子！」那官员仍用他一以贯之的那种轻佻打趣的腔调说道，「你编起瞎话来还真有两下子，是啊！连细节都编得有鼻子有眼！不巧的是，方才站在你此刻站的这个地方的，恰恰是德西蕾·康代伊女公民本人，同她的女仆塞琳·迪蒙一起；这两个人，是由公共安全委员会的公民肖夫兰——可绝非等闲人物——亲笔签字担保、保举为完全可靠的。」
 
 「可我向您保证，这里头有误会，」玛格丽特恳切地辩白道，「撒谎的是另一个女人，我有我的护照，还有……」
 
@@ -4514,15 +4556,14 @@ From time to time the same kind and trembling hands would with gentle pressure f
 The drony voice close beside her acted as a soporific upon her nerves. In the afternoon she fell into a real and beneficent sleep. …
 
 ===Chinese===
-在那以后，她或许安安静静地睡了一小会儿，因为虽然头还是很疼，口里和喉咙里却没那么干渴灼燥了。在这样的睡眠——或者说类似睡眠的状态——里，她始终意识着那个和悦的嗓音在耳边低低地、单调地诵着一篇篇《主祷文》和《圣母经》。
+
+在那以后，她或许安安静静地睡了一小会儿，因为虽然头还是很疼，口里和喉咙里却没那么干渴灼燥了。在这样的睡眠——或者说类似睡眠的状态——里，她始终意识着那个和悦的嗓音在耳边低低地、单调地诵着一篇篇《天主经》和《圣母经》。
 
 就这样，那一天的大半时间她都躺着。神志不完全清醒，也没有完全醒来去面对那些转眼就要纷至沓来的可怕记忆。
 
 那双同样和善而颤抖的手，时不时用轻轻的一按，把一点点流质食物从她不情愿的唇间喂进去：有时是一点热汤，有时是一杯牛奶。除了头疼，她觉不出身上有什么别的不适；她觉得出奇地安宁，一种异样的静谧与休憩之感仿佛弥漫了这间小屋——阳光从那扇窄窗照进来，随着天色将近正午，愈发带上金灿灿的光华，随后便完全消失了。
 
 耳边那单调的诵祷声，对她的神经像一剂安眠药。到了下午，她坠入了一场真正的、大有裨益的睡眠。……
-
----
 
 ===Original===
 But after that, she woke to full consciousness!
@@ -4620,9 +4661,10 @@ The figure was slender and almost wizened, the thin shoulders round with an habi
 He had looked across at Marguerite as he spoke, and a pair of innately kind and mild blue eyes were fixed with tender reproach upon her. Marguerite thought that she had never seen quite so much goodness and simple-heartedness portrayed on any face before. It literally beamed out of those pale blue eyes, which seemed quite full of unshed tears.
 
 ===Chinese===
+
 玛格丽特转过身来看说话的人，尽管心里又激动、又悲伤、又焦虑，她仍禁不住对坐在对面那个古怪的小小身影微笑起来——他坐在一把摇摇欲坠的椅子上，一本正经地凭着手和手臂迟缓而有板有眼的动作，加上大大吸足的一口气，使劲要把一双老式带扣旧鞋那磨得没了光的面子擦出亮来。
 
-那身形瘦小，几乎干瘪，瘦削的肩膀因为常年佝偻而溜圆，两条细胞上套着一双补丁摞补丁的粗黑长袜。那是个老人，面容温和而轮廓分明，刻满了一片密林似的皱纹，皱纹上方是一头稀疏的白发，白发下面那片光洁的额头泛着黄色，亮得像一件古旧的象牙。
+那身形瘦小，几乎干瘪，瘦削的肩膀因为常年佝偻而溜圆，两条细腿上套着一双补丁摞补丁的粗黑长袜。那是个老人，面容温和而轮廓分明，刻满了一片密林似的皱纹，皱纹上方是一头稀疏的白发，白发下面那片光洁的额头泛着黄色，亮得像一件古旧的象牙。
 
 他说话时曾抬眼望过玛格丽特，此刻一双天生和善温良的蓝眼睛，正含着温柔的责备注视着她。玛格丽特想，她还从没见过哪张脸上写出过这么多的善良与纯朴。那份善良简直就从那双淡蓝的眼睛里放光——那双眼睛里似乎盈满了欲落未落的泪。
 
@@ -4648,11 +4690,12 @@ Marguerite’s first and most natural instinct had, of course, been one of disli
 The shoes evidently refused to respond any further to the old man’s efforts at polishing them. He contemplated them now, with a whimsical look of regret on his furrowed face, then set them down on the floor and slipped his stockinged feet into them.
 
 ===Chinese===
+
 「好上帝的一名神父，我亲爱的孩子，」老人深深叹了口气，摇了摇他那头稀疏的白发，答道，「只是再不许他侍奉他神圣的主人了。一个可怜的老头儿，全然无害，也全然无助，被放到这儿来看守你。
 
 「我的孩子，你千万别因为我这话，就把我当作狱卒，」他又添了一句，带着一种古雅的恭敬和歉意。「我又老又小，占不了多大地方。我能把自己收敛得几乎没有；你几乎不会知道我在这里。他们逼我干这个，实在是违了我的心愿。……可他们强，我弱，他们既然把我放在这儿，我又怎能回绝。说到底，」他天真地下了结论，「这兴许是*好上帝*（le bon Dieu）的旨意，他最清楚，我的孩子，他最清楚。」
 
-那双鞋显然再也不肯领老人擦鞋的情的。他刻满皱纹的脸上带着古怪的一副惋惜，端详了它们片刻，然后把它们放到地上，把穿着袜子的双脚塞了进去。
+那双鞋显然再也不肯领老人擦鞋的情了。他刻满皱纹的脸上带着古怪的一副惋惜，端详了它们片刻，然后把它们放到地上，把穿着袜子的双脚塞了进去。
 
 ===Original===
 Marguerite was silently watching him, still leaning on her elbow. Evidently her brain was still numb and fatigued, for she did not seem able to grasp all that the old man said. She smiled to herself too as she watched him. How could she look upon him as a jailer? He did not seem at all like a Jacobin or a Terrorist, there was nothing of the dissatisfied democrat, of the snarling anarchist ready to lend his hand to any act of ferocity directed against a so-called aristocrat, about this pathetic little figure in the ragged soutane and worn shoes.
@@ -5454,11 +5497,12 @@ The Abbé tried to utter a word of protest and came quickly forward towards Marg
 “Now then, *calotin*,” said the first soldier with an oath, “this is none of your business. Forward! march!” he added, addressing his men, “and you, Citizeness, will find it wiser to come quietly along and not to attempt any tricks with me, or the gag and manacles will have to be used.”
 
 ===Chinese===
+
 他一声令下，又有两个士兵进屋来，一左一右站到玛格丽特身边；她知道抗拒无用，早已起身，预备走了。
 
 神父想出言抗议，急急朝玛格丽特抢上几步，却被不由分说、粗暴地推到了一边。
 
-「行了，*calotin*（教士佬），」头一个士兵啐了句粗话，「这事与你毫不相干。开步！走！」接着又朝手下人喝道，「还有你，女公民，放聪明点儿，乖乖跟我走，别想耍什么花招，不然就得请口塞和铁镣伺候了。」
+「行了，『教士佬』（*calotin*），」头一个士兵啐了句粗话，「这事与你毫不相干。开步！走！」接着又朝手下人喝道，「还有你，女公民，放聪明点儿，乖乖跟我走，别想耍什么花招，不然就得请口塞和铁镣伺候了。」
 
 ===Original===
 But Marguerite had no intention of resisting. She was too tired even to wonder as to what they meant to do with her or whither they were going; she moved as in a dream and felt a hope within her that she was being led to death: summary executions were the order of the day, she knew that, and sighed for this simple solution of the awful problem which had been harassing her these past two days.
@@ -6174,7 +6218,8 @@ The night watchman had replaced the town-crier. All was quiet within the city wa
 But many of the windows of the town remained lighted up, and at a little distance below her, round the corner so that she could not see it, a small crowd must have collected in front of the gateway which led into the courtyard of the Gayole Fort. Marguerite could hear a persistent murmur of voices, mostly angry and threatening, and once there were loud cries of: “English spies,” and “*à la lanterne!*”
 
 ===Chinese===
-可城里许多窗口依旧亮着灯；而在她下方不远处、拐过墙角她望不见的地方，想必已聚起一小群人，堵在通往加约勒堡垒院子的那道大门前。玛格丽特听得见一阵持续不断的人声嗡嗡，多半是愤怒的、威胁的，有一回还爆出几声高喊：「英国奸细」，还有「*à la lanterne!*（吊上灯柱去！）」
+
+可城里许多窗口依旧亮着灯；而在她下方不远处、拐过墙角她望不见的地方，想必已聚起一小群人，堵在通往加约勒堡垒院子的那道大门前。玛格丽特听得见一阵持续不断的人声嗡嗡，多半是愤怒的、威胁的，有一回还爆出几声高喊：「英国奸细」，还有「吊上灯柱去！（*à la lanterne!*）」
 
 ===Original===
 “The citizens of Boulogne are guarding the treasures of France!” commented Chauvelin drily, as he laughed again, that cruel, mirthless laugh of his.
@@ -6380,9 +6425,10 @@ But it was the joint characteristic of all these men who had turned France into 
 At this very moment Collot d’Herbois and Chauvelin would with utmost satisfaction have denounced, one the other, to the tender mercies of the Public Prosecutor. Collot made no secret of his hatred for Chauvelin, and the latter disguised it but thinly under the veneer of contemptuous indifference.
 
 ===Chinese===
+
 便是此刻，科洛·德埃尔布瓦懒散地瘫在他跟前，两条溅满泥浆的腿直挺挺伸着，领口和腕口的衬衣已见可疑的脏色，一股劣等烟草和隔夜酸酒的气味弥漫了他整个人——这位讲究得多的场面人物、这位曾在伦敦与布莱顿（Brighton）的纨绔子弟丛中周旋过的绅士，对这份强加于人的逼仄亲近，不由得直皱眉缩身。
 
-可是，这班把法兰西变成一座大屠场、大藏尸窟的人物，倒共有一样脾性：他们彼此惧怕、彼此仇恨，那份全心全意，比他们恨那些被自己送上断头台的贵族和所谓叛徒，还有过之而无不及。据说勒邦（Lebon）公民曾把剑尖浸进断头台淌下的血泊里，一面高呼：「我是何等爱这叛徒淌出的血啊！（Comme je l’aime ce sang coulé de traître!）」可是他也好，科洛也好，丹东也好，罗伯斯庇尔也好——其实他们哪一个都一样——若是见着哪一位同僚的血，那才更要欢天喜地呢。
+可是，这班把法兰西变成一座大屠场、大藏尸窟的人物，倒共有一样脾性：他们彼此惧怕、彼此仇恨，那份全心全意，比他们恨那些被自己送上断头台的贵族和所谓叛徒，还有过之而无不及。据说勒邦（Lebon）公民曾把剑尖浸进断头台淌下的血泊里，一面高呼：「我是何等爱这叛徒淌出的血啊！（Comme je l』aime ce sang coulé de traître!）」可是他也好，科洛也好，丹东也好，罗伯斯庇尔也好——其实他们哪一个都一样——若是见着哪一位同僚的血，那才更要欢天喜地呢。
 
 就在此刻，科洛·德埃尔布瓦和肖夫兰这两人，个个都巴不得把对方扭送到公诉人的「慈悲」跟前，去讨一份最大的称心。科洛对肖夫兰的憎恨毫不掩饰；肖夫兰的憎恨呢，也不过罩着一层轻蔑淡漠的薄漆，遮得敷衍了事。
 
@@ -6392,7 +6438,8 @@ At this very moment Collot d’Herbois and Chauvelin would with utmost satisfact
 “And think you, Citizen Collot,” rejoined Chauvelin with a shrug of the shoulders, “that France would be rid of all English adventurers by the summary death of this one man?”
 
 ===Chinese===
-「至于那个该死的英国人，」科洛略停了停，又狠狠咒骂一声，接着说道，「倘若我有造化落在他身上，我当场就一枪崩了他，像崩一条疯狗，叫法兰西从此永远甩脱这个可恶的奸细。」
+
+「至于那个该死的英国人，」科洛略停了停，又狠狠咒骂一声，接着说道，「倘若我有造化逮住他，我当场就一枪崩了他，像崩一条疯狗，叫法兰西从此永远甩脱这个可恶的奸细。」
 
 「您倒想想，科洛公民，」肖夫兰耸了耸肩回敬道，「处决了这一个人，法兰西就能甩脱所有的英国冒险家么？」
 
@@ -6540,6 +6587,7 @@ A long, sarcastic laugh broke from Chauvelin’s parted lips.
 “Spare him?﻿—spare the Scarlet Pimpernel!﻿ ﻿…” he ejaculated. “Nay, Citizen, you need have no fear of that. But believe me, I have schemes in my head by which the man whom we all hate will be more truly destroyed than your guillotine could ever accomplish: schemes, whereby the hero who is now worshipped in England as a demigod will suddenly become an object of loathing and of contempt.﻿ ﻿… Ah! I see you understand me now﻿ ﻿… I wish to so cover him with ridicule that the very name of the small wayside flower will become a term of derision and of scorn. Only then shall we be rid of these pestilential English spies, only then will the entire League of the Scarlet Pimpernel become a thing of the past when its whilom leader, now thought akin to a god, will have found refuge in a suicide’s grave, from the withering contempt of the entire world.”
 
 ===Chinese===
+
 肖夫兰唇齿间迸出一阵长长的讥诮的笑。
 
 「饶了他？——饶了猩红石榴红！……」他冲口而出。「不，公民，这个您尽可放心。可是请相信我：我脑子里备着好些计策，凭着它们，咱们大伙儿恨的这个男人，将被毁得比您的断头台所能办到的更彻底：凭着它们，那位如今在英国受着半神般香火供奉的英雄，转眼之间就会变成一件人人憎恶、个个鄙夷的东西。……啊！我瞧您这会儿懂了……我要叫他身上糊满讥诮，叫那朵小小路旁野花的名字本身，从此变成嘲弄与蔑视的字眼。只有到那时，咱们才能除净这些瘟疫般的英国奸细；只有到那时——等那位旧日的首领、如今被奉若神明的人物，在全世界的冷眼下，到一座自戕者的坟墓里寻了庇身之所——整个猩红石榴红同盟，才会成为一段陈迹。」
@@ -6858,9 +6906,10 @@ Sir Percy’s head was well thrown back, and the pale rays of the moon caught th
 “You have but to ring a bell, to raise a voice, and he too will be under lock and key within the next two minutes, eh?﻿ … *Passons*, Monsieur﻿ … you are dying to say something further﻿ … I pray you proceed﻿ … your engaging countenance is becoming quite interesting in its seriousness.”
 
 ===Chinese===
+
 「所以说，布莱克尼夫人这一头，我们握得稳稳当当。」肖夫兰接着往下说，仇敌的冷嘲热讽他已全不理会，「至于猩红石榴红嘛……」
 
-「您只消摇一摇铃、抬一抬嗓子，不出两分钟，他也就锁进牢里去了，呃？……*Passons*（言归正传），先生……您还有下文，憋得命都快要没了呢……我求您接着讲……您这张讨人喜欢的脸，一本起正经来，可越发有看头了。」
+「您只消摇一摇铃、抬一抬嗓子，不出两分钟，他也就锁进牢里去了，呃？……言归正传（*passons*），先生……您还有下文，憋得命都快要没了呢……我求您接着讲……您这张讨人喜欢的脸，一本起正经来，可越发有看头了。」
 
 ===Original===
 “What I wish to say to you, Sir Percy, is in the nature of a proposed bargain.”
@@ -7081,8 +7130,7 @@ Possibly, if she had then and there fully realized all that the future meant, sh
 
 ===Chinese===
 
-肖夫兰三言两语，先把士兵们打发出房，随即开口道：「布莱克尼夫人，方才你我分手的时候，我还想不到这么快就有幸与珀西爵士当面一叙。……请您相信，眼下还不到悲愁害怕的时候。……至多再过二十四个钟头，您就登上开往英格兰的「白日梦号」了。珀西爵士本人，说不定也会陪您同行；他不愿让您赶路去巴黎。而且我尽可以这么说：在我签署完全释放您的手令之前，我不得不加在他身上的那几个小小条件，他心里其实已经应承下来了。」
-
+肖夫兰三言两语，先把士兵们打发出房，随即开口道：「布莱克尼夫人，方才你我分手的时候，我还想不到这么快就有幸与珀西爵士当面一叙。……请您相信，眼下还不到悲愁害怕的时候。……至多再过二十四个钟头，您就登上开往英格兰的『白日梦号』了。珀西爵士本人，说不定也会陪您同行；他不愿让您赶路去巴黎。而且我尽可以这么说：在我签署完全释放您的手令之前，我不得不加在他身上的那几个小小条件，他心里其实已经应承下来了。」
 
 ===Original===
 
@@ -7150,8 +7198,7 @@ He now took up another paper which looked like a long closely-written letter. Ma
 
 「而这一切，布莱克尼夫人，只消珀西爵士照我拟好的稿子，亲手给我写下一封信，签上他的名字，便件件都能应验。
 
-要不要念给您听听？」他问道。
-
+「要不要念给您听听？」他问道。
 
 ===Original===
 
@@ -7187,10 +7234,9 @@ Trusting therefore to receive a favourable reply to my just demands within the n
 
 ===Chinese===
 
-**肖夫兰公民**——倘蒙再付我一百万法郎之数，并约定强加于我的这条「阴谋颠覆法兰西共和国」的荒唐罪名立即撤销，准我安然无扰返回英格兰，则我愿将若干人等的姓名与下落奉告于您：此辈假猩红石榴红同盟之名，此刻仍在密谋营救那个女人玛丽·安托瓦内特及其儿子出狱，并图谋扶后者登上法兰西王位。您深知，我素来以一伙英国冒险家的首领自居——这伙人从未真正加害过法兰西共和国及其人民——而实际上，正是我屡屡抢在您之前，揭穿种种保王党的阴谋，把许多顽梗不化的密谋者送上了断头台。我此番向您提供手中这份极其重要的情报，所索的价钱您竟还要计较，实在令我诧异；要知道，从前那些差事远不如这一桩难办，您付我的却是相仿的数目。我若要切实为贵国政府效劳，无论在英格兰还是在法兰西，手头便必须有充裕的钱财，才维持得起与我这等身份的绅士相称的阔绰排场。我若改了这般的生活方式，便再难混迹于我那些朋友所属的交际场中——而您十分清楚，大多数保王党的阴谋，正是在那个场中孕育出来的。
+肖夫兰公民——倘蒙再付我一百万法郎之数，并约定强加于我的这条「阴谋颠覆法兰西共和国」的荒唐罪名立即撤销，准我安然无扰返回英格兰，则我愿将若干人等的姓名与下落奉告于您：此辈假猩红石榴红同盟之名，此刻仍在密谋营救那个女人玛丽·安托瓦内特及其儿子出狱，并图谋扶后者登上法兰西王位。您深知，我素来以一伙英国冒险家的首领自居——这伙人从未真正加害过法兰西共和国及其人民——而实际上，正是我屡屡抢在您之前，揭穿种种保王党的阴谋，把许多顽梗不化的密谋者送上了断头台。我此番向您提供手中这份极其重要的情报，所索的价钱您竟还要计较，实在令我诧异；要知道，从前那些差事远不如这一桩难办，您付我的却是相仿的数目。我若要切实为贵国政府效劳，无论在英格兰还是在法兰西，手头便必须有充裕的钱财，才维持得起与我这等身份的绅士相称的阔绰排场。我若改了这般的生活方式，便再难混迹于我那些朋友所属的交际场中——而您十分清楚，大多数保王党的阴谋，正是在那个场中孕育出来的。
 
 故而，我期待于二十四小时之内，就我此项正当要求得到您一个满意的答复，届时相关姓名当即奉上——公民，我荣幸地留为您谦卑而恭顺的仆人。
-
 
 ===Original===
 
@@ -7255,7 +7301,6 @@ Sir Percy, with head thrown back, was laughing wholeheartedly.
 「这盘算端的是周密极了，先生，」珀西爵士应道，「那么我再斗胆请教一句：这封妙信，等我写完签完之后，又当如何发落？……恕我好奇。……此事与我有切身的干系，我自然要关心……说实在的，您这份才思，真叫人难以置信……」
 
 「哦！这封信的下场，会和它的来历一样简单。……一份抄件将刊在我们的《巴黎公报》（Gazette de Paris）上，权当钓那些神通广大的英国记者的饵。……这么一大堆有趣的材料，他们抢还抢不及呢。……您难道想不见《伦敦公报》（The London Gazette）上那些夺目的标题么，珀西爵士？『猩红石榴红同盟揭了底！一场惊天骗局！布莱克尼家百万家财的来历！』……我相信英格兰的报业早已臻于至善之境……就连《巴黎公报》，在贵国几座可爱的城市里也颇有人读呢。……至于威尔士亲王殿下，还有伦敦另外几位有头脸的绅士，则将由我们在英国的几位忠实朋友鼎力斡旋，特许他们先睹原件。……我看您全不必担心您的手书会湮没无闻，珀西爵士。教它得到它应得的十足十的宣扬，这便是我们分内的事了……」
-
 
 ===Original===
 
@@ -7369,10 +7414,9 @@ She longed to tell him all that was in her heart, longed to tell him how little 
 
 ===Chinese===
 
-她想，若在平日，他早就把对手的每一句侮辱，原样摔回那人的牙缝里去了；她不知道肖夫兰拿什么诱饵来换这封无耻的信，又使了些什么威吓。她自己的性命与自由押在这上头，那自然是明摆着的；可她把性命看得一线不值，而他也该如何道：若得拿这样的价钱去换，她只会把这条命看得更贱。
+她想，若在平日，他早就把对手的每一句侮辱，原样摔回那人的牙缝里去了；她不知道肖夫兰拿什么诱饵来换这封无耻的信，又使了些什么威吓。她自己的性命与自由押在这上头，那自然是明摆着的；可她把性命看得一线不值，而他也该知道：若得拿这样的价钱去换，她只会把这条命看得更贱。
 
 她多想把心里的话一古脑儿说给他听，多想告诉他，她把自己的性命看得多么轻，把他的名誉看得多么重！可是当着这个恶魔的面——他正踌躇满志地龇牙冷笑——她怎么开得了口？再说，珀西一定知道，一定知道的呀！
-
 
 ===Original===
 
@@ -7406,8 +7450,7 @@ Therefore she rose to go, and as she did so, once more tried to read the express
 
 ===Chinese===
 
-「不然，夫人，」他向她优雅地躬了一躬，说道，「我怕这场冗长的谈话已叫您乏了。……我这位有趣的朋友同我之间这场好玩的玩笑，原不该闹到这么深的夜。……先生，我求您了，可否吩咐下去，派人选送夫人回房？」
-
+「不然，夫人，」他向她优雅地躬了一躬，说道，「我怕这场冗长的谈话已叫您乏了。……我这位有趣的朋友同我之间这场好玩的玩笑，原不该闹到这么深的夜。……先生，我求您了，可否吩咐下去，派人护送夫人回房？」
 
 ===Original===
 
@@ -7561,7 +7604,7 @@ When Marguerite finally left the room, Sir Percy made no motion to follow her, b
 
 「嗬！您高兴几点就几点，珀西爵士。」
 
-「白日梦号八点钟可以起锚……在那之前一个钟头，于您可方便么？」
+「『白日梦号』八点钟可以起锚……在那之前一个钟头，于您可方便么？」
 
 ===Original===
 
@@ -8297,13 +8340,14 @@ There is in every native of Normandy, be he peasant or gentleman, an infinite ca
 In a trice the surly crowds had vanished. Instead of these, there were groups of gaily-visaged men pleasantly chattering outside every eating and drinking place in the town. The national holiday had come upon these people quite unawares, so the early part of it had to be spent in thinking out a satisfactory programme for it. Sipping their beer or coffee, or munching their cherries à l’eau-de-vie, the townsfolk of Boulogne, so lately threatened with death, were quietly organizing processions.
 
 ===Chinese===
+
 不管他是什么——英雄也好，奸细也好——毋庸置疑，他们这一场欢喜，全然是拜他所赐。
 
 等到奥古斯特·莫勒把这消息喊遍了全城，把那道新的恩赦公告钉上每一座公共建筑，疲乏与忧惧的痕迹早已荡然无存。虽说那一夜家家户户都守了难熬的夜，几百号男女在加约勒堡垒四周一站就是好几个钟头，可喜讯一经传开，一切困倦顿忘，人人兴冲冲地动手张罗，定要叫这个盛大的节日办得十全十美。
 
 诺曼底人，无论庄稼汉还是体面先生，骨子里都有一种享乐的无穷本领，同时又有一手把享乐安排妥帖、调理井然的绝妙功夫。
 
-转眼之间，那些阴郁的人群便无影无踪了。取而代之的，是一伙伙满面喜气的男人，在全城各家酒肆食铺门外惬意地闲谈。这个全国性假日来得全然出其不意，于是头半天便只好用来琢磨出一套称心的节日章程。呷着啤酒或咖啡，嚼着酒渍樱桃（cherries à l’eau-de-vie），这些不久前还受着死亡威胁的布洛涅城里人，不慌不忙地张罗起游行来。
+转眼之间，那些阴郁的人群便无影无踪了。取而代之的，是一伙伙满面喜气的男人，在全城各家酒肆食铺门外惬意地闲谈。这个全国性假日来得全然出其不意，于是头半天便只好用来琢磨出一套称心的节日章程。呷着啤酒或咖啡，嚼着酒渍樱桃（cherries à l』eau-de-vie），这些不久前还受着死亡威胁的布洛涅城里人，不慌不忙地张罗起游行来。
 
 ===Original===
 There was to be a grand muster on the Place de la Sénéchaussée, then a torchlight and lantern-light march, right round the Ramparts, culminating in a gigantic assembly outside the Town Hall, where the Citizen Chauvelin, representing the Committee of Public Safety, would receive an address of welcome from the entire population of Boulogne.
@@ -8317,9 +8361,10 @@ Forgotten were the anxieties of the night, the fears of death, the great and glo
 Nothing was remembered save the pleasures and joys of the moment, and at times the name of that Englishman—spy, hero or adventurer—the cause of all this bounty: the Scarlet Pimpernel.
 
 ===Chinese===
+
 章程是先在塞内绍斯广场大集合，然后打着火把、提着灯笼游行，绕城墙整整一周，最后在市政厅外面举行盛大集会：肖夫兰公民将代表公共安全委员会，接受全布洛涅居民敬献的欢迎辞。
 
-游行还要化装！要有皮埃罗（Pierrot）和皮埃蕾特（Pierrette），有阿尔莱坎（Harlequin）和英国小丑，有贵族和女神！一整天，妇女和姑娘们忙着缝制各式各样的奇装异服；城堡街（Rue de Château）和弗雷德里克·索瓦日街（Rue Frédéric Sauvage）那些东倒西歪的小铺子——多半是犹太人和英国商人开的——被人翻了个底朝天，搜寻旧日的零碎华丽衣饰、演戏行头的残片，那是布洛涅还算个快活城市、年年举办狂欢节的年月里穿过的。
+游行还要化装！要有皮埃罗（Pierrot）和皮埃罗特（Pierrette），有哈利昆（Harlequin）和英国小丑，有贵族和女神！一整天，妇女和姑娘们忙着缝制各式各样的奇装异服；城堡街（Rue de Château）和弗雷德里克·索瓦日街（Rue Frédéric Sauvage）那些东倒西歪的小铺子——多半是犹太人和英国商人开的——被人翻了个底朝天，搜寻旧日的零碎华丽衣饰、演戏行头的残片，那是布洛涅还算个快活城市、年年举办狂欢节的年月里穿过的。
 
 再者，当然还得有理性女神，乘着她的凯旋车！这门新宗教的封神大典——这门宗教保准叫人人幸福、人人富有、人人自由。
 
@@ -8583,6 +8628,7 @@ The scheme by which he hoped to destroy not only the heroic leader but the entir
 With so much disgrace, so much mud cast upon their chief, the League of the Scarlet Pimpernel would cease to be. *That* had been Chauvelin’s plan all along. For this end he had schemed and thought and planned, from the moment that Robespierre had given him the opportunity of redeeming his failure of last year. He had built up the edifice of his intrigue, bit by bit, from the introduction of his tool, Candeille, to Marguerite at the Richmond gala, to the arrest of Lady Blakeney in Boulogne. All that remained for him to see now would be the attitude of Sir Percy Blakeney tonight, when, in exchange for the stipulated letter, he would see his wife set free.
 
 ===Chinese===
+
 首领头上泼了这许多耻辱、这许多污泥，猩红石榴红同盟便只有散伙一途。*这*才是肖夫兰自始至终的盘算。为了这个结局，打从罗伯斯庇尔给他机会洗刷去年败绩那一刻起，他就一路谋划、思量、布置，把那座阴谋的大厦一砖一瓦垒了起来：从在里士满游园会上把他的工具康代伊引荐给玛格丽特起，到布莱克尼夫人在布洛涅落网止。如今他还要看的只有一件事：今晚珀西·布莱克尼爵士的态度——用那封讲定的信，换他亲眼看着妻子重获自由。
 
 ===Original===
@@ -8941,11 +8987,12 @@ In answer to Hébert’s look of bewilderment Chauvelin said quietly:
 “I understand, Citizen.”
 
 ===Chinese===
+
 「可派谁去敲呢，公民？」
 
-「见鬼！（Morbleu!）你们布洛涅就剩不下一个*calotin*（教士佬），好逼他来当这份差么？」
+「见鬼！（Morbleu!）你们布洛涅就剩不下一个『教士佬』（*calotin*），好逼他来当这份差么？」
 
-「有！*calotin*（教士佬）有的是！富凯神父不就在这栋楼里……就在六号牢房……」
+「有！『教士佬』（*calotin*）有的是！富凯神父不就在这栋楼里……就在六号牢房……」
 
 「该死的天雷！（Sacré tonnerre!）」肖夫兰扬扬得意地脱口喊道，「正是这个人！他的案卷我了如指掌！他一得自由，就会径直投奔英格兰去……带着他一家子……还会帮着把那大肆吹擂的猩红石榴红身败名裂的光荣消息四处传扬！……就是这个人，埃贝尔朋友！……把他安顿在这里……亲眼看那封信写就……亲眼看着钱款交割——这出戏咱们是要做全套的——再让他明白，我一声令下，他就可以撒腿跑回他的老教堂圣约瑟夫，去敲响晚祷钟。……这老傻子准会乐开了花……尤其等他知道，他亲手敲响的，正是放他自己妹妹的孩子们自由的信号。……你明白了么？……」
 
@@ -8961,7 +9008,8 @@ In answer to Hébert’s look of bewilderment Chauvelin said quietly:
 “Yes. I’ll bring him along myself, and stand over him, lest he play any pranks.”
 
 ===Chinese===
-「那你能叫那老*calotin*（教士佬）明白么？」
+
+「那你能叫那老『教士佬』（*calotin*）明白么？」
 
 「我想可以，公民。……您要他到这间屋里来。……几点钟？」
 
@@ -9171,7 +9219,8 @@ Chauvelin had been so startled that the paper dropped from his hand. He stooped 
 “The *Daydream* must leave the harbour at the turn of the tide,” quoth Sir Percy thickly. “It’ll be demmed well time by then﻿ ﻿… won’t it, sir?﻿ ﻿…”
 
 ===Chinese===
-「我毫不怀疑，珀西爵士，」肖夫兰反唇相讥，「您那些神乎其神本领，无一处不听您调遣。……冒昧翻扰了您的文稿，还请恕罪，」他一面把那半页信纸放回桌上，一面又道，「我心想，倘若信已经写好了……」
+
+「我毫不怀疑，珀西爵士，」肖夫兰反唇相讥，「您那些神乎其神的本领，无一处不听您调遣。……冒昧翻扰了您的文稿，还请恕罪，」他一面把那半页信纸放回桌上，一面又道，「我心想，倘若信已经写好了……」
 
 「会写好的，先生……会写好的……因为我没有醉，我向您担保……我能稳稳当当落笔……也不辱没我的签名。……」
 
@@ -9376,7 +9425,7 @@ Then Sir Percy, with one hand lightly pressed on the letter, pushed his chair aw
 
 ===Chinese===
 
-人群此刻已到了多蒙广场；队列里走在最前头的一些人正登上通往南面城墙的石阶。喧闹已无片刻止歇：皮埃罗和皮埃蕾特、阿尔莱坎和科隆比娜，都已喧笑得如痴如醉。
+人群此刻已到了多蒙广场；队列里走在最前头的一些人正登上通往南面城墙的石阶。喧闹已无片刻止歇：皮埃罗和皮埃罗特、哈利昆和科隆比娜，都已喧笑得如痴如醉。
 
 待众人蜂拥着上了石阶，一眼望见那扇几乎与地面齐平的敞开的窗、望见那间灯烛昏黄的大屋，便朝着巴黎城里慈父一般的政府，爆出一声震天动地、铺天盖地的「乌拉！」——正是那政府给了他们这一切欢腾的由头。接着他们想起，这场大赦、这道赦令、这个全国庆典、这支花团锦簇的游行队伍，究竟是从何而来的，于是人群里有人喊道：
 
@@ -9446,7 +9495,7 @@ There was the sound of a heavy thud, of a terrible scuffle there on the floor in
 
 可就在他激动得发抖的手迅速伸向桌上那封信的当口，布莱克尼猛喝一声，把那两只沉重的烛台掷到地上。烛台哐啷啷砸落，一声骇人的巨响，烛火应声而灭，整间屋子霎时陷入一团漆黑。
 
-人群爆出一声惊怖的狂喊：他们只来得及瞥见那么一瞬——那巨硕的身影，双臂张开，高得仿佛超乎自然，在牛油烛摇曳不定的光里诡异地照亮，转眼便当着他们的目光消失在全然的黑暗里。皮埃罗和皮埃蕾特、鼓手和号手，被这突如其来的迷信恐惧攫住，掉头向四面八方逃散了。
+人群爆出一声惊怖的狂喊：他们只来得及瞥见那么一瞬——那巨硕的身影，双臂张开，高得仿佛超乎自然，在牛油烛摇曳不定的光里诡异地照亮，转眼便当着他们的目光消失在全然的黑暗里。皮埃罗和皮埃罗特、鼓手和号手，被这突如其来的迷信恐惧攫住，掉头向四面八方逃散了。
 
 屋内则是一片大乱。士兵们听见一声喊：
 
@@ -9462,7 +9511,7 @@ There was the sound of a heavy thud, of a terrible scuffle there on the floor in
 
 「信到手了！去巴黎！」
 
-「胜利了！」肖夫兰喘着气，狂喜地应声喊道，「胜利了！！敲晚祷钟，埃贝尔朋友！带这*calotin*（教士佬）去敲晚祷钟！！！」
+「胜利了！」肖夫兰喘着气，狂喜地应声喊道，「胜利了！！敲晚祷钟，埃贝尔朋友！带这『教士佬』（*calotin*）去敲晚祷钟！！！」
 
 ===Original===
 
@@ -9620,7 +9669,8 @@ Bah! he had nothing to fear now, save perhaps death at the hand of this adventur
 And throwing down the sword with one of those uncontrolled outbursts of almost animal passion, which for one instant revealed the real, inner man, he went up to Chauvelin and towering above him like a great avenging giant, he savoured for one second the joy of looking down on that puny, slender figure which he could crush with sheer brute force, with one blow from his powerful hands.
 
 ===Chinese===
-他把剑往地上一摔——这一阵近于兽性的怒火的失控行发，刹那间暴露出他内里真正的本人——随即径直逼到肖夫兰跟前，像一尊巍巍然的复仇巨人一般俯临于他，有一秒钟的工夫，恣意品味着俯瞰那具瘦小孱弱身躯的快意：只消一身蛮力，只消那双强健的大手一击，便可将其碾作齑粉。
+
+他把剑往地上一摔——这一阵近于兽性的怒火的失控迸发，刹那间暴露出他内里真正的本人——随即径直逼到肖夫兰跟前，像一尊巍巍然的复仇巨人一般俯临于他，有一秒钟的工夫，恣意品味着俯瞰那具瘦小孱弱身躯的快意：只消一身蛮力，只消那双强健的大手一击，便可将其碾作齑粉。
 
 ===Original===
 But Chauvelin at this moment was beyond fear.
@@ -9832,7 +9882,8 @@ The little party walked on in silence, Marguerite’s small hand resting on her 
 
 “*Morbleu!* he is on his way back to England,” commented another lazily.
 ===Chinese===
-「瞧，是那英国人！（*Tiens c’est l’Anglais!*）」其中一个说。
+
+「瞧，是那英国人！（*Tiens c』est l』Anglais!*）」其中一个说。
 
 「见鬼！（*Morbleu!*）他这是要回英国去呢。」另一个懒洋洋地应道。
 
@@ -9871,6 +9922,7 @@ Silently the party embarked, and as the boats pushed off and the sailors from Si
 
 He accepted joy, happiness and safety with the same gentle philosophy as he would have accepted death, but Marguerite’s keen and loving ears caught at the end of each “Pater” a gently murmured request to *le bon Dieu* to bless and protect our English rescuer.
 ===Chinese===
+
 城墙与海港之间一片熙熙攘攘、骚动不宁。英国邮船将在转潮时起锚，又因人人无需准假与护照便可登船，旅客为数甚众，全都奔那自由之邦而去。
 
 「白日梦号」上的两条小艇正整装待发，来接珀西爵士、爵士夫人，以及他们携带同行的人。
@@ -9878,8 +9930,6 @@ He accepted joy, happiness and safety with the same gentle philosophy as he woul
 一行人悄然登艇。小艇离岸，珀西爵士游艇上的水手们俯身荡桨，年迈的富凯神父便开始以单调的低音诵起《天主经》与《圣母经》，一面一粒一粒拨着念珠相和。
 
 他以迎接死亡时同样的恬淡哲思，迎接欢乐、幸福与平安；可玛格丽特那双敏感而多情的耳朵听得真切：每诵完一遍《天主经》，末了总有一句轻轻的祈求，求仁慈的天主（*le bon Dieu*）降福庇佑他们那位英国救命恩人。
-
----
 
 ===Original===
 Only once did Marguerite make allusion to that terrible time which had become the past.

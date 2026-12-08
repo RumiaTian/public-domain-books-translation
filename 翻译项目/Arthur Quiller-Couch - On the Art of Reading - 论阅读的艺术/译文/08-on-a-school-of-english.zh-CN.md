@@ -60,9 +60,10 @@ Here again is literature:
 > — —Benjamin Franklin
 
 ===Chinese===
+
 请听，这是文学：
 
-> 倘若地上某位君王疆域广袤，南北延伸，以致冬夏同在其版图之内；东西辽阔，以致昼夜同在其版图之内；那么，上帝把怜悯与审判同聚一身，就更不在话下：他使光出于黑暗，而非出于较小的光；他能叫你的夏天出于冬天，哪怕你没有春天；纵使在命运之途、悟性之途或良知之途上，你直到如今一直身处黑夜，严冬冻馁，阴云遮蔽，湿冷麻木，窒息昏迷直到如今——如今上帝临到你，不像天光破晓，不像春芽初绽，却像正午的太阳照亮一切阴影，像收割时的庄稼捆填满一切匮乏；一切际遇都在邀请他的怜悯，一切时令都是他的季节。6
+> 倘若地上某位君王疆域广袤，南北延伸，以致冬夏同在其版图之内；东西辽阔，以致昼夜同在其版图之内；那么，上帝把怜悯与审判同聚一身，就更不在话下：他使光出于黑暗，而非出于较小的光；他能叫你的夏天出于冬天，哪怕你没有春天；纵使在命运之途、悟性之途或良知之途上，你直到如今一直身处黑夜，严冬冻馁，阴云遮蔽，湿冷麻木，窒息昏迷直到如今——如今上帝临到你，不像天光破晓，不像春芽初绽，却像正午的太阳照亮一切阴影，像收割时的庄稼捆填满一切匮乏；一切际遇都在邀请他的怜悯，一切时令都是他的季节。⁶
 
 请再听，这也是文学：
 
@@ -216,11 +217,12 @@ Now so much of truth, Gentlemen, as this plea contains was admitted last term by
 These admirable old schoolmasters and dons would have hesitated, maybe, to say flatly with Dogberry that "to write and read comes by nature… and for your writing and reading, let that appear when there is no need of such vanity." But in practice their system so worked, and in some of the public schools so works to this day. Let me tell you that just before the war an undergraduate came to me from the Sixth Form of one of the best reputed among these great schools. He wished to learn to write. He wished (poor fellow) to write me an essay, if I would set him a subject. He had never written an essay at school. "Indeed," said I, "and there is no reason why you should, if by 'essay' you mean some little treatise about 'Patriotism' or 'A Day in the Country.' I will choose you no such subject nor any other upon any book which you have never read. Tell me, what is your Tripos?" He said, "the History Tripos." "Then," said I, "since History provides quite a large number of themes, choose one and I will try to correct your treatment of it, without offence to your opinions or prejudice to your facts." "But," he confessed, "at So-and-so"—naming the great public school—"we never *wrote* out an account of anything, or set down our opinions on anything, to be corrected. We just construed and did sums." And when he brought me his first attempt, behold, it was so. He could not construct a simple sentence, let alone putting two sentences together; while, as for a paragraph, it lay beyond his farthest horizon. In short, here was an instance ready to hand for any cheap writer engaged to decry the old Classical Education.
 
 ===Chinese===
-> 「『首先，』他们会说，『英国文学是一门太*容易*的学问。我们的青少年，无论在中学还是大学，上手本族经典时自带一份资历，而这份资历，换作任何一门外语，他都得费尽辛苦去挣得。围绕他摇篮低语的那些声音——保姆的声音、家庭女教师的声音、礼拜天牧师的声音；村里男孩、马夫、猎场看守和农夫的声音——友善的也罢，不友善的也罢——还有来访的客人、熟人的声音，他在儿童晚会上遇到的孩子们的声音；那些在餐桌上把政治或本地闲话，倒进那只长耳朵小罐里的声音——这些都是用英语说话的英语声音：而所有这些声音，始终都在不知不觉地领着他爬坡，从坡顶他可以把那片应许之地一览无余，它像一座开阔的猎园铺展在他脚下；而大门的钥匙就握在他手里，只消进去占取就行。可是，』老派的教师们接着说，『换作任何一门外语的经典，我们是从陡坡脚下接手他的，先在他面前摆一张桌子（*mensa, mensa, mensam*——桌子，桌子，桌子……），再拿 *amo*（「我爱」）或 *τίπτω*（「我打」）的各种变化形式，连哄带赶地把他往上撵，直到他也登临绝顶，饱览风景：』
+
+> 「『首先，』他们会说，『英国文学是一门太*容易*的学问。我们的青少年，无论在中学还是大学，上手本族经典时自带一份资历，而这份资历，换作任何一门外语，他都得费尽辛苦去挣得。围绕他摇篮低语的那些声音——保姆的声音、家庭女教师的声音、礼拜天牧师的声音；村里男孩、马夫、猎场看守和农夫的声音——友善的也罢，不友善的也罢——还有来访的客人、熟人的声音，他在儿童晚会上遇到的孩子们的声音；那些在餐桌上把政治或本地闲话，倒进那只长耳朵小罐里的声音——这些都是用英语说话的英语声音：而所有这些声音，始终都在不知不觉地领着他爬坡，从坡顶他可以把那片应许之地一览无余，它像一座开阔的猎园铺展在他脚下；而大门的钥匙就握在他手里，只消进去占取就行。可是，』老派的教师们接着说，『换作任何一门外语的经典，我们是从陡坡脚下接手他的，先在他面前摆一张桌子（*mensa, mensa, mensam*——桌子，桌子，桌子……），再拿 *amo*（「我爱」）或 *τίπτω*（「我打」）的各种变化形式，连哄带赶地把他往上撵，直到他也登临绝顶，饱览风景：』」
 
 诸位先生，这一申辩里所含的那点真理，上一学期已得到你们评议会（Senate）的首肯：评议会把剑桥英文荣誉学位考试（English Tripos）——在这里，对学生的语言熟练程度，尽可以不作冒失的假定——同外语荣誉学位考试（Triposes）分了家；后者分为两部分，其第一部分将以更挑剔的眼光，考查学生解读他自称研读过的那些书籍的能力如何。关于这一点，以及关于人家指责英文学院（School of English）课程*容易*的问题，我或许还会回头再谈。眼下，让我们继续听那条经过斟酌的、为忽视英语所作的申辩。
 
-这些令人敬佩的老校长和导师们，或许会迟疑，不肯像道格贝里（Dogberry）那样直截了当地说「读和写是天生就会的……至于你的读和写，且等用不着这般虚荣的时候，再拿出来见人吧」。但在实际操作中，他们的体制就是这么运转的，而且在一些公学里，直到今天依然这么运转。让我告诉诸位：就在大战前夕，有一名本科生来找我，他出自这些大公学里声誉最好的学校之一的六年级（Sixth Form）。他想学写作。他想（可怜的人）给我写一篇作文，只要我肯给他出个题目。他在学校从未写过作文。『哦，』我说，『那也怪不着你，倘若你说的「作文」是指一篇论「爱国精神」或「乡间一日」的小论文的话。这样的题目我不会替你出，任何你没有读过的书我也不会出题。告诉我，你考的是什么 Tripos？』他说：『历史 Tripos。』『那么，』我说，『历史提供的题目相当多，你自己挑一个，我来试着批改你的论述，绝不冒犯你的观点，也绝不损害你的事实。』『可是，』他招认道，『在某某公学』——他说出了那所大公学的名字——『我们从来不曾就任何事情*写出*一份说明，也从不把我们对任何事情的意见写下来交人批改。我们只是做句法解析和算术。』而当他把第一次习作拿来给我时，瞧吧，果然如此。他连一个简单的句子都造不出来，更不用说把两个句子连在一起；至于段落，那是他地平线以外的东西。总之，随便哪个受雇来贬低旧式古典教育的下等写手，都能信手拈来拿这个例子用。
+这些令人敬佩的老校长和导师们，或许会迟疑，不肯像道格贝里（Dogberry）那样直截了当地说「读和写是天生就会的……至于你的读和写，且等用不着这般虚荣的时候，再拿出来见人吧」。但在实际操作中，他们的体制就是这么运转的，而且在一些公学里，直到今天依然这么运转。让我告诉诸位：就在大战前夕，有一名本科生来找我，他出自这些大公学里声誉最好的学校之一的六年级（Sixth Form）。他想学写作。他想（可怜的人）给我写一篇作文，只要我肯给他出个题目。他在学校从未写过作文。「哦，」我说，「那也怪不着你，倘若你说的『作文』是指一篇论『爱国精神』或『乡间一日』的小论文的话。这样的题目我不会替你出，任何你没有读过的书我也不会出题。告诉我，你考的是什么荣誉学位考试？」他说：「历史荣誉学位考试。」「那么，」我说，「历史提供的题目相当多，你自己挑一个，我来试着批改你的论述，绝不冒犯你的观点，也绝不损害你的事实。」「可是，」他招认道，「在某某公学」——他说出了那所大公学的名字——「我们从来不曾就任何事情*写出*一份说明，也从不把我们对任何事情的意见写下来交人批改。我们只是做句法解析和算术。」而当他把第一次习作拿来给我时，瞧吧，果然如此。他连一个简单的句子都造不出来，更不用说把两个句子连在一起；至于段落，那是他地平线以外的东西。总之，随便哪个受雇来贬低旧式古典教育的下等写手，都能信手拈来拿这个例子用。
 
 ===Original===
 What would the old schoolmasters plead in excuse? Why this, as I suggest—"You cite an extreme instance. But, while granting English Literature to be great, we would point out that an overwhelming majority of our best writers have modelled their prose and verse upon the Greek and Roman classics, either directly or through tradition. Now we have our own language *gratis*, so to speak. Let us spend our pains, then, in acquiring Latin and Greek, and the tradition. So shall we most intimately enjoy our own authors; and so, if we wish to write, we shall have at hand the clues they followed, the models they used."
@@ -230,9 +232,10 @@ Now I have as you know, Gentlemen, a certain sympathy with this plea, or with a 
 But, as a theory, the strict classical argument gives itself away, as well by its intolerance as by its obvious distrust of the genius of our own wonderful language. I have in these five years, and from this place, Gentlemen, counselled you to seek back ever to those Mediterranean sources which are the wellheads of our civilisation: but always (I hope) on the understanding that you use them with a large liberty. They are effete for us unless we add and mingle freely the juice of our own natural *genius*.
 
 ===Chinese===
-那么老派校长们会拿什么来开脱呢？哦，是这么一条，如我提示的——『你们举的是极端例子。不过，姑且承认英国文学伟大，我们要指出：我们最优秀的作家，其散文与韵文有压倒性的多数是取法希腊罗马经典的，或直接取法，或经由传统。而我们的母语，可以说是不费分文就有的。那么，让我们把功夫花在掌握拉丁文、希腊文及其传统上。这样，我们便能最贴己地领略自家作家；这样，倘若我们想写作，手边也自会有人家走过的线索、人家用过的范本。』
 
-诸位先生，你们知道，我对这条申辩、或对它的一部分，是怀有几分同情的：它的论证里所含的那点真理，也不是一句『那莎士比亚怎么算？』或一句『那班扬（Bunyan）怎么算？』或一句『那彭斯（Burns）怎么算？』就能堵住嘴的。我相信，我们设想中那位为古典辩护的先生，拿这三个名字中的任何一个，都能打出一场顽强的防御战。挑三者中最没指望的一个来说吧，我可以听见他论证——论证到他自己心满意足，倘若未必说服得了你们——班扬的文笔是直接取自我们圣经的钦定版圣经（詹姆士王钦定本，AV）的；这也就是说，他取法于四十七位学者的文笔，*外加*廷代尔（Tyndale）的，*外加*科弗代尔（Coverdale）的，*外加*克兰麦（Cranmer）的——五十位学者的学识得到了表达与交融。
+那么老派校长们会拿什么来开脱呢？哦，是这么一条，如我提示的——「你们举的是极端例子。不过，姑且承认英国文学伟大，我们要指出：我们最优秀的作家，其散文与韵文有压倒性的多数是取法希腊罗马经典的，或直接取法，或经由传统。而我们的母语，可以说是不费分文就有的。那么，让我们把功夫花在掌握拉丁文、希腊文及其传统上。这样，我们便能最贴己地领略自家作家；这样，倘若我们想写作，手边也自会有人家走过的线索、人家用过的范本。」
+
+诸位先生，你们知道，我对这条申辩、或对它的一部分，是怀有几分同情的：它的论证里所含的那点真理，也不是一句「那莎士比亚怎么算？」或一句「那班扬（Bunyan）怎么算？」或一句「那彭斯（Burns）怎么算？」就能堵住嘴的。我相信，我们设想中那位为古典辩护的先生，拿这三个名字中的任何一个，都能打出一场顽强的防御战。挑三者中最没指望的一个来说吧，我可以听见他论证——论证到他自己心满意足，倘若未必说服得了你们——班扬的文笔是直接取自我们圣经的钦定本（詹姆士王钦定本，AV）的；这也就是说，他取法于四十七位学者的文笔，*外加*廷代尔（Tyndale）的，*外加*科弗代尔（Coverdale）的，*外加*克兰麦（Cranmer）的——五十位学者的学识得到了表达与交融。
 
 但作为一种理论，这种严格的古典论调是不攻自破的：既败在它的不宽容，也败在它明显不信任我们自己这门奇妙语言的*天才*。这五年里，诸位先生，我一直在这个讲台上劝你们不断回溯那些地中海的源头——我们文明的泉眼所在；但始终（我希望）是基于这样的理解：你们使用它们时要带着充分的自由。倘若我们不自如地掺入并调和自己天生的*天才*之汁，它们对我们便是衰竭无用的。
 
@@ -260,11 +263,12 @@ From the IV Pythian:
 It needs no comment, I think. Surely *this* cannot be Apollo!
 
 ===Chinese===
+
 《皮托颂》第四首（Pythian IV）：
 
-> 有神谕向珀利阿斯（Pelias）预示，他必死于埃俄罗斯（Aeolus）那几个勇敢儿子之手；一道可怖的神谕传到他那颗警觉的心里，是在林木覆盖的大地之母的中心点传下的：『那独鞋之人，你千万要加意提防，当他从山间的田庄而来。』
+> 有神谕向珀利阿斯（Pelias）预示，他必死于埃俄罗斯（Aeolus）那几个勇敢儿子之手；一道可怖的神谕传到他那颗警觉的心里，是在林木覆盖的大地之母的中心点传下的：「那独鞋之人，你千万要加意提防，当他从山间的田庄而来。」
 > 于是他如期而至，手持两支长矛，一个威仪堂堂的人物。他的穿着是双重的，马格涅西亚人（Magnesians）的民族服装。……他那油亮的发卷尚未剪除，而是在他背后明亮地垂荡着。
-> 他立刻上前，站到人群中间。……他们竟没能认出他来；但几位心存虔敬的人竟这样说：『这莫非不是阿波罗（Apollo）！』
+> 他立刻上前，站到人群中间。……他们竟没能认出他来；但几位心存虔敬的人竟这样说：「这莫非不是阿波罗（Apollo）！」
 
 我想，这无须任何评论了。这莫非*不是*阿波罗！
 
@@ -292,13 +296,14 @@ VI
 Now in these three lines the word "accomplish'd" is the only one that needs even the smallest explanation. "But," says Dr. Corson, "in two different editions of *The Task* in my library, prepared for the use of the young, no explanation is given of it, but in both the Arabic origin of 'sofa' is given. In one the question is asked what other words in English have been derived from the Arabic." ("Abracadabra" would be my little contribution.)
 
 ===Chinese===
-（b）我想，正是出于要把英国文学从『太容易』的指控中解救出来的真正学术热望，他们才随着研究的推进，把愈来愈重的砝码压在中古英语与古英语的文献上，而轻看了英格兰与苏格兰两个民族自学会书写以来所写下的一切。我也斗胆认为，他们那种给平易的文本塞满语文学注释的做法，同样可以归因于这种对『容易』的恐惧；而我们这些倒霉的学生，被仔细考查的正是这些注释，而不是文本本身。科森博士（Dr. Corson）曾举过一个例子——我且取柯珀（Cowper）《任务》（*Task*）中那三行诗（第一卷，86–88 行）：
+
+（b）我想，正是出于要把英国文学从「太容易」的指控中解救出来的真正学术热望，他们才随着研究的推进，把愈来愈重的砝码压在中古英语与古英语的文献上，而轻看了英格兰与苏格兰两个民族自学会书写以来所写下的一切。我也斗胆认为，他们那种给平易的文本塞满语文学注释的做法，同样可以归因于这种对「容易」的恐惧；而我们这些倒霉的学生，被仔细考查的正是这些注释，而不是文本本身。科森博士（Dr. Corson）曾举过一个例子——我且取柯珀（Cowper）《任务》（*Task*）中那三行诗（第一卷，86–88 行）：
 
 > 于是先是「必需」发明了板凳，
 > 接着「便利」提议了扶手椅，
 > 奢华末了成就了那张尽善尽美的**沙发**。
 
-在这三行诗里，唯一需要哪怕最细微解释的词，就是「尽善尽美的」（accomplish'd）这个词。『可是，』科森博士说，『在我的藏书中，有两种为学生使用而编的《任务》版本，对它没有任何解释，倒是两种版本都交代了「沙发」（sofa）的阿拉伯语词源。其中一种还提问：英语里还有哪些词是从阿拉伯语派生来的。』（「阿布拉卡达布拉」（Abracadabra）便算我的一点小小贡献。）
+在这三行诗里，唯一需要哪怕最细微解释的词，就是「尽善尽美的」（accomplish'd）这个词。「可是，」科森博士说，「在我的藏书中，有两种为学生使用而编的《任务》版本，对它没有任何解释，倒是两种版本都交代了『沙发』（sofa）的阿拉伯语词源。其中一种还提问：英语里还有哪些词是从阿拉伯语派生来的。」（「阿布拉卡达布拉」（Abracadabra）便算我的一点小小贡献。）
 
 ===Original===
 (c) These valiant fighters—having to extol what Europe had, wrongly enough, forgotten to count among valuable things—turned aggressively provincial, parted their beards in the Anglo-Saxon fashion; composed long sentences painfully innocent of any word not derivable from Anglo-Saxon, sentences in which the "impenetrability of matter" became the "un-go-throughsomeness of stuff" (but that may have happened in a parody), and in general comported themselves like the Anglo-Saxons they claimed for their forbears; rightly enough for anything anyone cared, but wrongly enough for the rest of us who had no yearning toward that kinship and went on spelling Alfred with an *A*.

@@ -84,6 +84,7 @@ Mrs. Eigleen was astounded enough not to contradict her. "Perhaps," she said.
 Eepersip descended again and ran off to her safe hiding-place in the lilac-bush. "She is so, so lovely!" she thought. "I want her more and more."
 
 ===Chinese===
+
 接着弗勒里丝看见了那些花。「啊，妈妈，」她叫起来，「是您带给我的吗？」伊格琳太太惊得说不出话。
 
 「咦，不是！」她答道。
@@ -94,7 +95,6 @@ Eepersip descended again and ran off to her safe hiding-place in the lilac-bush.
 
 伊佩西普又下了树，跑回丁香丛里安全的藏身处。「她真是、真是太可爱了！」她想，「我越来越想要她了。」
 
----
 ===Original===
 In a short time little Fleuriss appeared with Mrs. Eigleen. "Fleuriss," said her mother, "you may play here in the garden, but don't go outside it, and don't climb the trees."
 
@@ -173,6 +173,7 @@ Mrs. Eigleen went in, and Fleuriss began to run about and play. Then Eepersip st
 "Oh, how beautiful!" exclaimed the little girl. But when she looked up, Eepersip had vanished.
 
 ===Chinese===
+
 「蜜蜂蜇人，」弗勒里丝说着往后缩，「它们蜇人，蜇得可疼呢，伊佩西普。」
 
 「哦，可蜜蜂爱咱们，所以不蜇咱们，」伊佩西普答道，「它们只蜇那些想害它们的人。咱们不会伤害它们。」
@@ -182,8 +183,6 @@ Mrs. Eigleen went in, and Fleuriss began to run about and play. Then Eepersip st
 「哦，来呀，」伊佩西普说，「来呀，别走开。你妈妈不会介意的；她看见你那么快活，只会高兴。*求你*来吧。」伊佩西普双手伸出，像在恳求，把一环环花圈、一串串浆果撒遍弗勒里丝周身——绯红的、金黄的、霜白的。
 
 「哦，多美呀！」小姑娘叫道。可她一抬头，伊佩西普已经不见了。
-
----
 
 ===Original===
 Suddenly the door opened and Mrs. Eigleen stepped out. Eepersip had darted under the welcome branches of an apple-tree, whose thick blossoms kept her from sight.
@@ -331,11 +330,10 @@ Again they came into a great meadow dotted with flowers. Butterflies with soft w
 But Fleuriss had a stranger one. As Eepersip danced along, it seemed as though her feet barely touched the ground. The flowers and grasses swayed gently beneath her, but they were not crushed. And Fleuriss felt a bit of dread coming into her mind—dread of living and staying with this strange sister. What if she should grow tired of Fleuriss and run off? Suppose she should change into a tree—a leaf—a sprite? But Fleuriss fought with this feeling—because she wanted to live by the ocean, and to do the things that Eepersip had promised.
 
 ===Chinese===
+
 她们又走进一片繁花点点的大草地。软翅的蝴蝶爱抚地轻拂伊佩西普的脸颊。弗勒里丝在花间舞过，在伊佩西普看来，她自己也像一只小蝴蝶了。天空是一种天堂般的深蓝——浓郁深湛的蓝，却又盛满了太阳的全部金色与积雪的全部清凉，闪闪发亮。她能望进它好几英里深，仿佛它忽然比平日离人近了。她伸手向上，几乎看得见自己的指尖就要碰到它。多么奇异的感受！
 
 可弗勒里丝的感受还要更奇特。伊佩西普一路舞着，双脚仿佛只是轻轻点过地面。花与草在她脚下柔柔摇曳，却不见压折。弗勒里丝心里悄悄生出一丝惧意——怕同这位奇异的姐姐一起生活、一起厮守。万一她厌了弗勒里丝，跑掉了呢？万一她变成一棵树——一片叶——一个精灵呢？可弗勒里丝拼命压下这感觉——因为她想住在海边，想做伊佩西普许诺过的那些事。
-
----
 
 ===Original===
 After a while they came to the foot of the great hill. They slept down there, near a tiny lakelet, in the soft grass and among the flowers, with the tinkle, tinkle of a little brook in their ears all night. The next morning they climbed the hill together, and it was very steep and rocky. Fleuriss had to be helped often, and grew tired before she reached the top. But Eepersip lured her on by the promise of seeing the ocean, and they struggled painfully up.
@@ -607,9 +605,10 @@ One cool morning Eepersip went down the lovely hill that she and Fleuriss had fo
 Now this pasture formed a steep hill, and one delicious morning when a soft, warm wind was blowing rather strongly, Eepersip climbed to the top of it. And oh, what a sight met her dark brown eyes! Far and near, far and near rose mountains, mountains, mountains! Stretching away, fold after fold, layer after layer, rose marvellous blue peaks, with the dazzling light of the sun brightening the white granite at some of their tops. Peak after peak rose up around her, lake after lake stretched out in the dim blue distance, with the sun striking them until they were a mass of gold, like great precious stones in that setting of purple mountains. She could make out three or four farmhouses, but no villages. She stood there entranced, watching.
 
 ===Chinese===
+
 一个凉爽的早晨，伊佩西普下了她和弗勒里丝发现的那座可爱的山丘。她一路向下，又朝山丘放牧的一侧走出去。她在这儿盘桓了很久。她生活在尖塔绣线菊金色的香气里；山上原有的野草莓换成了成片成片的蓝莓。而在这片牧场上，她尝到了一种新的吃食——冬绿莓。不错，那叶子她是常吃的，可见到蜡白的浆果却头一遭。这她也尝了，觉得极合口味。她常常躺着，吃上百来颗那种带着林子味道的白浆果。它们几乎同蓝莓一样好。
 
-这片牧场本身构成一座陡山。一个惬意的早晨，温软的风刮得正紧，伊佩西普爬上了它的顶。啊，怎样一幅景象映进她深棕色的眼睛！远远近近，远远近近，耸起的是山，山，山！一褶又一褶、一层又一层地铺展开去，耸起奇妙的蓝色峰峦，耀眼的阳光照亮了其中几座山顶上的白色花岗岩。一座又一座峰在她四周拔起，一片又一片湖在朦胧的蓝色远处铺开，阳光照着它们，把照成了一片金，像紫色群山这方托座上的巨大宝石。她辨认得出三四座农舍，却没有村庄。她站在那儿，出神地望着。
+这片牧场本身构成一座陡山。一个惬意的早晨，温软的风刮得正紧，伊佩西普爬上了它的顶。啊，怎样一幅景象映进她深棕色的眼睛！远远近近，远远近近，耸起的是山，山，山！一褶又一褶、一层又一层地铺展开去，耸起奇妙的蓝色峰峦，耀眼的阳光照亮了其中几座山顶上的白色花岗岩。一座又一座峰在她四周拔起，一片又一片湖在朦胧的蓝色远处铺开，阳光照着它们，把它们照成了一片金，像紫色群山这方托座上的巨大宝石。她辨认得出三四座农舍，却没有村庄。她站在那儿，出神地望着。
 
 ===Original===
 Then down she dashed, through the tall grass sprinkled with buttercups and daisies. It seemed miles, but it also seemed no more than seconds. At last she found herself by the shore of a cobalt lake. It was almost perfectly round, with a group of tiny green islets sprinkled in it like a handful of emerald beads. No house could Eepersip see, for the lake was entirely surrounded with low green-blue hills. The shore was for the most part soft white sand, fine as pepper. With a cry of joy at the discovery of this beautiful little lake Eepersip dashed into it and swam in the cool of those waters from the mountains. And then she saw, playing up and down in the shallow water just off one of those many beaches, a shoal of slim fishes. They were all silver except one or two that were gold, and they had rather bulging red eyes.

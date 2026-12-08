@@ -26,9 +26,10 @@ But let us begin with the first word, "Value"—"The *Value* of Greek and Latin 
 No: the particular meaning I use today is that which artists use when they talk of painting or of music. To see things, near or far, in their true perspective and proportions; to judge them through distance; and fetching them back, to reproduce them in art so proportioned comparatively, so rightly adjusted, that they combine to make a particular and just perspective: that is to give things their true *Values*.
 
 ===Chinese===
+
 II
 
-不过，让我们从第一个词说起：「价值」——「希腊拉丁文在英国文学中的*价值*」。我说的「价值」是什么意思？嗯，我一般是取它「worth」（值当）的意思，却也带着一层特殊的意义，或者说一层特殊的意味。这层特殊的意义，并不是（我猜想）买卖人心里的那一种——他们听得朋友的死讯，便沉入冥想，冥想个不停，直到炉火亮起，于是问道：「某某死时值多少？」或者问得更聪明些而自己不知：「可怜的老某某死时值多少？」或者问得更口语些：「某某『变卖』得几个钱？」也不是从前那些更无私的经济学家所教的那一种——那些先生（恕我直言）从未讨人喜爱，好在也已湮没了一阵子；当年正是他们，给身在底比斯或雅典、懵懂无知的青春时代的我下了定义——年岁一大，我渐渐记不清哪个是哪个，或曾经哪个是哪个——说一物的价值就是它的「购买力」，市场又把购买力译作「价格」。因为——容我借用前两天在一部琉善（Lucian）译本的导论里欣然邂逅的一句话——世上或有种种教育，获利不及商业，却更值得为之付钱；甚且高出付钱之上，非价格所能计量。7
+不过，让我们从第一个词说起：「价值」——「希腊拉丁文在英国文学中的*价值*」。我说的「价值」是什么意思？嗯，我一般是取它「worth」（值当）的意思，却也带着一层特殊的意义，或者说一层特殊的意味。这层特殊的意义，并不是（我猜想）买卖人心里的那一种——他们听得朋友的死讯，便沉入冥想，冥想个不停，直到炉火亮起，于是问道：「某某死时值多少？」或者问得更聪明些而自己不知：「可怜的老某某死时值多少？」或者问得更口语些：「某某『变卖』得几个钱？」也不是从前那些更无私的经济学家所教的那一种——那些先生（恕我直言）从未讨人喜爱，好在也已湮没了一阵子；当年正是他们，给身在底比斯或雅典、懵懂无知的青春时代的我下了定义——年岁一大，我渐渐记不清哪个是哪个，或曾经哪个是哪个——说一物的价值就是它的「购买力」，市场又把购买力译作「价格」。因为——容我借用前两天在一部琉善（Lucian）译本的导论里欣然邂逅的一句话——世上或有种种教育，获利不及商业，却更值得为之付钱；甚且高出付钱之上，非价格所能计量。⁷
 
 不：我今天所用的特殊含义，是艺术家谈论绘画、谈论音乐时的那一种。把事物——无论远近——在其真实的透视与比例之中看出；隔着距离去判断它们；再把它们收回，用这样相对成比例、这样调停得宜的手法在艺术里复现出来，使它们合成一种特定而正确的透视：这才算给了事物它们真正的*价值*。
 
@@ -71,12 +72,13 @@ and you long for the musical gift to follow up and up the delicate degrees of di
 Well in music, in painting, this graduating which gives right proportion and, with proportion, a sense of distance, of atmosphere, is called *Value*. Let us, for a minute or two, assay this particular meaning of Value upon life and literature, and first upon life, or, rather upon one not negligible facet of life.
 
 ===Chinese===
+
 > 那是精灵爱丽儿的啁啾，
 > 你方才听见，它从头顶飞过，
 > 越飞越远，歌喉越见流连，
 > 载我们的绿，去与我们的蓝成婚；
 > 可那究竟是欢歌，还是丧钟，
-> 连他那唱过父亲的歌者自己也不知情；
+> 连创造他的歌者之父自己也不知情；
 > 凡人更没有一个说得上来，
 > 只知道它怎样寒颤着穿透我们；
 > 我们的胸膛成了一枚鸣响的贝壳，
@@ -90,9 +92,10 @@ I suppose that if an ordinary man of my age were asked which has better helped h
 > It would seem to be characteristic of the same mind to appreciate the beauty of ideas in just proportion and harmonious relation to each other, and the absurdity of the same ideas when distorted or brought into incongruous juxtaposition. The exercise of this sense of humour … compels the mind to form a picture to itself, accompanied by pleasurable emotion; and what is this but setting the imagination to work, though in topsy-turvy fashion? Nay, in such a case, imagination plays a double part, since it is only by instantaneous comparison with ideal fitness and proportion that it can grasp at full force the grotesqueness of their contraries.8
 
 ===Chinese===
-我想，倘若有人问一个我这般年纪的寻常人：宗教还是幽默感，哪一个更好地帮他忍受了生活的芒刺？——他若十分诚实，多半会被问住。你们不必我告诉也知道，幽默感最好的部分在于比例感；在于一种经久不渝、随唤随应的习惯：把一切人间事务放在正确的透视里去看，于是这位幸运的持有者一见任何古怪、扭曲、虚张之物，立刻认出那是一株赘疣、一个隆起、一处肿胀——字面意义上正是一个 *humour*（体液；古人兼指脾性与身上的肿凸）；而喜剧之神塔利亚（Thalia）的职能，正如你们可以在梅瑞狄斯（Meredith）的《论喜剧》（Essay on Comedy）里读到的，恰恰就是来刺破这些 humour。梅瑞狄斯那篇论文我且只提一笔，这里却要引一位老教师的话：
 
-> 似乎是同一种心灵的特质：它既能赏识种种观念在恰如其分的比例中、在彼此和谐的关系里的美，也能赏识这同一些观念遭到扭曲、或被安放在不和谐的并置之中时的荒诞。这种幽默感的运用……迫使心灵为自己构出一幅图景，并伴着愉悦的情感；这除了是叫想象力开工——纵然是颠三倒四地开工——又是什么？不仅如此，在这种情形里，想象力还一身兼二职：唯有拿它同理想的合宜与比例作刹那间的比较，它才能全力把握住其反面的怪诞。8
+我想，倘若有人问一个我这般年纪的寻常人：宗教还是幽默感，哪一个更好地帮他忍受了生活的芒刺？——他若十分诚实，多半会被问住。你们不必我告诉也知道，幽默感最好的部分在于比例感；在于一种经久不渝、随唤随应的习惯：把一切人间事务放在正确的透视里去看，于是这位幸运的持有者一见任何古怪、扭曲、虚张之物，立刻认出那是一株赘疣、一个隆起、一处肿胀——字面意义上正是一个 *humour*（体液；古人兼指脾性与身上的肿凸）；而喜剧之神塔利亚（Thalia）的职能，正如你们可以在梅瑞狄斯（Meredith）的《论喜剧》（Essay on Comedy）里读到的，恰恰就是来刺破这些体液肿凸。梅瑞狄斯那篇论文我且只提一笔，这里却要引一位老教师的话：
+
+> 似乎是同一种心灵的特质：它既能赏识种种观念在恰如其分的比例中、在彼此和谐的关系里的美，也能赏识这同一些观念遭到扭曲、或被安放在不和谐的并置之中时的荒诞。这种幽默感的运用……迫使心灵为自己构出一幅图景，并伴着愉悦的情感；这除了是叫想象力开工——纵然是颠三倒四地开工——又是什么？不仅如此，在这种情形里，想象力还一身兼二职：唯有拿它同理想的合宜与比例作刹那间的比较，它才能全力把握住其反面的怪诞。⁸
 
 ===Original===
 Let us play with an example for one moment. A child sees such an excrescence, such an offence upon proportion, in an immoderately long nose. He is apt to call attention to it on the visage of a visitor: it intrigues him in Perrault's "Prince Charming" and many a fairy tale: it amuses him in Lear's *Book of Nonsense*:
@@ -274,11 +277,12 @@ Let me read you a second passage; of *written* prose:
 > Laodameia died; Helen died; Leda, the beloved of Jupiter, went before. It is better to repose in the earth betimes than to sit up late; better, than to cling pertinaciously to what we feel crumbling under us, and to protract an inevitable fall. We may enjoy the present while we are insensible of infirmity and decay: but the present, like a note in music, is nothing but as it appertains to what is past and what is to come. There are no fields of amaranth on this aide of the grave; there are no voices, O Rhodopè! that are not soon mute, however tuneful; there is no name, with whatever emphasis of passionate love repeated, of which the echo is not faint at last.9
 
 ===Chinese===
+
 你们尽可以批评查塔姆的风格过于有意识地模仿西塞罗。可曾发明过哪一种议会风格，能传达更庄严的情感之重？「厚底靴气」？——是的：可这是一个人的风格。「矫饰」？——是的，却是宏大手笔中的矫饰。「自觉」？——是的，可自觉的是什么？自觉到一位伟人欠自己、也欠他所面对的集会的那份尊严。他把那个集会设想为「不列颠元老院」；他既这样设想，也就把这崇高的设想传递了过去。勋爵们感到自己是以元老的身份在聆听；因为唯有对元老院才该这样说话，唯有不止是一个寻常集会的元老院，才配受这样一番话。
 
 让我再读给你们第二段文字；一段*笔之于书*的散文：
 
-> 拉俄达弥亚（Laodameia）死了；海伦死了；勒达——朱庇特所爱的人——先她们而去。及早安息于泥土之中，胜过迟迟不卧；胜过死死攀住我们感到正在脚底下碎裂的东西，把一场不可避免的坠落拖延下去。趁我们尚未觉出衰颓与朽坏，尽可以享受现在；可是现在，像音乐里的一个音符，唯有连着已逝者与将来者，才算得数。坟墓这一边没有不死草的田野；没有不会很快喑哑的声音，哦，罗多珀（Rhodopè）！任它多么动听；没有这样一个名字——纵然以热烈爱情所能有的全部重音反复念诵——它的回声到末了不再微弱。9
+> 拉俄达弥亚（Laodameia）死了；海伦死了；勒达——朱庇特所爱的人——先她们而去。及早安息于泥土之中，胜过迟迟不卧；胜过死死攀住我们感到正在脚底下碎裂的东西，把一场不可避免的坠落拖延下去。趁我们尚未觉出衰颓与朽坏，尽可以享受现在；可是现在，像音乐里的一个音符，唯有连着已逝者与将来者，才算得数。坟墓这一边没有不死草的田野；没有不会很快喑哑的声音，哦，罗多珀（Rhodopè）！任它多么动听；没有这样一个名字——纵然以热烈爱情所能有的全部重音反复念诵——它的回声到末了不再微弱。⁹
 
 ===Original===
 Latin—all Latin—down to its exquisite falling close! And I say to you, Gentlemen, that passages such as these deserve what Joubert claimed of national monuments, *Ce sont les crampons qui unissent une génération à une autre. Conservez ce qu'ont vu vos pères*, "These are the clamps that knit one generation to another. Cherish those things on which your fathers' eyes have looked."

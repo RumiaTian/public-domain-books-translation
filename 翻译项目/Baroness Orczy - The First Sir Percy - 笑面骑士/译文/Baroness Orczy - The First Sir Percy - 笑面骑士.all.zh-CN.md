@@ -50,7 +50,8 @@ Then he veered his mount right round and started to go back down hill again—st
 Then he shook his head dolefully; the time had gone by for cursing—praying would have been more useful, had he known how to set about it—for in truth he had lost his way upon this arid waste, and the only prospect before him was that of spending the night in the saddle, vainly trying by persistent movement to keep the frost out of his limbs.
 
 ===Chinese===
-骑马人那双锐利的眼睛，搜刮着四周的黑暗。他那冻得发麻的嘴唇，不时迸出几声狠话，透着不耐或焦躁；他还不假思索地拿马刺狠狠磕马的软肋，于是人马之间免不了爆发一场激烈而持久的较量，闹到那匹瑟瑟发抖的牲口重新比较安静下来为止，咒骂与相互斥责糟蹋了不少工夫。
+
+骑马人那双锐利的眼睛，搜寻着四周的黑暗。他那冻得发麻的嘴唇，不时迸出几声狠话，透着不耐或焦躁；他还不假思索地拿马刺狠狠磕马的软肋，于是人马之间免不了爆发一场激烈而持久的较量，闹到那匹瑟瑟发抖的牲口重新比较安静下来为止，咒骂与相互斥责糟蹋了不少工夫。
 
 不多时，骑马人在坡顶猛地勒住马，左右张望了一番，又咬牙切齿地骂了几声「该死」（dondersteen）、「见鬼」（verdommt）。
 
@@ -93,9 +94,10 @@ On a winter’s night such as this, the mill looked peculiarly weird and ghostli
 There were two small windows close under the roof on the south side of the building, and a large, narrow one midway up the same side. The disposal of these windows, taken in conjunction with the door down below, was so quaint that, viewed from a certain angle, they looked for all the world like the eyes, nose, and pursed-up mouth of a gargantuan, grinning face.
 
 ===Chinese===
+
 说实在的，在文明国度里，再想不出比这位受困的旅人眼下所处更荒僻的角落了。纵是白天，地平线也仿佛无边无际，既望不见塔楼，也望不见城镇与农舍。到了夜里，寂静更是绝对，想象力便会凭空变出种种离奇、根本不可能有的声响——比如地球呼啸着掠过太空的声音，或是千万里格之外连绵不绝的鼓声与万千脚步的踏响。
 
-然而说来奇怪，很久很久以前，在风车初兴的远古年代，曾有位隐士磨坊主——他准是位货真价实的隐士——在费吕韦的最高点建起了这样一座磨坊，位置紧挨着两条道路的交汇处：一条从阿默斯福特和巴讷费尔德向东而来，另一条从阿塞尔往南而去，离两条路各约四分之一里格。那座风车为何偏偏建在那里，远离任何想磨谷子的农夫庄户人家；那位隐士磨坊主又是何许人，在成群的野鹅独占它作聚会之所以前住在里面——这些都说无从考证了。
+然而说来奇怪，很久很久以前，在风车初兴的远古年代，曾有位隐士磨坊主——他准是位货真价实的隐士——在费吕韦的最高点建起了这样一座磨坊，位置紧挨着两条道路的交汇处：一条从阿默斯福特和巴讷费尔德向东而来，另一条从阿塞尔往南而去，离两条路各约四分之一里格。那座风车为何偏偏建在那里，远离任何想磨谷子的农夫庄户人家；那位隐士磨坊主又是何许人，在成群的野鹅独占它作聚会之所以前住在里面——这些都无从考证了。
 
 如今它已片瓦无存；在这部信史即将讲述的那些事变过去一年之后，它也同样没留下任何痕迹——个中缘故，读者很快自会明白。可在公元 1624 年，它就矗立在那里：就在那个三月的寒夜，一名孤独的骑手在费吕韦迷了路，其后果非同小可——不仅关乎他自身，还关乎一位大人物——尼德兰联省共和国（the United Provinces）执政（Stadtholder）、拿骚亲王莫里斯（Maurice, Prince of Nassau），或许还关乎这个饱经忧患的国家整个未来的历史。
 
@@ -113,9 +115,10 @@ The mill was disused and uninhabited, had been for many years—a quarter of a c
 More ponderous, too, than ghoulish footsteps were the sounds of slow pacing up and down the floor of the millhouse, and of two voices, now raised to loud argument, now sunk to a mere cautious whisper.
 
 ===Chinese===
+
 如今，若有外乡人路过海尔德兰，向当地人打听，费吕韦荒原上那座磨坊（molen）还在不在干活、有没有人住，他准会得到这样的回答：那磨坊里可能住着的，只有地精和妖怪；那里就算还磨谷子，也只能是为了给魔鬼的晚餐烤面包。
 
-磨坊早已废弃无人，荒了许多年——恐怕有四分之一个世纪，或者更久——海尔德兰和乌得勒支的父老，个个都会言之凿凿地这样断言。然而就在 1624 年 3 月这个难忘的夜晚，费吕韦荒原上这座孤零零的古老公磨坊周围，却分明有人气——活人的气。从某些角度看去，木结构的缝隙里清晰地漏出细细的光线；房前屋后隐隐有人声与走动声；饱经风霜的壁板吱嘎作响，木料在某种比风更实在的压力下呻吟。不但如此，底下悬空平台的遮蔽处还拴着两匹马。马都备着鞍，笼头上挂着料袋，耆甲上搭着毯子；依我看，这一切迹象都明明白白地说明：这一回，磨坊里住的可不是虚无缥缈的鬼魂，而是有血有肉的活人。
+磨坊早已废弃无人，荒了许多年——恐怕有四分之一个世纪，或者更久——海尔德兰和乌得勒支的父老，个个都会言之凿凿地这样断言。然而就在 1624 年 3 月这个难忘的夜晚，费吕韦荒原上这座孤零零的古老磨坊周围，却分明有人气——活人的气。从某些角度看去，木结构的缝隙里清晰地漏出细细的光线；房前屋后隐隐有人声与走动声；饱经风霜的壁板吱嘎作响，木料在某种比风更实在的压力下呻吟。不但如此，底下悬空平台的遮蔽处还拴着两匹马。马都备着鞍，笼头上挂着料袋，耆甲上搭着毯子；依我看，这一切迹象都明明白白地说明：这一回，磨坊里住的可不是虚无缥缈的鬼魂，而是有血有肉的活人。
 
 而且，磨坊屋里传来缓缓踱步的声响，还有两个说话的声音，忽而高声争执，忽而又低下去，成了小心翼翼的耳语——这也比恶鬼的脚步声要沉实得多。
 
@@ -670,6 +673,7 @@ At sound of his friend’s voice, Stoutenburg dropped his arm. He turned on his 
 This paroxysm of uncontrolled fury did not, however, last longer than a moment or two; the next instant the lord of Stoutenburg, outwardly calm and cynical as before had resumed his haughty questionings, looked the awestruck philosopher up and down; and he, somewhat scared by the danger which he only appeared to have escaped through the timely intervention of the other gentleman, was marvelling indeed if he had better not take to his heels at once and run, and trust his safety and his life to the inhospitable wild, rather than in the company of this irascible noble lord.
 
 ===Chinese===
+
 「婚礼？」斯托滕贝格失声问道；在毕达哥拉斯看来，老爷那张枯槁的脸霎时泛出一种近乎死尸的青灰。「谁的婚礼，家伙？」他又较为平静地问。
 
 「就是我朋友第欧根尼的婚礼，回老爷的话，娶的是贝雷斯坦家的小姐（jongejuffrouw），他——」
@@ -678,7 +682,7 @@ This paroxysm of uncontrolled fury did not, however, last longer than a moment o
 
 一听见朋友的声音，斯托滕贝格便垂下了手臂。他倏地转过身去——无疑是羞于让这个外来的下人，看见自己那张被怒火扭歪的脸。
 
-不过，这场失控的狂怒只延续了一两瞬；转眼间，斯托滕贝格勋爵已恢复了先前外表的冷静与讥诮，重新摆出傲慢的盘问架势，把那吓呆了的哲人上上下下打量了一番；而哲人呢，方才那场灾祸，全亏另一位老爷及时出手才像是躲了过去，他心里实在捉摸：是不是干脆当场撒腿就跑，把身家性命托付给这片不肯留人的荒野更好，也强似留在这位暴脾气的贵老爷身边。
+不过，这场失控的狂怒只延续了一两瞬；转眼间，斯托滕贝格勋爵已恢复了先前外表的冷静与讥诮，重新摆出傲慢的盘问架势，把那吓呆了的哲人上上下下打量了一番；而哲人呢，方才那场灾祸，全亏另一位老爷及时出手才像是躲了过去，他心里实在琢磨：是不是干脆当场撒腿就跑，把身家性命托付给这片不肯留人的荒野更好，也强似留在这位暴脾气的贵老爷身边。
 
 ===Original===
 I think, if fact, that he would have fled the very next moment, but that my lord with one word kept him rooted to the spot.
@@ -982,7 +986,7 @@ Stoutenburg watched them until the mist-laden distance had completely hidden the
 
 ## II The Double Wedding / II 双重婚礼
 
-### I / 一
+### I / I
 
 ===Original===
 It was one of those days when earth and heaven alike appear to smile. A day almost warm, certainly genial; for the wind had dropped, the sky was of a vivid blue, and the sun had a genuine feeling of warmth in its kiss. From the overhanging eaves the snow dropped down in soft, moist lumps, stained by the thaw, and the quay, where a goodly crowd had collected, was quickly transformed under foot into a sea of mud.
@@ -1004,7 +1008,8 @@ Mynheer Beresteyn had come to his house in Amersfoort, of which city he was chie
 However, all such dark thoughts must be put away for the day. This is a festive occasion for Amersfoort, when every anxiety for the fate of the poor fatherland—ever threatened and ever sore-pressed—must be laid to rest. Let the brides and bridegrooms see naught but merry faces—happy auguries of the auspicious days to come.
 
 ===Chinese===
-贝雷斯坦老爷（Mynheer Beresteyn）回到了他在阿默斯福特（Amersfoort）的宅邸——他是这座城的最高市政长官——回来操办这场双重婚礼。这样的大事当然要当作节日来庆贺。贝雷斯坦市长做事向来不惜工本，他的好客必然铺张。圣玛丽亚教堂（St. Maria Kerk）门前早已散过施舍、发过赏钱；一群乞丐，或真穷困、或残疾、或染病、或纯粹贪心，一大清早就聚在那里。到场的人必定有所获。此外还有得瞧的：新娘新郎和迎亲的亲友们；执政（Stadtholder）殿下本人就更是一道奇景。近来他不常出门，因为身体已大不如前。他老了许多，多数时候神色阴郁、一脸病容。还有过种种凶险的流言。寡居的大公夫人伊莎贝拉（Archduchess Isabella）——法兰德斯与布拉班特的女主人——恨他，因为他使尼德兰联省共和国免受了西班牙的奴役。而在西班牙，毒杀与秘密行刺的伎俩，其精熟程度，不亚于当年波吉亚家族时代的意大利。
+
+贝雷斯坦老爷（Mynheer Beresteyn）回到了他在阿默斯福特（Amersfoort）的宅邸——他是这座城的最高市政长官——回来操办这场双重婚礼。这样的大事当然要当作节日来庆贺。贝雷斯坦市长做事向来不惜工本，他的好客必然铺张。圣玛丽亚教堂（St. Maria Kerk）门前早已散过施舍、发过赏钱；一群乞丐，或真穷困、或残疾、或染病、或纯粹贪心，一大清早就聚在那里。到场的人必定有所获。此外还有得瞧的：新娘新郎和迎亲的亲友们；执政（Stadtholder）殿下本人就更是一道奇景。近来他不常出门，因为身体已大不如前。他老了许多，多数时候神色阴郁、一脸病容。还有过种种凶险的流言。寡居的大公夫人伊莎贝拉（Archduchess Isabella）——法兰德斯与布拉班特的女主人——恨他，因为他使尼德兰联省共和国免受了西班牙的奴役。而在西班牙，毒杀与秘密行刺的伎俩，其精熟程度，不亚于当年博尔吉亚家族时代的意大利。
 
 话说回来，这一天总得把这些阴暗的念头统统撇开。对阿默斯福特来说，这是个喜庆的日子，对可怜的祖国——那永远受威胁、永远受逼迫的祖国——的一切忧惧，都必须暂且搁下。且让新郎新娘只看见一张张笑脸——那是来日大吉的美妙预兆。
 
@@ -1014,9 +1019,10 @@ Here they come—the entire wedding party—walking down the narrow streets from
 Small wonder then that the Stadtholder, wearied and sick, the shadow of his former self, was no longer sure of a wholehearted welcome when he showed himself abroad. Nor had the people forgiven him the judicial murder of Olden Barneveldt—the trusted councillor in the past, afterwards the bitter opponent of his master’s ambitions—or his severity towards Barneveldt’s sons. His relentless severity toward those who offended him, his reckless ambition and stern disciplinarianism, had made him an object of terror rather than of affection. Nevertheless, he still stood for the upholder of the liberties of the United Provinces, the finest captain of his age, who by his endurance, his military skill, and his unswerving patriotism, kept his country’s frontiers free from the incursions of the most powerful armies of the time. He still stood as the man who had swept the sacred soil of the Netherlands free from Spanish foes and Spanish tyranny, who had amplified and consolidated the work of his father and firmly established the independence of the Republic. Because of what he had done in the past, men like Mynheer Beresteyn and those of his kind still looked upon him with grave respect, as the chosen of God, the prophet sent to them from Heaven to keep the horrors of a new Spanish invasion away from their land.
 
 ===Chinese===
+
 他们来了——迎亲的全体人马——从码头沿着窄街向圣玛丽亚教堂走去。人人都步行，执政也不例外。他以高大的身量和华贵的衣着格外醒目：绣花紧身上衣、开缝衣袖、无价的蕾丝。他的脸瘦削憔悴，但军人气概分毫未失，那双眼睛也依然保有鹰隼般的锐光。前一天下午，他从扎营的乌得勒支（Utrecht）过来，屈尊光临贝雷斯坦老爷府上歇宿。说定了他在典礼之后的筵席一散便返回乌得勒支，而这一天，他显然也在奋力一搏，想挣脱无休止的征战压在心头的焦虑。的确，大公夫人伊莎贝拉并不满足于她父亲西班牙国王腓力（King Philip of Spain）绝对让与她的比利时最富庶的省份——法兰德斯（Flanders）、布拉班特（Brabant）与埃诺（the Hainault），此刻还在竭力把联省中的某几省重新逼回西班牙的统治之下。
 
-无怪乎执政——这位疲惫、多病、昔日雄风的影子——外出露面时，已不敢指望处处受到衷心的欢迎了。民众也没有原谅他对老奥尔德巴内费尔特（Olden Barneveldt）的司法谋杀——此人昔日是他信赖的重臣，后来却成了他主君野心的死对头——也没有原谅他对奥尔德巴内费尔特诸子的严酷。他对开罪他的人冷酷无情，他那鲁莽的野心和严酷的纪律，使人畏之甚于爱之。尽管如此，他仍旧是联省自由的守护者，他那时代最杰出的统帅，凭着坚韧、军事才能和不移的爱国心，使国家的边疆免受当世最强大军队的蹂躏。他仍旧是那个人：把尼德兰的神圣国土从西班牙敌人和西班牙暴政下涤荡干净的人，光大并巩固了父亲的事业、奠定了共和国独立的人。正因他往日的功业，贝雷斯坦老爷这样的人物，这一类人，仍旧带着庄重的敬意看待他，视他为上帝的选民、从天国派来的先知，替他们把新一场西班牙入侵的恐怖挡在国门之外。
+无怪乎执政——这位疲惫、多病、昔日雄风的影子——外出露面时，已不敢指望处处受到衷心的欢迎了。民众也没有原谅他对老奥尔登巴内费尔特（Olden Barneveldt）的司法谋杀——此人昔日是他信赖的重臣，后来却成了他主君野心的死对头——也没有原谅他对奥尔登巴内费尔特诸子的严酷。他对开罪他的人冷酷无情，他那鲁莽的野心和严酷的纪律，使人畏之甚于爱之。尽管如此，他仍旧是联省自由的守护者，他那时代最杰出的统帅，凭着坚韧、军事才能和不移的爱国心，使国家的边疆免受当世最强大军队的蹂躏。他仍旧是那个人：把尼德兰的神圣国土从西班牙敌人和西班牙暴政下涤荡干净的人，光大并巩固了父亲的事业、奠定了共和国独立的人。正因他往日的功业，贝雷斯坦老爷这样的人物，这一类人，仍旧带着庄重的敬意看待他，视他为上帝的选民、从天国派来的先知，替他们把新一场西班牙入侵的恐怖挡在国门之外。
 
 ===Original===
 And when Maurice of Nassau came to a small city like Amersfoort, as he had done today, he was received with veneration, if not with the old cheers and acclamations. His arbitrary temper was momentarily forgotten, his restless ambition condoned, in the joy of beholding the man who had fought for them, never spared himself until he had won for them all those civil and religious liberties which they prized above all the treasures of the earth.
@@ -1029,7 +1035,7 @@ All heads, then, were bowed in respectful silence as he walked by, with the brid
 于是，当他由两位新娘一左一右陪着走过时，人人都在恭敬的静默中俯首为礼。但人群里爱慕的目光、打趣和低声的道贺与问候，却是留给贝雷斯坦老爷和他一家的。
 
 
-### II / 二
+### II / II
 
 ===Original===
 Two brides, and both comely! Jongejuffrouw Katharina van den Poele, the only child of the wealthy shipowner, member of the Dutch East India Company, a solid burgher both physically and financially, and one of the props of his country’s overseas commerce. His daughter, in rich brocade, with stiff stomacher that vainly strove to compress her ample proportions, splashed through the mud on her high pattens beside the Stadtholder, her heavily be-ringed hands clinging to the folds of her gown, so as to save them from being soiled. Stolid and complacent, she heard with a satisfied smile the many compliments that rose from out the crowd on her dazzling complexion, her smoothly brushed hair and magnificent jewelry. The fair Katharina beamed with good-nature and looked the picture of happiness, despite the fact that her bridegroom, who walked immediately behind her, appeared somewhat moody, considering the occasion.
@@ -1086,7 +1092,7 @@ Ay, Jongejuffrouw Beresteyn’s stranger bridegroom had fought in France and in 
 是啊，贝雷斯坦小姐的异乡新郎在法国、在法兰德斯、在格罗宁根（Groningen）和布拉班特都打过仗，据说不久前还冒着性命之险救过执政一命。关于他，还有许多窃窃私语的传说，一时讲也讲不完；这时，人群正沿着码头、沿着科尔特运河街（Korte Gracht）一路张着嘴，直望到圣玛丽亚教堂门前。
 
 
-### III / 三
+### III / III
 
 ===Original===
 Indeed, Mynheer Beresteyn had not done things by halves. He had chosen that the happy double event should take place at the old house at Amersfoort, where his children had been born, and where he had spent the few happy years of his married life, rather than at Haarlem, which was his business and official residence. He wished, for the occasion, to be just a happy father rather than the distinguished functionary, the head of the Guild of Armourers, one of the most important burghers of the Province, and second only in the council chamber to the Stadtholder.
@@ -1094,9 +1100,10 @@ Indeed, Mynheer Beresteyn had not done things by halves. He had chosen that the 
 The religious ceremony was over by noon. It was now mid-afternoon, and the wedding guests had assembled in the stately home on the quay for a gargantuan feast. The Stadtholder sat at a magnificently decked-out table at the far end of the panelled room, on a raised dais surmounted by a canopy of Flemish tapestry, all specially erected for the occasion. Around this privileged board sat the wedding party; Mynheer Beresteyn, grave and sedate, a man who had seen much of life, had suffered a great deal, and even now scarcely dared to give his sense of joy full play. He gazed from time to time on his daughter with something of anxiety as well as of pride. Then the worthy shipowner, member of the Dutch East India Company, and *mejuroffluw*, his wife—the father and mother of Nicolaes Beresteyn’s bride, pompous and fleshy, and with an air of prosperous complacence about their persons which contrasted strangely with Mynheer Beresteyn’s anxious earnestness. Finally, the two bridal couples, of whom more anon.
 
 ===Chinese===
+
 的确，贝雷斯坦老爷做事从不半途而废。他选定让这桩双重喜事在阿默斯福特的老宅举办——他的儿女都在那里出生，他也曾在那里度过婚后寥寥几载的幸福时光——而不是在他经商和任职的驻地哈勒姆。逢此盛事，他只愿做一个幸福的父亲，而不是那位显赫的官员、甲胄匠行会的首脑、全省最重要的市民之一、议事厅里仅次于执政的人物。
 
-宗教仪式在正午前已经礼成。此刻已是午后三点来钟，贺客们聚在码头边的华堂里，共赴一场盛大无比的筵席。执政坐在镶板厅堂深处一张装点得富丽堂皇的餐桌旁，位置在高台上，头顶覆着法兰德斯挂毯的华盖，一切都是特为此搭设的。这张殊荣的餐桌四周坐着婚宴的主人们：贝雷斯坦老爷，庄重沉静，一个阅尽世事、饱经忧患的人，即便此刻也不敢放任自己的喜悦尽情奔涌。他不时望着女儿，目光里几分焦灼，几分自豪。再就是那位可敬的船主、荷兰东印度公司的股东，还有他的 *mejuroffluw*——用他们的话说，他的太太——尼古拉斯·贝雷斯坦那位新娘的爹娘，一副趾高气扬、脑满肠肥的模样，通身是志得意满的富态，与贝雷斯坦老爷忧心忡忡的恳切形成奇特的对照。最后是两对新婚夫妇，容后再表。
+宗教仪式在正午前已经礼成。此刻已是午后三点来钟，贺客们聚在码头边的华堂里，共赴一场盛大无比的筵席。执政坐在镶板厅堂深处一张装点得富丽堂皇的餐桌旁，位置在高台上，头顶覆着法兰德斯挂毯的华盖，一切都是特为此搭设的。这张殊荣的餐桌四周坐着婚宴的主人们：贝雷斯坦老爷，庄重沉静，一个阅尽世事、饱经忧患的人，即便此刻也不敢放任自己的喜悦尽情奔涌。他不时望着女儿，目光里几分焦灼，几分自豪。再就是那位可敬的船主、荷兰东印度公司的股东，还有他的太太（荷兰语称 *mejuroffluw*）——尼古拉斯·贝雷斯坦那位新娘的爹娘，一副趾高气扬、脑满肠肥的模样，通身是志得意满的富态，与贝雷斯坦老爷忧心忡忡的恳切形成奇特的对照。最后是两对新婚夫妇，容后再表。
 
 ===Original===
 In the body of the nobly proportioned banqueting-hall, a vast concourse of guests had assembled around two huge tables, which were decked out with costly linen and plate, and literally groaned under the succulent dishes which serving-men repeatedly placed there for the delectation of the merry party. Roast capons and geese, fish from the Rhyn and from the sea, pasties made up of oysters and quails, and, above all, a constant supply of delicious Rhine or Spanish wines, according as the guests desired light or heady liquor.
@@ -1351,7 +1358,7 @@ But the next word died in his throat. He jumped to his feet.
 「执政！」他失声道。「他晕过去了。」
 
 
-### IV / 四
+### IV / IV
 
 ===Original===
 Indeed, there was quite a commotion now in the window recess, where Prince Maurice had remained all this while by the open casement, inhaling the fresh, keen air. The English physician stood beside him, and Mynheer Beresteyn was gazing with anxious eyes on the master to whom, in spite of all, he had remained so splendidly loyal. The dizziness had apparently come on quite suddenly, while the Stadtholder was acknowledging the acclamations of the crowd who had seen and cheered him. He tottered and would have fallen but for the physician’s supporting arm.
@@ -1462,7 +1469,7 @@ Everyone rose, and a rousing cheer went echoing round the room. It was heard and
 「拿骚的莫里斯！」钟声这样鸣响。「拿骚与自由！」
 
 
-### V / 五
+### V / V
 
 ===Original===
 But after this manifestation of joy and enthusiasm, comparative silence fell upon the wedding assembly. None but those who had partaken over freely of Mynheer Beresteyn’s good cheer could fail to see that the Stadtholder felt ill, and only kept up a semblance of gaiety by a mighty effort of his iron will. Thereafter, conversation became subdued. People talked in whispers, an atmosphere of constraint born of anxiety reigned there where lighthearted gaiety had a while ago held undisputed sway. The host himself did his best to revive the temper of his guests. Serving-men and maids were ordered to go around more briskly with the wine. One or two of the younger men hazarded the traditional jokes which usually obtained at wedding feasts; but those who laughed did so shamefacedly. It seemed as if a vague terror held erstwhile chattering tongues in check.
@@ -1587,7 +1594,7 @@ He spoke quite simply and with an undercurrent of genuine sympathy in his tone, 
 「也许，殿下，」军人轻快地答道；「可今晚轮不到我头上。」
 
 
-### VI / 六
+### VI / VI
 
 ===Original===
 More than one chronicler of the time hath averred that Maurice of Nassau had in truth a soft corner in his heart for the man who had saved him from the bomb prepared by the Lord of Stoutenburg, and would yield to the “Laughing Cavalier” when others, less privileged, were made to feel the weight of his arbitrary temper. Be that as it may, he certainly on this occasion was as good as his word. Wearied with all these endless ceremonials, he was no doubt glad enough to take his departure, and anon he gave the signal for a general breaking up of the party by rising, and, in a loud voice, thanking Mynheer Beresteyn for his lavish hospitality.
@@ -1708,7 +1715,7 @@ He bowed his head to receive the father’s blessing. The crowd cheered again; s
 他低下头，领受父亲的祝福。人群再次欢呼；萨克布号和维奥尔琴奏起一支轻快的曲子。沿码头一线，宅子的每一扇窗口都有热切的面孔探出来，凝望这流动的奇观。贝雷斯坦老爷宅邸的门口，执政伫立观望。这一刻，他仿佛好些了，亮堂了，更像从前的他。迎亲的其余人等还在大厅里，但贺客们都回到了宴会厅，隔着敞开的窗户，看得见外面的一切。
 
 
-### VII / 七
+### VII / VII
 
 ===Original===
 Then it was that suddenly a curious spectacle presented itself to view. It was, in truth, so curious an one that those of the crowd who were in the rear withdrew their consideration from the romantic scene before them in order to concentrate it on those two strange-looking cavaliers who had just emerged from under the Koppel-port, and were slowly forging their way through the throng.
@@ -1740,7 +1747,8 @@ In truth, it was small wonder that the aspect of these two cavaliers caused such
 Behind him on a pillion rode—or rather clung—his companion, a short man as rotund as the other was lean, with round face which no doubt had once been of a healthy ruddy tint, but was now streaked and blotched with pallor. He, too, wore a sugar-loaf hat, but it had slid down to the back of his head, and was held in place by a piece of black tape, which he had in his mouth like a horse has its bit. He was holding on very tightly with his short, fat arms to his companion’s body, and his feet were tied together with thick cord beneath the horse’s belly. His doublet and hose were smeared with mud and stained with blood, and altogether he presented a pitiable spectacle, more especially when he rolled his small, beady eyes and looked with a scared expression on the hilarious apprentices who were dancing and screaming around him.
 
 ===Chinese===
-说真的，这两个骑士的模样惹得众人这样疯狂地乐，倒也不足为怪——这当口，人们的笑点本来就低。其中一个瘦得像根门柱，高高地骑在马上，两条长腿裹在高统皮靴里。一顶尖尖的糖锥高帽摇摇欲坠地扣在头上，那张斧劈似的瘦脸——鹰钩高鼻，尖尖的下巴没刮——冻得发青。
+
+说真的，这两个骑士的模样惹得众人这样疯狂地乐，倒也不足为怪——这当口，人们的笑点本来就低。其中一个瘦得像根门柱，高高地骑在马上，两条长腿裹在高筒皮靴里。一顶尖尖的糖锥高帽摇摇欲坠地扣在头上，那张斧劈似的瘦脸——鹰钩高鼻，尖尖的下巴没刮——冻得发青。
 
 他身后的鞍后垫上坐着——不如说是扒着——他的同伴：一个矮个子，同前者的瘦一样圆滚，圆脸上想必原是健康的红润，如今却苍白得一道一道、一块一块。他也戴着一顶糖锥帽，可它已经滑到了后脑勺上，靠一根黑带子系住；带子咬在他嘴里，活像马衔着嚼子。他用两条又短又胖的胳膊，死死搂住同伴的身子，双脚用粗绳捆着，绳从马肚子底下穿过。他的紧身上衣和裤子溅满泥浆、血迹斑斑，那副样子实在可怜，尤其是当他转动那双小圆眼睛、惊惶地望着围着他又跳又叫的欢闹学徒的时候。
 
@@ -1780,7 +1788,7 @@ And Diogenes gave that quick impatient sigh which was so characteristic of him, 
 
 ## III The Great Interruption / III 盛大的中断
 
-### I / 一
+### I / I
 
 ===Original===
 The next moment Diogenes was down on the quay, in time to help Socrates to lift his brother philosopher off the pillion.
@@ -1840,7 +1848,7 @@ And when Nicolaes, trying to insist, followed his father up the stairs to the ve
 
 等到尼古拉斯不肯罢休，一路跟着父亲走上楼梯、直到议事厅门槛时，老爷毫不客气、斩钉截铁地当面把门关上了。
 
-### II / 二
+### II / II
 
 ===Original===
 Up in the guest-chamber, Diogenes was watching over his sick friend. The first moment that he was alone with his two old compeers, he had turned to Socrates and queried anxiously:
@@ -1886,7 +1894,7 @@ He turned away from the window, and tiptoed out of the room. The groans of the s
 
 他从窗前转过身，蹑手蹑脚地出了房间。病人的呻吟、医生四平八稳的动作、苏格拉底的鼾声，都磨得他心烦。他轻轻带上门，顺着面前那条贯穿整座宅子的走廊大步走去。来回踱了一两趟。走动走动让他好受了些，他也乐得清静。宅子里还是满满一厅喧哗的人群；他听得见楼下谈话的嗡嗡声往上升。有一回，他从走廊雕花的栏杆上探头往大厅里窥望：亲王的卫队还在那儿，还有两三名侍从武官。他们在铺着石板的地面上走动时，马刺的叮当声一路响上楼来。
 
-### III / 三
+### III / III
 
 ===Original===
 When Diogenes resumed his pacing up and down, he suddenly became aware of the soft and distant sound of a woman’s voice, singing to the accompaniment of a quaint-toned virginal. He paused and listened. The voice was Gilda’s, and the sentimental ditty which she sang had just that melancholy strain in it which is to be found in the songs of all nations that are foredoomed to suffer and to fight. Chiding himself for a fool, Diogenes, nevertheless, felt for a moment or two quite unable to move. It seemed as if Gilda’s song﻿—he could not catch the words﻿—was tearing at his heart even whilst it reduced him to a state of silent ecstasy. Much against his will he felt the hot tears welling to his eyes. With his wonted impatience he swept them away with the back of his hand.
@@ -1920,11 +1928,12 @@ For a moment or two he rested his head against her cool white hands.
 “To think,” he murmured, with a sigh of infinite longing, “that we might be halfway to Rotterdam by now! But I could not leave my old Pythagoras till I knew that he was in no danger.”
 
 ===Chinese===
+
 「嘘——嘘——嘘！」她压低声音说。「你不出声，他们就不会知道你在这儿。」
 
 她朝屋子那头指了指，那里一幅厚重的挂毯显然遮着另一道门。
 
-「执政就在那里面，」她天真地补充道，「同父亲、范登普勒老爷，还有好些位庄严的老爷们在一起。卡特耶正在楼下哪个角落里，窝在范登普勒家小姐（mejuffrouw）怀里哭鼻子、发怨言呢。我就坐到维金纳琴前，把门敞开着，好让你听见我唱歌；我想你只要听见了，就一定会来。我一个人怪冷清的，」她坦率地补了一句，「就等你来。」
+「执政就在那里面，」她天真地补充道，「同父亲、范登普勒老爷，还有好些位庄严的老爷们在一起。卡特耶正在楼下哪个角落里，窝在范登普勒太太（mejuffrouw）怀里哭鼻子、发怨言呢。我就坐到维金纳琴前，把门敞开着，好让你听见我唱歌；我想你只要听见了，就一定会来。我一个人怪冷清的，」她坦率地补了一句，「就等你来。」
 
 说实话，这番话足以叫一个被爱情冲昏了头的人再昏上一万倍。而第欧根尼正爱得如痴如狂——爱得连他自己都从没想到自己竟能爱到这个地步。他悄悄解下那柄一动就磕在地板上叮当作响的剑，小心翼翼、无声无息地把它搁进屋角。然后他蹑手蹑脚地走到维金纳琴旁，跪在他爱人的身边。
 
@@ -2024,7 +2033,7 @@ But she no longer felt the desire to sing. The happiness which filled her entire
 
 可她再没有心思唱歌了。充盈她整个灵魂的那份幸福太圆满了，圆满得连歌都容纳不下。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 One of the equerries had awhile ago found his way to the guest-chamber where the sick man was lying, and had informed Diogenes that the Stadtholder was now ready to start on his way, but desired his presence that he might take his leave. Then it was that Diogenes sent an urgent message to his Highness, entreating him to remain but a little while longer. The sick man was better, would soon wake out of a refreshing sleep. Diogenes would then question him. Poor old Pythagoras had something to say, something that the Stadtholder himself must hear. Of this Diogenes was absolutely convinced.
@@ -2202,7 +2211,7 @@ Outside on the landing he paused. Then, with a characteristic, impulsive gesture
 
 「诗人亲王，当然是他！」他低声自语。「弗朗西斯·博尔吉亚（Francis Borgia），他那些臭名昭著的祖上地地道道的孝子贤孙！毒药！还是一味慢性的毒药！哦，这群卑鄙的刺客！求上帝保佑，这消息来得还不算太晚！」他又满心热切地补了一句。
 
-### V / 五
+### V / V
 
 ===Original===
 A quarter of an hour later the Stadtholder was in possession of all the facts as they had been revealed to Diogenes by his comrade in arms.
@@ -2466,7 +2475,7 @@ Diogenes nodded in assent. The most terrible moment of this terrible hour was ye
 
 第欧根尼点头应了。这难堪时辰里最难堪的一刻还没有来——吉尔达既已亲手促成他的决断，此刻正等着最后那一吻。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 She was, in truth, waiting for him, submissive and composed. What she had done, when she with her own act had mutely bidden him to go, that she did not regret. She had done it not so much perhaps from a sense of duty or of patriotism, but rather because she knew that this course was the only one that he would never rue.
@@ -2510,7 +2519,7 @@ For a second or two he rested his head against those soft white palms, fragrant 
 
 ## IV Adder’s Fork / IV 蝰蛇之叉
 
-### I / 一
+### I / I
 
 ===Original===
 Nicolaes Beresteyn accompanied his brother-in-law during the first part of the journey. He had insisted on this, despite Diogenes’ preference for solitude. There was not much comradeship lost between the two men. Though the events of that memorable New Years Day, distant less than three months, were ostensibly consigned to oblivion, nevertheless, the bitter humiliation which Nicolaes had suffered at the hands of the then nameless soldier of fortune still rankled in his heart. Since then so many things had come to light which, to an impartial observer, more than explained Gilda Beresteyn’s love for the stranger, and Mynheer her father’s acquiescence in an union based on respect for so brave a man.
@@ -2583,7 +2592,7 @@ Thus Socrates was left grumbling, and anon Diogenes, accompanied by Nicolaes Ber
 就这样，苏格拉底被撇在一边咕咕哝哝；不多时，第欧根尼便由尼古拉斯·贝雷斯坦作伴，踏上了行程。
 
 
-### II / 二
+### II / II
 
 ===Original===
 At first the two men spoke little. The air was still cold and very humid, and the thaw was persisting. The horses stepped out briskly on the soft, sandy earth.
@@ -2666,7 +2675,7 @@ They had brought their horses to a halt about a quarter of a league outside Barn
 「有路没路，我心里都有数」——方才面对尼古拉斯的告诫，他曾这样漫不经心地夸下口。此刻，他半刻也不迟疑，朝对方抛下最后一句简短的道别，两脚轻轻一磕马刺，不多时，便化作茫茫无际的荒原上的一个小黑点了。
 
 
-### III / 三
+### III / III
 
 ===Original===
 It was close on midnight when, weary, saddle-sore, his boots covered in half-melted snow, Mynheer Nicolaes Beresteyn demanded admittance into his native city.
@@ -2922,7 +2931,7 @@ Then she raised her left hand, round the third finger of which glittered a plain
 
 ## V A Race for Life / V 生死竞逐
 
-### I / 一
+### I / I
 
 ===Original===
 As for Diogenes, he reached Zutphen in the small hours of the morning, and after a few hours’ rest pushed on to Vorden at dawn. He himself would have deprecated any suggestion of making of this journey across the Veluwe a romantic adventure. The upland, under its covering of snow, held neither terrors nor secrets for him. The wind, the stars, an unerring instinct and sound knowledge of the scarce visible tracks, guided him across the arid waste. A real child of the open, he had less difficulty in finding his way across such a Godforsaken wild than he would through the intricate streets of a city.
@@ -2946,14 +2955,14 @@ Thanks to that faithful hypertrophied loon, the ambitious designs of the Archduc
 These were pleasing thoughts for the man on whose speed and resource these important plans depended. All that he chafed against was the imperative slowness of his progress, as the mist enveloped him more closely the nearer he got to the river. But withal it protected him, too, hid him mayhap from the prying eyes of vedettes on the watch. Already, judging by certain landmarks that met him on the way, Brummen was half a league behind him on his right, Hengles far away on the left, and Dieren not more than another league on ahead. For the last quarter of an hour he had heard from time to time the heavy booming sound, akin to the reverberation of distant cannonade, which came from the breaking and cracking of the ice as it drifted downstream. He put his horse to slow trot, as he pried through the mist for the first indication of a shortcut he knew of, which would take him to the river bank in less than half an hour.
 
 ===Chinese===
+
 可是这位孤身赶路的人，此刻哪有心思看风景。他巴不得天能更晴朗些，因为即便是他锐利的眼睛，也看不透那堵密不透风的雾墙后面正发生着什么。倘若毕达哥拉斯（Pythagoras）的耳朵没有听错，德·贝格（De Berg）就在那里，离此不远，只等时机一到便渡艾瑟尔河。
 
-多亏那个忠心耿耿、高大得过分的活宝，大公夫人（the Archduchess）的勃勃图谋如今仍有可能被挫败。德·贝格的大军还在艾瑟尔河右岸，只要马凯如他允诺的那样在正午开拔，敌军渡河便会困难重重，说不定根本无法得逞。
+多亏那个忠心耿耿、肥硕得过分的活宝，大公夫人（the Archduchess）的勃勃图谋如今仍有可能被挫败。德·贝格的大军还在艾瑟尔河右岸，只要马凯如他允诺的那样在正午开拔，敌军渡河便会困难重重，说不定根本无法得逞。
 
 这些念头令他心怀喜悦——这几桩重大的计划，全系于他的脚程与急智。他唯一焦躁的，是不得已的迟缓：越近河边，雾气把他裹得越紧。但这雾也在护着他，兴许还把他掩了起来，躲过守望哨探窥伺的眼睛。从沿途遇见的几处地标判断，布吕门（Brummen）已在他右后方半里格，亨格尔斯（Hengles）远在左手边，迪伦则就在前方不出一里格处。这一刻钟来，他不时听见一种沉重的隆隆声，宛如远处炮轰的回响——那是浮冰顺流漂下时迸裂碎开的声响。他放缓马步，徐徐小跑，一面透过雾气细察，搜寻他熟知的那条近道的第一丝迹象——走那条道，不出半个钟头就能把他带到河岸。
 
-
-### II / 二
+### II / II
 
 ===Original===
 The next moment he had spied the narrow track and set his horse to follow it; when suddenly, out of the mist, there came a loud report, and Diogenes heard the whistle of a bullet close to his ear. It almost grazed his shoulder. Without an instant’s pause, without turning to look whence had come this unexpected greeting, he set spurs to his horse and galloped at breakneck speed toward the river. Over fields and ditches; no thought of prudence now, only of speed! Mud and water flew out in all directions under the horse’s frantic gallopade, the plucky beast sinking at times almost to his knees in the marshy ground. A few minutes later—five, perhaps—Diogenes heard the sound of many hoofs behind him, obviously in pursuit. He turned to look this time, and through the mist vaguely discerned some three or four cavaliers, who were distant from him then less than two hundred yards. So far, so good! The Ijssel was close by now, and if, when he reached the banks, he turned off in the direction of the stream, he could easily reach the ford on this side of Brummen and get across—on foot, if need be, if his horse proved an obstacle to rapid progress.
@@ -2984,7 +2993,7 @@ The ford now lay well behind him. The waters of the Ijssel, tossed for awhile up
 渡口这时已远远落在他身后。艾瑟尔河的水在浅滩上翻腾过一阵，流到这里愈发湍急。巨大的冰块在起伏的河面上随波漂浮，顺流奔大海而去。追兵中打头的那名骑兵，此刻已在他身后不足五十码；不止一颗子弹从这逃亡的骑手身边呼啸而过——一颗穿透了他的帽子，一颗擦过他的大腿，却没有一颗伤得他重。眼看与猎物间的距离越缩越短，追兵们相互呼应的呐喊已转为得胜的欢呼——就在这时，第欧根尼猛地一拽缰绳，一头扎进了河里。
 
 
-### III / 三
+### III / III
 
 ===Original===
 The Ijssel at this point is close on a quarter of a mile wide, her current is no longer sluggish, whilst the drifting ice-blocks constitute a peril which had to be boldly faced. But the mist, which hung thickly over the river, was the daring adventurer’s most faithful ally.
@@ -3008,7 +3017,7 @@ The bullet whizzed through the mist. Diogenes’ horse, hit through the neck, pl
 
 ## VI A Nest of Scorpions / VI 蝎巢
 
-### I / 一
+### I / I
 
 ===Original===
 
@@ -3017,7 +3026,6 @@ Of the extraordinary events which threatened to make March 21, 1624, one of the 
 The one thing, however, which neither he nor Van Aitzema have made quite clear is the motive which prompted the Stadtholder to go to Amersfoort in person. He had quite a number of knights and gentlemen around him whom he could have fully trusted to take even so portentous a message and such explicit orders as he desired to send. De Voocht, indeed, suggests that it was Nicolaes Beresteyn who persuaded him, urging the obstinacy of his father, the burgomaster, and of the burghers of the city, who had steadily opposed the Stadtholder’s wishes when he﻿—Nicolaes﻿—had been sent to convey them.
 
 ===Chinese===
-
 1624 年 3 月 21 日，险些成为尼德兰历史上最重大的日子之一；关于那场惊人事变，详尽的记载流传无多。大体事实，主要得自范·艾特泽马（Van Aitzema）那部卷帙繁重、巨细靡遗的《国家事务》（*Saken v. Staet*）；至于德·福赫特（De Voocht），他本是贝雷斯坦家的朋友，而且据我看来，当那场可怕的灾祸如此吉星高照、又如此神秘莫测地消弭于无形之际，他就在阿默斯福特（Amersfoort）的那座宅子里。
 
 然而有一层，无论他还是范·艾特泽马，都交代得不甚分明：执政（the Stadtholder）当日究竟为何要亲赴阿默斯福特。他麾下尽有骑士缙绅可托——纵是这般凶险重大的讯息、这般明白详尽的军令，也尽可放心交他们传递。倒是德·福赫特提出一种说法：是尼古拉斯·贝雷斯坦（Nicolaes Beresteyn）劝动了执政——他力陈父亲市长大人、以及满城市民如何固执，他奉命传谕之时，这些人如何一味违拗执政的意思。
@@ -3031,7 +3039,6 @@ It was but natural that, when the Stadtholder desired to send orders to Amersfoo
 That the matter was one of supreme importance it were impossible to doubt. Maurice of Nassau would not lightly have left his camp at Utrecht that day. The forces of the Archduchess Isabella, who, under the leadership of De Berg and of Isembourg, were threatening Gelderland from two sides, had succeeded on the one part in crossing the Ijssel. His own army was threatened by that of Spinola from the south. On the other hand, the messenger whom he had sent across the Veluwe to urge Marquet and De Keysere to concentrate inside Arnheim and Nijmegen had not yet returned. Nevertheless, he chose, by this suddenly planned excursion to Amersfoort, to expose his valuable person to serious danger; a fact which subsequent events proved only too conclusively.
 
 ===Chinese===
-
 婚后不过两三天，尼古拉斯·贝雷斯坦便投到乌得勒支（Utrecht）大营，侍奉他的君上去了。同呆板的卡特耶（Kaatje）卿卿我我地厮守，他早已腻烦；好在职责所在，他尽可以留在营中，不必流连于年轻妻子的裙带边。
 
 执政要向阿默斯福特传令，循例假手尼古拉斯，原是顺理成章。可就在那一天——也就是 3 月 20 日——年轻人回营复命，赌咒说那些命令无人遵行；那自然不是心怀贰志，不过是顽固罢了。市政诸公，素来自负于自身的身价、自负于他们为共同大业作出的牺牲，一涉及自家城池的公务，便往往犟得九牛拉不回。可话说回来，有人违逆他的意志，向来最能撩起执政那专断的性子，直烧成一股无名怒火。奥尔登巴内费尔特（Olden Barneveldt）便已在断头台上为他的桀骜付出了代价。是以我毫不怀疑，那天傍晚尼古拉斯从阿默斯福特回营呈上禀报时，纵然是贝雷斯坦老爷（Mynheer Beresteyn）这般深受倚重的参议，身家性命也曾一度悬于一线。
@@ -3049,7 +3056,6 @@ Nicolaes Beresteyn shrugged his shoulders. “The Stadtholder will explain,” w
 He appeared impatient and consequential, made them all feel that he could say more if he cared. He had been kept out of the prince’s councils while he was under the paternal room, but now he had gained a place in the camp which had always been his by right. These solemn burghers﻿—important enough within the purlieus of their own city﻿—had become insignificant, mere civilians, now that the fate of the country rested upon those who were young enough to bear arms.
 
 ===Chinese===
-
 次日拂晓，尼古拉斯·贝雷斯坦被派回城，知会市长执政驾临，并严令不得走漏半点风声。上峰只许他透露这一件事。然而经不住父亲和其他人紧紧盘问，他总算承认：从埃德（Ede）逃出来的难民，已然逃到了大营。
 
 从埃德来的难民？这是什么话？大公夫人的大军明明还隔着许多里格，埃德怎么会出现难民？
@@ -3067,14 +3073,13 @@ Her indifference toward him galled his sense of importance, and he wished her to
 As for her father and his friends, they had apparently decided to possess their souls in patience. There was, indeed, nothing to do but to wait the Stadtholder’s arrival, and in the meanwhile to try and hold those fears in check which had been aroused by the ominous words, “Fugitives from Ede.”
 
 ===Chinese===
-
 尼古拉斯想引妹妹的目光与自己相接。
 
-她对弟弟的冷淡，刺痛了他那颗自视甚高的心；他要让她知道，那晚他说的话，他既不后悔，也不羞愧。不多时，他终于逼得她抬眼与他对视，便朝她投去饱含讥诮挑衅的一瞥。时至今日，她始终没向父亲吐露半个字；此刻尼古拉斯分明是在激她开口。然而他的冷嘲热讽，撼不动她对心上人那份至高无上的信任。他此番横穿费吕韦之行确乎罩着一层谜，这一点她已无从怀疑；可她在这上头的忧惧，只系于他自身可能遭遇的凶险。
+她对哥哥的冷淡，刺痛了他那颗自视甚高的心；他要让她知道，那晚他说的话，他既不后悔，也不羞愧。不多时，他终于逼得她抬眼与他对视，便朝她投去饱含讥诮挑衅的一瞥。时至今日，她始终没向父亲吐露半个字；此刻尼古拉斯分明是在激她开口。然而他的冷嘲热讽，撼不动她对心上人那份至高无上的信任。他此番横穿费吕韦之行确乎罩着一层谜，这一点她已无从怀疑；可她在这上头的忧惧，只系于他自身可能遭遇的凶险。
 
 至于父亲和他的朋友们，看样子已打定主意安之若素了。的确，除了坐等执政驾到，别无他事可为；只好暂且按捺住心头那份恐惧——那是由「埃德来的难民」这句不祥之言撩起来的。
 
-### II / 二
+### II / II
 
 ===Original===
 
@@ -3083,7 +3088,6 @@ The Stadtholder arrived in the course of the morning. Mynheer Beresteyn did not 
 It looked vast and deserted at this early hour of a winter’s morning. Nothing of the animation, the riotous gaiety of that day, less that a week ago, seemed to linger in its sombre, panelled walls. The dais upon which the brides and bridegrooms and the wedding party had sat, and which had crowned so brilliant a spectacle, had been removed, and the magnificent gold and silver plate, the fine linens and priceless crystals been carefully stowed away. Serving-men and sweepers were busy airing and dusting the room when the door was thrown open, and His Highness came in, ushered in by his host. They fled at sight of these great gentlemen, like so many rabbits into carefully hidden burrows.
 
 ===Chinese===
-
 执政在上午到了。贝雷斯坦老爷没有在门阶上迎候——倘若这是次公开拜访，他原该如此。眼下这样，繁忙码头上来往的行人，对那位在市长宅邸外翻身下马、衣着素朴的骑士，至多投去匆匆一瞥。多半是营里送信来的吧，他们想。这几日，尼古拉斯老爷来回乌得勒支已跑了好几趟。市长在大厅里恭候这位尊贵的客人；他的姿态、他脸上的神情，无一不满含着急切的探问。执政对贝雷斯坦老爷、他家人和亲友们的迎候只草草致意，便迈开步子，径直走进宴会厅。
 
 冬日清晨的这个时辰，厅堂显得空旷而冷落。不到一周之前那一天的欢腾喧闹，似乎在那幽暗的木镶板墙壁间再寻不见半点余温。新娘新郎和贺喜亲友们坐过的高台——那场盛景的冠冕——已经拆去；华贵的金银器皿、细麻织品和无价的水晶，也都仔细收贮起来。仆役和打扫的杂役正忙着给厅堂通风掸尘，门忽然敞开，殿下由主人引入。一见这些大人物，他们便一哄而散，活像一群兔子，钻进各自隐蔽的洞穴里去了。
@@ -3101,7 +3105,6 @@ The Stadtholder went up to the long centre table and faced Mynheer Beresteyn and
 “The armies of the Archduchess crossed the Ijssel three days ago,” Maurice of Nassau broke in impatiently. “Since then they have overrun Gelderland and occupied Ede, putting that city to fire and sword.”
 
 ===Chinese===
-
 执政走到长条主桌前，面对贝雷斯坦老爷和随他进来的众人——他的家人，还有五六位市民，都是这小城里的头面人物。谁都看得出，殿下对他们个个憋着一腔怒火。「好啊，老爷，」他劈头便说，语气里的愠怒昭然可闻，又特意冲着市长去，「你倒觉得，公然违抗我的军令是合适的。」
 
 「殿下！」贝雷斯坦老爷抗声分辩。
@@ -3125,7 +3128,6 @@ The prince nodded.
 “Think you,” he retorted, “that I would have ordered the evacuation of the town had there not been imperative necessity for such a course? Now, you may pray God that your wilful disobedience hath not placed your city in jeopardy.”
 
 ===Chinese===
-
 众人喉头齐齐发出一声倒抽冷气般的声响，一声惊怖与创痛的喘息眼看要夺口而出。但立刻便压了下去；殿下说话时，人人屏息听到末了。即便此刻他停了下来，也无人做声。所有的目光都垂向地面，各自出神。这整个儿是一场晴天霹雳。埃德一向显得那么安全、那么僻远。一座小城，除了一条通向须德海（the Zuyder Zee）的水路，哪儿也通不到，端端正正坐落在尼德兰联省共和国（the United Provinces）的腹心。大公夫人的将帅们竟敢冒险深入到这般境地——踏进一个对他们举国同仇敌忾的国度，连最卑微的农夫，都宁肯往每一口井、每一条溪里投毒，也不肯教敌人蹂躏乡土——究竟所图何来？
 
 然而这些人——是的，连女人们也算上——见得太多、受苦太多；刀山火海，在他们眼前早已是司空见惯的祸殃；叹息哀号能宽解心头重负的年月，对他们来说早就过去了。他们学会了默默承受上帝之手降下的每一次新的打击，同时抱着战斗到底的决心——必要的话，再一次战斗到死——为了他们的自由、他们的权利、他们子孙的福祉。接下去，抢先从执政嘴边把话接了过去的，果然是贝雷斯坦老爷。
@@ -3149,7 +3151,6 @@ The prince nodded.
 “You are not in a position to defend yourselves, and I cannot detach any of my troops to come to your assistance if you are attacked. Therefore, my orders were: ‘Evacuate the town.’ You, mynheer burgomaster, must issue your proclamation at once. Let everyone go who can, taking women and children with them. Those who remain do so at their risk. Some of you can go north to Amsterdam, others west to Utrecht. Let De Berg find an empty shell when he comes.”
 
 ===Chinese===
-
 「命令昨天才到我们手里，」一位市民辩道。「而且——」
 
 「昨天到的命令，昨天就该遵办，」执政粗暴地打断。「那样也省得我跋涉这一趟险途——如今这乡野里，早布满了西班牙大军的探子和哨骑。」
@@ -3160,7 +3161,7 @@ The prince nodded.
 
 「你们没有自守之力；一旦遇袭，我也抽不出一兵一卒前来救援。所以我的命令是：『疏散全城。』你，市长老爷，必须立刻颁布公告。能走的都走，带上妻儿老小。留下来的，后果自负。你们有的可以北上去阿姆斯特丹（Amsterdam），有的西去乌得勒支。让德·贝格来的时候，只捞着一座空壳。」
 
-### III / 三
+### III / III
 
 ===Original===
 
@@ -3173,7 +3174,6 @@ Anxious eyes searched the Stadtholder’s drawn, moody face; more than one mind 
 Ah, that subtle, insidious disease had indeed done its work! What mysterious poison was it that had shaken this great man’s nerve, made him gloomy and fretful, weakened that indomitable will which had once made the tyrant of Madrid quake for the future of his kingdom?
 
 ===Chinese===
-
 唯有那些曾在大敌当前时忍痛抛家舍业的人，才能约略体会这道冷峻无情的命令，对这些市民意味着什么——他们大半是一家之主，在饱经半个多世纪的可怕困厄之后，几年前才着手重整家国：重续中断的百工、商务与辉煌的艺术，重振那份与生俱来的财富与国力——而这份天赋之权，曾被一个褊狭猜忌的暴君恣意夺去。
 
 如今，这意味着再一次搁下纺锤织机、车床凿子或书本，去挎上那险些在鞘中生锈的佩剑，戴上钢铁的头盔。意味着撇下妇人任其哭泣，撇下孩童任其失怙。
@@ -3193,7 +3193,6 @@ Ah, that subtle, insidious disease had indeed done its work! What mysterious poi
 “Our messenger,” the prince broke in curtly, “failed to deliver our messages. Marquet is *not* on his way to Arnheim, and De Keysere was still at Wageningen when the first fugitives from Ede ran terror-stricken into our camp.”
 
 ===Chinese===
-
 「德·贝格未必敢——」一位市民怯生生地试探道。
 
 「也未必敢，」殿下答道。「若是那样，过几天你们大家再各自回家，或许还算安稳。但从埃德逃出来的人里，有几个说德·贝格打算分出一支兵马，携之直扑须德海；其余的人马则交给别人，去同从克莱沃（Kleve）开上来的伊森堡会师，借他之力先取奈梅亨，再取阿纳姆。」
@@ -3215,7 +3214,6 @@ The words were scarce out of his mouth when the sound of a low, quickly suppress
 She looked brave and determined, without a trace of self-consciousness, even though the rigid education meted out to girls in these times forbade their raising a voice in the councils of their lords. But in this case she had been voicing what was in more than one mind, and when she looked around her with a kind of timid defiance, she only encountered kindly glances.
 
 ===Chinese===
-
 话音未落，围在殿下身边那一小群人的后头，响起一声低低的、旋即被捂住的惊呼。听见的寥寥无几，更无人猜到它来自何处。唯有贝雷斯坦老爷霍然回身，撞见女儿一双定定的眼睛直望着自己。他几乎不着痕迹地递了个眼色，把她唤到跟前；她从人丛中挤到他身旁，把冰凉的小手滑进父亲紧握的掌心。有父亲在侧壮胆，那句已涌上不止一人唇边的抗辩，终于由吉尔达（Gilda）说了出来。
 
 「不可能，殿下！」她斩钉截铁地说。
@@ -3235,7 +3233,6 @@ Ofttimes had she stood between his childish peccadillos and his father’s wrath
 As in a dream, she listened to the Stadtholder’s words. The whole situation appeared unreal﻿—impossible.
 
 ===Chinese===
-
 父亲温存地握了握她的手，以示鼓励。执政本人也显得和蔼宽容。唯独她哥哥的目光叫人无法忍受——那目光里浸满讥诮，还搅着几分怨毒。这么说，尼古拉斯恨她？一念及此，一阵令人作呕的恐怖便灌满了可怜姑娘的心魂。克拉斯（Klaas），她的小弟弟，她一向又疼又护的弟弟——虽说他还年长于她。
 
 从前他闯了孩子气的小祸，多少次都是她挡在中间，替他挨下父亲的雷霆之怒。可如今——她连与他对视一眼都受不住了。她知道他得意，知道他正为自己的得意志得意满，尽管他不可能不明白，她已被伤到了肺腑。他的警告还在她耳边嗡嗡作响——那句警告，如今果然应验成了谶语：「送给马凯的军令，到那位将军手里时已经太迟了！」
@@ -3255,7 +3252,6 @@ She turned away with a bitter sigh, all the more resolutely suppressed as her br
 Gilda, heavyhearted, took the opportunity of slipping unseen out of the room.
 
 ===Chinese===
-
 「你为丈夫辩护，」亲王正说着，「足见你的贤德，小姐。但眼下不是讲感情的时候，是讲事实的时候，而正视事实是我们的本分。我们曾把全部指望押在马凯的配合上；可就因为几封信未能送达目的地，阿纳姆和奈梅亨此刻已陷于危境。追究误事的缘由，我们没有这份闲工夫；当务之急，是立即设法保全此地的子民。」
 
 吉尔达只得沉默。说到底，在旁人看来，这件事要紧之处，无非是信使延误，连累阿纳姆与奈梅亨陷入险境。至于她为心上人肝肠寸断的焦虑，又有谁放在心上？
@@ -3266,7 +3262,7 @@ Gilda, heavyhearted, took the opportunity of slipping unseen out of the room.
 
 吉尔达心事沉沉，趁人不备，悄悄溜出了房间。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 
@@ -3277,7 +3273,6 @@ Gilda wandered into one of the attic chambers and threw open the narrow casement
 The girl felt inexpressibly alone, weighted with that sense of forlornness from which only the young are wont to suffer. With the years there comes a more complete self-sufficiency, a greater desire for solitude. Gregariousness is essentially the attribute of youth. And Gilda had no one in whom she could confide. Her father, in truth, had been all to her that a mother might have been; but just now the girl was pining for one of her own sex, for someone who would not be busy with many things, with politics and wars and dissensions, but whose breast would be warm and soft to pillow a head that was weary.
 
 ===Chinese===
-
 是什么驱使她一路奔上房子的顶层，像一只中箭的鸟儿寻觅栖巢，她自己说不上来。世上有种东西叫本能，而本能会依照心底最迫切的需要，幻化出千百种形态。此刻，吉尔达最迫切的需要，是看一眼她的心上人。且不说他此时带着危城的消息归来干系何等重大，她渴望见到他，渴望感到他的手臂环着自己，渴望在他爱意的暖阳、在他那永不缺席的笑容里，焐热自己饥渴已久的心魂。正是这份渴望，把她驱上了屋脊尖顶下的阁楼间；因为阁楼上开着小小的老虎窗，视野开阔，城墙外、埃姆河（the Eem）外远远的乡野，尽收眼底。
 
 吉尔达信步走进一间阁楼，推开临着屋后的窄窗。她倚着窗框，眺过河面，望向河对岸雾气弥漫的远方。凛冽潮润的空气让她精神一爽——那空气里带着海水的咸味，还潜藏着一丝春的气息。连日笼罩乡野的海雾，依旧织成一袭浓密的白纱，把城墙外的一切生灵都裹在里面，也给这座小城平添一种奇异的孤绝之感，仿佛世界就在城墙那一侧到了尽头。吉尔达伫立之处，高踞于一片屋顶山墙之林的上空，望得见如画的城防工事、气象巍峨的城门和角楼，还有横跨这一侧埃姆河水面的圣约里斯门（the Joris Poort）与新门（the Nieuwpoort）。极目右手远处是乌得勒支；左手是巴讷费尔德（Barneveld），再往外，便铺展开那片干旱的高地——它冷酷的胸怀里，锁着她丈夫命运的谜底。
@@ -3293,7 +3288,6 @@ Even as she gazed, wide-eyed and tearful, the bell of St. Maria began to toll. 
 Gilda watched this gathering, could see the narrow streets waxing dark with moving forms. She saw the casements thrown open one by one, heads and shoulders filling the dark squares of the window frames. And down below, the arrival of the town-crier, with his halberd and his bell, a crowd of diminutive ant-like forms pressed round his heels. A grey picture, yet all alive with movement, like unto one over which an impatient artist has hastily passed an obliterating brush; the outlines blurred, the colours dull and hazy in the humid atmosphere. It all seemed so dreamlike, so remote. Only a week ago life had appeared so exquisitely gay and so easy! An ardent lover, a happy future, home, adventure! Everything was tumbling out fulsomely from the Cornucopia of Fate. And now all the tragedy represented by those running people below; the enemy at the gates; the abandoned homes; the devastated city; crying children and starving women﻿—a whole herd of fugitives wandering over the desolate marshland, seeking shelters in cities already overfilled, asking for food where so little was to be had.
 
 ===Chinese===
-
 泪水在吉尔达眼里聚拢，顺着面颊簌簌落下，她也浑然不觉。她只觉得，仿佛时时刻刻都会看见一名骑手朝她飞驰而来，仿佛时时刻刻都会听见那串欢畅的笑声响彻沼泽地的这一头。可她望见的，唯有这座睡意沉沉的小城，在眼前铺展出去，直到仿佛消融进雾的怀抱；纵横交错的窄巷，鸦趾式的山墙，老虎窗和雕花的撑托；还有高出一头的，圣玛丽亚与圣约里斯的塔楼，塔下那古趣盎然的市场上人影攒动，一个个小得像蚂蚁，忙忙叨叨。
 
 就在她泪眼婆娑、凝神眺望的当口，圣玛丽亚的钟敲响了。缓慢而单调的钟声回荡着，本身就透着一股不祥。从高处望去，吉尔达看见那些人形的蚂蚁稍稍停了片刻的营生。单看他们的姿态、看一个个身影的聚散，全城的生活仿佛被钉住了一般，处处透出惶惶然的恐怖。过了一两分钟，市镇传令官的铃铛发出尖利的脆响，汇入那沉沉的钟声；人们开始从四面八方朝市场奔去。
@@ -3309,14 +3303,13 @@ Soon the city appeared weltering in confusion. The town-crier continued to ply h
 Gilda, up at the attic casement, could almost guess by the attitude, the gestures of the scared human ants, just how unsteady had become their mental balance. It was all so unexpected, and there was nothing that anyone could do to help in this terrible emergency. The Stadtholder was going back to camp. He had declared that he could not help. Threatened from every side, he could not spare his forces to come to the aid of so small a place as Amersfoort. And he﻿—the stranger with the happy smile and the gay, inconsequent temper﻿—who had been sent across the Veluwe to obtain succour﻿—had failed to return. There was no garrison at Amersfoort, so there was nothing for it but to flee.
 
 ===Chinese===
-
 这太残酷了！哦，残酷得骇人！而目睹孩童们围着传令官蹦跳嬉闹，拽他的紧身上衣耍笑，或是想偷他的铃铛，更是叫人心酸。市场上的人群已经挤得水泄不通，侧巷里还是不断有人奔出来。圣玛丽亚教堂（St. Maria Kerk）的石阶被攒动的人群染成了黑色；吉尔达心头更痛地想起，短短五天之前，还是这一群人，聚在这里过节，向她和她的英俊恋人欢呼，祝愿她在往后无穷的岁月里幸福兴旺。
 
 不多时，全城便如开了锅一般乱作一团。传令官不停地摇铃，宣读市长下令颁布的公告。他一路宣读下去，好教每个市民挨个听全；这时人流便不再朝着同一个方向涌了。听过的人匆匆赶回家去，同家人商议，或是安排尽快动身，或是盘算如何熬过敌军入境这可怕的另一条路。其余的人三三两两聚在市场上、街角边，各按各的性子，有议论的，有哀叹的，不时停下来问问朋友：作何打算？对这可怕的时局有何高见？
 
 吉尔达在阁楼窗前，几乎能从那些受惊的人蚁的姿态和手势里，猜出他们的心神已经乱到了什么地步。这一切来得这样猝不及防，而在这场可怕的急难里，谁也帮不上谁的忙。执政就要回营去了。他已声明爱莫能助。四面楚歌之下，他腾不出兵力来救援阿默斯福特这样一座小城。而他——那个笑容可掬、性子开朗洒脱的外乡人——那个奉命横穿费吕韦去搬救兵的人——至今没有回来。阿默斯福特没有驻军，那么除了逃，再无第二条路。
 
-### V / 五
+### V / V
 
 ===Original===
 
@@ -3325,7 +3318,6 @@ At what precise moment Gilda became aware of the solitary rider galloping *tête
 It was then half an hour before noon. The city by this time was in the throes of a complete upheaval. The noise in the streets had become incessant and deafening. Church bells tolling, town-criers bawling, the clang of the halberds of the city guards mingling with the rattle of cartwheels upon the cobblestones, with the tramping of hundreds of feet and stamping of innumerable horses’ hoofs. The air was resonant with shrieks and cries, with the grating and jarring of metal, with peal of bells and the hubbub of a throng on the move. Gilda, when she reached the foot of the stairs, found herself facing the wide-open doorway, and through it saw the quay alive with people running, with horses and driven cattle, with crowds scrambling into the boats down below, with carts and dogs and children and barrows piled up with furniture and luggage hastily tied together.
 
 ===Chinese===
-
 吉尔达究竟在哪一刻望见那名独行的骑手埋着头（*tête baissée*）朝城里疾驰而来，已经无从说起了。他从雾里现出身形，打乌得勒支方向而来；哨兵在圣约里斯门喝问之前好久，吉尔达就望见他了。想来他的通行文书一应俱全，因为他毫无阻梗地便被放了进来。一看到这情形，吉尔达便离开瞭望的位置，奔过阁楼间，一溜烟下了楼梯。从圣约里斯门到市长宅邸的正门，不过短短一段路；她多想抢在第一个人前头去迎他啊。
 
 这时离正午还有半个钟头。全城已陷入一场天翻地覆的动荡。街上的声响连成一片，震耳欲聋。教堂的钟声、传令官的吆喝、城防军长戟的铿锵，混着车轮碾过鹅卵石路的辚辚、成百双脚的奔踏和数不清的马蹄的擂动。空气里回荡着尖叫和呼号、金属的刮擦与撞击、隆隆的钟声和人潮涌动的鼎沸。吉尔达下到楼梯脚下，正对着敞开的大门；门外，码头上万象奔涌：奔跑的人群，马匹和被驱赶的牲口，挤上小船的人堆，还有大车、狗、孩子，以及堆满家具行李、草草捆扎的手推车。
@@ -3337,7 +3329,6 @@ The confusion bewildered her. Determined not to allow futile terror to overmaste
 How that solitary rider whom she had spied in the distance would succeed in forging his way through the dense mass of surging humanity, she could not imagine; and yet through all the turmoil, the din, the terror she was more conscious of his nearness than of any other sensation. The longing to see him was, in a certain sort of way, appeased. She knew that he lived and that time alone stood between her present and past longing and the bliss of nestling once more in his arms.
 
 ===Chinese===
-
 这片混乱把她弄懵了。她打定主意，决不让无谓的恐怖压倒自己；可她仍从整个身心深处，感到一场大祸正在逼近。她无法走近门口，因为人群正朝石阶上蜂拥而来；父亲的家丁们手持粗棍大棒，费尽九牛二虎之力，才拦住那些格外胆大或格外惊惶的人，不教他们冲进宅子里来。
 
 她远远望见的那名独行骑手，究竟怎样才挤得开这一片汹涌的人海，她想象不出；然而在这一片骚乱、喧嚣与恐怖之中，她对他的临近，比对任何别的感觉都更清醒。想见他的渴望，在某种意义上，已经得了抚慰。她知道他还活着，知道横在她这份自昔至今的渴念与重新偎进他怀抱的极乐之间的，唯有时间而已。
@@ -3353,7 +3344,6 @@ Oh, the crowd! It was rapidly becoming unmanageable. The serving-men plied their
 But it was difficult for any man to raise a stick against well-known burghers of the city, friends and acquaintances who had supped here in the house at Mynheer’s own table; and the pressure became more and more difficult to withstand every moment. Some of the people had actually pushed their way into the hall, making it impossible for Gilda to get near the door; and the longing was irresistible to be close at hand when he dismounted, so that her smile might be the first to greet him as he ran up the steps. She pictured it all﻿—his coming, his appearance, the way he would look about him, knowing that she must be near.
 
 ===Chinese===
-
 唉，这人群！眼看就要闹到不可收拾。家丁们的棍棒抡得再凶也是白搭。人堆里有的是比旁人更横更大胆的男女，铁了心要同市长搭上一句话。
 
 「我是贝雷斯坦老爷的朋友！」——这样气势汹汹的喊话，劈头砸向那些可怜的、替主人把门的仆役。再不然便是：「你认得我的，安东（Anton）？劳驾让一让。我非同市长说句话不可！」
@@ -3373,7 +3363,6 @@ And, oh, the awful din! It had intensified a thousandfold, and seemed all of a s
 And still the clang of the church bells tolling and the hideous cacophony of a whole population stampeding in a mad panic.
 
 ===Chinese===
-
 突然之间，可怕的事情发生了。从吉尔达站立的地方，既看不见也听不出究竟是什么；可单看那人群，她就明白：一件更加迫在眉睫的恐怖之事，已把这沸腾的人海变成了一群受惊的牲畜。他们的动作陡然加快；仿佛有一根骇人的鞭刺扎遍了全城生灵，于是那念头——走，跑，逃——变得愈发凶急。
 
 方才蜂拥上市长宅邸石阶的人，又奔了下来。他们再无心同谁说话，也再无心求告仆役放行。他们只想同旁人一样逃命；为数不多的几个沉稳些的，把散落四处的家人拢到身边，活像老母鸡拢它的小鸡。
@@ -3393,7 +3382,6 @@ She wanted to ask more, for at first it did not seem as if this were fresh news.
 And still no sign of my lord.
 
 ===Chinese===
-
 大厅、门洞、门外的石阶，此刻都空了。生机、动静与喧嚣，全在码头上、四周的街巷里。连家丁们也撂下了棍棒。有的索性没了踪影，有的成堆站着，缩头缩脑，瞪大了眼。吉尔达想张口发问。她那张苍白焦急的脸，无疑已替她说出了双唇吐不出的话，因为大厅里一个汉子哑着嗓子低声答道：
 
 「西班牙人！打过来啦！」
@@ -3402,7 +3390,7 @@ And still no sign of my lord.
 
 而大人，仍不见踪影。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 
@@ -3419,7 +3407,6 @@ Then suddenly the doors of the banqueting-hall were thrown open, and the burgoma
 She looked round her, puzzled to see them all so calm in contrast to the uproar and the confusion without. The Stadtholder was sitting beside the table, his head resting on his hand. He looked woefully ill. Nicolaes Beresteyn was beside him, whispering earnestly.
 
 ===Chinese===
-
 就在这时，宴会厅的门忽然敞开，市长现身出来。倘若吉尔达对大祸真的临头还有一丝怀疑，那么单看父亲的神色，那怀疑也就一扫而空了。他素来那样庄重、那样威严，此刻却抖得像风中的芦苇，头发散乱，两颊灰败如死灰。跨过门槛时，「吉尔达」两个字已然到了他唇边；一看见女儿，他脸上顿时换了一副模样。不等他唤出口，她已到了他身边；转眼间，他已攥住她的手，把她拉回了宴会厅。
 
 「出什么事了？」她问；说实在的，惶惑多于惊恐。
@@ -3443,7 +3430,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “Nicolaes has his horse ready. He will take you to Utrecht in His Highness’s train.” Then, as Gilda made no comment on this, only gave his hand a closer pressure, he added tentatively: “Unless you would prefer to go with Mynheer van den Poele and his family. He is taking Kaatje and her mother to Amsterdam.”
 
 ===Chinese===
-
 「您打算怎么办，亲爱的父亲？」吉尔达急促地悄声问。
 
 「我同城里的同仁们要坚守各自的职守，」贝雷斯坦平静地答道。「救城之事，能做多少做多少；我们留在此地，或许也能有些用处。」
@@ -3461,7 +3447,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “My place is here,” she continued firmly, “and I’ll not go. Oh, can’t you understand?” she pleaded, with a break in her voice. “If you sent me away, I should go mad or die!”
 
 ===Chinese===
-
 「我宁可留在您身边，」她简单地说。
 
 「不行，我的乖孩子！」他驳道。
@@ -3479,7 +3464,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “I saw him awhile ago. I was up in the attic-chamber, he came through the Joris Poort.”
 
 ===Chinese===
-
 「可是，吉尔达——」可怜的人还想劝。
 
 「我大人回来了，」吉尔达忽然打断他，语气平静了些。
@@ -3497,7 +3481,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “Your eyes deceived you,” he reiterated, but more doubtfully this time. Then, as just at that moment the Stadtholder rose and caught his eye, Beresteyn called to him, “My daughter says that my lord has returned.”
 
 ===Chinese===
-
 「你看岔眼了。他若回来了，这会儿早该到了。」
 
 「他早该到了，」她一口咬定。「我不明白出了什么事。兴许是人群——」
@@ -3519,7 +3502,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “He came from the direction of Utrecht,” Gilda replied. “Someone at the camp must have told him that His Highness was here.”
 
 ===Chinese===
-
 「不可能！」尼古拉斯脱口喊道。
 
 「为什么不可能？」吉尔达飞快地回敬，一双冷冷的、挑衅的眼睛钉住她哥哥。「你为什么说不可能？」见他面露愧色、慌了神，她更是逼问。「关于我大人，你知道些什么？」
@@ -3543,7 +3525,6 @@ She looked round her, puzzled to see them all so calm in contrast to the uproar 
 “Yes,” the Stadtholder broke in decisively, “I’ll see him. Let someone go out into the streets at once and find the man. Tell him that we are waiting﻿—”
 
 ===Chinese===
-
 「我到这里来，原先谁也不知情，」执政不耐烦地插话。
 
 「依我看，多半是我妹妹眼花见鬼了，」尼古拉斯冷笑着说。「再说，我们也没工夫，」他补上一句，「恭候大人的雅兴。殿下若已准备停当，我们就该上马了。」
@@ -3561,7 +3542,6 @@ There was a moment’s silence. Everyone looked nervy and worried. Then the Stad
 “Are those two companions of my lord’s still in your house, mynheer? Can you not send one of them?”
 
 ===Chinese===
-
 「这城里的路他熟，」尼古拉斯插嘴道，话音里那股怨毒掩饰不住。「何必还要人给他领路？」
 
 片刻的沉默。人人面有惧色，忧心忡忡。随后执政再次转向市长，突兀地问道：
@@ -3577,7 +3557,6 @@ The suggestion met with universal approval. And Mynheer Beresteyn himself urged 
 She gave him a grateful look, and he gave her hand a last reassuring pressure. Then he let her go from him, only urging her to hurry back.
 
 ===Chinese===
-
 这主意博得众人一致赞成。贝雷斯坦老爷自己也力主即刻去寻大人的两位朋友。他拉起女儿的手。那手冰凉，在他温热的掌握里颤动，像一只受伤的小鸟。他轻轻拍着它，宽慰着她。她那双狂乱的眼睛令他心惊。他知道她在受什么煎熬，心底里也在责备儿子：不该对那不在场的人含沙射影。可眼下不是讲究细腻体恤、讲究迂回顾虑的时候。时局关乎一国及其元首的安危，千钧一发。在这样的时刻，个人实在算不得什么。一个女人或一个男人的心情、苦楚、碎掉的心——当整个国家正在濒死的阵痛里辗转，这些又显得何其无谓！
 
 「去吧，乖孩子，」贝雷斯坦语气坚决地叮嘱。「服从殿下的命令。找到大人的朋友，叫他们立刻去，同大人一道回到这里来。去吧，」他又说了一句；一面领着她向门口走去——她虽不情愿，却还是顺从——一面凑到吉尔达耳边轻声说：「你丈夫的名誉，交在我手里。」
@@ -3593,14 +3572,13 @@ Gilda knew this, and though she trusted her father implicitly, she knew that her
 It was with a heavy heart that she turned to go up the stairs in search of the two men who alone were ready to go through fire in the defense of their friend. A melancholy smile hovered round Gilda’s lips. She felt that with those two quaint creatures she had more in common at this hour than with her father, whom she idolized. In those too poor caitiffs she had all that her heart had been hungering for: simple hearts that understood her sorrow, loyal souls that never wavered. For evil or for good, through death-peril or through seeming dishonour, their friend whom they reverenced could count upon their devotion. And as Gilda went wearily up the stairs, her mind conjured up the picture of those two ludicrous vagabonds, with their whimsical saws and rough codes of honour, and she suddenly felt less lonely and less sad.
 
 ===Chinese===
-
 千万不要以为，他对女儿的焦虑与悲苦无动于衷。只是此人说到底是个外乡人——一个英格兰人，可不是么？——而贝雷斯坦老爷首先是个爱国者：他曾为祖国受尽苦楚，为她牺牲了一切，而且只要她一声召唤，随时准备再来一遍。执政，是尼德兰联省共和国安全与完整的支柱；是她公民自由与信仰自由的捍卫者和擎旗人。在贝雷斯坦和他同仁市民的心目中，执政的人身安全，高于世间一切考量。
 
 这些，吉尔达都明白；她虽然无条件地信任父亲，却也明白：倘若她的心上人因了什么不测、或任何全然不由他做主的寻常变故，耽误了托付给他的使命，那么即便在父亲手里，他也会被毫不容情地牺牲掉。至于尼古拉斯，他当然是个公然的仇敌。为什么？吉尔达猜不透。是嫉妒，还是区区怨怼？如果是，那么作践一个已然是自家姻亲的人，他又能捞到什么好处？可她只觉得自己四面皆敌。大人的名誉遭到那般无情诋谤时，除了父亲，没有一个人试图辩护；而父亲又被国难的思绪占得太满、太深，无心真正为那不在场的人打一场仗。
 
 她心事沉重地转身登楼，去寻那两个人——唯有他们，随时肯为捍卫朋友赴汤蹈火。一缕凄然的笑意浮上吉尔达的唇边。她觉得，此时此刻，同那两个古灵精怪的人物，她反而比同她素来敬若神明的父亲更投缘。在那两个可怜的穷小子身上，有她心底渴求已久的一切：懂得她悲伤的赤诚之心，永不动摇的忠义肝胆。无论是福是祸，是死生的凶险，还是蒙冤的耻辱，他们所敬奉的朋友，永远可以指望他们的赤胆忠心。吉尔达拖着疲惫的步子拾级而上，脑海里映出那两个滑稽的游方客的形貌——满嘴奇谈怪论，一身粗豪的义气规矩——忽然之间，她觉得不那么孤单，也不那么悲伤了。
 
-### VII / 七
+### VII / VII
 
 ===Original===
 
@@ -3609,7 +3587,6 @@ Great was her disappointment, therefore, when she reached the guest-chamber, whi
 There was nothing in the house now left of that orderly management which is the pride of every self-respecting housewife. Doors stood open, displaying the untidiness of the rooms; there was noise and bustle everywhere, calls of distress and loud admonitions. From no one could Gilda learn what she desired to know. She was forced to seek out Maria, her special tiring-woman, who, it was to be hoped, had some semblance of reason left in her. Maria, however, had no love for the two rapscallions, who were treated in the house as if they were princes, and knew nothing of the respect due to their betters. She replied to her young mistress’s inquiries by shrugging her shoulders and calling heaven to witness her ignorance of the whereabouts of those abominable louts.
 
 ===Chinese===
-
 于是，等她走到那间客房——两人至今仍住着——却发现屋里空空如也时，她的失望真是大极了。此时整座宅子已乱得不成章法。家丁和女仆们没了头绪，四处乱窜：楼上楼下，走廊里，各个房间进进出出；再不然就成堆站着，交头接耳，或是缩在角落里打颤。有的已经逃了；留下的几个，活像一群受惊的鸡，慌慌张张、没了主张——女仆们裙衫歪斜，头发蓬乱；男仆们竭力装出勇敢果决的样子，摆出一副主子派头，可他们那副没头苍蝇似的吆三喝四，反倒更教女仆们着慌。
 
 宅子里，凡是体面主妇引以为傲的那份井井有条，如今荡然无存。房门四敞大开，任由一屋子的凌乱袒露着；处处是嘈杂忙乱，呼救声和高声的呵斥此起彼伏。吉尔达想问的事，没有一个人答得上来。她只好去寻玛丽亚（Maria），她专用的梳妆侍女——但愿她脑子里还剩下几分清明。然而玛丽亚素来不待见那两个泼皮——他们在府里被人当亲王一般供着，却全然不懂对上等人该有的敬意。面对少主母的询问，她只耸耸肩，指天誓日地说，那两个可憎的粗坯去向何处，她实在一无所知。
@@ -3627,7 +3604,6 @@ There was nothing in the house now left of that orderly management which is the 
 And, indeed, her anger and her white and worried look did effectually silence the garrulous woman’s tongue.
 
 ===Chinese===
-
 「惯的，都是惯出来的，」老妇人一本正经地断言。「惯得没样子了。他们既没规矩，也没廉耻，对上等人的意愿，连一星半点的体恤都没有——」
 
 「可是玛丽亚，那两个好人儿到底去哪儿了？」吉尔达不耐烦地打断她。
@@ -3647,7 +3623,6 @@ A vague instinct had already whispered to her that she must not go back to the b
 So she waited for awhile, curtly bade Maria to be gone, and to leave her in peace. She wanted to think, to put a curb on her fears and her just wrath against this unseen army of calumniators; for wrath and fear are both evil counsellors. And above all, she wanted to see her beloved.
 
 ===Chinese===
-
 连女仆们也这样！连这些无知的蠢货也这样！吉尔达简直要惊骇得尖叫起来，仿佛自己一脚踩进了蝎子窝，四面八方都是毒汁。奸细之说！上天啊，这究竟是怎么起来的？是哪条阴毒的舌头，先蛊惑了她的哥哥尼古拉斯，接着又蛊惑了这宅子里每一个墙头草和促狭鬼？吉尔达只觉得，若能提一根鞭子满宅子跑，把这些卑劣的诽谤者抽到自认下流，心里才痛快。但她强逼着自己忍耐。
 
 一种模糊的本能早已在她耳边低语：大人两位朋友已然出走、去向无人知晓——这个消息，千万不能带回宴会厅去。她觉得，倘若带回去，哥哥的讥诮必将变本加厉，叫人忍无可忍；而她被逼到那一步，也许会反唇相讥，控出她这唯一的哥哥一些罪名来——那些话，日后她要悔恨一辈子。
@@ -3663,7 +3638,6 @@ Just for a second or two she had the mind to run back to the casement in the att
 So Gilda once more made her way down into the hall.
 
 ===Chinese===
-
 他就在城里。这一点她知道得千真万确，如同知道自己活着一样。她的眼睛难道会看错？即便此刻，她一阖眼，就能看见他，同几分钟前见到的一样：策着马从圣约里斯门里穿过，羽饰的帽檐遮着他上半张脸。她看得见他，看得见他宽阔的肩背微微伛着——那是一副几乎难以支撑的疲惫。当时她便留意到了，心头猛地一揪；随即又因重逢的欢喜，忘了个干净。此刻她全想起来了。哦，他们怎么竟以为，她会看错？
 
 有一两秒钟，她真想跑回阁楼窗前，看能不能再从那里望见他。可这注定是徒劳。这会儿他必定已到了码头，到了正门前——迎他的却一个人也没有。说真的，想见他的渴望，已经变成了切切实实的肌体之痛。
@@ -3672,7 +3646,7 @@ So Gilda once more made her way down into the hall.
 
 ## VII A Subtle Traitor / VII 阴险的叛徒
 
-### I / 一
+### I / I
 
 ===Original===
 Down below, in the banqueting-hall, Gilda’s departure had at first been followed by a general feeling of obsession, which caused the grave men here assembled to remain silent for awhile and pondering. There was no lack of sympathy, I repeat; not even on the part of the Stadtholder, whose heart and feelings were never wholly atrophied. But there had sprung up in the minds of these grave burghers an unreasoning feeling of suspicion toward the man whom they had trusted implicitly such a brief while ago.
@@ -3789,7 +3763,7 @@ The Stadtholder did not demur.
 「叫人把马牵过来，」他利落地说。「我转眼就来。」
 
 
-### II / 二
+### II / II
 
 ===Original===
 Nicolaes hurried out of the room, his Highness remaining behind for a moment or two, in order to give his final instructions, a last admonition or two to the burghers.
@@ -3830,7 +3804,7 @@ Nicolaes hesitated a moment ere he replied: “I have heard nothing definite.”
 尼古拉斯迟疑了一忽儿才答道：「我没听到什么确切的消息。」
 
 
-### III / 三
+### III / III
 
 ===Original===
 A minute later the Stadtholder was in the hall. The doors were open and the horses down below in the charge of an equerry.
@@ -3931,7 +3905,7 @@ But Gilda never lost sight of him now that she had seen him. With every beat of 
 可吉尔达一经望见他，目光便再没有离开过。她的心每跳一拍，都在丈量着他与执政之间还隔着几步。尼古拉斯越是焦躁地催殿下快走，她越是渴盼着爱人快些、再快些地走近。
 
 
-### IV / 四
+### IV / IV
 
 ===Original===
 Amongst all those here present, Gilda was the only one who scented some unseen danger for them all in Nicolaes’ strangely feverish haste. What the others took for zeal, she knew by instinct was naught but treachery. What form this would take she could not guess; but this she knew, that for some motive as sinister as it was unexplainable, Nicolaes did not wish the Stadtholder and his messenger to meet. That same motive had caused him to utter all those venomous accusations against her husband, and was even now wearing him into a state of fretfulness which bordered on dementia.
@@ -4004,7 +3978,7 @@ She seized his wrist, and gave it such a violent twist that he uttered a cry of 
 「殿下的性命受到了威胁。我那一击，不过是一桩正义之举！」话犹未落，他也翻身跨上了马鞍。
 
 
-### V / 五
+### V / V
 
 ===Original===
 The Stadtholder looked dazed. It had all happened so quickly that he had not the time to visualize it all. De Voocht, who was in the hall of the burgomaster’s house from the moment when the Stadtholder bade farewell to Gilda until that when he dug his spurs into his horse and scattered the crowd in every direction, tells us in his “Brieven”—the one which is dated March 21, 1626—that the incidents followed on one another with such astounding rapidity that it was impossible for anyone to interfere.
@@ -4064,7 +4038,7 @@ For she called in vain to her beloved. He was no longer here.
 
 ## VIII Devil’s-Writ / VIII 魔鬼手书
 
-### I / 一
+### I / I
 
 ===Original===
 When Diogenes, taken wholly unawares by Nicolaes’ treacherous blow, had momentarily lost his balance, he would have been in a precarious position indeed had not his faithful friends been close at hand at the moment.
@@ -4112,7 +4086,7 @@ With which parting admonition he turned on his heel and made his way toward the 
 
 丢下这句临别告诫，他一转身，径自朝码头去了。
 
-### II / 二
+### II / II
 
 ===Original===
 Thus it was that Socrates happened to be on the spot, or very near it, when Diogenes was struck by the hand of a traitor, and, wearied, sick, and faint, lost his footing and fell for a moment helpless against the steps, whilst Nicolaes Beresteyn dug his spurs into his horse’s sides and urged the Stadtholder to immediate haste.
@@ -4220,7 +4194,7 @@ Pythagoras shrugged his shoulder. What did it matter who had been made the poore
 
 「跟我来！」他高声应道。
 
-### III / 三
+### III / III
 
 ===Original===
 Nose to heels, the three riders thundered through the city. It was deserted at this end of it, remember. Thank God for that! And now for a host of guardian angels to the rescue! Down the Oude Straat they galloped, their horses’ hoofs raising myriads of sparks from the uneven cobblestones. “God grant me wings!” the leader had cried ere he set spurs to his horse, and the others followed without an instant’s thought as to the whither or the wherefore. “After me!” he had called; and they who had fought beside him so often, who had bled with him, suffered with him, triumphed at times, been merry always, were well content to follow him now and forget everything in the exhilaration of this chase.
@@ -4248,7 +4222,7 @@ They looked neither to right nor left. The Stadtholder, easily recognizable by h
 
 他们目不斜视。执政凭那顶插羽的帽子一望便知，领先同伴一个马身光景。雾还没有把他们吞没。第欧根尼把这一切尽收眼底。这幅图景再简单不过——海雾，外加两骑朝乌得勒支疾驰。然而他倏地吸进一口气，两片坚毅的嘴唇紧紧抿住，向其余两人示意：事情并不像看上去那样简单。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 Then a very curious thing happened. At first it seemed nothing. But to the watchers outside Nieuwpoort it had the same effect as a flash of lightning would have in an apparently cloudless sky. It began with Nicolaes Beresteyn drawing his horse close up to the Stadtholder, on his Highness’s right. Then for another few seconds the two riders went along side by side, like one black speck now, still quite distinguishable through the fog. Socrates and Pythagoras had their eyes on Diogenes. But Diogenes did not move. He was frowning, and his face had a set and tense expression. He had his horse tightly on the curb, and appeared almost wilfully to fret the animal, who was pawing the wet, sandy ground and covering itself with lather—a picture of tearing impatience.
@@ -4300,7 +4274,7 @@ Diogenes’ horse, given free rein at last, after the maddening curb of awhile a
 
 第欧根尼那匹马，熬过方才那番逼疯它的勒缰，如今总算缰绳尽松，不多时便抢先其余两骑六七个马身，拼尽全力狂驰，跑的路线恰与执政那匹失魂落魄、如中邪魔的坐骑直冲的方向成直角。那个方向，是埃德（Ede）。
 
-### V / 五
+### V / V
 
 ===Original===
 In truth, the low-lying land veiled in sea-fog must at that moment have presented a very curious spectacle. Maurice of Nassau, Prince of Orange, the hope and pride of the Netherlands, helpless upon a horse that was running away with him straight in the direction of the nearest Spanish outposts.
@@ -4324,7 +4298,7 @@ Even at this moment the foremost of the three riders had overtaken the runaway. 
 
 便在此刻，三骑中最前面的一人已经追上了那匹狂马。他并辔驰出一两个马身，随即使出一记又巧又准的手法，一把攥住了那匹惊惶牲口的笼头。人马之间殊死相搏了几秒钟。最终，人还是征服者。那马喘息着，四肢战栗，通体汗沫，终于被勒定下来；执政转眼间已把双脚脱出马镫，翻身下了鞍。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 Then, and then only, did Nicolaes Beresteyn recognize the man who for the second time had frustrated his nefarious plans—the man whom, because of his easy triumphs, the humiliation which he had inflicted upon him, because of his careless gaiety and his very joy of life, he hated with a curious, sinister intensity.
@@ -4336,11 +4310,12 @@ But this confused mental state only lasted a very little while—a few seconds p
 For the nonce he brought his horse to a halt. It would be worse than folly to go on. With recognition of those three horsemen over there had also come the certainty that he was now irretrievably unmasked. The Stadtholder, his father, his sister, even his young wife, would turn from him in horror, as from a traitor and an outcast—a pariah, marked with the brand of Cain.
 
 ===Chinese===
+
 直到这时，直到这一刻，尼古拉斯·贝雷斯坦才认出那个第二回挫败他毒计的人——那个人，他恨得诡异而阴毒：恨他不费吹灰之力的连连得手，恨他加诸自己的羞辱，恨他那副满不在乎的快活劲儿，恨他对生命本身的那份欢愉。
 
 一声凶残的咒骂涌到他的唇边。有一阵子，一切都成了一片空白。现在、将来，连过去也是。他心中万事化作混沌，再也不能思考。他苦心筹划的一切模糊成了一团，仿佛海雾不只裹住了整个天地，也裹住了他的神志。
 
-可这阵神志昏乱只持续了很短一会儿——也许几秒钟。他凝望着远处那一人一马的一小群，知觉渐渐又清晰起来。那声咒骂还没在他唇边消散，就让位给了一抹得胜的狞笑。尼古拉斯·贝雷斯坦想起来了：魔鬼陛下尽可以放心，他自会照拂自家人。他不是把那位地狱所生的主公伺候得很周到么？
+可这阵神志昏乱只持续了很短一会儿——也许几秒钟。他凝望着远处那群人和马，知觉渐渐又清晰起来。那声咒骂还没在他唇边消散，就让位给了一抹得胜的狞笑。尼古拉斯·贝雷斯坦想起来了：魔鬼陛下尽可以放心，他自会照拂自家人。他不是把那位地狱所生的主公伺候得很周到么？
 
 他暂且把马勒住。再往前去，就不止是愚蠢了。认出那边三名骑手的同时，他也确知自己如今已无可挽回地败露。执政、他的父亲、他的妹妹，连他年轻的新婚妻子，都会惊怖地躲开他，像躲开一个叛徒、一个逐徒——一个贱民，身上打着该隐（Cain）的烙印。
 
@@ -4354,13 +4329,14 @@ They, too, had dismounted, and were obviously intent on examining the Stadtholde
 It had one more charge in it, the devilish charge invented by the Borgias, the secret of which one of that infamous race had confided to Stoutenburg. The fumes from the powder when it struck the eyes must cause irretrievable blindness. Indeed, it had proved its worth already.
 
 ===Chinese===
+
 不！从今往后，无论为善为恶，他的命运只能公然与斯托滕贝格拴在一起——同那个对他握着一种离奇、几乎如邪咒一般的支配力的人拴在一起；他尼古拉斯——家道殷实，新婚燕尔，在人间的处境令人艳羡——却甘愿为他牺牲一切，还搭上自己最后一点体面。为斯托滕贝格的大业——是啊，也为了向那个人报仇雪恨；那个人从没真正亏待过他，亏待他的只是他的自负——那正是尼古拉斯·贝雷斯坦这等可鄙宵小道德甲胄上最脆弱的一处。
 
 他勒马的所在，正在一座低矮的废屋背后，那屋子恰好把他遮得严严实实。他在这里下了马，缰绳往臂上一搭，蹑手蹑脚摸到小屋墙角一处瞰制要地，从那里望得见那四个人在做什么，自己却不致暴露。
 
 那边四人也已下马，显然正忙着查看执政那匹马。一层狰狞的阴云漫上尼古拉斯·贝雷斯坦的脸。这么说，还有机会给那两个人中的一个吃一颗子弹——不是那可恨的仇敌，便是执政。尼古拉斯盘算着；他脸上的阴云几乎显出撒旦般的残酷。方才那支手枪办完它的罪恶差使后，他已把它插回了枪套。此刻他又拔出来，细细查验。
 
-枪膛里还剩一发弹药——那邪恶的一发，波吉亚（Borgias）家族的发明，那门秘诀，正是这万恶种族中的一人悄悄传授给斯托滕贝格的。火药的烟气一入眼睛，必致无可挽回的失明。事实上，它已经显过灵验了。
+枪膛里还剩一发弹药——那邪恶的一发，博尔吉亚（Borgias）家族的发明，那门秘诀，正是这万恶种族中的一人悄悄传授给斯托滕贝格的。火药的烟气一入眼睛，必致无可挽回的失明。事实上，它已经显过灵验了。
 
 ===Original===
 Nicolaes, from his hiding-place, could see those four men quite clearly. The Stadtholder, Diogenes, the two caitiffs, all standing round the one horse. Then Diogenes took something out of his belt. He raised his arm, and the next moment a sharp report rang through the mistladen air. The poor animal rolled over instantly into the mud.
@@ -4410,7 +4386,7 @@ But the words died in his throat. The reins had slipped out of Diogenes’ grasp
 
 可是话音在他喉咙里咽了下去。缰绳从第欧根尼手中滑落，他一头滚进了泥泞里。
 
-### VII / 七
+### VII / VII
 
 ===Original===
 A sudden jerk brought the Stadtholder’s horse to a halt. He swung himself out of the saddle, ran quickly to his companion.
@@ -4572,7 +4548,7 @@ The three horsemen galloped on for a quarter of a league or less at the same eve
 
 三骑以同样均匀迅疾的步子又驰了四分之一里格上下。随后毕达哥拉斯放缓了速度。其余两人竟连头也不回，他这样做好似得了彼此心照不宣的默许。执政和苏格拉底朝乌得勒支疾驰而去，毕达哥拉斯则拨转马头，朝着来路驰回。
 
-### VIII / 八
+### VIII / VIII
 
 ===Original===
 The afternoon lay heavy and silent upon the plain. There was as yet no sign of the approach of the enemy from the south, and the low-lying land appeared momentarily hushed under its veil of mist, as if conscious of the guilty secret enshrined within its bosom. The fog, indeed, had thickened perceptibly. It lay like a wall around that lonely figure, still sitting there on the soft earth, with its head buried in its hands.
@@ -4612,7 +4588,7 @@ When Pythagoras was within fifty yards of his friend he dismounted, and, leading
 
 ## IX Mala Fides / IX 背信
 
-### I / 一
+### I / I
 
 ===Original===
 Nicolaes Beresteyn, riding like one possessed had reached Stoutenburg’s encampment one hour before nightfall. He brought the news of the failure of his plan for the capture of the Stadtholder, spoke with many a muttered oath of the Englishman and his two familiars, and of how they had interposed just in the nick of time to stop the runaway horse.
@@ -4690,7 +4666,7 @@ Thereafter he paid no further heed to Nicolaes, whom, in his heart, he despised 
 ===Chinese===
 此后他便再不理会尼古拉斯——此人在他心里，早被看成一个首鼠两端的软骨头；他只向行营总管传令：即刻拔营，兵发阿默斯福特（Amersfoort）。
 
-### II / 二
+### II / II
 
 ===Original===
 Amersfoort had, in the meanwhile, so De Voocht avers, become wonderfully calm. Those whose nerves would not stand the strain of seeing the hated tyrants once more within the gates of their peace-loving little city, those who had no responsibilities, and those who had families, fled at the first rumour of the enemy’s approach. Indeed, for many hours the streets and open places, the quays and the sleepy, sluggish river, had on the first day been nothing short of a pandemonium. Then everything gradually became hushed and tranquil. Those who were panic-stricken had all gone by nightfall; those who remained knew the risk they were taking, and sat in their homes, waiting and pondering. Amersfoort that evening might have been a city of the dead.
@@ -4756,7 +4732,7 @@ His schemes were not yet mature, and he had not yet arrived at any definite conc
 
 他的图谋尚未圆熟，也还没拿定什么确切的章程，该怎样走到欲念的终极目标；可有一样他是确知的——执政病得再无余力为阿默斯福特打一仗；吉尔达和她的异乡情郎已被生生拆散，两人都全然落在他掌中。他们的命运彻底攥在他手里，一如他自己的命运，当初攥在他们手里。斯托滕贝格勋爵抬眼仰望那座尖顶高耸的宅子——里面安置着他至今仍以如火痴情恋慕着的女人——只觉得这么多年来，头一遭可以把自己算作几乎是幸福的人了。
 
-### III / 三
+### III / III
 
 ===Original===
 Nicolaes Beresteyn was among the last to enter his native city. He did so as a shameless traitor, a dishonoured gambler who had staked his all upon a hellish die. Indeed now he seemed like a man possessed, careless of his crime, exulting in it even. The vague fear of meeting his father and Gilda eye to eye seemed somehow to add zest to his adventure. He did not know how much they knew, or what they guessed, but felt a strange thrill within his tortuous soul at the thought of standing up before them as their master, of defying them and deriding their reproaches.
@@ -4814,7 +4790,7 @@ But they did not flinch under his glance. They knew that they had been specially
 ===Chinese===
 可在他的瞪视之下，他们眼皮也不曾眨一下。他们知道，之所以单单挑中他们来当这份伺候敌军统领的苦差，正因为他们脾性里已没了年轻人的火爆，任凭对方倨傲、甚至凶横，也保管沉得住气——哪怕面对的是尼古拉斯老爷（Mynheer Nicolaes）：那个他们疼爱过的孩子、敬重过的少年，如今一个烙了印的叛徒，趁着夜色像贼一样摸回家来，拿自己的名誉，换了一顶耻辱之冠。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 A certain commotion outside on the quay proclaimed the fact that the commander of the troops, the Lord of Stoutenburg, had entered the town at the head of his bodyguard, and followed by his master of the camp and his equerries.
@@ -4922,7 +4898,7 @@ This was enough. Neither did the equerries venture on further remarks. They had 
 
 「完全明白，大人，」那侍从武官答道。「这事再简单不过。」
 
-### V / 五
+### V / V
 
 ===Original===
 Now the two friends﻿—brothers in crime﻿—were alone in the vast, panelled hall.
@@ -4994,7 +4970,7 @@ A loud guffaw greeted this inhuman order. His Magnificence was loudly cheered, h
 
 这道惨无人道的命令，博得了一阵狂笑。众人高声为大人阁下喝彩，举起一盏盏抢来的美酒，深杯痛饮，祝他康健。随后便有人去搜那瞎眼乞丐。可他——算他自己走运——早已趁乱溜之大吉。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 The next moment a slight noise behind him caused the Lord of Stoutenburg to turn on his heel. The door had been thrown open, and the burgomaster, having his daughter on his arm, stood upon the threshold. He was dressed in his robes of office, with black cloak and velvet bonnet; but he wore a steel gorget round his neck and rapier by his side.
@@ -5022,7 +4998,10 @@ One of the most disloyal pitfalls ever devised against an unsuspecting civilian�
 ---
 
 ===Chinese===
+
 对付一个不设防的平民，这大约是天下设计得最背信弃义的陷阱了——何况这平民，还是一座和平之城的首席缙绅。斯托滕贝格望着这一幕，那双不安分的眼睛里闪着邪祟的光。羞惭与内疚，此刻在他的情感里，实在连一丝一毫也占不上。他正为自己那条毒计洋洋自得，庆幸自己想出了同时传召她父亲、把吉尔达诱到此地的高招。看着他们两个——市长虽陷于无助，仍不改其尊严；吉尔达盛怒之下，愈见其美——实在有趣。圣巴沃（St. Bavon）在上，这姑娘真可爱，至今仍旧教人动心。还得谢谢别西卜（Beelzebub）和一切鼎力相助的黑暗权势，把这样一件精美绝伦的奖品，送到了征服者的手里。
+
+---
 
 ===Original===
 Stoutenburg could have laughed aloud with glee. As it was, he made an effort to appear both masterful and indifferent. He knew that he could take his time, that any scheme which he might formulate for his own advancement and the satisfaction of his every ambition was now certain of success. The future was entirely his, to plan and mould at will.
@@ -5090,11 +5069,12 @@ He paused, as if expecting some word of reply from the burgomaster; but as the l
 “But enough of this. Whether you, Mynheer Beresteyn, and your son do make up your differences presently is no concern of mine. You will see him anon, no doubt, and can then discuss your family affairs at your leisure. For the nonce, I do desire to know whether your city intends to be submissive. I have exercised great leniency up to this hour; but you must remember that I am equally ready to punish at the slightest sign of contumely or of resistance to my commands.”
 
 ===Chinese===
+
 「倘若，」斯托滕贝格冷冷回敬，「谣言告诉您，尼古拉斯·贝雷斯坦已经重归故主，那么这长舌妇倒没有撒谎。您的儿子，老爷，已经指给您看了：忠心当归于何处——不在叛军亲王的麾下，而在大公夫人伊莎贝拉、我们的宗主女主的麾下。」
 
 他顿了顿，仿佛等着市长回敬一句；见对方始终缄默，便又轻快地说下去：
 
-「不过，这个话头够了。您，贝雷斯坦老爷，同令郎眼下能不能捐弃前嫌，与我无干。您转眼就会见到他，届时尽可从容商谈家务。眼下当务之急，我想知道的是：贵城是否打算恭顺。至今为止，我已施了极天的宽仁；但您必须记住，只消有丝毫轻慢、丝毫违抗我命令的征兆，我同样随时准备惩办。」
+「不过，这个话头够了。您，贝雷斯坦老爷，同令郎眼下能不能捐弃前嫌，与我无干。您转眼就会见到他，届时尽可从容商谈家务。眼下当务之急，我想知道的是：贵城是否打算恭顺。至今为止，我已施了极大的宽仁；但您必须记住，只消有丝毫轻慢、丝毫违抗我命令的征兆，我同样随时准备惩办。」
 
 ===Original===
 “For the leniency to which the Lord of Stoutenburg lays claim,” Beresteyn rejoined with perfect dignity, “in that, up to this hour he has not murdered our peaceful citizens, burned down our houses, or violated our homes, we tender him our thanks. As for the future, the treacherous pitfall into which I have fallen, and the unwarrantable treatment that is meted out to me, will mayhap prove to my unfortunate fellow-citizens that resistance to overwhelming force is worse than useless.”
@@ -5118,7 +5098,8 @@ At this cruel thrust an almost imperceptible change came over the burgomaster’
 A groan like that of a wounded beast escaped his lips, and his powerful arms and shoulders strained at the cords that fettered him. Nevertheless, after a very brief moment of silence he rejoined with perfect outward calm:
 
 ===Chinese===
-「那位叛军亲王，老爷，这一回勒令你们降顺，倒总算摸准了一回他被自己冒犯的那位宗主的脾气。那么可否请您相告，」斯托滕贝格讪笑着加了一句，「您家小姐、您的女儿，是否也同样准备服从拿骚的莫里斯的号令，乖乖听命于我？」
+
+「那位叛军亲王，老爷，这一回勒令你们降顺，倒总算摸准了一回被他冒犯的那位宗主的脾气。那么可否请您相告，」斯托滕贝格讪笑着加了一句，「您家小姐、您的女儿，是否也同样准备服从拿骚的莫里斯的号令，乖乖听命于我？」
 
 这残忍的一击，在市长那张平静威严的脸上，掠过一丝几乎无从察觉的变化；而在烛焰明灭不定之下，连这变化也难于看清。或许直到此刻，他才头一回认清自己处境的全部恐怖，认清那张为他设下的罗网何等阴毒——网住了他，捆住他的手脚，把他丢在一个肆无忌惮而又怯懦卑劣的敌人掌心里，任其摆布。而且不光是他，还有他的女儿。
 
@@ -5178,7 +5159,7 @@ Stoutenburg shrugged his shoulders.
 
 「扬，」他唤道，「把市长老爷押回他的内室去。我再用不着他了。」
 
-### VII / 七
+### VII / VII
 
 ===Original===
 Mynheer Beresteyn was still a comparatively young and vigorous man. In his day, he had been counted one of the finest soldiers in the armies of the Prince of Orange, and had accomplished prodigies of skill and valour at Turnhout and Ostend. The feeling that at this moment, when he would have given his life to protect his daughter, he was absolutely helpless, was undoubtedly the most cruel blow he had ever had to endure at the hands of Fate. His eyes, pathetic in their mute appeal for forgiveness, sought those of Gilda. She had remained perfectly still all this while, silent in the dark corner whither Jan and the soldiers had thrust her at their first onslaught on the burgomaster. But she had watched the whole scene with ever-increasing horror, not at thought of herself, of her own danger, only of her father and all that he must be suffering. Now her one idea was to reassure him, to ease the burden of sorrow and of wrath which his own impotence must have laid upon his brave soul.
@@ -5262,7 +5243,7 @@ Nicolaes broke into a forced and defiant laugh, tried to assume a jaunty, carele
 
 ## X A Prince of Darkness / X 黑暗亲王
 
-### I / 一
+### I / I
 
 ===Original===
 Gilda had seen her father dragged away from her side without a tear. Whatever tremor of apprehension made her heart quiver after she had seen the last of him, she would not allow these two men to see.
@@ -5297,7 +5278,7 @@ Oh, she understood his vehemence now! No longer could she smile at his fretfulne
 啊，如今她懂得他的激烈了！再不能对他的烦躁付之一笑了。此时此刻，她自己也被一种狂放的情绪攫住了，如遭风暴颠簸，心魂激荡；她的灵魂整个在为他呼号。而她恨——是的，恨得那样烈，连她自己都难以估量——恨这个她明知是他死敌的男人。
 
 
-### II / 二
+### II / II
 
 ===Original===
 “Sit down, sister; you are overwrought.”
@@ -5326,7 +5307,7 @@ After which he sat down once more beside the long centre table, at some little d
 说罢，他又在长条案桌旁坐下，离她稍有一段距离，却安排得烛光恰恰照在她娟秀的身姿上——丝绒椅的映衬下，那身影优雅而端庄，他自己的脸则隐在暗处。尼古拉斯心神不宁、坐立不安，在屋里来回踱着步子。
 
 
-### III / 三
+### III / III
 
 ===Original===
 “Allow me, mejuffrouw,” Stoutenburg began coolly after awhile, “to tender you my sincere regrets for the violence to which necessity alone compelled me to subject the burgomaster; a worthy man, for whom, believe me, I entertain naught but sincere regard.”
@@ -5498,7 +5479,7 @@ It is an undoubted fact that even the closest scrutiny of contemporary chronicle
 
 即便以最严密的目光翻检同时代的编年史，也未能在这人的品性里发掘出一星半点可赎之处，这是确凿无疑的事实；奥尔登巴内费尔特（Olden Barneveldt）家族最坚定的拥趸，能为斯托滕贝格的罪孽开脱的，也只有这一件事：他的整个灵魂，早被他父亲与长兄那场司法谋杀扭坏了，也被他自身随之而来的苦难、和他那不幸的母亲的苦难扭坏了。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 “You will, I hope, mejuffrouw, give me the credit of having tried to break this sad news to you as gently as I could.”
@@ -5620,11 +5601,12 @@ Stoutenburg’s harsh, forced laugh broke in upon her wrath.
 “I pray God, my lord, that I be not polluted by as much as a thought from you!”
 
 ===Chinese===
+
 「今天，」她反唇相讥，霍然起身，傲然面对着他，义愤得光彩照人，「他瞎了眼，不在跟前，无能为力了，您是想这么说吧，说他护不住我不受您的毒手！你这卑劣鬼祟的癞皮狗！」
 
 斯托滕贝格那阵刺耳的、挤出来的大笑，打断了她的怒火。
 
-「啊！」他轻快地喊了一声。「你这小火爆性子！说实在的，你这样儿我倒更喜欢。慷慨激昂的戏文不衬你，我的宝贝（*myn schat*），况且又何必呢。你莫不是臆想，把我从这里带走的决心，是出于对你的爱？」
+「啊！」他轻快地喊了一声。「你这小火爆性子！说实在的，你这样儿我倒更喜欢。慷慨激昂的戏文不衬你，我的宝贝（*myn schat*），况且又何必呢。你莫不是臆想，把你从这里带走的决心，是出于对你的爱？」
 
 「我向上帝祈求，勋爵大人，别让我连你的一丝念头都沾身受污！」
 
@@ -5646,7 +5628,7 @@ With this she turned and walked steadily across the room. Even so his harsh laug
 
 「你一跨出门槛，我的宝贝，扬（Jan）就会把你弄回这里来——用他那两条胳膊抱着！」
 
-### V / 五
+### V / V
 
 ===Original===
 Instinctively she paused, realizing that the warning had come just in time—that the next moment, in very truth, she would be in the hands of those vile traitors who were there ready to obey their master’s every command. She paused, too, in order to murmur a quick prayer for Divine guidance, seeing that human protection was denied her at this hour. What could she do? She was like a bird caught in a snare from which there seemed to be no issue. Stoutenburg’s sneering laugh rang in her ear. He was beside her now, took her hand from the knob and held it for a moment forcibly in his. His glance, charged with cruel mockery, took in every line of her pallid face.
@@ -5656,9 +5638,10 @@ Instinctively she paused, realizing that the warning had come just in time—tha
 “But you shall come with me. When you are with me in my camp, I may honour you as my future wife, or cast you from me as I would a beggar. That will depend on my mood, and upon your temper. Nicolaes will not be there to run counter to my will. Therefore, understand me, my pretty fire-eater, that from this hour forth you are as absolutely my property as my dogs are, my horse, or the boots which I wear. I am the master here,” he concluded with strangely sinister calm, “And my will alone is law.”
 
 ===Chinese===
+
 她本能地顿住了，明白这声警告来得恰是时候——当真再往前一步，她就要落进那些卑劣叛徒的手心，他们正在那里候着，随时听候主子的每一道号令。她顿住，也是为了匆匆默祷一句，求上天指引，因为这个时辰，人间的护佑已与她无缘。她还能怎么样呢？她像一只落进罗网的鸟，四下里望不见一个出口。斯托滕贝格冷嘲的笑声在她耳边回响。此刻他已到她身旁，把她的手从门把上拿开，攥在自己手里握了片刻。他那含着残忍嘲弄的目光，把她苍白脸上的每一道纹路都扫了一遍。
 
-「又是慷慨激昂的戏文，美人儿！」他说，咧开一个顽童似的鬼脸。「难道还要我再向你担保一次，说你在危险之外？你想，你若真有险，你哥哥会不出来阻拦么？呸！尼古拉斯心里清楚得很，此时此刻，情欲进不了我的盘算。我的计划太大了，大得不会为你蹙眉或者一笑所动摇。我是以征服者的身份进的这座城。明天我也将以征服者的身份离城，而你将随我同行。我离去，是因为我愿意，其中的缘由，回头我自会向你说明白。
+「又是慷慨激昂的戏文，美人儿！」他说，咧开一个顽童似的鬼脸。「难道还要我再向你担保一次，说你在我这里绝对安全？你想，你若真有险，你哥哥会不出来阻拦么？呸！尼古拉斯心里清楚得很，此时此刻，情欲进不了我的盘算。我的计划太大了，大得不会为你蹙眉或者一笑所动摇。我是以征服者的身份进的这座城。明天我也将以征服者的身份离城，而你将随我同行。我离去，是因为我愿意，其中的缘由，回头我自会向你说明白。
 
 「可你必须跟我走。等到了我的大营，我可以抬举你做我未来的妻子，也可以把你像叫花子一样一脚踢开。那要看我的兴致，也要看你的脾气。尼古拉斯不会在跟前逆我的意。所以你听明白了，我漂亮的小烈性子，从这一刻起，你就彻头彻尾是我的私产，同我的狗、我的马、我脚上这双靴子毫无两样。这里我是主人，」他以一种出奇阴森的平静收束道，「而我的意志，就是唯一的法律。」
 
@@ -5827,7 +5810,7 @@ Vaguely she put out her hand, fearing that she might fall. Even so, she swayed b
 她恍恍惚惚地伸出手去，生怕自己摔倒。饶是如此，她还是朝后晃了晃，只觉头昏欲呕。可是，一想到要在这个她既恨又鄙的男人面前失去知觉，恐惧便撑住了她的勇气和耐力。她摸到身后窗龛的木护板，便倚上去撑住身子。
 
 
-### VI / 六
+### VI / VI
 
 ===Original===
 Stoutenburg had made no effort to come to her assistance, neither had Nicolaes. Probably both of them knew that she would never allow either of them to touch her. But Stoutenburg’s mocking glance had pursued her all through her valiant fight against threatening unconsciousness. Now that she leaned against the framework of the window, pale and wraithlike, only her delicate profile vaguely distinguishable in the semi-gloom, her lips parted as if to drink in the cold evening air, she looked so exquisite, so desirable, that he allowed his admiration of her to override every other thought.
@@ -5843,7 +5826,8 @@ He bent the knee when he said this, still scornful even in this affectation of h
 “Tonight—presently—when I am at rest—I will pray God to kill you ere you put your monstrous threat into execution.”
 
 ===Chinese===
-「你真美，我的宝贝，」他静静地说。「精美得配做一位王后。而且，上天作证，」他蓦地激情迸发地喊道，「等我磨掉了你这股死心眼，你会活着为这个时辰祝福的。手挽着手，我的天使，你和我，我们将做这片美丽国土的主人。我觉得，只要有你在我身边，我干得出轰轰烈烈的大事。听着，吉尔达，」他热切地说下去，以为她沉默不动便是认输了，终于向命运低头了——「听着，我美丽的小泼妇！大公夫人要为此犒赏我；攻取阿默斯福特不是小事一桩，我心中还有更远的筹划。德·贝格（De Berg）已经暗示过，她或可在西班牙宗主权之下重建立共和，并任命我为她的执政。想想吧，我的爱人（*myn Geliefde*）：想想展现在你我二人面前的，是怎样一幅荣耀圆满、壮志得酬的远景！不，是在我们大家面前。令尊，做首席大议长（chief pensionary）；尼古拉斯，做我们大军的统帅；你们全家，高踞全国人人之上。我告诉你，你会感谢我的；会跪下来感谢我，谢我的坚忍，谢我对你始终不渝的忠诚。就在今晚，等会儿，等你完全平静安歇下来，我敢说，你还会向你的上帝祈祷，求他赐福给你这谦卑而忠心的奴仆呢。」
+
+「你真美，我的宝贝，」他静静地说。「精美得配做一位王后。而且，上天作证，」他蓦地激情迸发地喊道，「等我磨掉了你这股死心眼，你会活着为这个时辰祝福的。手挽着手，我的天使，你和我，我们将做这片美丽国土的主人。我觉得，只要有你在我身边，我干得出轰轰烈烈的大事。听着，吉尔达，」他热切地说下去，以为她沉默不动便是认输了，终于向命运低头了——「听着，我美丽的小泼妇！大公夫人要为此犒赏我；攻取阿默斯福特不是小事一桩，我心中还有更远的筹划。德·贝格（De Berg）已经暗示过，她或可在西班牙宗主权之下重建共和，并任命我为她的执政。想想吧，我的爱人（*myn Geliefde*）：想想展现在你我二人面前的，是怎样一幅荣耀圆满、壮志得酬的远景！不，是在我们大家面前。令尊，做首席大议长（chief pensionary）；尼古拉斯，做我们大军的统帅；你们全家，高踞全国人人之上。我告诉你，你会感谢我的；会跪下来感谢我，谢我的坚忍，谢我对你始终不渝的忠诚。就在今晚，等会儿，等你完全平静安歇下来，我敢说，你还会向你的上帝祈祷，求他赐福给你这谦卑而忠心的奴仆呢。」
 
 他说这些话时屈下了膝，即便在这番假装的谦卑里也还是一脸轻蔑，随后把她裙裾的边缘举到唇边。她没有低头看他，也没有把裙子从他手里夺回来。她只是直直望着前方，缓缓地、一字一顿地说：
 
@@ -5919,7 +5903,7 @@ And he remained in an attitude of perfect deference whilst she passed silently o
 
 ## XI The Danger-Spoke / XI 祸辐
 
-### I / 一
+### I / I
 
 ===Original===
 Gilda had refused her brother’s escort, preferring to follow Jan; and Nicolaes, half indifferent, half ashamed, watched her progress up the stairs, and when she had disappeared in the gloom of the corridor above, he went back to his friend.
@@ -5949,7 +5933,7 @@ But, in anticipation of that happy hour, the Lord of Stoutenburg felt moody and 
 
 可是，一想到那快乐时辰还要等待，斯托滕贝格勋爵便觉着心绪恶劣、百般不遂。
 
-### II / 二
+### II / II
 
 ===Original===
 Nicolaes’ voice, close to his elbow, roused him from his gloomy meditations.
@@ -6095,7 +6079,7 @@ And the blind man forthwith made a gesture of obeisance swept with a wide flouri
 
 「敬大人阁下！」他扬声应道。「尽管我这双眼睛见不着他，我这条嗓子可要放开了替他歌功颂德，赞他的高贵，赞他的英勇。但愿记功的天使们给他记足他应得的那份报偿。」
 
-### III / 三
+### III / III
 
 ===Original===
 The feeling of sheer horror which had caused Nicolaes to utter a sudden cry was, in truth, fully justified.
@@ -6433,7 +6417,7 @@ Stoutenburg’s arm dropped to his side. He turned toward the door. Gilda had ju
 
 ## XII Tears, Sighs, Hearts / XII 眼泪、叹息与心
 
-### I / 一
+### I / I
 
 ===Original===
 Gilda caught sight of her beloved the moment she entered. To say that their eyes met would indeed be folly. Certain it is, however, that the blind man turned his sightless gaze in her direction. She only gave a gasp, pressed her hands to her heart as if the pain there was unendurable, and at the moment even the beauty of her face was marred by the look of soul-racking misery in her eyes and the quivering lines around her mouth.
@@ -6459,7 +6443,7 @@ Nor had the blind man time to encircle that exquisite form in his trembling arms
 
 那盲人也没来得及用颤抖的双臂环住那娇美的身躯。起初他确实伸出了双臂，一副无限渴慕的可怜姿态。那只是一霎——他旧日自我的一个投影，一时忘却了这可怖骇人的现在。那一刻，她的手臂环着他的脖颈，她的头贴着他的胸膛，她那柔软的金发拂着他的嘴唇。
 
-### II / 二
+### II / II
 
 ===Original===
 Then something happened. A magnetic current seemed to pass through the air. Diogenes freed himself with a sudden jerk from Gilda’s clinging arms, staggered back against the table, swaying on his feet and uttering an inane laugh; whilst she, left standing alone, turned wide, bewildered eyes on her brother Nicolaes, who happened to be close to her at the moment. I think that she was near to unconsciousness then, and that she would have fallen, but that the burgomaster stepped quickly to her side and put his arms round her.
@@ -6661,7 +6645,7 @@ Stoutenburg, uttering one of his favourite oaths, had instinctively turned to se
 
 「到底是什么人，」他口齿不清地咕哝着，「在弄出这该死的喧响？」
 
-### III / 三
+### III / III
 
 ===Original===
 At the noise, too, the men had come running in from the hall. The sound had been akin to the detonation of a dozen pistols, and they had rushed along, prepared for a fight. With the fall of the candelabra, the vast banqueting hall had suddenly been plunged into semidarkness. Only a couple of wax candles in tall sconces, which had originally set on the sideboard, vaguely illumined the disorderly scene.
@@ -6715,7 +6699,7 @@ Therefore, she watched his departure dry-eyed and motionless. Ay! envying him in
 
 ## XIII The Stygian Creek / XIII 冥河之溪
 
-### I / 一
+### I / I
 
 ===Original===
 The Lord of Stoutenburg was conscious of a great feeling of relief when the blind man was finally removed from his presence. While the latter stood there, even in the abjectness of his plight, Stoutenburg felt that he was a living menace to the success of all his well-thought-out schemes. He kept his eyes fixed on Gilda with a warning look, that should be a reminder to her of the immutability of his resolve. He tried, in a manner, to surround her with a compelling fluid that would engulf her resistance and leave her weak and passive to his will.
@@ -6727,9 +6711,10 @@ The burgomaster, throughout the last scene, had not once looked at Diogenes. A d
 Then at last the table was once more set, the candles relit, and the board again spread for supper. Stoutenburg, with an elegant flourish, invited his guests to sit, offered his arm to Gilda to lead her to the table. She, moved by a pathetic desire to conciliate him, a forlorn hope that a great show of submission on her part would soften his cruel heart and lighten the fate of her beloved, placed her hand upon his sleeve, and when she met his admiring glance a slight flush drove the pallor from her cheeks.
 
 ===Chinese===
+
 那盲人终于被从眼前带走时，斯托滕贝格勋爵（The Lord of Stoutenburg）自觉大大松了一口气。方才那人站在那儿，纵然落魄到了那步田地，斯托滕贝格仍觉得他活着这件事本身，就是对他一切深思远虑的计划的一种活生生的威胁。他把目光钉在吉尔达（Gilda）身上，带着警示的神色，提醒她他的决心不可移易。他仿佛是在设法用一种逼人的磁流把她整个包围起来，要吞没她的抗拒，叫她软弱、驯从，任凭他的意志摆布。
 
-瓦砾狼藉之间要恢复秩序，自然免不了一阵大乱与喧闹；人来人往，银器杯盘叮当作响，在这一片嘈杂里谁也没法交谈。吉尔达则始终静坐不动，一双蓝眼睛带着异样的专注，直望着她心上人消失的那扇门。父亲站在她身旁，握着她的手，她把脸颊偎在他的脸颊上。
+瓦砾狼藉之间要恢复秩序，自然免不了一阵大乱与喧闹；人来人往，银器杯盘叮当作响，在这一片嘈杂里谁也没法交谈。吉尔达则始终静坐不动，一双蓝眼睛带着异样的专注，直望着她心上人消失的那扇门。父亲站在她身旁，握着她的手，她把脸颊偎在他的手上。
 
 在方才那一幕里，市长（burgomaster）一眼也不曾看第欧根尼（Diogenes）。他闷闷地盯着炉火，眉宇间凝着一道阴沉、困惑的皱痕。他全然无视儿子的存在，把那句严酷的断语付诸实行——从今往后，他没有这个儿子；而尼古拉斯（Nicolaes）呢，对自己可耻的处境已渐渐处之泰然，摆出一副满不在乎的轻狂神气，同斯托滕贝格熟不拘礼地谈笑，对手下的兵卒则颐指气使。
 
@@ -6743,11 +6728,12 @@ He appeared highly elated, sat at the head of the table, with Gilda on his right
 The two old crones served the supper, coming and going with a noiselessness and precision acquired in long service in the well-conducted house of the burgomaster. They knew the use of the two pronged silver utensils which Mynheer Beresteyn had acquired of late direct from France, where they were used at the table of gentlemen of quality for conveying food to the mouth. They knew how to remove each service from the centre of the table without unduly disturbing the guests, and how to replace one cloth with another the moment it became soiled with sauce or wine.
 
 ===Chinese===
+
 「你真可爱，我的信仰（*myn geloof*）！」他喃喃道。
 
 他显得兴高采烈，在桌首落座，吉尔达坐他右手，市长坐他左手，尼古拉斯则挨着妹妹坐下。
 
-两个老丑婆子上菜伺候，来来去去，悄无声息、有条不紊——这是她们在市长治家有方的宅子里当差多年练出来的功夫。那两齿的银制餐具，贝雷斯坦老爷（Mynheer Beresteyn）新近才直接从法兰西购得——在那边，上流绅士的餐桌上就用它把食物送进口中——她们也懂得用法。她们知道怎样把一道道菜从桌子中央撤下而不致过分惊扰客人，也知道桌布一沾了酱汁或酒渍，就立刻换上新的。
+两个老仆上菜伺候，来来去去，悄无声息、有条不紊——这是他们在市长治家有方的宅子里当差多年练出来的功夫。那两齿的银制餐具，贝雷斯坦老爷（Mynheer Beresteyn）新近才直接从法兰西购得——在那边，上流绅士的餐桌上就用它把食物送进口中——他们也懂得用法。他们知道怎样把一道道菜从桌子中央撤下而不致过分惊扰客人，也知道桌布一沾了酱汁或酒渍，就立刻换上新的。
 
 ===Original===
 Jan stood at the Lord of Stoutenburg’s elbow and served him personally and with his own hands. Every dish, before it was handed to his lordship, was placed in front of the burgomaster, who was curtly bidden to taste of it. His Magnificence, adept in the poisoner’s art, was taking no risks himself.
@@ -6764,7 +6750,7 @@ The Lord of Stoutenburg, on the other hand, put up a great show of hilarity, tal
 斯托滕贝格勋爵呢，却做出一副兴高采烈的样子，谈锋甚健，酒也喝得凶，还大声地、盛气凌人地同尼古拉斯议论起大公夫人（the Archduchess）征服尼德兰的种种计划。尼古拉斯灌下两三杯上头的西班牙烈酒，胆气也壮了，对吉尔达责备的目光报以冷漠，对父亲的轻蔑报以挑衅。
 
 
-### II / 二
+### II / II
 
 ===Original===
 What Gilda suffered it were a vain attempt to describe. How she contrived to remain at the table; to appear indifferent almost gay; to glance up now and again at a persuasive challenge from Stoutenburg, will forever remain her secret. She never spoke of that hour, of that hateful, harrowing supper, like an odious nightmare, which was wont in after years to sent a shudder of horror right through her whenever she recalled it.
@@ -6791,7 +6777,7 @@ Indeed, in the book of heroic deeds of which God’s angel hath a record, none s
 真的，在上帝的天使所记录的英雄事迹簿上，没有什么比阿默斯福特市长和他女儿在这个难忘时刻的坚忍更加光彩夺目。在整个尼德兰英勇的历史里，也再找不出比这更辉煌的一页——为了使他们热爱的城池免遭涂炭，父女二人做出了那样的牺牲。
 
 
-### III / 三
+### III / III
 
 ===Original===
 But like all things, good and evil, the trial came to an end at last. The Lord of Stoutenburg gave the signal, and the burgomaster and Gilda rose from the table both, in truth, with a deep sigh of thankfulness.
@@ -6915,13 +6901,14 @@ Then it was that the burgomaster succeeded at last in tearing her away from her 
 “An you have a spark of humanity left in you, my lord,” he said loudly, “order your executioners to be quick about their business.”
 
 ===Chinese===
+
 我们不忍去想那样一位优雅精致的女人，竟跪在这样一个可鄙的懦夫面前。可她偏偏跪了！哀告的、恳求的话语，从她颤抖的唇间倾泻出来。她把泪痕斑斑的脸仰向他，张开双臂抱住他的双膝。她忘记了旁边站着的人——他们又困惑又隐隐生畏——扬神色决然，她父亲心肝俱裂。她什么都忘记了，只记得还有一线机会——一线渺茫的机会——能软化一颗狠毒的心；她不能——不，不能！——眼睁睁看着她爱的男人被拖去受那横死的羞辱。
 
 她许诺了——啊，她把她所有能给的都许诺了！
 
 「我甘愿做您顺从的奴隶，勋爵大人，事事顺从，」她哀求道，嗓音破碎而嘶哑。「做您恩爱的妻子，如您所愿。要我一吻？您要便拿去。我不抗拒！不，我还要发自心底地回您一吻，只求您开恩。」
 
-直到这时，市长才终于把她从那受辱的境地中硬拉了起来。他把她拽起身，搂到怀里，用言语和劝诫，努力唤回她的体面感和自持。而他自己，也只肯降低身价，用一个词向他求告。
+直到这时，市长才终于把她从那受辱的境地中硬拉了起来。他把她拽起身，搂到怀里，用言语和劝诫，努力唤回她的体面感和自持。而他自己，也只肯降低身价，向他求告了这么一句。
 
 「只要你心里还剩着一星半点的人性，勋爵大人，」他朗声说道，「就吩咐你手下的刽子手，叫他们把差事办得利索些吧。」
 
@@ -6955,7 +6942,7 @@ What had she done? In what horrible way had she sinned before God, that His hand
 
 ## XIV Treachery / XIV 变节
 
-### I / 一
+### I / I
 
 ===Original===
 Throughout this harrowing scene the blind man had stood by, pinioned, helpless, almost lifeless in his immobility. The only sign of life in him seemed to be in those weird, sightless orbs, in which the flickering light of the resin torches appeared to draw shafts of an unearthly glow. He was pinioned and could not move. Half a dozen soldiers had closed in around him. Whether he heard all that went on, many who were there at the time declared it to be doubtful. But, even if he heard, what could he have done? He could not even put his hands up to his ears to shut out that awful sound of his beloved wife’s hoarse, spent voice pleading desperately for him.
@@ -6981,7 +6968,7 @@ The face, of course, out of which the light of the eyes had vanished, was inscru
 
 那张脸自然叫人无从索解——眼里的光芒早已熄灭。还有，别忘了，嘴巴半掩在三天未剃的胡须里，污垢与疲惫又把其余种种表情的痕迹抹得干干净净。当然，此人心里必定受着屈辱与狂怒的煎熬，那样的煎熬足以麻木一切肉体的疼痛。可当时他仿佛并不痛苦。的确，有一阵子他看上去简直像是睡着了——一双失明的眼睛大睁着，人却直挺挺地立在那里。
 
-### II / 二
+### II / II
 
 ===Original===
 After Gilda and her father had disappeared on the floor above, the Lord of Stoutenburg, like a wild and caged beast awaiting satisfaction, began pacing up and down the long banqueting-hall. The doors leading into it from the hall had been left wide open, and the men could see his lordship in his restless wanderings, his heavy boots ringing against the reed-covered floor. He held his arms folded across his chest, and was gnawing﻿—yes, gnawing﻿—his knuckles in the excess of his excitement and his choler.
@@ -7015,7 +7002,7 @@ Such a droll fellow! Yawning on the brink of eternity! It was, in truth, a pity 
 
 多滑稽的家伙！站在永恒的边缘上打哈欠！说真的，叫这样的人上绞架，实在可惜！
 
-### III / 三
+### III / III
 
 ===Original===
 Yes, the blind man yawned, loudly and long, like one who is ready for bed. And the harmless sound completed Stoutenburg’s exasperation. He once more gave the harsh word of command:
@@ -7221,7 +7208,7 @@ For awhile the blind man pondered.
 
 「那就先给我松绑吧，扬朋友，」他说，「说真的，我给捆得像只待宰的鸡；然后让我摸摸那酒杯的把手。往后的事咱们再谈。」
 
-### IV / 四
+### IV / IV
 
 ===Original===
 The soldiers sat around the table, watching the blind man with grave attention. At a sign from Jan they soon loosened his bonds. There was something magnetic in the air just then, something that sent sensitive nerves aquiver, and of which these rough fellow were only vaguely conscious. They could not look on that drunken loon without laughing. He was more comical than ever now, with that air of bland beatitude upon his face as his slender fingers closed around the handle of the tankard which Jan had just placed in his hand.
@@ -7231,11 +7218,12 @@ The soldiers sat around the table, watching the blind man with grave attention. 
 The Lord of Stoutenburg watched the blind man, too. A deep furrow between his brows testified to the earnest concentration of his thoughts. The man knew something, or thought he knew, of that his lordship could not be in doubt. The question was, was that knowledge of such importance as the miserable wretch averred, or was he merely, like any rogue who sees the rope dangling before his eyes, trying to gain a respite, by proposing vain bargains or selling secrets that had only found birth in his own fuddled brain. Stoutenburg, remember, was no psychologist. Indeed, psychology did not exist as a science in these days when men were over-busy with fighting, and had no time or desire to probe into the inner workings of one another’s soul.
 
 ===Chinese===
+
 士兵们围桌而坐，神情严肃地注视着盲人。扬一使眼色，他们很快便解开了绳索。此时空气里有种说不出的磁性，一种叫敏感的神经为之震颤的东西——这些粗汉只是模模糊糊地觉着罢了。瞧着那醉鬼，他们没法不发笑。此刻他比先前更滑稽了：扬刚把大酒杯放到他手里，他修长的手指便拢住杯把，脸上带着一派安详的至福神情。
 
 「为了一桶这样的琼浆，我肯把灵魂都卖了，」他说；还没把酒杯举到唇边，就先一副心醉神迷的样子，深深嗅着酒香。
 
-斯托滕贝格勋爵也在注视着盲人。他眉间一道深沟，足见他思虑的高度凝聚。这人知道点什么，或者自以为知道点什么——这一点他大人没有疑问。问题在于：这点见识是否真像那可怜虫宣称的那样要紧，还是他不过跟任何一个眼见绞索悬在眼前的恶棍一样，想靠着空口无凭的讨价还价、或兜售只在他那颗醉脑袋里降生的秘密，来搏一个缓刑。
+斯托滕贝格勋爵也在注视着盲人。他眉间一道深沟，足见他思虑的高度凝聚。这人知道点什么，或者自以为知道点什么——这一点他大人没有疑问。问题在于：这点见识是否真像那可怜虫宣称的那样要紧，还是他不过跟任何一个眼见绞索悬在眼前的恶棍一样，想靠着空口无凭的讨价还价、或兜售只在他那颗醉脑袋里降生的秘密，来搏一个缓刑。别忘了，斯托滕贝格不是什么心理学家。事实上，在那个男人们忙于厮杀、既无闲暇也无兴致去探察彼此内心幽微的年代，心理学作为一门学问尚不存在。
 
 ===Original===
 On the other hand, here was a man, thus his lordship argued to himself, who might know something of the Stadtholder’s plans. He was wont, before he rolled so rapidly down the hill of manhood and repute, to be an inimate of Maurice of Nassau. He might, as lately as yesterday, have been initiated into the great soldier’s plans for repelling this sudden invasion of the land which he had thought secure. The Stadtholder, in truth, was not the man to abandon all efforts at resistance just because his original plans had failed. True, the attempt to rescue Arnheim and Nijmegen had ended in smoke. Marquet and De Keysere were, thanks to timely warning, being held up somewhere by the armies of Isembourg and De Berg. But Maurice of Nassau would not, of a certainty, thus lightly abandon all hopes of saving Gelderland. He must have formulated a project, and Stoutenburg, who was no fool, was far from underestimating the infinite brain power and resourcefulness of that peerless commander. Whether he had communicated that project to this besotted oaf was another matter.
@@ -7357,6 +7345,7 @@ He paused, and once again a look of impish cunning overspread his face. He seeme
 “Amen to that!” the blind man assented. “But for it, I should still have the privilege of beholding your lordship’s pleasing countenance. But at the moment I had no thought save to stop a runaway horse. The Stadtholder was mightily excited, scented that a trap had been laid for him. My friend Klaas again will remember that, after his Highness dismounted he stopped to parley with me upon the moor.”
 
 ===Chinese===
+
 他顿了顿，脸上又爬满那种淘气的狡狯。他仿佛正在为一个性命攸关的时刻蓄势——那真是字面意义上的生死关头。斯托滕贝格一声怒气冲冲的呵斥，把他唤了回来。
 
 「我准备好了，」他谄媚而急切地表态，「听凭他大人的吩咐。」
@@ -7367,7 +7356,7 @@ He paused, and once again a look of impish cunning overspread his face. He seeme
 
 「是——你那次多事，真该天打雷劈！」斯托滕贝格咬着牙咕哝。
 
-「这话阿门！」盲人欣然附和。「可要不是拦了那匹马，我如今哪还有福气瞻仰勋爵大人这张可爱的脸。不过当时我什么也没想，一门心思只想拦住那匹惊马。执政激动得很，嗅出有人给他设了陷阱。我的朋友克拉斯一定也还记得，殿下下了马之后，还特意停在荒原上同我攀谈了几句。」
+「这话阿门！」盲人欣然附和。「要不是多事拦了那匹马，我如今本还有福气瞻仰勋爵大人这张可爱的脸呢。不过当时我什么也没想，一门心思只想拦住那匹惊马。执政激动得很，嗅出有人给他设了陷阱。我的朋友克拉斯一定也还记得，殿下下了马之后，还特意停在荒原上同我攀谈了几句。」
 
 ===Original===
 Nicolaes nodded.
@@ -7531,7 +7520,7 @@ He would be caught like a rat in a trap; and the question was whether it would n
 ===Chinese===
 他将被困得像瓮中之鼠；现在的问题只在于：是不是索性由他把计划施行到底，不去半路拦阻，放他到达磨坊，再从背后收拢合围——那样他面前便只剩两条路：要么困守磨坊投降，要么带着他那支小小的队伍转向须德海（the Zuider Zee）方向，到那里去寻一场葬身鱼腹的结局。
 
-### V / 五
+### V / V
 
 ===Original===
 “I must have a little time to think,” Stoutenburg muttered to himself, after a while.
@@ -7599,11 +7588,12 @@ And still he listened. A vague anxiety seemed to have completely banished sleep,
 The spell continued for a moment or two. A minute, perhaps, went by; then, with an impatient curse, Stoutenburg jumped to his feet, strode rapidly to the window, and, leaning out far over the sill, he listened.
 
 ===Chinese===
+
 他顿住话头，倒抽一口冷气，打了个寒噤；因为他方才转脸去看那个被他诅咒着要遭如此酷刑的盲人——他本以为那人睡着了呢——却正撞上那双失明的眼珠直勾勾地钉着他，仿佛能看穿他、望到他身后去，看见什么潜伏在屋子远角的食尸鬼或幽灵。这无赖那副模样实在邪门、实在骇人，不信上帝也不信魔鬼的扬，竟不由自主地记起母亲早年的教导，在胸口胡乱画了几个含混的十字，好驱走那些必定就潜伏在近旁的邪祟——除了这个失明的人，谁都瞧不见它们。
 
 「又怎么了？」斯托滕贝格皱着眉问。
 
-盲人确实像是在谛听——头前倾着，眼直勾勾望着虚空，听得那样专注——三个叛徒也不由自主跟着听起来。听什么，他们说不上来。敞开的窗扉外，营盘生活的声息照旧传进来：哨兵喝问的口令声、露营的篝火声、兵卒的喧闹声。也许比先前收敛了些，因为大部分人马奔波了一天、又闹了几个时辰，都已躺下睡了。
+盲人确实像是在谛听——头前倾着，眼直勾勾望着虚空，听得那样专注——三个叛徒也不由自主跟着听起来。听什么，他们说不上来。敞开的窗扉外，营盘生活的声息照旧传进来：哨兵喝问的口令声、露营的篝火声、兵卒的喧闹声。也许比先前收敛了些，因为大部分人马连日行军、又闹了几个时辰，都已躺下睡了。
 
 屋内，靠墙的大座钟滴答滴答，平平静静地把一秒又一秒数过去。这时已近午夜。什么也没发生。也不会有什么事发生，来惊扰一支暂时占领着不设防城市的军队惯常的生活秩序。实在说，除非那边那个瞎眼的花子当真说了实话。
 
@@ -7703,7 +7693,7 @@ That was his position now, and that was the cause of the subtle change in him﻿
 
 这便是他此刻的位分，也是他身上那微妙变化的根由——这变化逼着他在那个卑躬屈膝的朋友面前按住蛮野的本能；逼着他竭力在旁人面前装出一副超然于琐碎情欲之上的样子——是执法者，而非恐怖者。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 The minutes sped by, leaden-footed for the impatience of these two men. Nicolaes and Stoutenburg, each trying to appear calm, hardly dared to speak with one another lest their speech betrayed the exacerbation of their nerves.
@@ -7739,6 +7729,7 @@ He was out of breath, having run, he said, all the way from the Joris Poort, whe
 “In both cases the captains sent them back for further information. The fellows were willing enough to go, for a consideration; but the business has become a dangerous one, for the roads to Utrecht and Ede, they averred are already full of the Stadtholder’s vedettes.”
 
 ===Chinese===
+
 他跑得上气不接下气，说是从圣约里斯门（the Joris Poort）一路赶回来的，最新的消息就是在那儿打听到的。
 
 「消息是谁带来的？」他大人问。
@@ -7747,7 +7738,7 @@ He was out of breath, having run, he said, all the way from the Joris Poort, whe
 
 「那些信使现在在哪儿？」
 
-「两处的军官都打发他们回去再探了。那几个家伙看在钱的份上倒也肯去；不过这差事已经成了险差，据他们说，通往乌得勒支和埃德的路上了，早已布满了执政的哨探。」
+「两处的军官都打发他们回去再探了。那几个家伙看在钱的份上倒也肯去；不过这差事已经成了险差，据他们说，通往乌得勒支和埃德的路上，早已布满了执政的哨探。」
 
 ===Original===
 “Bah!” Stoutenburg ejaculated contemptuously. “A device for extorting money!”
@@ -7837,7 +7828,7 @@ Never, in his wildest dreams had he hoped for this. Fate, in very truth, had tir
 
 纵是他最狂乱的梦里，也不曾指望过这个。命运啊，当真砸他砸累了，如今捧出一只满溢的丰饶角，把珍宝一样一样朝他倾泻下来。
 
-### VII / 七
+### VII / VII
 
 ===Original===
 It was Nicolaes who first remembered the blind man.
@@ -7895,11 +7886,12 @@ After Jan’s departure he resumed that restless pacing of his up and down the l
 Less than a quarter of an hour later, the burgomaster arrived, ushered in by Jan. He had apparently not taken off his clothes since he had been upstairs. It was indeed more that likely that he had spent the time in prayer, for Mynheer Beresteyn was a pious man, and the will of God in fortune or adversity was a very real thing to him. With the same dignified submission which he had displayed throughout, he had immediately followed Jan when curtly ordered to do so. But he came down to face the arrogant tyrant for the third time tonight with as heavy a heart as before, not knowing what fresh indignity, what new cruel measure, would be put upon him. Grace or clemency he knew that he could not expect.
 
 ===Chinese===
+
 「你自会明白，我的好克拉斯，」对方不紧不慢地插进来。「你自会明白。我想你准会满意的。」
 
 扬得了话，已经去了。尼古拉斯满腹狐疑，还想追问，斯托滕贝格却分明打定主意，要把自己心里的打算再独占一阵子。
 
-这时早已过了一点钟，天寒地冻。就连那座巍然大壁炉里熊熊燃烧的大柴火，也暖不热这间大屋子。尼古拉斯哆嗦着、打着哈欠，蜷在炉火边，把两只冻得半僵的手互相磕碰。这时候只要能立刻给他一张好床，他大部分的野心都肯拿来换。
+这时早已过了一点钟，天寒地冻。就连那座巍然大壁炉里熊熊燃烧的大柴火，也暖不热这间大屋子。尼古拉斯哆嗦着、打着哈欠，蜷在炉火边，把两只冻得半僵的手互相磕碰。这时候只要能立刻给他一张好床，他大部分的野心都肯拿来换。可斯托滕贝格依旧毫无睡意，显然胸中某种炽热正把寒气挡在筋骨之外。
 
 扬走后，斯托滕贝格又踱起了那焦躁不安的步子，在长长的房间里走来走去。走去，走来，直走得尼古拉斯忍无可忍，恨不能狂叫出声。
 
@@ -8061,7 +8053,7 @@ But Stoutenburg, in this the hour of his greatest triumph, had none of these wea
 
 可斯托滕贝格，在他这凯旋的最高时辰，全无这类软弱。他甚至根本不在乎市长是不是悲恸。他眼下做的事，是走到扬跟前，从扬的腰带上拔出一支手枪。他仔细验看了一遍，然后把它放在桌上，就放在市长坐着的地方近旁。
 
-### VIII / 八
+### VIII / VIII
 
 ===Original===
 A quarter of an hour later the stately house on the quay appeared wrapped in the mantle of sleep. The soldiers, wearied and discontented, had after a good deal of murmuring, finally settled down to rest. They had collected what clothes, blankets, curtains even that they could lay their hands on, and wrapped up in these, they had curled themselves up upon the floor.
@@ -8073,11 +8065,12 @@ Upstairs, Nicolaes had thrown himself like an insentient and wearied mass upon h
 Then suddenly the sharp report of a pistol rang through the silence of the night. Nicolaes jumped from his bed, with a feeling of sheer physical nausea, which turned him dizzy and faint. Stoutenburg had paused abruptly in his febrile wanderings. To the listener it almost seemed as if he could hear his friend’s laboured breathing, the indrawing of a sigh that spoke of torturing suspense.
 
 ===Chinese===
+
 一刻钟后，码头边那座气派的宅子便仿佛披上了睡眠的大氅。士兵们又累又不情愿，嘀咕了老大一阵，总算安顿下来歇息了。他们把能弄到手的衣裳、毯子、甚至连窗帘都搜罗了来，裹在身上，蜷作一团躺在地板上。
 
 不过我们尽可以断定：扬始终醒着，一只耳朵支在那扇通往宴会厅的门上——奉主子之命，他把那扇门在自己身后仔细地关严了。
 
-楼上，尼古拉斯像一段没了知觉的疲惫肉块，把自己掼在那间屋子的床上——孩提时、少年时、青年时他都睡在这间屋里，如今却是以一个黑心叛徒的身份，被往事的追忆和罪孽的鬼影纠缠着。他受不了黑暗，便让一对蜡烛在烛台上点着。他后来究竟睡着没有，连他自己也说不清。可以肯定的是，他没有真正醒着，而是悬在梦的门槛上——这道门槛，对幸福的人而言近乎天堂的门扉，对满载罪孽的灵魂而言，却像地狱的前厅。
+楼上，尼古拉斯像一段没了知觉的疲惫肉块，把自己掼在那间屋子的床上——孩提时、少年时、青年时他都睡在这间屋里，如今却是以一个黑心叛徒的身份，被往事的追忆和罪孽的鬼影纠缠着。他受不了黑暗，便让一对蜡烛在烛台上点着。他后来究竟睡着没有，连他自己也说不清。可以肯定的是，他没有真正醒着，而是悬在梦的门槛上——这道门槛，对幸福的人而言近乎天堂的门扉，对满载罪孽的灵魂而言，却像地狱的前厅。迷迷糊糊间，尼古拉斯还能听见斯托滕贝格在隔壁房里来回踱步，焦躁不安，仿佛一头寻衅游荡的野兽。
 
 忽然，一声手枪的锐响划破夜的沉寂。尼古拉斯从床上跳起来，一阵纯粹的生理性的恶心涌上来，搅得他头晕目眩。斯托滕贝格焦躁的踱步戛然停住。侧耳听着的人几乎觉得，自己能听见隔壁朋友沉重的呼吸，听见一声抽气般的叹息——那是备受煎熬的悬望。
 
@@ -8155,7 +8148,7 @@ He threw himself on the bed with a long sigh of satisfaction, and when spoken to
 
 ## XV The Molen on the Veluwe / XV 费吕韦的磨坊
 
-### I / 一
+### I / I
 
 ===Original===
 Again it is to de Voocht’s highly interesting and reliable “Brieven” that we like to turn for an account of the Lord of Stoutenburg’s departure out of Amersfoort. It occurred at dawn of a raw, dull March morning, and was effected with all the furtiveness, the silence, usually pertaining to a surprise attack.
@@ -8163,6 +8156,7 @@ Again it is to de Voocht’s highly interesting and reliable “Brieven” that 
 The soldiers bivouacking inside that part of the city knew nothing of the whole affair. But few of them did as much as turn in their sleep when his lordship rode through the Koppel-poort, together with four companies of cavaliers. Jan was an adept at arranging these expeditions, and the Lord of Stoutenburg had made a specialty of marauding excursions ever since he had started on his career of treachery against his own country.
 
 His standard-bearer preceded the companies, carrying the sable standard embroidered in silver, with the skull and crossbones, which his lordship had permanently adopted as his device. But they went without drums or pipes, and with as little clatter as may be, choosing the unpaved streets whereon the mud lay thick and effectually deadened the sound of horses’ hoofs.
+
 ===Chinese===
 要记述斯托滕贝格勋爵（The Lord of Stoutenburg）撤离阿默斯福特一事，我们又乐于求诸德·福赫特（de Voocht）那部趣味盎然而又翔实可靠的《书简》（Brieven）了。事情发生在三月一个阴冷晦暗的清晨的拂晓，一切办得鬼祟而悄默，正合突袭行事的惯常做派。
 
@@ -8176,6 +8170,7 @@ A litter taken from the burgomaster’s coach-house and borne by two strong Flem
 Just before dawn, one of the old serving men, who had remained on watch in the house all through the night, brought her some warm milk and bread, which she swallowed eagerly. The burgomaster was with her then. But later on, when the Lord of Stoutenburg desired her presence in the living room, she went to him alone.
 
 That room was the one where, a little more than a week ago, the Stadtholder had held council with the burgomaster and his friends, on the day of her wedding, Her wedding! And she had sat in the little room next to it and played on the virginal so as to attract her beloved to her side. Then had come the hour of parting, and she had with her own hands taken his sword to him and buckled it to his side, and bade him go wither honour and duty beckoned.
+
 ===Chinese===
 一顶从市长（burgomaster）车马房里取来的轿舆，由两匹健壮的佛兰德马拉着，载着贝雷斯坦家的小姐（jongejuffrouw）吉尔达·贝雷斯坦（Gilda Beresteyn），随行在她未来夫君的行列之后。哥哥最后吩咐她收拾行装时，她没有抗拒，也没有任何形式的抗议。大半夜，她都在沉思与祈祷中度过。父亲听见她在房中辗转，凌晨时分便来到她屋里，陪她坐了些时候。尼古拉斯（Nicolaes）一夜无眠，心绪不宁，踱到那条通着大半卧房的长廊里，听见市长压低的语声喃喃不断，偶尔也夹着妹妹的声音。他们说了什么，他听不真切，但他后来能够向斯托滕贝格担保：市长的语调分明是告诫，吉尔达的语调则是隐忍与顺从。
 
@@ -8191,6 +8186,7 @@ But she met Stoutenburg’s mocking glance with truly remarkable serenity. She f
 “I am ready to do your wish, my lord.”
 
 “And you’ll not regret it, Gilda,” he vowed with sudden earnestness; and his sunken eyes lighted up with a kind of fierce ardour which sent a cold shudder coursing down her spine. “By Heaven! you’ll not regret it! You shall be the greatest lady in Europe, the most admired, the most beloved. Aye! With you beside me, I feel that I shall have the power to create a throne, a kingdom, for us both. Queen of the Netherlands, *myn engel*! What say you to this goal? And I your king—”
+
 ===Chinese===
 我的上帝，多少往事啊！
 
@@ -8208,6 +8204,7 @@ Well no doubt it was all for the best. She was ready to come with him, and that,
 “Jan remains here,” he said, “in command of the troops. He will not leave until I send him word.”
 
 Until then, Amersfoort and the lives of all its citizens were in jeopardy. The quick, scared look in her eyes, when he reminded her of this, was sufficient to assure him that she fully grasped the position. Of the Stadtholder’s plans, as betrayed by the informer, she knew, of course, nothing. Better so, he thought. The whole thing, when accomplished, when he—Stoutenburg—was made master of Gelderland, the Stadtholder a prisoner in his hands, the United Provinces ready to submit to him, would be a revelation to her—a revelation which would make her, he doubted not, a proud and happy woman, rather than a mere obedient slave.
+
 ===Chinese===
 他顿住话头，细细端详她的脸色，心里疑惑：那个醉醺醺的蠢汉——她旧日的情人，如今正死在楼下的房间里，死于一位蒙羞的父亲、一位义愤的爱国者复仇之手——这些她知道多少。可她神色那般安详，他于是断定她一无所知。市长显然有意暂且让她避开这又一重恐怖与羞辱。
 
@@ -8217,7 +8214,7 @@ Until then, Amersfoort and the lives of all its citizens were in jeopardy. The q
 
 在那之前，阿默斯福特全城百姓的身家性命都悬着呢。他一提这一点，她眼中便掠过一丝惊惧，单这个便足以让他确信：她全然明白自己的处境。至于执政的计划——也就是告密者出卖的那些——她自然一无所知。这样倒好，他想。等一切办成，等他——斯托滕贝格——做了海尔德兰的主人，执政成了他掌中的囚徒，联省俯首听命于他，那时自会让她大开眼界——他毫不怀疑，那一番揭幕将使她成为一个骄傲幸福的女人，而不再只是一个俯首帖耳的奴隶。
 
-### II / 二
+### II / II
 
 ===Original===
 In the meanwhile, he had strictly enjoined Jan to leave the banqueting hall undisturbed.
@@ -8227,6 +8224,7 @@ In the meanwhile, he had strictly enjoined Jan to leave the banqueting hall undi
 In the hurry and excitement of the departure, the soldiers, who in the night had been roused by the pistol shot, forgot that unimportant event. Certain it is that not one of them did more than cursorily wonder what it had been about. Then, as no one gave reply, the matter was soon allowed to fall into oblivion. At one moment, Stoutenburg who was standing in the hall waiting for Gilda, felt tempted to go and have a last look on his dead enemy; but the key was not in the lock and he would not send to the burgomaster for it.
 
 It was better so.
+
 ===Chinese===
 这其间，他已严令扬不得惊动宴会厅。
 
@@ -8244,6 +8242,7 @@ Just then Gilda came down the stairs. She was accompanied by her old waiting wom
 “I thank you, my lord,” she replied coolly. “My father is as well as I can desire.”
 
 The litter was her own. Oft had she travelled in it between Haarlem and Amersfoort, when the weather was too rough for riding. Those had been happy journeys to and fro, for both homes were dear to her. Both now had become hallowed through the presence in them of her beloved. To Stoutenburg, who watched her keenly while she crossed the hall, it seemed as if once she glanced round in the direction of the banqueting room, and craned her neck as if trying to catch whatever faint sound might be coming from there. She appeared to shiver, and drew her fur cloak closer round her shoulders, her lips moved slightly as if murmuring. Stoutenburg thought that she was bidding a last farewell to the man who she could not bring herself to forget or to despise and an acute feeling of unbridled jealousy shot through him like a poisoned dart—jealousy even of the dead.
+
 ===Chinese===
 正这时，吉尔达下楼来了。老侍女玛丽亚（Maria）陪着她；她裹着皮裘斗篷、戴着兜帽，已是整装待发。看样子，她已同父亲诀别过了，也已安命，就此与他分离。
 
@@ -8253,7 +8252,7 @@ The litter was her own. Oft had she travelled in it between Haarlem and Amersfoo
 
 这顶轿舆本是她自己的。从前天气恶劣、不宜乘马时，她常坐着它往返于哈勒姆与阿默斯福特之间。那一趟趟来回都是快乐的旅程，因为两个家于她都是可亲的。而如今，两处宅子都因心上人在其中驻留过而成了圣地。斯托滕贝格目光锐利地望着她穿过厅堂，只觉她仿佛朝宴会厅的方向回望了一眼，伸着脖颈，像要捕捉从那边透出的哪怕最微弱的声响。她似乎打了个寒噤，把皮裘往肩头拢紧了些，嘴唇微微翕动，似在喃喃低语。斯托滕贝格心想，她这是在向那个她始终忘不掉、也鄙夷不起来的男人作最后的告别；一股狂纵的醋意像一支毒镖穿透了他——连死人他也要嫉妒。
 
-### III / 三
+### III / III
 
 ===Original===
 A mounted scout led the way, to clear the road of encumbrance that might retard progress. After him came the standard-bearer. Twelve Spanish halberdiers followed, the shafts of their halberts swathed in black velvet, behind them one hundred cavaliers, who were armed with muskets, and a hundred more carrying lances. Then came the litter, which was covered in leather with richly stamped leather curtains, at the sides, the shafts, front and back, supported by heavy Flemish horses, which were sumptuously caparisoned and plumed. The Lord of Stoutenburg rode on one side of the litter and Nicolaes on the other, and behind it came two more companies of musketeers and lancers.
@@ -8261,6 +8260,7 @@ A mounted scout led the way, to clear the road of encumbrance that might retard 
 The way lay through the Koppel-poort and then straight across the Veluwe, on the road which runs to the north of Amersfoort, thus avoiding any possible encounter with the Stadtholder’s vedettes. Stoutenburg’s intention was to await Maurice of Nassau’s coming at the molen, not to offer him battle in the open.
 
 The road was lonely at this early hour, and a cutting wind blew across from the Zuider Zee, chasing the morning mist before it. Already on the horizon above the undulating tableland, the pale wintry sun tinged that mist with gold. Stoutenburg’s keen hawklike eyes searched the distance before him as he rode.
+
 ===Chinese===
 一名骑马的探子在前面开路，清除道上一应可能耽搁行程的障碍。他后面是旗手。随后是十二名西班牙戟兵，戟杆裹着黑天鹅绒；再后面是一百名持火枪的骑兵，另有一百名擎长枪。然后才是那顶轿舆，舆身蒙着皮革，两侧挂着压花富丽的皮幔，前后舆杆由几匹健壮的佛兰德重马驾着，马披华饰，冠插羽翎。斯托滕贝格勋爵骑马行在轿舆一侧，尼古拉斯行在另一侧，舆后还跟着两队火枪兵与长枪骑兵。
 
@@ -8274,6 +8274,7 @@ A little after seven o’clock, Barneveld was reached, and a brief halt called o
 Gilda did not leave her litter during the halt. Maria, who had been riding on a pillion behind one of the equerries, who she roundly trounced and anathematized all the way, came and waited on her mistress. But Stoutenburg and Nicolaes kept with unwonted discretion, or mayhap indifference, out of her way.
 
 The halt, in truth, lasted less than a couple of hours. By nine o’clock the troop was once more on the way, and an hour later on the high upland, out toward the east, the lonely molen loomed, portentous and weird, out of the mist.
+
 ===Chinese===
 七点刚过，队伍抵达巴讷费尔德，在城外传令稍驻，探子们进城采买粮秣。这些居民被不速之客的降临吓破了胆，任凭人家把财物搜刮了去，不敢反抗。任凭怎样盘问，他们也实在说不出多少消息。他们确曾听说，埃德已落入西班牙人之手，阿默斯福特也遭了同样的命运。探报的信差带来了这个千真万确的消息，还带来许多骇人的谣传，把轻信的百姓吓得魂不附体，也为斯托滕贝格的到来铺平了道路。他那一面黑旗，连同旗上狰狞的徽记，彻底镇服了巴讷费尔德那些本分的市民：城中没有驻军保护他们，他们觉得最稳妥的，还是装出几分善意，顺从大人阁下的号令，总强过眼看着小城遭劫、市民被掳，拴在征服者的队伍后头当俘虏。
 
@@ -8281,7 +8282,7 @@ The halt, in truth, lasted less than a couple of hours. By nine o’clock the tr
 
 这一场驻留，其实不足两个钟头。到九点钟，队伍重新上路；一个钟头之后，在高高的台地上，朝东一面，那座孤零零的磨坊（molen）从雾气中隐隐浮现，森然可怖，怪异不祥。
 
-### IV / 四
+### IV / IV
 
 ===Original===
 The spies of the Stadtholder, who had, according to Diogenes’ statement, spoken of the molen as Stoutenburg’s camp, where he had secreted great stores of arms and ammunition, had in truth been either deceived or deceivers.
@@ -8289,6 +8290,7 @@ The spies of the Stadtholder, who had, according to Diogenes’ statement, spoke
 The molen was lonely and uninhabited, as it had always been. No sign of life appeared around it, or sign of the recent breaking of a camp. True, here and there upon the scrub in the open, the scorched rough grass or a heap of ashes, indicated that a fire had been lit there at one time; whilst under the overhanging platform, the trampled earth converted into mud, and certain debris of straw and fodder, accused the recent presence of horses and of men.
 
 But only a few. As to whether the stores of arms and ammunition were indeed concealed inside the millhouse itself, it was impossible to say from the mere aspect of the tumbledown building. Whatever secret the molen contained, it had succeeded in guarding inviolate up to this hour.
+
 ===Chinese===
 执政的探子们——据第欧根尼（Diogenes）的说法，他们曾把这座磨坊说成斯托滕贝格的营地，说他在此秘藏了大批兵器弹药——其实不是受了蒙蔽，便是存心骗人。
 
@@ -8302,6 +8304,7 @@ Standing as it did upon a high point of the arid upland, the molen dominated the
 It was in this gorge, secluded from the prying eyes of possible vedettes, that Stoutenburg had put up his camp ere he embarked upon his fateful expedition to Amersfoort, and it was here that he disposed the bulk of his troop: horses, men and baggage, under the command of Nicolaes Beresteyn; whilst he himself, with a bodyguard of fifty picked men, took up his quarters in the molen.
 
 The plan of action was simple enough. The fifty men would remain concealed in and about the building, until the Stadtholder thinking the place deserted, walked straight into the trap that had been laid for him. Then, at the first musket shot, the men from the camp below were to rush up the sloping ground with a great clatter and much shouting and battle cry.
+
 ===Chinese===
 磨坊矗立在干旱台地的高处，俯临整个费吕韦。西面——执政将从那面到来——一道平缓起伏的长坡逶迤而下，直通巴讷费尔德与埃德、阿默斯福特与乌得勒支；而在屋后东面，地面陡然下跌，直落到下方一道窄窄的峡沟里。
 
@@ -8315,6 +8318,7 @@ The Stadtholder’s troops wholly unprepared for the attack would be thrown into
 “Welcome home, *myn engel*!” had been his semi-ironical, wholly triumphant greeting to Gilda when her litter came to a halt and he dismounted in order to conduct her into the molen.
 
 She gave him no answer, but allowed her hand to rest in his and walked beside him with a firm step through the narrow door which gave on the interior of the millhouse. She looked about her with inquiring eyes that had not a vestige of terror in them. Almost, it seemed, at one moment as if she smiled.
+
 ===Chinese===
 执政的部队对这场突袭毫无防备，必然陷于大乱；接踵而至的慌乱既无可避免，败溃便注定了。至于执政本人休想脱身，斯托滕贝格自会亲自料理。
 
@@ -8330,6 +8334,7 @@ Did her memory conjure back just then the vision of that other molen, the one at
 “Your wishes are my laws, *myn schat*,” he replied airily. “I entreat you to look on this somewhat dilapidated building only as a temporary halt, where nothing, alas! can be done for your comfort. I trust you will not suffer from the cold, but absolute privacy you shall have. The loft up those narrow steps is entirely at your disposal, and your woman shall come to you immediately.”
 
 Indeed, he called at once through the door, and a moment or two later Maria appeared, reduced to silence for the nonce by a wholesome fear. Stoutenburg, in the meanwhile, still with that same ironical gallantry, had conducted Gilda to the narrow, ladder-like steps which led up to the loft. He stood at the foot, watching her serene and leisurely progress.
+
 ===Chinese===
 就在那一刻，她的记忆可曾唤回另一座磨坊的光景——赖斯韦克（Ryswick）的那一座？短短三个月前，多少大事在那里发生，这位骄横的僭主又在那里扮演过一个多么不堪的角色！也许吧。可以肯定的是，她转向他时毫无倔抗之意，倒几乎带着一点柔婉恳求的神气。
 
@@ -8347,6 +8352,7 @@ She turned for a second, then, and looked down on him. But her eyes were quite i
 The huge fur coat concealed the lines of her graceful figure, but one perfect hand rested upon the rail, and the other peeped out like a flower between the folds of her cloak. He all but lost his head when he gazed on her, and met those blue eyes that still held a mystery for him. But, with Stoutenburg, ambition and selfishness always waged successful warfare even against passion, and at this hour his entire destiny was hanging in the balance.
 
 The look wherewith he regarded her was that of a conqueror rather than a lover. The title of the English play had come swiftly through his mind: *The Taming of the Shrew*. In truth, Nicolaes had been right. Women have no use for weaklings. It is their master whom they worship.
+
 ===Chinese===
 「您多么有见识啊，小姐（mejuffrouw），」他满意地叹道。「又多么动人心魄！」
 
@@ -8364,14 +8370,16 @@ Just one word of warning did he give her ere she finally passed out of his sight
 “No,” she replied simply. “I will not be afraid.”
 
 “You will be safe here with me until we can continue our journey east or south. It will depend on what progress de Berg has been able to make.”
+
 ===Chinese===
+
 在她终于走出他的视野之前，他只给了她一句告诫。
 
 「待会儿会有厮杀的声响，我的天使，」他漫不经心地说。「没什么好惊慌的。多半是同哨探遭遇。放几枪罢了。您不会害怕吧？」
 
 「不会，」她简单地答道。「我不害怕。」
 
-「您同我待在这里，安然无恙，直到我们能继续上路，往东或往南。那要看德·贝格（de Berg）打进展得如何了。」
+「您同我待在这里，安然无恙，直到我们能继续上路，往东或往南。那要看德·贝格（de Berg）进展得如何了。」
 
 ===Original===
 She gave a slight nod of understanding.
@@ -8381,6 +8389,7 @@ She gave a slight nod of understanding.
 Encouraged by her gentleness, he went on more warmly:
 
 “And at the hour when we leave here together, *myn schat*, a runner will speed to Amersfoort with order to Jan to evacuate the city. The burgomaster will be in a position to announce to his fellow-citizens that they have nothing to fear from a chivalrous enemy, who will respect person and property, and who will go out of the gates of Amersfoort as empty-handed as he came.”
+
 ===Chinese===
 她微微颔首，表示理会。
 
@@ -8396,6 +8405,7 @@ Whereupon he made her a low and respectful bow, stood aside to allow the serving
 Just for a little while he remained quite still, listening to her footsteps overhead. His lean, sharp-featured face expressed nothing but contentment now. Success—complete, absolute—was his at last! Less than a fortnight ago, he was nothing but a disappointed vagrant, without home, kindred, or prospects; scorned by the woman he loved; despised by a successful rival; an outcast from the land of his birth.
 
 Today, his rival was dead—an object of contempt, not even of pity, for every honest man; while Gilda, like a ripe and luscious fruit, was ready to fall into his arms. And he had his foot firmly planted on the steps of a throne.
+
 ===Chinese===
 说罢，他朝她深深一躬，毕恭毕敬，又侧身让开，好教侍女跟上自家小姐。吉尔达对他最后那篇堂而皇之的长篇大论，只低低地、含糊地应了一句：「谢谢您，勋爵大人。」随即快步登上踏级，终于在上层楼面走出了他的视野。
 
@@ -8403,7 +8413,7 @@ Today, his rival was dead—an object of contempt, not even of pity, for every h
 
 而今天，他的情敌死了——在每一个正派人眼里，那不过是一件只配鄙夷、连怜悯都不值的东西；吉尔达呢，像一枚熟透甘美的果子，眼看就要落进他的怀抱。而且，他的一只脚已经稳稳踏上了御阶。
 
-### V / 五
+### V / V
 
 ===Original===
 And now the midday hour had gone by, and silence, absolute, reigned in and around the molen. Stoutenburg had spend some time talking to the captain in command of his guard, had himself seen to it that the men were well concealed in the rear of the molen. The horses had been sent down to the camp so as to preclude any possibility of an alarm being given before the apportioned time. Two men were stationed on the platform to keep a lookout upon the distance, where anon the Stadtholder and his troop would appear.
@@ -8413,6 +8423,7 @@ Indeed, everything was ordained and arranged with perfect precision in anticipat
 But even if he had lied, even if the Stadtholder had not planned this expedition, or, having planned it, had abandoned it or given up the thought of leading it in person—even so, Stoutenburg was prepared to be satisfied. Already his busy brain was full of plans, which he would put into execution if the present one did not yield him the supreme prize. Gilda was his now, whatever happened. Gilda, and her wealth, and the influence of the Burgomaster Beresteyn, henceforth irrevocably tied to the chariot wheel of his son-in-law. A vista of riches, of honours, of power, was stretched out before the longing gaze of this restless and ambitious self-seeker.
 
 For the nonce, he could afford to wait, even though the hours crept by leaden-footed, and the lookout men up on the platform had nothing as yet to report. The soldiers outside, wrapped up in horse-blankets, squatted against the walls of the dilapidated building, trying to get shelter from the cutting north wind. They had their provisions for the day requisitioned at Barneveld; but these they soon consumed for want of something better to do. The cold was bitter, and anon an icy drizzle began to fall.
+
 ===Chinese===
 如今正午已过，磨坊内外，一片绝对的寂静。斯托滕贝格花了些时辰同统带卫队的上尉交谈，又亲自查看，务必使人马妥帖地藏进磨坊后身。马匹都已打发下山进了营盘，免得在指定时刻之前有半点走漏风声的可能。平台上派了两名士兵，瞭望远方——执政和他的人马，转眼就要从那面出现了。
 
@@ -8422,7 +8433,7 @@ For the nonce, he could afford to wait, even though the hours crept by leaden-fo
 
 眼下，他等得起，哪怕时辰迈着铅脚步子磨蹭，哪怕平台上瞭望的士兵至今无可禀报。屋外的士兵裹着马毯，蹲靠在破楼的墙根下，想躲一躲砭骨的北风。他们当日的口粮是在巴讷费尔德征来的；可闲得发慌，不多时便吃了个精光。天冷得厉害，转眼又落起冰冷的蒙蒙细雨来。
 
-### VI / 六
+### VI / VI
 
 ===Original===
 Stoutenburg, inside the millhouse, had started on that restless pacing up and down which was so characteristic of him. He had ordered the best of the provisions to be taken up to the jongejuffrouw and her maid. He himself had eaten and had drunk, and now he had nothing to do but wait. And think. Anon he got tired of both, and when he heard the women moving about overhead, he suddenly paused in his fretful wanderings, pondered for a moment or two, and then went resolutely up the stairs.
@@ -8430,6 +8441,7 @@ Stoutenburg, inside the millhouse, had started on that restless pacing up and do
 Gilda was sitting on a pile of sacking; her hands lay idly in her lap. With a curt word of command, Stoutenburg ordered the waiting woman to go below.
 
 Then he approached Gilda, and half-kneeling, half-reclining by her side, he tried to take her hand. But she evaded him, hid her hands underneath her cloak. This apparently vastly amused his lordship, for he laughed good-humouredly, and said, with an ardent look of passionate admiration:
+
 ===Chinese===
 磨坊屋里，斯托滕贝格开始了那种他特有的、心神不定的一来一去的踱步。他吩咐把最好的吃食给小姐和她的侍女送上楼去。他自己吃过也喝过了，如今除了等待，再无事可做。还有思索。不多时，两样他都腻了；听见女人们在头顶上走动，他忽然在焦躁的徘徊中收住脚，思忖了一两分钟，随即毅然上楼。
 
@@ -8443,6 +8455,7 @@ Then he approached Gilda, and half-kneeling, half-reclining by her side, he trie
 Then, as she made no sign either of defiance or comprehension, but sat with eyes strained and neck craned forward, almost as if she were listening, he raised himself and sat down upon the sacking close beside her. She puzzled him now, as she always did; and that puzzlement added zest to his wooing.
 
 “I was waxing so dejected down below,” he said, and leaned forward, his lips almost touching the hood that kept her ears concealed. “Little did I guess that so much delight lay ready to my hand. Time is a hard taskmaster to me just now, and I have not the leisure to make as ardent love to you as I would wish. But I have the time to gratify a fancy, and this I will do. My fancy is to have three kisses from your sweet lips on mine. Three, and no more, and on the lips, *myn schat*.”
+
 ===Chinese===
 「这正是你叫人心醉的地方，我的天使。从来没有两回是同一个样子的。方才你还温顺得像只鸽子；这会儿我又看见那只小雌狐，打那双奇妙的蓝眼睛里窥伺我了。好啊！」他心满意足地叹了一声，又接着说，「我不抱怨。在你身边过日子，我的爱人（*myn geliefde*），永远不会乏味。驯服一头美丽的悍妇，其乐无穷，永远是男子汉的运动。」
 
@@ -8456,6 +8469,7 @@ In an instant his arms were round her. But equally suddenly she had evaded him. 
 The dim afternoon light which came but shyly peeping in through two small windows high up in the walls, failed to reach this angle of the loft where Gilda had found shelter. With this dim background behind her, she appeared like some elusive spectre, an apparition, without form or substance, her face and hands alone visible.
 
 When she escaped him, Stoutenburg had cursed, as was his wont, then struggled to his feet and tried to carry off the situation with an affected laugh. But somehow the girls’ face, there in the semidarkness, gave him an unpleasant, eerie sensation. He did not follow her, but paused in the centre of the loft, laughter dying upon his lips.
+
 ===Chinese===
 转瞬间，他的双臂已经箍住她。可她也同样突然地挣脱了。她跳起来，像野兔一般迅捷，直奔阁楼最远的一头，随即隐在一根横梁后面不动了，双臂抱着梁柱撑住身子，那张绷紧发白的脸，在幽暗里只能约略辨出轮廓。
 
@@ -8471,6 +8485,7 @@ He was looking straight at her while he spoke. And she returned his glance, but 
 And suddenly, even as he gazed, the man’s expression slowly underwent a change. First the arrogance died out of it, the forced irony. Every line became set, then rigid, and more and more ashen in hue, until the whole face appeared like a death-mask, colourless and transparent as wax, the jaw dropping, the lips parted as for a cry that would not come. And the sunken eyes opened wider and wider, and wider still as they gazed, not on Gilda any longer, but into the darkness behind her, whilst the whole aspect of the man was like a living statute of horror and of a nameless fear.
 
 Then suddenly, right through the silence and above the weird patter of the rain, there rang a sound which roused the very echoes that lay dormant among the ancient rafters. So strange a sound was it that when it reached his ear, Stoutenburg lost his balance and swayed on his feet like a drunken man; so strange that Gilda, her nerves giving way for the first time under the terrible strain which she had undergone, buried her face against her arms, whilst a loud sob broke from her throat. Yet the sound in itself was neither a terrifying nor a tragic one. It was just the sound of a prolonged and loud peal of laughter.
+
 ===Chinese===
 「还要我再提醒你一次么，你这小泼妇，」他摆出一副大呼小叫的架势说道，「扬还在阿默斯福特，只要我高兴，随时可以再派一名信使去传令：天黑之前，叫那座可诅咒的城烧成一片火海？」
 
@@ -8488,6 +8503,7 @@ Just for a few seconds, superstitious fear held the miscreant gripped by the thr
 “Spectre or demon, which are you?”
 
 “Both, you devil!” the mocking voice gave reply. “And I would send you down to hell and shoot you like a dog where you stand, but for the noise which would bring your men about mine ears.”
+
 ===Chinese===
 「我的圣徒在上！」一个欢快的声音纵声起誓。「依我看，勋爵大人可没想到会在这儿见到我吧！」
 
@@ -8505,6 +8521,7 @@ Just for a few seconds, superstitious fear held the miscreant gripped by the thr
 He seemed to speak involuntarily, as if sheer terror was forcing the words through his bloodless lips. Suddenly he uttered a hoarse cry:
 
 “*A moi!* Somebody there! *A moi!*”
+
 ===Chinese===
 「你自己下地狱去吧，你这无耻的蠢货（*plepshurk*）！」斯托滕贝格喝道，奋力想抖落那份把他变成懦夫的迷信恐惧。他摸索佩剑，总算把它从鞘里拔了出来，一面暗骂自己腰带上没带手枪。
 
@@ -8522,6 +8539,7 @@ But the walls of the old molen were thick, and his voice, spent and still half-c
 And, sword in hand, he rushed upon his mocking enemy. A blind man! Bah! What had he to fear? The rogue had in truth thrust Gilda behind him. He stood there, with one of those short English daggers in his hand, which had of late put the fine Toledo blades to shame. But a blind man, for all that! How he had escaped out of Amersfoort, and by whose connivance Stoutenburg had not time to think. But the man was blind. Every phase of last evening’s interview with him—the vacant eyes, the awkward movements—stood out clearly before his lordship’s mental vision, and testified to that one fact; the man was blind and helpless.
 
 Crouching like a feline creature upon his haunches, Stoutenburg was ready for a spring. His every movement became lithe and silent as that of a snake. He had marked out to himself just how and where he would strike. He only waited until those eyes—those awful eyes—ceased to look on him. But their glance never wavered. They followed his ever step. They mocked and derided and threatened withal! By Satan and all his hordes! those stricken orbs could see!
+
 ===Chinese===
 可老磨坊的墙壁厚实，他的嗓音已然力竭，又还被那幽灵现身的恐怖噎住了半截，不肯替他出力。声音传不了那么远。小窗派不上用场；士兵们都在屋外后身，听不见；楼下面只有一个老侍女。
 
@@ -8539,6 +8557,7 @@ He flew down the few steps, nearly fell headlong in the act, for his nerves were
 “Five and four,” the lean vagabond was saying. “How many does that make?”
 
 “Eight, you loon!” the other replied. “My turn now.”
+
 ===Chinese===
 这个确信究竟在哪一瞬钻进斯托滕贝格备受煎熬的脑袋，他自己也说不上来。可它突然就在那儿了。一刹那间，他的胆气散了个干净。一身冰冷的汗水涔涔而下。他头晕目眩，双膝发软，长剑从失了知觉的手里掉落在地。随后，他一声急促嘶哑的喊叫，转身便逃。他一脚已踏上通向楼下房间的那道梯子最上一级。身后一阵拖长的嘲弄大笑，仿佛给他插上了翅膀。而下面——自由，是啊，何止自由！——正向他招手。下面只有一个老太婆，他的士兵就在屋外。众神哪！他害怕，真是傻瓜！
 
@@ -8556,10 +8575,12 @@ The situation was indeed one to send a man out of his senses. Stoutenburg, for o
 And suddenly fear fell away from him. The trembling of his limbs ceased, his vision became clear, his mind alert. Even around his quaking lips there came the ghost of a smile.
 
 His senses, keyed up by the imminence of his danger, had seized upon a sound which came from outside, faint as yet, but very obviously drawing nearer. In the semidarkness and with his head buzzing and his nerves tingling, he could not distinguish either the quality of the sound nor yet the exact direction whence it came. But whatever it was—even if it was not all that he hoped—the sound was bound to set his soldiers on the alert; and if he could only temporize with those ruffians for a minute or two, the very next would see the captain of his guard rushing in to report what was happening: That Stadtholder sighted, the signal given, Nicolaes Beresteyn coming swiftly to the rescue.
+
 ===Chinese===
+
 他们自顾自继续赌下去，全不理会勋爵大人——他钉在原地，四肢发颤，浑身汗透，像一头眼看着陷阱慢慢合拢过来的困兽。
 
-这局面，实在能把人逼疯。有一瞬间，斯托滕贝格真觉得自己要疯了。他看看门，又看看梯级，再回头看看门，拿不准哪一条才是他唯一的生路。他若喊叫，能有人听见么？他那两个恶棍动手杀他之前，他的士兵来得及赶到么？他敢不敢夺门硬冲？要不——不可想象，他——斯托滕贝格——竟会站在这里，任三个恶徒摆布，全然无能为力，而墙外不出五十步远的地方，明明有五十名执兵之士，专为护卫他的人身而设。
+这局面，实在能把人逼疯。有一瞬间，斯托滕贝格真觉得自己要疯了。他看看门，又看看梯级，再回头看看门，拿不准哪一条才是他唯一的生路。他若喊叫，能有人听见么？那两个恶棍动手杀他之前，他的士兵来得及赶到么？他敢不敢夺门硬冲？要不——不可想象，他——斯托滕贝格——竟会站在这里，任三个恶徒摆布，全然无能为力，而墙外不出五十步远的地方，明明有五十名执兵之士，专为护卫他的人身而设。
 
 陡然间，恐惧从他身上褪了下去。四肢的颤抖止了，眼目清明，心神警醒。就连他哆嗦的唇边，也浮起了一丝笑影。
 
@@ -8575,6 +8596,7 @@ Therefore, in the face of his own imminent peril, the Lord of Stoutenburg no lon
 “Six!”
 
 “Blank, by Beelzebub! My luck is dead out today.”
+
 ===Chinese===
 因此，纵然大祸悬在头顶，斯托滕贝格勋爵也不再害怕，只是紧张地、生机勃勃地期待着。那两个卑劣之徒呢，看上去却什么也没听见。至少，他们照赌不误，胖子那笛子似的高尖嗓音，同他同伴的低沉喉音此起彼伏：
 
@@ -8592,6 +8614,7 @@ And the sound drew nearer. There was no mistaking it. Men running. The clatter o
 Stoutenburg, like a feline at bay, waited.
 
 Then, all at once, a musket shot rang through the air, then another, and yet another; and all at once the whole air around was alive with sounds. The clang of arms; the lusty battle cries. Men out there had come to grips. In the drenching rain they were at one another’s throats.
+
 ===Chinese===
 声音更近了。错不了。人在奔跑。兵甲铿锵。还有马匹。刨蹄声、嚼衔声，乱成一片的嘈杂，那两个恶徒不可能听不见。阁楼上也没有一点声响传下来。然而吉尔达正在那上头，同那个可怜的蠢货在一起——无论往后还出什么事，此人从今在她面前，注定就是个告密者和骗子了。至少，这是桩事实。这人为了保住自己那条可怜的性命，出卖了他的主子；市长则因为一阵愚蠢的心软，默许了他的逃脱。可事实终归是事实。执政正在逼近。再过几分钟——也许几秒钟——这场可怕的冒险，便将见出最后凯旋的结局。
 
@@ -8607,6 +8630,7 @@ The two caitiffs quietly put aside their dice and rose to their feet. They stood
 But he, Stoutenburg, was unarmed, and could not push past those two assassins who were guarding the door. He bethought himself of his sword, which lay on the floor of the loft. He turned with a sudden impulse to get hold of it at all costs, and was met at the very foot of the steps by the man who had baffled him at every turn.
 
 Diogenes, sword in hand, did not even pause to look on his impotent enemy. With one spring, he was across the floor and out by the door, which one of the ruffians immediately closed behind him.
+
 ===Chinese===
 两个卑劣之徒悄悄搁下骰子，站起身来。他们背朝着大门站定，眼睛盯住了勋爵大人。
 
@@ -8624,6 +8648,7 @@ It had all happened swifter even than thought. Stoutenburg, trapped, helpless, m
 But the fat *runnion* merely turned to the lean one, and the look of understanding which passed between them sent an icy shudder down his lordship’s spine. He knew that from these two he could expect no mercy. A hoarse cry of horror escaped his lips as he saw that each held a dagger in one hand.
 
 Then began that awful chase when man becomes a hunted beast—that grim game of hide-and-seek, with the last issue never once in doubt. The Lord of Stoutenburg trapped between these narrow walls, ran round and round like a mouse in a cage; now seeking refuge behind a girder, now leaping over an intervening obstacle, now crouching, panting and bathed in sweat, under cover of the gloom. And no one spoke; no one called. Neither the hunted nor the hunters. It seemed as if a conspiracy of silence existed between them; or else that the nearness of death had put a seal on all their lips.
+
 ===Chinese===
 这一切来得比思想还快。斯托滕贝格落了网，无路可走，说实话与其说是吓破了胆，不如说是懵了神智，却还相信他眼下这走投无路的处境会有一个吉利的收场。他忽然想到，兴许可以从那两个潜在的杀人凶徒手里，买得一条生路。
 
@@ -8639,6 +8664,7 @@ Out there the clang of battle appeared more remote. Nothing seemed to occur in t
 Already the trapped creature was getting exhausted. Once or twice he had come down on his knees. His eyes were growing dim. His breath came and went with a wheezing sound from his breast. It was not just two murderous brigands who were pursuing him, but Nemesis herself, with sword of retribution drawn, in her hand an hourglass, the sands of which were running low.
 
 All at once the miscreant found himself at the foot of the steps, and, blindly stumbling, he ran up to the loft—instinctively, without set purpose save that of warding off, if only for a minute, the inevitable end.
+
 ===Chinese===
 外面，厮杀的铿锵听上去更远了。磨坊左近似乎毫无动静。一切都从远处传来，越过费吕韦的原野，压过雨点的敲打与风的呜咽，穿进老磨坊的椽木。鼓点般的闷响，铠甲棱角的磕碰，长枪长戟与钢铁的铿锵；火枪轰然的炸响，链条与车轮刺耳的磨轧。可全都在远处，不在这儿。不在磨坊外面，而在下面那道峡沟里，尼古拉斯扎营的地方。我的天，这是什么意思？
 
@@ -8646,7 +8672,7 @@ All at once the miscreant found himself at the foot of the steps, and, blindly s
 
 陡然间，这恶徒发觉自己已到了梯级脚下，便跌跌撞撞、盲盲目目地奔上阁楼去——全凭本能，谈不上什么盘算，只求把那不可避免的结局，哪怕多挡开一分钟。
 
-### VII / 七
+### VII / VII
 
 ===Original===
 Gilda was standing at the top of the steps with neck craned forward, her hands held tightly to her breast, her whole attitude one of nameless horror. She had been listening to the multifarious sounds which came from outside, and the natural, womanly fear for the safety of her beloved had been her one dominant emotion.
@@ -8654,6 +8680,7 @@ Gilda was standing at the top of the steps with neck craned forward, her hands h
 She had heard nothing else for a time, until suddenly she caught one or two stray sounds of that grim and furtive fight for life which was going on down below. She had reached the top of the steps, and tried to peer through the gloom to ascertain whose were those stealthy, swift footfalls so like those of a hunted beast, and whose the heavy, lumbering tread that spoke of stern and unwavering pursuit. At first she could see nothing, and the very silence which lay like a pall upon the grim scene below struck her with a sense of paralysing dread.
 
 Then she caught sight first of one figure, then of another, as they crossed her line of vision. She could distinguish nothing very clearly—just those slowly moving figures—and for a moment or two felt herself unable to move. Then she heard the laboured breathing of a man, a groan as of a soul tortured with fear, and the next instant the Lord of Stoutenburg appeared, stumbling up the narrow steps.
+
 ===Chinese===
 吉尔达立在梯级顶端，脖颈前伸，双手紧紧按在胸口，整个姿态透着一种无以名状的恐怖。她一直在听外面传来的种种声响，而为心上人安危担着的那份女人天生的忧惧，便是她心头压倒一切的情绪。
 
@@ -8667,6 +8694,7 @@ At sight of her he fell like an inert thing with a husky cry at her feet. His ar
 “Gilda, save me!” he whispered hoarsely. “For the love of Heaven! They’ll murder me! Save me, for pity’s sake! Gilda!”
 
 He sobbed and cried like a child, abject in his terror, loathsome in his craven cowardice. Gilda could not stir. He held her with his arms as in a vise. She would have given worlds for the physical strength to wrench her gown out of his clutch, to flee from the hated sight of him who had planned to do her beloved such an irreparable injury. Oh, she hated him! She hated him worse, perhaps, than she had ever done before, now that he clung like a miserable dastard to her for mercy.
+
 ===Chinese===
 一看见她，他便像一件死物，带着一声嘶哑的叫喊倒在她脚下。他的双臂箍住她的双膝；他的头抵在她的裙裾上。
 
@@ -8680,6 +8708,7 @@ He sobbed and cried like a child, abject in his terror, loathsome in his craven 
 “Now then, take your punishment like a man!” a gruff voice added sternly.
 
 And two familiar faces emerged out of the gloom, immediately below where Gilda was standing, imprisoned by those cringing arms. The man, in truth, had not even the primeval pluck of a savage. He was beaten, and he knew it. What had happened out there on the Veluwe, how completely he had been tricked by the Englishman he did not know as yet. But he was afraid to die, and shrank neither from humiliation nor contempt in order to save his own worthless life from the wreck of all his ambitions.
+
 ===Chinese===
 「把这胆小鬼交给我们吧，小姐，」一个温和的、笛子般的嗓音，打断了这恶徒的语无伦次。
 
@@ -8695,6 +8724,7 @@ Historians have always spoken of the Lord of Stoutenburg as extraordinarily nimb
 “We had promised Diogenes not to allow the blackguard to escape!” Pythagoras exclaimed ruefully.
 
 And both started in hot pursuit, whilst Gilda, seeking shelter in a dark angle of the loft, fell, sobbing with excitement and only half-conscious, upon a pile of sacking.
+
 ===Chinese===
 一听见那两个嗓音——它们于他委实如丧钟灌耳——他霍地跳了起来；却不曾放松对吉尔达的钳制。他疾如念头一闪，已躲到她身后，抓着她的双臂挡在自己身前，当作一面盾牌。
 
@@ -8706,7 +8736,7 @@ And both started in hot pursuit, whilst Gilda, seeking shelter in a dark angle o
 
 ## XVI The Final Issue / XVI 最终结局
 
-### I / 一
+### I / I
 
 ===Original===
 Pythagoras and Socrates failed to find the trail of the miscreant, who had vanished under cover of the night. We know that Stoutenburg did succeed, in fact, in reaching de Berg’s encampment, half-starved and wearied, but safe. How he did it, no one will ever know. His career of crime had received a mighty check and the marauding expeditions which he undertook subsequently against his own country were of a futile and desultory nature. History ceases to trouble herself about him after that abortive incursion into Gelderland.
@@ -8770,7 +8800,7 @@ The daring adventurer, left lonely and stricken upon the moorland, did in truth 
 
 这位大胆的冒险家，孤零零、带着重伤被撇在荒原上，确实经受了一场痛苦与屈辱的煎熬，其惨烈鲜少落到任何人头上。真的，在那可怕的一整天里，当他相信自己已无可挽回地失明时，他所受的种种罪，除了那两位满怀爱意守护着他的忠实朋友，无人得知。苏格拉底送走执政之后，便回来与毕达哥拉斯一同坐在那个人身旁守望——他们两人都以那样的赤诚忠心追随着他。
 
-### II / 二
+### II / II
 
 ===Original===
 It was not until late in the night that a faint glimmer of light, coming from the fire which the two caitiffs had managed to kindle as the night was bitterly cold, reached the young soldier’s aching limbs, and seemed to him like a tiny beacon of hope in the blackness of his misery. By the time that the grey dawn broke over the moorland, he had realized that the injury which he had thought irremediable, had only been transient, and that every hour now brought an improvement in his power of vision.
@@ -8820,7 +8850,7 @@ Chance favoured him in this, that at the last he was left face to face with the 
 
 命运在此也眷顾了他：最后他被单独留在了市长面前，他当即向市长吐露了全部实情；市长便助他从佣人楼梯逃出宅邸，转入街市——那里无人识得他，他便在人群中藏了整夜，藏得严严实实，就是人堆里毫不起眼的一个。他竟是跟着斯托滕贝格的队伍一道出的阿默斯福特；趁勋爵大人的兵马在巴讷费尔德久久停驻，「那个英格兰人」不受一丝惊扰，径自穿过费吕韦，走向那座孤零零的磨坊——那里将见证他的成功与幸福，或者见证一切使生命尚可忍受的东西尽数毁灭。
 
-### III / 三
+### III / III
 
 ===Original===
 All this and more, in the matter of detail, hath the meticulous chronicler of the time put conscientiously on record. We must assume that he was able to verify all his facts at source, chiefly through the garrulous offices of “the Englishman’s” two well-known familiars.
@@ -8870,7 +8900,7 @@ When, a day or two later, after Marquet had driven the Spaniards out of Amersfoo
 
 ## XVII The Only World / XVII 唯一的世界
 
-### I / 一
+### I / I
 
 ===Original===
 Out there, in the lonely molen on the Veluwe, Gilda had remained for a while, half numb with nerve strain, suffering from the reaction after the terrible excitement of the past few hours. Presently her old serving-woman came to her, still raging with choler at the outrage committed against her person by those two abominable rascallions.
@@ -8896,7 +8926,7 @@ Gilda, her body still shaken by hysterical sobs, her teeth chattering, her sense
 
 吉尔达的身子还叫歇斯底里的抽泣震得发颤，牙齿咯咯打战，神志也仍为她经历过的那一切恐怖晕眩摇晃，却在老妇人的一番照拂里得了几分慰藉。中午饭剩下的一大杯酒下了肚，帮她重新稳住了自己的神经。玛丽亚把年轻的女主人搂在怀里，像母亲哄着婴孩一般低低哼着，将那半瘫软的年轻身子摇啊摇的，摇出了几分入睡的模样。
 
-### II / 二
+### II / II
 
 ===Original===
 And here Diogenes found her a couple of hours later, curled up like a tired child in the arms of the old woman.

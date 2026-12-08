@@ -58,9 +58,10 @@ In a previous lecture I referred you to the beautiful opening and the yet more b
 Phaedrus has spent his forenoon listening to a discourse by the celebrated rhetorician Lysias on the subject of Love, and is starting to cool his head with a stroll beyond the walls of the city, when he encounters Socrates, who will not let him go until he has delivered up the speech with which Lysias regaled him, or, better still, the manuscript, “which I suspect you are carrying there in your left hand under your cloak.” So they bend their way beside Ilissus towards a tall plane tree, seen in the distance. Having reached it, they recline.
 
 ===Chinese===
+
 III
 
-在先前的一讲里，我曾请诸位留意《斐德罗篇》（“Phaedrus”）那美丽的开篇、以及更美丽的收尾。让我们折回去，就着那篇对话录恢复精神，同时从它那里、以稍详细一些的笔墨，弄清一本书对一位雅典人究竟意味着什么：它在他眼中是何等新鲜的一件物事，又是何等的不惹厌烦。
+在先前的一讲里，我曾请诸位留意《斐德罗篇》（「Phaedrus」）那美丽的开篇、以及更美丽的收尾。让我们折回去，就着那篇对话录恢复精神，同时从它那里、以稍详细一些的笔墨，弄清一本书对一位雅典人究竟意味着什么：它在他眼中是何等新鲜的一件物事，又是何等的不惹厌烦。
 
 斐德罗（Phaedrus）消磨了一上午，听那位大名鼎鼎的修辞学家吕西阿斯（Lysias）讲论爱欲，此刻正要出城墙散步，让头脑凉爽凉爽，不想撞见苏格拉底（Socrates）；后者不放他走，除非他把吕西阿斯款待他的那篇讲辞交出来——或者更好，把抄本交出来，「我疑心那东西就揣在你左手边、斗篷底下」。于是两人沿着伊利索斯河畔，朝远处望见的一株高大的悬铃木走去。到了树荫下，便斜倚下来。
 
@@ -174,9 +175,10 @@ Also these 18th century men fenced off the whole of our own Middle English and m
 You may or may not find it harder to forgive them that they ruled out moreover a great part of the literature of the preceding century as offensive to urbane taste, or as they would say, “disgusting.” They disliked it mainly, one suspects, as one age revolts from the fashion of another—as some of you, for example, revolt from the broad plenty of Dickens (Heaven forgive you) or the ornament of Tennyson. Some of the great writers of that age definitely excluded God from their scheme of things: others included God fiercely, but with circumscription and limitation. I think it fair to say of them generally that they hated alike the mystical and the mysterious, and, hating these, could have little commerce with such poetry as Crashaw’s and Vaughan’s or such speculation as gave ardour to the prose of the Cambridge Platonists. Johnson’s famous attack, in his *Life of Cowley*, upon the metaphysical followers of Donne ostensibly assails their literary conceits, but truly and at bottom rests its quarrel against an attitude of mind, in respect of which he lived far enough removed to be unsympathetic yet near enough to take denunciation for a duty. Johnson, to put it vulgarly, had as little use for Vaughan’s notion of poetry as he would have had for Shelley’s claim that it
 
 ===Chinese===
+
 VI
 
-再者，这些十八世纪的人还把我们整个中古英语文学与中世纪文学圈挡在外——把乔叟（Chaucer）、邓巴（Dunbar）、马洛礼（Malory）、伯纳斯（Berners）都圈挡在外——斥为野蛮与「哥特」。他们对待这些作家，并不比布瓦洛（Boileau）认为值得施于维庸（Villon）或龙萨（Ronsard）的多一点体贴——*enfin Malherbe*（马莱伯终于是马莱伯）！至于盎格鲁-撒克逊文学，我们尽可以有把握地说：除格雷（Gray）与极少数人之外，世人几乎猜想不到它的存在。
+再者，这些十八世纪的人还把我们整个中古英语文学与中世纪文学圈挡在外——把乔叟（Chaucer）、邓巴（Dunbar）、马洛礼（Malory）、伯纳斯（Berners）都圈挡在外——斥为野蛮与「哥特」。他们对待这些作家，并不比布瓦洛（Boileau）认为值得施于维庸（Villon）或龙萨（Ronsard）的多一点体贴——*enfin Malherbe*（马莱伯终于来了）！至于盎格鲁-撒克逊文学，我们尽可以有把握地说：除格雷（Gray）与极少数人之外，世人几乎猜想不到它的存在。
 
 此外，他们还把上一个世纪文学的一大半排斥在外，说它冒犯了文雅的趣味，或者照他们的说法，「令人作呕」。这一点，你们是否觉得更难宽宥他们，那就见仁见智了。依我猜想，他们不喜欢它，主要就像一个时代厌弃另一个时代的时尚——比如你们中间的某些人，厌弃狄更斯（Dickens）的宽宏丰腴（上天宽恕你们），或丁尼生（Tennyson）的藻饰。那个时代的某些大作家，断然把上帝排除出他们的世界格局：另一些则激烈地把上帝包括进来，却是带着限定与制约。我想可以公道地总说一句：他们同等地憎恶神秘主义与幽玄难解之物；既憎恶这些，便与克拉肖（Crashaw）与沃恩（Vaughan）那样的诗歌、或曾给剑桥柏拉图学派（Cambridge Platonists）的散文注入热忱的那类玄思，少有往来。约翰逊（Johnson）在《柯莱传》（*Life of Cowley*）里对多恩（Donne）那些玄学派后继者的著名攻伐，表面上抨击的是他们的文学奇喻，实质上、根本上，它把怨气记在一种心态的名下；对这种心态，他生得够远，隔膜无感，却又生得够近，把声讨当成了本分。说得粗俗些，沃恩关于诗的那套见解，约翰逊用不上，正如他也用不上雪莱（Shelley）的那个主张——诗
 
@@ -216,7 +218,8 @@ Merely by clearing our purpose to this extent we shall have made no inconsiderab
 *Further, I believe that Humanism is, or should he, no decorative appanage, purchased late in the process of education, within the means of a few: but a quality, rather, which should, and can, condition all teaching, from a child’s first lesson in Reading: that its unmistakable hallmark can be impressed upon the earliest task set in an elementary school.*
 
 ===Chinese===
-单是把我们的宗旨澄清到这个地步，我们就已是一个不小的进步。因为纵使上一世纪，也从未完全摆脱其前辈的那个定见：某种程度的教养，只与某种生活等次相配。它以何等温柔的执念，弥漫于简·奥斯汀（Jane Austen）的小说里；又以何等自鸣得意的修辞，流贯于丁尼生笔下（纵然有《克拉拉·维尔·德·维尔小姐》〔Lady Clara Vere de Vere〕那首诗在）！请容我提醒一句：任凭一个念头攫住我们的敌意，我们照样可能被它真正「附体」，一如它要求我们效忠。那种认为教养可以像操练新兵一样，教它跟某个行当或职业齐步走的观念，熬过了维多利亚时代的竞争岁月，不但附住了塞缪尔·斯迈尔斯（Samuel Smiles）的心思——他拿实例开课，教一个聪明勤快的男孩如何挣钱、如何把自己从他的「等次」里拔出来——而且附住了罗斯金（Ruskin）本人的心思：《芝麻与百合》（*Sesame and Lilies*）的前半篇，那篇《国王的宝库》（“Of Kings’ Treasuries”）的讲演，讨论择书之道，起手便慷慨激昂，长篇大论地声讨风靡一时的自我进阶热——爬出自己生活等次的热——仿佛谈择书时，不论你情不情愿，这才是顶要紧的事。这意味着，对彼时彼刻的罗斯金来说，它正是最可怕的障碍。到了今天这个时候，我们能不能做得更好，干脆把这观念扫地出门？能，我相信我们能：而且凭的是这样一篇信经：
+
+单是把我们的宗旨澄清到这个地步，我们就已是一个不小的进步。因为纵使上一世纪，也从未完全摆脱其前辈的那个定见：某种程度的教养，只与某种生活等次相配。它以何等温柔的执念，弥漫于简·奥斯汀（Jane Austen）的小说里；又以何等自鸣得意的修辞，流贯于丁尼生笔下（纵然有《克拉拉·维尔·德·维尔小姐》〔Lady Clara Vere de Vere〕那首诗在）！请容我提醒一句：任凭一个念头攫住我们的敌意，我们照样可能被它真正「附体」，一如它要求我们效忠。那种认为教养可以像操练新兵一样，教它跟某个行当或职业齐步走的观念，熬过了维多利亚时代的竞争岁月，不但附住了塞缪尔·斯迈尔斯（Samuel Smiles）的心思——他拿实例开课，教一个聪明勤快的男孩如何挣钱、如何把自己从他的「等次」里拔出来——而且附住了罗斯金（Ruskin）本人的心思：《芝麻与百合》（*Sesame and Lilies*）的前半篇，那篇《国王的宝库》（「Of Kings' Treasuries」）的讲演，讨论择书之道，起手便慷慨激昂，长篇大论地声讨风靡一时的自我进阶热——爬出自己生活等次的热——仿佛谈择书时，不论你情不情愿，这才是顶要紧的事。这意味着，对彼时彼刻的罗斯金来说，它正是最可怕的障碍。到了今天这个时候，我们能不能做得更好，干脆把这观念扫地出门？能，我相信我们能：而且凭的是这样一篇信经：
 
 *我相信：自由教育的恩典，固然可以随学问的长进而增长——并且无限地增长——却像基督教的恩典一样，是一件如此普泛的物事——断然高出于在诸「生活等次」之间被贩卖、零售、配给之上——以至最卑微的孩子，只要有一个灵魂，便可凭不可剥夺的权利认领它。*
 
@@ -260,13 +263,14 @@ Sometime in the days of my youth, a newspaper, *The Pall Mall Gazette*, then con
 Also why should the Best Books be one hundred in number, rather than ninety-nine or one hundred and ninety-nine? And under what conditions is a book a Best Book? There are moods in which we not only prefer Pickwick to the Rig-Vedas or Sakuntalà, but find that it does us more good. In our day again I pay all respect to Messrs. Dent’s Everyman’s Library. It was a large conception vigorously planned. But, in the nature of things, Everyman is going to arrive at a point beyond which he will find it more and more difficult to recognise himself: at a point, let us say, when Everyman, opening a new parcel, starts to doubt if, after all, it wouldn’t be money in his pocket to be Somebody Else.
 
 ===Chinese===
+
 IX
 
 那么，我们的拣择必须在书中间做，而不是在读者中间做。可是怎么做？依一条什么原则，或哪几条原则？
 
 在我年轻岁月里的某一天，一家报纸——当时由 W. T. 斯特德（W. T. Stead）主持的《帕尔马尔公报》（*The Pall Mall Gazette*）——曾凭良心下过一番功夫去解这个谜：它邀请一批显赫人物，编拟「百部最佳书」的书单。而这份邀请建在一个谬见之上。只要稍稍想一想文学是一件何等个人化的东西，你们立刻就会让自己确信：所谓百部最佳书——这样东西并不存在，也不可能存在。倘若你们还想拿这个念头把玩一番，那就顺手接下去，编一份「百部次佳书」的书单；再不然，索性一直编下去，直到你们发现自己一脸庄严，眉心让责任心拧出了沟，正在掂量（比如说）维莱伊乌斯·帕特尔库鲁斯（Velleius Paterculus）、《保罗与薇吉妮》（*Paul and Virginia*）和乔罗克斯先生（Mr. Jorrocks）跻身「百部第十佳书」的资格。实际上，经典之中并没有一个实有的等第体系。你无法拿查尔斯·兰姆（Charles Lamb）的价值去对勘卡索邦（Casaubon）的价值：无法拿赫西俄德（Hesiod）的价值去对勘塞维尼夫人（Madame de Sévigné）的价值：无法拿泰奥菲尔·戈蒂耶（Théophile Gautier）的价值去对勘但丁（Dante）、托马斯·霍布斯（Thomas Hobbes）、马基雅维利（Macchiavelli）或简·奥斯汀（Jane Austen）的价值。他们全都用笔、蘸着墨、在纸上写作：可你一越过这些相似之点，你的比较便发觉自己是在不对等的材料（in impari materia）上行事了。
 
-再说，最佳书凭什么非得是一百部这个数目，而不是九十九部，或一百九十九部？又在什么条件之下，一部书才算得一部最佳书？有些心境之中，我们不但更喜欢《匹克威克》（*Pickwick*）胜过《梨俱吠陀》（Rig-Vedas）或《沙恭达罗》（Sakuntalà），而且发现它于我们更有补益。到了我们这个时代，我对登特书局（Messrs. Dent）的「人人丛书」（Everyman’s Library）同样满怀敬意。那是一个宏大的构想，规划得也雷厉风行。但按事物的本性，「人人」（Everyman）终会走到某一点，越过这一点，他要认出自己便越来越难：走到某一点——不妨这么说——「人人」拆开一包新书时，开始起疑：归根结底，去做「别的某个人」（Somebody Else），口袋里岂不更进一笔？
+再说，最佳书凭什么非得是一百部这个数目，而不是九十九部，或一百九十九部？又在什么条件之下，一部书才算得一部最佳书？有些心境之中，我们不但更喜欢《匹克威克》（*Pickwick*）胜过《梨俱吠陀》（Rig-Vedas）或《沙恭达罗》（Sakuntalà），而且发现它于我们更有补益。到了我们这个时代，我对登特书局（Messrs. Dent）的「人人丛书」（Everyman's Library）同样满怀敬意。那是一个宏大的构想，规划得也雷厉风行。但按事物的本性，「人人」（Everyman）终会走到某一点，越过这一点，他要认出自己便越来越难：走到某一点——不妨这么说——「人人」拆开一包新书时，开始起疑：归根结底，去做「别的某个人」（Somebody Else），口袋里岂不更进一笔？
 
 ===Original===
 X

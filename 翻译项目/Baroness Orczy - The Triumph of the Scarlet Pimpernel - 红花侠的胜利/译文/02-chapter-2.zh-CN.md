@@ -26,15 +26,17 @@ The old woman, with eyes fixed upon the ceiling, spoke in a dull, even monotone.
 “Citizen Robespierre, who is the Chosen of the Most High, hath deigned to enter the humble abode of his servant,” she said. “What is his pleasure today?”
 
 ===Chinese===
+
 老妇人眼睛盯住天花板，用一种沉闷而平板的调子开了口。
 
-“至高者的选民、罗伯斯庇尔公民，竟肯屈尊降临他奴仆的寒舍了，”她说，“他今日有何旨意？”
+「至高者的选民、罗伯斯庇尔公民，竟肯屈尊降临他奴仆的寒舍了，」她说，「他今日有何旨意？」
 
 ===Original===
 “The shade of Danton pursues me,” Robespierre replied, and his voice too sounded toneless, as if muffled by the heavily weighted atmosphere. “Can you not lay him to rest?”
 
 ===Chinese===
-“丹东的阴魂缠着我不放，”罗伯斯庇尔答道。他的嗓音也同样平板无调，仿佛被这沉滞凝重的空气蒙住了似的。“你就不能叫他安息吗？”
+
+「丹东的阴魂缠着我不放，」罗伯斯庇尔答道。他的嗓音也同样平板无调，仿佛被这沉滞凝重的空气蒙住了似的。「你就不能叫他安息吗？」
 
 ===Original===
 The woman stretched out her arms. The folds of her woollen draperies hung straight from shoulder to wrist down to the ground, so that she looked like a shapeless bodiless, grey ghost in the dim, red light.
@@ -46,7 +48,8 @@ The woman stretched out her arms. The folds of her woollen draperies hung straig
 “Blood!” she exclaimed in a weird, cadaverous wail. “Blood around thee and blood at thy feet! But not upon thy head, O Chosen of the Almighty! Thy decrees are those of the Most High! Thy hand wields His avenging Sword! I see thee walking upon a sea of blood, yet thy feet are as white as lilies and thy garments are spotless as the driven snow. Avaunt,” she cried in sepulchral tones, “ye spirits of evil! Avaunt, ye vampires and ghouls! and venture not with your noxious breath to disturb the serenity of our Morning Star!”
 
 ===Chinese===
-“血啊！”她用一种怪诞而死气沉沉的哀声喊道。“你四围是血，脚下是血！却不曾沾到你头上，哦，全能者的选民！你的敕令就是至高者的敕令！你的手挥着他的复仇之剑！我看见你行走在血海之上，你的双足却白如百合，你的衣裳洁净如新雪。退去，”她用坟墓般的声调喝道，“尔等邪恶的精怪！退去，尔等吸血鬼和食尸鬼！休得用你们污浊的气息，惊扰我们晨星的安宁！”
+
+「血啊！」她用一种怪诞而死气沉沉的哀声喊道。「你四围是血，脚下是血！却不曾沾到你头上，哦，全能者的选民！你的敕令就是至高者的敕令！你的手挥着他的复仇之剑！我看见你行走在血海之上，你的双足却白如百合，你的衣裳洁净如新雪。退去，」她用坟墓般的声调喝道，「尔等邪恶的精怪！退去，尔等吸血鬼和食尸鬼！休得用你们污浊的气息，惊扰我们晨星的安宁！」
 
 ===Original===
 The girls in front of the dais raised their arms above their heads and echoed the old soothsayer’s wails.
@@ -54,9 +57,10 @@ The girls in front of the dais raised their arms above their heads and echoed th
 “Avaunt!” they cried solemnly. “Avaunt!”
 
 ===Chinese===
+
 高台前的两个姑娘把手臂举过头顶，应和着老占卜婆的哀号。
 
-“退去！”她们庄严地喊道。“退去！”
+「退去！」她们庄严地喊道。「退去！」
 
 ===Original===
 Now from a distant corner of the room, a small figure detached itself out of the murky shadows. It was the figure of a young negro, clad in white from head to foot. In the semidarkness the draperies which he wore were alone visible, and the whites of his eyes. Thus he seemed to be walking without any feet, to have eyes without any face, and to be carrying a heavy vessel without using any hands. His appearance indeed was so startling and so unearthly that the man upon the dais could not suppress and exclamation of terror. Whereupon a wide row of dazzlingly white teeth showed somewhere between the folds of the spectral draperies, and further enhanced the spook-like appearance of the blackamoor. He carried a deep bowl fashioned of chased copper, which he placed upon the table in front of the old woman, immediately behind the crystal globe and the small metal box. The seer then opened the box, took out a pinch of something brown and powdery, and holding it between finger and thumb, she said solemnly:
@@ -68,7 +72,8 @@ Now from a distant corner of the room, a small figure detached itself out of the
 “From out the heart of France rises the incense of faith, of hope, and of love!” and she dropped the powder into the bowl. “May it prove acceptable to him who is her chosen Lord!”
 
 ===Chinese===
-“从法兰西的心中，升起信仰、希望与爱的馨香！”说着她把粉末撒进钵里。“愿它蒙她拣选的主悦纳！”
+
+「从法兰西的心中，升起信仰、希望与爱的馨香！」说着她把粉末撒进钵里。「愿它蒙她拣选的主悦纳！」
 
 ===Original===
 A bluish flame shot up from out the depth of the vessel, shed for the space of a second or two its ghostly light upon the gaunt features of the old hag, the squat and grinning face of the negro, and toyed with the will-o’-the-wisp-like fitfulness of the surrounding gloom. A sweet-scented smoke rose upwards to the ceiling. Then the flame died down again, making the crimson darkness around appear by contrast more lurid and more mysterious than before.
@@ -88,9 +93,10 @@ The old charlatan then repeated her incantations. Once more she took powder from
 “From out of the heart of those who worship thee rises the incense of their praise!”
 
 ===Chinese===
+
 接着，老骗子又重复起她的咒文来。她再次从盒中取出粉末，撒了一些进钵里，用坟墓般的嗓音说道：
 
-“从敬拜你的人心中，升起他们颂赞的馨香！”
+「从敬拜你的人心中，升起他们颂赞的馨香！」
 
 ===Original===
 A delicate white flame rose immediately out of the vessel. It shed a momentary, unearthly brightness around, then as speedily vanished again. And for the third time the witch spoke the mystic words:
@@ -98,9 +104,10 @@ A delicate white flame rose immediately out of the vessel. It shed a momentary, 
 “From out the heart of an entire nation rises the incense of perfect joy in thy triumph over thine enemies!”
 
 ===Chinese===
-一道柔白的水焰立刻从钵中升起。它把一瞬非尘世所有的光亮洒向四周，旋即又迅速隐去。女巫第三次念出那神秘的祷词：
 
-“从一个整个民族的心中，升起圆满欢欣的馨香，欢庆你战胜你的仇敌！”
+一道柔白的火焰立刻从钵中升起。它把一瞬非尘世所有的光亮洒向四周，旋即又迅速隐去。女巫第三次念出那神秘的祷词：
+
+「从一个整个民族的心中，升起圆满欢欣的馨香，欢庆你战胜你的仇敌！」
 
 ===Original===
 This time, however, the magic powder did not act quite so rapidly as it had done on the two previous occasions. For a few seconds the vessel remained dark and unresponsive; nothing came to dispel the surrounding gloom. Even the light of the oil lamp overhead appeared suddenly to grow dim. At any rate, so it seemed to the autocrat who, with nerves on edge, sat upon his throne-like seat, his bony hands, so like the talons of a bird of prey, clutching the arms of his chair, his narrow eyes fixed upon the sybil, who in her turn was gazing on the metal vessel as if she would extort some cabalistic mystery from its depth.
@@ -118,7 +125,8 @@ All at once a bright red flame shot out of the bowl. Everything in the room beca
 “Red! Red!” she lamented, and gradually as the flame subsided and finally flickered out altogether, her words became more distinct. She raised the crystal globe and gazed fixedly into it. “Always red,” she went on slowly. “Thrice yesterday did I cast the spell in the name of Our Chosen … thrice did the spirits cloak their identity in a bloodred flame … red … always red … not only blood … but danger … danger of death through that which is red …”
 
 ===Chinese===
-“红！红！”她悲声念道。随着火焰渐渐低伏、终于完全熄灭，她的话音也慢慢清晰起来。她举起水晶球，凝目望进球里。“总是红的，”她缓缓地说下去。“昨日我以我们选民之名行了三遍法术……三遍之中，神灵都以血红的火焰遮蔽他们的真形……红的……总是红的……不光是血……还有凶险……死于那红物的凶险……”
+
+「红！红！」她悲声念道。随着火焰渐渐低伏、终于完全熄灭，她的话音也慢慢清晰起来。她举起水晶球，凝目望进球里。「总是红的，」她缓缓地说下去。「昨日我以我们选民之名行了三遍法术……三遍之中，神灵都以血红的火焰遮蔽他们的真形……红的……总是红的……不光是血……还有凶险……死于那红物的凶险……」
 
 ===Original===
 Robespierre had risen from his seat, his thin lips were murmuring hasty imprecations. The kneeling figurants looked scared, and strange wailing sounds came from their mouths. The young blackamoor alone looked self-possessed. He stood by, evidently enjoying the scene, his white teeth gleaming in a huge, board grin.
@@ -130,7 +138,8 @@ Robespierre had risen from his seat, his thin lips were murmuring hasty imprecat
 “A truce on riddles, Mother!” Robespierre exclaimed at last impatiently, and descended hastily from the dais. He approached the old necromancer, seized her by the arm, thrust his head in front of hers in an endeavour to see something which apparently was revealed to her in the crystal globe. “What is it you see in there?” he queried harshly.
 
 ===Chinese===
-“别打哑谜了，大妈！”罗伯斯庇尔终于不耐烦地喝道，匆匆走下高台。他逼近那老巫师，一把抓住她的胳膊，把脑袋探到她脸前，想看一眼那显然正显现在她水晶球里的东西。“你在那里面看见什么了？”他厉声质问。
+
+「别打哑谜了，大妈！」罗伯斯庇尔终于不耐烦地喝道，匆匆走下高台。他逼近那老巫师，一把抓住她的胳膊，把脑袋探到她脸前，想看一眼那显然正显现在她水晶球里的东西。「你在那里面看见什么了？」他厉声质问。
 
 ===Original===
 But she pushed him aside, gazed with rapt intentness into the globe.
@@ -138,9 +147,10 @@ But she pushed him aside, gazed with rapt intentness into the globe.
 “Red!” she murmured. “Scarlet … aye, scarlet! And now it takes shape … Scarlet … and it obscures the Chosen One … the shape becomes more clear … the Chosen One appears more dim …”
 
 ===Chinese===
+
 可她把他推开，全神贯注地凝望着水晶球。
 
-“红的！”她喃喃道。“猩红……是了，猩红！它如今显出形状来了……猩红……它遮住了选民……那形状越来越清晰……选民越来越黯淡……”
+「红的！」她喃喃道。「猩红……是了，猩红！它如今显出形状来了……猩红……它遮住了选民……那形状越来越清晰……选民越来越黯淡……」
 
 ===Original===
 Then she gave a piercing shriek.
@@ -148,21 +158,24 @@ Then she gave a piercing shriek.
 “Beware! … beware! … that which is Scarlet is shaped like a flower … five petals, I see them distinctly … and the Chosen One I see no more …”
 
 ===Chinese===
+
 接着她发出一声刺耳的尖叫。
 
-“当心！……当心！……那猩红之物形如一朵花……五片花瓣，我看得清清楚楚……而选民，我再看不见了……”
+「当心！……当心！……那猩红之物形如一朵花……五片花瓣，我看得清清楚楚……而选民，我再看不见了……」
 
 ===Original===
 “Malediction!” the man exclaimed. “What foolery is this?”
 
 ===Chinese===
-“该死的！”那人喊道。“这算什么鬼把戏？”
+
+「该死的！」那人喊道。「这算什么鬼把戏？」
 
 ===Original===
 “No foolery,” the old charlatan resumed in a dull monotone. “Thou didst consult the oracle, oh thou, who art the Chosen of the people of France! and the oracle has spoken. Beware of a scarlet flower! From that which is scarlet comes danger of death for thee!”
 
 ===Chinese===
-“不是鬼把戏，”老骗子又用平板的调子说下去。“你求问神谕来了，哦你，法兰西人民拣选的人！神谕已经开口。当心一朵猩红的花！那猩红之物，要给你带来死亡的凶险！”
+
+「不是鬼把戏，」老骗子又用平板的调子说下去。「你求问神谕来了，哦你，法兰西人民拣选的人！神谕已经开口。当心一朵猩红的花！那猩红之物，要给你带来死亡的凶险！」
 
 ===Original===
 Wherat Robespierre tried to laugh.
@@ -170,15 +183,17 @@ Wherat Robespierre tried to laugh.
 “Someone has filled thy head, Mother,” he said in a voice which he vainly tried to steady, “with tales of the mysterious Englishman who goes by the name of the Scarlet Pimpernel—”
 
 ===Chinese===
+
 听了这话，罗伯斯庇尔勉强笑了一笑。
 
-“有人往你脑袋里灌了迷魂汤，大妈，”他说，竭力想让声音保持平稳，却终归徒劳，“灌的全是那个神秘英国人的故事，那家伙自号‘猩红石榴红’——”
+「有人往你脑袋里灌了迷魂汤，大妈，」他说，竭力想让声音保持平稳，却终归徒劳，「灌的全是那个神秘英国人的故事，那家伙自号『猩红石榴红』——」
 
 ===Original===
 “Thy mortal enemy, O Messenger of the Most High!” the old blasphemer broke in solemnly. “In far-off fogbound England he hath sworn thy death. Beware—”
 
 ===Chinese===
-“你的死敌，哦，至高者的使者！”老渎神婆一脸庄严地插嘴道。“在遥远的多雾英格兰，他已立誓要你的命。当心——”
+
+「你的死敌，哦，至高者的使者！」老渎神婆一脸庄严地插嘴道。「在遥远的多雾英格兰，他已立誓要你的命。当心——」
 
 ===Original===
 “If that is the only danger which threatens me—” the other began, striving to speak carelessly.
@@ -186,9 +201,10 @@ Wherat Robespierre tried to laugh.
 “The only one, and the greatest one,” the hag went on insistently. “Despise it not because it seems small and remote.”
 
 ===Chinese===
-“倘若这就是威胁我的唯一凶险——”罗伯斯庇尔开口道，竭力说得满不在乎。
 
-“唯一的，也是最大的凶险，”老妖婆不依不饶地说下去。“莫因它显得渺小遥远，便等闲视之。”
+「倘若这就是威胁我的唯一凶险——」罗伯斯庇尔开口道，竭力说得满不在乎。
+
+「唯一的，也是最大的凶险，」老妖婆不依不饶地说下去。「莫因它显得渺小遥远，便等闲视之。」
 
 ===Original===
 “I do not despise it; neither do I magnify it. A gnat is a nuisance, but not a danger.”
@@ -196,15 +212,17 @@ Wherat Robespierre tried to laugh.
 “A gnat may wield a poisoned dart. The spirits have spoken. Heed their warning, O Chosen of the People! Destroy the Englishman ere he destroy thee!”
 
 ===Chinese===
-“我并非小看它，也并非夸大它。蚊子叮人是讨厌，却算不上危险。”
 
-“蚊子也能带毒针。神灵已经发话。留心他们的告诫，哦，人民的选民！趁那英国人还没毁掉你，先毁掉他！”
+「我并非小看它，也并非夸大它。蚊子叮人是讨厌，却算不上危险。」
+
+「蚊子也能带毒针。神灵已经发话。留心他们的告诫，哦，人民的选民！趁那英国人还没毁掉你，先毁掉他！」
 
 ===Original===
 “*Pardi!*” Robespierre retorted, and despite the stuffiness of the room he gave a shiver as if he felt cold. “Since thou dost commune with the spirits, find out from them how I can accomplish that.”
 
 ===Chinese===
-“*Pardi*！”罗伯斯庇尔回嘴道。屋里明明闷热，他却打了个寒噤，仿佛觉着冷似的。“既然你与神灵相通，那就去问问他们，这事我该怎么办成。”
+
+「当然啦（Pardi）！」罗伯斯庇尔回嘴道。屋里明明闷热，他却打了个寒噤，仿佛觉着冷似的。「既然你与神灵相通，那就去问问他们，这事我该怎么办成。」
 
 ===Original===
 The woman once more raised the crystal globe to the level of her breast. With her elbows stretched out and her draperies falling straight all around her, she gazed into it for a while in silence. Then she began to murmur.
@@ -212,15 +230,17 @@ The woman once more raised the crystal globe to the level of her breast. With he
 “I see the Scarlet Flower quite plainly … a small Scarlet Flower … And I see the great Light which is like an aureole, the Light of the Chosen One. It is of dazzling brightness—but over the Scarlet Flower casts a Stygian shadow.”
 
 ===Chinese===
+
 那女人再次把水晶球举到胸前。她两肘张开，长袍的褶裥从四面笔直垂下，她默默凝望了球中片刻，随后开始喃喃念动。
 
-“我看得分明，一朵猩红的花……一朵小小的猩红的花……我还看见一道大光，宛如一轮光环，那是选民的光。它亮得耀眼——可是猩红花在它上面投下一道冥河般的黑影。”
+「我看得分明，一朵猩红的花……一朵小小的猩红的花……我还看见一道大光，宛如一轮光环，那是选民的光。它亮得耀眼——可是猩红花在它上面投下一道冥河般的黑影。」
 
 ===Original===
 “Ask them,” Robespierre broke in peremptorily, “ask thy spirits how best I can overcome mine enemy.”
 
 ===Chinese===
-“问问他们，”罗伯斯庇尔断然插话，“问问你的神灵，我怎样才能最妥善地制伏我的仇敌。”
+
+「问问他们，」罗伯斯庇尔断然插话，「问问你的神灵，我怎样才能最妥善地制伏我的仇敌。」
 
 ===Original===
 “I see something,” the witch went on in an even monotone, still gazing into the crystal globe “white and rose and tender … is it a woman …?”
@@ -228,15 +248,17 @@ The woman once more raised the crystal globe to the level of her breast. With he
 “A woman?”
 
 ===Chinese===
-“我看见一样东西，”女巫依旧用平板的调子说下去，眼睛仍望着水晶球，“白的，粉红的，娇柔的……是个女人么……？”
 
-“一个女人？”
+「我看见一样东西，」女巫依旧用平板的调子说下去，眼睛仍望着水晶球，「白的，粉红的，娇柔的……是个女人么……？」
+
+「一个女人？」
 
 ===Original===
 “She is tall, and she is beautiful … a stranger in the land … with eyes dark as the night and tresses black as the raven’s wing … Yes, it is a woman … She stands between the Light and that bloodred flower. She takes the flower in her hand … she fondles it, raises it to her lips … Ah!” and the old seer gave a loud cry of triumph. “She tosses it mangled and bleeding into the consuming Light … And now it lies faded, torn, crushed, and the Light grows in radiance and in brilliancy, and there is none now to dim its pristine glory—”
 
 ===Chinese===
-“她身量高挑，容貌美丽……是此地的一个异乡人……眼睛黑得像夜色，长发黑得像鸦翎……是的，是个女人……她站在那道光和那朵血红色的花之间。她把花拿在手里……爱抚着它，举到唇边……啊！”老先知得意地大喊了一声。“她把它扯得稀烂、血淋淋地抛进那吞噬一切的光里……如今它凋残了，撕裂了，碾碎了，而那道光愈发光辉，愈发灿烂，再没有什么能遮暗它本初的荣耀——”
+
+「她身量高挑，容貌美丽……是此地的一个异乡人……眼睛黑得像夜色，长发黑得像鸦翎……是的，是个女人……她站在那道光和那朵血红色的花之间。她把花拿在手里……爱抚着它，举到唇边……啊！」老先知得意地大喊了一声。「她把它扯得稀烂、血淋淋地抛进那吞噬一切的光里……如今它凋残了，撕裂了，碾碎了，而那道光愈发光辉，愈发灿烂，再没有什么能遮暗它本初的荣耀——」
 
 ===Original===
 “But the woman? Who is she?” the man broke in impatiently. “What is her name?”
@@ -244,15 +266,17 @@ The woman once more raised the crystal globe to the level of her breast. With he
 “The spirits speak no names,” the seer replied. “Any woman would gladly be thy handmaid, O Elect of France! The spirits have spoken,” she concluded solemnly. “Salvation will come to thee by the hand of a woman.”
 
 ===Chinese===
-“可是那女人？她是谁？”那人不耐烦地插嘴道。“她叫什么名字？”
 
-“神灵不说名字，”先知答道。“随便哪个女人都乐意做你的女仆，哦，法兰西的选民！神灵已经发话，”她庄严地收了尾。“拯救将经由一个女人之手降临到你身上。”
+「可是那女人？她是谁？」那人不耐烦地插嘴道。「她叫什么名字？」
+
+「神灵不说名字，」先知答道。「随便哪个女人都乐意做你的女仆，哦，法兰西的选民！神灵已经发话，」她庄严地收了尾。「拯救将经由一个女人之手降临到你身上。」
 
 ===Original===
 “And mine enemy?” he insisted. “Which of us two is in danger of death now—now that I am warned—which of us two?—mine English enemy, or I?”
 
 ===Chinese===
-“那我的仇敌呢？”他追问。“如今——如今我既已得了警告——我们两个当中，谁有性命之危？我们两个当中的哪一个？——我的英国仇敌，还是我？”
+
+「那我的仇敌呢？」他追问。「如今——如今我既已得了警告——我们两个当中，谁有性命之危？我们两个当中的哪一个？——我的英国仇敌，还是我？」
 
 ===Original===
 Nothing loth, the old hag was ready to continue her sortilege. Robespierre hung breathless upon her lips. His whole personality seemed transformed. He appeared eager, fearful, credulous—a different man to the cold, calculating despot who sent thousands to their death with his measured oratory, the mere power of his presence. Indeed, history has sought in vain for the probably motive which drove this cynical tyrant into consulting this pitiable charlatan. That Catherine Théot had certain psychic powers has never been gainsaid, and since the philosophers of the eighteenth century had undermined the religious superstitions of the Middle Ages, it was only to be expected that in the great upheaval of this awful Revolution, men and women should turn to the mystic and the supernatural as to a solace and respite from the fathomless misery of their daily lives.
@@ -286,9 +310,10 @@ Catherine Théot had remained rigidly still, in rapt contemplation. It seemed as
 “Which of us two,” he had queried, in a dry, hard voice, “is in danger of death now—now that I am warned—mine English enemy, or I?”
 
 ===Chinese===
+
 卡特琳·泰奥一直僵直不动，沉浸在入定的观照之中，仿佛还在心里掂量着选民最后那句不容分说的追问。
 
-“如今——如今我既已得了警告——我们两个当中，谁有性命之危？”他方才用干硬的嗓音问道，“我的英国仇敌，还是我？”
+「如今——如今我既已得了警告——我们两个当中，谁有性命之危？」他方才用干硬的嗓音问道，「我的英国仇敌，还是我？」
 
 ===Original===
 The next moment, as if moved by inspiration, she took another pinch of powder out of the metal box. The nigger’s bright black eyes followed her every movement, as did the dictator’s half-contemptuous gaze. The girls had begun to intone a monotonous chant. As the seer dropped the powder into the metal bowl, a highly scented smoke shot upwards and the interior of the vessel was suffused with a golden glow. The smoke rose in spirals. Its fumes spread through the airless room, rendering the atmosphere insufferably heavy.
@@ -306,7 +331,8 @@ The dictator of France felt a strange exultation running through him, as with de
 “Thus lie forever crushed at the feet of the Chosen One, those who have dared to defy his power!”
 
 ===Chinese===
-“凡胆敢抗拒选民权威之辈，就这样永世碾碎在他的脚下！”
+
+「凡胆敢抗拒选民权威之辈，就这样永世碾碎在他的脚下！」
 
 ===Original===
 Greater and greater became his exultation. He felt himself uplifted high, high above the clouds, until he could see the world as a mere crystal ball at his feet. His head had touched the portals of heaven; his eyes gazed upon his own majesty, which was second only to that of God. An eternity went by. He was immortal.
@@ -336,13 +362,14 @@ The old woman looked up.
 “I heard a sound—” he mumbled. “A laugh … Is anyone else in the room?”
 
 ===Chinese===
-“刚才那是什么？”罗伯斯庇尔终于喃喃问道。
+
+「刚才那是什么？」罗伯斯庇尔终于喃喃问道。
 
 老妇人抬起头来。
 
-“什么是什么，哦，选民？”她问。
+「什么是什么，哦，选民？」她问。
 
-“我听见一个响动——”他含含糊糊地说。“一声笑……屋里还有旁人吗？”
+「我听见一个响动——」他含含糊糊地说。「一声笑……屋里还有旁人吗？」
 
 ===Original===
 She shrugged her shoulders.
@@ -350,15 +377,17 @@ She shrugged her shoulders.
 “People are waiting in the antechamber,” she replied carelessly, “until it is the pleasure of the Chosen One to go. As a rule they wait patiently, and in silence. But one of them may have laughed.” Then, as he made no further comment but still stood there silent, as if irresolute, she queried with a great show of deference: “What is thy next pleasure, O thou who art beloved of the people of France?”
 
 ===Chinese===
+
 她耸了耸肩膀。
 
-“前厅里候着人呢，”她漫不经心地答道，“候着选民起驾。他们通常都有耐心，安安静静地等着。不过保不齐哪一个笑了一声。”见他不再言语，只管站在那里默默不动、似有踌躇，她便摆出十二分恭谨的姿态问道：“下一道旨意是什么，哦，法兰西人民爱戴的人？”
+「前厅里候着人呢，」她漫不经心地答道，「候着选民起驾。他们通常都有耐心，安安静静地等着。不过保不齐哪一个笑了一声。」见他不再言语，只管站在那里默默不动、似有踌躇，她便摆出十二分恭谨的姿态问道：「下一道旨意是什么，哦，法兰西人民爱戴的人？」
 
 ===Original===
 “Nothing … nothing!” he murmured. “I’ll go now.”
 
 ===Chinese===
-“没了……没了！”他喃喃道。“我这就走。”
+
+「没了……没了！」他喃喃道。「我这就走。」
 
 ===Original===
 She turned straight to him and made him elaborate obeisance, waving her arms about her. The two girls struck the ground with their foreheads. The Chosen One, in his innermost heart vaguely conscious of ridicule, frowned impatiently.
@@ -372,15 +401,17 @@ She turned straight to him and made him elaborate obeisance, waving her arms abo
 “Only those who idolise thee—” she began.
 
 ===Chinese===
-“不许，”他斩钉截铁地说，“让任何人知道我来过这里。”
 
-“只有崇拜你的人才会——”她开口道。
+「不许，」他斩钉截铁地说，「让任何人知道我来过这里。」
+
+「只有崇拜你的人才会——」她开口道。
 
 ===Original===
 “I know—I know,” he broke in more gently, for the fulsome adulation soothed his exacerbated nerves. “But I have many enemies … and thou too art watched with malevolent eyes … Let not our enemies make capital of our intercourse.”
 
 ===Chinese===
-“我知道——我知道，”他插嘴道，语气缓和了几分，因为这套肉麻的奉承抚慰了他受刺激的神经。“可我的仇敌太多了……连你也被一双双恶意的眼睛盯着……别让咱们的仇敌拿咱们的往来做文章。”
+
+「我知道——我知道，」他插嘴道，语气缓和了几分，因为这套肉麻的奉承抚慰了他受刺激的神经。「可我的仇敌太多了……连你也被一双双恶意的眼睛盯着……别让咱们的仇敌拿咱们的往来做文章。」
 
 ===Original===
 “I swear to thee, O Mighty Lord, that thy servant obeys thy behests in all things.”
@@ -388,15 +419,17 @@ She turned straight to him and made him elaborate obeisance, waving her arms abo
 “That is well,” he retorted drily. “But thy adepts are wont to talk too much. I’ll not have my name bandied about for the glorification of thy necromancy.”
 
 ===Chinese===
-“我向你起誓，哦，大能的主，你的仆人凡事都遵你的旨意。”
 
-“那就好，”他干巴巴地回道。“可你那些门徒惯会多嘴。我不要我的名字被人搬来弄去，好给你的巫术增光添彩。”
+「我向你起誓，哦，大能的主，你的仆人凡事都遵你的旨意。」
+
+「那就好，」他干巴巴地回道。「可你那些门徒惯会多嘴。我不要我的名字被人搬来弄去，好给你的巫术增光添彩。」
 
 ===Original===
 “Thy name is sacred to thy servants,” she insisted with ponderous solemnity. “As sacred as is thy person. Thous art the regenerator of the true faith, the Elect of the First Cause, the high priest of a new religion. We are but thy servants, thy handmaids, thy worshippers.”
 
 ===Chinese===
-“你的名字在仆人眼中是神圣的，”她板着一副庄重的架势一口咬定。“同你的人身一样神圣。你是真信仰的再造者，第一因的选民，新宗教的大祭司。我们不过是你的仆人、你的侍婢、你的拜礼者。”
+
+「你的名字在仆人眼中是神圣的，」她板着一副庄重的架势一口咬定。「同你的人身一样神圣。你是真信仰的再造者，第一因的选民，新宗教的大祭司。我们不过是你的仆人、你的侍婢、你的拜礼者。」
 
 ===Original===
 All this charlatanism was precious incense to the limitless vanity of the despot. His impatience vanished, as did his momentary terror. He became kind, urbane, condescending. At the last, the old hag almost prostrated herself before him, and clasping her wrinkled hands together, she said in tones of reverential entreaty:
@@ -404,9 +437,10 @@ All this charlatanism was precious incense to the limitless vanity of the despot
 “In the name of thyself, of France, of the entire world, I adjure thee to lend ear to what the spirits have revealed this day. Beware the danger that comes to thee from the scarlet flower. Set thy almighty mind to compass its destruction. Do not disdain a woman’s help, since the spirits have proclaimed that through a woman thou shalt be saved. Remember! Remember!” she adjured him with ever-growing earnestness. “Once before, the world was saved through a woman. A woman crushed the serpent beneath her foot. Let a woman now crush that scarlet flower beneath hers. Remember!”
 
 ===Chinese===
+
 这一套江湖把戏，对暴君那无限的虚荣心而言，正是珍贵的香火。他的不耐烦消失了，方才那一阵恐惧也消失了。他变得和蔼、客气、礼贤下士起来。临了，老妖婆几乎在他面前五体投地，她把一双皱皮干巴的手合在一起，用虔敬恳求的声调说：
 
-“以你自己、以法兰西、以整个世界的名义，我恳求你侧耳听一听神灵今日所启示的话。当心那朵猩红的花带给你的凶险。动用你全能的心智，定要将它除掉。不要鄙弃一个女人的相助，因为神灵已经宣示：拯救必借一个女人之手临到你。记住！记住！”她愈发恳切地叮咛道。“从前，这世界也曾借一个女人得救。一个女人把毒蛇踩在了她脚下。如今就让另一个女人把这朵猩红的花也踩在她脚下。记住！”
+「以你自己、以法兰西、以整个世界的名义，我恳求你侧耳听一听神灵今日所启示的话。当心那朵猩红的花带给你的凶险。动用你全能的心智，定要将它除掉。不要鄙弃一个女人的相助，因为神灵已经宣示：拯救必借一个女人之手临到你。记住！记住！」她愈发恳切地叮咛道。「从前，这世界也曾借一个女人得救。一个女人把毒蛇踩在了她脚下。如今就让另一个女人把这朵猩红的花也踩在她脚下。记住！」
 
 ===Original===
 She actually kissed his feet; and he, blinded by self-conceit to the folly of this fetishism and the ridicule of his own acceptance of it, raised his hand above her head as if in the act of pronouncing a benediction.
@@ -438,7 +472,8 @@ Again the old woman waited silent and motionless until that merry sound too grad
 A small figure of a man stepped out from the gloom. He was dressed in black, his hair, of a nondescript blonde shade and his crumpled linen alone told light in the general sombreness of his appearance.
 
 ===Chinese===
-“公民肖夫兰！”她断然唤道。
+
+「公民肖夫兰！」她断然唤道。
 
 一个小小的男人身影从幽暗中踱了出来。他一身黑色装束，唯有他那说不清深浅的金黄头发和皱巴巴的亚麻衬衣，是这一身黯淡当中仅有的两处亮色。
 
@@ -448,9 +483,10 @@ A small figure of a man stepped out from the gloom. He was dressed in black, his
 “Are you satisfied?” the old woman went on with eager impatience. “You heard what I said?”
 
 ===Chinese===
-“怎么样？”他干巴巴地回道。
 
-“你还满意么？”老妇人急不可耐地追问。“我的话你可都听见了？”
+「怎么样？」他干巴巴地回道。
+
+「你还满意么？」老妇人急不可耐地追问。「我的话你可都听见了？」
 
 ===Original===
 “Yes, I heard,” he replied. “Think you he will act on it?”
@@ -458,9 +494,10 @@ A small figure of a man stepped out from the gloom. He was dressed in black, his
 “I am certain of it.”
 
 ===Chinese===
-“听见了，”他答道。“你看他会照着办吗？”
 
-“我敢打包票。”
+「听见了，」他答道。「你看他会照着办吗？」
+
+「我敢打包票。」
 
 ===Original===
 “But why not have named Theresia Cabarrus? Then, at least, I would have been sure—”
@@ -468,9 +505,10 @@ A small figure of a man stepped out from the gloom. He was dressed in black, his
 “He might have recoiled at an actual name,” the woman replied, “suspected me of connivance. The Chosen of the people of France is shrewd as well as distrustful. And I have my reputation to consider. But, remember what I said: ‘tall, dark, beautiful, a stranger in this land!’ So, if indeed you require the help of the Spaniard—”
 
 ===Chinese===
-“可你为什么不直接说出特雷西娅·卡巴吕斯（Theresia Cabarrus）的名字？那样，我至少还能拿得准——”
 
-“报出一个真名实姓，他兴许就缩回去了，”妇人答道，“兴许还疑心是我串通的。法兰西人民拣中的这一位，精得很，疑心也重得很。况且我还得顾着我自己的名声。不过，记住我说的话：‘高挑、黝黑、美丽，此地的一个异乡女子！’这么说，倘若你果真需要那位西班牙女子相助——”
+「可你为什么不直接说出特蕾莎·卡巴吕斯（Theresia Cabarrus）的名字？那样，我至少还能拿得准——」
+
+「报出一个真名实姓，他兴许就缩回去了，」妇人答道，「兴许还疑心是我串通的。法兰西人民拣中的这一位，精得很，疑心也重得很。况且我还得顾着我自己的名声。不过，记住我说的话：『高挑、黝黑、美丽，此地的一个异乡女子！』这么说，倘若你果真需要那位西班牙女子相助——」
 
 ===Original===
 “Indeed I do!” he rejoined earnestly. And, as if speaking to his own inward self, “Theresia Cabarrus is the only woman I know who can really help me.”
@@ -478,9 +516,10 @@ A small figure of a man stepped out from the gloom. He was dressed in black, his
 “But you cannot force her consent, citizen Chauvelin,” the sybil insisted.
 
 ===Chinese===
-“我果真需要！”他恳切地应道。接着，又像是对着自己心里的另一个人说话：“特雷西娅·卡巴吕斯是我认识的唯一一个真能帮上我的女人。”
 
-“可你没法强迫她点头，公民肖夫兰，”女先知一口咬定。
+「我果真需要！」他恳切地应道。接着，又像是对着自己心里的另一个人说话：「特蕾莎·卡巴吕斯是我认识的唯一一个真能帮上我的女人。」
+
+「可你没法强迫她点头，公民肖夫兰，」女先知一口咬定。
 
 ===Original===
 The eyes of citizen Chauvelin lit up suddenly with a flash of that old fire of long ago, when he was powerful enough to compel the consent or the cooperation of any man, woman or child on whom he had deigned to cast an appraising glance. But the flash was only momentary. The next second he had once more resumed his unobtrusive, even humbled, attitude.
@@ -492,7 +531,8 @@ The eyes of citizen Chauvelin lit up suddenly with a flash of that old fire of l
 “My friends, who are few,” he said, with a quick sigh of impatience; “and mine enemies, who are without number, will readily share your conviction, Mother, that citizen Chauvelin can compel no one to do his bidding these days. Least of all the affianced wife of powerful Tallien.”
 
 ===Chinese===
-“我的朋友寥寥无几，”他说着，短促而不耐地叹了口气；“我的仇敌却数不胜数。大妈，这两拨人都会爽快地赞成您的高见：如今这年头，公民肖夫兰已指使不动任何人了。更遑论权势煊赫的塔利安（Tallien）的未婚妻了。”
+
+「我的朋友寥寥无几，」他说着，短促而不耐地叹了口气；「我的仇敌却数不胜数。大妈，这两拨人都会爽快地赞成您的高见：如今这年头，公民肖夫兰已指使不动任何人了。更遑论权势煊赫的塔利安（Tallien）的未婚妻了。」
 
 ===Original===
 “Well, then,” the sybil argued, “how think you that—”
@@ -500,9 +540,10 @@ The eyes of citizen Chauvelin lit up suddenly with a flash of that old fire of l
 “I only hope, Mother,” Chauvelin broke in suavely, “that after your séance today, citizen Robespierre himself will see to it that Theresia Cabarrus gives me the help I need.”
 
 ===Chinese===
-“那么，”女先知争辩道，“你又打算怎——”
 
-“我只盼着，大妈，”肖夫兰温文地插嘴道，“今日这场降神会之后，罗伯斯庇尔公民会亲自出面，叫特雷西娅·卡巴吕斯给我所需的帮助。”
+「那么，」女先知争辩道，「你又打算怎——」
+
+「我只盼着，大妈，」肖夫兰温文地插嘴道，「今日这场降神会之后，罗伯斯庇尔公民会亲自出面，叫特蕾莎·卡巴吕斯给我所需的帮助。」
 
 ===Original===
 Catherine Théot shrugged her shoulders.
@@ -510,9 +551,10 @@ Catherine Théot shrugged her shoulders.
 “Oh!” she said drily, “the Cabarrus knows no law save that of her caprice. And as Tallien’s fiancée she is almost immune.”
 
 ===Chinese===
+
 卡特琳·泰奥耸了耸肩。
 
-“哦！”她干巴巴地说，“那位卡巴吕斯可不吃任何规矩那一套，除了她自己的心血来潮。不过身为塔利安的未婚妻，她几乎动不得。”
+「哦！」她干巴巴地说，「那位卡巴吕斯可不吃任何规矩那一套，除了她自己的心血来潮。不过身为塔利安的未婚妻，她几乎动不得。」
 
 ===Original===
 “Almost, but not quite! Tallien is powerful, but so was Danton.”
@@ -520,15 +562,17 @@ Catherine Théot shrugged her shoulders.
 “But Tallien is prudent, which Danton was not.”
 
 ===Chinese===
-“几乎，可不是绝对！塔利安有权有势，丹东当年又何尝没有。”
 
-“可塔利安谨慎，丹东当年却不。”
+「几乎，可不是绝对！塔利安有权有势，丹东当年又何尝没有。」
+
+「可塔利安谨慎，丹东当年却不。」
 
 ===Original===
 “Tallien is also a coward; and easily led like a lamb, with a halter. He came back from Bordeaux tied to the apron-strings of the fair Spaniard. He should have spread fire and terror in the region; but at her bidding he dispensed justice and even mercy instead. A little more airing of his moderate views, a few more acts of unpatriotic clemeney, and powerful Tallien himself may become ‘suspect.’”
 
 ===Chinese===
-“塔利安还是个软骨头；套上笼头，牵到哪儿是哪儿，跟羔羊一样容易。他从波尔多（Bordeaux）回来的时候，就系在那位美艳的西班牙女子的裙带上。他本该在那片地方布满火与恐怖；可他偏偏听她的话，发落起来竟讲起了公道，甚至讲起了仁慈。他那套温和主张再多招摇一阵，再多干出几桩不爱国的宽纵勾当，权势煊赫的塔利安自己，怕也要变成‘嫌疑分子’了。”
+
+「塔利安还是个软骨头；套上笼头，牵到哪儿是哪儿，跟羔羊一样容易。他从波尔多（Bordeaux）回来的时候，就系在那位美艳的西班牙女子的裙带上。他本该在那片地方布满火与恐怖；可他偏偏听她的话，发落起来竟讲起了公道，甚至讲起了仁慈。他那套温和主张再多招摇一阵，再多干出几桩不爱国的宽纵勾当，权势煊赫的塔利安自己，怕也要变成『嫌疑分子』了。」
 
 ===Original===
 “And you think that, when he is,” the old woman rejoined with grim sarcasm, “you will hold his fair betrothed in the hollow of your hand?”
@@ -536,9 +580,10 @@ Catherine Théot shrugged her shoulders.
 “Certainly!” he assented, and with an acid smile fell to contemplating his thin, talon-like palms. “Since Robespierre, counselled by Mother Théot, will himself have placed her there.”
 
 ===Chinese===
-“你还指望，等他倒了霉，”老妇人冷嘲热讽地接话道，“他那位美丽的未婚妻，就攥在你的手心里了？”
 
-“当然！”他应道，带着一丝刻薄的笑，端详起自己那双鹰爪似的瘦手掌来。“因为到那时候，是罗伯斯庇尔亲自——在泰奥大妈的劝进之下——把她放到那儿去的。”
+「你还指望，等他倒了霉，」老妇人冷嘲热讽地接话道，「他那位美丽的未婚妻，就攥在你的手心里了？」
+
+「当然！」他应道，带着一丝刻薄的笑，端详起自己那双鹰爪似的瘦手掌来。「因为到那时候，是罗伯斯庇尔亲自——在泰奥妈妈的劝进之下——把她放到那儿去的。」
 
 ===Original===
 Whereupon Catherine Théot ceased to argue, since the other appeared so sure of himself. Once more she shrugged her shoulders.
@@ -546,15 +591,17 @@ Whereupon Catherine Théot ceased to argue, since the other appeared so sure of 
 “Well, then, if you are satisfied …” she said.
 
 ===Chinese===
+
 听了这话，卡特琳·泰奥便不再争辩，因为对方看来成竹在胸。她又耸了耸肩膀。
 
-“那么，你要是满意了……”她说。
+「那么，你要是满意了……」她说。
 
 ===Original===
 “I am. Quite,” he replied, and at once plunged his hand in the breast-pocket of his coat. He had caught the look of avarice and of greed which had glittered in the old hag’s eyes. From his pocket he drew a bundle of notes, for which Catherine immediately stretched out a grasping hand. But before giving her the money, he added a stern warning.
 
 ===Chinese===
-“满意。十分满意，”他答道，随即把手伸进外套的胸前口袋。他早已捕捉到老妖婆眼里闪过的那股贪婪攫取的神色。他从口袋里抽出一沓钞票，卡特琳立刻伸出一只急着抓钱的手。可在把钱给她之前，他又板起脸警告了一句。
+
+「满意。十分满意，」他答道，随即把手伸进外套的胸前口袋。他早已捕捉到老妖婆眼里闪过的那股贪婪攫取的神色。他从口袋里抽出一沓钞票，卡特琳立刻伸出一只急着抓钱的手。可在把钱给她之前，他又板起脸警告了一句。
 
 ===Original===
 “Silence, remember! And, above all, discretion!”
@@ -562,9 +609,10 @@ Whereupon Catherine Théot ceased to argue, since the other appeared so sure of 
 “You may rely on me, citizen,” the sybil riposted quietly. “I am not likely to blab.”
 
 ===Chinese===
-“要守口如瓶，记住！尤其要谨慎！”
 
-“公民，你尽管放心，”女先知不慌不忙地回敬道。“我可不是嘴上没把门的人。”
+「要守口如瓶，记住！尤其要谨慎！」
+
+「公民，你尽管放心，」女先知不慌不忙地回敬道。「我可不是嘴上没把门的人。」
 
 ===Original===
 He did not place the notes in her hand, but threw them down on the table with a gesture of contempt, without deigning to count. But Catherine Théot cared nothing for his contempt. She coolly picked up the notes and hid them in the folds of her voluminous draperies. Then as Chauvelin, without another word, had turned unceremoniously to go, she placed a bony hand upon his arm.
@@ -578,15 +626,17 @@ He did not place the notes in her hand, but threw them down on the table with a 
 “There will be ten thousand livres for you,” he broke in impatiently, “if my scheme with Theresia Cabarrus is successful. I never go back on my word.”
 
 ===Chinese===
-“那我也可以指望你，公民，”她斩钉截铁地说，“等到猩红石榴红如期落网……”
 
-“到时候自然有一万里弗尔（livres）归你，”他不耐烦地插嘴道，“只要我同特雷西娅·卡巴吕斯的这条计策成了。我一向说话算话。”
+「那我也可以指望你，公民，」她斩钉截铁地说，「等到猩红石榴红如期落网……」
+
+「到时候自然有一万里弗尔（livres）归你，」他不耐烦地插嘴道，「只要我同特蕾莎·卡巴吕斯的这条计策成了。我一向说话算话。」
 
 ===Original===
 “And I’ll not go back on mine,” she concluded drily. “We are dependent on one another, citizen Chauvelin. You want to capture the English spy, and I want ten thousand livres, so that I may retire from active life and quietly cultivate a plot of cabbages somewhere in the sunshine. So you may leave the matter to me, my friend. I’ll not allow the great Robespierre to rest till he has compelled Theresia Cabarrus to do your bidding. Then you may use her as you think best. That gang of English spies must be found, and crushed. We cannot have the Chosen of the Most High threatened by such vermin. Ten thousand livres, you say?” the sybil went on, and once again, as in the presence of the dictator, a mystic exultation appeared to possess her soul. Gone was the glitter of avarice from her eyes; her wizened face seem transfigured, her shrunken form to gain in stature. “Nay! I would serve you on my knees and accord you worship, if you avert the scarlet danger that hovers over the head of the Beloved of France!”
 
 ===Chinese===
-“我也不会说话不算话，”她干巴巴地收了尾。“咱们俩是谁也离不开谁，公民肖夫兰。你要捉住那个英国奸细，我要一万里弗尔，好从这营生里抽身退隐，找个向阳的地方安安静静种一畦卷心菜。所以这事你尽管交给我，我的朋友。不等到罗伯斯庇尔大神逼得特雷西娅·卡巴吕斯俯首听命，我决不让他安生。到那时，你要怎么使唤她，全凭你的高见。那伙英国奸细必须查出来，必须碾碎。至高者的选民，断不能叫这等虫豸吓唬着。你说，是一万里弗尔？”女先知又说了下去，而这一回，恰如在独裁者面前那样，一阵神秘的狂喜仿佛攫住了她的魂灵。她眼中贪财的光消失了；她那干瘪的面孔仿佛罩上了圣光，佝偻的身躯仿佛高大了起来。“不！只要你驱散那盘旋在法兰西宠儿头顶的猩红凶险，我甘愿跪着侍奉你，甘愿向你顶礼！”
+
+「我也不会说话不算话，」她干巴巴地收了尾。「咱们俩是谁也离不开谁，公民肖夫兰。你要捉住那个英国奸细，我要一万里弗尔，好从这营生里抽身退隐，找个向阳的地方安安静静种一畦卷心菜。所以这事你尽管交给我，我的朋友。不等到罗伯斯庇尔大神逼得特蕾莎·卡巴吕斯俯首听命，我决不让他安生。到那时，你要怎么使唤她，全凭你的高见。那伙英国奸细必须查出来，必须碾碎。至高者的选民，断不能叫这等虫豸吓唬着。你说，是一万里弗尔？」女先知又说了下去，而这一回，恰如在独裁者面前那样，一阵神秘的狂喜仿佛攫住了她的魂灵。她眼中贪财的光消失了；她那干瘪的面孔仿佛罩上了圣光，佝偻的身躯仿佛高大了起来。「不！只要你驱散那盘旋在法兰西宠儿头顶的猩红凶险，我甘愿跪着侍奉你，甘愿向你顶礼！」
 
 ===Original===
 But Chauvelin was obviously in no mood to listen to the old hag’s jeremiads, and while with arms uplifted she once more worked herself up to a hysterical burst of enthusiasm for the bloodthirsty monster whom she worshipped, he shook himself free from her grasp and finally slipped out of the room, without further wasting his breath.

@@ -623,9 +623,10 @@ X
 
 > Tussis attacked him. …
 ===Chinese===
+
 > 于是回到书堆里，头垂得更低：
 
-> 微积分折磨着他：
+> 结石折磨着他：
 
 > 双眼先前呆滞如铅，如今成了铅渣：
 
@@ -743,13 +744,14 @@ And my two quotations are for you to ponder:
 
 > You will never enjoy the world aright till the sea itself floweth in your veins, till you are clothed with the heavens and crowned with the stars.
 ===Chinese===
+
 XI
 
 *所行者、所知者、所是者。……*所幸，我今天没有给自己留下谈所是者的时间：之所以所幸，是因为我不愿在临近一小时之末、诸位的注意力必定倦怠之际，让你们哪怕靠近它一步。但我留给诸位两个允诺，以及两句格言——本讲由之发端，后续诸讲也将由之推展。
 
 第一个允诺是：所是者既是人身上的属灵元素，便是人研求的最高对象。
 
-第二个允诺是：既然值得称为文学的东西十之八九都关乎这一属灵元素，那么文学便应当先于一切被研求——从第一到第九。
+第二个允诺是：既然值得称为文学的东西十之八九都关乎这一属灵元素，那么文学便应当先于一切被研求——从头一条理由到第九条。
 
 我的两句引文，留给诸位沉思：
 
@@ -807,7 +809,8 @@ But of course he is equally right to this extent, that the fire consumed a vast 
 Now I am glad that sentence of Bacon falls pat here, because it gives me, turning to his famous Essay "Of Studies," the reinforcement of his great name for the very argument which I am directing against the fallacy of those teachers who would have you use "manuals" as anything else than guides to your own reading or perspectives in which the authors are set out in the comparative eminence by which they claim priority of study or indicate the proportions of a literary period. Some of these manuals are written by men of knowledge so encyclopaedic that (if it go with critical judgment) for these purposes they may be trusted. But to require you, at your stage of reading, to have even the minor names by heart is a perversity of folly. For later studies it seems to me a more pardonable mistake, but yet a mistake, to hope that by the employ of separate specialists you can get even in fifteen or twenty volumes a perspective, a proportionate description, of what English Literature really is. But worst of all is that Examiner, who—aware that you must please him, to get a good degree, and being just as straight and industrious as anyone else—assumes that in two years you have become expert in knowledge that beats a lifetime, and, brought up against the practical impossibility of this assumption, questions you—not on a little selected firsthand knowledge—but on massed information which at the best can be but derivative and secondhand.
 
 ===Chinese===
-我当然无意请诸位对这些议论照单全收。事实上，当吉本要我们感念「时间与偶然的种种不测，饶过了那些经古人公议裁定为天才与荣耀之首的经典」时，我谨以最大的敬意冒昧提出：他这是在说胡话。正如海神庙里那位受邀观赏沉船生还者所献的种种还愿衣物的外乡人，我也要问上一句：*at ubi sunt vestimenta eorum qui post vota nuncupata perierunt?*（可是，那些还愿之后仍旧葬身鱼腹的人，他们的衣物又在哪里？）——换句话说：「溺毙者的裤子到哪里去了？」欧里庇得斯的《斯忒诺玻亚》（*Sthenoboea*）怎么样？阿美普西亚斯（Ameipsias）的《宴饮者》（*Revellers*）又怎么样？——而朴直的事实是：你所谓的古人之公议，恰恰把头奖判给了后者，位在阿里斯托芬（Aristophanes）的最佳作品之上。
+
+我当然无意请诸位对这些议论照单全收。事实上，当吉本要我们感念「时间与偶然的种种不测，饶过了那些经古人公议裁定为天才与荣耀之首的经典」时，我谨以最大的敬意冒昧提出：他这是在说胡话。正如海神庙里那位受邀观赏沉船生还者所献的种种还愿衣物的外乡人，我也要问上一句：*at ubi sunt vestimenta eorum qui post vota nuncupata perierunt?*（可是，那些还愿之后仍旧葬身鱼腹的人，他们的衣物又在哪里？）——换句话说：「溺毙者的裤子到哪里去了？」欧里庇得斯的《斯忒诺玻亚》（*Sthenoboea*）怎么样？阿美普西亚斯（Ameipsias）的《宴饮者》（*Revellers*）又怎么样？——而朴直的事实是：你所谓的古人之公议，恰恰把头奖判给了这两部戏，位在阿里斯托芬（Aristophanes）的最佳作品之上。
 
 不过，就下面这一点而论，他自然同样有理：那场大火烧掉的垃圾也着实不少，足足好几吨，任何人纵能吞下——更遑论消化——也吃不完，正所谓「读到、记下、学会，并消化于心」。而那还是公元 642 年的事，我们如今已到了 1916 年。倘若我们那位贪食的亚历山大读者活到今天，中世纪的全部文献都添进了他的盛宴，其上再压上 450 年来印行的所有书籍，他又会落到什么地步？培根（Bacon）说：「读书使人充实。」是啊，一点不错！
 
@@ -847,9 +850,10 @@ So you see, Gentlemen, while pleading before you that Reading is an Art—that i
 Some would push the argument further than—here and now, at any rate—I choose to do, or perhaps would at all care to do. For example, Philip Gilbert Hamerton, whom I quoted to you three weeks ago, instances in his book *The Intellectual Life* an accomplished French cook who, in discussing his art, comprised the whole secret of it under two heads—the knowledge of the mutual influences of ingredients, and the judicious management of heat:
 
 ===Chinese===
+
 于是诸位先生可以看到：当我在你们面前申说阅读是一门艺术——申说它最好的宗旨不在积累知识，而在造就、养成某一种人；申说贪多而嚼不烂是愚蠢的；申说这门艺术同其他一切艺术一样，其难处与功夫全在于从浩繁的材料中选出合宜的、精美的、可用的——这时，伟大的弗朗西斯·培根本人便巍然立于我的肩后，做我的护法。
 
-有人或许会把这一论证推得比——至少此时此地——我所愿推的更远，或者推得比我在任何情形下都未必愿意推的更远。例如，三周前我向你们引用过的菲利普·吉尔伯特·哈默顿（Philip Gilbert Hamerton），在他的著作《智性生活》（*The Intellectual Life*）中，举出一位技艺精湛的法国厨师：此人在谈论自己的手艺时，把全部秘诀归结为两条——通晓各种配料之间的相互影响，以及明智地掌握火候：
+有人或许会把这一论证推得比——至少此时此地——我所愿推的更远，或者推得比我在任何情形下都未必愿意推的更远。例如，三周前我向你们引用过的菲利普·吉尔伯特·哈默顿（Philip Gilbert Hamerton），在他的著作《智识生活》（*The Intellectual Life*）中，举出一位技艺精湛的法国厨师：此人在谈论自己的手艺时，把全部秘诀归结为两条——通晓各种配料之间的相互影响，以及明智地掌握火候：
 
 ===Original===
 > Amongst the dishes for which my friend had a deserved reputation was a certain *gâteau de foie* which had a very exquisite flavour. The principal ingredient, not in quantity but in power, was the liver of a fowl; but there were several other ingredients also, and amongst these a leaf or two of parsley. He told me that the influence of the parsley was a good illustration of his theory about his art. If the parsley were omitted, the flavour he aimed at was not produced at all; but, on the other hand, if the quantity of the parsley was in the least excessive, then the *gâteau* instead of being a delicacy for gourmets became an uneatable mess. Perceiving that I was really interested in the subject, he kindly promised a practical evidence of his doctrine, and the next day intentionally spoiled the dish by a trifling addition of parsley. He had not exaggerated the consequences; the delicate flavour entirely departed, and left a nauseous bitterness in its place, like the remembrance of an ill-spent youth.
@@ -893,9 +897,10 @@ Let us cast back to the three terms of my first lecture—*What does, What knows
 I shall here take leave to recapitulate a brief argument much sneered at a few years ago when it was still fashionable to consider Hegel a greater philosopher than Plato. Abbreviating it I repeat it, because I believe in it yet today, when Hegel (for causes unconnected with pure right and wrong) has gone somewhat out of fashion for a while.
 
 ===Chinese===
+
 II
 
-让我们折回到第一讲的那三个词语——*何所行（What does）、何所知（What knows）、何所是（What is）*。
+让我们折回到第一讲的那三个词语——*所行者（What does）、所知者（What knows）、所是者（What is）*。
 
 在这里，请容我重述一个简短的论证；几年前，把黑格尔（Hegel）看得比柏拉图更伟大的风气尚存之时，这个论证曾备受讥诮。我把它略加压缩后重提，因为直到今天我依然相信它——尽管黑格尔出于某些与纯然是非无关的原因，暂时有些失了时兴。
 
@@ -949,6 +954,7 @@ he was merely witnessing a series of predictable or invariable recurrences, I an
 > And the most ancient heavens, through Thee, are fresh and strong.
 
 ===Chinese===
+
 这种经过计算的谐和如此显豁，以至人们寻求以自身之中、或人类经验之中最谐和的东西来解释它，于是设想出一种凡人听不见的、实实在在的「天体音乐」：如我们所见，柏拉图（他师承毕达哥拉斯（Pythagoras））便发明了他的塞壬八度音，让她们栖于大纺锤的诸纺轮之上，一面旋转，一面吟唱。
 
 但丁（Dante）——乔叟在《百鸟会议》（"The Parlement of Fowls"）中即仿效于他——把诸天球定为九重；弥尔顿（Milton）亦然：
@@ -965,7 +971,7 @@ he was merely witnessing a series of predictable or invariable recurrences, I an
 > 引这低下的世界循着上天的曲调
 > 行于有节度的运转之中。……
 
-倘若怀疑的心灵嫌「法则」一词有窃题之嫌，指它预设了一位握有统治意志的统治性智慧——倘若它对我说，当反叛的路西法在星光中升起，
+倘若怀疑的心灵嫌「法则」一词有乞题之嫌，指它预设了一位握有统治意志的统治性智慧——倘若它对我说，当反叛的路西法在星光中升起，
 > 他仰望那群星，
 > 诸天的头脑，一望之下便颓然沉落。
 > 沿着亘古的轨道，一列又一列，
@@ -1095,9 +1101,10 @@ Man in short—you, I, any one of us—the heir of it all!
 Our best privilege to sing our short lives out in tune with the heavenly concert—and if to sing afterwards, then afterwards!
 
 ===Chinese===
+
 随后便来了那句高贵的话——我曾应许过你们，它自会落到它该在的位置上：
 
-> 你永远无法恰切地享受这个世界，直到海水自身流进你的血脉，直到你以诸天为衣、以群星为冠。
+> 你永远无法真正享用这个世界，直到海自己流进你的血管，直到你以天为衣，以星辰为冠冕。
 
 总而言之，人——你，我，我们中的任何一个人——是这一切的继承人！
 *Tot circa unum caput tumultuantes deos!*（纷纭扰攘的众神，齐集于一颗头颅之上！）
@@ -1155,11 +1162,12 @@ Gentlemen, you may be thinking that I have brought you a long way round, that th
 If the Kingdom of God, or anything correspondent to it, be within us, even in such specks of dust as we separately are, why that, and that only, can be the light by which you or I may hope to read the Universal: that, and that only, deserves the name of "*What Is*." Nay, I can convince you in a moment. Let me recall a passage of Emerson quoted by me on the morning I first had the honour to address an audience in Cambridge:
 
 ===Chinese===
+
 V
 
 诸位先生，你们也许在想：我把你们带了好大一圈弯路，时刻渐渐向晚，而我们离起初沿常识一线追猎的那只猎物还很远。但请再耐心一两分钟，因为那畜生几乎已在我们手上了。
 
-倘若神的国、或任何与它相应的东西，就在我们里面——哪怕我们各自不过是些微尘——那么，唯有它，唯有这一点，才是你或我可以指望用来阅读普遍之物的光；也唯有它，才配得上「何所是」（*What Is*）之名。不，我可以立刻说服你们。请容我回忆一段爱默生（Emerson）的话，那是我头一回有幸在剑桥向听众演讲的那个上午所引用过的：
+倘若神的国、或任何与它相应的东西，就在我们里面——哪怕我们各自不过是些微尘——那么，唯有它，唯有这一点，才是你或我可以指望用来阅读普遍之物的光；也唯有它，才配得上「所是者」（*What Is*）之名。不，我可以立刻说服你们。请容我回忆一段爱默生（Emerson）的话，那是我头一回有幸在剑桥向听众演讲的那个上午所引用过的：
 
 ===Original===
 > It is remarkable (says he) that involuntarily we always read as superior beings. Universal history, the poets, the romancers, do not in their stateliest pictures… anywhere make us feel that we intrude, that this is for better men; but rather is it true that in their grandest strokes we feel most at home. All that Shakespeare says of the king, yonder slip of a boy that reads in the corner feels to be true of himself.
@@ -1187,9 +1195,10 @@ passive—to use a simile of Coventry Patmore—as a photographic plate which fi
 For all great Literature, I would lastly observe, is gentle towards that spirit which learns of it. It teaches by *apprehension* not by *comprehension*—which is what many philosophers try to do, and, in trying, break their jugs and spill the contents. Literature understands man and of what he is capable. Philosophy, on the other hand, may not be "harsh and crabbed, as dull fools suppose," but the trouble with most of its practitioners is that they try to *comprehend* the Universe. Now the man who could comprehend the Universe would *ipso facto* comprehend God, and be *ipso facto* a Super-God, able to dethrone him, and in the arrogance of his intellectual conceit full ready to make the attempt.
 
 ===Chinese===
+
 VI
 
-呵护那点火花——君王、圣哲与最贫苦的孩子所共有的那点火花——为它扇风，把它挑成火焰，去「教养」那「何所是」；要认出它神圣，却又脆弱、稚嫩，有时容易疲倦，容易在一堆堆书本学问的重压下熄灭；要常常纵它出去玩耍，更要常常让它安歇于华兹华斯所谓的
+呵护那点火花——君王、圣哲与最贫苦的孩子所共有的那点火花——为它扇风，把它挑成火焰，去「教养」那「所是者」；要认出它神圣，却又脆弱、稚嫩，有时容易疲倦，容易在一堆堆书本学问的重压下熄灭；要常常纵它出去玩耍，更要常常让它安歇于华兹华斯所谓的
 
 > 「智慧的被动」（a wise passiveness）
 
@@ -1272,7 +1281,8 @@ Do you know a chapter in Mr. William Canton’s book *The Invisible Playmate* in
 > What are weather and season to this incessant panorama of childhood? The pygmy people trudge through the snow on moor and hillside; wade down flooded roads; are not to be daunted by wind or rain, frost or the white smother of “millers and bakers at fisticuffs.” Most beautiful picture of all, he sees them travelling schoolward by the late moonlight which now and again in the winter months precedes the tardy dawn.
 
 ===Chinese===
-威廉·坎顿（William Canton）先生的书《看不见的游伴》（The Invisible Playmate）里有一章，你们可知道？那一章里，正如卡莱尔在《旧衣新裁》（Sartor Resartus）中借一位虚构的特弗尔斯德罗克（Herr Teufelsdröckh）先生的虚构论著立说，正如马修·阿诺德在《友谊的花环》（Friendship’s Garland）中借一位虚构的阿米尼乌斯（Arminius）的虚构书信行文（在早已逝去的较幸福年月里，德国曾把这类好作哲学游戏的精灵借给世界），这位较晚的作者也杜撰出一位乡村老祖父，顶着阿尔特甘斯（Altegans）这个一副祖父派头的名字，作下一篇散文诗，印成稻草人似的三十二开小册，纸张粗劣如包装纸，题为《开学首日》（Erster Schulgang），意即「头一回上学」或「开学的第一天」。
+
+威廉·坎顿（William Canton）先生的书《看不见的游伴》（The Invisible Playmate）里有一章，你们可知道？那一章里，正如卡莱尔在《旧衣新裁》（Sartor Resartus）中借一位虚构的特弗尔斯德罗克（Herr Teufelsdröckh）先生的虚构论著立说，正如马修·阿诺德在《友谊的花环》（Friendship's Garland）中借一位虚构的阿米尼乌斯（Arminius）的虚构书信行文（在早已逝去的较幸福年月里，德国曾把这类好作哲学游戏的精灵借给世界），这位较晚的作者也杜撰出一位乡村老祖父，顶着阿尔特甘斯（Altegans）这个一副祖父派头的名字，作下一篇散文诗，印成稻草人似的三十二开小册，纸张粗劣如包装纸，题为《开学首日》（Erster Schulgang），意即「头一回上学」或「开学的第一天」。
 
 > 这首诗开篇便是一幅关于孩子的奇美异象；出乎意料，也令人欢喜；事实本属寻常，呈现却极浪漫。全世界——连同世界底下、时辰一到的那一部分——孩子们正成群结队赶往学校。大地球从黑暗转入阳光中旋转；总有什么地方正当清晨；而在这片晨光流转的地域里，善良的阿尔特甘斯永远看得见那些上路的小小的身影——光辉的队列与三五成群，双双对对与明亮的独行客；因为他们身上仿佛都笼着一层柔和的天光。
 > 他看见他们在乡间小路和质朴的村落里；在孤寂的荒原上……他看见他们在山坡上……在林间，在峡谷里横渡小溪的踏脚石上，沿海崖，在波纹如织的沙岸上；他们越过了铁道线，抄近路穿过麦田，坐在渡船里；他看见他们在烟气都市拥挤的街衢，在小小的岩石岛上，在远离海岸、只把海当作一个离奇传闻的内陆地方。
@@ -1347,6 +1357,7 @@ Now for a story of incident.—It comes from the book *Reading Without Tears*, t
 Very good so far. It opens like the story of Nausicaa.3
 
 ===Chinese===
+
 再举一例（这一例志在教诲，就其所及而论，倒是一部顶不错的助记宝鉴）：
 
 > 威廉与玛丽接着登上王位：
@@ -1357,7 +1368,7 @@ Very good so far. It opens like the story of Nausicaa.3
 
 > 你可曾听说过那头拉着小车下海的驴子？……一位太太赶着小车下到海滩。她带着六个孩子。三个小的坐在车里她身旁。三个大些的女孩在车前跑。到了海滩，太太和孩子们都下了车。
 
-到这里都还不错。这个故事的开头活脱是瑙西卡（Nausicaa）的故事。3
+到这里都还不错。这个故事的开头活脱是瑙西卡（Nausicaa）的故事。³
 
 ===Original===
 > The lady wished the donkey to bathe its legs in the sea, to make it strong and clean. But the donkey did not like to go near the sea. So the lady bound a brown shawl over its eyes, and she bade the big girls lead it close to the waves. Suddenly a big wave rushed to the land. The girls started back to avoid the wave, and they let go the donkey’s rein.
@@ -1379,7 +1390,8 @@ He writes:
 > There is also a sort of wild fairy interest in [these tales] which makes me think them fully better adapted to awaken the imagination and soften the heart of childhood than the good-boy stories which have been in later years composed for them. In the latter case their minds are, as it were, put into the stocks … and the moral always consists in good moral conduct being crowned with temporal success. Truth is, I would not give one tear shed over Little Red Riding Hood for all the benefit to be derived from a hundred histories of Jemmy Goodchild.
 
 ===Chinese===
-然而每个孩子都知道，一头驴子可以变成一位仙王子：这是想象力的真理。可出于礼貌，那位太太姑置勿论——每个孩子也都知道，故事里这样的驴子要照这番情节行事，真真是一头十足的蠢驴了。而那些好父母——在 18 世纪晚期乃至整个 19 世纪把这类货色硬塞给孩子的——乃是明知故犯，亏负了光照。佩罗（Perrault）的童话、奥努瓦夫人（Madame D’Aulnoy）的童话，早有译本现成在手；收有这两家、又有加朗（Galland）先生《一千零一夜》（Arabian Nights）和许许多多别的可喜故事集的《童话宝库》（Le Cabinet des Fées），在我的书架上足足排到四十一卷（末一卷还在法国大革命最狂暴的日子里问世！）。格林（Grimm）兄弟那不朽的童话，第一卷 1812 年刊行，第二卷 1814 年刊行。从他们书中选出一部精萃、译得可喜的本子，由我们的埃德加·泰勒（Edgar Taylor）在 1823 年编成；并引出了沃尔特·司各特爵士（Sir Walter Scott）的一封信，其中有几句话值得我们细细咀嚼。
+
+然而每个孩子都知道，一头驴子可以变成一位仙王子：这是想象力的真理。可出于礼貌，那位太太姑置勿论——每个孩子也都知道，没有哪头驴子会蠢到像这段故事里那样行事。而那些好父母——在 18 世纪晚期乃至整个 19 世纪把这类货色硬塞给孩子的——乃是明知故犯，亏负了光照。佩罗（Perrault）的童话、奥努瓦夫人（Madame D'Aulnoy）的童话，早有译本现成在手；收有这两家、又有加朗（Galland）先生《一千零一夜》（Arabian Nights）和许许多多别的可喜故事集的《童话宝库》（Le Cabinet des Fées），在我的书架上足足排到四十一卷（末一卷还在法国大革命最狂暴的日子里问世！）。格林（Grimm）兄弟那不朽的童话，第一卷 1812 年刊行，第二卷 1814 年刊行。从他们书中选出一部精萃、译得可喜的本子，由我们的埃德加·泰勒（Edgar Taylor）在 1823 年编成；并引出了沃尔特·司各特爵士（Sir Walter Scott）的一封信，其中有几句话值得我们细细咀嚼。
 
 他写道：
 
@@ -1509,9 +1521,10 @@ You will perceive at once that what I mean here by “reading” is the capacity
 Ah! but I have seen far worse than that. I have visited and condemned rural schools where the practice was to stand a class up—say a class of thirty children—and make them read in unison: which meant, of course, that the front row chanted out the lesson while the back rows made inarticulate noises. I well remember one such exhibition, in a remote country school on the Cornish hills, and having my attention arrested midway by the face of a girl in the third row. She was a strikingly beautiful child, with that combination of bright auburn, almost flaming, hair with dark eyebrows, dark eyelashes, dark eyes, which of itself arrests your gaze, being so rare; and those eyes seemed to challenge me half scornfully and ask, “Are you really taken in by all this?” Well, I soon stopped the performance and required each child to read separately: whereupon it turned out that, in the upper standards of this school of seventy or eighty children, one only—this disdainful girl—could get through half a dozen easy sentences with credit. She read well and intelligently, being accustomed to read to herself, at home.
 
 ===Chinese===
+
 > 一位来访者走进一所普通小学，正值阅读课进行之中，头一样叫他吃惊的事便是：孩子们根本不在阅读——照这个词公认的语义而言。他们不是读给自己，不是在自习，不是在掌握书中的内容，不是在消化那本书里想必含有的心智与精神的养分。他们是一个个站起来，朗读给老师听。
 
-啊！可我见过比这糟得多的。我视察并申斥过多村学校，那里的惯例是叫全班起立——比方说三十个孩子一班——齐声朗读：这自然意味着，前排把课文唱了出来，后排只发出些含混不清的声响。有一场这样的表演我记忆犹新，地点在康沃尔（Cornwall）丘陵间一所偏远的乡村学校：进行到一半，我的注意力叫第三排一个女孩的脸庞攫住了。她是个出奇美丽的孩子，一头明亮的赤褐色、几乎像火焰般的头发，衬着深色的眉、深色的睫毛、深色的眼睛——这样罕见的组合本身就能攫住你的目光；而那双眼睛仿佛半带讥诮地向我发现挑战，问道：「这一切您也真信么？」于是我很快叫停了那场表演，要求每个孩子单独朗读：结果发现，在这所有七八十个孩子的学校里，高年级各班只有一个——就是这个满脸不屑的女孩——能够体体面面地读完五六句浅易的句子。她读得好，也读得懂，因为在家里她惯于自己读书。
+啊！可我见过比这糟得多的。我视察并申斥过乡村学校，那里的惯例是叫全班起立——比方说三十个孩子一班——齐声朗读：这自然意味着，前排把课文唱了出来，后排只发出些含混不清的声响。有一场这样的表演我记忆犹新，地点在康沃尔（Cornwall）丘陵间一所偏远的乡村学校：进行到一半，我的注意力叫第三排一个女孩的脸庞攫住了。她是个出奇美丽的孩子，一头明亮的赤褐色、几乎像火焰般的头发，衬着深色的眉、深色的睫毛、深色的眼睛——这样罕见的组合本身就能攫住你的目光；而那双眼睛仿佛半带讥诮地向我发起挑战，问道：「这一切您也真信么？」于是我很快叫停了那场表演，要求每个孩子单独朗读：结果发现，在这所有七八十个孩子的学校里，高年级各班只有一个——就是这个满脸不屑的女孩——能够体体面面地读完五六句浅易的句子。她读得好，也读得懂，因为在家里她惯于自己读书。
 
 ===Original===
 I daresay that this bad old method of block-reading is dead by this time.
@@ -1866,14 +1879,15 @@ If, then, you consent with me thus far in theory, let us now drive at practice. 
 > And Laughter holding both his sides. …
 
 ===Chinese===
+
 VIII
 
-那么，倘若你们在理论上到这里都还赞同我，现在就让我们直趋实践。你们面前有（比方说）一班三四十个学生。我们假设他们认得 *a—b*、*ab*，至少能把单词一个个拼读出来。你们要替他们选一段文字，而你们不会（倘若你们聪明）从《失乐园》里选：你们的学问告诉你们，《失乐园》是一位伟大的大家晚年的手笔；而上了年纪的人（说来惭愧，我是其中之一）会向你们担保：要品出《失乐园》里那个弥尔顿（Milton）的滋味，一个人总得过了三十岁。你们取早年的弥尔顿：比如，把《快乐的人》（L’Allegro）里的这一段读给他们听：
+那么，倘若你们在理论上到这里都还赞同我，现在就让我们直趋实践。你们面前有（比方说）一班三四十个学生。我们假设他们认得 *a—b*、*ab*，至少能把单词一个个拼读出来。你们要替他们选一段文字，而你们不会（倘若你们聪明）从《失乐园》里选：你们的学问告诉你们，《失乐园》是一位伟大的大家晚年的手笔；而上了年纪的人（说来惭愧，我是其中之一）会向你们担保：要品出《失乐园》里那个弥尔顿（Milton）的滋味，一个人总得过了三十岁。你们取早年的弥尔顿：比如，把《快乐的人》（L'Allegro）里的这一段读给他们听：
 
 > 来吧，女神，快些同来，
 > 带着戏谑与青春的欢快，
 > 带着俏皮话、怪念头、放浪的狡狯，
-> 带着点头、招手、颦起的花环般的微笑，
+> 带着点头、招手、环成花环般的微笑，
 > 像挂在赫柏（Hebe）的脸颊上那样，
 > 爱住在光滑的酒窝里；
 > 带着皱纹满面的「忧愁」所讥笑的嬉游，
@@ -2059,7 +2073,8 @@ Do you really want to chat about *that*? Cannot you trust it?
 > But we must still be seeking?”
 
 ===Chinese===
-「勉强」——我很高兴，记忆恰好飞到此处，落在鲍西娅（Portia）的那句话上：因为它把我引到科尔森（Corson）博士智慧的一页，引到一段文字；在那里，他抗议那些语文学家——他们拿不相干的材料塞满我们的儿童读本，恰恰把乔叟或莎士比亚的*意思*给蒙住了——他忍不住借乔叟自己的话喊出来：
+
+「勉强」——我很高兴，记忆恰好飞到此处，落在鲍西娅（Portia）的那句话上：因为它把我引到科森博士（Dr. Corson）智慧的一页，引到一段文字；在那里，他抗议那些语文学家——他们拿不相干的材料塞满我们的儿童读本，恰恰把乔叟或莎士比亚的*意思*给蒙住了——他忍不住借乔叟自己的话喊出来：
 
 > 这些厨子，瞧他们舂啊，滤啊，磨啊，
 > 把实体翻搅成了偶性！
@@ -2070,12 +2085,10 @@ Do you really want to chat about *that*? Cannot you trust it?
 > 我们不能叫耳朵安静；
 > 我们的身子无论在哪里都觉得到，
 > 由不得我们愿意不愿意。
->
 > 我也同样相信，有一种力量
 > 自行把我们的心灵打动；
 > 我们可以在一种智慧的被动里
 > 喂养自己这颗心。
->
 > 你以为，「在万物滔滔不绝
 > 言说着的这浩大总和里，
 > 竟没有一样自己会来，
@@ -2126,7 +2139,8 @@ Well, it was a very pretty song, about Contentment.
 But I care less for its subject than for the song. Though life condemn him to live it through in the Valley of Humiliation, I want to hear the Shepherd Boy singing.
 
 ===Chinese===
-《天路历程》（The Pilgrim’s Progress）里这一段，你们还记得么？——朝圣的人们正走下那条谷。
+
+《天路历程》（The Pilgrim's Progress）里这一段，你们还记得么？——朝圣的人们正走下那条谷。
 
 > 他们正边走边谈的时候，望见一个男孩在牧放他父亲的羊。那孩子衣衫十分粗陋，面色却非常鲜润可爱；他独自坐着，唱起歌来。听哪，大心先生（Mr. Greatheart）说，听这牧羊的孩子说些什么。
 
@@ -2174,11 +2188,12 @@ Now in talking to you, last term, about children I had perforce to lay stress on
 
 But you are happier. You are happier, not in having your selection of reading in English done for you at school (for you have in the public schools scarce any such help): but happier (1) because the time of learning is so largely prolonged, and (2) because this most difficult office of sorting out from the mass what you should read as most profitable has been tentatively performed for you by us older men for your relief. For example, those of you—“if any,” as the Regulations say—who will, a week or two hence, be sitting for Section A of the Medieval and Modern Languages Tripos, have been spared, all along, the laborious business of choosing what you should read or read with particular attention for the good of your souls. Is Chaucer your author? Then you will have read (or ought to have read) “The Parlement of Fowls,” the Prologue to *The Canterbury Tales*, “The Knight’s Tale,” “The Man of Law’s Tale,” “The Nun Priest’s Tale,” “The Doctor’s Tale,” “The Pardoner’s Tale” with its Prologue, “The Friar’s Tale.” You were not dissuaded from reading *Troilus*; you were not forbidden to read all the Canterbury Tales, even the naughtiest; but the works that I have mentioned have been “prescribed” for you. So, of Shakespeare, we do not discourage you (at all events, intentionally) from reading *Macbeth*, *Othello*, *As You Like It*, *The Tempest*, any play you wish. In other years we “set” each of these in its turn. But for this Year of Grace we insist upon *King John*, *The Merchant of Venice*, *King Henry IV, Part I*, *Much Ado About Nothing*, *Hamlet*, *King Lear*, “certain specified works”—and so on, with other courses of study. Why is this done? Be fair to us, Gentlemen. We do it not only to accommodate the burden to your backs, to avoid overtaxing one-and-a-half or two years of study; not merely to guide you that you do not dissipate your reading, that you shall—with us, at any rate—know where you are. We do it chiefly, and honestly—you likewise being honest—to give you each year, in each prescribed course, a sound nucleus of knowledge, out of which, later, your minds can reach to more. We are not, in the last instance, praiseworthy or blameworthy for your range. I think, perhaps, too little of a man’s *range* in his short while here between (say) nineteen and twenty-two. For anything I care, the kernel may be as small as you please. To plant it wholesome, for a while to tend it wholesome, then to show it the sky and that it is wide—not a hothouse, nor a brassy cupola over a man, but an atmosphere shining up league on league; to reach the moment of saying “All this now is yours, if you have the perseverance as I have taught you the power, *coelum nactus es, hoc exorna*”: this, even in our present Tripos, we endeavour to do.
 ===Chinese===
+
 II
 
 上学期同诸位谈儿童时，我不得不着力强调一点：尽管文学如此过剩，我们这个共同体里那大批十四岁离校的儿童，走出去时却是饿着肚子的。
 
-但你们要幸运些。你们幸运，不在于你们英文阅读的拣选已由学校代劳（因为你们在公学里几乎得不到这类帮助）；而有幸于两点：（1）求学的岁月被大大延长；（2）从书海中分拣出何者当读、何者最有益——这最艰难的职分——已由我们这些年长者试着为你们代行，好让你们卸担。比如，你们中间那些——照学章的措辞，「如有此等人」——一两周后就要坐进中世纪与现代语言荣誉学位考试（Medieval and Modern Languages Tripos）甲组考场的，向来免去了那份劳神的差事：为自己灵魂的益处去挑拣该读什么、该格外着力读什么。乔叟（Chaucer）是你们的作家吗？那么你们就读过（或应当读过）《百鸟议会》（“The Parlement of Fowls”）、《坎特伯雷故事集》（*The Canterbury Tales*）总引、《骑士的故事》（“The Knight’s Tale”）、《律师的故事》（“The Man of Law’s Tale”）、《修女院教士的故事》（“The Nun Priest’s Tale”）、《医生的故事》（“The Doctor’s Tale”）、《赦罪僧的故事》（“The Pardoner’s Tale”）及其引子、《游乞僧的故事》（“The Friar’s Tale”）。没有人劝阻你们去读《特洛伊罗斯》（*Troilus*）；没有人禁止你们通读全部坎特伯雷故事，连顶顶不规矩的也不禁；但我列举的这些作品，是「指定」给你们修习的。莎士比亚也一样，我们并不（至少存心并不）劝阻你们去读《麦克白斯》（*Macbeth*）、《奥赛罗》（*Othello*）、《皆大欢喜》（*As You Like It*）、《暴风雨》（*The Tempest*），你们愿读什么剧都行。换别的年份，这些剧会轮番「指定」。但在今年这个恩典之年，我们坚持指定《约翰王》（*King John*）、《威尼斯商人》（*The Merchant of Venice*）、《亨利四世》上篇（*King Henry IV, Part I*）、《无事生非》（*Much Ado About Nothing*）、《哈姆雷特》（*Hamlet*）、《李尔王》（*King Lear*），以及「若干特定作品」——其他课程，依此类推。为什么要这样做？请公道待我们，诸位。我们这样做，不单是为了把担子配你们的脊背，免得一年半或两年的学业负担过重；也不只是为了引导你们，叫你们的阅读不至散漫无归，叫你们——至少跟着我们——知道自己身在何处。我们这样做，主要是——而且说得老实——你们也老实——为了每年、在每门指定课程里给你们一个扎实的知识内核，日后你们的心智能从这个内核伸展到更多。归根到底，你们见识的广狭，无可褒贬于我们。也许，一个人在此间从（比如说）十九岁到二十二岁这段短促时光里的「广度」（*range*），我原就看得太轻。随你们的便，那内核哪怕再小，我也不在乎。要紧的是把它种得茁壮，有片刻把它照料得茁壮，然后指给它看天空，指给它看天空之辽阔——不是温室，不是扣在人头顶的一口黄铜穹顶，而是迤逦数里、光华直上的大气；要走到能说出这句话的时刻：「这一切如今都归你，只要你有毅力，正如我已教会你能力——『你既生而有天，就把这天真装饰起来』（coelum nactus es, hoc exorna）」：即便在我们如今的荣誉学位考试里，我们也在竭力这样做。
+但你们要幸运些。你们幸运，不在于你们英文阅读的拣选已由学校代劳（因为你们在公学里几乎得不到这类帮助）；而有幸于两点：（1）求学的岁月被大大延长；（2）从书海中分拣出何者当读、何者最有益——这最艰难的职分——已由我们这些年长者试着为你们代行，好让你们卸担。比如，你们中间那些——照学章的措辞，「如有此等人」——一两周后就要坐进中世纪与现代语言荣誉学位考试（Medieval and Modern Languages Tripos）甲组考场的，向来免去了那份劳神的差事：为自己灵魂的益处去挑拣该读什么、该格外着力读什么。乔叟（Chaucer）是你们的作家吗？那么你们就读过（或应当读过）《百鸟议会》（「The Parlement of Fowls」）、《坎特伯雷故事集》（*The Canterbury Tales*）总引、《骑士的故事》（「The Knight's Tale」）、《律师的故事》（「The Man of Law's Tale」）、《修女院教士的故事》（「The Nun Priest's Tale」）、《医生的故事》（「The Doctor's Tale」）、《赦罪僧的故事》（「The Pardoner's Tale」）及其引子、《游乞僧的故事》（「The Friar's Tale」）。没有人劝阻你们去读《特洛伊罗斯》（*Troilus*）；没有人禁止你们通读全部坎特伯雷故事，连顶顶不规矩的也不禁；但我列举的这些作品，是「指定」给你们修习的。莎士比亚也一样，我们并不（至少存心并不）劝阻你们去读《麦克白斯》（*Macbeth*）、《奥赛罗》（*Othello*）、《皆大欢喜》（*As You Like It*）、《暴风雨》（*The Tempest*），你们愿读什么剧都行。换别的年份，这些剧会轮番「指定」。但在今年这个恩典之年，我们坚持指定《约翰王》（*King John*）、《威尼斯商人》（*The Merchant of Venice*）、《亨利四世》上篇（*King Henry IV, Part I*）、《无事生非》（*Much Ado About Nothing*）、《哈姆雷特》（*Hamlet*）、《李尔王》（*King Lear*），以及「若干特定作品」——其他课程，依此类推。为什么要这样做？请公道待我们，诸位。我们这样做，不单是为了把担子配你们的脊背，免得一年半或两年的学业负担过重；也不只是为了引导你们，叫你们的阅读不至散漫无归，叫你们——至少跟着我们——知道自己身在何处。我们这样做，主要是——而且说得老实——你们也老实——为了每年、在每门指定课程里给你们一个扎实的知识内核，日后你们的心智能从这个内核伸展到更多。归根到底，你们见识的广狭，无可褒贬于我们。也许，一个人在此间从（比如说）十九岁到二十二岁这段短促时光里的「广度」（*range*），我原就看得太轻。随你们的便，那内核哪怕再小，我也不在乎。要紧的是把它种得茁壮，有片刻把它照料得茁壮，然后指给它看天空，指给它看天空之辽阔——不是温室，不是扣在人头顶的一口黄铜穹顶，而是迤逦数里、光华直上的大气；要走到能说出这句话的时刻：「这一切如今都归你，只要你有毅力，正如我已教会你能力——『你既生而有天，就把这天空装饰起来』（coelum nactus es, hoc exorna）」：即便在我们如今的荣誉学位考试里，我们也在竭力这样做。
 
 ===Original===
 III
@@ -2189,9 +2204,10 @@ All very well. But, as Elizabeth Barrett Browning asked,
 
 “Yes,” I hear you ingeminate; “but what about Examinations? We thank you, sirs, for thus relieving and guiding us: we acknowledge your excellent intentions. But in practice you hang up a bachelor’s gown and hood on a pole, and right under and just in front of it you set the examination-barrier. For this in practice we run during three years or so, and to this all the time you are exhorting, directing us—whether you mean it or not, though we suspect that you cannot help yourselves.” Yes; and, as labouring swimmers will turn their eyes even to a little boat in the offing, I hear you pant “This man at all events—always so insistent that good literature teaches *What Is* rather than *What Knows*—will bring word that we may float on our backs, bathe, enjoy these waters and be refreshed, instead of striving through them competitive for a goal. He *must* condemn literary examinations, nine-tenths of which treat Literature as matter of Knowledge merely.”
 ===Chinese===
+
 III
 
-都好得很。但是，正如伊丽莎白·巴雷特·勃朗宁（Elizabeth Barrett Browning）所问的：
+都好得很。但是，正如伊丽莎白·巴雷特·布朗宁（Elizabeth Barrett Browning）所问的：
 
 > 弟兄们，你们可听见孩子们在哭泣？
 
@@ -2206,9 +2222,10 @@ Of course universities have experimented with the *process*. Let me give you two
 
 (1) I begin with most ancient Bologna, famous for Civil Law. At Bologna the process of graduation—of admission to the *jus docendi*, “right to teach”—consisted of two parts, the Private Examination and the Public (*conventus*):
 ===Chinese===
+
 IV
 
-很抱歉，诸位：我带来的安慰，到不了那个份上。我对往昔怀有一种热爱，因为它往根柢里去（radix，『根』），有时竟得了个「激进主义」（Radicalism）的名号：我从来无法附和培根（Bacon）讥诮崇古为最凶之兆（pessimum augurium）的那句话；而考试实在有着一份相当可敬的古远来历。诚然，据我所知，没有哪所大学终局而论离得开它们：虽然某些学院——此地的国王学院（King’s College），以及牛津的新学院（New College）——曾长期坚持不设考试，结果却不算圆满，到头来还是随了旧例。
+很抱歉，诸位：我带来的安慰，到不了那个份上。我对往昔怀有一种热爱，因为它往根柢里去（radix，『根』），有时竟得了个「激进主义」（Radicalism）的名号：我从来无法附和培根（Bacon）讥诮崇古为最凶之兆（pessimum augurium）的那句话；而考试实在有着一份相当可敬的古远来历。诚然，据我所知，没有哪所大学终局而论离得开它们：虽然某些学院——此地的国王学院（King's College），以及牛津的新学院（New College）——曾长期坚持不设考试，结果却不算圆满，到头来还是随了旧例。
 
 当然，大学们曾就这套「程序」做过种种实验。让我给你们两三个古老的例子，或许能帮你们看清（套用华兹华斯（Wordsworth）的一句话说，稍加变化）：「形式虽朽，功能不死。」
 
@@ -2287,11 +2304,12 @@ We are dealing, mind you, with *English* Literature—our own literature. In exa
 > Nor, when the spirit’s self has ceased to burn,
 > With sparkless ashes load an unlamented urn.
 ===Chinese===
+
 VII
 
 然而——我承认——主要的诘难依然成立：文学关涉的是所是者而非所知者，考试却按其本性只检验单纯的知识而别无其他；落到二流考官手里，它们便趋于只考知识，或考那些冒充知识的东西；而在人世的常规中，多数考官注定是二流人物——不过，只要想起他们领的是五流人物的薪水，这毕竟已大大好过我们有权期待的水准了。
 
-请注意，我们打交道的是「英国」文学——我们自己的文学。考外国文学时，我们可以乖巧地把重心放在知识上，而既不必抬起、也不必冒险抬起那个致命的问题：「这一切究竟是『关于什么』的？」「它是什么，而为什么恰是『它』？」——因为逐字直译《阿伽门农》（*Agamemnon*）的一节歌队、品达（Pindar）的一首颂歌、但丁（Dante）或莫里哀（Molière）的一段文字，已是可称道的成绩；译得好是相当的本领；译得完美则是你做不到的事，考官知道你做不到，你也知道考官做不到，考官也知道你知道他做不到。可一旦碰到我们自己语言中的一件妙物——比如雪莱（Shelley）《阿多尼》（“Adonais”）中的一节：
+请注意，我们打交道的是「英国」文学——我们自己的文学。考外国文学时，我们可以乖巧地把重心放在知识上，而既不必抬起、也不必冒险抬起那个致命的问题：「这一切究竟是『关于什么』的？」「它是什么，而为什么恰是『它』？」——因为逐字直译《阿伽门农》（*Agamemnon*）的一节歌队、品达（Pindar）的一首颂歌、但丁（Dante）或莫里哀（Molière）的一段文字，已是可称道的成绩；译得好是相当的本领；译得完美则是你做不到的事，考官知道你做不到，你也知道考官做不到，考官也知道你知道他做不到。可一旦碰到我们自己语言中的一件妙物——比如雪莱（Shelley）《阿多尼》（「Adonais」）中的一节：
 
 > 他已飞越我们这黑夜的暗影；
 > 嫉妒、诽谤、仇恨与苦痛，
@@ -2337,7 +2355,8 @@ what can you do with *that*? How can you examine on *that*? Well, yes, you can r
 > The fairest shepherd on our green,
 > A love for any lady. …
 ===Chinese===
-面对「那个」，你能怎么办？你怎么能拿「那个」来考试？好吧，是的，你可以要求考生「就上文 calumny（诽谤）一词写一则短注」，或问「此词源出何处？」「他对《布莱克伍德杂志》（*Blackwood’s Magazine*）知道些什么？」「他能引拜伦（Byron）诗中平行的典故吗？」这些你都可以问：但你离「那个」还远得没有影儿。你的心智甚至根本没有在正确的层面上运行。或者，让我折回某种轻盈质朴的伊丽莎白时代的小东西——比如皮尔（Peele）《巴黎的审判》（*The Arraignment of Paris*）里俄诺涅（Oenone）的那段二重唱：
+
+面对「那个」，你能怎么办？你怎么能拿「那个」来考试？好吧，是的，你可以要求考生「就上文 calumny（诽谤）一词写一则短注」，或问「此词源出何处？」「他对《布莱克伍德杂志》（*Blackwood's Magazine*）知道些什么？」「他能引拜伦（Byron）诗中平行的典故吗？」这些你都可以问：但你离「那个」还远得没有影儿。你的心智甚至根本没有在正确的层面上运行。或者，让我折回某种轻盈质朴的伊丽莎白时代的小东西——比如皮尔（Peele）《帕里斯的审判》（*The Arraignment of Paris*）里俄诺涅（Oenone）的那段二重唱：
 
 > **俄诺涅.** 美又美，美上加美，
 > 谁能有这般美貌：
@@ -2437,6 +2456,7 @@ With all sense of a responsibility, of a difficulty, that has lain on my mind fo
 
 But, for the achievement, we teachers must first know how to teach. When that is learned, Examination will come as a consequent, easy, almost trivial matter. I will, for example—having already allowed how *hard* it is to examine on literature—take the difficulty at its very extreme. I will select a piece of poetry, and the poet shall be Keats—on whom, if on anyone, is felt the temptation to write gush and loose aesthetic chatter. A pupil comes to read with me, and I open at the famous “Ode to a Grecian Urn.”
 ===Chinese===
+
 IX
 
 然而，纵使这一切得到承认，关键的问题依然在，我不可回避——「你说最高的文学关涉所是者而非所知者。你向我们保证：考我们『关于』文学的知识、『环着』文学的知识、在文学这一侧或那一侧的知识，以某种迂回的方式于我们有益——这些都好听得很：可你们这些考官究竟能不能——能不能——就文学本身、就你们所称它固有的正当范畴『所是者』——来考试？」
@@ -2445,7 +2465,7 @@ IX
 
 带着全部的责任感、全部的难处感——它们在我心头压了五年——我回答，诸位：「是的，我们应当：是的，我们能够：是的，我们必将做到。」
 
-但要做成这件事，我们做教师的必须先学会怎样教。一旦学会，考试便会作为结果随之而来，轻易，几乎无足挂齿。举例说——我既已承认就文学出题何等之「难」——我且把这难处推到极处。我选一首诗，而诗人就定济慈（Keats）——在他身上，若说在谁身上，最容易诱人写下滥情与散漫的美学闲话。一个学生来同我共读，我便翻到那首著名的《希腊古瓮颂》（“Ode to a Grecian Urn”）。
+但要做成这件事，我们做教师的必须先学会怎样教。一旦学会，考试便会作为结果随之而来，轻易，几乎无足挂齿。举例说——我既已承认就文学出题何等之「难」——我且把这难处推到极处。我选一首诗，而诗人就定济慈（Keats）——在他身上，若说在谁身上，最容易诱人写下滥情与散漫的美学闲话。一个学生来同我共读，我便翻到那首著名的《希腊古瓮颂》（「Ode to a Grecian Urn」）。
 
 ===Original===
 (1) We read it through together, perhaps twice; at the second attempt getting the emphasis right, and some, at any rate, of the modulations of voice. So we reach a working idea of the Ode and what Keats meant it to be.
@@ -2459,9 +2479,10 @@ IX
 
 with all the rest of that supreme stanza: from which (with some passages my reading supplies to illustrate the difference) we fall to contrasting the vibrating thrill of the “Nightingale” with the happy grace of the “Grecian Urn” and, allowing each to be appropriate, dispute for a while, perhaps, over the merits of classical calm and romantic thrill.
 ===Chinese===
+
 （1）我们一起通读一遍，也许两遍；第二遍时把重音读准，至少也读出若干声调的抑扬转折。由此我们得到一个可用的观念：这首颂歌是什么，济慈要它成为什么。
 
-（2）然后我们把它与其余几首颂歌对读，观察到：（a）它节式匀整；（b）尽管第三节有「更幸福的爱情！更幸福、更幸福的爱情」那样的迸发，其格调却比《夜莺颂》（“Ode to a Nightingale”）或《普绪克颂》（“Ode to Psyche”）严峻得多；（c）它的情感不腻甜，而是单纯；（d）这单纯是希腊气质的——就济慈所能企及者而言；（e）它与题材极为相称：那题材是一座雕成的古瓮，轮廓秀雅而严峻；是雕塑家擒住并定格的一个欢乐瞬间，留给时间去使之永存；然而——这正是全诗的命意——它传递出一种感受：无邪的欢愉不但是自身的理由，而且是人类事物中为数不多的永恒之一——而其永恒，恰恰因为它欢愉而倏忽。
+（2）然后我们把它与其余几首颂歌对读，观察到：（a）它节式匀整；（b）尽管第三节有「更幸福的爱情！更幸福、更幸福的爱情」那样的迸发，其格调却比《夜莺颂》（「Ode to a Nightingale」）或《普绪克颂》（「Ode to Psyche」）严峻得多；（c）它的情感不腻甜，而是单纯；（d）这单纯是希腊气质的——就济慈所能企及者而言；（e）它与题材极为相称：那题材是一座雕成的古瓮，轮廓秀雅而严峻；是雕塑家擒住并定格的一个欢乐瞬间，留给时间去使之永存；然而——这正是全诗的命意——它传递出一种感受：无邪的欢愉不但是自身的理由，而且是人类事物中为数不多的永恒之一——而其永恒，恰恰因为它欢愉而倏忽。
 
 （3）随后我们回过头，把这种静穆的永生之美，与《夜莺颂》所颂扬的那份炽烈的永生对勘：
 
@@ -2597,9 +2618,10 @@ Here again is literature:
 > — —Benjamin Franklin
 
 ===Chinese===
+
 请听，这是文学：
 
-> 倘若地上某位君王疆域广袤，南北延伸，以致冬夏同在其版图之内；东西辽阔，以致昼夜同在其版图之内；那么，上帝把怜悯与审判同聚一身，就更不在话下：他使光出于黑暗，而非出于较小的光；他能叫你的夏天出于冬天，哪怕你没有春天；纵使在命运之途、悟性之途或良知之途上，你直到如今一直身处黑夜，严冬冻馁，阴云遮蔽，湿冷麻木，窒息昏迷直到如今——如今上帝临到你，不像天光破晓，不像春芽初绽，却像正午的太阳照亮一切阴影，像收割时的庄稼捆填满一切匮乏；一切际遇都在邀请他的怜悯，一切时令都是他的季节。6
+> 倘若地上某位君王疆域广袤，南北延伸，以致冬夏同在其版图之内；东西辽阔，以致昼夜同在其版图之内；那么，上帝把怜悯与审判同聚一身，就更不在话下：他使光出于黑暗，而非出于较小的光；他能叫你的夏天出于冬天，哪怕你没有春天；纵使在命运之途、悟性之途或良知之途上，你直到如今一直身处黑夜，严冬冻馁，阴云遮蔽，湿冷麻木，窒息昏迷直到如今——如今上帝临到你，不像天光破晓，不像春芽初绽，却像正午的太阳照亮一切阴影，像收割时的庄稼捆填满一切匮乏；一切际遇都在邀请他的怜悯，一切时令都是他的季节。⁶
 
 请再听，这也是文学：
 
@@ -2753,11 +2775,12 @@ Now so much of truth, Gentlemen, as this plea contains was admitted last term by
 These admirable old schoolmasters and dons would have hesitated, maybe, to say flatly with Dogberry that "to write and read comes by nature… and for your writing and reading, let that appear when there is no need of such vanity." But in practice their system so worked, and in some of the public schools so works to this day. Let me tell you that just before the war an undergraduate came to me from the Sixth Form of one of the best reputed among these great schools. He wished to learn to write. He wished (poor fellow) to write me an essay, if I would set him a subject. He had never written an essay at school. "Indeed," said I, "and there is no reason why you should, if by 'essay' you mean some little treatise about 'Patriotism' or 'A Day in the Country.' I will choose you no such subject nor any other upon any book which you have never read. Tell me, what is your Tripos?" He said, "the History Tripos." "Then," said I, "since History provides quite a large number of themes, choose one and I will try to correct your treatment of it, without offence to your opinions or prejudice to your facts." "But," he confessed, "at So-and-so"—naming the great public school—"we never *wrote* out an account of anything, or set down our opinions on anything, to be corrected. We just construed and did sums." And when he brought me his first attempt, behold, it was so. He could not construct a simple sentence, let alone putting two sentences together; while, as for a paragraph, it lay beyond his farthest horizon. In short, here was an instance ready to hand for any cheap writer engaged to decry the old Classical Education.
 
 ===Chinese===
-> 「『首先，』他们会说，『英国文学是一门太*容易*的学问。我们的青少年，无论在中学还是大学，上手本族经典时自带一份资历，而这份资历，换作任何一门外语，他都得费尽辛苦去挣得。围绕他摇篮低语的那些声音——保姆的声音、家庭女教师的声音、礼拜天牧师的声音；村里男孩、马夫、猎场看守和农夫的声音——友善的也罢，不友善的也罢——还有来访的客人、熟人的声音，他在儿童晚会上遇到的孩子们的声音；那些在餐桌上把政治或本地闲话，倒进那只长耳朵小罐里的声音——这些都是用英语说话的英语声音：而所有这些声音，始终都在不知不觉地领着他爬坡，从坡顶他可以把那片应许之地一览无余，它像一座开阔的猎园铺展在他脚下；而大门的钥匙就握在他手里，只消进去占取就行。可是，』老派的教师们接着说，『换作任何一门外语的经典，我们是从陡坡脚下接手他的，先在他面前摆一张桌子（*mensa, mensa, mensam*——桌子，桌子，桌子……），再拿 *amo*（「我爱」）或 *τίπτω*（「我打」）的各种变化形式，连哄带赶地把他往上撵，直到他也登临绝顶，饱览风景：』
+
+> 「『首先，』他们会说，『英国文学是一门太*容易*的学问。我们的青少年，无论在中学还是大学，上手本族经典时自带一份资历，而这份资历，换作任何一门外语，他都得费尽辛苦去挣得。围绕他摇篮低语的那些声音——保姆的声音、家庭女教师的声音、礼拜天牧师的声音；村里男孩、马夫、猎场看守和农夫的声音——友善的也罢，不友善的也罢——还有来访的客人、熟人的声音，他在儿童晚会上遇到的孩子们的声音；那些在餐桌上把政治或本地闲话，倒进那只长耳朵小罐里的声音——这些都是用英语说话的英语声音：而所有这些声音，始终都在不知不觉地领着他爬坡，从坡顶他可以把那片应许之地一览无余，它像一座开阔的猎园铺展在他脚下；而大门的钥匙就握在他手里，只消进去占取就行。可是，』老派的教师们接着说，『换作任何一门外语的经典，我们是从陡坡脚下接手他的，先在他面前摆一张桌子（*mensa, mensa, mensam*——桌子，桌子，桌子……），再拿 *amo*（「我爱」）或 *τίπτω*（「我打」）的各种变化形式，连哄带赶地把他往上撵，直到他也登临绝顶，饱览风景：』」
 
 诸位先生，这一申辩里所含的那点真理，上一学期已得到你们评议会（Senate）的首肯：评议会把剑桥英文荣誉学位考试（English Tripos）——在这里，对学生的语言熟练程度，尽可以不作冒失的假定——同外语荣誉学位考试（Triposes）分了家；后者分为两部分，其第一部分将以更挑剔的眼光，考查学生解读他自称研读过的那些书籍的能力如何。关于这一点，以及关于人家指责英文学院（School of English）课程*容易*的问题，我或许还会回头再谈。眼下，让我们继续听那条经过斟酌的、为忽视英语所作的申辩。
 
-这些令人敬佩的老校长和导师们，或许会迟疑，不肯像道格贝里（Dogberry）那样直截了当地说「读和写是天生就会的……至于你的读和写，且等用不着这般虚荣的时候，再拿出来见人吧」。但在实际操作中，他们的体制就是这么运转的，而且在一些公学里，直到今天依然这么运转。让我告诉诸位：就在大战前夕，有一名本科生来找我，他出自这些大公学里声誉最好的学校之一的六年级（Sixth Form）。他想学写作。他想（可怜的人）给我写一篇作文，只要我肯给他出个题目。他在学校从未写过作文。『哦，』我说，『那也怪不着你，倘若你说的「作文」是指一篇论「爱国精神」或「乡间一日」的小论文的话。这样的题目我不会替你出，任何你没有读过的书我也不会出题。告诉我，你考的是什么 Tripos？』他说：『历史 Tripos。』『那么，』我说，『历史提供的题目相当多，你自己挑一个，我来试着批改你的论述，绝不冒犯你的观点，也绝不损害你的事实。』『可是，』他招认道，『在某某公学』——他说出了那所大公学的名字——『我们从来不曾就任何事情*写出*一份说明，也从不把我们对任何事情的意见写下来交人批改。我们只是做句法解析和算术。』而当他把第一次习作拿来给我时，瞧吧，果然如此。他连一个简单的句子都造不出来，更不用说把两个句子连在一起；至于段落，那是他地平线以外的东西。总之，随便哪个受雇来贬低旧式古典教育的下等写手，都能信手拈来拿这个例子用。
+这些令人敬佩的老校长和导师们，或许会迟疑，不肯像道格贝里（Dogberry）那样直截了当地说「读和写是天生就会的……至于你的读和写，且等用不着这般虚荣的时候，再拿出来见人吧」。但在实际操作中，他们的体制就是这么运转的，而且在一些公学里，直到今天依然这么运转。让我告诉诸位：就在大战前夕，有一名本科生来找我，他出自这些大公学里声誉最好的学校之一的六年级（Sixth Form）。他想学写作。他想（可怜的人）给我写一篇作文，只要我肯给他出个题目。他在学校从未写过作文。「哦，」我说，「那也怪不着你，倘若你说的『作文』是指一篇论『爱国精神』或『乡间一日』的小论文的话。这样的题目我不会替你出，任何你没有读过的书我也不会出题。告诉我，你考的是什么荣誉学位考试？」他说：「历史荣誉学位考试。」「那么，」我说，「历史提供的题目相当多，你自己挑一个，我来试着批改你的论述，绝不冒犯你的观点，也绝不损害你的事实。」「可是，」他招认道，「在某某公学」——他说出了那所大公学的名字——「我们从来不曾就任何事情*写出*一份说明，也从不把我们对任何事情的意见写下来交人批改。我们只是做句法解析和算术。」而当他把第一次习作拿来给我时，瞧吧，果然如此。他连一个简单的句子都造不出来，更不用说把两个句子连在一起；至于段落，那是他地平线以外的东西。总之，随便哪个受雇来贬低旧式古典教育的下等写手，都能信手拈来拿这个例子用。
 
 ===Original===
 What would the old schoolmasters plead in excuse? Why this, as I suggest—"You cite an extreme instance. But, while granting English Literature to be great, we would point out that an overwhelming majority of our best writers have modelled their prose and verse upon the Greek and Roman classics, either directly or through tradition. Now we have our own language *gratis*, so to speak. Let us spend our pains, then, in acquiring Latin and Greek, and the tradition. So shall we most intimately enjoy our own authors; and so, if we wish to write, we shall have at hand the clues they followed, the models they used."
@@ -2767,9 +2790,10 @@ Now I have as you know, Gentlemen, a certain sympathy with this plea, or with a 
 But, as a theory, the strict classical argument gives itself away, as well by its intolerance as by its obvious distrust of the genius of our own wonderful language. I have in these five years, and from this place, Gentlemen, counselled you to seek back ever to those Mediterranean sources which are the wellheads of our civilisation: but always (I hope) on the understanding that you use them with a large liberty. They are effete for us unless we add and mingle freely the juice of our own natural *genius*.
 
 ===Chinese===
-那么老派校长们会拿什么来开脱呢？哦，是这么一条，如我提示的——『你们举的是极端例子。不过，姑且承认英国文学伟大，我们要指出：我们最优秀的作家，其散文与韵文有压倒性的多数是取法希腊罗马经典的，或直接取法，或经由传统。而我们的母语，可以说是不费分文就有的。那么，让我们把功夫花在掌握拉丁文、希腊文及其传统上。这样，我们便能最贴己地领略自家作家；这样，倘若我们想写作，手边也自会有人家走过的线索、人家用过的范本。』
 
-诸位先生，你们知道，我对这条申辩、或对它的一部分，是怀有几分同情的：它的论证里所含的那点真理，也不是一句『那莎士比亚怎么算？』或一句『那班扬（Bunyan）怎么算？』或一句『那彭斯（Burns）怎么算？』就能堵住嘴的。我相信，我们设想中那位为古典辩护的先生，拿这三个名字中的任何一个，都能打出一场顽强的防御战。挑三者中最没指望的一个来说吧，我可以听见他论证——论证到他自己心满意足，倘若未必说服得了你们——班扬的文笔是直接取自我们圣经的钦定版圣经（詹姆士王钦定本，AV）的；这也就是说，他取法于四十七位学者的文笔，*外加*廷代尔（Tyndale）的，*外加*科弗代尔（Coverdale）的，*外加*克兰麦（Cranmer）的——五十位学者的学识得到了表达与交融。
+那么老派校长们会拿什么来开脱呢？哦，是这么一条，如我提示的——「你们举的是极端例子。不过，姑且承认英国文学伟大，我们要指出：我们最优秀的作家，其散文与韵文有压倒性的多数是取法希腊罗马经典的，或直接取法，或经由传统。而我们的母语，可以说是不费分文就有的。那么，让我们把功夫花在掌握拉丁文、希腊文及其传统上。这样，我们便能最贴己地领略自家作家；这样，倘若我们想写作，手边也自会有人家走过的线索、人家用过的范本。」
+
+诸位先生，你们知道，我对这条申辩、或对它的一部分，是怀有几分同情的：它的论证里所含的那点真理，也不是一句「那莎士比亚怎么算？」或一句「那班扬（Bunyan）怎么算？」或一句「那彭斯（Burns）怎么算？」就能堵住嘴的。我相信，我们设想中那位为古典辩护的先生，拿这三个名字中的任何一个，都能打出一场顽强的防御战。挑三者中最没指望的一个来说吧，我可以听见他论证——论证到他自己心满意足，倘若未必说服得了你们——班扬的文笔是直接取自我们圣经的钦定本（詹姆士王钦定本，AV）的；这也就是说，他取法于四十七位学者的文笔，*外加*廷代尔（Tyndale）的，*外加*科弗代尔（Coverdale）的，*外加*克兰麦（Cranmer）的——五十位学者的学识得到了表达与交融。
 
 但作为一种理论，这种严格的古典论调是不攻自破的：既败在它的不宽容，也败在它明显不信任我们自己这门奇妙语言的*天才*。这五年里，诸位先生，我一直在这个讲台上劝你们不断回溯那些地中海的源头——我们文明的泉眼所在；但始终（我希望）是基于这样的理解：你们使用它们时要带着充分的自由。倘若我们不自如地掺入并调和自己天生的*天才*之汁，它们对我们便是衰竭无用的。
 
@@ -2797,11 +2821,12 @@ From the IV Pythian:
 It needs no comment, I think. Surely *this* cannot be Apollo!
 
 ===Chinese===
+
 《皮托颂》第四首（Pythian IV）：
 
-> 有神谕向珀利阿斯（Pelias）预示，他必死于埃俄罗斯（Aeolus）那几个勇敢儿子之手；一道可怖的神谕传到他那颗警觉的心里，是在林木覆盖的大地之母的中心点传下的：『那独鞋之人，你千万要加意提防，当他从山间的田庄而来。』
+> 有神谕向珀利阿斯（Pelias）预示，他必死于埃俄罗斯（Aeolus）那几个勇敢儿子之手；一道可怖的神谕传到他那颗警觉的心里，是在林木覆盖的大地之母的中心点传下的：「那独鞋之人，你千万要加意提防，当他从山间的田庄而来。」
 > 于是他如期而至，手持两支长矛，一个威仪堂堂的人物。他的穿着是双重的，马格涅西亚人（Magnesians）的民族服装。……他那油亮的发卷尚未剪除，而是在他背后明亮地垂荡着。
-> 他立刻上前，站到人群中间。……他们竟没能认出他来；但几位心存虔敬的人竟这样说：『这莫非不是阿波罗（Apollo）！』
+> 他立刻上前，站到人群中间。……他们竟没能认出他来；但几位心存虔敬的人竟这样说：「这莫非不是阿波罗（Apollo）！」
 
 我想，这无须任何评论了。这莫非*不是*阿波罗！
 
@@ -2829,13 +2854,14 @@ VI
 Now in these three lines the word "accomplish'd" is the only one that needs even the smallest explanation. "But," says Dr. Corson, "in two different editions of *The Task* in my library, prepared for the use of the young, no explanation is given of it, but in both the Arabic origin of 'sofa' is given. In one the question is asked what other words in English have been derived from the Arabic." ("Abracadabra" would be my little contribution.)
 
 ===Chinese===
-（b）我想，正是出于要把英国文学从『太容易』的指控中解救出来的真正学术热望，他们才随着研究的推进，把愈来愈重的砝码压在中古英语与古英语的文献上，而轻看了英格兰与苏格兰两个民族自学会书写以来所写下的一切。我也斗胆认为，他们那种给平易的文本塞满语文学注释的做法，同样可以归因于这种对『容易』的恐惧；而我们这些倒霉的学生，被仔细考查的正是这些注释，而不是文本本身。科森博士（Dr. Corson）曾举过一个例子——我且取柯珀（Cowper）《任务》（*Task*）中那三行诗（第一卷，86–88 行）：
+
+（b）我想，正是出于要把英国文学从「太容易」的指控中解救出来的真正学术热望，他们才随着研究的推进，把愈来愈重的砝码压在中古英语与古英语的文献上，而轻看了英格兰与苏格兰两个民族自学会书写以来所写下的一切。我也斗胆认为，他们那种给平易的文本塞满语文学注释的做法，同样可以归因于这种对「容易」的恐惧；而我们这些倒霉的学生，被仔细考查的正是这些注释，而不是文本本身。科森博士（Dr. Corson）曾举过一个例子——我且取柯珀（Cowper）《任务》（*Task*）中那三行诗（第一卷，86–88 行）：
 
 > 于是先是「必需」发明了板凳，
 > 接着「便利」提议了扶手椅，
 > 奢华末了成就了那张尽善尽美的**沙发**。
 
-在这三行诗里，唯一需要哪怕最细微解释的词，就是「尽善尽美的」（accomplish'd）这个词。『可是，』科森博士说，『在我的藏书中，有两种为学生使用而编的《任务》版本，对它没有任何解释，倒是两种版本都交代了「沙发」（sofa）的阿拉伯语词源。其中一种还提问：英语里还有哪些词是从阿拉伯语派生来的。』（「阿布拉卡达布拉」（Abracadabra）便算我的一点小小贡献。）
+在这三行诗里，唯一需要哪怕最细微解释的词，就是「尽善尽美的」（accomplish'd）这个词。「可是，」科森博士说，「在我的藏书中，有两种为学生使用而编的《任务》版本，对它没有任何解释，倒是两种版本都交代了『沙发』（sofa）的阿拉伯语词源。其中一种还提问：英语里还有哪些词是从阿拉伯语派生来的。」（「阿布拉卡达布拉」（Abracadabra）便算我的一点小小贡献。）
 
 ===Original===
 (c) These valiant fighters—having to extol what Europe had, wrongly enough, forgotten to count among valuable things—turned aggressively provincial, parted their beards in the Anglo-Saxon fashion; composed long sentences painfully innocent of any word not derivable from Anglo-Saxon, sentences in which the "impenetrability of matter" became the "un-go-throughsomeness of stuff" (but that may have happened in a parody), and in general comported themselves like the Anglo-Saxons they claimed for their forbears; rightly enough for anything anyone cared, but wrongly enough for the rest of us who had no yearning toward that kinship and went on spelling Alfred with an *A*.
@@ -3005,9 +3031,10 @@ But let us begin with the first word, "Value"—"The *Value* of Greek and Latin 
 No: the particular meaning I use today is that which artists use when they talk of painting or of music. To see things, near or far, in their true perspective and proportions; to judge them through distance; and fetching them back, to reproduce them in art so proportioned comparatively, so rightly adjusted, that they combine to make a particular and just perspective: that is to give things their true *Values*.
 
 ===Chinese===
+
 II
 
-不过，让我们从第一个词说起：「价值」——「希腊拉丁文在英国文学中的*价值*」。我说的「价值」是什么意思？嗯，我一般是取它「worth」（值当）的意思，却也带着一层特殊的意义，或者说一层特殊的意味。这层特殊的意义，并不是（我猜想）买卖人心里的那一种——他们听得朋友的死讯，便沉入冥想，冥想个不停，直到炉火亮起，于是问道：「某某死时值多少？」或者问得更聪明些而自己不知：「可怜的老某某死时值多少？」或者问得更口语些：「某某『变卖』得几个钱？」也不是从前那些更无私的经济学家所教的那一种——那些先生（恕我直言）从未讨人喜爱，好在也已湮没了一阵子；当年正是他们，给身在底比斯或雅典、懵懂无知的青春时代的我下了定义——年岁一大，我渐渐记不清哪个是哪个，或曾经哪个是哪个——说一物的价值就是它的「购买力」，市场又把购买力译作「价格」。因为——容我借用前两天在一部琉善（Lucian）译本的导论里欣然邂逅的一句话——世上或有种种教育，获利不及商业，却更值得为之付钱；甚且高出付钱之上，非价格所能计量。7
+不过，让我们从第一个词说起：「价值」——「希腊拉丁文在英国文学中的*价值*」。我说的「价值」是什么意思？嗯，我一般是取它「worth」（值当）的意思，却也带着一层特殊的意义，或者说一层特殊的意味。这层特殊的意义，并不是（我猜想）买卖人心里的那一种——他们听得朋友的死讯，便沉入冥想，冥想个不停，直到炉火亮起，于是问道：「某某死时值多少？」或者问得更聪明些而自己不知：「可怜的老某某死时值多少？」或者问得更口语些：「某某『变卖』得几个钱？」也不是从前那些更无私的经济学家所教的那一种——那些先生（恕我直言）从未讨人喜爱，好在也已湮没了一阵子；当年正是他们，给身在底比斯或雅典、懵懂无知的青春时代的我下了定义——年岁一大，我渐渐记不清哪个是哪个，或曾经哪个是哪个——说一物的价值就是它的「购买力」，市场又把购买力译作「价格」。因为——容我借用前两天在一部琉善（Lucian）译本的导论里欣然邂逅的一句话——世上或有种种教育，获利不及商业，却更值得为之付钱；甚且高出付钱之上，非价格所能计量。⁷
 
 不：我今天所用的特殊含义，是艺术家谈论绘画、谈论音乐时的那一种。把事物——无论远近——在其真实的透视与比例之中看出；隔着距离去判断它们；再把它们收回，用这样相对成比例、这样调停得宜的手法在艺术里复现出来，使它们合成一种特定而正确的透视：这才算给了事物它们真正的*价值*。
 
@@ -3050,12 +3077,13 @@ and you long for the musical gift to follow up and up the delicate degrees of di
 Well in music, in painting, this graduating which gives right proportion and, with proportion, a sense of distance, of atmosphere, is called *Value*. Let us, for a minute or two, assay this particular meaning of Value upon life and literature, and first upon life, or, rather upon one not negligible facet of life.
 
 ===Chinese===
+
 > 那是精灵爱丽儿的啁啾，
 > 你方才听见，它从头顶飞过，
 > 越飞越远，歌喉越见流连，
 > 载我们的绿，去与我们的蓝成婚；
 > 可那究竟是欢歌，还是丧钟，
-> 连他那唱过父亲的歌者自己也不知情；
+> 连创造他的歌者之父自己也不知情；
 > 凡人更没有一个说得上来，
 > 只知道它怎样寒颤着穿透我们；
 > 我们的胸膛成了一枚鸣响的贝壳，
@@ -3069,9 +3097,10 @@ I suppose that if an ordinary man of my age were asked which has better helped h
 > It would seem to be characteristic of the same mind to appreciate the beauty of ideas in just proportion and harmonious relation to each other, and the absurdity of the same ideas when distorted or brought into incongruous juxtaposition. The exercise of this sense of humour … compels the mind to form a picture to itself, accompanied by pleasurable emotion; and what is this but setting the imagination to work, though in topsy-turvy fashion? Nay, in such a case, imagination plays a double part, since it is only by instantaneous comparison with ideal fitness and proportion that it can grasp at full force the grotesqueness of their contraries.8
 
 ===Chinese===
-我想，倘若有人问一个我这般年纪的寻常人：宗教还是幽默感，哪一个更好地帮他忍受了生活的芒刺？——他若十分诚实，多半会被问住。你们不必我告诉也知道，幽默感最好的部分在于比例感；在于一种经久不渝、随唤随应的习惯：把一切人间事务放在正确的透视里去看，于是这位幸运的持有者一见任何古怪、扭曲、虚张之物，立刻认出那是一株赘疣、一个隆起、一处肿胀——字面意义上正是一个 *humour*（体液；古人兼指脾性与身上的肿凸）；而喜剧之神塔利亚（Thalia）的职能，正如你们可以在梅瑞狄斯（Meredith）的《论喜剧》（Essay on Comedy）里读到的，恰恰就是来刺破这些 humour。梅瑞狄斯那篇论文我且只提一笔，这里却要引一位老教师的话：
 
-> 似乎是同一种心灵的特质：它既能赏识种种观念在恰如其分的比例中、在彼此和谐的关系里的美，也能赏识这同一些观念遭到扭曲、或被安放在不和谐的并置之中时的荒诞。这种幽默感的运用……迫使心灵为自己构出一幅图景，并伴着愉悦的情感；这除了是叫想象力开工——纵然是颠三倒四地开工——又是什么？不仅如此，在这种情形里，想象力还一身兼二职：唯有拿它同理想的合宜与比例作刹那间的比较，它才能全力把握住其反面的怪诞。8
+我想，倘若有人问一个我这般年纪的寻常人：宗教还是幽默感，哪一个更好地帮他忍受了生活的芒刺？——他若十分诚实，多半会被问住。你们不必我告诉也知道，幽默感最好的部分在于比例感；在于一种经久不渝、随唤随应的习惯：把一切人间事务放在正确的透视里去看，于是这位幸运的持有者一见任何古怪、扭曲、虚张之物，立刻认出那是一株赘疣、一个隆起、一处肿胀——字面意义上正是一个 *humour*（体液；古人兼指脾性与身上的肿凸）；而喜剧之神塔利亚（Thalia）的职能，正如你们可以在梅瑞狄斯（Meredith）的《论喜剧》（Essay on Comedy）里读到的，恰恰就是来刺破这些体液肿凸。梅瑞狄斯那篇论文我且只提一笔，这里却要引一位老教师的话：
+
+> 似乎是同一种心灵的特质：它既能赏识种种观念在恰如其分的比例中、在彼此和谐的关系里的美，也能赏识这同一些观念遭到扭曲、或被安放在不和谐的并置之中时的荒诞。这种幽默感的运用……迫使心灵为自己构出一幅图景，并伴着愉悦的情感；这除了是叫想象力开工——纵然是颠三倒四地开工——又是什么？不仅如此，在这种情形里，想象力还一身兼二职：唯有拿它同理想的合宜与比例作刹那间的比较，它才能全力把握住其反面的怪诞。⁸
 
 ===Original===
 Let us play with an example for one moment. A child sees such an excrescence, such an offence upon proportion, in an immoderately long nose. He is apt to call attention to it on the visage of a visitor: it intrigues him in Perrault's "Prince Charming" and many a fairy tale: it amuses him in Lear's *Book of Nonsense*:
@@ -3253,11 +3282,12 @@ Let me read you a second passage; of *written* prose:
 > Laodameia died; Helen died; Leda, the beloved of Jupiter, went before. It is better to repose in the earth betimes than to sit up late; better, than to cling pertinaciously to what we feel crumbling under us, and to protract an inevitable fall. We may enjoy the present while we are insensible of infirmity and decay: but the present, like a note in music, is nothing but as it appertains to what is past and what is to come. There are no fields of amaranth on this aide of the grave; there are no voices, O Rhodopè! that are not soon mute, however tuneful; there is no name, with whatever emphasis of passionate love repeated, of which the echo is not faint at last.9
 
 ===Chinese===
+
 你们尽可以批评查塔姆的风格过于有意识地模仿西塞罗。可曾发明过哪一种议会风格，能传达更庄严的情感之重？「厚底靴气」？——是的：可这是一个人的风格。「矫饰」？——是的，却是宏大手笔中的矫饰。「自觉」？——是的，可自觉的是什么？自觉到一位伟人欠自己、也欠他所面对的集会的那份尊严。他把那个集会设想为「不列颠元老院」；他既这样设想，也就把这崇高的设想传递了过去。勋爵们感到自己是以元老的身份在聆听；因为唯有对元老院才该这样说话，唯有不止是一个寻常集会的元老院，才配受这样一番话。
 
 让我再读给你们第二段文字；一段*笔之于书*的散文：
 
-> 拉俄达弥亚（Laodameia）死了；海伦死了；勒达——朱庇特所爱的人——先她们而去。及早安息于泥土之中，胜过迟迟不卧；胜过死死攀住我们感到正在脚底下碎裂的东西，把一场不可避免的坠落拖延下去。趁我们尚未觉出衰颓与朽坏，尽可以享受现在；可是现在，像音乐里的一个音符，唯有连着已逝者与将来者，才算得数。坟墓这一边没有不死草的田野；没有不会很快喑哑的声音，哦，罗多珀（Rhodopè）！任它多么动听；没有这样一个名字——纵然以热烈爱情所能有的全部重音反复念诵——它的回声到末了不再微弱。9
+> 拉俄达弥亚（Laodameia）死了；海伦死了；勒达——朱庇特所爱的人——先她们而去。及早安息于泥土之中，胜过迟迟不卧；胜过死死攀住我们感到正在脚底下碎裂的东西，把一场不可避免的坠落拖延下去。趁我们尚未觉出衰颓与朽坏，尽可以享受现在；可是现在，像音乐里的一个音符，唯有连着已逝者与将来者，才算得数。坟墓这一边没有不死草的田野；没有不会很快喑哑的声音，哦，罗多珀（Rhodopè）！任它多么动听；没有这样一个名字——纵然以热烈爱情所能有的全部重音反复念诵——它的回声到末了不再微弱。⁹
 
 ===Original===
 Latin—all Latin—down to its exquisite falling close! And I say to you, Gentlemen, that passages such as these deserve what Joubert claimed of national monuments, *Ce sont les crampons qui unissent une génération à une autre. Conservez ce qu'ont vu vos pères*, "These are the clamps that knit one generation to another. Cherish those things on which your fathers' eyes have looked."
@@ -3637,11 +3667,12 @@ I
 “*Read not to Contradict and Confute,*" says Bacon of Studies in general: and you may be the better disposed, Gentlemen, to forgive my choice of subject today if in my first sentence I rule *that* way of reading the Bible completely out of court. You may say at once that, the Bible being so full of doctrine as it is, and such a storehouse for exegesis as it has been, this is more easily said than profitably done. You may grant me that the Scriptures in our Authorised Version are part and parcel of English Literature (and more than part and parcel); you may grant that a professor of English Literature has therefore a claim, if not an obligation, to speak of them in that Version; you may—having granted my incessant refusal to disconnect our national literature from our national life, or to view them as disconnected—accept the conclusion which plainly flows from it; that no teacher of English can pardonably neglect what is at once the most majestic thing in our literature and by all odds the most spiritually living thing we inherit; in our courts at once superb monument and superabundant fountain of life; and yet you may discount beforehand what he must attempt.
 
 ===Chinese===
+
 1918 年 3 月 6 日，星期三
 
 I
 
-「*读书时不可存心诘难作者*，」培根（Bacon）论读书的总纲里这样说：诸位先生，倘若我在第一句话里，就把*那样*一种读圣经的路数彻底逐出庭外，你们或许更乐意原谅我今天所选的题目。你们立刻会说：圣经既像它现在这样充满教义，又向来是这样一座释义学的宝库，这话说来容易，行之有益则难。你们或许会承认：我们钦定版圣经（詹姆士王钦定本，AV）里的圣典是英国文学的一部分（而且远不止是一部分）；你们或许会承认：因此之故，一位英国文学教授便有权利、纵使不是有义务，以那个译本谈论它们；你们或许——既然已认可我始终拒绝把我们的民族文学同我们的民族生活割裂开来、或把它们看作割裂的两物——接受由此显然引出的结论：任何教英文的人，都不可原谅地忽视那件同时是我们文学中最庄严、又是我们继承物中最具属灵生命的东西；在我们的院宇中，它既是宏丽的丰碑，又是漫溢不息的生命之泉；然而，对他必须尝试的事，你们或许仍要预先打个折扣。
+「*读书时不可存心诘难作者*，」培根（Bacon）论读书的总纲里这样说：诸位先生，倘若我在第一句话里，就把*那样*一种读圣经的路数彻底逐出庭外，你们或许更乐意原谅我今天所选的题目。你们立刻会说：圣经既像它现在这样充满教义，又向来是这样一座释义学的宝库，这话说来容易，行之有益则难。你们或许会承认：我们钦定版圣经（詹姆士王钦定本，AV）里的圣典是英国文学的一部分（而且远不止是一部分）；你们或许会承认：因此之故，一位英国文学教授便有权利、纵使不是有义务，以那个译本谈论它们；你们或许——既然已认可我始终拒绝把我们的民族文学同我们的民族生活割裂开来、或把它们看作割裂的两物——接受由此显然引出的结论：没有哪位教英文的人，能够无可非议地忽视那件同时是我们文学中最庄严、又是我们继承物中最具属灵生命的东西；在我们的院宇中，它既是宏丽的丰碑，又是漫溢不息的生命之泉；然而，对他必须尝试的事，你们或许仍要预先打个折扣。
 
 ===Original===
 For (say you) if he attempt the doctrine, he goes straight down to buffeted waters so broad that only stout theologians can win to shore; if, on the other hand, he ignore doctrine, the play is *Hamlet* with the Prince of Denmark left out. He reduces our Bible to "mere literature," to something "belletristic," pretty, an artifice, a flimsy, a gutted thing.
@@ -3673,9 +3704,10 @@ There is in fact, Gentlemen, no such thing as "mere literature." Pedants have co
 So you should beware of any teacher who would treat the Bible or any part of it as "fine writing," mere literature.
 
 ===Chinese===
+
 III
 
-事实上，诸位先生，根本不存在什么「单纯的文学」。学究们造出这个轻蔑的词，来表达一种他们自己想象中虚构出来的概念——说得更准确些，一场怒气的幻觉——它同任何*真实原因*（*vera causa*）的相像之处，大概就跟那具玩偶一样：你们想必记得，可怜的孩子玛吉·塔利弗（Maggie Tulliver）每逢这世界不知怎么跟她过不去，就跑到顶楼里去捶打那具玩偶。人的思想、行动与激情，经由一个简单却艰难的过程——被记录在令人难忘的言辞之中——而成为文学；但在这一过程中，无论被记录的真实事物，还是作者本人，都没有被掏空出去。「纯文学」（Belles lettres）、「美术」（Fine Art）都是可憎的名词，头脑清醒的人对它们毫无用处。世上并不存在*纯文学*（belles lettres）这东西；倘若它存在，它才配得上这个名号。至于*美术*（Fine Art），已故的布彻教授（Professor Butcher）遗赠给我们一部亚里士多德（Aristotle）《诗学》的译本，附有几篇令人赞赏的附录——全书题作《亚里士多德的诗学与美术理论》（*Aristotle's Theory of Poetry and Fine Art*）。亚里士多德终其一生，从不曾有过一种有别于其他艺术的「美术」理论：而且（我敢打赌）你在他已发现的著作里，也找不出一个词来称呼任何这样的东西。倘若亚里士多德当真抱有以一种有别于其他艺术的「美的」艺术的概念，以他的丈夫气概，总该给它寻出一个名字。他从未做任何这一类的事，这件事本身就够说明问题了。
+事实上，诸位先生，根本不存在什么「单纯的文学」。学究们造出这个轻蔑的词，来表达一种他们自己想象中虚构出来的概念——说得更准确些，一场怒气的幻觉——它同任何*真实原因*（*vera causa*）的相像之处，大概就跟那具玩偶一样：你们想必记得，可怜的孩子玛吉·塔利弗（Maggie Tulliver）每逢这世界不知怎么跟她过不去，就跑到顶楼里去捶打那具玩偶。人的思想、行动与激情，经由一个简单却艰难的过程——被记录在令人难忘的言辞之中——而成为文学；但在这一过程中，无论被记录的真实事物，还是作者本人，都没有被掏空出去。「纯文学」（Belles lettres）、「美术」（Fine Art）都是可憎的名词，头脑清醒的人对它们毫无用处。世上并不存在*纯文学*（belles lettres）这东西；倘若它存在，它才配得上这个名号。至于*美术*（Fine Art），已故的布彻教授（Professor Butcher）遗赠给我们一部亚里士多德（Aristotle）《诗学》的译本，附有几篇令人赞赏的附录——全书题作《亚里士多德的诗学与美术理论》（*Aristotle's Theory of Poetry and Fine Art*）。亚里士多德终其一生，从不曾有过一种有别于其他艺术的「美术」理论：而且（我敢打赌）你在他已发现的著作里，也找不出一个词来称呼任何这样的东西。倘若亚里士多德当真抱有一种有别于其他艺术的「美的」艺术的概念，以他的丈夫气概，总该给它寻出一个名字。他从未做任何这一类的事，这件事本身就够说明问题了。
 
 所以，凡是想把圣经、或圣经的任何部分当作「美文」、当作单纯的文学来对待的教师，你们都当提防。
 
@@ -3834,6 +3866,7 @@ But you know that the sire bred on the tradition of 1870, and now growing grey, 
 > Go it Douglas, go it Percy!
 
 ===Chinese===
+
 可你们知道，在 1870 年的传统里养大的那位家长，如今头发渐白，星期六晚上是全不做这等事的：星期六是洗澡的夜晚，他宁肯把孩子们支使到后灶间去洗刷；星期天上午，看着他们打发去了敬拜的处所之后，他宁肯坐下来，撇下圣经，去读他的星期日报纸；到了下午，他又把他们拨去主日学校。现在——先说孩子们——星期六晚上洗个澡，对他们有好处；我敢说，次日下午上主日学校，对他们也有好处；但凡他们因此错过了听父母诵读圣经，错过了那
 
 > 吐纳着家室法则的纯洁宗教
@@ -3847,7 +3880,7 @@ But you know that the sire bred on the tradition of 1870, and now growing grey, 
 > 求赐福降下，
 > 落在我们的饮食和我们众人身上。阿们。
 
-——它弥漫全宅，凭着父亲与母亲说话的那种语调本身，悄悄地渗灌进去。至于成年人……我恰好出身于英格兰的一个地方10，那里的人在我有生之日一直出奇地关心宗教，如今依然如此；以至于你几乎拿不起一份地方报纸、翻不到读者来信栏，而总会看见某场火热的论战正在鏖战，争的是自由意志与预定论、圣职之有效性、原罪、多数人抑或少数人得蒙救赎：
+——它弥漫全宅，凭着父亲与母亲说话的那种语调本身，悄悄地渗灌进去。至于成年人……我恰好出身于英格兰的一个地方¹⁰，那里的人在我有生之日一直出奇地关心宗教，如今依然如此；以至于你几乎拿不起一份地方报纸、翻不到读者来信栏，而总会看见某场火热的论战正在鏖战，争的是自由意志与预定论、圣职之有效性、原罪、多数人抑或少数人得蒙救赎：
 
 > 加油，正义！加油，怜悯！
 > 加油，道格拉斯！加油，珀西！
@@ -4363,7 +4396,8 @@ My first reason, then, for choosing Job has already been given. It is the most s
 My second reason is that the poem, being brief, compendious and quite simple in structure, can be handily expounded; Job is what Milton precisely called it, “a brief model.” And my third reason (which I must not hide) is that two writers whom I mentioned in my last lecture Lord Latymer and Professor R. G. Moulton—have already done this for me. A man who drives at practice must use the tools other men have made, so he use them with due acknowledgment; and this acknowledgment I pay by referring you to Book II of Lord Latymer’s *The Poet’s Charter*, and to the analysis of Job with which Professor Moulton introduces his *Literary Study of the Bible*.
 
 ===Chinese===
-我的第二个理由是：这首诗篇幅简短、内容扼要、结构极为单纯，可以便当地加以阐说；《约伯记》正是弥尔顿（Milton）所称的「一个简短的范型」（a brief model）。我的第三个理由（这可不能隐瞒）是：我在上一讲中提到过的两位作者——拉蒂默勋爵（Lord Latymer）与莫尔顿（R. G. Moulton）教授——已经先替我做了这件事。凡以实践为目标的人，必须使用别人造好的工具，只要他用得郑重、说明来历；这份郑重的说明，我就以请你们参阅拉蒂默勋爵《诗人的宪章》（The Poet’s Charter）第二编，以及莫尔顿教授在《圣经的文学研究》（Literary Study of the Bible）开篇对《约伯记》所作的分析来偿付。
+
+我的第二个理由是：这首诗篇幅简短、内容扼要、结构极为单纯，可以便当地加以阐说；《约伯记》正是弥尔顿（Milton）所称的「一个简短的范型」（a brief model）。我的第三个理由（这可不能隐瞒）是：我在上一讲中提到过的两位作者——拉蒂默勋爵（Lord Latymer）与莫尔顿（R. G. Moulton）教授——已经先替我做了这件事。凡以实践为目标的人，必须使用别人造好的工具，只要他用得郑重、说明来历；这份郑重的说明，我就以请你们参阅拉蒂默勋爵《诗人的宪章》（The Poet's Charter）第二编，以及莫尔顿教授在《圣经的文学研究》（Literary Study of the Bible）开篇对《约伯记》所作的分析来偿付。
 
 ===Original===
 II
@@ -4413,7 +4447,8 @@ We feel of this, as we feel of a great passage in *Hamlet* or *Lear*, that here 
 > And in Valhalla Odin laid him down.
 
 ===Chinese===
-我们读这一段，正如读《李尔王》（Lear）里某一伟大段落时的感受：这里的诗句既能达到最崇高的境域，又能撑住它的主题，随意把它举起、放下，在诗行休止的滑转与停顿中有无穷的手段，把这主题一程又一程地传送下去。我们也觉得它胜任于十分平直的叙事，比如《巴尔德之死》（Balder Dead）里的这一段：
+
+我们读这一段，正如读《哈姆雷特》（Hamlet）或《李尔王》（Lear）里某一伟大段落时的感受：这里的诗句既能达到最崇高的境域，又能撑住它的主题，随意把它举起、放下，在诗行休止的滑转与停顿中有无穷的手段，把这主题一程又一程地传送下去。我们也觉得它胜任于十分平直的叙事，比如《巴尔德之死》（Balder Dead）里的这一段：
 
 > 奥丁（Odin）从利斯基亚夫（Lidskialf）的山丘起身，
 > 离开那从上头他可纵观世界的宝座；
@@ -4491,7 +4526,8 @@ But when we pass from single rhymes to double, of which Dante had an inexhaustib
 You cannot say I have instanced a passage anything short of fine. But do you not feel that a man who is searching for a rhyme to Damascus has not really the time to cry “Abba, father”? Is not your own rapture interrupted by some wonder “How will he bring it off”? And when he has searched and contrived to “ask us,” are we responsive to the ecstasy? Has he not—if I may employ an Oriental trope for once—let in the chill breath of cleverness upon the garden of beatitude? No man can be clever and ecstatic at the same moment.12
 
 ===Chinese===
-你们不能说，我举的例证有哪一处算不上精美。可是你们不觉得么？一个人正忙着给「大马士革」（Damascus）找韵的时候，实在抽不出工夫喊「阿爸，父啊」。你自己的出神入迷，岂不被一个疑念打断：「看他怎样收场」？而当他搜求再三、总算凑出「要求我们」的时候，我们还应和得了那狂喜么？他岂不是——容我用一回东方的譬喻——把聪明的一口寒气放进了至福的花园？无人能同时又聪明，又出神。12
+
+你们不能说，我举的例证有哪一处算不上精美。可是你们不觉得么？一个人正忙着给「大马士革」（Damascus）找韵的时候，实在抽不出工夫喊「阿爸，父啊」。你自己的出神入迷，岂不被一个疑念打断：「看他怎样收场」？而当他搜求再三、总算凑出「要求我们」的时候，我们还应和得了那狂喜么？他岂不是——容我用一回东方的譬喻——把聪明的一口寒气放进了至福的花园？无人能同时又聪明，又出神。¹²
 
 ===Original===
 As for triple rhymes—rhymes of the comedian who had a lot o’ news with many curious facts about the square on the hypotenuse, or the cassiowary who ate the missionary on the plains of Timbuktu, with Bible, prayerbook, hymnbook too—they are for the facetious, and removed, as far as geometrical progression can remove them, from any *Paradise Lost* or *Regained*.
@@ -4553,7 +4589,8 @@ You will find printed evidence in a passage of his *Reason of Church Government*
 Again, we know Job to have been one of the three stories meditated by Shelley as themes for great lyrical dramas, the other two being the madness of Tasso and *Prometheus Unbound*. Shelley never abandoned this idea of a lyrical drama on Job; and if Milton abandoned the idea of an epic, there are passages in *Paradise Lost* as there are passages in *Prometheus Unbound* that might well have been written for this other story. Take the lines
 
 ===Chinese===
-再者，我们知道，约伯的故事也曾是雪莱（Shelley）拟以三大抒情戏剧为题材的三个故事之一，另两个是塔索的疯狂与《解放了的普罗米修斯》（Prometheus Unbound）。雪莱从未放弃写一部约伯抒情戏剧的念头；而弥尔顿即使放弃了写史诗的念头，《失乐园》里也有些段落，一如《解放了的普罗米修斯》里也有些段落，倒像是专为这另一个故事写的。且看这几行：
+
+再者，我们知道，约伯的故事也曾是雪莱（Shelley）构思作伟大抒情剧的三个题材之一，另两个是塔索的疯狂与《解放了的普罗米修斯》（Prometheus Unbound）。雪莱从未放弃写一部约伯抒情戏剧的念头；而弥尔顿即使放弃了写史诗的念头，《失乐园》里也有些段落，一如《解放了的普罗米修斯》里也有些段落，倒像是专为这另一个故事写的。且看这几行：
 
 ===Original===
 > Why am I mock’d with death, and lengthen’d out
@@ -4595,7 +4632,8 @@ What is this, as Lord Latymer asks, but an echo of Job’s words?—
 There is no need for me to point out how exactly, though from two nearly opposite angles, the story of Job would hit the philosophy of Milton and the philosophy of Shelley to the very heart. What is the story of the afflicted patriarch but a direct challenge to a protestant like Milton (I use the word in its strict sense) to justify the ways of God to man? It is the very purpose, in sum, of the Book of Job, as it is the very purpose, in sum, of *Paradise Lost*: and since both poems can only work out the justification by long argumentative speeches, both poems lamentably fail as real solutions of the difficulty. To this I shall recur, and here merely observe that *qui s’ excuse s’ accuse*: a God who can only explain himself by the help of long-winded scolding, or of long-winded advocacy, though he employ an archangel for advocate, has given away the half of his case by the implicit admission that there are two sides to the question. And when we have put aside the poetical ineptitude of a Creator driven to apology, it remains that to Shelley the Jehovah who, for a sort of wager, allowed Satan to torture Job merely for the game of testing him, would be no better than any other tyrant; would be a miscreant Creator, abominable as the Zeus of the *Prometheus Unbound*.
 
 ===Chinese===
-约伯的故事虽从两个几乎相反的角度出发，却能不偏不倚、直中弥尔顿与雪莱各自的哲学心窝——这一点无须我来指点。这受难族长的故事，除了一场直接向弥尔顿那样一位抗议宗信徒（protestant，我用的是这个词的严格意义）发出的挑战——要他为上帝待人之道作辩白——又是什么呢？一言以蔽之，这正是《约伯记》的主旨，也正是一言以蔽之《失乐园》的主旨：而既然两首诗都只能靠长篇的论辩演说来完成这番辩白，两首诗作为这道难题的真实解答，便都令人痛心地失败了。这一点我后文还要回头来讲；这里只消指出：*qui s’ excuse s’ accuse*（辩解即是认罪）：一位只能靠冗长的斥责或冗长的讼词来解释自己的上帝，哪怕请一位天使长来当辩护人，也已在默认这道问题有两个面向之间，先输掉了自己案子的另一半。而当我们把「造物主被迫道歉」这一诗艺上的拙劣搁置一边，剩下的事实便是：在雪莱眼里，那位为了一场赌赛，容许撒但（Satan）折磨约伯、只为考验他取乐的耶和华（Jehovah），与任何别的暴君并无二致；将是一个恶迹昭彰的造物主，同《解放了的普罗米修斯》里的宙斯（Zeus）一样可憎。
+
+约伯的故事虽从两个几乎相反的角度出发，却能不偏不倚、直中弥尔顿与雪莱各自的哲学心窝——这一点无须我来指点。这受难族长的故事，除了一场直接向弥尔顿那样一位抗议宗信徒（protestant，我用的是这个词的严格意义）发出的挑战——要他为上帝待人之道作辩白——又是什么呢？一言以蔽之，这正是《约伯记》的主旨，一言以蔽之，也正是《失乐园》的主旨：而既然两首诗都只能靠长篇的论辩演说来完成这番辩白，两首诗作为这道难题的真实解答，便都令人痛心地失败了。这一点我后文还要回头来讲；这里只消指出：*qui s』 excuse s』 accuse*（辩解即是认罪）：一位只能靠冗长的斥责或冗长的讼词来解释自己的上帝，哪怕请一位天使长来当辩护人，也已在默认这道问题有两个面向之间，先输掉了自己案子的另一半。而当我们把「造物主被迫道歉」这一诗艺上的拙劣搁置一边，剩下的事实便是：在雪莱眼里，那位为了一场赌赛，容许撒但（Satan）折磨约伯、只为考验他取乐的耶和华（Jehovah），与任何别的暴君并无二致；将是一个恶迹昭彰的造物主，同《解放了的普罗米修斯》里的宙斯（Zeus）一样可憎。
 
 ===Original===
 Now you may urge that Milton and Shelley dropped Job for hero because both felt him to be a merely static figure: and that the one chose Satan, the rebel angel, the other chose Prometheus the rebel Titan, because both are active rebels, and as epic and drama require action, each of these heroes makes the thing move; that Satan and Prometheus are not passive sufferers like Job but souls as quick and fiery as Byron’s Lucifer:
@@ -5200,9 +5238,10 @@ Yet—so great is this man, who has not renounced and will not renounce God, tha
 > And cockle instead of barley.
 
 ===Chinese===
+
 然而——这个人何等伟大：他不曾弃掉上帝，也不肯弃掉上帝，以至他仍旧、永远呼喊着要多一点对他的认识。依旧得不到回答，他便举起双手，发起那庄严的雪冤大誓；要旨说：「倘若我爱金子过了度，倘若我恨过仇敌，倘若我拒绝客居我帐棚的外人，倘若我向公共舆论屈膝」：
 
-> 我若这地向我喊冤，
+> 若我的田地向我喊冤，
 > 它的犁沟一同哭泣；
 > 我若未给价值便吃了它的出产，
 > 或叫原主丧了性命：
@@ -5327,9 +5366,10 @@ In a previous lecture I referred you to the beautiful opening and the yet more b
 Phaedrus has spent his forenoon listening to a discourse by the celebrated rhetorician Lysias on the subject of Love, and is starting to cool his head with a stroll beyond the walls of the city, when he encounters Socrates, who will not let him go until he has delivered up the speech with which Lysias regaled him, or, better still, the manuscript, “which I suspect you are carrying there in your left hand under your cloak.” So they bend their way beside Ilissus towards a tall plane tree, seen in the distance. Having reached it, they recline.
 
 ===Chinese===
+
 III
 
-在先前的一讲里，我曾请诸位留意《斐德罗篇》（“Phaedrus”）那美丽的开篇、以及更美丽的收尾。让我们折回去，就着那篇对话录恢复精神，同时从它那里、以稍详细一些的笔墨，弄清一本书对一位雅典人究竟意味着什么：它在他眼中是何等新鲜的一件物事，又是何等的不惹厌烦。
+在先前的一讲里，我曾请诸位留意《斐德罗篇》（「Phaedrus」）那美丽的开篇、以及更美丽的收尾。让我们折回去，就着那篇对话录恢复精神，同时从它那里、以稍详细一些的笔墨，弄清一本书对一位雅典人究竟意味着什么：它在他眼中是何等新鲜的一件物事，又是何等的不惹厌烦。
 
 斐德罗（Phaedrus）消磨了一上午，听那位大名鼎鼎的修辞学家吕西阿斯（Lysias）讲论爱欲，此刻正要出城墙散步，让头脑凉爽凉爽，不想撞见苏格拉底（Socrates）；后者不放他走，除非他把吕西阿斯款待他的那篇讲辞交出来——或者更好，把抄本交出来，「我疑心那东西就揣在你左手边、斗篷底下」。于是两人沿着伊利索斯河畔，朝远处望见的一株高大的悬铃木走去。到了树荫下，便斜倚下来。
 
@@ -5443,9 +5483,10 @@ Also these 18th century men fenced off the whole of our own Middle English and m
 You may or may not find it harder to forgive them that they ruled out moreover a great part of the literature of the preceding century as offensive to urbane taste, or as they would say, “disgusting.” They disliked it mainly, one suspects, as one age revolts from the fashion of another—as some of you, for example, revolt from the broad plenty of Dickens (Heaven forgive you) or the ornament of Tennyson. Some of the great writers of that age definitely excluded God from their scheme of things: others included God fiercely, but with circumscription and limitation. I think it fair to say of them generally that they hated alike the mystical and the mysterious, and, hating these, could have little commerce with such poetry as Crashaw’s and Vaughan’s or such speculation as gave ardour to the prose of the Cambridge Platonists. Johnson’s famous attack, in his *Life of Cowley*, upon the metaphysical followers of Donne ostensibly assails their literary conceits, but truly and at bottom rests its quarrel against an attitude of mind, in respect of which he lived far enough removed to be unsympathetic yet near enough to take denunciation for a duty. Johnson, to put it vulgarly, had as little use for Vaughan’s notion of poetry as he would have had for Shelley’s claim that it
 
 ===Chinese===
+
 VI
 
-再者，这些十八世纪的人还把我们整个中古英语文学与中世纪文学圈挡在外——把乔叟（Chaucer）、邓巴（Dunbar）、马洛礼（Malory）、伯纳斯（Berners）都圈挡在外——斥为野蛮与「哥特」。他们对待这些作家，并不比布瓦洛（Boileau）认为值得施于维庸（Villon）或龙萨（Ronsard）的多一点体贴——*enfin Malherbe*（马莱伯终于是马莱伯）！至于盎格鲁-撒克逊文学，我们尽可以有把握地说：除格雷（Gray）与极少数人之外，世人几乎猜想不到它的存在。
+再者，这些十八世纪的人还把我们整个中古英语文学与中世纪文学圈挡在外——把乔叟（Chaucer）、邓巴（Dunbar）、马洛礼（Malory）、伯纳斯（Berners）都圈挡在外——斥为野蛮与「哥特」。他们对待这些作家，并不比布瓦洛（Boileau）认为值得施于维庸（Villon）或龙萨（Ronsard）的多一点体贴——*enfin Malherbe*（马莱伯终于来了）！至于盎格鲁-撒克逊文学，我们尽可以有把握地说：除格雷（Gray）与极少数人之外，世人几乎猜想不到它的存在。
 
 此外，他们还把上一个世纪文学的一大半排斥在外，说它冒犯了文雅的趣味，或者照他们的说法，「令人作呕」。这一点，你们是否觉得更难宽宥他们，那就见仁见智了。依我猜想，他们不喜欢它，主要就像一个时代厌弃另一个时代的时尚——比如你们中间的某些人，厌弃狄更斯（Dickens）的宽宏丰腴（上天宽恕你们），或丁尼生（Tennyson）的藻饰。那个时代的某些大作家，断然把上帝排除出他们的世界格局：另一些则激烈地把上帝包括进来，却是带着限定与制约。我想可以公道地总说一句：他们同等地憎恶神秘主义与幽玄难解之物；既憎恶这些，便与克拉肖（Crashaw）与沃恩（Vaughan）那样的诗歌、或曾给剑桥柏拉图学派（Cambridge Platonists）的散文注入热忱的那类玄思，少有往来。约翰逊（Johnson）在《柯莱传》（*Life of Cowley*）里对多恩（Donne）那些玄学派后继者的著名攻伐，表面上抨击的是他们的文学奇喻，实质上、根本上，它把怨气记在一种心态的名下；对这种心态，他生得够远，隔膜无感，却又生得够近，把声讨当成了本分。说得粗俗些，沃恩关于诗的那套见解，约翰逊用不上，正如他也用不上雪莱（Shelley）的那个主张——诗
 
@@ -5485,7 +5526,8 @@ Merely by clearing our purpose to this extent we shall have made no inconsiderab
 *Further, I believe that Humanism is, or should he, no decorative appanage, purchased late in the process of education, within the means of a few: but a quality, rather, which should, and can, condition all teaching, from a child’s first lesson in Reading: that its unmistakable hallmark can be impressed upon the earliest task set in an elementary school.*
 
 ===Chinese===
-单是把我们的宗旨澄清到这个地步，我们就已是一个不小的进步。因为纵使上一世纪，也从未完全摆脱其前辈的那个定见：某种程度的教养，只与某种生活等次相配。它以何等温柔的执念，弥漫于简·奥斯汀（Jane Austen）的小说里；又以何等自鸣得意的修辞，流贯于丁尼生笔下（纵然有《克拉拉·维尔·德·维尔小姐》〔Lady Clara Vere de Vere〕那首诗在）！请容我提醒一句：任凭一个念头攫住我们的敌意，我们照样可能被它真正「附体」，一如它要求我们效忠。那种认为教养可以像操练新兵一样，教它跟某个行当或职业齐步走的观念，熬过了维多利亚时代的竞争岁月，不但附住了塞缪尔·斯迈尔斯（Samuel Smiles）的心思——他拿实例开课，教一个聪明勤快的男孩如何挣钱、如何把自己从他的「等次」里拔出来——而且附住了罗斯金（Ruskin）本人的心思：《芝麻与百合》（*Sesame and Lilies*）的前半篇，那篇《国王的宝库》（“Of Kings’ Treasuries”）的讲演，讨论择书之道，起手便慷慨激昂，长篇大论地声讨风靡一时的自我进阶热——爬出自己生活等次的热——仿佛谈择书时，不论你情不情愿，这才是顶要紧的事。这意味着，对彼时彼刻的罗斯金来说，它正是最可怕的障碍。到了今天这个时候，我们能不能做得更好，干脆把这观念扫地出门？能，我相信我们能：而且凭的是这样一篇信经：
+
+单是把我们的宗旨澄清到这个地步，我们就已是一个不小的进步。因为纵使上一世纪，也从未完全摆脱其前辈的那个定见：某种程度的教养，只与某种生活等次相配。它以何等温柔的执念，弥漫于简·奥斯汀（Jane Austen）的小说里；又以何等自鸣得意的修辞，流贯于丁尼生笔下（纵然有《克拉拉·维尔·德·维尔小姐》〔Lady Clara Vere de Vere〕那首诗在）！请容我提醒一句：任凭一个念头攫住我们的敌意，我们照样可能被它真正「附体」，一如它要求我们效忠。那种认为教养可以像操练新兵一样，教它跟某个行当或职业齐步走的观念，熬过了维多利亚时代的竞争岁月，不但附住了塞缪尔·斯迈尔斯（Samuel Smiles）的心思——他拿实例开课，教一个聪明勤快的男孩如何挣钱、如何把自己从他的「等次」里拔出来——而且附住了罗斯金（Ruskin）本人的心思：《芝麻与百合》（*Sesame and Lilies*）的前半篇，那篇《国王的宝库》（「Of Kings' Treasuries」）的讲演，讨论择书之道，起手便慷慨激昂，长篇大论地声讨风靡一时的自我进阶热——爬出自己生活等次的热——仿佛谈择书时，不论你情不情愿，这才是顶要紧的事。这意味着，对彼时彼刻的罗斯金来说，它正是最可怕的障碍。到了今天这个时候，我们能不能做得更好，干脆把这观念扫地出门？能，我相信我们能：而且凭的是这样一篇信经：
 
 *我相信：自由教育的恩典，固然可以随学问的长进而增长——并且无限地增长——却像基督教的恩典一样，是一件如此普泛的物事——断然高出于在诸「生活等次」之间被贩卖、零售、配给之上——以至最卑微的孩子，只要有一个灵魂，便可凭不可剥夺的权利认领它。*
 
@@ -5529,13 +5571,14 @@ Sometime in the days of my youth, a newspaper, *The Pall Mall Gazette*, then con
 Also why should the Best Books be one hundred in number, rather than ninety-nine or one hundred and ninety-nine? And under what conditions is a book a Best Book? There are moods in which we not only prefer Pickwick to the Rig-Vedas or Sakuntalà, but find that it does us more good. In our day again I pay all respect to Messrs. Dent’s Everyman’s Library. It was a large conception vigorously planned. But, in the nature of things, Everyman is going to arrive at a point beyond which he will find it more and more difficult to recognise himself: at a point, let us say, when Everyman, opening a new parcel, starts to doubt if, after all, it wouldn’t be money in his pocket to be Somebody Else.
 
 ===Chinese===
+
 IX
 
 那么，我们的拣择必须在书中间做，而不是在读者中间做。可是怎么做？依一条什么原则，或哪几条原则？
 
 在我年轻岁月里的某一天，一家报纸——当时由 W. T. 斯特德（W. T. Stead）主持的《帕尔马尔公报》（*The Pall Mall Gazette*）——曾凭良心下过一番功夫去解这个谜：它邀请一批显赫人物，编拟「百部最佳书」的书单。而这份邀请建在一个谬见之上。只要稍稍想一想文学是一件何等个人化的东西，你们立刻就会让自己确信：所谓百部最佳书——这样东西并不存在，也不可能存在。倘若你们还想拿这个念头把玩一番，那就顺手接下去，编一份「百部次佳书」的书单；再不然，索性一直编下去，直到你们发现自己一脸庄严，眉心让责任心拧出了沟，正在掂量（比如说）维莱伊乌斯·帕特尔库鲁斯（Velleius Paterculus）、《保罗与薇吉妮》（*Paul and Virginia*）和乔罗克斯先生（Mr. Jorrocks）跻身「百部第十佳书」的资格。实际上，经典之中并没有一个实有的等第体系。你无法拿查尔斯·兰姆（Charles Lamb）的价值去对勘卡索邦（Casaubon）的价值：无法拿赫西俄德（Hesiod）的价值去对勘塞维尼夫人（Madame de Sévigné）的价值：无法拿泰奥菲尔·戈蒂耶（Théophile Gautier）的价值去对勘但丁（Dante）、托马斯·霍布斯（Thomas Hobbes）、马基雅维利（Macchiavelli）或简·奥斯汀（Jane Austen）的价值。他们全都用笔、蘸着墨、在纸上写作：可你一越过这些相似之点，你的比较便发觉自己是在不对等的材料（in impari materia）上行事了。
 
-再说，最佳书凭什么非得是一百部这个数目，而不是九十九部，或一百九十九部？又在什么条件之下，一部书才算得一部最佳书？有些心境之中，我们不但更喜欢《匹克威克》（*Pickwick*）胜过《梨俱吠陀》（Rig-Vedas）或《沙恭达罗》（Sakuntalà），而且发现它于我们更有补益。到了我们这个时代，我对登特书局（Messrs. Dent）的「人人丛书」（Everyman’s Library）同样满怀敬意。那是一个宏大的构想，规划得也雷厉风行。但按事物的本性，「人人」（Everyman）终会走到某一点，越过这一点，他要认出自己便越来越难：走到某一点——不妨这么说——「人人」拆开一包新书时，开始起疑：归根结底，去做「别的某个人」（Somebody Else），口袋里岂不更进一笔？
+再说，最佳书凭什么非得是一百部这个数目，而不是九十九部，或一百九十九部？又在什么条件之下，一部书才算得一部最佳书？有些心境之中，我们不但更喜欢《匹克威克》（*Pickwick*）胜过《梨俱吠陀》（Rig-Vedas）或《沙恭达罗》（Sakuntalà），而且发现它于我们更有补益。到了我们这个时代，我对登特书局（Messrs. Dent）的「人人丛书」（Everyman's Library）同样满怀敬意。那是一个宏大的构想，规划得也雷厉风行。但按事物的本性，「人人」（Everyman）终会走到某一点，越过这一点，他要认出自己便越来越难：走到某一点——不妨这么说——「人人」拆开一包新书时，开始起疑：归根结底，去做「别的某个人」（Somebody Else），口袋里岂不更进一笔？
 
 ===Original===
 X
@@ -5569,7 +5612,8 @@ I do not think, Gentlemen, that we need to bother ourselves today with any defin
 But for our purpose it suffices that in our literature we possess a number of works to which the title of classic cannot be refused. So let us confine ourselves to these, and to the question, How to use them?
 
 ===Chinese===
-诸位先生，我想我们今天不必为「经典」（classic）的定义费神，也不必去考究那些用以辨认真经典的印记。圣伯夫（Sainte-Beuve）曾在那篇著名的讲演《何谓经典》（Qu’est-ce qu’un classique）里一一指陈过这些印记；而我们只消知道其中包含普遍性（Universality）与恒久性（Permanence），便已足够。真正的经典是*普遍的*（universal），因为它诉诸人类普遍共通的心灵。它又是双重的*恒久的*（permanent）：因为在为之写作的时代与写作的条件都已消逝之后，它依然有其意义，或者获得新的意义；并且，纵经摩挲把玩，它仍不失其当初铸币的心灵所打下的高贵原印——或者我们不妨说：一代又一代的人流转使用这枚钱币，它总归还响着其父本精神的回声？
+
+诸位先生，我想我们今天不必为「经典」（classic）的定义费神，也不必去考究那些用以辨认真经典的印记。圣伯夫（Sainte-Beuve）曾在那篇著名的讲演《何谓经典》（Qu'est-ce qu'un classique）里一一指陈过这些印记；而我们只消知道其中包含普遍性（Universality）与恒久性（Permanence），便已足够。真正的经典是*普遍的*（universal），因为它诉诸人类普遍共通的心灵。它又是双重的*恒久的*（permanent）：因为在为之写作的时代与写作的条件都已消逝之后，它依然有其意义，或者获得新的意义；并且，纵经摩挲把玩，它仍不失其当初铸币的心灵所打下的高贵原印——或者我们不妨说：一代又一代的人流转使用这枚钱币，它总归还响着其父本精神的回声？
 
 但就我们的目的而言，只消这一点便够了：我们的文学里拥有若干容不得拒绝「经典」之名的作品。那么，就让我们把自己限定在这些作品上，限定在这个问题上：如何使用它们？
 
@@ -5719,9 +5763,10 @@ These difficulties—perhaps for you, certainly for the young reader or listener
 As for the child, he is not “*grubbing* for beauties”; he magnificently ignores what he cannot for the moment understand, being intent on *What Is*, the heart and secret of the adventure. He *is* Ferdinand (I repeat) and the isle is “full of voices.” If these voices were all intelligible, why then, as Browning would say, “the less Island it.”
 
 ===Chinese===
+
 这些难处——对你们或许是，对年幼的读者或听者则必定是——是珍藏的乐事。我那位老教师甚至纵容这样一个疑心：「我从来无法说服自己相信：莎士比亚拿他自己的一个戏去考文官考试，能得高分。」无论如何，你不是从这些难处*开始*的：你不是（我希望你不是）先读注释：因为如培根（Bacon）所说，「学问并不教人它们自己的用处」。
 
-至于那孩子，他并不是在*刨挖*美点；他气派十足地不理会自己眼下无法懂得的东西，一心贯注在*所是之物*（What Is）上，贯注在这场奇遇的心脏与秘密上。他*就是*腓迪南（我再说一遍），那座海岛「满处是声音」。倘若那些声音全都明白可解，那么，照布朗宁（Browning）会说的，「岛也就不那么成其为岛了」。
+至于那孩子，他并不是在*刨挖*美点；他气派十足地不理会自己眼下无法懂得的东西，一心贯注在*所是者*（What Is）上，贯注在这场奇遇的心脏与秘密上。他*就是*腓迪南（我再说一遍），那座海岛「满处是声音」。倘若那些声音全都明白可解，那么，照布朗宁（Browning）会说的，「岛也就不那么成其为岛了」。
 
 ===Original===
 V
@@ -5803,13 +5848,14 @@ Let me point out further that within the last few months we have doubled the dif
 But clearly it implies that all the women of this country, down to the small girls entering our elementary schools, must be taught a great many things their mothers and grandmothers—happy in their generation—were content not to know.15
 
 ===Chinese===
+
 VII
 
 但我已说得够多，足以表明：既然我们最好的东西大半归功于对欧洲的理解，那么今日，理解欧洲的需要便急迫地落在这个国家的广大阶层身上；然而按事物的本性，这些阶层永远享受不到我们祖先那样的闲暇，去理解我所称的欧洲灵魂，或者至少在*熟识之后*（upon acquaintance）去误解它。
 
 我还要进一步指出：就在最近几个月里，我们让妇女参预我们国家的治理、准许她们进入议会，一举把这个难度翻了一倍。伟大的民族冒大险才相称：敢于去冒，这既是大者的表征，也是大者的本性；是好是坏——但我们相信是无限的好——我们的国家已在它编年史上最大一场战争的诸务萦绕之中，不动声色地办成了这桩事业。你们尽可随己意看它——也任后世各代随己意评断它——它立在那里，是我们信奉自由自治的一座纪念碑：值此最危殆的日子，我们彼此交出、又彼此领受了那样高的一份信任的酬报。
 
-但这分明意味着：这个国家的全部妇女，直到刚跨进我们小学门槛的小女孩，都必须受教于许许多多的事情——她们的母亲与祖母们（在她们那一代里有福了）安于不知的事情。15
+但这分明意味着：这个国家的全部妇女，直到刚跨进我们小学门槛的小女孩，都必须受教于许许多多的事情——她们的母亲与祖母们（在她们那一代里有福了）安于不知的事情。¹⁵
 
 ===Original===
 It cannot be denied, I think, that in the long course of this War, now happily on the point of a victorious conclusion, we have suffered heavily through past neglect and present nescience of our literature, which is so much more European, so much more catholic, a thing than either our politics or our national religion: that largely by reason of this neglect and this nescience our statesmen have again and again failed to foresee how continental nations would act through failing to understand their minds; and have almost invariably, through this lack of sympathetic understanding, failed to interpret us to foreign friend or foe, even when (and it was not often) they interpreted us to ourselves. I note that America—a country with no comparable separate tradition of literature—has customarily chosen men distinguished by the grace of letters for ambassadors to the Court of St. James—Motley, Lowell, Hay, Page, in our time: and has for her President a man of letters—and a professor at that!—whereas, even in these critical days, Great Britain, having a most noble cause and at least half-a-hundred writers and speakers capable of presenting it with dignity and so clearly that no neutral nation could mistake its logic, has by preference entrusted it to stunt journalists and film-artistes. If in these later days you have lacked a voice to interpret you in the great accent of a Chatham, the cause lies in past indifference to that literary tradition which is by no means the least among the glories of our birth and state.
@@ -5896,6 +5942,7 @@ Believe this and it surely follows, as concave implies convex, that by daily con
 > Erect himself, how poor a thing is man!16
 
 ===Chinese===
+
 相信这一点，便必然随之推出——一如凹面预设着凸面——通过与这些伟大者日日交谈、相与往还，我们承得他们的教养与风范，赚得他们的弘毅大度，把他们的馈赠化为我们自己的：谦恭、无私、温良，高踞的自尊，对褊琐的鄙夷，还有那有益而丰盈的快活笑声。
 
 > 谁把心智筑到这样的高度，
@@ -5914,7 +5961,7 @@ Believe this and it surely follows, as concave implies convex, that by daily con
 > 只是鲜艳的苦难、镀金的苦役；
 > 那里，伟大所站的脚，同脆弱
 > 一样虚软；而显得伟大的，
-> 只在小的心目之中，因为是他们在这样看重它。……
+> 只在狭小的心目之中，因为是他们在这样看重它。……
 >
 > 他深知人心被安置为
 > 这个世界的中心，纷扰的诸般轮转
@@ -5923,7 +5970,7 @@ Believe this and it surely follows, as concave implies convex, that by daily con
 > 居临一切；其强横的后果，人无力匡救，
 > 只得承受；而且知道，除非人能
 > 在自己之上竖起自己，
-> 人是何等贫乏的一件东西！16
+> 人是何等贫乏的一件东西！¹⁶
 
 ===Original===
 IX
@@ -5991,7 +6038,8 @@ I had a friend once who, being in doubt with what picture to decorate the chimne
 4. The reference given is *Zeitschr. f. Ethnologie*, XIX 30 ff. ↩︎
 
 ===Chinese===
-3. 《奥德赛》（*The Odyssey*），Book VI, lines 81–86。 ↩︎
+
+3. 《奥德赛》（*The Odyssey*），第六卷，第 81–86 行。 ↩︎
 
 4. 所给出的出处是 *Zeitschr. f. Ethnologie*，XIX，第 30 页及以下。 ↩︎
 
@@ -6037,15 +6085,17 @@ I had a friend once who, being in doubt with what picture to decorate the chimne
 13. Charles Reade notes this in *The Cloister and the Hearth*, chapter LXI. ↩︎
 
 ===Chinese===
+
 12. 应当公道地说明：迈尔斯（Myers）在其最终版中删去了「大马士革」一节。 ↩︎
 
-13. 查尔斯·里德（Charles Reade）在《修道院与炉边》（*The Cloister and the Hearth*）chapter LXI 中提到了这一点。 ↩︎
+13. 查尔斯·里德（Charles Reade）在《修道院与炉边》（*The Cloister and the Hearth*）第六十一章中提到了这一点。 ↩︎
 
 ===Original===
 14. The loose and tautologous style of this Preface is worth noting. Likely enough Browne wrote it in a passion that deprived him of his habitual self-command. One phrase alone reveals the true Browne—that is, Browne true to himself: "and time that brings other things to light, should have satisfied me in the remedy of its oblivion. ↩︎
 
 ===Chinese===
-14. 这篇序言松散而叠床架屋的文体，值得注意。布朗（Browne）多半是在一阵激情之中写下它的，那阵激情剥夺了他惯常的自制。唯独有一个短语，显露了真实的布朗——即忠于自己的布朗：「而时间既使别的事物重见天日，本该让我在补救它的湮没这件事上得到满足。 ↩︎
+
+14. 这篇序言松散而叠床架屋的文体，值得注意。布朗（Browne）多半是在一阵激情之中写下它的，那阵激情剥夺了他惯常的自制。唯独有一个短语，显露了真实的布朗——即忠于自己的布朗：「而时间——它终会使别的事物现出光来——原也该以遗忘这一剂药使我称心满意。」 ↩︎
 
 ===Original===
 15. Well! … my education is at last finished: indeed it would be strange, if, after five years' hard application, anything were left incomplete. Happily that is all over now; and I have nothing to do, but to exercise my various accomplishments.
@@ -6061,6 +6111,7 @@ I had a friend once who, being in doubt with what picture to decorate the chimne
  Well, to be sure, how much have I fagged through—; the only wonder is that one head can contain it all.
 
 ===Chinese===
+
 15. 「好了！……我的教育总算完成了：确实，倘若五年刻苦用功之后，还有什么没有学全，那才怪呢。幸好如今一切都已经过去；我再没有什么事可做，只消把我的种种才艺一一施展出来。
 
  「让我想想！——至于法文，我已然精通，说起来即便说不上比英文更流利，也不相上下。意大利文我能毫不费力地阅读，发音也极好：至少同我任何一位朋友一样好，甚至更好；而意大利文求到这个地步，也就尽够了。音乐我一直学到腻烦欲呕。不过……家里有客的时候，弹奏起来总是件赏心乐事。我还得继续稍微练一练；——我想，这是如今我唯一还需要精进的东西。再说，还有我的意大利歌曲！人人都承认我唱得有情有味；既然能以此自许的人寥寥无几，我居然能唱，自然格外欢喜。
@@ -6071,7 +6122,7 @@ I had a friend once who, being in doubt with what picture to decorate the chimne
 
  「至于那些寻常科目——地理、历史、诗歌、哲学——谢天谢地，我全都修完了！这样，我不但可以自视为才艺完足，而且算得上学识淹博了。
 
- 「唉，可不是么，我苦熬着学完了多少东西——；唯一的稀奇事是，一颗脑袋竟能装得下这许多。
+ 「唉，可不是么，我苦熬着学完了多少东西——；唯一的稀奇事是，一颗脑袋竟能装得下这许多。」
 
 ===Original===
  I found this in a little book *Thoughts of Divines and Philosophers*, selected by Basil Montagu. The quotation is signed "J. T." I cannot trace it, but suspect Jane Taylor. ↩︎

@@ -136,7 +136,8 @@ There was incessant and loud talking and chattering, with here and there the shr
 But they were great lords and ladies, nevertheless, Dukes and Duchesses and Countesses, come to England for fear of being murdered by those devils in their own country. Richmond was full of them just now, as they were made right welcome both at the Palace and at the magnificent home of Sir Percy and Lady Blakeney.
 
 ===Chinese===
-这时快到三点钟，贵人们开始陆续到场。安东尼·迪尤赫斯特勋爵（Lord Anthony Dewhurst）早已来了，正挨个儿用手指托起每个漂亮姑娘的下巴颏儿，惹得姑娘们的情郎好生恼火。太太小姐们络绎不绝地到来，一看见华丽的织锦长裙、新款的夏洛特帽（Charlotte）——帽子尽是皱绒的面料、轻软的羽毛，把底下那张张俏脸衬得越发标致——出身寒微的姑娘们这颗心便怦怦直跳。
+
+这时快到三点钟，贵人们开始陆续到场。安东尼·杜赫斯特勋爵（Lord Anthony Dewhurst）早已来了，正挨个儿用手指托起每个漂亮姑娘的下巴颏儿，惹得姑娘们的情郎好生恼火。太太小姐们络绎不绝地到来，一看见华丽的织锦长裙、新款的夏洛特帽（Charlotte）——帽子尽是皱绒的面料、轻软的羽毛，把底下那张张俏脸衬得越发标致——出身寒微的姑娘们这颗心便怦怦直跳。
 
 人声笑语喧腾不绝，喧闹中时时透出几句更高亢尖利的法语，格外惹人注意。到场的法国先生太太为数不少，隔着老远也容易认出来，因为他们的衣裳比英国同侪的色调更素净，质地也不那么华贵。
 
@@ -164,6 +165,7 @@ Then, as at mention of the national hero, he thought that he detected in Mistres
 “But they do say that this same Scarlet Pimpernel is mightily ill-favoured, and that’s why no one ever sees him. They say he is fit to scare the crows away and that no Frenchy can look twice at his face, for it’s so ugly, and so they let him get out of the country, rather than look at him again.”
 
 ===Chinese===
+
 「呸！」托马斯少爷答道，回应她棕色眼睛里那不屑的一瞥时，语气激烈得出奇，「您心里明镜似的，波莉小姐，这可不是他一个人干的。安德鲁·福法克斯爵士是位豪侠的绅士，这话您可以捧着《圣经》起誓；可是那位单枪匹马痛击杀人不眨眼的食蛙佬的，是人家称作猩红石榴红（The Scarlet Pimpernel）的那一位：普天之下最勇敢的绅士。」
 
 提到这位万民景仰的英雄，他仿佛看出波莉小姐眼里燃起一股热情，而这股热情很难记到他自己的账上，于是他带着几分醋意又补上一句：

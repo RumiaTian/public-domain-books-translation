@@ -1,5 +1,6 @@
 ## The Tale of Two Bad Mice / 两只坏老鼠的故事
 
+===Original===
 For
 
  W. M. L. W.
@@ -7,6 +8,15 @@ For
  The little girl
 
  who had the doll's house
+
+===Chinese===
+献给
+
+ W. M. L. W.
+
+ 那个拥有玩偶屋的
+
+ 小姑娘
 
 ===Original===
 Once upon a time there was a very beautiful doll's-house; it was red brick with white windows, and it had real muslin curtains and a front door and a chimney.

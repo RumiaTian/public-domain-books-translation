@@ -218,13 +218,14 @@ He paused gravely.
 He went still nearer to her. “Give me a kiss, then; one kiss﻿—I won’t ask for more; one kiss from those lips, and you shall go free. Men have ruined themselves for a kiss. I will.”
 
 ===Chinese===
+
 “她对你说我是她的丈夫？”
 
 “她顺带提过。”
 
 “她不是。”
 
-“兴许不是。不过尽管如此，我看我还是不娶你的好。”内拉站在他面前，像一尊轻蔑的雕像。
+“兴许不是。不过尽管如此，我看我还是不嫁给你的好。”内拉站在他面前，像一尊轻蔑的雕像。
 
 他又挨近了些。“那么，给我一个吻；只一个吻——我别无所求；从那两片唇上给我一个吻，你便自由了。男人曾为一吻毁掉自己。我也甘愿。”
 
